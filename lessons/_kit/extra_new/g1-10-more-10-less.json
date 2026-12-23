@@ -1,0 +1,372 @@
+{
+ "id": "G1_10_more_10_less",
+ "module": "g1_10_more_10_less",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Each fruit costs 10 dh less. Write the new prices.\",\n             svg=fruit_prices([(\"orange\", 18), (\"banana\", 24), (\"apple\", 41), (\"pear\", 73)]),\n             work=eqs(\"18 dh → {S} dh &nbsp; 24 dh → {S} dh\", \"41 dh → {S} dh &nbsp; 73 dh → {S} dh\"), a=\"8 dh · 14 dh · 31 dh · 63 dh\",\n             notes=\"SAY: 'The price is 10 dirhams less. 10 less: take away 1 ten.' ASK: 'What is 10 less than 18?' (8). Partners do the rest.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 5, 1, 1, 1]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [18, 24, 41, 73]}]\"></div><h4>Introduce</h4><p>In this problem each fruit costs 10 dh less.</p><h4>Teaching point</h4><p>10 dh less is 10 less: only the tens change.</p><h4>How to do it</h4><ol><li>Read the old price.</li><li>10 dh less: take 1 ten.</li><li>Write the new price.</li></ol><h4>Teacher words</h4><p>“The price is 10 dirhams less.”</p><h4>ELL access</h4><p>Students say: “10 dh less / is *1 ten less*. / The ones stay. | [8] dh, [14] dh, / [31] dh, [63] dh.”</p><h4>Tier 2-3 access</h4><p>Fewer: do 18 dh and 24 dh only. Say 1 ten less for each.</p><h4>Watch for</h4><p>Writing 17 dh (1 less). Response: “10 dh less. Take away a ten.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 5, 1, 1, 1], &quot;price&quot;: &quot;18 dh&quot;}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [8, 18, 14, 24, 31, 41, 63, 73]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 18 dh with a 10 dh coin, a 5 dh coin and 3 coins of 1 dh.</li><li>Take the 10 dh coin away. Count what is left.</li><li>Do the same for 24, 41 and 73.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 5, 1, 1, 1], &quot;price&quot;: &quot;18 dh&quot;}]\"></div><h5>Visual</h5><ol><li>Draw each price as tens sticks and ones dots.</li><li>Cross out 1 stick for each price.</li><li>Count what is left. Write the new price.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 8}]\"></div><h5>Teacher words</h5><p>“10 dh less: take away 1 ten. The ones stay.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [18, 24, 41, 73]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 18, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;15 dh \\u2192 ___ dh 22 dh \\u2192 ... dh.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;15 dh \\u2192 5 dh 22 dh \\u2192 ___ dh.&quot;, &quot;choices&quot;: [11, 12, 13], &quot;answer&quot;: 12, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;35 dh \\u2192 ___ dh 86 dh \\u2192 ... dh.&quot;, &quot;choices&quot;: [24, 25, 26], &quot;answer&quot;: 25, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;35 dh \\u2192 25 dh 86 dh \\u2192 ___ dh.&quot;, &quot;choices&quot;: [75, 76, 77], &quot;answer&quot;: 76, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 8, 14, 31 and 63 (or holds up the cards): 8 dh \\u00b7 14 dh \\u00b7 31 dh \\u00b7 63 dh&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [18, 24, 41, 73]}, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the new prices, each 10 dh less.",
+    "steps": [
+     "10 dh less: take 1 ten away.",
+     "18 dh: 1 ten becomes 0 tens. 8 dh.",
+     "24 dh: 2 tens become 1 ten. 14 dh.",
+     "41 dh becomes 31 dh. 73 dh becomes 63 dh.",
+     "So the new prices are 8 dh, 14 dh, 31 dh and 63 dh."
+    ],
+    "why": "Each tens digit goes down by 1. The ones stay the same.",
+    "say": [
+     "10 dh less takes 1 ten.",
+     "The ones stay the same."
+    ],
+    "answer": "The new prices are 8 dh, 14 dh, 31 dh and 63 dh.",
+    "pic": {
+     "make": [
+      [
+       "Make 18 dh with a 10 dh coin, a 5 dh coin and 3 coins of 1 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c5",
+           "c1",
+           "c1",
+           "c1"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "10 dh less: take the 10 dh coin away.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c5",
+           "c1",
+           "c1",
+           "c1"
+          ],
+          {
+           "x": [
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 24 dh. Take 1 ten away.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c1",
+           "c1",
+           "c1",
+           "c1"
+          ],
+          {
+           "x": [
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 41 and 73 with rods and cubes. Take 1 rod from each.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          4,
+          1,
+          {
+           "lab": "41 dh",
+           "x": [
+            0,
+            1,
+            0
+           ]
+          }
+         ],
+         [
+          "b10",
+          0,
+          7,
+          3,
+          {
+           "lab": "73 dh",
+           "x": [
+            0,
+            1,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to each old price.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          74,
+          64,
+          38
+         ],
+         [
+          "ring",
+          102,
+          74,
+          64,
+          38
+         ],
+         [
+          "ring",
+          200,
+          74,
+          64,
+          38
+         ],
+         [
+          "ring",
+          298,
+          74,
+          64,
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 18 and 24. Cross out 1 ten in each.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           4,
+           74,
+           64,
+           38
+          ],
+          [
+           "ring",
+           102,
+           74,
+           64,
+           38
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            1,
+            8,
+            {
+             "lab": "18 dh",
+             "x": [
+              0,
+              1,
+              0
+             ]
+            }
+           ],
+           [
+            "b10",
+            0,
+            2,
+            4,
+            {
+             "lab": "24 dh",
+             "x": [
+              0,
+              1,
+              0
+             ]
+            }
+           ],
+           {
+            "gap": 70
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw 41 and 73. Cross out 1 ten in each.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           200,
+           74,
+           64,
+           38
+          ],
+          [
+           "ring",
+           298,
+           74,
+           64,
+           38
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            4,
+            1,
+            {
+             "lab": "41 dh",
+             "x": [
+              0,
+              1,
+              0
+             ]
+            }
+           ],
+           [
+            "b10",
+            0,
+            7,
+            3,
+            {
+             "lab": "73 dh",
+             "x": [
+              0,
+              1,
+              0
+             ]
+            }
+           ],
+           {
+            "gap": 50
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the 4 new prices. Each has 1 ten less.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "tab",
+         "head": [
+          "Old price",
+          "18 dh",
+          "24 dh",
+          "41 dh",
+          "73 dh"
+         ],
+         "rows": [
+          [
+           "10 dh less",
+           "?",
+           "?",
+           "?",
+           "?"
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ]
+     ],
+     "fp": "1wnzf0v"
+    },
+    "fill": [
+     "8",
+     "14",
+     "31",
+     "63"
+    ]
+   },
+   "g3": {
+    "say": "Each price goes down by 10 dirhams.",
+    "ask": "What is 10 less than 18?",
+    "right": "8 dh · 14 dh · 31 dh · 63 dh",
+    "mistake": "Writes 17 dh, taking away 1, not 10."
+   },
+   "materials": "7 10 dh coins, 1 5 dh coin, 4 1 dh coins"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Complete the sentences.\", work=eqs(\"10 more than 54 is {B}\", \"10 less than 54 is {B}\", \"10 more than {B} is 28\", \"10 less than {B} is 61\"), a=\"64 · 44 · 18 · 71\",\n             notes=\"ASK: 'In the last two the start number is missing. 10 more than what is 28? Think: 10 less than 28.' (18). '10 less than what is 61?' (71).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [18, 28, 44, 54, 61, 64, 71]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we complete 4 sentences.</p><h4>Teaching point</h4><p>Use 10 more and 10 less when the start is missing: undo it with the inverse.</p><h4>How to do it</h4><ol><li>Read the sentence.</li><li>10 more: tens go up 1. 10 less: tens go down 1.</li><li>Missing start: 10 more than what is 28? Think 10 less than 28.</li><li>Write the number.</li></ol><h4>Teacher words</h4><p>“10 more than what is 28?”</p><h4>ELL access</h4><p>Students say: “10 more: *tens go up* 1. / 10 less: *tens go down* 1. / Missing start? Think backward. | [64], [44], / [18], [71].” Read each sentence aloud before writing.</p><h4>Tier 2-3 access</h4><p>Fewer: do only the first 2 sentences (10 more and 10 less than 54). Leave the missing starts.</p><h4>Watch for</h4><p>Writing 38 for “10 more than ___ is 28”. Response: “Your number plus 10 must be 28.”</p><h4>If stuck</h4><p>Do the first two first; they have the start number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[18, 28, &quot;+10&quot;], [71, 61, &quot;\\u221210&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 54 with rods and cubes. Add 1 rod. Count.</li><li>Build 54 again. Take 1 rod away. Count.</li><li>Build 28. Take 1 rod away. Count.</li><li>Build 61. Add 1 rod. Count.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Mark 28 on the number line.</li><li>Draw a jump of 10 back from 28.</li><li>Write the number you land on.</li><li>Do the same from 61 with a jump of 10 forward.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [28, 61]}]\"></div><h5>Teacher words</h5><p>“The start is missing. We undo the 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [18, 28, 44, 54, 61, 64, 71]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 44, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;10 more than 23 is ___.&quot;, &quot;choices&quot;: [32, 33, 34], &quot;answer&quot;: 33, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;10 less than 23 is ___.&quot;, &quot;choices&quot;: [12, 13, 14], &quot;answer&quot;: 13, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;10 more than ___ is 43.&quot;, &quot;choices&quot;: [32, 33, 34], &quot;answer&quot;: 33, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;10 less than ___ is 73.&quot;, &quot;choices&quot;: [82, 83, 84], &quot;answer&quot;: 83, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 64, 44, 18 and 71 (or holds up the cards): 64 \\u00b7 44 \\u00b7 18 \\u00b7 71&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [1, 90], &quot;shade&quot;: [18, 28, 44, 54, 61, 64, 71]}, &quot;choices&quot;: [63, 64, 65], &quot;answer&quot;: 64, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers in 4 sentences.",
+    "steps": [
+     "10 more than 54: the tens go up 1. That is 64.",
+     "10 less than 54: the tens go down 1. That is 44.",
+     "10 more than what is 28? Think 10 less than 28: 18.",
+     "10 less than what is 61? Think 10 more than 61: 71.",
+     "So 10 more than 54 is 64. 10 less than 54 is 44. The starts are 18 and 71."
+    ],
+    "why": "Each time only the tens change by 1. The ones stay the same.",
+    "say": [
+     "10 more: tens go up 1.",
+     "10 less: tens go down 1.",
+     "The ones stay the same."
+    ],
+    "answer": "10 more than 54 is 64. 10 less than 54 is 44. 10 more than 18 is 28. 10 less than 71 is 61."
+   },
+   "g3": {
+    "say": "For the last two, think backward.",
+    "ask": "10 more than what number is 28?",
+    "right": "64 · 44 · 18 · 71",
+    "mistake": "Writes 38 for the third one, adding 10 instead of taking it away."
+   },
+   "materials": "7 base 10 rods, 8 base 10 unit cubes"
+  }
+ ]
+}

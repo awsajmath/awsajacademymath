@@ -4158,9 +4158,10 @@
     // the goal line at the top (Tim, 11 Dec: every step has a purpose): "We find how many now." gives "Goal: find how many now"
     let goal = String(data.src.goal || '').replace(/^\s*we\s+/i, '').replace(/[.\s]+$/, '').replace(/^find:\s*/i, 'find ');
     const circ = /\s*then we circle it$/i.test(goal); goal = goal.replace(/\s*then we circle it$/i, '').replace(/[.\s]+$/, '');   // "find 15 − 6, then circle it"
-    if ((goal.match(/=/g) || []).length > 1) goal = 'find the missing numbers';   // "find: 8 − 1 = ? 18 − 1 = ?"
+    const ask = !data.src.example && data.src.write && data.src.write.ask;   // the problem line written out for this problem (askLine)
+    if (!ask && (goal.match(/=/g) || []).length > 1) goal = 'find the missing numbers';   // "find: 8 − 1 = ? 18 − 1 = ?"
     const gEnd = /^find\s+(.+?)\s*=\s*[?□]$/i.exec(goal);
-    if (gEnd) goal = 'find ' + gEnd[1];   // "find: 4 + 8 = ?" gives "find 4 + 8"
+    if (ask) { /* as written */ } else if (gEnd) goal = 'find ' + gEnd[1];   // "find: 4 + 8 = ?" gives "find 4 + 8"
     else if (/^find\b.*[?□].*=|^find\b.*=.*[?□]/i.test(goal)) goal = 'find the missing number';   // "find: 7 + ? = 10"
     goal = goal.replace(/\?$/, '').trim(); if (circ && goal) goal += ', then circle it';
     if (goal && !/^(find the answer|work( it)? out|solve( it)?|answer)$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
@@ -4184,6 +4185,7 @@
     if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
     qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
+    if (ask) { st.cs = null; qline.innerHTML = askLine(ask, given); }
     st.boxes = [...qline.querySelectorAll('.ps-abox')].map(b => ({ el: b, empty: b.innerHTML }));
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
@@ -4563,6 +4565,16 @@
     if (ns.length !== n || /[=<>:]|\d[nxyab]\b|\b[nxy]\b|\d (?:ones?|tens?|hundreds?|thousands?|tenths?|hundredths?|thousandths?)\b/.test(w) || /\u2044/.test(prompt || '') && !/\u2044/.test(w)) return '';
     return ns[i].replace(/,$/, '');
   }
+  // steps-write "ask": the problem line of the Steps written out by hand, when the card's own words, choices and boxes do not
+  // read well as one line. {Yes|*No} the choices (* the right one, ringed on the last step), [12] an answer box and what goes
+  // in it on the last step, // a new line, 3/4 a fraction. "Is it 1 fourth? {Yes|*No} // The parts are not [equal]."
+  function askLine(t, given) {
+    let bi = 0; const word = x => stackFr(noteHTML(x.replace(/(\d)\/(?=\d)/g, '$1\u2044'), given, [], false));
+    return `<span class="ps-qt ps-ask">${t.split(/\s*\/\/\s*/).map(l => `<span class="ps-askl">${l.split(/(\{[^}]*\}|\[[^\]]*\])/).map(x =>
+      x[0] === '{' ? `<span class="ps-chs">${x.slice(1, -1).split('|').map(c => `<span class="ps-ch"${c[0] === '*' ? ' data-on="1"' : ''}>${stackFr(esc(c.replace(/^\*/, '').replace(/(\d)\/(?=\d)/g, '$1\u2044')))}</span>`).join('')}</span>`
+        : x[0] === '[' ? `<span class="jbox ps-abox" data-i="${bi++}" data-v="${esc(x.slice(1, -1).replace(/(\d)\/(?=\d)/g, '$1\u2044'))}"><span class="jd"><span class="kd"></span></span></span>`
+          : word(x)).join('')}</span>`).join('')}</span>`;
+  }
   function ansBox(b, i, data) {
     const v = ansVal(data, i);
     if (b && b.html) {
@@ -4593,6 +4605,7 @@
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
     if (st.cs && st.cs.right >= 0) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', +c.dataset.i === st.cs.right && k >= M - 1)); }
+    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => c.classList.toggle('ps-ch-on', k >= M - 1));
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });

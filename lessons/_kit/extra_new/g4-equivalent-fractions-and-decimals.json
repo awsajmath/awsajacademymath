@@ -1,0 +1,229 @@
+{
+ "id": "G4_Equivalent_fractions_and_decimals",
+ "module": "g4_equivalent_fractions_and_decimals",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Match. Use each decimal once.\", work=choices([\"0.3\", \"0.6\", \"0.75\"]) + big(f\"3/4 = {BOX}\") + big(f\"3/5 = {BOX}\") + big(f\"3/10 = {BOX}\"), a=\"3/4 = 0.75, 3/5 = 0.6, 3/10 = 0.3\",\n notes=\"Partners make each one over 100: 75, 60, 30 hundredths. Then match: 0.75, 0.6, 0.3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 75}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 60}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 30}]\"></div><h4>Introduce</h4><p>In this problem we match fractions and decimals.</p><h4>Teaching point</h4><p>3 fourths = 75 hundredths, 3 fifths = 60 hundredths, 3 tenths = 30 hundredths.</p><h4>How to do it</h4><ol><li>Make each over 100.</li><li>Read each decimal.</li><li>Write 0.75, 0.6, 0.3.</li></ol><h4>ELL access</h4><p>Students say: “I make each fraction / into *hundredths*. | 3 fourths = [0.75], / 3 fifths = [0.6], / 3 tenths = [0.3].” Read the cards aloud.</p><h4>Tier 2-3 access</h4><p>Fewer: match 3 fourths = 0.75 only. Then 3 fifths, then 3 tenths.</p><h4>Watch for</h4><p>Matching 3 fifths to 0.3. Response: “3 fifths is 60 hundredths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 75}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 60}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 30}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build each fraction with 100 cubes: 3 fourths, 3 fifths, 3 tenths.</li><li>Count each part: 75, 60, 30.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 75}]\"></div><h5>Visual</h5><ol><li>Shade <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span>, <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span> and <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span> on 3 hundred squares.</li><li>Write the decimal under each: 0.75, 0.6, 0.3.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 75}]\"></div><h5>Teacher words</h5><p>“Make each one over 100. Then read the decimal.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 75}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.6&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.75&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: the decimal for 3/4, 3/5 and 3/10.",
+    "steps": [
+     "Make each one hundredths.",
+     "3/4 = 75 hundredths. 3/5 = 60 hundredths.",
+     "3/10 = 30 hundredths, which is 3 tenths.",
+     "So 3/4 = 0.75, 3/5 = 0.6 and 3/10 = 0.3."
+    ],
+    "why": "3 fourths is 75, 3 fifths is 60 and 3 tenths is 30 hundredths.",
+    "say": [
+     "Make hundredths first.",
+     "3/4 is 0.75.",
+     "3/5 is 0.6. 3/10 is 0.3."
+    ],
+    "answer": "3/4 = 0.75, 3/5 = 0.6 and 3/10 = 0.3.",
+    "note": "The decimals are 0.3, 0.6 and 0.75.",
+    "pic": {
+     "fp": "foilrf",
+     "make": [
+      [
+       "Take a hundred square. Fold it into 4 equal parts. Color 3 parts: 3/4. Count the squares.",
+       {
+        "k": "sq100",
+        "n": 75,
+        "names": [
+         "3/4"
+        ]
+       }
+      ],
+      [
+       "Take a new one. Make 5 equal parts. Color 3 parts: 3/5. Count the squares.",
+       {
+        "k": "sq100",
+        "n": [
+         75,
+         60
+        ],
+        "names": [
+         "3/4",
+         "3/5"
+        ]
+       }
+      ],
+      [
+       "Take a new one. Make 10 equal parts. Color 3 parts: 3/10. Count the squares.",
+       {
+        "k": "sq100",
+        "n": [
+         75,
+         60,
+         30
+        ],
+        "names": [
+         "3/4",
+         "3/5",
+         "3/10"
+        ]
+       }
+      ],
+      [
+       "Put the 3 decimal cards on the table. Match each card to a hundred square.",
+       [
+        {
+         "k": "sq100",
+         "n": [
+          75,
+          60,
+          30
+         ],
+         "names": [
+          "3/4",
+          "3/5",
+          "3/10"
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "0.3",
+          "0.6",
+          "0.75"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "3/4: cut 100 hundredths into 4 equal parts. Each part is 25 hundredths. Color 3 parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           25,
+           "25",
+           "o"
+          ],
+          "lab": "3/4",
+          "top": "100 hundredths",
+          "shade": 3
+         }
+        ]
+       }
+      ],
+      [
+       "3/5: cut 100 hundredths into 5 equal parts. Each part is 20 hundredths. Color 3 parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           25,
+           "25",
+           "o"
+          ],
+          "lab": "3/4",
+          "top": "100 hundredths",
+          "shade": 3
+         },
+         {
+          "n": [
+           5,
+           20,
+           "20",
+           "g"
+          ],
+          "lab": "3/5",
+          "shade": 3
+         }
+        ]
+       }
+      ],
+      [
+       "3/10: cut 100 hundredths into 10 equal parts. Each part is 10 hundredths. Color 3 parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           25,
+           "25",
+           "o"
+          ],
+          "lab": "3/4",
+          "top": "100 hundredths",
+          "shade": 3
+         },
+         {
+          "n": [
+           5,
+           20,
+           "20",
+           "g"
+          ],
+          "lab": "3/5",
+          "shade": 3
+         },
+         {
+          "n": [
+           10,
+           10,
+           "10",
+           "p"
+          ],
+          "lab": "3/10",
+          "shade": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Put the 3 decimals in a chart. How many hundredths are in each one? 3 tenths is 30 hundredths.",
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "rows": [
+         "0.3",
+         "0.6",
+         "0.75"
+        ],
+        "hl": [
+         "t",
+         "h"
+        ]
+       }
+      ],
+      [
+       "So write the decimal with the same number of hundredths for each fraction.",
+       {
+        "k": "eq",
+        "rows": [
+         "3/4 = 75 hundredths = ?",
+         "3/5 = 60 hundredths = ?",
+         "3/10 = 30 hundredths = ?"
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "0.75",
+     "0.6",
+     "0.3"
+    ],
+    "ask": "Match. Use each decimal once: 0.3, 0.6, 0.75. // 3/4 = [0.75] 3/5 = [0.6] 3/10 = [0.3]"
+   },
+   "g3": {
+    "say": "Change each fraction to hundredths first.",
+    "ask": "Which decimal matches each fraction?",
+    "right": "3/4 = 0.75, 3/5 = 0.6, 3/10 = 0.3",
+    "mistake": "Matches 3/5 with 0.3: copies the numerator."
+   },
+   "materials": "100 linking cubes"
+  }
+ ]
+}

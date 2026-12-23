@@ -383,5 +383,24 @@
    ]
   },
   "fill": ["31", "31"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many beads are yellow.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 71 and 34.",
+   "Draw a Take away bar. The whole is 71. One part is 34. The other part is the ? box.",
+   "Take the part from the whole: 71 − 34.",
+   "Exchange 1 ten for 10 ones first. Take away the ones. Then take away the tens.",
+   "So 71 − 34 = 37. 37 beads are yellow."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 34 + 37 = 71.",
+  "say": [
+   "A part is missing.",
+   "71 − 34 = 37.",
+   "37 beads are yellow."
+  ],
+  "answer": "71 − 34 = 37. 37 beads are yellow.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many beads are yellow.", "k", 26]}, {"k": "story", "nums": ["71", "34"], "q": "Find how many beads are yellow."}, {"k": "bar", "rows": [{"parts": [[34, "34", "r"], [37, "?", "o", "d"]], "top": "71"}]}, [{"k": "bar", "rows": [{"parts": [[34, "34", "r"], [37, "?", "o", "d"]], "top": "71"}]}, {"k": "eq", "rows": ["71 − 34 = ?"]}], {"k": "col", "op": "−", "rows": ["71", "34"], "ans": "?", "heads": true, "ex": {"1": "6", "0": "11"}}, [{"k": "bar", "rows": [{"parts": [[34, "34", "r"], [37, "?", "o", "d"]], "top": "71"}]}, {"k": "eq", "rows": ["71 − 34 = ?"]}]]
  }
 }

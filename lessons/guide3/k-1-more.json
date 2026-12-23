@@ -27,7 +27,7 @@
   {"n": 25, "say": "Let's find 1 more than 9.", "ask": "What is 1 more than 9?", "look_for": {"right": "10", "mistake": "Writes 8: hops back on the track, not forward."}},
   {"n": 26, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "8", "mistake": "Writes 10."}},
   {"n": 27, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "3", "mistake": "Writes 5."}},
-  {"n": 28, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "4", "mistake": "Writes 6."}},
+  {"n": 28, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "7", "mistake": "Writes 9."}},
   {"n": 29, "say": "The track goes backwards.", "ask": "Which number is 1 more than 8?", "look_for": {"right": "Color 9 (the track goes backwards).", "mistake": "Colors 7 (the box to the right)."}},
   {"n": 30, "say": "Let's find 1 more than 0.", "ask": "What is 1 more than 0?", "look_for": {"right": "1", "mistake": "Writes 0."}}
  ]}

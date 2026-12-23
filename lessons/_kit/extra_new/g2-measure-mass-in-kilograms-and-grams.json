@@ -1,0 +1,33 @@
+{
+ "id": "G2_Measure_mass_in_kilograms_and_grams",
+ "module": "g2_measure_mass_in_kilograms_and_grams",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the heavier mass.\", svg=weights([\"1 kg\", \"750 g\"]), work=choices([\"1 kg\", \"750 g\"]) + fr(\"1 kg = {B} g\"),\n             a=\"1 kg (1 kg = 1,000 g)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 750, &quot;b&quot;: 1000}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 750, &quot;b&quot;: 1000}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [1]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 750, &quot;b&quot;: 1000, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we compare masses.</p><h4>Teaching point</h4><p>1 kg = 1,000 g, and 1,000 g is more than 750 g.</p><h4>How to do it</h4><ol><li>Change 1 kg to 1,000 g.</li><li>Compare 1,000 and 750.</li><li>Circle 1 kg.</li></ol><h4>ELL access</h4><p>Students say: “1 kg is *1,000 g*. / 1,000 is greater than 750. | [1 kg] is heavier.”</p><h4>Tier 2-3 access</h4><p>Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 750.</p><h4>Watch for</h4><p>Circling 750 g (bigger number). Response: “Which unit is heavier?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 750, &quot;b&quot;: 1000}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [1, 2, 3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Hold a 1 kg bag in one hand and a 750 g packet in the other.</li><li>Put both on a balance.</li><li>Watch which side goes down.</li></ol><h5>Visual</h5><ol><li>Write 1 kg in grams.</li><li>Draw a bar for 1 kg and a bar for 750 g.</li><li>Compare the bars.</li></ol><h5>Teacher words</h5><p>“1 kg is 1,000 g, so it is heavier than 750 g.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;correct_when&quot;: &quot;Shows 1 kg (fingers or the 1 card): 1 kg (1 kg = 1,000 g)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 750, &quot;b&quot;: 1000}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which is heavier: 1 kg or 750 g?",
+    "steps": [
+     "1 kg = 1,000 g.",
+     "1,000 has more digits than 750, so 1,000 is greater.",
+     "So circle 1 kg. It is heavier."
+    ],
+    "why": "Use the same unit first. Then compare the numbers.",
+    "say": [
+     "1 kg is 1,000 g.",
+     "1,000 is greater than 750."
+    ],
+    "answer": "1 kg is heavier than 750 g."
+   },
+   "g3": {
+    "say": "Change 1 kg to grams, then compare.",
+    "ask": "Which mass is heavier?",
+    "right": "1 kg (1 kg = 1,000 g)",
+    "mistake": "Circles 750 g: thinks 750 is more than 1."
+   },
+   "materials": "1 balance scale per group, 1 bag (1 kg), 1 packet (750 g)"
+  }
+ ]
+}

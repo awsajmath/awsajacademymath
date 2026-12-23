@@ -483,5 +483,44 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-10": {
+  "goal": "We find: how many people can eat 1/4 cup from 4 cups.",
+  "steps": [
+   "Read the story two times. Circle 4 and 1/4.",
+   "Draw 4 bars: 1 bar for each cup.",
+   "Split each bar into 4 equal parts. Each part is 1/4 cup: 1 person.",
+   "How many fourths are in 4? That is 4 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 4 bars: 4 × 4.",
+   "So 4 × 4 = 16. 16 people can eat."
+  ],
+  "why": "Each cup has 4 fourths, and each part is 1 person. We count 4 groups of 4.",
+  "say": [
+   "1 cup feeds 4 people.",
+   "There are 4 cups: 4 × 4.",
+   "16 people can eat."
+  ],
+  "answer": "4 ÷ 1/4 = 16. There are 16 people.",
+  "keep": [1, 2, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"], [1, "16", "o"]]}]}, {"k": "eq", "rows": ["4 ÷ 1/4 = 16"]}]]
+ },
+ "youdo-11": {
+  "goal": "We find: 5 ÷ 1/4, then check.",
+  "steps": [
+   "Draw 5 bars. Each bar is 1 whole.",
+   "Split each bar into 4 equal parts. Each part is 1/4.",
+   "How many fourths are in 5? That is 5 ÷ 1/4.",
+   "Each bar has 4 fourths. There are 5 bars: 5 × 4.",
+   "Check with ×: that number × 1/4 makes 5 wholes.",
+   "So 5 ÷ 1/4 = 20. Check: 20 × 1/4 = 5."
+  ],
+  "why": "Each whole has 4 fourths, so we count 5 groups of 4.",
+  "say": [
+   "Each whole has 4 fourths.",
+   "5 wholes: 5 × 4 fourths."
+  ],
+  "answer": "5 ÷ 1/4 = 20. Check: 20 × 1/4 = 5.",
+  "keep": [0, 1, 2, 3, 4, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "2", "o"], [1, "3", "o"], [1, "4", "o"]]}, {"parts": [[1, "5", "o"], [1, "6", "o"], [1, "7", "o"], [1, "8", "o"]]}, {"parts": [[1, "9", "o"], [1, "10", "o"], [1, "11", "o"], [1, "12", "o"]]}, {"parts": [[1, "13", "o"], [1, "14", "o"], [1, "15", "o"], [1, "16", "o"]]}, {"parts": [[1, "17", "o"], [1, "18", "o"], [1, "19", "o"], [1, "20", "o"]]}]}],
+  "seePics": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["? × 1/4 = 5"]}], [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "lab": "1 whole"}]}, {"k": "eq", "rows": ["5 ÷ 1/4 = ?"]}]],
+  "ask": "Complete. Then check. // 5 ÷ 1/4 = [20], [20] × 1/4 = 5"
  }
 }

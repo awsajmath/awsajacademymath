@@ -1,0 +1,199 @@
+{
+ "id": "G1_Count_money_pounds_and_pence",
+ "module": "g1_count_money_pounds_and_pence",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says: “QR 10 and 25 dh is 35 dh.” True or false? Explain.\", svg=C(1000, 25, per=2),\n             work=TF + fr(\"I know because ___.\"), a=\"False. Riyals and dirhams are not the same. It is QR 10 and 25 dh.\",\n             notes=\"QR 10 is 10 riyals, a note. 25 dh is a coin. We cannot add 10 and 25 into one number.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10], &quot;coins&quot;: [25]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10], &quot;coins&quot;: [25]}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;QR 10&quot;, &quot;25 dh&quot;], &quot;groups&quot;: [&quot;riyals (notes)&quot;, &quot;dirhams (coins)&quot;], &quot;answers&quot;: [0, 1]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;QR-dh&quot;, &quot;rows&quot;: [10]}]\"></div><h4>Introduce</h4><p>In this problem we check Noor.</p><h4>Teaching point</h4><p>QR 10 and 25 dh are different units, so it is not 35 dh.</p><h4>How to do it</h4><ol><li>QR 10 is a note.</li><li>25 dh is a coin.</li><li>False.</li></ol><h4>ELL access</h4><p>Students say: “Riyals and dirhams / are *not the same*. | It is QR 10 / and 25 dh. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Act it out: hold a note in one hand, a coin in the other. Ask, are they the same?</p><h4>Watch for</h4><p>Saying true. Response: “Is QR 10 the same as 10 dh?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10], &quot;coins&quot;: [25]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Hold a QR 10 bill in one hand.</li><li>Hold a 25 dh coin in the other.</li><li>Sort them into 2 trays: QR and dh.</li></ol><h5>Visual</h5><ol><li>Draw 2 boxes: QR and dh.</li><li>Draw each piece in its box.</li><li>Write what is in each box.</li></ol><h5>Teacher words</h5><p>“Riyals and dirhams are different. QR 10 and 25 dh, not 35 dh.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. Riyals and dirhams are not the same. It is QR 10 and 25 dh.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10], &quot;coins&quot;: [25]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is QR 10 and 25 dh the same as 35 dh?",
+    "steps": [
+     "QR 10 is a note: 10 riyals.",
+     "25 dh is a coin: 25 dirhams.",
+     "Riyals and dirhams are not the same unit.",
+     "So circle False. It is QR 10 and 25 dh."
+    ],
+    "why": "A riyal is 100 dirhams, so QR 10 is much more than 10 dh.",
+    "say": [
+     "QR 10 is riyals.",
+     "25 dh is dirhams.",
+     "It is false."
+    ],
+    "answer": "False. Riyals and dirhams are not the same. It is QR 10 and 25 dh.",
+    "pic": {
+     "fp": "hyqw4y",
+     "make": [
+      [
+       "Take a QR 10 note and a 25 dh coin.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n10"
+           ]
+          ],
+          [
+           "mon",
+           [
+            "c25"
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put riyals on one side. Put dirhams on the other side.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n10"
+           ],
+           {
+            "lab": "riyals"
+           }
+          ],
+          [
+           "mon",
+           [
+            "c25"
+           ],
+           {
+            "lab": "dirhams"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 4 coins of 25 dh. They make just QR 1.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c25",
+           "c25"
+          ]
+         ],
+         [
+          "mon",
+          [
+           "n1"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the note. Point to the coin.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "The note is 10 riyals. The coin is 25 dirhams.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          79,
+          122,
+          "riyals",
+          "r",
+          20
+         ],
+         [
+          "t",
+          221,
+          122,
+          "dirhams",
+          "b",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         276,
+         138
+        ]
+       }
+      ],
+      [
+       "1 riyal is 100 dirhams. Is QR 10 more than 35 dh?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M1 12H157V98H1Z",
+           "b"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "QR 1 = 100 dh",
+          "QR 10 = ? dh"
+         ]
+        }
+       ]
+      ],
+      [
+       "So is it 35 dh? Circle True or False. Say why.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "ask": "Noor says: “QR 10 and 25 dh is 35 dh.” True or false? Explain. {True|*False} // I know because [riyals and dirhams are not the same]."
+   },
+   "g3": {
+    "say": "Look at the note and the coin.",
+    "ask": "Is QR 10 the same as 10 dh?",
+    "right": "False. Riyals and dirhams are not the same. It is QR 10 and 25 dh.",
+    "mistake": "Agrees with Noor that it is 35 dh."
+   },
+   "materials": "1 note and 1 coin, 2 trays"
+  }
+ ]
+}

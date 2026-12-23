@@ -1,0 +1,36 @@
+{
+ "id": "K_Missing_number_problems",
+ "module": "k_missing_number_problems",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Dana thinks of a number. Find the number.\", svg=think(\"Dana\", \"I add 4 to my number.|I get 7.\", w=460), work=eq(\"[] + 4 = 7\"), a=\"3. 3 + 4 = 7\", notes=\"The whole is 7. 4 is a part. Dana's number is the other part: 3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [&quot;?&quot;, 4], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we find Dana's number.</p><h4>Teaching point</h4><p>“I get 7” tells us the whole.</p><h4>How to do it</h4><ol><li>Dana gets 7: the whole.</li><li>4 is a part.</li><li>4 and ___ make 7: 3.</li><li>Dana's number is 3.</li></ol><h4>Teacher words</h4><p>“What is the whole? What part do we know?”</p><h4>ELL access</h4><p>Students say: “7 is the *whole*. / 4 is a part. | 4 and [3] make 7. / Dana's number is [3].”</p><h4>Tier 2-3 access</h4><p>Act it out: 7 counters, take away 4. Count the rest: that is Dana's number.</p><h4>Watch for</h4><p>Writing 11. Response: “Dana gets 7. Is 11 the whole?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [&quot;?&quot;, 4], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count 7 counters: Dana gets 7.</li><li>Take away the 4 Dana added.</li><li>Count the rest.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [4, 3], &quot;start&quot;: &quot;whole&quot;, &quot;hide&quot;: &quot;part&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 7 dots.</li><li>Cross out 4.</li><li>Count the rest.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 7, &quot;layout&quot;: &quot;line&quot;}]\"></div><h5>Teacher words</h5><p>“7 is the whole and 4 is a part, so Dana's number is 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [&quot;?&quot;, 4], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [3, 4], &quot;start&quot;: &quot;whole&quot;, &quot;hide&quot;: &quot;part&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [7], &quot;jumps&quot;: [[7, 6, &quot;&quot;], [6, 5, &quot;&quot;], [5, 4, &quot;&quot;], [4, 3, &quot;&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 3. 3 + 4 = 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [&quot;?&quot;, 4], &quot;answer&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: Dana's number. Dana adds 4 and gets 7.",
+    "steps": [
+     "Dana adds 4 and gets 7.",
+     "The whole is 7. One part is 4.",
+     "Count on from 4 to 7: 5, 6, 7.",
+     "That is 3.",
+     "So Dana's number is 3. 3 + 4 = 7."
+    ],
+    "why": "3 + 4 = 7.",
+    "say": [
+     "7 is the whole.",
+     "4 is a part.",
+     "Dana's number is 3."
+    ],
+    "answer": "Dana's number is 3."
+   },
+   "g3": {
+    "say": "Let's find Dana's number.",
+    "ask": "What is the number?",
+    "right": "3. 3 + 4 = 7",
+    "mistake": "Writes 11: adds 4 + 7."
+   },
+   "materials": "7 counters"
+  }
+ ]
+}

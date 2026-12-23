@@ -1,0 +1,214 @@
+{
+ "id": "G1_Subtract_two_2digit_not_across_10",
+ "module": "g1_subtract_two_2digit_not_across_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Khalid has 65 shells. Khalid gives Aisha 23 shells. How many does Khalid have now?\", svg=fit(to_chart([(6, 5)], s=14, cs=22, write=True), 300), work=eq(\"65 − 23 = {B}\"), a=\"65 − 23 = 42 shells\", notes=\"ASK: 'Does Khalid get more or fewer?' (fewer, Khalid gives some away). Make 65, cross out 3 ones then 2 tens: 42.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 65}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 65}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 65, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem Khalid gives away shells.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 65 and 23.</li><li>Draw a Take away bar.</li><li>Write 65 − 23 = ?</li><li>Solve: 65 − 23 = 42.</li><li>Check: 42 + 23 = 65.</li><li>Why? Point to the missing part.</li></ol><h4>Teaching point</h4><p>Giving away means subtract.</p><h4>Teacher words</h4><p>“Does Khalid have more or fewer now?”</p><h4>Students say</h4><p>“Gives away means subtract. 65 − 23 = 42. Khalid has 42 shells.”</p><h4>ELL access</h4><p>Students say: “*Gives away* / means subtract. | 65 − 23 = [42]. / Khalid has [42] shells.”</p><h4>Tier 2-3 access</h4><p>Smaller: Khalid has 5 and gives away 3. Then 65 and 23.</p><h4>Watch for</h4><p>Adding because two numbers are given (88). Response: “Khalid gives some away. More or fewer?”</p><h4>If stuck</h4><p>Act it out with real objects.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 65}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 65, &quot;b&quot;: 23}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build only 65: 6 rods and 5 cubes.</li><li>Take away 3 cubes.</li><li>Take away 2 rods.</li><li>Read what is left.</li></ol><h5>Visual</h5><ol><li>Point to 65 on the mat: 6 rods and 5 cubes.</li><li>Cross out 3 cubes, then 2 rods.</li><li>Count what is not crossed out.</li></ol><h5>Teacher words</h5><p>“Khalid gives 23 away, so Khalid has fewer. Take 23 from 65.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 65 \\u2212 23 with your number cards.&quot;, &quot;choices&quot;: [41, 42, 43], &quot;answer&quot;: 42, &quot;correct_when&quot;: &quot;Shows 42 after the steps: 65 \\u2212 23 = 42 shells&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 65}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many shells Khalid has now.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 65 and 23.",
+     "Draw a Take away bar. The whole is 65. 23 go away. The part that is left is the ? box.",
+     "Take the part from the whole: 65 − 23.",
+     "Take away the ones. Then take away the tens.",
+     "So 65 − 23 = 42. Khalid has 42 shells now."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 23 + 42 = 65.",
+    "say": [
+     "A part is missing.",
+     "65 − 23 = 42.",
+     "Khalid has 42 shells now."
+    ],
+    "answer": "65 − 23 = 42. Khalid has 42 shells.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           23,
+           "23",
+           "r"
+          ],
+          [
+           42,
+           "42",
+           "g"
+          ]
+         ],
+         "top": "65"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "65 − 23 = 42"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many shells Khalid has now.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "65",
+       "23"
+      ],
+      "q": "Find how many shells Khalid has now."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          23,
+          "23",
+          "r"
+         ],
+         [
+          42,
+          "?",
+          "o",
+          "d"
+         ]
+        ],
+        "top": "65"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           23,
+           "23",
+           "r"
+          ],
+          [
+           42,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "65"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "65 − 23 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "65",
+       "23"
+      ],
+      "ans": "?",
+      "heads": true,
+      "hi": [
+       0
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           23,
+           "23",
+           "r"
+          ],
+          [
+           42,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "65"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "65 − 23 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Khalid gives some away, so Khalid has fewer.",
+    "ask": "What is 5 − 3?",
+    "right": "65 − 23 = 42 shells",
+    "mistake": "Writes 88, adding."
+   },
+   "materials": "6 base 10 rods, 5 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Work out the missing part.\", svg=bar(86, [None, 35], [51, 35]), work=eq(\"86 − 35 = {B}\"), a=\"86 − 35 = 51\", notes=\"ASK: 'Is the whole missing or a part?' (a part). 'So add or subtract?' Ones first: 6 − 5 = 1. Tens: 8 − 3 = 5. 51.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 86, &quot;parts&quot;: [35, &quot;?&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 86, &quot;parts&quot;: [35, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[86, 51, &quot;\\u221235&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 86, &quot;b&quot;: 35, &quot;op&quot;: &quot;-&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find a missing part in a bar.</p><h4>How to do it</h4><ol><li>86 is the whole.</li><li>35 is a part.</li><li>86 − 35 = 51.</li></ol><h4>Teaching point</h4><p>Bar model: the whole on top, the parts below.</p><h4>Teacher words</h4><p>“Is the whole missing or a part?”</p><h4>ELL access</h4><p>Students say: “86 is the *whole*. / 35 is a part. / I subtract to find it. | 6 − 5 = 1. / 8 − 3 = 5. / 86 − 35 = [51].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 6 − 5 = 1 one is written. Student does the tens.</p><h4>Watch for</h4><p>Adding 86 + 35. Response: “86 is the whole. What is missing?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 6}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 86}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 86, &quot;b&quot;: 35}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 86, &quot;parts&quot;: [35, &quot;?&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build only 86: 8 rods and 6 cubes.</li><li>Take away 5 cubes.</li><li>Take away 3 rods.</li><li>Read what is left.</li></ol><h5>Visual</h5><ol><li>Sketch 86: 8 sticks and 6 dots.</li><li>Cross out 5 dots, then 3 sticks.</li><li>Count what is not crossed out.</li></ol><h5>Teacher words</h5><p>“86 is the whole bar. Take 35 away: the rest of the bar is the missing part.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 86 \\u2212 35 with your number cards.&quot;, &quot;choices&quot;: [50, 51, 52], &quot;answer&quot;: 51, &quot;correct_when&quot;: &quot;Shows 51 after the steps: 86 \\u2212 35 = 51&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 86, &quot;parts&quot;: [35, &quot;?&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing part, 86 − 35 = ?",
+    "steps": [
+     "86 is the whole. 35 is a part. Subtract.",
+     "Write 86 and 35 in a place value chart, ones under ones.",
+     "Ones: 6 − 5 = 1.",
+     "Tens: 8 − 3 = 5. That is 50.",
+     "So 86 − 35 = 51."
+    ],
+    "why": "We take ones from ones and tens from tens, so each place is right.",
+    "say": [
+     "A part is missing.",
+     "6 − 5 = 1.",
+     "8 − 3 = 5 tens.",
+     "86 − 35 = 51."
+    ],
+    "answer": "86 − 35 = 51."
+   },
+   "g3": {
+    "say": "The whole is on top. A part is missing, so subtract.",
+    "ask": "What is 86 − 35?",
+    "right": "86 − 35 = 51",
+    "mistake": "Writes 121, adding 86 and 35."
+   },
+   "materials": "8 base 10 rods, 6 base 10 unit cubes"
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "id": "K_Estimate_on_a_number_line_to_20",
+ "module": "k_estimate_on_a_number_line_to_20",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"The arrow is close to 15. What number could it be?\", svg=kline(10, 20, 5, label_list=[10, 15, 20], arrows=[(14, \"\")]),\n work=fr(\"It could be {B}.\"), a=\"about 14 (accept 13 or 14)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: [10, 15, 20]}]\"></div><h4>Introduce</h4><p>In this problem we estimate near 15.</p><h4>Teaching point</h4><p>The arrow is just before 15, so the number is a little less than 15: about 14.</p><h4>How to do it</h4><ol><li>Which number is it near? 15.</li><li>A little less than 15.</li><li>Write 14 (or 13).</li></ol><h4>Teacher words</h4><p>“Which number is the arrow near?”</p><h4>ELL access</h4><p>Students say: “The arrow is *near 15*. / A little less than 15. | It is about [14].”</p><h4>Tier 2-3 access</h4><p>Smaller: count back from 15: 14, 13. Then point at the arrow.</p><h4>Watch for</h4><p>Writing 15. Response: “Is the arrow on 15? A little less.”</p><h4>If stuck</h4><p>Reteach the prerequisite: closer on 0 to 10. Hop from 2 to each end: 2 hops to 0, 8 hops to 10. Fewer hops is closer.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 14}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: [10, 15, 20], &quot;marks&quot;: [14]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Slide 15 beads on a rekenrek.</li><li>Slide beads back 1 at a time, to just before 15.</li><li>Count the beads that are left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 15}]\"></div><h5>Visual</h5><ol><li>Point to 15 on the slide's line.</li><li>Point to the red arrow. It is just before 15.</li><li>Say a number just before 15.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: [10, 15, 20]}]\"></div><h5>Teacher words</h5><p>“Close to 15, a little less: about 14.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: [10, 15, 20]}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 15}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 15}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [13, 14, 15], &quot;answer&quot;: 14, &quot;correct_when&quot;: &quot;Shows the 14 card: about 14 (accept 13 or 14)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: [10, 15, 20]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a number the arrow could show.",
+    "steps": [
+     "The arrow is near 15.",
+     "It is just before 15.",
+     "So it could be 14."
+    ],
+    "why": "Just before 15 is a little less than 15.",
+    "say": [
+     "The arrow is near 15.",
+     "A little less."
+    ],
+    "answer": "It could be about 14 (13 or 14).",
+    "pic": {
+     "make": [
+      [
+       "Lay a 10 to 20 strip on the table.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 5,
+        "lab": [
+         10,
+         15,
+         20
+        ]
+       }
+      ],
+      [
+       "Put a counter where the arrow is.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 5,
+        "lab": [
+         10,
+         15,
+         20
+        ],
+        "pts": [
+         [
+          14,
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump from the counter to 15. Is it near?",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 5,
+        "lab": [
+         10,
+         15,
+         20
+        ],
+        "pts": [
+         [
+          14
+         ]
+        ],
+        "jumps": [
+         [
+          14,
+          15,
+          ""
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          255.3,
+          8,
+          47,
+          56
+         ]
+        ]
+       }
+      ],
+      [
+       "Is it near 10, near 15 or near 20?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4.0,
+          84,
+          60,
+          48
+         ],
+         [
+          "ring",
+          310,
+          84,
+          60,
+          48
+         ],
+         [
+          "ring",
+          616.0,
+          84,
+          60,
+          48
+         ]
+        ]
+       }
+      ],
+      [
+       "It is near 15. Is it before or after 15?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          255.3,
+          8,
+          47,
+          56
+         ],
+         [
+          "ring",
+          310,
+          84,
+          60,
+          48
+         ]
+        ]
+       }
+      ],
+      [
+       "So write a number the arrow could show.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "fp": "k0ogpt"
+    }
+   },
+   "g3": {
+    "say": "Let's estimate near 15.",
+    "ask": "What number could it be?",
+    "right": "about 14 (accept 13 or 14)",
+    "mistake": "Writes 15: says the number on the line, not a number before it."
+   },
+   "materials": "1 rekenrek"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(wide=True, prompt=\"Amna says: “The arrow shows 15.” Circle True or False.\", svg=kline(10, 20, 10, label_list=[10, 20], arrows=[(17, \"\")]),\n work=TF, a=\"False. 15 is halfway. The arrow is after halfway: about 17.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [15]}]\"></div><h4>Introduce</h4><p>In this problem we check Amna.</p><h4>Teaching point</h4><p>15 is halfway. The arrow is after halfway, so it is more than 15: about 17.</p><h4>How to do it</h4><ol><li>Find halfway in your head: 15.</li><li>Is the arrow there?</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Where is 15? Is the arrow there?”</p><h4>ELL access</h4><p>Students say: “15 is *halfway*. / The arrow is after halfway. | It is [false]. / It is about [17].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 15 is marked. Ask, is the arrow on 15?</p><h4>Watch for</h4><p>Circling True. Response: “Where is 15? Is the arrow there?”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [15, 17]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a printed 10 to 20 paper strip.</li><li>Fold it in half. The fold is 15.</li><li>Put a counter where the slide arrow is.</li><li>Compare the counter to the fold.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;folds&quot;: [&quot;half&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the middle of the slide's line: 15.</li><li>Point to the red arrow.</li><li>Check if the arrow is on 15.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [15]}]\"></div><h5>Teacher words</h5><p>“The arrow is after 15, so it is more: about 17.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [15]}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;, &quot;n&quot;: 15}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 15}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Amna right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. 15 is halfway. The arrow is after halfway: about 17.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [15]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does the arrow show 15?",
+    "steps": [
+     "Halfway is 15.",
+     "The arrow is after halfway.",
+     "So circle False. It is about 17."
+    ],
+    "why": "15 is halfway, but the arrow is to the right of halfway.",
+    "say": [
+     "15 is halfway.",
+     "The arrow is after.",
+     "Circle False."
+    ],
+    "answer": "Circle False. It is about 17.",
+    "pic": {
+     "make": [
+      [
+       "Take a paper strip from 10 to 20.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 10,
+        "lab": "ends"
+       }
+      ],
+      [
+       "Fold it in half. The fold is 15.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 5,
+        "lab": [
+         10,
+         15,
+         20
+        ],
+        "half": 15
+       }
+      ],
+      [
+       "Put a counter where the arrow is.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 20,
+        "step": 5,
+        "lab": [
+         10,
+         15,
+         20
+        ],
+        "half": 15,
+        "pts": [
+         [
+          17
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the arrow. Amna says it shows 15.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          438.9,
+          8,
+          47,
+          56
+         ]
+        ]
+       }
+      ],
+      [
+       "Halfway is 15. Mark it on the line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          340,
+          40,
+          340,
+          88,
+          "b"
+         ],
+         [
+          "t",
+          340,
+          109.8,
+          "15",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 15. Look at the arrow. Same place?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          340,
+          40,
+          340,
+          88,
+          "b"
+         ],
+         [
+          "t",
+          340,
+          109.8,
+          "15",
+          "b",
+          34
+         ],
+         [
+          "ring",
+          438.9,
+          8,
+          47,
+          56
+         ],
+         [
+          "ring",
+          314,
+          36,
+          52,
+          92
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           340,
+           40,
+           340,
+           88,
+           "b"
+          ],
+          [
+           "t",
+           340,
+           109.8,
+           "15",
+           "b",
+           34
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1p0f0tz"
+    }
+   },
+   "g3": {
+    "say": "Now try this one on your own.",
+    "ask": "Is Amna right?",
+    "right": "False. 15 is halfway. The arrow is after halfway: about 17.",
+    "mistake": "Guesses without looking at the picture."
+   },
+   "materials": "1 paper strip, 1 counter"
+  }
+ ]
+}

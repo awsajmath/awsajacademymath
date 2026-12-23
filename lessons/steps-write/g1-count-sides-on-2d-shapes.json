@@ -513,5 +513,24 @@
     ["So circle the letter of the line that bends.", {"k": "own", "crop": [-4, 0, 248, 166]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Yousef right that it is a rectangle?",
+  "steps": [
+   "Put a dot at one corner.",
+   "Count each side until you are back at the dot: 5.",
+   "A rectangle has just 4 sides.",
+   "A shape with 5 sides is a pentagon.",
+   "So circle No. It has 5 sides. It is a pentagon."
+  ],
+  "why": "It has 5 sides, so it is a pentagon, even if it looks like a rectangle.",
+  "say": [
+   "I count, I do not guess.",
+   "It has 5 sides.",
+   "It is a pentagon."
+  ],
+  "answer": "No, it is not a rectangle: it has 5 sides, so it is a pentagon.",
+  "ask": "Yousef says it is a rectangle. Circle Yes or No. {Yes|*No} // It has [5] sides. It is a [pentagon].",
+  "pic": {"fp": "vofofd", "first": true, "make": [["Make the shape with straws. Use 1 straw for each side.", {"k": "own", "crop": [-16, -16, 278, 194]}], ["Touch each straw and count.", {"k": "own", "marks": [["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "?", "o", 22], ["t", 109, 162, "?", "o", 22], ["t", 0, 81, "?", "o", 22]], "crop": [-16, -16, 278, 194]}], ["Now make a rectangle with straws. Count its sides.", [{"k": "own", "crop": [-16, -16, 278, 194], "h": 170}, {"k": "gk", "p": [["sh", "rectangle", {"n": 1, "z": 150, "c": "m"}]]}]]], "see": [["Look at the shape. One corner is cut off.", {"k": "own", "marks": [["ring", 186, 96, 56, 60]], "crop": [-16, -16, 278, 194]}], ["Put a dot at one corner. Start there.", {"k": "own", "marks": [["dot", 18, 18, "g"]], "crop": [-16, -16, 278, 194]}], ["Go along each side and count. Stop at the dot.", {"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "?", "o", 22], ["t", 109, 162, "?", "o", 22], ["t", 0, 81, "?", "o", 22]], "crop": [-16, -16, 278, 194]}], ["A rectangle has 4 sides. Compare it with the shape.", [{"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "?", "o", 22], ["t", 109, 162, "?", "o", 22], ["t", 0, 81, "?", "o", 22]], "crop": [-16, -16, 278, 194], "h": 170}, {"k": "gk", "p": [["sh", "rectangle", {"n": 1, "z": 150, "c": "m"}]]}]], ["So is it a rectangle? Circle Yes or No. Write how many sides.", [{"k": "own", "marks": [["dot", 18, 18, "g"]], "crop": [-16, -16, 278, 194], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "It has [?] sides.", 30]]}]]], "write": [{"k": "own", "marks": [["dot", 18, 18, "g"]], "crop": [-16, -16, 278, 194]}, {"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26]], "crop": [-16, -16, 278, 194]}, [{"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26]], "crop": [-16, -16, 278, 194], "h": 180}, {"k": "gk", "p": [["sh", "rectangle", {"n": 1, "z": 150, "c": "m"}]]}], {"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26], ["t", 115, 81, "5 sides: pentagon", "b", 30]], "crop": [-16, -16, 278, 194]}, [{"k": "own", "marks": [["dot", 18, 18, "g"], ["t", 123, 0, "1", "b", 26], ["t", 246, 67, "2", "b", 26], ["t", 226, 144, "3", "b", 26], ["t", 109, 162, "4", "b", 26], ["t", 0, 81, "5", "b", 26]], "crop": [-16, -16, 278, 194], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "{b:5} sides: {b:pentagon}", 30]]}]]}
  }
 }

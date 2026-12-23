@@ -387,5 +387,23 @@
    "It is sharing."
   ],
   "answer": "There are 5 in each group. It is sharing."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 × 10 = ? and 20 ÷ 2 = ?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count 1 row: 10.",
+   "Count in 10s, 2 times: 10, 20.",
+   "20 in 2 rows is 10 in each row.",
+   "So 2 × 10 = 20 and 20 ÷ 2 = 10."
+  ],
+  "why": "2 rows of 10 make 20, so 20 in 2 rows is 10 each.",
+  "say": [
+   "2 rows of 10.",
+   "Count in 10s: 10, 20.",
+   "2 × 10 = 20.",
+   "So 20 ÷ 2 = 10."
+  ],
+  "answer": "2 × 10 = 20 and 20 ÷ 2 = 10."
  }
 }

@@ -1,0 +1,411 @@
+{
+ "id": "G2_Divide_2digit_by_1digit_with_remainders",
+ "module": "g2_divide_2digit_by_1digit_with_remainders",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"We divide by 5. Circle the remainder that is not possible.\", work=mc([\"4\", \"7\", \"2\"]),\n a=\"b) 7 (7 is more than 5: it makes another group)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 1, &quot;each&quot;: 5, &quot;total&quot;: 7, &quot;remainder&quot;: 2}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 10}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 1, &quot;each&quot;: 5, &quot;total&quot;: 7, &quot;remainder&quot;: 2}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 10}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 7, &quot;each&quot;: 5, &quot;mode&quot;: &quot;group&quot;, &quot;answer&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we find the remainder that is not possible.</p><h4>Teaching point</h4><p>When we divide by 5, a remainder of 7 makes another group of 5. Remainders are 0, 1, 2, 3 or 4.</p><h4>How to do it</h4><ol><li>Test each: can it make a group of 5?</li><li>7 can.</li><li>Circle b).</li></ol><h4>ELL access</h4><p>Students say: “The *remainder* is / less than 5. | [7] makes another group. / I circle [b].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only a) 4 and b) 7. Ask, which can make a group of 5?</p><h4>Watch for</h4><p>Circling 4. Response: “Can 4 make a group of 5?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 1, &quot;each&quot;: 5, &quot;total&quot;: 7, &quot;remainder&quot;: 2}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 4, 7 and 2 counters.</li><li>Try to fill a cup of 5 with each.</li><li>Find the one that fills a cup.</li></ol><h5>Visual</h5><ol><li>Draw 4, 7 and 2 dots.</li><li>Try to circle a group of 5 in each.</li><li>Find the one that makes a group of 5.</li></ol><h5>Teacher words</h5><p>“When we divide by 5, the remainder is 0, 1, 2, 3 or 4.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right answer.&quot;, &quot;choices&quot;: [4, 7, 2], &quot;answer&quot;: 7, &quot;correct_when&quot;: &quot;Points to or taps 7: b) 7 (7 is more than 5: it makes another group)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 1, &quot;each&quot;: 5, &quot;total&quot;: 7, &quot;remainder&quot;: 2}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the remainder that is not possible when we divide by 5.",
+    "steps": [
+     "A remainder must be less than 5.",
+     "a) 4 is less than 5. Possible.",
+     "b) 7 is more than 5. It makes 1 more group.",
+     "c) 2 is less than 5. Possible.",
+     "So circle b) 7."
+    ],
+    "why": "7 left makes 1 more group of 5, with 2 left.",
+    "say": [
+     "Left over: less than 5.",
+     "4 and 2 are possible.",
+     "7 is not possible."
+    ],
+    "answer": "b) 7 is not possible.",
+    "ask": "We divide by 5. Circle the remainder that is not possible. {a) 4|*b) 7|c) 2}",
+    "pic": {
+     "fp": "13xqeko",
+     "first": true,
+     "make": [
+      [
+       "Put down 4 counters. Can you make a group of 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "per": 5
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put down 7 counters. Can you make a group of 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            7,
+            "r"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Put down 2 counters. Can you make a group of 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            2,
+            "r"
+           ]
+          ],
+          {
+           "per": 5
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "We make groups of 5. Leftover ones are too few for a group.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          1,
+          5,
+          {
+           "k": "ring",
+           "lab": "1 group"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at a) 4. Is it less than 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "a) 4",
+            "now"
+           ],
+           "b) 7",
+           "c) 2"
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "per": 5
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at b) 7. Is it less than 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "a) 4",
+           [
+            "b) 7",
+            "now"
+           ],
+           "c) 2"
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            7,
+            "r"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at c) 2. Is it less than 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "a) 4",
+           "b) 7",
+           [
+            "c) 2",
+            "now"
+           ]
+          ],
+          {}
+         ],
+         [
+          "cu",
+          [
+           [
+            2,
+            "r"
+           ]
+          ],
+          {
+           "per": 5
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the one that still has a group of 5 in it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "a) 4",
+           "b) 7",
+           "c) 2"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         1,
+         5,
+         {
+          "k": "ring",
+          "lab": "1 group"
+         }
+        ],
+        [
+         "eq",
+         "remainder < 5",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "a) 4",
+           "now"
+          ],
+          "b) 7",
+          "c) 2"
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ]
+         ],
+         {
+          "per": 5
+         }
+        ],
+        [
+         "eq",
+         "4 < 5",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "a) 4",
+          [
+           "b) 7",
+           "now"
+          ],
+          "c) 2"
+         ],
+         {}
+        ],
+        [
+         "row",
+         [
+          "grp",
+          1,
+          5,
+          {
+           "k": "ring"
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            2,
+            "r"
+           ]
+          ],
+          {
+           "per": 5
+          }
+         ],
+         {
+          "gap": 30
+         }
+        ],
+        [
+         "eq",
+         "7 > 5",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "a) 4",
+          "b) 7",
+          [
+           "c) 2",
+           "now"
+          ]
+         ],
+         {}
+        ],
+        [
+         "cu",
+         [
+          [
+           2,
+           "r"
+          ]
+         ],
+         {
+          "per": 5
+         }
+        ],
+        [
+         "eq",
+         "2 < 5",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "a) 4",
+          [
+           "b) 7",
+           "now"
+          ],
+          "c) 2"
+         ],
+         {}
+        ],
+        [
+         "row",
+         [
+          "grp",
+          1,
+          5,
+          {
+           "k": "ring"
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            2,
+            "r"
+           ]
+          ],
+          {
+           "per": 5
+          }
+         ],
+         {
+          "gap": 30
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "The remainder must be less than 5.",
+    "ask": "Which remainder is not possible?",
+    "right": "b) 7 (7 is more than 5: it makes another group)",
+    "mistake": "Circles 4: thinks 4 is too big, but 4 is less than 5."
+   },
+   "materials": "7 counters, 1 cup"
+  }
+ ]
+}

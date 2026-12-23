@@ -678,5 +678,45 @@
   ],
   "answer": "Other number = 2,600. Difference = 1,700.",
   "keep": [{"k": "story", "nums": ["total 3,500", "one number 900"], "q": "What is the difference between the numbers?"}, {"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "?", "g"]], "top": "3,500"}]}, [{"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "2,600", "g"]], "top": "3,500"}]}, {"k": "eq", "rows": ["3,500 − 900 = 2,600"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "1,700", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = 1,700"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many more adults than children.",
+  "steps": [
+   "Find the children first. Take the adults away from all the people.",
+   "16,700 − 9,080 = 7,620. There are 7,620 children.",
+   "Now compare adults and children.",
+   "So 9,080 − 7,620 = 1,460. There are 1,460 more adults."
+  ],
+  "why": "The number of children is hidden. We need it before we can compare.",
+  "say": [
+   "First I find the children.",
+   "Then I find the gap.",
+   "1,460 more adults."
+  ],
+  "answer": "There are 7,620 children. There are 1,460 more adults than children.",
+  "pic": {"fp": "dvdufc", "make": [["Cut a paper strip for all the people: 16,700. Mark the adults: 9,080.", {"k": "bar", "rows": [{"parts": [[9080, "9,080", "b"], [7620, "?", "g"]], "top": "16,700"}]}], ["Cut the strip at the mark. The rest is the children. 16,700 − 9,080 = ?", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[9080, "9,080", "b"]]}, {"lab": "Children", "parts": [[7620, "?", "g"]]}]}], ["16,700 − 9,080 = 7,620. Write 7,620 on the children strip.", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[9080, "9,080", "b"]]}, {"lab": "Children", "parts": [[7620, "7,620", "g"]]}]}], ["The 2 strips start at the same place. How long is the gap?", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[9080, "9,080", "b"]]}, {"lab": "Children", "parts": [[7620, "7,620", "g"], [1460, "?", "w", "d"]]}]}]], "see": [["Read the story two times. Circle 16,700 people and 9,080 adults.", {"k": "own", "marks": []}], ["The 2 bars together are 16,700 people. The rest are children. 16,700 − 9,080 = ?", {"k": "own", "marks": [["path", "M120,76 L348.6,76 L348.6,132 L120,132 Z", "r"]]}], ["16,700 − 9,080 = 7,620. There are 7,620 children.", {"k": "own", "marks": [["fill", 121.5, 77.5, 225.6, 53, "w"], ["fill", 121.5, 77.5, 225.6, 53, "g"], ["t", 234.3, 104.0, "7,620", "b", 30], ["path", "M120,76 L348.6,76 L348.6,132 L120,132 Z", "r"]]}], ["How many more adults? Look at the gap between the 2 bars.", {"k": "own", "marks": [["fill", 121.5, 77.5, 225.6, 53, "w"], ["fill", 121.5, 77.5, 225.6, 53, "g"], ["t", 234.3, 104.0, "7,620", "b", 30], ["path", "M348.6,76 L392.4,76 L392.4,132 L348.6,132 Z", "r"], ["t", 370.5, 104, "?", "r", 28]]}], ["So take 7,620 away from 9,080. Write how many more adults.", [{"k": "own", "marks": [["fill", 121.5, 77.5, 225.6, 53, "w"], ["fill", 121.5, 77.5, 225.6, 53, "g"], ["t", 234.3, 104.0, "7,620", "b", 30], ["path", "M348.6,76 L392.4,76 L392.4,132 L348.6,132 Z", "r"], ["t", 370.5, 104, "?", "r", 28]], "h": 170}, {"k": "eq", "rows": ["9,080 − 7,620 = ?"]}]]]},
+  "fill": [
+   "7,620",
+   "1,460",
+   "1,460"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: are there 800 girls and 860 boys?",
+  "steps": [
+   "Check Sara: 800 + 860 = 1,660. There are only 1,600 children.",
+   "Take off the extra 60: 1,600 − 60 = 1,540.",
+   "Now the 2 bars are equal. Share 1,540 into 2.",
+   "Girls: 1,540 ÷ 2 = 770.",
+   "So the boys are 770 + 60 = 830. Circle False: 770 girls and 830 boys."
+  ],
+  "why": "Two things must be right: the total is 1,600 and the boys are 60 more.",
+  "say": [
+   "800 and 860 make 1,660.",
+   "That is too many. False.",
+   "770 girls and 830 boys."
+  ],
+  "answer": "False. 800 + 860 = 1,660, not 1,600. There are 770 girls and 830 boys.",
+  "pic": {"fp": "1qoucu5", "make": [["Make 2 equal paper strips for girls and boys. Add a strip of 60 to the boys.", {"k": "bar", "rows": [{"lab": "Girls", "parts": [[770, "?", "b"]]}, {"lab": "Boys", "parts": [[770, "?", "g"], [60, "60", "y"]]}]}], ["All together it is 1,600. Take the 60 strip away. 1,600 − 60 = ?", {"k": "bar", "rows": [{"lab": "Girls", "parts": [[770, "?", "b"]]}, {"lab": "Boys", "parts": [[770, "?", "g"], [60, "60", "y", "x"]]}]}], ["1,600 − 60 = 1,540. The 2 equal strips together are 1,540.", {"k": "bar", "rows": [{"parts": [[770, "?", "b"], [770, "?", "g"]], "top": "1,540"}]}], ["Now try Sara's numbers. Put 800 and 860 under a strip of 1,600. Do they fit?", {"k": "bar", "rows": [{"lab": "All", "parts": [[1600, "1,600", "n"]]}, {"lab": "Sara", "parts": [[800, "800", "b"], [860, "860", "g"]]}]}]], "see": [["Read the story two times. Circle 1,600 children and 60 more boys.", {"k": "own", "marks": []}], ["Check Sara first. 800 + 860 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Sara", "parts": [[800, "800", "b"], [860, "860", "g"]], "top": "?"}]}]], ["800 + 860 = 1,660. Are there 1,660 children in the story?", [{"k": "own", "marks": [["ring", 404, 48, 96, 42]], "h": 150}, {"k": "bar", "rows": [{"lab": "Sara", "parts": [[800, "800", "b"], [860, "860", "g"]], "top": "1,660"}]}]], ["Now find the real numbers. Take the extra 60 off. 1,600 − 60 = ?", {"k": "own", "marks": [["x", 321, 74, 40, 54]]}], ["1,600 − 60 = 1,540. The 2 equal bars together are 1,540.", [{"k": "own", "marks": [["x", 321, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[770, "?", "b"], [770, "?", "g"]], "top": "1,540"}]}]], ["So share 1,540 into 2 for the girls. Add 60 for the boys. Circle True or False.", [{"k": "own", "marks": [["x", 321, 74, 40, 54]], "h": 150}, {"k": "eq", "rows": ["Girls: 1,540 ÷ 2 = ?", "Boys: ? + 60 = ?", "True or False"], "size": 28}]]], "write": [[{"k": "own", "marks": [["ring", 404, 48, 96, 42]], "h": 150}, {"k": "bar", "rows": [{"lab": "Sara", "parts": [[800, "800", "b"], [860, "860", "g"]], "top": "1,660"}]}], [{"k": "own", "marks": [["x", 321, 74, 40, 54]]}, {"k": "eq", "rows": ["1,600 − 60 = 1,540"], "size": 28}], [{"k": "own", "marks": [["x", 321, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[770, "?", "b"], [770, "?", "g"]], "top": "1,540"}]}], [{"k": "own", "marks": [["x", 321, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[770, "770", "b"], [770, "770", "g"]], "top": "1,540"}]}], [{"k": "bar", "rows": [{"lab": "Girls", "parts": [[770, "770", "b"]]}, {"lab": "Boys", "parts": [[770, "770", "g"], [60, "60", "y"]]}]}, {"k": "eq", "rows": ["Boys: 770 + 60 = 830", "All: 770 + 830 = 1,600"], "size": 28}, {"k": "gk", "p": [["opt", ["True", "False"], {}]]}]]}
  }
 }

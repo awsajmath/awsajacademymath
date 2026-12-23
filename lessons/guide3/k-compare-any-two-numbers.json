@@ -21,7 +21,7 @@
   {"n": 19, "say": "Say the tens out loud.", "ask": "What is your answer?", "look_for": {"right": "100 > 99 · 43 > 34", "mistake": "Writing 100 &lt; 99."}},
   {"n": 20, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 30 < 60 · 2: 37 < 52 · 3: 62 · 4: 48 < 84 · 90 > 89 · 5: 100 > 99 · 43 > 34", "mistake": "2: writes 48 > 84: looks at the ones first."}},
   {"n": 21, "say": "Show me what you learned today.", "ask": "Which sign: <, > or =?", "look_for": {"right": "9 tens > 2 tens · 70 < 80", "mistake": "Writes 70 > 80: turns the sign the wrong way."}},
-  {"n": 22, "say": "Let's choose the true sentence.", "ask": "Which is true?", "look_for": {"right": "b) 51 > 24", "mistake": "Circles a): reads < as greater than."}},
+  {"n": 22, "say": "Let's choose the true sentence.", "ask": "Which is true?", "look_for": {"right": "c) 29 < 73", "mistake": "Circles a): sees that 9 is greater than 3."}},
   {"n": 23, "say": "Let's circle the numbers greater than 45.", "ask": "Which numbers are greater than 45?", "look_for": {"right": "54 and 47", "mistake": "Circles only 54: misses 47."}},
   {"n": 24, "say": "Let's make a number with the cards 2 and 6.", "ask": "What goes in the box?", "look_for": {"right": "62", "mistake": "Writes 26: does not check it is greater than 50."}},
   {"n": 25, "say": "Let's find a number between 48 and 61.", "ask": "What goes in the box?", "look_for": {"right": "Any number from 49 to 60", "mistake": "Writes 61: forgets it must be less than 61."}},

@@ -1,0 +1,674 @@
+{
+ "id": "G4_Percentages_as_fractions",
+ "module": "g4_percentages_as_fractions",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Order from smallest to greatest. Change each to a percent first.\", svg=pcards([(64, 100), \"58%\", (6, 10), \"67%\"], w=130, h=100, fs=44, gap=24),\n             work=fr(\"{B}, {B}, {B}, {B}\"), a=\"58%, 6/10 (60%), 64/100 (64%), 67%.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 64}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 58}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 60}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 67}]\"></div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 64}]\"></div><h4>Introduce</h4><p>In this problem we order percents and fractions.</p><h4>Teaching point</h4><p>Change all to percents: 64%, 58%, 60%, 67%. Then order.</p><h4>How to do it</h4><p>1. Write each as a percent. 2. Order the percents.</p><h4>ELL access</h4><p>Students say: “I change each / to a *percent* first. / 6 tenths is 60%. | [58%], [6 tenths], / [64 hundredths], [67%].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 6 tenths = 60% and 64 hundredths = 64% are written. Student orders 4 percents.</p><h4>Watch for</h4><p>Putting 6 tenths first (6 looks small). Response: “6 tenths is 60%.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 55, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;marks&quot;: [58, 60, 64, 67]}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 60}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Shade each card on a hundred square: 64, 58, 60, 67.</li><li>Line the squares up from least to most shaded.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 60}]\"></div><h5>Visual</h5><ol><li>Number line 55% to 70%: mark each card.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 55, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;marks&quot;: [58, 60, 64, 67]}]\"></div><h5>Teacher words</h5><p>“Change every card to a percent, then order.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 64}, {&quot;k&quot;: &quot;percentgrid&quot;, &quot;shaded&quot;: 64}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 58}]\" data-meta=\"{&quot;percentgrid&quot;: {&quot;name&quot;: &quot;Percent grid&quot;, &quot;why&quot;: &quot;A 100 grid read as percent, fraction and decimal at once.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: the numbers in order, smallest first.",
+    "steps": [
+     "58% and 67% are percents already.",
+     "6/10 = 60/100 = 60%.",
+     "64/100 = 64%.",
+     "64% is after 60% and before 67% on the line.",
+     "So the order is 58%, 6/10, 64/100, 67%."
+    ],
+    "why": "As percents they are 58%, 60%, 64% and 67%.",
+    "say": [
+     "Change to percents.",
+     "Then order them."
+    ],
+    "answer": "The order is 58%, 6/10, 64/100, 67%.",
+    "note": "The numbers are only in the picture; they are taken from the guide and key (64/100, 58%, 6/10, 67%).",
+    "pic": {
+     "fp": "12dklkv",
+     "make": [
+      [
+       "Take 4 hundred squares. Color 64/100: 64 squares. Color 58%: 58 squares.",
+       {
+        "k": "sq100",
+        "n": [
+         64,
+         58,
+         0,
+         0
+        ],
+        "names": [
+         "64/100",
+         "58%",
+         "6/10",
+         "67%"
+        ]
+       }
+      ],
+      [
+       "1/10 is 1 column. Color 6 columns for 6/10. How many squares is this?",
+       {
+        "k": "sq100",
+        "n": [
+         64,
+         58,
+         60,
+         0
+        ],
+        "names": [
+         "64/100",
+         "58%",
+         "6/10 = ?%",
+         "67%"
+        ]
+       }
+      ],
+      [
+       "6 columns are 60 squares. 6/10 = 60%.",
+       {
+        "k": "sq100",
+        "n": [
+         64,
+         58,
+         60,
+         0
+        ],
+        "names": [
+         "64/100",
+         "58%",
+         "6/10 = 60%",
+         "67%"
+        ]
+       }
+      ],
+      [
+       "Color 67% too. Then put the squares in order, least color first.",
+       {
+        "k": "sq100",
+        "n": [
+         64,
+         58,
+         60,
+         67
+        ],
+        "names": [
+         "64/100",
+         "58%",
+         "6/10",
+         "67%"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 4 cards. 58% and 67% are percents already.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          158,
+          4,
+          130,
+          100
+         ],
+         [
+          "ring",
+          466,
+          4,
+          130,
+          100
+         ]
+        ],
+        "crop": [
+         0,
+         -2,
+         600,
+         112
+        ]
+       }
+      ],
+      [
+       "Look at 6/10. How many hundredths is it?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           312,
+           4,
+           130,
+           100
+          ]
+         ],
+         "h": 130,
+         "crop": [
+          0,
+          -2,
+          600,
+          112
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6/10 = ?/100 = ?%"
+         ]
+        }
+       ]
+      ],
+      [
+       "6/10 = 60/100 = 60%. Put it on the line.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           312,
+           4,
+           130,
+           100
+          ],
+          [
+           "t",
+           377,
+           128,
+           "= 60%",
+           "g",
+           28
+          ]
+         ],
+         "h": 165,
+         "crop": [
+          0,
+          -2,
+          600,
+          150
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 55,
+         "hi": 70,
+         "step": 1,
+         "lab": [
+          55,
+          70
+         ],
+         "u": "%",
+         "pts": [
+          [
+           58,
+           "58%",
+           "o"
+          ],
+          [
+           60,
+           "60%",
+           "g"
+          ],
+          [
+           67,
+           "67%",
+           "o"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 64/100. Percent means out of 100. 64/100 = ?%",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           4,
+           4,
+           130,
+           100
+          ],
+          [
+           "t",
+           377,
+           128,
+           "= 60%",
+           "g",
+           28
+          ]
+         ],
+         "h": 165,
+         "crop": [
+          0,
+          -2,
+          600,
+          150
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 55,
+         "hi": 70,
+         "step": 1,
+         "lab": [
+          55,
+          70
+         ],
+         "u": "%",
+         "pts": [
+          [
+           58,
+           "58%",
+           "o"
+          ],
+          [
+           60,
+           "60%",
+           "g"
+          ],
+          [
+           67,
+           "67%",
+           "o"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "64/100 = 64%. Is it before 67% or after 67%?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           4,
+           4,
+           130,
+           100
+          ],
+          [
+           "t",
+           377,
+           128,
+           "= 60%",
+           "g",
+           28
+          ],
+          [
+           "t",
+           69,
+           128,
+           "= 64%",
+           "b",
+           28
+          ]
+         ],
+         "h": 165,
+         "crop": [
+          0,
+          -2,
+          600,
+          150
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 55,
+         "hi": 70,
+         "step": 1,
+         "lab": [
+          55,
+          70
+         ],
+         "u": "%",
+         "pts": [
+          [
+           58,
+           "58%",
+           "o"
+          ],
+          [
+           60,
+           "60%",
+           "g"
+          ],
+          [
+           67,
+           "67%",
+           "o"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So put 64% on the line too. Write the 4 cards from left to right.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           377,
+           128,
+           "= 60%",
+           "g",
+           28
+          ],
+          [
+           "t",
+           69,
+           128,
+           "= 64%",
+           "b",
+           28
+          ]
+         ],
+         "h": 165,
+         "crop": [
+          0,
+          -2,
+          600,
+          150
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 55,
+         "hi": 70,
+         "step": 1,
+         "lab": [
+          55,
+          70
+         ],
+         "u": "%",
+         "pts": [
+          [
+           58,
+           "58%",
+           "o"
+          ],
+          [
+           60,
+           "60%",
+           "g"
+          ],
+          [
+           67,
+           "67%",
+           "o"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "w": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         158,
+         4,
+         130,
+         100
+        ],
+        [
+         "ring",
+         466,
+         4,
+         130,
+         100
+        ]
+       ],
+       "crop": [
+        0,
+        -2,
+        600,
+        112
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          312,
+          4,
+          130,
+          100
+         ]
+        ],
+        "h": 130,
+        "crop": [
+         0,
+         -2,
+         600,
+         112
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "6/10 = 60/100"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          4,
+          130,
+          100
+         ],
+         [
+          "t",
+          377,
+          128,
+          "= 60%",
+          "g",
+          28
+         ]
+        ],
+        "h": 165,
+        "crop": [
+         0,
+         -2,
+         600,
+         150
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 55,
+        "hi": 70,
+        "step": 1,
+        "lab": [
+         55,
+         70
+        ],
+        "u": "%",
+        "pts": [
+         [
+          58,
+          "58%",
+          "o"
+         ],
+         [
+          60,
+          "60%",
+          "g"
+         ],
+         [
+          67,
+          "67%",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          4,
+          130,
+          100
+         ],
+         [
+          "t",
+          377,
+          128,
+          "= 60%",
+          "g",
+          28
+         ],
+         [
+          "t",
+          69,
+          128,
+          "= 64%",
+          "b",
+          28
+         ]
+        ],
+        "h": 165,
+        "crop": [
+         0,
+         -2,
+         600,
+         150
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 55,
+        "hi": 70,
+        "step": 1,
+        "lab": [
+         55,
+         70
+        ],
+        "u": "%",
+        "pts": [
+         [
+          58,
+          "58%",
+          "o"
+         ],
+         [
+          60,
+          "60%",
+          "g"
+         ],
+         [
+          64,
+          "64%",
+          "b"
+         ],
+         [
+          67,
+          "67%",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          377,
+          128,
+          "= 60%",
+          "g",
+          28
+         ],
+         [
+          "t",
+          69,
+          128,
+          "= 64%",
+          "b",
+          28
+         ]
+        ],
+        "h": 165,
+        "crop": [
+         0,
+         -2,
+         600,
+         150
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 55,
+        "hi": 70,
+        "step": 1,
+        "lab": [
+         55,
+         70
+        ],
+        "u": "%",
+        "pts": [
+         [
+          58,
+          "58%",
+          "o"
+         ],
+         [
+          60,
+          "60%",
+          "g"
+         ],
+         [
+          64,
+          "64%",
+          "b"
+         ],
+         [
+          67,
+          "67%",
+          "o"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Order from smallest to greatest. Change each to a percent first. // [58%], [6/10], [64/100], [67%]"
+   },
+   "g3": {
+    "say": "Change each one to a percent first.",
+    "ask": "What is the order from smallest?",
+    "right": "58%, 6/10 (60%), 64/100 (64%), 67%.",
+    "mistake": "Puts 6/10 first: thinks 6 is the smallest."
+   },
+   "materials": "4 hundred squares"
+  }
+ ]
+}

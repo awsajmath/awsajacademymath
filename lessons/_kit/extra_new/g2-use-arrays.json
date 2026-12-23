@@ -1,0 +1,35 @@
+{
+ "id": "G2_Use_arrays",
+ "module": "g2_use_arrays",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Hamad says 3 × 7 = 20. What mistake has Hamad made?\", svg=arr(3, 7, r=12, gap=32, counts=[7, 7, 6]), work=choices([\"Hamad missed some dots.\", \"The rows are not equal.\"]) + frame(f'3 × 7 = {BOX}'), a=\"The rows are not equal (the last row has 6). It is not an array. 3 × 7 = 21\", notes=\"ASK: 'Count each row.' (7, 7, 6.) SAY: 'The last row has 6. The rows are not equal, so it is not an array, and it is not 3 × 7.' ASK: 'What is 3 × 7?' (21.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we find Hamad's mistake.</p><h4>Teaching point</h4><p>An array must have equal rows. If one row is short, it is not equal groups, so it is not 3 × 7.</p><h4>How to do it</h4><ol><li>An array needs equal rows.</li><li>The rows are not equal.</li><li>3 × 7 = 21.</li></ol><h4>Teacher words</h4><p>“Count each row. Are they all 7?”</p><h4>Students say</h4><p>“An array needs equal rows. The rows are not equal. 3 × 7 = 21.”</p><h4>ELL access</h4><p>Students say: “An array needs / *equal rows*. | The rows are [not equal]. / 3 × 7 = [21].”</p><h4>Tier 2-3 access</h4><p>Point: student writes the count at the end of each row. Ask, are they all the same?</p><h4>Watch for</h4><p>Agreeing 3 × 7 = 20. Response: “Count each row: 7, 7, 6. Is it 3 rows of 7?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build Hamad's picture with counters.</li><li>Count the counters in each row.</li><li>Add counters until every row has 7.</li><li>Count all the counters in 7s.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;cols&quot;: 7, &quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Point to each row on the slide.</li><li>Count the dots in each row.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 20, &quot;rows&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Unequal rows are not an array, so it is not 3 × 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 21}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 7, &quot;ask&quot;: [3]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 3 \\u00d7 7 with your number cards.&quot;, &quot;choices&quot;: [20, 21, 22], &quot;answer&quot;: 21, &quot;correct_when&quot;: &quot;Shows 21 (the number cards): The rows are not equal (the last row has 6). It is not an array. 3 \\u00d7 7 = 21&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: what mistake did Hamad make with 3 × 7 = 20?",
+    "steps": [
+     "An array needs equal rows.",
+     "Look at the rows: the last row has only 6.",
+     "The rows are not equal, so it is not 3 × 7.",
+     "So the mistake is: the rows are not equal. 3 × 7 = 21."
+    ],
+    "why": "3 equal rows of 7 make 21.",
+    "say": [
+     "An array needs equal rows.",
+     "The rows are not equal.",
+     "3 × 7 = 21."
+    ],
+    "answer": "The rows are not equal. 3 × 7 = 21."
+   },
+   "g3": {
+    "say": "Count each row to check for 3 rows of 7.",
+    "ask": "What mistake has Hamad made?",
+    "right": "The rows are not equal. 3 × 7 = 21",
+    "mistake": "Circles Hamad missed some dots: does not see the last row has 6."
+   },
+   "materials": "21 counters"
+  }
+ ]
+}

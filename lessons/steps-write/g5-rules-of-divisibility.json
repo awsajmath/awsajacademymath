@@ -675,5 +675,42 @@
    "see": []
   },
   "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 4}]]}, [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 11}]]}, {"k": "gk", "p": [["eq", "14 ends in 4", 36]]}], [{"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"], "size": 36}], [{"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"], "size": 36}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: is every number divisible by 3 also divisible by 6?",
+  "steps": [
+   "“Every” means all the numbers divisible by 3. One that does not fit is enough for False.",
+   "Try a number divisible by 3: 9.",
+   "9 ÷ 6 = 1 r 3. 9 is divisible by 3, but 3 are left over.",
+   "So the sentence is not right. Circle False."
+  ],
+  "why": "One number divisible by 3 that is not divisible by 6 is enough to show it is false.",
+  "say": [
+   "9 is divisible by 3.",
+   "9 ÷ 6 = 1 r 3.",
+   "It is false."
+  ],
+  "answer": "False. 9 is divisible by 3, but 9 ÷ 6 = 1 r 3.",
+  "pic": {"fp": "1mbdjpc", "make": [["Take 12 counters. Make groups of 6. 12 is divisible by 3, and nothing is left.", {"k": "grp", "n": 2, "each": 6, "as": "dot"}], ["Take 9 counters. Make groups of 3. Nothing is left, so 9 is divisible by 3.", {"k": "grp", "n": 3, "each": 3, "as": "dot"}], ["Now make groups of 6 with the same 9 counters. Look at what is left over.", {"k": "grp", "n": 1, "each": 6, "as": "dot", "left": 3}]], "see": [["Shade the numbers divisible by 3 to 20.", {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18]}], ["Ring the numbers divisible by 6.", {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}], ["Look at 9. It is shaded. One jump of 6, then only 3 are left.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "ring": [9], "jumps": [[0, 6, "6"], [6, 9, "3 left"]]}], ["So decide: does every shaded number have a ring? Circle True or False.", {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}]], "write": [{"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}, {"k": "sq100", "nums": true, "upto": 20, "shade": [3, 6, 9, 12, 15, 18], "ring": [6, 12, 18]}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "ring": [9], "jumps": [[0, 6, "6"], [6, 9, "3 left"]]}, [{"k": "line", "lo": 0, "hi": 12, "step": 1, "ring": [9], "jumps": [[0, 6, "6"], [6, 9, "3 left"]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
+  "ask": "Is it true or false? Circle. // Every number divisible by 3 is divisible by 6. {True|*False}"
+ },
+ "youdo-9": {
+  "goal": "We decide: which boxes get a tick for 48 and 69?",
+  "steps": [
+   "48: 4 + 8 = 12. 12 is divisible by 3. Tick ÷ 3.",
+   "69: 6 + 9 = 15. 15 is divisible by 3. Tick ÷ 3.",
+   "48 ÷ 4 = 12. Tick ÷ 4 for 48.",
+   "69 ÷ 4 = 17 r 1. 69 gets no tick for ÷ 4.",
+   "÷ 12 needs both ÷ 3 and ÷ 4.",
+   "So 48 gets 3 ticks: ÷ 3, ÷ 4, ÷ 12. 69 gets 1 tick: ÷ 3."
+  ],
+  "why": "12 = 3 × 4. A number is divisible by 12 when it is divisible by 3 and by 4.",
+  "say": [
+   "Digit sum for ÷ 3.",
+   "4 equal parts for ÷ 4.",
+   "÷ 12 needs both."
+  ],
+  "answer": "48: ÷ 3, ÷ 4 and ÷ 12. 69: only ÷ 3.",
+  "pic": {"fp": "2v5g0l", "make": [["Take 48 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 16, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 48 counters. Do any stay?", {"k": "arr", "r": 4, "c": 12, "as": "dot", "side": "4 rows"}], ["Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?", {"k": "grp", "n": 12, "each": 4, "done": 4}], ["Take 69 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 23, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 17, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]], "see": [["Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}], ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}]], ["The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}]], ["÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "?"]}, {"lab": "69", "n": [4, 17.25, "?"]}]}]], ["48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]], ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}], ["So put a tick in each box that works.", {"k": "own", "marks": []}]], "write": [[{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}], [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}, {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}]}
  }
 }

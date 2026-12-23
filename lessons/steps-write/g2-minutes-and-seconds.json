@@ -477,5 +477,28 @@
   ],
   "answer": "1 second is shorter.",
   "keep": [{"k": "gk", "p": [["opt", ["1 second", "1 minute"], {}]]}, 0, {"k": "gk", "p": [["bar", [["1 minute", [[60, "60 seconds", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 second", [[1, "", "r"]]], ["1 minute", [[60, "60 seconds", "b"]]]], {}], ["eq", "1 < 60", 38]]}, {"k": "gk", "p": [["bar", [["1 second", [[1, "", "r"]]], ["1 minute", [[60, "60 seconds", "b"]]]], {}], ["opt", ["1 second", "1 minute"], {}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: the race order, fastest first.",
+  "steps": [
+   "All 3 times have 2 minutes.",
+   "Look at the seconds: Maryam 25, Khalid 50, Noor 8.",
+   "The fastest runner has the fewest seconds.",
+   "So 1st is Noor, 2nd is Maryam and 3rd is Khalid."
+  ],
+  "why": "The fastest runner takes the least time. 8 is less than 25, and 25 is less than 50.",
+  "say": [
+   "All have 2 minutes.",
+   "Compare the seconds.",
+   "Noor, Maryam, Khalid."
+  ],
+  "answer": "1st Noor, 2nd Maryam, 3rd Khalid.",
+  "pic": {"fp": "1dbhvko", "make": [["Write each time on a card. All 3 runners have 2 minutes.", {"k": "cards", "items": [["Maryam", "2 min 25 s"], ["Khalid", "2 min 50 s"], ["Noor", "2 min 8 s"]]}], ["Make a row of cubes for the seconds. 1 cube is 1 second. Who has the shortest row?", {"k": "bar", "rows": [{"lab": "Maryam", "parts": [[25, "25", "b"]]}, {"lab": "Khalid", "parts": [[50, "50", "b"]]}, {"lab": "Noor", "parts": [[8, "8", "b"]]}]}], ["The fastest runner needs the least time. Put the cards in order, fewest seconds first.", [{"k": "cards", "items": [["Maryam", "2 min 25 s"], ["Khalid", "2 min 50 s"], ["Noor", "2 min 8 s"]]}, {"k": "tab", "head": ["1st", "2nd", "3rd"], "rows": [["?", "?", "?"]]}]]], "see": [["Look at the table. It shows the time for each runner.", {"k": "own"}], ["Look at the minutes. Are they the same or different?", {"k": "own", "marks": [["path", "M156,64 H312 V234 H156 Z", "r"]]}], ["They are the same. All have 2 minutes. Now look at the seconds.", {"k": "own", "marks": [["path", "M316,64 H472 V234 H316 Z", "r"]]}], ["Draw a bar for the seconds of each runner. Compare the bars.", [{"k": "own", "h": 150}, {"k": "chart", "as": "bar", "cats": ["Maryam", "Khalid", "Noor"], "vals": [25, 50, 8], "max": 60, "step": 10, "yl": "seconds"}]], ["A fast runner needs less time. Does the fastest runner have the shortest or the longest bar?", [{"k": "own", "h": 150}, {"k": "chart", "as": "bar", "cats": ["Maryam", "Khalid", "Noor"], "vals": [25, 50, 8], "max": 60, "step": 10, "yl": "seconds"}]], ["So write the names. Start with the runner who needs the least time.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["1st", "2nd", "3rd"], "rows": [["?", "?", "?"]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M156,64 H312 V234 H156 Z", "r"]]}, {"k": "own", "marks": [["path", "M316,64 H472 V234 H316 Z", "r"]]}, [{"k": "own", "h": 150}, {"k": "chart", "as": "bar", "cats": ["Maryam", "Khalid", "Noor"], "vals": [25, 50, 8], "max": 60, "step": 10, "yl": "seconds"}], [{"k": "own", "h": 150}, {"k": "tab", "head": ["1st", "2nd", "3rd"], "rows": [["?", "?", "?"]]}]]},
+  "fill": [
+   "Noor",
+   "Maryam",
+   "Khalid"
+  ],
+  "ask": "Order the race times. Write the names, fastest first. // 1st [Noor] 2nd [Maryam] 3rd [Khalid]"
  }
 }

@@ -557,5 +557,23 @@
     [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "13", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 2, {"a": [0, 0, 1]}], ["eq", "12 + 1 = {b:13}", 38]]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: the missing number from 11 to 19.",
+  "steps": [
+   "From 11 to 19, each number comes once.",
+   "Read the cards: 11, 12, 13 ... 16.",
+   "The next card is 18.",
+   "Count on from 16. One number is not there.",
+   "So the missing number is 17."
+  ],
+  "why": "17 comes between 16 and 18.",
+  "say": [
+   "Each number comes once.",
+   "16, 17, 18.",
+   "17 is missing."
+  ],
+  "answer": "The missing number is 17.",
+  "pic": {"fp": "156z1pj", "make": [["Put the number cards in order.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9}], ["Touch each card. Say the number. Stop at 16.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9, "now": [5]}], ["Touch the next card. Does 18 come just after 16?", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9, "now": [6]}], ["Move 18 and 19 along. One card is missing here.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "?", "18", "19"], "w": 9}]], "see": [["Look at Maryam's cards. Point and say each number.", {"k": "own"}], ["Count from 11. Stop at 16.", {"k": "own", "marks": [["ring", 363, 3, 64, 62]]}], ["Look at the next card. It is 18.", {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}], ["Count on from 16. What comes next?", [{"k": "own", "h": 90, "marks": [["ring", 363, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}]], ["So write the missing number.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}]]], "first": true, "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 2, 426, 64]]}, {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}, [{"k": "own", "h": 90, "marks": [["ring", 363, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}], [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["15", "16", "17", "18"], {"now": 2}]]}]]}
  }
 }

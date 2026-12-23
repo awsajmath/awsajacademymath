@@ -1,0 +1,602 @@
+{
+ "id": "K_Number_bonds_to_10",
+ "module": "k_number_bonds_to_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"10 seats. 7 children sit on them. How many seats are empty?\", svg=bar10(7, s=30, h=40), work=f'<p class=\"frame\">{BOX} seats are empty.</p>', a=\"3 seats. 7 + 3 = 10\", notes=\"Act it out: 10 chairs as seats, 7 students sit. ASK: 'How many seats are empty?' Count the empty squares: 3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [7, &quot;?&quot;], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we find the empty seats.</p><h4>Teaching point</h4><p>Use a bond to 10 to solve a story.</p><h4>How to do it</h4><ol><li>There are 10 seats: the whole.</li><li>7 children sit: one part.</li><li>Count the empty squares: 3.</li><li>Write 3.</li></ol><h4>Teacher words</h4><p>“10 seats. 7 children. How many seats are empty?”</p><h4>ELL access</h4><p>Students say: “10 is the *whole*. / 7 children sit. | 7 and [3] make 10. / [3] seats are empty.”</p><h4>Tier 2-3 access</h4><p>Act it out: 10 chairs, 7 students sit. Count the empty chairs.</p><h4>Watch for</h4><p>Answering 10 or 17. Response: “There are 10 seats. 7 are used. How many are empty?”</p><h4>If stuck</h4><p>Fill the ten frame with 7 counters and count the empty squares.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [7, &quot;?&quot;], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 10 paper squares in a row. They are the seats.</li><li>Put 7 counters on 7 squares. They are the children.</li><li>Count the empty squares.</li></ol><h5>Visual</h5><ol><li>Point to the 10 on top of the bar.</li><li>Point to the 7 red counters. They are the children.</li><li>Count the empty squares.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [7, &quot;?&quot;], &quot;answer&quot;: 3}]\"></div><h5>Teacher words</h5><p>“7 and 3 make 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [7, &quot;?&quot;], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;bus&quot;, &quot;item&quot;: &quot;child&quot;, &quot;start&quot;: 10, &quot;change&quot;: 7, &quot;action&quot;: &quot;leave&quot;, &quot;show&quot;: &quot;sentence&quot;, &quot;answer&quot;: 3}]\" data-meta=\"{&quot;storymat&quot;: {&quot;name&quot;: &quot;Number story mat&quot;, &quot;why&quot;: &quot;A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many seats with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 3 seats. 7 + 3 = 10&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [7, &quot;?&quot;], &quot;answer&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many seats are empty.",
+    "steps": [
+     "There are 10 seats. That is the whole.",
+     "7 children sit. That is one part.",
+     "Count the empty seats.",
+     "So 7 + 3 = 10. 3 seats are empty."
+    ],
+    "why": "7 and 3 make 10.",
+    "say": [
+     "10 is the whole.",
+     "7 children sit.",
+     "7 and 3 make 10."
+    ],
+    "answer": "3 seats are empty.",
+    "pic": {
+     "fp": "19e0dls",
+     "make": [
+      [
+       "Draw 10 boxes in a row. They are the 10 seats.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         320,
+         90
+        ],
+        "marks": [
+         [
+          "fill",
+          5.5,
+          45.5,
+          297,
+          27,
+          "w"
+         ],
+         [
+          "path",
+          "M34,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M64,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M94,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M124,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M154,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M184,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M214,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M244,45 v28",
+          "k"
+         ],
+         [
+          "path",
+          "M274,45 v28",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 7 counters in for the 7 children.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         320,
+         90
+        ]
+       }
+      ],
+      [
+       "Point to the seats with no child. How many?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M216,76 v7 H302 v-7",
+          "g"
+         ],
+         [
+          "t",
+          259.0,
+          98,
+          "?",
+          "g",
+          32
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         320,
+         124
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to the 7 children.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         320,
+         124
+        ]
+       }
+      ],
+      [
+       "The whole is 10 seats.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 h300 v40 h-300 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         320,
+         124
+        ]
+       }
+      ],
+      [
+       "One part is 7 children. They sit on 7 seats.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,76 v7 H212 v-7",
+          "r"
+         ],
+         [
+          "t",
+          109.0,
+          98,
+          "7",
+          "r",
+          32
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         320,
+         124
+        ]
+       }
+      ],
+      [
+       "The other part is the empty seats. How many?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M6,76 v7 H212 v-7",
+           "r"
+          ],
+          [
+           "t",
+           109.0,
+           98,
+           "7",
+           "r",
+           32
+          ],
+          [
+           "path",
+           "M216,76 v7 H302 v-7",
+           "g"
+          ],
+          [
+           "t",
+           259.0,
+           98,
+           "?",
+           "g",
+           32
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          320,
+          124
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pw",
+           "10",
+           [
+            "7",
+            "?"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many seats are empty.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          320,
+          124
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "7 + [?] = 10",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "ask": "10 seats. 7 children sit on them. How many seats are empty? // [3] seats are empty."
+   },
+   "g3": {
+    "say": "Let's find the empty seats.",
+    "ask": "How many seats are empty?",
+    "right": "3 seats. 7 + 3 = 10",
+    "mistake": "Writes 10: counts all the seats."
+   },
+   "materials": "7 counters, 10 paper squares"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"0 red. 10 yellow. Is it a bond to 10?\", svg=_tf(0, 10, write=True), work=yes_no() + bond(), a=\"Yes. 0 + 10 = 10\", notes=\"ASK: 'Is the frame full? Yes. 0 red and 10 yellow. 0 and 10 are a number bond to 10.' Zero is a part too.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [0, 10]}]\"></div><h4>Introduce</h4><p>In this problem we check 0 red and 10 yellow.</p><h4>Teaching point</h4><p>Zero is a part: 0 + 10 = 10.</p><h4>How to do it</h4><ol><li>Count the red: 0.</li><li>Count the yellow: 10.</li><li>The frame is full. Circle yes.</li><li>Write 0 + 10 = 10.</li></ol><h4>Teacher words</h4><p>“0 red, 10 yellow. Is the frame full?”</p><h4>Students say</h4><p>“0 is a part too. The frame is full. I circle Yes. 0 + 10 = 10.”</p><h4>ELL access</h4><p>Students say: “*0* is a part too. | The frame is full. / I circle [Yes]. / 0 + 10 = [10].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the red. Ask, how many? None, that is 0. Then is it full?</p><h4>Watch for</h4><p>Saying no because there is no red. Response: “Is the frame full? 0 red is still a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [0, 10]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fill a ten frame with 10 yellow counters.</li><li>Count the red counters.</li><li>Look if the frame is full.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the 10 yellow on the slide.</li><li>Look for red counters.</li><li>Count them.</li><li>Write the 2 parts in the boxes.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}]\"></div><h5>Teacher words</h5><p>“Zero is a part too: 0 and 10 make 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [0, 10]}, {&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it a bond to 10?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): Yes. 0 + 10 = 10&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 0 and 10 a bond to 10?",
+    "steps": [
+     "Count the red: 0.",
+     "Count the yellow: 10.",
+     "The frame is full.",
+     "So circle Yes. 0 + 10 = 10."
+    ],
+    "why": "0 and 10 fill the frame. 0 is a part too.",
+    "say": [
+     "0 is a part too.",
+     "The frame is full.",
+     "0 + 10 = 10."
+    ],
+    "answer": "Yes. 0 + 10 = 10.",
+    "pic": {
+     "fp": "ocyidv",
+     "make": [
+      [
+       "Put 10 yellow counters on a ten frame.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         170,
+         80
+        ]
+       }
+      ],
+      [
+       "Hold a red counter. Is there an empty square for it?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          170,
+          80
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             1,
+             "r"
+            ]
+           ],
+           {
+            "per": 11,
+            "lab": "red"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Do 0 red and 10 yellow fill the frame?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          170,
+          80
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "0 red + 10 yellow",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ten frame. Point to the 10 yellow.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         170,
+         80
+        ]
+       }
+      ],
+      [
+       "Look for empty squares. How many are empty?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 h150 v60 h-150 Z",
+          "g"
+         ],
+         [
+          "t",
+          218,
+          34,
+          "empty: ?",
+          "k",
+          22
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         290,
+         80
+        ]
+       }
+      ],
+      [
+       "0 squares are empty.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 h150 v60 h-150 Z",
+          "g"
+         ],
+         [
+          "t",
+          218,
+          34,
+          "empty: 0",
+          "k",
+          22
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         290,
+         80
+        ]
+       }
+      ],
+      [
+       "One part is 0. One part is 10. What is the whole?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          170,
+          80
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pw",
+           "?",
+           [
+            "0",
+            "10"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Write the bond.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          170,
+          80
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ],
+          [
+           "eq",
+           "[?] + [?] = 10",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        170,
+        80
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        170,
+        80
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4,4 h150 v60 h-150 Z",
+         "g"
+        ],
+        [
+         "t",
+         218,
+         34,
+         "empty: 0",
+         "k",
+         22
+        ]
+       ],
+       "crop": [
+        -6,
+        -6,
+        290,
+        80
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         170,
+         80
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "Yes",
+            "now"
+           ],
+           "No"
+          ]
+         ],
+         [
+          "eq",
+          "[?] + [?] = 10",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "0",
+     "10"
+    ],
+    "ask": "0 red. 10 yellow. Is it a bond to 10? {*Yes|No} // [0] + [10] = 10"
+   },
+   "g3": {
+    "say": "Let's check 0 red and 10 yellow.",
+    "ask": "Is it a bond to 10?",
+    "right": "Yes. 0 + 10 = 10",
+    "mistake": "Says No: thinks 0 is not a part."
+   },
+   "materials": "10 counters, 1 ten frame"
+  }
+ ]
+}

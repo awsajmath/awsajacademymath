@@ -468,5 +468,69 @@
    ]
   },
   "fill": ["25"]
+ },
+ "youdo-11": {
+  "goal": "We find: the numeral for five hundred thirty-six.",
+  "steps": [
+   "\"Five hundred\" goes over the hundreds: 5.",
+   "\"Thirty-six\" goes over the tens and ones: 3 tens, 6 ones.",
+   "Read the digits from the left.",
+   "So the numeral is 536."
+  ],
+  "why": "Each part of the name goes over its column.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 536."
+  ],
+  "answer": "The numeral is 536."
+ },
+ "youdo-12": {
+  "goal": "We find: the parts of 684.",
+  "steps": [
+   "Write 684 in a place value chart.",
+   "Hundreds: 6. Tens: 8. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 684 = 600 + 80 + 4."
+  ],
+  "why": "Each part is a digit's value: 6 hundreds, 8 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "684 = 600 + 80 + 4."
+  ],
+  "answer": "684 = 600 + 80 + 4."
+ },
+ "youdo-13": {
+  "goal": "We find: the numeral for eight hundred forty.",
+  "steps": [
+   "\"Eight hundred\" goes over the hundreds: 8.",
+   "\"Forty\" is 4 tens. No ones: write 0.",
+   "Read the digits from the left.",
+   "So the numeral is 840. Circle 840."
+  ],
+  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 840."
+  ],
+  "answer": "Circle 840."
+ },
+ "youdo-14": {
+  "goal": "We find: 700 + 3 = ?",
+  "steps": [
+   "700 is 7 hundreds. 3 is 3 ones.",
+   "There are no tens. Write 0 in that column.",
+   "Read the digits from the left.",
+   "So the numeral for 700 + 3 is 703."
+  ],
+  "why": "Each part is one column's value. Together they make 703.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "700 + 3 = 703."
+  ],
+  "answer": "The numeral is 703."
  }
 }

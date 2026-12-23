@@ -456,5 +456,24 @@
    ]
   },
   "box": ["1"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many animals there are altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 275 and 467.",
+   "Draw a Put together bar. The parts are 275 and 467. The whole is the ? box.",
+   "Add the parts: 275 + 467.",
+   "Write 275 + 467 in columns. Start with the ones. Exchange when you need to.",
+   "So 275 + 467 = 742. There are 742 animals altogether."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 742 − 467 = 275.",
+  "say": [
+   "The whole is missing.",
+   "275 + 467 = 742.",
+   "There are 742 animals altogether."
+  ],
+  "answer": "275 + 467 = 742 animals.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many animals there are altogether.", "k", 26]}, {"k": "story", "nums": ["275", "467"], "q": "Find how many animals there are altogether."}, {"k": "bar", "rows": [{"parts": [[275, "275", "r"], [467, "467", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[275, "275", "r"], [467, "467", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["275 + 467 = ?"]}], {"k": "col", "op": "+", "rows": ["275", "467"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[275, "275", "r"], [467, "467", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["275 + 467 = ?"]}]]
  }
 }

@@ -18,11 +18,11 @@
   {"n": 16, "say": "Add each one to see if it makes 12.", "ask": "What is 5 + 5?", "look_for": {"right": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3", "mistake": "Circles 5 + 5, without adding to check that it makes 12."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "Which additions make 12?", "look_for": {"right": "1: 4 equal groups of 2 · 2 + 2 + 2 + 2 = 8 · 2: 4 + 4 + 4 · 3: 6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3", "mistake": "Circles only one addition that makes 12."}},
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 6 + 6 + 6?", "look_for": {"right": "1: 6 + 6 + 6 = 18 · 2: 5 + 5 + 5 = 15", "mistake": "Writes 3 + 6 = 9, adding the groups and the size."}},
-  {"n": 19, "say": "Each coin is 10 dirhams, so count in 10s.", "ask": "How many dirhams are 5 coins of 10 dh?", "look_for": {"right": "10 + 10 + 10 + 10 + 10 = 50 · 50 dirhams", "mistake": "Writes 5 dirhams, counting the coins, not the 10s."}},
+  {"n": 19, "say": "Each coin is 10 dirhams, so count in 10s.", "ask": "How many dirhams are 6 coins of 10 dh?", "look_for": {"right": "10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams", "mistake": "Writes 6 dirhams, counting the coins, not the 10s."}},
   {"n": 20, "say": "2 plates means 2 numbers to add.", "ask": "How many are on each plate?", "look_for": {"right": "6 + 6 = 12", "mistake": "Writes 6 + 2 = 8, adding the plates."}},
   {"n": 21, "say": "Count in 10s.", "ask": "What is 10, 20, 30?", "look_for": {"right": "30", "mistake": "Writes 3, counting the 10s."}},
   {"n": 22, "say": "Count the 3s to find the groups.", "ask": "How many 3s are there?", "look_for": {"right": "4 equal groups of 3", "mistake": "Writes 3 equal groups of 4: swaps the groups and the size."}},
   {"n": 23, "say": "Add 10s until 20, then add 5s until 20.", "ask": "How many 5 dh coins make 20 dh?", "look_for": {"right": "1. 2 coins (10 + 10 = 20) · 2. 4 coins (5 + 5 + 5 + 5 = 20)", "mistake": "Writes 20 coins, counting dirhams, not coins."}},
   {"n": 24, "say": "Equal groups must all be the same size.", "ask": "Is every group the same?", "look_for": {"right": "No. One group has 3, not 2.", "mistake": "Says Yes because most groups have 2."}},
-  {"n": 25, "say": "Count each side and check the totals.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "True. Both make 10.", "mistake": "Says False because the additions look different."}}
+  {"n": 25, "say": "Count each side and check the totals.", "ask": "What is 3 + 3 + 3 + 3 + 3?", "look_for": {"right": "True. Both make 15.", "mistake": "Says False because the additions look different."}}
  ]}

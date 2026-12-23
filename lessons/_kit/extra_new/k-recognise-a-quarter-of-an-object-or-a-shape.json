@@ -1,0 +1,36 @@
+{
+ "id": "K_Recognise_a_quarter_of_an_object_or_a_shape",
+ "module": "k_recognise_a_quarter_of_an_object_or_a_shape",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Is one fourth shaded?\", svg=one(\"square\", size=160, cut=CROSS, shade=[qpart(\"square\", CROSS, (1, 1))]), work=YN, a=\"Yes. 1 of 4 equal parts is shaded.\", notes=\"Count the parts: 4. Equal? Yes. Count the shaded part: 1. “1 of 4 equal parts is a fourth.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check if one fourth is shaded.</p><h4>Teaching point</h4><p>1 of 4 equal parts is one fourth.</p><h4>How to do it</h4><ol><li>Count the parts: 4.</li><li>Are they equal? Yes.</li><li>Count the shaded parts: 1.</li><li>Circle yes.</li></ol><h4>Teacher words</h4><p>“How many parts are shaded?”</p><h4>Students say</h4><p>“1 of 4 equal parts is one fourth. 1 of 4 equal parts is shaded. I circle Yes.”</p><h4>ELL access</h4><p>Students say: “1 of 4 *equal parts* / is one fourth. | [1] of 4 equal parts / is shaded. / I circle [Yes].”</p><h4>Tier 2-3 access</h4><p>Give the first step: say together, 4 equal parts. Student counts the shaded part and says yes or no.</p><h4>Watch for</h4><p>Circling no. Response: “4 equal parts. 1 is shaded. That is a fourth.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give a paper copy of the square.</li><li>Cut out the 4 parts.</li><li>Lay the parts on top of each other.</li><li>Count the shaded parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Count the parts on the square.</li><li>Check that the parts are the same size.</li><li>Count the blue parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. Each part is a fourth.”</p><h5>More ideas</h5><p>Fold a paper square in half, then in half again, to make true fourths to compare.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;folds&quot;: [&quot;half&quot;, &quot;half&quot;], &quot;shade&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is one fourth shaded?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): Yes. 1 of 4 equal parts is shaded.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is one fourth shaded?",
+    "steps": [
+     "Count the parts: 4.",
+     "Check: are the parts the same size? Yes.",
+     "Count the shaded parts: 1.",
+     "1 of 4 equal parts is one fourth.",
+     "So yes, one fourth is shaded. Circle Yes."
+    ],
+    "why": "1 of the 4 equal parts is shaded, so one fourth is shaded.",
+    "say": [
+     "1 of 4 equal parts",
+     "is one fourth.",
+     "I circle Yes."
+    ],
+    "answer": "Yes, one fourth is shaded."
+   },
+   "g3": {
+    "say": "Let's check if one fourth is shaded.",
+    "ask": "Is one fourth shaded?",
+    "right": "Yes. 1 of 4 equal parts is shaded.",
+    "mistake": "Circles No: thinks a fourth means 4 parts shaded."
+   },
+   "materials": "1 paper copy of the square"
+  }
+ ]
+}

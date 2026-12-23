@@ -1,0 +1,407 @@
+{
+ "id": "K_Compare_capacity",
+ "module": "k_compare_capacity",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"A holds 5 cubes. B holds 4 marbles. Can we compare? Circle Yes or No.\", svg=holds_units([(5, \"cube\", \"A\"), (4, \"marble\", \"B\")]),\n             work=fr(pick(\"Yes\", \"No\")), a=\"No. They did not use the same unit.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5, &quot;rows&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem the units are different.</p><h4>Teaching point</h4><p>Marbles and cubes are not the same unit, so we can not compare.</p><h4>How to do it</h4><ol><li>Look at the units.</li><li>Different: circle No.</li></ol><h4>ELL access</h4><p>Students say: “To compare, / I use the *same* unit. | Marbles and cubes / are not the same. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 2 cups the same and a cup and a spoon. Ask, which pair is the same unit?</p><h4>Watch for</h4><p>Circling Yes. Response: “Same cup for both?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 4, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fill one glass with cubes, one with marbles.</li><li>Show a marble and a cube.</li><li>Compare their sizes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 4, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Visual</h5><ol><li>Point to the 5 red cubes under A.</li><li>Point to the 4 blue marbles under B.</li><li>Compare a marble and a cube.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 4, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Teacher words</h5><p>“We must use the same cup for both.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Filled with&quot;, &quot;How many&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;The same unit?&quot;], &quot;data&quot;: [[&quot;cubes&quot;, &quot;5&quot;], [&quot;marbles&quot;, &quot;4&quot;], [&quot;?&quot;, &quot;&quot;]], &quot;corner&quot;: &quot;&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;&quot;, &quot;Filled with&quot;, &quot;How many&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;cubes&quot;, &quot;5&quot;], [&quot;B&quot;, &quot;marbles&quot;, &quot;4@1&quot;], [&quot;The same unit?&quot;, &quot;No@2&quot;, &quot;&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;A holds {5 cubes}.&quot;, &quot;B holds |4 marbles|.&quot;, &quot;A cube and a marble are not the same size. We cannot compare. Circle [No]. // Use the same thing in both. // Same unit first. *Then compare.*&quot;], &quot;eq&quot;: [&quot;Can we compare?&quot;, &quot;No&quot;]}}, {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 5, &quot;max&quot;: 10, &quot;step&quot;: 1, &quot;unit&quot;: &quot;cups&quot;, &quot;task&quot;: {&quot;t&quot;: &quot;cups&quot;, &quot;p&quot;: [[&quot;glass&quot;, 5, &quot;A&quot;, &quot;cube&quot;], [&quot;glass&quot;, 4, &quot;B&quot;, &quot;marble&quot;]], &quot;ask&quot;: &quot;units&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: can we compare?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): No. They did not use the same unit.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;jug&quot;, &quot;scale&quot;: false, &quot;jugs&quot;: [0.5, 0.4]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: can we compare A and B?",
+    "steps": [
+     "A holds 5 cubes. B holds 4 marbles.",
+     "A cube and a marble are not the same size.",
+     "To compare, we need the same unit.",
+     "So circle No. They did not use the same unit."
+    ],
+    "why": "Marbles and cubes are not the same unit, so we cannot compare.",
+    "say": [
+     "To compare, I use the same unit.",
+     "Not the same unit: No."
+    ],
+    "answer": "No. They did not use the same unit.",
+    "pic": {
+     "make": [
+      [
+       "Fill glass A with cubes. Take them out and count.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         0,
+         408,
+         324
+        ],
+        "marks": [
+         [
+          "path",
+          "M6,175 h148 v98 h-148 Z",
+          "g"
+         ],
+         [
+          "t",
+          30,
+          199,
+          "1",
+          "k",
+          30
+         ],
+         [
+          "t",
+          80,
+          199,
+          "2",
+          "k",
+          30
+         ],
+         [
+          "t",
+          130,
+          199,
+          "3",
+          "k",
+          30
+         ],
+         [
+          "t",
+          55,
+          249,
+          "4",
+          "k",
+          30
+         ],
+         [
+          "t",
+          105,
+          249,
+          "5",
+          "k",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Fill glass B with marbles. Take them out and count.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         0,
+         408,
+         324
+        ],
+        "marks": [
+         [
+          "path",
+          "M230,175 h148 v98 h-148 Z",
+          "g"
+         ],
+         [
+          "t",
+          254,
+          199,
+          "1",
+          "k",
+          30
+         ],
+         [
+          "t",
+          304,
+          199,
+          "2",
+          "k",
+          30
+         ],
+         [
+          "t",
+          354,
+          199,
+          "3",
+          "k",
+          30
+         ],
+         [
+          "t",
+          304,
+          249,
+          "4",
+          "k",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 1 marble next to 1 cube. Are they the same?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         20,
+         388,
+         140
+        ],
+        "marks": [
+         [
+          "fill",
+          -50,
+          -50,
+          600,
+          500,
+          "w"
+         ],
+         [
+          "path",
+          "M90,90 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 M92,90 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 M94,90 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 M96,90 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 M98,90 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 M100,90 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M102,90 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 M104,90 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0 M106,90 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 M108,90 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 M110,90 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 M112,90 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M114,90 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M116,90 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M118,90 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M120,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M122,90 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M124,90 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M126,90 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M128,90 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "b"
+         ],
+         [
+          "path",
+          "M221,51 h78 v78 h-78 Z M223,53 h74 v74 h-74 Z M225,55 h70 v70 h-70 Z M227,57 h66 v66 h-66 Z M229,59 h62 v62 h-62 Z M231,61 h58 v58 h-58 Z M233,63 h54 v54 h-54 Z M235,65 h50 v50 h-50 Z M237,67 h46 v46 h-46 Z M239,69 h42 v42 h-42 Z M241,71 h38 v38 h-38 Z M243,73 h34 v34 h-34 Z M245,75 h30 v30 h-30 Z M247,77 h26 v26 h-26 Z M249,79 h22 v22 h-22 Z M251,81 h18 v18 h-18 Z M253,83 h14 v14 h-14 Z M255,85 h10 v10 h-10 Z M257,87 h6 v6 h-6 Z M259,89 h2 v2 h-2 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M220,50 h80 v80 h-80 Z",
+          "k"
+         ],
+         [
+          "t",
+          195,
+          90,
+          "?",
+          "b",
+          44
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at A. We used cubes.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         0,
+         408,
+         324
+        ],
+        "marks": [
+         [
+          "path",
+          "M6,175 h148 v98 h-148 Z",
+          "b"
+         ],
+         [
+          "t",
+          30,
+          199,
+          "1",
+          "k",
+          30
+         ],
+         [
+          "t",
+          80,
+          199,
+          "2",
+          "k",
+          30
+         ],
+         [
+          "t",
+          130,
+          199,
+          "3",
+          "k",
+          30
+         ],
+         [
+          "t",
+          55,
+          249,
+          "4",
+          "k",
+          30
+         ],
+         [
+          "t",
+          105,
+          249,
+          "5",
+          "k",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at B. We used marbles.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         0,
+         408,
+         324
+        ],
+        "marks": [
+         [
+          "path",
+          "M230,175 h148 v98 h-148 Z",
+          "b"
+         ],
+         [
+          "t",
+          254,
+          199,
+          "1",
+          "k",
+          30
+         ],
+         [
+          "t",
+          304,
+          199,
+          "2",
+          "k",
+          30
+         ],
+         [
+          "t",
+          354,
+          199,
+          "3",
+          "k",
+          30
+         ],
+         [
+          "t",
+          304,
+          249,
+          "4",
+          "k",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 1 marble and 1 cube. Is it the same unit?",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         0,
+         408,
+         324
+        ],
+        "marks": [
+         [
+          "ring",
+          106,
+          175,
+          48,
+          48
+         ],
+         [
+          "ring",
+          230,
+          175,
+          48,
+          48
+         ],
+         [
+          "line",
+          158,
+          199,
+          226,
+          199,
+          "g"
+         ],
+         [
+          "t",
+          192,
+          160,
+          "?",
+          "b",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "To compare, we use the same unit for both.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -10,
+          0,
+          408,
+          324
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "A: cubes     B: marbles",
+           "k",
+           26
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -10,
+          0,
+          408,
+          324
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Can we compare A and B?",
+           "k",
+           28
+          ],
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1nnzvxm"
+    }
+   },
+   "g3": {
+    "say": "A holds 5 cubes and B holds 4 marbles.",
+    "ask": "Can we compare?",
+    "right": "No. They did not use the same unit.",
+    "mistake": "Circles Yes: compares 5 and 4, not the units."
+   },
+   "materials": "2 glasses, marbles, linking cubes"
+  }
+ ]
+}

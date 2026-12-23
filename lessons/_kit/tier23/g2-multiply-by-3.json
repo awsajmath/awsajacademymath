@@ -13,7 +13,7 @@
   "5b2f6d5c5a": "Fewer: show only the number line first: 3 jumps of 3. Then the array.",
   "f5115d8d88": "Give the first step: 5 × 3 = 15 is written. Student counts on 3 more 3s: 18, 21, 24.",
   "c80533e263": "Fewer: write only 5 × 3 = 15 first. Then turn the array: 3 × 5.",
-  "fa3907ceef": "Smaller: fill to 18 first (6 × 3). Then go on to 27.",
+  "fa3907ceef": "Smaller: fill to 21 first (7 × 3). Then go on to 33.",
   "01f156a9c4": "Prerequisite first: 15 + 3 = 18. Then say: 6 groups of 3 is 5 groups and 1 more.",
   "9399fff17c": "Say it first: 2 groups of 3. Then write 2 × 3 = 6.",
   "51986fad87": "Fewer: fill only 9 first (6 + 3). Then the next box.",
@@ -24,6 +24,7 @@
   "4fa4945c4e": "Give the first step: 0, 3, 6 is read aloud. Student counts on in 3s, one jump at a time, to 30.",
   "2e0a7a0b13": "Smaller: draw 3 groups of 3 first (9). Then 6 groups.",
   "5dbd3761cf": "Prerequisite first: 2 × 3 = 6. Then 30 + 6.",
-  "5cc2b67f4d": "Partly done: 9 and 12 are written. Student counts on to 18."
+  "5cc2b67f4d": "Partly done: 9 and 12 are written. Student counts on to 18.",
+  "5fdba12a9b": "Prerequisite first: 18 + 3 = 21. Then say: 7 groups of 3 is 6 groups and 1 more."
  }
 }

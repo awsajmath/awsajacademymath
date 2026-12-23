@@ -1,0 +1,397 @@
+{
+ "id": "G1_Draw_2D_shapes",
+ "module": "g1_draw_2d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Paint hides part of Noor's shape. Can it be a square?\",\n             svg=paper(**SQ, draw=[dict(p=[(1, 3), (3, 1), (6, 1), (8, 3), (6, 5), (3, 5)], fill=\"blue\"), dict(blob=(7, 2, 1.5))], write=False),\n             work=yes_no() + frame(f'I can see {BOX} sides.'), a=\"No. I can see 5 sides, so it has at least 5 sides. It could be a hexagon.\",\n             notes=\"ASK: 'How many sides can you see?' Count them: 5. SAY: 'A square has only 4 sides. This shape has at least 5, so it is not a square.' ASK: 'What could it be?' (A hexagon, or more sides.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find out if Noor's shape can be a square.</p><h4>Teaching point</h4><p>Reason about hidden parts: at least 5 sides, so not a square.</p><h4>How to do it</h4><ol><li>A square has 4 sides.</li><li>I can see 5 sides.</li><li>I circle No.</li></ol><h4>Teacher words</h4><p>“How many sides can you see? Can it be a square?”</p><h4>Students say</h4><p>“A square has 4 sides. I can see 5 sides. I circle No.”</p><h4>ELL access</h4><p>Students say: “A square has / *4 sides*. | I can see 5 sides. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: a square has 4 sides. Count the sides you can see: 5.</p><h4>Watch for</h4><p>“It must be a square” because the paint hides a part. Response: “It has at least 5 sides, so it is NOT a square.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cover part of a hexagon tile with paper.</li><li>Count the sides you can see.</li><li>Compare with the sides of a square.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h5>Visual</h5><ol><li>Make a check mark on each side you can see in the picture.</li><li>Count the check marks.</li><li>Compare with the sides of a square.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“It has at least 5 sides, so it can not be a square.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 0], [3, 0], [3, 3], [0, 3]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;hide&quot;}}, {&quot;k&quot;: &quot;patternblocks&quot;, &quot;job&quot;: &quot;lay&quot;, &quot;ask&quot;: &quot;paint&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: can it be a square?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. I can see 5 sides, so it has at least 5 sides. It could be a hexagon.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 0], [3, 0], [3, 3], [0, 3]], [[1, 0], [3, 0], [4, 2], [3, 4], [1, 4], [0, 2]]], &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: can Noor's shape be a square?",
+    "steps": [
+     "A square has just 4 sides.",
+     "Go along each side you can see. Count them.",
+     "More sides may be under the paint.",
+     "So I can see 5 sides. That is more than 4. Circle No."
+    ],
+    "why": "We can already see 5 sides, and a square has only 4.",
+    "say": [
+     "A square has 4 sides.",
+     "I can see 5 sides.",
+     "I circle No."
+    ],
+    "answer": "No, it cannot be a square. I can see 5 sides.",
+    "pic": {
+     "fp": "1dzit8m",
+     "make": [
+      [
+       "Make a square with 4 straws. Count the sides.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1087 45L1237 45L1237 195L1087 195Z",
+          "n"
+         ],
+         [
+          "t",
+          1070,
+          120,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          1162,
+          30,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          1254,
+          120,
+          "3",
+          "b",
+          26
+         ],
+         [
+          "t",
+          1162,
+          212,
+          "4",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         1000,
+         14,
+         324,
+         216
+        ]
+       }
+      ],
+      [
+       "Hide 1 corner with paper. Can you see more than 4 sides?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1087 45L1237 45L1237 195L1087 195Z",
+          "n"
+         ],
+         [
+          "fill",
+          1190,
+          14,
+          94,
+          66,
+          "w"
+         ],
+         [
+          "path",
+          "M1191 15L1283 15L1283 79L1191 79Z",
+          "g"
+         ],
+         [
+          "t",
+          1237,
+          48,
+          "paper",
+          "g",
+          22
+         ]
+        ],
+        "crop": [
+         1000,
+         14,
+         324,
+         216
+        ]
+       }
+      ],
+      [
+       "Now go along each side of Noor's shape with a finger. Count.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Noor's shape. The green paint hides a part.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          170,
+          20,
+          104,
+          104
+         ]
+        ]
+       }
+      ],
+      [
+       "Count each side you can see.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          60,
+          146,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          60,
+          58,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          147,
+          25,
+          "?",
+          "o",
+          24
+         ],
+         [
+          "t",
+          236,
+          146,
+          "?",
+          "o",
+          24
+         ],
+         [
+          "t",
+          147,
+          180,
+          "?",
+          "o",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "A square has 4 sides. Compare it with Noor's shape.",
+       [
+        {
+         "k": "own",
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "sh",
+           "square",
+           {
+            "n": 1,
+            "z": 150
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So can it be a square? Circle Yes or No. Write the sides you see.",
+       [
+        {
+         "k": "own",
+         "h": 220
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ],
+           {}
+          ],
+          [
+           "eq",
+           "I can see [?] sides.",
+           28
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 190
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "sh",
+          "square",
+          {
+           "n": 1,
+           "z": 150
+          }
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         60,
+         146,
+         "1",
+         "b",
+         26
+        ],
+        [
+         "t",
+         60,
+         58,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "t",
+         147,
+         25,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         236,
+         146,
+         "?",
+         "o",
+         24
+        ],
+        [
+         "t",
+         147,
+         180,
+         "?",
+         "o",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         170,
+         20,
+         104,
+         104
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          60,
+          146,
+          "1",
+          "b",
+          19
+         ],
+         [
+          "t",
+          60,
+          58,
+          "2",
+          "b",
+          19
+         ],
+         [
+          "t",
+          147,
+          25,
+          "3",
+          "b",
+          19
+         ],
+         [
+          "t",
+          236,
+          146,
+          "4",
+          "b",
+          19
+         ],
+         [
+          "t",
+          147,
+          180,
+          "5",
+          "b",
+          19
+         ]
+        ],
+        "h": 220
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ],
+          {}
+         ],
+         [
+          "eq",
+          "I can see  {b:5}  sides.",
+          28
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Paint hides part of Noor's shape. Can it be a square? {Yes|*No} // I can see [5] sides."
+   },
+   "g3": {
+    "say": "Count the sides you can see.",
+    "ask": "Can a square have 5 sides?",
+    "right": "No. I can see 5 sides, so it could be a hexagon.",
+    "mistake": "Says Yes because the paint hides part."
+   },
+   "materials": "1 hexagon tile, 1 sheet of paper"
+  }
+ ]
+}

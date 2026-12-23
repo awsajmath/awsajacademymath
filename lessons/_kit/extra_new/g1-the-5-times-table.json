@@ -1,0 +1,548 @@
+{
+ "id": "G1_The_5_times_table",
+ "module": "g1_the_5_times_table",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Compare. Circle <, > or =.\", work=big(\"5 × 9 &nbsp;?&nbsp; 6 × 5\") + choices([\"<\", \">\", \"=\"]), a=\"> (9 fives is more than 6 fives)\", notes=\"ASK: '9 groups of 5 or 6 groups of 5: which is more?' (9.) So 5 × 9 > 6 × 5. Then 12 × 5 = 5 × 12: same numbers.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 12}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 12}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we compare multiplications.</p><h4>Teaching point</h4><p>More groups of 5 is more. Swapping the numbers keeps the answer.</p><h4>How to do it</h4><ol><li>9 groups of 5 or 6 groups of 5?</li><li>9 groups is more.</li><li>5 × 9 > 6 × 5: circle >.</li></ol><h4>Teacher words</h4><p>“Which has more groups?”</p><h4>Students say</h4><p>“9 fives or 6 fives. More groups of 5 is more. 5 × 9 is greater than 6 × 5.”</p><h4>ELL access</h4><p>Students say: “9 fives or 6 fives. / *More groups* of 5 / is more. | 5 × 9 is [greater] / than 6 × 5.” Teach   (greater than): the open side faces the bigger.</p><h4>Tier 2-3 access</h4><p>Smaller: compare 2 × 5 and 3 × 5 first. Ask, which has more groups?</p><h4>Watch for</h4><p>Writing <. Response: “9 fives or 6 fives?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 45, &quot;b&quot;: 30}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 45, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a row of 9 cubes. Each cube stands for 5.</li><li>Make a row of 6 cubes under it.</li><li>Find the longer row.</li></ol><h5>Visual</h5><ol><li>Draw 9 jumps and 6 jumps of 5.</li><li>Find which one goes further.</li></ol><h5>Teacher words</h5><p>“Both are groups of 5. More groups make more.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the sign card: greater than, less than or equal to.&quot;, &quot;choices&quot;: [&quot;&lt;&quot;, &quot;=&quot;, &quot;&gt;&quot;], &quot;answer&quot;: &quot;&gt;&quot;, &quot;correct_when&quot;: &quot;Shows &gt;: &gt; (9 fives is more than 6 fives)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 12}, &quot;pics&quot;: {&quot;&lt;&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;&lt;&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;64\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;=&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;=&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;&gt;&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;64\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;&gt;&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: <, > or = for 5 × 9 and 6 × 5.",
+    "steps": [
+     "5 × 9 is the same as 9 × 5.",
+     "9 × 5 is 9 groups of 5.",
+     "6 × 5 is 6 groups of 5.",
+     "9 groups is more than 6 groups.",
+     "So 5 × 9 > 6 × 5. Circle >."
+    ],
+    "why": "9 fives is more than 6 fives: 45 is more than 30.",
+    "say": [
+     "5 × 9 is 9 × 5.",
+     "9 fives or 6 fives.",
+     "More groups of 5 is more.",
+     "5 × 9 > 6 × 5."
+    ],
+    "answer": "5 × 9 > 6 × 5.",
+    "ask": "Compare. 5 × 9 ? 6 × 5 {<|*>|=}",
+    "pic": {
+     "fp": "3siggl",
+     "first": true,
+     "make": [
+      [
+       "Make 9 rows of 5 counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "9 groups of 5",
+            "k",
+            24
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Next to it, make 6 rows of 5 counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "9 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            6,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "6 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Which has more rows of 5?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "9 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            6,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "6 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Turn 5 × 9 around. It is the same as 9 × 5.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            5,
+            9,
+            {}
+           ],
+           [
+            "t",
+            "5 × 9",
+            "k",
+            24
+           ]
+          ],
+          [
+           "t",
+           "=",
+           "k",
+           40
+          ],
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "9 × 5",
+            "k",
+            24
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "9 × 5 is 9 groups of 5. 6 × 5 is 6 groups of 5.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "9 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            6,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "6 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Every group has 5. Which side has more groups?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "9 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            6,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "6 groups of 5",
+            "k",
+            24
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle <, > or =.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cmp",
+          "9 fives",
+          "6 fives",
+          36
+         ],
+         [
+          "opt",
+          [
+           "<",
+           ">",
+           "="
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           5,
+           9,
+           {}
+          ],
+          [
+           "t",
+           "5 × 9",
+           "k",
+           24
+          ]
+         ],
+         [
+          "t",
+          "=",
+          "k",
+          40
+         ],
+         [
+          "col",
+          [
+           "arr",
+           9,
+           5,
+           {}
+          ],
+          [
+           "t",
+           "9 × 5",
+           "k",
+           24
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           9,
+           5,
+           {}
+          ],
+          [
+           "t",
+           "9 groups of 5",
+           "k",
+           24
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           9,
+           5,
+           {}
+          ],
+          [
+           "t",
+           "9 groups of 5",
+           "k",
+           24
+          ]
+         ],
+         [
+          "col",
+          [
+           "arr",
+           6,
+           5,
+           {}
+          ],
+          [
+           "t",
+           "6 groups of 5",
+           "k",
+           24
+          ]
+         ],
+         {
+          "gap": 60
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           9,
+           5,
+           {}
+          ],
+          [
+           "t",
+           "9 groups: more",
+           "k",
+           24
+          ]
+         ],
+         [
+          "col",
+          [
+           "arr",
+           6,
+           5,
+           {}
+          ],
+          [
+           "t",
+           "6 groups",
+           "k",
+           24
+          ]
+         ],
+         {
+          "gap": 60
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            9,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "5 × 9",
+            "k",
+            24
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            6,
+            5,
+            {}
+           ],
+           [
+            "t",
+            "6 × 5",
+            "k",
+            24
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 9 > 6 × 5"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the groups.",
+    "ask": "Is 9 fives more than 6 fives?",
+    "right": "> (9 fives is more than 6 fives)",
+    "mistake": "Circles <: compares the first numbers, 5 and 6, not the groups of 5."
+   },
+   "materials": "15 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Find the missing numbers.\", work=eqs(\"{S} = 12 × 5\", \"45 = 5 × {S}\"), a=\"60 · 9\", notes=\"ASK: 'Count 12 fives.' (60.) Then: 'How many 5s make 45?' Count in 5s on fingers: 9.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 12}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5, &quot;upTo&quot;: 12}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 12, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 60}]\"></div><h4>Introduce</h4><p>In this problem we find missing numbers.</p><h4>Teaching point</h4><p>= means “is the same as”, so the answer can come first.</p><h4>How to do it</h4><ol><li>Count 12 fives: 60.</li><li>How many 5s make 45? 9.</li></ol><h4>Teacher words</h4><p>“How many 5s make 45?”</p><h4>Students say</h4><p>“Equal means the same amount. 60 = 12 × 5. 45 = 5 × 9.”</p><h4>ELL access</h4><p>Students say: “*Equal* means / the same amount. | [60] = 12 × 5. / 45 = 5 × [9].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 45 = 5 × ? only. Count 5s to 45 on fingers.</p><h4>Watch for</h4><p>Writing 40 for 5 × ___ = 45. Response: “The box is how many 5s.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 5, &quot;total&quot;: 45}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 12 cubes. Each cube stands for 5.</li><li>Touch each cube and count in 5s.</li><li>Put out 1 cube for each 5 as you count to 45.</li><li>Count those cubes.</li></ol><h5>Visual</h5><ol><li>Jump 12 times in 5s.</li><li>Read the number you land on.</li><li>Jump in 5s to 45.</li><li>Count the jumps.</li></ol><h5>Teacher words</h5><p>“The missing number is how many 5s.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with your number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ = 9 \\u00d7 5.&quot;, &quot;choices&quot;: [44, 45, 46], &quot;answer&quot;: 45, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;40 = 5 \\u00d7 ___.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 60 and 9 (or holds up the cards): 60 \\u00b7 9&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;]]}, &quot;choices&quot;: [59, 60, 61], &quot;answer&quot;: 60, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: ? = 12 × 5 and 45 = 5 × ?",
+    "steps": [
+     "Count in 5s, 12 times: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60.",
+     "Count up in 5s to 45.",
+     "That is 9 jumps, so 9 fives make 45.",
+     "So 60 = 12 × 5 and 45 = 5 × 9."
+    ],
+    "why": "12 jumps of 5 land on 60. 9 jumps of 5 land on 45.",
+    "say": [
+     "Count in 5s 12 times: 60.",
+     "60 = 12 × 5.",
+     "9 jumps of 5 make 45.",
+     "45 = 5 × 9."
+    ],
+    "answer": "60 = 12 × 5 and 45 = 5 × 9."
+   },
+   "g3": {
+    "say": "Count how many 5s make 45.",
+    "ask": "What is 12 × 5?",
+    "right": "60 · 9",
+    "mistake": "45 = 5 × __: writes 10: counts one 5 too many."
+   },
+   "materials": "12 linking cubes"
+  }
+ ]
+}

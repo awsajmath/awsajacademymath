@@ -1,0 +1,1174 @@
+{
+ "id": "G5_Percentage_of_an_amount_multi_step",
+ "module": "g5_percentage_of_an_amount_multi_step",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle all the ways to find 80% of 300.\", work=choices([\"100% − 20%\", \"80 × 300\", \"8 × 10%\", \"50% + 30%\"]),\n a=\"100% − 20%, 8 × 10%, 50% + 30% (all give 240)\", notes=\"300 − 60 = 240. 8 × 30 = 240. 150 + 90 = 240. 80 × 300 is far too big.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 300, &quot;groups&quot;: 10, &quot;each&quot;: 30.0}]\"></div><h4>Introduce</h4><p>In this problem we find all the ways.</p><h4>Teaching point</h4><p>Every way that makes 80% gives 240. 80 × 300 is not a percent.</p><h4>How to do it</h4><ol><li>Work out each way.</li><li>Circle the ones that make 240.</li></ol><h4>ELL access</h4><p>Students say: “Each way must / *make 80%*. | [100% − 20%], [8 × 10%] / and [50% + 30%]. / Each gives [240].”</p><h4>Tier 2-3 access</h4><p>Fewer: check 8 × 10% and 50% + 30% only. Give 10% = 30 first.</p><h4>Watch for</h4><p>Circling 80 × 300. Response: “Is 80% bigger or smaller than 300?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 300, &quot;groups&quot;: 10, &quot;each&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 80, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 300 as a strip (paper or cubes) for 100%.</li><li>Fold or cut it into 10 equal parts: each part is 10% = 30.</li><li>100% − 20% = 300 − 60 = 240.</li><li>8 × 10% = 8 × 30 = 240.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 10, &quot;shade&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Bar model: 300 on top, 10 equal parts of 10% below.</li><li>100% − 20% = 300 − 60 = 240.</li><li>8 × 10% = 8 × 30 = 240.</li><li>50% + 30% = 150 + 90 = 240.</li><li>Answer: 240.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 300, &quot;groups&quot;: 10, &quot;each&quot;: &quot;?&quot;}]\"></div><h5>Teacher words</h5><p>“Many ways make 80%. 80 × 300 is far too big.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 300, &quot;groups&quot;: 10, &quot;each&quot;: 30.0}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;label&quot;: &quot;%&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 300, &quot;step&quot;: 30, &quot;label&quot;: &quot;amount&quot;}, &quot;pairs&quot;: [[100, 300], [80, &quot;?&quot;]], &quot;answers&quot;: [240]}, {&quot;k&quot;: &quot;percentgrid&quot;, &quot;shaded&quot;: 80}]\" data-meta=\"{&quot;percentgrid&quot;: {&quot;name&quot;: &quot;Percent grid&quot;, &quot;why&quot;: &quot;A 100 grid read as percent, fraction and decimal at once.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: which ways find 80% of 300?",
+    "steps": [
+     "Find 10%: 300 ÷ 10 = 30. 80% is 8 parts: 8 × 30 = 240.",
+     "100% − 20%: 300 − 60 = 240. Yes.",
+     "8 × 10%: 8 × 30 = 240. Yes.",
+     "50% + 30%: 150 + 90 = 240. Yes.",
+     "80 × 300 is 80 bars of 300. It is far too big. No.",
+     "So circle 100% − 20%, 8 × 10% and 50% + 30%."
+    ],
+    "why": "Each of the 3 ways makes 240, which is 80% of 300.",
+    "say": [
+     "80% of 300 is 240.",
+     "Three ways make 240.",
+     "80 × 300 does not."
+    ],
+    "answer": "100% − 20%, 8 × 10%, 50% + 30%",
+    "ask": "Circle all the ways to find 80% of 300. // {*100% − 20%|80 × 300|*8 × 10%|*50% + 30%}",
+    "pic": {
+     "fp": "10sicpl",
+     "first": true,
+     "make": [
+      [
+       "Take a paper strip for 300. This is 100%. Fold it into 10 equal parts. 1 part is 10%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "300",
+          "n": [
+           10,
+           30,
+           "10%",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Share 300 into the 10 parts. How much is 1 part? 300 ÷ 10 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "300",
+          "n": [
+           10,
+           30,
+           "?",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "1 part is 30. Color 8 parts. This is 80%. How much is it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "300",
+          "n": [
+           10,
+           30,
+           "30",
+           "o"
+          ],
+          "shade": 8,
+          "under": [
+           [
+            0,
+            7,
+            "80% = ?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for 300 with 10 parts. 8 × 10% is 8 parts. Is this 80%?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "8 × 10%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ]
+          ],
+          "top": "300"
+         }
+        ]
+       }
+      ],
+      [
+       "100% − 20%: start with all 10 parts. Take away 2 parts. How many parts are left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "8 × 10%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ]
+          ],
+          "top": "300"
+         },
+         {
+          "lab": "100% − 20%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o",
+            "x"
+           ],
+           [
+            30,
+            "30",
+            "o",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "50% + 30%: color 5 parts. Then color 3 parts. How many parts are colored?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "8 × 10%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ]
+          ],
+          "top": "300"
+         },
+         {
+          "lab": "100% − 20%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o",
+            "x"
+           ],
+           [
+            30,
+            "30",
+            "o",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "50% + 30%",
+          "parts": [
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "g"
+           ],
+           [
+            30,
+            "30",
+            "g"
+           ],
+           [
+            30,
+            "30",
+            "g"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "80 × 300 is 80 bars of 300. Here are only 3 of the bars. Is this 80% of 1 bar?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "80%",
+          "parts": [
+           [
+            240,
+            "80%",
+            "o"
+           ],
+           [
+            60,
+            "",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "3 × 300",
+          "parts": [
+           [
+            300,
+            "300",
+            "p"
+           ],
+           [
+            300,
+            "300",
+            "p"
+           ],
+           [
+            300,
+            "300",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So circle every way that gives 8 parts of 30.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "8 × 10%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ]
+          ],
+          "top": "300"
+         },
+         {
+          "lab": "100% − 20%",
+          "parts": [
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o"
+           ],
+           [
+            30,
+            "30",
+            "o",
+            "x"
+           ],
+           [
+            30,
+            "30",
+            "o",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "50% + 30%",
+          "parts": [
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "b"
+           ],
+           [
+            30,
+            "30",
+            "g"
+           ],
+           [
+            30,
+            "30",
+            "g"
+           ],
+           [
+            30,
+            "30",
+            "g"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ],
+           [
+            30,
+            "30",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "8 × 10%",
+         "parts": [
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ]
+         ],
+         "top": "300",
+         "under": [
+          [
+           0,
+           7,
+           "240"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "100% − 20%",
+         "parts": [
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o",
+           "x"
+          ],
+          [
+           30,
+           "30",
+           "o",
+           "x"
+          ]
+         ],
+         "top": "300",
+         "under": [
+          [
+           0,
+           7,
+           "240"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "8 × 10%",
+         "parts": [
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ]
+         ],
+         "top": "300",
+         "under": [
+          [
+           0,
+           7,
+           "240"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "50% + 30%",
+         "parts": [
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ]
+         ],
+         "top": "300",
+         "under": [
+          [
+           0,
+           7,
+           "240"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "80%",
+         "parts": [
+          [
+           240,
+           "80%",
+           "o"
+          ],
+          [
+           60,
+           "",
+           "w"
+          ]
+         ]
+        },
+        {
+         "lab": "3 × 300",
+         "parts": [
+          [
+           300,
+           "300",
+           "p"
+          ],
+          [
+           300,
+           "300",
+           "p"
+          ],
+          [
+           300,
+           "300",
+           "p"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "8 × 10%",
+         "parts": [
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ]
+         ],
+         "top": "300"
+        },
+        {
+         "lab": "100% − 20%",
+         "parts": [
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o",
+           "x"
+          ],
+          [
+           30,
+           "30",
+           "o",
+           "x"
+          ]
+         ]
+        },
+        {
+         "lab": "50% + 30%",
+         "parts": [
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "b"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ],
+          [
+           30,
+           "30",
+           "g"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ],
+          [
+           30,
+           "30",
+           "w"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Each way must make 80% of 300.",
+    "ask": "Which ways find 80% of 300?",
+    "right": "100% − 20%, 8 × 10%, 50% + 30% (all give 240)",
+    "mistake": "Circles 80 × 300: thinks 80% means times 80."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

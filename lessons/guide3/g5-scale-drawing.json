@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Each square represents 4 m.",
-   "ask": "What is 5 × 4?",
+   "say": "Each square represents 6 m.",
+   "ask": "What is 7 × 6?",
    "look_for": {
-    "right": "b) 20 m",
-    "mistake": "Choosing a) 9 m: adds 5 + 4."
+    "right": "c) 42 m",
+    "mistake": "Choosing a) 13 m: adds 7 + 6."
    }
   },
   {

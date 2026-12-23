@@ -498,5 +498,42 @@
     ["So count the jumps. Write how many more bags Amir needs.", "="]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: how many counters Noor has now.",
+  "steps": [
+   "3 bags of 100 is 3 hundreds = 300.",
+   "5 more bags of 100 is 5 hundreds = 500.",
+   "Put them together: 300 + 500.",
+   "So 300 + 500 = 800. Noor has 800 counters."
+  ],
+  "why": "Add hundreds like ones. 3 + 5 = 8, and 3 hundreds + 5 hundreds = 8 hundreds.",
+  "say": [
+   "3 hundreds and 5 hundreds.",
+   "That is 8 hundreds.",
+   "Noor has 800 counters."
+  ],
+  "answer": "Noor has 800 counters now.",
+  "pic": {"fp": "121ycjm", "make": [["Take 1 hundred flat for each bag. Put out 3 flats.", {"k": "gk", "p": [["b10", 3, 0, 0]]}], ["Noor gets 5 more bags. Put out 5 more flats.", {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [5, 0, 0]}]]}], ["Touch each flat. Count all the hundreds.", {"k": "gk", "p": [["b10", 3, 0, 0, {"a": [5, 0, 0]}]]}]], "see": [["Read the story two times. Point to the 3 blue bags. Point to the 5 more bags.", {"k": "own"}], ["Draw a bar for the 3 bags. Each part is 100.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 H265 V67 H1 Z", "r"]]}, {"k": "bar", "rows": [{"parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"]], "under": [[0, 2, "3 hundreds"]]}]}]], ["Join 5 more parts of 100. The whole bar is what Noor has now.", [{"k": "own", "h": 150, "marks": [["path", "M1,83 H445 V149 H1 Z", "r"]]}, {"k": "bar", "rows": [{"parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"]], "top": "?", "under": [[0, 2, "3 hundreds"], [3, 7, "5 hundreds"]]}]}]], ["Start at 300. Make 5 jumps of 100.", [{"k": "own", "h": 150, "marks": [["path", "M1,83 H445 V149 H1 Z", "r"]]}, {"k": "line", "lo": 0, "hi": 900, "step": 100, "jumps": [[300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"]], "ask": [800]}]], ["So write how many counters Noor has now.", "="]]},
+  "fill": [
+   "800"
+  ]
+ },
+ "youdo-11": {
+  "goal": "We find: how many crayons are in 9 boxes.",
+  "steps": [
+   "Each box has 100 crayons.",
+   "There are 9 boxes. That is 9 hundreds.",
+   "Count in 100s: 100, 200, 300, and on to the last box.",
+   "So 9 hundreds = 900. There are 900 crayons."
+  ],
+  "why": "Count hundreds like ones: 1 hundred, 2 hundreds, 3 hundreds.",
+  "say": [
+   "There are 9 boxes.",
+   "Count in hundreds.",
+   "There are 9 hundred crayons."
+  ],
+  "answer": "There are 900 crayons.",
+  "pic": {"fp": "ptb0el", "make": [["Take 1 hundred flat for 1 box. It is 100 crayons.", {"k": "gk", "p": [["b10", 1, 0, 0]]}], ["Take 1 flat for each box. Put out 9 flats.", {"k": "gk", "p": [["b10", 9, 0, 0]]}], ["Touch each flat. Count in 100s: 100, 200, and go on to the last flat.", {"k": "gk", "p": [["b10", 9, 0, 0]]}]], "see": [["Read the story two times. Look at the boxes. Each box has 100 crayons.", {"k": "own"}], ["Look at the picture. Touch each box. Count the boxes.", {"k": "own", "marks": [["t", 15, 16, "1", "r", 20], ["t", 105, 16, "2", "r", 20], ["t", 195, 16, "3", "r", 20], ["t", 285, 16, "4", "r", 20], ["t", 375, 16, "5", "r", 20], ["t", 15, 88, "6", "r", 20], ["t", 105, 88, "7", "r", 20], ["t", 195, 88, "8", "r", 20], ["t", 285, 88, "9", "r", 20]], "crop": [-4, -2, 454, 146]}], ["Make 1 jump of 100 for each box: 9 jumps.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"]], "ask": [900]}]], ["So write the number where the last jump lands.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"]], "ask": [900]}]]]}
  }
 }

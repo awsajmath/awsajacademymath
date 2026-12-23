@@ -1,0 +1,35 @@
+{
+ "id": "G4_Divide_with_an_area_model",
+ "module": "g4_divide_with_an_area_model",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "P(84, 6)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;mode&quot;: &quot;divide&quot;, &quot;area&quot;: 84, &quot;b&quot;: 6, &quot;a&quot;: &quot;?&quot;, &quot;answer&quot;: 14}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div><h4>Introduce</h4><p>We find 84 ÷ 6 with an area model.</p><h4>Teaching point</h4><p>84 is the area and 6 is the side. We find the other side in easy parts: 10, 4.</p><h4>How to do it</h4><ol><li>Write 6 on the side and 84 for the area.</li><li>6 × 10 = 60. Take it away: 24 left.</li><li>6 × 4 = 24. Take it away: 0 left.</li><li>Add the parts on top: 10 + 4 = 14.</li></ol><h4>ELL access</h4><p>Students say: “6 × 10 = 60. / *Take it away*: [24] left. / 6 × [4] = 24. | 10 + 4 = [14]. / 84 ÷ 6 = [14].”</p><h4>Tier 2-3 access</h4><p>Give the first part: 6 × 10 = 60 is written in the model. Student does the rest with the multiplication chart.</p><h4>Watch for</h4><p>Writing 78 (84 − 6). Response: “Divide: how many groups of 6?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;mode&quot;: &quot;divide&quot;, &quot;area&quot;: 84, &quot;b&quot;: 6, &quot;a&quot;: &quot;?&quot;, &quot;answer&quot;: 14}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 84 with base 10 flats (hundreds), rods (tens) and unit cubes (ones).</li><li>Share them into 6 equal rows: flats first, then rods, then cubes (exchange when you need to).</li><li>One row has 14.</li></ol><h5>Visual</h5><ol><li>Draw a rectangle with 6 on the side.</li><li>Split it into 2 parts: 10, 4 on top.</li><li>Take away each part in the What is left? column.</li></ol><h5>Teacher words</h5><p>“6 times what fits? Take it away. Add the parts on top.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;mode&quot;: &quot;divide&quot;, &quot;area&quot;: 84, &quot;b&quot;: 6, &quot;a&quot;: &quot;?&quot;, &quot;answer&quot;: 14}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;84&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: 84 ÷ 6 = ?",
+    "steps": [
+     "Write 6 on the side and 84 inside.",
+     "Tens of 6: count in 60s: 60. Take 60 away. 24 is left.",
+     "Count in 6s to 24: 6, 12, 18, 24. Nothing is left.",
+     "So 10 + 4 = 14. 84 ÷ 6 = 14."
+    ],
+    "why": "We take away the biggest groups of 6 first. The parts on top add to the answer.",
+    "say": [
+     "Take away big groups of 6.",
+     "Add the parts on top.",
+     "84 ÷ 6 = 14."
+    ],
+    "answer": "84 ÷ 6 = 14."
+   },
+   "g3": {
+    "say": "Use the area model and the multiplication chart.",
+    "ask": "How many 6s fit in 84?",
+    "right": "14 (10 + 4)",
+    "mistake": "Starts with 6 × 20 = 120: more than 84."
+   },
+   "materials": "8 base 10 rods, 24 base 10 unit cubes"
+  }
+ ]
+}

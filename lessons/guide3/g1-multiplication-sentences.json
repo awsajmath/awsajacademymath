@@ -18,7 +18,7 @@
   {"n": 16, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 3?", "look_for": {"right": "2 × 5, 5 × 2, 1 × 10 or 10 × 1", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 4 × 3?", "look_for": {"right": "1: 4 × 3 = 12 · 2: 5 × 2 = 10 · 3: 2 × 5, 5 × 2, 1 × 10 or 10 × 1", "mistake": "Writes 7 for 4 × 3, adding."}},
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 5 × 4?", "look_for": {"right": "1: 5 × 4 = 20 · 2: 2 × 6, 6 × 2, 3 × 4, 4 × 3, 1 × 12 or 12 × 1", "mistake": "Writes 9 for 5 × 4, adding."}},
-  {"n": 19, "say": "Count the groups, then count how many in each.", "ask": "How many are in each group?", "look_for": {"right": "9 × 1 = 9 (3 × 3 = 9 is right too: 3 rows of 3)", "mistake": "Writes 1 × 9 = 9: puts the number in each group first."}},
+  {"n": 19, "say": "Count the groups, then count how many in each.", "ask": "How many are in each group?", "look_for": {"right": "7 × 1 = 7", "mistake": "Writes 1 × 7 = 7: puts the number in each group first."}},
   {"n": 20, "say": "Count in 5s, not 1s.", "ask": "What is 6 × 5?", "look_for": {"right": "6 × 5 = 30", "mistake": "Writes 11, adding 6 and 5."}},
   {"n": 21, "say": "Draw the circles first.", "ask": "What is 4 + 4?", "look_for": {"right": "8", "mistake": "Draws 4 groups of 2."}},
   {"n": 22, "say": "Draw a picture if it helps.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "15 · 15", "mistake": "Writes 8, adding 3 and 5."}},

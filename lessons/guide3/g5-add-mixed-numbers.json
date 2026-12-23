@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Change both parts to tenths.",
-   "ask": "What is 4 3/5 + 1 1/2?",
+   "ask": "What is 1 4/5 + 3 1/2?",
    "look_for": {
-    "right": "6 1/10",
-    "mistake": "Writing 5 11/10 and stopping."
+    "right": "5 3/10",
+    "mistake": "Writing 4 13/10 and stopping."
    }
   },
   {

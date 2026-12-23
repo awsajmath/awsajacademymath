@@ -542,5 +542,40 @@
     [{"k": "own", "marks": [], "crop": [-4, -4, 370, 62], "h": 130}, {"k": "gk", "p": [["t", "I know 70 is a multiple of 10", "b", 26], ["t", "because it ends in 0.", "b", 26]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how many packs of 10 make 50 crayons.",
+  "steps": [
+   "1 pack is 10 crayons.",
+   "Count in tens to 50: 10, 20, 30, 40, 50.",
+   "Count how many tens you said.",
+   "So 10 × 5 = 50. There are 5 packs."
+  ],
+  "why": "50 is made of tens only. Each ten is 1 pack.",
+  "say": [
+   "10, 20, 30, 40, 50.",
+   "50 is 5 tens.",
+   "There are 5 packs."
+  ],
+  "answer": "10 × 5 = 50. There are 5 packs.",
+  "pic": {"fp": "1yrjhas", "make": [["Take 50 cubes for the 50 crayons.", {"k": "gk", "p": [["b10", 0, 0, 50, {"lab": "50 crayons"}]]}], ["Join 10 cubes to make 1 pack. How many are left? 50 − 10 = ?", {"k": "gk", "p": [["b10", 0, 1, 40, {"lab": "1 pack, ? left"}]]}], ["50 − 10 = 40. There are 40 left.", {"k": "gk", "p": [["b10", 0, 1, 40, {"lab": "1 pack, 40 left"}]]}], ["Make 1 more pack of 10. Do it again and again until 0 are left. Count your packs.", {"k": "gk", "p": [["b10", 0, 2, 30, {"lab": "2 packs, 30 left"}]]}]], "see": [["Read the story two times. Look at the packs. There are 10 crayons in each pack.", {"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20], ["t", 546, 76, "10", "b", 20]], "crop": [-3, -4, 610, 96]}], ["Start at 0. 1 pack is a jump of 10. 2 packs: 10 + 10 = ?", [{"k": "own", "marks": [["ring", 1, 1, 114, 59], ["ring", 123, 1, 114, 59]], "crop": [-3, -4, 610, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ask": [20]}]], ["10 + 10 = 20. 2 packs have 20 crayons.", [{"k": "own", "marks": [["ring", 1, 1, 114, 59], ["ring", 123, 1, 114, 59]], "crop": [-3, -4, 610, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ring": [20]}]], ["So keep jumping in tens. Stop at 50. Write how many packs.", [{"k": "own", "crop": [-3, -4, 610, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ring": [50]}]]], "write": [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20], ["t", 546, 76, "10", "b", 20]], "crop": [-3, -4, 610, 96]}, [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20], ["t", 546, 76, "10", "b", 20]], "crop": [-3, -4, 610, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]], "ring": [50]}], [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20], ["t", 546, 76, "10", "b", 20]], "crop": [-3, -4, 610, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"]], "ring": [50]}, {"k": "gk", "p": [["eq", "10 × [?] = 50", 30]]}], [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20], ["t", 546, 76, "10", "b", 20]], "crop": [-3, -4, 610, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"], [20, 30, "3 packs"], [30, 40, "4 packs"], [40, 50, "5 packs"]], "ring": [50]}, {"k": "gk", "p": [["eq", "10 × {b:5} = 50", 30]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 17 × 10.",
+  "steps": [
+   "17 tens is 10 tens and 7 tens.",
+   "10 × 10 = 100.",
+   "7 × 10 = 70.",
+   "Put the two parts together.",
+   "So 100 + 70 = 170. 17 × 10 = 170."
+  ],
+  "why": "17 × 10 means 17 tens. 10 tens make 1 hundred.",
+  "say": [
+   "10 tens make 100.",
+   "7 tens make 70.",
+   "17 tens make 170."
+  ],
+  "answer": "10 × 10 = 100, 7 × 10 = 70, 17 × 10 = 170.",
+  "pic": {"fp": "1uzcaya", "make": [["Take 17 rods. 1 rod is 1 ten. Put 10 rods together, then 7 rods.", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 7, 0, {"lab": "7 rods"}]]]}], ["Exchange the 10 rods for 1 flat. How much is 1 flat?", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "?"}], ["b10", 0, 7, 0, {"lab": "7 rods"}]]]}], ["1 flat is 100. Now count the 7 rods in tens. Put the two parts together.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 7, 0, {"lab": "?"}]]]}]], "see": [["17 × 10 is 17 tens. Look at the 2 ten frames. Each counter is 10.", {"k": "own"}], ["The first frame is full. It has 10 tens. 10 × 10 = ?", {"k": "own", "marks": [["t", 84.0, 92, "?", "b", 30], ["ring", 1, 1, 166, 70]], "crop": [-4, -6, 350, 116]}], ["10 × 10 = 100. 10 tens make 1 hundred.", {"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["ring", 1, 1, 166, 70]], "crop": [-4, -6, 350, 116]}], ["Now the other frame. It has 7 tens. 7 × 10 = ?", {"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["t", 258.0, 92, "?", "b", 30], ["ring", 175, 1, 166, 70]], "crop": [-4, -6, 350, 116]}], ["7 × 10 = 70.", {"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["t", 258.0, 92, "70", "b", 30], ["ring", 175, 1, 166, 70]], "crop": [-4, -6, 350, 116]}], ["So put the two parts together. Write how much 17 × 10 is.", [{"k": "own", "marks": [["t", 84.0, 92, "100", "b", 30], ["t", 258.0, 92, "70", "b", 30]], "crop": [-4, -6, 350, 116], "h": 150}, {"k": "eq", "rows": ["100 + 70 = ?"]}]]]}
  }
 }

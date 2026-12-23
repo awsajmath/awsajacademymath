@@ -380,5 +380,26 @@
   ],
   "answer": "4 + 4 + 4 = 12, 3 × 4 = 12",
   "keep": [{"k": "own", "crop": [0, -2, 248, 104], "marks": [["t", 38.6, 90, "4", "k", 32], ["t", 123.8, 90, "4", "k", 32], ["t", 209, 90, "4", "k", 32]]}, [{"k": "own", "crop": [0, -2, 248, 104], "marks": [["t", 38.6, 90, "4", "k", 32], ["t", 123.8, 90, "4", "k", 32], ["t", 209, 90, "4", "k", 32], ["t", 81, 90, "+", "k", 32], ["t", 166, 90, "+", "k", 32]]}, {"k": "gk", "p": [["eq", "4 + 4 + 4 = [?]", 36]]}], [{"k": "own", "crop": [0, -2, 248, 104], "marks": [["t", 38.6, 90, "1", "b", 32], ["t", 123.8, 90, "2", "b", 32], ["t", 209, 90, "3", "b", 32]]}, {"k": "gk", "p": [["eq", "4 + 4 + 4 = {b:12}", 36]]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the groups sentence and the multiplication and the addition.",
+  "steps": [
+   "Count the groups: 5.",
+   "Count in 1 group: 3.",
+   "Count in 3s: 3, 6, 9, 12. Then 3 more.",
+   "Write the multiplication: 5 groups of 3 is 5 × 3.",
+   "Write the addition, one 3 for each group: 3 + 3 + 3 + 3 + 3.",
+   "So 5 groups of 3, 5 × 3 = 15, 3 + 3 + 3 + 3 + 3 = 15."
+  ],
+  "why": "The first number is the groups, the second is how many in each.",
+  "say": [
+   "5 groups of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "There are 5 equal groups of 3. 5 × 3 = 15. 3 + 3 + 3 + 3 + 3 = 15.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "r", "ring": [0], "names": ["3", "", "", "", ""]}, 1, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "r", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["5 × 3 = ?"]}], [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "r", "names": ["3", "3", "3", "3", "3"]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3"]}], [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "r", "names": ["3", "6", "9", "12", "15"]}, {"k": "eq", "rows": ["5 groups of 3", "5 × 3 = 15", "3 + 3 + 3 + 3 + 3 = 15"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "r", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["3, 6, 9, 12, ?"]}], [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "r", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["5 groups of 3", "5 × 3 = ?", "3 + 3 + 3 + 3 + 3 = ?"], "size": 30}]]
  }
 }

@@ -25,9 +25,9 @@
   {"n": 23, "say": "Let's count on 5.", "ask": "Where do you end?", "look_for": {"right": "7", "mistake": "Ends at 6: counts 2 as the first hop."}},
   {"n": 24, "say": "Let's count on from a word.", "ask": "What numbers come after three?", "look_for": {"right": "4, 5, 6", "mistake": "Writes 1, 2, 3: cannot read three, so starts at 1."}},
   {"n": 25, "say": "Let's count on 3.", "ask": "Where do you end?", "look_for": {"right": "7", "mistake": "Ends at 6: counts 4 as the first hop."}},
-  {"n": 26, "say": "Let's check Khalid.", "ask": "Is it true or false?", "look_for": {"right": "False. Khalid skips 5.", "mistake": "Circles True: does not notice that 5 is missing."}},
-  {"n": 27, "say": "Let's count on 3.", "ask": "Where do you end?", "look_for": {"right": "9", "mistake": "Ends at 6: counts 4 as the first hop."}},
-  {"n": 28, "say": "Let's complete a track from 7.", "ask": "What numbers are missing?", "look_for": {"right": "4, 5, 6, 8, 9", "mistake": "Writes 9, 10, 11: skips 8."}},
+  {"n": 26, "say": "Let's check Khalid.", "ask": "Is it true or false?", "look_for": {"right": "False. Khalid skips 8.", "mistake": "Circles True: does not notice that 8 is missing."}},
+  {"n": 27, "say": "Let's count on 4.", "ask": "Where do you end?", "look_for": {"right": "8", "mistake": "Ends at 7: counts 4 as the first jump."}},
+  {"n": 28, "say": "Let's complete a track from 3.", "ask": "What numbers are missing?", "look_for": {"right": "5, 6, 7, 9, 10", "mistake": "Writes 5, 6, 7, 8, 9: does not see that 8 is there."}},
   {"n": 29, "say": "Let's count on 3 with no track.", "ask": "Where do you end?", "look_for": {"right": "10", "mistake": "Ends at 9: says 7 as the first count."}},
   {"n": 30, "say": "Let's circle the number after 8.", "ask": "What comes after 8?", "look_for": {"right": "9", "mistake": "Circles 7: picks the number before 8, not after."}}
  ]}

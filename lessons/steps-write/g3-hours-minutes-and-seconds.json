@@ -391,5 +391,40 @@
    "6 × 60 = 360."
   ],
   "answer": "6 × 60 = 360."
+ },
+ "youdo-8": {
+  "goal": "We find: the time 49 minutes after 8:47.",
+  "steps": [
+   "Start at 8:47.",
+   "Jump on 13 minutes to 9:00.",
+   "Jump on 36 more minutes. Where do you land?",
+   "So the time is 9:36. Draw the hands at 9:36."
+  ],
+  "why": "From 8:47 to 9:36 is 49 minutes.",
+  "say": [
+   "Start at 8:47.",
+   "Jump to the o’clock first.",
+   "It ends at 9:36."
+  ],
+  "answer": "The time is 9:36.",
+  "keep": [{"k": "open", "stops": ["8:47", "", "?"], "at": [0.0, 26.5, 100.0]}, {"k": "open", "stops": ["8:47", "9:00", "?"], "at": [0.0, 26.5, 100.0], "jumps": [[0, 1, "+13 min"]]}, {"k": "open", "stops": ["8:47", "9:00", "?"], "at": [0.0, 26.5, 100.0], "jumps": [[0, 1, "+13 min"], [1, 2, "+36 min"]]}, {"k": "gk", "p": [["clk", 9, 36, {"lab": "9:36", "r": 100}]]}]
+ },
+ "youdo-9": {
+  "goal": "We decide: is 1 hour 100 minutes?",
+  "steps": [
+   "The minute hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10 ... 60.",
+   "60 is not 100. Time does not count in 100s.",
+   "So circle False. 1 hour = 60 minutes."
+  ],
+  "why": "Once round the clock is 60 minutes, not 100.",
+  "say": [
+   "Time is not in 100s.",
+   "1 hour is 60 minutes.",
+   "It is false."
+  ],
+  "answer": "False. 1 hour = 60 minutes.",
+  "ask": "Hamad says: “1 hour = 100 minutes.” Circle True or False. {True|*False}",
+  "pic": {"fp": "uqzexi", "first": true, "make": [["Take a clock. Put the long hand on 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Turn the long hand once round, back to 12. This is 1 hour.", {"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}]], "see": [["Look at a clock. The long hand counts the minutes. It starts at 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Count in 5s from 12: 5, 10, 15 ... Go all the way round.", {"k": "gk", "p": [["clk", 3, 15, {"r": 120, "a": [0, 15]}]]}], ["The long hand is back at 12. 1 hour is over. How many minutes did you count?", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = ? minutes"]}]], ["So compare your number with 100. Circle True or False.", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["Hamad: 1 hour = 100 minutes"], "size": 30}]]], "write": [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["12 × 5 = 60 minutes"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["60 is not 100"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = 60 minutes"]}]]}
  }
 }

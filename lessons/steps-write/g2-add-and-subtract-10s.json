@@ -398,5 +398,22 @@
     ["So count the rods. Write how many tens.", {"+": 1}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 863 + 30 and 863 − 40.",
+  "steps": [
+   "863 + 30: 30 is 3 tens. Add 3 ten counters.",
+   "6 tens + 3 tens = 9 tens.",
+   "863 − 40: 40 is 4 tens. Take 4 ten counters.",
+   "6 tens − 4 tens = 2 tens.",
+   "So 863 + 30 = 893 and 863 − 40 = 823."
+  ],
+  "why": "Only the tens digit changes. The 8 hundreds and 3 ones stay.",
+  "say": [
+   "Only the tens digit changes.",
+   "863 + 30 = 893.",
+   "863 − 40 = 823."
+  ],
+  "answer": "863 + 30 = 893 and 863 − 40 = 823."
  }
 }

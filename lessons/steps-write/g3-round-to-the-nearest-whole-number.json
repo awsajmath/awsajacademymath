@@ -412,5 +412,22 @@
   ],
   "answer": "4.3 is closer to 4.",
   "keep": [1, {"k": "gk", "p": [["nl", 4, 5, 0.1, {"m": {"4.3": "r"}, "j": [[4.3, 4, "3 tenths"], [4.3, 5, "7 tenths"]], "l": [4, 5]}]]}, {"k": "gk", "p": [["nl", 4, 5, 0.1, {"m": {"4.3": "r", "4": "b"}, "j": [[4.3, 4, "3 tenths"], [4.3, 5, "7 tenths"]], "l": [4, 5]}], ["eq", "4.3 is closer to {b:4}", 34]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 34.7 rounded to the nearest whole number.",
+  "steps": [
+   "34.7 is between 34 and 35.",
+   "Mark halfway: 34.5.",
+   "34.7 is after halfway.",
+   "34.7 is nearer 35 than 34.",
+   "So 34.7 rounds to 35. Circle c) 35."
+  ],
+  "why": "34.7 is after halfway, 34.5, so it is nearer 35.",
+  "say": [
+   "34.7 is between 34 and 35.",
+   "It is after halfway.",
+   "34.7 rounds to 35."
+  ],
+  "answer": "34.7 rounds to 35. Circle c) 35."
  }
 }

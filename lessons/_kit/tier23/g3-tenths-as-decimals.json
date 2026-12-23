@@ -25,6 +25,8 @@
   "56e77e32ed": "Choice of 2: show only 0.3 and 3. Ask, which is less than 1?",
   "addf63847f": "Fewer: check 5/10 and 0.5 only, beside a bar with 5 of 10 shaded.",
   "f711e80a42": "Fewer: order 0.2 and 0.9 first. Then put 0.4 and 0.7 in between.",
-  "0902da6581": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "0902da6581": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "87b66c8326": "Smaller first: 9 tenths, 10 tenths on a bar. Ask, is the bar full? Then 20 tenths: how many full bars?",
+  "79e0a20ced": "Fewer: draw the arrow to 0.3 only, counting from 0. Then 0.8."
  }
 }

@@ -26,6 +26,9 @@
   "dbd5a3ebe3": "Each way / must *make 52*. | I circle [40 + 12], / [30 + 22] and [20 + 32]. / 50 + 20 is [70].",
   "edf491c7e4": "2 tens and 15 ones. / *Tens and ones* together. | 20 + 15 = [35]. / I circle [b].",
   "bd646dad2a": "81 is 8 tens. / 21 uses 2 tens. / [6 tens] are left. | 81 = [60] + 21.",
-  "fb2326bb9d": "2 tens and 13 ones. / *Tens and ones* together. | 20 + 13 = [33], / [not 213]. / It is [false]."
+  "fb2326bb9d": "2 tens and 13 ones. / *Tens and ones* together. | 20 + 13 = [33], / [not 213]. / It is [false].",
+  "531567af51": "60 + 3 is 63, / not 73. / *Check* the ones. | It is [false]. / 73 = 60 + [13].",
+  "a47250fae8": "85 has 8 tens. / I use 7 tens. / 1 ten joins *the ones*. | 10 + 5 = 15. / 85 = 70 + [15].",
+  "bc542de3cf": "4 tens and 14 ones. / *Tens and ones* together. | 54 = 40 + [14]."
  }
 }

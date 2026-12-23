@@ -1,0 +1,368 @@
+{
+ "id": "K_Recognise_a_quarter_of_a_quantity",
+ "module": "k_recognise_a_quarter_of_a_quantity",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Yousef says a fourth of 12 is 4. Circle True or False.\", svg=bar_split(12, 4, s=24), work=TF + fr(\"A fourth of 12 is {B}.\"), a=\"False. A fourth of 12 is 3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 3, &quot;total&quot;: 12, &quot;item&quot;: &quot;counters&quot;}]\"></div><h4>Introduce</h4><p>In this problem Yousef says a fourth of 12 is 4.</p><h4>Teaching point</h4><p>Each part has 3, so a fourth of 12 is 3. Yousef is wrong.</p><h4>How to do it</h4><ol><li>Count 1 part: 3.</li><li>Not 4: circle False.</li><li>Write 12 and 3.</li></ol><h4>ELL access</h4><p>Students say: “A fourth is / *1 equal part*. | A fourth of 12 / is [3], not 4. / I circle [False].”</p><h4>Tier 2-3 access</h4><p>Give the first step: count 1 part (3) together. Student says True or False.</p><h4>Watch for</h4><p>Circling True. Response: “Count 1 part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 3, &quot;total&quot;: 12, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 12, &quot;parts&quot;: [3, 3, 3, 3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 12 cubes on a strip folded into 4.</li><li>Put the same number in each part.</li><li>Count the cubes in 1 part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to the 4 parts of the bar on the slide.</li><li>Count the dots in 1 part.</li><li>Compare your count with 4.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 12, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Each part is 3, not 4: Yousef is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionofset&quot;, &quot;total&quot;: 12, &quot;num&quot;: 1, &quot;den&quot;: 4, &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 12, &quot;parts&quot;: [3, 3, 3, 3]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 3, &quot;total&quot;: 12, &quot;item&quot;: &quot;counters&quot;}]\" data-meta=\"{&quot;fractionofset&quot;: {&quot;name&quot;: &quot;Fraction of an amount&quot;, &quot;why&quot;: &quot;Share counters into equal groups to find a fraction of a number (3/4 of 12), with the bar model under it.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Yousef right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. A fourth of 12 is 3.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 12, &quot;parts&quot;: [3, 3, 3, 3]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Yousef right that a fourth of 12 is 4?",
+    "steps": [
+     "Look at all 12 dots. They are in 4 equal parts.",
+     "1 part is a fourth of 12.",
+     "Count the dots in 1 part. Is it 4?",
+     "So 1 part has 3, not 4. Circle False. A fourth of 12 is 3."
+    ],
+    "why": "A fourth is 1 of 4 equal parts. Each part of 12 has 3.",
+    "say": [
+     "A fourth is 1 equal part.",
+     "Not 4. I circle False.",
+     "A fourth of 12 is 3."
+    ],
+    "answer": "False. A fourth of 12 is 3.",
+    "pic": {
+     "make": [
+      [
+       "Take a paper strip with 4 equal parts.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ],
+        "marks": [
+         [
+          "fill",
+          138,
+          0,
+          100,
+          26,
+          "w"
+         ],
+         [
+          "fill",
+          11,
+          49,
+          84,
+          76,
+          "w"
+         ],
+         [
+          "fill",
+          101,
+          49,
+          84,
+          76,
+          "w"
+         ],
+         [
+          "fill",
+          191,
+          49,
+          84,
+          76,
+          "w"
+         ],
+         [
+          "fill",
+          281,
+          49,
+          84,
+          76,
+          "w"
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 12 counters. Share them into the 4 parts.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         184
+        ],
+        "marks": [
+         [
+          "fill",
+          11,
+          84,
+          84,
+          41,
+          "w"
+         ],
+         [
+          "fill",
+          101,
+          84,
+          84,
+          41,
+          "w"
+         ],
+         [
+          "fill",
+          191,
+          84,
+          84,
+          41,
+          "w"
+         ],
+         [
+          "fill",
+          281,
+          84,
+          84,
+          41,
+          "w"
+         ],
+         [
+          "path",
+          "M43,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M47,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M51,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M133,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M137,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M141,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M223,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M227,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M231,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M313,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M317,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M321,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "arrow",
+          53,
+          142,
+          53,
+          92
+         ],
+         [
+          "arrow",
+          143,
+          142,
+          143,
+          92
+         ],
+         [
+          "arrow",
+          233,
+          142,
+          233,
+          92
+         ],
+         [
+          "arrow",
+          323,
+          142,
+          323,
+          92
+         ]
+        ]
+       }
+      ],
+      [
+       "All 12 are on the strip. Is every part the same?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ]
+       }
+      ],
+      [
+       "Yousef says 1 part has 4. Count 1 part to check.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ],
+        "marks": [
+         [
+          "path",
+          "M8,46 L98,46 L98,128 L8,128 Z",
+          "b"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. It has 12 dots in all.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ],
+        "marks": [
+         [
+          "ring",
+          160,
+          1,
+          56,
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "The bar has 4 equal parts. 1 part is a fourth.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ],
+        "marks": [
+         [
+          "path",
+          "M8,46 L98,46 L98,128 L8,128 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Yousef says a fourth is 4. Count 1 part: 1, 2 ...",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ],
+        "marks": [
+         [
+          "path",
+          "M8,46 L98,46 L98,128 L8,128 Z",
+          "b"
+         ],
+         [
+          "t",
+          37,
+          67,
+          "1",
+          "k",
+          24
+         ],
+         [
+          "t",
+          69,
+          67,
+          "2",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Did you count all of the part? Is it 4?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -6,
+         376,
+         140
+        ],
+        "marks": [
+         [
+          "path",
+          "M8,46 L98,46 L98,128 L8,128 Z",
+          "b"
+         ],
+         [
+          "t",
+          37,
+          67,
+          "1",
+          "k",
+          24
+         ],
+         [
+          "t",
+          69,
+          67,
+          "2",
+          "k",
+          24
+         ],
+         [
+          "t",
+          53,
+          99,
+          "?",
+          "k",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write how many in 1 part.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -6,
+          376,
+          140
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M8,46 L98,46 L98,128 L8,128 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "19zopbq"
+    }
+   },
+   "g3": {
+    "say": "Yousef says a fourth of 12 is 4.",
+    "ask": "Is Yousef right?",
+    "right": "False. A fourth of 12 is 3.",
+    "mistake": "Circles True: counts the 4 parts, not 1 part."
+   },
+   "materials": "12 linking cubes, 1 paper strip"
+  }
+ ]
+}

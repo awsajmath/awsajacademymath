@@ -559,5 +559,39 @@
     2
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Sara right that it has 6 vertices?",
+  "steps": [
+   "Look at the red rings. Sara has 6 outside vertices.",
+   "Find the inside vertices. They have no ring.",
+   "Count the inside vertices: 6 more.",
+   "So 6 + 6 = 12. Sara is not right. Circle No. It has 12 vertices."
+  ],
+  "why": "2 sides meet at each inside corner too. Those are vertices.",
+  "say": [
+   "6 vertices are outside.",
+   "6 vertices are inside.",
+   "6 and 6 make 12."
+  ],
+  "answer": "No. The star has 12 vertices, not 6.",
+  "pic": {"fp": "1600fzk", "make": [["Make the star with straws.", {"k": "own", "marks": [["fill", -14, -14, 250, 280, "w"], ["path", "M112.2 24.2L134.5 66.8", "o"], ["path", "M144.8 72.7L192.9 70.8", "b"], ["path", "M196.2 76.4L170.4 117.1", "g"], ["path", "M170.4 128.9L196.2 169.6", "p"], ["path", "M192.9 175.2L144.8 173.3", "o"], ["path", "M134.5 179.2L112.2 221.8", "b"], ["path", "M105.7 221.8L83.3 179.2", "g"], ["path", "M73.1 173.3L25.0 175.2", "p"], ["path", "M21.7 169.6L47.5 128.9", "o"], ["path", "M47.5 117.1L21.7 76.4", "b"], ["path", "M25.0 70.8L73.1 72.7", "g"], ["path", "M83.3 66.8L105.7 24.2", "p"]], "crop": [-16, -26, 250, 298]}], ["Put a counter on each outside point. Sara did this.", {"k": "own", "marks": [["fill", -14, -14, 250, 280, "w"], ["path", "M112.2 24.2L134.5 66.8", "o"], ["path", "M144.8 72.7L192.9 70.8", "b"], ["path", "M196.2 76.4L170.4 117.1", "g"], ["path", "M170.4 128.9L196.2 169.6", "p"], ["path", "M192.9 175.2L144.8 173.3", "o"], ["path", "M134.5 179.2L112.2 221.8", "b"], ["path", "M105.7 221.8L83.3 179.2", "g"], ["path", "M73.1 173.3L25.0 175.2", "p"], ["path", "M21.7 169.6L47.5 128.9", "o"], ["path", "M47.5 117.1L21.7 76.4", "b"], ["path", "M25.0 70.8L73.1 72.7", "g"], ["path", "M83.3 66.8L105.7 24.2", "p"], ["dot", 108.9, 18.0, "r"], ["dot", 199.9, 70.5, "r"], ["dot", 199.9, 175.5, "r"], ["dot", 108.9, 228.0, "r"], ["dot", 18.0, 175.5, "r"], ["dot", 18.0, 70.5, "r"], ["t", 108.9, -2.0, "1", "r", 26], ["t", 217.2, 60.5, "2", "r", 26], ["t", 217.2, 185.5, "3", "r", 26], ["t", 108.9, 248.0, "4", "r", 26], ["t", 0.7, 185.5, "5", "r", 26], ["t", 0.7, 60.5, "6", "r", 26]], "crop": [-16, -26, 250, 298]}], ["Look at an inside corner. 2 straws meet here too. Put a counter.", {"k": "own", "marks": [["fill", -14, -14, 250, 280, "w"], ["path", "M112.2 24.2L134.5 66.8", "o"], ["path", "M144.8 72.7L192.9 70.8", "b"], ["path", "M196.2 76.4L170.4 117.1", "g"], ["path", "M170.4 128.9L196.2 169.6", "p"], ["path", "M192.9 175.2L144.8 173.3", "o"], ["path", "M134.5 179.2L112.2 221.8", "b"], ["path", "M105.7 221.8L83.3 179.2", "g"], ["path", "M73.1 173.3L25.0 175.2", "p"], ["path", "M21.7 169.6L47.5 128.9", "o"], ["path", "M47.5 117.1L21.7 76.4", "b"], ["path", "M25.0 70.8L73.1 72.7", "g"], ["path", "M83.3 66.8L105.7 24.2", "p"], ["dot", 108.9, 18.0, "r"], ["dot", 199.9, 70.5, "r"], ["dot", 199.9, 175.5, "r"], ["dot", 108.9, 228.0, "r"], ["dot", 18.0, 175.5, "r"], ["dot", 18.0, 70.5, "r"], ["dot", 137.8, 73.0, "b"]], "crop": [-16, -26, 250, 298]}], ["Put a counter on every inside corner. Count all the counters.", {"k": "own", "marks": [["fill", -14, -14, 250, 280, "w"], ["path", "M112.2 24.2L134.5 66.8", "o"], ["path", "M144.8 72.7L192.9 70.8", "b"], ["path", "M196.2 76.4L170.4 117.1", "g"], ["path", "M170.4 128.9L196.2 169.6", "p"], ["path", "M192.9 175.2L144.8 173.3", "o"], ["path", "M134.5 179.2L112.2 221.8", "b"], ["path", "M105.7 221.8L83.3 179.2", "g"], ["path", "M73.1 173.3L25.0 175.2", "p"], ["path", "M21.7 169.6L47.5 128.9", "o"], ["path", "M47.5 117.1L21.7 76.4", "b"], ["path", "M25.0 70.8L73.1 72.7", "g"], ["path", "M83.3 66.8L105.7 24.2", "p"], ["dot", 108.9, 18.0, "r"], ["dot", 199.9, 70.5, "r"], ["dot", 199.9, 175.5, "r"], ["dot", 108.9, 228.0, "r"], ["dot", 18.0, 175.5, "r"], ["dot", 18.0, 70.5, "r"], ["dot", 137.8, 73.0, "b"], ["dot", 166.7, 123.0, "b"]], "crop": [-16, -26, 250, 298]}]], "see": [["Read what Sara says. Look at the 6 red rings.", [{"k": "own", "h": 290}, {"k": "eq", "rows": ["“It has 6 vertices.”"], "size": 30}]], ["A vertex is where 2 sides meet. Look at this point.", {"k": "own", "marks": [["path", "M94.5 45.5L108.9 18.0L123.4 45.5", "b"]], "crop": [-16, -26, 250, 298]}], ["Look at this inside corner. Do 2 sides meet? Is there a ring?", {"k": "own", "marks": [["path", "M123.4 45.5L137.8 73.0L168.9 71.8", "b"], ["arrow", 174, 36, 145, 66, "g"]], "crop": [-16, -26, 250, 298]}], ["Find the other inside corners. Count them: 1, 2, ...", {"k": "own", "marks": [["dot", 137.8, 73.0, "b"], ["dot", 166.7, 123.0, "b"], ["t", 148.3, 54.8, "1", "b", 26], ["t", 187.7, 123.0, "2", "b", 26]], "crop": [-16, -26, 250, 298]}], ["So count the rings and the inside corners. Then circle Yes or No.", [{"k": "own", "marks": [["dot", 137.8, 73.0, "b"], ["dot", 166.7, 123.0, "b"]], "crop": [-16, -26, 250, 298], "h": 250}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "It has [] vertices.", 32]]}]]], "write": [[{"k": "own", "h": 290}, {"k": "eq", "rows": ["“It has 6 vertices.”"], "size": 30}], {"k": "own", "marks": [["path", "M123.4 45.5L137.8 73.0L168.9 71.8", "b"], ["arrow", 174, 36, 145, 66, "g"]], "crop": [-16, -26, 250, 298]}, {"k": "own", "marks": [["dot", 137.8, 73.0, "b"], ["dot", 166.7, 123.0, "b"], ["dot", 137.8, 173.0, "b"], ["dot", 80.1, 173.0, "b"], ["dot", 51.2, 123.0, "b"], ["dot", 80.1, 73.0, "b"], ["t", 148.3, 54.8, "1", "b", 26], ["t", 187.7, 123.0, "2", "b", 26], ["t", 148.3, 191.2, "3", "b", 26], ["t", 69.6, 191.2, "4", "b", 26], ["t", 30.2, 123.0, "5", "b", 26], ["t", 69.6, 54.8, "6", "b", 26]], "crop": [-22, -30, 262, 306]}, [{"k": "own", "marks": [["dot", 137.8, 73.0, "b"], ["dot", 166.7, 123.0, "b"], ["dot", 137.8, 173.0, "b"], ["dot", 80.1, 173.0, "b"], ["dot", 51.2, 123.0, "b"], ["dot", 80.1, 73.0, "b"], ["t", 108.9, -9.0, "1", "r", 26], ["t", 223.3, 57.0, "2", "r", 26], ["t", 223.3, 189.0, "3", "r", 26], ["t", 108.9, 255.0, "4", "r", 26], ["t", -5.4, 189.0, "5", "r", 26], ["t", -5.4, 57.0, "6", "r", 26], ["t", 148.3, 54.8, "7", "b", 26], ["t", 187.7, 123.0, "8", "b", 26], ["t", 148.3, 191.2, "9", "b", 26], ["t", 69.6, 191.2, "10", "b", 26], ["t", 30.2, 123.0, "11", "b", 26], ["t", 69.6, 54.8, "12", "b", 26]], "crop": [-22, -30, 262, 306], "h": 260}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "6 + 6 = {b:12}. It has {b:12} vertices.", 30]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: what a shape with 5 vertices could be.",
+  "steps": [
+   "Count the vertices of each shape.",
+   "B, the house shape: 5. Circle B.",
+   "D: 5. Circle D.",
+   "F: 5. Circle F.",
+   "The other shapes do not have 5. The circle has 0.",
+   "So circle B, D and F."
+  ],
+  "why": "B, D and F each have 5 vertices, so they are pentagons; the others do not.",
+  "say": [
+   "5 vertices can look different.",
+   "B, D and F have 5 vertices."
+  ],
+  "answer": "It could be B, D or F: all 3 are pentagons."
  }
 }

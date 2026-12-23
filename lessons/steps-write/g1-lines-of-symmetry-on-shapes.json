@@ -522,5 +522,39 @@
    ]
   },
   "note": "Many answers are possible. Check 6 sides, and that both halves match on the line."
+ },
+ "youdo-8": {
+  "goal": "We decide: are both lines right?",
+  "steps": [
+   "Both lines are vertical.",
+   "Yellow shape: the 2 sides match.",
+   "Blue shape: the 2 sides match.",
+   "So Yes, both lines are right."
+  ],
+  "why": "Different shapes can have a vertical line of symmetry.",
+  "say": [
+   "Both lines are vertical.",
+   "The 2 sides match.",
+   "Both are right."
+  ],
+  "answer": "Yes. Both lines are vertical and both sides are equal.",
+  "pic": {"fp": "10egnq8", "make": [["Copy the yellow shape on squared paper. Cut it out.", {"k": "own", "crop": [0, 0, 180, 180]}], ["Fold it on the line. Do the 2 sides match?", {"k": "own", "marks": [["line", 90, 6, 90, 174, "r"]], "crop": [0, 0, 180, 180]}], ["Copy the blue shape. Cut it out.", {"k": "own", "crop": [210, 0, 180, 180]}], ["Fold it on the line. Do the 2 sides match?", {"k": "own", "marks": [["line", 300, 6, 300, 174, "r"]], "crop": [210, 0, 180, 180]}]], "see": [["Look at the 2 shapes. Trace each line. Is it vertical?", {"k": "own", "marks": [["line", 90, 6, 90, 174, "r"], ["line", 300, 6, 300, 174, "r"]]}], ["Yellow shape: count the squares from the line to each bottom corner.", {"k": "own", "marks": [["arrow", 90, 190, 38, 190, "r"], ["arrow", 90, 190, 142, 190, "r"], ["t", 60, 210, "?", "b", 22], ["t", 120, 210, "?", "b", 22]], "crop": [0, 0, 390, 226]}], ["It is 2 squares on the left and on the right.", {"k": "own", "marks": [["arrow", 90, 190, 38, 190, "r"], ["arrow", 90, 190, 142, 190, "r"], ["t", 60, 210, "2", "r", 22], ["t", 120, 210, "2", "r", 22]], "crop": [0, 0, 390, 226]}], ["Blue shape: count the squares from the line to each side.", {"k": "own", "marks": [["arrow", 300, 190, 235, 190, "r"], ["arrow", 300, 190, 365, 190, "r"], ["t", 266, 210, "?", "b", 22], ["t", 334, 210, "?", "b", 22]], "crop": [0, 0, 390, 226]}], ["It is 2 and a half squares on the left and on the right.", {"k": "own", "marks": [["arrow", 300, 190, 235, 190, "r"], ["arrow", 300, 190, 365, 190, "r"], ["t", 300, 210, "2 and a half each side", "r", 15]], "crop": [0, 0, 390, 226]}], ["So are both lines right? Circle Yes or No.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is the picture symmetrical?",
+  "steps": [
+   "The shape matches on both sides.",
+   "Red is across from red at the top. They match.",
+   "Blue is across from yellow at the bottom.",
+   "So circle No. The dots do not match."
+  ],
+  "why": "All of the picture must match, the shape and the colors.",
+  "say": [
+   "The shape matches.",
+   "The bottom dots do not match."
+  ],
+  "answer": "No. The shape is symmetrical, but the bottom dots do not match.",
+  "pic": {"fp": "1d8x24h", "make": [["Draw the shape on paper. Color the 4 dots.", {"k": "own"}], ["Fold the paper on the line. Do the edges match?", {"k": "own", "marks": [["line", 135, -3.5, 135, 245.3, "r"], ["path", "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z", "b"]]}], ["Look at the top left dot. Which dot does it land on?", {"k": "own", "marks": [["arrow", 112, 78.9, 158, 78.9, "n"]]}], ["Look at the 2 bottom dots. Are they the same color?", {"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]]}]], "see": [["Look at the picture. It has a shape and 4 dots.", {"k": "own"}], ["Trace the shape. Do the left and right sides match?", {"k": "own", "marks": [["path", "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z", "b"]]}], ["Start at the top red dot on the left. Go across the line. What color?", {"k": "own", "marks": [["arrow", 112, 78.9, 158, 78.9, "n"]]}], ["Start at the bottom blue dot. Go across. What color?", {"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]]}], ["So is the picture the same on both sides? Circle Yes or No.", [{"k": "own", "h": 240}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M187.5 30L240 120.9L187.5 211.9H82.5L30 120.9L82.5 30Z", "b"]]}, {"k": "own", "marks": [["arrow", 112, 78.9, 158, 78.9, "n"]]}, {"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]]}, [{"k": "own", "marks": [["arrow", 112, 162.9, 158, 162.9, "n"]], "h": 240}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]},
+  "ask": "Rashid says this picture is symmetrical. Is Rashid right? Circle Yes or No. {Yes|*No} // The dots do not [match]."
  }
 }

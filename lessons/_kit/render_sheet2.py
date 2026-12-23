@@ -1261,7 +1261,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     ys = L['youdo']
     keep = list(range(len(ys))) if youdo is None else list(youdo)
     section('<div class="bar sec-youdo">You Do<span class="hint">★ start here &nbsp; ★★ next &nbsp; ★★★ challenge</span></div>' + L.get('support_p3', ''),
-            [_tag(_cell(ys[i], n + 1, 'youdo', ys[i]['stars']), f'youdo-{i}') for n, i in enumerate(keep)],
+            [_tag(_cell(ys[i], n + 1, 'youdo', ys[i].get('stars', 1)), f'youdo-{i}') for n, i in enumerate(keep)],
             newpage={'learn', 'ido', 'wedo'} <= skip)                      # PK4: You Do starts page 2
     xs = list(range(len(L['exit']))) if exits is None else list(exits)
     ex = ''.join(_tag(_cell(L['exit'][i], n + 1, 'ex'), f'exit-{i}') for n, i in enumerate(xs))

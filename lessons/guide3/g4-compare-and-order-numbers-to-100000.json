@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Line up the ones and count the digits.",
-   "ask": "Is 9,345 greater than 34,975?",
+   "ask": "Is 8,612 greater than 27,430?",
    "look_for": {
-    "right": "False. 34,975 has 5 digits, 9,345 has 4. 34,975 is greater.",
-    "mistake": "Agrees with Hamad: compares 9 and 3."
+    "right": "False. 27,430 has 5 digits, 8,612 has 4. 27,430 is greater.",
+    "mistake": "Agrees with Khalid: compares 8 and 2."
    }
   },
   {
@@ -195,8 +195,8 @@
    "say": "Numbers get greater to the right on the number line.",
    "ask": "Which number is greater?",
    "look_for": {
-    "right": "b) B: 38,890",
-    "mistake": "Circles A: reads the number line the wrong way."
+    "right": "a) A: 68,400",
+    "mistake": "Circles B: reads the number line the wrong way."
    }
   },
   {

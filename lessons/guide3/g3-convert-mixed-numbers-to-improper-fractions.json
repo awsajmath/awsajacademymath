@@ -25,6 +25,6 @@
   {"n": 23, "say": "Find the improper fraction equal to 5 2/3.", "ask": "How many thirds are in 5 wholes?", "look_for": {"right": "17/3", "mistake": "Circles 15/3: forgets the extra 2 thirds."}},
   {"n": 24, "say": "Convert both numbers, then find one between them.", "ask": "How many sevenths are in 3 5/7?", "look_for": {"right": "26/7 and 37/7, so any of 27/7 to 36/7, like 30/7", "mistake": "Writes 26/7 or 37/7: picks an end, not a number between."}},
   {"n": 25, "say": "Talal says 3 1/4 = 5/4.", "ask": "How many fourths are in 3 wholes?", "look_for": {"right": "No. 13 fourths", "mistake": "Writes 12 fourths: forgets the extra 1."}},
-  {"n": 26, "say": "Convert all 3 mixed numbers.", "ask": "How many sixths are in 2 4/6?", "look_for": {"right": "True. 16/6, 16/3 and 16/5.", "mistake": "Says False: writes 2 4/6 as 12/6, forgets the 4 extra sixths."}},
-  {"n": 27, "say": "Talal says 3/3 and Ahmed says 6/3.", "ask": "Where is the extra 1 third?", "look_for": {"right": "Neither. 7/3.", "mistake": "Picks Ahmed: 6 thirds is only the 2 wholes."}}
+  {"n": 26, "say": "Convert all 3 mixed numbers.", "ask": "How many fifths are in 2 4/5?", "look_for": {"right": "True. 14/5, 14/3 and 14/4.", "mistake": "Says False: writes 2 4/5 as 10/5, forgets the 4 extra fifths."}},
+  {"n": 27, "say": "Hamad says 5/4 and Yousef says 8/4.", "ask": "Where are the extra 3 fourths?", "look_for": {"right": "Neither. 11/4.", "mistake": "Picks Yousef: 8 fourths is only the 2 wholes."}}
  ]}

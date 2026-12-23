@@ -509,5 +509,21 @@
     ["So circle the fraction that stops at the same place as 1/2.", {"+": 1}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is this shape with a square and 2 triangles regular or irregular?",
+  "steps": [
+   "Check the sides: all sides are equal.",
+   "Check the angles: 60° and 150°.",
+   "The angles are not all equal.",
+   "So circle irregular: equal sides, but the angles are not equal."
+  ],
+  "why": "The end angles are 60° but the other angles are 150°, so the angles are not equal.",
+  "say": [
+   "The sides are equal.",
+   "The angles are not equal.",
+   "It is irregular."
+  ],
+  "answer": "It is irregular because the sides are equal but the angles (60°, 150°) are not."
  }
 }

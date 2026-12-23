@@ -529,5 +529,43 @@
   ],
   "answer": "A has 6 faces. B has 2 faces.",
   "keep": [{"k": "own", "marks": [["ring", 392, 45, 140, 58], ["t", 462, 71, "flat", "k", 26]]}, [{"k": "own", "h": 250, "marks": [["t", 132, 199, "1", "k", 36], ["t", 227, 199, "2", "k", 36], ["t", 154, 148, "3", "k", 36], ["ring", 42, 100, 226, 172]]}, {"k": "gk", "p": [["t", "top and bottom: 2", "k", 24], ["t", "front and back: 2", "k", 24], ["t", "the 2 sides: 2", "k", 24]]}], {"k": "own", "marks": [["ring", 375, 36, 175, 238], ["t", 462, 71, "1", "k", 36], ["t", 462, 243, "2", "k", 36], ["t", 462, 165, "curved", "k", 28]]}, [{"k": "own", "marks": [["t", 154, 75, "6 faces", "b", 34], ["t", 462, 165, "2 faces", "b", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the shape with 6 faces that are all squares.",
+  "steps": [
+   "A is a pyramid. It has 1 square face and 4 triangle faces.",
+   "B is a rectangular prism. It has 6 faces, but some are long rectangles.",
+   "So C has 6 faces, all squares. C is the cube."
+  ],
+  "why": "Look at the flat faces to find the shape.",
+  "say": [
+   "A has triangles.",
+   "B has long rectangles.",
+   "C has 6 square faces."
+  ],
+  "answer": "C, the cube.",
+  "pic": {"fp": "1ozachi", "make": [["Take a pyramid, a box and a cube.", {"k": "own"}], ["Stand the cube on paper. Draw around it.", [{"k": "own", "marks": [["path", "M362.5 70L421.3 83.8L421.3 148L362.5 134.2Z", "r"]], "crop": [332, 0, 160, 168]}, {"k": "gk", "p": [["sh", "square"]]}]], ["Try the pyramid and the box. How many square faces each?", [{"k": "own"}, {"k": "tab", "head": ["A", "B", "C"], "rows": [["?", "?", "?"]]}]]], "see": [["Look at A. Can you find a triangle face?", {"k": "own", "crop": [-2, 0, 168, 168]}], ["Look at B. Trace a front face. Is it a square?", {"k": "own", "marks": [["path", "M196 94.1L273.1 109.5L273.1 147.6L196 132.2Z", "r"]], "crop": [166, 0, 160, 168]}], ["Look at C. Trace a front face. Count all the faces.", {"k": "own", "marks": [["path", "M362.5 70L421.3 83.8L421.3 148L362.5 134.2Z", "r"]], "crop": [332, 0, 160, 168]}], ["So circle the shape with 6 square faces.", {"k": "own"}]], "first": true, "write": [{"k": "own", "crop": [-2, 0, 168, 168]}, {"k": "own", "marks": [["path", "M196 94.1L273.1 109.5L273.1 147.6L196 132.2Z", "r"]], "crop": [166, 0, 160, 168]}, {"k": "own", "marks": [["ring", 346, 1, 132, 164, "b"]]}]},
+  "ask": "6 faces. All the faces are squares. Which shape? {A|B|*C}"
+ },
+ "youdo-9": {
+  "goal": "We find: how many flat faces and curved surfaces.",
+  "steps": [
+   "The bottom is flat. The top is a point.",
+   "The side bends. It is curved.",
+   "So count them: 1 flat face and 1 curved surface."
+  ],
+  "why": "A face is flat. A curved surface is not a face.",
+  "say": [
+   "1 flat face.",
+   "The side is curved.",
+   "1 curved surface."
+  ],
+  "answer": "1 flat face and 1 curved surface.",
+  "pic": {"fp": "1ugv2l", "make": [["Take a cone. Put your hand on the bottom.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}], ["Draw around the bottom. What shape is it?", [{"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}, {"k": "gk", "p": [["sh", "circle"]]}]], ["Slide your hand around the side. Does it bend?", {"k": "own", "marks": [["path", "M77 14L14 141.5A63 20.2 0 0 0 140 141.5Z", "g"], ["arrow", 42, 112, 112, 112]], "crop": [-30, 0, 214, 176]}]], "see": [["Trace the bottom. It is flat.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}], ["Look at the top. Is it flat or a point?", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"], ["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}], ["Trace the side. It bends. It is not flat.", {"k": "own", "marks": [["path", "M77 14L14 141.5A63 20.2 0 0 0 140 141.5Z", "g"]], "crop": [-30, 0, 214, 176]}], ["So write how many are flat. Write how many are curved.", [{"k": "own", "crop": [-30, 0, 214, 176]}, {"k": "eq", "rows": ["Flat faces: ?", "Curved surfaces: ?"]}]]]},
+  "fill": [
+   "1",
+   "1"
+  ],
+  "ask": "Flat or curved? Count. // Flat faces: [1] Curved surfaces: [1]"
  }
 }

@@ -25,6 +25,8 @@
   "001a809745": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6935ab6860": "Smaller: 2 jugs first: 5, 10. Then 3 jugs.",
   "6f6c118ef2": "Prerequisite first: which is more, 9 or 4? Then circle the one with more cups.",
-  "831ed82964": "Smaller: 1 cup fills 1 jug. How many for 2 jugs? Then 4 cups."
+  "831ed82964": "Smaller: 1 cup fills 1 jug. How many for 2 jugs? Then 4 cups.",
+  "efaa7db0fe": "Prerequisite first: which is more, 5 or 3? Then circle the one with more cups.",
+  "fdd1b205aa": "Smaller: 1 cup fills 1 bucket. How many for 2 buckets? Then 5 cups."
  }
 }

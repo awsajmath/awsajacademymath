@@ -569,5 +569,23 @@
     ["So put the two parts together. Write 6 and the total.", [{"k": "own"}, {"k": "bar", "rows": [{"top": "14 × 3 = ?", "parts": [[36, "36", "b"], [6, "6", "o"]]}]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: ? × 3 = 21, 24 ÷ 3 = ?, 3 × ? = 36",
+  "steps": [
+   "Count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps. 7 × 3 = 21.",
+   "24 ÷ 3: count 1 more 3 to 24. That is 8 jumps of 3.",
+   "Keep counting: 27, 30, 33, 36. That is 12 jumps. 3 × 12 = 36.",
+   "So 7 × 3 = 21, 24 ÷ 3 = 8, 3 × 12 = 36."
+  ],
+  "why": "7 × 3 = 21, 8 × 3 = 24, and 12 × 3 = 36.",
+  "say": [
+   "Count in 3s.",
+   "7 × 3 = 21.",
+   "24 ÷ 3 = 8.",
+   "3 × 12 = 36."
+  ],
+  "answer": "7 × 3 = 21, 24 ÷ 3 = 8, and 3 × 12 = 36."
  }
 }

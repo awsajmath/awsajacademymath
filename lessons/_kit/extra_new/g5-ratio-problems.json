@@ -1,0 +1,484 @@
+{
+ "id": "G5_Ratio_problems",
+ "module": "g5_ratio_problems",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Milk : flour = 3 : 4. There are 18 cups of milk. Find the cups of flour.\",\n svg=rbars([(\"milk\", 3, 6), (\"flour\", 4, None)]), work=fr(\"{B} cups of flour\"), a=\"24\", multistep=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we use a bar model.</p><h4>Teaching point</h4><p>18 cups fill 3 parts: 1 part is 6. Flour is 4 parts: 24.</p><h4>How to do it</h4><ol><li>18 ÷ 3 = 6.</li><li>4 × 6 = 24.</li></ol><h4>ELL access</h4><p>Students say: “18 cups fill 3 parts. / *1 part* is 6. | Flour is 4 parts. / 4 × 6 = [24] cups.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 1 part is 6 is written. Student finds 4 parts.</p><h4>Watch for</h4><p>Writing 19 (18 + 1). Response: “Find 1 part. Then multiply.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 18, &quot;rows&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 equal towers with 18 cubes for milk: 6 in each.</li><li>Make 4 towers of 6 for flour.</li><li>Count: 24.</li></ol><h5>Visual</h5><ol><li>Bar model: milk 3 boxes, flour 4 boxes.</li><li>Write 6 in every box.</li></ol><h5>Teacher words</h5><p>“Find 1 part first, then multiply. The parts are all the same size.”</p></details>",
+   "steps": {
+    "goal": "We find: the cups of flour for 18 cups of milk.",
+    "steps": [
+     "Bar model: 3 boxes for the milk, 4 boxes for the flour.",
+     "There are 18 cups of milk. 1 box: 18 ÷ 3 = 6. Write 6 in every box.",
+     "The cups of flour are 4 boxes.",
+     "So there are 4 × 6 = 24 cups of flour."
+    ],
+    "why": "All the boxes are the same size. Find 1 box first.",
+    "say": [
+     "18 cups fill 3 boxes.",
+     "1 box is 6.",
+     "24 cups of flour."
+    ],
+    "answer": "24 cups of flour",
+    "ask": "Milk : flour = 3 : 4. There are 18 cups of milk. Find the cups of flour. // [24] cups of flour",
+    "pic": {
+     "fp": "1hajbpg",
+     "first": true,
+     "make": [
+      [
+       "Take 18 cubes for the milk. Share them into 3 equal towers.",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 3,
+        "as": "cube",
+        "top": "milk"
+       }
+      ],
+      [
+       "Make 4 towers of the same height for the flour. How many cubes are for the flour?",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 7,
+        "as": "cube",
+        "cuts": [
+         3
+        ],
+        "top": "milk: 3 towers    flour: 4 towers"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bars. Milk has 3 boxes. Flour has 4 boxes. All the boxes are the same size.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "18 cups of milk fill 3 boxes. Find 1 box: 18 ÷ 3 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "milk",
+          "n": [
+           3,
+           6,
+           "?",
+           "b"
+          ],
+          "top": "18"
+         },
+         {
+          "lab": "flour",
+          "n": [
+           4,
+           6,
+           "?",
+           "y"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "18 ÷ 3 = 6. Write 6 in every box. How much is in the 4 flour boxes?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "milk",
+          "n": [
+           3,
+           6,
+           "6",
+           "b"
+          ],
+          "top": "18"
+         },
+         {
+          "lab": "flour",
+          "n": [
+           4,
+           6,
+           "6",
+           "y"
+          ],
+          "under": [
+           [
+            0,
+            3,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So write the cups of flour: 4 boxes of 6.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "milk",
+          "n": [
+           3,
+           6,
+           "6",
+           "b"
+          ],
+          "top": "18"
+         },
+         {
+          "lab": "flour",
+          "n": [
+           4,
+           6,
+           "6",
+           "y"
+          ],
+          "under": [
+           [
+            0,
+            3,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "milk",
+         "n": [
+          3,
+          6,
+          "6",
+          "b"
+         ],
+         "top": "18"
+        },
+        {
+         "lab": "flour",
+         "n": [
+          4,
+          6,
+          "6",
+          "y"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "milk",
+         "n": [
+          3,
+          6,
+          "6",
+          "b"
+         ],
+         "top": "18"
+        },
+        {
+         "lab": "flour",
+         "n": [
+          4,
+          6,
+          "6",
+          "y"
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "milk",
+         "n": [
+          3,
+          6,
+          "6",
+          "b"
+         ],
+         "top": "18"
+        },
+        {
+         "lab": "flour",
+         "n": [
+          4,
+          6,
+          "6",
+          "y"
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "24"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "18 cups of milk is 6 groups of 3.",
+    "ask": "How many cups of flour?",
+    "right": "24",
+    "mistake": "Writing 19 by adding 1."
+   },
+   "materials": "42 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Which ratio is the same as 3 : 4? Circle it.\", work=mc([\"4 : 5\", \"5 : 6\", \"12 : 13\", \"6 : 8\"]), a=\"d) 6 : 8\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 2&quot;, &quot;inputs&quot;: [3, 4], &quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;3 : 4&quot;, &quot;value&quot;: 3}, {&quot;label&quot;: &quot;6 : 8&quot;, &quot;value&quot;: 6}]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 2&quot;, &quot;inputs&quot;: [3, 4], &quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 6, &quot;step&quot;: 3, &quot;label&quot;: &quot;first&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 8, &quot;step&quot;: 4, &quot;label&quot;: &quot;second&quot;}, &quot;pairs&quot;: [[3, 4], [6, &quot;?&quot;]], &quot;answers&quot;: [8]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;First&quot;, &quot;Second&quot;], &quot;rows&quot;: [&quot;start&quot;, &quot;add 2&quot;, &quot;\\u00d7 2&quot;], &quot;data&quot;: [[&quot;3&quot;, &quot;4&quot;], [&quot;5&quot;, &quot;6&quot;], [&quot;6&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Ratio&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Ratio&quot;, &quot;First&quot;, &quot;Second&quot;], &quot;rows&quot;: [[&quot;start&quot;, &quot;3&quot;, &quot;4&quot;], [&quot;add 2&quot;, &quot;5&quot;, &quot;6&quot;], [&quot;\\u00d7 2&quot;, &quot;6&quot;, &quot;8@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;The ratio is {3 : 4}.&quot;, &quot;Adding 2 gives |5 : 6|. That is a different ratio.&quot;, &quot;\\u00d7 2 for both gives [6 : 8]. Circle 6 : 8. // Multiply both by the same number. // 3 : 4 is *6 : 8*.&quot;], &quot;eq&quot;: [&quot;3 : 4 =&quot;, &quot;6 : 8&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we choose the same ratio.</p><h4>Teaching point</h4><p>6 : 8 is 3 : 4 with both × 2. 5 : 6 adds 2 to both. That is not × 2.</p><h4>How to do it</h4><ol><li>Test each: is it × the same number?</li><li>6 : 8 is × 2 and × 2.</li><li>Circle d).</li></ol><h4>ELL access</h4><p>Students say: “I *multiply both* / by the same number. | 3 × 2 = 6. / 4 × 2 = 8. / I circle [d) 6 : 8].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only b) 5 : 6 and d) 6 : 8. Ask, which is 3 : 4 × 2?</p><h4>Watch for</h4><p>Circling a), b) or c) (added). Response: “Adding changes the ratio.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 2&quot;, &quot;inputs&quot;: [3, 4], &quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 14, &quot;rows&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 1 group: 3 red and 4 blue cubes.</li><li>Make 2 groups the same.</li><li>Count: 6 red and 8 blue.</li><li>6 : 8 is 2 groups of 3 : 4. 5 : 6 is not.</li></ol><h5>Visual</h5><ol><li>Ratio table: 3 : 4, then × 2 on both: 6 : 8.</li></ol><h5>Teacher words</h5><p>“Do the same to both amounts. Multiply, never add.”</p></details>",
+   "steps": {
+    "goal": "We find: the ratio that is the same as 3 : 4.",
+    "steps": [
+     "The same ratio has both numbers times the same number.",
+     "3 × 2 = 6. Multiply the 4 by 2 too.",
+     "12 is 3 × 4, but 4 × 4 = 16, not 13. 4 : 5 and 5 : 6 only add.",
+     "So 4 × 2 = 8. Circle d) 6 : 8."
+    ],
+    "why": "2 groups of 3 : 4 have 6 and 8. Every group is still 3 : 4.",
+    "say": [
+     "Multiply both by 2.",
+     "6 : 8 matches 3 : 4."
+    ],
+    "answer": "d) 6 : 8 is the same as 3 : 4.",
+    "pic": {
+     "fp": "uzrtpg",
+     "make": [
+      [
+       "Make 1 group: 3 red counters and 4 blue counters. That is 3 : 4.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 1,
+        "as": "dot",
+        "rcuts": [
+         3
+        ]
+       }
+      ],
+      [
+       "Make 1 more group the same. The ratio is still 3 red for every 4 blue.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 2,
+        "as": "dot",
+        "rcuts": [
+         3
+        ]
+       }
+      ],
+      [
+       "Count all the red. Count all the blue. Find your 2 numbers on the cards.",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 2,
+         "as": "dot",
+         "rcuts": [
+          3
+         ],
+         "side": "? : ?"
+        },
+        {
+         "k": "cards",
+         "items": [
+          "a) 4 : 5",
+          "b) 5 : 6",
+          "c) 12 : 13",
+          "d) 6 : 8"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Make a table. 3 red go with 4 blue.",
+       {
+        "k": "tab",
+        "head": [
+         "red",
+         "blue"
+        ],
+        "rows": [
+         [
+          "3",
+          "4"
+         ]
+        ],
+        "hr": [
+         0
+        ]
+       }
+      ],
+      [
+       "Make 2 groups. Multiply the 3 and the 4 by the same number.",
+       {
+        "k": "tab",
+        "head": [
+         "red",
+         "blue"
+        ],
+        "rows": [
+         [
+          "3",
+          "4"
+         ],
+         [
+          "6",
+          "?"
+         ]
+        ],
+        "hr": [
+         1
+        ],
+        "side": [
+         [
+          0,
+          1,
+          "× 2"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 4 : 5. It is 1 group and 1 red, 1 blue more. The extra part is not a full group.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 1,
+        "t": [
+         "3 red, 4 blue",
+         "1 red, 1 blue"
+        ],
+        "as": "txt",
+        "names": [
+         "1 group",
+         "not a group"
+        ]
+       }
+      ],
+      [
+       "Look at 12 : 13. 12 red is 4 groups of 3. 4 groups of 4 blue is 16, not 13.",
+       {
+        "k": "tab",
+        "head": [
+         "red",
+         "blue"
+        ],
+        "rows": [
+         [
+          "3",
+          "4"
+         ],
+         [
+          "12",
+          "16"
+         ]
+        ],
+        "hr": [
+         1
+        ],
+        "side": [
+         [
+          0,
+          1,
+          "× 4"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the blue for 6 red. Circle the ratio that matches.",
+       [
+        {
+         "k": "tab",
+         "head": [
+          "red",
+          "blue"
+         ],
+         "rows": [
+          [
+           "3",
+           "4"
+          ],
+          [
+           "6",
+           "?"
+          ]
+         ],
+         "hr": [
+          1
+         ],
+         "side": [
+          [
+           0,
+           1,
+           "× 2"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "a) 4 : 5",
+          "b) 5 : 6",
+          "c) 12 : 13",
+          "d) 6 : 8"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "8"
+    ]
+   },
+   "g3": {
+    "say": "Multiply both numbers by the same amount.",
+    "ask": "Which ratio is the same as 3 : 4?",
+    "right": "d) 6 : 8",
+    "mistake": "Choosing 5 : 6 by adding 2."
+   },
+   "materials": "14 linking cubes"
+  }
+ ]
+}

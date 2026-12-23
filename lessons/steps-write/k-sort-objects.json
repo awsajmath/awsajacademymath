@@ -702,5 +702,22 @@
   ],
   "answer": "shape",
   "keep": [{"k": "own", "marks": [["ring", 4, 4, 224, 144], ["ring", 248, 4, 224, 144], ["x", 45, 178, 180, 130]]}, {"k": "own", "marks": [["t", 116, 124, "stars", "b", 24], ["t", 360, 124, "circles", "b", 24], ["x", 45, 178, 180, 130]]}, {"k": "own", "marks": [["ring", 247, 174, 188, 138], ["t", 116, 124, "stars", "b", 24], ["t", 360, 124, "circles", "b", 24]]}]
+ },
+ "youdo-9": {
+  "goal": "We find: the rule for the 2 hoops.",
+  "steps": [
+   "Is it color? No. Each hoop has 3 colors.",
+   "Is it holes? No. Each hoop has 2 holes and 4 holes.",
+   "Look at the shapes: hearts here, squares here.",
+   "So the rule is shape. Circle shape."
+  ],
+  "why": "Check each rule. The rule must fit every button in the hoop.",
+  "say": [
+   "Not color.",
+   "Not holes.",
+   "Hearts and squares."
+  ],
+  "answer": "The rule is shape: hearts and squares.",
+  "pic": {"fp": "fsy0xz", "make": [["Make 2 hoops of real buttons like this.", {"k": "own"}], ["Look at this button. What shape is it?", {"k": "own", "marks": [["ring", 295, 112.5, 74, 74], ["t", 375, 332, "?", "b", 30]]}], ["It is a square.", {"k": "own", "marks": [["ring", 295, 112.5, 74, 74], ["t", 375, 332, "square", "k", 24]]}], ["Look at the others here. Do the shapes match?", {"k": "own", "marks": [["ring", 381, 112.5, 74, 74], ["ring", 338, 198.5, 74, 74], ["t", 375, 332, "?", "b", 30]]}]], "see": [["Look at the 2 hoops and the 3 rules.", {"k": "own"}], ["Look in this hoop. Are the colors the same?", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "?", "b", 30]]}], ["No. They are red, blue and green.", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "red, blue, green", "k", 24]]}], ["Count the holes in each button here. Are they the same?", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "?", "b", 30]]}], ["No. 2 holes, 4 holes and 2 holes.", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "2, 4, 2 holes", "k", 24]]}], ["Look at the shape of each button here. What is it?", {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "?", "b", 30]]}], ["So what is the same in each hoop? Circle it.", {"k": "own"}]], "first": true, "write": [{"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["path", "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "red, blue, green", "k", 24], ["t", 375, 332, "blue, green, red", "k", 24]]}, {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["path", "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "2, 4, 2 holes", "k", 24], ["t", 375, 332, "4, 2, 4 holes", "k", 24]]}, {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["path", "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "hearts", "k", 24], ["t", 375, 332, "squares", "k", 24]]}, {"k": "own", "marks": [["path", "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["path", "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0", "y"], ["t", 121, 332, "hearts", "k", 24], ["t", 375, 332, "squares", "k", 24], ["ring", 536, 269, 164, 114, "b"]]}]}
  }
 }

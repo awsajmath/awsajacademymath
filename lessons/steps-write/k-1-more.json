@@ -463,5 +463,25 @@
    ]
   },
   "box": ["5"]
+ },
+ "youdo-11": {
+  "goal": "We find: the number that 1 more makes 8.",
+  "steps": [
+   "Find 8 on the track.",
+   "Our number is just before 8.",
+   "Count back 1 from 8.",
+   "So 1 more than 7 is 8. Write 7."
+  ],
+  "why": "7 comes just before 8, so 1 more than 7 is 8.",
+  "say": [
+   "Go back 1 from 8.",
+   "7 comes just before 8."
+  ],
+  "answer": "1 more than 7 is 8.",
+  "pic": {"fp": "45kdy8", "make": [["Put 8 counters on a ten frame.", {"k": "gk", "p": [["tf", 8], ["t", "8"]]}], ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 8, 0, {"x": 1}]]}], ["Put it back. 1 more makes 8 again.", {"k": "gk", "p": [["tf", 7, 1], ["t", "1 more makes 8"]]}]], "see": [["Find 8 on the track.", {"k": "own"}], ["8 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}], ["Check: go on 1. Do you land on 8?", {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M113.0 0 Q144.0 -40 175.0 0 M164.0 -5 L175.0 0 L174.0 -12", "r"], ["t", 144.0, -34, "1 more", "r", 18]]}], ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 8", 38]]}]], "first": true, "write": [{"k": "own"}, {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26]]}, {"k": "own", "crop": [0, -50, 288, 126], "marks": [["fill", 77, 7, 64, 60, "w"], ["t", 109.0, 37.0, "?", "b", 26], ["path", "M175.0 0 Q144.0 -40 113.0 0 M124.0 -5 L113.0 0 L114.0 -12", "r"], ["t", 144.0, -34, "back 1", "r", 18]]}, {"k": "gk", "p": [["eq", "1 more than [?] is 8", 38]]}]},
+  "fill": [
+   "7"
+  ],
+  "ask": "Use the track. Write the missing number in the box. // 1 more than [7] is 8."
  }
 }

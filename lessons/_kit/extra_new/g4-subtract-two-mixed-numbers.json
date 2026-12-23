@@ -1,0 +1,942 @@
+{
+ "id": "G4_Subtract_two_mixed_numbers",
+ "module": "g4_subtract_two_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Maryam says 5 1/6 − 2 11/12 = 3 9/12. Is Maryam right?\", svg=work_sub(M(5, 1, 6), M(2, 11, 12)), work=choices([\"Yes\", \"No\"]),\n             a=\"No. 2/12 is not enough to take 11/12. 5 2/12 = 4 14/12; 4 14/12 − 2 11/12 = 2 3/12.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 62, &quot;bars&quot;: 6}]\"></div><h4>Introduce</h4><p>We check Maryam's answer.</p><h4>Teaching point</h4><p>Maryam took <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> from <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span> (the wrong way). <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> is not enough: <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> = <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">14</span><span class=\"fd\">12</span></span>. <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">14</span><span class=\"fd\">12</span></span> − <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span> = <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">12</span></span>.</p><h4>How to do it</h4><ol><li><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> = <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span>.</li><li>Is <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> enough to take <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span>? No.</li><li>Break a whole: <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">14</span><span class=\"fd\">12</span></span>.</li><li>Wholes 4 − 2 = 2. Parts 14 − 11 = 3: <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">12</span></span>. Circle No.</li></ol><h4>ELL access</h4><p>Students say: “Maryam took 2 from 11. / *Break 1 whole*. | 4 14/12 − 2 11/12 / = [2 3/12]. / Maryam is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: ask, is 2 twelfths enough to take 11 twelfths? Then show 5 and 2 twelfths = 4 and 14 twelfths.</p><h4>Watch for</h4><p>Agreeing with Maryam. Response: “Which fraction is first? Can you take 11 from 2?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 62, &quot;bars&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 6, &quot;den&quot;: 12, &quot;marks&quot;: [&quot;5 1/6&quot;, &quot;2 3/12&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Maryam took <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span> from <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span>. Build it to see why that is wrong.</li><li>Build <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> with fraction strips: 5 whole strips and <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span>.</li><li>Lay twelfths under the <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span>: <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> = <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span>.</li><li>Not enough twelfths to take 11 twelfths. Exchange 1 whole strip for 12 twelfths: 4 wholes and <span class=\"sfrac\"><span class=\"fn\">14</span><span class=\"fd\">12</span></span>.</li><li>Take away 2 whole strips and 11 twelfths.</li><li>Count what is left: <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">12</span></span>.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 6, 12]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 62, &quot;bars&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Draw 6 bars, each cut into 12 equal parts. Shade <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span>.</li><li>Cross out <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span> from the right (cross into the next whole).</li><li>Or: a number line from 2 to 6 in twelfths. Start at <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> and jump back <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span> to <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">12</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 6, &quot;den&quot;: 12, &quot;marks&quot;: [&quot;5 1/6&quot;, &quot;2 3/12&quot;]}]\"></div><h5>Teacher words</h5><p>“There are not enough twelfths, so I break 1 whole into 12 twelfths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 62, &quot;bars&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 6, &quot;den&quot;: 12, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;5 2/12&quot;}], &quot;jumps&quot;: [[&quot;5 2/12&quot;, &quot;2 3/12&quot;, &quot;\\u22122 11/12&quot;]]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 6, 12]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Maryam right?",
+    "steps": [
+     "1/6 = 2/12. 2/12 is not enough to take 11/12.",
+     "Maryam took 2 from 11. This is the wrong way.",
+     "Break 1 whole. 5 2/12 = 4 14/12.",
+     "So 4 14/12 − 2 11/12 = 2 3/12. It is not 3 9/12. Circle No."
+    ],
+    "why": "When there are not enough parts, break 1 whole. Do not turn the subtraction around.",
+    "say": [
+     "2 twelfths is not enough.",
+     "Break 1 whole into 12 twelfths.",
+     "2 and 3 twelfths is left."
+    ],
+    "answer": "No. 5 1/6 = 4 14/12, and 4 14/12 − 2 11/12 = 2 3/12.",
+    "pic": {
+     "fp": "1sie3ie",
+     "make": [
+      [
+       "Take 5 whole strips and 1/6. Put twelfths under 1/6. How many fit?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "5 1/6",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             2,
+             "1/6",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "1/6",
+           "parts": [
+            [
+             2,
+             "1/6",
+             "g"
+            ],
+            [
+             10,
+             "",
+             "w"
+            ]
+           ]
+          },
+          {
+           "lab": "twelfths",
+           "parts": [
+            [
+             2,
+             "?",
+             "w",
+             "d"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "1/6 = 2/12. We take away 2 11/12. Are 2 twelfths enough to take 11 twelfths?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "5 2/12",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "take",
+          "parts": [
+           [
+            12,
+            "1",
+            "p"
+           ],
+           [
+            12,
+            "1",
+            "p"
+           ],
+           [
+            11,
+            "11/12",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "No. Exchange 1 whole strip for 12 twelfths. How many twelfths are there now?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "5 2/12",
+          "parts": [
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "There are 14 twelfths. Take away 2 whole strips. Then you take 11 twelfths. Is 3 9/12 left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "4 14/12",
+          "parts": [
+           [
+            12,
+            "1",
+            "o",
+            "x"
+           ],
+           [
+            12,
+            "1",
+            "o",
+            "x"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            12,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 5 1/6 − 2 11/12. First, make the parts the same size.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Change 1/6 to twelfths. 1/6 = ?/12",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           63,
+           4,
+           38,
+           98
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "1/6",
+           "parts": [
+            [
+             2,
+             "1/6",
+             "o"
+            ],
+            [
+             2,
+             "",
+             "w"
+            ],
+            [
+             2,
+             "",
+             "w"
+            ],
+            [
+             2,
+             "",
+             "w"
+            ],
+            [
+             2,
+             "",
+             "w"
+            ],
+            [
+             2,
+             "",
+             "w"
+            ]
+           ]
+          },
+          {
+           "lab": "twelfths",
+           "parts": [
+            [
+             2,
+             "?",
+             "w",
+             "d"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "1/6 = 2/12. Is 2/12 enough to take away 11/12?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           220.3,
+           28,
+           "2",
+           "r",
+           24
+          ],
+          [
+           "ring",
+           180,
+           117,
+           60,
+           98
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "we have",
+           "parts": [
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          },
+          {
+           "lab": "we take",
+           "parts": [
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "p"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "2/12 is not enough. Break 1 of the 5 wholes. 12 + 2 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           220.3,
+           28,
+           "2",
+           "r",
+           24
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "12/12",
+             "g"
+            ],
+            [
+             2,
+             "",
+             "g"
+            ]
+           ],
+           "under": [
+            [
+             4,
+             5,
+             "?/12"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "12 + 2 = 14. 5 1/6 = 4 14/12.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           220.3,
+           28,
+           "2",
+           "r",
+           24
+          ],
+          [
+           "t",
+           360.4,
+           28,
+           "14",
+           "r",
+           24
+          ],
+          [
+           "t",
+           69.4,
+           141,
+           "14",
+           "r",
+           24
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             14,
+             "14/12",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Take away 2 wholes and 11/12. Look at what is left.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           220.3,
+           28,
+           "2",
+           "r",
+           24
+          ],
+          [
+           "t",
+           360.4,
+           28,
+           "14",
+           "r",
+           24
+          ],
+          [
+           "t",
+           69.4,
+           141,
+           "14",
+           "r",
+           24
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             12,
+             "1",
+             "o",
+             "x"
+            ],
+            [
+             12,
+             "1",
+             "o",
+             "x"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             3,
+             "?",
+             "g"
+            ],
+            [
+             11,
+             "11/12",
+             "g",
+             "x"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So is 3 9/12 left, as Maryam says? Circle Yes or No. Write what is left.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "left ?",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             3,
+             "?",
+             "g"
+            ]
+           ]
+          },
+          {
+           "lab": "3 9/12",
+           "parts": [
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             12,
+             "1",
+             "o"
+            ],
+            [
+             9,
+             "9/12",
+             "p"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "=2 3/12",
+     "3/12"
+    ]
+   },
+   "g3": {
+    "say": "Check if 2/12 is enough to take 11/12.",
+    "ask": "Is Maryam right?",
+    "right": "No. 2 3/12",
+    "mistake": "Agrees with Maryam: takes 2 from 11."
+   },
+   "materials": "1 set of fraction strips"
+  },
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "psub(M(4, 2, 5), M(2, 4, 5))",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 2, &quot;den&quot;: 5, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 22, &quot;bars&quot;: 5}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [5], &quot;to&quot;: 4}]\"></div><h4>Introduce</h4><p>We find <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> − <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span>.</p><h4>Teaching point</h4><p><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> is less than <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span>, so break 1 whole of the first number: <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> = <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">5</span></span>. Wholes: 3 − 2 = 1. Parts: <span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">5</span></span> − <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> = <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>. Answer <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>.</p><h4>How to do it</h4><ol><li>Is <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> enough to take <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span>? No.</li><li>Break 1 whole: <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> = <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">5</span></span>.</li><li>Wholes: 3 − 2 = 1.</li><li>Parts: 7 − 4 = 3. Write <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “2 fifths is less than 4 fifths. / I *break 1 whole*. | 4 and 2 fifths / = [3 and 7 fifths]. / The answer is [1 and 3 fifths].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 and 2 fifths − 4 fifths first (break 1 whole). Then 4 and 2 fifths − 2 and 4 fifths.</p><h4>Watch for</h4><p>Taking the parts in the wrong order (<span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span>). Response: “Can you take <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> from <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span>? No. Break a whole first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 2, &quot;den&quot;: 5, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 22, &quot;bars&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 5, &quot;den&quot;: 5, &quot;marks&quot;: [&quot;4 2/5&quot;, &quot;1 3/5&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> with fraction strips: 4 whole strips and <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span>.</li><li>Not enough fifths to take 4 fifths. Exchange 1 whole strip for 5 fifths: 3 wholes and <span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">5</span></span>.</li><li>Take away 2 whole strips and 4 fifths.</li><li>Count what is left: <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 5]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 22, &quot;bars&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Draw 5 bars, each cut into 5 equal parts. Shade <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span>.</li><li>Cross out <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> from the right (cross into the next whole).</li><li>Or: a number line from 1 to 5 in fifths. Start at <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">5</span></span> and jump back <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> to <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 5, &quot;den&quot;: 5, &quot;marks&quot;: [&quot;4 2/5&quot;, &quot;1 3/5&quot;]}]\"></div><h5>Teacher words</h5><p>“There are not enough fifths, so I break 1 whole into 5 fifths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 2, &quot;den&quot;: 5, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 5, &quot;den&quot;: 5, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;4 2/5&quot;}], &quot;jumps&quot;: [[&quot;4 2/5&quot;, &quot;1 3/5&quot;, &quot;\\u22122 4/5&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 22, &quot;bars&quot;: 5}]\"></div>",
+   "steps": {
+    "goal": "We find: 4 2/5 − 2 4/5.",
+    "steps": [
+     "4 2/5 is 4 wholes and 2 fifths.",
+     "2/5 is not enough to take away 4/5.",
+     "Exchange 1 whole for 5 fifths: 3 wholes and 7/5.",
+     "Cross out 2 wholes: 3 − 2 = 1.",
+     "Cross out 4 fifths: 7/5 − 4/5 = 3/5.",
+     "So 4 2/5 − 2 4/5 = 1 3/5. It is the same as 8/5."
+    ],
+    "why": "1 whole is 5 fifths, so 4 2/5 is the same as 3 7/5.",
+    "say": [
+     "2 fifths is less than 4 fifths.",
+     "I exchange 1 whole.",
+     "7 − 4 = 3 fifths."
+    ],
+    "answer": "4 2/5 − 2 4/5 = 1 3/5."
+   },
+   "g3": {
+    "say": "2/5 is not enough to take 4/5, so break a whole.",
+    "ask": "What is 4 2/5 − 2 4/5?",
+    "right": "1 3/5",
+    "mistake": "Takes 2 from 4 in the fifths: writes 2 2/5."
+   },
+   "materials": "1 set of fraction strips"
+  }
+ ]
+}

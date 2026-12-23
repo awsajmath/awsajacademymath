@@ -467,5 +467,21 @@
     ["So circle the full glass.", [{"k": "own", "crop": [-28, -10, 272, 184]}, {"k": "cards", "items": ["A", "B"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the glasses in order, least water first.",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A, B and C.",
+   "C is lowest. B is highest.",
+   "So the order is C, A, B."
+  ],
+  "why": "In the same glasses, the lowest water is the least.",
+  "say": [
+   "I find the least first.",
+   "The order is C, A, B."
+  ],
+  "answer": "The order is C, A, B.",
+  "ask": "Order the glasses. Start with the least water. [C] [A] [B]"
  }
 }

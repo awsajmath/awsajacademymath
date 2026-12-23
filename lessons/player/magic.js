@@ -37,6 +37,7 @@
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
+[data-mg-red] .mg-a{color:#c62828}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -1262,16 +1263,31 @@
     const W = host.getBoundingClientRect().width;
     for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * 1.1) break; fs *= Math.max(0.5, W * 1.05 / tw); span.style.fontSize = fs + 'px'; }
   }
-  function showSlot(slot, v) {
+  function showSlot(slot, v, like) {            // like: the picture's own numbers set the size (Show answer)
     const d = slot.ownerDocument;
     slot.setAttribute('data-mg-on', '1');
     if (slot instanceof d.defaultView.SVGElement) {
       const t = d.createElementNS('http://www.w3.org/2000/svg', 'text'), bb = slot.getBBox();
       const cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2;
       t.setAttribute('x', cx); t.setAttribute('y', cy); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central');
-      t.setAttribute('font-family', 'Andika, sans-serif'); t.setAttribute('font-weight', '700'); t.setAttribute('fill', ANS);
+      t.setAttribute('font-family', 'Andika, sans-serif'); t.setAttribute('font-weight', '700'); t.setAttribute('fill', like ? '#c62828' : ANS);
       if (slot.getAttribute('transform')) t.setAttribute('transform', slot.getAttribute('transform'));
-      let fs = Math.min(bb.height * 0.62, bb.width * 0.62); t.setAttribute('font-size', fs);
+      let fs = Math.min(bb.height * 0.62, bb.width * 0.62); if (like) { const z = [...slot.ownerSVGElement.querySelectorAll('text')].filter(x => !x.dataset.mg && /\d/.test(x.textContent)).map(x => parseFloat(getComputedStyle(x).fontSize) || 0); if (z.length) fs = Math.min(fs, Math.max(...z)); }
+      const fr = like && /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(v);   // 2 3/8 as the pictures print it: the top number over the bottom number
+      if (fr) {
+        const w = Math.max(fr[2].length, fr[3].length) * 0.6 + 0.3, W = (fr[1] ? fr[1].length * 0.6 + 0.15 : 0) + w, z = Math.min(fs, bb.width * 0.86 / W, bb.height * 0.9 / 2.1);
+        if (z > bb.height * 0.2) {
+          const g = d.createElementNS('http://www.w3.org/2000/svg', 'g'), x0 = cx - W * z / 2, xf = x0 + (W - w / 2) * z;
+          const put = (x, y, q, a) => { const e = t.cloneNode(); e.setAttribute('x', x); e.setAttribute('y', y); e.setAttribute('text-anchor', a || 'middle'); e.setAttribute('font-size', z); e.removeAttribute('transform'); e.dataset.mg = 'txt'; e.textContent = q; g.appendChild(e); };
+          if (fr[1]) put(x0, cy, fr[1], 'start');
+          put(xf, cy - z * 0.56, fr[2]); put(xf, cy + z * 0.58, fr[3]);
+          const ln = d.createElementNS('http://www.w3.org/2000/svg', 'rect'); ln.dataset.mg = 'txt';
+          for (const [k, q] of [['x', xf - w * z / 2], ['y', cy - z * 0.035], ['width', w * z], ['height', z * 0.07], ['fill', '#c62828']]) ln.setAttribute(k, q);
+          g.appendChild(ln); if (slot.getAttribute('transform')) g.setAttribute('transform', slot.getAttribute('transform'));
+          g.dataset.mg = 'txt'; g.style.pointerEvents = 'none'; slot.after(g); slot._mg = g; return;
+        }
+      }
+      t.setAttribute('font-size', fs);
       t.textContent = v; t.dataset.mg = 'txt'; t.style.pointerEvents = 'none'; slot.after(t); slot._mg = t;
       const sr = slot.getBoundingClientRect();          // the "?" printed in the space goes while its answer shows
       slot._mgq = [...slot.closest('svg').querySelectorAll('text')].filter(q => { if (q.dataset.mg || q.textContent.trim() !== '?') return false; const r = q.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return x > sr.left && x < sr.right && y > sr.top && y < sr.bottom; });
@@ -1287,10 +1303,22 @@
       return;
     }
     slot.classList.add('mg-host');
-    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s); fitText(slot, s); slot._mg = s;
+    const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s);
+    if (like && !slot.matches('.mg-blank')) growTo(slot, s, v);
+    fitText(slot, s); slot._mg = s;
+  }
+  // a word or a long number in a small box of a sentence: the box gets wider while its answer shows, so the answer is easy to read
+  function growTo(slot, s, v) {
+    const r = slot.getBoundingClientRect(), k = slot.offsetWidth / (r.width || 1); if (!slot.offsetWidth || v.length < 3) return;
+    const h = slot.clientHeight || 30; s.style.fontSize = Math.max(10, h * 0.78, Math.min((parseFloat(getComputedStyle(slot.parentNode).fontSize) || 0) * 0.8, h * 1.3)) + 'px';
+    const g = slot.ownerDocument.createRange(); g.selectNodeContents(s); const need = g.getBoundingClientRect().width * k * 1.08 + 14; if (need <= slot.offsetWidth) return;
+    const old = slot.style.width, sec = slot.closest('section, .ypi') || slot.parentNode, line = slot.parentNode, S = sec.getBoundingClientRect(), top = line.getBoundingClientRect().height;
+    slot.style.width = need + 'px'; slot._mgw = old;
+    const e = slot.ownerDocument.createRange(); e.selectNodeContents(line); const b = e.getBoundingClientRect();
+    if (b.right > S.right - 4 || b.left < S.left + 4 || b.bottom > S.bottom - 2 || line.getBoundingClientRect().height > top * 1.05) { slot.style.width = old; slot._mgw = undefined; }   // no room: the answer gets smaller instead
   }
   function hideSlot(slot) {
-    slot.removeAttribute('data-mg-on');
+    slot.removeAttribute('data-mg-on'); if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
     [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null; (slot._mgq || []).forEach(q => { q.style.visibility = ''; }); slot._mgq = null;
     slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
     if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
@@ -1527,20 +1555,41 @@
     S.root.setAttribute('data-mg-rev', '1');
     return n;
   }
+  // a slide with its own answer line: its empty part-whole circles, table boxes and fraction boxes fill in too, in the red of
+  // the number boxes (Tim, 23 Dec). Only from the checked list (show_answers.json, checked by tests/show_answers_test.js): Magic answer's own
+  // reading of the answer line is sometimes a guess ("9 in Tens, 4 in Ones. 94" gave 4 and 94), so it is never used here.
+  // {lesson id: {slide key: [value of each space, in reading order; "" stays empty]}}; the key is made from the slide's words and
+  // answer, so an edited problem shows its answer line only, until it is checked again
+  let SHOWN = {};
+  const slideKey = sec => { const t = prompt(sec) + '|' + clean(textOf(sec.querySelector('.answer'))); let h = 5381; for (let i = 0; i < t.length; i++) h = (Math.imul(h, 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  const slotsIn = sec => { const S = slotsOf(sec, false); return [...S.boxes, ...S.cells, ...S.more.flatMap(m => m.cells)]; };
+  // every drawn box and circle of a slide, in order: a space that is not marked as one is filled by its number in this list
+  const shapesIn = sec => [sec, ...[...sec.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].flatMap(r => [...r.querySelectorAll('rect, circle, ellipse')]).filter(e => !e.closest('.answer, [data-mg]'));
+  const SELF = (document.currentScript || {}).src || '';
+  if (SELF && L.id) fetch(new URL('show_answers.json', SELF)).then(r => r.ok ? r.json() : {}).then(d => { SHOWN = d[L.id] || {}; }).catch(() => { });
+  function fillLine(S) {
+    const d = SHOWN[slideKey(S.root)]; if (!d) return;
+    const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
+    const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
+    const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
+    all.forEach((s, i) => fill(s, v[i]));
+    S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1');
+  }
   function hideIn(root) {
     if (window.AwsajHomework) window.AwsajHomework.hide(root);
-    root.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); });
+    [root, ...[...root.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].forEach(r =>   // the drawings in an aw-more too
+      r.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); }));
     root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
     root.querySelectorAll('.mg-circ, .mg-pick').forEach(x => x.classList.remove('mg-circ', 'mg-pick'));
     root.querySelectorAll('.mg-tok').forEach(unwrap);
-    root.removeAttribute('data-mg-rev');
+    root.removeAttribute('data-mg-rev'); root.removeAttribute('data-mg-red');
   }
   function ansToggle() {
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
     // an answers slide (Warm-up, Check, You Do answers): every answer at once, then all hidden again (Tim 23 Dec)
     if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
-    if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; return !S.line.hidden; }
+    if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; if (S.line.hidden) hideIn(S.root); else fillLine(S); return !S.line.hidden; }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
     if (!revealIn(S)) { toast('No answer is stored for this problem.'); return false; }
     if (S.kind === 'sheet') watchSheet(S.root);
@@ -1572,6 +1621,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();

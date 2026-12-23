@@ -529,5 +529,39 @@
   ],
   "answer": "June",
   "keep": [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["trk", ["April", "May", "?"], {"now": 2}], ["opt", [["June", ""], ["March", ""]]]]}, {"k": "gk", "p": [["trk", ["April", "May", "June"], {"now": 2}], ["opt", [["June", "now"], ["March", "dim"]]]]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: does a year have 11 months?",
+  "steps": [
+   "Say the months from January to December.",
+   "Count them. November is 11.",
+   "December comes next. It is 12.",
+   "So circle False. A year has 12 months."
+  ],
+  "why": "January to December is 12 months.",
+  "say": [
+   "Count all the months.",
+   "11 is not enough."
+  ],
+  "answer": "False. A year has 12 months.",
+  "pic": {"fp": "sddocj", "first": true, "make": [["Put the month cards in order. Start with January.", {"k": "cards", "w": 6, "items": [["Jan", " "], ["Feb", " "], ["Mar", " "], ["Apr", " "], ["May", " "], ["Jun", " "], ["Jul", " "], ["Aug", " "], ["Sep", " "], ["Oct", " "], ["Nov", " "], ["Dec", " "]]}], ["Count the cards, 1 at a time.", {"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", " "], ["May", " "], ["Jun", " "], ["Jul", " "], ["Aug", " "], ["Sep", " "], ["Oct", " "], ["Nov", " "], ["Dec", " "]]}], ["Count to the last card. Is it Hamad's number, 11?", {"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", "?"]]}]], "see": [["Say the months from January to December.", {"k": "cards", "w": 6, "items": [["Jan", " "], ["Feb", " "], ["Mar", " "], ["Apr", " "], ["May", " "], ["Jun", " "], ["Jul", " "], ["Aug", " "], ["Sep", " "], ["Oct", " "], ["Nov", " "], ["Dec", " "]]}], ["Count the months. November is 11.", {"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", " "]], "now": [10]}], ["Is November the last month? Look for 1 more.", {"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", "?"]], "now": [11]}], ["So circle True or False. Write how many months.", [{"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", "?"]]}, {"k": "gk", "p": [["row", ["opt", ["True", "False"]], ["eq", "[?] months", 34], {"gap": 36}]]}]]], "write": [{"k": "cards", "w": 6, "items": [["Jan", " "], ["Feb", " "], ["Mar", " "], ["Apr", " "], ["May", " "], ["Jun", " "], ["Jul", " "], ["Aug", " "], ["Sep", " "], ["Oct", " "], ["Nov", " "], ["Dec", " "]]}, {"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", " "]], "now": [10]}, {"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", "12"]], "now": [11]}, [{"k": "cards", "w": 6, "items": [["Jan", "1"], ["Feb", "2"], ["Mar", "3"], ["Apr", "4"], ["May", "5"], ["Jun", "6"], ["Jul", "7"], ["Aug", "8"], ["Sep", "9"], ["Oct", "10"], ["Nov", "11"], ["Dec", "12"]]}, {"k": "gk", "p": [["row", ["opt", ["True", ["False", "now"]]], ["eq", "{b:12} months", 34], {"gap": 36}]]}]]},
+  "ask": "Hamad says: “A year has 11 months.” Circle True or False. // {True|*False} // [12] months"
+ },
+ "youdo-9": {
+  "goal": "We find: the day of 19 November.",
+  "steps": [
+   "Find 19 on the calendar.",
+   "Go up to the day names.",
+   "The top of the column says Thu.",
+   "So 19 November is a Thursday. Circle Thursday."
+  ],
+  "why": "The name at the top tells the day for each date under it.",
+  "say": [
+   "I find 19.",
+   "I go up.",
+   "It is a Thursday."
+  ],
+  "answer": "19 November is a Thursday.",
+  "pic": {"fp": "fjfoxa", "make": [["Take a calendar page for November. Point to 19.", {"k": "own"}], ["Put a counter on 19.", {"k": "own", "marks": [["path", "M433,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0", "y"], ["path", "M428,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "y"], ["path", "M423,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "y"], ["path", "M418,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "y"], ["path", "M413,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "y"], ["path", "M408,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "y"], ["t", 436, 133, "19", "k", 28]]}], ["Slide the counter up. Stop at the day names.", {"k": "own", "marks": [["path", "M433,133 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0", "y"], ["path", "M428,133 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "y"], ["path", "M423,133 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0", "y"], ["path", "M418,133 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "y"], ["path", "M413,133 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0", "y"], ["path", "M408,133 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "y"], ["t", 436, 133, "19", "k", 28], ["arrow", 474, 162, 474, 64, "r"], ["path", "M388.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}]], "see": [["Look at the calendar. Find 19 November. It has a ring.", {"k": "own"}], ["Put your finger on 19. Go up to the day names.", {"k": "own", "marks": [["arrow", 474, 162, 474, 64, "r"], ["path", "M388.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}], ["Look at the first letters at the top. Find the same letters here.", [{"k": "own", "marks": [["arrow", 474, 162, 474, 64, "r"], ["path", "M388.0,54.0 h96.0 v114.0 h-96.0 Z", "b"]]}, {"k": "gk", "p": [["opt", ["Tuesday", "Wednesday", "Thursday"]]]}]], ["So circle the day.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Tuesday", "Wednesday", "Thursday"]]]}]]]}
  }
 }

@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "x is 3 parts and y is 1 part.",
+   "ask": "How many equal parts make 48?",
    "look_for": {
-    "right": "a) y = 4",
-    "mistake": "Guesses without looking at the picture."
+    "right": "c) y = 12",
+    "mistake": "Chooses a) y = 16: divides 48 by 3 and forgets to count y's part."
    }
   },
   {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "a must be 8 more than b. Check 25 and 25.",
+   "ask": "Is Yousef right?",
    "look_for": {
-    "right": "False. The bars are not equal. 40 − 6 = 34, 34 ÷ 2 = 17: b = 17, a = 23.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "False. The bars are not equal. 50 − 8 = 42, 42 ÷ 2 = 21: b = 21, a = 29.",
+    "mistake": "Says true: 25 + 25 = 50, but does not check that a is 8 more than b."
    }
   },
   {

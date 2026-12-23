@@ -1,0 +1,395 @@
+{
+ "id": "G3_Fractions_on_a_number_line",
+ "module": "g3_fractions_on_a_number_line",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"The line is split into eighths. Which letter shows 3/8?\", svg=NL(8, w=420, letters={2: \"A\", 3: \"B\", 5: \"C\"}),\n             work=choices([\"A\", \"B\", \"C\"]), a=\"B\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [0.375]}]\"></div><h4>Introduce</h4><p>In this problem we find the letter at 3 eighths.</p><h4>Teaching point</h4><p>3 eighths is 3 jumps of 1 eighth from 0.</p><h4>How to do it</h4><ol><li>Each interval is 1 eighth.</li><li>Start at 0 and jump 3 intervals.</li><li>3 eighths is at B.</li></ol><h4>ELL access</h4><p>Students say: “3 eighths is / *3 jumps* of 1 eighth / from 0. | 3 eighths is at [B].”</p><h4>Tier 2-3 access</h4><p>Smaller: find 1 eighth first (1 jump). Then jump 2 more for 3 eighths.</p><h4>Watch for</h4><p>Choosing C (counts back from 1) or A. Response: “Start at 0. Jump 3.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [0.375]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay the printed eighths strip on the line.</li><li>Color 3 parts from 0.</li><li>The end of the color is 3 eighths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 8], &quot;shade&quot;: {&quot;8&quot;: 3}}]\"></div><h5>Visual</h5><ol><li>Draw 3 jumps from 0.</li><li>Circle the letter where the jumps end.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“3 jumps of 1 eighth is 3 eighths.”</p><h5>More ideas</h5><p>Ask: which letter shows 5 eighths? (C)</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;3/8&quot;, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 8], &quot;shade&quot;: {&quot;8&quot;: 3}}]\"></div>",
+   "steps": {
+    "goal": "We find: the letter at 3/8.",
+    "steps": [
+     "The line has 8 equal intervals. Each one is 1/8.",
+     "3/8 means 3 jumps of 1/8.",
+     "Start at 0. Jump to 1/8. Jump 2 more times.",
+     "So we stop at 3/8. The letter is B."
+    ],
+    "why": "3/8 is 3 jumps of 1/8 from 0.",
+    "say": [
+     "Each jump is 1 eighth.",
+     "3 jumps is 3 eighths.",
+     "The letter is B."
+    ],
+    "answer": "B shows 3/8.",
+    "pic": {
+     "make": [
+      [
+       "Cut a paper strip as long as the line from 0 to 1.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          142,
+          420,
+          30,
+          "w"
+         ],
+         [
+          "path",
+          "M34 142H454V172H34Z",
+          "n"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         180
+        ]
+       }
+      ],
+      [
+       "Fold the strip into 8 equal parts. Each part is 1/8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          142,
+          420,
+          30,
+          "w"
+         ],
+         [
+          "path",
+          "M34 142H454V172H34ZM86.5 142v30M139 142v30M191.5 142v30M244 142v30M296.5 142v30M349 142v30M401.5 142v30",
+          "n"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         180
+        ]
+       }
+      ],
+      [
+       "Start at 0. Color 1 part, then 2 more parts. Which letter is at the end?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          142,
+          420,
+          30,
+          "w"
+         ],
+         [
+          "fill",
+          34,
+          142,
+          52.5,
+          30,
+          "o"
+         ],
+         [
+          "path",
+          "M34 142H454V172H34ZM86.5 142v30M139 142v30M191.5 142v30M244 142v30M296.5 142v30M349 142v30M401.5 142v30",
+          "n"
+         ],
+         [
+          "t",
+          112.75,
+          157,
+          "?",
+          "r"
+         ],
+         [
+          "t",
+          165.25,
+          157,
+          "?",
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         180
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. The letters A, B and C are at 3 marks.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Each interval is 1/8. Jump 1 interval from 0. Now you are at 1/8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M34 76Q60.25 16 86.5 76",
+          "o"
+         ],
+         [
+          "t",
+          60.25,
+          10,
+          "1/8",
+          "o",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -45,
+         488,
+         195
+        ]
+       }
+      ],
+      [
+       "3/8 is 3 eighths. How many jumps from 0 do we need?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M34 76Q60.25 16 86.5 76",
+           "o"
+          ]
+         ],
+         "crop": [
+          0,
+          -45,
+          488,
+          195
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            8,
+            1,
+            "1/8",
+            "o"
+           ],
+           "shade": 3,
+           "under": [
+            [
+             0,
+             2,
+             "3/8"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So make the jumps from 0. Circle the letter where you stop.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M34 76Q60.25 16 86.5 76",
+          "o"
+         ]
+        ],
+        "crop": [
+         0,
+         -45,
+         488,
+         195
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34 76Q60.25 16 86.5 76",
+         "o"
+        ],
+        [
+         "t",
+         60.25,
+         10,
+         "1/8",
+         "o",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -45,
+        488,
+        195
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M34 76Q60.25 16 86.5 76",
+          "o"
+         ]
+        ],
+        "crop": [
+         0,
+         -45,
+         488,
+         195
+        ],
+        "h": 170
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           8,
+           1,
+           "1/8",
+           "o"
+          ],
+          "shade": 3,
+          "under": [
+           [
+            0,
+            2,
+            "3/8"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34 76Q60.25 16 86.5 76",
+         "o"
+        ],
+        [
+         "path",
+         "M86.5 76Q112.75 16 139 76",
+         "o"
+        ],
+        [
+         "path",
+         "M139 76Q165.25 16 191.5 76",
+         "o"
+        ]
+       ],
+       "crop": [
+        0,
+        -45,
+        488,
+        195
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34 76Q60.25 16 86.5 76",
+         "o"
+        ],
+        [
+         "path",
+         "M86.5 76Q112.75 16 139 76",
+         "o"
+        ],
+        [
+         "path",
+         "M139 76Q165.25 16 191.5 76",
+         "o"
+        ],
+        [
+         "t",
+         60.25,
+         10,
+         "1/8",
+         "o",
+         26
+        ],
+        [
+         "t",
+         112.75,
+         10,
+         "1/8",
+         "o",
+         26
+        ],
+        [
+         "t",
+         165.25,
+         10,
+         "1/8",
+         "o",
+         26
+        ],
+        [
+         "t",
+         191.5,
+         126,
+         "3/8",
+         "b",
+         30
+        ],
+        [
+         "path",
+         "M183.5 26h16q14 0 14 14v20q0 14 -14 14h-16q-14 0 -14 -14v-20q0 -14 14 -14Z",
+         "b"
+        ]
+       ],
+       "crop": [
+        0,
+        -45,
+        488,
+        195
+       ]
+      }
+     ],
+     "fp": "22fu8q"
+    }
+   },
+   "g3": {
+    "say": "The line is split into eighths.",
+    "ask": "How many jumps from 0 is 3/8?",
+    "right": "B",
+    "mistake": "Picks C: counts 3 jumps back from 1, not on from 0."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

@@ -1,0 +1,891 @@
+{
+ "id": "G3_Solve_problems_with_money",
+ "module": "g3_solve_problems_with_money",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Lulwa has QR 10. She buys a ball for QR 3 and 85 dh. Which calculation finds her change? Circle it.\",\n             work=mc([\"385 dh − 1,000 dh\", \"1,000 dh + 385 dh\", \"1,000 dh − 385 dh\"]) + fr(\"Her change is QR {B} and {B} dh\"), a=\"c) 1,000 dh − 385 dh; QR 6 and 15 dh\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [385, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;}]\"></div><h4>Introduce</h4><p>In this problem we choose the calculation.</p><h4>Teaching point</h4><p>Change is what is left after paying: subtract the price from QR 10.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle QR 10 and QR 3 and 85 dh.</li><li>QR 10 is 1,000 dh.</li><li>Draw a Take away bar.</li><li>Write 385 + ? = 1,000.</li><li>Solve: use the inverse, ? = 1,000 − 385.</li><li>Circle c: 1,000 dh − 385 dh.</li><li>Check: add back, 385 + 615 = 1,000.</li><li>Why? Addition and subtraction undo each other.</li></ol><h4>ELL access</h4><p>Students say: “*Change* means subtract: / what I pay / take away the price. | I circle [c]: 1,000 − 385. / Change: QR [6] and [15] dh.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only b) and c). Ask, does change make more or less?</p><h4>Watch for</h4><p>Circling b). Response: “Does Lulwa get more money or less?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [385, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u2212&quot;, &quot;a&quot;: 1000, &quot;b&quot;: 385, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make QR 10 with play money.</li><li>Exchange the QR 10 bill for smaller bills and coins.</li><li>Take away QR 3 and 85 dh.</li><li>Count the change.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;bills&quot;: [10], &quot;grade&quot;: 3, &quot;k&quot;: &quot;coins&quot;, &quot;price&quot;: &quot;QR 3.85&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a bar of 1,000 dh.</li><li>Mark one part 385 dh.</li><li>Write ? on the part left for the change.</li><li>Find the part left.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [385, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;}]\"></div><h5>Teacher words</h5><p>“Change is what is left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [385, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Lulwa has QR 10. She buys a ball for QR 3 and 85 dh. Which calculation finds her change? Circle it.&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [385, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;}}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 50, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0, 385, &quot;+385&quot;], [385, 1000, &quot;+615&quot;]], &quot;label&quot;: &quot;dh&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: which calculation gives the change, and how much it is.",
+    "steps": [
+     "QR 10 = 1,000 dh. QR 3 and 85 dh = 385 dh.",
+     "The change is what is left. Take away the price.",
+     "1,000 − 385 = 615 dh.",
+     "600 dh is QR 6. 15 dh is left over.",
+     "So circle c). The change is QR 6 and 15 dh."
+    ],
+    "why": "385 + 615 = 1,000, so the change is 615 dh.",
+    "say": [
+     "1,000 − 385 = 615.",
+     "QR 6 and 15 dh."
+    ],
+    "answer": "c). The change is QR 6 and 15 dh.",
+    "ask": "Lulwa has QR 10. A ball costs QR 3 and 85 dh. Which calculation finds the change? // {a) 385 dh − 1,000 dh|b) 1,000 dh + 385 dh|*c) 1,000 dh − 385 dh} // The change is QR [6] and [15] dh.",
+    "pic": {
+     "fp": "1dli7vw",
+     "first": true,
+     "make": [
+      [
+       "Take a QR 10 note. This is all the money.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange it for 10 notes of QR 1.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange 1 of these notes for 100 dh in coins.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "c50",
+           "c25",
+           "c10",
+           "c10",
+           "c5"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Pay for the ball: QR 3 and 85 dh. How much is left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "c50",
+           "c25",
+           "c10",
+           "c10",
+           "c5"
+          ],
+          {
+           "x": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "QR 10 is 1,000 dh. Draw a bar for all the money.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            1000,
+            "QR 10",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The ball costs QR 3 and 85 dh. That is 385 dh. Mark this part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            385,
+            "385 dh",
+            "o"
+           ],
+           [
+            615,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The ? part is the change. Do you add or take away to find it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            385,
+            "385 dh",
+            "o"
+           ],
+           [
+            615,
+            "?",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So circle the calculation that finds the ? part.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "1,000 dh",
+           "parts": [
+            [
+             385,
+             "385 dh",
+             "o"
+            ],
+            [
+             615,
+             "?",
+             "w"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "a) 385 dh − 1,000 dh",
+            "b) 1,000 dh + 385 dh",
+            "c) 1,000 dh − 385 dh"
+           ],
+           {
+            "per": 1,
+            "z": 24
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "1,000 dh",
+         "parts": [
+          [
+           385,
+           "385 dh",
+           "o"
+          ],
+          [
+           615,
+           "",
+           "w"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            385,
+            "385 dh",
+            "o"
+           ],
+           [
+            615,
+            "?",
+            "w"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1,000 − 385 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            385,
+            "385 dh",
+            "o"
+           ],
+           [
+            615,
+            "615 dh",
+            "b"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1,000 − 385 = 615"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            385,
+            "385 dh",
+            "o"
+           ],
+           [
+            615,
+            "615 dh",
+            "b"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "615 dh = 600 dh + 15 dh"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 dh",
+          "parts": [
+           [
+            385,
+            "385 dh",
+            "o"
+           ],
+           [
+            615,
+            "615 dh",
+            "b"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "QR {b:6} and {b:15} dh",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "In this problem we choose the calculation.",
+    "ask": "Which calculation finds her change?",
+    "right": "c) 1,000 dh − 385 dh; QR 6 and 15 dh",
+    "mistake": "Circles b)."
+   },
+   "materials": "10 notes and 6 coins"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"A cap costs QR 9 and 85 dh. A ball costs QR 6 and 50 dh. Dana says the ball is QR 3 and 35 dh cheaper. Is Dana right? Explain.\",\n             work=fr(pick(\"yes\", \"no\")) + fr(\"because\") + lines(1), a=\"Yes. QR 9 and 85 dh − QR 6 and 50 dh = QR 3 and 35 dh.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 985}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 650}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dh&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Dana's idea.</p><h4>Teaching point</h4><p>Cheaper by means the difference: QR 9 and 85 dh − QR 6 and 50 dh.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle QR 9 and 85 dh, and QR 6 and 50 dh.</li><li>Draw a Compare bar.</li><li>Riyals: 9 − 6 = 3.</li><li>Dirhams: 85 − 50 = 35.</li><li>Solve: QR 3 and 35 dh. Dana is right.</li><li>Why? Point to the gap.</li></ol><h4>ELL access</h4><p>Students say: “*Cheaper by* means / the difference. / Riyals, then dirhams. | 9 − 6 = [3]. / 85 − 50 = [35]. / Dana is [right].”</p><h4>Tier 2-3 access</h4><p>Fewer: riyals only: 9 − 6 = 3. Then dirhams: 85 − 50.</p><h4>Watch for</h4><p>Adding the prices. Response: “Cheaper: how much less?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 985}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 650}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dh&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 1000, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [650, 985]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make QR 6 and 50 dh with play money.</li><li>Add bills and coins to reach QR 9 and 85 dh.</li><li>Count the money you added.</li><li>Compare it with QR 3 and 35 dh.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;bills&quot;: [5, 1], &quot;coins&quot;: [50], &quot;grade&quot;: 3, &quot;k&quot;: &quot;coins&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a number line in dirhams from 650 to 985.</li><li>Jump to the next 100.</li><li>Jump in 100s, then jump to 985.</li><li>Add the jumps.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 1000, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [650, 985]}]\"></div><h5>Teacher words</h5><p>“Count on from the smaller amount.”</p><h5>More ideas</h5><p>Dana is right: the ball is QR 3 and 35 dh cheaper.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 985}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 650}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dh&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 985, &quot;b&quot;: 650, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 1000, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;, &quot;n&quot;: 650}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is the ball QR 3 and 35 dh cheaper?",
+    "steps": [
+     "Find the gap between the 2 prices.",
+     "Riyals: 9 − 6 = 3.",
+     "Dirhams: 85 − 50 = 35.",
+     "The gap is QR 3 and 35 dh, the same as Dana's.",
+     "So circle yes. Dana is right."
+    ],
+    "why": "QR 6 and 50 dh + QR 3 and 35 dh = QR 9 and 85 dh.",
+    "say": [
+     "9 − 6 = 3 riyals.",
+     "85 − 50 = 35 dirhams.",
+     "Dana is right."
+    ],
+    "answer": "Yes. The ball is QR 3 and 35 dh cheaper.",
+    "ask": "A cap costs QR 9 and 85 dh. A ball costs QR 6 and 50 dh. // Dana says the ball is QR 3 and 35 dh cheaper. Is Dana right? {*yes|no} Explain.",
+    "pic": {
+     "fp": "1ox9tk2",
+     "first": true,
+     "make": [
+      [
+       "Make the price of the cap: QR 9 and 85 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "c50",
+           "c25",
+           "c10"
+          ],
+          {
+           "lab": "cap"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make the price of the ball: QR 6 and 50 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "c50",
+           "c25",
+           "c10"
+          ],
+          {
+           "lab": "cap"
+          }
+         ],
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "c50"
+          ],
+          {
+           "lab": "ball"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Cross out the same money from the cap. Count what is left. Is it what Dana says?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "n1",
+           "n1",
+           "n1",
+           "c50",
+           "c25",
+           "c10"
+          ],
+          {
+           "lab": "cap",
+           "x": [
+            0,
+            1,
+            5
+           ]
+          }
+         ],
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "c50"
+          ],
+          {
+           "lab": "ball"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for the price of the cap.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "cap",
+          "parts": [
+           [
+            985,
+            "QR 9 and 85 dh",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Draw a bar for the ball. The ? is the gap between the prices.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "cap",
+          "parts": [
+           [
+            985,
+            "QR 9 and 85 dh",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "ball",
+          "parts": [
+           [
+            650,
+            "QR 6 and 50 dh",
+            "b"
+           ],
+           [
+            335,
+            "?",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Find the gap. Take away the riyals. Take away the dirhams.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tbl",
+          [
+           [
+            "",
+            "riyals",
+            "dirhams"
+           ],
+           [
+            "cap",
+            "9",
+            "85"
+           ],
+           [
+            "ball",
+            "6",
+            "50"
+           ],
+           [
+            "gap",
+            "?",
+            "?"
+           ]
+          ],
+          {
+           "hl": [
+            [
+             3,
+             1
+            ],
+            [
+             3,
+             2
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So compare the gap with QR 3 and 35 dh. Circle yes or no.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tbl",
+           [
+            [
+             "",
+             "riyals",
+             "dirhams"
+            ],
+            [
+             "cap",
+             "9",
+             "85"
+            ],
+            [
+             "ball",
+             "6",
+             "50"
+            ],
+            [
+             "gap",
+             "?",
+             "?"
+            ]
+           ],
+           {
+            "hl": [
+             [
+              3,
+              1
+             ],
+             [
+              3,
+              2
+             ]
+            ]
+           }
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "yes",
+          "no"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "cap",
+         "parts": [
+          [
+           985,
+           "QR 9 and 85 dh",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "ball",
+         "parts": [
+          [
+           650,
+           "QR 6 and 50 dh",
+           "b"
+          ],
+          [
+           335,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tbl",
+         [
+          [
+           "",
+           "riyals",
+           "dirhams"
+          ],
+          [
+           "cap",
+           "9",
+           "85"
+          ],
+          [
+           "ball",
+           "6",
+           "50"
+          ],
+          [
+           "gap",
+           "3",
+           "?"
+          ]
+         ],
+         {
+          "hl": [
+           [
+            3,
+            1
+           ],
+           [
+            3,
+            2
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tbl",
+         [
+          [
+           "",
+           "riyals",
+           "dirhams"
+          ],
+          [
+           "cap",
+           "9",
+           "85"
+          ],
+          [
+           "ball",
+           "6",
+           "50"
+          ],
+          [
+           "gap",
+           "3",
+           "35"
+          ]
+         ],
+         {
+          "hl": [
+           [
+            3,
+            1
+           ],
+           [
+            3,
+            2
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tbl",
+         [
+          [
+           "",
+           "riyals",
+           "dirhams"
+          ],
+          [
+           "cap",
+           "9",
+           "85"
+          ],
+          [
+           "ball",
+           "6",
+           "50"
+          ],
+          [
+           "gap",
+           "3",
+           "35"
+          ]
+         ],
+         {
+          "hl": [
+           [
+            3,
+            1
+           ],
+           [
+            3,
+            2
+           ]
+          ]
+         }
+        ],
+        [
+         "t",
+         "Dana: QR 3 and 35 dh",
+         "k",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tbl",
+         [
+          [
+           "",
+           "riyals",
+           "dirhams"
+          ],
+          [
+           "cap",
+           "9",
+           "85"
+          ],
+          [
+           "ball",
+           "6",
+           "50"
+          ],
+          [
+           "gap",
+           "3",
+           "35"
+          ]
+         ],
+         {
+          "hl": [
+           [
+            3,
+            1
+           ],
+           [
+            3,
+            2
+           ]
+          ]
+         }
+        ],
+        [
+         "t",
+         "Dana: QR 3 and 35 dh",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Dana says the ball is QR 3 and 35 dh cheaper.",
+    "ask": "Is Dana right?",
+    "right": "Yes: QR 9 and 85 dh − QR 6 and 50 dh = QR 3 and 35 dh.",
+    "mistake": "Says no: adds the prices instead of subtracting."
+   },
+   "materials": "5 notes and 4 coins"
+  }
+ ]
+}

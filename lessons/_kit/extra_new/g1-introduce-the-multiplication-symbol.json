@@ -1,0 +1,178 @@
+{
+ "id": "G1_Introduce_the_multiplication_symbol",
+ "module": "g1_introduce_the_multiplication_symbol",
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(extra=True, prompt=\"Complete the sentences.\", svg=plates(5, 3, r=12, shape=\"box\", color=RED),\n work=groups_frames(15) + eq(\"{B} + {B} + {B} + {B} + {B} = 15\"), a=\"5 groups of 3 · 5 × 3 = 15 · 3 + 3 + 3 + 3 + 3 = 15\",\n notes=\"SAY: 'Each box is one group.' Partners: A counts the boxes, B counts one box. Then write the × together.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 3}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 15}]\"></div><h4>Introduce</h4><p>In this problem each box is one group.</p><h4>Teaching point</h4><p>A box is a group too: 5 boxes with 3 in each is 3 + 3 + 3 + 3 + 3, so 5 × 3 = 15.</p><h4>How to do it</h4><ol><li>Count the boxes: 5.</li><li>Count one box: 3.</li><li>Write 5 × 3 = 15.</li><li>Write 3 + 3 + 3 + 3 + 3 = 15.</li></ol><h4>Teacher words</h4><p>“Each box is one group.”</p><h4>Students say</h4><p>“A box is a group too. 5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15.”</p><h4>ELL access</h4><p>Students say: “A box is / a *group* too. / 5 groups of 3. | 3 + 3 + 3 + 3 + 3 = [15]. / 5 × 3 = [15].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 boxes of 3 first (3 + 3 = 6). Then 5 boxes.</p><h4>Watch for</h4><p>Writing 15 groups. Response: “Count the boxes.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 15, &quot;step&quot;: 1, &quot;labels&quot;: [0, 3, 6, 9, 12, 15], &quot;jumps&quot;: [[0, 3, &quot;+3&quot;], [3, 6, &quot;+3&quot;], [6, 9, &quot;+3&quot;], [9, 12, &quot;+3&quot;], [12, 15, &quot;+3&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out a cup for each box on the slide.</li><li>Put cubes in each cup to match the slide.</li><li>Count the cups.</li><li>Count the cubes in 1 cup.</li></ol><h5>Visual</h5><ol><li>Point to the boxes on the slide.</li><li>Count the boxes.</li><li>Count the dots on 1 box.</li></ol><h5>Teacher words</h5><p>“5 equal groups with 3 in each. One 3 for each group, so 5 × 3.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;There are ___ equal groups of ....&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;There are 3 equal groups of ___.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;___ \\u00d7 ... = 18.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;3 \\u00d7 ___ = 18.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;___ + ... + ... = 18.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;6 + ___ + ... = 18.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;6 + 6 + ___ = 18.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 5 groups of 3 \\u00b7 5 \\u00d7 3 = 15 \\u00b7 3 + 3 + 3 + 3 + 3 = 15 (or holds up the cards): 5 groups of 3 \\u00b7 5 \\u00d7 3 = 15 \\u00b7 3 + 3 ...&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the groups sentence and the multiplication and the addition.",
+    "steps": [
+     "Count the groups: 5.",
+     "Count in 1 group: 3.",
+     "Count in 3s: 3, 6, 9, 12. Then 3 more.",
+     "Write the multiplication: 5 groups of 3 is 5 × 3.",
+     "Write the addition, one 3 for each group: 3 + 3 + 3 + 3 + 3.",
+     "So 5 groups of 3, 5 × 3 = 15, 3 + 3 + 3 + 3 + 3 = 15."
+    ],
+    "why": "The first number is the groups, the second is how many in each.",
+    "say": [
+     "5 groups of 3.",
+     "3, 6, 9, 12, 15.",
+     "5 × 3 = 15."
+    ],
+    "answer": "There are 5 equal groups of 3. 5 × 3 = 15. 3 + 3 + 3 + 3 + 3 = 15.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+    "keep": [
+     -1,
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 3,
+      "as": "dot",
+      "c": "r",
+      "ring": [
+       0
+      ],
+      "names": [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     1,
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 3,
+       "as": "dot",
+       "c": "r",
+       "names": [
+        "3",
+        "6",
+        "9",
+        "12",
+        " "
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 3 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 3,
+       "as": "dot",
+       "c": "r",
+       "names": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 3 + 3 + 3 + 3"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 3,
+       "as": "dot",
+       "c": "r",
+       "names": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 groups of 3",
+        "5 × 3 = 15",
+        "3 + 3 + 3 + 3 + 3 = 15"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    "seePics": [
+     -1,
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 3,
+       "as": "dot",
+       "c": "r",
+       "names": [
+        "3",
+        "6",
+        "9",
+        "12",
+        " "
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3, 6, 9, 12, ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 5,
+       "each": 3,
+       "as": "dot",
+       "c": "r",
+       "names": [
+        "3",
+        "6",
+        "9",
+        "12",
+        " "
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 groups of 3",
+        "5 × 3 = ?",
+        "3 + 3 + 3 + 3 + 3 = ?"
+       ],
+       "size": 30
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Each box is one group.",
+    "ask": "How many boxes are there?",
+    "right": "5 groups of 3 · 5 × 3 = 15 · 3 + 3 + 3 + 3 + 3 = 15",
+    "mistake": "Writes 3 groups of 5, swapping."
+   },
+   "materials": "15 linking cubes, 5 cups"
+  }
+ ]
+}

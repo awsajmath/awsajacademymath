@@ -29,6 +29,8 @@
   "33e7c05f11": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 3 = [180]. / 3 minutes = [180] seconds.",
   "672f9274dd": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 hours = [240] minutes.",
   "6364a8e379": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 2 = [120]. / 2 minutes = [120] seconds.",
-  "3b674d0c46": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 minutes = [240] seconds."
+  "3b674d0c46": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 minutes = [240] seconds.",
+  "5bd7079401": "I *jump* to 9:00 first. / Then I add the rest. | 13 + 36 = 49. / It is [9:36]. / Long hand just past [7].",
+  "8019257de6": "Time is *not* / in 10s. | 1 hour = [60] minutes, / not 100. / It is [false]."
  }
 }

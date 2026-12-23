@@ -19,7 +19,7 @@
   {"n": 17, "say": "Change 1 minute and 10 seconds into 70 seconds.", "ask": "Who wins the race?", "look_for": {"right": "Joud wins. 22 seconds faster.", "mistake": "Picks Omar: thinks the bigger number wins the race."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "Who wins the race?", "look_for": {"right": "1: minutes · 2: = · 3: Joud wins. 22 seconds faster.", "mistake": "Picks Omar for 3: thinks the bigger number wins the race."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "Which unit fits 5 star jumps?", "look_for": {"right": "seconds", "mistake": "Circles minutes: does not think how fast star jumps are."}},
-  {"n": 20, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "C, B, A", "mistake": "Writes C, A, B: orders the numbers 1, 2, 100 and ignores the units."}},
+  {"n": 20, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "B, A, C", "mistake": "Writes B, C, A: orders the numbers 1, 2, 80 and ignores the units."}},
   {"n": 21, "say": "Change 1 day into hours first.", "ask": "Is 1 day more or less than 20 hours?", "look_for": {"right": "> (1 day is 24 hours)", "mistake": "Writes <: compares 1 and 20."}},
   {"n": 22, "say": "Think about which takes more time.", "ask": "Which activity takes longer?", "look_for": {"right": "cook dinner", "mistake": "Circles eat a grape."}},
   {"n": 23, "say": "Change each time to the same unit first.", "ask": "Which is the longest time?", "look_for": {"right": "1 hour", "mistake": "Circles 100 seconds: the biggest number."}},

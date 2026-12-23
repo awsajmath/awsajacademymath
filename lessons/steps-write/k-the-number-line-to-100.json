@@ -524,5 +524,56 @@
     {"k": "own", "crop": [0, -44, 280, 136], "marks": [["path", "M37,6 Q69.35,-30 101.7,6 M101.7,6 l-11,-4 M101.7,6 l0,-12", "g"], ["t", 69.35, -26, "1 more", "g", 28], ["path", "M107.7,6 Q140.0,-30 172.3,6 M172.3,6 l-11,-4 M172.3,6 l0,-12", "g"], ["t", 140.0, -26, "1 more", "g", 28], ["t", 175.3, 61, "28", "b", 52]]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: which arrow shows 46.",
+  "steps": [
+   "The middle is 50.",
+   "46 is less than 50. Look on the left.",
+   "46 is very close to 50.",
+   "So circle B."
+  ],
+  "why": "46 is only 4 less than 50.",
+  "say": [
+   "46 is less than 50.",
+   "46 is close to 50.",
+   "Arrow B shows 46."
+  ],
+  "answer": "Arrow B shows 46.",
+  "pic": {"fp": "1wt4mxw", "make": [["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}], ["Build 46 and 50. Is 46 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}], ["46 is less than 50. It has 4 tens.", {"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "46"}]]}], ["Step 4 tens from 0. Say 10, 20, 30 ...", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}]], "see": [["Look at the line. Point to arrows A, B and C.", {"k": "own"}], ["50 is the middle. Is 46 less or more than 50?", [{"k": "own", "h": 150, "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]], ["46 is less than 50. Look on the left side.", {"k": "own", "marks": [["fill", 34, 74, 266, 28, "o"]]}], ["Is 46 close to 0, or close to 50?", {"k": "own", "marks": [["path", "M14,108 h40 v29 h-40 Z", "b"], ["path", "M280,108 h40 v29 h-40 Z", "b"]]}], ["So circle the arrow for 46: A, B or C.", {"k": "own"}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is 82 right of the midpoint?",
+  "steps": [
+   "The midpoint is 50.",
+   "82 is more than 50.",
+   "More goes right.",
+   "So circle Yes."
+  ],
+  "why": "Numbers more than 50 sit right of the middle.",
+  "say": [
+   "More goes right.",
+   "82 is more than 50.",
+   "Circle Yes."
+  ],
+  "answer": "Yes. 82 is more than 50, so it is right of the middle.",
+  "pic": {"fp": "1orr3pl", "make": [["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}], ["Build 82 and 50. Is 82 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 8, 2, {"lab": "82"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}], ["82 is more than 50. Step to that side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}]], "see": [["Look at the line. 50 is the middle, the midpoint.", {"k": "own", "crop": [-4, -34, 608, 182], "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}], ["Is 82 less or more than 50?", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 8, 2, {"lab": "82"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]], ["82 is more than 50.", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 8, 2, {"lab": "82"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "82 is more than 50", 34]]}]], ["More than 50 is on the right side.", {"k": "own", "crop": [-4, -34, 608, 182], "marks": [["fill", 300, 74, 266, 28, "o"], ["t", 167.0, -16, "less than 50", "k", 18], ["t", 433.0, -16, "more than 50", "k", 18]]}], ["So is Hamad right? Circle Yes or No.", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 150, "marks": [["t", 167.0, -16, "less than 50", "k", 18], ["t", 433.0, -16, "more than 50", "k", 18]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+  "steps": [
+   "Each mark is 10 more.",
+   "Count in 10s from 0: 10, 20.",
+   "Keep going: 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90, 100.",
+   "So the missing numbers are 10, 30, 60 and 80."
+  ],
+  "why": "Each number is 10 more than the one before. 50 is the middle.",
+  "say": [
+   "It goes up in 10s.",
+   "50 is the middle.",
+   "10, 30, 60, 80."
+  ],
+  "answer": "The missing numbers are 10, 30, 60 and 80."
  }
 }

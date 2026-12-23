@@ -737,5 +737,22 @@
     {"k": "frac", "items": [[3, 4, "3/4"], [6, 8, "6/8"]]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: can a right triangle have parallel sides?",
+  "steps": [
+   "Parallel sides never meet.",
+   "Pick 1 side. It meets the other 2 sides.",
+   "This is true for each of the 3 sides.",
+   "So circle False. Each side meets the other 2 sides."
+  ],
+  "why": "Lines that meet are not parallel.",
+  "say": [
+   "Parallel sides never meet.",
+   "Each side meets the other 2.",
+   "A right triangle has no parallel sides."
+  ],
+  "answer": "False. Each side meets the other 2 sides.",
+  "pic": {"fp": "10qkyms", "first": true, "make": [["Make a right triangle with 3 straws. The ends must touch.", {"k": "own"}], ["Pick up 2 straws. Where do they touch?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "g"], ["line", 248.0, 198.0, 8.0, 198.0, "g"], ["dot", 248.0, 198.0, "r"]]}], ["Try to make 2 straws parallel. Can the 3 straws still close the shape?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "g"], ["line", 248.0, 198.0, 8.0, 198.0, "g"]]}]], "see": [["Look at the triangle. Parallel sides never meet.", {"k": "own"}], ["Look at the red side. Does it meet the other 2 sides?", {"k": "own", "marks": [["line", 248.0, 198.0, 8.0, 198.0, "r"], ["dot", 248.0, 198.0, "r"], ["dot", 8.0, 198.0, "r"]]}], ["Look at another side. Does it meet the other 2 sides?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "r"], ["dot", 8.0, 8.0, "r"], ["dot", 248.0, 198.0, "r"]]}], ["So look at the last side. Are any 2 sides parallel? Circle True or False.", {"k": "own", "marks": [["line", 8.0, 198.0, 8.0, 8.0, "r"], ["dot", 8.0, 198.0, "r"], ["dot", 8.0, 8.0, "r"]]}]], "w": [0, 1, 2, 3]}
  }
 }

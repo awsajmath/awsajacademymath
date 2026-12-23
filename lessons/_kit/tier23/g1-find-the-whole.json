@@ -25,6 +25,8 @@
   "6105a12759": "Smaller: 1 third is 2 first (whole 6). Then 1 third is 6.",
   "35fb1b3f8d": "Fewer: do 1 half is 7 only (whole 14). Then give 12 and ask, which is greater?",
   "93a468a1b1": "Prerequisite first: 10 + 10 = 20. Then say: 1 half is 10 m, the whole is 20 m.",
-  "406c6252f7": "Smaller: 1 half is 3 first (whole 6). Then 1 fourth is 3."
+  "406c6252f7": "Smaller: 1 half is 3 first (whole 6). Then 1 fourth is 3.",
+  "7489f2bed6": "Prerequisite first: count in 10s: 10, 20, 30. Then write 10 in each of 3 parts.",
+  "e3f273aaa0": "Prerequisite first: point to one part and the whole. Ask, is 6 a part or the whole? Then 6 + 6."
  }
 }

@@ -186,8 +186,8 @@
    "say": "Find the midpoint. Is the arrow to the left or the right of it?",
    "ask": "About what number is at the arrow?",
    "look_for": {
-    "right": "about 35,500",
-    "mistake": "Writes 30,000: reads the mark, not the space."
+    "right": "about 64,500",
+    "mistake": "Writes 60,000: reads the mark, not the space."
    }
   },
   {
@@ -256,19 +256,19 @@
   {
    "n": 29,
    "say": "Find the difference between the numbers, then halve it.",
-   "ask": "What is the midpoint of 400,000 and 500,000?",
+   "ask": "What is the midpoint of 800,000 and 900,000?",
    "look_for": {
-    "right": "b) 450,000",
-    "mistake": "Circles 400,500: halves the wrong place."
+    "right": "c) 850,000",
+    "mistake": "Circles 800,500: halves the wrong place."
    }
   },
   {
    "n": 30,
    "say": "Count the spaces with your finger.",
-   "ask": "Is Eman right?",
+   "ask": "Is Yousef right?",
    "look_for": {
-    "right": "False. 1,000,000 ÷ 5 = 200,000. The arrow is at 600,000.",
-    "mistake": "Agrees with Eman: counts the marks."
+    "right": "False. 300,000 ÷ 6 = 50,000. The arrow is at 200,000.",
+    "mistake": "Agrees with Yousef: counts the marks."
    }
   }
  ]

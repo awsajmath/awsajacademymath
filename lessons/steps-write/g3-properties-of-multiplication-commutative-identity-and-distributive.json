@@ -433,5 +433,23 @@
   ],
   "answer": "(4 × 7) + (4 × 5) = 48.",
   "keep": [[{"k": "arr", "r": 4, "c": 12}, {"k": "gk", "p": [["eq", "4 × (7 + 5) = 48", 32]]}], [{"k": "arr", "r": 4, "c": 12, "cuts": [7]}, {"k": "gk", "p": [["eq", "(4 × 7) + (4 × 5) = ?", 32]]}], [{"k": "arr", "r": 4, "c": 12}, {"k": "arr", "r": 4, "c": 12, "cuts": [7]}, {"k": "gk", "p": [["eq", "same number of dots", 28]]}], [{"k": "arr", "r": 4, "c": 12, "cuts": [7]}, {"k": "gk", "p": [["eq", "(4 × 7) + (4 × 5) = {b:48}", 32]]}]]
+ },
+ "youdo-10": {
+  "goal": "We decide: which property is 8 × 7 = 7 × 8?",
+  "steps": [
+   "Look at both sides: 8 × 7 and 7 × 8.",
+   "The factors are the same, in a new order. No × 1. No split.",
+   "The total stays the same when the order changes.",
+   "So 8 × 7 = 7 × 8 shows commutative."
+  ],
+  "why": "The same factors in a new order give the same product.",
+  "say": [
+   "8 × 7 and 7 × 8.",
+   "Same factors, new order.",
+   "That is commutative."
+  ],
+  "answer": "8 × 7 = 7 × 8 shows commutative.",
+  "ask": "Circle the property: 8 × 7 = 7 × 8 {*commutative|identity|distributive}",
+  "pic": {"fp": "1bkolm0", "first": true, "make": [["Make 8 rows of 7 counters.", {"k": "arr", "r": 8, "c": 7, "as": "dot"}], ["Turn it. Now it is 7 rows of 8. Did you add or take away any counters?", {"k": "arr", "r": 7, "c": 8, "as": "dot"}]], "see": [["Draw both sides: 8 rows of 7 and 7 rows of 8.", {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}]]}], ["Look at the numbers. They are the same 2 numbers. What changed?", {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["eq", "8 × 7 = 7 × 8", 38]]}], ["Identity has × 1. Distributive splits a number. Do you see × 1 or a split?", {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["eq", "8 × 7 = 7 × 8", 38]]}], ["So which property is about a new order? Circle it.", {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["eq", "8 × 7 = 7 × 8", 38]]}]], "write": [{"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["eq", "8 × 7 = 7 × 8", 38]]}, {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["eq", "8 × 7 = 7 × 8", 38]]}, {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["eq", "8 × 7 = 7 × 8", 38]]}, {"k": "gk", "p": [["row", ["col", ["arr", 8, 7, {"s": 0}], ["t", "8 rows of 7", "k", 26]], ["col", ["arr", 7, 8, {"s": 7}], ["t", "7 rows of 8", "k", 26]], {"gap": 60}], ["opt", [["commutative", "now"], "identity", "distributive"], {"per": 3}]]}]}
  }
 }

@@ -24,6 +24,8 @@
   "c706f9ffe7": "Fewer: check Sunday and Friday only. Ask, school day or weekend?",
   "7fe472a0c4": "Prerequisite first: find the day before Monday (1 back). Then say it as today.",
   "02f5456a34": "Choice of 2: show Friday and Monday. Ask, which day has no school?",
-  "f9ab2ae592": "Act it out: day cards in a circle. Walk past Saturday. Ask, which day comes next?"
+  "f9ab2ae592": "Act it out: day cards in a circle. Walk past Saturday. Ask, which day comes next?",
+  "82da9fb568": "Smaller: count 3 days first, Wednesday to Friday, then all 7.",
+  "f71132e97a": "Say it first: say the days twice without stopping. Ask, what came just before the second Sunday?"
  }
 }

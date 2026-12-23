@@ -510,5 +510,41 @@
   ],
   "answer": "The missing part is 2.",
   "keep": [2, 0, -1, {"k": "gk", "p": [["eq", "13 + {b:2} = 15", 44], ["eq", "15 − {b:2} = 13", 44]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: how many cars.",
+  "steps": [
+   "The parts are 7 red cars and 9 blue cars.",
+   "The whole is missing. We add the parts.",
+   "The take away fact starts with all the cars. Take 9 blue cars away.",
+   "First find all the cars. Start at 9. Count on 7.",
+   "So 7 + 9 = 16. There are 16 cars. 16 − 9 = 7."
+  ],
+  "why": "The red cars and the blue cars are the parts. All the cars are the whole.",
+  "say": [
+   "The parts make the whole.",
+   "7 + 9 = 16.",
+   "16 − 9 = 7."
+  ],
+  "answer": "There are 16 cars. 16 − 9 = 7.",
+  "pic": {"fp": "12s73ut", "make": [["Put 7 red counters for the 7 red cars.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11, "lab": "7 red"}]]}], ["Put 9 blue counters for the 9 blue cars.", {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11, "lab": "7 red"}], ["cu", [[9, "b"]], {"per": 11, "lab": "9 blue"}]]}], ["Push them together. Count all the cars.", {"k": "gk", "p": [["cu", [[7, "r"], [9, "b"]], {"per": 16}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the red cars and the blue cars.", {"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150]}], ["Start at 9 blue cars. Count on 7 red cars.", [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150], "h": 140}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9], "jumps": [[0, 9, "9 blue"], [9, 16, "7 red"]], "ask": [16]}]], ["Now the take away fact. Start with all the cars. Take 9 blue cars away.", [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["path", "M163 67H355V109H163Z", "r"], ["t", 259, 132, "blue: take away", "r", 24]], "crop": [0, 0, 364, 150], "h": 140}, {"k": "eq", "rows": ["? − 9 = ?"]}]], ["So write how many cars. Then write how many red cars.", [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150], "h": 140}, {"k": "eq", "rows": ["7 + 9 = ?", "? − 9 = ?"]}]]], "first": true, "write": [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150]}, [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150], "h": 150}, {"k": "gk", "p": [["eq", "7 + 9 = [?]", 44]]}], [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["path", "M163 67H355V109H163Z", "r"], ["t", 259, 132, "blue: take away", "r", 24]], "crop": [0, 0, 364, 150], "h": 140}, {"k": "eq", "rows": ["? − 9 = ?"]}], [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150], "h": 140}, {"k": "line", "lo": 0, "hi": 17, "step": 1, "lab": [0, 9], "jumps": [[0, 9, "9 blue"], [9, 16, "7 red"]], "ask": [16]}], [{"k": "own", "marks": [["t", 83, 132, "red", "n", 24], ["t", 259, 132, "blue", "n", 24]], "crop": [0, 0, 364, 150], "h": 140}, {"k": "gk", "p": [["eq", "7 + 9 = {b:16}", 40], ["eq", "{b:16} − 9 = {b:7}", 40]]}]]},
+  "ask": "There are 7 red cars and 9 blue cars at school. How many cars? // 7 + 9 = [16] // [16] − 9 = [7]"
+ },
+ "youdo-9": {
+  "goal": "We find: the fact family for 13, 9 and 4.",
+  "steps": [
+   "The whole is 13. The parts are 9 and 4.",
+   "Add facts: one part and the other part make 13.",
+   "Subtract facts: start with 13. Take 1 part away.",
+   "So the missing numbers are 4, 9, 4 and 9."
+  ],
+  "why": "9 and 4 make 13. Take one part away to get the other.",
+  "say": [
+   "The whole is 13.",
+   "The parts are 9 and 4."
+  ],
+  "answer": "The missing numbers are 4, 9, 4 and 9.",
+  "pic": {"fp": "3887zt", "make": [["Put 9 red counters on ten frames.", {"k": "gk", "p": [["tf", 9, 0, {"f": 2}]]}], ["Put on 4 blue counters. How many now?", {"k": "gk", "p": [["tf", 9, 4, {"f": 2}], ["eq", "9 + 4 = [?]", 40]]}], ["Now there are 13.", {"k": "gk", "p": [["tf", 9, 4, {"f": 2}], ["eq", "9 + 4 = 13", 40]]}], ["Take the 4 blue counters away. Which part is left?", {"k": "gk", "p": [["tf", 9, 4, {"f": 2, "x": 4}]]}]], "see": [["Point to 13. It is the whole.", {"k": "own", "marks": [["ring", 9, 9, 176, 42]]}], ["Point to 9 and 4. They are the parts.", {"k": "own", "marks": [["ring", 9, 67, 120, 42], ["ring", 135, 67, 50, 42]]}], ["Point to 9. Which part goes with it to make 13?", [{"k": "own", "marks": [["ring", 9, 67, 120, 42]], "h": 130}, {"k": "eq", "rows": ["9 + ? = 13"]}]], ["Start with 13. Take 9 away. Which part is left?", [{"k": "own", "marks": [["path", "M9 67H129V109H9Z", "r"], ["t", 69, 130, "take away", "r", 20]], "crop": [0, 0, 194, 146], "h": 150}, {"k": "eq", "rows": ["13 − 9 = ?"]}]], ["So write all 4 facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["9 + ? = 13", "4 + ? = 13", "13 − 9 = ?", "13 − 4 = ?"]}]]], "first": true, "write": [{"k": "own", "marks": [["ring", 9, 67, 120, 42], ["ring", 135, 67, 50, 42]]}, [{"k": "own", "marks": [["ring", 9, 67, 120, 42], ["ring", 135, 67, 50, 42]], "h": 140}, {"k": "eq", "rows": ["9 + ? = 13", "4 + ? = 13"]}], [{"k": "own", "marks": [["ring", 9, 9, 176, 42]], "h": 140}, {"k": "eq", "rows": ["13 − 9 = ?", "13 − 4 = ?"]}], [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "9 + {b:4} = 13", 38], ["eq", "4 + {b:9} = 13", 38], ["eq", "13 − 9 = {b:4}", 38], ["eq", "13 − 4 = {b:9}", 38]]}]]},
+  "ask": "Write the fact family. // 9 + [4] = 13, 4 + [9] = 13 // 13 − 9 = [4], 13 − 4 = [9]"
  }
 }

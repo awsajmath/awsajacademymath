@@ -737,5 +737,22 @@
     ["So is it still a square? Circle Yes or No.", [{"k": "own", "h": 170, "marks": [["t", 73.9, 28.1, "1", "b", 28], ["t", 73.9, 73.9, "2", "b", 28], ["t", 28.1, 73.9, "3", "b", 28], ["t", 28.1, 28.1, "4", "b", 28]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: how these shapes are sorted, by color or by shape.",
+  "steps": [
+   "Look at group 1. Same shape? No.",
+   "Same color? Yes: all green.",
+   "Look at group 2: all yellow.",
+   "So the shapes are sorted by color. Circle by color."
+  ],
+  "why": "Each group has mixed shapes but 1 color, green or yellow, so the rule is color.",
+  "say": [
+   "Group 1 is all green.",
+   "Group 2 is all yellow.",
+   "They are sorted by color."
+  ],
+  "answer": "The shapes are sorted by color: green and yellow.",
+  "pic": {"fp": "1vf7f41", "make": [["Copy group 1 with tiles.", {"k": "own", "crop": [0, 0, 246, 202]}], ["Pick up each tile. Are the shapes the same?", {"k": "own", "crop": [0, 0, 246, 202], "marks": [["path", "M52,53 h68 v68 h-68 Z", "g"], ["path", "M126,53 h68 v68 h-68 Z", "g"], ["path", "M89,127 h68 v68 h-68 Z", "g"]]}], ["No. Round, 4 sides and 3 sides.", {"k": "own", "crop": [0, 0, 246, 202], "marks": [["t", 86, 87, "round", "k", 18], ["t", 160, 87, "4", "k", 32], ["t", 123, 171, "3", "k", 32]]}]], "see": [["Look at the 2 groups.", {"k": "own"}], ["Look at group 2. Are the shapes the same?", {"k": "own", "marks": [["path", "M311,54 H451 V194 H311 Z", "g"]]}], ["No. The shapes are mixed.", {"k": "own", "marks": [["t", 344, 87, "4", "k", 26], ["t", 418, 97, "3", "k", 30], ["t", 381, 161, "round", "k", 16]]}], ["What is the same in group 1? In group 2?", {"k": "own", "marks": [["path", "M53,54 H193 V194 H53 Z", "g"], ["path", "M311,54 H451 V194 H311 Z", "g"]]}], ["So how are they sorted? Circle 1.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["opt", ["by shape", "by color"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M53,54 H193 V194 H53 Z", "g"], ["t", 86, 87, "round", "k", 16], ["t", 160, 87, "4", "k", 26], ["t", 123, 167, "3", "k", 26]]}, {"k": "own", "marks": [["path", "M53,54 H193 V194 H53 Z", "g"]]}, {"k": "own", "marks": [["path", "M311,54 H451 V194 H311 Z", "g"]]}, [{"k": "own", "h": 190, "marks": [["t", 123, 28, "green", "b", 24], ["t", 381, 28, "yellow", "b", 24]]}, {"k": "gk", "p": [["opt", ["by shape", ["by color", "now"]]]]}]]}
  }
 }

@@ -1,0 +1,525 @@
+{
+ "id": "K_Order_numbers_to_20",
+ "module": "k_order_numbers_to_20",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Order 18, 6 and 12 both ways. 12 is in the middle both times. True or false?\", svg=cards([18, 6, 12]), work=f'<p class=\"frame\">{pick(\"True\", \"False\")}</p>', a=\"True. 6, 12, 18 and 18, 12, 6: 12 is in the middle.\", notes=\"Partners order them smallest first, then greatest first. ASK: 'What stays the same?' 12 is in the middle both ways.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [6, 12, 18]}]\"></div><h4>Introduce</h4><p>In this problem we test an idea about 18, 6 and 12.</p><h4>Teaching point</h4><p>The middle number stays when you reverse the order.</p><h4>How to do it</h4><ol><li>Order smallest first: 6, 12, 18.</li><li>Order greatest first: 18, 12, 6.</li><li>12 is in the middle both times: True.</li></ol><h4>Teacher words</h4><p>“What stays the same?”</p><h4>Students say</h4><p>“I order it both ways. The middle stays. 6, 12, 18. 18, 12, 6. It is true.”</p><h4>ELL access</h4><p>Students say: “I order it / both ways. / The *middle* stays. | [6], [12], [18]. / [18], [12], [6]. / It is [true].”</p><h4>Tier 2-3 access</h4><p>Partly done: 6, 12, 18 is written. Student writes it greatest first, then says true or false.</p><h4>Watch for</h4><p>Saying false. Response: “Order them. Then read backwards.”</p><h4>If stuck</h4><p>Reteach the prerequisite: compare 2 numbers on the 0 to 20 line. Ring both: the one further along is greater.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [18, 6, 12]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 6, &quot;to&quot;: 18}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build each number with ten frames: a full frame is 1 ten.</li><li>Compare the full frames first, then the loose counters.</li><li>Put them in order, smallest first.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 12, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 18, &quot;frames&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Circle 18, 6 and 12 on a 0 to 20 line.</li><li>Read the circled numbers left to right.</li><li>Read them right to left.</li><li>Find the number in the middle both times.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [18, 6, 12]}]\"></div><h5>Teacher words</h5><p>“6, 12, 18. Then 18, 12, 6. 12 stays in the middle: True.”</p><h5>More ideas</h5><p>Children hold the number cards and line up, smallest at the door.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [18, 6, 12]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [18, 6, 12]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 6, &quot;to&quot;: 18}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): True. 6, 12, 18 and 18, 12, 6: 12 is in the middle.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [18, 6, 12]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 12 in the middle both times?",
+    "steps": [
+     "Smallest first: 6, 12, 18.",
+     "Greatest first: 18, 12, 6.",
+     "Look at the middle number each time.",
+     "So it is true. 12 is in the middle both times."
+    ],
+    "why": "12 is more than 6 and less than 18, both ways.",
+    "say": [
+     "6, 12, 18.",
+     "18, 12, 6.",
+     "12 is in the middle."
+    ],
+    "answer": "It is true. 6, 12, 18 and 18, 12, 6: 12 is in the middle.",
+    "pic": {
+     "make": [
+      [
+       "Build 18, 6 and 12. Match the cards.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              10,
+              "r"
+             ],
+             [
+              8,
+              "y"
+             ]
+            ],
+            {
+             "per": 5
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              6,
+              "y"
+             ]
+            ],
+            {
+             "per": 5
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              10,
+              "r"
+             ],
+             [
+              2,
+              "y"
+             ]
+            ],
+            {
+             "per": 5
+            }
+           ],
+           {
+            "gap": 40
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the cards in a row. Smallest first. Which is in the middle?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "?",
+            "?",
+            "?"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Turn the row around: greatest first. Which is in the middle now?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "?",
+            "?",
+            "?"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 3 cards: 18, 6 and 12.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         254,
+         78
+        ]
+       }
+      ],
+      [
+       "Find 18, 6 and 12 on the line.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 20,
+         "step": 1,
+         "lab": 1,
+         "pts": [
+          [
+           18,
+           "",
+           "r"
+          ],
+          [
+           6,
+           "",
+           "r"
+          ],
+          [
+           12,
+           "",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Go right: smallest first. Which one is in the middle?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 20,
+         "step": 1,
+         "lab": 1,
+         "pts": [
+          [
+           6,
+           "",
+           "r"
+          ],
+          [
+           12,
+           "",
+           "r"
+          ],
+          [
+           18,
+           "",
+           "r"
+          ]
+         ],
+         "jumps": [
+          [
+           0,
+           20,
+           "smallest first"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Go left: greatest first. Which one is in the middle?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 20,
+         "step": 1,
+         "lab": 1,
+         "pts": [
+          [
+           6,
+           "",
+           "r"
+          ],
+          [
+           12,
+           "",
+           "r"
+          ],
+          [
+           18,
+           "",
+           "r"
+          ]
+         ],
+         "jumps": [
+          [
+           20,
+           0,
+           "greatest first"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So is 12 in the middle both times? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          254,
+          78
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         254,
+         78
+        ],
+        "h": 110
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "smallest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "6",
+         "12",
+         "18"
+        ],
+        "w": 3
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "smallest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "6",
+         "12",
+         "18"
+        ],
+        "w": 3
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "greatest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "18",
+         "12",
+         "6"
+        ],
+        "w": 3
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "smallest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "6",
+         "12",
+         "18"
+        ],
+        "w": 3,
+        "now": [
+         1
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "greatest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "18",
+         "12",
+         "6"
+        ],
+        "w": 3,
+        "now": [
+         1
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "smallest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "6",
+         "12",
+         "18"
+        ],
+        "w": 3,
+        "now": [
+         1
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "greatest first",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "18",
+         "12",
+         "6"
+        ],
+        "w": 3,
+        "now": [
+         1
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "True",
+            "now"
+           ],
+           "False"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "ul1pok"
+    }
+   },
+   "g3": {
+    "say": "Let's check an idea about 18, 6 and 12.",
+    "ask": "True or false?",
+    "right": "True.",
+    "mistake": "Says false: thinks the middle number changes when the order flips."
+   },
+   "materials": "36 counters, 5 ten frames"
+  }
+ ]
+}

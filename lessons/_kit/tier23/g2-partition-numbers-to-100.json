@@ -27,6 +27,8 @@
   "84cfc052fc": "Fewer: do 62 = 50 + ? only. Exchange 1 ten for 10 ones first.",
   "2f7a87bfee": "Fewer: do 45 = 40 + ? and 45 = 30 + ? only. Ask, what changed?",
   "63885ade40": "Prerequisite first: 16 ones is 1 ten and 6 ones. Then add the other ten.",
-  "31194d81d0": "Fewer: do 30 + 15 only first. Then 20 + 15."
+  "31194d81d0": "Fewer: do 30 + 15 only first. Then 20 + 15.",
+  "23c3d7c2a9": "Prerequisite first: say 64 is 6 tens and 4 ones. Ask, what is 6 tens worth?",
+  "79816f2b0c": "Prerequisite first: 1 ten and 2 ones is 12. Then 52 = 40 + 12."
  }
 }

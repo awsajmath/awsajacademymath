@@ -481,5 +481,21 @@
   ],
   "answer": "The 50 dh coin",
   "keep": [{"k": "own", "marks": [["t", 33, 84, "5", "k", 22], ["t", 110, 84, "50", "k", 22], ["t", 188, 84, "10", "k", 22]], "crop": [0, -4, 222, 104]}, {"k": "own", "marks": [["arrow", 110, 96, 110, 72, "r"]], "crop": [0, -4, 222, 104]}, {"k": "own", "marks": [["ring", 74, -1, 72, 72], ["t", 110, 86, "50 dh", "b", 22]], "crop": [0, -4, 222, 104]}]
+ },
+ "youdo-5": {
+  "goal": "We find: the coin with the greatest value.",
+  "steps": [
+   "Read each number: 25, 5, 10.",
+   "The number on the coin is its value.",
+   "So 25 is the greatest number. Circle the 25 dh coin."
+  ],
+  "why": "The value is the number on the coin, not the size of the coin.",
+  "say": [
+   "Read each number.",
+   "25 is the greatest.",
+   "Circle the 25 dh coin."
+  ],
+  "answer": "The 25 dh coin has the greatest value.",
+  "pic": {"fp": "k066gd", "make": [["Lay out these coins.", {"k": "own", "crop": [-6, -8, 234, 86]}], ["Put a number card under each coin.", {"k": "own", "crop": [-6, -8, 234, 120], "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 34], ["path", "M91,76 h40 v30 h-40 Z", "k"], ["t", 111, 91, "5", "k", 34], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 34]]}], ["Put the cards in order. Which number is the smallest?", [{"k": "own", "crop": [-6, -8, 234, 120], "h": 170, "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 26], ["path", "M91,76 h40 v30 h-40 Z", "k"], ["t", 111, 91, "5", "k", 26], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]], ["5 is the smallest. Put it first. Now put the others in order.", [{"k": "own", "crop": [-6, -8, 234, 120], "h": 170, "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 26], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 26]]}, {"k": "gk", "p": [["trk", ["5", "?", "?"]]]}]]], "see": [["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 234, 86]}], ["The value is the number on the coin. Find 25 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30]}]], ["25 is here. Now find 5 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M79,35 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"]]}]], ["5 is here. Now find 10 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M151,35 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"]]}]], ["10 is here. Numbers to the right are greater. Which is the greatest?", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}]], ["So circle the coin with the greatest value.", {"k": "own", "crop": [-6, -8, 234, 86]}]], "first": true, "write": [{"k": "own", "crop": [-6, -8, 234, 86]}, [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}], {"k": "own", "crop": [-6, -8, 234, 86], "marks": [["path", "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0", "b"]]}]}
  }
 }

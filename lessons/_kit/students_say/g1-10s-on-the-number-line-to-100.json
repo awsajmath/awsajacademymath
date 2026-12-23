@@ -30,6 +30,10 @@
   "a30ae7dfba": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps.",
   "0a0b49fb1e": "Each *interval* is worth 10. | [10], 20, [30], 40, / [50], [60], [70], [80], [90].",
   "eb3f22a1d1": "Each *interval* is worth 10. | [20], [30], [40], / [60], [70], [80], [90].",
-  "38436ab5a2": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps."
+  "38436ab5a2": "Each *interval* is 10. / Arrows go on marks. | 20 is [2] jumps. / 50 is [5] jumps. / 90 is [9] jumps.",
+  "2ef175ea8e": "60 is *6 tens*, / so it is 6 jumps from 0. | 60 is [6] jumps. / 90 is [9] jumps.",
+  "cf04097f5e": "The line *starts* at 30, / not 0. | The arrow is on [60]. / It is [false].",
+  "5ef507830c": "Use the nearest label. / Then *count on* in 10s. | The arrows show / [20] and [70].",
+  "ca13cfa365": "Read the *start* first. / Count on in 10s. | 10, 20, [30], [40], [50], 60, / [70], [80], [90], 100."
  }
 }

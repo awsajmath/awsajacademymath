@@ -433,5 +433,40 @@
   ],
   "answer": "rice",
   "keep": [{"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 232, 4, 214, 50]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 134, 190, 312, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, [{"k": "own", "h": 290, "crop": [0, 0, 530, 329], "marks": [["ring", 4, 190, 126, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "gk", "p": [["opt", ["fish", ["rice", "now"], "salad"], {"per": 3}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many insects the children saw altogether.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 1 insect.",
+   "Count the circles in each row.",
+   "Butterfly is 4, bee is 0 and ant is 5.",
+   "Add 2 numbers first. Then add the next one.",
+   "So 4 + 0 = 4 and 4 + 5 = 9. 4 + 0 + 5 = 9 insects."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "Add 2 numbers at a time.",
+   "There are 9 insects."
+  ],
+  "answer": "4 + 0 + 5 = 9 insects.",
+  "ask": "Some children counted insects. How many insects did the children see altogether? // [9] insects",
+  "pic": {"fp": "1d3yapa", "first": true, "make": [["Put 1 red counter for each butterfly.", {"k": "gk", "p": [["cu", [[4, "r"]], {"lab": "butterfly"}]]}], ["There are no bees. Put 1 blue counter for each ant.", {"k": "gk", "p": [["cu", [[4, "r"]], {"lab": "butterfly"}], ["cu", [[5, "b"]], {"lab": "ant"}]]}], ["Push them together. Count all the counters.", {"k": "gk", "p": [["cu", [[4, "r"], [5, "b"]]]]}]], "see": [["Look at the key. 1 circle is 1 insect.", {"k": "own", "marks": [["ring", 164, 2, 256, 56]], "crop": [-2, 0, 486, 312]}], ["Count the circles in the butterfly row and the bee row.", {"k": "own", "marks": [["ring", 165, 133, 262, 50], ["ring", 165, 193, 262, 50]], "crop": [-2, 0, 486, 312]}], ["Count the circles in the ant row.", {"k": "own", "marks": [["ring", 165, 253, 262, 50], ["t", 455, 158, "4", "b", 34], ["t", 455, 218, "0", "b", 34]], "crop": [-2, 0, 486, 312]}], ["Draw a part-whole model. Write each part.", {"k": "gk", "p": [["pw", "?", ["4", "0", "5"]]]}], ["So add the parts. Write how many insects.", [{"k": "own", "marks": [["t", 455, 158, "4", "b", 34], ["t", 455, 218, "0", "b", 34], ["t", 455, 278, "5", "b", 34]], "crop": [-2, 0, 486, 312], "h": 210}, {"k": "gk", "p": [["eq", "4 + 0 + 5 = [?]", 38]]}]]], "write": [{"k": "own", "marks": [["ring", 164, 2, 256, 56]], "crop": [-2, 0, 486, 312]}, {"k": "own", "marks": [["ring", 165, 133, 262, 50], ["ring", 165, 193, 262, 50], ["ring", 165, 253, 262, 50]], "crop": [-2, 0, 486, 312]}, {"k": "own", "marks": [["t", 455, 158, "4", "b", 34], ["t", 455, 218, "0", "b", 34], ["t", 455, 278, "5", "b", 34]], "crop": [-2, 0, 486, 312]}, {"k": "gk", "p": [["pw", "?", ["4", "0", "5"]], ["eq", "4 + 0 + 5 = [?]", 38]]}, [{"k": "own", "marks": [["t", 455, 158, "4", "b", 34], ["t", 455, 218, "0", "b", 34], ["t", 455, 278, "5", "b", 34]], "crop": [-2, 0, 486, 312], "h": 230}, {"k": "gk", "p": [["eq", "4 + 0 + 5 = {b:9}", 38]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many children chose cheese or chicken.",
+  "steps": [
+   "Find the cheese and chicken rows. The key: 1 square = 1 child.",
+   "Count the squares in each row.",
+   "Cheese is 7 and chicken is 3.",
+   "So 7 + 3 = 10 children."
+  ],
+  "why": "All the rows added together give the total.",
+  "say": [
+   "Count each row.",
+   "7 + 3 = 10.",
+   "There are 10 children."
+  ],
+  "answer": "7 + 3 = 10 children."
  }
 }

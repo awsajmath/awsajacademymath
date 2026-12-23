@@ -23,7 +23,7 @@
   {"n": 21, "say": "Check every shape.", "ask": "Does a cube roll?", "look_for": {"right": "No. The cube does not roll.", "mistake": "Says Yes without checking the cube."}},
   {"n": 22, "say": "Count both shapes.", "ask": "How many faces does a cube have?", "look_for": {"right": "They both have 6 faces and 8 vertices (and 12 edges).", "mistake": "Says the cuboid has more faces."}},
   {"n": 23, "say": "A curved surface helps it roll.", "ask": "Which one has a curved surface?", "look_for": {"right": "B, the cylinder (it has a curved surface)", "mistake": "Circles C, the pyramid: does not check for a curved surface."}},
-  {"n": 24, "say": "Find the rule for this group.", "ask": "Does a cone have a curved surface?", "look_for": {"right": "B, the cone", "mistake": "Ticks A, the pyramid: it has a point like the cone."}},
-  {"n": 25, "say": "Count the faces.", "ask": "How many faces does a cuboid have?", "look_for": {"right": "fewer than 6 faces: B, D, E · 6 faces: A, C", "mistake": "Puts the cuboid in fewer than 6 faces: counts only the faces it can see."}},
+  {"n": 24, "say": "Find the rule for this group.", "ask": "Does a cylinder have a curved surface?", "look_for": {"right": "C, the cylinder", "mistake": "Ticks A, the prism: it is long like the cylinder."}},
+  {"n": 25, "say": "Count the faces.", "ask": "How many faces does a cuboid have?", "look_for": {"right": "fewer than 6 faces: B, E · 6 faces: A, C, D", "mistake": "Puts the cuboid in fewer than 6 faces: counts only the faces it can see."}},
   {"n": 26, "say": "Count the vertices on the prism first.", "ask": "How many vertices does a triangular prism have?", "look_for": {"right": "6 or more vertices (a triangular prism has 6)", "mistake": "Circles fewer than 6 vertices: counts only the vertices it can see."}}
  ]}

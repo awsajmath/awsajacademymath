@@ -1,0 +1,441 @@
+{
+ "id": "G3_Tenths_on_a_place_value_chart",
+ "module": "g3_tenths_on_a_place_value_chart",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Which chart shows 4.1? Circle A or B.\",\n             svg=WR((lambda s: s[:s.rindex(\"</svg>\")] + T(144, float(s.split('viewBox=\"0 0 ')[1].split('\"')[0].split()[1]) - 12, \"A\", 30) + T(492, float(s.split('viewBox=\"0 0 ')[1].split('\"')[0].split()[1]) - 12, \"B\", 30) + \"</svg>\")(__import__(\"re\").sub(r'viewBox=\"0 0 ([\\d.]+) ([\\d.]+)\" width=\"([\\d.]+)\" height=\"([\\d.]+)\"', lambda m: f'viewBox=\"0 0 {m[1]} {float(m[2])+48:g}\" width=\"{m[3]}\" height=\"{float(m[4])+48:g}\"', row(chart(1, 4, cw=140, r=15), chart(4, 1, cw=140, r=15), gap=60), count=1))),\n             work=choices([\"A\", \"B\"]), a=\"B (4 ones and 1 tenth)\",\n             notes=\"ASK: “What is the same?” 5 counters. “What is different?” The columns. A is 1.4, B is 4.1.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;4.1&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;1.4&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find which chart shows 4.1.</p><h4>Teaching point</h4><p>The column gives the value: 1.4 and 4.1 use 5 counters, but in different places.</p><h4>How to do it</h4><ol><li>4.1 is 4 ones and 1 tenth.</li><li>A has 1 one and 4 tenths: 1.4.</li><li>B has 4 ones and 1 tenth: 4.1.</li><li>Circle B.</li></ol><h4>Teacher words</h4><p>“What is the same? What is different?”</p><h4>ELL access</h4><p>Students say: “The *column* gives the value. / Same counters, different places. | 4 ones and 1 tenth. / I circle [B].”</p><h4>Tier 2-3 access</h4><p>Say it first: read A aloud, 1 one and 4 tenths. Then read B.</p><h4>Watch for</h4><p>Saying both are the same. Response: “Same counters, but which column? That changes the number.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;4.1&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;1.4&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build chart A with counters.</li><li>Build chart B with counters.</li><li>Count the ones and the tenths in each chart.</li><li>Read each number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;1.4&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;4.1&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Visual</h5><ol><li>Write the number under each chart.</li><li>Circle the one that says 4.1.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;1.4&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;4.1&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Teacher words</h5><p>“4 ones and 1 tenth is 4.1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;4.1&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 5, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 4.1, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;4.1&quot;}]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Ones&quot;, &quot;Tenths&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;], &quot;data&quot;: [[&quot;1&quot;, &quot;4&quot;], [&quot;4&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Chart&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Chart&quot;, &quot;Ones&quot;, &quot;Tenths&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;1&quot;, &quot;4&quot;], [&quot;B&quot;, &quot;4&quot;, &quot;1@1&quot;]], &quot;hl&quot;: [0, 0, 1], &quot;say&quot;: [&quot;4.1 is 4 ones and 1 tenth. Chart A has {1 one}. It shows 1.4.&quot;, &quot;Chart B has |4 ones|.&quot;, &quot;Chart B has [1] tenth. It shows 4.1. Circle B. // The column gives the value. // Chart *B* shows 4.1.&quot;], &quot;eq&quot;: [&quot;Tenths in chart B:&quot;, &quot;1&quot;]}}]\"></div>",
+   "steps": {
+    "goal": "We decide: which chart shows 4.1?",
+    "steps": [
+     "4.1 is 4 ones and 1 tenth.",
+     "Chart A has 1 one and 4 tenths. It shows 1.4.",
+     "Chart B has 4 ones and 1 tenth.",
+     "So chart B shows 4.1. Circle B."
+    ],
+    "why": "The column gives the counter its value. The ones come before the decimal point.",
+    "say": [
+     "4.1 is 4 ones, 1 tenth.",
+     "Chart A is 1.4.",
+     "Chart B is 4.1."
+    ],
+    "answer": "Chart B. It has 4 ones and 1 tenth.",
+    "pic": {
+     "fp": "xbrvka",
+     "make": [
+      [
+       "Make chart A. Put in 1 one counter and 4 tenths counters.",
+       {
+        "k": "pv",
+        "cols": "O . t",
+        "cnt": [
+         {
+          "O": 1,
+          "t": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Make chart B under it. Put in 4 ones counters and 1 tenth counter.",
+       [
+        {
+         "k": "pv",
+         "cols": "O . t",
+         "cnt": [
+          {
+           "O": 1,
+           "t": 4
+          }
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "O . t",
+         "cnt": [
+          {
+           "O": 4,
+           "t": 1
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Take the number card 4.1. How many ones and tenths does it need?",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "crop": [
+          -6,
+          -6,
+          648,
+          204
+         ],
+         "h": 180
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4.1"
+         ]
+        }
+       ]
+      ],
+      [
+       "4.1 needs 4 ones and 1 tenth. Put the card under the chart that matches.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "crop": [
+          -6,
+          -6,
+          648,
+          204
+         ],
+         "h": 180
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "4.1",
+           "4 ones and 1 tenth"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at charts A and B. Read the names of the columns.",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         -6,
+         -6,
+         648,
+         204
+        ]
+       }
+      ],
+      [
+       "We want 4.1. How many ones? How many tenths?",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "crop": [
+          -6,
+          -6,
+          648,
+          204
+         ],
+         "h": 180
+        },
+        {
+         "k": "pv",
+         "cols": "O . t",
+         "rows": [
+          "4.1"
+         ]
+        }
+       ]
+      ],
+      [
+       "4.1 is 4 ones and 1 tenth. Now look at chart A. What does it have?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52,
+          174,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          236,
+          174,
+          "?",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         648,
+         204
+        ]
+       }
+      ],
+      [
+       "Chart A has 1 one and 4 tenths. Now you count the counters in chart B.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52,
+          174,
+          "1 one",
+          "r",
+          26
+         ],
+         [
+          "t",
+          236,
+          174,
+          "4 tenths",
+          "r",
+          26
+         ],
+         [
+          "t",
+          400,
+          174,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          584,
+          174,
+          "?",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         648,
+         204
+        ]
+       }
+      ],
+      [
+       "So circle the chart that has 4 ones and 1 tenth.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "crop": [
+          -6,
+          -6,
+          648,
+          204
+         ],
+         "h": 180
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "4.1",
+           "4 ones and 1 tenth"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         -6,
+         -6,
+         648,
+         204
+        ],
+        "h": 180
+       },
+       {
+        "k": "cards",
+        "items": [
+         [
+          "4.1",
+          "4 ones and 1 tenth"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         52,
+         174,
+         "1 one",
+         "r",
+         26
+        ],
+        [
+         "t",
+         236,
+         174,
+         "4 tenths",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        -6,
+        -6,
+        648,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         52,
+         174,
+         "1 one",
+         "r",
+         26
+        ],
+        [
+         "t",
+         236,
+         174,
+         "4 tenths",
+         "r",
+         26
+        ],
+        [
+         "t",
+         400,
+         174,
+         "4 ones",
+         "r",
+         26
+        ],
+        [
+         "t",
+         584,
+         174,
+         "1 tenth",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        -6,
+        -6,
+        648,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         52,
+         174,
+         "1 one",
+         "r",
+         26
+        ],
+        [
+         "t",
+         236,
+         174,
+         "4 tenths",
+         "r",
+         26
+        ],
+        [
+         "t",
+         400,
+         174,
+         "4 ones",
+         "r",
+         26
+        ],
+        [
+         "t",
+         584,
+         174,
+         "1 tenth",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         336,
+         -4,
+         310,
+         200,
+         "b"
+        ]
+       ],
+       "crop": [
+        -8,
+        -8,
+        666,
+        212
+       ]
+      }
+     ]
+    },
+    "ask": "Which chart shows 4.1? Circle A or B. {A|*B}"
+   },
+   "g3": {
+    "say": "4.1 is 4 ones and 1 tenth.",
+    "ask": "Which chart has 4 ones and 1 tenth?",
+    "right": "B (4 ones and 1 tenth)",
+    "mistake": "Picks A: 1 one and 4 tenths is 1.4."
+   },
+   "materials": "1 set of place value counters, 2 place value charts"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"The chart shows digits. Complete.\", svg=chart(5, 8, mode=\"digits\", cw=150), work=SUM,\n             a=\"5 ones and 8 tenths. The number is 5.8.\",\n             notes=\"SAY: “5 in the ones is 5 ones. 8 in the tenths is 8 tenths.” 5 ones and 8 tenths is 5.8. “The digits sit in the same places as the counters.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;5.8&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we read digits on the chart.</p><h4>Teaching point</h4><p>Digits take the place of counters: 5 in the ones is 5 ones, 8 in the tenths is 8 tenths. So the number is 5.8.</p><h4>How to do it</h4><p>1. Read the ones digit: 5 ones. 2. Read the tenths digit: 8 tenths. 3. Write 5, the decimal point, 8: 5.8.</p><h4>Teacher words</h4><p>“What is the 8 worth? It is in the tenths: 0.8.”</p><h4>Students say</h4><p>“The digit takes the place of the counters. 5 ones and 8 tenths. The number is 5.8.”</p><h4>ELL access</h4><p>Students say: “The *digit* takes the place / of the counters. | [5] ones and [8] tenths. / The number is [5.8].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 in the ones and 2 in the tenths first (1.2). Then 5 and 8.</p><h4>Watch for</h4><p>Writing 58. Response: “The 8 is in the tenths. Write the decimal point.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;5.8&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put counters in an O t chart to match the digits.</li><li>Write the count under each column.</li><li>Put the point after the ones.</li><li>Read the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;5.8&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Visual</h5><ol><li>Draw the chart with dots.</li><li>Count the dots in each column.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;5.8&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Teacher words</h5><p>“Ones, point, tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;5.8&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5, &quot;to&quot;: 6, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 5.8, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;5.8&quot;}]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 5.8, &quot;from&quot;: 5, &quot;to&quot;: 6, &quot;levels&quot;: 1}]\"></div>",
+   "steps": {
+    "goal": "We find: the ones, the tenths and the number.",
+    "steps": [
+     "Read the digit in each column.",
+     "Ones: 5. Tenths: 8.",
+     "Write each count in the sentences.",
+     "Write the ones, the decimal point, then the tenths.",
+     "So there are 5 ones and 8 tenths. The number is 5.8."
+    ],
+    "why": "Ones go before the point and tenths after it: 5 ones and 8 tenths is 5.8.",
+    "say": [
+     "Read each digit.",
+     "Ones, the point, then tenths.",
+     "The number is 5.8."
+    ],
+    "answer": "5 ones and 8 tenths. The number is 5.8.",
+    "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+   },
+   "g3": {
+    "say": "This chart shows digits, not counters.",
+    "ask": "What digit is in the tenths?",
+    "right": "5 ones and 8 tenths: the number is 5.8.",
+    "mistake": "Writes 8.5: reads the tenths first."
+   },
+   "materials": "13 place value counters, 1 place value chart"
+  }
+ ]
+}

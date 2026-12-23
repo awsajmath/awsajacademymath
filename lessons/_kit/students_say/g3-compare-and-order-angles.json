@@ -25,6 +25,7 @@
   "2e245ebc8b": "A turned *right angle* / is still a right angle. | A is [right]. B is [obtuse]. / So [B] is greater.",
   "95251102fb": "*Obtuse* turns more / than a right angle. | [A and C] are [obtuse]. / I circle [A and C].",
   "3d0dfaed3d": "An angle is a *turn*, / not a long line. | B turns [more], / so B is [greater]. / It is [False].",
-  "0db7b54d6c": "The *right angle* / is in the middle. | Obtuse is [greater], / acute is [less]. / I circle [Yes]."
+  "0db7b54d6c": "The *right angle* / is in the middle. | Obtuse is [greater], / acute is [less]. / I circle [Yes].",
+  "f83f7db15b": "Obtuse angles can be / *different sizes*. | A and B are obtuse. / B turns [more]. / It is [False]."
  }
 }

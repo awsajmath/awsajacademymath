@@ -1,0 +1,360 @@
+{
+ "id": "K_Recognise_notes",
+ "module": "k_recognise_notes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Count the QR 50 notes.\", svg=notes([5, 50, 50, 10, 1, 50], w=120, h=64, per=2), work=fr(\"There are {B} QR 50 notes.\"), a=\"There are 3 QR 50 notes.\", notes=\"Touch each QR 50 note once. Count: 1, 2, 3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 50, 50, 10, 1, 50], &quot;grade&quot;: &quot;K&quot;}]\"></div><h4>Introduce</h4><p>In this problem we count the QR 50 notes.</p><h4>Teaching point</h4><p>We count only the notes with 50 on them.</p><h4>How to do it</h4><ol><li>Touch each QR 50 note.</li><li>Count 1, 2, 3.</li><li>Write 3.</li></ol><h4>ELL access</h4><p>Students say: “I count *only* / the QR 50 notes. | There are [3] / QR 50 notes.”</p><h4>Tier 2-3 access</h4><p>Give the first step: cover the other notes. Student counts the QR 50 notes.</p><h4>Watch for</h4><p>Writing 6 (all notes). Response: “Only QR 50.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 50, 50, 10, 1, 50], &quot;grade&quot;: &quot;K&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Sort the play notes into piles by number.</li><li>Count the QR 50 pile.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;QR 5&quot;, &quot;QR 50&quot;, &quot;QR 50&quot;, &quot;QR 10&quot;, &quot;QR 1&quot;, &quot;QR 50&quot;], &quot;groups&quot;: [&quot;QR 50&quot;, &quot;other notes&quot;]}]\"></div><h5>Visual</h5><ol><li>Put a check mark on each QR 50 note.</li><li>Count the check marks.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 50, 50, 10, 1, 50], &quot;grade&quot;: &quot;K&quot;}]\"></div><h5>Teacher words</h5><p>“Only the QR 50 notes. There are 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 50, 50, 10, 1, 50], &quot;grade&quot;: &quot;K&quot;}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;QR 5&quot;, &quot;QR 50&quot;, &quot;QR 50&quot;, &quot;QR 10&quot;, &quot;QR 1&quot;, &quot;QR 50&quot;], &quot;groups&quot;: [&quot;QR 50&quot;, &quot;other notes&quot;]}, {&quot;k&quot;: &quot;tally&quot;, &quot;cats&quot;: [&quot;QR 50&quot;], &quot;counts&quot;: [3], &quot;hide&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): There are 3 QR 50 notes.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 50, 50, 10, 1, 50], &quot;grade&quot;: &quot;K&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many QR 50 notes there are.",
+    "steps": [
+     "Look for 50 on each note.",
+     "Do not count QR 1, QR 5 and QR 10.",
+     "So count the QR 50 notes: 1, 2, 3. There are 3 QR 50 notes."
+    ],
+    "why": "Read the number on each note. Count only one kind.",
+    "say": [
+     "I look for 50.",
+     "I count each one once.",
+     "There are 3 QR 50 notes."
+    ],
+    "answer": "There are 3 QR 50 notes.",
+    "pic": {
+     "make": [
+      [
+       "Put out play notes like this.",
+       {
+        "k": "own",
+        "crop": [
+         -48,
+         0,
+         362,
+         236
+        ]
+       }
+      ],
+      [
+       "Make a pile for QR 50. Put one note in it.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -48,
+          0,
+          362,
+          236
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M142,4 h120 v64 h-120 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "row",
+            [
+             "t",
+             "QR 50 pile",
+             "k",
+             24
+            ],
+            [
+             "mon",
+             [
+              "n50"
+             ],
+             {
+              "q": 1
+             }
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Find each QR 50 note. Put it in the pile.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -48,
+          0,
+          362,
+          236
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "row",
+            [
+             "t",
+             "QR 50 pile",
+             "k",
+             24
+            ],
+            [
+             "mon",
+             [
+              "n50",
+              "n50"
+             ],
+             {
+              "q": 1
+             }
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the notes in the QR 50 pile.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "QR 50 pile",
+            "k",
+            24
+           ],
+           [
+            "mon",
+            [
+             "n50",
+             "n50"
+            ],
+            {
+             "q": 1
+            }
+           ]
+          ],
+          [
+           "row",
+           [
+            "t",
+            "How many?",
+            "k",
+            24
+           ],
+           [
+            "eq",
+            "[?]",
+            32
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to each note. Read the number.",
+       {
+        "k": "own",
+        "crop": [
+         -48,
+         0,
+         362,
+         236
+        ]
+       }
+      ],
+      [
+       "Which notes are not QR 50?",
+       {
+        "k": "own",
+        "crop": [
+         -48,
+         0,
+         362,
+         236
+        ],
+        "h": 300
+       }
+      ],
+      [
+       "QR 5, QR 10 and QR 1 are not QR 50. Cross them out.",
+       {
+        "k": "own",
+        "crop": [
+         -48,
+         0,
+         362,
+         236
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "x",
+          4,
+          4,
+          120,
+          64
+         ],
+         [
+          "x",
+          142,
+          86,
+          120,
+          64
+         ],
+         [
+          "x",
+          4,
+          168,
+          120,
+          64
+         ]
+        ]
+       }
+      ],
+      [
+       "Count only the QR 50 notes: 1, 2 ...",
+       {
+        "k": "own",
+        "crop": [
+         -48,
+         0,
+         362,
+         236
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "x",
+          4,
+          4,
+          120,
+          64
+         ],
+         [
+          "x",
+          142,
+          86,
+          120,
+          64
+         ],
+         [
+          "x",
+          4,
+          168,
+          120,
+          64
+         ],
+         [
+          "t",
+          290,
+          36,
+          "1",
+          "b",
+          28
+         ],
+         [
+          "t",
+          -24,
+          118,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          290,
+          200,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many in the sentence.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -48,
+          0,
+          362,
+          236
+         ],
+         "h": 230,
+         "marks": [
+          [
+           "x",
+           4,
+           4,
+           120,
+           64
+          ],
+          [
+           "x",
+           142,
+           86,
+           120,
+           64
+          ],
+          [
+           "x",
+           4,
+           168,
+           120,
+           64
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "There are ? QR 50 notes.",
+           "k",
+           32
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "wacurf"
+    },
+    "fill": [
+     "3"
+    ]
+   },
+   "g3": {
+    "say": "Let's count the QR 50 notes.",
+    "ask": "How many QR 50 notes are there?",
+    "right": "There are 3 QR 50 notes.",
+    "mistake": "Writes 6 (all notes)."
+   },
+   "materials": "1 set of play notes"
+  }
+ ]
+}

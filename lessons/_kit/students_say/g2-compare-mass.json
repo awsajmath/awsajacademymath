@@ -25,6 +25,7 @@
   "6ba5b4ec0b": "Each long mark / is *100 g*. | The mass is [600] g.",
   "2e066b3001": "I read each *dial*. | A is [300] g. / B is [700] g. / [B] is heavier.",
   "73b9b67b12": "The kilograms are *the same*, / so I compare the grams. | 400 g [<] 900 g. / 2 kg 400 g [<] / 2 kg 900 g.",
-  "f1057fbaa9": "Look at the *unit* first. / 1 kg is 1,000 g. | Kilograms are [heavier] / than grams. / 50 kg is [heavier] than 750 g."
+  "f1057fbaa9": "Look at the *unit* first. / 1 kg is 1,000 g. | Kilograms are [heavier] / than grams. / 50 kg is [heavier] than 750 g.",
+  "2c9879c8f8": "Look at the *unit* first. / 1 kg is 1,000 g. | 1,000 g > 800 g. / Hamad's idea is [false]."
  }
 }

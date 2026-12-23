@@ -418,5 +418,22 @@
    "A road is long."
   ],
   "answer": "Tall is the word for height."
+ },
+ "youdo-8": {
+  "goal": "We decide: is B longer or shorter than A?",
+  "steps": [
+   "They start at the same line.",
+   "Put your finger on the end of each one.",
+   "B goes further.",
+   "So circle longer. B is longer than A."
+  ],
+  "why": "If B is longer than A, then A is shorter than B.",
+  "say": [
+   "If B is longer,",
+   "then A is shorter."
+  ],
+  "answer": "B is longer than A.",
+  "pic": {"fp": "1os0yxu", "first": true, "make": [["Make a row of 5 cubes. This is A.", {"k": "own", "crop": [0, -4, 384, 132], "marks": [["fill", 0, 60, 384, 70, "w"]]}], ["Make a row of 8 cubes under it. This is B.", {"k": "own", "crop": [0, -4, 384, 132]}], ["Look at the other ends. Which one goes further?", {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}]], "see": [["Look at the card. They start at the same line.", {"k": "own", "crop": [0, -4, 384, 132]}], ["Point to the end of A. Point to the end of B.", {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}], ["Which one goes further?", "="], ["So circle shorter or longer.", [{"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}, {"k": "gk", "p": [["opt", ["shorter", ["longer", ""]]]]}]]], "write": [{"k": "own", "crop": [0, -4, 384, 132]}, {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}, {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"], ["arrow", 250, 60, 364, 60, "b"]]}, [{"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"], ["arrow", 250, 60, 364, 60, "b"]]}, {"k": "gk", "p": [["opt", ["shorter", ["longer", "now"]]]]}]]},
+  "ask": "Circle the word. // B is [longer] than A. {shorter|*longer}"
  }
 }

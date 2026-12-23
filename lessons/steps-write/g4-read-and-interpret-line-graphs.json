@@ -537,5 +537,40 @@
   ],
   "answer": "No. There is no point there, so we can only estimate.",
   "keep": [{"k": "cards", "items": ["Yes", "No"]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110]}, {"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3]}, [{"k": "line", "lo": 2, "hi": 3, "step": 0.5, "lab": [2, 3], "pts": [[2, "point", "b"], [3, "point", "b"]], "ask": [2.5]}], [{"k": "chart", "as": "line", "max": 120, "step": 20, "xl": "time (minutes)", "yl": "heart rate", "cats": ["0", "1", "2", "3", "4", "5"], "vals": [60, 70, 75, 85, 100, 110], "hl": [2, 3], "h": 230}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: is the sunflower 40 cm at week 2?",
+  "steps": [
+   "Find week 2. Go up to the point.",
+   "Each small space on the scale is 10 ÷ 2 = 5 cm.",
+   "Go across to the scale. Compare it with 40.",
+   "So the answer is No. At week 2 the sunflower is 35 cm, not 40 cm."
+  ],
+  "why": "The point tells the week and the height together. We go up, then across.",
+  "say": [
+   "Go up from week 2.",
+   "Go across to the scale.",
+   "It is 35 centimeters."
+  ],
+  "answer": "No. At week 2 the sunflower is 35 cm.",
+  "pic": {"fp": "10jj7ae", "make": [["Put a long paper tape on the floor. Mark it from 0 to 90 cm, like the scale.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line"}], ["Put a card for Khalid at 40 cm.", {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[40, "Khalid", "r"]]}], ["Go up from week 2 on the graph. Put a second card at that height. Is it on Khalid's card?", [{"k": "own", "marks": [["ring", 209.78, 300, 36, 34], ["line", 227.8, 291.6, 227.8, 190.3, "r"], ["ring", 211.78, 174.3, 32, 32]], "h": 170}, {"lo": 0, "hi": 90, "step": 5, "lab": 10, "k": "line", "pts": [[40, "Khalid", "r"]]}]]], "see": [["Look at the sunflower graph. Find week 2. Go up to the point.", {"k": "own", "marks": [["ring", 209.78, 300, 36, 34], ["line", 227.8, 291.6, 227.8, 190.3, "r"], ["ring", 211.78, 174.3, 32, 32]]}], ["The big numbers go up by 10. There are 2 small spaces in each 10. 10 ÷ 2 = ?", {"k": "own", "marks": [["ring", 40, 161.9, 56, 57], ["line", 99.8, 190.3, 483.6, 190.3, "o"]]}], ["10 ÷ 2 = 5. Each small space is 5 cm.", {"k": "own", "marks": [["ring", 40, 161.9, 56, 57], ["line", 99.8, 190.3, 483.6, 190.3, "o"], ["t", 144.6, 168.6, "5 cm", "o", 22]]}], ["Khalid says 40 cm. This line is at 40. Is the week 2 point on it?", {"k": "own", "marks": [["line", 99.8, 175.9, 483.6, 175.9, "o"], ["t", 138.2, 155.9, "40", "o", 24], ["ring", 211.78, 174.3, 32, 32]]}], ["So go across from the week 2 point. Read the height. Circle Yes or No.", [{"k": "own", "marks": [["ring", 209.78, 300, 36, 34], ["line", 227.8, 291.6, 227.8, 190.3, "r"], ["line", 227.8, 190.3, 99.8, 190.3, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: which sentences are true for the graph?",
+  "steps": [
+   "a) 35 − 15 = 20. True.",
+   "b) At week 4 it is 70 cm, not 60 cm. False.",
+   "c) 80 − 70 = 10. True.",
+   "d) 85 − 80 = 5. This is the smallest growth. True.",
+   "So circle a), c) and d)."
+  ],
+  "why": "When the line goes up more, the plant grows more.",
+  "say": [
+   "Read each point.",
+   "Subtract to find the growth.",
+   "Check each sentence."
+  ],
+  "answer": "a), c) and d) are true.",
+  "pic": {"fp": "1wyk3e4", "make": [["Cut a paper strip for each week, as tall as its point.", {"k": "own", "marks": [["fill", 168.1, 198.1995, 18, 33.400499999999994, "y"], ["fill", 245.39999999999998, 153.6655, 18, 77.93449999999999, "y"], ["fill", 322.7, 97.99799999999999, 18, 133.602, "y"], ["fill", 400.0, 75.731, 18, 155.869, "y"], ["fill", 477.3, 53.46399999999997, 18, 178.13600000000002, "y"], ["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"]]}], ["Stand the strips in a line. How much taller is each strip than the one before?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm"}], ["a) Look at the extra piece from strip 1 to strip 2. Is it 20 cm?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [1, 2]}], ["c) and d) Look at strips 3, 4, 5 and 6. Is the extra piece on strip 5 equal to 10 cm? Which extra piece is the smallest?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [3, 4, 5, 6]}], ["b) Hold a thread at 60. Is the week 4 strip as tall as the thread?", {"k": "own", "marks": [["fill", 400.0, 75.731, 18, 155.869, "y"], ["line", 99.8, 98.0, 573.6, 98.0, "r"]]}]], "see": [["Look at the sunflower graph. Each small space on the scale is 5 cm.", {"k": "own", "marks": [["ring", 38, 195.333, 58, 50.266999999999996]]}], ["Read the height at each point. Write it in the table.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "?", "?", "?", "?", "?", "?"]], "first": true}]], ["Now the table shows the height for every week.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true}]], ["How much does it grow each week? Subtract: 15 − 0 = ?, 35 − 15 = ?, and so on.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "?"], [2, 3, "?"], [3, 4, "?"], [4, 5, "?"], [5, 6, "?"], [6, 7, "?"]]}]], ["Now we see the growth each week. Check a), c) and d) with it.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "+ 15"], [2, 3, "+ 20"], [3, 4, "+ 25"], [4, 5, "+ 10"], [5, 6, "+ 10"], [6, 7, "+ 5"]]}]], ["b) says 60 cm at week 4. Check week 4 in the table.", [{"k": "own", "marks": [["ring", 393.0, 59.73, 32, 32], ["ring", 391.0, 240, 36, 34]], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "hc": [5]}]], ["So check each sentence. Circle all that are true.", {"k": "cards", "items": ["a) Week 1 to 2 it grows 20 cm.", "b) It is 60 cm at week 4.", "c) Week 4 to 5 it grows 10 cm.", "d) It grows least in week 5 to 6."], "w": 1}]]}
  }
 }

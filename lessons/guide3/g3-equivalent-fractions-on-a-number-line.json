@@ -24,7 +24,7 @@
   {"n": 22, "say": "Count the jumps on the bottom line from 1 to 2.", "ask": "How many fourths make 1 half?", "look_for": {"right": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2", "mistake": "Calls the bottom jumps halves."}},
   {"n": 23, "say": "Split every fourth into 2 equal parts.", "ask": "How many eighths are in 3 fourths?", "look_for": {"right": "Each fourth splits into 2 eighths: 4 3/4 = 4 6/8", "mistake": "Splits only some fourths and gets 4 4/8."}},
   {"n": 24, "say": "Look at the whole numbers first.", "ask": "Is 3 and 1 third near 6?", "look_for": {"right": "No: 3 and 1 third is near 3, and 6 and 2 sixths is near 6.", "mistake": "Says yes because 1 third = 2 sixths, and ignores the wholes."}},
-  {"n": 25, "say": "Amna says 2/3 and 3/4 are equal because they line up.", "ask": "Do 0 and 1 line up on both lines?", "look_for": {"right": "No, the lines are different lengths, so 2/3 is not equal to 3/4.", "mistake": "Says yes: trusts marks that only look lined up."}},
-  {"n": 26, "say": "Find the eighths at the same point as 1 fourth.", "ask": "Is 1 eighth at the same point as 1 fourth?", "look_for": {"right": "2/8", "mistake": "Circles 1/8: keeps the same numerator."}},
+  {"n": 25, "say": "Noor says 3/4 and 5/6 are equal because they line up.", "ask": "Do 0 and 1 line up on both lines?", "look_for": {"right": "No, the lines are different lengths, so 3/4 is not equal to 5/6.", "mistake": "Says yes: trusts marks that only look lined up."}},
+  {"n": 26, "say": "Find the ninths at the same point as 1 third.", "ask": "Is 1 ninth at the same point as 1 third?", "look_for": {"right": "3/9", "mistake": "Circles 1/9: keeps the same numerator."}},
   {"n": 27, "say": "These lines go from 3 to 6.", "ask": "How many sixths are in 1 third?", "look_for": {"right": "4 1/3 = 4 2/6 and 5 4/6 = 5 2/3", "mistake": "Writes 4 1/6 for 4 1/3: keeps the same numerator."}}
  ]}

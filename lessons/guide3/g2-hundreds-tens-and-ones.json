@@ -238,19 +238,19 @@
   {
    "n": 27,
    "say": "Put the hundreds first, then the tens, then the ones.",
-   "ask": "What is Huda's number?",
+   "ask": "What is Dana's number?",
    "look_for": {
-    "right": "438",
-    "mistake": "Writing 384 in the order given."
+    "right": "572",
+    "mistake": "Writing 725 in the order given."
    }
   },
   {
    "n": 28,
-   "say": "4 counters are hundreds, so 3 counters are tens or ones.",
-   "ask": "What number can Sara make?",
+   "say": "5 counters are hundreds, so 3 counters are tens or ones.",
+   "ask": "What number can Ali make?",
    "look_for": {
-    "right": "430, 421, 412 or 403",
-    "mistake": "Writes 47: writes 4 hundreds as 4, not 400."
+    "right": "530, 521, 512 or 503",
+    "mistake": "Writes 58: writes 5 hundreds as 5, not 500."
    }
   }
  ]

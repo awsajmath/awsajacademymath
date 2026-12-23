@@ -25,6 +25,7 @@
   "ce3d00cf47": "Give the first step: whole 10 × 7 = 70 is written. Student takes away 4 × 3.",
   "a3056cc250": "Prerequisite first: 9 − 5 = 4 for the missing side. Then A: 5 × 7, B: 4 × 4.",
   "9e3c9ef833": "Fewer: check 2 choices only: 3 × 8 + 4 × 3 and 7 × 8. Ask, which gives 36?",
-  "58c016b689": "Smaller: make 10 squares first with 2 rectangles (2 × 4 + 1 × 2). Then 20."
+  "58c016b689": "Smaller: make 10 squares first with 2 rectangles (2 × 4 + 1 × 2). Then 20.",
+  "5a26750330": "Choice of 2: show only b) and 10 × 8. Ask, which counts the empty corner?"
  }
 }

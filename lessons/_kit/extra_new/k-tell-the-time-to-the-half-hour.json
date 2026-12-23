@@ -1,0 +1,296 @@
+{
+ "id": "K_Tell_the_time_to_the_half_hour",
+ "module": "k_tell_the_time_to_the_half_hour",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(wide=True, prompt=\"Sara says: “It is half past 11.” Circle True or False.\", svg=clk(10, 30), work=TF + fr(\"It is half past {B}.\"), a=\"False. It is half past 10.\", notes=\"The short hand is between 10 and 11. It has passed 10, not 11: half past 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:30&quot;}]\"></div><h4>Introduce</h4><p>In this problem Sara says half past 11.</p><h4>Teaching point</h4><p>The short hand is between 10 and 11: it has passed 10. So it is half past 10, and Sara is wrong.</p><h4>How to do it</h4><ol><li>Short hand: between 10 and 11.</li><li>It passed 10.</li><li>Circle False.</li><li>Write 10.</li></ol><h4>ELL access</h4><p>Students say: “The short hand / *passed 10*, / not 11. | It is half past [10]. / I circle [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: half past 10 or half past 11? Point to the number the short hand passed.</p><h4>Watch for</h4><p>Circling True. Response: “Has it reached 11 yet?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:30&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10.5]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock like the clock on the slide.</li><li>Point to the long hand.</li><li>Point to the short hand.</li><li>Say the number the short hand has passed.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:30&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the red minute hand. It points straight down: half past.</li><li>Point to the blue hour hand.</li><li>Count the big marks from 12 at the top.</li><li>Say the number the hour hand has passed.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:30&quot;}]\"></div><h5>Teacher words</h5><p>“The short hand has passed 10, not 11. It is half past 10. Sara is wrong.”</p><h5>More ideas</h5><p>Fold a paper plate clock in half: the fold goes through 12 and 6. Half way round is 6.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:30&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10.5]}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;10:30&quot;, &quot;end&quot;: &quot;11:30&quot;, &quot;clock&quot;: true, &quot;task&quot;: {&quot;t&quot;: &quot;hours&quot;, &quot;v&quot;: &quot;10:30&quot;, &quot;claim&quot;: &quot;11:30&quot;, &quot;who&quot;: &quot;Sara&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Sara right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. It is half past 10.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:30&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is it half past 11?",
+    "steps": [
+     "The long hand points to 6. It is half past.",
+     "The short hand is between 10 and 11.",
+     "It has passed 10. It is not at 11 yet.",
+     "So circle False. It is half past 10."
+    ],
+    "why": "At half past, the short hand is halfway to the next hour.",
+    "say": [
+     "Long hand on 6: half past.",
+     "The short hand passed 10.",
+     "It is half past 10."
+    ],
+    "answer": "False. It is half past 10.",
+    "pic": {
+     "make": [
+      [
+       "Make Sara’s time. Set a clock to 11 o’clock.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           11,
+           0,
+           {
+            "lab": "11 o’clock"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the long hand halfway around, to 6.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           11,
+           30,
+           {
+            "a": [
+             0,
+             30
+            ],
+            "lab": "half past 11"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the short hand. Which 2 numbers is it between?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           11,
+           30,
+           {
+            "lab": "half past 11"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "At half past 11, it is between 11 and 12.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           11,
+           30,
+           {
+            "lab": "between 11 and 12"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the card clock. Is it the same as your clock?",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "clk",
+            11,
+            30,
+            {
+             "r": 70,
+             "lab": "half past 11"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the clock. Sara says it is half past 11.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the long red hand. Where does it point?",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M90,152 L90,109 L110,109 L110,152",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "It points to 6. It is half past.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M87.0,155.0 h26 v26 h-26 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the short blue hand. Which 2 numbers is it between?",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M86.6,100.7 L60.4,74.5 L74.5,60.4 L100.7,86.6 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "It is between 10 and 11.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -2,
+         204,
+         236
+        ],
+        "marks": [
+         [
+          "path",
+          "M27.1,53.0 h28 v26 h-28 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M52.0,28.1 h28 v26 h-28 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "The hand moves around this way. Which number has it passed?",
+       {
+        "k": "own",
+        "crop": [
+         -14,
+         -14,
+         214,
+         248
+        ],
+        "marks": [
+         [
+          "path",
+          "M27.1,53.0 h28 v26 h-28 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M52.0,28.1 h28 v26 h-28 Z",
+          "g"
+         ],
+         [
+          "arrow",
+          8.2,
+          47.0,
+          51.9,
+          5.6,
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the number it has passed. Circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 210
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "half past [?]",
+           36
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "tdei64"
+    },
+    "fill": [
+     "10"
+    ]
+   },
+   "g3": {
+    "say": "Sara says half past 11.",
+    "ask": "Is Sara right?",
+    "right": "False. It is half past 10.",
+    "mistake": "Circles True: reads the next number, 11."
+   },
+   "materials": "1 geared clock"
+  }
+ ]
+}

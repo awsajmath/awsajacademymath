@@ -23,6 +23,7 @@
   "4b1412fd3b": "The 5s / *end in 5 or 0*. / [30] ends in 0. | [30] is in the 5s. / I circle [b].",
   "b1cfa7d0fe": "I color / *every 5th* number. | [5], [10], [15], / [20], [25], [30].",
   "e11459cdc3": "Each hand is / *1 group of 5*. | 5, 10, 15, 20, [25].",
-  "be5ed4d7ff": "Each ring / is *1 group of 5*. | 5, 10, 15, [20]."
+  "be5ed4d7ff": "Each ring / is *1 group of 5*. | 5, 10, 15, [20].",
+  "16346771c0": "The 5s / *end in 5 or 0*. | After 20 comes [25]. / Jassim is [not right]."
  }
 }

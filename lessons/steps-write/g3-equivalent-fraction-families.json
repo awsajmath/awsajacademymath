@@ -476,5 +476,23 @@
    ]
   },
   "box": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is 3/6 equal to 3/4?",
+  "steps": [
+   "The bars are the same length.",
+   "Both have 3 shaded parts, but the parts are not the same size.",
+   "1 sixth is smaller than 1 fourth.",
+   "So circle No and different. 3/6 is less than 3/4."
+  ],
+  "why": "The same numerator does not mean the same amount. Look at the size of the parts too.",
+  "say": [
+   "Sixths are smaller than fourths.",
+   "3 sixths is less than 3 fourths.",
+   "The shaded amounts are different."
+  ],
+  "answer": "No. The shaded amounts are different: 3/6 is less than 3/4.",
+  "pic": {"fp": "nami9p", "first": true, "make": [["Fold a paper strip into 6 equal parts. Color 3 parts. This is 3/6.", {"k": "frac", "items": [[3, 6, "3/6"]]}], ["Fold a strip of the same length into 4 equal parts. Color 3 parts. This is 3/4.", {"k": "frac", "items": [[3, 6, "3/6"], [3, 4, "3/4"]]}], ["Look at the end of the color on each strip. Is it the same place?", {"k": "frac", "items": [[3, 6, "3/6"], [3, 4, "3/4"]]}]], "see": [["Look at the 2 bars. They are the same length. The top bar shows 3/6. The bottom bar shows 3/4.", {"k": "own"}], ["Look at 1 part of each bar. Is 1 sixth the same size as 1 fourth?", {"k": "own", "marks": [["ring", 8, 8, 57, 44], ["ring", 8, 82, 84, 44]]}], ["Draw a line down from the end of the top shading. Look at the bottom shading.", {"k": "own", "marks": [["line", 170, 2, 170, 132, "r"]]}], ["So circle Yes or No. Then finish the sentence with one word.", {"k": "own", "marks": [["line", 170, 2, 170, 132, "r"]]}]], "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 8, 57, 44], ["ring", 8, 82, 84, 44]]}, {"k": "own", "marks": [["ring", 8, 8, 57, 44], ["ring", 8, 82, 84, 44]]}, {"k": "own", "marks": [["line", 170, 2, 170, 132, "r"]]}]},
+  "ask": "Yousef says 3/6 is equal to 3/4. Do you agree? {Yes|*No} // The shaded amounts are {the same|*different}"
  }
 }

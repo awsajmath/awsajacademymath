@@ -1,0 +1,729 @@
+{
+ "id": "G2_Multiples_of_5_and_10",
+ "module": "g2_multiples_of_5_and_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"True or false?\",\n             work=tf(\"35 is a multiple of 5, so it is a multiple of 10.\") + tf(\"80 is a multiple of 10, so it is a multiple of 5.\"),\n             a=\"False · True (35 ends in 5, so it is not a multiple of 10)\",\n             notes=\"Partners decide, then justify. ASK: 'What is the ones digit of 35? Of 80?' (5 and 0.) 'Is every multiple of 5 a multiple of 10?' (No: 15, 25, 35.) Show the two number lines again.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [31, 80], &quot;multiples&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we decide true or false.</p><h4>Teaching point</h4><p>All 10s are 5s; not all 5s are 10s. A multiple of 5 that ends in 5 is half-way between two tens, so it is not a multiple of 10.</p><h4>How to do it</h4><ol><li>35: False. 80: True.</li><li>35 is a multiple of 5 but not 10.</li></ol><h4>Teacher words</h4><p>“What is the ones digit in 35? Is it a multiple of 10?”</p><h4>Students say</h4><p>“All 10s are 5s. Not all 5s are 10s. The first is false. The second is true.”</p><h4>ELL access</h4><p>Students say: “*All 10s* are 5s. / Not all 5s are 10s. | The first is [false]. / The second is [true].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: is 35 a multiple of 5? Of 10? Then read each sentence.</p><h4>Watch for</h4><p>Saying both are true. Response: “Count in 10s: 10, 20, 30, 40. Do you say 35?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;multiples&quot;: 5, &quot;shade&quot;: [10, 20, 30, 35, 40, 80]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 7 towers of 5 cubes.</li><li>Join the towers in pairs to make tens. 1 tower is left.</li><li>Count the cubes in 5s to 35.</li><li>Hold up 1 tower of 5 on its own.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 5, 5, 5, 5, 5, 5]}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 0 to 40.</li><li>Mark every 5 from 0.</li><li>Circle the marks that are multiples of 10.</li><li>Look at the marks with no circle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Counting in 5s lands on 5 or 0 in the ones, because 2 fives make a ten.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [31, 80], &quot;multiples&quot;: 5}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 35}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False \\u00b7 True (35 ends in 5, so it is not a multiple of 10)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;]]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: true or false for each sentence.",
+    "steps": [
+     "10 = 5 + 5. Every ten is 2 fives.",
+     "35 is in the 5s count, but not in the 10s count. False.",
+     "80 is 8 tens, so it is in the 10s count and in the 5s count. True.",
+     "So circle False, then True."
+    ],
+    "why": "35 ends in 5. It is a multiple of 5, but not of 10. 80 ends in 0. It is a multiple of both.",
+    "say": [
+     "Every 10 is 2 fives.",
+     "35 is not in the 10s.",
+     "80 is in the 5s and the 10s."
+    ],
+    "answer": "35: False. 80: True.",
+    "ask": "True or false? 35 is a multiple of 5, so it is a multiple of 10. {True|*False} // 80 is a multiple of 10, so it is a multiple of 5. {*True|False}",
+    "pic": {
+     "fp": "1dq0rtz",
+     "first": true,
+     "make": [
+      [
+       "Make a row of 5s for 35. Make a row of 10s below it. Do only 10s fit?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "5s",
+          "n": [
+           7,
+           5,
+           "5",
+           "b"
+          ]
+         },
+         {
+          "lab": "10s",
+          "parts": [
+           [
+            10,
+            "10",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "r"
+           ],
+           [
+            10,
+            "10",
+            "r"
+           ],
+           [
+            5,
+            "?",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Make a row of 10s for 80. Make a row of 5s below it. Do the 5s fit?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "10s",
+          "n": [
+           8,
+           10,
+           "10",
+           "r"
+          ]
+         },
+         {
+          "lab": "5s",
+          "n": [
+           16,
+           5,
+           "5",
+           "b"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Count in 5s. Find 35.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 5,
+        "lab": 5,
+        "ring": [
+         35
+        ],
+        "jumps": [
+         [
+          0,
+          5,
+          "5"
+         ],
+         [
+          5,
+          10,
+          "5"
+         ],
+         [
+          10,
+          15,
+          "5"
+         ],
+         [
+          15,
+          20,
+          "5"
+         ],
+         [
+          20,
+          25,
+          "5"
+         ],
+         [
+          25,
+          30,
+          "5"
+         ],
+         [
+          30,
+          35,
+          "5"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count in 10s from 0. Do you land on 35?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 5,
+        "lab": 5,
+        "ring": [
+         35
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count in 10s to 80.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 80,
+        "step": 5,
+        "lab": 10,
+        "ring": [
+         80
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ],
+         [
+          50,
+          60,
+          "10"
+         ],
+         [
+          60,
+          70,
+          "10"
+         ],
+         [
+          70,
+          80,
+          "10"
+         ]
+        ]
+       }
+      ],
+      [
+       "Each 10 is 2 fives. Do you land on 80 when you count in 5s?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 80,
+        "step": 5,
+        "lab": 10,
+        "ring": [
+         80
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ],
+         [
+          50,
+          60,
+          "10"
+         ],
+         [
+          60,
+          70,
+          "10"
+         ],
+         [
+          70,
+          80,
+          "10"
+         ],
+         [
+          0,
+          5,
+          null,
+          "b"
+         ],
+         [
+          5,
+          10,
+          null,
+          "b"
+         ],
+         [
+          10,
+          15,
+          null,
+          "b"
+         ],
+         [
+          15,
+          20,
+          null,
+          "b"
+         ],
+         [
+          20,
+          25,
+          null,
+          "b"
+         ],
+         [
+          25,
+          30,
+          null,
+          "b"
+         ],
+         [
+          30,
+          35,
+          null,
+          "b"
+         ],
+         [
+          35,
+          40,
+          null,
+          "b"
+         ],
+         [
+          40,
+          45,
+          null,
+          "b"
+         ],
+         [
+          45,
+          50,
+          null,
+          "b"
+         ],
+         [
+          50,
+          55,
+          null,
+          "b"
+         ],
+         [
+          55,
+          60,
+          null,
+          "b"
+         ],
+         [
+          60,
+          65,
+          null,
+          "b"
+         ],
+         [
+          65,
+          70,
+          null,
+          "b"
+         ],
+         [
+          70,
+          75,
+          null,
+          "b"
+         ],
+         [
+          75,
+          80,
+          null,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False for each sentence.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "35 is in the 10s:",
+           "k",
+           26
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ],
+         [
+          "row",
+          [
+           "t",
+           "80 is in the 5s:",
+           "k",
+           26
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "10",
+         "parts": [
+          [
+           5,
+           "5",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 40,
+       "step": 5,
+       "lab": 5,
+       "ring": [
+        35
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "10"
+        ],
+        [
+         10,
+         20,
+         "10"
+        ],
+        [
+         20,
+         30,
+         "10"
+        ],
+        [
+         30,
+         40,
+         "10"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 80,
+       "step": 5,
+       "lab": 10,
+       "ring": [
+        80
+       ],
+       "jumps": [
+        [
+         0,
+         10,
+         "10"
+        ],
+        [
+         10,
+         20,
+         "10"
+        ],
+        [
+         20,
+         30,
+         "10"
+        ],
+        [
+         30,
+         40,
+         "10"
+        ],
+        [
+         40,
+         50,
+         "10"
+        ],
+        [
+         50,
+         60,
+         "10"
+        ],
+        [
+         60,
+         70,
+         "10"
+        ],
+        [
+         70,
+         80,
+         "10"
+        ],
+        [
+         0,
+         5,
+         null,
+         "b"
+        ],
+        [
+         5,
+         10,
+         null,
+         "b"
+        ],
+        [
+         10,
+         15,
+         null,
+         "b"
+        ],
+        [
+         15,
+         20,
+         null,
+         "b"
+        ],
+        [
+         20,
+         25,
+         null,
+         "b"
+        ],
+        [
+         25,
+         30,
+         null,
+         "b"
+        ],
+        [
+         30,
+         35,
+         null,
+         "b"
+        ],
+        [
+         35,
+         40,
+         null,
+         "b"
+        ],
+        [
+         40,
+         45,
+         null,
+         "b"
+        ],
+        [
+         45,
+         50,
+         null,
+         "b"
+        ],
+        [
+         50,
+         55,
+         null,
+         "b"
+        ],
+        [
+         55,
+         60,
+         null,
+         "b"
+        ],
+        [
+         60,
+         65,
+         null,
+         "b"
+        ],
+        [
+         65,
+         70,
+         null,
+         "b"
+        ],
+        [
+         70,
+         75,
+         null,
+         "b"
+        ],
+        [
+         75,
+         80,
+         null,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "35 is in the 10s:",
+          "k",
+          26
+         ],
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ],
+        [
+         "row",
+         [
+          "t",
+          "80 is in the 5s:",
+          "k",
+          26
+         ],
+         [
+          "opt",
+          [
+           [
+            "True",
+            "now"
+           ],
+           "False"
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the ones digits of 35 and 80.",
+    "ask": "Is 35 a multiple of 10?",
+    "right": "False · True (35 ends in 5, so it is not a multiple of 10)",
+    "mistake": "Saying both are true."
+   },
+   "materials": "35 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Count the money.\", svg=coins([10, 10, 10, 10, 10, 5, 5, 5]), work=frame(f'{BOX} dirhams'), a=\"65 dirhams (50 + 15)\",\n             notes=\"ASK: 'Which coins will you count first?' Count the 10s: 10, 20, 30, 40, 50. Then count on in 5s: 55, 60, 65.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 5, 5, 5]}]\"></div><h4>Introduce</h4><p>In this problem we count 10 dh and 5 dh coins.</p><h4>Teaching point</h4><p>Count 10s first, then count on in 5s. Counting the bigger coins first makes fewer steps.</p><h4>How to do it</h4><ol><li>Count the 10 dirham coins first: 10, 20, 30, 40, 50.</li><li>Count on in 5s for the 5 dirham coins: 55, 60, 65.</li><li>There are 65 dirhams.</li></ol><h4>Teacher words</h4><p>“Which coins will you count first?”</p><h4>ELL access</h4><p>Students say: “I count the *10s first*, / then count on in 5s. | 10, 20, 30, 40, 50, / 55, 60, [65]. / It is [65] dirhams.”</p><h4>Tier 2-3 access</h4><p>Fewer: count the 10 dh coins only (50). Then count on the 5s.</p><h4>Watch for</h4><p>Counting all the coins in 10s (80 dirhams). Response: “Look at the small coins. How much is each?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 5, 5, 5]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 65, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 5 coins of 10 dh and 3 coins of 5 dh.</li><li>Put the 10 dh coins first.</li><li>Count the 10s: 10, 20, 30, 40, 50.</li><li>Count on the 5s from 50.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 5, 5, 5]}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 0 in 5s.</li><li>Jump 10 five times.</li><li>Jump 5 three times.</li><li>Write the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 80, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Each coin is worth its number. 10s first, then count on in 5s.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 5, 5, 5]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 65, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 5}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to how much money.&quot;, &quot;choices&quot;: [&quot;55 dirhams&quot;, &quot;65 dirhams&quot;, &quot;75 dirhams&quot;], &quot;answer&quot;: &quot;65 dirhams&quot;, &quot;correct_when&quot;: &quot;Points to or taps 65 dirhams: 65 dirhams (50 + 15)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 5, 5, 5]}, &quot;pics&quot;: {&quot;50 dirhams&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;40\\&quot; fill=\\&quot;#f3e2a9\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot;/&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;31\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;59\\&quot; font-size=\\&quot;26\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;dh&lt;/text&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much money in all.",
+    "steps": [
+     "Start with the biggest coin: 10 dh.",
+     "Count on: 20, 30, 40, 50, 55, 60, 65 dh.",
+     "So the total is 65 dirhams."
+    ],
+    "why": "5 × 10 = 50 and 3 × 5 = 15: 65 in all.",
+    "say": [
+     "Biggest first.",
+     "Count on to 65.",
+     "It is 65 dirhams."
+    ],
+    "answer": "The total is 65 dirhams."
+   },
+   "g3": {
+    "say": "Count the 10 dh coins first, then the 5 dh coins.",
+    "ask": "How much money is there?",
+    "right": "65 dirhams (50 + 15)",
+    "mistake": "Writes 80: counts all 8 coins in 10s."
+   },
+   "materials": "8 coins (10 dh and 5 dh)"
+  }
+ ]
+}

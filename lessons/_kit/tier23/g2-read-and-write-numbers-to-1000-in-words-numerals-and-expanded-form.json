@@ -29,6 +29,10 @@
   "22d3fcfc81": "Pair it: 815 = 800 + 10 + 5, then 805. Ask, how many tens?",
   "fcb38270ad": "Smaller: 25 = 20 + 5 first. Then 325.",
   "a1bafe116b": "Prerequisite first: count the digits in 304 and in 3004. Ask, which has 3 places?",
-  "d05c6783f4": "Fewer: find 1 match only, 400 + 70. Then look at the words."
+  "d05c6783f4": "Fewer: find 1 match only, 400 + 70. Then look at the words.",
+  "7fa760ab83": "Smaller: thirty-six first (36). Then five hundred thirty-six.",
+  "7badd8ead0": "Smaller: 84 = 80 + 4 first. Then 684.",
+  "ae0672c041": "Choice of 2: 814 or 840 only. Say: forty is 4 tens.",
+  "8b4d263949": "Pair it: 700 + 30 + 3 is 733, then 700 + 3. Ask, how many tens now?"
  }
 }

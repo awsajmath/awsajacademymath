@@ -1,0 +1,33 @@
+{
+ "id": "K_The_number_line_to_50",
+ "module": "k_the_number_line_to_50",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Khalid draws an arrow on the number line. What is Khalid's number?\", svg=nl(40, 50, 10, labels=[40, 50], arrows=[(48, None)], W=600, fs=26),\n             a=\"48\",\n             notes=\"ASK: 'First number? Last number? Each jump?' Count on from 40, touching each mark: 41, 42 ... 48.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [48]}]\"></div><h4>Introduce</h4><p>In this problem we find Khalid's number.</p><h4>Teaching point</h4><p>Read an arrow by counting on from the start.</p><h4>How to do it</h4><ol><li>I count on from 40.</li><li>Khalid's number is 48.</li></ol><h4>Teacher words</h4><p>“Start at 40. Count on.”</p><h4>Students say</h4><p>“I count on from 40. Khalid's number is 48.”</p><h4>ELL access</h4><p>Students say: “I *count on* / from 40. | Khalid's number / is [48].”</p><h4>Tier 2-3 access</h4><p>Smaller: a line 40 to 45 first. Count on to the arrow.</p><h4>Watch for</h4><p>Writing 47 or 49. Response: “Touch every mark from 40.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 number for each mark. Put a counter on each mark and count on from the first number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50], &quot;marks&quot;: [{&quot;at&quot;: 48, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 40 on your desk number line, 40 to 50.</li><li>Move it 1 mark at a time to the arrow, saying each number.</li><li>Stop at the arrow.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 48, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 48}]}]\"></div><h5>Visual</h5><ol><li>Put a finger on 40.</li><li>Touch each mark and count on.</li><li>Stop at the orange arrow.</li><li>Write the number in the box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50], &quot;marks&quot;: [{&quot;at&quot;: 48, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Start at 40. Count every mark: the arrow is on 48.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50], &quot;marks&quot;: [{&quot;at&quot;: 48, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 48}]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;marker&quot;: 40}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 48}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [47, 48, 49], &quot;answer&quot;: 48, &quot;correct_when&quot;: &quot;Shows the 48 card: 48&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50], &quot;marks&quot;: [{&quot;at&quot;: 48, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 48}]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: Khalid's number.",
+    "steps": [
+     "The line starts at 40. Each mark is 1 more.",
+     "Count on from 40: 41, 42, 43, 44, 45, 46, 47, 48.",
+     "So Khalid's number is 48."
+    ],
+    "why": "8 marks after 40 is 48.",
+    "say": [
+     "Count on from 40.",
+     "Stop at the arrow."
+    ],
+    "answer": "Khalid's number is 48."
+   },
+   "g3": {
+    "say": "Let's find Khalid's number.",
+    "ask": "What is Khalid's number?",
+    "right": "48",
+    "mistake": "Writes 47 or 49: miscounts the marks from 40."
+   },
+   "materials": "1 number line (40 to 50), 1 counter"
+  }
+ ]
+}

@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "A factor divides the number with none left over.",
+   "ask": "Is 7 a factor of 28? How do you know?",
    "look_for": {
-    "right": "Yes. 4 is a factor of 12 because 4 × 3 = 12.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Yes. 7 is a factor of 28 because 7 × 4 = 28.",
+    "mistake": "Writes “28 is a factor of 7”: mixes up the factor and the number."
    }
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Look at 3.5. Can a factor be a decimal?",
+   "ask": "Is 3.5 a factor of 21?",
    "look_for": {
-    "right": "No. Factors are whole numbers. The factors of 15 are 1, 3, 5 and 15.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+    "mistake": "Circles Yes: 3.5 × 6 = 21 is true, but 3.5 is not a whole number."
    }
   },
   {

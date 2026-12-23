@@ -494,5 +494,56 @@
     ["So circle the number that says how many dots.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}]]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We decide: is Khalid right? True or False.",
+  "steps": [
+   "Count on from 5: 5, 6, 7, 8.",
+   "After 7 comes 8.",
+   "Khalid says 9 after 7. Khalid skips 8.",
+   "So it is False. Circle False."
+  ],
+  "why": "8 comes after 7, and Khalid did not say 8.",
+  "say": [
+   "After 7 comes 8.",
+   "Khalid skips 8.",
+   "It is False."
+  ],
+  "answer": "False. Khalid skips 8."
+ },
+ "youdo-10": {
+  "goal": "We find: where we end. Start at 4. Count on 4.",
+  "steps": [
+   "Put your finger on 4.",
+   "Jump 4 times. Count the jumps.",
+   "5, 6, 7, 8.",
+   "So I end at 8."
+  ],
+  "why": "The first jump lands on 5. 4 jumps from 4 land on 8.",
+  "say": [
+   "I start at 4.",
+   "I count on 4.",
+   "5, 6, 7, 8.",
+   "I end at 8."
+  ],
+  "answer": "I end at 8."
+ },
+ "youdo-11": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 3, 4.",
+   "Each step is 1 more. Say 3 numbers after 4.",
+   "Read 8. It is on the track.",
+   "Say 2 numbers after 8.",
+   "So we write 5, 6, 7 and then 9, 10."
+  ],
+  "why": "We say every number: 3, 4, 5, 6, 7, 8, 9, 10.",
+  "say": [
+   "I say every number.",
+   "3, 4, 5, 6, 7.",
+   "8, 9, 10."
+  ],
+  "answer": "The missing numbers are 5, 6, 7, 9, 10.",
+  "pic": {"fp": "10szyas", "make": [["Lay number cards 3 to 10 in order. Turn 5 cards over.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8}], ["Touch each card. Read the first 2: 3, 4.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [0, 1]}], ["Say 1 more each time. Say the 3 cards after 4.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [2, 3, 4]}], ["Read 8. Say the last 2 cards. Turn all the cards to check.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [6, 7]}]], "see": [["Read the numbers you see: 3, 4, 8.", {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}], ["Each step is 1 more. Start at 4. Say the 3 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}], ["Start at 8. Say the 2 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}], ["So write the missing numbers in the boxes. Read the track to check.", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}, {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "5", "b", 44], ["t", 249, 37, "6", "b", 44], ["t", 319, 37, "7", "b", 44], ["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "9", "b", 44], ["t", 529, 37, "10", "b", 44]]}]}
  }
 }

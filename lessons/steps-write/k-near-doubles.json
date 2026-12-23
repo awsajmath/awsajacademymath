@@ -437,5 +437,45 @@
    ]
   },
   "fill": ["8"]
+ },
+ "youdo-8": {
+  "goal": "We find: the near double.",
+  "steps": [
+   "A near double has 2 numbers that are 1 apart, like 3 and 4.",
+   "5 and 5 are the same. It is a double.",
+   "5 and 2 are 3 apart. No.",
+   "5 and 6 are 1 apart. Yes.",
+   "So circle 5 + 6. It is the near double."
+  ],
+  "why": "6 is just 1 more than 5.",
+  "say": [
+   "A double has the same numbers.",
+   "A near double is 1 apart.",
+   "5 and 6 are 1 apart."
+  ],
+  "answer": "The near double is 5 + 6.",
+  "pic": {"fp": "y2d684", "first": true, "make": [["Put 5 red counters in a row. Put 5 blue under them.", {"k": "gk", "p": [["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "5", "b", 28], ["cu", [[5, "b"]]], {"gap": 20}]]]}], ["Now put 2 blue under 5 red. How many are extra?", {"k": "gk", "p": [["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "2", "b", 28], ["cu", [[2, "b"]]], {"gap": 20}]]]}], ["Now put 6 blue under 5 red. How many are extra?", {"k": "gk", "p": [["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "6", "b", 28], ["cu", [[6, "b"]]], {"gap": 20}]]]}]], "see": [["A near double: the 2 numbers are 1 apart, like 3 and 4.", {"k": "gk", "p": [["col", ["row", ["t", "3", "r", 28], ["cu", [[3, "r"]]], {"gap": 20}], ["row", ["t", "4", "b", 28], ["cu", [[3, "b"], [1, "y"]]], {"gap": 20}]], ["t", "1 apart", "k", 28]]}], ["Look at 5 + 5. Are the 2 rows the same?", {"k": "gk", "p": [["opt", [["5 + 5", "now"], ["5 + 2", ""], ["5 + 6", ""]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "5", "b", 28], ["cu", [[5, "b"]]], {"gap": 20}]]]}], ["Look at 5 + 2. How many apart?", {"k": "gk", "p": [["opt", [["5 + 5", ""], ["5 + 2", "now"], ["5 + 6", ""]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "2", "b", 28], ["cu", [[2, "b"]]], {"gap": 20}]]]}], ["Look at 5 + 6. How many apart?", {"k": "gk", "p": [["opt", [["5 + 5", ""], ["5 + 2", ""], ["5 + 6", "now"]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "6", "b", 28], ["cu", [[6, "b"]]], {"gap": 20}]]]}], ["So circle the pair that is 1 apart.", {"k": "gk", "p": [["opt", [["5 + 5", ""], ["5 + 2", ""], ["5 + 6", ""]]]]}]], "write": [{"k": "gk", "p": [["col", ["row", ["t", "3", "r", 28], ["cu", [[3, "r"]]], {"gap": 20}], ["row", ["t", "4", "b", 28], ["cu", [[3, "b"], [1, "y"]]], {"gap": 20}]], ["t", "1 apart", "k", 28]]}, {"k": "gk", "p": [["opt", [["5 + 5", "now"], ["5 + 2", ""], ["5 + 6", ""]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "5", "b", 28], ["cu", [[5, "b"]]], {"gap": 20}]], ["t", "the same", "k", 28]]}, {"k": "gk", "p": [["opt", [["5 + 5", ""], ["5 + 2", "now"], ["5 + 6", ""]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[2, "r"], [3, "y"]]], {"gap": 20}], ["row", ["t", "2", "b", 28], ["cu", [[2, "b"]]], {"gap": 20}]], ["t", "3 apart", "k", 28]]}, {"k": "gk", "p": [["opt", [["5 + 5", ""], ["5 + 2", ""], ["5 + 6", "now"]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "6", "b", 28], ["cu", [[5, "b"], [1, "y"]]], {"gap": 20}]], ["t", "1 apart", "k", 28]]}, {"k": "gk", "p": [["opt", [["5 + 5", ""], ["5 + 2", ""], ["5 + 6", ""]]], ["col", ["row", ["t", "5", "r", 28], ["cu", [[5, "r"]]], {"gap": 20}], ["row", ["t", "6", "b", 28], ["cu", [[5, "b"], [1, "y"]]], {"gap": 20}]]]}]},
+  "ask": "Circle the near double. // {5 + 5|5 + 2|*5 + 6}"
+ },
+ "youdo-9": {
+  "goal": "We decide: is 8 + 9 = 16 true or false?",
+  "steps": [
+   "Double 8 is 8 + 8 = 16.",
+   "9 is 1 more than 8.",
+   "8 + 9 is double 8 and 1 more.",
+   "Count on 1 from 16.",
+   "So 8 + 9 = 17, not 16. Circle False."
+  ],
+  "why": "Sara found double 8 but did not count 1 more.",
+  "say": [
+   "Double 8 is 16.",
+   "1 more is 17.",
+   "Sara is not right."
+  ],
+  "answer": "False. 8 + 9 = 17.",
+  "pic": {"fp": "1w9q4ql", "make": [["Put 8 red counters in a row.", {"k": "own", "marks": [["fill", -20, 54, 578, 136, "w"]], "crop": [-6, -6, 530, 148]}], ["Put 8 yellow counters under them. How many in all?", {"k": "own", "marks": [["fill", 448.4, 54, 79.2, 80, "w"], ["path", "M4.0,4.0 h444.0 v118.0 h-444.0 Z", "b"], ["t", 226.0, 138, "?", "b", 30]], "crop": [-10, -10, 538, 180]}], ["Double 8 is 16. Put 1 more yellow counter.", {"k": "own", "marks": [["path", "M4.0,4.0 h444.0 v118.0 h-444.0 Z", "b"], ["t", 226.0, 138, "16", "b", 30]], "crop": [-10, -10, 538, 180]}], ["Now count all. Is it still 16?", {"k": "own", "marks": [["path", "M4.0,4.0 h444.0 v118.0 h-444.0 Z", "b"], ["t", 226.0, 138, "16", "b", 30], ["t", 478, 138, "1 more", "g", 26]], "crop": [-10, -10, 538, 180]}]], "see": [["Read what Sara says. Point to the 8 red dots and the 9 yellow dots.", [{"k": "own"}, {"k": "gk", "p": [["t", "Sara: 8 + 9 = 16", "k", 30]]}]], ["Match red and yellow. This is double 8. 8 + 8 = ?", {"k": "own", "marks": [["line", 30, 52, 30, 74, "k"], ["line", 86, 52, 86, 74, "k"], ["line", 142, 52, 142, 74, "k"], ["line", 198, 52, 198, 74, "k"], ["line", 254, 52, 254, 74, "k"], ["line", 310, 52, 310, 74, "k"], ["line", 366, 52, 366, 74, "k"], ["line", 422, 52, 422, 74, "k"], ["path", "M4.0,4.0 h444.0 v118.0 h-444.0 Z", "b"], ["t", 226.0, 138, "?", "b", 30]], "crop": [-10, -10, 538, 180]}], ["8 + 8 = 16. Now look at the dot in the ring. It is 1 more.", {"k": "own", "marks": [["line", 30, 52, 30, 74, "k"], ["line", 86, 52, 86, 74, "k"], ["line", 142, 52, 142, 74, "k"], ["line", 198, 52, 198, 74, "k"], ["line", 254, 52, 254, 74, "k"], ["line", 310, 52, 310, 74, "k"], ["line", 366, 52, 366, 74, "k"], ["line", 422, 52, 422, 74, "k"], ["path", "M4.0,4.0 h444.0 v118.0 h-444.0 Z", "b"], ["t", 226.0, 138, "16", "b", 30], ["t", 478, 138, "1 more", "g", 26]], "crop": [-10, -10, 538, 180]}], ["Start at 16. Count on 1. Is it the same as Sara says?", [{"k": "own", "marks": [["path", "M4.0,4.0 h444.0 v118.0 h-444.0 Z", "b"], ["t", 226.0, 138, "16", "b", 30], ["t", 478, 138, "?", "b", 30]], "crop": [-10, -10, 538, 180], "h": 200}, {"k": "gk", "p": [["t", "Sara: 8 + 9 = 16", "k", 30]]}]], ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "Sara: 8 + 9 = 16", "k", 30], ["opt", ["True", "False"]], ["eq", "8 + 9 = [?]", 40]]}]]]},
+  "fill": [
+   "17"
+  ]
  }
 }

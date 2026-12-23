@@ -1,0 +1,434 @@
+{
+ "id": "K_Subtraction_take_away_How_many_left",
+ "module": "k_subtraction_take_away_how_many_left",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(wide=True, prompt=\"9 candies. Lulwa eats 2. Yousef eats 4. Write how many are left.\", svg=rowx(\"sweet\", 9, 6, s=40), work=sub(9), a=\"9 − 6 = 3. 3 candies are left.\", notes=\"ASK: 'How many did Lulwa eat? Yousef? How many were eaten in all?' 2 and 4 make 6. 'Take away 6.' 9 − 6 = 3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 9, &quot;color&quot;: &quot;red&quot;, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [6, &quot;?&quot;], &quot;answer&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem Lulwa and Yousef eat some candies.</p><h4>Teaching point</h4><p>Two parts can be taken away in one story: put them together first.</p><h4>How to do it</h4><ol><li>First there were 9 candies.</li><li>Lulwa eats 2. Yousef eats 4.</li><li>2 and 4 make 6: 6 were taken away.</li><li>Count the candies left: 3. Write 9 − 6 = 3.</li></ol><h4>Teacher words</h4><p>“How many were eaten in all? 2 and 4 make 6.”</p><h4>ELL access</h4><p>Students say: “2 and 4 make 6. / *6 were taken away*. | 9 − 6 = [3]. / [3] candies are left.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 2 and 4 make 6 is written. Student finds 9 − 6.</p><h4>Watch for</h4><p>Writing 9 − 2 = 7 and stopping. Response: “Yousef ate some too. How many were eaten in all?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 9, &quot;color&quot;: &quot;red&quot;, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [6, &quot;?&quot;], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [6, &quot;?&quot;], &quot;answer&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 9 counters. They are the candies.</li><li>Move 2 away for Lulwa.</li><li>Move 4 away for Yousef.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 9, &quot;rows&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Point to the 9 candies on the slide.</li><li>Find the 2 crossed out in the top row for Lulwa.</li><li>Find the 4 crossed out in the bottom row for Yousef.</li><li>Count the candies not crossed out.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;kind&quot;: &quot;candy&quot;, &quot;layout&quot;: &quot;array&quot;, &quot;n&quot;: 9}]\"></div><h5>Teacher words</h5><p>“2 and 4 is 6 eaten. 9 − 6 = 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [2, 4, &quot;?&quot;], &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;plate&quot;, &quot;item&quot;: &quot;candy&quot;, &quot;start&quot;: 9, &quot;change&quot;: 6, &quot;action&quot;: &quot;leave&quot;, &quot;show&quot;: &quot;sentence&quot;, &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9}]\" data-meta=\"{&quot;storymat&quot;: {&quot;name&quot;: &quot;Number story mat&quot;, &quot;why&quot;: &quot;A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 9 \\u2212 6 = 3. 3 candies are left.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [2, 4, &quot;?&quot;], &quot;answer&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many candies are left.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 9, 2 and 4.",
+     "Draw a Take away bar. The whole is 9. 2 and 4 go away. The part that is left is the ? box.",
+     "Step 1: add the 2 parts that go away: 2 + 4 = 6.",
+     "Step 2: take 6 from 9.",
+     "So 9 − 6 = 3. 3 candies are left."
+    ],
+    "why": "The parts that go away make one part. We take it from the whole.",
+    "say": [
+     "Step 1: 2 + 4 = 6.",
+     "Step 2: 9 − 6 = 3.",
+     "3 candies are left."
+    ],
+    "answer": "9 − 6 = 3. 3 candies are left.",
+    "keep": [
+     0,
+     1,
+     2,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "y"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 4 = 6"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "y"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 − 6 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "y"
+          ],
+          [
+           3,
+           "3",
+           "g"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 − 6 = 3"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many candies are left.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "9",
+       "2",
+       "4"
+      ],
+      "q": "Find how many candies are left."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "r"
+         ],
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          3,
+          "?",
+          "o",
+          "d"
+         ]
+        ],
+        "top": "9"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           2,
+           "2",
+           "r"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 4 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "Step 1",
+           "y"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 − _ = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           2,
+           "2",
+           "r"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           3,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 4 = ?",
+        "9 − _ = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Lulwa and Yousef eat some candies.",
+    "ask": "What goes in the boxes?",
+    "right": "9 − 6 = 3. 3 candies are left.",
+    "mistake": "Writes 9 − 2 = 7: forgets Yousef eats 4 more."
+   },
+   "materials": "9 counters"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"10 children on the bus. 6 get off. Write how many are left.\", svg=rowx(\"child\", 10, 6, col=BLU, s=40), work=sub(), a=\"10 − 6 = 4\", notes=\"Act it out: 10 students stand in a hoop (the bus), 6 step out. ASK: 'How many are left on the bus?' 10 − 6 = 4.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10, &quot;color&quot;: &quot;red&quot;, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [6, &quot;?&quot;], &quot;answer&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem 6 children get off the bus.</p><h4>Teaching point</h4><p>A take away story: some leave, so the number gets smaller.</p><h4>How to do it</h4><ol><li>First there were 10 children.</li><li>Then 6 got off: crossed out.</li><li>Count the children left: 4.</li><li>Write 10 − 6 = 4.</li></ol><h4>Teacher words</h4><p>“Did the number get bigger or smaller? They got off, so we take away.”</p><h4>ELL access</h4><p>Students say: “First 10. / Then 6 *got off*. | 10 − 6 = [4].”</p><h4>Tier 2-3 access</h4><p>Smaller: 4 children, 1 gets off first. Then 10 children, 6 get off.</p><h4>Watch for</h4><p>Adding: 10 + 6 = 16. Response: “Did they get on or get off? Off means take away.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10, &quot;color&quot;: &quot;red&quot;, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [6, &quot;?&quot;], &quot;answer&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 10 counters. They are the children on the bus.</li><li>Move 6 counters off the bus.</li><li>Count the counters left on the bus.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [&quot;?&quot;, 6], &quot;kind&quot;: &quot;counter&quot;, &quot;start&quot;: &quot;whole&quot;, &quot;hide&quot;: &quot;part&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the 10 children on the slide.</li><li>Find the 6 crossed out.</li><li>Count the rest.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10, &quot;rows&quot;: 5}]\"></div><h5>Teacher words</h5><p>“10 on the bus, 6 get off, 4 are left: 10 − 6 = 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;bus&quot;, &quot;item&quot;: &quot;child&quot;, &quot;start&quot;: 10, &quot;change&quot;: 6, &quot;action&quot;: &quot;leave&quot;, &quot;show&quot;: &quot;sentence&quot;, &quot;answer&quot;: 4}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [6, &quot;?&quot;], &quot;answer&quot;: 4}]\" data-meta=\"{&quot;storymat&quot;: {&quot;name&quot;: &quot;Number story mat&quot;, &quot;why&quot;: &quot;A scene (pond, bus, tree, beach) where objects join, leave or are compared; the teacher acts out the story and the number sentence builds below.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;correct_when&quot;: &quot;Shows 4 (fingers or the 4 card): 10 \\u2212 6 = 4&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many children are left on the bus.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 10 and 6.",
+     "Draw a Take away bar. The whole is 10. 6 go away. The part that is left is the ? box.",
+     "Take the part from the whole: 10 − 6.",
+     "So 10 − 6 = 4. 4 children are left."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 6 + 4 = 10.",
+    "say": [
+     "A part is missing.",
+     "10 − 6 = 4.",
+     "4 children are left."
+    ],
+    "answer": "10 − 6 = 4. 4 children are left.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "r"
+          ],
+          [
+           4,
+           "4",
+           "g"
+          ]
+         ],
+         "top": "10"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 6 = 4"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many children are left on the bus.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "10",
+       "6"
+      ],
+      "q": "Find how many children are left on the bus."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "r"
+         ],
+         [
+          4,
+          "?",
+          "o",
+          "d"
+         ]
+        ],
+        "top": "10"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "r"
+          ],
+          [
+           4,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "10"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 6 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           6,
+           "6",
+           "r"
+          ],
+          [
+           4,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "10"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 − 6 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "6 children get off the bus.",
+    "ask": "What is the number sentence?",
+    "right": "10 − 6 = 4",
+    "mistake": "Writes 10 + 6 = 16: adds the 6 who get off."
+   },
+   "materials": "10 counters"
+  }
+ ]
+}

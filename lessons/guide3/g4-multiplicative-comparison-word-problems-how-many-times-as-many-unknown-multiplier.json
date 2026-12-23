@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "The book costs less than the game.",
-   "ask": "How much is the book?",
+   "say": "The cap costs less than the watch.",
+   "ask": "How much is the cap?",
    "look_for": {
-    "right": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8.",
-    "mistake": "Writes QR 200: multiplies instead of dividing."
+    "right": "54 = 6 × c. c = 54 ÷ 6 = 9. The cap costs QR 9.",
+    "mistake": "Writes QR 324: multiplies instead of dividing."
    }
   },
   {

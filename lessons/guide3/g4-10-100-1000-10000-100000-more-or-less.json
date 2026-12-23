@@ -184,19 +184,19 @@
   {
    "n": 21,
    "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
-   "ask": "What is 100 less than 2,062?",
+   "ask": "What is 100 less than 5,038?",
    "look_for": {
-    "right": "False. 1,962",
-    "mistake": "Agrees with Faisal: writes 9 hundreds but does not take 1 from the thousands."
+    "right": "False. 4,938",
+    "mistake": "Agrees with Khalid: writes 9 hundreds but does not take 1 from the thousands."
    }
   },
   {
    "n": 22,
    "say": "1,000 lives in the thousands, and 9 thousands and 1 more make 10 thousands.",
-   "ask": "Which number is 1,000 more than 49,500?",
+   "ask": "Which number is 1,000 more than 69,300?",
    "look_for": {
-    "right": "b) 50,500",
-    "mistake": "Picks a) 49,600: adds 100, not 1,000."
+    "right": "c) 70,300",
+    "mistake": "Picks a) 69,400: adds 100, not 1,000."
    }
   },
   {

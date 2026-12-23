@@ -1,0 +1,34 @@
+{
+ "id": "K_Describe_position_above_and_below",
+ "module": "k_describe_position_above_and_below",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw a triangle below the circle.\", svg=draw_space(\"circle\"), a=\"a triangle under the circle\",\n notes=\"Below means lower. Draw the triangle lower than the circle.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we draw below.</p><h4>Teaching point</h4><p>Below means lower than the circle.</p><h4>How to do it</h4><ol><li>Find the circle.</li><li>Go down.</li><li>Draw a triangle.</li></ol><h4>ELL access</h4><p>Students say: “*Below* means / lower than. | I draw a triangle / [below] the circle.”</p><h4>Tier 2-3 access</h4><p>Partly done: a dot is drawn below the circle. Student draws the triangle on the dot.</p><h4>Watch for</h4><p>Drawing it beside the circle. Response: “Below means lower.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a circle tile on the desk.</li><li>Put a triangle tile lower than it.</li><li>Then draw it.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;triangle&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw an arrow down from the circle.</li><li>Draw the triangle at the end of the arrow.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 1, &quot;rows&quot;: 2, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[0, 1, &quot;circle&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“Below means lower. The triangle goes under the circle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;job&quot;: &quot;cell&quot;, &quot;obj&quot;: &quot;triangle&quot;, &quot;base&quot;: &quot;circle&quot;, &quot;word&quot;: &quot;below&quot;, &quot;words&quot;: &quot;Draw a triangle *below* the circle.&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [2], &quot;work&quot;: {&quot;do&quot;: &quot;stack&quot;, &quot;ref&quot;: &quot;circle&quot;, &quot;put&quot;: [[&quot;triangle&quot;, &quot;below&quot;]], &quot;draw&quot;: 1}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a toy to show a triangle below the circle.&quot;, &quot;correct_when&quot;: &quot;Builds it: a triangle under the circle&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;position&quot;, &quot;obj&quot;: &quot;teddy&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where to draw the triangle.",
+    "steps": [
+     "Put your finger on the circle.",
+     "Below means lower down. Go down from the circle.",
+     "So draw the triangle below the circle."
+    ],
+    "why": "Below means lower down than the circle.",
+    "say": [
+     "Below means lower down.",
+     "I draw a triangle",
+     "below the circle."
+    ],
+    "answer": "A triangle under (below) the circle."
+   },
+   "g3": {
+    "say": "Let's draw a triangle below the circle.",
+    "ask": "Can you draw a triangle below the circle?",
+    "right": "a triangle under the circle",
+    "mistake": "Draws it beside the circle."
+   },
+   "materials": "1 circle tile, 1 triangle tile"
+  }
+ ]
+}

@@ -26,6 +26,8 @@
   "addf63847f": "Is it 5 tenths? / *Same amount*, / different names. | I circle [5/10] / and [0.5].",
   "f711e80a42": "All are tenths. / I *compare* the tenths digits. | [2, 4, 7, 9]. / [0.2], [0.4], [0.7], [0.9].",
   "0902da6581": "*10 tenths* / make [1 whole]. | 10 tenths = [1]. / I circle [1].",
-  "5f394ee654": "3 tenths is / 0 ones and *3 tenths*. | [0, point, 3]. / I circle [0.3]."
+  "5f394ee654": "3 tenths is / 0 ones and *3 tenths*. | [0, point, 3]. / I circle [0.3].",
+  "87b66c8326": "*10 tenths* make 1 whole. / I exchange each 10 tenths for 1 one. | 20 tenths = [2], not 0.20. / It is [false].",
+  "79e0a20ced": "0.5 is *halfway*. / I count on or back. | 0.8 is at the [8th] mark. / 0.3 is at the [3rd] mark."
  }
 }

@@ -1,0 +1,242 @@
+{
+ "id": "G1_Add_two_2digit_across_10",
+ "module": "g1_add_two_2digit_across_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Add. Write the answer under the line.\", svg=vcol(\"48\", \"25\", \"+\", heads=\"TO\").replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=\"\",\n a=\"73. 8 + 5 = 13 ones: 1 ten and 3 ones. 4 + 2 + 1 = 7 tens.\",\n notes=\"SAY: 'Tens under tens, ones under ones. Ones first: 8 + 5 = 13. That is 1 ten and 3 ones: write 3 ones, the new ten joins the tens. Tens: 4 + 2 + 1 = 7.' Tests write sums this way.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 48, &quot;b&quot;: 25}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we add 48 + 25 in columns. Tests write sums this way.</p><h4>Teaching point</h4><p>The column is the same exchange: 13 ones is 1 ten and 3 ones, and the new ten is added with the tens.</p><h4>How to do it</h4><ol><li>Tens under tens, ones under ones.</li><li>Ones: 8 + 5 = 13: 1 ten and 3 ones. Write 3.</li><li>Tens: 4 + 2 + 1 new ten = 7. Write 7.</li><li>48 + 25 = 73.</li></ol><h4>Teacher words</h4><p>“Ones first. 13 ones: 1 ten and 3 ones.”</p><h4>Students say</h4><p>“Ones under ones, tens under tens. 13 ones: I exchange. 8 + 5 = 13. 4 + 2 + 1 = 7. 48 + 25 = 73.”</p><h4>ELL access</h4><p>Students say: “*Ones under ones*, / tens under tens. / 13 ones: I exchange. | 8 + 5 = [13]. / 4 + 2 + 1 = [7]. / 48 + 25 = [73].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 8 + 5 = 13 is written, 3 in the ones. Student adds the tens.</p><h4>Watch for</h4><p>Writing 613 (no exchange). Response: “13 ones is 1 ten and 3 ones. Where does the ten go?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 48, &quot;b&quot;: 25}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 48 and 25 with rods and cubes on a tens and ones mat.</li><li>Push the ones together: 13 ones.</li><li>Exchange 10 cubes for 1 rod.</li><li>Count the rods in 10s, then the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 48, &quot;b&quot;: 25, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Sketch 48 and 25 as sticks and dots.</li><li>Circle 10 dots and draw them as 1 new stick.</li><li>Count the tens and the ones.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 5}]\"></div><h5>Teacher words</h5><p>“13 ones is 1 ten and 3 ones. The new ten joins the tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 48, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 48, &quot;b&quot;: 25}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [72, 73, 74], &quot;answer&quot;: 73, &quot;correct_when&quot;: &quot;Shows 73 after the steps: 73. 8 + 5 = 13 ones: 1 ten and 3 ones. 4 + 2 + 1 = 7 tens.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 48, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 48 + 25 = ?",
+    "steps": [
+     "Ones: 8 + 5 = 13.",
+     "13 is 1 ten and 3 ones. Write 3.",
+     "Tens: add 4, 2 and the new ten.",
+     "So 4 + 2 + 1 = 7 tens. 48 + 25 = 73."
+    ],
+    "why": "13 ones make 1 new ten and 3 ones. We add the new ten with the tens.",
+    "say": [
+     "Ones first: 13.",
+     "1 new ten and 3 ones.",
+     "48 + 25 = 73."
+    ],
+    "answer": "48 + 25 = 73.",
+    "pic": {
+     "make": [
+      [
+       "Build 48 and 25 with rods and cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           8,
+           {
+            "lab": "48"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           5,
+           {
+            "lab": "25"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the 8 cubes and 5 cubes on ten frames. Is 1 frame full?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          8,
+          5
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange the 10 cubes in the full frame for 1 rod.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "tf",
+           8,
+           2
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "1 rod"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones first. 8 + 5 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          107,
+          40,
+          56,
+          120
+         ]
+        ]
+       }
+      ],
+      [
+       "8 + 5 = 13. That is 1 ten and 3 ones. Write 3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          107,
+          40,
+          56,
+          120
+         ],
+         [
+          "t",
+          135,
+          197,
+          "3",
+          "b",
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Write the new ten with the tens.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          135,
+          197,
+          "3",
+          "b",
+          42
+         ],
+         [
+          "t",
+          60,
+          54,
+          "1",
+          "r",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Now look at the tens: 4 tens, 2 tens and 1 new ten.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          135,
+          197,
+          "3",
+          "b",
+          42
+         ],
+         [
+          "t",
+          60,
+          54,
+          "1",
+          "r",
+          32
+         ],
+         [
+          "ring",
+          49,
+          40,
+          56,
+          120
+         ]
+        ]
+       }
+      ],
+      [
+       "So add the tens. Write the tens digit under the line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          135,
+          197,
+          "3",
+          "b",
+          42
+         ],
+         [
+          "t",
+          60,
+          54,
+          "1",
+          "r",
+          32
+         ],
+         [
+          "ring",
+          49,
+          167,
+          56,
+          60
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1udkb4u"
+    },
+    "box": [
+     "7"
+    ]
+   },
+   "g3": {
+    "say": "Add the ones first.",
+    "ask": "What is 8 + 5?",
+    "right": "73. 8 + 5 = 13 ones: 1 ten and 3 ones. 4 + 2 + 1 = 7 tens.",
+    "mistake": "Writes 613, not moving the ten."
+   },
+   "materials": "7 base 10 rods, 13 base 10 unit cubes, 1 place value chart"
+  }
+ ]
+}

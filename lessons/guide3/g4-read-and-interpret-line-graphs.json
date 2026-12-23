@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Go up from week 4 to the line, then across to the scale.",
-   "ask": "What height is the line at week 4?",
+   "say": "Go up from week 2 to the line, then across to the scale.",
+   "ask": "What height is the line at week 2?",
    "look_for": {
-    "right": "No. At week 4 it is 70 cm.",
-    "mistake": "Says Yes: reads between week 4 and week 5, where it is 75 cm."
+    "right": "No. At week 2 it is 35 cm.",
+    "mistake": "Says Yes: reads the big line above the point, which is 40 cm."
    }
   },
   {
@@ -222,8 +222,8 @@
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {
-    "right": "a), b) and d)",
-    "mistake": "Circles c): reads the last point as 90 cm, not 85 cm."
+    "right": "a), c) and d)",
+    "mistake": "Circles b): reads week 3 (60 cm), not week 4 (70 cm)."
    }
   }
  ]

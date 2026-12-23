@@ -1,0 +1,1098 @@
+{
+ "id": "G2_Reasoning_with_fractions_of_an_amount",
+ "module": "g2_reasoning_with_fractions_of_an_amount",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"190 riyals are shared equally between 2 children. How much does each child get?\",\n             svg=fbar(2, \"190 riyals\", parts=[None, None], w=420), work=fr(f\"{BOX} riyals\"),\n             a=\"100 ÷ 2 = 50. 90 ÷ 2 = 45. 50 + 45 = 95 riyals.\",\n             notes=\"SAY: “Partition 190: 100 and 90.” “100 ÷ 2 = 50. 90 ÷ 2 = 45. 50 + 45 = 95.” Check: 95 + 95 = 190.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: 95}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 95, &quot;fits&quot;: &quot;190 riyals are shared equally between 2 children. How much does each child get?&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: 95}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 95, &quot;fits&quot;: &quot;190 riyals are shared equally between 2 children. How much does each child get?&quot;}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 2, &quot;b&quot;: 95, &quot;split&quot;: &quot;place&quot;}]\"></div><h4>Introduce</h4><p>In this problem we share 190 riyals into 2 equal parts.</p><h4>Teaching point</h4><p>Partition to halve: 100 ÷ 2 = 50, 90 ÷ 2 = 45, so 95 each.</p><h4>How to do it</h4><ol><li>190 = 100 + 90.</li><li>100 ÷ 2 = 50.</li><li>90 ÷ 2 = 45.</li><li>50 + 45 = 95.</li></ol><h4>ELL access</h4><p>Students say: “I *split* 190 / into 100 and 90. / I halve each part. | 100 ÷ 2 = [50]. / 90 ÷ 2 = [45]. / [50] + [45] = [95] riyals.”</p><h4>Tier 2-3 access</h4><p>Smaller: halve 90 first (45). Then 100, then 190.</p><h4>Watch for</h4><p>Writing 90 (halves only 180). Response: “Halve each part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: 95}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 95, &quot;fits&quot;: &quot;190 riyals are shared equally between 2 children. How much does each child get?&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 2 QR 50 bills and 9 QR 10 bills.</li><li>Exchange 1 QR 10 bill for 2 QR 5 bills.</li><li>Share the bills equally between 2 children.</li><li>Count what one child has.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;money&quot;, &quot;bills&quot;: [50, 50, 10, 10, 10, 10, 10, 10, 10, 10, 10]}]\"></div><h5>Visual</h5><ol><li>Draw a bar of 190 split into 100 and 90.</li><li>Halve each part.</li><li>Add the 2 halves.</li></ol><h5>Teacher words</h5><p>“Split 190 into 100 and 90. Halve each part.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [94, 95, 96], &quot;answer&quot;: 95, &quot;correct_when&quot;: &quot;Shows 95 riyals after the steps: 100 \\u00f7 2 = 50. 90 \\u00f7 2 = 45. 50 + 45 = 95 riyals.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 190, &quot;groups&quot;: 2, &quot;each&quot;: 95}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much each child gets.",
+    "steps": [
+     "Shared equally between 2 is half. Split 190 into 100 and 90.",
+     "Halve the 100: 100 ÷ 2 = 50.",
+     "Halve the 90: 90 ÷ 2 = 45.",
+     "So 50 + 45 = 95. Each child gets 95 riyals."
+    ],
+    "why": "Check: 95 + 95 = 190.",
+    "say": [
+     "Half of 100 is 50.",
+     "Half of 90 is 45.",
+     "Each child gets 95 riyals."
+    ],
+    "answer": "Each child gets 95 riyals.",
+    "pic": {
+     "make": [
+      [
+       "Make QR 190: 1 note of 100 and 9 notes of 10.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n100"
+          ]
+         ],
+         [
+          "mon",
+          [
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Share the QR 100 first. Exchange it for 2 equal notes. 100 ÷ 2 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "mon",
+           [
+            "n100"
+           ]
+          ],
+          [
+           "t",
+           "=",
+           "n",
+           34
+          ],
+          [
+           "mon",
+           [],
+           {
+            "q": 1
+           }
+          ],
+          [
+           "mon",
+           [],
+           {
+            "q": 1
+           }
+          ],
+          {
+           "gap": 14
+          }
+         ],
+         [
+          "mon",
+          [
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "100 ÷ 2 = 50. Give each child QR 50.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "child 1",
+            "n",
+            20
+           ],
+           [
+            "mon",
+            [
+             "n50"
+            ]
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "child 2",
+            "n",
+            20
+           ],
+           [
+            "mon",
+            [
+             "n50"
+            ]
+           ]
+          ],
+          {
+           "gap": 40
+          }
+         ],
+         [
+          "t",
+          "still to share",
+          "n",
+          20
+         ],
+         [
+          "mon",
+          [
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10",
+           "n10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now the 9 tens. Give each child 4 tens. 1 ten is left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "child 1",
+            "n",
+            20
+           ],
+           [
+            "mon",
+            [
+             "n50"
+            ]
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10",
+             "n10"
+            ]
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "child 2",
+            "n",
+            20
+           ],
+           [
+            "mon",
+            [
+             "n50"
+            ]
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10",
+             "n10"
+            ]
+           ]
+          ],
+          {
+           "gap": 40
+          }
+         ],
+         [
+          "t",
+          "still to share",
+          "n",
+          20
+         ],
+         [
+          "mon",
+          [
+           "n10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange the last ten for 2 fives. Share them. How much does each child get?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "child 1",
+            "n",
+            20
+           ],
+           [
+            "mon",
+            [
+             "n50"
+            ]
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10",
+             "n10"
+            ]
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "child 2",
+            "n",
+            20
+           ],
+           [
+            "mon",
+            [
+             "n50"
+            ]
+           ],
+           [
+            "mon",
+            [
+             "n10",
+             "n10",
+             "n10",
+             "n10"
+            ]
+           ]
+          ],
+          {
+           "gap": 40
+          }
+         ],
+         [
+          "t",
+          "still to share",
+          "n",
+          20
+         ],
+         [
+          "mon",
+          [
+           "n5",
+           "n5"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. The bar is 190 riyals. Each part is for 1 child.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          224,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          111,
+          176,
+          "child 1",
+          "n",
+          24
+         ],
+         [
+          "t",
+          321,
+          176,
+          "child 2",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         20,
+         432,
+         172
+        ]
+       }
+      ],
+      [
+       "Split 190 into 100 and 90. First halve the 100. 100 ÷ 2 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           14,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "fill",
+           224,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "t",
+           111,
+           116,
+           "?",
+           "n",
+           30
+          ],
+          [
+           "t",
+           321,
+           116,
+           "?",
+           "n",
+           30
+          ],
+          [
+           "t",
+           111,
+           176,
+           "child 1",
+           "n",
+           24
+          ],
+          [
+           "t",
+           321,
+           176,
+           "child 2",
+           "n",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          20,
+          432,
+          172
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             100,
+             "100",
+             "o"
+            ],
+            [
+             90,
+             "90",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "100 ÷ 2 = 50. Write 50 for each child.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           14,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "fill",
+           224,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "t",
+           111,
+           116,
+           "50",
+           "n",
+           30
+          ],
+          [
+           "t",
+           321,
+           116,
+           "50",
+           "n",
+           30
+          ],
+          [
+           "t",
+           111,
+           176,
+           "child 1",
+           "n",
+           24
+          ],
+          [
+           "t",
+           321,
+           176,
+           "child 2",
+           "n",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          20,
+          432,
+          172
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             100,
+             "100",
+             "o"
+            ],
+            [
+             90,
+             "90",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Now halve the 90. 90 ÷ 2 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           14,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "fill",
+           224,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "t",
+           111,
+           116,
+           "50 + ?",
+           "n",
+           30
+          ],
+          [
+           "t",
+           321,
+           116,
+           "50 + ?",
+           "n",
+           30
+          ],
+          [
+           "t",
+           111,
+           176,
+           "child 1",
+           "n",
+           24
+          ],
+          [
+           "t",
+           321,
+           176,
+           "child 2",
+           "n",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          20,
+          432,
+          172
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             100,
+             "100",
+             "w"
+            ],
+            [
+             90,
+             "90",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "90 ÷ 2 = 45. Write 45 for each child.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           14,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "fill",
+           224,
+           90,
+           194,
+           52,
+           "w"
+          ],
+          [
+           "t",
+           111,
+           116,
+           "50 + 45",
+           "n",
+           30
+          ],
+          [
+           "t",
+           321,
+           116,
+           "50 + 45",
+           "n",
+           30
+          ],
+          [
+           "t",
+           111,
+           176,
+           "child 1",
+           "n",
+           24
+          ],
+          [
+           "t",
+           321,
+           176,
+           "child 2",
+           "n",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          20,
+          432,
+          172
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             100,
+             "100",
+             "w"
+            ],
+            [
+             90,
+             "90",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So add the 2 numbers in one part. Write how much each child gets.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          224,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          111,
+          116,
+          "50 + 45",
+          "n",
+          30
+         ],
+         [
+          "t",
+          321,
+          116,
+          "50 + 45",
+          "n",
+          30
+         ],
+         [
+          "t",
+          111,
+          176,
+          "child 1",
+          "n",
+          24
+         ],
+         [
+          "t",
+          321,
+          176,
+          "child 2",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         20,
+         432,
+         172
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          224,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          111,
+          116,
+          "?",
+          "n",
+          30
+         ],
+         [
+          "t",
+          321,
+          116,
+          "?",
+          "n",
+          30
+         ],
+         [
+          "t",
+          111,
+          176,
+          "child 1",
+          "n",
+          24
+         ],
+         [
+          "t",
+          321,
+          176,
+          "child 2",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         20,
+         432,
+         172
+        ],
+        "h": 170
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "100",
+            "o"
+           ],
+           [
+            90,
+            "90",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          224,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          111,
+          116,
+          "50",
+          "n",
+          30
+         ],
+         [
+          "t",
+          321,
+          116,
+          "50",
+          "n",
+          30
+         ],
+         [
+          "t",
+          111,
+          176,
+          "child 1",
+          "n",
+          24
+         ],
+         [
+          "t",
+          321,
+          176,
+          "child 2",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         20,
+         432,
+         172
+        ],
+        "h": 170
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "100",
+            "o"
+           ],
+           [
+            90,
+            "90",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          224,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          111,
+          116,
+          "50 + 45",
+          "n",
+          30
+         ],
+         [
+          "t",
+          321,
+          116,
+          "50 + 45",
+          "n",
+          30
+         ],
+         [
+          "t",
+          111,
+          176,
+          "child 1",
+          "n",
+          24
+         ],
+         [
+          "t",
+          321,
+          176,
+          "child 2",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         20,
+         432,
+         172
+        ],
+        "h": 170
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            100,
+            "100",
+            "w"
+           ],
+           [
+            90,
+            "90",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "fill",
+          224,
+          90,
+          194,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          111,
+          116,
+          "95",
+          "b",
+          36
+         ],
+         [
+          "t",
+          321,
+          116,
+          "95",
+          "b",
+          36
+         ],
+         [
+          "t",
+          111,
+          176,
+          "child 1",
+          "n",
+          24
+         ],
+         [
+          "t",
+          321,
+          176,
+          "child 2",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         20,
+         432,
+         172
+        ],
+        "h": 210
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "50 + 45 = {b:95}",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "19pjiz1"
+    }
+   },
+   "g3": {
+    "say": "Split 190 into 100 and 90, then halve each part.",
+    "ask": "How much does each child get?",
+    "right": "100 ÷ 2 = 50. 90 ÷ 2 = 45. 50 + 45 = 95 riyals.",
+    "mistake": "Writing 90: halving only 180."
+   },
+   "materials": "2 QR 50 notes, 9 QR 10 notes, 2 QR 5 notes"
+  }
+ ]
+}

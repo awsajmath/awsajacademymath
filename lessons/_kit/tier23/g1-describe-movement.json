@@ -25,6 +25,7 @@
   "170191caee": "Prerequisite first: backwards is the other way. Ask, it faces left, so backwards is? Then count 2.",
   "f0913c079c": "Fewer: do the up move only (3 squares). Then the right move.",
   "6a75f9778f": "Fewer: do the up move only and mark it. Then the 3 squares right.",
-  "adc33ec9a9": "Choice of 2: up or down only. Point to the tip of the arrow."
+  "adc33ec9a9": "Choice of 2: up or down only. Point to the tip of the arrow.",
+  "11ad871033": "Fewer: do the left move only (4 squares). Then the down move."
  }
 }

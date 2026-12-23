@@ -324,5 +324,23 @@
    "Ten is 10."
   ],
   "answer": "The number ten is 10."
+ },
+ "youdo-7": {
+  "goal": "We find: the number Amir misses.",
+  "steps": [
+   "Write Amir's numbers in boxes.",
+   "Count from 12. Put a gold box where 1 number is missing.",
+   "Read up to the gold box: 12, 13, 14, 15. What comes next?",
+   "So the missing number is 16. Circle 16."
+  ],
+  "why": "16 comes between 15 and 17.",
+  "say": [
+   "Every number comes once.",
+   "15, 16, 17.",
+   "Amir misses 16."
+  ],
+  "answer": "The missing number is 16.",
+  "pic": {"fp": "rnhpyu", "first": true, "make": [["Put out Amir's number cards.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}], ["Count from 12. Say each number. Stop when 1 is missing.", "="], ["Make a space where the number is missing.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}]], "see": [["Read Amir's numbers. Amir says 15, then 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"now": [3, 4], "per": 7}]]}], ["Look at the empty box. It is after 15 and before 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}], ["Say the numbers in order. Which number goes in the box?", "="], ["So circle the missing number.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "16", "17", "18"], {"now": 4, "per": 7}], ["opt", ["19", "11", ["16", "now"]], {"per": 3}]]}]},
+  "ask": "Amir counts: 12, 13, 14, 15, 17, 18. What number is missing? Circle it. // {19|11|*16}"
  }
 }

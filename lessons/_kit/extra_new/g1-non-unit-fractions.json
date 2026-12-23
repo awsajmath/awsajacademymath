@@ -1,0 +1,486 @@
+{
+ "id": "G1_Non_unit_fractions",
+ "module": "g1_non_unit_fractions",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the non-unit fractions.\", svg=labeled([circle_parts([120, 120, 120], (0,), r=52), circle_parts([90, 90, 90, 90], (0, 1, 2), r=52),\n rect_parts([1, 1, 1, 1, 1], (0, 1), w=170, h=70)], gap=40),\n a=\"B (3/4) and C (2/5). A is 1/3.\", notes=\"Count the shaded parts. More than 1? A: 1, no. B: 3, yes. C: 2, yes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we find non-unit fractions.</p><h4>Teaching point</h4><p>A non-unit fraction has more than 1 part shaded: B (3 fourths) and C (2 fifths).</p><h4>How to do it</h4><ol><li>A: 1 shaded. No.</li><li>B: 3 shaded. Yes.</li><li>C: 2 shaded. Yes.</li><li>Circle B and C.</li></ol><h4>ELL access</h4><p>Students say: “A *non-unit* fraction / has more than 1 / part shaded. | [B] is 3 fourths. / [C] is 2 fifths. / A is 1 third.” Thumbs up for yes, down for no.</p><h4>Tier 2-3 access</h4><p>Fewer: look at A and B only. Ask, which has more than 1 shaded?</p><h4>Watch for</h4><p>Circling A. Response: “How many parts are shaded?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take printed copies of A, B and C.</li><li>Put a counter on each blue part.</li><li>Find the ones with more than 1 counter.</li></ol><h5>Visual</h5><ol><li>Point to A, B and C on the slide.</li><li>Count the blue parts in each picture.</li><li>Circle the ones with more than 1 blue part.</li></ol><h5>Teacher words</h5><p>“A non-unit fraction has more than 1 part: B and C.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the non-unit fractions.&quot;, &quot;correct_when&quot;: &quot;Points to B (three fourths) and C (two fifths). A is a third.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the non-unit fractions.",
+    "steps": [
+     "A non-unit fraction has more than 1 part shaded.",
+     "A: 1 of 3 parts shaded, 1/3. Unit.",
+     "B: 3 of 4 parts shaded, 3/4. Non-unit.",
+     "C: 2 of 5 parts shaded, 2/5. Non-unit.",
+     "So circle B (3/4) and C (2/5). Do not circle A (1/3)."
+    ],
+    "why": "B and C each have more than 1 part shaded; A has only 1.",
+    "say": [
+     "Non-unit: more than 1 shaded.",
+     "A is one third.",
+     "B is three fourths.",
+     "C is two fifths."
+    ],
+    "answer": "B (3/4) and C (2/5) are non-unit fractions; A is 1/3.",
+    "pic": {
+     "fp": "1ionor1",
+     "make": [
+      [
+       "Build A with a paper strip: 1 third.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          3,
+          "A"
+         ]
+        ]
+       }
+      ],
+      [
+       "Build B: 3 fourths.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          3,
+          "A"
+         ],
+         [
+          3,
+          4,
+          "B"
+         ]
+        ]
+       }
+      ],
+      [
+       "Build C: 2 fifths.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          3,
+          "A"
+         ],
+         [
+          3,
+          4,
+          "B"
+         ],
+         [
+          2,
+          5,
+          "C"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at A, B and C. Which have more than 1 part colored?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          1,
+          3,
+          "A"
+         ],
+         [
+          3,
+          4,
+          "B"
+         ],
+         [
+          2,
+          5,
+          "C"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at A, B and C. Each has equal parts.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the shaded parts in A. Then count all the parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1 -2H117V150H1Z",
+          "r"
+         ],
+         [
+          "t",
+          134,
+          100,
+          "?/?",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -6,
+         494,
+         166
+        ]
+       }
+      ],
+      [
+       "A is 1 third. Now count the shaded parts and all the parts in B.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M153 -2H269V150H153Z",
+          "r"
+         ],
+         [
+          "t",
+          134,
+          100,
+          "1/3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          286,
+          100,
+          "?/?",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -6,
+         494,
+         166
+        ]
+       }
+      ],
+      [
+       "B is 3 fourths. Now count the shaded parts and all the parts in C.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M305 32H489V156H305Z",
+          "r"
+         ],
+         [
+          "t",
+          134,
+          100,
+          "1/3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          286,
+          100,
+          "3/4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          452,
+          136,
+          "?/?",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -6,
+         494,
+         166
+        ]
+       }
+      ],
+      [
+       "C is 2 fifths. A non-unit fraction has more than 1 on top.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          134,
+          100,
+          "1/3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          286,
+          100,
+          "3/4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          452,
+          136,
+          "2/5",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -6,
+         494,
+         166
+        ]
+       }
+      ],
+      [
+       "So circle the non-unit fractions.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          134,
+          100,
+          "1/3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          286,
+          100,
+          "3/4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          452,
+          136,
+          "2/5",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -6,
+         494,
+         166
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own"
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M1 -2H117V150H1Z",
+         "r"
+        ],
+        [
+         "t",
+         134,
+         100,
+         "1/3",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        494,
+        166
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M153 -2H269V150H153Z",
+         "r"
+        ],
+        [
+         "t",
+         134,
+         100,
+         "1/3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         286,
+         100,
+         "3/4",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        494,
+        166
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M305 32H489V156H305Z",
+         "r"
+        ],
+        [
+         "t",
+         134,
+         100,
+         "1/3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         286,
+         100,
+         "3/4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         452,
+         136,
+         "2/5",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        494,
+        166
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M153 -2H269V150H153Z",
+         "b"
+        ],
+        [
+         "path",
+         "M305 32H489V156H305Z",
+         "b"
+        ],
+        [
+         "t",
+         134,
+         100,
+         "1/3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         286,
+         100,
+         "3/4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         452,
+         136,
+         "2/5",
+         "b",
+         28
+        ]
+       ],
+       "crop": [
+        0,
+        -6,
+        494,
+        166
+       ]
+      }
+     ]
+    },
+    "ask": "Circle the non-unit fractions. {A|*B|*C}"
+   },
+   "g3": {
+    "say": "More than 1 on top is non-unit.",
+    "ask": "Which fraction has 1 on top?",
+    "right": "B ( 3/4 ) and C ( 2/5 ). A is 1/3 .",
+    "mistake": "Circles A: counts the 2 white parts, not the shaded part."
+   },
+   "materials": "1 set of printed shapes (A, B, C), 6 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Shade 2/3 of the rectangle.\", svg=W(rect_parts([1, 1, 1], (), w=210, h=90)), a=\"any 2 of the 3 parts shaded\",\n notes=\"3 equal parts: the bottom number. Shade 2 of them: the top number.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3], &quot;shade&quot;: {&quot;3&quot;: 2}}]\"></div><h4>Introduce</h4><p>In this problem we shade 2 thirds.</p><h4>Teaching point</h4><p>The bottom number 3 is the equal parts; the top number 2 is how many to shade.</p><h4>How to do it</h4><ol><li>The rectangle has 3 equal parts.</li><li>Shade 1, 2 parts.</li><li>Say “2 thirds is shaded.”</li></ol><h4>ELL access</h4><p>Students say: “The bottom 3 / is the *equal parts*. / The top 2 is to shade. | I shade [2] / of 3 equal parts. / 2 thirds is shaded.”</p><h4>Tier 2-3 access</h4><p>Smaller: shade 1 third first. Then 2.</p><h4>Watch for</h4><p>Shading 3 parts. Response: “The top number says how many.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper rectangle into 3 equal parts.</li><li>Point to the top number of the fraction.</li><li>Color that many parts.</li></ol><h5>Visual</h5><ol><li>Count the parts on the picture.</li><li>Point to the top number of the fraction.</li><li>Shade that many parts, one at a time.</li></ol><h5>Teacher words</h5><p>“The bottom number 3 is the equal parts. The top number 2 says how many to shade.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use fraction strips to show two thirds of the rectangle.&quot;, &quot;correct_when&quot;: &quot;Builds it: any 2 of the 3 parts shaded&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how to shade 2/3 of the rectangle.",
+    "steps": [
+     "The bottom number 3 is the equal parts.",
+     "Count the equal parts of the rectangle: 3.",
+     "The top number 2 is how many to shade.",
+     "Shade 2 parts: 1, 2.",
+     "So 2 of the 3 equal parts are shaded: 2/3."
+    ],
+    "why": "2/3 means 2 of 3 equal parts, so 2 parts are shaded and 1 is not.",
+    "say": [
+     "The bottom 3 is the equal parts.",
+     "The top 2 is to shade.",
+     "Two thirds is shaded."
+    ],
+    "answer": "Any 2 of the 3 equal parts are shaded."
+   },
+   "g3": {
+    "say": "The top number tells how many to shade.",
+    "ask": "How many parts do we shade?",
+    "right": "any 2 of the 3 parts shaded",
+    "mistake": "Shades 3 parts: uses the bottom number."
+   },
+   "materials": "1 paper rectangle"
+  }
+ ]
+}

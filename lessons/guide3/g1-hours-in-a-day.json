@@ -19,7 +19,7 @@
   {"n": 17, "say": "Take away the sleep and the school hours from 24.", "ask": "What is 11 + 6?", "look_for": {"right": "7 hours", "mistake": "Writes 17, forgetting to take away from 24."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 11 + 6?", "look_for": {"right": "1: 24 hours · 2: 24 · 3: 7 hours", "mistake": "Writes 17 for Lina, forgetting to take away from 24."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "When does a new day start?", "look_for": {"right": "1: 24 hours · 2: b) midnight", "mistake": "Circles a) noon: thinks the new day starts at 12 in the daytime."}},
-  {"n": 20, "say": "Think about the hour hand going round 2 times.", "ask": "How many hours are in a day?", "look_for": {"right": "False. 24 hours.", "mistake": "Agrees with Khadija that a day is 12 hours."}},
+  {"n": 20, "say": "Think about the hour hand going round 2 times.", "ask": "How many hours are from midnight to midnight?", "look_for": {"right": "False. 24 hours.", "mistake": "Agrees with Noor: stops at noon, after 12 hours."}},
   {"n": 21, "say": "Noon and midnight both happen at 12 o'clock.", "ask": "Is noon in the day or at night?", "look_for": {"right": "a) 12 in the day", "mistake": "Circles 12 at night."}},
   {"n": 22, "say": "A clap is very short.", "ask": "Is a clap seconds or hours?", "look_for": {"right": "seconds", "mistake": "Circles minutes: does not see that a clap is very short."}},
   {"n": 23, "say": "Each time happens 2 times a day.", "ask": "Is it night at 2 in the day?", "look_for": {"right": "a) and c)", "mistake": "Circles b) 2 in the day: misses that 2 also comes at night."}},

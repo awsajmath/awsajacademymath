@@ -1,0 +1,296 @@
+{
+ "id": "G5_Solve_problems_with_multiplication",
+ "module": "g5_solve_problems_with_multiplication",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False.\", work=tf_rows(\"48 × 5 = 480 ÷ 2\", \"72 × 99 = 7,200 − 99\", \"4 × 32 = 8 × 16\"),\n a=\"True; False (72 × 99 = 7,200 − 72); True\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;72&quot;, &quot;b&quot;: &quot;99&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check 3 statements.</p><h4>Teaching point</h4><p>× 5 = × 10 then halve: true. 72 × 99 = 7,200 − 72: so the second is false. 4 × 32 = 4 × 2 × 16 = 8 × 16: true.</p><h4>How to do it</h4><ol><li>Check each way.</li><li>Circle True or False.</li></ol><h4>ELL access</h4><p>Students say: “I check each way. / × 5 is / *× 10, then halve*. | [True], [false], [true]. / 72 × 99 = 7,200 − 72.”</p><h4>Tier 2-3 access</h4><p>Fewer: check the first statement only (48 × 10 = 480, then halve). Then the third.</p><h4>Watch for</h4><p>Circling True for the second. Response: “Take away 1 group of 72.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 48, &quot;b&quot;: 5}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 16, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 72, &quot;b&quot;: 99}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Check each with cubes or the column tool: 48 × 5 = 240 and 480 ÷ 2 = 240.</li><li>72 × 99: 7,200 − 72 = 7,128, not 7,200 − 99.</li><li>4 × 32: exchange the array to 8 × 16 = 128.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 16, &quot;showTotal&quot;: true}]\"></div><h5>Visual</h5><ol><li>Draw the 3 bar models side by side.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 48, &quot;b&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Test each one: is it the same amount?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;72&quot;, &quot;b&quot;: &quot;99&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 72, &quot;b&quot;: 99, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;72&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We decide: true or false for each one.",
+    "steps": [
+     "48 × 5: × 5 is × 10, then halve. 480 ÷ 2 = 240. True.",
+     "72 × 99 is 72 × 100 take away 72: 7,200 − 72, not 7,200 − 99. False.",
+     "4 × 32: 32 = 2 × 16, so 4 × 2 × 16 = 8 × 16. True.",
+     "So circle True, then False, then True."
+    ],
+    "why": "99 groups of 72 is 100 groups take away 1 group of 72.",
+    "say": [
+     "48 × 5 is half of 480.",
+     "72 × 99 = 7,200 − 72."
+    ],
+    "answer": "True, False, True.",
+    "ask": "Circle True or False. // 48 × 5 = 480 ÷ 2 {*True|False}, 72 × 99 = 7,200 − 99 {True|*False} // 4 × 32 = 8 × 16 {*True|False}",
+    "pic": {
+     "fp": "14noez4",
+     "first": true,
+     "make": [
+      [
+       "Make 10 strips of 48. Color 5 strips. Is this half of the strips?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "48 × 10 = 480",
+          "n": [
+           10,
+           48,
+           "48",
+           "o"
+          ],
+          "shade": 5,
+          "under": [
+           [
+            0,
+            4,
+            "5 strips"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Think of 100 groups of 72. Take 1 group away. How many groups are left?",
+       {
+        "k": "area",
+        "w": [
+         99,
+         1
+        ],
+        "h": [
+         72
+        ],
+        "cells": [
+         [
+          "? groups",
+          "1 group"
+         ]
+        ],
+        "wl": [
+         "99",
+         "1"
+        ]
+       }
+      ],
+      [
+       "Take 4 rows of 32 squares. Cut them in half.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 32,
+        "as": "sq",
+        "cuts": [
+         16
+        ]
+       }
+      ],
+      [
+       "Put one half under the other half. How many rows? How many in each row?",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 16,
+        "as": "sq",
+        "rcuts": [
+         4
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "48 × 10 = 480. 48 × 5 is 5 of the 10 parts. Is this 480 ÷ 2?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "48 × 10 = 480",
+          "n": [
+           10,
+           48,
+           "48",
+           "o"
+          ],
+          "shade": 5,
+          "under": [
+           [
+            0,
+            4,
+            "48 × 5 = ?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "72 × 100 = 7,200. 72 × 99 has 1 group less. Do we take away 72 or 99?",
+       {
+        "k": "area",
+        "w": [
+         99,
+         1
+        ],
+        "h": [
+         72
+        ],
+        "cells": [
+         [
+          "72 × 99",
+          "72 × 1"
+         ]
+        ],
+        "wl": [
+         "99",
+         "1"
+        ]
+       }
+      ],
+      [
+       "4 rows of 32: cut in half. Move one half under the other.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 32,
+        "as": "sq",
+        "cuts": [
+         16
+        ]
+       }
+      ],
+      [
+       "Now there are 8 rows of 16. Did the number of squares change?",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 16,
+        "as": "sq",
+        "rcuts": [
+         4
+        ]
+       }
+      ],
+      [
+       "So use the pictures. Circle True or False for each sentence.",
+       {
+        "k": "tab",
+        "head": [
+         "sentence",
+         "True or False?"
+        ],
+        "rows": [
+         [
+          "48 × 5 = 480 ÷ 2",
+          "?"
+         ],
+         [
+          "72 × 99 = 7,200 − 99",
+          "?"
+         ],
+         [
+          "4 × 32 = 8 × 16",
+          "?"
+         ]
+        ],
+        "first": true
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "48 × 10 = 480",
+         "n": [
+          10,
+          48,
+          "48",
+          "o"
+         ],
+         "shade": 5,
+         "under": [
+          [
+           0,
+           4,
+           "240"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "area",
+        "w": [
+         99,
+         1
+        ],
+        "h": [
+         72
+        ],
+        "cells": [
+         [
+          "72 × 99",
+          "72 × 1"
+         ]
+        ],
+        "wl": [
+         "99",
+         "1"
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "72 × 99 = 7,200 − 72"
+        ],
+        "size": 32
+       }
+      ],
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 16,
+       "as": "sq",
+       "rcuts": [
+        4
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "sentence",
+        "True or False?"
+       ],
+       "rows": [
+        [
+         "48 × 5 = 480 ÷ 2",
+         "True"
+        ],
+        [
+         "72 × 99 = 7,200 − 99",
+         "False"
+        ],
+        [
+         "4 × 32 = 8 × 16",
+         "True"
+        ]
+       ],
+       "first": true
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Check each one with a quick way.",
+    "ask": "Is 72 × 99 the same as 7,200 − 99?",
+    "right": "True; False (72 × 99 = 7,200 − 72); True",
+    "mistake": "Saying True for 72 × 99 = 7,200 − 99."
+   },
+   "materials": "128 linking cubes"
+  }
+ ]
+}

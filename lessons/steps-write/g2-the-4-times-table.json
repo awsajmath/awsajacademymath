@@ -545,5 +545,42 @@
   ],
   "answer": "4 × 7 = 28 and 28 ÷ 4 = 7.",
   "keep": [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "top": "7 in each row", "side": "4"}, {"k": "line", "lo": 0, "hi": 28, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"]]}, [{"k": "grp", "n": 4, "each": 7, "names": ["row 1", "row 2", "row 3", "row 4"], "h": 210}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}], [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "h": 210}, {"k": "eq", "rows": ["4 × 7 = 28", "28 ÷ 4 = 7"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 12 × 4 by doubling.",
+  "steps": [
+   "Find 12 × 2: 12 + 12 = 24.",
+   "The 4s are double the 2s.",
+   "Double 24 is 48.",
+   "So 12 × 2 = 24 and 12 × 4 = 48."
+  ],
+  "why": "12 × 4 is double 12 × 2: 24 doubled is 48.",
+  "say": [
+   "× 4 is double × 2.",
+   "12 × 2 = 24.",
+   "Double 24 is 48.",
+   "12 × 4 = 48."
+  ],
+  "answer": "12 × 2 = 24 and 12 × 4 = 48."
+ },
+ "youdo-9": {
+  "goal": "We find: 4 facts for the array.",
+  "steps": [
+   "The array has 4 rows of 9.",
+   "Count in 9s, 4 times: 9, 18, 27, 36. 4 × 9 = 36.",
+   "Read the columns: 9 columns of 4. 9 × 4 = 36.",
+   "36 in groups of 4 makes 9 groups. 36 ÷ 4 = 9.",
+   "36 in groups of 9 makes 4 groups. 36 ÷ 9 = 4.",
+   "So 4 × 9 = 36, 9 × 4 = 36, 36 ÷ 4 = 9, 36 ÷ 9 = 4."
+  ],
+  "why": "All 4 facts use the same 36 counters: 4 rows of 9.",
+  "say": [
+   "4 × 9 and 9 × 4 make 36.",
+   "36 ÷ 4 = 9.",
+   "36 ÷ 9 = 4."
+  ],
+  "answer": "2 facts with × and 2 with ÷.",
+  "pic": {"fp": "gf1wcl", "first": true, "make": [["Build the array: 4 rows with 9 counters in each row.", {"k": "arr", "r": 4, "c": 9, "as": "dot"}], ["Slide the columns apart. Count them in 4s. How many counters?", [{"k": "arr", "r": 4, "c": 9, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "eq", "rows": ["9 groups of 4 = ?"]}]], ["There are 36 counters.", [{"k": "arr", "r": 4, "c": 9, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "eq", "rows": ["9 groups of 4 = 36"]}]], ["Push them together. Now slide the rows apart. How many groups of 9 are there?", [{"k": "arr", "r": 4, "c": 9, "as": "dot", "rcuts": [1, 2, 3]}, {"k": "eq", "rows": ["36 ÷ 9 = ?"]}]]], "see": [["Look at the array. There are 4 rows. Each row has 9 counters.", {"k": "own", "marks": [["path", "M3,3 H289 V33 H3 Z", "n"]], "crop": [-6, -6, 304, 174]}], ["Read the rows: 4 groups of 9. This is a × fact.", [{"k": "own", "marks": [["path", "M3,3 H289 V33 H3 Z", "n"], ["path", "M3,35 H289 V65 H3 Z", "n"], ["path", "M3,67 H289 V97 H3 Z", "n"], ["path", "M3,99 H289 V129 H3 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["4 × 9 = ?"]}]], ["Read the columns: 9 groups of 4. This is another × fact.", [{"k": "own", "marks": [["path", "M3,3 H33 V129 H3 Z", "n"], ["path", "M35,3 H65 V129 H35 Z", "n"], ["path", "M67,3 H97 V129 H67 Z", "n"], ["path", "M99,3 H129 V129 H99 Z", "n"], ["path", "M131,3 H161 V129 H131 Z", "n"], ["path", "M163,3 H193 V129 H163 Z", "n"], ["path", "M195,3 H225 V129 H195 Z", "n"], ["path", "M227,3 H257 V129 H227 Z", "n"], ["path", "M259,3 H289 V129 H259 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["9 × 4 = ?"]}]], ["Start with 36. Make groups of 4. How many groups are there?", [{"k": "own", "marks": [["path", "M3,3 H33 V129 H3 Z", "n"], ["path", "M35,3 H65 V129 H35 Z", "n"], ["path", "M67,3 H97 V129 H67 Z", "n"], ["path", "M99,3 H129 V129 H99 Z", "n"], ["path", "M131,3 H161 V129 H131 Z", "n"], ["path", "M163,3 H193 V129 H163 Z", "n"], ["path", "M195,3 H225 V129 H195 Z", "n"], ["path", "M227,3 H257 V129 H227 Z", "n"], ["path", "M259,3 H289 V129 H259 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["36 ÷ 4 = ?"]}]], ["So make groups of 9 too. Then write all 4 facts.", [{"k": "own", "marks": [["path", "M3,3 H289 V33 H3 Z", "n"], ["path", "M3,35 H289 V65 H3 Z", "n"], ["path", "M3,67 H289 V97 H3 Z", "n"], ["path", "M3,99 H289 V129 H3 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["36 ÷ 9 = ?"]}]]], "write": [{"k": "own", "marks": [["path", "M3,3 H289 V33 H3 Z", "n"], ["path", "M3,35 H289 V65 H3 Z", "n"], ["path", "M3,67 H289 V97 H3 Z", "n"], ["path", "M3,99 H289 V129 H3 Z", "n"]], "crop": [-6, -6, 356, 142]}, [{"k": "own", "marks": [["path", "M3,3 H289 V33 H3 Z", "n"], ["path", "M3,35 H289 V65 H3 Z", "n"], ["path", "M3,67 H289 V97 H3 Z", "n"], ["path", "M3,99 H289 V129 H3 Z", "n"], ["t", 324, 25, "9", "b", 24], ["t", 324, 57, "18", "b", 24], ["t", 324, 89, "27", "b", 24], ["t", 324, 121, "36", "b", 24]], "crop": [-6, -6, 356, 142], "h": 190}, {"k": "eq", "rows": ["4 × 9 = ?"]}], [{"k": "own", "marks": [["path", "M3,3 H33 V129 H3 Z", "n"], ["path", "M35,3 H65 V129 H35 Z", "n"], ["path", "M67,3 H97 V129 H67 Z", "n"], ["path", "M99,3 H129 V129 H99 Z", "n"], ["path", "M131,3 H161 V129 H131 Z", "n"], ["path", "M163,3 H193 V129 H163 Z", "n"], ["path", "M195,3 H225 V129 H195 Z", "n"], ["path", "M227,3 H257 V129 H227 Z", "n"], ["path", "M259,3 H289 V129 H259 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["9 × 4 = ?"]}], [{"k": "own", "marks": [["path", "M3,3 H33 V129 H3 Z", "n"], ["path", "M35,3 H65 V129 H35 Z", "n"], ["path", "M67,3 H97 V129 H67 Z", "n"], ["path", "M99,3 H129 V129 H99 Z", "n"], ["path", "M131,3 H161 V129 H131 Z", "n"], ["path", "M163,3 H193 V129 H163 Z", "n"], ["path", "M195,3 H225 V129 H195 Z", "n"], ["path", "M227,3 H257 V129 H227 Z", "n"], ["path", "M259,3 H289 V129 H259 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["36 ÷ 4 = ?"]}], [{"k": "own", "marks": [["path", "M3,3 H289 V33 H3 Z", "n"], ["path", "M3,35 H289 V65 H3 Z", "n"], ["path", "M3,67 H289 V97 H3 Z", "n"], ["path", "M3,99 H289 V129 H3 Z", "n"]], "crop": [-6, -6, 304, 142], "h": 190}, {"k": "eq", "rows": ["36 ÷ 9 = ?"]}], [{"k": "own", "marks": [], "crop": [-6, -6, 304, 142], "h": 170}, {"k": "cards", "items": ["4 × 9 = 36", "9 × 4 = 36", "36 ÷ 4 = 9", "36 ÷ 9 = 4"], "w": 2}]]},
+  "ask": "Here is an array. Write 4 facts. // [4] × [9] = [36] , [9] × [4] = [36] , [36] ÷ [4] = [9] , [36] ÷ [9] = [4]"
  }
 }

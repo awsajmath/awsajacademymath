@@ -1,0 +1,36 @@
+{
+ "id": "G1_Multiplication_sentences",
+ "module": "g1_multiplication_sentences",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Write the multiplication.\", svg=plates(7, 1, r=20, per_row=4), work=MULT, a=\"7 × 1 = 7\",\n notes=\"ASK: 'How many in each group? Just 1.' SAY: '7 groups of 1 is 7.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 1, &quot;total&quot;: 7}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 1, &quot;total&quot;: 7}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 1}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 1, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem each group has 1.</p><h4>Teaching point</h4><p>Groups of 1: the total is the number of groups.</p><h4>How to do it</h4><ol><li>Count the groups: 7.</li><li>1 in each.</li><li>Write 7 × 1 = 7.</li></ol><h4>Teacher words</h4><p>“7 groups of 1.”</p><h4>Students say</h4><p>“Groups of 1: the total is the number of groups. 7 groups of 1. 7 × 1 = 7.”</p><h4>ELL access</h4><p>Students say: “Groups of *1*: / the total / is the number of groups. | 7 groups of 1. / 7 × 1 = [7].” Choral count the plates.</p><h4>Tier 2-3 access</h4><p>Smaller: 3 plates of 1 first (3 × 1 = 3). Then 7.</p><h4>Watch for</h4><p>Writing 8. Response: “Count the plates again.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 1, &quot;total&quot;: 7}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 1, &quot;+1&quot;], [1, 2, &quot;+1&quot;], [2, 3, &quot;+1&quot;], [3, 4, &quot;+1&quot;], [4, 5, &quot;+1&quot;], [5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out a plate for each plate on the slide.</li><li>Put counters on each plate to match the slide.</li><li>Count the counters on 1 plate.</li><li>Skip count, 1 plate at a time.</li></ol><h5>Visual</h5><ol><li>Count the plates on the slide.</li><li>Count the counters on 1 plate.</li><li>Jump on a number line, 1 jump for each plate.</li></ol><h5>Teacher words</h5><p>“7 groups of 1 is 7. The total is the number of groups.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;9 \\u00d7 ___ = ...&quot;, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;9 \\u00d7 1 = ___.&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 7, 1 and 7 (or holds up the cards): 7 \\u00d7 1 = 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 1, &quot;total&quot;: 7}, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the multiplication for the groups.",
+    "steps": [
+     "Count the groups: 7.",
+     "Count in 1 group: 1.",
+     "Count in 1s: 1, 2, 3, 4, 5, 6, 7.",
+     "So 7 groups of 1: 7 × 1 = 7."
+    ],
+    "why": "The first number is the groups, the second is how many in each.",
+    "say": [
+     "7 groups.",
+     "1 in each.",
+     "7 × 1 = 7."
+    ],
+    "answer": "7 × 1 = 7.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+   },
+   "g3": {
+    "say": "Count the groups, then count how many in each.",
+    "ask": "How many are in each group?",
+    "right": "7 × 1 = 7",
+    "mistake": "Writes 1 × 7 = 7: puts the number in each group first."
+   },
+   "materials": "7 counters, 7 plates"
+  }
+ ]
+}

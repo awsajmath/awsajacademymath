@@ -1,0 +1,872 @@
+{
+ "id": "G4_Understand_percentages",
+ "module": "g4_understand_percentages",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Which bars show 50%? Circle the answer.\", svg=svg.stack(pbar(5, parts=8, lab=None, w=520, h=48), pbar(2, parts=4, lab=None, w=520, h=48),\n                                                                     pbar(3, parts=6, lab=None, w=520, h=48), gap=18),\n             work=mc([\"the top bar\", \"the middle bar\", \"the middle and bottom bars\", \"the bottom bar\"]),\n             a=\"c) the middle and bottom bars (2 of 4 parts and 3 of 6 parts are both half).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we find 50%.</p><h4>Teaching point</h4><p>50% is half. 2 of 4 parts and 3 of 6 parts are both half; 5 of 8 parts is more than half.</p><h4>How to do it</h4><p>1. Is half the bar shaded? 2. Check each bar.</p><h4>ELL access</h4><p>Students say: “*50%* is half. | 2 of 4 parts is half. / 3 of 6 parts is half. / I circle [c].” Read each choice aloud.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show the top bar and the middle bar. Ask, is half shaded?</p><h4>Watch for</h4><p>Circling only the middle bar. Response: “Check every bar: is half shaded?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold 3 same-size paper strips: into 8, 4 and 6 parts.</li><li>Shade 5 eighths, 2 fourths, 3 sixths. Lay them on top of each other.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 2}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Draw a line at the middle of each bar. Which bars are shaded to the line?</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div><h5>Teacher words</h5><p>“50% is half.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 4, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;2/4&quot;}]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 2, 4, 6], &quot;shade&quot;: {&quot;6&quot;: 3}}]\"></div>",
+   "steps": {
+    "goal": "We decide: which bars show 50%?",
+    "steps": [
+     "50% is half of the bar.",
+     "Top: 5 of 8 parts shaded. More than half. No.",
+     "Middle: 2 of 4 parts shaded. Half. Yes.",
+     "Bottom: 3 of 6 parts shaded. Half. Yes.",
+     "So circle c) the middle and bottom bars."
+    ],
+    "why": "2 of 4 parts and 3 of 6 parts are both half.",
+    "say": [
+     "50% is half.",
+     "Check each bar."
+    ],
+    "answer": "c) The middle and bottom bars show 50%.",
+    "note": "The bars are only in the picture; they are taken from the guide and key.",
+    "pic": {
+     "fp": "6mzova",
+     "make": [
+      [
+       "Take a paper strip. The whole strip is 100%. Fold it in 2 equal parts. 1 part is 50%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "strip",
+          "parts": [
+           [
+            10,
+            "50%",
+            "w"
+           ],
+           [
+            10,
+            "50%",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take a strip of the same length. Fold it into 8 equal parts. Color 5. Does the color stop at 50%?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "50%",
+          "parts": [
+           [
+            10,
+            "50%",
+            "w"
+           ],
+           [
+            10,
+            "50%",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "top",
+          "parts": [
+           [
+            2.5,
+            "",
+            "o"
+           ],
+           [
+            2.5,
+            "",
+            "o"
+           ],
+           [
+            2.5,
+            "",
+            "o"
+           ],
+           [
+            2.5,
+            "",
+            "o"
+           ],
+           [
+            2.5,
+            "",
+            "o"
+           ],
+           [
+            2.5,
+            "",
+            "w"
+           ],
+           [
+            2.5,
+            "",
+            "w"
+           ],
+           [
+            2.5,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take the next strip. Fold it into 4 equal parts. Color 2. Does the color stop at 50%?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "50%",
+          "parts": [
+           [
+            10,
+            "50%",
+            "w"
+           ],
+           [
+            10,
+            "50%",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "middle",
+          "parts": [
+           [
+            5.0,
+            "",
+            "o"
+           ],
+           [
+            5.0,
+            "",
+            "o"
+           ],
+           [
+            5.0,
+            "",
+            "w"
+           ],
+           [
+            5.0,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take the last strip. Fold it into 6 equal parts. Color 3. Does the color stop at 50%?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "50%",
+          "parts": [
+           [
+            10,
+            "50%",
+            "w"
+           ],
+           [
+            10,
+            "50%",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "bottom",
+          "parts": [
+           [
+            3.3333333333333335,
+            "",
+            "o"
+           ],
+           [
+            3.3333333333333335,
+            "",
+            "o"
+           ],
+           [
+            3.3333333333333335,
+            "",
+            "o"
+           ],
+           [
+            3.3333333333333335,
+            "",
+            "w"
+           ],
+           [
+            3.3333333333333335,
+            "",
+            "w"
+           ],
+           [
+            3.3333333333333335,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 3 bars. They are the same length. The blue parts are shaded.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -46,
+          32,
+          "top",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          114,
+          "middle",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          196,
+          "bottom",
+          "b",
+          22
+         ]
+        ],
+        "crop": [
+         -90,
+         -12,
+         618,
+         252
+        ]
+       }
+      ],
+      [
+       "The whole bar is 100%. Draw a line at half of each bar. 100 ÷ 2 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -46,
+          32,
+          "top",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          114,
+          "middle",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          196,
+          "bottom",
+          "b",
+          22
+         ],
+         [
+          "line",
+          260,
+          -8,
+          260,
+          236,
+          "r"
+         ],
+         [
+          "t",
+          260,
+          250,
+          "?",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -90,
+         -12,
+         618,
+         280
+        ]
+       }
+      ],
+      [
+       "100 ÷ 2 = 50. Half is 50%. Look at the top bar. Does the blue stop at the line?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -46,
+          32,
+          "top",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          114,
+          "middle",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          196,
+          "bottom",
+          "b",
+          22
+         ],
+         [
+          "line",
+          260,
+          -8,
+          260,
+          236,
+          "r"
+         ],
+         [
+          "t",
+          260,
+          250,
+          "50%",
+          "r",
+          24
+         ],
+         [
+          "path",
+          "M2,2 h516 v60 h-516 Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -90,
+         -12,
+         618,
+         280
+        ]
+       }
+      ],
+      [
+       "Look at the middle bar. Does the blue stop at the line?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -46,
+          32,
+          "top",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          114,
+          "middle",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          196,
+          "bottom",
+          "b",
+          22
+         ],
+         [
+          "line",
+          260,
+          -8,
+          260,
+          236,
+          "r"
+         ],
+         [
+          "t",
+          260,
+          250,
+          "50%",
+          "r",
+          24
+         ],
+         [
+          "path",
+          "M2,84 h516 v60 h-516 Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -90,
+         -12,
+         618,
+         280
+        ]
+       }
+      ],
+      [
+       "Look at the bottom bar. Does the blue stop at the line?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -46,
+          32,
+          "top",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          114,
+          "middle",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          196,
+          "bottom",
+          "b",
+          22
+         ],
+         [
+          "line",
+          260,
+          -8,
+          260,
+          236,
+          "r"
+         ],
+         [
+          "t",
+          260,
+          250,
+          "50%",
+          "r",
+          24
+         ],
+         [
+          "path",
+          "M2,166 h516 v60 h-516 Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -90,
+         -12,
+         618,
+         280
+        ]
+       }
+      ],
+      [
+       "So circle the answer that names every bar with half shaded.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           -46,
+           32,
+           "top",
+           "b",
+           22
+          ],
+          [
+           "t",
+           -46,
+           114,
+           "middle",
+           "b",
+           22
+          ],
+          [
+           "t",
+           -46,
+           196,
+           "bottom",
+           "b",
+           22
+          ],
+          [
+           "line",
+           260,
+           -8,
+           260,
+           236,
+           "r"
+          ],
+          [
+           "t",
+           260,
+           250,
+           "50%",
+           "r",
+           24
+          ]
+         ],
+         "crop": [
+          -90,
+          -12,
+          618,
+          280
+         ],
+         "h": 250
+        },
+        {
+         "k": "cards",
+         "items": [
+          "a) top",
+          "b) middle",
+          "c) middle and bottom",
+          "d) bottom"
+         ],
+         "w": 2
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         -46,
+         32,
+         "top",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         114,
+         "middle",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         196,
+         "bottom",
+         "b",
+         22
+        ],
+        [
+         "line",
+         260,
+         -8,
+         260,
+         236,
+         "r"
+        ],
+        [
+         "t",
+         260,
+         250,
+         "50%",
+         "r",
+         24
+        ]
+       ],
+       "crop": [
+        -90,
+        -12,
+        618,
+        280
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         -46,
+         32,
+         "top",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         114,
+         "middle",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         196,
+         "bottom",
+         "b",
+         22
+        ],
+        [
+         "line",
+         260,
+         -8,
+         260,
+         236,
+         "r"
+        ],
+        [
+         "t",
+         260,
+         250,
+         "50%",
+         "r",
+         24
+        ],
+        [
+         "path",
+         "M2,2 h516 v60 h-516 Z",
+         "r"
+        ]
+       ],
+       "crop": [
+        -90,
+        -12,
+        618,
+        280
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         -46,
+         32,
+         "top",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         114,
+         "middle",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         196,
+         "bottom",
+         "b",
+         22
+        ],
+        [
+         "line",
+         260,
+         -8,
+         260,
+         236,
+         "r"
+        ],
+        [
+         "t",
+         260,
+         250,
+         "50%",
+         "r",
+         24
+        ],
+        [
+         "path",
+         "M2,84 h516 v60 h-516 Z",
+         "r"
+        ]
+       ],
+       "crop": [
+        -90,
+        -12,
+        618,
+        280
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         -46,
+         32,
+         "top",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         114,
+         "middle",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -46,
+         196,
+         "bottom",
+         "b",
+         22
+        ],
+        [
+         "line",
+         260,
+         -8,
+         260,
+         236,
+         "r"
+        ],
+        [
+         "t",
+         260,
+         250,
+         "50%",
+         "r",
+         24
+        ],
+        [
+         "path",
+         "M2,166 h516 v60 h-516 Z",
+         "r"
+        ]
+       ],
+       "crop": [
+        -90,
+        -12,
+        618,
+        280
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -46,
+          32,
+          "top",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          114,
+          "middle",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -46,
+          196,
+          "bottom",
+          "b",
+          22
+         ],
+         [
+          "line",
+          260,
+          -8,
+          260,
+          236,
+          "r"
+         ],
+         [
+          "t",
+          260,
+          250,
+          "50%",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -90,
+         -12,
+         618,
+         280
+        ],
+        "h": 250
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "a) top",
+           "b) middle",
+           [
+            "c) middle and bottom",
+            "now"
+           ],
+           "d) bottom"
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Which bars show 50%? Circle the answer. // {a) the top bar|b) the middle bar|*c) the middle and bottom bars|d) the bottom bar}"
+   },
+   "g3": {
+    "say": "Check every bar to see if half is shaded.",
+    "ask": "Which bars show 50%?",
+    "right": "c) the middle and bottom bars",
+    "mistake": "Circles only the middle bar: does not see that 3 of 6 parts is also half."
+   },
+   "materials": "3 paper strips"
+  }
+ ]
+}

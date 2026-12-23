@@ -1,0 +1,233 @@
+{
+ "id": "G3_Multiply_and_divide_by_7",
+ "module": "g3_multiply_and_divide_by_7",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says: “7 × 8 = 5 × 8 + 2 = 42.” Circle True or False.\", work=TF, a=\"False. 5 × 8 + 2 × 8 = 40 + 16 = 56.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 7, &quot;split&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef.</p><h4>Teaching point</h4><p>Yousef added 2, not 2 × 8. 40 + 16 = 56. False.</p><h4>How to do it</h4><ol><li>5 × 8 = 40.</li><li>2 × 8 = 16.</li><li>56.</li></ol><h4>ELL access</h4><p>Students say: “I multiply *both* parts. / 2 × 8 is 16, not 2. | 40 + 16 = [56]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 2 × 8 = 16 alone. Then ask, did Yousef add 2 or 16?</p><h4>Watch for</h4><p>Circling True. Response: “2 columns of 8 is how many?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 7, &quot;split&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 8 rows of 7 counters: 5 red and 2 blue in each row.</li><li>Count the red counters.</li><li>Count the blue counters.</li><li>Compare red plus blue with 42.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 7, &quot;split&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Draw 8 rows of 7 dots.</li><li>Draw a line after 5 dots in each row.</li><li>Find each part.</li><li>Compare the sum with 42.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 7, &quot;split&quot;: 5}]\"></div><h5>Teacher words</h5><p>“7 is 5 and 2. So 8 sevens is 8 fives and 8 twos.”</p><h5>More ideas</h5><p>Count the red in 5s, then the blue in 2s.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 7, &quot;split&quot;: 5, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 7, &quot;ask&quot;: [8]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [8, 7]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 7 × 8 = 5 × 8 + 2 = 42 true or false?",
+    "steps": [
+     "Split 7 into 5 + 2. Both parts are groups of 8.",
+     "5 × 8 = 40.",
+     "Yousef added only 2. We need 2 groups of 8: 2 × 8 = 16.",
+     "Add the parts: 40 + 16 = 56.",
+     "So circle False. 7 × 8 = 56, not 42."
+    ],
+    "why": "Yousef added 2, not 2 eights. 5 × 8 + 2 × 8 = 40 + 16 = 56.",
+    "say": [
+     "5 × 8 = 40.",
+     "2 × 8 = 16.",
+     "40 + 16 = 56.",
+     "It is false."
+    ],
+    "answer": "False. 7 × 8 = 40 + 16 = 56, not 42.",
+    "ask": "Yousef says: “7 × 8 = 5 × 8 + 2 = 42.” Circle True or False. {True|*False}",
+    "pic": {
+     "fp": "1d0g8h4",
+     "first": true,
+     "make": [
+      [
+       "Make 7 rows of 8 counters.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot"
+       }
+      ],
+      [
+       "Move 2 rows down. Now there are 5 rows of 8 and 2 rows of 8.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "rcuts": [
+         5
+        ]
+       }
+      ],
+      [
+       "Look at the 2 rows. How many counters are in them? Is it 2?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 8,
+        "as": "dot"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 7 rows of 8. This is 7 × 8.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "side": "7"
+       }
+      ],
+      [
+       "Split it: 5 rows and 2 rows. First find 5 × 8.",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "rcuts": [
+          5
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 × 8 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Now find the 2 rows. Yousef wrote + 2. Is that right?",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "rcuts": [
+          5
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2 × 8 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So add the 2 parts. Is the total 42? Circle True or False.",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "dot",
+         "rcuts": [
+          5
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 × 8 + 2 × 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "rcuts": [
+         5
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 × 8 = 5 × 8 + 2 × 8"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "rcuts": [
+         5
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 8 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "rcuts": [
+         5
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2 × 8 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "rcuts": [
+         5
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "40 + 16 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot",
+        "rcuts": [
+         5
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 × 8 = 56"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Yousef says 7 × 8 = 5 × 8 + 2 = 42.",
+    "ask": "Is Yousef right?",
+    "right": "False: 5 × 8 + 2 × 8 = 40 + 16 = 56.",
+    "mistake": "Circles True: adds 2, not 2 × 8."
+   },
+   "materials": "56 counters (40 red, 16 blue)"
+  }
+ ]
+}

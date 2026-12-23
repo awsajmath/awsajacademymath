@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Let's count how many hundredths are in 0.6.",
-   "ask": "Is Laith right?",
+   "say": "Let's count how many hundredths are in 0.8.",
+   "ask": "Is Hamad right?",
    "look_for": {
-    "right": "No. 0.6 = 6 tenths = 60 hundredths = 60%.",
-    "mistake": "Agrees with Laith: writes 6%."
+    "right": "No. 0.8 = 8 tenths = 80 hundredths = 80%.",
+    "mistake": "Agrees with Hamad: writes 8%."
    }
   },
   {
@@ -195,8 +195,8 @@
    "say": "Change each decimal to a percent first.",
    "ask": "Which sign goes in each box?",
    "look_for": {
-    "right": "0.34 < 87% (34%). 0.24 < 42% (24%). 60% = 0.6.",
-    "mistake": "Compares 0.24 and 42% as 24 and 0.42."
+    "right": "0.72 > 58% (72%). 0.36 < 63% (36%). 70% = 0.7.",
+    "mistake": "Writes 0.36 > 63%: looks at the digits and does not change 0.36 to 36%."
    }
   },
   {

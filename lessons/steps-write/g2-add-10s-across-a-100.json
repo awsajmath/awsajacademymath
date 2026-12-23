@@ -458,5 +458,23 @@
    ]
   },
   "fill": ["30"]
+ },
+ "youdo-8": {
+  "goal": "We find: 683 + 40, and if Hamad is always correct.",
+  "steps": [
+   "40 is 4 tens. 8 tens + 4 tens = 12 tens.",
+   "Exchange 10 tens for 1 hundred.",
+   "Now 7 hundreds, 2 tens and 3 ones.",
+   "The hundreds changed too, so Hamad is not always correct.",
+   "So 683 + 40 = 723. Circle No."
+  ],
+  "why": "12 tens is 1 hundred and 2 tens, so the hundreds digit changes too.",
+  "say": [
+   "12 tens: I exchange 10 tens.",
+   "The hundreds change.",
+   "683 + 40 = 723."
+  ],
+  "answer": "723. No, Hamad is not always correct.",
+  "ask": "Hamad says: “When I add 4 tens, only the tens digit changes.” // 1. Find 683 + 40 = [723]   2. Is Hamad always correct? {Yes|*No}"
  }
 }

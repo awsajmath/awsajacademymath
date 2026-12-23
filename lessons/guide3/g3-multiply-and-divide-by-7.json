@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we solve a 2-step problem.", "ask": "How many players are left?", "look_for": {"right": "42; 42 − 10 = 32 players", "mistake": "Stops at 42."}},
   {"n": 17, "say": "Let's check your answers.", "ask": "How many players are left?", "look_for": {"right": "1: 35; 35 · 2: 40; 16; 56 · 3: 42 − 10 = 32 players", "mistake": "Writes 15 for 7 × 8: adds 7 + 8."}},
   {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What is 35 + 14?", "look_for": {"right": "1: 35; 14; 49 · 2: 3; 8", "mistake": "Writes 7 × 7 = 37: adds 2, not 2 × 7."}},
-  {"n": 19, "say": "Khadija says 7 × 4 = 5 × 4 + 2 = 22.", "ask": "Is Khadija right?", "look_for": {"right": "False: 5 × 4 + 2 × 4 = 20 + 8 = 28.", "mistake": "Circles True: adds 2, not 2 × 4."}},
+  {"n": 19, "say": "Yousef says 7 × 8 = 5 × 8 + 2 = 42.", "ask": "Is Yousef right?", "look_for": {"right": "False: 5 × 8 + 2 × 8 = 40 + 16 = 56.", "mistake": "Circles True: adds 2, not 2 × 8."}},
   {"n": 20, "say": "Find 2 groups of 7, then 10 groups of 7.", "ask": "What is 10 × 7?", "look_for": {"right": "14; 70", "mistake": "Writes 17 for 10 × 7: adds."}},
   {"n": 21, "say": "Count in 7s along the line.", "ask": "What comes after 14?", "look_for": {"right": "21; 35", "mistake": "Writes 20 after 14: adds 6, not 7."}},
   {"n": 22, "say": "Think of the times 7 fact for each number.", "ask": "What times 7 makes 63?", "look_for": {"right": "2; 9", "mistake": "Writes 8 for 63 ÷ 7: mixes up 7 × 8 = 56 with 7 × 9 = 63."}},

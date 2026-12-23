@@ -400,5 +400,23 @@
    ]
   },
   "fill": ["5", "5"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many jumps back from 8 to 2.",
+  "steps": [
+   "Start at 8 on the number line. Circle it.",
+   "Jump back 1 at a time. Stop at 2.",
+   "Count the jumps.",
+   "So there are 6 jumps. 8 − 6 = 2."
+  ],
+  "why": "Each jump back takes away 1. The jumps from 8 to 2 show how many we take away.",
+  "say": [
+   "Start at 8. Stop at 2.",
+   "6 jumps back.",
+   "8 − 6 = 2."
+  ],
+  "answer": "8 − 6 = 2. 6 jumps back from 8 to 2.",
+  "pic": {"fp": "13h1qij", "first": true, "write": [{"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 389, 93, 58, 58]]}, {"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 53, 93, 58, 58]]}, {"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 110, 8, "?", "b", 22]]}, [{"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 222, 8, "4", "b", 24], ["t", 166, 8, "5", "b", 24], ["t", 110, 8, "6", "b", 24]]}, {"k": "gk", "p": [["eq", "8 − {b:6} = 2", 40]]}]], "see": [["Find 8 on the line. Start here.", {"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 389, 93, 58, 58]]}], ["Jump back 1 at a time. Stop at 2.", {"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 53, 93, 58, 58]]}], ["Count the jumps: 1, 2, 3 ...", {"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 110, 8, "?", "b", 22]]}], ["So write how many jumps.", [{"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 110, 8, "?", "b", 22]]}, {"k": "gk", "p": [["eq", "8 − [?] = 2", 40]]}]]], "make": [["Put 8 red counters on the ten frame.", {"k": "gk", "p": [["tf", 8, 0]]}], ["Take away 1 at a time. Stop at 2.", {"k": "gk", "p": [["tf", 8, 0, {"x": 6}]]}], ["Count the counters you took away.", {"k": "gk", "p": [["tf", 8, 0, {"x": 6}], ["eq", "8 − [?] = 2", 40]]}]]},
+  "ask": "Count the jumps from 8 to 2. Complete. // 8 − [6] = 2"
  }
 }

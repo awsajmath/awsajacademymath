@@ -517,5 +517,38 @@
   ],
   "answer": "Yes, 90 is a multiple of 5 and of 10. The ones digit is 0.",
   "keep": [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "line", "lo": 50, "hi": 100, "step": 10, "lab": 10, "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"]], "ring": [90]}, {"k": "line", "lo": 70, "hi": 95, "step": 5, "lab": 5, "jumps": [[70, 75, "+5"], [75, 80, "+5"], [80, 85, "+5"], [85, 90, "+5"]], "ring": [90]}, [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "gk", "p": [["row", ["t", "Multiple of 5?", "k", 26], ["opt", [["Yes", "now"], "No"]]], ["row", ["t", "Multiple of 10?", "k", 26], ["opt", [["Yes", "now"], "No"]]]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: true or false for each sentence.",
+  "steps": [
+   "10 = 5 + 5. Every ten is 2 fives.",
+   "35 is in the 5s count, but not in the 10s count. False.",
+   "80 is 8 tens, so it is in the 10s count and in the 5s count. True.",
+   "So circle False, then True."
+  ],
+  "why": "35 ends in 5. It is a multiple of 5, but not of 10. 80 ends in 0. It is a multiple of both.",
+  "say": [
+   "Every 10 is 2 fives.",
+   "35 is not in the 10s.",
+   "80 is in the 5s and the 10s."
+  ],
+  "answer": "35: False. 80: True.",
+  "ask": "True or false? 35 is a multiple of 5, so it is a multiple of 10. {True|*False} // 80 is a multiple of 10, so it is a multiple of 5. {*True|False}",
+  "pic": {"fp": "1dq0rtz", "first": true, "make": [["Make a row of 5s for 35. Make a row of 10s below it. Do only 10s fit?", {"k": "bar", "rows": [{"lab": "5s", "n": [7, 5, "5", "b"]}, {"lab": "10s", "parts": [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [5, "?", "w", "d"]]}]}], ["Make a row of 10s for 80. Make a row of 5s below it. Do the 5s fit?", {"k": "bar", "rows": [{"lab": "10s", "n": [8, 10, "10", "r"]}, {"lab": "5s", "n": [16, 5, "5", "b"]}]}]], "see": [["Count in 5s. Find 35.", {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": 5, "ring": [35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}], ["Count in 10s from 0. Do you land on 35?", {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": 5, "ring": [35], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}], ["Now count in 10s to 80.", {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": 10, "ring": [80], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"]]}], ["Each 10 is 2 fives. Do you land on 80 when you count in 5s?", {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": 10, "ring": [80], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [0, 5, null, "b"], [5, 10, null, "b"], [10, 15, null, "b"], [15, 20, null, "b"], [20, 25, null, "b"], [25, 30, null, "b"], [30, 35, null, "b"], [35, 40, null, "b"], [40, 45, null, "b"], [45, 50, null, "b"], [50, 55, null, "b"], [55, 60, null, "b"], [60, 65, null, "b"], [65, 70, null, "b"], [70, 75, null, "b"], [75, 80, null, "b"]]}], ["So circle True or False for each sentence.", {"k": "gk", "p": [["row", ["t", "35 is in the 10s:", "k", 26], ["opt", ["True", "False"], {"per": 2}]], ["row", ["t", "80 is in the 5s:", "k", 26], ["opt", ["True", "False"], {"per": 2}]]]}]], "write": [{"k": "bar", "rows": [{"top": "10", "parts": [[5, "5", "b"], [5, "5", "b"]]}]}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": 5, "ring": [35], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}, {"k": "line", "lo": 0, "hi": 80, "step": 5, "lab": 10, "ring": [80], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [0, 5, null, "b"], [5, 10, null, "b"], [10, 15, null, "b"], [15, 20, null, "b"], [20, 25, null, "b"], [25, 30, null, "b"], [30, 35, null, "b"], [35, 40, null, "b"], [40, 45, null, "b"], [45, 50, null, "b"], [50, 55, null, "b"], [55, 60, null, "b"], [60, 65, null, "b"], [65, 70, null, "b"], [70, 75, null, "b"], [75, 80, null, "b"]]}, {"k": "gk", "p": [["row", ["t", "35 is in the 10s:", "k", 26], ["opt", ["True", ["False", "now"]], {"per": 2}]], ["row", ["t", "80 is in the 5s:", "k", 26], ["opt", [["True", "now"], "False"], {"per": 2}]]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: how much money in all.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 30, 40, 50, 55, 60, 65 dh.",
+   "So the total is 65 dirhams."
+  ],
+  "why": "5 × 10 = 50 and 3 × 5 = 15: 65 in all.",
+  "say": [
+   "Biggest first.",
+   "Count on to 65.",
+   "It is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
  }
 }

@@ -20,7 +20,7 @@
   {"n": 18, "say": "Look at the red arrow.", "ask": "Is up the same as forwards here?", "look_for": {"right": "c) both", "mistake": "Circles Saad only."}},
   {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "Are Saad and Rashid both right?", "look_for": {"right": "1: right · 2: 3 · 3: a dot 2 squares to the left · 4: a dot 3 squares to the right · 5: c) both", "mistake": "Puts the dot 3 squares left for a counter facing right."}},
   {"n": 20, "say": "Show me what you learned today on your own.", "ask": "Which way do we move first?", "look_for": {"right": "a dot 2 squares left and 1 square up from the start", "mistake": "Moves 2 squares right instead of left."}},
-  {"n": 21, "say": "Do one move at a time.", "ask": "How many squares to the right?", "look_for": {"right": "3 squares right; 2 squares up", "mistake": "Counts the start square in each move."}},
+  {"n": 21, "say": "Do one move at a time.", "ask": "How many squares to the left?", "look_for": {"right": "4 squares left; 2 squares down", "mistake": "Counts the start square in each move."}},
   {"n": 22, "say": "Backwards is the other way from the arrow.", "ask": "Which way is backwards for this counter?", "look_for": {"right": "a dot 2 squares to the right (backwards is right)", "mistake": "Moves the dot 2 squares to the left."}},
   {"n": 23, "say": "Do one move at a time.", "ask": "How many squares up?", "look_for": {"right": "3 squares up; 2 squares right", "mistake": "Writes 2 squares up, 3 squares right: swaps the two counts."}},
   {"n": 24, "say": "Do one move, then the next move.", "ask": "Where is the counter after 1 square up?", "look_for": {"right": "a dot 1 square up and 3 squares to the right of the start", "mistake": "Moves 3 squares up and 1 to the right."}},

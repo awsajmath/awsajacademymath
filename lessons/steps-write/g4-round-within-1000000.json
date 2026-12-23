@@ -515,5 +515,42 @@
    ]
   },
   "fill": ["5"]
+ },
+ "youdo-10": {
+  "goal": "We decide: is Yousef right that Dana needs 6 boxes?",
+  "steps": [
+   "1 box has 10 markers. 6 boxes have 6 × 10 = 60 markers.",
+   "63 − 60 = 3. There are 3 markers left with no box.",
+   "The 3 markers need 1 more box.",
+   "So circle False. 6 + 1 = 7. Dana needs 7 boxes."
+  ],
+  "why": "6 boxes are not enough. The last 3 markers need a box too.",
+  "say": [
+   "6 boxes hold 60 markers.",
+   "3 markers are left.",
+   "They need 1 more box."
+  ],
+  "answer": "False. Dana needs 7 boxes.",
+  "pic": {"fp": "10d9438", "make": [["Take 63 cubes. Each cube is 1 marker. Make rows of 10.", {"k": "arr", "r": 7, "c": 10, "as": "cube", "on": 63}], ["Put 10 markers in each box. Fill the 6 boxes.", {"k": "grp", "n": 6, "each": 10, "left": 3}], ["Look at the 3 markers at the end. Do they have a box?", {"+": 1, "names": "box"}]], "see": [["Read the story two times. Circle 10 markers, 63 markers and 6 boxes.", {"k": "story", "nums": ["10 markers", "63 markers", "6 boxes"], "q": "Are 6 boxes enough?"}], ["Draw a bar for the 63 markers Dana needs.", {"k": "bar", "rows": [{"lab": "Dana needs", "parts": [[63, "63 markers", "b"]]}]}], ["Draw 6 boxes of 10 under it. 6 × 10 = 60 markers.", {"k": "bar", "rows": [{"lab": "Dana needs", "parts": [[63, "63 markers", "b"]]}, {"lab": "6 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 5, "60 markers"]]}]}], ["The boxes bar is shorter. 63 − 60 = 3. There are 3 markers with no box.", {"k": "bar", "rows": [{"lab": "Dana needs", "parts": [[60, "60", "b"], [3, "3", "y"]]}, {"lab": "6 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [3, "", "w", "d"]], "under": [[0, 5, "60 markers"]]}]}], ["So decide: are 6 boxes enough? How many boxes does Dana need?", {"k": "eq", "rows": ["6 boxes = 60 markers", "63 markers need ? boxes"]}]]},
+  "fill": [
+   "7"
+  ]
+ },
+ "youdo-11": {
+  "goal": "We find: 46,538 rounded to the nearest 1,000.",
+  "steps": [
+   "46,538 is between 46,000 and 47,000.",
+   "Mark halfway: 46,500.",
+   "46,538 is after halfway.",
+   "46,538 is nearer 47,000 than 46,000.",
+   "So 46,538 rounds to 47,000. Circle c) 47,000."
+  ],
+  "why": "46,538 is after halfway, 46,500, so it is nearer 47,000.",
+  "say": [
+   "46,538 is between 46,000 and 47,000.",
+   "It is after halfway.",
+   "46,538 rounds to 47,000."
+  ],
+  "answer": "46,538 rounds to 47,000. Circle c) 47,000."
  }
 }

@@ -1,0 +1,389 @@
+{
+ "id": "K_Understand_14_15_and_16",
+ "module": "k_understand_14_15_and_16",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Complete the part-whole model.\", svg=pw(14, [10, None]), work=fr(\"14 is 10 and {B}.\"), a=\"4\",\n             notes=\"The whole is 14. One part is the ten. The other part is 4 ones.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [10, 4]}]\"></div><h4>Introduce</h4><p>In this problem we fill a part-whole model.</p><h4>Teaching point</h4><p>14 is the whole; 10 and 4 are the parts.</p><h4>How to do it</h4><ol><li>The whole: 14.</li><li>One part: 10.</li><li>The other part: 4.</li></ol><h4>Teacher words</h4><p>“The whole is 14. One part is 10. What is the other part?”</p><h4>ELL access</h4><p>Students say: “14 is the *whole*. / 10 is a part. | 14 is 10 / and [4].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 12 is 10 and 2. Then 14 is 10 and ?</p><h4>Watch for</h4><p>Writing 14 in the part. Response: “The part is smaller.”</p><h4>If stuck</h4><p>Reteach the prerequisite: parts and the whole. Put 10 red and 5 yellow cubes on a part-whole mat, then push them together: 15.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fill a ten frame with 10 red counters: 1 full ten.</li><li>Count on from 10 to 14 as you put yellow counters on a second frame.</li><li>Count the yellow counters.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to the part-whole model on the slide: 14 on top, 10 below.</li><li>Count on from 10 to 14 on your fingers.</li><li>Write the number of fingers in the empty circle and in the box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [10, &quot;?&quot;]}]\"></div><h5>Teacher words</h5><p>“14 is 1 full ten and 4 ones. We say the ten first, so we write 1 then 4: 14.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [10, &quot;?&quot;], &quot;answer&quot;: 4}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 4, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;correct_when&quot;: &quot;Shows 4 (fingers or the 4 card): 4&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [10, &quot;?&quot;], &quot;answer&quot;: 4}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the other part of 14.",
+    "steps": [
+     "The whole is 14.",
+     "One part is 10: 1 ten.",
+     "The other part is the ones. Count the ones.",
+     "So 14 is 10 and 4."
+    ],
+    "why": "14 is 1 ten and 4 ones.",
+    "say": [
+     "The whole is 14.",
+     "One part is 10.",
+     "The other part is 4."
+    ],
+    "answer": "14 is 10 and 4.",
+    "pic": {
+     "fp": "1bwc3id",
+     "make": [
+      [
+       "Fill a ten frame with 10 red counters. This is one part.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0
+         ],
+         [
+          "eq",
+          "10 + [?] = 14",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 10. Put on blue counters: 11, 12 ...",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          2
+         ],
+         [
+          "eq",
+          "10 + [?] = 14",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "Stop when you say 14. How many blue counters?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          2
+         ],
+         [
+          "t",
+          "put on more ...",
+          "k",
+          24
+         ],
+         [
+          "eq",
+          "10 + [?] = 14",
+          40
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the top circle. 14 is the whole.",
+       {
+        "k": "own",
+        "crop": [
+         -60,
+         -4,
+         352,
+         226
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "t",
+          196,
+          40,
+          "whole",
+          "b",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 10. This is one part.",
+       {
+        "k": "own",
+        "crop": [
+         -60,
+         -4,
+         352,
+         226
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "t",
+          196,
+          40,
+          "whole",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -28,
+          120,
+          "part",
+          "b",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Point to the empty circle. This is the other part.",
+       {
+        "k": "own",
+        "crop": [
+         -60,
+         -4,
+         352,
+         226
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "t",
+          196,
+          40,
+          "whole",
+          "b",
+          22
+         ],
+         [
+          "t",
+          -28,
+          120,
+          "part",
+          "b",
+          22
+         ],
+         [
+          "t",
+          182,
+          170,
+          "?",
+          "b",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 10. Jump on to 14. Count the jumps.",
+       [
+        {
+         "k": "own",
+         "h": 250,
+         "marks": [
+          [
+           "t",
+           182,
+           170,
+           "?",
+           "b",
+           36
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+           ],
+           {
+            "j": "+1"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many jumps. This is the other part.",
+       [
+        {
+         "k": "own",
+         "h": 250,
+         "marks": [
+          [
+           "t",
+           182,
+           170,
+           "?",
+           "b",
+           36
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+           ],
+           {
+            "j": "+1"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "h": 300,
+       "crop": [
+        -60,
+        -4,
+        352,
+        226
+       ],
+       "marks": [
+        [
+         "t",
+         196,
+         40,
+         "whole",
+         "b",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 300,
+       "crop": [
+        -60,
+        -4,
+        352,
+        226
+       ],
+       "marks": [
+        [
+         "t",
+         196,
+         40,
+         "whole",
+         "b",
+         22
+        ],
+        [
+         "t",
+         -28,
+         120,
+         "part",
+         "b",
+         22
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 250,
+        "marks": [
+         [
+          "t",
+          182,
+          170,
+          "?",
+          "b",
+          36
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "10",
+           "11",
+           "12",
+           "13",
+           "14"
+          ],
+          {
+           "j": "+1"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 250,
+        "marks": [
+         [
+          "t",
+          182,
+          170,
+          "4",
+          "b",
+          36
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "10",
+           "11",
+           "12",
+           "13",
+           "14"
+          ],
+          {
+           "j": "+1"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true
+    },
+    "ask": "Complete the part-whole model. 14 is 10 and [4]."
+   },
+   "g3": {
+    "say": "Let's fill a part-whole model.",
+    "ask": "What goes in the box?",
+    "right": "4",
+    "mistake": "Writes 14 in the part: copies the whole."
+   },
+   "materials": "14 counters, 2 ten frames"
+  }
+ ]
+}

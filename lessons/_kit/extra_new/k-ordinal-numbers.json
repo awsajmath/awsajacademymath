@@ -1,0 +1,467 @@
+{
+ "id": "K_Ordinal_numbers",
+ "module": "k_ordinal_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"The yellow cube is taken away. What position is the blue cube now?\", svg=line_up([f\"cube:{c}\" for c in (YEL, RED, GRN, BLU)]), work=mc([\"2nd\", \"3rd\", \"4th\"]), a=\"b) 3rd\", notes=\"Now the red cube is at the front: 1st. The green cube is 2nd. The blue cube is 3rd. Count again from the front.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem the line changes.</p><h4>Teaching point</h4><p>The yellow cube goes. Now red is 1st and green is 2nd, so blue is 3rd.</p><h4>How to do it</h4><ol><li>Cover the yellow cube.</li><li>Count again: 1st red, 2nd green, 3rd blue.</li><li>Circle 3rd.</li></ol><h4>ELL access</h4><p>Students say: “The yellow cube goes. / *Red* is 1st now. | Blue is [3rd]. / I circle [b].”</p><h4>Tier 2-3 access</h4><p>Act it out: 4 students line up, the 1st sits down. Ask, who is 1st now? Who is 3rd?</p><h4>Watch for</h4><p>Circling 4th. Response: “Count again from the front.”</p><h4>This shows</h4><p>Positions change when the line changes. Skip if overloaded.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Line up yellow, red, green, blue cubes behind a flag.</li><li>Take the yellow cube away.</li><li>Count again from the flag.</li><li>Stop at blue.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;seqcards&quot;, &quot;set&quot;: &quot;lineup&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;blue&quot;}], &quot;front&quot;: &quot;left&quot;, &quot;remove&quot;: 0}]\" data-meta=\"{&quot;seqcards&quot;: {&quot;name&quot;: &quot;Sequence cards (days, months, events, line-ups)&quot;, &quot;why&quot;: &quot;Cards in order (the days of the week, the 12 months, the seasons, a day&#x27;s events, or a line-up of pictures with 1st, 2nd, 3rd ... last) to line up, chant, turn over and find before, after, between, missing or the position.&quot;, &quot;planned&quot;: true}}\"></div><h5>Visual</h5><ol><li>Cross out the yellow cube on the slide.</li><li>Start at the flag.</li><li>Point to each cube that is not crossed out.</li><li>Say the place of each cube up to blue.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Teacher words</h5><p>“The line changed, so we count again. Blue is 3rd now.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;seqcards&quot;, &quot;set&quot;: &quot;lineup&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;color&quot;: &quot;blue&quot;}], &quot;front&quot;: &quot;left&quot;, &quot;remove&quot;: 0, &quot;marker&quot;: &quot;blue&quot;, &quot;ask&quot;: &quot;position&quot;, &quot;answer&quot;: &quot;3rd&quot;}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 4}]\" data-meta=\"{&quot;seqcards&quot;: {&quot;name&quot;: &quot;Sequence cards (days, months, events, line-ups)&quot;, &quot;why&quot;: &quot;Cards in order (the days of the week, the 12 months, the seasons, a day&#x27;s events, or a line-up of pictures with 1st, 2nd, 3rd ... last) to line up, chant, turn over and find before, after, between, missing or the position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the card for the position.&quot;, &quot;choices&quot;: [&quot;2nd&quot;, &quot;3rd&quot;, &quot;4th&quot;], &quot;answer&quot;: &quot;3rd&quot;, &quot;correct_when&quot;: &quot;Shows 3rd: b) 3rd&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}, &quot;pics&quot;: {&quot;1st&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;8\\&quot; y=\\&quot;40\\&quot; width=\\&quot;22\\&quot; height=\\&quot;22\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;38\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;58\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;78\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;2nd&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;8\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;28\\&quot; y=\\&quot;40\\&quot; width=\\&quot;22\\&quot; height=\\&quot;22\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;58\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;78\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;3rd&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;8\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;28\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;rect x=\\&quot;48\\&quot; y=\\&quot;40\\&quot; width=\\&quot;22\\&quot; height=\\&quot;22\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;78\\&quot; y=\\&quot;44\\&quot; width=\\&quot;14\\&quot; height=\\&quot;14\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the position of the blue cube now.",
+    "steps": [
+     "Take the yellow cube away.",
+     "Start at the flag. Now the red cube is 1st.",
+     "The green cube is 2nd. The blue cube is next.",
+     "So the blue cube is 3rd. Circle b."
+    ],
+    "why": "When the yellow cube goes, each cube moves up 1 place.",
+    "say": [
+     "Yellow is gone.",
+     "Red is 1st now.",
+     "Blue is 3rd now."
+    ],
+    "answer": "The blue cube is 3rd now.",
+    "pic": {
+     "make": [
+      [
+       "Line up a yellow, a red, a green and a blue cube.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "Take the yellow cube away.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          70,
+          6,
+          78,
+          78,
+          "w"
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "Which cube is next to the flag now?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          70,
+          6,
+          78,
+          78,
+          "w"
+         ],
+         [
+          "t",
+          205,
+          100,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "arrow",
+          205,
+          -30,
+          205,
+          -2,
+          "r"
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "The red cube. Now it is 1st. Keep counting to blue.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          70,
+          6,
+          78,
+          78,
+          "w"
+         ],
+         [
+          "t",
+          205,
+          100,
+          "1st",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. Find the blue cube.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          358,
+          6,
+          78,
+          78
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "The yellow cube is taken away. Cross it out.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          76,
+          12,
+          66,
+          66
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "Count again from the flag. Which cube is 1st now?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          76,
+          12,
+          66,
+          66
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "The red cube is 1st now. The green cube is 2nd. What position comes next?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          76,
+          12,
+          66,
+          66
+         ],
+         [
+          "t",
+          205,
+          100,
+          "1st",
+          "b",
+          26
+         ],
+         [
+          "t",
+          301,
+          100,
+          "2nd",
+          "b",
+          26
+         ],
+         [
+          "t",
+          397,
+          100,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "arrow",
+          397,
+          -30,
+          397,
+          -2,
+          "r"
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       }
+      ],
+      [
+       "So circle the position of the blue cube.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "x",
+           76,
+           12,
+           66,
+           66
+          ],
+          [
+           "t",
+           205,
+           100,
+           "1st",
+           "b",
+           26
+          ],
+          [
+           "t",
+           301,
+           100,
+           "2nd",
+           "b",
+           26
+          ]
+         ],
+         "crop": [
+          -4,
+          -34,
+          450,
+          162
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "a) 2nd",
+            "b) 3rd",
+            "c) 4th"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "x",
+         76,
+         12,
+         66,
+         66
+        ]
+       ],
+       "crop": [
+        -4,
+        -34,
+        450,
+        162
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "x",
+         76,
+         12,
+         66,
+         66
+        ],
+        [
+         "t",
+         205,
+         100,
+         "1st",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        -4,
+        -34,
+        450,
+        162
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          76,
+          12,
+          66,
+          66
+         ],
+         [
+          "t",
+          205,
+          100,
+          "1st",
+          "b",
+          26
+         ],
+         [
+          "t",
+          301,
+          100,
+          "2nd",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "a) 2nd",
+           "b) 3rd",
+           "c) 4th"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "x",
+          76,
+          12,
+          66,
+          66
+         ],
+         [
+          "t",
+          205,
+          100,
+          "1st",
+          "b",
+          26
+         ],
+         [
+          "t",
+          301,
+          100,
+          "2nd",
+          "b",
+          26
+         ],
+         [
+          "t",
+          397,
+          100,
+          "3rd",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         450,
+         162
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "a) 2nd",
+           [
+            "b) 3rd",
+            "now"
+           ],
+           "c) 4th"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1e2jnq9"
+    }
+   },
+   "g3": {
+    "say": "Let's take the yellow cube away.",
+    "ask": "What position is the blue cube now?",
+    "right": "b) 3rd",
+    "mistake": "Circles 4th: forgets the yellow cube is gone."
+   },
+   "materials": "4 linking cubes, 1 flag"
+  }
+ ]
+}

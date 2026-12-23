@@ -1,0 +1,684 @@
+{
+ "id": "G3_Subtract_from_whole_amounts",
+ "module": "g3_subtract_from_whole_amounts",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says 3 − 2/6 = 1/6. Is Noor right? Circle Yes or No. Then write the right answer.\", svg=says(\"Noor\", [\"3\", MINUS, (2, 6), \"=\", (1, 6)], w=300, fs=30),\n             work=yes_no() + '<p class=\"frame\">3 − 2/6 = <span class=\"box\" data-an=\"2\"></span> <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"4\"></span></span><span class=\"fd\">6</span></span></p>', a=\"No. 3 = 18/6, so 3 − 2/6 = 16/6 = 2 4/6. Noor used 3 sixths, not 3 wholes.\",\n             notes=\"ASK: 'Is the 3 three sixths or three wholes?' Draw 3 bars. SAY: '3 is 3 wholes = 18 sixths. Cross out 2 sixths: 2 4/6.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 18, &quot;bars&quot;: 3}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 18, &quot;bars&quot;: 3}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 18}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 3, &quot;den&quot;: 6, &quot;labels&quot;: [0, 1, 2, 3], &quot;marks&quot;: [{&quot;at&quot;: &quot;16/6&quot;, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we check Noor: 3 − 2 sixths = 1 sixth.</p><h4>Teaching point</h4><p>Spot the error: 3 means 3 wholes.</p><h4>How to do it</h4><ol><li>The 3 is 3 wholes: 18 sixths.</li><li>18 sixths − 2 sixths = 16 sixths.</li><li>16 sixths = 2 and 4 sixths. Noor is not correct.</li></ol><h4>Students say</h4><p>“3 wholes is 18 sixths. 18 − 2 = 16 sixths. = 2 and 4 sixths. Noor is not right.”</p><h4>ELL access</h4><p>Students say: “3 wholes is *18 sixths*. | 18 − 2 = [16] sixths. / = [2 and 4 sixths]. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 − 2 sixths first (4 sixths). Then ask, is 3 − 2 sixths more than 1 or less than 1?</p><h4>Watch for</h4><p>Agreeing with Noor. Response: “Is the 3 three sixths or three wholes?”</p><h4>This shows</h4><p>Understands the whole number as wholes.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 18, &quot;bars&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 3, &quot;den&quot;: 6, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [&quot;16/6&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 wholes with sixth pieces from the fraction strips.</li><li>Take away 2 sixth pieces.</li><li>Count the sixth pieces left.</li><li>Compare with Noor's 1 sixth.</li></ol><h5>Visual</h5><ol><li>Draw 3 bars in sixths.</li><li>Cross out 2 parts from the end.</li><li>Count the parts left.</li><li>Compare with Noor's 1 sixth.</li></ol><h5>Teacher words</h5><p>“3 wholes is 18 sixths.”</p><h5>More ideas</h5><p>Noor took 2 sixths from 3 sixths. 3 is 3 wholes, not 3 sixths.</p></details>",
+   "steps": {
+    "goal": "We decide: is Noor right that 3 − 2/6 = 1/6?",
+    "steps": [
+     "The 3 is 3 wholes. 3 = 18/6.",
+     "Take away 2 sixths. 18/6 − 2/6 = 16/6.",
+     "Noor took 2 sixths from 3 sixths, not from 3 wholes.",
+     "So circle No. 3 − 2/6 = 2 4/6."
+    ],
+    "why": "3 means 3 wholes. It does not mean 3 sixths.",
+    "say": [
+     "3 wholes is 18 sixths.",
+     "Take away 2 sixths.",
+     "2 and 4 sixths are left."
+    ],
+    "answer": "No. 3 − 2/6 = 2 4/6. The 3 is 3 wholes.",
+    "pic": {
+     "fp": "36o1ju",
+     "make": [
+      [
+       "Take 3 whole strips. This is the 3.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          3,
+          1,
+          "3"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut the last strip into sixths. How many sixths do you get?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "2"
+         ],
+         [
+          6,
+          6,
+          "? sixths",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "You get 6 sixths. Take 2 of them away. How many whole strips and sixths are left?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "2"
+         ],
+         [
+          6,
+          6,
+          "6/6",
+          "g"
+         ],
+         [
+          2,
+          6,
+          "take",
+          "y"
+         ]
+        ]
+       }
+      ],
+      [
+       "Noor says only 1/6 is left. You still have these whole strips. Is Noor right?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "yours"
+         ],
+         [
+          1,
+          6,
+          "Noor",
+          "y"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Noor says. The 3 has no fraction. Is it 3 wholes or 3 sixths?",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "The 3 is 3 wholes. Cut each whole into sixths. 6 + 6 + 6 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           18,
+           66,
+           26,
+           40
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           18,
+           6,
+           "? sixths"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "6 + 6 + 6 = 18. 3 wholes are 18/6.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           18,
+           66,
+           26,
+           40
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           18,
+           6,
+           "18/6"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Noor started with only 3/6. Compare. Is 3/6 the same as 3 wholes?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          18,
+          6,
+          "3 wholes"
+         ],
+         [
+          3,
+          6,
+          "Noor",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "So take 2/6 away from 3 wholes. Write what is left. Circle Yes or No.",
+       [
+        {
+         "k": "frac",
+         "items": [
+          [
+           18,
+           6,
+           "3 wholes"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          18,
+          66,
+          26,
+          40
+         ]
+        ],
+        "h": 130
+       },
+       {
+        "k": "frac",
+        "items": [
+         [
+          18,
+          6,
+          "18/6"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          18,
+          66,
+          26,
+          40
+         ]
+        ],
+        "h": 130
+       },
+       {
+        "k": "frac",
+        "items": [
+         [
+          18,
+          6,
+          "18/6"
+         ]
+        ],
+        "x": [
+         0,
+         2
+        ]
+       }
+      ],
+      {
+       "k": "frac",
+       "items": [
+        [
+         18,
+         6,
+         "3 wholes"
+        ],
+        [
+         3,
+         6,
+         "Noor",
+         "g"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "frac",
+        "items": [
+         [
+          18,
+          6,
+          "3 wholes"
+         ]
+        ],
+        "x": [
+         0,
+         2
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "18/6 − 2/6 = {b:16/6} = {b:2 4/6}",
+          34
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Noor says 3 − 2/6 = 1/6. Is Noor right? {Yes|*No} // Then write the right answer. 3 − 2/6 = [2 4/6]"
+   },
+   "g3": {
+    "say": "Noor says 3 − 2/6 = 1/6.",
+    "ask": "Is Noor right?",
+    "right": "No: 3 − 2/6 = 2 4/6; Noor used 3 sixths, not 3 wholes.",
+    "mistake": "Says yes: thinks 3 means 3 sixths."
+   },
+   "materials": "3 paper strips (cut into sixths)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"3 − ? = 2 3/7. Count back from 3 to find the missing fraction.\", svg=row(fnl(7, 1, lo=2, start=7, jump=-4, w=440, fs=24, marks={3: M(2, 3, 7)}), E(\"3\", MINUS, (None, None), \"=\", M(2, 3, 7)), gap=30),\n             work=\"\", a=\"4/7\",\n             notes=\"SAY: 'Start at 3. Count back in sevenths until you reach 2 3/7: 2 6/7, 2 5/7, 2 4/7, 2 3/7. That is 4 jumps: 4/7.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;den&quot;: 7}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;den&quot;: 7}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 7], &quot;line&quot;: &quot;2 3/7&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 21, &quot;bars&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we count back from 3 to 2 and 3 sevenths.</p><h4>Teaching point</h4><p>Missing fraction: count back from 3 to 2 and 3 sevenths.</p><h4>How to do it</h4><ol><li>Start at 3.</li><li>Count back in sevenths: 2 and 6 sevenths, 2 and 5 sevenths, 2 and 4 sevenths, 2 and 3 sevenths.</li><li>4 jumps: 4 sevenths.</li></ol><h4>Teacher words</h4><p>“Start at 3. How many sevenths back?”</p><h4>ELL access</h4><p>Students say: “I *count back* / from 3 in sevenths. | [4] jumps back / to 2 and 3 sevenths. / The missing fraction is [4 sevenths].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 − ? = 3 sevenths first (4 sevenths). Then 3 − ? = 2 and 3 sevenths.</p><h4>Watch for</h4><p>Counting up from 0. Response: “Start at 3 and jump back.”</p><h4>If stuck</h4><p>Use bars: 3 bars, cross out until 2 and 3 sevenths is left.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;den&quot;: 7, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [&quot;17/7&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 3 on your desk number line, 2 to 3 in sevenths.</li><li>Move it back to 2 and 3 sevenths.</li><li>Count the jumps back.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;step&quot;: &quot;1/7&quot;, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 3 on the slide number line.</li><li>Point to 2 and 3 sevenths.</li><li>Count the orange jumps between them.</li></ol><h5>Teacher words</h5><p>“Count back from the whole number.”</p></details>",
+   "steps": {
+    "goal": "We find: the missing fraction in 3 − ? = 2 3/7.",
+    "steps": [
+     "Start at 3. Each jump back is 1/7.",
+     "Count the jumps back to 2 3/7.",
+     "So it is 4 jumps. 3 − 4/7 = 2 3/7. The missing fraction is 4/7."
+    ],
+    "why": "The missing fraction is how far it is from 3 back to 2 3/7.",
+    "say": [
+     "I start at 3.",
+     "I count back in sevenths.",
+     "4 jumps is 4 sevenths."
+    ],
+    "answer": "The missing fraction is 4/7.",
+    "pic": {
+     "fp": "112lypu",
+     "make": [
+      [
+       "Take 3 whole strips. You want 2 3/7 left.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          3,
+          1,
+          "3"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut the last strip into 7 equal parts. Each part is 1/7.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "2"
+         ],
+         [
+          7,
+          7,
+          "7/7",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep 3 of these parts. Take the other parts away. How many do you take?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "2"
+         ],
+         [
+          7,
+          7,
+          "7/7",
+          "g"
+         ],
+         [
+          3,
+          7,
+          "keep",
+          "y"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the number line. The blue dot is the start: 3. The arrow ends at 2 3/7.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the small spaces from 2 to 3. How many equal spaces are there?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          30,
+          40,
+          470,
+          40,
+          "p"
+         ],
+         [
+          "t",
+          250,
+          24,
+          "? spaces",
+          "p",
+          26
+         ]
+        ],
+        "crop": [
+         8,
+         14,
+         484,
+         154
+        ]
+       }
+      ],
+      [
+       "There are 7 equal spaces. How long is 1 space?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          30,
+          40,
+          470,
+          40,
+          "p"
+         ],
+         [
+          "t",
+          250,
+          24,
+          "7 spaces",
+          "p",
+          26
+         ]
+        ],
+        "crop": [
+         8,
+         14,
+         484,
+         154
+        ]
+       }
+      ],
+      [
+       "1 space is 1/7. Look at the first jump back from 3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          438.6,
+          46,
+          "1/7",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         8,
+         14,
+         484,
+         154
+        ]
+       }
+      ],
+      [
+       "So count all the jumps from 3 back to 2 3/7. Write the missing fraction.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          438.6,
+          46,
+          "1/7",
+          "r",
+          26
+         ],
+         [
+          "t",
+          375.7,
+          46,
+          "?",
+          "r",
+          20
+         ],
+         [
+          "t",
+          312.9,
+          46,
+          "?",
+          "r",
+          20
+         ],
+         [
+          "t",
+          250,
+          46,
+          "?",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         8,
+         14,
+         484,
+         154
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         438.6,
+         46,
+         "1/7",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        8,
+        14,
+        484,
+        154
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         438.6,
+         46,
+         "1/7",
+         "r",
+         26
+        ],
+        [
+         "t",
+         375.7,
+         46,
+         "?",
+         "r",
+         20
+        ],
+        [
+         "t",
+         312.9,
+         46,
+         "?",
+         "r",
+         20
+        ],
+        [
+         "t",
+         250,
+         46,
+         "?",
+         "r",
+         20
+        ]
+       ],
+       "crop": [
+        8,
+        14,
+        484,
+        154
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          640.7,
+          60.4,
+          "4",
+          "b",
+          27
+         ],
+         [
+          "t",
+          640.7,
+          106,
+          "7",
+          "b",
+          27
+         ]
+        ],
+        "h": 90,
+        "crop": [
+         526,
+         30,
+         278,
+         112
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          438.6,
+          46,
+          "1/7",
+          "r",
+          26
+         ],
+         [
+          "t",
+          375.7,
+          46,
+          "1/7",
+          "r",
+          26
+         ],
+         [
+          "t",
+          312.9,
+          46,
+          "1/7",
+          "r",
+          26
+         ],
+         [
+          "t",
+          250,
+          46,
+          "1/7",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         8,
+         14,
+         484,
+         154
+        ],
+        "h": 190
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's count back from 3 to 2 3/7.",
+    "ask": "How many sevenths is the jump?",
+    "right": "4/7",
+    "mistake": "Writes 3/7: copies the fraction in the answer."
+   },
+   "materials": "1 counter, 1 desk number line"
+  }
+ ]
+}

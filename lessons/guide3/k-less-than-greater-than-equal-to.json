@@ -26,6 +26,6 @@
   {"n": 24, "say": "Let's find numbers greater than 6.", "ask": "Which numbers make it true?", "look_for": {"right": "7 and 9", "mistake": "Circles 6 or 3: misses that 6 must be less."}},
   {"n": 25, "say": "Let's draw equal towers.", "ask": "Which sign goes in the box?", "look_for": {"right": "2 = 2", "mistake": "Draws different heights."}},
   {"n": 26, "say": "Let's write the sign for 5 is greater than 2.", "ask": "What is the sign?", "look_for": {"right": "5 > 2", "mistake": "Writes <: points the open side at 2."}},
-  {"n": 27, "say": "Let's find the true card.", "ask": "Which card is true?", "look_for": {"right": "6 > 1", "mistake": "Circles 5 < 2: reads the sign the wrong way."}},
-  {"n": 28, "say": "Let's draw towers to show 4 is greater than 3.", "ask": "Which sign goes in the box?", "look_for": {"right": "4 > 3", "mistake": "Writes <: points the open side at 3."}}
+  {"n": 27, "say": "Let's find the true card.", "ask": "Which card is true?", "look_for": {"right": "2 < 7", "mistake": "Circles 3 > 6: reads the sign the wrong way."}},
+  {"n": 28, "say": "Let's draw towers to show 5 is greater than 4.", "ask": "Which sign goes in the box?", "look_for": {"right": "5 > 4", "mistake": "Writes <: points the open side at 4."}}
  ]}

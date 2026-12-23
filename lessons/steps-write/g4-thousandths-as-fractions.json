@@ -670,5 +670,42 @@
   ],
   "answer": "243/1000 = 2/10 + 4/100 + 3/1000",
   "keep": [[{"k": "eq", "rows": ["243/1000 = 243 thousandths"], "size": 30}, {"k": "pv", "cols": "O . t h th", "rows": ["0.243"]}], {"k": "pv", "cols": "O . t h th", "rows": ["0.243"], "hl": ["t", "h", "th"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.243"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["2 tenths + 4 hundredths + 3 thousandths"], "size": 26}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.243"]}, {"k": "eq", "rows": ["243/1000 = 2/10 + 4/100 + 3/1000"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the missing thousandths.",
+  "steps": [
+   "367 thousandths is 300 + 60 + 7.",
+   "Now use 5 hundredths. That is 50 thousandths, not 60.",
+   "60 − 50 = 10. Put the 10 thousandths with the 7.",
+   "So 7 + 10 = 17. 367/1000 = 3/10 + 5/100 + 17/1000."
+  ],
+  "why": "The bar stays the same length, so the amount stays the same.",
+  "say": [
+   "1 hundredth is 10 thousandths.",
+   "7 and 10 make 17."
+  ],
+  "answer": "367/1000 = 3/10 + 5/100 + 17/1000.",
+  "pic": {"fp": "1rqby4x", "make": [["Build 367/1000 with counters: 3 tenths, 6 hundredths and 7 thousandths.", {"k": "pv", "cols": "t h th", "cnt": [{"t": 3, "h": 6, "th": 7}]}], ["The card has only 5 hundredths. Take 1 hundredth away to exchange it.", {"k": "pv", "cols": "t h th", "cnt": [{"t": 3, "h": 6, "th": 7}], "gone": {"h": 1}}], ["Put 10 new thousandths in its place. The amount is the same. Count the thousandths.", {"k": "pv", "cols": "t h th", "cnt": [{"t": 3, "h": 5, "th": 17}], "add": {"th": 10}}]], "see": [["Write each part in thousandths. 3/10 = 300/1000. 6/100 = 60/1000. Then 7/1000.", {"k": "tab", "head": ["tenths", "hundredths", "thousandths"], "rows": [["3/10", "6/100", "7/1000"], ["300/1000", "60/1000", "7/1000"]], "hr": [1]}], ["Draw 367 thousandths. The parts are 300, 60 and 7.", {"k": "bar", "rows": [{"top": "367 thousandths", "parts": [[300, "300", "o"], [60, "60", "g"], [7, "", "p"]]}]}], ["Now use only 5 hundredths: 50 thousandths. The bar must stay the same length.", {"k": "bar", "rows": [{"top": "367 thousandths", "parts": [[300, "300", "o"], [60, "60", "g"], [7, "", "p"]]}, {"parts": [[300, "300", "o"], [50, "50", "g"], [17, "?", "p"]]}]}], ["So find the missing part of the new bar. Write how many thousandths.", [{"k": "bar", "rows": [{"top": "367 thousandths", "parts": [[300, "300", "o"], [50, "50", "g"], [17, "?", "p"]]}]}, {"k": "eq", "rows": ["367/1000 = 3/10 + 5/100 + ?/1000"]}]]], "w": [1, 2, 2, 3]},
+  "fill": [
+   "17",
+   "17"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: do we agree with Ali?",
+  "steps": [
+   "The parts are different sizes. Change 2/100 to thousandths.",
+   "Cut each hundredth into 10 equal parts. Each part is 1 thousandth.",
+   "2 hundredths make 20 thousandths. Then compare the top numbers.",
+   "So 2/100 = 20/1000. 20 is more than 16. Circle Disagree."
+  ],
+  "why": "Compare the top numbers only when the parts are the same size.",
+  "say": [
+   "2 hundredths is 20 thousandths.",
+   "20 is more than 16."
+  ],
+  "answer": "Disagree. 20/1000 > 16/1000.",
+  "pic": {"fp": "1xzintx", "make": [["Take 2 hundredths counters. Take 16 thousandths counters for Ali's number.", {"k": "pv", "cols": "t h th", "cnt": [{"h": 2}, {"th": 16}]}], ["Exchange each hundredths counter for 10 thousandths counters.", {"k": "grp", "n": 2, "each": 10}], ["Now all the counters are thousandths. How many are in the 2 groups of 10? Is it more than 16?", "="]], "see": [["Ali compares 16 and 2. But look at the size of the parts.", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[10, "1 hundredth", "o"], [10, "1 hundredth", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["Cut each hundredth into 10 equal parts. Now all the parts are thousandths.", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["Count the thin parts in each bar. Which bar is longer?", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "?"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["So do you agree with Ali? Circle a word. Then complete the fraction.", [{"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "eq", "rows": ["2/100 = ?/1000"]}]]], "write": [{"k": "bar", "rows": [{"lab": "2/100", "parts": [[10, "1 hundredth", "o"], [10, "1 hundredth", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "20"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "20"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}]},
+  "ask": "Ali says, “16/1000 is greater than 2/100, because 16 is greater than 2.” Do you agree? {Agree|*Disagree} // 2/100 = [20/1000]"
  }
 }

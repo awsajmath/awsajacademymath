@@ -671,5 +671,22 @@
   ],
   "answer": "eight 8, three 3",
   "keep": [{"k": "gk", "p": [["tbl", [["eight", "?"], ["three", "?"]]]]}, {"k": "gk", "p": [["row", ["t", "eight", "k", 28], ["cu", [[8, "r"]], {"per": 11}], {"gap": 16}], ["row", ["t", "three", "k", 28], ["cu", [[3, "b"]], {"per": 11}], {"gap": 16}]]}, {"k": "gk", "p": [["tbl", [["eight", "8"], ["three", "3"]]]]}]
+ },
+ "youdo-10": {
+  "goal": "We decide: is this word six?",
+  "steps": [
+   "six is s, i, x.",
+   "This word is s, e, v, e, n.",
+   "Letter 2 is not the same.",
+   "So circle False. The word is seven."
+  ],
+  "why": "six and seven both start with s. Look at all the letters.",
+  "say": [
+   "Look at letter 2.",
+   "six has i.",
+   "This word is seven."
+  ],
+  "answer": "False. The word is seven.",
+  "pic": {"fp": "gv9qto", "make": [["Take the letter cards s, i, x. Read: six.", {"k": "cards", "items": ["s", "i", "x"]}], ["Put them under the word on the card.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["s", "i", "x"]}]], ["Look at the first letters. Are they the same?", [{"k": "own", "h": 130, "marks": [["line", 45, 72, 63, 72, "b"]]}, {"k": "cards", "items": ["s", "i", "x"], "now": [0]}]], ["Check the other letters. Are they the same?", [{"k": "own", "h": 130, "marks": [["line", 68, 72, 163, 72, "b"]]}, {"k": "cards", "items": ["s", "i", "x"], "now": [1, 2]}]]], "see": [["Read the word on the card. Is it six?", {"k": "own"}], ["This is how we write six. Look at letter 2.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["t", "six", "k", 52]]}]], ["Is letter 2 the same in both words?", [{"k": "own", "h": 150, "marks": [["line", 68, 74, 88, 74, "b"]]}, {"k": "gk", "p": [["eq", "s{r:i}x", 52]]}]], ["One word has e. One word has i.", [{"k": "own", "h": 150, "marks": [["line", 68, 74, 88, 74, "b"]]}, {"k": "gk", "p": [["eq", "s{b:e}...      s{r:i}...", 52]]}]], ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"], {}]]}]]], "first": true, "write": [[{"k": "own", "h": 150}, {"k": "cards", "items": ["s", "i", "x"]}], [{"k": "own", "h": 150, "marks": [["line", 45, 72, 163, 72, "b"]]}, {"k": "cards", "items": ["s", "i", "x"]}], [{"k": "own", "h": 150, "marks": [["line", 68, 74, 88, 74, "b"]]}, {"k": "cards", "items": ["s", "i", "x"], "now": [1]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]}
  }
 }

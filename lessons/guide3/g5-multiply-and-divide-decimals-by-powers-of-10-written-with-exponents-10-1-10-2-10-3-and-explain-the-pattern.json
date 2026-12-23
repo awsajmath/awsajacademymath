@@ -175,19 +175,19 @@
   {
    "n": 20,
    "say": "Exponent 2: the digits move 2 places right.",
-   "ask": "What is 380 ÷ 10²?",
+   "ask": "What is 920 ÷ 10²?",
    "look_for": {
-    "right": "3.8",
-    "mistake": "Writing 38: moves the digits only 1 place."
+    "right": "9.2",
+    "mistake": "Writing 92: moves the digits only 1 place."
    }
   },
   {
    "n": 21,
-   "say": "In this problem we divide 450 by 10¹, 10² and 10³ and explain.",
-   "ask": "What is your answer?",
+   "say": "Look at the exponent. It tells how many places the digits move.",
+   "ask": "What are the 3 answers? What is the pattern?",
    "look_for": {
-    "right": "45, 4.5, 0.45. Each time the exponent goes up by 1, the digits move 1 more place right.",
-    "mistake": "Writing 0.045 for ÷ 10³."
+    "right": "62, 6.2, 0.62. Each time the exponent goes up by 1, the digits move 1 more place right.",
+    "mistake": "Writing 0.062 for ÷ 10³."
    }
   },
   {

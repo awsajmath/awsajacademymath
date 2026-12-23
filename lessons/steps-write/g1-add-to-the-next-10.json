@@ -419,5 +419,39 @@
    ]
   },
   "fill": ["4", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: ? + 44 = 50.",
+  "steps": [
+   "44 has 4 ones.",
+   "Start at 44. Jump to 50.",
+   "Count the ones in the jump.",
+   "So the jump is 6. 6 + 44 = 50."
+  ],
+  "why": "4 ones and 6 ones make 1 ten. That gives the next ten.",
+  "say": [
+   "4 and 6 make 10.",
+   "6 + 44 = 50."
+  ],
+  "answer": "6 + 44 = 50.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 4, {"lab": "44"}]]}, 0, {"k": "gk", "p": [["nl", 43, 51, 1, {"j": [[44, 45, "", 1], [45, 46, "", 1], [46, 47, "", 1], [47, 48, "", 1], [48, 49, "", 1], [49, 50, "", 1]], "m": {"44": "r", "50": "k"}}], ["t", "How many jumps of 1?", "k", 24]]}, {"k": "gk", "p": [["nl", 43, 51, 1, {"j": [[44, 50, "+6", 1]], "m": {"44": "r", "50": "k"}}], ["eq", "[6] + {r:44} = 50", 40]]}],
+  "seePics": [-1, {"k": "gk", "p": [["nl", 43, 51, 1, {"j": [[44, 45, "", 1], [45, 46, "", 1], [46, 47, "", 1], [47, 48, "", 1], [48, 49, "", 1], [49, 50, "", 1]], "m": {"44": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 43, 51, 1, {"j": [[44, 50, "+?", 1]], "m": {"44": "r", "50": "k"}}], ["eq", "[?] + {r:44} = 50", 40]]}]
+ },
+ "youdo-9": {
+  "goal": "We decide: is Sara right that 51 + 9 = 60?",
+  "steps": [
+   "51 has 1 one.",
+   "1 + 9 = 10. The ones make a new ten.",
+   "5 tens and 1 new ten is 6 tens.",
+   "So 51 + 9 = 60. Sara is right. Circle Yes."
+  ],
+  "why": "1 and 9 make a ten, so 51 and 9 make the next ten.",
+  "say": [
+   "1 and 9 make 10.",
+   "51 and 9 make 60.",
+   "Sara is right."
+  ],
+  "answer": "Yes. 1 + 9 = 10, so 51 + 9 = 60.",
+  "pic": {"fp": "1dx3rn7", "make": [["Build 51: 5 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 5, 1, {"lab": "51"}]]}], ["Add 9 cubes.", {"k": "gk", "p": [["b10", 0, 5, 1, {"lab": "51 + 9", "a": [0, 0, 9]}]]}], ["Put the 1 cube and 9 cubes on a ten frame. Is it full?", {"k": "gk", "p": [["tf", 1, 9]]}]], "see": [["Read what Sara says. Then look at the number line.", [{"k": "own"}, {"k": "eq", "rows": ["1 + 9 = 10", "51 + 9 = 60"]}]], ["Find 51 on the number line. It has 1 one.", {"k": "own", "marks": [["ring", 40, 104, 36, 32]]}], ["Look at the jump of 9 from 51.", {"k": "own", "marks": [["ring", 40, 104, 36, 32], ["ring", 216, -12, 44, 34]]}], ["Look where the jump ends. Is it the same as Sara's number?", {"k": "own", "marks": [["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}], ["So circle Yes if Sara is right. Circle No if not.", [{"k": "own", "h": 150, "marks": [["ring", 40, 104, 36, 32], ["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

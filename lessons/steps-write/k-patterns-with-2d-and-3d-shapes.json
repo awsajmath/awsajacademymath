@@ -541,5 +541,21 @@
     ["So circle the part that repeats.", [{"k": "own", "crop": [-8, -8, 298, 76], "h": 150}, {"k": "cards", "items": ["square, triangle", "square, square"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: a pattern that repeats triangle, circle, rectangle.",
+  "steps": [
+   "Draw triangle, circle, rectangle.",
+   "Start again with the first shape. Keep the order.",
+   "So draw triangle, circle, rectangle, triangle, circle, rectangle."
+  ],
+  "why": "The same part comes again in the same order.",
+  "say": [
+   "Triangle, circle, rectangle.",
+   "Say it again.",
+   "The order stays the same."
+  ],
+  "answer": "The pattern is triangle, circle, rectangle, triangle, circle, rectangle.",
+  "pic": {"fp": "169oma3", "make": [["Take 3 shape cards: triangle, circle, rectangle.", {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "b", "z": 90}], ["sh", "rectangle", {"c": "p", "z": 90}], {"gap": 30}]]}], ["Lay them in the first 3 boxes. Keep the order.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"]]}], ["Take the same 3 cards again. Which one goes first?", [{"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["t", 247, 31, "?", "r", 34]]}, {"k": "gk", "p": [["row", ["sh", "circle", {"c": "b", "z": 90}], ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "rectangle", {"c": "p", "z": 90}], {"gap": 30}]]}]]], "see": [["The part is triangle, circle, rectangle. There are 6 boxes.", [{"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "b", "z": 90}], ["sh", "rectangle", {"c": "p", "z": 90}], {"gap": 30}]]}, {"k": "own", "crop": [-6, -6, 434, 74]}]], ["Draw the part in the first 3 boxes: triangle, circle, rectangle.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"]]}], ["Put a ring around the part. Now it starts again.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"]]}], ["Point to box 4. Which shape starts the part?", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"], ["t", 247, 31, "?", "r", 34]]}], ["So draw the same part again in the last 3 boxes.", {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"], ["t", 247, 31, "?", "r", 34], ["t", 319, 31, "?", "r", 34], ["t", 391, 31, "?", "r", 34]]}]], "write": [{"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"]]}, {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"]]}, {"k": "own", "crop": [-6, -6, 434, 74], "marks": [["path", "M31,11 L51,47 L11,47 Z", "g"], ["path", "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M153,19 h44 v24 h-44 Z", "p"], ["path", "M-2,-3 h210 v68 h-210 Z", "g"], ["path", "M247,11 L267,47 L227,47 Z", "g"], ["path", "M301,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z", "b"], ["path", "M369,19 h44 v24 h-44 Z", "p"]]}]}
  }
 }

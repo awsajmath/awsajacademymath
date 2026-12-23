@@ -1,0 +1,350 @@
+{
+ "id": "K_Count_in_2s",
+ "module": "k_count_in_2s",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Esraa counts back in 2s. Circle Esraa's mistake.\", svg=T([18, 16, 14, 12, 11]), a=\"11. It should be 10.\",\n notes=\"Count back together: 18, 16, 14, 12 ... ASK: “2 less than 12?” (10). SAY: “Esraa took 1 away, not 2.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;], [12, 10, &quot;\\u22122&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find Esraa's mistake.</p><h4>Teaching point</h4><p>Each step back is 2 less.</p><h4>How to do it</h4><ol><li>Count back in 2s with Esraa: 18, 16, 14, 12.</li><li>2 less than 12 is 10.</li><li>Esraa wrote the wrong number.</li><li>Esraa wrote 11, not 10. Circle 11.</li></ol><h4>Teacher words</h4><p>“2 less than 12?”</p><h4>Students say</h4><p>“Back in 2s: 2 less each time. 2 less than 12 is 10, not 11. I circle 11.”</p><h4>ELL access</h4><p>Students say: “Back in 2s: / *2 less* / each time. | 2 less than 12 / is [10], not 11. / I circle [11].”</p><h4>Tier 2-3 access</h4><p>Say it first: 18, 16, 14, 12, 10 together. Then find Esraa's wrong number.</p><h4>Watch for</h4><p>Agreeing with Esraa. Response: “Jump back 2 from 12. Where do you land?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;], [12, 10, &quot;\\u22122&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 18 cubes.</li><li>Take away 2 at a time: 16, 14, 12.</li><li>Take away 2 more.</li><li>Count the cubes left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 18}]\"></div><h5>Visual</h5><ol><li>Point to the track on the slide: 18, 16, 14, 12, 11.</li><li>Jump back 2 from 12 on a printed number line.</li><li>Check the number you land on.</li><li>Circle the number that is wrong.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;]]}]\"></div><h5>Teacher words</h5><p>“Count back in 2s is 2 less. 11 is only 1 less than 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;], [12, 10, &quot;\\u22122&quot;]]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 2, &quot;from&quot;: 0}, {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 20], &quot;shade&quot;: [2, 4, 6, 8, 10, 12]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [14, 12, 11], &quot;answer&quot;: 11, &quot;correct_when&quot;: &quot;Shows the 11 card: 11. It should be 10.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;], [12, 10, &quot;\\u22122&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: Esraa's mistake.",
+    "steps": [
+     "Each step back is 2 less.",
+     "Check 18, 16, 14, 12. Each jump is 2.",
+     "Look at the last jump. It is only 1 less.",
+     "So 12 − 2 = 10, not 11. Circle 11. It should be 10."
+    ],
+    "why": "11 is only 1 less than 12. 2 less than 12 is 10.",
+    "say": [
+     "Back in 2s: 2 less each time.",
+     "2 less than 12 is 10.",
+     "I circle 11."
+    ],
+    "answer": "Esraa's mistake is 11. It should be 10.",
+    "pic": {
+     "fp": "1rbg055",
+     "make": [
+      [
+       "Put down 18 cubes.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "cube"
+       }
+      ],
+      [
+       "Take 2 away each time: 16, 14, 12.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "cube",
+        "xo": 6
+       }
+      ],
+      [
+       "Take 2 more away. Count the cubes left.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "cube",
+        "xo": 8
+       }
+      ],
+      [
+       "Esraa says 11. Look at your cubes. Is it 11?",
+       [
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 9,
+         "as": "cube",
+         "xo": 8
+        },
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -54,
+          336,
+          130
+         ],
+         "h": 130
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read Esraa's numbers. Esraa counts back in 2s.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         336,
+         130
+        ]
+       }
+      ],
+      [
+       "Check each jump: 18, 16, 14, 12. Each is 2 less.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         336,
+         130
+        ],
+        "marks": [
+         [
+          "path",
+          "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          68.0,
+          -32.4,
+          "−2",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          132.0,
+          -32.4,
+          "−2",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          196.0,
+          -32.4,
+          "−2",
+          "b",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump back 2 from 12. Did Esraa land here?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -54,
+          336,
+          130
+         ],
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 8,
+         "hi": 18,
+         "step": 1,
+         "jumps": [
+          [
+           18,
+           16,
+           "2"
+          ],
+          [
+           16,
+           14,
+           "2"
+          ],
+          [
+           14,
+           12,
+           "2"
+          ],
+          [
+           12,
+           10,
+           "2"
+          ]
+         ],
+         "ask": [
+          10
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the number that is not right.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         336,
+         130
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -54,
+        336,
+        130
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -54,
+        336,
+        130
+       ],
+       "marks": [
+        [
+         "path",
+         "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12",
+         "b"
+        ],
+        [
+         "t",
+         68.0,
+         -32.4,
+         "−2",
+         "b",
+         22
+        ],
+        [
+         "path",
+         "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12",
+         "b"
+        ],
+        [
+         "t",
+         132.0,
+         -32.4,
+         "−2",
+         "b",
+         22
+        ],
+        [
+         "path",
+         "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12",
+         "b"
+        ],
+        [
+         "t",
+         196.0,
+         -32.4,
+         "−2",
+         "b",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -54,
+        336,
+        130
+       ],
+       "marks": [
+        [
+         "path",
+         "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12",
+         "b"
+        ],
+        [
+         "t",
+         68.0,
+         -32.4,
+         "−2",
+         "b",
+         22
+        ],
+        [
+         "path",
+         "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12",
+         "b"
+        ],
+        [
+         "t",
+         132.0,
+         -32.4,
+         "−2",
+         "b",
+         22
+        ],
+        [
+         "path",
+         "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12",
+         "b"
+        ],
+        [
+         "t",
+         196.0,
+         -32.4,
+         "−2",
+         "b",
+         22
+        ],
+        [
+         "path",
+         "M234,0 Q260,-36 286,0 M286,0 l-11,-4 M286,0 l-2,-12",
+         "r"
+        ],
+        [
+         "t",
+         260,
+         -32.4,
+         "−1",
+         "r",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -54,
+        336,
+        130
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find Esraa's mistake.",
+    "ask": "Which is Esraa's mistake?",
+    "right": "11. It should be 10.",
+    "mistake": "Agrees with Esraa: does not see 11 is 1 less than 12."
+   },
+   "materials": "18 linking cubes"
+  }
+ ]
+}

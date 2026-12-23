@@ -24,6 +24,8 @@
   "31424b8da9": "Up, right, down: / a *quarter turn* clockwise. | Next it points [left], / then [up].",
   "451845c5bb": "A three-quarter turn clockwise / *lands the same* / as a [quarter counterclockwise]. | I circle [b].",
   "62b184afd8": "A *half turn* / makes it face / the opposite way. | I draw it / [up, down, up, down].",
-  "c021f551ae": "A quarter turn counterclockwise / *lands the same* / as [three-quarter clockwise]. | I circle [b]."
+  "c021f551ae": "A quarter turn counterclockwise / *lands the same* / as [three-quarter clockwise]. | I circle [b].",
+  "c08ec05383": "The 2 shapes take turns. / *Each shape turns* / a quarter turn clockwise. | Next: an [arrow] / pointing [left], / then a [triangle].",
+  "dedbaf7c18": "Right, up, left, down. / It turns *against the clock*. | A [quarter] turn / [counterclockwise]."
  }
 }

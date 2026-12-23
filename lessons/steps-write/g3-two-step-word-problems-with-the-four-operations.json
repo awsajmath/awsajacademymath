@@ -395,5 +395,42 @@
   ],
   "answer": "17 dates are left.",
   "keep": [{"k": "story", "nums": ["3 plates", "7 dates each", "4 eaten"], "q": "How many dates are left?"}, {"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "?"}]}, [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "eq", "rows": ["3 × 7 = 21"]}], {"k": "bar", "rows": [{"parts": [[17, "?", "w"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, {"k": "eq", "rows": ["21 − 4 = 17"]}]]
+ },
+ "youdo-5": {
+  "goal": "We find: 2 × QR 25, then what is left of QR 80.",
+  "steps": [
+   "Draw a bar model. The whole is QR 80, Maryam's money.",
+   "Find the money spent: 2 × QR 25 = QR 50.",
+   "Count up from QR 50 to QR 80 in jumps of QR 10. Count the jumps.",
+   "So 3 jumps of QR 10 make QR 30. n = 80 − 50 = 30."
+  ],
+  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "say": [
+   "2 caps cost QR 50.",
+   "Count up to QR 80.",
+   "QR 30 is left."
+  ],
+  "answer": "2 × 25 = 50. n = QR 30.",
+  "keep": [0, {"k": "open", "stops": ["0", "QR 25", "?"], "jumps": [[0, 1, "QR 25"], [1, 2, "QR 25"]]}, {"k": "open", "stops": ["QR 50", "QR 60", "QR 70", "QR 80"], "jumps": [[0, 1, "QR 10"], [1, 2, "QR 10"], [2, 3, "QR 10"]]}, {"k": "open", "stops": ["QR 50", "QR 60", "QR 70", "QR 80"], "jumps": [[0, 1, "QR 10"], [1, 2, "QR 10"], [2, 3, "QR 10"], [0, 3, "QR 30", "b"]]}],
+  "seePics": [-1, {"k": "open", "stops": ["0", "QR 25", "?"], "jumps": [[0, 1, "QR 25"], [1, 2, "QR 25"]]}, -1],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n10", "n10", "n5"], {}], ["mon", ["n10", "n10", "n5"], {}]]}, -1, {"k": "open", "stops": ["QR 50", "QR 80"], "jumps": []}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10"], {}], ["t", "QR 50 → QR 80", "b", 30]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10"], {}], ["t", "?", "r", 40]]}]
+ },
+ "youdo-6": {
+  "goal": "We decide: does Huda's answer of 38 eggs left make sense?",
+  "steps": [
+   "Find all the eggs first: 6 trays of 5.",
+   "6 × 5 = 30 eggs in all.",
+   "38 is more than 30. Left must be less than the start.",
+   "Check: 30 − 8 = 22 are left.",
+   "So it does not make sense. 22 eggs are left, not 38."
+  ],
+  "why": "There were only 30 eggs, so fewer than 30 are left.",
+  "say": [
+   "30 − 8 = 22.",
+   "38 does not make sense."
+  ],
+  "answer": "Does not make sense. 22 eggs are left.",
+  "ask": "6 trays have 5 eggs each. 8 eggs break. Huda says, “38 eggs are left.” // Does it make sense? {makes sense|*does not make sense} // 6 × 5 = [30]. 38 is more than that.",
+  "pic": {"fp": "pvc1su", "first": true, "make": [["Make 6 groups of 5 counters. These are the eggs.", {"k": "grp", "n": 6, "each": 5}], ["Put the counters in rows of 10. Count all the eggs.", {"k": "gk", "p": [["cu", [[30, "o"]], {"per": 10}]]}], ["Take away 8. These eggs break. Are there more eggs now, or fewer?", {"k": "gk", "p": [["cu", [[30, "o"]], {"per": 10, "x": 8}]]}]], "see": [["Look at the bar. There are 6 trays. Each tray has 5 eggs.", {"k": "own", "marks": []}], ["Find all the eggs at the start: 6 × 5 = ?", "="], ["8 eggs break. Take them away. The ? is the eggs left.", {"k": "bar", "rows": [{"top": "30 eggs", "parts": [[22, "?", "w"], [8, "8 break", "r"]]}]}], ["Huda says 38 are left. Compare 38 with the 30 eggs at the start.", {"k": "bar", "rows": [{"lab": "start", "parts": [[30, "30 eggs", "o"]]}, {"lab": "Huda", "parts": [[38, "38 eggs left", "p"]]}]}], ["So can 38 eggs be left? Circle one.", [{"k": "bar", "rows": [{"lab": "start", "parts": [[30, "30 eggs", "o"]]}, {"lab": "Huda", "parts": [[38, "38 eggs left", "p"]]}]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": [["fill", 112, 8, 26, 27, "w"], ["t", 125, 22, "30", "b", 26]]}, {"k": "bar", "rows": [{"lab": "start", "parts": [[30, "30 eggs", "o"]]}, {"lab": "Huda", "parts": [[38, "38 eggs left", "p"]]}]}, {"k": "bar", "rows": [{"top": "30 eggs", "parts": [[22, "22", "b"], [8, "8 break", "r"]]}]}, {"k": "bar", "rows": [{"top": "30 eggs", "parts": [[22, "22 eggs left", "b"], [8, "8 break", "r"]]}]}]}
  }
 }

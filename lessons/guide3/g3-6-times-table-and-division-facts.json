@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we explain.", "ask": "Is 45 a multiple of 6?", "look_for": {"right": "No. 42 and 48: 45 is between them. 45 is odd; every multiple of 6 is even.", "mistake": "Circles Yes."}},
   {"n": 17, "say": "Let's check your answers.", "ask": "Why is 45 not a multiple of 6?", "look_for": {"right": "1: 18, 24, 36 · 2: 6; 30; 8 · 3: No. 45 is between 42 and 48.", "mistake": "Writes 5 in ___ ÷ 6 = 5: copies the 5, not 6 × 5 = 30."}},
   {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What number divided by 7 gives 10?", "look_for": {"right": "1: 6; 70 · 2: 9; 6", "mistake": "Writes 17 in ___ ÷ 7 = 10: adds 7 and 10, not multiplies."}},
-  {"n": 19, "say": "Sort each number: a multiple of 6 or not.", "ask": "Is 20 in the 6s count?", "look_for": {"right": "Multiple of 6: 18, 36, 6. Not: 15, 20, 63.", "mistake": "Puts 20 with the multiples because it is even."}},
+  {"n": 19, "say": "Sort each number: a multiple of 6 or not.", "ask": "Is 26 in the 6s count?", "look_for": {"right": "Multiple of 6: 12, 42, 30. Not: 27, 26, 51.", "mistake": "Puts 26 with the multiples because it is even."}},
   {"n": 20, "say": "We know 6 × 8 = 48.", "ask": "What is 48 ÷ 6?", "look_for": {"right": "8; 6", "mistake": "Writes 6 ÷ 48: puts the total second."}},
   {"n": 21, "say": "Find the 3s fact, then double it.", "ask": "What is 4 × 3?", "look_for": {"right": "12; 24", "mistake": "Writes 15 for 4 × 6: adds 3, not doubles."}},
   {"n": 22, "say": "Check each number in the 6s count.", "ask": "Which numbers are multiples of 6?", "look_for": {"right": "12, 24, 36", "mistake": "Circles 32: thinks every even number is a multiple of 6."}},

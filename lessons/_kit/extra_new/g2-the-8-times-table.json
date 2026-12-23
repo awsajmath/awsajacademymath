@@ -1,0 +1,1334 @@
+{
+ "id": "G2_The_8_times_table",
+ "module": "g2_the_8_times_table",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"9 tables. 8 children at each table. How many children?\", work=fr(\"{B} children\") + big(\"9 × 8 = {B}\"), a=\"72 children\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 72}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 72}]\"></div><h4>Introduce</h4><p>In this problem 8 children sit at each table.</p><h4>Teaching point</h4><p>9 groups of 8: 72.</p><h4>How to do it</h4><ol><li>9 tables.</li><li>8 at each.</li><li>9 × 8 = 72.</li></ol><h4>ELL access</h4><p>Students say: “*Multiply* is equal groups. / 9 tables, 8 at each. | 9 × 8 = [72]. / There are [72] children.”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 tables of 8 first (16), then 9 tables.</p><h4>Watch for</h4><p>Writing 17. Response: “9 groups of 8.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 72, &quot;step&quot;: 8, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 8, &quot;&quot;], [8, 16, &quot;&quot;], [16, 24, &quot;&quot;], [24, 32, &quot;&quot;], [32, 40, &quot;&quot;], [40, 48, &quot;&quot;], [48, 56, &quot;&quot;], [56, 64, &quot;&quot;], [64, 72, &quot;&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 9 paper strips of 8 squares. Each strip is a table.</li><li>Line up the strips.</li><li>Count in 8s as you touch each strip.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 80.</li><li>Draw 9 jumps of 8.</li><li>Read the number you land on.</li></ol><h5>Teacher words</h5><p>“9 groups of 8 is 72. Each 8 is double 4, so it is double 9 × 4 = 36.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 9 \\u00d7 8 with your number cards.&quot;, &quot;choices&quot;: [62, 72, 82], &quot;answer&quot;: 72, &quot;correct_when&quot;: &quot;Shows 72 (the number cards): 72 children&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many children at 9 tables with 8 at each?",
+    "steps": [
+     "There are 9 tables. Each table has 8 children.",
+     "9 groups of 8 means multiply: 9 × 8.",
+     "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+     "So there are 72 children. 9 × 8 = 72."
+    ],
+    "why": "9 tables of 8 children make 72.",
+    "say": [
+     "9 tables, 8 at each.",
+     "8, 16, 24, 32, 40, 48, 56, 64, 72.",
+     "9 × 8 = 72."
+    ],
+    "answer": "There are 72 children.",
+    "ask": "9 tables. 8 children at each table. How many children? // [72] children , 9 × 8 = [72]",
+    "pic": {
+     "fp": "zfejp4",
+     "first": true,
+     "make": [
+      [
+       "Put 8 counters in a ring. This is 1 table with 8 children.",
+       {
+        "k": "grp",
+        "n": 1,
+        "each": 8
+       }
+      ],
+      [
+       "Make 9 rings. Each ring has 8 counters.",
+       {
+        "k": "grp",
+        "n": 9,
+        "each": 8
+       }
+      ],
+      [
+       "Count in 8s, ring by ring. How many counters are there?",
+       [
+        {
+         "k": "grp",
+         "n": 9,
+         "each": 8
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 × 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "There are 9 tables. Each table has 8 children.",
+       {
+        "k": "grp",
+        "n": 9,
+        "each": 8
+       }
+      ],
+      [
+       "Draw a number line. Start at 0. Jump 8 for each table. Make 9 jumps.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 72,
+        "step": 8,
+        "lab": [
+         0
+        ],
+        "jumps": [
+         [
+          0,
+          8,
+          "+8"
+         ],
+         [
+          8,
+          16,
+          ""
+         ],
+         [
+          16,
+          24,
+          ""
+         ],
+         [
+          24,
+          32,
+          ""
+         ],
+         [
+          32,
+          40,
+          ""
+         ],
+         [
+          40,
+          48,
+          ""
+         ],
+         [
+          48,
+          56,
+          ""
+         ],
+         [
+          56,
+          64,
+          ""
+         ],
+         [
+          64,
+          72,
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "Count in 8s as you jump. Where is the last jump?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 72,
+        "step": 8,
+        "lab": [
+         0,
+         8,
+         16,
+         24
+        ],
+        "ask": [
+         72
+        ],
+        "jumps": [
+         [
+          0,
+          8,
+          "+8"
+         ],
+         [
+          8,
+          16,
+          ""
+         ],
+         [
+          16,
+          24,
+          ""
+         ],
+         [
+          24,
+          32,
+          ""
+         ],
+         [
+          32,
+          40,
+          ""
+         ],
+         [
+          40,
+          48,
+          ""
+         ],
+         [
+          48,
+          56,
+          ""
+         ],
+         [
+          56,
+          64,
+          ""
+         ],
+         [
+          64,
+          72,
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many children there are.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 72,
+         "step": 8,
+         "lab": [
+          0,
+          8,
+          16,
+          24
+         ],
+         "ask": [
+          72
+         ],
+         "jumps": [
+          [
+           0,
+           8,
+           "+8"
+          ],
+          [
+           8,
+           16,
+           ""
+          ],
+          [
+           16,
+           24,
+           ""
+          ],
+          [
+           24,
+           32,
+           ""
+          ],
+          [
+           32,
+           40,
+           ""
+          ],
+          [
+           40,
+           48,
+           ""
+          ],
+          [
+           48,
+           56,
+           ""
+          ],
+          [
+           56,
+           64,
+           ""
+          ],
+          [
+           64,
+           72,
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 × 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "grp",
+       "n": 9,
+       "each": 8
+      },
+      [
+       {
+        "k": "grp",
+        "n": 9,
+        "each": 8
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 groups of 8 = 9 × 8"
+        ]
+       }
+      ],
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 8,
+       "lab": 8,
+       "jumps": [
+        [
+         0,
+         8,
+         "+8"
+        ],
+        [
+         8,
+         16,
+         ""
+        ],
+        [
+         16,
+         24,
+         ""
+        ],
+        [
+         24,
+         32,
+         ""
+        ],
+        [
+         32,
+         40,
+         ""
+        ],
+        [
+         40,
+         48,
+         ""
+        ],
+        [
+         48,
+         56,
+         ""
+        ],
+        [
+         56,
+         64,
+         ""
+        ],
+        [
+         64,
+         72,
+         ""
+        ]
+       ]
+      },
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 72,
+        "step": 8,
+        "lab": 8,
+        "jumps": [
+         [
+          0,
+          8,
+          "+8"
+         ],
+         [
+          8,
+          16,
+          ""
+         ],
+         [
+          16,
+          24,
+          ""
+         ],
+         [
+          24,
+          32,
+          ""
+         ],
+         [
+          32,
+          40,
+          ""
+         ],
+         [
+          40,
+          48,
+          ""
+         ],
+         [
+          48,
+          56,
+          ""
+         ],
+         [
+          56,
+          64,
+          ""
+         ],
+         [
+          64,
+          72,
+          ""
+         ]
+        ],
+        "ring": [
+         72
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 × 8 = 72"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "9 tables with 8 children at each.",
+    "ask": "How many children are there?",
+    "right": "72 children",
+    "mistake": "Writes 17: adds 9 + 8."
+   },
+   "materials": "9 paper strips (8 squares each)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Hamad says: “40 is in the 4 times-table and the 8 times-table.” Is Hamad right? Explain.\", work=yes_no() + lines(1), a=\"Yes. 10 × 4 = 40 and 5 × 8 = 40.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 8}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 8, &quot;ask&quot;: [5], &quot;answer&quot;: 40}]\"></div><h4>Introduce</h4><p>In this problem we check what Hamad says.</p><h4>Teaching point</h4><p>40 is 10 × 4 and 5 × 8, so it is in both tables. Hamad is right.</p><h4>How to do it</h4><ol><li>Count in 4s to 40.</li><li>Count in 8s to 40.</li><li>Explain.</li></ol><h4>ELL access</h4><p>Students say: “40 is 10 × 4 / and *5 × 8*. | 10 × 4 = [40]. / 5 × 8 = [40]. / Hamad is [right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count in 4s to 40, then in 8s to 40. Ask, is 40 in both?</p><h4>Watch for</h4><p>Saying no. Response: “Find 40 in both.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 8}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 10, &quot;cols&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make cube sticks of 4 until you have 40 cubes.</li><li>Join the sticks in pairs to make 8s.</li><li>Look for any cubes left over.</li></ol><h5>Visual</h5><ol><li>Draw a 4s number line to 40.</li><li>Draw an 8s number line to 40 under it.</li><li>Look for 40 on each line.</li></ol><h5>Teacher words</h5><p>“40 is 10 fours and 5 eights.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Hamad right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes: Yes. 10 \\u00d7 4 = 40 and 5 \\u00d7 8 = 40.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Hamad right that 40 is in the 4 and 8 times-tables?",
+    "steps": [
+     "Count in 4s to 40: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40.",
+     "40 is in the 4s: 10 × 4 = 40.",
+     "Count in 8s to 40: 8, 16, 24, 32, 40.",
+     "40 is in the 8s: 5 × 8 = 40.",
+     "So Yes, Hamad is right. 40 is in both tables."
+    ],
+    "why": "10 × 4 = 40 and 5 × 8 = 40.",
+    "say": [
+     "10 × 4 = 40.",
+     "5 × 8 = 40."
+    ],
+    "answer": "Yes. 40 is in both tables.",
+    "ask": "Hamad says: “40 is in the 4 times-table and the 8 times-table.” Is Hamad right? Explain. {*Yes|No}",
+    "pic": {
+     "fp": "1mwj94u",
+     "first": true,
+     "make": [
+      [
+       "Take 40 counters. Put them in columns of 4. Are any left over?",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 10,
+        "as": "dot",
+        "cuts": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9
+        ]
+       }
+      ],
+      [
+       "Now put the 40 counters in columns of 8. Are any left over?",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 5,
+        "as": "dot",
+        "cuts": [
+         1,
+         2,
+         3,
+         4
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find 40 on a line of 4s. Jump in 4s from 0. Do you land on 40?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 4,
+        "lab": [
+         0,
+         4,
+         8,
+         12,
+         16,
+         20,
+         24,
+         28,
+         32,
+         36,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          4,
+          "+4"
+         ],
+         [
+          4,
+          8,
+          ""
+         ],
+         [
+          8,
+          12,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       }
+      ],
+      [
+       "Now a line of 8s. Jump in 8s from 0. Do you land on 40?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 4,
+         "lab": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40
+         ],
+         "jumps": [
+          [
+           0,
+           4,
+           "+4"
+          ],
+          [
+           4,
+           8,
+           ""
+          ],
+          [
+           8,
+           12,
+           ""
+          ],
+          [
+           12,
+           16,
+           ""
+          ],
+          [
+           16,
+           20,
+           ""
+          ],
+          [
+           20,
+           24,
+           ""
+          ],
+          [
+           24,
+           28,
+           ""
+          ],
+          [
+           28,
+           32,
+           ""
+          ],
+          [
+           32,
+           36,
+           ""
+          ],
+          [
+           36,
+           40,
+           ""
+          ]
+         ],
+         "ring": [
+          40
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 8,
+         "lab": [
+          0,
+          8,
+          16,
+          24,
+          32,
+          40
+         ],
+         "jumps": [
+          [
+           0,
+           8,
+           "+8"
+          ]
+         ],
+         "ring": [
+          40
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 40 on both lines. How many jumps are there on each line?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 4,
+         "lab": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40
+         ],
+         "jumps": [
+          [
+           0,
+           4,
+           "+4"
+          ],
+          [
+           4,
+           8,
+           ""
+          ],
+          [
+           8,
+           12,
+           ""
+          ],
+          [
+           12,
+           16,
+           ""
+          ],
+          [
+           16,
+           20,
+           ""
+          ],
+          [
+           20,
+           24,
+           ""
+          ],
+          [
+           24,
+           28,
+           ""
+          ],
+          [
+           28,
+           32,
+           ""
+          ],
+          [
+           32,
+           36,
+           ""
+          ],
+          [
+           36,
+           40,
+           ""
+          ]
+         ],
+         "ring": [
+          40
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 8,
+         "lab": [
+          0,
+          8,
+          16,
+          24,
+          32,
+          40
+         ],
+         "jumps": [
+          [
+           0,
+           8,
+           "+8"
+          ],
+          [
+           8,
+           16,
+           ""
+          ],
+          [
+           16,
+           24,
+           ""
+          ],
+          [
+           24,
+           32,
+           ""
+          ],
+          [
+           32,
+           40,
+           ""
+          ]
+         ],
+         "ring": [
+          40
+         ]
+        }
+       ]
+      ],
+      [
+       "So is 40 in both times-tables? Circle Yes or No. Write why.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 4,
+         "lab": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40
+         ],
+         "jumps": [
+          [
+           0,
+           4,
+           "+4"
+          ],
+          [
+           4,
+           8,
+           ""
+          ],
+          [
+           8,
+           12,
+           ""
+          ],
+          [
+           12,
+           16,
+           ""
+          ],
+          [
+           16,
+           20,
+           ""
+          ],
+          [
+           20,
+           24,
+           ""
+          ],
+          [
+           24,
+           28,
+           ""
+          ],
+          [
+           28,
+           32,
+           ""
+          ],
+          [
+           32,
+           36,
+           ""
+          ],
+          [
+           36,
+           40,
+           ""
+          ]
+         ],
+         "ring": [
+          40
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 8,
+         "lab": [
+          0,
+          8,
+          16,
+          24,
+          32,
+          40
+         ],
+         "jumps": [
+          [
+           0,
+           8,
+           "+8"
+          ],
+          [
+           8,
+           16,
+           ""
+          ],
+          [
+           16,
+           24,
+           ""
+          ],
+          [
+           24,
+           32,
+           ""
+          ],
+          [
+           32,
+           40,
+           ""
+          ]
+         ],
+         "ring": [
+          40
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 40,
+       "step": 4,
+       "lab": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "+4"
+        ],
+        [
+         4,
+         8,
+         ""
+        ],
+        [
+         8,
+         12,
+         ""
+        ],
+        [
+         12,
+         16,
+         ""
+        ],
+        [
+         16,
+         20,
+         ""
+        ],
+        [
+         20,
+         24,
+         ""
+        ],
+        [
+         24,
+         28,
+         ""
+        ],
+        [
+         28,
+         32,
+         ""
+        ],
+        [
+         32,
+         36,
+         ""
+        ],
+        [
+         36,
+         40,
+         ""
+        ]
+       ],
+       "ring": [
+        40
+       ]
+      },
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 4,
+        "lab": [
+         0,
+         4,
+         8,
+         12,
+         16,
+         20,
+         24,
+         28,
+         32,
+         36,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          4,
+          "+4"
+         ],
+         [
+          4,
+          8,
+          ""
+         ],
+         [
+          8,
+          12,
+          ""
+         ],
+         [
+          12,
+          16,
+          ""
+         ],
+         [
+          16,
+          20,
+          ""
+         ],
+         [
+          20,
+          24,
+          ""
+         ],
+         [
+          24,
+          28,
+          ""
+         ],
+         [
+          28,
+          32,
+          ""
+         ],
+         [
+          32,
+          36,
+          ""
+         ],
+         [
+          36,
+          40,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "10 × 4 = 40"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 4,
+        "lab": [
+         0,
+         4,
+         8,
+         12,
+         16,
+         20,
+         24,
+         28,
+         32,
+         36,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          4,
+          "+4"
+         ],
+         [
+          4,
+          8,
+          ""
+         ],
+         [
+          8,
+          12,
+          ""
+         ],
+         [
+          12,
+          16,
+          ""
+         ],
+         [
+          16,
+          20,
+          ""
+         ],
+         [
+          20,
+          24,
+          ""
+         ],
+         [
+          24,
+          28,
+          ""
+         ],
+         [
+          28,
+          32,
+          ""
+         ],
+         [
+          32,
+          36,
+          ""
+         ],
+         [
+          36,
+          40,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 8,
+        "lab": [
+         0,
+         8,
+         16,
+         24,
+         32,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          8,
+          "+8"
+         ],
+         [
+          8,
+          16,
+          ""
+         ],
+         [
+          16,
+          24,
+          ""
+         ],
+         [
+          24,
+          32,
+          ""
+         ],
+         [
+          32,
+          40,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       }
+      ],
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 8,
+        "lab": [
+         0,
+         8,
+         16,
+         24,
+         32,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          8,
+          "+8"
+         ],
+         [
+          8,
+          16,
+          ""
+         ],
+         [
+          16,
+          24,
+          ""
+         ],
+         [
+          24,
+          32,
+          ""
+         ],
+         [
+          32,
+          40,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 8 = 40"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 4,
+        "lab": [
+         0,
+         4,
+         8,
+         12,
+         16,
+         20,
+         24,
+         28,
+         32,
+         36,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          4,
+          "+4"
+         ],
+         [
+          4,
+          8,
+          ""
+         ],
+         [
+          8,
+          12,
+          ""
+         ],
+         [
+          12,
+          16,
+          ""
+         ],
+         [
+          16,
+          20,
+          ""
+         ],
+         [
+          20,
+          24,
+          ""
+         ],
+         [
+          24,
+          28,
+          ""
+         ],
+         [
+          28,
+          32,
+          ""
+         ],
+         [
+          32,
+          36,
+          ""
+         ],
+         [
+          36,
+          40,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 8,
+        "lab": [
+         0,
+         8,
+         16,
+         24,
+         32,
+         40
+        ],
+        "jumps": [
+         [
+          0,
+          8,
+          "+8"
+         ],
+         [
+          8,
+          16,
+          ""
+         ],
+         [
+          16,
+          24,
+          ""
+         ],
+         [
+          24,
+          32,
+          ""
+         ],
+         [
+          32,
+          40,
+          ""
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find 40 in the 4s and in the 8s.",
+    "ask": "Is Hamad right?",
+    "right": "Yes. 10 × 4 = 40 and 5 × 8 = 40.",
+    "mistake": "Says no: thinks a number is in one table only."
+   },
+   "materials": "40 linking cubes"
+  }
+ ]
+}

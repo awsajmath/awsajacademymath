@@ -1,0 +1,455 @@
+{
+ "id": "G1_Interpret_pictograms_1_1",
+ "module": "g1_interpret_pictograms_1_1",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Some children counted insects. How many insects did the children see altogether?\", svg=pictogram([\"butterfly\", \"bee\", \"ant\"], [4, 0, 5], sym=\"circle\", key=\"1 insect\", head=(\"Insect\", \"Number of insects\"), slots=5),\n work=big(\"{B} insects\"), a=\"4 + 0 + 5 = 9 insects\", notes=\"Add every row. The bee row is 0, so it adds nothing.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 0, 5], &quot;answer&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem we find altogether.</p><h4>Teaching point</h4><p>Add every row: 4 + 0 + 5 = 9.</p><h4>How to do it</h4><ol><li>Butterfly 4.</li><li>Bee 0.</li><li>Ant 5.</li><li>4 + 0 + 5 = 9.</li></ol><h4>ELL access</h4><p>Students say: “*Altogether* means / add every row. | 4 + 0 + 5 = [9]. / [9] insects.”</p><h4>Tier 2-3 access</h4><p>Give the first step: butterfly 4, bee 0, ant 5 are written. Student adds.</p><h4>Watch for</h4><p>Writing 5 (one row). Response: “Altogether: every row.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 0, 5], &quot;answer&quot;: 9}, {&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;butterfly&quot;, &quot;bee&quot;, &quot;ant&quot;], &quot;vals&quot;: [4, 0, 5], &quot;key&quot;: 1, &quot;unit&quot;: &quot;insects&quot;, &quot;icon&quot;: &quot;circle&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a cube tower for each row. An empty row is 0.</li><li>Snap the towers together.</li><li>Count all the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 0, 5]}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model.</li><li>Write each row's number in a part.</li><li>Add the parts to find the whole.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 0, 5]}]\"></div><h5>Teacher words</h5><p>“Altogether means every row. The parts make the whole: 9.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;butterfly&quot;, &quot;bee&quot;, &quot;ant&quot;], &quot;vals&quot;: [4, 0, 5], &quot;key&quot;: 1, &quot;unit&quot;: &quot;insects&quot;, &quot;icon&quot;: &quot;circle&quot;}, {&quot;k&quot;: &quot;tally&quot;, &quot;cats&quot;: [&quot;butterfly&quot;, &quot;bee&quot;, &quot;ant&quot;], &quot;counts&quot;: [4, 0, 5]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;butterfly&quot;, &quot;bee&quot;, &quot;ant&quot;], &quot;vals&quot;: [4, 0, 5], &quot;step&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many insects the children saw on your fingers or a card.&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;correct_when&quot;: &quot;Shows 9 after the steps: 4 + 0 + 5 = 9 insects&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;butterfly&quot;, &quot;bee&quot;, &quot;ant&quot;], &quot;vals&quot;: [4, 0, 5], &quot;key&quot;: 1, &quot;unit&quot;: &quot;insects&quot;, &quot;icon&quot;: &quot;circle&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many insects the children saw altogether.",
+    "steps": [
+     "Look at every row. The key: 1 circle = 1 insect.",
+     "Count the circles in each row.",
+     "Butterfly is 4, bee is 0 and ant is 5.",
+     "Add 2 numbers first. Then add the next one.",
+     "So 4 + 0 = 4 and 4 + 5 = 9. 4 + 0 + 5 = 9 insects."
+    ],
+    "why": "All the rows added together give the total.",
+    "say": [
+     "Count each row.",
+     "Add 2 numbers at a time.",
+     "There are 9 insects."
+    ],
+    "answer": "4 + 0 + 5 = 9 insects.",
+    "ask": "Some children counted insects. How many insects did the children see altogether? // [9] insects",
+    "pic": {
+     "fp": "1d3yapa",
+     "first": true,
+     "make": [
+      [
+       "Put 1 red counter for each butterfly.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "lab": "butterfly"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "There are no bees. Put 1 blue counter for each ant.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ]
+          ],
+          {
+           "lab": "butterfly"
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            5,
+            "b"
+           ]
+          ],
+          {
+           "lab": "ant"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Push them together. Count all the counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ],
+           [
+            5,
+            "b"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the key. 1 circle is 1 insect.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          164,
+          2,
+          256,
+          56
+         ]
+        ],
+        "crop": [
+         -2,
+         0,
+         486,
+         312
+        ]
+       }
+      ],
+      [
+       "Count the circles in the butterfly row and the bee row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          165,
+          133,
+          262,
+          50
+         ],
+         [
+          "ring",
+          165,
+          193,
+          262,
+          50
+         ]
+        ],
+        "crop": [
+         -2,
+         0,
+         486,
+         312
+        ]
+       }
+      ],
+      [
+       "Count the circles in the ant row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          165,
+          253,
+          262,
+          50
+         ],
+         [
+          "t",
+          455,
+          158,
+          "4",
+          "b",
+          34
+         ],
+         [
+          "t",
+          455,
+          218,
+          "0",
+          "b",
+          34
+         ]
+        ],
+        "crop": [
+         -2,
+         0,
+         486,
+         312
+        ]
+       }
+      ],
+      [
+       "Draw a part-whole model. Write each part.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "4",
+           "0",
+           "5"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "So add the parts. Write how many insects.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           455,
+           158,
+           "4",
+           "b",
+           34
+          ],
+          [
+           "t",
+           455,
+           218,
+           "0",
+           "b",
+           34
+          ],
+          [
+           "t",
+           455,
+           278,
+           "5",
+           "b",
+           34
+          ]
+         ],
+         "crop": [
+          -2,
+          0,
+          486,
+          312
+         ],
+         "h": 210
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "4 + 0 + 5 = [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         164,
+         2,
+         256,
+         56
+        ]
+       ],
+       "crop": [
+        -2,
+        0,
+        486,
+        312
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         165,
+         133,
+         262,
+         50
+        ],
+        [
+         "ring",
+         165,
+         193,
+         262,
+         50
+        ],
+        [
+         "ring",
+         165,
+         253,
+         262,
+         50
+        ]
+       ],
+       "crop": [
+        -2,
+        0,
+        486,
+        312
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         455,
+         158,
+         "4",
+         "b",
+         34
+        ],
+        [
+         "t",
+         455,
+         218,
+         "0",
+         "b",
+         34
+        ],
+        [
+         "t",
+         455,
+         278,
+         "5",
+         "b",
+         34
+        ]
+       ],
+       "crop": [
+        -2,
+        0,
+        486,
+        312
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "?",
+         [
+          "4",
+          "0",
+          "5"
+         ]
+        ],
+        [
+         "eq",
+         "4 + 0 + 5 = [?]",
+         38
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          455,
+          158,
+          "4",
+          "b",
+          34
+         ],
+         [
+          "t",
+          455,
+          218,
+          "0",
+          "b",
+          34
+         ],
+         [
+          "t",
+          455,
+          278,
+          "5",
+          "b",
+          34
+         ]
+        ],
+        "crop": [
+         -2,
+         0,
+         486,
+         312
+        ],
+        "h": 230
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "4 + 0 + 5 = {b:9}",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Put together: add every row.",
+    "ask": "What is 4 + 0 + 5?",
+    "right": "4 + 0 + 5 = 9 insects",
+    "mistake": "Writes 5: counts only the ant row."
+   },
+   "materials": "9 linking cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Find how many children chose cheese or chicken.\", svg=SAND, work=big(\"{B} children\"), a=\"7 + 3 = 10 children\",\n notes=\"Count cheese (7), count chicken (3), add: 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 3], &quot;answer&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we add 2 rows.</p><h4>Teaching point</h4><p>Cheese or chicken: 7 + 3 = 10.</p><h4>How to do it</h4><ol><li>Cheese 7.</li><li>Chicken 3.</li><li>7 + 3 = 10.</li></ol><h4>ELL access</h4><p>Students say: “Cheese *or* chicken / means add both rows. | 7 + 3 = [10]. / [10] children.”</p><h4>Tier 2-3 access</h4><p>Give the first step: cheese 7 and chicken 3 are written. Student adds 7 + 3.</p><h4>Watch for</h4><p>Subtracting. Response: “Cheese or chicken: put them together.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 3], &quot;answer&quot;: 10}, {&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;cheese&quot;, &quot;egg&quot;, &quot;chicken&quot;, &quot;tuna&quot;], &quot;vals&quot;: [7, 5, 3, 0], &quot;key&quot;: 1, &quot;unit&quot;: &quot;children&quot;, &quot;icon&quot;: &quot;square&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a cube tower for the cheese row and the chicken row.</li><li>Snap the towers together.</li><li>Count all the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 3]}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model.</li><li>Write the cheese and chicken numbers in the parts.</li><li>Add the parts to find the whole.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 3]}]\"></div><h5>Teacher words</h5><p>“Altogether means every row. The parts make the whole: 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;cheese&quot;, &quot;egg&quot;, &quot;chicken&quot;, &quot;tuna&quot;], &quot;vals&quot;: [7, 5, 3, 0], &quot;key&quot;: 1, &quot;unit&quot;: &quot;children&quot;, &quot;icon&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;tally&quot;, &quot;cats&quot;: [&quot;cheese&quot;, &quot;egg&quot;, &quot;chicken&quot;, &quot;tuna&quot;], &quot;counts&quot;: [7, 5, 3, 0]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;cheese&quot;, &quot;egg&quot;, &quot;chicken&quot;, &quot;tuna&quot;], &quot;vals&quot;: [7, 5, 3, 0], &quot;step&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many children chose cheese or chicken on your fingers or a card.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;correct_when&quot;: &quot;Shows 10 after the steps: 7 + 3 = 10 children&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;cheese&quot;, &quot;egg&quot;, &quot;chicken&quot;, &quot;tuna&quot;], &quot;vals&quot;: [7, 5, 3, 0], &quot;key&quot;: 1, &quot;unit&quot;: &quot;children&quot;, &quot;icon&quot;: &quot;square&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many children chose cheese or chicken.",
+    "steps": [
+     "Find the cheese and chicken rows. The key: 1 square = 1 child.",
+     "Count the squares in each row.",
+     "Cheese is 7 and chicken is 3.",
+     "So 7 + 3 = 10 children."
+    ],
+    "why": "All the rows added together give the total.",
+    "say": [
+     "Count each row.",
+     "7 + 3 = 10.",
+     "There are 10 children."
+    ],
+    "answer": "7 + 3 = 10 children."
+   },
+   "g3": {
+    "say": "Cheese or chicken means add both rows.",
+    "ask": "What is 7 + 3?",
+    "right": "7 + 3 = 10 children",
+    "mistake": "Gives only the cheese row."
+   },
+   "materials": "10 linking cubes"
+  }
+ ]
+}

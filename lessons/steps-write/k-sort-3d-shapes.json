@@ -715,5 +715,22 @@
   ],
   "answer": "Spheres: A, C. Cylinders: B, D.",
   "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 32, 72, 112], ["ring", 184, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40]]}, {"k": "own", "marks": [["ring", 96, 32, 72, 112], ["ring", 272, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}, {"k": "own", "marks": [["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: the shape in the wrong group.",
+  "steps": [
+   "The spheres hoop has only spheres. It is right.",
+   "Look in the cylinders hoop. Say each name.",
+   "One shape is not a cylinder. It has a point.",
+   "So circle the cone in the cylinders hoop."
+  ],
+  "why": "A cone is not a cylinder. It has a point.",
+  "say": [
+   "This hoop is for cylinders.",
+   "A cone is not a cylinder.",
+   "Circle the cone."
+  ],
+  "answer": "The cone is in the wrong group. It is in the cylinders hoop.",
+  "pic": {"fp": "xpp7bl", "make": [["Make 2 hoops of real shapes like this.", {"k": "own", "crop": [0, 0, 522, 250]}], ["Pick up this one. Is it a cylinder?", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["ring", 327, 56, 61, 81], ["t", 394, 228, "?", "b", 30]]}], ["Yes. It is a cylinder. It stays.", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["ring", 327, 56, 61, 81], ["t", 394, 228, "cylinder", "k", 24]]}], ["Pick up the others here. Is each one a cylinder?", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["ring", 397, 58, 67, 77], ["ring", 363.5, 129, 61, 81], ["t", 394, 228, "?", "b", 30]]}]], "see": [["Read the name on each hoop.", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["ring", 54, 3, 148, 54], ["ring", 305, 3, 178, 54]]}], ["Look in this hoop. Is each one a sphere?", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["path", "M200,53 A120,85 0 1,1 56,53", "y"], ["t", 128, 228, "?", "b", 30]]}], ["Yes. Each one is a sphere.", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["path", "M200,53 A120,85 0 1,1 56,53", "y"], ["t", 128, 228, "yes", "k", 26]]}], ["Look in this hoop. Is each one a cylinder?", {"k": "own", "crop": [0, 0, 522, 250], "marks": [["path", "M466,53 A120,85 0 1,1 322,53", "y"], ["t", 128, 228, "yes", "k", 26], ["t", 394, 228, "?", "b", 30]]}], ["So circle the one that is not a cylinder.", {"k": "own"}]], "first": true, "write": [{"k": "own", "crop": [0, 0, 522, 250], "marks": [["path", "M200,53 A120,85 0 1,1 56,53", "y"], ["t", 128, 228, "yes", "k", 26]]}, {"k": "own", "crop": [0, 0, 522, 250], "marks": [["path", "M466,53 A120,85 0 1,1 322,53", "y"], ["t", 394, 228, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 522, 250], "marks": [["path", "M466,53 A120,85 0 1,1 322,53", "y"], ["t", 394, 228, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 522, 250], "marks": [["ring", 397, 58, 67, 77, "b"]]}]}
  }
 }

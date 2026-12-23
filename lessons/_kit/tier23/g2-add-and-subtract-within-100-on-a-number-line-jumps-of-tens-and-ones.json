@@ -34,6 +34,8 @@
   "a353c60d0a": "Smaller: 52 + 10 first (62). Then 52 + 20.",
   "a8d357c24c": "Fewer: do the ten jump back only, 74 − 10. Then the 2 ones.",
   "387f0b9b9e": "Fewer: do the tens jumps back only, 49 − 20. Then the 1 one.",
-  "dd5fc7701d": "Fewer: do the tens jumps back only, 49 − 20. Then the 1 one."
+  "dd5fc7701d": "Fewer: do the tens jumps back only, 49 − 20. Then the 1 one.",
+  "6810046e46": "Fewer: count the big jumps only first (20). Then the small jumps.",
+  "e621657fab": "Smaller: 61 + 10 first (71). Then 61 + 30."
  }
 }

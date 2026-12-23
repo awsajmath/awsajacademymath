@@ -18,7 +18,7 @@
   {"n": 16, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "9 · 5 · 692 − 147 = 545", "mistake": "Writes 8 in the tens: forgets 1 ten was exchanged."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "Which subtractions need an exchange?", "look_for": {"right": "1: 129 · 517 · 2: 323 − 117 (3 − 7) and 447 − 129 (7 − 9). Not 658 − 144 or 963 − 531 · 3: 9 · 5 · 692 − 147 = 545", "mistake": "2: circles 658 − 144: looks at the tens, not the ones."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 62 − 18?", "look_for": {"right": "5 tens 12 ones · 12 − 8 = 4 · 5 − 1 = 4 · 44", "mistake": "Writing 56: doing 8 − 2."}},
-  {"n": 19, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "542 − 225 = 317", "mistake": "Writes 3 in the tens box: forgets 1 ten was exchanged."}},
+  {"n": 19, "say": "Work back from the answer to find each digit.", "ask": "What are the missing digits?", "look_for": {"right": "763 − 348 = 415", "mistake": "Writes 5 in the tens box: forgets 1 ten was exchanged."}},
   {"n": 20, "say": "Not enough ones, so exchange a ten.", "ask": "What is the answer?", "look_for": {"right": "7 tens 12 ones · 346", "mistake": "Writes 356: exchanges a ten but does not cross out 8 tens."}},
   {"n": 21, "say": "Subtract each column, ones first.", "ask": "What is the answer?", "look_for": {"right": "306", "mistake": "Writes 36: leaves out the 0 in the tens."}},
   {"n": 22, "say": "Check the ones column first.", "ask": "Is Yousef right?", "look_for": {"right": "No", "mistake": "Circles Yes: takes 3 from 8 in the ones, not exchanging."}},

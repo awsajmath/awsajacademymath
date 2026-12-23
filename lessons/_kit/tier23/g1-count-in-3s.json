@@ -30,6 +30,10 @@
   "01e8baa8fd": "Smaller: 2 days first: 12, 15, 18. Then 4 days.",
   "15bdaa0cfc": "Fewer: count in 2s and 3s to 6 only. Ask, which number is in both? Then go on to 18.",
   "2957a451f7": "Give the first step: 0, 3, 6 is said together. Student does one more jump: 9.",
-  "29cd8fcff3": "Smaller: count in 3s from 0 to 9 first. Then 36 + 3 = 39 on 3 fingers."
+  "29cd8fcff3": "Smaller: count in 3s from 0 to 9 first. Then 36 + 3 = 39 on 3 fingers.",
+  "c7ae8cbf26": "Fewer: fill 18, 21, 24 only. Then keep going to 33.",
+  "e6ba06e2e6": "Fewer: check only 37 and 40, then 40 and 42. Ask, is it 3 more?",
+  "45645dfd32": "Smaller: count in 3s to 12 first, a finger on each. Then go on to 24, 27.",
+  "fc57b4f7a4": "Smaller: count back in 3s from 12 first: 12, 9, 6, 3. Then from 51."
  }
 }

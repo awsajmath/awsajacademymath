@@ -20,7 +20,7 @@
   {"n": 18, "say": "Let's circle 1 answer.", "ask": "Which picture shows equal groups?", "look_for": {"right": "b)", "mistake": "Circles a): does not count each plate."}},
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Yes · 2: 3 equal groups of 3 · 3: No · 4: 5 equal groups of 4 · 5: b)", "mistake": "1: circles No: does not count each plate."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "Are the groups equal?", "look_for": {"right": "No", "mistake": "Circles Yes: does not count the middle plate."}},
-  {"n": 21, "say": "Let's make the groups equal.", "ask": "Where does the 1 more counter go?", "look_for": {"right": "Draw 1 on the plate with 2: 3 equal groups of 3.", "mistake": "Draws on a plate with 3: does not count each plate."}},
+  {"n": 21, "say": "Let's make the groups equal.", "ask": "Where does the 1 more counter go?", "look_for": {"right": "Draw 1 on the plate with 3: 3 equal groups of 4.", "mistake": "Draws on a plate with 4: does not count each plate."}},
   {"n": 22, "say": "Let's make equal groups.", "ask": "Can you draw 2 dots on each plate?", "look_for": {"right": "2 dots on each plate", "mistake": "Draws 3 on one plate."}},
   {"n": 23, "say": "The groups look different.", "ask": "Are they equal?", "look_for": {"right": "Yes. Each has 5.", "mistake": "Circles No: looks at the shape, not the number."}},
   {"n": 24, "say": "Let's check what Dhiyab says.", "ask": "Is it true or false?", "look_for": {"right": "True. Each hand has 5 fingers.", "mistake": "Circles False: does not count the fingers on each hand."}},

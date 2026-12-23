@@ -432,5 +432,39 @@
    "60 + 40 = 100."
   ],
   "answer": "60 + 40 = 100."
+ },
+ "youdo-8": {
+  "goal": "We find: 74 dh + ? = 100 dh",
+  "steps": [
+   "Draw a number line from 74 dh to 100 dh.",
+   "Jump from 74 dh to 80 dh: 6 dh.",
+   "Jump from 80 dh to 100 dh: 20 dh.",
+   "So 6 dh + 20 dh = 26 dh. 74 dh + 26 dh = 100 dh."
+  ],
+  "why": "QR 1 is 100 dh. We count up to 100 dh.",
+  "say": [
+   "Count on to 80.",
+   "Then count on to 100.",
+   "26 dh more."
+  ],
+  "answer": "26 dh",
+  "keep": [{"k": "open", "stops": ["74 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["74 dh", "80 dh", "100 dh"], "jumps": [[0, 1, "6 dh"]]}, {"k": "open", "stops": ["74 dh", "80 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "20 dh"]]}, {"k": "open", "stops": ["74 dh", "80 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "20 dh"], [0, 2, "26 dh", "b"]]}]
+ },
+ "youdo-9": {
+  "goal": "We decide: is 25 dh + 25 dh + 25 dh equal to QR 1?",
+  "steps": [
+   "Start with one coin: 25 dh.",
+   "25 + 25 = 50.",
+   "QR 1 is 100 dh.",
+   "So 50 + 25 = 75. That is less than QR 1. Circle False."
+  ],
+  "why": "The coins add to 75 dh, but 1 riyal is 100 dh. We need 25 dh more.",
+  "say": [
+   "25, 50, 75.",
+   "100 dh is QR 1.",
+   "It is false."
+  ],
+  "answer": "False. 25 + 25 + 25 = 75 dh. QR 1 is 100 dh.",
+  "pic": {"fp": "i805ud", "make": [["Put three 25 dh coins on the table.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25"]]]}], ["Put two 25 dh coins together. 25 + 25 = ?", {"k": "gk", "p": [["row", ["mon", ["c25", "c25"]], ["t", "? dh", "r", 28]]]}], ["25 + 25 = 50. That is the same as a 50 dh coin.", {"k": "gk", "p": [["row", ["mon", ["c25", "c25"]], ["t", "50 dh", "n", 28]], ["row", ["mon", ["c50"]], ["t", "50 dh", "n", 28]]]}], ["Count 50 and 25. Is it the same as QR 1?", [{"k": "gk", "p": [["row", ["mon", ["c25", "c25"]], ["mon", ["c25"]], ["t", "? dh", "r", 28]]]}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["t", "QR 1 = 100 dh", "n", 28], {"gap": 30}]]}]]], "see": [["Read the value of each coin.", {"k": "own"}], ["Start with the first 25 dh coin. Jump 25.", [{"k": "own", "marks": [["ring", 4, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"]]}]], ["Now the next 25 dh coin. 25 + 25 = ?", [{"k": "own", "marks": [["ring", 78, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]], "ask": [50]}]], ["25 + 25 = 50. We are at 50.", [{"k": "own", "marks": [["ring", 78, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]], "pts": [[50, "", "r"]]}]], ["Find QR 1 on the line. QR 1 is 100 dh.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]], "pts": [[50, "", "r"], [100, "QR 1", "b"]]}]], ["So jump the last 25 dh from 50. Do you stop at QR 1? Circle True or False.", [{"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]], "pts": [[50, "", "r"], [100, "QR 1", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]], "write": [[{"k": "own", "marks": [["ring", 4, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"]]}], [{"k": "own", "marks": [["ring", 78, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]], "pts": [[50, "", "r"]]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]], "pts": [[50, "", "r"], [100, "QR 1", "b"]]}], [{"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 75, "25 dh"]], "pts": [[75, "", "r"], [100, "QR 1", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]}
  }
 }

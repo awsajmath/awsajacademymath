@@ -1,0 +1,376 @@
+{
+ "id": "G3_Draw_2_D_shapes_on_a_grid",
+ "module": "g3_draw_2_d_shapes_on_a_grid",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"A, B and C are 3 vertices of a square. Find D. Plot it.\", svg=g(lab([(3, 1), (7, 1), (7, 5)])), work=big(\"D \" + PAIR), a=\"D (3, 5)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[3, 1, &quot;A&quot;], [7, 1, &quot;B&quot;], [7, 5, &quot;C&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[3, 1, &quot;A&quot;], [7, 1, &quot;B&quot;], [7, 5, &quot;C&quot;]]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;grid&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;given&quot;: [[3, 1], [7, 1], [7, 5]], &quot;ways&quot;: [[[3, 5]]]}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;x&quot;, &quot;y&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;], &quot;data&quot;: [[3, 1], [7, 1], [7, 5], [&quot;?&quot;, &quot;?&quot;]], &quot;answers&quot;: [3, 5], &quot;work&quot;: {&quot;do&quot;: &quot;xy&quot;, &quot;pts&quot;: [[3, 1, &quot;A&quot;], [7, 1, &quot;B&quot;], [7, 5, &quot;C&quot;], [3, 5, &quot;D&quot;, 2]], &quot;ansp&quot;: [3], &quot;join&quot;: [[0, 1], [1, 2], [2, 3], [3, 0]], &quot;say&quot;: [&quot;Write the 3 vertices: {(3, 1)}, {(7, 1)}, {(7, 5)}.&quot;, &quot;In a square each x comes 2 times and each y comes 2 times. |x is 3|. ~y is 5~.&quot;, &quot;The 4th vertex is [D (3, 5)]. // Opposite sides are equal and straight. // Go *3* across and *5* up.&quot;], &quot;eq&quot;: [&quot;D is&quot;, &quot;(3, 5)&quot;], &quot;guide&quot;: [[3, &quot;x&quot;, 1], [5, &quot;y&quot;, 1]]}}]\"></div><h4>Introduce</h4><p>In this problem we find the 4th vertex of a square.</p><h4>Teaching point</h4><p>Each side is 4 squares; D is above A and level with C: (3, 5).</p><h4>How to do it</h4><ol><li>Side AB is 4 squares.</li><li>Go up 4 from A.</li><li>D (3, 5).</li></ol><h4>ELL access</h4><p>Students say: “A *square* has / 4 equal sides. / Each side is 4 squares. | D is above A, / level with C. / D is at [(3, 5)].”</p><h4>Tier 2-3 access</h4><p>Give the first step: count up 4 from A. Student writes D.</p><h4>Watch for</h4><p>Writing (5, 3). Response: “Across first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[3, 1, &quot;A&quot;], [7, 1, &quot;B&quot;], [7, 5, &quot;C&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a paper square with sides of 4 squares.</li><li>Put 3 corners on A, B and C.</li><li>The 4th corner is D.</li><li>Count across, then up, to D.</li></ol><h5>Visual</h5><ol><li>Count the squares from A to B: 4.</li><li>Count 4 up from A.</li><li>Draw a cross there for D.</li><li>Count across, then up, to D.</li></ol><h5>Teacher words</h5><p>“All 4 sides of a square are equal.”</p><h5>More ideas</h5><p>Count the side AB first.</p></details>",
+   "steps": {
+    "goal": "We find: D, the 4th vertex of the square. We plot it.",
+    "steps": [
+     "Count the squares from A to B: 4.",
+     "A square has 4 equal sides, so each side is 4.",
+     "Count up 4 squares from A.",
+     "D is level with C: 3 across, 5 up.",
+     "So D is at (3, 5)."
+    ],
+    "why": "D is 4 squares above A and level with C, so all 4 sides are 4 squares long.",
+    "say": [
+     "A square has 4 equal sides.",
+     "Each side is 4 squares.",
+     "D is above A.",
+     "D is at (3, 5)."
+    ],
+    "answer": "D is at (3, 5)."
+   },
+   "g3": {
+    "say": "A, B and C are 3 vertices of a square.",
+    "ask": "How long is side AB?",
+    "right": "D (3, 5)",
+    "mistake": "Writes (5, 3): goes up first, then across."
+   },
+   "materials": "1 paper square"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Khalid joins (1, 2), (6, 5), (6, 2), (1, 5) in this order. Khalid says: “It is a rectangle.” Circle True or False.\",\n             svg=g(shapes=[([(1, 2), (6, 5), (6, 2), (1, 5)], BLU)], write=False), work=TF,\n             a=\"False. Join the vertices in order around the shape: (1, 2), (6, 2), (6, 5), (1, 5) makes a rectangle.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 2, &quot;1&quot;], [6, 5, &quot;2&quot;], [6, 2, &quot;3&quot;], [1, 5, &quot;4&quot;]]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 8, &quot;y1&quot;: 6, &quot;steps&quot;: [[&quot;Plot the points. Khalid joins them {in this order}: 1, 2, 3, 4.&quot;, [&quot;pt&quot;, &quot;a&quot;, 1, 2, &quot;1&quot;, &quot;y&quot;, &quot;d&quot;], [&quot;pt&quot;, &quot;b&quot;, 6, 5, &quot;2&quot;, &quot;y&quot;], [&quot;pt&quot;, &quot;c&quot;, 6, 2, &quot;3&quot;, &quot;y&quot;, &quot;d&quot;], [&quot;pt&quot;, &quot;d&quot;, 1, 5, &quot;4&quot;, &quot;y&quot;]], [&quot;Join 1 to 2, 2 to 3, 3 to 4, 4 to 1. |2 lines cross|.&quot;, [&quot;jn&quot;, &quot;j&quot;, [[1, 2], [6, 5], [6, 2], [1, 5], [1, 2]], &quot;o&quot;]], [&quot;Now join the vertices ~around~ the shape. It has 4 square corners: a rectangle.&quot;, [&quot;-&quot;, &quot;j&quot;], [&quot;sh&quot;, &quot;s&quot;, [[1, 2], [6, 2], [6, 5], [1, 5]], &quot;g&quot;]], [&quot;Khalid&#x27;s order does not make a rectangle. Circle [False]. // The lines cross in the middle. // Go *around* the shape.&quot;, [&quot;-&quot;, &quot;s&quot;], [&quot;jn&quot;, &quot;j&quot;, [[1, 2], [6, 5], [6, 2], [1, 5], [1, 2]], &quot;b&quot;]]], &quot;eq&quot;: [&quot;Is it a rectangle?&quot;, &quot;False&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;sides&quot;, &quot;vertices&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid's joining.</p><h4>Teaching point</h4><p>Joining out of order crosses the lines. In order around the outside, the points make a rectangle.</p><h4>How to do it</h4><ol><li>Look: the lines cross.</li><li>Join around the outside.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “I join in order / *around* the shape. | Khalid's lines cross. / It is [false]. / In order, it is a [rectangle].”</p><h4>Tier 2-3 access</h4><p>Point: trace Khalid's lines with a finger. Ask, do they cross? Then join around the outside.</p><h4>Watch for</h4><p>Circling True. Response: “Do the sides of a rectangle cross?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 2], [6, 2], [6, 5], [1, 5]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Find the 4 points on a geoboard.</li><li>Join them with a band in Khalid's order.</li><li>Look at the shape the band makes.</li><li>Join them around the outside.</li></ol><h5>Visual</h5><ol><li>Draw Khalid's shape.</li><li>Draw the shape again going around the outside.</li><li>Compare the 2 shapes.</li></ol><h5>Teacher words</h5><p>“Join the vertices in order around the outside.”</p><h5>More ideas</h5><p>Walk around the 4 points on a floor grid.</p></details>",
+   "steps": {
+    "goal": "We decide: is Khalid's shape a rectangle?",
+    "steps": [
+     "Join the points in Khalid's order. The lines cross.",
+     "The sides of a rectangle do not cross.",
+     "Join around the outside: (1, 2), (6, 2), (6, 5), (1, 5). This makes a rectangle.",
+     "So Khalid's shape is not a rectangle. Circle False."
+    ],
+    "why": "The order matters. Join the vertices one by one around the outside.",
+    "say": [
+     "The lines cross.",
+     "Go around the outside.",
+     "It is False."
+    ],
+    "answer": "False. Khalid's lines cross. Join the points in order around the outside to make a rectangle.",
+    "pic": {
+     "make": [
+      [
+       "Put 4 pegs on a geoboard: (1, 2), (6, 5), (6, 2) and (1, 5).",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "pts": [
+         [
+          1,
+          2,
+          "",
+          "o"
+         ],
+         [
+          6,
+          5,
+          "",
+          "o"
+         ],
+         [
+          6,
+          2,
+          "",
+          "o"
+         ],
+         [
+          1,
+          5,
+          "",
+          "o"
+         ]
+        ],
+        "arrows": []
+       }
+      ],
+      [
+       "Put string from peg to peg in Khalid's order: 1, 2, 3, 4, back to 1. Look at the middle.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "pts": [
+         [
+          1,
+          2,
+          "1",
+          "o"
+         ],
+         [
+          6,
+          5,
+          "2",
+          "o"
+         ],
+         [
+          6,
+          2,
+          "3",
+          "o"
+         ],
+         [
+          1,
+          5,
+          "4",
+          "o"
+         ]
+        ],
+        "arrows": [],
+        "polys": [
+         {
+          "p": [
+           [
+            1,
+            2
+           ],
+           [
+            6,
+            5
+           ],
+           [
+            6,
+            2
+           ],
+           [
+            1,
+            5
+           ]
+          ],
+          "c": "g"
+         }
+        ]
+       }
+      ],
+      [
+       "Now put the string around the outside of the pegs. What is different?",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "pts": [
+         [
+          1,
+          2,
+          "",
+          "o"
+         ],
+         [
+          6,
+          5,
+          "",
+          "o"
+         ],
+         [
+          6,
+          2,
+          "",
+          "o"
+         ],
+         [
+          1,
+          5,
+          "",
+          "o"
+         ]
+        ],
+        "arrows": [],
+        "polys": [
+         {
+          "p": [
+           [
+            1,
+            2
+           ],
+           [
+            6,
+            2
+           ],
+           [
+            6,
+            5
+           ],
+           [
+            1,
+            5
+           ]
+          ],
+          "c": "g"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Khalid's shape. Follow the order: 1, 2, 3, 4, and back to 1.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          96.8,
+          214.4,
+          "o"
+         ],
+         [
+          "dot",
+          316.8,
+          82.4,
+          "o"
+         ],
+         [
+          "dot",
+          316.8,
+          214.4,
+          "o"
+         ],
+         [
+          "dot",
+          96.8,
+          82.4,
+          "o"
+         ],
+         [
+          "t",
+          76.8,
+          232.4,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          336.8,
+          64.4,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          336.8,
+          232.4,
+          "3",
+          "b",
+          26
+         ],
+         [
+          "t",
+          76.8,
+          64.4,
+          "4",
+          "b",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Look inside the ring. The lines cross in the middle.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          180.8,
+          122.4,
+          52,
+          52
+         ]
+        ]
+       }
+      ],
+      [
+       "A rectangle has 4 sides around the outside. Its sides do not cross. It has 4 square corners.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            5,
+            0
+           ],
+           [
+            5,
+            3
+           ],
+           [
+            0,
+            3
+           ]
+          ],
+          "right": [
+           0,
+           1,
+           2,
+           3
+          ],
+          "t": "a rectangle"
+         }
+        ]
+       }
+      ],
+      [
+       "So compare Khalid's shape with the rectangle. Circle True or False.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "sh",
+           "rectangle",
+           {
+            "lab": "a rectangle"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "tyzecj"
+    }
+   },
+   "g3": {
+    "say": "Khalid joins the points in this order: 1, 2, 3, 4.",
+    "ask": "Do the lines cross?",
+    "right": "False. Join the vertices in order around the shape: (1, 2), (6, 2), (6, 5), (1, 5) makes a rectangle.",
+    "mistake": "Circles True: sees 4 vertices but not that the lines cross."
+   },
+   "materials": "1 geoboard"
+  }
+ ]
+}

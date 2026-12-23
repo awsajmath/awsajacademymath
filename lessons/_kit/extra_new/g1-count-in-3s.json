@@ -1,0 +1,1664 @@
+{
+ "id": "G1_Count_in_3s",
+ "module": "g1_count_in_3s",
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(prompt=\"Count in 3s.\", work=f'<div class=\"vis\">{trk([12, 15, None, None, None, None, None, None, 36], cell=54, h=52, fs=23)}</div>', a=\"18, 21, 24, 27, 30, 33\",\n notes=\"Choral count with claps. Partners check the last box is 36. ASK: 'How do you know 33 comes before 36?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 12, &quot;to&quot;: 36, &quot;hide&quot;: [18, 21, 24, 27, 30, 33], &quot;marker&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we count in 3s from 12 to 36.</p><h4>How to do it</h4><ol><li>Read 12, 15.</li><li>Add 3 each time.</li><li>Check: 33 add 3 is 36.</li></ol><h4>Teaching point</h4><p>The last number, 36, checks the count: 33 + 3 = 36.</p><h4>Teacher words</h4><p>“What do we add each time?”</p><h4>Students say</h4><p>“Count in 3s: add 3 each time. 12, 15, 18, 21, 24, 27, 30, 33, 36.”</p><h4>ELL access</h4><p>Students say: “Count in *3s*: / add 3 each time. | 12, 15, [18], [21], [24], / [27], [30], [33], 36.” Clap 3 times between numbers.</p><h4>Tier 2-3 access</h4><p>Fewer: fill 18, 21, 24 only. Then keep going to 33.</p><h4>Watch for</h4><p>Writing 23. Response: “21 add 3. Count on 3 fingers.”</p><h4>If stuck</h4><p>Reteach the prerequisite: add 3 by counting on. Put up 3 fingers: 6, then 7, 8, 9.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 12, &quot;to&quot;: 36, &quot;jumps&quot;: [[12, 15, &quot;+3&quot;], [15, 18, &quot;+3&quot;], [18, 21, &quot;+3&quot;], [21, 24, &quot;+3&quot;], [24, 27, &quot;+3&quot;], [27, 30, &quot;+3&quot;], [30, 33, &quot;+3&quot;], [33, 36, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 12, &quot;each&quot;: 3, &quot;total&quot;: 36}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 3 counters on each of 4 plates. That is 12.</li><li>Add a plate each time and count to 36.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 12, &quot;each&quot;: 3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 36, &quot;item&quot;: &quot;counters&quot;}]\"></div><h5>Visual</h5><ol><li>Draw jumps of 3 from 12 to 36.</li><li>Write each landing number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 12, &quot;jumps&quot;: [[12, 15, &quot;+3&quot;], [15, 18, &quot;+3&quot;], [18, 21, &quot;+3&quot;], [21, 24, &quot;+3&quot;], [24, 27, &quot;+3&quot;], [27, 30, &quot;+3&quot;], [30, 33, &quot;+3&quot;], [33, 36, &quot;+3&quot;]], &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [12, 15, 36], &quot;marks&quot;: [{&quot;at&quot;: 18, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 21, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 24, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 27, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 33, &quot;show&quot;: &quot;?&quot;}], &quot;to&quot;: 36}]\"></div><h5>Teacher words</h5><p>“12, 15, 18 ... 36. Add 3 each time.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 12, &quot;to&quot;: 36, &quot;jumps&quot;: [[12, 15, &quot;+3&quot;], [15, 18, &quot;+3&quot;], [18, 21, &quot;+3&quot;], [21, 24, &quot;+3&quot;], [24, 27, &quot;+3&quot;], [27, 30, &quot;+3&quot;], [30, 33, &quot;+3&quot;], [33, 36, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 12, &quot;each&quot;: 3, &quot;total&quot;: 36}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 36, &quot;rows&quot;: 6}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [11, 12, 13], &quot;answer&quot;: 12, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [14, 15, 16], &quot;answer&quot;: 15, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 4th missing number.&quot;, &quot;choices&quot;: [17, 18, 19], &quot;answer&quot;: 18, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 5th missing number.&quot;, &quot;choices&quot;: [20, 21, 22], &quot;answer&quot;: 21, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 6th missing number.&quot;, &quot;choices&quot;: [23, 24, 25], &quot;answer&quot;: 24, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 18, 21, 24, 27, 30, 33 (or holds up the cards): 18, 21, 24, 27, 30, 33&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 12, &quot;to&quot;: 36, &quot;jumps&quot;: [[12, 15, &quot;+3&quot;], [15, 18, &quot;+3&quot;], [18, 21, &quot;+3&quot;], [21, 24, &quot;+3&quot;], [24, 27, &quot;+3&quot;], [27, 30, &quot;+3&quot;], [30, 33, &quot;+3&quot;], [33, 36, &quot;+3&quot;]]}, &quot;choices&quot;: [17, 18, 19], &quot;answer&quot;: 18, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Count in 3s: 12, 15, ?, ... 36",
+    "steps": [
+     "Start at 12, then 15. Each jump is 3 more.",
+     "15 + 3 = 18. 18 + 3 = 21.",
+     "21 + 3 = 24. 24 + 3 = 27. 27 + 3 = 30.",
+     "So 30 + 3 = 33. The missing numbers are 18, 21, 24, 27, 30 and 33."
+    ],
+    "why": "Each number is 3 more. 33 + 3 = 36, the last number.",
+    "say": [
+     "Count in 3s: add 3 each time.",
+     "12, 15, 18, 21, 24,",
+     "27, 30, 33, 36."
+    ],
+    "answer": "The missing numbers are 18, 21, 24, 27, 30 and 33.",
+    "pic": {
+     "fp": "1ex0i2h",
+     "make": [
+      [
+       "Start with 4 plates of 3. Count in 3s: 12.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 3,
+        "names": [
+         "3",
+         "6",
+         "9",
+         "12"
+        ]
+       }
+      ],
+      [
+       "Add a plate of 3. Count on: 13, 14, 15.",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 3,
+        "names": [
+         "3",
+         "6",
+         "9",
+         "12",
+         "15"
+        ]
+       }
+      ],
+      [
+       "Add a plate of 3. Count on from 15. How many now?",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 3,
+        "names": [
+         "3",
+         "6",
+         "9",
+         "12",
+         "15",
+         "?"
+        ]
+       }
+      ],
+      [
+       "Add a plate each time. Say each number. Stop at 36.",
+       {
+        "k": "grp",
+        "n": 12,
+        "each": 3,
+        "names": [
+         "3",
+         "6",
+         "9",
+         "12",
+         "15",
+         "?",
+         "?",
+         "?",
+         "?",
+         "?",
+         "?",
+         "36"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the numbers you see: 12, 15 and 36.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Jump from 12 to 15. The jump is 3 more.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M31 2Q58.0 -28 85 2",
+          "r"
+         ],
+         [
+          "t",
+          58.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -40,
+         494,
+         104
+        ]
+       }
+      ],
+      [
+       "Jump 3 more from 15. Count on: 16, 17, ... Where do you land?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M31 2Q58.0 -28 85 2",
+          "r"
+         ],
+         [
+          "t",
+          58.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M85 2Q112.0 -28 139 2",
+          "r"
+         ],
+         [
+          "t",
+          112.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -40,
+         494,
+         104
+        ]
+       }
+      ],
+      [
+       "Jump 3 more each time. Say each number.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M31 2Q58.0 -28 85 2",
+          "r"
+         ],
+         [
+          "t",
+          58.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M85 2Q112.0 -28 139 2",
+          "r"
+         ],
+         [
+          "t",
+          112.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M139 2Q166.0 -28 193 2",
+          "r"
+         ],
+         [
+          "t",
+          166.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M193 2Q220.0 -28 247 2",
+          "r"
+         ],
+         [
+          "t",
+          220.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M247 2Q274.0 -28 301 2",
+          "r"
+         ],
+         [
+          "t",
+          274.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M301 2Q328.0 -28 355 2",
+          "r"
+         ],
+         [
+          "t",
+          328.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M355 2Q382.0 -28 409 2",
+          "r"
+         ],
+         [
+          "t",
+          382.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -40,
+         494,
+         104
+        ]
+       }
+      ],
+      [
+       "So fill in all the boxes. Check: do you end at 36?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M31 2Q58.0 -28 85 2",
+          "r"
+         ],
+         [
+          "t",
+          58.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M85 2Q112.0 -28 139 2",
+          "r"
+         ],
+         [
+          "t",
+          112.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M139 2Q166.0 -28 193 2",
+          "r"
+         ],
+         [
+          "t",
+          166.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M193 2Q220.0 -28 247 2",
+          "r"
+         ],
+         [
+          "t",
+          220.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M247 2Q274.0 -28 301 2",
+          "r"
+         ],
+         [
+          "t",
+          274.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M301 2Q328.0 -28 355 2",
+          "r"
+         ],
+         [
+          "t",
+          328.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M355 2Q382.0 -28 409 2",
+          "r"
+         ],
+         [
+          "t",
+          382.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M409 2Q436.0 -28 463 2",
+          "r"
+         ],
+         [
+          "t",
+          436.0,
+          -27,
+          "+3",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -40,
+         494,
+         104
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M31 2Q58.0 -28 85 2",
+         "r"
+        ],
+        [
+         "t",
+         58.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -40,
+        494,
+        104
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M31 2Q58.0 -28 85 2",
+         "r"
+        ],
+        [
+         "t",
+         58.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M85 2Q112.0 -28 139 2",
+         "r"
+        ],
+        [
+         "t",
+         112.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M139 2Q166.0 -28 193 2",
+         "r"
+        ],
+        [
+         "t",
+         166.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "t",
+         139,
+         32,
+         "18",
+         "b",
+         26
+        ],
+        [
+         "t",
+         193,
+         32,
+         "21",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -40,
+        494,
+        104
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M31 2Q58.0 -28 85 2",
+         "r"
+        ],
+        [
+         "t",
+         58.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M85 2Q112.0 -28 139 2",
+         "r"
+        ],
+        [
+         "t",
+         112.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M139 2Q166.0 -28 193 2",
+         "r"
+        ],
+        [
+         "t",
+         166.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M193 2Q220.0 -28 247 2",
+         "r"
+        ],
+        [
+         "t",
+         220.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M247 2Q274.0 -28 301 2",
+         "r"
+        ],
+        [
+         "t",
+         274.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M301 2Q328.0 -28 355 2",
+         "r"
+        ],
+        [
+         "t",
+         328.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "t",
+         139,
+         32,
+         "18",
+         "b",
+         26
+        ],
+        [
+         "t",
+         193,
+         32,
+         "21",
+         "b",
+         26
+        ],
+        [
+         "t",
+         247,
+         32,
+         "24",
+         "b",
+         26
+        ],
+        [
+         "t",
+         301,
+         32,
+         "27",
+         "b",
+         26
+        ],
+        [
+         "t",
+         355,
+         32,
+         "30",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -40,
+        494,
+        104
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M31 2Q58.0 -28 85 2",
+         "r"
+        ],
+        [
+         "t",
+         58.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M85 2Q112.0 -28 139 2",
+         "r"
+        ],
+        [
+         "t",
+         112.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M139 2Q166.0 -28 193 2",
+         "r"
+        ],
+        [
+         "t",
+         166.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M193 2Q220.0 -28 247 2",
+         "r"
+        ],
+        [
+         "t",
+         220.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M247 2Q274.0 -28 301 2",
+         "r"
+        ],
+        [
+         "t",
+         274.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M301 2Q328.0 -28 355 2",
+         "r"
+        ],
+        [
+         "t",
+         328.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M355 2Q382.0 -28 409 2",
+         "r"
+        ],
+        [
+         "t",
+         382.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M409 2Q436.0 -28 463 2",
+         "r"
+        ],
+        [
+         "t",
+         436.0,
+         -27,
+         "+3",
+         "r",
+         26
+        ],
+        [
+         "t",
+         139,
+         32,
+         "18",
+         "b",
+         26
+        ],
+        [
+         "t",
+         193,
+         32,
+         "21",
+         "b",
+         26
+        ],
+        [
+         "t",
+         247,
+         32,
+         "24",
+         "b",
+         26
+        ],
+        [
+         "t",
+         301,
+         32,
+         "27",
+         "b",
+         26
+        ],
+        [
+         "t",
+         355,
+         32,
+         "30",
+         "b",
+         26
+        ],
+        [
+         "t",
+         409,
+         32,
+         "33",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -40,
+        494,
+        104
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Add 3 each time.",
+    "ask": "What comes after 15 in 3s?",
+    "right": "18, 21, 24, 27, 30, 33",
+    "mistake": "Writes 17, adding 2."
+   },
+   "materials": "36 counters, 12 plates"
+  },
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Hamad counts in 3s. Which number is wrong?\", work=f'{choices([31, 34, 37, 40, 42, 46])}' + eq(\"It should be {S}.\"), a=\"42 is wrong. It should be 43.\",\n notes=\"Partners count on from 31 in 3s. ASK: 'What is 40 add 3?' (43). 'Check: 43 add 3 is 46.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 31, &quot;to&quot;: 46, &quot;jumps&quot;: [[31, 34, &quot;+3&quot;], [34, 37, &quot;+3&quot;], [37, 40, &quot;+3&quot;], [40, 43, &quot;+3&quot;], [43, 46, &quot;+3&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find the wrong number in a count.</p><h4>How to do it</h4><ol><li>Start at 31.</li><li>Add 3: 34, 37, 40.</li><li>40 add 3 is 43, not 42.</li></ol><h4>Teaching point</h4><p>Check each jump: every step must be +3.</p><h4>Teacher words</h4><p>“Check each jump: add 3.”</p><h4>Students say</h4><p>“Each step must be +3. 40 + 3 = 43. So 42 is wrong.”</p><h4>ELL access</h4><p>Students say: “Each step must be *+3*. | 40 + 3 = [43]. / So [42] is wrong.”</p><h4>Tier 2-3 access</h4><p>Fewer: check only 37 and 40, then 40 and 42. Ask, is it 3 more?</p><h4>Watch for</h4><p>Saying 46 is wrong. Response: “Start from 31 and check each jump.”</p><h4>If stuck</h4><p>Reteach the prerequisite: add 3 by counting on. Put up 3 fingers: 6, then 7, 8, 9.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 31, &quot;to&quot;: 46, &quot;jumps&quot;: [[31, 34, &quot;+3&quot;], [34, 37, &quot;+3&quot;], [37, 40, &quot;+3&quot;], [40, 43, &quot;+3&quot;], [43, 46, &quot;+3&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 31 on a 100 square.</li><li>Jump it 3 squares each time.</li><li>Check each number it lands on against the slide.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [31, 50], &quot;shade&quot;: [31]}]\"></div><h5>Visual</h5><ol><li>Draw jumps of 3 from 31.</li><li>Write the number under each jump.</li><li>Find the number that does not match the slide.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 31, &quot;to&quot;: 46, &quot;labels&quot;: &quot;ends&quot;}]\"></div><h5>Teacher words</h5><p>“40 add 3 is 43. 42 is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 31, &quot;to&quot;: 46, &quot;jumps&quot;: [[31, 34, &quot;+3&quot;], [34, 37, &quot;+3&quot;], [37, 40, &quot;+3&quot;], [40, 43, &quot;+3&quot;], [43, 46, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 31, &quot;to&quot;: 46}, {&quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [31, 34, 37, 40], &quot;hide&quot;: [], &quot;window&quot;: [31, 50]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&quot;, &quot;choices&quot;: [42, 43, 44], &quot;answer&quot;: 43, &quot;correct_when&quot;: &quot;Points to or taps 43: 42 is wrong. It should be 43.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 31, &quot;to&quot;: 46, &quot;jumps&quot;: [[31, 34, &quot;+3&quot;], [34, 37, &quot;+3&quot;], [37, 40, &quot;+3&quot;], [40, 43, &quot;+3&quot;], [43, 46, &quot;+3&quot;]]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the wrong number in Hamad's count in 3s.",
+    "steps": [
+     "Start at 31. Each jump must be +3.",
+     "31 + 3 = 34. 34 + 3 = 37. 37 + 3 = 40. All match.",
+     "40 + 3 = 43. Hamad has 42.",
+     "43 + 3 = 46. That number matches.",
+     "So 42 is wrong. It should be 43."
+    ],
+    "why": "40 + 3 = 43. The jump from 40 to 42 is only 2.",
+    "say": [
+     "Each step must be +3.",
+     "40 + 3 = 43.",
+     "42 is wrong.",
+     "It should be 43."
+    ],
+    "answer": "42 is wrong. It should be 43.",
+    "ask": "Hamad counts in 3s. Which number is wrong? // {31|34|37|40|*42|46} It should be [43].",
+    "pic": {
+     "fp": "1hy4ugb",
+     "first": true,
+     "make": [
+      [
+       "Put a counter on 31 on a 100 square.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "hs",
+          31,
+          50,
+          {
+           "m": {
+            "31": "r"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump it 3 squares. It lands on 34.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "hs",
+          31,
+          50,
+          {
+           "m": {
+            "31": "r",
+            "34": "b"
+           },
+           "a": [
+            [
+             31,
+             34
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 3 squares again and again: 37, 40.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "hs",
+          31,
+          50,
+          {
+           "m": {
+            "31": "r",
+            "34": "b",
+            "37": "b",
+            "40": "b"
+           },
+           "a": [
+            [
+             31,
+             34
+            ],
+            [
+             34,
+             37
+            ],
+            [
+             37,
+             40
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 3 more squares. Is it the same as Hamad's number?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "hs",
+          31,
+          50,
+          {
+           "m": {
+            "31": "r",
+            "34": "b",
+            "37": "b",
+            "40": "b",
+            "43": "?"
+           },
+           "a": [
+            [
+             31,
+             34
+            ],
+            [
+             34,
+             37
+            ],
+            [
+             37,
+             40
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Hamad's numbers. Start at 31.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          30,
+          47,
+          1,
+          {
+           "j": [],
+           "m": {
+            "31": "r"
+           },
+           "l": [
+            31
+           ]
+          }
+         ],
+         [
+          "trk",
+          [
+           "31",
+           "34",
+           "37",
+           "40",
+           "42",
+           "46"
+          ],
+          {
+           "now": 0
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 3 again and again: 34, 37, 40. Do they match?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          30,
+          47,
+          1,
+          {
+           "j": [
+            [
+             31,
+             34,
+             "+3"
+            ],
+            [
+             34,
+             37,
+             "+3"
+            ],
+            [
+             37,
+             40,
+             "+3"
+            ]
+           ],
+           "m": {
+            "31": "r"
+           },
+           "l": [
+            31,
+            34,
+            37,
+            40
+           ]
+          }
+         ],
+         [
+          "trk",
+          [
+           "31",
+           "34",
+           "37",
+           "40",
+           "42",
+           "46"
+          ],
+          {
+           "now": [
+            1,
+            2,
+            3
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 3 from 40. Where do we land? Look at Hamad's number.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          30,
+          47,
+          1,
+          {
+           "j": [
+            [
+             31,
+             34,
+             "+3"
+            ],
+            [
+             34,
+             37,
+             "+3"
+            ],
+            [
+             37,
+             40,
+             "+3"
+            ],
+            [
+             40,
+             43,
+             "+3"
+            ]
+           ],
+           "m": {
+            "31": "r",
+            "43": "?"
+           },
+           "l": [
+            31,
+            34,
+            37,
+            40
+           ]
+          }
+         ],
+         [
+          "trk",
+          [
+           "31",
+           "34",
+           "37",
+           "40",
+           "42",
+           "46"
+          ],
+          {
+           "now": 4
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the wrong number. Write what it should be.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          30,
+          47,
+          1,
+          {
+           "j": [
+            [
+             31,
+             34,
+             "+3"
+            ],
+            [
+             34,
+             37,
+             "+3"
+            ],
+            [
+             37,
+             40,
+             "+3"
+            ],
+            [
+             40,
+             43,
+             "+3"
+            ]
+           ],
+           "m": {
+            "31": "r",
+            "43": "?"
+           },
+           "l": [
+            31,
+            34,
+            37,
+            40
+           ]
+          }
+         ],
+         [
+          "trk",
+          [
+           "31",
+           "34",
+           "37",
+           "40",
+           "42",
+           "46"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         30,
+         47,
+         1,
+         {
+          "j": [],
+          "m": {
+           "31": "r"
+          },
+          "l": [
+           31
+          ]
+         }
+        ],
+        [
+         "trk",
+         [
+          "31",
+          "34",
+          "37",
+          "40",
+          "42",
+          "46"
+         ],
+         {
+          "now": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         30,
+         47,
+         1,
+         {
+          "j": [
+           [
+            31,
+            34,
+            "+3"
+           ],
+           [
+            34,
+            37,
+            "+3"
+           ],
+           [
+            37,
+            40,
+            "+3"
+           ]
+          ],
+          "m": {
+           "34": "b",
+           "37": "b",
+           "40": "b"
+          },
+          "l": [
+           31,
+           34,
+           37,
+           40
+          ]
+         }
+        ],
+        [
+         "trk",
+         [
+          "31",
+          "34",
+          "37",
+          "40",
+          "42",
+          "46"
+         ],
+         {
+          "now": [
+           1,
+           2,
+           3
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         30,
+         47,
+         1,
+         {
+          "j": [
+           [
+            31,
+            34,
+            "+3"
+           ],
+           [
+            34,
+            37,
+            "+3"
+           ],
+           [
+            37,
+            40,
+            "+3"
+           ],
+           [
+            40,
+            43,
+            "+3"
+           ]
+          ],
+          "m": {
+           "43": "b"
+          },
+          "l": [
+           31,
+           34,
+           37,
+           40,
+           43
+          ]
+         }
+        ],
+        [
+         "trk",
+         [
+          "31",
+          "34",
+          "37",
+          "40",
+          "42",
+          "46"
+         ],
+         {
+          "now": 4
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         30,
+         47,
+         1,
+         {
+          "j": [
+           [
+            31,
+            34,
+            "+3"
+           ],
+           [
+            34,
+            37,
+            "+3"
+           ],
+           [
+            37,
+            40,
+            "+3"
+           ],
+           [
+            40,
+            43,
+            "+3"
+           ],
+           [
+            43,
+            46,
+            "+3"
+           ]
+          ],
+          "m": {
+           "43": "b"
+          },
+          "l": [
+           31,
+           34,
+           37,
+           40,
+           43,
+           46
+          ]
+         }
+        ],
+        [
+         "trk",
+         [
+          "31",
+          "34",
+          "37",
+          "40",
+          "42",
+          "46"
+         ],
+         {
+          "now": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         30,
+         47,
+         1,
+         {
+          "j": [
+           [
+            31,
+            34,
+            "+3"
+           ],
+           [
+            34,
+            37,
+            "+3"
+           ],
+           [
+            37,
+            40,
+            "+3"
+           ],
+           [
+            40,
+            43,
+            "+3"
+           ],
+           [
+            43,
+            46,
+            "+3"
+           ]
+          ],
+          "m": {
+           "43": "b"
+          },
+          "l": [
+           31,
+           34,
+           37,
+           40,
+           43,
+           46
+          ]
+         }
+        ],
+        [
+         "trk",
+         [
+          "31",
+          "34",
+          "37",
+          "40",
+          "42",
+          "46"
+         ],
+         {
+          "x": 4
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Check each jump and add 3.",
+    "ask": "What is 40 + 3?",
+    "right": "42 is wrong. It should be 43.",
+    "mistake": "Says 46 is wrong because 42 looks right."
+   },
+   "materials": "1 counter, 1 hundred square"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(prompt=\"Yousef colors the numbers in the 3s count. Yousef misses one number. Which number does Yousef miss?\", svg=hsq(40, shade=[3, 6, 9, 12, 15, 18, 21, 24, 30, 33, 36, 39]),\n work=eq(\"Yousef misses {S}.\"), a=\"27\",\n notes=\"Count in 3s together and point to each colored number. ASK: 'After 24, what comes next?' (27). 'Is it colored?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 40], &quot;multiples&quot;: 3, &quot;hide&quot;: []}]\"></div><h4>Introduce</h4><p>In this problem we find the number Yousef misses.</p><h4>How to do it</h4><ol><li>Count in 3s and touch each colored number.</li><li>After 24 comes 27.</li><li>27 is not colored.</li></ol><h4>Teaching point</h4><p>Every count in 3s must land on each multiple: 27 is missing.</p><h4>Teacher words</h4><p>“Count in 3s and touch each one.”</p><h4>Students say</h4><p>“Count in 3s. Each 3s number is colored. 21, 24, 27. Yousef misses 27.”</p><h4>ELL access</h4><p>Students say: “Count in *3s*. / Each 3s number / is colored. | 21, 24, [27]. / Yousef misses [27].”</p><h4>Tier 2-3 access</h4><p>Smaller: count in 3s to 12 first, a finger on each. Then go on to 24, 27.</p><h4>Watch for</h4><p>Saying 25 or 26. Response: “24 add 3 is?”</p><h4>If stuck</h4><p>Reteach the prerequisite: add 3 by counting on. Put up 3 fingers: 6, then 7, 8, 9.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 40], &quot;multiples&quot;: 3, &quot;hide&quot;: []}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on each colored number on a 1 to 40 chart, like the slide.</li><li>Count in 3s and touch each counter.</li><li>Find the 3s number with no counter.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 40], &quot;shade&quot;: [3, 6, 9, 12, 15, 18, 21, 24, 30, 33, 36, 39]}]\"></div><h5>Visual</h5><ol><li>Count in 3s along the chart.</li><li>Point to each square you say.</li><li>Stop at a square that is not colored.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 40], &quot;shade&quot;: [3, 6, 9, 12, 15, 18, 21, 24, 30, 33, 36, 39]}]\"></div><h5>Teacher words</h5><p>“24 and 3 more is 27. 27 is missing.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;}, {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 40], &quot;multiples&quot;: 3, &quot;hide&quot;: []}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 3, &quot;from&quot;: 0}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&quot;, &quot;choices&quot;: [24, 27, 30], &quot;answer&quot;: 27, &quot;correct_when&quot;: &quot;Points to or taps 27: 27&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number Yousef misses in the 3s count.",
+    "steps": [
+     "Count in 3s. Touch each colored number.",
+     "3, 6, 9, 12, 15, 18, 21 and 24 are colored.",
+     "Count 3 more from 24. Is that number colored?",
+     "So 27 is in the 3s count, but it has no color. Yousef misses 27."
+    ],
+    "why": "Every number in the 3s count must be colored.",
+    "say": [
+     "Count in 3s.",
+     "21, 24, 27.",
+     "27 has no color.",
+     "Yousef misses 27."
+    ],
+    "answer": "Yousef misses 27.",
+    "pic": {
+     "fp": "11y086s",
+     "make": [
+      [
+       "Look at Yousef's hundred square. Put a counter on 3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 3 more squares each time. Put counters on 6 and 9.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep going to 39. Which counter has no color under it?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M39 53A14 14 0 1 0 67 53A14 14 0 1 0 39 53Z",
+          "r"
+         ],
+         [
+          "path",
+          "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z",
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the numbers Yousef colors.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count in 3s. Touch each number: 3, 6, 9.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M70 2H104V36H70Z",
+          "r"
+         ],
+         [
+          "path",
+          "M172 2H206V36H172Z",
+          "r"
+         ],
+         [
+          "path",
+          "M274 2H308V36H274Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the next rows. Keep counting: 12, 15, 18, 21, 24.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M36 36H70V70H36Z",
+          "r"
+         ],
+         [
+          "path",
+          "M138 36H172V70H138Z",
+          "r"
+         ],
+         [
+          "path",
+          "M240 36H274V70H240Z",
+          "r"
+         ],
+         [
+          "path",
+          "M2 70H36V104H2Z",
+          "r"
+         ],
+         [
+          "path",
+          "M104 70H138V104H104Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 24. Count 3 more squares. Is that square colored?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M104 70H138V104H104Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the number Yousef misses.",
+       {
+        "k": "own"
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count in 3s and touch each one.",
+    "ask": "What comes after 24 in 3s?",
+    "right": "27",
+    "mistake": "Picks 26, adding 2."
+   },
+   "materials": "12 counters, 1 number chart (1 to 40)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 10,
+   "item": "dict(prompt=\"Count back in 3s.\", work=f'<div class=\"vis\">{trk([51, 48, None, None, None, None, None, None, 27], cell=54, h=52, fs=23)}</div>', a=\"45, 42, 39, 36, 33, 30\",\n notes=\"SAY: 'Back means take away 3.' Partners take turns. Watch for 46: 'Take away 3 from 48, not 2.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 27, &quot;to&quot;: 51, &quot;hide&quot;: [45, 42, 39, 36, 33, 30], &quot;marker&quot;: 51}]\"></div><h4>Introduce</h4><p>In this problem we count back in 3s from 51.</p><h4>How to do it</h4><ol><li>Read 51, 48.</li><li>Take away 3 each time.</li><li>Check: 30 take away 3 is 27.</li></ol><h4>Teaching point</h4><p>Counting back undoes counting on: take away 3 each time.</p><h4>Teacher words</h4><p>“Take away 3 each time.”</p><h4>Students say</h4><p>“Count back in 3s: take away 3 each time. 51, 48, 45, 42, 39, 36, 33, 30, 27.”</p><h4>ELL access</h4><p>Students say: “Count *back* in 3s: / take away 3 each time. | 51, 48, [45], [42], [39], / [36], [33], [30], 27.”</p><h4>Tier 2-3 access</h4><p>Smaller: count back in 3s from 12 first: 12, 9, 6, 3. Then from 51.</p><h4>Watch for</h4><p>Writing 46. Response: “Take away 3, not 2.”</p><h4>If stuck</h4><p>Reteach the prerequisite: take away 3 by counting back. Put up 3 fingers: 48, then 47, 46, 45.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 27, &quot;to&quot;: 51, &quot;jumps&quot;: [[51, 48, &quot;\\u22123&quot;], [48, 45, &quot;\\u22123&quot;], [45, 42, &quot;\\u22123&quot;], [42, 39, &quot;\\u22123&quot;], [39, 36, &quot;\\u22123&quot;], [36, 33, &quot;\\u22123&quot;], [33, 30, &quot;\\u22123&quot;], [30, 27, &quot;\\u22123&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 51 on a number track.</li><li>Jump it back 3 each time.</li><li>Say each number it lands on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 51, &quot;hide&quot;: [45, 42, 39, 36, 33, 30], &quot;k&quot;: &quot;numbertrack&quot;, &quot;marker&quot;: 51, &quot;to&quot;: 27}]\"></div><h5>Visual</h5><ol><li>Draw jumps of 3 back from 51 to 27.</li><li>Write each number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 27, &quot;jumps&quot;: [[51, 48, &quot;\\u22123&quot;], [48, 45, &quot;\\u22123&quot;], [45, 42, &quot;\\u22123&quot;], [42, 39, &quot;\\u22123&quot;], [39, 36, &quot;\\u22123&quot;], [36, 33, &quot;\\u22123&quot;], [33, 30, &quot;\\u22123&quot;], [30, 27, &quot;\\u22123&quot;]], &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [27, 48, 51], &quot;marks&quot;: [{&quot;at&quot;: 45, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 42, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 39, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 36, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 33, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}], &quot;to&quot;: 51}]\"></div><h5>Teacher words</h5><p>“Take away 3 each time: 48, 45, 42.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 27, &quot;to&quot;: 51, &quot;jumps&quot;: [[51, 48, &quot;\\u22123&quot;], [48, 45, &quot;\\u22123&quot;], [45, 42, &quot;\\u22123&quot;], [42, 39, &quot;\\u22123&quot;], [39, 36, &quot;\\u22123&quot;], [36, 33, &quot;\\u22123&quot;], [33, 30, &quot;\\u22123&quot;], [30, 27, &quot;\\u22123&quot;]]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 27, &quot;to&quot;: 51, &quot;hide&quot;: [45, 42, 39, 36, 33, 30], &quot;marker&quot;: 51}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 51, &quot;b&quot;: 24, &quot;op&quot;: &quot;-&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [32, 33, 34], &quot;answer&quot;: 33, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [26, 27, 28], &quot;answer&quot;: 27, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 4th missing number.&quot;, &quot;choices&quot;: [23, 24, 25], &quot;answer&quot;: 24, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 5th missing number.&quot;, &quot;choices&quot;: [20, 21, 22], &quot;answer&quot;: 21, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 6th missing number.&quot;, &quot;choices&quot;: [17, 18, 19], &quot;answer&quot;: 18, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 45, 42, 39, 36, 33, 30 (or holds up the cards): 45, 42, 39, 36, 33, 30&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 27, &quot;to&quot;: 51, &quot;jumps&quot;: [[51, 48, &quot;\\u22123&quot;], [48, 45, &quot;\\u22123&quot;], [45, 42, &quot;\\u22123&quot;], [42, 39, &quot;\\u22123&quot;], [39, 36, &quot;\\u22123&quot;], [36, 33, &quot;\\u22123&quot;], [33, 30, &quot;\\u22123&quot;], [30, 27, &quot;\\u22123&quot;]]}, &quot;choices&quot;: [44, 45, 46], &quot;answer&quot;: 45, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Count back in 3s: 51, 48, ?, ... 27",
+    "steps": [
+     "Start at 51, then 48. Each jump is −3.",
+     "48 − 3 = 45. 45 − 3 = 42.",
+     "Keep jumping −3: 39, 36, 33, 30.",
+     "Check: 30 − 3 = 27.",
+     "So the missing numbers are 45, 42, 39, 36, 33 and 30."
+    ],
+    "why": "Each number is 3 less. 30 − 3 = 27, the last number.",
+    "say": [
+     "Count back in 3s.",
+     "Take away 3 each time.",
+     "51, 48, 45, 42, 39,",
+     "36, 33, 30, 27."
+    ],
+    "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
+   },
+   "g3": {
+    "say": "Take away 3 each time.",
+    "ask": "What is 3 less than 48?",
+    "right": "45, 42, 39, 36, 33, 30",
+    "mistake": "Counts up instead of back."
+   },
+   "materials": "1 counter, 1 number track"
+  }
+ ]
+}

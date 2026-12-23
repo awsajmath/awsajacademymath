@@ -1,0 +1,452 @@
+{
+ "id": "G1_Add_across_a_10",
+ "module": "g1_add_across_a_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Khalid works out 57 + 8. First Khalid adds 3 to make 60. How many more does Khalid add? Complete.\", svg=pw_split(8, 3, None, r=26), work=two(57, 8), a=\"57 + 3 = 60, 60 + 5 = 65\",\n             notes=\"ASK: 'Khalid used 3 of the 8. How many are left?' (5). 'So 60 + 5 = 65.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 65, &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 65, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [3, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we help Khalid finish 57 + 8.</p><h4>Teaching point</h4><p>Add the rest after the ten.</p><h4>How to do it</h4><ol><li>57 needs 3 to make 60.</li><li>8 is 3 and 5.</li><li>57 + 3 = 60.</li><li>60 + 5 = 65.</li></ol><h4>Teacher words</h4><p>“Khalid used 3 of the 8. How many are left?”</p><h4>Students say</h4><p>“57 needs 3 to make 60. 8 is 3 and 5. 57 + 3 = 60. 60 + 5 = 65.”</p><h4>ELL access</h4><p>Students say: “57 needs 3 / to *make 60*. / 8 is 3 and 5. | 57 + 3 = 60. / 60 + 5 = [65].”</p><h4>Tier 2-3 access</h4><p>Smaller: 17 + 8 first, then 57 + 8. Ask, what is the same?</p><h4>Watch for</h4><p>Stopping at 60. Response: “Did you add all 8?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 65, &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 65, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [3, 5]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 57 with rods and cubes. Get 8 more cubes.</li><li>Move 3 cubes to fill the ten.</li><li>Count the cubes left. Say the total.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 57, &quot;b&quot;: 8, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the part-whole model on the slide: 8 is 3 and a missing part.</li><li>On a number line, draw a jump from 57 to the next ten.</li><li>Draw a jump of the rest. Say where you land.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 8, &quot;parts&quot;: [3, &quot;?&quot;]}]\"></div><h5>Teacher words</h5><p>“57 needs 3 to make 60. Then I add 5 more.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 65, &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 65, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 57, &quot;b&quot;: 8, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 7}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;78 + ___ = ...&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;78 + 2 = ___.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;80 + ___ = ...&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;80 + 4 = ___.&quot;, &quot;choices&quot;: [83, 84, 85], &quot;answer&quot;: 84, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 57 + 3 = 60, 60 + 5 = 65 (or holds up the cards): 57 + 3 = 60, 60 + 5 = 65&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 57, &quot;to&quot;: 65, &quot;jumps&quot;: [[57, 60, &quot;+3&quot;], [60, 65, &quot;+5&quot;]]}, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 57 + 8 = ?",
+    "steps": [
+     "How many does 57 need to make the next ten?",
+     "Split 8: fill the ten, then the rest.",
+     "Start at 57. Jump to the next ten.",
+     "Jump the rest.",
+     "So 57 + 3 = 60 and 60 + 5 = 65. 57 + 8 = 65."
+    ],
+    "why": "We make the next ten first. Then we add the rest.",
+    "say": [
+     "57 needs 3 to make 60.",
+     "8 is 3 and 5.",
+     "57 + 8 = 65."
+    ],
+    "answer": "57 + 3 = 60. 60 + 5 = 65. 57 + 8 = 65.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         5,
+         0
+        ],
+        [
+         "tf",
+         7,
+         0,
+         {
+          "e": 1
+         }
+        ]
+       ],
+       [
+        "eq",
+        "{r:57} + [?] = 60",
+        38
+       ]
+      ]
+     },
+     0,
+     1,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        56,
+        66,
+        1,
+        {
+         "j": [
+          [
+           57,
+           60,
+           "+3",
+           0
+          ],
+          [
+           60,
+           65,
+           "+?",
+           1
+          ]
+         ],
+         "m": {
+          "57": "r",
+          "60": "k",
+          "65": "?"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        56,
+        66,
+        1,
+        {
+         "j": [
+          [
+           57,
+           60,
+           "+3",
+           0
+          ],
+          [
+           60,
+           65,
+           "+5",
+           1
+          ]
+         ],
+         "m": {
+          "57": "r",
+          "60": "k",
+          "65": "b"
+         }
+        }
+       ],
+       [
+        "eq",
+        "{r:57} + {b:8} = [65]",
+        40
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Khalid used 3 of the 8.",
+    "ask": "How many are left to add?",
+    "right": "57 + 3 = 60, 60 + 5 = 65",
+    "mistake": "Writes 68, adding all 8 after reaching 60."
+   },
+   "materials": "5 base 10 rods, 15 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Find 46 + 7.\", svg=bridge_line(46, 54, unit=48, write=True), work=two(46, 7), a=\"46 + 4 = 50, 50 + 3 = 53\",\n             notes=\"ASK: 'Bond for 6? 4. Split 7 into 4 and 3.' Draw a jump to 50, then 3 more: 53.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46, &quot;to&quot;: 54, &quot;jumps&quot;: [[46, 50, &quot;+4&quot;], [50, 53, &quot;+3&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find 46 + 7 on a number line.</p><h4>Teaching point</h4><p>46 + 7: bond for 6 is 4.</p><h4>How to do it</h4><ol><li>46 needs 4 to make 50.</li><li>7 is 4 and 3.</li><li>46 + 4 = 50.</li><li>50 + 3 = 53.</li></ol><h4>Teacher words</h4><p>“Split 7 into 4 and 3.”</p><h4>Students say</h4><p>“46 needs 4 to make 50. 7 is 4 and 3. 46 + 4 = 50. 50 + 3 = 53.”</p><h4>ELL access</h4><p>Students say: “46 needs 4 / to *make 50*. / 7 is 4 and 3. | 46 + 4 = 50. / 50 + 3 = [53].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: what does 46 need to make 50? Then 46 + 7.</p><h4>Watch for</h4><p>Writing 52. Response: “7 is 4 and 3, not 4 and 2.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46, &quot;to&quot;: 53, &quot;jumps&quot;: [[46, 50, &quot;+4&quot;], [50, 53, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [4, 3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 46 with rods and cubes. Get 7 more cubes.</li><li>Move cubes to fill the ten. Count how many you moved.</li><li>Count the cubes left. Say the total.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 46, &quot;b&quot;: 7, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;answer&quot;: 53}]\"></div><h5>Visual</h5><ol><li>Point to 46 on the slide's number line.</li><li>Draw a jump to the next ten. Count the jumps.</li><li>Draw a jump of the rest. Say where you land.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46, &quot;to&quot;: 54, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [46]}]\"></div><h5>Teacher words</h5><p>“46 needs 4 to make 50. Then I add 3 more.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46, &quot;to&quot;: 54, &quot;jumps&quot;: [[46, 50, &quot;+4&quot;], [50, 53, &quot;+3&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 46, &quot;b&quot;: 7, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;answer&quot;: 53}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 6}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;25 + ___ = ...&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;25 + 5 = ___.&quot;, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;30 + ___ = ...&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;30 + 2 = ___.&quot;, &quot;choices&quot;: [31, 32, 33], &quot;answer&quot;: 32, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 46 + 4 = 50, 50 + 3 = 53 (or holds up the cards): 46 + 4 = 50, 50 + 3 = 53&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46, &quot;to&quot;: 54, &quot;jumps&quot;: [[46, 50, &quot;+4&quot;], [50, 53, &quot;+3&quot;]]}, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 46 + 7 = ?",
+    "steps": [
+     "46 needs 4 to make the next ten: 50.",
+     "Split 7: 7 is 4 and 3.",
+     "Start at 46. Jump 4 to 50.",
+     "Jump the rest: 3 more.",
+     "So 46 + 4 = 50 and 50 + 3 = 53. 46 + 7 = 53."
+    ],
+    "why": "We make the next ten first. Then we add the rest.",
+    "say": [
+     "46 needs 4 to make 50.",
+     "7 is 4 and 3.",
+     "46 + 7 = 53."
+    ],
+    "answer": "46 + 4 = 50. 50 + 3 = 53. 46 + 7 = 53.",
+    "pic": {
+     "fp": "nh88os",
+     "first": true,
+     "write": [
+      {
+       "k": "line",
+       "lo": 46,
+       "hi": 54,
+       "step": 1,
+       "jumps": [
+        [
+         46,
+         50,
+         "+4"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "7",
+         [
+          "4",
+          "3"
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 46,
+       "hi": 54,
+       "step": 1,
+       "jumps": [
+        [
+         46,
+         50,
+         "+4"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 46,
+       "hi": 54,
+       "step": 1,
+       "jumps": [
+        [
+         46,
+         50,
+         "+4"
+        ],
+        [
+         50,
+         53,
+         "+3"
+        ]
+       ],
+       "ask": [
+        53
+       ]
+      },
+      [
+       {
+        "k": "line",
+        "lo": 46,
+        "hi": 54,
+        "step": 1,
+        "jumps": [
+         [
+          46,
+          50,
+          "+4"
+         ],
+         [
+          50,
+          53,
+          "+3"
+         ]
+        ],
+        "ring": [
+         53
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "46 + 7 = {b:53}",
+          40
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Find 46 on the number line.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Jump to the next ten. How big is the jump?",
+       {
+        "k": "line",
+        "lo": 46,
+        "hi": 54,
+        "step": 1,
+        "jumps": [
+         [
+          46,
+          50,
+          "+?"
+         ]
+        ]
+       }
+      ],
+      [
+       "7 is in 2 parts. What is left to jump?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "7",
+          [
+           "4",
+           "?"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump the rest. Where do you stop?",
+       {
+        "k": "line",
+        "lo": 46,
+        "hi": 54,
+        "step": 1,
+        "jumps": [
+         [
+          46,
+          50,
+          "+4"
+         ],
+         [
+          50,
+          53,
+          "+?"
+         ]
+        ],
+        "ask": [
+         53
+        ]
+       }
+      ],
+      [
+       "So write the missing numbers.",
+       {
+        "k": "line",
+        "lo": 46,
+        "hi": 54,
+        "step": 1,
+        "jumps": [
+         [
+          46,
+          50,
+          "+4"
+         ],
+         [
+          50,
+          53,
+          "+?"
+         ]
+        ],
+        "ask": [
+         53
+        ]
+       }
+      ]
+     ],
+     "make": [
+      [
+       "Make 46: 4 tens and 6 ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           0,
+           {
+            "lab": "4 tens"
+           }
+          ],
+          [
+           "tf",
+           6,
+           0
+          ],
+          {
+           "gap": 24
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Get 7 blue counters. Fill the frame first.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           0,
+           {
+            "lab": "4 tens"
+           }
+          ],
+          [
+           "tf",
+           6,
+           0
+          ],
+          {
+           "gap": 24
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            7,
+            "b"
+           ]
+          ],
+          {
+           "per": 10
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "The frame is full. Put the rest on a new frame. How many in all?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           0,
+           {
+            "lab": "4 tens"
+           }
+          ],
+          [
+           "tf",
+           6,
+           7
+          ],
+          {
+           "gap": 24
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Find 46 + 7. // 46 + [4] = [50]  [50] + [3] = [53]"
+   },
+   "g3": {
+    "say": "Split 7 into 4 and 3.",
+    "ask": "What goes with 46 to make 50?",
+    "right": "46 + 4 = 50, 50 + 3 = 53",
+    "mistake": "Writes 46 + 7 = 52, counting the start number."
+   },
+   "materials": "4 base 10 rods, 13 base 10 unit cubes"
+  }
+ ]
+}

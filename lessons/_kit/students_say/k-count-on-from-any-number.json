@@ -31,6 +31,9 @@
   "8325e208ab": "I *start* at 5 / and count on. | 5, [6], [7], [8], / [9], [10].",
   "ba7c6d4955": "*Count on* 4: / each hop is 1 more. | 3, then 4, 5, 6, 7. / I end at [7].",
   "50a2de5fd7": "I *start* at 6. / I count on 3. | 7, 8, [9]. / I end at [9].",
-  "ea3ac0a1f4": "*Count on* 5: / each hop is 1 more. | 2, then 3, 4, 5, 6, [7]. / I end at [7]."
+  "ea3ac0a1f4": "*Count on* 5: / each hop is 1 more. | 2, then 3, 4, 5, 6, [7]. / I end at [7].",
+  "e39a447103": "After 7 / comes *8*. | 5, 6, 7, [8]. / Khalid skips 8. / Khalid is [not right].",
+  "336a4a84f5": "I *start* at 4. / I count on 4. | 5, 6, 7, [8]. / I end at [8].",
+  "3661d22664": "I say *every number*. | 3, 4, [5], [6], [7], / 8, [9], [10]."
  }
 }

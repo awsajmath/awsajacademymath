@@ -479,5 +479,25 @@
     ["So who goes to bed first? Circle the name.", [{"k": "own", "h": 230, "crop": [-2, -2, 472, 280]}, {"k": "gk", "p": [["opt", ["a) Khawla", "b) Bilal"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is it 12 o’clock?",
+  "steps": [
+   "The long hand points to 12. It is o’clock.",
+   "The short hand tells the hour.",
+   "The short hand does not point to 12.",
+   "So circle False. The short hand points to 7. It is 7 o’clock."
+  ],
+  "why": "Dana read the long hand. The short hand tells the hour.",
+  "say": [
+   "Long hand on 12: o’clock.",
+   "Short hand on 7.",
+   "It is 7 o’clock."
+  ],
+  "answer": "False. It is 7 o’clock.",
+  "pic": {"fp": "1fmw2zz", "make": [["Set a clock to 11 o’clock.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 o’clock"}]]]}], ["Turn the long hand all the way around. What time is it?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "?"}]]]}], ["It is 12 o’clock, the time Dana says. Both hands are on 12.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 o’clock"}]]]}], ["Look at the card clock. Is it the same as your clock?", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70, "lab": "12 o’clock"}]]]}]]], "see": [["Look at the clock. Dana says it is 12 o’clock.", {"k": "own"}], ["Look at the long red hand. Where does it point?", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M90,48 L90,91 L110,91 L110,48", "g"]]}], ["It points to 12. This tells us it is o’clock.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M87.0,19.0 h26 v26 h-26 Z", "g"]]}], ["The short blue hand tells the hour. Follow it with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M104.2,112.8 L85.7,144.8 L68.3,134.8 L86.8,102.8 Z", "g"]]}], ["So write the hour. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "[?] o’clock", 36], ["opt", ["True", "False"]]]}]]]},
+  "fill": [
+   "7"
+  ]
  }
 }

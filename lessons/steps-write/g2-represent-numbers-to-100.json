@@ -561,5 +561,58 @@
   ],
   "answer": "5 lines and 2 dots. 5 tens and 2 ones.",
   "keep": [{"k": "pv", "cols": "T O", "rows": [["", "52"]]}, {"k": "own", "marks": [["line", 60, 30, 60, 160, "b"], ["line", 105, 30, 105, 160, "b"], ["line", 150, 30, 150, 160, "b"], ["line", 195, 30, 195, 160, "b"], ["line", 240, 30, 240, 160, "b"]]}, {"k": "own", "marks": [["line", 60, 30, 60, 160, "b"], ["line", 105, 30, 105, 160, "b"], ["line", 150, 30, 150, 160, "b"], ["line", 195, 30, 195, 160, "b"], ["line", 240, 30, 240, 160, "b"], ["dot", 330, 95, "r"], ["dot", 375, 95, "r"]]}, [{"k": "own", "marks": [["line", 60, 30, 60, 160, "b"], ["line", 105, 30, 105, 160, "b"], ["line", 150, 30, 150, 160, "b"], ["line", 195, 30, 195, 160, "b"], ["line", 240, 30, 240, 160, "b"], ["dot", 330, 95, "r"], ["dot", 375, 95, "r"]]}, {"k": "gk", "p": [["eq", "52 = {b:5} tens and {r:2} ones", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many ones in 53 before and after the exchange.",
+  "steps": [
+   "53 is 5 tens and 3 ones.",
+   "Exchange 1 ten for 10 ones. Now there are 4 tens.",
+   "There were 3 ones. Now there are 10 more ones.",
+   "So 3 + 10 = 13. 53 = 4 tens and 13 ones."
+  ],
+  "why": "1 ten is the same as 10 ones. The number does not change.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "4 tens and 13 ones.",
+   "It is still 53."
+  ],
+  "answer": "53 = 5 tens and 3 ones. 53 = 4 tens and 13 ones.",
+  "pic": {"fp": "1pww857", "make": [["Build 53. Take 5 ten rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 5, 3, {"lab": "53"}]]}], ["Take 1 rod away. Take 10 cubes for it. 1 ten is the same as 10 ones.", {"k": "gk", "p": [["b10", 0, 5, 3, {"x": [0, 1, 0]}], ["row", ["b10", 0, 1, 0, {"lab": "1 ten"}], ["t", "="], ["b10", 0, 0, 10, {"lab": "10 ones"}]]]}], ["Put the 10 cubes with your other cubes. Count all the ones.", {"k": "gk", "p": [["b10", 0, 4, 3, {"a": [0, 0, 10], "lab": "4 tens and ? ones"}]]}]], "see": [["Look at the picture of 53. Count the rods. Count the cubes.", {"k": "own"}], ["There are 5 tens. How many ones are there? This is the first line.", [{"k": "own", "marks": [["path", "M182,132 H210 V208 H182 Z", "o"]], "crop": [0, -4, 220, 216], "h": 220}, {"k": "eq", "rows": ["53 = 5 tens and ? ones"]}]], ["Now exchange 1 ten. Cross out 1 rod. How many tens are left?", [{"k": "own", "marks": [["x", 136, 0, 28, 208]], "h": 220}, {"k": "eq", "rows": ["53 = ? tens and _ ones"]}]], ["4 tens are left. The crossed rod gives 10 new ones.", [{"k": "own", "marks": [["x", 136, 0, 28, 208]], "h": 220}, {"k": "gk", "p": [["b10", 0, 0, 10, {"lab": "10 new ones"}]]}]], ["So add the 10 new ones. Write the ones in both lines.", [{"k": "own", "marks": [["x", 136, 0, 28, 208]], "h": 190}, {"k": "eq", "rows": ["53 = 5 tens and ? ones", "53 = 4 tens and ? ones"]}]]], "write": [{"k": "own"}, [{"k": "own", "marks": [["x", 136, 0, 28, 208]], "h": 220}, {"k": "gk", "p": [["b10", 0, 0, 10, {"lab": "10 new ones"}]]}], [{"k": "own", "marks": [["x", 136, 0, 28, 208]], "h": 220}, {"k": "gk", "p": [["b10", 0, 0, 10, {"lab": "10 new ones"}]]}, {"k": "gk", "p": [["eq", "3 + 10 = [?]", 36]]}], [{"k": "gk", "p": [["b10", 0, 4, 3, {"a": [0, 0, 10], "lab": "4 tens and 13 ones"}]]}, {"k": "gk", "p": [["eq", "53 = 5 tens and {b:3} ones", 30], ["eq", "53 = 4 tens and {b:13} ones", 30]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: Lulwa says the picture shows 63. Is Lulwa right?",
+  "steps": [
+   "There are 3 lines. This is 3 tens, not 6 tens.",
+   "There are 6 dots. This is 6 ones, not 3 ones.",
+   "63 is 6 tens and 3 ones. The picture is different.",
+   "So circle No. 30 + 6 = 36. The number is 36."
+  ],
+  "why": "The place of each digit matters. 63 and 36 are not the same.",
+  "say": [
+   "3 tens and 6 ones.",
+   "It is 36, not 63."
+  ],
+  "answer": "No, Lulwa is not right. 3 tens and 6 ones is 36.",
+  "pic": {"fp": "107lw2c", "make": [["Take 1 ten rod for each line. Take 1 cube for each dot.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["b10", 0, 3, 6, {}]]}]], ["Touch each rod. Count in 10s: 10, ...", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], ["b10", 0, 1, 0, {"lab": "?"}], ["b10", 0, 0, 6, {"lab": "?"}]]]}], ["10, 20, 30. Now count on the cubes from 30.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 0, 6, {"lab": "?"}]]]}], ["Now build 63: 6 rods and 3 cubes. Is it the same as Lulwa’s picture?", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "picture"}], ["b10", 0, 6, 3, {"lab": "63"}]]]}]], "see": [["Look at the drawing. 1 line is 1 ten. 1 dot is 1 one.", {"k": "own"}], ["Now the tens. Count the lines in 10s: 10, ...", {"k": "own", "marks": [["t", 12, 152, "10", "n", 28], ["t", 80, 152, "?", "r", 22]], "crop": [-16, -2, 250, 176], "h": 300}], ["10, 20, 30. The tens make 30.", {"k": "own", "marks": [["t", 12, 152, "10", "n", 28], ["t", 46, 152, "20", "n", 28], ["t", 80, 152, "30", "n", 28]], "crop": [-16, -2, 250, 176], "h": 300}], ["Now the ones. Count on from 30: 31, ...", {"k": "own", "marks": [["t", 12, 152, "10", "n", 28], ["t", 46, 152, "20", "n", 28], ["t", 80, 152, "30", "n", 28], ["t", 104, 118, "31", "b", 18], ["t", 184, 118, "?", "r", 24]], "crop": [-16, -2, 250, 176], "h": 300}], ["Lulwa says 63. Compare the picture with 63. Look at the tens first.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}]]}]], ["So is Lulwa right? Circle Yes or No. Then write the number.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "The number is [?]", 32]]}]]]},
+  "fill": [
+   "36"
+  ]
+ },
+ "youdo-10": {
+  "goal": "We decide: how to draw 45 with lines and dots.",
+  "steps": [
+   "45 is 40 and 5.",
+   "1 line is 1 ten. Count the lines in 10s: 10, 20, 30, 40.",
+   "1 dot is 1 one. Count on: 41, 42, 43, 44, 45.",
+   "So draw 4 lines and 5 dots. 45 is 4 tens and 5 ones."
+  ],
+  "why": "A line is a quick drawing of 1 ten. We do not draw all 10 cubes.",
+  "say": [
+   "A line is 1 ten.",
+   "A dot is 1 one.",
+   "45 is 4 lines and 5 dots."
+  ],
+  "answer": "4 lines and 5 dots. 45 is 4 tens and 5 ones.",
+  "pic": {"fp": "1t0dj60", "make": [["Take rods and cubes. Build the same as the card.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["b10", 0, 4, 5, {}]]}]], ["Touch each rod. Count in 10s: 10, ...", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], ["b10", 0, 1, 0, {"lab": "?"}], ["b10", 0, 1, 0, {"lab": "?"}], ["b10", 0, 0, 5, {"lab": "?"}]]]}], ["10, 20, 30, 40. Count on from 40. Do you get to 45?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "40"}], ["b10", 0, 0, 5, {"lab": "?"}]]]}]], "see": [["Look at the rods and cubes. The empty box is for your drawing.", {"k": "own"}], ["1 rod is 1 line. Draw a line for the first rod.", {"k": "own", "marks": [["path", "M1,1 H29 V227 H1 Z", "o"], ["line", 280, 70, 280, 200, "n"]]}], ["1 cube is 1 dot. Draw a dot for the first cube.", {"k": "own", "marks": [["path", "M157,199 H185 V227 H157 Z", "o"], ["line", 280, 70, 280, 200, "n"], ["dot", 560, 190, "n"]]}], ["Check the number. Count the rods in 10s: 10, ...", {"k": "own", "marks": [["line", 280, 70, 280, 200, "n"], ["dot", 560, 190, "n"], ["path", "M1,1 H138 V227 H1 Z", "o"]]}], ["10, 20, 30, 40. Now count on the cubes. Do you get to 45?", {"k": "own", "marks": [["line", 280, 70, 280, 200, "n"], ["dot", 560, 190, "n"], ["path", "M154,93 H188 V228 H154 Z", "o"]]}], ["So draw a line for each rod and a dot for each cube. Write how many tens and ones.", [{"k": "own", "marks": [["line", 280, 70, 280, 200, "n"], ["dot", 560, 190, "n"]]}, {"k": "eq", "rows": ["? tens and ? ones"]}]]], "write": [{"k": "own", "marks": [["path", "M1,1 H138 V227 H1 Z", "o"], ["path", "M154,93 H188 V228 H154 Z", "o"]]}, {"k": "own", "marks": [["line", 290, 62, 290, 186, "n"], ["line", 340, 62, 340, 186, "n"], ["line", 390, 62, 390, 186, "n"], ["line", 440, 62, 440, 186, "n"], ["t", 290, 208, "10", "n", 24], ["t", 340, 208, "20", "n", 24], ["t", 390, 208, "30", "n", 24], ["t", 440, 208, "40", "n", 24]]}, {"k": "own", "marks": [["line", 290, 62, 290, 186, "n"], ["line", 340, 62, 340, 186, "n"], ["line", 390, 62, 390, 186, "n"], ["line", 440, 62, 440, 186, "n"], ["t", 290, 208, "10", "n", 24], ["t", 340, 208, "20", "n", 24], ["t", 390, 208, "30", "n", 24], ["t", 440, 208, "40", "n", 24], ["dot", 540, 130, "n"], ["dot", 600, 130, "n"], ["dot", 660, 130, "n"], ["dot", 720, 130, "n"], ["dot", 780, 130, "n"], ["t", 540, 208, "41", "n", 24], ["t", 600, 208, "42", "n", 24], ["t", 660, 208, "43", "n", 24], ["t", 720, 208, "44", "n", 24], ["t", 780, 208, "45", "n", 24]]}, [{"k": "own", "marks": [["line", 290, 62, 290, 186, "n"], ["line", 340, 62, 340, 186, "n"], ["line", 390, 62, 390, 186, "n"], ["line", 440, 62, 440, 186, "n"], ["t", 290, 208, "10", "n", 24], ["t", 340, 208, "20", "n", 24], ["t", 390, 208, "30", "n", 24], ["t", 440, 208, "40", "n", 24], ["dot", 540, 130, "n"], ["dot", 600, 130, "n"], ["dot", 660, 130, "n"], ["dot", 720, 130, "n"], ["dot", 780, 130, "n"], ["t", 540, 208, "41", "n", 24], ["t", 600, 208, "42", "n", 24], ["t", 660, 208, "43", "n", 24], ["t", 720, 208, "44", "n", 24], ["t", 780, 208, "45", "n", 24]]}, {"k": "gk", "p": [["eq", "{b:4} tens and {b:5} ones", 36]]}]]}
  }
 }

@@ -1,0 +1,588 @@
+{
+ "id": "G2_Hundreds",
+ "module": "g2_hundreds",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Noor has 3 bags. Each bag has 100 counters. Noor gets 5 more bags. How many counters does Noor have now?\",\n svg=svg.stack(bags(3, color=\"#cfe6f7\"), bags(5), gap=14),\n work=eq(\"{B} counters\"), a=\"800 counters (3 hundreds + 5 hundreds = 8 hundreds)\",\n notes=\"SAY: '3 hundreds and 5 more hundreds.' ASK: 'How many hundreds now?' (8.) 'So how many counters?' (800.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 300}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [300, 500], &quot;answer&quot;: 800}]\"></div><h4>Introduce</h4><p>In this problem Noor gets 5 more bags of 100.</p><h4>Teaching point</h4><p>Add hundreds like ones: 3 + 5 = 8, so 3 hundreds + 5 hundreds = 8 hundreds.</p><h4>How to do it</h4><ol><li>Noor has 3 hundreds.</li><li>5 more hundreds.</li><li>3 hundreds + 5 hundreds = 8 hundreds.</li><li>Write 800.</li></ol><h4>Teacher words</h4><p>“How many hundreds now?”</p><h4>Students say</h4><p>“I add hundreds like ones. 3 + 5 = 8. 3 hundreds + 5 hundreds = 8 hundreds. Noor has 800.”</p><h4>ELL access</h4><p>Students say: “I add hundreds / like *ones*. / 3 + 5 = 8. | 3 hundreds + 5 hundreds / = 8 hundreds. / Noor has [800].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 3 + 5 = 8. Then say it as hundreds: 300 + 500.</p><h4>Watch for</h4><p>Writing 8. Response: “8 bags of 100. How many counters?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count on in 100s from 300. Put 3 flats out, then add 5.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [300, 500], &quot;unit&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 800}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 3 hundreds flats. They are the bags.</li><li>Add 5 more flats for the 5 new bags.</li><li>Count in 100s from 300.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 300, &quot;b&quot;: 500, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Look at the 3 blue cards and 5 yellow cards. Each is 100.</li><li>Draw a bar: 300 and 500.</li><li>Write ? on top.</li><li>Count on in 100s from 300.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [300, 500], &quot;answer&quot;: 800}]\"></div><h5>Teacher words</h5><p>“3 hundreds and 5 hundreds is 8 hundreds.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 300}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 300, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [300, 500], &quot;answer&quot;: 800}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show how many counters now with your number cards.&quot;, &quot;choices&quot;: [700, 800, 900], &quot;answer&quot;: 800, &quot;correct_when&quot;: &quot;Shows 800 counters (number cards, arrow cards or base ten): 800 counters (3 hundreds + 5 hundreds = 8 hundreds)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 300}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many counters Noor has now.",
+    "steps": [
+     "3 bags of 100 is 3 hundreds = 300.",
+     "5 more bags of 100 is 5 hundreds = 500.",
+     "Put them together: 300 + 500.",
+     "So 300 + 500 = 800. Noor has 800 counters."
+    ],
+    "why": "Add hundreds like ones. 3 + 5 = 8, and 3 hundreds + 5 hundreds = 8 hundreds.",
+    "say": [
+     "3 hundreds and 5 hundreds.",
+     "That is 8 hundreds.",
+     "Noor has 800 counters."
+    ],
+    "answer": "Noor has 800 counters now.",
+    "pic": {
+     "make": [
+      [
+       "Take 1 hundred flat for each bag. Put out 3 flats.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          3,
+          0,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Noor gets 5 more bags. Put out 5 more flats.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          3,
+          0,
+          0,
+          {
+           "a": [
+            5,
+            0,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Touch each flat. Count all the hundreds.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          3,
+          0,
+          0,
+          {
+           "a": [
+            5,
+            0,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Point to the 3 blue bags. Point to the 5 more bags.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Draw a bar for the 3 bags. Each part is 100.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "path",
+           "M1,1 H265 V67 H1 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             2,
+             "3 hundreds"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Join 5 more parts of 100. The whole bar is what Noor has now.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "path",
+           "M1,83 H445 V149 H1 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "o"
+            ],
+            [
+             100,
+             "100",
+             "o"
+            ],
+            [
+             100,
+             "100",
+             "o"
+            ],
+            [
+             100,
+             "100",
+             "o"
+            ],
+            [
+             100,
+             "100",
+             "o"
+            ]
+           ],
+           "top": "?",
+           "under": [
+            [
+             0,
+             2,
+             "3 hundreds"
+            ],
+            [
+             3,
+             7,
+             "5 hundreds"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Start at 300. Make 5 jumps of 100.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "path",
+           "M1,83 H445 V149 H1 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 900,
+         "step": 100,
+         "jumps": [
+          [
+           300,
+           400,
+           "100"
+          ],
+          [
+           400,
+           500,
+           "100"
+          ],
+          [
+           500,
+           600,
+           "100"
+          ],
+          [
+           600,
+           700,
+           "100"
+          ],
+          [
+           700,
+           800,
+           "100"
+          ]
+         ],
+         "ask": [
+          800
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many counters Noor has now.",
+       "="
+      ]
+     ],
+     "fp": "121ycjm"
+    },
+    "fill": [
+     "800"
+    ]
+   },
+   "g3": {
+    "say": "Noor has 3 hundreds, and she gets 5 more hundreds.",
+    "ask": "How many counters does Noor have now?",
+    "right": "800 counters (3 hundreds + 5 hundreds = 8 hundreds)",
+    "mistake": "Writing 8, not 800."
+   },
+   "materials": "8 base 10 flats"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(prompt=\"There are 100 crayons in each box. How many crayons?\", svg=bags(9),\n work=eq(\"{B} crayons\"), a=\"900 crayons\",\n notes=\"Touch each box: '100, 200, 300, 400, 500, 600, 700, 800, 900.' Partners say: 'There are 900 crayons. 9 hundreds.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 900}]\"></div><h4>Introduce</h4><p>In this problem we count boxes of 100 crayons.</p><h4>Teaching point</h4><p>A box of 100 is one hundred, like a flat.</p><h4>How to do it</h4><ol><li>Touch each box.</li><li>Count in 100s: 100, 200, 300, and on to 900.</li><li>Write 900.</li></ol><h4>Teacher words</h4><p>“How many hundreds?”</p><h4>Students say</h4><p>“A box of 100 is 1 hundred. I count in 100s to 900. There are 900 crayons.”</p><h4>ELL access</h4><p>Students say: “A box of 100 / is *1 hundred*. / I count in 100s. | 100, 200, 300 ... [900]. / There are [900] crayons.”</p><h4>Tier 2-3 access</h4><p>Smaller: count 2 boxes first (100, 200). Then all 9.</p><h4>Watch for</h4><p>Writing 9. Response: “9 boxes of 100. How many crayons?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 tens make 100. Lay 10 rods on a flat, then count flats in 100s.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 900}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use base 10 flats.</li><li>Put out one flat for each box.</li><li>Count the flats in 100s.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 900, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to each box of 100 on the slide.</li><li>Write the running total under each box.</li></ol><h5>Teacher words</h5><p>“9 hundreds is 900.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 900, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 900}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 900, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show how many crayons with your number cards.&quot;, &quot;choices&quot;: [800, 900, 1000], &quot;answer&quot;: 900, &quot;correct_when&quot;: &quot;Shows 900 crayons (number cards, arrow cards or base ten): 900 crayons&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 900, &quot;op&quot;: &quot;show&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many crayons are in 9 boxes.",
+    "steps": [
+     "Each box has 100 crayons.",
+     "There are 9 boxes. That is 9 hundreds.",
+     "Count in 100s: 100, 200, 300, and on to the last box.",
+     "So 9 hundreds = 900. There are 900 crayons."
+    ],
+    "why": "Count hundreds like ones: 1 hundred, 2 hundreds, 3 hundreds.",
+    "say": [
+     "There are 9 boxes.",
+     "Count in hundreds.",
+     "There are 9 hundred crayons."
+    ],
+    "answer": "There are 900 crayons.",
+    "pic": {
+     "make": [
+      [
+       "Take 1 hundred flat for 1 box. It is 100 crayons.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 1 flat for each box. Put out 9 flats.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          9,
+          0,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Touch each flat. Count in 100s: 100, 200, and go on to the last flat.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          9,
+          0,
+          0
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Look at the boxes. Each box has 100 crayons.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the picture. Touch each box. Count the boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          15,
+          16,
+          "1",
+          "r",
+          20
+         ],
+         [
+          "t",
+          105,
+          16,
+          "2",
+          "r",
+          20
+         ],
+         [
+          "t",
+          195,
+          16,
+          "3",
+          "r",
+          20
+         ],
+         [
+          "t",
+          285,
+          16,
+          "4",
+          "r",
+          20
+         ],
+         [
+          "t",
+          375,
+          16,
+          "5",
+          "r",
+          20
+         ],
+         [
+          "t",
+          15,
+          88,
+          "6",
+          "r",
+          20
+         ],
+         [
+          "t",
+          105,
+          88,
+          "7",
+          "r",
+          20
+         ],
+         [
+          "t",
+          195,
+          88,
+          "8",
+          "r",
+          20
+         ],
+         [
+          "t",
+          285,
+          88,
+          "9",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         454,
+         146
+        ]
+       }
+      ],
+      [
+       "Make 1 jump of 100 for each box: 9 jumps.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1000,
+         "step": 100,
+         "jumps": [
+          [
+           0,
+           100,
+           "100"
+          ],
+          [
+           100,
+           200,
+           "100"
+          ],
+          [
+           200,
+           300,
+           "100"
+          ],
+          [
+           300,
+           400,
+           "100"
+          ],
+          [
+           400,
+           500,
+           "100"
+          ],
+          [
+           500,
+           600,
+           "100"
+          ],
+          [
+           600,
+           700,
+           "100"
+          ],
+          [
+           700,
+           800,
+           "100"
+          ],
+          [
+           800,
+           900,
+           "100"
+          ]
+         ],
+         "ask": [
+          900
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the number where the last jump lands.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1000,
+         "step": 100,
+         "jumps": [
+          [
+           0,
+           100,
+           "100"
+          ],
+          [
+           100,
+           200,
+           "100"
+          ],
+          [
+           200,
+           300,
+           "100"
+          ],
+          [
+           300,
+           400,
+           "100"
+          ],
+          [
+           400,
+           500,
+           "100"
+          ],
+          [
+           500,
+           600,
+           "100"
+          ],
+          [
+           600,
+           700,
+           "100"
+          ],
+          [
+           700,
+           800,
+           "100"
+          ],
+          [
+           800,
+           900,
+           "100"
+          ]
+         ],
+         "ask": [
+          900
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "ptb0el"
+    }
+   },
+   "g3": {
+    "say": "Each box has 100 crayons, so we count the boxes in 100s.",
+    "ask": "How many crayons are in 9 boxes?",
+    "right": "900 crayons",
+    "mistake": "Writing 9 crayons."
+   },
+   "materials": "9 base 10 flats"
+  }
+ ]
+}

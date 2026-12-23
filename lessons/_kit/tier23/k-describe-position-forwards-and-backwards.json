@@ -25,6 +25,8 @@
   "dec610eb20": "Fewer: do the 4 forwards only and draw a dot. Then move 1 back.",
   "27888bbf68": "Fewer: find the car's front only, then the bus's front. Ask, same way?",
   "945bf9d5b4": "Smaller: move 1 square forwards first. Then 2.",
-  "56b1944923": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3."
+  "56b1944923": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3.",
+  "914c5272ff": "Prerequisite first: point to the bus front and say forwards is that way, backwards is the other way. Then true or false.",
+  "57cce9b7db": "Smaller: move 1 square backwards first. Then 2."
  }
 }

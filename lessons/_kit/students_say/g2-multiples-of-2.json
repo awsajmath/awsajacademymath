@@ -15,7 +15,7 @@
   "21f1851b33": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98.",
   "6e236421ed": "Multiples of 2 / end in the *same digits*. | They end in [0], [2], / [4], [6] or [8].",
   "541aa6781e": "I count on 2 / and *count back* 2. | 198 + 2 = [200]. / 198 − 2 = [196].",
-  "0f2710b5c8": "The *ones digit* / tells even or odd. | Even: [52], [772], [200]. / Odd: [9], [39], [261].",
+  "0f2710b5c8": "The *ones digit* / tells even or odd. | Even: [518], [34], [400]. / Odd: [63], [7], [285].",
   "c6d53359e1": "Each number is *2 more*. | 6, [8], [10], 12, / [14], [16].",
   "0d466846ca": "Each number is *2 less*. | 16, [14], 12, / [10], [8], 6, [4].",
   "d2afc7e3cd": "The *ones digit* / is 0, 2, 4, 6 or 8. | [38], [102] and [636].",
@@ -27,6 +27,7 @@
   "c926ea47bd": "A multiple of 2 / is *always even*. / 19 is odd. | 2 × 8 = 16 is [true]. / 2 × 9 = [18], not 19. / So it is [false].",
   "283f6640b0": "The *ones digit* / tells even or odd. / [4] is [even]. | The ones digit is [4]. / 354 [is] a multiple of 2.",
   "5265e1ef9b": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98.",
-  "13e13e387b": "A multiple of 2 / is *always even*. / 19 is [odd]. | 2 × 8 = 16 is [true]. / 2 × 9 = [18], [not 19]. / So it is [false]."
+  "13e13e387b": "A multiple of 2 / is *always even*. / 19 is [odd]. | 2 × 8 = 16 is [true]. / 2 × 9 = [18], [not 19]. / So it is [false].",
+  "94d36bf5d9": "I count on 2 / and *count back* 2. | 298 + 2 = [300]. / 298 − 2 = [296]."
  }
 }
