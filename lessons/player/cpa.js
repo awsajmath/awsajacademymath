@@ -175,6 +175,12 @@
     const c = box.querySelector('.ps-cardpic'); if (!c || !c.querySelector('svg, img')) return false;
     const r = c.getBoundingClientRect(); return r.width > 60 && r.height > 60;
   }
+  // the slide's picture keeps the slide's own zoom: made smaller when it runs past the step's picture side (a cube cut at the bottom)
+  function fitOwn(host) {
+    const v = host.querySelector('.cpa-pic > .pvis'); if (!v || !v.style.zoom) return;
+    const H = host.getBoundingClientRect(), D = [v, ...v.querySelectorAll('svg, img')].map(e => e.getBoundingClientRect()), h = Math.max(...D.map(r => r.bottom)) - Math.min(...D.map(r => r.top));
+    if (H.height > 40 && h > H.height) v.style.zoom = v.style.zoom * H.height / h * 0.97;
+  }
   function slidePic(st, old) {   // old: the last step's picture, still in the Steps box, counts too
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
     const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb' + (old ? '' : ', .ps-layer')) && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
@@ -248,7 +254,7 @@
     markQ(box, x.stage === 'see' ? x.text : '');
     const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0 || (wasAsk && i === st.moAt), was = Mo && fwd ? Mo.shot(host) : null, fresh = !(wasAsk && i === st.moAt) && (i === 0 || L2[i - 1].stage !== x.stage);   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
-    host.innerHTML = pic;
+    host.innerHTML = pic; fitOwn(host);
     const before = fresh ? [] : st.picTx; if (ask) try { if (!SS._askMask(host, ask, before) && ask.only) ask = st.ask = null; } catch (e) { /* the picture stays as drawn */ }
     if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)

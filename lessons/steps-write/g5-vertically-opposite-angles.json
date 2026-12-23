@@ -89,7 +89,8 @@
    "6 × 2 = 12.",
    "12 × 3 = 36 cubic cm."
   ],
-  "answer": "The volume is 36 cubic cm."
+  "answer": "The volume is 36 cubic cm.",
+  "keep": [[{"k": "box", "l": 6, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 36}], [{"k": "box", "l": 6, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["12 × 3 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["12 × 3 = 36"], "size": 34}]]
  },
  "warm-1": {
   "goal": "We find: the mean of 4, 7 and 10.",

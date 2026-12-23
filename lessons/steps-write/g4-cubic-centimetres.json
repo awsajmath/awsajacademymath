@@ -83,7 +83,8 @@
    "The volume is 5 cubes."
   ],
   "answer": "The volume is 5 cubes.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 2, 2]
  },
  "ido-2": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -101,7 +102,8 @@
    "4 × 2 = 8 cm³."
   ],
   "answer": "The volume is 8 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 2"}], [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 4 cubes"}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: how many cubes there are.",
@@ -188,7 +190,8 @@
    "6 × 2 = 12 cm³."
   ],
   "answer": "The volume is 12 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 34}]]
  },
  "youdo-4": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -206,7 +209,8 @@
    "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 2, 2]
  },
  "warm-3": {
   "goal": "We find: 2/5 + 1/5.",
