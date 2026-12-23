@@ -117,7 +117,7 @@ def chartR(eqs, said, why, fix, mine, his, tools=None):
 
 
 def vs(a, b): return tx(30, 48, 'Omar', 17) + hl(66, 24, 104, 34, YE) + tx(118, 50, a, 25, RE) + tx(30, 112, 'Me', 17) + hl(66, 88, 104, 34, YE) + tx(118, 114, b, 25, BL) + tx(194, 86, '✗', 34, RE)
-def convR(c): b = c.wrong(); return chartR(pair(44, c.x, c.back, 17 if c.p == 3 else 21, ('#0D47A1', '#0D47A1')), c.said(), c.why(), f'Use {NAME[c.p]}.', table([c.x], 20, hi=c.p, C=(BL,), h=36) + pair(114, c.x, c.back, 28), vs(dec(b), c.dec) if not c.back else tx(30, 48, 'Omar', 17) + mx(110, 42, *fw(b), 24, RE, YE, YE) + tx(30, 112, 'Me', 17) + mx(110, 106, *fw(c.x), 24, BL, YE, YE) + tx(186, 86, '✗', 34, RE))
+def convR(c): b = c.wrong(); return chartR('<g transform="translate(%d 0)">' % (14 if c.p > 1 else 0) + pair(44, c.x, c.back, {3: 17, 2: 19}.get(c.p, 21), ('#0D47A1', '#0D47A1')) + '</g>', c.said(), c.why(), f'Use {NAME[c.p]}.', table([c.x], 20, hi=c.p, C=(BL,), h=36) + pair(114, c.x, c.back, 28), vs(dec(b), c.dec) if not c.back else tx(30, 48, 'Omar', 17) + mx(110, 42, *fw(b), 24, RE, YE, YE) + tx(30, 112, 'Me', 17) + mx(110, 106, *fw(c.x), 24, BL, YE, YE) + tx(186, 86, '✗', 34, RE))
 
 
 # ------------------------------------------------------------------ comparing and ordering
