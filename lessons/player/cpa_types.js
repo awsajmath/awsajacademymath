@@ -342,7 +342,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (sc.k === 'many') { let y = 4, g = ''; const mx = Math.max(...sc.lines.map(q => q.bar ? q.tot : q.s * q.n)); sc.lines.forEach(q => { const r = q.bar ? ttaBar(y + 24, Array.from({ length: q.bar }, () => [q.q]), q.tot, { eq: 1 }) : ttaHops(y + 26, q.s, o.wait ? 0 : q.n, q.n, { num: 1, end: q.s * q.n < mx * .3 ? q.s * Math.max(q.n, 6) : mx }); g += r[0] + (q.lab && !o.wait ? ttaT(q.bar ? 40 : 20, y + 12, q.lab, { anchor: 'start', size: 22, fill: '#5F6B7A' }) : ''); y += r[1] + (q.bar ? 34 : 36); }); return [g, y]; }
     return ttaHops(4, sc.s, o.wait ? 0 : sc.n, Math.max(sc.n, o.max[sc.s] || 0), { from: sc.from, num: sc.num, hi: sc.hi, done: o.fin }); }
   function ttaPlan(S, t) {
-    const L = S.length - 1, sc = ttaScenes(S, t), R = ttaRows(S, t, sc), max = {}; sc.forEach(q => { if (q && q.k === 'hop') max[q.s] = Math.max(max[q.s] || 0, q.n); });
+    const L = S.length - 1, sc = ttaScenes(S, t), R = ttaRows(S, t, sc), max = {}; if (!sc[L] && /not right/.test(S[L])) { const f = (/\d+ ÷ \d+ = \d+/.exec(S[L]) || [])[0], c = sc.slice().reverse().find(q => q); if (f && c && c.k === 'bar') sc[L] = sc.slice().reverse().find(q => q && q.k === 'hop' && !q.hi && `${q.s * q.n} ÷ ${q.s} = ${q.n}` === f) || null; } sc.forEach(q => { if (q && q.k === 'hop') max[q.s] = Math.max(max[q.s] || 0, q.n); });
     if (!sc.some(Boolean)) return null; const first = sc.findIndex(Boolean); let cur = null;
     const P = S.map((x, k) => { if (sc[k]) cur = sc[k]; const wait = !cur, q = cur || sc[first], fin = k === L; const d = ttaDraw(q, { wait, fin, max }), r = ttaRowsPic(d[1] + 14, R, k, L); let g = d[0] + r[0], h = d[1] + 14 + r[1];
       const eq = q.k === 'hop' && !wait && !fin && sc[k] && q.eq && !R.some(z => `${z.a} ${z.o} ${z.b} = ${z.c}` === q.eq) ? q.eq : '';
@@ -352,10 +352,19 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // a division fact as one count ("Count up in 3s to 24: ...", "Count the jumps: 8.", "So 24 ÷ 3 = 8."): the answer is the number of jumps
   function ttaCount(S, el) { const m = /^Count up in (\d+)s to (\d+): [\d, ]+\.$/.exec(S[0]), e = /^So (\d+) ÷ (\d+) = (\d+)\.?$/.exec(S[2] || ''); if (S.length !== 3 || !m || !e || m[1] !== e[2] || m[2] !== e[1] || +e[3] > 12 || !/jumps?/.test(S[1]) || ttaOwnPic(el)) return null; const n = +e[3], w = n === 1 ? 'jump' : 'jumps';
     return S.map((x, k) => svg(ttaW, 226, (k ? ttaT(ttaW / 2, 22, `${n} ${w}`, { size: 32, w: 800, fill: k === 2 ? BLUE : '#6E4300' }) : '') + ttaHops(48, +m[1], n, n, { num: k > 0 })[0] + (k === 2 ? ttaT(ttaW / 2, 200, `${e[1]} ÷ ${e[2]} = <tspan fill="${BLUE}">${n}</tspan>`, { size: 34, w: 800 }) : ''))); }
+  // a division story with one count ("10 in each bag: make groups of 10.", "Count up in 10s to 70: ...", "Count the groups: 7.", "So 70 ÷ 10 = 7."): the same jumps from the first step to the last
+  function ttaJumps(S, el) {
+    const L = S.length - 1, e = /(\d+) ÷ (\d+) = (\d+)\.?/.exec(S[L]), up = S.findIndex(x => /^Count (?:up )?in \d+s to \d+: [\d, ]+\.$/.test(x)), m = up >= 0 && /in (\d+)s to (\d+)/.exec(S[up]), ct = S.findIndex((x, k) => k > up && /^Count the \w+: \d+\.$/.test(x));
+    if (!e || !m || up < 1 || ct < 0 || m[1] !== e[2] || m[2] !== e[1] || +e[3] > 12 || +e[2] * e[3] !== +e[1] || S.join(' ').match(/[×−+]/) || new Set(S.join(' ').match(/\d+ ÷ \d+/g)).size > 1) return null;
+    // the card's own picture stays only as what it is: coins (one over each jump) or the empty number line that the jumps go on
+    const own = ttaOwnPic(el), T = own ? [...own.querySelectorAll('text')].map(z => z.textContent.trim()) : [], coins = own && T.length === 2 * e[3] && T.every((z, i) => z === (i % 2 ? 'dh' : e[2])), line = own && T.length === +e[3] + 1 && T.every((z, i) => +z === i * e[2]);
+    if (own && !coins && !line) return null; const cy = coins ? 66 : 0, cw = (ttaW - 74) / e[3], cr = Math.min(29, cw / 2 - 3), coin = i => `<circle cx="${34 + cw * (i + .5)}" cy="${cy + 6}" r="${cr}" fill="#F3D3B0" stroke="${INK}" stroke-width="2.4"/>` + ttaT(34 + cw * (i + .5), cy, e[2], { size: cr * .8, w: 800 }) + ttaT(34 + cw * (i + .5), cy + cr * .7, 'dh', { size: cr * .5, w: 600 });
+    const n = +e[3], u = /^Count the (\w+):/.exec(S[ct])[1], w = n === 1 ? u.replace(/s$/, '') : u;
+    return S.map((x, k) => svg(ttaW, 226 + cy, (k >= ct ? ttaT(ttaW / 2, 18, `${n} ${w}`, { size: 32, w: 800, fill: k === L ? BLUE : '#6E4300' }) : '') + (coins ? Array.from({ length: n }, (_, i) => coin(i)).join('') : '') + ttaHops(48 + cy, +m[1], k < up ? 0 : n, n, { num: k >= ct })[0] + (k < up && line ? Array.from({ length: n }, (_, i) => ttaT(34 + cw * (i + 1), 149, (i + 1) * m[1], { size: 20, w: 600 })).join('') : '') + (k === L ? ttaT(ttaW / 2, 200 + cy, `${e[1]} ÷ ${e[2]} = <tspan fill="${BLUE}">${n}</tspan>`, { size: 34, w: 800 }) : ''))); }
   function ttaWrite(r, t, ctx) {
     if (!r || !window.AwsajGaps || !AwsajGaps.data) return r;
     try { const d = AwsajGaps.data(ctx.el); if (!d || d.keep || d.pic || !Array.isArray(d.steps) || d.steps.length < 2) return r;
-      const S = d.steps.map(x => ttaClean(typeof x === 'string' ? x : (x && x.text) || '')), P = ttaOwn(S, t, ctx.el) || ttaCount(S, ctx.el) || (ttaOwnPic(ctx.el) ? null : ttaMany(S, t) ? ttaPlan(S, t) : null);
+      const S = d.steps.map(x => ttaClean(typeof x === 'string' ? x : (x && x.text) || '')), P = ttaOwn(S, t, ctx.el) || ttaCount(S, ctx.el) || ttaJumps(S, ctx.el) || (ttaOwnPic(ctx.el) ? null : ttaMany(S, t) ? ttaPlan(S, t) : null);
       if (P && P.length === S.length) return cuMark(r, (said, now, o) => o.all.length === P.length ? P[o.k] : '');
     } catch (e) { console.warn('cpa tta', e); }
     return r; }
@@ -21154,6 +21163,32 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (!r.see.some(x => x.pic) && C) r.see[0].pic = () => svg(Math.max(C.vb[2], 300), C.vb[3], `<g transform="translate(${pdF((Math.max(C.vb[2], 300) - C.vb[2]) / 2 - C.vb[0])} ${pdF(-C.vb[1])})">${C.inner}</g>`);
     return cuMark(r, write);
   }
+  // ---- "The counter moves to the star. How many squares down?": arrows from square to square, from the counter to the star (or the dot)
+  function pdGoQ(el) {
+    const sv = el && [...el.querySelectorAll('svg')].find(x => x.querySelectorAll('rect[data-cell]').length > 3 && !x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')); if (!sv) return null;
+    const n = (e, k) => parseFloat(e.getAttribute(k)), C = [...sv.querySelectorAll('circle')], a = C.find(e => n(e, 'r') > 15), dot = C.find(e => n(e, 'r') < 12), star = [...sv.querySelectorAll('polygon')].find(e => e.getAttribute('points').trim().split(/\s+/).length === 10), w = n(sv.querySelector('rect[data-cell]'), 'width');
+    if (!a || !dot === !star) return null; const A = [n(a, 'cx'), n(a, 'cy')]; let B;
+    if (dot) B = [n(dot, 'cx'), n(dot, 'cy')]; else { const P = star.getAttribute('points').trim().split(/\s+/).map(z => z.split(',').map(Number)); B = [P[0][0], P.reduce((z, q) => z + q[1], 0) / P.length]; }
+    const dx = Math.round((B[0] - A[0]) / w), dy = Math.round((B[1] - A[1]) / w); if (!dx === !dy) return null;
+    return { inner: sv.innerHTML, vb: sv.getAttribute('viewBox').trim().split(/\s+/).map(Number), A, w, n: Math.abs(dx + dy), ux: Math.sign(dx), uy: Math.sign(dy), way: dx ? (dx > 0 ? 'right' : 'left') : dy > 0 ? 'down' : 'up' };
+  }
+  function pdGoPic(q, S, k, fin) {   // the card's own grid; the arrows and the numbers stay once a step has drawn them
+    const x = S[k], said = S.slice(0, k + 1).join(' '), col = fin ? BLUE : GOLD, at = i => [q.A[0] + q.ux * q.w * i, q.A[1] + q.uy * q.w * i], cell = i => { const c = at(i); return [c[0] - q.w / 2, c[1] - q.w / 2, c[0] + q.w / 2, c[1] + q.w / 2]; };
+    const goes = /[Aa]rrows? (from|up|go)|Move (down|up|left|right)|moves \d|It moves|is on the|children|each child/, num = /Number the|\d, \d|moves \d/, now = goes.test(x) && !goes.test(S.slice(0, k).join(' ')), nNow = num.test(x) && !num.test(S.slice(0, k).join(' ')); let g = pdDefs + `<defs><marker id="pdAhB" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="${BLUE}"/></marker></defs>` + q.inner;
+    if (goes.test(said) || fin) for (let i = 0; i < q.n; i++) { const a = at(i), b = at(i + 1), sx = q.uy ? 24 : 0, sy = q.ux ? -24 : 0, r = i ? 6 : 12, arrow = `<path d="M${pdF(a[0] + sx + q.ux * r)} ${pdF(a[1] + sy + q.uy * r)}L${pdF(b[0] + sx - q.ux * 8)} ${pdF(b[1] + sy - q.uy * 8)}" fill="none" stroke="${col}" stroke-width="5" marker-end="url(#${fin ? 'pdAhB' : 'cpaAh'})"/>`, c = cell(i + 1);
+      const v = num.test(said) ? txt(pdF(b[0] - 23), pdF(b[1] + (q.ux ? 21 : -20)), i + 1, { size: 20, w: 800, fill: fin ? BLUE : PD_BR }) : ''; if (now || nNow) g += fdpG(i, pdF(c[0] + 2), pdF(c[1] + 2), pdF(q.w - 4), pdF(q.w - 4)); g += now ? fdpAt(i, arrow + v) : arrow + (nNow ? fdpAt(i, v) : v); }
+    if (!fin) { if (/counter|starts? on|faces/.test(x) && !/moves/.test(x)) g += pdRing(cell(0), GOLD); if (/Find the star|star left|star is/.test(x)) g += pdRing(cell(q.n), GOLD); }
+    const H = q.vb[3], lab = fin ? (/squares?\b/.test(x) ? `${q.n} squares ${q.way}` : q.way) : ''; if (lab) g += txt(q.vb[2] / 2, H + 26, lab, { size: 30, w: 800, fill: BLUE });
+    return svg(q.vb[2], H + 48, g);
+  }
+  function pdGo(w, el) {
+    const m = /^The counter (moves to the star|faces up\. .*Who is right)/.exec(w), q = m && !/Write the squares/.test(w) && pdGoQ(el); if (!q) return null; const star = /star/.test(m[1]), many = /How many squares/.test(w), up = { up: 'up to', down: 'down to', left: 'left to', right: 'right to' }[q.way];
+    if (!star && q.way !== 'up') return null;
+    const mk = star ? ['Put a counter on the start square of your printed grid.', many ? `Slide it ${up} the star.` : 'Slide it to the star.', many ? 'Count each square as you move.' : 'Say which way it moved.'] : ['Put a counter on your printed grid. Point its arrow up.', `Slide it forwards ${q.n} squares.`, 'Check which way it went.'];
+    const se = star ? ['Point to the counter on the grid.', `Draw an arrow from square to square ${many ? up : 'to'} the star.`, many ? 'Number the arrows.' : 'Say which way the arrows go.'] : ['Point to the counter facing up.', `Draw ${q.n} arrows up to the dot.`, 'Check what each child said.'];
+    const mS = ['Point to the counter.', `Draw arrows up to the end.`, many ? 'Number the arrows.' : 'Say it.'], r = { type: 'position-direction', kind: 'go', make: mk.map((x, i) => ({ text: x, pic: () => pdGoPic(q, mS, i) })), see: se.map((x, i) => ({ text: x, pic: () => pdGoPic(q, se, i) })) };
+    return cuMark(r, (said, now, o) => pdGoPic(q, o.all.map(x => String(x).replace(/\u00a0/g, ' ')), o.k, o.last));
+  }
   T.push({ id: 'position-direction', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -21162,6 +21197,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const inL = /describe-position|describe-turns|describe-movement|language-of-position|shape-patterns-with-turns|turns-and-angles|understand-angles-as-turns/.test(L);
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★“]*/, '').replace(/^[★\s]+/, '').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (!quick) { const g = pdGo(w, ctx.el); if (g) return g; }
     if (/\b(True|False|Explain|says?|Always|always|sometimes|never|Who|wrong|Yes|No|Trace|route|Color|colou?r|own pattern|another turn|comes next|all the turns|clock that shows|tower)\b|[“”]/.test(w)) return null;
     if (/^Which\b|\bWhich (way|arrow|shape|turn|angle|square)\b/.test(w)) return null;
     const ret = (kind, make, see) => {
