@@ -103,9 +103,13 @@ def build():
         def like(x):
             o = head(x[1], x[2], x[3]) if x[0] is not None else head(x[1], len(x[1]), max(0, x[1].find('<h4>Introduce')))
             return difflib.SequenceMatcher(None, mine, o, autojunk=False).ratio() if o else 0
-        c = max(((like(x), -i) for i, x in enumerate(src)), default=(0, 0))
+        # the closest note; of notes with the same words, the one whose row shares most set-ups with the page row
+        c = max(((round(like(x), 2), sum(t in r for t in x[0] or []), -i) for i, x in enumerate(src)), default=(0, 0, 0))
+        if c[0] < .8:                                                    # a note reworded a lot: the only row with two of the same set-ups
+            two = [i for i, x in enumerate(src) if sum(t in r for t in x[0] or []) > 1]
+            if len({(json.dumps(src[i][0]), _words(src[i][1])) for i in two}) == 1: c = (1, 2, -two[0])
         if c[0] < .8 or not mine: left.append(f'{s} {q} {c[0]:.2f}'); continue
-        x = src[-c[1]]
+        x = src[-c[2]]
         if x[0] is None: e = {'from': None, 'to': r, 'note': _bare(x[1])[:300]}; e.update({} if start else {'end': 1})
         else: e = {'from': x[0], 'to': r, 'pre': x[1][max(0, x[2] - 80):x[2]], 'post': x[1][x[3]:x[3] + 160]}
         same = [f for f in D.get(s, []) if {k: v for k, v in f.items() if k != 'to'} == {k: v for k, v in e.items() if k != 'to'}]

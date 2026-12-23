@@ -250,7 +250,7 @@
    "I circle where I land.",
    "3, 6, 9, 12, 15."
   ],
-  "answer": "We circle 3, 6, 9, 12 and 15."
+  "answer": "We circle 3, 6, 9, 12 and 15. (0 is right too.)"
  },
  "youdo-5": {
   "goal": "We find: the missing numbers. Count back in 3s: 60, 57, ?, ?, ?, 45",

@@ -31,7 +31,7 @@ L = dict(
     ccss="1.MD.B.3, 2.MD.C.7 (readiness)",
     wrm="WRM Year 2 · Summer Block 2 · Step 4",
     prereq=[
-        dict(q=wq("What time is it?", clock(2, 20, r=100), "{B} minutes past 2"), a="20", slide="What time does the clock show?"),
+        dict(q=wq("What time is it?", clock(2, 20, r=100), "{B} minutes past 2"), a="20", slide="What time is it? ___ minutes past 2"),
         dict(q=wq("Quarter to: where is the minute hand? Circle it.", None, None) + choices(["3", "6", "9"]), a="9",
              slide="At quarter to, where is the minute hand?"),
         dict(q=wq("Count back in 5s.", trk([20, 15, 10, None], cell=64, h=60, fs=30)), a="5", slide="Count back in 5s: 20, 15, 10, ___"),

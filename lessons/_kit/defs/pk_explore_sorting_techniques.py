@@ -49,7 +49,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("sort", "put things that are the same together"), ("way", "how we sort: color, size, shape"), ("another", "one more, a new one")],
-        svg=side(frame(btns([("round4", RED, 1), ("round2", RED, 1), ("round4", BLU, 1), ("round2", BLU, 1)], s=56), pad=10), frame(btns([("round4", RED, 1.3), ("round2", BLU, 0.7), ("round4", BLU, 1.3), ("round2", RED, 0.7)], s=56), pad=10), gap=40),
+        svg=side(frame(btns([("round4", RED, 1), ("round2", RED, 1), ("round4", BLU, 1), ("round2", BLU, 1)], s=56), pad=10), frame(btns([("round4", RED, 1.3), ("round4", BLU, 1.3), ("round2", RED, 0.7), ("round2", BLU, 0.7)], s=56), pad=10), gap=40),
         rule="We can sort the same things in different ways.",
         stem="I sorted by ___.",
     ),
