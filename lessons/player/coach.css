@@ -352,6 +352,17 @@ html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll{po
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab{flex:0 1 auto}
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab .tn{text-overflow:ellipsis}
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) :is(#apPins,#apScroll) .ap-tab .ti,html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) .ap-add{display:none}}
+/* the same tab in a narrow panel: Bigger and Close always show whole (the tool's name and the count "1" make room) */
+@media (max-height:780px) and (min-width:1200px){
+@container (max-width:520px){
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll{padding:0 0 0 6px}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab{flex:none;padding:0}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab .tn,html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .ap-tab[data-id=tools] .tbadge{display:none}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .ap-tab{padding:0 5px}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab :is(.tx,.tpl){width:38px}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab .tpl{border-left:0}}
+@container (max-width:410px){
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .tbadge{display:none}}}
 /* the page of tools to pick from */
 #apToolsHome .doc{color:var(--tb-ink,#1A1614);font-family:Lexend,sans-serif}
 #apToolsHome h3{margin:4px 0 0;font:700 26px/1.2 Lexend,sans-serif}
