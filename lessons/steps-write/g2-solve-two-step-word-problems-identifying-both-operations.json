@@ -222,7 +222,8 @@
    "53 books are on the shelf."
   ],
   "answer": "−, +. 46 − 18 = 28. 28 + 25 = 53 books.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["46 books", "18 taken", "25 put back"], "q": "How many books now?"}, {"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, [{"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, {"k": "eq", "rows": ["46 − 18 = ?"]}], {"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["28 + 25 = ?"]}], [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "53"}]}, {"k": "eq", "rows": ["46 − 18 = 28", "28 + 25 = 53"]}]]
  },
  "exit-1": {
   "goal": "We find: how many beads Sara and Amy have altogether.",
