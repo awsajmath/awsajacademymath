@@ -339,7 +339,7 @@ def lesson_candidates(l, uid, wide=False):
     for x in out:
         if x[2][1]['how'] == 'numbers': fixed.append(x); continue
         par = PARALLEL_POST.get((l.L['id'], x[1].label))
-        if par:                                    # a post item of the same kind as the pre item (assessment fix 6)
+        if par and (not par.get('added') or uid in ADDED):     # a post item of the same kind as the pre item (assessment fix 6)
             import importlib
             mod = importlib.import_module('defs.' + par['module'])
             dB = dict(x[2][0], prompt=par['prompt'], svg=eval(par['svg'], vars(mod)), a=par['a'])
@@ -396,6 +396,22 @@ PARALLEL_POST = {
         module='g5_add_and_subtract_any_two_fractions', sibling='You Do 3 (post)',
         prompt='Find 1/3 + 1/4. Circle the answer.', svg='xeq([(1, 3), "+", (1, 4), "=", "?"], fs=48)',
         work='choices(["2/7", "7/12", "2/12"])', a='7/12'),
+    # the 2 lessons of 23 Dec (ADDED): the same question about other things. added: only on the tests that name the lesson
+    ('G1_Compare_lengths_with_a_string', 'Exit ticket 2'): dict(added=True,
+        module='g1_compare_lengths_with_a_string', sibling='Exit ticket 2 (post)', prompt='Which is shorter, the mat or the bench? Use the string.',
+        svg='cmp([("mat", 4), ("string", 6), ("bench", 8)])', work='W2("mat", "bench")', a='mat'),
+    ('G1_Compare_lengths_with_a_string', 'You Do 2'): dict(added=True,
+        module='g1_compare_lengths_with_a_string', sibling='You Do 2 (post)', prompt='The string is as long as the rope. Which is shorter? Circle.',
+        svg='cmp([("pen", 4), ("string", 7), ("rope", 7)])', work='W2("pen", "rope")', a='pen'),
+    ('G1_Compare_lengths_with_a_string', 'You Do 4'): dict(added=True,
+        module='g1_compare_lengths_with_a_string', sibling='You Do 4 (post)', prompt='Which is longer, the scarf or the belt? Use the string.',
+        svg='cmp([("scarf", 7), ("string", 5), ("belt", 4)])', work='W2("scarf", "belt")', a='scarf'),
+    ('G4_Sort_shapes_by_lines_and_angles', 'Exit ticket 1'): dict(added=True,
+        module='g4_sort_shapes_by_lines_and_angles', sibling='Exit ticket 1 (post)', prompt='Which shape has parallel sides and no right angles? Write the letter.',
+        svg='shapes(RHOMB, RTRAP, KITE)', work='CIRC(1)', a='A'),
+    ('G4_Sort_shapes_by_lines_and_angles', 'Exit ticket 2'): dict(added=True,
+        module='g4_sort_shapes_by_lines_and_angles', sibling='Exit ticket 2 (post)', prompt='Which one is a right triangle? Write the letter.',
+        svg='shapes(OBT, _turn(RTRI, -40), EQT)', work='CIRC(1)', a='B'),
 }
 
 
@@ -413,6 +429,24 @@ def text_ok(d, g):
 
 def per_lesson(n):
     return 3 if n == 1 else 2 if n <= 4 else 1
+
+
+# lessons added after a unit or domain test was made (Tim, 23 Dec): their questions come ON TOP, every question the test
+# already had stays. {unit or domain exam: {lesson id: the lesson problems to ask}}. render_domain_exam.py uses it too.
+ADDED = {'G1.MD.2': {'G1_Compare_lengths_with_a_string': ['Exit ticket 2', 'You Do 2']},
+         'G4.G.1': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 1']},
+         'DOMAIN.G1.MD': {'G1_Compare_lengths_with_a_string': ['You Do 4']},
+         'DOMAIN.G4.G': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 2']}}
+
+
+def with_added(uid, tr, ls, g, pick):
+    """pick: a choose function. It chooses from the other lessons; then the ADDED ones join, in calendar order."""
+    new = ADDED.get(uid) or {}
+    more = [l for l in ls if l.L['id'] in new and lesson_candidates(l, uid)]
+    if not more: return pick(uid, tr, ls, g)
+    res, left = pick(uid, tr, [l for l in ls if l not in more], g)
+    res = list(res) + [(l, len(new[l.L['id']])) for l in more]
+    return sorted(res, key=lambda x: ls.index(x[0])), left
 
 
 def choose(uid, tr, ls, g):
@@ -483,11 +517,13 @@ def build_items(uid, tr, by, tw):
     from render_domain_exam import fix_words          # "groups of" never "lots of", "jump" never "hop"
     u = unit_info(uid); g = u['grade']
     ls = by[tr]
-    chosen, untested = choose(uid, tr, ls, g)
+    chosen, untested = with_added(uid, tr, ls, g, choose)
     forms = {'pre': [], 'post': []}
     for l, k in chosen:
         cands = lesson_candidates(l, uid)
         cands = [x for x in cands if not (p2_off_grade(x[2][0], g) or p2_off_grade(x[3][0], g))] or cands   # audit 2
+        want = (ADDED.get(uid) or {}).get(l.L['id'])
+        if want: cands = sorted((x for x in cands if x[1].label in want), key=lambda x: want.index(x[1].label))
         pick, seen = [], set()                    # audit 13 Dec: no two questions in a form with the same answer from one lesson
         for x in cands:
             if len(pick) >= k: break
