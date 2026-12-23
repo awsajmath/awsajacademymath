@@ -173,7 +173,8 @@
    "17 − 3 = 14.",
    "It is 14 °C."
   ],
-  "answer": "The new temperature is 14 °C."
+  "answer": "The new temperature is 14 °C.",
+  "keep": [2, 3, {"k": "gk", "p": [["nl", 10, 20, 1, {"j": [[17, 14, "−3", 0]], "m": {"17": "r", "14": "b"}}], ["eq", "17 − 3 = {b:14} °C", 36]]}]
  },
  "wedo-3": {
   "goal": "We find: the temperature after 12 °C gets 5 °C warmer.",
@@ -188,7 +189,8 @@
    "12 + 5 = 17.",
    "It is 17 °C."
   ],
-  "answer": "The new temperature is 17 °C."
+  "answer": "The new temperature is 17 °C.",
+  "keep": [0, 2, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[12, 17, "+5", 0]], "m": {"12": "r", "17": "b"}}], ["eq", "12 + 5 = {b:17} °C", 40]]}]
  },
  "youdo-0": {
   "goal": "We find: the temperature on the thermometer.",
@@ -270,7 +272,8 @@
    "20 to 32 is 12.",
    "32 − 14 = 18."
   ],
-  "answer": "Doha is 18 °C warmer than London."
+  "answer": "Doha is 18 °C warmer than London.",
+  "keep": [2, 3, 3, 3, {"k": "gk", "p": [["bar", [["Doha", [[32, "32", "r"]]], ["London", [[14, "14", "b"], [18, "18", "g"]]]]], ["eq", "32 − 14 = {b:18} °C", 36]]}]
  },
  "pre-0": {
   "goal": "We find: the missing number in 10, 20, 30, ?, 50.",

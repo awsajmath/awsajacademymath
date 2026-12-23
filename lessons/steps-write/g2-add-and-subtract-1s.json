@@ -369,7 +369,8 @@
    "0 holds the ones place.",
    "461 − 1 = 460."
   ],
-  "answer": "461 − 1 = 460. Circle b."
+  "answer": "461 − 1 = 460. Circle b.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "6", "1"], ["4", "6", "0"]], {"hl": 2, "names": ["461", "461 − 1"]}], ["opt", ["a) 46", ["b) 460", "now"], "c) 406"], {"per": 4}]]}]
  },
  "warm-0": {
   "goal": "We find: 6 + 3 = ?",

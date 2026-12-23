@@ -196,7 +196,8 @@
    "The other number changes the same.",
    "The missing number is 46."
   ],
-  "answer": "△ = 46. 23 goes up 2 and 48 goes down 2."
+  "answer": "△ = 46. 23 goes up 2 and 48 goes down 2.",
+  "keep": [0, 2, 3, {"k": "gk", "p": [["bar", [["", [[23, "23", "r"], [48, "48", "b"]]], ["", [[25, "25", "r"], [46, "46", "g"]]]], {"top": "71"}], ["eq", "23 + 48 = 25 + {b:46}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: the missing number in 3,000 − 513 = 2,999 − ?.",

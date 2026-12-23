@@ -48,18 +48,22 @@
   "answer": "3.4 km = 3,400 m and 250 cm = 2.5 m."
  },
  "youdo-0": {
-  "goal": "We find: 2 km = ? m and 7 m = ? cm.",
+  "goal": "We find: 2 km = ? m and 600 cm = ? m.",
   "steps": [
-   "2 km: × 1,000, digits move 3 places left. 2 × 1,000 = 2,000.",
-   "7 m: × 100, digits move 2 places left. 7 × 100 = 700.",
-   "So 2 km = 2,000 m and 7 m = 700 cm."
+   "Big to small: multiply. Small to big: divide.",
+   "2 km: × 1,000. Each digit moves 3 places left. How many m?",
+   "The 2 is in the thousands place. It is 2,000 m.",
+   "600 cm: ÷ 100. Each digit moves 2 places right. How many m?",
+   "The 6 is in the ones place. It is 6 m.",
+   "So 2 km = 2,000 m and 600 cm = 6 m."
   ],
   "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
   "say": [
-   "1 km = 1,000 m.",
-   "2 km = 2,000 m."
+   "Big to small: multiply.",
+   "Small to big: divide."
   ],
-  "answer": "2 km = 2,000 m and 7 m = 700 cm."
+  "answer": "2 km = 2,000 m and 600 cm = 6 m.",
+  "pic": {"fp": "14yzqmn", "first": true, "see": [["Look at the units. km to m is big to small. cm to m is small to big.", {"k": "cards", "items": [["1 km", "1,000 m"], ["1 m", "100 cm"]]}], ["2 km: × 1,000. Each digit moves 3 places left. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "?,???"]], "move": [0, 1]}], ["The 2 is in the thousands place. It is 2,000 m.", {"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "2,000"]], "move": [0, 1]}], ["600 cm: ÷ 100. Each digit moves 2 places right. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "?"]], "move": [0, 1]}], ["The 6 is in the ones place. It is 6 m.", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "6"]], "move": [0, 1]}], ["So 2 km = 2,000 m and 600 cm = 6 m.", [{"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "2,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "6"]], "move": [0, 1]}]]], "w": [0, 1, 2, 3, 4, 5]}
  },
  "youdo-3": {
   "goal": "We find: 2.5 kg = ? g and 0.5 L = ? mL and 1.25 m = ? cm.",
@@ -92,7 +96,26 @@
    "Small to big: divide."
   ],
   "answer": "4 km = 4,000 m and 900 cm = 9 m.",
-  "pic": {"fp": "195owy8", "first": true, "see": [["Look at the units. km to m is big to small. cm to m is small to big.", {"k": "cards", "items": [["1 km", "1,000 m"], ["1 m", "100 cm"]]}], ["4 km: × 1,000. Each digit moves 3 places left. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["km", "4"], ["m", "?,???"]], "move": [0, 1]}], ["The 4 is in the thousands place. It is 4,000 m.", {"k": "pv", "cols": "Th H T O", "rows": [["km", "4"], ["m", "4,000"]], "move": [0, 1]}], ["900 cm: ÷ 100. Each digit moves 2 places right. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "900"], ["m", "?"]], "move": [0, 1]}], ["The 9 is in the ones place. It is 9 m.", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "900"], ["m", "9"]], "move": [0, 1]}], ["So 4 km = 4,000 m and 900 cm = 9 m.", [{"k": "pv", "cols": "Th H T O", "rows": [["km", "4"], ["m", "4,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["cm", "900"], ["m", "9"]], "move": [0, 1]}]]], "w": [0, 1, 2, 3, 4, 5]},
+  "pic": {
+   "fp": "195owy8",
+   "first": true,
+   "see": [
+    ["Look at the units. km to m is big to small. cm to m is small to big.", {"k": "cards", "items": [["1 km", "1,000 m"], ["1 m", "100 cm"]]}],
+    ["4 km: × 1,000. Each digit moves 3 places left. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["km", "4"], ["m", "?,???"]], "move": [0, 1]}],
+    ["The 4 is in the thousands place. It is 4,000 m.", {"k": "pv", "cols": "Th H T O", "rows": [["km", "4"], ["m", "4,000"]], "move": [0, 1]}],
+    ["900 cm: ÷ 100. Each digit moves 2 places right. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "900"], ["m", "?"]], "move": [0, 1]}],
+    ["The 9 is in the ones place. It is 9 m.", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "900"], ["m", "9"]], "move": [0, 1]}],
+    ["So 4 km = 4,000 m and 900 cm = 9 m.", [{"k": "pv", "cols": "Th H T O", "rows": [["km", "4"], ["m", "4,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["cm", "900"], ["m", "9"]], "move": [0, 1]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
   "note": "The Exit key is empty; the answer is worked out from the guide."
  },
  "youdo-1": {
@@ -271,7 +294,8 @@
    "1.5 m is greater."
   ],
   "answer": "1.5 m = 150 cm. 1.5 m is greater.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": [["1 m", "100 cm"], ["1.5 m", "? cm"], ["15 cm", "15 cm"]]}, [{"k": "pv", "cols": "H T O . t", "rows": [["m", "1.5"], ["cm", "???"]], "move": [0, 1]}, {"k": "eq", "rows": ["1.5 × 100 = ?"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["m", "1.5"], ["cm", "150"]], "move": [0, 1]}, {"k": "eq", "rows": ["1.5 m = 150 cm", "150 cm > 15 cm"]}]]
  },
  "youdo-4": {
   "goal": "We decide: <, > or = for each pair.",

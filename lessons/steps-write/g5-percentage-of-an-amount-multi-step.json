@@ -328,7 +328,8 @@
    "6,000 − 60 = 5,940."
   ],
   "answer": "1% = 60. 99% = 5,940.",
-  "note": "Exit answer key is empty; 60 and 5,940 are worked out (the guide: find 1%, subtract)."
+  "note": "Exit answer key is empty; 60 and 5,940 are worked out (the guide: find 1%, subtract).",
+  "keep": [[{"k": "sq100", "n": 1}, {"k": "gk", "p": [["eq", "1%: 6,000 ÷ 100 = {b:60}", 32]]}], {"k": "bar", "rows": [{"lab": "", "parts": [[84, "?", "b"], [16, "60", "g"]], "top": "100% = 6,000", "under": [[0, 0, "99%"], [1, 1, "1%"]]}]}, {"k": "col", "op": "−", "rows": ["6,000", "60"], "ans": "?"}, [{"k": "bar", "rows": [{"lab": "", "parts": [[84, "5,940", "b"], [16, "60", "g"]], "top": "100% = 6,000", "under": [[0, 0, "99%"], [1, 1, "1%"]]}]}, {"k": "gk", "p": [["eq", "6,000 ÷ 100 = {b:60}", 34], ["eq", "6,000 − 60 = {b:5,940}", 34]]}]]
  },
  "youdo-1": {
   "goal": "We find: 5% of 400.",

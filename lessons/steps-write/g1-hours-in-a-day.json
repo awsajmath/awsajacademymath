@@ -397,7 +397,8 @@
    "12 + 12 = 24.",
    "A day is 24 hours."
   ],
-  "answer": "The hour hand goes round 2 times. 12 + 12 = 24."
+  "answer": "The hour hand goes round 2 times. 12 + 12 = 24.",
+  "keep": [0, 2, 3, {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "1st turn", "r": 62}], ["clk", 12, 0, {"a": [0, 60], "lab": "2nd turn", "r": 62}]], ["bar", [["", [[12, "12", "r"], [12, "12", "b"]]]], {"top": "24 hours"}], ["eq", "12 + 12 = {b:24}", 34]]}]
  },
  "pre-0": {
   "goal": "We find: what time the clock shows.",

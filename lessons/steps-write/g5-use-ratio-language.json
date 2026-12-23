@@ -140,7 +140,8 @@
    "12 ÷ 4 = 3.",
    "12 is 3 times as many."
   ],
-  "answer": "12 is 3 times as many as 4."
+  "answer": "12 is 3 times as many as 4.",
+  "keep": [-1, -1, {"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"parts": [[4, "4", "r"], [4, "4", "r"], [4, "4", "r"]], "under": [[0, 2, "3 times"]]}]}]
  },
  "exit-1": {
   "goal": "We find: the red cube in 1 group, then the red cubes for 12 green cubes.",

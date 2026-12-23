@@ -614,5 +614,41 @@
     ["So count the inches from 4 to 6. Write how much shorter the crayon is.", {"k": "own", "marks": [["path", "M207,46 H281 V84 H207 Z", "o"], ["dot", 204, 83, "r"], ["t", 244.0, 63.0, "?", "r", 24]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how much shorter the black rope is.",
+  "steps": [
+   "Read the story two times. Circle 71 and 36.",
+   "Draw a bar for each rope: white 71, black 36.",
+   "The gap is how much shorter black is. It is the ? box.",
+   "Take away: 71 − 36.",
+   "So 71 − 36 = 35. The black rope is 35 inches shorter."
+  ],
+  "why": "The gap between the 2 bars is the difference. Check: 36 + 35 = 71.",
+  "say": [
+   "The gap is the difference.",
+   "71 − 36 = 35.",
+   "Black is 35 inches shorter."
+  ],
+  "answer": "71 − 36 = 35. The black rope is 35 inches shorter.",
+  "keep": [{"k": "story", "nums": ["white: 71 inches", "black: 36 inches"], "q": "How much shorter is the black rope?"}, {"k": "own", "marks": [["fill", 224.5, 0, 127, 63, "w"]]}, {"k": "own", "marks": [["ring", 226, 2, 120, 62]]}, [{"k": "own", "marks": []}, {"k": "gk", "p": [["eq", "71 − 36 = [?]", 36]]}], [{"k": "own", "marks": [["fill", 226, 7, 117, 52, "w"], ["t", 284.4, 33, "35", "b", 48]]}, {"k": "gk", "p": [["eq", "71 − 36 = {b:35}", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how long the straw is.",
+  "steps": [
+   "Read it two times. Circle 58 and 24.",
+   "Draw a Compare bar. The straw is the ? box.",
+   "The straw is 24 cm shorter. Take away: 58 − 24.",
+   "Start at 58. Jump back 20 to 38. Then jump back 4.",
+   "So 58 − 24 = 34. The straw is 34 cm long."
+  ],
+  "why": "Shorter means less, so we take away. Check: 34 + 24 = 58.",
+  "say": [
+   "The straw is 24 cm shorter.",
+   "58 − 24 = 34.",
+   "The straw is 34 cm long."
+  ],
+  "answer": "58 − 24 = 34. The straw is 34 cm long.",
+  "keep": [{"k": "story", "nums": ["58 cm", "24 cm shorter"], "q": "How long is the straw?"}, {"k": "bar", "rows": [{"lab": "straw", "parts": [[34, "?", "b", "d"], [24, "24", "w"]]}, {"lab": "stick", "parts": [[58, "58", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "straw", "parts": [[34, "?", "b", "d"], [24, "24", "w"]]}, {"lab": "stick", "parts": [[58, "58", "g"]]}]}, {"k": "gk", "p": [["eq", "58 − 24 = [?]", 36]]}], {"k": "gk", "p": [["nl", 30, 60, 1, {"j": [[58, 38, "−20", 1], [38, 34, "−4", 1]], "m": {"58": "g", "38": "k", "34": "?"}, "w": 600, "l": [30, 40, 50, 60]}]]}, [{"k": "bar", "rows": [{"lab": "straw", "parts": [[34, "34", "b"], [24, "24", "w"]]}, {"lab": "stick", "parts": [[58, "58", "g"]]}]}, {"k": "gk", "p": [["eq", "58 − 24 = {b:34} cm", 36]]}]]
  }
 }

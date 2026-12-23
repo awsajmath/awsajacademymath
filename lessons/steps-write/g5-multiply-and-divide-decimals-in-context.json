@@ -44,7 +44,8 @@
    "3 × 6 is 18 tenths.",
    "0.3 × 6 = 1.8."
   ],
-  "answer": "0.3 × 6 = 1.8."
+  "answer": "0.3 × 6 = 1.8.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["tbl", [["", "", "Answer"], ["3", "× 6", "18"], ["0.3", "× 6", "1.8"]], {"hl": [[2, 2]]}], ["t", "18 ÷ 10 = 1.8", "k", 28], ["eq", "0.3 × 6 = {b:1.8}", 38]]}]
  },
  "pre-1": {
   "goal": "We find: 8.4 ÷ 4 = ?",
@@ -60,7 +61,8 @@
    "Then I share the tenths.",
    "8.4 ÷ 4 = 2.1."
   ],
-  "answer": "8.4 ÷ 4 = 2.1."
+  "answer": "8.4 ÷ 4 = 2.1.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["8", "4"], ["2", "1"]], {"names": ["8.4", "÷ 4"], "pt": 0}], ["eq", "8.4 ÷ 4 = {b:2.1}", 38]]}]
  },
  "wedo-0": {
   "goal": "We find: the mass of one marble. 3 marbles have a total mass of 12.6 g.",
@@ -78,7 +80,8 @@
    "I divide 12.6 by 3.",
    "One marble is 4.2 g."
   ],
-  "answer": "12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g."
+  "answer": "12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g.",
+  "keep": [-1, -1, -1, -1, -1, {"k": "gk", "p": [["bar", [["", [[4.2, "4.2 g", "y"], [4.2, "4.2 g", "y"], [4.2, "4.2 g", "y"]]]], {"top": "12.6 g"}], ["eq", "12.6 ÷ 3 = {b:4.2}", 38]]}]
  },
  "wedo-1": {
   "goal": "We find: the length of 8 tables in a row. Each is 0.7 m.",

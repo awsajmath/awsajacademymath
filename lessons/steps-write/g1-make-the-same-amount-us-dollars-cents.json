@@ -374,7 +374,8 @@
    "d makes 36.",
    "Circle d."
   ],
-  "answer": "Circle d) 25 + 10 + 1. It is 36 dh."
+  "answer": "Circle d) 25 + 10 + 1. It is 36 dh.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["mon", ["c25", "c10", "c1"]], ["opt", [["a) 25 + 10 + 5 = 40", "dim"], ["b) 10 + 10 + 10 + 10 = 40", "dim"], ["c) 25 + 5 + 5 + 5 = 40", "dim"], ["d) 25 + 10 + 1 = 36", "now"]], {"per": 1}]]}]
  },
  "youdo-5": {
   "goal": "We find: 2 ways to make QR 15.",

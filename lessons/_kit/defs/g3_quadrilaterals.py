@@ -20,6 +20,14 @@ WARM4 = [
     Wm(big("Round 4,385 to the nearest 100.") + big("{B}"), "4,400", "Round 4,385 to the nearest 100.", "Rounding", "last term"),
 ]
 
+
+def _named(pic, *names):
+    """the row of shapes with its real names under it, not A, B, C, D (Learn slide)"""
+    for letter, name in zip("ABCD", names):
+        pic = pic.replace(f">{letter}</text>", f">{name}</text>")
+    return pic
+
+
 L = dict(
     id="G3_Quadrilaterals", warm_h=30, check_h=46,
     tools=["shapes2d", "geoboard", "dots", "angle"],
@@ -38,7 +46,7 @@ L = dict(
     intro=dict(
         vocab=[("quadrilateral", "a 2D shape with 4 straight sides and 4 vertices"), ("parallel", "lines that never meet"),
                ("right angle", "a square corner: a quarter turn")],
-        svg=qrow(["square", "rectangle", "rhombus", "trapezoid"], s=80),
+        svg=_named(qrow(["square", "rectangle", "rhombus", "trapezoid"], s=80), "square", "rectangle", "rhombus", "trapezoid"),
         rule="Check the equal sides, the right angles and the parallel sides. Then name it.",
         stem="This is a ___ because it has ___.",
     ),
@@ -101,7 +109,7 @@ L["guide"] = guide(
     gate="if sides, vertices and right angles are not secure, count them on shape cards with a right angle checker first.",
     vocab=[("quadrilateral", "4 straight sides, 4 vertices"), ("parallel", "lines that never meet"), ("right angle", "a square corner")],
     words=["“How many straight sides? How many vertices?”", "“Are any sides equal? Are there right angles?”", "“How many pairs of parallel sides?”"],
-    routine="Count the sides, mark equal sides and right angles, look for parallel sides, name it, say why.",
+    routine="Count the sides, mark equal sides and right angles, look for parallel sides, name it, say why. Read the 4 names on the slide together.",
     route=["Quadrilateral or not: 4 straight sides, closed, 4 vertices.", "Rectangle: 4 right angles.", "Square: 4 right angles and 4 equal sides.",
            "Rhombus: 4 equal sides. Parallelogram: 2 pairs of parallel sides.", "Trapezoid: 1 pair of parallel sides. Kite: 2 pairs of equal sides next to each other.",
            "Sort, circle all, write attributes, draw."],

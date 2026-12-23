@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What are 3 different quadrilaterals?",
+   "ask": "What must a square have?",
    "look_for": {
-    "right": "Any 3 different quadrilaterals with correct names, e.g. square, rectangle, trapezoid (also rhombus, parallelogram, kite)",
-    "mistake": "Drawing 3 squares of different sizes."
+    "right": "False. 4 right angles.",
+    "mistake": "Circles True: sees 4 equal sides on both and forgets the angles."
    }
   },
   {

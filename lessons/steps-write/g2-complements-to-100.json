@@ -157,7 +157,8 @@
    "80 and 20 is 100.",
    "27 seats are empty."
   ],
-  "answer": "27 seats are empty: 73 + 27 = 100."
+  "answer": "27 seats are empty: 73 + 27 = 100.",
+  "keep": [2, -1, -1, -1, {"k": "gk", "p": [["nl", 70, 100, 1, {"j": [[73, 80, "+7", 1], [80, 100, "+20", 1]], "m": {"73": "r"}, "w": 600, "l": [70, 80, 90, 100]}], ["eq", "7 + 20 = {b:27} seats", 34]]}]
  },
  "ido-0": {
   "goal": "We find: the number that goes with 23 to make 100.",

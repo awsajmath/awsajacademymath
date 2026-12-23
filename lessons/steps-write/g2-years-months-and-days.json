@@ -213,7 +213,8 @@
    "A leap year has 1 more.",
    "365 + 1 = 366."
   ],
-  "answer": "True. A leap year has 366 days."
+  "answer": "True. A leap year has 366 days.",
+  "keep": [0, 1, -1, {"k": "gk", "p": [["bar", [["leap year", [[80, "365 days", "r"], [14, "1 more", "g"]]]], {"top": "366 days"}], ["eq", "{r:365} + {g:1} = {b:366}", 38], ["opt", [["True", "now"], ["False", "dim"]]]]}]
  },
  "youdo-1": {
   "goal": "We find: which month comes after June?",

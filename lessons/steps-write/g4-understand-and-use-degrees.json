@@ -60,7 +60,8 @@
    "90 + 90 + 90 = 270.",
    "Sara turns 270°."
   ],
-  "answer": "Sara turns 270°."
+  "answer": "Sara turns 270°.",
+  "keep": [{"k": "own"}, {"k": "angle", "from": 180, "parts": [[90, "", "y"], [90, "", "y"], [90, "", "y"]], "turn": 360}, [{"k": "angle", "from": 180, "parts": [[90, "90°", "y"], [90, "90°", "y"], [90, "90°", "y"]], "turn": 360}, {"k": "eq", "rows": ["90 + 90 + 90 = ?"]}], [{"k": "angle", "from": 180, "parts": [[90, "90°", "y"], [90, "90°", "y"], [90, "90°", "y"]], "turn": 360}, {"k": "eq", "rows": ["90 + 90 + 90 = 270"]}]]
  },
  "ido-0": {
   "goal": "We find: how many degrees are in a full turn.",
@@ -226,22 +227,22 @@
   "answer": "Ali faces west."
  },
  "youdo-4": {
-  "goal": "We find: how many degrees the minute hand turns from 12 to 6.",
+  "goal": "We find: how many degrees the minute hand turns from 3 to 9.",
   "steps": [
-   "From 12 to 6 is a half turn: 2 right angles.",
+   "From 3 to 9 is a half turn: 2 right angles.",
    "Each right angle is 90°.",
    "Add: 90 + 90.",
    "So 90 + 90 = 180. The minute hand turns 180°."
   ],
-  "why": "12 to 6 is a half turn, 2 right angles of 90° each.",
+  "why": "3 to 9 is a half turn, 2 right angles of 90° each.",
   "say": [
-   "12 to 6 is a half turn.",
+   "3 to 9 is a half turn.",
    "It turns 180°."
   ],
   "answer": "It turns 180°.",
-  "keep": [{"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "1", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "2", "k", 28]], "h": 330}, {"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "90°", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "90°", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], [{"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "90°", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = 180°"]}]],
-  "seePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "90°", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "90°", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], {"k": "eq", "rows": ["the hand turns ?"]}],
-  "makePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L120.0,51.8 A68.2,68.2 0 0 1 188.2,120.0 Z", "o"], ["t", 148.0, 92.0, "1", "k", 28], ["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "2", "k", 28]], "h": 330}]
+  "keep": [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = 180°"]}]],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, [{"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "90°", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "90°", "k", 28]], "h": 330}, {"k": "eq", "rows": ["90° + 90° = ?"]}], {"k": "eq", "rows": ["the hand turns ?"]}],
+  "makePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}]
  },
  "youdo-6": {
   "goal": "We find: how many degrees Mo turns in all, and what turn that is.",
@@ -301,22 +302,22 @@
   "seePics": [-1, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°"}, {"parts": [[90, ""]], "t": "90°"}, {"parts": [[120, ""]], "t": "120°"}, {"parts": [[179, ""]], "t": "179°"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°: ?"}, {"parts": [[90, ""]], "t": "90°: ?"}, {"parts": [[120, ""]], "t": "120°: ?"}, {"parts": [[179, ""]], "t": "179°: ?"}]}]
  },
  "exit-0": {
-  "goal": "We find: the degrees in a half turn and a three-quarter turn.",
+  "goal": "We find: the degrees from 12 to 6, and in a three-quarter turn.",
   "steps": [
    "A full turn is 360°. A quarter turn is 360 ÷ 4 = 90°.",
-   "A half turn is 2 quarter turns: 90 + 90 = 180.",
+   "12 to 6 is 2 quarter turns: 90 + 90 = 180.",
    "A three-quarter turn is 3 quarter turns: 90 + 90 + 90 = 270.",
-   "So a half turn is 180° and a three-quarter turn is 270°."
+   "So 12 to 6 is 180° and a three-quarter turn is 270°."
   ],
   "why": "Each quarter turn is 90°, so we add 90° for each one.",
   "say": [
    "A quarter turn is 90°.",
-   "A half turn is 180°.",
+   "12 to 6 is 180°.",
    "A three-quarter turn is 270°."
   ],
-  "answer": "A half turn = 180°. A three-quarter turn = 270°.",
+  "answer": "It turns 180°. A three-quarter turn = 270°.",
   "pic": {
-   "fp": "13kkz7p",
+   "fp": "t5d0gi",
    "first": true,
    "make": [
     ["Stand up. Face the board. Turn right until you face the side wall. This is a quarter turn.", {"k": "gk", "p": [["turn", 0, 90, "quarter turn"]]}],
@@ -324,12 +325,18 @@
     ["Do 1 more quarter turn. This is a three-quarter turn. How many quarter turns did you make?", {"k": "gk", "p": [["turn", 0, 270, "three-quarter turn"]]}]
    ],
    "see": [
+    ["Look at the clock. The minute hand starts at 12 and stops at 6. How many quarter turns does it make?", {"k": "own"}],
     ["A full turn is 360°. It has 4 equal quarter turns. 360 ÷ 4 = ?", {"k": "pie", "pies": [{"parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "t": "1 quarter turn"}]}],
-    ["Each quarter turn is 90°. A half turn has 2. Add them.", {"k": "pie", "pies": [{"parts": [[1, "90°", "o"], [1, "90°", "o"], [1, "", "w"], [1, "", "w"]], "t": "half turn"}]}],
-    ["A three-quarter turn has 3 quarter turns. Add them.", {"k": "pie", "pies": [{"parts": [[1, "90°", "o"], [1, "90°", "o"], [1, "90°", "o"], [1, "", "w"]], "t": "three-quarter turn"}]}],
+    ["12 to 3 is 1 quarter turn. 3 to 6 is 1 more. So 12 to 6 is a half turn. Add them: 90 + 90 = ?", [{"k": "own", "h": 150}, {"k": "pie", "pies": [{"parts": [[1, "90°", "o"], [1, "90°", "o"], [1, "", "w"], [1, "", "w"]], "t": "half turn"}]}]],
+    ["Now a three-quarter turn. It has 3 quarter turns. 90 + 90 + 90 = ?", {"k": "pie", "pies": [{"parts": [[1, "90°", "o"], [1, "90°", "o"], [1, "90°", "o"], [1, "", "w"]], "t": "three-quarter turn"}]}],
     ["So write the degrees in each turn.", {"k": "pie", "pies": [{"parts": [[1, "90°", "o"], [1, "90°", "o"], [1, "", "w"], [1, "", "w"]], "t": "half turn"}, {"parts": [[1, "90°", "o"], [1, "90°", "o"], [1, "90°", "o"], [1, "", "w"]], "t": "three-quarter turn"}]}]
    ],
-   "w": [0, 1, 2, 3]
+   "w": [
+    1,
+    2,
+    3,
+    4
+   ]
   }
  },
  "warm-2": {
