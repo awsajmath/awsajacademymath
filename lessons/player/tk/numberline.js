@@ -754,7 +754,20 @@
     const z = T[T.length - 1]; z.say += TK.EQ.end(z.why, z.ec); void neg;
     return { eq: null, steps: T };
   }
+  // one jump that starts, ends or passes below zero: −7 + 3, 0 − 1, −2 + 6. place: { hop: [start, change], m: 'hop' }
+  function hopDemo(S0) {
+    const [a, d] = S0.place.hop, z = a + d, F = v => String(v).replace('-', '−'), on = d > 0; if (![a, z].every(v => v >= S0.a && v <= S0.z) || !d || Math.abs(d) > 20) return null;
+    const base = S => { S.hide = {}; S.marks = []; S.jumps = []; S.shown = 0; S.col = { ['v' + key(a)]: C_Y }; S.marker = a; }, n = Math.abs(d), ones = n === 1 ? '1 space' : `${n} spaces`;
+    const steps = [
+      { say: `Start at ${SP('y', F(a))}.`, run: base },
+      { say: `${on ? 'Add' : 'Take away'} ${SP('o', n)}. Go ${on ? 'right' : 'left'} ${ones}.`, run: S => { base(S); S.jumps = [{ a, b: z, t: `${on ? '+' : '−'}${n}` }]; S.shown = 1; S.col.j0 = C_P[0]; S.marker = null; }, anim: c => hopJ(c, [0]) },
+      { say: `We land on ${SP('a', F(z))}. So ${F(a)} ${on ? '+' : '−'} ${n} = ${SP('a', F(z))}.` + TK.EQ.end(on ? 'Numbers get greater as we go right.' : 'Numbers get smaller as we go left.', `Start at <b>${F(a)}</b>. Go ${on ? 'right' : 'left'} <b>${n}</b>. Land on <b>${F(z)}</b>.`),
+        run: S => { base(S); S.jumps = [{ a, b: z, t: `${on ? '+' : '−'}${n}` }]; S.shown = 1; S.col.j0 = C_P[0]; S.col['v' + key(z)] = C_A; S.marker = z; } },
+    ];
+    return { eq: null, steps };
+  }
   function placeDemo(S0) {
+    if (S0.place.hop) return hopDemo(S0);
     if (S0.place.vs) return belowDemo(S0);
     const { v, m } = S0.place, a = S0.a, z = S0.z, h = +((a + z) / 2).toFixed(6), lo = v < h - 1e-9, eq = Math.abs(v - h) < 1e-9, F = x => (+(+x).toFixed(6)).toLocaleString('en-US', { maximumFractionDigits: 6 }).replace('-', '−');
     if (!(v >= a && v <= z)) return null;
@@ -1046,7 +1059,7 @@
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
       return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
-        marks, jumps, place: C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : C.place && Array.isArray(C.place.vs) ? { vs: C.place.vs.map(Number).filter(Number.isFinite), m: String(C.place.m || 'up') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
+        marks, jumps, place: C.place && Array.isArray(C.place.hop) ? { hop: C.place.hop.map(Number), m: 'hop' } : C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : C.place && Array.isArray(C.place.vs) ? { vs: C.place.vs.map(Number).filter(Number.isFinite), m: String(C.place.m || 'up') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },
