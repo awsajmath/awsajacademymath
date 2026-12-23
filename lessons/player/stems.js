@@ -131,7 +131,9 @@
     const n = (raw.match(/class="gq\b/g) || []).length;
     for (let k = 0; k < Math.max(1, n); k++) if (sayHtml(ellStem(i, k), false)) return true;
     return false; };
-  const topFor = bb => (icanOn ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
+  // the Mastery Practice slides fill the slide (anchor chart, work space): no "I can" line there, it sat on the chart's title
+  const icanFor = sec => icanOn && !(sec && sec.dataset.ms);
+  const topFor = (bb, sec) => (icanFor(sec) ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
   // every slide that takes stems leaves their room (set before it is filled, so the fill counts it)
   function reserve() {
     (P.slides || []).forEach((sec, i) => {
@@ -139,7 +141,7 @@
       sec.classList.toggle('st', !!u);
       if (!u) { sec.style.removeProperty('--st-top'); sec.style.removeProperty('--st-bot'); return; }
       const bb = barBottom(sec);
-      sec.style.setProperty('--st-top', topFor(bb));     // off: the fill's own top / bottom
+      sec.style.setProperty('--st-top', topFor(bb, sec));     // off: the fill's own top / bottom
       sec.style.setProperty('--st-bot', botFor((sayOn || (echoAt && echoAt.startsWith('slide:' + i + ':'))) && sayNow(i)));
     });
   }
@@ -173,7 +175,7 @@
     const bb = barBottom(sec);
     // the room is the line's own: if it was set aside for another bar height (measured while the slides were hidden),
     // set it again from the bar as drawn and fill the slide again, so the content starts below the line
-    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb)) { sec.style.setProperty('--st-top', topFor(bb)); try { P.show(cur()); } catch (e) { } }
+    if (sec.classList.contains('st') && sec.style.getPropertyValue('--st-top') !== topFor(bb, sec)) { sec.style.setProperty('--st-top', topFor(bb, sec)); try { P.show(cur()); } catch (e) { } }
     const side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
     const ic = ican(), st = ellStem(cur(), P.pick ? P.pick() : -1), sh = sayHtml(st, ansShown());
     const sayV = echoOn();
@@ -183,7 +185,7 @@
     setHas(sec, !!(sayV && sh));
     layer.hidden = false;
     // the strip ends before the slide's Feedback and + buttons (22 px each on screen at any zoom), so it never hides them
-    layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
+    layer.innerHTML = (ic && icanFor(sec) ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
       (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:max(50px, calc(60px * var(--pm-slide-u, 0)));height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
   }
   // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
