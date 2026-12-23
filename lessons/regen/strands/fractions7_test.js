@@ -124,4 +124,4 @@ const params = {
 };
 const pages = [[[{ type: 'fractions_frames', params: { grade: 'G4', form: 'part' } }, { type: 'fractions_frames', params: { grade: 'G5', form: 'digpick' } }], { count: 6, level: 'mixed' }]];
 
-module.exports = { strand: 'fractions7', solve, params, pages };
+module.exports = { strand: 'fractions7', solve: require('./fractions_test.js').withWords(solve), params, pages };

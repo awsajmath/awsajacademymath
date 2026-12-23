@@ -2,6 +2,20 @@
  "note": "regen-80 round 7 (19 Dec): CPV rules for types/pk5.js (pk_fingers, pk_drawcmp, pk_drawfor) and more wordings for older types.",
  "rules": [
  {
+  "type": "pk_turn",
+  "match": "The arrow makes a quarter turn clockwise\\. Which way does it face now\\?",
+  "grades": "G2", "params": {"q": 1, "dir": 1},
+  "note": "audit 22 Dec: a turn, no longer a number line"
+ },
+ {
+  "type": "pk_pattern",
+  "match": "Circle what comes next\\.|What comes next\\? Circle it\\.",
+  "exclude": "Count|\\d",
+  "answer": "^(?!.*\\d)the ", "soft": true,
+  "grades": "PK",
+  "note": "audit 22 Dec: PK warm-ups with a picture pattern (star, heart, star, ?), no longer a number track"
+ },
+ {
   "type": "pv_cmpexpr",
   "match": "^Write <, > or =\\. \\| (\\d\\d) \\+ (\\d) (\\d\\d) (\\d) tens? (\\d) ones? (\\d) tens? (\\d) ones?$",
   "grades": "G1",

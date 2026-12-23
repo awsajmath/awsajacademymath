@@ -336,7 +336,7 @@
       return long ? (endsFurther ? 'it starts later' : 'shorter: its end stops first') : 'longer: its end goes further';
     });
     var steps = [];
-    if (start) steps.push({ text: 'Check the start line.', change: 'The ends line up.', say: 'All the ' + plural(nm) + ' start at the dashed line.' });
+    if (start) steps.push({ text: 'Check the start line.', change: 'The starts line up.', say: 'All the ' + plural(nm) + ' start at the dashed line.' });
     else steps.push({ text: 'Compare the ends.', change: 'They start in different places.', say: 'Look where each one starts and where it stops.' });
     var dir = long ? 'goes the furthest' : 'stops first';
     if (!start) steps.push({ text: 'Line them up in your head.', change: cap(names[right]) + ' is ' + (long ? 'longer' : 'shorter') + '.', say: 'Slide them so the starts line up. Then compare the other ends.' });
