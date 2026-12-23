@@ -619,6 +619,7 @@
   }
  },
  "exit-0": {
+  "fill": ["mL"],
   "goal": "We decide: the best unit for the capacity of a glass.",
   "steps": [
    "Capacity is how much a glass holds.",
