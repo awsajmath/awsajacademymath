@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Calculate with money (US: dollars & cents)",
+  "subtitle": "Calculate with money (riyals and dirhams)",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Add. QR 2 and 36 dh + QR 1 and 42 dh\"",
    "ccss": "3.OA.D.8, 4.MD.A.2",
    "source_lesson": {
-    "title": "Calculate with money (US: dollars & cents)",
+    "title": "Calculate with money (riyals and dirhams)",
     "url": "lessons/g3-calculate-with-money-us-dollars-cents/",
     "problem": "Exit 1"
    },
@@ -49,7 +49,7 @@
    "read_aloud": "Say: \"Subtract. QR 6 − QR 3 and 45 dh\"",
    "ccss": "3.OA.D.8, 4.MD.A.2",
    "source_lesson": {
-    "title": "Calculate with money (US: dollars & cents)",
+    "title": "Calculate with money (riyals and dirhams)",
     "url": "lessons/g3-calculate-with-money-us-dollars-cents/",
     "problem": "Exit 2"
    },

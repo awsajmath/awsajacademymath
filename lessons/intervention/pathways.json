@@ -24206,7 +24206,7 @@
       {
        "step": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
        "kind": "optional",
-       "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+       "title": "Riyals, tens, ones and dirhams",
        "critical": false,
        "ccss": "2.MD.C.8",
        "unit": "G3.MD.3",
@@ -24243,7 +24243,7 @@
       {
        "step": "g3-convert-between-pounds-and-pence",
        "kind": "optional",
-       "title": "Convert between pounds and pence",
+       "title": "Convert between riyals and dirhams",
        "critical": false,
        "ccss": "2.MD.C.8, 4.MD.A.1",
        "unit": "G3.MD.3",
@@ -24280,7 +24280,7 @@
       {
        "step": "g3-estimate-with-money-us-dollars-cents",
        "kind": "optional",
-       "title": "Estimate with money (US: dollars & cents)",
+       "title": "Estimate with money (riyals and dirhams)",
        "critical": false,
        "ccss": "3.NBT.A.1, 4.MD.A.2",
        "unit": "G3.MD.3",
@@ -24317,7 +24317,7 @@
       {
        "step": "g3-calculate-with-money-us-dollars-cents",
        "kind": "optional",
-       "title": "Calculate with money (US: dollars & cents)",
+       "title": "Calculate with money (riyals and dirhams)",
        "critical": false,
        "ccss": "3.OA.D.8, 4.MD.A.2",
        "unit": "G3.MD.3",
@@ -25441,7 +25441,7 @@
       {
        "step": "g3-solve-problems-with-money-us-dollars-cents",
        "kind": "optional",
-       "title": "Solve problems with money (US: dollars & cents)",
+       "title": "Solve problems with money (riyals and dirhams)",
        "critical": false,
        "ccss": "2.MD.C.8, 4.MD.A.2",
        "unit": "G3.MD.3",
@@ -25536,7 +25536,7 @@
         },
         {
          "step": "g3-solve-problems-with-money-us-dollars-cents",
-         "title": "Solve problems with money (US: dollars & cents)",
+         "title": "Solve problems with money (riyals and dirhams)",
          "strand": "measurement",
          "grade": "G3"
         }
