@@ -172,7 +172,7 @@
     if (/fact family|\bfacts\b/i.test(x) && nums.length && nums.every(ok) && a && b) {
       S.push(st0({ tr: false, say: `The whole is ${sY(w)}. The parts are ${sO(a)} and ${sG(b)}.`, loc: AT(p => p.t), box: { w, a, b } }),
         st0({ tr: tJoin(`${TAPB}<br>${a} + ${b} = [[${w}]]`), say: `Add the parts: ${a} + ${b} = ${w}${a === b ? '.' : ` and ${b} + ${a} = ${w}.`}`, loc: AT(() => 0), box: { w, a, b }, nf: 2, ghost: [1, 2] }),
-        st0({ tr: { ask: `Take a part away.<br>${w} − ${a} = [[${b}]]${a === b ? '' : `<br>${w} − ${b} = [[${a}]]`}`, hint: 'Look at the 3 numbers.' }, say: `Take a part away: ${w} − ${a} = ${sA(b)}${a === b ? '.' : ` and ${w} − ${b} = ${sA(a)}.`}` + Q.end('The same 3 numbers make every fact.', `${bd(w)} take away ${bd(a)} is ${bd(b)}.`), loc: AT(p => p.t), box: { w, a, b }, nf: 4 }));
+        st0({ tr: { ask: `Take a part away.<br>${w} − ${a} = [[${b}]]${a === b ? '' : `<br>${w} − ${b} = [[${a}]]`}`, hint: 'Look at the numbers again.' }, say: `Take a part away: ${w} − ${a} = ${sA(b)}${a === b ? '.' : ` and ${w} − ${b} = ${sA(a)}.`}` + Q.end('The same 3 numbers make every fact.', `${bd(w)} take away ${bd(a)} is ${bd(b)}.`), loc: AT(p => p.t), box: { w, a, b }, nf: 4 }));
       return done(d => G(a) + pl + G(b) + is + G(w), { facts: true });
     }
     /* an equation in the words with one blank that this mat fits */

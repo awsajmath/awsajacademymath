@@ -539,7 +539,7 @@
     const show = (S, L) => { L.forEach(i => { S.rev['f' + i] = true; }); }, on = L => S => { unk.forEach(k => { S.rev[k] = true; }); show(S, L); };
     const names = mul ? `The total is ${SP('y', F(W))}. The two factors are ${SP('o', F(a))} and ${SP('g', F(b))}.` : `The whole is ${SP('y', F(W))}. The parts are ${SP('o', F(a))} and ${SP('g', F(b))}.`;
     const steps = [], nmA = [W, a, b].map((v, j) => unk.includes(KEYS(S0)[j]) ? '?' : F(v)), put = cards(nmA, mul ? 'Put each card in its circle. The <b>total</b> is at the top.' : null, mul ? 'total' : null);
-    const [o1, o2] = mul ? ['×', '÷'] : ['+', '−'], fx = (l, m) => { const q = {}; return { ask: l.map(z => z.replace(/\[(.*?)\]/g, (_, v) => { q[v] = (q[v] || 0) + 1; return `[[${'0'.repeat(q[v] - 1)}${v}]]`; })).join('<br>'), hint: 'Look at the 3 numbers.' }; };
+    const [o1, o2] = mul ? ['×', '÷'] : ['+', '−'], fx = (l, m) => { const q = {}; return { ask: l.map(z => z.replace(/\[(.*?)\]/g, (_, v) => { q[v] = (q[v] || 0) + 1; return `[[${'0'.repeat(q[v] - 1)}${v}]]`; })).join('<br>'), hint: 'Look at the numbers again.' }; };
     if (unk.length) {
       const k = unk[0], x = k === 'w' ? W : k === 'p0' ? a : b, o = k === 'p0' ? b : a, nm = k === 'w' ? (mul ? 'total' : 'whole') : mul ? 'other factor' : 'other part';
       steps.push({ try: put, say: k === 'w' ? `The ${mul ? 'factors' : 'parts'} are ${SP('o', F(a))} and ${SP('g', F(b))}. Find the ${nm}.` : `The ${mul ? 'total' : 'whole'} is ${SP('y', F(W))}. One ${mul ? 'factor' : 'part'} is ${SP(k === 'p0' ? 'g' : 'o', F(o))}. Find the ${nm}.`, run: S => { S.dm = { hot: null }; }, anim: play });
