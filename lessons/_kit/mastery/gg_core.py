@@ -35,8 +35,12 @@ class Q:
 
 def dot_(t): return t if t.endswith('.') else t + '.'          # "9:45 a.m." has its full stop
 def finish(s, p, fin): p['sum'] = [s.sm[0] + ' = ?', s.sm[1], fin]; p['fig'] = [svg(130, s.F[0]), svg(130, s.F[1])]; return p
+def bars1(s):
+    """a bar model of 1 group shows nothing; in a comparison the bar model reads the sum, not the amounts of the question"""
+    T = [t for t in s.T if not (t['k'] == 'barmodel' and t.get('groups') == 1)]; T = T if len(T) > 1 else s.T
+    return [dict(t, fits=f'{s.sm[0]} = ?') if t['k'] == 'barmodel' and s.t.startswith('Write <') else t for t in T]
 def prob(s, done=0, pic=False):
-    return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
+    s.T = bars1(s); return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
 def right(s, who, ok, done=0):
     w, why = s.w; assert w != s.a, s.fin; y = 'My answer is the same.' if ok else f'{who} {why}.'
     p = P(f'{who} says {dot_(s.eqn(s.a if ok else w))} Is {who} right?', [f'Solve: {s.eqn("[[" + s.a + "]]")}', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {dot_(s.fin)}' if ok else f'No. {dot_(s.fin)} {y}',
