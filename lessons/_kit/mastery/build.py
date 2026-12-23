@@ -6,7 +6,7 @@ The lesson's player (lessons/player/mastery.js) makes the slides from it, lesson
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import LESSONS
-import column, fracadd
+import column, fracadd, fracmul
 from draw import T, keep, plain
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
@@ -14,8 +14,10 @@ fill = lambda s: re.sub(r'\[\[(?:w\|)?(.*?)\]\]', r'\1', plain(s))
 
 
 def prob(p):
-    return dict(prompt=T(keep(p['prompt'])), q=p['q'], text=plain(p['prompt']), ck=[T(x) for x in p['how']], how=[fill(x) for x in p['how']],
+    d = dict(prompt=T(keep(p['prompt'])), q=p['q'], text=plain(p['prompt']), ck=[T(x) for x in p['how']], how=[fill(x) for x in p['how']],
                 done=p['done'], ans=T(p['ans']), atext=p['ans'], tools=p['tools'], say=list(p['say']), pic=p['pic'], make=p['make'], see=p['see'])
+    if p.get('sum'): d['sum'] = p['sum']      # [the bare sum, its answer, a story's last line]: for a tool that cannot read the words
+    return d
 
 
 def data(slug, l):
@@ -39,7 +41,7 @@ def page(h):
 
 def main():
     stale = []
-    for m in (column, fracadd): LESSONS.update(m.lessons())
+    for m in (column, fracadd, fracmul): LESSONS.update(m.lessons())
     for slug, l in LESSONS.items():
         d = os.path.join(ROOT, 'lessons', slug)
         js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'

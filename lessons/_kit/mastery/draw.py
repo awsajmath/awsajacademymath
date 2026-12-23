@@ -53,7 +53,7 @@ def mxw(w, n, d, z=26): return z * .72 * len(str(w)) if not n else (z * .66 * le
 def eq(y, items, z=24, mid=110, W=214):
     """a line of numbers and signs in the middle of the picture. A number = (w, n, d[, color[, ha, hb, hw]]); a sign = '+'"""
     while True:
-        ws = [z * .8 if isinstance(i, str) else mxw(*i[:3], z) + 3 for i in items]
+        ws = [z * (.8 if len(i) < 2 else 1.6) if isinstance(i, str) else mxw(*i[:3], z) + 3 for i in items]
         if sum(ws) <= W or z < 12: break
         z -= 1
     x, o = mid - sum(ws) / 2, ''

@@ -25,6 +25,9 @@
   M.types.forEach(t => t.finish.concat(t.own).forEach(p => { p.n = ++n; p.id = 'mastery-' + n; }));
   M.exit.forEach((p, i) => { p.n = i + 1; p.id = 'mastery-' + (++n); });
 
+  // the sum of a problem, for a tool that cannot read its words (player/tk/tk.js partsOf): { t: '2/5 × 3 =', a: '1 1/5', fin: a story's last line }
+  A.sum = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.sum ? { t: p.sum[0], a: p.sum[1], fin: p.sum[2] } : null; };
+
   /* ---------------------------------------------------------------- the paper */
   const bar = (t, s, x) => `<div class="ms-bar${x ? ' x' : ''}">${t}<span>${s}</span></div>`;
   const NAME = '<div class="ms-nd"><div>Name: <span style="width:74mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>';

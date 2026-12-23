@@ -980,6 +980,11 @@
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
+    // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
+    // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
+    const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
+    if (ms && !(own && new RegExp('(?<![\\d/.,]|\\d )' + ms.a.replace(/\./g, '\\.') + '(?![\\d/]|[.,]\\d)').test(planText(own).replace(/\s+/g, ' ')))) { const r = fitParts(ctx, null, [{ x: ms.t.replace(/ =$/, ''), t: ms.t, n: numsIn(ms.t), v: numsIn(ms.a), a: ms.a, lead: 'Work out.', fin: ms.fin }]); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
     const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[?!:”]\s*|(?<!\d)\.\s*|\.\s+)[1-9]\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
