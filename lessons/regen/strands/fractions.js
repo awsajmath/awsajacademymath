@@ -4638,7 +4638,7 @@
     build: function (v, P) {
       var groups = P.kind === 'groups', n = v.n, cs = 0, s = '', RED = '#e63946', NAVY = '#1F4E8C';
       // groups: more than 6 plates go in 2 rows (the picture prints full size on a practice page)
-      var cell = groups ? 30 * v.m + 24 : (n > 6 ? 62 : 82), gap = groups ? 8 : 14, perRow = groups && n > 6 ? Math.ceil(n / 2) : n;
+      var cell = groups ? 30 * v.m + 24 : (n > 9 ? 58 : n > 6 ? 62 : 82), gap = groups ? 8 : 14, perRow = groups && n > 6 ? Math.ceil(n / 2) : n;
       var W = perRow * cell + (perRow - 1) * gap + 16, H = groups ? (perRow < n ? 224 : 110) : cell + 24;
       for (var i = 0; i < n; i++) {
         var row = Math.floor(i / perRow), y0 = row * 110, x = 8 + (i % perRow) * (cell + gap), g = '<g data-part="thing' + i + '">';
