@@ -8,6 +8,13 @@
 """
 import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# too full to move: the wide problem stays on top
+KEEP = '''g1-count-money-notes-and-coins-us-dollars-cents g1-use-arrays g2-add-and-subtract-capacity-and-volume
+g4-short-division g4-subtract-whole-numbers-with-more-than-four-digits g4-thousandths-on-a-place-value-chart
+g1-compare-lengths-and-heights g1-flexibly-partition-numbers-to-100 g1-recognise-tens-and-ones
+g2-collect-and-represent-data g2-add-two-numbers-across-a-100 g2-add-two-numbers-no-exchange
+g2-equivalent-capacities-and-volumes-litres-and-millilitres g2-read-time-on-a-digital-clock g4-roman-numerals-to-1000
+g4-round-within-100000 g4-round-within-1000000 g4-solve-problems-with-multiplication'''.split()
 DOT = '<b class="gdp">.</b>'
 
 
@@ -31,12 +38,14 @@ def order(t):
     q = [c[17] for c in cells]
     if len(cells) != 3 or q == sorted(q): return t
     cells = [re.sub(r'^(<div data-q="pre-\d" class="[^"]*?)\s+full\b', r'\1', c) for c in sorted(cells, key=lambda c: c[17])]
+    if q[0] == '1':     # it was the wide one: smaller letters for half the width
+        cells[1] = re.sub(r'font-size:(calc\()?([\d.]+)mm', lambda m: f'font-size:{m[1] or ""}{float(m[2]) * .7:.2f}mm', cells[1])
     cells[2] = re.sub(r'\bthird\b', 'third full', cells[2], count=1)
     return t[:i] + f'<div class="row checkrow">{cells[0]}{cells[1]}</div><div class="row checkrow">{cells[2]}</div>' + t[j:]
 
 
-def tidy(t):
-    t = order(t)
+def tidy(t, slug=''):
+    if slug not in KEEP: t = order(t)
     t = re.sub(r'(<div class="cpr"><span class="stars">[★☆]+</span>)\s*</div>', r'\1 Find the answer.</div>', t)
     t = re.sub(r'(<(?:div class="qtxt"|span class="prompt")>)(.*?)(?=</div>|<div)', lambda m: m[1] + re.sub(r'(?<![\d,>])(\d[\d,]*' + re.escape(DOT) + r'\d+)', r'<span style="white-space:nowrap">\1</span>', m[2]), t, flags=re.S)
     t = re.sub(r'<span class="u wd">(Write &lt;, &gt; or =\.) (?:<span class="nw">)?(<span class="sfrac">(?:(?!</p>).)*?)</span></p>',
@@ -51,7 +60,7 @@ if __name__ == '__main__':
     chk = '--check' in sys.argv; want = [a for a in sys.argv[1:] if a[0] != '-']; n = 0
     for f in sorted(glob.glob(ROOT + '/*/sheet.html') + glob.glob(ROOT + '/*/extra.html')):
         if want and os.path.basename(os.path.dirname(f)) not in want: continue
-        t = open(f, encoding='utf-8').read(); u = tidy(t)
+        t = open(f, encoding='utf-8').read(); u = tidy(t, os.path.basename(os.path.dirname(f)))
         if u != t:
             n += 1; print(os.path.relpath(f, os.path.dirname(ROOT)))
             if not chk: open(f, 'w', encoding='utf-8').write(u)
