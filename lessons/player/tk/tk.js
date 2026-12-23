@@ -988,6 +988,7 @@
       v.dm.innerHTML = tryHTML(ctx);
       // the last step's number shows in the sum's answer box as it is written
       const t = ctx.tr, b = v.mrow.querySelectorAll('.eq-box'); if (!t.done && t.k === n - 1 && b.length === 1 && t.slots.length === 1 && t.slots[0].v && !t.slots[0].own) { b[0].textContent = t.slots[0].v; b[0].classList.add('wr'); }
+      fit(ctx);      // the card grew or shrank: the picture keeps to the room that is left
       return;
     }
     if (ctx.allOn) {
@@ -1126,7 +1127,7 @@
   }
   function tryKey(ctx, v) {
     const t = ctx.tr; if (!t || t.done || !t.slots.length) return; const s = t.slots[t.at] || t.slots[0]; if (s.opts || s.say) return;
-    if (s.bad) { s.v = ''; s.bad = false; }
+    if (s.bad || (s.again && v !== 'del')) { s.v = ''; s.bad = false; } s.again = false;      // a wrong number, or a box tapped again: the next key starts it over
     if (v === 'del') s.v = s.v.slice(0, -1); else if (v === '−') s.v = s.v[0] === '−' ? s.v.slice(1) : '−' + s.v; else if ((v === '.' || v === ':') && s.v.includes(v)) return; else if (s.v.length < 9) s.v += v;
     t.msg = ''; t.bad = false; paintDemo(ctx);
   }
@@ -1147,7 +1148,7 @@
   function tryClick(ctx, t, b) {
     const r = ctx.tr; if (!r) return false;
     if (t === 'tcheck') tryCheck(ctx); else if (t === 'tkey') tryKey(ctx, b.dataset.v); else if (t === 'tshow') tryDone(ctx, true);
-    else if (t === 'tslot') { r.at = +b.dataset.i; if (r.slots[r.at].say) tryDone(ctx, true); else paintDemo(ctx); }
+    else if (t === 'tslot') { r.at = +b.dataset.i; const s = r.slots[r.at]; s.again = true; if (s.say) tryDone(ctx, true); else paintDemo(ctx); }
     else if (t === 'topt') { const s = r.slots[r.at]; s.v = b.dataset.v; s.bad = false; r.msg = ''; r.bad = false; const e = r.slots.findIndex(x => x.v === '' && !x.say); if (e >= 0) r.at = e; paintDemo(ctx); }
     else if (t === 'tnext') startTry(ctx, r.k + 1); else if (t === 'tback') startTry(ctx, r.k - 1); else if (t === 'tagain') startTry(ctx, 0); else return false;
     try { ctx.v.dm.focus({ preventScroll: true }); } catch (e) { /* */ } return true;

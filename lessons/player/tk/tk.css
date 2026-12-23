@@ -773,7 +773,7 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .tr-pad { display: flex; gap: 6px; }
 .tr-pad button { flex: 1 1 0; min-width: 0; min-height: 50px; display: grid; place-items: center; border: 2px solid var(--line); border-radius: 12px; background: var(--win); color: var(--ink); font: 700 24px var(--ui); cursor: pointer; touch-action: manipulation; }
 .tr-pad button:active { background: var(--accent-soft); border-color: var(--dm-blue); }
-.tr-pad.tr-pick button { font-size: 22px; } .tr-pad.tr-pick button[aria-pressed="true"] { background: var(--dm-blue); border-color: var(--dm-blue); color: #fff; }
+.tr-pad.tr-pick button { font-size: 22px; min-width: max-content; padding: 0 8px; } .tr-pad.tr-pick button[aria-pressed="true"] { background: var(--dm-blue); border-color: var(--dm-blue); color: #fff; }
 .eq-box.wr { display: inline-grid; place-items: center; width: auto; min-width: 1.6em; padding: 0 10px; color: var(--dm-blue); font-weight: 800; line-height: 1; }
 .wyt:not(.dmstack) .tr-pad { flex-wrap: wrap; } .wyt:not(.dmstack) .tr-pad button { flex: 1 0 17%; min-height: 56px; } .wyt:not(.dmstack) .tr-pad.tr-pick button { flex-basis: 40%; }
 .wyt.dmstack .wy-dm:has(.tr-card) .tr-pad { grid-column: 1 / -1; grid-row: 4; }
@@ -782,4 +782,10 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-nav { grid-column: 1 / -1; grid-row: 3; } .wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-next { flex: 1; justify-content: center; }
 .wyt.dmstack.wy-thin .wy-dm:has(.tr-card) .dm-play { grid-column: 1 / -1; grid-row: 4; }
 .wyt.dmstack.wy-dmside.wy-dmon .tr-pad { order: 1; flex-wrap: wrap; } .wyt.dmstack.wy-dmside.wy-dmon .tr-pad button { flex: 1 0 17%; min-height: 46px; }
+/* while the keys show, the picture to look at keeps as much room as it can: the sum is in the card already, everything a size smaller */
+.wyt.dmstack:has(.tr-pad) .wy-dm .dm-t { line-height: 1.25; } .wyt.dmstack:has(.tr-pad) .tr-of { line-height: 1.1; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-eqn { display: none; } .wyt.dmstack.wy-thin:has(.tr-pad) .wy-mrow { padding: 4px 6px 0; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.wy-mode button, .wy-mi) { min-height: 44px; height: 44px; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm { gap: 6px; padding-bottom: 6px; } .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-t { font-size: calc(18px * var(--z, 1)); }
+.wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-card { padding: 5px 10px; min-height: 0; } .wyt.dmstack.wy-thin .tr-pad button { min-height: 44px; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.dm-back, .dm-next) { min-height: 46px; height: 46px; }
+.wyt.dmstack.wy-thin:has(.tr-pad) .tr-s { min-height: 1.35em; margin: 0 2px; }
 html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dark .tr-of, .wyt.dark .tr-of { color: #b8c4d2; }

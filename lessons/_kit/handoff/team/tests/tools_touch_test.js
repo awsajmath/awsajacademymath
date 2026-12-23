@@ -148,6 +148,8 @@ async function open(b, o = {}) {
   const ctx = await b.newContext({ viewport: { width: o.W || 1366, height: o.H || 768 }, deviceScaleFactor: 1, reducedMotion: o.rm ? 'reduce' : 'no-preference' });
   await ctx.addInitScript(() => {
     try { if (!sessionStorage.getItem('ttInit')) { localStorage.clear(); sessionStorage.setItem('ttInit', '1'); }
+      // the tools' own controls are tested here: Try it one step at a time (tryit_*_test.js) is off
+      localStorage.setItem('awsajTK:pref:free', '1');
       localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
   });
   const p = await ctx.newPage();

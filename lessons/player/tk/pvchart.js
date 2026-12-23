@@ -102,7 +102,6 @@
   const near = (a, b) => Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a));
   const plural = p => INFO(p)[5] + 's', nmN = (p, n) => n === 1 ? INFO(p)[5] : plural(p);
   // the choice keys keep room for a long word ("hundreds") in a narrow side panel (the frame's keys may shrink to 0)
-  if (!document.getElementById('hd-room')) { const e = document.createElement('style'); e.id = 'hd-room'; e.textContent = '.wyt .tr-pad.tr-pick button { min-width: max-content; padding: 0 8px; }'; document.head.appendChild(e); }
   /* ================================================================ Try it with the hands (23 Dec): the moves the place
      value tools share. The student adds pieces (tap a dashed box with +; tap a piece to take it off), exchanges 10 for 1
      (tap the 10), breaks 1 into 10 (tap the 1), takes pieces away (tap them; tap again to put one back) or slides digits.

@@ -338,6 +338,21 @@
     const s1 = i ? `The whole is ${SP('y', nm(0))}. ${kn.length === 1 ? 'One part is' : 'The parts we know are'} ${andL(pt)}.` : `The parts are ${andL(pt)}. Find the whole.`;
     const s2 = i ? `${big ? `${nm(0)} whole${L0[0].w === 1 ? '' : 's'} is ${fr(N[0])}. ` : ''}The parts are ${u(2)}. Take away ${K} ${u(K)}.` : `All the parts are ${u(2)}. Add how many: ${kn.map(j => N[j]).join(' + ')}.`;
     const end = E.end(`The parts are the same size, so we ${i ? 'subtract' : 'add'} the top numbers. The bottom number stays ${d}.`, i ? `${Bd(N[0])} ${u(N[0])} take away ${Bd(K)} is ${Bd(x)} ${u(x)}.` : `${kn.map(j => Bd(N[j])).join(' plus ')} is ${Bd(x)} ${u(x)}.`);
+    // a mixed number and one of its parts (3 1/2 is 3 and ?; 7/9 and ?; 3 2/5 is 1 and ?): the wholes and the fraction are
+    // looked at on their own, and the missing part is said the way the problem writes it (1 2/5, not 7/5; 7, not 35/5)
+    if (i && kn.length === 1 && L0[0].w && L0[0].n) {
+      const W = L0[0], Kn = L0[kn[0]], whole = !Kn.n && Kn.w > 0 && Kn.w <= W.w, part = !Kn.w && Kn.n === W.n;
+      if (whole || part) {
+        const w = whole ? W.w - Kn.w : W.w, f = whole ? W.n : 0, a = [w || (f ? '' : 0), f ? fr(f) : ''].filter(v => v !== '').join(' '), ws = v => `${v} whole${v === 1 ? '' : 's'}`;
+        const say2 = `${nm(0)} is ${ws(W.w)} and ${fr(W.n)}. Take away ${whole ? ws(Kn.w) : fr(W.n)}.`, lines = [{ l: `${nm(0)} =`, r: `${W.w} + ${fr(W.n)}` }, { l: `${nm(0)} − ${nm(kn[0])} =`, r: a }];
+        const box = `${w ? `[[${w}]] ` : ''}${f ? `<span class="pw-fb">[[${f}]]<b>/</b>[[${'0' + d}]]</span>` : ''}`, F = v => `${Bd(v)} ${u(v)}`, WS = v => `${Bd(v)} whole${v === 1 ? '' : 's'}`;
+        const why = E.end('A mixed number is wholes and a fraction. We take away the part we know.', `${WS(W.w)} and ${F(W.n)}. Take away ${whole ? WS(Kn.w) : F(W.n)}. ${[w ? WS(w) : '', f ? F(f) : ''].filter(Boolean).join(' and ')} left.`);
+        return { eq: dn => `${E.g(nm(0))}${E.op('-')}${E.g(nm(kn[0]))}<span class="eq-op">=</span>${E.a(a, dn)}`, kind: 'frac', ans: [x], hint: 'Tap a circle to hide it.', steps: [
+          { say: s1, try: cards([nm(0)].concat(ps0(N).map(j => j === i ? '?' : nm(j)))), run: S => { S.dm = { pan: pan(q, lines, 0) }; }, anim: play },
+          { say: say2, try: { ask: `${nm(0)} is [[${W.w}]] wholes and ${fr(W.n)}.`, hint: 'Read the big number.' }, run: S => { S.dm = { pan: pan(q, lines, 1) }; }, anim: play },
+          { try: { ask: `The missing part is ${box}.`, hint: `Take away ${nm(kn[0])}.` }, say: `The missing part is ${SP('a', a)}.` + why, run: S => { S.st = { answer: a }; S.rev[k] = true; S.dm = { ans: k, arrows: [['w', k]], pan: pan(q, lines, 2, a) }; }, anim: play }] };
+      }
+    }
     const nmF = [i ? nm(0) : '?'].concat(ps0(N).map(j => j === i ? '?' : nm(j)));
     const steps = [{ say: s1, try: cards(nmF), run: S => { S.dm = { pan: pan(q, L, 0) }; }, anim: play }, { say: s2, try: { ask: `${i ? 'Take away' : 'Add'} the parts: ${i ? N[0] + ' − ' + kn.map(j => N[j]).join(' − ') : kn.map(j => N[j]).join(' + ')} = [[${x}]] ${u(x)}.`, hint: 'Look at the top numbers.' }, run: S => { S.dm = { pan: pan(q, L, L.length - 1) }; }, anim: play },
       { try: { ask: `The ${i ? 'missing part' : 'whole'} is <span class="pw-fb">[[${x}]]<b>/</b>[[${'0' + d}]]</span>`, hint: 'Look at the parts.' }, say: `The ${i ? 'missing part' : 'whole'} is ${SP('a', A)}.` + end, run: S => { S.st = { answer: A }; S.rev[k] = true; S.dm = { ans: k, arrows: i ? [['w', k]] : kn.map(j => ['p' + (j - 1), 'w']), pan: pan(q, L, L.length, A) }; }, anim: play }];

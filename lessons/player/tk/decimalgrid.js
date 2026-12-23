@@ -301,7 +301,9 @@
     // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). The amount shown stays a "?" when it is the answer;
     // a set-up that shows none of the problem's numbers opens with the problem's first one
     demo(ctx, P) { const d = this.demo0(ctx, P); return d && ctx.start ? shadeHands(d, JSON.parse(ctx.start), P) : d; },
-    demo0(ctx, P) { if (P && /\d% (?:of|= QR|(?:and|or) \d+% of)/.test(P.text || '')) { try { const g = gridMore(ctx, P); if (g) return g; } catch (e) { /* the shared steps below */ } }
+    // "300 people chose a color. Red is 20%. How many chose red?" is 20% of 300
+    demo0(ctx, P) { const am = P && (String(P.text || '').match(/%/g) || []).length === 1 && String(P.text).match(/^\W*(\d+) (?:people|children|students|pupils)\b\D*(\d+)%.*\bhow many\b/i); if (am) P = Object.assign({}, P, { text: `${am[2]}% of ${am[1]} = ` });
+      if (P && /\d% (?:of|= QR|(?:and|or) \d+% of)/.test(P.text || '')) { try { const g = gridMore(ctx, P); if (g) return g; } catch (e) { /* the shared steps below */ } }
       const d = TK.FracShow ? TK.FracShow.demo(ctx) : null; if (d && d.steps && d.steps.length) return d; try { return gridMore(ctx, P); } catch (e) { return d; } },
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, X.keyOf(cfg, 'decimalgrid')); if (!p) return null;

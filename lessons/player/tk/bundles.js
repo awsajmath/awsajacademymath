@@ -489,7 +489,9 @@
     const said = new RegExp(`(?<![\\d.])${t0} tens?,? (?:and )?${o0} ones?\\b`, 'i').test(text);
     if (!said && /\d+\s*,\s*\d+\s*,\s*\d+/.test(text)) return null;      // "10, 20, 30, __": a count in tens, not this number
     if (ans.length && !has(n0) && !(o0 >= 10 && ans.every(v => [n0, t0 + tensOf(o0), onesOf(o0)].includes(v)))) return null;
-    if (/\b(after|before|count in|in 10s|odd|even|round|nearest|between|order|pattern|skip)\b/i.test(text)) return null;
+    // "Count in tens. How many cubes?": this many, the steps count the rods in tens
+    const tens = /\bcount in (?:tens|10s)\b[^\d]*\bhow many\b/i.test(text) && o0 === 0;
+    if (!tens && /\b(after|before|count in|in 10s|odd|even|round|nearest|between|order|pattern|skip)\b/i.test(text)) return null;
     if (n0 === 0) return null;
     // only a problem that asks for this number: said in tens and ones, "Write the number", "How many", 7 × 10. Any other
     // words (34 × 10, 23 ÷ 5, "in Roman numerals") would get a count that does not answer them: no plan
