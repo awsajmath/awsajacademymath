@@ -342,5 +342,39 @@
    "74 − 46 = 28."
   ],
   "answer": "28 + 46 = 74, 46 + 28 = 74 and 74 − 46 = 28."
+ },
+ "youdo-0": {
+  "goal": "We find: the 2 numbers, and what we notice.",
+  "steps": [
+   "Top: 3 tens and 1 one is 30 + 1.",
+   "Bottom: 2 tens and 11 ones is 20 + 11.",
+   "1 ten was exchanged for 10 ones.",
+   "So both pictures show 31. The number is the same."
+  ],
+  "why": "1 ten is the same as 10 ones. An exchange does not change the number.",
+  "say": [
+   "1 ten is 10 ones.",
+   "Both numbers are 31.",
+   "They are the same."
+  ],
+  "answer": "31 and 31. It is the same number. 1 ten was exchanged for 10 ones.",
+  "pic": {
+   "fp": "1dejtdt",
+   "make": [
+    ["Build 3 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 3, 1, {}]]}],
+    ["Take 1 rod. Count its small squares. How many?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["t", "= ? cubes", "b", 26], {"gap": 30}]]}],
+    ["10 cubes. Exchange the rod for 10 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["t", "=", "b", 26], ["b10", 0, 0, 10, {"lab": "10 cubes"}], {"gap": 30}]]}],
+    ["Now you have 2 rods and more cubes. Did the number change?", {"k": "gk", "p": [["b10", 0, 2, 11, {}]]}]
+   ],
+   "see": [
+    ["Look at the 2 pictures: top and bottom.", {"k": "own"}],
+    ["Look at the top. How many tens? How many ones?", {"k": "own", "marks": [["path", "M2 1H294V95H2Z", "o"]]}],
+    ["3 tens and 1 one.", {"k": "own", "marks": [["path", "M2 1H294V95H2Z", "o"], ["t", 224, 75, "3 tens 1 one", "b", 26]]}],
+    ["Look at the bottom. 1 ten is crossed out. Count the tens and ones.", {"k": "own", "marks": [["path", "M2 112H294V225H2Z", "o"]]}],
+    ["2 tens and 11 ones.", {"k": "own", "marks": [["path", "M2 112H294V225H2Z", "o"], ["t", 80, 213, "2 tens 11 ones", "b", 26]]}],
+    ["Where did 1 ten go? It is now 10 ones.", {"k": "own", "marks": [["path", "M10 181H152V201H10Z", "b"], ["path", "M162 144H288V195H162Z", "b"], ["t", 80, 213, "1 ten", "b", 26], ["t", 240, 207, "= 10 ones", "b", 24]]}],
+    ["So write the 2 numbers. Say what you notice.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 tens 1 one = ?", "2 tens 11 ones = ?"]}]]
+   ]
+  }
  }
 }

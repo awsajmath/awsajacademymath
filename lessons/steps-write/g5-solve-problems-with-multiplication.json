@@ -184,163 +184,16 @@
   "pic": {
    "fp": "1ky857c",
    "make": [
-    [
-     "Make 628: 6 hundreds, 2 tens and 8 ones.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "H": 6,
-        "T": 2,
-        "O": 8
-       }
-      ]
-     }
-    ],
-    [
-     "Multiply by 10. Each counter moves 1 place to the left. Now it is 6,280.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 6,
-        "H": 2,
-        "T": 8
-       }
-      ]
-     }
-    ],
-    [
-     "5 is half of 10. Share into 2 equal groups. Start with the thousands: 3 and 3.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3
-       },
-       {
-        "Th": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Share the 2 hundreds: 1 and 1. Then share the 8 tens too. Read 1 group.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 1
-       },
-       {
-        "Th": 3,
-        "H": 1
-       }
-      ]
-     }
-    ]
+    ["Make 628: 6 hundreds, 2 tens and 8 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6, "T": 2, "O": 8}]}],
+    ["Multiply by 10. Each counter moves 1 place to the left. Now it is 6,280.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 2, "T": 8}]}],
+    ["5 is half of 10. Share into 2 equal groups. Start with the thousands: 3 and 3.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3}, {"Th": 3}]}],
+    ["Share the 2 hundreds: 1 and 1. Then share the 8 tens too. Read 1 group.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1}, {"Th": 3, "H": 1}]}]
    ],
    "see": [
-    [
-     "Draw 10 groups of 628. 628 × 10 = 6,280.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "6,280",
-        "n": [
-         10,
-         628,
-         "628",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "We want only 5 groups. 5 groups are half of the bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "6,280",
-        "n": [
-         10,
-         628,
-         "628",
-         "o"
-        ],
-        "shade": 5,
-        "under": [
-         [
-          0,
-          4,
-          "628 × 5"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Halve 6,280 in parts: halve 6,000, halve 200 and halve 80.",
-     {
-      "k": "tab",
-      "rows": [
-       [
-        "half",
-        "3,000",
-        "100",
-        "40"
-       ]
-      ],
-      "head": [
-       "",
-       "6,000",
-       "200",
-       "80"
-      ]
-     }
-    ],
-    [
-     "So add the 3 halves and write 628 × 5.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "6,280",
-         "n": [
-          10,
-          628,
-          "628",
-          "o"
-         ],
-         "shade": 5,
-         "under": [
-          [
-           0,
-           4,
-           "?"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3,000 + 100 + 40 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw 10 groups of 628. 628 × 10 = 6,280.", {"k": "bar", "rows": [{"top": "6,280", "n": [10, 628, "628", "o"]}]}],
+    ["We want only 5 groups. 5 groups are half of the bar.", {"k": "bar", "rows": [{"top": "6,280", "n": [10, 628, "628", "o"], "shade": 5, "under": [[0, 4, "628 × 5"]]}]}],
+    ["Halve 6,280 in parts: halve 6,000, halve 200 and halve 80.", {"k": "tab", "rows": [["half", "3,000", "100", "40"]], "head": ["", "6,000", "200", "80"]}],
+    ["So add the 3 halves and write 628 × 5.", [{"k": "bar", "rows": [{"top": "6,280", "n": [10, 628, "628", "o"], "shade": 5, "under": [[0, 4, "?"]]}]}, {"k": "eq", "rows": ["3,000 + 100 + 40 = ?"]}]]
    ]
   }
  },
@@ -360,82 +213,9 @@
   "pic": {
    "fp": "375y4j",
    "see": [
-    [
-     "Take 28 dots. Put them in 4 equal rows.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 7,
-      "as": "dot",
-      "side": "4",
-      "top": "?"
-     }
-    ],
-    [
-     "Each column has 4 dots. Count in 4s to 28: 4, 8, 12, 16, 20, 24, 28.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 28,
-      "step": 4,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ],
-       [
-        16,
-        20,
-        "4"
-       ],
-       [
-        20,
-        24,
-        "4"
-       ],
-       [
-        24,
-        28,
-        "4"
-       ]
-      ]
-     }
-    ],
-    [
-     "So count the columns. Write how many 4s make 28.",
-     [
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 7,
-       "as": "dot",
-       "side": "4",
-       "top": "?"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "28 = 4 × ?"
-       ]
-      }
-     ]
-    ]
+    ["Take 28 dots. Put them in 4 equal rows.", {"k": "arr", "r": 4, "c": 7, "as": "dot", "side": "4", "top": "?"}],
+    ["Each column has 4 dots. Count in 4s to 28: 4, 8, 12, 16, 20, 24, 28.", {"k": "line", "lo": 0, "hi": 28, "step": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"]]}],
+    ["So count the columns. Write how many 4s make 28.", [{"k": "arr", "r": 4, "c": 7, "as": "dot", "side": "4", "top": "?"}, {"k": "eq", "rows": ["28 = 4 × ?"]}]]
    ]
   }
  },
@@ -456,56 +236,9 @@
   "pic": {
    "fp": "1qodkkg",
    "see": [
-    [
-     "0.7 is 70 hundredths. 0.65 is 65 hundredths. Shade both.",
-     {
-      "k": "sq100",
-      "n": [
-       70,
-       65
-      ],
-      "names": [
-       "0.7",
-       "0.65"
-      ]
-     }
-    ],
-    [
-     "Put both numbers on a number line. More is further to the right.",
-     {
-      "k": "line",
-      "lo": 0.6,
-      "hi": 0.8,
-      "step": 0.01,
-      "lab": [
-       0.6,
-       0.7,
-       0.8
-      ],
-      "fmt": "d1",
-      "pts": [
-       [
-        0.65,
-        "0.65",
-        "o"
-       ],
-       [
-        0.7,
-        "0.7",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write <, > or = between them. The open side looks at the greater number.",
-     {
-      "k": "eq",
-      "rows": [
-       "0.7 ? 0.65"
-      ]
-     }
-    ]
+    ["0.7 is 70 hundredths. 0.65 is 65 hundredths. Shade both.", {"k": "sq100", "n": [70, 65], "names": ["0.7", "0.65"]}],
+    ["Put both numbers on a number line. More is further to the right.", {"k": "line", "lo": 0.6, "hi": 0.8, "step": 0.01, "lab": [0.6, 0.7, 0.8], "fmt": "d1", "pts": [[0.65, "0.65", "o"], [0.7, "0.7", "r"]]}],
+    ["So write <, > or = between them. The open side looks at the greater number.", {"k": "eq", "rows": ["0.7 ? 0.65"]}]
    ]
   }
  },
@@ -527,172 +260,16 @@
   "pic": {
    "fp": "1rnsoak",
    "make": [
-    [
-     "Make 16 columns of 6 cubes. This is 16 × 6.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 16,
-      "as": "cube",
-      "top": "16",
-      "side": "6"
-     }
-    ],
-    [
-     "16 is 8 × 2. Cut it into 2 equal pieces. Each piece has 8 columns.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 16,
-      "as": "cube",
-      "cuts": [
-       8
-      ],
-      "side": "6"
-     }
-    ],
-    [
-     "Move one piece under the other. Now there are 8 columns. Each column has 2 groups of 6.",
-     {
-      "k": "arr",
-      "r": 12,
-      "c": 8,
-      "as": "cube",
-      "rcuts": [
-       6
-      ],
-      "top": "8",
-      "side": "2 × 6"
-     }
-    ],
-    [
-     "No cube is lost. Count 8 columns of 12. How many cubes?",
-     {
-      "+": 1
-     }
-    ]
+    ["Make 16 columns of 6 cubes. This is 16 × 6.", {"k": "arr", "r": 6, "c": 16, "as": "cube", "top": "16", "side": "6"}],
+    ["16 is 8 × 2. Cut it into 2 equal pieces. Each piece has 8 columns.", {"k": "arr", "r": 6, "c": 16, "as": "cube", "cuts": [8], "side": "6"}],
+    ["Move one piece under the other. Now there are 8 columns. Each column has 2 groups of 6.", {"k": "arr", "r": 12, "c": 8, "as": "cube", "rcuts": [6], "top": "8", "side": "2 × 6"}],
+    ["No cube is lost. Count 8 columns of 12. How many cubes?", {"+": 1}]
    ],
    "see": [
-    [
-     "Draw 16 groups of 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "16 × 6",
-        "n": [
-         16,
-         6,
-         "6",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "16 is 8 × 2. Make 8 pairs. Each pair is 2 × 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "16 × 6",
-        "n": [
-         16,
-         6,
-         "6",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "2 × 6"
-         ],
-         [
-          2,
-          3,
-          "2 × 6"
-         ],
-         [
-          4,
-          5,
-          "2 × 6"
-         ],
-         [
-          6,
-          7,
-          "2 × 6"
-         ],
-         [
-          8,
-          9,
-          "2 × 6"
-         ],
-         [
-          10,
-          11,
-          "2 × 6"
-         ],
-         [
-          12,
-          13,
-          "2 × 6"
-         ],
-         [
-          14,
-          15,
-          "2 × 6"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "2 × 6 = 12. Now there are 8 groups of 12. The bar is the same length.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8 × 2 × 6",
-        "n": [
-         8,
-         12,
-         "12",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So fill the gaps. Find how much 8 groups of 12 are.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "?",
-         "n": [
-          8,
-          12,
-          "12",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "16 × 6 = 8 × ?",
-        "16 × 6 = ?"
-       ],
-       "size": 30
-      }
-     ]
-    ]
+    ["Draw 16 groups of 6.", {"k": "bar", "rows": [{"top": "16 × 6", "n": [16, 6, "6", "o"]}]}],
+    ["16 is 8 × 2. Make 8 pairs. Each pair is 2 × 6.", {"k": "bar", "rows": [{"top": "16 × 6", "n": [16, 6, "6", "o"], "under": [[0, 1, "2 × 6"], [2, 3, "2 × 6"], [4, 5, "2 × 6"], [6, 7, "2 × 6"], [8, 9, "2 × 6"], [10, 11, "2 × 6"], [12, 13, "2 × 6"], [14, 15, "2 × 6"]]}]}],
+    ["2 × 6 = 12. Now there are 8 groups of 12. The bar is the same length.", {"k": "bar", "rows": [{"top": "8 × 2 × 6", "n": [8, 12, "12", "o"]}]}],
+    ["So fill the gaps. Find how much 8 groups of 12 are.", [{"k": "bar", "rows": [{"top": "?", "n": [8, 12, "12", "o"]}]}, {"k": "eq", "rows": ["16 × 6 = 8 × ?", "16 × 6 = ?"], "size": 30}]]
    ]
   }
  },
@@ -714,134 +291,16 @@
   "pic": {
    "fp": "1uqspqm",
    "make": [
-    [
-     "1 ticket is QR 24. Make it with notes.",
-     {
-      "k": "money",
-      "items": [
-       "QR 10",
-       "QR 10",
-       "QR 1",
-       "QR 1",
-       "QR 1",
-       "QR 1"
-      ]
-     }
-    ],
-    [
-     "20 is easy. Make 20 piles of QR 24. 24 × 20 = 480.",
-     {
-      "k": "grp",
-      "n": 20,
-      "each": 1,
-      "as": "txt",
-      "t": "QR 24"
-     }
-    ],
-    [
-     "There are only 19 children. 1 pile is too many. Give back the gold pile.",
-     {
-      "+": 1,
-      "ring": [
-       19
-      ]
-     }
-    ],
-    [
-     "Show 480. Exchange 1 ten for 10 ones. Take 24 away. Read what is left.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 4,
-        "T": 7,
-        "O": 10
-       }
-      ],
-      "gone": {
-       "T": 2,
-       "O": 4
-      }
-     }
-    ]
+    ["1 ticket is QR 24. Make it with notes.", {"k": "money", "items": ["QR 10", "QR 10", "QR 1", "QR 1", "QR 1", "QR 1"]}],
+    ["20 is easy. Make 20 piles of QR 24. 24 × 20 = 480.", {"k": "grp", "n": 20, "each": 1, "as": "txt", "t": "QR 24"}],
+    ["There are only 19 children. 1 pile is too many. Give back the gold pile.", {"+": 1, "ring": [19]}],
+    ["Show 480. Exchange 1 ten for 10 ones. Take 24 away. Read what is left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 10}], "gone": {"T": 2, "O": 4}}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 19 children and QR 24.",
-     {
-      "k": "story",
-      "nums": [
-       "19 children",
-       "QR 24"
-      ],
-      "q": "What is the total cost?"
-     }
-    ],
-    [
-     "20 tickets are easy to find: 24 × 20 = 480.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "QR 480",
-        "n": [
-         20,
-         24,
-         "24",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Only 19 children go. Cross out 1 ticket.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "QR 480",
-        "n": [
-         20,
-         24,
-         "24",
-         "o"
-        ],
-        "gone": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So start at 480, jump back 24 and write the total cost.",
-     {
-      "k": "line",
-      "lo": 450,
-      "hi": 480,
-      "step": 1,
-      "lab": [
-       450,
-       460,
-       480
-      ],
-      "ask": [
-       456
-      ],
-      "jumps": [
-       [
-        480,
-        460,
-        "− 20"
-       ],
-       [
-        460,
-        456,
-        "− 4"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 19 children and QR 24.", {"k": "story", "nums": ["19 children", "QR 24"], "q": "What is the total cost?"}],
+    ["20 tickets are easy to find: 24 × 20 = 480.", {"k": "bar", "rows": [{"top": "QR 480", "n": [20, 24, "24", "o"]}]}],
+    ["Only 19 children go. Cross out 1 ticket.", {"k": "bar", "rows": [{"top": "QR 480", "n": [20, 24, "24", "o"], "gone": 1}]}],
+    ["So start at 480, jump back 24 and write the total cost.", {"k": "line", "lo": 450, "hi": 480, "step": 1, "lab": [450, 460, 480], "ask": [456], "jumps": [[480, 460, "− 20"], [460, 456, "− 4"]]}]
    ]
   }
  },
@@ -863,176 +322,15 @@
   "pic": {
    "fp": "egmmfj",
    "make": [
-    [
-     "Make 86: 8 tens and 6 ones.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 8,
-        "O": 6
-       }
-      ]
-     }
-    ],
-    [
-     "Multiply by 10. Each counter moves 1 place to the left. Now it is 860.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "H": 8,
-        "T": 6
-       }
-      ]
-     }
-    ],
-    [
-     "5 is half of 10. Share the counters into 2 equal groups. Read 1 group.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 1,
-      "as": "txt",
-      "t": "?",
-      "names": [
-       "half",
-       "half"
-      ]
-     }
-    ]
+    ["Make 86: 8 tens and 6 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 8, "O": 6}]}],
+    ["Multiply by 10. Each counter moves 1 place to the left. Now it is 860.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 6}]}],
+    ["5 is half of 10. Share the counters into 2 equal groups. Read 1 group.", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["half", "half"]}]
    ],
    "see": [
-    [
-     "Draw 10 rows of 86. 86 × 10 = 860.",
-     {
-      "k": "area",
-      "w": [
-       86
-      ],
-      "h": [
-       10
-      ],
-      "cells": [
-       [
-        "860"
-       ]
-      ]
-     }
-    ],
-    [
-     "We want only 5 rows. 5 rows are half of 10 rows.",
-     {
-      "k": "area",
-      "w": [
-       86
-      ],
-      "h": [
-       5,
-       5
-      ],
-      "cells": [
-       [
-        "86 × 5"
-       ],
-       [
-        "86 × 5"
-       ]
-      ],
-      "hi": [
-       [
-        0,
-        0
-       ]
-      ]
-     }
-    ],
-    [
-     "Halve 860 in parts: half of 800 is 400. Half of 60 is 30.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "5 rows",
-        "parts": [
-         [
-          400,
-          "400",
-          "o"
-         ],
-         [
-          30,
-          "30",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "5 rows",
-        "parts": [
-         [
-          400,
-          "400",
-          "w"
-         ],
-         [
-          30,
-          "30",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So put 400 and 30 together. Write 86 × 5.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "5 rows",
-         "parts": [
-          [
-           400,
-           "400",
-           "o"
-          ],
-          [
-           30,
-           "30",
-           "o"
-          ]
-         ]
-        },
-        {
-         "lab": "5 rows",
-         "parts": [
-          [
-           400,
-           "400",
-           "w"
-          ],
-          [
-           30,
-           "30",
-           "w"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "400 + 30 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw 10 rows of 86. 86 × 10 = 860.", {"k": "area", "w": [86], "h": [10], "cells": [["860"]]}],
+    ["We want only 5 rows. 5 rows are half of 10 rows.", {"k": "area", "w": [86], "h": [5, 5], "cells": [["86 × 5"], ["86 × 5"]], "hi": [[0, 0]]}],
+    ["Halve 860 in parts: half of 800 is 400. Half of 60 is 30.", {"k": "bar", "rows": [{"lab": "5 rows", "parts": [[400, "400", "o"], [30, "30", "o"]]}, {"lab": "5 rows", "parts": [[400, "400", "w"], [30, "30", "w"]]}]}],
+    ["So put 400 and 30 together. Write 86 × 5.", [{"k": "bar", "rows": [{"lab": "5 rows", "parts": [[400, "400", "o"], [30, "30", "o"]]}, {"lab": "5 rows", "parts": [[400, "400", "w"], [30, "30", "w"]]}]}, {"k": "eq", "rows": ["400 + 30 = ?"]}]]
    ]
   }
  },
@@ -1054,201 +352,16 @@
   "pic": {
    "fp": "adkawo",
    "make": [
-    [
-     "Make 36 columns of 4 cubes. This is 36 × 4.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 36,
-      "as": "cube",
-      "top": "36",
-      "side": "4"
-     }
-    ],
-    [
-     "36 is 12 × 3. Cut it into 3 equal pieces. Each piece has 12 columns.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 36,
-      "as": "cube",
-      "cuts": [
-       12,
-       24
-      ],
-      "side": "4"
-     }
-    ],
-    [
-     "Move the pieces under each other. There are 12 columns. Each column has 3 groups of 4.",
-     {
-      "k": "arr",
-      "r": 12,
-      "c": 12,
-      "as": "cube",
-      "rcuts": [
-       4,
-       8
-      ],
-      "top": "12",
-      "side": "3 × 4"
-     }
-    ],
-    [
-     "No cube is lost. Count 12 columns of 12. How many cubes?",
-     {
-      "+": 1
-     }
-    ]
+    ["Make 36 columns of 4 cubes. This is 36 × 4.", {"k": "arr", "r": 4, "c": 36, "as": "cube", "top": "36", "side": "4"}],
+    ["36 is 12 × 3. Cut it into 3 equal pieces. Each piece has 12 columns.", {"k": "arr", "r": 4, "c": 36, "as": "cube", "cuts": [12, 24], "side": "4"}],
+    ["Move the pieces under each other. There are 12 columns. Each column has 3 groups of 4.", {"k": "arr", "r": 12, "c": 12, "as": "cube", "rcuts": [4, 8], "top": "12", "side": "3 × 4"}],
+    ["No cube is lost. Count 12 columns of 12. How many cubes?", {"+": 1}]
    ],
    "see": [
-    [
-     "Draw 36 equal parts. Each small part is 4.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "36 × 4",
-        "n": [
-         36,
-         4,
-         "",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "4"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "36 is 12 × 3. Put 3 groups together. Each brace is 3 × 4 = 12.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "36 × 4",
-        "n": [
-         36,
-         4,
-         "",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "12"
-         ],
-         [
-          3,
-          5,
-          "12"
-         ],
-         [
-          6,
-          8,
-          "12"
-         ],
-         [
-          9,
-          11,
-          "12"
-         ],
-         [
-          12,
-          14,
-          "12"
-         ],
-         [
-          15,
-          17,
-          "12"
-         ],
-         [
-          18,
-          20,
-          "12"
-         ],
-         [
-          21,
-          23,
-          "12"
-         ],
-         [
-          24,
-          26,
-          "12"
-         ],
-         [
-          27,
-          29,
-          "12"
-         ],
-         [
-          30,
-          32,
-          "12"
-         ],
-         [
-          33,
-          35,
-          "12"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now there are 12 groups of 12. The bar is the same length.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "12 × 3 × 4",
-        "n": [
-         12,
-         12,
-         "12",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So fill the gaps. Find how much 12 groups of 12 are.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "?",
-         "n": [
-          12,
-          12,
-          "12",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "36 × 4 = 12 × ?",
-        "36 × 4 = ?"
-       ],
-       "size": 30
-      }
-     ]
-    ]
+    ["Draw 36 equal parts. Each small part is 4.", {"k": "bar", "rows": [{"top": "36 × 4", "n": [36, 4, "", "o"], "under": [[0, 0, "4"]]}]}],
+    ["36 is 12 × 3. Put 3 groups together. Each brace is 3 × 4 = 12.", {"k": "bar", "rows": [{"top": "36 × 4", "n": [36, 4, "", "o"], "under": [[0, 2, "12"], [3, 5, "12"], [6, 8, "12"], [9, 11, "12"], [12, 14, "12"], [15, 17, "12"], [18, 20, "12"], [21, 23, "12"], [24, 26, "12"], [27, 29, "12"], [30, 32, "12"], [33, 35, "12"]]}]}],
+    ["Now there are 12 groups of 12. The bar is the same length.", {"k": "bar", "rows": [{"top": "12 × 3 × 4", "n": [12, 12, "12", "o"]}]}],
+    ["So fill the gaps. Find how much 12 groups of 12 are.", [{"k": "bar", "rows": [{"top": "?", "n": [12, 12, "12", "o"]}]}, {"k": "eq", "rows": ["36 × 4 = 12 × ?", "36 × 4 = ?"], "size": 30}]]
    ]
   }
  },
@@ -1270,131 +383,15 @@
   "pic": {
    "fp": "d7wwvz",
    "make": [
-    [
-     "Make 1 group of 37: 3 tens and 7 ones.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "T": 3,
-        "O": 7
-       }
-      ]
-     }
-    ],
-    [
-     "Make 100 groups of 37. Each counter moves 2 places to the left. That is 3,700.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 7
-       }
-      ]
-     }
-    ],
-    [
-     "99 groups is 1 group less. Put 1 group beside it. This is what we must take away.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 7
-       },
-       {
-        "T": 3,
-        "O": 7
-       }
-      ]
-     }
-    ]
+    ["Make 1 group of 37: 3 tens and 7 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 3, "O": 7}]}],
+    ["Make 100 groups of 37. Each counter moves 2 places to the left. That is 3,700.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 7}]}],
+    ["99 groups is 1 group less. Put 1 group beside it. This is what we must take away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 7}, {"T": 3, "O": 7}]}]
    ],
    "see": [
-    [
-     "Draw 100 groups of 37. 37 × 100 = 3,700.",
-     {
-      "k": "area",
-      "w": [
-       100
-      ],
-      "h": [
-       37
-      ],
-      "cells": [
-       [
-        "3,700"
-       ]
-      ]
-     }
-    ],
-    [
-     "We want only 99 groups. Cut off 1 group.",
-     {
-      "k": "area",
-      "w": [
-       99,
-       1
-      ],
-      "h": [
-       37
-      ],
-      "cells": [
-       [
-        "37 × 99",
-        "?"
-       ]
-      ],
-      "hi": [
-       [
-        0,
-        1
-       ]
-      ]
-     }
-    ],
-    [
-     "The strip is 1 wide and 37 tall. How much is it?",
-     {
-      "k": "area",
-      "w": [
-       99,
-       1
-      ],
-      "h": [
-       37
-      ],
-      "cells": [
-       [
-        "37 × 99",
-        "37 × 1"
-       ]
-      ],
-      "hi": [
-       [
-        0,
-        1
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the card that starts with all 100 groups and takes away 1 group.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 3,700 − 99",
-       "b) 3,700 − 37",
-       "c) 3,700 + 37",
-       "d) 37 + 99"
-      ],
-      "w": 2
-     }
-    ]
+    ["Draw 100 groups of 37. 37 × 100 = 3,700.", {"k": "area", "w": [100], "h": [37], "cells": [["3,700"]]}],
+    ["We want only 99 groups. Cut off 1 group.", {"k": "area", "w": [99, 1], "h": [37], "cells": [["37 × 99", "?"]], "hi": [[0, 1]]}],
+    ["The strip is 1 wide and 37 tall. How much is it?", {"k": "area", "w": [99, 1], "h": [37], "cells": [["37 × 99", "37 × 1"]], "hi": [[0, 1]]}],
+    ["So circle the card that starts with all 100 groups and takes away 1 group.", {"k": "cards", "items": ["a) 3,700 − 99", "b) 3,700 − 37", "c) 3,700 + 37", "d) 37 + 99"], "w": 2}]
    ]
   }
  },
@@ -1416,144 +413,16 @@
   "pic": {
    "fp": "1hst03u",
    "make": [
-    [
-     "QR 1,999 is nearly QR 2,000. Put down 4 notes of QR 500 for 1 laptop.",
-     {
-      "k": "money",
-      "items": [
-       "QR 500",
-       "QR 500",
-       "QR 500",
-       "QR 500"
-      ]
-     }
-    ],
-    [
-     "Do this for 3 laptops. That is QR 6,000.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 1,
-      "as": "txt",
-      "t": "QR 2,000",
-      "names": "1 laptop"
-     }
-    ],
-    [
-     "Each laptop costs QR 1 less than QR 2,000. Get QR 1 back for each laptop.",
-     {
-      "k": "money",
-      "items": [
-       "QR 1",
-       "QR 1",
-       "QR 1"
-      ]
-     }
-    ],
-    [
-     "Each pile is now QR 1 less. How much are the 3 piles together?",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 1,
-      "as": "txt",
-      "t": "QR 2,000",
-      "names": "less QR 1"
-     }
-    ]
+    ["QR 1,999 is nearly QR 2,000. Put down 4 notes of QR 500 for 1 laptop.", {"k": "money", "items": ["QR 500", "QR 500", "QR 500", "QR 500"]}],
+    ["Do this for 3 laptops. That is QR 6,000.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "QR 2,000", "names": "1 laptop"}],
+    ["Each laptop costs QR 1 less than QR 2,000. Get QR 1 back for each laptop.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1"]}],
+    ["Each pile is now QR 1 less. How much are the 3 piles together?", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "QR 2,000", "names": "less QR 1"}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR 1,999 and 3 laptops.",
-     {
-      "k": "story",
-      "nums": [
-       "QR 1,999",
-       "3 laptops"
-      ],
-      "q": "What is the total cost?"
-     }
-    ],
-    [
-     "1,999 is 1 less than 2,000. Use 2,000. It is easy.",
-     {
-      "k": "line",
-      "lo": 1990,
-      "hi": 2000,
-      "step": 1,
-      "lab": [
-       1990,
-       1995,
-       2000
-      ],
-      "pts": [
-       [
-        1999,
-        "1,999",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "3 laptops at QR 2,000 are QR 6,000. That is QR 1 too much for each laptop.",
-     {
-      "k": "area",
-      "w": [
-       1999,
-       1
-      ],
-      "h": [
-       3
-      ],
-      "cells": [
-       [
-        "3 × 1,999",
-        "3 × 1"
-       ]
-      ],
-      "hi": [
-       [
-        0,
-        1
-       ]
-      ]
-     }
-    ],
-    [
-     "So jump back 3 from 6,000 and write the total cost.",
-     {
-      "k": "line",
-      "lo": 5990,
-      "hi": 6000,
-      "step": 1,
-      "lab": [
-       5990,
-       5995,
-       6000
-      ],
-      "ask": [
-       5997
-      ],
-      "jumps": [
-       [
-        6000,
-        5999,
-        "− 1"
-       ],
-       [
-        5999,
-        5998,
-        "− 1"
-       ],
-       [
-        5998,
-        5997,
-        "− 1"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle QR 1,999 and 3 laptops.", {"k": "story", "nums": ["QR 1,999", "3 laptops"], "q": "What is the total cost?"}],
+    ["1,999 is 1 less than 2,000. Use 2,000. It is easy.", {"k": "line", "lo": 1990, "hi": 2000, "step": 1, "lab": [1990, 1995, 2000], "pts": [[1999, "1,999", "r"]]}],
+    ["3 laptops at QR 2,000 are QR 6,000. That is QR 1 too much for each laptop.", {"k": "area", "w": [1999, 1], "h": [3], "cells": [["3 × 1,999", "3 × 1"]], "hi": [[0, 1]]}],
+    ["So jump back 3 from 6,000 and write the total cost.", {"k": "line", "lo": 5990, "hi": 6000, "step": 1, "lab": [5990, 5995, 6000], "ask": [5997], "jumps": [[6000, 5999, "− 1"], [5999, 5998, "− 1"], [5998, 5997, "− 1"]]}]
    ]
   }
  },
@@ -1575,168 +444,87 @@
   "pic": {
    "fp": "1vxdr9j",
    "make": [
-    [
-     "Take 4 cards of 25. Count them: 25, 50, 75, 100.",
-     {
-      "k": "cards",
-      "items": [
-       "25",
-       "25",
-       "25",
-       "25"
-      ]
-     }
-    ],
-    [
-     "We need 32 cards of 25. Make piles of 4 cards. There are 8 piles.",
-     {
-      "k": "grp",
-      "n": 8,
-      "each": 1,
-      "as": "txt",
-      "t": "4 × 25"
-     }
-    ],
-    [
-     "Each pile is 100. Count the piles in 100s.",
-     {
-      "k": "grp",
-      "n": 8,
-      "each": 1,
-      "as": "txt",
-      "t": "100"
-     }
-    ]
+    ["Take 4 cards of 25. Count them: 25, 50, 75, 100.", {"k": "cards", "items": ["25", "25", "25", "25"]}],
+    ["We need 32 cards of 25. Make piles of 4 cards. There are 8 piles.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "4 × 25"}],
+    ["Each pile is 100. Count the piles in 100s.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100"}]
    ],
    "see": [
-    [
-     "Draw 32 equal parts. Each small part is 25.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "32 × 25",
-        "n": [
-         32,
-         25,
-         "",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "25"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put 4 groups together. 25, 50, 75, 100. Each brace is 100.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "32 × 25",
-        "n": [
-         32,
-         25,
-         "",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "100"
-         ],
-         [
-          4,
-          7,
-          "100"
-         ],
-         [
-          8,
-          11,
-          "100"
-         ],
-         [
-          12,
-          15,
-          "100"
-         ],
-         [
-          16,
-          19,
-          "100"
-         ],
-         [
-          20,
-          23,
-          "100"
-         ],
-         [
-          24,
-          27,
-          "100"
-         ],
-         [
-          28,
-          31,
-          "100"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "32 groups make 8 braces. The same bar is 8 groups of 100.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8 × 100",
-        "n": [
-         8,
-         100,
-         "100",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So fill the gaps. How many groups of 25 make each 100?",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "?",
-         "n": [
-          8,
-          100,
-          "100",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "32 = 8 × ?",
-        "? × 25 = 100",
-        "32 × 25 = ?"
-       ],
-       "size": 30
-      }
-     ]
-    ]
+    ["Draw 32 equal parts. Each small part is 25.", {"k": "bar", "rows": [{"top": "32 × 25", "n": [32, 25, "", "o"], "under": [[0, 0, "25"]]}]}],
+    ["Put 4 groups together. 25, 50, 75, 100. Each brace is 100.", {"k": "bar", "rows": [{"top": "32 × 25", "n": [32, 25, "", "o"], "under": [[0, 3, "100"], [4, 7, "100"], [8, 11, "100"], [12, 15, "100"], [16, 19, "100"], [20, 23, "100"], [24, 27, "100"], [28, 31, "100"]]}]}],
+    ["32 groups make 8 braces. The same bar is 8 groups of 100.", {"k": "bar", "rows": [{"top": "8 × 100", "n": [8, 100, "100", "o"]}]}],
+    ["So fill the gaps. How many groups of 25 make each 100?", [{"k": "bar", "rows": [{"top": "?", "n": [8, 100, "100", "o"]}]}, {"k": "eq", "rows": ["32 = 8 × ?", "? × 25 = 100", "32 × 25 = ?"], "size": 30}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 63 × 99.",
+  "steps": [
+   "63 × 100 = 6,300.",
+   "99 is 1 less than 100.",
+   "Take away 1 group of 63.",
+   "So 6,300 − 63 = 6,237. 63 × 99 = 6,237."
+  ],
+  "why": "99 groups of 63 is 1 group less than 100 groups of 63.",
+  "say": [
+   "100 groups of 63.",
+   "Take away 1 group of 63.",
+   "Now there are 99 groups."
+  ],
+  "answer": "63 × 100 = 6,300 and 6,300 − 63 = 6,237, so 63 × 99 = 6,237.",
+  "pic": {
+   "fp": "1d5imi4",
+   "make": [
+    ["Make 63 with counters: 6 tens and 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 3}]}],
+    ["Make 100 groups of 63. Each digit moves 2 places left. 63 × 100 = ?", {"k": "pv", "cols": "Th H T O", "rows": ["63", ""], "hl": ["Th", "H"]}],
+    ["63 × 100 = 6,300. That is 100 groups of 63. We want only 99 groups. How many groups too many?", {"k": "pv", "cols": "Th H T O", "rows": ["63", "6,300"], "move": [0, 1]}],
+    ["1 group too many. Take 1 group of 63 away from 6,300.", {"k": "col", "op": "−", "rows": ["6,300", "63"], "ans": "?"}]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 63 × 100: 100 groups of 63.", {"k": "own", "marks": [["ring", 205, 5, 150, 38]]}],
+    ["The blue part is 63 × 99. What is the red part?", {"k": "own", "marks": [["ring", 434, 56, 72, 102]]}],
+    ["The red part is 1 group of 63. Now the whole bar: 63 × 100 = ?", {"k": "own", "marks": [["fill", 150, 6, 260, 34, "w"], ["t", 280, 24, "63 × 100 = ?", "r", 26], ["ring", 434, 180, 72, 34]], "crop": [0, 0, 530, 218]}],
+    ["63 × 100 = 6,300. The blue part is the whole bar without 1 group of 63.", {"k": "own", "marks": [["fill", 150, 6, 260, 34, "w"], ["t", 280, 24, "63 × 100 = 6,300", "b", 26], ["t", 250, 108, "?", "r", 40]], "crop": [0, 0, 530, 218]}],
+    ["So take 63 away from 6,300. Write 63 × 99.", [{"k": "own", "marks": [["fill", 150, 6, 260, 34, "w"], ["t", 280, 24, "63 × 100 = 6,300", "b", 26], ["t", 250, 108, "?", "r", 40]], "crop": [0, 0, 530, 218], "h": 170}, {"k": "col", "op": "−", "rows": ["6,300", "63"], "ans": "?"}]]
+   ],
+   "w": [
+    3,
+    3,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 514 × 21.",
+  "steps": [
+   "21 = 10 + 10 + 1.",
+   "514 × 10 = 5,140.",
+   "5,140 + 5,140 = 10,280. This is 20 groups.",
+   "1 more group is 514.",
+   "So 10,280 + 514 = 10,794. 514 × 21 = 10,794."
+  ],
+  "why": "Split 21 into easy numbers. Multiply each part, then add.",
+  "say": [
+   "10 groups, 10 groups, 1 group.",
+   "10 groups of 514 is 5,140.",
+   "Add the 3 parts."
+  ],
+  "answer": "514 × 10 = 5,140. 5,140 + 5,140 + 514 = 10,794.",
+  "pic": {
+   "fp": "1kd2ajb",
+   "make": [
+    ["Make 514 with counters: 5 hundreds, 1 ten, 4 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5, "T": 1, "O": 4}]}],
+    ["Make 10 groups of 514. Each digit moves 1 place left. 514 × 10 = ?", {"k": "pv", "cols": "Th H T O", "rows": ["514", ""], "hl": ["Th", "H", "T"]}],
+    ["514 × 10 = 5,140. We need 21 groups. Take 2 cards of 10 groups and 1 card of 1 group.", {"k": "cards", "items": [["5,140", "10 groups"], ["5,140", "10 groups"], ["514", "1 group"]], "w": 3}],
+    ["10 + 10 + 1 = 21 groups. Add the 3 cards.", [{"k": "cards", "items": [["5,140", "10 groups"], ["5,140", "10 groups"], ["514", "1 group"]], "w": 3}, {"k": "eq", "rows": ["5,140 + 5,140 + 514 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the bar model. 21 groups of 514 are split into 10, 10 and 1.", {"k": "own", "marks": []}],
+    ["Start with the first part. Each digit moves 1 place left. 514 × 10 = ?", [{"k": "own", "marks": [["path", "M88.7,49.4 H310.3 V139.4 H88.7 Z", "r"], ["t", 199.5, 94, "?", "r", 30]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["514", ""], "hl": ["Th", "H", "T"]}]],
+    ["514 × 10 = 5,140. The second part is the same. The last part is 1 group of 514.", [{"k": "own", "marks": [["t", 199.5, 94, "5,140", "b", 30], ["t", 421.1, 94, "5,140", "b", 30]], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["514", "5,140"], "move": [0, 1]}]],
+    ["Add the 2 big parts first. 5,140 + 5,140 = ?", [{"k": "own", "marks": [["t", 199.5, 94, "5,140", "b", 30], ["t", 421.1, 94, "5,140", "b", 30], ["path", "M88.7,49.4 H531.8 V139.4 H88.7 Z", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["5,140", "5,140"], "ans": "?"}]],
+    ["5,140 + 5,140 = 10,280. The last part, 514, is still to add.", [{"k": "own", "marks": [["t", 199.5, 94, "5,140", "b", 30], ["t", 421.1, 94, "5,140", "b", 30], ["path", "M531.8,49.4 H554 V139.4 H531.8 Z", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["5,140", "5,140"], "ans": "10,280"}]],
+    ["So add 514 to 10,280. Write 514 × 21.", [{"k": "own", "marks": [["t", 199.5, 94, "5,140", "b", 30], ["t", 421.1, 94, "5,140", "b", 30], ["path", "M531.8,49.4 H554 V139.4 H531.8 Z", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["10,280", "514"], "ans": "?"}]]
    ]
   }
  }

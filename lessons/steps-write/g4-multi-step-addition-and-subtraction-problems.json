@@ -92,52 +92,9 @@
   "pic": {
    "fp": "1hystol",
    "see": [
-    [
-     "Draw a bar with 3 equal parts. Shade 2 parts. This is 2/3.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        2,
-        3,
-        "2/3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut each third into 2 equal parts. Now the bar has 6 parts: sixths.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        2,
-        3,
-        "2/3",
-        "o",
-        2
-       ]
-      ]
-     }
-    ],
-    [
-     "So count the shaded sixths. Write the number.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        2,
-        3,
-        "2/3"
-       ],
-       [
-        4,
-        6,
-        "?/6"
-       ]
-      ]
-     }
-    ]
+    ["Draw a bar with 3 equal parts. Shade 2 parts. This is 2/3.", {"k": "frac", "items": [[2, 3, "2/3"]]}],
+    ["Cut each third into 2 equal parts. Now the bar has 6 parts: sixths.", {"k": "frac", "items": [[2, 3, "2/3", "o", 2]]}],
+    ["So count the shaded sixths. Write the number.", {"k": "frac", "items": [[2, 3, "2/3"], [4, 6, "?/6"]]}]
    ]
   }
  },
@@ -159,188 +116,493 @@
   "pic": {
    "fp": "d8dxwl",
    "make": [
-    [
-     "Cut a paper strip for the total, 4,600.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          4600,
-          "4,600",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Mark 1,900 on it. Cut there. The other piece is the other number: 2,700.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1900,
-          "1,900",
-          "o"
-         ],
-         [
-          2700,
-          "2,700",
-          "g"
-         ]
-        ],
-        "top": "4,600"
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 2 pieces under each other. How much longer is one piece?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2700,
-          "2,700",
-          "g"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1900,
-          "1,900",
-          "o"
-         ],
-         [
-          800,
-          "?",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip for the total, 4,600.", {"k": "bar", "rows": [{"parts": [[4600, "4,600", "w"]]}]}],
+    ["Mark 1,900 on it. Cut there. The other piece is the other number: 2,700.", {"k": "bar", "rows": [{"parts": [[1900, "1,900", "o"], [2700, "2,700", "g"]], "top": "4,600"}]}],
+    ["Put the 2 pieces under each other. How much longer is one piece?", {"k": "bar", "rows": [{"parts": [[2700, "2,700", "g"]]}, {"parts": [[1900, "1,900", "o"], [800, "?", "w", "d"]]}]}]
    ],
    "see": [
-    [
-     "Draw the total as a bar. One part is 1,900.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1900,
-          "1,900",
-          "o"
-         ],
-         [
-          2700,
-          "?",
-          "g"
-         ]
-        ],
-        "top": "4,600"
-       }
-      ]
-     }
-    ],
-    [
-     "Find the other part. 4,600 − 1,900 = 2,700.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1900,
-          "1,900",
-          "o"
-         ],
-         [
-          2700,
-          "2,700",
-          "g"
-         ]
-        ],
-        "top": "4,600"
-       }
-      ]
-     }
-    ],
-    [
-     "Difference means how far apart. Draw the 2 numbers from the same start.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2700,
-          "2,700",
-          "g"
-         ]
-        ],
-        "lab": "other"
-       },
-       {
-        "parts": [
-         [
-          1900,
-          "1,900",
-          "o"
-         ]
-        ],
-        "lab": "one"
-       }
-      ]
-     }
-    ],
-    [
-     "So find the gap: 2,700 − 1,900. Write the 2 answers.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2700,
-          "2,700",
-          "g"
-         ]
-        ],
-        "lab": "other"
-       },
-       {
-        "parts": [
-         [
-          1900,
-          "1,900",
-          "o"
-         ],
-         [
-          800,
-          "?",
-          "w",
-          "d"
-         ]
-        ],
-        "lab": "one"
-       }
-      ]
-     }
-    ]
+    ["Draw the total as a bar. One part is 1,900.", {"k": "bar", "rows": [{"parts": [[1900, "1,900", "o"], [2700, "?", "g"]], "top": "4,600"}]}],
+    ["Find the other part. 4,600 − 1,900 = 2,700.", {"k": "bar", "rows": [{"parts": [[1900, "1,900", "o"], [2700, "2,700", "g"]], "top": "4,600"}]}],
+    ["Difference means how far apart. Draw the 2 numbers from the same start.", {"k": "bar", "rows": [{"parts": [[2700, "2,700", "g"]], "lab": "other"}, {"parts": [[1900, "1,900", "o"]], "lab": "one"}]}],
+    ["So find the gap: 2,700 − 1,900. Write the 2 answers.", {"k": "bar", "rows": [{"parts": [[2700, "2,700", "g"]], "lab": "other"}, {"parts": [[1900, "1,900", "o"], [800, "?", "w", "d"]], "lab": "one"}]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: 7,114 − 2,009.",
+  "steps": [
+   "Ones: exchange 1 ten for 10 ones. 14 − 9 = 5.",
+   "Tens: 0 − 0 = 0.",
+   "Hundreds: 1 − 0 = 1.",
+   "Thousands: 7 − 2 = 5.",
+   "So 7,114 − 2,009 = 5,105."
+  ],
+  "why": "When there are not enough ones, 1 ten makes 10 ones.",
+  "say": [
+   "Exchange 1 ten.",
+   "14 take away 9 is 5.",
+   "The answer is 5,105."
+  ],
+  "answer": "7,114 − 2,009 = 5,105.",
+  "pic": {
+   "fp": "v6947l",
+   "see": [
+    ["Read the problem. We take 2,009 away from 7,114.", {"k": "own", "marks": []}],
+    ["Start with the ones: 4 − 9. Are there enough ones?", {"k": "col", "op": "−", "rows": ["7,114", "2,009"], "ans": "____", "heads": true, "hi": [0]}],
+    ["No. Exchange 1 ten for 10 ones. Now there are 14 ones. 14 − 9 = ?", {"k": "col", "op": "−", "rows": ["7,114", "2,009"], "ans": "___?", "heads": true, "hi": [0], "ex": {"1": "0", "0": "14"}}],
+    ["14 − 9 = 5. Write 5 in the ones. Now look at the tens.", {"k": "col", "op": "−", "rows": ["7,114", "2,009"], "ans": "___5", "heads": true, "hi": [1], "ex": {"1": "0", "0": "14"}}],
+    ["So subtract the tens, the hundreds and the thousands. Write the number.", {"k": "col", "op": "−", "rows": ["7,114", "2,009"], "ans": "___5", "heads": true, "hi": [1, 2, 3], "ex": {"1": "0", "0": "14"}}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the whole.",
+  "steps": [
+   "The 2 parts are 150 and 130. Add the parts.",
+   "Hundreds: 100 + 100 = 200.",
+   "Tens: 50 + 30 = 80.",
+   "So 200 + 80 = 280. The whole is 280."
+  ],
+  "why": "When we know the 2 parts, we add to find the whole.",
+  "say": [
+   "Part and part make the whole.",
+   "150 and 130.",
+   "The whole is 280."
+  ],
+  "answer": "The whole is 280.",
+  "pic": {
+   "fp": "121jmwy",
+   "see": [
+    ["Read the 2 parts: 150 and 130.", {"k": "own", "marks": []}],
+    ["Put the 2 parts in one bar. The whole is all of the bar.", {"k": "bar", "rows": [{"parts": [[150, "150", "b"], [130, "130", "g"]], "top": "?"}]}],
+    ["Cut each part into hundreds and tens. 100 + 100 = ?", {"k": "bar", "rows": [{"lab": "parts", "parts": [[150, "150", "b"], [130, "130", "g"]], "top": "?"}, {"lab": "cut", "parts": [[100, "100", "b"], [50, "50", "w"], [100, "100", "g"], [30, "30", "w"]]}]}],
+    ["The hundreds make 200. Now the tens: 50 + 30 = ?", {"k": "bar", "rows": [{"lab": "parts", "parts": [[150, "150", "b"], [130, "130", "g"]], "top": "?"}, {"lab": "cut", "parts": [[200, "200", "n"], [50, "50", "b"], [30, "30", "g"]]}]}],
+    ["So put 200 and 80 together. Write the whole.", {"k": "bar", "rows": [{"lab": "parts", "parts": [[150, "150", "b"], [130, "130", "g"]], "top": "?"}, {"lab": "cut", "parts": [[200, "200", "n"], [80, "80", "y"]]}]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many pages Eman reads altogether.",
+  "steps": [
+   "Find Tuesday first. It is 6 more than 38.",
+   "38 + 6 = 44. Tuesday is 44 pages.",
+   "Now add both days.",
+   "So 38 + 44 = 82. Eman reads 82 pages altogether."
+  ],
+  "why": "Tuesday is hidden. We need it before we can find the total.",
+  "say": [
+   "First I find Tuesday: 44.",
+   "Then I add both days.",
+   "The total is 82."
+  ],
+  "answer": "Tuesday is 44 pages. Altogether Eman reads 82 pages.",
+  "pic": {
+   "fp": "w1qpi4",
+   "make": [
+    ["Cut a paper strip for Monday: 38 pages. Cut the same strip for Tuesday.", {"k": "bar", "rows": [{"lab": "Monday", "parts": [[38, "38", "b"]]}, {"lab": "Tuesday", "parts": [[38, "38", "g"]]}]}],
+    ["Tuesday is 6 pages more. Add a strip of 6. 38 + 6 = ?", {"k": "bar", "rows": [{"lab": "Monday", "parts": [[38, "38", "b"]]}, {"lab": "Tuesday", "parts": [[38, "38", "g"], [6, "6", "y"]], "under": [[0, 1, "?"]]}]}],
+    ["38 + 6 = 44. Tuesday is 44 pages.", {"k": "bar", "rows": [{"lab": "Monday", "parts": [[38, "38", "b"]]}, {"lab": "Tuesday", "parts": [[38, "38", "g"], [6, "6", "y"]], "under": [[0, 1, "44"]]}]}],
+    ["Put all the strips in 1 line. How long is the line?", {"k": "bar", "rows": [{"parts": [[38, "38", "b"], [44, "44", "g"]], "top": "?"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 38 pages and 6 pages more.", {"k": "own", "marks": []}],
+    ["Look at Tuesday. It is 38 and 6 more. 38 + 6 = ?", {"k": "own", "marks": [["path", "M120,70 L472,70 L472,120 L120,120 Z", "r"]]}],
+    ["38 + 6 = 44. Eman reads 44 pages on Tuesday.", {"k": "own", "marks": [["fill", 121.5, 71.5, 349, 47, "w"], ["fill", 121.5, 71.5, 349, 47, "g"], ["t", 296, 95, "44", "b", 30], ["path", "M120,70 L472,70 L472,120 L120,120 Z", "r"]]}],
+    ["Altogether means Monday and Tuesday. Point to the ? for both days.", {"k": "own", "marks": [["fill", 121.5, 71.5, 349, 47, "w"], ["fill", 121.5, 71.5, 349, 47, "g"], ["t", 296, 95, "44", "b", 30], ["ring", 506, 46, 32, 38]]}],
+    ["So add the 2 bars. Write how many pages altogether.", [{"k": "own", "marks": [["fill", 121.5, 71.5, 349, 47, "w"], ["fill", 121.5, 71.5, 349, 47, "g"], ["t", 296, 95, "44", "b", 30]], "h": 170}, {"k": "eq", "rows": ["38 + 44 = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many people visit on both days.",
+  "steps": [
+   "Find Tuesday first. It is 304 fewer than 652.",
+   "652 − 304 = 348. Tuesday is 348 people.",
+   "Now add both days.",
+   "So 652 + 348 = 1,000. 1,000 people visit on both days."
+  ],
+  "why": "Tuesday is hidden. We need it before we can find the total.",
+  "say": [
+   "Tuesday is 304 fewer.",
+   "Tuesday is 348.",
+   "Both days is 1,000."
+  ],
+  "answer": "Tuesday is 348 people. Both days is 1,000 people.",
+  "pic": {
+   "fp": "1uhbee0",
+   "make": [
+    ["Cut a paper strip for Monday. Write 652 on it.", {"k": "bar", "rows": [{"lab": "Monday", "parts": [[652, "652", "b"]]}]}],
+    ["Cut the same strip for Tuesday. Fold off 304, because 304 fewer people come. What is left?", {"k": "bar", "rows": [{"lab": "Monday", "parts": [[652, "652", "b"]]}, {"lab": "Tuesday", "parts": [[348, "?", "g"], [304, "304", "w", "x"]]}]}],
+    ["652 − 304 = 348. Write 348 on the Tuesday strip.", {"k": "bar", "rows": [{"lab": "Monday", "parts": [[652, "652", "b"]]}, {"lab": "Tuesday", "parts": [[348, "348", "g"], [304, "304", "w", "x"]]}]}],
+    ["Put the 2 strips in 1 line. How many people is this?", {"k": "bar", "rows": [{"parts": [[652, "652", "b"], [348, "348", "g"]], "top": "?"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 652 and 304 fewer.", {"k": "own", "marks": []}],
+    ["Fewer means less. The Tuesday bar is shorter by 304.", {"k": "own", "marks": [["path", "M335.8,70 L524.3,70 L524.3,120 L335.8,120 Z", "r"]]}],
+    ["Find Tuesday. 652 − 304 = ?", {"k": "own", "marks": [["path", "M120,70 L335.8,70 L335.8,120 L120,120 Z", "r"]]}],
+    ["652 − 304 = 348. On Tuesday 348 people visit.", {"k": "own", "marks": [["fill", 121.5, 71.5, 212.8, 47, "w"], ["fill", 121.5, 71.5, 212.8, 47, "g"], ["t", 227.9, 95.0, "348", "b", 30], ["path", "M120,70 L335.8,70 L335.8,120 L120,120 Z", "r"]]}],
+    ["Both days means Monday and Tuesday. Point to the 2 bars.", {"k": "own", "marks": [["fill", 121.5, 71.5, 212.8, 47, "w"], ["fill", 121.5, 71.5, 212.8, 47, "g"], ["t", 227.9, 95.0, "348", "b", 30], ["path", "M120,6 L524.2,6 L524.2,56 L120,56 Z", "r"], ["path", "M120,70 L335.8,70 L335.8,120 L120,120 Z", "r"]]}],
+    ["So add the 2 bars. Write how many people on both days.", [{"k": "own", "marks": [["fill", 121.5, 71.5, 212.8, 47, "w"], ["fill", 121.5, 71.5, 212.8, 47, "g"], ["t", 227.9, 95.0, "348", "b", 30]], "h": 170}, {"k": "eq", "rows": ["652 + 348 = ?"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: is Faisal correct?",
+  "steps": [
+   "2,009 is how many fewer. It is not the children.",
+   "7,114 − 2,009 = 5,105. There are 5,105 children.",
+   "Faisal added 7,114 and 2,009. This is the wrong sum.",
+   "So 7,114 + 5,105 = 12,219, not 9,123. Circle No."
+  ],
+  "why": "First find the children. Then add the adults and the children.",
+  "say": [
+   "2,009 is the gap.",
+   "There are 5,105 children.",
+   "All the people: 12,219."
+  ],
+  "answer": "No. There are 5,105 children and 12,219 people in all. Faisal added the 2 numbers in the story.",
+  "pic": {
+   "fp": "1ychwv2",
+   "make": [
+    ["Cut a paper strip for the adults. Write 7,114 on it.", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[7114, "7,114", "b"]]}]}],
+    ["Cut the children strip shorter by 2,009. How many children? 7,114 − 2,009 = ?", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[7114, "7,114", "b"]]}, {"lab": "Children", "parts": [[5105, "?", "g"], [2009, "2,009", "w", "d"]]}]}],
+    ["7,114 − 2,009 = 5,105. Write 5,105 on the children strip.", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[7114, "7,114", "b"]]}, {"lab": "Children", "parts": [[5105, "5,105", "g"], [2009, "2,009", "w", "d"]]}]}],
+    ["Put the 2 strips in 1 line. Put Faisal's number under it. Is Faisal's strip the same?", {"k": "bar", "rows": [{"lab": "All", "parts": [[7114, "7,114", "b"], [5105, "5,105", "g"]], "top": "?"}, {"lab": "Faisal", "parts": [[9123, "9,123", "o"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 7,114 and 2,009 fewer.", {"k": "own", "marks": []}],
+    ["Look at 2,009. It is the gap. It is not the number of children.", {"k": "own", "marks": [["path", "M487.4,70 L628.0,70 L628.0,120 L487.4,120 Z", "r"]]}],
+    ["Find the children. 7,114 − 2,009 = ?", {"k": "own", "marks": [["path", "M130,70 L487.4,70 L487.4,120 L130,120 Z", "r"]]}],
+    ["7,114 − 2,009 = 5,105. There are 5,105 children.", {"k": "own", "marks": [["fill", 131.5, 71.5, 354.4, 47, "w"], ["fill", 131.5, 71.5, 354.4, 47, "g"], ["t", 308.7, 95.0, "5,105", "b", 30], ["path", "M130,70 L487.4,70 L487.4,120 L130,120 Z", "r"]]}],
+    ["Look at what Faisal did: 7,114 + 2,009. Did Faisal add the children?", [{"k": "own", "marks": [["fill", 131.5, 71.5, 354.4, 47, "w"], ["fill", 131.5, 71.5, 354.4, 47, "g"], ["t", 308.7, 95.0, "5,105", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "Faisal", "parts": [[7114, "7,114", "b"], [2009, "2,009", "w", "d"]], "top": "9,123"}]}]],
+    ["So add the adults and the children. Compare with 9,123. Circle Yes or No.", [{"k": "own", "marks": [["fill", 131.5, 71.5, 354.4, 47, "w"], ["fill", 131.5, 71.5, 354.4, 47, "g"], ["t", 308.7, 95.0, "5,105", "b", 30]], "h": 170}, {"k": "cards", "items": [["Yes", "all = 9,123"], ["No", "all is not 9,123"]], "w": 2}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the difference between the 2 numbers.",
+  "steps": [
+   "The total is 2,900. Take away the number we know.",
+   "2,900 − 800 = 2,100. The other number is 2,100.",
+   "Now compare 2,100 and 800.",
+   "So 2,100 − 800 = 1,300. The difference is 1,300."
+  ],
+  "why": "The other number is hidden. We need both numbers to find the difference.",
+  "say": [
+   "First I find the other number.",
+   "It is 2,100.",
+   "The difference is 1,300."
+  ],
+  "answer": "The other number is 2,100. The difference is 1,300.",
+  "pic": {
+   "fp": "1eme0n5",
+   "make": [
+    ["Cut a paper strip for the total, 2,900. Mark 800 on it. The rest is the other number.", {"k": "bar", "rows": [{"parts": [[800, "800", "b"], [2100, "?", "g"]], "top": "2,900"}]}],
+    ["Cut off the 800. How long is the rest? 2,900 − 800 = ?", {"k": "bar", "rows": [{"parts": [[800, "800", "b", "x"], [2100, "?", "g"]], "top": "2,900"}]}],
+    ["2,900 − 800 = 2,100. Write 2,100 on the rest.", {"k": "bar", "rows": [{"parts": [[800, "800", "b", "x"], [2100, "2,100", "g"]], "top": "2,900"}]}],
+    ["Put the 800 strip under the 2,100 strip. Look at the gap. How long is it?", {"k": "bar", "rows": [{"lab": "other", "parts": [[2100, "2,100", "g"]]}, {"lab": "one", "parts": [[800, "800", "b"], [1300, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Read the problem two times. Circle the total 2,900 and the number 800.", {"k": "own", "marks": []}],
+    ["The bar is the total. Find the other number. 2,900 − 800 = ?", {"k": "own", "marks": [["path", "M94,6 L325,6 L325,64 L94,64 Z", "r"]]}],
+    ["2,900 − 800 = 2,100. The other number is 2,100.", {"k": "own", "marks": [["fill", 95.5, 7.5, 228, 55, "w"], ["fill", 95.5, 7.5, 228, 55, "g"], ["t", 209.5, 35.0, "2,100", "b", 30], ["path", "M94,6 L325,6 L325,64 L94,64 Z", "r"]]}],
+    ["Difference means how much more. Put the 2 numbers one under the other.", [{"k": "own", "marks": [["fill", 95.5, 7.5, 228, 55, "w"], ["fill", 95.5, 7.5, 228, 55, "g"], ["t", 209.5, 35.0, "2,100", "b", 30]], "h": 120}, {"k": "bar", "rows": [{"lab": "other", "parts": [[2100, "2,100", "g"]]}, {"lab": "one", "parts": [[800, "800", "b"]]}]}]],
+    ["So find the gap between 2,100 and 800. Write the difference.", [{"k": "own", "marks": [["fill", 95.5, 7.5, 228, 55, "w"], ["fill", 95.5, 7.5, 228, 55, "g"], ["t", 209.5, 35.0, "2,100", "b", 30]], "h": 120}, {"k": "bar", "rows": [{"lab": "other", "parts": [[2100, "2,100", "g"]]}, {"lab": "one", "parts": [[800, "800", "b"], [1300, "?", "w", "d"]]}]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: can Mo buy the phone?",
+  "steps": [
+   "Add the money spent: 349 + 199 = 548.",
+   "Find the money left: 1,000 − 548 = 452.",
+   "The phone is QR 479.",
+   "So 452 is less than 479. Mo cannot buy the phone. Circle No."
+  ],
+  "why": "Mo can buy the phone only if the money left is QR 479 or more.",
+  "say": [
+   "Mo spends QR 548.",
+   "QR 452 is left.",
+   "It is not enough for the phone."
+  ],
+  "answer": "Mo spends QR 548 and has QR 452 left. No, Mo cannot buy the phone.",
+  "pic": {
+   "fp": "krxssk",
+   "make": [
+    ["Take QR 1,000 in play notes. Put the price cards on the table.", [{"k": "money", "items": ["QR 500", "QR 500"]}, {"k": "cards", "items": [["TV", "QR 349"], ["game", "QR 199"], ["phone", "QR 479"]]}]],
+    ["Mo buys the TV and the game. 349 + 199 = ?", [{"k": "money", "items": ["QR 500", "QR 500"]}, {"k": "cards", "items": [["TV", "QR 349"], ["game", "QR 199"], ["phone", "QR 479"]], "now": [0, 1]}]],
+    ["349 + 199 = 548. Exchange QR 500 for smaller notes. Now you can pay QR 548.", {"k": "money", "items": ["QR 200", "QR 200", "QR 50", "QR 1", "QR 1", "QR 500", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 1", "QR 1", "QR 1"]}],
+    ["Pay QR 548. Count the notes that are left. Is it enough for the phone?", [{"k": "money", "items": ["QR 200", "QR 200", "QR 50", "QR 1", "QR 1", "QR 500", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 1", "QR 1", "QR 1"], "x": 9}, {"k": "cards", "items": [["phone", "QR 479"]]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 1,000, QR 349, QR 199 and QR 479.", {"k": "own", "marks": []}],
+    ["The TV and the game are the spent money. 349 + 199 = ?", {"k": "own", "marks": [["path", "M6,6 L170.4,6 L170.4,64 L6,64 Z", "r"]]}],
+    ["349 + 199 = 548. Mo spends QR 548.", {"k": "own", "marks": [["fill", 7.5, 7.5, 161.5, 55, "w"], ["fill", 7.5, 7.5, 161.5, 55, "o"], ["t", 88, 35, "548", "b", 30], ["path", "M6,6 L170.4,6 L170.4,64 L6,64 Z", "r"]]}],
+    ["Now find the money left. 1,000 − 548 = ?", {"k": "own", "marks": [["fill", 7.5, 7.5, 161.5, 55, "w"], ["fill", 7.5, 7.5, 161.5, 55, "o"], ["t", 88, 35, "548", "b", 30], ["path", "M170.4,6 L306.0,6 L306.0,64 L170.4,64 Z", "r"]]}],
+    ["1,000 − 548 = 452. Mo has QR 452 left.", {"k": "own", "marks": [["fill", 7.5, 7.5, 161.5, 55, "w"], ["fill", 7.5, 7.5, 161.5, 55, "o"], ["t", 88, 35, "548", "b", 30], ["fill", 172, 7.5, 132, 55, "w"], ["fill", 172, 7.5, 132, 55, "y"], ["t", 238, 35, "452", "b", 30], ["path", "M170.4,6 L306.0,6 L306.0,64 L170.4,64 Z", "r"]]}],
+    ["So compare QR 452 with the phone, QR 479. Circle Yes or No.", [{"k": "own", "marks": [["fill", 7.5, 7.5, 161.5, 55, "w"], ["fill", 7.5, 7.5, 161.5, 55, "o"], ["t", 88, 35, "548", "b", 30], ["fill", 172, 7.5, 132, 55, "w"], ["fill", 172, 7.5, 132, 55, "y"], ["t", 238, 35, "452", "b", 30]], "h": 140}, {"k": "cards", "items": [["QR 452", "left"], ["QR 479", "phone"], ["Yes", "can buy"], ["No", "cannot buy"]]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many more adults than children.",
+  "steps": [
+   "Find the children first. Take the adults away from all the people.",
+   "15,600 − 9,050 = 6,550. There are 6,550 children.",
+   "Now compare adults and children.",
+   "So 9,050 − 6,550 = 2,500. There are 2,500 more adults."
+  ],
+  "why": "The number of children is hidden. We need it before we can compare.",
+  "say": [
+   "First I find the children.",
+   "Then I find the gap.",
+   "2,500 more adults."
+  ],
+  "answer": "There are 6,550 children. There are 2,500 more adults than children.",
+  "pic": {
+   "fp": "12tyf72",
+   "make": [
+    ["Cut a paper strip for all the people: 15,600. Mark the adults: 9,050.", {"k": "bar", "rows": [{"parts": [[9050, "9,050", "b"], [6550, "?", "g"]], "top": "15,600"}]}],
+    ["Cut the strip at the mark. The rest is the children. 15,600 − 9,050 = ?", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[9050, "9,050", "b"]]}, {"lab": "Children", "parts": [[6550, "?", "g"]]}]}],
+    ["15,600 − 9,050 = 6,550. Write 6,550 on the children strip.", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[9050, "9,050", "b"]]}, {"lab": "Children", "parts": [[6550, "6,550", "g"]]}]}],
+    ["The 2 strips start at the same place. How long is the gap?", {"k": "bar", "rows": [{"lab": "Adults", "parts": [[9050, "9,050", "b"]]}, {"lab": "Children", "parts": [[6550, "6,550", "g"], [2500, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 15,600 people and 9,050 adults.", {"k": "own", "marks": []}],
+    ["The 2 bars together are 15,600 people. The rest are children. 15,600 − 9,050 = ?", {"k": "own", "marks": [["path", "M120,76 L316.5,76 L316.5,132 L120,132 Z", "r"]]}],
+    ["15,600 − 9,050 = 6,550. There are 6,550 children.", {"k": "own", "marks": [["fill", 121.5, 77.5, 193.5, 53, "w"], ["fill", 121.5, 77.5, 193.5, 53, "g"], ["t", 218.25, 104.0, "6,550", "b", 30], ["path", "M120,76 L316.5,76 L316.5,132 L120,132 Z", "r"]]}],
+    ["How many more adults? Look at the gap between the 2 bars.", {"k": "own", "marks": [["fill", 121.5, 77.5, 193.5, 53, "w"], ["fill", 121.5, 77.5, 193.5, 53, "g"], ["t", 218.25, 104.0, "6,550", "b", 30], ["path", "M316.5,76 L391.5,76 L391.5,132 L316.5,132 Z", "r"], ["t", 354, 104, "?", "r", 28]]}],
+    ["So take 6,550 away from 9,050. Write how many more adults.", [{"k": "own", "marks": [["fill", 121.5, 77.5, 193.5, 53, "w"], ["fill", 121.5, 77.5, 193.5, 53, "g"], ["t", 218.25, 104.0, "6,550", "b", 30], ["path", "M316.5,76 L391.5,76 L391.5,132 L316.5,132 Z", "r"], ["t", 354, 104, "?", "r", 28]], "h": 170}, {"k": "eq", "rows": ["9,050 − 6,550 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: are there 600 boys and 640 girls?",
+  "steps": [
+   "Check Lulwa: 600 + 640 = 1,240. There are only 1,200 students.",
+   "Take off the extra 40: 1,200 − 40 = 1,160.",
+   "Now the 2 bars are equal. Share 1,160 into 2.",
+   "Boys: 1,160 ÷ 2 = 580.",
+   "So the girls are 580 + 40 = 620. Circle False: 580 boys and 620 girls."
+  ],
+  "why": "Two things must be right: the total is 1,200 and the girls are 40 more.",
+  "say": [
+   "600 and 640 make 1,240.",
+   "That is too many. False.",
+   "580 boys and 620 girls."
+  ],
+  "answer": "False. 600 + 640 = 1,240, not 1,200. There are 580 boys and 620 girls.",
+  "pic": {
+   "fp": "13a0puu",
+   "make": [
+    ["Make 2 equal paper strips for boys and girls. Add a strip of 40 to the girls.", {"k": "bar", "rows": [{"lab": "Boys", "parts": [[580, "?", "b"]]}, {"lab": "Girls", "parts": [[580, "?", "g"], [40, "40", "y"]]}]}],
+    ["All together it is 1,200. Take the 40 strip away. 1,200 − 40 = ?", {"k": "bar", "rows": [{"lab": "Boys", "parts": [[580, "?", "b"]]}, {"lab": "Girls", "parts": [[580, "?", "g"], [40, "40", "y", "x"]]}]}],
+    ["1,200 − 40 = 1,160. The 2 equal strips together are 1,160.", {"k": "bar", "rows": [{"parts": [[580, "?", "b"], [580, "?", "g"]], "top": "1,160"}]}],
+    ["Now try Lulwa's numbers. Put 600 and 640 under a strip of 1,200. Do they fit?", {"k": "bar", "rows": [{"lab": "All", "parts": [[1200, "1,200", "n"]]}, {"lab": "Lulwa", "parts": [[600, "600", "b"], [640, "640", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1,200 students and 40 more girls.", {"k": "own", "marks": []}],
+    ["Check Lulwa first. 600 + 640 = ?", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[600, "600", "b"], [640, "640", "g"]], "top": "?"}]}]],
+    ["600 + 640 = 1,240. Are there 1,240 students in the story?", [{"k": "own", "marks": [["ring", 404, 48, 96, 42]], "h": 150}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[600, "600", "b"], [640, "640", "g"]], "top": "1,240"}]}]],
+    ["Now find the real numbers. Take the extra 40 off. 1,200 − 40 = ?", {"k": "own", "marks": [["x", 322, 74, 40, 54]]}],
+    ["1,200 − 40 = 1,160. The 2 equal bars together are 1,160.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "?", "b"], [580, "?", "g"]], "top": "1,160"}]}]],
+    ["So share 1,160 into 2 for the boys. Add 40 for the girls. Circle True or False.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "eq", "rows": ["Boys: 1,160 ÷ 2 = ?", "Girls: ? + 40 = ?", "True or False"], "size": 28}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many pages are left.",
+  "steps": [
+   "Add the pages read on Monday and Tuesday.",
+   "38 + 44 = 82. Sara reads 82 pages.",
+   "Take the pages read away from 123.",
+   "So 123 − 82 = 41. 41 pages are left."
+  ],
+  "why": "The pages read and the pages left make the whole book.",
+  "say": [
+   "Sara reads 82 pages.",
+   "The book has 123 pages.",
+   "41 pages are left."
+  ],
+  "answer": "Sara reads 82 pages. 41 pages are left.",
+  "pic": {
+   "fp": "1md556h",
+   "make": [
+    ["Cut a paper strip for the book: 123 pages.", {"k": "bar", "rows": [{"parts": [[123, "123", "w"]], "top": "123 pages"}]}],
+    ["Color 38 for Monday. Color 44 for Tuesday.", {"k": "bar", "rows": [{"parts": [[38, "38", "b"], [44, "44", "g"], [41, "?", "w"]], "top": "123 pages"}]}],
+    ["Put your hand on the colored part. How many pages does Sara read? 38 + 44 = ?", {"k": "bar", "rows": [{"parts": [[38, "38", "b"], [44, "44", "g"], [41, "?", "w"]], "top": "123 pages", "under": [[0, 1, "?"]]}]}],
+    ["38 + 44 = 82. Fold off the 82 pages. How long is the white part?", {"k": "bar", "rows": [{"parts": [[82, "82", "n", "x"], [41, "?", "w"]], "top": "123 pages"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 123, 38 and 44.", {"k": "own", "marks": []}],
+    ["Monday and Tuesday are the pages read. 38 + 44 = ?", {"k": "own", "marks": [["path", "M6,6 L219.2,6 L219.2,64 L6,64 Z", "r"]]}],
+    ["38 + 44 = 82. Sara reads 82 pages.", {"k": "own", "marks": [["fill", 7.5, 7.5, 210, 55, "w"], ["fill", 7.5, 7.5, 210, 55, "o"], ["t", 112, 35, "82", "b", 30], ["path", "M6,6 L219.2,6 L219.2,64 L6,64 Z", "r"]]}],
+    ["The book has 123 pages. Point to the pages that are left.", {"k": "own", "marks": [["fill", 7.5, 7.5, 210, 55, "w"], ["fill", 7.5, 7.5, 210, 55, "o"], ["t", 112, 35, "82", "b", 30], ["path", "M219.2,6 L325.8,6 L325.8,64 L219.2,64 Z", "r"]]}],
+    ["So take 82 away from 123. Write the pages left.", [{"k": "own", "marks": [["fill", 7.5, 7.5, 210, 55, "w"], ["fill", 7.5, 7.5, 210, 55, "o"], ["t", 112, 35, "82", "b", 30], ["path", "M219.2,6 L325.8,6 L325.8,64 L219.2,64 Z", "r"]], "h": 140}, {"k": "eq", "rows": ["123 − 82 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: which family has more money left, and how much more.",
+  "steps": [
+   "Family A spends 465 + 420 + 120 = 1,005.",
+   "Family A has 1,800 − 1,005 = 795 left.",
+   "Family B spends 550 + 380 + 135 = 1,065.",
+   "Family B has 1,800 − 1,065 = 735 left.",
+   "So 795 − 735 = 60. Family A has QR 60 more."
+  ],
+  "why": "Both families have QR 1,800. The family that spends less has more left.",
+  "say": [
+   "Family A has QR 795 left.",
+   "Family B has QR 735 left.",
+   "Family A has QR 60 more."
+  ],
+  "answer": "Family A has QR 795 left. Family B has QR 735 left. Family A has QR 60 more.",
+  "pic": {
+   "fp": "1c7x9qy",
+   "make": [
+    ["Cut 2 equal paper strips. Each strip is QR 1,800 for 1 family.", {"k": "bar", "rows": [{"lab": "A", "parts": [[1800, "QR 1,800", "w"]]}, {"lab": "B", "parts": [[1800, "QR 1,800", "w"]]}]}],
+    ["Color what Family A pays: 465, 420 and 120.", {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "?", "w"]]}, {"lab": "B", "parts": [[1800, "QR 1,800", "w"]]}]}],
+    ["Color what Family B pays: 550, 380 and 135.", {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "?", "w"]]}, {"lab": "B", "parts": [[550, "550", "b"], [380, "380", "o"], [135, "135", "p"], [735, "?", "w"]]}]}],
+    ["The white part is the money left. Which white part is longer? How much longer?", {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "A left ?", "w"]]}, {"lab": "B", "parts": [[550, "550", "b"], [380, "380", "o"], [135, "135", "p"], [735, "B left ?", "w"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 1,800. Look at the table of both families.", {"k": "own", "marks": []}],
+    ["Family A: add the money spent. 465 + 420 + 120 = ?", [{"k": "own", "marks": [["path", "M154,4 L324,4 L324,244 L154,244 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "?", "w"]], "under": [[0, 2, "?"]]}]}]],
+    ["Family A spends QR 1,005. Now find the money left: 1,800 − 1,005 = ?", [{"k": "own", "marks": [["path", "M154,4 L324,4 L324,244 L154,244 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "?", "w"]], "under": [[0, 2, "1,005"]]}]}]],
+    ["Family A has QR 795 left. Now Family B: 550 + 380 + 135 = ?", [{"k": "own", "marks": [["path", "M324,4 L494,4 L494,244 L324,244 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "795", "w"]], "under": [[0, 2, "1,005"]]}, {"lab": "B", "parts": [[550, "550", "b"], [380, "380", "o"], [135, "135", "p"], [735, "?", "w"]], "under": [[0, 2, "?"]]}]}]],
+    ["Family B spends QR 1,065. Now find the money left: 1,800 − 1,065 = ?", [{"k": "own", "marks": [["path", "M324,4 L494,4 L494,244 L324,244 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[465, "465", "b"], [420, "420", "o"], [120, "120", "p"], [795, "795", "w"]], "under": [[0, 2, "1,005"]]}, {"lab": "B", "parts": [[550, "550", "b"], [380, "380", "o"], [135, "135", "p"], [735, "?", "w"]], "under": [[0, 2, "1,065"]]}]}]],
+    ["Family B has QR 735 left. Look at the money left for each family.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": [["QR 795", "Family A left"], ["QR 735", "Family B left"]], "w": 2}]],
+    ["So compare 795 and 735. Write the family with more, and how much more.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["A left: 795", "B left: 735", "Family ? has QR ? more"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many stickers each person has.",
+  "steps": [
+   "Give Amir 100 more: 900 + 100 = 1,000.",
+   "Now there are 4 equal bars: 1 for Wafa, 2 for Jassim, 1 for Amir.",
+   "Wafa: 1,000 ÷ 4 = 250.",
+   "Jassim: 250 × 2 = 500.",
+   "So Amir has 250 − 100 = 150. Wafa has 250, Jassim has 500 and Amir has 150."
+  ],
+  "why": "When we fill the gap, all the bars are equal. Then we can divide.",
+  "say": [
+   "Add 100 to make equal bars.",
+   "4 equal bars make 1,000.",
+   "1 bar is 250."
+  ],
+  "answer": "Wafa has 250 stickers, Jassim has 500 and Amir has 150.",
+  "pic": {
+   "fp": "m90vsd",
+   "make": [
+    ["Make 4 equal paper strips: 1 for Wafa, 2 for Jassim, 1 for Amir.", {"k": "bar", "rows": [{"lab": "Wafa", "parts": [[250, "?", "b"]]}, {"lab": "Jassim", "parts": [[250, "?", "g"], [250, "?", "g"]]}, {"lab": "Amir", "parts": [[250, "?", "y"]]}]}],
+    ["Amir has 100 fewer. Fold back 100 on the strip for Amir. All the strips are now 900.", {"k": "bar", "rows": [{"lab": "Wafa", "parts": [[250, "?", "b"]]}, {"lab": "Jassim", "parts": [[250, "?", "g"], [250, "?", "g"]]}, {"lab": "Amir", "parts": [[150, "?", "y"], [100, "100", "w", "d"]]}]}],
+    ["Open the fold. The 100 comes back. 900 + 100 = ?", {"k": "bar", "rows": [{"lab": "Wafa", "parts": [[250, "?", "b"]]}, {"lab": "Jassim", "parts": [[250, "?", "g"], [250, "?", "g"]]}, {"lab": "Amir", "parts": [[150, "?", "y"], [100, "+ 100", "o"]]}]}],
+    ["900 + 100 = 1,000. Put the 4 equal strips in 1 line. How long is 1 strip?", {"k": "bar", "rows": [{"n": [4, 250, "?", "y"], "top": "1,000"}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 2 times as many, 100 fewer and 900.", {"k": "own", "marks": []}],
+    ["The bar for Amir is shorter than the bar for Wafa. The gap is 100.", {"k": "own", "marks": [["path", "M245,122 L335,122 L335,166 L245,166 Z", "r"]]}],
+    ["Fill the gap with 100 more stickers. 900 + 100 = ?", {"k": "own", "marks": [["fill", 246, 123.5, 88, 41, "w"], ["fill", 246, 123.5, 88, 41, "y"], ["t", 290, 144, "+ 100", "r", 24], ["path", "M245,122 L335,122 L335,166 L245,166 Z", "r"]]}],
+    ["900 + 100 = 1,000. Now all the bars are the same size. How many equal bars are there?", {"k": "own", "marks": [["fill", 246, 123.5, 88, 41, "w"], ["fill", 246, 123.5, 88, 41, "y"], ["t", 290, 144, "+ 100", "r", 24]]}],
+    ["There are 4 equal bars. Together they are 1,000.", [{"k": "own", "marks": [["fill", 246, 123.5, 88, 41, "w"], ["fill", 246, 123.5, 88, 41, "y"], ["t", 290, 144, "+ 100", "r", 24]], "h": 170}, {"k": "bar", "rows": [{"n": [4, 250, "?", "y"], "top": "1,000"}]}]],
+    ["So share 1,000 into 4 equal bars. One bar is Wafa. Then find Jassim and Amir.", [{"k": "own", "marks": [["fill", 246, 123.5, 88, 41, "w"], ["fill", 246, 123.5, 88, 41, "y"], ["t", 290, 144, "+ 100", "r", 24]], "h": 170}, {"k": "eq", "rows": ["1,000 ÷ 4 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part and the difference.",
+  "steps": [
+   "The whole is 900. Take away the part we know.",
+   "900 − 350 = 550. The missing part is 550.",
+   "Now compare the 2 parts.",
+   "So 550 − 350 = 200. The difference is 200."
+  ],
+  "why": "The whole take away one part gives the other part. The difference is the gap.",
+  "say": [
+   "The missing part is 550.",
+   "Compare 550 and 350.",
+   "The difference is 200."
+  ],
+  "answer": "The missing part is 550. The difference is 200.",
+  "pic": {
+   "fp": "1j1rv18",
+   "make": [
+    ["Cut a paper strip for the whole: 900. Mark 350 on it.", {"k": "bar", "rows": [{"parts": [[350, "350", "b"], [550, "?", "g"]], "top": "900"}]}],
+    ["Cut off the 350. How long is the other part? 900 − 350 = ?", {"k": "bar", "rows": [{"parts": [[350, "350", "b", "x"], [550, "?", "g"]], "top": "900"}]}],
+    ["900 − 350 = 550. Write 550 on the other part.", {"k": "bar", "rows": [{"parts": [[350, "350", "b", "x"], [550, "550", "g"]], "top": "900"}]}],
+    ["Put the 350 strip under the 550 strip. How long is the gap?", {"k": "bar", "rows": [{"lab": "part 2", "parts": [[550, "550", "g"]]}, {"lab": "part 1", "parts": [[350, "350", "b"], [200, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is 900. One part is 350. One part is missing.", {"k": "own", "marks": []}],
+    ["Find the missing part. 900 − 350 = ?", {"k": "own", "marks": [["path", "M132,6 L330,6 L330,66 L132,66 Z", "r"]]}],
+    ["900 − 350 = 550. The missing part is 550.", {"k": "own", "marks": [["fill", 133.5, 7.5, 195, 57, "w"], ["fill", 133.5, 7.5, 195, 57, "g"], ["t", 231.0, 36.0, "550", "b", 30], ["path", "M132,6 L330,6 L330,66 L132,66 Z", "r"]]}],
+    ["Difference means how much more. Put the 2 parts one under the other.", [{"k": "own", "marks": [["fill", 133.5, 7.5, 195, 57, "w"], ["fill", 133.5, 7.5, 195, 57, "g"], ["t", 231.0, 36.0, "550", "b", 30]], "h": 130}, {"k": "bar", "rows": [{"lab": "part 2", "parts": [[550, "550", "g"]]}, {"lab": "part 1", "parts": [[350, "350", "b"]]}]}]],
+    ["So find the gap between 550 and 350. Write the difference.", [{"k": "own", "marks": [["fill", 133.5, 7.5, 195, 57, "w"], ["fill", 133.5, 7.5, 195, 57, "g"], ["t", 231.0, 36.0, "550", "b", 30]], "h": 130}, {"k": "bar", "rows": [{"lab": "part 2", "parts": [[550, "550", "g"]]}, {"lab": "part 1", "parts": [[350, "350", "b"], [200, "?", "w", "d"]]}]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many more boys than girls.",
+  "steps": [
+   "Find the boys first. Take the girls away from all the students.",
+   "1,450 − 638 = 812. There are 812 boys.",
+   "Now compare boys and girls.",
+   "So 812 − 638 = 174. There are 174 more boys."
+  ],
+  "why": "The number of boys is hidden. We need it before we can compare.",
+  "say": [
+   "First I find the boys: 812.",
+   "Then I find the gap.",
+   "174 more boys."
+  ],
+  "answer": "There are 812 boys. There are 174 more boys than girls.",
+  "pic": {
+   "fp": "1oshlaf",
+   "make": [
+    ["Cut a paper strip for all the students: 1,450. Mark the girls: 638.", {"k": "bar", "rows": [{"parts": [[638, "638", "b"], [812, "?", "g"]], "top": "1,450"}]}],
+    ["Cut the strip at the mark. The rest is the boys. 1,450 − 638 = ?", {"k": "bar", "rows": [{"lab": "Girls", "parts": [[638, "638", "b"]]}, {"lab": "Boys", "parts": [[812, "?", "g"]]}]}],
+    ["1,450 − 638 = 812. Write 812 on the boys strip.", {"k": "bar", "rows": [{"lab": "Girls", "parts": [[638, "638", "b"]]}, {"lab": "Boys", "parts": [[812, "812", "g"]]}]}],
+    ["The 2 strips start at the same place. How long is the gap?", {"k": "bar", "rows": [{"lab": "Girls", "parts": [[638, "638", "b"], [174, "?", "w", "d"]]}, {"lab": "Boys", "parts": [[812, "812", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 1,450 students and 638 girls.", {"k": "own", "marks": []}],
+    ["Girls and boys together are 1,450. Find the boys. 1,450 − 638 = ?", {"k": "own", "marks": [["path", "M90,74 L333.6,74 L333.6,128 L90,128 Z", "r"]]}],
+    ["1,450 − 638 = 812. There are 812 boys.", {"k": "own", "marks": [["fill", 91.5, 75.5, 240.6, 51, "w"], ["fill", 91.5, 75.5, 240.6, 51, "g"], ["t", 211.8, 101.0, "812", "b", 30], ["path", "M90,74 L333.6,74 L333.6,128 L90,128 Z", "r"]]}],
+    ["How many more boys? Look at the gap between the 2 bars.", {"k": "own", "marks": [["fill", 91.5, 75.5, 240.6, 51, "w"], ["fill", 91.5, 75.5, 240.6, 51, "g"], ["t", 211.8, 101.0, "812", "b", 30], ["path", "M281.4,6 L333.6,6 L333.6,60 L281.4,60 Z", "r"], ["t", 307.5, 33, "?", "r", 28]]}],
+    ["So take 638 away from 812. Write how many more boys.", [{"k": "own", "marks": [["fill", 91.5, 75.5, 240.6, 51, "w"], ["fill", 91.5, 75.5, 240.6, 51, "g"], ["t", 211.8, 101.0, "812", "b", 30], ["path", "M281.4,6 L333.6,6 L333.6,60 L281.4,60 Z", "r"], ["t", 307.5, 33, "?", "r", 28]], "h": 170}, {"k": "eq", "rows": ["812 − 638 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the two numbers.",
+  "steps": [
+   "Take off the difference: 6,484 − 1,200 = 5,284.",
+   "Now there are 2 equal bars. Share 5,284 into 2.",
+   "The smaller number: 5,284 ÷ 2 = 2,642.",
+   "So 2,642 + 1,200 = 3,842. The numbers are 2,642 and 3,842."
+  ],
+  "why": "When we take off the extra 1,200, the 2 numbers are equal. Then we can divide by 2.",
+  "say": [
+   "Take off the difference.",
+   "Share by 2: 2,642.",
+   "Add 1,200 back: 3,842."
+  ],
+  "answer": "The two numbers are 2,642 and 3,842.",
+  "pic": {
+   "fp": "wkv74v",
+   "make": [
+    ["Make 2 equal paper strips. Add a strip of 1,200 to one of them.", {"k": "bar", "rows": [{"parts": [[2642, "?", "b"]]}, {"parts": [[2642, "?", "g"], [1200, "1,200", "y"]]}]}],
+    ["All the paper is 6,484. Take the 1,200 strip away. 6,484 − 1,200 = ?", {"k": "bar", "rows": [{"parts": [[2642, "?", "b"]]}, {"parts": [[2642, "?", "g"], [1200, "1,200", "y", "x"]]}]}],
+    ["6,484 − 1,200 = 5,284. The 2 equal strips together are 5,284. How long is 1 strip?", {"k": "bar", "rows": [{"parts": [[2642, "?", "b"], [2642, "?", "g"]], "top": "5,284"}]}]
+   ],
+   "see": [
+    ["Read the problem two times. Circle the difference 1,200 and the total 6,484.", {"k": "own", "marks": []}],
+    ["The difference is the extra part of the longer bar. It is 1,200.", {"k": "own", "marks": [["path", "M204.2,74 L294.2,74 L294.2,128 L204.2,128 Z", "r"]]}],
+    ["Take the extra part off. 6,484 − 1,200 = ?", {"k": "own", "marks": [["x", 204.2, 74, 90, 54]]}],
+    ["6,484 − 1,200 = 5,284. The 2 equal bars together are 5,284.", [{"k": "own", "marks": [["x", 204.2, 74, 90, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2642, "?", "b"], [2642, "?", "g"]], "top": "5,284"}]}]],
+    ["So share 5,284 into 2 equal bars. Then add 1,200 to one. Write the 2 numbers.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["5,284 ÷ 2 = ?", "? + 1,200 = ?"]}]]
    ]
   }
  }

@@ -153,7 +153,24 @@
    "Check each bar."
   ],
   "answer": "d) The top and bottom bars show 50%.",
-  "note": "The bars are only in the picture; they are taken from the guide and key."
+  "note": "The bars are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "gaszpk",
+   "make": [
+    ["Take a paper strip. The whole strip is 100%. Fold it in 2 equal parts. 1 part is 50%.", {"k": "bar", "rows": [{"lab": "strip", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}]}],
+    ["Take a strip of the same length. Fold it into 10 equal parts. Color 5. Does the color stop at 50%?", {"k": "bar", "rows": [{"lab": "50%", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}, {"lab": "top", "parts": [[2.0, "", "o"], [2.0, "", "o"], [2.0, "", "o"], [2.0, "", "o"], [2.0, "", "o"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"]]}]}],
+    ["Take the next strip. Fold it into 4 equal parts. Color all 4. Does the color stop at 50%?", {"k": "bar", "rows": [{"lab": "50%", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}, {"lab": "middle", "parts": [[5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"], [5.0, "", "o"]]}]}],
+    ["Take the last strip. Fold it in 2 equal parts. Color 1 part. Does the color stop at 50%?", {"k": "bar", "rows": [{"lab": "50%", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}, {"lab": "bottom", "parts": [[10.0, "", "o"], [10.0, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the 3 bars. They are the same length. The blue parts are shaded.", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22]], "crop": [-90, -12, 618, 252]}],
+    ["The whole bar is 100%. Draw a line at half of each bar. 100 ÷ 2 = ?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "?", "r", 24]], "crop": [-90, -12, 618, 280]}],
+    ["100 ÷ 2 = 50. Half is 50%. Look at the top bar. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,2 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}],
+    ["Look at the middle bar. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,84 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}],
+    ["Look at the bottom bar. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,166 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}],
+    ["So circle the answer that names every bar with half shaded.", [{"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24]], "crop": [-90, -12, 618, 280], "h": 250}, {"k": "cards", "items": ["a) top", "b) middle", "c) bottom", "d) top and bottom"], "w": 2}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the percent that is shaded.",
@@ -205,137 +222,15 @@
   "pic": {
    "fp": "vjadpv",
    "make": [
-    [
-     "Put out 100 counters. They are the seats on the plane.",
-     {
-      "k": "arr",
-      "r": 10,
-      "c": 10
-     }
-    ],
-    [
-     "15% means 15 out of 100. Take away 15 counters. These seats are empty.",
-     {
-      "k": "arr",
-      "r": 10,
-      "c": 10,
-      "xo": 15
-     }
-    ],
-    [
-     "Count the counters that are left. Count the rows of 10 first.",
-     {
-      "k": "arr",
-      "r": 10,
-      "c": 10,
-      "xo": 15,
-      "hr": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
-    ]
+    ["Put out 100 counters. They are the seats on the plane.", {"k": "arr", "r": 10, "c": 10}],
+    ["15% means 15 out of 100. Take away 15 counters. These seats are empty.", {"k": "arr", "r": 10, "c": 10, "xo": 15}],
+    ["Count the counters that are left. Count the rows of 10 first.", {"k": "arr", "r": 10, "c": 10, "xo": 15, "hr": [0, 1, 2, 3, 4, 5, 6, 7]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 100 seats and 15%.",
-     {
-      "k": "story",
-      "nums": [
-       "100 seats",
-       "15%"
-      ],
-      "q": "How many seats are full?"
-     }
-    ],
-    [
-     "Draw one bar for the whole plane. 100 seats is 100%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          100,
-          "100%",
-          "w"
-         ]
-        ],
-        "top": "100 seats"
-       }
-      ]
-     }
-    ],
-    [
-     "Mark 15 empty seats. The rest of the bar is the full seats.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          85,
-          "?"
-         ]
-        ],
-        "top": "100 seats",
-        "under": [
-         [
-          0,
-          0,
-          "empty"
-         ],
-         [
-          1,
-          1,
-          "full"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So take 15 from 100. Jump back 10, then 5. Write how many seats are full.",
-     {
-      "k": "line",
-      "lo": 70,
-      "hi": 100,
-      "step": 5,
-      "lab": [
-       70,
-       80,
-       90,
-       100
-      ],
-      "jumps": [
-       [
-        100,
-        90,
-        "− 10"
-       ],
-       [
-        90,
-        85,
-        "− 5"
-       ]
-      ],
-      "ask": [
-       85
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 100 seats and 15%.", {"k": "story", "nums": ["100 seats", "15%"], "q": "How many seats are full?"}],
+    ["Draw one bar for the whole plane. 100 seats is 100%.", {"k": "bar", "rows": [{"parts": [[100, "100%", "w"]], "top": "100 seats"}]}],
+    ["Mark 15 empty seats. The rest of the bar is the full seats.", {"k": "bar", "rows": [{"parts": [[15, "15", "w"], [85, "?"]], "top": "100 seats", "under": [[0, 0, "empty"], [1, 1, "full"]]}]}],
+    ["So take 15 from 100. Jump back 10, then 5. Write how many seats are full.", {"k": "line", "lo": 70, "hi": 100, "step": 5, "lab": [70, 80, 90, 100], "jumps": [[100, 90, "− 10"], [90, 85, "− 5"]], "ask": [85]}]
    ]
   }
  },
@@ -420,165 +315,17 @@
   "pic": {
    "fp": "yakcv",
    "make": [
-    [
-     "Take a hundred square. Cover all 100 small squares. How much of it is covered?",
-     {
-      "k": "sq100",
-      "n": 100,
-      "names": [
-       "100 out of 100"
-      ]
-     }
-    ],
-    [
-     "Now cover only 50 small squares. How much of it is covered?",
-     {
-      "k": "sq100",
-      "n": 50,
-      "names": [
-       "50 out of 100"
-      ]
-     }
-    ],
-    [
-     "Fold a paper strip into 10 equal parts. Color 3 tenths.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        10,
-        "3/10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cover 3 tenths of the hundred square: 3 columns of 10. Count the small squares.",
-     {
-      "k": "sq100",
-      "n": 30,
-      "names": [
-       "3 columns"
-      ]
-     }
-    ]
+    ["Take a hundred square. Cover all 100 small squares. How much of it is covered?", {"k": "sq100", "n": 100, "names": ["100 out of 100"]}],
+    ["Now cover only 50 small squares. How much of it is covered?", {"k": "sq100", "n": 50, "names": ["50 out of 100"]}],
+    ["Fold a paper strip into 10 equal parts. Color 3 tenths.", {"k": "frac", "items": [[3, 10, "3/10"]]}],
+    ["Cover 3 tenths of the hundred square: 3 columns of 10. Count the small squares.", {"k": "sq100", "n": 30, "names": ["3 columns"]}]
    ],
    "see": [
-    [
-     "Look at sentence 1. Draw a bar with 10 parts of 10%. All the parts make 100%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         10,
-         "10%",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          9,
-          "100%"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at sentence 2. Shade 50%. Compare the shaded part and the white part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         10,
-         "10%",
-         "o"
-        ],
-        "shade": 5,
-        "under": [
-         [
-          0,
-          4,
-          "50%"
-         ],
-         [
-          5,
-          9,
-          "50%"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at sentence 3. Shade 3 tenths. Count: 10%, 20%, 30%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         10,
-         10,
-         "10%",
-         "o"
-        ],
-        "shade": 3,
-        "under": [
-         [
-          0,
-          2,
-          "3 tenths"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now look at 3%. It is only 3 small squares. Compare it with 3 tenths.",
-     {
-      "k": "sq100",
-      "n": [
-       30,
-       3
-      ],
-      "names": [
-       "3 tenths",
-       "3%"
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each sentence.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "True or false?"
-      ],
-      "rows": [
-       [
-        "100% is the whole",
-        "?"
-       ],
-       [
-        "50% is half",
-        "?"
-       ],
-       [
-        "3 tenths is 3%",
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Look at sentence 1. Draw a bar with 10 parts of 10%. All the parts make 100%.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "o"], "under": [[0, 9, "100%"]]}]}],
+    ["Look at sentence 2. Shade 50%. Compare the shaded part and the white part.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "o"], "shade": 5, "under": [[0, 4, "50%"], [5, 9, "50%"]]}]}],
+    ["Look at sentence 3. Shade 3 tenths. Count: 10%, 20%, 30%.", {"k": "bar", "rows": [{"n": [10, 10, "10%", "o"], "shade": 3, "under": [[0, 2, "3 tenths"]]}]}],
+    ["Now look at 3%. It is only 3 small squares. Compare it with 3 tenths.", {"k": "sq100", "n": [30, 3], "names": ["3 tenths", "3%"]}],
+    ["So circle True or False for each sentence.", {"k": "tab", "head": ["", "True or false?"], "rows": [["100% is the whole", "?"], ["50% is half", "?"], ["3 tenths is 3%", "?"]]}]
    ]
   }
  },
@@ -596,7 +343,24 @@
    "1 of 4 parts is 25%."
   ],
   "answer": "The top and the middle show 25%.",
-  "note": "The pictures are only in the picture; they are taken from the guide and key."
+  "note": "The pictures are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "dwmdwy",
+   "make": [
+    ["Fold a paper strip into 4 equal parts. The whole strip is 100%. 100 ÷ 4 = ?", {"k": "bar", "rows": [{"lab": "strip", "top": "100%", "parts": [[5, "?", "y"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}]}],
+    ["100 ÷ 4 = 25. 1 part is 25%. This is your measuring strip.", {"k": "bar", "rows": [{"lab": "strip", "top": "100%", "parts": [[5, "25%", "y"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}]}],
+    ["Take a strip with 10 equal parts. Color 2. Hold it under your strip. Is it as long as 25%?", {"k": "bar", "rows": [{"lab": "strip", "top": "100%", "parts": [[5, "25%", "y"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "bottom", "parts": [[2.0, "", "o"], [2.0, "", "o"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"], [2.0, "", "w"]]}]}],
+    ["Shade 25 squares of a hundred square. Which bar on the card has 25 of 100 parts too?", [{"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21]], "crop": [-100, -12, 588, 242], "h": 190}, {"k": "sq100", "n": 25}]]
+   ],
+   "see": [
+    ["Look at the 3 bars. They are the same length.", {"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21]], "crop": [-100, -12, 588, 242]}],
+    ["Top bar: 4 equal parts make 100%. 1 part is shaded. 100 ÷ 4 = ?", {"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21], ["path", "M2,2 h476 v58 h-476 Z", "r"], ["t", 66, 31, "?", "r", 26]], "crop": [-100, -12, 588, 242]}],
+    ["100 ÷ 4 = 25. 1 part is 25%. Draw a line down from its end.", {"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21], ["line", 124, -8, 124, 226, "r"], ["t", 124, 246, "25%", "r", 24]], "crop": [-100, -12, 588, 274]}],
+    ["Middle bar: 25 of 100 parts are shaded. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21], ["line", 124, -8, 124, 226, "r"], ["t", 124, 246, "25%", "r", 24], ["path", "M2,80 h476 v58 h-476 Z", "r"]], "crop": [-100, -12, 588, 274]}],
+    ["Bottom bar: 2 of 10 parts are shaded. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21], ["line", 124, -8, 124, 226, "r"], ["t", 124, 246, "25%", "r", 24], ["path", "M2,158 h476 v58 h-476 Z", "r"]], "crop": [-100, -12, 588, 274]}],
+    ["So circle every bar where the blue stops at 25%.", {"k": "own", "marks": [["t", -46, 31, "top", "b", 21], ["t", -46, 109, "middle", "b", 21], ["t", -46, 187, "bottom", "b", 21], ["line", 124, -8, 124, 226, "r"], ["t", 124, 246, "25%", "r", 24]], "crop": [-100, -12, 588, 274]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Hamad right that 7 parts of a 10-part bar is 7%?",
@@ -611,7 +375,22 @@
    "Each part is 10%.",
    "7 parts are 70%."
   ],
-  "answer": "No. Each part is 10%, so 7 parts are 70%."
+  "answer": "No. Each part is 10%, so 7 parts are 70%.",
+  "pic": {
+   "fp": "bys7np",
+   "make": [
+    ["Shade 7 squares of a hundred square. This is 7%.", {"k": "sq100", "n": 7}],
+    ["Look at Hamad's bar. It has 10 equal parts. 1 part is 10 of the 100 squares.", [{"k": "own", "h": 100}, {"k": "sq100", "n": 10}]],
+    ["Shade 1 column for each blue part. Go on until you have 7 columns. Is it more than 7 squares?", [{"k": "own", "h": 100}, {"k": "sq100", "n": 20}]]
+   ],
+   "see": [
+    ["Look at Hamad's bar. Count the equal parts. Count the blue parts.", {"k": "own", "marks": []}],
+    ["The whole bar is 100%. It has 10 equal parts. 100 ÷ 10 = ?", {"k": "own", "marks": [["t", 33.2, 33, "?", "r", 17], ["path", "M10,68 V80 H510 V68", "r"], ["t", 260, 94, "100%", "r", 22]], "crop": [0, -6, 520, 110]}],
+    ["100 ÷ 10 = 10. Each part is 10%.", {"k": "own", "marks": [["t", 33.2, 33, "10%", "r", 17], ["path", "M10,68 V80 H510 V68", "r"], ["t", 260, 94, "100%", "r", 22]], "crop": [0, -6, 520, 110]}],
+    ["Look at 1 part. It is 10%. Hamad says 7 parts are 7%. Can this be?", {"k": "own", "marks": [["t", 33.2, 33, "10%", "r", 17], ["ring", 3, 3, 60, 60], ["path", "M10,68 V80 H510 V68", "r"], ["t", 260, 94, "100%", "r", 22]], "crop": [0, -6, 520, 110]}],
+    ["So count the blue parts in 10s. Circle Yes or No, and say why.", [{"k": "own", "marks": [["t", 33.2, 33, "10%", "r", 17], ["t", 83.6, 33, "20%", "r", 17], ["t", 134.0, 33, "30%", "r", 17], ["t", 184.4, 33, "?", "r", 17], ["t", 234.8, 33, "?", "r", 17], ["t", 285.2, 33, "?", "r", 17], ["t", 335.6, 33, "?", "r", 17]], "crop": [0, 0, 520, 66]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",

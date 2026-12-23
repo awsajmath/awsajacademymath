@@ -122,5 +122,447 @@
    "Omar has 32 marbles."
   ],
   "answer": "4 × 8 = 32. Omar has 32 marbles."
+ },
+ "warm-3": {
+  "goal": "We find: how many squares are in 3 rows of 5.",
+  "steps": [
+   "There are 3 rows. Each row has 5 squares.",
+   "2 rows: 5 + 5 = 10.",
+   "Add the last row of 5.",
+   "So 3 × 5 = 15. There are 15 squares in all."
+  ],
+  "why": "The rows are equal groups. We can count in 5s, one row at a time.",
+  "say": [
+   "3 rows of 5.",
+   "5, 10, 15.",
+   "3 times 5 equals 15."
+  ],
+  "answer": "There are 15 squares in all.",
+  "pic": {
+   "fp": "i2ayac",
+   "see": [
+    ["Look at the squares. Point to each row. There are 3 rows of 5.", {"k": "own", "crop": [0, 0, 235, 110]}],
+    ["Count in 5s. Look at the first 2 rows. 5 + 5 = ?", {"k": "own", "marks": [["ring", 2, 2, 178, 70], ["t", 208, 19, "5"], ["t", 208, 55, "?"]], "crop": [0, 0, 235, 110]}],
+    ["5 + 5 = 10. The first 2 rows have 10 squares.", {"k": "own", "marks": [["ring", 2, 2, 178, 70], ["t", 208, 19, "5"], ["t", 208, 55, "10"]], "crop": [0, 0, 235, 110]}],
+    ["So add 5 for the last row. Write how many in all.", {"k": "own", "marks": [["ring", 2, 74, 178, 34], ["t", 208, 19, "5"], ["t", 208, 55, "10"], ["t", 208, 91, "?"]], "crop": [0, 0, 235, 110]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many dates Sara has in all.",
+  "steps": [
+   "There are 4 equal groups. Each group has 5 dates.",
+   "We want all the dates. Multiply 4 by 5.",
+   "2 bags: 5 + 5 = 10.",
+   "4 bags are 2 bags and 2 more bags.",
+   "So 4 × 5 = 20. Sara has 20 dates."
+  ],
+  "why": "We know the number of groups and how many in each group. We multiply to find all.",
+  "say": [
+   "4 groups of 5.",
+   "We want all. We multiply.",
+   "4 times 5 equals 20."
+  ],
+  "answer": "4 × 5 = 20. Sara has 20 dates.",
+  "pic": {
+   "fp": "5wtqg4",
+   "make": [
+    ["Take 4 cups for the 4 bags. Put 5 counters in the first cup.", {"k": "grp", "n": 4, "each": 5, "done": 1}],
+    ["Put 5 counters in every cup. Count the first 2 cups: 5 + 5 = ?", {"k": "grp", "n": 4, "each": 5, "names": ["5", "?", "", ""], "ring": [0, 1]}],
+    ["5 + 5 = 10. The first 2 cups have 10 counters.", {"k": "grp", "n": 4, "each": 5, "names": ["5", "10", "", ""], "ring": [0, 1]}],
+    ["Keep counting in 5s. Say how many are in all 4 cups.", {"k": "grp", "n": 4, "each": 5, "names": ["5", "10", "?", "?"], "ring": [2, 3]}]
+   ],
+   "see": [
+    ["Read the story two times. Find the 4 bags in the bar.", {"k": "own"}],
+    ["Each part is 1 bag of 5 dates. The parts are equal.", {"k": "own", "marks": [["ring", 8, 54, 103, 58]]}],
+    ["n means all the dates. 4 equal groups of 5 make n. Write 4 × 5 = ?", [{"k": "own", "h": 150, "crop": [0, -8, 440, 130], "marks": [["ring", 201, -3, 38, 37]]}, {"k": "eq", "rows": ["4 × 5 = ?"]}]],
+    ["Count in 5s. Look at 2 bags: 5 + 5 = ?", [{"k": "own", "marks": [["ring", 8, 54, 210, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "ask": [10], "jumps": [[0, 5, "5 dates"], [5, 10, "5 dates"]], "lab": [0, 5, 10]}]],
+    ["5 + 5 = 10. 2 bags have 10 dates.", [{"k": "own", "marks": [["ring", 8, 54, 210, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[0, 5, "5 dates"], [5, 10, "5 dates"]], "lab": [0, 5, 10]}]],
+    ["So jump 5 for each of the last 2 bags. Write how many dates.", [{"k": "own", "marks": [["ring", 222, 54, 210, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 5, "ask": [20], "jumps": [[0, 5, "5 dates"], [5, 10, "5 dates"], [10, 15, "5 dates"], [15, 20, "5 dates"]], "lab": [0, 5, 10, 20]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many stickers are in each book.",
+  "steps": [
+   "We share 24 stickers into 4 equal groups. We divide.",
+   "Try 5 in each book: 4 × 5 = 20.",
+   "24 − 20 = 4.",
+   "Share these 4 stickers. Each book gets 1 more.",
+   "So 24 ÷ 4 = 6. 6 stickers are in each book."
+  ],
+  "why": "We know all and the number of groups. We divide to find how many in each group.",
+  "say": [
+   "24 shared into 4 groups.",
+   "We divide.",
+   "24 divided by 4 equals 6."
+  ],
+  "answer": "24 ÷ 4 = 6. 6 stickers are in each book.",
+  "pic": {
+   "fp": "16pwoec",
+   "make": [
+    ["Take 24 counters for the stickers. Take 4 cups for the 4 books.", {"k": "gk", "p": [["cu", [[24, "r"]], {"per": 10}], ["grp", 4, 0, {"k": "box"}]]}],
+    ["Put 1 counter in each cup. How many are left? 24 − 4 = ?", {"k": "grp", "n": 4, "each": 1, "left": 20}],
+    ["24 − 4 = 20. 20 counters are left.", [{"k": "grp", "n": 4, "each": 1, "left": 20}, {"k": "eq", "rows": ["24 − 4 = 20"]}]],
+    ["Put 1 more counter in each cup. Now each cup has 2.", {"k": "grp", "n": 4, "each": 2, "left": 16}],
+    ["Share all the counters like this. Then count 1 cup.", {"k": "grp", "n": 4, "as": "txt", "each": 1, "t": "?"}]
+   ],
+   "see": [
+    ["Read the story two times. Find 24 and the 4 books in the bar.", {"k": "own"}],
+    ["All the stickers are 24. Each part is 1 book. The 4 parts are equal.", {"k": "own", "crop": [0, -8, 440, 130], "marks": [["ring", 194, -3, 52, 37]]}],
+    ["n is the stickers in 1 book. We share 24 into 4 groups: 24 ÷ 4 = ?", [{"k": "own", "marks": [["ring", 8, 54, 103, 58]], "h": 150}, {"k": "eq", "rows": ["24 ÷ 4 = ?"]}]],
+    ["Try 5 stickers in each book. 4 × 5 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "24", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [4, "", "y"]], "under": [[0, 3, "?"]]}]}]],
+    ["4 × 5 = 20. How many stickers are left? 24 − 20 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "24", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [4, "?", "y"]], "under": [[0, 3, "20"]]}]}]],
+    ["24 − 20 = 4. There are 4 stickers left for the 4 books.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "24", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [4, "4", "y"]], "under": [[0, 3, "20"]]}]}]],
+    ["So share the 4 stickers too. Write how many are in each book.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"]], "top": "24"}]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many 4 m pieces Ali cuts from 20 m of rope.",
+  "steps": [
+   "Each group is 1 piece of 4 m.",
+   "We want the number of groups. Divide 20 by 4.",
+   "2 pieces: 4 + 4 = 8.",
+   "4 pieces: 8 + 8 = 16. Then 4 m are left. That is 1 more piece.",
+   "So 20 ÷ 4 = 5. There are 5 pieces."
+  ],
+  "why": "We know all and how many in each group. We divide to find the number of groups.",
+  "say": [
+   "How many 4s are in 20?",
+   "We divide.",
+   "20 divided by 4 equals 5."
+  ],
+  "answer": "20 ÷ 4 = 5. There are 5 pieces.",
+  "pic": {
+   "fp": "qkz7m",
+   "make": [
+    ["Put 20 cubes in a line. This is the rope. 1 cube is 1 m.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "top": "20 m"}],
+    ["Cut off 1 piece of 4 m. How many meters are left? 20 − 4 = ?", {"k": "arr", "r": 1, "c": 20, "as": "cube", "cuts": [4]}],
+    ["20 − 4 = 16. There are 16 m left.", [{"k": "arr", "r": 1, "c": 20, "as": "cube", "cuts": [4]}, {"k": "eq", "rows": ["20 − 4 = 16"]}]],
+    ["Cut off 1 more piece of 4 m.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "cuts": [4, 8]}],
+    ["Keep cutting pieces of 4 m to the end. Then count the pieces.", {"k": "arr", "r": 1, "c": 20, "as": "cube", "cuts": [4, 8]}]
+   ],
+   "see": [
+    ["Read the story two times. Find 20 m and 4 m in the bar.", {"k": "own"}],
+    ["Each colored part is 1 piece. It is 4 m long.", {"k": "own", "marks": [["ring", 8, 54, 67, 58]]}],
+    ["n is the number of pieces. How many 4s are in 20? Write 20 ÷ 4 = ?", [{"k": "own", "marks": [["ring", 222, 72, 138, 32]], "h": 150}, {"k": "eq", "rows": ["20 ÷ 4 = ?"]}]],
+    ["Jump along the rope. 2 pieces: 4 + 4 = ?", [{"k": "own", "marks": [["ring", 8, 54, 138, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "ask": [8], "jumps": [[0, 4, "4 m"], [4, 8, "4 m"]], "lab": [0, 4, 8, 20]}]],
+    ["4 + 4 = 8. 2 pieces are 8 m long.", [{"k": "own", "marks": [["ring", 8, 54, 138, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 4, "4 m"], [4, 8, "4 m"]], "lab": [0, 4, 8, 20]}]],
+    ["So keep jumping 4 m to 20 m. Write how many pieces.", [{"k": "own", "marks": [["ring", 151, 54, 281, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 4, "4 m"], [4, 8, "4 m"], [8, 20, "? pieces"]], "lab": [0, 4, 8, 20]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many dates are on 3 plates.",
+  "steps": [
+   "There are 3 equal groups. Each group has 6.",
+   "2 plates: 6 + 6 = 12.",
+   "Add 6 for the last plate.",
+   "So 3 × 6 = 18. There are 18 dates."
+  ],
+  "why": "We know the number of groups and how many in each group. We multiply to find all.",
+  "say": [
+   "3 groups of 6.",
+   "We want all. We multiply.",
+   "3 times 6 equals 18."
+  ],
+  "answer": "3 × 6 = 18. There are 18 dates.",
+  "pic": {
+   "fp": "gcnnum",
+   "make": [
+    ["Take 3 paper plates. Put 6 counters on the first plate. They are dates.", {"k": "grp", "n": 3, "each": 6, "done": 1}],
+    ["Put 6 counters on every plate. Count 2 plates: 6 + 6 = ?", {"k": "grp", "n": 3, "each": 6, "names": ["6", "?", ""], "ring": [0, 1]}],
+    ["6 + 6 = 12. 2 plates have 12 counters.", {"k": "grp", "n": 3, "each": 6, "names": ["6", "12", ""], "ring": [0, 1]}],
+    ["Count on from 12 for the last plate. How many in all?", {"k": "grp", "n": 3, "each": 6, "names": ["6", "12", "?"], "ring": [2]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3 plates and 6 dates.", [{"k": "story", "nums": ["3 plates", "6 dates"], "q": "How many dates in all?"}, {"k": "own", "h": 120}]],
+    ["Draw 3 equal parts. Each part is 1 plate of 6. Write 3 × 6 = ?", [{"k": "grp", "n": 3, "each": 6}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?"}]}]],
+    ["Look at 2 plates: 6 + 6 = ?", [{"k": "grp", "n": 3, "each": 6}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 1, "?"]]}]}]],
+    ["6 + 6 = 12. 2 plates have 12 dates.", [{"k": "grp", "n": 3, "each": 6}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 1, "12"]]}]}]],
+    ["So add 6 for the last plate. Write how many dates in all.", [{"k": "grp", "n": 3, "each": 6}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 1, "12"], [2, 2, "6"]]}]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many chairs are in the room.",
+  "steps": [
+   "There are 5 equal groups. Each group has 6.",
+   "2 rows: 6 + 6 = 12.",
+   "4 rows: 12 + 12 = 24.",
+   "Add 6 for the last row.",
+   "So 5 × 6 = 30. There are 30 chairs."
+  ],
+  "why": "We know the number of groups and how many in each group. We multiply to find all.",
+  "say": [
+   "5 groups of 6.",
+   "We want all. We multiply.",
+   "5 times 6 equals 30."
+  ],
+  "answer": "5 × 6 = 30. There are 30 chairs.",
+  "pic": {
+   "fp": "15e5pcf",
+   "make": [
+    ["Take cubes for the chairs. Make 1 row of 6.", {"k": "arr", "r": 5, "c": 6, "as": "cube", "on": 6}],
+    ["Make 5 rows of 6. Count the first 2 rows: 6 + 6 = ?", {"k": "arr", "r": 5, "c": 6, "as": "cube", "hr": [0, 1]}],
+    ["6 + 6 = 12. 2 rows have 12 cubes.", [{"k": "arr", "r": 5, "c": 6, "as": "cube", "hr": [0, 1]}, {"k": "eq", "rows": ["6 + 6 = 12"]}]],
+    ["Keep adding 6 for each row. How many cubes in all?", [{"k": "arr", "r": 5, "c": 6, "as": "cube", "hr": [2, 3, 4]}, {"k": "eq", "rows": ["12 + 6 + 6 + 6 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Point to the 5 rows. Count 6 chairs in 1 row.", {"k": "own"}],
+    ["Draw 5 equal parts in the box. Each part is 1 row of 6. Write 5 × 6 = ?", [{"k": "own", "marks": [["ring", 39, 1, 260, 40]], "h": 170, "crop": [30, -5, 332, 220]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?"}]}]],
+    ["Look at 2 rows: 6 + 6 = ?", [{"k": "own", "marks": [["path", "M44 -1 H300 V83 H44 Z", "y"], ["t", 334, 63, "?"]], "h": 170, "crop": [30, -5, 332, 220]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 1, "?"]]}]}]],
+    ["6 + 6 = 12. 2 rows have 12 chairs.", [{"k": "own", "marks": [["path", "M44 -1 H300 V83 H44 Z", "y"], ["t", 334, 63, "12"]], "h": 170, "crop": [30, -5, 332, 220]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 1, "12"]]}]}]],
+    ["Look at 4 rows: 12 + 12 = ?", [{"k": "own", "marks": [["path", "M44 -1 H300 V167 H44 Z", "y"], ["t", 334, 147, "?"]], "h": 170, "crop": [30, -5, 332, 220]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 1, "12"], [2, 3, "12"]]}]}]],
+    ["12 + 12 = 24. 4 rows have 24 chairs.", [{"k": "own", "marks": [["path", "M44 -1 H300 V167 H44 Z", "y"], ["t", 334, 147, "24"]], "h": 170, "crop": [30, -5, 332, 220]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 3, "24"]]}]}]],
+    ["So add 6 for the last row. Write how many chairs.", [{"k": "own", "marks": [["ring", 39, 169, 260, 40], ["t", 334, 147, "24"], ["t", 334, 189, "?"]], "h": 170, "crop": [30, -5, 332, 220]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"]], "top": "?", "under": [[0, 3, "24"], [4, 4, "6"]]}]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many eggs are in the box.",
+  "steps": [
+   "There are 3 equal groups. Each group has 6.",
+   "2 rows: 6 + 6 = 12.",
+   "Add 6 for the last row.",
+   "So 3 × 6 = 18. There are 18 eggs."
+  ],
+  "why": "We know the number of groups and how many in each group. We multiply to find all.",
+  "say": [
+   "3 groups of 6.",
+   "We want all. We multiply.",
+   "3 times 6 equals 18."
+  ],
+  "answer": "3 × 6 = 18. There are 18 eggs.",
+  "pic": {
+   "fp": "qozf9j",
+   "make": [
+    ["Take cubes for the eggs. Make 1 row of 6.", {"k": "arr", "r": 3, "c": 6, "as": "cube", "on": 6}],
+    ["Make 3 rows of 6. Count the first 2 rows: 6 + 6 = ?", {"k": "arr", "r": 3, "c": 6, "as": "cube", "hr": [0, 1]}],
+    ["6 + 6 = 12. 2 rows have 12 cubes.", [{"k": "arr", "r": 3, "c": 6, "as": "cube", "hr": [0, 1]}, {"k": "eq", "rows": ["6 + 6 = 12"]}]],
+    ["Add 6 for the last row. How many cubes in all?", [{"k": "arr", "r": 3, "c": 6, "as": "cube", "hr": [2]}, {"k": "eq", "rows": ["12 + 6 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Point to the 3 rows of eggs.", {"k": "own", "marks": [["path", "M44 1 H300 V124 H44 Z", "y"]]}],
+    ["Look at 1 row of eggs. It has 6 eggs. The bar has 1 part for each row.", {"k": "own", "marks": [["ring", 39, 1, 260, 40]]}],
+    ["n means all the eggs. 3 equal groups of 6 make n. Write 3 × 6 = ?", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["3 × 6 = ?"]}]],
+    ["Look at 2 rows: 6 + 6 = ?", [{"k": "own", "marks": [["ring", 39, 1, 260, 82]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 6, "ask": [12], "jumps": [[0, 6, "6 eggs"], [6, 12, "6 eggs"]], "lab": [0, 6, 12]}]],
+    ["6 + 6 = 12. 2 rows have 12 eggs.", [{"k": "own", "marks": [["ring", 39, 1, 260, 82]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 6, "jumps": [[0, 6, "6 eggs"], [6, 12, "6 eggs"]], "lab": [0, 6, 12]}]],
+    ["So jump 6 more for the last row. Write how many eggs.", [{"k": "own", "marks": [["ring", 39, 85, 260, 40]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 6, "ask": [18], "jumps": [[0, 6, "6 eggs"], [6, 12, "6 eggs"], [12, 18, "6 eggs"]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much Huda pays for 5 packs of pens.",
+  "steps": [
+   "There are 5 packs. Each pack costs QR 3.",
+   "2 packs: 3 + 3 = 6.",
+   "4 packs: 6 + 6 = 12.",
+   "Add QR 3 for the last pack.",
+   "So 5 × 3 = 15. Huda pays QR 15."
+  ],
+  "why": "We know the number of packs and the price of each pack. We multiply to find the total.",
+  "say": [
+   "5 groups of 3.",
+   "We want all. We multiply.",
+   "5 times 3 equals 15."
+  ],
+  "answer": "5 × 3 = 15. Huda pays QR 15.",
+  "pic": {
+   "fp": "j1k40h",
+   "make": [
+    ["1 pack of pens costs QR 3. Put down 3 notes of QR 1.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1"], {"lab": "pack 1"}]]}],
+    ["Put QR 3 for the next pack too. How much for 2 packs? 3 + 3 = ?", {"k": "gk", "p": [["row", ["mon", ["n1", "n1", "n1"], {"lab": "pack 1"}], ["mon", ["n1", "n1", "n1"], {"lab": "pack 2"}]]]}],
+    ["3 + 3 = 6. 2 packs cost QR 6.", {"k": "gk", "p": [["row", ["mon", ["n1", "n1", "n1"], {"lab": "pack 1"}], ["mon", ["n1", "n1", "n1"], {"lab": "pack 2"}]], ["t", "QR 6"]]}],
+    ["Put QR 3 for all 5 packs. Count the money.", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "eq", "rows": ["6 + 3 + 3 + 3 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 5 packs and QR 3.", [{"k": "story", "nums": ["5 packs", "QR 3"], "q": "How much does Huda pay?"}, {"k": "own", "h": 120}]],
+    ["Draw 5 equal parts in the box. Each part is 1 pack for QR 3. Write 5 × 3 = ?", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"]], "top": "?"}]}]],
+    ["Look at 2 packs: 3 + 3 = ?", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"]], "top": "?", "under": [[0, 1, "?"]]}]}]],
+    ["3 + 3 = 6. 2 packs cost QR 6.", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"]], "top": "?", "under": [[0, 1, "QR 6"]]}]}]],
+    ["Look at 4 packs: 6 + 6 = ?", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"]], "top": "?", "under": [[0, 1, "QR 6"], [2, 3, "QR 6"]]}]}]],
+    ["6 + 6 = 12. 4 packs cost QR 12.", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"]], "top": "?", "under": [[0, 3, "QR 12"]]}]}]],
+    ["So add QR 3 for the last pack. Write how much Huda pays.", [{"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "QR 3", "names": ["pack 1", "pack 2", "pack 3", "pack 4", "pack 5"]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"], [3, "QR 3", "o"]], "top": "?", "under": [[0, 3, "QR 12"], [4, 4, "QR 3"]]}]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many crayons each friend gets.",
+  "steps": [
+   "We share 20 crayons into 5 equal groups. We divide.",
+   "Try 3 for each friend: 5 × 3 = 15.",
+   "20 − 15 = 5.",
+   "Share these 5 crayons. Each friend gets 1 more.",
+   "So 20 ÷ 5 = 4. Each friend gets 4 crayons."
+  ],
+  "why": "We know all and the number of groups. We divide to find how many in each group.",
+  "say": [
+   "20 shared into 5 groups.",
+   "We divide.",
+   "20 divided by 5 equals 4."
+  ],
+  "answer": "20 ÷ 5 = 4. Each friend gets 4 crayons.",
+  "pic": {
+   "fp": "odfqk",
+   "make": [
+    ["Take 20 counters for the crayons. Take 5 cups for the 5 friends.", {"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}], ["grp", 5, 0, {"k": "box"}]]}],
+    ["Put 1 counter in each cup. How many are left? 20 − 5 = ?", {"k": "grp", "n": 5, "each": 1, "left": 15}],
+    ["20 − 5 = 15. 15 counters are left.", [{"k": "grp", "n": 5, "each": 1, "left": 15}, {"k": "eq", "rows": ["20 − 5 = 15"]}]],
+    ["Put 1 more counter in each cup. Now each cup has 2.", {"k": "grp", "n": 5, "each": 2, "left": 10}],
+    ["Share all the counters like this. Then count 1 cup.", {"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "?"}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 20 crayons and 5 friends.", [{"k": "story", "nums": ["20 crayons", "5 friends"], "q": "How many crayons does each friend get?"}, {"k": "own", "h": 120}]],
+    ["Draw a bar for all 20 crayons. Cut it into 5 equal parts, 1 for each friend.", [{"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}, {"k": "bar", "rows": [{"parts": [[4, "?", "o"], [4, "?", "o"], [4, "?", "o"], [4, "?", "o"], [4, "?", "o"]], "top": "20 crayons"}]}]],
+    ["Each friend gets the same number. We share 20 into 5 groups. Write 20 ÷ 5 = ?", [{"k": "eq", "rows": ["20 ÷ 5 = ?"]}, {"k": "bar", "rows": [{"parts": [[4, "?", "o"], [4, "?", "o"], [4, "?", "o"], [4, "?", "o"], [4, "?", "o"]], "top": "20 crayons"}]}]],
+    ["Try 3 crayons for each friend. 5 × 3 = ?", [{"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}, {"k": "bar", "rows": [{"top": "20 crayons", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [5, "", "y"]], "under": [[0, 4, "?"]]}]}]],
+    ["5 × 3 = 15. How many crayons are left? 20 − 15 = ?", [{"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}, {"k": "bar", "rows": [{"top": "20 crayons", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [5, "?", "y"]], "under": [[0, 4, "15"]]}]}]],
+    ["20 − 15 = 5. There are 5 crayons left for the 5 friends.", [{"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}, {"k": "bar", "rows": [{"top": "20 crayons", "parts": [[3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [5, "5", "y"]], "under": [[0, 4, "15"]]}]}]],
+    ["So share the 5 crayons too. Write how many each friend gets.", [{"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}, {"k": "bar", "rows": [{"parts": [[4, "?", "o"], [4, "?", "o"], [4, "?", "o"], [4, "?", "o"], [4, "?", "o"]], "top": "20 crayons"}]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how long each piece of ribbon is.",
+  "steps": [
+   "We cut 30 cm into 5 equal pieces. We divide.",
+   "Try 5 cm for each piece: 5 × 5 = 25.",
+   "30 − 25 = 5.",
+   "Share these 5 cm. Each piece gets 1 cm more.",
+   "So 30 ÷ 5 = 6. Each piece is 6 cm long."
+  ],
+  "why": "We know all and the number of pieces. We divide to find how long each piece is.",
+  "say": [
+   "30 cm in 5 equal pieces.",
+   "We divide.",
+   "30 divided by 5 equals 6."
+  ],
+  "answer": "30 ÷ 5 = 6. Each piece is 6 cm long.",
+  "pic": {
+   "fp": "1ilw1bf",
+   "make": [
+    ["Cut a paper ribbon 30 cm long. Use a ruler.", {"k": "rule", "hi": 30, "unit": "cm", "obj": [0, 30, "ribbon"]}],
+    ["Fold it into 5 equal pieces. Is each piece 5 cm? 5 × 5 = ?", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"]]}]}],
+    ["5 × 5 = 25. That is less than 30 cm. Each piece is longer than 5 cm.", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "", "y"]], "under": [[0, 4, "25 cm"]]}]}],
+    ["Put 1 folded piece on the ruler. Read how long it is.", [{"k": "rule", "hi": 30, "unit": "cm"}, {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"]]}]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 30 cm and 5 equal pieces.", [{"k": "story", "nums": ["30 cm", "5 equal pieces"], "q": "How long is each piece?"}, {"k": "own", "h": 120}]],
+    ["Draw a bar for the ribbon. Cut it into 5 equal parts. Write 30 ÷ 5 = ?", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"]]}]}],
+    ["Try 5 cm for each piece. 5 × 5 = ?", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "", "y"]], "under": [[0, 4, "?"]]}]}],
+    ["5 × 5 = 25. How many cm are left? 30 − 25 = ?", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "?", "y"]], "under": [[0, 4, "25 cm"]]}]}],
+    ["30 − 25 = 5. There are 5 cm left for the 5 pieces.", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "o"], [5, "5 cm", "y"]], "under": [[0, 4, "25 cm"]]}]}],
+    ["So share the 5 cm too. Write how long each piece is.", {"k": "bar", "rows": [{"lab": "ribbon", "parts": [[30, "30 cm", "r"]]}, {"lab": "pieces", "parts": [[6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"], [6, "?", "o"]]}]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many bags 18 cookies fill.",
+  "steps": [
+   "Each group is 1 bag of 3 cookies.",
+   "We want the number of groups. Divide 18 by 3.",
+   "5 bags: 5 × 3 = 15.",
+   "18 − 15 = 3. That is 1 more bag.",
+   "So 18 ÷ 3 = 6. There are 6 bags."
+  ],
+  "why": "We know all and how many in each group. We divide to find the number of groups.",
+  "say": [
+   "How many 3s are in 18?",
+   "We divide.",
+   "18 divided by 3 equals 6."
+  ],
+  "answer": "18 ÷ 3 = 6. There are 6 bags.",
+  "pic": {
+   "fp": "2paxcs",
+   "make": [
+    ["Take 18 counters for the cookies.", {"k": "gk", "p": [["cu", [[18, "r"]], {"per": 10}]]}],
+    ["Put 3 counters in the first cup. How many are left? 18 − 3 = ?", {"k": "grp", "n": 1, "each": 3, "names": ["bag 1"], "left": 15}],
+    ["18 − 3 = 15. 15 counters are left.", [{"k": "grp", "n": 1, "each": 3, "names": ["bag 1"], "left": 15}, {"k": "eq", "rows": ["18 − 3 = 15"]}]],
+    ["Fill one more cup with 3.", {"k": "grp", "n": 2, "each": 3, "names": ["bag 1", "bag 2"], "left": 12}],
+    ["Keep filling cups with 3 until no counters are left. Then count the cups.", {"k": "grp", "n": 2, "each": 3, "names": ["bag 1", "bag 2"], "left": 12}]
+   ],
+   "see": [
+    ["Read the story two times. Find 18 cookies and 3 in each bag.", {"k": "own"}],
+    ["Each colored part is 1 bag of 3 cookies.", {"k": "own", "marks": [["ring", 8, 54, 67, 58]]}],
+    ["n is the number of bags. How many 3s are in 18? Write 18 ÷ 3 = ?", [{"k": "own", "marks": [["ring", 222, 72, 138, 32]], "h": 150}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}]],
+    ["Try 5 bags. 5 × 3 = ?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "ask": [15], "jumps": [[0, 15, "5 bags"]], "lab": [0, 15, 18]}]],
+    ["5 × 3 = 15. How many cookies are left? 18 − 15 = ?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "jumps": [[0, 15, "5 bags"], [15, 18, "?"]], "lab": [0, 15, 18]}]],
+    ["18 − 15 = 3. There are 3 cookies left. Do they fill a bag?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "jumps": [[0, 15, "5 bags"], [15, 18, "3 left"]], "lab": [0, 15, 18]}]],
+    ["So write how many bags there are for all 18 cookies.", [{"k": "own", "marks": [["ring", 222, 72, 138, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "jumps": [[0, 18, "? bags"]], "lab": [0, 18]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many tables 28 children need.",
+  "steps": [
+   "Each group is 1 table of 4 children.",
+   "We want the number of groups. Divide 28 by 4.",
+   "5 tables: 5 × 4 = 20.",
+   "28 − 20 = 8. That is 2 more tables.",
+   "So 28 ÷ 4 = 7. There are 7 tables."
+  ],
+  "why": "We know all and how many in each group. We divide to find the number of groups.",
+  "say": [
+   "How many 4s are in 28?",
+   "We divide.",
+   "28 divided by 4 equals 7."
+  ],
+  "answer": "28 ÷ 4 = 7. There are 7 tables.",
+  "pic": {
+   "fp": "ekqiic",
+   "make": [
+    ["Take 28 counters for the children.", {"k": "gk", "p": [["cu", [[28, "r"]], {"per": 10}]]}],
+    ["Put 4 counters at the first table. How many are left? 28 − 4 = ?", {"k": "grp", "n": 1, "each": 4, "names": ["table 1"], "left": 24}],
+    ["28 − 4 = 24. 24 counters are left.", [{"k": "grp", "n": 1, "each": 4, "names": ["table 1"], "left": 24}, {"k": "eq", "rows": ["28 − 4 = 24"]}]],
+    ["Put 4 counters at the next table.", {"k": "grp", "n": 2, "each": 4, "names": ["table 1", "table 2"], "left": 20}],
+    ["Keep putting 4 at each table until none are left. Then count the tables.", {"k": "grp", "n": 2, "each": 4, "names": ["table 1", "table 2"], "left": 20}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 28 children and 4 children.", [{"k": "story", "nums": ["28 children", "4 children"], "q": "How many tables?"}, {"k": "own", "h": 120}]],
+    ["Draw a bar for all 28 children. Each table takes a part of 4.", [{"k": "grp", "n": 2, "each": 4, "names": ["table 1", "table 2"], "left": 20}, {"k": "bar", "rows": [{"top": "28 children", "parts": [[4, "4", "o"], [4, "4", "o"], [20, "?", "w", "d"]]}]}]],
+    ["How many 4s are in 28? Write 28 ÷ 4 = ?", [{"k": "grp", "n": 2, "each": 4, "names": ["table 1", "table 2"], "left": 20}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}]],
+    ["Try 5 tables. 5 × 4 = ?", [{"k": "grp", "n": 5, "each": 4, "names": ["table 1", "table 2", "table 3", "table 4", "table 5"], "left": 8}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "ask": [20], "jumps": [[0, 20, "5 tables"]], "lab": [0, 20, 28]}]],
+    ["5 × 4 = 20. How many children are left? 28 − 20 = ?", [{"k": "grp", "n": 5, "each": 4, "names": ["table 1", "table 2", "table 3", "table 4", "table 5"], "left": 8}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "jumps": [[0, 20, "5 tables"], [20, 28, "?"]], "lab": [0, 20, 28]}]],
+    ["28 − 20 = 8. There are 8 children left. They need more tables.", [{"k": "grp", "n": 5, "each": 4, "names": ["table 1", "table 2", "table 3", "table 4", "table 5"], "left": 8}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "jumps": [[0, 20, "5 tables"], [20, 28, "8 left"]], "lab": [0, 20, 28]}]],
+    ["So find how many 4s are in 8. Write how many tables in all.", [{"k": "grp", "n": 5, "each": 4, "names": ["table 1", "table 2", "table 3", "table 4", "table 5"], "left": 8}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "jumps": [[0, 20, "5 tables"], [20, 28, "? tables"]], "lab": [0, 20, 28]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many 5 cm pieces come from 30 cm of ribbon.",
+  "steps": [
+   "Each group is 1 piece of 5 cm.",
+   "We want the number of groups. Divide 30 by 5.",
+   "2 pieces: 5 + 5 = 10.",
+   "4 pieces: 10 + 10 = 20. Then 10 cm are left. That is 2 more pieces.",
+   "So 30 ÷ 5 = 6. There are 6 pieces."
+  ],
+  "why": "We know all and how many in each group. We divide to find the number of groups.",
+  "say": [
+   "How many 5s are in 30?",
+   "We divide.",
+   "30 divided by 5 equals 6."
+  ],
+  "answer": "30 ÷ 5 = 6. There are 6 pieces.",
+  "pic": {
+   "fp": "zj9it7",
+   "make": [
+    ["Cut a paper ribbon 30 cm long. Use a ruler.", {"k": "rule", "hi": 30, "unit": "cm", "obj": [0, 30, "ribbon"]}],
+    ["Mark 1 piece of 5 cm. How many cm are left? 30 − 5 = ?", {"k": "rule", "hi": 30, "unit": "cm", "obj": [0, 30, "ribbon"], "mark": [[5, "cut"]]}],
+    ["30 − 5 = 25. 25 cm are left.", [{"k": "rule", "hi": 30, "unit": "cm", "obj": [0, 30, "ribbon"], "mark": [[5, "cut"]]}, {"k": "eq", "rows": ["30 − 5 = 25"]}]],
+    ["Mark the next piece of 5 cm.", {"k": "rule", "hi": 30, "unit": "cm", "obj": [0, 30, "ribbon"], "mark": [[5, "cut"], [10, "cut"]]}],
+    ["Keep marking every 5 cm to the end. Cut. Then count the pieces.", {"k": "rule", "hi": 30, "unit": "cm", "obj": [0, 30, "ribbon"], "mark": [[5, "cut"], [10, "cut"]]}]
+   ],
+   "see": [
+    ["Read the story two times. Find 30 cm and 5 cm in the bar.", {"k": "own"}],
+    ["Each colored part is 1 piece. It is 5 cm long.", {"k": "own", "marks": [["ring", 8, 54, 49, 58]]}],
+    ["n is the number of pieces. How many 5s are in 30? Write 30 ÷ 5 = ?", [{"k": "own", "marks": [["ring", 152, 72, 132, 32]], "h": 150}, {"k": "eq", "rows": ["30 ÷ 5 = ?"]}]],
+    ["2 pieces: 5 + 5 = ?", [{"k": "own", "marks": [["ring", 8, 54, 102, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "ask": [10], "jumps": [[0, 5, "5 cm"], [5, 10, "5 cm"]], "lab": [0, 5, 10, 30]}]],
+    ["5 + 5 = 10. 2 pieces are 10 cm long.", [{"k": "own", "marks": [["ring", 8, 54, 102, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "jumps": [[0, 5, "5 cm"], [5, 10, "5 cm"]], "lab": [0, 5, 10, 30]}]],
+    ["So keep jumping 5 cm to 30 cm. Write how many pieces.", [{"k": "own", "marks": [["ring", 114, 54, 208, 58]], "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "jumps": [[0, 5, "5 cm"], [5, 10, "5 cm"], [10, 30, "? pieces"]], "lab": [0, 5, 10, 30]}]]
+   ]
+  }
  }
 }

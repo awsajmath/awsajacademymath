@@ -195,7 +195,21 @@
    "4 equal parts.",
    "1 part is 250 m."
   ],
-  "answer": "1 part is 1,000 ÷ 4 = 250 m."
+  "answer": "1 part is 1,000 ÷ 4 = 250 m.",
+  "pic": {
+   "fp": "p9ux9z",
+   "make": [
+    ["1 km is 1,000 m. Make 1,000 with ten 100 counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 10}]}],
+    ["Share the ten 100 counters into 4 cups. Each cup gets 2. There are 2 left over.", [{"k": "grp", "n": 4, "each": 2, "as": "txt", "t": "100 100"}, {"k": "gk", "p": [["pvc", [100], [2]]]}]],
+    ["Exchange the 2 left over for 20 tens. Share the 20 tens into the 4 cups too.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 20}]}, {"k": "grp", "n": 4, "each": 2, "as": "txt", "t": "100 100"}]]
+   ],
+   "see": [
+    ["Look at the bar. The whole bar is 1 km, or 1,000 m. It has 4 equal parts.", {"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]]}],
+    ["First cut 1,000 m into 2 equal parts. Each part is 500 m.", [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"top": "1,000 m", "n": [2, 500, "500 m", "o"]}]}]],
+    ["Cut each 500 m into 2 equal parts. Now there are 4 equal parts.", [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"n": [2, 500, "500 m", "o"]}, {"n": [4, 250, "?", "g"]}]}]],
+    ["So find 1,000 ÷ 4. Write the length of 1 part.", [{"k": "own", "marks": [["fill", 13, 48, 124, 58, "w"], ["fill", 143, 48, 124, 58, "w"], ["fill", 403, 48, 124, 58, "w"], ["t", 75, 77, "?", "r", 26], ["t", 205, 77, "?", "r", 26], ["t", 465, 77, "?", "r", 26]], "h": 150}, {"k": "eq", "rows": ["1,000 ÷ 4 = ?"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We decide: True or False for each.",
@@ -244,20 +258,34 @@
   "answer": "Circle c) 5 km 300 m."
  },
  "youdo-5": {
-  "goal": "We find: which place is farther.",
+  "goal": "We find: 2 km in meters, and which place is farther.",
   "steps": [
-   "1 km = 1,000 m, so 2 km = 2,000 m.",
-   "The other place is 2,500 m away. Compare 2,000 and 2,500.",
-   "So 2 km = 2,000 m. Circle Beach. It is farther."
+   "1 km = 1,000 m. 2 km is 2 groups of 1,000 m.",
+   "The Beach is 2,500 m away.",
+   "Change 2 km to meters. Then compare the 2 distances.",
+   "So 2 × 1,000 = 2,000. 2 km = 2,000 m. 2,500 m is more. Circle Beach."
   ],
-  "why": "2,500 m is more than 2,000 m.",
+  "why": "We can compare 2 distances when both are in meters.",
   "say": [
    "2 km = 2,000 m.",
-   "2,500 is more.",
-   "Circle Beach."
+   "2,500 is more than 2,000.",
+   "The Beach is farther."
   ],
   "answer": "2 km = 2,000 m. Circle Beach. It is farther.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "pic": {
+   "fp": "17lgde5",
+   "make": [
+    ["Make the way to the Park: 2 strips. Each strip is 1 km.", {"k": "bar", "rows": [{"lab": "Park", "parts": [[1000, "1 km", "o"], [1000, "1 km", "o"]]}]}],
+    ["1 km is the same as 1,000 m. Write 1,000 m on each strip.", {"k": "bar", "rows": [{"lab": "Park", "parts": [[1000, "1,000 m", "o"], [1000, "1,000 m", "o"]]}]}],
+    ["Make 2,500 m for the Beach. Start both rows at the same place. Which row is longer?", {"k": "bar", "rows": [{"lab": "Park", "parts": [[1000, "1,000 m", "o"], [1000, "1,000 m", "o"]]}, {"lab": "Beach", "parts": [[1000, "1,000 m", "g"], [1000, "1,000 m", "g"], [500, "500 m", "g"]]}]}]
+   ],
+   "see": [
+    ["Read the 2 signs. The Park uses km. The Beach uses m.", {"k": "own", "marks": [["ring", 222, 8, 97, 41], ["ring", 176, 65, 143, 41]]}],
+    ["Change the Park to meters. 1 km is 1,000 m. Make 2 jumps of 1 km.", [{"k": "own", "marks": [["ring", 222, 8, 97, 41]], "h": 170}, {"k": "line", "lo": 0, "hi": 3000, "step": 500, "lab": 1000, "jumps": [[0, 1000, "1 km"], [1000, 2000, "1 km"]], "ask": [2000]}]],
+    ["Put the Beach on the same line, at 2,500 m.", [{"k": "own", "marks": [["ring", 176, 65, 143, 41]], "h": 170}, {"k": "line", "lo": 0, "hi": 3000, "step": 500, "lab": 1000, "ask": [2000], "pts": [[2000, "Park", "o"], [2500, "Beach", "g"]]}]],
+    ["So write 2 km in meters. Then compare and circle the place that is farther.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["2 km = ? m"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: why 4 km 70 m = 470 m is wrong.",

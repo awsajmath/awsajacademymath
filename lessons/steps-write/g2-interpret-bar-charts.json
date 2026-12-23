@@ -314,5 +314,130 @@
    "10, 20, 30, 40."
   ],
   "answer": "The missing number is 40."
+ },
+ "wedo-0": {
+  "goal": "We find: the day with the most children.",
+  "steps": [
+   "Monday is 40.",
+   "Tuesday is 30.",
+   "Look for the tallest bar. Go across to the numbers.",
+   "So circle c) Wednesday. It has 50 children."
+  ],
+  "why": "The tallest bar shows the most.",
+  "say": [
+   "Look for the tallest bar.",
+   "The tallest bar is the most.",
+   "Wednesday has 50 children."
+  ],
+  "answer": "The most children come on Wednesday (50).",
+  "pic": {
+   "fp": "1h8ppbw",
+   "make": [
+    ["Take cubes. 1 cube is 10 children. Build a train for Monday: 4 cubes.", {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}]}],
+    ["Build a train for Tuesday: 3 cubes. Build a train for Wednesday: 5 cubes.", {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}, {"lab": "Tue", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "Wed", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}],
+    ["Start all the trains at the same edge. Which train is the longest?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Mon", "parts": [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]}, {"lab": "Tue", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "Wed", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar chart. Each bar is one day. A tall bar shows many children.", {"k": "own"}],
+    ["Read the numbers at the side. They go up in 10s.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["Point to the top of the Monday bar. Go across to the numbers. Monday is 40.", {"k": "own", "marks": [["line", 174, 134, 94, 134, "r"]]}],
+    ["Do the same for Tuesday. Tuesday is 30.", {"k": "own", "marks": [["line", 174, 134, 94, 134, "r"], ["line", 273, 178, 94, 178, "r"]]}],
+    ["So look for the tallest bar in the choices. Circle its day.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["a) Mon", "b) Tue", "c) Wed"], {"per": 3}]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the pet with the fewest children.",
+  "steps": [
+   "Cat is 5.",
+   "Fish is 3.",
+   "Look for the shortest bar. Go across to the numbers.",
+   "So circle c) bird. It has 2 children."
+  ],
+  "why": "The shortest bar shows the fewest.",
+  "say": [
+   "Look for the shortest bar.",
+   "The shortest bar is the fewest.",
+   "Bird has 2 children."
+  ],
+  "answer": "The fewest children have a bird (2).",
+  "pic": {
+   "fp": "7jn7wv",
+   "make": [
+    ["Take cubes. 1 cube is 1 child. Build a train for the cat: 5 cubes.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}]}],
+    ["Build a train for the fish: 3 cubes. Build a train for the bird: 2 cubes.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "fish", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "bird", "parts": [[1, "1", "r"], [1, "1", "r"]]}]}],
+    ["Start all the trains at the same edge. Which train is the shortest?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "fish", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "bird", "parts": [[1, "1", "r"], [1, "1", "r"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar chart. Each bar is one pet. A short bar shows few children.", {"k": "own"}],
+    ["Read the numbers at the side. They go up in 1s.", {"k": "own", "marks": [["path", "M56,28 H92 V332 H56 Z", "g"]]}],
+    ["Point to the top of the cat bar. Go across to the numbers. Cat is 5.", {"k": "own", "marks": [["line", 175, 145, 94, 145, "r"]]}],
+    ["Do the same for fish. Fish is 3.", {"k": "own", "marks": [["line", 175, 145, 94, 145, "r"], ["line", 375, 211, 94, 211, "r"]]}],
+    ["So look for the shortest bar in the choices. Circle its name.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["a) cat", "b) fish", "c) bird"], {"per": 3}]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: did 25 children come on Tuesday?",
+  "steps": [
+   "The numbers at the side go up in 10s.",
+   "25 is halfway between 20 and 30.",
+   "The Tuesday bar goes higher than 25.",
+   "So circle No. The Tuesday bar reaches 30, not 25."
+  ],
+  "why": "We go across from the top of the bar to read its number.",
+  "say": [
+   "The scale goes up in 10s.",
+   "Go across from the top.",
+   "Tuesday is 30, not 25."
+  ],
+  "answer": "No, Jassim is not right. 30 children came on Tuesday.",
+  "pic": {
+   "fp": "1h9ckm7",
+   "make": [
+    ["Take a paper strip. Write 0, 10, 20, 30, 40, 50, 60 on it.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10}],
+    ["Find the middle of 20 and 30. This is 25. Put a counter there.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}],
+    ["Now put the counter at 25 on the side of the chart. This is Jassim's number.", [{"k": "own", "marks": [["dot", 94, 200, "r"]], "h": 230}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": 10, "pts": [[25, "25", "r"]]}]],
+    ["Hold a ruler flat on top of the Tuesday bar. Does it touch the counter?", {"k": "own", "marks": [["dot", 94, 200, "r"], ["line", 280, 178, 94, 178, "n"]]}]
+   ],
+   "see": [
+    ["Look at the bar chart. Find the bar for Tuesday.", {"k": "own", "marks": [["path", "M205,168 H287 V354 H205 Z", "r"]]}],
+    ["Read the numbers at the side. They go up in 10s.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["Jassim says 25. 25 is halfway between 20 and 30. The red line is at 25.", {"k": "own", "marks": [["line", 94, 200, 508, 200, "r"], ["t", 534, 200, "25", "r", 24]], "crop": [0, 0, 560, 360]}],
+    ["So look at the top of the Tuesday bar. Is it at the red line? Circle Yes or No.", [{"k": "own", "marks": [["line", 94, 200, 508, 200, "r"], ["t", 534, 200, "25", "r", 24]], "h": 250, "crop": [0, 0, 560, 360]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "The Ali bar stops at 6. True.",
+   "The Sara bar is the tallest, not Mona. False.",
+   "Sara read 10. Omar read 9. 10 − 9 = 1. False.",
+   "So the answers are True, False, False."
+  ],
+  "why": "We check each sentence with the bars.",
+  "say": [
+   "Ali read 6.",
+   "Sara read the most.",
+   "Sara read 1 more than Omar."
+  ],
+  "answer": "True. False: Sara read the most. False: Sara read 1 more than Omar.",
+  "pic": {
+   "fp": "x2pc1",
+   "make": [
+    ["Take cubes. 1 cube is 1 book. Build Ali's train and Sara's train.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}]}],
+    ["Build Omar's train and Mona's train.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "Mona", "parts": [[1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]]}]}],
+    ["Is Mona's train the longest? Compare it with the other trains.", [{"k": "own", "marks": [["path", "M407,212 H489 V354 H407 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]]}, {"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}, {"lab": "Mona", "parts": [[1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]]}]}]],
+    ["Put Sara's train over Omar's train. Is Sara 2 cubes longer?", {"k": "bar", "rows": [{"lab": "Sara", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "Omar", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar chart. The numbers go up in 2s. The small lines are 1 book.", {"k": "own", "marks": [["path", "M44,28 H92 V332 H44 Z", "g"]]}],
+    ["“Ali read 6 books.” Go across from the top of the Ali bar. Read the number.", {"k": "own", "marks": [["line", 176, 178, 94, 178, "r"]]}],
+    ["“Mona read the most books.” Is the Mona bar the tallest?", {"k": "own", "marks": [["path", "M407,212 H489 V354 H407 Z", "r"]]}],
+    ["“Sara read 2 more than Omar.” 1 small space is 1 book. Count the spaces between the red lines.", {"k": "own", "marks": [["line", 277, 90, 94, 90, "r"], ["line", 378, 112, 94, 112, "r"]]}],
+    ["So circle True or False for each sentence.", [{"k": "own", "h": 200}, {"k": "tab", "head": ["Sentence", "", ""], "rows": [["Ali read 6 books.", "True", "False"], ["Mona read the most books.", "True", "False"], ["Sara read 2 more than Omar.", "True", "False"]]}]]
+   ]
+  }
  }
 }

@@ -34,8 +34,8 @@
   "steps": [
    "Each pair is 2 gloves.",
    "There are 5 pairs.",
-   "Jump 2 for each pair: 2, 4, 6, 8, 10.",
-   "So there are 10 gloves."
+   "Count in 2s: 2, 4, 6, 8 ...",
+   "So 2, 4, 6, 8, 10. There are 10 gloves."
   ],
   "why": "5 jumps of 2 land on 10.",
   "say": [
@@ -43,15 +43,29 @@
    "2, 4, 6, 8, 10.",
    "There are 10 gloves."
   ],
-  "answer": "There are 10 gloves in all."
+  "answer": "There are 10 gloves in all.",
+  "pic": {
+   "fp": "15cl0ua",
+   "make": [
+    ["Put 2 cubes on 1 mat for 1 pair.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": ["2", " ", " ", " ", " "], "done": 1}],
+    ["Put 2 cubes on a mat for each pair.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": [" ", " ", " ", " ", " "]}],
+    ["Touch each mat. Count in 2s.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": ["2", "4", "6", "8", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 pair. Count: 2 gloves.", {"k": "own", "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"], ["path", "M3,8 h112 v70 h-112 Z", "b"]]}],
+    ["Count in 2s. Say 1 number for each pair.", {"k": "own", "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"], ["t", 59, 104, "2", "b", 30], ["t", 187, 104, "4", "b", 30], ["t", 315, 104, "6", "b", 30], ["t", 443, 104, "8", "b", 30], ["t", 571, 104, "?", "b", 30]]}],
+    ["Jump 2 for each pair.", [{"k": "own", "h": 110, "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"]]}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"]], "ask": [10]}]],
+    ["So write how many gloves in all.", {"k": "own", "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"]]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: how many socks?",
   "steps": [
    "Each pair is 2 socks.",
    "Count the pairs: 6 pairs.",
-   "Count the socks in 2s: 2, 4, 6, 8, 10, 12.",
-   "So there are 12 socks."
+   "Count in 2s: 2, 4, 6, 8 ...",
+   "So 2, 4, 6, 8, 10, 12. There are 12 socks."
   ],
   "why": "6 jumps of 2 land on 12.",
   "say": [
@@ -60,15 +74,29 @@
    "2, 4, 6, 8, 10, 12.",
    "There are 12 socks."
   ],
-  "answer": "There are 12 socks in all."
+  "answer": "There are 12 socks in all.",
+  "pic": {
+   "fp": "1bsyofw",
+   "make": [
+    ["Put 2 cubes on 1 mat for 1 pair.", {"k": "grp", "n": 6, "each": 2, "as": "cube", "names": ["2", " ", " ", " ", " ", " "], "done": 1}],
+    ["Put 2 cubes on a mat for each pair.", {"k": "grp", "n": 6, "each": 2, "as": "cube", "names": [" ", " ", " ", " ", " ", " "]}],
+    ["Touch each mat. Count in 2s.", {"k": "grp", "n": 6, "each": 2, "as": "cube", "names": ["2", "4", "6", "8", "10", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 pair. Count: 2 socks.", {"k": "own", "crop": [0, 0, 360, 204], "marks": [["path", "M3,8 h112 v70 h-112 Z", "b"]]}],
+    ["Count in 2s. Say 1 number for each pair.", {"k": "own", "crop": [0, 0, 360, 204], "marks": [["t", 59, 90, "2", "b", 19], ["t", 179, 90, "4", "b", 19], ["t", 299, 90, "6", "b", 19], ["t", 59, 182, "8", "b", 19], ["t", 179, 182, "10", "b", 19], ["t", 299, 189, "?", "b", 19]]}],
+    ["Jump 2 for each pair.", [{"k": "own", "h": 165, "crop": [0, 0, 360, 204]}, {"k": "line", "lo": 0, "hi": 14, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"], [10, 12, "2"]], "ask": [12]}]],
+    ["So write how many socks in all.", {"k": "own", "crop": [0, 0, 360, 204]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the next 3 numbers in the 2s.",
   "steps": [
-   "Read the colored numbers: 2, 4, 6 ... 14.",
+   "Read the yellow numbers: 2, 4, 6 ... 14.",
    "The 2s skip 1 number each time.",
-   "After 14, skip 15. Color 16.",
-   "Skip 17. Color 18. Skip 19. Color 20.",
+   "After 14, skip 15. Color the next one.",
+   "Skip 1, color 1. Do it 2 more times.",
    "So we color 16, 18 and 20."
   ],
   "why": "16, 18 and 20 are each 2 more than the one before.",
@@ -77,31 +105,61 @@
    "I skip 15.",
    "I color 16, 18, 20."
   ],
-  "answer": "The next 3 are 16, 18 and 20."
+  "answer": "The next 3 are 16, 18 and 20.",
+  "pic": {
+   "fp": "m71ibf",
+   "make": [
+    ["Lay number cards 1 to 20.", {"k": "gk", "p": [["hs", 1, 20]]}],
+    ["Put a red cube on every 2nd card. Stop at 14.", {"k": "gk", "p": [["hs", 1, 20, {"m": {"2": "r", "4": "r", "6": "r", "8": "r", "10": "r", "12": "r", "14": "r"}}]]}],
+    ["Skip 15. Put a cube on the next card. Keep going to 20.", {"k": "gk", "p": [["hs", 1, 20, {"m": {"2": "r", "4": "r", "6": "r", "8": "r", "10": "r", "12": "r", "14": "r"}, "a": [[14, 16]]}]]}]
+   ],
+   "see": [
+    ["Say the yellow numbers: 2, 4, 6 ... 14.", {"k": "own", "crop": [-4, 0, 416, 136]}],
+    ["Skip 1 number each time. From 12, skip 13.", {"k": "own", "crop": [-4, 0, 416, 136], "marks": [["path", "M68.0,84 Q104.0,120 140.0,84 M140.0,84 l-11,4 M140.0,84 l-2,12", "b"], ["t", 104.0, 116.4, "+2", "b", 22]]}],
+    ["Now jump 2 more from 14. Skip 15.", {"k": "own", "crop": [-4, 0, 416, 136], "marks": [["path", "M68.0,84 Q104.0,120 140.0,84 M140.0,84 l-11,4 M140.0,84 l-2,12", "b"], ["t", 104.0, 116.4, "+2", "b", 22], ["path", "M148.0,84 Q184.0,120 220.0,84 M220.0,84 l-11,4 M220.0,84 l-2,12", "b"], ["t", 184.0, 116.4, "+2", "b", 22]]}],
+    ["So color this number. Color 2 more numbers the same way.", {"k": "own", "crop": [-4, 0, 416, 136], "marks": [["path", "M148.0,84 Q184.0,120 220.0,84 M220.0,84 l-11,4 M220.0,84 l-2,12", "b"], ["t", 184.0, 116.4, "+2", "b", 22]]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the missing numbers, counting back in 2s.",
   "steps": [
    "Start at 20. Jump back 2 each time.",
-   "2 less than 18 is 16.",
-   "2 less than 14 is 12.",
-   "Check: 2 less than 12 is 10.",
-   "So the missing numbers are 16 and 12."
+   "The first gap is 2 less than 18.",
+   "The next gap is 2 less than 14.",
+   "Check: jump back 2 more. We land on 10.",
+   "So 18 − 2 = 16 and 14 − 2 = 12."
   ],
   "why": "Each jump back is 2 less: 18, 16, 14, 12, 10.",
   "say": [
    "Back in 2s: 2 less each time.",
    "20, 18, 16, 14, 12, 10."
   ],
-  "answer": "The missing numbers are 16 and 12."
+  "answer": "The missing numbers are 16 and 12.",
+  "pic": {
+   "fp": "h92qvh",
+   "make": [
+    ["Put down 20 cubes.", {"k": "arr", "r": 2, "c": 10, "as": "cube"}],
+    ["Take 2 away. Say 18.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 2}],
+    ["Take 2 more away. Say the number.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 4}],
+    ["Take 2 away. Say 14. Take 2 more away. Say the number.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 8}]
+   ],
+   "see": [
+    ["Point to 20, 18. We count back. It is 2 less.", {"k": "own", "crop": [-4, -54, 400, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22]]}],
+    ["Jump back 2 from 18.", {"k": "own", "crop": [-4, -54, 400, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["t", 164.0, 33.0, "?", "b", 32]]}],
+    ["Jump back 2 again. We land on 14.", {"k": "own", "crop": [-4, -54, 400, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22], ["t", 164.0, 33.0, "?", "b", 32]]}],
+    ["Jump back 2 from 14. Then 2 less is 10.", {"k": "own", "crop": [-4, -54, 400, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22], ["path", "M234.0,0 Q260.0,-36 286.0,0 M286.0,0 l-11,-4 M286.0,0 l-2,-12", "b"], ["t", 260.0, -32.4, "−2", "b", 22], ["path", "M298.0,0 Q324.0,-36 350.0,0 M350.0,0 l-11,-4 M350.0,0 l-2,-12", "b"], ["t", 324.0, -32.4, "−2", "b", 22], ["t", 164.0, 33.0, "?", "b", 32], ["t", 292.0, 33.0, "?", "b", 32]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "crop": [-4, -54, 400, 130], "marks": [["t", 164.0, 33.0, "?", "b", 32], ["t", 292.0, 33.0, "?", "b", 32]]}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: Esraa's mistake.",
   "steps": [
-   "Count back in 2s: 20, 18, 16, 14.",
-   "Jump back 2 from 14. We land on 12.",
-   "Esraa wrote 13, not 12.",
-   "So the mistake is 13. Circle 13. It should be 12."
+   "Each step back is 2 less.",
+   "Check 20, 18, 16, 14. Each jump is 2.",
+   "Look at the last jump. It is only 1 less.",
+   "So 14 − 2 = 12, not 13. Circle 13. It should be 12."
   ],
   "why": "13 is only 1 less than 14. 2 less than 14 is 12.",
   "say": [
@@ -109,31 +167,60 @@
    "2 less than 14 is 12.",
    "I circle 13."
   ],
-  "answer": "Esraa's mistake is 13. It should be 12."
+  "answer": "Esraa's mistake is 13. It should be 12.",
+  "pic": {
+   "fp": "1rbg055",
+   "make": [
+    ["Put down 20 cubes.", {"k": "arr", "r": 2, "c": 10, "as": "cube"}],
+    ["Take 2 away each time: 18, 16, 14.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 6}],
+    ["Take 2 more away. Count the cubes left.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 8}],
+    ["Esraa says 13. Look at your cubes. Is it 13?", [{"k": "arr", "r": 2, "c": 10, "as": "cube", "xo": 8}, {"k": "own", "crop": [-4, -54, 336, 130], "h": 130}]]
+   ],
+   "see": [
+    ["Read Esraa's numbers. Esraa counts back in 2s.", {"k": "own", "crop": [-4, -54, 336, 130]}],
+    ["Check each jump: 20, 18, 16, 14. Each is 2 less.", {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22]]}],
+    ["Jump back 2 from 14. Did Esraa land here?", [{"k": "own", "crop": [-4, -54, 336, 130], "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "jumps": [[20, 18, "2"], [18, 16, "2"], [16, 14, "2"], [14, 12, "2"]], "ask": [12]}]],
+    ["So circle the number that is not right.", {"k": "own", "crop": [-4, -54, 336, 130]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many eyes?",
   "steps": [
    "Each face has 2 eyes.",
    "There are 4 faces.",
-   "Count in 2s, 1 number each face: 2, 4, 6, 8.",
-   "So there are 8 eyes."
+   "Count in 2s: 2, 4, 6 ...",
+   "So 2, 4, 6, 8. There are 8 eyes."
   ],
   "why": "4 jumps of 2 land on 8.",
   "say": [
-   "Each face is a pair.",
+   "Each face has 2 eyes.",
    "2, 4, 6, 8.",
    "There are 8 eyes."
   ],
-  "answer": "There are 8 eyes in all."
+  "answer": "There are 8 eyes in all.",
+  "pic": {
+   "fp": "em7z5e",
+   "make": [
+    ["Put 2 cubes on 1 mat for 1 face.", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", " ", " ", " "], "done": 1}],
+    ["Put 2 cubes on a mat for each face.", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": [" ", " ", " ", " "]}],
+    ["Touch each mat. Count in 2s.", {"k": "grp", "n": 4, "each": 2, "as": "cube", "names": ["2", "4", "6", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 face. Count: 2 eyes.", {"k": "own", "crop": [-44, 0, 280, 216], "marks": [["path", "M3,8 h83.3 v90 h-83.3 Z", "b"]]}],
+    ["Count in 2s. Say 1 number for each face.", {"k": "own", "crop": [-44, 0, 280, 216], "marks": [["t", -20, 53, "2", "b", 26], ["t", 212, 53, "4", "b", 26], ["t", -20, 165, "6", "b", 26], ["t", 212, 165, "?", "b", 26]]}],
+    ["Jump 2 for each face.", [{"k": "own", "h": 170, "crop": [-44, 0, 280, 216]}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "ask": [8]}]],
+    ["So write how many eyes in all.", {"k": "own", "crop": [-44, 0, 280, 216]}]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: how many wheels?",
   "steps": [
    "Each bike has 2 wheels.",
    "There are 5 bikes.",
-   "Count in 2s, 1 number each bike: 2, 4, 6, 8, 10.",
-   "So there are 10 wheels."
+   "Count in 2s: 2, 4, 6, 8 ...",
+   "So 2, 4, 6, 8, 10. There are 10 wheels."
   ],
   "why": "5 jumps of 2 land on 10.",
   "say": [
@@ -141,23 +228,53 @@
    "2, 4, 6, 8, 10.",
    "There are 10 wheels."
   ],
-  "answer": "There are 10 wheels in all."
+  "answer": "There are 10 wheels in all.",
+  "pic": {
+   "fp": "1ap94ba",
+   "make": [
+    ["Put 2 cubes on 1 mat for 1 bike.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": ["2", " ", " ", " ", " "], "done": 1}],
+    ["Put 2 cubes on a mat for each bike.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": [" ", " ", " ", " ", " "]}],
+    ["Touch each mat. Count in 2s.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": ["2", "4", "6", "8", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 bike. Count: 2 wheels.", {"k": "own", "crop": [0, 14, 428, 100], "marks": [["path", "M6,20 h78 v56 h-78 Z", "b"]]}],
+    ["Count in 2s. Say 1 number for each bike.", {"k": "own", "crop": [0, 14, 428, 100], "marks": [["t", 45, 96, "2", "b", 26], ["t", 129, 96, "4", "b", 26], ["t", 213, 96, "6", "b", 26], ["t", 297, 96, "8", "b", 26], ["t", 381, 96, "?", "b", 26]]}],
+    ["Jump 2 for each bike.", [{"k": "own", "h": 130, "crop": [0, 14, 428, 100]}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"]], "ask": [10]}]],
+    ["So write how many wheels in all.", {"k": "own", "crop": [0, 14, 428, 100]}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 10. Jump +2 each time.",
-   "2 more than 12 is 14.",
-   "2 more than 14 is 16. It is there.",
-   "2 more than 16 is 18.",
-   "So the missing numbers are 14 and 18."
+   "The first gap is 2 more than 12.",
+   "Jump 2 more. We land on 16.",
+   "The last gap is 2 more than 16.",
+   "So 12 + 2 = 14 and 16 + 2 = 18."
   ],
   "why": "Each jump is 2 more: 12, 14, 16, 18.",
   "say": [
    "In 2s, each number is 2 more.",
    "10, 12, 14, 16, 18."
   ],
-  "answer": "The missing numbers are 14 and 18."
+  "answer": "The missing numbers are 14 and 18.",
+  "pic": {
+   "fp": "1ubnzg",
+   "make": [
+    ["Put down 10 cubes.", {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "10"}]]}],
+    ["Add 2 more. Say 12.", {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 0, 2], "lab": "12"}]]}],
+    ["Add 2 more. Say the number.", {"k": "gk", "p": [["b10", 0, 1, 2, {"a": [0, 0, 2], "lab": "?"}]]}],
+    ["Add 2 more. Say 16. Add 2 more. Say the number.", {"k": "gk", "p": [["b10", 0, 1, 4, {"a": [0, 0, 4], "lab": "?"}]]}]
+   ],
+   "see": [
+    ["Point to 10, 12. It is 2 more.", {"k": "own", "crop": [-4, -54, 286, 130], "marks": [["path", "M37.0,0 Q58.0,-36 79.0,0 M79.0,0 l-11,-4 M79.0,0 l-2,-12", "b"], ["t", 58.0, -32.4, "+2", "b", 22]]}],
+    ["Jump 2 more from 12.", {"k": "own", "crop": [-4, -54, 286, 130], "marks": [["path", "M37.0,0 Q58.0,-36 79.0,0 M79.0,0 l-11,-4 M79.0,0 l-2,-12", "b"], ["t", 58.0, -32.4, "+2", "b", 22], ["path", "M91.0,0 Q112.0,-36 133.0,0 M133.0,0 l-11,-4 M133.0,0 l-2,-12", "b"], ["t", 112.0, -32.4, "+2", "b", 22], ["t", 139.0, 33.0, "?", "b", 32]]}],
+    ["Jump 2 more again. We land on 16.", {"k": "own", "crop": [-4, -54, 286, 130], "marks": [["path", "M37.0,0 Q58.0,-36 79.0,0 M79.0,0 l-11,-4 M79.0,0 l-2,-12", "b"], ["t", 58.0, -32.4, "+2", "b", 22], ["path", "M91.0,0 Q112.0,-36 133.0,0 M133.0,0 l-11,-4 M133.0,0 l-2,-12", "b"], ["t", 112.0, -32.4, "+2", "b", 22], ["path", "M145.0,0 Q166.0,-36 187.0,0 M187.0,0 l-11,-4 M187.0,0 l-2,-12", "b"], ["t", 166.0, -32.4, "+2", "b", 22], ["t", 139.0, 33.0, "?", "b", 32]]}],
+    ["Jump 2 more from 16.", {"k": "own", "crop": [-4, -54, 286, 130], "marks": [["path", "M37.0,0 Q58.0,-36 79.0,0 M79.0,0 l-11,-4 M79.0,0 l-2,-12", "b"], ["t", 58.0, -32.4, "+2", "b", 22], ["path", "M91.0,0 Q112.0,-36 133.0,0 M133.0,0 l-11,-4 M133.0,0 l-2,-12", "b"], ["t", 112.0, -32.4, "+2", "b", 22], ["path", "M145.0,0 Q166.0,-36 187.0,0 M187.0,0 l-11,-4 M187.0,0 l-2,-12", "b"], ["t", 166.0, -32.4, "+2", "b", 22], ["path", "M199.0,0 Q220.0,-36 241.0,0 M241.0,0 l-11,-4 M241.0,0 l-2,-12", "b"], ["t", 220.0, -32.4, "+2", "b", 22], ["t", 139.0, 33.0, "?", "b", 32], ["t", 247.0, 33.0, "?", "b", 32]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "crop": [-4, -54, 286, 130], "marks": [["t", 139.0, 33.0, "?", "b", 32], ["t", 247.0, 33.0, "?", "b", 32]]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the missing numbers on the track.",
@@ -196,26 +313,41 @@
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 2. Jump +2 each time.",
-   "2 more than 4 is 6.",
-   "2 more than 6 is 8. It is there.",
-   "2 more than 8 is 10.",
-   "So the missing numbers are 6 and 10."
+   "The first gap is 2 more than 4.",
+   "Jump 2 more. We land on 8.",
+   "The last gap is 2 more than 8.",
+   "So 4 + 2 = 6 and 8 + 2 = 10."
   ],
   "why": "Each jump is 2 more: 4, 6, 8, 10.",
   "say": [
    "In 2s, each number is 2 more.",
    "2, 4, 6, 8, 10."
   ],
-  "answer": "The missing numbers are 6 and 10."
+  "answer": "The missing numbers are 6 and 10.",
+  "pic": {
+   "fp": "176jwft",
+   "make": [
+    ["Put down 2 counters.", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11, "lab": "2"}]]}],
+    ["Add 2 more. Say 4.", {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 11, "lab": "4"}]]}],
+    ["Add 2 more. Say the number.", {"k": "gk", "p": [["cu", [[4, "r"], [2, "b"]], {"per": 11, "lab": "?"}]]}],
+    ["Add 2 more. Say 8. Add 2 more. Say the number.", {"k": "gk", "p": [["cu", [[6, "r"], [2, "b"], [2, "g"]], {"per": 11, "lab": "?"}]]}]
+   ],
+   "see": [
+    ["Point to 2, 4. It is 2 more.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "+2", "b", 22]]}],
+    ["Jump 2 more from 4.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "+2", "b", 22], ["path", "M100.0,0 Q124.0,-36 148.0,0 M148.0,0 l-11,-4 M148.0,0 l-2,-12", "b"], ["t", 124.0, -32.4, "+2", "b", 22], ["t", 154.0, 33.0, "?", "b", 32]]}],
+    ["Jump 2 more again. We land on 8.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "+2", "b", 22], ["path", "M100.0,0 Q124.0,-36 148.0,0 M148.0,0 l-11,-4 M148.0,0 l-2,-12", "b"], ["t", 124.0, -32.4, "+2", "b", 22], ["path", "M160.0,0 Q184.0,-36 208.0,0 M208.0,0 l-11,-4 M208.0,0 l-2,-12", "b"], ["t", 184.0, -32.4, "+2", "b", 22], ["t", 154.0, 33.0, "?", "b", 32]]}],
+    ["Jump 2 more from 8.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "+2", "b", 22], ["path", "M100.0,0 Q124.0,-36 148.0,0 M148.0,0 l-11,-4 M148.0,0 l-2,-12", "b"], ["t", 124.0, -32.4, "+2", "b", 22], ["path", "M160.0,0 Q184.0,-36 208.0,0 M208.0,0 l-11,-4 M208.0,0 l-2,-12", "b"], ["t", 184.0, -32.4, "+2", "b", 22], ["path", "M220.0,0 Q244.0,-36 268.0,0 M268.0,0 l-11,-4 M268.0,0 l-2,-12", "b"], ["t", 244.0, -32.4, "+2", "b", 22], ["t", 154.0, 33.0, "?", "b", 32], ["t", 274.0, 33.0, "?", "b", 32]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["t", 154.0, 33.0, "?", "b", 32], ["t", 274.0, 33.0, "?", "b", 32]]}]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: how many shoes?",
   "steps": [
    "Each pair is 2 shoes.",
    "Count the pairs: 8 pairs.",
-   "Count the shoes in 2s.",
-   "2, 4, 6, 8, 10, 12, 14, 16.",
-   "So there are 16 shoes."
+   "Count in 2s: 2, 4, 6, 8 ...",
+   "So 2, 4, 6, 8, 10, 12, 14, 16. There are 16 shoes."
   ],
   "why": "8 jumps of 2 land on 16.",
   "say": [
@@ -224,7 +356,21 @@
    "2, 4, 6 ... 16.",
    "There are 16 shoes."
   ],
-  "answer": "There are 16 shoes in all."
+  "answer": "There are 16 shoes in all.",
+  "pic": {
+   "fp": "1wit4qj",
+   "make": [
+    ["Put 2 cubes on 1 mat for 1 pair.", {"k": "grp", "n": 8, "each": 2, "as": "cube", "names": ["2", " ", " ", " ", " ", " ", " ", " "], "done": 1}],
+    ["Put 2 cubes on a mat for each pair.", {"k": "grp", "n": 8, "each": 2, "as": "cube", "names": [" ", " ", " ", " ", " ", " ", " ", " "]}],
+    ["Touch each mat. Count in 2s.", {"k": "grp", "n": 8, "each": 2, "as": "cube", "names": ["2", "4", "6", "8", "10", "12", "14", "?"]}]
+   ],
+   "see": [
+    ["Look at 1 pair. Count: 2 shoes.", {"k": "own", "crop": [0, 0, 554, 226], "marks": [["path", "M3,8 h132 v80 h-132 Z", "b"]]}],
+    ["Count in 2s. Say 1 number for each pair.", {"k": "own", "crop": [0, 0, 554, 226], "marks": [["t", 69, 99, "2", "b", 17], ["t", 207, 99, "4", "b", 17], ["t", 345, 99, "6", "b", 17], ["t", 483, 99, "8", "b", 17], ["t", 69, 201, "10", "b", 17], ["t", 207, 201, "12", "b", 17], ["t", 345, 201, "14", "b", 17], ["t", 483, 209, "?", "b", 17]]}],
+    ["Jump 2 for each pair.", [{"k": "own", "h": 165, "crop": [0, 0, 554, 226]}, {"k": "line", "lo": 0, "hi": 18, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"], [10, 12, "2"], [12, 14, "2"], [14, 16, "2"]], "ask": [16]}]],
+    ["So write how many shoes in all.", {"k": "own", "crop": [0, 0, 554, 226]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the missing numbers on the number line.",
@@ -247,9 +393,9 @@
   "goal": "We find: the missing numbers, counting back in 2s.",
   "steps": [
    "Start at 30. Jump back 2 each time.",
-   "2 less than 28 is 26.",
-   "2 less than 26 is 24.",
-   "Check: 2 less than 24 is 22.",
+   "The first gap is 2 less than 28.",
+   "Then jump back 2 again.",
+   "Check: 2 less again is 22. It is on the track.",
    "So the missing numbers are 26 and 24."
   ],
   "why": "Each jump back is 2 less: 28, 26, 24, 22.",
@@ -257,15 +403,32 @@
    "Back in 2s: 2 less each time.",
    "30, 28, 26, 24, 22."
   ],
-  "answer": "The missing numbers are 26 and 24."
+  "answer": "The missing numbers are 26 and 24.",
+  "pic": {
+   "fp": "h92qvh",
+   "make": [
+    ["Put down 30 cubes.", {"k": "arr", "r": 3, "c": 10, "as": "cube"}],
+    ["Take 2 away. Say 28.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "xo": 2}],
+    ["Take 2 more away. Say the number.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "xo": 4}],
+    ["Take 2 more away. Say the number.", {"k": "arr", "r": 3, "c": 10, "as": "cube", "xo": 6}]
+   ],
+   "see": [
+    ["Point to 30, 28. We count back. It is 2 less.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "−2", "b", 22]]}],
+    ["Jump back 2 from 28.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "−2", "b", 22], ["path", "M100.0,0 Q124.0,-36 148.0,0 M148.0,0 l-11,-4 M148.0,0 l-2,-12", "b"], ["t", 124.0, -32.4, "−2", "b", 22], ["t", 154.0, 33.0, "?", "b", 32]]}],
+    ["Jump back 2 again.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "−2", "b", 22], ["path", "M100.0,0 Q124.0,-36 148.0,0 M148.0,0 l-11,-4 M148.0,0 l-2,-12", "b"], ["t", 124.0, -32.4, "−2", "b", 22], ["path", "M160.0,0 Q184.0,-36 208.0,0 M208.0,0 l-11,-4 M208.0,0 l-2,-12", "b"], ["t", 184.0, -32.4, "−2", "b", 22], ["t", 154.0, 33.0, "?", "b", 32], ["t", 214.0, 33.0, "?", "b", 32]]}],
+    ["Check. Jump back 2 more. We land on 22.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["path", "M40.0,0 Q64.0,-36 88.0,0 M88.0,0 l-11,-4 M88.0,0 l-2,-12", "b"], ["t", 64.0, -32.4, "−2", "b", 22], ["path", "M100.0,0 Q124.0,-36 148.0,0 M148.0,0 l-11,-4 M148.0,0 l-2,-12", "b"], ["t", 124.0, -32.4, "−2", "b", 22], ["path", "M160.0,0 Q184.0,-36 208.0,0 M208.0,0 l-11,-4 M208.0,0 l-2,-12", "b"], ["t", 184.0, -32.4, "−2", "b", 22], ["path", "M220.0,0 Q244.0,-36 268.0,0 M268.0,0 l-11,-4 M268.0,0 l-2,-12", "b"], ["t", 244.0, -32.4, "−2", "b", 22], ["t", 154.0, 33.0, "?", "b", 32], ["t", 214.0, 33.0, "?", "b", 32]]}],
+    ["So write the 2 missing numbers.", {"k": "own", "crop": [-4, -54, 316, 130], "marks": [["t", 154.0, 33.0, "?", "b", 32], ["t", 214.0, 33.0, "?", "b", 32]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: Huda's mistake.",
   "steps": [
-   "Read the colored numbers: 12, 14, 15.",
+   "Read the yellow numbers in order.",
    "The 2s skip 1 number each time.",
-   "After 14, skip 15. The next 2 is 16.",
-   "So the mistake is 15. Circle 15. Huda should color 16."
+   "From 12, skip 13. We land on 14.",
+   "Jump 2 more from 14. Look where we land.",
+   "So 14 + 2 = 16. Huda's mistake is 15. Circle 15."
   ],
   "why": "15 is only 1 more than 14. 2 more than 14 is 16.",
   "say": [
@@ -273,7 +436,22 @@
    "After 14 comes 16, not 15.",
    "I circle 15."
   ],
-  "answer": "Huda's mistake is 15. Huda should color 16."
+  "answer": "Huda's mistake is 15. Huda should color 16.",
+  "pic": {
+   "fp": "nzrpxn",
+   "make": [
+    ["Lay number cards 11 to 30.", {"k": "gk", "p": [["hs", 11, 30]]}],
+    ["Put a red cube on 12. Skip 1 card. Put a cube on 14.", {"k": "gk", "p": [["hs", 11, 30, {"m": {"12": "r", "14": "r"}, "a": [[12, 14]]}]]}],
+    ["Skip 1 card again. Where does the next cube go?", {"k": "gk", "p": [["hs", 11, 30, {"m": {"12": "r", "14": "r"}, "a": [[12, 14], [14, 16]]}]]}],
+    ["Look at Huda's yellow numbers. Are they the same?", [{"k": "gk", "p": [["hs", 11, 30, {"m": {"12": "r", "14": "r"}, "a": [[12, 14], [14, 16]]}]]}, {"k": "own", "h": 130}]]
+   ],
+   "see": [
+    ["Say the yellow numbers. Huda colors the 2s.", {"k": "own", "crop": [-4, -46, 476, 150]}],
+    ["The 2s skip 1 number. From 12, skip 13.", {"k": "own", "crop": [-4, -46, 476, 150], "marks": [["path", "M77.0,4 Q119.0,-32 161.0,4 M161.0,4 l-11,-4 M161.0,4 l-2,-12", "b"], ["t", 119.0, -28.4, "+2", "b", 22]]}],
+    ["Jump 2 more from 14. Is this number yellow?", {"k": "own", "crop": [-4, -46, 476, 150], "marks": [["path", "M77.0,4 Q119.0,-32 161.0,4 M161.0,4 l-11,-4 M161.0,4 l-2,-12", "b"], ["t", 119.0, -28.4, "+2", "b", 22], ["path", "M169.0,4 Q211.0,-32 253.0,4 M253.0,4 l-11,-4 M253.0,4 l-2,-12", "b"], ["t", 211.0, -28.4, "+2", "b", 22]]}],
+    ["So circle the yellow number that is not right.", {"k": "own", "crop": [-4, -46, 476, 150]}]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 5 + 5 = ?",
@@ -334,5 +512,51 @@
    "10, 11, 12, 13."
   ],
   "answer": "The missing number is 13."
+ },
+ "pre-1": {
+  "goal": "We find: 2 more than 6.",
+  "steps": [
+   "Start at 6.",
+   "2 more is 2 jumps.",
+   "Jump 1: we land on 7. Jump 1 more.",
+   "So 2 more than 6 is 8. Write 8."
+  ],
+  "why": "2 more means count on 2.",
+  "say": [
+   "Start at 6.",
+   "7, 8.",
+   "2 more than 6 is 8."
+  ],
+  "answer": "2 more than 6 is 8.",
+  "pic": {
+   "fp": "1il080n",
+   "see": [
+    ["Put a finger on 6.", {"k": "own", "crop": [0, -34, 328, 122], "marks": [["dot", 80, 30, "r"]]}],
+    ["2 more is 2 jumps. Jump 1, then 1 more.", {"k": "own", "crop": [0, -34, 328, 122], "marks": [["dot", 80, 30, "r"], ["path", "M82,18 Q107.5,-18 133,18 M133,18 l-11,-4 M133,18 l-2,-12", "b"], ["t", 107.5, -14.399999999999999, "+1", "b", 22], ["path", "M139,18 Q164.5,-18 190,18 M190,18 l-11,-4 M190,18 l-2,-12", "b"], ["t", 164.5, -14.399999999999999, "+1", "b", 22], ["fill", 174, 48, 36, 36, "w"], ["t", 192, 64, "?", "b", 30]]}],
+    ["So write where you land.", [{"k": "own", "h": 150, "marks": [["fill", 174, 48, 36, 36, "w"], ["t", 192, 64, "?", "b", 30]]}, {"k": "gk", "p": [["eq", "6 + 2 = [?]", 44]]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many socks are in 1 pair.",
+  "steps": [
+   "Look at 1 pair of socks.",
+   "Touch each sock. Count.",
+   "So 1, 2. There are 2 socks in 1 pair."
+  ],
+  "why": "A pair is always 2 things that go together.",
+  "say": [
+   "1, 2.",
+   "1 pair is 2 socks."
+  ],
+  "answer": "There are 2 socks in 1 pair.",
+  "pic": {
+   "fp": "60lcr2",
+   "see": [
+    ["Look at the socks. This is 1 pair.", {"k": "own", "crop": [0, 0, 140, 122]}],
+    ["Touch each sock. Count.", {"k": "own", "crop": [0, 0, 140, 122], "marks": [["t", 43, 106, "1", "b", 24], ["t", 105, 106, "?", "b", 24]]}],
+    ["So write how many socks.", {"k": "own", "crop": [0, 0, 140, 122]}]
+   ]
+  }
  }
 }

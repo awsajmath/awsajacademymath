@@ -365,5 +365,67 @@
    "Hundredths are worth 0.01."
   ],
   "answer": "The Hundredths column is worth 0.01."
+ },
+ "wedo-0": {
+  "goal": "We decide: is the 3 in 20.31 worth 3 tens?",
+  "steps": [
+   "The tens digit of 20.31 is 2, not 3.",
+   "The 3 is the first digit after the point.",
+   "The first column after the point is the tenths column.",
+   "So the 3 is worth 3 tenths, or 0.3. Eman is not right: circle No."
+  ],
+  "why": "The column tells us what a digit is worth. Tens and tenths are not the same.",
+  "say": [
+   "The 3 is after the point.",
+   "It is in the tenths column.",
+   "The 3 is worth 3 tenths."
+  ],
+  "answer": "No. The 3 is in the tenths column, so it is worth 3 tenths (0.3).",
+  "pic": {
+   "fp": "yl5o5w",
+   "make": [
+    ["Build 20.31 with counters. Put the counters for each digit in its own column.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "t": 3, "h": 1}]}],
+    ["Look at the 3 counters for the digit 3. They are in the t column. What does t mean?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "t": 3, "h": 1}], "hl": ["t"]}],
+    ["Under it, build Eman's 3 tens. Are the 3 counters in the same column?", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "t": 3, "h": 1}, {"T": 3}]}]
+   ],
+   "see": [
+    ["Read Eman's words. Look at the number 20.31 in the chart.", {"k": "own"}],
+    ["Find the digit 3. It is after the point. What is the name of its column?", {"k": "own", "marks": [["ring", 247, 7, 114, 134]]}],
+    ["Tth is short for tenths. Eman says tens. Look at the 2 columns.", {"k": "own", "marks": [["ring", 247, 7, 114, 134], ["ring", 7, 7, 114, 134]]}],
+    ["Look at 3 counters of each kind. Which ones fit the column of the 3?", [{"k": "own", "marks": [["ring", 247, 7, 114, 134]], "h": 150}, {"k": "gk", "p": [["row", ["col", ["t", "3 tens"], ["pvc", [10], [3]]], ["col", ["t", "3 tenths"], ["pvc", [0.1], [3]]]]]}]],
+    ["So circle Yes or No. Write what the 3 is worth.", [{"k": "own", "marks": [["ring", 247, 7, 114, 134]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is the number in the chart 3.4?",
+  "steps": [
+   "Count the ones: 3.",
+   "Count the tenths: there are 0. Write 0 in that column.",
+   "Count the hundredths: 4.",
+   "So the number is 3.04, not 3.4. Laith is not right: circle No."
+  ],
+  "why": "The 0 keeps the tenths column. It shows that the 4 is 4 hundredths.",
+  "say": [
+   "3 ones, 0 tenths, 4 hundredths.",
+   "Write 0 in the empty column.",
+   "The number is 3.04."
+  ],
+  "answer": "No. There are 0 tenths and 4 hundredths, so the number is 3.04.",
+  "pic": {
+   "fp": "zfjq4t",
+   "make": [
+    ["Take 3 ones and 4 hundredths. Put them in the chart.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "h": 4}]}],
+    ["Look at the tenths column. How many counters are in it?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "h": 4}], "hl": ["t"]}],
+    ["Under it, build Laith's number, 3.4: 3 ones and 4 tenths. Are the 2 rows the same?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 3, "h": 4}, {"O": 3, "t": 4}]}]
+   ],
+   "see": [
+    ["Read Laith's words. Look at the counters in the chart.", {"k": "own"}],
+    ["Count the counters in the ones column and in the hundredths column. How many?", {"k": "own", "marks": [["ring", 7, 51, 144, 100], ["ring", 307, 51, 144, 100]]}],
+    ["There are 3 ones and 4 hundredths. Now look at the tenths. How many?", {"k": "own", "marks": [["t", 79, 137, "3", "r"], ["ring", 157, 51, 144, 100], ["t", 229, 101, "?", "r", 30], ["t", 410, 140, "4", "r"]]}],
+    ["Laith's 3.4 has the 4 in the tenths column. Where are the 4 counters?", [{"k": "own", "marks": [["ring", 307, 51, 144, 100]], "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["3.4"], "hl": ["t"]}]],
+    ["So circle Yes or No. Then write a digit for every column.", [{"k": "own", "marks": [["t", 79, 137, "3", "r"], ["t", 229, 101, "?", "r", 30], ["t", 410, 140, "4", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

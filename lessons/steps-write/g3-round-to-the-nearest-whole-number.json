@@ -88,18 +88,33 @@
  "wedo-1": {
   "goal": "We find: the 2 whole numbers next to 7.4, then 7.4 rounded.",
   "steps": [
-   "Count in tenths: 7.1, 7.2 and on to 7.9, then 8.",
-   "7.4 is between 7 and 8.",
+   "The line goes from 7.1 to 7.9. The ends are the whole numbers before and after.",
    "Mark halfway: 7.5. 7.4 is before halfway.",
+   "Go back to the nearer end.",
    "So the whole numbers are 7 and 8. 7.4 rounds to 7."
   ],
-  "why": "7.4 is before 7.5, so it is nearer 7.",
+  "why": "7.4 is before 7.5, and that makes it nearer to 7.",
   "say": [
    "7.4 is between 7 and 8.",
    "It is before halfway.",
    "7.4 rounds to 7."
   ],
-  "answer": "the whole numbers are 7 and 8. 7.4 rounds to 7."
+  "answer": "The whole numbers are 7 and 8. 7.4 rounds to 7.",
+  "pic": {
+   "fp": "1hx72tx",
+   "make": [
+    ["Make a floor line in tenths, from 7.1 to 7.9. Which whole number cards go at the ends?", {"k": "line", "lo": 7, "hi": 8, "step": 0.1, "lab": [7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9], "ask": [7, 8]}],
+    ["Put a note at 7.5. It is halfway. Stand on 7.4. Are you before or after the note?", {"k": "line", "lo": 7, "hi": 8, "step": 0.1, "lab": [7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9], "ask": [7, 8], "half": 7.5, "pts": [[7.4, "you", "r"]]}],
+    ["You are before halfway. Count the steps to each end. Which end is nearer?", {"k": "line", "lo": 7, "hi": 8, "step": 0.1, "lab": [7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9], "ask": [7, 8], "half": 7.5, "pts": [[7.4, "you", "r"]], "jumps": [[7.4, 7, "? steps", "b"], [7.4, 8, "? steps", "b"]]}]
+   ],
+   "see": [
+    ["Look at the line. It goes up in tenths. The 2 ends are empty.", {"k": "own", "crop": [-3, -2, 686, 110]}],
+    ["Look at the ends. Which whole number is before 7.1? Which is after 7.9?", {"k": "own", "marks": [["t", 34, 81, "?", "r", 26], ["t", 646, 81, "?", "r", 26]], "crop": [-3, -2, 686, 110]}],
+    ["Find 7.4. The line at 7.5 is halfway. Is 7.4 before or after halfway?", {"k": "own", "marks": [["line", 340, 18, 340, 57, "p"], ["dot", 278.8, 40, "r"], ["t", 340, 4, "halfway", "p", 26]], "crop": [-3, -14, 686, 122]}],
+    ["7.4 is before halfway. Which end is nearer?", {"k": "own", "marks": [["line", 340, 18, 340, 57, "p"], ["dot", 278.8, 40, "r"], ["t", 340, 4, "halfway", "p", 26], ["arrow", 250, 12, 60, 12, "r"], ["arrow", 430, 12, 620, 12, "r"], ["t", 160, -4, "?", "r", 22], ["t", 520, -4, "?", "r", 22]], "crop": [-3, -34, 686, 142]}],
+    ["So write the 2 whole numbers. Then write what 7.4 rounds to.", {"k": "own", "marks": [["dot", 278.8, 40, "r"], ["t", 34, 81, "?", "r", 26], ["t", 646, 81, "?", "r", 26]], "crop": [-3, -2, 686, 110]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is Nasser right that 8.2 rounds to 7?",

@@ -47,21 +47,37 @@
   "answer": "Yes, 3 is a factor of 12. 3 × 4 = 12."
  },
  "ido-0": {
-  "goal": "We find: the factors of 7 and of 8, and whether each is prime or composite.",
+  "goal": "We find: the factors of 7 and 8, and if they are prime or composite.",
   "steps": [
-   "A prime has exactly 2 factors. Composite has more.",
-   "7: only 1 row of 7. Factors 1 and 7.",
-   "8: 1 row of 8 or 2 rows of 4. Factors 1, 2, 4, 8.",
-   "Count: 7 has 2 factors. 8 has 4.",
-   "So 7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite)."
+   "7 makes only 1 row of 7. Its factors are 1 and 7.",
+   "7 has exactly 2 factors.",
+   "8 makes 1 row of 8 and 2 rows of 4.",
+   "Its factors are 1, 2, 4 and 8. That is 4 factors.",
+   "So 7 is prime and 8 is composite."
   ],
-  "why": "7 has exactly 2 factors. 8 has 4 factors.",
+  "why": "A prime number has exactly 2 factors. A composite number has more than 2.",
   "say": [
-   "A prime has exactly 2 factors.",
-   "7: 1 and 7, prime.",
-   "8: 1, 2, 4, 8, composite."
+   "7 has 2 factors.",
+   "8 has 4 factors.",
+   "Prime has exactly 2 factors."
   ],
-  "answer": "7: 1 and 7, prime. 8: 1, 2, 4 and 8, composite."
+  "answer": "7: 1 and 7, prime. 8: 1, 2, 4 and 8, composite.",
+  "pic": {
+   "fp": "1v73c61",
+   "make": [
+    ["Take 7 cubes. Make 1 row. Now try 2 equal rows. Does it work?", [{"k": "arr", "r": 1, "c": 7, "as": "cube"}, {"k": "arr", "r": 2, "c": 4, "as": "cube", "on": 7}]],
+    ["No, one place is empty. 7 cubes make only 1 row of 7. Now make 1 row of 8.", {"k": "arr", "r": 1, "c": 8, "as": "cube"}],
+    ["Try 2 equal rows with 8 cubes. Does it work?", {"k": "arr", "r": 2, "c": 4, "as": "cube"}],
+    ["Yes, it works. Try 3 equal rows with 8 cubes. Does it work?", {"k": "arr", "r": 3, "c": 3, "as": "cube", "on": 8}]
+   ],
+   "see": [
+    ["Look at the rows of dots. 7 dots make 1 rectangle. 8 dots make 2 rectangles.", {"k": "own", "marks": [], "crop": [-6, -6, 536, 108]}],
+    ["Find the factors of 7. Read the 2 numbers under the dots.", [{"k": "own", "marks": [["path", "M2,14 H168 V86 H2 Z", "r"]], "crop": [-6, -6, 536, 108], "h": 130}, {"k": "eq", "rows": ["7: ? , ?"]}]],
+    ["The factors of 7 are 1 and 7. Now find the factors of 8. Start with 1 × 8.", [{"k": "own", "marks": [["path", "M212,2 H402 V70 H212 Z", "r"]], "crop": [-6, -6, 536, 108], "h": 130}, {"k": "eq", "rows": ["7: 1, 7", "8: ? , ? , ..."]}]],
+    ["1 and 8 are factors of 8. Look at the other rectangle. Which factors does it show?", [{"k": "own", "marks": [["path", "M424,2 H522 V94 H424 Z", "r"]], "crop": [-6, -6, 536, 108], "h": 130}, {"k": "eq", "rows": ["7: 1, 7", "8: 1, ? , ? , 8"]}]],
+    ["So write all the factors. Then count them: prime has exactly 2, composite has more.", [{"k": "eq", "rows": ["7: 1, 7", "8: 1, ? , ? , 8"]}, {"k": "cards", "items": [["prime", "exactly 2 factors"], ["composite", "more than 2 factors"]]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We decide: is 1 prime? Is 2 prime?",
@@ -77,10 +93,25 @@
    "1 is not prime.",
    "2 is prime."
   ],
-  "answer": "1 is not prime. 2 is prime."
+  "answer": "1 is not prime. 2 is prime.",
+  "pic": {
+   "fp": "gp6ixu",
+   "make": [
+    ["Take 1 cube. Make a rectangle. How many ways can you do it?", {"k": "arr", "r": 1, "c": 1, "as": "cube"}],
+    ["Only 1 way: 1 × 1. Take 2 cubes. Make a rectangle. What are the 2 side numbers?", {"k": "arr", "r": 1, "c": 2, "as": "cube"}],
+    ["The sides are 1 and 2. Compare the 2 rectangles. Which one has 2 different side numbers?", [{"k": "arr", "r": 1, "c": 1, "as": "cube", "side": "1 × 1"}, {"k": "arr", "r": 1, "c": 2, "as": "cube", "side": "1 × 2"}]]
+   ],
+   "see": [
+    ["Look at the dots for 1 and the dots for 2.", {"k": "own", "marks": [], "crop": [-6, -6, 244, 88]}],
+    ["1 makes only 1 × 1. How many different factors does 1 have?", [{"k": "own", "marks": [["path", "M6,0 H82 V74 H6 Z", "r"]], "crop": [-6, -6, 244, 88], "h": 150}, {"k": "eq", "rows": ["Factors of 1: ?"]}]],
+    ["1 has 1 factor. Now look at 2. How many factors does 2 have?", [{"k": "own", "marks": [["path", "M150,0 H228 V74 H150 Z", "r"]], "crop": [-6, -6, 244, 88], "h": 150}, {"k": "eq", "rows": ["Factors of 1: 1", "Factors of 2: ?"]}]],
+    ["2 has 2 factors: 1 and 2. A prime number has exactly 2 factors.", [{"k": "eq", "rows": ["Factors of 1: 1", "Factors of 2: 1, 2"]}, {"k": "cards", "items": [["prime", "exactly 2 factors"], ["not prime", "1 factor, or more than 2"]]}]],
+    ["So decide: is 1 prime? Is 2 prime?", [{"k": "own", "marks": [], "crop": [-6, -6, 244, 88], "h": 150}, {"k": "cards", "items": [["1", "prime or not?"], ["2", "prime or not?"]]}]]
+   ]
+  }
  },
  "ido-2": {
-  "goal": "We find: the primes to 30 with a sieve.",
+  "goal": "We find: the prime numbers to 30.",
   "steps": [
    "Cross out 1. It has only 1 factor.",
    "Ring 2. Cross out the other multiples of 2.",
@@ -88,13 +119,28 @@
    "Ring 5. Cross out the other multiples of 5.",
    "So the primes to 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29."
   ],
-  "why": "The numbers left have no factors but 1 and themselves.",
+  "why": "Each number we cross out has more than 2 factors, but 1 has only 1 factor. The numbers left have exactly 2 factors.",
   "say": [
    "Cross out 1.",
    "Cross out multiples of 2, 3, 5.",
    "The numbers left are prime."
   ],
-  "answer": "The primes to 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29."
+  "answer": "The primes to 30 are 2, 3, 5, 7, 11, 13, 17, 19, 23 and 29.",
+  "pic": {
+   "fp": "1kukq7i",
+   "make": [
+    ["Take 7 cubes. Try to make 2 equal rows. Can you do it?", {"k": "arr", "r": 2, "c": 4, "as": "cube", "on": 7}],
+    ["No. 7 is only 1 row of 7. Keep 7. Take 6 cubes. Try 2 equal rows.", {"k": "arr", "r": 2, "c": 3, "as": "cube"}],
+    ["Yes. 6 is 2 rows of 3. 6 is not prime. Cover 6 on the number cards. Test 9 next.", [{"k": "arr", "r": 3, "c": 3, "as": "cube"}, {"k": "own", "marks": [["fill", 6, 6, 46, 46, "w"], ["t", 29, 30, "1", "n", 22], ["fill", 56, 6, 46, 46, "w"], ["t", 79, 30, "2", "n", 22], ["fill", 106, 6, 46, 46, "w"], ["t", 129, 30, "3", "n", 22], ["fill", 156, 6, 46, 46, "w"], ["t", 179, 30, "4", "n", 22], ["fill", 206, 6, 46, 46, "w"], ["t", 229, 30, "5", "n", 22], ["fill", 256, 6, 46, 46, "w"], ["fill", 256, 6, 46, 46, "y"], ["t", 279, 30, "6", "n", 22], ["fill", 306, 6, 46, 46, "w"], ["t", 329, 30, "7", "n", 22], ["path", "M308,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 356, 6, 46, 46, "w"], ["t", 379, 30, "8", "n", 22], ["fill", 406, 6, 46, 46, "w"], ["t", 429, 30, "9", "n", 22], ["fill", 456, 6, 46, 46, "w"], ["t", 479, 30, "10", "n", 22], ["fill", 6, 56, 46, 46, "w"], ["t", 29, 80, "11", "n", 22], ["fill", 56, 56, 46, 46, "w"], ["t", 79, 80, "12", "n", 22], ["fill", 106, 56, 46, 46, "w"], ["t", 129, 80, "13", "n", 22], ["fill", 156, 56, 46, 46, "w"], ["t", 179, 80, "14", "n", 22], ["fill", 206, 56, 46, 46, "w"], ["t", 229, 80, "15", "n", 22], ["fill", 256, 56, 46, 46, "w"], ["t", 279, 80, "16", "n", 22], ["fill", 306, 56, 46, 46, "w"], ["t", 329, 80, "17", "n", 22], ["fill", 356, 56, 46, 46, "w"], ["t", 379, 80, "18", "n", 22], ["fill", 406, 56, 46, 46, "w"], ["t", 429, 80, "19", "n", 22], ["fill", 456, 56, 46, 46, "w"], ["t", 479, 80, "20", "n", 22], ["fill", 6, 106, 46, 46, "w"], ["t", 29, 130, "21", "n", 22], ["fill", 56, 106, 46, 46, "w"], ["t", 79, 130, "22", "n", 22], ["fill", 106, 106, 46, 46, "w"], ["t", 129, 130, "23", "n", 22], ["fill", 156, 106, 46, 46, "w"], ["t", 179, 130, "24", "n", 22], ["fill", 206, 106, 46, 46, "w"], ["t", 229, 130, "25", "n", 22], ["fill", 256, 106, 46, 46, "w"], ["t", 279, 130, "26", "n", 22], ["fill", 306, 106, 46, 46, "w"], ["t", 329, 130, "27", "n", 22], ["fill", 356, 106, 46, 46, "w"], ["t", 379, 130, "28", "n", 22], ["fill", 406, 106, 46, 46, "w"], ["t", 429, 130, "29", "n", 22], ["fill", 456, 106, 46, 46, "w"], ["t", 479, 130, "30", "n", 22]]}]]
+   ],
+   "see": [
+    ["Look at the numbers 1 to 30. 1 has only 1 factor. Is 1 prime?", {"k": "own", "marks": [["fill", 6, 6, 46, 46, "w"], ["fill", 6, 6, 46, 46, "y"], ["t", 29, 30, "1", "n", 22], ["fill", 56, 6, 46, 46, "w"], ["t", 79, 30, "2", "n", 22], ["fill", 106, 6, 46, 46, "w"], ["t", 129, 30, "3", "n", 22], ["fill", 156, 6, 46, 46, "w"], ["t", 179, 30, "4", "n", 22], ["fill", 206, 6, 46, 46, "w"], ["t", 229, 30, "5", "n", 22], ["fill", 256, 6, 46, 46, "w"], ["t", 279, 30, "6", "n", 22], ["fill", 306, 6, 46, 46, "w"], ["t", 329, 30, "7", "n", 22], ["fill", 356, 6, 46, 46, "w"], ["t", 379, 30, "8", "n", 22], ["fill", 406, 6, 46, 46, "w"], ["t", 429, 30, "9", "n", 22], ["fill", 456, 6, 46, 46, "w"], ["t", 479, 30, "10", "n", 22], ["fill", 6, 56, 46, 46, "w"], ["t", 29, 80, "11", "n", 22], ["fill", 56, 56, 46, 46, "w"], ["t", 79, 80, "12", "n", 22], ["fill", 106, 56, 46, 46, "w"], ["t", 129, 80, "13", "n", 22], ["fill", 156, 56, 46, 46, "w"], ["t", 179, 80, "14", "n", 22], ["fill", 206, 56, 46, 46, "w"], ["t", 229, 80, "15", "n", 22], ["fill", 256, 56, 46, 46, "w"], ["t", 279, 80, "16", "n", 22], ["fill", 306, 56, 46, 46, "w"], ["t", 329, 80, "17", "n", 22], ["fill", 356, 56, 46, 46, "w"], ["t", 379, 80, "18", "n", 22], ["fill", 406, 56, 46, 46, "w"], ["t", 429, 80, "19", "n", 22], ["fill", 456, 56, 46, 46, "w"], ["t", 479, 80, "20", "n", 22], ["fill", 6, 106, 46, 46, "w"], ["t", 29, 130, "21", "n", 22], ["fill", 56, 106, 46, 46, "w"], ["t", 79, 130, "22", "n", 22], ["fill", 106, 106, 46, 46, "w"], ["t", 129, 130, "23", "n", 22], ["fill", 156, 106, 46, 46, "w"], ["t", 179, 130, "24", "n", 22], ["fill", 206, 106, 46, 46, "w"], ["t", 229, 130, "25", "n", 22], ["fill", 256, 106, 46, 46, "w"], ["t", 279, 130, "26", "n", 22], ["fill", 306, 106, 46, 46, "w"], ["t", 329, 130, "27", "n", 22], ["fill", 356, 106, 46, 46, "w"], ["t", 379, 130, "28", "n", 22], ["fill", 406, 106, 46, 46, "w"], ["t", 429, 130, "29", "n", 22], ["fill", 456, 106, 46, 46, "w"], ["t", 479, 130, "30", "n", 22]]}],
+    ["No. Cross out 1. Ring 2. Which other numbers are in the 2 times table?", {"k": "own", "marks": [["fill", 6, 6, 46, 46, "w"], ["t", 29, 30, "1", "n", 22], ["line", 11, 47, 47, 11, "r"], ["fill", 56, 6, 46, 46, "w"], ["t", 79, 30, "2", "n", 22], ["path", "M58,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 106, 6, 46, 46, "w"], ["t", 129, 30, "3", "n", 22], ["fill", 156, 6, 46, 46, "w"], ["t", 179, 30, "4", "n", 22], ["fill", 206, 6, 46, 46, "w"], ["t", 229, 30, "5", "n", 22], ["fill", 256, 6, 46, 46, "w"], ["t", 279, 30, "6", "n", 22], ["fill", 306, 6, 46, 46, "w"], ["t", 329, 30, "7", "n", 22], ["fill", 356, 6, 46, 46, "w"], ["t", 379, 30, "8", "n", 22], ["fill", 406, 6, 46, 46, "w"], ["t", 429, 30, "9", "n", 22], ["fill", 456, 6, 46, 46, "w"], ["t", 479, 30, "10", "n", 22], ["fill", 6, 56, 46, 46, "w"], ["t", 29, 80, "11", "n", 22], ["fill", 56, 56, 46, 46, "w"], ["t", 79, 80, "12", "n", 22], ["fill", 106, 56, 46, 46, "w"], ["t", 129, 80, "13", "n", 22], ["fill", 156, 56, 46, 46, "w"], ["t", 179, 80, "14", "n", 22], ["fill", 206, 56, 46, 46, "w"], ["t", 229, 80, "15", "n", 22], ["fill", 256, 56, 46, 46, "w"], ["t", 279, 80, "16", "n", 22], ["fill", 306, 56, 46, 46, "w"], ["t", 329, 80, "17", "n", 22], ["fill", 356, 56, 46, 46, "w"], ["t", 379, 80, "18", "n", 22], ["fill", 406, 56, 46, 46, "w"], ["t", 429, 80, "19", "n", 22], ["fill", 456, 56, 46, 46, "w"], ["t", 479, 80, "20", "n", 22], ["fill", 6, 106, 46, 46, "w"], ["t", 29, 130, "21", "n", 22], ["fill", 56, 106, 46, 46, "w"], ["t", 79, 130, "22", "n", 22], ["fill", 106, 106, 46, 46, "w"], ["t", 129, 130, "23", "n", 22], ["fill", 156, 106, 46, 46, "w"], ["t", 179, 130, "24", "n", 22], ["fill", 206, 106, 46, 46, "w"], ["t", 229, 130, "25", "n", 22], ["fill", 256, 106, 46, 46, "w"], ["t", 279, 130, "26", "n", 22], ["fill", 306, 106, 46, 46, "w"], ["t", 329, 130, "27", "n", 22], ["fill", 356, 106, 46, 46, "w"], ["t", 379, 130, "28", "n", 22], ["fill", 406, 106, 46, 46, "w"], ["t", 429, 130, "29", "n", 22], ["fill", 456, 106, 46, 46, "w"], ["t", 479, 130, "30", "n", 22]]}],
+    ["Cross out 4, 6, 8 and all the even numbers after 2. Ring 3. What is left in the 3 times table?", {"k": "own", "marks": [["fill", 6, 6, 46, 46, "w"], ["t", 29, 30, "1", "n", 22], ["line", 11, 47, 47, 11, "r"], ["fill", 56, 6, 46, 46, "w"], ["t", 79, 30, "2", "n", 22], ["path", "M58,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 106, 6, 46, 46, "w"], ["t", 129, 30, "3", "n", 22], ["path", "M108,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 156, 6, 46, 46, "w"], ["t", 179, 30, "4", "n", 22], ["line", 161, 47, 197, 11, "r"], ["fill", 206, 6, 46, 46, "w"], ["t", 229, 30, "5", "n", 22], ["fill", 256, 6, 46, 46, "w"], ["t", 279, 30, "6", "n", 22], ["line", 261, 47, 297, 11, "r"], ["fill", 306, 6, 46, 46, "w"], ["t", 329, 30, "7", "n", 22], ["fill", 356, 6, 46, 46, "w"], ["t", 379, 30, "8", "n", 22], ["line", 361, 47, 397, 11, "r"], ["fill", 406, 6, 46, 46, "w"], ["t", 429, 30, "9", "n", 22], ["fill", 456, 6, 46, 46, "w"], ["t", 479, 30, "10", "n", 22], ["line", 461, 47, 497, 11, "r"], ["fill", 6, 56, 46, 46, "w"], ["t", 29, 80, "11", "n", 22], ["fill", 56, 56, 46, 46, "w"], ["t", 79, 80, "12", "n", 22], ["line", 61, 97, 97, 61, "r"], ["fill", 106, 56, 46, 46, "w"], ["t", 129, 80, "13", "n", 22], ["fill", 156, 56, 46, 46, "w"], ["t", 179, 80, "14", "n", 22], ["line", 161, 97, 197, 61, "r"], ["fill", 206, 56, 46, 46, "w"], ["t", 229, 80, "15", "n", 22], ["fill", 256, 56, 46, 46, "w"], ["t", 279, 80, "16", "n", 22], ["line", 261, 97, 297, 61, "r"], ["fill", 306, 56, 46, 46, "w"], ["t", 329, 80, "17", "n", 22], ["fill", 356, 56, 46, 46, "w"], ["t", 379, 80, "18", "n", 22], ["line", 361, 97, 397, 61, "r"], ["fill", 406, 56, 46, 46, "w"], ["t", 429, 80, "19", "n", 22], ["fill", 456, 56, 46, 46, "w"], ["t", 479, 80, "20", "n", 22], ["line", 461, 97, 497, 61, "r"], ["fill", 6, 106, 46, 46, "w"], ["t", 29, 130, "21", "n", 22], ["fill", 56, 106, 46, 46, "w"], ["t", 79, 130, "22", "n", 22], ["line", 61, 147, 97, 111, "r"], ["fill", 106, 106, 46, 46, "w"], ["t", 129, 130, "23", "n", 22], ["fill", 156, 106, 46, 46, "w"], ["t", 179, 130, "24", "n", 22], ["line", 161, 147, 197, 111, "r"], ["fill", 206, 106, 46, 46, "w"], ["t", 229, 130, "25", "n", 22], ["fill", 256, 106, 46, 46, "w"], ["t", 279, 130, "26", "n", 22], ["line", 261, 147, 297, 111, "r"], ["fill", 306, 106, 46, 46, "w"], ["t", 329, 130, "27", "n", 22], ["fill", 356, 106, 46, 46, "w"], ["t", 379, 130, "28", "n", 22], ["line", 361, 147, 397, 111, "r"], ["fill", 406, 106, 46, 46, "w"], ["t", 429, 130, "29", "n", 22], ["fill", 456, 106, 46, 46, "w"], ["t", 479, 130, "30", "n", 22], ["line", 461, 147, 497, 111, "r"]]}],
+    ["9, 15, 21 and 27 were left. Cross them out. Ring 5. What is left in the 5 times table?", {"k": "own", "marks": [["fill", 6, 6, 46, 46, "w"], ["t", 29, 30, "1", "n", 22], ["line", 11, 47, 47, 11, "r"], ["fill", 56, 6, 46, 46, "w"], ["t", 79, 30, "2", "n", 22], ["path", "M58,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 106, 6, 46, 46, "w"], ["t", 129, 30, "3", "n", 22], ["path", "M108,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 156, 6, 46, 46, "w"], ["t", 179, 30, "4", "n", 22], ["line", 161, 47, 197, 11, "r"], ["fill", 206, 6, 46, 46, "w"], ["t", 229, 30, "5", "n", 22], ["path", "M208,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 256, 6, 46, 46, "w"], ["t", 279, 30, "6", "n", 22], ["line", 261, 47, 297, 11, "r"], ["fill", 306, 6, 46, 46, "w"], ["t", 329, 30, "7", "n", 22], ["fill", 356, 6, 46, 46, "w"], ["t", 379, 30, "8", "n", 22], ["line", 361, 47, 397, 11, "r"], ["fill", 406, 6, 46, 46, "w"], ["t", 429, 30, "9", "n", 22], ["line", 411, 47, 447, 11, "r"], ["fill", 456, 6, 46, 46, "w"], ["t", 479, 30, "10", "n", 22], ["line", 461, 47, 497, 11, "r"], ["fill", 6, 56, 46, 46, "w"], ["t", 29, 80, "11", "n", 22], ["fill", 56, 56, 46, 46, "w"], ["t", 79, 80, "12", "n", 22], ["line", 61, 97, 97, 61, "r"], ["fill", 106, 56, 46, 46, "w"], ["t", 129, 80, "13", "n", 22], ["fill", 156, 56, 46, 46, "w"], ["t", 179, 80, "14", "n", 22], ["line", 161, 97, 197, 61, "r"], ["fill", 206, 56, 46, 46, "w"], ["t", 229, 80, "15", "n", 22], ["line", 211, 97, 247, 61, "r"], ["fill", 256, 56, 46, 46, "w"], ["t", 279, 80, "16", "n", 22], ["line", 261, 97, 297, 61, "r"], ["fill", 306, 56, 46, 46, "w"], ["t", 329, 80, "17", "n", 22], ["fill", 356, 56, 46, 46, "w"], ["t", 379, 80, "18", "n", 22], ["line", 361, 97, 397, 61, "r"], ["fill", 406, 56, 46, 46, "w"], ["t", 429, 80, "19", "n", 22], ["fill", 456, 56, 46, 46, "w"], ["t", 479, 80, "20", "n", 22], ["line", 461, 97, 497, 61, "r"], ["fill", 6, 106, 46, 46, "w"], ["t", 29, 130, "21", "n", 22], ["line", 11, 147, 47, 111, "r"], ["fill", 56, 106, 46, 46, "w"], ["t", 79, 130, "22", "n", 22], ["line", 61, 147, 97, 111, "r"], ["fill", 106, 106, 46, 46, "w"], ["t", 129, 130, "23", "n", 22], ["fill", 156, 106, 46, 46, "w"], ["t", 179, 130, "24", "n", 22], ["line", 161, 147, 197, 111, "r"], ["fill", 206, 106, 46, 46, "w"], ["t", 229, 130, "25", "n", 22], ["fill", 256, 106, 46, 46, "w"], ["t", 279, 130, "26", "n", 22], ["line", 261, 147, 297, 111, "r"], ["fill", 306, 106, 46, 46, "w"], ["t", 329, 130, "27", "n", 22], ["line", 311, 147, 347, 111, "r"], ["fill", 356, 106, 46, 46, "w"], ["t", 379, 130, "28", "n", 22], ["line", 361, 147, 397, 111, "r"], ["fill", 406, 106, 46, 46, "w"], ["t", 429, 130, "29", "n", 22], ["fill", 456, 106, 46, 46, "w"], ["t", 479, 130, "30", "n", 22], ["line", 461, 147, 497, 111, "r"]]}],
+    ["So cross out the last number in the 5 times table. The numbers left are prime. Write them.", [{"k": "own", "marks": [["fill", 6, 6, 46, 46, "w"], ["t", 29, 30, "1", "n", 22], ["line", 11, 47, 47, 11, "r"], ["fill", 56, 6, 46, 46, "w"], ["t", 79, 30, "2", "n", 22], ["path", "M58,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 106, 6, 46, 46, "w"], ["t", 129, 30, "3", "n", 22], ["path", "M108,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 156, 6, 46, 46, "w"], ["t", 179, 30, "4", "n", 22], ["line", 161, 47, 197, 11, "r"], ["fill", 206, 6, 46, 46, "w"], ["t", 229, 30, "5", "n", 22], ["path", "M208,29 a21,21 0 1 0 42,0 a21,21 0 1 0 -42,0", "g"], ["fill", 256, 6, 46, 46, "w"], ["t", 279, 30, "6", "n", 22], ["line", 261, 47, 297, 11, "r"], ["fill", 306, 6, 46, 46, "w"], ["t", 329, 30, "7", "n", 22], ["fill", 356, 6, 46, 46, "w"], ["t", 379, 30, "8", "n", 22], ["line", 361, 47, 397, 11, "r"], ["fill", 406, 6, 46, 46, "w"], ["t", 429, 30, "9", "n", 22], ["line", 411, 47, 447, 11, "r"], ["fill", 456, 6, 46, 46, "w"], ["t", 479, 30, "10", "n", 22], ["line", 461, 47, 497, 11, "r"], ["fill", 6, 56, 46, 46, "w"], ["t", 29, 80, "11", "n", 22], ["fill", 56, 56, 46, 46, "w"], ["t", 79, 80, "12", "n", 22], ["line", 61, 97, 97, 61, "r"], ["fill", 106, 56, 46, 46, "w"], ["t", 129, 80, "13", "n", 22], ["fill", 156, 56, 46, 46, "w"], ["t", 179, 80, "14", "n", 22], ["line", 161, 97, 197, 61, "r"], ["fill", 206, 56, 46, 46, "w"], ["t", 229, 80, "15", "n", 22], ["line", 211, 97, 247, 61, "r"], ["fill", 256, 56, 46, 46, "w"], ["t", 279, 80, "16", "n", 22], ["line", 261, 97, 297, 61, "r"], ["fill", 306, 56, 46, 46, "w"], ["t", 329, 80, "17", "n", 22], ["fill", 356, 56, 46, 46, "w"], ["t", 379, 80, "18", "n", 22], ["line", 361, 97, 397, 61, "r"], ["fill", 406, 56, 46, 46, "w"], ["t", 429, 80, "19", "n", 22], ["fill", 456, 56, 46, 46, "w"], ["t", 479, 80, "20", "n", 22], ["line", 461, 97, 497, 61, "r"], ["fill", 6, 106, 46, 46, "w"], ["t", 29, 130, "21", "n", 22], ["line", 11, 147, 47, 111, "r"], ["fill", 56, 106, 46, 46, "w"], ["t", 79, 130, "22", "n", 22], ["line", 61, 147, 97, 111, "r"], ["fill", 106, 106, 46, 46, "w"], ["t", 129, 130, "23", "n", 22], ["fill", 156, 106, 46, 46, "w"], ["t", 179, 130, "24", "n", 22], ["line", 161, 147, 197, 111, "r"], ["fill", 206, 106, 46, 46, "w"], ["t", 229, 130, "25", "n", 22], ["fill", 256, 106, 46, 46, "w"], ["t", 279, 130, "26", "n", 22], ["line", 261, 147, 297, 111, "r"], ["fill", 306, 106, 46, 46, "w"], ["t", 329, 130, "27", "n", 22], ["line", 311, 147, 347, 111, "r"], ["fill", 356, 106, 46, 46, "w"], ["t", 379, 130, "28", "n", 22], ["line", 361, 147, 397, 111, "r"], ["fill", 406, 106, 46, 46, "w"], ["t", 429, 130, "29", "n", 22], ["fill", 456, 106, 46, 46, "w"], ["t", 479, 130, "30", "n", 22], ["line", 461, 147, 497, 111, "r"]]}, {"k": "eq", "rows": ["Primes: 2, 3, 5, ? , ? , ..."]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We decide: is 9 prime?",
@@ -130,136 +176,15 @@
   "pic": {
    "fp": "ksjem7",
    "make": [
-    [
-     "Take 2 counters. Only 1 row works: 1 × 2. The factors of 2 are 1 and 2.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 2
-     }
-    ],
-    [
-     "Now make pairs. 2 counters make 1 pair. No counter is left over.",
-     {
-      "k": "grp",
-      "n": 1,
-      "each": 2,
-      "as": "dot",
-      "names": "1 pair"
-     }
-    ],
-    [
-     "Do the same with 3 counters. 1 counter is left over, and 3 is odd.",
-     {
-      "k": "grp",
-      "n": 1,
-      "each": 2,
-      "left": 1,
-      "as": "dot",
-      "names": "1 pair"
-     }
-    ]
+    ["Take 2 counters. Only 1 row works: 1 × 2. The factors of 2 are 1 and 2.", {"k": "arr", "r": 1, "c": 2}],
+    ["Now make pairs. 2 counters make 1 pair. No counter is left over.", {"k": "grp", "n": 1, "each": 2, "as": "dot", "names": "1 pair"}],
+    ["Do the same with 3 counters. 1 counter is left over, and 3 is odd.", {"k": "grp", "n": 1, "each": 2, "left": 1, "as": "dot", "names": "1 pair"}]
    ],
    "see": [
-    [
-     "Shade the prime numbers to 20. Each has exactly 2 factors.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "shade": [
-       2,
-       3,
-       5,
-       7,
-       11,
-       13,
-       17,
-       19
-      ]
-     }
-    ],
-    [
-     "“All” means every one. Look at the first shaded number, 2. Its factors are 1 and 2.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "shade": [
-       2,
-       3,
-       5,
-       7,
-       11,
-       13,
-       17,
-       19
-      ],
-      "ring": [
-       2
-      ]
-     }
-    ],
-    [
-     "Is 2 odd or even? The even numbers are 2, 4, 6, 8, 10 ...",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 10,
-      "step": 1,
-      "pts": [
-       [
-        2,
-        null,
-        "g"
-       ],
-       [
-        4,
-        null,
-        "g"
-       ],
-       [
-        6,
-        null,
-        "g"
-       ],
-       [
-        8,
-        null,
-        "g"
-       ],
-       [
-        10,
-        null,
-        "g"
-       ]
-      ],
-      "ring": [
-       2
-      ]
-     }
-    ],
-    [
-     "So decide: is every shaded number odd? Circle True or False.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "shade": [
-       2,
-       3,
-       5,
-       7,
-       11,
-       13,
-       17,
-       19
-      ],
-      "ring": [
-       2
-      ]
-     }
-    ]
+    ["Shade the prime numbers to 20. Each has exactly 2 factors.", {"k": "sq100", "nums": true, "upto": 20, "shade": [2, 3, 5, 7, 11, 13, 17, 19]}],
+    ["“All” means every one. Look at the first shaded number, 2. Its factors are 1 and 2.", {"k": "sq100", "nums": true, "upto": 20, "shade": [2, 3, 5, 7, 11, 13, 17, 19], "ring": [2]}],
+    ["Is 2 odd or even? The even numbers are 2, 4, 6, 8, 10 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[2, null, "g"], [4, null, "g"], [6, null, "g"], [8, null, "g"], [10, null, "g"]], "ring": [2]}],
+    ["So decide: is every shaded number odd? Circle True or False.", {"k": "sq100", "nums": true, "upto": 20, "shade": [2, 3, 5, 7, 11, 13, 17, 19], "ring": [2]}]
    ]
   }
  },
@@ -278,7 +203,23 @@
    "24 = 4 × 6.",
    "The primes: 2, 2, 2, 3."
   ],
-  "answer": "24 = 4 × 6, and 24 = 2 × 2 × 2 × 3."
+  "answer": "24 = 4 × 6, and 24 = 2 × 2 × 2 × 3.",
+  "pic": {
+   "fp": "jkbrwd",
+   "make": [
+    ["Take 24 cubes. Make rows of 6. How many rows are there?", {"k": "arr", "r": 4, "c": 6, "as": "cube", "top": "6", "side": "?"}],
+    ["There are 4 rows: 4 × 6. 4 is not prime. Split the 4 rows into 2 equal groups.", {"k": "arr", "r": 4, "c": 6, "as": "cube", "rcuts": [2], "top": "6", "side": "4"}],
+    ["4 = 2 × 2. Now look at the side of 6. Split 6 into equal groups in the same way.", {"k": "arr", "r": 4, "c": 6, "as": "cube", "rcuts": [2], "top": "? × ?", "side": "2 × 2"}]
+   ],
+   "see": [
+    ["Look at the factor tree. 24 is at the top. One branch is 6.", {"k": "own", "marks": []}],
+    ["24 is a number times 6. 24 = ? × 6", [{"k": "own", "marks": [["t", 82, 115, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["24 = ? × 6"]}]],
+    ["24 = 4 × 6. Write 4. Is 4 prime? No. 4 = ? × ?", [{"k": "own", "marks": [["t", 82, 115, "4", "b", 32], ["t", 43, 197, "?", "r", 32], ["t", 121, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["4 = ? × ?"]}]],
+    ["4 = 2 × 2. 2 is prime, stop there. Now look at 6. Is 6 prime?", {"k": "own", "marks": [["t", 82, 115, "4", "b", 32], ["t", 43, 197, "2", "b", 32], ["t", 121, 197, "2", "b", 32], ["path", "M204,89 H272 V141 H204 Z", "r"]]}],
+    ["6 is not prime. It is even. Start with 2. 6 = 2 × ?", [{"k": "own", "marks": [["t", 82, 115, "4", "b", 32], ["t", 43, 197, "2", "b", 32], ["t", 121, 197, "2", "b", 32], ["t", 199, 197, "2", "b", 32], ["t", 277, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["6 = 2 × ?"]}]],
+    ["So fill the last box. Then write the 4 numbers at the ends.", [{"k": "own", "marks": [["t", 82, 115, "4", "b", 32], ["t", 43, 197, "2", "b", 32], ["t", 121, 197, "2", "b", 32], ["t", 199, 197, "2", "b", 32], ["t", 277, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["24 = 2 × 2 × 2 × ?"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is 57 prime? We use a divisibility rule.",
@@ -298,150 +239,15 @@
   "pic": {
    "fp": "14m9203",
    "make": [
-    [
-     "Make 57 with counters: 5 tens and 7 ones.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 5,
-        "O": 7
-       }
-      ]
-     }
-    ],
-    [
-     "3 groups can share 3 tens. Exchange the other 2 tens for 20 ones: 27 ones.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 3,
-        "O": 27
-       }
-      ],
-      "add": {
-       "O": 20
-      }
-     }
-    ],
-    [
-     "Share the tens and the ones into 3 equal rows. Is any counter left over?",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 1,
-        "O": 9
-       },
-       {
-        "T": 1,
-        "O": 9
-       },
-       {
-        "T": 1,
-        "O": 9
-       }
-      ]
-     }
-    ]
+    ["Make 57 with counters: 5 tens and 7 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 7}]}],
+    ["3 groups can share 3 tens. Exchange the other 2 tens for 20 ones: 27 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 27}], "add": {"O": 20}}],
+    ["Share the tens and the ones into 3 equal rows. Is any counter left over?", {"k": "pv", "cols": "T O", "cnt": [{"T": 1, "O": 9}, {"T": 1, "O": 9}, {"T": 1, "O": 9}]}]
    ],
    "see": [
-    [
-     "Each ten is 9 and 1 more. Take out the 9s. 5 + 7 is left to test.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "57",
-        "parts": [
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          12,
-          "5 + 7",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "5 + 7 = 12. 12 makes 3 equal rows, and 12 is in the 3 times table.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 4,
-      "side": "3"
-     }
-    ],
-    [
-     "57 divides by 3 too. Draw 57 as 3 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "57",
-        "n": [
-         3,
-         19,
-         "?"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So find 1 part. Does 57 have more than 2 factors? Decide if it is prime. Circle.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "57",
-         "n": [
-          3,
-          19,
-          "?"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "57 = 3 × ?"
-       ]
-      }
-     ]
-    ]
+    ["Each ten is 9 and 1 more. Take out the 9s. 5 + 7 is left to test.", {"k": "bar", "rows": [{"top": "57", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [12, "5 + 7", "g"]]}]}],
+    ["5 + 7 = 12. 12 makes 3 equal rows, and 12 is in the 3 times table.", {"k": "arr", "r": 3, "c": 4, "side": "3"}],
+    ["57 divides by 3 too. Draw 57 as 3 equal parts.", {"k": "bar", "rows": [{"top": "57", "n": [3, 19, "?"]}]}],
+    ["So find 1 part. Does 57 have more than 2 factors? Decide if it is prime. Circle.", [{"k": "bar", "rows": [{"top": "57", "n": [3, 19, "?"]}]}, {"k": "eq", "rows": ["57 = 3 × ?"]}]]
    ]
   }
  },
@@ -465,302 +271,16 @@
   "pic": {
    "fp": "wtwkg3",
    "make": [
-    [
-     "Take 1 counter. It makes 1 row of 1. The number 1 has only 1 factor.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 1
-     }
-    ],
-    [
-     "Take 4 counters, then 6. Both make 2 equal rows.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 2
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 3
-      }
-     ]
-    ],
-    [
-     "Take 5 counters. Try 2 rows: there is a gap. Only 1 row works. Test 2, 3 and 7 too.",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 5
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 3,
-       "on": 5
-      }
-     ]
-    ]
+    ["Take 1 counter. It makes 1 row of 1. The number 1 has only 1 factor.", {"k": "arr", "r": 1, "c": 1}],
+    ["Take 4 counters, then 6. Both make 2 equal rows.", [{"k": "arr", "r": 2, "c": 2}, {"k": "arr", "r": 2, "c": 3}]],
+    ["Take 5 counters. Try 2 rows: there is a gap. Only 1 row works. Test 2, 3 and 7 too.", [{"k": "arr", "r": 1, "c": 5}, {"k": "arr", "r": 2, "c": 3, "on": 5}]]
    ],
    "see": [
-    [
-     "A prime has exactly 2 factors. Start with 1. It has only 1 factor.",
-     {
-      "k": "tab",
-      "head": [
-       "number",
-       "ways",
-       "factors"
-      ],
-      "rows": [
-       [
-        "1",
-        "1 × 1",
-        "1"
-       ],
-       [
-        "2",
-        "",
-        ""
-       ],
-       [
-        "3",
-        "",
-        ""
-       ],
-       [
-        "4",
-        "",
-        ""
-       ],
-       [
-        "5",
-        "",
-        ""
-       ],
-       [
-        "6",
-        "",
-        ""
-       ],
-       [
-        "7",
-        "",
-        ""
-       ]
-      ],
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     "Write the ways and the factors for 2 and 3.",
-     {
-      "k": "tab",
-      "head": [
-       "number",
-       "ways",
-       "factors"
-      ],
-      "rows": [
-       [
-        "1",
-        "1 × 1",
-        "1"
-       ],
-       [
-        "2",
-        "1 × 2",
-        "1, 2"
-       ],
-       [
-        "3",
-        "1 × 3",
-        "1, 3"
-       ],
-       [
-        "4",
-        "",
-        ""
-       ],
-       [
-        "5",
-        "",
-        ""
-       ],
-       [
-        "6",
-        "",
-        ""
-       ],
-       [
-        "7",
-        "",
-        ""
-       ]
-      ],
-      "hr": [
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "Do 4 and 5. 4 has one more way: 2 × 2.",
-     {
-      "k": "tab",
-      "head": [
-       "number",
-       "ways",
-       "factors"
-      ],
-      "rows": [
-       [
-        "1",
-        "1 × 1",
-        "1"
-       ],
-       [
-        "2",
-        "1 × 2",
-        "1, 2"
-       ],
-       [
-        "3",
-        "1 × 3",
-        "1, 3"
-       ],
-       [
-        "4",
-        "1 × 4, 2 × 2",
-        "1, 2, 4"
-       ],
-       [
-        "5",
-        "1 × 5",
-        "1, 5"
-       ],
-       [
-        "6",
-        "",
-        ""
-       ],
-       [
-        "7",
-        "",
-        ""
-       ]
-      ],
-      "hr": [
-       3,
-       4
-      ]
-     }
-    ],
-    [
-     "Do 6 and 7. 6 has one more way: 2 × 3.",
-     {
-      "k": "tab",
-      "head": [
-       "number",
-       "ways",
-       "factors"
-      ],
-      "rows": [
-       [
-        "1",
-        "1 × 1",
-        "1"
-       ],
-       [
-        "2",
-        "1 × 2",
-        "1, 2"
-       ],
-       [
-        "3",
-        "1 × 3",
-        "1, 3"
-       ],
-       [
-        "4",
-        "1 × 4, 2 × 2",
-        "1, 2, 4"
-       ],
-       [
-        "5",
-        "1 × 5",
-        "1, 5"
-       ],
-       [
-        "6",
-        "1 × 6, 2 × 3",
-        "1, 2, 3, 6"
-       ],
-       [
-        "7",
-        "1 × 7",
-        "1, 7"
-       ]
-      ],
-      "hr": [
-       5,
-       6
-      ]
-     }
-    ],
-    [
-     "So count the factors in each row. Circle every number with exactly 2.",
-     {
-      "k": "tab",
-      "head": [
-       "number",
-       "ways",
-       "factors"
-      ],
-      "rows": [
-       [
-        "1",
-        "1 × 1",
-        "1"
-       ],
-       [
-        "2",
-        "1 × 2",
-        "1, 2"
-       ],
-       [
-        "3",
-        "1 × 3",
-        "1, 3"
-       ],
-       [
-        "4",
-        "1 × 4, 2 × 2",
-        "1, 2, 4"
-       ],
-       [
-        "5",
-        "1 × 5",
-        "1, 5"
-       ],
-       [
-        "6",
-        "1 × 6, 2 × 3",
-        "1, 2, 3, 6"
-       ],
-       [
-        "7",
-        "1 × 7",
-        "1, 7"
-       ]
-      ]
-     }
-    ]
+    ["A prime has exactly 2 factors. Start with 1. It has only 1 factor.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["1", "1 × 1", "1"], ["2", "", ""], ["3", "", ""], ["4", "", ""], ["5", "", ""], ["6", "", ""], ["7", "", ""]], "hr": [0]}],
+    ["Write the ways and the factors for 2 and 3.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["1", "1 × 1", "1"], ["2", "1 × 2", "1, 2"], ["3", "1 × 3", "1, 3"], ["4", "", ""], ["5", "", ""], ["6", "", ""], ["7", "", ""]], "hr": [1, 2]}],
+    ["Do 4 and 5. 4 has one more way: 2 × 2.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["1", "1 × 1", "1"], ["2", "1 × 2", "1, 2"], ["3", "1 × 3", "1, 3"], ["4", "1 × 4, 2 × 2", "1, 2, 4"], ["5", "1 × 5", "1, 5"], ["6", "", ""], ["7", "", ""]], "hr": [3, 4]}],
+    ["Do 6 and 7. 6 has one more way: 2 × 3.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["1", "1 × 1", "1"], ["2", "1 × 2", "1, 2"], ["3", "1 × 3", "1, 3"], ["4", "1 × 4, 2 × 2", "1, 2, 4"], ["5", "1 × 5", "1, 5"], ["6", "1 × 6, 2 × 3", "1, 2, 3, 6"], ["7", "1 × 7", "1, 7"]], "hr": [5, 6]}],
+    ["So count the factors in each row. Circle every number with exactly 2.", {"k": "tab", "head": ["number", "ways", "factors"], "rows": [["1", "1 × 1", "1"], ["2", "1 × 2", "1, 2"], ["3", "1 × 3", "1, 3"], ["4", "1 × 4, 2 × 2", "1, 2, 4"], ["5", "1 × 5", "1, 5"], ["6", "1 × 6, 2 × 3", "1, 2, 3, 6"], ["7", "1 × 7", "1, 7"]]}]
    ]
   }
  },
@@ -784,174 +304,17 @@
   "pic": {
    "fp": "1qyjsxp",
    "make": [
-    [
-     "Try 2 equal rows. 22 and 36 work. They have the factor 2.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 11
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 18
-      }
-     ]
-    ],
-    [
-     "Try 3 equal rows. 9 and 21 work. They have the factor 3.",
-     [
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 3
-      },
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 7
-      }
-     ]
-    ],
-    [
-     "Try 5 equal rows. 35 works. It has the factor 5.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 7
-     }
-    ],
-    [
-     "Try 17 and 23 in 2 rows. There is a gap. Try 3 rows and 5 rows too.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 9,
-       "on": 17
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 12,
-       "on": 23
-      }
-     ]
-    ]
+    ["Try 2 equal rows. 22 and 36 work. They have the factor 2.", [{"k": "arr", "r": 2, "c": 11}, {"k": "arr", "r": 2, "c": 18}]],
+    ["Try 3 equal rows. 9 and 21 work. They have the factor 3.", [{"k": "arr", "r": 3, "c": 3}, {"k": "arr", "r": 3, "c": 7}]],
+    ["Try 5 equal rows. 35 works. It has the factor 5.", {"k": "arr", "r": 5, "c": 7}],
+    ["Try 17 and 23 in 2 rows. There is a gap. Try 3 rows and 5 rows too.", [{"k": "arr", "r": 2, "c": 9, "on": 17}, {"k": "arr", "r": 2, "c": 12, "on": 23}]]
    ],
    "see": [
-    [
-     "Test 2: look for an even ones digit. 22 and 36 are even.",
-     {
-      "k": "cards",
-      "items": [
-       "17",
-       "22",
-       "9",
-       "36",
-       "21",
-       "35",
-       "23"
-      ],
-      "w": 7,
-      "now": [
-       1,
-       3
-      ]
-     }
-    ],
-    [
-     "Test 3: add the digits. 9 is in the 3s. 21: 2 + 1 = 3, in the 3s.",
-     {
-      "k": "cards",
-      "items": [
-       "17",
-       "22",
-       "9",
-       "36",
-       "21",
-       "35",
-       "23"
-      ],
-      "w": 7,
-      "now": [
-       2,
-       4
-      ],
-      "dim": [
-       1,
-       3
-      ]
-     }
-    ],
-    [
-     "Test 5: look for the ones digit 0 or 5. 35 ends in 5.",
-     {
-      "k": "cards",
-      "items": [
-       "17",
-       "22",
-       "9",
-       "36",
-       "21",
-       "35",
-       "23"
-      ],
-      "w": 7,
-      "now": [
-       5
-      ],
-      "dim": [
-       1,
-       2,
-       3,
-       4
-      ]
-     }
-    ],
-    [
-     "Test 17 and 23 the same way.",
-     {
-      "k": "tab",
-      "head": [
-       "number",
-       "even?",
-       "digit sum",
-       "ends in 0 or 5?"
-      ],
-      "rows": [
-       [
-        "17",
-        "no",
-        "1 + 7 = 8",
-        "no"
-       ],
-       [
-        "23",
-        "no",
-        "2 + 3 = 5",
-        "no"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every number that has only 2 factors: 1 and itself.",
-     {
-      "k": "cards",
-      "items": [
-       "17",
-       "22",
-       "9",
-       "36",
-       "21",
-       "35",
-       "23"
-      ],
-      "w": 7
-     }
-    ]
+    ["Test 2: look for an even ones digit. 22 and 36 are even.", {"k": "cards", "items": ["17", "22", "9", "36", "21", "35", "23"], "w": 7, "now": [1, 3]}],
+    ["Test 3: add the digits. 9 is in the 3s. 21: 2 + 1 = 3, in the 3s.", {"k": "cards", "items": ["17", "22", "9", "36", "21", "35", "23"], "w": 7, "now": [2, 4], "dim": [1, 3]}],
+    ["Test 5: look for the ones digit 0 or 5. 35 ends in 5.", {"k": "cards", "items": ["17", "22", "9", "36", "21", "35", "23"], "w": 7, "now": [5], "dim": [1, 2, 3, 4]}],
+    ["Test 17 and 23 the same way.", {"k": "tab", "head": ["number", "even?", "digit sum", "ends in 0 or 5?"], "rows": [["17", "no", "1 + 7 = 8", "no"], ["23", "no", "2 + 3 = 5", "no"]]}],
+    ["So circle every number that has only 2 factors: 1 and itself.", {"k": "cards", "items": ["17", "22", "9", "36", "21", "35", "23"], "w": 7}]
    ]
   }
  },
@@ -975,136 +338,15 @@
   "pic": {
    "fp": "42i8i0",
    "make": [
-    [
-     "Take 5 counters. Only 1 row works. 5 is prime. Write 5 on the prime pile.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 5
-     }
-    ],
-    [
-     "Take 6 counters. 1 row works, and 2 rows of 3 work too. 6 is composite.",
-     [
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 6
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 3
-      }
-     ]
-    ],
-    [
-     "Test more numbers of counters. Put each number on its pile.",
-     {
-      "k": "tab",
-      "head": [
-       "prime: 1 row only",
-       "composite: more ways"
-      ],
-      "rows": [
-       [
-        "5",
-        "6"
-       ],
-       [
-        "?",
-        "?"
-       ],
-       [
-        "?",
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Take 5 counters. Only 1 row works. 5 is prime. Write 5 on the prime pile.", {"k": "arr", "r": 1, "c": 5}],
+    ["Take 6 counters. 1 row works, and 2 rows of 3 work too. 6 is composite.", [{"k": "arr", "r": 1, "c": 6}, {"k": "arr", "r": 2, "c": 3}]],
+    ["Test more numbers of counters. Put each number on its pile.", {"k": "tab", "head": ["prime: 1 row only", "composite: more ways"], "rows": [["5", "6"], ["?", "?"], ["?", "?"]]}]
    ],
    "see": [
-    [
-     "Look at the numbers to 20. Ring 1. It has 1 factor: not prime, not composite.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "2 is prime. Shade the other multiples of 2. They have the factor 2: composite.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "ring": [
-       1
-      ],
-      "shade": [
-       4,
-       6,
-       8,
-       10,
-       12,
-       14,
-       16,
-       18,
-       20
-      ]
-     }
-    ],
-    [
-     "3 is prime. Shade the other multiples of 3 too: 9 and 15 are new.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "ring": [
-       1
-      ],
-      "shade": [
-       4,
-       6,
-       8,
-       10,
-       12,
-       14,
-       16,
-       18,
-       20,
-       9,
-       15
-      ]
-     }
-    ],
-    [
-     "So write 5 shaded numbers for composite. Write 5 white numbers for prime, but not 1.",
-     {
-      "k": "sq100",
-      "nums": true,
-      "upto": 20,
-      "ring": [
-       1
-      ],
-      "shade": [
-       4,
-       6,
-       8,
-       10,
-       12,
-       14,
-       16,
-       18,
-       20,
-       9,
-       15
-      ]
-     }
-    ]
+    ["Look at the numbers to 20. Ring 1. It has 1 factor: not prime, not composite.", {"k": "sq100", "nums": true, "upto": 20, "ring": [1]}],
+    ["2 is prime. Shade the other multiples of 2. They have the factor 2: composite.", {"k": "sq100", "nums": true, "upto": 20, "ring": [1], "shade": [4, 6, 8, 10, 12, 14, 16, 18, 20]}],
+    ["3 is prime. Shade the other multiples of 3 too: 9 and 15 are new.", {"k": "sq100", "nums": true, "upto": 20, "ring": [1], "shade": [4, 6, 8, 10, 12, 14, 16, 18, 20, 9, 15]}],
+    ["So write 5 shaded numbers for composite. Write 5 white numbers for prime, but not 1.", {"k": "sq100", "nums": true, "upto": 20, "ring": [1], "shade": [4, 6, 8, 10, 12, 14, 16, 18, 20, 9, 15]}]
    ]
   }
  },
@@ -1126,157 +368,15 @@
   "pic": {
    "fp": "1bp3178",
    "make": [
-    [
-     "Make 87 with counters: 8 tens and 7 ones.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 8,
-        "O": 7
-       }
-      ]
-     }
-    ],
-    [
-     "3 groups can share 6 tens. Exchange the other 2 tens for 20 ones: 27 ones.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 6,
-        "O": 27
-       }
-      ],
-      "add": {
-       "O": 20
-      }
-     }
-    ],
-    [
-     "Share the tens and the ones into 3 equal rows. Is any counter left over?",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 2,
-        "O": 9
-       },
-       {
-        "T": 2,
-        "O": 9
-       },
-       {
-        "T": 2,
-        "O": 9
-       }
-      ]
-     }
-    ]
+    ["Make 87 with counters: 8 tens and 7 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 8, "O": 7}]}],
+    ["3 groups can share 6 tens. Exchange the other 2 tens for 20 ones: 27 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 27}], "add": {"O": 20}}],
+    ["Share the tens and the ones into 3 equal rows. Is any counter left over?", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 9}, {"T": 2, "O": 9}, {"T": 2, "O": 9}]}]
    ],
    "see": [
-    [
-     "Nouf says odd means prime. Look at 9. It is odd, but 9 = 3 × 3.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 3
-     }
-    ],
-    [
-     "Now test 87. Each ten is 9 and 1 more. Take out the 9s: 8 + 7 is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "87",
-        "parts": [
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          15,
-          "8 + 7",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "8 + 7 = 15. 15 makes 3 equal rows. 87 divides by 3 too.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 5,
-      "side": "3"
-     }
-    ],
-    [
-     "So draw 87 as 3 equal parts. Find 1 part. Then circle Yes or No.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "87",
-         "n": [
-          3,
-          29,
-          "?"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "87 = 3 × ?"
-       ]
-      }
-     ]
-    ]
+    ["Nouf says odd means prime. Look at 9. It is odd, but 9 = 3 × 3.", {"k": "arr", "r": 3, "c": 3}],
+    ["Now test 87. Each ten is 9 and 1 more. Take out the 9s: 8 + 7 is left.", {"k": "bar", "rows": [{"top": "87", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [15, "8 + 7", "g"]]}]}],
+    ["8 + 7 = 15. 15 makes 3 equal rows. 87 divides by 3 too.", {"k": "arr", "r": 3, "c": 5, "side": "3"}],
+    ["So draw 87 as 3 equal parts. Find 1 part. Then circle Yes or No.", [{"k": "bar", "rows": [{"top": "87", "n": [3, 29, "?"]}]}, {"k": "eq", "rows": ["87 = 3 × ?"]}]]
    ]
   }
  },
@@ -1329,7 +429,23 @@
    "31, 37, 41, 43, 47."
   ],
   "answer": "The primes are 31, 37, 41, 43 and 47.",
-  "note": "The number grid (31 to 50) is only in the picture; the range follows the guide."
+  "note": "The number grid (31 to 50) is only in the picture; the range follows the guide.",
+  "pic": {
+   "fp": "6tkwtv",
+   "make": [
+    ["Take 33 cubes. Try 3 equal rows. Does it work?", {"k": "arr", "r": 3, "c": 11, "as": "cube"}],
+    ["Yes. 33 is 3 rows of 11. 33 is not prime. Take 35 cubes. Try 5 equal rows.", {"k": "arr", "r": 5, "c": 7, "as": "cube"}],
+    ["35 is 5 rows of 7. 35 is not prime. Take 49 cubes. Try 7 equal rows.", {"k": "arr", "r": 7, "c": 7, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at the numbers 31 to 50. A prime number has exactly 2 factors.", {"k": "own", "marks": []}],
+    ["Find the even numbers. They all have 2 as a factor. Cross them out.", {"k": "own", "marks": [["line", 54, 42, 86, 10, "r"], ["line", 142, 42, 174, 10, "r"], ["line", 230, 42, 262, 10, "r"], ["line", 318, 42, 350, 10, "r"], ["line", 406, 42, 438, 10, "r"], ["line", 54, 86, 86, 54, "r"], ["line", 142, 86, 174, 54, "r"], ["line", 230, 86, 262, 54, "r"], ["line", 318, 86, 350, 54, "r"], ["line", 406, 86, 438, 54, "r"]]}],
+    ["Now the 3 times table: 33, 36, 39, ... Which numbers are not crossed out yet?", {"k": "own", "marks": [["line", 54, 42, 86, 10, "r"], ["line", 142, 42, 174, 10, "r"], ["line", 230, 42, 262, 10, "r"], ["line", 318, 42, 350, 10, "r"], ["line", 406, 42, 438, 10, "r"], ["line", 54, 86, 86, 54, "r"], ["line", 142, 86, 174, 54, "r"], ["line", 230, 86, 262, 54, "r"], ["line", 318, 86, 350, 54, "r"], ["line", 406, 86, 438, 54, "r"], ["path", "M93,5 H135 V47 H93 Z", "g"]]}],
+    ["33, 39 and 45 were left. Cross them out. Now the 5 times table: which number is left?", {"k": "own", "marks": [["line", 54, 42, 86, 10, "r"], ["line", 142, 42, 174, 10, "r"], ["line", 230, 42, 262, 10, "r"], ["line", 318, 42, 350, 10, "r"], ["line", 406, 42, 438, 10, "r"], ["line", 54, 86, 86, 54, "r"], ["line", 142, 86, 174, 54, "r"], ["line", 230, 86, 262, 54, "r"], ["line", 318, 86, 350, 54, "r"], ["line", 406, 86, 438, 54, "r"], ["line", 98, 42, 130, 10, "r"], ["line", 362, 42, 394, 10, "r"], ["line", 186, 86, 218, 54, "r"]]}],
+    ["35 was left. Cross it out. Now check the 7 times table: 7 × 7 = ?", [{"k": "own", "marks": [["line", 54, 42, 86, 10, "r"], ["line", 142, 42, 174, 10, "r"], ["line", 230, 42, 262, 10, "r"], ["line", 318, 42, 350, 10, "r"], ["line", 406, 42, 438, 10, "r"], ["line", 54, 86, 86, 54, "r"], ["line", 142, 86, 174, 54, "r"], ["line", 230, 86, 262, 54, "r"], ["line", 318, 86, 350, 54, "r"], ["line", 406, 86, 438, 54, "r"], ["line", 98, 42, 130, 10, "r"], ["line", 362, 42, 394, 10, "r"], ["line", 186, 86, 218, 54, "r"], ["line", 186, 42, 218, 10, "r"]]}, {"k": "eq", "rows": ["7 × 5 = 35", "7 × 6 = 42", "7 × 7 = ?"], "size": 30}]],
+    ["So cross out the number you found. The numbers left are prime. Write them.", [{"k": "own", "marks": [["line", 54, 42, 86, 10, "r"], ["line", 142, 42, 174, 10, "r"], ["line", 230, 42, 262, 10, "r"], ["line", 318, 42, 350, 10, "r"], ["line", 406, 42, 438, 10, "r"], ["line", 54, 86, 86, 54, "r"], ["line", 142, 86, 174, 54, "r"], ["line", 230, 86, 262, 54, "r"], ["line", 318, 86, 350, 54, "r"], ["line", 406, 86, 438, 54, "r"], ["line", 98, 42, 130, 10, "r"], ["line", 362, 42, 394, 10, "r"], ["line", 186, 86, 218, 54, "r"], ["line", 186, 42, 218, 10, "r"]]}, {"k": "eq", "rows": ["Primes: ? , ? , ? , ? , ?"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the prime factors of 45 with a factor tree.",
@@ -1346,7 +462,22 @@
    "45 = 9 × 5.",
    "45 = 3 × 3 × 5."
   ],
-  "answer": "45 = 9 × 5, and 45 = 3 × 3 × 5."
+  "answer": "45 = 9 × 5, and 45 = 3 × 3 × 5.",
+  "pic": {
+   "fp": "jkdc8z",
+   "make": [
+    ["Take 45 cubes. Make 5 equal rows. How many cubes are in each row?", {"k": "arr", "r": 5, "c": 9, "as": "cube", "side": "5", "top": "?"}],
+    ["There are 9 in each row. 5 is prime. Take one row of 9. Can you make equal rows with it?", {"k": "arr", "r": 1, "c": 9, "as": "cube"}],
+    ["Yes, 9 cubes make a square. How many rows are there, and how many are in each row?", {"k": "arr", "r": 3, "c": 3, "as": "cube"}]
+   ],
+   "see": [
+    ["Look at the factor tree. 45 is at the top. One branch is 5. 5 is prime, stop there.", {"k": "own", "marks": []}],
+    ["45 is a number times 5. 45 = ? × 5", [{"k": "own", "marks": [["t", 82, 115, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["45 = ? × 5"]}]],
+    ["45 = 9 × 5. Write 9. Is 9 prime?", {"k": "own", "marks": [["t", 82, 115, "9", "b", 32], ["path", "M48,89 H116 V141 H48 Z", "r"]]}],
+    ["9 is not prime. It is in the 3 times table. 9 = 3 × ?", [{"k": "own", "marks": [["t", 82, 115, "9", "b", 32], ["t", 43, 197, "3", "b", 32], ["t", 121, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["9 = 3 × ?"]}]],
+    ["So fill the last box. Then write the 3 numbers at the ends.", [{"k": "own", "marks": [["t", 82, 115, "9", "b", 32], ["t", 43, 197, "3", "b", 32], ["t", 121, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["45 = 3 × ? × 5"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: 2 pairs of prime numbers that add to 30.",
@@ -1368,133 +499,15 @@
   "pic": {
    "fp": "o2hk11",
    "make": [
-    [
-     "Take 30 cubes in one row. The 2 prime numbers must make 30 together.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 30,
-      "as": "cube"
-     }
-    ],
-    [
-     "Break off 5. 25 are left. 5 is prime, but is 25?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 30,
-      "as": "cube",
-      "cuts": [
-       5
-      ]
-     }
-    ],
-    [
-     "Try rows with the 25: 5 rows of 5 work. 25 is not prime. Try a new prime.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 5,
-      "as": "cube"
-     }
-    ]
+    ["Take 30 cubes in one row. The 2 prime numbers must make 30 together.", {"k": "arr", "r": 1, "c": 30, "as": "cube"}],
+    ["Break off 5. 25 are left. 5 is prime, but is 25?", {"k": "arr", "r": 1, "c": 30, "as": "cube", "cuts": [5]}],
+    ["Try rows with the 25: 5 rows of 5 work. 25 is not prime. Try a new prime.", {"k": "arr", "r": 5, "c": 5, "as": "cube"}]
    ],
    "see": [
-    [
-     "List the prime numbers to 30.",
-     {
-      "k": "cards",
-      "items": [
-       "2",
-       "3",
-       "5",
-       "7",
-       "11",
-       "13",
-       "17",
-       "19",
-       "23",
-       "29"
-      ],
-      "w": 5
-     }
-    ],
-    [
-     "Take a prime from 30. Start with 7. Find the rest: 30 − 7.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "30",
-        "parts": [
-         [
-          7,
-          "7",
-          "o"
-         ],
-         [
-          23,
-          "?",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Is the rest on the list too? If yes, it is a pair. Now try 11.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "30",
-        "parts": [
-         [
-          11,
-          "11",
-          "o"
-         ],
-         [
-          19,
-          "?",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So find the rest each time. Write 2 pairs where both numbers are prime.",
-     [
-      {
-       "k": "cards",
-       "items": [
-        "2",
-        "3",
-        "5",
-        "7",
-        "11",
-        "13",
-        "17",
-        "19",
-        "23",
-        "29"
-       ],
-       "w": 5
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "7 + ? = 30",
-        "11 + ? = 30"
-       ]
-      }
-     ]
-    ]
+    ["List the prime numbers to 30.", {"k": "cards", "items": ["2", "3", "5", "7", "11", "13", "17", "19", "23", "29"], "w": 5}],
+    ["Take a prime from 30. Start with 7. Find the rest: 30 − 7.", {"k": "bar", "rows": [{"top": "30", "parts": [[7, "7", "o"], [23, "?", "w", "d"]]}]}],
+    ["Is the rest on the list too? If yes, it is a pair. Now try 11.", {"k": "bar", "rows": [{"top": "30", "parts": [[11, "11", "o"], [19, "?", "w", "d"]]}]}],
+    ["So find the rest each time. Write 2 pairs where both numbers are prime.", [{"k": "cards", "items": ["2", "3", "5", "7", "11", "13", "17", "19", "23", "29"], "w": 5}, {"k": "eq", "rows": ["7 + ? = 30", "11 + ? = 30"]}]]
    ]
   }
  },
@@ -1513,7 +526,22 @@
    "30 = 2 × 15.",
    "30 = 2 × 3 × 5."
   ],
-  "answer": "30 = 2 × 3 × 5."
+  "answer": "30 = 2 × 3 × 5.",
+  "pic": {
+   "fp": "1fmhll9",
+   "make": [
+    ["Take 30 cubes. Make 2 equal rows. How many cubes are in each row?", {"k": "arr", "r": 2, "c": 15, "as": "cube", "side": "2", "top": "?"}],
+    ["There are 15 in each row. 2 is prime. Take one row of 15. Is 15 an even number?", {"k": "arr", "r": 1, "c": 15, "as": "cube", "top": "15"}],
+    ["No. Try rows of 3 with the 15 cubes. Here is the start. How many rows will you make?", {"k": "arr", "r": 5, "c": 3, "as": "cube", "on": 6}]
+   ],
+   "see": [
+    ["Look at the factor tree. 30 is at the top. 4 boxes are empty.", {"k": "own", "marks": []}],
+    ["30 is even. Start with 2. 30 = 2 × ?", [{"k": "own", "marks": [["t", 43, 115, "2", "b", 32], ["t", 160, 115, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["30 = 2 × ?"]}]],
+    ["30 = 2 × 15. 2 is prime, stop there. Is 15 prime?", {"k": "own", "marks": [["t", 43, 115, "2", "b", 32], ["t", 160, 115, "15", "b", 32], ["path", "M126,89 H194 V141 H126 Z", "r"]]}],
+    ["15 is not prime. It is in the 3 times table. 15 = 3 × ?", [{"k": "own", "marks": [["t", 43, 115, "2", "b", 32], ["t", 160, 115, "15", "b", 32], ["t", 121, 197, "3", "b", 32], ["t", 199, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["15 = 3 × ?"]}]],
+    ["So fill the last box. Then write the 3 numbers at the ends.", [{"k": "own", "marks": [["t", 43, 115, "2", "b", 32], ["t", 160, 115, "15", "b", 32], ["t", 121, 197, "3", "b", 32], ["t", 199, 197, "?", "r", 32]], "h": 230}, {"k": "eq", "rows": ["30 = 2 × 3 × ?"]}]]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: the smallest number, 0.5, 0.45 or 0.54.",
@@ -1580,113 +608,9 @@
   "pic": {
    "fp": "ieyeyi",
    "see": [
-    [
-     "Make 51: 5 tens and 1 one. Each ten is 9 and 1 more.",
-     {
-      "k": "pv",
-      "cols": "T O",
-      "cnt": [
-       {
-        "T": 5,
-        "O": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Take out the 9s. Every 9 divides by 3. Only 5 + 1 is left to test.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "51",
-        "parts": [
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          9,
-          "9",
-          "o"
-         ],
-         [
-          6,
-          "5 + 1",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So add the digits. Is the sum in the 3 times table? Write yes or no.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "51",
-         "parts": [
-          [
-           9,
-           "9",
-           "o"
-          ],
-          [
-           9,
-           "9",
-           "o"
-          ],
-          [
-           9,
-           "9",
-           "o"
-          ],
-          [
-           9,
-           "9",
-           "o"
-          ],
-          [
-           9,
-           "9",
-           "o"
-          ],
-          [
-           6,
-           "5 + 1",
-           "g"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "5 + 1 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Make 51: 5 tens and 1 one. Each ten is 9 and 1 more.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 1}]}],
+    ["Take out the 9s. Every 9 divides by 3. Only 5 + 1 is left to test.", {"k": "bar", "rows": [{"top": "51", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [6, "5 + 1", "g"]]}]}],
+    ["So add the digits. Is the sum in the 3 times table? Write yes or no.", [{"k": "bar", "rows": [{"top": "51", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [6, "5 + 1", "g"]]}]}, {"k": "eq", "rows": ["5 + 1 = ?"]}]]
    ]
   }
  }

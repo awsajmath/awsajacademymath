@@ -189,7 +189,21 @@
    "It is 74 mm."
   ],
   "answer": "The pencil is 7 cm 4 mm = 74 mm.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "ykuxd9",
+   "make": [
+    ["Put a pencil on a cm ruler. Put the end of the pencil at 0.", {"k": "own", "marks": [["ring", 10, 20, 28, 126]]}],
+    ["Go along the ruler. Find the last cm number before the tip.", {"k": "own", "marks": [["arrow", 60, 16, 372, 16, "r"], ["ring", 374, 82, 28, 64]], "crop": [0, -4, 568, 170]}],
+    ["Look at the small marks after 7. Each small space is 1 mm. Count them.", {"k": "own", "marks": [["line", 388, 74, 408.8, 74, "r"]], "crop": [374, 14, 84, 134]}]
+   ],
+   "see": [
+    ["The pencil starts at 0. The tip is past 7 cm. It is not at 8 cm.", {"k": "own", "marks": [["ring", 374, 118, 28, 28], ["ring", 426, 118, 28, 28]]}],
+    ["Look near the tip. Count the small spaces from 7 to the tip. Each is 1 mm.", {"k": "own", "marks": [["line", 388, 74, 408.8, 74, "r"]], "crop": [374, 14, 84, 134]}],
+    ["1 cm is 10 mm. The green line is 7 cm. Count in 10s to 7 cm.", [{"k": "own", "marks": [["line", 24, 16, 388, 16, "g"]], "h": 130, "crop": [0, 4, 568, 162]}, {"k": "dline", "top": ["cm", 0, 1, 2, 3, 4, 5, 6, 7], "bot": ["mm", 0, 10, 20, 30, 40, 50, 60, 70], "jumps": [[0, 1, "+ 10", "b"], [1, 2, "+ 10", "b"], [2, 3, "+ 10", "b"], [3, 4, "+ 10", "b"], [4, 5, "+ 10", "b"], [5, 6, "+ 10", "b"], [6, 7, "+ 10", "b"]]}]],
+    ["So write the cm and the mm. Then add the extra mm to 70 mm.", {"k": "own", "marks": [["line", 24, 16, 388, 16, "g"], ["t", 206, 2, "7 cm = 70 mm", "g", 22], ["line", 388, 16, 408.8, 16, "r"], ["t", 440, 2, "+ ? mm", "r", 22]], "crop": [0, -20, 568, 186]}]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the length equal to 2 m.",
@@ -208,179 +222,15 @@
   "pic": {
    "fp": "jzx99i",
    "make": [
-    [
-     "Lay 1 meter stick. It is 100 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 m",
-        "n": [
-         1,
-         100,
-         "100 cm",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Lay 2 meter sticks end to end: 2 m. Count the cm in 100s.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2 m",
-        "n": [
-         2,
-         100,
-         "100 cm",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put a 20 cm strip and a 20 mm strip under 2 m. Do they match?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "2 m",
-        "n": [
-         2,
-         100,
-         "100 cm",
-         "o"
-        ]
-       },
-       {
-        "lab": "20 cm",
-        "parts": [
-         [
-          20,
-          "",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "20 mm",
-        "parts": [
-         [
-          2,
-          "",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Lay 1 meter stick. It is 100 cm.", {"k": "bar", "rows": [{"lab": "1 m", "n": [1, 100, "100 cm", "o"]}]}],
+    ["Lay 2 meter sticks end to end: 2 m. Count the cm in 100s.", {"k": "bar", "rows": [{"top": "2 m", "n": [2, 100, "100 cm", "o"], "under": [[0, 1, "?"]]}]}],
+    ["Put a 20 cm strip and a 20 mm strip under 2 m. Do they match?", {"k": "bar", "rows": [{"lab": "2 m", "n": [2, 100, "100 cm", "o"]}, {"lab": "20 cm", "parts": [[20, "", "g"]]}, {"lab": "20 mm", "parts": [[2, "", "p"]]}]}]
    ],
    "see": [
-    [
-     "Draw m on top and cm under. 1 m is 100 cm.",
-     {
-      "k": "dline",
-      "top": [
-       "m",
-       0,
-       1,
-       2
-      ],
-      "bot": [
-       "cm",
-       0,
-       100,
-       ""
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 100",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "2 m is one more jump of 100 cm.",
-     {
-      "+": 1,
-      "bot": [
-       "cm",
-       0,
-       100,
-       "?"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 100",
-        "b"
-       ],
-       [
-        1,
-        2,
-        "+ 100",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Check the others: 2,000 cm is 20 m. That is much too long.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "2 m",
-        "parts": [
-         [
-          2,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "2,000 cm",
-        "parts": [
-         [
-          20,
-          "20 m",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the length that is 2 groups of 100 cm.",
-     {
-      "k": "cards",
-      "items": [
-       "20 cm",
-       "200 cm",
-       "2,000 cm",
-       "20 mm"
-      ],
-      "w": 4
-     }
-    ]
+    ["Draw m on top and cm under. 1 m is 100 cm.", {"k": "dline", "top": ["m", 0, 1, 2], "bot": ["cm", 0, 100, ""], "jumps": [[0, 1, "+ 100", "b"]]}],
+    ["2 m is one more jump of 100 cm.", {"+": 1, "bot": ["cm", 0, 100, "?"], "jumps": [[0, 1, "+ 100", "b"], [1, 2, "+ 100", "b"]]}],
+    ["Check the others: 2,000 cm is 20 m. That is much too long.", {"k": "bar", "rows": [{"lab": "2 m", "parts": [[2, "", "o"]]}, {"lab": "2,000 cm", "parts": [[20, "20 m", "g"]]}]}],
+    ["So circle the length that is 2 groups of 100 cm.", {"k": "cards", "items": ["20 cm", "200 cm", "2,000 cm", "20 mm"], "w": 4}]
    ]
   }
  },
@@ -401,209 +251,15 @@
   "pic": {
    "fp": "1tl5gk",
    "make": [
-    [
-     "Draw a line 45 mm long. Lay it on a ruler.",
-     {
-      "k": "rule",
-      "hi": 8,
-      "unit": "cm",
-      "mm": true,
-      "obj": [
-       0,
-       4.5,
-       "45 mm"
-      ]
-     }
-    ],
-    [
-     "Count the cm in 10s: 10, 20, 30, 40 mm. Then 5 mm more.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "45 mm",
-        "parts": [
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          5,
-          "5",
-          "g"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "4 cm"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now think of 450 cm. It is 4 meter sticks and half of one. Is it the same length?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "450 cm",
-        "parts": [
-         [
-          100,
-          "1 m",
-          "o"
-         ],
-         [
-          100,
-          "1 m",
-          "o"
-         ],
-         [
-          100,
-          "1 m",
-          "o"
-         ],
-         [
-          100,
-          "1 m",
-          "o"
-         ],
-         [
-          50,
-          "half",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "45 mm",
-        "parts": [
-         [
-          4.5,
-          "",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a line 45 mm long. Lay it on a ruler.", {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 4.5, "45 mm"]}],
+    ["Count the cm in 10s: 10, 20, 30, 40 mm. Then 5 mm more.", {"k": "bar", "rows": [{"top": "45 mm", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [5, "5", "g"]], "under": [[0, 3, "4 cm"]]}]}],
+    ["Now think of 450 cm. It is 4 meter sticks and half of one. Is it the same length?", {"k": "bar", "rows": [{"lab": "450 cm", "parts": [[100, "1 m", "o"], [100, "1 m", "o"], [100, "1 m", "o"], [100, "1 m", "o"], [50, "half", "o"]]}, {"lab": "45 mm", "parts": [[4.5, "", "g"]]}]}]
    ],
    "see": [
-    [
-     "10 mm is 1 cm. Draw mm on top and cm under.",
-     {
-      "k": "dline",
-      "top": [
-       "mm",
-       0,
-       10,
-       20,
-       30,
-       40,
-       50
-      ],
-      "bot": [
-       "cm",
-       0,
-       1,
-       2,
-       3,
-       4,
-       5
-      ]
-     }
-    ],
-    [
-     "Find 45 mm. It is halfway from 40 mm to 50 mm.",
-     {
-      "k": "dline",
-      "top": [
-       "mm",
-       0,
-       10,
-       20,
-       30,
-       40,
-       45,
-       50
-      ],
-      "bot": [
-       "cm",
-       0,
-       1,
-       2,
-       3,
-       4,
-       "?",
-       5
-      ],
-      "at": [
-       0,
-       10,
-       20,
-       30,
-       40,
-       45,
-       50
-      ]
-     }
-    ],
-    [
-     "mm to cm is ÷ 10. Each digit moves 1 place right.",
-     {
-      "k": "pv",
-      "cols": "T O . t",
-      "rows": [
-       [
-        "mm",
-        "45"
-       ],
-       [
-        "cm",
-        "?.?"
-       ]
-      ],
-      "hl": [
-       "O"
-      ],
-      "ring": [
-       [
-        0,
-        "T"
-       ]
-      ]
-     }
-    ],
-    [
-     "So decide: is it 450 cm? Circle True or False. Write the cm.",
-     {
-      "k": "eq",
-      "rows": [
-       "45 mm = 45 ÷ 10 = ? cm"
-      ]
-     }
-    ]
+    ["10 mm is 1 cm. Draw mm on top and cm under.", {"k": "dline", "top": ["mm", 0, 10, 20, 30, 40, 50], "bot": ["cm", 0, 1, 2, 3, 4, 5]}],
+    ["Find 45 mm. It is halfway from 40 mm to 50 mm.", {"k": "dline", "top": ["mm", 0, 10, 20, 30, 40, 45, 50], "bot": ["cm", 0, 1, 2, 3, 4, "?", 5], "at": [0, 10, 20, 30, 40, 45, 50]}],
+    ["mm to cm is ÷ 10. Each digit moves 1 place right.", {"k": "pv", "cols": "T O . t", "rows": [["mm", "45"], ["cm", "?.?"]], "hl": ["O"], "ring": [[0, "T"]]}],
+    ["So decide: is it 450 cm? Circle True or False. Write the cm.", {"k": "eq", "rows": ["45 mm = 45 ÷ 10 = ? cm"]}]
    ]
   }
  },
@@ -621,7 +277,21 @@
    "6 cm = 60 mm."
   ],
   "answer": "6 cm = 60 mm.",
-  "note": "The numbers are only in the picture; taken from the guide and key."
+  "note": "The numbers are only in the picture; taken from the guide and key.",
+  "pic": {
+   "fp": "1i63919",
+   "make": [
+    ["Put a pencil on a cm ruler. Put the end of the pencil at 0.", {"k": "own", "marks": [["ring", 10, 20, 28, 126]]}],
+    ["Look at 1 cm on the ruler. Count the small spaces: 10. 1 cm is 10 mm.", {"k": "own", "marks": [["path", "M24,76 V70 H76 V76", "r"], ["fill", 10, 20, 86, 46, "w"], ["t", 50, 57, "10 mm", "r", 22]], "crop": [10, 44, 80, 104]}],
+    ["Move a finger along the pencil. Say 10 for each cm: 10, 20, ... Stop at the tip.", {"k": "own", "marks": [["arrow", 24, 14, 120, 14, "r"], ["t", 76, -4, "10", "r", 22], ["t", 128, -4, "20", "r", 22]], "crop": [0, -20, 568, 186]}]
+   ],
+   "see": [
+    ["The pencil starts at 0. Read the number at the tip.", {"k": "own", "marks": [["arrow", 336, 6, 336, 28, "r"], ["t", 24, 14, "0", "r", 22], ["t", 336, -10, "?", "r", 22]], "crop": [0, -26, 568, 192]}],
+    ["Look at 1 cm. It has 10 small spaces. Each space is 1 mm.", {"k": "own", "marks": [["path", "M24,76 V70 H76 V76", "r"], ["fill", 10, 20, 86, 46, "w"], ["t", 50, 57, "10 mm", "r", 22]], "crop": [10, 44, 80, 104]}],
+    ["Go along the pencil. Each cm is 10 mm more. Count on in 10s.", [{"k": "own", "marks": [["line", 24, 16, 336, 16, "g"]], "h": 130, "crop": [0, 4, 568, 162]}, {"k": "dline", "top": ["cm", 0, 1, 2, 3, 4, 5, 6], "bot": ["mm", 0, 10, 20, 30, "", "", "?"], "jumps": [[0, 1, "+ 10", "b"], [1, 2, "+ 10", "b"], [2, 3, "+ 10", "b"], [3, 4, "+ 10", "b"], [4, 5, "+ 10", "b"], [5, 6, "+ 10", "b"]]}]],
+    ["So write the cm at the tip. Then write 10 mm for each cm.", {"k": "own", "marks": [["line", 24, 14, 336, 14, "g"], ["t", 180, -2, "? cm = ? mm", "g", 24]], "crop": [0, -20, 568, 186]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how long the ribbon is now.",
@@ -640,219 +310,16 @@
   "pic": {
    "fp": "1cdzpdp",
    "make": [
-    [
-     "Lay 2 meter sticks end to end. The ribbon is 2 m.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2 m",
-        "n": [
-         2,
-         100,
-         "100 cm",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Measure 45 cm from one end. Cut it off.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2 m",
-        "parts": [
-         [
-          155,
-          "",
-          "o"
-         ],
-         [
-          45,
-          "",
-          "o",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          1,
-          "45 cm"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Measure the ribbon that is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2 m",
-        "parts": [
-         [
-          155,
-          "?",
-          "o"
-         ],
-         [
-          45,
-          "",
-          "o",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          1,
-          "45 cm"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Lay 2 meter sticks end to end. The ribbon is 2 m.", {"k": "bar", "rows": [{"top": "2 m", "n": [2, 100, "100 cm", "o"]}]}],
+    ["Measure 45 cm from one end. Cut it off.", {"k": "bar", "rows": [{"top": "2 m", "parts": [[155, "", "o"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}],
+    ["Measure the ribbon that is left.", {"k": "bar", "rows": [{"top": "2 m", "parts": [[155, "?", "o"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2 m and 45 cm.",
-     {
-      "k": "story",
-      "nums": [
-       "2 m",
-       "45 cm"
-      ],
-      "q": "How long is the ribbon now?"
-     }
-    ],
-    [
-     "Use the same unit. 1 m is 100 cm, so 2 m is 2 × 100 = 200 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "2 m = 200 cm",
-        "n": [
-         2,
-         100,
-         "100 cm",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Noor cuts off 45 cm. Draw the part that is cut.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "200 cm",
-        "parts": [
-         [
-          155,
-          "?",
-          "w"
-         ],
-         [
-          45,
-          "",
-          "o",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          1,
-          1,
-          "45 cm"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Take away 45 on a number line. Jump back 40, then 5.",
-     {
-      "k": "line",
-      "lo": 140,
-      "hi": 200,
-      "step": 5,
-      "lab": [
-       140,
-       160,
-       180,
-       200
-      ],
-      "jumps": [
-       [
-        200,
-        160,
-        "− 40"
-       ],
-       [
-        160,
-        155,
-        "− 5"
-       ]
-      ],
-      "pts": [
-       [
-        155,
-        "?",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write how many cm are left.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "200 cm",
-         "parts": [
-          [
-           155,
-           "?",
-           "w"
-          ],
-          [
-           45,
-           "",
-           "o",
-           "x"
-          ]
-         ],
-         "under": [
-          [
-           1,
-           1,
-           "45 cm"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "200 − 45 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 2 m and 45 cm.", {"k": "story", "nums": ["2 m", "45 cm"], "q": "How long is the ribbon now?"}],
+    ["Use the same unit. 1 m is 100 cm, so 2 m is 2 × 100 = 200 cm.", {"k": "bar", "rows": [{"top": "2 m = 200 cm", "n": [2, 100, "100 cm", "o"]}]}],
+    ["Noor cuts off 45 cm. Draw the part that is cut.", {"k": "bar", "rows": [{"top": "200 cm", "parts": [[155, "?", "w"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}],
+    ["Take away 45 on a number line. Jump back 40, then 5.", {"k": "line", "lo": 140, "hi": 200, "step": 5, "lab": [140, 160, 180, 200], "jumps": [[200, 160, "− 40"], [160, 155, "− 5"]], "pts": [[155, "?", "g"]]}],
+    ["So write how many cm are left.", [{"k": "bar", "rows": [{"top": "200 cm", "parts": [[155, "?", "w"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}, {"k": "eq", "rows": ["200 − 45 = ?"]}]]
    ]
   }
  },
@@ -874,156 +341,15 @@
   "pic": {
    "fp": "j2mhe7",
    "make": [
-    [
-     "Look at 1 cm on a ruler: 10 mm. A meter stick has 100 of these. How many mm is that?",
-     {
-      "k": "rule",
-      "hi": 5,
-      "unit": "cm",
-      "mm": true,
-      "obj": [
-       0,
-       1,
-       "10 mm"
-      ]
-     }
-    ],
-    [
-     "Cut 50 cm of string. Lay it next to 5 meter sticks. Do they match?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "5 m",
-        "n": [
-         5,
-         100,
-         "1 m",
-         "o"
-        ]
-       },
-       {
-        "lab": "50 cm",
-        "parts": [
-         [
-          50,
-          "",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put 2 cards of 1 km on the table. Each one is 1,000 m. Add them.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 1,
-      "as": "txt",
-      "t": "1 km",
-      "names": "1,000 m"
-     }
-    ]
+    ["Look at 1 cm on a ruler: 10 mm. A meter stick has 100 of these. How many mm is that?", {"k": "rule", "hi": 5, "unit": "cm", "mm": true, "obj": [0, 1, "10 mm"]}],
+    ["Cut 50 cm of string. Lay it next to 5 meter sticks. Do they match?", {"k": "bar", "rows": [{"lab": "5 m", "n": [5, 100, "1 m", "o"]}, {"lab": "50 cm", "parts": [[50, "", "g"]]}]}],
+    ["Put 2 cards of 1 km on the table. Each one is 1,000 m. Add them.", {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "1 km", "names": "1,000 m"}]
    ],
    "see": [
-    [
-     "Look at 1 m = 1,000 mm. Cut 1 m into 10 parts of 100 mm. Count them.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 m",
-        "n": [
-         10,
-         100,
-         "100",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at 50 cm = 5 m. 1 m is 100 cm. Mark 50 cm and 5 m on a line.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 5,
-      "step": 0.5,
-      "lab": 1,
-      "u": " m",
-      "pts": [
-       [
-        0.5,
-        "50 cm",
-        "g"
-       ],
-       [
-        5,
-        "5 m",
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 2 km = 2,000 m. 1 km is 1,000 m. Jump 2 times.",
-     {
-      "k": "dline",
-      "top": [
-       "km",
-       0,
-       1,
-       2
-      ],
-      "bot": [
-       "m",
-       0,
-       "1,000",
-       "2,000"
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 1,000",
-        "b"
-       ],
-       [
-        1,
-        2,
-        "+ 1,000",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So check each sentence. Circle True or False.",
-     {
-      "k": "tab",
-      "head": [
-       "Sentence",
-       "True or False"
-      ],
-      "rows": [
-       [
-        "1 m = 1,000 mm",
-        "?"
-       ],
-       [
-        "50 cm = 5 m",
-        "?"
-       ],
-       [
-        "2 km = 2,000 m",
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Look at 1 m = 1,000 mm. Cut 1 m into 10 parts of 100 mm. Count them.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 100, "100", "o"]}]}],
+    ["Look at 50 cm = 5 m. 1 m is 100 cm. Mark 50 cm and 5 m on a line.", {"k": "line", "lo": 0, "hi": 5, "step": 0.5, "lab": 1, "u": " m", "pts": [[0.5, "50 cm", "g"], [5, "5 m", "o"]]}],
+    ["Look at 2 km = 2,000 m. 1 km is 1,000 m. Jump 2 times.", {"k": "dline", "top": ["km", 0, 1, 2], "bot": ["m", 0, "1,000", "2,000"], "jumps": [[0, 1, "+ 1,000", "b"], [1, 2, "+ 1,000", "b"]]}],
+    ["So check each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1 m = 1,000 mm", "?"], ["50 cm = 5 m", "?"], ["2 km = 2,000 m", "?"]]}]
    ]
   }
  },
@@ -1060,131 +386,15 @@
   "pic": {
    "fp": "1ke3ywr",
    "make": [
-    [
-     "Take a meter stick. It is 100 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "1 m = 100 cm",
-        "n": [
-         10,
-         10,
-         "10 cm",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at 1 cm on a ruler. It is 10 mm.",
-     {
-      "k": "rule",
-      "hi": 12,
-      "unit": "cm",
-      "mm": true,
-      "obj": [
-       0,
-       1,
-       "10 mm"
-      ]
-     }
-    ],
-    [
-     "Hamad says 1 m is 100 mm. Lay a 100 mm strip on the ruler. Is it 1 m?",
-     {
-      "+": 1,
-      "obj": [
-       0,
-       10,
-       "100 mm"
-      ]
-     }
-    ]
+    ["Take a meter stick. It is 100 cm.", {"k": "bar", "rows": [{"top": "1 m = 100 cm", "n": [10, 10, "10 cm", "o"]}]}],
+    ["Look at 1 cm on a ruler. It is 10 mm.", {"k": "rule", "hi": 12, "unit": "cm", "mm": true, "obj": [0, 1, "10 mm"]}],
+    ["Hamad says 1 m is 100 mm. Lay a 100 mm strip on the ruler. Is it 1 m?", {"+": 1, "obj": [0, 10, "100 mm"]}]
    ],
    "see": [
-    [
-     "Draw Hamad's idea: 1 × 100 = 100 mm. That is only 10 cm.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 m",
-        "parts": [
-         [
-          100,
-          "100 cm",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "100 mm",
-        "parts": [
-         [
-          10,
-          "",
-          "r"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fill the whole meter with parts of 100 mm. How many parts fit?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 m",
-        "parts": [
-         [
-          100,
-          "100 cm",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "mm",
-        "n": [
-         10,
-         10,
-         "100",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at the 2 steps. m to cm is × 100. Then cm to mm is × 10.",
-     {
-      "k": "mach",
-      "in": "1 m",
-      "ops": [
-       "× 100",
-       "× 10"
-      ],
-      "mid": [
-       "100 cm"
-      ],
-      "out": "? mm"
-     }
-    ],
-    [
-     "So write how many mm are in 1 m. Write what to multiply by.",
-     {
-      "k": "eq",
-      "rows": [
-       "100 × 10 = ?",
-       "1 m = ? mm",
-       "m to mm: × ?"
-      ]
-     }
-    ]
+    ["Draw Hamad's idea: 1 × 100 = 100 mm. That is only 10 cm.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "o"]]}, {"lab": "100 mm", "parts": [[10, "", "r"]]}]}],
+    ["Fill the whole meter with parts of 100 mm. How many parts fit?", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "o"]]}, {"lab": "mm", "n": [10, 10, "100", "g"]}]}],
+    ["Look at the 2 steps. m to cm is × 100. Then cm to mm is × 10.", {"k": "mach", "in": "1 m", "ops": ["× 100", "× 10"], "mid": ["100 cm"], "out": "? mm"}],
+    ["So write how many mm are in 1 m. Write what to multiply by.", {"k": "eq", "rows": ["100 × 10 = ?", "1 m = ? mm", "m to mm: × ?"]}]
    ]
   }
  },
@@ -1251,13 +461,14 @@
  "warm-2": {
   "goal": "We decide: <, > or = for 0.63 and 0.7.",
   "steps": [
-   "Look at the ones: 0 and 0. They are the same.",
+   "0.63 is 63 hundredths. 0.7 is 70 hundredths.",
+   "On the line, 0.63 is to the left of 0.7.",
    "Look at the tenths: 6 tenths and 7 tenths.",
    "So 6 tenths is less than 7 tenths: 0.63 < 0.7."
   ],
   "why": "0.7 is 70 hundredths, and 63 is less than 70.",
   "say": [
-   "Compare the tenths first.",
+   "63 hundredths and 70 hundredths.",
    "6 tenths is less.",
    "0.63 is less than 0.7."
   ],
@@ -1265,70 +476,15 @@
   "pic": {
    "fp": "1o7oe7u",
    "see": [
-    [
-     "Shade 0.63 and 0.7. 0.63 is 63 hundredths. 0.7 is 70 hundredths.",
-     {
-      "k": "sq100",
-      "n": [
-       63,
-       70
-      ],
-      "names": [
-       "0.63",
-       "0.7"
-      ]
-     }
-    ],
-    [
-     "Mark both on a number line. Which one is farther right?",
-     {
-      "k": "line",
-      "lo": 0.6,
-      "hi": 0.8,
-      "step": 0.01,
-      "lab": [
-       0.6,
-       0.65,
-       0.75,
-       0.8
-      ],
-      "fmt": "d2",
-      "pts": [
-       [
-        0.63,
-        "0.63",
-        "o"
-       ],
-       [
-        0.7,
-        "0.7",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So compare the tenths: 6 tenths and 7 tenths. Write the sign.",
-     [
-      {
-       "k": "pv",
-       "cols": "O . t h",
-       "rows": [
-        "0.63",
-        "0.7"
-       ],
-       "hl": [
-        "t"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "0.63 ? 0.7"
-       ]
-      }
-     ]
-    ]
+    ["Shade 0.63 and 0.7. 0.63 is 63 hundredths. 0.7 is 70 hundredths.", {"k": "sq100", "n": [63, 70], "names": ["0.63", "0.7"]}],
+    ["Mark both on a number line. Which one is farther right?", {"k": "line", "lo": 0.6, "hi": 0.8, "step": 0.01, "lab": [0.6, 0.65, 0.75, 0.8], "fmt": "d2", "pts": [[0.63, "0.63", "o"], [0.7, "0.7", "g"]]}],
+    ["So compare the tenths: 6 tenths and 7 tenths. Write the sign.", [{"k": "pv", "cols": "O . t h", "rows": ["0.63", "0.7"], "hl": ["t"]}, {"k": "eq", "rows": ["0.63 ? 0.7"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  }

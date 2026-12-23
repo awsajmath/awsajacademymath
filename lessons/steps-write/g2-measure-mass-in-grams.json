@@ -316,5 +316,133 @@
    "An apple is about 200 g."
   ],
   "answer": "The best estimate for an apple is b) 200 g."
+ },
+ "wedo-2": {
+  "goal": "We find: where the arrow for 650 g goes.",
+  "steps": [
+   "650 is between 600 and 700.",
+   "From 600 g to 700 g is 100 g.",
+   "Half of 100 is 50. 600 + 50 = 650.",
+   "So draw the arrow halfway between 600 g and 700 g."
+  ],
+  "why": "650 is 50 more than 600 and 50 less than 700. It is in the middle.",
+  "say": [
+   "Between 600 and 700.",
+   "Half of 100 is 50.",
+   "The arrow is halfway."
+  ],
+  "answer": "The arrow is halfway between 600 g and 700 g.",
+  "pic": {
+   "fp": "7tn9t3",
+   "make": [
+    ["Make a paper strip. Write 600 g at one end and 700 g at the other end.", {"k": "line", "lo": 600, "hi": 700, "step": 100, "lab": [600, 700], "u": " g"}],
+    ["Fold the strip in half. Open it. How many g is the fold?", {"k": "line", "lo": 600, "hi": 700, "step": 50, "lab": [600, 700], "u": " g", "half": 650, "pts": [[650, "?", "r"]]}],
+    ["Half of 100 g is 50 g. The fold is 650 g.", {"k": "line", "lo": 600, "hi": 700, "step": 50, "lab": [600, 700], "u": " g", "half": 650, "pts": [[650, "650 g", "r"]]}],
+    ["Now find 600 and 700 on the scale. Put a finger between them, at the same place as the fold.", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["ring", 209, 206, 56, 44]]}]
+   ],
+   "see": [
+    ["Look at the scale. The apples are 650 g. There is no arrow yet.", {"k": "own"}],
+    ["650 is between 2 numbers on the scale. Which 2 numbers?", {"k": "own", "marks": [["t", 80, 262, "650 g", "r", 30], ["t", 80, 310, "?", "r", 28]]}],
+    ["It is between 600 and 700. From 600 to 700 is 100 g. How much is half?", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["ring", 209, 206, 56, 44], ["path", "M251.1,321.8 A158,158 0 0 1 193.7,242.8", "r"], ["t", 192, 326, "100 g", "r", 22]]}],
+    ["Half of 100 g is 50 g. 650 g is 50 g after 600 g.", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["ring", 209, 206, 56, 44], ["path", "M251.1,321.8 A158,158 0 0 1 216.2,286.9", "r"], ["t", 206, 334, "50 g", "r", 22]]}],
+    ["So start at 600 g and go on 50 g. Draw the arrow from the middle of the scale.", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["path", "M251.1,321.8 A158,158 0 0 1 216.2,286.9", "r"], ["dot", 344, 194, "r"], ["t", 206, 334, "50 g", "r", 22]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the mass of the apple.",
+  "steps": [
+   "The balance is level. The apple and the weights have the same mass.",
+   "100 + 50 = 150.",
+   "150 + 50 = 200.",
+   "So 200 + 50 = 250. The apple is 250 g."
+  ],
+  "why": "Level means equal. We add the weights to find the mass of the apple.",
+  "say": [
+   "Level means the same mass.",
+   "Add all the weights.",
+   "The apple is 250 g."
+  ],
+  "answer": "The mass of the apple is 250 g.",
+  "pic": {
+   "fp": "fg2354",
+   "make": [
+    ["Put an apple on one side of a balance. Add weights on the other side until it is level.", {"k": "own"}],
+    ["Level means the same mass on both sides. Take 2 weights of 50 g. How much is that?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["100 g", "50 g", "50 g", "50 g"], "now": [1, 2]}]],
+    ["50 g and 50 g make 100 g. Put them together.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["100 g", ["100 g", "50 + 50"], "50 g"], "now": [1]}]],
+    ["Now count on all the weights to find the mass of the apple.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["100 g", ["100 g", "50 + 50"], "50 g"]}]]
+   ],
+   "see": [
+    ["Look at the balance. It is level. Read the number on each weight.", {"k": "own"}],
+    ["The apple has the same mass as all the weights. Draw the weights as a bar.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "apple", "parts": [[100, "100 g", "o"], [50, "50 g", "g"], [50, "50 g", "g"], [50, "50 g", "g"]]}]}]],
+    ["Start with 100 g. Add 50 g. 100 + 50 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "apple", "parts": [[100, "100 g", "o"], [50, "50 g", "g"], [50, "50 g", "g"], [50, "50 g", "g"]], "under": [[0, 1, "?"]]}]}]],
+    ["100 + 50 = 150. Add the next 50 g. 150 + 50 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "apple", "parts": [[150, "150 g", "o"], [50, "50 g", "g"], [50, "50 g", "g"]], "under": [[0, 1, "?"]]}]}]],
+    ["150 + 50 = 200. One 50 g weight is still left.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "apple", "parts": [[150, "150 g", "o"], [50, "50 g", "g"], [50, "50 g", "g"]], "under": [[0, 1, "200 g"]]}]}]],
+    ["So add the last 50 g. Write the mass of the apple.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[200, "200 g", "o"], [50, "50 g", "g"]]}]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the mass of 1 box.",
+  "steps": [
+   "The balance is level. 3 boxes have the same mass as the weights.",
+   "100 + 50 = 150.",
+   "The boxes are equal. Share 150 g into 3 equal parts.",
+   "So 150 ÷ 3 = 50. 1 box is 50 g."
+  ],
+  "why": "The 3 boxes are 150 g together. They are equal, so we divide by 3.",
+  "say": [
+   "The weights are 150 g.",
+   "Share by 3.",
+   "1 box is 50 g."
+  ],
+  "answer": "100 + 50 = 150 g. 150 ÷ 3 = 50 g. The mass of 1 box is 50 g.",
+  "pic": {
+   "fp": "1kq17ts",
+   "make": [
+    ["Put 3 equal boxes on one side. Put 100 g and 50 g on the other side.", {"k": "own"}],
+    ["Take counters. Each counter is 10 g. Take 10 for 100 g and 5 for 50 g. How many g?", {"k": "gk", "p": [["cu", [[10, "o"]], {"per": 11, "lab": "100 g"}], ["cu", [[5, "g"]], {"per": 11, "lab": "50 g"}]]}],
+    ["That is 150 g. Take 3 cups, 1 for each box.", {"k": "gk", "p": [["cu", [[10, "o"], [5, "g"]], {"per": 15, "lab": "150 g"}], ["grp", 3, 0, {"lab": "box"}]]}],
+    ["Put 1 counter in each cup. Go round again until no counters are left.", {"k": "gk", "p": [["cu", [[7, "o"], [5, "g"]], {"per": 15, "lab": "12 left to share"}], ["grp", 3, 1, {"lab": "box", "c": ["o", "o", "o"]}]]}]
+   ],
+   "see": [
+    ["Look at the balance. It is level. 3 equal boxes have the same mass as 100 g and 50 g.", {"k": "own"}],
+    ["Draw the weights as a bar. Add them. 100 + 50 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[100, "100 g", "o"], [50, "50 g", "g"]]}]}]],
+    ["100 + 50 = 150. The 3 boxes together are 150 g.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "weights", "top": "150 g", "parts": [[100, "100 g", "o"], [50, "50 g", "g"]]}, {"lab": "boxes", "parts": [[150, "3 boxes", "w"]]}]}]],
+    ["The 3 boxes are equal. Cut the bar into 3 equal parts.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "weights", "top": "150 g", "parts": [[100, "100 g", "o"], [50, "50 g", "g"]]}, {"lab": "boxes", "n": [3, 50, "?", "w"]}]}]],
+    ["So share 150 g into 3 equal parts. Write the mass of 1 box.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "150 g", "n": [3, 50, "?", "w"]}]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is the mass 700 g?",
+  "steps": [
+   "The arrow is between 600 g and 700 g.",
+   "It is not on 700 g. It is halfway.",
+   "Half of 100 g is 50 g.",
+   "So 600 + 50 = 650. Circle False. The mass is 650 g."
+  ],
+  "why": "The arrow is not on 700. It is in the middle of 600 and 700.",
+  "say": [
+   "Between 600 and 700.",
+   "It is halfway.",
+   "The mass is 650 g."
+  ],
+  "answer": "False. The arrow is halfway between 600 g and 700 g. The mass is 650 g.",
+  "pic": {
+   "fp": "b8lkbz",
+   "make": [
+    ["Put a melon on a kitchen scale. Look where the arrow stops.", {"k": "own", "marks": [["ring", 218.6, 255.8, 34, 34]]}],
+    ["Make a paper strip from 600 g to 700 g. Fold it in half. How many g is each half?", {"k": "line", "lo": 600, "hi": 700, "step": 50, "lab": [600, 700], "u": " g", "half": 650, "jumps": [[600, 650, "?"], [650, 700, "?"]]}],
+    ["Each half is 50 g. Compare the fold and the arrow on the scale.", [{"k": "own", "marks": [["ring", 250, 262, 56, 44], ["ring", 209, 206, 56, 44]], "h": 170}, {"k": "line", "lo": 600, "hi": 700, "step": 50, "lab": [600, 700], "u": " g", "half": 650, "jumps": [[600, 650, "50 g"], [650, 700, "50 g"]]}]]
+   ],
+   "see": [
+    ["Look at the scale. Find the arrow. Which 2 numbers is it between?", {"k": "own", "marks": [["ring", 218.6, 255.8, 34, 34]]}],
+    ["It is between 600 and 700. Talal says 700 g. Is the arrow on 700?", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["ring", 209, 206, 56, 44]]}],
+    ["It is not on 700. It is halfway from 600 to 700. That is 100 g. How much is half?", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["ring", 209, 206, 56, 44], ["path", "M251.1,321.8 A158,158 0 0 1 193.7,242.8", "r"], ["t", 192, 326, "100 g", "r", 22]]}],
+    ["Half of 100 g is 50 g. The arrow is 50 g after 600 g.", {"k": "own", "marks": [["ring", 250, 262, 56, 44], ["path", "M251.1,321.8 A158,158 0 0 1 216.2,286.9", "r"], ["t", 206, 334, "50 g", "r", 22]]}],
+    ["So add 50 g to 600 g. Write the mass. Circle True or False.", [{"k": "own", "marks": [["ring", 250, 262, 56, 44], ["path", "M251.1,321.8 A158,158 0 0 1 216.2,286.9", "r"], ["t", 206, 334, "50 g", "r", 22]], "h": 260}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

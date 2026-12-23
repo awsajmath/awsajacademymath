@@ -229,5 +229,111 @@
    "About 220: more than 200."
   ],
   "answer": "No. 140 + 80 = 220, and 220 is more than 200."
+ },
+ "warm-2": {
+  "goal": "We find: the order of 325, 352 and 235, smallest first.",
+  "steps": [
+   "Hundreds: 235 has 2 hundreds. It is the smallest.",
+   "325 and 352 both have 3 hundreds. Look at the tens.",
+   "2 tens are less than 5 tens. 325 is less than 352.",
+   "So the order is 235, 325, 352."
+  ],
+  "why": "We compare the hundreds first. If they are the same, we compare the tens.",
+  "say": [
+   "Compare the hundreds first.",
+   "Then compare the tens.",
+   "235, 325, 352."
+  ],
+  "answer": "Smallest first: 235, 325, 352.",
+  "pic": {
+   "fp": "ulr5si",
+   "see": [
+    ["Look at the 3 number cards. Read each number.", {"k": "own"}],
+    ["Put them in a chart. Look at the hundreds first. Which number has the fewest hundreds?", {"k": "pv", "cols": "H T O", "rows": ["325", "352", "235"], "hl": ["H"]}],
+    ["So look at the tens of 325 and 352. Then write the 3 numbers, smallest first.", {"k": "pv", "cols": "H T O", "rows": ["325", "352", "235"], "hl": ["T"], "ring": [[0, "T"], [1, "T"]]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the next number when we count in 5s.",
+  "steps": [
+   "35 + 5 = 40. 40 + 5 = 45.",
+   "Each number is 5 more.",
+   "So 45 + 5 = 50. Write 50."
+  ],
+  "why": "When we count in 5s, we add 5 each time.",
+  "say": [
+   "Count in 5s.",
+   "35, 40, 45, 50."
+  ],
+  "answer": "The next number is 50.",
+  "pic": {
+   "fp": "1ry8flc",
+   "see": [
+    ["Read the numbers: 35, 40, 45. One box is empty.", {"k": "own", "marks": [["ring", 200, 8, 56, 48]]}],
+    ["Jump from 35 to 40, then to 45. Each jump is 5 more.", {"k": "own", "marks": [["path", "M36,0 Q66.0,-32 96,0", "g"], ["path", "M85.0,-9 L96,0 L98.0,-13", "g"], ["t", 66.0, -29, "+5", "g", 20], ["path", "M104,0 Q132.0,-32 160,0", "g"], ["path", "M149.0,-9 L160,0 L162.0,-13", "g"], ["t", 132.0, -29, "+5", "g", 20]], "crop": [0, -42, 268, 110]}],
+    ["So jump 5 more from 45. Write the number.", {"k": "own", "marks": [["path", "M36,0 Q66.0,-32 96,0", "g"], ["path", "M85.0,-9 L96,0 L98.0,-13", "g"], ["t", 66.0, -29, "+5", "g", 20], ["path", "M104,0 Q132.0,-32 160,0", "g"], ["path", "M149.0,-9 L160,0 L162.0,-13", "g"], ["t", 132.0, -29, "+5", "g", 20], ["path", "M168,0 Q198.0,-32 228,0", "r"], ["path", "M217.0,-9 L228,0 L230.0,-13", "r"], ["t", 198.0, -29, "+5", "r", 20], ["t", 228, 32, "?", "r", 30]], "crop": [0, -42, 268, 110]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: an estimate for 119 + 486.",
+  "steps": [
+   "119 is closer to 100 than to 200.",
+   "486 is closer to 500 than to 400.",
+   "Add the close hundreds.",
+   "So 100 + 500 = 600. The answer is about 600."
+  ],
+  "why": "Close hundreds are easy to add. The exact answer is 605, and 605 is close to 600.",
+  "say": [
+   "119 is close to 100.",
+   "486 is close to 500.",
+   "The answer is about 600."
+  ],
+  "answer": "The estimate is 100 + 500 = 600.",
+  "pic": {
+   "fp": "1hi42s6",
+   "make": [
+    ["Build 119. It is 1 flat and a bit more. It is about 100.", {"k": "gk", "p": [["b10", 1, 1, 9, {"lab": "119"}]]}],
+    ["Build 486. It is nearly 5 flats. It is about 500.", {"k": "gk", "p": [["b10", 4, 8, 6, {"lab": "486"}]]}],
+    ["119 is about 1 flat. 486 is about 5 flats. How many flats is this in all?", [{"k": "gk", "p": [["row", ["b10", 1, 1, 9, {"lab": "119"}], ["b10", 4, 8, 6, {"lab": "486"}]]]}, {"k": "eq", "rows": ["1 flat + 5 flats = ? flats"]}]]
+   ],
+   "see": [
+    ["Look at the 2 lines. Find the arrows for 119 and 486.", {"k": "own"}],
+    ["The red mark is halfway. 119 is before 150. It is closer to 100.", {"k": "own", "marks": [["ring", 8, 107, 52, 30]], "crop": [0, 0, 420, 139]}],
+    ["The red mark is halfway. 486 is after 450. It is closer to 500.", {"k": "own", "marks": [["ring", 814, 107, 52, 30]], "crop": [454, 0, 420, 139]}],
+    ["So add the 2 close hundreds. Write your estimate.", [{"k": "own", "marks": [["ring", 8, 107, 52, 30], ["ring", 814, 107, 52, 30]], "h": 150}, {"k": "eq", "rows": ["100 + 500 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: an estimate for 195 + 308.",
+  "steps": [
+   "195 is closer to 200 than to 100.",
+   "308 is closer to 300 than to 400.",
+   "Add the close hundreds.",
+   "So 200 + 300 = 500. The answer is about 500."
+  ],
+  "why": "Close hundreds are easy to add, and the total stays close to the exact answer.",
+  "say": [
+   "195 is close to 200.",
+   "308 is close to 300.",
+   "The answer is about 500."
+  ],
+  "answer": "The estimate is 200 + 300 = 500.",
+  "pic": {
+   "fp": "ksyk51",
+   "make": [
+    ["Build 195. It is nearly 2 flats. It is about 200.", {"k": "gk", "p": [["b10", 1, 9, 5, {"lab": "195"}]]}],
+    ["Build 308. It is 3 flats and a bit more. It is about 300.", {"k": "gk", "p": [["b10", 3, 0, 8, {"lab": "308"}]]}],
+    ["195 is about 2 flats. 308 is about 3 flats. How many flats is this in all?", [{"k": "gk", "p": [["row", ["b10", 1, 9, 5, {"lab": "195"}], ["b10", 3, 0, 8, {"lab": "308"}]]]}, {"k": "eq", "rows": ["2 flats + 3 flats = ? flats"]}]]
+   ],
+   "see": [
+    ["Look at the 2 lines. Find the arrows for 195 and 308.", {"k": "own"}],
+    ["The red mark is halfway. 195 is after 150. It is closer to 200.", {"k": "own", "marks": [["ring", 340, 107, 52, 30]], "crop": [0, 0, 400, 139]}],
+    ["The red mark is halfway. 308 is before 350. It is closer to 300.", {"k": "own", "marks": [["ring", 442, 107, 52, 30]], "crop": [434, 0, 400, 139]}],
+    ["So add the 2 close hundreds. Write your estimate.", [{"k": "own", "marks": [["ring", 340, 107, 52, 30], ["ring", 442, 107, 52, 30]], "h": 150}, {"k": "eq", "rows": ["200 + 300 = ?"]}]]
+   ]
+  }
  }
 }

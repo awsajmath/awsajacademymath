@@ -172,7 +172,25 @@
    "Write 1, then 4.",
    "It is 14."
   ],
-  "answer": "False. It is 14."
+  "answer": "False. It is 14.",
+  "pic": {
+   "fp": "1njt6m",
+   "make": [
+    ["Fill a ten frame with 10 red counters. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}],
+    ["Copy the yellow counters. Use blue counters.", [{"k": "own", "crop": [-4, -4, 558, 118], "h": 130, "marks": [["path", "M293,1 h256 v106 h-256 Z", "b"]]}, {"k": "gk", "p": [["tf", 10, 4]]}]],
+    ["Now build 41 with blocks.", {"k": "gk", "p": [["tf", 10, 4], ["b10", 0, 4, 1, {"lab": "41"}]]}],
+    ["Do they show the same number?", {"k": "gk", "p": [["tf", 10, 4], ["b10", 0, 4, 1, {"lab": "41"}], ["opt", ["Yes", "No"]]]}]
+   ],
+   "see": [
+    ["Esraa says this is 41. Look at the 2 ten frames.", {"k": "own", "crop": [-4, -4, 558, 150], "h": null}],
+    ["Look at the red frame. How many tens?", {"k": "own", "crop": [-4, -4, 558, 150], "h": null, "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["t", 129, 126, "? ten", "b", 22]]}],
+    ["The red frame is full. It is 1 ten.", {"k": "own", "crop": [-4, -4, 558, 150], "h": null, "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["t", 129, 126, "1 ten", "b", 22]]}],
+    ["Count the yellow counters: 1, 2 ...", {"k": "own", "crop": [-4, -4, 558, 150], "h": null, "marks": [["path", "M293,1 h256 v106 h-256 Z", "b"], ["t", 129, 126, "1 ten", "b", 22], ["t", 421, 126, "? ones", "b", 22]]}],
+    ["There are 4 yellow counters. That is 4 ones.", {"k": "own", "crop": [-4, -4, 558, 150], "h": null, "marks": [["path", "M293,1 h256 v106 h-256 Z", "b"], ["t", 129, 126, "1 ten", "b", 22], ["t", 421, 126, "4 ones", "b", 22]]}],
+    ["41 is 4 tens and 1 one. Is that the same?", [{"k": "own", "crop": [-4, -4, 558, 150], "h": 150, "marks": [["t", 129, 126, "1 ten", "b", 22], ["t", 421, 126, "4 ones", "b", 22]]}, {"k": "gk", "p": [["b10", 0, 4, 1, {"lab": "41"}]]}]],
+    ["So circle True or False. Write the number.", [{"k": "own", "crop": [-4, -4, 558, 150], "h": 150, "marks": [["t", 129, 126, "1 ten", "b", 22], ["t", 421, 126, "4 ones", "b", 22]]}, {"k": "gk", "p": [["eq", "“1 ten and 4 ones is 41.”", 36], ["opt", ["True", "False"]], ["eq", "It is [?]", 36]]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 16 is 10 and ?",
@@ -188,7 +206,22 @@
    "One part is 10.",
    "The other part is 6."
   ],
-  "answer": "16 is 10 and 6."
+  "answer": "16 is 10 and 6.",
+  "pic": {
+   "fp": "10xxa7f",
+   "make": [
+    ["Fill a ten frame with 10 red counters. This is one part.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "10 + [?] = 16", 40]]}],
+    ["Start at 10. Put on blue counters: 11, 12 ...", {"k": "gk", "p": [["tf", 10, 2], ["eq", "10 + [?] = 16", 40]]}],
+    ["Stop when you say 16. How many blue counters?", {"k": "gk", "p": [["tf", 10, 2], ["t", "put on more ...", "k", 24], ["eq", "10 + [?] = 16", 40]]}]
+   ],
+   "see": [
+    ["Look at the top circle. 16 is the whole.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22]]}],
+    ["Look at 10. This is one part.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22]]}],
+    ["Point to the empty circle. This is the other part.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22], ["t", 182, 170, "?", "b", 36]]}],
+    ["Start at 10. Jump on to 16. Count: 1, 2 ...", [{"k": "own", "crop": [-60, -4, 352, 226], "h": 170, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "line", "lo": 10, "hi": 16, "step": 1, "jumps": [[10, 11, "1"], [11, 12, "2"]]}]],
+    ["So count all the jumps to 16. Write the other part.", [{"k": "own", "crop": [-60, -4, 352, 226], "h": 170, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "line", "lo": 10, "hi": 16, "step": 1, "jumps": [[10, 11, "1"], [11, 12, "2"], [10, 16, "?", "b"]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the number on the ten frames.",
@@ -306,7 +339,22 @@
    "One part is 10.",
    "The other part is 5."
   ],
-  "answer": "15 is 10 and 5."
+  "answer": "15 is 10 and 5.",
+  "pic": {
+   "fp": "16f4ouw",
+   "make": [
+    ["Fill a ten frame with 10 red counters. This is one part.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "10 + [?] = 15", 40]]}],
+    ["Start at 10. Put on blue counters: 11, 12 ...", {"k": "gk", "p": [["tf", 10, 2], ["eq", "10 + [?] = 15", 40]]}],
+    ["Stop when you say 15. How many blue counters?", {"k": "gk", "p": [["tf", 10, 2], ["t", "put on more ...", "k", 24], ["eq", "10 + [?] = 15", 40]]}]
+   ],
+   "see": [
+    ["Look at the top circle. 15 is the whole.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22]]}],
+    ["Look at 10. This is one part.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22]]}],
+    ["Point to the empty circle. This is the other part.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22], ["t", 182, 170, "?", "b", 36]]}],
+    ["Start at 10. Jump on to 15. Count: 1, 2 ...", [{"k": "own", "crop": [-60, -4, 352, 226], "h": 170, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "jumps": [[10, 11, "1"], [11, 12, "2"]]}]],
+    ["So count all the jumps to 15. Write the other part.", [{"k": "own", "crop": [-60, -4, 352, 226], "h": 170, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "jumps": [[10, 11, "1"], [11, 12, "2"], [10, 15, "?", "b"]]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: how to draw 16, and how many ones go with the 10.",
@@ -339,7 +387,24 @@
    "C is 14."
   ],
   "answer": "C is not 16. It shows 14.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "1rqg17q",
+   "make": [
+    ["Make 16. Take 1 ten rod and 6 cubes.", {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16"}]]}],
+    ["Check A. 10 and 6. Is it the same as yours?", [{"k": "own", "crop": [-2, -2, 214, 244], "h": 180}, {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16"}]]}]],
+    ["Check B. Count the rod and cubes. Is it the same?", [{"k": "own", "crop": [236, -2, 112, 244], "h": 180}, {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16"}]]}]],
+    ["Check C. Make 14 next to your 16. Is it the same?", {"k": "gk", "p": [["row", ["b10", 0, 1, 6, {"lab": "16"}], ["b10", 0, 1, 4, {"lab": "14"}], {"gap": 90}]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. One is not 16.", {"k": "own", "crop": [-6, -4, 512, 248]}],
+    ["Look at A. The parts are 10 and 6.", {"k": "own", "crop": [-6, -4, 512, 248], "marks": [["path", "M1,1 h210 v238 h-210 Z", "b"]]}],
+    ["Look at B. The rod is 10. Count the cubes.", {"k": "own", "crop": [-6, -4, 512, 248], "marks": [["path", "M248,4 h102 v235 h-102 Z", "b"], ["t", 410, 40, "10 and ?", "b", 22]]}],
+    ["There are 6 cubes. B is 10 and 6.", {"k": "own", "crop": [-6, -4, 512, 248], "marks": [["path", "M248,4 h102 v235 h-102 Z", "b"], ["t", 410, 40, "10 and 6", "b", 22]]}],
+    ["Look at C. How many ones are in 14?", {"k": "own", "crop": [-6, -4, 512, 248], "marks": [["path", "M384,116 h110 v123 h-110 Z", "b"], ["t", 439, 98, "10 and ?", "b", 22]]}],
+    ["So circle the one that is not 10 and 6.", {"k": "own", "crop": [-6, -4, 512, 248], "marks": [["t", 410, 40, "10 and 6", "b", 22], ["t", 439, 98, "10 and ?", "b", 22]]}]
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We find: 10 + ? = 16",

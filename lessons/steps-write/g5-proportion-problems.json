@@ -292,80 +292,9 @@
   "pic": {
    "fp": "375zmk",
    "see": [
-    [
-     "Start at 0. Make 1 jump of 4. You are at 4.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 12,
-      "step": 1,
-      "lab": 4,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 1 more jump of 4. You are at 8.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 12,
-      "step": 1,
-      "lab": 4,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ]
-      ]
-     }
-    ],
-    [
-     "So jump until you are at 12. Count the jumps.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 12,
-       "step": 1,
-       "lab": 4,
-       "jumps": [
-        [
-         0,
-         4,
-         "4"
-        ],
-        [
-         4,
-         8,
-         "4"
-        ],
-        [
-         8,
-         12,
-         "4"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "4 × ? = 12"
-       ]
-      }
-     ]
-    ]
+    ["Start at 0. Make 1 jump of 4. You are at 4.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 4, "jumps": [[0, 4, "4"]]}],
+    ["Make 1 more jump of 4. You are at 8.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"]]}],
+    ["So jump until you are at 12. Count the jumps.", [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]]}, {"k": "eq", "rows": ["4 × ? = 12"]}]]
    ]
   }
  },
@@ -385,85 +314,9 @@
   "pic": {
    "fp": "5p622j",
    "see": [
-    [
-     "A straight line is 180°. One angle is 135°. Find the other angle.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        135,
-        "135°"
-       ],
-       [
-        45,
-        "?"
-       ]
-      ],
-      "turn": 180
-     }
-    ],
-    [
-     "Count on from 135 to 180. First jump 5 to 140. Then jump 40 to 180.",
-     {
-      "k": "open",
-      "stops": [
-       "135",
-       "140",
-       "180"
-      ],
-      "at": [
-       135,
-       140,
-       180
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 5"
-       ],
-       [
-        1,
-        2,
-        "+ 40"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 2 jumps. Write the angle.",
-     {
-      "k": "open",
-      "stops": [
-       "135",
-       "140",
-       "180"
-      ],
-      "at": [
-       135,
-       140,
-       180
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "+ 5"
-       ],
-       [
-        1,
-        2,
-        "+ 40"
-       ],
-       [
-        0,
-        2,
-        "?",
-        "b"
-       ]
-      ]
-     }
-    ]
+    ["A straight line is 180°. One angle is 135°. Find the other angle.", {"k": "angle", "parts": [[135, "135°"], [45, "?"]], "turn": 180}],
+    ["Count on from 135 to 180. First jump 5 to 140. Then jump 40 to 180.", {"k": "open", "stops": ["135", "140", "180"], "at": [135, 140, 180], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 40"]]}],
+    ["So add the 2 jumps. Write the angle.", {"k": "open", "stops": ["135", "140", "180"], "at": [135, 140, 180], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 40"], [0, 2, "?", "b"]]}]
    ]
   }
  },
@@ -485,190 +338,16 @@
   "pic": {
    "fp": "1vrej9r",
    "make": [
-    [
-     "Draw 5 apples. Put QR 1.50 next to them: 15 counters of 10 dirhams.",
-     [
-      {
-       "k": "grp",
-       "n": 5,
-       "each": 0,
-       "names": "1 apple"
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 15,
-       "as": "dot",
-       "c1": "o"
-      }
-     ]
-    ],
-    [
-     "Share the counters. Each apple gets 3 counters: 30 dirhams.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 3,
-      "names": "1 apple",
-      "c": "o"
-     }
-    ],
-    [
-     "Take 2 apples. Count their dirhams. Is it 75 dirhams?",
-     {
-      "+": 1,
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ]
+    ["Draw 5 apples. Put QR 1.50 next to them: 15 counters of 10 dirhams.", [{"k": "grp", "n": 5, "each": 0, "names": "1 apple"}, {"k": "arr", "r": 1, "c": 15, "as": "dot", "c1": "o"}]],
+    ["Share the counters. Each apple gets 3 counters: 30 dirhams.", {"k": "grp", "n": 5, "each": 3, "names": "1 apple", "c": "o"}],
+    ["Take 2 apples. Count their dirhams. Is it 75 dirhams?", {"+": 1, "ring": [0, 1]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 5 apples, QR 1.50, 2 apples and QR 0.75.",
-     {
-      "k": "story",
-      "nums": [
-       "5 apples",
-       "QR 1.50",
-       "2 apples",
-       "QR 0.75"
-      ],
-      "q": "Do 2 apples cost QR 0.75?"
-     }
-    ],
-    [
-     "Draw 2 lines: apples and QR. 5 apples are over QR 1.50.",
-     {
-      "k": "dline",
-      "top": [
-       "apples",
-       "0",
-       "5"
-      ],
-      "bot": [
-       "QR",
-       "0",
-       "1.50"
-      ],
-      "at": [
-       0,
-       5
-      ]
-     }
-    ],
-    [
-     "Khadija halves the price to QR 0.75. Half of 5 apples is 2 1/2 apples, not 2.",
-     {
-      "k": "dline",
-      "top": [
-       "apples",
-       "0",
-       "2 1/2",
-       "5"
-      ],
-      "bot": [
-       "QR",
-       "0",
-       "0.75",
-       "1.50"
-      ],
-      "at": [
-       0,
-       2.5,
-       5
-      ],
-      "jumps": [
-       [
-        2,
-        1,
-        "÷ 2"
-       ],
-       [
-        2,
-        1,
-        "÷ 2",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "Find 1 apple first. Divide both by 5: 1.50 ÷ 5 = 0.30.",
-     {
-      "k": "dline",
-      "top": [
-       "apples",
-       "0",
-       "1",
-       "5"
-      ],
-      "bot": [
-       "QR",
-       "0",
-       "0.30",
-       "1.50"
-      ],
-      "at": [
-       0,
-       1,
-       5
-      ],
-      "jumps": [
-       [
-        2,
-        1,
-        "÷ 5"
-       ],
-       [
-        2,
-        1,
-        "÷ 5",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So multiply both by 2 for 2 apples. Compare with QR 0.75. Circle True or False.",
-     {
-      "k": "dline",
-      "top": [
-       "apples",
-       "0",
-       "1",
-       "2",
-       "5"
-      ],
-      "bot": [
-       "QR",
-       "0",
-       "0.30",
-       "?",
-       "1.50"
-      ],
-      "at": [
-       0,
-       1,
-       2,
-       5
-      ],
-      "jumps": [
-       [
-        1,
-        2,
-        "× 2"
-       ],
-       [
-        1,
-        2,
-        "× 2",
-        "b"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 5 apples, QR 1.50, 2 apples and QR 0.75.", {"k": "story", "nums": ["5 apples", "QR 1.50", "2 apples", "QR 0.75"], "q": "Do 2 apples cost QR 0.75?"}],
+    ["Draw 2 lines: apples and QR. 5 apples are over QR 1.50.", {"k": "dline", "top": ["apples", "0", "5"], "bot": ["QR", "0", "1.50"], "at": [0, 5]}],
+    ["Khadija halves the price to QR 0.75. Half of 5 apples is 2 1/2 apples, not 2.", {"k": "dline", "top": ["apples", "0", "2 1/2", "5"], "bot": ["QR", "0", "0.75", "1.50"], "at": [0, 2.5, 5], "jumps": [[2, 1, "÷ 2"], [2, 1, "÷ 2", "b"]]}],
+    ["Find 1 apple first. Divide both by 5: 1.50 ÷ 5 = 0.30.", {"k": "dline", "top": ["apples", "0", "1", "5"], "bot": ["QR", "0", "0.30", "1.50"], "at": [0, 1, 5], "jumps": [[2, 1, "÷ 5"], [2, 1, "÷ 5", "b"]]}],
+    ["So multiply both by 2 for 2 apples. Compare with QR 0.75. Circle True or False.", {"k": "dline", "top": ["apples", "0", "1", "2", "5"], "bot": ["QR", "0", "0.30", "?", "1.50"], "at": [0, 1, 2, 5], "jumps": [[1, 2, "× 2"], [1, 2, "× 2", "b"]]}]
    ]
   }
  },
@@ -691,262 +370,17 @@
   "pic": {
    "fp": "i69ety",
    "make": [
-    [
-     "Take 1 bag of rice. Put QR 6 on it.",
-     {
-      "k": "grp",
-      "n": 1,
-      "each": 1,
-      "t": "QR 6",
-      "as": "txt",
-      "names": "1 kg"
-     }
-    ],
-    [
-     "Take 2 bags. Put QR 6 on each bag. Count the money. Look at the card.",
-     [
-      {
-       "k": "grp",
-       "n": 2,
-       "each": 1,
-       "t": "QR 6",
-       "as": "txt",
-       "names": "1 kg"
-      },
-      {
-       "k": "cards",
-       "items": [
-        "2 kg cost QR 12"
-       ]
-      }
-     ]
-    ],
-    [
-     "Take 3 bags. Count the money. Is it QR 9?",
-     [
-      {
-       "k": "grp",
-       "n": 3,
-       "each": 1,
-       "t": "QR 6",
-       "as": "txt",
-       "names": "1 kg"
-      },
-      {
-       "k": "cards",
-       "items": [
-        "3 kg cost QR 9"
-       ]
-      }
-     ]
-    ],
-    [
-     "Take 5 bags, then 10 bags. Count in 6s. Look at the last 2 cards.",
-     [
-      {
-       "k": "grp",
-       "n": 10,
-       "each": 1,
-       "t": "QR 6",
-       "ring": [
-        0,
-        1,
-        2,
-        3,
-        4
-       ],
-       "as": "txt",
-       "names": "1 kg"
-      },
-      {
-       "k": "cards",
-       "items": [
-        "5 kg cost QR 30",
-        "10 kg cost QR 60"
-       ]
-      }
-     ]
-    ]
+    ["Take 1 bag of rice. Put QR 6 on it.", {"k": "grp", "n": 1, "each": 1, "t": "QR 6", "as": "txt", "names": "1 kg"}],
+    ["Take 2 bags. Put QR 6 on each bag. Count the money. Look at the card.", [{"k": "grp", "n": 2, "each": 1, "t": "QR 6", "as": "txt", "names": "1 kg"}, {"k": "cards", "items": ["2 kg cost QR 12"]}]],
+    ["Take 3 bags. Count the money. Is it QR 9?", [{"k": "grp", "n": 3, "each": 1, "t": "QR 6", "as": "txt", "names": "1 kg"}, {"k": "cards", "items": ["3 kg cost QR 9"]}]],
+    ["Take 5 bags, then 10 bags. Count in 6s. Look at the last 2 cards.", [{"k": "grp", "n": 10, "each": 1, "t": "QR 6", "ring": [0, 1, 2, 3, 4], "as": "txt", "names": "1 kg"}, {"k": "cards", "items": ["5 kg cost QR 30", "10 kg cost QR 60"]}]]
    ],
    "see": [
-    [
-     "Make a table. 1 kg costs QR 6. Write what each card says at the side.",
-     {
-      "k": "tab",
-      "head": [
-       "kg",
-       "QR",
-       "Card says"
-      ],
-      "rows": [
-       [
-        "1",
-        "6",
-        ""
-       ],
-       [
-        "2",
-        "",
-        "12"
-       ],
-       [
-        "3",
-        "",
-        "9"
-       ],
-       [
-        "5",
-        "",
-        "30"
-       ],
-       [
-        "10",
-        "",
-        "60"
-       ]
-      ],
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     "2 kg cost 2 times as much. 2 × 6 = 12. Look at the card.",
-     {
-      "k": "tab",
-      "head": [
-       "kg",
-       "QR",
-       "Card says"
-      ],
-      "rows": [
-       [
-        "1",
-        "6",
-        ""
-       ],
-       [
-        "2",
-        "2 × 6 = 12",
-        "12"
-       ],
-       [
-        "3",
-        "",
-        "9"
-       ],
-       [
-        "5",
-        "",
-        "30"
-       ],
-       [
-        "10",
-        "",
-        "60"
-       ]
-      ],
-      "hr": [
-       1
-      ]
-     }
-    ],
-    [
-     "3 kg cost 3 times as much. 3 × 6 = 18. Look at the card.",
-     {
-      "k": "tab",
-      "head": [
-       "kg",
-       "QR",
-       "Card says"
-      ],
-      "rows": [
-       [
-        "1",
-        "6",
-        ""
-       ],
-       [
-        "2",
-        "2 × 6 = 12",
-        "12"
-       ],
-       [
-        "3",
-        "3 × 6 = 18",
-        "9"
-       ],
-       [
-        "5",
-        "",
-        "30"
-       ],
-       [
-        "10",
-        "",
-        "60"
-       ]
-      ],
-      "hr": [
-       2
-      ]
-     }
-    ],
-    [
-     "Do the same for 5 kg and 10 kg. 5 × 6 = 30 and 10 × 6 = 60.",
-     {
-      "k": "tab",
-      "head": [
-       "kg",
-       "QR",
-       "Card says"
-      ],
-      "rows": [
-       [
-        "1",
-        "6",
-        ""
-       ],
-       [
-        "2",
-        "2 × 6 = 12",
-        "12"
-       ],
-       [
-        "3",
-        "3 × 6 = 18",
-        "9"
-       ],
-       [
-        "5",
-        "5 × 6 = 30",
-        "30"
-       ],
-       [
-        "10",
-        "10 × 6 = 60",
-        "60"
-       ]
-      ],
-      "hr": [
-       3,
-       4
-      ]
-     }
-    ],
-    [
-     "So circle every sentence that matches your table.",
-     {
-      "k": "cards",
-      "items": [
-       "2 kg cost QR 12",
-       "3 kg cost QR 9",
-       "10 kg cost QR 60",
-       "5 kg cost QR 30"
-      ],
-      "w": 2
-     }
-    ]
+    ["Make a table. 1 kg costs QR 6. Write what each card says at the side.", {"k": "tab", "head": ["kg", "QR", "Card says"], "rows": [["1", "6", ""], ["2", "", "12"], ["3", "", "9"], ["5", "", "30"], ["10", "", "60"]], "hr": [0]}],
+    ["2 kg cost 2 times as much. 2 × 6 = 12. Look at the card.", {"k": "tab", "head": ["kg", "QR", "Card says"], "rows": [["1", "6", ""], ["2", "2 × 6 = 12", "12"], ["3", "", "9"], ["5", "", "30"], ["10", "", "60"]], "hr": [1]}],
+    ["3 kg cost 3 times as much. 3 × 6 = 18. Look at the card.", {"k": "tab", "head": ["kg", "QR", "Card says"], "rows": [["1", "6", ""], ["2", "2 × 6 = 12", "12"], ["3", "3 × 6 = 18", "9"], ["5", "", "30"], ["10", "", "60"]], "hr": [2]}],
+    ["Do the same for 5 kg and 10 kg. 5 × 6 = 30 and 10 × 6 = 60.", {"k": "tab", "head": ["kg", "QR", "Card says"], "rows": [["1", "6", ""], ["2", "2 × 6 = 12", "12"], ["3", "3 × 6 = 18", "9"], ["5", "5 × 6 = 30", "30"], ["10", "10 × 6 = 60", "60"]], "hr": [3, 4]}],
+    ["So circle every sentence that matches your table.", {"k": "cards", "items": ["2 kg cost QR 12", "3 kg cost QR 9", "10 kg cost QR 60", "5 kg cost QR 30"], "w": 2}]
    ]
   }
  },
@@ -968,159 +402,79 @@
   "pic": {
    "fp": "luh8ig",
    "make": [
-    [
-     "Shop A: take QR 6. Share it between 4 pens. Each pen gets QR 1 and 50 dirhams.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 1,
-      "t": "1 + 0.50",
-      "as": "txt",
-      "names": "1 pen"
-     }
-    ],
-    [
-     "Shop B: take QR 8 and 40 dirhams. Give QR 1 to each of the 6 pens. QR 2.40 is left.",
-     [
-      {
-       "k": "grp",
-       "n": 6,
-       "each": 1,
-       "t": "QR 1",
-       "as": "txt",
-       "names": "1 pen"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "QR 2.40 left"
-       ]
-      }
-     ]
-    ],
-    [
-     "Share the 240 dirhams between the 6 pens. How much more does each pen get?",
-     {
-      "k": "grp",
-      "n": 6,
-      "each": 1,
-      "t": "1 + ?",
-      "as": "txt",
-      "names": "1 pen"
-     }
-    ],
-    [
-     "Put 1 pen from each shop side by side. Which price is less?",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 1,
-      "t": [
-       "1 + 0.50",
-       "1 + ?"
-      ],
-      "as": "txt",
-      "names": [
-       "Shop A",
-       "Shop B"
-      ]
-     }
-    ]
+    ["Shop A: take QR 6. Share it between 4 pens. Each pen gets QR 1 and 50 dirhams.", {"k": "grp", "n": 4, "each": 1, "t": "1 + 0.50", "as": "txt", "names": "1 pen"}],
+    ["Shop B: take QR 8 and 40 dirhams. Give QR 1 to each of the 6 pens. QR 2.40 is left.", [{"k": "grp", "n": 6, "each": 1, "t": "QR 1", "as": "txt", "names": "1 pen"}, {"k": "eq", "rows": ["QR 2.40 left"]}]],
+    ["Share the 240 dirhams between the 6 pens. How much more does each pen get?", {"k": "grp", "n": 6, "each": 1, "t": "1 + ?", "as": "txt", "names": "1 pen"}],
+    ["Put 1 pen from each shop side by side. Which price is less?", {"k": "grp", "n": 2, "each": 1, "t": ["1 + 0.50", "1 + ?"], "as": "txt", "names": ["Shop A", "Shop B"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle the pens and the prices.",
-     {
-      "k": "story",
-      "nums": [
-       "4 pens",
-       "QR 6",
-       "6 pens",
-       "QR 8.40"
-      ],
-      "q": "Which shop is cheaper for 1 pen?"
-     }
-    ],
-    [
-     "Shop A: draw a bar for QR 6. Cut it into 4 equal parts. 1 pen is 6 ÷ 4 = 1.50.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         1.5,
-         "1.50",
-         "o"
-        ],
-        "lab": "Shop A",
-        "top": "QR 6",
-        "under": [
-         [
-          0,
-          0,
-          "1 pen"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Shop B: draw a bar for QR 8.40. Cut it into 6 equal parts. 1 pen is 8.40 ÷ 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         6,
-         1.4,
-         "",
-         "g"
-        ],
-        "lab": "Shop B",
-        "top": "QR 8.40",
-        "under": [
-         [
-          0,
-          0,
-          "1 pen"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So write the price for 1 pen at Shop B. Compare the 2 parts. Circle the cheaper shop.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1.5,
-          "QR 1.50",
-          "o"
-         ]
-        ],
-        "lab": "Shop A"
-       },
-       {
-        "parts": [
-         [
-          1.4,
-          "?",
-          "g"
-         ]
-        ],
-        "lab": "Shop B"
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle the pens and the prices.", {"k": "story", "nums": ["4 pens", "QR 6", "6 pens", "QR 8.40"], "q": "Which shop is cheaper for 1 pen?"}],
+    ["Shop A: draw a bar for QR 6. Cut it into 4 equal parts. 1 pen is 6 ÷ 4 = 1.50.", {"k": "bar", "rows": [{"n": [4, 1.5, "1.50", "o"], "lab": "Shop A", "top": "QR 6", "under": [[0, 0, "1 pen"]], "shade": 1}]}],
+    ["Shop B: draw a bar for QR 8.40. Cut it into 6 equal parts. 1 pen is 8.40 ÷ 6.", {"k": "bar", "rows": [{"n": [6, 1.4, "", "g"], "lab": "Shop B", "top": "QR 8.40", "under": [[0, 0, "1 pen"]], "shade": 1}]}],
+    ["So write the price for 1 pen at Shop B. Compare the 2 parts. Circle the cheaper shop.", {"k": "bar", "rows": [{"parts": [[1.5, "QR 1.50", "o"]], "lab": "Shop A"}, {"parts": [[1.4, "?", "g"]], "lab": "Shop B"}]}]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the flour for 2 cakes in grams.",
+  "steps": [
+   "1 kg = 1,000 g. Change the kg to g: 0.3 × 1,000 = 300.",
+   "6 cakes need 300 g of flour.",
+   "From 6 cakes to 2 cakes: 6 ÷ 3 = 2.",
+   "So 300 ÷ 3 = 100. 2 cakes need 100 g of flour."
+  ],
+  "why": "When the cakes are divided by 3, the flour is divided by 3 too.",
+  "say": [
+   "0.3 kg is 300 g.",
+   "6 cakes to 2: divide by 3.",
+   "Do the same to the flour."
+  ],
+  "answer": "2 cakes need 100 g of flour.",
+  "pic": {
+   "fp": "3qpbuw",
+   "make": [
+    ["Put out 6 cake cards. Weigh 0.3 kg of flour for them. How many grams does the scale show?", [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "cake"}, {"k": "dial", "max": 1000, "step": 100, "lab": 100, "unit": "g", "val": 300}]],
+    ["It shows 300 g. We need only 2 cakes. Put the 6 cakes in groups of 2. How many groups?", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "cake"}],
+    ["There are 3 groups. Share the flour into 3 equal bowls. How much is in 1 bowl?", [{"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "2 cakes"}, {"k": "bar", "rows": [{"n": [3, 1, "?"], "top": "300 g of flour"}]}]]
+   ],
+   "see": [
+    ["Read the story two times. Look at the 2 lines: cakes on top, grams of flour below.", {"k": "own", "marks": []}],
+    ["The story says 0.3 kg. The line is in grams (g). 1 kg = 1,000 g. 0.3 × 1,000 = ?", [{"k": "own", "marks": [["fill", 362, 156, 80, 44, "w"], ["t", 399.8, 181, "?", "r", 30]], "h": 170}, {"k": "eq", "rows": ["0.3 kg = ? g"]}]],
+    ["0.3 × 1,000 = 300. 6 cakes need 300 g. Go from 6 cakes to 2 cakes: 6 ÷ ? = 2", {"k": "own", "marks": [["path", "M399.8,8 Q325.15,-28 250.5,8", "o"], ["arrow", 256.5, 1, 250.5, 9, "o"], ["t", 325.15, -26, "÷ ?", "r", 26]], "crop": [0, -54, 460, 326]}],
+    ["6 ÷ 3 = 2. Do the same to the grams: ÷ 3.", {"k": "own", "marks": [["path", "M399.8,8 Q325.15,-28 250.5,8", "o"], ["arrow", 256.5, 1, 250.5, 9, "o"], ["t", 325.15, -26, "÷ 3", "o", 26], ["path", "M399.8,206 Q325.15,246 250.5,206", "o"], ["arrow", 256.5, 213, 250.5, 205, "o"], ["t", 325.15, 250, "÷ 3", "o", 26]], "crop": [0, -54, 460, 326]}],
+    ["So find the flour for 2 cakes. Write it in grams.", [{"k": "own", "marks": [["path", "M399.8,8 Q325.15,-28 250.5,8", "o"], ["arrow", 256.5, 1, 250.5, 9, "o"], ["t", 325.15, -26, "÷ 3", "o", 26], ["path", "M399.8,206 Q325.15,246 250.5,206", "o"], ["arrow", 256.5, 213, 250.5, 205, "o"], ["t", 325.15, 250, "÷ 3", "o", 26]], "crop": [0, -54, 460, 326], "h": 230}, {"k": "eq", "rows": ["300 ÷ 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the sugar for 3 cakes in grams.",
+  "steps": [
+   "1 kg = 1,000 g. Change the kg to g: 0.5 × 1,000 = 500.",
+   "5 cakes need 500 g of sugar.",
+   "1 cake: 500 ÷ 5 = 100.",
+   "So 3 × 100 = 300. 3 cakes need 300 g of sugar."
+  ],
+  "why": "All the cakes need the same amount. We find 1 cake first, then 3 cakes.",
+  "say": [
+   "0.5 kg is 500 g.",
+   "Find 1 cake first.",
+   "Then multiply by 3."
+  ],
+  "answer": "3 cakes need 300 g of sugar.",
+  "pic": {
+   "fp": "pwst8v",
+   "make": [
+    ["Put out 5 cake cards. Weigh 0.5 kg of sugar for them. How many grams does the scale show?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "cake"}, {"k": "dial", "max": 1000, "step": 100, "lab": 100, "unit": "g", "val": 500}]],
+    ["It shows 500 g. Share it equally between the 5 cakes. How much sugar does 1 cake get?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "cake"}, {"k": "bar", "rows": [{"n": [5, 1, "?"], "top": "500 g of sugar"}]}]],
+    ["1 cake gets 100 g. Now take 3 cakes. How much sugar is that?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "cake", "ring": [0, 1, 2]}, {"k": "bar", "rows": [{"n": [5, 1, "100 g"], "shade": 3, "top": "500 g of sugar", "under": [[0, 2, "?"]]}]}]]
+   ],
+   "see": [
+    ["Read the story two times. Look at the 2 lines: cakes on top, grams of sugar below.", {"k": "own", "marks": []}],
+    ["The story says 0.5 kg. The line is in grams (g). 1 kg = 1,000 g. 0.5 × 1,000 = ?", [{"k": "own", "marks": [["fill", 494, 156, 80, 44, "w"], ["t", 532.8, 181, "?", "r", 30]], "h": 170}, {"k": "eq", "rows": ["0.5 kg = ? g"]}]],
+    ["0.5 × 1,000 = 500. Find 1 cake first. 5 ÷ 5 = 1, and 500 ÷ 5 = ?", {"k": "own", "marks": [["path", "M532.8,8 Q390.0,-28 247.2,8", "o"], ["arrow", 253.2, 1, 247.2, 9, "o"], ["t", 390.0, -26, "÷ 5", "o", 26], ["path", "M532.8,206 Q390.0,246 247.2,206", "o"], ["arrow", 253.2, 213, 247.2, 205, "o"], ["t", 390.0, 250, "÷ 5", "o", 26]], "crop": [0, -54, 590, 326]}],
+    ["500 ÷ 5 = 100. 1 cake needs 100 g. Go from 1 cake to 3 cakes: 1 × ? = 3", {"k": "own", "marks": [["fill", 222, 160, 52, 40, "w"], ["t", 243, 183, "100", "b", 30], ["path", "M247.2,8 Q318.6,-28 390,8", "p"], ["arrow", 384, 1, 390, 9, "p"], ["t", 318.6, -26, "× ?", "r", 26]], "crop": [0, -54, 590, 326]}],
+    ["1 × 3 = 3. Do the same to the grams: × 3.", {"k": "own", "marks": [["fill", 222, 160, 52, 40, "w"], ["t", 243, 183, "100", "b", 30], ["path", "M247.2,8 Q318.6,-28 390,8", "p"], ["arrow", 384, 1, 390, 9, "p"], ["t", 318.6, -26, "× 3", "p", 26], ["path", "M247.2,206 Q318.6,246 390,206", "p"], ["arrow", 384, 213, 390, 205, "p"], ["t", 318.6, 250, "× 3", "p", 26]], "crop": [0, -54, 590, 326]}],
+    ["So find the sugar for 3 cakes. Write it in grams.", [{"k": "own", "marks": [["fill", 222, 160, 52, 40, "w"], ["t", 243, 183, "100", "b", 30], ["path", "M247.2,8 Q318.6,-28 390,8", "p"], ["arrow", 384, 1, 390, 9, "p"], ["t", 318.6, -26, "× 3", "p", 26], ["path", "M247.2,206 Q318.6,246 390,206", "p"], ["arrow", 384, 213, 390, 205, "p"], ["t", 318.6, 250, "× 3", "p", 26]], "crop": [0, -54, 590, 326], "h": 230}, {"k": "eq", "rows": ["3 × 100 = ?"]}]]
    ]
   }
  }

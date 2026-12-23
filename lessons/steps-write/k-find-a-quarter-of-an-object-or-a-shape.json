@@ -303,7 +303,24 @@
    "4 squares or 4 triangles.",
    "I color 1 in each."
   ],
-  "answer": "For example, color 1 of 4 small squares in one square and 1 of 4 triangles in the other."
+  "answer": "For example, color 1 of 4 small squares in one square and 1 of 4 triangles in the other.",
+  "note": "Other ways to make 4 equal parts are right too.",
+  "pic": {
+   "fp": "1basmcy",
+   "make": [
+    ["Take 2 paper squares.", {"k": "own"}],
+    ["Fold square 1 in half, then in half again. Open it.", {"k": "own", "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"]]}],
+    ["Fold square 2 corner to corner. Open it.", {"k": "own", "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"], ["line", 182, 4, 302, 124, "r"]]}],
+    ["Fold again, from blue dot to blue dot. Count the parts.", {"k": "own", "crop": [-8, -8, 322, 144], "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"], ["line", 182, 4, 302, 124, "r"], ["dot", 302, 4, "b"], ["dot", 182, 124, "b"]]}]
+   ],
+   "see": [
+    ["Look at the 2 squares. We make fourths 2 ways.", {"k": "own"}],
+    ["Square 1: draw 2 lines through the middle.", {"k": "own", "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"]]}],
+    ["Count the parts: 4 equal parts.", {"k": "own", "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"], ["t", 34, 34, "1", "b", 24], ["t", 94, 34, "2", "b", 24], ["t", 34, 94, "3", "b", 24], ["t", 94, 94, "4", "b", 24]]}],
+    ["Square 2: draw a line corner to corner.", {"k": "own", "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"], ["line", 182, 4, 302, 124, "r"]]}],
+    ["So join the 2 blue dots. Color 1 part in each square.", {"k": "own", "crop": [-8, -8, 322, 144], "marks": [["line", 64, 4, 64, 124, "r"], ["line", 4, 64, 124, 64, "r"], ["line", 182, 4, 302, 124, "r"], ["dot", 302, 4, "b"], ["dot", 182, 124, "b"]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is Majid right, and are the parts equal?",
@@ -367,5 +384,27 @@
    "15 is bigger than 12."
   ],
   "answer": "15 is bigger than 12. Circle 15."
+ },
+ "warm-3": {
+  "goal": "We find: the next number when we count back.",
+  "steps": [
+   "Read 18, 17, 16.",
+   "Each number is 1 less.",
+   "So 1 less than 16 is 15."
+  ],
+  "why": "When we count back, each number is 1 less.",
+  "say": [
+   "18, 17, 16.",
+   "1 less is 15."
+  ],
+  "answer": "The next number is 15.",
+  "pic": {
+   "fp": "1elp0zu",
+   "see": [
+    ["Point and read: 18, 17, 16.", {"k": "own"}],
+    ["Each jump back is 1 less.", {"k": "own", "crop": [-4, -52, 264, 122], "marks": [["path", "M35,0 Q66.0,-34 97,0", "b"], ["t", 66, -34, "1 less", "b", 17], ["path", "M97,0 Q128.0,-34 159,0", "b"], ["t", 128, -34, "1 less", "b", 17]]}],
+    ["So jump 1 more. Write the next number.", {"k": "own", "crop": [-4, -52, 264, 122], "marks": [["path", "M35,0 Q66.0,-34 97,0", "b"], ["t", 66, -34, "1 less", "b", 17], ["path", "M97,0 Q128.0,-34 159,0", "b"], ["t", 128, -34, "1 less", "b", 17], ["path", "M159,0 Q190.0,-34 221,0", "b"], ["t", 190, -34, "1 less", "b", 17], ["t", 221, 33, "?", "r", 34]]}]
+   ]
+  }
  }
 }

@@ -331,5 +331,105 @@
    "1.3 is before 2."
   ],
   "answer": "2.5 and 2.9 are between 2 and 3."
+ },
+ "youdo-3": {
+  "goal": "We find: what one interval is worth, and the number at the arrow.",
+  "steps": [
+   "There are 5 equal intervals from 0 to 1.5.",
+   "1.5 is 15 tenths. Share 15 tenths into 5 intervals.",
+   "15 ÷ 5 = 3. That is 3 tenths for each interval.",
+   "The arrow is 3 intervals from 0. Count on 3 times.",
+   "So each interval is 0.3. Count 0.3, 0.6, 0.9. The arrow is at 0.9."
+  ],
+  "why": "The intervals are equal. They share the 15 tenths equally.",
+  "say": [
+   "15 tenths shared into 5.",
+   "Each interval is 3 tenths.",
+   "I count on to the arrow."
+  ],
+  "answer": "Each interval is 0.3. The number at the arrow is 0.9.",
+  "pic": {
+   "fp": "xlp2np",
+   "make": [
+    ["Make a floor line from 0 to 1.5. Put 5 equal steps on it.", {"k": "line", "lo": 0, "hi": 1.5, "step": 0.3, "lab": "ends"}],
+    ["Make 1.5 with counters. Exchange the 1 one for tenths. How many tenths is 1.5?", {"k": "pv", "cols": "O . t", "cnt": [{"O": 1, "t": 5}]}],
+    ["1.5 is 15 tenths.", {"k": "pv", "cols": "O . t", "cnt": [{"t": 15}], "add": {"t": 10}}],
+    ["Take 5 cups, one for each step. Share the 15 tenths equally. How many go in one cup?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "?"}, {"k": "gk", "p": [["cu", [[15, "r"]], {"per": 16, "lab": "15 tenths"}]]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1.5. Find the arrow.", {"k": "own"}],
+    ["Count the equal jumps from 0 to 1.5. How many jumps?", {"k": "own", "marks": [["path", "M34.0 94.0 Q95.2 60.0 156.4 94.0", "r"], ["t", 95, 56, "?", "r", 26]]}],
+    ["There are 5 equal jumps.", {"k": "own", "marks": [["path", "M34.0 94.0 Q95.2 60.0 156.4 94.0", "r"], ["path", "M156.4 94.0 Q217.6 60.0 278.8 94.0", "r"], ["path", "M278.8 94.0 Q340.0 60.0 401.2 94.0", "r"], ["path", "M401.2 94.0 Q462.4 60.0 523.6 94.0", "r"], ["path", "M523.6 94.0 Q584.8 60.0 646.0 94.0", "r"], ["t", 95.2, 64, "1", "r", 26], ["t", 217.60000000000002, 64, "2", "r", 26], ["t", 340.0, 64, "3", "r", 26], ["t", 462.40000000000003, 64, "4", "r", 26], ["t", 584.8000000000001, 64, "5", "r", 26], ["fill", 355.2, 10, 92, 39, "w"], ["path", "M355.2 10 H447.2 V49 H355.2 Z", "n"]]}],
+    ["1.5 is 1 one and 5 tenths. How many tenths is that?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "O . t", "rows": ["1.5"], "hl": ["O", "t"]}]],
+    ["1.5 is 15 tenths. The 5 jumps share the 15 tenths. What is one jump worth?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "15 tenths", "n": [5, 3, "?"]}]}]],
+    ["So find one jump. Write it. Then count on in jumps to the arrow.", {"k": "own", "marks": [["path", "M34.0 94.0 Q95.2 60.0 156.4 94.0", "r"], ["t", 95, 56, "?", "r", 26], ["t", 401.2, 30, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the mark for 1.6.",
+  "steps": [
+   "There are 10 equal jumps from 1 to 2. Each jump is 0.1.",
+   "1.6 is 1 and 6 tenths.",
+   "Start at 1. Count on in tenths: 1.1, 1.2, 1.3, 1.4, 1.5 ...",
+   "So 1.6 is 6 jumps after 1. Draw the arrow on the 6th mark after 1."
+  ],
+  "why": "Each mark is 1 tenth more than the mark before.",
+  "say": [
+   "Each jump is 1 tenth.",
+   "I start at 1.",
+   "I count on 6 tenths."
+  ],
+  "answer": "The arrow points to the 6th mark after 1. That mark is 1.6.",
+  "pic": {
+   "fp": "p5vfzc",
+   "make": [
+    ["Make a floor line from 1 to 2 with 10 equal steps. Take the card 1.6.", [{"k": "line", "lo": 1, "hi": 2, "step": 0.1, "lab": [1, 2]}, {"k": "cards", "items": ["1.6"]}]],
+    ["Stand on 1. One step is 0.1. Where are you after 1 step?", [{"k": "line", "lo": 1, "hi": 2, "step": 0.1, "lab": [1, 2], "jumps": [[1, 1.1, "0.1"]], "ask": [1.1]}, {"k": "cards", "items": ["1.6"]}]],
+    ["You are on 1.1. Walk on in tenths. Put the card down when you get to 1.6.", [{"k": "line", "lo": 1, "hi": 2, "step": 0.1, "lab": [1, 1.1, 2], "jumps": [[1, 1.1, "0.1"]]}, {"k": "cards", "items": ["1.6"]}]]
+   ],
+   "see": [
+    ["Look at the line. It starts at 1 and ends at 2. Count the equal jumps.", {"k": "own", "marks": [["path", "M34.0 54.0 Q64.6 26.0 95.2 54.0", "r"], ["t", 64.6, 16, "?", "r", 26]], "crop": [0, -24, 680, 160]}],
+    ["There are 10 equal jumps. How much is one jump?", {"k": "own", "marks": [["path", "M34.0 54.0 Q64.6 26.0 95.2 54.0", "r"], ["path", "M95.2 54.0 Q125.8 26.0 156.4 54.0", "r"], ["path", "M156.4 54.0 Q187.0 26.0 217.6 54.0", "r"], ["path", "M217.6 54.0 Q248.2 26.0 278.8 54.0", "r"], ["path", "M278.8 54.0 Q309.4 26.0 340.0 54.0", "r"], ["path", "M340.0 54.0 Q370.6 26.0 401.2 54.0", "r"], ["path", "M401.2 54.0 Q431.8 26.0 462.4 54.0", "r"], ["path", "M462.4 54.0 Q493.0 26.0 523.6 54.0", "r"], ["path", "M523.6 54.0 Q554.2 26.0 584.8 54.0", "r"], ["path", "M584.8 54.0 Q615.4 26.0 646.0 54.0", "r"], ["t", 64.6, 24, "1", "r", 26], ["t", 125.8, 24, "2", "r", 26], ["t", 187.0, 24, "3", "r", 26], ["t", 248.20000000000002, 24, "4", "r", 26], ["t", 309.4, 24, "5", "r", 26], ["t", 370.6, 24, "6", "r", 26], ["t", 431.80000000000007, 24, "7", "r", 26], ["t", 493.0, 24, "8", "r", 26], ["t", 554.2, 24, "9", "r", 26], ["t", 615.4000000000001, 24, "10", "r", 26]], "crop": [0, -24, 680, 160]}],
+    ["One jump is 0.1. The first mark after 1 is 1.1.", {"k": "own", "marks": [["path", "M34.0 54.0 Q64.6 26.0 95.2 54.0", "r"], ["t", 64.6, 24, "0.1", "r", 26], ["t", 95.2, 111, "1.1", "r", 26]], "crop": [0, -24, 680, 160]}],
+    ["We need 1.6. That is 1 and how many tenths?", [{"k": "own", "marks": [["path", "M34.0 54.0 Q64.6 26.0 95.2 54.0", "r"], ["t", 64.6, 24, "0.1", "r", 26]], "crop": [0, -24, 680, 160], "h": 150}, {"k": "pv", "cols": "O . t", "rows": ["1.6"], "hl": ["t"]}]],
+    ["1.6 is 1 and 6 tenths. Start at 1. Count on in tenths.", {"k": "own", "marks": [["path", "M34.0 54.0 Q64.6 26.0 95.2 54.0", "r"], ["path", "M95.2 54.0 Q125.8 26.0 156.4 54.0", "r"], ["t", 95.2, 111, "1.1", "r", 26], ["t", 156.4, 111, "1.2", "r", 26]], "crop": [0, -24, 680, 160]}],
+    ["So count on to 1.6. Draw an arrow at that mark.", {"k": "own", "marks": [["path", "M34.0 54.0 Q64.6 26.0 95.2 54.0", "r"], ["path", "M95.2 54.0 Q125.8 26.0 156.4 54.0", "r"], ["t", 95.2, 111, "1.1", "r", 26], ["t", 156.4, 111, "1.2", "r", 26], ["t", 187, 22, "?", "r", 26]], "crop": [0, -34, 680, 170]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the marks for A, B and C.",
+  "steps": [
+   "There are 10 equal jumps from 0 to 1. Each jump is 0.1.",
+   "A is 0.4. That is 4 tenths.",
+   "B is 0.9. That is 9 tenths.",
+   "C is 0.1. That is 1 tenth.",
+   "So A is on the 4th mark, B is on the 9th mark and C is on the 1st mark after 0."
+  ],
+  "why": "The number of tenths tells how many jumps from 0.",
+  "say": [
+   "Each jump is 1 tenth.",
+   "I start at 0.",
+   "I count the tenths."
+  ],
+  "answer": "A is on the 4th mark, B is on the 9th mark and C is on the 1st mark after 0.",
+  "pic": {
+   "fp": "1i0ohv7",
+   "make": [
+    ["Make a floor line from 0 to 1 with 10 equal steps. Take the cards A, B and C.", [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]]}]],
+    ["Take card A. How many tenths is 0.4?", [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]], "now": [0]}]],
+    ["0.4 is 4 tenths. Start at 0. Walk on in tenths. Put card A on its mark.", [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.1, "0.1"]]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]], "now": [0]}]],
+    ["Go back to 0. Walk to 0.9 with card B. Then do card C.", [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.1, "0.1"]]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]], "now": [1, 2]}]]
+   ],
+   "see": [
+    ["Look at the line. It starts at 0 and ends at 1. Count the equal jumps.", {"k": "own", "marks": [["path", "M34.0 54.0 Q68.6 26.0 103.2 54.0", "r"], ["t", 68.6, 16, "?", "r", 26]], "crop": [0, -24, 760, 160]}],
+    ["There are 10 equal jumps. How much is one jump?", {"k": "own", "marks": [["path", "M34.0 54.0 Q68.6 26.0 103.2 54.0", "r"], ["path", "M103.2 54.0 Q137.8 26.0 172.4 54.0", "r"], ["path", "M172.4 54.0 Q207.0 26.0 241.6 54.0", "r"], ["path", "M241.6 54.0 Q276.2 26.0 310.8 54.0", "r"], ["path", "M310.8 54.0 Q345.4 26.0 380.0 54.0", "r"], ["path", "M380.0 54.0 Q414.6 26.0 449.2 54.0", "r"], ["path", "M449.2 54.0 Q483.8 26.0 518.4 54.0", "r"], ["path", "M518.4 54.0 Q553.0 26.0 587.6 54.0", "r"], ["path", "M587.6 54.0 Q622.2 26.0 656.8 54.0", "r"], ["path", "M656.8 54.0 Q691.4 26.0 726.0 54.0", "r"], ["t", 68.6, 24, "1", "r", 26], ["t", 137.8, 24, "2", "r", 26], ["t", 207.0, 24, "3", "r", 26], ["t", 276.20000000000005, 24, "4", "r", 26], ["t", 345.4, 24, "5", "r", 26], ["t", 414.6, 24, "6", "r", 26], ["t", 483.80000000000007, 24, "7", "r", 26], ["t", 553.0, 24, "8", "r", 26], ["t", 622.2, 24, "9", "r", 26], ["t", 691.4000000000001, 24, "10", "r", 26]], "crop": [0, -24, 760, 160]}],
+    ["One jump is 0.1. Now look at the points. How many tenths is A?", [{"k": "own", "marks": [["path", "M34.0 54.0 Q68.6 26.0 103.2 54.0", "r"], ["t", 68.6, 24, "0.1", "r", 26]], "crop": [0, -24, 760, 160], "h": 150}, {"k": "pv", "cols": "O . t", "rows": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]], "hl": ["t"], "ring": [[0, "t"]]}]],
+    ["A is 4 tenths. Start at 0. Count the jumps for A.", {"k": "own", "marks": [["path", "M34.0 54.0 Q68.6 26.0 103.2 54.0", "r"], ["path", "M103.2 54.0 Q137.8 26.0 172.4 54.0", "r"], ["t", 68.6, 24, "1", "r", 26], ["t", 137.8, 24, "2", "r", 26], ["t", 210, 16, "?", "r", 26]], "crop": [0, -24, 760, 160]}],
+    ["Now B and C. Read the tenths for each point.", [{"k": "own", "crop": [0, -24, 760, 160], "h": 150}, {"k": "pv", "cols": "O . t", "rows": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]], "hl": ["t"], "ring": [[1, "t"], [2, "t"]]}]],
+    ["So start at 0 each time. Count the tenths. Mark the points. Write A, B and C.", [{"k": "own", "crop": [0, -24, 760, 160], "h": 150}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.9"], ["C", "0.1"]]}]]
+   ]
+  }
  }
 }

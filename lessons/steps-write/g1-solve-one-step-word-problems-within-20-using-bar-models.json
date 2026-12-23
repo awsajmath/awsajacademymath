@@ -384,5 +384,40 @@
    "7 + 8 = 15."
   ],
   "answer": "Whole ?, parts 7 and 8. 7 + 8 = 15 cars."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 18 + 9 = 27 true for this story?",
+  "steps": [
+   "18 is all the cookies. 9 is one part.",
+   "We need the other part.",
+   "27 is more than all the cookies. It cannot be right.",
+   "Take the eaten cookies away from all the cookies.",
+   "So 18 − 9 = 9. 9 cookies are left. Circle False."
+  ],
+  "why": "The part that is left is less than the whole. We subtract to find it.",
+  "say": [
+   "18 is the whole.",
+   "9 are eaten.",
+   "18 − 9 = 9.",
+   "Rania is not right."
+  ],
+  "answer": "False. 18 − 9 = 9 cookies are left.",
+  "pic": {
+   "fp": "ldvz0",
+   "make": [
+    ["Put out 18 counters. They are the cookies.", {"k": "gk", "p": [["cu", [[18, "o"]], {"lab": "18 cookies"}]]}],
+    ["9 cookies are eaten. Move 9 counters away.", {"k": "gk", "p": [["row", ["cu", [[9, "o"]], {"x": 9, "lab": "9 eaten"}], ["t", "left: ?", "r", 30], {"gap": 50}]]}],
+    ["Look at what is left. Is it more than 18 or fewer than 18?", [{"k": "gk", "p": [["row", ["cu", [[9, "o"]], {"x": 9, "lab": "9 eaten"}], ["t", "left: ?", "r", 30], {"gap": 50}]]}, {"k": "cards", "items": ["more than 18", "fewer than 18"]}]],
+    ["Can 27 cookies be left?", [{"k": "gk", "p": [["cu", [[18, "o"]], {"lab": "18 cookies at the start"}]]}, {"k": "eq", "rows": ["18 + 9 = 27"]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the bar.", {"k": "own"}],
+    ["18 is all the cookies. It is the long bar.", {"k": "own", "marks": [["ring", 2, 2, 304, 50]], "crop": [-6, -6, 320, 112]}],
+    ["9 cookies are eaten. It is one part.", {"k": "own", "marks": [["ring", 2, 50, 153, 48]], "crop": [-6, -6, 320, 112]}],
+    ["The other part is the cookies left. Is it longer or shorter than the 18 bar?", {"k": "own", "marks": [["ring", 153, 50, 153, 48]], "crop": [-6, -6, 320, 112]}],
+    ["The other part is shorter. Fewer than 18 cookies are left.", [{"k": "own", "marks": [["ring", 153, 50, 153, 48]], "crop": [-6, -6, 320, 112], "h": 170}, {"k": "eq", "rows": ["? < 18"]}]],
+    ["So is Rania's number sentence right? Circle True or False. Then write your own.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "18 + 9 = 27", 34], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

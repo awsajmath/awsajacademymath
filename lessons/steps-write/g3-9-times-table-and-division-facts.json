@@ -48,16 +48,24 @@
   "goal": "We find: the next number after 6, 12, 18.",
   "steps": [
    "Each number is 6 more than the one before.",
-   "18 + 6 = 24.",
-   "So the next number is 24."
+   "The last number we know is 18. Add 6.",
+   "So 18 + 6 = 24. The next number is 24."
   ],
-  "why": "6, 12, 18, 24 is the 6s count. 18 + 6 = 24.",
+  "why": "We count in 6s. Each number is 6 more.",
   "say": [
    "Each number is 6 more.",
    "18 + 6 = 24.",
    "The next number is 24."
   ],
-  "answer": "The next number is 24."
+  "answer": "The next number is 24.",
+  "pic": {
+   "fp": "180biv8",
+   "see": [
+    ["Read the numbers: 6, 12, 18. Each number is 6 more.", {"k": "own", "marks": [["ring", 235, 7, 70, 60]]}],
+    ["Draw jumps of 6 on a number line. Start at 0.", [{"k": "own", "h": 100, "marks": [["ring", 235, 7, 70, 60]]}, {"k": "line", "lo": 0, "hi": 24, "step": 6, "ask": [24], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"], [18, 24, "+ 6"]]}]],
+    ["So add 6 to 18. First add 2, then add 4. Write the number in the empty box.", [{"k": "own", "h": 100, "marks": [["ring", 159, 7, 70, 60]]}, {"k": "open", "stops": ["18", "20", "?"], "jumps": [[0, 1, "+ 2"], [1, 2, "+ 4"]], "at": [0, 2, 6]}]]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: 4 × 10 = ?",
@@ -121,7 +129,23 @@
    "36 + 9 = 45.",
    "45 + 9 = 54."
   ],
-  "answer": "The next 3 are 36, 45 and 54."
+  "answer": "The next 3 are 36, 45 and 54.",
+  "pic": {
+   "fp": "a77nou",
+   "make": [
+    ["Put a counter on 9 on a hundred square.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"9": "r"}, "a": []}]]}],
+    ["Count on 9 squares. Put a counter on 18.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"9": "r", "18": "r"}, "a": [[9, 18]]}]]}],
+    ["Count on 9 more. Put a counter on 27.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"9": "r", "18": "r", "27": "r"}, "a": [[18, 27]]}]]}],
+    ["Now find the next square. Move down 1 row to 37. Then go back 1 square.", {"k": "gk", "p": [["hs", 1, 60, {"m": {"27": "r", "36": "?"}, "a": [[27, 37], [37, 36]]}]]}]
+   ],
+   "see": [
+    ["Look at 9, 18 and 27. Each one is 1 row down and 1 square back.", {"k": "own", "marks": [["ring", 326, 6, 34, 34], ["ring", 286, 46, 34, 34], ["ring", 246, 86, 34, 34], ["arrow", 329, 37, 317, 49, "r"], ["arrow", 289, 77, 277, 89, "r"]], "crop": [0, 0, 406, 124.5]}],
+    ["Look at the digits. The tens go up 1. The ones go down 1.", [{"k": "own", "h": 130, "marks": [["ring", 326, 6, 34, 34], ["ring", 286, 46, 34, 34], ["ring", 246, 86, 34, 34]], "crop": [0, 0, 406, 124.5]}, {"k": "pv", "cols": "T O", "rows": ["09", "18", "27"]}]],
+    ["Add 9 to 27: add 10, then take away 1.", [{"k": "own", "h": 130, "marks": [["ring", 246, 86, 34, 34]], "crop": [0, 0, 406, 124.5]}, {"k": "open", "stops": ["27", "?", "37"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["Jump on from 27 three times. Each jump is 9.", [{"k": "own", "h": 130, "marks": [["ring", 246, 86, 34, 34]], "crop": [0, 0, 406, 124.5]}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [36, 45, 54], "jumps": [[27, 36, "+ 9"], [36, 45, "+ 9"], [45, 54, "+ 9"]]}]],
+    ["So write the next 3 numbers in the 9s count.", {"k": "cards", "items": ["9", "18", "27", "?", "?", "?"], "w": 6}]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 4 × 9 = ? (use 4 × 10)",
@@ -172,7 +196,22 @@
    "27 + 9 = 36.",
    "45 + 9 = 54."
   ],
-  "answer": "The missing numbers are 36 and 54."
+  "answer": "The missing numbers are 36 and 54.",
+  "pic": {
+   "fp": "aqxvme",
+   "make": [
+    ["Put 9 counters in each cup. Make 3 cups. That is 27.", {"k": "grp", "n": 3, "each": 9, "names": ["9", "18", "27"]}],
+    ["Get 1 more cup of 9. How many will there be?", {"k": "gk", "p": [["row", ["grp", 3, 9, {"lab": ["9", "18", "27"]}], ["grp", 1, 9, {"t": "9", "c": ["b"], "lab": ["?"]}]], ["eq", "27 + 9 = [?]"]]}],
+    ["Put more cups in the line to get to 63. Say each total.", {"k": "grp", "n": 7, "as": "txt", "each": 1, "t": "9", "names": ["9", "18", "27", "?", "45", "?", "63"]}]
+   ],
+   "see": [
+    ["Look at the track. We count in 9s. 2 boxes are empty.", {"k": "own", "marks": [["ring", 247, 7, 74, 60], ["ring", 407, 7, 74, 60]]}],
+    ["Draw a number line. Jump 9 from 27. Then jump 9 from 45.", [{"k": "own", "h": 120, "marks": [["ring", 247, 7, 74, 60], ["ring", 407, 7, 74, 60]]}, {"k": "line", "lo": 0, "hi": 63, "step": 9, "ask": [36, 54], "jumps": [[27, 36, "+ 9"], [45, 54, "+ 9"]]}]],
+    ["To add 9 to 27, add 10. Then take away 1.", [{"k": "own", "h": 120, "marks": [["ring", 247, 7, 74, 60]]}, {"k": "open", "stops": ["27", "?", "37"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["Do the same from 45: add 10, then take away 1.", [{"k": "own", "h": 120, "marks": [["ring", 407, 7, 74, 60]]}, {"k": "open", "stops": ["45", "?", "55"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["So write the 2 missing numbers in the track.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: 7 × 9 = ?, then 63 ÷ 9 = ?",
@@ -275,7 +314,22 @@
    "27 + 9 = 36.",
    "45 + 9 = 54."
   ],
-  "answer": "The missing numbers are 9, 36 and 54."
+  "answer": "The missing numbers are 9, 36 and 54.",
+  "pic": {
+   "fp": "1urouxy",
+   "make": [
+    ["Make 2 cups of 9 counters. That is 18.", {"k": "grp", "n": 2, "each": 9, "names": ["?", "18"]}],
+    ["Take away 1 cup of 9. How many are left?", {"k": "gk", "p": [["grp", 2, 9, {"x": 1}], ["eq", "18 − 9 = [?]"]]}],
+    ["Now make a line of 6 cups. Say the total for each cup.", {"k": "grp", "n": 6, "as": "txt", "each": 1, "t": "9", "names": ["?", "18", "27", "?", "45", "?"]}]
+   ],
+   "see": [
+    ["Look at the track. We know 18, 27 and 45. 3 boxes are empty.", {"k": "own", "marks": [["ring", 7, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}],
+    ["The first box is before 18. Jump back 9 from 18.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [9, 36, 54], "jumps": [[18, 9, "− 9"]]}]],
+    ["The other boxes come after 27 and 45. Jump on 9 from each.", [{"k": "own", "h": 120, "marks": [["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 54, "step": 9, "ask": [9, 36, 54], "jumps": [[27, 36, "+ 9"], [45, 54, "+ 9"]]}]],
+    ["To add 9 to 27, add 10. Then take away 1.", [{"k": "own", "h": 120, "marks": [["ring", 271, 7, 82, 60]]}, {"k": "open", "stops": ["27", "?", "37"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 9, 10]}]],
+    ["So write the 3 missing numbers in the track.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: 6 × 9 = ? (use 6 × 10)",

@@ -151,10 +151,8 @@
  "ido-0": {
   "goal": "We find: the capacity and the volume of the jug.",
   "steps": [
-   "Capacity is the top mark of the jug.",
-   "The top mark is 1,000 mL.",
-   "Volume is the water line.",
-   "The water line is at 600 mL.",
+   "Capacity is how much the jug can hold. Read the top mark.",
+   "Volume is the water in the jug now. Read the mark at the top of the water.",
    "So the capacity is 1,000 mL. The volume is 600 mL."
   ],
   "why": "The capacity is the most the jug holds. The volume is the water in it now.",
@@ -163,7 +161,20 @@
    "Volume is the water line."
   ],
   "answer": "The capacity is 1,000 mL and the volume is 600 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "pic": {
+   "fp": "1hapi32",
+   "make": [
+    ["Take an empty jug. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
+    ["Point to the top mark. The jug can hold this much. This is the capacity.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 0, "unit": "mL", "lab": 200, "t": ""}]}],
+    ["Pour some water into the jug. The amount of water is the volume.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 600, "unit": "mL", "lab": 200, "t": ""}]}]
+   ],
+   "see": [
+    ["Look at the jug. The numbers show mL.", {"k": "own"}],
+    ["Capacity is how much the jug can hold. Look at the top mark.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}],
+    ["Volume is how much water is in the jug now. Look at the top of the water.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
+    ["So read the 2 marks. Write the capacity and the volume.", {"k": "own", "marks": [["ring", -6, 30, 118, 38], ["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: the volume of water.",
@@ -256,7 +267,21 @@
    "The capacity is 500 mL."
   ],
   "answer": "The capacity is 500 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "pic": {
+   "fp": "8y6iyn",
+   "make": [
+    ["Take an empty jug. Look at the marks on the side.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 0, "unit": "mL", "lab": 100, "t": ""}]}],
+    ["Pour water up to 300. This is the volume: the water in the jug now.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}],
+    ["Can the jug hold more water? Point to the highest mark.", {"k": "jug", "jugs": [{"max": 500, "step": 50, "lev": 300, "unit": "mL", "lab": 100, "t": ""}]}]
+   ],
+   "see": [
+    ["Look at the jug. The numbers show mL.", {"k": "own"}],
+    ["The water is at 300 mL. This is the volume. It is not the capacity.", {"k": "own", "marks": [["ring", 12, 131, 260, 38]], "crop": [-24, 0, 360, 340]}],
+    ["The capacity is how much the jug can hold when it is full. Go up to the top mark.", {"k": "own", "marks": [["arrow", 171, 140, 171, 58, "r"], ["line", 80, 50, 262, 50, "r"]]}],
+    ["So read the number at the top mark. Write the capacity.", {"k": "own", "marks": [["ring", -6, 30, 118, 38]], "crop": [-24, 0, 360, 340]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is each sentence true or false?",

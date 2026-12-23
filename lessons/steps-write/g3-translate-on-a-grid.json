@@ -332,5 +332,102 @@
    "Translate means slide."
   ],
   "answer": "Translate means slide."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Amal right?",
+  "steps": [
+   "The blue square is 2 squares wide. The yellow shape is 3 squares wide.",
+   "The left vertices move 3 squares, from 1 to 4.",
+   "The right vertices move 4 squares, from 3 to 7.",
+   "A translation keeps the size. Every vertex must move 3 squares.",
+   "So this is not a translation. Circle False."
+  ],
+  "why": "In a translation every vertex moves the same way, and the shape stays the same size.",
+  "say": [
+   "The yellow shape is wider.",
+   "The right side moved too far.",
+   "It is not a translation."
+  ],
+  "answer": "False. The yellow shape is wider, not the same size. Every vertex must move 3 squares.",
+  "pic": {
+   "fp": "51zvn8",
+   "make": [
+    ["Cut out a paper square. It covers the blue square.", {"k": "own", "marks": [["path", "M97.4 81.2 h76 v76 h-76 Z", "g"]]}],
+    ["Slide it 3 squares right. Which number does its left side stop on?", {"k": "own", "marks": [["path", "M97.4 81.2 h76 v76 h-76 Z", "g"], ["arrow", 97.4, 176.2, 207.6, 176.2, "r"], ["t", 211.4, 195.2, "?", "r", 24]]}],
+    ["Its left side stops at 4. Look at your paper square on the yellow shape.", {"k": "own", "marks": [["path", "M211.4 81.2 h76 v76 h-76 Z", "g"]]}],
+    ["Does your paper square cover all of the yellow shape?", {"k": "own", "marks": [["path", "M211.4 81.2 h76 v76 h-76 Z", "g"], ["t", 306.4, 119.19999999999999, "?", "r", 24]]}]
+   ],
+   "see": [
+    ["Look at the 2 shapes. Blue is the start. Yellow is after the move.", {"k": "own"}],
+    ["Count the squares along the top. How wide is each shape?", {"k": "own", "marks": [["line", 97.4, 71.69999999999999, 173.4, 71.69999999999999, "r"], ["t", 135.4, 52.69999999999999, "?", "r", 24], ["line", 211.4, 71.69999999999999, 325.4, 71.69999999999999, "r"], ["t", 268.4, 52.69999999999999, "?", "r", 24]]}],
+    ["Blue is 2 squares wide. Yellow is 3 squares wide.", {"k": "own", "marks": [["line", 97.4, 71.69999999999999, 173.4, 71.69999999999999, "r"], ["t", 135.4, 52.69999999999999, "2", "r", 26], ["line", 211.4, 71.69999999999999, 325.4, 71.69999999999999, "r"], ["t", 268.4, 52.69999999999999, "3", "r", 26]]}],
+    ["Now look at the bottom left vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 97.4, 157.2, "r"], ["arrow", 97.4, 157.2, 205.70000000000002, 157.2, "r"], ["dot", 211.4, 157.2, "r"], ["t", 154.4, 180.0, "?", "r", 24]]}],
+    ["It moves 3 squares. Look at the top right vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 173.4, 81.19999999999999, "r"], ["arrow", 173.4, 81.19999999999999, 319.7, 81.19999999999999, "r"], ["dot", 325.4, 81.19999999999999, "r"], ["t", 249.4, 54.599999999999994, "?", "r", 24]]}],
+    ["So did every vertex move the same? Circle True or False. Say why.", [{"k": "own", "marks": [["dot", 97.4, 157.2, "r"], ["arrow", 97.4, 157.2, 205.70000000000002, 157.2, "r"], ["dot", 211.4, 157.2, "r"], ["t", 154.4, 180.0, "3", "r", 26], ["dot", 173.4, 81.19999999999999, "r"], ["arrow", 173.4, 81.19999999999999, 319.7, 81.19999999999999, "r"], ["dot", 325.4, 81.19999999999999, "r"], ["t", 249.4, 54.599999999999994, "?", "r", 24]], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: all the moves that take (2, 1) to (5, 4).",
+  "steps": [
+   "Across: from 2 to 5 is 3 right.",
+   "Up: from 1 to 4 is 3 up.",
+   "The order can change. The point still ends at B.",
+   "5 right, 4 up goes too far. 3 left, 3 down goes the other way.",
+   "So circle 3 right, 3 up and 3 up, 3 right."
+  ],
+  "why": "We can go across first or up first. We end at the same point.",
+  "say": [
+   "2 to 5 is 3 right.",
+   "1 to 4 is 3 up.",
+   "The order can change."
+  ],
+  "answer": "3 right, 3 up and 3 up, 3 right.",
+  "pic": {
+   "fp": "1jciwrg",
+   "make": [
+    ["Put a counter on A. Take the first card: 3 right, 3 up.", [{"k": "own", "marks": [["dot", 127, 184, "g"]], "h": 230}, {"k": "cards", "items": ["3 right, 3 up", "3 up, 3 right", "5 right, 4 up", "3 left, 3 down"], "now": [0], "w": 2}]],
+    ["Move the counter 3 squares right. Which point is it on?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["dot", 235, 184, "g"], ["t", 261, 170, "?", "r", 26]]}],
+    ["It is on (5, 1). Now move it 3 squares up. Does it stop on B?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["dot", 235, 184, "g"], ["t", 235, 203.8, "(5, 1)", "g", 26], ["t", 261, 130.0, "?", "r", 26]]}],
+    ["Put the counter back on A. Try the next card.", [{"k": "own", "marks": [["dot", 127, 184, "g"]], "h": 230}, {"k": "cards", "items": ["3 right, 3 up", "3 up, 3 right", "5 right, 4 up", "3 left, 3 down"], "now": [1], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the grid. A is (2, 1). B is (5, 4). We move from A to B.", {"k": "own"}],
+    ["Go across until you are under B. How many squares right?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["t", 181.0, 202.0, "?", "r", 24]]}],
+    ["It is 3 squares right. How many squares up to B?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["t", 181.0, 202.0, "3 right", "g", 26], ["arrow", 235, 184, 235, 90.4, "p"], ["t", 261, 133.60000000000002, "?", "r", 26]]}],
+    ["It is 3 squares up. Start at A again. Go up first. What comes next?", {"k": "own", "marks": [["arrow", 127, 184, 229.6, 184, "g"], ["t", 181.0, 202.0, "3 right", "g", 26], ["arrow", 235, 184, 235, 90.4, "p"], ["t", 273, 133.60000000000002, "3 up", "p", 26], ["arrow", 127, 169.6, 127, 79.6, "p"], ["t", 127, 56.20000000000002, "3 up", "p", 26], ["t", 181.0, 76, "?", "r", 26]]}],
+    ["So test each card on the grid. Circle every card that ends at B.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["3 right, 3 up", "3 up, 3 right", "5 right, 4 up", "3 left, 3 down"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the new coordinates of (5, 1) after a move of 2 left.",
+  "steps": [
+   "The point is at 5 across and 1 up.",
+   "Moving left changes the across number. The up number stays 1.",
+   "Count back 2 from 5 to find the across number.",
+   "So 5 − 2 = 3. The new point is (3, 1). Circle b."
+  ],
+  "why": "Left and right change the first number only.",
+  "say": [
+   "Left changes the first number.",
+   "5 take away 2 is 3.",
+   "The up number stays 1."
+  ],
+  "answer": "b) (3, 1)",
+  "pic": {
+   "fp": "190v8ff",
+   "make": [
+    ["Put a counter on D, at (5, 1).", {"k": "own", "marks": [["dot", 261.6, 164.8, "g"]]}],
+    ["Slide it 1 square left. Which point is it on now?", {"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["dot", 221.6, 164.8, "r"], ["t", 217.6, 110.80000000000001, "?", "r", 26]]}],
+    ["It is on (4, 1). Slide it 1 more square left. Read the new point.", {"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["dot", 221.6, 164.8, "r"], ["t", 207.6, 112.80000000000001, "(4, 1)", "r", 26]]}]
+   ],
+   "see": [
+    ["Look at D. It is at (5, 1): 5 across and 1 up.", {"k": "own"}],
+    ["We move left. Which number changes: the across number or the up number?", [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "?"]], "first": true}]],
+    ["Only the across number changes. The up number stays 1.", [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "1"]], "first": true, "hc": [1]}]],
+    ["So count 2 squares left from 5. Circle the new point.", [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"]], "h": 200}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4}]]
+   ]
+  }
  }
 }

@@ -276,5 +276,196 @@
    "762 + 7 = 769."
   ],
   "answer": "The numbers are 782, 762 and 769. We end at 769."
+ },
+ "warm-2": {
+  "goal": "We find: the other part of 90.",
+  "steps": [
+   "The whole is 90. One part is 30.",
+   "90 is 9 tens. 30 is 3 tens.",
+   "9 tens take away 3 tens is 6 tens.",
+   "So 90 − 30 = 60. The other part is 60."
+  ],
+  "why": "The 2 parts make the whole: 30 + 60 = 90.",
+  "say": [
+   "The whole is 90.",
+   "One part is 30.",
+   "The other part is 60."
+  ],
+  "answer": "The other part is 60.",
+  "pic": {
+   "fp": "41gq9w",
+   "see": [
+    ["Look at the number bond. The whole is 90. One part is 30.", {"k": "own", "marks": [["ring", 125, 135, 70, 70]]}],
+    ["Make 90 and 30 with rods. How many tens are in each number?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "90"}], ["b10", 0, 3, 0, {"lab": "30"}]]]}]],
+    ["90 is 9 tens. 30 is 3 tens.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "9 tens"}], ["b10", 0, 3, 0, {"lab": "3 tens"}]]]}]],
+    ["So take 3 tens from 9 tens. Write the other part.", [{"k": "own", "marks": [["t", 160, 170, "?", "r", 34]], "h": 170}, {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "9 tens − 3 tens = ? tens"}]]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: each sum, and which digit changes.",
+  "steps": [
+   "444 + 2 = 446. The ones digit changes.",
+   "444 + 20 = 464. The tens digit changes.",
+   "444 + 200 = 644. The hundreds digit changes.",
+   "So 446, 464, 644. The ones change, then the tens, then the hundreds."
+  ],
+  "why": "4 + 2 = 6 each time, but in a different column.",
+  "say": [
+   "2 ones: the ones change.",
+   "2 tens: the tens change.",
+   "2 hundreds: the hundreds change."
+  ],
+  "answer": "446, the ones digit changes. 464, the tens digit changes. 644, the hundreds digit changes.",
+  "pic": {
+   "fp": "sy6mti",
+   "make": [
+    ["Build 444 with counters.", {"k": "own"}],
+    ["For + 2, take 2 ones counters. Which column do they go in?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "1"}]]]}]],
+    ["Go back to 444. For + 20, take 2 tens counters. Which column?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "10"}]]]}]],
+    ["Go back to 444. For + 200, take 2 hundreds counters. Which column?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "100"}]]]}]],
+    ["Put them in, one group at a time. Read each number. Which digit changes?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["t", "+ 2", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "1"}]], ["row", ["t", "+ 20", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "10"}]], ["row", ["t", "+ 200", "n", 24], ["grp", 2, 0, {"k": "ring", "t": "100"}]]]}]]
+   ],
+   "see": [
+    ["Look at the counters. 444 has 4 hundreds, 4 tens and 4 ones.", {"k": "own"}],
+    ["Look at + 2. It is 2 ones. 4 ones + 2 ones = ?", [{"k": "own", "marks": [["path", "M213,39 H313 V131 H213 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["4 ones + 2 ones = ? ones"]}]],
+    ["4 ones + 2 ones = 6 ones. The tens and hundreds stay the same.", [{"k": "own", "marks": [["path", "M213,39 H313 V131 H213 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["4 ones + 2 ones = 6 ones"]}]],
+    ["Look at + 20. It is 2 tens. Which column changes?", [{"k": "own", "marks": [["path", "M109,39 H209 V131 H109 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["4 tens + 2 tens = ? tens"]}]],
+    ["Look at + 200. It is 2 hundreds. Which column changes?", [{"k": "own", "marks": [["path", "M5,39 H105 V131 H5 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["4 hundreds + 2 hundreds = ? hundreds"]}]],
+    ["So write the 3 answers. Say which digit changes each time.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["444 + 2 = ?", "444 + 20 = ?", "444 + 200 = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: each difference, and which digit changes.",
+  "steps": [
+   "666 − 2 = 664. The ones digit changes.",
+   "666 − 20 = 646. The tens digit changes.",
+   "666 − 200 = 466. The hundreds digit changes.",
+   "So 664, 646, 466. The ones change, then the tens, then the hundreds."
+  ],
+  "why": "6 − 2 = 4 each time, but in a different column.",
+  "say": [
+   "2 ones: the ones change.",
+   "2 tens: the tens change.",
+   "2 hundreds: the hundreds change."
+  ],
+  "answer": "664, the ones digit changes. 646, the tens digit changes. 466, the hundreds digit changes.",
+  "pic": {
+   "fp": "z652uf",
+   "make": [
+    ["Build 666 with counters.", {"k": "own"}],
+    ["For − 2, point to 2 ones counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [0]}]],
+    ["Go back to 666. For − 20, point to 2 tens counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [1]}]],
+    ["Go back to 666. For − 200, point to 2 hundreds counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [2]}]],
+    ["Take them away, one group at a time. Read each number. Which digit changes?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"]}]]
+   ],
+   "see": [
+    ["Look at the counters. 666 has 6 hundreds, 6 tens and 6 ones.", {"k": "own"}],
+    ["Look at − 2. It is 2 ones. 6 ones − 2 ones = ?", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = ? ones"]}]],
+    ["6 ones − 2 ones = 4 ones. The tens and hundreds stay the same.", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = 4 ones"]}]],
+    ["Look at − 20. It is 2 tens. Which column changes?", [{"k": "own", "marks": [["path", "M109,39 H209 V173 H109 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 tens − 2 tens = ? tens"]}]],
+    ["Look at − 200. It is 2 hundreds. Which column changes?", [{"k": "own", "marks": [["path", "M5,39 H105 V173 H5 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 hundreds − 2 hundreds = ? hundreds"]}]],
+    ["So write the 3 answers. Say which digit changes each time.", [{"k": "own", "h": 200}, {"k": "eq", "rows": ["666 − 2 = ?", "666 − 20 = ?", "666 − 200 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: each sum, and what we notice.",
+  "steps": [
+   "222 + 6 = 228. The ones digit changes.",
+   "222 + 60 = 282. The tens digit changes.",
+   "222 + 600 = 822. The hundreds digit changes.",
+   "So 228, 282, 822. Only one digit changes each time."
+  ],
+  "why": "2 + 6 = 8 each time, but in a different column.",
+  "say": [
+   "6 ones: the ones change.",
+   "6 tens: the tens change.",
+   "6 hundreds: the hundreds change."
+  ],
+  "answer": "228, 282, 822. Only one digit changes each time: ones, tens, hundreds.",
+  "pic": {
+   "fp": "cra1j8",
+   "make": [
+    ["Build 222 with counters.", {"k": "own"}],
+    ["For + 6, take 6 ones counters. Which column do they go in?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 6, 0, {"k": "ring", "t": "1"}]]]}]],
+    ["Go back to 222. For + 60, take 6 tens counters. Which column?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 6, 0, {"k": "ring", "t": "10"}]]]}]],
+    ["Go back to 222. For + 600, take 6 hundreds counters. Which column?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["t", "in your hand:", "n", 24], ["grp", 6, 0, {"k": "ring", "t": "100"}]]]}]],
+    ["Put them in, one group at a time. Read each number. Which digit changes?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["t", "+ 6", "n", 24], ["grp", 6, 0, {"k": "ring", "t": "1"}]], ["row", ["t", "+ 60", "n", 24], ["grp", 6, 0, {"k": "ring", "t": "10"}]], ["row", ["t", "+ 600", "n", 24], ["grp", 6, 0, {"k": "ring", "t": "100"}]]]}]]
+   ],
+   "see": [
+    ["Look at the counters. 222 has 2 hundreds, 2 tens and 2 ones.", {"k": "own"}],
+    ["Look at + 6. It is 6 ones. 2 ones + 6 ones = ?", [{"k": "own", "marks": [["path", "M213,39 H313 V89 H213 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["2 ones + 6 ones = ? ones"]}]],
+    ["2 ones + 6 ones = 8 ones. The tens and hundreds stay the same.", [{"k": "own", "marks": [["path", "M213,39 H313 V89 H213 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["2 ones + 6 ones = 8 ones"]}]],
+    ["Look at + 60. It is 6 tens. Which column changes?", [{"k": "own", "marks": [["path", "M109,39 H209 V89 H109 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["2 tens + 6 tens = ? tens"]}]],
+    ["Look at + 600. It is 6 hundreds. Which column changes?", [{"k": "own", "marks": [["path", "M5,39 H105 V89 H5 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["2 hundreds + 6 hundreds = ? hundreds"]}]],
+    ["So write the 3 answers. Say what you notice.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["222 + 6 = ?", "222 + 60 = ?", "222 + 600 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 748 − 20.",
+  "steps": [
+   "Ones: 8 − 0 = 8.",
+   "Tens: 4 − 2 = 2.",
+   "Hundreds: 7 stays the same. There is nothing to take away.",
+   "So 748 − 20 = 728."
+  ],
+  "why": "20 is 2 tens and 0 ones. Only the tens digit changes.",
+  "say": [
+   "Ones first: 8 − 0 = 8.",
+   "Tens: 4 − 2 = 2.",
+   "748 − 20 = 728."
+  ],
+  "answer": "748 − 20 = 728.",
+  "pic": {
+   "fp": "1jc0d63",
+   "make": [
+    ["Build 748: 7 flats, 4 rods and 8 cubes.", {"k": "gk", "p": [["b10", 7, 4, 8, {"lab": "748"}]]}],
+    ["The other number is 20. How many rods make 20?", {"k": "gk", "p": [["row", ["b10", 7, 4, 8, {"lab": "748"}], ["t", "20 = ? rods", "n", 28]]]}],
+    ["20 is 2 rods. Point to 2 rods in 748.", {"k": "gk", "p": [["row", ["b10", 7, 4, 8, {"lab": "748"}], ["b10", 0, 2, 0, {"lab": "20"}]]]}],
+    ["Now you take away 2 rods. Count the hundreds, the tens and the ones.", {"k": "gk", "p": [["b10", 7, 4, 8, {"lab": "748 − 20 = ?"}], ["t", "? hundreds, ? tens, ? ones", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at the columns. 20 is 2 tens and 0 ones. The 2 is under T.", {"k": "own", "marks": [["path", "M114,104 h124 v60 h-124 Z", "p"]]}],
+    ["Start with the ones. 8 − 0 = ?", {"k": "own", "marks": [["path", "M178,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "?", "r", 36]]}],
+    ["8 − 0 = 8. Write 8 ones.", {"k": "own", "marks": [["path", "M178,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "8", "b", 36]]}],
+    ["Now the tens. 4 tens − 2 tens = ?", {"k": "own", "marks": [["path", "M114,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "8", "b", 36], ["t", 144, 201, "?", "r", 36]]}],
+    ["So write the tens. Take away nothing in the hundreds. Write the hundreds.", {"k": "own", "marks": [["t", 208, 201, "8", "b", 36], ["t", 144, 201, "?", "r", 36], ["t", 80, 201, "?", "r", 36]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 405 + 30.",
+  "steps": [
+   "Ones: 5 + 0 = 5.",
+   "Tens: 0 + 3 = 3.",
+   "Hundreds: 4 stays the same. There is nothing to add.",
+   "So 405 + 30 = 435."
+  ],
+  "why": "30 is 3 tens and 0 ones. Only the tens digit changes.",
+  "say": [
+   "Ones first: 5 + 0 = 5.",
+   "Tens: 0 + 3 = 3.",
+   "405 + 30 = 435."
+  ],
+  "answer": "405 + 30 = 435.",
+  "pic": {
+   "fp": "g1eyfg",
+   "make": [
+    ["Build 405: 4 flats, 0 rods and 5 cubes.", {"k": "gk", "p": [["b10", 4, 0, 5, {"lab": "405"}]]}],
+    ["The other number is 30. How many rods make 30?", {"k": "gk", "p": [["row", ["b10", 4, 0, 5, {"lab": "405"}], ["t", "30 = ? rods", "n", 28]]]}],
+    ["30 is 3 rods. Put 3 rods beside it.", {"k": "gk", "p": [["row", ["b10", 4, 0, 5, {"lab": "405"}], ["b10", 0, 3, 0, {"lab": "30"}]]]}],
+    ["Put them together. Count the hundreds, the tens and the ones.", {"k": "gk", "p": [["row", ["b10", 4, 0, 5, {"lab": "405"}], ["t", "+", "n", 40], ["b10", 0, 3, 0, {"lab": "30"}]], ["t", "? hundreds, ? tens, ? ones", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at the columns. 30 is 3 tens and 0 ones. The 3 is under T.", {"k": "own", "marks": [["path", "M114,104 h124 v60 h-124 Z", "p"]]}],
+    ["Start with the ones. 5 + 0 = ?", {"k": "own", "marks": [["path", "M178,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "?", "r", 36]]}],
+    ["5 + 0 = 5. Write 5 ones.", {"k": "own", "marks": [["path", "M178,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "5", "b", 36]]}],
+    ["Now the tens. 0 tens + 3 tens = ?", {"k": "own", "marks": [["path", "M114,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "5", "b", 36], ["t", 144, 201, "?", "r", 36]]}],
+    ["So write the tens. Add nothing in the hundreds. Write the hundreds.", {"k": "own", "marks": [["t", 208, 201, "5", "b", 36], ["t", 144, 201, "?", "r", 36], ["t", 80, 201, "?", "r", 36]]}]
+   ]
+  }
  }
 }

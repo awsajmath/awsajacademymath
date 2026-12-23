@@ -368,5 +368,38 @@
    "27 + 24 = 51 cm."
   ],
   "answer": "The total length is 51 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the total length in cm.",
+  "steps": [
+   "Ones: 8 + 5 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Tens: 4 + 3 + 1 = 8.",
+   "So 48 + 35 = 83. The total length is 83 cm."
+  ],
+  "why": "10 ones make 1 new ten. We add the new ten with the tens.",
+  "say": [
+   "8 and 5 make 13.",
+   "Exchange 10 ones for 1 ten.",
+   "The total is 83 cm."
+  ],
+  "answer": "48 cm + 35 cm = 83 cm.",
+  "pic": {
+   "fp": "704imc",
+   "make": [
+    ["Build 48 with counters. Build 35 under it.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 8}, {"T": 3, "O": 5}]}],
+    ["Push the ones together. How many now?", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 13}, {"T": 3}]}, {"k": "eq", "rows": ["8 + 5 = ?"]}]],
+    ["There are 13 ones.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 13}, {"T": 3}]}, {"k": "eq", "rows": ["8 + 5 = 13"]}]],
+    ["Take 10 ones away. Exchange them for 1 ten.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 13}, {"T": 3}], "gone": {"O": 10}}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]],
+    ["Put the new ten in the tens column. Count the tens and the ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 5, "O": 3}, {"T": 3}], "add": {"T": 1}}]
+   ],
+   "see": [
+    ["Look at the 2 lengths: 48 cm and 35 cm. We want the total length.", {"k": "own", "marks": [["t", 228, 66, "cm", "n", 22], ["t", 228, 122, "cm", "n", 22]], "crop": [0, 0, 256, 239]}],
+    ["Draw a bar with the 2 lengths. The top is the total.", [{"k": "own", "h": 160, "crop": [0, 0, 236, 149]}, {"k": "bar", "rows": [{"top": "? cm", "parts": [[48, "48 cm", "o"], [35, "35 cm", "g"]]}]}]],
+    ["Start with the ones: 8 + 5 = ?", [{"k": "own", "marks": [["path", "M164,38 H214 V145 H164 Z", "r"]]}, {"k": "eq", "rows": ["8 + 5 = ?"]}]],
+    ["8 + 5 = 13. That is 10 ones and 3 ones.", [{"k": "own", "marks": [["path", "M164,38 H214 V145 H164 Z", "r"]]}, {"k": "eq", "rows": ["8 + 5 = 13"]}]],
+    ["Write 3 ones. Exchange 10 ones for 1 ten. Write a small 1 in the tens.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20]]}],
+    ["So add the tens: 4, 3 and the small 1. Write the total in cm.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20], ["t", 135, 175, "?", "r", 28]]}]
+   ]
+  }
  }
 }

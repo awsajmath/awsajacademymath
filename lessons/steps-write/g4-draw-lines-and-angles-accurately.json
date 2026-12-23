@@ -371,158 +371,99 @@
   "pic": {
    "fp": "1iruvb6",
    "make": [
-    [
-     "Take the square corner of a sheet of paper. It is a right angle.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "corner"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 65° with a protractor. Count from 0. Put the paper corner on it. Is it smaller?",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        65,
-        "65°",
-        "g"
-       ]
-      ],
-      "prot": true
-     }
-    ],
-    [
-     "Draw 130° with a protractor. Put the paper corner on it. Is it smaller or bigger?",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        130,
-        "130°",
-        "p"
-       ]
-      ],
-      "prot": true
-     }
-    ],
-    [
-     "Measure the paper corner with the protractor. Read the number.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "?",
-        "o"
-       ]
-      ],
-      "prot": true
-     }
-    ]
+    ["Take the square corner of a sheet of paper. It is a right angle.", {"k": "angle", "parts": [[90, "corner"]]}],
+    ["Draw 65° with a protractor. Count from 0. Put the paper corner on it. Is it smaller?", {"k": "angle", "parts": [[65, "65°", "g"]], "prot": true}],
+    ["Draw 130° with a protractor. Put the paper corner on it. Is it smaller or bigger?", {"k": "angle", "parts": [[130, "130°", "p"]], "prot": true}],
+    ["Measure the paper corner with the protractor. Read the number.", {"k": "angle", "parts": [[90, "?", "o"]], "prot": true}]
    ],
    "see": [
-    [
-     "Sentence 1: draw 65° next to a right angle. Acute angles are smaller than 90°.",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          90,
-          "90°"
-         ]
-        ],
-        "t": "right angle"
-       },
-       {
-        "parts": [
-         [
-          65,
-          "65°",
-          "g"
-         ]
-        ],
-        "t": "sentence 1"
-       }
-      ]
-     }
-    ],
-    [
-     "Sentence 2: draw 130° next to a right angle. Which one is open wider?",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          90,
-          "90°"
-         ]
-        ],
-        "t": "right angle"
-       },
-       {
-        "parts": [
-         [
-          130,
-          "130°",
-          "p"
-         ]
-        ],
-        "t": "sentence 2"
-       }
-      ]
-     }
-    ],
-    [
-     "Sentence 3: a square corner is a right angle. Read its size on the protractor.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "90°",
-        "o"
-       ]
-      ],
-      "prot": true
-     }
-    ],
-    [
-     "So find each angle on the number line. Circle True or False for each sentence.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 180,
-      "step": 10,
-      "lab": 30,
-      "u": "°",
-      "pts": [
-       [
-        65,
-        "65°",
-        "g"
-       ],
-       [
-        130,
-        "130°",
-        "p"
-       ],
-       [
-        90,
-        "90°",
-        "o"
-       ]
-      ]
-     }
-    ]
+    ["Sentence 1: draw 65° next to a right angle. Acute angles are smaller than 90°.", {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[65, "65°", "g"]], "t": "sentence 1"}]}],
+    ["Sentence 2: draw 130° next to a right angle. Which one is open wider?", {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[130, "130°", "p"]], "t": "sentence 2"}]}],
+    ["Sentence 3: a square corner is a right angle. Read its size on the protractor.", {"k": "angle", "parts": [[90, "90°", "o"]], "prot": true}],
+    ["So find each angle on the number line. Circle True or False for each sentence.", {"k": "line", "lo": 0, "hi": 180, "step": 10, "lab": 30, "u": "°", "pts": [[65, "65°", "g"], [130, "130°", "p"], [90, "90°", "o"]]}]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the obtuse angle.",
+  "steps": [
+   "C is a right angle: 90°.",
+   "A is smaller than the paper corner. It is acute.",
+   "So B opens more than 90°. Circle B."
+  ],
+  "why": "An obtuse angle is bigger than 90° and smaller than 180°.",
+  "say": [
+   "Use a paper corner.",
+   "Obtuse is wider than 90°.",
+   "B is obtuse."
+  ],
+  "answer": "B is obtuse. It is 120°.",
+  "pic": {
+   "fp": "1eze0l8",
+   "see": [
+    ["Look at the 3 angles. C is a right angle, 90°. A paper corner fits it. An obtuse angle is wider.", {"k": "own", "marks": [["fill", 431, 46, 80, 80, "y"]]}],
+    ["Put a paper corner on A and on B. Does the angle open less or more than the corner?", {"k": "own", "marks": [["fill", 20, 46, 80, 80, "y"], ["fill", 253, 46, 80, 80, "y"]]}],
+    ["So circle the angle that opens more than the paper corner.", {"k": "own", "marks": [["fill", 20, 46, 80, 80, "y"], ["fill", 253, 46, 80, 80, "y"], ["fill", 431, 46, 80, 80, "y"]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: what went wrong with Dawood's angle?",
+  "steps": [
+   "30° is sharp. It is smaller than 90°.",
+   "Dawood's angle is wide. It is bigger than 90°.",
+   "Using a ruler is right. The angle is not a right angle.",
+   "So Dawood read the wrong scale. Circle a). The angle is 150°, not 30°."
+  ],
+  "why": "Always count from the 0 that is on the first line.",
+  "say": [
+   "30° must be sharp.",
+   "This angle is wide.",
+   "Start from the 0 on the line."
+  ],
+  "answer": "a) Dawood read the wrong scale. The angle is 150°, not 30°.",
+  "pic": {
+   "fp": "99t6dv",
+   "make": [
+    ["Put a paper corner on Dawood's angle. Is the angle smaller or wider than the corner?", {"k": "own", "marks": [["fill", 191.9, 101.9, 90, 90, "y"]], "crop": [-4, 4, 392, 204]}],
+    ["Take 2 paper strips. Put one on 0, on the right. Open the other one to 30°.", {"k": "angle", "parts": [[30, "30°", "o"]], "prot": true}],
+    ["Now open the strips until they are like Dawood's angle. Compare it with 30°.", {"k": "angle", "parts": [[150, "150°", "g"]], "prot": true}]
+   ],
+   "see": [
+    ["Look at Dawood's angle. One line goes to the right. Find the 0 on this line.", {"k": "own", "marks": [["ring", 292.86127772223796, 178.94200484121035, 24, 20]]}],
+    ["Look at the other line. It has 2 numbers: 30 and 150. Which one counts from the 0 on the right?", {"k": "own", "marks": [["ring", 45.996189432334205, 102.90000000000002, 32, 28], ["ring", 77.173103968574, 121.9, 32, 26], ["ring", 292.86127772223796, 178.94200484121035, 24, 20]]}],
+    ["Draw a 30° angle. It is sharp, smaller than 90°. Is Dawood's angle sharp?", [{"k": "own", "marks": [], "h": 170}, {"k": "angle", "parts": [[30, "30°", "o"]]}]],
+    ["So circle what went wrong: a, b or c.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": [["a", "wrong scale"], ["b", "used a ruler"], ["c", "right angle"]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Omar's dot right for a 20° angle?",
+  "steps": [
+   "Omar's line starts at the 0 on the right.",
+   "Count from this 0. The dot is at 160°.",
+   "20° is sharp, smaller than 90°. 160° is wide.",
+   "So the answer is No. Omar read the wrong scale. The dot must be at 20° from the 0 on the right."
+  ],
+  "why": "Count from the 0 that is on the line. 20° is a small angle.",
+  "say": [
+   "Find the 0 on the line.",
+   "20° is smaller than 90°.",
+   "The dot is at 160°."
+  ],
+  "answer": "No. The dot is at 160°. 20° is smaller than 90°, and the dot must be low on the right.",
+  "pic": {
+   "fp": "vzof94",
+   "make": [
+    ["Put a protractor on Omar's line. The center is on the corner. The 0 is on the right.", {"k": "own", "marks": [["ring", 292.86127772223796, 178.94200484121035, 24, 20], ["ring", 178.9, 178.9, 26, 26]], "crop": [-4, 4, 392, 208]}],
+    ["Take 2 paper strips. Put one on the 0, on the right. Open the other one to 20°.", {"k": "angle", "parts": [[20, "20°", "o"]], "prot": true}],
+    ["Put a strip from the corner to Omar's dot. Put a paper corner on it. Is it sharp or wide?", {"k": "own", "marks": [["line", 191.9, 191.9, 24.63471350010832, 131.02041448803095, "r"], ["fill", 191.9, 101.9, 90, 90, "y"]], "crop": [-4, 4, 392, 204]}]
+   ],
+   "see": [
+    ["Look at Omar's line. It goes to the right. Find the 0 on this line.", {"k": "own", "marks": [["ring", 292.86127772223796, 178.94200484121035, 24, 20]]}],
+    ["Start at this 0. Count up on the same scale: 10, 20. The angle must stop at 20.", {"k": "own", "marks": [["ring", 292.86127772223796, 178.94200484121035, 24, 20], ["path", "M321.9,191.9 L321.9,190.0 L321.8,188.1 L321.8,186.2 L321.7,184.3 L321.6,182.5 L321.4,180.6 L321.2,178.7 L321.0,176.8 L320.8,174.9 L320.5,173.1 L320.2,171.2 L319.9,169.3 L319.6,167.5 L319.2,165.6 L318.8,163.8 L318.4,161.9 L317.9,160.1 L317.5,158.3 L317.0,156.4 L316.4,154.6 L315.9,152.8 L315.3,151.0 L314.7,149.2 L314.1,147.4", "g"], ["ring", 285.08526614880765, 142.25172380419946, 26, 22]]}],
+    ["Draw a line from the corner to Omar's dot. Is this angle smaller or bigger than 90°?", {"k": "own", "marks": [["line", 191.9, 191.9, 24.63471350010832, 131.02041448803095, "r"], ["fill", 191.9, 101.9, 90, 90, "y"]]}],
+    ["So circle Yes or No for Omar. Write why.", [{"k": "own", "marks": [["line", 191.9, 191.9, 24.63471350010832, 131.02041448803095, "r"]], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
  }

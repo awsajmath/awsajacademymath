@@ -253,5 +253,200 @@
    "7 groups of 5 is 35."
   ],
   "answer": "35 in all"
+ },
+ "pre-0": {
+  "goal": "We find: the plate that is not the same.",
+  "steps": [
+   "Plate 1 has 3 candies.",
+   "Plate 2 has 3 candies.",
+   "Look at plate 3. Is it 3 too?",
+   "So circle plate 3. It has only 2 candies."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "3 on this plate.",
+   "3 on this plate.",
+   "2 is not the same."
+  ],
+  "answer": "The last plate is not the same. It has 2 candies.",
+  "pic": {
+   "fp": "1qfdzbe",
+   "see": [
+    ["Touch the candies on plate 1. Count: 3.", {"k": "own", "crop": [0, 0, 442, 108], "marks": [["t", 71, 90, "3", "b", 30]]}],
+    ["Count the candies on plate 2 and plate 3.", {"k": "own", "crop": [0, 0, 442, 108], "marks": [["t", 71, 90, "3", "b", 30], ["t", 221, 90, "?", "b", 30], ["t", 371, 90, "?", "b", 30]]}],
+    ["So circle the plate with a different number.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the number after 6 when we count in 2s.",
+  "steps": [
+   "Say 2, 4, 6.",
+   "Each number is 2 more.",
+   "Start at 6. Count on 2.",
+   "So the next number is 8."
+  ],
+  "why": "Counting in 2s means 2 more each time.",
+  "say": [
+   "2, 4, 6 ...",
+   "2 more than 6.",
+   "The next number is 8."
+  ],
+  "answer": "The next number is 8.",
+  "pic": {
+   "fp": "1dzy5n8",
+   "see": [
+    ["Point to 2, 4, 6. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["Each group has 2. Count in 2s.", {"k": "grp", "n": 4, "each": 2, "names": ["2", "4", "6", "?"]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the number after 15 when we count in 5s.",
+  "steps": [
+   "Say 5, 10, 15.",
+   "Each number is 5 more.",
+   "Start at 15. Count on 5.",
+   "So the next number is 20."
+  ],
+  "why": "Counting in 5s means 5 more each time.",
+  "say": [
+   "5, 10, 15 ...",
+   "5 more than 15.",
+   "The next number is 20."
+  ],
+  "answer": "The next number is 20.",
+  "pic": {
+   "fp": "vvmisy",
+   "see": [
+    ["Point to 5, 10, 15. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["Each hand has 5 fingers. Count in 5s.", {"k": "shape", "shapes": [{"p": [[0.6, 0], [0.5, 0.35], [0.12, 0.8], [-0.5, 1.5], [-1.35, 2.35], [-1.56, 2.5], [-1.65, 2.63], [-1.68, 2.78], [-1.65, 2.93], [-1.56, 3.06], [-1.43, 3.15], [-1.28, 3.18], [-1.13, 3.15], [-1.0, 3.06], [-0.35, 2.35], [0, 2.15], [0, 2.7], [0.02, 2.7], [0.02, 5.23], [0.06, 5.41], [0.16, 5.56], [0.31, 5.66], [0.5, 5.7], [0.68, 5.66], [0.83, 5.56], [0.93, 5.41], [0.97, 5.23], [0.97, 2.7], [1.01, 2.7], [1.01, 5.83], [1.05, 6.01], [1.15, 6.16], [1.3, 6.26], [1.48, 6.3], [1.67, 6.26], [1.82, 6.16], [1.92, 6.01], [1.96, 5.83], [1.96, 2.7], [2.0, 2.7], [2.0, 5.48], [2.04, 5.66], [2.14, 5.81], [2.29, 5.91], [2.48, 5.95], [2.66, 5.91], [2.81, 5.81], [2.91, 5.66], [2.95, 5.48], [2.95, 2.7], [2.99, 2.7], [2.99, 4.53], [3.03, 4.71], [3.13, 4.86], [3.28, 4.96], [3.46, 5.0], [3.65, 4.96], [3.8, 4.86], [3.9, 4.71], [3.94, 4.53], [3.94, 2.7], [3.97, 1.7], [3.8, 0.9], [3.45, 0.35], [3.4, 0]], "c": "o", "t": "5"}, {"p": [[-0.6, 0], [-0.5, 0.35], [-0.12, 0.8], [0.5, 1.5], [1.35, 2.35], [1.56, 2.5], [1.65, 2.63], [1.68, 2.78], [1.65, 2.93], [1.56, 3.06], [1.43, 3.15], [1.28, 3.18], [1.13, 3.15], [1.0, 3.06], [0.35, 2.35], [0, 2.15], [0, 2.7], [-0.02, 2.7], [-0.02, 5.23], [-0.06, 5.41], [-0.16, 5.56], [-0.31, 5.66], [-0.5, 5.7], [-0.68, 5.66], [-0.83, 5.56], [-0.93, 5.41], [-0.97, 5.23], [-0.97, 2.7], [-1.01, 2.7], [-1.01, 5.83], [-1.05, 6.01], [-1.15, 6.16], [-1.3, 6.26], [-1.48, 6.3], [-1.67, 6.26], [-1.82, 6.16], [-1.92, 6.01], [-1.96, 5.83], [-1.96, 2.7], [-2.0, 2.7], [-2.0, 5.48], [-2.04, 5.66], [-2.14, 5.81], [-2.29, 5.91], [-2.48, 5.95], [-2.66, 5.91], [-2.81, 5.81], [-2.91, 5.66], [-2.95, 5.48], [-2.95, 2.7], [-2.99, 2.7], [-2.99, 4.53], [-3.03, 4.71], [-3.13, 4.86], [-3.28, 4.96], [-3.46, 5.0], [-3.65, 4.96], [-3.8, 4.86], [-3.9, 4.71], [-3.94, 4.53], [-3.94, 2.7], [-3.97, 1.7], [-3.8, 0.9], [-3.45, 0.35], [-3.4, 0]], "c": "o", "t": "10"}, {"p": [[0.6, 0], [0.5, 0.35], [0.12, 0.8], [-0.5, 1.5], [-1.35, 2.35], [-1.56, 2.5], [-1.65, 2.63], [-1.68, 2.78], [-1.65, 2.93], [-1.56, 3.06], [-1.43, 3.15], [-1.28, 3.18], [-1.13, 3.15], [-1.0, 3.06], [-0.35, 2.35], [0, 2.15], [0, 2.7], [0.02, 2.7], [0.02, 5.23], [0.06, 5.41], [0.16, 5.56], [0.31, 5.66], [0.5, 5.7], [0.68, 5.66], [0.83, 5.56], [0.93, 5.41], [0.97, 5.23], [0.97, 2.7], [1.01, 2.7], [1.01, 5.83], [1.05, 6.01], [1.15, 6.16], [1.3, 6.26], [1.48, 6.3], [1.67, 6.26], [1.82, 6.16], [1.92, 6.01], [1.96, 5.83], [1.96, 2.7], [2.0, 2.7], [2.0, 5.48], [2.04, 5.66], [2.14, 5.81], [2.29, 5.91], [2.48, 5.95], [2.66, 5.91], [2.81, 5.81], [2.91, 5.66], [2.95, 5.48], [2.95, 2.7], [2.99, 2.7], [2.99, 4.53], [3.03, 4.71], [3.13, 4.86], [3.28, 4.96], [3.46, 5.0], [3.65, 4.96], [3.8, 4.86], [3.9, 4.71], [3.94, 4.53], [3.94, 2.7], [3.97, 1.7], [3.8, 0.9], [3.45, 0.35], [3.4, 0]], "c": "o", "t": "15"}, {"p": [[-0.6, 0], [-0.5, 0.35], [-0.12, 0.8], [0.5, 1.5], [1.35, 2.35], [1.56, 2.5], [1.65, 2.63], [1.68, 2.78], [1.65, 2.93], [1.56, 3.06], [1.43, 3.15], [1.28, 3.18], [1.13, 3.15], [1.0, 3.06], [0.35, 2.35], [0, 2.15], [0, 2.7], [-0.02, 2.7], [-0.02, 5.23], [-0.06, 5.41], [-0.16, 5.56], [-0.31, 5.66], [-0.5, 5.7], [-0.68, 5.66], [-0.83, 5.56], [-0.93, 5.41], [-0.97, 5.23], [-0.97, 2.7], [-1.01, 2.7], [-1.01, 5.83], [-1.05, 6.01], [-1.15, 6.16], [-1.3, 6.26], [-1.48, 6.3], [-1.67, 6.26], [-1.82, 6.16], [-1.92, 6.01], [-1.96, 5.83], [-1.96, 2.7], [-2.0, 2.7], [-2.0, 5.48], [-2.04, 5.66], [-2.14, 5.81], [-2.29, 5.91], [-2.48, 5.95], [-2.66, 5.91], [-2.81, 5.81], [-2.91, 5.66], [-2.95, 5.48], [-2.95, 2.7], [-2.99, 2.7], [-2.99, 4.53], [-3.03, 4.71], [-3.13, 4.86], [-3.28, 4.96], [-3.46, 5.0], [-3.65, 4.96], [-3.8, 4.86], [-3.9, 4.71], [-3.94, 4.53], [-3.94, 2.7], [-3.97, 1.7], [-3.8, 0.9], [-3.45, 0.35], [-3.4, 0]], "c": "o", "t": "?"}]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which picture shows 3 + 3?",
+  "steps": [
+   "3 + 3 means 2 groups of 3.",
+   "A has 3 plates with 2: 2 + 2 + 2.",
+   "B has 2 plates with 3.",
+   "So circle B. It shows 3 + 3."
+  ],
+  "why": "Each number in 3 + 3 is one plate.",
+  "say": [
+   "2 groups of 3.",
+   "B has 3 and 3.",
+   "B shows 3 + 3."
+  ],
+  "answer": "B shows 3 + 3.",
+  "pic": {
+   "fp": "7w3ble",
+   "make": [
+    ["Build A: 3 plates, 2 on each plate.", {"k": "gk", "p": [["t", "A"], ["grp", 3, 2, {}]]}],
+    ["Build B: 2 plates, 3 on each plate.", {"k": "gk", "p": [["t", "B"], ["grp", 2, 3, {}]]}],
+    ["Say the number on each plate.", {"k": "gk", "p": [["t", "A"], ["grp", 3, 2, {}], ["t", "B"], ["grp", 2, 3, {}]]}]
+   ],
+   "see": [
+    ["Read 3 + 3. Then look at A and B.", [{"k": "gk", "p": [["eq", "{r:3} + {b:3}", 56]]}, {"k": "own", "crop": [0, -4, 704, 124]}]],
+    ["Look at A. Count each plate.", {"k": "own", "marks": [["ring", 2, 2, 336, 68]], "crop": [0, -4, 704, 124]}],
+    ["Look at B. Count each plate.", {"k": "own", "marks": [["ring", 406, 2, 296, 68]], "crop": [0, -4, 704, 124]}],
+    ["So circle the picture with 3 and 3.", {"k": "own", "crop": [0, -4, 704, 124]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jassim right?",
+  "steps": [
+   "Count the plates: 1, 2, 3, 4.",
+   "One plate has 3. The groups are not equal.",
+   "Add all the candies: 2 + 3 + 2 + 2.",
+   "So there are 9 candies, not 8. Circle False."
+  ],
+  "why": "Equal groups have the same number on every plate.",
+  "say": [
+   "One plate has 3.",
+   "The groups are not equal.",
+   "There are 9 candies, not 8."
+  ],
+  "answer": "False. The groups are not equal. 2 + 3 + 2 + 2 = 9.",
+  "pic": {
+   "fp": "19yvva5",
+   "make": [
+    ["Put 2, 3, 2, 2 counters on 4 plates.", {"k": "gk", "p": [["row", ["grp", 1, 2, {}], ["grp", 1, 3, {}], ["grp", 1, 2, {}], ["grp", 1, 2, {}]]]}],
+    ["Count each plate. Is it always 2?", "="],
+    ["Put them all in a line. Count.", {"k": "gk", "p": [["cu", [[2, "r"], [3, "b"], [2, "r"], [2, "b"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read what Jassim says two times. Look at the 4 plates.", {"k": "own"}],
+    ["Count plate 1. It has 2 candies.", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 77, 98, "2", "b", 30]]}],
+    ["Count the other plates. Is it always 2?", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 77, 98, "2", "b", 30], ["t", 239, 98, "?", "b", 30], ["t", 401, 98, "?", "b", 30], ["t", 563, 98, "?", "b", 30]]}],
+    ["Count all the candies. Are there 8?", {"k": "own", "crop": [0, 0, 640, 126], "marks": [["t", 57, 98, "1", "b", 30], ["t", 97, 98, "2", "b", 30], ["t", 199, 98, "3", "b", 30], ["t", 239, 98, "4", "b", 30], ["t", 279, 98, "5", "b", 30], ["t", 381, 98, "6", "b", 30], ["t", 421, 98, "7", "b", 30], ["t", 533, 98, "8", "b", 30], ["t", 593, 98, "?", "b", 30]]}],
+    ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the pictures with equal groups.",
+  "steps": [
+   "A has 2, 2, 2. All the same.",
+   "B has 3, 1, 2. Not the same.",
+   "C has 4, 4. All the same.",
+   "So circle A and C. They have equal groups."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Count each plate.",
+   "Same number means equal.",
+   "A and C are equal."
+  ],
+  "answer": "A and C have equal groups.",
+  "pic": {
+   "fp": "1kg9ucv",
+   "make": [
+    ["Build A: 2, 2, 2.", {"k": "gk", "p": [["t", "A"], ["row", ["grp", 1, 2, {}], ["grp", 1, 2, {}], ["grp", 1, 2, {}]]]}],
+    ["Build B: 3, 1, 2.", {"k": "gk", "p": [["t", "B"], ["row", ["grp", 1, 3, {}], ["grp", 1, 1, {}], ["grp", 1, 2, {}]]]}],
+    ["Build C: 4, 4.", {"k": "gk", "p": [["t", "C"], ["row", ["grp", 1, 4, {}], ["grp", 1, 4, {}]]]}],
+    ["Is each plate the same in A? B? C?", {"k": "gk", "p": [["col", ["row", ["t", "A"], ["grp", 1, 2, {}], ["grp", 1, 2, {}], ["grp", 1, 2, {}]], ["row", ["t", "B"], ["grp", 1, 3, {}], ["grp", 1, 1, {}], ["grp", 1, 2, {}]], ["row", ["t", "C"], ["grp", 1, 4, {}], ["grp", 1, 4, {}]]]]}]
+   ],
+   "see": [
+    ["Look at A. Count each plate. The same?", {"k": "own", "crop": [0, 14, 306, 128]}],
+    ["Look at B. Count each plate. The same?", {"k": "own", "crop": [338, 14, 400, 128]}],
+    ["Look at C. Count each plate. The same?", {"k": "own", "crop": [668, -4, 400, 146], "marks": [["fill", 660, -4, 102, 176, "w"]]}],
+    ["So circle each picture with the same number on every plate.", [{"k": "own", "crop": [0, 14, 742, 128]}, {"k": "own", "crop": [495, -4, 742, 146], "marks": [["fill", 490, -4, 272, 176, "w"]]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: do 10 + 10 and 5 + 5 + 5 + 5 make the same total?",
+  "steps": [
+   "Count in 10s: 10 + 10 = 20.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "Both totals are 20.",
+   "So it is True. Laith is right."
+  ],
+  "why": "The groups are different. The total is the same.",
+  "say": [
+   "10, 20.",
+   "5, 10, 15, 20.",
+   "The total is the same."
+  ],
+  "answer": "True. Both make 20.",
+  "pic": {
+   "fp": "1io449j",
+   "make": [
+    ["Make 2 rows of 10 cubes.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "rcuts": [1]}],
+    ["Make 4 rows of 5 cubes.", {"k": "arr", "r": 4, "c": 5, "as": "cube", "rcuts": [1, 2, 3]}],
+    ["Put each set in one long line. Compare.", {"k": "bar", "rows": [{"parts": [[10, "10", "r"], [10, "10", "b"]]}, {"parts": [[5, "5", "r"], [5, "5", "b"], [5, "5", "r"], [5, "5", "b"]]}]}]
+   ],
+   "see": [
+    ["Read both: 10 + 10 and 5 + 5 + 5 + 5.", {"k": "own"}],
+    ["Start at 0. Jump 10 and 10.", [{"k": "own", "h": 170, "marks": [["ring", 0, 1, 64, 206]]}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 5, 10, 15], "ask": [20], "jumps": [[0, 10, "10"], [10, 20, "10"]]}]],
+    ["Start at 0. Jump 5, 5, 5, 5.", [{"k": "own", "h": 170, "marks": [["ring", 136, 56, 494, 92]]}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 5, 10, 15], "ask": [20], "jumps": [[0, 10, "10"], [10, 20, "10"], [0, 5, "5", "b"], [5, 10, "5", "b"], [10, 15, "5", "b"], [15, 20, "5", "b"]]}]],
+    ["Look where they stop. Is it the same number?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 5, 10, 15], "ask": [20], "jumps": [[0, 10, "10"], [10, 20, "10"], [0, 5, "5", "b"], [5, 10, "5", "b"], [10, 15, "5", "b"], [15, 20, "5", "b"]]}]],
+    ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

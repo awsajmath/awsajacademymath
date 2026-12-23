@@ -314,5 +314,135 @@
    "45 − 22 = 23."
   ],
   "answer": "One answer is 45 − 22 = 23. Any ones digits 3 apart work, from 43 − 20 to 49 − 26."
+ },
+ "ido-1": {
+  "goal": "We find: Bilal's mistake, and 45 − 13.",
+  "steps": [
+   "Bilal made 45 and 13. That is too many.",
+   "Make only 45. 13 is a part of it.",
+   "Ones: 5 − 3 = 2.",
+   "Tens: take 1 ten from 4 tens.",
+   "So 3 tens and 2 ones are left. 45 − 13 = 32."
+  ],
+  "why": "The part we take away is inside the whole. We build the whole only.",
+  "say": [
+   "Make only 45.",
+   "Take away 13.",
+   "32 is left."
+  ],
+  "answer": "Bilal made both numbers. Make only 45, then take away 13. 45 − 13 = 32.",
+  "pic": {
+   "fp": "15l3g82",
+   "make": [
+    ["Bilal built 45 and 13. Look: there are too many.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 1, 3, {"lab": "13"}], {"gap": 60}]]}],
+    ["Put the 13 away. Build the whole only.", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}],
+    ["Take away 3 cubes. How many cubes stay?", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45", "x": [0, 0, 3]}]]}],
+    ["2 cubes stay. Now find 1 rod to take away. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 rods"}], ["b10", 0, 0, 2, {"lab": "2 cubes"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at what Bilal made.", {"k": "own"}],
+    ["Look at the 13. It is the part we take away. It is inside 45.", {"k": "own", "marks": [["path", "M29 106H304V159H29Z", "o"]]}],
+    ["Make the whole only. Here is 45.", {"k": "own", "crop": [27, 0, 279, 111]}],
+    ["Take away 13. First the ones: 5 − 3 = ?", {"k": "own", "marks": [["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19]], "crop": [27, 0, 279, 111]}],
+    ["5 − 3 = 2. There are 2 ones.", {"k": "own", "marks": [["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 240, 82, "2 ones", "b", 28]], "crop": [27, 0, 279, 111]}],
+    ["So take away 1 ten too. Write how many are left.", {"k": "own", "marks": [["x", 228, 37, 19, 19], ["x", 251, 37, 19, 19], ["x", 274, 37, 19, 19], ["t", 240, 82, "2 ones", "b", 28], ["path", "M38 86H164V102H38Z", "r"]], "crop": [27, 0, 279, 111]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the subtraction in the picture.",
+  "steps": [
+   "All: 3 tens and 8 ones is 38.",
+   "Crossed out: 1 ten and 5 ones is 15.",
+   "Ones: 8 − 5 = 3.",
+   "So 38 − 15 = 23."
+  ],
+  "why": "The whole comes first. The crossed out part is taken away.",
+  "say": [
+   "The whole is 38.",
+   "Take away 15.",
+   "23 is left."
+  ],
+  "answer": "38 − 15 = 23.",
+  "pic": {
+   "fp": "1luwa8l",
+   "make": [
+    ["Build the picture: 3 rods and 8 cubes. This is the whole.", {"k": "gk", "p": [["b10", 0, 3, 8, {}]]}],
+    ["Look at the card. Find what is crossed out.", {"k": "own"}],
+    ["Move 5 cubes away. Then move 1 rod away.", {"k": "gk", "p": [["b10", 0, 3, 8, {"x": [0, 1, 5]}]]}],
+    ["Say it: the whole take away the part. How many are left?", [{"k": "gk", "p": [["b10", 0, 3, 8, {"x": [0, 1, 5]}]]}, {"k": "eq", "rows": ["? − ? = ?"]}]]
+   ],
+   "see": [
+    ["Look at the rods and cubes. Some are crossed out.", {"k": "own"}],
+    ["Count them all, crossed out too. How many tens and ones?", {"k": "own", "marks": [["path", "M8 32H308V94H8Z", "o"]]}],
+    ["3 tens and 8 ones. This is the whole. Write it first.", [{"k": "own", "marks": [["path", "M8 32H308V94H8Z", "o"]]}, {"k": "eq", "rows": ["3 tens 8 ones − ?"]}]],
+    ["Now count only the crossed out ones and tens. How many?", [{"k": "own", "marks": [["path", "M251 33H309V88H171V61H251Z", "o"], ["path", "M10 71H160V93H10Z", "o"]]}, {"k": "eq", "rows": ["3 tens 8 ones − ?"]}]],
+    ["1 ten and 5 ones. This is the part we take away.", [{"k": "own", "marks": [["path", "M251 33H309V88H171V61H251Z", "o"], ["path", "M10 71H160V93H10Z", "o"]]}, {"k": "eq", "rows": ["3 tens 8 ones − 1 ten 5 ones"]}]],
+    ["So write the subtraction. Count what is not crossed out.", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what we take away from 45, and what is left.",
+  "steps": [
+   "We cross out 3 tens and 4 ones. That is 34.",
+   "Ones: 5 − 4 = 1.",
+   "Tens: take 3 tens from 4 tens.",
+   "So 45 − 34 = 11."
+  ],
+  "why": "We take away ones from ones and tens from tens.",
+  "say": [
+   "3 tens 4 ones is 34.",
+   "45 take away 34.",
+   "11 is left."
+  ],
+  "answer": "45 − 34 = 11.",
+  "pic": {
+   "fp": "bv25yh",
+   "make": [
+    ["Build 45: 4 rods and 5 cubes.", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45"}]]}],
+    ["Take away 4 cubes. How many cubes stay?", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "45", "x": [0, 0, 4]}]]}],
+    ["1 cube stays. Now find 3 rods to take away. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 rods"}], ["b10", 0, 0, 1, {"lab": "1 cube"}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Here is 45. Count the tens and the ones.", {"k": "own"}],
+    ["Cross out 4 ones. 5 − 4 = ?", {"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22]]}],
+    ["5 − 4 = 1. There is 1 one.", {"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["t", 239, 90, "1 one", "b", 28]]}],
+    ["Now find 3 tens to cross out.", {"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["path", "M10 53H160V112H10Z", "r"]]}],
+    ["3 tens and 4 ones: what number do we take away?", [{"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["path", "M10 53H160V112H10Z", "r"]]}, {"k": "eq", "rows": ["45 − ? = ?"]}]],
+    ["So write the number we take away. Then write how many are left.", [{"k": "own", "marks": [["x", 202, 37, 22, 22], ["x", 228, 37, 22, 22], ["x", 254, 37, 22, 22], ["x", 280, 37, 22, 22], ["path", "M10 53H160V112H10Z", "r"]]}, {"k": "eq", "rows": ["45 − ? = ?"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the missing part of 54.",
+  "steps": [
+   "Ones: 4 − 4 = 0.",
+   "Tens: take 2 tens from 5 tens. 3 tens stay.",
+   "Check: the 2 parts must make 54.",
+   "So 54 − 24 = 30, and 24 + 30 = 54."
+  ],
+  "why": "Whole take away one part gives the other part. We add the parts to check.",
+  "say": [
+   "54 take away 24.",
+   "The other part is 30.",
+   "24 and 30 make 54."
+  ],
+  "answer": "54 − 24 = 30. Check: 24 + 30 = 54.",
+  "pic": {
+   "fp": "oxpk6u",
+   "make": [
+    ["Build the whole, 54: 5 rods and 4 cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}],
+    ["The part is 24. First take away 4 cubes. How many cubes stay?", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54", "x": [0, 0, 4]}]]}],
+    ["No cubes stay. Now find 2 rods to take away. How many rods stay?", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "5 rods"}]]}]
+   ],
+   "see": [
+    ["The whole is 54. One part is 24. Point to the empty part.", {"k": "own", "marks": [["t", 112, 112, "?", "b", 24]]}],
+    ["Take 24 from 54. First the ones: 4 − 4 = ?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54", "x": [0, 0, 4]}]]}]],
+    ["4 − 4 = 0. There are 0 ones.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens"}], ["b10", 0, 0, 4, {"lab": "0 ones", "x": [0, 0, 4]}], {"gap": 50}]]}]],
+    ["Now the tens. Take 2 tens from 5 tens. How many tens stay?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens"}], ["t", "take away 2 tens", "b", 26], {"gap": 30}]]}]],
+    ["So write the missing part. Then add the 2 parts to check.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 24]], "h": 160}, {"k": "eq", "rows": ["54 − 24 = ?", "24 + ? = 54"]}]]
+   ]
+  }
  }
 }

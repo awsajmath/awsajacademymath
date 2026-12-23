@@ -342,5 +342,60 @@
    "10 − 6 = 4."
   ],
   "answer": "10 − 6 = 4. 6 jumps back from 10 to 4."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Find the red arrow.",
+   "Start at 0. Each mark is 10 more.",
+   "Count in tens to the arrow.",
+   "So the arrow is on 60. Write 60."
+  ],
+  "why": "Each mark on this line is 10 more.",
+  "say": [
+   "Start at 0.",
+   "Count in tens.",
+   "The arrow is on 60."
+  ],
+  "answer": "The arrow is on 60.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Point to the red arrow.", {"k": "own", "crop": [0, -4, 428, 112], "marks": [["path", "M234,3 h36 v52 h-36 Z", "b"]]}],
+    ["Start at 0. Count in tens: 10, 20 ...", {"k": "own", "crop": [0, -4, 428, 112], "marks": [["path", "M24,46 Q43,16 60,45 l-11,-2 m11,2 l0,-11", "g"], ["path", "M64,46 Q81,16 98,45 l-11,-2 m11,2 l0,-11", "g"], ["t", 43, 18, "ten", "g", 15], ["t", 81, 18, "ten", "g", 15]]}],
+    ["So stop at the arrow. Write the number under it.", {"k": "own", "crop": [0, -4, 428, 112], "marks": [["path", "M234,3 h36 v52 h-36 Z", "b"]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: Majid lands on 6. True or False?",
+  "steps": [
+   "The start is 8. Do not count it.",
+   "Majid counted 8 as jump 1.",
+   "Jump back 3 from 8. The first jump lands on 7.",
+   "So Majid is wrong. Circle False. 8 − 3 = 5."
+  ],
+  "why": "The start is not a jump.",
+  "say": [
+   "Start at 8.",
+   "Jump back 3: 7, 6, 5.",
+   "8 − 3 = 5."
+  ],
+  "answer": "It is False. Majid counted the start. 8 − 3 = 5.",
+  "pic": {
+   "fp": "1wje6or",
+   "make": [
+    ["Stand on 8. This is the start. Do not count it.", {"k": "line", "lo": 4, "hi": 9, "step": 1, "pts": [[8, "start"]]}],
+    ["Step back 1. That is step 1. You are on 7.", {"k": "line", "lo": 4, "hi": 9, "step": 1, "pts": [[8]], "jumps": [[8, 7, "1"]]}],
+    ["Step back 2 more. Where do you land?", {"k": "line", "lo": 4, "hi": 9, "step": 1, "pts": [[8]], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"]], "ask": [5]}]
+   ],
+   "see": [
+    ["Look at the line. The start is 8.", {"k": "own"}],
+    ["Majid said 8, 7, 6. Majid counted the 8 too.", {"k": "own", "marks": [["t", 282, 52, "1", "r", 30], ["t", 218, 52, "2", "r", 30], ["t", 154, 52, "3", "r", 30]]}],
+    ["8 is the start, not a jump. Jump 1 lands on 7.", {"k": "own", "marks": [["path", "M279,71 Q250.0,20 221,70 M221,70 l11,-4 M221,70 l0,-13", "g"], ["t", 250.0, 30, "1", "g", 22]]}],
+    ["Jump back 2 more. Where do you land?", {"k": "own", "marks": [["path", "M279,71 Q250.0,20 221,70 M221,70 l11,-4 M221,70 l0,-13", "g"], ["t", 250.0, 30, "1", "g", 22], ["path", "M215,71 Q186.0,20 157,70 M157,70 l11,-4 M157,70 l0,-13", "g"], ["t", 186.0, 30, "2", "g", 22], ["path", "M151,71 Q122.0,20 93,70 M93,70 l11,-4 M93,70 l0,-13", "g"], ["t", 122.0, 30, "3", "g", 22], ["fill", 68.0, 106, 44, 34, "w"], ["t", 90, 124, "?", "b", 34]]}],
+    ["So circle True or False. Write where you land.", [{"k": "own", "h": 165, "marks": [["path", "M279,71 Q250.0,20 221,70 M221,70 l11,-4 M221,70 l0,-13", "g"], ["t", 250.0, 30, "1", "g", 22], ["path", "M215,71 Q186.0,20 157,70 M157,70 l11,-4 M157,70 l0,-13", "g"], ["t", 186.0, 30, "2", "g", 22], ["path", "M151,71 Q122.0,20 93,70 M93,70 l11,-4 M93,70 l0,-13", "g"], ["t", 122.0, 30, "3", "g", 22], ["fill", 68.0, 106, 44, 34, "w"], ["t", 90, 124, "?", "b", 34]]}, {"k": "gk", "p": [["eq", "I land on 6.", 38], ["eq", "8 − 3 = [?]", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

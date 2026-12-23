@@ -179,5 +179,317 @@
    "Joud has 5 cylinders."
   ],
   "answer": "Joud has 5 cylinders."
+ },
+ "pre-0": {
+  "goal": "We find: the cube.",
+  "steps": [
+   "All the faces of a cube are squares.",
+   "B has long faces. They are rectangles.",
+   "So A has only square faces. Circle A."
+  ],
+  "why": "A cube has 6 faces, and all of them are squares.",
+  "say": [
+   "All faces are squares.",
+   "A is the cube."
+  ],
+  "answer": "A is the cube.",
+  "pic": {
+   "fp": "z5gc4",
+   "see": [
+    ["Look at A. Trace the faces you see.", {"k": "own", "marks": [["path", "M110.4 110.4L110.4 59.0L81.0 76.6L81.0 128.0Z", "r"], ["path", "M34.0 117.0L81.0 128.0L81.0 76.6L34.0 65.6Z", "r"], ["path", "M63.4 48.0L110.4 59.0L81.0 76.6L34.0 65.6Z", "r"]]}],
+    ["Look at B. Trace the faces you see.", {"k": "own", "marks": [["path", "M256.0 114.8L256.0 84.3L237.7 97.2L237.7 127.7Z", "g"], ["path", "M176.0 115.4L237.7 127.7L237.7 97.2L176.0 84.9Z", "g"], ["path", "M194.3 72.0L256.0 84.3L237.7 97.2L176.0 84.9Z", "g"]]}],
+    ["So circle the shape with only square faces.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the hexagon.",
+  "steps": [
+   "A hexagon has 6 sides.",
+   "A has 3 sides. It is a triangle.",
+   "So count B: 1, 2, 3, 4, 5, 6. B is the hexagon. Circle B."
+  ],
+  "why": "The number of sides tells us the name of the shape.",
+  "say": [
+   "A has 3 sides.",
+   "B has 6 sides.",
+   "B is the hexagon."
+  ],
+  "answer": "B is the hexagon.",
+  "pic": {
+   "fp": "7aldre",
+   "see": [
+    ["Trace A. Count its sides.", {"k": "own", "marks": [["path", "M52.0 44.7L87.0 105.3L17.0 105.3Z", "r"], ["t", 62.5, 79.0, "1", "b", 28], ["t", 52.0, 97.2, "2", "b", 28], ["t", 41.5, 79.0, "3", "b", 28]]}],
+    ["Trace B. Count its sides.", {"k": "own", "marks": [["path", "M173.5 44.7L191.0 75.0L173.5 105.3L138.5 105.3L121.0 75.0L138.5 44.7Z", "r"], ["t", 174.9, 64.1, "1", "b", 28], ["t", 174.9, 85.9, "2", "b", 28], ["t", 156.0, 96.8, "3", "b", 28]]}],
+    ["So circle the shape with 6 sides.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Touch each side once.",
+   "So count: 1, 2, 3, 4, 5. A pentagon has 5 sides."
+  ],
+  "why": "Every pentagon has 5 sides.",
+  "say": [
+   "Touch each side once.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides.",
+  "pic": {
+   "fp": "1co4zjz",
+   "see": [
+    ["Trace 1 side. Say 1.", {"k": "own", "marks": [["line", 63.0, 18.0, 108.0, 50.7, "r"], ["t", 80.5, 41.2, "1", "b", 28]]}],
+    ["Go around. Count each side once.", {"k": "own", "marks": [["line", 63.0, 18.0, 108.0, 50.7, "r"], ["line", 108.0, 50.7, 90.8, 103.6, "r"], ["line", 90.8, 103.6, 35.2, 103.6, "r"], ["t", 80.5, 41.2, "1", "b", 28], ["t", 91.4, 74.6, "2", "b", 28], ["t", 63.0, 95.2, "3", "b", 28]]}],
+    ["So count to the last side. Write the number.", {"k": "own", "marks": [["line", 63.0, 18.0, 108.0, 50.7, "r"], ["line", 108.0, 50.7, 90.8, 103.6, "r"], ["line", 90.8, 103.6, 35.2, 103.6, "r"], ["t", 80.5, 41.2, "1", "b", 28], ["t", 91.4, 74.6, "2", "b", 28], ["t", 63.0, 95.2, "3", "b", 28], ["t", 49.5, 46.8, "?"]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is Talal right that a cube has 3 faces?",
+  "steps": [
+   "We see 3 faces in the picture.",
+   "3 more faces are hidden.",
+   "So 3 + 3 = 6. A cube has 6 faces. Circle No."
+  ],
+  "why": "The faces at the back and at the bottom count too.",
+  "say": [
+   "3 faces we see.",
+   "3 faces are hidden.",
+   "6 faces."
+  ],
+  "answer": "No. A cube has 6 faces.",
+  "pic": {
+   "fp": "29pz0i",
+   "make": [
+    ["Hold a cube. Count the faces you see.", {"k": "own"}],
+    ["Turn it around. Now you see the back.", {"k": "gk", "p": [["row", ["sol", "cube", "front"], ["sol", "cube", "back"], {"gap": 60}]]}],
+    ["Open a paper cube. Count all the faces.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[3, 4], [5, 4], [5, 6], [3, 6]], "c": "b", "t": "1"}, {"p": [[5, 2], [7, 2], [7, 4], [5, 4]], "c": "b", "t": "2"}, {"p": [[3, 2], [5, 2], [5, 4], [3, 4]], "c": "b", "t": "3"}, {"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "y"}, {"p": [[7, 2], [9, 2], [9, 4], [7, 4]], "c": "y"}, {"p": [[3, 0], [5, 0], [5, 2], [3, 2]], "c": "y"}]}]
+   ],
+   "see": [
+    ["Count the 3 faces that Talal sees.", {"k": "own"}],
+    ["Open the cube flat. Find faces 1, 2 and 3.", [{"k": "own", "h": 150}, {"k": "grid", "x": [-2, 12], "y": [0, 6], "noax": true, "polys": [{"p": [[3, 4], [5, 4], [5, 6], [3, 6]], "c": "b", "t": "1"}, {"p": [[5, 2], [7, 2], [7, 4], [5, 4]], "c": "b", "t": "2"}, {"p": [[3, 2], [5, 2], [5, 4], [3, 4]], "c": "b", "t": "3"}, {"p": [[1, 2], [3, 2], [3, 4], [1, 4]], "c": "y"}, {"p": [[7, 2], [9, 2], [9, 4], [7, 4]], "c": "y"}, {"p": [[3, 0], [5, 0], [5, 2], [3, 2]], "c": "y"}]}]],
+    ["The yellow faces were hidden. Count on from 3.", "="],
+    ["So circle Yes or No. Write how many faces.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "3 + [?] = [?]"], ["opt", ["Yes", "No"]]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the 2D shapes on the prism.",
+  "steps": [
+   "The 2 ends are triangles.",
+   "The faces between them are rectangles. Some are hidden.",
+   "So there are 2 triangles and 3 rectangles."
+  ],
+  "why": "Each flat face is a 2D shape.",
+  "say": [
+   "2 triangles.",
+   "3 rectangles.",
+   "5 faces in all."
+  ],
+  "answer": "2 triangles and 3 rectangles.",
+  "pic": {
+   "fp": "1np3lf7",
+   "make": [
+    ["Hold a prism. Draw around 1 end.", [{"k": "own", "marks": [["path", "M14.0 119.3L92.1 152.0L53.0 62.8Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.8]], "c": "p", "t": "triangle"}]}]],
+    ["Turn it. Draw around 1 long side.", [{"k": "own", "marks": [["path", "M92.1 152.0L53.0 62.8L135.0 14.0L174.0 103.2Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.8]], "c": "p", "t": "triangle"}, {"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "c": "p", "t": "rectangle"}]}]],
+    ["Draw around the other faces too. Sort the shapes.", [{"k": "own", "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.8]], "c": "p", "t": "triangle"}, {"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "c": "p", "t": "rectangle"}]}]]
+   ],
+   "see": [
+    ["Trace the triangle at the front.", {"k": "own", "marks": [["path", "M14.0 119.3L92.1 152.0L53.0 62.8Z", "r"]]}],
+    ["Find a triangle at the back too.", {"k": "own", "marks": [["path", "M14.0 119.3L92.1 152.0L53.0 62.8Z", "r"], ["path", "M95.9 70.5L174.0 103.2L135.0 14.0Z", "b"]]}],
+    ["Now trace a rectangle. Find more. Some are hidden.", {"k": "own", "marks": [["path", "M92.1 152.0L53.0 62.8L135.0 14.0L174.0 103.2Z", "g"]]}],
+    ["So write how many triangles and rectangles.", [{"k": "own"}, {"k": "eq", "rows": ["? triangles and ? rectangles"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many flat faces and curved surfaces.",
+  "steps": [
+   "The top is flat. The bottom is flat.",
+   "The side bends. It is curved.",
+   "So there are 2 flat faces and 1 curved surface."
+  ],
+  "why": "A face is flat. A curved surface is not a face.",
+  "say": [
+   "2 flat faces.",
+   "The side is curved.",
+   "1 curved surface."
+  ],
+  "answer": "2 flat faces and 1 curved surface.",
+  "pic": {
+   "fp": "1qh697t",
+   "make": [
+    ["Take a tin. Put your hand on the top.", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"]], "crop": [-30, 0, 196, 188]}],
+    ["Draw around the top. What shape is it?", [{"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"]], "crop": [-30, 0, 196, 188]}, {"k": "gk", "p": [["sh", "circle"]]}]],
+    ["Slide your hand around the side. Does it bend?", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 0 122 32.4V155.4A54 18.4 0 0 1 14 155.4Z", "g"], ["arrow", 20, 105, 116, 105]], "crop": [-30, 0, 196, 188]}]
+   ],
+   "see": [
+    ["Trace the top. It is flat.", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"]], "crop": [-30, 0, 196, 188]}],
+    ["Look at the bottom. Is it flat too?", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 1 122 32.4A54 18.4 0 0 1 14 32.4Z", "r"], ["path", "M14 155.4A54 18.4 0 0 1 122 155.4A54 18.4 0 0 1 14 155.4Z", "b"]], "crop": [-30, 0, 196, 188]}],
+    ["Trace the side. It bends. It is not flat.", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 0 122 32.4V155.4A54 18.4 0 0 1 14 155.4Z", "g"]], "crop": [-30, 0, 196, 188]}],
+    ["So write how many are flat. Write how many are curved.", [{"k": "own", "crop": [-30, 0, 196, 188]}, {"k": "eq", "rows": ["? flat faces", "? curved surface"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the shape with 1 curved surface and 1 circle face.",
+  "steps": [
+   "A is a ball. It has 0 circle faces.",
+   "C is a cylinder. It has 2 circle faces.",
+   "So B has 1 circle face and 1 curved surface. B is the cone."
+  ],
+  "why": "Count the flat faces to find the shape.",
+  "say": [
+   "A has 0.",
+   "C has 2.",
+   "B has 1 circle face."
+  ],
+  "answer": "B, the cone.",
+  "pic": {
+   "fp": "16yr9k0",
+   "make": [
+    ["Take a ball, a cone and a tin.", {"k": "own"}],
+    ["Stand the cone on paper. Draw around it.", [{"k": "own", "marks": [["path", "M204 141A42 13.4 0 0 1 288 141A42 13.4 0 0 1 204 141Z", "r"]], "crop": [162, 0, 168, 176]}, {"k": "gk", "p": [["sh", "circle"]]}]],
+    ["Try the ball and the tin. How many circles each?", [{"k": "own"}, {"k": "tab", "head": ["A", "B", "C"], "rows": [["?", "?", "?"]]}]]
+   ],
+   "see": [
+    ["Look at A. Can you find a flat face?", {"k": "own", "crop": [-2, 0, 168, 176]}],
+    ["Look at B. Trace the circle face.", {"k": "own", "marks": [["path", "M204 141A42 13.4 0 0 1 288 141A42 13.4 0 0 1 204 141Z", "r"]], "crop": [162, 0, 168, 176]}],
+    ["Look at C. Trace the circle faces. Count them.", {"k": "own", "marks": [["path", "M374 60.2A36 12.2 0 0 1 446 60.2A36 12.2 0 0 1 374 60.2Z", "r"], ["path", "M374 142.2A36 12.2 0 0 1 446 142.2A36 12.2 0 0 1 374 142.2Z", "b"]], "crop": [326, 0, 168, 176]}],
+    ["So circle the shape with just 1 circle face.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many faces each solid has.",
+  "steps": [
+   "A: 3 faces we see and 3 hidden. 3 + 3 = 6.",
+   "B: 4 triangles and 1 square. 4 + 1 = 5.",
+   "C: 3 faces we see and 3 hidden. 3 + 3 = 6.",
+   "D: 2 triangles and 3 rectangles. 2 + 3 = 5.",
+   "So write A 6, B 5, C 6, D 5."
+  ],
+  "why": "Hidden faces count too. Turn the solid to find them.",
+  "say": [
+   "Count the faces you see.",
+   "Turn it.",
+   "Count the hidden faces."
+  ],
+  "answer": "A has 6, B has 5, C has 6 and D has 5 faces.",
+  "pic": {
+   "fp": "1mzygsn",
+   "make": [
+    ["Take the 4 solids. Start with A.", {"k": "own", "marks": [["path", "M12 4H190V186H12Z", "g"]], "crop": [0, -4, 792, 196]}],
+    ["Put a sticker on each face. Turn the solid.", {"k": "own", "marks": [["dot", 145.2, 134.9, "r"], ["dot", 85.2, 135.4, "r"], ["dot", 99.0, 102.9, "r"]], "crop": [6, 6, 186, 182]}],
+    ["Count the stickers. Do the next solid.", {"k": "own", "marks": [["dot", 325.5, 124.7, "r"], ["dot", 285.5, 129.4, "r"]], "crop": [204, 6, 186, 182]}]
+   ],
+   "see": [
+    ["A: count 3 faces. Now count the hidden ones.", {"k": "own", "marks": [["t", 145.2, 134.9, "1", "n", 32], ["t", 85.2, 135.4, "2", "n", 32], ["t", 99.0, 102.9, "3", "n", 32]], "crop": [6, 6, 186, 182]}],
+    ["B: count 2 faces. Look behind. Look under it.", {"k": "own", "marks": [["t", 325.5, 124.7, "1", "n", 32], ["t", 285.5, 129.4, "2", "n", 32]], "crop": [204, 6, 186, 182]}],
+    ["C: count 3 faces. Now count the hidden ones.", {"k": "own", "marks": [["t", 530.0, 116.2, "1", "n", 32], ["t", 472.8, 121.2, "2", "n", 32], ["t", 494.8, 69.5, "3", "n", 32]], "crop": [402, 6, 186, 182]}],
+    ["D: count 2 faces. Look behind. Look under it.", {"k": "own", "marks": [["t", 662.3, 137.0, "1", "n", 32], ["t", 707.6, 115.8, "2", "n", 32]], "crop": [600, 6, 186, 182]}],
+    ["So write 1 number for each letter.", [{"k": "own"}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["?", "?", "?", "?"]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the letter for each card.",
+  "steps": [
+   "A has 2 circle faces.",
+   "B is round. It has no faces.",
+   "C has 1 circle face and a point.",
+   "So 1 circle face is C, 2 circle faces is A, no faces is B."
+  ],
+  "why": "The number of circle faces tells us the shape.",
+  "say": [
+   "The cone has 1 circle.",
+   "The cylinder has 2 circles.",
+   "The ball has no faces."
+  ],
+  "answer": "1 circle face: C. 2 circle faces: A. No faces: B.",
+  "pic": {
+   "fp": "1x00i9k",
+   "make": [
+    ["Take a tin, a ball and a cone.", {"k": "own"}],
+    ["Draw around the flat faces of the tin.", [{"k": "own", "marks": [["path", "M64.5 61.5A39.6 13.5 0 0 1 143.7 61.5A39.6 13.5 0 0 1 64.5 61.5Z", "r"], ["path", "M64.5 151.7A39.6 13.5 0 0 1 143.7 151.7A39.6 13.5 0 0 1 64.5 151.7Z", "b"]], "crop": [9, 0, 190, 185]}, {"k": "gk", "p": [["row", ["sh", "circle"], ["sh", "circle"], {"gap": 30}]]}]],
+    ["Try the ball. Try the cone. How many circles?", {"k": "own", "crop": [200, 0, 424, 185]}]
+   ],
+   "see": [
+    ["A: trace the circle faces. Count them.", {"k": "own", "marks": [["path", "M64.5 61.5A39.6 13.5 0 0 1 143.7 61.5A39.6 13.5 0 0 1 64.5 61.5Z", "r"], ["path", "M64.5 151.7A39.6 13.5 0 0 1 143.7 151.7A39.6 13.5 0 0 1 64.5 151.7Z", "b"]], "crop": [9, 0, 190, 185]}],
+    ["B: can you find a flat face?", {"k": "own", "crop": [217, 0, 190, 185]}],
+    ["C: trace the circle face. Look for more.", {"k": "own", "marks": [["path", "M474.00000000000006 150.5A46.2 14.8 0 0 1 566.4000000000001 150.5A46.2 14.8 0 0 1 474.00000000000006 150.5Z", "r"]], "crop": [425, 0, 190, 185]}],
+    ["So write 1 letter on each line.", [{"k": "own"}, {"k": "tab", "head": ["faces", "letter"], "rows": [["1 circle face, 1 curved surface", "?"], ["2 circle faces, 1 curved surface", "?"], ["no faces, 1 curved surface", "?"]], "first": true}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many cubes Dawood can cover.",
+  "steps": [
+   "1 cube has 6 faces. It needs 6 stickers.",
+   "Count in 6s to 18: 6, 12, 18.",
+   "So that is 3 groups of 6. Dawood can cover 3 cubes."
+  ],
+  "why": "Each cube takes a group of 6 stickers.",
+  "say": [
+   "6, 12, 18.",
+   "3 groups of 6.",
+   "3 cubes."
+  ],
+  "answer": "Dawood can cover 3 cubes.",
+  "pic": {
+   "fp": "90hvjy",
+   "make": [
+    ["Take 18 counters for the stickers.", {"k": "gk", "p": [["cu", [[18, "r"]], {"lab": "18"}]]}],
+    ["Put 6 counters next to a cube, 1 for each face.", {"k": "gk", "p": [["row", ["sol", "cube"], ["cu", [[6, "r"]], {"per": 11}]], ["cu", [[12, "r"]]]]}],
+    ["Fill the next cube. Stop when no counters are left.", {"k": "gk", "p": [["row", ["sol", "cube"], ["cu", [[6, "r"]], {"per": 11}]], ["row", ["sol", "cube"], ["cu", [[6, "e"]], {"per": 11}]], ["cu", [[12, "r"]]]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "h": 150}, {"k": "story", "nums": ["18 stickers", "1 on each face"], "q": "How many cubes?"}]],
+    ["1 cube has 6 faces. It needs 6 stickers.", [{"k": "own"}, {"k": "eq", "rows": ["1 cube = 6 stickers"]}]],
+    ["Jump 6. That is 1 cube.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 2, "jumps": [[0, 6, "1 cube"]]}]],
+    ["So keep jumping 6. Stop at 18. Count the jumps.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 2, "jumps": [[0, 6, "1 cube"]], "ring": [18]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: does a square-based pyramid have 4 faces?",
+  "steps": [
+   "The bottom is 1 square. It is a face too.",
+   "The sides are 4 triangles.",
+   "So 1 + 4 = 5 faces, not 4. Circle False."
+  ],
+  "why": "The face on the bottom counts too.",
+  "say": [
+   "1 square.",
+   "4 triangles.",
+   "5 faces, not 4."
+  ],
+  "answer": "False. It has 5 faces: 1 square and 4 triangles.",
+  "pic": {
+   "fp": "ds6nwq",
+   "make": [
+    ["Hold the pyramid. Put a sticker on each face you see.", {"k": "own", "marks": [["dot", 117.2, 88.4, "r"], ["dot", 70.6, 93.8, "r"]], "crop": [-10, 0, 188, 153]}],
+    ["Turn it. Find the triangles at the back.", {"k": "own", "marks": [["dot", 117.2, 88.4, "r"], ["dot", 70.6, 93.8, "r"], ["path", "M54.3 100.7L14.0 128.2L84.0 14.0Z", "b"], ["path", "M54.3 100.7L154.0 111.8L84.0 14.0Z", "b"]], "crop": [-10, 0, 188, 153]}],
+    ["Look under it. Put a sticker there too.", {"k": "own", "marks": [["dot", 117.2, 88.4, "r"], ["dot", 70.6, 93.8, "r"], ["path", "M54.3 100.7L14.0 128.2L113.7 139.3L154.0 111.8Z", "y"], ["dot", 84.0, 120.0, "y"]], "crop": [-10, 0, 188, 153]}]
+   ],
+   "see": [
+    ["Trace the bottom. Is it a flat face?", {"k": "own", "marks": [["path", "M54.3 100.7L14.0 128.2L113.7 139.3L154.0 111.8Z", "y"]], "crop": [-10, 0, 188, 153]}],
+    ["Open the pyramid flat. Find the square.", [{"k": "own", "h": 150, "crop": [-10, 0, 188, 153]}, {"k": "grid", "x": [-2, 12], "y": [0, 6], "noax": true, "polys": [{"p": [[4, 2], [6, 2], [5, 0.2]], "c": "g"}, {"p": [[6, 2], [6, 4], [7.8, 3]], "c": "g"}, {"p": [[6, 4], [4, 4], [5, 5.8]], "c": "g"}, {"p": [[4, 4], [4, 2], [2.2, 3]], "c": "g"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y"}]}]],
+    ["Now count the triangles. Add the square.", [{"k": "own", "h": 150, "crop": [-10, 0, 188, 153]}, {"k": "grid", "x": [-2, 12], "y": [0, 6], "noax": true, "polys": [{"p": [[4, 2], [6, 2], [5, 0.2]], "c": "g"}, {"p": [[6, 2], [6, 4], [7.8, 3]], "c": "g"}, {"p": [[6, 4], [4, 4], [5, 5.8]], "c": "g"}, {"p": [[4, 4], [4, 2], [2.2, 3]], "c": "g"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y"}]}]],
+    ["So is it 4 faces? Circle True or False.", [{"k": "own", "crop": [-10, 0, 188, 153]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
+   ]
+  }
  }
 }

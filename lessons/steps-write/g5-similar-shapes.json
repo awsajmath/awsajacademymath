@@ -171,106 +171,9 @@
   "pic": {
    "fp": "z41ftx",
    "see": [
-    [
-     "Draw the quadrilateral. Write the 3 angles you know: 90°, 90° and 100°.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          8,
-          0
-         ],
-         [
-          8,
-          4.6
-         ],
-         [
-          0,
-          6.0106158456677194
-         ]
-        ],
-        "ang": [
-         "90°",
-         "90°",
-         "100°",
-         "?"
-        ],
-        "right": [
-         0,
-         1
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the 4 corners together. They make a full turn: 360°.",
-     {
-      "k": "angle",
-      "parts": [
-       [
-        90,
-        "90°",
-        "o"
-       ],
-       [
-        90,
-        "90°",
-        "g"
-       ],
-       [
-        100,
-        "100°",
-        "p"
-       ],
-       [
-        80,
-        "?",
-        "w"
-       ]
-      ],
-      "turn": 360
-     }
-    ],
-    [
-     "So add 90, 90 and 100. Take that away from 360. Write the 4th angle.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "360°",
-        "parts": [
-         [
-          90,
-          "90°",
-          "o"
-         ],
-         [
-          90,
-          "90°",
-          "g"
-         ],
-         [
-          100,
-          "100°",
-          "p"
-         ],
-         [
-          80,
-          "?",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw the quadrilateral. Write the 3 angles you know: 90°, 90° and 100°.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 4.6], [0, 6.0106158456677194]], "ang": ["90°", "90°", "100°", "?"], "right": [0, 1]}]}],
+    ["Put the 4 corners together. They make a full turn: 360°.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [100, "100°", "p"], [80, "?", "w"]], "turn": 360}],
+    ["So add 90, 90 and 100. Take that away from 360. Write the 4th angle.", {"k": "bar", "rows": [{"top": "360°", "parts": [[90, "90°", "o"], [90, "90°", "g"], [100, "100°", "p"], [80, "?", "w"]]}]}]
    ]
   }
  },
@@ -293,355 +196,17 @@
   "pic": {
    "fp": "r7v9s7",
    "make": [
-    [
-     "Cut paper strips of 2 cm, 3 cm and 4 cm. Join the ends to make triangle A.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          1.375,
-          1.4523687548277813
-         ]
-        ],
-        "sides": [
-         "4 cm",
-         "3 cm",
-         "2 cm"
-        ],
-        "t": "A",
-        "c": "o"
-       }
-      ]
-     }
-    ],
-    [
-     "Make triangle a) with strips of 4, 6 and 8 cm. Put A in each corner. Do the corners fit?",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          1.375,
-          1.4523687548277813
-         ]
-        ],
-        "sides": [
-         "4 cm",
-         "3 cm",
-         "2 cm"
-        ],
-        "t": "A",
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          8,
-          0
-         ],
-         [
-          2.75,
-          2.9047375096555625
-         ]
-        ],
-        "sides": [
-         "8 cm",
-         "6 cm",
-         "4 cm"
-        ],
-        "t": "a)",
-        "c": "g"
-       }
-      ]
-     }
-    ],
-    [
-     "Make triangle b) with strips of 4, 5 and 6 cm. Do the corners of A fit?",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          1.375,
-          1.4523687548277813
-         ]
-        ],
-        "sides": [
-         "4 cm",
-         "3 cm",
-         "2 cm"
-        ],
-        "t": "A",
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          2.25,
-          3.307189138830738
-         ]
-        ],
-        "sides": [
-         "6 cm",
-         "5 cm",
-         "4 cm"
-        ],
-        "t": "b)",
-        "c": "p"
-       }
-      ]
-     }
-    ],
-    [
-     "Make triangle c) with strips of 3, 4 and 5 cm. Do the corners of A fit?",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          1.375,
-          1.4523687548277813
-         ]
-        ],
-        "sides": [
-         "4 cm",
-         "3 cm",
-         "2 cm"
-        ],
-        "t": "A",
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          5,
-          0
-         ],
-         [
-          1.8,
-          2.4
-         ]
-        ],
-        "sides": [
-         "5 cm",
-         "4 cm",
-         "3 cm"
-        ],
-        "t": "c)",
-        "c": "y"
-       }
-      ]
-     }
-    ]
+    ["Cut paper strips of 2 cm, 3 cm and 4 cm. Join the ends to make triangle A.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [1.375, 1.4523687548277813]], "sides": ["4 cm", "3 cm", "2 cm"], "t": "A", "c": "o"}]}],
+    ["Make triangle a) with strips of 4, 6 and 8 cm. Put A in each corner. Do the corners fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [1.375, 1.4523687548277813]], "sides": ["4 cm", "3 cm", "2 cm"], "t": "A", "c": "o"}, {"p": [[0, 0], [8, 0], [2.75, 2.9047375096555625]], "sides": ["8 cm", "6 cm", "4 cm"], "t": "a)", "c": "g"}]}],
+    ["Make triangle b) with strips of 4, 5 and 6 cm. Do the corners of A fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [1.375, 1.4523687548277813]], "sides": ["4 cm", "3 cm", "2 cm"], "t": "A", "c": "o"}, {"p": [[0, 0], [6, 0], [2.25, 3.307189138830738]], "sides": ["6 cm", "5 cm", "4 cm"], "t": "b)", "c": "p"}]}],
+    ["Make triangle c) with strips of 3, 4 and 5 cm. Do the corners of A fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [1.375, 1.4523687548277813]], "sides": ["4 cm", "3 cm", "2 cm"], "t": "A", "c": "o"}, {"p": [[0, 0], [5, 0], [1.8, 2.4]], "sides": ["5 cm", "4 cm", "3 cm"], "t": "c)", "c": "y"}]}]
    ],
    "see": [
-    [
-     "Similar means the same shape. Every side of A is multiplied by the same number.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          1.375,
-          1.4523687548277813
-         ]
-        ],
-        "sides": [
-         "4 cm",
-         "3 cm",
-         "2 cm"
-        ],
-        "t": "A",
-        "c": "o"
-       }
-      ]
-     }
-    ],
-    [
-     "Test a). Match short to short, middle to middle, long to long. What happens to each side?",
-     {
-      "k": "tab",
-      "head": [
-       "A",
-       "2 cm",
-       "3 cm",
-       "4 cm"
-      ],
-      "first": true,
-      "rows": [
-       [
-        "a) 4, 6, 8",
-        "4 = 2 × 2",
-        "6 = 3 × 2",
-        "8 = 4 × 2"
-       ],
-       [
-        "b) 4, 5, 6",
-        "",
-        "",
-        ""
-       ],
-       [
-        "c) 3, 4, 5",
-        "",
-        "",
-        ""
-       ],
-       [
-        "d) 3, 6, 8",
-        "",
-        "",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Test b). The first side is × 2. Look at the other 2 sides.",
-     {
-      "k": "tab",
-      "head": [
-       "A",
-       "2 cm",
-       "3 cm",
-       "4 cm"
-      ],
-      "first": true,
-      "rows": [
-       [
-        "a) 4, 6, 8",
-        "4 = 2 × 2",
-        "6 = 3 × 2",
-        "8 = 4 × 2"
-       ],
-       [
-        "b) 4, 5, 6",
-        "4 = 2 × 2",
-        "5 = 3 + 2",
-        "6 = 4 + 2"
-       ],
-       [
-        "c) 3, 4, 5",
-        "",
-        "",
-        ""
-       ],
-       [
-        "d) 3, 6, 8",
-        "",
-        "",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Test c) and d). Is it the same × for all 3 sides?",
-     {
-      "k": "tab",
-      "head": [
-       "A",
-       "2 cm",
-       "3 cm",
-       "4 cm"
-      ],
-      "first": true,
-      "rows": [
-       [
-        "a) 4, 6, 8",
-        "4 = 2 × 2",
-        "6 = 3 × 2",
-        "8 = 4 × 2"
-       ],
-       [
-        "b) 4, 5, 6",
-        "4 = 2 × 2",
-        "5 = 3 + 2",
-        "6 = 4 + 2"
-       ],
-       [
-        "c) 3, 4, 5",
-        "3 = 2 + 1",
-        "4 = 3 + 1",
-        "5 = 4 + 1"
-       ],
-       [
-        "d) 3, 6, 8",
-        "3 = 2 + 1",
-        "6 = 3 × 2",
-        "8 = 4 × 2"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the triangle with the same × for every side.",
-     {
-      "+": 1
-     }
-    ]
+    ["Similar means the same shape. Every side of A is multiplied by the same number.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [1.375, 1.4523687548277813]], "sides": ["4 cm", "3 cm", "2 cm"], "t": "A", "c": "o"}]}],
+    ["Test a). Match short to short, middle to middle, long to long. What happens to each side?", {"k": "tab", "head": ["A", "2 cm", "3 cm", "4 cm"], "first": true, "rows": [["a) 4, 6, 8", "4 = 2 × 2", "6 = 3 × 2", "8 = 4 × 2"], ["b) 4, 5, 6", "", "", ""], ["c) 3, 4, 5", "", "", ""], ["d) 3, 6, 8", "", "", ""]]}],
+    ["Test b). The first side is × 2. Look at the other 2 sides.", {"k": "tab", "head": ["A", "2 cm", "3 cm", "4 cm"], "first": true, "rows": [["a) 4, 6, 8", "4 = 2 × 2", "6 = 3 × 2", "8 = 4 × 2"], ["b) 4, 5, 6", "4 = 2 × 2", "5 = 3 + 2", "6 = 4 + 2"], ["c) 3, 4, 5", "", "", ""], ["d) 3, 6, 8", "", "", ""]]}],
+    ["Test c) and d). Is it the same × for all 3 sides?", {"k": "tab", "head": ["A", "2 cm", "3 cm", "4 cm"], "first": true, "rows": [["a) 4, 6, 8", "4 = 2 × 2", "6 = 3 × 2", "8 = 4 × 2"], ["b) 4, 5, 6", "4 = 2 × 2", "5 = 3 + 2", "6 = 4 + 2"], ["c) 3, 4, 5", "3 = 2 + 1", "4 = 3 + 1", "5 = 4 + 1"], ["d) 3, 6, 8", "3 = 2 + 1", "6 = 3 × 2", "8 = 4 × 2"]]}],
+    ["So circle the triangle with the same × for every side.", {"+": 1}]
    ]
   }
  },
@@ -664,439 +229,17 @@
   "pic": {
    "fp": "1oqsl8g",
    "make": [
-    [
-     "Cut rectangle A from squared paper: 2 cm by 3 cm. Cut many copies.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "3 cm",
-         "2 cm",
-         "",
-         ""
-        ],
-        "t": "A",
-        "c": "o"
-       }
-      ]
-     }
-    ],
-    [
-     "Make 4 cm by 6 cm with copies of A. How many copies fit each way?",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "3 cm",
-         "2 cm",
-         "",
-         ""
-        ],
-        "t": "A",
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          4
-         ],
-         [
-          0,
-          4
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "6 cm",
-         "4 cm",
-         "",
-         ""
-        ],
-        "c": "g",
-        "cut": [
-         [
-          3,
-          0,
-          3,
-          4
-         ],
-         [
-          0,
-          2,
-          6,
-          2
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Make 6 cm by 9 cm the same way. How many copies fit each way?",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "3 cm",
-         "2 cm",
-         "",
-         ""
-        ],
-        "t": "A",
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          9,
-          0
-         ],
-         [
-          9,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "9 cm",
-         "6 cm",
-         "",
-         ""
-        ],
-        "c": "p",
-        "cut": [
-         [
-          3,
-          0,
-          3,
-          6
-         ],
-         [
-          6,
-          0,
-          6,
-          6
-         ],
-         [
-          0,
-          2,
-          9,
-          2
-         ],
-         [
-          0,
-          4,
-          9,
-          4
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Try 3 cm by 4 cm. Put 1 copy of A in the corner. Do more copies fit?",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "3 cm",
-         "2 cm",
-         "",
-         ""
-        ],
-        "t": "A",
-        "c": "o"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          3
-         ],
-         [
-          0,
-          3
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "4 cm",
-         "3 cm",
-         "",
-         ""
-        ],
-        "c": "y",
-        "cut": [
-         [
-          3,
-          0,
-          3,
-          2
-         ],
-         [
-          0,
-          2,
-          3,
-          2
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut rectangle A from squared paper: 2 cm by 3 cm. Cut many copies.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "grid": true, "sides": ["3 cm", "2 cm", "", ""], "t": "A", "c": "o"}]}],
+    ["Make 4 cm by 6 cm with copies of A. How many copies fit each way?", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "grid": true, "sides": ["3 cm", "2 cm", "", ""], "t": "A", "c": "o"}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "grid": true, "sides": ["6 cm", "4 cm", "", ""], "c": "g", "cut": [[3, 0, 3, 4], [0, 2, 6, 2]]}]}],
+    ["Make 6 cm by 9 cm the same way. How many copies fit each way?", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "grid": true, "sides": ["3 cm", "2 cm", "", ""], "t": "A", "c": "o"}, {"p": [[0, 0], [9, 0], [9, 6], [0, 6]], "grid": true, "sides": ["9 cm", "6 cm", "", ""], "c": "p", "cut": [[3, 0, 3, 6], [6, 0, 6, 6], [0, 2, 9, 2], [0, 4, 9, 4]]}]}],
+    ["Try 3 cm by 4 cm. Put 1 copy of A in the corner. Do more copies fit?", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "grid": true, "sides": ["3 cm", "2 cm", "", ""], "t": "A", "c": "o"}, {"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "grid": true, "sides": ["4 cm", "3 cm", "", ""], "c": "y", "cut": [[3, 0, 3, 2], [0, 2, 3, 2]]}]}]
    ],
    "see": [
-    [
-     "Similar means the same shape. Both sides of A are multiplied by the same number.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "grid": true,
-        "sides": [
-         "3 cm",
-         "2 cm",
-         "",
-         ""
-        ],
-        "t": "A",
-        "c": "o"
-       }
-      ]
-     }
-    ],
-    [
-     "Test the first 2 rectangles. Match short to short and long to long.",
-     {
-      "k": "tab",
-      "head": [
-       "A",
-       "2 cm",
-       "3 cm"
-      ],
-      "first": true,
-      "rows": [
-       [
-        "4 cm by 6 cm",
-        "4 = 2 × 2",
-        "6 = 3 × 2"
-       ],
-       [
-        "6 cm by 9 cm",
-        "6 = 2 × 3",
-        "9 = 3 × 3"
-       ],
-       [
-        "3 cm by 4 cm",
-        "",
-        ""
-       ],
-       [
-        "10 cm by 15 cm",
-        "",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Test 3 cm by 4 cm. Each side is 1 more. That is adding, not multiplying.",
-     {
-      "k": "tab",
-      "head": [
-       "A",
-       "2 cm",
-       "3 cm"
-      ],
-      "first": true,
-      "rows": [
-       [
-        "4 cm by 6 cm",
-        "4 = 2 × 2",
-        "6 = 3 × 2"
-       ],
-       [
-        "6 cm by 9 cm",
-        "6 = 2 × 3",
-        "9 = 3 × 3"
-       ],
-       [
-        "3 cm by 4 cm",
-        "3 = 2 + 1",
-        "4 = 3 + 1"
-       ],
-       [
-        "10 cm by 15 cm",
-        "",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Test 10 cm by 15 cm. What is the × for each side?",
-     {
-      "k": "tab",
-      "head": [
-       "A",
-       "2 cm",
-       "3 cm"
-      ],
-      "first": true,
-      "rows": [
-       [
-        "4 cm by 6 cm",
-        "4 = 2 × 2",
-        "6 = 3 × 2"
-       ],
-       [
-        "6 cm by 9 cm",
-        "6 = 2 × 3",
-        "9 = 3 × 3"
-       ],
-       [
-        "3 cm by 4 cm",
-        "3 = 2 + 1",
-        "4 = 3 + 1"
-       ],
-       [
-        "10 cm by 15 cm",
-        "10 = 2 × 5",
-        "15 = 3 × 5"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle every rectangle with the same × on both sides.",
-     {
-      "+": 1
-     }
-    ]
+    ["Similar means the same shape. Both sides of A are multiplied by the same number.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "grid": true, "sides": ["3 cm", "2 cm", "", ""], "t": "A", "c": "o"}]}],
+    ["Test the first 2 rectangles. Match short to short and long to long.", {"k": "tab", "head": ["A", "2 cm", "3 cm"], "first": true, "rows": [["4 cm by 6 cm", "4 = 2 × 2", "6 = 3 × 2"], ["6 cm by 9 cm", "6 = 2 × 3", "9 = 3 × 3"], ["3 cm by 4 cm", "", ""], ["10 cm by 15 cm", "", ""]]}],
+    ["Test 3 cm by 4 cm. Each side is 1 more. That is adding, not multiplying.", {"k": "tab", "head": ["A", "2 cm", "3 cm"], "first": true, "rows": [["4 cm by 6 cm", "4 = 2 × 2", "6 = 3 × 2"], ["6 cm by 9 cm", "6 = 2 × 3", "9 = 3 × 3"], ["3 cm by 4 cm", "3 = 2 + 1", "4 = 3 + 1"], ["10 cm by 15 cm", "", ""]]}],
+    ["Test 10 cm by 15 cm. What is the × for each side?", {"k": "tab", "head": ["A", "2 cm", "3 cm"], "first": true, "rows": [["4 cm by 6 cm", "4 = 2 × 2", "6 = 3 × 2"], ["6 cm by 9 cm", "6 = 2 × 3", "9 = 3 × 3"], ["3 cm by 4 cm", "3 = 2 + 1", "4 = 3 + 1"], ["10 cm by 15 cm", "10 = 2 × 5", "15 = 3 × 5"]]}],
+    ["So circle every rectangle with the same × on both sides.", {"+": 1}]
    ]
   }
  },
@@ -1118,579 +261,299 @@
   "pic": {
    "fp": "e0idq7",
    "make": [
-    [
-     "Cut out 3 paper squares. Make the sides 2 cm, 4 cm and 6 cm.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "t": "2 cm"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          4
-         ],
-         [
-          0,
-          4
-         ]
-        ],
-        "t": "4 cm"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "t": "6 cm"
-       }
-      ]
-     }
-    ],
-    [
-     "Put a paper corner on every corner. Every angle is 90°.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "t": "2 cm",
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          4
-         ],
-         [
-          0,
-          4
-         ]
-        ],
-        "t": "4 cm",
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "t": "6 cm",
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Lay the small square along each side of the big ones. Count how many times it fits.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "t": "1 time"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          4,
-          0
-         ],
-         [
-          4,
-          4
-         ],
-         [
-          0,
-          4
-         ]
-        ],
-        "cut": [
-         [
-          2,
-          0,
-          2,
-          4
-         ],
-         [
-          0,
-          2,
-          4,
-          2
-         ]
-        ],
-        "t": "2 times"
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "cut": [
-         [
-          2,
-          0,
-          2,
-          6
-         ],
-         [
-          4,
-          0,
-          4,
-          6
-         ],
-         [
-          0,
-          2,
-          6,
-          2
-         ],
-         [
-          0,
-          4,
-          6,
-          4
-         ]
-        ],
-        "t": "3 times"
-       }
-      ]
-     }
-    ]
+    ["Cut out 3 paper squares. Make the sides 2 cm, 4 cm and 6 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 cm"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "4 cm"}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "t": "6 cm"}]}],
+    ["Put a paper corner on every corner. Every angle is 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 cm", "right": [0, 1, 2, 3]}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "4 cm", "right": [0, 1, 2, 3]}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "t": "6 cm", "right": [0, 1, 2, 3]}]}],
+    ["Lay the small square along each side of the big ones. Count how many times it fits.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "1 time"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "cut": [[2, 0, 2, 4], [0, 2, 4, 2]], "t": "2 times"}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "cut": [[2, 0, 2, 6], [4, 0, 4, 6], [0, 2, 6, 2], [0, 4, 6, 4]], "t": "3 times"}]}]
    ],
    "see": [
-    [
-     "Draw a small square and a big square. Mark the angles. All the angles are 90°.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "right": [
-         0,
-         1,
-         2,
-         3
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Write the sides. In a square, all 4 sides are equal.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "2",
-         "2",
-         "2",
-         "2"
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "sides": [
-         "6",
-         "6",
-         "6",
-         "6"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Find the number that makes 2 into 6. Look at each side: 2 × 3 = 6.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "2",
-         "2",
-         "2",
-         "2"
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "sides": [
-         "2 × 3",
-         "2 × 3",
-         "2 × 3",
-         "2 × 3"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now look at 2 rectangles that are not similar. The long side is × 2, the short side is × 1.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          3,
-          0
-         ],
-         [
-          3,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "3",
-         "2",
-         "",
-         ""
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "3 × 2",
-         "2 × 1",
-         "",
-         ""
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So go back to the squares. Is every side × one number, for any 2 squares? Circle Yes or No and explain.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          2,
-          0
-         ],
-         [
-          2,
-          2
-         ],
-         [
-          0,
-          2
-         ]
-        ],
-        "sides": [
-         "2",
-         "2",
-         "2",
-         "2"
-        ]
-       },
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "sides": [
-         "2 × 3",
-         "2 × 3",
-         "2 × 3",
-         "2 × 3"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a small square and a big square. Mark the angles. All the angles are 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "right": [0, 1, 2, 3]}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "right": [0, 1, 2, 3]}]}],
+    ["Write the sides. In a square, all 4 sides are equal.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "sides": ["2", "2", "2", "2"]}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["6", "6", "6", "6"]}]}],
+    ["Find the number that makes 2 into 6. Look at each side: 2 × 3 = 6.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "sides": ["2", "2", "2", "2"]}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["2 × 3", "2 × 3", "2 × 3", "2 × 3"]}]}],
+    ["Now look at 2 rectangles that are not similar. The long side is × 2, the short side is × 1.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "sides": ["3", "2", "", ""]}, {"p": [[0, 0], [6, 0], [6, 2], [0, 2]], "sides": ["3 × 2", "2 × 1", "", ""]}]}],
+    ["So go back to the squares. Is every side × one number, for any 2 squares? Circle Yes or No and explain.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "sides": ["2", "2", "2", "2"]}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["2 × 3", "2 × 3", "2 × 3", "2 × 3"]}]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: are A and B similar? What is the scale factor?",
+  "steps": [
+   "Match the lengths: 6 ÷ 3 = 2.",
+   "Match the widths: 4 ÷ 2 = 2.",
+   "Both sides use the same number.",
+   "So A and B are similar. The scale factor is 2."
+  ],
+  "why": "Shapes are similar when every side is multiplied by the same number. That number is the scale factor.",
+  "say": [
+   "3 times 2 is 6.",
+   "2 times 2 is 4.",
+   "The scale factor is 2."
+  ],
+  "answer": "A and B are similar. The scale factor is 2.",
+  "pic": {
+   "fp": "1b1rd85",
+   "make": [
+    ["Build A with square tiles: 2 rows of 3. Build B under it: 4 rows of 6.", [{"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3 cm", "side": "2 cm"}, {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}]],
+    ["Lay A on B again and again. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm", "cuts": [3], "rcuts": [2]}],
+    ["Is it the same number both ways? Then the shapes are similar.", [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm", "cuts": [3], "rcuts": [2]}, {"k": "cards", "items": ["similar", "not similar"]}]]
+   ],
+   "see": [
+    ["Look at A and B. A is 3 cm by 2 cm. B is 6 cm by 4 cm.", {"k": "own", "marks": []}],
+    ["Match the lengths, 3 cm and 6 cm. How many 3s make 6?", [{"k": "own", "marks": [["ring", 102.6, 75.4, 108, 49], ["ring", 405.2, 7.399999999999999, 108, 49]], "h": 160, "crop": [-14, 0, 587, 252]}, {"k": "bar", "rows": [{"parts": [[3, "3 cm"]], "lab": "A"}, {"parts": [[3, "3 cm", "g"], [3, "?", "w"]], "lab": "B", "top": "6 cm"}]}]],
+    ["Two 3s make 6. The length is × 2. Widths: how many 2s make 4?", [{"k": "own", "marks": [["ring", -6.0, 132.2, 108, 49], ["ring", 246.0, 98.19999999999999, 108, 49]], "h": 160, "crop": [-14, 0, 587, 252]}, {"k": "bar", "rows": [{"parts": [[2, "2 cm"]], "lab": "A"}, {"parts": [[2, "2 cm", "g"], [2, "?", "w"]], "lab": "B", "top": "4 cm"}]}]],
+    ["Now compare the 2 sides. Is it the same × for both?", [{"k": "own", "marks": [], "h": 160, "crop": [-14, 0, 587, 252]}, {"k": "eq", "rows": [["3 × 2 = 6", "length"], ["2 × ? = 4", "width"]]}]],
+    ["So circle similar or not similar. Write the scale factor.", [{"k": "own", "marks": [], "h": 160, "crop": [-14, 0, 587, 252]}, {"k": "cards", "items": ["similar", "not similar", "scale factor: ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: x, the slant side of B.",
+  "steps": [
+   "Match the sides we know: 8 ÷ 4 = 2.",
+   "Check: 6 ÷ 3 = 2. The scale factor is 2.",
+   "x matches the 5 cm side.",
+   "So 5 × 2 = 10. x = 10 cm."
+  ],
+  "why": "In similar shapes every side is multiplied by the same number.",
+  "say": [
+   "4 times 2 is 8.",
+   "The scale factor is 2.",
+   "5 times 2 is 10."
+  ],
+  "answer": "x = 10 cm.",
+  "pic": {
+   "fp": "17ikisr",
+   "make": [
+    ["Cut out triangle A: sides 4 cm, 3 cm and 5 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [0, 3]], "sides": ["4 cm", "5 cm", "3 cm"], "right": [0], "t": "A"}]}],
+    ["Cut out more triangles the same as A. Can they cover triangle B?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [0, 3]], "sides": ["4 cm", "5 cm", "3 cm"], "right": [0], "t": "A"}, {"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "x", "6 cm"], "right": [0], "t": "B", "c": "y"}]}],
+    ["4 of them cover B. How many slant sides of A fit along side x?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [0, 3]], "sides": ["4 cm", "5 cm", "3 cm"], "right": [0], "t": "A"}, {"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "x", "6 cm"], "right": [0], "t": "B", "c": "y", "cut": [[4, 0, 4, 3], [0, 3, 4, 3], [0, 3, 4, 0]]}]}]
+   ],
+   "see": [
+    ["Look at A and B. They are similar. Side x is not known.", {"k": "own", "marks": [["ring", 592, 40, 56, 46]]}],
+    ["First match a pair we know: 4 cm and 8 cm. 4 × ? = 8", [{"k": "own", "marks": [["ring", 135, 176, 124, 50], ["ring", 535, 176, 124, 50]], "h": 160}, {"k": "eq", "rows": ["4 × ? = 8"]}]],
+    ["4 × 2 = 8. The scale factor is 2. Test the other pair: 3 × 2 = ?", [{"k": "own", "marks": [["ring", 3, 106, 124, 50], ["ring", 351, 66, 124, 50]], "h": 160}, {"k": "eq", "rows": ["4 × 2 = 8", "3 × 2 = ?"]}]],
+    ["3 × 2 = 6. It works. Now match 5 cm with x.", [{"k": "own", "marks": [["ring", 171, 57, 124, 50], ["ring", 592, 40, 56, 46]], "h": 160}, {"k": "eq", "rows": ["4 × 2 = 8", "3 × 2 = 6", "5 × 2 = x"], "size": 28}]],
+    ["So multiply 5 cm by the scale factor. Write x.", [{"k": "own", "marks": [["ring", 171, 57, 124, 50], ["ring", 592, 40, 56, 46]], "h": 160}, {"k": "bar", "rows": [{"parts": [[5, "5 cm"]], "lab": "A"}, {"parts": [[5, "5 cm", "g"], [5, "5 cm", "g"]], "lab": "B", "top": "x = ? cm"}]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which rectangle is similar to A?",
+  "steps": [
+   "A is 2 by 1. B is 4 by 2. C is 4 by 3.",
+   "A to B: 2 × 2 = 4 for the length.",
+   "A to B: 1 × 2 = 2 for the width. The same.",
+   "A to C: 2 × 2 = 4 for the length.",
+   "A to C: 1 × 3 = 3 for the width. Not the same.",
+   "So circle B. Both sides of A are × 2."
+  ],
+  "why": "Shapes are similar when both sides are multiplied by the same number.",
+  "say": [
+   "Count both sides.",
+   "Both sides times 2.",
+   "C is not the same."
+  ],
+  "answer": "B is similar to A.",
+  "pic": {
+   "fp": "im3cvo",
+   "make": [
+    ["Build A with square tiles: 1 row of 2.", {"k": "arr", "r": 1, "c": 2, "as": "sq", "top": "2", "side": "1"}],
+    ["Build B: 2 rows of 4. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2", "cuts": [2], "rcuts": [1]}],
+    ["Build C: 3 rows of 4. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3", "cuts": [2], "rcuts": [1, 2]}]
+   ],
+   "see": [
+    ["Look at A. Count the squares along the bottom and down the side.", {"k": "own", "marks": [["t", 64.0, 110, "? ", "r", 22], ["t", 20, 79.0, "? ", "r", 22]]}],
+    ["A is 2 by 1. Now count B and C.", {"k": "own", "marks": [["t", 64.0, 110, "2", "r", 22], ["t", 20, 79.0, "1", "r", 22], ["t", 214.0, 140, "? ", "r", 22], ["t", 140, 94.0, "? ", "r", 22], ["t", 394.0, 170, "? ", "r", 22], ["t", 320, 109.0, "? ", "r", 22]]}],
+    ["B is 4 by 2. C is 4 by 3.", {"k": "own", "marks": [["t", 64.0, 110, "2", "r", 22], ["t", 20, 79.0, "1", "r", 22], ["t", 214.0, 140, "4", "r", 22], ["t", 140, 94.0, "2", "r", 22], ["t", 394.0, 170, "4", "r", 22], ["t", 320, 109.0, "3", "r", 22]]}],
+    ["Compare A and B. Is it the same × for the length and for the width?", [{"k": "own", "marks": [["t", 64.0, 110, "2", "r", 22], ["t", 20, 79.0, "1", "r", 22], ["t", 214.0, 140, "4", "r", 22], ["t", 140, 94.0, "2", "r", 22], ["t", 394.0, 170, "4", "r", 22], ["t", 320, 109.0, "3", "r", 22]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4", "length"], ["1 × ? = 2", "width"]]}]],
+    ["Compare A and C. Is it the same × for the length and for the width?", [{"k": "own", "marks": [["t", 64.0, 110, "2", "r", 22], ["t", 20, 79.0, "1", "r", 22], ["t", 214.0, 140, "4", "r", 22], ["t", 140, 94.0, "2", "r", 22], ["t", 394.0, 170, "4", "r", 22], ["t", 320, 109.0, "3", "r", 22]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4", "length"], ["1 × ? = 3", "width"]]}]],
+    ["So circle the rectangle with the same × for both sides.", {"k": "own", "marks": [["t", 64.0, 110, "2", "r", 22], ["t", 20, 79.0, "1", "r", 22], ["t", 214.0, 140, "4", "r", 22], ["t", 140, 94.0, "2", "r", 22], ["t", 394.0, 170, "4", "r", 22], ["t", 320, 109.0, "3", "r", 22]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is it true that A and B cannot be similar?",
+  "steps": [
+   "A is 3 by 2. B is 6 by 4 when we turn it.",
+   "Long sides: 3 × 2 = 6.",
+   "Short sides: 2 × 2 = 4.",
+   "So both sides are × 2. A and B are similar. Circle False."
+  ],
+  "why": "Turning a shape does not change its sides. Both sides are multiplied by the same number.",
+  "say": [
+   "Match long with long.",
+   "Both sides times 2.",
+   "Turning keeps the shape."
+  ],
+  "answer": "False. A and B are similar: both sides are × 2.",
+  "pic": {
+   "fp": "1rqhvjo",
+   "make": [
+    ["Build A with square tiles: 2 rows of 3.", {"k": "arr", "r": 2, "c": 3, "as": "sq", "top": "3", "side": "2"}],
+    ["Build B with tiles: 6 rows of 4.", {"k": "arr", "r": 6, "c": 4, "as": "sq", "top": "4", "side": "6"}],
+    ["Turn B on its side. No tile moves away. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4", "cuts": [3], "rcuts": [2]}]
+   ],
+   "see": [
+    ["Look at A and B. Count the squares along each side.", {"k": "own", "marks": [["t", 69.0, 97, "? ", "r", 22], ["t", 17, 56.0, "? ", "r", 22], ["t", 212.0, 201, "? ", "r", 22], ["t", 147, 108.0, "? ", "r", 22]]}],
+    ["A is 3 by 2. B is 4 by 6. Find the long side of each shape.", {"k": "own", "marks": [["t", 69.0, 97, "3", "r", 20], ["t", 17, 56.0, "2", "r", 20], ["t", 212.0, 201, "4", "r", 20], ["t", 147, 108.0, "6", "r", 20], ["line", 30, 30, 108, 30, "r"], ["line", 264, 30, 264, 186, "r"]]}],
+    ["Turn B. The long side lies flat now. Did the lengths change?", [{"k": "own", "marks": [["t", 69.0, 97, "3", "r", 20], ["t", 17, 56.0, "2", "r", 20], ["t", 212.0, 201, "4", "r", 20], ["t", 147, 108.0, "6", "r", 20]], "h": 170}, {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "sides": ["3", "", "", "2"], "grid": true, "t": "A"}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["6", "", "", "4"], "grid": true, "t": "B turned", "c": "y"}]}]],
+    ["Match long with long and short with short. Is it the same × ?", [{"k": "own", "marks": [["t", 69.0, 97, "3", "r", 20], ["t", 17, 56.0, "2", "r", 20], ["t", 212.0, 201, "4", "r", 20], ["t", 147, 108.0, "6", "r", 20]], "h": 170}, {"k": "eq", "rows": [["3 × ? = 6", "long sides"], ["2 × ? = 4", "short sides"]]}]],
+    ["So circle True or False for Ebtisam's words.", [{"k": "own", "marks": [["t", 69.0, 97, "3", "r", 20], ["t", 17, 56.0, "2", "r", 20], ["t", 212.0, 201, "4", "r", 20], ["t", 147, 108.0, "6", "r", 20]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: are A and B similar?",
+  "steps": [
+   "Match the widths: 2 × 2 = 4. The width is × 2.",
+   "Test the length: 4 × 2 = 8.",
+   "B is 6 cm long, not 8 cm.",
+   "So the × is not the same. Circle No."
+  ],
+  "why": "2 cm was added to each side. Similar shapes need the same × for every side.",
+  "say": [
+   "The width is times 2.",
+   "4 times 2 is 8, not 6.",
+   "They are not similar."
+  ],
+  "answer": "No. The width is × 2, but 4 × 2 = 8, not 6.",
+  "pic": {
+   "fp": "1ioyw84",
+   "make": [
+    ["Build A with square tiles: 2 rows of 4.", {"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4 cm", "side": "2 cm"}],
+    ["Build B with tiles: 4 rows of 6.", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}],
+    ["Lay A on B. How many times does A fit down the side? Along the top?", {"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm", "cuts": [4], "rcuts": [2]}]
+   ],
+   "see": [
+    ["Look at A and B. A is 4 cm by 2 cm. B is 6 cm by 4 cm.", {"k": "own", "marks": []}],
+    ["Match the widths, 2 cm and 4 cm. 2 × ? = 4", [{"k": "own", "marks": [["ring", -6.0, 132.2, 108, 49], ["ring", 280.0, 98.19999999999999, 108, 49]], "h": 160, "crop": [-14, 0, 621, 252]}, {"k": "bar", "rows": [{"parts": [[2, "2 cm"]], "lab": "A"}, {"parts": [[2, "2 cm", "g"], [2, "?", "w"]], "lab": "B", "top": "4 cm"}]}]],
+    ["2 × 2 = 4. The width is × 2. Now test the length: 4 × 2 = ?", [{"k": "own", "marks": [["ring", 119.6, 75.4, 108, 49], ["ring", 439.2, 7.399999999999999, 108, 49]], "h": 160, "crop": [-14, 0, 621, 252]}, {"k": "eq", "rows": ["4 × 2 = ?"]}]],
+    ["4 × 2 = 8. Look at the real length of B. Is it 8 cm?", [{"k": "own", "marks": [["ring", 119.6, 75.4, 108, 49], ["ring", 439.2, 7.399999999999999, 108, 49]], "h": 160, "crop": [-14, 0, 621, 252]}, {"k": "bar", "rows": [{"parts": [[4, "4 cm"]], "lab": "A"}, {"parts": [[6, "6 cm", "g"]], "lab": "B"}, {"parts": [[4, "4 cm"], [4, "4 cm"]], "lab": "4 × 2", "top": "8 cm"}]}]],
+    ["So circle Yes or No. Is the × the same for both sides?", [{"k": "own", "marks": [], "h": 160, "crop": [-14, 0, 621, 252]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the scale factor from A to B.",
+  "steps": [
+   "Match the lengths, 4 cm and 8 cm.",
+   "Match the widths, 1 cm and 2 cm.",
+   "Find the number that works for both: 4 × ? = 8 and 1 × ? = 2.",
+   "So 8 ÷ 4 = 2 and 2 ÷ 1 = 2. The scale factor is 2."
+  ],
+  "why": "The scale factor is the number that multiplies every side.",
+  "say": [
+   "4 times 2 is 8.",
+   "1 times 2 is 2.",
+   "The scale factor is 2."
+  ],
+  "answer": "The scale factor is 2.",
+  "pic": {
+   "fp": "1847k02",
+   "make": [
+    ["Build A with square tiles: 1 row of 4.", {"k": "arr", "r": 1, "c": 4, "as": "sq", "top": "4 cm", "side": "1 cm"}],
+    ["Build B with tiles: 2 rows of 8.", {"k": "arr", "r": 2, "c": 8, "as": "sq", "top": "8 cm", "side": "2 cm"}],
+    ["Lay A on B again and again. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 8, "as": "sq", "top": "8 cm", "side": "2 cm", "cuts": [4], "rcuts": [1]}]
+   ],
+   "see": [
+    ["Look at A and B. They are similar. A is 4 cm by 1 cm. B is 8 cm by 2 cm.", {"k": "own", "marks": []}],
+    ["Match the lengths, 4 cm and 8 cm. How many 4s make 8?", [{"k": "own", "marks": [["ring", 119.6, 41.400000000000006, 108, 49], ["ring", 473.20000000000005, 7.399999999999999, 108, 49]], "h": 150, "crop": [-14, 0, 689, 184]}, {"k": "bar", "rows": [{"parts": [[4, "4 cm"]], "lab": "A"}, {"parts": [[4, "4 cm", "g"], [4, "?", "w"]], "lab": "B", "top": "8 cm"}]}]],
+    ["Match the widths, 1 cm and 2 cm. How many 1s make 2?", [{"k": "own", "marks": [["ring", -6.0, 81.2, 108, 49], ["ring", 280.0, 64.2, 108, 49]], "h": 150, "crop": [-14, 0, 689, 184]}, {"k": "bar", "rows": [{"parts": [[1, "1 cm"]], "lab": "A"}, {"parts": [[1, "1 cm", "g"], [1, "?", "w"]], "lab": "B", "top": "2 cm"}]}]],
+    ["So find the same number for both boxes. Write the scale factor.", [{"k": "own", "marks": [], "h": 150, "crop": [-14, 0, 689, 184]}, {"k": "eq", "rows": [["4 × ? = 8", "length"], ["1 × ? = 2", "width"]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: are A and B similar?",
+  "steps": [
+   "Match the lengths: 9 ÷ 3 = 3.",
+   "Match the widths: 3 ÷ 1 = 3.",
+   "Both sides use the same number.",
+   "So A and B are similar."
+  ],
+  "why": "Every side of A is × 3. The shape stays the same.",
+  "say": [
+   "3 times 3 is 9.",
+   "1 times 3 is 3.",
+   "The same: similar."
+  ],
+  "answer": "A and B are similar. Every side is × 3.",
+  "pic": {
+   "fp": "11tlvcv",
+   "make": [
+    ["Build A with square tiles: 1 row of 3.", {"k": "arr", "r": 1, "c": 3, "as": "sq", "top": "3 cm", "side": "1 cm"}],
+    ["Build B with tiles: 3 rows of 9.", {"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}],
+    ["Lay A on B again and again. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm", "cuts": [3, 6], "rcuts": [1, 2]}]
+   ],
+   "see": [
+    ["Look at A and B. A is 3 cm by 1 cm. B is 9 cm by 3 cm.", {"k": "own", "marks": []}],
+    ["Match the lengths, 3 cm and 9 cm. How many 3s make 9?", [{"k": "own", "marks": [["ring", 90.6, 59.400000000000006, 108, 49], ["ring", 407.8, 7.399999999999999, 108, 49]], "h": 150, "crop": [-14, 0, 605, 194]}, {"k": "bar", "rows": [{"parts": [[3, "3 cm"]], "lab": "A"}, {"parts": [[3, "3 cm", "g"], [6, "?", "w"]], "lab": "B", "top": "9 cm"}]}]],
+    ["Three 3s make 9. The length is × 3. Widths: how many 1s make 3?", [{"k": "own", "marks": [["ring", -6.0, 95.19999999999999, 108, 49], ["ring", 233.5, 69.2, 108, 49]], "h": 150, "crop": [-14, 0, 605, 194]}, {"k": "bar", "rows": [{"parts": [[1, "1 cm"]], "lab": "A"}, {"parts": [[1, "1 cm", "g"], [2, "?", "w"]], "lab": "B", "top": "3 cm"}]}]],
+    ["Compare the 2 sides. Is it the same × for both?", [{"k": "own", "marks": [], "h": 150, "crop": [-14, 0, 605, 194]}, {"k": "eq", "rows": [["3 × 3 = 9", "length"], ["1 × ? = 3", "width"]]}]],
+    ["So circle similar or not similar.", [{"k": "own", "marks": [], "h": 150, "crop": [-14, 0, 605, 194]}, {"k": "cards", "items": ["similar", "not similar"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: are A and B similar?",
+  "steps": [
+   "Match the lengths: 10 ÷ 5 = 2. The length is × 2.",
+   "Test the width: 2 × 2 = 4.",
+   "B is 3 cm wide, not 4 cm.",
+   "So A and B are not similar."
+  ],
+  "why": "Similar shapes need the same × for every side. Here the length is × 2 and the width is not.",
+  "say": [
+   "5 times 2 is 10.",
+   "2 times 2 is 4, not 3.",
+   "They are not similar."
+  ],
+  "answer": "A and B are not similar.",
+  "pic": {
+   "fp": "11tlvcv",
+   "make": [
+    ["Build A with square tiles: 2 rows of 5.", {"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5 cm", "side": "2 cm"}],
+    ["Build B with tiles: 3 rows of 10.", {"k": "arr", "r": 3, "c": 10, "as": "sq", "top": "10 cm", "side": "3 cm"}],
+    ["Lay A on B. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 3, "c": 10, "as": "sq", "top": "10 cm", "side": "3 cm", "cuts": [5], "rcuts": [2]}]
+   ],
+   "see": [
+    ["Look at A and B. A is 5 cm by 2 cm. B is 10 cm by 3 cm.", {"k": "own", "marks": []}],
+    ["Match the lengths, 5 cm and 10 cm. How many 5s make 10?", [{"k": "own", "marks": [["ring", 111.6, 31.400000000000006, 108, 49], ["ring", 427.2, 7.399999999999999, 136, 49]], "h": 150, "crop": [-14, 0, 641, 188]}, {"k": "bar", "rows": [{"parts": [[5, "5 cm"]], "lab": "A"}, {"parts": [[5, "5 cm", "g"], [5, "?", "w"]], "lab": "B", "top": "10 cm"}]}]],
+    ["Two 5s make 10. The length is × 2. Now test the width: 2 × 2 = ?", [{"k": "own", "marks": [["ring", -6.0, 78.2, 108, 49], ["ring", 264.0, 66.2, 108, 49]], "h": 150, "crop": [-14, 0, 641, 188]}, {"k": "eq", "rows": ["2 × 2 = ?"]}]],
+    ["2 × 2 = 4. Look at the real width of B. Is it 4 cm?", [{"k": "own", "marks": [["ring", -6.0, 78.2, 108, 49], ["ring", 264.0, 66.2, 108, 49]], "h": 150, "crop": [-14, 0, 641, 188]}, {"k": "bar", "rows": [{"parts": [[2, "2 cm"]], "lab": "A"}, {"parts": [[3, "3 cm", "g"]], "lab": "B"}, {"parts": [[2, "2 cm"], [2, "2 cm"]], "lab": "2 × 2", "top": "4 cm"}]}]],
+    ["So circle similar or not similar.", [{"k": "own", "marks": [], "h": 150, "crop": [-14, 0, 641, 188]}, {"k": "cards", "items": ["similar", "not similar"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: y and z, two sides of B.",
+  "steps": [
+   "Match the sides we know: 6 ÷ 3 = 2. B is smaller: ÷ 2.",
+   "y matches the 8 cm side.",
+   "z matches the 10 cm side.",
+   "y: 8 ÷ 2 = 4. y = 4 cm.",
+   "So z: 10 ÷ 2 = 5. y = 4 cm and z = 5 cm."
+  ],
+  "why": "In similar shapes every side changes by the same number. From A to B, every side is ÷ 2.",
+  "say": [
+   "6 divided by 2 is 3.",
+   "Half of 8 is 4.",
+   "Half of 10 is 5."
+  ],
+  "answer": "y = 4 cm and z = 5 cm.",
+  "pic": {
+   "fp": "pajg12",
+   "make": [
+    ["Cut out triangle A: sides 8 cm, 6 cm and 10 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A"}]}],
+    ["Fold the 6 cm side in half. Each half is 3 cm, the same as B.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "3 cm + 3 cm"], "right": [0], "t": "A", "cut": [[0, 3, 4, 3]]}, {"p": [[0, 0], [4, 0], [0, 3]], "sides": ["y", "z", "3 cm"], "right": [0], "t": "B", "c": "y"}]}],
+    ["Fold the 8 cm side and the 10 cm side in half too. Where are y and z?", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "cut": [[0, 3, 4, 3], [4, 0, 4, 3]]}, {"p": [[0, 0], [4, 0], [0, 3]], "sides": ["y", "z", "3 cm"], "right": [0], "t": "B", "c": "y"}]}]
+   ],
+   "see": [
+    ["Look at A and B. They are similar. B is smaller. y and z are not known.", {"k": "own", "marks": [["ring", 562, 172, 56, 50], ["ring", 585, 70, 56, 50]]}],
+    ["Match a pair we know: 6 cm and 3 cm. 6 ÷ ? = 3", [{"k": "own", "marks": [["ring", 3, 68, 124, 50], ["ring", 404, 101, 124, 50]], "h": 160}, {"k": "eq", "rows": ["6 ÷ ? = 3"]}]],
+    ["6 ÷ 2 = 3. Every side of B is half of its side in A.", [{"k": "own", "marks": [["ring", 3, 68, 124, 50], ["ring", 404, 101, 124, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[6, "6 cm"]], "lab": "A"}, {"parts": [[3, "3 cm", "g"]], "lab": "B"}]}]],
+    ["y matches 8 cm. Half of 8 cm is y.", [{"k": "own", "marks": [["ring", 171, 165, 124, 50], ["ring", 562, 172, 56, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[8, "8 cm"]], "lab": "A"}, {"parts": [[4, "y = ?", "g"]], "lab": "B"}]}]],
+    ["z matches 10 cm. Half of 10 cm is z.", [{"k": "own", "marks": [["ring", 202, 13, 144, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[10, "10 cm"]], "lab": "A"}, {"parts": [[5, "z = ?", "g"]], "lab": "B"}]}]],
+    ["So divide 8 and 10 by the same number. Write y and z.", [{"k": "own", "marks": [["ring", 562, 172, 56, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "eq", "rows": ["8 ÷ 2 = y", "10 ÷ 2 = z"]}]]
    ]
   }
  }

@@ -138,7 +138,7 @@
   "steps": [
    "Read the number: 8.",
    "1 less is the number just before.",
-   "Count back 1: 8, 7.",
+   "Count back 1 from 8.",
    "So 1 less than 8 is 7."
   ],
   "why": "7 comes just before 8.",
@@ -147,7 +147,20 @@
    "1 less than 8 is 7."
   ],
   "answer": "1 less than 8 is 7.",
-  "note": "Card text shows only 'Complete the table'; the number 8 comes from the guide."
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Make a train of 8 cubes.", {"k": "bar", "rows": [{"lab": "8", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Take 1 cube off. This is 1 less.", {"k": "bar", "rows": [{"lab": "8", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b", "x"]]}]}],
+    ["Count the cubes that are left: 1, 2 ...", {"k": "bar", "rows": [{"lab": "8", "parts": [[1, "", "b"], [1, "", "b"], [5, "?", "w", "d"], [1, "", "b", "x"]]}]}]
+   ],
+   "see": [
+    ["Point to 8 in the table.", {"k": "own", "marks": [["ring", 156, 46, 146, 50]]}],
+    ["1 more is the next number. 1 more than 8 is 9.", [{"k": "own", "h": 120, "marks": [["ring", 156, 46, 146, 50], ["ring", 306, 46, 146, 50]]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "ask": [7], "pts": [[8]], "jumps": [[8, 9, "1 more"]], "lab": 1}]],
+    ["1 less is the number before. Jump back 1.", [{"k": "own", "h": 120, "marks": [["ring", 156, 46, 146, 50], ["ring", 6, 46, 146, 50]]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "ask": [7], "pts": [[8]], "jumps": [[8, 7, "1 less"]], "lab": 1}]],
+    ["So write the number in the 1 less box.", {"k": "own", "marks": [["ring", 6, 46, 146, 50]]}]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We decide: is 1 less than 6 equal to 7?",
@@ -274,8 +287,9 @@
  "youdo-6": {
   "goal": "We find: 1 less than each number in the table.",
   "steps": [
-   "Read 6. Count back 1: 6, 5.",
-   "Read 2. Count back 1: 2, 1.",
+   "1 less is the number just before.",
+   "Read 6. Count back 1.",
+   "Read 2. Count back 1.",
    "So 1 less than 6 is 5. 1 less than 2 is 1."
   ],
   "why": "5 comes just before 6, and 1 comes just before 2.",
@@ -285,7 +299,20 @@
    "1 less than 2 is 1."
   ],
   "answer": "1 less than 6 is 5, and 1 less than 2 is 1.",
-  "note": "Card text shows only 'Complete the table'; the numbers 6 and 2 come from the guide."
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Make a train of 6. Take 1 cube off.", {"k": "bar", "rows": [{"lab": "6", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b", "x"]]}]}],
+    ["Make a train of 2. Take 1 cube off.", {"k": "bar", "rows": [{"lab": "6", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b", "x"]]}, {"lab": "2", "parts": [[1, "", "b"], [1, "", "b", "x"]]}]}],
+    ["Count what is left in each train.", {"k": "bar", "rows": [{"lab": "6", "parts": [[1, "", "b"], [1, "", "b"], [3, "?", "w", "d"], [1, "", "b", "x"]]}, {"lab": "2", "parts": [[1, "?", "w", "d"], [1, "", "b", "x"]]}]}]
+   ],
+   "see": [
+    ["Point to 6 and 2 in the table.", {"k": "own", "marks": [["ring", 156, 46, 146, 50], ["ring", 156, 100, 146, 50]]}],
+    ["Start at 6. Jump back 1.", [{"k": "own", "h": 150, "marks": [["ring", 156, 46, 146, 50]]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "ask": [1, 5], "pts": [[6]], "jumps": [[6, 5, "1 less"]], "lab": 1}]],
+    ["Start at 2. Jump back 1.", [{"k": "own", "h": 150, "marks": [["ring", 156, 100, 146, 50]]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "ask": [1, 5], "pts": [[2]], "jumps": [[2, 1, "1 less"]], "lab": 1}]],
+    ["So write both numbers in the 1 less boxes.", {"k": "own", "marks": [["ring", 6, 46, 146, 50], ["ring", 6, 100, 146, 50]]}]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We decide: is 1 less than 1 equal to 0?",
@@ -319,10 +346,10 @@
  "youdo-9": {
   "goal": "We find: the missing numbers, 1 less each time.",
   "steps": [
-   "Say 10, 9. 1 less than 9 is 8.",
-   "Say 7. 1 less than 7 is 6.",
-   "1 less than 6 is 5.",
-   "So the numbers are 8, 6, 5."
+   "Each number is 1 less than the number before it.",
+   "Say 10, 9. Count back 1 from 9.",
+   "Say 7. Count back 1, then 1 again.",
+   "So the missing numbers are 8, 6, 5."
   ],
   "why": "Each number is 1 less: 10, 9, 8, 7, 6, 5.",
   "say": [
@@ -330,7 +357,20 @@
    "10, 9, 8, 7, 6, 5."
   ],
   "answer": "The missing numbers are 8, 6 and 5.",
-  "note": "Card text shows only the instruction; the row 10, 9, _, 7, _, _ is read from the guide."
+  "pic": {
+   "fp": "1saoji",
+   "make": [
+    ["Make a train of 10 and a train of 9.", {"k": "bar", "rows": [{"lab": "10", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "9", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Make 9 again. Take 1 cube off.", {"k": "bar", "rows": [{"lab": "10", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "9", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "?", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b", "x"]]}]}],
+    ["Keep going. Take 1 off each time. Count each train.", {"k": "bar", "rows": [{"lab": "10", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "9", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "", "parts": [[8, "?", "w", "d"]]}, {"lab": "7", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "", "parts": [[6, "?", "w", "d"]]}, {"lab": "", "parts": [[5, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Point to 10, then 9. Each box is 1 less.", {"k": "own", "marks": [["ring", 6, 6, 70, 64], ["ring", 80, 6, 70, 64]]}],
+    ["Start at 9. Jump back 1.", {"k": "own", "crop": [0, -50, 452, 128], "marks": [["fill", 155, 7, 68, 62, "w"], ["t", 189.0, 38.0, "?", "b", 26], ["ring", 81, 6, 68, 64], ["path", "M119.0 0 Q152.0 -40 185.0 0 M174.0 -5 L185.0 0 L184.0 -12", "r"], ["t", 152.0, -34, "1 less", "r", 22]]}],
+    ["Start at 7. Jump back 1. Jump back 1 again.", {"k": "own", "crop": [0, -50, 452, 128], "marks": [["fill", 303, 7, 68, 62, "w"], ["t", 337.0, 38.0, "?", "b", 26], ["fill", 377, 7, 68, 62, "w"], ["t", 411.0, 38.0, "?", "b", 26], ["ring", 229, 6, 68, 64], ["path", "M267.0 0 Q300.0 -40 333.0 0 M322.0 -5 L333.0 0 L332.0 -12", "r"], ["t", 300.0, -34, "1 less", "r", 22], ["path", "M341.0 0 Q374.0 -40 407.0 0 M396.0 -5 L407.0 0 L406.0 -12", "r"], ["t", 374.0, -34, "1 less", "r", 22]]}],
+    ["So write the 3 missing numbers.", {"k": "own", "marks": [["ring", 154, 6, 70, 64], ["ring", 302, 6, 70, 64], ["ring", 376, 6, 70, 64]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the number that is 1 less than 3.",
@@ -360,5 +400,71 @@
    "There are 5 apples."
   ],
   "answer": "There are 5 apples."
+ },
+ "warm-2": {
+  "goal": "We find: 1 more than 4.",
+  "steps": [
+   "Find 4 on the track.",
+   "1 more is the next number.",
+   "So 1 more than 4 is 5."
+  ],
+  "why": "5 comes just after 4.",
+  "say": [
+   "1 more is the next number.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 more than 4 is 5.",
+  "pic": {
+   "fp": "qabc4g",
+   "see": [
+    ["Point to 4 on the track.", {"k": "own", "marks": [["ring", 154, 6, 70, 64]]}],
+    ["1 more means add 1. Put 1 more with the 4.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 and 1 more"]]}],
+    ["So step to the next box. Write the number.", {"k": "own", "marks": [["arrow", 206, 38, 250, 38, "r"], ["ring", 228, 6, 70, 64]]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the word for 3.",
+  "steps": [
+   "Read each word out loud.",
+   "Listen for the word that says 3.",
+   "So circle three."
+  ],
+  "why": "A number word says a number in letters.",
+  "say": [
+   "I read each word.",
+   "This word says 3: three."
+  ],
+  "answer": "The word for 3 is three.",
+  "pic": {
+   "fp": "1uocf0",
+   "see": [
+    ["Look at the 3 words. Read each one out loud.", {"k": "own"}],
+    ["Count the counters. Which word says this number?", [{"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["t", "3", "r", 44]]}, {"k": "own"}]],
+    ["So circle the word for 3.", [{"k": "gk", "p": [["t", "3", "r", 44]]}, {"k": "own"}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Say 5, 4. The numbers go back 1 each time.",
+   "Count back 1 from 4.",
+   "So the missing number is 3."
+  ],
+  "why": "1 less than 4 is 3, and 1 less than 3 is 2.",
+  "say": [
+   "5, 4, 3, 2.",
+   "1 less each time."
+  ],
+  "answer": "The missing number is 3.",
+  "pic": {
+   "fp": "3760jk",
+   "see": [
+    ["Point to 5, then 4. Each number is 1 less.", {"k": "own", "marks": [["ring", 6, 6, 58, 56], ["ring", 68, 6, 58, 56]]}],
+    ["Make 4 cubes. Take 1 off. Count what is left.", {"k": "bar", "rows": [{"lab": "5", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "?", "parts": [[1, "", "b"], [2, "?", "w", "d"], [1, "", "b", "x"]]}]}],
+    ["So write the number between 4 and 2.", {"k": "own", "marks": [["ring", 130, 6, 58, 56]]}]
+   ]
+  }
  }
 }

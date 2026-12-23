@@ -187,9 +187,9 @@
  "youdo-3": {
   "goal": "We find: 60 × 5.",
   "steps": [
-   "60 is 6 tens.",
-   "6 tens × 5 = 30 tens.",
-   "30 tens is 300.",
+   "Ones: 0 × 5 = 0.",
+   "60 is 6 tens. 6 × 5 = 30. We have 30 tens.",
+   "Exchange the 30 tens: 10 tens make 1 hundred.",
    "So 60 × 5 = 300."
   ],
   "why": "6 × 5 = 30, so 6 tens × 5 = 30 tens, which is 300.",
@@ -199,7 +199,23 @@
    "30 tens is 300."
   ],
   "answer": "60 × 5 = 300.",
-  "note": "The fact is only in the picture; the guide gives 6 tens × 5 = 30 tens."
+  "pic": {
+   "fp": "jp02vu",
+   "make": [
+    ["Make 60 with ten rods. 60 is 6 tens.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}],
+    ["60 × 5: make 5 groups of 6 tens. How many tens in all? 6 × 5 = ?", {"k": "gk", "p": [["grp", 5, 6, {"k": "box", "lab": "6 tens"}], ["t", "each dot is 1 ten", "n", 22]]}],
+    ["6 × 5 = 30. There are 30 tens.", {"k": "gk", "p": [["grp", 5, 6, {"k": "box", "lab": "6 tens"}], ["t", "30 tens", "b", 28]]}],
+    ["Put 10 tens together. Exchange them for 1 hundred. How many hundreds can you make?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 20}], "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Read the multiplication. The top number is 60. It is 6 tens and 0 ones.", {"k": "own", "marks": [["path", "M106 38H222V100H106Z", "o"]]}],
+    ["Start with the ones. 0 × 5 = ?", {"k": "own", "marks": [["path", "M164 38H222V162H164Z", "o"], ["t", 193, 196, "?", "o", 40]]}],
+    ["0 × 5 = 0. Write 0 in the ones.", {"k": "own", "marks": [["path", "M164 38H222V162H164Z", "o"], ["t", 193, 196, "0", "b", 40]]}],
+    ["Now the tens. 6 tens × 5 = ? tens.", [{"k": "own", "marks": [["path", "M106 38H164V100H106Z", "o"], ["path", "M164 100H222V162H164Z", "o"], ["t", 193, 196, "0", "b", 40]], "h": 210}, {"k": "eq", "rows": ["6 tens × 5 = ? tens"]}]],
+    ["6 × 5 = 30. It is 30 tens.", [{"k": "own", "marks": [["path", "M106 38H164V100H106Z", "o"], ["path", "M164 100H222V162H164Z", "o"], ["t", 193, 196, "0", "b", 40]], "h": 210}, {"k": "eq", "rows": ["6 tens × 5 = 30 tens"]}]],
+    ["So exchange 10 tens for 1 hundred, again and again. Write the hundreds and tens.", [{"k": "own", "marks": [["t", 77, 196, "?", "o", 40], ["t", 135, 196, "?", "o", 40], ["t", 193, 196, "0", "b", 40]], "h": 210}, {"k": "eq", "rows": ["30 tens = ? hundreds"]}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how many meters Sara runs.",
@@ -375,5 +391,28 @@
    "472 + 156 = 628."
   ],
   "answer": "472 + 156 = 628."
+ },
+ "pre-1": {
+  "goal": "We find: the next number when we count in 10s.",
+  "steps": [
+   "40 is 4 tens. 50 is 5 tens.",
+   "Each step is 1 more ten.",
+   "So 50 + 10 = 60. The next number is 60."
+  ],
+  "why": "Counting in 10s adds 1 ten each time.",
+  "say": [
+   "40, 50, 60.",
+   "1 more ten each time."
+  ],
+  "answer": "The next number is 60.",
+  "pic": {
+   "fp": "1acy8gx",
+   "see": [
+    ["Read the numbers: 40, 50. The last box is empty.", {"k": "own", "marks": [["path", "M189 1H279V91H189Z", "o"]]}],
+    ["Make 40 and 50 with ten rods. How many more rods has 50?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 5, 0, {"lab": "50"}], {"gap": 60}]]}]],
+    ["50 has 1 more rod. That is 1 more ten: + 10.", [{"k": "own", "h": 120}, {"k": "line", "lo": 30, "hi": 70, "step": 10, "lab": [30, 40, 50], "jumps": [[40, 50, "+ 10"]]}]],
+    ["So jump 10 more from 50. Write the number where you stop.", [{"k": "own", "marks": [["path", "M189 1H279V91H189Z", "o"]], "h": 120}, {"k": "line", "lo": 30, "hi": 70, "step": 10, "lab": [30, 40, 50], "jumps": [[40, 50, "+ 10"], [50, 60, "+ 10"]], "ask": [60]}]]
+   ]
+  }
  }
 }

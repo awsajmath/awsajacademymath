@@ -261,5 +261,266 @@
    "5 and 7 fit."
   ],
   "answer": "5 and 7 fit."
+ },
+ "ido-0": {
+  "goal": "We find: the greatest group.",
+  "steps": [
+   "Count group A: 2.",
+   "Count group B: 5.",
+   "Count group C: 3.",
+   "So 5 is the most. Circle group B."
+  ],
+  "why": "The greatest group has the most. We count each group to find it.",
+  "say": [
+   "I count each group.",
+   "5 is the most.",
+   "B is the greatest group."
+  ],
+  "answer": "Group B is the greatest group. It has 5.",
+  "pic": {
+   "fp": "95ofh7",
+   "make": [
+    ["Put 1 cube on each picture.", {"k": "own", "marks": [["fill", 52, 44, 38, 46, "w"], ["fill", 54, 54, 34, 34, "r"], ["path", "M54,54 h34 v34 h-34 Z", "r"], ["fill", 112, 44, 38, 46, "w"], ["fill", 114, 54, 34, 34, "r"], ["path", "M114,54 h34 v34 h-34 Z", "r"], ["fill", 260, 17, 38, 46, "w"], ["fill", 262, 27, 34, 34, "b"], ["path", "M262,27 h34 v34 h-34 Z", "b"], ["fill", 320, 17, 38, 46, "w"], ["fill", 322, 27, 34, 34, "b"], ["path", "M322,27 h34 v34 h-34 Z", "b"], ["fill", 380, 17, 38, 46, "w"], ["fill", 382, 27, 34, 34, "b"], ["path", "M382,27 h34 v34 h-34 Z", "b"], ["fill", 260, 77, 38, 46, "w"], ["fill", 262, 87, 34, 34, "b"], ["path", "M262,87 h34 v34 h-34 Z", "b"], ["fill", 320, 77, 38, 46, "w"], ["fill", 322, 87, 34, 34, "b"], ["path", "M322,87 h34 v34 h-34 Z", "b"], ["fill", 498, 46, 38, 46, "w"], ["fill", 500, 56, 34, 34, "g"], ["path", "M500,56 h34 v34 h-34 Z", "g"], ["fill", 558, 46, 38, 46, "w"], ["fill", 560, 56, 34, 34, "g"], ["path", "M560,56 h34 v34 h-34 Z", "g"], ["fill", 618, 46, 38, 46, "w"], ["fill", 620, 56, 34, 34, "g"], ["path", "M620,56 h34 v34 h-34 Z", "g"]]}],
+    ["Make a train with the cubes from group A.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 h200 v140 h-200 Z", "y"]]}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"]]}]],
+    ["Make a train for group B and for group C. Line them up.", [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["fill", 128, 60, 42, 42, "b"], ["path", "M128,60 h42 v42 h-42 Z", "k"], ["fill", 170, 60, 42, 42, "b"], ["path", "M170,60 h42 v42 h-42 Z", "k"], ["fill", 212, 60, 42, 42, "b"], ["path", "M212,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"]]}]],
+    ["Which train is the longest? Point to it.", {"k": "own", "crop": [0, 2, 310, 158], "h": 260, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["fill", 128, 60, 42, 42, "b"], ["path", "M128,60 h42 v42 h-42 Z", "k"], ["fill", 170, 60, 42, 42, "b"], ["path", "M170,60 h42 v42 h-42 Z", "k"], ["fill", 212, 60, 42, 42, "b"], ["path", "M212,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"]]}]
+   ],
+   "see": [
+    ["Count the stars in group A. How many?", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "?", "r", 40], ["path", "M1,1 h200 v140 h-200 Z", "y"]]}],
+    ["A has 2. Count the apples in group B.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "2", "b", 40], ["t", 339, -26, "?", "r", 40], ["t", 71, 73, "1", "k", 24], ["t", 131, 73, "2", "k", 24], ["path", "M239,1 h200 v140 h-200 Z", "y"]]}],
+    ["B has 5. Count the balls in group C.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "2", "b", 40], ["t", 339, -26, "5", "b", 40], ["t", 577, -26, "?", "r", 40], ["t", 279, 46, "1", "k", 24], ["t", 339, 46, "2", "k", 24], ["t", 399, 46, "3", "k", 24], ["t", 279, 106, "4", "k", 24], ["t", 339, 106, "5", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["C has 3.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "2", "b", 40], ["t", 339, -26, "5", "b", 40], ["t", 577, -26, "3", "b", 40], ["t", 517, 75, "1", "k", 24], ["t", 577, 75, "2", "k", 24], ["t", 637, 75, "3", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["Point to 2, 5 and 3. Which number is farthest along?", [{"k": "own", "crop": [-6, -54, 690, 250], "h": 170, "marks": [["t", 101, -26, "2", "b", 40], ["t", 339, -26, "5", "b", 40], ["t", 577, -26, "3", "b", 40]]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "pts": [[2, "A", "r"], [5, "B", "b"], [3, "C", "g"]]}]],
+    ["So circle the greatest group. Greatest means the most.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "2", "b", 40], ["t", 339, -26, "5", "b", 40], ["t", 577, -26, "3", "b", 40]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the greatest group.",
+  "steps": [
+   "Count group A: 3.",
+   "Count group B: 6.",
+   "Count group C: 4.",
+   "So 6 is the most. Circle group B."
+  ],
+  "why": "The greatest group has the most. We count each group to find it.",
+  "say": [
+   "I count each group.",
+   "6 is the most.",
+   "B is the greatest group."
+  ],
+  "answer": "Group B is the greatest group. It has 6.",
+  "pic": {
+   "fp": "a4e8wa",
+   "make": [
+    ["Put 1 cube on each picture.", {"k": "own", "marks": [["fill", 22, 46, 38, 46, "w"], ["fill", 24, 56, 34, 34, "r"], ["path", "M24,56 h34 v34 h-34 Z", "r"], ["fill", 82, 46, 38, 46, "w"], ["fill", 84, 56, 34, 34, "r"], ["path", "M84,56 h34 v34 h-34 Z", "r"], ["fill", 142, 46, 38, 46, "w"], ["fill", 144, 56, 34, 34, "r"], ["path", "M144,56 h34 v34 h-34 Z", "r"], ["fill", 260, 17, 38, 46, "w"], ["fill", 262, 27, 34, 34, "b"], ["path", "M262,27 h34 v34 h-34 Z", "b"], ["fill", 320, 17, 38, 46, "w"], ["fill", 322, 27, 34, 34, "b"], ["path", "M322,27 h34 v34 h-34 Z", "b"], ["fill", 380, 17, 38, 46, "w"], ["fill", 382, 27, 34, 34, "b"], ["path", "M382,27 h34 v34 h-34 Z", "b"], ["fill", 260, 77, 38, 46, "w"], ["fill", 262, 87, 34, 34, "b"], ["path", "M262,87 h34 v34 h-34 Z", "b"], ["fill", 320, 77, 38, 46, "w"], ["fill", 322, 87, 34, 34, "b"], ["path", "M322,87 h34 v34 h-34 Z", "b"], ["fill", 380, 77, 38, 46, "w"], ["fill", 382, 87, 34, 34, "b"], ["path", "M382,87 h34 v34 h-34 Z", "b"], ["fill", 498, 14, 38, 46, "w"], ["fill", 500, 24, 34, 34, "g"], ["path", "M500,24 h34 v34 h-34 Z", "g"], ["fill", 558, 14, 38, 46, "w"], ["fill", 560, 24, 34, 34, "g"], ["path", "M560,24 h34 v34 h-34 Z", "g"], ["fill", 618, 14, 38, 46, "w"], ["fill", 620, 24, 34, 34, "g"], ["path", "M620,24 h34 v34 h-34 Z", "g"], ["fill", 498, 74, 38, 46, "w"], ["fill", 500, 84, 34, 34, "g"], ["path", "M500,84 h34 v34 h-34 Z", "g"]]}],
+    ["Make a train with the cubes from group A.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 h200 v140 h-200 Z", "y"]]}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"]]}]],
+    ["Make a train for group B and for group C. Line them up.", [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["fill", 128, 60, 42, 42, "b"], ["path", "M128,60 h42 v42 h-42 Z", "k"], ["fill", 170, 60, 42, 42, "b"], ["path", "M170,60 h42 v42 h-42 Z", "k"], ["fill", 212, 60, 42, 42, "b"], ["path", "M212,60 h42 v42 h-42 Z", "k"], ["fill", 254, 60, 42, 42, "b"], ["path", "M254,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"]]}]],
+    ["Which train is the longest? Point to it.", {"k": "own", "crop": [0, 2, 310, 158], "h": 260, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["fill", 128, 60, 42, 42, "b"], ["path", "M128,60 h42 v42 h-42 Z", "k"], ["fill", 170, 60, 42, 42, "b"], ["path", "M170,60 h42 v42 h-42 Z", "k"], ["fill", 212, 60, 42, 42, "b"], ["path", "M212,60 h42 v42 h-42 Z", "k"], ["fill", 254, 60, 42, 42, "b"], ["path", "M254,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"]]}]
+   ],
+   "see": [
+    ["Point to A. It has 3. Point to B. It has 6.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "6", "b", 40]]}],
+    ["Count the stars in group C. How many?", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "6", "b", 40], ["t", 577, -26, "?", "r", 40], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["C has 4.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "6", "b", 40], ["t", 577, -26, "4", "b", 40], ["t", 517, 43, "1", "k", 24], ["t", 577, 43, "2", "k", 24], ["t", 637, 43, "3", "k", 24], ["t", 517, 103, "4", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["Point to 3, 6 and 4. Which number is farthest along?", [{"k": "own", "crop": [-6, -54, 690, 250], "h": 170, "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "6", "b", 40], ["t", 577, -26, "4", "b", 40]]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "pts": [[3, "A", "r"], [6, "B", "b"], [4, "C", "g"]]}]],
+    ["So circle the greatest group. Greatest means the most.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "6", "b", 40], ["t", 577, -26, "4", "b", 40]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the smallest group.",
+  "steps": [
+   "Count group A: 4.",
+   "Count group B: 1.",
+   "Count group C: 6.",
+   "So 1 is the fewest. Circle group B."
+  ],
+  "why": "The smallest group has the fewest. We count each group to find it.",
+  "say": [
+   "I count each group.",
+   "1 is the fewest.",
+   "B is the smallest group."
+  ],
+  "answer": "Group B is the smallest group. It has 1.",
+  "pic": {
+   "fp": "1dkxis2",
+   "make": [
+    ["Put 1 cube on each picture.", {"k": "own", "marks": [["fill", 22, 17, 38, 46, "w"], ["fill", 24, 27, 34, 34, "r"], ["path", "M24,27 h34 v34 h-34 Z", "r"], ["fill", 82, 17, 38, 46, "w"], ["fill", 84, 27, 34, 34, "r"], ["path", "M84,27 h34 v34 h-34 Z", "r"], ["fill", 142, 17, 38, 46, "w"], ["fill", 144, 27, 34, 34, "r"], ["path", "M144,27 h34 v34 h-34 Z", "r"], ["fill", 22, 77, 38, 46, "w"], ["fill", 24, 87, 34, 34, "r"], ["path", "M24,87 h34 v34 h-34 Z", "r"], ["fill", 320, 44, 38, 46, "w"], ["fill", 322, 54, 34, 34, "b"], ["path", "M322,54 h34 v34 h-34 Z", "b"], ["fill", 498, 16, 38, 46, "w"], ["fill", 500, 26, 34, 34, "g"], ["path", "M500,26 h34 v34 h-34 Z", "g"], ["fill", 558, 16, 38, 46, "w"], ["fill", 560, 26, 34, 34, "g"], ["path", "M560,26 h34 v34 h-34 Z", "g"], ["fill", 618, 16, 38, 46, "w"], ["fill", 620, 26, 34, 34, "g"], ["path", "M620,26 h34 v34 h-34 Z", "g"], ["fill", 498, 76, 38, 46, "w"], ["fill", 500, 86, 34, 34, "g"], ["path", "M500,86 h34 v34 h-34 Z", "g"], ["fill", 558, 76, 38, 46, "w"], ["fill", 560, 86, 34, 34, "g"], ["path", "M560,86 h34 v34 h-34 Z", "g"], ["fill", 618, 76, 38, 46, "w"], ["fill", 620, 86, 34, 34, "g"], ["path", "M620,86 h34 v34 h-34 Z", "g"]]}],
+    ["Make a train with the cubes from group A.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 h200 v140 h-200 Z", "y"]]}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"]]}]],
+    ["Make a train for group B and for group C. Line them up.", [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"], ["fill", 212, 112, 42, 42, "g"], ["path", "M212,112 h42 v42 h-42 Z", "k"], ["fill", 254, 112, 42, 42, "g"], ["path", "M254,112 h42 v42 h-42 Z", "k"]]}]],
+    ["Which train is the shortest? Point to it.", {"k": "own", "crop": [0, 2, 310, 158], "h": 260, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"], ["fill", 212, 112, 42, 42, "g"], ["path", "M212,112 h42 v42 h-42 Z", "k"], ["fill", 254, 112, 42, 42, "g"], ["path", "M254,112 h42 v42 h-42 Z", "k"]]}]
+   ],
+   "see": [
+    ["Count the apples in group A. How many?", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "?", "r", 40], ["path", "M1,1 h200 v140 h-200 Z", "y"]]}],
+    ["A has 4. Count the stars in group B.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "?", "r", 40], ["t", 41, 46, "1", "k", 24], ["t", 101, 46, "2", "k", 24], ["t", 161, 46, "3", "k", 24], ["t", 41, 106, "4", "k", 24], ["path", "M239,1 h200 v140 h-200 Z", "y"]]}],
+    ["B has 1. Count the balls in group C.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "1", "b", 40], ["t", 577, -26, "?", "r", 40], ["t", 339, 73, "1", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["C has 6.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "1", "b", 40], ["t", 577, -26, "6", "b", 40], ["t", 517, 45, "1", "k", 24], ["t", 577, 45, "2", "k", 24], ["t", 637, 45, "3", "k", 24], ["t", 517, 105, "4", "k", 24], ["t", 577, 105, "5", "k", 24], ["t", 637, 105, "6", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["Point to 4, 1 and 6. Which number comes first?", [{"k": "own", "crop": [-6, -54, 690, 250], "h": 170, "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "1", "b", 40], ["t", 577, -26, "6", "b", 40]]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "pts": [[4, "A", "r"], [1, "B", "b"], [6, "C", "g"]]}]],
+    ["So circle the smallest group. Smallest means the fewest.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "1", "b", 40], ["t", 577, -26, "6", "b", 40]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the greatest group.",
+  "steps": [
+   "Count group A: 3.",
+   "Count group B: 2.",
+   "Count group C: 6.",
+   "So 6 is the most. Circle group C."
+  ],
+  "why": "The greatest group has the most. We count each group to find it.",
+  "say": [
+   "I count each group.",
+   "6 is the most.",
+   "C is the greatest group."
+  ],
+  "answer": "Group C is the greatest group. It has 6.",
+  "pic": {
+   "fp": "95ofh7",
+   "make": [
+    ["Put 1 cube on each picture.", {"k": "own", "marks": [["fill", 22, 46, 38, 46, "w"], ["fill", 24, 56, 34, 34, "r"], ["path", "M24,56 h34 v34 h-34 Z", "r"], ["fill", 82, 46, 38, 46, "w"], ["fill", 84, 56, 34, 34, "r"], ["path", "M84,56 h34 v34 h-34 Z", "r"], ["fill", 142, 46, 38, 46, "w"], ["fill", 144, 56, 34, 34, "r"], ["path", "M144,56 h34 v34 h-34 Z", "r"], ["fill", 290, 47, 38, 46, "w"], ["fill", 292, 57, 34, 34, "b"], ["path", "M292,57 h34 v34 h-34 Z", "b"], ["fill", 350, 47, 38, 46, "w"], ["fill", 352, 57, 34, 34, "b"], ["path", "M352,57 h34 v34 h-34 Z", "b"], ["fill", 498, 14, 38, 46, "w"], ["fill", 500, 24, 34, 34, "g"], ["path", "M500,24 h34 v34 h-34 Z", "g"], ["fill", 558, 14, 38, 46, "w"], ["fill", 560, 24, 34, 34, "g"], ["path", "M560,24 h34 v34 h-34 Z", "g"], ["fill", 618, 14, 38, 46, "w"], ["fill", 620, 24, 34, 34, "g"], ["path", "M620,24 h34 v34 h-34 Z", "g"], ["fill", 498, 74, 38, 46, "w"], ["fill", 500, 84, 34, 34, "g"], ["path", "M500,84 h34 v34 h-34 Z", "g"], ["fill", 558, 74, 38, 46, "w"], ["fill", 560, 84, 34, 34, "g"], ["path", "M560,84 h34 v34 h-34 Z", "g"], ["fill", 618, 74, 38, 46, "w"], ["fill", 620, 84, 34, 34, "g"], ["path", "M620,84 h34 v34 h-34 Z", "g"]]}],
+    ["Make a train with the cubes from group A.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 h200 v140 h-200 Z", "y"]]}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"]]}]],
+    ["Make a train for group B and for group C. Line them up.", [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"], ["fill", 212, 112, 42, 42, "g"], ["path", "M212,112 h42 v42 h-42 Z", "k"], ["fill", 254, 112, 42, 42, "g"], ["path", "M254,112 h42 v42 h-42 Z", "k"]]}]],
+    ["Which train is the longest? Point to it.", {"k": "own", "crop": [0, 2, 310, 158], "h": 260, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"], ["fill", 212, 112, 42, 42, "g"], ["path", "M212,112 h42 v42 h-42 Z", "k"], ["fill", 254, 112, 42, 42, "g"], ["path", "M254,112 h42 v42 h-42 Z", "k"]]}]
+   ],
+   "see": [
+    ["Count the balls in group A. How many?", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "?", "r", 40], ["path", "M1,1 h200 v140 h-200 Z", "y"]]}],
+    ["A has 3. Count the apples in group B.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "?", "r", 40], ["t", 41, 75, "1", "k", 24], ["t", 101, 75, "2", "k", 24], ["t", 161, 75, "3", "k", 24], ["path", "M239,1 h200 v140 h-200 Z", "y"]]}],
+    ["B has 2. Count the stars in group C.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "?", "r", 40], ["t", 309, 76, "1", "k", 24], ["t", 369, 76, "2", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["C has 6.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "6", "b", 40], ["t", 517, 43, "1", "k", 24], ["t", 577, 43, "2", "k", 24], ["t", 637, 43, "3", "k", 24], ["t", 517, 103, "4", "k", 24], ["t", 577, 103, "5", "k", 24], ["t", 637, 103, "6", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["Point to 3, 2 and 6. Which number is farthest along?", [{"k": "own", "crop": [-6, -54, 690, 250], "h": 170, "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "6", "b", 40]]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "pts": [[3, "A", "r"], [2, "B", "b"], [6, "C", "g"]]}]],
+    ["So circle the greatest group. Greatest means the most.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "3", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "6", "b", 40]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the greatest group.",
+  "steps": [
+   "Count group A: 4.",
+   "Count group B: 2.",
+   "Count group C: 5.",
+   "So 5 is the most. Circle group C."
+  ],
+  "why": "The greatest group has the most. We count each group to find it.",
+  "say": [
+   "I count each group.",
+   "5 is the most.",
+   "C is the greatest group."
+  ],
+  "answer": "Group C is the greatest group. It has 5.",
+  "pic": {
+   "fp": "95ofh7",
+   "make": [
+    ["Put 1 cube on each picture.", {"k": "own", "marks": [["fill", 22, 17, 38, 46, "w"], ["fill", 24, 27, 34, 34, "r"], ["path", "M24,27 h34 v34 h-34 Z", "r"], ["fill", 82, 17, 38, 46, "w"], ["fill", 84, 27, 34, 34, "r"], ["path", "M84,27 h34 v34 h-34 Z", "r"], ["fill", 142, 17, 38, 46, "w"], ["fill", 144, 27, 34, 34, "r"], ["path", "M144,27 h34 v34 h-34 Z", "r"], ["fill", 22, 77, 38, 46, "w"], ["fill", 24, 87, 34, 34, "r"], ["path", "M24,87 h34 v34 h-34 Z", "r"], ["fill", 290, 44, 38, 46, "w"], ["fill", 292, 54, 34, 34, "b"], ["path", "M292,54 h34 v34 h-34 Z", "b"], ["fill", 350, 44, 38, 46, "w"], ["fill", 352, 54, 34, 34, "b"], ["path", "M352,54 h34 v34 h-34 Z", "b"], ["fill", 498, 16, 38, 46, "w"], ["fill", 500, 26, 34, 34, "g"], ["path", "M500,26 h34 v34 h-34 Z", "g"], ["fill", 558, 16, 38, 46, "w"], ["fill", 560, 26, 34, 34, "g"], ["path", "M560,26 h34 v34 h-34 Z", "g"], ["fill", 618, 16, 38, 46, "w"], ["fill", 620, 26, 34, 34, "g"], ["path", "M620,26 h34 v34 h-34 Z", "g"], ["fill", 498, 76, 38, 46, "w"], ["fill", 500, 86, 34, 34, "g"], ["path", "M500,86 h34 v34 h-34 Z", "g"], ["fill", 558, 76, 38, 46, "w"], ["fill", 560, 86, 34, 34, "g"], ["path", "M560,86 h34 v34 h-34 Z", "g"]]}],
+    ["Make a train with the cubes from group A.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 h200 v140 h-200 Z", "y"]]}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"]]}]],
+    ["Make a train for group B and for group C. Line them up.", [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"], ["fill", 212, 112, 42, 42, "g"], ["path", "M212,112 h42 v42 h-42 Z", "k"]]}]],
+    ["Which train is the longest? Point to it.", {"k": "own", "crop": [0, 2, 310, 158], "h": 260, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"], ["fill", 86, 112, 42, 42, "g"], ["path", "M86,112 h42 v42 h-42 Z", "k"], ["fill", 128, 112, 42, 42, "g"], ["path", "M128,112 h42 v42 h-42 Z", "k"], ["fill", 170, 112, 42, 42, "g"], ["path", "M170,112 h42 v42 h-42 Z", "k"], ["fill", 212, 112, 42, 42, "g"], ["path", "M212,112 h42 v42 h-42 Z", "k"]]}]
+   ],
+   "see": [
+    ["Count the apples in group A. How many?", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "?", "r", 40], ["path", "M1,1 h200 v140 h-200 Z", "y"]]}],
+    ["A has 4. Count the stars in group B.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "?", "r", 40], ["t", 41, 46, "1", "k", 24], ["t", 101, 46, "2", "k", 24], ["t", 161, 46, "3", "k", 24], ["t", 41, 106, "4", "k", 24], ["path", "M239,1 h200 v140 h-200 Z", "y"]]}],
+    ["B has 2. Count the balls in group C.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "?", "r", 40], ["t", 309, 73, "1", "k", 24], ["t", 369, 73, "2", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["C has 5.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "5", "b", 40], ["t", 517, 45, "1", "k", 24], ["t", 577, 45, "2", "k", 24], ["t", 637, 45, "3", "k", 24], ["t", 517, 105, "4", "k", 24], ["t", 577, 105, "5", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["Point to 4, 2 and 5. Which number is farthest along?", [{"k": "own", "crop": [-6, -54, 690, 250], "h": 170, "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "5", "b", 40]]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "pts": [[4, "A", "r"], [2, "B", "b"], [5, "C", "g"]]}]],
+    ["So circle the greatest group. Greatest means the most.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "4", "b", 40], ["t", 339, -26, "2", "b", 40], ["t", 577, -26, "5", "b", 40]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the greatest group.",
+  "steps": [
+   "Count group A: 6.",
+   "Count group B: 3.",
+   "Count group C: 1.",
+   "So 6 is the most. Circle group A."
+  ],
+  "why": "The greatest group has the most. We count each group to find it.",
+  "say": [
+   "I count each group.",
+   "6 is the most.",
+   "A is the greatest group."
+  ],
+  "answer": "Group A is the greatest group. It has 6.",
+  "pic": {
+   "fp": "95ofh7",
+   "make": [
+    ["Put 1 cube on each picture.", {"k": "own", "marks": [["fill", 22, 16, 38, 46, "w"], ["fill", 24, 26, 34, 34, "r"], ["path", "M24,26 h34 v34 h-34 Z", "r"], ["fill", 82, 16, 38, 46, "w"], ["fill", 84, 26, 34, 34, "r"], ["path", "M84,26 h34 v34 h-34 Z", "r"], ["fill", 142, 16, 38, 46, "w"], ["fill", 144, 26, 34, 34, "r"], ["path", "M144,26 h34 v34 h-34 Z", "r"], ["fill", 22, 76, 38, 46, "w"], ["fill", 24, 86, 34, 34, "r"], ["path", "M24,86 h34 v34 h-34 Z", "r"], ["fill", 82, 76, 38, 46, "w"], ["fill", 84, 86, 34, 34, "r"], ["path", "M84,86 h34 v34 h-34 Z", "r"], ["fill", 142, 76, 38, 46, "w"], ["fill", 144, 86, 34, 34, "r"], ["path", "M144,86 h34 v34 h-34 Z", "r"], ["fill", 260, 47, 38, 46, "w"], ["fill", 262, 57, 34, 34, "b"], ["path", "M262,57 h34 v34 h-34 Z", "b"], ["fill", 320, 47, 38, 46, "w"], ["fill", 322, 57, 34, 34, "b"], ["path", "M322,57 h34 v34 h-34 Z", "b"], ["fill", 380, 47, 38, 46, "w"], ["fill", 382, 57, 34, 34, "b"], ["path", "M382,57 h34 v34 h-34 Z", "b"], ["fill", 558, 44, 38, 46, "w"], ["fill", 560, 54, 34, 34, "g"], ["path", "M560,54 h34 v34 h-34 Z", "g"]]}],
+    ["Make a train with the cubes from group A.", [{"k": "own", "h": 150, "marks": [["path", "M1,1 h200 v140 h-200 Z", "y"]]}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["fill", 212, 8, 42, 42, "r"], ["path", "M212,8 h42 v42 h-42 Z", "k"], ["fill", 254, 8, 42, 42, "r"], ["path", "M254,8 h42 v42 h-42 Z", "k"]]}]],
+    ["Make a train for group B and for group C. Line them up.", [{"k": "own", "h": 150}, {"k": "own", "crop": [0, 2, 310, 158], "h": 190, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["fill", 212, 8, 42, 42, "r"], ["path", "M212,8 h42 v42 h-42 Z", "k"], ["fill", 254, 8, 42, 42, "r"], ["path", "M254,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["fill", 128, 60, 42, 42, "b"], ["path", "M128,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"]]}]],
+    ["Which train is the longest? Point to it.", {"k": "own", "crop": [0, 2, 310, 158], "h": 260, "marks": [["fill", -50, -50, 800, 400, "w"], ["t", 20, 28, "A", "k", 26], ["fill", 44, 8, 42, 42, "r"], ["path", "M44,8 h42 v42 h-42 Z", "k"], ["fill", 86, 8, 42, 42, "r"], ["path", "M86,8 h42 v42 h-42 Z", "k"], ["fill", 128, 8, 42, 42, "r"], ["path", "M128,8 h42 v42 h-42 Z", "k"], ["fill", 170, 8, 42, 42, "r"], ["path", "M170,8 h42 v42 h-42 Z", "k"], ["fill", 212, 8, 42, 42, "r"], ["path", "M212,8 h42 v42 h-42 Z", "k"], ["fill", 254, 8, 42, 42, "r"], ["path", "M254,8 h42 v42 h-42 Z", "k"], ["t", 20, 80, "B", "k", 26], ["fill", 44, 60, 42, 42, "b"], ["path", "M44,60 h42 v42 h-42 Z", "k"], ["fill", 86, 60, 42, 42, "b"], ["path", "M86,60 h42 v42 h-42 Z", "k"], ["fill", 128, 60, 42, 42, "b"], ["path", "M128,60 h42 v42 h-42 Z", "k"], ["t", 20, 132, "C", "k", 26], ["fill", 44, 112, 42, 42, "g"], ["path", "M44,112 h42 v42 h-42 Z", "k"]]}]
+   ],
+   "see": [
+    ["Count the balls in group A. How many?", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "?", "r", 40], ["path", "M1,1 h200 v140 h-200 Z", "y"]]}],
+    ["A has 6. Count the apples in group B.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "6", "b", 40], ["t", 339, -26, "?", "r", 40], ["t", 41, 45, "1", "k", 24], ["t", 101, 45, "2", "k", 24], ["t", 161, 45, "3", "k", 24], ["t", 41, 105, "4", "k", 24], ["t", 101, 105, "5", "k", 24], ["t", 161, 105, "6", "k", 24], ["path", "M239,1 h200 v140 h-200 Z", "y"]]}],
+    ["B has 3. Count the stars in group C.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "6", "b", 40], ["t", 339, -26, "3", "b", 40], ["t", 577, -26, "?", "r", 40], ["t", 279, 76, "1", "k", 24], ["t", 339, 76, "2", "k", 24], ["t", 399, 76, "3", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["C has 1.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "6", "b", 40], ["t", 339, -26, "3", "b", 40], ["t", 577, -26, "1", "b", 40], ["t", 577, 73, "1", "k", 24], ["path", "M477,1 h200 v140 h-200 Z", "y"]]}],
+    ["Point to 6, 3 and 1. Which number is farthest along?", [{"k": "own", "crop": [-6, -54, 690, 250], "h": 170, "marks": [["t", 101, -26, "6", "b", 40], ["t", 339, -26, "3", "b", 40], ["t", 577, -26, "1", "b", 40]]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "pts": [[6, "A", "r"], [3, "B", "b"], [1, "C", "g"]]}]],
+    ["So circle the greatest group. Greatest means the most.", {"k": "own", "crop": [-6, -54, 690, 250], "marks": [["t", 101, -26, "6", "b", 40], ["t", 339, -26, "3", "b", 40], ["t", 577, -26, "1", "b", 40]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: does 9, 4, 1 go from smallest to greatest?",
+  "steps": [
+   "The order must start with the smallest number.",
+   "1 is the smallest, but Luay starts with 9.",
+   "9 is the greatest. It must come last.",
+   "So circle False. Smallest to greatest is 1, 4, 9."
+  ],
+  "why": "Smallest to greatest starts with the smallest number.",
+  "say": [
+   "1 is the smallest.",
+   "9 is the greatest.",
+   "1, 4, 9."
+  ],
+  "answer": "False. 9 is the greatest, not the smallest. Smallest to greatest is 1, 4, 9.",
+  "pic": {
+   "fp": "6kknse",
+   "make": [
+    ["Look at the cards 9, 4, 1. Make a cube train for each.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "9", "n": [9, 1, "", "r"]}, {"lab": "4", "n": [4, 1, "", "b"]}, {"lab": "1", "n": [1, 1, "", "g"]}]}]],
+    ["Smallest to greatest: the first train is the shortest. Which one is shortest?", {"k": "bar", "rows": [{"lab": "9", "n": [9, 1, "", "r"]}, {"lab": "4", "n": [4, 1, "", "b"]}, {"lab": "1", "n": [1, 1, "", "g"]}]}],
+    ["The 1 train is the shortest. Is it first on the cards?", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "bar", "rows": [{"lab": "9", "n": [9, 1, "", "r"]}, {"lab": "4", "n": [4, 1, "", "b"]}, {"lab": "1", "n": [1, 1, "", "g"]}]}]]
+   ],
+   "see": [
+    ["Read the 3 cards. Luay starts with 9.", {"k": "own", "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}],
+    ["Find 9, 4 and 1 on the line. Which is the smallest?", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]]}]],
+    ["1 is the smallest.", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M260,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]], "ring": [1]}]],
+    ["Smallest to greatest starts with the smallest. Look at the first card.", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]], "ring": [1]}]],
+    ["So is Luay right? Circle True or False.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how long the train can be, between 3 and 6 cubes.",
+  "steps": [
+   "The train is longer than 3 cubes.",
+   "The train is shorter than 6 cubes.",
+   "Count from 3 to 6. Say the numbers in between.",
+   "So draw 4 cubes or 5 cubes."
+  ],
+  "why": "Between 3 and 6 means more than 3 and less than 6.",
+  "say": [
+   "More than 3.",
+   "Less than 6.",
+   "4 or 5 cubes."
+  ],
+  "answer": "My train has 4 cubes. (5 cubes is right too.)",
+  "pic": {
+   "fp": "dxktjr",
+   "make": [
+    ["Make a train of 3 cubes. Make a train of 6 cubes.", {"k": "own", "marks": [["fill", 4, 60, 410, 54, "w"]]}],
+    ["Leave a space for your train. Put 3 cubes there first.", {"k": "own", "marks": [["fill", 8, 68, 40, 40, "y"], ["path", "M8,68 h40 v40 h-40 Z", "k"], ["fill", 48, 68, 40, 40, "y"], ["path", "M48,68 h40 v40 h-40 Z", "k"], ["fill", 88, 68, 40, 40, "y"], ["path", "M88,68 h40 v40 h-40 Z", "k"]]}],
+    ["3 cubes is the same as the 3 train. Yours must be longer.", {"k": "own", "marks": [["fill", 8, 68, 40, 40, "y"], ["path", "M8,68 h40 v40 h-40 Z", "k"], ["fill", 48, 68, 40, 40, "y"], ["path", "M48,68 h40 v40 h-40 Z", "k"], ["fill", 88, 68, 40, 40, "y"], ["path", "M88,68 h40 v40 h-40 Z", "k"], ["line", 128, 2, 128, 174, "r"]]}],
+    ["Add cubes to your train. Keep it shorter than the 6 train.", {"k": "own", "marks": [["fill", 8, 68, 40, 40, "y"], ["path", "M8,68 h40 v40 h-40 Z", "k"], ["fill", 48, 68, 40, 40, "y"], ["path", "M48,68 h40 v40 h-40 Z", "k"], ["fill", 88, 68, 40, 40, "y"], ["path", "M88,68 h40 v40 h-40 Z", "k"], ["t", 188, 88, "?", "b", 34], ["line", 248, 60, 248, 174, "r"]]}]
+   ],
+   "see": [
+    ["Look at the 3 train and the 6 train.", {"k": "own"}],
+    ["Your train goes here. It is longer than 3.", {"k": "own", "marks": [["path", "M8,68 h400 v40 h-400 Z", "y"], ["line", 128, 2, 128, 116, "r"]]}],
+    ["It is shorter than 6. It ends between the 2 lines.", {"k": "own", "marks": [["line", 128, 2, 128, 174, "r"], ["line", 248, 60, 248, 174, "r"], ["t", 188, 88, "?", "b", 34]]}],
+    ["Say the numbers after 3 and before 6. Pick one.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["3", "?", "?", "6"]]]}]],
+    ["So draw your train in the box. Write how many cubes.", [{"k": "own"}, {"k": "gk", "p": [["eq", "My train has [?] cubes.", 34]]}]]
+   ]
+  },
+  "note": "Two answers are right: 4 cubes or 5 cubes."
  }
 }
