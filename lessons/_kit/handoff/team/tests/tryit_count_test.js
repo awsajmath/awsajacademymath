@@ -7,6 +7,11 @@
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const port = process.argv[2] || 8998, only = process.env.ONLY, [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number);
 const S = {
+  objects: [
+    ['k-measure-capacity', 'warm-0', 'count'],
+    ['k-measure-capacity', 'pre-1', 'count'],
+    ['k-count-objects', 'ido-0', 'count'],
+    ['k-count-objects', 'warm-0', 'count']],
   dice: [
     ['pk-explain-shape-arrangements', 'warm-2', 'sum'],
     ['pk-find-9-and-10', 'warm-0', 'count'],
