@@ -735,6 +735,26 @@
     ];
     return { eq: null, steps };
   }
+  /* a number and halfway (Tim's gap list, 23 Dec: "Is 38 closer to 30 or 40?", "Where does 43 go? left or right of 45", "Which
+     arrow shows 18?"): the ends, halfway, which side the number is on, then where it goes. place: { v, m: 'near' | 'side' | 'put' | 'arrow' } */
+  function placeDemo(S0) {
+    const { v, m } = S0.place, a = S0.a, z = S0.z, h = +((a + z) / 2).toFixed(6), lo = v < h - 1e-9, eq = Math.abs(v - h) < 1e-9, F = x => (+(+x).toFixed(6)).toLocaleString('en-US', { maximumFractionDigits: 6 }).replace('-', '−');
+    if (!(v >= a && v <= z)) return null;
+    const near = lo ? a : z, d = +Math.abs(v - (m === 'near' ? near : h)).toFixed(6), nm = (S, x) => { S.names = Object.assign({}, S.names, { [key(x)]: F(x) }); if (S.hide) delete S.hide[key(x)]; };
+    const quarter = Math.abs(v - near) < (z - a) / 8 ? `very close to ${F(near)}` : Math.abs(v - h) < (z - a) / 8 ? `just ${lo ? 'before' : 'after'} halfway` : `${lo ? 'before' : 'after'} halfway, between ${F(Math.min(h, near))} and ${F(Math.max(h, near))}`;
+    const steps = [
+      { say: `The line goes from ${SP('o', F(a))} to ${SP('o', F(z))}.`, run: S => { S.marks = []; [a, z].forEach(x => { nm(S, x); S.col['v' + key(x)] = C_P[0]; }); } },
+      { say: `Halfway is ${SP('g', F(h))}.`, run: S => { nm(S, h); S.col['v' + key(h)] = C_P[1]; S.marker = h; } },
+      { say: eq ? `${SP('y', F(v))} is halfway.` : m === 'arrow' ? `The arrow is ${SP('g', (lo ? 'before' : 'after') + ' halfway')}.` : `${SP('y', F(v))} is ${lo ? 'less' : 'greater'} than ${F(h)}. It is ${SP('g', (lo ? 'left' : 'right') + ' of halfway')}.`,
+        run: S => { if (m !== 'arrow' && !eq) { nm(S, v); S.col['v' + key(v)] = C_Y; } S.marker = v; } },
+    ];
+    const say = m === 'near' ? (eq ? 'It is the same distance to both ends.' : `${F(v)} is only ${F(d)} from ${F(near)}. It is closer to ${SP('a', F(near))}.`)
+      : m === 'side' ? `So ${F(v)} goes to the ${SP('a', lo ? 'left' : 'right')} of ${F(h)}.`
+      : m === 'arrow' ? `It is ${quarter}. The number is about ${SP('a', F(v))}.` : eq ? `So ${SP('a', F(v))} goes in the middle.` : `It is ${F(d)} ${lo ? 'before' : 'after'} halfway. So ${SP('a', F(v))} goes here: ${quarter}.`;
+    steps.push({ say: say + TK.EQ.end(m === 'near' ? 'The shorter jump shows the closer number.' : 'Halfway helps us find the place.', m === 'near' ? (eq ? `<b>${F(v)}</b> is halfway.` : `<b>${F(v)}</b> is closer to <b>${F(near)}</b>.`) : `Find halfway. Then find <b>${F(v)}</b>.`),
+      run: S => { nm(S, v); S.marker = v; S.col['v' + key(v)] = C_A; if (!eq) { S.jumps = [{ a: m === 'near' ? v : h, b: m === 'near' ? near : v, t: F(d) }]; S.shown = 1; S.col.j0 = C_A; } }, anim: eq ? null : c => hopJ(c, [0]) });
+    return { eq: null, steps };
+  }
   /* ---- the steps. Each step is a whole picture: { J: [{ a, b, t, c }], n: jumps on show, at: the marker, hi: { value: color },
      w: numbers shown that start as "?" } ; what is new since the step before moves (the ball hops along each new jump). */
   const Yy = x => SP('y', x), Aa = x => SP('a', x), Bb = x => `<b>${esc(x)}</b>`;
@@ -963,6 +983,7 @@
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start), F = v => fmtV(S0, v);
+    if (S0.place) return placeDemo(S0);
     if (!(S0.jumps || []).length && /\bround/i.test(P.text || '')) { const rd = roundDemo(S0, P, F); if (rd) return rd; }
     return tell(ctx, P);
   }
@@ -1007,7 +1028,7 @@
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
       return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
-        marks, jumps, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
+        marks, jumps, place: C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },

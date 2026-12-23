@@ -961,21 +961,22 @@
     if (own || !window.AwsajProbParts) return null;
     // no plan at all: the problem read again as small sums (probparts.js)
     const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
-    for (const R of window.AwsajProbParts.rules({ W: tidy(words), X: tidy(picWords(el)), K: tidy(work) })) { const r = fitParts(ctx, null, R); if (r) return r; }
+    for (const R of window.AwsajProbParts.rules({ g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) })) { const r = fitParts(ctx, null, R); if (r) return r; }
     return null;
   }
   // the words with each piece of a picture's writing apart ("238 + 141" "427 + 268", not "238 + 141427 + 268")
   function picWords(el) { const c = el.cloneNode(true); c.querySelectorAll('svg text').forEach(t => t.after(document.createTextNode(' '))); c.querySelectorAll('span, b, i').forEach(t => { if (!t.closest('.sfrac, .fr, .frac, .prompt')) t.after(document.createTextNode(' ')); }); return textOf(c); }
+  const markFr = t => esc(t).replace(/(\d+|\?)\/(\d+)/g, '<span class="sfrac"><span class="fn">$1</span><span class="fd">$2</span></span>');
   function fitParts(ctx, own, L) {
     if (own && L.every(o => planHas(own, o))) return null;      // the tool's own plan has every part already
     const raw = ctx.loaded, nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });
     // the part the set-up was made for: its numbers are changed to each part's own
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
     for (const o of L) {
-      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${esc(o.t)}</div><div class="answer">Answer: ${esc(o.a)}</div>`; o.el = e;
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; o.el = e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [as, raw, { k: ctx.key }].map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) ? x : null; }, null);
+      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c)), as, raw, { k: ctx.key }].map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) ? x : null; }, null);
       if (!r) return null;
       o.c = r.c;
     }

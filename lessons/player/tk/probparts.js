@@ -20,13 +20,21 @@
   // the choices on the page: every sum with no answer after it
   const opts = Q => { const f = t => uniq(all(t, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(' + X + ')(?![\\d/]|[,.]\\d|\\s*[=+−×÷)])').map(m => m[1])); const a = f(Q.W), c = f(Q.X); return c.length > a.length ? c : a; };
   // is x's ones (or tens) part 10 or more (+), or too small (−)?
-  const cross = (x, p) => { const n = nums(x), d = v => Math.floor(v / p) % 10; if (n.length !== 2 || !n.every(Number.isInteger)) return null; return { plus: /\+/.test(x), a: d(n[0]), b: d(n[1]), yes: /\+/.test(x) ? d(n[0]) + d(n[1]) > 9 : d(n[0]) < d(n[1]) }; };
+  const cross = (x, p) => { const n = nums(x), d = v => Math.floor(v / p) % 10; if (n.length !== 2 || !n.every(Number.isInteger)) return null; const add = /\+/.test(x), lo = n.map(v => v % p), k = p > 1 && (add ? lo[0] + lo[1] >= p : lo[0] < lo[1]) ? 1 : 0;   /* the 1 carried or taken by the place before */
+    return { plus: add, a: d(n[0]), b: d(n[1]), yes: add ? d(n[0]) + d(n[1]) + k > 9 : d(n[0]) - k < d(n[1]) }; };
+
+  const CNT = ['tenframe', 'dotcards', 'fingers', 'dice', 'countmat', 'counters', 'objects', 'rekenrek'];
+  // a picture of n things to count
+  const show = (v, fin) => ({ x: String(v), t: 'How many?', n: [], v: [v], a: String(v), lead: 'Count.', fin, set: [{ n: v }, { a: v, op: 'show' }, { tens: Math.floor(v / 10), ones: v % 10 }] });
+  // is a/b the same as c/d? (cut each part if d is a multiple of b, else the two side by side)
+  const eqv = (a, c, n, d) => { const v = a * d / c, ok = a * d === c * n, F = `${a}/${c}`, G = `${n}/${d}`, fin = ok ? `${b('Yes.')} ${G} is equal to ${F}.` : `${b('No.')} ${G} is not equal to ${F}.`;
+    return Number.isInteger(v) ? { x: `${F} = ?/${d}`, t: `${F} = ?/${d}`, n: [a / c], v: [v / d], a: `${v}/${d}`, lead: 'Find the equal fraction.', fin } : { x: `${F}, ${G}`, t: `Compare ${F} and ${G}.`, n: [a / c, n / d], v: [], a: `${F} ${a / c < n / d ? '<' : '>'} ${G}`, lead: '', fin }; };
 
   const RULES = [
     // "Look at the ones. Circle the additions that need an exchange." / "Circle all that cross a 10."
     Q => {
       if (!/exchange|cross a 10/i.test(Q.W) || /missing digit/i.test(Q.W)) return null; const o = opts(Q); if (o.length < 2) return null;
-      const two = /across a 100|2 exchanges/i.test(Q.W);
+      const two = /across a 100|where is the exchange/i.test(Q.W + Q.X);
       return o.map(x => { const c = cross(x, 1), t = cross(x, 10); if (!c) return null;
         const say = c.plus ? `Ones: ${c.a} + ${c.b} = ${b(c.a + c.b)}.` : `Ones: ${c.a} − ${c.b}.`, k = (c.yes ? 1 : 0) + (t && t.yes ? 1 : 0);
         return sum(x, /2 exchanges/i.test(Q.W) ? `${b(k)} ${k === 1 ? 'exchange' : 'exchanges'}.` : two ? (c.yes ? `${say} The exchange is across a ${b(10)}.` : `The exchange is across a ${b(100)}.`) : `${say} ${c.yes ? 'It needs an exchange.' : 'No exchange.'}`); });
@@ -63,11 +71,79 @@
       return nums(m[2]).map(a => { const q = Math.floor(a / d), r = a % d; return Object.assign(sum(`${a} ÷ ${d}`, r ? `${b('No.')} There are ${b(r)} left over.` : `${b('Yes.')} ${a} divides by ${d} exactly.`), r ? { v: [q, r], a: `${q} r ${r}` } : {}); }); },
     // "Write 4/6 = _/12"-like pairs with Yes or No: "× 3 and × 4. No."
     Q => { if (!/equivalent to (\d+\/\d+)/i.test(Q.W)) return null; const m = Q.W.match(/equivalent to (\d+)\/(\d+)\s*\.?(.*)$/i), F = all(m[3], '(\\d+)/(\\d+)'); if (F.length < 2) return null;
-      return F.map(f => { const v = m[1] * f[2] / m[2]; return { x: `${m[1]}/${m[2]} = ?/${f[2]}`, t: `${m[1]}/${m[2]} = ?/${f[2]}`, n: [], v: [v], a: `${v}/${f[2]}`, lead: 'Find the equivalent fraction.', fin: v === +f[1] ? `${b('Yes.')} ${f[1]}/${f[2]} is equal to ${m[1]}/${m[2]}.` : `${b('No.')} ${f[1]}/${f[2]} is not equal to ${m[1]}/${m[2]}.` }; }); },
+      return F.map(f => eqv(+m[1], +m[2], +f[1], +f[2])); },
     // one sum in the words with a lot round it: "Find 16 + 24 + 35 + 12. Find a 10 in the ones."
     Q => { const m = Q.W.match(re('\\b(?:Find|Work out|Add|Subtract|Multiply|Divide)\\b[^.\\d]*(' + X + ')(?![\\d/]|[,.]\\d|\\s*[+−×÷(])')); if (!m) return null; const v = val(m[1]), k = nums(Q.K); return k.length && !k.some(a => same(a, v)) ? null : [sum(m[1])]; },
-    // the key's own sums: "8 × 0 = 0", "10 − 3 = 7 pieces", "8 + 6 + 8 + 6 = 28"
-    Q => { const L = all(Q.K, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(' + X + ')\\s*=\\s*(' + N + ')(?![\\d/]|\\s*[+−×÷])').filter(m => same(val(m[1]), num(m[2]))).map(m => m[1]); return L.length ? uniq(L).map(x => sum(x)) : null; },
+    // the numbers go up by 100: 45,320 · 45,420 · _ · _
+    Q => { const m = Q.W.match(re('go up by (' + N + ')', 'i')); if (!m || /True|False/.test(Q.W)) return null; const d = num(m[1]), W = nums(Q.W.slice(m.index + m[0].length)), K = nums(Q.K); const L = [];
+      if (K.length) { K.forEach(k => { const f = +(k - d).toFixed(6); if (W.includes(f) || K.includes(f)) L.push(sum(`${txt(f)} + ${txt(d)}`, `The next number is ${b(txt(k))}.`)); }); return L; }
+      const at = W.findIndex((x, i) => i && !same(x - W[i - 1], d)); return at > 0 ? [sum(`${txt(W[at - 1])} + ${txt(d)}`, `The next number is ${b(txt(W[at - 1] + d))}, not ${txt(W[at])}.`)] : null; },
+    // "Add 100 to each number. Circle all the numbers where the thousands digit changes. 3,950 5,450"
+    Q => { const m = Q.W.match(/add (\d+) to each number.*where the thousands digit changes\.\s*([\d, ]+)$/i); if (!m) return null; return nums(m[2]).map(a => { const v = a + +m[1], ok = Math.floor(v / 1000) !== Math.floor(a / 1000); return sum(`${txt(a)} + ${m[1]}`, ok ? `${b('Yes.')} The thousands digit changes.` : `${b('No.')} The thousands digit stays the same.`); }); },
+    // order of operations: "(8 + 4) × 3 =", "6 + 4 × 5 = 50 True False", one sum at a time
+    Q => { const m = Q.W.match(re('(?:value\\.|out\\.|says: “)\\s*([(\\[{]*\\d[\\d\\s+−×÷()\\[\\]{}]*[\\d)\\]}])\\s*(?:=\\s*(\\d[\\d,]*)?|Answer|\\()', 'i')); if (!m || !/[+−×÷].*[+−×÷]/.test(m[1])) return null;
+      let t = m[1].replace(/[\[{]/g, '(').replace(/[\]}]/g, ')').replace(/\s+/g, ' '); const L = []; let guard = 0;
+      while (/[+−×÷]/.test(t) && guard++ < 6) { const f = t.match(/(?<![\d ×÷] ?)(\d+) ([×÷]) (\d+)|(?<=\()(\d+) ([+−]) (\d+)(?=\))/) || t.match(/(\d+) ([×÷]) (\d+)/); const in1 = t.match(/\(([^()]*)\)/); let x = null;
+        if (in1) { const g = in1[1]; x = (g.match(/\d+ ?[×÷] ?\d+/) || g.match(/\d+ ?[+−] ?\d+/) || [])[0]; } else x = (t.match(/\d+ ?[×÷] ?\d+/) || t.match(/\d+ ?[+−] ?\d+/) || [])[0]; void f; if (!x) return null;
+        const v = val(x); if (!Number.isInteger(v) || v < 0) return null; L.push(x.replace(/ ?([+−×÷]) ?/, ' $1 ')); t = t.replace(x, String(v)).replace(/\((\d+)\)/g, '$1'); }
+      const V = +t; if (!Number.isFinite(V) || L.length < 2) return null; const k = nums(Q.K); if (k.length && !k.includes(V)) return null;
+      return L.map((x, i) => sum(x, i < L.length - 1 ? '' : `So ${m[1].trim()} = ${b(txt(V))}.${m[2] && num(m[2]) !== V ? ` ${b('False.')} It is not ${m[2]}.` : ''}`)); },
+    // 3 or 4 two-digit numbers: one more number at a time
+    Q => { const m = Q.W.match(/\b(?:Find|says|Work out)\b[^\d]*(\d+(?: \+ \d+){2,3})(?! ?[+\d])/); if (!m) return null; const n = m[1].split(' + ').map(Number), L = []; let a = n[0]; for (let i = 1; i < n.length; i++) { L.push(sum(`${a} + ${n[i]}`, i < n.length - 1 ? `Next, add ${b(n[i + 1])}.` : `So ${m[1]} = ${b(a + n[i])}.`)); a += n[i]; } return L; },
+    // "Solve 2s + 2 = 10."
+    Q => { const m = Q.W.match(/(\d+)([a-z]) \+ (\d+) = (\d+)/); if (!m || !/solve/i.test(Q.W)) return null; const [k, l, c, t] = [+m[1], m[2], +m[3], +m[4]], u = t - c; if (u % k) return null; return [sum(`${t} − ${c}`, `Take away the ${c} extra. So ${k}${l} = ${b(u)}.`), sum(`${u} ÷ ${k}`, `Share by ${k}. So ${l} = ${b(u / k)}.`)]; },
+    // a factor tree: 30 = 2 × 15, 15 = 3 × 5
+    Q => { if (!/factor tree/i.test(Q.W)) return null; const m = Q.W.match(/(?:factors of|tree for) (\d+)/i); if (!m) return null; const T = +m[1]; let a = T; const L = [], P = [], sp = v => { for (let i = 2; i * i <= v; i++) if (v % i === 0) return i; return v; };
+      while (sp(a) !== a) { const q = sp(a); P.push(q); L.push([q, a / q, a]); a /= q; } P.push(a); return L.map(([q, r, v], i) => sum(`${q} × ${r}`, `${v} = ${q} × ${r}.${i === L.length - 1 ? ` All prime now. So ${T} = ${b(P.join(' × '))}.` : ` Next, split ${b(r)}.`}`)); },
+    // prime numbers, one number at a time
+    Q => { const m = Q.W.match(/which (?:numbers )?are prime(?: numbers)?\?(?: Circle(?: them| all)?\.?)?\s*([\d ,]+)$/i); if (!m) return null; return nums(m[1]).map(a => ({ x: String(a), t: `Is ${a} prime?`, n: [a], v: [], a: /./.test(Q.K) && nums(Q.K).includes(a) ? 'Yes' : 'No', lead: 'Look for factors.' })); },
+    // "Which number is a factor of 24? 5 7 8", “16 is a multiple of 3”
+    Q => { let m = Q.W.match(/a factor of (\d+)\?(?: Circle(?: it)?\.?)?\s*([\d ,]+)$/i), P = null; if (m) P = nums(m[2]).map(c => [+m[1], c, `a factor of ${m[1]}`, c]); else { m = Q.W.match(/“(\d+) is a multiple of (\d+)/); if (m) P = [[+m[1], +m[2], `a multiple of ${m[2]}`, m[1]]]; }
+      return P && P.map(([a, d, w, who]) => { const r = a % d, q = Math.floor(a / d); return Object.assign(sum(`${a} ÷ ${d}`, r ? `${b(r)} left over. ${who} is ${b('not')} ${w}.` : `None left over. ${who} is ${w}.`), r ? { v: [q, r], a: `${q} r ${r}` } : {}); }); },
+    // place value words: "461 has _ hundreds", "13 tens = _ hundred + _ tens", "30 ones = _ tens"
+    Q => { const U = { ones: 1, tens: 10, hundreds: 100 }; let m = Q.W.match(/(?<!\d)(\d{2,4}) has (hundreds|tens|ones)/), a, fin;
+      if (m) { a = +m[1]; const d = Math.floor(a / U[m[2]]) % 10; fin = `${a} has ${b(d)} ${m[2]}.`; }
+      else if ((m = Q.W.match(/(?<!\d)(\d{2}) (tens|ones) (?:=|is|are)/))) { a = +m[1] * U[m[2]]; const u = m[2] === 'tens' ? ['hundred', 'hundreds', 'ten', 'tens', 100, 10] : ['ten', 'tens', 'one', 'ones', 10, 1], h = Math.floor(a / u[4]), r = (a % u[4]) / u[5]; fin = `${m[1]} ${m[2]} is ${b(h)} ${u[h === 1 ? 0 : 1]}${r ? ` and ${b(r)} ${u[r === 1 ? 2 : 3]}` : ''}.`; }
+      else return null;
+      return [{ x: String(a), t: `How many hundreds, tens and ones are in ${a}?`, n: [a], v: [], a: String(a), lead: 'Make the number.', fin, set: [{ a, op: 'show' }, { tens: Math.floor(a / 10), ones: a % 10 }, { digits: a }] }]; },
+    // "Ali has 2 tens. Noor has 1 more ten than Ali."
+    Q => { const m = Q.W.match(/has (\d) tens\. .* has 1 more ten/); return m ? [sum(`${m[1]}0 + 10`, `1 more ten. That is ${b(+m[1] + 1)} tens.`)] : null; },
+    // a picture and what someone says about it: "False. 21 in all."
+    Q => { const m = Q.K.match(/^(True|False)\. (\d+) in all/), c = Q.W.match(/That is (\d+)/); if (!m) return null; const a = +m[2]; return [show(a, c ? `It is ${b(a)}${+c[1] === a ? '' : `, not ${c[1]}`}. ${b(m[1] + '.')}` : '')]; },
+    // a number and where it goes on a line
+    Q => {
+      if (Q.k !== 'numberline') return null; const A = +Q.c.from, Z = +Q.c.to, K = nums(Q.K), step = (z, a) => { const g = z - a, p = Math.pow(10, Math.floor(Math.log10(g) + 1e-9)); return g / p === 1 ? p / 10 : p; }, mk = (v, m, a, z, fin) => ({ x: txt(v), t: `Where does ${txt(v)} go?`, n: [a, z], v: [v], a: txt(v), lead: 'Look at the line.', fin, set: [{ from: a, to: z, step: step(z, a), labels: 'ends', place: { v, m } }] });
+      const C = all(Q.W, '(?:Is )?(?<![\\d,.])(\\d[\\d,]*)(?: is)? closer to(?: (\\d[\\d,]*)(?: or (?:to )?| ?/ ?)(\\d[\\d,]*))?'), L = [];
+      if (C.length) { C.forEach(m => { const v = num(m[1]); let a = m[2] ? num(m[2]) : NaN, z = m[3] ? num(m[3]) : NaN; if (!(z > a)) { a = Math.floor(v / 10) * 10; z = a + 10; if (!K.includes(v - a < 5 ? a : z)) return; } L.push(mk(v, 'near', a, z)); }); return L; }
+      if (!(Z > A)) return null; const inn = v => v >= A && v <= Z;
+      if (/left of|to the left|right of/i.test(Q.W)) { all(Q.W, '(?:does|Is|^|\\. |right )\\s*(\\d[\\d,]*) (?:go\\b|is to the left|to the left)').forEach(m => { if (inn(num(m[1]))) L.push(mk(num(m[1]), 'side', A, Z)); }); if (L.length) return L; }
+      const w = Q.W.match(/(?:which arrow shows|arrow to estimate|estimate where|arrows? for) ([\d, and]+)/i); if (w) { const V = nums(w[1]).filter(inn); return V.map(v => mk(v, 'put', A, Z)); }
+      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A|estimate/i.test(Q.W) && !/True|Yes|same number/.test(Q.W)) { const V = uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
+      return null;
+    },
+    // numbers below zero: order, the coldest, the greater one
+    Q => {
+      if (Q.k !== 'numberline' || !/[−-]\d/.test(Q.X + Q.K)) return null; const P = t => (String(t).replace(/−\s*(?=\d)/g, '−').match(/−?\d+(?:\.\d+)?/g) || []).map(x => parseFloat(x.replace('−', '-'))), T = v => String(v).replace('-', '−');
+      const lead = 'Use the number line.', mk = (V, ask, a, fin) => { const lo = Math.min(...V), hi = Math.max(...V, 0); return { x: V.map(T).join(', '), t: ask, n: V.map(v => Math.abs(v)), v: [], a, lead, fin, set: [{ from: Math.floor(lo - 1), to: Math.ceil(hi + 1), step: 1 }] }; };
+      let m = Q.W.match(/order from (smallest|greatest)/i); if (m) { const K = P(Q.K); if (K.length < 3) return null; const V = K.slice().sort((x, y) => Math.abs(x) - Math.abs(y)); return [mk(V, `Order from ${m[1].toLowerCase()} to ${m[1].toLowerCase() === 'smallest' ? 'greatest' : 'smallest'}. ${V.map(T).join(', ')}`, K.map(T).join(', '))]; }
+      if (/colder|coldest|warmer|warmest|smallest number|difference between/i.test(Q.W)) { const V = P((Q.W + (/[AB]: /.test(Q.K) ? ' ' + Q.K : '')).replace(/[a-d]\)/g, ' ')).filter((x, i, l) => l.indexOf(x) === i); const U = /[AB]: /.test(Q.K) ? P(Q.K.replace(/^.*?A:/, 'A:').replace(/B:/, ' ')) : V.filter(v => !/^\D*1\b/.test('') || v); if (U.length < 2 || U.length > 5) return null;
+        const c = /cold|smallest/i.test(Q.W), w = /difference/.test(Q.W); if (w) return null; const r = c ? Math.min(...U) : Math.max(...U), nm = /cold|warm/i.test(Q.W);
+        return [mk(U, `Which is ${c ? (U.length > 2 ? 'smallest' : 'smaller') : (U.length > 2 ? 'greatest' : 'greater')}, ${U.map(T).join(U.length > 2 ? ', ' : ' or ')}?`, T(r), nm ? `${b(T(r) + ' °C')} is ${c ? 'colder' : 'warmer'}.` : '')]; }
+      m = Q.X.match(/< or >\.?.*?(−\d+) (−?\d+)\s*$/); if (m) { const V = P(m[1] + ' ' + m[2]); return [mk(V, `Which is greater, ${V.map(T).join(' or ')}?`, T(Math.max(...V)), `${T(V[0])} ${V[0] < V[1] ? '&lt;' : '&gt;'} ${T(V[1])}.`)]; }
+      return null;
+    },
+    // fractions: "2/7 = 10/30 Yes No", "1/2 = _/4"
+    Q => { const F = all(Q.W, '(\\d+)/(\\d+) = (\\d+)/(\\d+)'); if (!/Yes|True/.test(Q.W) || !F.length) return null; return F.map(m => eqv(+m[1], +m[2], +m[3], +m[4])); },
+    Q => { const G = all(Q.W, '(?<![\\d ]\\d? ?|/)(\\d+)/(\\d+)(?![\\d/])').map(m => [+m[1], +m[2]]), H = all(Q.K.replace(/\([^)]*\)/g, ' '), '(?<!\\d |/|\\d)(\\d+)/(\\d+)(?![\\d/])').map(m => [+m[1], +m[2]]), L = []; if (/[+−×÷<>]/.test(Q.W.replace(/[×÷]/g, '')) || /circle/i.test(Q.W)) return null;
+      H.forEach(h => { const g = G.find(x => x[1] !== h[1] && x[0] * h[1] === x[1] * h[0]); if (g) L.push({ x: `${g[0]}/${g[1]} = ?/${h[1]}`, t: `${g[0]}/${g[1]} = ?/${h[1]}`, n: [g[0] / g[1]], v: [h[0] / h[1]], a: `${h[0]}/${h[1]}`, lead: 'Find the equal fraction.' }); }); return L; },
+    // "Write <, > or =. 3/5 _ 2/3" with no key, "Is 5/4 greater than 1"
+    Q => { if (Q.K || !/<, > or =/.test(Q.W)) return null; const F = all(Q.W, '(\\d+/\\d+)\\s+(\\d+/\\d+)\\s*$'); return F.length ? F.map(m => ({ x: m[1] + ' ' + m[2], t: `Compare ${m[1]} and ${m[2]}.`, n: [num(m[1]), num(m[2])], v: [], a: `${m[1]} ${num(m[1]) < num(m[2]) ? '<' : num(m[1]) > num(m[2]) ? '>' : '='} ${m[2]}`, lead: '' })) : null; },
+    // the young ones: how many are in each picture ("Match each picture to its number. 11 13")
+    Q => { if (!/^(pk|k)$/.test(Q.g) || !CNT.includes(Q.k) || !/match|sort|same|how many|count|show|which|circle|say|find|color/i.test(Q.W) || /fourth|equal groups|half|pattern/i.test(Q.W)) return null;
+      const W = uniq(nums(Q.W)).filter(v => v <= 20 && Number.isInteger(v)), K = uniq(nums(Q.K)).filter(v => v <= 20 && Number.isInteger(v)); let V = W.filter(v => !K.length || K.includes(v)); if (!V.length) V = K.length === 1 ? K : []; if (!V.length || V.length > 4) return null; return V.map(v => show(v, V.length > 1 ? `Match it to ${b(v)}.` : '')); },
+    // the key's own sums, when their numbers are the problem's (or come from the sum before): "8 × 0 = 0", "10 − 3 = 7 pieces"
+    Q => { if (/missing digit/i.test(Q.W)) return null; const L = all(Q.K, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(' + X + ')\\s*=\\s*(' + N + ')(?![\\d/]|\\s*[+−×÷])').filter(m => same(val(m[1]), num(m[2]))).map(m => m[1]); if (!L.length) return null;
+      const have = nums(Q.W).concat(nums(Q.X)), out = []; for (const x of uniq(L)) { if (!nums(x).every(v => have.some(h => same(h, v)))) { if (out.length) break; return null; } if (/^0 \+/.test(x)) return null; have.push(val(x)); out.push(sum(x)); } return out; },
   ];
   window.AwsajProbParts = { rules: Q => { const out = []; RULES.forEach(r => { let L = null; try { L = few(r(Q)); } catch (e) { L = null; } if (L) out.push(L); }); return out; } };
 }());
