@@ -242,7 +242,7 @@ finish(L, {
               [FL([6, 9, 12], ["5/6", "5/12", "5/9"])], tell="“Smallest first. More parts means smaller parts.”"),
         cn_((3, 4), (6, 11), 6),
         cn_((3, 5), (6, 11), 6, intro="We find who drinks more water.",
-            steps=["1. Make the numerators the same: 3/5 × 2 = 6/10.", "2. Compare 6/10 and 6/11: tenths are bigger than elevenths.", "3. 3/5 &gt; 6/11.", "4. Circle Maryam."],
+            steps=["1. Make the numerators the same: 3/5 = 6/10 (× 2 top and bottom).", "2. Compare 6/10 and 6/11: tenths are bigger than elevenths.", "3. 3/5 &gt; 6/11.", "4. Circle Maryam."],
             ell="Frame: “___ drinks more because ___ is greater than ___.”", tell="“Make the numerators the same first.”", reveals="Uses a common numerator in a context."),
     ],
     "exit": [

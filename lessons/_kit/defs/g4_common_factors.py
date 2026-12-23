@@ -163,7 +163,7 @@ for p, g in zip(L["wedo"], [
         watch="Choosing 5. Response: “Does 28 ÷ 5 have a remainder?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="A common factor must divide both numbers, so it is in both lists: 1 and 7.",
+    _gd(point="A common factor must divide both numbers, so it is in both lists: 1 and 3.",
         steps="1. Factors of 6: 1, 2, 3, 6. 2. Factors of 15: 1, 3, 5, 15. 3. Ring 1 and 3.",
         tell="“Ring numbers in both lists.”", ell="Frame: “___ is a common factor of 6 and 15.”",
         tier2="Factor bug template.", watch="Ringing 5. Response: “Is 5 a factor of 6?”"),
