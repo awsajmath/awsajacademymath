@@ -848,7 +848,8 @@
   const PAIR_RE = /\(\s*([-−]?\d+)\s*,\s*([-−]?\d+)\s*\)/;
   function planeOf(src, P, A, S) {
     const all = P + ' ' + A + ' ' + S;
-    const moves = /\bacross\b/i.test(S) && /\b(up|down)\b/i.test(S);
+    // "Draw 1 line down the middle" and "1 line across" are lines to draw, not moves on a plane
+    const moves = /\bacross\b/i.test(S) && /\b(up|down)\b/i.test(S) && !/\blines? (across|up and down|down)( through)? the middle/i.test(S);
     if (!/coordinates?|ordered pair|\bplot\b|\bpoint\b|x[- ]axis|\borigin\b/i.test(all) && !moves) return null;
     const lastS = src.steps.length ? src.steps[src.steps.length - 1] : null;
     let m = PAIR_RE.exec(A) || (/\b(plot|mark|put|draw)\b/i.test(P) && PAIR_RE.exec(P)) || (lastS && PAIR_RE.exec(lastS.text + ' ' + lastS.change));
@@ -1671,7 +1672,10 @@
         g += `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${(role === 'done' ? U * 0.5 : U * 1).toFixed(1)}"/>`;
         // the running total under it, only where it is not printed on another piece (the total beside the chart always shows it)
         const ly = o.y + o.h + pad, lw = fmt(runOf[j][q]).length * U * 1.3, onOther = p.ownP.some((z, zi) => zi !== oi && z.box && z.box.x < o.x + o.w / 2 + lw && z.box.x + z.box.w > o.x + o.w / 2 - lw && z.box.y < ly + U * 5 && z.box.y + z.box.h > ly);
-        if (role !== 'done' && !onOther) g += `<text class="ps-cnt" x="${(o.x + o.w / 2).toFixed(1)}" y="${(o.y + o.h + pad + U * 4.2).toFixed(1)}" text-anchor="middle" font-size="${(U * 4.2).toFixed(1)}"${roleTxt(role)}>${fmt(runOf[j][q])}</text>`;
+        // thin pieces side by side (rods): only the last count of the step is printed, the counts before it would lie on it
+        const cramped = p.pieces[j].some((oj, z) => { if (z <= q || z >= v.shown[j] || roleOf(j, z) === 'done') return false; const b = p.ownP[oj].box;
+          return Math.abs(b.x + b.w / 2 - o.x - o.w / 2) < fmt(runOf[j][z]).length * U * 2.8 && Math.abs(b.y + b.h - o.y - o.h) < U * 5; });
+        if (role !== 'done' && !onOther && !cramped) g += `<text class="ps-cnt" x="${(o.x + o.w / 2).toFixed(1)}" y="${(o.y + o.h + pad + U * 4.2).toFixed(1)}" text-anchor="middle" font-size="${(U * 4.2).toFixed(1)}"${roleTxt(role)}>${fmt(runOf[j][q])}</text>`;
       });
       left = `<g class="ps-b10">${g}</g>`; pvb = [x0 - m, y0 - m, W + 2 * m, H0 + 2 * m + U * 5];
     }
