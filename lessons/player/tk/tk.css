@@ -872,3 +872,7 @@ html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dar
 .wyt.dmstack.wy-low.wy-dmside.wy-dmon .wy-dm { overflow: hidden; gap: 6px; }
 .wyt.dmstack.wy-low.wy-dmside.wy-dmon .wy-dm .dm-card { flex: 0 1 auto; min-height: 0; overflow-y: auto; align-items: flex-start; }
 .wyt.dmstack.wy-low.wy-dmside.wy-dmon .wy-dm > :not(.dm-card) { flex: none; margin-top: 0; }
+/* Try it of a problem with parts in a slim panel: a smaller top, so the things to tap keep their size */
+.wyt.wy-thin.wy-tr .wy-mrow .wy-parts button { width: 40px; height: 40px; min-width: 40px; min-height: 40px; font-size: 20px; }
+.wyt.dmstack.wy-thin.wy-tr.wy-dmon .wy-mrow:has(.wy-parts) { row-gap: 3px; padding-top: 4px; }
+.wyt.wy-thin.wy-tr .wy-mrow:has(.wy-parts) .wy-mode { padding: 2px; } .wyt.wy-thin.wy-tr .wy-mrow:has(.wy-parts) :is(.wy-mode button, .wy-mi) { height: 44px; min-height: 44px; }
