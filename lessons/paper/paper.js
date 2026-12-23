@@ -1409,10 +1409,22 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
        question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
        boxes never under 1 cm); the answer digit boxes keep the grade's size. The first size that fits on one page wins. */
     let tk = 1; const sh = document.getElementById('pshrink'); if (sh) sh.remove();
-    if (!best(first).ok) {
+    /* before the text gets smaller: a fact with its box in the sentence ("Fill in the box." 1/5 × 5/6 = [ ] /30) leaves
+       out the words "Fill in the box." (the empty box says it): the sum goes beside its number and the box under it, one
+       facts column, like the other facts. A sentence that starts with its box keeps the words */
+    const fills = [...first.querySelectorAll('.pbody > .gf > .pp-card[data-fact="2"]')].map(c => {
+      const pr = c.querySelector('.pp-pr'), al = c.querySelector('.pp-aline'), t = al && al.firstChild;
+      if (!pr || pr.textContent !== 'Fill in the box.' || !t || t.nodeType !== 3 || !t.data.trim()) return null;
+      const m = /^(.*=)\s*(\d+)\s*$/.exec(t.data) || [0, t.data.trim(), ''];      // 13 ÷ 9 = 1 [ ] /9: the 1 stays with its fraction
+      return { c, pr, t, was: t.data, lead: m[1].replace(/ ([^ ]+) =$/, '\u00a0$1\u00a0=').replace(/ (=|×|÷)$/, '\u00a0$1'), rest: m[2] ? m[2] + ' ' : '' }; }).filter(Boolean);
+    const short = on => fills.forEach(x => { x.pr.textContent = on ? x.lead : 'Fill in the box.'; x.t.data = on ? x.rest : x.was;
+      x.c.dataset.fact = on ? 1 : 2; x.c.__mc = null; });
+    let one = best(first).ok;
+    if (!one && fills.length) { short(true); one = best(first).ok; }
+    if (!one) {
       const cs0 = getComputedStyle(first), pf = parseFloat(cs0.getPropertyValue('--pf')) || 15, lf = parseFloat(cs0.getPropertyValue('--lf')) || 17, fdw = parseFloat(cs0.getPropertyValue('--fdw')) || 12;
       const st = document.createElement('style'); st.id = 'pshrink'; document.head.appendChild(st);
-      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85, 0.82]) {
         st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
         if (best(first).ok) { tk = k; break; }
       }
@@ -1422,13 +1434,14 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         first.querySelectorAll('.pp-fig[data-min0]').forEach(fg => { fg.dataset.min = fg.dataset.min0; });
         first.querySelectorAll('.pp-card[data-minw0]').forEach(c => { c.dataset.minw = c.dataset.minw0; });
         st.textContent = ''; window.__inlLow = true;
-        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+        if (!best(first).ok) for (const k of [0.97, 0.94, 0.91, 0.88, 0.85, 0.82]) {
           st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
           if (best(first).ok) { tk = k; break; }
         }
       }
       if (tk === 1 && !st.textContent) st.remove();
     }
+    if (fills.length && !best(first).ok) short(false);      // it goes onto 2 pages anyway: the words come back
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
     // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
     window.__lay1 = { cols: r1.cols, blocks: [...first.querySelectorAll('.pbody > *')].map(b => ({ cls: b.className, h_mm: +(b.getBoundingClientRect().height / PX).toFixed(1),
