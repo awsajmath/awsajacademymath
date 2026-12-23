@@ -14940,6 +14940,34 @@
     s += `<line x1="${X(a)}" x2="${X(a)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(X(a), Y + 38, fmt(a), RED, 22);
     return svg(W, 244, s);
   }
+  // Write it on the number line: a jump and where it lands come with the step that says them ("536 + 4 = 540.")
+  function adeLineW(a, hops, said, last) {
+    const S = said.replace(/[\u00a0\u202f]/g, ' '), tot = hops[0] + hops[1], ends = [a + hops[0], a + tot], W = 620, x0 = 70, x1 = W - 90, X = v => x0 + (v - a) / tot * (x1 - x0), Y = 160, bw = v => Math.max(44, fmt(v).length * 20 + 20), gap = X(ends[1]) - X(ends[0]), push = Math.max(0, (bw(ends[1]) + 8 - gap) / 2), num = (v, st) => box(X(v) + (v === ends[1] ? push : v === ends[0] ? -push : 0), Y + 38, fmt(v), st, 22);
+    const did = i => new RegExp(`(?<!\\d)${i ? ends[0] : a} \\+ ${hops[i]} = ${ends[i]}(?!\\d)`).test(S), named = new RegExp(`(?<!\\d)${ends[0]}(?!\\d)`).test(S);
+    let s = defs + `<path d="M${x0 - 44} ${Y}H${x1 + 44}M${x0 - 44} ${Y}l10 -8M${x0 - 44} ${Y}l10 8M${x1 + 44} ${Y}l-10 -8M${x1 + 44} ${Y}l-10 8" fill="none" stroke="${INK}" stroke-width="3"/><line x1="${X(a)}" x2="${X(a)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + num(a, RED);
+    if (named) s += `<line x1="${X(ends[0])}" x2="${X(ends[0])}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>` + num(ends[0], INK);
+    if (new RegExp(`(?<!\\d)${tot} is ${hops[0]} and ${hops[1]}(?!\\d)`).test(S)) s += txt(W / 2, 16, `${tot} = ${hops[0]} + ${hops[1]}`, { size: 22, w: 800, fill: INK });   // "9 is 7 and 2, so 2 is left."
+    hops.forEach((h, i) => { if (!(did(i) || last)) return; const xa = X(i ? ends[0] : a), xb = X(ends[i]), mx = (xa + xb) / 2, ht = 30 + Math.min(60, (xb - xa) * .35), lab = `+${h}`, lw = lab.length * 11 + 18;
+      s += `<path d="M${xa} ${Y - 6}Q${mx} ${Y - 6 - ht * 2} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/><rect x="${mx - lw / 2}" y="${Y - 6 - ht - 28}" width="${lw}" height="26" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 6 - ht - 15, lab, { size: 17, fill: '#6E4300' });
+      if (i) s += `<line x1="${xb}" x2="${xb}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>` + num(ends[1], last ? BLUE : INK); });
+    return svg(W, 232, s);
+  }
+  // Write it for 3 or 4 numbers: the 10 in the ones ringed, the ones and the tens on their own rows, then the total
+  function adeManyW(vs, said, now, last) {
+    const cw = 74, x0 = 64, rh = 48, hd = 12, r0 = 58, ln = r0 + vs.length * rh + 4, W = x0 + 2 * cw + 100, N = now.replace(/[\u00a0\u202f]/g, ' '), S = said.replace(/[\u00a0\u202f]/g, ' '), oS = vs.reduce((p, v) => p + v % 10, 0), tS = vs.reduce((p, v) => p + v - v % 10, 0);
+    const hasO = last || new RegExp(`\\+ \\d+ = ${oS}(?!\\d)`).test(S), hasT = last || new RegExp(`(?:=|tens =) ${tS}(?!\\d)`).test(S), m = /(\d) (?:and|\+) (\d) (?:make|=) 10\b/.exec(N), hi = last ? -1 : /\btens\b/i.test(N) ? 1 : /\bones\b/i.test(N) && /\d \+|\band \d/.test(N) ? 0 : -1;
+    const cx = k => x0 + (1 - k) * cw + cw / 2, y2 = i => ln + 10 + i * rh, H = y2(2) + 66; let s = '';
+    [1, 0].forEach(k => { const x = cx(k) - cw / 2; s += `<rect x="${x}" y="${hd}" width="${cw}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(cx(k), hd + 20, PHD[k], { size: 22, fill: PCOL[k] }) + `<rect x="${x}" y="${hd + 38}" width="${cw}" height="${ln - hd - 42}" fill="${hi === k ? '#FFF3C4' : '#fff'}" stroke="${hi === k ? GOLD : INK}" stroke-width="${hi === k ? 4 : 2}"/>`; });
+    const ring = new Set(); if (m && hi === 0) [+m[1], +m[2]].forEach(q => { const i = vs.findIndex((v, j) => v % 10 === q && !ring.has(j)); if (i >= 0) ring.add(i); });
+    vs.forEach((v, i) => { const y = r0 + i * rh + 22; s += txt(cx(1), y, Math.floor(v / 10), { size: 34, w: 800, fill: ADE_COL[i] }) + txt(cx(0), y, v % 10, { size: 34, w: 800, fill: ADE_COL[i] }); if (ring.has(i)) s += `<circle cx="${cx(0)}" cy="${y - 1}" r="20" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`; });
+    s += txt(x0 - 26, r0 + (vs.length - 1) * rh + 22, '+', { size: 36, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + 2 * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
+    const num = (v, y, c) => txt(String(v).split('').map((q, i, d) => cx(d.length - 1 - i)).join(' '), y, v, { size: 34, w: 800, fill: c });   // one text, a digit in each column: the ? of a question replaces the whole number
+    if (hasO) s += num(oS, y2(0) + 22, INK) + txt(x0 + 2 * cw + 14, y2(0) + 22, 'ones', { size: 20, w: 600, anchor: 'start', fill: MUTE });
+    if (hasT) s += num(tS, y2(1) + 22, INK) + txt(x0 + 2 * cw + 14, y2(1) + 22, 'tens', { size: 20, w: 600, anchor: 'start', fill: MUTE });
+    s += `<line x1="${x0 - 46}" x2="${x0 + 2 * cw}" y1="${y2(2)}" y2="${y2(2)}" stroke="${INK}" stroke-width="4"/>`;
+    if (last) s += num(oS + tS, y2(2) + 34, BLUE) + `<rect x="${x0 + 4}" y="${y2(2) + 8}" width="${2 * cw - 8}" height="50" rx="8" fill="none" stroke="${BLUE}" stroke-width="3.5"/>`;
+    return svg(W, H, s);
+  }
   const ADE_TAG = /^(Add|Addition|Add in columns|Add 2-digit numbers|Add with an exchange|Column addition)$/;
   T.push({ id: 'add-2-digit-exchange', match(t, ctx) {
     ctx = ctx || {};
@@ -15000,7 +15028,7 @@
       make.push({ text: `There are 10 or more ${PC[k]}. Ring 10 ${PC[k]}. Exchange them for 1 ${P1[k + 1]}.`, pic: () => pvPic(c, { blocks, ring: k }) });
       cnt[k] -= 10; cnt[k + 1] += 1;
     }
-    make.push({ text: `Count what is in each column.` });
+    make.push({ text: `Count what is in each column.`, pic: () => pvPic(cnt.slice(), { blocks, boxes: true }) });
     // See it
     const pics = o => () => adeChart(e.v, nT, o);
     const exAt = k => cin.slice(1, k + 1).map((c, i) => c ? i + 1 : -1).filter(i => i >= 0);   // exchanged 1s written after doing columns 0..k-1
@@ -15037,15 +15065,17 @@
       for (let k = 0; k < nd - 1; k++) { const kk = k; see.push({ text: colW(kk), pic: pics({ hi: [kk], ex: exAt(kk + 1) }) }); }
       const lw = colW(nd - 1);
       see.push({ text: `So ${lw[0].toLowerCase()}${lw.slice(1)} Write the answer in each column.${then}`, pic: pics({ hi: [nd - 1], ex: exAt(nd - 1), ask: true }) });
-      if (e2) make.push({ text: `Do ${e2.s} the same way.` });
+      if (e2) make.push({ text: `Do ${e2.s} the same way.`, pic: () => { const n2 = ndig(e2.v[0] + e2.v[1]), q = Array.from({ length: n2 }, (_, k) => dgt(e2.v[0], n2)[k] + dgt(e2.v[1], n2)[k]); return pvPic(q, { blocks, ring: q.findIndex(z => z > 9) }); } });
     }
+    const jumps = !lineW ? null : kind === 'line-ones' ? [10 - a % 10, b - (10 - a % 10)] : [Math.floor(b / 10) * 10, b % 10];
+    const W = jumps ? (said, now, z) => adeLineW(a, jumps, said, z.last) : many ? (said, now, z) => adeManyW(e.v, said, now, z.last) : (w0 => (said, now, z) => w0(said, now, z) || adeChart(e.v, nT, {}))(csWrite(a, b, '+'));
     if (quick) {
       if (kind.startsWith('column')) { const order = Array.from({ length: Math.max(...e.v.map(ndig)) }, (_, k) => PLC[k]);
-        return { type: 'add-2-digit-exchange', kind, make: [], see: [{ text: `Write the numbers in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column.`, pic: pics({ ask: true }) }] }; }
+        return cuMark({ type: 'add-2-digit-exchange', kind, make: [], see: [{ text: `Write the numbers in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column.`, pic: pics({ ask: true }) }] }, W); }
       const ls = see[see.length - 1], lt = ls.text.replace(/^So (.)/, (m, c) => c.toUpperCase());
-      return { type: 'add-2-digit-exchange', kind, make: [], see: [{ text: lt, pic: ls.pic }] };
+      return cuMark({ type: 'add-2-digit-exchange', kind, make: [], see: [{ text: lt, pic: ls.pic }] }, W);
     }
-    return { type: 'add-2-digit-exchange', kind, make, see };
+    return cuMark({ type: 'add-2-digit-exchange', kind, make, see }, W);
   } });
 
   /* ---------------------------------------------------------------- multiply-by-1-digit: a 2- to 4-digit number times 2 to 9 (G2-G5)
@@ -15108,7 +15138,7 @@
   }
   // the story's sum on its own, before the grid or the columns are written
   const mbSum = (A, n, whole) => whole ? svg(330, 218, txt(38, 105, n, { size: 34, w: 800, fill: BLUE }) + txt(190, 28, fmt(A), { size: 26, w: 800, fill: RED }) + `<rect x="70" y="50" width="240" height="110" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(190, 78, `${fmt(A)} × ${n}`, { size: 18, w: 600, fill: MUTE }))
-    : svg(330, 130, txt(165, 66, `${fmt(A)} × ${n}`, { size: 50, w: 800, fill: INK }));
+    : svg(330, 130, txt(165, 66, `${fmt(A)} × ${n}`, { size: 38, w: 800, fill: INK }));
   const mbWrite = (A, n, grid) => { const col = csWrite(A, n, '*'); return (said, now, z) => {
     if (!z.k && !z.last && /^(Partition|Write)\b/.test(z.all[1] || '') && !/\b(Partition|Write|under)\b/i.test(z.all[0])) return mbSum(A, n, grid); const all = z.all.join(' ').replace(/[\u00a0\u202f]/g, ' ').replace(/(\d),(?=\d{3})/g, '$1');
     const ok = mbParts(A).every(p => new RegExp(`(?<![\\d.,])(?:${p.v} × ${n}|${n} × ${p.v}) = ${p.v * n}(?!\\d)`).test(all)); return grid && ok ? mbGridW(A, n, said, z.last) : col(said, now, z) || (grid ? mbGrid(A, n, {}) : mbCols(A, n, {})); }; };

@@ -2368,23 +2368,23 @@
           if (j < 0 && rows && e.v === F.r && e.ops.every(o => o[0] === '+')) { E.push(Object.assign(e, { t: 'sum', j: -1 })); continue; }
           if (j < 0) { if (named >= 0 && named < F.n && !w.has(named) && e.ops[0][0] === OP) bad++; continue; }
           cur = j; const f = fits(j);
-          if (f === 2 && F.cols[j].c && j < F.n - 1 && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
+          if (f === 2 && F.cols[j].c && (j < F.n - 1 || OP === '+' && tx.slice(k + 1).some(z => new RegExp(`\\bexchange\\b.*\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z)) && tx.slice(k + 1).some(z => /\bwrite the new 1\b/i.test(z) && z.includes(['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'][j + 1]))) && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
           if (f === 2) { w.add(j); let last = -1; F.EX.forEach((x, i) => { if (x.j <= j) last = i + 1; }); ex = Math.max(ex, last); }
           E.push(Object.assign(e, { t: f === 2 ? 'eq' : 'raw', j })); } } });
     // a carry no words name goes up with its own sum; the last column writes all of its sum
     F.cols.forEach((c, j) => { if (c.c && j < F.n - 1 && !cs.has(j) && !rows) { const i = E.findIndex(e => e.t === 'eq' && e.j === j); if (i >= 0) E.splice(i + 1, 0, { k: E[i].k, s: E[i].e, e: E[i].e, t: 'c', j }); } });
     if (bad) return null;   // the words work with other numbers (5,900 − 1,652 as 5,899 − 1,651)
     if (rows ? w.size < F.cols.filter(c => c.raw).length || !E.some(e => e.t === 'sum') : w.size < Math.max(cs.size || ex ? 1 : 2, F.n - 1)) return null;
-    return (p._col.E = { F, E, rows });
+    return (p._col.E = { F, E, rows, topC: E.some(e => e.t === 'c' && e.j === F.n - 1) });   // topC: 90 + 45: write 3, then the new 1 above the hundreds
   }
   // the picture's state at step k: at = null the whole step, a number = the question that ends there, 'end' = its last question answered
   function colView(p, steps, k, M, at) {
-    const C0 = colEvents(p, steps); if (!C0) return null; const { F, E, rows } = C0, fin = k >= M - 1;
+    const C0 = colEvents(p, steps); if (!C0) return null; const { F, E, rows, topC } = C0, fin = k >= M - 1;
     const D = String(Math.max(p.a, p.b, p.r)).length, all = Array.from({ length: D }, (_, j) => j), mine = E.filter(e => e.k === k), sums = mine.filter(e => /^(eq|raw|sum|tot)$/.test(e.t));
     const order = E.filter(e => e.t === 'eq').map(e => e.j);
-    if (fin) return { F, rows, order, now: [], done: all, w: all, c: all, exn: F.EX.length, final: true, total: true };
+    if (fin) return { F, rows, topC, order, now: [], done: all, w: all, c: all, exn: F.EX.length, final: true, total: true };
     const q = typeof at === 'number' ? sums.find(e => e.e === at) : null, upto = q ? mine.slice(0, mine.indexOf(q)) : typeof at === 'number' ? mine.filter(e => e.e <= at) : mine, D0 = E.filter(e => e.k < k).concat(upto);
-    const w = [], c = []; let exn = 0, total = false, sum = null; const wr = j => { w.push(j); if (!rows && F.op !== '-' && j === F.n - 1) for (let i = j + 1; i < D; i++) w.push(i); };
+    const w = [], c = []; let exn = 0, total = false, sum = null; const wr = j => { w.push(j); if (!topC && !rows && F.op !== '-' && j === F.n - 1) for (let i = j + 1; i < D; i++) w.push(i); };
     D0.forEach(e => { if (e.t === 'tot') sum = [e.j, F.cols[e.j].v]; else if (e.t === 'eq') { if (sum && sum[0] === e.j) sum = null; wr(e.j); F.EX.forEach((x, i) => { if (x.j === e.j) exn = Math.max(exn, i + 1); }); } else if (e.t === 'c') c.push(e.j); else if (e.t === 'ex') exn = Math.max(exn, e.n); else if (e.t === 'sum') total = true; });
     let e0 = 0; E.forEach(e => { if (e.k < k) { if (e.t === 'ex') e0 = Math.max(e0, e.n); else if (e.t === 'eq') F.EX.forEach((x, i) => { if (x.j === e.j) e0 = Math.max(e0, i + 1); }); } });   // the exchanges made before this step
     if (q && q.j >= 0) F.EX.forEach((x, i) => { if (x.j === q.j) exn = Math.max(exn, i + 1); });   // "Exchange 1 ten: 16 - 8 = ?"
@@ -2392,7 +2392,7 @@
     let now = q ? of(q) : at === 'end' ? (last ? of(last) : []) : sums.length ? sums.flatMap(of) : mine.some(e => e.t === 'ex') ? mine.filter(e => e.t === 'ex').flatMap(e => e.cols) : mine.flatMap(of);
     if (!mine.length && k) { const pv = E.filter(e => e.k < k).pop(); if (pv) now = of(pv); }   // a step that only talks: the last change stays lit
     now = [...new Set(now)];
-    return { F, rows, order, now, done: w.filter(j => !now.includes(j)), w, c, exn, total, sum: q ? null : sum, wait: q && F.op === '-' && !new RegExp(`(?<!\\d)${q.v}(?!\\d)`).test(steps[k].text.slice(0, q.s)) ? [e0, q.v] : null, ask: q ? (q.t === 'sum' ? 'sum' : q.j) : null };
+    return { F, rows, topC, order, now, done: w.filter(j => !now.includes(j)), w, c, exn, total, sum: q ? null : sum, wait: q && F.op === '-' && !new RegExp(`(?<!\\d)${q.v}(?!\\d)`).test(steps[k].text.slice(0, q.s)) ? [e0, q.v] : null, ask: q ? (q.t === 'sum' ? 'sum' : q.j) : null };
   }
   function drawColumn(p, st, steps, M) {
     if (p.dec) return drawDecColumn(p, st);
@@ -2412,7 +2412,7 @@
       else if (st.done.includes(j)) s += `<rect x="${X(j) - cw / 2 + 4}" y="20" width="${cw - 8}" height="${H - 40}" rx="12" fill="${C.soft}"/>`;
       s += T(X(j), 58, PLACE_SHORT[j], ` text-anchor="middle" font-size="28"` + roleTxt(lit ? 'now' : 'done')); }
     // a sum's 1 (or the tens of a product) in a small ring over the next column
-    if (F && !rows && (p.op === '+' || wv)) F.cols.forEach((c, j) => { if (c.c && j + 1 < (wv ? F.n : D) && cOn(j) && (wv || wOn(j)) && !asks(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, String(c.c), ` text-anchor="middle" font-size="26"` + roleTxt('carry')); });
+    if (F && !rows && (p.op === '+' || wv)) F.cols.forEach((c, j) => { if (c.c && j + 1 < (wv && !wv.topC ? F.n : D) && cOn(j) && (wv || wOn(j)) && !asks(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, String(c.c), ` text-anchor="middle" font-size="26"` + roleTxt('carry')); });
     // the exchanges done so far (Tim, 11 Dec: the digit crossed out, the new amount above it); a place that gets 10 and then gives 1: 10 crossed out, 9
     if (F && p.op === '-') { const V = F.EX.length ? Array.from({ length: D }, (_, j) => dig(p.a, j) || 0) : [], hist = V.map(() => []), W0 = wv && wv.wait, wait = [];   // wait: 6 hundreds become 5 while the step asks 12 − 7 = ?: the small 5 comes with the answer
       F.EX.forEach((e, i) => { V[e.q]--; V[e.q - 1] += 10; if (st.exn != null ? i < st.exn : exOn(e.j)) { if (W0 && i >= W0[0] && V[e.q] === W0[1]) wait[e.q] = 1; hist[e.q].push(V[e.q]); hist[e.q - 1].push(V[e.q - 1]); } });
