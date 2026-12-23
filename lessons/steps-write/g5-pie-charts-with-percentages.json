@@ -164,10 +164,10 @@
   "goal": "We find: how many chose each fruit.",
   "steps": [
    "The whole circle is 100%: all 40 children.",
-   "Apple is 50% and banana is 25%.",
+   "Apple is 50%. Banana is 25%. Orange is 25%.",
    "Apple: 50% is half. 40 ÷ 2 = 20.",
-   "Banana: 25% is 1 fourth. 40 ÷ 4 = 10.",
-   "Orange is 25% too: 10. So 20 children chose apple, 10 chose banana and 10 chose orange."
+   "Banana and orange: 25% is 1 fourth. 40 ÷ 4 = 10.",
+   "So 20 children chose apple, 10 chose banana and 10 chose orange."
   ],
   "why": "50% is half of the circle, and 25% is 1 fourth. The children are shared the same way.",
   "say": [

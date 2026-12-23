@@ -1279,7 +1279,7 @@ def _hands(svg):
 
 
 def _scale_read(svg):
-    labs = _texts(svg, 'sl')
+    labs = [t for t in _texts(svg, 'sl') if re.search(r'\d', t[2])]      # not the unit written once at the end
     (x0, _, t0), (x1, _, t1) = labs[0], labs[-1]
     px = float(re.search(r'class="ptr" points="([-\d.]+),', svg).group(1))
     off = re.search(r'<svg x="([-\d.]+)" y="[-\d.]+" width="[\d.]+" height="[\d.]+" viewBox="0 0 [\d.]+ [\d.]+">[^<]*<line x1="50"', svg)
