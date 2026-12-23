@@ -16,16 +16,17 @@
  "warm-2": {
   "goal": "We find: 4.7 rounded to the nearest whole number.",
   "steps": [
-   "4.7 is between 4 and 5.",
-   "Mark halfway: 4.5.",
-   "4.7 is after halfway.",
-   "4.7 is nearer 5 than 4.",
+   "Circle the ones digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 ones and 1 more is how many? || 5 ones.",
+   "The digit to the right of the ones becomes 0, so we leave it off.",
    "So 4.7 rounds to 5."
   ],
   "why": "4.7 is after halfway, 4.5, so it is nearer 5.",
   "say": [
-   "4.7 is between 4 and 5.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "4.7 rounds to 5."
   ],
   "answer": "4.7 rounds to 5."

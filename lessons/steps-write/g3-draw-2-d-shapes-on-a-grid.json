@@ -121,16 +121,17 @@
  "warm-3": {
   "goal": "We find: 260 rounded to the nearest 100.",
   "steps": [
-   "260 is between 200 and 300.",
-   "Mark halfway: 250.",
-   "260 is after halfway.",
-   "260 is nearer 300 than 200.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "2 hundreds and 1 more is how many? || 3 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 260 rounds to 300."
   ],
   "why": "260 is after halfway, 250, so it is nearer 300.",
   "say": [
-   "260 is between 200 and 300.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "260 rounds to 300."
   ],
   "answer": "260 rounds to 300."

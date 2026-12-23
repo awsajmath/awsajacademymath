@@ -58,16 +58,17 @@
  "warm-3": {
   "goal": "We find: 6,482 rounded to the nearest 1,000.",
   "steps": [
-   "6,482 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500.",
-   "6,482 is before halfway.",
-   "6,482 is nearer 6,000 than 7,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 6.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 6,482 rounds to 6,000."
   ],
   "why": "6,482 is before halfway, 6,500, so it is nearer 6,000.",
   "say": [
-   "6,482 is between 6,000 and 7,000.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "6,482 rounds to 6,000."
   ],
   "answer": "6,482 rounds to 6,000."

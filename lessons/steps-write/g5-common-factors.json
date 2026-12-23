@@ -536,16 +536,17 @@
  "warm-1": {
   "goal": "We find: 7.46 rounded to 1 decimal place.",
   "steps": [
-   "Count in tenths: 7.46 is between 7.4 and 7.5.",
-   "Mark halfway: 7.45.",
-   "7.46 is after halfway.",
-   "7.46 is nearer 7.5 than 7.4.",
+   "Circle the tenths digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 tenths and 1 more is how many? || 5 tenths.",
+   "The digit to the right of the tenths becomes 0, so we leave it off.",
    "So 7.46 rounds to 7.5."
   ],
   "why": "7.46 is after halfway, 7.45, so it is nearer 7.5.",
   "say": [
-   "7.46 is between 7.4 and 7.5.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "7.46 rounds to 7.5."
   ],
   "answer": "7.46 rounds to 7.5."

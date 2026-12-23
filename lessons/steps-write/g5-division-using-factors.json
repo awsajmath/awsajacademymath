@@ -96,16 +96,17 @@
  "warm-3": {
   "goal": "We find: 3,456,789 rounded to the nearest 100,000.",
   "steps": [
-   "3,456,789 is between 3,400,000 and 3,500,000.",
-   "Mark halfway: 3,450,000.",
-   "3,456,789 is after halfway.",
-   "3,456,789 is nearer 3,500,000 than 3,400,000.",
+   "Circle the hundred thousands digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 hundred thousands and 1 more is how many? || 5 hundred thousands.",
+   "Every digit to the right of the hundred thousands becomes 0.",
    "So 3,456,789 rounds to 3,500,000."
   ],
   "why": "3,456,789 is after halfway, 3,450,000, so it is nearer 3,500,000.",
   "say": [
-   "3,456,789 is between 3,400,000 and 3,500,000.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "3,456,789 rounds to 3,500,000."
   ],
   "answer": "3,456,789 rounds to 3,500,000."

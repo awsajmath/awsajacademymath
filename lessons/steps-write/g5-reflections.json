@@ -32,16 +32,17 @@
  "warm-1": {
   "goal": "We find: 5,280 rounded to the nearest 100.",
   "steps": [
-   "5,280 is between 5,200 and 5,300.",
-   "Mark halfway: 5,250.",
-   "5,280 is after halfway.",
-   "5,280 is nearer 5,300 than 5,200.",
+   "Circle the hundreds digit: 2.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "2 hundreds and 1 more is how many? || 3 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 5,280 rounds to 5,300."
   ],
   "why": "5,280 is after halfway, 5,250, so it is nearer 5,300.",
   "say": [
-   "5,280 is between 5,200 and 5,300.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "5,280 rounds to 5,300."
   ],
   "answer": "5,280 rounds to 5,300."

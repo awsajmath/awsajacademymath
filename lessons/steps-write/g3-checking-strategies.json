@@ -17,16 +17,17 @@
  "warm-1": {
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
-   "462 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "462 is after halfway.",
-   "462 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 462 rounds to 500."
   ],
   "why": "462 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "462 is between 400 and 500.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "462 rounds to 500."
   ],
   "answer": "462 rounds to 500."

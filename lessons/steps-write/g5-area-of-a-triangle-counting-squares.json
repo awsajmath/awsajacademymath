@@ -94,16 +94,17 @@
  "warm-2": {
   "goal": "We find: 3,650 rounded to the nearest thousand.",
   "steps": [
-   "3,650 is between 3,000 and 4,000.",
-   "Mark halfway: 3,500.",
-   "3,650 is after halfway.",
-   "3,650 is nearer 4,000 than 3,000.",
+   "Circle the thousands digit: 3.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "3 thousands and 1 more is how many? || 4 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 3,650 rounds to 4,000."
   ],
   "why": "3,650 is after halfway, 3,500, so it is nearer 4,000.",
   "say": [
-   "3,650 is between 3,000 and 4,000.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "3,650 rounds to 4,000."
   ],
   "answer": "3,650 rounds to 4,000."

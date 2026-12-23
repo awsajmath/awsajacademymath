@@ -422,16 +422,17 @@
  "warm-1": {
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
-   "46 is between 40 and 50.",
-   "Mark halfway: 45.",
-   "46 is after halfway.",
-   "46 is nearer 50 than 40.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 46 rounds to 50."
   ],
   "why": "46 is after halfway, 45, so it is nearer 50.",
   "say": [
-   "46 is between 40 and 50.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "46 rounds to 50."
   ],
   "answer": "46 rounds to 50."

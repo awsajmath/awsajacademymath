@@ -83,16 +83,17 @@
  "warm-1": {
   "goal": "We find: 3,462 rounded to the nearest 100.",
   "steps": [
-   "3,462 is between 3,400 and 3,500.",
-   "Mark halfway: 3,450.",
-   "3,462 is after halfway.",
-   "3,462 is nearer 3,500 than 3,400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 3,462 rounds to 3,500."
   ],
   "why": "3,462 is after halfway, 3,450, so it is nearer 3,500.",
   "say": [
-   "3,462 is between 3,400 and 3,500.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "3,462 rounds to 3,500."
   ],
   "answer": "3,462 rounds to 3,500."
