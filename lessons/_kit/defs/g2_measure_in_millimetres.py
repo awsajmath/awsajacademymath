@@ -243,7 +243,7 @@ sup(L, {
         S(["Lay the line on a ruler. One end on 0.", "Count the cm spaces: 9."], ["Draw a ruler line. Shade 9 cm from 0."],
           "“Start at 0. Count the cm.”", [RUL(9, length=10), NL(0, 10, marks=[9])]),
         S(["Hold a real pencil by a ruler: about 15 cm.", "Hold it by a meter stick: much shorter than 1 m."], ["Draw a short bar for a pencil and a very long bar for 1 m."],
-          "“A pencil is a little longer than a ruler.”", [RUL(15, obj="pencil"), CV("m-cm", [1])]),
+          "“A pencil is shorter than a ruler.”", [RUL(15, obj="pencil"), CV("m-cm", [1])]),
         S(["Make 4 rods of 10 cubes. Add a rod each time: 50, 60, 70."], ["Draw a number line in 10s. Jump on from 60 to 70."],
           "“Count in 10s: 10 more each time.”", [NL(0, 100, 10, marks=[40, 50, 60, 70]), BUN(70)]),
     ],

@@ -195,7 +195,7 @@ DAY = "Lay a day time line strip on the desk: 12 midnight, 12 noon, 12 midnight.
 
 
 def _ap(t, clue, half):
-    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}."],
+    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}"],
               ["Draw the day line. Color the a.m. half yellow and the p.m. half blue.", f"Draw a dot for {t} ({clue}) on the right half."],
               f"“{clue.capitalize()} is {'before' if half == 'a.m.' else 'after'} noon, so it is {half}.”", [CL(t), TL])
 
