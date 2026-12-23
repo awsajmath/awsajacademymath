@@ -30,20 +30,21 @@
     return t[0].map(c => b(c, '')).join('') + t[1].map(c => b(c, ' ee')).join('') + t[2].map(c => b(c, ' ee near', ' <i>Nearest</i>')).join('') +
       (t[3] ? '<span class="mr-c std-none" title="The Essential Elements list has no close alternate for this lesson\'s math">No close EE</span>' : '');
   }
-  // IXL (Q5): this skill (the best first), related skills (same standard, nearby grades) and prerequisite skills (lower grades, from the support lessons), small pills with
-  // the whole skill name; home/ixl_links.json (lessons/_kit/build_ixl_links.py)
+  // IXL (Q5): this skill (the best first), related skills (same standard, nearby grades) and prerequisite skills (lower grades, from the support lessons), big picture tiles
+  // (Tim, 23 Dec: our own example of each skill, home/ixlpics.js) with the whole skill name; home/ixl_links.json (lessons/_kit/build_ixl_links.py)
   let X = null, XP = null;
-  const loadX = () => XP || (XP = fetch(ROOT + 'home/ixl_links.json').then(r => (r.ok ? r.json() : null)).catch(() => null).then(d => (X = d)));
+  const loadX = () => XP || (XP = fetch(ROOT + 'home/ixl_links.json').then(r => (r.ok ? r.json() : null)).catch(() => null).then(d => pics().then(() => (X = d))));
+  // the drawings (home/ixlpics.js), fetched the first time a More resources panel opens
+  const pics = () => (window.AwsajIxlPics ? Promise.resolve() : new Promise(ok => { const s = document.createElement('script'); s.src = ROOT + 'home/ixlpics.js'; s.onload = s.onerror = ok; document.head.appendChild(s); })).then(() => window.AwsajIxlPics && window.AwsajIxlPics.load());
   const GT = { PK: 'PK', K: 'K', G1: 'G1', G2: 'G2', G3: 'G3', G4: 'G4', G5: 'G5' };
   function ixl(slug, grade) {
     const e = X && X.l[slug]; if (!e || !(e.c || e.r || e.p)) return '';
-    const pill = ([g, i], tag) => { const k = (X.s[g] || [])[i]; if (!k) return '';
-      return `<a class="mr-c ixl" href="https://www.ixl.com/math/${X.g[g]}/${esc(k[1])}" target="_blank" rel="noopener noreferrer" title="IXL practice (${esc(GN[g] || g)}): ${esc(k[0])} - school subscription, students sign in as usual">◆ ${tag || g !== grade ? `<small>${GT[g]}</small>` : ''}${esc(k[0])}</a>`; };
-    const list = (xs, tag) => xs.map((x, n) => n < 6 ? pill(x, tag) : pill(x, tag).replace('class="mr-c ixl"', 'class="mr-c ixl ixl-more" hidden')).join('') +
-      (xs.length > 6 ? `<button type="button" class="ws-all" data-ixl-all="${xs.length}">show all ${xs.length}</button>` : '');
-    return (e.c ? `<div class="mr-l" style="color:#1B7A3D">IXL · THIS SKILL (${e.c.length})</div><div class="mr-cs">${list(e.c)}</div>` : '') +
-      (e.r ? `<div class="mr-l" style="color:#B26A00;margin-top:8px">IXL · RELATED (${e.r.length})</div><div class="mr-cs">${list(e.r, 1)}</div>` : '') +
-      (e.p ? `<div class="mr-l" style="color:#6A1B9A;margin-top:8px">IXL · PREREQUISITE (${e.p.length})</div><div class="mr-cs">${list(e.p, 1)}</div>` : '');
+    const N = 4, tile = ([g, i], hidden) => { const k = (X.s[g] || [])[i]; if (!k || !window.AwsajIxlPics) return '';
+      return window.AwsajIxlPics.tile({ u: `https://www.ixl.com/math/${X.g[g]}/${k[1]}`, n: k[0], g: GT[g], hidden, cls: 'ixl' + (hidden ? ' ixl-more' : ''), tip: `IXL practice (${GN[g] || g}): ${k[0]} - school subscription, students sign in as usual` }); };
+    const list = xs => xs.map((x, n) => tile(x, n >= N)).join('');
+    const box = (xs, label, col) => xs ? `<div class="mr-ixl"><div class="mr-l" style="color:${col}">${label} (${xs.length})</div><div class="px-g">${list(xs)}</div>` +
+      (xs.length > N ? `<button type="button" class="ws-all" data-ixl-all="${xs.length}">show all ${xs.length}</button>` : '') + '</div>' : '';
+    return box(e.c, 'IXL · THIS SKILL', '#1B7A3D') + box(e.r, 'IXL · RELATED', '#B26A00') + box(e.p, 'IXL · PREREQUISITE', '#6A1B9A');
   }
   function fill(root) {
     load().then(() => (root || document).querySelectorAll('[data-std-chips]').forEach(el => {

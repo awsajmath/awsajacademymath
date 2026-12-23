@@ -1,5 +1,5 @@
 /* Kit tool: dotcards (Dot cards) and the dot-card use of dots. Keys and set-up keys as before:
-   { k: 'dotcards', n: 0-10, layout: 'dice' | 'domino' | 'frame' | 'line' | 'scatter', parts: [3, 2] (two colours), flash: seconds },
+   { k: 'dotcards', n: 0-12, layout: 'dice' | 'domino' | 'frame' | 'line' | 'scatter', parts: [3, 2] (two colours), flash: seconds },
    { k: 'dots', n } (dot cards when n is given or in a PK lesson; with no n `dots` is still the dot paper background on / off).
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a dot = flip it red / blue (two colours show two parts);
    tap the card = flash it (the dots show for a moment, then hide); tap the cover = see the dots again; tap a "?" = show
@@ -14,11 +14,12 @@
   const { clamp, int, num, NS, P2S, R2S, elC, ellipse, HELPBTN, size } = TK.util;
   const CW = 600, CH = 360, RD = 32, QX = CW + 14, QW = 150, SW = QX + QW + 6, BH = CH + 124;
   const T = TK.util.T;
+  const MAXN = 12, FIT = l => l === 'frame' || l === 'line' ? 10 : MAXN;      // 6 and 6 on a domino; a ten frame and a line hold 10
   const LAYS = [['dice', 'Dice'], ['domino', 'Domino'], ['frame', 'Ten frame'], ['line', 'Line'], ['scatter', 'Scattered']];
   const pos = s => { const f = window.AwsajTools2 && window.AwsajTools2.dotPos; return f ? f(s.n, s.lay === 'domino' && s.n > 12 ? 'dice' : s.lay, s.seed) : Array.from({ length: s.n }, (_, i) => [100 + (i % 5) * 100, 120 + Math.floor(i / 5) * 120]); };
   const parts = s => { const b = s.p.slice(0, s.n).filter(Boolean).length; return [s.n - b, b]; };
   // Show me: the dots on their own card (I see 3, I see 2), else the kit's scenes with dots
-  const DOTG = { plain: true, pic: c => `<circle r="${RD + 6}" fill="${c || '#e53935'}" stroke="rgba(0,0,0,.35)" stroke-width="3"/>` };
+  const DOTG = { plain: true, pic: c => `<circle r="${RD + 2}" fill="${c || '#e53935'}" stroke="rgba(0,0,0,.35)" stroke-width="3"/>` };
   // the 2 parts a child sees at once: the set-up's own parts, 5 and more in a frame or a line, the 2 sides of a domino, a dice pattern
   function seen(s, P) {
     const n = s.n; if (s.two) { const [a, b] = parts(s); if (a && b) return P.map((q, i) => s.p[i] ? 1 : 0); }
@@ -48,24 +49,24 @@
     winW: (ctx, AW) => Math.min(AW * 0.5, 640),
     fluid: 'both',                 // the "?" boxes go beside the card or under it, whichever draws the picture bigger in its room
     init(cfg) {
-      const n = clamp(int(cfg.n, 3), 0, 10), lay = LAYS.some(l => l[0] === cfg.layout) ? cfg.layout : 'dice';
+      const lay = LAYS.some(l => l[0] === cfg.layout) ? cfg.layout : 'dice', n = clamp(int(cfg.n, 3), 0, FIT(lay));
       const pa = Array.isArray(cfg.parts) ? cfg.parts.map(x => int(x, 0)) : [], a = pa.length >= 2 ? clamp(pa[0], 0, n) : n;
       // "How many dots?" is a "?" (subitizing), unless a loaded problem gives the number (hideAnswer: hide false);
       // the two parts show, unless one of them is the problem's answer
-      return { n, lay, seed: 7, two: pa.length >= 2, p: Array.from({ length: 10 }, (_, i) => i >= a ? 1 : 0), flash: clamp(num(cfg.flash, 1.5), 0.3, 10),
+      return { n, lay, seed: 7, two: pa.length >= 2, p: Array.from({ length: MAXN }, (_, i) => i >= a ? 1 : 0), flash: clamp(num(cfg.flash, 1.5), 0.3, 10),
         rev: { n: cfg.hide === false, p: !cfg.hideP } };
     },
-    fix(ctx) { const s = ctx.s; if (!Array.isArray(s.p)) s.p = new Array(10).fill(0); while (s.p.length < 10) s.p.push(0); },
+    fix(ctx) { const s = ctx.s; if (!Array.isArray(s.p)) s.p = new Array(MAXN).fill(0); while (s.p.length < MAXN) s.p.push(0); },
     // "How many?" and the two parts are "?" boxes beside the card (tap to show): no readings row, so the card keeps its room
     read: () => [],
     controls(ctx) {
       const s = ctx.s;
       return [
-        { t: 'step', k: 'n', label: 'Dots', val: s.n, html: ctx.shown('n') ? String(s.n) : '?', min: 0, max: 10,
-          inc: () => { if (s.n >= 10) { ctx.toast('Up to 10 dots'); return false; } this.setN(s, s.n + 1); },
+        { t: 'step', k: 'n', label: 'Dots', val: s.n, html: ctx.shown('n') ? String(s.n) : '?', min: 0, max: FIT(s.lay),
+          inc: () => { if (s.n >= FIT(s.lay)) { ctx.toast(`Up to ${FIT(s.lay)} dots`); return false; } this.setN(s, s.n + 1); },
           dec: () => { if (s.n <= 0) { ctx.toast('There are no dots to take away'); return false; } this.setN(s, s.n - 1); } },
         { t: 'btn', k: 'flash', label: 'Flash the card', html: 'Flash', ic: 'eye', pri: true, noUndo: true, dis: !s.n, why: 'There are no dots to flash', run: () => this.flash(ctx) },
-        { t: 'seg', k: 'lay', label: 'Layout', val: s.lay, opt: true, opts: LAYS, pick: v => { s.lay = v; } },
+        { t: 'seg', k: 'lay', label: 'Layout', val: s.lay, opt: true, opts: LAYS, pick: v => { if (s.n > FIT(v)) { ctx.toast(`This one holds ${FIT(v)} dots`); return false; } s.lay = v; } },
         { t: 'btn', k: 'two', label: s.two ? 'Two colors: on' : 'Two colors: off', ic: 'split', on: !!s.two, opt: true,
           run: () => { s.two = !s.two; if (s.two && !s.p.slice(0, s.n).some(Boolean)) for (let i = Math.ceil(s.n / 2); i < s.n; i++) s.p[i] = 1; } },
         { t: 'btn', k: 'mix', label: 'Mix up the dots', ic: 'reset', opt: true, dis: s.n < 2, why: 'Mix up needs 2 or more dots', run: () => { s.seed++; s.lay = 'scatter'; } },
@@ -73,7 +74,7 @@
           inc: () => { s.flash = Math.min(10, Math.round((s.flash + 0.5) * 2) / 2); }, dec: () => { s.flash = Math.max(0.5, Math.round((s.flash - 0.5) * 2) / 2); } },
       ];
     },
-    setN(s, v) { if (v > s.n) for (let i = s.n; i < v; i++) s.p[i] = s.two ? s.p[i] : 0; for (let i = v; i < 10; i++) delete s.col[i]; s.n = v; },
+    setN(s, v) { if (v > s.n) for (let i = s.n; i < v; i++) s.p[i] = s.two ? s.p[i] : 0; for (let i = v; i < MAXN; i++) delete s.col[i]; s.n = v; },
     // what the model shows (tools_touch_test): how many once shown, the two parts once shown
     shows(ctx) { const s = ctx.s, out = []; if (ctx.shown('n')) out.push(String(s.n)); if (s.two && ctx.shown('p')) out.push(...parts(s).map(String)); return out; },
     // the number of dots shows when the problem gives it (its answer is something else); a part that is the answer is "?"
