@@ -1,0 +1,19 @@
+# MW4K sheets in the lesson player
+
+`lessons/sheet/?id=<Drive id>&t=<title>&g=<grade>&from=<lesson slug>` opens one MathWorksheets4Kids PDF in the lesson player, with the pens, Magic pen, zoom, undo, board and tools. The lesson's Resources panel (`lessons/player/resbtn.js`) links here.
+
+- **Never commit a sheet.** MW4K's terms do not allow republishing. The PDF is read from the school Drive into the open page only.
+- **The key:** `DRIVE_KEY` at the top of `sheet.js`. It was made 23 Dec 2026 in the Google Cloud project "Awsaj Math sheets" (school account), limited to this site's two addresses and to the Google Drive API; any other address is refused, so a sheet does not open from Drive on localhost. The files must be shared "Anyone with the link: Viewer".
+- **No key, or Drive refuses:** the start screen asks the teacher to download the sheet and pick the file.
+- **Answer keys:** `home/mw4k_keys.json`, built by `node lessons/_kit/build_mw4k_keys.js`. A key opens in a new tab.
+- **Print:** clean, or with the writing on it. Each page is drawn again from the PDF at print size.
+- **Best tools:** `home/mw4k_tools.json`, built by `node lessons/_kit/build_mw4k_tools.js` (up to 3 tool set-ups for each sheet, by topic).
+- **Steps (a sample of 7 sheets):** `steps.js` and `home/mw4k_steps.json`. The data holds each problem's numbers and its place on the page, never the sheet's own words or pictures. `KINDS` in `steps.js` turns the numbers into steps, a picture and the 3 tools with those numbers. A new sheet of a known kind needs data only. Check with `node lessons/_kit/mw4k_steps_test.js`.
+- **Fraction bars** show up to 4 wholes here: the tool stops at 64 parts, so a bigger number would open wrong.
+
+## Page 1 numbers on every other sheet (23 Dec)
+- `types.js`: the kinds of problem (`T.add(12, 5)` gives the problem line, the answer and up to 3 tool set-ups), used by the page and by the build.
+- `lessons/_kit/mw4k_p1.jsonl`: one line per sheet with the numbers of page 1 and where each printed number is. Edit this, then run `node lessons/_kit/build_mw4k_p1.js` (`--check` tells when the built files are old). `need` on a line says what our tools cannot show yet.
+- `home/mw4k_p1/<0 to 31>.json`: the built files the page reads (the 7 sheets in `mw4k_steps.json` keep their own steps).
+- The picked problem's words and answer go to the tools through `window.AwsajSheetProblem` (read by `probEl` in `tk/tk.js`), so a tool's Show me works the problem step by step. They are never shown on the page.
+- Only numbers, places and our own words are kept: never a sheet's text or pictures.
