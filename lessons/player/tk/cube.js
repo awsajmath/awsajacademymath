@@ -152,6 +152,7 @@
      tall     { names, h, ask, lie, order, things }               line them up, look across
      tens     { nums, ask: 'which' | 'claim' | 'many' | 'more' | 'double', is, claim }   numbers as towers of ten
      line     { min, max, n, from, claim, between, names }        a train of cubes along a number line
+     gaps     { s: ['can' | 'cone' | 'sphere' | 'box'], say: [4 steps], pick, eq, why, echo }   a solid cut open and filled with cubes: round sides leave gaps
      solids   { solids: { A: [[2, 1], [1, 0]] }, ask, is, unit, own }   take a solid apart and count its cubes
      pairs    { nums, claim, who }   total { n, v }   groups { sets, ask }   gap { a, b, of }   times { rows, k }
      words    { nums, words, dbl }   part { whole, parts }   sort { row }   count { tower, c, ask }   ends { obj, n, up }
@@ -323,7 +324,7 @@
   });
 
   add('tall', w => {
-    const N = w.names, V = w.h, n = N.length, A = w.ask, C = ['b', 'r', 'g', 'o', 'p'], up = !/short|few|less|small/.test(A), hi = V.indexOf(Math.max(...V)), lo = V.indexOf(Math.min(...V)), win = up ? hi : lo, un = w.unit || 'cubes', nm = i => /^[A-F]$/.test(N[i]) ? N[i] : `the ${N[i]}`;
+    const N = w.names, V = w.h, n = N.length, A = w.ask, C = ['b', 'r', 'g', 'o', 'p'], up = !/short|few|less|small|light/.test(A), hi = V.indexOf(Math.max(...V)), lo = V.indexOf(Math.min(...V)), win = up ? hi : lo, un = w.unit || 'cubes', nm = i => /^[A-F]$/.test(N[i]) ? N[i] : `the ${N[i]}`;
     const ord = V.map((_, i) => i).sort((i, j) => V[i] - V[j]), st = [{ say: `${w.lie ? 'Put cubes under each one' : 'Make each tower with cubes'}: ${ands(V.map((v, i) => `${nm(i)} ${y(v)}`))}. ${w.lie ? 'The ends are level.' : 'The bottoms are level.'}`.replace(/: the /, ': the '), d: { c: 1 } }];
     if (w.order) { ord.forEach((i, k) => st.push({ say: `${k === 0 ? 'The shortest' : k === n - 1 ? 'The tallest' : 'The next one'} has ${o(V[i])} cube${V[i] === 1 ? '' : 's'}. Write ${a(k + 1)}.` + (k === n - 1 ? ` The numbers are ${a(V.map((_, j) => ord.indexOf(j) + 1).join(', '))}.` + end('From short to tall, each tower has more cubes.', `<b>${ands(ord.map(j => String(V[j])))}</b>: short to tall.`) : ''), d: { c: 1, k: k + 1 } })); }
     else if (w.each) { const d0 = V[0] - V[1]; st.push({ say: `Look across from the top of the short tower. ${g(d0)} ${N[0].replace(/s$/, '')} has no partner.`, d: { c: 1, l: 1, m: 1 } }, { say: `Can each ${N[0].replace(/s$/, '')} have a ${N[1].replace(/s$/, '')}? ${a('No')}. ${V[1]} is ${d0} fewer than ${V[0]}.` + end('Count both groups. Spread out does not mean more.', `<b>${V[0]} ${N[0]}</b>, only <b>${V[1]} ${N[1]}</b>.`), d: { c: 1, l: 1, m: 1, ok: 1 } }); }
@@ -370,6 +371,18 @@
       if (d.ok) out.push(ring('r', x(n), yy + 56, Math.min(84, u * .98), 74)); return out; } };
   });
 
+  // a solid cut open and filled with cubes: flat sides fill, round sides leave gaps
+  add('gaps', w => {
+    const L = w.s, n = L.length, OUT = { can: 'M-1 0A1 1 0 1 1 1 0A1 1 0 1 1 -1 0Z', sphere: 'M-1 0A1 1 0 1 1 1 0A1 1 0 1 1 -1 0Z', cone: 'M0 -1L1 1H-1Z', box: 'M-1 -.8H1V.8H-1Z' }, CL = { can: 0, sphere: 0, cone: 0, box: 1 }; if (!L.every(k => OUT[k]) || !w.say || w.say.length !== 4) return null;
+    const sq = k => { const P = []; if (k === 'cone') { const q = .3; for (let r = 0; r < 6; r++) { const c = Math.floor((2 - q * (r + 1)) / q + 1e-6); for (let i = 0; i < c; i++) P.push([(i - (c - 1) / 2) * q, 1 - q * (r + .5), q]); } } else if (k === 'box') { for (let j = 0; j < 4; j++) for (let i = 0; i < 5; i++) P.push([(i - 2) * .4, (j - 1.5) * .4, .4]); } else { const q = .36; for (let j = -3; j < 4; j++) for (let i = -3; i < 4; i++) if (Math.hypot((Math.abs(i) + .5) * q, (Math.abs(j) + .5) * q) <= 1) P.push([i * q, j * q, q]); } return P; };
+    const MU = t => t.replace(/\{([^}]*)\}/g, (_, x) => y(x)).replace(/\|([^|]*)\|/g, (_, x) => o(x)).replace(/~([^~]*)~/g, (_, x) => g(x)).replace(/\[([^\]]*)\]/g, (_, x) => a(x));
+    return { kind: 'fill with cubes', ans: w.ans || null, eq: eqW(w.eq[0], w.eq[1]), steps: w.say.map((t, i) => ({ say: MU(t) + (i === 3 ? end(w.why, w.echo.replace(/\*([^*]+)\*/g, '<b>$1</b>')) : ''), d: { k: i } })), pic(d, X, H) {
+      const out = [], R = Math.min((H - (n > 1 ? 150 : 70)) / 2, n > 1 ? 440 / n : 340), cy = n > 1 ? R + 40 : H / 2; L.forEach((k, i) => { const cx = 1000 * (i + .5) / n, P = OUT[k], G = (f, s) => `<g transform="scale(${R.toFixed(1)})"><path d="${P}" fill="${f}" stroke="${s}" stroke-width="7" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></g>`;
+        out.push({ id: 'f' + i, x: cx, y: cy, g: G(d.k ? '#fff' : '#fff3bf', INK) }); if (d.k > 1 && !CL[k]) out.push({ id: 'gp' + i, x: cx, y: cy, g: G('#8fd6a8', GREEN) });
+        if (d.k) sq(k).forEach((p, j) => out.push(cube(`c${i}_${j}`, cx + p[0] * R, cy + p[1] * R, p[2] * R * .97, 'o')));
+        if (n > 1) out.push(T('n' + i, cx, cy + R + 60, w.names ? w.names[i] : 'ABCD'[i], 60, INK)); if (d.k === 3 && w.pick != null && w.pick === i) out.push(ring('w', cx, cy, 2 * R + 40, 2 * R + 40)); });
+      return out; } };
+  });
   // a solid as heights: rows front first; its cubes back to front, bottom up
   const cells = S => { const o1 = []; for (let r = S.length - 1; r >= 0; r--) S[r].forEach((h, c) => range(h, z => o1.push([c, r, z]))); return o1; };
   const isoC = (q, c) => { const e = q * .42, s = `stroke="${INK}" stroke-width="3" stroke-linejoin="round"`, t = HEX[c] || c; return `<path d="M${-q / 2} ${-q / 2}L${-q / 2 + e} ${-q / 2 - e}H${q / 2 + e}L${q / 2} ${-q / 2}Z" fill="${t}" ${s}/><path d="M${-q / 2} ${-q / 2}L${-q / 2 + e} ${-q / 2 - e}H${q / 2 + e}L${q / 2} ${-q / 2}Z" fill="#fff" fill-opacity=".5"/><path d="M${q / 2} ${-q / 2}L${q / 2 + e} ${-q / 2 - e}V${q / 2 - e}L${q / 2} ${q / 2}Z" fill="${t}" ${s}/><path d="M${q / 2} ${-q / 2}L${q / 2 + e} ${-q / 2 - e}V${q / 2 - e}L${q / 2} ${q / 2}Z" fill="#000" fill-opacity=".18"/><rect x="${-q / 2}" y="${-q / 2}" width="${q}" height="${q}" fill="${t}" ${s}/>`; };
