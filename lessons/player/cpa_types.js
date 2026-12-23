@@ -57,7 +57,9 @@
       r.see[1].pic = () => mtRows([f, g], R, 0, { first: true }); r.see[2].pic = rows(0); r.see[0].pic = () => mtSplit(f, { W: 660, H: 300 });
       r.see.push({ text: `10 + ${g.b}: start at 10. Jump ${g.b}.`, pic: rows(1) }, { text: 'So write both answers. Say which is easier.', pic: rows(2) }); }
     else r.see.push(end);
-    return { type: 'make-10-to-add', make: r.make, see: r.see };
+    const w = /True or False/.test(t) && (q = /\b([A-Z][a-z]+) works out \d+ − \d+: \d+ − \d+ = \d+, (\d+ \+ \d+) = \d+\./.exec(t)) ? { w: [`${q[1]}: ${q[2]}`], ok: false } : /True or False/.test(t) && (q = /\b([A-Z][a-z]+) partitions \d+ into (\d+) and (\d+)\./.exec(t)) ? { w: [`${q[1]}: ${q[2]} and ${q[3]}`], ok: +q[2] === f.a % 10 && +q[2] + +q[3] === f.b } : null;
+    const e = /\band 10 \+ (\d+)\. Explain which is easier/.exec(t);
+    return mtwWire({ type: 'make-10-to-add', make: r.make, see: r.see }, { F: e ? [f, { a: 10, op: '+', b: +e[1] }] : [f], o: e ? {} : mtAsk(t, f), claim: w, t, L: mtLay([f]) });
   } });
 
 
@@ -30522,7 +30524,80 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function mtQuick(f, t) {   // Warm-up and Check: See it only
     const n = Math.abs(mtTen(f) - f.a), bk = f.op === '+' ? '' : ' back', pic = () => mtFact(f), see = [{ text: n ? `Jump${bk} ${n} to ${mtTen(f)}. Then jump${bk} ${f.b - n} more.` : `Start at ${f.a}. Jump${bk} ${f.b}.`, pic }];
     if (/: circle \d/.test(t)) see.push({ text: 'So circle the number you land on.', pic });
-    return { type: 'make-10-to-add', kind: 'quick', make: [], see };
+    const pk = /: circle (\d+), (\d+) or (\d+)/.exec(t); return mtwWire({ type: 'make-10-to-add', kind: 'quick', make: [], see }, { F: [f], pick: pk ? pk.slice(1).map(Number) : null });
+  }
+  /* make-10-to-add, step by step: See it and Write it are drawn from their own words, on one canvas a stage. One fact: its split on top,
+     its number line under it, the sums last. More facts: a line for each, one under the other. C: {F: facts, o: the blanks on the card, claim, pick} */
+  const mtwC = z => String(z || '').replace(/<[^>]*>/g, '').replace(/\u00a0/g, ' ').replace(/^(?:Answer(?=So)|(?:Add|Subtract)(?=[S\d])|So it is (?=True|False))/, '').replace(/\s+/g, ' ').trim(), mtwR = v => +v.toFixed(1);
+  const mtwPill = (x, y, s, o) => { o = o || {}; const fs = o.size || 23, w = Math.max(o.min || 46, String(s).length * fs * .62 + 16); return `<rect x="${mtwR(x - w / 2)}" y="${mtwR(y - 17)}" width="${mtwR(w)}" height="34" rx="8" fill="${o.fill || '#FFF3C4'}" stroke="${o.col || GOLD}" stroke-width="2.8"/>` + txt(mtwR(x), mtwR(y + 1), s, { size: fs, w: 800, fill: o.ink || '#6E4300' }); };
+  const mtwN = (x, y, v, blue) => mtwPill(x, y, v, blue ? { size: 25, fill: '#E8F0FB', col: BLUE, ink: BLUE } : v === '?' ? { size: 25, fill: '#FFF8E1' } : { size: 25, fill: '#fff', col: INK, ink: INK });
+  const mtwAt = (i, s) => i == null ? s : fdpAt(i, s);
+  // one line of sums: words and {v} boxes
+  function mtwEq(cx, y, P, blue, W) {
+    const fs = 27, w = P.map(p => p.v != null ? Math.max(46, String(p.v).length * 15.5 + 16) : p.gap || String(p).length * 14.6), g = 9; let tot = mcSum(w) + g * (P.length - 1), x = W ? cx : cx - tot / 2, s = '';
+    P.forEach((p, i) => { s += p.gap ? '' : p.v != null ? mtwN(x + w[i] / 2, y, p.v, blue) : txt(mtwR(x + w[i] / 2), y + 1, p, { size: fs, w: 800 }); x += w[i] + g; }); return s;
+  }
+  // what the words of one stage have said up to step k, for each fact; now: what step k itself does
+  function mtwRead(C, all, k) {
+    const S = C.F.map(() => ({ see: 0 })), now = {}; let cur = 0, said = '', now1 = null; const X = { S };
+    all.slice(0, k + 1).forEach((x, i) => { const on = i === k; let m; said += ' ' + x;
+      if (C.F.length > 1 && (m = /^(\d+) ([+−]) (\d+):/.exec(x))) { const q = C.F.findIndex(f => f.a === +m[1] && f.op === m[2] && f.b === +m[3]); if (q >= 0) cur = q; }
+      const f = C.F[cur], st = S[cur], n = Math.abs(mtTen(f) - f.a), set = z => { if (!st[z]) { st[z] = 1; if (on) (now.set = now.set || []).push([cur, z]); } }; if (on) now.cur = cur;
+      if (/^So\b/.test(x) || /^(True|False)/.test(x) || /^So /.test(x)) { X.end = 1; if (on) now.end = 1; return; } if (/^(Compare)/.test(x)) { X.cmp = 1; if (on) now.cmp = 1; return; }
+      if (/^Find the rest each/.test(x)) { S.forEach((z, q) => { z.see = z.st = z.j1 = z.j2 = 1; }); if (on) now.all = 'rest'; return; } if (/^Look where|^The ones are the same/.test(x)) { if (on) now.all = 'land'; return; } if (/^Both jumps/.test(x)) { if (on) now.all = 'jump'; return; }
+      st.see = 1; if (/\bneeds? (?:\d+ )?to make|^How many does|has only/.test(x)) { set('need'); if (/has only/.test(x)) st.ones = 1; }
+      if (new RegExp(`(?:^|[:.] )${f.b} is \\d+ and|^Split`).test(x)) set('split');
+      if (/start at/i.test(x) || /jump/i.test(x)) set('st'); if (/^(?:\d+ [+−] \d+: )?(?:start at \d+\. )?(?:.* )?jump(?: back)?(?: \d+)? to\b/i.test(x) || !n && /jump(?: back)? \d/i.test(x)) set('j1');
+      if (n && f.b > n && /(?:^|\. |then |: )jump(?: back)? (?:\d+ more|the rest|5 more)|^Jump \d+ more/i.test(x)) { set('j1'); set('j2'); } });
+    X.said = said; X.now = now; return X;
+  }
+  // a number line for one fact. st: what is drawn; P: {x0, x1, Y, lo, hi}
+  function mtwAxis(f, o, st, P, fin, blue, X, tour, i) {
+    const { x0, x1, Y, lo, hi } = P, sx = (x1 - x0) / (hi - lo), px = v => mtwR(x0 + (v - lo) * sx), T10 = mtTen(f), n = Math.abs(T10 - f.a), r = f.b - n, end = mtEnd(f), one = !n || r <= 0, sg = f.op === '+' ? '+' : '−', num = v => new RegExp(`(?<![\\d])${v}(?!\\d)`).test(X.said), mid = one ? end : T10;
+    const fs = Math.min(24, sx * (hi > 9 ? .56 : .7)), hw = Math.min(26, sx * .48); let s = `<path d="M${x0 - 14} ${Y}H${x1 + 14}" stroke="${INK}" stroke-width="3.4" fill="none"/><path d="${Array.from({ length: hi - lo + 1 }, (_, q) => `M${px(lo + q)} ${Y - 10}V${Y + 10}`).join('')}" stroke="${INK}" stroke-width="2.6" fill="none"/>`;
+    const showT = blue || !o.tenAsk || one, first = blue || !o.firstAsk || num(n) && /needs|Jump|jump/.test(X.said) && new RegExp(`(?:needs|[Jj]ump(?: back)?|is) ${n}\\b`).test(X.said), rest = blue || !o.restAsk;
+    for (let v = lo; v <= hi; v++) { const x = px(v); let m = v === f.a && (st.st || st.need) ? 'red' : v === end && (st.j2 || one && st.j1) ? 'end' : !one && v === T10 && (st.j1 || st.need) ? 'ten' : '';
+      if (!m) { s += txt(x, Y + 34, v, { size: fs, w: v % 10 ? 500 : 700, fill: v % 10 ? '#444' : INK }); continue; } const ask = m === 'end' ? !blue : m === 'ten' && !showT, c = m === 'red' ? RED : m === 'end' && blue ? BLUE : GOLD;
+      s += `<rect x="${mtwR(x - hw)}" y="${Y + 15}" width="${mtwR(2 * hw)}" height="38" rx="7" fill="${m === 'red' ? '#FDECEC' : c === BLUE ? '#E8F0FB' : '#FFF8E1'}" stroke="${c}" stroke-width="3.2"/>` + txt(x, Y + 35, ask ? '?' : v, { size: Math.min(ask ? 26 : Math.max(20, fs), hw * (ask ? 1.6 : String(v).length > 1 ? 1.28 : 1.6)), w: 800, fill: m === 'red' ? RED : c === BLUE ? BLUE : '#6E4300' });
+      if (m === 'end' && tour.land) s += fdpG(tour.t++, mtwR(x - hw - 4), Y + 11, mtwR(2 * hw + 8), 46); }
+    if (st.need && !st.j1) { const a = px(f.a), b = px(T10), m = (a + b) / 2; s += `<path d="M${a} ${Y - 18}V${Y - 30}H${b}V${Y - 18}" fill="none" stroke="${GOLD}" stroke-width="3.6"/>` + mtwPill(m, Y - 52, st.ones ? `${n} ones` : first ? `needs ${n}` : 'needs ?', { size: 23 }); }
+    const J = (a, b, l, q) => { const xa = px(a), xb = px(b), m = (xa + xb) / 2, w = Math.abs(xb - xa), h = Math.min(P.hc, 44 + w * .2); s += `<path d="M${xa} ${Y - 14}Q${mtwR(m)} ${mtwR(Y - 14 - 2 * h)} ${xb} ${Y - 14}" fill="none" stroke="${GOLD}" stroke-width="4.4" marker-end="url(#cpaAh)"/>` + mtwPill(m, Y - 14 - h - 19, l, { size: 23, min: 40 }); if (tour.jump) s += fdpG(tour.t++, mtwR(m - 32), mtwR(Y - 14 - h - 40), 64, 42); };
+    if (st.j1) J(f.a, one ? end : T10, sg + (one ? f.b : first ? n : '?')); if (st.j2) J(T10, end, sg + (rest ? r : '?'));
+    return s;
+  }
+  const mtwSums = x => [...x.matchAll(/(\d+) ([+−]) (\d+) (?:=|is the same as) (?:(\d+) ([+−]) (\d+)|(\d+))/g)];
+  function mtwDraw(C, stage, all, k) {
+    const { F, o } = C, last = k === all.length - 1, blue = last && stage === 'write', X = mtwRead(C, all, k), { S, now } = X, W = 640, A = all.join(' '), R = mtRange(F); let s = defs;
+    if (F.length === 1) { const f = F[0], T10 = mtTen(f), n = Math.abs(T10 - f.a), r = f.b - n, sg = f.op, end = mtEnd(f), st = S[0], bond = r > 0 && n && new RegExp(`(?:^| )${f.b} is \\d+ and|Split`).test(A), top = bond ? 146 : 4, Y = top + 128, eqs = stage === 'write' ? mtwSums(all[all.length - 1]) : [], steps = stage === 'write' ? eqs.length > 1 : o.firstAsk || o.tenAsk || o.restAsk, tot = stage === 'write' ? eqs.length !== 2 : !steps, nr = C.claim || C.pick ? 2 : (steps ? 1 : 0) + (tot ? 1 : 0) || 1, H = Y + 66 + nr * 48;
+      const num = v => new RegExp(`(?<![\\d])${v}(?!\\d)`).test(X.said), first = blue || !o.firstAsk, rest = blue || !o.restAsk;
+      if (bond && st.split) { const c = (x, y, v, col, bg, R0) => `<ellipse cx="${x}" cy="${y}" rx="${R0}" ry="${R0}" fill="${bg}" stroke="${col}" stroke-width="3.6"/>` + txt(x, y + 2, v, { size: 32, w: 800, fill: col === GOLD ? '#6E4300' : col }), a1 = first || /needs \d/.test(X.said); s += `<path d="M296 52L232 92M344 52L408 92" stroke="${INK}" stroke-width="3.2" fill="none"/>` + c(320, 36, f.b, BLUE, '#E8F0FB', 32) + c(212, 108, a1 ? n : '?', GOLD, '#FFF3C4', 32) + c(428, 108, rest ? r : '?', rest ? INK : GOLD, rest ? '#fff' : '#FFF8E1', 32) + txt(166, 109, 'to the ten', { size: 23, w: 600, anchor: 'end' }) + txt(474, 109, 'the rest', { size: 23, w: 600, anchor: 'start' }); }
+      const line = st.st || st.need || X.end || !bond; if (line) s += mtwAxis(f, o, st, { x0: 26, x1: 614, Y, lo: R[0][0], hi: R[0][1], hc: 64 }, 0, blue, X, { t: 0 }, 0);
+      const y1 = Y + 86, y2 = y1 + 48, V = (v, ask) => ask ? { v: blue ? v : '?' } : String(v), step = [`${f.a} ${sg}`, V(n, o.firstAsk), '=', V(T10, o.tenAsk), { gap: 26 }, ...(o.tenAsk && C.t && !new RegExp(`(?<!\\d)${T10} [${sg}]`).test(C.t) ? [{ v: blue ? T10 : '?' }, sg] : [`${T10} ${sg}`]), V(r, o.restAsk), '=', { v: blue ? end : '?' }], whole = [`${f.a} ${sg} ${f.b} =`, { v: blue ? end : '?' }];
+      if (C.claim && (X.cmp || X.end)) { s += mtwEq(W / 2, y1, C.claim.w.concat(X.end ? [{ gap: 14 }] : []), 0); if (now.cmp) s += fdpG(0, 90, y1 - 24, 460, 48); if (X.end) { const T = blue ? C.claim.ok ? 'True' : 'False' : ''; ['True', 'False'].forEach((v, q) => { const on = v === T, x = 86 + q * 110; s += `<rect x="${x - 48}" y="${y2 - 20}" width="96" height="40" rx="20" fill="${on ? '#E8F0FB' : '#fff'}" stroke="${on ? BLUE : INK}" stroke-width="${on ? 4 : 2}"/>` + txt(x, y2 + 1, v, { size: 24, fill: on ? BLUE : INK }); }); s += mtwEq(440, y2, whole, blue); } }
+      else if (C.pick && X.end) { C.pick.forEach((v, q) => { const x = W / 2 + (q - (C.pick.length - 1) / 2) * 110, on = blue && v === end; s += (on ? `<ellipse cx="${x}" cy="${y1 + 4}" rx="42" ry="28" fill="#E8F0FB" stroke="${BLUE}" stroke-width="4.5"/>` : '') + txt(x, y1 + 5, v, { size: 30, w: 800, fill: on ? BLUE : INK }); }); if (stage === 'write') s += mtwEq(W / 2, y2 + 12, whole, blue); }
+      else if (X.end) { let y = y1; if (steps && r > 0) { s += mtwEq(W / 2, y, blue && eqs.length === 1 ? step : step, blue); y += 48; } if (tot || !steps) s += mtwEq(W / 2, y, whole, blue); }
+      return svg(W, H + (C.pick && stage === 'write' ? 12 : 0), s); }
+    /* two or three facts */
+    const P = F.length > 2 ? 142 : 166, same = o.restAsk, tour = { t: 0, land: now.all === 'land', jump: now.all === 'jump' }, LW = 176;
+    F.forEach((f, i) => { const st = S[i], n = Math.abs(mtTen(f) - f.a), r = f.b - n, Y = i * P + P - 62, x = 6; if (!st.see && !X.end) return;
+      s += txt(x, Y - 34, `${f.a} ${f.op} ${f.b}`, { size: 28, w: 800, anchor: 'start' });
+      if (st.split && !X.end && n && r > 0) s += txt(x, Y + 2, `${f.b} is ${n} and ${same ? '?' : r}`, { size: 23, w: 700, anchor: 'start', fill: '#6E4300' });
+      if (X.end) s += mtwEq(x, Y + 6, same ? ['= 10 +', { v: blue ? r : '?' }] : ['=', { v: blue ? mtEnd(f) : '?' }], blue, 1);
+      s += mtwAxis(f, o, st, { x0: LW + 14, x1: 622, Y, lo: R[i][0], hi: R[i][1], hc: P - 118 }, 0, blue, Object.assign({}, X, { said: `needs ${n}` }), tour, i); if (now.all === 'rest') s += ''; });
+    return svg(W, F.length * P + 2, s);
+  }
+  // Make it: the counters that are left get their numbers; what stays gets a ring
+  function mtwMake(x, f, L, w) {
+    const p0 = x.pic; if (!f) return;
+    if (/Count the blue counters left/.test(w)) x.pic = () => { const n = 10 - f.a % 10, r = f.b - n, B = mtBase(L, Math.floor(f.a / 10)); let s = ''; for (let i = 0; i < r; i++) { const [cx, cy] = cellC(B.FX, B.Y2, i); s += fdpG(i, cx - C / 2, cy - C / 2, C, C) + fdpAt(i, mtwPill(cx, i < 5 ? B.Y2 - 20 : B.Y2 + B.H + 20, i === r - 1 ? '?' : i + 1, { size: 21, min: 36 })); } return p0().replace(/<\/svg>$/, s + '</svg>'); };
+    else if (/^The other tens? stays?/.test(w)) x.pic = () => { const t = Math.floor(f.a / 10), B = mtBase(L, t === 2 ? 0 : t - 1), k = t - 1, rx = 96 + (L.k - k) * 40, b = t === 2 ? [B.FX - 8, B.Y2 - 8, 5 * C + 16, B.H + 16] : [rx - 8, 12, k * 40 + 8, B.H + 16]; return p0().replace(/<\/svg>$/, `<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" rx="10" fill="transparent" stroke="${GOLD}" stroke-width="5"/></svg>`); };
+  }
+  function mtwWire(r, C) {
+    if (!r || !C || !C.F.length) return r; C.o = C.o || {}; const L = C.L || mtLay(C.F); let cur = 0;
+    r.make.forEach(x => { const w = mtwC(x.text), m = /^(\d+) ([+−]) (\d+):/.exec(w); if (m && C.F.length > 1) { const q = C.F.findIndex(f => f.a === +m[1] && f.op === m[2] && f.b === +m[3]); if (q >= 0) cur = q; } mtwMake(x, C.F[/^The other/.test(w) ? C.F.length - 1 : cur], L, w); });
+    if (r.make.some(x => /Count the blue counters left/.test(x.text))) r.make.forEach(x => { const p1 = x.pic; x.pic = () => p1().replace(/viewBox="0 0 (\S+) (\S+)" width="\S+" height="\S+"/, (q, a, b) => `viewBox="0 0 ${a} ${+b + 26}" width="${a}" height="${+b + 26}"`); });
+    const A = r.see.map(x => mtwC(x.text)); r.see.forEach((x, i) => { x.pic = () => mtwDraw(C, 'see', A, i); });
+    return cuMark(r, (said, now, o) => mtwDraw(C, 'write', o.all.map((z, i) => { const c = mtwC(z); return i === o.all.length - 1 && !/^So\b/.test(c) ? 'So ' + c : c; }), o.k));
   }
   T.push({ id: 'make-10-to-add-more', match(t, ctx) {
     ctx = ctx || {};
@@ -30544,7 +30619,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const H = head ? head.split('. ') : [];
     const ok = list => H.every(h => list.some(p => p.test(h)));
     const cross = f => { const u = f.a % 10; return f.op === '+' ? u > 0 && u + f.b > 10 : f.a > 10 && u > 0 && f.b > u; };
-    const T10 = mtTen, ret = (kind, make, see) => quick ? null : { type: 'make-10-to-add', kind, make, see };
+    const T10 = mtTen, ret = (kind, make, see, F1, o1, L1) => quick ? null : mtwWire({ type: 'make-10-to-add', kind, make, see }, { F: F1 || F, o: o1 || {}, L: L1 });
     const fx = f => `${f.a} ${f.op} ${f.b}`, both = F.length === 2 ? 'both answers' : F.length === 3 ? 'the 3 answers' : 'the answer';
     const NL = /^Use the number line$/, TF = /^Use the ten frames$/;
     const R = mtRange(F), L = mtLay(F), nR = F.length, WH = { W: 660, H: nR * 150 }, all = o => () => mtRows(F, R, nR, o);
@@ -30558,8 +30633,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (!ok([/^Complete the sentence$/, /^Complete$/, /^Make the ten first$/])) return null;
       if (F.some(f => f.op !== '+' || f.a > 9 || !cross(f))) return null;
       const o = { restAsk: true }, make = [].concat(...F.map(f => mtMake(f, L, o, nR > 1 ? `${fx(f)}: ` : '')));
-      if (nR === 1) { const r = mtOne(F[0], o); r.see[3].text = `So write the rest of ${F[0].b} after 10 +.`; return ret('same-as-10', r.make, r.see); }
-      return ret('same-as-10', make, across(o).concat([{ text: 'So write the rest after each 10 +.', pic: all(o) }]));
+      if (nR === 1) { const r = mtOne(F[0], o); r.see[3].text = `So write the rest of ${F[0].b} after 10 +.`; return ret('same-as-10', r.make, r.see, F, o); }
+      return ret('same-as-10', make, across(o).concat([{ text: 'So write the rest after each 10 +.', pic: all(o) }]), F, o);
     }
     if (F.some(f => f.ten)) return null;
 
@@ -30572,7 +30647,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (!ok(pats) || (pair && H.some(h => !NL.test(h) && !TF.test(h)))) return null;
       const mk = { text: `Make ${N}: ${N === 20 ? '2 full ten frames' : `${N / 10 - 1} tens and 1 full ten frame`}.`, pic: () => mtSub(f2, 0, LN) }, so = { text: 'So write both answers.', pic: all() };
       if (help) return ret('from-tens', [mk, { text: `Take ${b} from one full ten frame. That is 10 − ${b}.`, pic: () => mtSub(f2, 1, LN) }, { text: `The other ${N === 20 ? 'ten stays' : 'tens stay'}. That is ${N} − ${b}.`, pic: () => mtSub(f2, 1, LN) }],
-        [{ text: `10 − ${b}: start at 10. Jump back ${b}.`, pic: () => mtRows(F, R, 0) }, { text: `${N} − ${b}: start at ${N}. Jump back ${b}, the same jump.`, pic: () => mtRows(F, R, 1) }, so]);
+        [{ text: `10 − ${b}: start at 10. Jump back ${b}.`, pic: () => mtRows(F, R, 0) }, { text: `${N} − ${b}: start at ${N}. Jump back ${b}, the same jump.`, pic: () => mtRows(F, R, 1) }, so], F, {}, LN);
       return ret('from-tens', [mk, { text: `${fx(f1)}: take ${f1.b} from one full ten frame.`, pic: () => mtSub(f1, 1, LN) }, { text: `${fx(f2)}: make ${N} again. Take ${f2.b} from one full ten frame.`, pic: () => mtSub(f2, 1, LN) }],
         F.map((f, i) => ({ text: `${fx(f)}: start at ${N}. Jump back ${f.b}.`, pic: () => mtRows(F, R, i) })).concat([so]));
     }
@@ -30592,7 +30667,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const r = mtOne(f, { tenAsk: true });
       r.make[1].text = `Move ${n} blue to fill the ten first. That is ${fx(f1)}.`; r.make[2].text = `Count the blue counters left. That is ${fx(f2)}.`;
       r.see[1].text = `${fx(f1)}: start at ${f.a}. Jump ${n} to the next ten.`; r.see[2].text = `${fx(f2)}: jump ${f2.b} more.`; r.see[3].text = 'So write both answers.';
-      return ret('fill-first', r.make, r.see);
+      return ret('fill-first', r.make, r.see, [f], { tenAsk: true });
     }
 
     /* ---- same-start: 16 + 4 = 16 + 5 = 16 + 6 = (the first lands on the ten; each next one takes a little more) */
@@ -30607,7 +30682,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         .concat(more.map(({ f, d }) => ({ text: `${fx(f)}: take ${d} more from the full ten.`, pic: () => mtSub(f, 2, L) })));
       const see = [{ text: `${fx(f1)}: start at ${f1.a}. Jump${bk} ${n} to the ten.`, pic: () => mtRows(F, R, 0, o) }]
         .concat(rest.map((f, i) => ({ text: `${fx(f)}: jump${bk} ${n} to the ten. Then jump${bk} ${f.b - n} more.`, pic: () => mtRows(F, R, i + 1, o) })));
-      return ret('same-start', make, see.concat([{ text: `So write ${both}.`, pic: all(o) }]));
+      return ret('same-start', make, see.concat([{ text: `So write ${both}.`, pic: all(o) }]), F, o);
     }
 
     /* ---- mixed: 58 + 5 = 61 − 6 = (each across a ten); pattern: 11 − 4 = 13 − 6 = 15 − 8 = "What do you notice?" */
