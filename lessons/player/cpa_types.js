@@ -26818,6 +26818,120 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     }
     return null;
   }
+  // ---- the volume steps (23 Dec): the same solid in every step, built, counted and multiplied layer by layer. M.k: 'cub' (a, b, c, len, dep, hei labels;
+  // rows: cubes, not lengths; miss: {V, u}; ab: {n, h, w1, w2} layers of n cubes), 'cells' (cells, side), 'parts' (cells with p, pull), 'two' (A, B, pos, u, joined)
+  function volRun(M) {
+    const pr = (x, y, z) => [x + y * .5, -z - y * .42], f1 = v => v.toFixed(1);
+    const frame = (items, K, MW, MH, m) => { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; items.forEach(b => [[0, 0, 0], [1, 1, 1], [0, 1, 1], [1, 0, 0], [1, 1, 0], [0, 0, 1]].forEach(([i, j, l]) => { const [px, py] = pr(b.x + i * b.a, b.y + j * b.b, b.z + l * b.c); x0 = Math.min(x0, px); x1 = Math.max(x1, px); y0 = Math.min(y0, py); y1 = Math.max(y1, py); }));
+      const k = Math.min(K, MW / (x1 - x0), MH / (y1 - y0)); return { k, P: (x, y, z) => { const [px, py] = pr(x, y, z); return [m[3] + (px - x0) * k, m[0] + (py - y0) * k]; }, w: (x1 - x0) * k + m[1] + m[3], h: (y1 - y0) * k + m[0] + m[2] }; };
+    const box = (P, b) => { const f = VO_FC[b.col || 'blue'], { x, y, z, a, b: d, c } = b, pt = A => A.map(p => `${f1(p[0])},${f1(p[1])}`).join(' '), q = (A, i) => `<polygon points="${pt(A)}" fill="${b.dash ? 'none' : f[i]}" stroke="${b.dash ? GOLD : INK}" stroke-width="${b.dash ? 3 : 1.7}"${b.dash ? ' stroke-dasharray="8 6"' : ''} stroke-linejoin="round"/>`, ln = (p, r) => `<line x1="${f1(p[0])}" y1="${f1(p[1])}" x2="${f1(r[0])}" y2="${f1(r[1])}" stroke="${INK}" stroke-width="1.1" opacity=".6"/>`;
+      let s = q([P(x, y, z), P(x + a, y, z), P(x + a, y, z + c), P(x, y, z + c)], 0) + q([P(x, y, z + c), P(x + a, y, z + c), P(x + a, y + d, z + c), P(x, y + d, z + c)], 1) + q([P(x + a, y, z), P(x + a, y + d, z), P(x + a, y + d, z + c), P(x + a, y, z + c)], 2);
+      if (b.grid) { for (let i = 1; i < a; i++) s += ln(P(x + i, y, z), P(x + i, y, z + c)) + ln(P(x + i, y, z + c), P(x + i, y + d, z + c)); for (let l = 1; l < c; l++) s += ln(P(x, y, z + l), P(x + a, y, z + l)) + ln(P(x + a, y, z + l), P(x + a, y + d, z + l)); for (let j = 1; j < d; j++) s += ln(P(x, y + j, z + c), P(x + a, y + j, z + c)) + ln(P(x + a, y + j, z), P(x + a, y + j, z + c)); }
+      return s; };
+    const N = (x, y, v, z, o) => txt(f1(x), f1(y), v, Object.assign({ size: z, w: 800, fill: v === '?' ? GK_ASK : INK }, o || {})), halo = s => s.replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="4" ');
+    const front = (P, k, x, z, a, c) => { const p = P(x, 0, z + c); return [p[0] - 1, p[1] - 1, a * k + 2, c * k + 2]; };
+    const calc = l => { const T = l.replace(/^[A-Z]: /, '').split(' '), v = [gkN(T[0])], op = []; for (let i = 1; i < T.length; i += 2) { const b = gkN(T[i + 1]); if (T[i] === '×') v[v.length - 1] *= b; else if (T[i] === '÷') v[v.length - 1] /= b; else { op.push(T[i]); v.push(b); } } let r = v[0]; op.forEach((o, i) => { r = o === '+' ? r + v[i + 1] : r - v[i + 1]; }); return r; };
+    // loose cubes in rows (per in a row), a number on each: from..to come one by one
+    const loose = (G, x, y, c, per, cols, from, to, num) => { let s = '', late = ''; for (let i = 0; i < to; i++) { const X = x + (i % per) * c * 1.62, Y = y + Math.floor(i / per) * c * 1.62 + c * .42, P = (a, b, l) => { const [px, py] = pr(a, b, l); return [X + px * c, Y + c + py * c]; }, v = num ? num(i) : null, h = box(P, { x: 0, y: 0, z: 0, a: 1, b: 1, c: 1, col: cols(i) }) + (v == null ? '' : N(X + c / 2, Y + c / 2 + 1, v, c * .5)); if (i < from) s += h; else late += G([X - 2, Y - c * .42 - 2, c * 1.5 + 4, c * 1.42 + 4], h); } return { s, late }; };
+    const say = (z, t, last, L, st) => { const m = Object.assign({}, z, { tour: '', t }), mk = st === 'make', c = M.c || 0;
+      if (st !== 'make' && !z.init) { m.init = true; }
+      if (last) { m.fin = true; m.ph = ''; m.tens = z.tens ? M.nAll : 0; m.ten0 = m.tens; if (M.k === 'cells') m.cnt = M.lays.map((_, i) => i); if (M.miss) m.run = true; return m; }
+      if (M.k === 'cub') {
+        if (mk) { if (/^(?:Build|Make) 1 layer/.test(t)) { m.n = 1; m.tour = 'rows'; } else if (/^Stand a tower/.test(t)) { m.tow = true; m.tour = 'tower'; } else if (/^Keep adding|^Count in/.test(t)) { m.n = c; m.run = true; m.tour = 'stack'; } else if (/^Build more|^Stack/.test(t)) { m.n = c; m.tour = 'stack'; } return m; }
+        m.n = c;
+        const lay1 = /top layer: \d+ rows?|1 layer|bottom layer|The base is/i.test(t) && !/Multiply the cubes in 1 layer/.test(t); if (lay1) { m.hl = true; m.tour = M.ab ? 'w1' : 'layer'; }
+        if (/Count the layers|There are (?:about )?\d+ layers|makes \d+ layers|The solid is \d+/.test(t)) { m.cl = true; if (!lay1 || /Count the layers/.test(t)) m.tour = 'count'; m.cq = !/\d+ (?:layers|cm tall|m tall)|layers: \d/.test(t.replace(/1 layer/g, '')); }
+        const two = new RegExp(`\\d+ × ${c}(?!\\d)`).test(t.replace(M.a ? `${M.a} × ${M.b}` : '@', '').replace(M.a ? `${M.b} × ${M.a}` : '@', ''));
+        if (/Multiply the cubes in 1 layer|Then multiply by|layers\. Multiply\.$/.test(t) && !two) { m.ph = `? × ${c}`; if (!m.tour) m.tour = 'count'; m.cl = true; } else if (two) { m.ph = ''; if (!m.tour) m.tour = 'count'; m.cl = true; }
+        if (/Divide \d+ by the cubes/.test(t)) { m.ph = `${M.miss.V} ÷ ?`; m.tour = 'dash'; } else if (/Divide: /.test(t)) { m.ph = ''; m.tour = 'dash'; }
+        if (/^Count in \d+s/.test(t)) { m.run = true; m.tour = 'stack'; }
+        if (/^Circle|^Read the story/.test(t)) m.tour = /^Circle/.test(t) ? 'labs' : ''; if (/^Circle/.test(t)) m.circ = true;
+      } else if (M.k === 'cells') {
+        if (mk) { if (/^Build/.test(t)) m.tour = 'build'; else { m.off = true; m.tour = 'off'; } return m; }
+        if (/^Take the solid apart/.test(t)) m.tour = 'apart'; if (/^Count the cubes in each layer/.test(t)) { m.cnt = M.lays.map((_, i) => i); m.tour = 'cubes'; m.now = m.cnt; }
+        const w = []; if (/^Bottom layer/.test(t)) w.push(0); if (/Middle layer/.test(t)) w.push(1); if (/(?:^|\. ?)Top layer/.test(t)) w.push(M.lays.length - 1); if (w.length) { m.cnt = (z.cnt || []).concat(w); m.now = w; m.tour = 'cubes'; }
+        if (/^Add the layers/.test(t)) { m.tour = 'names'; if (!/\d \+ \d/.test(t)) m.ph = M.lays.map(l => M.cells.filter(q => q.l === l).length).join(' + '); }
+        if (/in 1 row\. Count the rows/.test(t)) { m.tour = 'rowc'; } else if (/^Touch each cube|^Start at the bottom|^Say one number|^Count the cubes you see/.test(t)) { m.tour = 'cubes'; m.now = [0]; m.num = true; }
+      } else if (M.k === 'parts') {
+        if (mk) { if (/^Build/.test(t)) m.tour = 'build'; else { m.pull = true; m.tour = 'AB'; } return m; } m.pull = true;
+        if (/blue cubes in A/.test(t)) { m.tour = 'A'; m.pA = true; m.cq = true; } else if (/hidden cubes too: /.test(t)) { m.tour = 'A'; m.cq = true; } else if (/yellow cubes in B/.test(t)) { m.tour = 'B'; m.pB = true; } else if (/^Add the cubes/.test(t)) { m.tour = 'nm'; m.ph = '? + ?'; }
+      } else {
+        const big = L.some(q => /1 layer only/.test(q));
+        if (mk) { if (/prism A/.test(t)) { m.A = big ? 1 : M.A[2]; m.tour = 'bA'; m.last = 'A'; } else if (/prism B/.test(t)) { m.B = big ? 1 : M.B[2]; m.tour = 'bB'; m.last = 'B'; } else { m['t' + z.last] = true; m.tour = 't' + z.last; } if (/together/.test(t)) m.join = true; return m; }
+        if (!z.init) m.join = M.joined && L.some(q => /Split|Draw a line/.test(q)); if (/^Split|^Draw/.test(t)) { m.join = false; m.tour = 'AB'; m.lab = true; } if (/^Circle/.test(t)) { m.tour = 'AB'; m.circ = true; }
+        if (/^Add|Add A and B|Find the volume of A and of B/.test(t)) { m.hl = ''; m.tour = 'AB'; m.ph = /\d \+ \d/.test(t) ? '' : '? + ?'; } else if (/volume of A(?!.*B)|^(?:Part|Block) ?A/.test(t)) { m.hl = 'A'; m.tour = 'dA'; m.lab = true; m.join = false; } else if (/volume of B(?!.*A)|^(?:Part|Block) ?B/.test(t)) { m.hl = 'B'; m.tour = 'dB'; m.lab = true; m.join = false; }
+      }
+      if (/^Count the tens/.test(t)) { m.tens = 10; m.ten0 = 0; m.tour = 'tens'; } else if (z.tens && /\d/.test(t)) { const v = Math.max(...(t.replace(/\d+ ones?/g, '').match(/\d+/g) || [0]).map(Number)); if (v > z.tens) { m.ten0 = z.tens; m.tens = v; m.tour = 'tens'; } }
+      if (/^So (?:write|circle)|^Find your answer/.test(t)) m.tour = 'ask';
+      return m; };
+    const draw = (z, L, j, last, st) => {
+      const mk = st === 'make', G = gkTour(); let s = '', late = '', W, H; const nm = r => { if (M.k === 'two' && M.A.join() !== M.B.join()) { if (r.l === M.A.join(' × ')) r.l = 'A: ' + r.l; else if (r.l === M.B.join(' × ')) r.l = 'B: ' + r.l; } return r; };
+      const all = gkRows(L), RR = mk ? [] : gkRows(L.slice(0, j + 1)).map(nm), RA = mk ? [] : all.map(nm);
+      if (M.miss && !mk) [RR, RA].forEach(R => { for (let i = R.length; i--;) if (/^\d+ × \d+ × /.test(R[i].l)) R.splice(i, 1); });
+      if (!mk) { const ph = L.some(t => /Multiply the cubes in 1 layer|Multiply\.$|Divide \d+ by|Then multiply|^Add the/.test(t)); if (ph && !RA.some(r => / \+ /.test(r.l)) && RA.length < 3) RA.push({ l: M.k === 'two' || M.k === 'parts' ? '? + ?' : M.k === 'cells' ? M.lays.map(() => '0').join(' + ') : '? × 00', r: '?' }); if (z.ph) RR.push({ l: z.ph, r: '?' });
+        if (last) RR.forEach(r => { if (r.r === '?' && !/\?/.test(r.l)) r.r = fmt(calc(r.l)); }); if (z.tour === 'ask' && RR.length) RR[RR.length - 1].tour = true; }
+      const Q = GK_ASK, tn = !mk && L.some(t => /^Count the tens/.test(t)), right = RA.length > 0, MW = right ? 430 : 560;
+      if (M.k === 'cub') {
+        const { a, b, c } = M, grid = !M.ab && a <= 12 && b <= 12, lW = M.ab ? 236 : M.miss ? 120 : 84, F = frame([{ x: 0, y: 0, z: 0, a, b, c }], tn ? 46 : 70, MW, tn ? 170 : 320, [M.miss && !mk ? 40 : 14, lW, 40, M.hei || M.miss ? 118 : 60]), { P, k } = F; W = F.w; H = F.h;
+        const lay = (l, col) => box(P, { x: 0, y: 0, z: l, a, b, c: 1, grid, col }), z1 = Math.max(15, Math.min(24, k * .8)), ln = l => P(0, 0, l + .5), cnt = (l, v) => N(ln(l)[0] - 14, ln(l)[1] + 1, v, z1, { anchor: 'end' }), tot = (l, v) => { const p = P(a, b, l + .5); return N(p[0] + 10, p[1], v, Math.min(22, z1 + 2), { anchor: 'start' }); }, n1 = M.miss ? a * b : 0;
+        const shown = M.miss && !mk && !z.run ? 1 : z.n || 0;
+        for (let l = 0; l < shown; l++) { const c1 = (mk ? l === 0 : z.hl && (M.rows === 'top' ? l === c - 1 : l === 0)) ? 'gold' : 'blue', h = lay(l, c1), isN = z.tour === 'stack' && l > 0;
+          if (z.tour === 'rows' && !M.ab) { for (let r = b - 1; r >= 0; r--) { const p = P(0, r, 1), q = P(a, r, 0); late += G([p[0] - 2, p[1] - .42 * k - 2, a * k + .5 * k + 4, 1.42 * k + 4], box(P, { x: 0, y: r, z: 0, a, b: 1, c: 1, grid, col: 'gold' })); void q; } }
+          else if (z.tour === 'rows') late += G(front(P, k, 0, 0, a, 1), h);
+          else if (isN) late += G(front(P, k, 0, l, a, 1), h + (M.miss ? tot(l, fmt(n1 * (l + 1))) + (l === c - 1 && !z.fin ? cnt(l, '?') : cnt(l, l + 1)) : cnt(l, l + 1)));
+          else { if (z.tour === 'stack') late += G(front(P, k, 0, 0, a, 1), cnt(0, 1) + (M.miss ? tot(0, fmt(n1)) : '')); else if (z.run) late += tot(l, fmt(n1 * (l + 1))) + cnt(l, l === c - 1 && !z.fin ? '?' : l + 1); s += h; } }
+        if (z.tow) { const t0 = z.tour === 'tower'; for (let l = 0; l < c; l++) { const h = (l ? box(P, { x: 0, y: 0, z: l, a: 1, b: 1, c: 1, col: 'blue' }) : '') + cnt(l, l + 1); late += t0 ? G(front(P, k, 0, l, 1, 1), h) : h; } }
+        if (M.miss && !mk && !z.run) { const h = box(P, { x: 0, y: 0, z: 1, a, b, c: c - 1, dash: true }); s += h; if (z.tour === 'dash') late += G(front(P, k, 0, 1, a, c - 1)); }
+        const pl = P(a / 2, 0, 0), pd = P(a, b / 2, 0), ph = P(0, 0, c / 2), lz = 23, showD = M.len && (!M.rows || mk || z.hl || z.fin), labs = [], ring = z.circ && !z.hl ? GOLD : null;
+        if (showD) { const t = mk ? [`${a}`, `${b}`] : [M.len, M.dep]; s += N(pl[0], pl[1] + 24, t[0], lz, { w: 700 }) + N(pd[0] + 12, pd[1] + 8, t[1], lz, { w: 700, anchor: 'start' }); labs.push([pl[0] - t[0].length * 7 - 6, pl[1] + 8, t[0].length * 14 + 12, 32], [pd[0] + 6, pd[1] - 9, t[1].length * 14 + 12, 32]); }
+        if ((M.hei || M.miss) && !mk) { const v = M.miss ? (z.fin ? `${c} ${M.miss.u}` : '?') : M.hei, x = P(0, 0, 0)[0] - 46; if (v) { s += N(x, ph[1], v, 23, { w: M.miss ? 800 : 700, anchor: 'end', fill: M.miss ? (z.fin ? BLUE : Q) : INK }); labs.push([x - v.length * 14 - 6, ph[1] - 17, v.length * 14 + 12, 34]); } }
+        if (M.miss && !mk) s += N(W / 2, 18, `volume ${M.miss.V} ${M.miss.u}³`, 23, { w: 700 });
+        if (M.ab) { const p1 = P(a, b, .5), p2 = P(a, b, c - .5), t1 = `1 layer: ${M.ab.w1}${M.ab.n} cubes`, t2 = `${M.ab.w2}${M.ab.h} layers`; if (!mk || z.n) { s += N(p1[0] + 12, p1[1] + 6, t1, 20, { w: 700, anchor: 'start' }); labs.push([p1[0] + 6, p1[1] - 11, t1.length * 11.6 + 12, 34]); } if (!mk || z.n === c || z.tow) { s += N(p2[0] + 12, p2[1], t2, 20, { w: 700, anchor: 'start' }); labs.push([p2[0] + 6, p2[1] - 17, t2.length * 11.6 + 12, 34]); } if (z.tour === 'w1') late += G(front(P, k, 0, 0, a, 1)) + G(labs[0]); }
+        if (ring) labs.forEach(q => { s += gkRing(q, 0, GOLD, 3.4); }); if (z.tour === 'labs') labs.forEach(q => { late += G(q); });
+        if (z.tour === 'layer') { const tp = M.rows === 'top' || M.rows && c === 1; if (tp) for (let r = 0; r < b; r++) { const p = P(0, r + 1, c); late += G([p[0] - .5 * k - 1, p[1] - 1, (a + .5) * k + 2, .42 * k + 2]); } else { late += G(front(P, k, 0, 0, a, 1)); } labs.slice(0, 2).forEach(q => { if (showD) late += G(q); }); }
+        if (z.cl && !(M.miss)) for (let l = 0; l < c; l++) { const v = z.cq && l === c - 1 ? '?' : l + 1, h = cnt(l, v); late += z.tour === 'count' ? G(front(P, k, 0, l, a, 1), h) : h; }
+      } else if (M.k === 'cells') {
+        const C = M.cells, srt = (p, q) => q.d - p.d || p.l - q.l || p.c - q.c, unit = (q, x) => ({ x: (x || 0) + q.c, y: q.d, z: q.l, a: 1, b: 1, c: 1 });
+        if (mk || !M.side) { const F = frame(C.map(q => unit(q)), mk ? 62 : 84, mk ? 300 : 460, 300, [14, 24, 20, mk || !L.some(t => /Count the rows/.test(t)) ? 24 : 44]), { P, k } = F; W = F.w; H = F.h; const B = q => { const p = P(q.c, q.d + 1, q.l + 1); return [p[0] - .5 * k - 2, p[1] - 2, 1.5 * k + 4, 1.42 * k + 4]; };
+          const D0 = C.slice().sort(srt); D0.forEach(q => { const h = box(P, Object.assign(unit(q), { col: z.off ? 'pale' : 'blue' })); if (z.tour === 'build') late += G(B(q), h); else s += h; });
+          const face = q => !C.some(e => e.c === q.c && e.l === q.l && e.d === q.d - 1) ? P(q.c + .5, q.d, q.l + .5) : !C.some(e => e.c === q.c && e.d === q.d && e.l === q.l + 1) ? P(q.c + .5, q.d + .5, q.l + 1) : P(q.c + 1, q.d + .5, q.l + .5);
+          const ord = C.slice().sort((p, q) => p.l - q.l || p.d - q.d || p.c - q.c), num = (q, i) => { const p = face(q), v = i === ord.length - 1 && !z.fin ? '?' : i + 1; return N(p[0], p[1] + 1, v, Math.min(30, k * .4), z.fin && i === ord.length - 1 ? { fill: BLUE } : null); };
+          if (z.tour === 'rowc') { const R = [...new Set(C.map(q => q.d))].sort((p, q) => p - q), r0 = ord.filter(q => q.d === R[0]); r0.forEach((q, i) => { const p = face(q); late += G(B(q), N(p[0], p[1] + 1, i + 1, Math.min(30, k * .4))); }); R.forEach((d, i) => { const x0 = Math.min(...C.map(q => q.c)), x1 = Math.max(...C.map(q => q.c)) + 1, p = P(x0, d + 1, 1), e = d ? P(x0, d + .5, 1) : P(x0, 0, .5); late += G([p[0] - .5 * k - 2, p[1] - 2, (x1 - x0 + .5) * k + 4, 1.42 * k + 4], N(e[0] - (d ? 24 : 18), e[1], i + 1, 26)); }); }
+          else if (z.num || z.fin && !z.tens) ord.forEach((q, i) => { late += z.tour === 'cubes' ? G(B(q), num(q, i)) : num(q, i); });
+          if (mk) { const per = C.length > 10 ? 5 : C.length > 6 ? 4 : 3, c = Math.min(46, 260 / (per * 1.62)), rws = Math.ceil(C.length / per), PW = per * c * 1.62 + 30, PH = rws * c * 1.62 + 10; if (z.off) { const u = loose(G, W + 16, Math.max(8, (H - PH) / 2), c, per, () => 'blue', 0, C.length, i => i === C.length - 1 ? '?' : i + 1); s += u.s; late += u.late; } if (PH > H) { const dy = (PH - H) / 2; void dy; H = PH + 8; } W += PW + 10; } }
+        else { const XS = [], WL = []; { let x = 0; M.lays.forEach(l => { const it = C.filter(q => q.l === l), c0 = Math.min(...it.map(q => q.c)), c1 = Math.max(...it.map(q => q.c)) + 1, dd = Math.max(...it.map(q => q.d)) + 1; XS.push(x - c0); WL.push(x + (c1 - c0) / 2); x += Math.max(c1 - c0 + dd * .5, 1.7) + .8; }); }
+          const nL = M.lays.length, X = q => XS[M.lays.indexOf(q.l)], flat = C.map(q => Object.assign({}, q, { l: 0, L: M.lays.indexOf(q.l), x: X(q) })), F = frame(flat.map(q => unit(q, q.x)), tn ? 50 : 74, 600, 300, [14, 40, 44, 30]), { P, k } = F; W = F.w; H = F.h; const names = i => i === 0 ? 'bottom' : i === nL - 1 ? 'top' : nL === 3 ? 'middle' : `layer ${i + 1}`;
+          const B = q => { const p = P(q.x + q.c, q.d + 1, 1); return [p[0] - .5 * k - 2, p[1] - 2, 1.5 * k + 4, 1.42 * k + 4]; };
+          for (let i = 0; i < nL; i++) { const it = flat.filter(q => q.L === i), h = it.slice().sort(srt).map(q => box(P, unit(q, q.x))).join(''), n = it.length, sh = (z.cnt || []).includes(i), p = P(WL[i], 0, 0), lb = N(p[0], p[1] + 26, sh ? `${names(i)}: ${n}` : names(i), 23, { w: 700 }), xs = it.map(B), bb = [Math.min(...xs.map(q => q[0])), Math.min(...xs.map(q => q[1]))]; bb.push(Math.max(...xs.map(q => q[0] + q[2])) - bb[0], Math.max(...xs.map(q => q[1] + q[3])) - bb[1]);
+            if (z.tour === 'apart') late += G(bb, h + lb); else { s += h; const now = z.tour === 'cubes' && (z.now || []).includes(i); if (sh && !z.tens) it.slice().sort((p, q) => p.d - q.d || p.c - q.c).forEach((q, e) => { const u = P(q.x + q.c + .5, q.d + .5, 1), fr = !it.some(r => r.c === q.c && r.d === q.d - 1), v = fr ? P(q.x + q.c + .5, q.d, .5) : u, t = N(v[0], v[1] + 1, e + 1, Math.min(26, k * .42)); late += now ? G(B(q), t) : t; }); if (now) late += G([p[0] - 60, p[1] + 9, 120, 34], lb); else s += lb; if (z.tour === 'names') late += G([p[0] - 60, p[1] + 9, 120, 34]); } } }
+      } else if (M.k === 'parts') {
+        const C = M.cells, g = M.pull, off = q => q.p ? g : [0, 0], cu = (q, on) => ({ x: q.c + (on ? off(q)[0] : 0), y: q.d, z: q.l + (on ? off(q)[1] : 0), a: 1, b: 1, c: 1, col: q.p ? 'gold' : 'blue' }), F = frame(C.map(q => cu(q, 1)).concat(C.map(q => cu(q, 0))), 66, MW, 300, [14, 40, 44, 50]), { P, k } = F; W = F.w; H = F.h; const on = !!z.pull, B = q => { const u = cu(q, on), p = P(u.x, u.y + 1, u.z + 1); return [p[0] - .5 * k - 2, p[1] - 2, 1.5 * k + 4, 1.42 * k + 4]; };
+        const D0 = C.slice().sort((p, q) => q.d - p.d || p.l - q.l || p.c - q.c); (z.tour === 'build' ? C.slice().sort((p, q) => p.p - q.p || q.d - p.d || p.l - q.l || p.c - q.c) : D0).forEach(q => { const h = box(P, cu(q, on)); if (z.tour === 'build') late += G(B(q), h); else s += h; });
+        const part = w => { const it = C.filter(q => q.p === w), ls = [...new Set(it.map(q => q.l))].sort((p, q) => p - q), face = q => { const u = cu(q, on); return !it.some(e => e.c === q.c && e.l === q.l && e.d === q.d - 1) ? P(u.x + .5, u.y, u.z + .5) : !it.some(e => e.c === q.c && e.d === q.d && e.l === q.l + 1) ? P(u.x + .5, u.y + .5, u.z + 1) : P(u.x + 1, u.y + .5, u.z + .5); }; return { it, ls, face }; };
+        const layT = (w, q0) => { const { it, ls, face } = part(w); let n = 0, h = ''; if (ls.length > 1 && it.length > 4) ls.forEach((l, i) => { const m = it.filter(q => q.l === l), x = Math.min(...m.map(q => cu(q, on).x)), x1 = Math.max(...m.map(q => cu(q, on).x)) + 1, u = cu(m[0], on), p = P(x, 0, u.z + .5); n += m.length; h += G(front(P, k, x, u.z, x1 - x, 1), N(w ? P(x1, m[0].d, u.z + .5)[0] + .5 * k * (Math.max(...m.map(q => q.d)) + 1) + 22 : p[0] - 22, p[1] + 1, q0 && i === ls.length - 1 ? '?' : n, 24)); });
+          else it.slice().sort((p, q) => p.l - q.l || p.d - q.d || p.c - q.c).forEach((q, i, A) => { const p = face(q); h += G(B(q), N(p[0], p[1] + 1, q0 && i === A.length - 1 ? '?' : i + 1, Math.min(28, k * .42))); }); return h; };
+        if (z.tour === 'A') late += layT(0, z.cq); if (z.tour === 'B') late += layT(1, true); if (z.tour === 'AB') late += layT(0, true) + layT(1, true);
+        [0, 1].forEach(w => { const { it } = part(w), us = it.map(q => cu(q, on)), x = (Math.min(...us.map(u => u.x)) + Math.max(...us.map(u => u.x)) + 1) / 2, up = Math.min(...us.map(u => u.z)) > .5, p = up ? P(Math.max(...us.map(u => u.x)) + 1.9, 0, us[0].z + .5) : P(x, 0, 0), t = (w ? 'B' : 'A') + (z.fin ? `: ${it.length}` : ''); s += N(p[0], p[1] + (up ? 0 : 26), t, 25, { w: 800, fill: w ? '#8a5a00' : '#2a5db0' }); if (z.tour === 'nm') late += G([p[0] - 24, p[1] + (up ? -18 : 8), 48, 36]); });
+      } else {
+        const { A, B, pos } = M, side = pos.how === 'side', gp = 1.3, bigM = L.some(q => /1 layer only/.test(q)), q1 = side ? { x: pos.x + Math.sign(pos.x) * gp, y: pos.y, z: 0 } : { x: pos.x, y: pos.y, z: pos.z + Math.sign(pos.z) * gp }, bs = { x: A[0] + 2.2, y: 0, z: 0 }, joinP = { x: pos.x, y: pos.y, z: pos.z };
+        const at = mk ? (bigM ? bs : z.join ? joinP : bs) : z.join ? joinP : q1, it = (p, D) => ({ x: p.x, y: p.y, z: p.z, a: D[0], b: D[1], c: D[2] }), o0 = { x: 0, y: 0, z: 0 }, F = frame([it(o0, A)].concat(mk ? [it(bs, B)].concat(bigM ? [] : [it(joinP, B)]) : [it(joinP, B), it(q1, B)]), 60, mk ? 560 : MW, 300, [30, 92, 42, 96]), { P, k } = F; W = F.w; H = F.h;
+        const U = M.u ? ' ' + M.u : '', put = (n, p, D) => { const c0 = z.hl && z.hl !== n && !z.fin ? 'pale' : n === 'A' ? 'blue' : 'gold', gr = D[0] <= 12 && D[1] <= 12, nl = mk ? z[n] || 0 : D[2], tn = z.tour; let h = '', lt = '';
+          const fr = (l, c) => { const e = P(p.x, p.y, p.z + l + c); return [e[0] - 2, e[1] - 2, D[0] * k + 4, c * k + 4]; };
+          if (mk) { for (let l = 0; l < nl; l++) { const b1 = box(P, { x: p.x, y: p.y, z: p.z + l, a: D[0], b: D[1], c: 1, grid: gr, col: c0 }); if (tn === 'b' + n) lt += G(fr(l, 1), b1 + (nl > 1 ? (n === 'B' && p.x > 0 ? N(fr(l, 1)[0] + (D[0] + D[1] * .5) * k + 12, fr(l, 1)[1] + k / 2 - .42 * k * D[1], l + 1, Math.min(22, k * .8), { anchor: 'start' }) : N(fr(l, 1)[0] - 10, fr(l, 1)[1] + k / 2 + 2, l + 1, Math.min(22, k * .8), { anchor: 'end' })) : '')); else h += b1; }
+            if (z['t' + n]) for (let l = 0; l < D[2]; l++) { const e = P(p.x, p.y, p.z + l + 1), b1 = (l ? box(P, { x: p.x, y: p.y, z: p.z + l, a: 1, b: 1, c: 1, col: c0 }) : '') + N(e[0] - 10, e[1] + k / 2, l + 1, Math.min(22, k * .8), { anchor: 'end' }); if (tn === 't' + n) lt += G([e[0] - 2, e[1] - 2, k + 4, k + 4], b1); else h += b1; } }
+          else h += box(P, { x: p.x, y: p.y, z: p.z, a: D[0], b: D[1], c: D[2], grid: gr && D[2] <= 12 && k > 13, col: c0 });
+          const m = P(p.x + D[0] / 2, p.y, p.z + (mk && nl === 1 ? .5 : D[2] / 2)), nB = P(p.x + D[0] / 2, p.y, p.z), col = n === 'A' ? '#2a5db0' : '#8a5a00', lz = 21;
+          if (!mk || nl) { const y = mk ? nB[1] + 24 : m[1], c1 = mk && !side && n === 'B' && z.join ? [P(p.x + D[0], 0, p.z)[0] + D[1] * k * .5 + 26, m[1]] : [m[0], y]; const g1 = `<circle cx="${f1(c1[0])}" cy="${f1(c1[1])}" r="16" fill="#fff" stroke="${INK}" stroke-width="2"/>` + N(c1[0], c1[1] + 1, n, 20); if (tn === 'b' + n) lt += g1; else lt += g1; }
+          if (z.lab && !mk && !z.join) { const rt = side && (p.x > 0 || n === 'A' && pos.x < 0), e = P(p.x + D[0] / 2, p.y, p.z), top = !side && p.z > 0 || !side && n === 'A' && pos.z < 0, tE = P(p.x + D[0] / 2, p.y + D[1], p.z + D[2]), d = rt || !side ? P(p.x + D[0], p.y + D[1] / 2, p.z) : P(p.x, p.y + D[1] / 2, p.z + D[2]), hh = rt ? P(p.x + D[0], p.y + D[1], p.z + D[2] / 2) : P(p.x, p.y, p.z + D[2] / 2), T = (x, y, v, an) => { const w = v.length * 12.6, x0 = an === 'start' ? x : an === 'end' ? x - w : x - w / 2; lt += N(x, y, v, lz, { w: 700, fill: col, anchor: an || 'middle' }); return [x0 - 5, y - 17, w + 10, 32]; };
+            const bb = [top ? T(tE[0], tE[1] - 15, `${D[0]}${U}`) : T(e[0], e[1] + 22, `${D[0]}${U}`), rt || !side ? T(d[0] + 10, d[1] + 8, `${D[1]}${U}`, 'start') : T(d[0] - 8, d[1] - 6, `${D[1]}${U}`, 'end'), rt ? T(hh[0] + 10, hh[1], `${D[2]}${U}`, 'start') : T(hh[0] - 10, hh[1], `${D[2]}${U}`, 'end')]; if (tn === 'd' + n) bb.forEach(q => { lt += G(q); }); }
+          const bx = [fr(0, D[2])[0], fr(0, D[2])[1] - .42 * k * D[1], D[0] * k + .5 * k * D[1] + 4, D[2] * k + .42 * k * D[1] + 4]; if (tn === 'AB') lt += G(bx); if (z.circ && z.join) lt += '';
+          return { h, lt }; };
+        const a1 = put('A', o0, A), b1 = put('B', at, B), first = at.x < 0 || at.z < 0 ? [b1, a1] : at.z > 0 ? [a1, b1] : [a1, b1]; if (at.x > 0 && at.z === 0) { s += a1.h + b1.h; } else s += first[0].h + first[1].h; late += a1.lt + b1.lt; }
+      // cubes in tens and ones
+      if (L.some(t => /^Count the tens/.test(t)) && !mk) { const n = M.nAll, c = 36, col = i => M.per1 ? (Math.floor(i / M.per1) % 2 ? 'gold' : 'blue') : 'blue', x = 14, y = H + 6; if (z.tens) { const u = loose(G, x, y, c, 10, col, z.tour === 'tens' ? z.ten0 : z.tens, z.tens, i => i === n - 1 && !z.fin && false ? '?' : i + 1); s += u.s; late += u.late; } W = Math.max(W, 10 * c * 1.62 + 28); H += Math.ceil(n / 10) * c * 1.62 + 16; }
+      if (!RA.length) return svg(Math.ceil(W), Math.ceil(H), gkDefs + s + late);
+      const pt = gkPut(RA, RR, W, H, 27, z.fin && !(M.miss)); return svg(Math.ceil(pt.w), Math.ceil(pt.h), gkDefs + (pt.dx ? `<g transform="translate(${pt.dx.toFixed(1)} 0)">${s + late}</g>` : s + late) + pt.s); };
+    void halo; return { say, draw }; }
   // 2 prisms side by side: A blue, B gold
   function voTwo(A, B, u, vu, pic, quick, ret, pos, read) {
     if ([...A, ...B].some(v => !(v >= 1 && v <= 20)) || !vu) return null;
@@ -26836,8 +26950,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       { text: `Find the volume of A: ${A[0]} × ${A[1]} × ${A[2]}.`, pic: sc(1.6, true, 'A') }, { text: `Find the volume of B: ${B[0]} × ${B[1]} × ${B[2]}.`, pic: sc(1.6, true, 'B') },
       { text: 'Add the volume of A and the volume of B.', pic: sc(0, false) }, { text: `So write the total volume in ${vu}.` }];
     if (read) see.unshift(...read);
-    if (quick) return { type: 'volume', kind: 'two-prisms', make: [], see: [{ text: `Find the volume of A and of B. Add them.`, pic: sc(1.6, true) }] };
-    return ret('two-prisms', make, see);
+    const M2 = { k: 'two', A, B, pos, u, joined: pic };
+    if (quick) return gkDress({ type: 'volume', kind: 'two-prisms', make: [], see: [{ text: `Find the volume of A and of B. Add them.`, pic: sc(1.6, true) }] }, volRun(M2));
+    return ret('two-prisms', make, see, M2);
   }
   T.push({ id: 'volume', match(t, ctx) {
     ctx = ctx || {};
@@ -26849,8 +26964,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     let choice = false;
     { const mc = /^(.*\.) Circle its volume\. ?a\) ?\d+ cm³ ?b\) ?\d+ cm³ ?c\) ?\d+ cm³ ?d\) ?\d+ cm³$/.exec(w); if (mc) { w = mc[1] + ' Find its volume.'; choice = true; } }
     if (/\b(True|False|Circle|Explain|says?|Which|Draw|Yes|No|notice|right|wrong|correct|could|Write (?:3|one|a|2)|Design|greater|less|best|cone|sphere|can|cylinder|join|tower of|water|deep|whole solid|Omar|compare|same)\b|[<>“”]/i.test(w)) return null;
-    const ret = (kind, make, see) => { if (choice) see = see.slice(0, -1).concat([{ text: 'Find your answer in the list.' }, { text: 'So circle the volume.' }]);
-      return quick ? { type: 'volume', kind, make: [], see: [see[0]] } : { type: 'volume', kind, make, see }; };
+    const ret = (kind, make, see, M) => { if (choice) see = see.slice(0, -1).concat([{ text: 'Find your answer in the list.' }, { text: 'So circle the volume.' }]);
+      return gkDress(quick ? { type: 'volume', kind, make: [], see: [see[0]] } : { type: 'volume', kind, make, see }, volRun(M)); };
     // a box too big to build: 1 layer only, and a tower of cubes at one corner for the layers (the card: "Build 1 layer only")
     const bigMake = (a, b, c, vu, unit) => [{ text: `Build 1 layer only with ${mat(vu)}: ${a} long and ${b} wide.${unit === 'm' ? ' Each cube stands for 1 m³.' : ''}`, pic: () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: a <= 12 && b <= 12, col: 'gold', lab: { len: `${a}`, dep: `${b}` } }]) },
       { text: `Stand a tower of ${c} cubes at one corner to show the ${c} layers.`, pic: () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: a <= 12 && b <= 12, col: 'gold' }, { x: 0, y: 0, z: 1, a: 1, b: 1, c: c - 1, grid: true, col: 'blue', lab: { hei: `${c}` } }]) }];
@@ -26890,8 +27005,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = read.concat([{ text: lay, pic: base({ hl: 'bottom' }) },
         { text: `There are ${c} layers. Multiply the cubes in 1 layer by ${c}.`, pic: c <= 6 && c > 1 ? () => voScene(voCuboidItems(a, b, c, { apart: .6, hl: 'bottom' })) : base({ hl: 'bottom' }) },
         { text: soV(vu) }]);
-      if (quick) return { type: 'volume', kind: 'cuboid', make: [], see: [{ text: `Multiply ${a} × ${b} for 1 layer. Then multiply by ${c} layers.`, pic: base({ hl: 'bottom' }) }] };
-      return ret('cuboid', make, see);
+      const MC = { k: 'cub', a, b, c, nAll: a * b * c, per1: a * b, len: labs.len, dep: labs.dep, hei: labs.hei };
+      if (quick) return gkDress({ type: 'volume', kind: 'cuboid', make: [], see: [{ text: `Multiply ${a} × ${b} for 1 layer. Then multiply by ${c} layers.`, pic: base({ hl: 'bottom' }) }] }, volRun(MC));
+      return ret('cuboid', make, see, MC);
     }
     // ---- layers in the words: "4 cubes in each layer. 3 layers." (also about: an estimate)
     let sl = null;
@@ -26907,8 +27023,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const sm = /^A ([a-z ]+?) is about/.exec(w);
       const read = sm ? [{ text: 'Read the story two times.' }, { text: `Circle ${n} and ${h}.` }] : [];
       const see = read.concat([{ text: `1 layer is ${abN}${n} cubes.`, pic: slabs(true) }, { text: `There are ${ab}${h} layers. Multiply: ${n} × ${h}.`, pic: slabs(false, true) }, { text: sl.ab ? `So write the estimate in ${vu}.` : soV(vu) }]);
-      if (quick) return { type: 'volume', kind: sl.ab ? 'estimate' : 'layers', make: [], see: [{ text: `1 layer is ${abN}${n} cubes. There are ${ab}${h} layers. Multiply: ${n} × ${h}.`, pic: slabs(true) }] };
-      return ret(sl.ab ? 'estimate' : 'layers', make, see);
+      const MS = { k: 'cub', a: 5, b: 3, c: h, nAll: n * h, ab: { n, h, w1: abN, w2: ab } };
+      if (quick) return gkDress({ type: 'volume', kind: sl.ab ? 'estimate' : 'layers', make: [], see: [{ text: `1 layer is ${abN}${n} cubes. There are ${ab}${h} layers. Multiply: ${n} × ${h}.`, pic: slabs(true) }] }, volRun(MS));
+      return ret(sl.ab ? 'estimate' : 'layers', make, see, MS);
     }
     // ---- a missing height
     if ((m = /^The volume is (\d+) (cm|m)³\. (?:The base is (\d+) (cm|m) by (\d+) (cm|m)|The length is (\d+) (cm|m)\. The width is (\d+) (cm|m))\. Find the height\.(?: (\d+) × (\d+) × = (\d+))?$/.exec(w))) {
@@ -26920,7 +27037,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const make = [{ text: `Build 1 layer with cubes: ${a} by ${b}.${u === 'm' ? ' Each cube stands for 1 m³.' : ''}`, pic: () => voScene([{ x: 0, y: 0, z: 0, a, b, c: 1, grid: true, col: 'gold', lab: { len: `${a}`, dep: `${b}` } }]) },
         V > 60 ? { text: `Count in ${a * b}s, 1 layer at a time, up to ${V}. Count the layers.` } : { text: `Keep adding layers just like it until you use ${V} cubes. Count the layers.` }];
       const see = [{ text: `The base is ${a} ${u} by ${b} ${u}. 1 layer is ${a} × ${b} cubes.`, pic }, { text: `How many layers make ${V}? Divide ${V} by the cubes in 1 layer.` }, { text: `So write the height in ${u}.` }];
-      return ret('missing-height', make, see);
+      return ret('missing-height', make, see, { k: 'cub', a, b, c: V / (a * b), len: `${a} ${u}`, dep: `${b} ${u}`, miss: { V, u } });
     }
     // ---- 2 prisms in the words
     if ((m = new RegExp(`^Prism A is ${D3} by ${D3} by ${D3}\\. Prism B is ${D3} by ${D3} by ${D3}\\. Find the total volume\\.(?: A = (?:cm³|m³) B = (?:cm³|m³) Total = (?:cm³|m³))?$`).exec(w))) {
@@ -26947,8 +27064,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `The bottom layer is ${a} ${u} by ${b} ${u}: ${a} × ${b} cubes.`, pic: base({ hl: 'bottom' }) },
         { text: `The solid is ${c} ${u} tall. That makes ${c} layers. Multiply the cubes in 1 layer by ${c}.`, pic: c <= 6 && c > 1 ? () => voScene(voCuboidItems(a, b, c, { apart: .6, hl: 'bottom' })) : base({ hl: 'bottom' }) },
         { text: soV(vu) }];
-      if (quick) return { type: 'volume', kind: 'cuboid', make: [], see: [{ text: `Multiply ${a} × ${b} for 1 layer. Then multiply by ${c} layers.`, pic: base({ hl: 'bottom' }) }] };
-      return ret('cuboid', make, see);
+      const MC = { k: 'cub', a, b, c, nAll: a * b * c, per1: a * b, len: labs.len, dep: labs.dep, hei: labs.hei };
+      if (quick) return gkDress({ type: 'volume', kind: 'cuboid', make: [], see: [{ text: `Multiply ${a} × ${b} for 1 layer. Then multiply by ${c} layers.`, pic: base({ hl: 'bottom' }) }] }, volRun(MC));
+      return ret('cuboid', make, see, MC);
     }
     // unit cubes
     if (/\d+ cm, \d+ cm|2 prisms|2 blocks|of the solid/.test(q) && !/^Find the volume\.$/.test(q)) return null;
@@ -26964,7 +27082,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const make = [{ text: 'Build the solid with blue cubes for A and yellow cubes for B.', pic: pic({}) }, { text: 'Pull B away from A. Count the cubes in each part.', pic: bxC > axC ? pic({ dx: apart }) : null }];
       const see = [{ text: `Count the blue cubes in A${layered(A) ? ', layer by layer' : ''}. Count the hidden cubes too.`, pic: bxC > axC ? pic({ dx: apart }) : pic({}) },
         { text: `Count the yellow cubes in B${layered(B) ? ', layer by layer' : ''}.` }, { text: 'Add the cubes in A and the cubes in B.' }, { text: 'So write the total number of cubes.' }];
-      return ret('parts-count', make, see);
+      const pulls = bxC > axC ? [1.2, 0] : Math.min(...B.map(c => c.l)) > Math.max(...A.map(c => c.l)) ? [0, 1] : [0, 0];
+      return ret('parts-count', make, see, { k: 'parts', cells, pull: pulls });
     }
     if (gs.some(g => g.cells.some(c => c.fill !== gs[0].cells[0].fill))) return null;
     let cells, laid = false;
@@ -26985,8 +27104,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `Look at the top layer: ${row}.`, pic: sol({ hl: 'top' }) },
         { text: 'Count the layers. Every layer is the same, even the hidden ones.', pic: sol({ apart: .6, hl: 'top' }) },
         { text: 'Multiply the cubes in 1 layer by the number of layers.' }, { text: soV(vu) }];
-      if (quick) return { type: 'volume', kind: 'layers', make: [], see: [{ text: `1 layer has ${row}. Count the layers. Multiply.`, pic: sol({ apart: .6, hl: 'top' }) }] };
-      return ret('layers', make, see);
+      const ML = { k: 'cub', a: C, b: Dp, c: H, nAll: cells.length, per1: C * Dp, len: `${C}`, dep: `${Dp}`, rows: 'top' };
+      if (quick) return gkDress({ type: 'volume', kind: 'layers', make: [], see: [{ text: `1 layer has ${row}. Count the layers. Multiply.`, pic: sol({ apart: .6, hl: 'top' }) }] }, volRun(ML));
+      return ret('layers', make, see, ML);
     }
     const lays = [...new Set(cells.map(c => c.l))].sort((a, b) => a - b), apart = lays.length > 1 && cells.some(c => cells.some(e => e !== c && e.l === c.l));
     const hidden = cells.some(c => cells.some(e => e.l === c.l + 1 && e.c === c.c && e.d === c.d) && cells.some(e => e.l === c.l && e.c === c.c && e.d === c.d - 1) && cells.some(e => e.l === c.l && e.c === c.c - 1 && e.d === c.d));
@@ -27001,8 +27121,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       : [{ text: hidden ? (full ? 'Count 1 layer. Count the layers.' : 'Count the cubes you see. Count the hidden cubes too.')
         : lays.length === 1 && cells.length >= 4 && cells.length === new Set(cells.map(q => q.c)).size * new Set(cells.map(q => q.d)).size && new Set(cells.map(q => q.d)).size > 1 ? 'Count the cubes in 1 row. Count the rows.'   // 1 full layer (spot check, 21 Dec)
         : 'Touch each cube once as you count it.', pic: all({}) }, { text: soV(vu) }];
-    if (quick) return { type: 'volume', kind: 'count', make: [], see: [see[0]] };
-    return ret('count', make, see);
+    return ret('count', make, see, { k: 'cells', cells, lays, side: apart, nAll: cells.length });
   } });
 
   /* ---------------------------------------------------------------- multiply-by-2-digit: a 2- to 4-digit number times a 2-digit number (G4-G5)
