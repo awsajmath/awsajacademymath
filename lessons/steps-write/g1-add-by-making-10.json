@@ -357,9 +357,9 @@
   "goal": "We find: 8 + 5 = ?",
   "steps": [
    "How many does 8 need to make 10?",
-   "Split 5: fill the ten, then the rest.",
-   "Start at 8. Jump to 10.",
-   "Jump the rest.",
+   "8 needs 2. Split 5 into 2 and the rest.",
+   "Start at 8. Jump 2 to 10.",
+   "The rest is 3. Jump 3 more.",
    "So 8 + 2 = 10 and 10 + 3 = 13. 8 + 5 = 13."
   ],
   "why": "We make the next ten first. Then we add the rest.",
@@ -369,7 +369,8 @@
    "8 + 5 = 13."
   ],
   "answer": "8 + 2 = 10. 10 + 3 = 13. 8 + 5 = 13.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0, {"e": 1}], ["eq", "8 + [?] = 10", 38]]}, {"k": "gk", "p": [["pw", "5", ["2", "?"]], ["tf", 8, 2]]}, {"k": "line", "lo": 6, "hi": 16, "step": 1, "lab": 1, "ring": [8], "jumps": [[8, 10, "+2"]]}, {"k": "line", "lo": 6, "hi": 16, "step": 1, "lab": [6, 7, 8, 9, 10, 11, 12, 14, 15, 16], "ask": [13], "ring": [8], "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, [{"k": "line", "lo": 6, "hi": 16, "step": 1, "lab": 1, "ring": [13], "jumps": [[8, 10, "+2"], [10, 13, "+3"]]}, {"k": "gk", "p": [["eq", "8 + 2 = {b:10}", 32], ["eq", "10 + {b:3} = {b:13}", 32], ["eq", "8 + 5 = {b:13}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: 9 + 7 as 10 + a number.",
@@ -386,6 +387,7 @@
    "9 + 7 = 10 + 6."
   ],
   "answer": "9 + 7 is the same as 10 + 6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 1], ["eq", "9 + 1 = 10", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "?"]], ["tf", 9, 1]]}, {"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "ring": [9], "jumps": [[9, 10, "+1"], [10, 16, "+ ?"]]}, [{"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "ring": [9], "jumps": [[9, 10, "+1"], [10, 16, "+6"]]}, {"k": "gk", "p": [["eq", "9 + 7 = 10 + {b:6}", 38]]}]]
  }
 }

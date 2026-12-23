@@ -161,7 +161,8 @@
    "7,000 is 70 hundreds."
   ],
   "answer": "There are 70 hundreds in 7,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"], "top": "7,000"}]}, [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"], "top": "7,000"}]}, {"k": "eq", "rows": ["1 thousand = 10 hundreds"], "size": 34}], [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"]}]}, {"k": "cards", "items": ["10", "20", "30", "40", "50", "60", "?"], "w": 7}, {"k": "eq", "rows": ["hundreds"], "size": 26}], [{"k": "bar", "rows": [{"n": [7, 1, "1,000", "o"]}]}, {"k": "cards", "items": ["10", "20", "30", "40", "50", "60", "70"], "w": 7, "now": [6]}, {"k": "gk", "p": [["eq", "7,000 = {b:70} hundreds", 42]]}]]
  },
  "youdo-4": {
   "goal": "We find: 30 hundreds = ? thousands, and the number.",

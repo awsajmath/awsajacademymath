@@ -451,7 +451,8 @@
    "25 and 10 make 35."
   ],
   "answer": "Circle 25 dh and 10 dh.",
-  "note": "Exit answer key is empty; the guide gives 25 + 10 (or 25 + 5 + 5)."
+  "note": "Exit answer key is empty; the guide gives 25 + 10 (or 25 + 5 + 5).",
+  "keep": [{"k": "own", "crop": [-6, -6, 550, 170], "marks": [["ring", 0, 0, 110, 110], ["t", 55, 140, "25", "k", 32]]}, {"k": "own", "crop": [-6, -6, 550, 170], "marks": [["ring", 0, 0, 110, 110], ["ring", 118, 3, 103, 104], ["t", 55, 140, "25", "k", 32], ["t", 112, 140, "+", "k", 32], ["t", 170, 140, "10", "k", 32]]}, {"k": "own", "crop": [-6, -6, 550, 170], "marks": [["ring", 0, 0, 110, 110], ["ring", 118, 3, 103, 104], ["t", 55, 140, "25", "k", 34], ["t", 170, 140, "35", "k", 34]]}, [{"k": "own", "h": 150, "marks": [["ring", 0, 0, 110, 110], ["ring", 118, 3, 103, 104]]}, {"k": "gk", "p": [["eq", "25 dh + 10 dh = {b:35 dh}", 36]]}]]
  },
  "youdo-4": {
   "goal": "We find: 2 ways to make 20 dh.",

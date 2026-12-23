@@ -145,7 +145,8 @@
    "Use the new number each time."
   ],
   "answer": "9, 15, 21, 27, 33.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 9, "hi": 33, "step": 6, "ask": [15, 21, 27, 33], "ring": [9]}, {"k": "line", "lo": 9, "hi": 33, "step": 6, "ask": [15, 21, 27, 33], "jumps": [[9, 15, "+ 6"]]}, {"k": "line", "lo": 9, "hi": 33, "step": 6, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]], "ask": []}, [{"k": "line", "lo": 9, "hi": 33, "step": 6, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]], "ring": [15, 21, 27, 33]}, {"k": "gk", "p": [["eq", "9, {b:15}, {b:21}, {b:27}, {b:33}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the pattern that starts at 6 and adds 2.",

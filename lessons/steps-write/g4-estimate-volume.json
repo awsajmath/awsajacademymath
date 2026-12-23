@@ -111,7 +111,8 @@
    "About 24 cm³."
   ],
   "answer": "About 24 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "fill": 1, "t": "1 layer: 6 cubes"}, [{"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "fill": 4, "t": "about 4 layers"}, {"k": "gk", "p": [["eq", "6 × 4 = [?]", 34]]}], [{"k": "box", "l": 3, "w": 2, "h": 4, "cubes": true, "fill": 4}, {"k": "gk", "p": [["eq", "6 × 4 = {b:24}", 34], ["eq", "about {b:24} cm³", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the prism.",
@@ -507,5 +508,22 @@
     ["So circle the solid where cubes leave gaps. Think: does a square corner fit in a curved side?", {"k": "own", "marks": [], "crop": [0, 0, 581, 227]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is the real volume of the can greater or less than 25 cm³?",
+  "steps": [
+   "The cubes are square. The can is round.",
+   "The cubes leave gaps at the round sides of the can.",
+   "The gaps are inside the can too. The can holds more than the 25 cubes.",
+   "So circle greater."
+  ],
+  "why": "The 25 cubes do not fill the gaps, so the can's real volume is more than 25 cm³.",
+  "say": [
+   "The can is round.",
+   "The cubes leave gaps.",
+   "The volume is greater."
+  ],
+  "answer": "Greater. The cubes leave gaps, so the real volume is more than 25 cm³.",
+  "keep": [{"k": "gk", "p": [["opt", ["greater", "less"], {"per": 4}]]}, {"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, [{"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, {"k": "gk", "p": [["eq", "cubes leave gaps", 34]]}], [{"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, {"k": "gk", "p": [["eq", "can > 25 cm³", 34]]}], [{"k": "shape", "shapes": [{"reg": 24, "grid": true, "t": "the can from the top"}]}, {"k": "gk", "p": [["opt", [["greater", "now"], "less"], {"per": 2}]]}]]
  }
 }

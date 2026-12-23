@@ -98,7 +98,8 @@
    "14 more chose blue."
   ],
   "answer": "17 − 3 = 14. 14 more children chose blue than red.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 10, 64, 158, 48], ["ring", 10, 120, 158, 48]]}, {"k": "own", "marks": [["ring", 178, 64, 168, 48], ["ring", 178, 120, 168, 48]]}, {"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "14 more", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = 14"]}]]
  },
  "ido-0": {
   "goal": "We find: how many people swim on Thursday.",

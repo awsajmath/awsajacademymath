@@ -235,7 +235,8 @@
    "67 + 3 = 70."
   ],
   "answer": "67 + 3 = 70.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 7, {"lab": "67"}]]}, {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "jumps": [[67, 70, "+?"]], "ring": [67, 70]}, {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "jumps": [[67, 68, "1"], [68, 69, "2"], [69, 70, "3"]]}, [{"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": [60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70], "jumps": [[67, 70, "+3"]], "ring": [70]}, {"k": "gk", "p": [["eq", "67 + {b:3} = 70", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: 64 + ? = 70.",

@@ -60,7 +60,8 @@
    "It is even."
   ],
   "answer": "Even. 5 × 8 = 40.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "story", "nums": ["5", "8"], "q": "Is 5 × 8 even or odd?"}, [{"k": "arr", "r": 2, "c": 20, "cuts": [4, 8, 12, 16]}, {"k": "gk", "p": [["eq", "5 groups of 8, all in pairs", 28]]}], [{"k": "arr", "r": 2, "c": 20, "cuts": [4, 8, 12, 16]}, {"k": "gk", "p": [["eq", "5 × 8 = 40", 32], ["eq", "40 ends in 0", 32]]}], [{"k": "arr", "r": 2, "c": 20, "cuts": [4, 8, 12, 16]}, {"k": "gk", "p": [["eq", "5 × 8 = 40", 32]]}, {"k": "gk", "p": [["opt", [["even", "now"], "odd"], {"per": 4}]]}]]
  },
  "ido-1": {
   "goal": "We find: 4 × 3. We compare the 2 column and the 4 column.",
@@ -525,5 +526,22 @@
     4
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the 2 missing numbers in the 4 column.",
+  "steps": [
+   "Look down the 4 column: 8, then 12. Each row adds 4.",
+   "12 + 4 = 16.",
+   "16 + 4 = 20.",
+   "So the missing numbers are 16 and 20."
+  ],
+  "why": "Each row is 1 more group of 4.",
+  "say": [
+   "Each row adds 4.",
+   "12 + 4 = 16.",
+   "16 + 4 = 20."
+  ],
+  "answer": "The missing numbers are 16 and 20.",
+  "keep": [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]]}, {"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "16", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 88], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}]
  }
 }

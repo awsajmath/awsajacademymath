@@ -577,5 +577,22 @@
     ["So circle taller or shorter. Then find 2 parts of 10 cm.", [{"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "10 cm", "b", 24], ["t", 278, 38, "10 cm", "b", 24], ["t", 378, 38, "10 cm", "b", 24], ["t", 278, -16, "30 cm", "n", 24]], "h": 210, "crop": [0, -38, 440, 208]}, {"k": "cards", "items": ["taller", "shorter", ["? cm", "Omar's plant"]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: >, < or = for 3/5 × 40 ○ 40.",
+  "steps": [
+   "Look at the number 40 is multiplied by: 3/5.",
+   "Compare 3/5 with 1: 3/5 is less than 1.",
+   "Multiplying by a number less than 1 makes the number smaller.",
+   "So 3/5 × 40 < 40. Circle <."
+  ],
+  "why": "3/5 of 40 is only part of 40, so it is less than 40.",
+  "say": [
+   "3/5 is less than 1.",
+   "The answer is smaller.",
+   "Circle <."
+  ],
+  "answer": "3/5 × 40 < 40",
+  "keep": [{"k": "eq", "rows": ["[3/5] × 40 ○ 40"]}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.2, "fmt": "f5", "lab": [0, 0.2, 0.4, 0.6, 0.8, 1], "pts": [[0.6, "3/5", "r"]], "ring": [1]}, {"k": "eq", "rows": ["3/5 < 1"]}], {"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "b"]]}, {"lab": "3/5 × 40", "parts": [[24, "3/5 × 40", "o"], [16, "", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "b"]]}, {"lab": "3/5 × 40", "parts": [[24, "3/5 × 40", "o"], [16, "", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "3/5 × 40 {b:<} 40", 36]]}]]
  }
 }

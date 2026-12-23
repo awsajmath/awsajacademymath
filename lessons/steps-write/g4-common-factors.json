@@ -432,7 +432,8 @@
    "Common factors: 1, 2 and 4."
   ],
   "answer": "The common factors of 20 and 32 are 1, 2 and 4.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "cards", "items": ["1 × 20", "2 × 10", "4 × 5"], "w": 3}, [{"k": "cards", "items": ["1 × 20", "2 × 10", "4 × 5"], "w": 3}, {"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"]], "first": true}], [{"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"]], "first": true}, {"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"], "w": 3}], {"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"], ["32", "1", "2", "4", "8", "16", "32"]], "first": true}, {"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"], ["32", "1", "2", "4", "8", "16", "32"]], "first": true, "ring": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3]]}, [{"k": "tab", "rows": [["20", "1", "2", "4", "5", "10", "20"], ["32", "1", "2", "4", "8", "16", "32"]], "first": true, "ring": [[0, 1], [0, 2], [0, 3], [1, 1], [1, 2], [1, 3]]}, {"k": "gk", "p": [["eq", "common factors: {b:1, 2, 4}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the greatest common factor of 28 and 42.",
@@ -451,7 +452,8 @@
    "The greatest is 14."
   ],
   "answer": "The common factors of 28 and 42 are 1, 2, 7 and 14, and the greatest is 14.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "cards", "items": ["1 × 28", "2 × 14", "4 × 7"], "w": 3}, {"k": "tab", "rows": [["28", "1", "2", "4", "7", "14", "28"]], "first": true}, {"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true}, {"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true, "ring": [[0, 1], [0, 2], [0, 6], [0, 7], [1, 1], [1, 2], [1, 6], [1, 7]]}, [{"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true, "ring": [[0, 1], [0, 2], [0, 6], [0, 7], [1, 1], [1, 2], [1, 6], [1, 7]]}, {"k": "eq", "rows": ["1, 2, 7, 14 → greatest = ?"], "size": 34}], [{"k": "tab", "rows": [["28", "1", "2", "", "4", "", "7", "14", "", "28", ""], ["42", "1", "2", "3", "", "6", "7", "14", "21", "", "42"]], "first": true, "ring": [[0, 7], [1, 7]]}, {"k": "gk", "p": [["eq", "greatest common factor: {b:14}", 36]]}]]
  },
  "youdo-7": {
   "goal": "We decide: do we agree with Mo about the factors of 15 and 45?",

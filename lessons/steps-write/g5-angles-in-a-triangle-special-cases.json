@@ -90,7 +90,8 @@
    "130° ÷ 2 = 65°."
   ],
   "answer": "a = 65°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 211, 199, 50, 50], ["ring", 441, 199, 50, 50]]}, {"k": "own", "marks": [["t", 515, 416, "a", "r", 34], ["ring", 118, 376, 100, 70], ["ring", 480, 376, 100, 70]]}, [{"k": "own", "h": 230, "marks": [["t", 515, 416, "a", "r", 34]]}, {"k": "bar", "rows": [{"parts": [[50, "50°", "b"], [130, "130°", "y"]], "top": "180°"}]}], [{"k": "own", "h": 230, "marks": [["t", 515, 416, "a", "r", 34]]}, {"k": "bar", "rows": [{"parts": [[50, "50°", "b"], [65, "a", "y"], [65, "a", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["130° ÷ 2 = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 515, 416, "a", "r", 34], ["t", 272, 412, "65°", "b", 38]]}, {"k": "bar", "rows": [{"parts": [[50, "50°", "b"], [65, "65°", "y"], [65, "65°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["130° ÷ 2 = 65°"]}]]
  },
  "ido-0": {
   "goal": "We find: angle a in the equilateral triangle.",
@@ -347,7 +348,8 @@
    "180° ÷ 3 = 60°."
   ],
   "answer": "Each angle is 60°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "shape", "shapes": [{"reg": 3, "ticks": [1, 1, 1], "ang": ["?", "?", "?"]}]}, [{"k": "shape", "shapes": [{"reg": 3, "ticks": [1, 1, 1], "ang": ["?", "?", "?"]}], "h": 210}, {"k": "bar", "rows": [{"parts": [[180, "180°", "b"]]}]}], [{"k": "shape", "shapes": [{"reg": 3, "ticks": [1, 1, 1], "ang": ["?", "?", "?"]}], "h": 210}, {"k": "bar", "rows": [{"n": [3, 60, "?", "b"], "top": "180°"}], "h": 210}, {"k": "eq", "rows": ["180° ÷ 3 = ?"]}], [{"k": "shape", "shapes": [{"reg": 3, "ticks": [1, 1, 1], "ang": ["60°", "60°", "60°"]}], "h": 210}, {"k": "bar", "rows": [{"n": [3, 60, "60°", "b"], "top": "180°"}], "h": 210}, {"k": "eq", "rows": ["180° ÷ 3 = 60°"]}]]
  },
  "pre-0": {
   "goal": "We find: the sum of the angles in a triangle.",

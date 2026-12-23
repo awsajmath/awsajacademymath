@@ -243,7 +243,8 @@
    "Reem spends QR 7 and 25 dh."
   ],
   "answer": "QR 7 and 25 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[150, "QR 1, 50 dh", "b"], [150, "QR 1, 50 dh", "b"], [425, "QR 4 and 25 dh", "o"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["drink", "1", "50"], ["drink", "1", "50"], ["sandwich", "4", "25"], ["Total", "6", "?"]], "hc": [1]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["drink", "1", "50"], ["drink", "1", "50"], ["sandwich", "4", "25"], ["Total", "6", "125"]], "hc": [2]}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh = QR 1", "g"], [25, "25", "y"]], "top": "125 dh"}]}, {"k": "gk", "p": [["eq", "125 dh = QR 1 and 25 dh", 30]]}], [{"k": "bar", "rows": [{"parts": [[150, "QR 1, 50 dh", "b"], [150, "QR 1, 50 dh", "b"], [425, "QR 4 and 25 dh", "o"]], "top": "QR 7 and 25 dh"}]}, {"k": "gk", "p": [["eq", "6 + 1 = 7", 32], ["eq", "{b:QR 7 and 25 dh}", 32]]}]]
  },
  "youdo-2": {
   "goal": "We find: 4 × QR 1 and 25 dh = ?",

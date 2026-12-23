@@ -132,7 +132,8 @@
    "5 circles show 5 children."
   ],
   "answer": "5 circles.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "gk", "p": [["row", ["cu", [[1, "r"]], {}], ["t", "= 1 child", "n", 32]]]}, {"k": "grp", "n": 5, "each": 1, "done": 1, "names": ["child 1", "child 2", "child 3", "child 4", "child 5"]}, {"k": "grp", "n": 5, "each": 1, "done": 5, "names": ["child 1", "child 2", "child 3", "child 4", "child 5"]}, [{"k": "grp", "n": 5, "each": 1, "done": 5, "names": ["child 1", "child 2", "child 3", "child 4", "child 5"]}, {"k": "eq", "rows": ["5 children = 5 circles"]}]]
  },
  "pre-1": {
   "goal": "We find: 5, 10, ?, ?",
@@ -490,5 +491,22 @@
     ["So finish the last 3 shapes. Count the marks in each row. Write the totals.", {"k": "own", "marks": [["x", 10, 10, 52, 52], ["x", 80, 10, 52, 52], ["x", 150, 10, 52, 52], ["x", 220, 10, 52, 52], ["x", 290, 10, 52, 52], ["x", 10, 80, 52, 52], ["x", 80, 80, 52, 52], ["path", "M6,154 h340 v92 h-340 Z", "n"], ["line", 130, 154, 130, 246, "n"], ["line", 262, 154, 262, 246, "n"], ["t", 68, 177, "Circle", "k", 20], ["line", 154, 159.0, 154, 195.0, "n"], ["line", 170, 159.0, 170, 195.0, "n"], ["line", 186, 159.0, 186, 195.0, "n"], ["line", 202, 159.0, 202, 195.0, "n"], ["t", 304, 177, "?", "r", 22], ["line", 6, 200, 346, 200, "n"], ["t", 68, 223, "Star", "k", 20], ["line", 154, 205.0, 154, 241.0, "n"], ["line", 170, 205.0, 170, 241.0, "n"], ["line", 186, 205.0, 186, 241.0, "n"], ["t", 304, 223, "?", "r", 22]], "crop": [0, 0, 352, 254]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the tally marks for 13.",
+  "steps": [
+   "Tally marks go in groups of 5. Draw 4 lines, then 1 line across them.",
+   "Draw 1 more group of 5. That is 10.",
+   "10 to 13 is 3 more.",
+   "So 13 is 5 + 5 + 3: 2 groups of 5 and 3 more lines."
+  ],
+  "why": "Groups of 5 are quick to count: 5, 10, then 11, 12, 13.",
+  "say": [
+   "4 lines, 1 across: 5.",
+   "2 groups make 10.",
+   "3 more lines make 13."
+  ],
+  "answer": "2 groups of 5 and 3 more lines.",
+  "keep": [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"]]}, {"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"]]}, [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"]]}, {"k": "eq", "rows": ["10 + ? = 13"]}], [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"], ["line", 260, 98, 260, 146, "b"], ["line", 280, 98, 280, 146, "b"], ["line", 300, 98, 300, 146, "b"]]}, {"k": "eq", "rows": ["5 + 5 + 3 = 13"]}]]
  }
 }

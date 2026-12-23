@@ -64,7 +64,8 @@
    "Count to 10."
   ],
   "answer": "cone",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["trk", ["7 ?", "8 ?", "9 ?", "10 ?"], {}]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["trk", ["?"], {}]]]}], [{"k": "own", "marks": [["ring", 2, 3, 208, 68]]}, {"k": "gk", "p": [["row", ["sol", "cone", "7"], ["sol", "cuboid", "8"], ["sol", "pyramid", "9"], ["sol", "cone", "10"]]]}, {"k": "gk", "p": [["opt", [["cone", "now"], "cuboid", "pyramid"], {"per": 4}]]}]]
  },
  "ido-1": {
   "goal": "We find: the next shape in the pattern.",

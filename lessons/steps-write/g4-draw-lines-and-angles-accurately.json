@@ -347,7 +347,8 @@
    "110° is obtuse."
   ],
   "answer": "Obtuse. 110° is more than 90°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card.",
+  "keep": [{"k": "gk", "p": [["opt", ["acute", "obtuse"], {"per": 4}]]}, {"k": "angle", "parts": [[90, "90°", "g"]]}, {"k": "angle", "parts": [[90, "90°", "g"], [20, "", "y"]]}, [{"k": "angle", "parts": [[110, "110°", "y"]]}, {"k": "gk", "p": [["opt", ["acute", ["obtuse", "now"]], {"per": 4}]]}]]
  },
  "ido-0": {
   "goal": "We find: how to draw a 50° angle, and if it is acute or obtuse.",

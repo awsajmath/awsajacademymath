@@ -82,15 +82,16 @@
    "Boys and Bus: 18."
   ],
   "answer": "18 boys go by bus.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 68, 410, 64]]}, {"k": "own", "marks": [["ring", 4, 68, 410, 64], ["ring", 114, 4, 100, 256]]}, {"k": "own", "marks": [["ring", 4, 68, 410, 64], ["ring", 114, 4, 100, 256], ["ring", 120, 74, 88, 52]]}, {"k": "own", "marks": [["fill", 120, 74, 88, 52, "w"], ["t", 164, 100, "18", "b", 44], ["ring", 114, 68, 100, 64]]}]
  },
  "exit-1": {
   "goal": "We find: a and b.",
   "steps": [
-   "There are 2 boxes to find. Do one at a time.",
+   "There are 2 boxes to find: a and b. Do one at a time.",
    "a: look at the Girls row. Take the part away from the total: 22 − 9 = 13.",
    "b: look at the Swimming column. Add its 2 numbers: 7 + 13 = 20.",
-   "Check with the Total row: 20 + 22 = 42.",
+   "Check with the Total row: 22 + 20 = 42.",
    "So a = 13 and b = 20."
   ],
   "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
@@ -101,7 +102,8 @@
    "b = 7 + 13 = 20."
   ],
   "answer": "a = 22 − 9 = 13; b = 7 + 13 = 20.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 264, 132, 160, 64], ["ring", 264, 196, 160, 64]]}, [{"k": "own", "h": 230, "marks": [["ring", 114, 132, 410, 64]]}, {"k": "eq", "rows": ["22 − 9 = 13"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["ring", 264, 68, 160, 192]]}, {"k": "eq", "rows": ["7 + 13 = 20"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40], ["ring", 114, 196, 410, 64]]}, {"k": "eq", "rows": ["22 + 20 = 42"]}], [{"k": "own", "h": 230, "marks": [["fill", 268, 136, 152, 56, "w"], ["t", 344, 164, "13", "b", 40], ["fill", 268, 200, 152, 56, "w"], ["t", 344, 228, "20", "b", 40]]}, {"k": "eq", "rows": ["a = 13", "b = 20"]}]]
  },
  "ido-0": {
   "goal": "We find: how many girls go to Art club.",

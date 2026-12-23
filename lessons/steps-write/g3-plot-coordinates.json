@@ -44,7 +44,8 @@
    "Across 5, up 2."
   ],
   "answer": "P is at (5, 2): 5 across the x-axis, 2 up.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 61.6, 284.8, 261.6, 284.8, "b"]]}, {"k": "own", "marks": [["arrow", 61.6, 284.8, 261.6, 284.8, "b"], ["arrow", 261.6, 284.8, 261.6, 204.8, "r"]]}, {"k": "own", "marks": [["arrow", 61.6, 284.8, 261.6, 284.8, "b"], ["arrow", 261.6, 284.8, 261.6, 204.8, "r"], ["line", 251.60000000000002, 194.8, 271.6, 214.8, "b"], ["line", 251.60000000000002, 214.8, 271.6, 194.8, "b"], ["t", 287.6, 184.8, "P", "b", 36]]}]
  },
  "exit-1": {
   "goal": "We find: where to plot (0, 3).",
@@ -60,7 +61,8 @@
    "Then 3 up."
   ],
   "answer": "Q is on the y-axis at 3: 0 across, 3 up.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 48.6, 271.8, 26, 26]]}, {"k": "own", "marks": [["ring", 48.6, 271.8, 26, 26], ["arrow", 61.6, 284.8, 61.6, 164.8, "r"]]}, {"k": "own", "marks": [["ring", 48.6, 271.8, 26, 26], ["arrow", 61.6, 284.8, 61.6, 164.8, "r"], ["line", 51.6, 154.8, 71.6, 174.8, "b"], ["line", 51.6, 174.8, 71.6, 154.8, "b"], ["t", 87.6, 144.8, "Q", "b", 36]]}]
  },
  "ido-0": {
   "goal": "We find: where to plot (3, 7).",

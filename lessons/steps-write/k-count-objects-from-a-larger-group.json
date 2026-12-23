@@ -242,7 +242,8 @@
    "Ring the 5 apples."
   ],
   "answer": "5 apples are circled. The last number I said was 5.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 10, 3, 54, 62], ["t", 37, 86, "1", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "own", "marks": [["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "own", "marks": [["ring", 5, 1, 350, 64], ["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, [{"k": "own", "marks": [["ring", 5, 1, 350, 64], ["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "gk", "p": [["eq", "The last number is {b:5}", 34]]}]]
  },
  "youdo-3": {
   "goal": "We find: how to circle 4 balls.",

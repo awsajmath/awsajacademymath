@@ -322,7 +322,8 @@
    "It is 17:50."
   ],
   "answer": "5:50 p.m. is 17:50.",
-  "note": "Exit answer key is empty; 17:50 is worked out (p.m.: add 12)."
+  "note": "Exit answer key is empty; 17:50 is worked out (p.m.: add 12).",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [17.833333333333332, "5:50 p.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 5, 12, 17, 24], "pts": [[12, "noon", "g"]], "jumps": [[5, 17, "+12"]]}, {"k": "gk", "p": [["row", ["dig", "5:50"], ["t", "→", "k", 40], ["dig", "?:50"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 5, 50, {"lab": "5:50 p.m."}], ["t", "=", "k", 40], ["dig", "17:50"], {"gap": 30}]]}]
  },
  "exit-1": {
   "goal": "We find: 6:10 a.m. on the 24-hour clock.",
@@ -339,7 +340,8 @@
    "It is 06:10."
   ],
   "answer": "6:10 a.m. is 06:10.",
-  "note": "Exit answer key is empty; 06:10 is worked out (a.m.: keep the hour)."
+  "note": "Exit answer key is empty; 06:10 is worked out (a.m.: keep the hour).",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [6.166666666666667, "6:10 a.m.", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 24], "pts": [[12, "noon", "g"], [6, "6 → 06", "r"]], "jumps": []}, {"k": "gk", "p": [["row", ["dig", "6:10"], ["t", "→", "k", 40], ["dig", "?:10"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["clk", 6, 10, {"lab": "6:10 a.m."}], ["t", "=", "k", 40], ["dig", "06:10"], {"gap": 30}]]}]
  },
  "youdo-8": {
   "goal": "We find: 7:40 p.m. on the 24-hour clock.",

@@ -89,7 +89,8 @@
    "The volume is 750 mL."
   ],
   "answer": "Each interval is 250 mL. The volume is 750 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["ring", 70, 34, 64, 34], ["t", 118, 318, "0", "r", 35]], "crop": [0, 14, 350, 322]}, [{"k": "own", "marks": [["t", 118, 318, "0", "r", 28], ["path", "M176,321 Q206,289.75 176,258.5", "o"], ["path", "M176,252.5 Q206,221.25 176,190", "o"], ["path", "M176,184 Q206,152.75 176,121.5", "o"], ["path", "M176,115.5 Q206,84.25 176,53", "o"], ["t", 212, 289.75, "?", "k", 24], ["t", 212, 221.25, "?", "k", 24], ["t", 212, 152.75, "?", "k", 24], ["t", 212, 84.25, "?", "k", 24]], "crop": [0, 14, 350, 322], "h": 300}, {"k": "eq", "rows": ["1,000 ÷ 4 = ?"]}], {"k": "own", "marks": [["ring", 8, 170, 126, 36], ["path", "M176,184 Q206,152.75 176,121.5", "o"], ["t", 234, 152.75, "+ 1 step", "k", 26]], "crop": [0, 14, 350, 322]}, [{"k": "own", "marks": [["path", "M176,184 Q206,152.75 176,121.5", "o"], ["t", 232, 152.75, "+ 250 mL", "k", 18], ["t", 88, 118.5, "750 mL", "b", 22]], "crop": [0, 14, 350, 322], "h": 300}, {"k": "gk", "p": [["eq", "500 + 250 = {b:750} mL", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the volume in liters and milliliters.",

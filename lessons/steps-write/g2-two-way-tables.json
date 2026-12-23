@@ -95,7 +95,8 @@
    "20 more chose Football."
   ],
   "answer": "40 − 20 = 20. 20 more chose Football.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 58, 146, 50], ["ring", 4, 112, 146, 50]]}, {"k": "own", "marks": [["ring", 4, 58, 146, 50], ["ring", 4, 112, 146, 50], ["ring", 374, 58, 106, 50], ["ring", 374, 112, 106, 50]]}, [{"k": "own", "h": 150, "marks": [["ring", 374, 58, 106, 50], ["ring", 374, 112, 106, 50]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "?", "w", "d"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "?", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["40 − 20 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "20 more", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["40 − 20 = 20"]}]]
  },
  "ido-0": {
   "goal": "We find: how many girls chose Run.",
@@ -427,5 +428,22 @@
     ["So write the sum. Is the total 9? Circle True or False.", [{"k": "own", "marks": [["path", "M271,3 H387 V163 H271 Z", "r"]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the missing part of a row.",
+  "steps": [
+   "The row total is 12. One part is 7.",
+   "Draw a bar. The whole is 12. One part is 7.",
+   "Whole − part = the missing part.",
+   "So 12 − 7 = 5. The missing part is 5."
+  ],
+  "why": "The 2 parts of a row make the row total.",
+  "say": [
+   "The whole is 12.",
+   "One part is 7.",
+   "12 − 7 = 5."
+  ],
+  "answer": "12 − 7 = 5.",
+  "keep": [{"k": "story", "nums": ["row total 12", "one part 7"], "q": "What is the missing part?"}, {"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "5", "g"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = 5"]}]]
  }
 }

@@ -15,7 +15,8 @@
    "It is one half: 1/2."
   ],
   "answer": "The fraction is 1/2 (one half).",
-  "note": "The answer key is empty; the answer 1/2 is from the guide."
+  "note": "The answer key is empty; the answer 1/2 is from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 49, 4, 49, 94, "r"]], "h": 260}, {"k": "own", "marks": [["line", 49, 4, 49, 94, "k"], ["t", 26, 49, "1", "k", 25], ["t", 71, 49, "2", "k", 25]], "h": 260}, {"k": "own", "marks": [["fill", 6, 6, 43, 86, "b"], ["line", 49, 4, 49, 94, "k"]], "h": 260}, [{"k": "own", "marks": [["fill", 6, 6, 43, 86, "b"], ["line", 49, 4, 49, 94, "k"]], "h": 220}, {"k": "gk", "p": [["eq", "?/2", 60]]}], [{"k": "own", "marks": [["fill", 6, 6, 43, 86, "b"], ["line", 49, 4, 49, 94, "k"]], "h": 220}, {"k": "gk", "p": [["eq", "{b:1/2}", 60]]}]]
  },
  "exit-1": {
   "goal": "We decide: is one half shaded? We explain why.",

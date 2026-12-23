@@ -364,7 +364,29 @@
     ["Now each counter is a ten. 12 tens ÷ 4 = 3 tens. How much is 3 tens?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}]], ["eq", "12 tens ÷ 4 = 3 tens", 32]]}],
     ["So look at the number after =. Is it the same as 1 group of rods?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "1 group"}], ["eq", "120 ÷ 4 = 3", 40]]}]
    ],
-   "w": [0, 1, 2, 2]
+   "w": [
+    0,
+    1,
+    2,
+    2
+   ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 80 ÷ 2 and 80 ÷ 4.",
+  "steps": [
+   "Read the fact: 8 ÷ 2 = 4. Then 8 ÷ 4 = 2.",
+   "80 is 8 tens. Share 8 tens into 2 groups: 4 tens in each group.",
+   "Share 8 tens into 4 groups: 2 tens in each group.",
+   "So 80 ÷ 2 = 40 and 80 ÷ 4 = 20."
+  ],
+  "why": "8 tens work like 8 ones. The answer is in tens.",
+  "say": [
+   "8 ÷ 2 = 4.",
+   "80 is 8 tens.",
+   "Now say it in tens."
+  ],
+  "answer": "80 ÷ 2 = 40 and 80 ÷ 4 = 20.",
+  "keep": [[{"k": "grp", "n": 2, "each": 4}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "8 ÷ 4 = 2"]}], [{"k": "grp", "n": 2, "each": 0, "as": "txt", "t": "4 tens"}, {"k": "eq", "rows": ["8 tens ÷ 2 = 4 tens"]}], [{"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "2 tens"}, {"k": "eq", "rows": ["8 tens ÷ 4 = 2 tens"]}], [{"k": "bar", "rows": [{"n": [2, 40, "40", "r"], "top": "80"}, {"n": [4, 20, "20", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = 40", "80 ÷ 4 = 20"]}]]
  }
 }

@@ -108,7 +108,7 @@
   "goal": "We find: how many tens? What number?",
   "steps": [
    "Each full frame is 1 ten. Count the frames.",
-   "Count in 10s, 1 frame at a time.",
+   "Count in 10s, 1 number for each frame.",
    "So there are 4 tens. 4 tens = 40."
   ],
   "why": "Each frame is 10. 10, 20, 30, 40: 4 tens is 40.",
@@ -118,7 +118,8 @@
    "4 tens is 40."
   ],
   "answer": "There are 4 tens. 4 tens = 40.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
+  "keep": [-1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: how many tens? What number?",

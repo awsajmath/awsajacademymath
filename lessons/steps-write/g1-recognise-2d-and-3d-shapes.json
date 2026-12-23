@@ -578,5 +578,43 @@
     ["So count each kind of shape. Write how many.", {"k": "own", "marks": [["t", 692, 78, "?", "n", 26], ["t", 692, 138, "?", "n", 26], ["t", 692, 198, "?", "n", 26], ["t", 692, 258, "?", "n", 26]]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: which shapes are 2D and which are 3D.",
+  "steps": [
+   "A 2D shape is flat. A 3D shape is solid.",
+   "A is a triangle. C is a circle. They are flat.",
+   "B is a cylinder. D is a rectangular prism. They are solid.",
+   "So 2D shapes: A, C. 3D shapes: B, D."
+  ],
+  "why": "A and C are flat. B and D are solid.",
+  "say": [
+   "2D is flat.",
+   "3D is solid.",
+   "A and C are 2D. B and D are 3D."
+  ],
+  "answer": "2D shapes: A, C. 3D shapes: B, D.",
+  "keep": [[{"k": "own"}, {"k": "gk", "p": [["t", "2D: flat     3D: solid", "m", 26]]}], {"k": "own", "marks": [["ring", 3, 6, 78, 104], ["ring", 171, 6, 78, 104], ["t", 480, 92, "?", "b", 34]]}, {"k": "own", "marks": [["ring", 87, 6, 78, 104], ["ring", 255, 6, 78, 104], ["t", 480, 92, "A, C", "b", 34], ["t", 680, 92, "?", "b", 34]]}, {"k": "own", "marks": [["t", 480, 92, "A, C", "b", 34], ["t", 680, 92, "B, D", "b", 34]]}]
+ },
+ "exit-0": {
+  "goal": "We decide: is a cube a 3D shape?",
+  "steps": [
+   "A 2D shape is flat. A 3D shape is solid.",
+   "Look at the cube. You can hold it. It is solid.",
+   "So circle True. A cube is a 3D shape."
+  ],
+  "why": "A cube is solid, so it is a 3D shape.",
+  "say": [
+   "2D is flat.",
+   "3D is solid.",
+   "A cube is 3D."
+  ],
+  "answer": "True",
+  "pic": {
+   "fp": "1uapzcd",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "gk", "p": [["row", ["sh", "square", {"lab": "2D: flat"}], ["sol", "cube", "3D: solid"]]]}, {"k": "gk", "p": [["sol", "cube", "cube: solid"]]}, {"k": "gk", "p": [["sol", "cube", "cube: a 3D shape"], ["opt", [["True", "now"], "False"], {"per": 4}]]}]
  }
 }

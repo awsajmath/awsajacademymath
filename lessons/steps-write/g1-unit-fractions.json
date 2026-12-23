@@ -14,7 +14,8 @@
    "1 third is shaded."
   ],
   "answer": "1/3 is shaded.",
-  "note": "Answer key is empty; the answer (1/3) is taken from the guide."
+  "note": "Answer key is empty; the answer (1/3) is taken from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 84, 45, "1", "k", 25], ["t", 59, 88, "2", "k", 25], ["t", 34, 45, "3", "k", 25]], "h": 300}, {"k": "own", "marks": [["t", 84, 45, "1", "k", 25]], "h": 300}, [{"k": "own", "h": 220}, {"k": "gk", "p": [["eq", "1/3", 60]]}], [{"k": "own", "h": 220}, {"k": "gk", "p": [["eq", "{b:1/3}", 60]]}, {"k": "gk", "p": [["t", "one third", "b", 28]]}]]
  },
  "exit-1": {
   "goal": "We find: the unit fractions.",

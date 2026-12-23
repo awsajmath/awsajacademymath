@@ -482,5 +482,23 @@
    ]
   },
   "note": "Many answers are possible. Any triangle is right for 1. A parallelogram is also right for 2."
+ },
+ "exit-0": {
+  "goal": "We find: the shapes with an obtuse angle.",
+  "steps": [
+   "Look at the corners of each shape.",
+   "Use the corner of a sheet of paper. It is a right angle. An obtuse angle is wider.",
+   "Check A, B, C and D. Put a dot on each corner that is wider.",
+   "Check E, F, G and H the same way.",
+   "So circle B, D, F and H."
+  ],
+  "why": "An obtuse angle is wider than a right angle. B, D, F and H each have one or more.",
+  "say": [
+   "A right angle is a square corner.",
+   "Obtuse is wider.",
+   "B, D, F and H have an obtuse angle."
+  ],
+  "answer": "B, D, F and H",
+  "keep": [{"k": "own"}, {"k": "angle", "angles": [{"parts": [[90, "", "y"]], "t": "paper corner: right"}, {"parts": [[125, "", "o"]], "t": "wider: obtuse"}]}, {"k": "own", "crop": [-8, -10, 958, 190], "marks": [["dot", 412.5, 66.3, "r"], ["dot", 380.9, 121.1, "r"], ["dot", 317.6, 121.1, "r"], ["dot", 286, 66.3, "r"], ["dot", 317.6, 11.5, "r"], ["dot", 380.9, 11.5, "r"], ["dot", 797.9, 20.5, "r"], ["dot", 876.1, 112.5, "r"]]}, {"k": "own", "crop": [-8, 178, 958, 190], "marks": [["dot", 311.7, 222, "r"], ["dot", 837.2, 195, "r"], ["dot", 898.5, 239.5, "r"], ["dot", 875.1, 311.5, "r"], ["dot", 799.4, 311.5, "r"], ["dot", 776, 239.5, "r"]]}, {"k": "own", "crop": [-8, -10, 958, 392], "marks": [["ring", 262, -6, 174, 186], ["ring", 738, -6, 198, 186], ["ring", 232, 184, 234, 184], ["ring", 754, 184, 166, 186]]}]
  }
 }

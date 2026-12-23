@@ -216,8 +216,8 @@
  "exit-0": {
   "goal": "We find: 6.84 rounded to the nearest whole number and tenth.",
   "steps": [
-   "Whole number: 6.84 is between 6 and 7, after 6.5. It is nearer 7.",
-   "Nearest tenth: 6.84 is between 6.8 and 6.9, before 6.85. It is nearer 6.8.",
+   "Whole number: 6.84 is between 6 and 7. It is after halfway (6.5).",
+   "Nearest tenth: 6.84 is between 6.8 and 6.9. It is before halfway (6.85).",
    "So 6.84 rounds to 7 (nearest whole number) and 6.8 (nearest tenth)."
   ],
   "why": "6.84 is after halfway for the nearest whole number; before halfway for the nearest tenth.",
@@ -227,15 +227,15 @@
    "Go to the nearer one."
   ],
   "answer": "6.84 rounds to 7 (nearest whole number) and 6.8 (nearest tenth).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.5}, {"k": "line", "lo": 6.8, "hi": 6.9, "step": 0.01, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.85}, [{"k": "gk", "p": [["t", "nearest whole number: 7", "k", 26]]}, {"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.5, "ring": [7]}, {"k": "gk", "p": [["t", "nearest tenth: 6.8", "k", 26]]}, {"k": "line", "lo": 6.8, "hi": 6.9, "step": 0.01, "lab": "ends", "pts": [[6.84, "6.84", "o"]], "half": 6.85, "ring": [6.8]}]]
  },
  "exit-1": {
   "goal": "We find: 22.745 rounded to the nearest hundredth.",
   "steps": [
    "Count in hundredths: 22.745 is between 22.74 and 22.75.",
-   "Mark halfway: 22.745.",
-   "22.745 is exactly halfway.",
-   "Halfway rounds up to 22.75.",
+   "Mark halfway: 22.745. Our number is exactly halfway.",
+   "A number that is exactly halfway rounds up.",
    "So 22.745 rounds to 22.75."
   ],
   "why": "22.745 is exactly halfway between 22.74 and 22.75, and halfway rounds up.",
@@ -246,7 +246,8 @@
    "22.745 rounds to 22.75."
   ],
   "answer": "22.745 rounds to 22.75.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]]}, {"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]], "half": 22.745}, [{"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]], "half": 22.745, "h": 200}, {"k": "gk", "p": [["t", "halfway: round up", "k", 30]]}], {"k": "line", "lo": 22.74, "hi": 22.75, "step": 0.001, "lab": "ends", "pts": [[22.745, "22.745", "o"]], "half": 22.745, "jumps": [[22.745, 22.75, ""]], "ring": [22.75]}]
  },
  "youdo-2": {
   "goal": "We find: the numbers that round to 8.",

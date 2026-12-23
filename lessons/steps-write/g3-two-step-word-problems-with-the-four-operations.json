@@ -357,5 +357,23 @@
     ["So circle the bar that matches. Then add the 5 more. Write n.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Find the numbers: 3 plates, 7 dates each, 4 eaten.",
+   "Draw 3 equal parts of 7. How many dates in all?",
+   "Multiply first: 3 × 7 = 21 dates in all.",
+   "Draw a bar for 21. Cross out the 4 dates that are eaten.",
+   "So 21 − 4 = 17. 17 dates are left."
+  ],
+  "why": "First find all the dates, 21. Then take away the 4 that are eaten.",
+  "say": [
+   "3 plates of 7 is 21 dates.",
+   "4 dates are eaten.",
+   "21 − 4 = 17."
+  ],
+  "answer": "17 dates are left.",
+  "keep": [{"k": "story", "nums": ["3 plates", "7 dates each", "4 eaten"], "q": "How many dates are left?"}, {"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "?"}]}, [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "eq", "rows": ["3 × 7 = 21"]}], {"k": "bar", "rows": [{"parts": [[17, "?", "w"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, {"k": "eq", "rows": ["21 − 4 = 17"]}]]
  }
 }

@@ -655,5 +655,22 @@
     ["So test 50/70. Then circle the fractions equivalent to 5/7.", [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["50/70", "5 × ? = 50", "7 × ? = 70"]], "first": true}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers. We decide: is 3/4 equal to 12/16?",
+  "steps": [
+   "Look at the numerators: 3 and 12. 3 × ? = 12.",
+   "3 × 4 = 12. Now the denominators: 4 and 16. 4 × ? = 16.",
+   "4 × 4 = 16. Both are × 4. Compare the bars too: the same amount is shaded.",
+   "So circle Yes. 3/4 = 12/16."
+  ],
+  "why": "We multiply the top and the bottom by the same number, so the fraction is equivalent.",
+  "say": [
+   "3 × 4 = 12.",
+   "4 × 4 = 16.",
+   "Both are × 4: equivalent."
+  ],
+  "answer": "× 4 and × 4. Yes, 3/4 = 12/16.",
+  "keep": [{"k": "own", "marks": [["t", 182, 24, "?", "g", 34]]}, {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "?", "g", 34]]}, [{"k": "own", "h": 230, "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34]]}, {"k": "frac", "items": [[3, 4, "3/4"], [12, 16, "12/16"]]}], {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34], ["ring", 330, 54, 98, 62]]}]
  }
 }

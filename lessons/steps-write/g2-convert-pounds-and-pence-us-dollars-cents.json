@@ -299,7 +299,8 @@
    "QR 6 and 45 dh."
   ],
   "answer": "645 dh = QR 6 and 45 dh.",
-  "note": "Exit answer key is empty; QR 6 and 45 dh is worked out."
+  "note": "Exit answer key is empty; QR 6 and 45 dh is worked out.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[600, "600 dh", "g"], [45, "45 dh", "y"]], "top": "645 dh"}]}, [{"k": "bar", "rows": [{"parts": [[600, "600 dh", "g"], [45, "45 dh", "y"]], "top": "645 dh"}, {"parts": [[600, "QR 6", "g"], [45, "45 dh", "y"]]}]}, {"k": "eq", "rows": ["600 dh = QR 6"]}], [{"k": "bar", "rows": [{"parts": [[600, "QR 6", "g"], [45, "45 dh", "y"]], "top": "645 dh"}]}, {"k": "eq", "rows": ["645 dh = QR 6 and 45 dh"]}]]
  },
  "youdo-7": {
   "goal": "We find: how many 50 dh coins make QR 3.",

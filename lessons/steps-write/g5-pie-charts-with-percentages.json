@@ -104,7 +104,8 @@
    "2 × 20 = 40."
   ],
   "answer": "40 children",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children"}]}, [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children"}]}, {"k": "eq", "rows": ["10% of 200 = 200 ÷ 10 = 20"]}], [{"k": "pie", "pies": [{"parts": [[20, "football 20%", "b"], [80, "other activities", "m"]], "t": "200 children", "ring": [0]}]}, {"k": "eq", "rows": ["20% = 2 × 10%", "2 × 20 = ?"]}], [{"k": "pie", "pies": [{"parts": [[20, "football: 40", "b"], [80, "other activities", "m"]], "t": "200 children", "ring": [0]}]}, {"k": "gk", "p": [["eq", "2 × 20 = {b:40} children", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the total when 10% is 12.",
@@ -122,7 +123,8 @@
    "10 × 12 = 120."
   ],
   "answer": "Total = 120",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pie", "pies": [{"parts": [[10, "10% = 12", "b"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"], [10, "", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "10%", "b"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"], [10, "10%", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 10% = 100%"]}], {"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = ?"}]}, [{"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = ?"}]}, {"k": "eq", "rows": ["10 × 12 = ?"]}], [{"k": "pie", "pies": [{"parts": [[10, "12", "b"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"], [10, "12", "m"]], "t": "total = 120"}]}, {"k": "gk", "p": [["eq", "total = {b:120}", 36]]}]]
  },
  "ido-1": {
   "goal": "We find: how many more chose football than dancing.",

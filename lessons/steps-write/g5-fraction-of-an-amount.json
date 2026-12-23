@@ -237,7 +237,8 @@
    "3/5 of 200 is 120."
   ],
   "answer": "3/5 of 200 = 120.",
-  "note": "Exit answer key is empty; 120 is worked out (200 ÷ 5 = 40, 3 × 40)."
+  "note": "Exit answer key is empty; 120 is worked out (200 ÷ 5 = 40, 3 × 40).",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 5/6 of 240 m.",
@@ -254,7 +255,8 @@
    "5/6 of 240 is 200."
   ],
   "answer": "5/6 of 240 m is 200 m.",
-  "note": "Exit answer key is empty; 200 m is worked out (240 ÷ 6 = 40, 5 × 40)."
+  "note": "Exit answer key is empty; 200 m is worked out (240 ÷ 6 = 40, 5 × 40).",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: 3/4 of 28.",

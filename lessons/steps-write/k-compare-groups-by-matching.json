@@ -619,5 +619,22 @@
     ["So circle Yes or No.", [{"k": "own", "crop": [-34.0, -2, 470.0, 262], "marks": [["line", 51, 87.7, 51, 170.3, "g"], ["line", 151, 87.7, 151, 170.3, "g"], ["t", 251.0, 129.0, "?", "b", 36]]}, {"k": "gk", "p": [["t", "Can each frog have a cookie?", "k", 28], ["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: can each bear have an apple?",
+  "steps": [
+   "Count the bears: 4. Count the apples: 2.",
+   "Draw 1 line from each apple to 1 bear.",
+   "Look for a bear with no line.",
+   "So circle No. 2 bears have no apple."
+  ],
+  "why": "There are 4 bears and only 2 apples, so 2 bears have no apple.",
+  "say": [
+   "1 line for each apple.",
+   "2 bears have no line.",
+   "No, each bear cannot have an apple."
+  ],
+  "answer": "No. 2 bears have no apple.",
+  "keep": [[{"k": "own", "marks": [], "h": 260}, {"k": "gk", "p": [["eq", "4 bears     2 apples", 34]]}], {"k": "own", "marks": [["line", 51, 84, 51, 172, "b"], ["line", 151, 84, 151, 172, "b"]]}, {"k": "own", "marks": [["line", 51, 84, 51, 172, "b"], ["line", 151, 84, 151, 172, "b"], ["ring", 212, 10, 78, 74], ["ring", 312, 10, 78, 74]]}, [{"k": "own", "marks": [["line", 51, 84, 51, 172, "b"], ["line", 151, 84, 151, 172, "b"], ["ring", 212, 10, 78, 74], ["ring", 312, 10, 78, 74]], "h": 250}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
  }
 }

@@ -176,100 +176,15 @@
   "pic": {
    "fp": "2b0yhl",
    "make": [
-    [
-     "Take a hundred square. Make pairs of squares: 50 pairs. 1 pair is 1/50.",
-     {
-      "k": "sq100",
-      "n": 2,
-      "names": [
-       "1/50"
-      ]
-     }
-    ],
-    [
-     "18/50 is 18 pairs. Shade 18 pairs of squares.",
-     {
-      "+": 1,
-      "n": 36,
-      "names": [
-       "18/50"
-      ]
-     }
-    ],
-    [
-     "Count the shaded squares, not the pairs. Percent means out of 100 squares.",
-     {
-      "+": 1,
-      "names": [
-       "? out of 100"
-      ]
-     }
-    ]
+    ["Take a hundred square. Make pairs of squares: 50 pairs. 1 pair is 1/50.", {"k": "sq100", "n": 2, "names": ["1/50"]}],
+    ["18/50 is 18 pairs. Shade 18 pairs of squares.", {"+": 1, "n": 36, "names": ["18/50"]}],
+    ["Count the shaded squares, not the pairs. Percent means out of 100 squares.", {"+": 1, "names": ["? out of 100"]}]
    ],
    "see": [
-    [
-     "18/50 is out of 50. Percent is out of 100. Draw a table for 18/50 and 100.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "out of 50",
-       "out of 100"
-      ],
-      "rows": [
-       [
-        "whole",
-        "50",
-        "100"
-       ],
-       [
-        "part",
-        "18",
-        "?"
-       ]
-      ],
-      "first": true
-     }
-    ],
-    [
-     "50 × 2 = 100. The part must be multiplied by 2 too.",
-     {
-      "+": 1,
-      "top": [
-       [
-        1,
-        2,
-        "× 2"
-       ]
-      ],
-      "hr": [
-       1
-      ]
-     }
-    ],
-    [
-     "Juan used 18 out of 100. But the 18 is out of 50. Draw both.",
-     {
-      "k": "sq100",
-      "n": [
-       18,
-       36
-      ],
-      "names": [
-       "18 squares",
-       "18 pairs"
-      ]
-     }
-    ],
-    [
-     "So circle the name that matches 18 pairs. Explain why.",
-     {
-      "k": "eq",
-      "rows": [
-       "18/50 = ?/100 = ? %"
-      ]
-     }
-    ]
+    ["18/50 is out of 50. Percent is out of 100. Draw a table for 18/50 and 100.", {"k": "tab", "head": ["", "out of 50", "out of 100"], "rows": [["whole", "50", "100"], ["part", "18", "?"]], "first": true}],
+    ["50 × 2 = 100. The part must be multiplied by 2 too.", {"+": 1, "top": [[1, 2, "× 2"]], "hr": [1]}],
+    ["Juan used 18 out of 100. But the 18 is out of 50. Draw both.", {"k": "sq100", "n": [18, 36], "names": ["18 squares", "18 pairs"]}],
+    ["So circle the name that matches 18 pairs. Explain why.", {"k": "eq", "rows": ["18/50 = ?/100 = ? %"]}]
    ]
   }
  },
@@ -288,7 +203,8 @@
    "That is 70%."
   ],
   "answer": "7/10 = 70/100 = 70%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: 9 tenths on the hundred square, as a percent.",
@@ -369,203 +285,17 @@
   "pic": {
    "fp": "1k4qwq2",
    "make": [
-    [
-     "Take a hundred square for all the students. 1/5 is 2 columns: 20 squares.",
-     {
-      "k": "sq100",
-      "n": 20,
-      "names": [
-       "1/5"
-      ]
-     }
-    ],
-    [
-     "2/5 come by car. Color 4 columns orange: 40 squares.",
-     {
-      "+": 1,
-      "n": 40,
-      "names": [
-       "car"
-      ]
-     }
-    ],
-    [
-     "37% come by bus. Color 37 more squares green.",
-     {
-      "+": 1,
-      "n2": 37,
-      "names": [
-       "car and bus"
-      ]
-     }
-    ],
-    [
-     "The white squares are the students who walk. Count the white squares.",
-     {
-      "+": 1,
-      "names": [
-       "white: walk"
-      ]
-     }
-    ]
+    ["Take a hundred square for all the students. 1/5 is 2 columns: 20 squares.", {"k": "sq100", "n": 20, "names": ["1/5"]}],
+    ["2/5 come by car. Color 4 columns orange: 40 squares.", {"+": 1, "n": 40, "names": ["car"]}],
+    ["37% come by bus. Color 37 more squares green.", {"+": 1, "n2": 37, "names": ["car and bus"]}],
+    ["The white squares are the students who walk. Count the white squares.", {"+": 1, "names": ["white: walk"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2/5 and 37%.",
-     {
-      "k": "story",
-      "nums": [
-       "2/5",
-       "37%"
-      ],
-      "q": "What percent of the students walk?"
-     }
-    ],
-    [
-     "Draw a bar for all the students: 100%. Cut it into 5 parts of 20%. Car: 2 parts, 40%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100%",
-        "n": [
-         5,
-         20,
-         "20%",
-         "o"
-        ],
-        "shade": 2,
-        "under": [
-         [
-          0,
-          1,
-          "car 40%"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw the bus part next to the car part: 37%. The rest walk.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100%",
-        "parts": [
-         [
-          40,
-          "40%",
-          "o"
-         ],
-         [
-          37,
-          "37%",
-          "g"
-         ],
-         [
-          23,
-          "?",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "car"
-         ],
-         [
-          1,
-          1,
-          "bus"
-         ],
-         [
-          2,
-          2,
-          "walk"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put car and bus together: 40% + 37% = 77%.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100%",
-        "parts": [
-         [
-          40,
-          "40%",
-          "o"
-         ],
-         [
-          37,
-          "37%",
-          "g"
-         ],
-         [
-          23,
-          "?",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "77%"
-         ],
-         [
-          2,
-          2,
-          "walk"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So take 77% away from 100%. Write the percent who walk.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100%",
-        "parts": [
-         [
-          77,
-          "77%",
-          "n"
-         ],
-         [
-          23,
-          "?",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "car and bus"
-         ],
-         [
-          1,
-          1,
-          "walk"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 2/5 and 37%.", {"k": "story", "nums": ["2/5", "37%"], "q": "What percent of the students walk?"}],
+    ["Draw a bar for all the students: 100%. Cut it into 5 parts of 20%. Car: 2 parts, 40%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "o"], "shade": 2, "under": [[0, 1, "car 40%"]]}]}],
+    ["Draw the bus part next to the car part: 37%. The rest walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 0, "car"], [1, 1, "bus"], [2, 2, "walk"]]}]}],
+    ["Put car and bus together: 40% + 37% = 77%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 1, "77%"], [2, 2, "walk"]]}]}],
+    ["So take 77% away from 100%. Write the percent who walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[77, "77%", "n"], [23, "?", "w"]], "under": [[0, 0, "car and bus"], [1, 1, "walk"]]}]}]
    ]
   }
  },
@@ -650,66 +380,9 @@
   "pic": {
    "fp": "yjedf4",
    "see": [
-    [
-     "Draw a bar for 100.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100",
-        "parts": [
-         [
-          100,
-          "",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "5 × ? = 100 means 5 equal parts make 100. Cut the bar into 5 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100",
-        "n": [
-         5,
-         20,
-         "",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So work out 100 ÷ 5. Write how much is in 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "100",
-        "n": [
-         5,
-         20,
-         "",
-         "o"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a bar for 100.", {"k": "bar", "rows": [{"top": "100", "parts": [[100, "", "w"]]}]}],
+    ["5 × ? = 100 means 5 equal parts make 100. Cut the bar into 5 equal parts.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "", "w"]}]}],
+    ["So work out 100 ÷ 5. Write how much is in 1 part.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
   }
  },
@@ -729,52 +402,9 @@
   "pic": {
    "fp": "p921pt",
    "see": [
-    [
-     "Draw 1 whole. Cut it into 4 equal parts. Shade 3 fourths.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        4,
-        "3/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut every fourth into 2 equal parts. Now the whole has 8 parts: eighths.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        4,
-        "3/4",
-        "o",
-        2
-       ]
-      ]
-     }
-    ],
-    [
-     "So count the shaded eighths. Write that number.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        4,
-        "3/4"
-       ],
-       [
-        6,
-        8,
-        "?/8"
-       ]
-      ]
-     }
-    ]
+    ["Draw 1 whole. Cut it into 4 equal parts. Shade 3 fourths.", {"k": "frac", "items": [[3, 4, "3/4"]]}],
+    ["Cut every fourth into 2 equal parts. Now the whole has 8 parts: eighths.", {"k": "frac", "items": [[3, 4, "3/4", "o", 2]]}],
+    ["So count the shaded eighths. Write that number.", {"k": "frac", "items": [[3, 4, "3/4"], [6, 8, "?/8"]]}]
    ]
   }
  }

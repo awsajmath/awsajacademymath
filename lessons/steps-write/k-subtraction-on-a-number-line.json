@@ -62,7 +62,8 @@
    "9 − 3 = 6."
   ],
   "answer": "9 − 3 = 6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [9]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [9], "jumps": [[9, 8, "−1"], [8, 7, "−1"], [7, 6, "−1"]], "lab": [0, 1, 2, 3, 4, 5, 7, 8, 9, 10], "ask": [6]}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [9, 6], "jumps": [[9, 8, "−1"], [8, 7, "−1"], [7, 6, "−1"]]}, {"k": "gk", "p": [["eq", "9 − 3 = {b:6}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: 7 − 3 and where we land.",

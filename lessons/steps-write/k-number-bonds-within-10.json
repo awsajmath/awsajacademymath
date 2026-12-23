@@ -526,8 +526,8 @@
   "goal": "We find: the whole is 8. One part is 6. What is the other part?",
   "steps": [
    "The whole is 8. One part is 6.",
-   "Count on from 6 to 8: 7, 8.",
-   "That is 2.",
+   "Start at 6. Count on to 8.",
+   "Count the jumps. How many?",
    "So the other part is 2. 6 + 2 = 8."
   ],
   "why": "6 and 2 make 8.",
@@ -536,7 +536,8 @@
    "One part is 6.",
    "6 + 2 = 8."
   ],
-  "answer": "The other part is 2."
+  "answer": "The other part is 2.",
+  "keep": [{"k": "gk", "p": [["pw", "8", ["6", "?"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6], "jumps": [[6, 7, ""], [7, 8, ""]], "lab": 1}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [6, 8], "jumps": [[6, 7, "1"], [7, 8, "?"]], "lab": 1}, {"k": "gk", "p": [["eq", "6 + [?] = 8", 38]]}], {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "6 + {b:2} = 8", 38]]}]
  },
  "exit-1": {
   "goal": "We decide: Joud says 5 + 1 is a bond to 5. Is Joud right?",

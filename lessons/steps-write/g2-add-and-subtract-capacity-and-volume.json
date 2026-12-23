@@ -129,7 +129,8 @@
    "550 mL is left."
   ],
   "answer": "1,000 − 450 = 550 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1000, "1 L = 1,000 mL", "b"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[450, "450 mL", "r"], [550, "?", "d"]], "top": "1,000 mL"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[450, "450 mL", "r"], [550, "?", "d"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "1,000 − 450 = 550", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[450, "450 mL", "r"], [550, "550 mL", "g"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "450 + 550 = 1,000", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[450, "450 mL", "r"], [550, "550 mL", "g"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "1 L − 450 mL = {b:550} mL", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: 300 mL + 600 mL = ? mL",

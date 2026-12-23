@@ -252,7 +252,7 @@
   "goal": "We find: the percent shaded and not shaded.",
   "steps": [
    "Percent means out of 100.",
-   "54 of 100 squares are shaded: 54%.",
+   "54 of 100 squares are shaded. That is 54%.",
    "The whole is 100%. Take away the shaded part.",
    "So shaded 54% and not shaded 100% − 54% = 46%."
   ],
@@ -262,7 +262,8 @@
    "54% and 46% make 100%."
   ],
   "answer": "Shaded 54% and not shaded 46%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 squares"]}, {"k": "sq100", "n": 54, "names": ["54 of 100 shaded"]}, [{"k": "sq100", "n": 54}, {"k": "eq", "rows": ["100% − 54% = ?"], "size": 36}], [{"k": "sq100", "n": 54, "n2": 46}, {"k": "gk", "p": [["eq", "shaded {b:54%}", 32], ["eq", "not shaded 100% − 54% = {b:46%}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: the percent shaded when 2 of 5 equal parts are shaded.",

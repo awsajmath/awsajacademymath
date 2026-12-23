@@ -208,8 +208,8 @@
    "6 tenths: write 6 in the tenths column.",
    "No hundredths: write 0. The 0 holds the place.",
    "3 thousandths: write 3 in the thousandths column.",
-   "No ones: write 0 in the ones. Put the decimal point after the ones.",
-   "So the number is 0.603."
+   "Look at the ones column. There are no ones.",
+   "So write 0 in the ones. The number is 0.603."
   ],
   "why": "The 0 keeps the 3 in the thousandths place.",
   "say": [
@@ -218,7 +218,8 @@
    "The number is 0.603."
   ],
   "answer": "The number is 0.603.",
-  "note": "Empty Exit key; the answer is worked out from the card."
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["?.6??"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.60?"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.603"], "hl": ["th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.603"], "hl": ["O"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.603"], "hl": ["O"], "h": 210}, {"k": "eq", "rows": ["0.603"]}]]
  },
  "youdo-2": {
   "goal": "We find: 1.057 in the place value chart.",

@@ -514,5 +514,22 @@
     ["So mark −3. Is it left or right of −1? Then write the numbers from right to left.", [{"k": "own", "marks": [["ring", 1, 1, 98, 76]], "crop": [-4, -4, 438, 86]}, {"k": "line", "lo": -10, "hi": 6, "step": 1, "lab": 2, "pts": [[5, "5", "o"], [-1, "−1", "g"], [-9, "−9", "p"]], "jumps": []}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: −6, −3, 0 and 2 in order, smallest first.",
+  "steps": [
+   "Mark −6, −3, 0 and 2 on a number line.",
+   "Numbers on the left are smaller. Find the number furthest left.",
+   "Find the next number to the right. Go on to the end.",
+   "So the order is −6, −3, 0, 2."
+  ],
+  "why": "On a number line, the numbers get bigger to the right. −6 is further left than −3, so −6 is smaller.",
+  "say": [
+   "Left is smaller.",
+   "−6 is the smallest.",
+   "−6, −3, 0, 2."
+  ],
+  "answer": "−6, −3, 0, 2",
+  "keep": [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3]}, [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3, 0, 2]}, {"k": "gk", "p": [["eq", "{b:−6}, {b:−3}, {b:0}, {b:2}", 34]]}]]
  }
 }

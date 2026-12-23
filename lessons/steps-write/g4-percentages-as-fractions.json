@@ -286,9 +286,9 @@
  "exit-0": {
   "goal": "We find: 24% as a fraction.",
   "steps": [
-   "Percent means out of 100.",
-   "24% is 24 out of 100.",
-   "Write 24 over 100.",
+   "Percent means out of 100. The big square has 100 equal parts.",
+   "24% is 24 out of 100. Shade 24 squares.",
+   "Write a fraction. The denominator is 100. What is the numerator?",
    "So 24% = 24/100."
   ],
   "why": "24% is 24 hundredths.",
@@ -297,7 +297,8 @@
    "24% is 24/100."
   ],
   "answer": "24% = 24/100.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 squares"]}, {"k": "sq100", "n": 24, "names": ["24%"]}, [{"k": "sq100", "n": 24, "names": ["24%"]}, {"k": "eq", "rows": ["24% = ?/100"]}], [{"k": "sq100", "n": 24, "names": ["24%"]}, {"k": "eq", "rows": ["24% = 24/100"]}]]
  },
  "exit-1": {
   "goal": "We decide: is 3 tenths equal to 30%?",
@@ -313,7 +314,8 @@
    "That is 30%."
   ],
   "answer": "Yes. 3/10 = 30/100 = 30%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": ["Yes", "No"]}, {"k": "sq100", "n": 10, "names": ["1/10 = 10/100"]}, {"k": "sq100", "n": 30, "names": ["3/10 = 30/100"]}, [{"k": "sq100", "n": 30, "names": ["30 out of 100"]}, {"k": "eq", "rows": ["30/100 = ?%"]}], [{"k": "sq100", "n": 30, "names": ["3/10 = 30/100 = 30%"]}, {"k": "cards", "items": ["Yes", "No"], "now": [0], "dim": [1]}]]
  },
  "youdo-1": {
   "goal": "We find: the shaded part as a fraction and a percent.",

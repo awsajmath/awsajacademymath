@@ -216,7 +216,8 @@
    "Then compare the numbers."
   ],
   "answer": "The order is 8 cm, 7 cm, 60 mm.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 1, "1 cm = 10 mm"]}, {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 8, "8 cm = 80 mm"]}, {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 7, "7 cm = 70 mm"]}, {"k": "tab", "head": ["Length", "In mm"], "rows": [["60 mm", "60"], ["8 cm", "80"], ["7 cm", "70"]]}, {"k": "bar", "rows": [{"parts": [[80, "80 mm", "r"]]}, {"parts": [[70, "70 mm", "b"]]}, {"parts": [[60, "60 mm", "g"]]}]}, [{"k": "bar", "rows": [{"parts": [[80, "8 cm", "r"]]}, {"parts": [[70, "7 cm", "b"]]}, {"parts": [[60, "60 mm", "g"]]}]}, {"k": "eq", "rows": ["8 cm, 7 cm, 60 mm"]}]]
  },
  "youdo-1": {
   "goal": "We find: <, > or = for 40 mm and 4 cm.",

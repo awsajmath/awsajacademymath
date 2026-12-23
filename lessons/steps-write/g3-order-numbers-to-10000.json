@@ -139,7 +139,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "4,750 < 5,074 < 5,407.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips."
+  "note": "Answer key is empty; the answer is worked out from the card numbers. Some numbers are only in the card picture or choice chips.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: the greatest number.",

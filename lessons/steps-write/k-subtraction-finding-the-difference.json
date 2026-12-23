@@ -48,7 +48,8 @@
    "Ali has 4 more cars."
   ],
   "answer": "9 − 5 = 4. Ali has 4 more cars.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "story", "nums": ["Mo: 5 cars", "Ali: 9 cars"], "q": "How many more does Ali have?"}, {"k": "bar", "rows": [{"lab": "Ali", "top": "9", "parts": [[5, "5", "b"], [4, "?", "y"]]}, {"lab": "Mo", "parts": [[5, "5", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "9", "parts": [[5, "5", "b"], [4, "?", "y"]]}, {"lab": "Mo", "parts": [[5, "5", "r"]]}]}, {"k": "gk", "p": [["eq", "9 − 5 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "Ali", "top": "9", "parts": [[5, "5", "b"], [4, "4", "y"]]}, {"lab": "Mo", "parts": [[5, "5", "r"]]}]}, {"k": "gk", "p": [["eq", "9 − 5 = {b:4}", 38]]}]]
  },
  "wedo-0": {
   "goal": "We find: how many fewer cookies Bilal has than Joud.",

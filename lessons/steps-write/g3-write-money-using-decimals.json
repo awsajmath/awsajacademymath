@@ -428,5 +428,39 @@
     ["So write the shaded amount in QR.", [{"k": "own", "crop": [-6, -6, 170, 170], "h": 200}, {"k": "eq", "rows": ["? dh = QR ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: QR 6 and 30 dh as a decimal.",
+  "steps": [
+   "Show QR 6 and 30 dh.",
+   "QR 1 is 100 dh. So 30 dh is 30 hundredths of a riyal.",
+   "Write the riyals first: 6. Then the point, then 2 places for the dirhams.",
+   "So QR 6 and 30 dh = QR 6.30."
+  ],
+  "why": "The riyals go before the point. The dirhams go after it, in 2 places.",
+  "say": [
+   "6 riyals go before the point.",
+   "30 dirhams go after the point.",
+   "QR 6.30."
+  ],
+  "answer": "QR 6.30",
+  "keep": [[{"k": "money", "items": ["QR 5", "QR 1", "25 dh", "5 dh"]}, {"k": "eq", "rows": ["QR 6 and 30 dh"]}], [{"k": "money", "items": ["QR 5", "QR 1", "25 dh", "5 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh", "30 dh = 30/100 of QR 1"], "size": 30}], {"k": "pv", "cols": "O . t h", "rows": ["6.??"]}, [{"k": "pv", "cols": "O . t h", "rows": ["6.30"]}, {"k": "gk", "p": [["eq", "QR 6 and 30 dh = {b:QR 6.30}", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: QR 9 and 4 dh as a decimal.",
+  "steps": [
+   "Show QR 9 and 4 dh.",
+   "QR 1 is 100 dh. So 4 dh is 4 hundredths of a riyal.",
+   "Write 9, then the point. 4 dh is less than 10 dh: write 0 in the tenths place.",
+   "So write 4 in the hundredths place: QR 9.04."
+  ],
+  "why": "4 dirhams is 4 hundredths. The 0 keeps the tenths place.",
+  "say": [
+   "9 riyals go before the point.",
+   "0 tenths and 4 hundredths.",
+   "QR 9.04."
+  ],
+  "answer": "QR 9.04",
+  "keep": [[{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "1 dh", "1 dh", "1 dh", "1 dh"]}, {"k": "eq", "rows": ["QR 9 and 4 dh"]}], [{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "1 dh", "1 dh", "1 dh", "1 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh", "4 dh = 4/100 of QR 1"], "size": 30}], {"k": "pv", "cols": "O . t h", "rows": ["9.0?"]}, [{"k": "pv", "cols": "O . t h", "rows": ["9.04"]}, {"k": "gk", "p": [["eq", "QR 9 and 4 dh = {b:QR 9.04}", 38]]}]]
  }
 }

@@ -59,7 +59,8 @@
    "The house has 1 line."
   ],
   "answer": "1 line: the vertical line through the roof point.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "h": 230, "marks": [["line", 133, 14, 133, 252, "g"]]}, {"k": "gk", "p": [["t", "vertical: do the halves fit?", "k", 26]]}], [{"k": "own", "h": 230, "marks": [["line", 22, 133, 244, 133, "r"]]}, {"k": "gk", "p": [["t", "horizontal: do the halves fit?", "k", 26]]}], [{"k": "own", "h": 230, "marks": [["line", 47.5, 228, 218.5, 114, "r"], ["line", 218.5, 228, 47.5, 114, "r"]]}, {"k": "gk", "p": [["t", "corner to corner: do the halves fit?", "k", 26]]}], [{"k": "own", "h": 230, "marks": [["line", 133, 14, 133, 252, "g"]]}, {"k": "tab", "head": ["line", "Do the halves fit?"], "rows": [["vertical", "yes"], ["horizontal", "no"], ["corner to corner", "no"]], "hr": [0]}], [{"k": "own", "h": 250, "marks": [["line", 133, 14, 133, 252, "g"]]}, {"k": "gk", "p": [["t", "1 line of symmetry", "b", 26]]}]]
  },
  "exit-1": {
   "goal": "We decide: is the slanted dashed line a line of symmetry.",

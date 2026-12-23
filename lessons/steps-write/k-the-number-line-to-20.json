@@ -69,9 +69,9 @@
   "goal": "We find: the 2 numbers before 20. 17, ?, ?, 20",
   "steps": [
    "Find 20 on the line.",
-   "Count back from 20: 19.",
-   "Jump −1 again: 18.",
-   "Check: 17, 18, 19, 20.",
+   "Count back 1 from 20: 19.",
+   "Count back 1 more. What number is it?",
+   "Count on from 17 to check: 17, 18, 19, 20.",
    "So the 2 numbers before 20 are 18 and 19."
   ],
   "why": "18 and 19 come between 17 and 20.",
@@ -80,7 +80,8 @@
    "20, 19, 18.",
    "The 2 numbers are 18 and 19."
   ],
-  "answer": "The 2 numbers before 20 are 18 and 19."
+  "answer": "The 2 numbers before 20 are 18 and 19.",
+  "keep": [{"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 20], "ask": [18, 19], "ring": [20]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 19, 20], "ask": [18], "jumps": [[20, 19, "−1"]]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 18, 19, 20], "jumps": [[20, 19, "−1"], [19, 18, "−1"]]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 18, 19, 20], "jumps": [[17, 18, "+1"], [18, 19, "+1"], [19, 20, "+1"]]}, {"k": "line", "lo": 17, "hi": 20, "step": 1, "lab": [17, 18, 19, 20], "ring": [18, 19]}]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers. Count back from 17. ?, ?, ?, ?, 17, 18",
@@ -293,7 +294,8 @@
    "9, 10 and 12."
   ],
   "answer": "The missing numbers are 9, 10 and 12.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 8, "hi": 13, "step": 1, "lab": [8, 11, 13], "ask": [9, 10, 12], "jumps": [[8, 9, "+1"]]}, {"k": "line", "lo": 8, "hi": 13, "step": 1, "lab": [8, 11, 13], "ask": [9, 10, 12], "jumps": [[8, 9, "+1"], [9, 10, "+1"], [10, 11, "+1"], [11, 12, "+1"]]}, {"k": "line", "lo": 8, "hi": 13, "step": 1, "lab": 1, "ring": [9, 10, 12]}]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers.",

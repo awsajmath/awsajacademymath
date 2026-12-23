@@ -51,7 +51,7 @@
   "goal": "We find: how many groups of 4 in 20.",
   "steps": [
    "Circle 4 at a time: 4, 8, 12, 16, 20.",
-   "Count the circles: 5.",
+   "Count the circles.",
    "So 20 ÷ 4 = 5. There are 5 groups."
   ],
   "why": "5 × 4 = 20.",
@@ -60,14 +60,15 @@
    "There are 5 groups."
   ],
   "answer": "20 ÷ 4 = 5. There are 5 groups.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 72, 72], ["ring", 78, 2, 72, 72], ["ring", 154, 2, 72, 72], ["ring", 230, 2, 72, 72], ["ring", 306, 2, 72, 72], ["t", 38, 96, "4", "k", 37], ["t", 114, 96, "8", "k", 37], ["t", 190, 96, "12", "k", 37], ["t", 266, 96, "16", "k", 37], ["t", 342, 96, "20", "k", 37]], "crop": [-8, -8, 404, 128]}, {"k": "own", "marks": [["ring", 2, 2, 72, 72], ["ring", 78, 2, 72, 72], ["ring", 154, 2, 72, 72], ["ring", 230, 2, 72, 72], ["ring", 306, 2, 72, 72], ["t", 38, 96, "1", "k", 37], ["t", 114, 96, "2", "k", 37], ["t", 190, 96, "3", "k", 37], ["t", 266, 96, "4", "k", 37], ["t", 342, 96, "?", "k", 37]], "crop": [-8, -8, 404, 128]}, [{"k": "own", "marks": [["ring", 2, 2, 72, 72], ["ring", 78, 2, 72, 72], ["ring", 154, 2, 72, 72], ["ring", 230, 2, 72, 72], ["ring", 306, 2, 72, 72], ["t", 38, 96, "1", "b", 37], ["t", 114, 96, "2", "b", 37], ["t", 190, 96, "3", "b", 37], ["t", 266, 96, "4", "b", 37], ["t", 342, 96, "5", "b", 37]], "crop": [-8, -8, 404, 128]}, {"k": "gk", "p": [["eq", "20 ÷ 4 = {b:5}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: how many candies in each bag. 15 candies shared equally into 3 bags.",
   "steps": [
    "There are 15 candies and 3 bags.",
-   "Share: deal 1 into each bag, round and round.",
-   "Stop when none are left. Count 1 bag: 5.",
+   "Share: put 1 in each bag, round and round.",
+   "Stop when none are left. Count the candies in 1 bag.",
    "So 15 ÷ 3 = 5. There are 5 candies in each bag."
   ],
   "why": "5 + 5 + 5 = 15.",
@@ -76,7 +77,8 @@
    "5 candies in each bag."
   ],
   "answer": "15 ÷ 3 = 5. There are 5 candies in each bag.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "gk", "p": [["cu", [[15, "r"]], {"per": 15}]]}, {"k": "grp", "n": 3, "each": 5, "as": "dot", "done": 0}], [{"k": "grp", "n": 3, "each": 1, "as": "dot"}, {"k": "gk", "p": [["cu", [[12, "r"]], {"per": 15}]]}, {"k": "gk", "p": [["t", "1 in each bag, 12 left to share", "k", 26]]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "ring": [0], "names": ["?", " ", " "]}, {"k": "eq", "rows": ["15 ÷ 3 = ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "names": ["5", "5", "5"]}, {"k": "gk", "p": [["eq", "15 ÷ 3 = {b:5}", 34]]}]]
  },
  "wedo-0": {
   "goal": "We find: 12 counters shared equally into 3 groups.",

@@ -147,7 +147,8 @@
    "7 feet = 84 inches."
   ],
   "answer": "7 feet = 84 inches.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 160 ounces = ? pounds.",
@@ -164,7 +165,8 @@
    "160 ounces = 10 pounds."
   ],
   "answer": "160 ounces = 10 pounds.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-6": {
   "goal": "We find: 7 pounds = ? ounces.",

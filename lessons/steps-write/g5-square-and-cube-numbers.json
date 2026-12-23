@@ -343,7 +343,8 @@
    "64 and 216."
   ],
   "answer": "8² = 64 and 6³ = 216.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 8, "c": 8, "as": "sq", "top": "8", "side": "8", "h": 260}, {"k": "eq", "rows": ["8² = 8 × 8 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 6, "h": 6, "cubes": true, "labs": ["6", "6", "6"]}, {"k": "eq", "rows": ["6³ = 6 × 6 × 6 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 6, "h": 1, "cubes": true, "t": "1 layer: 6 × 6 = 36 cubes"}, {"k": "eq", "rows": ["36 × 6 = 180 + 36 = ?"], "size": 36}], [{"k": "gk", "p": [["eq", "8² = 8 × 8 = {b:64}", 36], ["eq", "6³ = 6 × 6 × 6 = {b:216}", 36]]}, {"k": "box", "l": 6, "w": 6, "h": 6, "cubes": true, "labs": ["6", "6", "6"]}]]
  },
  "exit-1": {
   "goal": "We decide: is 4² = 8 true or false?",
@@ -360,7 +361,8 @@
    "4 squared is 16."
   ],
   "answer": "False, because 4² = 4 × 4 = 16.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 4, "c": 4, "as": "dot", "top": "4", "side": "4"}, {"k": "eq", "rows": ["4² = 4 × 4"], "size": 36}], [{"k": "arr", "r": 4, "c": 4, "as": "dot", "top": "4", "side": "4"}, {"k": "line", "lo": 0, "hi": 16, "step": 4, "jumps": [[0, 4, ""], [4, 8, ""], [8, 12, ""], [12, 16, ""]], "h": 130}], [{"k": "arr", "r": 4, "c": 2, "as": "dot", "top": "2", "side": "4"}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 36}], [{"k": "arr", "r": 4, "c": 4, "as": "dot", "top": "4", "side": "4"}, {"k": "gk", "p": [["eq", "4² = 4 × 4 = {b:16}", 36]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "youdo-7": {
   "goal": "We find: the square numbers between 100 and 200.",

@@ -240,7 +240,8 @@
    "8 feet = 96 inches."
   ],
   "answer": "8 feet = 96 inches.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "1 foot"]}, [{"k": "bar", "rows": [{"lab": "", "n": [8, 12, "12", "b"], "top": "8 feet", "under": [[0, 7, "? inches"]]}]}, {"k": "gk", "p": [["eq", "8 × 12 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "n": [8, 12, "12", "b"], "top": "8 feet", "under": [[0, 7, "96 inches"]]}]}, {"k": "gk", "p": [["eq", "8 × 12 = {b:96} inches", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: 24 feet = ? yards.",
@@ -257,7 +258,8 @@
    "24 feet = 8 yards."
   ],
   "answer": "24 feet = 8 yards.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [3, 1, "1 foot", "b"], "top": "1 yard"}]}, {"k": "bar", "rows": [{"lab": "", "n": [24, 1, "", "b"], "top": "24 feet"}]}, [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = [?]", 38]]}], [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = {b:8} yards", 38]]}]]
  },
  "youdo-6": {
   "goal": "We find: how many inches they jump in all.",

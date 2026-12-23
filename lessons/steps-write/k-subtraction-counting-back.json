@@ -90,7 +90,8 @@
    "10 − 7 = 3."
   ],
   "answer": "10 − 7 = 3.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [10]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [10], "jumps": [[10, 9, "−1"], [9, 8, "−1"], [8, 7, "−1"], [7, 6, "−1"], [6, 5, "−1"], [5, 4, "−1"], [4, 3, "−1"]], "lab": [0, 1, 2, 4, 5, 6, 7, 8, 9, 10], "ask": [3]}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [10, 3], "jumps": [[10, 9, "−1"], [9, 8, "−1"], [8, 7, "−1"], [7, 6, "−1"], [6, 5, "−1"], [5, 4, "−1"], [4, 3, "−1"]]}, {"k": "gk", "p": [["eq", "10 − 7 = {b:3}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: 9 − 4.",
@@ -325,7 +326,8 @@
    "8 − 4 = 4."
   ],
   "answer": "8 − 4 = 4. 4 jumps back from 8 to 4.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8]}, {"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, ""], [7, 6, ""], [6, 5, ""], [5, 4, ""]]}, {"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"], [5, 4, "?"]]}, [{"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"], [5, 4, "4"]]}, {"k": "gk", "p": [["eq", "8 − {b:4} = 4", 38]]}]]
  },
  "youdo-6": {
   "goal": "We find: 10 − ? = 4.",

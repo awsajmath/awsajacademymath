@@ -31,7 +31,8 @@
    "Ones: 503."
   ],
   "answer": "3,020,503",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,???,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,020,???"], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,020,503"], "same": true}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3,020,503"], "same": true}, {"k": "gk", "p": [["eq", "{b:3,020,503}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the value of the 4 in 2,741,906.",

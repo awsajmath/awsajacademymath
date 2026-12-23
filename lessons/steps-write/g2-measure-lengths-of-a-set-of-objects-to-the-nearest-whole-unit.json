@@ -62,7 +62,8 @@
    "It is about 6 inches."
   ],
   "answer": "The ribbon is about 6 inches long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 5, 74, 26, 28]], "crop": [-4, -32, 416, 140]}, {"k": "own", "marks": [["ring", 281, 74, 26, 28], ["ring", 327, 74, 26, 28]], "crop": [-4, -32, 416, 140]}, {"k": "own", "marks": [["ring", 281, 74, 26, 28], ["ring", 327, 74, 26, 28], ["line", 317.0, -12, 317.0, 72, "r"], ["t", 317.0, -20, "6 and a half", "r", 27]], "crop": [-4, -32, 416, 140]}, {"k": "own", "marks": [["ring", 281, 74, 26, 28], ["ring", 327, 74, 26, 28], ["line", 317.0, -12, 317.0, 72, "r"], ["t", 317.0, -20, "6 and a half", "r", 27], ["dot", 303.2, 43, "b"]], "crop": [-4, -32, 416, 140]}, [{"k": "own", "marks": [["ring", 281, 74, 26, 28], ["line", 317.0, -12, 317.0, 72, "r"], ["t", 317.0, -20, "6 and a half", "r", 27], ["dot", 303.2, 43, "b"]], "crop": [-4, -32, 416, 140]}, {"k": "gk", "p": [["t", "about 6 inches", "b", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: the length of the crayon to the nearest centimeter.",
@@ -80,7 +81,8 @@
    "It is about 9 cm."
   ],
   "answer": "The crayon is about 9 cm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 5, 74, 26, 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28], ["dot", 299.6, 43, "b"]], "crop": [-4, -32, 400, 140]}, [{"k": "own", "marks": [["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28], ["dot", 299.6, 43, "b"]], "crop": [-4, -32, 400, 140]}, {"k": "gk", "p": [["t", "about 9 cm", "b", 32]]}]]
  },
  "ido-0": {
   "goal": "We find: the length of the pencil to the nearest inch.",

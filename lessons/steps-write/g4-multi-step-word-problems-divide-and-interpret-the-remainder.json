@@ -155,10 +155,10 @@
  "exit-0": {
   "goal": "We find: how many tables are needed for 51 people.",
   "steps": [
-   "Draw 51 dots. Ring 6 at a time.",
-   "Count in 6s as you ring: 6, 12, 18 ... 48.",
-   "The dots left cannot make a group of 6.",
-   "Do the people left over need a table? Yes. Add 1 more table.",
+   "Read the story. There are 51 people. 6 people sit at each table.",
+   "Draw 51 dots in groups of 6. Count in 6s: 6, 12, 18 ... 48.",
+   "That is 8 full tables. 3 dots are left. They cannot make a group of 6.",
+   "Do the 3 people left over need a table? Yes. Add 1 more table.",
    "So 51 ÷ 6 = 8 r 3. Round up: 9 tables."
   ],
   "why": "Each ring is a group of 6. The dots that cannot make a ring are the remainder.",
@@ -169,7 +169,13 @@
    "9 tables are needed."
   ],
   "answer": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "pic": {
+   "fp": "vgxjju",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "story", "nums": ["51 people", "6 at a table"], "q": "How many tables are needed?"}, {"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["6", "12", "18", "24", "30", "36", "42", "48"], "left": 3}, {"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["6", "12", "18", "24", "30", "36", "42", "48"], "left": 3}, [{"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["table 1", "table 2", "table 3", "table 4", "table 5", "table 6", "table 7", "table 8"], "left": 3}, {"k": "eq", "rows": ["8 tables + ? table"], "size": 30}], [{"k": "grp", "n": 8, "each": 6, "as": "dot", "ring": [], "names": ["table 1", "table 2", "table 3", "table 4", "table 5", "table 6", "table 7", "table 8"], "left": 3}, {"k": "eq", "rows": ["51 ÷ 6 = 8 r 3", "8 + 1 = 9 tables"], "size": 30}]]
  },
  "youdo-2": {
   "goal": "We find: how many pencils are left over.",

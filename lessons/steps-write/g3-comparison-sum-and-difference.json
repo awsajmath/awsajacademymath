@@ -118,7 +118,8 @@
    "2 more hours on Wednesday."
   ],
   "answer": "5 − 3 = 2 more hours.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 296, 98.2, 82, 155.8], ["ring", 480, 155.8, 82, 98.19999999999999]]}, {"k": "own", "marks": [["ring", 296, 98.2, 82, 155.8], ["ring", 480, 155.8, 82, 98.19999999999999], ["line", 96, 104.2, 302, 104.2, "r"], ["line", 96, 161.8, 486, 161.8, "r"], ["t", 337, 84.2, "5", "r", 30], ["t", 521, 141.8, "3", "r", 30]]}, [{"k": "own", "h": 190, "marks": [["ring", 296, 98.2, 82, 155.8], ["ring", 480, 155.8, 82, 98.19999999999999], ["line", 96, 104.2, 302, 104.2, "r"], ["line", 96, 161.8, 486, 161.8, "r"], ["t", 337, 84.2, "5", "r", 30], ["t", 521, 141.8, "3", "r", 30]]}, {"k": "bar", "rows": [{"lab": "Wed", "parts": [[5, "5", "g"]]}, {"lab": "Fri", "parts": [[3, "3", "p"], [2, "?", "w", "d"]]}]}], [{"k": "bar", "rows": [{"lab": "Wed", "parts": [[5, "5", "g"]]}, {"lab": "Fri", "parts": [[3, "3", "p"], [2, "?", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["5 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Wed", "parts": [[5, "5", "g"]]}, {"lab": "Fri", "parts": [[3, "3", "p"], [2, "2 more", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["5 − 3 = 2"]}]]
  },
  "exit-1": {
   "goal": "We find: how many hours of sun on Monday and Tuesday in all.",
@@ -136,7 +137,8 @@
    "11 hours in all."
   ],
   "answer": "7 + 4 = 11 hours.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 112, 40.8, 82, 213.2], ["ring", 204, 127.0, 82, 127.0]]}, {"k": "own", "marks": [["ring", 112, 40.8, 82, 213.2], ["ring", 204, 127.0, 82, 127.0], ["line", 96, 46.8, 118, 46.8, "r"], ["line", 96, 133.0, 210, 133.0, "r"], ["t", 153, 72.8, "7", "r", 30], ["t", 245, 113.0, "4", "r", 30]]}, [{"k": "own", "h": 190, "marks": [["ring", 112, 40.8, 82, 213.2], ["ring", 204, 127.0, 82, 127.0], ["line", 96, 46.8, 118, 46.8, "r"], ["line", 96, 133.0, 210, 133.0, "r"], ["t", 153, 72.8, "7", "r", 30], ["t", 245, 113.0, "4", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[7, "Mon 7", "b"], [4, "Tue 4", "o"]], "top": "?"}]}], [{"k": "bar", "rows": [{"parts": [[7, "Mon 7", "b"], [4, "Tue 4", "o"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["7 + 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "Mon 7", "b"], [4, "Tue 4", "o"]], "top": "11"}], "h": 210}, {"k": "eq", "rows": ["7 + 4 = 11"]}]]
  },
  "ido-0": {
   "goal": "We find: how many more hours of sun on Monday than on Friday.",

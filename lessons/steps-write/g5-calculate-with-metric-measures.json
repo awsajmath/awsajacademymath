@@ -519,5 +519,39 @@
     ["So divide the centimeters by 100. Write the meters with a decimal point.", [{"k": "own", "marks": [["fill", 190, 6, 140, 27, "w"], ["t", 260, 20, "lion: 228 cm", "b", 22]], "h": 130}, {"k": "eq", "rows": ["228 cm ÷ 100 = ? m"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the mass of 3 parcels in kg.",
+  "steps": [
+   "1 parcel has a mass of 440 g. There are 3 parcels.",
+   "Multiply to find the grams: 3 × 440.",
+   "3 × 440 = 1,320 g. 1,000 g = 1 kg, so divide by 1,000.",
+   "So 1,320 ÷ 1,000 = 1.32. The mass of 3 parcels is 1.32 kg."
+  ],
+  "why": "1,000 g make 1 kg. ÷ 1,000 moves every digit 3 places to the right.",
+  "say": [
+   "3 × 440 = 1,320 g.",
+   "1,000 g = 1 kg.",
+   "1,320 g = 1.32 kg."
+  ],
+  "answer": "The mass of 3 parcels is 1.32 kg.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "3 parcels"}]}, [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "? g"}]}, {"k": "gk", "p": [["eq", "3 × 440 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "1,320 g"}]}, {"k": "pv", "cols": "Th H T O . t h", "rows": [["g", "1,320"], ["kg", "?.??"]], "same": true, "move": [0, 1]}], [{"k": "bar", "rows": [{"lab": "", "n": [3, 440, "440 g", "b"], "top": "1,320 g"}]}, {"k": "gk", "p": [["eq", "1,320 g = {b:1.32} kg", 38]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how long the piece that is left is, in cm.",
+  "steps": [
+   "The ribbon is 296 cm long. Ali cuts off 1.75 m.",
+   "Change m to cm. 1 m = 100 cm. Work out 1.75 × 100.",
+   "1.75 m = 175 cm. Take 175 from 296.",
+   "So 296 − 175 = 121. The piece that is left is 121 cm long."
+  ],
+  "why": "We can only subtract when both lengths are in the same unit.",
+  "say": [
+   "1.75 m = 175 cm.",
+   "296 − 175 = 121.",
+   "121 cm is left."
+  ],
+  "answer": "The piece that is left is 121 cm long.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[175, "1.75 m", "r"], [121, "? cm", "g"]], "top": "296 cm"}]}, {"k": "pv", "cols": "H T O . t h", "rows": [["m", "1.75"], ["cm", "???"]], "same": true, "move": [0, 1]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[175, "175 cm", "r"], [121, "? cm", "g"]], "top": "296 cm"}]}, {"k": "gk", "p": [["eq", "296 − 175 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[175, "175 cm", "r"], [121, "121 cm", "g"]], "top": "296 cm"}]}, {"k": "gk", "p": [["eq", "296 − 175 = {b:121} cm", 38]]}]]
  }
 }

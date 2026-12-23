@@ -44,7 +44,8 @@
    "90° − 28° = 62°."
   ],
   "answer": "a = 62°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "h": 230, "marks": [["ring", 92, 108, 120, 108]]}, [{"k": "own", "h": 150}, {"k": "angle", "parts": [[90, "90°", "y"]]}], [{"k": "own", "h": 150}, {"k": "angle", "parts": [[28, "28°", "b"], [62, "a = ?", "r"]]}, {"k": "eq", "rows": ["90° − 28° = ?"]}], [{"k": "angle", "parts": [[28, "28°", "b"], [62, "62°", "r"]]}, {"k": "eq", "rows": ["90° − 28° = 62°"]}]]
  },
  "ido-1": {
   "goal": "We find: angle a.",
@@ -563,5 +564,23 @@
     ["So add the 4 outside sides. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "eq", "rows": ["? + 5 + ? + 5 = ? cm"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the lengths a and b.",
+  "steps": [
+   "Look across. The bottom is 9 cm. The top parts are 4 cm and a. They are the same length together.",
+   "Take the part from the whole to find a: 9 − 4.",
+   "Look up and down. The left side is 6 cm. The right parts are 2 cm and b.",
+   "Take the part from the whole to find b: 6 − 2.",
+   "So 9 − 4 = 5 and 6 − 2 = 4. a = 5 cm and b = 4 cm."
+  ],
+  "why": "The 2 short sides together are as long as the side across from them.",
+  "say": [
+   "Whole take away part.",
+   "9 − 4 = 5.",
+   "6 − 2 = 4."
+  ],
+  "answer": "a = 5 cm, b = 4 cm.",
+  "keep": [{"k": "own", "h": 260, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}], {"k": "own", "h": 260, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = 5 cm", "b = 6 − 2 = 4 cm"], "size": 32}]]
  }
 }

@@ -70,8 +70,8 @@
   "goal": "We find: 2/3 = ?/9.",
   "steps": [
    "Split the top bar into 3 equal parts. Shade 2.",
-   "Split each part of the bottom bar into 3: 9 parts.",
-   "Count the parts up to the gold line: 6 ninths.",
+   "Split each third into 3 equal parts. The bottom bar has 9 parts.",
+   "Shade the same length. Count the shaded ninths.",
    "So 2/3 = 6/9."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
@@ -81,7 +81,8 @@
    "2 thirds = 6 ninths."
   ],
   "answer": "2/3 = 6/9.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[2, 3, "2/3", "b"]]}, {"k": "frac", "items": [[2, 3, "2/3", "b"], [0, 9, "?/9", "b"]]}, {"k": "frac", "items": [[2, 3, "2/3", "b"], [6, 9, "?/9", "b"]]}, [{"k": "frac", "items": [[2, 3, "2/3", "b"], [6, 9, "6/9", "b"]]}, {"k": "gk", "p": [["eq", "2/3 = {b:6/9}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: one fraction equal to 4/6.",
@@ -99,7 +100,8 @@
    "6 × 2 = 12."
   ],
   "answer": "4/6 = 8/12 (2/3 is also correct).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[4, 6, "4/6", "b"]]}, {"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 36}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "?", "b"]]}, {"k": "eq", "rows": ["4 × 2 = 8", "6 × 2 = 12"], "size": 36}], [{"k": "frac", "items": [[4, 6, "4/6", "b"], [8, 12, "8/12", "b"]]}, {"k": "gk", "p": [["eq", "4/6 = {b:8/12}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 3/5 = ?/10.",

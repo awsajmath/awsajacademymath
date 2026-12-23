@@ -240,7 +240,8 @@
    "There are 5 intervals."
   ],
   "answer": "The arrow points to 3 × 1,000 = 3,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: the number halfway between 2,000 and 3,000.",
@@ -256,7 +257,8 @@
    "Halfway is 2,500."
   ],
   "answer": "Halfway is 2,000 + 500 = 2,500.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [-1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: what each interval is worth, and the number the arrow points to.",

@@ -594,5 +594,22 @@
     ["So write the last 3 units digits. Add 4 more: which digit comes again?", {"k": "own", "marks": [["t", 110, 157, "4", "b", 34], ["t", 184, 157, "8", "b", 34], ["t", 258, 157, "?", "r", 34], ["t", 332, 157, "?", "r", 34], ["t", 406, 157, "?", "r", 34]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: what do we notice about odd and even?",
+  "steps": [
+   "Start at 2. Add 3 each time.",
+   "Write the numbers: 2, 5, 8, 11, 14.",
+   "Write O (odd) or E (even) under each one.",
+   "So they alternate: even, odd, even, odd, even."
+  ],
+  "why": "Adding 3, an odd number, changes even to odd and odd to even.",
+  "say": [
+   "Add 3 each time.",
+   "Even, odd, even, odd.",
+   "They alternate."
+  ],
+  "answer": "They alternate: E, O, E, O, E.",
+  "keep": [{"k": "tab", "head": ["2", "?", "?", "?", "?"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, [{"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, {"k": "gk", "p": [["opt", [["Alternate", "now"], "All odd", "All even"], {"per": 3}]]}]]
  }
 }

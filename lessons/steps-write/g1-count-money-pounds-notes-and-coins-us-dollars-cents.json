@@ -297,7 +297,7 @@
  "exit-0": {
   "goal": "We find: how much money in all.",
   "steps": [
-   "Count on the notes: QR 10, QR 20, QR 25, QR 30, QR 31.",
+   "Count on, big notes first: QR 10, QR 20, QR 25, QR 30. Then 1 more.",
    "So the total is QR 31."
   ],
   "why": "QR 10 + QR 10 + QR 5 + QR 5 + QR 1 = QR 31.",
@@ -307,7 +307,8 @@
    "It is QR 31."
   ],
   "answer": "The total is QR 31.",
-  "note": "Exit answer key is empty; the guide counts on 10, 20, 25, 30, 31."
+  "note": "Exit answer key is empty; the guide counts on 10, 20, 25, 30, 31.",
+  "keep": [{"k": "own", "crop": [-80, 0, 484, 280], "marks": [["t", -39, 44, "10", "b", 30], ["t", -39, 140, "20", "b", 30], ["t", 363, 44, "25", "b", 30], ["t", -39, 236, "30", "b", 30], ["t", 363, 140, "?", "b", 30]]}, [{"k": "own", "crop": [-80, 0, 484, 280], "marks": [["t", -39, 44, "10", "b", 30], ["t", -39, 140, "20", "b", 30], ["t", 363, 44, "25", "b", 30], ["t", -39, 236, "30", "b", 30], ["t", 363, 140, "31", "b", 30]]}, {"k": "gk", "p": [["eq", "{b:QR 31}", 36]]}]]
  },
  "youdo-7": {
   "goal": "We find: how much money Mona has now.",

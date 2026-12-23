@@ -546,5 +546,39 @@
     ["So circle Yes or No. Then write the pair for Term 2.", [{"k": "own", "h": 170, "marks": [["path", "M185 1 H239 V167 H185 Z", "y"]]}, {"k": "cards", "items": ["Yes", "No", "( ? , ? )"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the ordered pairs.",
+  "steps": [
+   "Take the first term of each pattern: x = 0 and y = 0. The pair is (0, 0).",
+   "Take the second terms: 2 and 6. The pair is (2, 6).",
+   "Take the third terms: 4 and 12. The pair is (4, 12).",
+   "So the fourth terms are 6 and 18. The pairs are (0, 0), (2, 6), (4, 12) and (6, 18)."
+  ],
+  "why": "Each pair has the x term first, then the y term in the same place.",
+  "say": [
+   "x first, then y.",
+   "Same place in each pattern.",
+   "(0, 0), (2, 6), (4, 12), (6, 18)."
+  ],
+  "answer": "(0, 0), (2, 6), (4, 12), (6, 18)",
+  "keep": [[{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [1]}, {"k": "gk", "p": [["eq", "(0, 0)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [2]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [3]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)  (4, 12)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [4]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)  (4, 12)  {b:(6, 18)}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how many times x is y?",
+  "steps": [
+   "Put the pairs in a table: x on top, y under it.",
+   "Look at the first pair: 1 and 3. What do we multiply 1 by to get 3?",
+   "Check the other pairs. Is it the same for 2 and 6, and for 3 and 9?",
+   "So 1 × 3 = 3, 2 × 3 = 6 and 3 × 3 = 9. Each y is 3 times x."
+  ],
+  "why": "The same number works for every pair.",
+  "say": [
+   "1 × 3 = 3.",
+   "2 × 3 = 6.",
+   "Each y is 3 times x."
+  ],
+  "answer": "Each y is 3 times x.",
+  "keep": [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true}, {"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "hc": [1], "side": [[0, 1, "× ?"]]}, [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× ?"]]}, {"k": "gk", "p": [["eq", "2 × [?] = 6", 38], ["eq", "3 × [?] = 9", 38]]}], [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× 3"]]}, {"k": "gk", "p": [["eq", "y = {b:3} times x", 38]]}]]
  }
 }

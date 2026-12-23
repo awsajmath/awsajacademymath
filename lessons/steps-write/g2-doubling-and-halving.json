@@ -106,7 +106,8 @@
    "Double 8 is 16."
   ],
   "answer": "8 + 8 = 16, 8 × 2 = 16, double 8 = 16.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "gk", "p": [["row", ["tf", 8, 0], ["t", "and 8 again", "n", 28]]]}, {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 8]], ["eq", "8 + 8 = 16", 40]]}, [{"k": "grp", "n": 2, "each": 8}, {"k": "eq", "rows": ["8 × 2 = 16"]}], {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 8]], ["eq", "8 + 8 = 16", 36], ["eq", "8 × 2 = 16", 36], ["eq", "double 8 = {b:16}", 36]]}]
  },
  "exit-1": {
   "goal": "We find: half of 10.",

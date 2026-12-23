@@ -61,7 +61,8 @@
    "19 comes out."
   ],
   "answer": "3 × 5 = 15, then 15 + 4 = 19. The output is 19.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "?", "mid": ["?"], "h": 210}, {"k": "eq", "rows": ["3 × 5 = ?"]}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "?", "mid": ["15"], "h": 210}, {"k": "eq", "rows": ["15 + 4 = ?"]}], [{"k": "mach", "in": "3", "ops": ["× 5", "+ 4"], "out": "19", "mid": ["15"], "h": 210}, {"k": "eq", "rows": ["3 × 5 = 15", "15 + 4 = 19"]}]]
  },
  "exit-1": {
   "goal": "We find: the input for × 5, then − 4, output 51.",

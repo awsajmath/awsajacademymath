@@ -144,7 +144,8 @@
    "Add the 2 rows."
   ],
   "answer": "936 + 6,240 = 7,176. 312 × 23 = 7,176.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["312", "23"], "ans": ""}, {"k": "col", "op": "×", "rows": ["312", "23"], "ans": "936"}, {"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936"], "ans": "6,240"}, {"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936", "6,240"], "ans": "?"}, [{"k": "col", "op": "×", "rows": ["312", "23"], "more": ["936", "6,240"], "ans": "7,176"}, {"k": "gk", "p": [["eq", "312 × 23 = {b:7,176}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 1,207 × 36.",
@@ -444,5 +445,19 @@
     3
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: 43 × 60, using 43 × 6 = 258.",
+  "steps": [
+   "We know 43 × 6 = 258.",
+   "60 is 6 × 10, so 43 × 60 = 258 × 10. So 43 × 60 = 2,580."
+  ],
+  "why": "60 is 10 times 6, so the answer is 10 times bigger.",
+  "say": [
+   "43 × 6 = 258.",
+   "× 10: 2,580."
+  ],
+  "answer": "43 × 60 = 2,580",
+  "keep": [[{"k": "col", "op": "×", "rows": ["43", "6"], "ans": "258"}, {"k": "eq", "rows": ["43 × 6 = 258"]}], [{"k": "pv", "cols": "Th H T O", "rows": [["43 × 6", "258"], ["× 10", "2,580"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "43 × 60 = {b:2,580}", 36]]}]]
  }
 }

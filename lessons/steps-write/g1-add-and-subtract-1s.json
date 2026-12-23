@@ -260,7 +260,8 @@
    "78 − 6 = 72."
   ],
   "answer": "34 + 5 = 39 and 78 − 6 = 72.",
-  "note": "Exit answer key is empty; 39 and 72 are worked out."
+  "note": "Exit answer key is empty; 39 and 72 are worked out.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 4, {"a": [0, 0, 5]}], ["eq", "4 + 5 = {b:9} ones", 34]]}, {"k": "gk", "p": [["b10", 0, 7, 8, {"x": [0, 0, 6]}], ["eq", "8 − 6 = {b:2} ones", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "4"], ["3", "?"]], {"hl": 0, "names": ["34", "34 + 5"]}], ["pv", ["Tens", "Ones"], [["7", "8"], ["7", "?"]], {"hl": 0, "names": ["78", "78 − 6"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "4"], ["3", "9"]], {"names": ["34", "34 + 5"]}], ["pv", ["Tens", "Ones"], [["7", "8"], ["7", "2"]], {"names": ["78", "78 − 6"]}], ["eq", "34 + 5 = {b:39}", 32], ["eq", "78 − 6 = {b:72}", 32]]}]
  },
  "exit-1": {
   "goal": "We find: where we end if we start at 18 and count back 5.",
