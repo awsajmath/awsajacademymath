@@ -57,7 +57,7 @@ def prev_maps():
     pw = json.load(open(os.path.join(SITE, 'intervention', 'pathways.json'), encoding='utf-8'))
     m = {}
     for st in pw['strands']:
-        steps = [x for r in st['rungs'] for x in r['steps']]
+        steps = [x for r in st['rungs'] for x in r['steps'] if x.get('short')]      # the Short path (the default view)
         lastS = None
         for x in steps:
             sl = next((ids[i] for i in (x.get('lessons') or []) if i in ids and exists(ids[i])), None)

@@ -259,6 +259,54 @@
        "ccss": [
         "4.MD.A.1"
        ],
+       "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Convert feet to inches.",
+       "read_aloud": "Convert feet to inches.",
+       "model_boxes": false,
+       "answer_line": "2 feet = ___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
        "prompt": "Convert yards to feet.",
        "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
        "form": "as on paper",
@@ -280,7 +328,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g5/w01.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_length",
@@ -290,54 +338,6 @@
         "week": "Week 1",
         "problem": "You Do 2",
         "helper": "conv_table"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g5-w01-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "prompt": "Convert yards to inches.",
-       "form_prompt": "Convert yards to inches. 1 yard = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "36",
-       "accept": [
-        "36"
-       ],
-       "paper_answer": "36",
-       "answer_full": "36",
-       "points": 1,
-       "help": "Convert yards to inches.",
-       "read_aloud": "Convert yards to inches.",
-       "model_boxes": false,
-       "answer_line": "1 yard = ___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g5/w01.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
-        "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "yard_bar"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -371,9 +371,9 @@
        "title": "Convert customary units of weight and capacity"
       },
       {
-       "slug": "g5-area-and-perimeter",
-       "id": "G5_Area_and_perimeter",
-       "title": "Area and perimeter"
+       "slug": "g4-cubic-centimetres",
+       "id": "G4_Cubic_centimetres",
+       "title": "Cubic centimeters"
       },
       {
        "slug": "g5-volume-counting-cubes",
@@ -540,27 +540,26 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.MD.D.8",
-        "4.MD.A.3"
+        "5.MD.C.3",
+        "5.MD.C.4"
        ],
-       "prompt": "Find the area and the perimeter.",
-       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "28; 22",
+       "answer": "12",
        "accept": [
-        "28; 22",
-        "28, 22"
+        "12"
        ],
-       "paper_answer": "Area: 28 square cm",
-       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
+       "paper_answer": "12 cm³",
+       "answer_full": "12 cm³ (2 layers of 6)",
        "points": 1,
-       "help": "Find the area and the perimeter.",
-       "read_aloud": "Find the area and the perimeter.",
+       "help": "Each cube is 1 cm³. Find the volume.",
+       "read_aloud": "Each cube is 1 cm³. Find the volume.",
        "model_boxes": false,
-       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
-       "scoring": "teacher",
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -568,13 +567,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G5_Area_and_perimeter",
-        "title": "Area and perimeter",
-        "url": "/lessons/g5-area-and-perimeter/",
-        "slug": "g5-area-and-perimeter",
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "slug": "g4-cubic-centimetres",
         "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "rect"
+        "problem": "You Do 4",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -590,27 +589,26 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.MD.D.8",
-        "4.MD.A.3"
+        "5.MD.C.3",
+        "5.MD.C.4"
        ],
-       "prompt": "Find the area and the perimeter.",
-       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "1 cube is hidden. Find the volume.",
+       "form_prompt": "1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "24; 22",
+       "answer": "6",
        "accept": [
-        "24; 22",
-        "24, 22"
+        "6"
        ],
-       "paper_answer": "Area: 24 square cm",
-       "answer_full": "Area: 24 square cm. Perimeter: 22 cm.",
+       "paper_answer": "6 cm³",
+       "answer_full": "6 cm³ (4 on the bottom, 2 on top)",
        "points": 1,
-       "help": "Find the area and the perimeter.",
-       "read_aloud": "Find the area and the perimeter.",
+       "help": "1 cube is hidden. Find the volume.",
+       "read_aloud": "1 cube is hidden. Find the volume.",
        "model_boxes": false,
-       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
-       "scoring": "teacher",
+       "answer_line": "___ cm³",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -618,13 +616,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G5_Area_and_perimeter",
-        "title": "Area and perimeter",
-        "url": "/lessons/g5-area-and-perimeter/",
-        "slug": "g5-area-and-perimeter",
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "slug": "g4-cubic-centimetres",
         "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "rect"
+        "problem": "You Do 5",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1023,24 +1021,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.MD.D.9"
+        "4.MD.B.4"
        ],
-       "prompt": "Count all the X's. Write the number of days.",
-       "form_prompt": "Count all the X's. Write the number of days. ___ days",
+       "prompt": "Count the bead strings that are ¾ inch long.",
+       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "3",
        "accept": [
-        "7"
+        "3"
        ],
-       "paper_answer": "7 days",
-       "answer_full": "7 days",
+       "paper_answer": "3 strings",
+       "answer_full": "3 strings",
        "points": 1,
-       "help": "Count all the X's. Write the number of days. How many days?",
-       "read_aloud": "Count all the X's. Write the number of days. How many days?",
+       "help": "Count the bead strings that are ¾ inch long. How many strings?",
+       "read_aloud": "Count the bead strings that are ¾ inch long. How many strings?",
        "model_boxes": false,
-       "answer_line": "___ days",
+       "answer_line": "___ strings",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1054,7 +1052,7 @@
         "url": "/lessons/g5-fraction-line-plots/",
         "slug": "g5-fraction-line-plots",
         "week": "Week 3",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
@@ -1071,26 +1069,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.MD.B.4"
+        "2.MD.D.9"
        ],
-       "prompt": "Find the difference between the longest shell and the shortest shell.",
-       "form_prompt": "Find the difference between the longest shell and the shortest shell. ___ inch",
+       "prompt": "Count the paper strips that are 1 inch long.",
+       "form_prompt": "Count the paper strips that are 1 inch long. ___ strips",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1",
-        "1¾ − ¾ = 1",
-        "4/4"
+        "3"
        ],
-       "paper_answer": "1¾ − ¾ = 1 inch",
-       "answer_full": "1¾ − ¾ = 1 inch",
+       "paper_answer": "3 strips",
+       "answer_full": "3 strips",
        "points": 1,
-       "help": "Find the difference between the longest shell and the shortest shell. How many inch?",
-       "read_aloud": "Find the difference between the longest shell and the shortest shell. How many inch?",
+       "help": "Count the paper strips that are 1 inch long. How many strips?",
+       "read_aloud": "Count the paper strips that are 1 inch long. How many strips?",
        "model_boxes": false,
-       "answer_line": "___ inch",
+       "answer_line": "___ strips",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1104,7 +1100,7 @@
         "url": "/lessons/g5-fraction-line-plots/",
         "slug": "g5-fraction-line-plots",
         "week": "Week 3",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",

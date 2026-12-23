@@ -65,55 +65,55 @@
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G1 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Oclock_and_half_past as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      }
     ]
    },
@@ -216,6 +216,46 @@
        "id": "RUNG_measurement_G1-rung-pre-3",
        "n": 3,
        "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Order the lengths. Start with the shortest.",
+       "form_prompt": "Order the lengths. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "18 cm, 25 cm, 31 cm",
+       "answer_full": "18 cm, 25 cm, 31 cm",
+       "points": 1,
+       "help": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"25 cm · 18 cm · 31 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"25 cm · 18 cm · 31 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "25 cm · 18 cm · 31 cm ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g1-order-lengths-and-heights"
+      },
+      {
+       "id": "RUNG_measurement_G1-rung-pre-4",
+       "n": 4,
+       "ccss": [
         "1.MD.A.1"
        ],
        "review": false,
@@ -240,55 +280,13 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Order_lengths_and_heights",
-        "title": "Order lengths and heights",
-        "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "lines_abc"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "g1-order-lengths-and-heights"
-      },
-      {
-       "id": "RUNG_measurement_G1-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.1",
-       "prompt": "Order the lines from shortest to longest. Write the letters.",
-       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "A; C; B",
-       "accept": [
-        "A; C; B",
-        "A, C, B",
-        "a; c; b"
-       ],
-       "paper_answer": "A, C, B",
-       "answer_full": "A, C, B",
-       "points": 1,
-       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-4.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
@@ -351,22 +349,22 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "Draw the hands. Show 6:30.",
-       "form_prompt": "Draw the hands. Show 6:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? It is ___ o’clock.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "minute hand to 6; hour hand halfway between 6 and 7",
-       "answer_full": "minute hand to 6; hour hand halfway between 6 and 7",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "It is ___ o’clock.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-pre-6.png",
@@ -375,8 +373,8 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "clock_digi"
+        "problem": "You Do 2",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -487,27 +485,24 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Circle the tallest tower.",
-       "form_prompt": "Circle the tallest tower.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; A; C",
        "accept": [
-        "B",
-        "b"
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "B, A, C",
+       "answer_full": "B, A, C",
        "points": 1,
-       "help": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-3.png",
@@ -516,8 +511,8 @@
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "towers"
+        "problem": "Exit ticket 1",
+        "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -532,22 +527,22 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Order the bars from longest to shortest. Write the letters.",
-       "form_prompt": "Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; A; B",
+       "answer": "A; C; B",
        "accept": [
-        "C; A; B",
-        "C, A, B",
-        "c; a; b"
+        "A; C; B",
+        "A, C, B",
+        "a; c; b"
        ],
-       "paper_answer": "C, A, B",
-       "answer_full": "C, A, B",
+       "paper_answer": "A, C, B",
+       "answer_full": "A, C, B",
        "points": 1,
-       "help": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -558,7 +553,7 @@
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
@@ -621,22 +616,22 @@
        ],
        "review": false,
        "ccss_label": "1.MD.B.3",
-       "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is half past ___ .",
-       "form": "as on paper",
+       "prompt": "Draw the hands. Show 6:30.",
+       "form_prompt": "Draw the hands. Show 6:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
         "1"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "minute hand to 6; hour hand halfway between 6 and 7",
+       "answer_full": "minute hand to 6; hour hand halfway between 6 and 7",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the hands. Show 6:30.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is half past ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-post-6.png",
@@ -645,8 +640,8 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "clk"
+        "problem": "Exit ticket 1",
+        "helper": "clock_digi"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -753,36 +748,41 @@
        "id": "RUNG_measurement_G1-rung-postb-3",
        "n": 3,
        "ccss": [
-        "1.NBT.B.3"
+        "1.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Order the lengths. Start with the shortest.",
-       "form_prompt": "Order the lengths. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Circle the tallest tower.",
+       "form_prompt": "Circle the tallest tower.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "18 cm, 25 cm, 31 cm",
-       "answer_full": "18 cm, 25 cm, 31 cm",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"25 cm · 18 cm · 31 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lengths. Start with the shortest.\" Read the answer line: \"25 cm · 18 cm · 31 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the tallest tower.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "25 cm · 18 cm · 31 cm ___ , ___ , ___",
+       "answer_line": "A B C",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-3.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "towers"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -797,22 +797,22 @@
        ],
        "review": false,
        "ccss_label": "1.MD.A.1",
-       "prompt": "Order the lines from longest to shortest. Write the letters.",
-       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Order the bars from longest to shortest. Write the letters.",
+       "form_prompt": "Order the bars from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "B; A; C",
+       "answer": "C; A; B",
        "accept": [
-        "B; A; C",
-        "B, A, C",
-        "b; a; c"
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
        ],
-       "paper_answer": "B, A, C",
-       "answer_full": "B, A, C",
+       "paper_answer": "C, A, B",
+       "answer_full": "C, A, B",
        "points": 1,
-       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the bars from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -823,7 +823,7 @@
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 3",
         "helper": "lines_abc"
        },
        "how": "as in the lesson, no number to change",
@@ -887,21 +887,21 @@
        "review": false,
        "ccss_label": "1.MD.B.3",
        "prompt": "What time is it?",
-       "form_prompt": "What time is it? It is ___ o’clock.",
+       "form_prompt": "What time is it? It is half past ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is blank o’clock.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"It is half past blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is ___ o’clock.",
+       "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g1/img/RUNG_measurement_G1-rung-postb-6.png",
@@ -910,7 +910,7 @@
         "title": "O'clock and half past",
         "url": "/lessons/g1-o-clock-and-half-past/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "clk"
        },
        "how": "as in the lesson, no number to change",

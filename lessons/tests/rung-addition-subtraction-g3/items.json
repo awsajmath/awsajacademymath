@@ -83,145 +83,145 @@
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 6 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.G3 Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
      }
     ]
    },
@@ -230,7 +230,7 @@
      "name": "Before",
      "paper": "rung-addition-subtraction-g3/rung-pre.pdf",
      "key": "rung-addition-subtraction-g3/rung-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 10,
      "items": [
       {
@@ -241,32 +241,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 427 + 355 = ___",
-       "form": "rephrased",
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "782",
+       "answer": "847",
        "accept": [
-        "782"
+        "847"
        ],
-       "paper_answer": "782",
-       "answer_full": "782",
+       "paper_answer": "847",
+       "answer_full": "847",
        "points": 1,
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "482 + 365 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "colm"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -281,34 +281,38 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 264 + 173 = ___",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "437",
-       "accept": [
-        "437"
+       "prompt": "Which sum needs an exchange in the tens? Circle one.",
+       "form_prompt": "Which sum needs an exchange in the tens? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "204 + 152",
+        "315 + 421",
+        "365 + 273"
        ],
-       "paper_answer": "437",
-       "answer_full": "437",
+       "answer": "365 + 273",
+       "accept": [
+        "365 + 273"
+       ],
+       "paper_answer": "365 + 273",
+       "answer_full": "365 + 273 (6 + 7 = 13 tens) = 638",
        "points": 1,
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which sum needs an exchange in the tens? Circle one.\" Read the choices: \"204 + 152\", \"315 + 421\", \"365 + 273\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which sum needs an exchange in the tens? Circle one.\" Read the choices: \"204 + 152\", \"315 + 421\", \"365 + 273\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "204 + 152 315 + 421 365 + 273",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "colm"
+        "problem": "You Do 5",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 1,
        "step": "g3-add-two-4-digit-numbers-one-exchange"
@@ -321,32 +325,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 457 + 365 = ___",
-       "form": "rephrased",
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "822",
+       "answer": "831",
        "accept": [
-        "822"
+        "831"
        ],
-       "paper_answer": "822",
-       "answer_full": "822",
+       "paper_answer": "831",
+       "answer_full": "831",
        "points": 1,
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "586 + 245 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "colm"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -361,34 +365,39 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 679 + 248 = ___",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "927",
-       "accept": [
-        "927"
+       "prompt": "Which sum has 2 exchanges? Circle one.",
+       "form_prompt": "Which sum has 2 exchanges? Choose one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "560 + 320",
+        "278 + 456",
+        "234 + 345",
+        "105 + 204"
        ],
-       "paper_answer": "927",
-       "answer_full": "927",
+       "answer": "278 + 456",
+       "accept": [
+        "278 + 456"
+       ],
+       "paper_answer": "278 + 456 = 734",
+       "answer_full": "278 + 456 = 734",
        "points": 1,
-       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which sum has 2 exchanges? Circle one.\" Read the choices: \"560 + 320\", \"278 + 456\", \"234 + 345\", \"105 + 204\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which sum has 2 exchanges? Circle one.\" Read the choices: \"560 + 320\", \"278 + 456\", \"234 + 345\", \"105 + 204\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "560 + 320 278 + 456 234 + 345 105 + 204",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-4.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "colm"
+        "problem": "You Do 5",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 2,
        "step": "g3-add-two-4-digit-numbers-more-than-one-exchange"
@@ -401,32 +410,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. 476 − 158 = ___",
-       "form": "rephrased",
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "318",
+       "answer": "419",
        "accept": [
-        "318"
+        "419"
        ],
-       "paper_answer": "318",
-       "answer_full": "318",
+       "paper_answer": "419",
+       "answer_full": "419",
        "points": 1,
-       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "835 − 416 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "colm"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -441,34 +450,39 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. 629 − 472 = ___",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "157",
-       "accept": [
-        "157"
+       "prompt": "Faisal says 467 − 148 = 321. Circle the right answer.",
+       "form_prompt": "Faisal says 467 − 148 = 321. Circle the right answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "329",
+        "319",
+        "321",
+        "615"
        ],
-       "paper_answer": "157",
-       "answer_full": "157",
+       "answer": "319",
+       "accept": [
+        "319"
+       ],
+       "paper_answer": "319",
+       "answer_full": "319",
        "points": 1,
-       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Faisal says 467 − 148 = 321. Circle the right answer.\" Read the choices: \"329\", \"319\", \"321\", \"615\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Faisal says 467 − 148 = 321. Circle the right answer.\" Read the choices: \"329\", \"319\", \"321\", \"615\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "329 319 321 615",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "colm"
+        "problem": "You Do 5",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 3,
        "step": "g3-subtract-two-4-digit-numbers-one-exchange"
@@ -481,22 +495,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Subtract 634 − 275.",
-       "form_prompt": "Subtract 634 − 275.",
+       "prompt": "Subtract 654 − 178. Use the place value chart.",
+       "form_prompt": "Subtract 654 − 178. Use the place value chart. 654 − 178 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "359",
+       "answer": "476",
        "accept": [
-        "359"
+        "476"
        ],
-       "paper_answer": "359",
-       "answer_full": "359",
+       "paper_answer": "476",
+       "answer_full": "476",
        "points": 1,
-       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract 654 − 178. Use the place value chart.\" Point to the picture. Read the answer line: \"654 − 178 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 654 − 178. Use the place value chart.\" Point to the picture. Read the answer line: \"654 − 178 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "654 − 178 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-7.png",
@@ -505,8 +519,8 @@
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "colm"
+        "problem": "You Do 3",
+        "helper": "pvc"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -521,32 +535,39 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Subtract 702 − 128.",
-       "form_prompt": "Subtract 702 − 128.",
+       "prompt": "Find 803 − 447. Circle the correct answer.",
+       "form_prompt": "Find 803 − 447. Circle the correct answer.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "574",
-       "accept": [
-        "574"
+       "kind": "choice",
+       "choices": [
+        "a) 444",
+        "b) 356",
+        "c) 366",
+        "d) 250"
        ],
-       "paper_answer": "574",
-       "answer_full": "574",
+       "answer": "b) 356",
+       "accept": [
+        "b) 356",
+        "b",
+        "356"
+       ],
+       "paper_answer": "b) 356",
+       "answer_full": "b) 356",
        "points": 1,
-       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 803 − 447. Circle the correct answer.\" Read the choices: \"a) 444\", \"b) 356\", \"c) 366\", \"d) 250\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 803 − 447. Circle the correct answer.\" Read the choices: \"a) 444\", \"b) 356\", \"c) 366\", \"d) 250\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) 444 b) 356 c) 366 d) 250",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-pre-8.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "colm"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -651,7 +672,7 @@
      "name": "After · Form A",
      "paper": "rung-addition-subtraction-g3/rung-post.pdf",
      "key": "rung-addition-subtraction-g3/rung-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 10,
      "items": [
       {
@@ -662,38 +683,34 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Which column needs an exchange in 465 + 273? Circle one.",
-       "form_prompt": "Which column needs an exchange in 465 + 273? Circle one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "ones",
-        "hundreds",
-        "tens"
-       ],
-       "answer": "tens",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. 427 + 355 = ___",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "782",
        "accept": [
-        "tens"
+        "782"
        ],
-       "paper_answer": "tens",
-       "answer_full": "tens (6 + 7 = 13). 738",
+       "paper_answer": "782",
+       "answer_full": "782",
        "points": 1,
-       "help": "Say: \"Which column needs an exchange in 465 + 273? Circle one.\" Read the choices: \"ones\", \"hundreds\", \"tens\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which column needs an exchange in 465 + 273? Circle one.\" Read the choices: \"ones\", \"hundreds\", \"tens\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "ones hundreds tens",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "colm"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
        "step": "g3-add-two-4-digit-numbers-one-exchange"
@@ -706,32 +723,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Work out. Use the column method.",
-       "form_prompt": "Work out. Use the column method.",
-       "form": "as on paper",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. 264 + 173 = ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "655",
+       "answer": "437",
        "accept": [
-        "655"
+        "437"
        ],
-       "paper_answer": "655",
-       "answer_full": "655",
+       "paper_answer": "437",
+       "answer_full": "437",
        "points": 1,
-       "help": "Say: \"Work out. Use the column method.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out. Use the column method.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "437 + 218 =",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -746,38 +763,34 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "How many exchanges are in 294 + 528? Circle one.",
-       "form_prompt": "How many exchanges are in 294 + 528? Circle one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2",
-        "1",
-        "0"
-       ],
-       "answer": "2",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. 457 + 365 = ___",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "822",
        "accept": [
-        "2"
+        "822"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (ones 12, tens 12). 822",
+       "paper_answer": "822",
+       "answer_full": "822",
        "points": 1,
-       "help": "Say: \"How many exchanges are in 294 + 528? Circle one.\" Read the choices: \"2\", \"1\", \"0\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many exchanges are in 294 + 528? Circle one.\" Read the choices: \"2\", \"1\", \"0\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 1 0",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "colm"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
        "step": "g3-add-two-4-digit-numbers-more-than-one-exchange"
@@ -790,32 +803,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Work out.",
-       "form_prompt": "Work out.",
-       "form": "as on paper",
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. 679 + 248 = ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "725",
+       "answer": "927",
        "accept": [
-        "725"
+        "927"
        ],
-       "paper_answer": "725",
-       "answer_full": "725",
+       "paper_answer": "927",
+       "answer_full": "927",
        "points": 1,
-       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "268 + 457 =",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-4.png",
        "source_lesson": {
         "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -830,32 +843,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 hundred = ___ tens",
-       "form": "as on paper",
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. 476 − 158 = ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "318",
        "accept": [
-        "10"
+        "318"
        ],
-       "paper_answer": "10",
-       "answer_full": "10",
+       "paper_answer": "318",
+       "answer_full": "318",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 hundred = blank tens\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hundred = blank tens\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 hundred = ___ tens",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -870,32 +883,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Work out.",
-       "form_prompt": "Work out.",
-       "form": "as on paper",
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. 629 − 472 = ___",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "106",
+       "answer": "157",
        "accept": [
-        "106"
+        "157"
        ],
-       "paper_answer": "106",
-       "answer_full": "106",
+       "paper_answer": "157",
+       "answer_full": "157",
        "points": 1,
-       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "361 − 255 =",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4digit_numbers_one_exchange",
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -910,20 +923,20 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Subtract 725 − 436.",
-       "form_prompt": "Subtract 725 − 436.",
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "289",
+       "answer": "359",
        "accept": [
-        "289"
+        "359"
        ],
-       "paper_answer": "289",
-       "answer_full": "289",
+       "paper_answer": "359",
+       "answer_full": "359",
        "points": 1,
-       "help": "Say: \"Subtract 725 − 436.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract 725 − 436.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -934,7 +947,7 @@
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
@@ -950,20 +963,20 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Subtract 712 − 398. Line up the digits.",
-       "form_prompt": "Subtract 712 − 398. Line up the digits.",
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "314",
+       "answer": "574",
        "accept": [
-        "314"
+        "574"
        ],
-       "paper_answer": "314",
-       "answer_full": "314",
+       "paper_answer": "574",
+       "answer_full": "574",
        "points": 1,
-       "help": "Say: \"Subtract 712 − 398. Line up the digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract 712 − 398. Line up the digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -974,7 +987,7 @@
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
@@ -1090,22 +1103,26 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Work out.",
-       "form_prompt": "Work out.",
+       "prompt": "Which column needs an exchange in 465 + 273? Circle one.",
+       "form_prompt": "Which column needs an exchange in 465 + 273? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "847",
-       "accept": [
-        "847"
+       "kind": "choice",
+       "choices": [
+        "ones",
+        "hundreds",
+        "tens"
        ],
-       "paper_answer": "847",
-       "answer_full": "847",
+       "answer": "tens",
+       "accept": [
+        "tens"
+       ],
+       "paper_answer": "tens",
+       "answer_full": "tens (6 + 7 = 13). 738",
        "points": 1,
-       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which column needs an exchange in 465 + 273? Circle one.\" Read the choices: \"ones\", \"hundreds\", \"tens\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which column needs an exchange in 465 + 273? Circle one.\" Read the choices: \"ones\", \"hundreds\", \"tens\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "482 + 365 =",
+       "answer_line": "ones hundreds tens",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-1.png",
@@ -1114,10 +1131,10 @@
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 1,
        "step": "g3-add-two-4-digit-numbers-one-exchange"
@@ -1130,26 +1147,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Which sum needs an exchange in the tens? Circle one.",
-       "form_prompt": "Which sum needs an exchange in the tens? Circle one.",
+       "prompt": "Work out. Use the column method.",
+       "form_prompt": "Work out. Use the column method.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "204 + 152",
-        "315 + 421",
-        "365 + 273"
-       ],
-       "answer": "365 + 273",
+       "kind": "number",
+       "choices": [],
+       "answer": "655",
        "accept": [
-        "365 + 273"
+        "655"
        ],
-       "paper_answer": "365 + 273",
-       "answer_full": "365 + 273 (6 + 7 = 13 tens) = 638",
+       "paper_answer": "655",
+       "answer_full": "655",
        "points": 1,
-       "help": "Say: \"Which sum needs an exchange in the tens? Circle one.\" Read the choices: \"204 + 152\", \"315 + 421\", \"365 + 273\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which sum needs an exchange in the tens? Circle one.\" Read the choices: \"204 + 152\", \"315 + 421\", \"365 + 273\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out. Use the column method.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out. Use the column method.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "204 + 152 315 + 421 365 + 273",
+       "answer_line": "437 + 218 =",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-2.png",
@@ -1158,10 +1171,10 @@
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 1,
        "step": "g3-add-two-4-digit-numbers-one-exchange"
@@ -1174,22 +1187,26 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Work out.",
-       "form_prompt": "Work out.",
+       "prompt": "How many exchanges are in 294 + 528? Circle one.",
+       "form_prompt": "How many exchanges are in 294 + 528? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "831",
-       "accept": [
-        "831"
+       "kind": "choice",
+       "choices": [
+        "2",
+        "1",
+        "0"
        ],
-       "paper_answer": "831",
-       "answer_full": "831",
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (ones 12, tens 12). 822",
        "points": 1,
-       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How many exchanges are in 294 + 528? Circle one.\" Read the choices: \"2\", \"1\", \"0\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many exchanges are in 294 + 528? Circle one.\" Read the choices: \"2\", \"1\", \"0\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "586 + 245 =",
+       "answer_line": "2 1 0",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-3.png",
@@ -1198,10 +1215,10 @@
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 2,
        "step": "g3-add-two-4-digit-numbers-more-than-one-exchange"
@@ -1214,27 +1231,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Which sum has 2 exchanges? Circle one.",
-       "form_prompt": "Which sum has 2 exchanges? Choose one.",
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "560 + 320",
-        "278 + 456",
-        "234 + 345",
-        "105 + 204"
-       ],
-       "answer": "278 + 456",
+       "kind": "number",
+       "choices": [],
+       "answer": "725",
        "accept": [
-        "278 + 456"
+        "725"
        ],
-       "paper_answer": "278 + 456 = 734",
-       "answer_full": "278 + 456 = 734",
+       "paper_answer": "725",
+       "answer_full": "725",
        "points": 1,
-       "help": "Say: \"Which sum has 2 exchanges? Circle one.\" Read the choices: \"560 + 320\", \"278 + 456\", \"234 + 345\", \"105 + 204\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which sum has 2 exchanges? Circle one.\" Read the choices: \"560 + 320\", \"278 + 456\", \"234 + 345\", \"105 + 204\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "560 + 320 278 + 456 234 + 345 105 + 204",
+       "answer_line": "268 + 457 =",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-4.png",
@@ -1243,10 +1255,10 @@
         "title": "Add two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
        "step": "g3-add-two-4-digit-numbers-more-than-one-exchange"
@@ -1259,22 +1271,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Work out.",
-       "form_prompt": "Work out.",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 1 hundred = ___ tens",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "419",
+       "answer": "10",
        "accept": [
-        "419"
+        "10"
        ],
-       "paper_answer": "419",
-       "answer_full": "419",
+       "paper_answer": "10",
+       "answer_full": "10",
        "points": 1,
-       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"1 hundred = blank tens\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 hundred = blank tens\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "835 − 416 =",
+       "answer_line": "1 hundred = ___ tens",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-5.png",
@@ -1283,8 +1295,8 @@
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1299,27 +1311,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
-       "form_prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
+       "prompt": "Work out.",
+       "form_prompt": "Work out.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "329",
-        "319",
-        "321",
-        "615"
-       ],
-       "answer": "319",
+       "kind": "number",
+       "choices": [],
+       "answer": "106",
        "accept": [
-        "319"
+        "106"
        ],
-       "paper_answer": "319",
-       "answer_full": "319",
+       "paper_answer": "106",
+       "answer_full": "106",
        "points": 1,
-       "help": "Say: \"Filip says 467 − 148 = 321. Circle the right answer.\" Read the choices: \"329\", \"319\", \"321\", \"615\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Filip says 467 − 148 = 321. Circle the right answer.\" Read the choices: \"329\", \"319\", \"321\", \"615\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work out.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "329 319 321 615",
+       "answer_line": "361 − 255 =",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-6.png",
@@ -1328,10 +1335,10 @@
         "title": "Subtract two 3-digit numbers - one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
        "step": "g3-subtract-two-4-digit-numbers-one-exchange"
@@ -1344,22 +1351,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Subtract 654 − 178. Use the place value chart.",
-       "form_prompt": "Subtract 654 − 178. Use the place value chart. 654 − 178 = ___",
+       "prompt": "Subtract 725 − 436.",
+       "form_prompt": "Subtract 725 − 436.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "476",
+       "answer": "289",
        "accept": [
-        "476"
+        "289"
        ],
-       "paper_answer": "476",
-       "answer_full": "476",
+       "paper_answer": "289",
+       "answer_full": "289",
        "points": 1,
-       "help": "Say: \"Subtract 654 − 178. Use the place value chart.\" Point to the picture. Read the answer line: \"654 − 178 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract 654 − 178. Use the place value chart.\" Point to the picture. Read the answer line: \"654 − 178 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract 725 − 436.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 725 − 436.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "654 − 178 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-7.png",
@@ -1368,8 +1375,8 @@
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "pvc"
+        "problem": "You Do 1",
+        "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1384,39 +1391,32 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.2",
-       "prompt": "Find 803 − 447. Circle the correct answer.",
-       "form_prompt": "Find 803 − 447. Circle the correct answer.",
+       "prompt": "Subtract 712 − 398. Line up the digits.",
+       "form_prompt": "Subtract 712 − 398. Line up the digits.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 444",
-        "b) 356",
-        "c) 366",
-        "d) 250"
-       ],
-       "answer": "b) 356",
+       "kind": "number",
+       "choices": [],
+       "answer": "314",
        "accept": [
-        "b) 356",
-        "b",
-        "356"
+        "314"
        ],
-       "paper_answer": "b) 356",
-       "answer_full": "b) 356",
+       "paper_answer": "314",
+       "answer_full": "314",
        "points": 1,
-       "help": "Say: \"Find 803 − 447. Circle the correct answer.\" Read the choices: \"a) 444\", \"b) 356\", \"c) 366\", \"d) 250\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 803 − 447. Circle the correct answer.\" Read the choices: \"a) 444\", \"b) 356\", \"c) 366\", \"d) 250\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract 712 − 398. Line up the digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 712 − 398. Line up the digits.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 444 b) 356 c) 366 d) 250",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-g3/img/RUNG_addition-subtraction_G3-rung-postb-8.png",
        "source_lesson": {
         "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
         "title": "Subtract two 3-digit numbers - more than one exchange",
         "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
         "week": "W00",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "colm"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

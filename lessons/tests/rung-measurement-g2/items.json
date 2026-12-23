@@ -29,16 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G2_Add_and_subtract_on_a_number_line",
-     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-     "week": "W00",
-     "codes": [
-      "2.MD.B.6",
-      "2.NBT.B.5"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Measure_in_metres_and_centimetres",
      "title": "Measure in meters and centimeters",
      "week": "W00",
@@ -50,11 +40,12 @@
      "tested": true
     },
     {
-     "id": "G2_Show_measurement_data_on_a_line_plot",
-     "title": "Show measurement data on a line plot",
+     "id": "G2_Add_and_subtract_on_a_number_line",
+     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
      "week": "W00",
      "codes": [
-      "2.MD.D.9"
+      "2.MD.B.6",
+      "2.NBT.B.5"
      ],
      "tested": true
     },
@@ -64,6 +55,15 @@
      "week": "W00",
      "codes": [
       "2.MD.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Show_measurement_data_on_a_line_plot",
+     "title": "Show measurement data on a line plot",
+     "week": "W00",
+     "codes": [
+      "2.MD.D.9"
      ],
      "tested": true
     },
@@ -92,129 +92,129 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Add_money as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Add_money as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 9",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Add_money as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step post 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Add_money as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 1",
+      "where": "RUNG.measurement.G2 Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 2",
+      "where": "RUNG.measurement.G2 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 5",
+      "where": "RUNG.measurement.G2 Step pre 6",
+      "rule": "language",
+      "msg": "prompt has 18 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 6",
+      "where": "RUNG.measurement.G2 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 9",
+      "where": "RUNG.measurement.G2 Step pre 9",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Add_money as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.measurement.G2 Step postb 10",
+      "where": "RUNG.measurement.G2 Step pre 10",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G2_Add_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Add_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Add_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Add_and_subtract_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Solve_longer_by_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Add_money as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step postb 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Add_money as the lesson has it"
      }
     ]
    },
@@ -223,94 +223,12 @@
      "name": "Before",
      "paper": "rung-measurement-g2/rung-pre.pdf",
      "key": "rung-measurement-g2/rung-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 12,
      "items": [
       {
        "id": "RUNG_measurement_G2-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
-       "prompt": "Find 43 + 25. Draw the jumps.",
-       "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "68",
-       "accept": [
-        "68"
-       ],
-       "paper_answer": "2 tens and 5 ones",
-       "answer_full": "2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68",
-       "points": 1,
-       "help": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "43 + 25 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "half_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
-       "prompt": "Find 86 − 34. Draw the jumps back.",
-       "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "52",
-       "accept": [
-        "52"
-       ],
-       "paper_answer": "3 tens and 4 ones",
-       "answer_full": "3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52",
-       "points": 1,
-       "help": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "86 − 34 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "half_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-pre-3",
-       "n": 3,
        "ccss": [
         "2.MD.A.1",
         "2.MD.A.2"
@@ -335,7 +253,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-1.png",
        "source_lesson": {
         "id": "G2_Measure_in_metres_and_centimetres",
         "title": "Measure in meters and centimeters",
@@ -348,12 +266,12 @@
        "numbers_changed": {
         "5": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g2-measure-in-metres-and-centimetres"
       },
       {
-       "id": "RUNG_measurement_G2-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_measurement_G2-rung-pre-2",
+       "n": 2,
        "ccss": [
         "2.MD.A.1",
         "2.MD.A.2"
@@ -378,7 +296,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_metres_and_centimetres",
         "title": "Measure in meters and centimeters",
@@ -391,92 +309,95 @@
        "numbers_changed": {
         "8": "9"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g2-measure-in-metres-and-centimetres"
       },
       {
-       "id": "RUNG_measurement_G2-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_measurement_G2-rung-pre-3",
+       "n": 3,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.B.6",
+        "2.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
-       "prompt": "Count the crayons that are 5 inches long.",
-       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
+       "prompt": "Find 56 − 20. Draw the jumps back.",
+       "form_prompt": "Find 56 − 20. Draw the jumps back. 56 − 20 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "36",
        "accept": [
-        "3"
+        "36"
        ],
-       "paper_answer": "3 crayons",
-       "answer_full": "3 crayons",
+       "paper_answer": "46, 36",
+       "answer_full": "46, 36 · 56 − 20 = 36",
        "points": 1,
-       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 56 − 20. Draw the jumps back.\" Point to the picture. Read the answer line: \"56 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 56 − 20. Draw the jumps back.\" Point to the picture. Read the answer line: \"56 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ crayons",
+       "answer_line": "56 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-5.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-3.png",
        "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "line_plot"
+        "problem": "You Do 3",
+        "helper": "half_line"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-show-measurement-data-on-a-line-plot"
+       "skill": 2,
+       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
       },
       {
-       "id": "RUNG_measurement_G2-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_measurement_G2-rung-pre-4",
+       "n": 4,
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.B.6",
+        "2.NBT.B.5"
        ],
        "review": false,
-       "ccss_label": "2.MD.D.9",
-       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
-       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
+       "prompt": "Write the number sentence for these jumps.",
+       "form_prompt": "Write the number sentence for these jumps. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "23; 32; 55",
        "accept": [
-        "1"
+        "23; 32; 55",
+        "23, 32, 55"
        ],
-       "paper_answer": "2: 1 X",
-       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "paper_answer": "23 + 32 = 55",
+       "answer_full": "23 + 32 = 55",
        "points": 1,
-       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number sentence for these jumps.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number sentence for these jumps.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-6.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-4.png",
        "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "line_plot"
+        "problem": "You Do 4",
+        "helper": "ones_line"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-show-measurement-data-on-a-line-plot"
+       "skill": 2,
+       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
       },
       {
-       "id": "RUNG_measurement_G2-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_measurement_G2-rung-pre-5",
+       "n": 5,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -500,7 +421,7 @@
        "answer_line": "70 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -515,48 +436,132 @@
         "40": "70",
         "66": "86"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g2-solve-longer-by-problems-using-bar-models"
       },
       {
-       "id": "RUNG_measurement_G2-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_measurement_G2-rung-pre-6",
+       "n": 6,
        "ccss": [
         "2.MD.B.5"
        ],
        "review": false,
        "ccss_label": "2.MD.B.5",
-       "prompt": "Find how much longer the marker is than the eraser.",
-       "form_prompt": "Find how much longer the marker is than the eraser. 6 + / − 2 = ? ? = ___ in",
+       "prompt": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
+       "form_prompt": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is. 30 + / − 10 = ? ? = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "20",
        "accept": [
-        "4"
+        "20"
        ],
-       "paper_answer": "6 − 2 = ?",
-       "answer_full": "6 − 2 = ? · ? = 4 inches",
+       "paper_answer": "30 − 10 = ?",
+       "answer_full": "30 − 10 = ? · ? = 20 cm",
        "points": 1,
-       "help": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.\" Point to the picture. Read the answer line: \"30 + / − 10 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.\" Point to the picture. Read the answer line: \"30 + / − 10 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 + / − 2 = ? ? = ___ in",
+       "answer_line": "30 + / − 10 = ? ? = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "measure_set"
+        "problem": "You Do 3",
+        "helper": "cmp"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "10",
+        "50": "30",
+        "30": "20"
+       },
+       "skill": 3,
+       "step": "g2-solve-longer-by-problems-using-bar-models"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the spoons that are 7 inches long.",
+       "form_prompt": "Count the spoons that are 7 inches long. ___ spoons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 spoons",
+       "answer_full": "2 spoons",
+       "points": 1,
+       "help": "Say: \"Count the spoons that are 7 inches long.\" Point to the picture. Read the answer line: \"blank spoons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the spoons that are 7 inches long.\" Point to the picture. Read the answer line: \"blank spoons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ spoons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g2-solve-longer-by-problems-using-bar-models"
+       "step": "g2-show-measurement-data-on-a-line-plot"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker.",
+       "form_prompt": "The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "6: 2 Xs",
+       "answer_full": "6: 2 Xs · 7: 1 X · 8: 3 Xs",
+       "points": 1,
+       "help": "Say: \"The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "line_plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-show-measurement-data-on-a-line-plot"
       },
       {
        "id": "RUNG_measurement_G2-rung-pre-9",
@@ -566,33 +571,33 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "How much money?",
-       "form_prompt": "How much money? QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Add the money.",
+       "form_prompt": "Add the money. QR 5 and 10 dh + QR 3 and 45 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 85",
+       "answer": "8; 55",
        "accept": [
-        "5; 85",
-        "5, 85"
+        "8; 55",
+        "8, 55"
        ],
-       "paper_answer": "QR 5 and 85 dh",
-       "answer_full": "QR 5 and 85 dh",
+       "paper_answer": "QR 8 and 55 dh",
+       "answer_full": "QR 8 and 55 dh",
        "points": 1,
-       "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add the money.\" Read the answer line: \"QR 5 and 10 dh + QR 3 and 45 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the money.\" Read the answer line: \"QR 5 and 10 dh + QR 3 and 45 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR ___ and ___ dh",
+       "answer_line": "QR 5 and 10 dh + QR 3 and 45 dh = QR ___ and ___ dh",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-9.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "M"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -607,35 +612,39 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Find the total cost.",
-       "form_prompt": "Find the total cost. QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 60",
-       "accept": [
-        "5; 60",
-        "5, 60"
+       "prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form_prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "QR 3",
+        "QR 2 and 50 dh",
+        "QR 2"
        ],
-       "paper_answer": "QR 5 and 60 dh",
-       "answer_full": "QR 5 and 60 dh",
+       "answer": "QR 3",
+       "accept": [
+        "QR 3",
+        "qr 3"
+       ],
+       "paper_answer": "QR 3",
+       "answer_full": "QR 3",
        "points": 1,
-       "help": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.\" Read the choices: \"QR 3\", \"QR 2 and 50 dh\", \"QR 2\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.\" Read the choices: \"QR 3\", \"QR 2 and 50 dh\", \"QR 2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR ___ and ___ dh",
+       "answer_line": "QR 3 QR 2 and 50 dh QR 2",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-10.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "shop"
+        "problem": "You Do 5",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 5,
        "step": "g2-add-money-us-dollars-cents"
@@ -739,88 +748,6 @@
        "id": "RUNG_measurement_G2-rung-post-1",
        "n": 1,
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
-       "prompt": "Find 32 + 20.",
-       "form_prompt": "Find 32 + 20. 32 + 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "52",
-       "accept": [
-        "52"
-       ],
-       "paper_answer": "52",
-       "answer_full": "52",
-       "points": 1,
-       "help": "Say: \"Find 32 + 20.\" Point to the picture. Read the answer line: \"32 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 32 + 20.\" Point to the picture. Read the answer line: \"32 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "32 + 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-1.png",
-       "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "ones_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
-       "prompt": "Find 14 + 20. Draw the jumps.",
-       "form_prompt": "Find 14 + 20. Draw the jumps. 14 + 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "34",
-       "accept": [
-        "34"
-       ],
-       "paper_answer": "24, 34",
-       "answer_full": "24, 34 · 14 + 20 = 34",
-       "points": 1,
-       "help": "Say: \"Find 14 + 20. Draw the jumps.\" Point to the picture. Read the answer line: \"14 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 14 + 20. Draw the jumps.\" Point to the picture. Read the answer line: \"14 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "14 + 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-2.png",
-       "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "half_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-post-3",
-       "n": 3,
-       "ccss": [
         "2.MD.A.1",
         "2.MD.A.2"
        ],
@@ -844,7 +771,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-1.png",
        "source_lesson": {
         "id": "G2_Measure_in_metres_and_centimetres",
         "title": "Measure in meters and centimeters",
@@ -857,12 +784,12 @@
        "numbers_changed": {
         "5": "4"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g2-measure-in-metres-and-centimetres"
       },
       {
-       "id": "RUNG_measurement_G2-rung-post-4",
-       "n": 4,
+       "id": "RUNG_measurement_G2-rung-post-2",
+       "n": 2,
        "ccss": [
         "2.MD.A.1",
         "2.MD.A.2"
@@ -887,7 +814,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_metres_and_centimetres",
         "title": "Measure in meters and centimeters",
@@ -900,92 +827,94 @@
        "numbers_changed": {
         "8": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g2-measure-in-metres-and-centimetres"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
+       "prompt": "Find 43 + 25. Draw the jumps.",
+       "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "68",
+       "accept": [
+        "68"
+       ],
+       "paper_answer": "2 tens and 5 ones",
+       "answer_full": "2 tens and 5 ones · 53, 63, 64, 65, 66, 67, 68 · 43 + 25 = 68",
+       "points": 1,
+       "help": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "43 + 25 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "half_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
+       "prompt": "Find 86 − 34. Draw the jumps back.",
+       "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "52",
+       "accept": [
+        "52"
+       ],
+       "paper_answer": "3 tens and 4 ones",
+       "answer_full": "3 tens and 4 ones · 76, 66, 56, 55, 54, 53, 52 · 86 − 34 = 52",
+       "points": 1,
+       "help": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "86 − 34 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "half_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
       },
       {
        "id": "RUNG_measurement_G2-rung-post-5",
        "n": 5,
-       "ccss": [
-        "2.MD.D.9"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.9",
-       "prompt": "Count the sticks that are 6 inches long.",
-       "form_prompt": "Count the sticks that are 6 inches long. ___ sticks",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 sticks",
-       "answer_full": "2 sticks",
-       "points": 1,
-       "help": "Say: \"Count the sticks that are 6 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sticks that are 6 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ sticks",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-5.png",
-       "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "line_plot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-show-measurement-data-on-a-line-plot"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "2.MD.D.9"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.9",
-       "prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.",
-       "form_prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3: 1 X",
-       "answer_full": "3: 1 X · 4: 1 X · 5: 3 Xs",
-       "points": 1,
-       "help": "Say: \"The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-6.png",
-       "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-show-measurement-data-on-a-line-plot"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-post-7",
-       "n": 7,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -1009,7 +938,7 @@
        "answer_line": "50 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -1023,48 +952,128 @@
         "26": "16",
         "40": "50"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g2-solve-longer-by-problems-using-bar-models"
       },
       {
-       "id": "RUNG_measurement_G2-rung-post-8",
-       "n": 8,
+       "id": "RUNG_measurement_G2-rung-post-6",
+       "n": 6,
        "ccss": [
         "2.MD.B.5"
        ],
        "review": false,
        "ccss_label": "2.MD.B.5",
-       "prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.",
-       "form_prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is. 15 + / − 8 = ? ? = ___ cm",
+       "prompt": "Find how much longer the marker is than the eraser.",
+       "form_prompt": "Find how much longer the marker is than the eraser. 6 + / − 2 = ? ? = ___ in",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "4",
        "accept": [
-        "7"
+        "4"
        ],
-       "paper_answer": "15 − 8 = ?",
-       "answer_full": "15 − 8 = ? · ? = 7 cm",
+       "paper_answer": "6 − 2 = ?",
+       "answer_full": "6 − 2 = ? · ? = 4 inches",
        "points": 1,
-       "help": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "15 + / − 8 = ? ? = ___ cm",
+       "answer_line": "6 + / − 2 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
         "week": "W00",
+        "problem": "You Do 2",
+        "helper": "measure_set"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-solve-longer-by-problems-using-bar-models"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the crayons that are 5 inches long.",
+       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 crayons",
+       "answer_full": "3 crayons",
+       "points": 1,
+       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W00",
         "problem": "You Do 1",
-        "helper": "cmp"
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g2-solve-longer-by-problems-using-bar-models"
+       "step": "g2-show-measurement-data-on-a-line-plot"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2: 1 X",
+       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-8.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "line_plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-show-measurement-data-on-a-line-plot"
       },
       {
        "id": "RUNG_measurement_G2-rung-post-9",
@@ -1074,33 +1083,33 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Add the money.",
-       "form_prompt": "Add the money. QR 4 and 25 dh + QR 2 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "How much money?",
+       "form_prompt": "How much money? QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 55",
+       "answer": "5; 85",
        "accept": [
-        "6; 55",
-        "6, 55"
+        "5; 85",
+        "5, 85"
        ],
-       "paper_answer": "QR 6 and 55 dh",
-       "answer_full": "QR 6 and 55 dh",
+       "paper_answer": "QR 5 and 85 dh",
+       "answer_full": "QR 5 and 85 dh",
        "points": 1,
-       "help": "Say: \"Add the money.\" Read the answer line: \"QR 4 and 25 dh + QR 2 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add the money.\" Read the answer line: \"QR 4 and 25 dh + QR 2 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 4 and 25 dh + QR 2 and 30 dh = QR ___ and ___ dh",
+       "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-9.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "M"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1115,33 +1124,33 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh",
-       "form_prompt": "How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Find the total cost.",
+       "form_prompt": "Find the total cost. QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 66",
+       "answer": "5; 60",
        "accept": [
-        "2; 66",
-        "2, 66"
+        "5; 60",
+        "5, 60"
        ],
-       "paper_answer": "QR 2 and 66 dh",
-       "answer_full": "QR 2 and 66 dh",
+       "paper_answer": "QR 5 and 60 dh",
+       "answer_full": "QR 5 and 60 dh",
        "points": 1,
-       "help": "Say: \"How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-10.png",
        "source_lesson": {
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "shop"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1240,95 +1249,12 @@
      "name": "After · Form B",
      "paper": "rung-measurement-g2/rung-postb.pdf",
      "key": "rung-measurement-g2/rung-postb-key.pdf",
-     "pages": 5,
+     "pages": 6,
      "minutes": 12,
      "items": [
       {
        "id": "RUNG_measurement_G2-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
-       "prompt": "Find 56 − 20. Draw the jumps back.",
-       "form_prompt": "Find 56 − 20. Draw the jumps back. 56 − 20 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "36",
-       "accept": [
-        "36"
-       ],
-       "paper_answer": "46, 36",
-       "answer_full": "46, 36 · 56 − 20 = 36",
-       "points": 1,
-       "help": "Say: \"Find 56 − 20. Draw the jumps back.\" Point to the picture. Read the answer line: \"56 − 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 56 − 20. Draw the jumps back.\" Point to the picture. Read the answer line: \"56 − 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "56 − 20 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "half_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
-       "prompt": "Write the number sentence for these jumps.",
-       "form_prompt": "Write the number sentence for these jumps. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "23; 32; 55",
-       "accept": [
-        "23; 32; 55",
-        "23, 32, 55"
-       ],
-       "paper_answer": "23 + 32 = 55",
-       "answer_full": "23 + 32 = 55",
-       "points": 1,
-       "help": "Say: \"Write the number sentence for these jumps.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number sentence for these jumps.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "ones_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-postb-3",
-       "n": 3,
        "ccss": [
         "2.MD.A.1",
         "2.MD.A.2"
@@ -1353,7 +1279,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-3.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-1.png",
        "source_lesson": {
         "id": "G2_Measure_in_metres_and_centimetres",
         "title": "Measure in meters and centimeters",
@@ -1366,12 +1292,12 @@
        "numbers_changed": {
         "5": "3"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g2-measure-in-metres-and-centimetres"
       },
       {
-       "id": "RUNG_measurement_G2-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_measurement_G2-rung-postb-2",
+       "n": 2,
        "ccss": [
         "2.MD.A.1",
         "2.MD.A.2"
@@ -1396,7 +1322,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-4.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-2.png",
        "source_lesson": {
         "id": "G2_Measure_in_metres_and_centimetres",
         "title": "Measure in meters and centimeters",
@@ -1409,92 +1335,94 @@
        "numbers_changed": {
         "8": "7"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g2-measure-in-metres-and-centimetres"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
+       "prompt": "Find 32 + 20.",
+       "form_prompt": "Find 32 + 20. 32 + 20 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "52",
+       "accept": [
+        "52"
+       ],
+       "paper_answer": "52",
+       "answer_full": "52",
+       "points": 1,
+       "help": "Say: \"Find 32 + 20.\" Point to the picture. Read the answer line: \"32 + 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 32 + 20.\" Point to the picture. Read the answer line: \"32 + 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "32 + 20 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "ones_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
+       "prompt": "Find 14 + 20. Draw the jumps.",
+       "form_prompt": "Find 14 + 20. Draw the jumps. 14 + 20 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "24, 34",
+       "answer_full": "24, 34 · 14 + 20 = 34",
+       "points": 1,
+       "help": "Say: \"Find 14 + 20. Draw the jumps.\" Point to the picture. Read the answer line: \"14 + 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 14 + 20. Draw the jumps.\" Point to the picture. Read the answer line: \"14 + 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "14 + 20 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "half_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
       },
       {
        "id": "RUNG_measurement_G2-rung-postb-5",
        "n": 5,
-       "ccss": [
-        "2.MD.D.9"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.9",
-       "prompt": "Count the spoons that are 7 inches long.",
-       "form_prompt": "Count the spoons that are 7 inches long. ___ spoons",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 spoons",
-       "answer_full": "2 spoons",
-       "points": 1,
-       "help": "Say: \"Count the spoons that are 7 inches long.\" Point to the picture. Read the answer line: \"blank spoons\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the spoons that are 7 inches long.\" Point to the picture. Read the answer line: \"blank spoons\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ spoons",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-show-measurement-data-on-a-line-plot"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "2.MD.D.9"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.D.9",
-       "prompt": "The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker.",
-       "form_prompt": "The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "6: 2 Xs",
-       "answer_full": "6: 2 Xs · 7: 1 X · 8: 3 Xs",
-       "points": 1,
-       "help": "Say: \"The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The markers are 6, 8, 7, 8, 8, 6 inches long. Draw an X for each marker.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "line_plot"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g2-show-measurement-data-on-a-line-plot"
-      },
-      {
-       "id": "RUNG_measurement_G2-rung-postb-7",
-       "n": 7,
        "ccss": [
         "2.MD.B.5"
        ],
@@ -1518,7 +1446,7 @@
        "answer_line": "60 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-7.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-5.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
@@ -1533,48 +1461,128 @@
         "40": "60",
         "66": "76"
        },
-       "skill": 4,
+       "skill": 3,
        "step": "g2-solve-longer-by-problems-using-bar-models"
       },
       {
-       "id": "RUNG_measurement_G2-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_measurement_G2-rung-postb-6",
+       "n": 6,
        "ccss": [
         "2.MD.B.5"
        ],
        "review": false,
        "ccss_label": "2.MD.B.5",
-       "prompt": "Find how much longer the marker is than the eraser.",
-       "form_prompt": "Find how much longer the marker is than the eraser. 6 + / − 2 = ? ? = ___ in",
+       "prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.",
+       "form_prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is. 15 + / − 8 = ? ? = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "7",
        "accept": [
-        "4"
+        "7"
        ],
-       "paper_answer": "6 − 2 = ?",
-       "answer_full": "6 − 2 = ? · ? = 4 inches",
+       "paper_answer": "15 − 8 = ?",
+       "answer_full": "15 − 8 = ? · ? = 7 cm",
        "points": 1,
-       "help": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 + / − 2 = ? ? = ___ in",
+       "answer_line": "15 + / − 8 = ? ? = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-8.png",
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-6.png",
        "source_lesson": {
         "id": "G2_Solve_longer_by_problems_bar_models",
         "title": "Solve 'longer by' problems using bar models",
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "measure_set"
+        "problem": "You Do 1",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-solve-longer-by-problems-using-bar-models"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the sticks that are 6 inches long.",
+       "form_prompt": "Count the sticks that are 6 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Say: \"Count the sticks that are 6 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sticks that are 6 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ sticks",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g2-solve-longer-by-problems-using-bar-models"
+       "step": "g2-show-measurement-data-on-a-line-plot"
+      },
+      {
+       "id": "RUNG_measurement_G2-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.",
+       "form_prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3: 1 X",
+       "answer_full": "3: 1 X · 4: 1 X · 5: 3 Xs",
+       "points": 1,
+       "help": "Say: \"The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-show-measurement-data-on-a-line-plot"
       },
       {
        "id": "RUNG_measurement_G2-rung-postb-9",
@@ -1585,22 +1593,22 @@
        "review": false,
        "ccss_label": "2.MD.C.8",
        "prompt": "Add the money.",
-       "form_prompt": "Add the money. QR 5 and 10 dh + QR 3 and 45 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form_prompt": "Add the money. QR 4 and 25 dh + QR 2 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; 55",
+       "answer": "6; 55",
        "accept": [
-        "8; 55",
-        "8, 55"
+        "6; 55",
+        "6, 55"
        ],
-       "paper_answer": "QR 8 and 55 dh",
-       "answer_full": "QR 8 and 55 dh",
+       "paper_answer": "QR 6 and 55 dh",
+       "answer_full": "QR 6 and 55 dh",
        "points": 1,
-       "help": "Say: \"Add the money.\" Read the answer line: \"QR 5 and 10 dh + QR 3 and 45 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add the money.\" Read the answer line: \"QR 5 and 10 dh + QR 3 and 45 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add the money.\" Read the answer line: \"QR 4 and 25 dh + QR 2 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the money.\" Read the answer line: \"QR 4 and 25 dh + QR 2 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 5 and 10 dh + QR 3 and 45 dh = QR ___ and ___ dh",
+       "answer_line": "QR 4 and 25 dh + QR 2 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-9.png",
@@ -1609,7 +1617,7 @@
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1625,27 +1633,23 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
-       "form_prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "QR 3",
-        "QR 2 and 50 dh",
-        "QR 2"
-       ],
-       "answer": "QR 3",
+       "prompt": "How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh",
+       "form_prompt": "How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 66",
        "accept": [
-        "QR 3",
-        "qr 3"
+        "2; 66",
+        "2, 66"
        ],
-       "paper_answer": "QR 3",
-       "answer_full": "QR 3",
+       "paper_answer": "QR 2 and 66 dh",
+       "answer_full": "QR 2 and 66 dh",
        "points": 1,
-       "help": "Say: \"QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.\" Read the choices: \"QR 3\", \"QR 2 and 50 dh\", \"QR 2\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.\" Read the choices: \"QR 3\", \"QR 2 and 50 dh\", \"QR 2\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 3 QR 2 and 50 dh QR 2",
+       "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-10.png",
@@ -1654,10 +1658,10 @@
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 5,
        "step": "g2-add-money-us-dollars-cents"
@@ -1764,16 +1768,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
-   "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-   "ccss": "2.MD.B.6, 2.NBT.B.5",
-   "role": "key skill",
-   "lessons": [
-    "G2_Add_and_subtract_on_a_number_line"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g2-measure-in-metres-and-centimetres",
    "title": "Measure in meters and centimeters",
    "ccss": "2.MD.A.1, 2.MD.A.2, 4.MD.A.1",
@@ -1783,23 +1777,33 @@
    ]
   },
   {
-   "skill": 3,
-   "step": "g2-show-measurement-data-on-a-line-plot",
-   "title": "Show measurement data on a line plot",
-   "ccss": "2.MD.D.9",
+   "skill": 2,
+   "step": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+   "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+   "ccss": "2.MD.B.6, 2.NBT.B.5",
    "role": "key skill",
    "lessons": [
-    "G2_Show_measurement_data_on_a_line_plot"
+    "G2_Add_and_subtract_on_a_number_line"
    ]
   },
   {
-   "skill": 4,
+   "skill": 3,
    "step": "g2-solve-longer-by-problems-using-bar-models",
    "title": "Solve 'longer by' problems using bar models",
    "ccss": "2.MD.B.5",
    "role": "key skill",
    "lessons": [
     "G2_Solve_longer_by_problems_bar_models"
+   ]
+  },
+  {
+   "skill": 4,
+   "step": "g2-show-measurement-data-on-a-line-plot",
+   "title": "Show measurement data on a line plot",
+   "ccss": "2.MD.D.9",
+   "role": "key skill",
+   "lessons": [
+    "G2_Show_measurement_data_on_a_line_plot"
    ]
   },
   {

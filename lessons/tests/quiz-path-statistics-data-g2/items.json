@@ -39,9 +39,9 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-interpret-pictograms",
-       "id": "G2_Interpret_pictograms",
-       "title": "Interpret pictograms"
+       "slug": "g2-collect-and-represent-data",
+       "id": "G2_Collect_and_represent_data",
+       "title": "Collect and represent data"
       },
       {
        "slug": "g2-interpret-bar-charts",
@@ -56,26 +56,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 5,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-statistics-data-g2 W01 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-statistics-data-g2 W01 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-statistics-data-g2 W01 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-statistics-data-g2 W01 3",
@@ -119,52 +101,44 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Circle all the colors with more than 8 cars.",
-       "form_prompt": "Circle all the colors with more than 8 cars.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "yellow",
-        "white",
-        "red",
-        "blue"
-       ],
-       "answer": "white; red",
+       "prompt": "In a picture graph, 1 circle = 1 child. How many circles show 3 children?",
+       "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 3 children? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "white",
-        "red"
+        "1"
        ],
-       "paper_answer": "red and white",
-       "answer_full": "red and white",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Circle all the colors with more than 8 cars. Is it yellow, white, red or blue?",
-       "read_aloud": "Circle all the colors with more than 8 cars. Is it yellow, white, red or blue?",
+       "help": "In a picture graph, 1 circle = 1 child. How many circles show 3 children?",
+       "read_aloud": "In a picture graph, 1 circle = 1 child. How many circles show 3 children?",
        "model_boxes": false,
-       "answer_line": "yellow white red blue",
+       "answer_line": "___ circles",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-statistics-data-g2/w01.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
-        "slug": "g2-interpret-pictograms",
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "slug": "g2-collect-and-represent-data",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "Name"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
        "id": "quiz-path-statistics-data-g2-w01-2",
@@ -174,23 +148,24 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "How many children chose blue?",
-       "form_prompt": "How many children chose blue? Each circle = 1 child. ___ children",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Make a tally chart for the shapes.",
+       "form_prompt": "Make a tally chart for the shapes on paper. How many circles? (a) ___ How many stars? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "7; 6",
        "accept": [
-        "6",
-        "6 children"
+        "7; 6",
+        "7;6",
+        "7, 6"
        ],
-       "paper_answer": "6",
-       "answer_full": "6 children",
+       "paper_answer": "circle 7, star 6",
+       "answer_full": "circle 7, star 6",
        "points": 1,
-       "help": "How many children chose blue? Each circle means 1 child.",
-       "read_aloud": "How many children chose blue? Each circle means 1 child.",
+       "help": "Make a tally chart for the shapes.",
+       "read_aloud": "Make a tally chart for the shapes.",
        "model_boxes": false,
-       "answer_line": "___ children",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -199,20 +174,19 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
-        "slug": "g2-interpret-pictograms",
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "slug": "g2-collect-and-represent-data",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "pic_graph"
+        "problem": "You Do 5",
+        "helper": "mixed"
        },
-       "how": "a lesson problem with new numbers",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2": "3",
-        "3": "4",
-        "5": "7"
+        "4": "6",
+        "6": "7"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -222,6 +196,55 @@
       {
        "id": "quiz-path-statistics-data-g2-w01-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3; 2",
+       "accept": [
+        "5; 3; 2",
+        "5, 3, 2"
+       ],
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
+       "points": 1,
+       "help": "Find how many more children have a cat than a fish.",
+       "read_aloud": "Find how many more children have a cat than a fish.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g2/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "slug": "g2-interpret-bar-charts",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "C4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g2-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -254,55 +277,6 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-statistics-data-g2/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "slug": "g2-interpret-bar-charts",
-        "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "C4"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-statistics-data-g2-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "prompt": "Find how many more children have a cat than a fish.",
-       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 3; 2",
-       "accept": [
-        "5; 3; 2",
-        "5, 3, 2"
-       ],
-       "paper_answer": "5 − 3 = 2 more",
-       "answer_full": "5 − 3 = 2 more",
-       "points": 1,
-       "help": "Find how many more children have a cat than a fish.",
-       "read_aloud": "Find how many more children have a cat than a fish.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-statistics-data-g2/w01.html",
         "cell": "youdo-3"
        },
        "source_lesson": {
@@ -311,7 +285,7 @@
         "url": "/lessons/g2-interpret-bar-charts/",
         "slug": "g2-interpret-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 3",
+        "problem": "You Do 2",
         "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
@@ -432,9 +406,7 @@
  "strand_name": "Statistics and Data",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g2-draw-pictograms",
-  "g2-collect-and-represent-data",
-  "g2-two-way-tables"
+  "g2-draw-pictograms"
  ],
  "left_out": []
 }

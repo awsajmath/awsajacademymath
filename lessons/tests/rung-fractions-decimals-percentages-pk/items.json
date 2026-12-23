@@ -1,0 +1,1015 @@
+{
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
+ "unit": "RUNG.fractions-decimals-percentages.PK",
+ "name": "Fractions, Decimals and Percentages",
+ "grade": "PK",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "rung-fractions-decimals-percentages-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Pathway step check",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "PK_Explore_sharing",
+     "title": "Explore sharing",
+     "week": "W00",
+     "codes": [
+      "K.CC.B.5 (readiness)",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Sharing",
+     "title": "Sharing",
+     "week": "W00",
+     "codes": [
+      "K.CC.B.5 (readiness)",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Decompose_shapes",
+     "title": "Decompose shapes",
+     "week": "W00",
+     "codes": [
+      "K.G.B.6"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of PK_Explore_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of PK_Sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of PK_Decompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Decompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Explore_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Decompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Decompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Explore_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Explore_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Decompose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.PK Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Decompose_shapes as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Before",
+     "paper": "rung-fractions-decimals-percentages-pk/rung-pre.pdf",
+     "key": "rung-fractions-decimals-percentages-pk/rung-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share the 6 apples. Draw them on the 3 plates.",
+       "form_prompt": "Share the 6 apples on the 3 plates. How many apples on each plate? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 apples on each plate",
+       "answer_full": "2 apples on each plate",
+       "points": 1,
+       "help": "Say: \"Share the 6 apples. Draw them on the 3 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share the 6 apples. Draw them on the 3 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-explore-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no (5 and 2)",
+       "answer_full": "no (5 and 2)",
+       "points": 1,
+       "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-explore-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 5 cookies between 2 plates. Circle the one left over.",
+       "form_prompt": "Share 5 cookies between 2 plates. Circle the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 on each plate; 1 cookie circled",
+       "answer_full": "2 on each plate; 1 cookie circled (left over)",
+       "points": 1,
+       "help": "Say: \"Share 5 cookies between 2 plates. Circle the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 5 cookies between 2 plates. Circle the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them. How many cookies does each teddy get? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4 on each plate",
+        "4 cookies on each plate",
+        "4 each"
+       ],
+       "paper_answer": "4 on each plate",
+       "answer_full": "4 on each plate (8 in all)",
+       "points": 1,
+       "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Draw 1 line. Make 2 triangles.",
+       "form_prompt": "Draw 1 line. Make 2 triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a line from corner to corner",
+       "answer_full": "a line from corner to corner",
+       "points": 1,
+       "help": "Say: \"Draw 1 line. Make 2 triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 line. Make 2 triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "draw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-decompose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the 2 triangles",
+        "2 triangles",
+        "triangles",
+        "two triangles"
+       ],
+       "paper_answer": "B, the 2 triangles",
+       "answer_full": "B, the 2 triangles",
+       "points": 1,
+       "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-decompose-shapes"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-fractions-decimals-percentages-pk/rung-post.pdf",
+     "key": "rung-fractions-decimals-percentages-pk/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no (5 and 2)",
+       "answer_full": "no (5 and 2)",
+       "points": 1,
+       "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-post-1.png",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-explore-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Circle the plates that are fair.",
+       "form_prompt": "Circle the plates that are fair. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "the top plates",
+       "answer_full": "the top plates (3 and 3)",
+       "points": 1,
+       "help": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-explore-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them. How many cookies does each teddy get? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4 on each plate",
+        "4 cookies on each plate",
+        "4 each"
+       ],
+       "paper_answer": "4 on each plate",
+       "answer_full": "4 on each plate (8 in all)",
+       "points": 1,
+       "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form_prompt": "Share 4 cookies between 2 plates. Draw them. How many cookies are on each plate? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 each"
+       ],
+       "paper_answer": "2 cookies on each plate",
+       "answer_full": "2 cookies on each plate",
+       "points": 1,
+       "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-post-4.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the 2 triangles",
+        "2 triangles",
+        "triangles",
+        "two triangles"
+       ],
+       "paper_answer": "B, the 2 triangles",
+       "answer_full": "B, the 2 triangles",
+       "points": 1,
+       "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-post-5.png",
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-decompose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Cut on the line. Circle the shapes you make.",
+       "form_prompt": "Cut on the line. Circle the shapes you make. What shapes do you make? Type the name.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "triangles",
+       "accept": [
+        "triangles",
+        "triangle",
+        "the triangles",
+        "2 triangles",
+        "two triangles",
+        "the 2 triangles",
+        "the two triangles",
+        "right triangles"
+       ],
+       "paper_answer": "the 2 triangles",
+       "answer_full": "the 2 triangles (on the left)",
+       "points": 1,
+       "help": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-post-6.png",
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-decompose-shapes"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-fractions-decimals-percentages-pk/rung-postb.pdf",
+     "key": "rung-fractions-decimals-percentages-pk/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no (3 and 1: one plate has more)",
+       "points": 1,
+       "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-explore-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share the 4 cookies. Draw them on the plates.",
+       "form_prompt": "Share the 4 cookies. Draw them on the plates. How many on each plate? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 and 2"
+       ],
+       "paper_answer": "2 cookies on each plate",
+       "answer_full": "2 cookies on each plate",
+       "points": 1,
+       "help": "Say: \"Share the 4 cookies. Draw them on the plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share the 4 cookies. Draw them on the plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-explore-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 3 apples between 3 teddies. Circle how many each.",
+       "form_prompt": "Share 3 apples between 3 teddies. Circle how many each.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-postb-3.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 8 buttons between 4 teddies. Draw them.",
+       "form_prompt": "Share 8 buttons between 4 teddies. Draw them. How many buttons does each teddy get? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 buttons",
+        "2 buttons for each teddy",
+        "2 each"
+       ],
+       "paper_answer": "2 buttons for each teddy",
+       "answer_full": "2 buttons for each teddy",
+       "points": 1,
+       "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-postb-4.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Cut on the line. Circle the shapes you make.",
+       "form_prompt": "Cut on the line. Circle the shapes you make. What shapes do you make? Type the name.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangles",
+       "accept": [
+        "rectangles",
+        "rectangle",
+        "the rectangles",
+        "2 rectangles",
+        "two rectangles",
+        "the 2 rectangles",
+        "the two rectangles"
+       ],
+       "paper_answer": "the 2 rectangles",
+       "answer_full": "the 2 rectangles",
+       "points": 1,
+       "help": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cut on the line. Circle the shapes you make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-postb-5.png",
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-decompose-shapes"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_PK-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the shape the 2 triangles make.",
+       "form_prompt": "Circle the shape the 2 triangles make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the big triangle",
+       "answer_full": "the big triangle",
+       "points": 1,
+       "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-pk/img/RUNG_fractions-decimals-percentages_PK-rung-postb-6.png",
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-decompose-shapes"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "fractions-decimals-percentages",
+ "rung": "PK",
+ "part": "Fractions, Decimals and Percentages",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
+  {
+   "skill": 1,
+   "step": "pk-explore-sharing",
+   "title": "Explore sharing",
+   "ccss": "K.CC.B.5",
+   "role": "prerequisite",
+   "lessons": [
+    "PK_Explore_sharing"
+   ]
+  },
+  {
+   "skill": 2,
+   "step": "pk-sharing",
+   "title": "Sharing",
+   "ccss": "K.CC.B.5",
+   "role": "key skill",
+   "lessons": [
+    "PK_Sharing"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "pk-decompose-shapes",
+   "title": "Decompose shapes",
+   "ccss": "K.G.B.6",
+   "role": "core step",
+   "lessons": [
+    "PK_Decompose_shapes"
+   ]
+  }
+ ],
+ "not_used": [],
+ "dropped": {}
+}

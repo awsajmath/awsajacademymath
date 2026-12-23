@@ -325,7 +325,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const sname = id => (pw.strands.find(q => q.id === id) || {}).name || id;
     const links = (lab, l) => (l && l.length ? `<small class="pwl-bo">${lab} ${l.map(x => `<a href="${esc(href(x))}">${esc(x.title)}${x.strand !== s.id ? ` (${esc(sname(x.strand))})` : ''}</a>`).join(', ')}</small>` : '');
     const full = store.get('awsajPathway:view', 'crit') === 'full';
-    const isC = st => !!(st.critical || st.connection);
+    const isC = st => !!st.short;       // on the Short path (short_path.json, put in pathways.json by install_short_path.py)
     // a grade's lessons in chain order ({st: its step, id: the lesson}); crit: the Critical path view's lessons only
     const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
     const allOf = crit => s.rungs.reduce((a, r) => a.concat(lessonsOf(r, crit)), []);
@@ -337,8 +337,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const row = (st, id, r) => {
       const l = by[id], many = st.lessons.length > 1;
       const meta = [st.unit ? `<i>Unit: ${esc(st.unit_name || st.unit)}</i>` : '', st.unit ? esc(st.unit) : '', esc(st.ccss)].filter(Boolean).join(' · ') +
-        (st.critical ? ` <span class="pwl-tag c" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') +
-        (st.connection ? ` <span class="pwl-tag x" title="Not a power standard, but a critical step needs it first">Connection</span>` : '');
+        (st.critical ? ` <span class="pwl-tag c" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '');
       const t = `<div class="t"><b>${esc(many && l ? US(l.title) : st.title)}</b><small>${meta}</small>${links('Builds on:', st.builds_on)}${links('Needed for:', st.needed_for)}</div>`;
       if (!l) return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<span class="ll-none">${esc(US(id.replace(/_/g, ' ')))}: not built yet</span></div>`;
       const k = slugOf(l.path);
@@ -373,7 +372,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     ctx.supRow = (s2, g, t) => { const l = Object.values(by).find(x => slugOf(x.path) === s2);
       return `<div class="pwl-ph"><div><small>Support lesson · ${esc(SUP_NM[g] || g)}</small><b>${esc(t)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
         `<div class="ll-ls ll-sprow" data-support-row="${esc(s2)}">${l ? `<div class="ll-lb ll-lb3">${btns(l, g, '', l.id)}</div>` : '<span class="ll-none">Not built yet</span>'}</div>`; };
-    const step = (st, r) => `<div id="step-${esc(st.step)}" class="pw-step ${esc(st.kind)}${isC(st) ? ' crit' : ''}" data-step="${st.level}" data-kind="${esc(st.kind)}" data-critical="${st.critical ? 1 : st.connection ? 2 : 0}">${st.lessons.length ? st.lessons.map(id => row(st, id, r)).join('') : row(st, st.step, r)}</div>`;
+    const step = (st, r) => `<div id="step-${esc(st.step)}" class="pw-step ${esc(st.kind)}${isC(st) ? ' crit' : ''}" data-step="${st.level}" data-kind="${esc(st.kind)}" data-critical="${st.critical ? 1 : isC(st) ? 2 : 0}">${st.lessons.length ? st.lessons.map(id => row(st, id, r)).join('') : row(st, st.step, r)}</div>`;
+    // Fractions at Grades 4 and 5: two walks, one after the other (each step's `part`), so decimals do not break up fractions
+    const PARTS = { fractions: 'Fractions', decimals: 'Decimals and percents' };
+    const walks = r => { const P = Object.keys(PARTS).filter(p => r.steps.some(x => x.part === p)); if (P.length < 2) return r.steps.map(st => step(st, r)).join('');
+      return P.map((p, k) => { const L = r.steps.filter(x => x.part === p), R = { steps: L };
+        return `<p class="pwl-part pwl-walk" data-walk="${p}">Part ${k + 1}: ${PARTS[p]} <small>${cnt(R, 'lesson')}</small></p>` + L.map(st => step(st, r)).join(''); }).join(''); };
     const stepBox = (num, kind, when, what, html) => `<div class="as-step as-${kind}"><div class="as-when"><span class="as-num">${num}</span>${esc(when)}</div>${what ? `<div class="as-what">${esc(what)}</div>` : ''}<div class="as-btns">${html || '<span class="as-none">coming</span>'}</div></div>`;
     // the rebuilt assessments (Tim, 13 Dec; mockups handoff/mockups/assess-wiring 5-7, decisions 5a/5b v4): the placement check once
     // per strand; on each grade the step check Before (first day), a weekly quiz on each review day, After A (last day) and
@@ -412,7 +416,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         { label: 'Step check: After A', when: 'Last day', href: c0.afterA, kind: 'stop' }, { label: 'Step check: After B', when: 'Only for students who missed After A', href: c0.afterB, kind: 'stop' }]) : '';
       const more = ut.length && A ? `<details class="as-more" data-more-tests="${r.grade}"><summary>More assessments: grade level rung assessments (${ut.length})</summary>` +
         ut.map(u => { const g = A.pick(u.links); return `<div class="as-mrow"><b>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</b>${A.btn('Pre-assessment', g.pre)}${A.btn('Post-assessment', g.post)}${A.keys([['Pre-assessment key', g.preKey], ['Post-assessment key', g.postKey]])}</div>`; }).join('') + '</details>' : '';
-      const crit = r.steps.filter(x => x.critical).length, conn = r.steps.filter(x => x.connection).length;
+      const crit = r.steps.filter(x => isC(x) && x.critical).length;
       const cell = (kind, when, what, html) => `<div class="as-step as-${kind}"><div class="as-when">${esc(when)}</div><div class="as-what">${esc(what)}</div><div class="as-btns">${html}</div></div>`;
       // two step checks (mockup 7): Part 1 and Part 2, each with Before, After A and After B in teaching order
       const top = two ? C.map((c, k) => `<p class="pwl-part" data-step-part="${esc(c.slug)}">Part ${k + 1}: ${esc(c.name)}</p><div class="as-strip pwl-3" data-rung-tests="${r.grade}" data-step-checks="${esc(c.slug)}">` +
@@ -428,10 +432,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return `<section class="ll-wk pwl-wk pw-rung pwl-g${r.grade}" data-grade="${r.grade}" data-rung="${r.grade}" data-open="0"><div class="rail"><b class="mono pwl-mk">${esc(GSHORT(r.grade))}</b><small>${cnt(r, 'lesson')}</small></div><div class="ll-items">` +
         `<div class="ll-ub pwl-card pwl-g${r.grade}" data-rung-card="${r.grade}">${hb(3, two ? 'Before and After' : 'Before', two ? 'Step checks, 2 parts' : 'Step check')}<div class="k"><span>Grade rung ${i + 1} of ${nR} · First day to Last day</span>${ck}</div>` +
         `<button type="button" class="pw-rh" aria-expanded="false" title="Open or close this grade: its lessons"><span class="pwl-h"><span>${esc(gname)}${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ':' : ''}</span>${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ' ' + esc(r.name) : ''}</span><span class="pw-chev">${ic('chevron-down', 24)}</span></button>` +
-        `<div class="s"><b>${cnt(r, 'lesson')}</b> · ${crit} critical + ${plural(conn, 'connection')} · ${r.steps.length} in the full chain</div>` +
+        `<div class="s"><b>${cnt(r, 'lesson')}</b> · ${crit} on a power standard · ${r.steps.length} on the Full path</div>` +
         top + `${more}</div>` +
         `<button type="button" class="pwl-fold" data-open-rung="${r.grade}">${ic('chevrons-up-down', 20)}<span>${cnt(r, 'lesson')} <small>· open to see them, in order</small></span></button>` +
-        `<div class="pw-body">${hb(4, gname + ' lessons, in order', '', cnt(r, 'lesson'))}<div class="pw-ls">${r.steps.map(st => step(st, r)).join('')}</div></div>` + review + stop +
+        `<div class="pw-body">${hb(4, gname + ' lessons, in order', '', cnt(r, 'lesson'))}<div class="pw-ls">${walks(r)}</div></div>` + review + stop +
         `</div></section>`;
     };
     // ---- at a glance (Tim, 13 Dec: B2 progress bar; mockups handoff L8 glance3): the strand assessment, then one bar per grade
@@ -465,7 +469,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
             return (L.length ? (QA[-1] || []).map(qc).join('') : '') + L.map((x, n) => { const al = gn + ' lesson ' + (n + 1) + ' of ' + L.length + ': ' + lt(x) + (!crit && x.st.critical ? ', critical, a power standard' : '') + (by[x.id] ? '' : ', not built yet');
             return br() + `<button type="button" class="pwg-sq gb-c${by[x.id] ? '' : ' nb'}" data-glance-pop data-glance-lesson="${esc(x.id)}" data-glance-step="${esc(x.st.step)}" data-glance-grade="${r.grade}" data-glance-n="${n}" data-lk="${esc(keyOf(x.id))}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(al)}" aria-label="${esc(al)}">${n + 1}${!crit && x.st.critical ? '<i class="gb-dot" data-critical-dot></i>' : ''}</button>` +
               (QA[n] || []).map(qc).join(''); }).join(''); })(quizAfter(r, L)) ||
-            '<span class="pwg-none">No critical lessons at this grade</span>') +
+            '<span class="pwg-none">No Short path lessons at this grade</span>') +
           am('post', 'After A', gn + ' step check After A, last day', 'post:' + r.grade, keysOf(r, 'post')) +
           am('postb', 'After B<small>if needed</small>', gn + ' step check After B, only for students who missed After A', 'postb:' + r.grade, keysOf(r, 'postb')) + '</div></div></div>'; }).join('') + '</div>'; };
     const anyNb = allOf(false).some(x => !by[x.id]);
@@ -507,9 +511,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (q.kind === 'rung' && r) {
         const L = lessonsOf(r, view === 'crit'), i = s.rungs.indexOf(r);
         return { cls: 'pwl pwl-g' + r.grade, label: (GNAME[r.grade] || r.grade) + ' rung',
-          html: head(`Grade rung ${i + 1} of ${nR} · ${view === 'crit' ? 'Critical path' : 'Full chain'} · ${plural(L.length, 'lesson')}`, (GNAME[r.grade] || r.grade) + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '')) +
+          html: head(`Grade rung ${i + 1} of ${nR} · ${view === 'crit' ? 'Short path' : 'Full path'} · ${plural(L.length, 'lesson')}`, (GNAME[r.grade] || r.grade) + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '')) +
             `<div class="pwl-pb"><h3>Lessons</h3><ol class="gl-ls" data-glance-rung-lessons="${r.grade}">${L.map((x, n) => `<li><button type="button" class="gl-lt" data-glance-go="lesson" data-id="${esc(x.id)}" data-step="${esc(x.st.step)}" data-grade="${r.grade}"><small>${n + 1}${view === 'full' && x.st.critical ? ' · Critical' : ''}</small>${esc(lt(x))}</button>` +
-              (by[x.id] ? lb(root + by[x.id].path + '#slides&pw=' + encodeURIComponent(s.id), 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-open-lesson="${esc(by[x.id].path)}"`) : '<span class="ll-none">Not built yet</span>') + '</li>').join('') || '<li class="ll-none">No critical lessons at this grade</li>'}</ol>` +
+              (by[x.id] ? lb(root + by[x.id].path + '#slides&pw=' + encodeURIComponent(s.id), 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-open-lesson="${esc(by[x.id].path)}"`) : '<span class="ll-none">Not built yet</span>') + '</li>').join('') || '<li class="ll-none">No Short path lessons at this grade</li>'}</ol>` +
             `<h3>Assessments</h3><div class="as-strip">${rungAs(r, 'pre')}${rungAs(r, 'post')}${rungAs(r, 'postb')}</div>` +
             `<button type="button" class="gl-go" data-glance-go="rung-open" data-grade="${r.grade}">Show these lessons in the ladder below</button></div>` };
       }
@@ -598,7 +602,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   // (the 38 school weeks shared between the 8 strands by their key lessons: Short path steps), or my own dates. Saved on this device.
   const PATH_WEEKS = 38;
   const paceOf = id => { let o = {}; try { o = JSON.parse(store.get(PACEK(id), '{}')) || {}; } catch (e) { } return o; };
-  const keyN = x => x.rungs.reduce((a, r) => a + r.steps.filter(q => q.critical || q.connection).length, 0);
+  const keyN = x => x.rungs.reduce((a, r) => a + r.steps.filter(q => q.short).length, 0);
   // the strand's fixed block in the year (Tim, 21 Dec): strands in the pathway's order, each gets its share of the school days
   // by key lessons. a: first day (strand assessment), z: last day (retest), next: the next strand and its first day
   function slotOf(s, strands, S) {
