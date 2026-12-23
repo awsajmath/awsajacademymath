@@ -136,8 +136,8 @@
   const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'], know: ['KNOW IT', 'say it'] };
   const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
   function pre(el) {
-    const c = forProblem(el); if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
-      const G = window.AwsajGaps, kp = c && G && G.data && (G.data(el) || {}).keep;
+    const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
+      const G = window.AwsajGaps, kp = G && G.data && (G.data(el) || {}).keep;
       if (kp) { const t = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, {}) : null, f = s => x => ({ stage: s, text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }), see = t ? t.see.map(f('see')) : [];
         if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
       if (!(window.AwsajGaps && AwsajGaps.first && AwsajGaps.first(el))) return null; const ty = window.AwsajCPATypes.forProblem(el, {});
@@ -373,7 +373,7 @@
   if (!window.AwsajMotion && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'tk/motion.js'; document.head.appendChild(sc); } catch (e) { } }
   // the problem types' Make it and See it (cpa_types.js), loaded beside this file
   if (!window.AwsajCPATypes && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; document.head.appendChild(sc); } catch (e) { } }
-  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON ? pre(el) : null, paintPre, paintWrite, paintKnow, sayOf, pic: null };
+  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, pic: null };
 
   let tries = 0;
   (function wait() {

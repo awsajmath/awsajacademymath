@@ -200,7 +200,8 @@
    "Double 3 tens is 6 tens.",
    "Double 30 is 60."
   ],
-  "answer": "Double 30 is 60."
+  "answer": "Double 30 is 60.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 = 3 tens"}]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 3, 0], "lab": "6 tens"}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 3, 0]}], ["eq", "{r:30} + {b:30} = [60]", 44]]}]
  },
  "warm-2": {
   "goal": "We decide: is 47 odd or even.",
@@ -216,7 +217,8 @@
    "The ones digit is 7.",
    "47 is odd."
   ],
-  "answer": "47 is odd."
+  "answer": "47 is odd.",
+  "keep": [0, {"k": "gk", "p": [["tf", 10, 0], ["t", "1 ten = 5 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"], [3, "b"]], {"per": 4}], ["t", "1 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"], [3, "b"]], {"per": 4}], ["t", "47 is odd", "b", 30]]}]
  },
  "warm-0": {
   "goal": "We find: 5 + 5 + 5 + 5 = ?",

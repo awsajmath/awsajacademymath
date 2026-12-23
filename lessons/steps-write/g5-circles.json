@@ -517,7 +517,8 @@
    "2 × 5 = 10.",
    "Eman ran 10 km."
   ],
-  "answer": "2 × 5 = 10. Eman ran 10 km."
+  "answer": "2 × 5 = 10. Eman ran 10 km.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "parts": [[10, "", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "n": [2, 5, "5", "b"], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "n": [2, 5, "5", "b"], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["2 × 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[5, "5 km", "r"]]}, {"lab": "Eman", "n": [2, 5, "5", "b"], "under": [[0, 1, "10 km"]]}]}, {"k": "eq", "rows": ["2 × 5 = 10"]}]]
  },
  "warm-1": {
   "goal": "We find: the next number after 0.25, 0.5, 0.75.",

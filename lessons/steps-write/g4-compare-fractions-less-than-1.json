@@ -271,7 +271,8 @@
    "3 × 4 = 12.",
    "Sara has 12 stickers."
   ],
-  "answer": "3 × 4 = 12. Sara has 12 stickers."
+  "answer": "3 × 4 = 12. Sara has 12 stickers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "parts": [[12, "", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "n": [3, 4, "4", "b"], "under": [[0, 2, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "n": [3, 4, "4", "b"], "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[4, "4", "r"]]}, {"lab": "Sara", "n": [3, 4, "4", "b"], "under": [[0, 2, "12"]]}]}, {"k": "eq", "rows": ["3 × 4 = 12"]}]]
  },
  "pre-1": {
   "goal": "We find: the numerator in 3/8.",

@@ -118,7 +118,8 @@
    "Exchange 1 hundred for 10 tens.",
    "212 − 42 = 170 cm."
   ],
-  "answer": "212 − 42 = 170 cm."
+  "answer": "212 − 42 = 170 cm.",
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["212", "42"], "ans": "???", "heads": true, "ex": {"1": "11", "2": "1"}}, {"k": "eq", "rows": ["212 cm − 42 cm = ? cm"]}]
  },
  "exit-0": {
   "goal": "We find: 463 − 38.",

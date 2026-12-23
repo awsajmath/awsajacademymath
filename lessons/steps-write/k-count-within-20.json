@@ -66,10 +66,9 @@
  "wedo-2": {
   "goal": "We find: the number Amir misses. 13, 14, 15, 16, 18, 19",
   "steps": [
-   "Count from 13. Every number comes once.",
-   "Count: 13, 14, 15, 16, then 17.",
-   "Amir says 18 after 16.",
-   "17 is not there.",
+   "Write Amir's numbers in boxes.",
+   "Count from 13. Every number comes once. Draw a gold box where 1 is missing.",
+   "Read up to the gold box: 13, 14, 15, 16. What comes next?",
    "So the missing number is 17. Circle 17."
   ],
   "why": "17 comes between 16 and 18.",
@@ -78,7 +77,8 @@
    "16, 17, 18.",
    "Amir misses 17."
   ],
-  "answer": "The missing number is 17."
+  "answer": "The missing number is 17.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["trk", ["13", "14", "15", "16", "17", "18", "19"], {"now": 4}], ["opt", ["12", ["17", "now"], "20"], {"per": 3}]]}]
  },
  "youdo-0": {
   "goal": "We find: how many counters?",

@@ -111,9 +111,9 @@
   "goal": "We find: 9 + ? = 14",
   "steps": [
    "Draw a part-whole model. The whole is 14. One part is 9.",
-   "Count on from 9 to 14: 10, 11, 12, 13, 14.",
-   "That is 5 jumps.",
-   "So 9 + 5 = 14."
+   "Start at 9. Jump to 14, 1 at a time. Count the jumps.",
+   "The jumps are the other part.",
+   "So 9 + 5 = 14. The missing number is 5."
   ],
   "why": "9 and 5 make 14. Check: 14 − 9 = 5.",
   "say": [
@@ -121,7 +121,8 @@
    "One part is 9.",
    "9 and 5 make 14."
   ],
-  "answer": "9 + 5 = 14. The missing number is 5."
+  "answer": "9 + 5 = 14. The missing number is 5.",
+  "keep": [0, {"k": "line", "lo": 8, "hi": 15, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "pts": [[9, "start", "r"]]}, [{"k": "gk", "p": [["pw", "14", ["9", "?"]]]}, {"k": "eq", "rows": ["9 + ? = 14"]}], [{"k": "gk", "p": [["pw", "14", ["9", "5"]]]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
  },
  "warm-2": {
   "goal": "We find: the greater number, 56 or 65.",

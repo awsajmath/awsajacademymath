@@ -216,7 +216,10 @@
    "Count the rings.",
    "15 ÷ 5 = 3."
   ],
-  "answer": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3."
+  "answer": "15 altogether, 3 groups, 5 in each group. 15 ÷ 5 = 3.",
+  "keep": [{"k": "arr", "r": 3, "c": 5, "hr": []}, {"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["3 groups of 5", "15 ÷ 5 = 3"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 3, "c": 5, "hr": [0]}, {"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["15 ÷ 5 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 3, "c": 5, "hr": [0]}, {"k": "arr", "r": 3, "c": 5, "hr": [0, 1, 2]}]
  },
  "youdo-1": {
   "goal": "We find: how many groups of 6 in 30.",
@@ -249,7 +252,10 @@
    "Count the rings.",
    "7 groups of 5."
   ],
-  "answer": "7 groups."
+  "answer": "7 groups.",
+  "keep": [{"k": "arr", "r": 7, "c": 5, "hr": []}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["7 groups of 5", "35 ÷ 5 = 7"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["35 ÷ 5 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-6": {
   "goal": "We find: how many stickers each person gets, and the division.",

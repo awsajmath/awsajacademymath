@@ -116,10 +116,10 @@
   "steps": [
    "Read the story two times.",
    "Circle 1,497 and 12. Draw the bar: 12 equal parts of 1,497.",
-   "Write 1,497 with 12 under it. Ones row: 1,497 × 2 = 2,994. Exchange when you get 10 or more.",
-   "Tens row: write 0 first. 1,497 × 10 = 14,970.",
-   "Add the 2 rows: 2,994 + 14,970.",
-   "So 2,994 + 14,970 = 17,964. The plane flies 17,964 miles."
+   "Write 1,497 with 12 under it. Row 1: 1,497 × 2 = 2,994.",
+   "Row 2: write 0 first. 1,497 × 10 = 14,970.",
+   "Add the 2 rows.",
+   "So 1,497 × 12 = 17,964. The plane flies 17,964 miles."
   ],
   "why": "12 is 10 and 2. 1,497 × 12 is 1,497 × 2 plus 1,497 × 10.",
   "say": [
@@ -127,7 +127,9 @@
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "14,970 + 2,994 = 17,964. The plane flies 17,964 miles."
+  "answer": "1,497 × 12 = 17,964. The plane flies 17,964 miles.",
+  "keep": [{"k": "story", "nums": ["1,497 miles", "12 flights"], "q": "How far does it fly?"}, 2, {"k": "col", "op": "×", "rows": ["1,497", "12"], "heads": true, "more": ["2,994"]}, {"k": "col", "op": "×", "rows": ["1,497", "12"], "heads": true, "more": ["2,994", "14,970"]}, {"k": "col", "op": "×", "rows": ["1,497", "12"], "heads": true, "more": ["2,994", "14,970"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["1,497", "12"], "heads": true, "more": ["2,994", "14,970"], "ans": "17,964"}],
+  "makePics": [-1, -1, -1, -1, {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["× 2", "", "2", "8", "18", "14"], ["× 10", "1", "4", "9", "7", ""], ["together", "1", "6", "17", "25", "14"]], "first": true, "hr": [2]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 4, "T": 6, "H": 9, "Th": 7, "TTh": 1}], "rows": ["?????"]}]
  },
  "pre-2": {
   "goal": "We decide: which operation finds all the miles?",

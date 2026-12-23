@@ -362,9 +362,9 @@
  "exit-1": {
   "goal": "We find: the hundreds digit and the answer to 552 ÷ 6.",
   "steps": [
-   "Hundreds: 5 is not enough for 6 groups. Write 0 in the hundreds place.",
-   "Exchange 5 hundreds for 50 tens. Tens: 55 ÷ 6 = 9 r 1.",
-   "Exchange 1 ten for 10 ones. Now there are 12 ones.",
+   "Hundreds: 5 ÷ 6. There are not enough hundreds for 6 groups.",
+   "Exchange 5 hundreds for 50 tens. Now there are 55 tens. How many tens go in each group?",
+   "Tens: 55 ÷ 6 = 9 r 1. Write 9. Exchange 1 ten for 10 ones: 12 ones.",
    "So 12 ÷ 6 = 2. 552 ÷ 6 = 92, with 0 in the hundreds place."
   ],
   "why": "5 hundreds cannot give 1 hundred to each of 6 groups, so we share them as tens.",
@@ -390,6 +390,151 @@
     ["Now there are 55 tens. 55 ÷ 6 = ?", {"k": "own", "marks": [["t", 82, 58, "?", "b", 22], ["t", 134, 58, "?", "b", 22], ["t", 117, 97, "5", "r", 17], ["path", "M109,33 h50 v102 h-50 Z", "g"]], "h": 250}],
     ["55 ÷ 6 = 9 r 1. Write 9. Exchange 1 ten for 10 ones: 12 ones.", {"k": "own", "marks": [["t", 82, 58, "?", "b", 22], ["t", 134, 58, "9", "b", 40], ["t", 117, 97, "5", "r", 17], ["t", 169, 97, "1", "r", 17], ["path", "M109,33 h50 v102 h-50 Z", "g"]], "h": 250}],
     ["So write the hundreds digit. Then divide 12 ones by 6. Write the answer.", {"k": "own", "marks": [["t", 82, 58, "?", "b", 22], ["t", 134, 58, "9", "b", 40], ["t", 186, 58, "?", "b", 22], ["t", 117, 97, "5", "r", 17], ["t", 169, 97, "1", "r", 17]], "h": 250}]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "path",
+       "M57,33 h50 v102 h-50 Z",
+       "g"
+      ]
+     ],
+     "h": 250
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "t",
+       134,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "t",
+       117,
+       97,
+       "5",
+       "r",
+       17
+      ],
+      [
+       "path",
+       "M109,33 h50 v102 h-50 Z",
+       "g"
+      ]
+     ],
+     "h": 250
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "t",
+       134,
+       58,
+       "9",
+       "b",
+       38
+      ],
+      [
+       "t",
+       117,
+       97,
+       "5",
+       "r",
+       17
+      ],
+      [
+       "t",
+       169,
+       97,
+       "1",
+       "r",
+       17
+      ],
+      [
+       "path",
+       "M109,33 h50 v102 h-50 Z",
+       "g"
+      ]
+     ],
+     "h": 250
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "0",
+       "b",
+       38
+      ],
+      [
+       "t",
+       134,
+       58,
+       "9",
+       "b",
+       38
+      ],
+      [
+       "t",
+       186,
+       58,
+       "2",
+       "b",
+       38
+      ],
+      [
+       "t",
+       117,
+       97,
+       "5",
+       "r",
+       17
+      ],
+      [
+       "t",
+       169,
+       97,
+       "1",
+       "r",
+       17
+      ]
+     ],
+     "h": 250
+    }
    ]
   }
  },

@@ -31,7 +31,8 @@
    "4 + 4 = 8."
   ],
   "answer": "4 is half of 8.",
-  "note": "The answer key is empty; the answer 8 is from the guide."
+  "note": "The answer key is empty; the answer 8 is from the guide.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["4", "4"]]]}, {"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = ?"]}], [{"k": "grid", "x": [0, 5], "y": [0, 2], "noax": true, "cir": [[0.5, 1.5, 0.32, "r"], [1.5, 1.5, 0.32, "r"], [2.5, 1.5, 0.32, "r"], [3.5, 1.5, 0.32, "r"], [0.5, 0.5, 0.32, "b"], [1.5, 0.5, 0.32, "b"], [2.5, 0.5, 0.32, "b"], [3.5, 0.5, 0.32, "b"]]}, {"k": "eq", "rows": ["4 + 4 = 8", "4 is half of 8"]}]]
  },
  "ido-0": {
   "goal": "We find: half of 8 candies.",
@@ -266,7 +267,7 @@
   "steps": [
    "Both halves are 6. The whole is 6 + 6.",
    "Draw 2 ten frames, one under the other. Draw 6 dots in each.",
-   "Count the top frame: 6. Count on in the bottom frame: 7, 8, 9, 10, 11, 12.",
+   "Count the top frame: 6. Then count on in the bottom frame.",
    "So 6 is half of 12."
   ],
   "why": "6 and 6 make 12, so 6 is 1 of 2 equal groups of 12.",
@@ -275,7 +276,8 @@
    "The whole is double 6.",
    "6 + 6 = 12."
   ],
-  "answer": "6 is half of 12."
+  "answer": "6 is half of 12.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["6", "6"]]]}, 1, 2, {"k": "gk", "p": [["pw", "12", ["6", "6"]]]}]
  },
  "pre-0": {
   "goal": "We find: how many stars?",
@@ -314,7 +316,7 @@
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 is 3 + 3.",
-   "Count 3 dots. Count on 3 more: 4, 5, 6.",
+   "Count 3 dots. Then count on 3 more.",
    "So double 3 is 6."
   ],
   "why": "Double means the same number again: 3 and 3 more.",
@@ -323,13 +325,14 @@
    "3 and 3 more.",
    "Double 3 is 6."
   ],
-  "answer": "Double 3 is 6."
+  "answer": "Double 3 is 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 0, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
  },
  "warm-3": {
   "goal": "We find: double 5.",
   "steps": [
    "Double 5 is 5 + 5.",
-   "Count 5 dots. Count on 5 more: 6, 7, 8, 9, 10.",
+   "Count 5 dots. Then count on 5 more.",
    "So double 5 is 10."
   ],
   "why": "Double means the same number again: 5 and 5 more.",
@@ -338,7 +341,8 @@
    "5 and 5 more.",
    "Double 5 is 10."
   ],
-  "answer": "Double 5 is 10."
+  "answer": "Double 5 is 10.",
+  "keep": [{"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["eq", "{r:5} + {b:5}", 44]]}, 0, {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["eq", "{r:5} + {b:5} = [10]", 44]]}]
  },
  "warm-0": {
   "goal": "We find: how many cubes.",

@@ -81,8 +81,8 @@
   "steps": [
    "Huda has 6 books first. Now Huda has 11.",
    "The whole is 11. One part is 6.",
-   "Start at 6. Count on to 11: 7, 8, 9, 10, 11.",
-   "That is 5 jumps.",
+   "Start at 6. Jump to 11, 1 at a time. Count the jumps.",
+   "The jumps are the other part.",
    "So 6 + 5 = 11. Huda got 5 books."
   ],
   "why": "6 and 5 make 11, so the missing part is 5 books.",
@@ -92,7 +92,8 @@
    "6 + 5 = 11.",
    "Huda got 5 books."
   ],
-  "answer": "6 + 5 = 11. Huda got 5 books."
+  "answer": "6 + 5 = 11. Huda got 5 books.",
+  "keep": [-1, 0, {"k": "line", "lo": 5, "hi": 12, "jumps": [[6, 7, "1"], [7, 8, "2"], [8, 9, "3"], [9, 10, "4"], [10, 11, "5"]], "pts": [[6, "start", "r"]]}, [{"k": "line", "lo": 5, "hi": 12, "jumps": [[6, 7, "1"], [7, 8, "2"], [8, 9, "3"], [9, 10, "4"], [10, 11, "5"]], "pts": [[6, "start", "r"]]}, {"k": "gk", "p": [["pw", "11", ["6", "?"]]]}], [{"k": "bar", "rows": [{"lab": "in all", "parts": [[11, "11", "y"]]}, {"lab": "parts", "parts": [[6, "6", "b"], [5, "5", "g"]]}]}, {"k": "eq", "rows": ["6 + 5 = 11"]}]]
  },
  "exit-1": {
   "goal": "We find: how many cups are left.",

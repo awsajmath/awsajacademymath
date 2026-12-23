@@ -112,7 +112,9 @@
    "5 + 6 = 11 tens: exchange.",
    "351 + 263 = 614 m."
   ],
-  "answer": "351 + 263 = 614 m."
+  "answer": "351 + 263 = 614 m.",
+  "seePics": [{"k": "bar", "rows": [{"parts": [[351, "351 m", "r"], [263, "263 m", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["351", "263"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["351 m + 263 m = ? m"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 5, 1, {"lab": "351"}], ["b10", 2, 6, 3, {"lab": "263"}]]}, {"k": "gk", "p": [["b10", 3, 5, 1, {"a": [2, 6, 3]}]]}, {"k": "gk", "p": [["b10", 6, 1, 4, {"lab": "?"}], ["t", "10 tens → 1 hundred", "g", 26]]}]
  },
  "warm-2": {
   "goal": "We decide: which is greater, 3 fifths or 3 eighths.",

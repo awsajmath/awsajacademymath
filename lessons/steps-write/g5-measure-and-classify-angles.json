@@ -59,7 +59,10 @@
    "Reflex is the rest of the turn.",
    "360 − 140 = 220."
   ],
-  "answer": "360° − 140° = 220°."
+  "answer": "360° − 140° = 220°.",
+  "keep": [0, {"k": "angle", "parts": [[360, "360°"]]}, [{"k": "angle", "parts": [[140, "140°", "b"], [220, "?", "o"]]}, {"k": "eq", "rows": ["360° − 140° = ?"]}], [{"k": "angle", "parts": [[140, "140°", "b"], [220, "220°", "o"]]}, {"k": "eq", "rows": ["360° − 140° = 220°"]}]],
+  "seePics": [-1, {"k": "angle", "parts": [[360, "360°"]]}, [{"k": "angle", "parts": [[140, "140°", "b"], [220, "?", "o"]]}, {"k": "eq", "rows": ["360° − 140° = ?"]}], [{"k": "angle", "parts": [[140, "140°", "b"], [220, "?", "o"]]}, {"k": "eq", "rows": ["reflex angle: ?"]}]],
+  "makePics": [{"k": "angle", "parts": [[140, "140°", "b"], [220, "", "o"]]}, {"k": "angle", "parts": [[140, "140°", "b"], [220, "?", "o"]]}]
  },
  "pre-0": {
   "goal": "We find: how many degrees in a right angle.",
@@ -159,7 +162,9 @@
    "It is acute: less than 90°.",
    "The angle is 35°."
   ],
-  "answer": "The angle is 35°."
+  "answer": "The angle is 35°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[35, "?"]], "t": "acute: less than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[35, "35°"]], "from": 0, "prot": true}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[35, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[35, "?"]], "from": 0, "prot": true}]
  },
  "wedo-0": {
   "goal": "We find: the size of the angle in degrees.",
@@ -178,7 +183,9 @@
    "It is obtuse: more than 90°.",
    "The angle is 125°."
   ],
-  "answer": "The angle is 125°."
+  "answer": "The angle is 125°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[125, "?"]], "t": "obtuse: more than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[125, "125°"]], "from": 0, "prot": true}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[125, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[125, "?"]], "from": 0, "prot": true}]
  },
  "youdo-1": {
   "goal": "We find: the size of the angle in degrees.",
@@ -268,7 +275,10 @@
    "It is smaller than the corner.",
    "It is acute."
   ],
-  "answer": "The angle is acute."
+  "answer": "The angle is acute.",
+  "keep": [{"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"]], "crop": [-102.5, -6.0, 302.5, 152.0]}, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M22.0,118.4 L-40.0,118.4 L-40.0,56.4 L22.0,56.4 Z", "g"], ["path", "M-90.5,118.4 L22.0,118.4", "y"]], "crop": [-102.5, -6.0, 302.5, 152.0]}, 2, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M-90.5,118.4 L22.0,118.4", "y"], ["t", 48.8, 157.6, "smaller than the paper corner", "b", 24]], "crop": [-102.5, -6.0, 302.5, 175.3]}, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M-90.5,118.4 L22.0,118.4", "y"], ["t", 48.8, 157.6, "acute", "b", 30]], "crop": [-102.5, -6.0, 302.5, 175.3]}],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M22.0,118.4 L-40.0,118.4 L-40.0,56.4 L22.0,56.4 Z", "g"], ["path", "M-90.5,118.4 L22.0,118.4", "y"]], "crop": [-102.5, -6.0, 302.5, 152.0]}, -1, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M-90.5,118.4 L22.0,118.4", "y"], ["t", 48.8, 159.0, "bigger than the corner? bigger than the line?", "r", 24]], "crop": [-120.1, -6.0, 337.6, 178.0]}, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M-90.5,118.4 L22.0,118.4", "y"], ["t", 48.8, 157.6, "What is its name?", "r", 30]], "crop": [-102.5, -6.0, 302.5, 175.3]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"]], "crop": [-102.5, -6.0, 302.5, 152.0]}, {"k": "own", "marks": [["path", "M22.0,118.4 L84.0,118.4 L84.0,56.4 L22.0,56.4 Z", "o"], ["path", "M22.0,118.4 L-40.0,118.4 L-40.0,56.4 L22.0,56.4 Z", "g"], ["path", "M-90.5,118.4 L22.0,118.4", "y"]], "crop": [-102.5, -6.0, 302.5, 152.0]}]
  },
  "youdo-0": {
   "goal": "We decide: the name of the angle.",
@@ -284,7 +294,10 @@
    "It is between them.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse."
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"]], "crop": [-5.0, -6.0, 285.0, 163.0]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M112.0,129.2 L52.0,129.2 L52.0,69.2 L112.0,69.2 Z", "g"], ["path", "M7.0,129.2 L112.0,129.2", "y"]], "crop": [-5.0, -6.0, 285.0, 163.0]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M7.0,129.2 L112.0,129.2", "y"], ["t", 137.5, 170.0, "bigger than the corner, smaller than the line", "b", 24]], "crop": [-32.0, -6.0, 338.9, 189.1]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M7.0,129.2 L112.0,129.2", "y"], ["t", 137.5, 168.0, "obtuse", "b", 30]], "crop": [-5.0, -6.0, 285.0, 184.9]}],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M112.0,129.2 L52.0,129.2 L52.0,69.2 L112.0,69.2 Z", "g"], ["path", "M7.0,129.2 L112.0,129.2", "y"]], "crop": [-5.0, -6.0, 285.0, 163.0]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M7.0,129.2 L112.0,129.2", "y"], ["t", 137.5, 170.0, "bigger than the corner? bigger than the line?", "r", 24]], "crop": [-32.0, -6.0, 338.9, 189.1]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M7.0,129.2 L112.0,129.2", "y"], ["t", 137.5, 168.0, "What is its name?", "r", 30]], "crop": [-5.0, -6.0, 285.0, 184.9]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"]], "crop": [-5.0, -6.0, 285.0, 163.0]}, {"k": "own", "marks": [["path", "M112.0,129.2 L172.0,129.2 L172.0,69.2 L112.0,69.2 Z", "o"], ["path", "M112.0,129.2 L52.0,129.2 L52.0,69.2 L112.0,69.2 Z", "g"], ["path", "M7.0,129.2 L112.0,129.2", "y"]], "crop": [-5.0, -6.0, 285.0, 163.0]}]
  },
  "wedo-3": {
   "goal": "We decide: the type of a 91° angle.",
@@ -300,7 +313,9 @@
    "91 is more than 90.",
    "91° is obtuse."
   ],
-  "answer": "Obtuse. 91° is more than 90°."
+  "answer": "Obtuse. 91° is more than 90°.",
+  "keep": [-1, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[91, "91°"]], "t": "more"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "angles": [{"parts": [[91, "91°"]], "t": "less"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, [{"k": "angle", "angles": [{"parts": [[91, "91°"]]}]}, {"k": "gk", "p": [["opt", ["acute", "right", ["obtuse", "now"], "reflex"], {"per": 4}]]}]],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[91, "91°"]], "t": "91°: ?"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, [{"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[91, "91°"]], "t": "91°: ?"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "gk", "p": [["opt", ["acute", "right", "obtuse", "reflex"], {"per": 4}]]}]]
  },
  "youdo-2": {
   "goal": "We decide: the type of an 89° angle.",
@@ -315,7 +330,9 @@
    "89 is less than 90.",
    "89° is acute."
   ],
-  "answer": "Acute. 89° is less than 90°."
+  "answer": "Acute. 89° is less than 90°.",
+  "keep": [{"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[89, "89°"]], "t": "less"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, [{"k": "angle", "angles": [{"parts": [[89, "89°"]]}]}, {"k": "gk", "p": [["opt", [["acute", "now"], "right", "obtuse", "reflex"], {"per": 4}]]}]],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[89, "89°"]], "t": "89°: ?"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, [{"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[89, "89°"]], "t": "89°: ?"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "gk", "p": [["opt", ["acute", "right", "obtuse", "reflex"], {"per": 4}]]}]]
  },
  "exit-0": {
   "goal": "We decide: the type of a 122° angle.",

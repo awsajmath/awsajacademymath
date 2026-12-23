@@ -130,7 +130,7 @@
    "Start at 08:35. Jump to the o’clock first.",
    "Jump to 09:00: 25 minutes.",
    "Jump to 09:20: 20 minutes.",
-   "Add the jumps: 25 + 20 = 45 minutes.",
+   "Add the jumps: 25 + 20.",
    "So the lesson is 45 minutes."
   ],
   "why": "The jumps 25 minutes + 20 minutes make 45 minutes.",
@@ -139,7 +139,8 @@
    "Jump to the o’clock first.",
    "It is 45 minutes."
   ],
-  "answer": "The lesson is 45 minutes."
+  "answer": "The lesson is 45 minutes.",
+  "keep": [{"k": "open", "stops": ["08:35", "09:00", "09:20"], "jumps": [], "at": [0, 56, 100]}, {"k": "open", "stops": ["08:35", "09:00", "09:20"], "jumps": [[0, 1, "25 min"]], "at": [0, 56, 100]}, {"k": "open", "stops": ["08:35", "09:00", "09:20"], "jumps": [[0, 1, "25 min"], [1, 2, "20 min"]], "at": [0, 56, 100]}, {"k": "open", "stops": ["08:35", "09:00", "09:20"], "jumps": [[0, 1, "25 min"], [1, 2, "20 min"], [0, 2, "?", "b"]], "at": [0, 56, 100]}, {"k": "open", "stops": ["08:35", "09:00", "09:20"], "jumps": [[0, 1, "25 min"], [1, 2, "20 min"], [0, 2, "45 min", "b"]], "at": [0, 56, 100]}]
  },
  "warm-1": {
   "goal": "We find: 3 kg = ? g.",

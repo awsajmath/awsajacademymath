@@ -1544,8 +1544,8 @@
     // the problem's own numbers are only the places it states (a story with other numbers is not counting pieces)
     const statedN = stated.map(x => +x[1]);
     if (!own && nums(P).some(x => !statedN.some(y => near(x, y)))) return null;
-    const about = /write the number shown|count the|what number is|the number is|number shown|base[- ]?ten|flats?|rods?|cubes?|blocks|counters?|hundreds?|tens\b|ones\b|how many/.test(low);
-    const b10w = /hundreds?|tens\b|ones\b|flats?|rods?|cubes?|base[- ]?ten|counters?/.test(low + ' ' + src.steps.map(s => s.text).join(' ').toLowerCase());
+    const about = /write the number shown|count the|what number is|the number is|number shown|base[- ]?ten|\bflats?\b|\brods?\b|\bcubes?\b|blocks|counters?|hundreds?|tens\b|\bones\b|how many/.test(low);
+    const b10w = /hundreds?|tens\b|\bones\b|\bflats?\b|\brods?\b|\bcubes?\b|base[- ]?ten|counters?/.test(low + ' ' + src.steps.map(s => s.text).join(' ').toLowerCase());
     if (N < 10 || /how many (hundreds|tens|ones)\b/.test(low)) return null;
     if (!own && !(stated.length && sum === N) && !(about && b10w)) return null;
     return b10Script(N, own, src.pic, counters, stated.length > 0 && sum === N && !own, boxAt);
@@ -4529,7 +4529,9 @@
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
   }
   function oneEach(answer, n, i, prompt) {
-    if (/_{2,}/.test(prompt || '')) return '';                                          // a writing line takes one part of the key too
+    if (/_{2,}/.test(prompt || '')) {                                                   // a writing line takes one part of the key too: "8 × 8 = ___  × 8 = □", key "64; 512"
+      const at = String(prompt).match(/_{2,}|□/g), seg = clean(answer || '').replace(/^answer:\s*/i, '').trim().replace(/\.$/, '').split(/;\s+/), k = at.map((x, j) => x === '□' ? j : -1).filter(j => j >= 0)[i];
+      return !seg.every(x => /^\d[\d,.]*$/.test(x)) ? '' : seg.length === n ? seg[i] || '' : seg.length === at.length ? seg[k] || '' : ''; }
     const t = clean(answer || '').replace(/^answer:\s*/i, '').trim().replace(/\.$/, ''), ok = v => /^[\u2212-]?[\d,.]*\d$|^(?:\d+ )?\d+\u2044\d+$|^[IVXLCDM]+$|^[<>=]$/.test(v);
     const F = '(?:\\d+ )?\\d+\\s*\\u2044\\s*\\d+', P = String(prompt || ''), inFr = /□\s*\u2044|\u2044\s*□/.test(P);
     if (/\u2044/.test(t)) {                                                              // fractions in the key: over the boxes of □\u2044□, or one for each box

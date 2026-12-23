@@ -125,7 +125,8 @@
    "2 people: ÷ 2.",
    "400 + 100 = 500 g."
   ],
-  "answer": "400 g; 100 g; 500 g"
+  "answer": "400 g; 100 g; 500 g",
+  "keep": [0, 2, 4, 5, [{"k": "tab", "head": ["people", "flour (g)"], "rows": [["4", "200"], ["8", "400"], ["2", "100"], ["10", "500"]], "side": []}, {"k": "eq", "rows": ["400 + 100 = 500"]}]]
  },
  "pre-0": {
   "goal": "We find: the apples for 12 lemons.",
@@ -254,7 +255,8 @@
    "6 is 4 and 2.",
    "60 g, then 180 g."
   ],
-  "answer": "60 g; 180 g butter"
+  "answer": "60 g; 180 g butter",
+  "keep": [0, 1, 2, 3, [{"k": "tab", "head": ["people", "butter (g)"], "rows": [["4", "120"], ["2", "60"], ["6", "180"]], "side": []}, {"k": "eq", "rows": ["120 + 60 = 180"]}]]
  },
  "youdo-6": {
   "goal": "We find: the greatest number of cakes.",

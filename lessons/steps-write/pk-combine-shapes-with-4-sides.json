@@ -173,12 +173,14 @@
    "Count the small squares: 1, 2, 3, 4.",
    "So 2 lines, 1 down and 1 across, make 4 small squares."
   ],
-  "why": "1 line down and 1 line across the middle cut the big square into 4 small squares.",
+  "why": "Each line goes all the way across, so the big square has 4 small squares inside.",
   "say": [
-   "1 line down.",
-   "1 line across.",
+   "Lines make",
+   "small squares inside.",
+   "1 line down, 1 line across.",
    "4 small squares."
   ],
-  "answer": "1 line down and 1 line across make 4 small squares."
+  "answer": "2 lines make 4 small squares.",
+  "keep": [{"k": "own", "marks": [["line", 94, 4, 94, 184, "r"]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 30], ["t", 139, 49, "2", "k", 30], ["t", 49, 139, "3", "k", 30], ["t", 139, 139, "4", "k", 30]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 30], ["t", 139, 49, "2", "k", 30], ["t", 49, 139, "3", "k", 30], ["t", 139, 139, "4", "k", 30]]}]
  }
 }

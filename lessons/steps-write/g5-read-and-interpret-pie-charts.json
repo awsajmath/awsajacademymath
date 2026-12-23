@@ -182,7 +182,9 @@
    "2 eighths is 1 fourth."
   ],
   "answer": "2/8 = 1/4",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, 1, [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["grapes: 2 parts", "all: 8 parts"]}], [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["2/8 = 1/4"]}]],
+  "seePics": [-1, -1, [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["? parts of 8"]}], [{"k": "own", "marks": [["t", 112.8, 233.0, "1", "k", 32], ["t", 63.0, 183.2, "2", "k", 32]]}, {"k": "eq", "rows": ["grapes: ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many people have 2 TVs.",
@@ -218,7 +220,9 @@
    "5 tenths is 1 half."
   ],
   "answer": "5/10 = 1/2",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["2 + 3 = 5"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["5 of 10 parts: 5/10"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["5 ÷ 5 = ?", "10 ÷ 5 = ?"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["5/10 = 1/2"]}]],
+  "seePics": [-1, -1, [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10", "÷ top and bottom"]}], {"k": "eq", "rows": ["fewer than 3 TVs: ?"]}]
  },
  "youdo-7": {
   "goal": "We find: how many yellow counters there are.",
@@ -237,7 +241,9 @@
    "3 × 15 = 45."
   ],
   "answer": "Yellow: 45 counters (1 part = 15)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, 2, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = 15"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = 45"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, -1, [{"k": "pie", "pies": [{"parts": [[1, "?", "r"], [1, "?", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = ?"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], {"k": "eq", "rows": ["yellow: ?"]}]
  },
  "warm-2": {
   "goal": "We find: the missing angle on a straight line.",
