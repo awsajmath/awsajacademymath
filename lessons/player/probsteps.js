@@ -1904,7 +1904,9 @@
       if (a.type === 'count' && !a.p && /\b(parts?|shaded|numerator|denominator)\b/.test(t)) { const w = a.objs.map(i => O[i].w), y = a.objs.map(i => O[i].y); if (Math.max(...w) > 1.3 * Math.min(...w) && Math.max(...y) - Math.min(...y) > 0.8 * O[a.objs[0]].h) a = { type: 'all', objs: a.objs }; }
       // the numbers under the objects never disagree with the step ("Count the gaps: 5" over 3 objects): outline them instead
       if (a.type === 'count') { const ns = nums(raw).filter(x => Number.isInteger(x) && x > 0), tot = a.objs.length * (a.by || 1);
-        if (ns.length && !ns.some(x => x === tot) && !(a.by == null && ns.length >= 2 && ns.every((x, i) => x === i + 1))) a = { type: 'all', objs: a.objs, p: a.p }; }
+        // "Count on along the bottom row: 4, 5, 6" over 4 hands and an arrow (1 to 5): the last number counted must be the last number under the picture
+        const run = (raw.match(/\d+(?:\s*,\s*\d+)+(?!\d)/g) || []).map(r => +r.split(',').pop()).pop();
+        if ((ns.length && !ns.some(x => x === tot) || run != null && run !== tot && !raw.includes('...') && !raw.includes('…')) && !(a.by == null && ns.length >= 2 && ns.every((x, i) => x === i + 1))) a = { type: 'all', objs: a.objs, p: a.p }; }
       acts.push(a);
     });
     return acts;

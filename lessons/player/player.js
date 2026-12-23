@@ -875,17 +875,25 @@
     const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
+    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
+    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
+    const cap = () => rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
+      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
+        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    let capped = false; inn.classList.remove('filltight');
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
       const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
-      if (!tall) break; k *= 0.93; set();
+      if (!tall) break;
+      // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
+      // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
+      // drawing shrank the whole answers list to a third of its size)
+      if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
+      k *= 0.93; set();
     }
-    // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
-    // get a height cap, so the row's words, drawing and answer stay inside the row (nothing runs into the next row)
-    rows.forEach(li => { for (let n = 0; n < 3; n++) { const f = over(li); if (!f) break;
-      li.querySelectorAll('svg').forEach(sv => { if (sv.parentElement.closest('svg')) return; const h = sv.getBoundingClientRect().height / (stage.getBoundingClientRect().width / 1600 || 1) / k;
-        if (h > 8) { sv.style.maxHeight = Math.floor(h * f * 0.94) + 'px'; sv.dataset.fillmh = '1'; } }); } });
+    cap();
   }
 
   // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
