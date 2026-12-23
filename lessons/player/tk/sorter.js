@@ -567,6 +567,40 @@
     right, geo,
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the box a card goes in, tap the cards of a box, tap the heavier one.
+     The free sorting stays for a problem with no steps. */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    if (c.s.work) { const q = window.AwsajDataTap.words(c.html); return q ? { ask: q } : null; }
+    const AT = window.AwsajDataTap, { D, P, say, i, n, k: kind, s } = c; if (!D.at) return null;
+    const S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), last = i === n - 1, G = (D.G || s.groups.map(gName)).map(String), M = s.items.length, all = [...Array(M).keys()], low = x => String(x).toLowerCase().trim(), Cap = t => t.charAt(0).toUpperCase() + t.slice(1), dc = L => L.map(j => ({ id: j, q: `[data-dc="${j}"]` })), box = G.map((_, k) => ({ id: k, q: `[data-dbox="${k}"]` })), clear = o => Object.assign({}, P, { lit: [], ring: [], res: null }, o || {}), ringN = (D.ring || []).filter(j => !(P.ring || []).includes(j)), nw = all.filter(j => D.at[j] >= 0 && !((P.at || [])[j] >= 0)), left = all.filter(j => !((P.at || [])[j] >= 0)), open = !D.hid && !D.seen;
+    if (D.scale) {
+      const h = /^(The .*? side goes (?:down|up)\. It is) (heavier|lighter)\.$/.exec(say); if (h) return { ask: `${h[1]} [[heavier|lighter:${h[2]}]].`, hint: 'Down is heavier. Up is lighter.' };
+      const m = /^The (heavier|lighter) one is/.exec(say); if (m && ringN.length === 1) return { ask: `Which one is ${m[1]}? Tap it.`, cand: dc([0, 1]), ans: ringN, hint: 'Look at the 2 sides. Down is heavier.', dm: clear({ lab: [] }) };
+    } else {
+      const name = j => { const f = /^(\d+ )?(\d+)\/(\d+)$/.exec(String(s.items[j])); if (f) return null; const t = T.map(z => /^(.*?):/.exec(z)).filter(Boolean).map(z => z[1]), a = nw.indexOf(j); return t.length >= nw.length ? t[a] : null; };
+      if (nw.length && open && G.length > 1 && G.length < 6 && !last) {
+        const one = nw[0], same = nw.every(j => D.at[j] === D.at[one]), k = D.at[one], rest = left.filter(j => (D.fin || [])[j] === k), nm = name(one), f = c.m > 1;
+        if (!f && nw.length > 1 && same && rest.length === nw.length && left.length > nw.length && left.length < 13) return left.length > 4 && c.ctx.v.box.getBoundingClientRect().width < 560 ? { ask: 'Look at the yellow cards. Which box do they go in? Tap the box.', cand: box, ans: [k], hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear({ lit: nw.slice() }) } :  { ask: `Which ones go in “${Cap(G[k])}”? Tap them.`, cand: dc(left), ans: nw, hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear() };
+        if (!f) return { ask: `Look at the yellow card${nm && nm.length < 24 && !/^\d+ /.test(nm) ? `: ${AT.esc(nm)}` : ''}. Which box does it go in? Tap the box.`, cand: box, ans: [k], hint: c.all[0].split(/(?<=[.?]) /).pop(), dm: clear({ lit: [one] }) };
+        const q = AT.words(c.html); if (q) return { ask: q };
+        if (nw.length === 1 && nm && G.length < 5) return { ask: `${AT.esc(Cap(nm))}: which box? [[${G.map(AT.esc).join('|')}:${AT.esc(G[k])}]]`, hint: c.all[0].split(/(?<=[.?]) /).pop() };
+        if (nw.length === 1 && G.length < 5 && left.length && left[0] === nw[0]) return { ask: `Look at the first card at the top. Which box? [[${G.map(AT.esc).join('|')}:${AT.esc(G[k])}]]`, hint: c.all[0].split(/(?<=[.?]) /).pop() };
+        return false;
+      }
+      if (last && ringN.length && ringN.length < M && c.m < 2 && !/^(No|Yes)\b/.test(say)) {
+        const h = /^Look in the box (.*?)\. /.exec(say), many = ringN.length > 1, ask = h ? `Look in the box ${AT.esc(h[1])}. ${many ? 'Which ones do' : 'Which one do'} we circle? Tap ${many ? 'them' : 'it'}.` : kind === 'odd one out' ? 'Which card is different? Tap it.' : kind === 'wrong' ? 'Which card is in the wrong box? Tap it.' : /^Circle /.test(say) ? `Which ${many ? 'ones' : 'one'} do we circle? Tap ${many ? 'them' : 'it'}.` : null;
+        if (ask) return { ask, cand: dc(all), ans: ringN, hint: kind === 'odd one out' ? 'It does not go with the others.' : 'Read the names of the boxes.', dm: clear() };
+      }
+      if (last && c.m > 1 && ringN.length && ringN.length < M && /^(Look in the box .*?\. )?(Circle|Color) /.test(say)) {
+        const h = (/^Look in the box .*?\. /.exec(say) || [''])[0], w = /^Color/.test(say.slice(h.length)) ? 'color' : 'circle', nm = all.map(j => String(s.items[j].say || s.items[j].label || s.items[j].t || s.items[j].name || (typeof s.items[j] === 'string' ? s.items[j] : ''))), one = ringN.length === 1 && M < 5 && nm.every((z, j) => z && z.length < 22 && nm.indexOf(z) === j);
+        return one ? { ask: `${AT.esc(h)}Which one do we ${w}? [[${nm.map(AT.esc).join('|')}:${AT.esc(nm[ringN[0]])}]]`, hint: 'Read the names of the boxes.' } : { ask: `${AT.esc(h)}How many do we ${w}? [[${ringN.length}]]`, hint: 'Read the names of the boxes. Then count.' };
+      }
+      if (last && c.m > 0 && !/\d/.test(say) && kind === 'sort') return false;
+    }
+    const q = AT.count(c.html) || AT.words(c.html, (w, a) => a && G.some(g => low(g) === low(w)) && G.length < 6 ? G.map(g => low(g) === low(w) ? w : g) : null); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
 })();
 

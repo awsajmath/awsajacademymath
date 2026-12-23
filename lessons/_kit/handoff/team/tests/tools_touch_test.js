@@ -284,7 +284,8 @@ async function load(b) {
     // are its steps (Show steps, Next jump), so they are not on the line at Load (its first jump's start is)
     const cA = ansToks(r.cfg), jl = k === 'numberline' ? (r.cfg.jumps || []).map(j => toks(j[2])).flat() : [];
     const cT = cfgToks(k === 'numberline' ? Object.assign({}, r.cfg, { jumps: (r.cfg.jumps || []).map(j => j.slice(0, 2)) }) : r.cfg);
-    const giv = [...new Set(cT.filter(t => toks(r.question).includes(t) && !cA.includes(t)))], ans = cA.filter(t => !giv.includes(t)); void jl;
+    const qn = toks(/^[★\s]*1\. /.test(r.question) ? r.question.replace(/(^|\s)\d\. (?=[A-Z])/g, ' ') : r.question);   // the numbers of a list (1. Find ... 2. Find ...) are not given numbers
+    const giv = [...new Set(cT.filter(t => qn.includes(t) && !cA.includes(t)))], ans = cA.filter(t => !giv.includes(t)); void jl;
     const out = await p.evaluate(async ([k, C, cfg, giv, ans]) => {
       const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms));
       const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';

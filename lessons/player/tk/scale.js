@@ -1,3 +1,141 @@
+/* Try it with a hand on the picture (Tim, 23 Dec: "one step at a time"), for the measure, time and money tools whose Show me
+   is a list of pictures (S.dm). A tool gives AwsajTry.on(ctx, pl, p, tries, o): pl = its Show me plan, p.steps = [{ say, D }],
+   tries[i] = a task for step i (below), or undefined: its words with better questions (words()). In its draw:
+     if (window.AwsajTry && AwsajTry.draw(ctx, drawDm)) return;     // the student's turn: the picture, then the places to touch
+     AwsajTry.pick({ ask, D, at, want, one, hint })    tap the right thing. D: the picture, or on => the picture for what is picked;
+                                                       at: css of the things (data-try or an id names each one), or svg => [{ a, x, y, w, h, l }]
+     AwsajTry.step({ ask, D: v => the picture, from, want, max, min, plus, minus, low, high })   + and − under the picture
+     AwsajTry.bank({ ask, D: on => the picture, vals, want, sol, face })   coins under the picture, tapped onto it, until they make want
+   S.cm says where the student is: { t: 'pick', on, want } or { t: 'step', v, want, max }. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK; if (!TK || window.AwsajTry) return; const { size, esc } = TK.util, C = () => window.AwsajCount, cl = x => JSON.parse(JSON.stringify(x));
+  const spec = ctx => { const st = ctx.dplan && ctx.tr && ctx.dplan.steps[ctx.tr.k]; return st && st.try && st.try.pic ? st.try : null; };
+  const base = t => Object.assign({ move: true, hand: 1 }, t, { start: S => { S.cm = cl(t.cm); S.dm = t.pic(S.cm); } });
+  const pick = t => base(Object.assign({ cm: { t: 'pick', on: [], want: t.want.map(String), one: t.one || t.want.length === 1 && !t.many ? 1 : 0, no: t.no, seq: t.seq ? 1 : 0 }, pic: m => cl(typeof t.D === 'function' ? t.D(m.on) : t.D), check: S => {
+    const m = S.cm; if (!m.on.length) return t.none || 'Tap one on the picture.'; if (t.fit) return t.fit(m.on) || t.hint || 'Look again.'; const no = m.on.filter(a => !m.want.includes(a));
+    if (m.seq) return m.on.length < m.want.length ? 'Tap all of them, in order.' : m.on.join() === m.want.join() || t.hint || 'Look again.';
+    return no.length ? (typeof t.hint === 'function' ? t.hint(m.on) : t.hint) || 'Look again.' : m.on.length < m.want.length ? 'Good. Find more.' : true; } }, t, { hint: undefined }));
+  const step = t => base(Object.assign({ cm: { t: 'step', v: t.from || 0, want: t.want, from: t.from || 0, max: t.max == null ? t.want + 2 : t.max, min: t.min == null ? t.from || 0 : t.min }, pic: m => cl(t.D(m.v)), check: S => {
+    const m = S.cm; return m.v === m.want || (m.v === m.from ? t.none || 'Tap + to start.' : m.v < m.want ? t.low || 'Not enough yet.' : t.high || 'Too many. Tap −.'); } }, t));
+  // a row of things to add under the picture (coins): D: on => the picture, vals, sol = one way to do it, want = the sum
+  const bank = t => base(Object.assign({ cm: { t: 'bank', on: [], want: t.want, vals: t.vals, sol: t.sol, max: t.max || 12 }, pic: m => cl(t.D(m.on)), check: S => {
+    const m = S.cm, n = Math.round(m.on.reduce((a, b) => a + b, 0) * 100) / 100; return n === m.want || (!m.on.length ? t.none || 'Tap one to put it down.' : (t.tell ? t.tell(n) + ' ' : '') + (n < m.want ? 'You need more.' : 'That is too much. Tap − to take one back.')); } }, t));
+  // the things to touch: where they are on the picture, at least 50 px each way on the screen
+  function places(svg, t, m) {
+    const V = svg.viewBox.baseVal, M = svg.getScreenCTM(), k = (M && M.a) || 1, min = 50 / k;
+    let L = typeof t.at === 'function' ? t.at(svg, m) : [...svg.querySelectorAll(t.at)].map(e => {
+      const b = e.getBBox(), q = M.inverse().multiply(e.getScreenCTM()), P = [[b.x, b.y], [b.x + b.width, b.y], [b.x, b.y + b.height], [b.x + b.width, b.y + b.height]].map(([x, y]) => [q.a * x + q.c * y + q.e, q.b * x + q.d * y + q.f]), X = P.map(p => p[0]), Y = P.map(p => p[1]), a = t.key ? e.dataset[t.key] : e.dataset.try || e.dataset.id || e.dataset.row || e.dataset.o || e.dataset.m || e.dataset.hit;
+      const pd = t.pad == null ? 7 : t.pad; return { a, x: Math.min(...X) - pd, y: Math.min(...Y) - pd, w: Math.max(...X) - Math.min(...X) + 2 * pd, h: Math.max(...Y) - Math.min(...Y) + 2 * pd, l: e.dataset.l }; });
+    const G = {}; L.forEach(r => { const g = G[r.a]; if (!g) { G[r.a] = r; return; } const x1 = Math.max(g.x + g.w, r.x + r.w), y1 = Math.max(g.y + g.h, r.y + r.h); g.x = Math.min(g.x, r.x); g.y = Math.min(g.y, r.y); g.w = x1 - g.x; g.h = y1 - g.y; }); L = Object.values(G).filter(r => !(t.skip || []).map(String).includes(String(r.a)));
+    L.forEach(r => { if (r.path) return; if (r.w < min) { r.x -= (min - r.w) / 2; r.w = min; } if (r.h < min) { r.y -= (min - r.h) / 2; r.h = min; }
+      if (!r.free) { const x0 = Math.max(V.x + 3, r.x), y0 = Math.max(V.y + 3, r.y); r.w = Math.min(r.x + r.w, V.x + V.width - 3) - x0; r.h = Math.min(r.y + r.h, V.y + V.height - 3) - y0; r.x = x0; r.y = y0; if (r.w < min) { r.x = Math.max(V.x + 2, Math.min(r.x, V.x + V.width - 2 - min)); r.w = min; } if (r.h < min) { r.y = Math.max(V.y + 2, Math.min(r.y, V.y + V.height - 2 - min)); r.h = min; } } });
+    return L;
+  }
+  function draw(ctx, drawDm) {
+    const c = C(), s = ctx.s, t = c && s.cm && c.moving(ctx) && spec(ctx); if (!t) return false; const m = s.cm;
+    s.dm = t.pic(m); ctx._dmp = null; drawDm(ctx, s.dm); const svg = ctx.v.box.querySelector('svg'); if (!svg) return true; svg.querySelectorAll('[data-tryg]').forEach(e => e.remove()); const V = svg.viewBox.baseVal; let g = '';
+    if (m.t === 'pick') {
+      if (t.halo) g += t.halo(m);
+      places(svg, t, m).forEach(r => { const on = m.on.includes(String(r.a)); if (r.path) { g += `<g data-mv="${on ? 'back' : 'go'}" data-a="${r.a}" tabindex="0" role="button" aria-label="${r.l || 'Touch'}" style="cursor:pointer"><path d="${r.path}" fill="transparent"/><rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="none" pointer-events="none"/></g>`; return; } g += c.hit(r.a, r.x, r.y, r.w, r.h, { r: r.r == null ? Math.min(16, r.w / 2) : r.r, back: on, l: r.l || 'Touch this' }).replace(/<rect /, on ? '<rect data-on="1" ' : '<rect '); });
+      g = g.replace(/fill="rgba\(24,87,184,.1\)"/g, 'fill="rgba(24,87,184,.03)"');
+      if (m.seq) places(svg, t, m).forEach(r => { const n = m.on.indexOf(String(r.a)) + 1; if (n) g += `<g pointer-events="none"><circle cx="${r.x + r.w - 30}" cy="${r.y + r.h / 2}" r="25" fill="#1857b8"/><text x="${r.x + r.w - 30}" y="${r.y + r.h / 2 + 2}" font-size="32" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="middle">${n}</text></g>`; });
+      if (g) g = g.replace(/(<rect data-on="1"[^>]*?) fill="[^"]*" stroke="[^"]*" stroke-width="5" stroke-dasharray="[^"]*"/g, '$1 fill="rgba(24,87,184,.08)" stroke="#1857b8" stroke-width="8"');
+      svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`);
+      c.taps(ctx, a => { a = String(a); if (m.on.includes(a)) m.on = m.on.filter(x => x !== a); else m.on = m.one ? [a] : m.on.concat(a); });
+    } else if (m.t === 'bank') {
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, w = V.width, h = V.height, k = Math.max(0.12, Math.min((rm.w > 0 ? rm.w : 420) / w, ((rm.h > 0 ? rm.h : 300) - 78) / h)), n = m.vals.length + 1, gap = 8 / k, bw = Math.min((w - gap * (n + 1)) / n, 110 / k), bh = 64 / k, y = V.y + h + 6 / k, x0 = V.x + (w - n * bw - (n - 1) * gap) / 2;
+      if (m.on.length) g += c.hit('-', x0, y, bw, bh, { t: '−', fs: 46 / k, r: 12 / k, back: 1, l: 'Take one back' });
+      if (m.on.length < m.max) m.vals.forEach((v, i) => { const x = x0 + (i + 1) * (bw + gap); g += c.hit(String(v), x, y, bw, bh, { r: 12 / k, l: t.name ? t.name(v) : String(v) }) + `<g pointer-events="none">${t.face(ctx, v, x + bw / 2, y + bh / 2, bw - 12 / k, bh - 12 / k)}</g>`; });
+      g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
+      svg.setAttribute('viewBox', `${V.x} ${V.y} ${w} ${h + bh + 12 / k}`); svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`); size(ctx, w, h + bh + 12 / k);
+      c.taps(ctx, a => { if (a === '-') m.on.pop(); else m.on.push(+a); });
+    } else {
+      // the buttons stand beside the picture, or under it: where the picture stays bigger. At least 60 px high
+      const w = V.width, h = V.height, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, rw = rm.w > 0 ? rm.w : 420, rh = rm.h > 0 ? rm.h : 300, ks = Math.min((rw - 150) / w, rh / h), ku = Math.min(rw / w, (rh - 74) / h), long = (t.plus || '+').length > 2, vy = V.y, vx = V.x;
+      const put = (side, k, mh) => {
+        const bw = side ? 66 / k : Math.min(150 / k, w * 0.45), bh = side ? Math.min(84, mh || 84) / k : 62 / k, h0 = side ? Math.max(h, bh + 6 / k) : h, W1 = side ? w + 2 * (bw + 8 / k) : w, H1 = side ? h0 : h + bh + 12 / k, X = side ? vx - bw - 8 / k : vx, Y1 = vy - (h0 - h) / 2, y = side ? Y1 + (h0 - bh) / 2 : vy + h + 6 / k, fs = (long ? 24 : 50) / k, xl = side ? X + 3 / k : vx + w * 0.03, xr = side ? X + W1 - bw - 3 / k : vx + w * 0.97 - bw;
+        g = (m.v < m.max ? c.hit('+', xr, y, bw, bh, { t: esc(t.plus || '+'), fs, r: 14 / k, l: t.plusL || 'Put 1 more' }) : '') + (m.v > m.min ? c.hit('-', xl, y, bw, bh, { t: esc(t.minus || '−'), fs, r: 14 / k, back: 1, l: t.minusL || 'Take 1 away' }) : '');
+        g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
+        svg.querySelectorAll('[data-tryg]').forEach(e => e.remove()); svg.setAttribute('viewBox', `${X} ${Y1} ${W1} ${H1}`); svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`); size(ctx, W1, H1);
+        const M = svg.getScreenCTM(), a = M && M.a > 0 ? M.a : k; return { px: Math.min(bw, bh) * a, H: H1 * a }; };
+      // the card can leave less room than it looks: draw it again at the size it really has
+      const go = () => c.taps(ctx, a => { if (a === '+') m.v++; else m.v--; }), scl = () => { const M = svg.getScreenCTM(); return M ? M.a : 0; }; let tries = 0, zk = 0;
+      const again = () => { let z = null, a0 = scl(), r = svg.querySelector('[data-tryg] rect'); if (!r || !a0) return; z = { px: Math.min(+r.getAttribute('width'), +r.getAttribute('height')) * a0, H: svg.viewBox.baseVal.height * a0 }; for (let i = 0; i < 3 && z.px < 50; i++) { const H = z.H - 2, a = Math.min((rw - 150) / w, H / h), b = Math.min(rw / w, (H - 74) / h); z = put(a >= b, Math.max(0.05, a, b), H); zk = 1; } if (zk) go(); };
+      put(ks > ku, Math.max(0.05, ks, ku)); again(); go();
+      // the card grows (a hint, Show this step): fit the buttons again
+      if (ctx._tryRO) ctx._tryRO.disconnect(); if (window.ResizeObserver) { const ro = ctx._tryRO = new ResizeObserver(() => { if (!svg.isConnected) return ro.disconnect(); if (tries++ < 8) requestAnimationFrame(() => svg.isConnected && again()); }); ro.observe(svg); if (svg.parentElement) ro.observe(svg.parentElement); }
+    }
+    ctx._dmp = null; return true;
+  }
+  /* a step's words as a better question: a word answer is a choice, a count that says every number asks for the last one.
+     o.names: the things in the problem (a choice of things). null: the words are good as they are */
+  const POOL = [['empty', 'nearly empty', 'half full', 'nearly full', 'full'], ['not full', 'full'], ['less water', 'more water'], ['the most water', 'the least water'], ['the most', 'the least'], ['large', 'small'], ['heavy', 'light'], ['heavy and large', 'heavy and small', 'light and large', 'light and small'], ['long', 'short'], ['same', 'different'], ['the top', 'the bottom'], ['both ends', '1 end'], ['the other end', 'the start'], ['tall', 'wide'], ['taller', 'shorter'], ['tallest', 'shortest'], ['longest', 'shortest'], ['greatest', 'smallest'],
+    ['longer', 'shorter'], ['higher', 'lower'], ['bigger', 'smaller'], ['heavier', 'lighter'], ['heaviest', 'lightest'], ['more', 'less'], ['more', 'fewer'], ['right', 'wrong'], ['correct', 'wrong'], ['the same', 'not the same'], ['the same as', 'more than', 'less than'], ['earlier', 'later'], ['before', 'after'], ['a.m.', 'p.m.'], ['noon', 'midnight'], ['acute', 'right', 'obtuse'], ['clockwise', 'counterclockwise'],
+    ['close to the top', 'in the middle', 'close to the bottom'], ['halfway up', 'to the top', 'near the bottom'], ['the bottom', 'the middle', 'the top'], ['pour one into the other', 'only look at them'], ['equal', 'not equal'], ['always true', 'sometimes true', 'never true'],
+    ['ruler', 'meter stick'], ['inches', 'feet', 'yards'], ['feet', 'miles'], ['inch', 'foot', 'yard'], ['millimeters', 'centimeters', 'meters', 'kilometers'], ['mm', 'cm', 'm', 'km'], ['grams', 'kilograms'], ['g', 'kg'], ['milliliters', 'liters'], ['mL', 'L'], ['ounces', 'pounds'], ['seconds', 'minutes', 'hours', 'days'], ['weeks', 'months', 'years'], ['north', 'east', 'south', 'west'], ['up', 'right', 'down', 'left'], ['a quarter turn', 'a half turn', 'a three-quarter turn', 'a full turn'], ['True', 'False'], ['Yes', 'No'], ['Right', 'Wrong']];
+  const ptx = () => { try { return TK.textOf(TK.probEl()) || ''; } catch (e) { return ''; } };      // the problem's words
+  const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const bar = L => L.join('|');
+  // the choices fit on 1 row of the card: a long row loses a wrong one
+  function opts(w, all, names) { const z = opts0(w, all, names), k = z ? z.lastIndexOf(':') : -1; if (k < 0) return z; const me = z.slice(k + 1); let L = z.slice(0, k).split('|'); while (L.length > 2 && L.reduce((n, x) => n + 7.2 * x.length + 30, 0) > 410) { let j = -1; L.forEach((x, i) => { if (x !== me && (j < 0 || x.length >= L[j].length)) j = i; }); L.splice(j, 1); } return `${bar(L)}:${me}`; }
+  function opts0(w, all, names) {
+    w = w.trim(); if (!w || /[|:\]\[]/.test(w)) return null; const near = (L, i) => [L[(i + L.length - 1) % L.length], L[i], L[(i + 1) % L.length]], lw = w.toLowerCase();
+    const P = POOL.find(p => p.some(x => x.toLowerCase() === lw)); if (P) { const cap = w[0] !== w[0].toLowerCase(); let L = P.map(x => cap ? x[0].toUpperCase() + x.slice(1) : x), i = L.findIndex(x => x.toLowerCase() === lw); if (L.length > 4) L = L.filter((x, j) => j === i || j % 2 === 0); return `${bar(L)}:${L.find(x => x.toLowerCase() === lw)}`; }
+    for (const L of [DAYS, MON]) { const i = L.indexOf(w); if (i >= 0) { const said = L.filter(x => all.includes(x)); if (said.length < 5 && (said.length > 2 || said.length === 2 && !/\b(?:after|before|back|next|on \d)\b/i.test(all))) return `${bar(said)}:${w}`; }
+      if (i >= 0) return `${bar(near(L, i))}:${w}`; }
+    for (const L of [DAYS, MON]) { const m = w.match(/^(\w+) and (\w+)$/), a = m ? L.indexOf(m[1]) : -1, b = m ? L.indexOf(m[2]) : -1; if (a >= 0 && b >= 0) { const N = L.length, two = (i, j) => `${L[i % N]} and ${L[j % N]}`; return `${bar([...new Set([w, two(a + 1, b + 1), two(a + N - 1, b + N - 1)])].sort())}:${w}`; } }
+    const letters = [...new Set(((all + ' ' + (ptx())).match(/\b[A-F]\b(?!')/g) || []))].sort(); 
+    if (/^[A-F]$/.test(w)) { const L = letters.length > 1 ? letters : 'ABC'.split(''); return L.includes(w) && L.length < 6 ? `${bar(L)}:${w}` : null; }
+    if (/^[a-d]$/.test(w)) return `${w === 'd' ? 'a|b|c|d' : 'a|b|c'}:${w}`;
+    let m = w.match(/^([A-F])( and |, )([A-F])$/); if (m) { const L = letters.length > 2 ? letters : 'ABC'.split(''), Z = []; L.forEach((a, i) => L.slice(i + 1).forEach(b => Z.push(a + m[2] + b))); const me = [m[1], m[3]].sort().join(m[2]); if (m[2] === ', ' && L.length === 2) return `${bar(['A, B', 'B, A'])}:${w}`; if (!Z.includes(w) || me !== w) return null; const rest = Z.filter(x => x !== w).slice(0, 2); return `${bar(rest.concat(w).sort())}:${w}`; }
+    const T = w.split(/, /); if (T.length > 2 && T.length < 6 && T.every(x => x.length < 14)) { const r = T.slice().reverse(), q = T.slice(1).concat(T[0]); return `${bar([...new Set([w, r.join(', '), q.join(', ')])].sort())}:${w}`; }
+    if (names && names.length > 2) { const m = w.match(/^([a-z]+) and ([a-z]+)$/), a = m ? names.indexOf(m[1]) : -1, b = m ? names.indexOf(m[2]) : -1; if (a >= 0 && b >= 0) { const o = names.filter(x => x !== m[1] && x !== m[2]); return `${bar([w, `${m[1]} and ${o[0]}`, `${m[2]} and ${o[o.length - 1]}`].sort())}:${w}`; } }
+    if (names && names.length > 1) { const n = names.find(x => x.toLowerCase() === lw.replace(/^the /, '')); if (n) { const cap = /^The /.test(w) ? 'The ' : /^the /.test(w) ? 'the ' : '', L = names.slice(0, 5); if (!L.includes(n)) return null; return `${bar(L.map(x => cap + x))}:${cap + n}`; } }
+    return null;
+  }
+  const NUM = /^−?\d[\d,]*(?:\.\d+)?$/, LIST = /([:,.]?)\s*(?:<span class="dm-[a-z]+">)?((?:\d+(?:,\d{3})*(?:<\/span>)?, (?:<span class="dm-[a-z]+">)?)+)(?:(?:\d+(?:,\d{3})*(?:<\/span>)? )?(?:\.\.\.|…),? )?(?:<span class="dm-[a-z]+">)?(\d+(?:,\d{3})*)(?:<\/span>)?(?=[.\s])/;
+  function words(p, i, o) {
+    const c = C(), say = p.steps[i].say, last = i === p.steps.length - 1; if (!c || !say) return null; o = o || {}; let h = c.ends(say).trim().replace(/<span style="[^"]*" class="dm-a">/g, '<span class="dm-a">'), ch = 0; const all = p.steps.map(x => x.say.replace(/<[^>]+>/g, ' ')).join(' ');
+    // a list of words in order is 1 choice; a sign between two numbers is picked
+    if (/(?:>[^<\d]+<\/span>, <span class="dm-a">[^<\d]+<\/span>){1}/.test(h) && (h.match(/<\/span>, <span class="dm-a">/g) || []).length > 1) h = h.replace(/<\/span>, <span class="dm-a">/g, ', ');
+    { const sg = h.match(/^([^.<]*?\d[\d,.]*[^.<>=]*?) ([<>=]|&lt;|&gt;) (\d[\d,.]*(?: [A-Za-z]+)?)\. So /); if (sg && /class="dm-a">[^<]*\d/.test(h) && /[<>=] ?(?:<span[^>]*>)?\d[^<]*(?:<\/span>)?\.?(?: <span class="dm-a">(?:True|False)<\/span>\.?)?$|&[lg]t;/.test(h)) { const tf = (h.match(/class="dm-a">(True|False)</) || [])[1]; const to = h.replace(/<[^>]+>/g, '').match(/So ([^.<>=]*\d[^.<>=]*(?:\.\d+[^.<>=]*)?) (?:[<>=]|&lt;|&gt;) (\d[\d,.]*(?: [A-Za-z]+)?)/), L3 = to ? to[1] : sg[1], R3 = (to ? to[2] : sg[3]).replace(/\.$/, ''); return { ask: `${L3} [[<|=|>:${sg[2].replace('&lt;', '<').replace('&gt;', '>')}]] ${R3}.${tf ? ` Now look at the problem. True or false? [[True|False:${tf}]]` : ''}`, hint: 'The open side goes to the bigger number.' }; } }
+    h = h.replace(/([Tt]he) <span class="dm-a">\s*<\/span> /g, '$1 ').replace(/([Tt]he) <span class="dm-a">(left|middle|right)<\/span> (?=[a-z])/g, (z, t, w) => { ch = 1; return `${t} [[${/middle/.test(all) || w === 'middle' ? 'left|middle|right' : 'left|right'}:${w}]] `; });
+    h = h.replace(/<span class="dm-a">(heavy|light) and (large|small)<\/span>/g, (z, a, b) => { ch = 1; return `[[heavy|light:${a}]] and [[large|small:${b}]]`; });
+    // a count: "Count the spaces: 1, 2, 3 ... 17." asks for the last number
+    const stop = h.match(/Stop at (\d[\d,]*)/); if (stop && h.match(LIST) && h.match(LIST)[3] === stop[1]) return false;      // the number is given: there is nothing to find
+    if (!o.keep && /count/i.test(h)) { const m = h.match(LIST); if (m) { const n = m[3], t = h.replace(LIST, ''), rest = t.slice(m.index); h = t; ch = 1; const re = new RegExp('(^|[^\\d.,>])' + n.replace(/,/g, ',') + '(?![\\d]|[.,:]\\d)'); if (!new RegExp('class="dm-a">[^<]*\\b' + n + '\\b').test(rest)) { if (/^[^A-Z]*(?:That is |[A-Z]?)[^A-Z]*$/.test(rest.split(/(?<=\.) (?=[A-Z])/).slice(0, 2).join(' ').replace(/^\W*That is/, '').replace(/\b(?:mL|L|QR)\b/g, '')) && re.test(rest)) h = t.slice(0, m.index) + rest.replace(re, `$1[[${n}]]`); else h = `${t.slice(0, m.index)}${/^[.]/.test(rest) ? '' : '.'}${rest.replace(/^\./, '.')} How many? [[${n}]]`; } h = h.replace(/count(?: on)?(<\/span>)?\s*\.\s+How many/i, 'Count$1. How many'); } }
+    h = h.replace(/So <span class="dm-a">([−-]?[\d,.]+)<\/span> (<|>|&lt;|&gt;) <span class="dm-a">([−-]?[\d,.]+)<\/span>/g, (z, a, s, b) => { ch = 1; return `So ${a} [[<|=|>:${s.replace('&lt;', '<').replace('&gt;', '>')}]] ${b}`; });
+    h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => { const u = w.trim(); if (NUM.test(u)) return ch ? `[[${u}]]` : z; const sg = u.replace('&lt;', '<').replace('&gt;', '>').match(/^(\S+) ([<>=]) (\S+)$/); if (sg) { ch = 1; return `${sg[1]} [[<|=|>:${sg[2]}]] ${sg[3]}`; } if (/^[<>=]$/.test(u)) { ch = 1; return `[[<|=|>:${u}]]`; } const q = opts(u, all, o.names); if (q) { ch = 1; return `[[${q}]]`; } return z; });
+    if (!ch) return null; h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => /\d/.test(w) && !/\d:\d/.test(w) ? w.replace(/\d+(?:,\d{3})*(?:\.\d+)?/g, v => `[[${v}]]`) : (ch = -1, z)); if (ch < 0) return null;
+    // the same number said in plain words is a box too
+    const S = [...h.matchAll(/\[\[(\d[\d,.]*)\]\]/g)].map(m => m[1]), before = p.steps.slice(0, i).map(x => x.say.replace(/<[^>]+>/g, ' ')).join(' ') + ' ' + (ptx());
+    [...new Set(S)].forEach(n => { if (new RegExp('(^|\\D)' + n + '(\\D|$)').test(before)) return; h = h.split(/(\[\[[^\]]*\]\]|<[^>]+>)/).map(x => /^(\[\[|<)/.test(x) ? x : x.replace(new RegExp('(^|[^\\d.,])' + n + '(?![\\d]|[.,:]\\d)', 'g'), `$1[[${n}]]`)).join(''); });
+    // a number of the problem that these words say too is not a question here
+    if (/\[\[[^\]]*\|/.test(h)) [...new Set(S)].forEach(n => { const q = `[[${n}]]`; if (new RegExp('(^|\\D)' + n + '(\\D|$)').test(ptx()) && new RegExp('(^|[^\\d.,[])' + n + '(?![\\d\\]]|[.,:]\\d)').test(h)) h = h.split(q).join(n); });
+    // True or False at the end gets its question
+    if (!/\b(?:is|are) \[\[True\|False:\w+\]\]\.?$/.test(h)) h = h.replace(/\.? *(\[\[True\|False:\w+\]\])\.?$/, '. Now look at the problem. True or false? $1').replace(/^\. (?:Now look at the problem\. )?/, ''); void last;
+    h = h.replace(/([^?.])\. (\[\[Yes\|No:(?:Yes|No)\]\])\.?$/, (z, a, b) => /Not [^.]*$/.test(h.slice(0, h.lastIndexOf('. [[')))? z : `${a}. Now look at the problem. Yes or no? ${b}`);
+    // "Not 8 cm. No." is a question; so is the sign between two numbers that are known
+    h = h.replace(/Not ([^.]+(?:\.\d+)?[^.]*)\. (\[\[Yes\|No:No\]\])/, 'Is it $1? $2').replace(/So ([−-]?)\[\[([−-]?[\d,.]+)\]\] (<|>|&lt;|&gt;) ([−-]?)\[\[([−-]?[\d,.]+)\]\]/g, (z, a, b, s, c2, d) => `So ${a}${b} [[<|=|>:${s.replace('&lt;', '<').replace('&gt;', '>')}]] ${c2}${d}`);
+    return (h.match(/\[\[/g) || []).length ? { ask: h } : null;
+  }
+  function on(ctx, pl, p, tries, o) {
+    if (!pl) return pl; let n = 0; const S = p.steps, asked = [], last = S.length - 1;
+    pl.steps.forEach((x, i) => { let t = tries && tries[i]; if (t && t.move) { if (n >= 2) t = undefined; else n++; } if (t === undefined || t === null) { try { t = words(p, i, o); } catch (e) { t = null; } } if (t == null) return;
+      // the last step says the words that were picked before once more: it is there to read
+      const A = t.ask ? (t.ask.match(/\[\[[^\]]*\]\]/g) || []) : []; if (i === last && !t.move && A.length && A.every(a => /\|/.test(a) && asked.includes(a))) t = false; asked.push(...A);
+      x.try = t; if (t.move) { const an = x.anim; x.anim = c => c.tr && c.tr.move && c.tr.done ? null : an && an(c); } });
+    return pl;
+  }
+  // "The top pencil goes farther. The top pencil is longer." -> "Which one is longer? Tap it." (+ True or false); '' when it does not say
+  function which(say, n) {
+    const h = C().ends(say), A = [...h.matchAll(/<span class="dm-a">([^<]*)<\/span>/g)].map(m => m[1].trim()), tf = A.find(x => /^(True|False)$/.test(x)), yn = A.find(x => /^(Yes|No)$/.test(x)), re = /\b(longer|shorter|taller|longest|shortest|tallest|greater|smaller|greatest|smallest|heavier|lighter|heaviest|lightest|warmer|nearly full|half full|nearly empty|full|empty|the same|the most|the least|most|least|more|less|fewer|higher|lower)\b( water| votes| marbles)?/;
+    const w = A.map(x => x.match(re)).find(Boolean) || h.replace(/<[^>]+>/g, '').match(new RegExp('(?:is|are|has|have|holds?|can hold) (?:the )?' + re.source)); if (!w) return ''; const v = w[0].replace(/^(?:is|are|has|have|holds?|can hold) /, ''), has = /water|votes|marbles|most|least|more|less|fewer/.test(v), hold = /hold/.test(h);
+    if (/^(the )?same/.test(v)) return `Which ${n} are the same? Tap them.`; return `Which ${n > 1 ? 'ones' : 'one'} ${hold && has ? (n > 1 ? 'hold' : 'holds') : has ? (n > 1 ? 'have' : 'has') : n > 1 ? 'are' : 'is'} ${/^(longest|shortest|tallest|greatest|smallest|heaviest|lightest)$/.test(v) ? 'the ' : ''}${v}? Tap ${n > 1 ? 'them' : 'it'}.${tf ? ` Now look at the problem. True or false? [[True|False:${tf}]]` : yn ? ` Now look at the problem. Yes or no? [[Yes|No:${yn}]]` : ''}`;
+  }
+  window.AwsajTry = { which, on, ptx, pick, step, bank, draw, words, opts, spec };
+})();
 /* Kit tool: scale (Weighing scale; key balance = the same tool as a balance). Set-up keys as before:
    { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide,
    from (a sum of 2 masses: the needle starts here, value is the sum, a "?" until shown) } or
@@ -194,12 +332,16 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { p = planOf(s, SM.info(Pb)); } catch (e) { p = null; }
     const pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
     if (pl) tryOf(p).forEach((t, i) => { if (t) { pl.steps[i].try = t; if (t.hand) { const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } } });
+    const Y = window.AwsajTry; if (pl && Y) {
+      // turn the needle to the mass that is given: 1 small space a tap
+      if (p.kind === 'draw') { const i = p.steps.length - 1, B = p.steps[i].D, A = p.steps[i - 1].D; if (B && B.t === 'dial' && B.arc && B.v > 0 && !pl.steps[i].try) { const [lo] = B.arc[0], u = (B.sp || (A.near ? (A.near[1] - A.near[0]) / (B.mi || 1) : 0)), n = Math.round((B.v - lo) / u), rd = x => Math.round(x * 1e6) / 1e6; if (u > 0 && n > 0 && n <= 12 && Math.abs(lo + n * u - B.v) < 1e-6) pl.steps[i].try = Y.step({ ask: `We want ${B.ans}. The needle is at ${rd(lo).toLocaleString('en-US')}. Tap + to turn it 1 small space.`, want: n, from: 0, max: Math.min(n + 2, Math.round((B.max - lo) / u)), low: 'Turn it more.', high: 'That is too far. Tap −.', none: 'Tap + to turn the needle.', plusL: 'Turn the needle on', minusL: 'Turn the needle back', D: v => ({ ...B, v: rd(lo + v * u), was: null, arc: null, ans: null }) }); } }
+      Y.on(null, pl, p, pl.steps.map(x => x.try)); }
     return pl;
   }
   // one word as the answer: a choice of 2; True or False after the last sentence gets its question
   function wordAsk(say) {
     const C = window.AwsajCount; if (!C) return null; const up1 = w => w[0].toUpperCase() + w.slice(1).toLowerCase(), PR = { heavy: 'light', light: 'heavy', heavier: 'lighter', lighter: 'heavier', 'more cubes': 'fewer cubes', down: 'up', up: 'down' }, h = C.ends(say);
-    const t = h.replace(/<span class="dm-a">([^<]*)<\/span>\.?\s*$/, (m, w) => /^(true|false)$/i.test(w) ? `True or false? [[True|False:${up1(w)}]]` : /^(yes|no)$/i.test(w) ? `Yes or no? [[Yes|No:${up1(w)}]]` : m).replace(/<span class="dm-a">([^<]*)<\/span>/g, (m, w) => PR[w] ? `[[${[w, PR[w]].sort().join('|')}:${w}]]` : m);
+    const t = h.replace(/<span class="dm-a">([^<]*)<\/span>\.?\s*$/, (m, w) => /^(true|false)$/i.test(w) ? `Now look at the problem. True or false? [[True|False:${up1(w)}]]` : /^(yes|no)$/i.test(w) ? `Now look at the problem. Yes or no? [[Yes|No:${up1(w)}]]` : m).replace(/<span class="dm-a">([^<]*)<\/span>/g, (m, w) => PR[w] ? `[[${[w, PR[w]].sort().join('|')}:${w}]]` : m);
     const z = t.replace(/<span class="dm-a">([ABC])<\/span>/g, (m, v) => `[[${v === 'C' ? 'A|B|C' : 'A|B'}:${v}]]`), q = C.slotsOf(z);
     return t !== h && !/dm-a/.test(q) ? { ask: q } : null;
   }
@@ -375,6 +517,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       return { g, H: 540 };
     },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && window.AwsajCount && window.AwsajCount.moving(ctx)) return drawTry(ctx);
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, d = s.bal ? this.drawBal(ctx) : this.drawDial(ctx);
@@ -443,7 +586,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
    The set-up then says them in `task: { t: kind, ... }` and the tool works that problem. One place for the measure and time
    tools (scale, balance, jug, pour, pourfill, clock, timeline, timer): each keeps its own Try it. The plan is not used when
    the problem's answer does not have the task's answer (`ans`) in it.
-     scale     heavy { a, b, h (0: a is heavier), ask, view: 'hands' }   cubes { p: [[name, cubes]], ask }   dials { d: [{ n, v,
+     scale     heavy { a, b, h (0: a is heavier), ask, view: 'hands' }   cubes { p: [[name, cubes]], ask }   dials { ask: 'least' | 'diff' | 'more' (to 1 kg), d: [{ n, v,
                max, step, un, lab }], ask }   best { know: [[value, picture, name]], th: [{ p, n, i, why, v }], opts, ans, tf }   lboz { n }
      clock     list { at, rows: [[words, time]], steps }   turn { p: [{ q, back, n }], ask }   unit { what, u, why }   day { when, p, ask }
                clocks { c: [[name, time or null]] }   trips { p: [[name, start, end]] }
@@ -546,7 +689,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       const n = Z.rows.length, fc = Z.rows.some(r => (r.pts || []).some(p => p.f)), nm0 = Z.rows.some(r => r.n), x0 = 46, x1 = 554, px = v => x0 + (v - Z.a) / (Z.b - Z.a) * (x1 - x0), nn = Z.rows.some(k => (k.pts || []).some(p => p.n)), rh = n > 1 ? (nn ? 222 : 184) : 0; let q = '';
       Z.rows.forEach((r, i) => { const yy = (fc ? 178 : n > 1 ? 134 : 168) + i * rh; let k = nm0 ? T(r.n, 8, yy - (n > 1 ? 119 : 148), 26, r.win ? BL : INK, 'start') : '';
         k += `<path d="M${x0 - 20} ${yy}H${x1 + 20}" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>`; if (Z.tick < 1e8) for (let v = Z.a; v <= Z.b + 1e-9; v += Z.tick) k += `<path d="M${px(v)} ${yy - 11}V${yy + 11}" stroke="${INK}" stroke-width="3"/>`;
-        (r.hops || []).forEach((h, j) => { const p = px(h.a), z = px(h.b), ht = Math.min(64, 26 + (z - p) * 0.3), m = (p + z) / 2, w = Math.max(z - p - 6, h.t.length * 13); k += `<g data-m="h${i}${j}"><path data-hop="1" d="M${p} ${yy - 8}Q${m} ${yy - 8 - ht * 1.7} ${z} ${yy - 8}" fill="none" stroke="${PC[h.c][1]}" stroke-width="7"/><g data-hl="1">${T(h.t, Math.min(Math.max(m, h.t.length * 7 + 4), 596 - h.t.length * 7), yy - ht - 24, Math.min(26, fit(h.t, w + 30, 26)), PC[h.c][1])}</g></g>`; });
+        (r.hops || []).forEach((h, j) => { const p = px(h.a), z = px(h.b), ht = Math.min(64, 26 + Math.abs(z - p) * 0.3), m = (p + z) / 2, w = Math.max(Math.abs(z - p) - 6, h.t.length * 13); k += `<g data-m="h${i}${j}"><path data-hop="1" d="M${p} ${yy - 8}Q${m} ${yy - 8 - ht * 1.7} ${z} ${yy - 8}" fill="none" stroke="${PC[h.c][1]}" stroke-width="7"/><g data-hl="1">${T(h.t, Math.min(Math.max(m, h.t.length * 7 + 4), 596 - h.t.length * 7), yy - ht - 24, Math.min(26, fit(h.t, w + 30, 26)), PC[h.c][1])}</g></g>`; });
         let last = -99, lv = 0; (r.pts || []).forEach((p, j) => { const x = px(p.v), on = p.on; const t = p.t || '', wd = Math.max(t.length, (p.n || '').length) * 13; lv = p.lv != null ? p.lv : x - last < (wd + 60) / 2 + 14 && !lv ? 1 : 0; last = x; k += `<g data-m="p${i}${j}">${p.f ? face(x, yy - 90, 66, p.v, { win: on }) : ''}<circle cx="${x}" cy="${yy}" r="12" fill="${PC[p.c || 'w'][0]}" stroke="${on ? BL : PC[p.c || 'w'][1]}" stroke-width="5"/>${lv ? `<path d="M${x} ${yy + 14}v26" stroke="${GY}" stroke-width="3"/>` : ''}${T(t, Math.min(Math.max(x, t.length * 6.6 + 2), 598 - t.length * 6.6), yy + 34 + lv * 30, 25, on ? BL : INK)}${p.n ? T(p.n, Math.min(Math.max(x, p.n.length * 6.6 + 2), 598 - p.n.length * 6.6), yy + 62 + lv * 30, 23, on ? BL : INK) : ''}</g>`; }); q += `<g data-m="r${i}">${k}</g>`; });
       const H = n > 1 ? 134 + (n - 1) * rh + (nn ? 80 : 50) : (fc ? 178 : 168) + (Z.rows[0].pts.some(p => p.n) ? 112 : 58); if (Z.foot) q += M('ft', box(300 - Math.min(570, Z.foot.length * 17 + 40) / 2, H, Math.min(570, Z.foot.length * 17 + 40), 50, 'a', Z.foot, 29, 1)); return [q, H + (Z.foot ? 58 : 0)];
     },
@@ -610,7 +753,11 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       return null;
     },
     dials(t) {
-      const D = t.d, n = D.length, L = d => d.lab || `${nf(d.v)} ${d.un}`, w = D.reduce((k, d, i) => d.v > D[k].v ? i : k, 0), Z = z => ({ s: 'dials', d: D, ...z }), mx = D[w], hd = D.map((d, i) => st(`Read ${d.n}. ${d.why || 'The needle points to'} ${HC['ogy'[i]](L(d))}.`, Z({ n: i + 1 }), (q, v) => { const e = v.querySelector(`[data-nd="${i}"]`), [x, yy] = e.dataset.zc.split(','); e.style.transformBox = 'view-box'; e.style.transformOrigin = `${x}px ${yy}px`; q.to(e, [{ transform: `rotate(${-e.dataset.t}deg)` }, { transform: 'rotate(0deg)' }], { ms: 1300 }); q.draw(all(v, `[data-arc="${i}"]`), { ms: 1300, with: true }); return q.fade(m$(v, 'v' + i)); }));
+      const D = t.d, n = D.length, L = d => d.lab || `${nf(d.v)} ${d.un}`, w = D.reduce((k, d, i) => d.v > D[k].v ? i : k, 0), Z = z => ({ s: 'dials', d: D, ...z }), mx = D[w], hd = D.map((d, i) => st(`Read ${d.say || d.n}. ${d.why || 'The needle points to'} ${HC['ogy'[i]](L(d))}.`, Z({ n: i + 1 }), (q, v) => { const e = v.querySelector(`[data-nd="${i}"]`), [x, yy] = e.dataset.zc.split(','); e.style.transformBox = 'view-box'; e.style.transformOrigin = `${x}px ${yy}px`; q.to(e, [{ transform: `rotate(${-e.dataset.t}deg)` }, { transform: 'rotate(0deg)' }], { ms: 1300 }); q.draw(all(v, `[data-arc="${i}"]`), { ms: 1300, with: true }); return q.fade(m$(v, 'v' + i)); }));
+      // the lightest one; how much more (big first, take the small one away); how many more grams make 1 kg
+      if (t.ask === 'least') { const k = D.reduce((q, d, i) => d.v < D[q].v ? i : q, 0), wd = n > 2 ? 'the lightest' : 'lighter'; return { kind: 'read and compare', ans: [D[k].n], eq: eqA(n > 2 ? 'The lightest:' : 'Lighter:', D[k].n), steps: hd.concat(st(`${L(D[k])} is ${n > 2 ? 'the least' : `less than ${L(D[1 - k])}`}. ${a(D[k].n)} is ${a(wd)}.` + end('The smaller mass is lighter.', `<b>${D[k].n}</b> is ${wd}.`), Z({ n, win: k }), (q, v) => q.light(m$(v, 'd' + k)))) }; }
+      if (t.ask === 'diff' && n === 2) { const hi = mx, lo = D[1 - w], x = hi.v - lo.v; return { kind: 'the difference', ans: [x], eq: d => `${E.g(nf(hi.v))}${E.op('−')}${E.g(nf(lo.v))}${E.op('=')}${E.a(`${nf(x)} ${hi.un}`, d)}`, steps: hd.concat(st(`${t.s3 ? MK(t.s3) : `The difference is how much more.`} Take away: ${nf(hi.v)} − ${nf(lo.v)} = ${a(`${nf(x)} ${hi.un}`)}. ${MK(t.fin || '')}`.trim() + end(t.why || `Check: ${nf(lo.v)} + ${nf(x)} = ${nf(hi.v)}.`, t.echo ? t.echo.replace(/\*([^*]+)\*/g, '<b>$1</b>') : `The difference is <b>${nf(x)} ${hi.un}</b>.`), Z({ n }), (q, v) => q.light(m$(v, 'd' + w)))) }; }
+      if (t.ask === 'more' && n === 1) { const d = D[0], x = 1000 - d.v, up = Math.ceil(d.v / 100) * 100, h = up - d.v; return x <= 0 ? null : { kind: 'more to 1 kg', ans: [x], eq: q => `${E.g(d.v)}${E.op('+')}${E.a(`${x} g`, q)}${E.op('=')}${E.g('1,000')}`, steps: [st(`We want ${y('1 kg')}. 1 kg is ${y('1,000 g')}.`, Z({ n: 0 }))].concat(hd, h ? st(`Count on. ${d.v} and ${o(h)} more is ${nf(up)}. ${nf(up)} and ${g(1000 - up)} more is 1,000.`, Z({ n })) : [], st(`${h ? `${h} + ${1000 - up} = ${a(x)}.` : `Count on in 100s from ${d.v} to 1,000.`} ${a(`${x} g`)} more make 1 kg.` + end(`Check: ${d.v} + ${x} = 1,000.`, `<b>${d.v}</b> and <b>${x}</b> make <b>1,000</b>.`), Z({ n, win: 0 }), (q, v) => q.light(m$(v, 'd0')))) }; }
       const o1 = D.filter((_, i) => i !== w).sort((p, q) => q.v - p.v)[0]; return { kind: 'read and compare', ans: [mx.n], eq: eqA(n > 2 ? 'The heaviest:' : 'Heavier:', mx.n), steps: hd.concat(st(`${L(mx)} is ${n > 2 ? 'the most' : `more than ${L(o1)}`}. ${a(mx.n)} is ${a(n > 2 ? 'the heaviest' : 'heavier')}.${t.claim ? ` ${t.claim}` : ''}` + end(t.why || 'The bigger mass is heavier.', `<b>${mx.n}</b> is ${n > 2 ? 'the heaviest' : 'heavier'}.`), Z({ n, win: w }), (q, v) => q.light(m$(v, 'd' + w)))) };
     },
     best(t) {
@@ -679,7 +826,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     cups(t) {
       const P = t.p, u = t.u || 'cups', L = p => p[2] || nm(p[0]), Z = z => ({ s: 'cups', p: P, ...z }), low = t.ask === 'the least', w = P.reduce((k, p, i) => (low ? p[1] < P[k][1] : p[1] > P[k][1]) ? i : k, 0), N = P.length, hw = low ? (N > 2 ? 'the least' : 'less') : N > 2 ? 'the most' : 'more', app = i => (q, v) => { const e = all(v, `[data-wa="${i}"]`)[0]; q.appear(all(v, `[data-zc="${i}"]`), { gap: 380 }); if (e) { e.style.transformBox = 'fill-box'; e.style.transformOrigin = '50% 100%'; q.to(e, [{ transform: 'scaleY(.02)' }, { transform: 'scaleY(1)' }], { ms: 380 * P[i][1], with: true }); } return q; }, The = p => p[2] ? p[2] : `the ${nm(p[0])}`, cn = n => n > 5 ? `1, 2, 3 ... ${n}` : Array.from({ length: n }, (_, i) => i + 1).join(', ');
       if (N === 1) return { kind: 'count the cups', ans: [P[0][1]], eq: eqA(cap(u) + ':', String(P[0][1])), steps: [st(`The ${nm(P[0][0])} is ${y('empty')}. ${P[0][3] ? `Put in ${u}, 1 at a time` : `Pour in full ${u}`}.`, Z({ n: 0 }), (q, v) => q.fade(m$(v, 'b0'))), st(`${P[0][3] ? 'Put in' : 'Pour'} and count: ${o(cn(P[0][1]))}.`, Z({ n: 1 }), app(0)), st(`Now it is full. ${a(`${P[0][1]} ${u}`)} fill the ${nm(P[0][0])}.` + end('The last number tells how many.', `<b>${P[0][1]}</b> ${u} fill it.`), Z({ n: 1, win: 0 }), (q, v) => q.light(m$(v, 'b0')))] };
-      if (t.ask === 'units') return { kind: 'same unit?', ans: ['no', 'same unit'], eq: eqA('Can we compare?', 'No'), steps: [st(`A holds ${o(`${P[0][1]} ${P[0][3]}s`)}. B holds ${g(`${P[1][1]} ${P[1][3]}s`)}.`, Z({ n: 2 }), (q, v) => q.appear(all(v, '[data-zc]'), { gap: 230 })), st(`Look at the units. A ${P[0][3]} and a ${P[1][3]} are ${o('not the same size')}.`, Z({ n: 2 }), (q, v) => q.light(all(v, '[data-zc]'))), st(`The units are different. ${a('No')}, we cannot compare.` + end('We must use the same unit for both.', 'Use the <b>same unit</b>. Then compare.'), Z({ n: 2, wins: [] }), (q, v) => q.light(all(v, '[data-zc]')))] };
+      if (t.ask === 'units') return { kind: 'same unit?', ans: ['no', 'same unit'], eq: eqA('Can we compare?', 'No'), steps: [st(`A holds ${o(`${P[0][1]} ${P[0][3]}s`)}. B holds ${g(`${P[1][1]} ${P[1][3]}s`)}.`, Z({ n: 2 }), (q, v) => q.appear(all(v, '[data-zc]'), { gap: 230 })), st(`Look at the units. A ${P[0][3]} and a ${P[1][3]} are ${o('not the same size')}.`, Z({ n: 2 }), (q, v) => q.light(all(v, '[data-zc]'))), st(`The units are different. ${a('No')}, we cannot compare.` + end('We need the same unit for both.', 'Use the <b>same unit</b>. Then compare.'), Z({ n: 2, wins: [] }), (q, v) => q.light(all(v, '[data-zc]')))] };
       return { kind: 'count and compare', ans: [t.ans || P[w][2] || P[w][0]], eq: eqA(t.h || `Holds ${hw}:`, L(P[w])), steps: P.map((p, i) => st(`Fill ${The(p)}. Count the ${u}: ${HC['ogy'[i]](p[1])}.`, Z({ n: i + 1 }), app(i))).concat(st(`${P[w][1]} is the ${low ? (N > 2 ? 'smallest' : 'smaller') : N > 2 ? 'biggest' : 'bigger'} number. ${cap(a(The(P[w]))).replace('>the', '>The')} holds ${a(hw)}.${t.tail ? ' ' + t.tail : ''}` + end(`${low ? 'Fewer' : 'More'} ${u} means a ${low ? 'smaller' : 'greater'} capacity.`, `<b>${cap(The(P[w]))}</b> holds ${hw}.`), Z({ n: N, win: w }), (q, v) => q.light(m$(v, 'b' + w)))) };
     },
   };
@@ -699,7 +846,11 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     // take cubes off the side that is down until it is level
     for (let i = 1; i < n - 1 && !used; i++) { const A = Z[i - 1], B = Z[i]; if (A.s !== 'bal' || B.s !== 'bal' || !A.R || !B.R || !B.R.off || A.R.off || B.d || !A.d || !(A.L && A.L.c)) continue; const k = B.R.off;
       put(i, { ask: `${p.steps[i].say.replace(/ Count:.*$/, '')} Tap a cube.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: Object.assign(cl(B.R), { off: 0 }) }) }; S.cm = { t: 'off', n: k, d: A.d }; }, check: S => { const c = S.dm.Z.R.off; return c === k || (!c ? 'Tap a cube to take it off.' : c < k ? 'It is not level yet.' : 'Too many are off. Put 1 back.'); } }); }
-    pl.steps.forEach((x, i) => { const w = x.try === undefined ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; });
+    pl.steps.forEach((x, i) => { const w = x.try === undefined && !/The <span class="dm-a">(?:left|right|middle)?</.test(p.steps[i].say) ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; }); const Y = window.AwsajTry;
+    // tap the one that is full, has the most, holds more: before the picture shows it
+    if (Y && !used) for (let i = 1; i < n; i++) { const A = Z[i - 1], B = Z[i], K = { glass: ['g', B.g], cups: ['b', B.p], clocks: ['c', B.c], rows: ['r', B.p] }[B.s], wn = q => [].concat(q.wins || (q.win == null ? [] : q.win)); if (!K || !K[1] || A.s !== B.s || B.ord || wn(A).length) continue; const W = wn(B); if (!W.length || W.length >= K[1].length || W.length > 2) continue; const ask = Y.which(p.steps[i].say, W.length); if (!ask) continue; const D = A.tag && A.s === 'glass' && !A.tag.some(x => /\d/.test(x)) ? { ...A, tag: A.tag.map(() => '') } : A;
+      pl.steps[i].try = Y.pick({ ask, at: K[1].map((_, k) => `[data-m="${K[0]}${k}"]`).join(), key: 'm', pad: 0, want: W.map(k => K[0] + k), D: { task: 1, Z: D }, hint: 'Look at the picture again.' }); break; }
+    if (Y) Y.on(null, pl, p, pl.steps.map(x => x.try));
   }
   function drawTask(ctx) {
     const C = window.AwsajCount, s = ctx.s, m = s.cm, Z = s.dm.Z; const set = () => { const c = Z.R ? Z.R.c : 0; Z.d = m.t === 'off' ? m.d * Math.sign(m.n - Z.R.off) : m.t === 'cube' ? (m.lv ? Math.sign(c - m.n) : c === m.n ? m.end : -1) : Z.L && Z.R ? m.end : Z.L ? -1 : Z.R ? 1 : 0; };
@@ -720,7 +871,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     if (!def || def._task) return; def._task = 1; const i0 = def.init, d0 = def.demo, w0 = def.draw;
     def.init = function (cfg, ctx) { const s = i0.call(this, cfg, ctx); if (s && fixT(cfg && cfg.task)) s.task = cfg.task; return s; };
     def.demo = function (ctx, Pb) { let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* no start */ } const t = s && fixT(s.task); if (t) { const p = plan(t, SM.info(Pb), Pb); if (p) { const pl = SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = { task: 1, Z: x.Z }; }, mo: x.mo })) }); if (pl) try { tryTask(p, pl); } catch (e) { console.warn('try', e); } return pl; } } return d0 ? d0.call(this, ctx, Pb) : null; };
-    def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (ctx.s.cm && window.AwsajCount && window.AwsajCount.moving(ctx)) { drawTask(ctx); return; } if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
+    def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (window.AwsajTry && window.AwsajTry.draw(ctx, (c, d) => { const [q, H] = DRAW[d.Z.s](d.Z); c.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(c, 600, Math.round(H)); })) return; if (ctx.s.cm && window.AwsajCount && window.AwsajCount.moving(ctx)) { drawTask(ctx); return; } if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
   }
   window.AwsajTask = { hook, plan, draw: DRAW };
   ['clock', 'timeline', 'timer', 'jug', 'scale'].forEach(k => hook(TK.defs[k]));
