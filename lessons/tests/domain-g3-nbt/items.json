@@ -184,7 +184,7 @@
     },
     {
      "id": "G3_Estimate_with_money",
-     "title": "Estimate with money (US: dollars & cents)",
+     "title": "Estimate with money (riyals and dirhams)",
      "week": "W04",
      "codes": [
       "3.NBT.A.1",
@@ -680,7 +680,7 @@
        "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-pre-8.png",
        "source_lesson": {
         "id": "G3_Estimate_with_money",
-        "title": "Estimate with money (US: dollars & cents)",
+        "title": "Estimate with money (riyals and dirhams)",
         "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
         "week": "W04",
         "problem": "You Do 3",
@@ -1105,7 +1105,7 @@
        "image": "/lessons/tests/domain-g3-nbt/img/DOMAIN_G3_NBT-domain-post-8.png",
        "source_lesson": {
         "id": "G3_Estimate_with_money",
-        "title": "Estimate with money (US: dollars & cents)",
+        "title": "Estimate with money (riyals and dirhams)",
         "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
         "week": "W04",
         "problem": "You Do 3",

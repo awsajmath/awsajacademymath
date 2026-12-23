@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Estimate with money (US: dollars & cents)",
+  "subtitle": "Estimate with money (riyals and dirhams)",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Round QR 6 and 55 dh to the nearest riyal.\"",
    "ccss": "3.NBT.A.1, 4.MD.A.2",
    "source_lesson": {
-    "title": "Estimate with money (US: dollars & cents)",
+    "title": "Estimate with money (riyals and dirhams)",
     "url": "lessons/g3-estimate-with-money-us-dollars-cents/",
     "problem": "Exit 1"
    },
@@ -49,7 +49,7 @@
    "read_aloud": "Say: \"Estimate: QR 4 and 85 dh + QR 2 and 70 dh. Round to the nearest riyal.\"",
    "ccss": "3.NBT.A.1, 4.MD.A.2",
    "source_lesson": {
-    "title": "Estimate with money (US: dollars & cents)",
+    "title": "Estimate with money (riyals and dirhams)",
     "url": "lessons/g3-estimate-with-money-us-dollars-cents/",
     "problem": "Exit 2"
    },
