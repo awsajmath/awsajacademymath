@@ -16,7 +16,7 @@ html.pbar.aplus #apTabs [data-tab="contents"], html.pbar.aplus #apTabs [data-id=
 #partbar .pb-part.here{background:color-mix(in srgb,var(--pc) 12%,#fff)}
 #partbar .pb-top{display:flex;align-items:center;gap:6px;white-space:nowrap}
 #partbar .pb-name{border:0;background:none;padding:0;font:700 14px/1.1 Lexend,'Segoe UI',sans-serif;color:var(--pc);cursor:pointer}
-#partbar .pb-badge{font:700 11px/1 system-ui,sans-serif;color:#fff;background:var(--pc);border-radius:999px;padding:3px 7px;white-space:nowrap}
+#partbar .pb-badge{font:700 12px/1 system-ui,sans-serif;color:#fff;background:var(--pc);border-radius:999px;padding:3px 7px;white-space:nowrap}
 #partbar .pb-dots{display:flex;align-items:center;gap:4px}
 #partbar .pb-dot{width:11px;height:11px;border-radius:50%;border:2px solid var(--pc);background:#fff;padding:0;cursor:pointer;flex:none;box-sizing:border-box}
 #partbar .pb-dot.f{background:var(--pc)}
