@@ -46,7 +46,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Walk a string round: 40 + 25 + 40 + 25 = 130 cm.",
+   "example": "Walk a string around: 40 + 25 + 40 + 25 = 130 cm.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★★"

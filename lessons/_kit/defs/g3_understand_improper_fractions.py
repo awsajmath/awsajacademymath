@@ -223,7 +223,7 @@ for p, g in zip(L["wedo"], [
         steps=["Find 6/6 on the number line: 1 whole.", "Count on 1 more sixth: 7/6.", "7/6 is 1 and 1/6, not 2.", "Circle Disagree."],
         tools=[{"k": "fractionbar", "den": 6, "shaded": 7, "bars": 2}, {"k": "numberline", "from": 0, "to": 2, "den": 6}],
         point="6/6 is 1 whole. 7/6 is only 1 more sixth, not 1 more whole. 2 wholes is 12/6.", say="“Is 7/6 at 2?”", student="“I disagree. 7/6 is 1 and 1/6.”",
-        ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Hop on the line from 6/6 one jump.",
+        ell="Thumbs up or down. Frame: “I disagree because ___.”", tier2="Jump on the line from 6/6 one jump.",
         watch="Agreeing with Jassim. Response: “Count on the line: 7/6 is only 1 jump past 1.”"),
     _gd(intro="In this problem we check Jaber. Jaber says there are 2 improper fractions.",
         steps=["Read each fraction.", "Is the numerator the same as or greater than the denominator?", "Yes: it is an improper fraction.", "Count them: 3. Circle No."],

@@ -68,6 +68,20 @@
   // (the Sheet view: the same pens and toolbar), never a new tab.
   const viewBtn = v => v === 'pdf' ? pick('#apViews [data-v="sheet"]', '#modeSheet')() : pick('#apViews [data-v="slides"]', '#modeSlides')();
   function setView(v) { if ((v === 'pdf') !== (mode() === 'sheet')) press(viewBtn(v)); }
+  const KEYSVG = '<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M16 7l3.5 3.5M13.5 9.5l2 2"/></svg>';
+  function openKey() {
+    const L = window.LESSON || {}, back = document.activeElement; if (document.getElementById('sbKey')) return;
+    const ms = L.masteryHtml ? L.masteryHtml + '&key' : '', c = (() => { try { return P().slides[P().nav.cur()]; } catch (e) { return null; } })();
+    const first = c && c.dataset.ms != null && ms ? ms : c && c.dataset.sec === 'XP' && L.extraHtml ? 'extra.html?key' : 'sheet.html?key';
+    const o = document.createElement('div'); o.id = 'sbKey'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Answer key');
+    o.innerHTML = '<div class="sbk"><header>' + KEYSVG + '<b>Answer key</b>' + (ms ? '<button type="button" data-k="sheet.html?key">Lesson</button><button type="button" data-k="' + esc(ms) + '">Mastery Practice</button>' : '') + '<button type="button" class="x" data-x="1">Close</button></header><iframe aria-label="Answer key"></iframe></div>';
+    const f = o.querySelector('iframe'), show = u => { f.src = u; o.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.k === ms) === (u === ms)))); };
+    const shut = () => { document.removeEventListener('keydown', esc1, true); o.remove(); if (back && back.isConnected) back.focus({ preventScroll: true }); };
+    const esc1 = e => { e.stopPropagation(); if (e.key === 'Escape') { e.preventDefault(); shut(); } };      // the lesson's own keys rest while the key is open
+    o.addEventListener('click', e => { if (e.target === o || e.target.closest('[data-x]')) return shut(); const b = e.target.closest('[data-k]'); if (b) show(b.dataset.k); });
+    f.addEventListener('load', () => { try { f.contentWindow.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); }); } catch (e) { } });
+    document.addEventListener('keydown', esc1, true); document.body.appendChild(o); show(first); o.querySelector('.x').focus({ preventScroll: true });
+  }
   const CORE = [
     { id: 'fs', label: 'Full screen', ic: 'maximize', run: fullTab, avail: () => true, title: 'Open the lesson full screen in a new tab' },
     { id: 'view', special: 'seg' },
@@ -90,7 +104,10 @@
       avail: () => { const a = P().answer; return a ? !!a.has() : shown(pick('#apHdrAns', '#ansBtn')()); },
       // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then
       active: () => ansOn(), word: () => ansWord(), icw: () => ansOn() ? 'eye-off' : 'eye',
-      tip: () => ansOn() ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' }
+      tip: () => ansOn() ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' },
+    // Key (Tim, 23 Dec): the answer key, in the PDF view only (the lesson rows have Mastery Practice where Answer key was).
+    // It opens over the lesson: the student sheet with its answers, or the Extra Practice or Mastery key when that part is open
+    { id: 'key', label: 'Key', svg: KEYSVG, run: openKey, avail: () => mode() === 'sheet' && !!(window.LESSON || {}).sheet, gone: true, title: 'Answer key: the answers in red, to look at or print', cls: 'key' }
     // Tools is not on the bottom bar (Tim, 5 Dec, night): the tools stay in More, the guide's best tools and the lesson menu
   ];
   // a lesson Warm-up slide (warmans.js): its boxes' answers
@@ -137,15 +154,16 @@
   let pins = (() => { try { const v = JSON.parse(localStorage.getItem(PINK) || '[]'); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; } catch (e) { return []; } })();
   const savePins = () => { try { localStorage.setItem(PINK, JSON.stringify(pins)); } catch (e) { } };
   function togglePin(id) { pins = pins.includes(id) ? pins.filter(x => x !== id) : pins.concat(id); savePins(); build(); openMenu(true); }
-  function resetPins() { pins = []; savePins(); build(); openMenu(true); }
+  function resetPins() { pins = []; savePins(); if (window.AwsajAplus && window.AwsajAplus.resetRail) window.AwsajAplus.resetRail(); build(); openMenu(true); }
 
   /* ---------------------------------------------------------------- build */
   let bar, menu;
   let pinRail = [];
   const RAILW = { pkup: 'Back', pkdn: 'Next', colors: 'Colors', mgans: 'Answer', big: 'Big', xp: 'Extra', lesson: 'Menu', stimer: 'Timer', ican: 'I can', sayit: 'Echo', regen: 'Buttons', settings: 'Settings', fb: 'Feedback', tour: 'Tour', np: 'No writing' };   // short rail words (the rail is 72 px)
   // the pinned buttons as rail buttons (word under the icon, like Pointer and Pen); aplus.js puts them under Undo / Redo
-  const railPinsHtml = () => pinRail.length ? '<hr><i class="ap-rg" aria-hidden="true">Pinned</i>' + pinRail.map(it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${icon(it.ic)}</button>`).join('') : '';
-  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
+  const railPin = it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${it.svg || icon(it.ic)}</button>`;
+  const railPinList = () => pinRail.map(it => ({ id: it.id, html: railPin(it) }));      // one by one: a teacher can put them in another order (aplus.js Arrange)
+  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${it.svg || icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
   function build() {
     if (!bar) {
       bar = document.createElement('div'); bar.id = 'sbar'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Lesson toolbar');
@@ -180,7 +198,8 @@
     // the one-top-bar layout (ly44): pinned buttons go on the pen rail at the left (aplus.js asks railPins()), which always
     // shows; the bottom bar folds away behind "Buttons" in the PDF view, so pins put there looked like they did nothing (Tim 22 Dec)
     const toRail = !!(ly && window.AwsajAplus && window.AwsajAplus.railRender);
-    pinRail = toRail ? pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())) : [];
+    const ONRAIL = ['point', 'hl', 'undo'];         // the rail has these itself: a pin would show the same button twice
+    pinRail = toRail ? pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP()) && !ONRAIL.includes(it.id)) : [];
     if (!toRail) pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
     if (window.AwsajAplus && window.AwsajAplus.railRender) setTimeout(() => window.AwsajAplus.railRender(), 0);
     const rail = document.getElementById('apPen');
@@ -195,12 +214,12 @@
       m += `<div class="sb-g"><div class="sb-gh">${g}</div><div class="sb-gl">`;
       its.forEach(it => {
         m += `<div class="sb-mi" data-mi="${it.id}"><button type="button" class="sb-mb" role="menuitem" data-sb="${it.id}" title="${esc(it.title || it.label)}">${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>` +
-          `<button type="button" class="sb-pin${pins.includes(it.id) ? ' on' : ''}" data-pin="${it.id}" aria-pressed="${pins.includes(it.id)}" title="${pins.includes(it.id) ? 'Take it off the toolbar' : 'Put it on the toolbar'}" aria-label="${pins.includes(it.id) ? 'Unpin' : 'Pin'} ${esc(it.label)}">${icon('pin')}</button></div>`;
+          (toRail && ONRAIL.includes(it.id) ? '' : `<button type="button" class="sb-pin${pins.includes(it.id) ? ' on' : ''}" data-pin="${it.id}" aria-pressed="${pins.includes(it.id)}" title="${pins.includes(it.id) ? 'Take it off the toolbar' : 'Put it on the toolbar'}" aria-label="${pins.includes(it.id) ? 'Unpin' : 'Pin'} ${esc(it.label)}">${icon('pin')}</button>`) + '</div>';
         if (it.special === 'colors') m += '<div class="sb-colors" id="sbColors"></div>';
       });
       m += '</div></div>';
     });
-    m += `<div class="sb-foot"><span>${icon('pin')} Pin a button to keep it on the toolbar.</span><button type="button" class="sb-reset" id="sbReset">${icon('rotate-ccw')}<span>Reset toolbar</span></button></div>`;
+    m += `<div class="sb-foot"><span>${icon('pin')} Pin a button to keep it on the toolbar.</span>${window.AwsajAplus && window.AwsajAplus.arrange ? `<button type="button" class="sb-reset" id="sbArr">${icon('grip')}<span>Arrange the pen bar</span></button>` : ''}<button type="button" class="sb-reset" id="sbReset">${icon('rotate-ccw')}<span>Reset toolbar</span></button></div>`;
     menu.innerHTML = m;
     if (window.AwsajLooks) window.AwsajLooks.menu(menu);      // the Look block at the top of More (looks.js)
     fillColors(); sync(); fitBar();
@@ -243,6 +262,7 @@
   function onMenu(e) {
     const pin = e.target.closest('[data-pin]'); if (pin) { e.stopPropagation(); return togglePin(pin.dataset.pin); }
     if (e.target.closest('#sbReset')) return resetPins();
+    if (e.target.closest('#sbArr')) { openMenu(false); window.AwsajAplus.arrange(true); return; }
     const sw = e.target.closest('[data-sw]'); if (sw) { press(document.querySelectorAll('#bar .sw')[+sw.dataset.sw]); const t = P().setTool; if (t && !/pen|hl/.test(P().tool ? P().tool() : '')) press(inkSel('pen')()); fillColors(); later(); return; }
     const sz = e.target.closest('[data-sz]'); if (sz) { press(document.querySelectorAll('#bar .sz')[+sz.dataset.sz]); fillColors(); return; }
     const b = e.target.closest('[data-sb]'); if (!b || b.disabled) return;
@@ -301,6 +321,7 @@
     // a button this layout does not have at all (A+ only: Lesson menu, Tidy) is left out of the menu
     if (!onBar) { const mi = b.closest('.sb-mi'); if (mi) mi.hidden = !it.special && !it.avail && !el; }
     if (onBar && !ok && b.classList.contains('pinned')) b.hidden = true; else b.hidden = false;
+    if (it.gone) { const was = b.dataset.gone; b.hidden = !ok; b.dataset.gone = ok ? '' : '1'; if (was !== b.dataset.gone) fitBar(); }   // Key: only in the PDF view
     b.classList.toggle('on', ok && active(it));
     b.setAttribute('aria-pressed', String(ok && active(it)));
     if (it.tip) { const t = it.tip(); if (b.title !== t) { b.title = t; b.setAttribute('aria-label', t); } }
@@ -341,6 +362,6 @@
     const dk = $('#apdeck'); if (dk) new MutationObserver(later).observe(dk, { attributes: true, attributeFilter: ['class'] });
     setTimeout(fillColors, 1500);
   })();
-  Object.assign(B, { railPins: railPinsHtml });
+  Object.assign(B, { railPinList });
   Object.assign(B, { el: id => { const it = byId(id); return it && it.el ? it.el() : null; }, items: () => all().map(i => i.id), pins: () => pins.slice(), open: openMenu, isOpen: () => !!(menu && !menu.hidden), rebuild: () => build(), sync: () => sync(), reset: resetPins, pin: togglePin });
 })();

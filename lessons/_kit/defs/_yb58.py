@@ -119,7 +119,7 @@ def at_point(dirs, labels, R=170, right=(), fs=48, r=40):
                 marks.append((O, ray(mid - 60, R), ray(mid + 60, R), labels[i], "none"))
             continue
         # picture fixes (G5): each angle has its own arc (a small gap at each ray, so the arcs do not join into one
-        # loop round the point) and its label sits just outside its own arc, not far from the point
+        # loop around the point) and its label sits just outside its own arc, not far from the point
         rr = r + 8
         hw = len(str(labels[i] or "")) * fs * 0.3
         g = 0 if i in right else 9

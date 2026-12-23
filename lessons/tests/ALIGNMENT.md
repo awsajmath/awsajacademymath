@@ -673,7 +673,7 @@ Pre Part 1: none (PK4: no grade below).
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Build numbers beyond 10 (10 -13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Build numbers beyond 10 (10-13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Continue patterns beyond 10 (10-13) | `PK_Continue_patterns_beyond_10_10_13` | W27 | K.CC.A.2, K.CC.B.4 | 2 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Build numbers beyond 10 (14-20) | `PK_Build_numbers_beyond_10_14_20` | W27 | K.CC.B.5, K.NBT.A.1 | 3 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Continue patterns beyond 10 (14-20) | `PK_Continue_patterns_beyond_10_14_20` | W28 | K.CC.A.2, K.CC.B.4 | 4 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
@@ -684,7 +684,7 @@ Pre Part 1: none (PK4: no grade below).
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Build numbers beyond 10 (10 -13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Build numbers beyond 10 (10-13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Continue patterns beyond 10 (10-13) | `PK_Continue_patterns_beyond_10_10_13` | W27 | K.CC.A.2, K.CC.B.4 | 2 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Build numbers beyond 10 (14-20) | `PK_Build_numbers_beyond_10_14_20` | W27 | K.CC.B.5, K.NBT.A.1 | 3 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Continue patterns beyond 10 (14-20) | `PK_Continue_patterns_beyond_10_14_20` | W28 | K.CC.A.2, K.CC.B.4 | 4 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
@@ -695,7 +695,7 @@ Pre Part 1: none (PK4: no grade below).
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Build numbers beyond 10 (10 -13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Build numbers beyond 10 (10-13) | `PK_Build_numbers_beyond_10_10_13` | W27 | K.CC.B.5, K.NBT.A.1 | 1 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Continue patterns beyond 10 (10-13) | `PK_Continue_patterns_beyond_10_10_13` | W27 | K.CC.A.2, K.CC.B.4 | 2 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Build numbers beyond 10 (14-20) | `PK_Build_numbers_beyond_10_14_20` | W27 | K.CC.B.5, K.NBT.A.1 | 3 (K.CC.B.5, K.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Continue patterns beyond 10 (14-20) | `PK_Continue_patterns_beyond_10_14_20` | W28 | K.CC.A.2, K.CC.B.4 | 4 (K.CC.A.2, K.CC.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |

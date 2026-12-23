@@ -158,7 +158,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: pattern, repeat and
                        point="A pattern has a part that repeats in the same order. Find it first, then say what comes next.",
                        ell="Pre-teach 3 words. Chant the repeating part and clap on each shape.",
                        student="“The next shape is a ___ because the pattern goes ___, ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Build the pattern with real tiles. Put a hoop or a loop of string round the repeating part.")
+                       tier2="Build the pattern with real tiles. Put a hoop or a loop of string around the repeating part.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find the repeating part of square, circle.", steps=["Name each shape.", "Loop square, circle: it repeats.", "Say the pattern: square, circle, square, circle.", "Draw the next shape: a circle."],
         tools=[PM("AB")], point="The repeating part is square, circle; after a square comes a circle.", say="“What is the repeating part? Show me.”",
@@ -233,13 +233,13 @@ _PM = lambda p, items="shapes", **k: dict({"k": "patternmaker", "pattern": p, "i
 def _pat(unit, nxt, tools, say=None, real="card shapes"):
     """a repeating pattern: build it, say it, ring the repeating part, find what comes next."""
     return S([f"Lay out the pattern with {real}.", f"Say it aloud: {unit}, {unit} ...", f"Ring the part that repeats. The next one is a {nxt}."],
-             ["Draw the pattern as simple shapes.", f"Draw a loop round each “{unit}”.", f"Draw the next: a {nxt}."],
+             ["Draw the pattern as simple shapes.", f"Draw a loop around each “{unit}”.", f"Draw the next: a {nxt}."],
              say or f"“The pattern goes {unit}. Next is a {nxt}.”", tools)
 
 
 add_support(L, {
     "prereq": [
-        S(["Hold a flat card triangle and a solid pyramid.", "The flat one lies flat on the table: 2D."], ["Trace round the flat shape.", "A 2D shape is flat, like a drawing."],
+        S(["Hold a flat card triangle and a solid pyramid.", "The flat one lies flat on the table: 2D."], ["Trace around the flat shape.", "A 2D shape is flat, like a drawing."],
           "“2D shapes are flat.”", [SH2("triangle"), SH3("square pyramid")]),
         S(["Hold a cylinder, a cone and a pyramid.", "Feel for 1 point and 1 circle face: the cone."], ["Draw a circle at the bottom and a point at the top.", "Find the one that matches."],
           "“A cone has 1 point and a round face.”", [SH3(["cylinder", "cone", "square pyramid"])]),

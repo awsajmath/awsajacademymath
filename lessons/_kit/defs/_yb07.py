@@ -97,7 +97,7 @@ def pw(whole, parts, r=34, fs=24):
 # ---------------------------------------------------------------- odd and even
 def pairs(n, r=15, gap=8, color=BLUE, left_color=RED, per_row=None, ring=True):
     """n counters in pairs (2 in a column), left to right; a lone counter at the end is red and has no partner.
-    ring=True draws a loop round each pair."""
+    ring=True draws a loop around each pair."""
     k = n // 2
     cw = 2 * r + gap + 10
     body = ""

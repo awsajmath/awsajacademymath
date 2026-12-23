@@ -293,7 +293,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find 1 more than 19.", steps=["Say 19.", "Say the next number.", "Write 20."], point="1 more is the next number: 19 and 1 more make 2 full tens: 20.",
         ell="Frame: “1 more than 19 is 20.”", tier2="Count along a number track from 15.", watch="Writing 110 or 10. Response: “Say it: nineteen, twenty.”",
         tools=[{"k": "numbertrack", "from": 16, "to": 21, "marker": 19}],
-        support=dict(concrete=["Show 1 full ten frame and 9 counters: 19.", "Add 1 counter.", "Now 2 full frames: 20."], visual=["Ring 19 on a track.", "Hop 1 box right: 20."],
+        support=dict(concrete=["Show 1 full ten frame and 9 counters: 19.", "Add 1 counter.", "Now 2 full frames: 20."], visual=["Ring 19 on a track.", "Jump 1 box right: 20."],
                      say="“19 and 1 more make 2 tens: 20.”", tools=[{"k": "tenframe", "count": 10, "count2": 9, "frames": 2}, {"k": "numbertrack", "from": 16, "to": 21, "marker": 19}])),
 ]
 

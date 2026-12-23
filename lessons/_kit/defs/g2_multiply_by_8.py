@@ -154,7 +154,7 @@ attach(L, {
         N("In this problem spiders have 8 legs each.", "★★ 3 groups of 8: 24 legs.", ["1. 3 spiders: 3 groups.", "2. 8 legs each.", "3. 3 × 8 = 24."],
           "Frame: “3 spiders have 24 legs.”", "Draw 3 circles with 8 lines.", "Writing 11. Response: “3 groups of 8.”", tell="“Find the groups and the size.”", tools=[EG(3)]),
         N("In this problem we choose the same multiplication.", "★★ 8 × 7 is the same as 7 × 8 (any order). An assessment format: circle 1 answer.",
-          ["1. Read a, b and c.", "2. Turn the array round: 7 × 8 = 8 × 7.", "3. Circle b."], "Read the 3 choices aloud.", "Array of 7 rows of 8; turn it.",
+          ["1. Read a, b and c.", "2. Turn the array around: 7 × 8 = 8 × 7.", "3. Circle b."], "Read the 3 choices aloud.", "Array of 7 rows of 8; turn it.",
           "Circling a. Response: “+ is not ×.”", tell="“Only 1 is the same.”", tools=[AR(7, 8)]),
         N("In this problem we check 3 number sentences.", "★★★ True, true, false: 6 × 8 = 48.", ["1. Find each answer.", "2. Compare.", "3. Circle True or False."],
           "Teach True = right, False = not right.", "Multiplication chart.", "Calling 6 × 8 = 42 true. Response: “Double 6 × 4 = 24.”",

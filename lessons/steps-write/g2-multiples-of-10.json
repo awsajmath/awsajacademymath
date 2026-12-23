@@ -196,13 +196,13 @@
  "warm-3": {
   "goal": "We find: half past 7 in digits.",
   "steps": [
-   "Half past: the long hand has gone half way round from 12.",
+   "Half past: the long hand has gone half way around from 12.",
    "Count in 5s from 12 to 6: 5, 10, 15, 20, 25. Then 1 more 5.",
    "So half past is 30 minutes. Half past 7 is 7:30."
   ],
-  "why": "Half way round is 30 minutes, so half past 7 is 30 minutes past 7.",
+  "why": "Half way around is 30 minutes, so half past 7 is 30 minutes past 7.",
   "say": [
-   "Half past is half way round.",
+   "Half past is half way around.",
    "That is 30 minutes.",
    "Half past 7 is 7:30."
   ],

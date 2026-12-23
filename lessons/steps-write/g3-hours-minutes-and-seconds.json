@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: how many minutes are in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
+   "The long hand goes around once in 1 hour.",
    "Count in 5s round the clock: 5, 10, 15 ... 60.",
    "So there are 60 minutes in 1 hour."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -116,12 +116,12 @@
  "wedo-3": {
   "goal": "We decide: is 1 minute 100 seconds?",
   "steps": [
-   "The second hand goes round once in 1 minute.",
+   "The second hand goes around once in 1 minute.",
    "Count in 5s round the clock: 5, 10 ... 60.",
    "60 is not 100. Time does not count in 100s.",
    "So circle False. 1 minute = 60 seconds."
   ],
-  "why": "Once round the clock is 60 seconds, not 100.",
+  "why": "Once around the clock is 60 seconds, not 100.",
   "say": [
    "Time is not in 100s.",
    "1 minute is 60 seconds.",

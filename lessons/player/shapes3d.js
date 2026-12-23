@@ -5,8 +5,9 @@
      AwsajShapes.find(text)     the shape a problem names ("triangular prism", "cube", "hexagon"), or null
      AwsajShapes.parts(name)    the drawn parts: {edges, faces, vertices (3D) | sides, corners (2D)}, each a list of
                                 {d (SVG path), area, hidden, label, at [x, y]}, plus the outline and the view size
-     AwsajShapes.model(src)     the Steps model for "How many edges / faces / vertices / sides / corners": one part lit per
-                                Next with a running count, hidden parts (dashed) counted last, the total in the answer box and
+     AwsajShapes.model(src)     the Steps model for "How many edges / faces / vertices / sides / corners": a solid's parts
+                                lit group by group (top 4 + bottom 4 + sides 4), a 2D or round shape's one per Next, hidden parts
+                                (dashed) counted last in their group, the total in the answer box and
                                 a Why that fits the shape ("a triangular prism has 3 + 3 + 3 = 9 edges"); null when the problem
                                 is not a single count of one named shape, or when the count does not match the answer key
      AwsajShapes.draw(m, st, H) the SVG for step st.k (H: the Steps colors C and the tag() helper)
@@ -41,7 +42,7 @@
   const LIB = {
     'cube': { dim: 3, words: ['cube', 'cubes'], build: () => box(1.2, 1.2, 1.2), n: 4, kind: 'prism', base: 'square' },
     'cuboid': { dim: 3, words: ['cuboid', 'cuboids', 'rectangular prism', 'rectangular prisms', 'rectangular box'], build: () => box(1.9, 1, 1), n: 4, kind: 'prism', base: 'rectangle' },
-    'triangular prism': { dim: 3, words: ['triangular prism', 'triangular prisms'], build: () => prism(3, [[-0.65, 0], [0.65, 0], [0, 1.05]], 2, true), n: 3, kind: 'prism', base: 'triangle' },
+    'triangular prism': { dim: 3, words: ['triangular prism', 'triangular prisms'], build: () => prism(3, [[-0.65, 0], [0.65, 0], [0, 1.05]], 2, true), n: 3, kind: 'prism', base: 'triangle', lying: true },
     'pentagonal prism': { dim: 3, words: ['pentagonal prism', 'pentagonal prisms'], build: () => prism(5, ngon(5, 0.75, 90), 1.3), n: 5, kind: 'prism', base: 'pentagon' },
     'hexagonal prism': { dim: 3, words: ['hexagonal prism', 'hexagonal prisms'], build: () => prism(6, ngon(6, 0.75, 90), 1.3), n: 6, kind: 'prism', base: 'hexagon' },
     'square pyramid': { dim: 3, words: ['square pyramid', 'square-based pyramid', 'square based pyramid', 'square pyramids'], build: () => pyramid(4, ngon(4, 0.95, 45), 1.4), n: 4, kind: 'pyramid', base: 'square' },
@@ -128,7 +129,7 @@
     const E = edges.map(e => { const hidden = e.faces.every(fi => !faces[fi].front), A = S[e.a], B = S[e.b];
       return { d: `M${f1(A[0])},${f1(A[1])} L${f1(B[0])},${f1(B[1])}`, hidden, label: g.grp(e.a, e.b), at: away(mean([A, B]), mid, 34), a: e.a, b: e.b }; });
     const F = faces.map(f => { const pts = f.v.map(i => S[i]); return { d: pathOf(pts), area: true, hidden: !f.front, label: f.name, at: mean(pts), v: f.v }; });
-    const V = S.map((p, i) => ({ d: `M${f1(p[0])},${f1(p[1])} m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0`, dot: true, hidden: faces.every(f => !f.v.includes(i) || !f.front), label: '', at: away(p, mid, 36), p }));
+    const V = S.map((p, i) => ({ d: `M${f1(p[0])},${f1(p[1])} m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0`, dot: true, hidden: faces.every(f => !f.v.includes(i) || !f.front), label: '', at: away(p, mid, 36), p, i }));
     // count order: the ring we can see first, then the next; hidden ones last (Tim: dashed, counted last)
     const order = L => L.map((x, i) => [x, i]).sort((u, w) => (u[0].hidden - w[0].hidden) || (rank(u[0].label) - rank(w[0].label)) || (u[1] - w[1])).map(u => u[0]);
     const rank = l => ['top', 'end', 'side', 'rectangle', 'long', 'base', 'triangle', 'slant', 'bottom', ''].indexOf(l);
@@ -233,7 +234,7 @@
       if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices on each ${s.base} end: ${n} + ${n} = ${N} vertices.`;
     }
     if (s.kind === 'pyramid') {
-      if (what === 'edges') return `Each edge is where 2 faces meet; ${a} ${nm} has ${n} edges round the ${s.base} base and ${n} up to the top: ${n} + ${n} = ${N} edges.`;
+      if (what === 'edges') return `Each edge is where 2 faces meet; ${a} ${nm} has ${n} edges around the ${s.base} base and ${n} up to the top: ${n} + ${n} = ${N} edges.`;
       if (what === 'faces') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has 1 ${s.base} base and ${n} triangles: 1 + ${n} = ${N} faces.`;
       if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices round the base and 1 at the top: ${n} + 1 = ${N} vertices.`;
     }
@@ -247,10 +248,26 @@
     }
     if (s.dim === 2) {
       if (s.round) return s.name === 'circle' ? `A circle has 1 curved side and no corners: there is nowhere 2 sides meet.` : `A semicircle has 1 curved side and 1 straight side; they meet at 2 corners.`;
-      if (what === 'sides') return `Each side is a straight line from one corner to the next; going round the ${nm} once we pass ${N} sides.`;
-      return `Each ${what === 'vertices' ? 'vertex' : 'corner'} is where 2 sides meet; going round the ${nm} once we pass ${N} ${what}.`;
+      if (what === 'sides') return `Each side is a straight line from one corner to the next; going around the ${nm} once we pass ${N} sides.`;
+      return `Each ${what === 'vertices' ? 'vertex' : 'corner'} is where 2 sides meet; going around the ${nm} once we pass ${N} ${what}.`;
     }
     return '';
+  }
+
+  /* a solid's parts in the groups we count them in (Tim, 23 Dec: the same groups as See it and the sum we say: 4 + 4 + 4):
+     [{t: what to count, L: the parts, the hidden ones last}], or null (round and 2D shapes: one by one) */
+  function groupsOf(s, what, list, faces) {
+    if (s.dim !== 3 || !(s.kind === 'prism' || s.kind === 'pyramid') || !['edges', 'faces', 'vertices'].includes(what)) return null;
+    const n = s.n, idx = x => what === 'edges' ? [x.a, x.b] : what === 'faces' ? x.v : [x.i];
+    // a box lies on one of its sides, so its two ends are not its top and bottom: go by the faces with these names
+    const named = l => (faces || []).find(f => f.label === l && f.v), T = named('top'), Bm = named('bottom'), byName = s.kind === 'prism' && !s.lying && T && Bm;
+    const at = x => { const v = idx(x); return byName ? (v.every(i => Bm.v.includes(i)) ? 0 : v.every(i => T.v.includes(i)) ? 1 : 2) : v.every(i => i < n) ? 0 : v.every(i => i >= n) ? 1 : 2; }, G = [0, 1, 2].map(k => list.filter(x => at(x) === k)), W = { edges: 'edges', faces: 'faces', vertices: 'vertices' }[what];
+    let out;
+    if (s.kind === 'pyramid') out = what === 'faces' ? [['Count the face on the bottom', G[0]], ['Count the faces that go up to the top', G[2]]] : what === 'edges' ? [['Count the edges around the bottom', G[0]], ['Count the edges that go up to the top', G[2]]] : [['Count the vertices around the bottom', G[0]], ['Count the vertex at the top', G[1]]];
+    else if (s.lying) { const front = list.some(x => x.v) ? 0 : (G[0].filter(x => x.hidden).length <= G[1].filter(x => x.hidden).length ? 0 : 1), a = G[front], b = G[1 - front];
+      out = what === 'faces' ? [['Count the 2 triangle faces at the ends', G[0].concat(G[1])], ['Count the faces around the sides', G[2]]] : [[`Count the ${W} of the front triangle`, a], [`Count the ${W} of the back triangle`, b]].concat(what === 'edges' ? [['Count the edges that join the 2 triangles', G[2]]] : []); }
+    else out = what === 'faces' ? [['Count the top and the bottom', G[1].concat(G[0])], ['Count the faces around the sides', G[2]]] : [[`Count the ${W} ${what === 'edges' ? 'around' : 'on'} the top`, G[1]], [`Count the ${W} ${what === 'edges' ? 'around' : 'on'} the bottom`, G[0]]].concat(what === 'edges' ? [['Count the edges that go up the sides', G[2]]] : []);
+    return out.every(g => g[1].length) && out.reduce((t, g) => t + g[1].length, 0) === list.length ? out.map(([t, L]) => ({ t, L })) : null;
   }
 
   // the Steps model; src: {prompt, answer, keys, steps}. One part per answer box: one shape and several things to count
@@ -286,6 +303,7 @@
       if (s.kind === 'round' && W === 'faces' && K !== list.length) { const flat = list.filter(x => !x.curved); if (flat.length === K) list = flat; }
       if (list.length !== K) return null;
       const wt = s.dim === 2 && Wd === 'vertices' ? 'A vertex is a corner, where 2 sides meet.' : WHAT[Wd];
+      const grp = groupsOf(s, W, list, pr.faces); if (grp) list = grp.flatMap(g => g.L);
       const one = SING[Wd], a = /^[aeiou]/.test(nm) ? 'an' : 'a', anyHidden = list.some(x => x.hidden), sg = j;
       segs.push({ nm, W, K, list, pr, why: whyFor(s, Wd, K, pr[W] || list, nm) });
       const intro = pairs.length > 1 && j > 0 && pairs[j - 1][0] === key ? `Now the ${Wd}. ${wt}` : `${wt} We count each ${one} of the ${nm} once.`;
@@ -293,9 +311,17 @@
       views.push({ sg, n: 0 });
       if (!K) { const wh0 = pairs.findIndex(p => p[0] === key) === j ? (WORDHELP[key] || '') : '';
         script.push({ text: `Look for ${one === 'vertex' ? 'vertices' : one + 's'}. There are none: 0.${wh0 ? ' Word help: ' + wh0 : ''}`, say: `We look for ${Wd}. The ${nm} has none. So it has 0 ${Wd}.`, fill: [j], lit: [0] }); views.push({ sg, n: 0, final: true }); continue; }
+      const wh = pairs.findIndex(p => p[0] === key) === j ? (WORDHELP[key] || '') : '';
+      if (grp) {
+        let at = 0; const ks = grp.map(g => g.L.length), sum = ks.join(' + ');
+        segs[segs.length - 1].num = grp.flatMap(g => g.L.map((_, i) => i + 1));
+        grp.forEach((g, i) => { const k = ks[i], from = at; at += k; script.push({ text: `${g.t}: ${k}.`, say: `${g.t}. ${k}.${g.L.some(x => x.hidden) ? ' Some are at the back. They are dashed.' : ''}`, lit: [k] }); views.push({ sg, n: at, from, run: ks.slice(0, i + 1).join(' + ') }); });
+        script.push({ text: `Add the ${ks.length} numbers: ${sum}.`, say: `Now we add: ${sum}.`, lit: ks }); views.push({ sg, n: K, from: K, run: `${sum} = ?` });
+        script.push({ text: `So ${sum} = ${K}. ${a[0].toUpperCase() + a.slice(1)} ${nm} has ${K} ${Wd}.${wh ? ' Word help: ' + wh : ''}`, say: `${sum} = ${K}. The ${nm} has ${K} ${Wd}.${wh ? ' ' + wh : ''}`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true, run: `${sum} = ${K}` });
+        continue;
+      }
       list.forEach((x, i) => { const first = i > 0 && x.hidden && !list[i - 1].hidden, lab = x.label ? ` (${x.label})` : '';
         script.push({ text: first ? `Now the hidden ${Wd} (dashed, at the back): ${i + 1}${lab}.` : `${i + 1}${lab}.`, say: first ? `Now the ${Wd} we cannot see. They are dashed. ${i + 1}.` : `${i + 1}.`, lit: [i + 1] }); views.push({ sg, n: i + 1 }); });
-      const wh = pairs.findIndex(p => p[0] === key) === j ? (WORDHELP[key] || '') : '';
       script.push({ text: `The ${nm} has ${K} ${K === 1 ? one : Wd}.${wh ? ' Word help: ' + wh : ''}`, say: `We counted ${K}. The ${nm} has ${K} ${K === 1 ? one : Wd}.${wh ? ' ' + wh : ''}`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true });
     }
     const L = segs[segs.length - 1];
@@ -316,14 +342,17 @@
     lines.filter(l => !l.hidden).forEach(l => { g += `<path d="${l.d}" fill="none" stroke="#222" stroke-width="${l.thin ? 3 : 7}" stroke-linejoin="round" stroke-linecap="round"/>`; });
     // counted parts: done in green-gray with their number, the one counted now in gold
     let tags = '';
-    L.forEach((x, i) => { if (i >= n) return; const now = i === n - 1 && !v.final, col = v.final ? C.res : now ? C.now : '#3C8D40';
+    L.forEach((x, i) => { if (i >= n) return; const now = (v.from != null ? i >= v.from : i === n - 1) && !v.final, col = v.final ? C.res : now ? C.now : '#3C8D40';
       const dash = x.hidden ? ' stroke-dasharray="16 10"' : '';
       if (x.area) g += `<path d="${x.d}" fill="${now ? C.nowFill : '#BFE3C0'}" fill-opacity="${x.hidden ? 0.45 : 0.9}" stroke="${col}" stroke-width="${now ? 9 : 6}"${dash} stroke-linejoin="round"${now ? ' class="ps-now"' : ''}/>`;
       else if (x.dot) g += `<path d="${x.d}" fill="${col}" stroke="#fff" stroke-width="3"${now ? ' class="ps-now"' : ''}/>` + (now ? `<circle cx="${f1(x.p ? x.p[0] : x.at[0])}" cy="${f1(x.p ? x.p[1] : x.at[1])}" r="26" fill="none" stroke="${C.now}" stroke-width="6"/>` : '');
       else { g += `<path d="${x.d}" fill="none" stroke="${col}" stroke-width="${now ? 15 : 11}"${dash} stroke-linecap="round"${now ? ' class="ps-now"' : ''}/>`;
         if (x.dashBack && !now) g += `<path d="${x.dashBack}" fill="none" stroke="${col}" stroke-width="9" stroke-dasharray="14 11"/>`; }
-      tags += tag(x.at[0], x.at[1] + 12, String(i + 1), v.final ? 'res' : now ? 'now' : 'done', 34); });
-    // the running count, big, beside the shape
+      tags += tag(x.at[0], x.at[1] + 12, String(sg.num ? sg.num[i] : i + 1), v.final ? 'res' : now ? 'now' : 'done', 34); });
+    // counted in groups: the sum so far, big, under the shape
+    if (v.run != null || sg.num) { const w = Math.max(pr.W, 700), x0 = (pr.W - w) / 2, r = v.run || '';
+      return `<svg class="ps-svg ps-shape" viewBox="${x0} 0 ${w} ${pr.H + 120}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${sg.nm}: count the ${sg.W}" font-family="Lexend, Andika, sans-serif">${g}${tags}<text class="ps-run" x="${pr.W / 2}" y="${pr.H + 90}" text-anchor="middle" font-size="84" font-weight="700" fill="${v.final ? C.res : C.given}">${r}</text></svg>`; }
+    // one by one: the running count, big, beside the shape
     const run = `<text class="ps-run" x="${pr.W + 30}" y="${pr.H / 2 + 50}" font-size="140" font-weight="700" fill="${C.given}">= ${n}</text>`;
     const Wt = pr.W + 60 + (String(n).length + 2) * 84;
     return `<svg class="ps-svg ps-shape" viewBox="0 0 ${Wt} ${pr.H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${sg.nm}: count the ${sg.W}" font-family="Lexend, Andika, sans-serif">${g}${tags}${run}</svg>`;

@@ -2,7 +2,7 @@
 Sources: WRM Reception Summer Block 5 (Visualise, build and map) Step 5: the teaching slides (a small-world scene with a
 giraffe, a log, a tree, a bird and a rhino; children sit on different sides: "The giraffe is behind the log." / "The giraffe
 is in front of the log."; "I can't see the bird."), the step page (notes and guidance, key questions, sentence stems,
-adult-led activities: move round a small-world scene; photos from high up and low down; look at a castle from different
+adult-led activities: move around a small-world scene; photos from high up and low down; look at a castle from different
 sides; story characters in a small-world scene) and its Guide D teaching guide. All pictures are redrawn."""
 import svg
 from lessons import _gd
@@ -121,7 +121,7 @@ L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · 
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The same scene looks different from different places. Children say what they see: “I can see ___. If I move, now I can see ___.”</p>
-<div class="dnm"><b>Do not miss:</b> two children on opposite sides can both be right. Move round the scene, then say what you see.</div>
+<div class="dnm"><b>Do not miss:</b> two children on opposite sides can both be right. Move around the scene, then say what you see.</div>
 <h4>Key model</h4><p>A small-world scene on a mat (a log, a tree, a giraffe, a camel, a bird) with children sitting on two sides.</p>
 <h4>Avoid</h4><p>Left and right, and maps. Keep it to in front of, behind, next to, and “I can / can't see”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number, sorting, height, sharing.</p>""",
@@ -141,7 +141,7 @@ L["guide"] = {
 <h4>Show call</h4><p>Sit two children on opposite sides. “Where is the giraffe?” Draw out that both are right.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see ___. If I move, now I can see ___.” “The ___ is in front of / behind the ___.”</p><h4>Support</h4><p>Real toys and a log on the table: look, then circle.</p>
-<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 5 slides and adult-led ideas (move round a small-world scene; photos from high up and low down; look at a castle from different sides). Materials: small-world mat, log, toy animals, a box, a cup, a ball.</p>""",
+<h4>Resources</h4><p>WRM Reception Summer Block 5 Step 5 slides and adult-led ideas (move around a small-world scene; photos from high up and low down; look at a castle from different sides). Materials: small-world mat, log, toy animals, a box, a cup, a ball.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -169,7 +169,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we look at the giraffe from 2 sides.",
         steps=["Sit on Ali's side. Say: “The giraffe is in front of the log.”", "Move to Sara's side.", "Say: “The giraffe is behind the log.”", "Say: “Both are right.”"],
         tools=[{"k": "position", "obj": "teddy", "hide": True}], point="The scene does not change; we move. From the other side, things look different.", say="“If I move, what can I see now?”",
-        student="“The giraffe is behind the log.”", ell="Gesture: hand in front of a fist, then behind it.", tier2="Children walk round the real scene.",
+        student="“The giraffe is behind the log.”", ell="Gesture: hand in front of a fist, then behind it.", tier2="Children walk around the real scene.",
         watch="Saying Sara is wrong. Response: “Come and sit where Sara sits. What can you see?”"),
     _gd(intro="In this problem we find the bird. Can Sara see it?",
         steps=["Sit on Ali's side: “The bird is next to the tree.”", "Move to Sara's side.", "Say: “I can't see the bird.”"],
@@ -204,7 +204,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the picture where we can see the ball.",
         steps=["Look at the first picture: can you see the ball?", "Look at the second picture.", "Circle the picture with the ball."],
         tools=[{"k": "position", "obj": "ball", "hide": True}], point="From one side the box is in the way, so the ball is hidden.", ell="Frame: “I can see the ball here.”",
-        tier2="Hide a real toy ball behind a box and walk round.", tell="“Find the ball.”",
+        tier2="Hide a real toy ball behind a box and walk around.", tell="“Find the ball.”",
         watch="Circling the box only. Response: “Can you see the ball there? No. Look at the other one.”"),
     _gd(intro="In this problem we look from the top. We match each thing to its shape.",
         steps=["Look at the box. From the top it is a square.", "Join the box to the square.", "Look at the ball. From the top it is a circle.", "Join the ball to the circle."],
@@ -214,7 +214,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find what Sara sees from the other side.",
         steps=["Look at Ali's picture: the duck is in front of the log.", "Sara sits on the other side.", "From there, the duck is behind the log.", "Circle that picture."],
         tools=[{"k": "position", "obj": "teddy", "hide": True}], point="★★★ From the other side, in front of and behind swap, because we look from the other way.", ell="Frame: “Sara sees the duck behind the log.”",
-        tier2="Act it out with a real duck and log; walk round.", tell="“The other side looks different.”",
+        tier2="Act it out with a real duck and log; walk around.", tell="“The other side looks different.”",
         watch="Circling the same picture as Ali's. Response: “Walk around. What does Sara see?”", reveals="Visualizes the view from the other side. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -319,7 +319,7 @@ L["warm4_guides"] = [
 
 
 # ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
-# concrete and visual tools. Different positions: topview (planned: walk round the scene, front / back, and look down
+# concrete and visual tools. Different positions: topview (planned: walk around the scene, front / back, and look down
 # from above: "in front of" from one side is "behind" from the other), position (built) and shapes3d for top views.
 from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
 import defs._bestpkb as bt  # noqa: E402

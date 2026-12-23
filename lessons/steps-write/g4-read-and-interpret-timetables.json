@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
+   "The long hand goes around once in 1 hour.",
    "Count in 5s round the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -377,7 +377,7 @@
    "fp": "a5l4qx",
    "make": [
     ["Set a clock to 08:10.", {"k": "gk", "p": [["clk", 8, 10, {"lab": "08:10"}]]}],
-    ["Turn the minute hand all the way round once. What time is it now?", {"k": "gk", "p": [["clk", 8, 10, {"a": [10, 69.9], "lab": "start 08:10"}]]}],
+    ["Turn the minute hand all the way around once. What time is it now?", {"k": "gk", "p": [["clk", 8, 10, {"a": [10, 69.9], "lab": "start 08:10"}]]}],
     ["It is 09:10. That is 1 hour.", {"k": "gk", "p": [["row", ["clk", 8, 10, {"lab": "08:10"}], ["clk", 9, 10, {"lab": "09:10"}]]]}],
     ["Keep turning to 09:16. Count the minutes from 09:10.", {"k": "gk", "p": [["row", ["clk", 9, 10, {"lab": "09:10"}], ["clk", 9, 16, {"a": [10, 16], "lab": "09:16"}]]]}]
    ],
@@ -410,7 +410,7 @@
    "fp": "hz0p6z",
    "make": [
     ["Set a clock to 09:10.", {"k": "gk", "p": [["clk", 9, 10, {"lab": "09:10"}]]}],
-    ["Turn the minute hand all the way round once. What time is it now?", {"k": "gk", "p": [["clk", 9, 10, {"a": [10, 69.9], "lab": "start 09:10"}]]}],
+    ["Turn the minute hand all the way around once. What time is it now?", {"k": "gk", "p": [["clk", 9, 10, {"a": [10, 69.9], "lab": "start 09:10"}]]}],
     ["It is 10:10. That is 1 hour.", {"k": "gk", "p": [["row", ["clk", 9, 10, {"lab": "09:10"}], ["clk", 10, 10, {"lab": "10:10"}]]]}],
     ["Keep turning to 10:31. Count the minutes from 10:10.", {"k": "gk", "p": [["row", ["clk", 10, 10, {"lab": "10:10"}], ["clk", 10, 31, {"a": [10, 31], "lab": "10:31"}]]]}]
    ],

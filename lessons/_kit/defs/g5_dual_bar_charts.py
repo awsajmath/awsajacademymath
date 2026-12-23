@@ -200,7 +200,7 @@ _N2 = NL(0, 16, 2); _N200 = NL(0, 1000, 200)
 _SUP = {
     "prereq": [
         _RD(8, "apples", {"k": "barchart", "cats": ["Apples", "Dates", "Grapes"], "vals": [8, 6, 10], "step": 2, "max": 12}, NL(0, 12, 2)),
-        _S(["Hop a counter along a number line in 2s: 2, 4, 6, 8."], ["Draw the scale. Write 4, 6, then 8."], "“The scale goes up by 2 each line.”", [NL(0, 10, 2)]),
+        _S(["Jump a counter along a number line in 2s: 2, 4, 6, 8."], ["Draw the scale. Write 4, 6, then 8."], "“The scale goes up by 2 each line.”", [NL(0, 10, 2)]),
         _S(["Build towers of 13 and 8 cubes side by side.", "Count the extra cubes on the 13 tower: 5."], ["Number line: count on from 8 to 13: 5."], "“How many more: find the difference.”",
            [NL(0, 15, 1), {"k": "barmodel", "mode": "compare", "bars": [{"label": "13", "value": 13}, {"label": "8", "value": 8}], "diff": "?"}]),
     ],

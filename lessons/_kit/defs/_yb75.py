@@ -7,7 +7,7 @@ Re-exports the yb64 / yb66 note and sheet helpers and adds big, plain pictures:
   mtrack   a number track of multiples with empty boxes (None)
   stracks  stacked number tracks (3s over 6s over 9s), one row each, labeled
   pvt      a place value table (HTh TTh Th H T O) of digits, rows lined up, a highlighted column
-  hop      a number line with labeled hops from a start (count on / back, add or subtract 1s)
+  jump      a number line with labeled jumps from a start (count on / back, add or subtract 1s)
   b10t     base 10 for a 2-digit number with ones added (yellow) or crossed out
 Every picture uses svg._svg."""
 from model_colors import PV as _PV, PV_TINT as _PVT, DEC as _DEC, DEC_TINT as _DECT  # one scheme with the tools
@@ -116,7 +116,7 @@ def pvt(rows, heads=("HTh", "TTh", "Th", "H", "T", "O"), cw=86, rh=64, fs=40, hl
 
 
 def hop(lo, hi, start, size, count, step=1, label_every=None, w=640, fs=28, boxes=(), arrows=()):
-    """a number line lo to hi with `count` hops of `size` (negative = back) from `start`."""
+    """a number line lo to hi with `count` jumps of `size` (negative = back) from `start`."""
     return nline(lo, hi, step, label_every=label_every, w=w, fs=fs, jumps=(start, size, count), boxes=boxes, arrows=arrows)
 
 

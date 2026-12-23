@@ -311,7 +311,7 @@ attach(L, {
                      ["Draw the 4 by 3 rectangle.", "Tally each edge, 2 tallies on each corner square.", "Count the tallies: 14, not 10."],
                      "“The perimeter counts edges. A corner square has 2 edges outside, so we count it twice.”",
                      "Try a 2 by 2 square: 4 squares, but 8 cm around.", [GRID(6, 5)])),
-        N("In this problem we find the perimeter of an L shape.", "6 sides, each counted once: 14 cm.", ["Mark the start.", "Count each side, all the way round.", "Add: 14 cm."],
+        N("In this problem we find the perimeter of an L shape.", "6 sides, each counted once: 14 cm.", ["Mark the start.", "Count each side, all the way around.", "Add: 14 cm."],
           "Frame: “There are ___ sides.”", "Number the sides.", "Counting a side twice. Response: “Mark each side once.”",
           tools=[GRID(5, 6), NLA(14, [(0, 3), (3, 5), (5, 7), (7, 9), (9, 10), (10, 14)])],
           support=SP(["Build the L with 8 square tiles.", "Put a counter on a corner as the start.", "Move it around the edge, counting each 1 cm: 14."],

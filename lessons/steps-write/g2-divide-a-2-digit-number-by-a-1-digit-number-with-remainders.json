@@ -70,7 +70,7 @@
    "Share the 7 ones into 4 rows: 1 one each. 3 ones are left over.",
    "So one row is 1 ten and 1 one, with 3 left over. 47 ÷ 4 = 11 r 3."
   ],
-  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Read one row.",

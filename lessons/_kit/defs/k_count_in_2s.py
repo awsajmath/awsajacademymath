@@ -254,7 +254,7 @@ for p, s in zip(L["youdo"], [
     pairs_card(4, "eye", "eyes"), pairs_card(5, "wheel", "wheels"),
     track_card([2, 4, 6, 8, 10], "6 and 10"), track_card([10, 12, 14, 16, 18], "14 and 18"),
     pairs_card(8, "shoe", "shoes"),
-    _S(["Lay a 0 to 20 number track. Hop a counter 2 boxes at a time from 0.", "Say where it lands: 2, 4, 6, 8 ... 14."],
+    _S(["Lay a 0 to 20 number track. Jump a counter 2 boxes at a time from 0.", "Say where it lands: 2, 4, 6, 8 ... 14."],
        ["On the number line, read the jumps: +2 each time.", "The missing numbers are 8 and 14."], "“Each jump is 2 more, so after 6 comes 8, and after 12 comes 14.”", [NL(0, 20)]),
     track_card([30, 28, 26, 24, 22], "26 and 24", back=True),
     _S(["Lay number cards 11 to 30. Put a cube on 12, 14, then every 2nd card.", "Look at the cubes: 16 has a cube, 15 does not."],

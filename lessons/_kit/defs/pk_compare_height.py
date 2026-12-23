@@ -38,7 +38,7 @@ L = dict(
              a="the pink flower", slide="Circle the short flower."),
     ],
     intro=dict(
-        vocab=[("taller", "reaches up higher"), ("shorter", "does not reach up as high"), ("tallest", "the tallest of all")],
+        vocab=[("taller", "reaches up higher"), ("shorter", "does not reach up as high"), ("tallest", "reaches up highest of all")],
         svg=heights([("tower", 2, GRN), ("tower", 4, BLU), ("tower", 6, YEL)], gap=60),
         rule="Stand them on the same ground. Look at the tops.",
         stem="The ___ is taller than the ___.",
@@ -103,7 +103,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>Two picture boxes, easy then harder. Read each one aloud; children point, then circle. Rotate: shapes, combine 2 groups.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Circle the tall tower.</li><li>Circle the short flower.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say tall and short, go back to Explore height: build a tall tower and a short tower.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>taller</b> = reaches up higher</li><li><b>shorter</b> = does not reach up as high</li><li><b>tallest</b> = the tallest of all</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>taller</b> = reaches up higher</li><li><b>shorter</b> = does not reach up as high</li><li><b>tallest</b> = reaches up highest of all</li></ul>
 <h4>Teacher words</h4><ul><li>“Who is taller? How do you know?”</li><li>“Who is the tallest? Who is the shortest?”</li></ul>
 <h4>Routine</h4><p>Same ground, look at the tops, say “taller than”, then say it the other way: “shorter than”.</p>
 <h4>Resources</h4><p>Multilink cubes, a hardback book, bottles, crates or boxes outside, actual-size animal pictures if you have them.</p>""",

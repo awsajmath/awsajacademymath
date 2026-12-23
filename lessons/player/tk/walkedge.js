@@ -262,7 +262,7 @@
     if (s.unk >= 0) {
       const v = S[s.unk], opp = s.kind === 'rect' ? (s.unk + 2) % 4 : -1, known = S.map((x, i) => i).filter(i => i !== s.unk && i !== opp);
       const rest = T - known.reduce((a, i) => a + S[i], 0);
-      const steps = [{ say: `All the way round is ${B(fmt(T) + u)}.`, run: X => { X.walked = []; X.lit = 'all'; } },
+      const steps = [{ say: `All the way around is ${B(fmt(T) + u)}.`, run: X => { X.walked = []; X.lit = 'all'; } },
         { say: `Take away the sides we know: ${fmt(T)} − ${known.map(i => fmt(S[i])).join(' − ')} = ${B(fmt(rest))}.`, run: X => { X.lit = null; X.walked = known.slice(); } }];
       if (opp >= 0) steps.push({ say: `The 2 sides left share ${fmt(rest)}${u}. Each is ${A(fmt(v) + u)}.` + TK.EQ.end(`Opposite sides are equal: ${fmt(rest)} ÷ 2 = ${fmt(v)}.`, `Take away the ${known.length} sides we know. Share the rest.`),
         run: X => { X.walked = S.map((_, i) => i); X.fin = true; X.seen = {}; } });

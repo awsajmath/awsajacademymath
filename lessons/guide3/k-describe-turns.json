@@ -6,7 +6,7 @@
   {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find which container holds more.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which shape is cut into 2 equal parts?", "look_for": {"right": "5: A · 6: B · 7: up", "mistake": "Circles B for A: the parts are not equal."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Does the arrow point up or down?", "look_for": {"right": "5: A · 6: B · 7: up", "mistake": "Says down for C: looks at the tail, not the tip."}},
-  {"n": 7, "say": "Let's learn 3 words: turn, quarter, half.", "ask": "What does “turn” mean?", "look_for": {"right": "Turn means move round.", "mistake": "Says a full turn is “no turn”."}},
+  {"n": 7, "say": "Let's learn 3 words: turn, quarter, half.", "ask": "What does “turn” mean?", "look_for": {"right": "Turn means move around.", "mistake": "Says a full turn is “no turn”."}},
   {"n": 8, "say": "Look at where the arrow starts and ends.", "ask": "Which turn is it?", "look_for": {"right": "quarter turn", "mistake": "Circles half turn: mixes up quarter and half."}},
   {"n": 9, "say": "Look at where the arrow starts and ends.", "ask": "Which turn is it?", "look_for": {"right": "half turn", "mistake": "Circles quarter turn: mixes up quarter and half."}},
   {"n": 10, "say": "Let's count the quarter turns.", "ask": "Which turn is it?", "look_for": {"right": "three-quarter turn", "mistake": "Circles quarter turn: the end looks like a quarter turn back."}},

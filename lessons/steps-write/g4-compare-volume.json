@@ -200,7 +200,8 @@
    "6 × 2 = 12 cm³."
   ],
   "answer": "1 layer is 6 cubes. The volume is 12 cm³.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true, "t": "2 equal layers"}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["? × 2"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6", "6 × 2 = 12"], "size": 34}]]
  },
  "wedo-3": {
   "goal": "We decide: is Joud right that Badr's shape has the greater volume?",
@@ -266,7 +267,8 @@
    "8 × 2 = 16 cm³."
   ],
   "answer": "1 layer is 8 cubes. The volume is 16 cm³.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [[{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 4"}], [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true, "t": "2 equal layers"}], [{"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["? × 2"], "size": 36}], [{"k": "box", "l": 4, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8", "8 × 2 = 16"], "size": 34}]]
  },
  "youdo-6": {
   "goal": "We find: a volume Tariq's shape could be.",
@@ -335,7 +337,8 @@
    "12 × 2 = 24 cubic inches."
   ],
   "answer": "The volume is 24 cubic inches.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "youdo-7": {
   "goal": "We find: 3 lengths in cm for a box of 24 cm³.",

@@ -231,7 +231,7 @@
   "why": "The colors are different, but each button is round.",
   "say": [
    "Trace around. No corners.",
-   "My rule is: all round."
+   "My rule is: all around."
   ],
   "answer": "My rule is: all the buttons are round.",
   "pic": {
@@ -422,14 +422,14 @@
    "Look below. Which button is round?",
    "So the round button belongs. Circle it."
   ],
-  "why": "The rule is: all round. The color does not matter.",
+  "why": "The rule is: all around. The color does not matter.",
   "say": [
-   "The rule is: all round.",
+   "The rule is: all around.",
    "This button is round."
   ],
   "answer": "The round red button belongs in the set.",
   "pic": {
-   "fp": "6as3f7",
+   "fp": "9bp1of",
    "first": true,
    "see": [],
    "write": [

@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
+   "The long hand goes around once in 1 hour.",
    "Count in 5s round the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -17,13 +17,13 @@
  "pre-2": {
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
-   "The second hand goes round once in 1 minute.",
+   "The second hand goes around once in 1 minute.",
    "Count in 5s round the clock: 5, 10, 15 ... 60.",
    "So 1 minute = 60 seconds."
   ],
-  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
   "say": [
-   "The second hand goes round once.",
+   "The second hand goes around once.",
    "Count in 5s.",
    "1 minute is 60 seconds."
   ],
@@ -87,8 +87,8 @@
    "make": [
     ["Set a timer to 45 seconds. Sit still until it rings.", {"k": "gk", "p": [["dig", "0:45"], ["t", "45 seconds", "n", 26]]}],
     ["Set the timer to 1 minute. Sit still again. Which time was longer?", {"k": "gk", "p": [["row", ["col", ["dig", "0:45"], ["t", "45 seconds", "n", 26]], ["col", ["dig", "1:00"], ["t", "1 minute", "n", 26]]]]}],
-    ["Turn the long hand a quarter of the way round. Count in 5s. How many minutes?", {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour"}]]}],
-    ["A quarter turn is 15 minutes. Now turn the long hand all the way round. This is 1 hour.", {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "1 hour"}]]}],
+    ["Turn the long hand a quarter of the way around. Count in 5s. How many minutes?", {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour"}]]}],
+    ["A quarter turn is 15 minutes. Now turn the long hand all the way around. This is 1 hour.", {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "1 hour"}]]}],
     ["Put the 4 cards on the table. Which one is the shortest?", {"k": "own"}]
    ],
    "see": [
@@ -97,7 +97,7 @@
     ["1 minute is 60 seconds. Look at the bars. Which time is shorter?", [{"k": "own", "marks": [["path", "M124,3 H257 V69 H124 Z", "r"], ["path", "M271.5,3 H431 V69 H271.5 Z", "r"]], "h": 80}, {"k": "bar", "rows": [{"lab": "45 seconds", "parts": [[45, "45", "o"]]}, {"lab": "1 minute", "parts": [[60, "60", "g"]]}]}]],
     ["Now a quarter of an hour. How many minutes does the long hand move?", [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "? minutes"}]]}]],
     ["A quarter of an hour is 15 minutes. That is more than 1 minute.", [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "15 minutes"}]]}]],
-    ["Now 1 hour. The long hand goes all the way round. How many minutes?", [{"k": "own", "marks": [["path", "M3.5,3 H109.5 V69 H3.5 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "? minutes"}]]}]],
+    ["Now 1 hour. The long hand goes all the way around. How many minutes?", [{"k": "own", "marks": [["path", "M3.5,3 H109.5 V69 H3.5 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "? minutes"}]]}]],
     ["So write the 4 times in order. Start with the shortest.", {"k": "tab", "head": ["Card", "Same as"], "rows": [["1 hour", "60 minutes"], ["1 minute", "60 seconds"], ["45 seconds", "45 seconds"], ["quarter of an hour", "15 minutes"]]}]
    ],
    "write": [
@@ -186,7 +186,7 @@
    "30 minutes is 10 and 20. We need 20 more minutes.",
    "So 20 minutes after 3:30 is 3:50. Draw the long hand on 10 and the short hand near 4."
   ],
-  "why": "From 3:20 to 3:50 is 30 minutes. 30 minutes is half way round the clock.",
+  "why": "From 3:20 to 3:50 is 30 minutes. 30 minutes is half way around the clock.",
   "say": [
    "Start at 3:20.",
    "Count on 30 minutes.",

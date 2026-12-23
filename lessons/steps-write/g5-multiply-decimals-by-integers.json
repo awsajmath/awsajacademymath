@@ -444,7 +444,7 @@
   "pic": {
    "fp": "1v3mzcg",
    "see": [
-    ["1 hour: the minute hand goes all the way round. That is 60 minutes.", {"k": "clock", "times": ["1:00", "2:00"], "names": ["start", "1 hour later"]}],
+    ["1 hour: the minute hand goes all the way around. That is 60 minutes.", {"k": "clock", "times": ["1:00", "2:00"], "names": ["start", "1 hour later"]}],
     ["Draw 2 hours. Each hour is 60 minutes.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}],
     ["So add the 2 parts. Write how many minutes.", [{"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]]
    ]

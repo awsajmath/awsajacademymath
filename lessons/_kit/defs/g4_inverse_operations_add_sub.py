@@ -334,7 +334,7 @@ L["warm4_guides"] = [
                      "“5 sixes and 2 sixes make 7 sixes.”", [{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}])),
     _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Sides: 6, 4, 6, 4.", "6 + 4 + 6 + 4 = 20.", "Write 20 cm."],
         point="Perimeter is the distance all the way around: add all 4 sides.", ell="Frame: “The perimeter is 20 cm.”",
-        tier2="Draw it on grid paper and count round the edge.", watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way round.”",
+        tier2="Draw it on grid paper and count around the edge.", watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way around.”",
         tools=[{"k": "grid", "cols": 8, "rows": 6}],
         support=_sup(["Make the rectangle with 2 straws of 6 cm and 2 of 4 cm.", "Lay the straws end to end. Measure: 20 cm."],
                      ["Draw a 6 by 4 rectangle on grid paper. Count the edges round it."], "“Perimeter: all the way around.”",

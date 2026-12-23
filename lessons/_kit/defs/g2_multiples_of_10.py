@@ -335,7 +335,7 @@ L["warm4_guides"] = [
     _G(intro="In this box we write half past 7.", steps=["Half past: the long hand on 6.", "That is 30 minutes.", "Write 7:30."],
        point="Half past means half an hour, 30 minutes, after 7.", ell="Frame: “Half past 7 is 7:___.”", tier2="A real clock.",
        watch="Writing 7:6. Response: “Count the minutes in 5s to the 6.”", tools=[{"k": "clock", "time": "7:30"}],
-       support=_S(["Set a clock to 7 o’clock.", "Turn the long hand half way round, to 6.", "Count in 5s: 30 minutes."], ["Draw a clock. Shade half of it.", "Write 7:30."],
+       support=_S(["Set a clock to 7 o’clock.", "Turn the long hand half way around, to 6.", "Count in 5s: 30 minutes."], ["Draw a clock. Shade half of it.", "Write 7:30."],
                   "“Half an hour is 30 minutes.”", [{"k": "clock", "time": "7:30"}])),
 ]
 

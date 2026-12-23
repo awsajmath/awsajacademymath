@@ -117,9 +117,9 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: convert, larger unit
 
 attach(L, {
     "prereq": [
-        N("In this problem we recall a time fact.", "1 minute is 60 seconds: watch the second hand go once round.", ["Think of the second hand.", "Once round is 60 seconds."],
+        N("In this problem we recall a time fact.", "1 minute is 60 seconds: watch the second hand go once around.", ["Think of the second hand.", "Once around is 60 seconds."],
           "Frame: “1 minute = 60 seconds.”", "Use a clock with a second hand.", "Writing 100. Response: “Time does not use tens.”", tools=[CV("min-s", [1])]),
-        N("In this problem we recall a time fact.", "1 hour is 60 minutes: the minute hand goes once round.", ["Think of the minute hand.", "Once round is 60 minutes."],
+        N("In this problem we recall a time fact.", "1 hour is 60 minutes: the minute hand goes once around.", ["Think of the minute hand.", "Once around is 60 minutes."],
           "Frame: “1 hour = 60 minutes.”", "Use a clock.", "Writing 100. Response: “Count the minutes on the clock.”", tools=[CV("h-min", [1]), CLK("8:00", "9:00")]),
         N("In this problem we recall a time fact.", "1 week is 7 days: say the days of the week.", ["Say the days: Sunday to Saturday.", "Count them: 7."],
           "Frame: “1 week = 7 days.”", "Point to a calendar row.", "Writing 5 (school days). Response: “Count every day.”",
@@ -214,12 +214,12 @@ def _div(total, big_, small, k, pair):
 
 _add_support(L, {
     "prereq": [
-        _S(["Watch the second hand go once round a clock.", "Count in 5s on the numbers: 5, 10 ... 60."], ["Draw a clock face. Write 5, 10, 15 ... 60 around it."], "“Once round is 60 seconds.”", [CLK("8:00"), CV("min-s", [1])]),
-        _S(["Move the minute hand from 8:00 to 9:00.", "Count the minutes in 5s: 60."], ["Draw a time line 8:00 to 9:00 in 5-minute steps."], "“Once round is 60 minutes.”", [CLK("8:00", "9:00")]),
+        _S(["Watch the second hand go once around a clock.", "Count in 5s on the numbers: 5, 10 ... 60."], ["Draw a clock face. Write 5, 10, 15 ... 60 around it."], "“Once around is 60 seconds.”", [CLK("8:00"), CV("min-s", [1])]),
+        _S(["Move the minute hand from 8:00 to 9:00.", "Count the minutes in 5s: 60."], ["Draw a time line 8:00 to 9:00 in 5-minute steps."], "“Once around is 60 minutes.”", [CLK("8:00", "9:00")]),
         _S(["Point to each day on a calendar row.", "Count: 7."], ["Draw a week strip with 7 boxes, one for each day."], "“1 week is 7 days.”", [{"k": "calendar", "month": "November"}, CV("wk-d", [1])]),
     ],
     "ido": [
-        _S(["Use a calendar: count the months (12) and the weeks (52).", "Use a clock: the hour hand goes round twice in a day (24 hours)."], ["Draw the unit ladder: second, minute, hour, day, week, year with the numbers."],
+        _S(["Use a calendar: count the months (12) and the weeks (52).", "Use a clock: the hour hand goes around twice in a day (24 hours)."], ["Draw the unit ladder: second, minute, hour, day, week, year with the numbers."],
            "“Each unit has its own number: 24, 12, 52, 365.”", [CV("d-h", [1]), {"k": "calendar", "mode": "year"}]),
         _mul(3, "weeks", "days", 7, "wk-d"),
         _div(52, "weeks", "days", 7, None),
@@ -228,7 +228,7 @@ _add_support(L, {
         _mul(4, "years", "months", 12, None),
         _mul(5, "minutes", "seconds", 60, "min-s"),
         _div(180, "hours", "minutes", 60, "h-min"),
-        _S(["Use a clock: once round is 60 minutes, not 100.", "Use a calendar: count 2 weeks of days.", "Use 2 strips of 24 hours."], ["Write each fact on the ladder card and check."],
+        _S(["Use a clock: once around is 60 minutes, not 100.", "Use a calendar: count 2 weeks of days.", "Use 2 strips of 24 hours."], ["Write each fact on the ladder card and check."],
            "“Check each fact with a clock or a calendar.”", [CLK("8:00", "9:00"), CV("d-h", [1, 2])]),
     ],
     "youdo": [

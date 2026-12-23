@@ -23,5 +23,5 @@
   {"n": 21, "say": "Check both hands.", "ask": "How many minutes past is the 5?", "look_for": {"right": "a) 25 minutes past 6", "mistake": "Circles b) 5 minutes past 6: reads the 5 as 5 minutes."}},
   {"n": 22, "say": "A time can have 2 names.", "ask": "Is 15 minutes past the same as quarter past?", "look_for": {"right": "a) and b)", "mistake": "Circles only a): misses that quarter past is 15 minutes past."}},
   {"n": 23, "say": "Count to the 6.", "ask": "How many minutes past is the 6?", "look_for": {"right": "the same", "mistake": "Circles different: does not know half past is 30 minutes past."}},
-  {"n": 24, "say": "Think about a quarter of the way round the clock.", "ask": "Is 15 minutes a quarter of an hour?", "look_for": {"right": "a) quarter past 9", "mistake": "Circles quarter to 9."}}
+  {"n": 24, "say": "Think about a quarter of the way around the clock.", "ask": "Is 15 minutes a quarter of an hour?", "look_for": {"right": "a) quarter past 9", "mistake": "Circles quarter to 9."}}
  ]}

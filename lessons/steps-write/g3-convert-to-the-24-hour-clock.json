@@ -118,7 +118,7 @@
    "Hours come first, then minutes.",
    "10:22 a.m. is 10 hours and 22 minutes.",
    "It is a.m. The hour stays 10: 10:22.",
-   "22:10 has the hours and minutes the wrong way round.",
+   "22:10 has the hours and minutes the wrong way around.",
    "So circle False. 10:22 a.m. is 10:22."
   ],
   "why": "In the morning the hour stays the same, and the hour is written first.",

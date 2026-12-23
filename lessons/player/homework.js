@@ -24,7 +24,7 @@
       const F = P.forms(d)[0]; if (!F || !F.items.length) return;
       // the quick facts at the level this class uses (the paper's page reads the same choice)
       const row = read('fluency-row'), g = String((F.generic || {}).grade || '').toUpperCase(); let flu = null;
-      if (row && !P.fOffset(String(row.grade || g))) {
+      if (row && !P.hwOffset(String(row.grade || g), slug)) {
         const levels = Array(row.max).fill({}); levels[row.level - 1] = row.row;
         flu = P.applyFluency(F, { grade: row.grade, levels, lessons: { [slug]: row.level }, skill_info: row.swap });
       } else if (row) {                                   // moved to an easier or harder level: that level is in the whole ladder
@@ -40,10 +40,10 @@
       Object.keys(B.problems).forEach(k => { B.problems[k].sec = 'Homework'; });
       L.guideProblems = Object.assign(L.guideProblems || {}, B.problems);
       L.guide = L.guide || {}; if (!L.guide.Homework) L.guide.Homework = B.guide;
-      L.homeworkHtml = B.print;
+      L.homeworkHtml = B.print + '&seen=0';      // the PDF view loads the page at once: not yet seen (partbar.js calls given)
       const parts = read('parts'), hp = ((parts && parts.parts) || []).find(x => x.key === 'homework'), sup = hp && hp.levels && hp.levels.support;
       Object.assign(A, { count: B.stage.length, file: window.awsajBundleText(P.site('lessons/player/paper_matches/' + slug + '.json')) ? slug + '/homework-core' : '',   // Easier / Same / Harder: only when it has matches
-         print: B.print, printKey: B.printKey,
+         print: B.print, printKey: B.printKey, given() { if (flu) P.hwGiven(slug, flu.grade); },
         support: sup ? B.print.replace(encodeURIComponent(src), encodeURIComponent(sup)) : '' });
       addEventListener('load', () => P.afterPlayer());
       // each question as big as its slide allows (the lesson's own slides: fillSlide in player.js). A question with a drawing

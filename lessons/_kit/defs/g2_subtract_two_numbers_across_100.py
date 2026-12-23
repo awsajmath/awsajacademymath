@@ -322,7 +322,7 @@ L["warm4_guides"] = [
          support=dict(concrete=["Lay out five 10 dh coins.", "Take away two.", "Count: 30 dh."], visual=["Draw a bar of 50: 20 and ?.", "The rest: 30."], say="“Take away 20 dh.”",
                       tools=[{"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"], "unit": "dh", "answer": 30}])),
     _G26(intro="In this box we count the faces of a cube.", steps=["Count the faces you see: 3.", "Turn it: 3 hidden.", "6 faces."], point="A cube has 6 faces; we count the hidden ones too.",
-         ell="Frame: “A cube has 6 faces.”", tier2="A real cube with stickers.", watch="Writing 3. Response: “Turn it round.”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces"]}],
+         ell="Frame: “A cube has 6 faces.”", tier2="A real cube with stickers.", watch="Writing 3. Response: “Turn it around.”", tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces"]}],
          support=dict(concrete=["Put a sticker on each face of a real cube.", "Count the stickers: 6."], visual=["Draw the cube; name the hidden faces: back, bottom, side."], say="“Count the hidden faces too.”",
                       tools=[{"k": "shapes3d", "shape": "cube", "show": ["faces", "faces2d"]}])),
 ]

@@ -115,7 +115,8 @@
    "6 × 3 = 18 cm³."
   ],
   "answer": "6 × 3 = 18 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["6 × 3 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["6 × 3 = 18"], "size": 34}]]
  },
  "ido-1": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -134,7 +135,8 @@
    "The volume is 12 cm³."
   ],
   "answer": "Bottom 6 + middle 4 + top 2 = 12 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "ido-2": {
   "goal": "We find: the volume of the solid in cubic inches.",
@@ -152,7 +154,8 @@
    "12 × 2 = 24 cubic inches."
   ],
   "answer": "12 × 2 = 24 cubic inches",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: how many cubes there are.",
@@ -188,7 +191,8 @@
    "10 × 2 = 20 cm³."
   ],
   "answer": "10 × 2 = 20 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["10 × 2 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["10 × 2 = 20"], "size": 34}]]
  },
  "wedo-1": {
   "goal": "We find: the volume of the solid in cubic units.",
@@ -207,7 +211,8 @@
    "The volume is 14 cubic units."
   ],
   "answer": "2 layers of 6 = 12, and 2 on top: 14 cubic units.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-0": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -242,7 +247,8 @@
    "4 × 3 = 12 cm³."
   ],
   "answer": "4 × 3 = 12 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 2"}], [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 4 cubes"}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 34}]]
  },
  "youdo-3": {
   "goal": "We find: the volume of the solid in cubic inches.",
@@ -260,7 +266,8 @@
    "10 × 3 = 30 cubic inches."
   ],
   "answer": "10 in each layer × 3 layers = 30 cubic inches.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "youdo-4": {
   "goal": "We find: the volume of the solid in cubic units.",
@@ -279,7 +286,8 @@
    "The volume is 13 cubic units."
   ],
   "answer": "8 + 4 + 1 = 13 cubic units",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-6": {
   "goal": "We find: how many cubes fill the box.",

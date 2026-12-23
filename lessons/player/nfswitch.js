@@ -106,7 +106,7 @@
 .fdw .fddoor .fdbtn.pp{background:#2E7D32;border-color:#1B5E20;color:#fff}
 .fdw .fddoor .fdbtn small{margin-left:auto;font:600 13px Lexend,sans-serif;opacity:.85}
 .fdw .fdlad{display:flex;align-items:flex-end;gap:3px;height:74px;padding:4px 2px 0;border-bottom:2px solid #1A1614}
-.fdw .fdlad button{flex:1;min-width:0;border:1.5px solid #1A1614;border-bottom:0;border-radius:4px 4px 0 0;background:#E3DCF3;cursor:pointer;padding:0;font:700 10px Lexend,sans-serif;color:#1A1614;display:flex;align-items:flex-start;justify-content:center}
+.fdw .fdlad button{flex:1;min-width:0;border:1.5px solid #1A1614;border-bottom:0;border-radius:4px 4px 0 0;background:#E3DCF3;cursor:pointer;padding:0;font:700 12px Lexend,sans-serif;color:#1A1614;display:flex;align-items:flex-start;justify-content:center}
 .fdw .fdlad button.at{background:#F6C96A}
 .fdw .fdlad button.done{background:#B9D2AE}
 .fdw .fdlad button.cur{outline:3px solid #1F4E8C;outline-offset:1px}

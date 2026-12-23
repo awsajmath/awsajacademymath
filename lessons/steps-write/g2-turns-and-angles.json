@@ -105,7 +105,7 @@
    "Move 1 letter clockwise: N to E.",
    "So Aisha faces E."
   ],
-  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
   "say": [
    "Start at N.",
    "Quarter turn clockwise: 1 letter.",
@@ -137,7 +137,7 @@
   "goal": "We decide: which turn is N to E.",
   "steps": [
    "The gray arrow points N: the start. The red arrow points E: the end.",
-   "Go round the short way: N to E. Count the quarters: 1.",
+   "Go around the short way: N to E. Count the quarters: 1.",
    "It goes the way clock hands go: clockwise.",
    "So circle a) quarter turn clockwise."
   ],
@@ -174,7 +174,7 @@
    "Move 2 letters: 1 to E, 2 to S.",
    "So the arrow faces S."
   ],
-  "why": "N, E, S and W go round the circle, and a half turn moves 2 letters.",
+  "why": "N, E, S and W go around the circle, and a half turn moves 2 letters.",
   "say": [
    "A half turn is 2 quarters.",
    "N to E to S.",
@@ -240,7 +240,7 @@
    "Move 1 letter clockwise: E to S.",
    "So the arrow faces S."
   ],
-  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
   "say": [
    "Start at E.",
    "Quarter turn clockwise: 1 letter.",

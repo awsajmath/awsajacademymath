@@ -2,7 +2,7 @@
  "slug": "g4-numbers-to-1000000",
  "lines": {
   "7662ed0a01": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
-  "a08c37c686": "Pattern first: count 5, 10, 15, 20 on the clock to 3. Then count on to 12 fives.",
+  "24bd8817bf": "Pattern first: count 5, 10, 15, 20 on the clock to 3. Then count on to 12 fives.",
   "1539f79cd7": "Smaller: 2 rows of 4 first, 2 × 4 = 8. Then 3 rows of 4.",
   "16a41f22cb": "Prerequisite first: a triangle has 3 sides, a square has 4. Then count the hexagon's sides.",
   "416f4b9276": "Smaller: 305 first, 3 hundreds, 0 tens, 5 ones. Then 42,305.",

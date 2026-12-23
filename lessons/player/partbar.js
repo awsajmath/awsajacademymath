@@ -26,7 +26,7 @@
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || '';
   const siteRoot = new URL('../../', location.href);
 
-  let P, el, decks = null, warmPaper = null, exitPaper = null;
+  let P, el, decks = null;
   // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
   // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
@@ -111,25 +111,24 @@
         const url = p => { const src = p.url || (p.levels && (p.levels.core || p.levels.support || Object.values(p.levels)[0])); if (!src) return '';
           return p.url ? new URL(p.url, siteRoot).href : new URL('lessons/paper/?src=' + encodeURIComponent(src) + '&back=' + encodeURIComponent(back), siteRoot).href; };
         decks = parts.filter(p => p && p.key && p.key !== 'warmup' && p.key !== 'exit').map(p => ({ key: p.key, name: p.name, url: url(p), slides: p.slides, today: !!p.today }));
-        const w = parts.find(p => p && p.key === 'warmup'); warmPaper = w ? url(w) : null;
-        const x = parts.find(p => p && p.key === 'exit'); exitPaper = x ? url(x) : null;
+        const w = parts.find(p => p && p.key === 'warmup'); L.warmPaper = w ? url(w) : '';   // Print lists these two (nav.js); no icons on the bar (Tim, 23 Dec)
+        const x = parts.find(p => p && p.key === 'exit'); L.exitPaper = x ? url(x) : '';
         L.partsNav = [{ key: 'lesson', name: 'Lesson', url: back, current: true }].concat(decks.map(d => Object.assign({ current: false }, d)));
       });
   }
 
   function render() {
     if (!el) return;
-    const c = cur(), parts = plan();
-    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
+    const H = window.AwsajHwCheck, c = cur(), parts = plan().filter(p => !(H && H.on) || p.hw);      // hwcheck.js: yesterday's homework, its frame shows the homework only
+    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>' + (H ? H.button() : '');
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
+      if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
       h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
         `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : p.xp ? 'Extra<span class="pb-nx"> Practice</span>' : esc(p.name)}</button>` +
         (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
         dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
-        (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
-        (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
         '</div></div>';
     });
     h += '</div><div class="pb-pills">';
@@ -150,6 +149,7 @@
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
   function onClick(e) {
     if (e.target.closest('a')) return;                       // the Paper link opens its deck
+    if (e.target.closest('.pb-hwy, .pb-hwback')) return void window.AwsajHwCheck.click();
     const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
@@ -177,6 +177,9 @@
     el.addEventListener('click', onClick);
     render();
     loadDecks().then(render);
+    // yesterday's homework: its button before Warm-up, and its own row when it is open (hwcheck.js)
+    if (window.LESSON && !L.paper && !window.AwsajHwCheck) { const at = [...document.scripts].map(x => x.src).find(x => /\/player\/partbar\.js/.test(x)) || '', dir = at.replace(/partbar\.js.*$/, '');
+      if (dir) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = dir + 'hwcheck.css'; document.head.appendChild(l); const sc = document.createElement('script'); sc.src = dir + 'hwcheck.js'; document.body.appendChild(sc); } }
     const mo = new MutationObserver(() => render());
     P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     new MutationObserver(() => render()).observe(document.body, { attributes: true, attributeFilter: ['class'] });

@@ -129,7 +129,7 @@ attach(L, {
           ["Count the equal parts: 4.", "1 is shaded.", "Circle yes."], "Frame: “It is a quarter.”", "Fold a paper square into 4.",
           "Circling no. Response: “4 equal parts, 1 shaded.”", tools=[FB(4)]),
         N("In this problem we share 8 counters onto 4 plates.", "Equal groups have the same number: 8 shares into 2, 2, 2 and 2.",
-          ["Draw 1 counter on each plate.", "Go round again.", "Stop at 8. Count: 2 on each."], "Frame: “2 on each plate.”",
+          ["Draw 1 counter on each plate.", "Go around again.", "Stop at 8. Count: 2 on each."], "Frame: “2 on each plate.”",
           "Give 8 real counters and 4 plates.", "Drawing 8 on one plate. Response: “Share them: one on each plate.”", tools=[EG(4, 2), CT(8)],
           stuck="Gate: if sharing into 4 is not secure, run the instructional assistant pre-teach (20 counters onto 4 plates)."),
     ],

@@ -148,7 +148,7 @@
   "steps": [
    "Count the rows: 3. Each row has 8.",
    "Count in 8s, 3 times: 8, 16, 24. 3 × 8 = 24.",
-   "Turn it round: 8 columns of 3. 8 × 3 = 24.",
+   "Turn it around: 8 columns of 3. 8 × 3 = 24.",
    "24 in groups of 8 makes 3 groups. 24 ÷ 8 = 3.",
    "24 in groups of 3 makes 8 groups. 24 ÷ 3 = 8.",
    "So 3 × 8 = 24, 8 × 3 = 24, 24 ÷ 8 = 3, 24 ÷ 3 = 8."
@@ -368,7 +368,7 @@
   "steps": [
    "Check 9 × 8. 10 × 8 = 80. 80 − 8 = 72. True.",
    "Check 64 ÷ 8. 8 × 8 = 64, so it is 8. False.",
-   "Check 6 × 8 = 8 × 6. Same numbers turned round. True.",
+   "Check 6 × 8 = 8 × 6. Same numbers turned around. True.",
    "So 9 × 8 = 72 is true. 64 ÷ 8 = 7 is false. 6 × 8 = 8 × 6 is true."
   ],
   "why": "9 × 8 = 72, 64 ÷ 8 = 8 not 7, and turned-round facts are equal.",

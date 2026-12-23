@@ -103,11 +103,11 @@
   "steps": [
    "Draw 4 rows. Deal 30 dots, one to each row in turn.",
    "Each round uses 4: 4, 8, 12, 16, 20, 24, 28.",
-   "The dots left cannot go round all 4 rows.",
+   "The dots left cannot go around all 4 rows.",
    "The question asks how many stickers are left over. Read the remainder.",
    "So 30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers."
   ],
-  "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
+  "why": "Each round gives every row 1 more. The dots that cannot go around are the remainder.",
   "say": [
    "Deal into 4 rows.",
    "Stop when a round cannot finish.",
@@ -182,11 +182,11 @@
   "steps": [
    "Draw 4 rows. Deal 25 dots, one to each row in turn.",
    "Each round uses 4: 4, 8, 12, 16, 20, 24.",
-   "The dots left cannot go round all 4 rows.",
+   "The dots left cannot go around all 4 rows.",
    "The question asks how many pencils are left over. Read the remainder.",
    "So 25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."
   ],
-  "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
+  "why": "Each round gives every row 1 more. The dots that cannot go around are the remainder.",
   "say": [
    "Deal into 4 rows.",
    "Stop when a round cannot finish.",

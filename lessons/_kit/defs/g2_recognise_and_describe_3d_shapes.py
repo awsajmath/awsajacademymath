@@ -99,7 +99,7 @@ L["guide"] = guide(
     routine="Hold it, touch each face, trace each edge, tap each vertex, count, say the stem.",
     route=["Hold and name each solid.", "Point to a flat face and a curved surface.", "Trace an edge; tap a vertex.",
            "Count all the faces, the hidden ones too.", "Count edges: top, bottom, sides. Count vertices: top, bottom.", "Then sort: flat faces only, or a curved surface."],
-    ido_watch=["<b>Counts 3 faces on a cube:</b> “Turn it round. Open it up. Count all 6.”", "<b>Mixes edge and vertex:</b> “Edge = a line. Vertex = a corner point.”"],
+    ido_watch=["<b>Counts 3 faces on a cube:</b> “Turn it around. Open it up. Count all 6.”", "<b>Mixes edge and vertex:</b> “Edge = a line. Vertex = a corner point.”"],
     talk="Partner A holds the solid and touches each face; partner B counts and records. Swap for edges.",
     wedo_watch=["<b>Cube with 9 edges:</b> “4 on top, 4 on the bottom, 4 up the sides: 12.”", "<b>Says a cylinder has no curved surface:</b> “Roll it. Does it roll?”"],
     stuck="Put a sticker on each face as you count it, or a dot on each vertex with a dry-wipe pen.",
@@ -115,7 +115,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: face, edge, vertex."
                       ell="Touch a face: “face”. Run a finger along an edge: “edge”. Tap a corner: “vertex”. Students copy on their own cube.",
                       student="“A cube has 6 faces, 12 edges and 8 vertices.” Rehearse: choral, partner, on your own.",
                       tier2="Give a real cube; count one property at a time with stickers.",
-                      watch="Students who only count the faces they can see. Response: “Turn it round. Count the hidden faces too.”")
+                      watch="Students who only count the faces they can see. Response: “Turn it around. Count the hidden faces too.”")
 
 TC = "“Count the hidden ones too.”"
 attach(L, {

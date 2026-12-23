@@ -144,7 +144,7 @@
   "goal": "We decide: <, > or = for 3 × 5 and 5 × 3.",
   "steps": [
    "3 × 5 = 15. 5 × 3 = 15.",
-   "The array is turned round. The total stays the same.",
+   "The array is turned around. The total stays the same.",
    "So 3 × 5 = 5 × 3. Write =."
   ],
   "why": "15 = 15.",
@@ -212,7 +212,7 @@
   ],
   "why": "3 × 6 = 18 and 6 × 3 = 18.",
   "say": [
-   "Same factors, other way round.",
+   "Same factors, other way around.",
    "3 × 6 = 6 × 3."
   ],
   "answer": "3 × 6 = 6 × 3."

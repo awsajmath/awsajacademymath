@@ -33,7 +33,7 @@ const num = t => t.replace(/,/g, '').trim().split(' ').reduce((a, x) => { const 
   const b = await chromium.launch();
   await Promise.all((process.env.SIZE ? [process.env.SIZE.split('x').map(Number)] : [[1366, 768], [1024, 700], [1280, 620], [1920, 1080]]).map(async ([w, h]) => {
     for (const [L, q, k, n, last] of C) {
-      const id = `${w} ${L} ${q} ${k}`, p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', e => T(false, id + ': page error ' + e.message)); p.on('console', m => { if (m.type() === 'error' && !/Failed to load/.test(m.text())) T(false, id + ': ' + m.text().slice(0, 160)); });
+      const id = `${w} ${L} ${q} ${k}`, p = await b.newPage({ viewport: { width: w, height: h } }); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.on('pageerror', e => T(false, id + ': page error ' + e.message)); p.on('console', m => { if (m.type() === 'error' && !/Failed to load/.test(m.text())) T(false, id + ': ' + m.text().slice(0, 160)); });
       await p.addInitScript(() => { localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
       await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajTK && Object.keys(AwsajTK.defs).length > 60, null, { timeout: 60000 }); await p.waitForTimeout(400);

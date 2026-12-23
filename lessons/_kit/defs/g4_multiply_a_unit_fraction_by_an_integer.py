@@ -5,7 +5,7 @@ numbers), TA pre-teach, true or false and its Guide D teaching guide (Curriculum
 Core idea (Guide D): multiplying a unit fraction by an integer is repeated addition of the unit fraction: multiply the
 numerator, the denominator stays the same (5 × 1/3 = 5/3 = 1 2/3). CCSS domain test (NF Q7, 4.NF.B.4): fraction ×
 whole number with the answer as a mixed number (1/2 × 7 = 3 1/2; 3 × 5/8 = 1 7/8) is taught in I Do / We Do and
-practised in You Do and the exit ticket. Pictures are our own: fraction bars, number lines with hops, stacked
+practised in You Do and the exit ticket. Pictures are our own: fraction bars, number lines with jumps, stacked
 equations. Year build yb35."""
 from defs._yb35 import (BOX, choices, fin, N, guide, learn_guide, warm_guide, calc, bigs, mc, FB, MIXT, sf, mx)
 from defs._yb20 import fnl
@@ -92,14 +92,14 @@ L["guide_url"] = "https://drive.google.com/file/d/1qNjQGqOIzLMKShPbF9y76s1bb-jEF
 L["guide"] = guide(
     one="Multiplying a unit fraction by an integer is adding the same unit fraction again and again: multiply the numerator, keep the denominator: “5 lots of 1 third is 5 thirds.”",
     dnm="only the numerator is multiplied: 5 × 1/10 = 5/10, never 5/50 (the parts stay tenths). An answer greater than 1 is written as a mixed number too: 5/3 = 1 2/3.",
-    model="Fraction bars (one bar per whole), a number line with hops of the unit fraction, then the stacked equation.",
+    model="Fraction bars (one bar per whole), a number line with jumps of the unit fraction, then the stacked equation.",
     avoid="Multiplying the denominator. Saying “times makes bigger” as a rule. Leaving 15/8 without converting when asked for a mixed number.",
     strands=["multiply facts", "time", "perimeter", "rounding"],
     checks=["1/5 + 1/5 + 1/5 = 3/5.", "7/4 = 1 3/4.", "3 + 3 + 3 + 3 = 4 × 3."],
     gate="if repeated addition of a unit fraction is not secure, shade 1/5 three times on a bar first (instructional assistant pre-teach).",
     vocab=[("unit fraction", "a fraction with numerator 1, like 1/5"), ("integer", "a whole number, like 3"), ("product", "the answer when we multiply")],
     words=["“How many lots of 1 eighth?”", "“The parts stay eighths.”", "“Is the answer more than 1 whole?”", "“Write it as a mixed number.”"],
-    routine="Say it in words (3 lots of 1 eighth), shade or hop it, write the addition, write the multiplication, convert if over 1.",
+    routine="Say it in words (3 lots of 1 eighth), shade or jump it, write the addition, write the multiplication, convert if over 1.",
     route=["3 × 1/8 on a bar: 1/8 + 1/8 + 1/8 = 3/8.", "1/2 × 7 on bars: 7 halves = 7/2 = 3 1/2 (the factors can swap)."],
     ido_watch=["<b>3 × 1/8 = 3/24</b>: “Are the parts still eighths? Count the shaded parts.”", "<b>Stops at 5/3</b>: “How many wholes are in 5 thirds?”"],
     talk="Partner A says it in words (“3 lots of 5 eighths”), partner B writes the equation. Swap for the next one.",
@@ -166,9 +166,9 @@ NOTES = {
         N("Match the addition to the multiplication.", "4 ninths are added: 4 × 1/9.", ["1. Count the ninths: 4.", "2. Write 4."],
           "Frame: “4 lots of 1 ninth.”", "Point to each 1/9.", "Writing 9. Response: “How many ninths are added?”",
           tell="“Count how many ninths are added.”", tools=[FB(9, 4)]),
-        N("Use the number line for 6 × 1/4.", "★★ 6 hops of 1 quarter: 6/4. 4 quarters make 1, so 1 2/4.",
+        N("Use the number line for 6 × 1/4.", "★★ 6 jumps of 1 quarter: 6/4. 4 quarters make 1, so 1 2/4.",
           ["1. Count the hops: 6.", "2. Write 6/4.", "3. 4 quarters = 1 whole; 2 quarters left: 1 2/4."], "Frame: “6 quarters is ___ whole and ___ quarters.”",
-          "Find 1 on the line.", "Writing 6/24. Response: “Each hop is 1 quarter.”", tell="“Look where the hops pass 1.”", tools=[MIXT(6, 4)]),
+          "Find 1 on the line.", "Writing 6/24. Response: “Each jump is 1 quarter.”", tell="“Look where the jumps pass 1.”", tools=[MIXT(6, 4)]),
         N("Circle the product of 7 × 1/3.", "★★ 7 lots of 1 third: 7/3 (an assessment format: circle 1 answer).",
           ["1. Multiply the numerator: 7.", "2. Keep the denominator: 3.", "3. Circle a) 7/3."], "Read each choice aloud.",
           "Shade 7 thirds on 3 bars.", "Circling 7/21. Response: “Did the parts change?”", tell="“Only 1 choice keeps thirds and 7 parts.”", tools=[FB(3, 7, 3)]),
@@ -233,7 +233,7 @@ SUP = {
         S(["Lay 4 strips of 1 seventh.", "Count: 4 sevenths."], ["Draw a bar in 7 parts. Shade 4."], "“Each part is 1 seventh. 4 parts: 4 sevenths.”", [FB(7, 4)]),
         S(["Lay 1 ninth strips for each 1 ninth added.", "Count the strips: 4."], ["Draw a bar in 9 parts. Shade 1 part for each ninth added."],
           "“4 ninths added is 4 lots of 1 ninth.”", [FB(9, 4)]),
-        S(["Hop a counter 1 quarter, 6 times on a 0 to 2 strip.", "It lands on 6 quarters, past 1.", "4 quarters = 1 whole; 2 quarters more."],
+        S(["Jump a counter 1 quarter, 6 times on a 0 to 2 strip.", "It lands on 6 quarters, past 1.", "4 quarters = 1 whole; 2 quarters more."],
           ["Draw 2 bars in 4 parts. Shade 6 parts."], "“4 quarters make 1 whole.”", [NLQ(2, 4), MIXT(6, 4)]),
         S(["Lay 7 strips of 1 third on bars in thirds.", "Count: 7 thirds."], ["Draw 3 bars in 3 parts. Shade 7 parts."],
           "“The parts stay thirds. 7 thirds.”", [FB(3, 7, 3), MIXT(7, 3)]),
@@ -272,7 +272,7 @@ L["warm4_guides"] = [
          point="Perimeter is the distance all the way around. A rectangle has 2 long sides and 2 short sides.", ell="Frame: “The perimeter is 20 cm.”",
          tier2="Trace the sides with a finger and say each length.", watch="Writing 10 (only 2 sides) or 24 (area). Response: “Go all the way around.”",
          tools=[{"k": "grid", "cols": 8, "rows": 6}],
-         support=S(["Draw a 6 by 4 rectangle on cm grid paper.", "Count the cm along each side as you go round: 20."], ["Sketch the rectangle. Label every side: 6, 4, 6, 4."],
+         support=S(["Draw a 6 by 4 rectangle on cm grid paper.", "Count the cm along each side as you go around: 20."], ["Sketch the rectangle. Label every side: 6, 4, 6, 4."],
                    "“Perimeter: all the way around.”", [{"k": "grid", "cols": 8, "rows": 6}])),
     _gdk(intro="In this box we round 3,684 to the nearest hundred.", steps=["Find the hundreds before and after: 3,600 and 3,700.", "The middle is 3,650. 3,684 is past it.", "Write 3,700."],
          point="3,684 is between 3,600 and 3,700. It is closer to 3,700, so it rounds up.", ell="Frame: “3,684 is closer to 3,700.”",

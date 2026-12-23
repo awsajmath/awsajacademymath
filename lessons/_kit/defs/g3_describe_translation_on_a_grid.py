@@ -244,7 +244,7 @@ done(L, warm=[
     "ido": [tr((1, 4), (4, 4), "A", "B"), tr((4, 4), (1, 2), "B", "C"), tr((1, 1), (5, 3), "triangle A", "triangle B", True)],
     "wedo": [
         tr((2, 1), (2, 5), "P", "Q"), tr((1, 5), (4, 2), "D", "E"),
-        S(["Put a counter on B. Slide it back to A.", "Going back, every move turns round: left, not right; down, not up."], ["Draw the arrows from B to A.", "The arrows point the other way."],
+        S(["Put a counter on B. Slide it back to A.", "Going back, every move turns around: left, not right; down, not up."], ["Draw the arrows from B to A.", "The arrows point the other way."],
           "“Going back, the directions swap.”", [CG((2, 1, "A"), (5, 3, "B"))]),
         tr((1, 1), (5, 3), "X", "Y"),
     ],

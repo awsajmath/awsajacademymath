@@ -187,7 +187,7 @@
   ],
   "why": "A net works when every face of the cube is covered one time.",
   "say": [
-   "4 squares go round.",
+   "4 squares go around.",
    "1 square makes the top.",
    "1 square makes the bottom."
   ],
@@ -270,10 +270,10 @@
    ],
    "see": [
     ["A cube has 6 square faces. Look at the 4 nets. Count the squares in each net.", {"k": "own", "marks": []}],
-    ["Net A. The row of 4 goes round the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [17, -6, 232, 178], "marks": [["fill", 83, 8, 50, 50, "y"], ["fill", 83, 108, 50, 50, "y"], ["t", 58, 83, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 158, 83, "3", "k", 22], ["t", 208, 83, "4", "k", 22]], "h": 230}],
-    ["Net B has a row of 5. Squares 1 to 4 go all the way round. Where does square 5 land?", {"k": "own", "crop": [308, 19, 282, 142], "marks": [["fill", 524, 83, 50, 50, "y"], ["t", 349, 108, "1", "k", 22], ["t", 399, 108, "2", "k", 22], ["t", 449, 108, "3", "k", 22], ["t", 499, 108, "4", "k", 22], ["t", 549, 108, "5", "k", 22]], "h": 230}],
+    ["Net A. The row of 4 goes around the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [17, -6, 232, 178], "marks": [["fill", 83, 8, 50, 50, "y"], ["fill", 83, 108, 50, 50, "y"], ["t", 58, 83, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 158, 83, "3", "k", 22], ["t", 208, 83, "4", "k", 22]], "h": 230}],
+    ["Net B has a row of 5. Squares 1 to 4 go all the way around. Where does square 5 land?", {"k": "own", "crop": [308, 19, 282, 142], "marks": [["fill", 524, 83, 50, 50, "y"], ["t", 349, 108, "1", "k", 22], ["t", 399, 108, "2", "k", 22], ["t", 449, 108, "3", "k", 22], ["t", 499, 108, "4", "k", 22], ["t", 549, 108, "5", "k", 22]], "h": 230}],
     ["Square 5 lands on square 1. How many squares are left to cover the top and the bottom?", {"k": "own", "crop": [308, 19, 282, 150], "marks": [["fill", 524, 83, 50, 50, "y"], ["t", 349, 108, "1", "k", 22], ["t", 399, 108, "2", "k", 22], ["t", 449, 108, "3", "k", 22], ["t", 499, 108, "4", "k", 22], ["t", 549, 108, "5", "k", 22], ["path", "M549,137 C536,175 366,175 351,143 M342,155 L350,141 L363,151", "r"]], "h": 230}],
-    ["Net C. The row of 4 goes round the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [649, -6, 232, 178], "marks": [["fill", 665, 8, 50, 50, "y"], ["fill", 815, 108, 50, 50, "y"], ["t", 690, 83, "1", "k", 22], ["t", 740, 83, "2", "k", 22], ["t", 790, 83, "3", "k", 22], ["t", 840, 83, "4", "k", 22]], "h": 230}],
+    ["Net C. The row of 4 goes around the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [649, -6, 232, 178], "marks": [["fill", 665, 8, 50, 50, "y"], ["fill", 815, 108, 50, 50, "y"], ["t", 690, 83, "1", "k", 22], ["t", 740, 83, "2", "k", 22], ["t", 790, 83, "3", "k", 22], ["t", 840, 83, "4", "k", 22]], "h": 230}],
     ["Net D. On a cube, 3 squares meet at each corner. How many squares meet at the red dot?", [{"k": "own", "crop": [990, -6, 182, 178], "marks": [["dot", 1056, 58, "r"]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["So circle the nets where each square covers its own face.", {"k": "own", "marks": []}]
    ]
@@ -437,7 +437,7 @@
    ],
    "see": [
     ["A cube has 6 square faces. Look at the 3 nets. Count the squares in each net.", {"k": "own", "marks": []}],
-    ["Net A. The column of 4 goes round the cube. Are the 2 yellow squares on different sides?", {"k": "own", "crop": [17, -6, 182, 228], "marks": [["fill", 33, 58, 50, 50, "y"], ["fill", 133, 58, 50, 50, "y"], ["t", 108, 33, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 108, 133, "3", "k", 22], ["t", 108, 183, "4", "k", 22]], "h": 230}],
+    ["Net A. The column of 4 goes around the cube. Are the 2 yellow squares on different sides?", {"k": "own", "crop": [17, -6, 182, 228], "marks": [["fill", 33, 58, 50, 50, "y"], ["fill", 133, 58, 50, 50, "y"], ["t", 108, 33, "1", "k", 22], ["t", 108, 83, "2", "k", 22], ["t", 108, 133, "3", "k", 22], ["t", 108, 183, "4", "k", 22]], "h": 230}],
     ["Net B. On a cube, 3 squares meet at each corner. How many squares meet at the red dot?", [{"k": "own", "crop": [283, 19, 182, 178], "marks": [["dot", 349, 83, "r"]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["Net C looks like stairs. The yellow square is the base. The next ones fold up: back, right, left.", {"k": "own", "crop": [524, 19, 232, 178], "marks": [["fill", 590, 83, 50, 50, "y"], ["t", 565, 58, "left", "k", 17], ["t", 615, 58, "back", "k", 17], ["t", 615, 108, "base", "k", 17], ["t", 665, 108, "right", "k", 17], ["t", 665, 158, "?", "k", 30], ["t", 715, 158, "?", "k", 30]], "h": 230}],
     ["The front and the top are still open. Look at the 2 last squares. Can they cover the front and the top?", [{"k": "own", "crop": [524, 19, 232, 178], "marks": [["fill", 590, 83, 50, 50, "y"], ["t", 565, 58, "left", "k", 17], ["t", 615, 58, "back", "k", 17], ["t", 615, 108, "base", "k", 17], ["t", 665, 108, "right", "k", 17], ["t", 665, 158, "?", "k", 30], ["t", 715, 158, "?", "k", 30]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
@@ -471,10 +471,10 @@
    ],
    "see": [
     ["Look at the 4 nets. We look at each one.", {"k": "own", "marks": []}],
-    ["Net A has a row of 5. Squares 1 to 4 go all the way round. Where does square 5 land?", {"k": "own", "crop": [-8, 44, 282, 164], "marks": [["fill", 208, 108, 50, 50, "y"], ["t", 33, 133, "1", "k", 22], ["t", 83, 133, "2", "k", 22], ["t", 133, 133, "3", "k", 22], ["t", 183, 133, "4", "k", 22], ["t", 233, 133, "5", "k", 22]], "h": 230}],
+    ["Net A has a row of 5. Squares 1 to 4 go all the way around. Where does square 5 land?", {"k": "own", "crop": [-8, 44, 282, 164], "marks": [["fill", 208, 108, 50, 50, "y"], ["t", 33, 133, "1", "k", 22], ["t", 83, 133, "2", "k", 22], ["t", 133, 133, "3", "k", 22], ["t", 183, 133, "4", "k", 22], ["t", 233, 133, "5", "k", 22]], "h": 230}],
     ["Square 5 lands on square 1. How many squares are left to cover the top and the bottom?", {"k": "own", "crop": [-8, 44, 282, 164], "marks": [["fill", 208, 108, 50, 50, "y"], ["t", 33, 133, "1", "k", 22], ["t", 83, 133, "2", "k", 22], ["t", 133, 133, "3", "k", 22], ["t", 183, 133, "4", "k", 22], ["t", 233, 133, "5", "k", 22], ["path", "M233,162 C220,200 50,200 35,168 M26,180 L34,166 L47,176", "r"]], "h": 230}],
-    ["Net B. The row of 4 goes round the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [333, 19, 232, 178], "marks": [["fill", 349, 33, 50, 50, "y"], ["fill", 499, 133, 50, 50, "y"], ["t", 374, 108, "1", "k", 22], ["t", 424, 108, "2", "k", 22], ["t", 474, 108, "3", "k", 22], ["t", 524, 108, "4", "k", 22]], "h": 230}],
-    ["Net C. The column of 4 goes round the cube. Are the 2 yellow squares on different sides?", {"k": "own", "crop": [674, -6, 182, 228], "marks": [["fill", 690, 58, 50, 50, "y"], ["fill", 790, 58, 50, 50, "y"], ["t", 765, 33, "1", "k", 22], ["t", 765, 83, "2", "k", 22], ["t", 765, 133, "3", "k", 22], ["t", 765, 183, "4", "k", 22]], "h": 230}],
+    ["Net B. The row of 4 goes around the cube. Look at the 2 other squares. Are they on 2 different sides of the row?", {"k": "own", "crop": [333, 19, 232, 178], "marks": [["fill", 349, 33, 50, 50, "y"], ["fill", 499, 133, 50, 50, "y"], ["t", 374, 108, "1", "k", 22], ["t", 424, 108, "2", "k", 22], ["t", 474, 108, "3", "k", 22], ["t", 524, 108, "4", "k", 22]], "h": 230}],
+    ["Net C. The column of 4 goes around the cube. Are the 2 yellow squares on different sides?", {"k": "own", "crop": [674, -6, 182, 228], "marks": [["fill", 690, 58, 50, 50, "y"], ["fill", 790, 58, 50, 50, "y"], ["t", 765, 33, "1", "k", 22], ["t", 765, 83, "2", "k", 22], ["t", 765, 133, "3", "k", 22], ["t", 765, 183, "4", "k", 22]], "h": 230}],
     ["Net D. How many squares does it have? How many faces does a cube have?", [{"k": "own", "crop": [990, 19, 182, 178], "marks": [], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["So circle the nets with 6 squares where each square covers its own face.", {"k": "own", "marks": []}]
    ]

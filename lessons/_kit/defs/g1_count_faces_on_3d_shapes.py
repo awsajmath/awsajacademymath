@@ -151,7 +151,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we count the faces of a rectangular prism.", point="A rectangular prism has 6 faces; the net shows them all flat.", steps="1. Touch a face: 1. 2. Turn the solid. 3. Touch and count each new face. 4. Check with the net: 6.",
         say="“Touch each face once. How many?”", student="“A rectangular prism has 6 faces.”",
         ell="Point to each face on the net and count together.", tier2="Open a real cereal box flat and count the 6 faces.",
-        watch="Counting only the 3 faces in the picture. Response: “Turn it round. Where are the others?”"),
+        watch="Counting only the 3 faces in the picture. Response: “Turn it around. Where are the others?”"),
     _gd(intro="In this problem we count the faces of a pyramid.", point="A square-based pyramid has 5 faces: 1 square and 4 triangles.", say="“Do not forget the face on the bottom.”", student="“The 2D shapes that make the faces are a square and triangles.”",
         ell="Frame: “___ square and ___ triangles.”", tier2="Print each face in paint or play dough.",
         watch="Saying 4 (missing the base). Response: “Turn it over. Is there a flat face underneath?”"),
@@ -248,7 +248,7 @@ add_support(L, {
     "ido": [
         S(dots("box", 6), ["Open a box out flat.", "Number each face of the net 1 to 6."],
           "“The net shows every face flat. 6 faces.”", [S3("cuboid", show=("faces", "net"))]),
-        S(["Hold a square-based pyramid.", "Stand it on a paper and draw round the base: a square.", "Draw round each side face: 4 triangles.", "Count: 1 + 4 = 5."], ["Draw the net: 1 square, 4 triangles.", "Number the faces 1 to 5."],
+        S(["Hold a square-based pyramid.", "Stand it on a paper and draw around the base: a square.", "Draw around each side face: 4 triangles.", "Count: 1 + 4 = 5."], ["Draw the net: 1 square, 4 triangles.", "Number the faces 1 to 5."],
           "“1 square at the bottom and 4 triangles: 5 faces.”", [S3("square pyramid", show=("faces", "net"))]),
     ],
     "wedo": [
@@ -258,7 +258,7 @@ add_support(L, {
           "“The faces are 2 triangles and 3 rectangles.”", [S3("triangular prism", show=("faces", "faces2d"))]),
         S(["Hold a tin.", "Put a flat hand on the top and bottom: flat.", "Roll the tin: the side is curved."], ["Draw 2 circles for the flat faces.", "Draw the side as a curved strip."],
           "“2 flat faces. The side is curved, so it is not a face.”", [S3("cylinder", show=("faces", "faces2d"))]),
-        S(["Hold a ball, a cone and a tin.", "Stand each on paper and draw round the flat faces.", "Ball: 0. Cone: 1 circle. Tin: 2 circles."], ["Draw a table: shape and circle faces.", "Write 0, 1, 2."],
+        S(["Hold a ball, a cone and a tin.", "Stand each on paper and draw around the flat faces.", "Ball: 0. Cone: 1 circle. Tin: 2 circles."], ["Draw a table: shape and circle faces.", "Write 0, 1, 2."],
           "“The cone has 1 circle face and 1 curved surface.”", [S3("sphere", "cone", "cylinder", show=("faces", "faces2d"))]),
     ],
     "youdo": [
@@ -270,7 +270,7 @@ add_support(L, {
           "“A rectangular prism has 6 faces too. Khadija is wrong.”", [S3("cube", "cuboid")]),
         S(["Put the 4 real solids in a row.", "Dot and count the faces of each.", "Write the number under each."], ["Draw a table: A, B, C, D.", "Write 6, 5, 6, 5."],
           "“Count every face, also the hidden ones.”", [S3("cuboid", "square pyramid", "cube", "triangular prism")]),
-        S(["Hold a tin, a ball and a cone.", "Draw round each flat face on paper.", "Match each to its card."], ["Draw the circle faces of each shape.", "Write A, B or C next to each card."],
+        S(["Hold a tin, a ball and a cone.", "Draw around each flat face on paper.", "Match each to its card."], ["Draw the circle faces of each shape.", "Write A, B or C next to each card."],
           "“Tin: 2 circle faces. Cone: 1. Ball: none.”", [S3("cylinder", "sphere", "cone", show=("faces", "faces2d"))]),
         S(["Get 5 tins.", "Put a counter on each circle face: 2 on each tin.", "Count the counters in 2s: 10."], ["Draw 5 tins.", "Draw 2 circles on each and count in 2s."],
           "“Each tin has 2 circle faces. 5 twos make 10.”", [{"k": "equalgroups", "groups": 5, "each": 2, "total": 10, "item": "circle faces"}, S3("cylinder", "cone", "sphere")]),

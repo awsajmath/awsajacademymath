@@ -153,14 +153,14 @@ attach(L, {
           ["Finger on 0.", "Count each mark.", "Stop at the arrow: 8."], "Frame: “The arrow points to ___.”", "Number line with every number for a peek.",
           "Counting 0 as 1. Response: “0 is the start. The first jump is 1.”", say="“Which mark is it on?”", tools=[NT(0, 10, marks=[8])]),
         N("In this problem we find 1 more.", "Find 12. 1 jump forward lands on 13, so 1 more than 12 is 13.", ["Find 12.", "Jump 1 forward.", "Say 13."],
-          "Frame: “1 more than 12 is ___.”", "Hop a counter 1 forward.", "Jumping back. Response: “More goes forward.”", tools=[NT(10, 20, marks=[12])]),
+          "Frame: “1 more than 12 is ___.”", "Jump a counter 1 forward.", "Jumping back. Response: “More goes forward.”", tools=[NT(10, 20, marks=[12])]),
         N("In this problem we find hidden numbers.", "After 14 come 15, 16, 17. The next number, 18, checks it.", ["Say the number before the boxes.", "Count on.", "Check with 18."],
           "Frame: “The hidden numbers are ___.”", "Number track under the line.", "Writing 15, 17, 19. Response: “1 more each time.”",
           tools=[NT(10, 20)]),
     ],
     "wedo": [
         N("In this problem we find 1 less.", "Find 12. 1 jump back lands on 11, so 1 less than 12 is 11.", ["Find 12.", "Jump 1 back.", "Say 11."],
-          "Frame: “1 less than 12 is ___.”", "Hop a counter back.", "Writing 13. Response: “Less goes back.”", tools=[NT(10, 20, marks=[12])]),
+          "Frame: “1 less than 12 is ___.”", "Jump a counter back.", "Writing 13. Response: “Less goes back.”", tools=[NT(10, 20, marks=[12])]),
         N("In this problem we read an arrow.", "Only 10 and 20 are shown. Count back from 20: 19, 18. The arrow is on 18.", ["Finger on 20.", "Count back 2 marks.", "18."],
           "Frame: “The arrow points to ___.”", "Write the numbers on the marks.", "Counting on from 10 and losing count. Response: “It is near 20. Count back.”",
           tools=[NT(10, 20, marks=[18])]),
@@ -175,7 +175,7 @@ attach(L, {
           "Frame: “After ___ comes ___.”", "Number track 0 to 10.", "Writing 4 for 3. Response: “Say every number.”",
           tell="“Say every number as you touch it.”", tools=[NT(0, 10)]),
         N("In this problem we find 1 more.", "16, then 1 jump forward: 17.", ["Find 16.", "Jump forward 1.", "Write 17."], "Frame: “1 more than 16 is ___.”",
-          "Counter on 16, hop forward.", "Writing 15. Response: “More goes forward.”", tell="“More goes forward.”", tools=[NT(10, 20, marks=[16])]),
+          "Counter on 16, jump forward.", "Writing 15. Response: “More goes forward.”", tell="“More goes forward.”", tools=[NT(10, 20, marks=[16])]),
         N("In this problem we count crayons.", "Touch each crayon once and say the numbers. The last number is how many: 8.",
           ["Touch and count.", "Say the last number.", "Write 8."], "Frame: “There are ___ crayons.”", "Cross out each crayon as you count.",
           "Counting a crayon twice. Response: “Touch each one once.”", tell="“Touch each crayon once.”", tools=[{"k": "counters", "n": 8}]),
@@ -186,7 +186,7 @@ attach(L, {
           "Frame: “There are ___ crayons.”", "Cross out each crayon as you count.", "Writing 41. Response: “1 ten and 4 ones: 14.”",
           tell="“Count on from 10.”", tools=[{"k": "counters", "n": 14}]),
         N("In this problem we find 1 less.", "19, then 1 jump back: 18.", ["Find 19.", "Jump back 1.", "Write 18."], "Frame: “1 less than 19 is ___.”",
-          "Counter on 19, hop back.", "Writing 20. Response: “Less goes back.”", tell="“Less goes back.”", tools=[NT(10, 20, marks=[19])]),
+          "Counter on 19, jump back.", "Writing 20. Response: “Less goes back.”", tell="“Less goes back.”", tools=[NT(10, 20, marks=[19])]),
         N("In this problem we find which is closer.", "13 is 3 jumps from 10 and 7 jumps from 20, so 13 is closer to 10.", ["Count jumps to 10: 3.", "Count jumps to 20: 7.", "Circle 10."],
           "Frame: “13 is closer to ___.”", "Count the jumps with a finger.", "Circling 20. Response: “Count the jumps both ways.”",
           tell="“Fewer jumps is closer.”", tools=[NT(10, 20, marks=[13])]),
@@ -237,8 +237,8 @@ def ARROWV(lo, n):
 add_support(L, {
     "prereq": [
         S(["Lay number cards 10 to 14; turn 12 and 14 face down.", "Say each number. Turn the cards up."], ["Draw the track 10 to 14.", "Touch each box and say it. Write 12 and 14."], "“1 more each box.”", [TRKT(10, 14, hide=[12, 14])]),
-        S(["Slide 15 beads on a rekenrek.", "Slide 1 more: 16."], ["Draw the track 15, ___.", "Hop 1 box forward: 16."], "“1 more is the next number: 16.”", [RK(15), TRKT(12, 18, marker=15, hide=[16])]),
-        S(["Slide 15 beads on a rekenrek.", "Slide 1 back: 14."], ["Draw the track ___, 15.", "Hop 1 box back: 14."], "“1 less is the number before: 14.”", [RK(15), TRKT(12, 18, marker=15, hide=[14])]),
+        S(["Slide 15 beads on a rekenrek.", "Slide 1 more: 16."], ["Draw the track 15, ___.", "Jump 1 box forward: 16."], "“1 more is the next number: 16.”", [RK(15), TRKT(12, 18, marker=15, hide=[16])]),
+        S(["Slide 15 beads on a rekenrek.", "Slide 1 back: 14."], ["Draw the track ___, 15.", "Jump 1 box back: 14."], "“1 less is the number before: 14.”", [RK(15), TRKT(12, 18, marker=15, hide=[14])]),
     ],
     "ido": [
         S(ARROW(0, 8), ARROWV(0, 8), "“Each mark is 1. Count the jumps from 0: 8.”", [NT(0, 10, marks=[8]), TRKT(0, 10)]),
@@ -258,7 +258,7 @@ add_support(L, {
         S(ARROW(10, 13), ARROWV(10, 13), "“From 10: 11, 12, 13.”", [NT(10, 20, marks=[13]), RK(13)]),
         S(["Put 14 crayons in rows: 10 and 4.", "Count the 10, then count on: 11, 12, 13, 14."], ["Draw 2 ten frames: 10 dots and 4 dots.", "Count on from 10: 14."], "“A ten and 4 more is 14.”", [{"k": "tenframe", "count": 14, "frames": 2}, {"k": "counters", "n": 14}]),
         S(["Put a counter on 19 on a floor number line.", "Step 1 back: 18."], ["Draw 1 jump back from 19.", "Write 18."], "“1 less goes back: 18.”", [NT(10, 20, marks=[19], jumps=[[19, 18, "-1"]]), RK(19)]),
-        S(["Put a counter on 13 on a 10 to 20 track.", "Hop to 10: 3 hops. Hop to 20: 7 hops."], ["Draw the line.", "Draw the hops to each end. Count them."], "“Fewer hops is closer: 13 is closer to 10.”", [TRKT(10, 20, marker=13)]),
+        S(["Put a counter on 13 on a 10 to 20 track.", "Jump to 10: 3 jumps. Jump to 20: 7 jumps."], ["Draw the line.", "Draw the jumps to each end. Count them."], "“Fewer jumps is closer: 13 is closer to 10.”", [TRKT(10, 20, marker=13)]),
         S(ARROW(10, 17), ["Draw the line. Find 15 in the middle.", "Count on 2 marks: 16, 17."], "“The arrow is on 17, not 16.”", [NT(10, 20, marks=[15, 17]), RK(17)]),
     ],
     "exit": [
@@ -273,7 +273,7 @@ L["warm4_guides"] = [
        S(["Put 9 counters on a ten frame.", "Say 5 for the full row, then 6 to 9."], ["Draw 9 dots on a ten frame.", "Tick each one."], "“1 box is empty: 9.”", [{"k": "tenframe", "count": 9}])),
     WG("In this box we find what comes next.", ["Say 11, 12, 13.", "Say the next number: 14.", "Write 14."], "Each box is 1 more: 13, then 14.",
        "Frame: “After 13 comes 14.”", "Point along a number track.", "Writing 41. Response: “1 ten and 4 ones: 14.”", [TRKT(10, 15, hide=[14])],
-       S(["Build 13: a ten frame and 3 more.", "Add 1 counter: 14."], ["Draw the track 11 to 14.", "Hop 1 box from 13."], "“1 more than 13 is 14.”", [{"k": "tenframe", "count": 14, "frames": 2}])),
+       S(["Build 13: a ten frame and 3 more.", "Add 1 counter: 14."], ["Draw the track 11 to 14.", "Jump 1 box from 13."], "“1 more than 13 is 14.”", [{"k": "tenframe", "count": 14, "frames": 2}])),
     WG("In this box we find the greater number.", ["Build 8 cubes and 5 cubes.", "Which tower is taller?", "Circle 8."], "8 is greater than 5: 8 cubes make a taller tower.",
        "Frame: “8 is greater than 5.”", "Build the two cube towers.", "Circling 5. Response: “Which has more?”", [{"k": "compare", "a": 8, "b": 5}],
        S(["Build towers of 8 and 5 cubes.", "Stand them side by side."], ["Draw 8 dots and 5 dots in rows.", "Match them. 8 has more."], "“8 is greater than 5.”", [{"k": "compare", "a": 8, "b": 5}])),
@@ -283,7 +283,7 @@ L["warm4_guides"] = [
 ]
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# Using a number line to 20: the problem's line with the arrow (or the hop for 1 more / 1 less, the "?" boxes for
+# Using a number line to 20: the problem's line with the arrow (or the jump for 1 more / 1 less, the "?" boxes for
 # hidden numbers; the lesson's model) first; the 20 bead rekenrek (where the number sits: 10 and some more) or the number
 # track (a box for each number, the step before the line) second; counting on from a known mark third.
 # Counting crayons: one-to-one counting (planned countmat) and the ten frame.
@@ -405,7 +405,7 @@ for _at, _n, _lo in ((0, 3, 0), (1, 11, 10)):
 set_stars(L["youdo"][2], 1)     # the arrow on 13 is the third ★
 for _i in (3, 4, 5): set_stars(L["youdo"][_i], 2)     # missing numbers, 1 more than 16 and 8 crayons follow as ★★
 _MK = "Reteach the prerequisite: 1 number for each mark. Put a counter on each mark of a number track and count."
-_MO = "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and hop 1 box forward, then 1 box back."
+_MO = "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and jump 1 box forward, then 1 box back."
 _ON = "Reteach the prerequisite: say the numbers to 20 in order. Walk a floor number track and say each number."
 _CT = "Reteach the prerequisite: count objects to 10 with 1 touch each. Move each crayon as you count it."
 fill_teacher(L, {

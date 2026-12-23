@@ -118,7 +118,7 @@ L["warm_guide"] = warm_guide(["add (fluency)", "subtract 3-digit numbers", "comp
                              "Grid paper for boxes 1 and 2; a place value chart for box 3; a teaching clock for box 4.")
 L["learn_guide"] = gd(intro="In this lesson we will count in 3s and find multiples of 3.",
                       point="Each jump of 3 is 1 more group of 3. The numbers we land on are the multiples of 3: equal groups of 3, none left over.",
-                      ell="Pre-teach 3 words: multiple, equal groups, partition. Gesture: hop a hand along the line for each jump of 3.",
+                      ell="Pre-teach 3 words: multiple, equal groups, partition. Gesture: jump a hand along the line for each jump of 3.",
                       student="“___ groups of 3 is ___. ___ × 3 = ___.” Rehearse: choral, partner, alone.",
                       tier2="Build cube towers of 3. Line them up and count in 3s: 3, 6, 9, 12.")
 
@@ -156,12 +156,12 @@ _NOTES = {
     ],
     "wedo": [
         N("In this problem we complete a number line in 3s.", "Each jump is +3, so the next box is 1 more group of 3.",
-          ["Count in 3s from 0.", "Write 15 in the first box.", "Write 21, then 24."], "Choral count with a hop gesture.", "Use the number line tool.",
+          ["Count in 3s from 0.", "Write 15 in the first box.", "Write 21, then 24."], "Choral count with a jump gesture.", "Use the number line tool.",
           "Writing 13 or 14 (counting in 1s). Response: “Each jump is 3. 12 and 3 more?”", tools=[NL(0, 24)]),
         N("In this problem we color the multiples of 3 to 30.", "Counting in 3s lands on every third number: the colored squares make a pattern.",
           ["Start at 3. Color it.", "Count on 3. Color 6.", "Keep going to 30.", "Look at the pattern."],
-          "Frame: “___ is a multiple of 3.”", "Use a finger to hop 3 squares each time.",
-          "Coloring numbers that end in 3, 6 or 9 (13, 16). Response: “Hop 3 squares from 12. Where do you land?”", tools=[HS()]),
+          "Frame: “___ is a multiple of 3.”", "Use a finger to jump 3 squares each time.",
+          "Coloring numbers that end in 3, 6 or 9 (13, 16). Response: “Jump 3 squares from 12. Where do you land?”", tools=[HS()]),
         N("In this problem we find Eman's number.", "The number is missing. Divide is the inverse of × 3: 33 ÷ 3 = 11.",
           ["The number × 3 = 33.", "Use the inverse: 33 ÷ 3.", "33 ÷ 3 = 11.", "Check: 11 × 3 = 33."],
           "Frame: “___ × 3 = 33. 33 ÷ 3 = ___.”", "Share 33 counters into groups of 3; count the groups.",
@@ -177,7 +177,7 @@ _NOTES = {
           "Frame: “7 groups of 3 is ___.”", "Use a number line in 3s.", "Writing 10 (7 + 3). Response: “7 groups of 3.”",
           tell="“Count in 3s. Use your fingers for the groups.”", tools=[NL(0, 21), MC(7)]),
         N("In this problem we count in 3s on a track.", "Each box is 3 more: 24 + 3 = 27, 30 + 3 = 33.",
-          ["Read 21, 24.", "Add 3: 27.", "Read 30. Add 3: 33."], "Frame: “3 more than ___ is ___.”", "Hop on a number line.",
+          ["Read 21, 24.", "Add 3: 27.", "Read 30. Add 3: 33."], "Frame: “3 more than ___ is ___.”", "Jump on a number line.",
           "Writing 25 and 31. Response: “Each box is +3.”", tell="“Check: is each box 3 more?”", tools=[NL(21, 36)]),
         N("In this problem we circle all the multiples of 3.", "A multiple of 3 makes equal groups of 3 with none left over.",
           ["Count in 3s to 30.", "Circle each number you say.", "Check: 9, 15, 18."],
@@ -237,8 +237,8 @@ _SUP = {
     ],
     "wedo": [
         S(["Make cube towers of 3.", "Add 1 tower for each jump.", "Count: 15, 18, 21, 24."], ["Draw the jumps of 3.", "Write the number under each jump."], "“+ 3 each jump.”", TOW, [NL(0, 24)]),
-        S(["Put a counter on 3 on a hundred square.", "Hop 3 squares. Put a counter on 6.", "Keep going to 30."], ["Color every third square."], "“Count in 3s. Color the numbers you say.”",
-          "Say the 3s aloud as you hop.", [HS()]),
+        S(["Put a counter on 3 on a hundred square.", "Jump 3 squares. Put a counter on 6.", "Keep going to 30."], ["Color every third square."], "“Count in 3s. Color the numbers you say.”",
+          "Say the 3s aloud as you jump.", [HS()]),
         S(["Take 33 counters.", "Make groups of 3.", "Count the groups: 11."], ["Draw a bar of 33.", "Split it into parts of 3.", "Count the parts."], "“÷ undoes ×. 33 ÷ 3 = 11.”",
           "Try 30 ÷ 3 = 10 first, then 1 more group.", [EG(11, 33), BM(mode="group", total=33, each=3, groups="?", answer=11)]),
         S(["Put out QR 3 for each week, 5 times.", "Count the notes in 3s: 3, 6, 9, 12, 15."], ["Draw 5 boxes. Write QR 3 in each.", "Count in 3s."], "“5 weeks of QR 3 is 5 × 3.”",

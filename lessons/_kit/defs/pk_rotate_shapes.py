@@ -69,7 +69,7 @@ L = dict(
              a="the hexagon (in the middle)", slide="Circle the same shape."),
     ],
     intro=dict(
-        vocab=[("turn", "spin it round"), ("fit", "it goes in the space"), ("match", "the same shape")],
+        vocab=[("turn", "spin it around"), ("fit", "it goes in the space"), ("match", "the same shape")],
         svg=side(shp("tri", 100), turn_arrow(60), shp("tri", 100, rot=180), gap=26),
         rule="A turned shape is still the same shape. We turn it to make it fit.",
         stem="I need to turn the shape to make it fit.",
@@ -130,7 +130,7 @@ L["guide"] = guide(
     warm="2 boxes, 3 minutes. Read each box aloud; children point first, then circle. Review: take away (last week), heavier (last term).",
     check=["Point to the square.", "Find the same shape as mine."],
     gate="if a child cannot pick out a triangle or a square the usual way up, go back to Step 1: name the shape, choose it, then add the turn.",
-    words=["<b>turn</b> = spin it round", "<b>fit</b> = it goes in the space", "<b>match</b> = the same shape"],
+    words=["<b>turn</b> = spin it around", "<b>fit</b> = it goes in the space", "<b>match</b> = the same shape"],
     tw=["“Which shape will match?”", "“Will it fit? Try it. Now turn it.”", "“How did you make the shape fit?”"],
     resources="Pattern blocks (a tub per table), picture templates (big triangle, kite, house, boat, flower) in color and outline only, a feely bag for Find my shape.",
     ido_route=["Turn one block by hand: same shape.", "Big triangle: turn the triangle point down to fit.", "Kite: turn the square onto its corner.", "Say the stem every time."],

@@ -276,7 +276,7 @@ def _jump(a, n, story=None):
 _SUP = {
     "prereq": [
         dict(concrete=["Put 6 counters on a ten frame.", "Add 1 counter.", "Count: 7. More makes it bigger."],
-             visual=["Draw a track 4 to 8. Ring 6.", "Hop 1 box right: 7."], say="“1 more than 6 is 7. 5 is 1 less.”", tools=[TFK(6), {"k": "numbertrack", "from": 4, "to": 8, "marker": 6}]),
+             visual=["Draw a track 4 to 8. Ring 6.", "Jump 1 box right: 7."], say="“1 more than 6 is 7. 5 is 1 less.”", tools=[TFK(6), {"k": "numbertrack", "from": 4, "to": 8, "marker": 6}]),
         dict(concrete=["Stand on 8 on a floor number track.", "Step back 1 at a time: 7, 6.", "One more step back: 5."],
              visual=["Point to 8, 7, 6 on the track.", "Say the next number going back: 5."], say="“Going back, each number is 1 less: 8, 7, 6, 5.”",
              tools=[{"k": "numbertrack", "from": 8, "to": 5, "hide": [5]}]),

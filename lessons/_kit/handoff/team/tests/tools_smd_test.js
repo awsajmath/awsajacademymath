@@ -12,7 +12,7 @@ const say = (c, w) => { bad++; console.log('FAIL', c.k, c.l, c.q, w); };
 (async () => {
   const b = await chromium.launch(), by = {}; C.forEach(c => (by[c.l] = by[c.l] || []).push(c));
   for (const L in by) {
-    const x = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block' }), p = await x.newPage(), errs = []; p.setDefaultTimeout(12000);
+    const x = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block' }), p = await x.newPage(), errs = []; await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.setDefaultTimeout(12000);
     p.on('pageerror', e => errs.push(String(e).slice(0, 160))); p.on('console', m => { if (/steps motion/.test(m.text())) errs.push(m.text().slice(0, 160)); });
     try {
       await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));

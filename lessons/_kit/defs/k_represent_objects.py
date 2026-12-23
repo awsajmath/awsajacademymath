@@ -200,7 +200,7 @@ def add_support(L, cards):
 NT = lambda a, b, **k: {"k": "numbertrack", "from": a, "to": b, **k}
 add_support(L, {
     "prereq": [
-        S(["Build cube towers of 5, 6 and 7 in a row.", "Build the next tower: 1 more cube. Count: 8."], ["Draw the track 5, 6, 7, ___.", "Hop a finger on 1 box: 8."],
+        S(["Build cube towers of 5, 6 and 7 in a row.", "Build the next tower: 1 more cube. Count: 8."], ["Draw the track 5, 6, 7, ___.", "Jump a finger on 1 box: 8."],
           "“After 7 comes 8. Each number is 1 more.”", [NT(5, 8, hide=[8], marker=7)]),
         S(["Put 5 counters on a ten frame, top row.", "Touch each counter and count: 5."], ["Draw a ten frame. Draw 5 dots on the top row.", "Tick each dot as you count."],
           "“A full top row is 5.”", [TFK(5)]),
@@ -244,7 +244,7 @@ L["warm4_guides"] = [
         watch="Counting a star twice. Response: “Touch each star once.”", tools=[{"k": "objects", "kind": "star", "n": 7}],
         support=S(["Put 7 counters in a line.", "Move each one as you count: 1 to 7."], ["Draw 7 dots.", "Tick each dot as you count."], "“The last number tells how many.”",
                   [{"k": "objects", "kind": "star", "n": 7}, TFK(7)])),
-    _gd(intro="In this box we count the corners of a square.", steps=["Put a finger on 1 corner.", "Go round the square. Count each corner.", "Write 4."],
+    _gd(intro="In this box we count the corners of a square.", steps=["Put a finger on 1 corner.", "Go around the square. Count each corner.", "Write 4."],
         point="A square has 4 corners, where 2 sides meet.", ell="Frame: “A square has 4 corners.”", tier2="Hold a square block. Touch each corner.",
         watch="Counting a corner twice. Response: “Start at the dot. Stop when you get back.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["vertices"]}],
         support=S(["Hold a square block.", "Put a sticker on each corner. Count: 4."], ["Draw a square.", "Dot each corner. Count the dots: 4."], "“Each corner is where 2 sides meet.”",
@@ -252,7 +252,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count on from 14.", steps=["Read 14, 15, 16.", "Say the next number.", "Write 17."],
         point="When we count, each number is 1 more: after 16 comes 17.", ell="Frame: “After 16 comes 17.”", tier2="Point along a number track from 14.",
         watch="Writing 71. Response: “1 ten and 7 ones: write 1 first, then 7.”", tools=[NT(14, 17, hide=[17], marker=16)],
-        support=S(["Build towers of 14, 15, 16 cubes (10 and some more).", "Add 1 cube: 17."], ["Draw the track 14, 15, 16, ___.", "Hop on 1 box: 17."], "“Each step on is 1 more.”",
+        support=S(["Build towers of 14, 15, 16 cubes (10 and some more).", "Add 1 cube: 17."], ["Draw the track 14, 15, 16, ___.", "Jump on 1 box: 17."], "“Each step on is 1 more.”",
                   [NT(14, 17, hide=[17], marker=16)])),
     _gd(intro="In this box we count 2 groups of apples.", steps=["Count the 3 apples.", "Count on the 2 apples: 4, 5.", "Write 5."],
         point="When we put 2 groups together, we count them all: 3 and 2 is 5.", ell="Frame: “3 and 2 is 5.”", tier2="Push 3 counters and 2 counters together. Count.",

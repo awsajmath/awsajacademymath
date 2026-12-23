@@ -262,7 +262,7 @@ def add_support(L, cards):
 
 def NEXT(row, unit, nxt, pat, tools):
     """copy the row with real shapes, ring the unit, say what comes next."""
-    return S([f"Lay real shapes in a row: {row}.", f"Put a hoop or string round each {unit}.", f"Say it again. The next one is {nxt}."],
+    return S([f"Lay real shapes in a row: {row}.", f"Put a hoop or string around each {unit}.", f"Say it again. The next one is {nxt}."],
              ["Draw the row as small shapes.", f"Ring each {unit}.", f"Draw {nxt} at the end."],
              f"“{unit[0].upper() + unit[1:]} repeats, so we can say what comes next: {nxt}.”", tools)
 
