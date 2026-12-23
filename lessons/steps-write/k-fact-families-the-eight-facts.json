@@ -143,7 +143,8 @@
     ["Start with 5. Cover the 3 green. Count what is left.", [{"k": "own", "h": 200, "marks": [["fill", 149, 121, 114, 114, "w"], ["path", "M149,121 h114 v114 h-114 Z", "b"]]}, {"k": "gk", "p": [["eq", "5 − {g:3} = [?]", 40]]}]],
     ["So write the 4 facts.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["eq", "2 + 3 = [?]", 34], ["eq", "5 − 2 = [?]", 34]], ["row", ["eq", "3 + 2 = [?]", 34], ["eq", "5 − 3 = [?]", 34]]]}]]
    ]
-  }
+  },
+  "fill": ["5", "3", "5", "2"]
  },
  "ido-1": {
   "goal": "We find: all 8 facts. The whole is 9. The parts are 5 and 4.",
@@ -375,7 +376,8 @@
     ["Turn each fact around. Now the answer is first.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["eq", "9 − {r:6} = [?]", 34], ["eq", "[?] = 9 − {r:6}", 34]], ["row", ["eq", "9 − {b:3} = [?]", 34], ["eq", "[?] = 9 − {b:3}", 34]]]}]],
     ["So write the 4 subtract facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["eq", "9 − 6 = []", 34], ["eq", "[] = 9 − 6", 34]], ["row", ["eq", "9 − 3 = []", 34], ["eq", "[] = 9 − 3", 34]]]}]]
    ]
-  }
+  },
+  "box": ["3", "3", "6", "6"]
  },
  "youdo-5": {
   "goal": "We decide: Jassim wrote 1 − 6 = 5. Is Jassim right?",
@@ -405,7 +407,8 @@
     ["Start with the whole. Take away the part 1.", [{"k": "own", "h": 170, "marks": [["path", "M44,32 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "g"], ["x", 12.400000000000002, 85.2, 39.199999999999996, 39.199999999999996]]}, {"k": "gk", "p": [["cu", [[5, "b"], [1, "r"]], {"x": 1, "per": 11}], ["eq", "[?] − [?] = [?]", 40]]}]],
     ["So circle Yes or No. Write the right fact.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[] − [] = []", 40]]}]]
    ]
-  }
+  },
+  "box": ["6", "1", "5"]
  },
  "youdo-6": {
   "goal": "We find: 2 subtract facts with 4, 6 and 10.",
@@ -438,7 +441,8 @@
     ["Start with 10. Take away the part 6.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"], ["path", "M75,3 h60 v76 h-60 Z", "b"], ["fill", 12, 16, 42, 50, "w"], ["t", 33, 41, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"x": 6, "per": 11}]], ["eq", "10 − {b:6} = [?]", 40]]}]],
     ["So write the 2 subtract facts.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "10 − [] = []", 40], ["eq", "10 − [] = []", 40]]}]]
    ]
-  }
+  },
+  "box": ["4", "6", "6", "4"]
  },
  "youdo-7": {
   "goal": "We find: all 8 facts for 1, 3 and 4.",
@@ -471,7 +475,8 @@
     ["Start with 4. Cover the 3 plain T-shirts.", [{"k": "own", "h": 170, "marks": [["fill", 110, 80, 160, 52, "w"], ["path", "M110,80 h160 v52 h-160 Z", "b"], ["path", "M2,2 h282 v64 h-282 Z", "r"]]}, {"k": "gk", "p": [["eq", "4 − {b:3} = [?]", 40]]}]],
     ["So write the 4 facts. Then turn each fact around.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["eq", "1 + 3 = []", 34], ["eq", "[] = 1 + 3", 34]], ["row", ["eq", "3 + 1 = []", 34], ["eq", "[] = 3 + 1", 34]], ["row", ["eq", "4 − 1 = []", 34], ["eq", "[] = 4 − 1", 34]], ["row", ["eq", "4 − 3 = []", 34], ["eq", "[] = 4 − 3", 34]]]}]]
    ]
-  }
+  },
+  "box": ["4", "4", "4", "4", "3", "3", "1", "1"]
  },
  "exit-0": {
   "goal": "We find: the subtract facts. The whole is 7. The parts are 2 and 5.",
@@ -520,7 +525,8 @@
     ["One part is 1. Look for the other part.", [{"k": "own", "h": 190, "marks": [["path", "M56,44 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "g"], ["path", "M108,148 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0", "b"]]}, {"k": "gk", "p": [["eq", "{g:5} = {b:1} + [?]", 40]]}]],
     ["So write the other part in the box.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["eq", "5 = 1 + []", 40]]}]]
    ]
-  }
+  },
+  "box": ["4"]
  },
  "wedo-3": {
   "goal": "We decide: are there 4 more facts for 1, 8 and 9?",

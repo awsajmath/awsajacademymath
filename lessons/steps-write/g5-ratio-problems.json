@@ -197,7 +197,8 @@
     ["Colder means go down. Go down 3 first. You are at 0.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 0, "3 down"]]}],
     ["So go down 2 more, because 5 is 3 and 2. Write the number you land on.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "vert": true, "pts": [[3, "start", "r"]], "jumps": [[3, 0, "3 down"], [0, -2, "2 down"]], "ask": [-2]}]
    ]
-  }
+  },
+  "fill": ["−2"]
  },
  "warm-2": {
   "goal": "We find: the third angle of the triangle.",
@@ -220,7 +221,8 @@
     ["Put the 3 corners together. They make a straight line: 180°.", {"k": "angle", "parts": [[70, "70°"], [50, "50°"], [60, "?"]], "turn": 180}],
     ["So add 70 and 50. Take that away from 180. Write the third angle.", {"k": "bar", "rows": [{"parts": [[70, "70°", "o"], [50, "50°", "g"], [60, "?", "", "d"]], "top": "180°"}]}]
    ]
-  }
+  },
+  "fill": ["60°"]
  },
  "warm-3": {
   "goal": "We find: 3 fourths of 20.",
@@ -275,7 +277,8 @@
     ["10 apples is 10 groups. Multiply the 1 by 10. Do the same to the 3.", {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "3"], ["10", ""]], "hr": [1], "side": [[0, 1, "× 10"]]}],
     ["So write the oranges for 10 apples. Is it 13? Circle True or False.", {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "3"], ["10", "?"]], "hr": [1], "side": [[0, 1, "× 10"]]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "wedo-3": {
   "goal": "We find: the ratio that is the same as 2 : 3.",
@@ -305,7 +308,8 @@
     ["Look at 12 : 13. 12 red is 6 groups of 2. 6 groups of 3 blue is 18, not 13.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["12", "18"]], "hr": [1], "side": [[0, 1, "× 6"]]}],
     ["So write the blue for 4 red. Circle the ratio that matches.", [{"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}, {"k": "cards", "items": ["a) 4 : 5", "b) 4 : 6", "c) 3 : 4", "d) 12 : 13"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-4": {
   "goal": "We decide: which ratios are the same as 1 : 4.",
@@ -369,7 +373,8 @@
     ["Wafa adds 3 to both: 5 red and 6 blue. But 6 blue go with 4 red, not 5.", {"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "6"], ["5", "6"]], "hr": [1, 2]}],
     ["So decide if 5 : 6 is the same as 2 : 3. Write what you do to both numbers.", [{"k": "tab", "head": ["red", "blue"], "rows": [["2", "3"], ["4", "6"]], "hr": [1], "side": [[0, 1, "× 2"]]}, {"k": "eq", "rows": ["To keep a ratio the same, I ? both."]}]]
    ]
-  }
+  },
+  "fill": ["×"]
  },
  "pre-0": {
   "goal": "We find: how many blue beads for every 2 red beads.",
@@ -392,7 +397,8 @@
     ["There are 2 red beads. Now look at the blue beads.", [{"k": "own", "marks": [["path", "M91,10 H211 V52 H91 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["2 red : ? blue"]}]],
     ["So count the blue beads. Finish the sentence: For every 2 red beads, there are ? blue beads.", [{"k": "own", "marks": [["path", "M91,10 H211 V52 H91 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["2 red : ? blue"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-0": {
   "goal": "We find: how many oranges go with 6 apples.",
@@ -422,7 +428,8 @@
     ["1 × 6 = 6. We must do the same to the oranges. Draw 6 groups of 3.", [{"k": "own", "marks": [["path", "M386,98 H494 V170 H386 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "bar", "rows": [{"n": [6, 3, "3", "o"], "top": "?", "lab": "oranges"}]}]],
     ["So work out 3 × 6. Write the number of oranges in the empty box.", [{"k": "own", "marks": [["path", "M240,132 H380 V196 H240 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "eq", "rows": ["3 × 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["18", "18"]
  },
  "youdo-0": {
   "goal": "We find: how many students go with 4 teachers.",
@@ -452,7 +459,8 @@
     ["1 × 4 = 4. We must do the same to the students. Draw 4 groups of 5.", [{"k": "own", "marks": [["path", "M386,98 H494 V170 H386 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "bar", "rows": [{"n": [4, 5, "5", "g"], "top": "?", "lab": "students"}]}]],
     ["So work out 5 × 4. Write the number of students in the empty box.", [{"k": "own", "marks": [["path", "M240,132 H380 V196 H240 Z", "r"], ["t", 310, 164, "?", "r", 34]], "h": 170, "crop": [-20, 0, 520, 200]}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["20", "20"]
  },
  "youdo-1": {
   "goal": "We find: how many red beads and blue beads there are.",
@@ -514,7 +522,8 @@
     ["4 × 5 = 20. Do the same to the 3 pens.", [{"k": "own", "marks": [["path", "M184,196 H464 V260 H184 Z", "r"], ["t", 394, 164, "?", "r", 34], ["t", 254, 228, "?", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"n": [5, 3, "3", "b"], "lab": "pens", "top": "?"}]}]],
     ["So work out both. Write the pencils in row 2 and the pens in row 3.", [{"k": "own", "marks": [["t", 394, 164, "?", "r", 34], ["t", 254, 228, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["4 × 2 = ?", "3 × 5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["8", "15", "8", "15"]
  },
  "youdo-6": {
   "goal": "We find: how many girls there are.",

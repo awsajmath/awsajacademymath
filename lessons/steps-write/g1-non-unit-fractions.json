@@ -206,7 +206,8 @@
     ["Now count the balls with a ring.", [{"k": "own", "marks": [["path", "M23 76H51", "r"], ["path", "M95 76H123", "r"]], "crop": [0, 0, 218, 84]}, {"k": "eq", "rows": ["?/3"]}]],
     ["So write the top number: how many have a ring?", [{"k": "own"}, {"k": "eq", "rows": ["?/3"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "wedo-1": {
   "goal": "We find: the shaded fraction.",
@@ -376,7 +377,8 @@
     ["Now count the apples with a ring.", [{"k": "own", "marks": [["path", "M21 72H49", "r"], ["path", "M83 72H111", "r"], ["path", "M145 72H173", "r"]], "crop": [0, 0, 256, 80]}, {"k": "eq", "rows": ["?/4"]}]],
     ["So write the top number: how many have a ring?", [{"k": "own"}, {"k": "eq", "rows": ["?/4"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-5": {
   "goal": "We find: how to shade 2/5 of the bar.",
@@ -486,6 +488,7 @@
     ["Now look at the ones in 45 and 40. Which has fewer ones?", [{"k": "own", "marks": [["path", "M5 5H83V63H5Z", "r"], ["path", "M201 5H279V63H201Z", "r"]], "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 60}]]}]],
     ["So write the 3 numbers in order. Smallest first.", [{"k": "own", "h": 90}, {"k": "eq", "rows": ["_ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["40", "45", "54"]
  }
 }

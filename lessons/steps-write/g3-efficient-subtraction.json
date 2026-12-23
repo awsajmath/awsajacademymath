@@ -271,7 +271,8 @@
     ["The next jump goes from 3,000 to 3,008. It is 8.", {"k": "own", "marks": [["ring", 250, 12, 46, 28]]}],
     ["So put the 2 jumps together. Add 10 and 8. Write the answer.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "10", "o"], [8, "8", "g"]], "top": "?"}]}]]
    ]
-  }
+  },
+  "fill": ["18"]
  },
  "ido-1": {
   "goal": "We find: what stays the same when we take 1 off both towers.",
@@ -334,7 +335,8 @@
     ["Start with the ones: 9 − 7. We can do it. We do not exchange.", {"k": "own", "marks": [["ring", 183, 33, 46, 96]]}],
     ["So subtract the ones, the tens and the hundreds. Write the answer.", {"k": "own"}]
    ]
-  }
+  },
+  "box": [null, "3", "5", "2"]
  },
  "wedo-0": {
   "goal": "We find: 704 − 696.",
@@ -426,7 +428,8 @@
     ["Start with the ones: 9 − 4. We do not exchange.", {"k": "own", "marks": [["ring", 183, 33, 46, 96]]}],
     ["So subtract in each column. Write one digit in each box.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["3", "8", "5", "5"]
  },
  "youdo-1": {
   "goal": "We find: 1,902 − 1,894.",

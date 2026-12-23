@@ -6,6 +6,7 @@
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const [PORT, ONLY] = [process.argv[2] || 8991, process.argv[3] || ''], SHOT = process.env.SHOT, [VW, VH] = (process.env.SIZE || '1366x768').split('x').map(Number);
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 // [lesson, problem, tool, the moves it has (rows, deal, color, cut, look, own; '' = none asked for)]
 const CASES = [
   ['g3-multiply-three-numbers', 'pre-1', 'array', 'rows look'],
@@ -33,7 +34,7 @@ const CASES = [
   ['g5-mental-calculations-and-estimation', 'ido-2', 'areamodel', 'box'],
   ['g4-efficient-division', 'pre-2', 'areamodel', 'box'],
   ['g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model', 'ido-0', 'areamodel', 'rows cut'],
-  ['g4-efficient-division', 'wedo-0', 'areamodel', 'deal'],
+  ['g4-efficient-division', 'wedo-0', 'areamodel', 'box'],
   ['g5-find-the-area-of-a-rectangle-with-fractional-side-lengths', 'ido-0', 'areamodel', ''],
   ['g1-make-equal-groups-sharing', 'wedo-3', 'sharemat', 'plate'],
   ['g2-divide-by-3', 'exit-0', 'sharemat', 'plate'],
@@ -64,7 +65,7 @@ const CASES = [
 (async () => {
   const b = await chromium.launch(); let pass = 0, fail = 0;
   const LIST = process.env.ONE ? [process.env.ONE.split(' ')] : CASES.filter(c => !ONLY || c[2] === ONLY || c[0] === ONLY);
-  for (const [L, Q, K, MV] of LIST) {
+  for (const [L, Q, K, MV] of LIST.filter(PART)) {
     const p = await b.newPage({ viewport: { width: VW, height: VH } }), id = `${K} ${L} ${Q}`, errs = [], did = []; let bad = '';
     p.on('pageerror', e => errs.push(e.message));
     const C = (f, a) => p.evaluate(`(()=>{const c=AwsajTK.live().filter(x=>x.root.isConnected).pop();return (${f})(c,${JSON.stringify(a === undefined ? null : a)})})()`);

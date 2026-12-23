@@ -391,7 +391,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["28"]
  },
  "wedo-1": {
   "goal": "We find: how many 250 mL cups we can fill from 2 L.",
@@ -424,7 +425,8 @@
     ["There is 1 more liter, from 1,000 to 2,000. How many cups does it fill?", [{"k": "own", "marks": [], "h": 140}, {"k": "line", "lo": 0, "hi": 2000, "step": 250, "lab": 1000, "u": " mL", "jumps": [[0, 1000, "4 cups"], [1000, 2000, "? cups"]]}]],
     ["So put the cups from the 2 liters together. Write how many cups.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["2,000 ÷ 250 = ? cups"]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-6": {
   "goal": "We find: the pounds and the ounces for 1 book.",
@@ -456,7 +458,8 @@
     ["Now look at 1 book, 2 pounds. Read the card: 1 pound = 16 ounces.", [{"k": "own", "marks": [["fill", 5.5, 71.5, 52, 63, "w"], ["fill", 5.5, 71.5, 52, 63, "g"], ["t", 31.5, 103.0, "2", "b", 30], ["fill", 60.5, 71.5, 52, 63, "w"], ["fill", 60.5, 71.5, 52, 63, "g"], ["t", 86.5, 103.0, "2", "b", 30], ["fill", 115.5, 71.5, 52, 63, "w"], ["fill", 115.5, 71.5, 52, 63, "g"], ["t", 141.5, 103.0, "2", "b", 30], ["fill", 170.5, 71.5, 52, 63, "w"], ["fill", 170.5, 71.5, 52, 63, "g"], ["t", 196.5, 103.0, "2", "b", 30], ["fill", 225.5, 71.5, 52, 63, "w"], ["fill", 225.5, 71.5, 52, 63, "g"], ["t", 251.5, 103.0, "2", "b", 30], ["fill", 280.5, 71.5, 52, 63, "w"], ["fill", 280.5, 71.5, 52, 63, "g"], ["t", 306.5, 103.0, "2", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "pounds", "n": [2, 16, "1 pound"]}, {"lab": "ounces", "n": [2, 16, "16", "g"]}]}]],
     ["So find 2 groups of 16 ounces. Write the pounds and the ounces for 1 book.", [{"k": "own", "marks": [["fill", 5.5, 71.5, 52, 63, "w"], ["fill", 5.5, 71.5, 52, 63, "g"], ["t", 31.5, 103.0, "2", "b", 30], ["fill", 60.5, 71.5, 52, 63, "w"], ["fill", 60.5, 71.5, 52, 63, "g"], ["t", 86.5, 103.0, "2", "b", 30], ["fill", 115.5, 71.5, 52, 63, "w"], ["fill", 115.5, 71.5, 52, 63, "g"], ["t", 141.5, 103.0, "2", "b", 30], ["fill", 170.5, 71.5, 52, 63, "w"], ["fill", 170.5, 71.5, 52, 63, "g"], ["t", 196.5, 103.0, "2", "b", 30], ["fill", 225.5, 71.5, 52, 63, "w"], ["fill", 225.5, 71.5, 52, 63, "g"], ["t", 251.5, 103.0, "2", "b", 30], ["fill", 280.5, 71.5, 52, 63, "w"], ["fill", 280.5, 71.5, 52, 63, "g"], ["t", 306.5, 103.0, "2", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "pounds", "n": [2, 16, "1 pound"]}, {"lab": "ounces", "n": [2, 16, "16", "g"], "under": [[0, 1, "? ounces"]]}]}]]
    ]
-  }
+  },
+  "fill": [null, null, null, null, null, null, "32"]
  },
  "youdo-5": {
   "goal": "We find: the total distance that Kareem runs.",
@@ -487,6 +490,7 @@
     ["Jump 3/4 km again for the second run. Where does it end?", [{"k": "own", "marks": [["path", "M169,70 L334,70 L334,136 L169,136 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "fmt": "f4", "lab": 1, "u": " km", "jumps": [[0, 0.75, "3/4"], [0.75, 1.5, "3/4"]], "pts": [[1.5, "?"]]}]],
     ["So add 3 fourths and 3 fourths. Write the total distance.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["3/4 + 3/4 = ? km"]}]]
    ]
-  }
+  },
+  "fill": ["1 1/2 km", "6/4"]
  }
 }

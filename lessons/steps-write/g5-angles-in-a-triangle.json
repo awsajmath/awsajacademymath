@@ -338,7 +338,8 @@
     ["Compare the bars. 100 + 100 = 200 is longer than the straight line.", {"k": "bar", "rows": [{"lab": "straight line", "parts": [[90, "90", "n"], [90, "90", "n"]]}, {"lab": "2 obtuse", "parts": [[100, "100", "o"], [100, "100", "g"]]}]}],
     ["So decide: is Ahmed right? 2 obtuse angles are more than 90 + 90. Write that total.", {"k": "bar", "rows": [{"lab": "straight line", "parts": [[90, "90", "n"], [90, "90", "n"]], "under": [[0, 1, "?"]]}, {"lab": "2 obtuse", "parts": [[100, "100", "o"], [100, "100", "g"]]}]}]
    ]
-  }
+  },
+  "fill": ["180"]
  },
  "wedo-3": {
   "goal": "We find: the set that can be the angles of a triangle.",
@@ -461,6 +462,11 @@
     ["70 + 50 = 120. The first two angles make 120°.", [{"k": "own", "h": 170, "marks": [["ring", 78, 382, 112, 68], ["ring", 382, 388, 112, 68]]}, {"k": "bar", "rows": [{"parts": [[70, "70", "o"], [50, "50", "g"], [60, "60", "p"]], "under": [[0, 1, "120"]]}]}]],
     ["Now add 60 to 120. What is the whole bar?", [{"k": "own", "h": 170, "marks": [["ring", 78, 382, 112, 68], ["ring", 382, 388, 112, 68], ["ring", 164, 129, 112, 68]]}, {"k": "bar", "rows": [{"parts": [[70, "70", "o"], [50, "50", "g"], [60, "60", "p"]], "under": [[0, 1, "120"]], "top": "?"}]}]],
     ["So look at the 3 corners together. What line do they make? Write the sum.", [{"k": "own", "h": 170}, {"k": "angle", "parts": [[70, "70°", "o"], [50, "50°", "g"], [60, "60°", "p"]], "turn": 180}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 170, "marks": [["ring", 78, 382, 112, 68], ["ring", 382, 388, 112, 68]]}, {"k": "bar", "rows": [{"parts": [[70, "70", "o"], [50, "50", "g"], [60, "60", "p"]], "under": [[0, 1, "?"]]}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 78, 382, 112, 68], ["ring", 382, 388, 112, 68], ["ring", 164, 129, 112, 68]]}, {"k": "bar", "rows": [{"parts": [[70, "70", "o"], [50, "50", "g"], [60, "60", "p"]], "under": [[0, 1, "120"]], "top": "?"}]}],
+    [{"k": "own", "h": 170}, {"k": "angle", "parts": [[70, "70°", "o"], [50, "50°", "g"], [60, "60°", "p"]], "turn": 180}, {"k": "gk", "p": [["eq", "70 + 50 + 60 = {b:180°}", 34]]}]
    ]
   }
  },
@@ -492,6 +498,11 @@
     ["Put the two known angles together: 45 + 60 = ?", [{"k": "own", "h": 150, "marks": [["ring", 137, 276, 114, 70], ["ring", 409, 276, 114, 70]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[45, "45°", "o"], [60, "60°", "g"], [75, "x", "p"]], "under": [[0, 1, "?"]]}]}]],
     ["45 + 60 = 105. The two known angles make 105°.", [{"k": "own", "h": 150, "marks": [["ring", 137, 276, 114, 70], ["ring", 409, 276, 114, 70]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[45, "45°", "o"], [60, "60°", "g"], [75, "x", "p"]], "under": [[0, 1, "105°"]]}]}]],
     ["So take 105 away from 180 to find x. Circle True or False.", [{"k": "own", "h": 170, "marks": [["ring", 343, 107, 50, 50]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 150, "marks": [["ring", 137, 276, 114, 70]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[45, "45°", "o"], [135, "135°", "w"]]}]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 137, 276, 114, 70], ["ring", 409, 276, 114, 70]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[45, "45°", "o"], [60, "60°", "g"], [75, "x", "p"]], "under": [[0, 1, "105°"]]}]}],
+    [{"k": "own", "h": 150, "marks": [["t", 364, 192, "75°", "b", 22]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[45, "45°", "o"], [60, "60°", "g"], [75, "x = 75°", "p"]], "under": [[0, 1, "105°"]]}]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },
@@ -524,6 +535,7 @@
     ["Find 1 part: share 120 into 3 equal parts.", [{"k": "own", "h": 150, "marks": [["ring", 426, 277, 50, 48], ["ring", 201, 110, 50, 50]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [120, "120°", "w"]]}, {"parts": [[60, "60°", "o"], [40, "?", "g"], [40, "?", "p"], [40, "?", "p"]], "under": [[1, 3, "120 ÷ 3"]]}]}]],
     ["So write 1 part for x. Write 2 parts together for y.", [{"k": "own", "h": 150, "marks": [["ring", 426, 277, 50, 48], ["ring", 201, 110, 50, 50]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [120, "120°", "w"]]}, {"parts": [[60, "60°", "o"], [40, "1 part", "g"], [40, "1 part", "p"], [40, "1 part", "p"]], "under": [[1, 1, "x = ?"], [2, 3, "y = ?"]]}]}]]
    ]
-  }
+  },
+  "fill": ["40°", "80°"]
  }
 }

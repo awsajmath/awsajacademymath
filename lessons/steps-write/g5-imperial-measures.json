@@ -243,7 +243,8 @@
     ["Make 240 with 160 and 80. Draw a bar.", [{"k": "own", "h": 170, "marks": [["ring", 2, 124, 404, 60], ["ring", 2, 184, 404, 60]]}, {"k": "bar", "rows": [{"top": "240 ounces", "parts": [[160, "160", "o"], [80, "80", "g"]], "under": [[0, 0, "10 pounds"], [1, 1, "5 pounds"]]}]}]],
     ["So add the pounds. Write the total in the empty box.", {"k": "own", "marks": [["ring", 2, 124, 404, 60], ["ring", 2, 184, 404, 60], ["t", 104, 274, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["15"]
  },
  "wedo-2": {
   "goal": "We decide: <, > or = for 14 pounds and 96 ounces.",
@@ -391,7 +392,8 @@
     ["Draw the 4 gallons bigger. Each gallon is 8 pints.", {"k": "bar", "rows": [{"top": "4 gallons", "n": [4, 8, "8 pints", "b"]}]}],
     ["So write the gallons. Then write 4 groups of 8 pints.", [{"k": "bar", "rows": [{"top": "4 gallons", "n": [4, 8, "8 pints", "b"], "under": [[0, 3, "?"]]}]}, {"k": "eq", "rows": ["4 × 8 = ? pints"]}]]
    ]
-  }
+  },
+  "fill": ["32", "32"]
  },
  "youdo-7": {
   "goal": "We decide: <, > or = for 3 feet and 40 inches.",
@@ -482,7 +484,8 @@
     ["Draw the 4 ounces at the end.", {"k": "bar", "rows": [{"parts": [[16, "16 oz", "o"], [16, "16 oz", "o"], [4, "4 oz", "g"]], "under": [[0, 1, "2 pounds"]]}]}],
     ["So add the parts and write the ounces.", [{"k": "bar", "rows": [{"parts": [[16, "16 oz", "o"], [16, "16 oz", "o"], [4, "4 oz", "g"]], "under": [[0, 1, "2 pounds"]], "top": "?"}]}, {"k": "eq", "rows": ["32 + 4 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["36", "36"]
  },
  "warm-2": {
   "goal": "We find: 2,450 ÷ 5 = ?",

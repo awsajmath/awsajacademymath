@@ -90,7 +90,8 @@
     ["Look at the second square. 5 columns are full. Each column is 1 tenth.", [{"k": "own", "marks": [["path", "M238,4 H338 V204 H238 Z", "y"]], "h": 150}, {"k": "pv", "cols": "O . t h", "rows": ["1.5?"], "hl": ["t"]}]],
     ["So look at the last small square. Write the hundredths. Then write the decimal.", [{"k": "own", "marks": [["path", "M338,4 H358 V24 H338 Z", "r"]], "h": 150}, {"k": "pv", "cols": "O . t h", "rows": ["1.5?"], "hl": ["h"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "wedo-0": {
   "goal": "We find: the fraction and the decimal.",
@@ -165,7 +166,8 @@
     ["Make this gap bigger. Cut it into 10 parts. Each part is 1 hundredth.", [{"k": "own", "marks": [["ring", 222, 74, 78, 44]], "h": 140}, {"k": "line", "lo": 0.3, "hi": 0.4, "step": 0.01, "fmt": "d2", "lab": [0.3, 0.4]}]],
     ["So count the hundredths from 0.3 to the arrow. Write the decimal.", [{"k": "own", "marks": [["ring", 222, 74, 78, 44]], "h": 140}, {"k": "line", "lo": 0.3, "hi": 0.4, "step": 0.01, "fmt": "d2", "lab": [0.3, 0.4], "pts": [[0.35, "?", "o"]], "jumps": [[0.3, 0.31, ""], [0.31, 0.32, ""]]}]]
    ]
-  }
+  },
+  "fill": ["0.35"]
  },
  "wedo-3": {
   "goal": "We decide: is 40/100 = 0.40 = 0.4 true?",
@@ -306,7 +308,8 @@
     ["In the third square, 2 columns are full. Each column is 1 tenth.", [{"k": "own", "marks": [["path", "M392,4 H424 V164 H392 Z", "y"]], "h": 140}, {"k": "pv", "cols": "O . t h", "rows": ["2.2?"], "hl": ["t"]}]],
     ["So count the small squares that are left. Write the hundredths and the decimal.", [{"k": "own", "marks": [["path", "M424,4 H440 V52 H424 Z", "r"]], "h": 140}, {"k": "pv", "cols": "O . t h", "rows": ["2.2?"], "hl": ["h"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-5": {
   "goal": "We decide: which decimal is 7/100?",
@@ -366,7 +369,8 @@
     ["The wholes go before the decimal point. Tenths and hundredths go after it.", {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}],
     ["So write the wholes, the point, the tenths and the hundredths.", {"k": "eq", "rows": ["2 55/100 = ?"]}]
    ]
-  }
+  },
+  "fill": ["2.55"]
  },
  "pre-1": {
   "goal": "We find: how many hundredths are in 1 whole.",
@@ -457,6 +461,11 @@
     ["Look at the rectangle. It is 8 cm long and 6 cm wide.", {"k": "own", "marks": []}],
     ["Fill it with 1 cm squares. One row has 8 squares.", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "6 cm"}]],
     ["So count the rows. Work out 6 rows of 8. Write the area in cm².", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 16, "top": "8 cm", "side": "6 cm"}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "6 cm"}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "6 cm"}],
+    [{"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 48, "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["6 × 8 = 48", "Area = 48 cm²"], "size": 30}]
    ]
   }
  }

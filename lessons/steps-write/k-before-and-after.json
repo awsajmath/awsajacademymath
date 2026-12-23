@@ -106,7 +106,8 @@
     ["29 is 2 tens and 9 ones. Add 1 more.", [{"k": "own", "h": 120, "marks": [["ring", 133, 5, 62, 58]]}, {"k": "gk", "p": [["b10", 0, 2, 9, {"a": [0, 0, 1], "lab": "?"}]]}]],
     ["So say the number after 29. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
    ]
-  }
+  },
+  "box": ["30"]
  },
  "pre-0": {
   "goal": "We decide: what do we do first in the morning?",
@@ -190,6 +191,12 @@
     ["Look at wake up and breakfast. Which is first in the day?", {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
     ["Look at school and breakfast. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
     ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M342,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"], ["t", 79, 203.5, "3", "b", 46], ["t", 249, 203.5, "1", "b", 46], ["t", 419, 203.5, "2", "b", 46]]}
    ]
   }
  },
@@ -312,7 +319,8 @@
     ["It is night. Which is first: brush your teeth or sleep?", [{"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]],
     ["So circle the word: before or after.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "I brush my teeth ? bed.", "k", 30], ["opt", ["before", "after"]]]}]]
    ]
-  }
+  },
+  "fill": ["before"]
  },
  "youdo-0": {
   "goal": "We find: what happens first.",
@@ -341,6 +349,12 @@
     ["Look at wake up. Where are you?", {"k": "own", "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}],
     ["Look at school. Can you go there asleep?", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"]]}],
     ["So circle what happens first.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"]]},
+    [{"k": "own", "marks": [["ring", 193, 1, 177, 191]], "h": 260}, {"k": "gk", "p": [["trk", ["first: wake up", "next: school"], {}]]}]
    ]
   }
  },
@@ -372,6 +386,12 @@
     ["Look at school and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
     ["Look at breakfast and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
     ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M342,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"], ["t", 79, 203.5, "2", "b", 46], ["t", 249, 203.5, "3", "b", 46], ["t", 419, 203.5, "1", "b", 46]]}
    ]
   }
  },
@@ -409,7 +429,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["before"]
  },
  "youdo-2": {
   "goal": "We find: when we eat breakfast.",
@@ -531,6 +552,12 @@
     ["Look at play and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
     ["Look at bed and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"], ["path", "M342,2 h157 v166.5 h-157 Z", "b"]]}],
     ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M342,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M172,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h157 v166.5 h-157 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M45,173.5 h68 v60 h-68 Z", "b"], ["path", "M215,173.5 h68 v60 h-68 Z", "b"], ["path", "M385,173.5 h68 v60 h-68 Z", "b"], ["t", 79, 203.5, "3", "b", 46], ["t", 249, 203.5, "2", "b", 46], ["t", 419, 203.5, "1", "b", 46]]}
    ]
   }
  },
@@ -560,6 +587,12 @@
     ["Think of ideas. What do you do after school?", {"k": "gk", "p": [["row", ["em", "⚽", "play", 70], ["em", "📖", "read", 70], ["em", "🍽️", "eat dinner", 70], ["em", "❓", "your idea", 70]]]}],
     ["Choose one. Say the sentence.", {"k": "gk", "p": [["row", ["em", "⚽", "play", 70], ["em", "📖", "read", 70], ["em", "🍽️", "eat dinner", 70], ["em", "❓", "your idea", 70]], ["t", "After school, I ?", "k", 30]]}],
     ["So draw your picture in the box.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 2}]]}],
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 2}]]}],
+    {"k": "gk", "p": [["row", ["em", "⚽", "play", 70], ["em", "📖", "read", 70], ["em", "🍽️", "eat dinner", 70], ["em", "❓", "your idea", 70]]]},
+    [{"k": "own", "marks": [["t", 150, 120, "🌳", "k", 130], ["t", 290, 130, "🏃", "k", 130], ["t", 420, 170, "⚽", "k", 64], ["t", 505, 60, "☀️", "k", 64]]}, {"k": "gk", "p": [["t", "After school, I play.", "b", 32]]}]
    ]
   },
   "note": "Any activity that comes after school is right."
@@ -592,6 +625,12 @@
     ["Look at breakfast and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M152,2 h137 v149.5 h-137 Z", "b"], ["path", "M302,2 h137 v149.5 h-137 Z", "b"]]}],
     ["Look at bed and wake up. Which is first in the day?", {"k": "own", "marks": [["path", "M2,2 h137 v149.5 h-137 Z", "b"], ["path", "M302,2 h137 v149.5 h-137 Z", "b"]]}],
     ["So write 1, 2, 3 in the boxes.", {"k": "own", "marks": [["path", "M35,156.5 h68 v60 h-68 Z", "b"], ["path", "M185,156.5 h68 v60 h-68 Z", "b"], ["path", "M335,156.5 h68 v60 h-68 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M302,2 h137 v149.5 h-137 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M152,2 h137 v149.5 h-137 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M2,2 h137 v149.5 h-137 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M35,156.5 h68 v60 h-68 Z", "b"], ["path", "M185,156.5 h68 v60 h-68 Z", "b"], ["path", "M335,156.5 h68 v60 h-68 Z", "b"], ["t", 69, 186.5, "3", "b", 46], ["t", 219, 186.5, "2", "b", 46], ["t", 369, 186.5, "1", "b", 46]]}
    ]
   }
  },

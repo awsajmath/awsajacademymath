@@ -150,6 +150,13 @@
     ["Row 2: split 905 dh into hundreds and the rest.", [{"k": "own", "marks": [["ring", 2, 134, 494, 62]], "h": 150}, {"k": "gk", "p": [["pw", "905 dh", ["900 dh", "5 dh"]]]}]],
     ["Change the 900 dh to riyals. 100 dh is QR 1. The 5 dh stays.", [{"k": "own", "marks": [["ring", 2, 134, 494, 62]], "h": 150}, {"k": "tab", "head": ["dirhams", "100", "200", "300", "...", "900"], "rows": [["riyals", "QR 1", "QR 2", "QR 3", "...", "?"]], "first": true}]],
     ["So write the 2 missing amounts in the table.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 2, 70, 494, 62]], "h": 150}, {"k": "bar", "rows": [{"top": "? dh", "parts": [[100, "100 dh", "g"], [100, "100 dh", "g"], [30, "30", "y"]], "under": [[0, 1, "QR 2"]]}]}],
+    [{"k": "own", "marks": [["ring", 2, 70, 494, 62]], "h": 150}, {"k": "bar", "rows": [{"top": "? dh", "parts": [[100, "100 dh", "g"], [100, "100 dh", "g"], [30, "30", "y"]], "under": [[0, 1, "QR 2"]]}]}],
+    [{"k": "own", "marks": [["ring", 2, 134, 494, 62]], "h": 150}, {"k": "gk", "p": [["pw", "905 dh", ["900 dh", "5 dh"]]]}],
+    [{"k": "own", "marks": [["ring", 2, 134, 494, 62]], "h": 150}, {"k": "tab", "head": ["dirhams", "100", "200", "300", "...", "900"], "rows": [["riyals", "QR 1", "QR 2", "QR 3", "...", "?"]], "first": true}],
+    {"k": "own", "marks": [["fill", 310, 74, 180, 52, "w"], ["t", 399, 100, "230 dh", "b", 40], ["fill", 10, 138, 288, 52, "w"], ["t", 154, 164, "QR 9 and 5 dh", "b", 40]]}
    ]
   }
  },

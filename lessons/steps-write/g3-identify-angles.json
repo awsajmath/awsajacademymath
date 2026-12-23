@@ -362,6 +362,13 @@
     ["Put the corner of the checker on the point. The sides make a right angle.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"]]}],
     ["Your angle must be less. The second line must go inside the checker, in the yellow part.", {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"]]}],
     ["So draw the second line from the point, in the yellow part. Then draw one more angle.", {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["fill", 187, 85, 102, 102, "y"], ["line", 187, 187, 289, 187, "b"], ["dot", 187, 187, "b"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["path", "M17 187H119V85H17Z", "g"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 85, 85, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 85, 85, "b"], ["dot", 17, 187, "b"], ["fill", 187, 85, 102, 102, "y"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 289, 119, "b"], ["dot", 187, 187, "b"]]},
+    {"k": "own", "marks": [["fill", 17, 85, 102, 102, "y"], ["fill", 187, 85, 102, 102, "y"], ["path", "M17 187H119V85H17Z", "g"], ["path", "M187 187H289V85H187Z", "g"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 85, 85, "b"], ["dot", 17, 187, "b"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 289, 119, "b"], ["dot", 187, 187, "b"]]}
    ]
   },
   "note": "Many answers are possible. Each angle that turns less than a right angle is correct."
@@ -426,6 +433,13 @@
     ["Put a point on a dot. Draw a line along the dots.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]}],
     ["Put the corner of the checker on the point. Put one side on your line.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"]]}],
     ["So draw the second line along the checker. Add the square mark. Then do it again.", {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"], ["path", "M17.0 187.0L119.0 187.0L119.0 85.0L17.0 85.0Z", "g"], ["line", 187, 187, 289, 187, "b"], ["dot", 187, 187, "b"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 17, 85, "b"], ["dot", 17, 187, "b"]]},
+    {"k": "own", "marks": [["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 17, 85, "b"], ["dot", 17, 187, "b"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 187, 85, "b"], ["dot", 187, 187, "b"]]},
+    {"k": "own", "marks": [["path", "M17 187H119V85H17Z", "g"], ["path", "M187 187H289V85H187Z", "g"], ["line", 17, 187, 119, 187, "b"], ["line", 17, 187, 17, 85, "b"], ["dot", 17, 187, "b"], ["line", 187, 187, 289, 187, "b"], ["line", 187, 187, 187, 85, "b"], ["dot", 187, 187, "b"], ["path", "M17 169H35V187", "r"], ["path", "M187 169H205V187", "r"]]}
    ]
   },
   "note": "Many answers are possible. The angles can be turned any way."

@@ -47,6 +47,12 @@
     ["Start again. Draw a side of 3 spaces.", {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["t", 237, 56, "3", "g", 22]]}],
     ["Turn. Draw a side of 2 spaces.", {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["line", 282, 72, 282, 132, "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]]}],
     ["So finish it. Are the 2 rectangles the same? Circle Yes or No.", [{"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["line", 282, 72, 282, 132, "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22]]},
+    {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["line", 192, 72, 282, 72, "g"], ["line", 282, 72, 282, 132, "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]]},
+    {"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["path", "M192 72L282 72L282 132L192 132Z", "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]]},
+    [{"k": "own", "marks": [["path", "M42 72L132 72L132 132L42 132Z", "b"], ["t", 87, 56, "3", "b", 22], ["t", 146, 102, "2", "b", 22], ["path", "M192 72L282 72L282 132L192 132Z", "g"], ["t", 237, 56, "3", "g", 22], ["t", 297, 102, "2", "g", 22]], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -192,6 +198,12 @@
     ["Draw 4 dots for the 4 vertices.", {"k": "own", "marks": [["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]]}],
     ["Join the vertices with straight lines. Start each line at a vertex.", {"k": "own", "marks": [["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]]}],
     ["So join all the vertices. Then count the sides. Write the number.", [{"k": "own", "marks": [["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["line", 132, 192, 72, 72, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]], "h": 290}, {"k": "eq", "rows": ["? sides"], "size": 26}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]]},
+    {"k": "own", "marks": [["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]]},
+    [{"k": "own", "marks": [["line", 72, 72, 132, 12, "b"], ["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["line", 132, 192, 72, 72, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]], "h": 290}, {"k": "eq", "rows": ["? sides"], "size": 26}],
+    [{"k": "own", "marks": [["line", 72, 72, 132, 12, "b"], ["line", 132, 12, 192, 72, "b"], ["line", 192, 72, 132, 192, "b"], ["line", 132, 192, 72, 72, "b"], ["dot", 132, 12, "r"], ["dot", 192, 72, "r"], ["dot", 132, 192, "r"], ["dot", 72, 72, "r"]], "h": 290}, {"k": "gk", "p": [["eq", "{b:4} sides", 36]]}]
    ]
   },
   "note": "Many shapes are correct: any shape with 4 straight sides that is not a square or a rectangle."
@@ -224,7 +236,8 @@
     ["A triangle has 3 sides. Compare it with Mo's shape.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["sh", "triangle", {"n": 1, "z": 150}]]}]],
     ["So can it be a triangle? Circle Yes or No. Write the sides you see.", [{"k": "own", "h": 220}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "I can see [?] sides.", 28]]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-0": {
   "goal": "We find: how to draw a square, and its sides and vertices.",
@@ -271,6 +284,13 @@
     ["Turn. Draw a short side. Count 2 squares down.", {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"]]}],
     ["Turn. Draw 6 squares back.", {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["t", 132, 150, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]]}],
     ["So draw the last short side. Count the sides and the vertices.", [{"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]], "h": 280}, {"k": "eq", "rows": ["? sides and ? vertices"], "size": 26}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["t", 132, 56, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"]]},
+    {"k": "own", "marks": [["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"]]},
+    {"k": "own", "marks": [["line", 42, 132, 42, 72, "g"], ["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["t", 132, 150, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]]},
+    [{"k": "own", "marks": [["line", 42, 132, 42, 72, "g"], ["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["t", 132, 150, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]], "h": 280}, {"k": "eq", "rows": ["? sides and ? vertices"], "size": 26}],
+    [{"k": "own", "marks": [["line", 42, 132, 42, 72, "g"], ["line", 42, 72, 222, 72, "b"], ["line", 222, 72, 222, 132, "g"], ["line", 222, 132, 42, 132, "b"], ["t", 132, 56, "6 squares", "b", 20], ["t", 272, 102, "2 squares", "g", 20], ["t", 132, 150, "6 squares", "b", 20], ["dot", 42, 72, "r"], ["dot", 222, 72, "r"], ["dot", 222, 132, "r"], ["dot", 42, 132, "r"]], "h": 280}, {"k": "gk", "p": [["eq", "{b:4} sides and {b:4} vertices", 32]]}]
    ]
   }
  },

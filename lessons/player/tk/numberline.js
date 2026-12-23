@@ -204,8 +204,9 @@
     const P = window.AwsajPlayer, L = window.LESSON || {}; let key = '';
     try { const q = P && P.currentProblem ? P.currentProblem() : null; key = q ? q.key || '' : ''; } catch (e) { key = ''; }
     if (L.best && L.best[key || 'none']) return null;                  // the data gives its own numbers
-    let el = null;
-    try { const N = window.AwsajNav, T = typeof N.toc === 'function' ? N.toc() : N.toc, it = key && T.flatMap(t => t.items).find(i => i.key === key);
+    let el = TK.partEl ? TK.partEl() : null;                          // one part of a problem with several parts: read that part only
+    if (el) key = '';
+    else try { const N = window.AwsajNav, T = typeof N.toc === 'function' ? N.toc() : N.toc, it = key && T.flatMap(t => t.items).find(i => i.key === key);
       if (it && it.slide != null) { const s = document.querySelectorAll('#stage section')[it.slide]; if (s) el = it.pick == null ? s : s.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell')[it.pick] || null; } } catch (e) { el = null; }
     el = el || TK.probEl(); if (!el) return null;
     const an = el.querySelector('.answer, .a'), txt = h => { const d = document.createElement('textarea'); d.innerHTML = h; return d.value; };
@@ -735,6 +736,43 @@
     ];
     return { eq: null, steps };
   }
+  /* a number and halfway (Tim's gap list, 23 Dec: "Is 38 closer to 30 or 40?", "Where does 43 go? left or right of 45", "Which
+     arrow shows 18?"): the ends, halfway, which side the number is on, then where it goes. place: { v, m: 'near' | 'side' | 'put' | 'arrow' } */
+  // numbers below zero on the line: put them all on it, then read it (order, the smallest, < or >, how far apart)
+  function belowDemo(S0) {
+    const { m, vs } = S0.place, F = v => String(v).replace('-', '−'), L = vs.slice().sort((x, y) => x - y), lo = L[0], hi = L[L.length - 1], n = L.length; if (n < 2 || lo >= 0 && m !== 'diff' || hi - lo > 24 || L.some(v => v < S0.a || v > S0.z)) return null;
+    const on = (S, C) => { S.hide = {}; S.marks = []; S.jumps = []; S.shown = 0; S.marker = null; S.col = { ['v' + key(0)]: C_P[1] }; L.forEach(v => { S.col['v' + key(v)] = C[v] || C_Y; }); }, all = {}, neg = L.filter(v => v < 0), dn = m === 'down', R = dn ? L.slice().reverse() : L, W = R.map(F), T = [];
+    const j = (a, b, t) => ({ a, b, t });
+    T.push({ say: `Find ${SP('g', '0')} first. Numbers below 0 are on the left of 0.`, run: S => { S.hide = {}; S.marks = []; S.col = { ['v' + key(0)]: C_P[1] }; S.marker = 0; } });
+    T.push({ say: `Find each number: ${vs.map(v => SP('y', F(v))).join(', ')}.`, run: S => on(S, all) });
+    if (m === 'diff') { const J = lo < 0 && hi > 0 ? [j(lo, 0, F(-lo)), j(0, hi, F(hi))] : [j(lo, hi, F(hi - lo))], d = hi - lo;
+      T.push({ say: J.length > 1 ? `Jump from ${F(lo)} to 0: ${SP('o', F(-lo))}. Jump from 0 to ${F(hi)}: ${SP('g', F(hi))}. ${F(-lo)} + ${F(hi)} = ${SP('a', F(d))}. The difference is ${SP('a', F(d))}.` : `Jump from ${F(lo)} to ${F(hi)}. The difference is ${SP('a', F(d))}.`, run: S => { on(S, all); S.jumps = J; S.shown = J.length; J.forEach((x, i) => { S.col['j' + i] = C_P[i]; }); }, anim: c => hopJ(c, J.map((x, i) => i)), why: 'The difference is how far apart the numbers are.', ec: `From <b>${F(lo)}</b> to <b>${F(hi)}</b> is <b>${F(d)}</b> jumps.` }); }
+    else if (m === 'high') T.push({ say: `Look for the number furthest to the right. The greatest is ${SP('a', F(hi))}.`, run: S => { on(S, { [hi]: C_A }); S.marker = hi; }, why: `Numbers get greater as we go right.`, ec: `Furthest right is greatest: <b>${F(hi)}</b>.` });
+    else if (m === 'low') T.push({ say: `Look for the number furthest to the left. The smallest is ${SP('a', F(lo))}.`, run: S => { on(S, { [lo]: C_A }); S.marker = lo; }, why: `Numbers get smaller as we go left.`, ec: `Furthest left is smallest: <b>${F(lo)}</b>.` });
+    else if (m === 'cmp') { const [a, b] = vs; T.push({ say: `${F(hi)} is further to the right, so it is greater. ${F(a)} ${SP('a', a < b ? '&lt;' : '&gt;')} ${F(b)}. ${SP('a', F(hi))} is greater.`, run: S => { on(S, { [hi]: C_A }); S.marker = hi; }, why: 'Numbers get greater as we go right.', ec: `<b>${F(hi)}</b> is greater than <b>${F(lo)}</b>.` }); }
+    else T.push({ say: `Read the numbers from ${dn ? 'right to left' : 'left to right'}: ${W.map(x => SP('a', x)).join(', ')}.`, run: S => { const C = {}; L.forEach(v => { C[v] = C_A; }); on(S, C); S.marker = R[0]; }, why: dn ? 'Numbers get smaller as we go left.' : 'Numbers get greater as we go right.', ec: dn ? 'The greatest is furthest right.' : 'The smallest is furthest left.' });
+    const z = T[T.length - 1]; z.say += TK.EQ.end(z.why, z.ec); void neg;
+    return { eq: null, steps: T };
+  }
+  function placeDemo(S0) {
+    if (S0.place.vs) return belowDemo(S0);
+    const { v, m } = S0.place, a = S0.a, z = S0.z, h = +((a + z) / 2).toFixed(6), lo = v < h - 1e-9, eq = Math.abs(v - h) < 1e-9, F = x => (+(+x).toFixed(6)).toLocaleString('en-US', { maximumFractionDigits: 6 }).replace('-', '−');
+    if (!(v >= a && v <= z)) return null;
+    const near = lo ? a : z, d = +Math.abs(v - (m === 'near' ? near : h)).toFixed(6), nm = (S, x) => { S.names = Object.assign({}, S.names, { [key(x)]: F(x) }); if (S.hide) delete S.hide[key(x)]; };
+    const quarter = Math.abs(v - near) < (z - a) / 8 ? `very close to ${F(near)}` : Math.abs(v - h) < (z - a) / 8 ? `just ${lo ? 'before' : 'after'} halfway` : `${lo ? 'before' : 'after'} halfway, between ${F(Math.min(h, near))} and ${F(Math.max(h, near))}`;
+    const steps = [
+      { say: `The line goes from ${SP('o', F(a))} to ${SP('o', F(z))}.`, run: S => { S.marks = []; [a, z].forEach(x => { nm(S, x); S.col['v' + key(x)] = C_P[0]; }); } },
+      { say: `Halfway is ${SP('g', F(h))}.`, run: S => { nm(S, h); S.col['v' + key(h)] = C_P[1]; S.marker = h; } },
+      { say: eq ? `${SP('y', F(v))} is halfway.` : m === 'arrow' ? `The arrow is ${SP('g', (lo ? 'before' : 'after') + ' halfway')}.` : `${SP('y', F(v))} is ${lo ? 'less' : 'greater'} than ${F(h)}. It is ${SP('g', (lo ? 'left' : 'right') + ' of halfway')}.`,
+        run: S => { if (m !== 'arrow' && !eq) { nm(S, v); S.col['v' + key(v)] = C_Y; } S.marker = v; } },
+    ];
+    const say = m === 'near' ? (eq ? 'It is the same distance to both ends.' : `${F(v)} is only ${F(d)} from ${F(near)}. It is closer to ${SP('a', F(near))}.`)
+      : m === 'side' ? `So ${F(v)} goes to the ${SP('a', lo ? 'left' : 'right')} of ${F(h)}.`
+      : m === 'arrow' ? `It is ${quarter}. The number is about ${SP('a', F(v))}.` : eq ? `So ${SP('a', F(v))} goes in the middle.` : `It is ${F(d)} ${lo ? 'before' : 'after'} halfway. So ${SP('a', F(v))} goes here: ${quarter}.`;
+    steps.push({ say: say + TK.EQ.end(m === 'near' ? 'The shorter jump shows the closer number.' : 'Halfway helps us find the place.', m === 'near' ? (eq ? `<b>${F(v)}</b> is halfway.` : `<b>${F(v)}</b> is closer to <b>${F(near)}</b>.`) : `Find halfway. Then find <b>${F(v)}</b>.`),
+      run: S => { nm(S, v); S.marker = v; S.col['v' + key(v)] = C_A; if (!eq) { S.jumps = [{ a: m === 'near' ? v : h, b: m === 'near' ? near : v, t: F(d) }]; S.shown = 1; S.col.j0 = C_A; } }, anim: eq ? null : c => hopJ(c, [0]) });
+    return { eq: null, steps };
+  }
   /* ---- the steps. Each step is a whole picture: { J: [{ a, b, t, c }], n: jumps on show, at: the marker, hi: { value: color },
      w: numbers shown that start as "?" } ; what is new since the step before moves (the ball hops along each new jump). */
   const Yy = x => SP('y', x), Aa = x => SP('a', x), Bb = x => `<b>${esc(x)}</b>`;
@@ -963,6 +1001,7 @@
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start), F = v => fmtV(S0, v);
+    if (S0.place) return placeDemo(S0);
     if (!(S0.jumps || []).length && /\bround/i.test(P.text || '')) { const rd = roundDemo(S0, P, F); if (rd) return rd; }
     return tell(ctx, P);
   }
@@ -1007,7 +1046,7 @@
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
       return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
-        marks, jumps, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
+        marks, jumps, place: C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : C.place && Array.isArray(C.place.vs) ? { vs: C.place.vs.map(Number).filter(Number.isFinite), m: String(C.place.m || 'up') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },

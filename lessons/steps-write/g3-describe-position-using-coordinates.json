@@ -332,7 +332,8 @@
     ["Start at 0. Jump 1 at a time to the arrow. Count each jump.", {"k": "own", "marks": [["path", "M18,36 Q38,4 58,36", "o"], ["t", 38, 8, "1", "n", 24], ["path", "M58,36 Q78,4 98,36", "o"], ["t", 78, 8, "2", "n", 24], ["path", "M98,36 Q118,4 138,36", "o"], ["t", 118, 8, "3", "n", 24], ["path", "M138,36 Q158,4 178,36", "o"], ["t", 158, 8, "4", "n", 24]], "crop": [0, -10, 356, 92]}],
     ["So make the last jump to the arrow. Circle the number there.", {"k": "own", "marks": [["path", "M18,36 Q38,4 58,36", "o"], ["t", 38, 8, "1", "n", 24], ["path", "M58,36 Q78,4 98,36", "o"], ["t", 78, 8, "2", "n", 24], ["path", "M98,36 Q118,4 138,36", "o"], ["t", 118, 8, "3", "n", 24], ["path", "M138,36 Q158,4 178,36", "o"], ["t", 158, 8, "4", "n", 24], ["path", "M178,36 Q198,4 218,36", "o"], ["t", 190, 8, "?", "n", 24]], "crop": [0, -10, 356, 92]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "ido-1": {
   "goal": "We find: 2 shapes with the same y-coordinate.",
@@ -363,7 +364,8 @@
     ["Now find the y-coordinate of the star and of the hexagon.", {"k": "own", "marks": [["ring", 74, 167, 34, 34], ["ring", 215, 164, 40, 40]], "crop": [-4, -26, 400, 398]}],
     ["So find 2 shapes with the same y-coordinate. Write their names.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["star", "hexagon"]
  },
  "wedo-0": {
   "goal": "We decide: who is right about the hexagon, Sara or Omar?",
@@ -393,7 +395,8 @@
     ["The second number is up. Follow the red line from the hexagon. Read it.", {"k": "own", "marks": [["ring", 182, 306, 36, 46], ["ring", 40, 99, 40, 44]]}],
     ["So put the across number first. Write the name of the person who is right.", {"k": "own", "marks": [["ring", 182, 306, 36, 46], ["ring", 40, 99, 40, 44]]}]
    ]
-  }
+  },
+  "box": ["Sara"]
  },
  "youdo-6": {
   "goal": "We decide: who is right about the star, Sara or Omar?",
@@ -423,7 +426,8 @@
     ["The second number is up. Read the red number next to the star.", {"k": "own", "crop": [-10, -22, 706, 390], "marks": [["fill", 28, 33, 11, 24, "w"], ["t", 20, 45, "8", "r", 28], ["ring", 0, 26, 72, 40]]}],
     ["So put the across number first. Write the name of the person who is right.", {"k": "own", "crop": [-10, -22, 706, 390], "marks": [["ring", 35, 316, 32, 34], ["fill", 28, 33, 11, 24, "w"], ["t", 20, 45, "8", "r", 28], ["ring", 0, 26, 72, 40]]}]
    ]
-  }
+  },
+  "box": ["Sara"]
  },
  "youdo-2": {
   "goal": "We find: the name of the first number in (5, 2).",

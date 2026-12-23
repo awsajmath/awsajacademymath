@@ -287,22 +287,79 @@
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), last = k === st.data.plan.M - 1, qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
-    if (a && one && qs.length === 1 && last) putQ(qs[0], a[1]);
+    if (a && one && qs.length === 1 && last && !fillOf(st) && !window.AWSAJ_FILL_OFF) putQ(qs[0], a[1]);
   }
-  function putQ(q, v) { q.textContent = v; q.setAttribute('fill', '#1565C0'); q.setAttribute('font-weight', '800'); try { window.AwsajSteps._fitQ(q); } catch (e) { /* as it is */ } }
-  // a gold ? inside a number sentence of the picture ("40 + 6 = ?", "? − 12 = 8") gets its number when the last step says that sentence
-  function fillSum(q, said) {
-    const y = +q.getAttribute('y'), row = [...q.parentNode.children].filter(e => e.tagName === 'text' && Math.abs(+e.getAttribute('y') - y) < 6).map(e => e === q ? '?' : e.textContent.trim()).join('').replace(/\s+/g, '').replace(/-/g, '−');
-    if (row.length > 40 || !/=/.test(row) || row.split('?').length !== 2 || !/\d/.test(row)) return '';
-    const m = new RegExp('(?<![\\d.,/⁄×÷+−])' + row.split('?').map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('(\\d[\\d,]*(?:\\.\\d+)?)') + '(?!\\d|[.,]\\d|[/⁄×÷+−])').exec(txt(said).replace(/\s+/g, '').replace(/-/g, '−'));
-    if (!m) return ''; const v = m[1].replace(/,$/, ''); putQ(q, v); return v;
+  // a longer answer ("3,500,000", "2x + 3") in the small dashed box: the box grows to both sides as far as nothing else stands there, before the writing gets small
+  function roomQ(q) {
+    if (q.getAttribute('transform')) return; const b = q.getBBox(), cx = b.x + b.width / 2, cy = b.y + b.height / 2, P = q.parentNode, D = [...P.querySelectorAll(':scope > rect[stroke-dasharray]')].map(e => ({ e, r: e.getBBox() })).filter(o => o.r.width < 200 && cx > o.r.x && cx < o.r.x + o.r.width && cy > o.r.y && cy < o.r.y + o.r.height).sort((x, y) => x.r.width - y.r.width)[0];
+    if (!D || b.width * .85 <= D.r.width - 8) return; const R = D.r, mid = R.x + R.width / 2, w = b.width + 10, root = q.ownerSVGElement.viewBox.baseVal;
+    let lo = root && root.width ? root.x + 2 : -1e9, hi = root && root.width ? root.x + root.width - 2 : 1e9;
+    [...P.querySelectorAll(':scope > text, :scope > rect')].forEach(e => { if (e === q || e === D.e) return; const o = e.getBBox(); if (!o.width || o.y > R.y + R.height || o.y + o.height < R.y) return;
+      if (e.tagName === 'rect' && o.x <= R.x + 1 && o.x + o.width >= R.x + R.width - 1) { lo = Math.max(lo, o.x + 3); hi = Math.min(hi, o.x + o.width - 3); return; }   // the cell it stands in
+      if (o.x + o.width / 2 < mid) lo = Math.max(lo, o.x + o.width + 4); else hi = Math.min(hi, o.x - 4); });
+    const half = Math.min(w / 2, mid - lo, hi - mid); if (half * 2 <= R.width) return; D.e.setAttribute('x', mid - half); D.e.setAttribute('width', half * 2);
   }
-  function fillLast(st) {   // on the last step, once the answer shows: every number sentence in the picture is finished, then a lone ? that is the same answer
-    const k = st.k, host = st.box.querySelector('.ps-parts'); if (!host || st.ask || k !== st.data.plan.M - 1) return;
-    const said = String((((st.data.src || {}).steps || [])[k] || {}).text || ''), Q = () => [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');
-    if (/\bfalse\b|\bnot (?:true|right|equal)\b/i.test(said)) return;   // a sum that is wrong is never finished
-    const done = Q().map(q => fillSum(q, said)).filter(Boolean), left = Q();
-    if (done.length === 1 && left.length === 1) putQ(left[0], done[0]);
+  function putQ(q, v) { q.textContent = v; q.setAttribute('fill', '#1565C0'); q.setAttribute('font-weight', '800'); try { roomQ(q); window.AwsajSteps._fitQ(q); } catch (e) { /* as it is */ } }
+  // on the last step the picture is finished too: a ? inside a whole number sentence gets its number, in blue (every other place is written by hand: <q>.fill)
+  function fillAll(host, said) {
+    const S = txt(said).replace(/-/g, '−'), sq = S.replace(/([,;.])\s+/g, '$1;').replace(/\s+/g, ''), box = e => { const r = e.getBoundingClientRect(); return { e, s: e.textContent.trim(), x: r.left + r.width / 2, y: r.top + r.height / 2, l: r.left, r: r.right, w: r.width, h: r.height }; };
+    if (/\bfalse\b|\bnot (?:true|right|equal|correct)\b|\bmistake\b/i.test(S)) return 0;   // a sum that is wrong is never finished
+    const NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?', fmt = v => { const p = String(v).split('.'); return p[0].replace(/\B(?=(\d{3})+$)/g, p[0].length > 3 ? ',' : '') + (p[1] ? '.' + p[1] : ''); };
+    const all = () => [...host.querySelectorAll('svg text')].filter(e => e.textContent.trim() && e.getBoundingClientRect().width).map(box), esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    let n = 0; const put = (o, v, how) => { putQ(o.e, v); n++; };
+    const rowOf = (T, q) => T.filter(t => Math.abs(t.y - q.y) < Math.max(7, q.h * .45)).sort((a, b) => a.x - b.x);
+    const runOf = (row, q, gap) => { let i = row.indexOf(q), a = i, b = i; while (a > 0 && row[a].l - row[a - 1].r < gap) a--; while (b < row.length - 1 && row[b + 1].l - row[b].r < gap) b++; return row.slice(a, b + 1); };
+    const calc = s => { if (!/^[\d,.+−×÷]+$/.test(s)) return NaN; const t = s.replace(/,/g, '').match(/\d+(?:\.\d+)?|[+−×÷]/g) || []; if (t.length % 2 === 0) return NaN; const v = [+t[0]], o = []; for (let i = 1; i < t.length; i += 2) { const b = +t[i + 1]; if (isNaN(b)) return NaN; if (t[i] === '×') v.push(v.pop() * b); else if (t[i] === '÷') v.push(v.pop() / b); else { o.push(t[i]); v.push(b); } } return v.slice(1).reduce((p, b, i) => o[i] === '+' ? p + b : p - b, v[0]); };
+    const neat = v => isFinite(v) && v >= 0 && Math.abs(v * 1000 - Math.round(v * 1000)) < 1e-6 ? String(Math.round(v * 1000) / 1000) : '';
+    const solve = eq => { if ((eq.match(/=/g) || []).length !== 1) return '';
+      const m = new RegExp('(?<![\\d.,/⁄×÷+−])' + eq.split('¿').map(esc).join('(' + NUM + ')') + '(?!\\d|[.,]\\d|[/⁄×÷+−])').exec(sq); if (m) return m[1];
+      const [L, R] = eq.split('='), side = L.includes('¿') ? L : R, o = calc(L.includes('¿') ? R : L); if (isNaN(o)) return ''; let v = NaN, k;
+      if (side === '¿') v = o; else if ((k = /^¿([+−×÷])([\d,.]+)$/.exec(side))) { const b = calc(k[2]); v = { '+': o - b, '−': o + b, '×': o / b, '÷': o * b }[k[1]]; } else if ((k = /^([\d,.]+)([+−×÷])¿$/.exec(side))) { const a = calc(k[1]); v = { '+': o - a, '−': a - o, '×': o / a, '÷': a / o }[k[2]]; }
+      const z = neat(v); return z ? fmt(z) : ''; };
+    const step = f => { const T = all(); T.filter(t => t.s === '?').forEach(q => { if (q.e.textContent.trim() === '?') f(q, rowOf(all(), q), T); }); };
+    // 1 a number sentence: as the last step says it, else worked out ("2 × 4 = ?")
+    step((q, row0) => { const row = row0.map(o => o.e === q.e ? Object.assign(o, { q: 1 }) : o), me = row.find(o => o.q); if (!me) return; const run = runOf(row, me, me.h * 2.6); if (run.some(o => o.h < me.h * .72)) return; let s = run.map(o => o.q ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−');
+      const eq = s.split(/[;:]/).find(x => x.includes('¿')); if (!eq || !/=/.test(eq) || (eq.match(/=/g) || []).length !== 1 || /\?/.test(eq) || !/\d/.test(eq)) return;
+      const v = solve(eq); if (v) put(q, v, 'sum'); });
+    // the whole sentence is one piece of text ("9 − 2 = ?")
+    if (!/\?/.test(sq)) all().filter(o => o.s.length > 1 && (o.s.match(/\?/g) || []).length === 1 && /=/.test(o.s) && /\d/.test(o.s)).forEach(o => { const e = o.s.replace(/\s+/g, '').replace(/-/g, '−'), v = solve(e.replace('?', '¿')); if (v) { const s = o.e.textContent.replace('?', v); o.e.textContent = s; o.e.setAttribute('fill', '#1565C0'); n++; } });
+    // several ? in one sentence: "? + ? = 70", "? < ? < ?"
+    step((q, row) => { const me = row.find(o => o.e === q.e), run = me ? runOf(row, me, me.h * 2.6) : [], Q = run.filter(o => o.s === '?'), s = run.map(o => o.s === '?' ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−'); if (Q.length < 2 || !/[=<>]/.test(s) || !/¿[+−×÷=<>]/.test(s)) return;
+      const M = [...sq.matchAll(new RegExp('(?<![\\d.,/⁄×÷+−])' + s.split('¿').map(esc).join('((?:' + NUM + ')(?:[a-z]{1,2}(?![a-z]))?)') + '(?!\\d|[.,]\\d|[/⁄×÷+−])', 'g'))]; if (M.length === 1) Q.forEach((o, i) => put(o, M[0][i + 1].replace(/(\d)([a-z])/, '$1 $2'), 'many')); });
+    // 2 a sign between two things: "QR 3 ? QR 5"
+    step((q, row) => { const i = row.findIndex(o => o.e === q.e), a = row[i - 1], b = row[i + 1]; if (!a || !b || a.s === '?' || b.s === '?') return; const m = new RegExp(esc(a.s.replace(/\s+/g, '')) + '([<>=])' + esc(b.s.replace(/\s+/g, ''))).exec(S.replace(/\s+/g, '')); if (m) put(q, m[1], 'sign'); });
+    return n;
+  }
+  // "So circle No.": on the last step the choice the words name gets a blue ring in the picture too (only when it is there once, in a box of its own beside another choice)
+  function ringPick(host, said) {
+    const S = txt(said), m = /\bcircle (?:the )?(.+?)\.?(?=[.:;] |, (?:because|so|not|then|which|as)\b|\.?$)/i.exec(S) || /\banswer is (yes|no|true|false)\b/i.exec(S); if (!m) return;
+    const nrm = s => s.replace(/\s+/g, ' ').trim().toLowerCase(), T = [...host.querySelectorAll('svg text')].filter(e => e.getBoundingClientRect().width), boxes = [...host.querySelectorAll('svg rect')].map(e => ({ e, r: e.getBoundingClientRect() })).filter(o => o.r.width > 16 && o.r.height > 16);
+    const boxOf = e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return boxes.filter(o => o.r.left <= x && o.r.right >= x && o.r.top <= y && o.r.bottom >= y && T.filter(t => { const q = t.getBoundingClientRect(), a = q.left + q.width / 2, b = q.top + q.height / 2; return a > o.r.left && a < o.r.right && b > o.r.top && b < o.r.bottom; }).length === 1).sort((a, b) => a.r.width - b.r.width)[0]; };
+    const C = T.map(e => ({ s: nrm(e.textContent), b: boxOf(e) })).filter(o => o.b && !/\?/.test(o.s)), alike = o => C.some(p => p !== o && Math.abs(p.b.r.height - o.b.r.height) < 3 && (Math.abs(p.b.r.top - o.b.r.top) < 3 || Math.abs(p.b.r.left - o.b.r.left) < 3) && p.b.e.getAttribute('stroke') === o.b.e.getAttribute('stroke'));
+    const pick = w => { const L = C.filter(o => o.s === w || (/^[a-f]\)$/.test(w) && o.s.startsWith(w))); return L.length === 1 && alike(L[0]) ? L[0].b.e : null; };
+    const all = nrm(m[1]).replace(/^answer /, ''), one = pick(all), E = one ? [one] : /, | and /.test(all) ? all.split(/, and |, | and /).map(pick) : []; if (!E.length || E.some(e => !e)) return;   // "circle A, B and C": all of them or none
+    const ringed = e => { const r = e.getBoundingClientRect(); return [...host.querySelectorAll('svg rect, svg ellipse, svg circle')].some(o => { if (o === e || o.getAttribute('fill') !== 'none' || !o.getAttribute('stroke')) return false; const q = o.getBoundingClientRect(); return q.left <= r.left + 1 && q.right >= r.right - 1 && q.top <= r.top + 1 && q.bottom >= r.bottom - 1 && q.width < r.width + 40 && q.height < r.height + 40; }); };
+    E.filter(e => !ringed(e)).forEach(e => { const g = e.cloneNode(false), v = a => +e.getAttribute(a) || 0; g.removeAttribute('class'); [['x', v('x') - 3], ['y', v('y') - 3], ['width', v('width') + 6], ['height', v('height') + 6], ['rx', Math.max(8, v('rx') + 3)], ['fill', 'none'], ['stroke', '#1565C0'], ['stroke-width', 5], ['data-ring', 1]].forEach(a => g.setAttribute(...a)); g.removeAttribute('stroke-dasharray'); e.after(g); });
+  }
+  // the empty answer boxes of a picture (white, rounded, a dark line round them, nothing in them), in drawing order
+  function blankBoxes(host) {
+    const mid = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }, C = [...host.querySelectorAll('svg text, svg path, svg circle, svg line, svg image, svg polygon, svg polyline, svg ellipse, svg use')].filter(e => e.tagName !== 'text' || e.textContent.trim()).map(mid);
+    return [...host.querySelectorAll('svg rect')].filter(e => { const q = e.getBoundingClientRect(), f = (e.getAttribute('fill') || '').toLowerCase(), s = e.getAttribute('stroke'), k = e.viewportElement.getBoundingClientRect().width / ((e.viewportElement.viewBox.baseVal || {}).width || 1e9), w = +e.getAttribute('width'), h = +e.getAttribute('height');
+      if (!(+e.getAttribute('rx') > 0) || !k || w < 18 || h < 18 || w > 260 || h > 130 || !/^(#fff|#ffffff|white|none|#fff[0-9a-f]{3})$/.test(f) || !s || s === 'none' || e.hasAttribute('data-ring')) return false;
+      return !C.some(c => c[0] > q.left && c[0] < q.right && c[1] > q.top && c[1] < q.bottom) && ![...host.querySelectorAll('svg rect')].some(o => { if (o === e) return false; const c = mid(o), r = o.getBoundingClientRect(); return c[0] > q.left && c[0] < q.right && c[1] > q.top && c[1] < q.bottom && r.width < q.width; }); });
+  }
+  function putBox(e, v) {
+    const n = a => +e.getAttribute(a) || 0, w = n('width'), h = n('height'), t = document.createElementNS('http://www.w3.org/2000/svg', 'text'); t.textContent = v;
+    const fs = Math.min(h * .62, 44, (w - 8) / Math.max(1, v.length * .56)); [['x', n('x') + w / 2], ['y', n('y') + h / 2 + fs * .35], ['text-anchor', 'middle'], ['font-size', fs.toFixed(1)], ['font-weight', 800], ['fill', '#1565C0']].forEach(a => t.setAttribute(...a)); if (e.getAttribute('transform')) t.setAttribute('transform', e.getAttribute('transform')); e.after(t);
+  }
+  const lastOf = st => { const G = window.AwsajGaps; return G && G.data ? G.data((st.data.it || {}).el) || {} : {}; }, fillOf = st => lastOf(st).fill || null;   // <q>.fill: what goes in each ? of the last picture, in order (null: that ? stays; "=...": the whole text)
+  function fillLast(st) {   // on the last step, once the answer shows
+    const k = st.k, host = st.box.querySelector('.ps-parts'), src = st.data.src || {}; if (!host || st.ask || k !== st.data.plan.M - 1 || window.AWSAJ_FILL_OFF) return;
+    const said = String(((src.steps || [])[k] || {}).text || ''); try { ringPick(host, said); } catch (e) { console.warn('cpa ring', e); }
+    const bx = lastOf(st).box; if (bx) try { const B = blankBoxes(host); if (B.length === bx.length) B.forEach((e, i) => { if (bx[i] != null && bx[i] !== '') putBox(e, bx[i]); }); else console.warn('cpa box', B.length, bx.length); } catch (e) { console.warn('cpa box', e); }   // <q>.box: what goes in each empty answer box of the last picture
+    const own = fillOf(st), Q = own ? [...host.querySelectorAll('svg text')].filter(e => /\?/.test(e.textContent)) : [];
+    if (own && Q.length === own.length) { Q.forEach((e, i) => { const v = own[i], s = e.textContent.trim(); if (v != null) putQ(e, v[0] === '=' && v.length > 1 ? v.slice(1) : s === '?' ? v : s.replace('?', v)); }); return; }
+    try { fillAll(host, said); } catch (e) { console.warn('cpa fill', e); }
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it

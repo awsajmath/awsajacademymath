@@ -252,7 +252,8 @@
     ["Each number is 1 more.", {"k": "own", "crop": [0, 0, 264, 110], "marks": [["path", "M40,66 Q68,96 96,66", "b"], ["path", "M104,66 Q132,96 160,66", "b"], ["t", 68, 98, "1 more", "b", 20], ["t", 132, 98, "1 more", "b", 20]]}],
     ["So write the number that is 1 more than 11.", {"k": "own", "crop": [0, 0, 264, 110], "marks": [["path", "M168,66 Q196,96 224,66", "b"], ["t", 196, 98, "1 more", "b", 20], ["t", 228, 34, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "pre-1": {
   "goal": "We find: the longer hand.",
@@ -341,7 +342,8 @@
     ["The short blue hand tells the hour. Follow it with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M113.2,102.8 L131.7,134.8 L114.3,144.8 L95.8,112.8 Z", "g"]]}],
     ["So write the hour. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "[?] o’clock", 36], ["opt", ["True", "False"]]]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-6": {
   "goal": "We decide: is it 12 o’clock?",
@@ -373,7 +375,8 @@
     ["The short blue hand tells the hour. Follow it with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M112.8,95.8 L144.8,114.3 L134.8,131.7 L102.8,113.2 Z", "g"]]}],
     ["So write the hour. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "[?] o’clock", 36], ["opt", ["True", "False"]]]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-4": {
   "goal": "We find: the time that comes next.",
@@ -407,7 +410,8 @@
     ["The time is 1 hour later.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["1", "2", "3", "?"], {"j": "1 hour"}]]}]],
     ["So what time is 1 hour after 3 o’clock? Write it.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "[?] o’clock", 40]]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-5": {
   "goal": "We find: the better time for lunch at school.",

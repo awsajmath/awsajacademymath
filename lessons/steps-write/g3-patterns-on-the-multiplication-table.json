@@ -227,7 +227,8 @@
     ["6 + 6 = 12. There is 1 more group of 6.", [{"k": "own", "marks": [["ring", 161, 1, 72, 72]], "h": 140, "crop": [-4, -4, 242, 82]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"]], "lab": [0, 6, 12]}]],
     ["So add the last 6 to 12. Write how many dots.", [{"k": "own", "h": 140, "crop": [-4, -4, 242, 82]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "ask": [18], "jumps": [[0, 6, "+ 6"], [6, 12, "+ 6"], [12, 18, "+ 6"]], "lab": [0, 6, 12]}]]
    ]
-  }
+  },
+  "fill": ["18"]
  },
  "ido-0": {
   "goal": "We find: the pattern in the 5 column.",
@@ -258,7 +259,8 @@
     ["Now look at the last digit of each number. It is underlined. Which digits do you see?", {"k": "own", "marks": [["line", 238, 85, 254, 85, "r"], ["line", 246, 129, 261, 129, "r"], ["line", 246, 173, 261, 173, "r"], ["line", 246, 217, 261, 217, "r"]]}],
     ["So write the size of the jump. Then write the 2 last digits.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["They go up by ?.", "They end in ? or ?."]}]]
    ]
-  }
+  },
+  "fill": ["5", "5", "0"]
  },
  "ido-2": {
   "goal": "We find: the pattern for odd × odd and even × odd.",
@@ -291,7 +293,8 @@
     ["Row 2 has no orange number. Look along row 4. Is it the same?", {"k": "own", "marks": [["path", "M4.0,180.0 L400.0,180.0 L400.0,224.0 L4.0,224.0 Z", "r"]]}],
     ["So write odd or even in each box.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["odd × odd = ?", "even × odd = ?"]}]]
    ]
-  }
+  },
+  "fill": ["odd", "even"]
  },
  "wedo-0": {
   "goal": "We find: the missing numbers in the 3 column.",
@@ -321,7 +324,8 @@
     ["Jump 3 more. Then jump 3 more again.", [{"k": "own", "marks": [["ring", 138, 138, 40, 40], ["ring", 138, 182, 40, 40]], "h": 170}, {"k": "line", "lo": 12, "hi": 27, "step": 3, "ask": [18, 21, 24], "jumps": [[15, 18, "+ 3"], [18, 21, "+ 3"], [21, 24, "+ 3"]]}]],
     ["So add 3 to the number above each empty box. Write the 3 numbers.", {"k": "own", "marks": [["ring", 138, 94, 40, 40], ["ring", 138, 138, 40, 40], ["ring", 138, 182, 40, 40]]}]
    ]
-  }
+  },
+  "box": ["18", "21", "24"]
  },
  "wedo-2": {
   "goal": "We find: how many times 12 is on the chart.",
@@ -354,6 +358,12 @@
     ["Run your finger down the 4 column. Do you see a 12?", {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["path", "M236.0,62.0 L294.0,62.0 L294.0,294.0 L236.0,294.0 Z", "r"]]}],
     ["Look down every other column too. Stop at each 12.", {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["path", "M294.0,62.0 L526.0,62.0 L526.0,294.0 L294.0,294.0 Z", "r"], ["path", "M62.0,62.0 L178.0,62.0 L178.0,294.0 L62.0,294.0 Z", "r"]]}],
     ["So circle every 12. Count your circles. Write how many.", [{"k": "own", "marks": [["ring", 182, 240, 50, 50]]}, {"k": "eq", "rows": ["I found ? twelves."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 8, 240, 50, 50], ["ring", 182, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 240, 182, 50, 50], ["ring", 8, 182, 50, 50], ["ring", 240, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 240, 182, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 8, 124, 50, 50], ["ring", 356, 8, 50, 50]]},
+    [{"k": "own", "marks": [["ring", 182, 240, 50, 50], ["ring", 240, 182, 50, 50], ["ring", 356, 124, 50, 50]]}, {"k": "gk", "p": [["eq", "I found {b:3} twelves.", 36]]}]
    ]
   }
  },
@@ -389,7 +399,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers in the 9 column.",
@@ -422,7 +433,8 @@
     ["Do the same for the next 2 boxes. Add 9 each time.", [{"k": "own", "marks": [["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]], "h": 170}, {"k": "line", "lo": 27, "hi": 72, "step": 9, "ask": [45, 54, 63], "jumps": [[36, 45, "+ 9"], [45, 54, "+ 9"], [54, 63, "+ 9"]]}]],
     ["So write the 3 numbers. Look at the ones digits. Write up or down.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}, {"k": "cards", "items": ["up", "down"]}]]
    ]
-  }
+  },
+  "box": ["45", "54", "63"]
  },
  "youdo-6": {
   "goal": "We decide: is the 6 column double the 3 column?",
@@ -454,7 +466,8 @@
     ["6 + 6 = 12. Now check rows 3 and 4. Double the blue number.", {"k": "own", "marks": [["ring", 138, 138, 40, 40], ["ring", 270, 138, 40, 40], ["ring", 138, 182, 40, 40], ["ring", 270, 182, 40, 40]]}],
     ["So circle Yes or No. Choose 1 row. Write its 2 facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "3 × [?] = [?]", 30], ["eq", "6 × [?] = [?]", 30]]}]]
    ]
-  }
+  },
+  "fill": ["4", "12", "4", "24"]
  },
  "youdo-4": {
   "goal": "We find: how many times 24 is on the chart.",
@@ -487,6 +500,12 @@
     ["Turn 6 × 4 around: 4 × 6. Look down the 6 column. Do you see a 24?", {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["path", "M352.0,62.0 L410.0,62.0 L410.0,294.0 L352.0,294.0 Z", "r"]]}],
     ["Look down every other column too. Stop at each 24.", {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["path", "M62.0,62.0 L236.0,62.0 L236.0,294.0 L62.0,294.0 Z", "r"], ["path", "M294.0,62.0 L352.0,62.0 L352.0,294.0 L294.0,294.0 Z", "r"], ["path", "M410.0,62.0 L526.0,62.0 L526.0,294.0 L410.0,294.0 Z", "r"]]}],
     ["So circle every 24. Count your circles. Write how many.", [{"k": "own", "marks": [["ring", 240, 240, 50, 50]]}, {"k": "eq", "rows": ["I found ? twenty-fours."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 8, 240, 50, 50], ["ring", 240, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 8, 124, 50, 50], ["ring", 356, 8, 50, 50]]},
+    {"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 472, 66, 50, 50], ["ring", 8, 66, 50, 50], ["ring", 472, 8, 50, 50]]},
+    [{"k": "own", "marks": [["ring", 240, 240, 50, 50], ["ring", 356, 124, 50, 50], ["ring", 472, 66, 50, 50]]}, {"k": "gk", "p": [["eq", "I found {b:3} twenty-fours.", 36]]}]
    ]
   }
  },
@@ -525,7 +544,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "exit-0": {
   "goal": "We find: the 2 missing numbers in the 4 column.",

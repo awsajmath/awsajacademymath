@@ -25,6 +25,11 @@
     ["Line 2: 18 is only one part. Draw 18 as 1/3 of a new bar.", {"k": "bar", "rows": [{"lab": "line 1", "top": "18", "n": [3, 6, "?"], "shade": 1}, {"lab": "line 2", "top": "?", "parts": [[18, "18", "o"], [18, "", "w"], [18, "", "w"]]}]}],
     ["All 3 parts are equal. Write 18 in each part.", {"k": "bar", "rows": [{"lab": "line 1", "top": "18", "n": [3, 6, "?"], "shade": 1}, {"lab": "line 2", "top": "?", "parts": [[18, "18", "o"], [18, "18", "w"], [18, "18", "w"]]}]}],
     ["So divide in line 1 to find the part. Multiply in line 2 to find the whole.", "="]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "line 1", "top": "18", "n": [3, 6, "?"], "shade": 1}]},
+    {"k": "bar", "rows": [{"lab": "line 1", "top": "18", "n": [3, 6, "?"], "shade": 1}, {"lab": "line 2", "top": "?", "parts": [[18, "18", "o"], [18, "18", "w"], [18, "18", "w"]]}]},
+    {"k": "bar", "rows": [{"lab": "line 1", "top": "18", "n": [3, 6, "6"], "shade": 1}, {"lab": "line 2", "top": "54", "parts": [[18, "18", "o"], [18, "18", "w"], [18, "18", "w"]]}]}
    ]
   }
  },
@@ -104,7 +109,8 @@
     ["All parts are equal. Write 125 in every part.", {"k": "own", "marks": [["t", 41, 146, "125", "n", 28], ["t", 111, 146, "125", "n", 28], ["t", 181, 146, "125", "n", 28], ["t", 251, 146, "125", "n", 28]], "crop": [-4, 20, 300, 256]}],
     ["So multiply one part by 4. Write how many people are in the town.", {"k": "own", "marks": [["t", 41, 146, "125", "n", 28], ["t", 111, 146, "125", "n", 28], ["t", 181, 146, "125", "n", 28], ["t", 251, 146, "125", "n", 28]], "crop": [-4, 20, 300, 256]}]
    ]
-  }
+  },
+  "fill": ["500"]
  },
  "wedo-2": {
   "goal": "We decide: is Dawood right that the number is 18?",
@@ -137,7 +143,8 @@
     ["Look at Dawood's bar. Dawood made 24 the whole and took 3/4 of it.", {"k": "bar", "rows": [{"lab": "the number", "parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "w"]], "under": [[0, 2, "24"]]}, {"lab": "Dawood", "parts": [[6, "6", "g"], [6, "6", "g"], [6, "6", "g"], [6, "6", "w"]], "under": [[0, 2, "18"]]}]}],
     ["So circle Agree or Disagree. Write the number for all 4 parts.", [{"k": "own", "h": 170, "marks": [["t", 41, 146, "8", "n", 28], ["t", 111, 146, "8", "n", 28], ["t", 181, 146, "8", "n", 28], ["t", 251, 146, "8", "n", 28]], "crop": [-4, 20, 300, 256]}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
    ]
-  }
+  },
+  "fill": ["32"]
  },
  "wedo-3": {
   "goal": "We find: the number when 2/3 of it is 40.",
@@ -167,7 +174,8 @@
     ["Share 40 into the 2 shaded parts. 1 part is 40 ÷ 2 = 20. Every part is 20.", {"k": "bar", "rows": [{"top": "?", "n": [3, 20, "20", "o"], "shade": 2, "under": [[0, 1, "40"]]}]}],
     ["So find how much all 3 parts make. Circle that number.", {"k": "bar", "rows": [{"top": "?", "n": [3, 20, "20", "o"]}]}]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "youdo-0": {
   "goal": "We find: the number when 1/4 of it is 9.",
@@ -248,7 +256,8 @@
     ["Share 40 into the 5 parts: 40 ÷ 5 = 8. Every part is QR 8.", {"k": "bar", "rows": [{"top": "all the money", "parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "w"], [8, "8", "w"], [8, "8", "w"], [8, "8", "w"], [8, "8", "w"]], "under": [[0, 2, "book"], [3, 7, "QR 40 left"]]}]}],
     ["So find how much the 3 book parts make. Write the cost.", {"k": "bar", "rows": [{"top": "all the money", "parts": [[8, "8", "o"], [8, "8", "o"], [8, "8", "o"], [8, "8", "w"], [8, "8", "w"], [8, "8", "w"], [8, "8", "w"], [8, "8", "w"]], "under": [[0, 2, "?"], [3, 7, "QR 40 left"]]}]}]
    ]
-  }
+  },
+  "fill": ["24"]
  },
  "exit-0": {
   "goal": "We find: the whole when 1/3 of an amount is 20.",
@@ -314,7 +323,8 @@
     ["Share 30 into the 3 parts: 30 ÷ 3 = 10. Every part is 10.", {"k": "bar", "rows": [{"top": "?", "n": [5, 10, "10", "p"], "shade": 3, "under": [[0, 2, "30"]]}]}],
     ["So count all the parts in each bar. Write the 3 wholes.", {"k": "bar", "rows": [{"lab": "1/2", "top": "?", "n": [2, 30, "30", "o"], "shade": 1}, {"lab": "1/5", "top": "?", "n": [5, 30, "30", "g"], "shade": 1}, {"lab": "3/5", "top": "?", "n": [5, 10, "10", "p"], "shade": 3}]}]
    ]
-  }
+  },
+  "fill": ["60", "150", "50"]
  },
  "youdo-5": {
   "goal": "We find: the number when 3/4 of it is 45.",
@@ -344,7 +354,8 @@
     ["Share 45 into the 3 shaded parts. 1 part is 45 ÷ 3 = 15. Every part is 15.", {"k": "bar", "rows": [{"top": "?", "n": [4, 15, "15", "g"], "shade": 3, "under": [[0, 2, "45"]]}]}],
     ["So find how much all 4 parts make. Circle that number.", {"k": "bar", "rows": [{"top": "?", "n": [4, 15, "15", "g"]}]}]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
@@ -405,7 +416,8 @@
     ["The last part is the same size. The whole is 5 parts.", {"k": "own", "marks": [["t", 38, 146, "?", "r", 28], ["t", 102, 146, "?", "r", 28], ["t", 166, 146, "?", "r", 28], ["t", 230, 146, "?", "r", 28], ["t", 294, 146, "?", "r", 28]], "crop": [-4, 20, 340, 256]}],
     ["So write one part first. Then multiply it by 5 and write the whole.", {"k": "own", "marks": [["t", 38, 146, "?", "r", 28], ["t", 102, 146, "?", "r", 28], ["t", 166, 146, "?", "r", 28], ["t", 230, 146, "?", "r", 28], ["t", 294, 146, "?", "r", 28]], "crop": [-4, 20, 340, 256]}]
    ]
-  }
+  },
+  "fill": ["25", "5", "5", "5", "5", "5"]
  },
  "warm-2": {
   "goal": "We find: the area of the rectangle.",
@@ -494,7 +506,8 @@
     ["1/3 means 1 of 3 equal parts. Cut the bar into 3 equal parts. Shade 1.", {"k": "bar", "rows": [{"top": "18", "n": [3, 6, "", "o"], "shade": 1}]}],
     ["So work out 18 ÷ 3. Circle how many are in 1 part.", {"k": "bar", "rows": [{"top": "18", "n": [3, 6, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "pre-1": {
   "goal": "We find: 50 × 5.",
@@ -538,6 +551,11 @@
     ["Look at the whole bar. Count the equal parts.", {"k": "own", "marks": [["t", 32.7, 157, "1", "o", 30], ["t", 86.0, 157, "2", "o", 30], ["t", 139.3, 157, "3", "o", 30], ["t", 192.59999999999997, 157, "4", "o", 30], ["t", 245.89999999999998, 157, "5", "o", 30], ["t", 299.2, 157, "6", "o", 30]]}],
     ["Find 30. How many parts does 30 fill?", {"k": "own", "marks": [["ring", 4, 103, 57, 85], ["ring", 4, 216, 57, 50]]}],
     ["So write No or Yes: does 30 fill all of the bar?", {"k": "own", "marks": [["ring", 2, 101, 328, 89], ["ring", 4, 216, 57, 50]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 32.7, 157, "1", "o", 30], ["t", 86.0, 157, "2", "o", 30], ["t", 139.3, 157, "3", "o", 30], ["t", 192.59999999999997, 157, "4", "o", 30], ["t", 245.89999999999998, 157, "5", "o", 30], ["t", 299.2, 157, "6", "o", 30]]},
+    {"k": "own", "marks": [["ring", 4, 103, 57, 85], ["ring", 4, 216, 57, 50]]},
+    {"k": "own", "marks": [["fill", 140, 30, 52, 52, "w"], ["t", 166, 58, "180", "b", 44], ["t", 32.7, 147, "30", "b", 32], ["t", 86.0, 147, "30", "b", 32], ["t", 139.3, 147, "30", "b", 32], ["t", 192.59999999999997, 147, "30", "b", 32], ["t", 245.89999999999998, 147, "30", "b", 32], ["t", 299.2, 147, "30", "b", 32]]}
    ]
   }
  }

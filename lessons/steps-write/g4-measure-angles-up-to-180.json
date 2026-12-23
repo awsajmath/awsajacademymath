@@ -359,7 +359,8 @@
     ["Jump to the next hour first. From 4:45 to 5:00 is 15 minutes.", {"k": "open", "stops": ["4:45", "5:00", ""], "jumps": [[0, 1, "+15 min"]]}],
     ["So jump 15 more minutes, because 15 and 15 make 30. Write the time.", {"k": "open", "stops": ["4:45", "5:00", "?"], "jumps": [[0, 1, "+15 min"], [1, 2, "+15 min"]]}]
    ]
-  }
+  },
+  "fill": ["5:15"]
  },
  "pre-0": {
   "goal": "We find: the acute angle.",

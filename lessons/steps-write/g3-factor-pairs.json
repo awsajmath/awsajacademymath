@@ -70,7 +70,8 @@
     ["The smallest arc joins 3 and 6. 3 rows of 6 make 18.", [{"k": "own", "marks": [["ring", 145, 137, 38, 36], ["ring", 209, 137, 38, 36]], "h": 170}, {"k": "arr", "r": 3, "c": 6, "as": "sq", "side": "3", "top": "6"}]],
     ["So count the arcs. This is the number of factor pairs. Then count the numbers under the arcs.", [{"k": "own"}, {"k": "eq", "rows": ["Factor pairs: ?", "Factors: ?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "6"]
  },
  "wedo-0": {
   "goal": "We find: the factor pairs of 10.",
@@ -159,9 +160,9 @@
   "steps": [
    "1 and 8: 1 × 8 = 8. Yes.",
    "2: 2 × 4 = 8. Yes.",
-   "3: 8 ÷ 3 leaves a remainder. No.",
+   "3: 3 × 2 = 6 and 3 × 3 = 9. We do not get 8. No.",
    "4: 4 × 2 = 8. Yes.",
-   "5: 8 ÷ 5 leaves a remainder. No.",
+   "5: 5 × 1 = 5 and 5 × 2 = 10. We do not get 8. No.",
    "So circle 1, 2, 4 and 8."
   ],
   "why": "1 × 8 = 8, 2 × 4 = 8, 4 × 2 = 8 and 8 × 1 = 8. The others leave a remainder.",
@@ -171,7 +172,8 @@
    "Circle 1, 2, 4 and 8."
   ],
   "answer": "1, 2, 4 and 8 are factors of 8.",
-  "note": "The card's choice list runs together in the lesson text (123458). The numbers 1, 2, 3, 4, 5, 8 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (123458). The numbers 1, 2, 3, 4, 5, 8 are read from the guide and key.",
+  "keep": [-1, -1, -1, -1, -1, {"k": "eq", "rows": ["1 × 8 = 8", "2 × 4 = 8"], "size": 36}]
  },
  "youdo-2": {
   "goal": "We find: the missing number in 3 × ☐ = 18.",

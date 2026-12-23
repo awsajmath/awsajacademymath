@@ -255,7 +255,8 @@
     ["Touch the other fourths. What is the last number?", {"k": "own", "crop": [4, 4, 170, 170], "marks": [["t", 55, 55, "1", "b", 40], ["t", 123, 55, "2", "b", 40], ["t", 55, 123, "3", "b", 40], ["t", 123, 123, "?", "k", 30]]}],
     ["So write how many fourths.", {"k": "own", "crop": [4, 4, 170, 170], "marks": [["t", 55, 55, "1", "b", 40], ["t", 123, 55, "2", "b", 40], ["t", 55, 123, "3", "b", 40], ["t", 123, 123, "?", "k", 30]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-6": {
   "goal": "We decide: is Wafa right that the triangle is not cut into fourths?",
@@ -378,7 +379,8 @@
     ["Touch the other parts. What is the last number?", {"k": "own", "crop": [12, -2, 172, 96], "marks": [["t", 41.7, 46, "1", "b", 44], ["t", 79.2, 46, "2", "b", 44], ["t", 116.7, 46, "3", "b", 44], ["t", 154.2, 46, "?", "k", 30]]}],
     ["So write how many parts.", {"k": "own", "crop": [12, -2, 172, 96], "marks": [["t", 41.7, 46, "1", "b", 44], ["t", 79.2, 46, "2", "b", 44], ["t", 116.7, 46, "3", "b", 44], ["t", 154.2, 46, "?", "k", 30]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "pre-1": {
   "goal": "We decide: are the 4 parts the same size?",

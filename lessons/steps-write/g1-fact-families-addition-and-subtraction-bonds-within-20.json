@@ -19,7 +19,8 @@
     ["Look at the jumps. Each number is 5 more.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22]], "crop": [0, -44, 264, 114]}],
     ["So jump 5 more from 15. Write the number.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+5", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+5", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+5", "r", 22], ["t", 228, 34, "?", "b", 30]], "crop": [0, -44, 264, 114]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "warm-1": {
   "goal": "We decide: which is greater, 47 or 74.",
@@ -274,7 +275,8 @@
     ["15 − 9: take the 9 boys away. Who is left?", [{"k": "own", "marks": [["t", 72, 132, "girls", "n", 24], ["path", "M141 67H333V109H141Z", "r"], ["t", 237, 132, "boys: take away", "r", 24]], "crop": [0, 0, 342, 150], "h": 140}, {"k": "eq", "rows": ["15 − 9 = ?"]}]],
     ["So write how many children. Then write how many girls.", [{"k": "own", "marks": [["t", 72, 132, "girls", "n", 24], ["t", 237, 132, "boys", "n", 24]], "crop": [0, 0, 342, 150], "h": 140}, {"k": "eq", "rows": ["6 + 9 = ?", "15 − 9 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["15", "15", "6"]
  },
  "youdo-0": {
   "goal": "We find: 16 + 4 = ? and 4 + 16 = ?",

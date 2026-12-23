@@ -26,7 +26,8 @@
     ["Now share 1,440° between the 10 equal angles.", {"k": "bar", "rows": [{"top": "1,440°", "n": [8, 180, "180", "o"]}, {"n": [10, 144, "", "g"]}]}],
     ["So divide 1,440 by 10. Write the size of 1 angle.", {"k": "bar", "rows": [{"top": "1,440°", "n": [10, 144, "", "g"], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["144°"]
  },
  "warm-2": {
   "goal": "We find: 2 kg 500 g = ? g.",
@@ -207,7 +208,8 @@
     ["Draw 1 line from corner to corner. Now there are 2 triangles. Each has 180°.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[2.5, 0.6], [7.2, 0.6], [8, 4.2]], "c": "o", "t": "180°"}, {"p": [[2.5, 0.6], [8, 4.2], [3.2, 5.2]], "c": "g", "t": "180°"}]}],
     ["So add the 2 triangles. Write the total.", {"k": "bar", "rows": [{"parts": [[180, "180°", "o"], [180, "180°", "g"]], "under": [[0, 1, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["360°"]
  },
  "wedo-1": {
   "goal": "We decide: is Eman right that the pentagon has 900°?",
@@ -238,7 +240,8 @@
     ["Check: draw lines from 1 vertex. No extra angles in the middle. Each triangle is 180°.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[5.0, 5.8], [7.663, 3.865], [6.646, 0.735], [3.354, 0.735], [2.337, 3.865]], "c": "w"}, {"p": [[5.0, 5.8], [7.663, 3.865], [6.646, 0.735]], "c": "o", "t": "180"}, {"p": [[5.0, 5.8], [6.646, 0.735], [3.354, 0.735]], "c": "g", "t": "180"}, {"p": [[5.0, 5.8], [3.354, 0.735], [2.337, 3.865]], "c": "p", "t": "180"}]}],
     ["So decide: is Eman right? Write how many triangles and the total.", [{"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[5.0, 5.8], [7.663, 3.865], [6.646, 0.735], [3.354, 0.735], [2.337, 3.865]], "c": "w"}, {"p": [[5.0, 5.8], [7.663, 3.865], [6.646, 0.735]], "c": "o"}, {"p": [[5.0, 5.8], [6.646, 0.735], [3.354, 0.735]], "c": "g"}, {"p": [[5.0, 5.8], [3.354, 0.735], [2.337, 3.865]], "c": "p"}]}, {"k": "eq", "rows": ["? triangles, ? °"]}]]
    ]
-  }
+  },
+  "fill": ["3", "540"]
  },
  "wedo-3": {
   "goal": "We find: the sum of the angles in a hexagon.",
@@ -356,7 +359,8 @@
     ["Trace the next triangle. Its angles make 180° too. Do the last part the same way.", {"k": "own", "marks": [["path", "M66.5,243.6 L210.5,243.6 L255,106.6 Z", "r"], ["t", 177.3, 201.9, "180°", "n", 26], ["path", "M66.5,243.6 L255,106.6 L138.5,22 Z", "b"], ["t", 153.3, 128.1, "180°", "n", 26]]}],
     ["So count the triangles. Then work out triangles × 180°.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["? × 180° = ?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "540°"]
  },
  "ido-1": {
   "goal": "We find: the sum of the angles in the hexagon.",
@@ -386,7 +390,8 @@
     ["Each other side makes 1 triangle with the red vertex. Trace the first triangle. Its angles make 180°.", {"k": "own", "marks": [["dot", 82, 229.8, "r"], ["path", "M82,229.8 L202,229.8 L262,125.9 Z", "r"], ["t", 182.0, 199.2, "180°", "n", 22]]}],
     ["So work out 6 − 2. Then work out triangles × 180°.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["6 − 2 = ?", "? × 180° = ?"]}]]
    ]
-  }
+  },
+  "fill": ["4", "4", "720°"]
  },
  "ido-2": {
   "goal": "We find: angle a.",
@@ -418,7 +423,8 @@
     ["Now share the last 40 into 5 parts.", [{"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [5, 100, "100"], "top": "500"}, {"n": [5, 8, "?", "g"], "top": "40"}], "fit": true}]],
     ["So put the 2 parts of 1 angle together. Write a.", [{"k": "own", "marks": [["path", "M66.5,243.6 L92.5,243.6 A26,26 0 0 0 58.5,218.9 Z", "o"], ["path", "M210.5,243.6 L218.5,218.9 A26,26 0 0 0 184.5,243.6 Z", "o"], ["path", "M255,106.6 L234.0,91.3 A26,26 0 0 0 247.0,131.3 Z", "o"], ["path", "M138.5,22 L117.5,37.3 A26,26 0 0 0 159.5,37.3 Z", "o"], ["path", "M22,106.6 L30.0,131.3 A26,26 0 0 0 43.0,91.3 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [5, 108, "100 + ?"], "top": "540°"}]}]]
    ]
-  }
+  },
+  "fill": ["8", "8", "8", "8", "8"]
  },
  "wedo-0": {
   "goal": "We find: the triangles and the angle sums for 7 and 8 sides.",
@@ -452,7 +458,8 @@
     ["Look at the octagon: 8 sides. It has 1 more side, and that makes 1 more triangle.", [{"k": "own", "marks": [["path", "M225,203 H419 V263 H225 Z", "y"], ["t", 522, 167, "?", "r", 28], ["t", 722, 167, "?", "r", 28], ["t", 522, 233, "?", "r", 28], ["t", 722, 233, "?", "r", 28]]}, {"k": "eq", "rows": ["8 − 2 = ?", "? × 180° = ?"]}]],
     ["So fill the 4 empty boxes. Check: the octagon sum is 180° more than the heptagon sum.", {"k": "own", "marks": [["t", 522, 167, "?", "r", 28], ["t", 722, 167, "?", "r", 28], ["t", 522, 233, "?", "r", 28], ["t", 722, 233, "?", "r", 28]]}]
    ]
-  }
+  },
+  "fill": ["5", "900°", "6", "1,080°"]
  },
  "youdo-0": {
   "goal": "We find: how many triangles are in the hexagon.",
@@ -481,6 +488,12 @@
     ["The other 3 vertices are far from A. Draw the first line. It makes triangle 1.", {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"], ["t", 293, 318, "1", "n", 30]]}],
     ["Draw the next line. It makes triangle 2.", {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"], ["line", 151, 360.4, 321, 66, "r"], ["t", 293, 318, "1", "n", 30], ["t", 293, 220, "2", "n", 30]]}],
     ["So draw the last line from A. Number every triangle. Write how many.", {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"], ["line", 151, 360.4, 321, 66, "r"], ["t", 293, 318, "1", "n", 30], ["t", 293, 220, "2", "n", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"]]},
+    {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"], ["line", 151, 360.4, 321, 66, "r"], ["line", 151, 360.4, 151, 66, "r"]]},
+    {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"], ["line", 151, 360.4, 321, 66, "r"], ["line", 151, 360.4, 151, 66, "r"], ["t", 293, 311, "1", "n", 30], ["t", 293, 213, "2", "n", 30]]},
+    {"k": "own", "marks": [["dot", 406, 213.2, "g"], ["dot", 321, 66, "g"], ["dot", 151, 66, "g"], ["line", 151, 360.4, 406, 213.2, "r"], ["line", 151, 360.4, 321, 66, "r"], ["line", 151, 360.4, 151, 66, "r"], ["t", 293, 311, "1", "b", 34], ["t", 293, 213, "2", "b", 34], ["t", 208, 160, "3", "b", 34], ["t", 121, 213, "4", "b", 34]]}
    ]
   }
  },
@@ -513,7 +526,8 @@
     ["Now share the last 120 into 6 parts.", [{"k": "own", "marks": [["path", "M82,229.8 L108.0,229.8 A26,26 0 0 0 69.0,207.3 Z", "o"], ["path", "M202,229.8 L215.0,207.3 A26,26 0 0 0 176.0,229.8 Z", "o"], ["path", "M262,125.9 L249.0,103.4 A26,26 0 0 0 249.0,148.4 Z", "o"], ["path", "M202,22 L176.0,22.0 A26,26 0 0 0 215.0,44.5 Z", "o"], ["path", "M82,22 L69.0,44.5 A26,26 0 0 0 108.0,22.0 Z", "o"], ["path", "M22,125.9 L35.0,148.4 A26,26 0 0 0 35.0,103.4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"n": [6, 100, "100"], "top": "600"}, {"n": [6, 20, "?", "g"], "top": "120"}], "fit": true}]],
     ["So put the 2 parts of 1 angle together. Write y.", [{"k": "own", "marks": [["path", "M82,229.8 L108.0,229.8 A26,26 0 0 0 69.0,207.3 Z", "o"], ["path", "M202,229.8 L215.0,207.3 A26,26 0 0 0 176.0,229.8 Z", "o"], ["path", "M262,125.9 L249.0,103.4 A26,26 0 0 0 249.0,148.4 Z", "o"], ["path", "M202,22 L176.0,22.0 A26,26 0 0 0 215.0,44.5 Z", "o"], ["path", "M82,22 L69.0,44.5 A26,26 0 0 0 108.0,22.0 Z", "o"], ["path", "M22,125.9 L35.0,148.4 A26,26 0 0 0 35.0,103.4 Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [20, "?", "g"]], "top": "1 angle: y = ?"}]}]]
    ]
-  }
+  },
+  "fill": ["120°", "20"]
  },
  "youdo-5": {
   "goal": "We decide: which angle can we find, a or b?",

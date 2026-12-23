@@ -349,7 +349,8 @@
     ["Start at 6. Jump 1 more each time.", {"k": "own", "crop": [0, -50, 272, 114], "marks": [["fill", 199.0, 7.0, 50, 50, "w"], ["t", 224, 32, "?", "b", 26], ["path", "M52 0 Q92.0 -40 132 0 M121 -5 L132 0 L131 -12", "r"], ["t", 92.0, -34, "1 more", "r", 18], ["path", "M140 0 Q180.0 -40 220 0 M209 -5 L220 0 L219 -12", "r"], ["t", 180.0, -34, "1 more", "r", 18]]}],
     ["So say the number after 7. Write it.", {"k": "own", "marks": [["ring", 180, 4, 88, 56]]}]
    ]
-  }
+  },
+  "box": ["8"]
  },
  "wedo-1": {
   "goal": "We find: the number sentence for the beads.",
@@ -380,7 +381,8 @@
     ["Tell the story: First, then, now.", [{"k": "own"}, {"k": "cards", "items": ["First ?", "Then ? more", "Now ?"], "w": 3}]],
     ["So write the number sentence.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] + [] = []", 48]]}]]
    ]
-  }
+  },
+  "box": ["4", "1", "5"]
  },
  "youdo-7": {
   "goal": "We decide: is Esraa right?",
@@ -411,6 +413,7 @@
     ["5 and 1 more is 6. Is 5 + 0 the same?", {"k": "gk", "p": [["row", ["t", "5 + 1"], ["tf", 5, 1]], ["row", ["t", "5 + 0"], ["tf", 5, 0]]]}],
     ["So circle Yes or No. Write the total.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "5 + 0 = [?]", 44]]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  }
 }

@@ -189,7 +189,8 @@
     ["Each jump is 1 more. Jump from 11.", {"k": "own", "crop": [0, -42, 264, 112], "marks": [["path", "M39,0 Q68.0,-26 96,-2 M88,-2.5 L96,-1.5 L94.5,-10", "g"], ["t", 68.0, -26, "1 more", "g", 20], ["path", "M103,0 Q132.0,-26 160,-2 M152,-2.5 L160,-1.5 L158.5,-10", "g"], ["t", 132.0, -26, "1 more", "g", 20], ["path", "M167,0 Q196.0,-26 224,-2 M216,-2.5 L224,-1.5 L222.5,-10", "g"], ["t", 196.0, -26, "1 more", "g", 20], ["t", 228, 34, "?", "b", 30]]}],
     ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
    ]
-  }
+  },
+  "box": ["12"]
  },
  "ido-0": {
   "goal": "We find: how many months are in a year.",
@@ -220,7 +221,8 @@
     ["2 rows make 8 months. Count on in the last row.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["path", "M1.0,161.0 h728.0 v72.0 h-728.0 Z", "b"], ["t", 708, 90, "8", "r", 24], ["t", 156, 170, "9", "r", 24], ["t", 340, 170, "10", "r", 24], ["t", 524, 170, "11", "r", 24], ["t", 718, 160, "?", "r", 24]]}],
     ["So write the last number you say.", {"k": "own", "crop": [-4, -24, 762, 262], "marks": [["t", 718, 160, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "ido-1": {
   "goal": "We find: the month after April.",
@@ -250,7 +252,8 @@
     ["Try June. Say: March, April, June. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "June", "b", 30], ["path", "M372.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["So circle the month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["May", "June"]]]}]]
    ]
-  }
+  },
+  "fill": ["May", "May"]
  },
  "wedo-0": {
   "goal": "We find: the missing month.",
@@ -279,6 +282,12 @@
     ["Try February. Say: January, February, March. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "February", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["Try April. Say: January, April, March. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "April", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["February", "April"]]]}]]
+   ],
+   "write": [
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}],
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "?", "March"], {"per": 4, "now": 1}]]}],
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["February", "April"]]]}],
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "February", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}, {"k": "gk", "p": [["opt", [["February", "now"], "April"]]]}]
    ]
   }
  },
@@ -310,7 +319,8 @@
     ["Try August. Say: August, July, August. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 7, 7, 164, 60, "w"], ["t", 89, 37, "August", "b", 30], ["path", "M4.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["So circle the month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 7, 7, 164, 60, "w"], ["t", 89, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["June", "August"]]]}]]
    ]
-  }
+  },
+  "fill": ["June", "June"]
  },
  "wedo-2": {
   "goal": "We find: the day of 14 June.",
@@ -370,7 +380,8 @@
     ["Try January. Say: February, March, January. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "January", "b", 30], ["path", "M372.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["So circle the month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 375, 7, 164, 60, "w"], ["t", 457, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["April", "January"]]]}]]
    ]
-  }
+  },
+  "fill": ["April", "April"]
  },
  "youdo-3": {
   "goal": "We find: the missing month.",
@@ -400,7 +411,8 @@
     ["Try August. Say: May, August, July. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "August", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["June", "August"]]]}]]
    ]
-  }
+  },
+  "fill": ["June"]
  },
  "youdo-5": {
   "goal": "We find: how many days are in April.",
@@ -430,7 +442,8 @@
     ["Look at the last row. Read the numbers.", {"k": "own", "marks": [["path", "M4.0,294.0 h310.0 v50.0 h-310.0 Z", "b"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}],
     ["So write the last number. It tells how many days.", {"k": "own", "marks": [["path", "M252,294 h62 v50 h-62 Z", "b"], ["fill", 254, 296, 58, 46, "w"], ["t", 283, 319, "?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "youdo-7": {
   "goal": "We find: the day of 3 March.",
@@ -489,6 +502,12 @@
     ["Try November. Say: October, November, December. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "November", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["Try September. Say: October, September, December. Is this the order?", {"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "September", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}],
     ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["November", "September"]]]}]]
+   ],
+   "write": [
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}],
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "June", "July", "August", "?", "October", "?", "December"], {"per": 4, "now": 10}]]}],
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["November", "September"]]]}],
+    [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["fill", 191, 7, 164, 60, "w"], ["t", 273, 37, "November", "b", 30], ["path", "M188.0,4.0 h170.0 v66.0 h-170.0 Z", "b"]]}, {"k": "gk", "p": [["opt", [["November", "now"], "September"]]]}]
    ]
   }
  },

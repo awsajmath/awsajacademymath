@@ -266,7 +266,8 @@
     ["241 has 4 tens. 216 has 1 ten.", [{"k": "own", "marks": [["path", "M206,33 H378 V189 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["241", "24?"], ["216", "21?"]], "hl": ["T"]}]],
     ["So write the smallest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["216", "241", "315"]
  },
  "ido-2": {
   "goal": "We find: the 3 numbers in order from greatest to smallest.",
@@ -298,7 +299,8 @@
     ["762 has 6 tens. 726 has 2 tens.", [{"k": "own", "marks": [["path", "M206,33 H378 V249 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["762", "76?"], ["726", "72?"]], "hl": ["T"]}]],
     ["So write the greatest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["762", "726", "627"]
  },
  "wedo-0": {
   "goal": "We find: 341, 431 and 413 in order from smallest to greatest.",
@@ -331,7 +333,8 @@
     ["431 has 3 tens. 413 has 1 ten.", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["431", "43?"], ["413", "41?"]], "hl": ["T"]}]],
     ["So 341 is first. Write the other two numbers in order.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["341", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["413", "431"]
  },
  "wedo-3": {
   "goal": "We decide: is Badr right that 84 is the greatest?",
@@ -398,7 +401,8 @@
     ["152 has 5 tens. 125 has 2 tens.", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "15?"], ["125", "12?"]], "hl": ["T"]}]],
     ["So write the smallest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["125", "152", "215"]
  },
  "youdo-4": {
   "goal": "We find: the prices in order from most to least.",

@@ -35,58 +35,11 @@
     1
    ],
    "write": [
-    {
-     "k": "frac",
-     "items": [
-      [
-       0,
-       1
-      ]
-     ],
-     "as": "circle"
-    },
-    {
-     "k": "frac",
-     "items": [
-      [
-       0,
-       2
-      ]
-     ],
-     "as": "circle"
-    },
-    {
-     "k": "frac",
-     "items": [
-      [
-       0,
-       4
-      ]
-     ],
-     "as": "circle"
-    },
-    {
-     "k": "frac",
-     "items": [
-      [
-       4,
-       4,
-       "4 equal parts"
-      ]
-     ],
-     "as": "circle"
-    },
-    {
-     "k": "frac",
-     "items": [
-      [
-       4,
-       4,
-       "fourths"
-      ]
-     ],
-     "as": "circle"
-    }
+    {"k": "frac", "items": [[0, 1]], "as": "circle"},
+    {"k": "frac", "items": [[0, 2]], "as": "circle"},
+    {"k": "frac", "items": [[0, 4]], "as": "circle"},
+    {"k": "frac", "items": [[4, 4, "4 equal parts"]], "as": "circle"},
+    {"k": "frac", "items": [[4, 4, "fourths"]], "as": "circle"}
    ]
   }
  },
@@ -121,7 +74,8 @@
     ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
     ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 111.0, 86.8, "1", "b", 18], ["t", 76.0, 107.0, "2", "b", 18], ["t", 111.0, 46.4, "?", "r", 18]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
    ]
-  }
+  },
+  "fill": ["6", "6"]
  },
  "ido-0": {
   "goal": "We find: the denominator and the fraction that is shaded.",
@@ -173,7 +127,8 @@
     ["Now count all the equal parts, blue and white. Touch each part. Start: 1, 2.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]],
     ["So count on to the last part. Write that number on the bottom. It is the denominator.", [{"k": "own", "marks": [["t", 82.0, 115.7, "1", "b", 20], ["t", 44.0, 93.7, "2", "b", 20], ["t", 120.0, 93.7, "?", "r", 20]], "h": 230}, {"k": "eq", "rows": ["1/?"]}]]
    ]
-  }
+  },
+  "fill": ["6", "6"]
  },
  "pre-0": {
   "goal": "We find: which shape has 1/2 shaded.",
@@ -332,7 +287,8 @@
     ["The denominator counts all the equal parts, not only the blue one. Start: 1, 2.", {"k": "own", "marks": [["t", 28, 54, "1", "b", 30], ["t", 76, 54, "2", "b", 30]]}],
     ["So count on to the last part. Write that number. It is the denominator.", [{"k": "own", "marks": [["t", 28, 54, "1", "b", 30], ["t", 76, 54, "2", "b", 30], ["t", 220, 54, "?", "r", 30]], "h": 150}, {"k": "eq", "rows": ["denominator: ?"]}]]
    ]
-  }
+  },
+  "fill": ["5", "5"]
  },
  "youdo-2": {
   "goal": "We find: the fraction that is shaded.",
@@ -462,6 +418,13 @@
     ["There are 4 equal parts. They are 4 strips. Shade 1 part.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"]]}],
     ["Way 2: draw a line down the middle of the other rectangle. Do not make strips this time.", {"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"], ["line", 114, 156, 114, 276, "n"]]}],
     ["So cut each half a different way. Shade 1 part. Then write the bottom number of the fraction.", [{"k": "own", "marks": [["line", 114, 4, 114, 124, "n"], ["line", 59, 4, 59, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["fill", 5, 5, 53, 118, "o"], ["line", 114, 156, 114, 276, "n"]], "h": 240}, {"k": "eq", "rows": ["1 part is 1/?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"]]},
+    {"k": "own", "marks": [["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"]]},
+    {"k": "own", "marks": [["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"], ["t", 31.5, 64, "1", "b", 26], ["t", 86.5, 64, "2", "b", 26], ["t", 141.5, 64, "3", "b", 26], ["t", 196.5, 64, "4", "b", 26], ["t", 59, 186, "1", "b", 26], ["t", 169, 186, "2", "b", 26], ["t", 59, 246, "3", "b", 26], ["t", 169, 246, "4", "b", 26]]},
+    [{"k": "own", "marks": [["fill", 5, 5, 53, 118, "o"], ["fill", 5, 157, 108, 58, "o"], ["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"]], "h": 240}, {"k": "eq", "rows": ["1 part is 1/?"]}],
+    [{"k": "own", "marks": [["fill", 5, 5, 53, 118, "o"], ["fill", 5, 157, 108, 58, "o"], ["line", 59, 4, 59, 124, "n"], ["line", 114, 4, 114, 124, "n"], ["line", 169, 4, 169, 124, "n"], ["line", 114, 156, 114, 276, "n"], ["line", 4, 216, 224, 216, "n"]], "h": 240}, {"k": "gk", "p": [["eq", "1 part is {b:1/4}", 36]]}]
    ]
   }
  },

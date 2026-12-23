@@ -142,6 +142,13 @@
     ["Go from left to right. Add first: 15 + 22 = ?", [{"k": "own", "marks": [["path", "M8,3 H168 V84 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [22, "22", "g"]], "top": "? eighteenths"}]}]],
     ["15 + 22 = 37. We have 37 eighteenths.", [{"k": "own", "marks": [["path", "M8,3 H168 V84 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [22, "22", "g"]], "top": "37 eighteenths"}]}]],
     ["So take 9 eighteenths away. Make a mixed number. Make it simple.", [{"k": "own", "marks": [["path", "M172,3 H256 V84 H172 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[28, "?", "w"], [9, "9", "p", "x"]], "top": "37 eighteenths"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["path", "M8,3 H168 V84 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [22, "22", "g"]], "top": "37 eighteenths"}]}],
+    [{"k": "own", "marks": [["path", "M172,3 H256 V84 H172 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[28, "?", "w"], [9, "9", "p", "x"]], "top": "37 eighteenths"}]}],
+    [{"k": "own", "marks": [["path", "M172,3 H256 V84 H172 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[28, "?", "w"], [9, "9", "p", "x"]], "top": "37 eighteenths"}]}],
+    [{"k": "own", "marks": [["t", 321.6, 44, "1", "b", 30], ["t", 371.6, 23, "5", "b", 24], ["t", 371.6, 65, "9", "b", 24]], "h": 110}, {"k": "bar", "rows": [{"parts": [[28, "28", "b"], [9, "9", "p", "x"]], "top": "37 eighteenths"}]}, {"k": "eq", "rows": ["28/18 = 1 10/18 = 1 5/9"]}]
    ]
   }
  },
@@ -176,6 +183,13 @@
     ["1/4 = 3/12 and 1/6 = 2/12. Now add: 3 + 2 = ?", [{"k": "bar", "rows": [{"parts": [[76, "19/15 L", "g"]], "lab": "green"}]}, {"k": "frac", "items": [[1, 4, "1/4 = 3/12", "p", 3], [1, 6, "1/6 = 2/12", "p", 2]]}]],
     ["3 + 2 = 5. Purple is 5/12 L. Compare the 2 bars. ? is how much more green.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[76, "19/15 L", "g"]], "lab": "green"}, {"parts": [[25, "5/12 L", "p"], [51, "?", "w", "d"]], "lab": "purple"}]}]],
     ["So take 5/12 from 19/15. Make sixtieths first.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[76, "19/15 L", "g"]], "lab": "green"}, {"parts": [[25, "5/12 L", "p"], [51, "?", "w", "d"]], "lab": "purple"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M4,2 H502 V88 H4 Z", "y"]], "h": 120}, {"k": "frac", "items": [[2, 3, "2/3 = 10/15", "g", 5], [3, 5, "3/5 = 9/15", "g", 3]]}],
+    [{"k": "bar", "rows": [{"parts": [[76, "19/15 L", "g"]], "lab": "green"}]}, {"k": "frac", "items": [[1, 4, "1/4 = 3/12", "p", 3], [1, 6, "1/6 = 2/12", "p", 2]]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[76, "19/15 L", "g"]], "lab": "green"}, {"parts": [[25, "5/12 L", "p"], [51, "?", "w", "d"]], "lab": "purple"}]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[76, "19/15 L", "g"]], "lab": "green"}, {"parts": [[25, "5/12 L", "p"], [51, "?", "w", "d"]], "lab": "purple"}]}],
+    [{"k": "own", "marks": [], "h": 110}, {"k": "bar", "rows": [{"parts": [[76, "76/60 L", "g"]], "lab": "green"}, {"parts": [[25, "25/60 L", "p"], [51, "51/60 L", "b"]], "lab": "purple"}]}, {"k": "eq", "rows": ["51/60 = 17/20 L more green"]}]
    ]
   }
  },
@@ -207,6 +221,11 @@
     ["Cut both into twentieths. 1/5 = ?/20 and 3/4 = ?/20", [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[1, 5, "1/5 = ?/20", "o", 4], [3, 4, "3/4 = ?/20", "g", 5]]}]],
     ["1/5 = 4/20 and 3/4 = 15/20. Now the parts are the same size.", [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[1, 5, "1/5 = 4/20", "o", 4], [3, 4, "3/4 = 15/20", "g", 5]]}]],
     ["So add the twentieths. Write how much Noor drinks in all.", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"parts": [[4, "4/20", "o"], [15, "15/20", "g"]], "top": "? cup", "under": [[0, 0, "milk"], [1, 1, "water"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 217, 8, 42, 76], ["ring", 217, 98, 42, 76]]},
+    [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[1, 5, "1/5 = 4/20", "o", 4], [3, 4, "3/4 = 15/20", "g", 5]]}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"parts": [[4, "4/20", "o"], [15, "15/20", "g"]], "top": "19/20 cup", "under": [[0, 0, "milk"], [1, 1, "water"]]}]}, {"k": "eq", "rows": ["4/20 + 15/20 = 19/20"]}]
    ]
   }
  },
@@ -240,6 +259,12 @@
     ["1/8 is smaller than 4/8. Exchange 1 whole for 8 eighths. 4 1/8 = 3 ?/8", [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}]],
     ["8 eighths and 1 more: 4 1/8 = 3 9/8.", [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "8/8", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "9/8"]], "top": "4 1/8"}]}]],
     ["So take away the wholes, then the eighths. Write how much taller.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [9, "9/8", "y"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[33, "4 1/8 in", "g"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "?", "w", "d"]], "lab": "plant B", "under": [[0, 2, "2 4/8 in"]]}]}],
+    [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "1", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "?/8"]], "top": "4 1/8"}]}],
+    [{"k": "own", "marks": [["ring", 194, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [8, "8/8", "y"], [1, "", "y"]], "lab": "plant A", "under": [[3, 4, "9/8"]], "top": "4 1/8"}]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[8, "1", "g"], [8, "1", "g"], [8, "1", "g"], [9, "9/8", "y"]], "lab": "plant A"}, {"parts": [[8, "1", "o"], [8, "1", "o"], [4, "4/8", "o"], [13, "1 5/8", "b"]], "lab": "plant B"}]}]
    ]
   }
  },
@@ -272,6 +297,12 @@
     ["The jump is 3/4. 1/4 and 3/4 make 1 whole.", [{"k": "own", "marks": [], "h": 110}, {"k": "line", "lo": 3, "hi": 10, "step": 0.25, "lab": 1, "pts": [[3.25, "3 1/4", "o"]], "jumps": [[3.25, 4, "3/4"]]}]],
     ["Now jump from 4 to 10. How many wholes is it?", [{"k": "own", "marks": [], "h": 110}, {"k": "line", "lo": 3, "hi": 10, "step": 0.25, "lab": 1, "pts": [[3.25, "3 1/4", "o"]], "jumps": [[3.25, 4, "3/4"], [4, 10, "?"]]}]],
     ["So put the 2 jumps together. Write the missing number.", [{"k": "own", "marks": [], "h": 110}, {"k": "line", "lo": 3, "hi": 10, "step": 0.25, "lab": 1, "pts": [[3.25, "3 1/4", "o"]], "jumps": [[3.25, 4, "3/4"], [4, 10, "?"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 164, 51, "?", "r", 34]]},
+    [{"k": "own", "marks": [], "h": 110}, {"k": "line", "lo": 3, "hi": 10, "step": 0.25, "lab": 1, "pts": [[3.25, "3 1/4", "o"]], "jumps": [[3.25, 4, "?"]]}],
+    [{"k": "own", "marks": [], "h": 110}, {"k": "line", "lo": 3, "hi": 10, "step": 0.25, "lab": 1, "pts": [[3.25, "3 1/4", "o"]], "jumps": [[3.25, 4, "3/4"], [4, 10, "?"]]}],
+    [{"k": "own", "marks": [["t", 164.3, 52, "6", "b", 34], ["t", 222, 28, "3", "b", 28], ["t", 222, 76, "4", "b", 28]], "h": 110}, {"k": "line", "lo": 3, "hi": 10, "step": 0.25, "lab": 1, "pts": [[3.25, "3 1/4", "o"]], "jumps": [[3.25, 4, "3/4"], [4, 10, "6"]]}]
    ]
   }
  },
@@ -305,6 +336,12 @@
     ["Take away the first part: 27 − 8 = ?", [{"k": "own", "marks": [["path", "M1,3 H204 V90 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[19, "?", "w", "d"], [8, "8", "g", "x"]], "top": "27 sixths"}]}]],
     ["27 − 8 = 19. 19 sixths are left.", [{"k": "own", "marks": [["path", "M1,3 H204 V90 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[19, "19", "o"], [8, "8", "g", "x"]], "top": "27 sixths"}]}]],
     ["So take 13 sixths away from 19 sixths. Write what is left.", [{"k": "own", "marks": [["path", "M209,3 H327 V90 H209 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[6, "?", "w", "d"], [13, "13", "p", "x"], [8, "8", "g", "x"]], "top": "27 sixths", "under": [[0, 1, "19 sixths"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["path", "M1,3 H204 V90 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[19, "?", "w", "d"], [8, "8", "g", "x"]], "top": "27 sixths"}]}],
+    [{"k": "own", "marks": [["path", "M209,3 H327 V90 H209 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[6, "?", "w", "d"], [13, "13", "p", "x"], [8, "8", "g", "x"]], "top": "27 sixths", "under": [[0, 1, "19 sixths"]]}]}],
+    [{"k": "own", "marks": [["t", 397.9, 46.5, "1", "b", 30]], "h": 95}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [13, "13", "p", "x"], [8, "8", "g", "x"]], "top": "27 sixths", "under": [[0, 1, "19 sixths"]]}]}, {"k": "eq", "rows": ["6/6 = 1"]}]
    ]
   }
  },
@@ -338,6 +375,12 @@
     ["Add the first 2: 8 + 2 = ?", [{"k": "own", "marks": [["path", "M8,3 H155 V100 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [2, "2", "g"]], "top": "? twelfths"}]}]],
     ["8 + 2 = 10. We have 10 twelfths.", [{"k": "own", "marks": [["path", "M8,3 H155 V100 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [2, "2", "g"]], "top": "10 twelfths"}]}]],
     ["So add the last 1/12. Write how many twelfths in all.", [{"k": "own", "marks": [["path", "M162,3 H264 V100 H162 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [2, "2", "g"], [1, "1", "p"]], "top": "? twelfths"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[2, 3, "2/3 = ?/12", "o", 4], [1, 6, "1/6 = ?/12", "g", 2], [1, 12, "1/12", "p"]]}],
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[2, 3, "2/3 = 8/12", "o", 4], [1, 6, "1/6 = 2/12", "g", 2], [1, 12, "1/12", "p"]]}],
+    [{"k": "own", "marks": [["path", "M8,3 H155 V100 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [2, "2", "g"]], "top": "10 twelfths"}]}],
+    [{"k": "own", "marks": [["t", 335.2, 28, "11", "b", 26], ["t", 335.2, 76, "12", "b", 26]], "h": 95}, {"k": "bar", "rows": [{"parts": [[8, "8", "o"], [2, "2", "g"], [1, "1", "p"]], "top": "11 twelfths"}]}]
    ]
   }
  },
@@ -371,7 +414,8 @@
     ["3 − 1 = 2. There are 2 wholes and 2/4.", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [4, "1", "o", "x"], [2, "2/4", "o"]], "top": "3 2/4", "under": [[0, 1, "2 wholes"]]}]}]],
     ["So take 1/4 away from the 2/4. Write the wholes and the fourths.", [{"k": "own", "marks": [["path", "M134,3 H219 V100 H134 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4 − 1/4", "o"]]}]}]]
    ]
-  }
+  },
+  "box": ["2", "1", "4"]
  },
  "youdo-2": {
   "goal": "We find: 1 3/4 − 1/2 + 1/4.",
@@ -403,6 +447,12 @@
     ["Go from left to right. 7 − 2 = ?", [{"k": "own", "marks": [["path", "M1,3 H180 V96 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[5, "?", "w", "d"], [2, "2", "p", "x"]], "top": "7 fourths"}]}]],
     ["7 − 2 = 5. 5 fourths are left.", [{"k": "own", "marks": [["path", "M1,3 H180 V96 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [2, "2", "p", "x"]], "top": "7 fourths"}]}]],
     ["So add 1 fourth. Make a mixed number. Make it simple.", [{"k": "own", "marks": [["path", "M187,3 H276 V96 H187 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [1, "1", "g"]], "top": "? fourths"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[7, 4, "1 3/4 = 7/4", "o"], [1, 2, "1/2 = 2/4", "p", 2], [1, 4, "1/4", "g"]]}],
+    [{"k": "own", "marks": [["path", "M1,3 H180 V96 H1 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [2, "2", "p", "x"]], "top": "7 fourths"}]}],
+    [{"k": "own", "marks": [["path", "M187,3 H276 V96 H187 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [1, "1", "g"]], "top": "6 fourths"}]}],
+    [{"k": "own", "marks": [["t", 348.5, 48, "1", "b", 44], ["t", 403.7, 25, "1", "b", 31], ["t", 403.7, 71, "2", "b", 31]], "h": 120}, {"k": "frac", "items": [[6, 4, "6/4", "o"], [3, 2, "1 1/2", "g"]]}]
    ]
   }
  },
@@ -467,6 +517,11 @@
     ["4 parts and 11 parts. Now both are tenths.", [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[2, 5, "2/5 = 4/10", "o", 2], [11, 10, "1 1/10 = 11/10", "p"]]}]],
     ["Draw one bar over the other. The gap is the missing number.", [{"k": "own", "marks": [["ring", 106, 2, 58, 98]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "4/10", "o"], [7, "?", "w", "d"]]}, {"parts": [[11, "11/10", "p"]]}]}]],
     ["So find 4 + ? = 11. Write the missing number in tenths.", [{"k": "own", "marks": [["ring", 106, 2, 58, 98]], "h": 95}, {"k": "bar", "rows": [{"parts": [[4, "4/10", "o"], [7, "?", "w", "d"]]}, {"parts": [[11, "11/10", "p"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[2, 5, "2/5 = 4/10", "o", 2], [11, 10, "1 1/10 = ?/10", "p"]]}],
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[2, 5, "2/5 = 4/10", "o", 2], [11, 10, "1 1/10 = 11/10", "p"]]}],
+    [{"k": "own", "marks": [["t", 133.4, 27, "7", "b", 36], ["t", 133.4, 75, "10", "b", 34]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "4/10", "o"], [7, "7/10", "g"]]}, {"parts": [[11, "11/10", "p"]]}]}]
    ]
   }
  },
@@ -500,6 +555,12 @@
     ["1/4 is smaller than 2/4. Exchange 1 whole for 4 fourths. 5 1/4 = 4 ?/4", [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "?/4"]], "top": "5 1/4"}]}]],
     ["4 fourths and 1 more: 5 1/4 = 4 5/4.", [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "4/4", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "5/4"]], "top": "5 1/4"}]}]],
     ["So take away the wholes, then the fourths. Write how much taller.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[21, "5 1/4 ft", "g"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose", "under": [[0, 2, "2 2/4 ft"]]}]}],
+    [{"k": "own", "marks": [["ring", 264, 8, 82, 76]], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "4/4", "y"], [1, "", "y"]], "lab": "sunflower", "under": [[4, 5, "5/4"]], "top": "5 1/4"}]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "?", "w", "d"]], "lab": "rose"}]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"parts": [[4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [4, "1", "g"], [5, "5/4", "y"]], "lab": "sunflower"}, {"parts": [[4, "1", "o"], [4, "1", "o"], [2, "2/4", "o"], [11, "2 3/4", "y"]], "lab": "rose"}]}, {"k": "gk", "p": [["eq", "5 1/4 − 2 1/2 = {b:2 3/4}", 38]]}]
    ]
   }
  },
@@ -533,6 +594,12 @@
     ["Add the first 2: 3 + 2 = ?", [{"k": "own", "marks": [["path", "M8,3 H155 V100 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[3, "3", "o"], [2, "2", "g"]], "top": "? sixths"}]}]],
     ["3 + 2 = 5. We have 5 sixths.", [{"k": "own", "marks": [["path", "M8,3 H155 V100 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[3, "3", "o"], [2, "2", "g"]], "top": "5 sixths"}]}]],
     ["So add the last 1/6. Write how many sixths in all.", [{"k": "own", "marks": [["path", "M162,3 H254 V100 H162 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[3, "3", "o"], [2, "2", "g"], [1, "1", "p"]], "top": "? sixths"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[1, 2, "1/2 = 3/6", "o", 3], [1, 3, "1/3 = ?/6", "g", 2], [1, 6, "1/6", "p"]]}],
+    [{"k": "own", "marks": [], "h": 95}, {"k": "frac", "items": [[1, 2, "1/2 = 3/6", "o", 3], [1, 3, "1/3 = 2/6", "g", 2], [1, 6, "1/6", "p"]]}],
+    [{"k": "own", "marks": [["path", "M8,3 H155 V100 H8 Z", "y"]], "h": 95}, {"k": "bar", "rows": [{"parts": [[3, "3", "o"], [2, "2", "g"]], "top": "5 sixths"}]}],
+    [{"k": "own", "marks": [["t", 331, 27, "6", "b", 30], ["t", 331, 75, "6", "b", 30]], "h": 120}, {"k": "bar", "rows": [{"parts": [[3, "3", "o"], [2, "2", "g"], [1, "1", "p"]], "top": "6 sixths = 1 whole"}]}]
    ]
   }
  },
@@ -565,6 +632,12 @@
     ["1/2 = 2/4. Now add the fourths: 2 + 3 = ?", [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [3, 4, "3/4", "g"]]}]],
     ["2 + 3 = 5. We have 1 whole and 5 fourths.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}]],
     ["So make 1 whole from 4 of the fourths. Write how far in all.", [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 180, 8, 70, 76]], "h": 125}, {"k": "frac", "items": [[1, 2, "1/2 = 2/4", "o", 2], [3, 4, "3/4", "g"]]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [3, "3/4", "g"]], "top": "? km", "under": [[1, 2, "5/4"]]}]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [2, "2/4", "g"], [1, "1/4", "g"]], "top": "? km", "under": [[1, 2, "1"]]}]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[4, "1", "o"], [2, "2/4", "o"], [2, "2/4", "g"], [1, "1/4", "g"]], "top": "2 1/4 km", "under": [[1, 2, "1"]]}]}, {"k": "gk", "p": [["eq", "1 1/2 + 3/4 = {b:2 1/4}", 38]]}]
    ]
   }
  },
@@ -598,6 +671,12 @@
     ["28, 6 and 9 parts. Now take the first part away: 28 − 6 = ?", [{"k": "own", "marks": [], "h": 110}, {"k": "frac", "items": [[7, 2, "3 1/2 = 28/8", "o", 4], [3, 4, "3/4 = 6/8", "g", 2], [9, 8, "1 1/8 = 9/8", "p"]]}]],
     ["28 − 6 = 22. 22 eighths are left. Ali cuts one more time.", [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[22, "22", "o"], [6, "6", "g", "x"]], "top": "28 eighths"}]}]],
     ["So take 9 eighths away from 22. Write the rope left as a mixed number.", [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[13, "?", "w", "d"], [9, "9", "p", "x"], [6, "6", "g", "x"]], "top": "28 eighths", "under": [[0, 1, "22 eighths"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 110}, {"k": "frac", "items": [[7, 2, "3 1/2 = 28/8", "o", 4], [3, 4, "3/4 = 6/8", "g", 2], [9, 8, "1 1/8 = 9/8", "p"]]}],
+    [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[22, "22", "o"], [6, "6", "g", "x"]], "top": "28 eighths"}]}],
+    [{"k": "own", "marks": [["ring", 319, 98, 68, 76]], "h": 125}, {"k": "bar", "rows": [{"parts": [[13, "13", "o"], [9, "9", "p", "x"], [6, "6", "g", "x"]], "top": "28 eighths", "under": [[0, 1, "22 eighths"]]}]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "frac", "items": [[13, 8, "13/8", "o"]]}, {"k": "gk", "p": [["eq", "13/8 = {b:1 5/8}", 38]]}]
    ]
   }
  },
@@ -631,6 +710,12 @@
     ["Mo pours out 3 eighths. 18 − 3 = ?", [{"k": "own", "marks": [["ring", 236, 98, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "?", "w", "d"], [3, "3", "p", "x"]], "top": "18 eighths"}]}]],
     ["18 − 3 = 15. 15 eighths are left in the jug.", [{"k": "own", "marks": [["ring", 236, 98, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [3, "3", "p", "x"]], "top": "18 eighths"}]}]],
     ["So add 4 eighths. Write the water in the jug as a mixed number.", [{"k": "own", "marks": [["ring", 236, 186, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [4, "4", "g"]], "top": "? eighths"}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 180, 8, 70, 76], ["ring", 236, 186, 38, 76]], "h": 140}, {"k": "frac", "items": [[9, 4, "2 1/4 = 18/8", "o", 2], [1, 2, "1/2 = 4/8", "g", 4]]}],
+    [{"k": "own", "marks": [["ring", 236, 98, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [3, "3", "p", "x"]], "top": "18 eighths"}]}],
+    [{"k": "own", "marks": [["ring", 236, 186, 38, 76]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [4, "4", "g"]], "top": "19 eighths"}]}],
+    [{"k": "own", "marks": [], "h": 140}, {"k": "frac", "items": [[19, 8, "19/8", "o"]]}, {"k": "gk", "p": [["eq", "19/8 = {b:2 3/8}", 38]]}]
    ]
   }
  },
@@ -669,6 +754,12 @@
     4,
     5,
     5
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 178, 98, 74, 76], ["ring", 366, 98, 68, 76]], "h": 125}, {"k": "frac", "items": [[3, 2, "1 1/2 = 1 2/4", "g", 2], [9, 4, "2 1/4", "p"]]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[6, "1 2/4 m", "g"], [9, "2 1/4 m", "p"], [5, "?", "w", "d"]], "top": "5 m", "under": [[0, 1, "3 3/4 m"]]}]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[15, "3 3/4 m", "y"], [5, "?", "w", "d"]], "top": "5 m"}]}],
+    [{"k": "own", "marks": [], "h": 125}, {"k": "bar", "rows": [{"parts": [[15, "3 3/4 m", "y"], [5, "1 1/4 m", "b"]], "top": "5 m"}]}]
    ]
   }
  },

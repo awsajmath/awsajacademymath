@@ -144,6 +144,7 @@
      column with the carried 1; last, the answer and "So ...". One thinking move per step, on the same column drawing. */
   function colAtoms(src, m) {
     if (src.example) return null;
+    if (src.from === 'write' && (String(src.prompt).match(/\d+\s?[+\u2212-]\s?\d+\s?=/g) || []).length > 1) return null;   // a card with two sums keeps its own steps: the column words work out only the first
     const p = m && m.kind === 'parts' && m.parts.length === 1 && !m.check ? m.parts[0] : null;
     if (!p || p.vis !== 'column' || (p.op !== '+' && p.op !== '-') || p.blank) return null;
     // only where the lesson works column by column (never over a strategy the lesson teaches: count on, compensate)
@@ -2400,7 +2401,7 @@
     const D = String(Math.max(p.a, p.b, p.r)).length, all = Array.from({ length: D }, (_, j) => j), mine = E.filter(e => e.k === k), sums = mine.filter(e => /^(eq|raw|sum|tot)$/.test(e.t));
     const order = E.filter(e => e.t === 'eq').map(e => e.j);
     if (fin) return { F, rows, topC, order, now: [], done: all, w: all, c: all, exn: F.EX.length, final: true, total: true };
-    const q = typeof at === 'number' ? sums.find(e => e.e === at) : null, upto = q ? mine.slice(0, mine.indexOf(q)) : typeof at === 'number' ? mine.filter(e => e.e <= at) : mine, D0 = E.filter(e => e.k < k).concat(upto);
+    const q = typeof at === 'number' ? sums.find(e => e.e === at || (e.e === at + 1 && steps[k].text[at] === ',')) : null, upto = q ? mine.slice(0, mine.indexOf(q)) : typeof at === 'number' ? mine.filter(e => e.e <= at) : mine, D0 = E.filter(e => e.k < k).concat(upto);
     const w = [], c = []; let exn = 0, total = false, sum = null; const wr = j => { w.push(j); if (!topC && !rows && F.op !== '-' && j === F.n - 1) for (let i = j + 1; i < D; i++) w.push(i); };
     D0.forEach(e => { if (e.t === 'tot') sum = [e.j, F.cols[e.j].v]; else if (e.t === 'eq') { if (sum && sum[0] === e.j) sum = null; wr(e.j); F.EX.forEach((x, i) => { if (x.j === e.j) exn = Math.max(exn, i + 1); }); } else if (e.t === 'c') c.push(e.j); else if (e.t === 'ex') exn = Math.max(exn, e.n); else if (e.t === 'sum') total = true; });
     let e0 = 0; E.forEach(e => { if (e.k < k) { if (e.t === 'ex') e0 = Math.max(e0, e.n); else if (e.t === 'eq') F.EX.forEach((x, i) => { if (x.j === e.j) e0 = Math.max(e0, i + 1); }); } });   // the exchanges made before this step
@@ -2454,9 +2455,9 @@
   }
   // the same picture for a problem type that draws its own Write it steps (cpa_types.js): {a, b, r, op}, the steps' words, the step; '' when the words do not work in columns
   let COLQ = { end: false, at: null };
-  function colPic(p, all, k) {
+  function colPic(p, all, k, rest) {   // rest: another sum's step: this column asks nothing now
     const steps = all.map(text => ({ text })), M = all.length; if (!colEvents(p, steps)) return ''; const was = [ASKEND, COLAT];
-    try { ASKEND = COLQ.end; COLAT = COLQ.at; return drawColumn(p, { k, now: [], done: [] }, steps, M); } finally { [ASKEND, COLAT] = was; }
+    try { ASKEND = !rest && COLQ.end; COLAT = rest ? null : COLQ.at; return drawColumn(p, { k, now: [], done: [] }, steps, M); } finally { [ASKEND, COLAT] = was; }
   }
   // equal groups: dots in circles; each group circled at its step, the running count under it
   function drawGroups(p, st) {
@@ -3926,6 +3927,7 @@
     if (model.script || model.kind !== 'parts' || model.parts.length !== 1 || src.example) return null;
     const p = model.parts[0], e = p.eq; if (!p || p.vis !== 'hops' || p.groups || p.skip || p.seq || p.blank === 'a' || !p.hops.length) return null;
     const all = src.steps.map(x => (x.text || '') + ' ' + (x.change || '')).join(' ');
+    if (src.from === 'write' && /\b(pictogram|picture graph|the key)\b/i.test(src.prompt + ' ' + all)) return null;   // a picture graph is read in its rows
     // built-in runs: counters, or all the jumps before "Stop at the ten"; any run (round 7): fingers, bears, dots, coins
     // or boxes the number line does not show
     const OFF = /\b(counters?|dots?|cubes?|fingers?|apples?|bears?|stars?|beads?|dogs?|cats?|cars?|frogs?|marbles?|rows?|dh|dirhams? coins?|cross(?:es)? out|in the box|the (?:red|blue|yellow|green|white|brown)(?: part)?)\b/i;
@@ -4756,7 +4758,7 @@
   // pause where there is no sum ("Count the birds. || There are 8."); it is never printed. {text, res, more} or null
   // A step with two sums asks them one after the other ("Ones: 10 - 5 = ?", then "Tens: 9 - 4 = ?"): o.from = where the ask before ended
   const ASKN = '(?:QR |\\$)?(?:\\d+ \\d+[\\u2044/]\\d+|\\d+[\\u2044/]\\d+|(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)(?:%|\\u00b0)?', ASKU = '(?: (?!(?:is|are|and|so|make|makes)\\b)[a-zA-Z]+[\\u00b2\\u00b3]?){0,2}', ASKO = '(?:\\s?[+\\u2212\\u00d7\\u00f7]\\s?| - )';
-  const ASKB = '(?<![\\d:.,\\u2044/])', ASKE = '(?!\\d|[:.,\\u2044/]\\d)', ASKEQ = new RegExp(`${ASKB}(${ASKN}${ASKU}(?:${ASKO}\\(?${ASKN}\\)?${ASKU})+)\\s*=\\s*(${ASKN}(?: r \\d+)?)${ASKE}(?!${ASKU}${ASKO})`, 'g');
+  const ASKB = '(?<![\\d:.,\\u2044/])', ASKE = '(?!\\d|[:.,\\u2044/]\\d)', ASKEQ = new RegExp(`${ASKB}(${ASKN}${ASKU}(?:${ASKO}(?:the (?:exchanged|new|small) )?\\(?${ASKN}\\)?${ASKU})+)\\s*=\\s*(${ASKN}(?: r \\d+)?)${ASKE}(?!${ASKU}${ASKO})`, 'g');
   const ASKPH = new RegExp(`${ASKB}((?:half of|double) ${ASKN}${ASKU}|${ASKN} of ${ASKN}${ASKU}|${ASKN}${ASKU} (?:and|take away) ${ASKN}(?: more)?${ASKU}|${ASKN}${ASKU} (?:more|less) than ${ASKN}|${ASKN} groups of ${ASKN}(?: and ${ASKN} more)?)\\s+(?:is|are|make|makes|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO}| (?:and|or)\\b)`, 'gi');
   const ASKFR = new RegExp(`${ASKB}(\\d+[\\u2044/]\\d+)\\s*=\\s*(${ASKN})${ASKE}(?!${ASKU}${ASKO})`, 'g'), ASKIS = new RegExp(`(\\b(?:is|are|has|have|gets?|costs?|equals|lands? on)|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO}| r \\d)`, 'g');
   function askOf(text, o) {
@@ -4784,7 +4786,7 @@
           break; } }
         else if (re === ASKEQ && !place && o.known && P.includes(r)) continue;
         const rest = t.slice(end), u = new RegExp('^' + ASKU + '(?=[.,;:]|$)').exec(rest) || (re === ASKIS && /^ (?!(?:r|more|times|of|in|for|with|on|and|or|out|is|are|as|to|by|than)\b)[a-z]+\b/i.exec(rest)), sg = /[%\u00b0]$/.exec(m[2]);
-        put({ text: head + '?' + (sg ? sg[0] : '') + (u ? u[0] : ''), res: r.replace(/ r \d+$/, ''), more: vals((/ r (\d+)$/.exec(m[2]) || ['', ''])[1]).concat(vals(rest).filter(x => x !== r && !vals(head).includes(x))), at: end });
+        put({ text: head + '?' + (sg ? sg[0] : '') + (u ? u[0] : ''), res: r.replace(/ r \d+$/, ''), more: vals((/ r (\d+)$/.exec(m[2]) || ['', ''])[1]).concat(vals(rest).filter(x => x !== r && !vals(head).includes(x))).concat((/^\W*Write (\d)\b/.exec(rest) || []).slice(1)), at: end });
         break;
       } }
     // Make it, See it: "Add the ones: 3 + 4. Write the ones in the answer." says the sum and the picture writes its result: the sum
@@ -4799,8 +4801,13 @@
   function askMask(host, ask, before) {
     const was = {}; (before || []).forEach(x => { was[x] = (was[x] || 0) + 1; });
     const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w, eq) => { if (eq && !t.children.length) { const c = t.textContent, i = c.lastIndexOf('=') + 1; if (has(c.slice(i), n)) { t.textContent = c.slice(0, i) + c.slice(i).replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); return; } } const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
+    { const ts = [...host.querySelectorAll('svg text')].map(t => t.textContent.trim()).filter(x => /\d/.test(x)), kept = ts.filter(x => was[x]).length; if (ask.res != null && was[ask.res] && kept * 3 <= ts.length) delete was[ask.res]; }   // another picture: 24 there and here are not the same 24
     const fresh = [...host.querySelectorAll('svg text')].filter(t => { const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
     if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : ask.res === '1' && mine.length > 2 ? [] : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
+    const fr = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(ask.res || '');   // a stacked fraction: 3 over 5 shows as ? over 5 (a whole number before it waits)
+    if (fr && !n0) { const all = [...host.querySelectorAll('svg text')], c = t => { const b = t.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2, h: b.height, l: b.x, r: b.right }; }, is = (t, s) => t.textContent.trim() === s;
+      const top = fresh.filter(t => is(t, fr[2]) && all.some(z => { if (z === t || !is(z, fr[3])) return false; const a = c(t), b = c(z); return Math.abs(a.x - b.x) < a.h * .4 && b.y - a.y > a.h * .6 && b.y - a.y < a.h * 2.2; })).pop();
+      if (top) { const a = c(top), w = fr[1] && fresh.find(t => is(t, fr[1]) && Math.abs(c(t).y - a.y) < a.h * 1.6 && a.l - c(t).r > -4 && a.l - c(t).r < a.h); top.textContent = '?'; if (w) w.textContent = ''; n0++; } }
     fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
   }
   // an answer that takes the place of a ? stays inside its box: the letters get smaller (360 ran over a box drawn for one digit)

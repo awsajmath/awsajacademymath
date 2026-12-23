@@ -64,7 +64,8 @@
     ["Look at B. The angles are right angles. Are 6 cm and 3 cm equal?", [{"k": "own", "marks": [["path", "M184,47.7 L319,47.7 L319,119.7 L184,119.7 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""], ["B", "?", "yes", ""]], "first": true}]],
     ["So circle the word for each shape. A regular shape needs yes and yes.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "circle"], "rows": [["A", "yes", "yes", "regular or irregular"], ["B", "?", "yes", "regular or irregular"]], "first": true}]]
    ]
-  }
+  },
+  "fill": [null, null, "no"]
  },
  "ido-1": {
   "goal": "We decide: is this rhombus regular or irregular?",
@@ -180,195 +181,12 @@
     ["So test every shape. Write the letters for acute angles and for parallel lines.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["", "A", "B", "C", "D"], "rows": [["acute angle", "yes", "?", "yes", "?"], ["parallel lines", "yes", "?", "?", "?"]], "first": true}]]
    ],
    "write": [
-    {
-     "k": "own",
-     "marks": [
-      [
-       "path",
-       "M14,123.2 L54,123.2 L54,83.2 L14,83.2 Z",
-       "g"
-      ],
-      [
-       "path",
-       "M366,122.9 L406,122.9 L406,82.9 L366,82.9 Z",
-       "g"
-      ]
-     ],
-     "crop": [
-      -4,
-      -14,
-      658,
-      192
-     ]
-    },
-    {
-     "k": "own",
-     "marks": [
-      [
-       "path",
-       "M217.8,120.5 L257.8,120.5 L257.8,80.5 L217.8,80.5 Z",
-       "g"
-      ],
-      [
-       "path",
-       "M510,122.8 L550,122.8 L550,82.8 L510,82.8 Z",
-       "g"
-      ]
-     ],
-     "crop": [
-      -4,
-      -14,
-      658,
-      192
-     ]
-    },
-    {
-     "k": "own",
-     "marks": [
-      [
-       "line",
-       0,
-       56,
-       150,
-       56,
-       "r"
-      ],
-      [
-       "line",
-       0,
-       123.2,
-       150,
-       123.2,
-       "r"
-      ]
-     ],
-     "crop": [
-      -4,
-      -14,
-      658,
-      192
-     ]
-    },
-    {
-     "k": "own",
-     "marks": [
-      [
-       "line",
-       0,
-       56,
-       150,
-       56,
-       "r"
-      ],
-      [
-       "line",
-       0,
-       123.2,
-       150,
-       123.2,
-       "r"
-      ],
-      [
-       "line",
-       366,
-       122.9,
-       422.5,
-       25,
-       "r"
-      ],
-      [
-       "line",
-       456,
-       122.9,
-       399.5,
-       25,
-       "r"
-      ]
-     ],
-     "crop": [
-      -4,
-      -14,
-      658,
-      192
-     ]
-    },
-    {
-     "k": "own",
-     "crop": [
-      -4,
-      -14,
-      658,
-      192
-     ],
-     "marks": [
-      [
-       "line",
-       0,
-       56,
-       150,
-       56,
-       "r"
-      ],
-      [
-       "line",
-       0,
-       123.2,
-       150,
-       123.2,
-       "r"
-      ],
-      [
-       "line",
-       500.0,
-       63.0,
-       645.0,
-       63.0,
-       "r"
-      ],
-      [
-       "line",
-       500.0,
-       122.8,
-       645.0,
-       122.8,
-       "r"
-      ]
-     ]
-    },
-    [
-     {
-      "k": "own",
-      "marks": [],
-      "h": 170
-     },
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "A",
-       "B",
-       "C",
-       "D"
-      ],
-      "rows": [
-       [
-        "acute angle",
-        "yes",
-        "?",
-        "yes",
-        "?"
-       ],
-       [
-        "parallel lines",
-        "yes",
-        "?",
-        "?",
-        "?"
-       ]
-      ],
-      "first": true
-     }
-    ]
+    {"k": "own", "marks": [["path", "M14,123.2 L54,123.2 L54,83.2 L14,83.2 Z", "g"], ["path", "M366,122.9 L406,122.9 L406,82.9 L366,82.9 Z", "g"]], "crop": [-4, -14, 658, 192]},
+    {"k": "own", "marks": [["path", "M217.8,120.5 L257.8,120.5 L257.8,80.5 L217.8,80.5 Z", "g"], ["path", "M510,122.8 L550,122.8 L550,82.8 L510,82.8 Z", "g"]], "crop": [-4, -14, 658, 192]},
+    {"k": "own", "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"]], "crop": [-4, -14, 658, 192]},
+    {"k": "own", "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"], ["line", 366, 122.9, 422.5, 25, "r"], ["line", 456, 122.9, 399.5, 25, "r"]], "crop": [-4, -14, 658, 192]},
+    {"k": "own", "crop": [-4, -14, 658, 192], "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"], ["line", 500.0, 63.0, 645.0, 63.0, "r"], ["line", 500.0, 122.8, 645.0, 122.8, "r"]]},
+    [{"k": "own", "marks": [["path", "M-3 92a80 52 0 1 0 160 0a80 52 0 1 0 -160 0z", "b"], ["path", "M359 90a52 54 0 1 0 104 0a52 54 0 1 0 -104 0z", "b"], ["path", "M487 92a86 52 0 1 0 172 0a86 52 0 1 0 -172 0z", "b"], ["path", "M-8 32h170v142h-170z", "g"], ["path", "M482 32h182v142h-182z", "g"]], "crop": [-14, -14, 690, 192], "h": 200}, {"k": "tab", "head": ["", "shape A", "shape B", "shape C", "shape D"], "rows": [["acute angle", "yes", "no", "yes", "yes"], ["parallel lines", "yes", "no", "no", "yes"]], "first": true}, {"k": "eq", "rows": [["circle", "acute angle"], ["box", "parallel lines"]], "size": 22}]
    ]
   }
  },
@@ -404,7 +222,8 @@
     ["Look at C and D. Which one has the same mark on every side?", [{"k": "own", "marks": [["path", "M337,113.9 L427,113.9 L382,36 Z", "r"], ["path", "M481,53 L595,53 L595,113.8 L481,113.8 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["C", "?", "yes", ""], ["D", "?", "yes", ""]], "first": true}]],
     ["So sort the shapes. Equal sides and equal angles: regular. Write the letters.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["regular", "irregular"], "rows": [["?", "?"]], "first": false}]]
    ]
-  }
+  },
+  "fill": ["A, C", "B, D"]
  },
  "wedo-2": {
   "goal": "We decide: is a triangle always regular? True or False.",
@@ -513,6 +332,13 @@
     ["B has the same mark on 4 sides. Compare the green angle and the red angle.", [{"k": "own", "marks": [["path", "M182.0,52.0 L154.0,52.0 L168.0,76.3", "g"], ["path", "M206.0,52.0 L234.0,52.0 L248.0,76.3", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", ""], ["B", "yes", "?", ""]], "first": true}]],
     ["Look at C. Count the marks. Look at the angles. Then look at D. Does D have marks?", [{"k": "own", "marks": [["path", "M401.8,119.2 L357.4,119.2 L326,87.8 L326,43.4 L357.4,12 L401.8,12 L433.2,43.4 L433.2,87.8 Z", "r"], ["path", "M502.1,76.3 L487.0,52.7 L512.6,41.4", "g"], ["path", "M549.6,113.0 L522.1,107.6 L507.0,84.0", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["C", "?", "?", ""], ["D", "?", "?", ""]], "first": true}]],
     ["So circle all the shapes with equal sides and equal angles.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["A", "yes", "yes", "?"], ["B", "yes", "?", "?"], ["C", "?", "?", "?"], ["D", "?", "?", "?"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M14,31 L104,31 L104,121 L14,121 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["shape A", "yes", "yes", "yes"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M182.0,52.0 L154.0,52.0 L168.0,76.3", "g"], ["path", "M206.0,52.0 L234.0,52.0 L248.0,76.3", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["shape A", "yes", "yes", "yes"], ["shape B", "yes", "no", "no"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M401.8,119.2 L357.4,119.2 L326,87.8 L326,43.4 L357.4,12 L401.8,12 L433.2,43.4 L433.2,87.8 Z", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["shape A", "yes", "yes", "yes"], ["shape B", "yes", "no", "no"], ["shape C", "yes", "yes", "yes"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M502.1,76.3 L487.0,52.7 L512.6,41.4", "g"], ["path", "M549.6,113.0 L522.1,107.6 L507.0,84.0", "r"]], "h": 150}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["shape A", "yes", "yes", "yes"], ["shape B", "yes", "no", "no"], ["shape C", "yes", "yes", "yes"], ["shape D", "no", "no", "no"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M-7 72a66 66 0 1 0 132 0a66 66 0 1 0 -132 0z", "b"], ["path", "M311.5 65a68 64 0 1 0 136 0a68 64 0 1 0 -136 0z", "b"]], "h": 165, "crop": [-12, -6, 632, 184]}, {"k": "tab", "head": ["shape", "equal sides?", "equal angles?", "regular?"], "rows": [["shape A", "yes", "yes", "yes"], ["shape B", "yes", "no", "no"], ["shape C", "yes", "yes", "yes"], ["shape D", "no", "no", "no"]], "first": true}]
    ]
   }
  },
@@ -658,7 +484,8 @@
     2,
     2
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "warm-2": {
   "goal": "We find: the fraction equal to 1/2.",

@@ -400,7 +400,8 @@
     ["Is Rashid finished? Look for a whole in 13/10. Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "3", "parts": [[10, "1", "y"], [10, "1", "y"], [10, "1", "y"]]}, {"lab": "13/10", "parts": [[10, "1", "y"], [3, "3/10", "g"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]],
     ["So put the wholes together. Write the wholes and the tenths.", {"k": "bar", "rows": [{"parts": [[30, "3", "y"], [10, "1", "y"], [3, "?", "g"]], "under": [[0, 1, "? wholes"]]}]}]
    ]
-  }
+  },
+  "fill": ["3/10", "4"]
  },
  "youdo-7": {
   "goal": "We find: the mixed number we add to 1 2/5 to make 4 4/5.",
@@ -429,6 +430,7 @@
     ["Draw the fifths. We have 2/5. We need 4/5. The gap is the missing fifths.", {"k": "bar", "rows": [{"lab": "4/5", "parts": [[4, "4/5", "p"]]}, {"lab": "2/5 + ?", "parts": [[2, "2/5", "o"], [2, "?", "w", "d"]]}]}],
     ["So write the missing wholes in the big box and the missing fifths over 5.", {"k": "own", "marks": [["path", "M158,3 H305 V126 H158 Z", "g"]]}]
    ]
-  }
+  },
+  "box": ["3", "2"]
  }
 }

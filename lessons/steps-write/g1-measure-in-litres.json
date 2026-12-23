@@ -323,7 +323,8 @@
     ["4 + 2 = 6. Now the last bottle. 6 + 2 = ?", {"k": "own", "marks": [["path", "M382.9 0H473.9V212H382.9Z", "g"], ["t", 47.0, -22, "2", "r", 34], ["t", 174.3, -22, "4", "r", 34], ["t", 301.6, -22, "6", "r", 34], ["t", 428.9, -22, "?", "b", 34]], "crop": [-6, -44, 488, 262]}],
     ["So write the total in liters.", {"k": "own", "marks": [["t", 47.0, -22, "2", "r", 34], ["t", 174.3, -22, "4", "r", 34], ["t", 301.6, -22, "6", "r", 34], ["t", 428.9, -22, "?", "b", 34]], "crop": [-6, -44, 488, 262]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "wedo-3": {
   "goal": "We find: the capacity of the bucket.",
@@ -384,6 +385,12 @@
     ["Find 6 L.", {"k": "own", "marks": [["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]}],
     ["Put your finger on the 6 L line. Go across the bucket.", {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["arrow", 150, 159.6, 290, 159.6, "r"]], "crop": [60, 10, 300, 320]}],
     ["So shade from the bottom. Stop at the 6 L line.", {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 296, 149, 27, "b"], ["arrow", 225, 290, 225, 250, "b"]], "crop": [60, 10, 300, 320]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 78, 254, 62, 30], ["ring", 78, 199, 62, 30], ["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]},
+    {"k": "own", "marks": [["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]},
+    {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 296, 149, 27, "b"], ["arrow", 225, 290, 225, 250, "b"]], "crop": [60, 10, 300, 320]},
+    {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 159.6, 149, 163, "b"], ["line", 147, 159.6, 296, 159.6, "b"]], "crop": [60, 10, 300, 320]}
    ]
   }
  },
@@ -418,7 +425,8 @@
     ["Now the last bottle. 20 + 10 = ?", {"k": "own", "marks": [["path", "M255.6 0H346.6V212H255.6Z", "g"], ["t", 47.0, -22, "10", "r", 34], ["t", 174.3, -22, "20", "r", 34], ["t", 301.6, -22, "?", "b", 34]], "crop": [-6, -44, 360, 262]}],
     ["So write the total in liters.", {"k": "own", "marks": [["t", 47.0, -22, "10", "r", 34], ["t", 174.3, -22, "20", "r", 34], ["t", 301.6, -22, "?", "b", 34]], "crop": [-6, -44, 360, 262]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "youdo-7": {
   "goal": "We decide: is Khadija right that each line is worth 1 L?",
@@ -451,7 +459,8 @@
     ["Share 10 L between the 5 lines. How much is 1 line?", {"k": "own", "marks": [["t", 205, 269.2, "?", "r", 28], ["ring", 56, 35, 84, 31], ["arrow", 240, 322, 240, 272, "r"]], "crop": [48, 10, 314, 320]}],
     ["So circle True or False. Count up to the water.", [{"k": "own", "marks": [["t", 205, 159.6, "?", "b", 30]], "h": 200, "crop": [48, 10, 314, 320]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "exit-1": {
   "goal": "We decide: liters or milliliters for a bath.",

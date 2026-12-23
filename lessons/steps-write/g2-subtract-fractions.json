@@ -302,7 +302,8 @@
     ["The other orange pieces are the other part.", [{"k": "own", "marks": [["ring", 137, 124, 100, 100]], "crop": [14, 0, 226, 230], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2/11", "g"], [5, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "7/11"]]}]}]],
     ["So take 2 elevenths from 7 elevenths. Write the fraction in both places.", {"k": "own", "marks": [["t", 186.5, 174, "?", "r", 34], ["t", 224, 262, "?", "r", 26], ["t", 224, 303, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": ["5/11", "5", "11"]
  },
  "wedo-3": {
   "goal": "We find: the missing top number.",
@@ -332,7 +333,8 @@
     ["The other part is what is left: 5/10.", [{"k": "own", "marks": [["ring", 196, -2, 56, 90]], "crop": [-2, -8, 262, 104], "h": 130}, {"k": "bar", "rows": [{"top": "? tenths", "parts": [[5, "5/10 left", "o"], [4, "4/10 taken", "g"]]}]}]],
     ["So put the 2 parts together again. Write the top number.", [{"k": "own", "marks": [["t", 31, 22.5, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"top": "? tenths", "parts": [[5, "5/10 left", "o"], [4, "4/10 taken", "g"]]}]}]]
    ]
-  }
+  },
+  "fill": ["9", "9"]
  },
  "youdo-3": {
   "goal": "We find: the missing part of 4/5.",
@@ -361,7 +363,8 @@
     ["Each piece is 1 fifth. The part 3/5 is 3 pieces.", [{"k": "own", "marks": [["ring", 0, 124, 100, 100]], "crop": [-4, 0, 226, 230], "h": 170}, {"k": "bar", "rows": [{"parts": [[3, "3/5", "g"], [1, "?", "o"], [1, "", "w"]], "under": [[0, 1, "4/5"]]}]}]],
     ["So take 3 fifths from 4 fifths. Write the other part.", {"k": "own", "marks": [["t", 168, 174, "?", "r", 34]], "crop": [-4, 0, 226, 230]}]
    ]
-  }
+  },
+  "fill": ["1/5"]
  },
  "youdo-6": {
   "goal": "We find: the missing top number.",
@@ -392,7 +395,8 @@
     ["The left side starts with 8/9. Take some away to leave 5/9.", [{"k": "own", "marks": [["ring", 6, -4, 48, 92]], "crop": [-4, -8, 346, 104], "h": 130}, {"k": "bar", "rows": [{"lab": "right", "top": "5/9", "parts": [[3, "3/9", "o"], [2, "2/9", "g"]]}, {"lab": "left", "parts": [[5, "5/9", "p"], [3, "take ?", "w", "d"]], "under": [[0, 1, "8/9"]]}]}]],
     ["So find how many ninths to take from 8 ninths. Write the top number.", [{"k": "own", "marks": [["t", 123, 22.5, "?", "r", 26]], "crop": [-4, -8, 346, 104], "h": 130}, {"k": "bar", "rows": [{"lab": "right", "top": "5/9", "parts": [[3, "3/9", "o"], [2, "2/9", "g"]]}, {"lab": "left", "parts": [[5, "5/9", "p"], [3, "take ?", "w", "d"]], "under": [[0, 1, "8/9"]]}]}]]
    ]
-  }
+  },
+  "fill": ["3", "3/9"]
  },
  "youdo-2": {
   "goal": "We find: the difference between 6/7 and 2/7.",
@@ -423,7 +427,8 @@
     ["The top bar has more. The arrow starts after 2 parts and stops after 6.", {"k": "own", "marks": [["line", 82.3, 4, 82.3, 126, "r"], ["line", 230.9, 4, 230.9, 126, "r"]], "crop": [-6, -6, 288, 140]}],
     ["So count the colored parts over the arrow. Write the difference.", {"k": "own", "marks": [["t", 230, 166.3, "?", "r", 26], ["t", 230, 207.7, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": ["4", "4", "7"]
  },
  "exit-1": {
   "goal": "We decide: is 1 − 1/5 = 4/5 true or false?",

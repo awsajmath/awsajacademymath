@@ -79,6 +79,13 @@
     ["Look for 3. It is in both rows. Write 3 in the middle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[0, 2], [1, 2]]}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 186, "3", "r", 34]]}]],
     ["Look for 5. It is in the 15 row, not in the 9 row. Write it only in the 15 circle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[1, 2]]}, {"k": "own", "marks": [["t", 230, 186, "3", "r", 34], ["t", 365, 186, "5", "r", 34]]}]],
     ["So look for each other number in the 2 rows. Write it in the diagram.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []}, {"k": "own", "marks": [["t", 230, 186, "3", "r", 34], ["t", 365, 186, "5", "r", 34]]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []},
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": []}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 158, "1", "r", 34], ["t", 230, 214, "3", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[0, 1]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "3", "k", 34], ["t", 92, 186, "9", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["9", "1 × 9", "3 × 3"], ["15", "1 × 15", "3 × 5"]], "first": true, "ring": [[1, 1], [1, 2]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "3", "k", 34], ["t", 92, 186, "9", "k", 34], ["t", 368, 158, "5", "r", 34], ["t", 368, 214, "15", "r", 34]]}],
+    {"k": "own", "marks": [["t", 230, 158, "1", "b", 34], ["t", 230, 214, "3", "b", 34], ["t", 92, 186, "9", "b", 34], ["t", 368, 158, "5", "b", 34], ["t", 368, 214, "15", "b", 34]]}
    ]
   }
  },
@@ -149,6 +156,13 @@
     ["Look for 6. It is in both rows. Write 6 in the middle.", [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[0, 2], [1, 3]]}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 186, "6", "r", 34]]}]],
     ["Look for 4. It is in the 12 row, not in the 18 row. Write it only in the 12 circle.", [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[0, 3]]}, {"k": "own", "marks": [["t", 230, 186, "6", "r", 34], ["t", 95, 186, "4", "r", 34]]}]],
     ["So look for each other number in the 2 rows. Write it in the diagram.", [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []}, {"k": "own", "marks": [["t", 230, 186, "6", "r", 34], ["t", 95, 186, "4", "r", 34]]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []},
+    [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": []}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 108, "1", "r", 34], ["t", 230, 160, "2", "r", 34], ["t", 230, 212, "3", "r", 34], ["t", 230, 264, "6", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[0, 1], [0, 3]]}, {"k": "own", "marks": [["t", 230, 108, "1", "k", 34], ["t", 230, 160, "2", "k", 34], ["t", 230, 212, "3", "k", 34], ["t", 230, 264, "6", "k", 34], ["t", 92, 158, "4", "r", 34], ["t", 92, 214, "12", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair", "pair"], "rows": [["12", "1 × 12", "2 × 6", "3 × 4"], ["18", "1 × 18", "2 × 9", "3 × 6"]], "first": true, "ring": [[1, 1], [1, 2]]}, {"k": "own", "marks": [["t", 230, 108, "1", "k", 34], ["t", 230, 160, "2", "k", 34], ["t", 230, 212, "3", "k", 34], ["t", 230, 264, "6", "k", 34], ["t", 92, 158, "4", "k", 34], ["t", 92, 214, "12", "k", 34], ["t", 368, 158, "9", "r", 34], ["t", 368, 214, "18", "r", 34]]}],
+    {"k": "own", "marks": [["t", 230, 108, "1", "b", 34], ["t", 230, 160, "2", "b", 34], ["t", 230, 212, "3", "b", 34], ["t", 230, 264, "6", "b", 34], ["t", 92, 158, "4", "b", 34], ["t", 92, 214, "12", "b", 34], ["t", 368, 158, "9", "b", 34], ["t", 368, 214, "18", "b", 34]]}
    ]
   }
  },
@@ -184,6 +198,14 @@
     ["Now 7 and 11. Look at the middle.", {"k": "venn", "a": "factors of 7", "b": "factors of 11", "la": [7], "both": [1], "lb": [11]}],
     ["Now 4 and 12. Every factor of 4 is in the middle.", {"k": "venn", "a": "factors of 4", "b": "factors of 12", "la": [], "both": [1, 2, 4], "lb": [3, 6, 12]}],
     ["So circle every pair with only one number in the middle.", {"k": "cards", "items": ["9 and 10", "6 and 8", "7 and 11", "4 and 12"], "w": 2}]
+   ],
+   "write": [
+    {"k": "venn", "a": "factors of 9", "b": "factors of 10", "la": [3, 9], "both": [1], "lb": [2, 5, 10]},
+    {"k": "venn", "a": "factors of 9", "b": "factors of 10", "la": [3, 9], "both": [1], "lb": [2, 5, 10]},
+    {"k": "venn", "a": "factors of 6", "b": "factors of 8", "la": [3, 6], "both": [1, 2], "lb": [4, 8]},
+    {"k": "venn", "a": "factors of 7", "b": "factors of 11", "la": [7], "both": [1], "lb": [11]},
+    {"k": "venn", "a": "factors of 4", "b": "factors of 12", "la": [], "both": [1, 2, 4], "lb": [3, 6, 12]},
+    {"k": "cards", "items": ["9 and 10", "6 and 8", "7 and 11", "4 and 12"], "w": 2, "now": [0, 2]}
    ]
   }
  },
@@ -271,6 +293,13 @@
     ["Look for 2. It is in both rows. Write 2 in the middle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[0, 2], [1, 2]]}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 186, "2", "r", 34]]}]],
     ["Look for 4. It is in the 8 row, not in the 14 row. Write it only in the 8 circle.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[0, 2]]}, {"k": "own", "marks": [["t", 230, 186, "2", "r", 34], ["t", 95, 186, "4", "r", 34]]}]],
     ["So look for each other number in the 2 rows. Write it in the diagram.", [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []}, {"k": "own", "marks": [["t", 230, 186, "2", "r", 34], ["t", 95, 186, "4", "r", 34]]}]]
+   ],
+   "write": [
+    {"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []},
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": []}, {"k": "own", "marks": [["path", "M230,61.7 A140,140 0 0 1 230,310.3 A140,140 0 0 1 230,61.7 Z", "r"], ["t", 230, 158, "1", "r", 34], ["t", 230, 214, "2", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[0, 1], [0, 2]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "2", "k", 34], ["t", 92, 158, "4", "r", 34], ["t", 92, 214, "8", "r", 34]]}],
+    [{"k": "tab", "head": ["number", "pair", "pair"], "rows": [["8", "1 × 8", "2 × 4"], ["14", "1 × 14", "2 × 7"]], "first": true, "ring": [[1, 1], [1, 2]]}, {"k": "own", "marks": [["t", 230, 158, "1", "k", 34], ["t", 230, 214, "2", "k", 34], ["t", 92, 158, "4", "k", 34], ["t", 92, 214, "8", "k", 34], ["t", 368, 158, "7", "r", 34], ["t", 368, 214, "14", "r", 34]]}],
+    {"k": "own", "marks": [["t", 230, 158, "1", "b", 34], ["t", 230, 214, "2", "b", 34], ["t", 92, 158, "4", "b", 34], ["t", 92, 214, "8", "b", 34], ["t", 368, 158, "7", "b", 34], ["t", 368, 214, "14", "b", 34]]}
    ]
   }
  },
@@ -304,7 +333,8 @@
     ["Sentence 3: count in 5s. Do you land on 15 and on 40?", {"k": "line", "lo": 0, "hi": 45, "step": 5, "jumps": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""]], "ring": [15, 40]}],
     ["So circle True if the first number is a factor of both. If not, circle False.", {"k": "tab", "head": ["", "True or false?"], "rows": [["3: 21 and 27", "?"], ["2: 9 and 12", "?"], ["5: 15 and 40", "?"]]}]
    ]
-  }
+  },
+  "fill": [null, "✓", "✗", "✓"]
  },
  "youdo-3": {
   "goal": "We find: the common factors of 22 and 33.",
@@ -413,7 +443,8 @@
     ["Ring the numbers in both rows. We want the greatest number of bags.", {"k": "tab", "first": true, "rows": [["32", 1, 2, 4, 8, 16, 32], ["40", 1, 2, 4, 5, 8, 10, 20, 40]], "ring": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 1], [1, 2], [1, 3], [1, 5]]}],
     ["So write the number of bags. Share both bars. Write what is in 1 bag.", {"k": "bar", "rows": [{"parts": [[4, "?"], [28, "", "w"]], "lab": "dates", "top": "32", "under": [[0, 0, "1 bag"]]}, {"parts": [[5, "?", "g"], [35, "", "w"]], "lab": "apricots", "top": "40", "under": [[0, 0, "1 bag"]]}]}]
    ]
-  }
+  },
+  "fill": ["4", "5"]
  },
  "exit-0": {
   "goal": "We find: the common factors of 20 and 32.",
@@ -486,7 +517,8 @@
     ["Test 3. It fits 5 times in every 15. Does it fit in 45 with none left?", {"k": "bar", "rows": [{"n": [3, 15, "15"], "top": "45"}, {"n": [15, 3, "3", "p"]}]}],
     ["So decide if every factor of 15 is a factor of 45 too. Circle Yes or No.", {"k": "tab", "head": ["Factor of 15", "Is it a factor of 45?"], "rows": [["1", "?"], ["3", "?"], ["5", "?"], ["15", "?"]]}]
    ]
-  }
+  },
+  "fill": [null, "Yes", "Yes", "Yes", "Yes"]
  },
  "pre-2": {
   "goal": "We decide: is 1 a factor of 13?",
@@ -556,7 +588,8 @@
     ["Find the 7. Read the name at the top of its column: H, hundreds.", {"+": 1, "hl": ["H"], "ring": [[0, "H"]]}],
     ["So write how much 7 hundreds are worth.", [{"k": "pv", "cols": "Th H T O", "rows": ["4,723"], "hl": ["H"], "ring": [[0, "H"]]}, {"k": "eq", "rows": ["7 hundreds = ?"]}]]
    ]
-  }
+  },
+  "fill": ["700"]
  },
  "warm-3": {
   "goal": "We find: the total of the 5 coins.",
@@ -578,6 +611,11 @@
     ["Look at the coins. The first 3 coins are 0.25 each. They are the biggest.", {"k": "own", "marks": [["path", "M2,2 H218 V68 H2 Z", "g"]], "crop": [-4, -4, 366, 78]}],
     ["Jump 0.25 three times, one jump for each coin. You are at 0.75.", [{"k": "own", "marks": [["path", "M2,2 H218 V68 H2 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"]]}]],
     ["So jump 0.10 for the next coin, then 0.05 for the last coin. Write the total in QR.", [{"k": "own", "marks": [["path", "M223,2 H357 V68 H223 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"], [0.75, 0.85, "0.10"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M2,2 H218 V68 H2 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"]]}],
+    [{"k": "own", "marks": [["path", "M223,2 H288 V68 H223 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.25, 0.5, 0.75, 1], "jumps": [[0, 0.25, "0.25"], [0.25, 0.5, "0.25"], [0.5, 0.75, "0.25"], [0.75, 0.85, "0.10"]]}],
+    [{"k": "own", "marks": [["path", "M292,2 H357 V68 H292 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "open", "stops": ["0.00", "0.25", "0.50", "0.75", "0.85", "0.90"], "at": [0, 2, 4, 6, 7.2, 8.4], "jumps": [[0, 1, "0.25"], [1, 2, "0.25"], [2, 3, "0.25"], [3, 4, "0.10"], [4, 5, "0.05"]]}, {"k": "gk", "p": [["eq", "{b:QR 0.90}", 36]]}]
    ]
   }
  }

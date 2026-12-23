@@ -6,6 +6,7 @@
 const { chromium } = require('playwright');
 const ROWS = require('./showme_part_rows.json');
 const port = process.argv[2] || 8999, only = process.argv[3];
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 const byL = {}; ROWS.filter(r => !only || r[2] === only).forEach(r => (byL[r[0]] = byL[r[0]] || []).push(r));
 let ok = 0, bad = 0; const no = (r, m) => { bad++; console.log('FAIL', r.slice(0, 3).join(' '), '-', m); };
 const sums = t => { const out = []; t = t.replace(/,(?=\d{3})/g, '').replace(/−/g, '-').replace(/×/g, '*').replace(/÷/g, '/');
@@ -14,7 +15,7 @@ const sums = t => { const out = []; t = t.replace(/,(?=\d{3})/g, '').replace(/�
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1366, height: 768 } });
   await c.addInitScript(() => { try { localStorage.clear(); } catch (e) { return; } localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
   await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
-  for (const L of Object.keys(byL)) {
+  for (const L of Object.keys(byL).filter(PART)) {
     const p = await c.newPage(), errs = []; p.on('pageerror', e => errs.push(String(e)));
     await p.goto(`http://127.0.0.1:${port}/lessons/${L}/index.html?layout=aplus&bar=simple`);
     await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready, null, { timeout: 30000 }); await p.waitForTimeout(400);

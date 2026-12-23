@@ -245,7 +245,8 @@
     ["Now look at the red circles in the same ring.", {"k": "own", "marks": [["ring", 10, 12, 116, 56]]}],
     ["So count the red circles in 1 ring. Write that number.", [{"k": "own", "marks": [["ring", 10, 12, 116, 56]], "h": 170}, {"k": "eq", "rows": ["For every 1 yellow, there are ? red."]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "ido-0": {
   "goal": "We find: the ratio of red to yellow, then of yellow to red.",
@@ -278,7 +279,8 @@
     ["Yellow goes first. Red goes second.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["red : yellow = 3 : ?", "yellow : red = ? : 3"]}]],
     ["So write the number of yellow circles in both ratios.", [{"k": "own", "marks": [["path", "M3,73 H131 V135 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["red : yellow = 3 : ?", "yellow : red = ? : 3"]}]]
    ]
-  }
+  },
+  "fill": ["2", "2"]
  },
  "ido-1": {
   "goal": "We find: the ratio of carrots to apples to bananas.",
@@ -310,7 +312,8 @@
     ["There are 5 apples. Last are the bananas.", [{"k": "own", "marks": [["path", "M130,134 H230 V184 H130 Z", "p"]], "h": 170, "crop": [-22, -2, 426, 194]}, {"k": "eq", "rows": ["3 : 5 : ?"]}]],
     ["So count the bananas. Write the last number of the ratio.", [{"k": "own", "marks": [["path", "M130,134 H230 V184 H130 Z", "p"]], "h": 170, "crop": [-22, -2, 426, 194]}, {"k": "eq", "rows": ["carrots : apples : bananas = 3 : 5 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "wedo-0": {
   "goal": "We find: the ratio of circles to triangles.",
@@ -338,7 +341,8 @@
     ["There are 4 circles. Write 4 first. Next are the triangles.", [{"k": "own", "marks": [["path", "M3,69 H309 V124 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["circles : triangles = 4 : ?"]}]],
     ["So count the triangles. Write that number second.", [{"k": "own", "marks": [["path", "M3,69 H309 V124 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["circles : triangles = 4 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-0": {
   "goal": "We find: the ratio of red to blue.",
@@ -366,7 +370,8 @@
     ["There are 5 red circles. Write 5 first. Next is blue.", [{"k": "own", "marks": [["path", "M3,69 H185 V127 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["red : blue = 5 : ?"]}]],
     ["So count the blue circles. Write that number second.", [{"k": "own", "marks": [["path", "M3,69 H185 V127 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["red : blue = 5 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-1": {
   "goal": "We find: the ratio of stars to circles.",
@@ -394,7 +399,8 @@
     ["There are 2 stars. Write 2 first. Next are the circles.", [{"k": "own", "marks": [["path", "M3,69 H433 V127 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["stars : circles = 2 : ?"]}]],
     ["So count the circles. Write that number second.", [{"k": "own", "marks": [["path", "M3,69 H433 V127 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["stars : circles = 2 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "youdo-2": {
   "goal": "We find: the ratio of orange to green.",
@@ -422,7 +428,8 @@
     ["There is 1 orange circle. Write 1 first. Next is green.", [{"k": "own", "marks": [["path", "M3,3 H359 V89 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["orange : green = 1 : ?"]}]],
     ["So count the green circles. Write that number second.", [{"k": "own", "marks": [["path", "M3,3 H359 V89 H3 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["orange : green = 1 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-3": {
   "goal": "We find: the ratio of A to B to C.",
@@ -453,7 +460,8 @@
     ["B has 4 parts. Last is C.", [{"k": "own", "marks": [["path", "M60,174 H130 V244 H60 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["A : B : C = 2 : 4 : ?"]}]],
     ["So count the parts of C. Write the last number.", [{"k": "own", "marks": [["path", "M60,174 H130 V244 H60 Z", "p"]], "h": 170}, {"k": "eq", "rows": ["A : B : C = 2 : 4 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "wedo-3": {
   "goal": "We decide: which ratio is green : purple?",
@@ -518,7 +526,8 @@
     ["The blue jump is 5. For every 4 red there are 5 blue.", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["path", "M122.2,8 Q183.1,-26 244,8", "r"], ["t", 183.1, -24, "+ 4", "r", 24], ["path", "M256,8 Q316.95,-26 377.9,8", "r"], ["t", 316.95, -24, "+ 4", "r", 24], ["path", "M389.9,8 Q450.8,-26 511.70000000000005,8", "r"], ["t", 450.8, -24, "+ 4", "r", 24], ["path", "M122.2,126 Q183.1,92 244,126", "b"], ["t", 183.1, 94, "+ 5", "b", 24]], "crop": [10, -50, 550, 256]}],
     ["So make 2 more blue jumps of 5. Fill the 2 boxes.", {"k": "own", "marks": [["t", 383.9, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["path", "M122.2,8 Q183.1,-26 244,8", "r"], ["t", 183.1, -24, "+ 4", "r", 24], ["path", "M256,8 Q316.95,-26 377.9,8", "r"], ["t", 316.95, -24, "+ 4", "r", 24], ["path", "M389.9,8 Q450.8,-26 511.70000000000005,8", "r"], ["t", 450.8, -24, "+ 4", "r", 24], ["path", "M122.2,126 Q183.1,92 244,126", "b"], ["t", 183.1, 94, "+ 5", "b", 24], ["path", "M256,126 Q316.95,92 377.9,126", "b"], ["t", 316.95, 94, "+ 5", "b", 24], ["path", "M389.9,126 Q450.8,92 511.70000000000005,126", "b"], ["t", 450.8, 94, "+ 5", "b", 24]], "crop": [10, -50, 550, 256]}]
    ]
-  }
+  },
+  "fill": ["10", "15"]
  },
  "youdo-4": {
   "goal": "We find: the missing boats and cars on the double number line.",
@@ -550,7 +559,8 @@
     ["The car jump is 4. For every 3 boats there are 4 cars.", {"k": "own", "marks": [["t", 326.5, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["t", 422.1, 15, "?", "r", 34], ["t", 517.7, 15, "?", "r", 34], ["path", "M141.2,-14 Q183.0,-48 224.8,-14", "r"], ["t", 183.0, -46, "+ 3", "r", 24], ["path", "M236.8,-14 Q278.65,-48 320.5,-14", "r"], ["t", 278.65, -46, "+ 3", "r", 24], ["path", "M141.2,126 Q183.0,92 224.8,126", "b"], ["t", 183.0, 94, "+ 4", "b", 24]], "crop": [-4, -62, 564, 274]}],
     ["So keep jumping: 3 for boats, 4 for cars. Fill the 4 boxes.", {"k": "own", "marks": [["t", 326.5, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["t", 422.1, 15, "?", "r", 34], ["t", 517.7, 15, "?", "r", 34], ["path", "M141.2,-14 Q183.0,-48 224.8,-14", "r"], ["t", 183.0, -46, "+ 3", "r", 24], ["path", "M236.8,-14 Q278.65,-48 320.5,-14", "r"], ["t", 278.65, -46, "+ 3", "r", 24], ["path", "M332.5,-14 Q374.3,-48 416.1,-14", "r"], ["t", 374.3, -46, "+ 3", "r", 24], ["path", "M428.1,-14 Q469.90000000000003,-48 511.70000000000005,-14", "r"], ["t", 469.90000000000003, -46, "+ 3", "r", 24], ["path", "M141.2,126 Q183.0,92 224.8,126", "b"], ["t", 183.0, 94, "+ 4", "b", 24], ["path", "M236.8,126 Q278.65,92 320.5,126", "b"], ["t", 278.65, 94, "+ 4", "b", 24], ["path", "M332.5,126 Q374.3,92 416.1,126", "b"], ["t", 374.3, 94, "+ 4", "b", 24], ["path", "M428.1,126 Q469.90000000000003,92 511.70000000000005,126", "b"], ["t", 469.90000000000003, 94, "+ 4", "b", 24]], "crop": [-4, -62, 564, 274]}]
    ]
-  }
+  },
+  "fill": ["8", "16", "9", "12"]
  },
  "exit-1": {
   "goal": "We decide: is 4 : 1 the same as 1 : 4?",

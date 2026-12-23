@@ -387,7 +387,8 @@
     ["There are 6 squares in 1 row. Each row is 1 cm high. How many rows fill 4 cm?", {"k": "own", "marks": [["fill", 154, 10, 200, 30, "y"], ["line", 187.33333333333334, 10, 187.33333333333334, 40, "n"], ["line", 220.66666666666669, 10, 220.66666666666669, 40, "n"], ["line", 254.0, 10, 254.0, 40, "n"], ["line", 287.33333333333337, 10, 287.33333333333337, 40, "n"], ["line", 320.6666666666667, 10, 320.6666666666667, 40, "n"], ["line", 154, 40, 354, 40, "n"]]}],
     ["So there are 4 rows of 6 squares. Multiply. Write the area in cm².", [{"k": "own", "marks": [["fill", 154, 10, 200, 30, "y"], ["line", 187.33333333333334, 10, 187.33333333333334, 40, "n"], ["line", 220.66666666666669, 10, 220.66666666666669, 40, "n"], ["line", 254.0, 10, 254.0, 40, "n"], ["line", 287.33333333333337, 10, 287.33333333333337, 40, "n"], ["line", 320.6666666666667, 10, 320.6666666666667, 40, "n"], ["line", 154, 40, 354, 40, "n"], ["line", 154, 70, 354, 70, "n"], ["line", 154, 100, 354, 100, "n"]], "h": 170}, {"k": "eq", "rows": ["6 × 4 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["24"]
  },
  "warm-2": {
   "goal": "We find: 4,325 + 1,248.",
@@ -429,7 +430,8 @@
     ["There are 8 equal parts. Write 8 under the line. Now look at the blue parts.", [{"k": "own", "marks": [["path", "M4,4 H79 V74 H4 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["shaded = ?/8"]}]],
     ["So count the blue parts. Write that number over 8.", [{"k": "own", "marks": [["path", "M4,4 H79 V74 H4 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["shaded = ?/8"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-9": {
   "goal": "We decide: is five and six hundredths the same as 5.6?",
@@ -462,6 +464,7 @@
     ["Ali's 6 means 6 tenths. Look at 6 tenths and 6 hundredths. Are they the same size?", {"k": "sq100", "n": [60, 6], "names": ["6 tenths", "6 hundredths"]}],
     ["So circle one. Then write five and six hundredths with 3 digits.", [{"k": "own", "marks": [["t", 56, 75, "5", "n", 30], ["t", 160, 75, "?", "r", 30], ["t", 264, 75, "6", "n", 30]], "h": 150}, {"k": "cards", "items": ["Ali is right.", "Ali is wrong."]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  }
 }

@@ -228,6 +228,12 @@
     ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
     ["Go down a little. Leave a small gap.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 14, 73, 40, "b"]]}],
     ["So draw a line there. Color the water under it.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 14, 73, 40, "b"], ["t", 73, 120, "?", "b", 50]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]},
+    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"], ["arrow", 73, 14, 73, 40, "b"]]},
+    {"k": "own", "marks": [["line", 12, 40, 134, 40, "b"], ["t", 73, 120, "?", "b", 50]], "crop": [-4, -6, 158, 222]},
+    {"k": "own", "marks": [["fill", 12, 40, 122, 164, "b"], ["line", 12, 40, 134, 40, "b"]], "crop": [-4, -6, 158, 222]}
    ]
   }
  },
@@ -407,6 +413,12 @@
     ["Point to the bottom of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"]]}],
     ["Go up a little from the bottom.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"], ["arrow", 73, 204, 73, 174, "b"]]}],
     ["So draw a low line there. Color the water under it.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"], ["arrow", 73, 204, 73, 174, "b"], ["t", 73, 120, "?", "b", 50]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"]]},
+    {"k": "own", "marks": [["line", 12, 174, 134, 174, "b"]], "crop": [-4, -6, 158, 222]},
+    {"k": "own", "marks": [["line", 12, 174, 134, 174, "b"], ["t", 73, 190, "?", "b", 30]], "crop": [-4, -6, 158, 222]},
+    {"k": "own", "marks": [["fill", 12, 174, 122, 30, "b"], ["line", 12, 174, 134, 174, "b"]], "crop": [-4, -6, 158, 222]}
    ]
   }
  },

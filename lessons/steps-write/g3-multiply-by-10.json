@@ -216,7 +216,8 @@
     ["6 × 5 = 30. It is 30 tens.", [{"k": "own", "marks": [["path", "M106 38H164V100H106Z", "o"], ["path", "M164 100H222V162H164Z", "o"], ["t", 193, 196, "0", "b", 40]], "h": 210}, {"k": "eq", "rows": ["6 tens × 5 = 30 tens"]}]],
     ["So exchange 10 tens for 1 hundred, again and again. Write the hundreds and tens.", [{"k": "own", "marks": [["t", 77, 196, "?", "o", 40], ["t", 135, 196, "?", "o", 40], ["t", 193, 196, "0", "b", 40]], "h": 210}, {"k": "eq", "rows": ["30 tens = ? hundreds"]}]]
    ]
-  }
+  },
+  "fill": ["3", "0", "3"]
  },
  "youdo-6": {
   "goal": "We find: how many meters Sara runs.",
@@ -420,6 +421,11 @@
     ["Make 40 and 50 with ten rods. How many more rods has 50?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 5, 0, {"lab": "50"}], {"gap": 60}]]}]],
     ["50 has 1 more rod. That is 1 more ten: + 10.", [{"k": "own", "h": 120}, {"k": "line", "lo": 30, "hi": 70, "step": 10, "lab": [30, 40, 50], "jumps": [[40, 50, "+ 10"]]}]],
     ["So jump 10 more from 50. Write the number where you stop.", [{"k": "own", "marks": [["path", "M189 1H279V91H189Z", "o"]], "h": 120}, {"k": "line", "lo": 30, "hi": 70, "step": 10, "lab": [30, 40, 50], "jumps": [[40, 50, "+ 10"], [50, 60, "+ 10"]], "ask": [60]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 120}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 5, 0, {"lab": "50"}], {"gap": 60}]]}],
+    [{"k": "own", "h": 120}, {"k": "line", "lo": 30, "hi": 70, "step": 10, "lab": [30, 40, 50], "jumps": [[40, 50, "+ 10"]]}],
+    [{"k": "own", "marks": [["path", "M189 1H279V91H189Z", "o"], ["t", 234, 46, "60", "b", 36]], "h": 120}, {"k": "line", "lo": 30, "hi": 70, "step": 10, "lab": [30, 40, 50, 60], "jumps": [[40, 50, "+ 10"], [50, 60, "+ 10"]], "pts": [[60, "", "b"]]}]
    ]
   }
  }

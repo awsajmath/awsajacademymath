@@ -221,7 +221,8 @@
     ["Put the checker on C. Both lines fit. C is a right angle.", {"k": "own", "marks": [["path", "M565.6 104.6 L605.2 65.0 L565.6 25.4 L526.0 65.0 Z", "g"]]}],
     ["So write the 3 letters. Start with the angle that turns the least.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["B", "C", "A"]
  },
  "wedo-0": {
   "goal": "We decide: is Rania right that B is greater?",
@@ -314,7 +315,8 @@
     ["Lay the red tracing on A. Is the other red line inside A, or outside A?", [{"k": "own", "marks": [["line", 110.5, 110.9, 154.2, 35.3, "r"], ["line", 110.5, 110.9, 125.7, 24.9, "r"]], "crop": [10, -6, 470, 192]}, {"k": "own", "crop": [500, -6, 470, 192]}]],
     ["So write the 4 letters. Start with the angle that turns the most.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["B", "C", "A", "D"]
  },
  "wedo-3": {
   "goal": "We decide: are all acute angles the same size?",
@@ -434,7 +436,8 @@
     ["Lay the red tracing on C. Is the other red line inside C, or outside C?", {"k": "own", "marks": [["line", 547.8, 109.4, 600.9, 40.1, "r"], ["line", 547.8, 109.4, 559.2, 22.8, "r"]]}],
     ["So write the 3 letters. Start with the angle that turns the least.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["B", "C", "A"]
  },
  "youdo-6": {
   "goal": "We find: an angle greater than A and less than a right angle.",
@@ -463,6 +466,12 @@
     ["The right angle is the end. The new angle must turn less than this.", {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "A"}, {"parts": [[90, "", "g"]], "t": "right angle"}]}],
     ["Put both on one corner. Your second line can go in the yellow part.", {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]}],
     ["So draw your first line. Then draw a second line in the yellow part.", {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M45.3 108.9 L58.2 60.6 L9.9 47.7 L-3 96 Z", "g"]], "crop": [-120, 0, 331, 186]},
+    {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "A"}, {"parts": [[90, "", "g"]], "t": "right angle"}]},
+    {"k": "angle", "parts": [[30, "A", "r"], [60, "?", "y"]]},
+    {"k": "angle", "angles": [{"parts": [[30, "", "r"]], "t": "A"}, {"parts": [[60, "", "b"]], "t": "my angle"}, {"parts": [[90, "", "g"]], "t": "right angle"}]}
    ]
   },
   "note": "Many answers are possible. Every angle that turns more than A and less than a right angle is correct."

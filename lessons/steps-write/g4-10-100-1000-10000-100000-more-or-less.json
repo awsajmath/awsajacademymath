@@ -148,7 +148,8 @@
     ["Jump 100 more. Jump 100 again. Each jump adds 1 hundred.", {"+": 1, "jumps": [[45320, 45420, "+ 100"], [45420, 45520, "+ 100"], [45520, 45620, "+ 100"]], "ask": [45520, 45620]}],
     ["So write the 2 numbers where the jumps land.", [{"k": "line", "lo": 45320, "hi": 45620, "step": 100, "lab": [45320, 45420], "jumps": [[45320, 45420, "+ 100"], [45420, 45520, "+ 100"], [45520, 45620, "+ 100"]], "ask": [45520, 45620]}, {"k": "cards", "items": ["45,320", "45,420", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["45,520", "45,620", "45,520", "45,620"]
  },
  "wedo-2": {
   "goal": "We find: 100,000 more than 274,815.",
@@ -393,7 +394,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["+10", "+10"]
  },
  "youdo-7": {
   "goal": "We decide: is 10 more than 312,368 equal to 3,123,680?",
@@ -465,6 +467,7 @@
     ["Find the 5. Read the name at the top of its column: TTh, ten thousands.", {"+": 1, "hl": ["TTh"], "ring": [[0, "TTh"]]}],
     ["So write how much 5 ten thousands are worth.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["352,410"], "hl": ["TTh"], "ring": [[0, "TTh"]]}, {"k": "eq", "rows": ["5 ten thousands = ?"]}]]
    ]
-  }
+  },
+  "fill": ["50,000"]
  }
 }

@@ -290,7 +290,8 @@
     ["The riyals are the same, so look at the dirhams. Mark 19 and 75 on a line.", [{"k": "own", "h": 150, "marks": [["path", "M276 48 H440 V130 H306 V212 H12 V138 H276 Z", "y"], ["path", "M758 42 H942 V132 H758 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 25, 50, 75, 100], "pts": [[19, "A: 19 dh", "r"], [75, "B: 75 dh", "b"]]}]],
     ["So write <, > or = between the 2 amounts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["cmp", "QR 6 and 19 dh", "QR 6 and 75 dh", 30]]}]]
    ]
-  }
+  },
+  "fill": ["<"]
  },
  "ido-2": {
   "goal": "We decide: which is more money, 4 notes of QR 1 or 10 coins of 25 dh?",
@@ -385,7 +386,8 @@
     ["A and C both have QR 13. Compare the dirhams: 40 and 4.", [{"k": "own", "h": 120, "marks": [["ring", 8, 78, 143, 32], ["ring", 346.6, 78, 143, 32]]}, {"k": "line", "lo": 0, "hi": 50, "step": 2, "lab": [0, 10, 20, 30, 40, 50], "pts": [[4, "C: 4 dh", "r"], [40, "A: 40 dh", "b"]]}]],
     ["So write the 4 letters. Start with the smallest amount.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["B", "D", "C", "A"]
  },
  "youdo-2": {
   "goal": "We decide: <, > or = for box A and box B.",
@@ -423,7 +425,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["55"]
  },
  "youdo-4": {
   "goal": "We find: the order from greatest to smallest.",
@@ -454,7 +457,8 @@
     ["A and C both have QR 5. Compare the dirhams: 5 and 50.", [{"k": "own", "h": 120, "marks": [["ring", 8, 78, 143, 32], ["ring", 346.6, 78, 143, 32]]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "pts": [[5, "A: 5 dh", "r"], [50, "C: 50 dh", "b"]]}]],
     ["So write the 4 letters. Start with the greatest amount.", [{"k": "own"}, {"k": "eq", "rows": ["_ , _ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["D", "B", "C", "A"]
  },
  "exit-0": {
   "goal": "We decide: <, > or = for the 2 amounts.",

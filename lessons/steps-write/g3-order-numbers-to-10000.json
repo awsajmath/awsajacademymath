@@ -424,7 +424,8 @@
     ["Now compare 1,250 g and 1,520 g: 2 hundreds and 5 hundreds. Which is lighter?", [{"k": "own", "marks": [["ring", 2, 2, 134, 68], ["ring", 294, 2, 134, 68]], "crop": [-6, -5, 442, 82]}, {"k": "pv", "cols": "Th H T O", "rows": ["1,250", "1,520"], "hl": ["H"]}]],
     ["So write the 3 masses in order. Start with the lightest.", [{"k": "own", "crop": [-6, -5, 442, 82]}, {"k": "eq", "rows": ["? < ? < ?"]}]]
    ]
-  }
+  },
+  "fill": ["1,025", "1,250", "1,520"]
  },
  "youdo-7": {
   "goal": "We find: the smallest 4-digit number with the cards 2, 0, 6 and 9.",
@@ -456,7 +457,8 @@
     ["Now the hundreds. The cards 0, 6 and 9 are left. Which digit is the smallest?", [{"k": "own", "marks": [["x", 8, 8, 36, 50]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["2???"], "hl": ["H"]}]],
     ["So put the smallest card that is left in each place. Write the number.", [{"k": "own", "marks": [["x", 8, 8, 36, 50]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["2???"], "hl": ["H", "T", "O"]}]]
    ]
-  }
+  },
+  "fill": ["9", "6", "0"]
  },
  "pre-0": {
   "goal": "We find: the greater number, 2,540 or 2,600.",

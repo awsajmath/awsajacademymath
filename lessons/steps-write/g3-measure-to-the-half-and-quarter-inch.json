@@ -336,7 +336,8 @@
     ["There are 4 equal parts. Write 4 under the line. Now count the shaded parts.", [{"k": "own", "marks": [["path", "M6 6 h150 v56 h-150 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/4"], "size": 60}]],
     ["So write the number of shaded parts above the line.", "="]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-2": {
   "goal": "We decide: is the pencil 4 inches long?",
@@ -369,7 +370,8 @@
     ["Jump 1 inch again. Keep jumping until you get to 4.", {"k": "own", "marks": [["dot", 114, 158, "r"], ["path", "M114 158 Q156.0 199.6 198 158", "r"], ["path", "M198 158 Q240.0 199.6 282 158", "r"], ["t", 156.0, 196, "1 inch", "r", 15], ["t", 240.0, 196, "1 inch", "r", 15]], "crop": [0, 0, 480, 210]}],
     ["So count the jumps. Circle Yes or No. Write the length.", [{"k": "own", "marks": [["dot", 114, 158, "r"], ["path", "M114 158 Q156.0 199.6 198 158", "r"], ["path", "M198 158 Q240.0 199.6 282 158", "r"], ["t", 324.0, 176, "?", "n", 20]], "crop": [0, 0, 480, 210], "h": 260}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-3": {
   "goal": "We find: the mark the arrow points to.",
@@ -506,6 +508,12 @@
     ["It is halfway from 2 to 3. The crayon is 2 1/2 inches long.", {"k": "own", "marks": [["path", "M242.0 220 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20], ["t", 300, 195, "2 1/2", "r", 20]]}],
     ["Start where the crayon ends. Jump 1 inch at a time to the pencil tip.", {"k": "own", "marks": [["line", 255, 16, 255, 212, "r"], ["line", 435, 16, 435, 212, "r"], ["path", "M255 172 Q300 208 345 172", "r"], ["t", 300, 207, "1 inch", "r", 15], ["t", 390, 184, "?", "n", 20]]}],
     ["So write both lengths. Count the inches in the jumps.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M422.0 58 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20]], "crop": [0, 0, 510, 318]},
+    {"k": "own", "marks": [["path", "M242.0 220 h26 v50 h-26 Z", "r"], ["t", 462, 33, "4 1/2", "r", 20], ["t", 300, 195, "2 1/2", "r", 20]]},
+    {"k": "own", "marks": [["line", 255, 16, 255, 212, "r"], ["line", 435, 16, 435, 212, "r"], ["path", "M255 172 Q300 208 345 172", "r"], ["t", 300, 207, "1 inch", "r", 15], ["t", 390, 184, "?", "n", 20]]},
+    [{"k": "own", "marks": [["line", 255, 16, 255, 212, "r"], ["line", 435, 16, 435, 212, "r"], ["path", "M255 172 Q300 208 345 172", "r"], ["t", 300, 207, "1 inch", "r", 15], ["path", "M345 172 Q390 208 435 172", "r"], ["t", 390, 207, "1 inch", "r", 15], ["t", 470, 182, "2", "b", 30]]}, {"k": "gk", "p": [["eq", "4 1/2 − 2 1/2 = {b:2}", 34]]}]
    ]
   }
  }

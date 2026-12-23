@@ -355,7 +355,8 @@
     ["30 × 10 = 300. 3 × 100: the digit 3 moves 2 places. What number is it?", [{"k": "cards", "items": ["30 × 10", "?", "3 × 100"], "now": [2]}, {"k": "pv", "cols": "Th H T O", "rows": [["30 × 10", "300"], ["3 × 100", ""]]}]],
     ["So compare the 2 sides of each one. Write <, > or = in each circle.", [{"k": "own", "marks": [["t", 202, 48, "?", "o", 34]], "h": 140}, {"k": "cards", "items": ["30 × 10", "?", "3 × 100"]}]]
    ]
-  }
+  },
+  "fill": ["=", "="]
  },
  "youdo-7": {
   "goal": "We find: who has the bigger number, and how much bigger.",

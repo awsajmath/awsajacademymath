@@ -288,7 +288,8 @@
     ["Point to 1 part. It is 1 quarter.", {"k": "own", "marks": [["path", "M48 48L48 4A44 44 0 0 1 92 48Z", "r"], ["t", 70, 26, "1", "n", 36]]}],
     ["So count all the quarters. Write how many make a whole.", {"k": "own", "marks": [["t", 70, 26, "1", "n", 36], ["t", 70, 70, "?", "r", 30], ["t", 26, 70, "?", "r", 30], ["t", 26, 26, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["2", "3", "4"]
  },
  "pre-1": {
   "goal": "We decide: is 1 quarter of the circle shaded?",
@@ -437,6 +438,7 @@
     ["Look at the short blue hand. Which number comes next?", {"k": "own", "marks": [["ring", 102, 94, 50, 36]]}],
     ["So write the next hour. Then write where the long hand points.", [{"k": "own", "h": 220}, {"k": "eq", "rows": ["quarter to ?", "points to ?"], "size": 28}]]
    ]
-  }
+  },
+  "fill": ["4", "9"]
  }
 }

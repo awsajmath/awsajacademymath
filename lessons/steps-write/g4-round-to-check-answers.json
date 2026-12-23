@@ -79,7 +79,8 @@
     ["Our estimate was 5,000 + 7,000. How many thousands is that? Is the arrow close to it?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["5,000 + 7,000 = ?"]}]],
     ["So write the thousand that 12,091 is close to. Is the answer reasonable? Circle.", [{"k": "own", "marks": [["t", 300, 34, "close to ?", "r", 26]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["12,000"]
  },
  "ido-2": {
   "goal": "We decide: which estimate is closer to 12,091?",
@@ -159,7 +160,8 @@
     ["Mark Mo's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[96497, "Mo: 96,497"]]}],
     ["So write the estimate. Circle Yes if Mo's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["31,000 + 7,000 = ?"]}, {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": [0, 100000], "pts": [[96497, "Mo"]], "ask": [38000]}]]
    ]
-  }
+  },
+  "fill": ["38,000", "38,000"]
  },
  "wedo-2": {
   "goal": "We decide: is 2,000 a good estimate for 7,151 − 5,957?",
@@ -191,7 +193,8 @@
     ["The card takes 5,000 away. Compare the 2 parts that are left.", {"k": "bar", "rows": [{"lab": "rounded", "parts": [[6000, "6,000", "o", "x"], [1000, "?", "w"]]}, {"lab": "card", "parts": [[5000, "5,000", "o", "x"], [2000, "2,000", "w"]]}]}],
     ["So finish the estimate. Then circle True or False.", [{"k": "eq", "rows": ["7,000 − 6,000 = ?"]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["1,000"]
  },
  "wedo-3": {
   "goal": "We decide: which shop made the most money?",
@@ -226,7 +229,8 @@
     ["6,231 is near 6,000. 9,199 is near 9,000. 2,002 is near 2,000. 14,508 is near 15,000.", [{"k": "own", "marks": [["ring", 292, 2, 144, 142], ["ring", 432, 2, 144, 142]], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "4,000", "12,000", "16,000"], ["B", "6,000", "9,000", ""], ["C", "2,000", "15,000", ""]], "first": true}]],
     ["So find the totals of B and C. Circle the shop with the most money.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["shop", "morning", "afternoon", "total"], "rows": [["A", "4,000", "12,000", "16,000"], ["B", "6,000", "9,000", "?"], ["C", "2,000", "15,000", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": ["15,000", "17,000"]
  },
  "youdo-0": {
   "goal": "We find: an estimate of 3,912 + 2,104.",
@@ -306,7 +310,8 @@
     ["Think of the most children: 34 and 44. Draw a bar for the 75 seats under them.", {"k": "bar", "rows": [{"lab": "children", "top": "?", "parts": [[34, "34", "o"], [44, "44", "g"]]}, {"lab": "seats", "parts": [[75, "75", "w"]]}]}],
     ["So decide: is there always a seat for every child? Circle Yes or No. Write why.", {"+": 1}]
    ]
-  }
+  },
+  "fill": ["78"]
  },
  "exit-0": {
   "goal": "We find: an estimate of 6,789 + 2,870.",
@@ -390,7 +395,8 @@
     ["Jump 6,000. Then jump 3,000 more.", {"k": "line", "lo": 0, "hi": 11000, "step": 1000, "lab": [0, 6000, 11000], "jumps": [[0, 6000, "6,000"], [6000, 9000, "3,000"]], "ask": [9000]}],
     ["So circle the number where the jumps land.", [{"k": "line", "lo": 0, "hi": 11000, "step": 1000, "lab": [0, 6000, 11000], "jumps": [[0, 6000, "6,000"], [6000, 9000, "3,000"]], "ask": [9000]}, {"k": "cards", "items": ["a) 8,000", "b) 9,000", "c) 10,000", "d) 11,000"]}]]
    ]
-  }
+  },
+  "fill": ["9,000"]
  },
  "youdo-4": {
   "goal": "We decide: is Amna right that 6,821 + 1,245 = 18,066?",
@@ -421,7 +427,8 @@
     ["Mark Amna's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[18066, "Amna: 18,066"]]}],
     ["So write the estimate. Circle Yes if Amna's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["7,000 + 1,000 = ?"]}, {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "pts": [[18066, "Amna"]], "ask": [8000]}]]
    ]
-  }
+  },
+  "fill": ["8,000", "8,000"]
  },
  "youdo-5": {
   "goal": "We find: 2,348 + 3,519, then an estimate to check it.",
@@ -574,6 +581,7 @@
     ["Jump 10 minutes to the next o'clock: 4:00.", {"k": "open", "stops": ["3:50", "4:00"], "at": [0, 10], "jumps": [[0, 1, "+ 10 min"]]}],
     ["So jump the 5 minutes that are left. Write the time.", {"k": "open", "stops": ["3:50", "4:00", "?"], "at": [0, 10, 15], "jumps": [[0, 1, "+ 10 min"], [1, 2, "+ 5 min"]]}]
    ]
-  }
+  },
+  "fill": ["4:05"]
  }
 }

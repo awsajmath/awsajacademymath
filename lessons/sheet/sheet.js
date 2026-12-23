@@ -116,9 +116,9 @@
       const d = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 }[e.key]; if (!d) return;
       e.preventDefault(); e.stopImmediatePropagation(); go(at() + d);
     }, true);
-    // steps for each problem (steps.js, home/mw4k_steps.json: a sample of sheets; the numbers of page 1 for every other sheet: types.js, home/mw4k_p1); a problem's tools then open with its numbers
+    // steps for each problem (steps.js, home/mw4k_steps.json: a sample of sheets; the numbers of every page for every other sheet: types.js, home/mw4k_p1); a problem's tools then open with its numbers
     let best = [], stepsOn = false;
-    const add = f => { const s = document.createElement('script'); s.src = HERE + f; s.async = false; document.head.append(s); return s; }; add('types.js');
+    const add = f => { const s = document.createElement('script'); s.src = HERE + f; s.async = false; document.head.append(s); return s; }; add('types.js'); add('ownsteps.js');
     const st = add('steps.js');
     st.onload = async () => { while (!(A().activate && pages().length && document.getElementById('guide'))) await new Promise(r => setTimeout(r, 100));
       stepsOn = opened = true; stepsOn = await window.AwsajSheetSteps(id, new URL('../../home/mw4k_steps.json', HERE), { page: at, best: () => best });
@@ -163,7 +163,7 @@
       window.print();
     }
     if (from) fetch(PLAYER + 'res/' + from + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
-      const ws = (d && d.ws) || {}, all = [['c', 'THIS SKILL'], ['p', 'SKILLS BEFORE THIS ONE']].filter(([k]) => (ws[k] || []).length), c = all.reduce((a, [k]) => a + ws[k].length, 0);
+      const ws = (d && d.ws) || {}, all = [['c', 'THIS SKILL'], ['r', 'RELATED SKILLS'], ['p', 'SKILLS BEFORE THIS ONE']].filter(([k]) => (ws[k] || []).length), c = all.reduce((a, [k]) => a + ws[k].length, 0);
       if (c < 2) return;
       const b = document.createElement('button'); b.type = 'button'; b.className = 'b all'; b.textContent = `All ${c} sheets ▾`; b.setAttribute('aria-expanded', 'false'); bar.append(b);
       list.innerHTML = all.map(([k, t]) => `<small>${t}</small>` + ws[k].map(s => { const i = (/\/d\/([^/]+)/.exec(s.u) || [])[1] || '';

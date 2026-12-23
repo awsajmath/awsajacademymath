@@ -98,7 +98,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["12.49", "7.51"]
  },
  "warm-1": {
   "goal": "We find: 845 − 321 = .",
@@ -409,7 +410,8 @@
     ["10 is 0.01 more than 9.99. Go back 0.01 from 14.5.", {"k": "line", "lo": 14.45, "hi": 14.52, "step": 0.01, "fmt": "d2", "jumps": [[14.5, 14.49, "back 0.01"]], "ask": [14.49]}],
     ["So decide: do both ways give the same sum? Write the sum.", [{"k": "line", "lo": 14.45, "hi": 14.52, "step": 0.01, "fmt": "d2", "jumps": [[14.5, 14.49, "back 0.01"]], "ask": [14.49]}, {"k": "eq", "rows": ["9.99 + 4.5 = ?", "10 + 4.5 − 0.01 = ?"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["14.49", "14.49", "14.49"]
  },
  "wedo-1": {
   "goal": "We decide: is Dhiyab right that 8 − 2.7 = 6.3?",
@@ -441,6 +443,7 @@
     ["Put Dhiyab's 6.3 on a line. Look at 6. Do we jump to the left or to the right?", [{"k": "own", "marks": [["ring", 147, 26, 96, 48]], "h": 140}, {"k": "line", "lo": 5, "hi": 8, "step": 0.1, "lab": [5, 6, 7, 8], "jumps": [[8, 6, "− 2"], [6, 5.3, "− 0.7"]], "pts": [[6.3, "6.3", "p"]], "ask": [5.3]}]],
     ["So is Dhiyab right? Circle Yes or No. Write why.", [{"k": "line", "lo": 5, "hi": 8, "step": 0.1, "lab": [5, 6, 7, 8], "jumps": [[8, 6, "− 2"], [6, 5.3, "− 0.7"]], "pts": [[6.3, "6.3", "p"]], "ask": [5.3]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["5.3"]
  }
 }

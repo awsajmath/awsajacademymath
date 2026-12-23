@@ -100,6 +100,13 @@
     ["Next card: 4/6. Shade 4 parts. Is it only 1 part, or more than 1?", [{"k": "own", "marks": [["ring", 112.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[4, 6, "4/6"]]}]],
     ["Now 1/3 and 5/8. Shade the parts. Look for more than 1 part.", [{"k": "own", "marks": [["ring", 219.5, 6, 86, 126], ["ring", 326.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[1, 3, "1/3"], [5, 8, "5/8"]]}]],
     ["So circle every fraction with a numerator more than 1.", {"k": "own", "marks": [["ring", 26.5, 17, 44, 49], ["ring", 133.5, 17, 44, 49], ["ring", 240.5, 17, 44, 49], ["ring", 347.5, 17, 44, 49]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 26.5, 17, 44, 49], ["ring", 133.5, 17, 44, 49], ["ring", 240.5, 17, 44, 49], ["ring", 347.5, 17, 44, 49]]},
+    [{"k": "own", "marks": [["ring", 5.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[1, 6, "1/6"]]}],
+    [{"k": "own", "marks": [["ring", 112.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[4, 6, "4/6"]]}],
+    [{"k": "own", "marks": [["ring", 326.5, 6, 86, 126]], "h": 150}, {"k": "frac", "items": [[5, 8, "5/8"]]}],
+    {"k": "own", "marks": [["ring", 112.5, 6, 86, 126], ["ring", 326.5, 6, 86, 126]]}
    ]
   }
  },
@@ -213,7 +220,8 @@
     ["Every shaded part is 1/4. Write 1/4 in each one.", {"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 30], ["t", 107.5, 66, "1/4", "n", 30], ["t", 172.5, 66, "1/4", "n", 30]]}],
     ["So count the groups of 1/4. Write the number in the sentence.", [{"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 30], ["t", 107.5, 66, "1/4", "n", 30], ["t", 172.5, 66, "1/4", "n", 30]], "h": 170}, {"k": "eq", "rows": ["3/4 is ? groups of 1/4"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-3": {
   "goal": "We decide: can a fraction only have 1 part shaded?",
@@ -384,7 +392,8 @@
     ["1 shaded part is 1/8. How many groups of 1/8 are shaded?", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "? groups of 1/8"]]}]}]],
     ["So write how many groups in each box.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["4", "3"]
  },
  "youdo-6": {
   "goal": "We find: the fraction that is shaded.",

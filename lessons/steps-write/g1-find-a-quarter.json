@@ -257,7 +257,8 @@
     ["Cut each half in half again.", [{"k": "own", "marks": [["ring", 264, 108, 136, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "16", "parts": [[16, "16", "y"]]}, {"lab": "Half", "parts": [[8, "?", "o"], [8, "", "w"]]}, {"lab": "Fourth", "parts": [[4, "?", "g"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}]}]],
     ["So write the 3 missing numbers in the table.", {"k": "own", "marks": [["t", 332, 80, "?", "b", 30], ["t", 202, 132, "?", "b", 30], ["t", 332, 132, "?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["2", "8", "4"]
  },
  "youdo-5": {
   "goal": "We find: how much of the shape is shaded.",
@@ -320,7 +321,8 @@
     ["Try Mona: make 4 groups of 5. Are some left over?", {"k": "own", "marks": [["path", "M9.5 9.5H161.5V37.5H9.5Z", "g"], ["path", "M9.5 40.5H161.5V68.5H9.5Z", "g"], ["path", "M164.5 9.5H316.5V37.5H164.5Z", "g"], ["path", "M164.5 40.5H316.5V68.5H164.5Z", "g"]]}],
     ["So add the 5s. Then circle who is right.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Ali", "Mona"], {}], ["eq", "5 + 5 + 5 + 5 = [?]", 34]]}]]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "warm-0": {
   "goal": "We find: 7 + 7 = ?",

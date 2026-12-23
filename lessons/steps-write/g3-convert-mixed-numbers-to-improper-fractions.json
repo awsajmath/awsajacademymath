@@ -244,7 +244,8 @@
     ["The bar is cut into equal parts. Each equal part is 1 fifth.", {"k": "own", "marks": [["ring", 70, 23, 24, 41], ["t", 82, 77, "1/5", "r", 28]], "crop": [56, 4, 146, 86]}],
     ["So touch each part and count. Write how many fifths.", {"k": "own", "marks": [["t", 82, 44, "1", "n", 28], ["t", 106, 44, "2", "n", 28], ["t", 130, 44, "3", "n", 28], ["t", 178, 44, "?", "n", 28]], "crop": [56, 4, 146, 82]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "ido-1": {
   "goal": "We find: 2 and 3 as fourths.",
@@ -275,7 +276,8 @@
     ["Look at the green bars. They show 3. Count the fourths in 4s again.", {"k": "own", "marks": [["ring", 64, 101, 272, 59], ["t", 110, 172, "4", "r", 28], ["t", 200, 172, "+ 4", "r", 28], ["t", 290, 172, "+ 4", "r", 28]], "crop": [-4, 0, 346, 188]}],
     ["So write how many fourths are in 2. Then write how many fourths are in 3.", {"k": "own", "marks": [["t", 34, 43, "?/4", "n", 24], ["t", 34, 130, "?/4", "n", 24]]}]
    ]
-  }
+  },
+  "fill": ["8", "12"]
  },
  "wedo-1": {
   "goal": "We find: how many fourths are in 1 3/4.",
@@ -304,7 +306,8 @@
     ["Count on from 4/4. Each small jump is 1 fourth more.", {"k": "own", "crop": [130, 0, 400, 212], "marks": [["path", "M185,130 Q204.375,146 223.75,130", "r"], ["path", "M223.75,130 Q243.125,146 262.5,130", "r"], ["t", 223.75, 172, "5/4", "r", 38], ["t", 262.5, 172, "6/4", "r", 38]]}],
     ["So make 1 more jump to the arrow. Write the top number.", {"k": "own", "crop": [130, 0, 400, 212], "marks": [["path", "M185,130 Q204.375,146 223.75,130", "r"], ["path", "M223.75,130 Q243.125,146 262.5,130", "r"], ["path", "M262.5,130 Q281.875,146 301.25,130", "r"], ["t", 223.75, 172, "5/4", "r", 38], ["t", 262.5, 172, "6/4", "r", 38], ["t", 301.25, 172, "?/4", "r", 38]]}]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "wedo-2": {
   "goal": "We decide: who is right about 2 1/3, Talal, Ahmed or neither?",
@@ -334,7 +337,8 @@
     ["Ahmed says 6/3. Find 6 thirds in the bars. Is any blue part left?", {"k": "own", "marks": [["ring", 404, 38, 48, 86], ["ring", 107, 198, 220, 54]], "crop": [-4, -4, 490, 272]}],
     ["So count all the blue thirds. Is Talal right, or Ahmed, or neither? Circle.", [{"k": "own", "marks": [["t", 163, 264, "3", "r", 28], ["t", 273, 264, "3", "r", 28], ["t", 347, 268, "?", "r", 28]], "crop": [60, 196, 430, 88], "h": 130}, {"k": "cards", "items": ["Talal", "Ahmed", "Neither"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "wedo-3": {
   "goal": "We decide: is the missing top number 16 every time?",
@@ -365,7 +369,8 @@
     ["3 1/5 is 3 wholes and 1 fifth. Each whole has 5 fifths. Add the parts.", [{"k": "own", "marks": [["ring", 398, -4, 184, 88]], "crop": [-6, -10, 592, 100], "h": 120}, {"k": "bar", "rows": [{"parts": [[5, "5/5", "o"], [5, "5/5", "o"], [5, "5/5", "o"], [1, "1/5", "g"]], "under": [[0, 3, "? fifths"]]}]}]],
     ["So look at your 3 numbers. Is each one 16? Circle True or False.", [{"k": "own", "crop": [-6, -10, 592, 100], "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "box": ["16", "16", "16"]
  },
  "youdo-0": {
   "goal": "We find: the mixed number and the improper fraction for the bars.",
@@ -395,7 +400,8 @@
     ["Look at the last bar. How many thirds are blue? This is the fraction part.", {"k": "own", "marks": [["ring", 266, 12, 98, 63]], "crop": [60, 4, 310, 80]}],
     ["So count all the blue thirds: 3 and 3 more, then the last bar. Write both numbers.", {"k": "own", "marks": [["t", 115, 82, "3", "r", 28], ["t", 215, 82, "+ 3", "r", 28], ["t", 315, 82, "+ ?", "r", 28]], "crop": [60, 8, 310, 86]}]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "youdo-3": {
   "goal": "We find: how many fourths are in 2 2/4 and 3 3/4.",
@@ -425,7 +431,8 @@
     ["Now 3 3/4. Find 3 on the top. Jump on 3 fourths from 12/4.", {"k": "own", "crop": [330, 30, 374, 160], "marks": [["path", "M510,110 Q530.0,124 550,110", "r"], ["path", "M550,110 Q570.0,124 590,110", "r"], ["path", "M590,110 Q610.0,124 630,110", "r"], ["t", 553, 150, "13/4", "r", 38], ["t", 590, 150, "14/4", "r", 38], ["t", 628, 150, "?/4", "r", 38]]}],
     ["So write the 2 missing top numbers.", {"k": "own", "marks": [["t", 430, 150, "?/4", "r", 24], ["t", 630, 150, "?/4", "r", 24], ["dot", 430, 97.6, "r"], ["dot", 630, 97.6, "r"], ["t", 430, 26, "2 2/4", "r", 28], ["t", 624, 26, "3 3/4", "r", 28]]}]
    ]
-  }
+  },
+  "fill": ["10", "15"]
  },
  "youdo-6": {
   "goal": "We find: 4 4/8 and 5 5/8 as eighths.",
@@ -488,7 +495,8 @@
     ["3 wholes have 5 fifths each. 5 wholes have 6 sixths each.", [{"k": "own", "marks": [["ring", 4, 100, 140, 102], ["ring", 196, 100, 140, 102]], "crop": [-6, -10, 350, 220], "h": 170}, {"k": "bar", "rows": [{"lab": "3", "parts": [[1, "5/5", "o"], [1, "5/5", "o"], [1, "5/5", "o"]]}, {"lab": "5", "parts": [[1, "6/6", "g"], [1, "6/6", "g"], [1, "6/6", "g"], [1, "6/6", "g"], [1, "6/6", "g"]]}]}]],
     ["So multiply for each one: wholes × parts in 1 whole. Write the 4 top numbers.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["16", "16", "15", "30"]
  },
  "exit-1": {
   "goal": "We decide: is Talal right that 3 1/4 = 5/4?",
@@ -518,6 +526,7 @@
     ["Look at 3 1/4 again. There are 3 wholes. Each whole has 4 fourths.", [{"k": "own", "marks": [["ring", 254, 40, 100, 84]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "4/4", "o"], [4, "4/4", "o"], [4, "4/4", "o"], [1, "1/4", "g"]], "under": [[0, 2, "3 × 4 fourths"]]}]}]],
     ["So circle Yes or No. Then write the correct top number.", [{"k": "own", "h": 140, "marks": [["ring", 392, 32, 62, 58]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "box": ["13"]
  }
 }

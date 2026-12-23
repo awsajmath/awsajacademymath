@@ -323,7 +323,8 @@
     ["Now multiply 6,939 by 10. Every digit moves 1 place left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["6,939", "?????"], "move": [0, 1]}],
     ["So write the new number. Fill the empty ones place.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["6,939", "?????"], "move": [0, 1]}, {"k": "eq", "rows": ["2,313 × 30 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "9", "3", "9", "6", "69,390"]
  },
  "pre-2": {
   "goal": "We find: an estimate for 2,313 × 32.",
@@ -347,7 +348,8 @@
     ["Work out 2,000 × 3 first. 3 groups of 2 thousands make 6 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}]}],
     ["So move the 6 one place left for × 10. Write 2,000 × 30.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["6,000", "?????"], "move": [0, 1]}]
    ]
-  }
+  },
+  "fill": ["0", "0", "0", "0", "6"]
  },
  "wedo-1": {
   "goal": "We decide: is Jaber's tens line right?",
@@ -378,7 +380,8 @@
     ["10,164 is only 4 groups. For 40 groups, every digit moves 1 place left.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["10,164", "??????"], "move": [0, 1]}],
     ["So circle True or False. Then write 2,541 × 40.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["10,164", "??????"], "move": [0, 1]}, {"k": "eq", "rows": ["2,541 × 40 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "4", "6", "1", "0", "1", "101,640"]
  },
  "wedo-2": {
   "goal": "We find: the closest estimate for 4,958 × 26.",
@@ -438,7 +441,8 @@
     ["Next step: × 10. Every digit moves 1 place left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["2,846", "?????"], "move": [0, 1]}],
     ["So write the new number. Remember the 0 in the ones place.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["2,846", "?????"], "move": [0, 1]}, {"k": "eq", "rows": ["1,423 × 20 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "6", "4", "8", "2", "28,460"]
  },
  "youdo-4": {
   "goal": "We find: all the products greater than 100,000.",
@@ -502,7 +506,8 @@
     ["Draw a bar for each plane. Look at the gap at the end.", {"k": "bar", "rows": [{"lab": "Plane A", "parts": [[32830, "32,830", "o"]]}, {"lab": "Plane B", "parts": [[29760, "29,760", "g"], [3070, "", "w", "d"]]}]}],
     ["So write which plane flies farther. Subtract to find the gap.", [{"k": "bar", "rows": [{"lab": "Plane A", "parts": [[32830, "32,830", "o"]]}, {"lab": "Plane B", "parts": [[29760, "29,760", "g"], [3070, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["32,830 − 29,760 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["3,070", "3,070"]
  },
  "youdo-7": {
   "goal": "We decide: is Khadija's tens line right?",
@@ -532,6 +537,7 @@
     ["Khadija wrote 10,804. One 10 groups part is already 54,020. Compare.", {"k": "area", "w": [5402], "h": [10, 10, 4], "cells": [["54,020"], ["54,020"], [""]], "hi": [[0, 0], [1, 0]]}],
     ["So circle True or False. Then add the 2 tens parts to find 5,402 × 20.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["10 groups", "54,020"], ["10 groups", "54,020"], ["20 groups", "??????"]]}]
    ]
-  }
+  },
+  "fill": ["0", "4", "0", "8", "0", "1"]
  }
 }

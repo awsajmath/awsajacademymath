@@ -405,7 +405,7 @@
     // never find a number the question gives from one it does not
     const qx = text.lastIndexOf('?'), qn = qx > 0 ? numsOf(text.slice(0, qx)) : given ? ns : [], inQ = v => qn.some(n => near(n, v));
     if (qn.length && inQ(got) && !(ans.length && near(z, got)) && !fin(A) && giv.some(v => !inQ(v))) return null;
-    const nx = !PT && fin(z) && fin(got) && !(fin(A) && !inAns(A)) && !fracOf(text, num((it.find(x => x.k === 'g') || {}).v)).length ? next(got, z) : null;
+    const nx = !PT && fin(z) && fin(got) && !(fin(A) && !inAns(A)) && !(fin(A) && near(A, got) && /△/.test(text)) && !fracOf(text, num((it.find(x => x.k === 'g') || {}).v)).length ? next(got, z) : null;
     if (nx) {
       D.mid = true; r = build();       // the first sum is not the answer: no "77 yellow"
       const BS = window.AwsajBarShow, D2 = { text: '', grade: P.grade }, [op, n] = nx;

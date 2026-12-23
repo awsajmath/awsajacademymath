@@ -129,7 +129,8 @@
     ["Count in 6s on the number line: 6, 12, 18, 24. Stop at 24.", {"k": "line", "lo": 0, "hi": 24, "lab": 6, "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"]]}],
     ["So count the rows of 6. Write that number in the box.", [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "?"}, {"k": "eq", "rows": ["6 × ? = 24"]}]]
    ]
-  }
+  },
+  "fill": ["4", "4"]
  },
  "youdo-5": {
   "goal": "We decide: is each sentence true or false?",
@@ -193,7 +194,8 @@
     ["Draw a bar for each area. Start them at the same place.", {"k": "bar", "rows": [{"lab": "parallelogram", "parts": [[40, "40 cm²", "o"]]}, {"lab": "square", "parts": [[36, "36 cm²", "g"]]}]}],
     ["So write which flag is greater, and how much is in the gap.", {"k": "bar", "rows": [{"lab": "parallelogram", "parts": [[40, "40 cm²", "o"]]}, {"lab": "square", "parts": [[36, "36 cm²", "g"], [4, "?", "y", "d"]]}]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "pre-0": {
   "goal": "We find: the area of the rectangle.",
@@ -216,7 +218,8 @@
     ["It is 4 cm wide. 4 rows fit inside.", {"k": "own", "marks": [["line", 20, 132.5, 260, 132.5, "b"], ["line", 60, 170, 60, 132.5, "b"], ["line", 100, 170, 100, 132.5, "b"], ["line", 140, 170, 140, 132.5, "b"], ["line", 180, 170, 180, 132.5, "b"], ["line", 220, 170, 220, 132.5, "b"], ["t", 40, 151.25, "1", "n", 24], ["t", 40, 113.75, "2", "n", 24], ["t", 40, 76.25, "3", "n", 24], ["t", 40, 38.75, "4", "n", 24], ["line", 20, 95.0, 260, 95.0, "b"], ["line", 20, 57.5, 260, 57.5, "b"], ["ring", 264, 80, 76, 34]]}],
     ["So multiply the squares in a row by the rows. Write the area in cm².", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["6 × 4 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["24"]
  },
  "ido-0": {
   "goal": "We find: the area of the rectangle we made.",
@@ -245,7 +248,8 @@
     ["Now the shape is a rectangle. One row has 5 squares. There are 3 rows.", {"k": "own", "marks": [["path", "M194,200 L394,200 L394,80 L194,80 Z", "r"], ["t", 294, 220, "5", "r"], ["t", 416, 140, "3", "r"]]}],
     ["So multiply the squares in a row by the rows. Write the area.", [{"k": "own", "marks": [["path", "M194,200 L394,200 L394,80 L194,80 Z", "r"]]}, {"k": "eq", "rows": ["5 × 3 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["15"]
  },
  "ido-1": {
   "goal": "We find: the area of the parallelogram.",
@@ -276,7 +280,8 @@
     ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 6 cm by 5 cm.", {"k": "own", "crop": [0, 0, 640, 224], "marks": [["path", "M140,176 L290,176 L290,26 L220,26 Z", "o"], ["path", "M470,176 L620,176 L620,26 L550,26 Z", "o"], ["path", "M290,176 L620,176 L620,26 L290,26 Z", "r"], ["arrow", 240, 150, 570, 150, "o"]]}],
     ["So multiply the base by the height. Write the area in cm².", [{"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["6 × 5 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "wedo-1": {
   "goal": "We find: the area of the parallelogram.",
@@ -307,7 +312,8 @@
     ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 8 cm by 4 cm.", {"k": "own", "crop": [0, 0, 640, 224], "marks": [["path", "M140,176 L290,176 L290,26 L220,26 Z", "o"], ["path", "M470,176 L620,176 L620,26 L550,26 Z", "o"], ["path", "M290,176 L620,176 L620,26 L290,26 Z", "r"], ["arrow", 240, 150, 570, 150, "o"]]}],
     ["So multiply the base by the height. Write the area in cm².", [{"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["8 × 4 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["32"]
  },
  "youdo-1": {
   "goal": "We find: the area of the parallelogram.",
@@ -336,7 +342,8 @@
     ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 7 cm by 4 cm.", {"k": "own", "crop": [0, 0, 530, 224], "marks": [["path", "M30,176 L180,176 L180,26 L110,26 Z", "o"], ["path", "M360,176 L510,176 L510,26 L440,26 Z", "o"], ["path", "M180,176 L510,176 L510,26 L180,26 Z", "r"], ["arrow", 130, 150, 460, 150, "o"]]}],
     ["So multiply the base by the height. Write the area in cm².", [{"k": "own", "marks": [["line", 30, 176, 360, 176, "r"], ["line", 180, 176, 180, 26, "r"]]}, {"k": "eq", "rows": ["7 × 4 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["28"]
  },
  "youdo-3": {
   "goal": "We find: the area of the parallelogram.",
@@ -367,7 +374,8 @@
     ["Cut on the dashed line. Move the orange piece to the other end. The red rectangle is 12 m by 5 m.", {"k": "own", "crop": [0, 0, 640, 224], "marks": [["path", "M140,176 L290,176 L290,26 L220,26 Z", "o"], ["path", "M470,176 L620,176 L620,26 L550,26 Z", "o"], ["path", "M290,176 L620,176 L620,26 L290,26 Z", "r"], ["arrow", 240, 150, 570, 150, "o"]]}],
     ["So multiply the base by the height. Write the area in m².", [{"k": "own", "marks": [["line", 140, 176, 470, 176, "r"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["12 × 5 = ? m²"]}]]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "ido-2": {
   "goal": "We find: the perpendicular height.",
@@ -397,7 +405,8 @@
     ["Each 1 cm of height is a row of 3 squares. Count in 3s until you reach 12.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 3, 6, 12], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12]}]],
     ["So count the jumps of 3. Write the height.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × ? = 12"]}]]
    ]
-  }
+  },
+  "fill": ["4 cm", "4"]
  },
  "wedo-0": {
   "goal": "We find: the area of the parallelogram.",
@@ -426,7 +435,8 @@
     ["Move the end triangle to the other side. Now see the rectangle: 4 by 3.", {"k": "own", "marks": [["path", "M154,200 L314,200 L314,80 L154,80 Z", "r"], ["arrow", 142, 180, 300, 180]]}],
     ["So multiply the base by the height. Write the area.", [{"k": "own", "marks": [["line", 114, 200, 274, 200, "r"], ["line", 154, 200, 154, 80, "r"]]}, {"k": "eq", "rows": ["4 × 3 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "youdo-0": {
   "goal": "We find: the area of the parallelogram.",
@@ -455,7 +465,8 @@
     ["Move the end triangle to the other side. Now see the rectangle: 6 by 2.", {"k": "own", "marks": [["path", "M182,148 L398,148 L398,76 L182,76 Z", "r"], ["arrow", 160, 134, 376, 134]]}],
     ["So multiply the base by the height. Write the area.", [{"k": "own", "marks": [["line", 110, 148, 326, 148, "r"], ["line", 182, 148, 182, 76, "r"]]}, {"k": "eq", "rows": ["6 × 2 = ? cm²"]}]]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "youdo-4": {
   "goal": "We find: the base.",
@@ -485,7 +496,8 @@
     ["Each 1 cm of base is a column of 6 squares. Count in 6s until you reach 48.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 48, "step": 2, "lab": [0, 6, 12, 18, 48], "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"]], "ring": [48]}]],
     ["So count the jumps of 6. Write the base.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["? × 6 = 48"]}]]
    ]
-  }
+  },
+  "fill": ["8 cm", "8"]
  },
  "youdo-6": {
   "goal": "We find: 2 different parallelograms with an area of 12 cm².",
@@ -518,6 +530,13 @@
     ["Join the ends. Check the area, base × height: 5 × 2 = ?", [{"k": "own", "marks": [["path", "M108,210 L278,210 L312,142 L142,142 Z", "r"], ["t", 193.0, 227.0, "5 cm", "r"], ["line", 142, 210, 142, 142, "o"], ["t", 172.6, 176, "2 cm", "o"]]}, {"k": "eq", "rows": ["5 × 2 = ?"]}]],
     ["5 × 2 = 10. The area is 10 square cm. This is not 12.", [{"k": "own", "marks": [["path", "M108,210 L278,210 L312,142 L142,142 Z", "r"], ["t", 193.0, 227.0, "5 cm", "r"], ["line", 142, 210, 142, 142, "o"], ["t", 172.6, 176, "2 cm", "o"]]}, {"k": "eq", "rows": ["5 × 2 = 10"]}]],
     ["So draw 2 parallelograms with your own pairs of numbers. Each pair makes 12.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["base × height = 12"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["? × ? = 12", "? × ? = 12"]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["4 × 3 = 12", "? × ? = 12"]}],
+    [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"]}],
+    {"k": "own", "marks": [["line", 74, 210, 210, 210, "r"], ["line", 108, 108, 244, 108, "r"], ["t", 142.0, 227, "4 cm", "r", 24], ["line", 108, 210, 108, 108, "o"], ["t", 146, 159, "3 cm", "o", 24], ["line", 244, 210, 448, 210, "b"], ["line", 278, 142, 482, 142, "b"], ["t", 346.0, 227, "6 cm", "b", 24], ["line", 278, 210, 278, 142, "o"], ["t", 316, 176, "2 cm", "o", 24]]},
+    [{"k": "own", "marks": [["path", "M74,210 L210,210 L244,108 L108,108 Z", "r"], ["t", 142.0, 227, "4 cm", "r", 24], ["line", 108, 210, 108, 108, "o"], ["t", 146, 159, "3 cm", "o", 24], ["path", "M244,210 L448,210 L482,142 L278,142 Z", "b"], ["t", 346.0, 227, "6 cm", "b", 24], ["line", 278, 210, 278, 142, "o"], ["t", 316, 176, "2 cm", "o", 24]]}, {"k": "eq", "rows": ["4 × 3 = 12", "6 × 2 = 12"]}]
    ]
   },
   "note": "Many answers. Any 2 different parallelograms with base × height = 12 are right, also with the same base and height but a different slant."

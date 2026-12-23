@@ -115,7 +115,8 @@
     ["Count on from noon: 13:00 is 1 p.m. 14:00 is 2 p.m.", {"k": "dline", "top": ["24-hour", "12:00", "13:00", "14:00", "15:00", "15:40"], "bot": ["12-hour", "noon", "1 p.m.", "2 p.m.", "", "?"], "at": [0, 60, 120, 180, 220]}],
     ["So count 1 more hour. Keep the 40 minutes. Write the time.", [{"k": "dline", "top": ["24-hour", "12:00", "13:00", "14:00", "15:00", "15:40"], "bot": ["12-hour", "noon", "1 p.m.", "2 p.m.", "?", "?"], "at": [0, 60, 120, 180, 220]}, {"k": "eq", "rows": ["15:40 = ? p.m."]}]]
    ]
-  }
+  },
+  "fill": ["3 p.m.", "3:40", "3:40"]
  },
  "pre-2": {
   "goal": "We find: what starts at 09:40.",
@@ -285,6 +286,12 @@
     ["Which bus is gone? Look to the left of 13:55.", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "13:20", "b"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]], "shade": [[780, 835, "o"]]}]],
     ["The 13:20 bus is gone. Look to the right of 13:55. Which bus is first?", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "gone", "n"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]], "shade": [[835, 930, "g"]]}]],
     ["So write the next bus. Then read down the same column to the Library.", {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"], ["ring", 8.0, 224.0, 296.8, 46.0], ["path", "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "gone", "n"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]], "shade": [[835, 930, "g"]]}],
+    {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"], ["ring", 8.0, 224.0, 296.8, 46.0], ["path", "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M433.6 166h124.8v54h-124.8z", "b"], ["path", "M433.6 220h124.8v54h-124.8z", "b"]]}
    ]
   }
  },
@@ -381,7 +388,8 @@
     ["Now jump from 09:10 to 09:16. How many minutes?", {"k": "own", "marks": [["t", 282.0, 25.1, "1 h", "r", 30], ["t", 492.0, 166.0, "09:10", "r", 30], ["t", 562.0, 25.1, "?", "r", 30], ["ring", 506.0, -0.40000000000000036, 112.0, 51.0]]}],
     ["So write the hour jump and the minute jump together.", {"k": "own", "marks": [["t", 282.0, 25.1, "1 h", "r", 30], ["t", 492.0, 166.0, "09:10", "r", 30], ["t", 562.0, 25.1, "?", "r", 30], ["ring", 226.0, -0.40000000000000036, 112.0, 51.0], ["ring", 506.0, -0.40000000000000036, 112.0, 51.0]]}]
    ]
-  }
+  },
+  "fill": ["6 min"]
  },
  "youdo-6": {
   "goal": "We find: how long the trip to City Center takes.",
@@ -413,7 +421,8 @@
     ["Now jump from 10:10 to 10:31. How many minutes?", [{"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["09:10", "10:10", "10:31"], "jumps": [[0, 1, "1 hour"], [1, 2, "? min"]], "at": [0, 60, 81]}]],
     ["So write the hour jump and the minute jump together.", [{"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["09:10", "10:10", "10:31"], "jumps": [[0, 1, "1 hour"], [1, 2, "? min"]], "at": [0, 60, 81]}]]
    ]
-  }
+  },
+  "fill": ["21"]
  },
  "youdo-2": {
   "goal": "We find: how long the trip from Palm Street to School takes.",
@@ -512,7 +521,8 @@
     ["Put the 2 trips one above the other. Are they the same length?", {"k": "bar", "rows": [{"lab": "08:30", "parts": [[60, "1 hour", "y"], [19, "19 min", "o"]]}, {"lab": "09:30", "parts": [[60, "1 hour", "y"], [23, "23 min", "g"]]}]}],
     ["So circle True or False. Subtract to find how many minutes longer.", [{"k": "eq", "rows": ["23 − 19 = ?"], "size": 32}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-3": {
   "goal": "We find: the latest bus Sara can take.",
@@ -543,6 +553,12 @@
     ["07:55 is after 07:40. It is too late.", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [475, "07:55 too late", "n"], [460, "by 07:40", "r"]], "shade": [[460, 480, "o"]]}]],
     ["2 buses are in time. Which one is the latest?", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [460, "by 07:40", "r"]], "shade": [[430, 460, "g"]]}]],
     ["So take that bus. Go up its column to the Sports Club. Write the time.", {"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"], ["path", "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z", "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 8.0, 66.0, 266.8, 50.0], ["ring", 8.0, 182.0, 266.8, 50.0]]},
+    [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [475, "07:55 too late", "n"], [460, "by 07:40", "r"]], "shade": [[460, 480, "o"]]}],
+    {"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"], ["path", "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M409.2 62h130.4v58h-130.4z", "b"], ["path", "M409.2 178h130.4v58h-130.4z", "r"]]}
    ]
   }
  },

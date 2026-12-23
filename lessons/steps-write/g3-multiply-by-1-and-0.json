@@ -586,6 +586,12 @@
     ["The other card is also 1. Cross it out. Now 5 and 6 are left.", [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 150}, {"k": "eq", "rows": ["5 × 6 = ?"]}]],
     ["5 × 6 is 5 rows of 6. Here are the first 2 rows. Count in 6s: 6, 12.", [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 130}, {"k": "arr", "r": 2, "c": 6, "side": "2 rows", "top": "6"}]],
     ["So draw the other rows. Keep counting in 6s. Write the product and explain.", [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 130}, {"k": "arr", "r": 2, "c": 6, "side": "2 rows", "top": "6"}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 150}, {"k": "eq", "rows": ["5 × 1 × 1 = 5"]}],
+    [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 130}, {"k": "arr", "r": 2, "c": 6, "side": "2 rows", "top": "6"}],
+    [{"k": "arr", "r": 5, "c": 6, "side": "5 rows", "top": "6"}, {"k": "gk", "p": [["eq", "5 × 6 = {b:30}", 34]]}]
    ]
   }
  }

@@ -317,7 +317,8 @@
     ["Go on. Count one more cm for each square.", {"k": "own", "marks": [["t", 26, 26, "1", "r", 26], ["t", 66, 26, "2", "r", 26], ["t", 106, 26, "3", "r", 26], ["t", 146, 26, "?", "r", 20]], "crop": [-4, -34, 220, 92]}],
     ["So count to the end of the strip. Write how many cm.", {"k": "own", "marks": [["line", 6, -6, 206, -6, "r"], ["t", 106, -19, "? cm", "r", 26]], "crop": [-4, -34, 220, 92]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "wedo-1": {
   "goal": "We decide: is Badr right that the perimeter is 10 cm?",
@@ -351,7 +352,8 @@
     ["The bottom is the same as the top. The left side is the same as the right side.", {"k": "own", "marks": [["path", "M40 40 L176 40 L176 142 L40 142 Z", "r"], ["t", 108, 26, "4 cm", "r", 26], ["t", 198, 91, "3 cm", "r", 26], ["t", 108, 158, "4 cm", "r", 26], ["t", 22, 91, "3 cm", "r", 26]]}],
     ["So add the 4 sides. Circle Yes or No. Write the perimeter.", [{"k": "own", "marks": [["path", "M40 40 L176 40 L176 142 L40 142 Z", "r"], ["t", 108, 26, "4 cm", "r", 26], ["t", 198, 91, "3 cm", "r", 26], ["t", 108, 158, "4 cm", "r", 26], ["t", 18, 91, "3 cm", "r", 26]], "h": 230, "crop": [-16, 0, 248, 182]}, {"k": "eq", "rows": ["4 + 3 + 4 + 3 = ? cm", "Yes   or   No"]}]]
    ]
-  }
+  },
+  "fill": ["14"]
  },
  "youdo-3": {
   "goal": "We decide: is the perimeter 7 cm?",
@@ -384,7 +386,8 @@
     ["5 + 2 = 7. The red part is 7 cm. Is this all the way round?", {"k": "own", "marks": [["path", "M70 100 L70 40 L220 40", "r"], ["t", 145, 117, "5 cm", "g", 26], ["t", 252, 71, "2 cm", "g", 26], ["t", 145, 71, "red: 7 cm", "r", 26]], "crop": [-6, 0, 290, 136]}],
     ["So add all 4 sides. Write the perimeter. Circle True or False.", [{"k": "own", "marks": [["t", 145, 117, "5 cm", "g", 26], ["t", 252, 71, "2 cm", "g", 26]], "crop": [-6, 0, 290, 136], "h": 165}, {"k": "eq", "rows": ["5 + 2 + 5 + 2 = ? cm", "True   or   False"]}]]
    ]
-  }
+  },
+  "fill": ["14"]
  },
  "youdo-7": {
   "goal": "We find: a shape with a perimeter of 12 cm that is not a rectangle.",
@@ -417,6 +420,12 @@
     ["Change one corner. Leave the yellow square out. Where does the new line go?", {"k": "own", "marks": [["fill", 177, 41, 32, 32, "y"], ["path", "M176.0 40.0 L74.0 40.0 L74.0 108.0 L210.0 108.0 L210.0 74.0", "r"], ["t", 193.0, 26.4, "?", "r", 17]]}],
     ["Finish the line at the \"?\". Then count each 1 cm all the way round.", {"k": "own", "marks": [["fill", 177, 41, 32, 32, "y"], ["path", "M176.0 40.0 L74.0 40.0 L74.0 108.0 L210.0 108.0 L210.0 74.0", "r"], ["t", 159.0, 29.799999999999997, "3", "r", 26], ["t", 125.0, 29.799999999999997, "2", "r", 26], ["t", 91.0, 29.799999999999997, "1", "r", 26], ["t", 193.0, 26.4, "?", "r", 17]]}],
     ["So draw your own shape. It must be 12 cm and not a rectangle.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M74.0 40.0 L210.0 40.0 L210.0 108.0 L74.0 108.0 Z", "r"], ["t", 142, 26.4, "4", "r", 26], ["t", 223.60000000000002, 74, "2", "r", 26], ["t", 142, 123.30000000000001, "4", "r", 26], ["t", 60.400000000000006, 74, "2", "r", 26]], "h": 230}, {"k": "eq", "rows": ["4 + 2 + 4 + 2 = 12 cm"]}],
+    {"k": "own", "marks": [["fill", 177, 41, 32, 32, "y"], ["path", "M74 40H176V74H210V108H74Z", "r"]]},
+    {"k": "own", "marks": [["path", "M74 40H176V74H210V108H74Z", "r"], ["t", 125, 26, "3", "r", 26], ["t", 164, 57, "1", "r", 22], ["t", 193, 89, "1", "r", 22], ["t", 223, 91, "1", "r", 26], ["t", 142, 123, "4", "r", 26], ["t", 60, 74, "2", "r", 26]]},
+    [{"k": "own", "h": 230, "marks": [["path", "M74 40H176V74H210V108H74Z", "r"], ["t", 125, 26, "3", "r", 26], ["t", 164, 57, "1", "r", 22], ["t", 193, 89, "1", "r", 22], ["t", 223, 91, "1", "r", 26], ["t", 142, 123, "4", "r", 26], ["t", 60, 74, "2", "r", 26]]}, {"k": "gk", "p": [["eq", "3 + 1 + 1 + 1 + 4 + 2 = {b:12} cm", 30]]}]
    ]
   }
  }

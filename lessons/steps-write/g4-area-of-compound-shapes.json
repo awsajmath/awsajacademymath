@@ -357,10 +357,10 @@
  "youdo-7": {
   "goal": "We find: a compound shape with an area of 20 squares.",
   "steps": [
-   "Draw a 4 by 4 square: 4 × 4 = 16.",
-   "Find how many more: 20 − 16 = 4 squares.",
-   "Draw a 2 by 2 square that touches it: 2 × 2 = 4.",
-   "So 16 + 4 = 20. The shape has an area of 20 squares."
+   "Draw a 4 by 3 rectangle: 4 × 3 = 12.",
+   "Find how many more: 20 − 12 = 8 squares.",
+   "Draw a 4 by 2 rectangle that touches it: 4 × 2 = 8.",
+   "So 12 + 8 = 20. The shape has an area of 20 squares."
   ],
   "why": "The areas of the 2 rectangles add up to the area of the whole shape.",
   "say": [
@@ -368,7 +368,7 @@
    "I add the 2 areas.",
    "The total must be 20."
   ],
-  "answer": "One answer is a 4 by 4 square joined to a 2 by 2 square: 16 + 4 = 20 squares.",
+  "answer": "One answer is a 4 by 3 rectangle joined to a 4 by 2 rectangle: 12 + 8 = 20 squares.",
   "pic": {
    "fp": "148v8na",
    "make": [
@@ -382,6 +382,12 @@
     ["We need 20 squares. How many more squares do we need? 20 − 12 = 8.", {"k": "bar", "rows": [{"top": "20 squares", "parts": [[12, "12", "o"], [8, "8 more", "y", "d"]]}]}],
     ["Think of a rectangle with 8 squares. It must touch the first one, but not make 1 big rectangle.", {"k": "grid", "noax": true, "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "o", "t": "12"}], "pts": [[6, 2, "?"]]}],
     ["So draw 2 rectangles that touch. Count all the squares to check that there are 20.", "="]
+   ],
+   "write": [
+    {"k": "grid", "noax": true, "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "o", "t": "12"}]},
+    {"k": "bar", "rows": [{"top": "20 squares", "parts": [[12, "12", "o"], [8, "8 more", "y", "d"]]}]},
+    {"k": "grid", "noax": true, "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "o", "t": "12"}, {"p": [[5, 1], [9, 1], [9, 3], [5, 3]], "c": "g", "t": "8"}]},
+    [{"k": "grid", "noax": true, "x": [0, 10], "y": [0, 6], "polys": [{"p": [[1, 1], [5, 1], [5, 4], [1, 4]], "c": "o", "t": "12"}, {"p": [[5, 1], [9, 1], [9, 3], [5, 3]], "c": "g", "t": "8"}]}, {"k": "gk", "p": [["eq", "12 + 8 = {b:20} squares", 34]]}]
    ]
   },
   "note": "Many answers: any shape made of rectangles with 20 squares in all."
@@ -416,7 +422,8 @@
     ["Look at the other way to split: down, not across. It is still the same shape.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [2, 5], [2, 8], [0, 8]], "cut": [[0, 5, 2, 5]], "t": "across", "c": "b"}, {"p": [[0, 0], [8, 0], [8, 5], [2, 5], [2, 8], [0, 8]], "cut": [[2, 0, 2, 5]], "t": "down", "c": "b"}]}],
     ["So work out A and B. Add them. Compare with the other split.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["A = 2 × 3 = ?", "B = 8 × 5 = ?", "A + B = ?"], "size": 26}]]
    ]
-  }
+  },
+  "fill": ["6", "40", "46"]
  },
  "youdo-5": {
   "goal": "We decide: which calculations give the area of the shape?",

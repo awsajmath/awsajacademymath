@@ -312,7 +312,8 @@
     ["Jump 10 for each of the 3 parts.", [{"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140], "h": 150}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "lab": [0, 40], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]], "ask": [30]}]],
     ["So write three fourths of 40. Say how you know.", [{"k": "own", "marks": [["t", 148.5, 80, "10", "b", 30], ["t", 243.5, 80, "10", "b", 30], ["t", 338.5, 80, "10", "b", 30], ["path", "M3 45H294V115H3Z", "g"]], "crop": [0, -18, 392, 140], "h": 150}, {"k": "eq", "rows": ["10 + 10 + 10 = ?", "3/4 of 40 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["30", "30"]
  },
  "youdo-7": {
   "goal": "We find: how many dates Sara eats, and how many are left.",

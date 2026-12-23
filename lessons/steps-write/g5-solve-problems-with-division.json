@@ -274,7 +274,8 @@
     ["Draw 768 as a bar. 30 coaches take 720. 768 − 720 = 48 people are left.", {"k": "bar", "rows": [{"top": "768 people", "parts": [[240, "240"], [240, "240"], [240, "240"], [48, "48", "g"]], "under": [[0, 0, "10 coaches"], [1, 1, "10 coaches"], [2, 2, "10 coaches"], [3, 3, "?"]]}]}],
     ["So find how many coaches take 48 people. Add them to 30. Is anyone left?", [{"k": "bar", "rows": [{"top": "768 people", "parts": [[240, "240"], [240, "240"], [240, "240"], [48, "48", "g"]], "under": [[0, 0, "10 coaches"], [1, 1, "10 coaches"], [2, 2, "10 coaches"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["30 + ? = 768 ÷ 24"]}]]
    ]
-  }
+  },
+  "fill": ["2", "2"]
  },
  "ido-1": {
   "goal": "We find: 720 ÷ 6 by dividing by factors.",
@@ -303,7 +304,8 @@
     ["Now cut each part into 3. There are 2 × 3 = 6 parts, as before.", {"k": "bar", "rows": [{"top": "720", "n": [6, 120, "", "w"], "shade": 3, "under": [[0, 2, "360"], [3, 5, "360"]]}]}],
     ["So find 1 small part: share 360 into 3.", [{"k": "bar", "rows": [{"top": "720", "parts": [[120, "?", "o"], [120, "", "o"], [120, "", "o"], [120, "", "w"], [120, "", "w"], [120, "", "w"]], "under": [[0, 2, "360"], [3, 5, "360"]]}]}, {"k": "eq", "rows": ["360 ÷ 3 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["120", "120"]
  },
  "ido-2": {
   "goal": "We find: how many buses are needed.",
@@ -334,7 +336,8 @@
     ["130 − 120 = 10. The 10 people that are left cannot stay behind.", {"k": "bar", "rows": [{"top": "130 people", "parts": [[40, "40"], [40, "40"], [40, "40"], [10, "10", "g"]], "under": [[0, 2, "full buses"], [3, 3, "?"]]}]}],
     ["So write the full buses and the remainder. Then write how many buses everyone needs.", [{"k": "bar", "rows": [{"top": "130 people", "parts": [[40, "40"], [40, "40"], [40, "40"], [10, "10", "g"]], "under": [[0, 2, "full buses"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["130 ÷ 40 = ? r ?"]}]]
    ]
-  }
+  },
+  "fill": ["1", "3", "10"]
  },
  "wedo-2": {
   "goal": "We find: 68,000 ÷ 20.",
@@ -396,7 +399,8 @@
     ["Cut each 240 into 3 equal parts. Now there are 6 equal parts.", {"k": "bar", "rows": [{"top": "480", "n": [6, 80, "", "o"], "under": [[0, 2, "240"], [3, 5, "240"]]}]}],
     ["So write how much 1 small part is: 240 ÷ 3.", {"k": "bar", "rows": [{"top": "480", "n": [6, 80, ["?", "", "", "", "", ""], "o"], "shade": 1, "under": [[0, 2, "240"], [3, 5, "240"]]}]}]
    ]
-  }
+  },
+  "fill": ["80"]
  },
  "youdo-4": {
   "goal": "We decide: which division facts are true?",
@@ -461,7 +465,8 @@
     ["Draw 5 more footballs. Each part is QR 120 again.", {"k": "bar", "rows": [{"lab": "8 footballs", "top": "QR 960", "n": [8, 120, "120", "o"]}, {"lab": "5 footballs", "n": [5, 120, "120", "g"]}]}],
     ["So write the cost of the 5 parts: QR 120 × 5.", {"k": "bar", "rows": [{"lab": "8 footballs", "top": "QR 960", "n": [8, 120, "120", "o"]}, {"lab": "5 footballs", "n": [5, 120, "120", "g"], "under": [[0, 4, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["600"]
  },
  "youdo-7": {
   "goal": "We find: why 22 buses are not enough.",

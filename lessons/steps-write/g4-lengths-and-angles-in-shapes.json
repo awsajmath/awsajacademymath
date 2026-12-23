@@ -227,6 +227,11 @@
     ["Look at the whole corner. It is a square corner. It is 90°.", {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30]]}],
     ["The diagonal cuts the corner into 2 equal angles. Both of them are angle a.", {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]]}],
     ["So share 90° into 2 equal parts. Write the size of angle a.", [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]], "h": 210}, {"k": "bar", "rows": [{"lab": "corner", "n": [2, 45, "a"], "top": "90°"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30]]},
+    {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]]},
+    [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]], "h": 210}, {"k": "bar", "rows": [{"lab": "corner", "n": [2, 45, "45°"], "top": "90°"}]}, {"k": "gk", "p": [["eq", "90 ÷ 2 = 45, so a = {b:45°}", 34]]}]
    ]
   }
  },
@@ -258,6 +263,12 @@
     ["The diagonal cuts the corner into 2 equal angles. Both of them are angle a.", {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]]}],
     ["Bilal says a is 40°. Put 2 angles of 40° in the corner. Do they fill 90°?", [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]], "h": 210}, {"k": "angle", "parts": [[40, "40°", "o"], [40, "40°", "g"], [10, "", "w"]]}]],
     ["So decide: can angle a be 40°? Circle True or False.", [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30]]},
+    {"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]]},
+    [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]], "h": 210}, {"k": "angle", "parts": [[40, "40°", "o"], [40, "40°", "g"], [10, "", "w"]]}],
+    [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "90°", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]], "h": 210}, {"k": "gk", "p": [["eq", "90 ÷ 2 = 45, so a = {b:45°}", 34]]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },
@@ -319,7 +330,8 @@
     ["Mo says a is 50°. Put 2 angles of 50° together. Do they fit in a square corner?", [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "?", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]], "h": 210}, {"k": "angle", "angles": [{"parts": [[90, "corner", "n"]], "t": "square corner"}, {"parts": [[50, "50°", "o"], [50, "50°", "g"]], "t": "Mo: 50° and 50°"}]}]],
     ["So write the size of the corner. Then write half of it for angle a.", [{"k": "own", "marks": [["path", "M196.6,261 A95,95 0 0 0 101.6,166", "g"], ["t", 52, 238, "?", "g", 30], ["path", "M125.6,237 A34,34 0 0 0 101.6,227", "r"], ["t", 124, 196, "a", "r", 30]]}, {"k": "eq", "rows": ["corner = ?°", "a = half of the corner = ?°"]}]]
    ]
-  }
+  },
+  "fill": ["90°", "90", "45"]
  },
  "ido-2": {
   "goal": "We find: the missing lengths a and b.",
@@ -350,7 +362,8 @@
     ["Now go up. The 4 cm side and side b together are as long as the left, 8 cm.", [{"k": "own", "marks": [["path", "M141.8,332.2 L141.8,62.2", "r"], ["path", "M321.8,62.2 L321.8,212.2", "b"], ["path", "M501.8,212.2 L501.8,332.2", "o"]], "h": 170}, {"k": "bar", "rows": [{"lab": "left", "parts": [[8, "8 cm", "r"]]}, {"lab": "right + b", "parts": [[4, "4 cm", "b"], [4, "b", "o", "d"]]}]}]],
     ["So subtract 2 times. Write a and b.", [{"k": "own", "marks": [["path", "M321.8,212.2 L501.8,212.2", "o"], ["path", "M501.8,212.2 L501.8,332.2", "o"]]}, {"k": "eq", "rows": ["a = 10 − 5 = ? cm", "b = 8 − 4 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["5", "4"]
  },
  "youdo-3": {
   "goal": "We find: the missing lengths a and b.",
@@ -387,7 +400,8 @@
     4,
     4
    ]
-  }
+  },
+  "fill": ["4", "4"]
  },
  "wedo-2": {
   "goal": "We find: the missing lengths a and b.",
@@ -417,7 +431,8 @@
     ["Color the right side and side b green. They are opposite sides too.", {"k": "own", "marks": [["path", "M67.3,62.2 H407.3", "r"], ["path", "M67.3,232.2 H407.3", "r"], ["path", "M407.3,62.2 V232.2", "g"], ["path", "M67.3,62.2 V232.2", "g"]]}],
     ["So write a and b. Opposite sides of a rectangle have the same length.", [{"k": "own", "marks": [["path", "M67.3,62.2 H407.3", "r"], ["path", "M67.3,232.2 H407.3", "r"], ["path", "M407.3,62.2 V232.2", "g"], ["path", "M67.3,62.2 V232.2", "g"]]}, {"k": "eq", "rows": ["a = ? cm", "b = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["9", "4"]
  },
  "youdo-1": {
   "goal": "We find: the missing lengths a and b.",
@@ -447,7 +462,8 @@
     ["Color the right side and side b green. They are opposite sides too.", {"k": "own", "marks": [["path", "M67.3,62.2 H407.3", "r"], ["path", "M67.3,232.2 H407.3", "r"], ["path", "M407.3,62.2 V232.2", "g"], ["path", "M67.3,62.2 V232.2", "g"]]}],
     ["So write a and b. Opposite sides of a rectangle have the same length.", [{"k": "own", "marks": [["path", "M67.3,62.2 H407.3", "r"], ["path", "M67.3,232.2 H407.3", "r"], ["path", "M407.3,62.2 V232.2", "g"], ["path", "M67.3,62.2 V232.2", "g"]]}, {"k": "eq", "rows": ["a = ? cm", "b = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["12", "5"]
  },
  "wedo-1": {
   "goal": "We find: angle a.",
@@ -474,6 +490,11 @@
     ["Trace one triangle. All 3 corners of an equilateral triangle are 60°.", {"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"]]}],
     ["Trace the next triangle too. Both triangles have a corner at a. Write 60° in each.", {"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"], ["t", 240, 174, "60°", "o", 22], ["t", 302, 130, "60°", "g", 22]]}],
     ["So put the 2 corners together. Add them and write angle a.", [{"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"]], "h": 150}, {"k": "angle", "from": 60, "parts": [[60, "60°", "g"], [60, "60°", "o"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"], ["t", 240, 174, "60°", "o", 22], ["t", 302, 130, "60°", "g", 22]]},
+    [{"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"]], "h": 150}, {"k": "angle", "from": 60, "parts": [[60, "60°", "g"], [60, "60°", "o"]]}],
+    [{"k": "own", "marks": [["path", "M100.6,194.2 L300.6,194.2 L200.6,21 Z", "o"], ["path", "M200.6,21 L400.6,21 L300.6,194.2 Z", "g"]], "h": 150}, {"k": "angle", "angles": [{"from": 60, "parts": [[60, "60°", "g"], [60, "60°", "o"]]}, {"from": 60, "parts": [[120, "120°", "b"]], "t": "a"}]}, {"k": "gk", "p": [["eq", "60 + 60 = 120, so a = {b:120°}", 34]]}]
    ]
   }
  },
@@ -502,6 +523,11 @@
     ["Trace one triangle. All 3 corners of an equilateral triangle are 60°.", {"k": "own", "marks": [["path", "M101.6,137.9 L251.6,137.9 L176.6,8 Z", "o"]]}],
     ["Trace the next triangle too. Both triangles have a corner at a. Write 60° in each.", {"k": "own", "marks": [["path", "M101.6,137.9 L251.6,137.9 L176.6,8 Z", "o"], ["path", "M176.6,8 L326.6,8 L251.6,137.9 Z", "g"], ["t", 176, 64, "60°", "o", 18], ["t", 240, 36, "60°", "g", 18]]}],
     ["So put the 2 corners together. Add them and write angle a.", [{"k": "own", "marks": [["path", "M101.6,137.9 L251.6,137.9 L176.6,8 Z", "o"], ["path", "M176.6,8 L326.6,8 L251.6,137.9 Z", "g"]], "h": 150}, {"k": "angle", "from": 240, "parts": [[60, "60°", "o"], [60, "60°", "g"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M101.6,137.9 L251.6,137.9 L176.6,8 Z", "o"], ["path", "M176.6,8 L326.6,8 L251.6,137.9 Z", "g"], ["t", 176, 64, "60°", "o", 18], ["t", 240, 36, "60°", "g", 18]]},
+    [{"k": "own", "marks": [["path", "M101.6,137.9 L251.6,137.9 L176.6,8 Z", "o"], ["path", "M176.6,8 L326.6,8 L251.6,137.9 Z", "g"]], "h": 150}, {"k": "angle", "from": 240, "parts": [[60, "60°", "o"], [60, "60°", "g"]]}],
+    [{"k": "own", "marks": [["path", "M101.6,137.9 L251.6,137.9 L176.6,8 Z", "o"], ["path", "M176.6,8 L326.6,8 L251.6,137.9 Z", "g"]], "h": 150}, {"k": "angle", "angles": [{"from": 240, "parts": [[60, "60°", "o"], [60, "60°", "g"]]}, {"from": 240, "parts": [[120, "120°", "b"]], "t": "a"}]}, {"k": "gk", "p": [["eq", "60 + 60 = 120, so a = {b:120°}", 34]]}]
    ]
   }
  },
@@ -533,7 +559,8 @@
     ["Write 6 cm on each outside side. Do not write on the dashed line.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}],
     ["So count the outside sides. Work out the total length. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}, {"k": "eq", "rows": ["? × 6 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["5", "30"]
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -563,7 +590,8 @@
     ["Find the long side. It is 2 squares long: 5 cm and 5 cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "bar", "rows": [{"lab": "long side", "parts": [[5, "5 cm", "o"], [5, "5 cm", "g"]], "top": "? cm"}]}]],
     ["So add the 4 outside sides. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "eq", "rows": ["? + 5 + ? + 5 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10", "30"]
  },
  "exit-1": {
   "goal": "We find: the lengths a and b.",

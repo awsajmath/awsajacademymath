@@ -141,7 +141,8 @@
     ["Draw 7,000 as 7 equal parts. How much is each part?", {"k": "bar", "rows": [{"top": "7,000", "n": [7, 1000, "?", "p"]}]}],
     ["So write the missing numbers.", {"k": "eq", "rows": ["50 = 5 × ?", "200 = ? × ?", "7,000 = 7 × ?"]}]
    ]
-  }
+  },
+  "fill": ["10", "2", "100", "1,000"]
  },
  "youdo-2": {
   "goal": "We find: which one is equal to 7 × 500.",
@@ -233,7 +234,8 @@
     ["7 × 300: 7 × 3 hundreds = 21 hundreds.", {"k": "pv", "cols": "Th H T O", "rows": [["21 hundreds", "??00"], ["card", "2,100"]]}],
     ["So compare each pair. Same: circle True. Different: circle False.", {"k": "tab", "head": ["Card", "We found", "True or False"], "rows": [["60 × 30 = 180", "18 hundreds", "?"], ["4,800 ÷ 60 = 80", "60 × 80 = 48 hundreds", "?"], ["7 × 300 = 2,100", "21 hundreds", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✗", "✓", "✓"]
  },
  "youdo-6": {
   "goal": "We find: the 2 missing numbers.",
@@ -296,7 +298,8 @@
     ["Then × 10. Each digit moves 1 place left. 4 ones become 4 tens.", [{"k": "own", "marks": [["t", 193, 70, "684", "b", 28], ["ring", 295, 37, 84, 66], ["t", 337, 70, "?", "b", 28]], "h": 130}, {"k": "pv", "cols": "Th H T O", "rows": ["684", "???0"], "move": [0, 1]}]],
     ["So move every digit. Write 684 × 10 in the last box.", [{"k": "own", "marks": [["t", 193, 70, "684", "b", 28], ["ring", 295, 37, 84, 66], ["t", 337, 70, "?", "b", 28]], "h": 130}, {"k": "eq", "rows": ["342 × 20 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6,840", "6,840"]
  },
  "ido-1": {
   "goal": "We find: 14 × 300 in 2 steps.",
@@ -328,7 +331,8 @@
     ["Then × 3. Draw 3 bars of 1,400.", [{"k": "own", "marks": [["t", 187, 70, "1,400", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "?", "n": [3, 1400, "1,400", "o"]}]}]],
     ["So add the 3 bars: first the thousands, then the hundreds. Write 1,400 × 3 in the last box.", [{"k": "own", "marks": [["t", 187, 70, "1,400", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "?", "n": [3, 1400, "1,400", "o"]}]}]]
    ]
-  }
+  },
+  "fill": ["4,200", "4,200"]
  },
  "ido-2": {
   "goal": "We find: 5,600 ÷ 80 in 2 steps.",
@@ -361,7 +365,8 @@
     ["Then ÷ 8. Cut a bar of 560 into 8 equal parts.", [{"k": "own", "marks": [["t", 229, 70, "560", "b", 28], ["ring", 331, 37, 84, 66], ["t", 373, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "560", "n": [8, 70, "?", "o"]}]}]],
     ["So use 56 ÷ 8 to find 1 part. 560 is 56 tens. Write the number.", [{"k": "own", "marks": [["t", 229, 70, "560", "b", 28], ["ring", 331, 37, 84, 66], ["t", 373, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "56 tens", "n": [8, 70, "?", "o"]}]}]]
    ]
-  }
+  },
+  "fill": ["70", "7 T", "7 T", "7 T", "7 T", "7 T", "7 T", "7 T", "7 T"]
  },
  "wedo-0": {
   "goal": "We find: 12 × 20 in 2 steps.",
@@ -393,7 +398,8 @@
     ["Then × 10. Each digit moves 1 place left. 4 ones become 4 tens.", [{"k": "own", "marks": [["t", 187, 70, "24", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["24", "??0"], "move": [0, 1]}]],
     ["So move every digit. Write 24 × 10 in the last box.", [{"k": "own", "marks": [["t", 187, 70, "24", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "eq", "rows": ["12 × 20 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["240", "240"]
  },
  "wedo-1": {
   "goal": "We find: 12 × 600 in 2 steps.",
@@ -426,7 +432,8 @@
     ["Then × 6. Draw 6 bars of 1,200.", [{"k": "own", "marks": [["t", 187, 70, "1,200", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "?", "n": [6, 1200, "1,200", "o"]}]}]],
     ["So use 12 × 6. 1,200 is 12 hundreds. Write 1,200 × 6 in the last box.", [{"k": "own", "marks": [["t", 187, 70, "1,200", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "? hundreds", "n": [6, 1200, "12 H", "o"]}]}]]
    ]
-  }
+  },
+  "fill": ["7,200", "72"]
  },
  "wedo-2": {
   "goal": "We find: 6,400 ÷ 200 in 2 steps.",
@@ -458,7 +465,8 @@
     ["Then ÷ 2. Cut a bar of 64 into 2 equal parts.", [{"k": "own", "marks": [["t", 229, 70, "64", "b", 28], ["ring", 331, 37, 84, 66], ["t", 373, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "64", "n": [2, 32, "?", "o"]}]}]],
     ["So find half of 64: half of 60 and half of 4. Write it in the last box.", [{"k": "own", "marks": [["t", 229, 70, "64", "b", 28], ["ring", 331, 37, 84, 66], ["t", 373, 70, "?", "b", 28]], "h": 130}, {"k": "bar", "rows": [{"top": "64", "parts": [[60, "60", "o"], [4, "4", "g"]]}]}]]
    ]
-  }
+  },
+  "fill": ["32"]
  },
  "wedo-3": {
   "goal": "We decide: who is right, Jassim or Badr?",
@@ -523,7 +531,8 @@
     ["Then × 10. Each digit moves 1 place left. 4 ones become 4 tens.", [{"k": "own", "marks": [["t", 187, 70, "14", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["14", "??0"], "move": [0, 1]}]],
     ["So move every digit. Write 14 × 10 in the last box.", [{"k": "own", "marks": [["t", 187, 70, "14", "b", 28], ["ring", 289, 37, 84, 66], ["t", 331, 70, "?", "b", 28]], "h": 130}, {"k": "eq", "rows": ["7 × 20 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["140", "140"]
  },
  "youdo-3": {
   "goal": "We find: 6,000 × 8 and 300 × 90.",
@@ -556,7 +565,8 @@
     ["Then × 10. Each digit moves 1 place left. 7 hundreds become 7 thousands.", [{"k": "own", "marks": [["t", 527, 121, "2,700", "b", 22], ["ring", 631, 88, 80, 64], ["t", 671, 121, "?", "b", 22]], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["2,700", "??,000"], "move": [0, 1]}]],
     ["So write 6,000 × 8 and 2,700 × 10 in the empty boxes.", {"k": "own", "marks": [["ring", 189, 88, 80, 64], ["t", 229, 121, "?", "b", 22], ["t", 527, 121, "2,700", "b", 22], ["ring", 631, 88, 80, 64], ["t", 671, 121, "?", "b", 22]]}]
    ]
-  }
+  },
+  "fill": ["48,000", "27,000"]
  },
  "youdo-7": {
   "goal": "We find: the answer card for each calculation.",
@@ -590,6 +600,13 @@
     ["Next, 3,200 ÷ 80. Do ÷ 10 first. Then ÷ 8.", [{"k": "own", "marks": [["ring", 1, 80, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["3,200 ÷ 80", "3,200 ÷ 10 = ?", "÷ 8"]], "first": true}]],
     ["3,200 ÷ 10 = 320. Now find the card for 320 ÷ 8.", [{"k": "own", "marks": [["ring", 1, 80, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["3,200 ÷ 80", "3,200 ÷ 10 = 320", "320 ÷ 8 = ?"]], "first": true}]],
     ["So do the last 2 the same way. Draw a line from each one to its answer.", [{"k": "own", "marks": [["ring", 1, 152, 190, 152]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["4 × 800", "4 × 8 = ?", "? × 100"], ["32,000 ÷ 40", "32,000 ÷ 10 = ?", "? ÷ 4"]], "first": true}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 1, 4, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["8 × 40", "8 × 4 = 32", "32 × 10 = ?"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 1, 80, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["3,200 ÷ 80", "3,200 ÷ 10 = 320", "320 ÷ 8 = ?"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 1, 156, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["4 × 800", "4 × 8 = 32", "32 × 100 = ?"]], "first": true}],
+    [{"k": "own", "marks": [["ring", 1, 232, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["32,000 ÷ 40", "32,000 ÷ 10 = 3,200", "3,200 ÷ 4 = ?"]], "first": true}],
+    {"k": "own", "marks": [["line", 188, 38, 246, 114, "b"], ["line", 188, 114, 246, 190, "b"], ["line", 188, 190, 246, 38, "b"], ["line", 188, 266, 246, 266, "b"]]}
    ]
   }
  },

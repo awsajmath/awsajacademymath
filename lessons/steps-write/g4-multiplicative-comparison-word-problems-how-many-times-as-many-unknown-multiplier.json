@@ -381,7 +381,8 @@
     ["Cut the jacket bar into parts as long as the shirt bar: parts of 8.", {"k": "bar", "rows": [{"lab": "shirt", "parts": [[8, "8", "o"]]}, {"lab": "jacket", "n": [7, 8, "8", "g"]}]}],
     ["So count the parts of 8. Circle the card with that many times.", {"k": "bar", "rows": [{"lab": "shirt", "parts": [[8, "8", "o"]]}, {"lab": "jacket", "n": [7, 8, "8", "g"], "under": [[0, 6, "? times 8"]]}]}]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "youdo-6": {
   "goal": "We decide: does Bilal have 24 times as many as Ali?",
@@ -412,7 +413,8 @@
     ["Times as many: cut the bar into copies of 8. How many copies?", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "8", "o"]]}, {"lab": "Bilal", "n": [4, 8, "8", "g"], "under": [[0, 3, "? times 8"]]}]}],
     ["So look at both pictures. Is 24 \"times as many\"? Circle True or False.", {"k": "bar", "rows": [{"lab": "Bilal", "parts": [[8, "8", "w"], [24, "24 more", "y"]]}, {"lab": "Bilal", "n": [4, 8, "8", "g"], "under": [[0, 3, "? times 8"]]}]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-7": {
   "goal": "We find: how many more pounds, and how many times as heavy.",

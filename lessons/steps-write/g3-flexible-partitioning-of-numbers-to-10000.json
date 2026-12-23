@@ -404,6 +404,12 @@
     ["Look at the angle. Put your finger on the dot. The 2 lines meet there.", {"k": "own", "marks": [["ring", 71, 119, 36, 36]]}],
     ["Fold a paper 2 times to make a square corner. This is a right-angle checker.", {"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"]], "crop": [-10, 0, 360, 180]}],
     ["So put the checker's corner on the dot. Turn it to fit one line. Does the other line fit too?", [{"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"], ["arrow", 244, 152, 104, 140, "o"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 250, 80, 70, 70, "y"], ["path", "M250 80H320V150H250Z", "n"], ["path", "M250 134H266V150", "k"]], "crop": [-10, 0, 360, 180]},
+    {"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"], ["path", "M89.0 136.6L199.8 72.6", "g"]], "crop": [-10, 0, 360, 180]},
+    {"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"], ["path", "M89.0 136.6L25.0 25.8", "g"]], "crop": [-10, 0, 360, 180]},
+    [{"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
    ]
   }
  }
