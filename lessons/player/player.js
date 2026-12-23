@@ -666,7 +666,7 @@
       if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
       const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
     }
-    root.querySelectorAll('img, svg, canvas, .sbox, .jbox, td, th').forEach(e => {
+    root.querySelectorAll('img, svg, canvas, aw-more, .sbox, .jbox, td, th').forEach(e => {
       if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
     return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
   }
@@ -3280,6 +3280,19 @@
   // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
   // an axis), grow the drawing's view box to take it in, so nothing is cut off (the picture shrinks a little instead).
   // Things clipped on purpose (clip-path, mask) are left alone. Runs on pictures that are on screen.
+  /* <aw-more>: a problem's other pictures (an answer line drawn as a picture: "Each interval is [ ]", an empty table), after
+     its first one in the same .pvis or .evis (render_html.py more_pics, 23 Dec: the slide showed only the first picture).
+     The picture waits in a <template> and shows in the element's own tree, so everything that reads the problem's picture
+     (Steps, tools, Same/Easier/Harder) still finds the first one only. The magic pen looks inside (magic.js slotsOf). */
+  if (window.customElements && !customElements.get('aw-more')) customElements.define('aw-more', class extends HTMLElement {
+    connectedCallback() {
+      if (this.shadowRoot) return;
+      const t = this.querySelector('template'); if (!t) { setTimeout(() => { if (this.isConnected) this.connectedCallback(); }, 0); return; }
+      const s = this.attachShadow({ mode: 'open' }), st = document.createElement('style');
+      st.textContent = ':host{display:block;margin-top:24px;text-align:center}:host(.side){display:inline-block;vertical-align:middle;margin:0 0 0 48px}svg{vertical-align:middle}';
+      s.append(st, document.importNode(t.content, true));
+    }
+  });
   function unclipSvgs(root) {
     root.querySelectorAll('svg').forEach(sv => {
       if (sv.dataset.unclip || sv.parentElement.closest('svg') || !sv.getBoundingClientRect().width) return;
@@ -3311,7 +3324,11 @@
       const cs = getComputedStyle(sv), mw = parseFloat(cs.maxWidth), mh = parseFloat(cs.maxHeight);
       const w = +sv.getAttribute('width'), h = +sv.getAttribute('height');
       if (!w || !h || !(mw > 0) || !(mh > 0) || sv.parentElement.closest('svg')) return;
-      const k = Math.min(mw / w, mh / h); sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
+      const more = [...sv.parentElement.children].filter(e => e.tagName === 'AW-MORE'), ms = more.map(e => e.shadowRoot && e.shadowRoot.querySelector('svg')).filter(Boolean);
+      const mW = ms.map(m => +m.getAttribute('width') || 0), mH = ms.map(m => +m.getAttribute('height') || 0), beside = more.length && more[0].classList.contains('side'), sum = a => a.reduce((x, y) => x + y, 0);
+      const k = Math.min(mw / (beside ? w + sum(mW) + 48 * ms.length : Math.max(w, ...mW)), mh / (beside ? Math.max(h, ...mH) : h + sum(mH) + 24 * ms.length));
+      ms.forEach((m, i) => { m.style.width = (mW[i] * k) + 'px'; m.style.height = (mH[i] * k) + 'px'; });
+      sv.style.width = (w * k) + 'px'; sv.style.height = (h * k) + 'px';
     });
   }
 

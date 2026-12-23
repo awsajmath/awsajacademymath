@@ -230,6 +230,10 @@ def grid_xy(html):
 def side(prompt_div, body):
     """the problem slide's prompt and body side by side when the body's picture is a coordinate grid, else None.
     body: render_html's pbody output (a .pvis picture, then an optional .frame with the answer lines)."""
+    more = "".join(re.findall(r"<aw-more\b.*?</aw-more>", body, re.S))   # an answer line drawn as a picture: under the question
+    if more:
+        body = re.sub(r"<aw-more\b.*?</aw-more>", "", body, flags=re.S)
+        more = f'<div class="gmore" style="zoom:1.6">{more.replace(" side", "")}</div>'
     m = re.search(r"<svg\b.*?</svg>", body, re.S)
     if not m:
         return None
@@ -239,7 +243,7 @@ def side(prompt_div, body):
     rest = re.sub(r'<div class="pvis">.*?</svg>\s*</div>', "", body, count=1, flags=re.S)
     if rest == body:                            # the picture is not in its own .pvis block: leave the slide as it is
         return None
-    return CSS + f'<div class="gside"><div class="gq">{prompt_div}{grid_xy(rest)}</div><div class="gfig">{g}</div></div>'
+    return CSS + f'<div class="gside"><div class="gq">{prompt_div}{more}{grid_xy(rest)}</div><div class="gfig">{g}</div></div>'
 
 
 def _div_end(h, i):

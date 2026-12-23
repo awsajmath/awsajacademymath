@@ -15094,9 +15094,9 @@
       s += `<rect x="${x}" y="${Y0}" width="${w}" height="${H}" fill="${o.ex ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>`;
       if (o.ex) s += txt(x + w / 2, Y0 + H / 2, `${fmt(p.v)} × ${n}`, { size: 20, w: 700, fill: INK });
       x += w; });
-    let Ht = Y0 + H + 16;
-    if (o.ask) { s += txt(X0, Y0 + H + 34, `Add the ${P.length} parts: ${fmt(A)} × ${n} = ?`, { size: 20, w: 700, anchor: 'start', fill: GOLD }); Ht += 36; }
-    return svg(W, Ht, s);
+    let Ht = Y0 + H + 16, Wt = W;
+    if (o.ask) { const T = `Add the ${P.length} parts: ${fmt(A)} × ${n} = ?`; s += txt(X0, Y0 + H + 34, T, { size: 20, w: 700, anchor: 'start', fill: GOLD }); Ht += 36; Wt = Math.max(W, X0 + T.length * 12 + 10); }
+    return svg(Wt, Ht, s);
   }
   // the column layout: A (red) over × n (blue) and a line, under a place value header. o.rows: the expanded method (one row per part,
   // its "part × n" at the right, then a line and the total row); else the short method (one answer row, small exchange boxes under it).

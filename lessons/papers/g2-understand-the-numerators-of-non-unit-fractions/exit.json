@@ -33,12 +33,13 @@
    },
    "answer": "5 sevenths",
    "answer_full": "5 sevenths",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 140\" width=\"320\" height=\"140\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"52.9\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"95.7\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"138.6\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"181.4\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"224.3\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"267.1\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "svg": "<svg data-pics=\"2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 140\" width=\"442\" height=\"140\"><svg x=\"0\" y=\"0\" width=\"320\" height=\"140\" viewBox=\"0 0 320 140\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"52.9\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"95.7\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"138.6\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"181.4\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"224.3\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"267.1\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg><svg x=\"368\" y=\"13\" width=\"74\" height=\"114\" data-write=\"1\" viewBox=\"0 0 74 114\"><line x1=\"8.0\" y1=\"56.0\" x2=\"66.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg></svg>",
    "teacher": {
     "introduce": "Write the fraction.",
     "ell": "Read the task aloud once.",
     "tier2": "No prompting."
-   }
+   },
+   "inline_answer": true
   },
   {
    "id": "G2_Understand_the_numerators_of_non_unit_fractions-exit-2",

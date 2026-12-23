@@ -167,7 +167,7 @@ L = dict(
              notes="THINK ALOUD: 'How many groups? 3. How many in each group? 4. Count them all: 12. There are 3 equal groups. There are 4 in each group. There are 12 altogether.'"),
     ],
     wedo=[
-        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"]),
+        dict(prompt="The groups look different. Circle equal or unequal.", svg=grp([2, 2, 2, 2, 2], r=13, color=GRN, styles=["dice", "line", "spread", "dice", "line"], S=90),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 2 in each group.",
              notes="ASK: 'Do they look the same? No. Count each group: 2, 2, 2, 2, 2.' SAY: 'The look does not matter. The number matters. Equal.'"),
         dict(prompt="Draw the missing group. Make the groups equal.", svg=grp([3, 3, 3, None], r=13, color=YEL),
@@ -198,7 +198,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Draw 3 equal groups of 2. Complete the sentences.", work=DRAW + STEM3, a="3 circles with 2 in each · 3 · 2 · 6"),
-        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"]),
+        dict(wide=True, prompt="One group is joined. One is spread out. Circle equal or unequal.", svg=grp([3, 3], r=15, color=GRN, styles=["line", "spread"], S=112),
              work=EQ_UNEQ + eq("{B} in each group"), a="Equal. There are 3 in each group."),
     ],
 )

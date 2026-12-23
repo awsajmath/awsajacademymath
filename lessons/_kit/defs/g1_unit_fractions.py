@@ -3,6 +3,7 @@ Sources: WRM Y2 Summer Block 1 (Fractions) Step 10 teaching slides, worksheet, a
 TA worksheet, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: shapes split into equal parts with
 1 part shaded, a tower of cubes, groups with 1 group circled, fraction cards and blank shapes to split, big and
 uncluttered for SPED / ELL Grade 1 students. Year build yb18 (24 Nov)."""
+import re
 import svg
 from defs._yb18 import (gd, N, attach, finish_warm, guide, vis, big, fr, frs, pick, wq, Wm, calc, nc, W, towers, labeled,
                         rect_parts, square_grid, circle_parts, tri4, tri_unequal, kite2, blank, frac_cards, cbar, plates, unit_slots, nl100, INK, SHADE, F)
@@ -54,6 +55,8 @@ def ring_plates(groups, kind="ball", per=1, s=36, ring=0):
     x = 4 + ring * (pw + 16)
     ell = (f'<ellipse cx="{x+pw/2}" cy="{4+ph/2}" rx="{pw/2+3}" ry="{ph/2+3}" fill="none" stroke="{INK}" '
            f'stroke-width="5" data-cell="0"/>')
+    # 4 units of room on every side, or the edge cuts the ring
+    pic = re.sub(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="-4 -4 {float(m[1]) + 8:g} {float(m[2]) + 8:g}"', pic, count=1)
     return pic.replace("</svg>", ell + "</svg>", 1)
 
 

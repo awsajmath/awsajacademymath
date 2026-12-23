@@ -83,5 +83,8 @@ def dscale(item, value, maxv=1000, major=100, minor=50, r=130, fs=30, s=150, lab
     d = dial2(value, maxv=maxv, major=major, minor=minor, r=r, fs=fs, label_every=label_every)
     w_, h_ = _wh(d)
     inner, _ = place(d, s + 20, 0)
-    b = inner + thing(item, s / 2 + 6, h_ * 0.62, s) if item else inner
+    if item == "apples":                          # "The apples": 3 of them
+        b = inner + "".join(thing("apple", s / 2 + 6 + dx * s, h_ * 0.62 + dy * s, s * 0.52) for dx, dy in ((0, -0.42), (-0.25, 0), (0.25, 0)))
+    else:
+        b = inner + thing(item, s / 2 + 6, h_ * 0.62, s) if item else inner
     return nc(svg._svg(round(w_ + s + 20), round(h_), b))

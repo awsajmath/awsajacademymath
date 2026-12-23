@@ -38,11 +38,13 @@ def _plate(cx, cy, n, R=62, name=None):
     return b
 
 
-def plates(a, b_, names=None, R=62, gap=50, write=False):
-    """2 plates side by side with a and b_ dates."""
+def plates(a, b_, names=None, R=62, gap=50, write=False, fruit="date"):
+    """2 plates side by side with a and b_ dates (or fruit="grape")."""
     W = 4 * R + gap + 16
     Hh = 2 * R + 16 + (40 if names else 0)
     body = _plate(8 + R, 8 + R, a, R, names and names[0]) + _plate(8 + 3 * R + gap, 8 + R, b_, R, names and names[1])
+    if fruit == "grape":                          # round and purple, so they are not dates
+        body = body.replace('rx="10" ry="15" fill="#7b3f12"', 'rx="12" ry="12" fill="#7d4bb0"')
     s = svg._svg(W, Hh, body)
     return s.replace('<svg ', '<svg data-write="1" ', 1) if write else s
 
@@ -134,7 +136,7 @@ L = dict(
     wedo=[
         dict(wide=True, prompt="Sara and Omar share 8 dates. Are the groups equal?", svg=msw(5, 3), work=EQ, a="5 and 3. not equal."),
         dict(prompt="Circle the shape with equal parts.", svg=row([dict(shape="rect", cut=(V, 0), fill="#fff0a8"), dict(shape="rect", cut=(V, 0.9), fill="#fff0a8")], size=150), a="A"),
-        dict(prompt="Ali and Noor share 6 grapes. Are the groups equal?", svg=plates(3, 3, names=("Ali", "Noor")), work=EQ, a="equal. 3 and 3 are the same number."),
+        dict(prompt="Ali and Noor share 6 grapes. Are the groups equal?", svg=plates(3, 3, names=("Ali", "Noor"), fruit="grape"), work=EQ, a="equal. 3 and 3 are the same number."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the shape with equal parts.", svg=row([dict(shape="circle", cut=(V, 0.5), fill="#cdeac0"), dict(shape="circle", cut=(V, 0), fill="#cdeac0")], size=150), a="B"),

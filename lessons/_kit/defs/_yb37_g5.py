@@ -55,7 +55,7 @@ def split_bar(d, shade, k, pick=0, w=540, h=72, fs=26, lab=None):
 
 def rect_pic(top, side, w=300, h=150, fs=26, fill="#d6ecd0", unit="m"):
     """a rectangle with its side lengths: top / side are (whole, n, d) tuples (whole may be None) or a plain string."""
-    x0, y0 = 120, 70
+    x0, y0 = 120, 70 + max(0, round((fs - 26) * 1.7))      # room for a big stacked fraction on top
     body = f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
 
     def lab(x, y, v):
