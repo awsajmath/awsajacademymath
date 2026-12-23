@@ -1116,7 +1116,7 @@
   "answer": "8,207 − 2,950 is about 5,000."
  },
  "youdo-2": {
-  "goal": "We find: the best estimate for 6,489 + 3,320.",
+  "goal": "We find: the estimate for 6,489 + 3,320, to the nearest 1,000.",
   "steps": [
    "6,489 rounds to 6,000.",
    "3,320 rounds to 3,000.",
@@ -1129,9 +1129,9 @@
    "6,000 + 3,000 = 9,000.",
    "Circle 9,000."
   ],
-  "answer": "The best estimate is b) 9,000.",
+  "answer": "The estimate is b) 9,000.",
   "pic": {
-   "fp": "v91zos",
+   "fp": "17ht4zy",
    "make": [
     [
      "Build 6,489. Count the hundreds: 4. 4 or less stays: 6 thousands.",

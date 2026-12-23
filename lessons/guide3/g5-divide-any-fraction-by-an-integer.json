@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Dana shares 3/5 of a cake equally with 4 children.",
+   "say": "Dana shares 3/5 of a cake equally between 4 children.",
    "ask": "What is 3/5 ÷ 4?",
    "look_for": {
     "right": "3/20",

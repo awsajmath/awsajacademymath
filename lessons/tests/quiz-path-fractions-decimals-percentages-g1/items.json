@@ -533,22 +533,22 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find half of 6.",
-       "form_prompt": "Find half of 6. 1/2 of 6 = ___",
+       "prompt": "Half of a number is 6. Find the number.",
+       "form_prompt": "Half of a number is 6. Find the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "12",
        "accept": [
-        "3"
+        "12"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Find half of 6.",
-       "read_aloud": "Find half of 6.",
+       "help": "Half of a number is 6. Find the number.",
+       "read_aloud": "Half of a number is 6. Find the number.",
        "model_boxes": false,
-       "answer_line": "1/2 of 6 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -562,11 +562,11 @@
         "url": "/lessons/g1-find-a-half/",
         "slug": "g1-find-a-half",
         "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

@@ -71,7 +71,7 @@ module.exports = {
       } else if ((m = /^Draw 1 counter for each ([a-z ]+)\.$/.exec(pr))) {
         n = blank('given');
         H.ok(H.lessonObjs(part(p.picture, 'given')).every((o) => H.OBJ[o.kind].one === m[1]) && drawn('drawn') === n, 'pk_draw: one counter for each thing drawn');
-        if (p.frame) { H.ok(p.frame === 'I need [] counters.', 'pk_draw: the frame asks how many counters'); ans = String(n); } else txt = n + ' counters';
+        if (p.frame) { H.ok(p.frame === 'I need [] counters.', 'pk_draw: the frame asks how many counters'); ans = String(n); } else txt = n + (n === 1 ? ' counter' : ' counters');
         score = [n];
       } else if ((m = /^Draw 1 more ([a-z ]+)\.$/.exec(pr))) {
         n = blank('given');
@@ -172,7 +172,7 @@ module.exports = {
       const a = +m[1], b = +m[3], key = p.meta.keyPicture;
       H.ok(m[2] === 'less than' ? a < b : m[2] === 'greater than' ? a > b : a === b, 'pk_towers: the sentence is true');
       H.ok(count(H, part(key, 'a')) === a && count(H, part(key, 'b')) === b && count(H, part(p.picture, 'a')) === 0 && count(H, part(p.picture, 'b')) === 0, 'pk_towers: empty places; the key draws the 2 towers');
-      H.ok(p.frame === a + ' ' + b, 'pk_towers: the numbers under the towers');
+      H.ok(!p.frame && [p.picture, key].every((pic) => (pic.match(/>(\d+)<\/text>/g) || []).map((x) => parseInt(x.slice(1), 10)).join(' ') === a + ' ' + b), 'pk_towers: the numbers under the towers');
       const c = (n) => n + (n === 1 ? ' cube' : ' cubes'), sign = { 'less than': '<', 'greater than': '>', 'equal to': '=' }[m[2]];
       return { answer: [], key: 'a tower of ' + c(a) + ' and a tower of ' + c(b) + ': ' + a + ' ' + sign + ' ' + b, score: [Math.max(a, b)] };
     },

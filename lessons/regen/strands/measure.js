@@ -320,7 +320,7 @@
         steps = [
           { text: 'Count on to the next riyal.', change: qr(v.a) + ' + ' + (100 - a) + ' dh = QR ' + (A + 1), say: 'Make the dirhams up to 100.' },
           { text: 'Count on to QR ' + v.pay + '.', change: 'QR ' + (A + 1) + ' + QR ' + (v.pay - A - 1) + ' = QR ' + v.pay, say: 'Now count on in riyals.' },
-          { text: 'Add the two jumps.', change: 'QR ' + (v.pay - A - 1) + ' and ' + (100 - a) + ' dh = ' + qr(res), say: 'The change is ' + qr(res) + '.' }];
+          { text: 'Add the two jumps.', change: 'QR ' + (v.pay - A - 1) + ' + ' + (100 - a) + ' dh = ' + qr(res), say: 'The change is ' + qr(res) + '.' }];
         M = [[qr((v.pay - A) * 100 + (100 - a)), 'counted the dirhams up to 100 but did not take the riyal they make'],
           [qr((v.pay - A) * 100 + a), 'took away the riyals only and copied the dirhams'], [qr((v.pay - A - 1) * 100 + a), 'copied the dirhams of the price']];
         void R; void rr;
@@ -408,11 +408,11 @@
     build: function (v) {
       var H = v.H, m = v.m, a12 = t12(H, m), a24 = t24(H, m), core = { picture: '', meta: { H: H, m: m } }, steps, M;
       if (v.dir === 'to24') {
-        steps = [{ text: 'Is it a.m. or p.m.?', change: per(H), say: H < 12 ? 'a.m. is before noon.' : 'p.m. is after noon.' },
+        steps = [{ text: 'Is it a.m. or p.m.?', change: per(H), say: H < 12 ? 'The times before noon are a.m.' : H === 12 ? 'The times from noon are p.m.' : 'The times after noon are p.m.' },
           H === 0 ? { text: '12 a.m. is midnight: write 00.', change: '12 → 00', say: 'The day starts at 00:00.' } :
           H === 12 ? { text: '12 p.m. is noon: keep 12.', change: '12 → 12', say: 'Noon is 12:00. Do not add 12.' } :
-          H > 12 ? { text: 'p.m.: add 12 to the hour.', change: h12(H) + ' + 12 = ' + H, say: 'After noon the hours keep counting.' } :
-          { text: 'a.m.: keep the hour. Write 2 digits.', change: h12(H) + ' → ' + two0(H), say: 'A 24-hour time has 4 digits.' },
+          H > 12 ? { text: 'It is p.m. Add 12 to the hour.', change: h12(H) + ' + 12 = ' + H, say: 'After noon the hours keep counting.' } :
+          { text: 'It is a.m. Keep the hour. Write 2 digits.', change: h12(H) + ' → ' + two0(H), say: 'A 24-hour time has 4 digits.' },
           { text: 'The minutes stay the same.', change: a24, say: a12 + ' is ' + a24 + '.' }];
         M = H === 0 ? [['12:' + two0(m), 'kept 12: midnight is 00'], ['24:' + two0(m), 'added 12 to midnight']] :
           H === 12 ? [['24:' + two0(m), 'added 12 to noon'], ['00:' + two0(m), 'wrote noon as 00']] :
@@ -425,7 +425,7 @@
         steps = [{ text: H < 12 ? 'The hour is less than 12: a.m.' : 'The hour is 12 or more: p.m.', change: per(H), say: H === 0 ? '00 is midnight, the start of the day.' : H === 12 ? '12 is noon.' : H < 12 ? 'Before noon.' : 'After noon.' },
           H === 0 ? { text: '00 is 12 a.m.', change: '00 → 12', say: 'Midnight is 12 a.m.' } :
           H > 12 ? { text: 'Subtract 12 from the hour.', change: H + ' − 12 = ' + (H - 12), say: 'Take away the 12 morning hours.' } :
-          { text: 'Keep the hour.', change: two0(H) + ' → ' + h12(H), say: 'Drop the 0 in front.' },
+          { text: 'Keep the hour.', change: two0(H) + ' → ' + h12(H), say: H < 10 ? 'Drop the 0 in front.' : 'The hour is the same.' },
           { text: 'The minutes stay the same.', change: a12, say: a24 + ' is ' + a12 + '.' }];
         M = [[t12((H + 12) % 24, m), 'wrote ' + (H < 12 ? 'p.m.' : 'a.m.') + ', not ' + per(H)]];
         if (H > 12 && H - 10 !== 12 && H - 10 > 0) M.push([h12(H - 10) + ':' + two0(m) + ' p.m.', 'subtracted 10, not 12']);
@@ -565,7 +565,7 @@
           steps.push({ text: 'The riyals are the same.', change: 'QR ' + v.a[0] + ' = QR ' + v.b[0], say: 'Now compare the dirhams.' });
           steps.push({ text: 'Compare the dirhams.', change: v.a[1] + ' dh ' + sym(v.a[1], v.b[1]) + ' ' + v.b[1] + ' dh', say: v.a[1] + ' and ' + v.b[1] + ': look at the tens.' });
         }
-        steps.push({ text: 'Write the sign.', change: sa + ' ' + ans + ' ' + sb, say: 'The mouth opens to the bigger amount.' });
+        steps.push({ text: 'Write the sign.', change: sa + ' ' + ans + ' ' + sb, say: ans === '=' ? 'The two amounts are equal.' : 'The mouth opens to the bigger amount.' });
         mistake = v.a[0] !== v.b[0] ? 'Compared the dirhams, not the riyals first.' : 'Compared the digits, not the values (' + Math.min(v.a[1], v.b[1]) + ' dh is less).';
         return { prompt: prompt, frame: frame, picture: '', ans: [ans], steps: steps, mistake: mistake, meta: { max: Math.max(v.A, v.B) } };
       }
@@ -574,15 +574,15 @@
       if (v.L === v.R) {
         steps = [{ text: 'The units are the same.', change: U[v.L][1] + ' and ' + U[v.R][1], say: 'Compare the numbers.' },
           { text: 'Compare the numbers.', change: v.a + ' ' + ans + ' ' + v.b, say: v.a + (ans === '=' ? ' is equal to ' : ans === '<' ? ' is less than ' : ' is greater than ') + v.b + '.' },
-          { text: 'Write the sign.', change: left + ' ' + ans + ' ' + right, say: 'The mouth opens to the bigger amount.' }];
-        mistake = 'Turned the sign the wrong way.';
+          { text: 'Write the sign.', change: left + ' ' + ans + ' ' + right, say: ans === '=' ? 'The two amounts are equal.' : 'The mouth opens to the bigger amount.' }];
+        mistake = ans === '=' ? '< or > = the amounts are the same, so the sign is =.' : sym(v.b, v.a) + ' = turned the sign the wrong way.';
       } else {
         var bigLeft = v.big === v.L, bn = bigLeft ? v.a : v.b, cv = bn * v.f;
         var fact = amt(1, v.big) + ' = ' + fmt(v.f) + ' ' + U[v.sm][1];
         steps = [{ text: 'Use the fact.', change: fact, say: 'Make the units the same.' },
           { text: 'Change ' + amt(bn, v.big) + ' to ' + word(v.sm) + '.', change: bn + ' × ' + fmt(v.f) + ' = ' + fmt(cv), say: amt(bn, v.big) + ' = ' + fmt(cv) + ' ' + U[v.sm][1] + '.' },
           { text: 'Compare.', change: (bigLeft ? fmt(cv) + ' ' + U[v.sm][1] + ' ' + ans + ' ' + amt(v.b, v.R) : amt(v.a, v.L) + ' ' + ans + ' ' + fmt(cv) + ' ' + U[v.sm][1]), say: 'Now the units are the same.' },
-          { text: 'Write the sign.', change: left + ' ' + ans + ' ' + right, say: 'The mouth opens to the bigger amount.' }];
+          { text: 'Write the sign.', change: left + ' ' + ans + ' ' + right, say: ans === '=' ? 'The two amounts are equal.' : 'The mouth opens to the bigger amount.' }];
         mistake = sym(v.a, v.b) !== ans ? 'Compared ' + v.a + ' and ' + v.b + ', not the amounts (' + fact + ').' : 'Forgot to change the units first (' + fact + ').';
       }
       return { prompt: prompt, frame: frame, picture: '', ans: [ans], steps: steps, mistake: mistake, meta: { max: Math.max(v.A, v.B) } };

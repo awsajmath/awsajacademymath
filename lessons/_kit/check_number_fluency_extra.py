@@ -40,6 +40,11 @@ def check_fdp(t, a):
     Q = r'(\d+/\d+|\d+(?:\.\d+)?)'
     m = re.fullmatch(Q + r' □ ' + Q, t)
     if m: x, y = qv(m[1]), qv(m[2]); return a == ('<' if x < y else '>' if x > y else '=')
+    m = re.fullmatch(FR + r' ([+−]) ' + FR + r' = □/(\d+)', t)
+    if m:   # same denominator, the student writes the top number
+        return m[2] == m[5] == m[6] and int(a) == (int(m[1]) + int(m[4]) if m[3] == '+' else int(m[1]) - int(m[4]))
+    m = re.fullmatch(r'Decimal: ' + FR + r' = □', t)
+    if m: return dec_ok(a) and qv(m[1] + '/' + m[2]) == qv(a)
     m = re.fullmatch(FR + r' ([+−]) ' + FR + r' = □', t)
     if m:   # same denominator: the answer keeps it
         if m[2] != m[5]: return False

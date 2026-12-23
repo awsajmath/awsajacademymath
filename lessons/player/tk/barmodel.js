@@ -52,6 +52,8 @@
   // a bar's label is a name ("Huda", "Bar A"), not its number ("13"): only a name is written on the left (design review 12 Dec)
   const isName = l => { l = String(l == null ? '' : l).trim(); return !!l && !/^[\d.,\s]+$/.test(l); };
   const txt = (s, v) => typeof v === 'number' ? fmtU(v, s.unit) : String(v == null ? '' : v);
+  // the number of parts is a count: "2 shares", never "QR 2 shares"
+  const txtOf = (s, x, v = x.v) => txt(x.k === 'g' ? { unit: '' } : s, v);
   const len = v => { const n = num(v); if (fin(n)) return n; const m = String(v || '').match(/(\d+(?:\.\d+)?)\s*kg(?:\s+(\d+)\s*g)?|(\d+(?:\.\d+)?)\s*g\b/); return m ? (m[1] ? +m[1] * 1000 + (+m[2] || 0) : +m[3]) : NaN; };
 
   // the drawing: rects for every part, by key, in drawing units
@@ -139,8 +141,10 @@
   const CONV = [['g', 'kg', 1000, /\bkg\b/i, /\d\s*g\b/], ['mL', 'L', 1000, /\d\s*l\b|lit(?:er|re)s?\b/i, /\bml\b/i], ['m', 'km', 1000, /\bkm\b/i, /\bm\b/], ['cm', 'm', 100, /(?:\d|\b)\s*m\b/, /cm\b/], ['mm', 'cm', 10, /cm\b/, /mm\b/], ['dh', 'QR', 100, /\bQR|riyals?\b/i, /dh\b|dirhams?\b/i], ['inches', 'feet', 12, /\b(ft|feet|foot)\b/i, /\binch(?:es)?\b/i], ['minutes', 'hours', 60, /\bhours?\b|\d\s*h(?![a-z])/i, /\bmin(?:ute)?s?(?![a-z])/i], ['seconds', 'minutes', 60, /\bminutes?\b/i, /\bseconds?\b/i], ['hours', 'day', 24, /\bdays?\b/i, /\bhours?\b/i]];
   // a value the set-up starts from that the problem does not write: how the problem gives it ("15 + 68 = 83", "2 m = 200 cm"); null = no way found
   function howOf(v, text) {
-    const q = text.replace(/Add or subtract|I (?:Do|need).*$/gi, ' '), ns = numsOf(q).filter((n, i, a) => a.indexOf(n) === i && n > 0), F = n => fmtU(n, '');
+    const q0 = text.replace(/Add or subtract|I (?:Do|need).*$/gi, ' '), q = q0.replace(/\d+(?:\.\d+)?\s*%/g, ' '), pcs = [...q0.matchAll(/(\d+(?:\.\d+)?)\s*%/g)].map(m => +m[1]), ns = numsOf(q).filter((n, i, a) => a.indexOf(n) === i && n > 0), F = n => fmtU(n, '');
     for (const [s, b, k, rb, rs] of CONV) if (rb.test(q) && rs.test(q)) for (const n of ns.concat(1)) if (near(n * k, v) && !near(n, v) && (n !== 1 || ns.includes(1) || v === k)) return `${b === 'QR' ? 'QR ' + F(n) : F(n) + ' ' + b} = ${F(v)} ${s}`;
+    // a percent is not an amount: 50% of 20 = 10, never 50 − 40 = 10
+    for (const c of pcs) for (const n of ns) if (c < 100 && near(n * c / 100, v)) return `${c}% of ${F(n)} = ${F(v)}`;
     const whole = numsOf(q.split('?')[0]).filter(n => n > 0); if (whole.length > 2 && near(sum(whole), v)) return `${whole.map(F).join(' + ')} = ${F(v)}`;
     const mx = /(\d+)\s*(km|kg|m|L|l)\s*(\d+)\s*(m|g|cm|mL|ml)\b/g; for (let m; (m = mx.exec(q));) { const k = m[2] === 'm' ? 100 : 1000; if (near(+m[1] * k + +m[3], v)) return `${m[0]} = ${F(v)} ${m[4]}`; }
     for (let i = 0; i < ns.length; i++) for (let j = 0; j < ns.length; j++) { if (i === j) continue; const [a, b] = [ns[i], ns[j]];
@@ -246,11 +250,12 @@
   /* a set-up can say, in the problem's own words, what the bar works out: fits: "3 packs of 16 cards. How many cards?".
      It is for a problem whose words the tool can not read (a picture's numbers, a first step). The bar works that sentence,
      its answer is the set-up's answer (gets: 60 when the
-     bar goes on past the "?", as in 20% of 300), and then: "Take away 9." says what comes next, on the last step. */
+     bar goes on past the "?", as in 20% of 300), pct: [50, -5] when a percent is made of two easy ones (45%), and then: "Take away 9." says what comes next, on the last step. */
   function demo(ctx, P) {
     if (!ctx.start || !window.AwsajBarShow) return null;
     const c0 = ctx.loaded || {}, own = c0.raw && c0.raw.fits ? c0.raw : c0.fits ? c0 : null;
     if (!own) return plans(ctx, P);
+    if (own.pct) { const T = num(own.total), F = v => fmtU(v, own.unit === 'QR' ? 'QR' : ''); return window.AwsajBarShow.percents({ text: String(own.fits), grade: P.grade }, T, own.pct[0], own.pct[1], F, F); }
     const A = num(own.gets != null ? own.gets : own.answer), r = plans(Object.assign(Object.create(ctx), { loaded: Object.assign({}, own, { raw: undefined }) }), Object.assign({}, P, { text: String(own.fits), ex: null, exA: null, ans: fin(A) ? [A] : [], gives: numsOf(own.fits) }));
     if (r && own.then) { const e = r.steps[r.steps.length - 1]; e.say = e.say.replace('<!--end-->', `<br><b>${W1.esc ? W1.esc(own.then) : String(own.then).replace(/[&<>]/g, '')}</b><!--end-->`); }
     return r;
@@ -576,12 +581,12 @@
     hidden(ctx, k) { if (/^e\d+$/.test(k)) k = 'e'; const x = item(ctx.s, k); return !!x && (x.q || ctx.s.hid[k]) && !ctx.shown(k); },
     read(ctx) {
       const s = ctx.s, it = solve(s), firstQ = (it.find(x => x.q) || {}).k;
-      return it.map(x => ({ k: x.k, label: x.label.length > 14 ? x.label.slice(0, 13) + '…' : x.label, val: txt(s, x.v), html: TK.util.fracText(txt(s, x.v)), big: x.k === firstQ, small: it.length > 4 && x.k !== firstQ && x.k !== 'w' }));
+      return it.map(x => ({ k: x.k, label: x.label.length > 14 ? x.label.slice(0, 13) + '…' : x.label, val: txtOf(s, x), html: TK.util.fracText(txtOf(s, x)), big: x.k === firstQ, small: it.length > 4 && x.k !== firstQ && x.k !== 'w' }));
     },
     // what the model shows (tools_touch_test): every value not hidden, the bars' names, the parts' labels
     shows(ctx) {
       const s = ctx.s, out = [];
-      solve(s).forEach(x => { if (!this.hidden(ctx, x.k)) out.push(txt(s, x.v)); if (s.mode === 'compare' && x.k[0] === 'b') out.push(x.label); });
+      solve(s).forEach(x => { if (!this.hidden(ctx, x.k)) out.push(txtOf(s, x)); if (s.mode === 'compare' && x.k[0] === 'b') out.push(x.label); });
       if (Array.isArray(s.m.labels)) s.m.labels.forEach(l => { if (l != null) out.push(String(l)); });
       return out;
     },
@@ -609,7 +614,7 @@
       const keep = () => { ctx.sel = { k }; }, low = k === 'g' ? 1 : 0, hi = k === 'g' ? 60 : 1e7;
       const pi = /^p\d+$/.test(k) ? +k.slice(1) : -1, en = pi >= 0 && fin(n);
       return [
-        !hid && fin(n) ? { t: 'step', k: 'val', label: lab, val: n, html: TK.util.fracText(txt(s, x.v)), min: low, max: hi,
+        !hid && fin(n) ? { t: 'step', k: 'val', label: lab, val: n, html: TK.util.fracText(txtOf(s, x)), min: low, max: hi,
           inc: () => { keep(); this.resize(s, k, Math.round((n + 1) * 1000) / 1000); }, dec: () => { keep(); if (n - 1 < low) return false; this.resize(s, k, Math.round((n - 1) * 1000) / 1000); } } : null,
         !x ? null : hid ? { t: 'btn', k: 'show', label: `Show ${lab}`, ic: 'eye', pri: true, run: () => { keep(); s.rev[k] = true; } }
           : { t: 'btn', k: 'hide', label: 'Hide (?)', ic: 'eyeoff', run: () => { keep(); s.hid[k] = true; s.rev[k] = false; s.all = false; } },
@@ -731,7 +736,7 @@
         const by = L.extra.by, bq = by + 20, ty = by + 64;
         g += `<path class="bm-br" d="M${X} ${by} v12 Q${X} ${bq} ${X + 10} ${bq} H${X + BW / 2 - 12} Q${X + BW / 2} ${bq} ${X + BW / 2} ${by + 32} Q${X + BW / 2} ${bq} ${X + BW / 2 + 12} ${bq} H${X + BW - 10} Q${X + BW} ${bq} ${X + BW} ${by + 12} v-12"/>`;
         const hid = this.hidden(ctx, 'g'), n = num(gi.v), wd = s.mode === 'share' ? (n === 1 ? 'share' : 'shares') : (n === 1 ? 'group' : 'groups');
-        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="${ty - 22}" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, ty, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, ty, txt(s, gi.v), 32 * tz, s.dmA === 'g' ? 'atxt' : 'bm-lab')) +
+        g += `<g data-p="g">` + (hid ? `<rect class="qbox" x="${W / 2 - 140}" y="${ty - 22}" width="80" height="44" rx="10"/>` + W1.textSVG(W / 2 - 100, ty, '?', 32 * tz, 'qtxt') : W1.textSVG(W / 2 - 100, ty, txtOf(s, gi), 32 * tz, s.dmA === 'g' ? 'atxt' : 'bm-lab')) +
           `<text x="${W / 2 - 50 + 8 * (tz - 1)}" y="${ty + 1}" font-size="${30 * tz}" dominant-baseline="middle" class="t-muted" pointer-events="none">${wd}</text></g>`;
       }
       g += grips;      // the resize handles on top (the compare gap starts where a bar ends)
@@ -777,7 +782,7 @@
         if (!g) return; e.stopPropagation(); const dx = TK.util.svgPt(ctx.svg(), e)[0] - g.p0;
         const n = Math.max(1, Math.round((g.r[2] + dx) / g.per)); if (n === g.cur) return;
         if (!g.moved) { TK.closePops(); ctx.save(); g.moved = true; }
-        g.cur = n; this.resize(ctx.s, g.k, n); ctx.draw(); ctx.toast(`${item(ctx.s, g.k).label}: ${txt(ctx.s, n)}`);
+        g.cur = n; this.resize(ctx.s, g.k, n); ctx.draw(); ctx.toast(`${item(ctx.s, g.k).label}: ${txtOf(ctx.s, item(ctx.s, g.k), n)}`);
       }, true);
       const end = e => { if (!g) return; e.stopPropagation(); const G0 = g; g = null; if (!G0.moved && e.type === 'pointerup') { const el = v.box.querySelector(`[data-p="${G0.k}"]`); if (el) this.tap(ctx, el, TK.util.pt(e)); } else ctx.draw(); };
       v.box.addEventListener('pointerup', end, true); v.box.addEventListener('pointercancel', end, true);

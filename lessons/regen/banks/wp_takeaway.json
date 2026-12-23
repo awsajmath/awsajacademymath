@@ -67,7 +67,7 @@
     {"id": "g4-ta-h1", "grade": "G4", "band": 2, "unknown": "start", "text": "A shop has some cups. It sells {b} cups. {r} cups are left. How many cups does the shop start with?", "unit": "cups", "nums": {"a": [4100, 9500], "b": [1260, 3900]}, "rule": "regroup"},
     {"id": "g4-ta-h2", "grade": "G4", "band": 2, "unknown": "start", "text": "{A} has some riyals. {A} spends {b} riyals. {A} has {r} riyals left. How many riyals does {A} start with?", "unit": "riyals", "nums": {"a": [4100, 9500], "b": [1260, 3900]}, "rule": "regroup"},
 
-    {"id": "g5-ta-e1", "grade": "G5", "band": 0, "unknown": "result", "text": "A city has {a} trees. Workers cut {b} trees. How many trees are left?", "unit": "trees", "nums": {"a": [35000, 99999], "b": [11000, 32000]}, "rule": "noregroup"},
+    {"id": "g5-ta-e1", "grade": "G5", "band": 0, "unknown": "result", "text": "A city has {a} trees. Workers cut down {b} trees. How many trees are left?", "unit": "trees", "nums": {"a": [35000, 99999], "b": [11000, 32000]}, "rule": "noregroup"},
     {"id": "g5-ta-e2", "grade": "G5", "band": 0, "unknown": "result", "text": "A port has {a} boxes. A ship takes {b} boxes. How many boxes are left?", "unit": "boxes", "nums": {"a": [35000, 99999], "b": [11000, 32000]}, "rule": "noregroup"},
     {"id": "g5-ta-e3", "grade": "G5", "band": 0, "unknown": "result", "text": "A school has {a} riyals. It spends {b} riyals. How many riyals are left?", "unit": "riyals", "nums": {"a": [35000, 99999], "b": [11000, 32000]}, "rule": "noregroup"},
     {"id": "g5-ta-e4", "grade": "G5", "band": 0, "unknown": "result", "text": "A farm grows {a} kg of tomatoes. It sells {b} kg. How many kg are left?", "unit": "kg", "nums": {"a": [35000, 99999], "b": [11000, 32000]}, "rule": "noregroup"},
@@ -105,7 +105,7 @@
     {"id": "g5-ta-g6d-2", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "result", "text": "A tank has {a} liters of water. The garden uses {b} liters. How many liters are left?", "unit": "liters", "nums": {"a": [25.15, 89.95], "b": [5.25, 19.85]}, "dec": 2, "rule": "regroup"},
     {"id": "g5-ta-g6d-3", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "result", "text": "{A} has {a} meters of ribbon. {A} cuts off {b} meters. How many meters are left?", "unit": "meters", "nums": {"a": [25.15, 89.95], "b": [5.25, 19.85]}, "dec": 2, "rule": "regroup"},
     {"id": "g5-ta-g6d-4", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "change", "text": "{A} has {a} riyals. {A} buys a book. Now {A} has {r} riyals. How many riyals does the book cost?", "unit": "riyals", "nums": {"a": [25.15, 89.95], "b": [5.25, 19.85]}, "dec": 2, "vocab": "Costs: find the part that goes."},
-    {"id": "g5-ta-g6d-5", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "change", "text": "A jug holds {a} liters of juice. The family drinks some. {r} liters are left. How many liters does the family drink?", "unit": "liters", "nums": {"a": [25.15, 89.95], "b": [5.25, 19.85]}, "dec": 2},
+    {"id": "g5-ta-g6d-5", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "change", "text": "A tank holds {a} liters of water. The school uses some. {r} liters are left. How many liters does the school use?", "unit": "liters", "nums": {"a": [25.15, 89.95], "b": [5.25, 19.85]}, "dec": 2},
     {"id": "g5-ta-g6d-6", "grade": "G5", "edge": "g6d", "band": 0, "unknown": "start", "text": "{A} has some riyals. {A} spends {b} riyals at Katara. Now {A} has {r} riyals. How many riyals does {A} start with?", "unit": "riyals", "nums": {"a": [25.15, 89.95], "b": [5.25, 19.85]}, "dec": 2, "rule": "regroup"}
   ]
 }

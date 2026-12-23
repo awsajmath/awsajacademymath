@@ -42,7 +42,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Measure the angle.", svg=P(70), work=fr("The angle is {B}°."), a="70°",
              notes="One arm sits on the 0 on the right. Count up that scale: 10, 20 ... 70. Acute, so 70 (not 110)."),
-        dict(wide=True, prompt="Measure the angle. Which 0 is on the arm?", svg=P(125, "left"), work=fr("The angle is {B}°."), a="125°",
+        dict(wide=True, prompt="Measure the angle. Which 0 is on the arm?", svg=P(125, "left"), work=fr("The angle is {B}°."), a="The 0 on the left is on the arm. The angle is 125°.",
              notes="Now the arm sits on the 0 on the left. Count up from that 0: 120, then 5 small marks. Obtuse, so 125."),
         dict(wide=True, prompt="Amna says: “The angle is 30°.” Is Amna right? Explain.", svg=P(150),
              work=yes_no() + fr("The angle is {B}°.") + fr("I know because ___."), a="No. It is obtuse (wide), so it is 150°. Amna read the other scale.",

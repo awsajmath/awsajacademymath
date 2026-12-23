@@ -18,6 +18,15 @@ WARM4 = [
     Wm(fr("QR&nbsp;5.00 − QR&nbsp;1.75 = QR&nbsp;{B}"), "QR 3.25", "QR 5.00 − QR 1.75 = ___", "Money", "last term"),
 ]
 
+def _less(n, v, total):
+    """n parts, the last one crossed out; the red ? bracket is under the parts that are left."""
+    s = bar_more(n, v, total=total, sub=True)
+    a, b = 6 + 86 * n, 6 + 86 * (n - 1) - 4                          # the bracket's old and new right end
+    assert s.count(f"L{a},140 L{a},130") == 1
+    s = s.replace(f"L{a},140 L{a},130", f"L{b},140 L{b},130")
+    return s.replace(f'x="{(6 + a) / 2:.1f}" y="173.0"', f'x="{(6 + b) / 2:.1f}" y="173.0"')
+
+
 L = dict(
     id="G5_Reason_from_known_facts", warm_h=30, check_h=46,
     tools=["multchart", "barmodel", "pvchart", "numberline"],
@@ -46,7 +55,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Use 6 × 8 = 48.", work=KN("6 × 8 = 48") + frs("480 ÷ 8 = {B}", "480 ÷ 6 = {B}", "60 × 8 = {B}"), a="60; 80; 480"),
-        dict(prompt="Use 64 × 5 = 320. Work out 64 × 4.", svg=bar_more(5, 64, total="320", sub=True),
+        dict(prompt="Use 64 × 5 = 320. Work out 64 × 4.", svg=_less(5, 64, "320"),
              work=frs("64 × 4 = 320 − {B}", "64 × 4 = {B}"), a="64; 256"),
         dict(wide=True, prompt="Circle True or False.", work=tf_rows("5,999 − 1,999 = 6,000 − 2,000", "6,000 − 1,999 = 4,000"),
              a="True: both numbers are 1 less. False: 6,000 − 1,999 = 4,001."),

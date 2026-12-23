@@ -460,7 +460,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const out = [], used = new Set();
     for (let i = 0; out.length < n && i < n * 40; i++) {
       const P_ = pools[out.length % pools.length], f = P_.f[Math.floor(Math.random() * P_.f.length)];
-      const key = f.t + '|' + f.a + '|' + (f.d || '') + (f.p ? f.p.length : '');
+      const key = f.t + '|' + f.a + '|' + (f.d || '') + (f.p || '');   // the whole picture: 1 red and 4 yellow is not 2 red and 3 yellow
       const last = out[out.length - 1];
       if (used.has(key) && used.size < pools.reduce((s, x) => s + x.f.length, 0) && i < n * 30) continue;
       if (last && last.a === f.a && i < n * 30 && P_.f.length > 2) continue;
@@ -532,9 +532,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     else if (f.p) core = '<span class="pic">' + f.p + '</span>';
     else if (f.d) core = dotsHTML(f.d);
     else if (f.t.indexOf('□') >= 0) return frT(esc(f.t)).split('□').join(boxHTML(f.a, show));
-    else core = esc(f.t);
+    else core = frT(esc(f.t));
     if (f.p || f.d) core = '<span style="font-size:.5em;vertical-align:middle;margin-right:.3em">How many?</span>' + core;
-    return core + (show ? ' = <span style="color:#0D47A1">' + esc(f.a) + '</span>' : '');
+    return core + (show ? ' = <span style="color:#0D47A1">' + frT(esc(f.a)) + '</span>' : '');
   }
   const plain = f => f.t.indexOf('□') >= 0 ? f.t.replace('□', f.a) : (f.d || f.p ? 'How many? ' + f.a : (f.f && f.x ? f.x[0] + ' ÷ ' + f.x[1] : f.t) + ' = ' + f.a);
 
@@ -1358,7 +1358,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function finish() {
     G.end = true; cancelAnimationFrame(G.raf); SND.done();
     // idea 4: Class echo at the end of a class round: the strategy, one fact (a missed one first) and its partner fact
-    if (G.who === 'class' && SET.echoEnd) { const st = G.st, ok = x => sayOf(x).replace(/<[^>]+>/g, '').split(' ').length <= 7, miss = G.list.find((x, i) => (G.marks[i] === 'w' || G.marks[i] === 't') && ok(x)),
+    if (G.who === 'class' && SET.echoEnd) { const st = G.st, ok = x => sayOf(x).replace(/<[^>]+>/g, '').split(' ').length <= 10, miss = G.list.find((x, i) => (G.marks[i] === 'w' || G.marks[i] === 't') && ok(x)),
         f = miss || (st && (G.list.find(x => stratOf(x) === st.k && x !== st.f && ok(x)) || st.f)) || G.list.find(ok) || G.list[0];
       G.echo = { k: 0, why: miss ? 'a fact we missed' : 'say it back', lines: [st && esc(ST[st.k].echo), sayOf(f), partner(f)].filter(Boolean) }; }
     endView();
@@ -1566,37 +1566,73 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function support(f) {
     const ans = num(f.a), p = opOf(f), say = echoOf(f);
     let pic = '', cap = '', strat = '';
-    if (f.g && f.g.k === 'clock') return { pic: '', cap: '', strat: f.g.m === 0 ? 'The long hand is on 12: o’clock. The short hand shows the hour.' : f.g.m === 30 ? 'The long hand is on 6: half past. The short hand is just past the hour.' : 'Short hand: the hour it has passed. Long hand: count the minutes by 5s from 12.', say };
+    if (f.g && f.g.k === 'clock') return { pic: '', cap: '', strat: f.g.m === 0 ? 'The short hand is on ' + f.g.h + '. The long hand is on 12: ' + f.a + '.' : f.g.m === 30 ? 'The short hand is halfway from ' + f.g.h + ' to ' + (f.g.h % 12 + 1) + '. The long hand is on 6: ' + f.a + '.' : 'The short hand is past ' + f.g.h + '. The long hand shows ' + f.g.m + (f.g.m === 1 ? ' minute' : ' minutes') + ': ' + f.a + '.', say };
     if (f.g && f.g.k === 'frac') return { pic: '', cap: '', strat: 'Count all the equal parts: ' + f.g.d + '. That is the bottom number. Count the shaded parts: ' + f.g.n + '. That is the top number.', say };
-    if (f.g && f.g.k === 'money') { const v = f.g.v.slice().sort((a, b) => b - a); return { pic: '', cap: '', strat: 'Start with the biggest note: ' + v.map((n, i) => v.slice(0, i + 1).reduce((s, x) => s + x, 0)).join(', ') + '.', say }; }
+    if (f.g && f.g.k === 'money') { const m = moneyRun(f), n = m.run.length; return { pic: '', cap: '', strat: n > 1 ? 'Start with the biggest ' + (m.coins ? 'coin' : 'note') + '. Count on: ' + m.run.map(x => m.coins || !(f.g.c || []).length ? cs(x) : (x / 100).toFixed(2)).join(', ') + '.' : '', say }; }   // notes and coins (22 Dec: the coins were left out)
     if (p && /^\d+$/.test(String(f.a).replace(/,/g, ''))) {
       const { a, o, b } = p;
       if (o === '×' && a <= 12 && b <= 12) { pic = arrayPic(a, b); cap = a + (a === 1 ? ' row' : ' rows') + ' of ' + b;
-        strat = b === 2 || a === 2 ? 'Double ' + (a === 2 ? b : a) + '.' : b === 10 || a === 10 ? (a === 10 ? b : a) + ' tens is ' + ans + '.' : b === 9 ? a + ' × 10 = ' + a * 10 + '. Take away one ' + a + ': ' + ans + '.' : a === 9 ? b + ' × 10 = ' + b * 10 + '. Take away one ' + b + ': ' + ans + '.' : b === 5 || a === 5 ? 'Count in 5s: ' + (a === 5 ? b : a) + ' fives.' : b > 2 && b % 2 === 0 && a * (b / 2) <= 72 ? 'Double ' + a + ' × ' + b / 2 + '. ' + a * b / 2 + ' + ' + a * b / 2 + ' = ' + ans + '.' : ''; }
-      else if (o === '÷' && b >= 1 && b <= 12 && ans <= 12 && ans * b === a) { pic = arrayPic(ans, b); cap = ans + (ans === 1 ? ' row' : ' rows') + ' of ' + b; strat = 'Think: ' + b + ' times what is ' + a + '? ' + b + ' × ' + ans + ' = ' + a + '.'; }
+        strat = !a || !b ? 'Groups of 0, or no groups: 0.' : b === 2 || a === 2 ? 'Double ' + (a === 2 ? b : a) + ' is ' + ans + '.' : b === 10 || a === 10 ? tens(a === 10 ? b : a) + ' is ' + ans + '.' : b === 9 ? a + ' × 10 = ' + a * 10 + '. Take away one ' + a + ': ' + ans + '.' : a === 9 ? b + ' × 10 = ' + b * 10 + '. Take away one ' + b + ': ' + ans + '.' : b === 5 || a === 5 ? 'Count in 5s: ' + (a === 5 ? b : a) + ((a === 5 ? b : a) === 1 ? ' five is ' : ' fives is ') + ans + '.' : b > 2 && b % 2 === 0 && a * (b / 2) <= 72 ? 'Double ' + a + ' × ' + b / 2 + '. ' + a * b / 2 + ' + ' + a * b / 2 + ' = ' + ans + '.' : ''; }
+      else if (o === '÷' && b >= 1 && b <= 12 && ans <= 12 && ans * b === a) { pic = arrayPic(ans, b); cap = ans + (ans === 1 ? ' row' : ' rows') + ' of ' + b; strat = 'Think: ' + b + ' times what is ' + a + '? ' + b + ' × ' + ans + ' = ' + a + ', so ' + ans + '.'; }
       else if (o === '+' && a + b <= 20 && a + b === ans) { pic = framesPic(a, b, 0); cap = a + ' and ' + b;
         const big = Math.max(a, b), sm = Math.min(a, b);
-        strat = a === b ? 'Double ' + a + '.' : Math.abs(a - b) === 1 ? 'Double ' + sm + ' is ' + sm * 2 + '. One more is ' + ans + '.' : big >= 7 && big < 10 && ans > 10 ? 'Make 10: ' + big + ' + ' + (10 - big) + ' = 10. Then 10 + ' + (ans - 10) + ' = ' + ans + '.' : ''; }
+        strat = !a || !b ? 'Add 0: it stays ' + ans + '.' : a === b ? 'Double ' + a + ' is ' + ans + '.' : Math.abs(a - b) === 1 ? 'Double ' + sm + ' is ' + sm * 2 + '. One more is ' + ans + '.' : big >= 7 && big < 10 && ans > 10 ? 'Make 10: ' + big + ' + ' + (10 - big) + ' = 10. Then 10 + ' + (ans - 10) + ' = ' + ans + '.' : ''; }
       else if (o === '+' && a + b === ans && Math.min(a, b) <= 10) { const big = Math.max(a, b), sm = Math.min(a, b), up = 10 - big % 10;
-        strat = sm === 10 ? 'Add one ten: ' + big + ' + 10 = ' + ans + '.' : sm === 9 ? 'Add 10, then take away 1: ' + big + ' + 10 = ' + (big + 10) + ', ' + (big + 10) + ' − 1 = ' + ans + '.' : up < 10 && sm > up ? 'Make the next ten: ' + big + ' + ' + up + ' = ' + (big + up) + '. Then ' + (big + up) + ' + ' + (sm - up) + ' = ' + ans + '.' : ''; }
+        strat = sm === 10 ? 'Add one ten: ' + cs(big) + ' + 10 = ' + cs(ans) + '.' : sm === 9 && up > 1 ? 'Add 10, then take away 1: ' + cs(big) + ' + 10 = ' + cs(big + 10) + ', ' + cs(big + 10) + ' − 1 = ' + cs(ans) + '.' : up < 10 && sm > up ? 'Make the next ten: ' + cs(big) + ' + ' + up + ' = ' + cs(big + up) + '. Then ' + cs(big + up) + ' + ' + (sm - up) + ' = ' + cs(ans) + '.' : ''; }
       else if (o === '−' && a > 20 && a - b === ans && b <= 10) { const down = a % 10;
-        strat = b === 10 ? 'Take away one ten: ' + a + ' − 10 = ' + ans + '.' : b === 9 ? 'Take away 10, then add 1 back: ' + a + ' − 10 = ' + (a - 10) + ', ' + (a - 10) + ' + 1 = ' + ans + '.' : down > 0 && b > down ? 'Back to the ten: ' + a + ' − ' + down + ' = ' + (a - down) + '. Then ' + (a - down) + ' − ' + (b - down) + ' = ' + ans + '.' : ''; }
+        strat = b === 10 ? 'Take away one ten: ' + cs(a) + ' − 10 = ' + cs(ans) + '.' : b === 9 && down < 9 ? 'Take away 10, then add 1 back: ' + cs(a) + ' − 10 = ' + cs(a - 10) + ', ' + cs(a - 10) + ' + 1 = ' + cs(ans) + '.' : down > 0 && b > down ? 'Back to the ten: ' + cs(a) + ' − ' + down + ' = ' + cs(a - down) + '. Then ' + cs(a - down) + ' − ' + (b - down) + ' = ' + cs(ans) + '.' : ''; }
       else if (o === '−' && a <= 20 && a - b === ans && b >= 0) { pic = framesPic(a, 0, b); cap = a + ', take away ' + b;
         strat = a > 10 && ans < 10 ? 'Take away to 10 first: ' + a + ' − ' + (a - 10) + ' = 10. Then 10 − ' + (b - (a - 10)) + ' = ' + ans + '.' : ''; }
     }
+    if (!strat) strat = fracWay(f);
+    if (/<\/i>/.test(pic) === false && p && '×÷'.includes(p.o)) pic = cap = '';   // 0 groups: no picture
     return { pic, cap, strat, say };
   }
-  // Class echo line: the fact said in words, the answer last (Class echo rules: short chunks)
+  // running totals of a money picture, biggest first: riyals, or dirhams when coins are there (coins: no notes at all)
+  function moneyRun(f) {
+    const c = (f.g.c || []).slice().sort((a, b) => b - a), v = f.g.v.slice().sort((a, b) => b - a), all = c.length ? v.map(n => n * 100).concat(c) : v;
+    return { run: all.map((n, i) => all.slice(0, i + 1).reduce((t, x) => t + x, 0)), coins: !v.length };
+  }
+  // + − × with two fractions, the bottom number the box asks for (or the answer's): "1/4 = 2/8. 1/8 + 2/8 = 3/8."
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  function fracWay(f) {
+    const m = /^(\d+)\/(\d+) ([+−×]) (\d+)\/(\d+)(?: = □\/(\d+))?$/.exec(f.t || ''); if (!m) return '';
+    const [a, b, c, d] = [m[1], m[2], m[4], m[5]].map(Number), o = m[3], want = m[6] ? num(f.a) + '/' + m[6] : f.a;
+    let s, r;
+    if (o === '×') { r = a * c + '/' + b * d; s = 'Top: ' + a + ' × ' + c + ' = ' + a * c + '. Bottom: ' + b + ' × ' + d + ' = ' + b * d + '. ' + r + '.'; }
+    else { const L = b * d / gcd(b, d), x = a * L / b, y = c * L / d; r = (o === '+' ? x + y : x - y) + '/' + L;
+      s = (x !== a ? a + '/' + b + ' = ' + x + '/' + L + '. ' : '') + (y !== c ? c + '/' + d + ' = ' + y + '/' + L + '. ' : '') + x + '/' + L + ' ' + o + ' ' + y + '/' + L + ' = ' + r + '.'; }
+    return r === want ? s : '';
+  }
+  // Class echo line: the fact said in words, the answer last (Class echo rules: short chunks, 7 words or fewer)
   function echoOf(f) {
-    if (f.d || f.p) return 'There are / <b>' + esc(f.a) + '</b>.';
-    if (f.g && f.g.k === 'frac') return f.g.n + ' of ' + f.g.d + ' equal parts / are shaded: <b>' + esc(f.a) + '</b>.';
-    if (f.g) return f.g.k === 'clock' ? 'It is / <b>' + esc(f.a) + '</b>.' : 'There are / <b>QR ' + esc(f.a) + '</b>.';
-    let m = /^(.+) = □ (.+)$/.exec(f.t); if (m && !/[+−×÷]/.test(m[1])) return esc(m[1]) + ' / is <b>' + esc(f.a) + ' ' + esc(m[2]) + '</b>.';
-    if ((m = /^From (.+) to (.+) is □ minutes$/.exec(f.t))) return 'From ' + esc(m[1]) + ' to ' + esc(m[2]) + ' / is <b>' + esc(f.a) + ' minutes</b>.';
+    const B = x => '<b>' + esc(x) + '</b>', a = f.a, t = f.t;
+    if (f.d || f.p) return (a === '1' ? 'There is / ' : 'There are / ') + B(a) + '.';
+    if (f.g && f.g.k === 'frac') return f.g.n + ' of ' + f.g.d + ' equal parts / ' + (f.g.n === 1 ? 'is' : 'are') + ' shaded: ' + B(a) + '.';
+    if (f.g) return f.g.k === 'clock' ? 'It is / ' + B(a) + '.' : 'The money is / ' + (/ dh$/.test(t) ? B(a + ' dirhams') : B('QR ' + a)) + '.';
     const W = { '+': 'plus', '−': 'take away', '×': 'times', '÷': 'divided by' };
-    const p = opOf(f); if (p) return esc(p.a.toLocaleString('en-US')) + ' ' + W[p.o] + ' ' + esc(p.b.toLocaleString('en-US')) + ' / is <b>' + esc(f.a) + '</b>.';
-    if (/^[<>=]$/.test(f.a)) return esc(plain(f).replace(/ = [<>=]$/, '')) + ': <b>' + ({ '<': 'less than', '>': 'greater than', '=': 'equal to' })[f.a] + '</b>.';
-    return '';
+    const w = x => /\(/.test(x) ? x : x.replace(/ ([+−×÷]) /g, (q, o) => ' ' + W[o] + ' ');   // brackets stay as they are written
+    const p = opOf(f); if (p) return esc(cs(p.a) + ' ' + W[p.o] + ' ' + cs(p.b)) + ' / is ' + B(a) + '.';
+    let m;
+    if ((m = /^Which is (more|greater): (.+)\?$/.exec(t))) return 'Which is ' + m[1] + ', ' + esc(m[2]) + '? / It is ' + B(a) + '.';
+    if ((m = /^(Smallest|Greatest): /.exec(t))) return 'The ' + m[1].toLowerCase() + ' number / is ' + B(a) + '.';
+    if ((m = /^Is (\d+) odd or even/.exec(t))) return m[1] + ' / is ' + B(a) + '.';
+    if ((m = /^Pay (.+) for (.+)\. Change: QR □$/.exec(t))) return 'Pay ' + esc(m[1]) + ' for ' + esc(m[2]) + '. / The change is ' + B('QR ' + a) + '.';
+    if ((m = /^Round (.+) to (the nearest .+)$/.exec(t))) return esc(m[1]) + ' to ' + esc(m[2]) + ' / is ' + B(a) + '.';
+    if ((m = /^(\d+)((?: \+ \1)+) = □$/.exec(t))) return m[2].split('+').length + ' rows of ' + m[1] + ' / is ' + B(a) + '.';   // 5 + 5 + 5
+    if ((m = /^½ of (.+)$/.exec(t))) return 'Half of ' + esc(m[1]) + ' / is ' + B(a) + '.';
+    if ((m = /^From (.+) to (.+) is □ minutes$/.exec(t))) return 'From ' + esc(m[1]) + ' to ' + esc(m[2]) + ' / is ' + B(a + ' minutes') + '.';
+    if ((m = /^(Box|Rectangle) (.+): (\w+) = □ (.+)$/.exec(t))) return 'The ' + m[3] + ' / is ' + B(a + ' ' + m[4]) + '.';
+    if ((m = /^(?:Decimal|Mixed number): (.+?)(?: = □)?$/.exec(t))) return esc(m[1]) + ' / is ' + B(a) + '.';
+    if (/^[<>=]$/.test(a) && (m = /^(.+) □ (.+)$/.exec(t))) return esc(w(m[1])) + ' / is ' + B({ '<': 'less than', '>': 'greater than', '=': 'equal to' }[a]) + ' / ' + esc(w(m[2])) + '.';
+    if (/^[\d,□]+(, [\d,□]+)+$/.test(t)) return /, □$/.test(t) ? esc(t.replace(', □', ',')) + ' / ' + B(a) + '.' : 'The missing number / is ' + B(a) + '.';
+    if ((m = /^(.+[a-z.]) □(.*)$/.exec(t)) && !/=/.test(t)) return esc(m[1]).replace('. ', '. / ') + ' / ' + B(a + m[2]) + '.';   // "A cube has □ faces", "The 9 in 19 is worth □"
+    if (/ = /.test(t)) { const [l, r] = t.split(' = ');
+      if (/^(QR )?(\d+ )?□(\/[\d,]+|°|%| [a-zA-Z²³]+)?$/.test(r)) return esc(w(l)) + ' / is ' + B(r.replace('□', a)) + '.';   // "76 cm + 15 cm = □ cm", "7/10 = □%"
+      if (/^□(\/\d+)$/.test(l) || /^\d+\/□$/.test(r)) return esc(l === '□' || /□/.test(l) ? r : l) + ' / is ' + B((/□/.test(l) ? l : r).replace('□', a)) + '.';   // equivalent fractions
+      const q = /□/.test(l) ? l : r, z = q === l ? r : l;   // a missing part: "10 plus what is 15? It is 5."
+      if (/□/.test(q)) return esc((w(q).replace('□', 'what') + ' / is ' + w(z) + '?').replace(/^what/, 'What')) + ' / It is ' + B(a) + '.'; }
+    return /□/.test(t) ? esc(t).replace('□', B(a)) + '.' : esc(w(t)) + ' / is ' + B(a) + '.';
   }
   function supHTML(f, noPic) {
     const s = support(f); if (noPic) s.pic = ''; if (!s.pic && !s.strat && !s.say) return '';
@@ -1660,14 +1696,16 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const t = f.t, p = opOf(f);
     if (/^(Double|Half of) [\d,]+$/.test(t)) return 'doubles';
     if (/^1 (more|less) than \d+$/.test(t)) return 'counton';
-    if (/^Round /.test(t) || /^[<>=]$/.test(f.a) || /^[\d,]+ \+ [\d,]+ \+ [\d,]+$/.test(t)) return 'pv';
+    if (/\d\/\d|\d\/□|□\/\d/.test(t)) return '';   // fractions: no whole number strategy
+    if (/^Round /.test(t) || (/^[<>=]$/.test(f.a) && !/[+−×÷]/.test(t))) return 'pv';
+    if (/^[\d,]+ \+ [\d,]+ \+ [\d,]+$/.test(t)) { const L = t.split(' + ').map(x => num(x)); return L.every(x => /^\d0*$/.test(String(x))) && new Set(L.map(x => String(x).length)).size === 3 ? 'pv' : ''; }   // 900 + 20 + 9, not 9 + 1 + 3
     if (/□/.test(t)) return /^[\d,□]+(, [\d,□]+)+$/.test(t) ? 'jump' : /[×÷]/.test(t) ? 'factfam' : /^[\d□]+ [+−] [\d□]+ = \d+$/.test(t) ? 'thinkadd' : '';
     if (!p || !/^\d+$/.test(String(f.a).replace(/,/g, ''))) return '';
     const { a, o, b } = p, big = Math.max(a, b), sm = Math.min(a, b), ans = num(f.a);
     if (o === '÷') return 'factfam';
     if (o === '×') return big > 12 ? 'pv' : sm === 2 ? 'doubles' : sm === 10 || big === 10 ? 'x10' : a === 5 || b === 5 ? 'x5' : a === 9 || b === 9 ? 'x9' : sm > 1 && (a % 2 === 0 && a >= 4 || b % 2 === 0 && b >= 4) ? 'xdouble' : 'xskip';
     if (o === '+') { if (a + b !== ans) return ''; if (big >= 100) return 'pv'; if (a === b) return 'doubles'; if (big - sm === 1 && big <= 10) return 'neardoubles'; if (sm <= 2) return 'counton';
-      if (big < 10) return 'make10'; return sm <= 9 && big % 10 + sm >= 10 ? 'nextten' : 'tens'; }
+      if (big < 10) return ans >= 10 ? 'make10' : 'counton';   /* 5 + 3 has no ten to fill */ return sm <= 9 && big % 10 + sm >= 10 ? 'nextten' : 'tens'; }
     if (a - b !== ans) return '';
     return a >= 100 ? 'pv' : a <= 20 ? 'thinkadd' : b <= 9 && a % 10 < b ? 'nextten' : 'tens';
   }
@@ -1779,9 +1817,23 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const it = D && D.items[c.set - 1]; if (!it) { MK.err = 'That sheet could not be made again.'; return; }
       const tname = (window.AwsajNFPrint.TYPES.find(t => t.id === c.type) || {}).name || 'Sheet';
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));
-      MK.found = { page: { css: (/<style>([\s\S]*?)<\/style>/.exec(D.html) || [])[1] || '', sheet: secs_[2 * (c.set - 1)], key: secs_[2 * (c.set - 1) + 1] }, title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set + ' of ' + c.sets : ''), sets: c.sets, set: c.set, base: c.code };
+      const isKey = x => /^<section class="sheet[^"]*\bkey\b/.test(x), pg_ = secs_.filter(x => !isKey(x)), kp_ = secs_.filter(isKey), one_ = pg_.length === D.items.length && kp_.length === D.items.length;
+      const page = { css: (/<style>([\s\S]*?)<\/style>/.exec(D.html) || [])[1] || '', sheet: one_ ? pg_[c.set - 1] : '', key: one_ ? kp_[c.set - 1] : '' };
+      const cellN = h => { const g = pgCells(new DOMParser().parseFromString(h, 'text/html'), it.list.length); return g ? g.length : 0; };
+      page.ok = !!one_ && cellN(page.sheet) > 0 && cellN(page.sheet) === cellN(page.key);
+      if (!page.ok && MK.look === 'sheet') MK.look = 'slides';
+      MK.found = { page, title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set + ' of ' + c.sets : ''), sets: c.sets, set: c.set, base: c.code };
     });
     return new Promise(res => NPload(() => NPgo().then(res)));
+  }
+  // the boxes of a printed page that hold the problems, in the order of the list: every page type has its own box (cards, rungs,
+  // chain steps), some leave empty boxes, half pages print each problem twice. null: this page cannot be marked box by box
+  function pgCells(d, n) {
+    for (const s of ['.body .c', '.card', '.rung', '.nbwc', '.nbst', '.halves .c']) {
+      const q = [...d.querySelectorAll('.sheet ' + s + ', .sheet' + s)].filter(e => e.textContent.trim());
+      if (q.length === n || (s === '.halves .c' && q.length === 2 * n)) return q;
+    }
+    return null;
   }
   // "Grade 3 · Levels 2, 5 and 9" rather than a long list
   function pickList(ps) {
@@ -1798,7 +1850,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       <div style="display:flex;gap:14px;align-items:stretch;margin-top:16px;flex-wrap:wrap"><input class="mcode" value="${esc(MK.txt)}" placeholder="NF-4821-3K7Q" aria-label="Sheet code" autocomplete="off" spellcheck="false">
       <div class="mfound ${F ? 'ok' : MK.err ? 'bad' : ''}">${F ? `<b>${I('check')} Sheet found</b><span>${esc(F.info)}</span>${F.sets > 1 ? `<span class="msets">Which set? ${Array.from({ length: F.sets }, (_, i) => `<button class="${F.set === i + 1 ? 'on' : ''}" data-act="mset" data-v="${i + 1}">${i + 1}</button>`).join('')}</span>` : ''}` : MK.err ? `<b>Not found</b><span>${esc(MK.err)}</span>` : '<b>Type or paste the code</b><span>It is at the top of every practice sheet, next to Number Fluency.</span>'}</div></div>
       <div class="lab" style="margin-top:18px">1. How should it look?</div>
-      <div class="pq3">${opt('look', 'slides', 'Slides', 'Big problems, one screen at a time')}${opt('look', 'sheet', 'The sheet (PDF)', 'The printed page, zoomed in')}</div>
+      <div class="pq3">${opt('look', 'slides', 'Slides', 'Big problems, one screen at a time')}${F && !F.page.ok ? opt('look', 'sheet', 'The sheet (PDF)', 'Not for this kind of sheet. Use Slides.').replace('<button ', '<button disabled ') : opt('look', 'sheet', 'The sheet (PDF)', 'The printed page, zoomed in')}</div>
       <div class="lab" style="margin-top:14px">2. What shows at a time?</div>
       <div class="pq3 three">${opt('view', 'one', 'One problem', 'Show answer, then Next')}${opt('view', 'sec', 'A section', F && F.secs ? F.secs.map(s => s.L).join(', ') : 'Groups of 10')}${opt('view', 'all', 'The whole page', 'Every problem at once')}</div>
       <div class="sub" style="margin-top:8px">Answers stay hidden until you show them: one by one, a section, or all together.</div>
@@ -1857,12 +1909,13 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       fr = root.querySelector('.pgf');
       const P = MK.found.page;
       fr.onload = () => {
-        const d = fr.contentDocument, kd = new DOMParser().parseFromString(P.key, 'text/html'), kc = kd.querySelectorAll('.body .c');
-        M.cells = [...d.querySelectorAll('.body .c')]; M.kc = [...kc].map(c => c.innerHTML); M.pc = M.cells.map(c => c.innerHTML);
-        M.cells.forEach((c, i) => c.addEventListener('click', () => { M.shown[i] = !M.shown[i]; M.last = M.shown[i] ? i : null; if (M.view === 'one') M.i = i; drawPage(); }));
+        const d = fr.contentDocument, kd = new DOMParser().parseFromString(P.key, 'text/html'), kc = pgCells(kd, M.list.length) || [], N_ = M.list.length;
+        M.cells = pgCells(d, N_) || []; M.kc = [...kc].map(c => c.innerHTML); M.pc = M.cells.map(c => c.innerHTML);
+        M.cells.forEach((c, j) => c.classList.add('pgc'));
+        M.cells.forEach((c, j) => c.addEventListener('click', () => { const i = j % N_; M.shown[i] = !M.shown[i]; M.last = M.shown[i] ? i : null; if (M.view === 'one') M.i = i; drawPage(); }));
         pgApply();
       };
-      fr.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><style>${P.css}html,body{background:#E9E6DF;margin:0;overflow:hidden;height:100%}.sheet{margin:0;position:relative;transform-origin:0 0;transition:transform .35s ease}.c{cursor:pointer}.c.on{background:#FFF8E6}.c.sel{outline:3px solid #F6C96A;outline-offset:-3px;z-index:2}.dim{opacity:.35}</style></head><body>${P.sheet}</body></html>`;
+      fr.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><style>${P.css}html,body{background:#E9E6DF;margin:0;overflow:hidden;height:100%}.sheet{margin:0;position:relative;transform-origin:0 0;transition:transform .35s ease}.pgc{cursor:pointer}.pgc.pgon{background:#FFF8E6}.pgc.pgsel{outline:3px solid #F6C96A;outline-offset:-3px;z-index:2}.pgdim{opacity:.35}</style></head><body>${P.sheet}</body></html>`;
     } else pgApply();
     pgSide();
     keyFn = e => { const k = e.key; if (k === 'Escape') return markStop(); if (k === 'ArrowRight' || k === 'Enter' || k === ' ') return pgNext(); if (k === 'ArrowLeft') return pgPrev(); };
@@ -1870,7 +1923,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function pgApply() {
     if (!M.cells) return;
     const fr = root.querySelector('.pgf'), d = fr.contentDocument, sh = d.querySelector('.sheet'), R = pgRange();
-    M.cells.forEach((c, i) => { const on = M.shown[i]; if (c._on !== on) { c.innerHTML = on ? M.kc[i] : M.pc[i]; c._on = on; } c.classList.toggle('on', on); c.classList.toggle('sel', i === M.last); c.classList.toggle('dim', M.view !== 'all' && (i < R.from || i >= R.to)); });
+    M.cells.forEach((c, j) => { const i = j % M.list.length, on = M.shown[i]; if (c._on !== on) { c.innerHTML = on ? M.kc[j] : M.pc[j]; c._on = on; } c.classList.toggle('pgon', on); c.classList.toggle('pgsel', i === M.last); c.classList.toggle('pgdim', M.view !== 'all' && (i < R.from || i >= R.to)); });
     // zoom to the problem or section (the section band too), or fit the whole page
     // layout boxes (offsets ignore the zoom transform, so this works mid-animation)
     const W = fr.clientWidth, H = fr.clientHeight;

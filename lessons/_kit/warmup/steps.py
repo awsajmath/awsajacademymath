@@ -13,6 +13,18 @@ def S(text, change=''):
     return {'text': text, 'change': change}
 
 
+def more_less(d, n, v, more):
+    """The first step of "10 more than 192". One digit changes: "change the tens digit". When the next digit changes too
+    (192 -> 202) that line is false, so the step says what is added and names every digit that changes."""
+    word = 'more' if more else 'less'
+    if n // (d * 10) == v // (d * 10): return f'{d:,} {word}: change the {PLACE.get(d, "")} digit.'
+    ch = [p for p in PLACE if n // p % 10 != v // p % 10]
+    names = [PLACE[p] for p in ch]
+    lst = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    one = '1' if d == 1 else '1 ' + PLACE[d][:-1]
+    return f'{d:,} {word}: {"add" if more else "take away"} {one}. The {lst} digits change.'
+
+
 def _nums(s):
     return [int(x.replace(',', '')) for x in re.findall(r'-?\d[\d,]*', s or '')]
 
@@ -85,14 +97,14 @@ def steps_item(it):
             out += [S('Count the tens (rods).', f'{tt} tens = {tt * 10}'), S('Count the ones (cubes).', f'{o} ones = {o}'),
                     S('Put them together.', f'{" + ".join(str(x) for x in [h * 100, tt * 10, o] if x)} = {val}')]
             return out
-        return [S('Read the chart from the left.', ' '.join(val.replace(',', ''))), S('Put commas after the millions and the thousands.', val)]
+        return [S('Read the chart from the left.', ' '.join(val.replace(',', ''))), S('Put commas after the millions and the thousands.' if v >= 10 ** 6 else 'Put the comma after the thousands.', val)]
     if sk == 'compose':
         x, y = _nums(p)[:2]
         return [S('Count the red counters.', f'{x}'), S('Count on the yellow.', f'{x + 1} … {x + y}'), S(f'{x} + {y} = {val}.', val)]
     if sk == 'moreless':
         d, n = _nums(p)[:2]
         more = 'more' in p
-        return [S(f'{d:,} {"more" if more else "less"}: change the {PLACE.get(d, "")} digit.', f'{"+" if more else "−"}{d:,}'),
+        return [S(more_less(d, n, v, more), f'{"+" if more else "−"}{d:,}'),
                 S(f'{n:,} {"+" if more else "−"} {d:,}.', f'{n:,} → {val}'), S(f'{d:,} {"more" if more else "less"} than {n:,} is {val}.', val)]
     if sk in ('compare', 'order') and t == 'circle':
         opts = [_nums(_plain(o)) for o in a['options']]

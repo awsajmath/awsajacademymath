@@ -294,9 +294,9 @@ def fev(grade, level, rng, what=None, kinds=None):
     k = rng.choice(kinds)
     what = what or rng.choice(['faces'] if sup else ['faces', 'edges', 'vertices'])
     n = FEV[k][['faces', 'edges', 'vertices'].index(what)]
-    seen = {'faces': {'cube': 3, 'rectangular prism': 3, 'square pyramid': 2, 'triangular prism': 3},
-            'edges': {'cube': 9, 'rectangular prism': 9, 'square pyramid': 5, 'triangular prism': 8},
-            'vertices': {'cube': 7, 'rectangular prism': 7, 'square pyramid': 4, 'triangular prism': 6}}[what].get(k, n - 1)
+    seen = {'faces': {'cube': 3, 'rectangular prism': 3, 'square pyramid': 2, 'triangular prism': 2},
+            'edges': {'cube': 9, 'rectangular prism': 9, 'square pyramid': 5, 'triangular prism': 6},
+            'vertices': {'cube': 7, 'rectangular prism': 7, 'square pyramid': 4, 'triangular prism': 5}}[what].get(k, n - 1)
     one = {'faces': 'face', 'edges': 'edge', 'vertices': 'vertex'}[what]
     word = {'faces': 'A face is a flat surface.', 'edges': 'An edge is where 2 faces meet.', 'vertices': 'A vertex is a corner, where edges meet.'}[what]
     return mk('fev', grade, level, f'How many {what}?', digits(n), D.solid(k, 260, 220, color=rng.choice(list(D.SOLID))),

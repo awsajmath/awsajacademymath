@@ -51,7 +51,7 @@ L = dict(
     prereq=[
         dict(q="Count in 5s." + fr("0, 5, 10, 15, {B}, {B}"), a="20, 25", slide="Count in 5s: 0, 5, 10, 15, ___, ___"),
         dict(q=f'Plot the point (3, 4).{vis(G(qgrid(0, 6, 0, 6, cell=34), 6))}', a="3 across, 4 up.", slide="Plot (3, 4): 3 across, 4 up."),
-        dict(q=f'Find the cookies at 10 am.{vis(P(htable([("Time", BT[:4]), ("Biscuits", BIS[:4])], fs=24, rh=46)))}{big("{B}")}', a="51",
+        dict(q=f'Find the cookies at 10 am.{vis(P(htable([("Time", BT[:4]), ("Cookies", BIS[:4])], fs=24, rh=46)))}{big("{B}")}', a="51",
              slide="How many cookies at 10 am?"),
     ],
     intro=dict(
@@ -77,7 +77,7 @@ L = dict(
         dict(prompt="The data is 15, 35, 50 and 75. Circle the best scale.", svg=None,
              work=mc(["1s", "10s", "100s", "1,000s"]), a="b) 10s"),
         dict(prompt="Dalal plots 51 on the 50 line. Is Dalal right? Explain.",
-             svg=P(lgraph(["0", "1", "2", "3"], 60, 10, [([None, 51], LINE2, "")], "", "", w=420, h=330, fs=28, dashed=False)),
+             svg=P(lgraph(["0", "1", "2", "3"], 60, 10, [([None, 50], LINE2, "")], "", "", w=420, h=330, fs=28, dashed=False)),
              work=f'<p class="frame">{pick("Yes", "No")}</p>' + lines(1), a="No. 51 is a little above the 50 line."),
         dict(prompt="Circle True or False for each one.", svg=None,
              work=tf_rows("Time goes on the vertical axis.", "A scale always goes up in 1s.", "Join the points with a ruler."),
@@ -163,7 +163,7 @@ attach(L, {
           "Frame: “3 across, 4 up.”", "Use a finger on the grid.", "Going up first. Response: “Across first, then up.”",
           tools=[{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
         N("In this problem we read a table.", "Find 10 am in the top row, then read down: 51.", ["Find 10 am.", "Read the number under it."],
-          "Frame: “At 10 am there are 51 cookies.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
+          "Frame: “At 10 am there are 51 cookies.”", "Point and slide down.", "Reading 57. Response: “Slide down from 10 am.”", tools=[{"k": "datatable", "cols": BT[:4], "rows": ["Cookies"], "data": [BIS[:4]], "highlight": [[0, 1]]}],
           stuck="Gate: if plotting a point is not secure, plot single points first."),
     ],
     "ido": [
@@ -232,7 +232,7 @@ SUP = {
     "prereq": [
         sup(["Count 5 cubes at a time into a tower: 5, 10, 15, 20, 25."], ["Number line in 5s with jumps."], "“Each jump is 5.”", [NL(0, 30, 5)]),
         sup(["Floor grid: walk 3 squares across, then 4 up; put a counter there."], ["Draw an arrow 3 across, then 4 up."], "“Across first, then up.”", [{"k": "coordgrid", "xmax": 6, "ymax": 6, "points": [[3, 4, "A"]], "plot": True}]),
-        sup(["Lay a ruler under the table; slide a finger from 10 am down to the number."], ["Ring 10 am and the number below it."], "“The column tells us the pair.”", [{"k": "datatable", "cols": BT[:4], "rows": ["Biscuits"], "data": [BIS[:4]], "highlight": [[0, 1]]}]),
+        sup(["Lay a ruler under the table; slide a finger from 10 am down to the number."], ["Ring 10 am and the number below it."], "“The column tells us the pair.”", [{"k": "datatable", "cols": BT[:4], "rows": ["Cookies"], "data": [BIS[:4]], "highlight": [[0, 1]]}]),
     ],
     "ido": [
         sup([PLOT, "Cover all but 1 column of the table; find the week, go up to the mass, place a counter.", "45 sits halfway between the 40 and 50 lines."],
