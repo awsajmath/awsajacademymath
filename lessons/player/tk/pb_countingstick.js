@@ -524,8 +524,8 @@
       const { R, s, q } = Q, G = geo(s, 0, q);
       st = countPlan(G, { k0: 0, targets: [q], keep: q, num: true, mid: false, listEnd: false,
         intro: Q.eq === 'div' ? `${F(R)} ÷ ${F(s)}: how many jumps of ${F(s)} make ${F(R)}? Count in ${F(s)}s.` : `How many ${F(s)}s make ${F(R)}? Count in ${F(s)}s.`,
-        lead: `${q} jumps of ${F(s)} make ${F(R)}. So ${Q.eq === 'div' ? `${F(R)} ÷ ${F(s)} = ${A(q)}` : Q.eq === 'missA' ? `${A(q)} × ${F(s)} = ${F(R)}` : `${F(s)} × ${A(q)} = ${F(R)}`}.`,
-        why: `Count the jumps: each jump is ${F(s)}.`, echo: `${runTxt([...Array(q)].map((x, i) => F((i + 1) * s)), false)}. That is <b>${q}</b> jumps.` });
+        lead: `${q} ${q === 1 ? 'jump' : 'jumps'} of ${F(s)} ${q === 1 ? 'makes' : 'make'} ${F(R)}. So ${Q.eq === 'div' ? `${F(R)} ÷ ${F(s)} = ${A(q)}` : Q.eq === 'missA' ? `${A(q)} × ${F(s)} = ${F(R)}` : `${F(s)} × ${A(q)} = ${F(R)}`}.`,
+        why: `Count the jumps: each jump is ${F(s)}.`, echo: `${runTxt([...Array(q)].map((x, i) => F((i + 1) * s)), false)}. That is <b>${q}</b> ${q === 1 ? 'jump' : 'jumps'}.` });
       setT(G, st, 1, 0);
       eq = Q.eq === 'div' ? done => `${E.g(F(R))}${E.op('/')}${E.g(F(s))}${eqOp}${E.a(q, done)}` : Q.eq === 'missA' ? done => `${E.a(q, done)}${E.op('*')}${E.g(F(s))}${eqOp}${E.g(F(R))}` : done => `${E.g(F(s))}${E.op('*')}${E.a(q, done)}${eqOp}${E.g(F(R))}`;
     } else if (Q.kind === 'add') {

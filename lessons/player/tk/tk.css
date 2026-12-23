@@ -553,6 +553,10 @@ html .wyt.dmstack.wy-side .wy-sg .wy-cv { min-width: 0; }
 .wy-mrow[hidden] { display: none; }
 .wy-eqn { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 calc(36px * var(--z, 1))/1.1 var(--ui); color: var(--ink); }
 .wy-eqn:empty { visibility: hidden; }
+/* a problem with several parts: big blue circled numbers, the one on show filled */
+.wy-parts { flex: none; display: flex; gap: 8px; }
+.wy-parts button, .wyt .wy-mrow .wy-parts button { width: 48px; height: 48px; min-width: 48px; padding: 0; border: 3px solid var(--dm-blue); border-radius: 50%; background: #fff; color: var(--dm-blue); font: 700 24px/1 var(--ui); display: grid; place-items: center; cursor: pointer; }
+.wy-parts button[aria-pressed="true"], .wyt .wy-mrow .wy-parts button[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
 .eq-g { background: var(--dm-y); border: 2.5px solid var(--dm-yb); border-radius: 10px; padding: 0 12px; color: #1d2733; }
 .eq-op { padding: 0 2px; }
 .eq-a { color: var(--dm-blue); border: 3px solid var(--dm-blue); border-radius: 10px; padding: 0 12px; background: var(--win); font-weight: 800; white-space: nowrap; }
@@ -837,3 +841,11 @@ html[data-tk-theme="dark"] .wyt .tr-s.bad { color: #f29a45; }
 .wyt.dmstack.wy-thin:has(.tr-pad) .wy-dm .dm-card { padding: 5px 10px; min-height: 0; } .wyt.dmstack.wy-thin .tr-pad button { min-height: 44px; } .wyt.dmstack.wy-thin:has(.tr-pad) :is(.dm-back, .dm-next) { min-height: 46px; height: 46px; }
 .wyt.dmstack.wy-thin:has(.tr-pad) .tr-s { min-height: 1.35em; margin: 0 2px; }
 html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dark .tr-of, .wyt.dark .tr-of { color: #b8c4d2; }
+/* parts of a problem: the switch goes to the next line rather than off the side */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts) { flex-wrap: wrap; row-gap: 4px; justify-content: center; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts) .wy-eqn { flex: 0 1 auto; min-width: 0; padding: 0 12px; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts)::before { content: ''; order: 1; flex: 0 0 100%; height: 0; }      /* numbers and sum on line 1, all the buttons together on line 2 */
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow:has(.wy-parts) > :is(.wy-mode, .wy-mi) { order: 2; }
+.wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) { flex-wrap: nowrap; }
+.wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) .wy-eqn { flex: 1 1 0; min-width: 0; padding: 0 4px; }
+.dm-fin { display: block; margin-top: 4px; }

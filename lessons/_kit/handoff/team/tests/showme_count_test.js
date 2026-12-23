@@ -6,6 +6,7 @@
    Run: node showme_count_test.js [port]    ONLY=tenframe for one tool, or ONLY=tenframe-sumx for one case */
 const { chromium } = require(process.env.PW || '/opt/node22/lib/node_modules/playwright');
 const PORT = process.argv[2] || '8899', ONLY = process.env.ONLY;
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 // [id, lesson, slide, problem on the slide, words, answer boxes, answer line, the finished sentence]
 const CASES = [
   ["tenframe-summx","g1-10-more-10-less",1,0,"12 − 5 = □","7","","12 − 5 = 7"],
@@ -194,7 +195,7 @@ const nums = t => (String(t).match(/\d+/g) || []).map(Number);
 const sums = t => { const bad = []; for (const m of t.replace(/−/g, '-').matchAll(/(?<![\d+\-×] ?)(\d+) ([+\-×]) (\d+) = (\d+)(?!\d| ?[+\-×])/g)) { const a = +m[1], b = +m[3], r = m[2] === '+' ? a + b : m[2] === '-' ? a - b : a * b; if (r !== +m[4]) bad.push(m[0]); } return bad; };
 (async () => {
   const b = await chromium.launch(), fails = [], by = {}; let n = 0, steps = 0, moves = 0;
-  CASES.filter(c => !ONLY || c[0] === ONLY || c[0].startsWith(ONLY + '-')).forEach(c => (by[c[1]] = by[c[1]] || []).push(c));
+  CASES.filter(c => !ONLY || c[0] === ONLY || c[0].startsWith(ONLY + '-')).filter(PART).forEach(c => (by[c[1]] = by[c[1]] || []).push(c));
   for (const l in by) {
     const cx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await cx.newPage(), errs = [];
     await cx.addInitScript(() => { localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });

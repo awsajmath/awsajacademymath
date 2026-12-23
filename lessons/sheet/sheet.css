@@ -66,5 +66,10 @@ body.mwsteps .mw-st #guide,body.mwsteps .mw-st>*:not(#mwSteps):not(#guide){displ
 #mwSteps .now{background:#EAF3FC;border-left:5px solid #1565C0;border-radius:8px;padding:12px 16px;margin:10px 0 16px;font-size:21px}#mwSteps .now .e{font-size:25px;font-weight:700;margin-top:6px}
 #mwSteps .go{display:flex;gap:12px}#mwSteps .go button{height:50px;border-radius:25px;border:2.5px solid #1565C0;background:#fff;color:#0D47A1;padding:0 22px}#mwSteps .go .m{background:#1565C0;color:#fff}#mwSteps .go button:disabled{opacity:.4;cursor:default}
 #mwSteps .tl{margin-top:20px;border-top:2px solid #E5DED1;padding-top:12px;font-size:17px}#mwSteps .tl div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#mwSteps .tl button{height:46px;border:2px solid #1565C0;border-radius:10px;background:#fff;color:#1A1614;padding:0 14px;font-size:16px}
+/* a problem whose steps are the Show me of its tool: the tool fills the tab */
+#mwSteps.has-tool{display:flex;flex-direction:column;padding:12px 12px 14px;overflow:hidden auto}
+#mwSteps.has-tool .nums{flex:none;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:2px 2px 6px}#mwSteps.has-tool .nums button{flex:none}
+#mwSteps .tool{flex:1 1 0;min-height:400px;display:flex;flex-direction:column;margin:6px 0 10px}#mwSteps .tool>.wy{flex:1 1 0;min-height:0}
+#mwSteps.has-tool .go{flex:none;justify-content:space-between}#mwSteps.has-tool .go button{height:46px}
 /* a sheet with numbers but no steps: the tools are the main thing in the tab */
 #mwSteps .pn{margin:18px 0 0;font-size:18px}#mwSteps .tl.big{border-top:0;margin:8px 0 22px;font-size:19px}#mwSteps .tl.big div{flex-direction:column;gap:12px;margin-top:12px}#mwSteps .tl.big button{height:56px;font-size:20px;text-align:left;padding:0 20px}

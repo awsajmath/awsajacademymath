@@ -11,10 +11,14 @@
 - **Steps (a sample of 7 sheets):** `steps.js` and `home/mw4k_steps.json`. The data holds each problem's numbers and its place on the page, never the sheet's own words or pictures. `KINDS` in `steps.js` turns the numbers into steps, a picture and the 3 tools with those numbers. A new sheet of a known kind needs data only. Check with `node lessons/_kit/mw4k_steps_test.js`.
 - **Fraction bars** show up to 4 wholes here: the tool stops at 64 parts, so a bigger number would open wrong.
 
-## Page 1 numbers on every other sheet (23 Dec)
+## Numbers and steps on every other sheet, every page (23 Dec)
 - `types.js`: the kinds of problem (`T.add(12, 5)` gives the problem line, the answer and up to 3 tool set-ups), used by the page and by the build.
-- `lessons/_kit/mw4k_p1.jsonl`: one line per sheet with the numbers of page 1 and where each printed number is. Edit this, then run `node lessons/_kit/build_mw4k_p1.js` (`--check` tells when the built files are old). `need` on a line says what our tools cannot show yet.
+- `lessons/_kit/mw4k_p1.jsonl`: one line per sheet with the numbers of page 1 and where each printed number is; `more` has the same for page 2, page 3 and so on (`{}` = nothing to open on that page). Edit this, then run `node lessons/_kit/build_mw4k_p1.js` (`--check` tells when the built files are old). `need` on a line says what our tools cannot show yet.
 - `home/mw4k_p1/<0 to 31>.json`: the built files the page reads (the 7 sheets in `mw4k_steps.json` keep their own steps).
 - Tools made for these sheets (`lessons/player/tk/`): `uscoins.js` (US coins and bills), `quadgrid.js` (4-quadrant grid: slide, flip, turn), `piegraph.js` (pie graph). Check every set-up with `node lessons/_kit/mw4k_newtools_test.js [port]`.
 - The picked problem's words and answer go to the tools through `window.AwsajSheetProblem` (read by `probEl` in `tk/tk.js`), so a tool's Show me works the problem step by step. They are never shown on the page.
 - Only numbers, places and our own words are kept: never a sheet's text or pictures.
+
+## Steps on every other sheet (23 Dec)
+- The first tab, **Steps**, shows each problem one step at a time. `steps.js` puts in the Show me of the first of the problem's tools that has one (`AwsajTK.embed` in `tk/tk.js`). When no tool can show the problem, or a tool shows only a part of it (`FIRST` in `ownsteps.js`), the steps of `ownsteps.js` are used, made from the same numbers.
+- Checks: `node lessons/_kit/mw4k_ownsteps_test.js` (every problem, the answer is the one of `types.js`) and, in the browser, `node lessons/_kit/mw4k_showsteps_test.js [port] [0/4]` (samples of every kind have steps).

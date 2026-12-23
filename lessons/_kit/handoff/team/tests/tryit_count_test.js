@@ -6,6 +6,7 @@
    card is not cut off. Rows: lesson, problem, kind. */
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const port = process.argv[2] || 8998, only = process.env.ONLY, [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number);
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 const S = {
   objects: [
     ['k-measure-capacity', 'warm-0', 'count'],
@@ -96,7 +97,7 @@ const SMALL = { rekenrek: w < 900 ? 24 : 40, cube: 40, scale: 40, balance: 40, e
 (async () => {
   const b = await chromium.launch(); let bad = 0, n = 0, moves = 0; const R = Object.entries(S).filter(([t]) => !only || t === only).flatMap(([t, L]) => L.map(r => [...r, t])).sort((x, y) => x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : 0);
   let cur = '', p = null;
-  for (const [L, Q, kind, K] of R) {
+  for (const [L, Q, kind, K] of R.filter(PART)) {
     const er = m => { bad++; console.log(`FAIL ${K} ${kind} ${L} ${Q}: ${m}`); };
     try {
       n++;

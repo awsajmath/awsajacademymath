@@ -5,6 +5,7 @@
 // or over the step card; stopping a motion leaves the end picture.
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const PORT = process.argv[2] || 8000, W = +(process.env.W || 1366), H = +(process.env.H || 768);
+const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 // [tool, kind, lesson:problem, the blue answers (checked by hand against the lesson)]
 const CASES = [
   // a note in brackets is not the answer (23 Dec): "7 (halfway between 6 and 8)" is 7, "about 41 (accept 41 or 42)" is 41
@@ -15,7 +16,7 @@ const CASES = [
   ["numberline", "read", "g4-count-through-zero-in-1s:youdo-3", ["−10", "−11"]],
   ["numberline", "read", "g1-interpret-pictograms-2-5-and-10:ido-0", ["8"]],
   ["numberline", "read", "k-estimate-on-a-number-line-to-50:exit-1", ["41"]],
-  ["numberline", "read", "k-count-in-10s:exit-0", ["30", "20"]],
+  ["numberline", "count", "k-count-in-10s:exit-0", ["30", "20"]],
   ["numberline", "sub", "g5-1-step-function-machines:youdo-0", ["43"]],
   ["numberline", "sub", "g2-the-8-times-table:warm-3", ["37"]],
   ["numberline", "count", "g1-minutes-in-an-hour:ido-0", ["15", "30", "45", "60"]],
@@ -134,7 +135,7 @@ const CASES = [
   ["zoomline", "zone", "g3-round-to-the-nearest-whole-number:youdo-3", ["4.6", "5.4"], 1],
   ["numbertrack", "both", "pk-continue-patterns-beyond-10-14-20:wedo-1", ["15", "17"], 1],
   ["numbertrack", "place", "g1-10s-and-1s-on-the-number-line-to-100:exit-1", ["59", "50", "60"], 1]
-].filter(c => (!process.env.ONLY || c[0] === process.env.ONLY) && (!process.env.KIND || c[1] === process.env.KIND) && (!process.env.NEW || c[4]));
+].filter(c => (!process.env.ONLY || c[0] === process.env.ONLY) && (!process.env.KIND || c[1] === process.env.KIND) && (!process.env.NEW || c[4])).filter(PART);
 
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL', m); } };
 // every "a + b = c" in the words: worked out again (whole numbers, decimals, fractions, mixed numbers)
