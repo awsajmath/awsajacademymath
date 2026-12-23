@@ -8,9 +8,11 @@
    KINDS below turns a problem's numbers into { line, ans, tools, steps: [{ say, eq, pic }] }; a new sheet of a known
    kind needs numbers only. Test: node lessons/_kit/mw4k_steps_test.js
 
-   Every other sheet (Tim, 23 Dec: the first page of every sheet, numbers only): the same blue numbers and frame on page 1, and
-   the 3 best tools open with the problem's own numbers, but no steps. Numbers: home/mw4k_p1/<0 to 31>.json { id: { at: [[x, y]
-   of each printed number], f: [[x, y, w, h] of each frame] (thousandths of the page), n: names, p: [[type, numbers...]] } };
+   Every other sheet (Tim, 23 Dec: numbers and steps on every page): the same blue numbers and frame, and the 3 best tools open with
+   the problem's own numbers. Steps: the Show me of the first of these tools that can show this problem, inside the tab; when no
+   tool can, the steps of ownsteps.js. Numbers: home/mw4k_p1/<0 to 31>.json { id: { at: [[x, y]
+   of each printed number], f: [[x, y, w, h] of each frame] (thousandths of the page), n: names, p: [[type, numbers...]], more: [the same for
+   page 2, page 3, ...; no at and f when they are those of page 1; 0 when there is nothing to open] } };
    types.js makes the tools from them. */
 (function (root) {
   'use strict';
@@ -189,37 +191,54 @@
   root.AwsajSheetSteps = async function (id, dataUrl, api) {
     const all = await fetch(dataUrl).then(r => r.ok ? r.json() : {}).catch(() => ({})), Y = root.AwsajMwTypes; let D = all[id], only = false;
     if ((!D || !KINDS[D.kind]) && Y) { const e = (await fetch(new URL('mw4k_p1/' + Y.shard(id) + '.json', dataUrl)).then(r => r.ok ? r.json() : {}).catch(() => ({})))[id];
-      D = e && { p: [e.p], names: e.n, c: e.at.map(a => a.map(v => v / 1000)), at: e.f.map(a => a.map(v => v / 1000)) }; only = true; }
+      const part = l => l.map(a => a.map(v => v / 1000)), P = e ? [e].concat(e.more || []) : [];
+      D = e && { p: P.map(g => g.p || []), names: P.map(g => g.n), c: P.map(g => g.p && part(g.at || e.at)), at: P.map(g => g.p && part(g.f || e.f)) }; only = true; }
+    else if (D) D = Object.assign({}, D, { names: D.p.map(() => D.names), at: D.p.map(() => D.at) });
     if (!D || !(only || KINDS[D.kind])) return false;
-    const NAME = only ? 'Problems' : 'Steps', make = x => { if (!only) return KINDS[D.kind](x); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } return { line: () => esc(m ? m.q : ''), w: m && Y.words(x[0], x.slice(1), m), tools: m && m.tools.length ? m.tools : api.best(), steps: [] }; };
-    const A = () => root.AwsajAplus || {}, nm = i => (D.names || [])[i] || i + 1;
+    const NAME = 'Steps', make = x => { if (!only) return KINDS[D.kind](x); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
+      return { q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [] }; };
+    const A = () => root.AwsajAplus || {}, nm = (j, i = pg) => (D.names[i] || [])[j] || j + 1;
     let pg = -1, cur = -1, k = 0, M = null;
     const pane = document.createElement('div'); pane.id = 'mwSteps';
     const host = document.getElementById('guide'); if (!host) return false;
     host.parentElement.classList.add('mw-st'); host.after(pane);
     document.body.classList.add('mwsteps');
     // the first tab is Steps here: a sheet has no Guide
-    const tabName = () => { const t = document.querySelector('.ap-tab[data-id=guide]'); if (t && t.querySelector('.tn').textContent !== NAME) { t.querySelector('.tn').textContent = NAME; t.title = only ? 'Problems (tools with each problem\'s numbers)' : 'Steps (each problem, one step at a time)'; } };
+    const tabName = () => { const t = document.querySelector('.ap-tab[data-id=guide]'); if (t && t.querySelector('.tn').textContent !== NAME) { t.querySelector('.tn').textContent = NAME; t.title = 'Steps (each problem, one step at a time)'; } };
     // the blue numbers and the gold frame on the sheet
     const marks = () => document.querySelectorAll('.spage').forEach((sp, i) => {
-      if (!D.p[i] || sp.querySelector('.mw-n')) return;
+      if (!D.p[i] || !D.p[i].length || sp.querySelector('.mw-n')) return;
       const cv = sp.querySelector('canvas:not(.sink)'), W = () => [cv.offsetLeft, cv.offsetTop, cv.offsetWidth, cv.offsetHeight];
       const lay = document.createElement('div'); lay.className = 'mw-lay'; const w = W(); Object.assign(lay.style, { left: w[0] / sp.offsetWidth * 100 + '%', top: w[1] / sp.offsetHeight * 100 + '%', width: w[2] / sp.offsetWidth * 100 + '%', height: w[3] / sp.offsetHeight * 100 + '%' });
-      lay.innerHTML = '<span class="mw-fr" hidden></span>' + D.p[i].map((_, j) => `<button type="button" class="mw-n" data-i="${i}" data-j="${j}" style="left:${(D.c ? D.c[j][0] : D.at[j][0] + D.n[0] - (j > 8 ? D.n[2] || 0 : 0)) * 100}%;top:${(D.c ? D.c[j][1] : D.at[j][1] + D.n[1]) * 100}%" aria-label="${NAME === 'Steps' ? 'Steps' : 'Tools'} for problem ${nm(j)}">${nm(j)}</button>`).join('');
+      lay.innerHTML = '<span class="mw-fr" hidden></span>' + D.p[i].map((_, j) => `<button type="button" class="mw-n" data-i="${i}" data-j="${j}" style="left:${(D.c ? D.c[i][j][0] : D.at[i][j][0] + D.n[0] - (j > 8 ? D.n[2] || 0 : 0)) * 100}%;top:${(D.c ? D.c[i][j][1] : D.at[i][j][1] + D.n[1]) * 100}%" aria-label="Steps for problem ${esc(nm(j, i))}">${esc(nm(j, i))}</button>`).join('');
       sp.append(lay);
       lay.addEventListener('click', e => { const b = e.target.closest('.mw-n'); if (b) { pick(+b.dataset.i, +b.dataset.j); A().activate && A().activate('guide'); } });
     });
-    function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; if (on) { const a = D.at[cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
+    function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; if (on) { const a = D.at[pg][cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
       sp.querySelectorAll('.mw-n').forEach((b, j) => b.classList.toggle('on', on && j === cur)); }); }
     // the tools read the problem's words and answer from here (tk.js probEl), so that they can show it step by step; never on the screen
     function tell() { const w = M && (M.w || { html: M.line(false), ans: M.ans }), d = w && document.createElement('div'); if (d) { d.innerHTML = (w.html || esc(w.text)) + (w.ans == null || w.ans === '' ? '' : ` <div class="answer">Answer: ${esc(w.ans)}</div>`); } root.AwsajSheetProblem = d || null; }
-    function pick(p, j) { pg = p; cur = j; k = 0; M = j < 0 ? null : make(D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}` : ''); }
+    function pick(p, j) { pg = p; cur = j; k = 0; drop(); M = j < 0 ? null : make(D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}` : ''); }
+    const goTo = () => { const n = (D.p[pg] || []).length; return `<button type="button" data-g="-1"${cur ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${cur === n - 1 ? ' disabled' : ''}>${cur < n - 1 ? `Problem ${esc(nm(cur + 1))} ›` : 'Done'}</button>`; };
+    // the Show me of the problem's own tool, inside the tab: the first tool that can show this problem step by step
+    let tool = null;
+    function drop() { pane.classList.remove('has-tool'); if (tool) { tool.destroy(); tool = null; } }
+    function embed(nums) {
+      const TK = root.AwsajTK; if (!TK || !TK.embed || !M.mine) return false;
+      drop(); pane.classList.add('has-tool'); pane.innerHTML = nums + '<div class="tool"></div>'; const at = pane.querySelector('.tool');
+      for (let i = 0; i < M.tools.length && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
+      if (!tool) { drop(); return false; }
+      // the problem's other tools are in the Tools tab, so the picture gets the room here
+      pane.insertAdjacentHTML('beforeend', `<div class="go">${goTo()}</div>`);
+      const on = pane.querySelector('.nums .on'); if (on) { const r = on.parentElement; r.scrollLeft = on.offsetLeft - r.offsetLeft - r.clientWidth / 2 + 22; }
+      tool.draw(); return true;
+    }
     function draw() {
       const list = D.p[pg] || [], nums = `<div class="nums" role="group" aria-label="Problems on this page">${list.map((_, j) => `<button type="button" data-j="${j}" class="${j === cur ? 'on' : ''}"${j === cur ? ' aria-current="true"' : ''}>${nm(j)}</button>`).join('')}</div>`;
-      if (!M) { pane.innerHTML = list.length ? `<h3>Pick a problem</h3>${nums}` : only ? '<h3>The problem numbers are on page 1</h3><p>The Tools tab works on every page.</p>' : '<h3>No steps on this page</h3>'; return; }
+      if (!M) { pane.innerHTML = list.length ? `<h3>Pick a problem</h3>${nums}` : '<h3>No problems to open on this page</h3><p>The Tools tab works on every page.</p>'; return; }
       const tl = M.tools.map((t, i) => `<button type="button" data-t="${i}">${esc(A().toolName ? A().toolName(t.k) : t.k)}</button>`).join('');
-      if (only) { const q = M.line(); pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : '') +
-        `<div class="go"><button type="button" data-g="-1"${cur ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${cur === list.length - 1 ? ' disabled' : ''}>${cur < list.length - 1 ? `Problem ${esc(nm(cur + 1))} ›` : 'Done'}</button></div>`; return; }
+      if (only && !M.steps.length) { if (!M.first && embed(nums)) return; if (M.own.length) M.steps = M.own; }
+      if (!M.steps.length) { const q = M.q; pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : '') + `<div class="go">${goTo()}</div>`; return; }
       const n = M.steps.length, last = k === n - 1, s = M.steps[k];
       pane.innerHTML = nums + `<div class="q">${M.line(last, k + 1)}</div><div class="pic">${s.pic || ''}</div><div class="no">Step ${k + 1} of ${n}</div>` +
         M.steps.slice(0, k).map((x, i) => `<div class="old"><i>${i + 1}</i><span>${x.say}${x.eq ? ` <span class="e">${x.eq}</span>` : ''}</span></div>`).join('') +
@@ -229,10 +248,10 @@
       const now = pane.querySelector('.now'); if (now.scrollIntoView && k) pane.querySelector('.go').scrollIntoView({ block: 'nearest' });
     }
     pane.addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
+      const b = e.target.closest('button'); if (!b || b.closest('.tool')) return;
       if (b.dataset.j) pick(pg, +b.dataset.j);
       else if (b.dataset.t) A().openTool(Object.assign({}, M.tools[+b.dataset.t]));
-      else if (b.dataset.g) { const g = +b.dataset.g; if (g > 0 && k < M.steps.length - 1) { k++; draw(); } else if (g > 0) pick(pg, cur + 1); else if (k) { k--; draw(); } else if (cur) { pick(pg, cur - 1); k = Math.max(0, M.steps.length - 1); draw(); } }
+      else if (b.dataset.g) { const g = +b.dataset.g; if (g > 0 && k < M.steps.length - 1) { k++; draw(); } else if (g > 0) pick(pg, cur + 1); else if (k) { k--; draw(); } else if (cur) { pick(pg, cur - 1); if (!tool) { k = Math.max(0, M.steps.length - 1); draw(); } } }
     });
     const tick = () => { tabName(); marks(); const p = api.page(); if (p !== pg && document.querySelector('.mw-n')) pick(p, D.p[p] && D.p[p].length ? 0 : -1); };
     setInterval(tick, 250); tick();
