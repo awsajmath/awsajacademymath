@@ -333,3 +333,4 @@ wins over `keep`. cpa.js `keepList` reads it. It works on exit tickets too, whic
 - `seePics` / `makePics` beside `keep`: the same picture specs for the See it / Make it steps of that one problem, one entry per step of that stage
   (-1: the type's own picture). For problems where the type shows one still picture beside several different steps. `keep` numbers then point at the new ones.
 - grid `cir`: [[x, y, radius, color]] dots in rows (used by the compare-small `keep` pictures).
+- Pre-K: a PK problem with `keep` in steps-write shows those pictures (cpa.js `pre`); other PK problems have no stages, as before.

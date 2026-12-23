@@ -148,7 +148,10 @@
    "Add it to what is left.",
    "n = 14."
   ],
-  "answer": "n = 14. Check: 14 − 5 = 9."
+  "answer": "n = 14. Check: 14 − 5 = 9.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "y"]]}]}, {"k": "eq", "rows": ["9 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[14, "14", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "y"]]}]}, {"k": "eq", "rows": ["n = 14", "14 − 5 = 9"], "size": 32}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "y"]]}]}, {"k": "eq", "rows": ["n = 9 + 5"]}], [{"k": "bar", "rows": [{"parts": [[14, "n", "o"]]}, {"parts": [[9, "9", "b"], [5, "5", "y"]]}]}, {"k": "eq", "rows": ["n = ?", "? − 5 = 9"], "size": 32}]],
+  "makePics": [{"k": "gk", "p": [["cu", [[9, "b"]], {"per": 30}]]}, {"k": "gk", "p": [["cu", [[9, "b"], [5, "y"]], {"per": 30}]]}, [{"k": "gk", "p": [["cu", [[9, "b"], [5, "y"]], {"per": 30}]]}, {"k": "eq", "rows": ["n = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: n in n + 6 = 15.",
@@ -270,7 +273,10 @@
    "Add it to what is left.",
    "n = 25."
   ],
-  "answer": "n = 25. Check: 25 − 8 = 17."
+  "answer": "n = 25. Check: 25 − 8 = 17.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "y"]]}]}, {"k": "eq", "rows": ["17 + 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[25, "25", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "y"]]}]}, {"k": "eq", "rows": ["n = 25", "25 − 8 = 17"], "size": 32}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "y"]]}]}, {"k": "eq", "rows": ["n = 17 + 8"]}], [{"k": "bar", "rows": [{"parts": [[25, "n", "o"]]}, {"parts": [[17, "17", "b"], [8, "8", "y"]]}]}, {"k": "eq", "rows": ["n = ?", "? − 8 = 17"], "size": 32}]],
+  "makePics": [{"k": "gk", "p": [["cu", [[17, "b"]], {"per": 30}]]}, {"k": "gk", "p": [["cu", [[17, "b"], [8, "y"]], {"per": 30}]]}, [{"k": "gk", "p": [["cu", [[17, "b"], [8, "y"]], {"per": 30}]]}, {"k": "eq", "rows": ["n = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: n in 6 × n = 42.",
@@ -318,7 +324,9 @@
    "Work out what is left.",
    "n = 18."
   ],
-  "answer": "n = 18. Check: 18 + 12 = 30."
+  "answer": "n = 18. Check: 18 + 12 = 30.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[18, "n", "o"], [12, "12", "", "x"]]}]}, {"k": "eq", "rows": ["30 − 12 = ?"]}], [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[18, "18", "o"], [12, "12", "b"]]}]}, {"k": "eq", "rows": ["n = 18", "18 + 12 = 30"], "size": 32}]],
+  "seePics": [{"k": "eq", "rows": ["gets 12 more", "now has 30"], "size": 34}, {"k": "story", "nums": ["12", "30"], "q": "How many stickers did Sara have first?"}, {"k": "eq", "rows": ["n = stickers at first", "n + 12 = 30"], "size": 34}, -1, -1, [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[18, "n", "o"], [12, "12", "", "x"]]}]}, {"k": "eq", "rows": ["n = ?", "? + 12 = 30"], "size": 32}]]
  },
  "warm-3": {
   "goal": "We find: the output for input 6 and rule × 4.",
@@ -351,7 +359,9 @@
    "1 group is the unknown.",
    "n = 8."
   ],
-  "answer": "5 × n = 40, n = 8. Check: 5 × 8 = 40."
+  "answer": "5 × n = 40, n = 8. Check: 5 × 8 = 40.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[40, "40", "g"]]}, {"n": [5, 8, "n", "o"]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "g"]]}, {"n": [5, 8, "8", "o"]}]}, {"k": "eq", "rows": ["5 × n = 40", "n = 8", "5 × 8 = 40"], "size": 30}]],
+  "seePics": [{"k": "eq", "rows": ["5 boxes", "40 pens in all"], "size": 34}, {"k": "story", "nums": ["5", "40"], "q": "How many pens are in each box?"}, [{"k": "bar", "rows": [{"n": [5, 8, "n", "o"]}]}, {"k": "eq", "rows": ["n = pens in 1 box"], "size": 32}], -1, -1, [{"k": "bar", "rows": [{"parts": [[40, "40", "g"]]}, {"n": [5, 8, "n", "o"]}]}, {"k": "eq", "rows": ["? × n = ?", "n = ?", "5 × ? = 40"], "size": 30}]]
  },
  "pre-1": {
   "goal": "We find: the inverse of × 4.",

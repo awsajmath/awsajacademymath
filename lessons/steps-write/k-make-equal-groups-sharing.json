@@ -52,7 +52,7 @@
   "goal": "We find: double 4.",
   "steps": [
    "Double 4 is 4 + 4.",
-   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
+   "Count 4 dots. Then count on 4 more.",
    "So double 4 is 8."
   ],
   "why": "Double means the same again: 4 and 4 more.",
@@ -61,7 +61,8 @@
    "4 and 4 more.",
    "Double 4 is 8."
   ],
-  "answer": "Double 4 is 8."
+  "answer": "Double 4 is 8.",
+  "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 0, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "exit-0": {
   "goal": "We find: how many in each group when we share 12 into 3.",

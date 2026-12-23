@@ -131,7 +131,8 @@
    "3 × 8 = 24.",
    "The blue rope is 24 m."
   ],
-  "answer": "3 × 8 = 24. The blue rope is 24 m."
+  "answer": "3 × 8 = 24. The blue rope is 24 m.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "red", "parts": [[8, "8 m", "r"]]}, {"lab": "blue", "n": [3, 8, "8", "b"], "under": [[0, 2, "24 m"]]}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}]]
  },
  "warm-1": {
   "goal": "We find: 3/8 + 2/8.",

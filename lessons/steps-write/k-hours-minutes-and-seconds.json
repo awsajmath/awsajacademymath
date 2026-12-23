@@ -89,7 +89,8 @@
    "1 hour is longer.",
    "1 minute is shorter."
   ],
-  "answer": "False. 1 hour is longer than 1 minute."
+  "answer": "False. 1 hour is longer than 1 minute.",
+  "keep": [-1, 0, 1, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
  },
  "youdo-3": {
   "goal": "We find: the longer time, 1 second or 1 minute.",
@@ -483,5 +484,20 @@
     ["So circle all the things that are very short. They take seconds.", {"k": "own", "crop": [-6, -6, 658, 198]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: does 1 jump take seconds, minutes or hours?",
+  "steps": [
+   "Think about 1 jump. How long does it take?",
+   "1 jump is very short.",
+   "So 1 jump takes seconds. Circle seconds."
+  ],
+  "why": "Seconds are for very short things.",
+  "say": [
+   "1 jump is very short.",
+   "Seconds are very short."
+  ],
+  "answer": "seconds",
+  "keep": [{"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"], {"per": 3}]]}, {"k": "gk", "p": [["em", "🦘", "jump 1 time"]]}, {"k": "gk", "p": [["opt", [["very short", "now"], "long", "very long"], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["seconds", "now"], "minutes", "hours"], {"per": 3}]]}]
  }
 }

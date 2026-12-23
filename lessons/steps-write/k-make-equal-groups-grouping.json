@@ -111,7 +111,10 @@
    "Count the rings.",
    "3 groups of 10."
   ],
-  "answer": "There are 3 groups of 10."
+  "answer": "There are 3 groups of 10.",
+  "keep": [{"k": "arr", "r": 3, "c": 10, "hr": []}, {"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["? groups of 10"]}], [{"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["3 groups of 10", "30 ÷ 10 = 3"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 3, "c": 10, "hr": [0]}, {"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}, [{"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["? groups of 10"]}], [{"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}, {"k": "eq", "rows": ["30 ÷ 10 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 3, "c": 10, "hr": [0]}, {"k": "arr", "r": 3, "c": 10, "hr": [0, 1, 2]}]
  },
  "ido-0": {
   "goal": "We find: how many groups of 2 in 8.",
@@ -127,7 +130,10 @@
    "Count the rings.",
    "4 groups of 2."
   ],
-  "answer": "There are 4 groups of 2."
+  "answer": "There are 4 groups of 2.",
+  "keep": [{"k": "arr", "r": 2, "c": 4, "hc": []}, {"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}, [{"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}, {"k": "eq", "rows": ["4 groups of 2", "8 ÷ 2 = 4"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 4, "hc": [0]}, {"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}, [{"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}, {"k": "eq", "rows": ["8 ÷ 2 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 2, "c": 4, "hc": [0]}, {"k": "arr", "r": 2, "c": 4, "hc": [0, 1, 2, 3]}]
  },
  "wedo-0": {
   "goal": "We find: how many groups of 3 in 6.",
@@ -143,7 +149,10 @@
    "Count the rings.",
    "2 groups of 3."
   ],
-  "answer": "There are 2 groups of 3."
+  "answer": "There are 2 groups of 3.",
+  "keep": [{"k": "arr", "r": 2, "c": 3, "hr": []}, {"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}, [{"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}, {"k": "eq", "rows": ["? groups of 3"]}], [{"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}, {"k": "eq", "rows": ["2 groups of 3", "6 ÷ 3 = 2"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 3, "hr": [0]}, {"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}, [{"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}, {"k": "eq", "rows": ["? groups of 3"]}], [{"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}, {"k": "eq", "rows": ["6 ÷ 3 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 2, "c": 3, "hr": [0]}, {"k": "arr", "r": 2, "c": 3, "hr": [0, 1]}]
  },
  "wedo-1": {
   "goal": "We find: how many groups of 4 in 8.",
@@ -261,7 +270,10 @@
    "Count the rings.",
    "5 groups of 2."
   ],
-  "answer": "b) 5"
+  "answer": "b) 5",
+  "keep": [{"k": "arr", "r": 2, "c": 5, "hc": []}, {"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}, [{"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}, {"k": "cards", "items": ["a) 2", "b) 5", "c) 10"], "now": [1]}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 5, "hc": [0]}, {"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}, [{"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}, {"k": "cards", "items": ["a) 2", "b) 5", "c) 10"]}]],
+  "makePics": [-1, {"k": "arr", "r": 2, "c": 5, "hc": [0]}, {"k": "arr", "r": 2, "c": 5, "hc": [0, 1, 2, 3, 4]}]
  },
  "warm-3": {
   "goal": "We find: the number after 89.",

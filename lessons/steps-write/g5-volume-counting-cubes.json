@@ -4,7 +4,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 3 bars of 60.",
-   "3 groups of 60: 3 × 60 = 180.",
+   "Count in 60s: 3 groups of 60 is 3 × 60.",
    "So 3 minutes = 180 seconds."
   ],
   "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60.",
@@ -13,7 +13,8 @@
    "3 × 60 = 180.",
    "It is 180 seconds."
   ],
-  "answer": "3 minutes = 180 seconds."
+  "answer": "3 minutes = 180 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 seconds"}]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
@@ -221,7 +222,8 @@
    "The volume is 8 cm³."
   ],
   "answer": "The volume is 8 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["1, 2, 3, ..."]}], [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["1, 2, 3, 4, 5, 6, 7, 8", "8 cm³"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -293,7 +295,9 @@
    "4 × 5 = 20.",
    "20 × 3 = 60 cubes."
   ],
-  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes."
+  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
+  "keep": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, [{"k": "box", "l": 5, "w": 4, "h": 1, "labs": ["5", "4"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 = 20"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = ?"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = 60"]}]],
+  "seePics": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, -1, -1, [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 × 3 = ?"]}]]
  },
  "warm-2": {
   "goal": "We find: 3/4 of 12.",

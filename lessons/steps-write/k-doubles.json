@@ -95,7 +95,8 @@
    "4 in each part.",
    "Double 4 is 8."
   ],
-  "answer": "4. Double 4 is 8."
+  "answer": "4. Double 4 is 8.",
+  "keep": [0, {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "c": ["r", "b"]}]]}, 2, {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "c": ["r", "b"], "lab": "4"}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "youdo-2": {
   "goal": "We find: the number that doubles to make 4.",
@@ -166,7 +167,7 @@
   "steps": [
    "Double 2 means 2 and 2 more.",
    "Draw a ten frame. Draw 2 dots on top and 2 below.",
-   "Count the top row: 2. Count on along the bottom row: 3, 4.",
+   "Count the top row: 2. Then count on along the bottom row.",
    "So double 2 is 4."
   ],
   "why": "Double means the same again: 2 and 2 more.",
@@ -175,14 +176,15 @@
    "I count on from 2.",
    "Double 2 is 4."
   ],
-  "answer": "Double 2 is 4."
+  "answer": "Double 2 is 4.",
+  "keep": [{"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}]
  },
  "wedo-3": {
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 means 3 and 3 more.",
    "Draw a ten frame. Draw 3 dots on top and 3 below.",
-   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
+   "Count the top row: 3. Then count on along the bottom row.",
    "So double 3 is 6."
   ],
   "why": "Double means the same again: 3 and 3 more.",
@@ -191,7 +193,8 @@
    "I count on from 3.",
    "Double 3 is 6."
   ],
-  "answer": "Double 3 is 6."
+  "answer": "Double 3 is 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
  },
  "youdo-0": {
   "goal": "We find: double 1.",
@@ -223,7 +226,8 @@
    "The frame is empty.",
    "Double 0 is 0."
   ],
-  "answer": "Double 0 is 0."
+  "answer": "Double 0 is 0.",
+  "keep": [{"k": "gk", "p": [["eq", "{r:0} + {b:0}", 60]]}, 1, 1, {"k": "gk", "p": [["tf", 0, 0], ["eq", "{r:0} + {b:0} = [0]", 44]]}]
  },
  "warm-0": {
   "goal": "We find: how many cubes.",

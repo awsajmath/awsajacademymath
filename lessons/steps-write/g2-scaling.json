@@ -195,7 +195,8 @@
    "5 × 8 = 40.",
    "The blue rope is 40 m."
   ],
-  "answer": "5 × 8 = 40. The blue rope is 40 m."
+  "answer": "5 × 8 = 40. The blue rope is 40 m.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "red", "parts": [[8, "8 m", "r"]]}, {"lab": "blue", "n": [5, 8, "8", "b"], "under": [[0, 4, "40 m"]]}]}, {"k": "eq", "rows": ["5 × 8 = 40"]}]]
  },
  "youdo-4": {
   "goal": "We find: how many apples Ebtisam has.",

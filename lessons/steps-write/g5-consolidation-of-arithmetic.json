@@ -377,7 +377,9 @@
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "56 × 24 = 1,344."
+  "answer": "56 × 24 = 1,344.",
+  "keep": [{"k": "col", "op": "×", "rows": ["56", "24"], "heads": true}, {"k": "col", "op": "×", "rows": ["56", "24"], "heads": true, "more": ["224"]}, {"k": "col", "op": "×", "rows": ["56", "24"], "heads": true, "more": ["224", "1,120"]}, {"k": "col", "op": "×", "rows": ["56", "24"], "heads": true, "more": ["224", "1,120"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["56", "24"], "heads": true, "more": ["224", "1,120"], "ans": "1,344"}],
+  "makePics": [-1, -1, {"k": "area", "w": [50, 6], "h": [20, 4], "cells": [["10 flats", "12 rods"], ["20 rods", "24 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "32", "24"], ["exchange cubes", "10", "34", "4"], ["exchange rods", "13", "?", "4"]], "first": true}]
  },
  "youdo-4": {
   "goal": "We find: 2/5 + 1/5.",

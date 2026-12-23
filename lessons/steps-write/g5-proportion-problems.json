@@ -276,7 +276,8 @@
    "Do ÷ 4 to the cost.",
    "QR 1: circle b)."
   ],
-  "answer": "b) QR 1"
+  "answer": "b) QR 1",
+  "keep": [1, 2, 3, [{"k": "dline", "top": ["stickers", 0, 2, 8], "bot": ["QR", 0, 1, 4], "at": [0, 2, 8], "jumps": [[2, 1, "÷ 4"], [2, 1, "÷ 4", "b"]]}, {"k": "cards", "items": ["a) QR 2", "b) QR 1", "c) QR 0.50", "d) QR 8"], "now": [1]}]]
  },
  "pre-1": {
   "goal": "We find: the missing number in 4 × ? = 12.",

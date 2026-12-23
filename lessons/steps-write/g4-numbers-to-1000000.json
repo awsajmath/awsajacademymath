@@ -248,7 +248,8 @@
    "Count its place.",
    "70,000, 7,000, 70."
   ],
-  "answer": "70,000; 7,000; 70"
+  "answer": "70,000; 7,000; 70",
+  "seePics": [-1, -1, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["472,692", "47,964", "23,671"], "ring": [[0, "TTh"], [1, "Th"], [2, "T"]]}, {"k": "tab", "head": ["number", "the 7 is worth"], "rows": [["472,692", "?"], ["47,964", "?"], ["23,671", "?"]]}]
  },
  "wedo-3": {
   "goal": "We decide: which number has an 8 in the thousands place?",
