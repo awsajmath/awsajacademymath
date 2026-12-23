@@ -114,7 +114,7 @@
     const out = [], P = s => parseFloat(String(s).replace(/,/g, '')), RE = new RegExp(`QR\\s*(${NN})(?:\\s*(?:and\\s*)?(\\d+)\\s*dh)?|(?<![\\d.,/])(${NN})\\s*(${UALL})(?![a-zA-Z])(?:\\s*(?:and\\s*)?(\\d+)\\s*(${UALL})(?![a-zA-Z²³]))?(?![²³])`, 'g');
     let m; while ((m = RE.exec(t))) {
       if (m[1] != null) { const d = /\.(\d\d)$/.exec(m[1]); if (d && +d[1]) out.push({ u: 'QR', v: P(m[1]), i: m.index, e: RE.lastIndex }); else out.push(m[2] != null ? { u: 'QR', v: P(m[1]), u2: 'dh', v2: +m[2], i: m.index, e: RE.lastIndex } : { u: 'QR', v: P(m[1]), i: m.index, e: RE.lastIndex }); continue; }
-      const u = unitOf(m[4]), u2 = m[6] ? unitOf(m[6]) : null, ok = u2 && /[a-zA-Z]\s/.test(m[0].slice(m[3].length).trim()) && U[u][2] === U[u2][2] && U[u][3] > U[u2][3] && +m[5] < U[u][3] / U[u2][3];
+      const u = unitOf(m[4]), u2 = m[6] ? unitOf(m[6]) : null, ok = u2 && /[a-zA-Z]\s/.test(m[0].slice(m[3].length).trim()) && U[u][2] === U[u2][2] && U[u][3] > U[u2][3] && +m[5] < U[u][3] / U[u2][3] && !(u === 'h' && u2 === 's');      // "1 hour and 100 seconds" is the end of a list, not one time
       if (u2 && !ok) { RE.lastIndex = m.index + m[0].length - m[0].slice(m[0].indexOf(m[4], m[3].length) + m[4].length).length; }
       out.push(ok ? { u, v: P(m[3]), u2, v2: +m[5], i: m.index, e: RE.lastIndex } : { u, v: P(m[3]), i: m.index, e: RE.lastIndex });
     }
