@@ -148,7 +148,10 @@
    "Write 0 in the ones.",
    "7 ÷ 10 = 0.7."
   ],
-  "answer": "7 ÷ 10 = 0.7."
+  "answer": "7 ÷ 10 = 0.7.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.7"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "?.7"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "0.7"]], "ring": [[1, "O"], [1, "t"]]}],
+  "seePics": [{"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.7"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "?.7"]]}, {"k": "eq", "rows": ["? ÷ 10 = 0.8"]}, {"k": "pv", "cols": "O . t", "rows": [["", "0.8"], ["× 10", "?"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "O . t", "cnt": [{"O": 7}, {}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 7}, {"t": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 7}, {"t": 7}], "gone": {"O": 7}, "hl": ["t"]}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 7}], "rows": ["?.?"]}, {"k": "eq", "rows": ["? ÷ 10 = 0.8"]}, {"k": "pv", "cols": "O . t", "rows": [["", "0.8"], ["× 10", "?"]], "move": [0, 1]}]
  },
  "exit-0": {
   "goal": "We find: 7 ÷ 10.",
@@ -199,7 +202,10 @@
    "Write 0 in the ones.",
    "9 ÷ 10 = 0.9."
   ],
-  "answer": "9 ÷ 10 = 0.9."
+  "answer": "9 ÷ 10 = 0.9.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "_.9"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "?.9"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "0.9"]], "ring": [[1, "O"], [1, "t"]]}],
+  "seePics": [{"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "_.9"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "9"], ["÷ 10", "?.9"]]}],
+  "makePics": [{"k": "pv", "cols": "O . t", "cnt": [{"O": 9}, {}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 9}, {"t": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 9}, {"t": 9}], "gone": {"O": 9}, "hl": ["t"]}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 9}], "rows": ["?.?"]}]
  },
  "ido-2": {
   "goal": "We find: 3 ÷ 10 on the place value chart.",
@@ -332,9 +338,9 @@
  "youdo-7": {
   "goal": "We find: how much rice is in each bag.",
   "steps": [
-   "Add: 4 + 3 = 7 kg.",
+   "Put the rice together: 4 + 3 = 7 kg.",
    "Share 7 kg into 10 equal bags: 7 ÷ 10.",
-   "÷ 10: the 7 moves 1 place right. 0.7.",
+   "To divide by 10, move the 7 one place right.",
    "So there is 0.7 kg of rice in each bag."
   ],
   "why": "10 bags of 0.7 kg make 7 kg: 0.7 × 10 = 7.",
@@ -343,7 +349,8 @@
    "7 ÷ 10 = 0.7.",
    "0.7 kg in each bag."
   ],
-  "answer": "There is 0.7 kg of rice in each bag."
+  "answer": "There is 0.7 kg of rice in each bag.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[4, "4 kg", "r"], [3, "3 kg", "b"]]]], {"top": "7 kg"}], ["eq", "4 + 3 = [7]", 34]]}, {"k": "gk", "p": [["bar", [["", [[1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"]]]], {"top": "7 kg"}], ["eq", "7 ÷ 10 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["7", ""], ["?", "?"]], {"pt": 0, "names": ["7 kg", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["7", ""], ["0", "7"]], {"pt": 0, "names": ["7 kg", "÷ 10"]}], ["eq", "7 ÷ 10 = [0.7]", 34]]}]
  },
  "warm-1": {
   "goal": "We find: 3 tenths as a decimal.",

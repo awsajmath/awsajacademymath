@@ -20,7 +20,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 3 bars of 60.",
-   "Add: 60 + 60 + 60 = 180.",
+   "Count in 60s: 60, 120. Then 60 more.",
    "So 3 minutes = 180 seconds."
   ],
   "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60.",
@@ -29,7 +29,8 @@
    "60 + 60 + 60 = 180.",
    "It is 180 seconds."
   ],
-  "answer": "3 minutes = 180 seconds."
+  "answer": "3 minutes = 180 seconds.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "60"], [1, 2, "60"], [2, 3, "60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 seconds"}]}]
  },
  "ido-0": {
   "goal": "We find: 8:45 a.m. on the 24-hour clock.",
@@ -148,7 +149,7 @@
    "Start at 11:30 p.m.",
    "Jump on 1 hour to 12:30 a.m.",
    "Jump on 15 minutes to 12:45 a.m.",
-   "12:45 a.m. is just after midnight. Midnight is 00: 00:45.",
+   "It is just after midnight. On the 24-hour clock, the hour is 00.",
    "So 1 hour 15 minutes later it is 00:45."
   ],
   "why": "From 11:30 p.m. to 12:45 a.m. is 1 hour and 15 minutes.",
@@ -157,7 +158,8 @@
    "Jump the hours first.",
    "It ends at 12:45 a.m."
   ],
-  "answer": "1 hour 15 minutes later it is 00:45."
+  "answer": "1 hour 15 minutes later it is 00:45.",
+  "keep": [{"k": "open", "stops": ["11:30", "", "?"], "at": [0.0, 76.9, 100.0]}, {"k": "open", "stops": ["11:30", "12:30", "?"], "at": [0.0, 76.9, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["11:30", "12:30", "12:45"], "at": [0.0, 76.9, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "12", "45", "a.m."], ["24-hour", "00", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "12", "45", "a.m."], ["24-hour", "00", "45", ""]], "first": true}]
  },
  "youdo-0": {
   "goal": "We find: 4:00 p.m. on the 24-hour clock.",
@@ -277,7 +279,7 @@
    "Start at 7:30 a.m.",
    "Jump on 6 hours to 1:30 p.m.",
    "Jump on 30 minutes to 2:00 p.m.",
-   "It is p.m. Count on 12 hours: 2 + 12 = 14.",
+   "It is p.m. Count on 12 hours: 2 + 12.",
    "So school ends at 14:00."
   ],
   "why": "From 7:30 a.m. to 2:00 p.m. is 6 hours and 30 minutes.",
@@ -286,7 +288,8 @@
    "Jump the hours first.",
    "It ends at 2:00 p.m."
   ],
-  "answer": "School ends at 14:00."
+  "answer": "School ends at 14:00.",
+  "keep": [{"k": "open", "stops": ["7:30", "", "?"], "at": [0.0, 79.4, 100.0]}, {"k": "open", "stops": ["7:30", "1:30", "?"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"]]}, {"k": "open", "stops": ["7:30", "1:30", "2:00"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"], [1, 2, "+30 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "?", "00", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "14", "00", ""]], "first": true}]
  },
  "youdo-7": {
   "goal": "We decide: why ‘always add 12’ is wrong.",
@@ -423,7 +426,7 @@
    "Start at 10:30 a.m.",
    "Jump on 4 hours to 2:30 p.m.",
    "Jump on 15 minutes to 2:45 p.m.",
-   "It is p.m. Count on 12 hours: 2 + 12 = 14.",
+   "It is p.m. Count on 12 hours: 2 + 12.",
    "So the trip ends at 14:45."
   ],
   "why": "From 10:30 a.m. to 2:45 p.m. is 4 hours and 15 minutes.",
@@ -432,7 +435,8 @@
    "Jump the hours first.",
    "It ends at 2:45 p.m."
   ],
-  "answer": "The trip ends at 14:45."
+  "answer": "The trip ends at 14:45.",
+  "keep": [{"k": "open", "stops": ["10:30", "", "?"], "at": [0.0, 79.7, 100.0]}, {"k": "open", "stops": ["10:30", "2:30", "?"], "at": [0.0, 79.7, 100.0], "jumps": [[0, 1, "+4 h"]]}, {"k": "open", "stops": ["10:30", "2:30", "2:45"], "at": [0.0, 79.7, 100.0], "jumps": [[0, 1, "+4 h"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "45", "p.m."], ["24-hour", "?", "45", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "45", "p.m."], ["24-hour", "14", "45", ""]], "first": true}]
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

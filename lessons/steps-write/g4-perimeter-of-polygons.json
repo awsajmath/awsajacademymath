@@ -188,7 +188,8 @@
    "The perimeter is 25 cm."
   ],
   "answer": "The perimeter is 25 cm.",
-  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, [{"k": "shape", "shapes": [{"reg": 5, "sides": ["5 cm", "5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "eq", "rows": ["5 × 5 = ?"]}], {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "ask": [25]}, [{"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": 5, "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]]}, {"k": "eq", "rows": ["5 × 5 = 25"]}]]
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the rectangle.",

@@ -239,7 +239,9 @@
    "Make the other side the same.",
    "The missing number is 5."
   ],
-  "answer": "17 − 5 = 10 + 2. The missing number is 5."
+  "answer": "17 − 5 = 10 + 2. The missing number is 5.",
+  "keep": [0, 1, 2, 3, [{"k": "line", "lo": 10, "hi": 18, "step": 1, "jumps": [[17, 16, "1"], [16, 15, "2"], [15, 14, "3"], [14, 13, "4"], [13, 12, "5"]], "ring": [17, 12]}, {"k": "eq", "rows": ["17 − 5 = 10 + 2"]}]],
+  "seePics": [-1, [{"k": "bal", "l": ["17", "− ?"], "r": ["10", "+ 2"]}, {"k": "eq", "rows": ["10 + 2 = ?"]}], [{"k": "bal", "l": ["17", "− ?"], "r": ["12"]}, {"k": "eq", "rows": ["17 − ? = 12"]}], [{"k": "line", "lo": 10, "hi": 18, "step": 1, "jumps": [[17, 16, ""], [16, 15, ""], [15, 14, ""], [14, 13, ""], [13, 12, ""]], "ring": [17, 12]}, {"k": "eq", "rows": ["17 − ? = 12"]}], [{"k": "line", "lo": 10, "hi": 18, "step": 1, "jumps": [[17, 16, "1"], [16, 15, "2"], [15, 14, "3"], [14, 13, "4"], [13, 12, "?"]], "ring": [17, 12]}, {"k": "eq", "rows": ["17 − ? = 10 + 2"]}]]
  },
  "youdo-2": {
   "goal": "We find: the part-whole model for 9 and the missing number in 56 − 9 = 50 − ?.",

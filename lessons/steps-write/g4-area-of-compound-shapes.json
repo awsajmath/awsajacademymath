@@ -28,7 +28,8 @@
    "Count in 5s, 3 jumps.",
    "The area is 15 cm²."
   ],
-  "answer": "The area is 15 cm²."
+  "answer": "The area is 15 cm².",
+  "keep": [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["5 × 3 = ?"], "size": 36}], 0, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["5 × 3 = 15", "Area = 15 cm²"], "size": 32}]]
  },
  "pre-2": {
   "goal": "We find: the area of the rectangle.",
@@ -44,7 +45,8 @@
    "Count in 9s, 4 jumps.",
    "The area is 36 m²."
   ],
-  "answer": "The area is 36 m²."
+  "answer": "The area is 36 m².",
+  "keep": [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 m", "side": "4 m"}, [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 m", "side": "4 m"}, {"k": "eq", "rows": ["9 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 m", "side": "4 m"}, {"k": "eq", "rows": ["9 × 4 = 36", "Area = 36 m²"], "size": 32}]]
  },
  "ido-0": {
   "goal": "We find: the area of the shape.",

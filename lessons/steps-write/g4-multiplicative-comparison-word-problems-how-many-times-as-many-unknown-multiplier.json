@@ -3,7 +3,7 @@
   "goal": "We find: the time 15 minutes before 9:00.",
   "steps": [
    "Start at 9:00. Count back.",
-   "Jump back 15 minutes to 8:45.",
+   "Jump back 15 minutes. Where do you land?",
    "So 15 minutes before 9:00 is 8:45."
   ],
   "why": "From 8:45 to 9:00 is 15 minutes.",
@@ -12,7 +12,8 @@
    "Count back 15 minutes.",
    "It starts at 8:45."
   ],
-  "answer": "15 minutes before 9:00 is 8:45."
+  "answer": "15 minutes before 9:00 is 8:45.",
+  "keep": [{"k": "open", "stops": ["?", "9:00"], "at": [0.0, 100.0]}, {"k": "open", "stops": ["?", "9:00"], "at": [0.0, 100.0], "jumps": [[1, 0, "−15 min"]]}, {"k": "gk", "p": [["nl", 525, 540, 15, {"j": [[540, 525, "−15 min", 1]], "m": {"540": "r", "525": "b"}, "n": {"540": "9:00", "525": "8:45"}}]]}]
  },
  "warm-0": {
   "goal": "We find: 56 ÷ 7 = ?",
@@ -219,7 +220,8 @@
    "The rope is 5 times as long."
   ],
   "answer": "n = 45 ÷ 9 = 5. The rope is 5 times as long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["rope: 45 feet", "string: 9 feet"], "size": 34}, {"k": "story", "nums": ["45 feet", "9 feet"], "q": "How many times as long is the rope?"}, {"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[45, "", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[45, "45", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[45, "45", "b"]]}]}, {"k": "eq", "rows": ["45 ÷ 9 = ?"]}], [{"k": "bar", "rows": [{"lab": "string", "parts": [[9, "9", "r"]]}, {"lab": "rope", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "45"}]}, {"k": "eq", "rows": ["n = 45 ÷ 9 = 5"]}]]
  },
  "exit-1": {
   "goal": "We find: how much money Saad has.",
@@ -289,7 +291,9 @@
    "40 ÷ 5 = 8.",
    "The book costs QR 8."
   ],
-  "answer": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8."
+  "answer": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8.",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "?", "y"]]}, {"lab": "Game", "n": [5, 8, "?", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "8", "y"]]}, {"lab": "Game", "n": [5, 8, "8", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["b = 40 ÷ 5 = 8"]}]],
+  "seePics": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "?", "y"]]}, {"lab": "Game", "n": [5, 8, "?", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "?", "y"]]}, {"lab": "Game", "n": [5, 8, "?", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?", "b = ?"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: how many times as many apples Saad has.",
@@ -325,7 +329,9 @@
    "90 ÷ 9 = 10.",
    "The helmet costs QR 10."
   ],
-  "answer": "h = 90 ÷ 9 = 10. The helmet costs QR 10."
+  "answer": "h = 90 ÷ 9 = 10. The helmet costs QR 10.",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "?", "y"]]}, {"lab": "Bike", "n": [9, 10, "?", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["90 ÷ 9 = ?"]}], [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "10", "y"]]}, {"lab": "Bike", "n": [9, 10, "10", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["h = 90 ÷ 9 = 10"]}]],
+  "seePics": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "?", "y"]]}, {"lab": "Bike", "n": [9, 10, "?", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["90 ÷ 9 = ?"]}], [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "?", "y"]]}, {"lab": "Bike", "n": [9, 10, "?", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["90 ÷ 9 = ?", "90 = 9 × ?"], "size": 34}]]
  },
  "youdo-5": {
   "goal": "We find: how many times as many books Tariq read.",
@@ -343,7 +349,8 @@
    "42 ÷ 6 = 7.",
    "Tariq read 7 times as many."
   ],
-  "answer": "42 = n × 6. n = 42 ÷ 6 = 7. Tariq read 7 times as many."
+  "answer": "42 = n × 6. n = 42 ÷ 6 = 7. Tariq read 7 times as many.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Maha", "parts": [[6, "6", "r"]]}, {"lab": "Tariq", "n": [7, 6, "6", "b"], "under": [[0, 6, "42"]]}]}, {"k": "eq", "rows": ["42 = n × 6", "n = 7"], "size": 34}]]
  },
  "youdo-3": {
   "goal": "We find: how many times as much the jacket costs.",
@@ -363,140 +370,15 @@
   "pic": {
    "fp": "1tgmrb3",
    "make": [
-    [
-     "Build the shirt: 1 row of 8 cubes.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube"
-     }
-    ],
-    [
-     "Build the jacket: 56 cubes. Make rows of 8 under each other.",
-     {
-      "k": "arr",
-      "r": 7,
-      "c": 8,
-      "top": "jacket: 56",
-      "as": "cube"
-     }
-    ],
-    [
-     "Put the shirt row on the first jacket row. How many shirt rows make the jacket?",
-     {
-      "k": "arr",
-      "r": 7,
-      "c": 8,
-      "top": "jacket: 56",
-      "hr": [
-       0
-      ],
-      "as": "cube"
-     }
-    ]
+    ["Build the shirt: 1 row of 8 cubes.", {"k": "arr", "r": 1, "c": 8, "as": "cube"}],
+    ["Build the jacket: 56 cubes. Make rows of 8 under each other.", {"k": "arr", "r": 7, "c": 8, "top": "jacket: 56", "as": "cube"}],
+    ["Put the shirt row on the first jacket row. How many shirt rows make the jacket?", {"k": "arr", "r": 7, "c": 8, "top": "jacket: 56", "hr": [0], "as": "cube"}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR 8 and QR 56.",
-     {
-      "k": "story",
-      "nums": [
-       "QR 8",
-       "QR 56"
-      ],
-      "q": "How many times as much is the jacket?"
-     }
-    ],
-    [
-     "Draw a short bar for the shirt and a long bar for the jacket.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "shirt",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "jacket",
-        "parts": [
-         [
-          56,
-          "56",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the jacket bar into parts as long as the shirt bar: parts of 8.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "shirt",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "jacket",
-        "n": [
-         7,
-         8,
-         "8",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So count the parts of 8. Circle the card with that many times.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "shirt",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "jacket",
-        "n": [
-         7,
-         8,
-         "8",
-         "g"
-        ],
-        "under": [
-         [
-          0,
-          6,
-          "? times 8"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle QR 8 and QR 56.", {"k": "story", "nums": ["QR 8", "QR 56"], "q": "How many times as much is the jacket?"}],
+    ["Draw a short bar for the shirt and a long bar for the jacket.", {"k": "bar", "rows": [{"lab": "shirt", "parts": [[8, "8", "o"]]}, {"lab": "jacket", "parts": [[56, "56", "w"]]}]}],
+    ["Cut the jacket bar into parts as long as the shirt bar: parts of 8.", {"k": "bar", "rows": [{"lab": "shirt", "parts": [[8, "8", "o"]]}, {"lab": "jacket", "n": [7, 8, "8", "g"]}]}],
+    ["So count the parts of 8. Circle the card with that many times.", {"k": "bar", "rows": [{"lab": "shirt", "parts": [[8, "8", "o"]]}, {"lab": "jacket", "n": [7, 8, "8", "g"], "under": [[0, 6, "? times 8"]]}]}]
    ]
   }
  },
@@ -518,184 +400,16 @@
   "pic": {
    "fp": "12d00ku",
    "make": [
-    [
-     "Build a row of 8 cubes for Ali.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube"
-     }
-    ],
-    [
-     "Build 32 cubes for Bilal in rows of 8. How many of Ali's rows is that?",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 8,
-      "top": "Bilal: 32",
-      "as": "cube"
-     }
-    ],
-    [
-     "Take away 1 row, the same as Ali. Count the other cubes. This is how many more.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 8,
-      "top": "Bilal: 32",
-      "xo": 8,
-      "as": "cube"
-     }
-    ]
+    ["Build a row of 8 cubes for Ali.", {"k": "arr", "r": 1, "c": 8, "as": "cube"}],
+    ["Build 32 cubes for Bilal in rows of 8. How many of Ali's rows is that?", {"k": "arr", "r": 4, "c": 8, "top": "Bilal: 32", "as": "cube"}],
+    ["Take away 1 row, the same as Ali. Count the other cubes. This is how many more.", {"k": "arr", "r": 4, "c": 8, "top": "Bilal: 32", "xo": 8, "as": "cube"}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 32 marbles, 8 and 24 times.",
-     {
-      "k": "story",
-      "nums": [
-       "32 marbles",
-       "8",
-       "24 times"
-      ],
-      "q": "Is it true: 24 times as many?"
-     }
-    ],
-    [
-     "Draw a bar for Ali: 8. Draw a bar for Bilal: 32.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Ali",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "Bilal",
-        "parts": [
-         [
-          32,
-          "32",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Khawla did 32 − 8 = 24. This is the extra part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Ali",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "Bilal",
-        "parts": [
-         [
-          8,
-          "8",
-          "w"
-         ],
-         [
-          24,
-          "24 more",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Times as many: cut the bar into copies of 8. How many copies?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Ali",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "Bilal",
-        "n": [
-         4,
-         8,
-         "8",
-         "g"
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "? times 8"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So look at both pictures. Is 24 \"times as many\"? Circle True or False.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Bilal",
-        "parts": [
-         [
-          8,
-          "8",
-          "w"
-         ],
-         [
-          24,
-          "24 more",
-          "y"
-         ]
-        ]
-       },
-       {
-        "lab": "Bilal",
-        "n": [
-         4,
-         8,
-         "8",
-         "g"
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "? times 8"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 32 marbles, 8 and 24 times.", {"k": "story", "nums": ["32 marbles", "8", "24 times"], "q": "Is it true: 24 times as many?"}],
+    ["Draw a bar for Ali: 8. Draw a bar for Bilal: 32.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "8", "o"]]}, {"lab": "Bilal", "parts": [[32, "32", "w"]]}]}],
+    ["Khawla did 32 − 8 = 24. This is the extra part.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "8", "o"]]}, {"lab": "Bilal", "parts": [[8, "8", "w"], [24, "24 more", "y"]]}]}],
+    ["Times as many: cut the bar into copies of 8. How many copies?", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "8", "o"]]}, {"lab": "Bilal", "n": [4, 8, "8", "g"], "under": [[0, 3, "? times 8"]]}]}],
+    ["So look at both pictures. Is 24 \"times as many\"? Circle True or False.", {"k": "bar", "rows": [{"lab": "Bilal", "parts": [[8, "8", "w"], [24, "24 more", "y"]]}, {"lab": "Bilal", "n": [4, 8, "8", "g"], "under": [[0, 3, "? times 8"]]}]}]
    ]
   }
  },
@@ -717,167 +431,17 @@
   "pic": {
    "fp": "1ep1v5w",
    "make": [
-    [
-     "Build a row of 6 cubes for the cat.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 6,
-      "as": "cube"
-     }
-    ],
-    [
-     "Build 48 cubes for the dog in rows of 6.",
-     {
-      "k": "arr",
-      "r": 8,
-      "c": 6,
-      "top": "dog: 48",
-      "as": "cube"
-     }
-    ],
-    [
-     "Times: how many cat rows make the dog?",
-     {
-      "k": "arr",
-      "r": 8,
-      "c": 6,
-      "top": "dog: 48",
-      "hr": [
-       0
-      ],
-      "as": "cube"
-     }
-    ],
-    [
-     "More: take away 6, the same as the cat. How many cubes are left?",
-     {
-      "k": "arr",
-      "r": 8,
-      "c": 6,
-      "top": "48 − 6 = ?",
-      "xo": 6,
-      "as": "cube"
-     }
-    ]
+    ["Build a row of 6 cubes for the cat.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}],
+    ["Build 48 cubes for the dog in rows of 6.", {"k": "arr", "r": 8, "c": 6, "top": "dog: 48", "as": "cube"}],
+    ["Times: how many cat rows make the dog?", {"k": "arr", "r": 8, "c": 6, "top": "dog: 48", "hr": [0], "as": "cube"}],
+    ["More: take away 6, the same as the cat. How many cubes are left?", {"k": "arr", "r": 8, "c": 6, "top": "48 − 6 = ?", "xo": 6, "as": "cube"}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 48 pounds and 6 pounds.",
-     {
-      "k": "story",
-      "nums": [
-       "48 pounds",
-       "6 pounds"
-      ],
-      "q": "How many more? How many times as heavy?"
-     }
-    ],
-    [
-     "Draw a bar for the cat: 6. Draw a bar for the dog: 48.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "cat",
-        "parts": [
-         [
-          6,
-          "6",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "dog",
-        "parts": [
-         [
-          48,
-          "48",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "How many more? Look at the extra part of the dog bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "cat",
-        "parts": [
-         [
-          6,
-          "6",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "dog",
-        "parts": [
-         [
-          6,
-          "6",
-          "w"
-         ],
-         [
-          42,
-          "? more",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "How many times? Cut the dog bar into parts of 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "cat",
-        "parts": [
-         [
-          6,
-          "6",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "dog",
-        "n": [
-         8,
-         6,
-         "6",
-         "g"
-        ],
-        "under": [
-         [
-          0,
-          7,
-          "? times 6"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write 2 answers: how many more, and how many times as heavy.",
-     {
-      "k": "eq",
-      "rows": [
-       "48 − 6 = ?",
-       "48 ÷ 6 = ?"
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 48 pounds and 6 pounds.", {"k": "story", "nums": ["48 pounds", "6 pounds"], "q": "How many more? How many times as heavy?"}],
+    ["Draw a bar for the cat: 6. Draw a bar for the dog: 48.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[6, "6", "o"]]}, {"lab": "dog", "parts": [[48, "48", "w"]]}]}],
+    ["How many more? Look at the extra part of the dog bar.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[6, "6", "o"]]}, {"lab": "dog", "parts": [[6, "6", "w"], [42, "? more", "y"]]}]}],
+    ["How many times? Cut the dog bar into parts of 6.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[6, "6", "o"]]}, {"lab": "dog", "n": [8, 6, "6", "g"], "under": [[0, 7, "? times 6"]]}]}],
+    ["So write 2 answers: how many more, and how many times as heavy.", {"k": "eq", "rows": ["48 − 6 = ?", "48 ÷ 6 = ?"]}]
    ]
   }
  }

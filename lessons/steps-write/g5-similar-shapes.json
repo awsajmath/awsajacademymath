@@ -137,7 +137,9 @@
    "12 cm and 8 cm.",
    "Perimeter: 40 cm."
   ],
-  "answer": "40 cm"
+  "answer": "40 cm",
+  "keep": [0, [{"k": "tab", "head": ["", "length", "width"], "rows": [["A", "3 cm", "2 cm"], ["B", "12 cm", "8 cm"]], "side": [[0, 1, "× 4"]]}, {"k": "eq", "rows": ["3 × 4 = 12", "2 × 4 = 8"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["12 cm", "8 cm", "12 cm", "8 cm"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["12 + 8 + 12 + 8 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["12 cm", "8 cm", "12 cm", "8 cm"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["12 + 8 + 12 + 8 = 40", "40 cm"], "size": 34}]],
+  "seePics": [-1, -1, [{"k": "tab", "head": ["", "length", "width"], "rows": [["A", "3 cm", "2 cm"], ["B", "?", "?"]], "side": [[0, 1, "× 4"]]}, {"k": "eq", "rows": ["3 × 4 = ?", "2 × 4 = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["?", "?", "?", "?"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["? + ? + ? + ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["?", "?", "?", "?"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["perimeter = ? cm"]}]]
  },
  "warm-3": {
   "goal": "We find: 1 fourth + 2 fourths.",

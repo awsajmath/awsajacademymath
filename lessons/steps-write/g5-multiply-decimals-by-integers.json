@@ -128,7 +128,8 @@
    "0.06 is 100 times smaller.",
    "0.06 × 7 = 0.42."
   ],
-  "answer": "0.6 × 7 = 4.2 and 0.06 × 7 = 0.42."
+  "answer": "0.6 × 7 = 4.2 and 0.06 × 7 = 0.42.",
+  "keep": [0, 1, 2, -1]
  },
  "wedo-1": {
   "goal": "We find: how far Ahmed runs. 3.3 km every day for 3 days.",

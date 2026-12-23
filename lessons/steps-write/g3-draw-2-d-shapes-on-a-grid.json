@@ -196,7 +196,8 @@
    "Then notes to QR 5.",
    "QR 3 and 50 dh."
   ],
-  "answer": "QR 3 and 50 dh"
+  "answer": "QR 3 and 50 dh",
+  "keep": [{"k": "open", "stops": ["QR 1 and 50 dh", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 1 and 50 dh", "QR 2", "QR 5"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 3"], [0, 2, "QR 3 and 50 dh", "b"]]}]
  },
  "warm-1": {
   "goal": "We find: 11:40 plus 30 minutes.",

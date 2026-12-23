@@ -91,7 +91,8 @@
    "The perimeter is 32 inches."
   ],
   "answer": "The perimeter is 32 inches.",
-  "note": "The answer key is empty. The answer (32 inches) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (32 inches) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"n": [8, 4, "4 in", "y"]}]}, {"k": "line", "lo": 0, "hi": 32, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"]], "ask": [32]}, [{"k": "line", "lo": 0, "hi": 32, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"]], "h": 130}, {"k": "eq", "rows": ["8 × 4 = 32"], "h": 60}]]
  },
  "exit-1": {
   "goal": "We find: the length of 1 side.",

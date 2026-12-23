@@ -4,7 +4,7 @@
   "steps": [
    "1 hour is 60 minutes.",
    "Draw 3 bars of 60.",
-   "3 groups of 60: 3 × 60 = 180.",
+   "Count in 60s: 3 groups of 60 is 3 × 60.",
    "So 3 hours = 180 minutes."
   ],
   "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
@@ -13,7 +13,8 @@
    "3 × 60 = 180.",
    "It is 180 minutes."
   ],
-  "answer": "3 hours = 180 minutes."
+  "answer": "3 hours = 180 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 minutes"}]}]
  },
  "warm-2": {
   "goal": "We find: 1 third of 18.",
@@ -129,21 +130,24 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: 24 × 1,000.",
+  "goal": "We find: 24 × 1,000, then that number ÷ 100.",
   "steps": [
    "Write 24 in a place value chart: 2 tens and 4 ones.",
    "× 1,000: every digit moves 3 places to the left.",
-   "2 tens become 2 ten thousands. 4 ones become 4 thousands.",
-   "Write 0 in each empty place up to the ones.",
-   "So 24 × 1,000 = 24,000."
+   "Write 0 in each empty place: 24 × 1,000 = 24,000.",
+   "Now ÷ 100: every digit moves 2 places to the right.",
+   "So 24 × 1,000 = 24,000, and 24,000 ÷ 100 = 240."
   ],
-  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 24,000 ÷ 1,000 = 24.",
+  "why": "× 1,000 moves every digit 3 places left. ÷ 100 moves every digit 2 places right.",
   "say": [
    "× 1,000: 3 places left.",
-   "Write 0 in the ones.",
-   "24 × 1,000 = 24,000."
+   "÷ 100: 2 places right.",
+   "The output is 240."
   ],
-  "answer": "24 × 1,000 = 24,000."
+  "answer": "24 × 1,000 = 24,000. 24,000 ÷ 100 = 240.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["24"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["24", ["× 1,000", "24___"]], "move": [0, 1]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["24", ["× 1,000", "24,000"]]}, {"k": "eq", "rows": ["24 × 1,000 = 24,000"]}], {"k": "pv", "cols": "TTh Th H T O", "rows": ["24,000", ["÷ 100", "???"]], "move": [0, 1]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["24", ["× 1,000", "24,000"], ["÷ 100", "240"]]}, {"k": "eq", "rows": ["24,000 ÷ 100 = 240"]}]],
+  "seePics": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["24"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["24", ["× 1,000", "??___"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["24", ["× 1,000", "24___"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["24", ["× 1,000", "24???"]]}],
+  "makePics": [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 4, "T": 2}, {}]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 4, "T": 2}, {"Th": 1, "TTh": 1}], "gone": {"O": 1, "T": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 4, "T": 2}, {"Th": 4, "TTh": 2}], "gone": {"O": 4, "T": 2}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 4, "TTh": 2}], "rows": ["?????"]}]
  },
  "wedo-4": {
   "goal": "We decide: is × 10, then × 10 the same as × 20?",
@@ -191,7 +195,10 @@
    "10: 1 place. 100: 2 places.",
    "6,120, 61,200."
   ],
-  "answer": "612 × 10 = 6,120 and 612 × 100 = 61,200."
+  "answer": "612 × 10 = 6,120 and 612 × 100 = 61,200.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["612"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["612", ["× 10", "6,120"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["612", ["× 100", "61,200"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["612", ["× 10", "6,120"], ["× 100", "61,200"]]}],
+  "seePics": [-1, -1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["612", ["× 10", "612_"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["612", ["× 10", "612?"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["612", ["× 10", "612?"], ["× 100", "?????"]]}],
+  "makePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 2, "T": 1, "H": 6}, {"T": 1, "H": 1, "Th": 1}], "gone": {"O": 1, "T": 1, "H": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 2, "T": 1, "H": 6}, {"T": 2, "H": 1, "Th": 6}], "gone": {"O": 2, "T": 1, "H": 6}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 2, "H": 1, "Th": 6}], "rows": ["????"]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 2, "T": 1, "H": 6}, {"H": 2, "Th": 1, "TTh": 6}], "gone": {"O": 2, "T": 1, "H": 6}}]
  },
  "youdo-2": {
   "goal": "We find: 58 × 100.",
@@ -208,24 +215,28 @@
    "Write 0 in the ones.",
    "58 × 100 = 5,800."
   ],
-  "answer": "58 × 100 = 5,800."
+  "answer": "58 × 100 = 5,800.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["58"]}, {"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "58__"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "58??"]]}, [{"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "5,800"]]}, {"k": "eq", "rows": ["58 × 100 = 5,800"]}]],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": ["58"]}, {"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "58__"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["58", ["× 100", "58??"]]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"O": 8, "T": 5}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 8, "T": 5}, {"H": 1, "Th": 1}], "gone": {"O": 1, "T": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 8, "T": 5}, {"H": 8, "Th": 5}], "gone": {"O": 8, "T": 5}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "Th": 5}], "rows": ["????"]}]
  },
  "exit-0": {
-  "goal": "We find: one-tenth the size of 5,241.",
+  "goal": "We find: 5,241 × 100, and the number that is one-tenth the size of 52,410.",
   "steps": [
-   "One-tenth the size means ÷ 10.",
    "Write 5,241 in a place value chart.",
    "× 100: every digit moves 2 places to the left.",
    "Write 0 in each empty place up to the ones.",
-   "So one-tenth the size of 5,241 is 524,100."
+   "One-tenth the size of 52,410 means 52,410 ÷ 10. Every digit moves 1 place to the right.",
+   "So 5,241 × 100 = 524,100, and 5,241 is one-tenth the size of 52,410."
   ],
-  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 524,100 ÷ 100 = 5,241.",
+  "why": "× 100 moves every digit 2 places left. ÷ 10 moves every digit 1 place right.",
   "say": [
    "× 100: 2 places left.",
-   "Write 0 in the ones.",
-   "5,241 × 100 = 524,100."
+   "÷ 10: 1 place right.",
+   "5,241 is one-tenth of 52,410."
   ],
-  "answer": "One-tenth the size of 5,241 is 524,100."
+  "answer": "5,241 × 100 = 524,100. 5,241 is one-tenth the size of 52,410.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241"]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241", ["× 100", "5241??"]], "move": [0, 1]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241", ["× 100", "524,100"]], "ring": [[1, "T"], [1, "O"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["52,410", ["÷ 10", "????"]]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["52,410", ["÷ 10", "5,241"]], "move": [0, 1]}, {"k": "eq", "rows": ["5,241 × 100 = 524,100"]}]]
  },
  "exit-1": {
   "goal": "We find: 10 × 10.",
@@ -259,7 +270,10 @@
    "Write 0 in the ones.",
    "39,000 ÷ 100 = 390."
   ],
-  "answer": "39,000 ÷ 100 = 390."
+  "answer": "39,000 ÷ 100 = 390.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000", ["÷ 100", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000", ["÷ 100", "39_"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000", ["÷ 100", "39?"]]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000", ["÷ 100", "390"]]}, {"k": "eq", "rows": ["39,000 ÷ 100 = 390"]}]],
+  "seePics": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000", ["÷ 100", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["39,000", ["÷ 100", "39_"]]}],
+  "makePics": [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 9, "TTh": 3}, {}]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 9, "TTh": 3}, {"T": 1, "H": 1}], "gone": {"Th": 1, "TTh": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 9, "TTh": 3}, {"T": 9, "H": 3}], "gone": {"Th": 9, "TTh": 3}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 9, "H": 3}], "rows": ["???"]}]
  },
  "youdo-4": {
   "goal": "We find: 1,000 times the size of 85.",
@@ -345,7 +359,10 @@
    "2 places: 100.",
    "3 places: 1,000."
   ],
-  "answer": "100; 1,000."
+  "answer": "100; 1,000.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["63", ["× ?", "6,300"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["9,000", ["÷ ?", "9"]], "move": [0, 1]}, [{"k": "pv", "cols": "Th H T O", "rows": ["63", ["× 100", "6,300"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["9,000", ["÷ 1,000", "9"]]}]],
+  "seePics": [-1, {"k": "pv", "cols": "Th H T O", "rows": ["63", ["× ?", "6,300"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["9,000", ["÷ ?", "9"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["9,000", ["÷ ?", "9"]], "move": [0, 1]}],
+  "makePics": [-1, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 3}, {"H": 6, "T": 3}], "gone": {"T": 6, "O": 3}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 6, "T": 3}, {"Th": 6, "H": 3}], "gone": {"H": 6, "T": 3}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 3}, {"H": 6, "T": 3}, {"Th": 6, "H": 3}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9}, {"O": 9}]}, {"k": "pv", "cols": "Th H T O", "rows": ["9,000", ["÷ ?", "9"]], "move": [0, 1]}]
  },
  "youdo-0": {
   "goal": "We find: 47 × 1,000.",
@@ -425,7 +442,10 @@
    "52,000 ÷ 100 = 520.",
    "306 × 10 = 3,060."
   ],
-  "answer": "520; 3,060."
+  "answer": "520; 3,060.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["52,000", ["÷ 100", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "3,060"]], "move": [0, 1]}, {"k": "eq", "rows": ["520 × 100 = 52,000", "3,060 ÷ 10 = 306"]}],
+  "seePics": [-1, -1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["52,000", ["÷ 100", "52?"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["52?", ["× 100", "52,000"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["????", ["÷ 10", "306"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "???_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "306?"]]}],
+  "makePics": [-1, [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}]}, {"k": "eq", "rows": ["? × 100 = 52,000", "52,000 ÷ 100 = ?"]}], {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 1, "T": 1}], "gone": {"TTh": 1, "Th": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 5, "T": 2}], "gone": {"TTh": 5, "Th": 2}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["????", ["÷ 10", "306"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "???_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "306?"]]}]
  },
  "youdo-7": {
   "goal": "We find: why the 6 moves left in the pattern.",

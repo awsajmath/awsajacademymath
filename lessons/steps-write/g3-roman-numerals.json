@@ -127,7 +127,9 @@
    "The values get less. I add.",
    "LXXVI is 76."
   ],
-  "answer": "50 + 10 + 10 + 5 + 1 = 76. LXXVI = 76."
+  "answer": "50 + 10 + 10 + 5 + 1 = 76. LXXVI = 76.",
+  "keep": [0, {"k": "eq", "rows": ["LXX = [50 + 10 + 10]", "VI = ?"]}, {"k": "eq", "rows": ["LXX = 50 + 10 + 10", "VI = [5 + 1]"]}, {"k": "eq", "rows": ["50 + 10 + 10 + 5 + 1 = ?"]}, {"k": "eq", "rows": ["70 + 6 = 76", "LXXVI = 76"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["50 + 10 + 10 + 5 + 1 = ?"]}, {"k": "eq", "rows": ["LXXVI = ?"]}]
  },
  "ido-1": {
   "goal": "We find: XL, VI and XLVI as numbers.",
@@ -144,7 +146,9 @@
    "XL is 40. VI is 6.",
    "XLVI is 46."
   ],
-  "answer": "XL = 40. VI = 6. XLVI = 46."
+  "answer": "XL = 40. VI = 6. XLVI = 46.",
+  "keep": [0, {"k": "eq", "rows": ["XL = [50 − 10]", "VI = ?"]}, {"k": "eq", "rows": ["XL = 50 − 10", "VI = [5 + 1]"]}, {"k": "eq", "rows": ["XL = 50 − 10 = ?", "VI = 5 + 1 = ?", "XLVI = ? + ?"]}, {"k": "eq", "rows": ["XL = 40", "VI = 6", "XLVI = 40 + 6 = 46"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["XL = 50 − 10 = ?", "VI = 5 + 1 = ?", "XLVI = ? + ?"]}, {"k": "eq", "rows": ["XL = ?", "VI = ?", "XLVI = ?"]}]
  },
  "ido-2": {
   "goal": "We find: 94 in Roman numerals.",
@@ -162,7 +166,9 @@
    "90 is XC. 4 is IV.",
    "94 is XCIV."
   ],
-  "answer": "90 = XC. 4 = IV. 94 = XCIV."
+  "answer": "90 = XC. 4 = IV. 94 = XCIV.",
+  "keep": [0, {"k": "tab", "rows": [["90", "100 − 10"], ["4", "5 − 1"]], "head": ["part", "values"]}, {"k": "tab", "rows": [["90", "100 − 10", "C and X", "smaller first"], ["4", "5 − 1", "V and I", "smaller first"]], "head": ["part", "values", "letters", "order"]}, {"k": "tab", "rows": [["90", "100 − 10", "C and X", "?"], ["4", "5 − 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "90"], ["?", "4"]]}, {"k": "eq", "rows": ["94 = ?"]}], {"k": "rom", "grp": [["XC", "90"], ["IV", "4"]]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["90", "100 − 10", "C and X", "?"], ["4", "5 − 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "90"], ["?", "4"]]}, {"k": "eq", "rows": ["94 = ?"]}], {"k": "eq", "rows": ["90 = ?", "4 = ?", "94 = ?"]}]
  },
  "wedo-1": {
   "goal": "We find: 59 in Roman numerals and XCV as a number.",
@@ -181,7 +187,9 @@
    "XCV is 95."
   ],
   "answer": "59 = LIX. XCV = 95.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["50", "50"], ["9", "10 − 1"]], "head": ["part", "values"]}, {"k": "tab", "rows": [["50", "50", "L", "1 letter"], ["9", "10 − 1", "X and I", "smaller first"]], "head": ["part", "values", "letters", "order"]}, [{"k": "tab", "rows": [["50", "50", "L", "?"], ["9", "10 − 1", "X and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, {"k": "eq", "rows": ["59 = ?"]}], {"k": "rom", "grp": [["XC", "100 − 10"], ["V", "5"]]}, {"k": "eq", "rows": ["100 − 10 = 90", "90 + 5 = ?"]}, {"k": "tab", "rows": [["59", "fifty-nine", "LIX"], ["95", "ninety-five", "XCV"]], "head": ["Number", "Words", "Roman numeral"], "ring": [[0, 2], [1, 0]]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["50", "50", "L", "?"], ["9", "10 − 1", "X and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "50"], ["?", "9"]]}, {"k": "eq", "rows": ["59 = ?"]}], {"k": "rom", "grp": [["XC", "?"], ["V", "?"]]}, {"k": "rom", "grp": [["XC", "100 − 10"], ["V", "5"]]}, {"k": "eq", "rows": ["100 − 10 = 90", "90 + 5 = ?"]}, {"k": "tab", "rows": [["59", "fifty-nine", "?"], ["?", "ninety-five", "XCV"]], "head": ["Number", "Words", "Roman numeral"]}]
  },
  "youdo-0": {
   "goal": "We find: 7, 12 and 23 in Roman numerals.",
@@ -199,7 +207,9 @@
    "7 is VII. 12 is XII.",
    "23 is XXIII."
   ],
-  "answer": "7 = VII. 12 = XII. 23 = XXIII."
+  "answer": "7 = VII. 12 = XII. 23 = XXIII.",
+  "keep": [{"k": "tab", "rows": [["7", "5 + 1 + 1"], ["12", ""], ["23", ""]], "head": ["number", "values"], "hr": [0]}, {"k": "tab", "rows": [["7", "5 + 1 + 1"], ["12", "10 + 1 + 1"], ["23", ""]], "head": ["number", "values"], "hr": [1]}, {"k": "tab", "rows": [["7", "5 + 1 + 1"], ["12", "10 + 1 + 1"], ["23", "10 + 10 + 1 + 1 + 1"]], "head": ["number", "values"], "hr": [2]}, {"k": "tab", "rows": [["7", "5 + 1 + 1", "V and I"], ["12", "10 + 1 + 1", "X and I"], ["23", "10 + 10 + 1 + 1 + 1", "X and I"]], "head": ["number", "values", "letters"]}, {"k": "tab", "rows": [["7", "5 + 1 + 1", "V and I", "?"], ["12", "10 + 1 + 1", "X and I", "?"], ["23", "10 + 10 + 1 + 1 + 1", "X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["7", "5 + 1 + 1", "V and I", "VII"], ["12", "10 + 1 + 1", "X and I", "XII"], ["23", "10 + 10 + 1 + 1 + 1", "X and I", "XXIII"]], "head": ["number", "values", "letters", "numeral"]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["7", "5 + 1 + 1", "V and I"], ["12", "10 + 1 + 1", "X and I"], ["23", "10 + 10 + 1 + 1 + 1", "X and I"]], "head": ["number", "values", "letters"]}, {"k": "tab", "rows": [["7", "5 + 1 + 1", "V and I", "?"], ["12", "10 + 1 + 1", "X and I", "?"], ["23", "10 + 10 + 1 + 1 + 1", "X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["7", "?"], ["12", "?"], ["23", "?"]], "head": ["number", "numeral"]}]
  },
  "youdo-1": {
   "goal": "We find: the number Eman lives at, XXIV.",
@@ -217,7 +227,9 @@
    "Eman lives at number 24."
   ],
   "answer": "Eman lives at number 24 (XXIV).",
-  "note": "The numeral is only in the card's picture; it is taken from the key and guide."
+  "note": "The numeral is only in the card's picture; it is taken from the key and guide.",
+  "keep": [0, {"k": "eq", "rows": ["XX = [10 + 10]", "IV = ?"]}, {"k": "eq", "rows": ["XX = 10 + 10", "IV = [5 − 1]"]}, {"k": "eq", "rows": ["10 + 10 = 20", "5 − 1 = 4", "20 + 4 = ?"]}, {"k": "eq", "rows": ["XXIV = 24"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["10 + 10 = 20", "5 − 1 = 4", "20 + 4 = ?"]}, {"k": "eq", "rows": ["XXIV = ?"]}]
  },
  "youdo-2": {
   "goal": "We find: LXXI and XVIII as numbers.",
@@ -233,7 +245,9 @@
    "LXXI is 71.",
    "XVIII is 18."
   ],
-  "answer": "LXXI = 71. XVIII = 18."
+  "answer": "LXXI = 71. XVIII = 18.",
+  "keep": [0, 1, {"k": "eq", "rows": ["LXXI = 70 + 1 = ?", "XVIII = 10 + 8 = ?"]}, {"k": "eq", "rows": ["LXXI = 71", "XVIII = 18"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["LXXI = 70 + 1 = ?", "XVIII = 10 + 8 = ?"]}, {"k": "eq", "rows": ["LXXI = ?", "XVIII = ?"]}]
  },
  "youdo-3": {
   "goal": "We find: 55, 72 and 41 in Roman numerals.",
@@ -252,7 +266,9 @@
    "72 is LXXII.",
    "41 is XLI."
   ],
-  "answer": "55 = LV. 72 = LXXII. 41 = XLI."
+  "answer": "55 = LV. 72 = LXXII. 41 = XLI.",
+  "keep": [{"k": "tab", "rows": [["55", "50 + 5"], ["72", ""], ["41", ""]], "head": ["number", "values"], "hr": [0]}, {"k": "tab", "rows": [["55", "50 + 5"], ["72", "50 + 10 + 10 + 1 + 1"], ["41", ""]], "head": ["number", "values"], "hr": [1]}, {"k": "tab", "rows": [["55", "50 + 5"], ["72", "50 + 10 + 10 + 1 + 1"], ["41", "50 − 10 + 1"]], "head": ["number", "values"], "hr": [2]}, {"k": "tab", "rows": [["55", "50 + 5", "L and V"], ["72", "50 + 10 + 10 + 1 + 1", "L and X and I"], ["41", "50 − 10 + 1", "L and X and I"]], "head": ["number", "values", "letters"]}, {"k": "tab", "rows": [["55", "50 + 5", "L and V", "?"], ["72", "50 + 10 + 10 + 1 + 1", "L and X and I", "?"], ["41", "50 − 10 + 1", "L and X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["55", "50 + 5", "L and V", "LV"], ["72", "50 + 10 + 10 + 1 + 1", "L and X and I", "LXXII"], ["41", "50 − 10 + 1", "L and X and I", "XLI"]], "head": ["number", "values", "letters", "numeral"]}],
+  "seePics": [-1, -1, -1, -1, {"k": "tab", "rows": [["55", "50 + 5", "L and V"], ["72", "50 + 10 + 10 + 1 + 1", "L and X and I"], ["41", "50 − 10 + 1", "L and X and I"]], "head": ["number", "values", "letters"]}, {"k": "tab", "rows": [["55", "50 + 5", "L and V", "?"], ["72", "50 + 10 + 10 + 1 + 1", "L and X and I", "?"], ["41", "50 − 10 + 1", "L and X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["55", "?"], ["72", "?"], ["41", "?"]], "head": ["number", "numeral"]}]
  },
  "youdo-5": {
   "goal": "We find: 26 in Roman numerals, and XIII as a number and in words.",
@@ -270,7 +286,9 @@
    "XIII is 13, thirteen."
   ],
   "answer": "26 = XXVI. XIII = 13, thirteen.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["20", "10 + 10"], ["6", "5 + 1"]], "head": ["part", "values"]}, [{"k": "tab", "rows": [["20", "10 + 10", "X", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, {"k": "eq", "rows": ["26 = ?"]}], {"k": "rom", "grp": [["X", "10"], ["III", "1 + 1 + 1"]]}, [{"k": "eq", "rows": ["10 + 1 + 1 + 1 = ?"]}, {"k": "tab", "rows": [["26", "twenty-six", "?"], ["?", "?", "XIII"]], "head": ["Number", "Words", "Roman numeral"]}], {"k": "tab", "rows": [["26", "twenty-six", "XXVI"], ["13", "thirteen", "XIII"]], "head": ["Number", "Words", "Roman numeral"], "ring": [[0, 2], [1, 0], [1, 1]]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["20", "10 + 10", "X", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "20"], ["?", "6"]]}, {"k": "eq", "rows": ["26 = ?"]}], {"k": "rom", "grp": [["X", "?"], ["III", "?"]]}, {"k": "rom", "grp": [["X", "10"], ["III", "1 + 1 + 1"]]}, {"k": "eq", "rows": ["10 + 1 + 1 + 1 = ?"]}, {"k": "tab", "rows": [["26", "twenty-six", "?"], ["?", "?", "XIII"]], "head": ["Number", "Words", "Roman numeral"]}]
  },
  "pre-0": {
   "goal": "We find: IV. Is it 4 or 6?",

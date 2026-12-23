@@ -4,7 +4,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 3 bars of 60.",
-   "3 groups of 60: 3 × 60 = 180.",
+   "Count in 60s: 3 groups of 60 is 3 × 60.",
    "So 3 minutes = 180 seconds."
   ],
   "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60.",
@@ -13,7 +13,8 @@
    "3 × 60 = 180.",
    "It is 180 seconds."
   ],
-  "answer": "3 minutes = 180 seconds."
+  "answer": "3 minutes = 180 seconds.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 minute", "b"]]}, {"parts": [[1, "60 seconds", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 seconds"}]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
@@ -80,12 +81,12 @@
  "exit-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
-   "Bottom layer: 4 cubes.",
-   "Middle layer: 2 cubes.",
-   "Top layer: 1 cube.",
-   "Add the layers: 4 + 2 + 1.",
-   "So 4 + 2 + 1 = 7. The volume is 7 cm³."
+   "Look at the solid. It has 2 layers. 1 cube is hidden at the back.",
+   "Take the layers apart. Put them side by side.",
+   "Bottom layer: 4 cubes. The hidden cube is here.",
+   "Top layer: 3 cubes.",
+   "Add the layers: 4 + 3.",
+   "So 4 + 3 = 7. The volume is 7 cm³."
   ],
   "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
@@ -94,7 +95,8 @@
    "The volume is 7 cm³."
   ],
   "answer": "The volume is 7 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer", "k", 22]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer", "k", 22]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer: 3", "k", 22]], {"gap": 60}]]}, [{"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer: 3", "k", 22]], {"gap": 60}]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = 7"]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the cuboid in cm³.",
@@ -220,7 +222,8 @@
    "The volume is 8 cm³."
   ],
   "answer": "The volume is 8 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["1, 2, 3, ..."]}], [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["1, 2, 3, 4, 5, 6, 7, 8", "8 cm³"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -292,7 +295,9 @@
    "4 × 5 = 20.",
    "20 × 3 = 60 cubes."
   ],
-  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes."
+  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
+  "keep": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, [{"k": "box", "l": 5, "w": 4, "h": 1, "labs": ["5", "4"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 = 20"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = ?"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = 60"]}]],
+  "seePics": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, -1, -1, [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 × 3 = ?"]}]]
  },
  "warm-2": {
   "goal": "We find: 3/4 of 12.",

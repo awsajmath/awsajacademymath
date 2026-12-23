@@ -203,7 +203,9 @@
    "After adds.",
    "4 is IV. 6 is VI."
   ],
-  "answer": "4 = IV. 6 = VI."
+  "answer": "4 = IV. 6 = VI.",
+  "keep": [{"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "", ""]], "head": ["number", "values", "order"], "hr": [0]}, {"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "5 + 1", "smaller after"]], "head": ["number", "values", "order"], "hr": [1]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "IV"], ["6", "5 + 1", "V and I", "VI"]], "head": ["number", "values", "letters", "numeral"]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "?"], ["6", "?"]], "head": ["number", "numeral"]}]
  },
  "ido-1": {
   "goal": "We find: IV and VI.",
@@ -218,7 +220,9 @@
    "The place of the I matters.",
    "IV is 4. VI is 6."
   ],
-  "answer": "IV = 4. VI = 6."
+  "answer": "IV = 4. VI = 6.",
+  "keep": [{"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0]}, {"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"], "hr": [1]}, {"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["IV", "5 − 1", "4"], ["VI", "5 + 1", "6"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, {"k": "tab", "rows": [["IV", "5 − 1", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["IV", "VI"], ["?", "?"]]}]
  },
  "youdo-1": {
   "goal": "We find: VIII.",
@@ -233,7 +237,9 @@
    "After adds.",
    "VIII is 8."
   ],
-  "answer": "VIII = 8."
+  "answer": "VIII = 8.",
+  "keep": [{"k": "rom", "s": "VIII", "vals": true}, 0, {"k": "eq", "rows": ["5 + 1 + 1 + 1 = 8", "VIII = 8"]}],
+  "seePics": [-1, {"k": "eq", "rows": ["5 + 1 + 1 + 1 = ?"]}, {"k": "eq", "rows": ["VIII = ?"]}]
  },
  "youdo-3": {
   "goal": "We find: 4, 6 and 11 in Roman numerals.",
@@ -252,7 +258,9 @@
    "11 is XI."
   ],
   "answer": "4 = IV, 6 = VI, 11 = XI.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "", ""], ["11", "", ""]], "head": ["number", "values", "order"], "hr": [0]}, {"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "5 + 1", "smaller after"], ["11", "", ""]], "head": ["number", "values", "order"], "hr": [1]}, {"k": "tab", "rows": [["4", "5 − 1", "smaller first"], ["6", "5 + 1", "smaller after"], ["11", "10 + 1", "smaller after"]], "head": ["number", "values", "order"], "hr": [2]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"], ["11", "10 + 1", "X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "IV"], ["6", "5 + 1", "V and I", "VI"], ["11", "10 + 1", "X and I", "XI"]], "head": ["number", "values", "letters", "numeral"]}],
+  "seePics": [-1, -1, -1, -1, {"k": "tab", "rows": [["4", "5 − 1", "V and I"], ["6", "5 + 1", "V and I"], ["11", "10 + 1", "X and I"]], "head": ["number", "values", "letters"]}, {"k": "tab", "rows": [["4", "5 − 1", "V and I", "?"], ["6", "5 + 1", "V and I", "?"], ["11", "10 + 1", "X and I", "?"]], "head": ["number", "values", "letters", "numeral"]}, {"k": "tab", "rows": [["4", "?"], ["6", "?"], ["11", "?"]], "head": ["number", "numeral"]}]
  },
  "ido-0": {
   "goal": "We find: the numbers for I, II, III, IV, V and VI.",
@@ -270,7 +278,9 @@
    "IV is 4. VI is 6."
   ],
   "answer": "1, 2, 3, 4, 5, 6.",
-  "note": "The numerals are only in the card's picture; they are taken from the key and guide."
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["I", "1", "?"], ["II", "", "?"], ["III", "", "?"], ["IV", "", "?"], ["V", "5", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0, 4]}, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "", "?"], ["V", "5", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [1, 2]}, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "5 − 1", "?"], ["V", "5", "?"], ["VI", "", "?"]], "head": ["Roman", "values", "number"], "hr": [3]}, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "5 − 1", "?"], ["V", "5", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"], "hr": [5]}, {"k": "tab", "rows": [["I", "1", "1"], ["II", "1 + 1", "2"], ["III", "1 + 1 + 1", "3"], ["IV", "5 − 1", "4"], ["V", "5", "5"], ["VI", "5 + 1", "6"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, -1, {"k": "tab", "rows": [["I", "1", "?"], ["II", "1 + 1", "?"], ["III", "1 + 1 + 1", "?"], ["IV", "5 − 1", "?"], ["V", "5", "?"], ["VI", "5 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["I", "II", "III", "IV", "V", "VI"], ["?", "?", "?", "?", "?", "?"]]}]
  },
  "wedo-0": {
   "goal": "We find: the numbers for VII, VIII, IX, X, XI and XII.",
@@ -289,7 +299,9 @@
    "IX is 9. XI is 11."
   ],
   "answer": "7, 8, 9, 10, 11, 12.",
-  "note": "The numerals are only in the card's picture; they are taken from the key and guide."
+  "note": "The numerals are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "tab", "rows": [["VII", "", "?"], ["VIII", "", "?"], ["IX", "", "?"], ["X", "10", "?"], ["XI", "", "?"], ["XII", "", "?"]], "head": ["Roman", "values", "number"], "hr": [3]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "", "?"], ["X", "10", "?"], ["XI", "", "?"], ["XII", "", "?"]], "head": ["Roman", "values", "number"], "hr": [0, 1]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "", "?"], ["XII", "", "?"]], "head": ["Roman", "values", "number"], "hr": [2]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"], "hr": [4, 5]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "7"], ["VIII", "5 + 1 + 1 + 1", "8"], ["IX", "10 − 1", "9"], ["X", "10", "10"], ["XI", "10 + 1", "11"], ["XII", "10 + 1 + 1", "12"]], "head": ["Roman", "values", "number"]}],
+  "seePics": [-1, -1, -1, -1, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["VII", "VIII", "IX", "X", "XI", "XII"], ["?", "?", "?", "?", "?", "?"]]}]
  },
  "wedo-1": {
   "goal": "We find: 2, 3 and 10 in Roman numerals.",

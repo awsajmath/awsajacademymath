@@ -500,9 +500,9 @@
  "exit-1": {
   "goal": "We find: the tens digit of 9,306 ÷ 3, and the answer.",
   "steps": [
-   "Thousands: 9 ÷ 3 = 3. Hundreds: 3 ÷ 3 = 1.",
-   "Tens: there are no tens to share.",
-   "Every place needs a digit, and the ones are 6 ÷ 3 = 2.",
+   "Share 9 thousands, then 3 hundreds, into 3 equal groups. How many are in each group?",
+   "Each group has 3 thousands and 1 hundred. Now the tens: there are no tens to share.",
+   "Ones: 6 ÷ 3 = 2. Every place needs a digit.",
    "So 0 ÷ 3 = 0. Write 0 in the tens place. 9,306 ÷ 3 = 3,102."
   ],
   "why": "Every place needs a digit. Without the 0 the answer would be 312.",
@@ -523,6 +523,143 @@
     ["Divide the thousands: 9 ÷ 3 = 3. Divide the hundreds: 3 ÷ 3 = 1. Write them on top.", {"k": "own", "marks": [["t", 82, 58, "3", "b", 30], ["t", 134, 58, "1", "b", 30]]}],
     ["Now the tens. There are 0 tens to share into 3 parts. How many tens are in each part?", {"k": "own", "marks": [["t", 82, 58, "3", "b", 30], ["t", 134, 58, "1", "b", 30], ["t", 186, 58, "?", "b", 30], ["ring", 162, 86, 48, 48]]}],
     ["So write a digit in the tens place. Do not leave it empty. Then divide the 6 ones.", {"k": "own", "marks": [["t", 82, 58, "3", "b", 30], ["t", 134, 58, "1", "b", 30], ["t", 186, 58, "?", "b", 30], ["t", 238, 58, "?", "b", 30]]}]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "t",
+       134,
+       58,
+       "?",
+       "b",
+       22
+      ]
+     ],
+     "h": 250
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "3",
+       "b",
+       38
+      ],
+      [
+       "t",
+       134,
+       58,
+       "1",
+       "b",
+       38
+      ],
+      [
+       "t",
+       186,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "ring",
+       162,
+       86,
+       48,
+       48
+      ]
+     ],
+     "h": 250
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "3",
+       "b",
+       38
+      ],
+      [
+       "t",
+       134,
+       58,
+       "1",
+       "b",
+       38
+      ],
+      [
+       "t",
+       186,
+       58,
+       "?",
+       "b",
+       22
+      ],
+      [
+       "t",
+       238,
+       58,
+       "2",
+       "b",
+       38
+      ]
+     ],
+     "h": 250
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       82,
+       58,
+       "3",
+       "b",
+       38
+      ],
+      [
+       "t",
+       134,
+       58,
+       "1",
+       "b",
+       38
+      ],
+      [
+       "t",
+       186,
+       58,
+       "0",
+       "b",
+       38
+      ],
+      [
+       "t",
+       238,
+       58,
+       "2",
+       "b",
+       38
+      ]
+     ],
+     "h": 250
+    }
    ]
   }
  }

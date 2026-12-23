@@ -4,7 +4,7 @@
   "steps": [
    "1 hour is 60 minutes.",
    "Draw 3 bars of 60.",
-   "Add: 60 + 60 + 60 = 180.",
+   "Add: 60 + 60 + 60.",
    "So 3 hours = 180 minutes."
   ],
   "why": "Each hour is 60 minutes, so 3 hours is 3 groups of 60.",
@@ -13,7 +13,8 @@
    "60 + 60 + 60 = 180.",
    "It is 180 minutes."
   ],
-  "answer": "3 hours = 180 minutes."
+  "answer": "3 hours = 180 minutes.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 hour", "b"]]}, {"parts": [[1, "60 minutes", "g"]]}], "fit": true}, 0, {"k": "open", "stops": ["0", "60", "120", "?"], "jumps": [[0, 1, "+60"], [1, 2, "+60"], [2, 3, "+60"]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"]], "top": "180 minutes"}]}]
  },
  "warm-3": {
   "goal": "We find: 3 fourths as a decimal.",
@@ -395,7 +396,9 @@
    "65 and 35 make 100.",
    "QR 0.35 is left."
   ],
-  "answer": "QR 0.35"
+  "answer": "QR 0.35",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["c50", "c10", "c5"], {}], ["t", "QR 0.65 = 65 dh", "k", 26]], ["row", ["mon", ["n1"], {}], ["t", "QR 1 = 100 dh", "k", 26]]]}, {"k": "open", "stops": ["QR 0.65", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"], [0, 2, "35 dh", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 0.65", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.65 → QR 0.70", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "QR 0.65 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",

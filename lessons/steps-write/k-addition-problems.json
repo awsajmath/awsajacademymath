@@ -97,7 +97,9 @@
    "6 + 2 = 8.",
    "8 children are on the bus now."
   ],
-  "answer": "6 + 2 = 8. 8 children now."
+  "answer": "6 + 2 = 8. 8 children now.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "8"}]}, {"k": "eq", "rows": ["6 + 2 = 8"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are on the bus now.", "k", 26]}, {"k": "story", "nums": ["6", "2"], "q": "Find how many children are on the bus now."}, {"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 2 = ?"]}], {"k": "line", "lo": 5, "hi": 9, "step": 1, "lab": 1, "jumps": [[6, 7, "1"], [7, 8, "2"]], "ask": [8], "ring": [6]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 2 = ?"]}]]
  },
  "ido-0": {
   "goal": "We find: how many stickers Khadija and Rashid have in all.",
@@ -115,7 +117,9 @@
    "2 + 4 = 6.",
    "They have 6 stickers in all."
   ],
-  "answer": "2 + 4 = 6 stickers in all."
+  "answer": "2 + 4 = 6 stickers in all.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"]], "top": "6"}]}, {"k": "eq", "rows": ["2 + 4 = 6"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Khadija and Rashid have in all.", "k", 26]}, {"k": "story", "nums": ["2", "4"], "q": "Find how many stickers Khadija and Rashid have in all."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["2 + 4 = ?"]}], {"k": "line", "lo": 3, "hi": 7, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"]], "ask": [6], "ring": [4]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["2 + 4 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: how many cookies Mo has in total.",
@@ -133,7 +137,9 @@
    "4 + 3 = 7.",
    "Mo has 7 cookies in total."
   ],
-  "answer": "4 + 3 = 7 cookies in total."
+  "answer": "4 + 3 = 7 cookies in total.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "7"}]}, {"k": "eq", "rows": ["4 + 3 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cookies Mo has in total.", "k", 26]}, {"k": "story", "nums": ["4", "3"], "q": "Find how many cookies Mo has in total."}, {"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], {"k": "line", "lo": 3, "hi": 8, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"]], "ask": [7], "ring": [4]}, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many cats Amal and Bilal have in total.",
@@ -151,7 +157,9 @@
    "3 + 2 = 5.",
    "They have 5 cats in total."
   ],
-  "answer": "3 + 2 = 5 cats in total."
+  "answer": "3 + 2 = 5 cats in total.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"]], "top": "5"}]}, {"k": "eq", "rows": ["3 + 2 = 5"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cats Amal and Bilal have in total.", "k", 26]}, {"k": "story", "nums": ["3", "2"], "q": "Find how many cats Amal and Bilal have in total."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["3 + 2 = ?"]}], {"k": "line", "lo": 2, "hi": 6, "step": 1, "lab": 1, "jumps": [[3, 4, "1"], [4, 5, "2"]], "ask": [5], "ring": [3]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["3 + 2 = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: how many pens Dawood and Khawla have in all.",
@@ -169,7 +177,9 @@
    "7 + 3 = 10.",
    "They have 10 pens in all."
   ],
-  "answer": "7 + 3 = 10 pens. 7 and 3 is a bond to 10."
+  "answer": "7 + 3 = 10 pens. 7 and 3 is a bond to 10.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["pw", "?", ["7", "3"]]]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "3", "b"]], "top": "10"}]}, {"k": "eq", "rows": ["7 + 3 = 10"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pens Dawood and Khawla have in all.", "k", 26]}, {"k": "story", "nums": ["7", "3"], "q": "Find how many pens Dawood and Khawla have in all."}, {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "3", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 3 = ?"]}], {"k": "line", "lo": 6, "hi": 11, "step": 1, "lab": 1, "jumps": [[7, 8, "1"], [8, 9, "2"], [9, 10, "3"]], "ask": [10], "ring": [7]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 3 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: how many stickers Saad has now.",
@@ -187,7 +197,9 @@
    "3 + 4 = 7.",
    "Saad has 7 stickers now."
   ],
-  "answer": "3 + 4 = 7 stickers now."
+  "answer": "3 + 4 = 7 stickers now.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [4, "4", "b"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 4 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Saad has now.", "k", 26]}, {"k": "story", "nums": ["3", "4"], "q": "Find how many stickers Saad has now."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [4, "4", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [4, "4", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["3 + 4 = ?"]}], {"k": "line", "lo": 3, "hi": 8, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"]], "ask": [7], "ring": [4]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [4, "4", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["3 + 4 = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: how many pens Dawood and Khawla have in total.",
@@ -205,7 +217,9 @@
    "Step 2: 2 + 5 = 7.",
    "They have 7 pens in total."
   ],
-  "answer": "Khawla has 5. 2 + 5 = 7 pens in total."
+  "answer": "Khawla has 5. 2 + 5 = 7 pens in total.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[5, "5", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["2 + 3 = 5"]}], [{"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[5, "5", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["2 + 5 = ?"]}], [{"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[5, "5", "b"]]]], {"right": "7"}]]}, {"k": "eq", "rows": ["2 + 5 = 7"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pens Dawood and Khawla have in total.", "k", 26]}, {"k": "story", "nums": ["2", "3"], "q": "Find how many pens Dawood and Khawla have in total."}, {"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[2, "2", "r"], [3, "3", "b"]]]], {"right": "?"}]]}, [{"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[2, "2", "r"], [3, "3", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["2 + 3 = ?"]}], [{"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[5, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["2 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Dawood", [[2, "2", "r"]]], ["Khawla", [[2, "2", "r"], [3, "3", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["2 + 3 = ?", "2 + _ = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: how many marbles in total.",

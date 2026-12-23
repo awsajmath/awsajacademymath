@@ -385,19 +385,22 @@
  "warm-1": {
   "goal": "We find: QR 500 take away QR 275.",
   "steps": [
-   "Draw a number line. Start at QR 275. Count up to QR 500.",
-   "Jump QR 5 to QR 280.",
-   "Jump QR 220 to QR 500.",
-   "Add the jumps: 5 + 220 = 225.",
+   "Write 500 − 275 in columns.",
+   "Ones: 0 − 5. Not enough, and there are no tens. Exchange 1 hundred for 10 tens.",
+   "Exchange 1 ten for 10 ones.",
+   "Ones: 10 − 5 = 5. Tens: 9 − 7 = 2.",
+   "Hundreds: 4 − 2.",
    "So QR 500 − QR 275 = QR 225."
   ],
-  "why": "Counting up from the smaller amount finds the gap, which is the difference.",
+  "why": "Exchange first, then take away each column. Check: 225 + 275 = 500.",
   "say": [
-   "Start at QR 275.",
-   "Count up to QR 500.",
+   "Exchange 1 hundred for 10 tens.",
+   "Exchange 1 ten for 10 ones.",
    "It is QR 225."
   ],
-  "answer": "QR 225"
+  "answer": "QR 225",
+  "keep": [{"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [2, 1], "ex": {"2": "4", "1": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "?25", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "?25", "heads": true, "hi": [2], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "225", "heads": true, "ex": {"2": "4", "1": "9", "0": "10"}}],
+  "seePics": [{"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [2, 1], "ex": {"2": "4", "1": "9", "0": "10"}}]
  },
  "pre-1": {
   "goal": "We decide: is this a right angle?",

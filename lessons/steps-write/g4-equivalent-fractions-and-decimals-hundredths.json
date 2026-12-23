@@ -259,7 +259,8 @@
    "0.06 is 6/100."
   ],
   "answer": "3/100 = 0.03 and 0.06 = 6/100.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": [["3/100", "?.?3"]]}, {"k": "pv", "cols": "O . t h", "rows": [["3/100", "0.03"]]}, [{"k": "pv", "cols": "O . t h", "rows": ["0.06"], "hl": ["h"]}, {"k": "eq", "rows": ["0.06 = 6 hundredths"]}], [{"k": "pv", "cols": "O . t h", "rows": ["0.03", "0.06"]}, {"k": "eq", "rows": ["3/100 = 0.03", "0.06 = 6/100"]}]]
  },
  "youdo-2": {
   "goal": "We find: 52/100 and 7/10 as decimals.",

@@ -206,7 +206,9 @@
    "I multiply in each box.",
    "I add the 4 parts."
   ],
-  "answer": "32 × 46 = 1,200 + 180 + 80 + 12 = 1,472."
+  "answer": "32 × 46 = 1,200 + 180 + 80 + 12 = 1,472.",
+  "keep": [0, 1, {"k": "area", "w": [30, 2], "h": [40, 6], "cells": [["1,200", ""], ["180", ""]]}, {"k": "area", "w": [30, 2], "h": [40, 6], "cells": [["1,200", "80"], ["180", "12"]]}, [{"k": "area", "w": [30, 2], "h": [40, 6], "cells": [["1,200", "80"], ["180", "12"]]}, {"k": "eq", "rows": ["1,200 + 180 + 80 + 12 = ?"], "size": 32}], [{"k": "area", "w": [30, 2], "h": [40, 6], "cells": [["1,200", "80"], ["180", "12"]]}, {"k": "eq", "rows": ["1,200 + 180 + 80 + 12 = 1,472"], "size": 32}]],
+  "makePics": [-1, -1, {"k": "area", "w": [30, 2], "h": [40, 6], "cells": [["12 flats", "8 rods"], ["18 rods", "12 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "12", "26", "12"], ["exchange cubes", "12", "27", "2"], ["exchange rods", "14", "?", "2"]], "first": true}]
  },
  "youdo-0": {
   "goal": "We find: 21 × 12 with the area model.",
@@ -260,7 +262,9 @@
    "I multiply in each box.",
    "I add the 4 parts."
   ],
-  "answer": "45 × 32 = 1,200 + 150 + 80 + 10 = 1,440."
+  "answer": "45 × 32 = 1,200 + 150 + 80 + 10 = 1,440.",
+  "keep": [0, 1, {"k": "area", "w": [40, 5], "h": [30, 2], "cells": [["1,200", "150"], ["", ""]]}, {"k": "area", "w": [40, 5], "h": [30, 2], "cells": [["1,200", "150"], ["80", "10"]]}, [{"k": "area", "w": [40, 5], "h": [30, 2], "cells": [["1,200", "150"], ["80", "10"]]}, {"k": "eq", "rows": ["1,200 + 150 + 80 + 10 = ?"], "size": 32}], [{"k": "area", "w": [40, 5], "h": [30, 2], "cells": [["1,200", "150"], ["80", "10"]]}, {"k": "eq", "rows": ["1,200 + 150 + 80 + 10 = 1,440"], "size": 32}]],
+  "makePics": [-1, -1, {"k": "area", "w": [40, 5], "h": [30, 2], "cells": [["12 flats", "15 rods"], ["8 rods", "10 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "12", "23", "10"], ["exchange cubes", "12", "24", "0"], ["exchange rods", "14", "?", "0"]], "first": true}]
  },
  "youdo-4": {
   "goal": "We find: how many chairs there are.",
@@ -278,7 +282,9 @@
    "I multiply in each box.",
    "I add the 4 parts."
   ],
-  "answer": "26 × 32 = 600 + 180 + 40 + 12 = 832. There are 832 chairs."
+  "answer": "26 × 32 = 600 + 180 + 40 + 12 = 832. There are 832 chairs.",
+  "keep": [{"k": "story", "nums": ["32 rows", "26 chairs"], "q": "How many chairs are there?"}, 2, 4, {"k": "area", "w": [20, 6], "h": [30, 2], "cells": [["600", "180"], ["40", "12"]]}, [{"k": "area", "w": [20, 6], "h": [30, 2], "cells": [["600", "180"], ["40", "12"]]}, {"k": "eq", "rows": ["600 + 180 + 40 + 12 = ?"], "size": 32}], [{"k": "area", "w": [20, 6], "h": [30, 2], "cells": [["600", "180"], ["40", "12"]]}, {"k": "eq", "rows": ["600 + 180 + 40 + 12 = 832"], "size": 32}]],
+  "makePics": [-1, -1, {"k": "area", "w": [20, 6], "h": [30, 2], "cells": [["6 flats", "18 rods"], ["4 rods", "12 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "6", "22", "12"], ["exchange cubes", "6", "23", "2"], ["exchange rods", "8", "?", "2"]], "first": true}]
  },
  "youdo-5": {
   "goal": "We find: 38 × 27 with the area model.",
@@ -296,7 +302,9 @@
    "I multiply in each box.",
    "I add the 4 parts."
   ],
-  "answer": "38 × 27 = 600 + 160 + 210 + 56 = 1,026."
+  "answer": "38 × 27 = 600 + 160 + 210 + 56 = 1,026.",
+  "keep": [0, 1, {"k": "area", "w": [30, 8], "h": [20, 7], "cells": [["600", "160"], ["", ""]]}, {"k": "area", "w": [30, 8], "h": [20, 7], "cells": [["600", "160"], ["210", "56"]]}, [{"k": "area", "w": [30, 8], "h": [20, 7], "cells": [["600", "160"], ["210", "56"]]}, {"k": "eq", "rows": ["600 + 160 + 210 + 56 = ?"], "size": 32}], [{"k": "area", "w": [30, 8], "h": [20, 7], "cells": [["600", "160"], ["210", "56"]]}, {"k": "eq", "rows": ["600 + 160 + 210 + 56 = 1,026"], "size": 32}]],
+  "makePics": [-1, -1, {"k": "area", "w": [30, 8], "h": [20, 7], "cells": [["6 flats", "16 rods"], ["21 rods", "56 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "6", "37", "56"], ["exchange cubes", "6", "42", "6"], ["exchange rods", "10", "?", "6"]], "first": true}]
  },
  "pre-0": {
   "goal": "We find: the total of 4 parts.",

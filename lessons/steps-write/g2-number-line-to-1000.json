@@ -447,7 +447,7 @@
   "goal": "We find: double 7.",
   "steps": [
    "Double 7 is 7 + 7.",
-   "Count 7 dots. Count on 7 more: 8, 9, 10, 11, 12, 13, 14.",
+   "Count 7 dots. Then count on 7 more.",
    "So double 7 is 14."
   ],
   "why": "Double means the same number again: 7 and 7 more.",
@@ -456,6 +456,7 @@
    "7 and 7 more.",
    "Double 7 is 14."
   ],
-  "answer": "Double 7 is 14."
+  "answer": "Double 7 is 14.",
+  "keep": [{"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["eq", "{r:7} + {b:7}", 44]]}, 0, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["eq", "{r:7} + {b:7} = [14]", 44]]}]
  }
 }

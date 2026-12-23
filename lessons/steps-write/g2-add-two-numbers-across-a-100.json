@@ -94,7 +94,9 @@
    "371 + 263 = 634.",
    "They score 634 points altogether."
   ],
-  "answer": "371 + 263 = 634 points altogether."
+  "answer": "371 + 263 = 634 points altogether.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many points Omar and Mariam score altogether.", "k", 26]}, {"k": "story", "nums": ["371", "263"], "q": "Find how many points Omar and Mariam score altogether."}, {"k": "bar", "rows": [{"parts": [[371, "371", "r"], [263, "263", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[371, "371", "r"], [263, "263", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["371 + 263 = ?"]}], {"k": "col", "op": "+", "rows": ["371", "263"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[371, "371", "r"], [263, "263", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["371 + 263 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 7, 1, {}], ["b10", 0, 0, 0, {"a": [2, 6, 3]}]]}, {"k": "gk", "p": [["b10", 3, 7, 1, {"a": [2, 6, 3]}]]}, [{"k": "gk", "p": [["b10", 3, 7, 1, {"a": [2, 6, 3]}]]}, {"k": "eq", "rows": ["371 + 263 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many stickers Omar and Mariam have altogether.",
@@ -112,7 +114,8 @@
    "248 + 390 = 638.",
    "They have 638 stickers altogether."
   ],
-  "answer": "248 + 390 = 638 stickers altogether."
+  "answer": "248 + 390 = 638 stickers altogether.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Omar and Mariam have altogether.", "k", 26]}, {"k": "story", "nums": ["248", "390"], "q": "Find how many stickers Omar and Mariam have altogether."}, {"k": "bar", "rows": [{"parts": [[248, "248", "r"], [390, "390", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[248, "248", "r"], [390, "390", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["248 + 390 = ?"]}], {"k": "col", "op": "+", "rows": ["248", "390"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[248, "248", "r"], [390, "390", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["248 + 390 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 284 + 135 = .",
@@ -251,7 +254,8 @@
    "7 + 6 = 13.",
    "13 tens."
   ],
-  "answer": "7 tens + 6 tens = 13 tens."
+  "answer": "7 tens + 6 tens = 13 tens.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 3], ["eq", "{r:7} + {b:3} = 10", 34]]}, {"k": "gk", "p": [["tf", 7, 4], ["eq", "{r:7} + {b:4} = 11", 34]]}, {"k": "gk", "p": [["tf", 7, 5], ["eq", "{r:7} + {b:5} = 12", 34]]}, {"k": "gk", "p": [["tf", 7, 6], ["eq", "{r:7} + {b:6} = 13", 34]]}, {"k": "gk", "p": [["b10", 0, 7, 0, {"a": [0, 6, 0]}], ["eq", "{r:7} tens + {b:6} tens = [13] tens", 30]]}]
  },
  "youdo-4": {
   "goal": "We decide: is there only an exchange in the ones?",

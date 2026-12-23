@@ -13,7 +13,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 56 ÷ 8 = ?",
@@ -229,7 +230,9 @@
    "1 group is the unknown.",
    "b = 7."
   ],
-  "answer": "b = 7."
+  "answer": "b = 7.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[35, "35", "g"]]}, {"parts": [[7, "7", "y"], [7, "7", "y"], [7, "7", "y"], [7, "7", "y"], [7, "7", "y"]]}]}, {"k": "eq", "rows": ["b = 7"]}]],
+  "seePics": [-1, -1, {"k": "bar", "rows": [{"parts": [[35, "35", "g"]]}, {"parts": [[7, "b", "w"], [7, "b", "w"], [7, "b", "w"], [7, "b", "w"], [7, "b", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[35, "35", "g"]]}, {"parts": [[7, "?", "y"], [7, "b", "w"], [7, "b", "w"], [7, "b", "w"], [7, "b", "w"]]}]}, {"k": "eq", "rows": ["b = 35 ÷ 5"]}], [{"k": "bar", "rows": [{"parts": [[35, "35", "g"]]}, {"parts": [[7, "?", "y"], [7, "b", "w"], [7, "b", "w"], [7, "b", "w"], [7, "b", "w"]]}]}, {"k": "eq", "rows": ["b = ?"]}]]
  },
  "youdo-10": {
   "goal": "We find: r in 30 = 5r.",
@@ -247,7 +250,9 @@
    "1 group is the unknown.",
    "r = 6."
   ],
-  "answer": "r = 6."
+  "answer": "r = 6.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [6, "6", "y"]]}]}, {"k": "eq", "rows": ["r = 6"]}]],
+  "seePics": [-1, -1, -1, {"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[6, "r", "w"], [6, "r", "w"], [6, "r", "w"], [6, "r", "w"], [6, "r", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[6, "?", "y"], [6, "r", "w"], [6, "r", "w"], [6, "r", "w"], [6, "r", "w"]]}]}, {"k": "eq", "rows": ["r = 30 ÷ 5"]}], [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[6, "?", "y"], [6, "r", "w"], [6, "r", "w"], [6, "r", "w"], [6, "r", "w"]]}]}, {"k": "eq", "rows": ["r = ?"]}]]
  },
  "youdo-11": {
   "goal": "We find: h in h ÷ 6 = 4.",
@@ -278,7 +283,9 @@
    "Add it to what is left.",
    "m = 14."
   ],
-  "answer": "m = 14."
+  "answer": "m = 14.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[14, "14", "b"]]}, {"parts": [[10, "10", "g"], [4, "4", "y"]]}]}, {"k": "eq", "rows": ["m = 14"]}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[14, "m", "", "d"]]}, {"parts": [[10, "10", "g"], [4, "4", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[14, "m", "", "d"]]}, {"parts": [[10, "10", "g"], [4, "+ 4", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[14, "m", "", "d"]]}, {"parts": [[10, "10", "g"], [4, "+ 4", "y"]]}]}, {"k": "eq", "rows": ["m = 10 + 4"]}], [{"k": "bar", "rows": [{"parts": [[14, "m", "", "d"]]}, {"parts": [[10, "10", "g"], [4, "+ 4", "y"]]}]}, {"k": "eq", "rows": ["m = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: p in 12 = p − 6.",
@@ -295,7 +302,9 @@
    "Add it to what is left.",
    "p = 18."
   ],
-  "answer": "p = 18."
+  "answer": "p = 18.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[18, "18", "b"]]}, {"parts": [[12, "12", "g"], [6, "6", "y"]]}]}, {"k": "eq", "rows": ["p = 18"]}]],
+  "seePics": [{"k": "eq", "rows": ["12 = p − 6", "p − 6 = 12"]}, {"k": "bar", "rows": [{"parts": [[18, "p", "", "d"]]}, {"parts": [[12, "12", "g"], [6, "6", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[18, "p", "", "d"]]}, {"parts": [[12, "12", "g"], [6, "+ 6", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[18, "p", "", "d"]]}, {"parts": [[12, "12", "g"], [6, "+ 6", "y"]]}]}, {"k": "eq", "rows": ["p = 12 + 6"]}], [{"k": "bar", "rows": [{"parts": [[18, "p", "", "d"]]}, {"parts": [[12, "12", "g"], [6, "+ 6", "y"]]}]}, {"k": "eq", "rows": ["p = ?"]}]]
  },
  "youdo-5": {
   "goal": "We find: q in q ÷ 3 = 9.",
@@ -310,7 +319,9 @@
    "Count them all.",
    "q = 27."
   ],
-  "answer": "q = 27."
+  "answer": "q = 27.",
+  "keep": [0, 1, [{"k": "bar", "rows": [{"parts": [[27, "27", "b"]]}, {"parts": [[9, "9", "g"], [9, "9", "g"], [9, "9", "g"]]}]}, {"k": "eq", "rows": ["q = 27"]}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[27, "q", "", "d"]]}, {"parts": [[9, "9", "g"], [9, "9", "g"], [9, "9", "g"]]}]}, [{"k": "bar", "rows": [{"parts": [[27, "q", "", "d"]]}, {"parts": [[9, "9", "g"], [9, "9", "g"], [9, "9", "g"]]}]}, {"k": "eq", "rows": ["q = 3 × 9"]}], [{"k": "bar", "rows": [{"parts": [[27, "q", "", "d"]]}, {"parts": [[9, "9", "g"], [9, "9", "g"], [9, "9", "g"]]}]}, {"k": "eq", "rows": ["q = ?"]}]]
  },
  "youdo-8": {
   "goal": "We find: x in x + 4 = 13.",
@@ -344,7 +355,9 @@
    "1 group is the unknown.",
    "d = 6."
   ],
-  "answer": "d = 6."
+  "answer": "d = 6.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[24, "24", "g"]]}, {"parts": [[6, "6", "y"], [6, "6", "y"], [6, "6", "y"], [6, "6", "y"]]}]}, {"k": "eq", "rows": ["d = 6"]}]],
+  "seePics": [-1, -1, {"k": "bar", "rows": [{"parts": [[24, "24", "g"]]}, {"parts": [[6, "d", "w"], [6, "d", "w"], [6, "d", "w"], [6, "d", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[24, "24", "g"]]}, {"parts": [[6, "?", "y"], [6, "d", "w"], [6, "d", "w"], [6, "d", "w"]]}]}, {"k": "eq", "rows": ["d = 24 ÷ 4"]}], [{"k": "bar", "rows": [{"parts": [[24, "24", "g"]]}, {"parts": [[6, "?", "y"], [6, "d", "w"], [6, "d", "w"], [6, "d", "w"]]}]}, {"k": "eq", "rows": ["d = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: the inverse of × 6, then n in 6n = 42.",
@@ -361,7 +374,10 @@
    "1 group is the unknown.",
    "n = 7."
   ],
-  "answer": "n = 7. The inverse is d) ÷ 6."
+  "answer": "n = 7. The inverse is d) ÷ 6.",
+  "keep": [-1, 0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[42, "42", "g"]]}, {"parts": [[7, "7", "y"], [7, "7", "y"], [7, "7", "y"], [7, "7", "y"], [7, "7", "y"], [7, "7", "y"]]}]}, {"k": "eq", "rows": ["n = 7"]}, {"k": "cards", "items": ["a) + 6", "b) − 6", "c) × 6", "d) ÷ 6"], "now": [3]}]],
+  "seePics": [-1, [{"k": "bal", "l": ["n", "n", "n", "n", "n", "n"], "r": ["42"]}, {"k": "cards", "items": ["a) + 6", "b) − 6", "c) × 6", "d) ÷ 6"]}], {"k": "bar", "rows": [{"parts": [[42, "42", "g"]]}, {"parts": [[7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[42, "42", "g"]]}, {"parts": [[7, "?", "y"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"]]}]}, {"k": "eq", "rows": ["n = 42 ÷ 6"]}], [{"k": "bar", "rows": [{"parts": [[42, "42", "g"]]}, {"parts": [[7, "?", "y"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"], [7, "n", "w"]]}]}, {"k": "eq", "rows": ["n = ?"]}]],
+  "makePics": [-1, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": "n"}]]}, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": ["?", "", "", "", "", ""]}]]}]
  },
  "youdo-7": {
   "goal": "We find: the equation for 3 bags and 12 kg, then b.",
@@ -379,7 +395,9 @@
    "1 group is the unknown.",
    "b = 4."
   ],
-  "answer": "3b = 12, b = 4 kg."
+  "answer": "3b = 12, b = 4 kg.",
+  "keep": [{"k": "story", "nums": ["3 bags", "12 kg"], "q": "How many kg is 1 bag?"}, 1, 2, 4, 6, [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"]]}]}, {"k": "eq", "rows": ["3b = 12", "b = 4"], "size": 32}]],
+  "seePics": [-1, {"k": "story", "nums": ["3 bags", "12 kg"], "q": "How many kg is 1 bag?"}, -1, -1, -1, {"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "b", "w"], [4, "b", "w"], [4, "b", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "?", "y"], [4, "b", "w"], [4, "b", "w"]]}]}, {"k": "eq", "rows": ["b = 12 ÷ 3"]}], [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "?", "y"], [4, "b", "w"], [4, "b", "w"]]}]}, {"k": "eq", "rows": ["? × b = 12", "b = ?"], "size": 32}]]
  },
  "youdo-12": {
   "goal": "We find: the equation for the dates, then d.",
@@ -397,7 +415,9 @@
    "Add it to what is left.",
    "d = 32."
   ],
-  "answer": "d − 9 = 23, d = 32."
+  "answer": "d − 9 = 23, d = 32.",
+  "keep": [{"k": "story", "nums": ["9 eaten", "23 left"], "q": "How many dates were there at the start?"}, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[32, "32", "b"]]}, {"parts": [[23, "23", "g"], [9, "9", "y"]]}]}, {"k": "eq", "rows": ["d − 9 = 23", "d = 32"], "size": 32}]],
+  "seePics": [-1, {"k": "story", "nums": ["9 eaten", "23 left"], "q": "How many dates were there at the start?"}, {"k": "bar", "rows": [{"parts": [[32, "d: dates at the start", "", "d"]]}]}, {"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "9", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "+ 9", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "+ 9", "y"]]}]}, {"k": "eq", "rows": ["d = 23 + 9"]}], [{"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "9", "y"]]}]}, {"k": "eq", "rows": ["d − 9 = 23", "d = ?"], "size": 32}]]
  },
  "pre-0": {
   "goal": "We find: what undoes × 3.",

@@ -21,10 +21,10 @@
   {
    "id": "K_Groups_of_tens_and_ones-exit-1",
    "n": 1,
-   "prompt": "Complete. The ones come first.",
+   "prompt": "Count the tens and ones. Complete.",
    "kind": "number",
-   "answer_line": "4 ones and 2 tens = ___",
-   "read_aloud": "Say: \"Complete. The ones come first.\"",
+   "answer_line": "2 tens and 4 ones = ___",
+   "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture.",
    "ccss": "K.NBT.A.1, 1.NBT.B.2",
    "source_lesson": {
     "title": "Groups of tens and ones",
@@ -33,15 +33,16 @@
    },
    "answer": "24",
    "answer_full": "24",
-   "work": "<p class=\"big\" style=\"font-size:40pt\">4 ones and 2 tens = <span class=\"box sm\"></span></p>",
+   "work": "<p class=\"big\" style=\"font-size:40pt\">2 tens and 4 ones = <span class=\"box\"></span></p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem 4 ones and 2 tens.",
-    "say": "“Read it yourself. Find the tens first.”",
+    "introduce": "In this problem 2 tens and 4 ones.",
+    "say": "“Read it yourself. Count the tens first.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; allow rods and cubes.",
     "if_stuck": "Reteach the prerequisite: tens first. Build the number with rods and cubes, then write the rods' number first."
-   }
+   },
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 381.79999999999995 76.60000000000001\" width=\"381.79999999999995\" height=\"76.60000000000001\"><rect x=\"4\" y=\"4.0\" width=\"280\" height=\"28\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"32\" y1=\"4.0\" x2=\"32\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"60\" y1=\"4.0\" x2=\"60\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"88\" y1=\"4.0\" x2=\"88\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"116\" y1=\"4.0\" x2=\"116\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"144\" y1=\"4.0\" x2=\"144\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"172\" y1=\"4.0\" x2=\"172\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"200\" y1=\"4.0\" x2=\"200\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"228\" y1=\"4.0\" x2=\"228\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"256\" y1=\"4.0\" x2=\"256\" y2=\"32.0\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"4\" y=\"44.6\" width=\"280\" height=\"28\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"32\" y1=\"44.6\" x2=\"32\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"60\" y1=\"44.6\" x2=\"60\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"88\" y1=\"44.6\" x2=\"88\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"116\" y1=\"44.6\" x2=\"116\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"144\" y1=\"44.6\" x2=\"144\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"172\" y1=\"44.6\" x2=\"172\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"200\" y1=\"44.6\" x2=\"200\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"228\" y1=\"44.6\" x2=\"228\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><line x1=\"256\" y1=\"44.6\" x2=\"256\" y2=\"72.6\" stroke=\"#8a6d00\" stroke-width=\"0.9\"/><rect x=\"309.2\" y=\"4.0\" width=\"28\" height=\"28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"349.8\" y=\"4.0\" width=\"28\" height=\"28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"309.2\" y=\"44.6\" width=\"28\" height=\"28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"349.8\" y=\"44.6\" width=\"28\" height=\"28\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.5\"/></svg>"
   },
   {
    "id": "K_Groups_of_tens_and_ones-exit-2",

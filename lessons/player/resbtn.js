@@ -5,7 +5,7 @@
      true or false), assistant pre-teach; More practice (Twinkl search, MW4K sheets, IXL); For me (PD videos, standards).
    The data is one small file per lesson, lessons/player/res/<slug>.json, made by lessons/_kit/build_lesson_res.js from
    the pacing page's own data, so both places list the same files. It is fetched the first time the button is pressed.
-   Every link opens in a new tab. Loaded by nav.js. */
+   Every link opens in a new tab, except the MW4K sheets: they open in this player (lessons/sheet/). Loaded by nav.js. */
 (function () {
   'use strict';
   if (window.AwsajRes) return;
@@ -46,6 +46,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
   const nice = l => NICE[l] || (l.charAt(0) + l.slice(1).toLowerCase());
   const a = (u, label, title, cls) => `<a class="ra${cls ? ' ' + cls : ''}" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="${esc(title || '')}">${label}</a>`;
 
+  // an MW4K sheet opens in the player (lessons/sheet/), so the pens and tools work on it; Back returns to this slide (Tim, 23 Dec)
+  const sheetUrl = s => { const i = (/\/d\/([^/?#]+)/.exec(s.u) || [])[1]; return i ? DIR + '../sheet/?' + new URLSearchParams({ id: i, t: s.n, g: s.g || '', from: slug }) : s.u; };
+
   function html(e) {
     let h = '';
     if (e.wrb) h += `<div class="rsub">${esc(e.wrb)}</div>`;
@@ -59,7 +62,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
       a(e.tw, 'Twinkl', 'Search Twinkl for this lesson topic (school sign-in)') +
       (nws ? `<button type="button" class="ra" data-ws>MW4K sheets <small>(${nws})</small></button>` : '') +
       (e.ixl || []).slice(0, 3).map(x => a(x.u, 'IXL <small>' + esc(x.n.replace(/^Search IXL: /, 'search')) + '</small>', x.n)).join('') + `</div>` +
-      (nws ? `<div class="rws">${[['c', 'This skill'], ['p', 'Skills before this one']].map(([k, t]) => (ws[k] || []).length ? `<div class="wl">${t.toUpperCase()}</div>` + ws[k].map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.n)}</a>`).join('') : '').join('')}</div>` : '') + `</div>`;
+      (nws ? `<div class="rws">${[['c', 'This skill'], ['p', 'Skills before this one']].map(([k, t]) => (ws[k] || []).length ? `<div class="wl">${t.toUpperCase()}</div>` + ws[k].map(s => `<a href="${esc(sheetUrl(s))}">${esc(s.n)}</a>`).join('') : '').join('')}</div>` : '') + `</div>`;
     const pd = e.pd || [], std = e.std || [];
     if (pd.length || std.length) h += `<div class="rg"><div class="rt" style="color:#8A7F6D">For me</div><div class="rs">` +
       pd.map(p => a(p.u, '▶ ' + esc(p.l.charAt(0) + p.l.slice(1).toLowerCase()), p.n)).join('') +

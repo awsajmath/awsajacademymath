@@ -161,7 +161,8 @@
    "The perimeter is 30 cm."
   ],
   "answer": "The perimeter is 30 cm.",
-  "note": "The answer key is empty. The answer (30 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (30 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["4 + 5 + 3 = 12"]}], [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "eq", "rows": ["12 + 3 + 7 = 22"]}], [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "eq", "rows": ["22 + 8 = 30"]}]]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -243,7 +244,8 @@
    "Add each side once.",
    "Perimeter is 24 cm."
   ],
-  "answer": "The area is 27 square cm. The perimeter is 24 cm."
+  "answer": "The area is 27 square cm. The perimeter is 24 cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, {"k": "eq", "rows": ["9 × 3 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, {"k": "eq", "rows": ["9 × 3 = 27", "Area = 27 square cm"], "size": 32}], 2, [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 3], [0, 3]], "sides": ["9 cm", "3 cm", "9 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "27 square cm"}]}, {"k": "eq", "rows": ["21 + 3 = 24", "Perimeter = 24 cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",

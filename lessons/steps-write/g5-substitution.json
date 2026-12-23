@@ -27,7 +27,8 @@
    "Count in 7s, 5 jumps.",
    "The area is 35 cm²."
   ],
-  "answer": "The area is 35 cm²."
+  "answer": "The area is 35 cm².",
+  "keep": [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = 35", "Area = 35 cm²"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
@@ -230,7 +231,9 @@
    "2 × 7 = 14.",
    "14 + 3 = 17."
   ],
-  "answer": "2p + q = 17 (14 + 3)."
+  "answer": "2p + q = 17 (14 + 3).",
+  "keep": [0, 1, {"k": "eq", "rows": ["[2 × 7] + 3", "2 × 7 = 14"]}, {"k": "eq", "rows": ["2 × 7 + 3", "14 + 3 = ?"]}, {"k": "eq", "rows": ["2 × 7 + 3", "14 + 3 = 17", "2p + q = 17"], "size": 36}],
+  "makePics": [-1, [{"k": "grp", "n": 2, "each": 7, "as": "cube", "names": ["p", "p"]}, {"k": "arr", "r": 1, "c": 3, "as": "cube", "c1": "r"}], [{"k": "grp", "n": 2, "each": 7, "as": "cube", "names": ["p", "p"]}, {"k": "arr", "r": 1, "c": 3, "as": "cube", "c1": "r"}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "wedo-3": {
   "goal": "We decide: which value is 20 − 2m when m = 6.",

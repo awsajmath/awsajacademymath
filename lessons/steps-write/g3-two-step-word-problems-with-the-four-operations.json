@@ -172,7 +172,10 @@
    "Count up to QR 50.",
    "QR 20 is left."
   ],
-  "answer": "2 × 15 = 30. n = QR 20."
+  "answer": "2 × 15 = 30. n = QR 20.",
+  "keep": [0, {"k": "open", "stops": ["0", "QR 15", "?"], "jumps": [[0, 1, "QR 15"], [1, 2, "QR 15"]]}, {"k": "open", "stops": ["QR 30", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 10"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 30", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 10"], [1, 2, "QR 10"], [0, 2, "QR 20", "b"]]}],
+  "seePics": [-1, {"k": "open", "stops": ["0", "QR 15", "?"], "jumps": [[0, 1, "QR 15"], [1, 2, "QR 15"]]}, -1],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n10", "n5"], {}], ["mon", ["n10", "n5"], {}]]}, -1, {"k": "open", "stops": ["QR 30", "QR 50"], "jumps": []}, {"k": "gk", "p": [["mon", ["n10", "n10"], {}], ["t", "QR 30 → QR 50", "b", 30]]}, {"k": "gk", "p": [["mon", ["n10", "n10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-1": {
   "goal": "We find: 2 × QR 7, then what is left of QR 30.",
@@ -190,7 +193,8 @@
    "QR 16 is left."
   ],
   "answer": "QR 16",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Money", "parts": [[30, "QR 30", "y"]]}]}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[30, "QR 30", "y"]]}, {"lab": "Pens", "parts": [[7, "QR 7", "r"], [7, "QR 7", "r"], [16, "?", "b", "d"]], "under": [[0, 1, "QR 14"]]}]}, {"k": "open", "stops": ["QR 14", "QR 20", "QR 30"], "jumps": [[0, 1, "QR 6"]], "at": [0, 6, 16]}, {"k": "open", "stops": ["QR 14", "QR 20", "QR 30"], "jumps": [[0, 1, "QR 6"], [1, 2, "QR 10"]], "at": [0, 6, 16]}, [{"k": "open", "stops": ["QR 14", "QR 20", "QR 30"], "jumps": [[0, 1, "QR 6"], [1, 2, "QR 10"]], "at": [0, 6, 16], "h": 150}, {"k": "eq", "rows": ["6 + 10 = 16"], "h": 60}]]
  },
  "warm-3": {
   "goal": "We find: 58 + 36 = ?",

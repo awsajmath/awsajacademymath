@@ -15,7 +15,7 @@
   {"n": 13, "say": "Now try this one on your own.", "ask": "How many apples?", "look_for": {"right": "2 groups of 10", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "30, 40, 50", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 trays. 30 muffins. · 2: 2 groups of 10. 20 altogether. · 3: 30, 40, 50", "mistake": "1: writes 3 muffins: counts trays, not muffins."}},
-  {"n": 16, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "30, 20", "mistake": "Writes 39 and 38: counts back 1, not 10."}},
+  {"n": 16, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "20, 30", "mistake": "Writes 11 and 12: counts on 1, not 10."}},
   {"n": 17, "say": "Let's count full ten frames.", "ask": "How many counters?", "look_for": {"right": "2 frames. 20 in total.", "mistake": "Writes 2 in total: counts frames, not counters."}},
   {"n": 18, "say": "Let's count back in 10s.", "ask": "What numbers do you say?", "look_for": {"right": "50, 30, 10", "mistake": "Writes 30 first: does not see 50 comes before 40."}},
   {"n": 19, "say": "Let's choose what comes next.", "ask": "What comes next?", "look_for": {"right": "50", "mistake": "Circles 41 (counted on 1)."}},

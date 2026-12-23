@@ -398,7 +398,8 @@
    "Then jump to 1,000 dh.",
    "350 dh."
   ],
-  "answer": "350 dh"
+  "answer": "350 dh",
+  "keep": [{"k": "open", "stops": ["650 dh", "1,000 dh"], "jumps": []}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["650 dh", "700 dh", "1,000 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
  },
  "pre-0": {
   "goal": "We find: how many sides the shape has.",

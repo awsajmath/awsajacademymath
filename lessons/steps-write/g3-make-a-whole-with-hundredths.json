@@ -188,7 +188,10 @@
    "45 and 55 make 100.",
    "QR 0.55 is left."
   ],
-  "answer": "QR 0.55"
+  "answer": "QR 0.55",
+  "keep": [{"k": "eq", "rows": ["QR 0.45 = 45 dh", "QR 1 = 100 dh"]}, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"], [0, 2, "55 dh", "b"]]}],
+  "seePics": [{"k": "eq", "rows": ["QR 0.45 = 45 dh"]}, -1, -1, -1, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.45 → QR 0.50", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "QR 0.45 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
   "goal": "We find: 0.34 + ? = 1, as a decimal and as fractions.",
@@ -252,7 +255,8 @@
    "Do not mix tenths and hundredths."
   ],
   "answer": "0.4 + 0.6 and 0.37 + 0.63 make 1 whole.",
-  "note": "The card's choice list runs together in the lesson text (\"0.4 + 0.60.04 + 0.6...\"); read with the guide and key."
+  "note": "The card's choice list runs together in the lesson text (\"0.4 + 0.60.04 + 0.6...\"); read with the guide and key.",
+  "keep": [0, 1, 2, 3, {"k": "cards", "items": ["0.4 + 0.6", "0.04 + 0.6", "0.37 + 0.63", "0.5 + 0.05"], "now": [0, 2], "dim": [1, 3], "w": 2}]
  },
  "youdo-7": {
   "goal": "We find: 0.25 + 0.25 + ? = 1.",

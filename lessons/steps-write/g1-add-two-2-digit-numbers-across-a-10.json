@@ -110,7 +110,8 @@
    "Ones first, then tens.",
    "35 + 21 = 56."
   ],
-  "answer": "35 + 21 = 56."
+  "answer": "35 + 21 = 56.",
+  "keep": [{"k": "col", "op": "+", "rows": ["35", "21"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["35", "21"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["35", "21"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["35", "21"], "ans": "56", "heads": true}]
  },
  "exit-0": {
   "goal": "We find: 35 + 26 = .",
@@ -201,10 +202,10 @@
  "exit-1": {
   "goal": "We decide: do we need an exchange?",
   "steps": [
-   "43 + 21: the ones are 3 + 1 = 4.",
-   "4 is less than 10. No exchange.",
-   "27 + 35: the ones are 7 + 5 = 12.",
-   "12 is 10 or more. Yes, exchange.",
+   "43 + 21: look at the ones, 3 and 1.",
+   "3 + 1 = 4. The ten frame is not full.",
+   "27 + 35: look at the ones, 7 and 5.",
+   "7 + 5 = 12. 1 ten frame is full.",
    "So 43 + 21 is No, and 27 + 35 is Yes."
   ],
   "why": "Only 10 or more ones make a new ten.",
@@ -213,15 +214,16 @@
    "10 or more: exchange.",
    "Less than 10: no exchange."
   ],
-  "answer": "43 + 21: No. 27 + 35: Yes."
+  "answer": "43 + 21: No. 27 + 35: Yes.",
+  "keep": [0, {"k": "gk", "p": [["tf", 3, 1], ["eq", "3 + 1 = 4"]]}, 2, {"k": "gk", "p": [["tf", 7, 5], ["eq", "7 + 5 = 12"]]}, {"k": "gk", "p": [["tbl", [["Add", "Ones", "Exchange?"], ["43 + 21", "3 + 1 = 4", "No"], ["27 + 35", "7 + 5 = 12", "Yes"]], {"hl": [[1, 2], [2, 2]]}]]}]
  },
  "wedo-1": {
   "goal": "We decide: do we need an exchange?",
   "steps": [
-   "52 + 34: the ones are 2 + 4 = 6.",
-   "6 is less than 10. No exchange.",
-   "27 + 46: the ones are 7 + 6 = 13.",
-   "13 is 10 or more. Yes, exchange.",
+   "52 + 34: look at the ones, 2 and 4.",
+   "2 + 4 = 6. The ten frame is not full.",
+   "27 + 46: look at the ones, 7 and 6.",
+   "7 + 6 = 13. 1 ten frame is full.",
    "So 52 + 34 is No, and 27 + 46 is Yes."
   ],
   "why": "Only 10 or more ones make a new ten.",
@@ -230,7 +232,8 @@
    "10 or more: exchange.",
    "Less than 10: no exchange."
   ],
-  "answer": "52 + 34: No. 27 + 46: Yes."
+  "answer": "52 + 34: No. 27 + 46: Yes.",
+  "keep": [0, {"k": "gk", "p": [["tf", 2, 4], ["eq", "2 + 4 = 6"]]}, 2, {"k": "gk", "p": [["tf", 7, 6], ["eq", "7 + 6 = 13"]]}, {"k": "gk", "p": [["tbl", [["Add", "Ones", "Exchange?"], ["52 + 34", "2 + 4 = 6", "No"], ["27 + 46", "7 + 6 = 13", "Yes"]], {"hl": [[1, 2], [2, 2]]}]]}]
  },
  "warm-1": {
   "goal": "We find: 6 tens and 3 ones.",
@@ -251,8 +254,8 @@
   "goal": "We find: what 10 ones make.",
   "steps": [
    "Count the ones: 12.",
-   "10 ones make 1 ten.",
-   "12 − 10 = 2. 2 ones are left.",
+   "10 ones make 1 ten. Cross out the 10 ones.",
+   "Count the rod. Count the ones that are left.",
    "So 12 ones = 1 ten and 2 ones."
   ],
   "why": "10 ones and 1 ten are the same amount.",
@@ -261,7 +264,8 @@
    "2 ones are left.",
    "1 ten and 2 ones."
   ],
-  "answer": "1 ten and 2 ones."
+  "answer": "1 ten and 2 ones.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["b10", 0, 1, 2, {"lab": "1 ten and 2 ones"}]]}]
  },
  "youdo-3": {
   "goal": "We find Tamim's mistake in 26 + 15.",
@@ -301,7 +305,7 @@
    "Ones: 9 + 3 = 12. That is 1 ten and 2 ones.",
    "62 has 6 tens. 1 is the new ten.",
    "6 − 1 = 5. The two boxes make 5 tens.",
-   "2 + 3 = 5. Write 2 and 3.",
+   "Find 2 digits that make 5. More than one way works.",
    "So 29 + 33 = 62 works. 19 + 43, 39 + 23 and 49 + 13 work too."
   ],
   "why": "The two tens digits and the new ten make 6 tens.",
@@ -310,7 +314,8 @@
    "The boxes make 5 tens.",
    "29 + 33 = 62."
   ],
-  "answer": "29 + 33 = 62 is one way. The tens digits make 5."
+  "answer": "29 + 33 = 62 is one way. The tens digits make 5.",
+  "keep": [1, 2, {"k": "gk", "p": [["b10", 0, 5, 0], ["eq", "[] + [] = 5"]]}, {"k": "gk", "p": [["pw", "5 tens", ["?", "?"]]]}, {"k": "eq", "rows": ["29 + 33 = 62", "19 + 43 = 62", "39 + 23 = 62", "49 + 13 = 62"]}]
  },
  "youdo-7": {
   "goal": "We decide: is Reem right that 46 + 2_ = 7_ will not work?",

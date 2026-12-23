@@ -227,7 +227,7 @@
    "Draw a bar model. First put 250 g and 140 g together.",
    "250 + 140 = 390 g.",
    "Then take away 90 g from the total.",
-   "390 − 90 = 300 g.",
+   "Find what is left: 390 − 90.",
    "So 300 g of rice is left."
   ],
   "why": "She buys more, so we add; she uses some, so then we take away.",
@@ -237,7 +237,9 @@
    "Use some: subtract.",
    "390 − 90 = 300 g."
   ],
-  "answer": "250 + 140 = 390 g; 390 − 90 = 300 g. 300 g is left."
+  "answer": "250 + 140 = 390 g; 390 − 90 = 300 g. 300 g is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[250, "250 g", "r"], [140, "140 g", "b"]]}]}, 0, 1, {"k": "eq", "rows": ["390 g − 90 g = ? g"]}, {"k": "bar", "rows": [{"parts": [[250, "250 g", "r"], [140, "140 g", "b"]], "top": "390 g"}, {"parts": [[90, "90 g", "g", "x"], [300, "300 g", "y"]]}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[250, "250 g", "r"], [140, "140 g", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[250, "250 g", "r"], [140, "140 g", "b"]], "top": "390 g"}, {"parts": [[90, "90 g", "g", "x"], [300, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["390 g − 90 g = ? g"]}]
  },
  "pre-0": {
   "goal": "We find: the number at the arrow.",

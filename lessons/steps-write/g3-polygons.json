@@ -32,7 +32,8 @@
    "The perimeter is 25 cm."
   ],
   "answer": "The perimeter is 25 cm.",
-  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (25 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"n": [5, 5, "5 cm", "b"]}]}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "ask": [25]}, [{"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"]], "h": 130}, {"k": "eq", "rows": ["5 × 5 = 25"], "h": 60}]]
  },
  "ido-0": {
   "goal": "We find: all the polygons.",

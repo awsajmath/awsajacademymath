@@ -144,7 +144,8 @@
    "8 × 7 = 56.",
    "About 56 cm³."
   ],
-  "answer": "About 56 cm³."
+  "answer": "About 56 cm³.",
+  "keep": [0, 1, [{"k": "box", "l": 4, "w": 2, "h": 7, "cubes": true}, {"k": "eq", "rows": ["8 × 7 = 56", "about 56 cm³"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: how many cubes there are.",
@@ -178,7 +179,8 @@
    "14 × 8 = 112.",
    "About 112 cm³."
   ],
-  "answer": "About 112 cm³."
+  "answer": "About 112 cm³.",
+  "keep": [-1, {"k": "story", "nums": ["14 cubes", "8 layers"], "q": "About how big is the box?"}, 2, {"k": "area", "w": [10, 4], "h": [8], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 4], "h": [8], "cells": [["80", "32"]]}, [{"k": "area", "w": [10, 4], "h": [8], "cells": [["80", "32"]]}, {"k": "eq", "rows": ["80 + 32 = 112", "about 112 cm³"], "size": 34}]]
  },
  "youdo-0": {
   "goal": "We find: the volume of the prism.",
@@ -229,7 +231,8 @@
    "12 × 9 = 108.",
    "About 108 cm³."
   ],
-  "answer": "About 108 cm³."
+  "answer": "About 108 cm³.",
+  "keep": [-1, {"k": "story", "nums": ["12 cubes", "9 layers"], "q": "About how big is the tissue box?"}, 2, {"k": "area", "w": [10, 2], "h": [9], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 2], "h": [9], "cells": [["90", "18"]]}, [{"k": "area", "w": [10, 2], "h": [9], "cells": [["90", "18"]]}, {"k": "eq", "rows": ["90 + 18 = 108", "about 108 cm³"], "size": 34}]]
  },
  "pre-2": {
   "goal": "We find: the best estimate for a class.",

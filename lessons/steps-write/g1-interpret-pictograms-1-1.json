@@ -273,7 +273,8 @@
    "9 has dots left over.",
    "9 is bigger than 6."
   ],
-  "answer": "9 is bigger than 6. Circle 9."
+  "answer": "9 is bigger than 6. Circle 9.",
+  "keep": [{"k": "cards", "items": ["9", "6"]}, {"k": "gk", "p": [["col", ["row", ["cu", [[9, "r"]], {"per": 10}], ["t", "9", "r", 30]], ["row", ["cu", [[6, "b"]], {"per": 10}], ["t", "6", "b", 30]]]]}, 0, 0, 0, {"k": "cards", "items": ["9", "6"], "now": [0]}]
  },
  "warm-3": {
   "goal": "We find: 3 + 5 + 7.",

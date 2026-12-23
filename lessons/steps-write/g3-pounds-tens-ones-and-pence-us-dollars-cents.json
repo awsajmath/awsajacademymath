@@ -149,7 +149,7 @@
   "steps": [
    "Sara has QR 7 and 41 dh. Look at the dirhams: 41.",
    "41 is 4 tens and 1 one.",
-   "4 tens is 40 dh. 1 one is 1 dh.",
+   "Each ten is a 10 dh coin. The 1 one is a 1 dh coin.",
    "So 41 dh = 40 dh + 1 dh."
   ],
   "why": "40 + 1 = 41.",
@@ -158,7 +158,8 @@
    "40 dh and 1 dh.",
    "40 + 1 = 41."
   ],
-  "answer": "41 dh = 40 dh + 1 dh."
+  "answer": "41 dh = 40 dh + 1 dh.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pw", "41 dh", ["40 dh", "1 dh"]]]}]
  },
  "youdo-0": {
   "goal": "We find: how many dirhams.",

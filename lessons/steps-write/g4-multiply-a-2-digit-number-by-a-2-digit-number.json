@@ -4,7 +4,7 @@
   "steps": [
    "Jump to 4:00: 20 minutes.",
    "Jump to 4:15: 15 minutes.",
-   "Add the jumps: 20 + 15 = 35 minutes.",
+   "Add the jumps: 20 + 15.",
    "So from 3:40 to 4:15 is 35 minutes."
   ],
   "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
@@ -13,7 +13,8 @@
    "Jump to the o’clock first.",
    "It is 35 minutes."
   ],
-  "answer": "From 3:40 to 4:15 is 35 minutes."
+  "answer": "From 3:40 to 4:15 is 35 minutes.",
+  "keep": [{"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "?", "b"]], "at": [0, 57, 100]}, {"k": "open", "stops": ["3:40", "4:00", "4:15"], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "35 min", "b"]], "at": [0, 57, 100]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
@@ -131,7 +132,10 @@
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "Estimate: 40 × 20 = 800. 35 × 23 = 805."
+  "answer": "Estimate: 40 × 20 = 800. 35 × 23 = 805.",
+  "keep": [{"k": "eq", "rows": ["40 × 20 = 800"]}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105"]}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105", "700"]}, {"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105", "700"], "ans": "?"}, [{"k": "col", "op": "×", "rows": ["35", "23"], "heads": true, "more": ["105", "700"], "ans": "805"}, {"k": "eq", "rows": ["805 is close to 800"]}]],
+  "seePics": [{"k": "eq", "rows": ["40 × 20 = ?"]}, -1, -1, -1, -1, -1, -1, {"k": "eq", "rows": ["estimate: 800", "35 × 23 = ?"]}, [{"k": "col", "op": "×", "rows": ["35", "23"], "heads": true}, {"k": "eq", "rows": ["35 × 23 = ?"]}]],
+  "makePics": [-1, -1, {"k": "area", "w": [30, 5], "h": [20, 3], "cells": [["6 flats", "10 rods"], ["9 rods", "15 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "6", "19", "15"], ["exchange cubes", "6", "20", "5"], ["exchange rods", "8", "?", "5"]], "first": true}]
  },
  "youdo-1": {
   "goal": "We find: 31 × 12 with the area model.",
@@ -218,7 +222,9 @@
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "52 × 28 = 1,456. 1,456 students can go."
+  "answer": "52 × 28 = 1,456. 1,456 students can go.",
+  "keep": [{"k": "story", "nums": ["28 buses", "52 students"], "q": "How many students can go?"}, 2, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "1,456"}],
+  "makePics": [-1, -1, {"k": "area", "w": [50, 2], "h": [20, 8], "cells": [["10 flats", "4 rods"], ["40 rods", "16 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "44", "16"], ["exchange cubes", "10", "45", "6"], ["exchange rods", "14", "?", "6"]], "first": true}]
  },
  "exit-1": {
   "goal": "We find: why is 47 × 63 = 423 wrong?",

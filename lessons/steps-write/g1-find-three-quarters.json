@@ -316,11 +316,10 @@
  "youdo-7": {
   "goal": "We find: how many dates Sara eats, and how many are left.",
   "steps": [
-   "Share 16 dates into 4 equal groups: 4 in each.",
+   "Share 16 dates into 4 equal groups. How many in each?",
    "One fourth of 16 is 4.",
-   "She eats 3 groups: 4 + 4 + 4 = 12.",
-   "Left: 16 − 12 = 4.",
-   "So 1: she eats 12 dates. 2: 4 dates are left."
+   "Sara eats 3 groups: 4 + 4 + 4. The last group is left.",
+   "So 1: Sara eats 12 dates. 2: 4 dates are left."
   ],
   "why": "Three fourths of 16 is 12, and 16 − 12 leaves 4 dates.",
   "say": [
@@ -329,7 +328,8 @@
    "16 − 12 = 4.",
    "4 dates are left."
   ],
-  "answer": "Sara eats 12 dates, and 4 dates are left."
+  "answer": "Sara eats 12 dates, and 4 dates are left.",
+  "keep": [2, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"]], "top": "16 dates"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats ?"], [3, 3, "left ?"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats 12"], [3, 3, "left 4"]]}]}]
  },
  "warm-0": {
   "goal": "We find: 8 + 6 = ?",

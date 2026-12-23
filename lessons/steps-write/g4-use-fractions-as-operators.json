@@ -157,7 +157,9 @@
    "Take 1 part.",
    "They are the same."
   ],
-  "answer": "1/3 × 6 is 6/3 = 2. 1/3 of 6 is 6 ÷ 3 = 2."
+  "answer": "1/3 × 6 is 6/3 = 2. 1/3 of 6 is 6 ÷ 3 = 2.",
+  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [3, 1, "2", "o"], "shade": 1, "top": "6", "under": [[0, 0, "2"]]}]}, {"k": "eq", "rows": ["1/3 × 6 = 6/3 = 2"]}]],
+  "seePics": [-1, -1, -1, {"k": "cards", "items": ["1/3", "1/3", "1/3", "1/3", "1/3", "1/3"], "w": 6}, {"k": "frac", "items": [[6, 3]]}, [{"k": "bar", "rows": [{"n": [3, 1, "?", "o"], "shade": 1, "top": "6", "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["1/3 × 6 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: 2/3 × 6 and 2/3 of 6.",
@@ -174,7 +176,9 @@
    "Take 2 parts.",
    "They are the same."
   ],
-  "answer": "2/3 of 6 is 4. 2/3 × 6 is 12/3 = 4."
+  "answer": "2/3 of 6 is 4. 2/3 × 6 is 12/3 = 4.",
+  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [3, 1, "2", "o"], "shade": 2, "top": "6", "under": [[0, 1, "4"]]}]}, {"k": "eq", "rows": ["2/3 × 6 = 12/3 = 4"]}]],
+  "seePics": [-1, -1, -1, {"k": "cards", "items": ["2/3", "2/3", "2/3", "2/3", "2/3", "2/3"], "w": 6}, {"k": "frac", "items": [[12, 3]]}, [{"k": "bar", "rows": [{"n": [3, 1, "?", "o"], "shade": 2, "top": "6", "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["2/3 × 6 = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: 1/4 × 12 and 1/4 of 12.",
@@ -191,7 +195,9 @@
    "Take 1 part.",
    "They are the same."
   ],
-  "answer": "1/4 × 12 is 3. 1/4 of 12 is 3."
+  "answer": "1/4 × 12 is 3. 1/4 of 12 is 3.",
+  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [4, 1, "3", "o"], "shade": 1, "top": "12", "under": [[0, 0, "3"]]}]}, {"k": "eq", "rows": ["1/4 × 12 = 12/4 = 3"]}]],
+  "seePics": [-1, -1, -1, {"k": "cards", "items": ["1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4"], "w": 6}, {"k": "frac", "items": [[12, 4]]}, [{"k": "bar", "rows": [{"n": [4, 1, "?", "o"], "shade": 1, "top": "12", "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["1/4 × 12 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: 3/4 × 12 and 3/4 of 12.",
@@ -208,7 +214,9 @@
    "Take 3 parts.",
    "They are the same."
   ],
-  "answer": "3/4 × 12 is 9. 3/4 of 12 is 9."
+  "answer": "3/4 × 12 is 9. 3/4 of 12 is 9.",
+  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [4, 1, "3", "o"], "shade": 3, "top": "12", "under": [[0, 2, "9"]]}]}, {"k": "eq", "rows": ["3/4 × 12 = 36/4 = 9"]}]],
+  "seePics": [-1, -1, -1, {"k": "cards", "items": ["3/4", "3/4", "3/4", "3/4", "3/4", "3/4", "3/4", "3/4", "3/4", "3/4", "3/4", "3/4"], "w": 6}, {"k": "frac", "items": [[20, 4], [16, 4]]}, [{"k": "bar", "rows": [{"n": [4, 1, "?", "o"], "shade": 3, "top": "12", "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3/4 × 12 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: 1/4 × 20 and 1/4 of 20.",
@@ -225,7 +233,9 @@
    "Take 1 part.",
    "They are the same."
   ],
-  "answer": "1/4 of 20 is 5. 1/4 × 20 is 5."
+  "answer": "1/4 of 20 is 5. 1/4 × 20 is 5.",
+  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [4, 1, "5", "o"], "shade": 1, "top": "20", "under": [[0, 0, "5"]]}]}, {"k": "eq", "rows": ["1/4 × 20 = 20/4 = 5"]}]],
+  "seePics": [-1, -1, -1, {"k": "cards", "items": ["1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4", "1/4"], "w": 10}, {"k": "frac", "items": [[20, 4]]}, [{"k": "bar", "rows": [{"n": [4, 1, "?", "o"], "shade": 1, "top": "20", "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["1/4 × 20 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: 5/6 × 12 and 5/6 of 12.",
@@ -242,7 +252,9 @@
    "Take 5 parts.",
    "They are the same."
   ],
-  "answer": "5/6 × 12 is 10. 5/6 of 12 is 10."
+  "answer": "5/6 × 12 is 10. 5/6 of 12 is 10.",
+  "keep": [1, 2, 3, 4, [{"k": "bar", "rows": [{"n": [6, 1, "2", "o"], "shade": 5, "top": "12", "under": [[0, 4, "10"]]}]}, {"k": "eq", "rows": ["5/6 × 12 = 60/6 = 10"]}]],
+  "seePics": [-1, -1, -1, {"k": "cards", "items": ["5/6", "5/6", "5/6", "5/6", "5/6", "5/6", "5/6", "5/6", "5/6", "5/6", "5/6", "5/6"], "w": 6}, {"k": "frac", "items": [[30, 6], [30, 6]]}, [{"k": "bar", "rows": [{"n": [6, 1, "?", "o"], "shade": 5, "top": "12", "under": [[0, 4, "?"]]}]}, {"k": "eq", "rows": ["5/6 × 12 = ?"]}]]
  },
  "pre-1": {
   "goal": "We find: how many wholes are in 8/4.",
@@ -258,7 +270,8 @@
    "Count the full bars.",
    "8/4 = 2 wholes."
   ],
-  "answer": "8/4 = 2 wholes."
+  "answer": "8/4 = 2 wholes.",
+  "keep": [{"k": "frac", "items": [[4, 4, "?"], [0, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"]], "ring": [0, 1]}, {"k": "frac", "items": [[4, 4, "1"], [4, 4, "2"]], "ring": [0, 1]}]
  },
  "wedo-2": {
   "goal": "We decide: which is easier, 1/5 × 7 or 1/5 of 7?",
@@ -278,156 +291,15 @@
   "pic": {
    "fp": "4lxq23",
    "make": [
-    [
-     "1/5 of 7: take 7 counters. Share them into 5 cups. 2 counters are left over.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 1,
-      "left": 2
-     }
-    ],
-    [
-     "1/5 × 7: put down one 1/5 piece.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        5
-       ]
-      ]
-     }
-    ],
-    [
-     "Do it 7 times. Put the pieces side by side. Which way was easy to do?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        7,
-        5
-       ]
-      ]
-     }
-    ]
+    ["1/5 of 7: take 7 counters. Share them into 5 cups. 2 counters are left over.", {"k": "grp", "n": 5, "each": 1, "left": 2}],
+    ["1/5 × 7: put down one 1/5 piece.", {"k": "frac", "items": [[1, 5]]}],
+    ["Do it 7 times. Put the pieces side by side. Which way was easy to do?", {"k": "frac", "items": [[7, 5]]}]
    ],
    "see": [
-    [
-     "1/5 of 7: draw a bar for 7. Cut it into 5 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "7",
-        "n": [
-         5,
-         1.4,
-         "?",
-         "w"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "1/5 of 7"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "5 is not a factor of 7. 5 × 1 = 5 and 5 × 2 = 10. This division is hard.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 10,
-      "step": 1,
-      "jumps": [
-       [
-        0,
-        5,
-        "5"
-       ],
-       [
-        5,
-        10,
-        "5"
-       ]
-      ],
-      "ring": [
-       7
-      ]
-     }
-    ],
-    [
-     "1/5 × 7: jump 1/5 on the number line. Do it 7 times.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.6,
-      "step": 0.2,
-      "fmt": "f5",
-      "jumps": [
-       [
-        0.0,
-        0.2,
-        "1/5"
-       ],
-       [
-        0.2,
-        0.4,
-        "1/5"
-       ],
-       [
-        0.4,
-        0.6,
-        "1/5"
-       ],
-       [
-        0.6,
-        0.8,
-        "1/5"
-       ],
-       [
-        0.8,
-        1.0,
-        "1/5"
-       ],
-       [
-        1.0,
-        1.2,
-        "1/5"
-       ],
-       [
-        1.2,
-        1.4,
-        "1/5"
-       ]
-      ],
-      "ask": [
-       1.4
-      ]
-     }
-    ],
-    [
-     "So circle the way that is easier for you. Say why.",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "1/5 × 7",
-        "7 jumps of 1/5"
-       ],
-       [
-        "1/5 of 7",
-        "7 ÷ 5"
-       ]
-      ]
-     }
-    ]
+    ["1/5 of 7: draw a bar for 7. Cut it into 5 equal parts.", {"k": "bar", "rows": [{"top": "7", "n": [5, 1.4, "?", "w"], "shade": 1, "under": [[0, 0, "1/5 of 7"]]}]}],
+    ["5 is not a factor of 7. 5 × 1 = 5 and 5 × 2 = 10. This division is hard.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [7]}],
+    ["1/5 × 7: jump 1/5 on the number line. Do it 7 times.", {"k": "line", "lo": 0, "hi": 1.6, "step": 0.2, "fmt": "f5", "jumps": [[0.0, 0.2, "1/5"], [0.2, 0.4, "1/5"], [0.4, 0.6, "1/5"], [0.6, 0.8, "1/5"], [0.8, 1.0, "1/5"], [1.0, 1.2, "1/5"], [1.2, 1.4, "1/5"]], "ask": [1.4]}],
+    ["So circle the way that is easier for you. Say why.", {"k": "cards", "items": [["1/5 × 7", "7 jumps of 1/5"], ["1/5 of 7", "7 ÷ 5"]]}]
    ]
   }
  },
@@ -451,239 +323,17 @@
   "pic": {
    "fp": "57np4r",
    "make": [
-    [
-     "2/3 of 9: take 9 counters. Share them into 3 cups. Lift 2 cups.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 3,
-      "names": "1/3",
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "2/3 × 9: take 2/3 of a circle. Do it 9 times.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ],
-       [
-        2,
-        3,
-        "",
-        "o"
-       ]
-      ],
-      "as": "circle"
-     }
-    ],
-    [
-     "Put the thirds together to make whole circles. Compare with the counters you lifted.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        18,
-        3
-       ]
-      ],
-      "as": "circle"
-     }
-    ],
-    [
-     "9 ÷ 2 × 3: share 9 counters into 2 cups. 1 is left over. Is this the same?",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 4,
-      "left": 1
-     }
-    ]
+    ["2/3 of 9: take 9 counters. Share them into 3 cups. Lift 2 cups.", {"k": "grp", "n": 3, "each": 3, "names": "1/3", "ring": [0, 1]}],
+    ["2/3 × 9: take 2/3 of a circle. Do it 9 times.", {"k": "frac", "items": [[2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"], [2, 3, "", "o"]], "as": "circle"}],
+    ["Put the thirds together to make whole circles. Compare with the counters you lifted.", {"k": "frac", "items": [[18, 3]], "as": "circle"}],
+    ["9 ÷ 2 × 3: share 9 counters into 2 cups. 1 is left over. Is this the same?", {"k": "grp", "n": 2, "each": 4, "left": 1}]
    ],
    "see": [
-    [
-     "2/3 × 9 is 9 jumps of 2/3. Look where the jumps end.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 9,
-      "step": 0.3333333333333333,
-      "lab": 1,
-      "jumps": [
-       [
-        0.0,
-        0.666667,
-        "2/3"
-       ],
-       [
-        0.666667,
-        1.333333,
-        "2/3"
-       ],
-       [
-        1.333333,
-        2.0,
-        "2/3"
-       ],
-       [
-        2.0,
-        2.666667,
-        "2/3"
-       ],
-       [
-        2.666667,
-        3.333333,
-        "2/3"
-       ],
-       [
-        3.333333,
-        4.0,
-        "2/3"
-       ],
-       [
-        4.0,
-        4.666667,
-        "2/3"
-       ],
-       [
-        4.666667,
-        5.333333,
-        "2/3"
-       ],
-       [
-        5.333333,
-        6.0,
-        "2/3"
-       ]
-      ],
-      "ring": [
-       6
-      ]
-     }
-    ],
-    [
-     "Look at 2/3 of 9. Cut a bar of 9 into 3 parts. Shade 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "9",
-        "n": [
-         3,
-         3,
-         "3"
-        ],
-        "shade": 2,
-        "under": [
-         [
-          0,
-          1,
-          "2/3 of 9"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Look at 9 × 2/3 and 18/3. 9 groups of 2 thirds is 18 thirds. 3 thirds make 1.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        18,
-        3
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 9 ÷ 2 × 3. Cut 9 into 2 parts. Then take 3 of these parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "9",
-        "n": [
-         2,
-         4.5,
-         "4.5"
-        ]
-       },
-       {
-        "lab": "× 3",
-        "n": [
-         3,
-         4.5,
-         "4.5",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle every card that makes the same number as 2/3 × 9.",
-     {
-      "k": "cards",
-      "items": [
-       "2/3 of 9",
-       "9 × 2/3",
-       "18/3",
-       "9 ÷ 2 × 3"
-      ]
-     }
-    ]
+    ["2/3 × 9 is 9 jumps of 2/3. Look where the jumps end.", {"k": "line", "lo": 0, "hi": 9, "step": 0.3333333333333333, "lab": 1, "jumps": [[0.0, 0.666667, "2/3"], [0.666667, 1.333333, "2/3"], [1.333333, 2.0, "2/3"], [2.0, 2.666667, "2/3"], [2.666667, 3.333333, "2/3"], [3.333333, 4.0, "2/3"], [4.0, 4.666667, "2/3"], [4.666667, 5.333333, "2/3"], [5.333333, 6.0, "2/3"]], "ring": [6]}],
+    ["Look at 2/3 of 9. Cut a bar of 9 into 3 parts. Shade 2 parts.", {"k": "bar", "rows": [{"top": "9", "n": [3, 3, "3"], "shade": 2, "under": [[0, 1, "2/3 of 9"]]}]}],
+    ["Look at 9 × 2/3 and 18/3. 9 groups of 2 thirds is 18 thirds. 3 thirds make 1.", {"k": "frac", "items": [[18, 3]]}],
+    ["Look at 9 ÷ 2 × 3. Cut 9 into 2 parts. Then take 3 of these parts.", {"k": "bar", "rows": [{"lab": "9", "n": [2, 4.5, "4.5"]}, {"lab": "× 3", "n": [3, 4.5, "4.5", "g"]}]}],
+    ["So circle every card that makes the same number as 2/3 × 9.", {"k": "cards", "items": ["2/3 of 9", "9 × 2/3", "18/3", "9 ÷ 2 × 3"]}]
    ]
   }
  },
@@ -705,244 +355,17 @@
   "pic": {
    "fp": "dtkcel",
    "make": [
-    [
-     "1/5 of 10: share 10 counters into 5 cups. Lift 1 cup.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 2,
-      "names": "1/5",
-      "ring": [
-       0
-      ]
-     }
-    ],
-    [
-     "1/5 × 10: put out 10 pieces of 1/5. How many wholes do they make? Compare with the cup.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        10,
-        5
-       ]
-      ]
-     }
-    ],
-    [
-     "3/4 of 8: share 8 counters into 4 cups. Lift 3 cups. Did you lift all 8?",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 2,
-      "names": "1/4",
-      "ring": [
-       0,
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "4 × 3/10: put out 3 tenths. Do it 4 times. Count the tenths.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ]
-      ]
-     }
-    ]
+    ["1/5 of 10: share 10 counters into 5 cups. Lift 1 cup.", {"k": "grp", "n": 5, "each": 2, "names": "1/5", "ring": [0]}],
+    ["1/5 × 10: put out 10 pieces of 1/5. How many wholes do they make? Compare with the cup.", {"k": "frac", "items": [[10, 5]]}],
+    ["3/4 of 8: share 8 counters into 4 cups. Lift 3 cups. Did you lift all 8?", {"k": "grp", "n": 4, "each": 2, "names": "1/4", "ring": [0, 1, 2]}],
+    ["4 × 3/10: put out 3 tenths. Do it 4 times. Count the tenths.", {"k": "frac", "items": [[3, 10, "", "o"], [3, 10, "", "o"], [3, 10, "", "o"], [3, 10, "", "o"]]}]
    ],
    "see": [
-    [
-     "1/5 of 10: cut a bar of 10 into 5 parts. Shade 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "10",
-        "n": [
-         5,
-         2,
-         "2"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "1/5"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "1/5 × 10: make 10 jumps of 1/5. Do the jumps end at the same number?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2.4,
-      "step": 0.2,
-      "fmt": "f5",
-      "lab": 1,
-      "jumps": [
-       [
-        0.0,
-        0.2,
-        "1/5"
-       ],
-       [
-        0.2,
-        0.4,
-        "1/5"
-       ],
-       [
-        0.4,
-        0.6,
-        "1/5"
-       ],
-       [
-        0.6,
-        0.8,
-        "1/5"
-       ],
-       [
-        0.8,
-        1.0,
-        "1/5"
-       ],
-       [
-        1.0,
-        1.2,
-        "1/5"
-       ],
-       [
-        1.2,
-        1.4,
-        "1/5"
-       ],
-       [
-        1.4,
-        1.6,
-        "1/5"
-       ],
-       [
-        1.6,
-        1.8,
-        "1/5"
-       ],
-       [
-        1.8,
-        2.0,
-        "1/5"
-       ]
-      ],
-      "ring": [
-       2
-      ]
-     }
-    ],
-    [
-     "3/4 of 8: cut a bar of 8 into 4 parts. Shade 3 parts. Is it the whole bar?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "8",
-        "n": [
-         4,
-         2,
-         "2"
-        ],
-        "shade": 3,
-        "under": [
-         [
-          0,
-          2,
-          "3/4 of 8"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "4 × 3/10: make 4 jumps of 3/10. Count the tenths.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.4,
-      "step": 0.1,
-      "fmt": "f10",
-      "lab": [
-       0,
-       0.5,
-       1
-      ],
-      "jumps": [
-       [
-        0.0,
-        0.3,
-        "3/10"
-       ],
-       [
-        0.3,
-        0.6,
-        "3/10"
-       ],
-       [
-        0.6,
-        0.9,
-        "3/10"
-       ],
-       [
-        0.9,
-        1.2,
-        "3/10"
-       ]
-      ],
-      "ask": [
-       1.2
-      ]
-     }
-    ],
-    [
-     "So circle True when both sides are the same. Circle False when they are not.",
-     {
-      "k": "cards",
-      "items": [
-       "1/5 × 10 = 1/5 of 10",
-       "3/4 of 8 = 8",
-       "4 × 3/10 = 12/10"
-      ],
-      "w": 2
-     }
-    ]
+    ["1/5 of 10: cut a bar of 10 into 5 parts. Shade 1 part.", {"k": "bar", "rows": [{"top": "10", "n": [5, 2, "2"], "shade": 1, "under": [[0, 0, "1/5"]]}]}],
+    ["1/5 × 10: make 10 jumps of 1/5. Do the jumps end at the same number?", {"k": "line", "lo": 0, "hi": 2.4, "step": 0.2, "fmt": "f5", "lab": 1, "jumps": [[0.0, 0.2, "1/5"], [0.2, 0.4, "1/5"], [0.4, 0.6, "1/5"], [0.6, 0.8, "1/5"], [0.8, 1.0, "1/5"], [1.0, 1.2, "1/5"], [1.2, 1.4, "1/5"], [1.4, 1.6, "1/5"], [1.6, 1.8, "1/5"], [1.8, 2.0, "1/5"]], "ring": [2]}],
+    ["3/4 of 8: cut a bar of 8 into 4 parts. Shade 3 parts. Is it the whole bar?", {"k": "bar", "rows": [{"top": "8", "n": [4, 2, "2"], "shade": 3, "under": [[0, 2, "3/4 of 8"]]}]}],
+    ["4 × 3/10: make 4 jumps of 3/10. Count the tenths.", {"k": "line", "lo": 0, "hi": 1.4, "step": 0.1, "fmt": "f10", "lab": [0, 0.5, 1], "jumps": [[0.0, 0.3, "3/10"], [0.3, 0.6, "3/10"], [0.6, 0.9, "3/10"], [0.9, 1.2, "3/10"]], "ask": [1.2]}],
+    ["So circle True when both sides are the same. Circle False when they are not.", {"k": "cards", "items": ["1/5 × 10 = 1/5 of 10", "3/4 of 8 = 8", "4 × 3/10 = 12/10"], "w": 2}]
    ]
   }
  },
@@ -965,189 +388,15 @@
   "pic": {
    "fp": "ilzwks",
    "make": [
-    [
-     "3/10 of 5 is the same as 5 groups of 3/10. Put out 3 tenths, 5 times.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ],
-       [
-        3,
-        10,
-        "",
-        "o"
-       ]
-      ]
-     }
-    ],
-    [
-     "Move the pieces together. Fill 1 whole first. How many tenths did you use?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        15,
-        10
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at the 5 tenths in the second whole. Put a 1/2 piece under them.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        5,
-        10
-       ],
-       [
-        1,
-        2,
-        "",
-        "g"
-       ]
-      ]
-     }
-    ]
+    ["3/10 of 5 is the same as 5 groups of 3/10. Put out 3 tenths, 5 times.", {"k": "frac", "items": [[3, 10, "", "o"], [3, 10, "", "o"], [3, 10, "", "o"], [3, 10, "", "o"], [3, 10, "", "o"]]}],
+    ["Move the pieces together. Fill 1 whole first. How many tenths did you use?", {"k": "frac", "items": [[15, 10]]}],
+    ["Look at the 5 tenths in the second whole. Put a 1/2 piece under them.", {"k": "frac", "items": [[5, 10], [1, 2, "", "g"]]}]
    ],
    "see": [
-    [
-     "Jump 3/10 from 0. This is 1 group of 3 tenths.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.1,
-      "fmt": "f10",
-      "lab": 1,
-      "jumps": [
-       [
-        0.0,
-        0.3,
-        "3/10"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 5 jumps of 3/10. Count the tenths: 3, 6, 9, 12, ...",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0.0,
-        0.3,
-        "3/10"
-       ],
-       [
-        0.3,
-        0.6,
-        "3/10"
-       ],
-       [
-        0.6,
-        0.9,
-        "3/10"
-       ],
-       [
-        0.9,
-        1.2,
-        "3/10"
-       ],
-       [
-        1.2,
-        1.5,
-        "3/10"
-       ]
-      ],
-      "ask": [
-       1.5
-      ]
-     }
-    ],
-    [
-     "Look at the end again. It is halfway from 1 to 2.",
-     {
-      "+": 1,
-      "half": 1.5,
-      "ask": []
-     }
-    ],
-    [
-     "So check a), b) and d) with the line. Circle one letter.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 2,
-       "step": 0.1,
-       "fmt": "f10",
-       "lab": 1,
-       "jumps": [
-        [
-         0.0,
-         0.3,
-         "3/10"
-        ],
-        [
-         0.3,
-         0.6,
-         "3/10"
-        ],
-        [
-         0.6,
-         0.9,
-         "3/10"
-        ],
-        [
-         0.9,
-         1.2,
-         "3/10"
-        ],
-        [
-         1.2,
-         1.5,
-         "3/10"
-        ]
-       ],
-       "half": 1.5
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 15/10",
-        "b) 1 1/2",
-        "c) both a) and b)",
-        "d) 15"
-       ],
-       "w": 2
-      }
-     ]
-    ]
+    ["Jump 3/10 from 0. This is 1 group of 3 tenths.", {"k": "line", "lo": 0, "hi": 2, "step": 0.1, "fmt": "f10", "lab": 1, "jumps": [[0.0, 0.3, "3/10"]]}],
+    ["Make 5 jumps of 3/10. Count the tenths: 3, 6, 9, 12, ...", {"+": 1, "jumps": [[0.0, 0.3, "3/10"], [0.3, 0.6, "3/10"], [0.6, 0.9, "3/10"], [0.9, 1.2, "3/10"], [1.2, 1.5, "3/10"]], "ask": [1.5]}],
+    ["Look at the end again. It is halfway from 1 to 2.", {"+": 1, "half": 1.5, "ask": []}],
+    ["So check a), b) and d) with the line. Circle one letter.", [{"k": "line", "lo": 0, "hi": 2, "step": 0.1, "fmt": "f10", "lab": 1, "jumps": [[0.0, 0.3, "3/10"], [0.3, 0.6, "3/10"], [0.6, 0.9, "3/10"], [0.9, 1.2, "3/10"], [1.2, 1.5, "3/10"]], "half": 1.5}, {"k": "cards", "items": ["a) 15/10", "b) 1 1/2", "c) both a) and b)", "d) 15"], "w": 2}]]
    ]
   }
  },
@@ -1169,215 +418,17 @@
   "pic": {
    "fp": "t8v2bk",
    "make": [
-    [
-     "Take 42 counters. Put them in 7 columns. Each column has 6.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 7,
-      "top": "7 columns",
-      "side": "6"
-     }
-    ],
-    [
-     "Amna divides first. Lift 3 of the 7 columns. Count these counters.",
-     {
-      "+": 1,
-      "hc": [
-       0,
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "Talal multiplies first. Put out 42 three times. That is 126 counters.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 42,
-      "as": "txt",
-      "t": "42"
-     }
-    ],
-    [
-     "Then Talal shares them into 7 groups. Each 42 gives 6 to a group. Count 1 group.",
-     {
-      "k": "grp",
-      "n": 7,
-      "each": 18,
-      "ring": [
-       0
-      ],
-      "as": "txt",
-      "t": "6 + 6 + 6"
-     }
-    ]
+    ["Take 42 counters. Put them in 7 columns. Each column has 6.", {"k": "arr", "r": 6, "c": 7, "top": "7 columns", "side": "6"}],
+    ["Amna divides first. Lift 3 of the 7 columns. Count these counters.", {"+": 1, "hc": [0, 1, 2]}],
+    ["Talal multiplies first. Put out 42 three times. That is 126 counters.", {"k": "grp", "n": 3, "each": 42, "as": "txt", "t": "42"}],
+    ["Then Talal shares them into 7 groups. Each 42 gives 6 to a group. Count 1 group.", {"k": "grp", "n": 7, "each": 18, "ring": [0], "as": "txt", "t": "6 + 6 + 6"}]
    ],
    "see": [
-    [
-     "Amna: draw a bar of 42. Cut it into 7 parts. 42 ÷ 7 = 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Then Amna takes 3 parts. That is 3 × 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "o"
-        ],
-        "shade": 3,
-        "under": [
-         [
-          0,
-          2,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Talal: draw 3 bars of 42. That is 3 × 42 = 126.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "w"
-        ]
-       },
-       {
-        "lab": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "w"
-        ]
-       },
-       {
-        "lab": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Then Talal divides by 7. Take 1 part of the 7 from each bar.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "42",
-        "n": [
-         7,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So compare the orange parts and the green parts. Circle who is right.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Amna",
-        "n": [
-         7,
-         6,
-         "6",
-         "o"
-        ],
-        "shade": 3
-       },
-       {
-        "lab": "Talal",
-        "n": [
-         7,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "Talal",
-        "n": [
-         7,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "Talal",
-        "n": [
-         7,
-         6,
-         "6",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ]
+    ["Amna: draw a bar of 42. Cut it into 7 parts. 42 ÷ 7 = 6.", {"k": "bar", "rows": [{"top": "42", "n": [7, 6, "6", "w"]}]}],
+    ["Then Amna takes 3 parts. That is 3 × 6.", {"k": "bar", "rows": [{"top": "42", "n": [7, 6, "6", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}],
+    ["Talal: draw 3 bars of 42. That is 3 × 42 = 126.", {"k": "bar", "rows": [{"lab": "42", "n": [7, 6, "6", "w"]}, {"lab": "42", "n": [7, 6, "6", "w"]}, {"lab": "42", "n": [7, 6, "6", "w"]}]}],
+    ["Then Talal divides by 7. Take 1 part of the 7 from each bar.", {"k": "bar", "rows": [{"lab": "42", "n": [7, 6, "6", "g"], "shade": 1}, {"lab": "42", "n": [7, 6, "6", "g"], "shade": 1}, {"lab": "42", "n": [7, 6, "6", "g"], "shade": 1}]}],
+    ["So compare the orange parts and the green parts. Circle who is right.", {"k": "bar", "rows": [{"lab": "Amna", "n": [7, 6, "6", "o"], "shade": 3}, {"lab": "Talal", "n": [7, 6, "6", "g"], "shade": 1}, {"lab": "Talal", "n": [7, 6, "6", "g"], "shade": 1}, {"lab": "Talal", "n": [7, 6, "6", "g"], "shade": 1}]}]
    ]
   }
  },
@@ -1401,409 +452,17 @@
   "pic": {
    "fp": "l9dj77",
    "make": [
-    [
-     "Take a paper strip. It is all 120 boxes. Fold it into 8 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "120 boxes",
-        "parts": [
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Monday is 3/8. Color 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "120 boxes",
-        "parts": [
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "Monday"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Tuesday is 1/4. Fold the strip into 4: one fourth is 2 small parts. Color 2 parts green.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "120 boxes",
-        "parts": [
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "g"
-         ],
-         [
-          15,
-          "15",
-          "g"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "Monday"
-         ],
-         [
-          3,
-          4,
-          "Tuesday"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Count the parts with no color. Each part is 15 boxes.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "120 boxes",
-        "parts": [
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "g"
-         ],
-         [
-          15,
-          "15",
-          "g"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ],
-         [
-          15,
-          "15",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "Monday"
-         ],
-         [
-          3,
-          4,
-          "Tuesday"
-         ],
-         [
-          5,
-          7,
-          "left"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Take a paper strip. It is all 120 boxes. Fold it into 8 equal parts.", {"k": "bar", "rows": [{"top": "120 boxes", "parts": [[15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"]]}]}],
+    ["Monday is 3/8. Color 3 parts.", {"k": "bar", "rows": [{"top": "120 boxes", "parts": [[15, "15", "o"], [15, "15", "o"], [15, "15", "o"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"]], "under": [[0, 2, "Monday"]]}]}],
+    ["Tuesday is 1/4. Fold the strip into 4: one fourth is 2 small parts. Color 2 parts green.", {"k": "bar", "rows": [{"top": "120 boxes", "parts": [[15, "15", "o"], [15, "15", "o"], [15, "15", "o"], [15, "15", "g"], [15, "15", "g"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"]], "under": [[0, 2, "Monday"], [3, 4, "Tuesday"]]}]}],
+    ["Count the parts with no color. Each part is 15 boxes.", {"k": "bar", "rows": [{"top": "120 boxes", "parts": [[15, "15", "o"], [15, "15", "o"], [15, "15", "o"], [15, "15", "g"], [15, "15", "g"], [15, "15", "w"], [15, "15", "w"], [15, "15", "w"]], "under": [[0, 2, "Monday"], [3, 4, "Tuesday"], [5, 7, "left"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 120, 3/8 and 1/4.",
-     {
-      "k": "story",
-      "nums": [
-       "120 boxes",
-       "3/8",
-       "1/4"
-      ],
-      "q": "How many boxes are left?"
-     }
-    ],
-    [
-     "Monday: 3/8 of 120. Cut the bar into 8 parts. 120 ÷ 8 = 15. Shade 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Mon",
-        "n": [
-         8,
-         15,
-         "15",
-         "o"
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Tuesday: 1/4 of 120. Cut the bar into 4 parts. 120 ÷ 4 = 30. Shade 1 part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Mon",
-        "n": [
-         8,
-         15,
-         "15",
-         "o"
-        ],
-        "shade": 3
-       },
-       {
-        "lab": "Tue",
-        "n": [
-         4,
-         30,
-         "30",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Put the sold boxes in one bar: 3 parts of 15, then 30.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "120",
-        "parts": [
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          30,
-          "30",
-          "g"
-         ],
-         [
-          45,
-          "",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "sold"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So take the sold boxes away from 120. Write how many boxes are left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "120",
-        "parts": [
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          15,
-          "15",
-          "o"
-         ],
-         [
-          30,
-          "30",
-          "g"
-         ],
-         [
-          45,
-          "",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "sold"
-         ],
-         [
-          4,
-          4,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 120, 3/8 and 1/4.", {"k": "story", "nums": ["120 boxes", "3/8", "1/4"], "q": "How many boxes are left?"}],
+    ["Monday: 3/8 of 120. Cut the bar into 8 parts. 120 ÷ 8 = 15. Shade 3 parts.", {"k": "bar", "rows": [{"lab": "Mon", "n": [8, 15, "15", "o"], "shade": 3}]}],
+    ["Tuesday: 1/4 of 120. Cut the bar into 4 parts. 120 ÷ 4 = 30. Shade 1 part.", {"k": "bar", "rows": [{"lab": "Mon", "n": [8, 15, "15", "o"], "shade": 3}, {"lab": "Tue", "n": [4, 30, "30", "g"], "shade": 1}]}],
+    ["Put the sold boxes in one bar: 3 parts of 15, then 30.", {"k": "bar", "rows": [{"top": "120", "parts": [[15, "15", "o"], [15, "15", "o"], [15, "15", "o"], [30, "30", "g"], [45, "", "w"]], "under": [[0, 3, "sold"]]}]}],
+    ["So take the sold boxes away from 120. Write how many boxes are left.", {"k": "bar", "rows": [{"top": "120", "parts": [[15, "15", "o"], [15, "15", "o"], [15, "15", "o"], [30, "30", "g"], [45, "", "w"]], "under": [[0, 3, "sold"], [4, 4, "?"]]}]}]
    ]
   }
  }

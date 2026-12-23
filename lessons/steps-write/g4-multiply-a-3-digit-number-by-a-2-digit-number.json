@@ -112,7 +112,9 @@
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "214 × 21 = 4,494."
+  "answer": "214 × 21 = 4,494.",
+  "keep": [{"k": "col", "op": "×", "rows": ["214", "21"], "heads": true}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214"]}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214", "4,280"]}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214", "4,280"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["214", "21"], "heads": true, "more": ["214", "4,280"], "ans": "4,494"}],
+  "makePics": [-1, -1, -1, -1, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 4, "T": 1, "H": 2}, {"T": 8, "H": 2, "Th": 4}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 4, "T": 9, "H": 4, "Th": 4}], "rows": ["????"]}]
  },
  "ido-0": {
   "goal": "We find: 123 × 23.",
@@ -215,7 +217,9 @@
    "Then a 0 and the tens.",
    "Add the 2 rows."
   ],
-  "answer": "321 × 13 = 4,173."
+  "answer": "321 × 13 = 4,173.",
+  "keep": [{"k": "col", "op": "×", "rows": ["321", "13"], "heads": true}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963"]}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963", "3,210"]}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963", "3,210"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["321", "13"], "heads": true, "more": ["963", "3,210"], "ans": "4,173"}],
+  "makePics": [-1, -1, -1, -1, {"k": "tab", "head": ["", "Th", "H", "T", "O"], "rows": [["× 3", "", "9", "6", "3"], ["× 10", "3", "2", "1", ""], ["together", "3", "11", "7", "3"]], "first": true, "hr": [2]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 3, "T": 7, "H": 1, "Th": 4}], "rows": ["????"]}]
  },
  "pre-1": {
   "goal": "We find: 12 × 40.",

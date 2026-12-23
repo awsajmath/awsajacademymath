@@ -122,7 +122,7 @@
  "wedo-4": {
   "goal": "We decide: is Dhiyab right that 523 rounds to 520?",
   "steps": [
-   "We round to the nearest 100, so the answer has 00 at the end.",
+   "We round to the nearest 100, so the answer has 00 at the end. 520 does not.",
    "523 is between 500 and 600.",
    "Mark halfway: 550. 523 is before halfway.",
    "So circle No. 523 rounds to 500."
@@ -133,7 +133,8 @@
    "It is before halfway.",
    "523 rounds to 500."
   ],
-  "answer": "No. 523 rounds to 500."
+  "answer": "No. 523 rounds to 500.",
+  "keep": [-1, 0, {"k": "line", "lo": 500, "hi": 600, "step": 10, "lab": "ends", "pts": [[523, "523", "r"]]}, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["nl", 500, 600, 10, {"l": [600], "m": {"500": "b", "523": "r"}, "j": [[523, 500, "", 1]]}]]}]
  },
  "youdo-0": {
   "goal": "We find: 230 rounded to the nearest 100.",
@@ -269,7 +270,8 @@
    "It is after halfway.",
    "63 rounds to 100."
   ],
-  "answer": "The number is 63. It rounds to 100."
+  "answer": "The number is 63. It rounds to 100.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}], ["pv", ["Tens", "Ones"], [["6", "3"]]]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "pts": [[63, "63", "r"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[63, "63", "r"]], "half": 50}, {"k": "gk", "p": [["nl", 0, 100, 10, {"l": [0], "m": {"63": "r", "100": "b"}, "j": [[63, 100, "", 1]]}]]}]
  },
  "youdo-6": {
   "goal": "We find: the smallest and the greatest whole numbers that round to 400.",
@@ -291,7 +293,7 @@
   "steps": [
    "40 is between 0 and 100.",
    "Mark halfway: 50. 40 is before halfway.",
-   "40 is nearer 0.",
+   "Look at the 2 ends. Which end is closer to 40?",
    "So circle No. 40 rounds to 0."
   ],
   "why": "Every number can be rounded: 40 is nearer 0 than 100.",
@@ -300,7 +302,9 @@
    "It is before halfway.",
    "40 rounds to 0."
   ],
-  "answer": "No. 40 rounds to 0."
+  "answer": "No. 40 rounds to 0.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["nl", 0, 100, 10, {"l": [100], "m": {"0": "b", "40": "r"}, "j": [[40, 0, "", 1]]}]]}],
+  "seePics": [-1, -1, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "pts": [[40, "40", "r"]], "jumps": [[40, 0, "?"], [40, 100, "?"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "40 rounds to [?]"]]}]
  },
  "warm-2": {
   "goal": "We find: the fraction that is shaded.",
@@ -376,7 +380,8 @@
    "2 hundreds is 200.",
    "3 hundreds is 300."
   ],
-  "answer": "270 is between 200 and 300."
+  "answer": "270 is between 200 and 300.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 200, 300, 10, {"l": [], "m": {"200": "b", "270": "r", "300": "b"}}]]}]
  },
  "pre-2": {
   "goal": "We find: how a multiple of 100 ends.",

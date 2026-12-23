@@ -129,7 +129,7 @@
   "goal": "We find: double 3.",
   "steps": [
    "Double 3 is 3 + 3.",
-   "Count 3 dots. Count on 3 more: 4, 5, 6.",
+   "Count 3 dots. Then count on 3 more.",
    "So double 3 is 6."
   ],
   "why": "Double means the same again: 3 and 3 more.",
@@ -138,7 +138,8 @@
    "3 and 3 more.",
    "Double 3 is 6."
   ],
-  "answer": "Double 3 is 6."
+  "answer": "Double 3 is 6.",
+  "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 0, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
  },
  "exit-1": {
   "goal": "We find: how many circles show 8 votes.",

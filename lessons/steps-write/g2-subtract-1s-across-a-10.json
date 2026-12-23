@@ -45,7 +45,8 @@
    "Jump back 2 to 30.",
    "32 − 5 = 27."
   ],
-  "answer": "32 − 2 = 30. 30 − 3 = 27. 32 − 5 = 27."
+  "answer": "32 − 2 = 30. 30 − 3 = 27. 32 − 5 = 27.",
+  "keep": ["m1", 0, 1, 2, {"k": "gk", "p": [["nl", 26, 33, 1, {"j": [[32, 30, "−2", 0], [30, 27, "−3", 0]], "m": {"32": "r", "30": "k", "27": "b"}}], ["eq", "{r:32} − {b:5} = [27]", 40]]}]
  },
  "wedo-0": {
   "goal": "We find: 43 − 7 = ?",
@@ -62,7 +63,8 @@
    "Jump back 3 to 40.",
    "43 − 7 = 36."
   ],
-  "answer": "43 − 3 = 40. 40 − 4 = 36. 43 − 7 = 36."
+  "answer": "43 − 3 = 40. 40 − 4 = 36. 43 − 7 = 36.",
+  "keep": ["m1", 0, 1, 2, {"k": "gk", "p": [["nl", 35, 44, 1, {"j": [[43, 40, "−3", 0], [40, 36, "−4", 0]], "m": {"43": "r", "40": "k", "36": "b"}}], ["eq", "{r:43} − {b:7} = [36]", 40]]}]
  },
  "warm-2": {
   "goal": "We find: the missing part in 520 = 500 + ?.",
@@ -92,7 +94,8 @@
    "3 tens.",
    "30 dh."
   ],
-  "answer": "30 dh"
+  "answer": "30 dh",
+  "keep": [{"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "5 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "take away 2 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "5 tens − 2 tens = 3 tens"}]]}]
  },
  "pre-2": {
   "goal": "We find: 50 − 3.",
@@ -116,7 +119,7 @@
    "Draw a number line. Start at 452.",
    "6 is 2 and 4.",
    "Jump back 2 to the ten: 452 − 2 = 450.",
-   "Jump back 4 more: 450 − 4 = 446.",
+   "Jump back 4 more from 450.",
    "So 452 − 6 = 446."
   ],
   "why": "Jumping to the ten first splits 6 into 2 easy jumps.",
@@ -126,7 +129,8 @@
    "452 − 6 = 446."
   ],
   "answer": "452 − 6 = 446.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 444, "hi": 454, "step": 1, "lab": [450, 452], "pts": [[452, "start", "r"]]}, {"k": "gk", "p": [["pw", "6", ["2", "4"]]]}, {"k": "line", "lo": 444, "hi": 454, "step": 1, "lab": [450, 452], "jumps": [[452, 450, "−2"]]}, {"k": "line", "lo": 444, "hi": 454, "step": 1, "lab": [450, 452], "jumps": [[452, 450, "−2"], [450, 446, "−4"]], "ask": [446]}, {"k": "line", "lo": 444, "hi": 454, "step": 1, "lab": [446, 450, 452], "jumps": [[452, 450, "−2"], [450, 446, "−4"]]}]
  },
  "ido-1": {
   "goal": "We find: 245 − 8.",

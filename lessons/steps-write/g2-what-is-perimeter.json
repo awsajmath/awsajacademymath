@@ -135,7 +135,8 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm.",
-  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M74.2,44.0 L194.2,44.0 L194.2,164.0 L74.2,164.0", "r"], ["dot", 74.2, 44, "r"], ["t", 134.2, 104.0, "4 + 4 + 4 = 12", "b", 15]]}, {"k": "own", "marks": [["path", "M74.2,44.0 L194.2,44.0 L194.2,164.0 L74.2,164.0 L74.2,44.0", "r"], ["dot", 74.2, 44, "r"], ["t", 134.2, 104.0, "12 + 4 = 16", "b", 15]]}]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -199,7 +200,8 @@
    "Double 3 tens is 6 tens.",
    "Double 30 is 60."
   ],
-  "answer": "Double 30 is 60."
+  "answer": "Double 30 is 60.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30 = 3 tens"}]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 3, 0], "lab": "6 tens"}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 3, 0]}], ["eq", "{r:30} + {b:30} = [60]", 44]]}]
  },
  "warm-2": {
   "goal": "We decide: is 47 odd or even.",
@@ -215,7 +217,8 @@
    "The ones digit is 7.",
    "47 is odd."
   ],
-  "answer": "47 is odd."
+  "answer": "47 is odd.",
+  "keep": [0, {"k": "gk", "p": [["tf", 10, 0], ["t", "1 ten = 5 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"], [3, "b"]], {"per": 4}], ["t", "1 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"], [3, "b"]], {"per": 4}], ["t", "47 is odd", "b", 30]]}]
  },
  "warm-0": {
   "goal": "We find: 5 + 5 + 5 + 5 = ?",
@@ -235,8 +238,8 @@
   "goal": "We find: why does an open shape have no perimeter?",
   "steps": [
    "Perimeter is the length all around a shape.",
-   "An open shape has a gap. The line stops there.",
-   "You cannot get back to the start on the line.",
+   "Trace the open shape. The line stops.",
+   "Look between the 2 dots. There is no line there. You cannot get back to the start.",
    "So an open shape has a gap. You cannot go all the way around."
   ],
   "why": "To have a perimeter, the edge must go all the way around.",
@@ -245,7 +248,9 @@
    "I cannot go all around.",
    "It has no perimeter."
   ],
-  "answer": "An open shape has a gap. You cannot go all the way around."
+  "answer": "An open shape has a gap. You cannot go all the way around.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]], "f": [[0, 2, "y"], [0, 3, "y"], [1, 2, "y"], [1, 3, "y"]]}], ["t", "gap", "k", 24]]}],
+  "seePics": [-1, -1, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]], "f": [[0, 2, "y"], [0, 3, "y"], [1, 2, "y"], [1, 3, "y"]]}]]}, {"k": "gk", "p": [["grid", 7, 5, {"a": [[1, 2, 1, 1], [1, 1, 6, 1], [6, 1, 6, 4], [6, 4, 1, 4]], "d": [[1, 2], [1, 4]]}], ["eq", "An open shape has a [?]", 30]]}]
  },
  "pre-1": {
   "goal": "We find: how many sides does a rectangle have?",

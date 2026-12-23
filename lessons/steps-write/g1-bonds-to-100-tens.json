@@ -48,7 +48,7 @@
   "goal": "We find: double 4.",
   "steps": [
    "Double 4 is 4 + 4.",
-   "Count 4 dots. Count on 4 more: 5, 6, 7, 8.",
+   "Count 4 dots. Then count on 4 more.",
    "So double 4 is 8."
   ],
   "why": "4 + 4 = 8.",
@@ -57,7 +57,8 @@
    "4 and 4 more.",
    "Double 4 is 8."
   ],
-  "answer": "Double 4 is 8."
+  "answer": "Double 4 is 8.",
+  "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 0, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "pre-0": {
   "goal": "We find: 3 + ? = 10",
@@ -266,9 +267,9 @@
  "wedo-3": {
   "goal": "We decide: which is NOT a bond to 100.",
   "steps": [
-   "Check 30 + 70. 3 + 7 = 10. It is a bond.",
-   "Check 60 + 40. 6 + 4 = 10. It is a bond.",
-   "Check 20 + 90. 2 + 9 = 11, not 10. Not a bond.",
+   "Check 30 + 70. 3 tens + 7 tens = 10 tens.",
+   "Check 60 + 40. 6 tens + 4 tens = 10 tens.",
+   "Check 20 + 90. 2 tens + 9 tens = 11 tens.",
    "So 20 + 90 is NOT a bond to 100. Circle it."
   ],
   "why": "2 + 9 is 11, so 20 + 90 is 110, not 100.",
@@ -277,7 +278,8 @@
    "2 + 9 = 11, not 10.",
    "20 + 90 is not 100."
   ],
-  "answer": "20 + 90 is not a bond to 100."
+  "answer": "20 + 90 is not a bond to 100.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["opt", [["30 + 70", "dim"], ["60 + 40", "dim"], ["20 + 90", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: how many more make 100, 60 + ? = 100.",
@@ -395,7 +397,7 @@
   "steps": [
    "6 is 6 ones, not 6 tens.",
    "Start at 40. Count on 6: 41, 42, 43, 44, 45, 46.",
-   "6 + 40 = 46, not 100.",
+   "100 is 10 tens. How many tens go with 4 tens?",
    "So the answer is No. 60 + 40 = 100."
   ],
   "why": "6 is not 60. 6 + 40 is only 46.",
@@ -404,14 +406,15 @@
    "6 + 40 = 46.",
    "I circle No."
   ],
-  "answer": "No. 6 + 40 is 46, not 100."
+  "answer": "No. 6 + 40 is 46, not 100.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "46"}], ["eq", "6 + 40 = 46"]]}, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["b10", 0, 6, 0, {"a": [0, 4, 0]}], ["eq", "[60] + 40 = 100"]]}]
  },
  "youdo-7": {
   "goal": "We find: 3 different bonds to 100, using tens.",
   "steps": [
-   "Think of a bond to 10: 1 + 9. Make tens: 10 + 90.",
-   "Another bond to 10: 5 + 5. Make tens: 50 + 50.",
-   "Another bond to 10: 7 + 3. Make tens: 70 + 30.",
+   "Think of a bond to 10: 1 + 9.",
+   "Now make both numbers tens: 1 ten and 9 tens.",
+   "Find 2 more bonds to 10: 5 + 5 and 7 + 3.",
    "So 10 + 90 = 100, 50 + 50 = 100, 70 + 30 = 100."
   ],
   "why": "Each pair of tens comes from a bond to 10, so it makes 10 tens.",
@@ -419,7 +422,8 @@
    "I think of a bond to 10.",
    "Then I make both tens."
   ],
-  "answer": "Three bonds are 10 + 90, 50 + 50 and 70 + 30."
+  "answer": "Three bonds are 10 + 90, 50 + 50 and 70 + 30.",
+  "keep": [{"k": "gk", "p": [["tf", 1, 9], ["eq", "1 + 9 = 10"]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 9, 0]}], ["eq", "1 ten + 9 tens = 10 tens", 30]]}, {"k": "gk", "p": [["row", ["col", ["tf", 5, 5], ["eq", "5 + 5 = 10"]], ["col", ["tf", 7, 3], ["eq", "7 + 3 = 10"]], {"gap": 50}]]}, {"k": "eq", "rows": ["10 + 90 = 100", "50 + 50 = 100", "70 + 30 = 100"]}]
  },
  "exit-0": {
   "goal": "We find: 40 + ? = 100",
@@ -435,15 +439,15 @@
    "4 + 6 = 10.",
    "40 + 60 = 100."
   ],
-  "answer": "The missing number is 60."
+  "answer": "The missing number is 60.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 10, 0, {"lab": "100"}]]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 6, 0]}]]}, {"k": "eq", "rows": ["40 + 60 = 100"]}]
  },
  "exit-1": {
   "goal": "We find: 80 + ? = 100",
   "steps": [
    "8 + 2 = 10.",
    "80 is 8 tens. 100 is 10 tens.",
-   "8 tens + 2 tens = 10 tens.",
-   "2 tens is 20.",
+   "Jump in tens from 80 to 100. Count the tens.",
    "So 80 + 20 = 100."
   ],
   "why": "The same bond works with tens: 8 and 2 make 10.",
@@ -452,7 +456,8 @@
    "8 tens + 2 tens = 10 tens.",
    "80 + 20 = 100."
   ],
-  "answer": "80 + 20 = 100, because 8 tens + 2 tens = 10 tens."
+  "answer": "80 + 20 = 100, because 8 tens + 2 tens = 10 tens.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 2, 0]}], ["eq", "80 + [20] = 100"]]}]
  },
  "wedo-2": {
   "goal": "We find Ebtisam's mistake: 30 + 7 = 100.",

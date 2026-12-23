@@ -44,7 +44,8 @@
    "Count in 5s, 3 jumps.",
    "The area is 15 square units."
   ],
-  "answer": "The area is 15 square units."
+  "answer": "The area is 15 square units.",
+  "keep": [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["3 × 5 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["3 × 5 = 15", "Area = 15 square units"], "size": 32}]]
  },
  "ido-1": {
   "goal": "We find: the area of the rectangle.",
@@ -60,7 +61,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = ?"], "size": 36}], 1, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "ido-2": {
   "goal": "We find: the area of the rectangle.",
@@ -76,7 +78,8 @@
    "Count in 7s, 3 jumps.",
    "The area is 21 square m."
   ],
-  "answer": "The area is 21 square m."
+  "answer": "The area is 21 square m.",
+  "keep": [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 m", "side": "3 m"}, [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 m", "side": "3 m"}, {"k": "eq", "rows": ["3 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 7, "as": "sq", "top": "7 m", "side": "3 m"}, {"k": "eq", "rows": ["3 × 7 = 21", "Area = 21 square m"], "size": 32}]]
  },
  "wedo-0": {
   "goal": "We find: the area of the rectangle.",
@@ -92,7 +95,8 @@
    "Count in 4s, 5 jumps.",
    "The area is 20 square units."
   ],
-  "answer": "The area is 20 square units."
+  "answer": "The area is 20 square units.",
+  "keep": [{"k": "arr", "r": 5, "c": 4, "as": "sq", "top": "4", "side": "5"}, [{"k": "arr", "r": 5, "c": 4, "as": "sq", "top": "4", "side": "5"}, {"k": "eq", "rows": ["5 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 5, "c": 4, "as": "sq", "top": "4", "side": "5"}, {"k": "eq", "rows": ["5 × 4 = 20", "Area = 20 square units"], "size": 32}]]
  },
  "wedo-1": {
   "goal": "We find: the area of the rectangle.",
@@ -108,7 +112,8 @@
    "Count in 8s, 2 jumps.",
    "The area is 16 square cm."
   ],
-  "answer": "The area is 16 square cm."
+  "answer": "The area is 16 square cm.",
+  "keep": [{"k": "arr", "r": 2, "c": 8, "as": "sq", "top": "8 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 8, "as": "sq", "top": "8 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 8 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 8, "as": "sq", "top": "8 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 8 = 16", "Area = 16 square cm"], "size": 32}]]
  },
  "wedo-3": {
   "goal": "We find: the area of the rug.",
@@ -124,7 +129,8 @@
    "Count in 5s, 4 jumps.",
    "The area is 20 square m."
   ],
-  "answer": "The area is 20 square m."
+  "answer": "The area is 20 square m.",
+  "keep": [{"k": "arr", "r": 4, "c": 5, "as": "sq", "top": "5 m", "side": "4 m"}, [{"k": "arr", "r": 4, "c": 5, "as": "sq", "top": "5 m", "side": "4 m"}, {"k": "eq", "rows": ["4 × 5 = ?"], "size": 36}], 1, [{"k": "arr", "r": 4, "c": 5, "as": "sq", "top": "5 m", "side": "4 m"}, {"k": "eq", "rows": ["4 × 5 = 20", "Area = 20 square m"], "size": 32}]]
  },
  "youdo-0": {
   "goal": "We find: the area of the rectangle.",
@@ -140,7 +146,8 @@
    "Count in 5s, 2 jumps.",
    "The area is 10 square units."
   ],
-  "answer": "The area is 10 square units."
+  "answer": "The area is 10 square units.",
+  "keep": [{"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5", "side": "2"}, [{"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5", "side": "2"}, {"k": "eq", "rows": ["2 × 5 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5", "side": "2"}, {"k": "eq", "rows": ["2 × 5 = 10", "Area = 10 square units"], "size": 32}]]
  },
  "youdo-1": {
   "goal": "We find: the area of the rectangle.",
@@ -156,7 +163,8 @@
    "Count in 4s, 3 jumps.",
    "The area is 12 square cm."
   ],
-  "answer": "The area is 12 square cm."
+  "answer": "The area is 12 square cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 4 = 12", "Area = 12 square cm"], "size": 32}]]
  },
  "youdo-3": {
   "goal": "We find: the area of the rectangle.",
@@ -172,7 +180,8 @@
    "Count in 7s, 2 jumps.",
    "The area is 14 square cm."
   ],
-  "answer": "The area is 14 square cm."
+  "answer": "The area is 14 square cm.",
+  "keep": [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = 14", "Area = 14 square cm"], "size": 32}]]
  },
  "youdo-6": {
   "goal": "We find: the shapes with an area of 12 square units.",
@@ -205,7 +214,8 @@
    "The area is 30 square units."
   ],
   "answer": "The area is 30 square units.",
-  "note": "The answer key is empty. The answer (30 square units) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (30 square units) is worked out from the card's numbers.",
+  "keep": [{"k": "arr", "r": 5, "c": 6, "as": "sq", "top": "5 rows of 6"}, {"k": "arr", "r": 5, "c": 6, "as": "sq", "rcuts": [1, 2, 3, 4], "top": "5 × 6"}, {"k": "line", "lo": 0, "hi": 30, "step": 6, "lab": [0, 6, 12, 18, 24, 30], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"]], "ask": [30]}, [{"k": "arr", "r": 5, "c": 6, "as": "sq", "h": 150}, {"k": "eq", "rows": ["5 × 6 = 30"], "h": 60}]]
  },
  "exit-1": {
   "goal": "We find: the area of the rug.",
@@ -238,7 +248,8 @@
    "Count in 4s, 4 jumps.",
    "The area is 16 square units."
   ],
-  "answer": "The area is 16 square units."
+  "answer": "The area is 16 square units.",
+  "keep": [{"k": "arr", "r": 4, "c": 4, "as": "sq", "top": "4", "side": "4"}, [{"k": "arr", "r": 4, "c": 4, "as": "sq", "top": "4", "side": "4"}, {"k": "eq", "rows": ["4 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 4, "c": 4, "as": "sq", "top": "4", "side": "4"}, {"k": "eq", "rows": ["4 × 4 = 16", "Area = 16 square units"], "size": 32}]]
  },
  "youdo-4": {
   "goal": "We find: the area of the garden.",
@@ -254,7 +265,8 @@
    "Count in 7s, 5 jumps.",
    "The area is 35 square m."
   ],
-  "answer": "The area is 35 square m."
+  "answer": "The area is 35 square m.",
+  "keep": [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 m", "side": "5 m"}, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 m", "side": "5 m"}, {"k": "eq", "rows": ["5 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 m", "side": "5 m"}, {"k": "eq", "rows": ["5 × 7 = 35", "Area = 35 square m"], "size": 32}]]
  },
  "youdo-5": {
   "goal": "We find: the missing side length.",
@@ -269,7 +281,8 @@
    "Count up in 3s.",
    "The side is 8 cm."
   ],
-  "answer": "The side is 8 cm."
+  "answer": "The side is 8 cm.",
+  "keep": [0, {"k": "line", "lo": 0, "hi": 24, "step": 3, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}, [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 8 = 24", "Side = 8 cm"], "size": 32}]]
  },
  "youdo-7": {
   "goal": "We find: how many tiles cover the floor.",
@@ -285,7 +298,8 @@
    "Count in 9s, 6 jumps.",
    "It takes 54 tiles."
   ],
-  "answer": "It takes 54 tiles."
+  "answer": "It takes 54 tiles.",
+  "keep": [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, {"k": "eq", "rows": ["6 × 9 = ?"], "size": 36}], 1, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, {"k": "eq", "rows": ["6 × 9 = 54", "54 tiles"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 48 ÷ 4 = ?",

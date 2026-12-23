@@ -44,7 +44,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square units."
   ],
-  "answer": "The area is 24 square units."
+  "answer": "The area is 24 square units.",
+  "keep": [[{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}, {"k": "eq", "rows": ["4 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}, {"k": "eq", "rows": ["4 × 6 = 24", "Area = 24 square units"], "size": 32}]]
  },
  "warm-3": {
   "goal": "We find: 345 + 428 = ?",
@@ -212,7 +213,9 @@
    "5 × 7 hundreds = 35 hundreds.",
    "5 × 700 = 3,500."
   ],
-  "answer": "5 × 700 = 3,500."
+  "answer": "5 × 700 = 3,500.",
+  "keep": [{"k": "gk", "p": [["arr", 5, 7], ["eq", "5 × 7 = {r:35}"]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [0, 7, 0, 0]], ["eq", "700 = 7 hundreds"]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": "7 hundreds"}], ["eq", "5 × 7 hundreds = {r:35} hundreds", 30]]}, {"k": "pv", "cols": "Th H T O", "rows": [["35 hundreds", "3,500"]]}],
+  "seePics": [-1, {"k": "gk", "p": [["arr", 5, 7], ["eq", "5 × 7 = [?]"], ["eq", "5 × 7 hundreds = [?] hundreds", 30]]}, {"k": "eq", "rows": ["5 × 700 = ?"]}]
  },
  "youdo-3": {
   "goal": "We decide: which facts are true? We circle them.",
@@ -247,7 +250,8 @@
    "720 ÷ 8 = 90. False.",
    "Both are 36 hundreds. True."
   ],
-  "answer": "6 × 800 = 8 × 600 is true, 72 ÷ 8 = 720 ÷ 8 is false, and 4 × 900 = 9 × 400 is true."
+  "answer": "6 × 800 = 8 × 600 is true, 72 ÷ 8 = 720 ÷ 8 is false, and 4 × 900 = 9 × 400 is true.",
+  "keep": [0, 1, 2, {"k": "tab", "head": ["number sentence", "True or False"], "rows": [["6 × 800 = 8 × 600", "True"], ["72 ÷ 8 = 720 ÷ 8", "False"], ["4 × 900 = 9 × 400", "True"]]}]
  },
  "youdo-5": {
   "goal": "We find: how many toys are in each box?",
@@ -255,7 +259,7 @@
    "3 machines. Each makes 400 toys.",
    "All the toys: 3 × 4 hundreds = 12 hundreds = 1,200.",
    "The toys are shared equally into 6 boxes: 1,200 ÷ 6.",
-   "Deal the 12 hundreds onto 6 boxes: 2 hundreds each.",
+   "1,200 is 12 hundreds. Deal them into 6 boxes.",
    "So there are 200 toys in each box."
   ],
   "why": "3 × 400 = 1,200 toys, and 6 × 200 = 1,200.",
@@ -264,7 +268,8 @@
    "Share 12 hundreds into 6 boxes.",
    "2 hundreds each: 200 toys."
   ],
-  "answer": "There are 200 toys in each box."
+  "answer": "There are 200 toys in each box.",
+  "keep": [0, {"k": "bar", "rows": [{"n": [3, 400, "400", "r"], "top": "1,200"}]}, {"k": "bar", "rows": [{"parts": [[200, "?", "y", "d"], [200, "?", "y", "d"], [200, "?", "y", "d"], [200, "?", "y", "d"], [200, "?", "y", "d"], [200, "?", "y", "d"]], "top": "1,200"}]}, {"k": "gk", "p": [["t", "12 hundreds: 1 counter is 100"], ["cu", [[12, "r"]], {"per": 13}], ["grp", 6, 1, {"k": "box", "t": "?"}]]}, {"k": "bar", "rows": [{"n": [6, 200, "200", "b"], "top": "1,200"}]}]
  },
  "youdo-6": {
   "goal": "We decide: who gets the greater answer?",

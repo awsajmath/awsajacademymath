@@ -243,7 +243,8 @@
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 108, 176, "7 cm", "k", 26], ["t", -28, 99, "4 cm", "k", 26]], "crop": [-62, 0, 341, 196]}, {"k": "own", "marks": [["t", 108, 176, "7 cm", "k", 26], ["t", -28, 99, "4 cm", "k", 26], ["path", "M12.0,44.0 L204.5,44.0 L204.5,154.0 L12.0,154.0", "r"], ["dot", 12, 44, "r"], ["t", 108.25, 99.0, "7 + 4 + 7 = 18", "b", 20]], "crop": [-62, 0, 341, 196]}, {"k": "own", "marks": [["t", 108, 176, "7 cm", "k", 26], ["t", -28, 99, "4 cm", "k", 26], ["path", "M12.0,44.0 L204.5,44.0 L204.5,154.0 L12.0,154.0 L12.0,44.0", "r"], ["dot", 12, 44, "r"], ["t", 108.25, 99.0, "18 + 4 = 22", "b", 20]], "crop": [-62, 0, 341, 196]}]
  },
  "exit-1": {
   "goal": "We find: the perimeter of the octagon.",

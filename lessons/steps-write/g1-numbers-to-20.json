@@ -188,7 +188,8 @@
    "3 dots have no partner.",
    "9 is greater."
   ],
-  "answer": "9 is greater than 6. Circle 9."
+  "answer": "9 is greater than 6. Circle 9.",
+  "keep": [{"k": "cards", "items": ["6", "9"]}, {"k": "gk", "p": [["col", ["row", ["cu", [[6, "r"]], {"per": 10}], ["t", "6", "r", 30]], ["row", ["cu", [[9, "b"]], {"per": 10}], ["t", "9", "b", 30]]]]}, 0, 0, {"k": "cards", "items": ["6", "9"], "now": [1]}]
  },
  "wedo-0": {
   "goal": "We find: 10 + 5.",
@@ -302,7 +303,8 @@
    "41 is 4 tens, 1 one.",
    "10 + 4 = 14."
   ],
-  "answer": "The ways to show 14 are 1 ten and 4 ones, fourteen, and 10 + 4."
+  "answer": "The ways to show 14 are 1 ten and 4 ones, fourteen, and 10 + 4.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["1 ten and 4 ones", "now"], ["fourteen", "now"], ["41", "dim"], ["10 + 4", "now"]]]]}]
  },
  "youdo-9": {
   "goal": "We find: 10 + 5 + 3 = ?",

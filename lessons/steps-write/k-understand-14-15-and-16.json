@@ -442,7 +442,7 @@
   "goal": "We find: double 2.",
   "steps": [
    "Double 2 is 2 + 2.",
-   "Count 2 dots. Count on 2 more: 3, 4.",
+   "Count 2 dots. Then count on 2 more.",
    "So double 2 is 4."
   ],
   "why": "Double means the same number again: 2 and 2 more.",
@@ -451,7 +451,8 @@
    "2 and 2 more.",
    "Double 2 is 4."
   ],
-  "answer": "Double 2 is 4."
+  "answer": "Double 2 is 4.",
+  "keep": [{"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2}", 44]]}, 0, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}]
  },
  "pre-2": {
   "goal": "We find: how many single cubes.",

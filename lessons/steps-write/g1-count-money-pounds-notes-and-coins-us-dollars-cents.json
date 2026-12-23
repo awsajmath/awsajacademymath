@@ -259,7 +259,8 @@
    "Tens: 8.",
    "They have QR 83."
   ],
-  "answer": "They have QR 83 in all."
+  "answer": "They have QR 83 in all.",
+  "keep": [{"k": "col", "op": "+", "rows": ["45", "38"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["45", "38"], "ans": "?3", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["45", "38"], "ans": "?3", "heads": true, "hi": [1], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["45", "38"], "ans": "83", "heads": true, "carry": {"1": "1"}}]
  },
  "youdo-6": {
   "goal": "We find: who has more money.",
@@ -313,7 +314,7 @@
   "steps": [
    "2 notes of QR 10: QR 20.",
    "3 notes of QR 5: QR 15. 20 + 15 = 35.",
-   "Her dad gives QR 50: 35 + 50 = 85.",
+   "Her dad gives QR 50. Add 35 and 50.",
    "So Mona has QR 85 now."
   ],
   "why": "QR 20 + QR 15 + QR 50 = QR 85.",
@@ -322,7 +323,8 @@
    "That is QR 35.",
    "Add 50: QR 85."
   ],
-  "answer": "Mona has QR 85 now."
+  "answer": "Mona has QR 85 now.",
+  "keep": [{"k": "gk", "p": [["mon", ["n10", "n10"]], ["t", "QR 20", "k"]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n5", "n5", "n5"]], ["eq", "20 + 15 = 35"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "QR 35", "r"], [50, "QR 50", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "QR 35", "r"], [50, "QR 50", "b"]], "top": "QR 85"}]}]
  },
  "exit-1": {
   "goal": "We find: who has more money.",

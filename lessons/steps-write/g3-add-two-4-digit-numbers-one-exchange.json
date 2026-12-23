@@ -74,7 +74,8 @@
    "346 + 528 = 874.",
    "The school has 874 books now."
   ],
-  "answer": "346 + 528 = 874. The school has 874 books."
+  "answer": "346 + 528 = 874. The school has 874 books.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the school has now.", "k", 26]}, {"k": "story", "nums": ["346", "528"], "q": "Find how many books the school has now."}, {"k": "bar", "rows": [{"parts": [[346, "346", "r"], [528, "528", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[346, "346", "r"], [528, "528", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["346 + 528 = ?"]}], {"k": "col", "op": "+", "rows": ["346", "528"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[346, "346", "r"], [528, "528", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["346 + 528 = ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: how many stickers Mo and Amir have altogether.",
@@ -92,7 +93,9 @@
    "Step 2: 215 + 345 = 560.",
    "They have 560 stickers altogether."
   ],
-  "answer": "Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560 stickers."
+  "answer": "Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560 stickers.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "345", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 130 = 345"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "345", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 345 = ?"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "345", "b"]]]], {"right": "560"}]]}, {"k": "eq", "rows": ["215 + 345 = 560"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Mo and Amir have altogether.", "k", 26]}, {"k": "story", "nums": ["215", "130"], "q": "Find how many stickers Mo and Amir have altogether."}, {"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[215, "215", "r"], [130, "130", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["215", "130"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[215, "215", "r"], [130, "130", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 130 = ?"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[345, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mo", [[215, "215", "r"]]], ["Amir", [[215, "215", "r"], [130, "130", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["215 + 130 = ?", "215 + _ = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: 351 m + 263 m = ? m",
@@ -109,7 +112,9 @@
    "5 + 6 = 11 tens: exchange.",
    "351 + 263 = 614 m."
   ],
-  "answer": "351 + 263 = 614 m."
+  "answer": "351 + 263 = 614 m.",
+  "seePics": [{"k": "bar", "rows": [{"parts": [[351, "351 m", "r"], [263, "263 m", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["351", "263"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["351 m + 263 m = ? m"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 5, 1, {"lab": "351"}], ["b10", 2, 6, 3, {"lab": "263"}]]}, {"k": "gk", "p": [["b10", 3, 5, 1, {"a": [2, 6, 3]}]]}, {"k": "gk", "p": [["b10", 6, 1, 4, {"lab": "?"}], ["t", "10 tens → 1 hundred", "g", 26]]}]
  },
  "warm-2": {
   "goal": "We decide: which is greater, 3 fifths or 3 eighths.",
@@ -306,8 +311,8 @@
  "pre-1": {
   "goal": "We find: how many tens are in 25 ones?",
   "steps": [
-   "10 ones make 1 ten.",
-   "Count the full groups of 10: 10, 20.",
+   "10 ones make 1 ten. Here are 25 ones.",
+   "Put the ones in rows of 10. Count the full rows.",
    "5 ones are left. That is not a full ten.",
    "So there are 2 tens in 25 ones."
   ],
@@ -317,7 +322,8 @@
    "25 is 2 tens, 5 ones.",
    "There are 2 tens."
   ],
-  "answer": "There are 2 tens in 25 ones, and 5 ones left."
+  "answer": "There are 2 tens in 25 ones, and 5 ones left.",
+  "keep": [0, 1, {"k": "gk", "p": [["cu", [[20, "r"], [5, "b"]], {"per": 10}], ["t", "5 ones left", "b", 24]]}, {"k": "gk", "p": [["b10", 0, 2, 5], ["t", "2 tens and 5 ones", "k", 24]]}]
  },
  "youdo-4": {
   "goal": "We find: which sum needs an exchange in the tens?",

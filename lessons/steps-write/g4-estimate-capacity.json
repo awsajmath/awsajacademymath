@@ -57,7 +57,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["4 × 6 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
@@ -93,7 +94,7 @@
    "Change 1 L to mL: 1 L is 1,000 mL.",
    "Draw a bar model. Put 3 equal parts of 200 mL in it.",
    "3 × 200 = 600 mL.",
-   "Take that away: 1,000 − 600 = 400 mL.",
+   "Take that away: 1,000 − 600.",
    "So 400 mL is left in the bottle."
   ],
   "why": "We use the same unit, find what she pours, then take it away.",
@@ -103,7 +104,9 @@
    "1,000 − 600 = 400.",
    "400 mL is left."
   ],
-  "answer": "3 × 200 = 600 mL; 1,000 − 600 = 400 mL."
+  "answer": "3 × 200 = 600 mL; 1,000 − 600 = 400 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "b"], [200, "200 mL", "b"], [200, "200 mL", "b"], [400, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "b"], [200, "200 mL", "b"], [200, "200 mL", "b"]], "top": "600 mL"}]}, {"k": "bar", "rows": [{"parts": [[600, "600 mL", "b", "x"], [400, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[600, "600 mL", "b", "x"], [400, "400 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["3 × 200 mL = ? mL", "1,000 mL − ? mL = ? mL"]}, {"k": "eq", "rows": ["1,000 mL − 600 mL = ? mL"]}]
  },
  "pre-2": {
   "goal": "We find: 250 × 4 = .",

@@ -75,9 +75,9 @@
  "exit-1": {
   "goal": "We find: the missing number. 4 × 10 = ? × 5",
   "steps": [
-   "Find 4 × 10: 10, 20, 30, 40. It is 40.",
-   "Each ten is 2 fives.",
-   "4 tens are 8 fives: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "Jump 10 four times: 10, 20, 30, 40.",
+   "Jumps of 5 must land on 40 too: ? × 5 = 40.",
+   "Each jump of 10 is 2 jumps of 5. Count the jumps of 5.",
    "So 4 × 10 = 8 × 5. The missing number is 8."
   ],
   "why": "8 × 5 = 40 and 4 × 10 = 40.",
@@ -86,7 +86,8 @@
    "4 × 10 = 8 × 5."
   ],
   "answer": "4 × 10 = 8 × 5.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [0, 5, "5", "b"], [5, 10, "5", "b"], [10, 15, "5", "b"], [15, 20, "5", "b"], [20, 25, "5", "b"], [25, 30, "5", "b"], [30, 35, "5", "b"], [35, 40, "5", "b"]]}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [0, 5, "1", "b"], [5, 10, "2", "b"], [10, 15, "3", "b"], [15, 20, "4", "b"], [20, 25, "5", "b"], [25, 30, "6", "b"], [30, 35, "7", "b"], [35, 40, "8", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: 6 × 5 and 3 × 10 with the same counters.",
@@ -289,26 +290,26 @@
  "youdo-5": {
   "goal": "We find: the number in the 5 and the 10 times tables.",
   "steps": [
-   "Numbers in the 5 times table end in 0 or 5.",
-   "Numbers in the 10 times table end in 0.",
-   "25 and 45 end in 5. They are only in the 5s.",
-   "40 ends in 0. It is in both.",
-   "So circle b) 40."
+   "Check 25. Jumps of 5 land on it. Jumps of 10 do not.",
+   "Check 40. Do jumps of 5 and jumps of 10 land on it?",
+   "Check 45. Jumps of 5 land on it. Jumps of 10 do not.",
+   "So circle b) 40. Both kinds of jumps land on it."
   ],
-  "why": "A number in both tables ends in 0.",
+  "why": "A number in both tables is on both kinds of jumps.",
   "say": [
    "The 10s end in 0.",
    "40 ends in 0.",
    "40 is in both tables."
   ],
-  "answer": "b) 40 is in both tables."
+  "answer": "b) 40 is in both tables.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 25", "b) 40", "c) 45"]]]}, 0, 1, 2, {"k": "gk", "p": [["opt", ["a) 25", ["b) 40", "now"], "c) 45"]], ["t", "40 is in the 5s and in the 10s"]]}]
  },
  "youdo-6": {
   "goal": "We find: how much Ali spends.",
   "steps": [
    "Pens: 3 × 5 = 15 dh.",
    "Books: 2 × 10 = 20 dh.",
-   "Add the 2 totals: 15 + 20 = 35.",
+   "Add the 2 totals: 15 + 20.",
    "So Ali spends 35 dh."
   ],
   "why": "First find each total. Then put them together.",
@@ -317,7 +318,8 @@
    "2 × 10 = 20.",
    "15 + 20 = 35 dh."
   ],
-  "answer": "Ali spends 35 dh."
+  "answer": "Ali spends 35 dh.",
+  "keep": [{"k": "gk", "p": [["bar", [["pens 15", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"]]], ["books ?", [[10, "10", "b"], [10, "10", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["pens 15", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"]]], ["books 20", [[10, "10", "b"], [10, "10", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[15, "pens 15", "r"], [20, "books 20", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[15, "pens 15", "r"], [20, "books 20", "b"]]]], {"top": "35 dh"}]]}]
  },
  "ido-1": {
   "goal": "We find: the missing numbers, and the numbers in both tracks.",

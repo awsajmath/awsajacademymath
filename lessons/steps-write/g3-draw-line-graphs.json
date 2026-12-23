@@ -109,9 +109,9 @@
  "ido-0": {
   "goal": "We find: the best scale for 0 to 70 km.",
   "steps": [
-   "1s need 70 jumps. That is too many.",
-   "10s need 7 jumps. 70 lands on a mark.",
-   "100s: the first jump goes past 70.",
+   "Try 1s. They need 70 jumps. That is too many.",
+   "Try 10s. They need 7 jumps. 70 lands on a mark.",
+   "Try 100s. The first jump goes past 70.",
    "So circle b) 10s."
   ],
   "why": "A good scale reaches the greatest number in a few equal jumps.",
@@ -120,7 +120,8 @@
    "10s fit in 7 jumps.",
    "Circle 10s."
   ],
-  "answer": "The best scale is b) 10s."
+  "answer": "The best scale is b) 10s.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 10s", "now"], "c) 100s"]], ["nl", 0, 70, 10, {"m": {"70": "r"}}]]}]
  },
  "wedo-0": {
   "goal": "We find: the missing numbers in 30, □, 50, □, 70.",
@@ -141,9 +142,10 @@
  "wedo-2": {
   "goal": "We find: the best scale for 2, 6, 8 and 12.",
   "steps": [
-   "1s need 12 jumps. That is a lot.",
-   "2s need 6 jumps. 2, 6, 8 and 12 are all on marks.",
-   "10s and 100s are too big. The numbers miss the marks.",
+   "Try 1s. They need 12 jumps. That is a lot.",
+   "Try 2s. They need 6 jumps. 2, 6, 8 and 12 are all on marks.",
+   "Try 10s. 2, 6, 8 and 12 miss the marks.",
+   "Try 100s. 12 is too near 0. It misses the marks.",
    "So circle b) 2s."
   ],
   "why": "All the numbers are in the 2s count, and 2s need only 6 jumps.",
@@ -152,7 +154,8 @@
    "Count in 2s to 12.",
    "Circle 2s."
   ],
-  "answer": "The best scale is b) 2s."
+  "answer": "The best scale is b) 2s.",
+  "keep": [-1, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 2s", "now"], "c) 10s", "d) 100s"]], ["nl", 0, 12, 2, {"m": {"2": "r", "6": "r", "8": "r", "12": "r"}}]]}]
  },
  "wedo-3": {
   "goal": "We find: what the cyclist did from hour 3 to hour 4.",
@@ -204,9 +207,9 @@
  "youdo-3": {
   "goal": "We find: the best scale for 100, 300, 400 and 500.",
   "steps": [
-   "1s need 500 jumps. That is too many.",
-   "10s need 50 jumps. That is still too many.",
-   "100s need 5 jumps. Every number is on a mark.",
+   "The greatest number is 500. The scale must reach it.",
+   "Try 10s. They need 50 jumps. That is too many. 1s need 500 jumps.",
+   "Try 100s. They need 5 jumps. Every number is on a mark.",
    "So circle c) 100s."
   ],
   "why": "100s reach 500 in only 5 equal jumps.",
@@ -215,7 +218,8 @@
    "100s fit in 5 jumps.",
    "Circle 100s."
   ],
-  "answer": "The best scale is c) 100s."
+  "answer": "The best scale is c) 100s.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", ["a) 1s", "b) 10s", ["c) 100s", "now"]]], ["nl", 0, 500, 100, {"m": {"100": "r", "300": "r", "400": "r", "500": "r"}}]]}]
  },
  "youdo-4": {
   "goal": "We find: the number Ali missed.",
@@ -236,9 +240,9 @@
  "youdo-5": {
   "goal": "We decide: True or False for each sentence.",
   "steps": [
-   "Time goes across. That is the horizontal axis: True.",
-   "A ruler makes straight lines between points: True.",
-   "0, 5, 10, 20 jumps 5, then 5, then 10: False.",
+   "Look at the hours. Time goes across. Across means horizontal.",
+   "A ruler makes neat, straight lines between the points.",
+   "Look at the jumps from 0 to 20: 5, then 5, then 10. They are not equal.",
    "So circle True, True, False."
   ],
   "why": "A scale needs equal jumps, and 10 to 20 is a bigger jump.",
@@ -247,7 +251,8 @@
    "Join points with a ruler.",
    "A scale has equal jumps."
   ],
-  "answer": "True, True, False."
+  "answer": "True, True, False.",
+  "keep": [0, 1, {"k": "gk", "p": [["trk", ["0", "5", "10", "20"], {"j": ["+5", "+5", "+10"]}]]}, {"k": "gk", "p": [["tbl", [["Time goes on the horizontal axis.", "True"], ["Join the points with a ruler.", "True"], ["A scale can go 0, 5, 10, 20.", "False"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: the cakes after 3 hours and after 5 hours.",
@@ -263,7 +268,8 @@
    "5 groups of 10 is 50.",
    "30 cakes, then 50 cakes."
   ],
-  "answer": "30 cakes after 3 hours. 50 cakes after 5 hours."
+  "answer": "30 cakes after 3 hours. 50 cakes after 5 hours.",
+  "keep": [{"k": "gk", "p": [["bar", [["1 hour", [[10, "10", "r"]]]]], ["t", "10 cakes in 1 hour"]]}, {"k": "gk", "p": [["bar", [["3 hours", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]]], ["eq", "10 + 10 + 10 = {r:30}"]]}, {"k": "gk", "p": [["bar", [["3 hours", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["5 hours", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]]]], ["eq", "5 × 10 = {b:50}"]]}, {"k": "tab", "head": ["after", "cakes"], "rows": [["3 hours", "30"], ["5 hours", "50"]]}]
  },
  "ido-1": {
   "goal": "We find: the points for the cyclist's line graph.",

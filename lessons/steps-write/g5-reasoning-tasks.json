@@ -172,7 +172,8 @@
    "1 dot is left over.",
    "15 is odd."
   ],
-  "answer": "15 is odd."
+  "answer": "15 is odd.",
+  "keep": [0, {"k": "gk", "p": [["cu", [[7, "r"], [1, "y"], [7, "b"]], {"per": 8}], ["t", "7 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[7, "r"], [1, "y"], [7, "b"]], {"per": 8}], ["t", "1 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[7, "r"], [1, "y"], [7, "b"]], {"per": 8}], ["t", "15 is odd", "b", 30]]}]
  },
  "pre-0": {
   "goal": "We find: 0.5 + 0.25.",

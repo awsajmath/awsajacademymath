@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Convert.",
    "kind": "text",
-   "answer_line": "4 km = ___ m    9 m = ___ cm",
+   "answer_line": "4 km = ___ m    900 cm = ___ m",
    "read_aloud": "Say: \"Convert.\"",
    "ccss": "5.MD.A.1, 4.MD.A.1",
    "source_lesson": {
@@ -31,11 +31,11 @@
     "url": "lessons/g5-convert-metric-measures/",
     "problem": "Exit 1"
    },
-   "answer": "4,000 m. 900 cm.",
-   "answer_full": "4,000 m. 900 cm.",
-   "work": "<p class=\"frame\">4 km = <span class=\"box\"></span> m&nbsp;&nbsp;&nbsp; 9 m = <span class=\"box\"></span> cm</p>",
+   "answer": "4,000 m. 9 m.",
+   "answer_full": "4,000 m. 9 m.",
+   "work": "<p class=\"frame\">4 km = <span class=\"box\"></span> m&nbsp;&nbsp;&nbsp; 900 cm = <span class=\"box\"></span> m</p>",
    "teacher": {
-    "introduce": "In this problem we convert km and m.",
+    "introduce": "In this problem we convert both ways.",
     "ell": "Read it aloud.",
     "tier2": "Allow the ladder."
    }

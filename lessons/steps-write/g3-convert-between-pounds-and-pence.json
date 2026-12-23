@@ -379,8 +379,8 @@
  "pre-1": {
   "goal": "We find: how many 100s are in 300.",
   "steps": [
-   "Count in 100s: 100, 200, 300.",
-   "That is 3 counts.",
+   "Draw 300 with hundred blocks.",
+   "Count the blocks in 100s: 100, 200, 300.",
    "So there are 3 hundreds in 300."
   ],
   "why": "3 × 100 = 300.",
@@ -388,6 +388,7 @@
    "100, 200, 300.",
    "3 hundreds make 300."
   ],
-  "answer": "There are 3 hundreds in 300."
+  "answer": "There are 3 hundreds in 300.",
+  "keep": [0, {"k": "gk", "p": [["b10", 3, 0, 0], ["trk", ["100", "200", "300"]]]}, {"k": "gk", "p": [["b10", 3, 0, 0], ["eq", "300 = [3] hundreds", 34]]}]
  }
 }

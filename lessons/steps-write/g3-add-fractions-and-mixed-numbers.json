@@ -51,9 +51,8 @@
   "goal": "We find: how many dates are left?",
   "steps": [
    "Find all the dates: 3 bags of 8.",
-   "3 × 8 = 24.",
-   "Ali eats 5. Take 5 away.",
-   "24 − 5 = 19.",
+   "3 × 8 = 24. There are 24 dates.",
+   "Ali eats 5. Take 5 away: 24 − 5.",
    "So 19 dates are left."
   ],
   "why": "3 bags of 8 is 24 dates, and 24 − 5 = 19.",
@@ -62,7 +61,8 @@
    "24 − 5 = 19.",
    "19 dates are left."
   ],
-  "answer": "19 dates are left."
+  "answer": "19 dates are left.",
+  "keep": [1, {"k": "gk", "p": [["grp", 3, 8, {"lab": "bag"}], ["eq", "3 × 8 = [24]", 34]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "b"], [19, "?", "e"]]]], {"top": "24 dates"}], ["eq", "24 − 5 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "b"], [19, "19", "y"]]]], {"top": "24 dates"}], ["eq", "24 − 5 = [19]", 34]]}]
  },
  "pre-0": {
   "goal": "We find: the whole number and the fraction in 3 2/5.",

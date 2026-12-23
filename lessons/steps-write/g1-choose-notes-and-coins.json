@@ -330,9 +330,9 @@
  "youdo-6": {
   "goal": "We find: 2 coins that pay 60 dh.",
   "steps": [
+   "The pen costs 60 dh. We pay with 2 coins.",
    "Start with the biggest coin that fits: 50 dh.",
-   "60 − 50 = 10. We need 10 dh more.",
-   "A 10 dh coin fits.",
+   "Count on from 50 to 60. Which coin fills the gap?",
    "So the 2 coins are 50 dh and 10 dh."
   ],
   "why": "50 + 10 = 60, and that is 2 coins.",
@@ -341,7 +341,8 @@
    "10 more makes 60.",
    "50 dh and 10 dh."
   ],
-  "answer": "The 2 coins are 50 dh and 10 dh."
+  "answer": "The 2 coins are 50 dh and 10 dh.",
+  "keep": [1, {"k": "gk", "p": [["mon", ["c50"]], ["bar", [["", [[50, "50 dh", "r"], [10, "?", "e"]]]], {"top": "60 dh"}]]}, {"k": "gk", "p": [["nl", 40, 70, 10, {"j": [[50, 60, "?", 1]], "m": {"50": "r", "60": "b"}, "l": [40, 70]}], ["mon", ["c50", "c25", "c10", "c5"]]]}, {"k": "gk", "p": [["mon", ["c50", "c10"]], ["bar", [["", [[50, "50 dh", "r"], [10, "10", "b"]]]], {"top": "60 dh"}]]}]
  },
  "youdo-5": {
   "goal": "We decide: do the 3 coins make 3 dh?",

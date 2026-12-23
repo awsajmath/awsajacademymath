@@ -4,7 +4,7 @@
   "steps": [
    "Start at 9:50.",
    "Jump on 10 minutes to 10:00.",
-   "Jump on 15 more minutes to 10:15.",
+   "Jump on 15 more minutes. Where do you land?",
    "So the end time is 10:15."
   ],
   "why": "From 9:50 to 10:15 is 25 minutes.",
@@ -13,7 +13,8 @@
    "Jump to the o’clock first.",
    "It ends at 10:15."
   ],
-  "answer": "The end time is 10:15."
+  "answer": "The end time is 10:15.",
+  "keep": [{"k": "open", "stops": ["9:50", "", "?"], "at": [0.0, 40.0, 100.0]}, {"k": "open", "stops": ["9:50", "10:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["9:50", "10:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["9:50", "10:00", "10:15"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}]
  },
  "pre-0": {
   "goal": "We find: all the factors of 8.",

@@ -220,18 +220,19 @@
  "youdo-6": {
   "goal": "We find: how many meters Sara runs.",
   "steps": [
-   "Sara runs 30 m, 6 times: 30 × 6.",
-   "30 is 3 tens. 3 tens × 6 = 18 tens.",
-   "18 tens is 180.",
+   "Sara runs 30 m, 6 times: 6 × 30.",
+   "30 is 3 tens. 6 × 3 tens = 18 tens.",
+   "10 tens is 100. 8 tens is 80. Put them together.",
    "So Sara runs 180 m."
   ],
   "why": "Check: 180 ÷ 6 = 30.",
   "say": [
-   "30 × 6.",
-   "3 tens × 6 = 18 tens.",
-   "She runs 180 m."
+   "6 × 30.",
+   "6 × 3 tens = 18 tens.",
+   "Sara runs 180 m."
   ],
-  "answer": "Sara runs 180 m."
+  "answer": "Sara runs 180 m.",
+  "keep": [2, {"k": "gk", "p": [["grp", 6, 3, {"k": "ring"}], ["t", "1 dot is 1 ten"], ["eq", "6 × 3 tens = {r:18} tens"]]}, {"k": "gk", "p": [["pw", "18 tens", ["10 tens", "8 tens"]], ["eq", "100 + 80 = [?]"]]}, {"k": "bar", "rows": [{"n": [6, 30, "30", "r"], "top": "180 m"}]}]
  },
  "exit-1": {
   "goal": "We find: 50 × 4.",
@@ -263,14 +264,15 @@
    "3 × 9 = 27. So 270.",
    "160 and 270."
   ],
-  "answer": "80 × 2 = 160 and 30 × 9 = 270."
+  "answer": "80 × 2 = 160 and 30 × 9 = 270.",
+  "keep": [{"k": "gk", "p": [["grp", 2, 8, {"k": "ring"}], ["t", "1 dot is 1 ten"], ["eq", "80 × 2 = 16 tens = {r:160}", 32]]}, {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}], ["t", "1 dot is 1 ten"], ["eq", "30 × 9 = 27 tens = {r:270}", 32]]}, {"k": "eq", "rows": ["80 × 2 = 160", "30 × 9 = 270"]}]
  },
  "youdo-2": {
   "goal": "We find: how many pages Omar reads.",
   "steps": [
    "7 books of 40 pages: 7 × 40.",
    "40 is 4 tens. 7 × 4 tens = 28 tens.",
-   "28 tens is 280.",
+   "20 tens is 200. 8 tens is 80. Put them together.",
    "So Omar reads 280 pages."
   ],
   "why": "Check: 280 ÷ 7 = 40.",
@@ -279,7 +281,8 @@
    "7 × 4 tens = 28 tens.",
    "Omar reads 280 pages."
   ],
-  "answer": "Omar reads 280 pages."
+  "answer": "Omar reads 280 pages.",
+  "keep": [2, {"k": "gk", "p": [["grp", 7, 4, {"k": "ring"}], ["t", "1 dot is 1 ten"], ["eq", "7 × 4 tens = {r:28} tens"]]}, {"k": "gk", "p": [["pw", "28 tens", ["20 tens", "8 tens"]], ["eq", "200 + 80 = [?]"]]}, {"k": "bar", "rows": [{"n": [7, 40, "40", "r"], "top": "280"}]}]
  },
  "youdo-5": {
   "goal": "We find: the missing numbers.",
@@ -295,7 +298,10 @@
    "140 ÷ 10 = 14.",
    "670 ÷ 10 = 67."
   ],
-  "answer": "14 and 67."
+  "answer": "14 and 67.",
+  "keep": [{"k": "eq", "rows": ["? × 10 = 140", "140 ÷ 10 = ?"]}, {"k": "pv", "cols": "H T O", "rows": [["", "140"], ["÷ 10", "14"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "670"], ["÷ 10", "67"]], "move": [0, 1]}, {"k": "eq", "rows": ["[14] × 10 = 140", "10 × [67] = 670"]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "140"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "140"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "140"], ["÷ 10", "1?"]], "hl": ["O"]}, {"k": "pv", "cols": "H T O", "rows": [["", "1?"], ["× 10", "140"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "670"], ["÷ 10", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4}, {}]}, {"k": "eq", "rows": ["? × 10 = 140", "140 ÷ 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4}, {"T": 1, "O": 4}], "gone": {"H": 1, "T": 4}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 4}], "rows": ["??"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7}, {"T": 6, "O": 7}], "gone": {"H": 6, "T": 7}}]
  },
  "youdo-7": {
   "goal": "We find: how much farther Bilal walks than Eman.",

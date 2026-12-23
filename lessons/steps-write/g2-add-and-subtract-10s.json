@@ -234,19 +234,19 @@
  "youdo-4": {
   "goal": "We find: the missing numbers in ? − 40 = 255 and 487 − ? = 417.",
   "steps": [
-   "? − 40 = 255: add back 4 tens to 255.",
-   "Check: 295 − 40 = 255.",
-   "487 − ? = 417: the tens go from 8 to 1.",
-   "8 − 1 = 7, so we take 7 tens.",
+   "Put the 2 parts together to find the whole: 255 + 40.",
+   "Start at 417. Jump on in tens to 487. Count the jumps.",
+   "How much is 255 + 40? How much is 7 jumps of 10?",
    "So 295 − 40 = 255 and 487 − 70 = 417."
   ],
-  "why": "Add undoes subtract, and only the tens digit changes.",
+  "why": "The 2 parts make the whole, and 7 jumps of 10 is 70.",
   "say": [
-   "Add undoes subtract.",
+   "255 + 40 is the whole.",
    "295 − 40 = 255.",
    "487 − 70 = 417."
   ],
-  "answer": "The missing numbers are 295 and 70."
+  "answer": "The missing numbers are 295 and 70.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "255 + 40 = [?]", 34], ["eq", "7 jumps of 10 = [?]", 34]]}, {"k": "gk", "p": [["eq", "[295] − 40 = 255", 34], ["eq", "487 − [70] = 417", 34]]}]
  },
  "youdo-7": {
   "goal": "We find: how many riyals Mona has now.",

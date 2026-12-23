@@ -183,26 +183,27 @@
  "youdo-6": {
   "goal": "We find: the missing digit in 772 + ?0 = 812.",
   "steps": [
-   "The choices are 3, 4 and 5.",
-   "Try 3: 772 + 30 = 802. Too small.",
-   "Try 4: 772 + 40 = 812. That works.",
-   "So circle 4."
+   "Mark 772 and 812 on a number line.",
+   "Jump in tens from 772. Stop at 812.",
+   "Count the jumps. How many tens is that?",
+   "So circle 4. 772 + 40 = 812."
   ],
-  "why": "772 + 40 = 812, so the missing digit is 4.",
+  "why": "4 jumps of 10 is 40, so the missing digit is 4.",
   "say": [
-   "Try each digit.",
-   "772 + 40 = 812.",
+   "Jump in tens.",
+   "4 jumps of 10 is 40.",
    "The digit is 4."
   ],
-  "answer": "The missing digit is 4. 772 + 40 = 812."
+  "answer": "The missing digit is 4. 772 + 40 = 812.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 772, 812, 10, {"m": {"772": "r", "812": "b"}, "j": [[772, 782, "+10", 1], [782, 792, "+10", 1], [792, 802, "+10", 1], [802, 812, "+10", 1]]}], ["eq", "772 + [4]0 = 812", 34], ["opt", ["3", ["4", "now"], "5"]]]}]
  },
  "exit-0": {
   "goal": "We find: 376 + 50 on the number line.",
   "steps": [
-   "376 needs 3 tens to get past 400: 406.",
-   "50 is 30 and 20.",
+   "Start at 376. It needs 3 tens to get past 400.",
+   "Split 50 into 30 and 20.",
    "Jump + 30: 376 to 406.",
-   "Jump + 20: 406 to 426.",
+   "Jump + 20 from 406. Where do you land?",
    "So 376 + 50 = 426."
   ],
   "why": "The jumps 30 and 20 make 50, and they go 376, 406, 426.",
@@ -212,7 +213,8 @@
    "406 + 20 = 426."
   ],
   "answer": "376 + 50 = 426.",
-  "note": "Exit answer key is empty; 426 is from the guide."
+  "note": "Exit answer key is empty; 426 is from the guide.",
+  "keep": [{"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"]]}, {"k": "gk", "p": [["pw", "50", ["30", "20"]]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"]], "jumps": [[376, 406, "+30"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "?"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "426", "g"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}]
  },
  "youdo-1": {
   "goal": "We find: the next number after 470, 480, 490.",
@@ -285,19 +287,19 @@
  "youdo-5": {
   "goal": "We find: the missing number in 610 + ? = 700.",
   "steps": [
-   "610 is 6 hundreds and 1 ten.",
-   "700 is 7 hundreds. 1 more hundred is 10 tens.",
-   "1 ten and 9 tens make 10 tens.",
-   "9 tens is 90. Check: 610 + 90 = 700.",
-   "So circle 90."
+   "Mark 610 and 700 on a number line. Each step is 10.",
+   "Jump in tens from 610 to 700. Count the jumps.",
+   "There are 9 jumps of 10. How much is 9 tens?",
+   "So circle 90. 610 + 90 = 700."
   ],
-  "why": "610 + 90 = 700: 1 ten and 9 tens make 1 hundred.",
+  "why": "9 jumps of 10 is 90.",
   "say": [
-   "1 ten and 9 tens.",
-   "That makes 1 hundred.",
+   "Jump in tens.",
+   "9 jumps of 10 is 90.",
    "610 + 90 = 700."
   ],
-  "answer": "The missing number is 90."
+  "answer": "The missing number is 90.",
+  "keep": [0, 1, 3, {"k": "gk", "p": [["nl", 610, 700, 10, {"m": {"610": "r", "700": "b"}, "j": [[610, 620, "", 1], [620, 630, "", 1], [630, 640, "", 1], [640, 650, "", 1], [650, 660, "", 1], [660, 670, "", 1], [670, 680, "", 1], [680, 690, "", 1], [690, 700, "", 1]]}], ["eq", "610 + [90] = 700", 34], ["opt", ["9", ["90", "now"], "100"]]]}]
  },
  "youdo-7": {
   "goal": "We find: how many liters are in the tank now.",

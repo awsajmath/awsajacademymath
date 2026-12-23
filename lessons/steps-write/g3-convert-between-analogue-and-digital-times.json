@@ -4,7 +4,7 @@
   "steps": [
    "Start at 1:40 p.m.",
    "Jump on 20 minutes to 2:00 p.m.",
-   "Jump on 15 more minutes to 2:15 p.m.",
+   "Jump on 15 more minutes. Where do you land?",
    "So 35 minutes later it is 2:15 p.m."
   ],
   "why": "From 1:40 p.m. to 2:15 p.m. is 35 minutes.",
@@ -13,31 +13,33 @@
    "Jump to the o’clock first.",
    "It ends at 2:15 p.m."
   ],
-  "answer": "35 minutes later it is 2:15 p.m."
+  "answer": "35 minutes later it is 2:15 p.m.",
+  "keep": [{"k": "open", "stops": ["1:40", "", "?"], "at": [0.0, 57.1, 100.0]}, {"k": "open", "stops": ["1:40", "2:00", "?"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["1:40", "2:00", "?"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["1:40", "2:00", "2:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+15 min"]]}]
  },
  "wedo-3": {
   "goal": "We find: the time Aisha stops reading.",
   "steps": [
-   "70 minutes is 60 + 10: 1 hour and 10 minutes.",
+   "70 minutes is 20 and 50.",
    "Start at 9:40 a.m.",
-   "Jump on 1 hour to 10:40 a.m.",
-   "Jump on 10 minutes to 10:50 a.m.",
+   "Jump on 20 minutes to 10:00 a.m.",
+   "Jump on 50 minutes. Where do you land?",
    "So Aisha stops reading at 10:50 a.m."
   ],
-  "why": "From 9:40 a.m. to 10:50 a.m. is 1 hour and 10 minutes.",
+  "why": "From 9:40 to 10:50 is 70 minutes.",
   "say": [
    "Start at 9:40 a.m.",
-   "Jump the hours first.",
+   "Jump to the o’clock first.",
    "It ends at 10:50 a.m."
   ],
-  "answer": "Aisha stops reading at 10:50 a.m."
+  "answer": "Aisha stops reading at 10:50 a.m.",
+  "keep": [{"k": "gk", "p": [["pw", "70", ["20", "50"]]]}, {"k": "open", "stops": ["9:40", "", "?"], "at": [0.0, 28.6, 100.0]}, {"k": "open", "stops": ["9:40", "10:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["9:40", "10:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+50 min"]]}, {"k": "open", "stops": ["9:40", "10:00", "10:50"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+50 min"]]}]
  },
  "youdo-6": {
   "goal": "We find: the time the bus arrives.",
   "steps": [
    "Start at 2:50 p.m.",
    "Jump on 10 minutes to 3:00 p.m.",
-   "Jump on 15 more minutes to 3:15 p.m.",
+   "Jump on 15 more minutes. Where do you land?",
    "So the bus arrives at 3:15 p.m."
   ],
   "why": "From 2:50 p.m. to 3:15 p.m. is 25 minutes.",
@@ -46,7 +48,8 @@
    "Jump to the o’clock first.",
    "It ends at 3:15 p.m."
   ],
-  "answer": "The bus arrives at 3:15 p.m."
+  "answer": "The bus arrives at 3:15 p.m.",
+  "keep": [{"k": "open", "stops": ["2:50", "", "?"], "at": [0.0, 40.0, 100.0]}, {"k": "open", "stops": ["2:50", "3:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["2:50", "3:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["2:50", "3:00", "3:15"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}]
  },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
@@ -349,7 +352,7 @@
   "goal": "We find: how many days are in 2 weeks.",
   "steps": [
    "1 week has 7 days.",
-   "2 weeks: 7 + 7 = 14.",
+   "Draw 2 weeks. Add the days: 7 + 7.",
    "So 2 weeks have 14 days."
   ],
   "why": "2 × 7 = 14.",
@@ -358,7 +361,8 @@
    "7 + 7 = 14.",
    "2 weeks is 14 days."
   ],
-  "answer": "There are 14 days in 2 weeks."
+  "answer": "There are 14 days in 2 weeks.",
+  "keep": [0, 1, {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}], ["eq", "7 + 7 = [14]", 34]]}]
  },
  "youdo-7": {
   "goal": "We find: why we write a.m. or p.m.",

@@ -5,7 +5,7 @@
    "Start at 8:45.",
    "Jump on 1 hour to 9:45.",
    "Jump on 15 minutes to 10:00.",
-   "Jump on 10 more minutes to 10:10.",
+   "Jump on 10 more minutes. Where do you land?",
    "So the bus arrives at 10:10."
   ],
   "why": "From 8:45 to 10:10 is 1 hour and 25 minutes.",
@@ -14,7 +14,8 @@
    "Jump the hours first.",
    "It ends at 10:10."
   ],
-  "answer": "The bus arrives at 10:10."
+  "answer": "The bus arrives at 10:10.",
+  "keep": [{"k": "open", "stops": ["8:45", "", "", "?"], "at": [0.0, 59.5, 79.8, 100.0]}, {"k": "open", "stops": ["8:45", "9:45", "", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "10:10"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}]
  },
  "pre-0": {
   "goal": "We find: 1 kg = ? g.",
@@ -75,7 +76,9 @@
    "Add each side once.",
    "The perimeter is 28 cm."
   ],
-  "answer": "The perimeter is 28 cm."
+  "answer": "The perimeter is 28 cm.",
+  "keep": [0, [{"k": "line", "lo": 0, "hi": 48, "step": 8, "lab": 8, "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"]]}, {"k": "eq", "rows": ["8 × ? = 48"], "size": 36}], [{"k": "line", "lo": 0, "hi": 48, "step": 8, "lab": 8, "jumps": [[0, 8, "1"], [8, 16, "2"], [16, 24, "3"], [24, 32, "4"], [32, 40, "5"], [40, 48, "6"]]}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "8 cm", "6 cm"], "trace": [0, 1, 2], "in": "48 cm²"}]}, {"k": "eq", "rows": ["8 + 6 = 14      14 + 8 = 22"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "8 cm", "6 cm"], "trace": [0, 1, 2, 3], "in": "48 cm²"}]}, {"k": "eq", "rows": ["22 + 6 = 28      Perimeter = 28 cm"], "size": 30}]],
+  "makePics": [{"k": "arr", "r": 6, "c": 8, "as": "sq"}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "?"}, {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "?", "8 cm", "?"], "trace": [0, 1, 2, 3]}]}]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -105,7 +108,9 @@
    "Then notes to QR 20.",
    "QR 15.25 is left."
   ],
-  "answer": "QR 15.25"
+  "answer": "QR 15.25",
+  "keep": [{"k": "open", "stops": ["QR 4.75", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 4.75", "QR 5", "QR 20"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["QR 4.75", "QR 5", "QR 20"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 15"]]}, {"k": "open", "stops": ["QR 4.75", "QR 5", "QR 20"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 15"], [0, 2, "QR 15.25", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 4.75", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25"], {}], ["t", "QR 4.75 → QR 5", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n10", "n5"], {}], ["t", "QR 4.75 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n10", "n5"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-1": {
   "goal": "We find: how much ribbon is left in cm.",
@@ -226,7 +231,9 @@
    "Count up to QR 50.",
    "The change is QR 12.50."
   ],
-  "answer": "QR 12.50"
+  "answer": "QR 12.50",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "QR 12", "b"], [1, "QR 12", "b"], [1, "QR 12", "b"]], "top": "QR 36"}, {"parts": [[1, "50 dh", "g"], [1, "50 dh", "g"], [1, "50 dh", "g"]], "top": "150 dh"}], "fit": true}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"], [50, "50 dh", "b"]], "top": "150 dh"}, {"parts": [[100, "QR 1", "y"], [50, "50 dh", "b"]]}]}, {"k": "eq", "rows": ["QR 36 + QR 1 + 50 dh = QR 37.50"]}], {"k": "open", "stops": ["QR 37.50", "QR 38", "QR 50"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["QR 37.50", "QR 38", "QR 50"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 12"]]}, {"k": "open", "stops": ["QR 37.50", "QR 38", "QR 50"], "jumps": [[0, 1, "50 dh"], [1, 2, "QR 12"], [0, 2, "QR 12.50", "b"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["c50", "c50", "c50"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "c50"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "open", "stops": ["QR 37.50", "QR 50"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50"], {}], ["t", "QR 37.50 → QR 38", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "n10", "n1", "n1"], {}], ["t", "QR 37.50 → QR 50", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "n10", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-3": {
   "goal": "We find: QR 50 ÷ 4 = ?",
@@ -243,7 +250,10 @@
    "Exchange QR 2 for 200 dh.",
    "QR 12.50 each."
   ],
-  "answer": "QR 12.50"
+  "answer": "QR 12.50",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[52, "QR 50", "b"]]}, {"parts": [[12, "QR 12", "r"], [12, "QR 12", "r"], [12, "QR 12", "r"], [12, "QR 12", "r"], [4, "QR 2", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "y"], [1, "QR 1", "y"]], "top": "QR 2"}, {"parts": [[1, "100 dh", "g"], [1, "100 dh", "g"]], "under": [[0, 1, "200 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[50, "50 dh", "g"], [50, "50 dh", "g"], [50, "50 dh", "g"], [50, "50 dh", "g"]], "top": "200 dh"}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 12.50", "r"], [1, "QR 12.50", "r"], [1, "QR 12.50", "r"], [1, "QR 12.50", "r"]], "top": "QR 50"}]}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[52, "QR 50", "b"]]}, {"parts": [[12, "?", "r"], [12, "?", "r"], [12, "?", "r"], [12, "?", "r"], [4, "QR 2", "y"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "QR 1", "y"], [1, "QR 1", "y"]], "top": "QR 2"}, {"parts": [[1, "100 dh", "g"], [1, "100 dh", "g"]], "under": [[0, 1, "200 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[50, "?", "g"], [50, "?", "g"], [50, "?", "g"], [50, "?", "g"]], "top": "200 dh"}]}],
+  "makePics": [-1, [{"k": "gk", "p": [["mon", ["n50"], {}]]}, {"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["", "", "", ""]]}], {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, [{"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1"]]}, {"k": "gk", "p": [["mon", ["n1", "n1"], {}], ["t", "left over", "k", 26]]}], {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "tab", "head": ["Pile 1", "Pile 2", "Pile 3", "Pile 4"], "rows": [["10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1", "10 + 1 + 1"], ["5 coins", "5 coins", "5 coins", "5 coins"]]}, {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
   "goal": "We find: 3 × QR 7.50 = ?",
@@ -279,7 +289,9 @@
    "Times 3 layers.",
    "Circle b) 60 cm³."
   ],
-  "answer": "b) 60 cm³ (5 × 4 × 3 = 60)."
+  "answer": "b) 60 cm³ (5 × 4 × 3 = 60).",
+  "keep": [{"k": "eq", "rows": ["5 cm long", "4 cm wide", "3 cm tall"], "size": 32}, {"k": "story", "nums": ["5", "4", "3"], "q": "What is the volume of the box?"}, [{"k": "box", "l": 5, "w": 4, "h": 1, "labs": ["5 cm", "4 cm"], "cubes": true}, {"k": "eq", "rows": ["5 × 4 = 20"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = ?"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = 60"]}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2, "now": [1]}]],
+  "seePics": [{"k": "eq", "rows": ["5 cm long", "4 cm wide", "3 cm tall"], "size": 32}, {"k": "story", "nums": ["5", "4", "3"], "q": "What is the volume of the box?"}, -1, -1, [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5 cm", "4 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["5 × 4 × 3 = ?"]}, {"k": "cards", "items": ["a) 12 cm³", "b) 60 cm³", "c) 47 cm³", "d) 20 cm³"], "w": 2}]]
  },
  "ido-2": {
   "goal": "We find: how many cups can be filled.",

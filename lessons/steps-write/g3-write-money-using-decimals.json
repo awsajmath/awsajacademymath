@@ -206,7 +206,8 @@
    "There are 0 tenths.",
    "It is QR 1.01."
   ],
-  "answer": "False. QR 1 and 1 dh = QR 1.01."
+  "answer": "False. QR 1 and 1 dh = QR 1.01.",
+  "keep": [-1, [{"k": "money", "items": ["QR 1", "1 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh"]}], 2, 0, [{"k": "tab", "rows": [["QR 1 and 1 dh", "1.01"], ["QR 1 and 10 dh", "1.10"]]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
  },
  "youdo-1": {
   "goal": "We find: QR 4 and 38 dh, and QR 12 and 9 dh, as decimals.",
@@ -239,7 +240,8 @@
    "40 dh is .40.",
    "It is QR 7.40."
   ],
-  "answer": "b) QR 7.40 shows QR 7 and 40 dh."
+  "answer": "b) QR 7.40 shows QR 7 and 40 dh.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["7.??"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["7.40"], "hl": ["t", "h"]}, 1, 2, {"k": "cards", "items": ["a) QR 7.04", "b) QR 7.40", "c) QR 74", "d) QR 0.74"], "now": [1], "dim": [0, 2, 3], "w": 2}]
  },
  "youdo-4": {
   "goal": "We find: all the ways that show 25 dirhams.",
@@ -274,7 +276,8 @@
    "125 dh is QR 1.25.",
    "Now it is QR 6.25."
   ],
-  "answer": "He has QR 5.75. Now he has QR 6.25."
+  "answer": "He has QR 5.75. Now he has QR 6.25.",
+  "keep": [[{"k": "money", "items": ["25 dh", "25 dh", "25 dh"]}, {"k": "eq", "rows": ["25 + 25 + 25 = 75 dh"]}], [{"k": "money", "items": ["QR 5", "25 dh", "25 dh", "25 dh"]}, {"k": "eq", "rows": ["QR 5 and 75 dh = QR 5.75"]}], [{"k": "money", "items": ["25 dh", "25 dh", "25 dh", "50 dh"]}, {"k": "eq", "rows": ["75 dh + 50 dh = 125 dh"]}], {"k": "eq", "rows": ["125 dh = QR 1 and 25 dh", "QR 5 + QR 1 = QR 6"]}, [{"k": "tab", "rows": [["first", "QR 5.75"], ["now", "QR 6.25"]], "hc": [1]}]]
  },
  "youdo-7": {
   "goal": "We decide: can we make QR 1.50 with 3 coins?",

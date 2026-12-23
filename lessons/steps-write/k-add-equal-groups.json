@@ -107,7 +107,8 @@
    "3 groups of 2.",
    "2 + 2 + 2 = 6."
   ],
-  "answer": "3 groups of 2; 6"
+  "answer": "3 groups of 2; 6",
+  "keep": [{"k": "own", "marks": []}, 0, 1, [{"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": [0, 2, 4, 6], "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]]}, {"k": "eq", "rows": ["2 + 2 + 2 = 6"]}]]
  },
  "ido-1": {
   "goal": "We find: 5 + 5 + 5 + 5 = .",
@@ -139,7 +140,8 @@
    "I count in 10s.",
    "3 groups of 10 is 30."
   ],
-  "answer": "10 + 10 + 10 = 30"
+  "answer": "10 + 10 + 10 = 30",
+  "keep": [{"k": "own", "marks": []}, 0, 1, [{"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}, {"k": "eq", "rows": ["10 + 10 + 10 = 30"]}]]
  },
  "wedo-2": {
   "goal": "We find: 2 + 2 + 2 + 2 + 2 = .",
@@ -187,7 +189,8 @@
    "I count in 5s.",
    "2 groups of 5 is 10."
   ],
-  "answer": "5 + 5 = 10"
+  "answer": "5 + 5 = 10",
+  "keep": [{"k": "own", "marks": []}, 0, 1, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "5"], [5, 10, "5"]]}, {"k": "eq", "rows": ["5 + 5 = 10"]}]]
  },
  "youdo-2": {
   "goal": "We find: how many groups, and how many in each.",
@@ -236,7 +239,9 @@
    "Count in 5s: 5, 10, 15."
   ],
   "answer": "5 + 5 + 5 = 15",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": []}, [{"k": "own", "marks": []}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}], {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "ask": [15]}, [{"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"]}]],
+  "seePics": [-1, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"]], "ask": [15]}, {"k": "eq", "rows": ["_ + _ + _ = ?"]}]
  },
  "youdo-7": {
   "goal": "We find: how many in all in 7 groups of 5.",
@@ -252,7 +257,8 @@
    "I count in 5s.",
    "7 groups of 5 is 35."
   ],
-  "answer": "35 in all"
+  "answer": "35 in all",
+  "keep": [{"k": "grp", "n": 7, "each": 5, "as": "dot"}, 0, 1, [{"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}, {"k": "eq", "rows": ["7 groups of 5 is 35"]}]]
  },
  "pre-0": {
   "goal": "We find: the plate that is not the same.",

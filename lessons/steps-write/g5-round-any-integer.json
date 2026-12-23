@@ -250,7 +250,8 @@
    "It rounds to 5,000,000."
   ],
   "answer": "4,712,300 rounds to 5,000,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [{"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": "ends"}, {"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": [4000000, 4500000, 5000000], "half": 4500000}, {"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": [4000000, 4500000, 5000000], "half": 4500000, "pts": [[4712300, "4,712,300", "r"]]}, {"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": [4000000, 4500000, 5000000], "half": 4500000, "pts": [[4712300, "4,712,300", "r"]], "ring": [5000000]}]
  },
  "youdo-1": {
   "goal": "We find: 273,815 rounded to the nearest 10,000.",

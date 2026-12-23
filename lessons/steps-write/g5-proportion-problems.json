@@ -59,7 +59,8 @@
    "5 juices: QR 4.00."
   ],
   "answer": "QR 4.00",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "dline", "top": ["juices", "0", "", "3", "5"], "bot": ["QR", "0", "", "2.40", "?"], "at": [0, 1, 3, 5]}, {"k": "dline", "top": ["juices", "0", "1", "3", "5"], "bot": ["QR", "0", "?", "2.40", "?"], "at": [0, 1, 3, 5], "jumps": [[2, 1, "÷ 3"]]}, {"k": "dline", "top": ["juices", "0", "1", "3", "5"], "bot": ["QR", "0", "0.80", "2.40", "?"], "at": [0, 1, 3, 5], "jumps": [[2, 1, "÷ 3"], [2, 1, "÷ 3", "b"]]}, {"k": "dline", "top": ["juices", "0", "1", "3", "5"], "bot": ["QR", "0", "0.80", "2.40", "?"], "at": [0, 1, 3, 5], "jumps": [[1, 3, "× 5"]]}, {"k": "dline", "top": ["juices", "0", "1", "3", "5"], "bot": ["QR", "0", "0.80", "2.40", "4.00"], "at": [0, 1, 3, 5], "jumps": [[1, 3, "× 5"], [1, 3, "× 5", "b"]]}]
  },
  "exit-1": {
   "goal": "We find: the cost of 15 pencils.",
@@ -76,7 +77,8 @@
    "QR 10.50."
   ],
   "answer": "QR 10.50",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "dline", "top": ["pencils", "0", "5", "15"], "bot": ["QR", "0", "3.50", "?"], "at": [0, 5, 15]}, {"k": "dline", "top": ["pencils", "0", "5", "15"], "bot": ["QR", "0", "3.50", "?"], "at": [0, 5, 15], "jumps": [[1, 2, "× 3"]]}, {"k": "dline", "top": ["pencils", "0", "5", "15"], "bot": ["QR", "0", "3.50", "?"], "at": [0, 5, 15], "jumps": [[1, 2, "× 3"], [1, 2, "× 3", "b"]]}, {"k": "dline", "top": ["pencils", "0", "5", "15"], "bot": ["QR", "0", "3.50", "10.50"], "at": [0, 5, 15], "jumps": [[1, 2, "× 3"], [1, 2, "× 3", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: the cost of 12 pens.",
@@ -274,7 +276,8 @@
    "Do ÷ 4 to the cost.",
    "QR 1: circle b)."
   ],
-  "answer": "b) QR 1"
+  "answer": "b) QR 1",
+  "keep": [1, 2, 3, [{"k": "dline", "top": ["stickers", 0, 2, 8], "bot": ["QR", 0, 1, 4], "at": [0, 2, 8], "jumps": [[2, 1, "÷ 4"], [2, 1, "÷ 4", "b"]]}, {"k": "cards", "items": ["a) QR 2", "b) QR 1", "c) QR 0.50", "d) QR 8"], "now": [1]}]]
  },
  "pre-1": {
   "goal": "We find: the missing number in 4 × ? = 12.",

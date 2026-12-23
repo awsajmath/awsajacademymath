@@ -387,7 +387,8 @@
    "Fourths are bigger parts.",
    "1/4 is greater than 1/6."
   ],
-  "answer": "1/4 > 1/6 (1/4 is greater than 1/6)."
+  "answer": "1/4 > 1/6 (1/4 is greater than 1/6).",
+  "keep": [{"k": "frac", "items": [[0, 4, "1/4"], [0, 6, "1/6", "g"]]}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]]}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]], "ring": [0, 1]}, {"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]]}, [{"k": "frac", "items": [[1, 4, "1/4"], [1, 6, "1/6", "g"]]}, {"k": "eq", "rows": ["1/4 > 1/6"]}]]
  },
  "warm-3": {
   "goal": "We find: 52 − 17.",

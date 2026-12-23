@@ -311,7 +311,10 @@
    "Above is over.",
    "A circle below, a heart above."
   ],
-  "answer": "A circle in the square under the star; a heart in the square over the star."
+  "answer": "A circle in the square under the star; a heart in the square over the star.",
+  "keep": [{"k": "own", "marks": [["ring", 118, 118, 102, 102]]}, {"k": "own", "marks": [["arrow", 40, 150, 40, 300, "b"], ["t", 66, 318, "below", "b", 30], ["ring", 118, 228, 102, 102]]}, {"k": "own", "marks": [["arrow", 40, 190, 40, 40, "r"], ["t", 66, 22, "above", "r", 30], ["ring", 118, 8, 102, 102]]}, {"k": "own", "marks": [["path", "M137,279 A32,32 0 1 1 201,279 A32,32 0 1 1 137,279 Z", "b"], ["path", "M169,87 C130,60 138,28 160,32 C166,33 169,40 169,44 C169,40 172,33 178,32 C200,28 208,60 169,87 Z", "r"]]}],
+  "seePics": [{"k": "own", "marks": [["ring", 118, 118, 102, 102]]}, {"k": "own", "marks": [["arrow", 40, 150, 40, 300, "b"], ["t", 66, 318, "below", "b", 30], ["ring", 118, 228, 102, 102]]}, {"k": "own", "marks": [["arrow", 40, 190, 40, 40, "r"], ["t", 66, 22, "above", "r", 30], ["ring", 118, 8, 102, 102]]}, {"k": "own", "marks": [["t", 169, 279, "?", "b", 60], ["t", 169, 59, "?", "r", 60]]}],
+  "makePics": [{"k": "own", "marks": [["ring", 118, 118, 102, 102]]}, {"k": "own", "marks": [["dot", 169, 279, "b"], ["arrow", 40, 150, 40, 300, "b"], ["t", 66, 318, "below", "b", 30]]}, {"k": "own", "marks": [["dot", 169, 279, "b"], ["dot", 169, 59, "r"], ["arrow", 40, 190, 40, 40, "r"], ["t", 66, 22, "above", "r", 30]]}]
  },
  "pre-0": {
   "goal": "We find: the higher balloon.",
