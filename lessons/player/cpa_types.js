@@ -14436,6 +14436,234 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function bmSubEx(a, b) { const out = []; let br = 0; for (let i = 0; a > 0 || b > 0; i++) { const d = a % 10 - br, e = b % 10; br = d < e ? 1 : 0; if (br) out.push(i); a = Math.floor(a / 10); b = Math.floor(b / 10); } return out; }
   // any exchange when the numbers are added in columns
   function bmAddEx(xs) { xs = xs.slice(); let cy = 0; while (xs.some(v => v > 0)) { const d = xs.reduce((p, v) => p + v % 10, cy); if (d >= 10) return true; cy = 0; xs = xs.map(v => Math.floor(v / 10)); } return false; }
+  /* the pictures (23 Dec): one drawing per problem, on one canvas for all its steps, so only the step's own change moves.
+     Make it: counters or cube towers to 20, base 10 blocks to 999, place value counters past that; what goes away slides to its own box
+     (blocks are crossed out, 1 ten becomes 10 ones where it is needed). See it and Write it: the numbers of the story (ringed when the
+     words circle them), then the bar, the number sentence and the way to work it out; a result is a ? until its step says it. */
+  const BM_PAINT = { [RED]: '#F9CDC9', [BLUE]: '#BFD9F6', '#2E7D32': '#C6E6C5' }, BM_ASK = '#6E4300';
+  const BM_NAMED = { red: '#E5484D', blue: '#3B82D6', green: '#3FA24A', yellow: '#F6C445', orange: '#F08C2E', purple: '#8E5BC0', pink: '#F08FB8', brown: '#9A6A43', black: '#444444', white: '#F4F4F4' };
+  const bmHue = (words, i) => BM_NAMED[(/\b(red|blue|green|yellow|orange|purple|pink|brown|black|white)\b/.exec(words || '') || [])[1]] || ['#E5484D', '#3B82D6', '#3FA24A'][i] || '#F6C445';
+  // a part with a color word gets that color ("7 green apples" is green, "2 are red" is red)
+  const BM_WASH = { red: ['#F9CDC9', RED], blue: ['#BFD9F6', BLUE], green: ['#C6E6C5', '#2E7D32'], yellow: ['#FDEFB2', '#A67C00'], orange: ['#FBD3A9', '#B35C00'], purple: ['#E0CDF2', '#6A1B9A'], pink: ['#FBD5E2', '#B03A68'], brown: ['#DCC3AC', '#6B4423'], black: ['#CFCFCF', '#222'], white: ['#fff', '#555'] };
+  const bmWash = w => { const m = /^(?!not )(?:.* )?(red|blue|green|yellow|orange|purple|pink|brown|black|white)\b/.exec(w || ''); return m && BM_WASH[m[1]]; };
+  const bmTw = (s, z) => [...String(s)].reduce((w, c) => w + (/[,.]/.test(c) ? .3 : c === ' ' ? .3 : .61), 0) * z;   // a safe width for a label
+  const bmQ = (x, y, s, z, fin, o) => txt(x, y, s, Object.assign({ size: z, w: 800, fill: s === '?' ? BM_ASK : fin ? BLUE : INK }, o || {}));
+  const bmWrap = (s, n) => { const out = ['']; String(s).split(' ').forEach(w => { const l = out[out.length - 1]; if (l && (l + ' ' + w).length > n) out.push(w); else out[out.length - 1] = l ? l + ' ' + w : w; }); return out; };
+  const bmTour = (i, x, y, w, h) => `<g data-tour="${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="none"/></g>`;
+  // ---- Make it, to 20: counters in rows of 5 + 5, boxes for the ones that go away or to one side
+  // z: {main: [[n, color]...] in a row, side: [[n, label, cross]...]}; g: the drawing with room for `room` counters and the side boxes of the last step
+  function bmDots(z, g) {
+    const D = 46, r = 19, per = 10, X = i => 34 + (i % per) * D + (i % per > 4 ? 14 : 0), rows = Math.max(1, Math.ceil(g.room / per)), W0 = Math.min(g.room, per) * D + (g.room > 5 ? 14 : 0) + 22, sideW = g.side.map(q => Math.max(Math.min(q[0], 5) * D + 22, bmTw(q[1], 22) + 26));
+    const W = Math.max(W0, sideW.reduce((p, v) => p + v + 16, 0) + 10, 250), y1 = 30 + rows * 50, sh = Math.max(0, ...g.side.map(q => Math.ceil(q[0] / 5))) * 46 + 48, H = y1 + 40 + (g.side.length ? sh + 12 : 0);
+    const dot = (x, y, f) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${INK}" stroke-width="1.8"/>`, ox = (W - W0) / 2;
+    let s = '', i = 0;
+    z.main.forEach(([n, f]) => { for (let q = 0; q < n; q++, i++) { const x = ox + X(i), y = 30 + Math.floor(i / per) * 50; s += dot(x, y, f) + (z.count ? bmTour(i, x - r, y - r, 2 * r, 2 * r) : ''); } });
+    if (z.lab) { const n = z.lab.length, tot = z.lab.reduce((p, q) => p + bmTw(q[0], 26) + 26, 0); let x = W / 2 - tot / 2; z.lab.forEach(([t, c]) => { const w = bmTw(t, 26) + 26; s += txt(x + w / 2, y1 + 12, t, { size: 26, w: 800, fill: t === '?' ? BM_ASK : c || INK }); x += w; }); void n; }
+    let sx = (W - sideW.reduce((p, v) => p + v + 16, -16)) / 2; const y2 = y1 + 40;
+    (z.side || []).forEach(([n, lab, cross, f], j) => { const w = sideW[j]; s += `<rect x="${sx}" y="${y2}" width="${w}" height="${sh}" rx="12" fill="#F6F7F9" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="7 5"/>` + txt(sx + w / 2, y2 + sh - 19, lab, { size: 22, w: 700 });
+      for (let q = 0; q < n; q++) { const x = sx + 11 + D / 2 + (q % 5) * D, y = y2 + 28 + Math.floor(q / 5) * 46; s += dot(x, y, f); if (cross) s += `<path d="M${x - 13} ${y - 13}L${x + 13} ${y + 13}M${x + 13} ${y - 13}L${x - 13} ${y + 13}" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`; }
+      sx += w + 16; });
+    return svg(W, H, s);
+  }
+  // ---- Make it, to 20: cube towers. z.t: [{x: place, at: cubes below it, n, f, lab, tour, gone}], g: {hi: the tallest, k: how many places, wide}
+  function bmTow(z, g) {
+    const S = Math.min(44, Math.floor(400 / g.hi)), dx = g.dx || Math.max(S + 50, ...g.labs.map(l => bmTw(l, 24) + 20)), W = Math.max(260, g.k * dx + 40, g.pad ? 2 * (g.k * dx / 2 - dx / 2 + S / 2 + 14 + bmTw(g.pad, 26)) : 0), H = g.hi * S + 60, y0 = g.hi * S + 12, x0 = (W - g.k * dx) / 2 + dx / 2; let s = '', c = 0;
+    z.t.forEach(t => { const x = x0 + t.x * dx - S / 2 + (t.dx || 0); for (let q = 0; q < t.n; q++) { const y = y0 - (t.at + q + 1) * S; s += `<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="${t.gone ? '#fff' : t.f}" stroke="${t.gone ? MUTE : INK}" stroke-width="2"${t.gone ? ' stroke-dasharray="6 4"' : ''}/>` + (t.gone ? `<path d="M${x + 7} ${y + 7}L${x + S - 7} ${y + S - 7}M${x + S - 7} ${y + 7}L${x + 7} ${y + S - 7}" fill="none" stroke="${GOLD}" stroke-width="3.5" stroke-linecap="round"/>` : '') + (t.tour ? bmTour(c++, x, y, S, S) : ''); }
+      if (t.lab) s += txt(x + S / 2, y0 + 26, t.lab, { size: 24, w: 700 }); if (t.side) s += txt(x + S + 10, y0 - (t.at + t.n / 2) * S, t.side, { size: 26, w: 800, anchor: 'start', fill: t.side === '?' ? BM_ASK : INK }); });
+    if (z.line) { const xs = x0 + z.line.a * dx - S / 2 + (z.line.da || 0), xe = x0 + z.line.b * dx + S / 2 + (z.line.db || 0); s += `<path d="M${Math.min(xs, xe) - 14} ${y0 - z.line.at * S}H${Math.max(xs, xe) + 14}" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    return svg(W, H, s);
+  }
+  // ---- Make it, past 20: the pieces of a number, by place, with what is taken away or exchanged
+  const bmPieces = n => { const P = []; for (let k = 0, v = n; v > 0; k++, v = Math.floor(v / 10)) P[k] = Array.from({ length: v % 10 }, () => ({})); return Array.from(P, p => p || []); };
+  function bmTakeP(P, n, tag) {   // take n away, from the ones; 1 bigger piece becomes 10 smaller ones where there are not enough
+    const on = k => (P[k] || []).filter(p => !p.x && !p.ex), split = k => { if (!P[k + 1]) return; if (!on(k + 1).length) split(k + 1); const q = on(k + 1).pop(); if (!q) return; q.ex = tag; for (let i = 0; i < 10; i++) P[k].push({ from: tag }); };
+    for (let k = 0, v = n; v > 0; k++, v = Math.floor(v / 10)) { const d = v % 10; if (on(k).length < d) split(k); on(k).slice(-d || 1e9).forEach(p => { p.x = tag; }); }
+    return P; }
+  // two or three numbers under 100: side by side, the name on top and the number under each
+  function bmSide(rows, o, u, gap) {
+    const xs = [], T = [], O = []; let x = 12, s = ''; const top = 44, one = (px, py, w, h, k, q, up) => { const ex = q.ex && q.ex <= up, cr = q.x && q.x <= up, f = ex ? '#fff' : k ? '#F2A0A4' : '#F6C445', st = ex ? `stroke="${MUTE}" stroke-dasharray="5 4"` : `stroke="${k ? '#A32025' : '#8A6A00'}"`, op = cr ? ' opacity=".4"' : ''; let m = ''; if (k && !ex) for (let z = 1; z < 10; z++) m += `M${px} ${py + z * u}H${px + w}`;
+      return `<rect x="${px}" y="${py}" width="${w}" height="${h}" fill="${f}" ${st} stroke-width="2"${op}/>` + (m ? `<path d="${m}" fill="none" stroke="#A32025" stroke-width=".8" stroke-dasharray="1000 0"${op}/>` : '') + (cr ? (k ? `<path d="M${px - 1} ${py + 8}L${px + w + 1} ${py + h - 8}M${px + w + 1} ${py + 8}L${px - 1} ${py + h - 8}` : `<path d="M${px + 2} ${py + 2}L${px + w - 2} ${py + h - 2}M${px + w - 2} ${py + 2}L${px + 2} ${py + h - 2}`) + `" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>` : ''); };
+    rows.forEach((r, i) => { const t = r.P[1] || [], n = r.P[0] || [], w = Math.max(t.length * (u + gap) + (t.length && n.length ? 10 : 0) + Math.ceil(n.length / 5) * (u + 5), bmTw(r.lab || '', 24), bmTw(r.num || '', 28)) + 6, w0 = t.length * (u + gap) + (t.length && n.length ? 10 : 0) + Math.ceil(n.length / 5) * (u + 5); xs.push([x, w]);
+      if (!r.hide) { const x0 = x + (w - w0) / 2, cnt = o.count === i || o.count === 'all' || o.count === 'y' && i; if (r.lab) s += txt(x + w / 2, 22, r.lab, { size: 24 });
+        t.forEach((q, j) => { if (!(q.from > r.up)) s += one(x0 + j * (u + gap), top, u, 10 * u, 1, q, r.up); }); const xo = x0 + t.length * (u + gap) + (t.length ? 10 : 0); n.forEach((q, j) => { if (!(q.from > r.up)) s += one(xo + Math.floor(j / 5) * (u + 5), top + 10 * u - (j % 5 + 1) * (u + 5) + 5, u, u, 0, q, r.up); });
+        if (cnt) { const lt = t.filter(q => !q.x && !q.ex).length, ln = n.filter(q => !q.x && !q.ex).length; if (lt) T.push([x0, top, lt * (u + gap) - gap, 10 * u]); if (ln) O.push([xo, top + 10 * u - Math.min(5, ln) * (u + 5) + 5, Math.ceil(ln / 5) * (u + 5) - 5, Math.min(5, ln) * (u + 5) - 5]); }
+        if (r.num) s += txt(x + w / 2, top + 10 * u + 26, r.num, { size: 28, w: 800, fill: r.num === '?' ? BM_ASK : INK }); }
+      x += w + 34; });
+    T.concat(O).forEach((b, i) => { s += bmTour(i, ...b); }); const W = Math.max(x - 22, 260), H = top + 10 * u + 48; void xs;
+    if (o.loop) s += `<path d="M16 3H${W - 3}V${H - 4}H3V3Z" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linejoin="round"/>`;
+    if (o.foot != null) s += txt(W / 2, H + 18, o.foot, { size: Math.min(28, 28 * (W - 14) / bmTw(o.foot, 28)).toFixed(1), w: 800, fill: o.foot === '?' ? BM_ASK : INK });
+    return svg(W, H + (o.footRoom ? 38 : 0), s);
+  }
+  // one row of pieces: rows [{lab, P, up: the last tag shown, w: number words}], columns by place so hundreds stand under hundreds
+  function bmBlks(rows, o) {
+    const big = Math.max(...rows.map(r => r.P.length)), pv = big > 3 || o.pv, u = big > 2 ? 9 : 14, gap = big > 2 ? 4 : 6;
+    const per = (k, n) => pv ? (n > 9 ? 5 : n > 6 ? 4 : Math.min(3, Math.max(n, 1))) : k === 2 ? (rows.length < 2 && n > 3 ? Math.ceil(n / 2) : n > 5 ? 5 : Math.max(n, 1)) : k === 1 ? 20 : Math.ceil(n / 10) || 1;
+    const cw = (k, n) => !n ? 0 : pv ? per(k, n) * 50 + 14 : k === 2 ? per(k, n) * (10 * u + gap + 2) + 12 : k === 1 ? n * (u + gap) + 14 : per(k, n) * (u + 3) + 10;
+    const ch = (k, n) => !n ? 0 : pv ? Math.ceil(n / per(k, n)) * 50 : k === 2 ? Math.ceil(n / per(k, n)) * (10 * u + gap + 2) : 10 * u + (k ? 0 : 27);
+    const LW = rows.some(r => r.lab) ? Math.max(...rows.map(r => bmTw(r.lab || '', 24))) + 18 : 8, NW = Math.max(...rows.map(r => bmTw(r.num || '', 28))) + 18, colW = Array.from({ length: big }, (_, k) => Math.max(...rows.map(r => cw(k, (r.P[k] || []).length))));
+    const X = []; let x = LW; for (let k = big - 1; k >= 0; k--) { X[k] = x; x += colW[k]; } const W = Math.max(x + NW + 14, 300), COL = ['#F6C445', '#F2A0A4', '#A9D8AB', '#C9A9E6', '#9CC4EE'], EDGE = ['#8A6A00', '#A32025', '#2E7D32', '#6A1B9A', '#0D4C92'], LAB = ['1', '10', '100', '1,000', '10,000'];
+    let y = 10, s = ''; const boxes = [];
+    if (big < 3 && !pv && rows.length > 1 && !o.under) return bmSide(rows, o, u, gap);
+    rows.forEach((r, i) => { const h = Math.max(...r.P.map((p, k) => ch(k, p.length)), 40);
+      if (!r.hide) { if (r.lab) s += txt(4, y + h / 2, r.lab, { size: 24, anchor: 'start' });
+        const b0 = [1e9, 0];
+        r.P.forEach((p, k) => { p.forEach((q, j) => { if (q.from > r.up) return; const c = per(k, p.length); let px, py, w, hh, m = '';
+          if (pv) { px = X[k] + (j % c) * 50; py = y + Math.floor(j / c) * 50; w = hh = 44; } else if (k === 2) { px = X[k] + (j % c) * (10 * u + gap + 2); py = y + Math.floor(j / c) * (10 * u + gap + 2); w = hh = 10 * u; } else if (k === 1) { px = X[k] + j * (u + gap); py = y; w = u; hh = 10 * u; } else { px = X[k] + Math.floor(j / 10) * (u + 3); py = y + (j % 10) * (u + 3); w = hh = u; }
+          b0[0] = Math.min(b0[0], px); b0[1] = Math.max(b0[1], px + w);
+          const ex = q.ex && q.ex <= r.up, cr = q.x && q.x <= r.up, f = ex ? '#fff' : COL[k], st = ex ? `stroke="${MUTE}" stroke-dasharray="5 4"` : `stroke="${EDGE[k]}"`, op = cr ? ' opacity=".4"' : '';
+          s += pv ? `<circle cx="${px + 22}" cy="${py + 22}" r="21" fill="${f}" ${st} stroke-width="2.4"${op}/>` + (ex ? '' : txt(px + 22, py + 23, LAB[k], { size: [20, 18, 16, 13, 11][k], w: 800 })) : `<rect x="${px}" y="${py}" width="${w}" height="${hh}" fill="${f}" ${st} stroke-width="${k ? 2 : 1.6}"${op}/>`;
+          if (!pv && !ex && k) for (let z = 1; z < 10; z++) m += `M${px} ${py + z * u}H${px + w}` + (k === 2 ? `M${px + z * u} ${py}V${py + hh}` : ''); if (m) s += `<path d="${m}" fill="none" stroke="${EDGE[k]}" stroke-width=".8" stroke-dasharray="1000 0"${op}/>`;
+          if (cr) { const e = Math.min(6, w / 5), a = [px + w / 2 - Math.min(w, hh) / 2 + e, px + w / 2 + Math.min(w, hh) / 2 - e], yy = k === 1 && !pv ? [py + 8, py + hh - 8] : [py + e, py + hh - e], aa = k === 1 && !pv ? [px - 1, px + w + 1] : a; s += `<path d="M${aa[0]} ${yy[0]}L${aa[1]} ${yy[1]}M${aa[1]} ${yy[0]}L${aa[0]} ${yy[1]}" fill="none" stroke="${INK}" stroke-width="${w > 50 ? 5 : 3}" stroke-linecap="round"/>`; }
+          if (o.count === i || o.count === 'all' || o.count === 'y' && i) if (!ex && !cr) { boxes[k] = boxes[k] || [1e9, 1e9, 0, 0]; const b = boxes[k]; b[0] = Math.min(b[0], px); b[1] = Math.min(b[1], py); b[2] = Math.max(b[2], px + w); b[3] = Math.max(b[3], py + hh); } }); });
+        if (r.num) s += txt(b0[1] + 16, y + Math.min(h, 140) / 2, r.num, { size: 28, w: 800, anchor: 'start', fill: r.num === '?' ? BM_ASK : INK }); }
+      y += h + 18; });
+    let c = 0; for (let k = big - 1; k >= 0; k--) if (boxes[k]) { const b = boxes[k]; s += bmTour(c++, b[0], b[1], b[2] - b[0], b[3] - b[1]); }
+    const yb = y - 12; if (o.loop) s += `<path d="M14 2H${W - 8}V${yb}H4V2Z" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linejoin="round"/>`;
+    if (o.foot != null) s += txt(W / 2, y + 16, o.foot, { size: Math.min(28, 28 * (W - 14) / bmTw(o.foot, 28)).toFixed(1), w: 800, fill: o.foot === '?' ? BM_ASK : INK });
+    return svg(W, y + (o.footRoom ? 36 : 0), s);
+  }
+  // counting up from a to b on an open line: to the next ten or hundred, then the big jumps
+  function bmUp(a, b, ask) {
+    const js = []; let v = a; (b > 999 ? [1000] : [10, 100]).forEach(p => { const n = Math.ceil(v / p) * p; if (n > v && n <= b) { js.push(n - v); v = n; } }); (b > 999 ? [1000, 1] : [100, 10, 1]).forEach(p => { const n = Math.floor((b - v) / p) * p; if (n) { js.push(n); v += n; } });
+    const W = 640, x0 = 60, x1 = 590, w = js.map(j => Math.max(j, (b - a) * .2)), T = w.reduce((p, q) => p + q, 0), Y = 120; let s = defs + `<path d="M20 ${Y}H${W - 20}" fill="none" stroke="${INK}" stroke-width="3.4" stroke-dasharray="1000 0"/>`, x = x0, at = a;
+    const tick = (q, n, c) => `<rect x="${q - 1.6}" y="${Y - 10}" width="3.2" height="20" fill="${INK}"/>` + txt(q, Y + 32, fmt(n), { size: 26, w: 800, fill: c || INK });
+    s += tick(x, a, RED);
+    js.forEach((j, i) => { const n = x + (x1 - x0) * w[i] / T, hh = Math.min(66, 26 + (n - x) * .25); s += `<path d="M${x} ${Y - 12}Q${(x + n) / 2} ${Y - 12 - hh * 1.5} ${n - 2} ${Y - 14}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((x + n) / 2, Y - 30 - hh * .75, `+${fmt(j)}`, { size: 25, w: 800, fill: BM_ASK }) + (ask ? bmTour(i, (x + n) / 2 - 34, Y - 46 - hh * .75, 68, 32) : ''); x = n; at += j; s += tick(n, at, at === b ? BLUE : INK); });
+    s += txt(W / 2, Y + 76, js.map(fmt).join(' + ') + ' = ?', { size: 30, w: 800 });
+    return svg(W, Y + 98, ask ? s : s.replace(/<text[^>]*>[^<]* = \?<\/text>$/, ''));
+  }
+  function bmMakeP(kind, A, first, E, top, cap) {   // one picture for each Make it step
+    const sum = a => a.reduce((p, v) => p + v, 0), F = fmt, Y = '#F6C445', small = top <= 20, nm = A.nouns || A.names || [];
+    if (small) {
+      const Dt = (g, L) => L.map(z => () => bmDots(z, g)), away = 'go away';
+      if (kind === 'join' || kind === 'join-2') { const p = A.parts, M = sum(p), c = p.map((_, i) => bmHue(nm[i], i)), g = { room: M, side: [] }, a = p.map((v, i) => [v, c[i]]), l = p.map((v, i) => [F(v), INK]);
+        return Dt(g, [{ main: a.slice(0, 1), lab: l.slice(0, 1) }, { main: a, lab: l }, { main: a, lab: [['?']], count: true }]); }
+      if (kind === 'take' || kind === 'take-2' || /^part/.test(kind) || kind.endsWith('unknown')) {
+        let W = A.whole, ps = A.parts, lb = [];
+        if (/^part/.test(kind)) lb = ps.map((v, i) => `${F(v)} ${kind === 'part' ? A.adj.replace(/^the /, '') : (E[1].nouns || [])[i] || ''}`.trim());
+        else if (kind.endsWith('unknown')) { if (!ps) { ps = [A.known]; lb = [`${F(A.known)} ${kind === 'start-unknown' ? 'came last' : A.join ? 'at the start' : 'left at the end'}`]; }
+          else { const g = { room: ps[0] + ps[1], side: [] }; return Dt(g, [{ main: [[ps[1], Y]], lab: [[`${ps[1]} left`]] }, { main: [[ps[1], Y], [ps[0], '#F08C2E']], lab: [[`${ps[1]} left`], [`${ps[0]} went away`]] }, { main: [[ps[1], Y], [ps[0], '#F08C2E']], lab: [['?']], count: true }]); } }
+        else lb = ps.map(v => `${F(v)} ${v === 1 ? 'goes' : 'go'} away`);
+        const cr = /^take/.test(kind), hu = w => BM_NAMED[(/^(?!not )(?:.* )?(red|blue|green|orange|purple|pink|brown|black|white)$/.exec(w || '') || [])[1]] || Y, one = kind === 'part', side = ps.map((v, i) => [v, lb[i], cr, one ? hu(A.adj) : Y]), rf = one ? hu(A.qAdj) : Y, g = { room: W, side }, rest = W - sum(ps);
+        return Dt(g, [{ main: one ? [[rest, rf], [ps[0], hu(A.adj)]] : [[W, Y]], lab: [[F(W)]] }, { main: [[rest, rf]], side }, { main: [[rest, rf]], side, lab: [['?']], count: true }]); }
+      if (kind === 'join-take') { const { a, b, c } = A, ha = bmHue(nm[0], 0), hb = bmHue(nm[1], 1), k = Math.min(c, b), side = [[c, `${F(c)} ${away}`, true, hb]], g = { room: a + b, side };
+        const s2 = c <= b ? [[a, ha], [b - c, hb]] : [[a, ha], [b - k, hb]]; if (c > b) return Dt({ room: a + b, side: [[c, `${F(c)} ${away}`, true, ha]] }, [{ main: A.nouns ? [[a, ha], [b, hb]] : [[a, ha]], lab: [[F(a)]] }, { main: [[a - c, ha], [b, hb]], side: [[c, `${F(c)} ${away}`, true, ha]] }, { main: [[a - c, ha], [b, hb]], side: [[c, `${F(c)} ${away}`, true, ha]], lab: [['?']], count: true }]);
+        return Dt(g, [{ main: A.nouns ? [[a, ha], [b, hb]] : [[a, ha]], lab: A.nouns ? [[F(a)], [F(b)]] : [[F(a)]] }, { main: s2, side }, { main: s2, side, lab: [['?']], count: true }]); }
+      if (kind === 'take-join') { const { a, b, c } = A, side = [[b, `${F(b)} ${away}`, true, Y]], g = { room: Math.max(a, a - b + c), side }, m = [[a - b, Y], [c, '#3B82D6']]; return Dt(g, [{ main: [[a, Y]], lab: [[F(a)]] }, { main: m, side }, { main: m, side, lab: [['?']], count: true }]); }
+      const Tw = (g, L) => L.map(z => () => bmTow(z, g));
+      if (kind === 'total') { const p = A.parts, M = sum(p), c = p.map((_, i) => bmHue(nm[i], i)), L = p.map((v, i) => `${F(v)}${nm[i] ? ' ' + String(nm[i]).split(' ')[0] : ''}`), g = { hi: M, k: p.length, labs: L }, one = p.map((v, i) => ({ x: i, at: 0, n: v, f: c[i], lab: L[i] })), mid = (p.length - 1) / 2; let at = 0;
+        const st = tour => { at = 0; return p.map((v, i) => { const q = { x: mid, at, n: v, f: c[i], side: F(v), tour, lab: i ? '' : tour ? '?' : '' }; at += v; return q; }); };
+        return Tw(g, [{ t: one }, { t: st(false) }, { t: st(true).map(q => Object.assign(q, { lab: '' })) }]); }
+      if (kind === 'compare') { const { big, small: sm } = A, a = first, b = E[1], ha = '#E5484D', hb = '#3B82D6', L = [`${a.who} ${a.n}`, `${b.who} ${b.n}`], g = { hi: big.n, k: 2, labs: L }, dn = Math.max(...L.map(l => bmTw(l, 24))) + 20, S = Math.min(44, Math.floor(400 / big.n)), dx = Math.max(S + 50, dn), pull = (dx - S - 10) / 2; void dn;
+        const tw = (near, ex) => [a, b].map((x, i) => ({ x: i, dx: near ? (i ? -pull : pull) : 0, at: 0, n: x === big && ex ? sm.n : x.n, f: i ? hb : ha, lab: near ? '' : L[i] })).concat(ex ? [{ x: big === a ? 0 : 1, dx: big === a ? pull : -pull, at: sm.n, n: big.n - sm.n, f: big === a ? ha : hb, tour: true }] : []);
+        const names = (s) => s;   // names stay under the towers when they stand together
+        const ln = { a: 0, b: 1, da: pull, db: -pull, at: sm.n }; void names;
+        const nl = z => { z.t.forEach((t, i) => { if (i < 2) t.lab = ''; }); return z; };
+        const nameAt = h => { const W = +/viewBox="0 0 ([\d.]+)/.exec(h)[1], H = +/viewBox="0 0 [\d.]+ ([\d.]+)/.exec(h)[1]; return h.replace(/<\/svg>$/, txt(W / 2 - S / 2 - 12, H - 22, L[0], { size: 24, anchor: 'end' }) + txt(W / 2 + S / 2 + 12, H - 22, L[1], { size: 24, anchor: 'start' }) + '</svg>'); };
+        const g2 = Object.assign({}, g, { dx }); return [() => bmTow({ t: tw(false, false) }, g2), () => nameAt(bmTow(nl({ t: tw(true, false), line: ln }), g2)), () => nameAt(bmTow(nl({ t: tw(true, true), line: ln }), g2))]; }
+      // more than, fewer than: the same tower, then the extra cubes on it or off it
+      const x = A.x, c = A.c, y = kind === 'less-than' ? c.base : c.who, more = kind !== 'less-than' && c.dir === 'more', tot = kind === 'more-than-total', d = c.n, ha = '#E5484D', hb = '#3B82D6', hi = tot ? x.n + (more ? x.n + d : x.n - d) : more ? x.n + d : x.n, g = { hi, k: 2, labs: [`${x.who} ${F(x.n)}`, y] };
+      const t0 = { x: 0, at: 0, n: x.n, f: ha, lab: `${x.who} ${F(x.n)}` }, ys = cnt => more ? [{ x: 1, at: 0, n: x.n, f: ha, lab: y, side: F(x.n), tour: cnt }, { x: 1, at: x.n, n: d, f: hb, side: `${F(d)} more`, tour: cnt }] : [{ x: 1, at: 0, n: x.n - d, f: ha, lab: y, tour: cnt, side: cnt ? '?' : '' }, { x: 1, at: x.n - d, n: d, gone: true, side: `${F(d)} off` }];
+      g.pad = `${F(d)} more`;
+      return Tw(g, [{ t: [t0] }, { t: [t0].concat(ys(false)) }, { t: tot ? [Object.assign({}, t0, { x: 1, at: x.n + (more ? d : -d), lab: '', side: F(x.n), tour: true })].concat(ys(true).filter(q => !q.gone)) : [t0].concat(ys(true)) }]);
+    }
+    // past 20
+    const B = (rows, o) => () => bmBlks(rows(), Object.assign({ footRoom: true }, o)), pc = bmPieces, pv = top > 999;
+    if (kind === 'join' || kind === 'join-2' || kind === 'total' || (kind === 'start-unknown' && A.parts)) {
+      const rev = kind === 'start-unknown', p = rev ? [A.parts[1], A.parts[0]] : A.parts, lb = A.names || (A.nouns || []).map(n => n.split(' ')[0]), R = k => () => p.map((v, i) => ({ lab: rev ? ['left', 'went'][i] : kind === 'join' ? '' : lb[i] || '', P: pc(v), num: F(v), hide: i >= k, up: 0 })), n = p.length;
+      return [B(R(kind === 'total' ? n : 1), { pv }), B(R(n), { pv, loop: true }), B(R(n), { pv, loop: true, count: 'all', foot: '?' })]; }
+    if (/^take/.test(kind) && kind !== 'take-join' || /^part/.test(kind) || kind.endsWith('unknown')) {
+      const ps = A.parts || [A.known], mk = () => { const P = pc(A.whole); ps.forEach((v, i) => bmTakeP(P, v, i + 1)); return P; }, w = /^take/.test(kind) ? `take away ${ps.map(F).join(', then ')}` : kind === 'part' ? `${F(ps[0])} ${A.adj.replace(/^the /, '')}` : /^part/.test(kind) ? ps.map(F).join(' and ') + ' to one side' : `${F(ps[0])} ${kind === 'start-unknown' ? 'came last' : A.join ? 'at the start' : 'left at the end'}`;
+      const R = up => () => [{ P: mk(), up, num: F(A.whole) }]; return [B(R(0), { pv }), B(R(9), { pv, foot: w }), B(R(9), { pv, foot: /^take/.test(kind) ? 'left: ?' : 'the rest: ?', count: 0 })]; }
+    if (kind === 'join-take') { const { a, b, c } = A, lb = (A.nouns || []).map(n => n.split(' ')[0]);   // the 2 numbers as one amount, so what goes away can come from both
+      const all = () => { const pa = pc(a), pb = pc(b), P = Array.from({ length: Math.max(pa.length, pb.length) }, (_, k) => (pa[k] || []).concat(pb[k] || [])); bmTakeP(P, c, 1); return P; };
+      const two = k => () => [a, b].map((v, i) => ({ lab: lb[i] || '', P: pc(v), num: F(v), hide: i >= k, up: 0 })); return [B(two(A.nouns ? 2 : 1), { pv }), B(() => [{ P: all(), up: 1 }], { pv, foot: `${F(a)} and ${F(b)}, take away ${F(c)}` }), B(() => [{ P: all(), up: 1 }], { pv, foot: 'left: ?', count: 0 })]; }
+    if (kind === 'take-join') { const { a, b, c } = A, P = () => bmTakeP(pc(a), b, 1), R = (up, h) => () => [{ P: P(), up, num: F(a) }, { P: pc(c), num: `+${F(c)}`, hide: h, up: 0 }]; return [B(R(0, true), { pv }), B(R(1, false), { pv, foot: `take away ${F(b)}, then put ${F(c)} more` }), B(R(1, false), { pv, count: 'all', foot: '?' })]; }
+    if (kind === 'compare') { const { big, small: sm } = A, R = () => [big, sm].map(x => ({ lab: x.who, P: pc(x.n), num: F(x.n), up: 0 })); return [B(R, { pv, under: true }), () => bmUp(sm.n, big.n, false), () => bmUp(sm.n, big.n, true)]; }
+    const x = A.x, c = A.c, y = kind === 'less-than' ? c.base : c.who, more = kind !== 'less-than' && c.dir === 'more', tot = kind === 'more-than-total', d = c.n;
+    const X = { lab: x.who, P: pc(x.n), num: F(x.n), up: 0 }, Ys = h => more ? [{ lab: y, P: pc(x.n), num: F(x.n), up: 0, hide: h }, { lab: '', P: pc(d), num: `${F(d)} more`, up: 0, hide: h }] : [{ lab: y, P: bmTakeP(pc(x.n), d, 1), up: 1, num: `${F(d)} off`, hide: h }];
+    const cnt = tot ? 'all' : 1; void cap;
+    if (more && !tot) { const R = () => [X].concat(Ys(false)); return [B(() => [X].concat(Ys(true)), { pv }), B(R, { pv }), () => bmBlks(R().map((r, i) => i ? r : r), { pv, footRoom: true, foot: `${y}: ?`, count: 'y' })]; }
+    return [B(() => [X].concat(Ys(true)), { pv }), B(() => [X].concat(Ys(false)), { pv }), B(() => [X].concat(Ys(false)), { pv, loop: tot, count: cnt, foot: tot ? '?' : `${y}: ?` })];
+  }
+  // ---- See it and Write it: the story, the bar, the number sentences
+  function bmModel(kind, A, first, E) {   // the bars with every number in them; r: which result a piece waits for (1: step 1, 2: the answer)
+    const sum = a => a.reduce((p, v) => p + v, 0), c = [RED, BLUE, '#2E7D32'], sg = (v, o) => Object.assign({ v }, o), R = [], S = [], one = (segs, o) => R.push(Object.assign({ segs }, o || {}));
+    const nm = A.nouns || (A.names ? A.names : null);
+    if (kind === 'join' || kind === 'join-2' || kind === 'total') { const p = A.parts, M = sum(p); one(p.map((v, i) => sg(v, { c: c[i], cap: nm ? nm[i] : i ? 'more' : 'at first' })), { top: { v: M, r: kind === 'join-2' ? 2 : 1 } });
+      if (kind === 'join-2') { R[0].under = { a: 0, b: 1, v: p[0] + p[1], r: 1 }; S.push(['+', [p[0], p[1]], p[0] + p[1]], ['+', [p[0] + p[1], p[2]], M]); } else S.push(['+', p, M]); }
+    else if (/^(take|take-2|part|part-2)$/.test(kind)) { const p = A.parts, W = A.whole, rest = W - sum(p), tk = /^take/.test(kind);
+      one(p.map((v, i) => sg(v, { c: tk ? RED : c[i + 1], cap: tk ? (v === 1 ? 'goes away' : 'go away') : p.length === 1 ? A.adj : (E[1].nouns || [])[i] })).concat(sg(rest, { r: p.length, cap: tk ? 'left' : A.qAdj })), { top: { v: W } });
+      if (p.length === 1) S.push(['−', [W, p[0]], rest]); else if (A.addFirst) { R[0].under = { a: 0, b: 1, v: p[0] + p[1], r: 1 }; S.push(['+', p, p[0] + p[1]], ['−', [W, p[0] + p[1]], rest]); } else { R[0].under = { a: 1, b: 2, v: W - p[0], r: 1 }; S.push(['−', [W, p[0]], W - p[0]], ['−', [W - p[0], p[1]], rest]); } }
+    else if (kind === 'join-take') { const { a, b, c: d } = A; one([sg(a, { c: RED, cap: nm ? nm[0] : 'at first' }), sg(b, { c: BLUE, cap: nm ? nm[1] : 'more' })], { top: { v: a + b, r: 1 }, step: 1 }); one([sg(d, { c: '#2E7D32', cap: d === 1 ? 'goes away' : 'go away' }), sg(a + b - d, { r: 2, cap: 'left' })], { top: { v: a + b, r: 1, s1: true }, step: 2 }); S.push(['+', [a, b], a + b], ['−', [a + b, d], a + b - d]); }
+    else if (kind === 'take-join') { const { a, b, c: d } = A; one([sg(b, { c: BLUE, cap: b === 1 ? 'goes away' : 'go away' }), sg(a - b, { r: 1, cap: 'left' })], { top: { v: a }, step: 1 }); one([sg(a - b, { c: RED, r: 1, s1: true, cap: 'left' }), sg(d, { c: '#2E7D32', cap: 'more' })], { top: { v: a - b + d, r: 2 }, step: 2 }); S.push(['−', [a, b], a - b], ['+', [a - b, d], a - b + d]); }
+    else if (kind === 'compare') { const { big, small } = A, k = x => x === first ? RED : BLUE; one([sg(small.n, { c: k(big), blank: true }), sg(big.n - small.n, { r: 1 })], { name: big.who, top: { v: big.n } }); one([sg(small.n, { c: k(small) })], { name: small.who }); S.push(['−', [big.n, small.n], big.n - small.n]); }
+    else if (kind === 'less-than' || kind.startsWith('more-than')) { const { x, c: q } = A, d = q.n, more = kind !== 'less-than' && q.dir === 'more', tot = kind === 'more-than-total', y = kind === 'less-than' ? q.base : q.who, yv = more ? x.n + d : x.n - d;
+      one([sg(x.n, { c: RED })], { name: x.who, tot: tot ? { v: x.n + yv, r: 2 } : null });
+      if (more) one([sg(x.n, { c: RED }), sg(d, { c: BLUE, cap: 'more' })], { name: y, under: { a: 0, b: 1, v: yv, r: 1 } }); else one([sg(yv, { r: 1 }), sg(d, { ghost: true, cap: 'fewer' })], { name: y });
+      S.push([more ? '+' : '−', [x.n, d], yv]); if (tot) S.push(['+', [x.n, yv], x.n + yv]); }
+    else { const su = kind === 'start-unknown';
+      if (A.parts) { const [g, l] = A.parts; one([sg(g, { c: RED, cap: 'went away' }), sg(l, { c: BLUE, cap: 'left' })], { top: { v: g + l, r: 1 } }); S.push(['+', [g, l], g + l]); }
+      else { const k = A.known, W = A.whole, kn = sg(k, { c: BLUE, cap: su ? 'came' : A.join ? 'at first' : 'left' }), un = sg(W - k, { r: 1, cap: su ? 'at first' : A.join ? 'came' : 'went away' }); one(su ? [un, kn] : A.join ? [kn, un] : [un, kn], { top: { v: W } }); S.push(['−', [W, k], W - k]); } }
+    return { R, S };
+  }
+  const BM_HINT = /^(?:Start at \d|Write (?:it|[\d,]+ [+−].*) in columns|Look for|Add the ones|Take away the ones|Exchange|In each step|Use columns|Add the hundreds|Take \d+ hundreds|Do you know|Start with the ones)/;
+  // a written sum in columns; full: with its digits (and the exchanged ones, small); tour: which columns the step starts with
+  function bmColP(x, y, op, a, r, full, tour) {
+    const cw = 40, z = 34, n = Math.max(...a.concat(r).map(v => String(v).length)), W = (n + 1) * cw, dg = (v, k) => { const q = String(v); return k < q.length ? +q[q.length - 1 - k] : null; }, X = k => x + W - cw / 2 - k * cw, HD = ['O', 'T', 'H', 'Th', 'TTh', 'HTh'], C = ['#C98A00', '#D62828', '#2E7D32', '#6A1B9A', '#1565C0', '#222'];
+    let s = ''; const top = y + 56, small = [], cut = [];
+    if (full && op === '+') { let c = 0; for (let k = 0; k < n; k++) { const t = a.reduce((p, v) => p + (dg(v, k) || 0), c); c = Math.floor(t / 10); if (c && k + 1 < n) small[k + 1] = c; } }
+    if (full && op === '−') { let b = 0; for (let k = 0; k < n; k++) { const d0 = dg(a[0], k), d = (d0 || 0) - b, e = dg(a[1], k) || 0, nb = d < e ? 1 : 0; if (b || nb) { small[k] = d + 10 * nb; cut[k] = d0 != null; } b = nb; } if (!small.some(v => v != null)) small.length = 0; }
+    for (let k = 0; k < n; k++) { s += txt(X(k), y, HD[k], { size: 19, w: 800, fill: C[k] }); if (small[k] != null) s += txt(X(k), y + 25, small[k], { size: 18, w: 800, fill: '#A84300' }); }
+    a.forEach((v, i) => { for (let k = 0; dg(v, k) != null; k++) { s += txt(X(k), top + i * 40, dg(v, k), { size: z, w: 700 }); if (!i && cut[k]) s += `<path d="M${X(k) - 11} ${top + 13}L${X(k) + 11} ${top - 13}" fill="none" stroke="#A84300" stroke-width="3"/>`; } });
+    const yl = top + a.length * 40 - 18; if (op) s += txt(x + cw / 2 - 6, yl - 22, op, { size: z, w: 700 }); s += `<path d="M${x} ${yl}H${x + W}" fill="none" stroke="${INK}" stroke-width="3" stroke-dasharray="1000 0"/>`;
+    if (full) for (let k = 0; dg(r, k) != null; k++) s += txt(X(k), yl + 26, dg(r, k), { size: z, w: 800, fill: BLUE }); else s += `<rect x="${x + cw * .9}" y="${yl + 6}" width="${W - cw * .9}" height="40" rx="7" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>` + bmQ(x + cw * .9 + (W - cw * .9) / 2, yl + 27, '?', 28);
+    for (let i = 0; i < (tour || 0); i++) s += bmTour(i, X(i) - 17, y - 12, 34, yl + 48 - y);
+    return s; }
+  function bmPic(M, story, sign, texts) {   // returns draw(all, k, last)
+    const F = fmt, BH = 62, GAP = 16, R = M.R, S = M.S, W = 680, two = S.length === 2, cols = texts.some(t => BM_HINT.test(t) && /columns|the ones|hundreds/i.test(t) || /^So work out each step/.test(t) && /columns/.test(texts.join(' '))), line = texts.map(t => /^Start at (\d+)\. Count on (\d+)/.exec(t)).find(Boolean);
+    const L = R.some(r => r.name) ? Math.max(...R.map(r => bmTw(r.name || '', 24))) + 22 : 14, tot = R.find(r => r.tot), RW = tot ? bmTw(F(tot.tot.v), 28) + 50 : 14, bw = W - L - RW, mx = Math.max(...R.map(r => r.segs.reduce((p, q) => p + q.v, 0)));
+    // places: every bar on the canvas, with room for its brace on top, its words and its brace under it
+    let y = 6; const wide = R.map(r => { const m = Math.max(...(r.step ? [r.segs.reduce((p, q) => p + q.v, 0)] : [mx])); return bmW(r.segs.map(q => q.v), m); });
+    const share = R[1] && !R[1].step ? wide : null; if (share) { const a = R[0].segs, b = R[1].segs; if (a.length === 1 && b.length === 2) wide[0] = [b[0].ghost || b[1].ghost || a[0].v > b[0].v ? wide[1][0] + wide[1][1] : wide[1][0]]; if (b.length === 1 && a.length === 2) wide[1] = [wide[0][0]]; }
+    const mw = Math.max(...wide.map(w => w.reduce((p, q) => p + q, 0))), P = R.map((r, i) => { const o = { y: 0 }; if (r.top) y += 42; o.y = y; y += BH; const cp = r.segs.some(q => q.cap); if (cp) { o.cap = y + 17; y += 32; } if (r.under) { o.un = y + 4; y += 48; } y += i < R.length - 1 ? GAP : 0; const t = wide[i].reduce((p, q) => p + q, 0), full = r.step ? t : mw; let x = L; o.x = wide[i].map(w => { const z = [x, bw * w / full]; x += z[1]; return z; }); o.end = x; return o; });
+    const yS = y + 14, nS = S.length, HS = S[0][1].length > 2 && !cols ? 100 : cols ? Math.max(nS * 50, 56 + Math.max(...S.map(s => s[1].length)) * 40 + 44) + 8 : nS * 50 + (line ? 118 : 0), H = yS + HS;
+    const brace = (a, b, yy, up) => `<path d="M${a + 2} ${yy + (up ? 10 : -10)}V${yy}H${b - 2}V${yy + (up ? 10 : -10)}" fill="none" stroke="${INK}" stroke-width="2.6" stroke-dasharray="2000 0"/>`;
+    const sent = (i, o, write) => { const [op, a, r] = S[i], sx = cols ? W - 14 : W / 2, y1 = yS + 24 + i * 50, aa = a.map((v, j) => i && v === S[0][2] && !o.r1 && (j === 0 || S[0][2] === v) && !(j === 0 && a[0] === a[1]) ? '☐' : F(v)), res = o.r ? F(r) : '?', big = cols ? 34 : 38;
+      const str = aa.join(` ${op} `) + ' = ' + res, avail = cols ? 330 : W - 20, tw = q => bmTw(aa.map(v => v === '☐' ? 'Step' : v).join('') + res, q) + q * (.2 * (a.length + 1) + a.length + (o.noOp ? (write ? .3 : 1.4) : 0)), z = Math.min(big, big * avail / tw(big)); void str; let x = (cols ? sx - avail / 2 : sx) - tw(z) / 2, s = '';
+      const put = (t, f, w) => { const ww = w || bmTw(t, z) + z * .2; s += t === '±' ? `<rect x="${x + 4}" y="${y1 - z * .62}" width="${ww - 8}" height="${z * 1.24}" rx="7" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(x + ww * .3, y1 + 1, '+', { size: z, w: 800 }) + txt(x + ww * .7, y1 + 1, '−', { size: z, w: 800 }) : t === '□' ? `<rect x="${x + 4}" y="${y1 - z * .55}" width="${ww - 8}" height="${z * 1.1}" rx="5" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` : t === '☐' ? `<rect x="${x + 2}" y="${y1 - z * .58}" width="${ww - 4}" height="${z * 1.16}" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.4"/>` + txt(x + ww / 2, y1 + 1, 'Step 1', { size: z * .56, w: 800, fill: BM_ASK }) : txt(x + ww / 2, y1 + 1, t, { size: +z.toFixed(1), w: 800, fill: f || INK }); x += ww; };
+      if (!o.noOp && !aa.includes('☐')) { const w = tw(z) - bmTw(res, z) - z * .1; s += txt(+(x + w - z * .1).toFixed(1), y1 + 1, `${aa.join(` ${op} `)} =`, { size: +z.toFixed(1), w: 800, anchor: 'end' }); x += w; if (o.tour) s += bmTour(0, x, y1 - z * .6, bmTw(res, z) + z * .3, z * 1.2); return s + txt(+(x + z * .15).toFixed(1), y1 + 1, res, { size: +z.toFixed(1), w: 800, anchor: 'start', fill: o.r ? (i === nS - 1 ? BLUE : INK) : BM_ASK }); }
+      aa.forEach((v, j) => { if (j) put(o.noOp ? (write ? '□' : '±') : op, INK, z * (o.noOp ? (write ? 1.3 : 2.4) : 1)); put(v, INK, v === '☐' ? z * 2.4 : 0); }); put('=', INK, z); put(res, o.r ? (i === nS - 1 ? BLUE : INK) : BM_ASK); if (o.tour) s += bmTour(0, x - bmTw(res, z) - z * .2, y1 - z * .6, bmTw(res, z) + z * .2, z * 1.2); return s; };
+    const storyP = ring => { const ls = bmWrap(story.q, 34), nx = story.n.length, nz = Math.min(56, 560 / Math.max(1, story.n.join('').length) / .62), ws = story.n.map((n, i) => Math.max(bmTw(n, nz) + 44, bmTw(story.c[i] || '', 21) + 14)), tw = ws.reduce((p, q) => p + q + 12, -12), h0 = (H - 150 - ls.length * 38) / 2; let x = (W - tw) / 2, s = '';
+      const cy = Math.max(44, h0 + 40); story.n.forEach((n, i) => { const cx = x + ws[i] / 2, rx = bmTw(n, nz) / 2 + 14, ry = nz * .68; s += txt(cx, cy + 3, n, { size: nz, w: 800 }) + (story.c[i] ? txt(cx, cy + ry + 27, story.c[i], { size: 21, w: 600 }) : '') + (ring ? `<path d="M${cx + rx} ${cy}A${rx} ${ry} 0 1 1 ${cx + rx - .5} ${cy - 3}" fill="none" stroke="${RED}" stroke-width="4"/>` : ''); x += ws[i] + 12; }); void nx;
+      ls.forEach((l, i) => { s += txt(W / 2, cy + 122 + i * 38, l, { size: 30, w: 700, fill: '#0D47A1' }); }); return svg(W, Math.max(H, cy + 140 + ls.length * 38 - 20), s); };
+    const by2 = (/^So (\d+ \+ \d+ = \d+)\. (\d+ \+ \d+ = \d+)\./.exec(String(texts[texts.length - 1]).replace(/\u00a0/g, ' ')) || []).slice(1);
+    return (all, k, last, write) => { all = all.map(t => String(t).replace(/\u00a0/g, ' ')); const past = all.slice(0, k + 1), now = all[k], c = past.join(' '), isD = t => /\bdraw a\b/i.test(t), isS = t => /^(?:Read|Circle)\b/.test(t) && !isD(t);
+      if (isS(now) && !past.some(isD)) return storyP(/\bCircle\b/.test(c));
+      const op = past.filter(t => !isD(t) && !isS(t) && !BM_HINT.test(t) && !/^So /.test(t)).length, fin = last && write, hint = BM_HINT.test(now) ? now : '';
+      const n1 = F(S[0][2]).replace(/[.]/g, '\\.'), r1 = write && (fin || two && new RegExp(`= ${n1}(?![\\d,])`).test(c)), known = r => !r || (r === 1 ? (two ? r1 : fin) : fin), end = last && !write;
+      let s = '', tr = 0; const b2 = !R.some(r => r.step === 2) || fin || end || /Step 2: draw/.test(c);
+      R.forEach((r, i) => { if (r.step === 2 && !b2) return; const p = P[i];
+        if (r.name) s += txt(L - 12, p.y + BH / 2 + 1, r.name, { size: 24, anchor: 'end' });
+        r.segs.forEach((g, j) => { const [x, w] = p.x[j], ok = known(g.r), ask = g.r && !g.s1, box = g.r && !ok, wc = bmWash(g.cap); const lab = g.blank ? '' : g.s1 && !ok ? 'Step 1' : ok ? F(g.v) : g.r === 2 || !two || g.r === 1 ? '?' : '';
+          s += `<rect x="${x.toFixed(1)}" y="${p.y}" width="${w.toFixed(1)}" height="${BH}" fill="${g.ghost ? '#fff' : ask || box ? '#FFF8E1' : wc ? wc[0] : BM_PAINT[g.c] || '#E9EDF2'}" stroke="${g.ghost ? MUTE : ask || box ? GOLD : wc ? wc[1] : g.c || INK}" stroke-width="3"${box || g.ghost ? ' stroke-dasharray="8 6"' : ''}/>`;
+          const z = Math.min(32, (w - 8) / (String(lab).length * .6)); if (lab) s += bmQ((x + w / 2).toFixed(1), p.y + BH / 2 + 1, lab, +z.toFixed(1), ok && g.r && (g.r === nS), g.ghost ? { fill: '#555' } : lab === 'Step 1' ? { fill: BM_ASK } : null);
+          if (g.cap) { const cz = Math.min(21, 21 * (w + 10) / bmTw(g.cap, 21)), sq = cz < 17, e = j === r.segs.length - 1; s += txt((sq ? e ? x + w : x : x + w / 2).toFixed(1), p.cap, g.cap, { size: sq ? 17 : cz.toFixed(1), w: 600, fill: '#333', anchor: sq ? e ? 'end' : 'start' : 'middle' }); }
+          if (hint && !cols && !line) { const pr = r.segs.map(q => q.v), t10 = /make 10/.test(hint), db = /double/.test(hint), mate = pr.findIndex((v, z) => z !== j && (t10 ? v + g.v === 10 : db ? v === g.v : true)); if (mate >= 0) s += bmTour(t10 || db ? 0 : tr++, x + 3, p.y + 3, w - 6, BH - 6); } });
+        const lab = (z, x, yy, o) => { const ok = known(z.r), t = ok ? F(z.v) : z.s1 ? 'Step 1' : '?'; return bmQ(x, yy, t, 28, ok && z.r === nS, t === 'Step 1' ? { fill: BM_ASK } : o); };
+        if (r.top) s += brace(p.x[0][0], p.end, p.y - 14, true) + lab(r.top, (p.x[0][0] + p.end) / 2, p.y - 32);
+        if (r.under && (op >= 1 || !two || fin)) { const a = p.x[r.under.a][0], e = p.x[r.under.b]; s += brace(a, e[0] + e[1], p.un + 8, false) + lab(r.under, (a + e[0] + e[1]) / 2, p.un + 28); } });
+      if (tot) { const xr = Math.max(...P.map(p => p.end)) + 10, ya = P[0].y, yb = P[P.length - 1].y + BH, ok = known(2), t = ok ? F(tot.tot.v) : '?'; s += `<path d="M${xr} ${ya}H${xr + 12}V${yb}H${xr}" fill="none" stroke="${INK}" stroke-width="2.6" stroke-dasharray="2000 0"/>` + bmQ(xr + 20, (ya + yb) / 2, t, 28, ok, { anchor: 'start' }); }
+      const hid = i => sign && !fin && (!write || /Find it from/.test(c) && !new RegExp(`${F(S[i][1][0])} [+−] ${F(S[i][1][1])}`).test(c)), n = fin || end ? nS : Math.min(op, nS);
+      for (let i = 0; i < n; i++) s += sent(i, { r: known(i + 1) && (i + 1 < nS || fin), r1, noOp: hid(i), tour: end && !hint && i === n - 1 }, write);
+      if (by2.length && fin) s += txt(W / 2, yS + 76, by2.join(',  '), { size: 30, w: 700 });
+      const hs = past.some(t => BM_HINT.test(t));
+      if (cols && (hint || fin && hs)) { const i = two ? 0 : nS - 1, [o, a, r] = S[i]; const h1 = /hundreds?(?: \+|:)|from \d+ hundreds/.test(hint) && !/ones/.test(hint), t = /Then|tens\b/.test(hint) && !/for 10 ones\.?$/.test(hint) ? 2 : h1 ? 0 : 1; s += bmColP(20, yS + 14, hid(i) ? '' : o, a, r, fin, hint ? t : 0) + (h1 ? bmTour(0, 20 + (String(r).length) * 40 - (String(a[0]).length - 1) * 40 - 0, yS + 2, 38, 150) : ''); }
+      if (line && (hint || fin && hs)) { const a = +line[1], d = +line[2], y1 = yS + nS * 50 + 62, lo = Math.max(0, a - 1), hi = a + d + 1, dx = Math.min(70, (W - 60) / (hi - lo)), X = v => W / 2 + (v - (lo + hi) / 2) * dx; s += defs + `<path d="M${X(lo) - 16} ${y1}H${X(hi) + 16}" fill="none" stroke="${INK}" stroke-width="3" stroke-dasharray="2000 0"/>`;
+        for (let v = lo; v <= hi; v++) { const e = v === a + d, z = v === a; s += `<rect x="${X(v) - 1.4}" y="${y1 - 8}" width="2.8" height="16" fill="${INK}"/>` + (e ? `<rect x="${X(v) - 19}" y="${y1 + 12}" width="38" height="36" rx="6" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.6"/>` : z ? `<circle cx="${X(v)}" cy="${y1 + 30}" r="19" fill="${BM_PAINT[RED]}" stroke="${RED}" stroke-width="3"/>` : '') + bmQ(X(v), y1 + 31, e && !fin ? '?' : v, 25, e && fin); }
+        for (let v = a; v < a + d; v++) s += `<path d="M${X(v)} ${y1 - 11}Q${(X(v) + X(v + 1)) / 2} ${y1 - 58} ${X(v + 1) - 1} ${y1 - 13}" fill="none" stroke="${GOLD}" stroke-width="3.6" marker-end="url(#cpaAh)"/>` + txt((X(v) + X(v + 1)) / 2, y1 - 50, v - a + 1, { size: 19, w: 800, fill: BM_ASK }); }
+      return svg(W, H, s); };
+  }
   T.push({ id: 'bar-model-word-problem', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -14725,7 +14953,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       }
     }
     if (!see.length) return null;
-    if (quick) return { type: 'bar-model-word-problem', kind, make: [], see: [see[0]] };
+    // the numbers of the story, each with its word, and the question: the picture of the Read and Circle steps
+    const own2 = new Set(ev.map(e => e.who).filter(Boolean)).size > 1 || ev.some(e => e.t === 'cmp'), caps = ev.flatMap(e => e.t === 'parts' || e.t === 'sit' ? e.ns.map((_, i) => e.nouns[i] || '') : e.n == null ? [] : [e.t === 'own' ? (own2 ? e.who : e.noun) : e.t === 'start' ? e.noun : e.t === 'join' ? 'more' : e.t === 'leave' ? (e.n === 1 ? 'goes away' : 'go away') : e.t === 'cmp' ? e.dir : e.t === 'now' ? (/left/.test(story) ? 'left' : 'now') : e.adj || '']);
+    A.addFirst = pairs.length > 1 && pairs[0][0] === '+';
+    const BP = (texts) => bmPic(bmModel(kind, A, first, E), { n: vals.map(F), c: caps, q: Qraw.charAt(0).toUpperCase() + Qraw.slice(1) }, sign, texts), drawn = r => {
+      const S = r.see.map(x => x.text), d = BP(S); if (r.make.length) { const P = bmMakeP(kind, A, first, E, top); r.make.forEach((x, i) => { x.pic = P[i]; }); }
+      r.see.forEach((x, i) => { x.pic = () => d(S, i, i === S.length - 1, false); });
+      return cuMark(r, (said, now, o) => /Line up the digits/.test(o.all.join(' ')) ? '' : BP(o.all)(o.all, o.k, o.last, true)); };
+    if (quick) return drawn({ type: 'bar-model-word-problem', kind, make: [], see: [see[0]] });
     const qNow = new RegExp(`^how many (?:[a-z]+ )?does (${NM}) have now$`).exec(Q);
     if (qNow && /^So write how many (?:are left|there are now)\.$/.test(last)) last = `So write how many ${qNow[1]} has now.`;
     // the child picks the sign: no step says + or −; the model says which
@@ -14746,7 +14981,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const read = { text: g1 ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' };
     const circ = { text: `Circle ${cmdList(vals.map(F))}.` };
     see = [read, circ, ...see, { text: last }];
-    return { type: 'bar-model-word-problem', kind, make, see };
+    return drawn({ type: 'bar-model-word-problem', kind, make, see });
   } });
 
   /* ---------------------------------------------------------------- missing-angles: calculate a missing angle (G4-G5)
