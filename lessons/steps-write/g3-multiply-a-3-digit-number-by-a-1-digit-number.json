@@ -482,6 +482,15 @@
    "198 × 3 = 594."
   ],
   "answer": "Estimate: 200 × 3 = 600. 198 × 3 = 594.",
-  "keep": [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "jumps": [[198, 200, ""]], "ring": [200]}, [{"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "600"}]}, {"k": "gk", "p": [["eq", "200 × 3 = 600", 36]]}], {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "gk", "p": [["eq", "300 + 270 + 24 = {b:594}", 30], ["eq", "594 is near 600", 30]]}]]
+  "keep": [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "jumps": [[198, 200, ""]], "ring": [200]}, [{"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "600"}]}, {"k": "gk", "p": [["eq", "200 × 3 = 600", 36]]}], {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "gk", "p": [["eq", "300 + 270 + 24 = {b:594}", 30], ["eq", "594 is near 600", 30]]}]],
+  "pic": {"fp": "t8jz27", "make": [
+    ["198 is near 200. Make 3 rows of 200. What is the estimate?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}]}, {"k": "eq", "rows": ["200 × 3 = ?"]}]],
+    ["Now make 198: 1 hundred, 9 tens, 8 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 8}]}],
+    ["Make 3 rows of 198. Count each column. How many in all?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 8}, {"H": 1, "T": 9, "O": 8}, {"H": 1, "T": 9, "O": 8}]}, {"k": "eq", "rows": ["198 × 3 = ?"]}]]], "see": [
+    ["Find 198 on the line. Which hundred is it near?", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]]}],
+    ["198 is near 200. Draw 3 parts of 200. What is the estimate?", [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "ring": [200]}, {"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "?"}]}]],
+    ["Now split 198 into 100, 90 and 8. 100 × 3 = ?", {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["?", "", ""]]}],
+    ["100 × 3 = 300. Now 90 × 3 = ? and 8 × 3 = ?", {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "?", "?"]]}],
+    ["So add the 3 parts. Write the estimate and the answer.", [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "eq", "rows": ["300 + 270 + 24 = ?"]}]]]}
  }
 }

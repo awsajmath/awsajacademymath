@@ -62,6 +62,7 @@
   "answer": "12 is the smaller number."
  },
  "exit-1": {
+  "fill": ["2", "4"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the rings: 2.",
@@ -76,7 +77,15 @@
    "2 equal groups of 4."
   ],
   "answer": "There are 2 equal groups of 4.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "5hsr15", "first": true, "make": [
+    ["Put out 1 plate for each ring in the picture.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["grp", 1, 0, {}], ["grp", 1, 0, {}]]]}]],
+    ["Put 1 counter for each ball. How many on this plate?", [{"k": "own", "marks": [["path", "M44,9 H220 A32,32 0 0 1 220,73 H44 A32,32 0 0 1 44,9 Z", "b"]], "h": 190}, {"k": "gk", "p": [["row", ["grp", 1, 4, {}], ["grp", 1, 0, {}]]]}]],
+    ["Do the same for the next plate. Are the plates equal?", [{"k": "own", "marks": [["path", "M44,77 H220 A32,32 0 0 1 220,141 H44 A32,32 0 0 1 44,77 Z", "b"]], "h": 190}, {"k": "gk", "p": [["row", ["grp", 1, 4, {}], ["grp", 1, 4, {}]]]}]]], "see": [
+    ["Each ring is 1 group. How many groups?", {"k": "own", "marks": [["path", "M44,9 H220 A32,32 0 0 1 220,73 H44 A32,32 0 0 1 44,9 Z", "b"], ["path", "M44,77 H220 A32,32 0 0 1 220,141 H44 A32,32 0 0 1 44,77 Z", "b"], ["t", -14, 41, "1", "b", 30], ["t", -14, 109, "?", "b", 30]], "crop": [-34, 0, 300, 150]}],
+    ["Count the balls in 1 group. How many?", {"k": "own", "marks": [["path", "M44,9 H220 A32,32 0 0 1 220,73 H44 A32,32 0 0 1 44,9 Z", "b"], ["t", 45, 41, "1", "k", 28], ["t", 103, 41, "2", "k", 28], ["t", 161, 41, "3", "k", 28], ["t", 219, 41, "?", "k", 28]], "crop": [-34, 0, 300, 150]}],
+    ["Count the next group. Is it the same number?", {"k": "own", "marks": [["path", "M44,77 H220 A32,32 0 0 1 220,141 H44 A32,32 0 0 1 44,77 Z", "b"], ["t", 45, 41, "1", "k", 28], ["t", 103, 41, "2", "k", 28], ["t", 161, 41, "3", "k", 28], ["t", 219, 41, "4", "k", 28], ["t", 45, 109, "1", "k", 28], ["t", 103, 109, "2", "k", 28], ["t", 161, 109, "3", "k", 28], ["t", 219, 109, "?", "k", 28]], "crop": [-34, 0, 300, 150]}],
+    ["So write how many groups, and how many in each group.", [{"k": "own", "crop": [-34, 0, 300, 150], "h": 230}, {"k": "eq", "rows": ["? equal groups of ?"], "size": 34}]]]}
  },
  "wedo-0": {
   "goal": "We find: how many equal groups, and how many in each.",
@@ -573,6 +582,16 @@
    "The groups are not equal."
   ],
   "answer": "No",
-  "keep": [{"k": "own", "marks": [["t", 87, 190, "?", "b", 30], ["t", 267, 190, "?", "b", 30], ["t", 447, 190, "?", "b", 30]], "crop": [0, 0, 534, 210]}, {"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30], ["ring", 182, 2, 170, 170]], "crop": [0, 0, 534, 210]}, [{"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30]], "crop": [0, 0, 534, 210], "h": 180}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]]]}]]
+  "keep": [{"k": "own", "marks": [["t", 87, 190, "?", "b", 30], ["t", 267, 190, "?", "b", 30], ["t", 447, 190, "?", "b", 30]], "crop": [0, 0, 534, 210]}, {"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30], ["ring", 182, 2, 170, 170]], "crop": [0, 0, 534, 210]}, [{"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30]], "crop": [0, 0, 534, 210], "h": 180}, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]]]}]],
+  "pic": {"fp": "1abwtpa", "make": [
+    ["Put out 3 plates. Put counters on them like this.", {"k": "own"}],
+    ["Line up the counters from plate 1.", {"k": "gk", "p": [["col", ["row", ["t", "Plate 1", "k", 24], ["cu", [[5, "r"]], {"per": 11}]]]]}],
+    ["Line up plate 2 and plate 3. Start at the same place.", {"k": "gk", "p": [["col", ["row", ["t", "Plate 1", "k", 24], ["cu", [[5, "r"]], {"per": 11}]], ["row", ["t", "Plate 2", "k", 24], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "Plate 3", "k", 24], ["cu", [[5, "r"]], {"per": 11}]]]]}],
+    ["Match the rows. Are they all the same?", [{"k": "gk", "p": [["col", ["row", ["t", "Plate 1", "k", 24], ["cu", [[5, "r"]], {"per": 11}]], ["row", ["t", "Plate 2", "k", 24], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "Plate 3", "k", 24], ["cu", [[5, "r"]], {"per": 11}]]]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]], "see": [
+    ["Look at plate 1. How many counters?", {"k": "own", "marks": [["path", "M6,87 a81,81 0 1,0 162,0 a81,81 0 1,0 -162,0", "b"], ["t", 87, 190, "?", "b", 30]], "crop": [0, 0, 534, 210]}],
+    ["Plate 1 has 5. How many are on plate 2?", {"k": "own", "marks": [["path", "M186,87 a81,81 0 1,0 162,0 a81,81 0 1,0 -162,0", "b"], ["t", 87, 190, "5", "b", 30], ["t", 267, 190, "?", "b", 30]], "crop": [0, 0, 534, 210]}],
+    ["Plate 2 has 4. How many are on plate 3?", {"k": "own", "marks": [["path", "M366,87 a81,81 0 1,0 162,0 a81,81 0 1,0 -162,0", "b"], ["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "?", "b", 30]], "crop": [0, 0, 534, 210]}],
+    ["Equal groups all have the same number. Look at the 3 numbers.", {"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30]], "crop": [0, 0, 534, 210]}],
+    ["So are the groups equal? Circle Yes or No.", [{"k": "own", "marks": [["t", 87, 190, "5", "b", 30], ["t", 267, 190, "4", "b", 30], ["t", 447, 190, "5", "b", 30]], "crop": [0, 0, 534, 210], "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]]}
  }
 }

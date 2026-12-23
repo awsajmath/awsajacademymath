@@ -432,6 +432,15 @@
    "The longest row is the most."
   ],
   "answer": "rice",
-  "keep": [{"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 232, 4, 214, 50]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 134, 190, 312, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, [{"k": "own", "h": 290, "crop": [0, 0, 530, 329], "marks": [["ring", 4, 190, 126, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "gk", "p": [["opt", ["fish", ["rice", "now"], "salad"], {"per": 3}]]}]]
+  "keep": [{"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 232, 4, 214, 50]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "own", "crop": [0, 0, 530, 329], "marks": [["ring", 134, 190, 312, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, [{"k": "own", "h": 290, "crop": [0, 0, 530, 329], "marks": [["ring", 4, 190, 126, 56], ["t", 490, 158, "3", "k", 30], ["t", 490, 218, "6", "k", 30], ["t", 490, 278, "2", "k", 30]]}, {"k": "gk", "p": [["opt", ["fish", ["rice", "now"], "salad"], {"per": 3}]]}]],
+  "pic": {"fp": "1q5s48y", "make": [
+    ["Fish: put 1 counter for each triangle.", {"k": "gk", "p": [["col", ["cu", [[3, "b"]], {"lab": "fish", "per": 11}]]]}],
+    ["Rice: put 1 counter for each triangle, in a new row.", {"k": "gk", "p": [["col", ["cu", [[3, "b"]], {"lab": "fish", "per": 11}], ["cu", [[6, "r"]], {"lab": "rice", "per": 11}]]]}],
+    ["Salad: make 1 more row. Which row is the longest?", {"k": "gk", "p": [["col", ["cu", [[3, "b"]], {"lab": "fish", "per": 11}], ["cu", [[6, "r"]], {"lab": "rice", "per": 11}], ["cu", [[2, "g"]], {"lab": "salad", "per": 11}]]]}]], "see": [
+    ["Which lunch did the most teachers have?", {"k": "own", "crop": [0, 0, 530, 329]}],
+    ["Look at the key. 1 triangle is 1 teacher.", {"k": "own", "marks": [["ring", 168, 5, 282, 52]], "crop": [0, 0, 530, 329]}],
+    ["Count the triangles in the fish row. How many teachers?", {"k": "own", "marks": [["ring", 134, 130, 312, 56], ["t", 490, 158, "?", "k", 28]], "crop": [0, 0, 530, 329]}],
+    ["Fish is 3. Count the rice row and the salad row.", {"k": "own", "marks": [["ring", 134, 190, 312, 56], ["ring", 134, 250, 312, 56], ["t", 490, 158, "3", "k", 28], ["t", 490, 218, "?", "k", 28], ["t", 490, 278, "?", "k", 28]], "crop": [0, 0, 530, 329]}],
+    ["So find the greatest number. Circle that lunch.", [{"k": "own", "marks": [["t", 490, 158, "3", "k", 28], ["t", 490, 218, "6", "k", 28], ["t", 490, 278, "2", "k", 28]], "crop": [0, 0, 530, 329], "h": 300}, {"k": "gk", "p": [["opt", ["fish", "salad", "rice"], {"per": 3}]]}]]]}
  }
 }

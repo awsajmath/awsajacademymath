@@ -701,6 +701,15 @@
    "42 hundreds is 4,200."
   ],
   "answer": "70 × 60 = 4,200.",
-  "keep": [[{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6", "side": "7"}, {"k": "eq", "rows": ["7 × 6 = 42"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["70 × 60 = ?"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["7 tens × 6 tens = 42 hundreds"], "size": 30}], [{"k": "pv", "cols": "Th H T O", "rows": ["4200"]}, {"k": "eq", "rows": ["70 × 60 = 4,200"]}]]
+  "keep": [[{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6", "side": "7"}, {"k": "eq", "rows": ["7 × 6 = 42"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["70 × 60 = ?"]}], [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["7 tens × 6 tens = 42 hundreds"], "size": 30}], [{"k": "pv", "cols": "Th H T O", "rows": ["4200"]}, {"k": "eq", "rows": ["70 × 60 = 4,200"]}]],
+  "pic": {"fp": "18cdt5b", "make": [
+    ["Take a square: 1 ten by 1 ten. How many small squares are in it?", {"k": "sq100", "n": 100, "names": ["10 × 10 = ?"]}],
+    ["10 × 10 = 100. Put 6 hundred squares in a row. The row is 60 long.", {"k": "area", "w": [10, 10, 10, 10, 10, 10], "h": [10], "wl": ["10", "10", "10", "10", "10", "10"], "hl": ["10"], "cells": [["100", "100", "100", "100", "100", "100"]]}],
+    ["Make 7 rows. Now it is 70 by 60. How many hundreds are there?", [{"k": "area", "w": [10, 10, 10, 10, 10, 10], "h": [10, 10, 10, 10, 10, 10, 10], "wl": ["10", "10", "10", "10", "10", "10"], "hl": ["10", "10", "10", "10", "10", "10", "10"], "cells": [["100", "100", "100", "100", "100", "100"], ["100", "100", "100", "100", "100", "100"], ["100", "100", "100", "100", "100", "100"], ["100", "100", "100", "100", "100", "100"], ["100", "100", "100", "100", "100", "100"], ["100", "100", "100", "100", "100", "100"], ["100", "100", "100", "100", "100", "100"]]}, {"k": "eq", "rows": ["7 rows of 6 hundreds = ? hundreds"], "size": 28}]]], "see": [
+    ["70 is 7 tens. 60 is 6 tens. Draw a box for each ten.", {"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}],
+    ["Count the squares with a fact. What is 7 × 6?", [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6", "side": "7"}, {"k": "eq", "rows": ["7 × 6 = ?"]}]],
+    ["42 squares. 1 square is 1 ten × 1 ten. How many is that?", [{"k": "arr", "r": 7, "c": 6, "as": "sq", "on": 1, "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["1 ten × 1 ten = ?"]}]],
+    ["1 ten × 1 ten = 1 hundred. Each square is 1 hundred.", [{"k": "arr", "r": 7, "c": 6, "as": "sq", "top": "6 tens", "side": "7 tens"}, {"k": "eq", "rows": ["7 tens × 6 tens = ? hundreds"], "size": 30}]],
+    ["So write the hundreds. Then write the number for 70 × 60.", [{"k": "pv", "cols": "Th H T O", "rows": ["????"]}, {"k": "eq", "rows": ["42 squares of 100 = ?", "70 × 60 = ?"], "size": 30}]]]}
  }
 }

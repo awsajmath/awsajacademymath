@@ -760,7 +760,17 @@
    "59 hundredths."
   ],
   "answer": "5/10 + 9/100 = 59/100",
-  "keep": [[{"k": "sq100", "n": 50, "h": 210}, {"k": "eq", "rows": ["5/10"]}], [{"k": "sq100", "n": 50, "h": 210}, {"k": "eq", "rows": ["5/10 = 50/100"]}], [{"k": "sq100", "n": 50, "n2": 9, "h": 210}, {"k": "eq", "rows": ["50/100 + 9/100 = ?/100"]}], [{"k": "sq100", "n": 50, "n2": 9, "h": 210}, {"k": "eq", "rows": ["5/10 + 9/100 = 59/100"]}]]
+  "keep": [[{"k": "sq100", "n": 50, "h": 210}, {"k": "eq", "rows": ["5/10"]}], [{"k": "sq100", "n": 50, "h": 210}, {"k": "eq", "rows": ["5/10 = 50/100"]}], [{"k": "sq100", "n": 50, "n2": 9, "h": 210}, {"k": "eq", "rows": ["50/100 + 9/100 = ?/100"]}], [{"k": "sq100", "n": 50, "n2": 9, "h": 210}, {"k": "eq", "rows": ["5/10 + 9/100 = 59/100"]}]],
+  "pic": {"fp": "f1bjtl", "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 5 rods for 5/10. Count the small cubes on them by tens.", [{"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "5 tenths = ? hundredths"}]]}]],
+    ["5 tenths are 50 hundredths. Now add 9 small cubes for 9/100.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50 hundredths"}], ["b10", 0, 0, 9, {"lab": "9 hundredths"}], {"gap": 60}]]}],
+    ["Both parts are hundredths now. How many hundredths in all?", [{"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50 hundredths"}], ["b10", 0, 0, 9, {"lab": "9 hundredths"}], {"gap": 60}]]}, {"k": "eq", "rows": ["50 + 9 = ?"]}]]], "see": [
+    ["Look at the 2 fractions. One has tenths. One has hundredths.", {"k": "own", "marks": [["ring", 4, 4, 66, 100], ["ring", 114, 4, 90, 100]]}],
+    ["The square is 1 whole. Shade 5 columns for 5/10.", [{"k": "own", "marks": [["ring", 4, 4, 66, 100]], "h": 110}, {"k": "sq100", "n": 50, "names": ["5/10"]}]],
+    ["Each column has 10 small squares. How many squares are shaded?", [{"k": "own", "marks": [["ring", 252, 2, 82, 104]], "h": 110}, {"k": "sq100", "n": 50, "names": ["5/10 = ?/100"]}]],
+    ["5/10 = 50/100. Shade 9 more squares for 9/100.", [{"k": "own", "marks": [["ring", 114, 4, 90, 100]], "h": 110}, {"k": "sq100", "n": 50, "n2": 9, "names": ["50/100 and 9/100"]}]],
+    ["So count all the shaded squares. Write the 2 missing numbers.", [{"k": "own", "marks": [["t", 293, 30, "?", "r", 34], ["t", 561, 30, "?", "r", 34]], "h": 110}, {"k": "sq100", "n": 50, "n2": 9, "names": ["?/100"]}]]]}
  },
  "exit-1": {
   "goal": "We find: 2/100 + 6/10.",
@@ -777,6 +787,16 @@
    "62 hundredths."
   ],
   "answer": "2/100 + 6/10 = 62/100",
-  "keep": [[{"k": "sq100", "n": 60, "h": 210}, {"k": "eq", "rows": ["6/10"]}], [{"k": "sq100", "n": 60, "h": 210}, {"k": "eq", "rows": ["6/10 = 60/100"]}], [{"k": "sq100", "n": 60, "n2": 2, "h": 210}, {"k": "eq", "rows": ["2/100 + 60/100 = ?/100"]}], [{"k": "sq100", "n": 60, "n2": 2, "h": 210}, {"k": "eq", "rows": ["2/100 + 6/10 = 62/100"]}]]
+  "keep": [[{"k": "sq100", "n": 60, "h": 210}, {"k": "eq", "rows": ["6/10"]}], [{"k": "sq100", "n": 60, "h": 210}, {"k": "eq", "rows": ["6/10 = 60/100"]}], [{"k": "sq100", "n": 60, "n2": 2, "h": 210}, {"k": "eq", "rows": ["2/100 + 60/100 = ?/100"]}], [{"k": "sq100", "n": 60, "n2": 2, "h": 210}, {"k": "eq", "rows": ["2/100 + 6/10 = 62/100"]}]],
+  "pic": {"fp": "lziv9q", "make": [
+    ["The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.", {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 whole"}], ["b10", 0, 1, 0, {"lab": "1 tenth"}], ["b10", 0, 0, 1, {"lab": "1 hundredth"}]]]}],
+    ["Take 6 rods for 6/10. Count the small cubes on them by tens.", [{"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tenths = ? hundredths"}]]}]],
+    ["6 tenths are 60 hundredths. Now add 2 small cubes for 2/100.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60 hundredths"}], ["b10", 0, 0, 2, {"lab": "2 hundredths"}], {"gap": 60}]]}],
+    ["Both parts are hundredths now. How many hundredths in all?", [{"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60 hundredths"}], ["b10", 0, 0, 2, {"lab": "2 hundredths"}], {"gap": 60}]]}, {"k": "eq", "rows": ["2 + 60 = ?"]}]]], "see": [
+    ["Look at the 2 fractions. One has tenths. One has hundredths.", {"k": "own", "marks": [["ring", 138, 4, 66, 100], ["ring", 4, 4, 90, 100]]}],
+    ["The square is 1 whole. Shade 6 columns for 6/10.", [{"k": "own", "marks": [["ring", 138, 4, 66, 100]], "h": 110}, {"k": "sq100", "n": 60, "names": ["6/10"]}]],
+    ["Each column has 10 small squares. How many squares are shaded?", [{"k": "own", "marks": [["ring", 386, 2, 82, 104]], "h": 110}, {"k": "sq100", "n": 60, "names": ["6/10 = ?/100"]}]],
+    ["6/10 = 60/100. Shade 2 more squares for 2/100.", [{"k": "own", "marks": [["ring", 4, 4, 90, 100]], "h": 110}, {"k": "sq100", "n": 60, "n2": 2, "names": ["60/100 and 2/100"]}]],
+    ["So count all the shaded squares. Write the 2 missing numbers.", [{"k": "own", "marks": [["t", 427, 30, "?", "r", 34], ["t", 561, 30, "?", "r", 34]], "h": 110}, {"k": "sq100", "n": 60, "n2": 2, "names": ["?/100"]}]]]}
  }
 }

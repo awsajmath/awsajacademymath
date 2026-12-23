@@ -118,6 +118,26 @@
 /* M13 (Tim, 10 Dec, option B): a sequence with a missing number keeps its answer box in the missing place, on one line
    with the numbers (paper.js seqSplit, seqFact): the run of numbers and boxes never wraps */
 .pp-seq{display:inline-block;white-space:nowrap}.pp-seq .pp-box{margin:0 4px}
+/* an assessment question with help on: Make it, See it, Write it, Know it in the bar, each on one line */
+.paperplayer .bar .cpa-chip{white-space:nowrap}
+.paperplayer .bar:has(.cpa-chips)>span,.paperplayer .bar:has(.cpa-chips)>small{white-space:nowrap}
+.paperplayer .bar:has(.cpa-chips)>small{overflow:hidden;text-overflow:ellipsis;min-width:0}
+/* Show me on an assessment question (Tim, 23 Dec): until it is pressed the slide is the clean test */
+.pp-wait .cpa-chips,.pp-wait .cpa-pill,.pp-wait .ps-btn,.pp-wait .psb,.pp-wait .pm{display:none!important}
+html:has(section.pp-wait.on) #guide .g3stepsec{display:none}   /* the Guide's Steps box waits too */
+.pp-shown>.bar small{display:none}
+.pp-show{display:inline-flex;align-items:center;gap:9px;margin:0 18px;padding:7px 22px 7px 16px;border:4px solid #0D47A1;border-radius:999px;background:#fff;color:#0D47A1;font:800 28px/1.1 Archivo,Lexend,sans-serif;box-shadow:3px 3px 0 #0D47A1;cursor:pointer;white-space:nowrap}
+.pp-show:hover{background:#E8F0FB}.pp-show:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #0D47A1}.pp-show:focus-visible{outline:5px solid #F6C96A;outline-offset:3px}
+/* the answer boxes inside the Steps: a lesson page carries this style itself, an assessment did not */
+:is(.ps-layer,.ps-pop){--js:1.25em}
+:is(.ps-layer,.ps-pop) .jbox{display:inline-flex;vertical-align:middle;border:4px solid #111;border-radius:8px;background:#fff;margin:.14em .12em;white-space:nowrap;line-height:1}
+:is(.ps-layer,.ps-pop) .jbox>.jd{display:inline-block;width:var(--js);height:var(--js);position:relative}
+:is(.ps-layer,.ps-pop) .jbox>.jd+.jd,:is(.ps-layer,.ps-pop) .jbox>.js+.jd,:is(.ps-layer,.ps-pop) .jbox>.jp+.jd{border-left:3px dashed #888}
+:is(.ps-layer,.ps-pop) .jbox>.js,:is(.ps-layer,.ps-pop) .jbox>.jp{display:inline-block;width:0;position:relative;z-index:1}
+:is(.ps-layer,.ps-pop) .jbox>.js::after{content:attr(data-c);position:absolute;left:calc(var(--js) * -.13);bottom:calc(var(--js) * .12);font:900 calc(var(--js) * .8)/1 Andika,sans-serif;color:#111}
+:is(.ps-layer,.ps-pop) .jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .42);height:calc(var(--js) * .42);left:calc(var(--js) * -.21);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;box-sizing:border-box}
+:is(.ps-layer,.ps-pop) .jbox .kd{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#c62828;font-weight:700}
+:is(.ps-layer,.ps-pop) .jbox .kd.ans{visibility:hidden}
 
 /* homework inside the lesson (player/homework.js; Tim, 23 Dec: "the same style as the rest of the lesson"): no box around the
    question, its number at the slide's top left and its words in the middle, as on the lesson's own slides */

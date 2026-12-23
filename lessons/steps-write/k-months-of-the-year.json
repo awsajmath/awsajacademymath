@@ -528,6 +528,15 @@
    "June comes after May."
   ],
   "answer": "June",
-  "keep": [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["trk", ["April", "May", "?"], {"now": 2}], ["opt", [["June", ""], ["March", ""]]]]}, {"k": "gk", "p": [["trk", ["April", "May", "June"], {"now": 2}], ["opt", [["June", "now"], ["March", "dim"]]]]}]
+  "keep": [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["trk", ["April", "May", "?"], {"now": 2}], ["opt", [["June", ""], ["March", ""]]]]}, {"k": "gk", "p": [["trk", ["April", "May", "June"], {"now": 2}], ["opt", [["June", "now"], ["March", "dim"]]]]}],
+  "pic": {"fp": "3hak0h", "make": [
+    ["Put the month cards in order. Turn over 1 card.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4}]]}],
+    ["Say the months from January. Stop at May.", {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4, "now": 4}]]}],
+    ["Which card goes next, March or June? Try each one.", [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4, "now": 5}]]}, {"k": "cards", "items": ["March", "June"]}]]], "see": [
+    ["Point to April. Point to May. What comes after May?", {"k": "own", "marks": [["ring", 370, 2, 174, 70]], "crop": [-4, -2, 554, 80]}],
+    ["Try March. Say: April, May, March. Is this the order?", {"k": "own", "marks": [["fill", 376, 8, 162, 58, "w"], ["fill", 376, 8, 162, 58, "w"], ["t", 457, 37, "March", "b", 32]], "crop": [-4, -2, 554, 80]}],
+    ["Try June. Say: April, May, June. Is this the order?", {"k": "own", "marks": [["fill", 376, 8, 162, 58, "w"], ["fill", 376, 8, 162, 58, "w"], ["t", 457, 37, "June", "b", 32]], "crop": [-4, -2, 554, 80]}],
+    ["Check. Say the months in order. Go past May.", [{"k": "own", "crop": [-4, -2, 554, 80]}, {"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May", "?", "July", "August", "September", "October", "November", "December"], {"per": 4, "now": 5}]]}]],
+    ["So circle the month after May.", [{"k": "own", "crop": [-4, -2, 554, 80]}, {"k": "gk", "p": [["opt", ["March", "June"]]]}]]]}
  }
 }

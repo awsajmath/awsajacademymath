@@ -25,6 +25,13 @@
   M.types.forEach(t => t.finish.concat(t.own).forEach(p => { p.n = ++n; p.id = 'mastery-' + n; }));
   M.exit.forEach((p, i) => { p.n = i + 1; p.id = 'mastery-' + (++n); });
 
+  // the sum of a problem, for a tool that cannot read its words (player/tk/tk.js partsOf): { t: '2/5 × 3 =', a: '1 1/5', fin: a story's last line }
+  // the short answer the Steps write (Show answer has the whole line): only the sign for "1/3 ___ 8/9", only Yes or No for "Is Ali right?"
+  A.sign = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id), m = p && (/^Write <, > or =\. | says /.test(p.text)) && (/ ___ /.test(p.text) ? / ([<>=]) /.exec(p.atext) : /^(Yes|No)\. /.exec(p.atext)); return m ? m[1] : ''; };
+  // a problem's own picture for the Steps, [before, after] (percents)
+  A.fig = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.fig || null; };
+  A.sum = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.sum ? { t: p.sum[0], a: p.sum[1], fin: p.sum[2] } : null; };
+
   /* ---------------------------------------------------------------- the paper */
   const bar = (t, s, x) => `<div class="ms-bar${x ? ' x' : ''}">${t}<span>${s}</span></div>`;
   const NAME = '<div class="ms-nd"><div>Name: <span style="width:74mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>';

@@ -651,7 +651,17 @@
    "6 − 4 = 2."
   ],
   "answer": "2 cm",
-  "keep": [{"k": "own", "marks": [["ring", 212, 316, 100, 46]]}, {"k": "own", "marks": [["ring", 212, 316, 100, 46], ["ring", 162, 6, 100, 46]]}, {"k": "own", "marks": [["fill", 340, 102, 60, 44, "w"], ["t", 366, 128, "2 cm", "b", 36]]}]
+  "keep": [{"k": "own", "marks": [["ring", 212, 316, 100, 46]]}, {"k": "own", "marks": [["ring", 212, 316, 100, 46], ["ring", 162, 6, 100, 46]]}, {"k": "own", "marks": [["fill", 340, 102, 60, 44, "w"], ["t", 366, 128, "2 cm", "b", 36]]}],
+  "pic": {"fp": "czck2v", "make": [
+    ["Cut a paper strip 6 cm long. Put it on the bottom side.", {"k": "own", "marks": [["fill", 112, 282, 300, 26, "p"], ["path", "M112 282h300v26h-300Z", "n"], ["t", 262.0, 295, "6 cm", "k", 20]]}],
+    ["Cut a strip 4 cm long. Put it on the top side.", {"k": "own", "marks": [["fill", 112, 282, 300, 26, "p"], ["path", "M112 282h300v26h-300Z", "n"], ["t", 262.0, 295, "6 cm", "k", 20], ["fill", 112, 58, 200, 26, "o"], ["path", "M112 58h200v26h-200Z", "n"], ["t", 212.0, 71, "4 cm", "k", 20]]}],
+    ["Slide the 4 cm strip down onto the 6 cm strip. Look at the gap.", {"k": "own", "marks": [["fill", 112, 282, 300, 26, "p"], ["path", "M112 282h300v26h-300Z", "n"], ["t", 262.0, 295, "6 cm", "k", 20], ["fill", 112, 256, 200, 26, "o"], ["path", "M112 256h200v26h-200Z", "n"], ["t", 212.0, 269, "4 cm", "k", 20], ["t", 362, 269, "?", "r", 26]]}],
+    ["Put the 2 strips on the table. How long is the gap?", {"k": "bar", "rows": [{"parts": [[6, "6 cm", "p"]]}, {"parts": [[4, "4 cm", "o"], [2, "?", "w", "d"]]}]}]], "see": [
+    ["Look at the ? side. It goes across.", {"k": "own", "marks": [["line", 312, 158, 412, 158, "r"]]}],
+    ["The top and the bottom go across too. The bottom is the whole.", {"k": "own", "marks": [["line", 312, 158, 412, 158, "r"], ["line", 112, 58, 312, 58, "b"], ["line", 112, 308, 412, 308, "g"], ["ring", 212, 316, 100, 44], ["ring", 162, 6, 100, 44]]}],
+    ["Draw a line down. The bottom has 2 parts. Which part is 4 cm?", {"k": "own", "marks": [["line", 312, 158, 412, 158, "r"], ["line", 112, 58, 312, 58, "b"], ["line", 312, 158, 312, 308, "n"], ["line", 112, 308, 312, 308, "b"], ["line", 312, 308, 412, 308, "r"]]}],
+    ["One part is 4 cm, like the top. The other part is ?.", [{"k": "own", "marks": [["line", 312, 158, 412, 158, "r"], ["line", 312, 158, 312, 308, "n"], ["line", 112, 308, 312, 308, "b"], ["line", 312, 308, 412, 308, "r"], ["t", 212, 286, "4 cm", "b", 22], ["t", 362, 286, "?", "r", 26]], "h": 250}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "p"]]}, {"parts": [[4, "4 cm", "b"], [2, "?", "w"]]}]}]],
+    ["So take 4 from 6. Write the ? side in cm.", [{"k": "own", "marks": [["line", 312, 158, 412, 158, "r"]], "h": 250}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]]}
  },
  "exit-1": {
   "goal": "We find: the missing side on the left.",

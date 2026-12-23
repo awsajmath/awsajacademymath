@@ -394,6 +394,16 @@
    "21 − 4 = 17."
   ],
   "answer": "17 dates are left.",
-  "keep": [{"k": "story", "nums": ["3 plates", "7 dates each", "4 eaten"], "q": "How many dates are left?"}, {"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "?"}]}, [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "eq", "rows": ["3 × 7 = 21"]}], {"k": "bar", "rows": [{"parts": [[17, "?", "w"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, {"k": "eq", "rows": ["21 − 4 = 17"]}]]
+  "keep": [{"k": "story", "nums": ["3 plates", "7 dates each", "4 eaten"], "q": "How many dates are left?"}, {"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "?"}]}, [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "eq", "rows": ["3 × 7 = 21"]}], {"k": "bar", "rows": [{"parts": [[17, "?", "w"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, {"k": "eq", "rows": ["21 − 4 = 17"]}]],
+  "pic": {"fp": "hbf2e1", "make": [
+    ["Make 3 plates. Put 7 counters on each for the dates.", {"k": "arr", "r": 3, "c": 7, "rcuts": [1, 2], "top": "7 dates on each plate"}],
+    ["How many dates are there in all?", [{"k": "arr", "r": 3, "c": 7, "rcuts": [1, 2], "top": "7 dates on each plate"}, {"k": "eq", "rows": ["3 × 7 = ?"]}]],
+    ["There are 21 dates. 4 are eaten. Take 4 away.", [{"k": "arr", "r": 3, "c": 7, "rcuts": [1, 2], "top": "7 dates on each plate", "xo": 4}, {"k": "eq", "rows": ["3 × 7 = 21"]}]],
+    ["Count the dates that are left.", [{"k": "arr", "r": 3, "c": 7, "rcuts": [1, 2], "top": "7 dates on each plate", "xo": 4}, {"k": "eq", "rows": ["21 − 4 = ?"]}]]], "see": [
+    ["Read the story. Find the numbers. What do we want to find?", {"k": "story", "nums": ["3 plates", "7 dates each", "4 eaten"], "q": "How many dates are left?"}],
+    ["Draw 3 equal parts of 7. How many dates in all?", [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "?"}]}, {"k": "eq", "rows": ["3 × 7 = ?"]}]],
+    ["There are 21 dates in all. That is step 1.", [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "eq", "rows": ["3 × 7 = 21"]}]],
+    ["Draw a bar for 21. Cross out the 4 dates that are eaten.", {"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}, {"parts": [[17, "?", "w"], [4, "4 eaten", "r", "x"]]}]}],
+    ["So take 4 from 21. Write how many dates are left.", [{"k": "bar", "rows": [{"parts": [[17, "?", "w"], [4, "4 eaten", "r", "x"]], "top": "21"}]}, {"k": "eq", "rows": ["21 − 4 = ?"]}]]]}
  }
 }
