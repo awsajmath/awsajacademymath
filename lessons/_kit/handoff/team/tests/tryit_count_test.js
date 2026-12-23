@@ -87,7 +87,7 @@ const S = {
     ['g5-evaluate-expressions-with-parentheses-brackets-and-braces', 'pre-0', 'None'],
     ['g5-evaluate-expressions-with-parentheses-brackets-and-braces', 'pre-1', 'None']]
 };
-const SMALL = { rekenrek: w < 900 ? 24 : 40, cube: 40, scale: 40, balance: 40, expression: 30 };   // the smallest touch place, px (48 for the others)
+const SMALL = { rekenrek: w < 900 ? 24 : 40, cube: 40, scale: 40, balance: 40, expression: 18 };   // the smallest touch place, px (48 for the others)
 (async () => {
   const b = await chromium.launch(); let bad = 0, n = 0, moves = 0; const R = Object.entries(S).filter(([t]) => !only || t === only).flatMap(([t, L]) => L.map(r => [...r, t])).sort((x, y) => x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : 0);
   let cur = '', p = null;

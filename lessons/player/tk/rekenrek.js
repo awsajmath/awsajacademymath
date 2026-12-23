@@ -156,6 +156,8 @@
           if (tm.t === 'row' && tm.ids.includes(i) && !RL[i]) g += C.hit('r' + i, X0 - 8, y - G.rh / 2 + 2, 10 * G.D + 26, G.rh - 4, { r: 16, l: 'Count this row' }); });
         if (tm.t === 'slide' && tm.dir) tm.dir.forEach((d, i) => { const c = s.rows[i], y = 15 + i * G.rh + G.rh / 2; if (d > 0 && c < 10) g += ring(bx(G, c, c), y); if (d < 0 && c > 0) g += ring(bx(G, c - 1, c), y); });
         else if (tm.t === 'slide') { const n = total(s); if (tm.up || n > tm.n0) { const i = s.rows.findIndex(c => c < 10); if (i >= 0) g += ring(bx(G, s.rows[i], s.rows[i]), 15 + i * G.rh + G.rh / 2); } else { let i = s.rows.length - 1; while (i > 0 && !s.rows[i]) i--; if (s.rows[i]) g += ring(bx(G, s.rows[i] - 1, s.rows[i]), 15 + i * G.rh + G.rh / 2); } }
+        // a tap anywhere on the row counts its next bead, so small beads are easy to touch
+        if (tm.t === 'num') s.rows.forEach((c, i) => { const k = tm.ids.find(z => +z.split(':')[0] === i && !(MK[z] || [])[1]); if (k) g += C.hit('b' + k, X0 - 8, 15 + i * G.rh, 10 * G.D + 40, G.rh, { bare: 1, l: 'Count the next bead' }); });
         if (tm.t === 'num') tm.ids.forEach(k => { if ((MK[k] || [])[1]) return; const [i, j] = k.split(':').map(Number), x = bx(G, j, s.rows[i]), y = 15 + i * G.rh + G.rh / 2; g += C.hit('b' + k, x - G.D / 2, y - G.D / 2, G.D, G.D, { r: G.D / 2, l: 'Count this bead' }); });
         if (tm.t === 'slide') C.taps(ctx, Object.assign(() => false, { free: 1 })); else C.taps(ctx, a => { const k = a.slice(1); if (a[0] === 'r') { s.rl[k] = [tm.L[tm.ids.filter(z => s.rl[z]).length], 'g']; return; } s.mk[k] = [tm.c, tm.L[tm.ids.filter(z => (s.mk[z] || [])[1]).length]]; });
       }
