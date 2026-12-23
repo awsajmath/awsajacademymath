@@ -149,6 +149,8 @@
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
+    // a problem with a picture for each written step only (an exit ticket of a lesson, asked on an assessment): the written steps with those pictures
+    if (ty && !make.length && !see.length) { const hold = [{ stage: 'see', text: '', pic: () => '' }]; keepList(el, make, hold, ty.type); return { lines: [], fold: [], hold, mode: 'pill', type: ty.type }; }
     if (ty) keepList(el, make, see, ty.type);
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
     if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)

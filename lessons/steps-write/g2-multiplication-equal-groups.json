@@ -126,6 +126,7 @@
     ["So write how many groups. Then write how many in each.", [{"k": "grp", "n": 4, "each": 3, "c": "o"}, {"k": "eq", "rows": ["? equal groups of ?"]}]]]}
  },
  "youdo-1": {
+  "fill": ["4", "5"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the bags: 4.",
