@@ -89,7 +89,7 @@
     // the room over the line is for every jump the model has (shown or not): revealing one draws it in place, the line never moves
     // the numbers over plain marks: one that would sit on the one before goes a row higher
     const mr = {}; let mrows = 0; if (!halfOn(s)) { const ends = [-1e9, -1e9, -1e9]; s.marks.map((m, i) => ({ m, i, x: X(m.v) })).filter(o => !o.m.q && inR(o.m.v)).sort((p, q) => p.x - q.x).forEach(o => { const w = tw(o.m.t || fmtV(s, o.m.v), fs) + 12; let r = ends.findIndex(e => o.x - w / 2 > e); if (r < 0) r = 2; ends[r] = o.x + w / 2; mr[o.i] = r; mrows = Math.max(mrows, r + 1); }); }
-    const jfs = Math.max(30, fs), top0 = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40, top = arcs.length ? top0 : Math.max(top0, mrows ? 12 + mrows * (fs + 6) : 0);
+    const jfs = Math.max(30, fs), top0 = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40, top = s.dot ? Math.max(top0, 190) : arcs.length ? top0 : Math.max(top0, mrows ? 12 + mrows * (fs + 6) : 0);
     const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 14 + (halfOn(s) ? Math.round(fs * 0.8) + 16 : 0);
     const G = { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W, mr, z };
     layLabels(s, G); return G;
@@ -931,9 +931,24 @@
       const all = {}; pr.forEach((x, i) => { all[i] = C_A; }); const z = pr[pr.length - 1]; fin(pr.map(x => `${tn(x)} is at ${Aa(x.n)}`).join('. ') + '.', 'Numbers get greater as we go right.', `${tn(z)} is at ${Bb(z.n)}.`, { J: [], hi: { [S0.a]: C_Y, [S0.z]: C_Y }, mc: all }); hint = 'Find the two marks. Then find the arrow.';
     } else return null;
     const ess = []; rows.forEach(r => { Object.keys(r.V.hi || {}).concat(r.V.w || []).forEach(v => { if (!has(ess, +v)) ess.push(+v); }); });
-    rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: st(r.say), run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last) }); });
+    rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: st(r.say), run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last), try: last ? null : tryJump(r, was, S0, F) }); });
     return { eq: eq && (done => st(eq(done))), steps: out, hint, kind: T.kind };
   }
+  /* Try it: a step that adds a jump is the student's own jump. The dot stands where the jumps so far end; drag it (or tap a
+     number) to land. Only on a line with marks to land on; an open line asks where the jump lands (the box after "to"). */
+  function tryJump(r, was, S0, F) {
+    const V = r.V; if (!was || !V.J || !was.J) return null;
+    const n1 = V.n == null ? V.J.length : V.n, n0 = was.n == null ? was.J.length : was.n; if (n1 <= n0) return null;
+    const J = V.J.slice(n0, n1), a = J[0].a, b = J[n1 - n0 - 1].b, d = rnd(Math.abs(b - a)), way = b > a ? 1 : -1; if (!d || J.some((j, i) => i && !near(j.a, J[i - 1].b)) || J.some(j => j.t === '?')) return null;
+    const land = / to (−?\d[\d,]*(?:\.\d+)?)(?=[.,])/, nums = (r.say.replace(/<[^>]+>/g, '').replace(land, '').match(/\d[\d,]*(?:\.\d+)?/g) || []).map(pn), told = nums.some(v => near(v, d));
+    const tick = v => near((v - S0.a) / stepOf(S0), Math.round((v - S0.a) / stepOf(S0))) && v >= S0.a - 1e-9 && v <= S0.z + 1e-9;
+    if (S0.open || !tick(a) || !tick(b) || (S0.z - S0.a) / stepOf(S0) > 40 || !told) return told && land.test(r.say) ? { ask: st(r.say.replace(land, ' to [[$1]]')) } : null;
+    return { move: true, ask: st(r.say.replace(land, '')) + ' Drag the dot.',
+      start: S => { S.jumps = S.jumps.slice(0, n0); S.shown = n0; S.hide = {}; S.marks = S.marks.filter(m => !m.q); S.marker = a; S.dot = { a, n: n0 }; },
+      check: S => { const x = S.marker, m = rnd(Math.abs(x - a)); if (near(x, b)) return true; if (near(x, a)) return 'Drag the dot along the line.'; return (x > a ? 1 : -1) !== way ? 'Go the other way.' : `Your jump is ${F(m)}.`; } };
+  }
+  // the student's jump (Try it): always one jump from where the dot started
+  function dotTo(ctx, t) { const s = ctx.s, D = s.dot; s.jumps = s.jumps.slice(0, D.n); s.shown = D.n; s.marker = D.a; if (near(t, D.a)) return; addJump(s, D.a, t); s.jumps[D.n].t = diffTxt(s, t - D.a); s.col['j' + D.n] = C_P[0]; }
   // fractions in the words: stacked, as in the picture
   const st = h => h.replace(/(\d+)\/(\d+)/g, '<span class="fr"><span>$1</span><span>$2</span></span>');
   const UN = { 2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 11: 'elevenths', 12: 'twelfths', 14: 'fourteenths', 15: 'fifteenths', 16: 'sixteenths', 20: 'twentieths', 100: 'hundredths' };
@@ -1145,7 +1160,8 @@
         g += '</g>';
       });
       if (ctx.preview) { const xa = X(ctx.preview.a), xb = ctx.preview.x, hh = clamp(Math.abs(xb - xa) * 0.5, 36, 130); g += `<path class="nl-arc ghost" d="M${xa} ${G.lineY - 4} Q${(xa + xb) / 2} ${G.lineY - 4 - 2 * hh} ${xb} ${G.lineY - 4}" pointer-events="none"/>`; }
-      if (s.marker != null && G.inR(s.marker) && !s.shown) { const x = X(s.marker); g += `<path class="nl-marker" d="M${x} ${G.lineY - 12} l-14 -24 h28 z" pointer-events="none"/>`; }
+      if (s.dot && ctx.tr && ctx.tr.move) { const x = ctx.preview ? ctx.preview.x : X(s.marker); g += `<g class="nl-dot" pointer-events="none"><circle cx="${x}" cy="${G.lineY}" r="27" class="halo"/><circle cx="${x}" cy="${G.lineY}" r="15"/></g>`; }
+      else if (s.marker != null && G.inR(s.marker) && !s.shown) { const x = X(s.marker); g += `<path class="nl-marker" d="M${x} ${G.lineY - 12} l-14 -24 h28 z" pointer-events="none"/>`; }
       def.read(ctx).forEach(it => { if (s.all || s.rev[it.k]) SH.push(it.val); });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Number line from ${esc(fmtV(s, s.a))} to ${esc(fmtV(s, s.z))}">${g}</svg>`;
       ctx.minFs = ref; size(ctx, W, G.H);
@@ -1185,6 +1201,7 @@
     // a tap acts at once (no pop-up)
     tap(ctx, el) {
       TK.closePops(); if (!el.closest) return;
+      if (ctx.s.dot) { const e = el.closest('[data-tick]'), t = e && this.vOf(ctx, e.dataset.tick); if (t != null) ctx.act(() => dotTo(ctx, t)); return; }
       const s = ctx.s, jp = el.closest('[data-jump]'), mk = el.closest('.nl-mk'), tk = el.closest('[data-tick]');
       const jumpTo = t => { const L = land(s); if (!s.jumps.length && s.marker == null) return ctx.act(() => { s.marker = t; ctx.toast(`Start at ${fmtV(s, t)}`); });
         if (Math.abs(L - t) < 1e-9) return ctx.toast('You are already there'); ctx.act(() => { addJump(s, L, t); hopNext(ctx, s.jumps.length - 1); ctx.toast(`Jump ${diffTxt(s, t - L)}`); }); };
@@ -1198,10 +1215,11 @@
       v.box.addEventListener('pointerdown', e => {
         if (e.button || !ctx.svg()) return;
         const s = ctx.s, qb = e.target.closest('[data-q]'), nj = e.target.closest('[data-nj]'), tk = e.target.closest('[data-tick]'), mk = e.target.closest('.nl-mk');
-        if (qb && !ctx.shown(qb.dataset.q)) { TK.closePops(); e.preventDefault(); return ctx.act(() => { s.rev[qb.dataset.q] = true; }); }
-        if (nj && !tk) { TK.closePops(); e.preventDefault(); return ctx.act(() => { if (s.shown >= s.jumps.length) return false; hopNext(ctx, s.shown); s.shown++; }); }
+        if (qb && !s.dot && !ctx.shown(qb.dataset.q)) { TK.closePops(); e.preventDefault(); return ctx.act(() => { s.rev[qb.dataset.q] = true; }); }
+        if (nj && !tk && !s.dot) { TK.closePops(); e.preventDefault(); return ctx.act(() => { if (s.shown >= s.jumps.length) return false; hopNext(ctx, s.shown); s.shown++; }); }
         const p = svgPt(ctx.svg(), e), near = this.nearest(ctx, p[0], Math.max(30, ctx.G.u / 2 + 4));
         const startV = mk ? s.marks[+mk.dataset.mark].v : tk ? +tk.dataset.v : null;
+        if (s.dot) { g = { x: e.clientX, y: e.clientY, a: Math.abs(p[1] - ctx.G.lineY) < 110 ? s.dot.a : null, el: e.target, moved: false }; if (g.a != null && s.shown > s.dot.n) dotTo(ctx, s.dot.a); return v.box.setPointerCapture(e.pointerId); }
         g = { x: e.clientX, y: e.clientY, a: startV != null ? startV : (near && Math.abs(p[1] - ctx.G.lineY) < 90 ? near.v : null), el: e.target, moved: false };
         v.box.setPointerCapture(e.pointerId);
       });
@@ -1215,6 +1233,7 @@
         if (!g) return; const G0 = g; g = null; ctx.preview = null; ctx.hiT = null;
         if (G0.moved && e.type === 'pointerup') {
           const nb = this.nearest(ctx, svgPt(ctx.svg(), e)[0]);
+          if (ctx.s.dot) { if (nb) ctx.act(() => dotTo(ctx, nb.v)); else ctx.draw(); return; }
           if (nb && Math.abs(nb.v - G0.a) > 1e-9) return ctx.act(() => { addJump(ctx.s, G0.a, nb.v); hopNext(ctx, ctx.s.jumps.length - 1); ctx.toast(`Jump ${diffTxt(ctx.s, nb.v - G0.a)}`); });
           return ctx.draw();
         }

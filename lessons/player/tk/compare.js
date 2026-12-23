@@ -596,7 +596,7 @@
   }
 
   const def = {
-    key: 'compare', title: 'Compare', icon: '⚖', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-compare', fluid: 'both',
+    key: 'compare', ownTry: true, title: 'Compare', icon: '⚖', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-compare', fluid: 'both',
     demo,
     winW: (ctx, AW) => Math.min(AW * 0.5, 680),
     init(cfg) {

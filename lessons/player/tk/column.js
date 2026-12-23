@@ -387,7 +387,7 @@
   const def = {
     sumOf,
     dmBeside: ctx => { const s = ctx.s; return (s.op === '÷' && s.layout !== 'short') || (s.op === 'x' && String(s.b).replace(/\D/g, '').length > 1); },
-    key: 'column', title: 'Column method', icon: '▦', place: 'split', kit: 'Column', headH: 0, winId: 'p-column', fluid: 'both', ctrlAt: 'side',
+    key: 'column', ownTry: true, title: 'Column method', icon: '▦', place: 'split', kit: 'Column', headH: 0, winId: 'p-column', fluid: 'both', ctrlAt: 'side',
     titleFor: (key, cfg) => { if (cfg.a == null || cfg.b == null) return 'Column method'; return 'Column method: ' + String(cfg.a) + ' ' + SYM[normOp(cfg.op)] + ' ' + String(cfg.b); },
     winW: (ctx, AW) => Math.min(AW * 0.5, 820),
     // the rows as tall as the room's shape allows (s fluid: drawn again when the room changes)

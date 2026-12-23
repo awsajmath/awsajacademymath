@@ -1130,7 +1130,7 @@
   }
 
   const def = {
-    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder', fluid: 'both',
+    key: 'barbuilder', ownTry: true, title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder', fluid: 'both',
     demo,
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,

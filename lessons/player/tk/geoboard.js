@@ -930,7 +930,7 @@
   }
 
   const def = {
-    key: 'geoboard', title: 'Geoboard', icon: '📌', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-geoboard', fluid: 'both',
+    key: 'geoboard', ownTry: true, title: 'Geoboard', icon: '📌', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-geoboard', fluid: 'both',
     demo,
     winW: (ctx, AW) => Math.min(AW * 0.56, ctx.s.copy ? 1080 : 880),
     init(cfg) {
