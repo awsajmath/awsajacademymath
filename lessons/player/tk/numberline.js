@@ -204,8 +204,9 @@
     const P = window.AwsajPlayer, L = window.LESSON || {}; let key = '';
     try { const q = P && P.currentProblem ? P.currentProblem() : null; key = q ? q.key || '' : ''; } catch (e) { key = ''; }
     if (L.best && L.best[key || 'none']) return null;                  // the data gives its own numbers
-    let el = null;
-    try { const N = window.AwsajNav, T = typeof N.toc === 'function' ? N.toc() : N.toc, it = key && T.flatMap(t => t.items).find(i => i.key === key);
+    let el = TK.partEl ? TK.partEl() : null;                          // one part of a problem with several parts: read that part only
+    if (el) key = '';
+    else try { const N = window.AwsajNav, T = typeof N.toc === 'function' ? N.toc() : N.toc, it = key && T.flatMap(t => t.items).find(i => i.key === key);
       if (it && it.slide != null) { const s = document.querySelectorAll('#stage section')[it.slide]; if (s) el = it.pick == null ? s : s.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell')[it.pick] || null; } } catch (e) { el = null; }
     el = el || TK.probEl(); if (!el) return null;
     const an = el.querySelector('.answer, .a'), txt = h => { const d = document.createElement('textarea'); d.innerHTML = h; return d.value; };
