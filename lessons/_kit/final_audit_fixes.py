@@ -41,6 +41,10 @@ FIX = [
  ('pk-take-away', r'“The empty boxes show what went\. First 9', '“Count the counters that are left. First 9'),
  ('pk-take-away', r'“The \*empty boxes\* / show what went\.', '“Count the counters / that *are left*.'),
  ('pk-take-away', r'9 real counters \(or counters\)', '9 counters'),
+ (CNT, r'\beach (crab|shell|star|fish|car|bee|ball|duck|boat|leaf|bird)s\b', r'each \1'),
+ ('pk-explore-sharing', r'Compare the plates\. Circle yes if it is fair\.', 'Compare the plates. Is it fair? Circle yes or no.'),
+ ('g5-convert-metric-measures', r'Hold walk 1 km on the school track \(about 2 laps\) and a meter stick\.', 'Walk 1 km on the school track (about 2 laps). Then look at a meter stick.'),
+ ('g5-convert-metric-measures', r'1 km holds 1,000 m: count along or fill to see it\.', '1 km is 1,000 m: 1,000 meter sticks end to end.'),
  # every lesson
  ('*', r'(\d+ tens? and|\d+ tens?,|\bis\b|\band\b) 1 ones(?=[\s.,;:<”’&])', r'\1 1 one'),
  ('*', r'“1 ones\b|(?<=[.!?] )1 ones is\b', '1 one is'),
