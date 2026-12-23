@@ -119,10 +119,11 @@
 
   function render() {
     if (!el) return;
-    const c = cur(), parts = plan();
-    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
+    const H = window.AwsajHwCheck, c = cur(), parts = plan().filter(p => !(H && H.on) || p.hw);      // hwcheck.js: yesterday's homework, its frame shows the homework only
+    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>' + (H ? H.button() : '');
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
+      if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
       h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
         `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : p.xp ? 'Extra<span class="pb-nx"> Practice</span>' : esc(p.name)}</button>` +
         (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
@@ -148,6 +149,7 @@
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
   function onClick(e) {
     if (e.target.closest('a')) return;                       // the Paper link opens its deck
+    if (e.target.closest('.pb-hwy, .pb-hwback')) return void window.AwsajHwCheck.click();
     const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
@@ -175,6 +177,9 @@
     el.addEventListener('click', onClick);
     render();
     loadDecks().then(render);
+    // yesterday's homework: its button before Warm-up, and its own row when it is open (hwcheck.js)
+    if (window.LESSON && !L.paper && !window.AwsajHwCheck) { const at = [...document.scripts].map(x => x.src).find(x => /\/player\/partbar\.js/.test(x)) || '', dir = at.replace(/partbar\.js.*$/, '');
+      if (dir) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = dir + 'hwcheck.css'; document.head.appendChild(l); const sc = document.createElement('script'); sc.src = dir + 'hwcheck.js'; document.body.appendChild(sc); } }
     const mo = new MutationObserver(() => render());
     P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     new MutationObserver(() => render()).observe(document.body, { attributes: true, attributeFilter: ['class'] });

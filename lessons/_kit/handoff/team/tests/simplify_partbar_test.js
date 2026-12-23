@@ -65,7 +65,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     if (mf === 'today') { const as = st.pills.find(x => /^Assessment/.test(x.t)) || { t: '' }; ok(/Today/.test(as.t) && /5 slides/.test(as.t), `${tag}: Assessment Today (${as.t})`); };
     ok(await p.$('#partbar .pb-paper') === null, `${tag}: no paper icons on the bar (Tim, 23 Dec: they are in Print)`);
     // dots follow the slide; a part name and a dot go there
-    await p.click('#partbar .pb-part:nth-child(4) .pb-name'); await p.waitForTimeout(400);       // We Do (child 1 is the label)
+    await p.locator('#partbar .pb-name', { hasText: /^We Do$/ }).click(); await p.waitForTimeout(400);       // by name: the label and "Yesterday's homework" come first
     const w = await p.evaluate(() => ({ cur: window.AwsajPlayer.nav.cur(), sec: window.AwsajPlayer.slides[window.AwsajPlayer.nav.cur()].dataset.sec,
       here: (document.querySelector('#partbar .pb-part.here .pb-name') || {}).textContent, badge: (document.querySelector('#partbar .pb-badge') || {}).textContent,
       ring: [...document.querySelectorAll('#partbar .pb-part.here .pb-dot')].findIndex(d => d.classList.contains('c')), filled: document.querySelectorAll('#partbar .pb-dot.f').length }));
