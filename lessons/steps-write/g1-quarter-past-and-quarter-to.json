@@ -394,7 +394,7 @@
    "fp": "14g0sh6",
    "make": [
     ["Set your clock to 1 o’clock.", {"k": "gk", "p": [["clk", 1, 0]]}],
-    ["Turn the long hand 1 quarter round. Where will it stop?", {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 15]}]]}],
+    ["Turn the long hand 1 quarter around. Where will it stop?", {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 15]}]]}],
     ["It stops on 3. This is quarter past 1.", {"k": "gk", "p": [["clk", 1, 15, {"a": [0, 15]}]]}],
     ["Now turn the long hand to 9. Is it still quarter past?", {"k": "gk", "p": [["clk", 1, 45]]}],
     ["No. The long hand is on 9. This is quarter to.", {"k": "gk", "p": [["clk", 1, 45, {"a": [45, 60], "lab": "quarter to 2"}]]}]
@@ -428,7 +428,7 @@
    "fp": "1qe18v1",
    "make": [
     ["Make Joud’s time. Set your clock to 9 o’clock.", {"k": "gk", "p": [["clk", 9, 0]]}],
-    ["Turn the long hand 1 quarter round. Where will it stop?", {"k": "gk", "p": [["clk", 9, 0, {"a": [0, 15]}]]}],
+    ["Turn the long hand 1 quarter around. Where will it stop?", {"k": "gk", "p": [["clk", 9, 0, {"a": [0, 15]}]]}],
     ["It stops on 3. This is quarter past 9.", {"k": "gk", "p": [["clk", 9, 15, {"a": [0, 15]}]]}],
     ["Look at the clock on the card. Is it the same?", [{"k": "gk", "p": [["clk", 9, 15, {"lab": "quarter past 9", "r": 75}]]}, {"k": "own", "h": 190}]]
    ],

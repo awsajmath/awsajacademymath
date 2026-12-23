@@ -207,7 +207,7 @@ _add26(L, {
          _S(["Fill a cup to the top: full.", "Tip it out: empty."], ["Color water to the top of one cup.", "Leave the other cup white: empty."],
             "“Full: no more can go in. Empty: nothing inside.”", [J(1, 0)])),
         ("In this problem we find the bigger box.", [OBJ(("cube", True), ("cube", False))],
-         _S(["Put a small box and a big box side by side.", "Put the small box inside the big box: it fits."], ["Draw round both boxes.", "Color the bigger one."],
+         _S(["Put a small box and a big box side by side.", "Put the small box inside the big box: it fits."], ["Draw around both boxes.", "Color the bigger one."],
             "“The small box fits inside the big box, so the big box is bigger.”", [OBJ(("cube", True), ("cube", False))])),
     ],
     "ido": [

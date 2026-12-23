@@ -99,7 +99,7 @@ def _o(kind, cx, cy, s, col=None):
 
 
 def ringed(sizes, kind="counter", s=50, gap=10, col=None, cols=None, write=False, only=None):
-    """one row of objects; a red ring round each group (sizes = the group sizes, left to right).
+    """one row of objects; a red ring around each group (sizes = the group sizes, left to right).
     sizes with one number = no rings (a plain row). cols = a color per group."""
     pad, sep = 10, 18
     x, body = pad, ""
@@ -171,7 +171,7 @@ def share(n, k, kind="counter", s=46, per=None, pl_s=30):
 
 def diff_rows(a, b, kind="counter", names=("A", "B"), s=50, gap=10, cols=(RED, BLU), mark=False, write=False):
     """two rows lined up from the left (one to one), a name on the left of each row.
-    mark=True: a dashed blue box round the extra ones in the longer row (the difference)."""
+    mark=True: a dashed blue box around the extra ones in the longer row (the difference)."""
     lw = 16 + max(len(names[0]), len(names[1])) * 15
     body = ""
     for ri, (n, nm) in enumerate(((a, names[0]), (b, names[1]))):

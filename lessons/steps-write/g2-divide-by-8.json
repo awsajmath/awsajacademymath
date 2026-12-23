@@ -174,7 +174,7 @@
   "goal": "We find: 32 coins shared between 8 people. How many does each get?",
   "steps": [
    "32 coins. 8 people.",
-   "Deal 1 coin to each person, round and round.",
+   "Deal 1 coin to each person, around and around.",
    "Stop when all 32 are dealt.",
    "Count 1 person's coins: 4.",
    "So each person gets 4 coins. 32 ÷ 8 = 4."
@@ -192,7 +192,7 @@
   "steps": [
    "The whole bar is 24.",
    "It has 8 equal parts.",
-   "Deal 1 to each part, round and round.",
+   "Deal 1 to each part, around and around.",
    "Stop when all 24 are dealt. Count 1 part: 3.",
    "So each part is 3. 24 ÷ 8 = 3."
   ],
@@ -380,7 +380,7 @@
   "goal": "We find: 32 coins shared between 8 people. How many each?",
   "steps": [
    "32 coins. 8 people.",
-   "Deal 1 coin to each person, round and round.",
+   "Deal 1 coin to each person, around and around.",
    "Stop when all 32 are dealt.",
    "Count 1 person's coins: 4.",
    "So each person gets 4 coins. 32 ÷ 8 = 4."

@@ -266,7 +266,7 @@ SUP = {
         S(["Cut the shape from grid paper (7 by 6).", "Put a counter on each of Jassim's 4 sides.", "2 sides have no counter: 4 cm and 4 cm."],
           ["Tick Jassim's numbers on the shape.", "Find the 2 missing sides: 7 − 3 = 4 and 6 − 2 = 4.", "18 + 4 + 4 = 26 cm."], "“6 sides need 6 numbers.”",
           [GS(W3), BAR(7, 3)]),
-        S(["Copy the shape on grid paper (5 by 7).", "Walk round it, counting each cm: 24."], ["Write all 6 sides: 5, 7, 3, 4, 2, 3.", "Add: 24 cm."],
+        S(["Copy the shape on grid paper (5 by 7).", "Walk around it, counting each cm: 24."], ["Write all 6 sides: 5, 7, 3, 4, 2, 3.", "Add: 24 cm."],
           "“Perimeter goes around. 27 counts the squares inside.”", [GS(W4)]),
     ],
     "youdo": [
@@ -292,7 +292,7 @@ SUP = {
           [GS(Y8), G(6, 4)]),
     ],
     "exit": [
-        S(["Copy the shape on grid paper.", "Walk round it, ticking each side: 4, 5, 3, 3, 7, 8."], ["Add the 6 sides: 30 cm."],
+        S(["Copy the shape on grid paper.", "Walk around it, ticking each side: 4, 5, 3, 3, 7, 8."], ["Add the 6 sides: 30 cm."],
           "“Every side once.”", [GS(E1)]),
         S(["Make a 10 cube train for the top.", "Break off 3.", "Count what is left: a = 7."], ["Bar model: 10 split into 3 and a."],
           "“a and 3 make 10.”", [BAR(10, 3), GS(E2)]),

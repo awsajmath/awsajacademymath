@@ -76,7 +76,7 @@ def item_in(it, x, y, size):
 
 def strip(items, size=84, gap=12, nums=False, unit=None, frames=False, letters=False, boxes=False, write=None):
     """a pattern row on one baseline. nums: position numbers 1, 2, 3 ... under the items.
-    unit: ring the first `unit` items (the repeating part) with a red dashed loop. frames: a thin box round each item.
+    unit: ring the first `unit` items (the repeating part) with a red dashed loop. frames: a thin box around each item.
     letters: a letter over each item."""
     top = 34 if letters else 8
     bot = 40 if nums else 10

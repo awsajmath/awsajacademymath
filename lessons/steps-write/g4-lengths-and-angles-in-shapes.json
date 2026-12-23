@@ -534,7 +534,7 @@
  "youdo-6": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Perimeter is the length round the outside.",
+   "Perimeter is the length around the outside.",
    "The dashed line is inside. Do not count it.",
    "The outside has 5 sides. Each side is 6 cm.",
    "So 5 × 6 = 30. The perimeter is 30 cm."
@@ -570,7 +570,7 @@
    "The middle line is inside. Do not count it.",
    "So 10 + 5 + 10 + 5 = 30. The perimeter is 30 cm."
   ],
-  "why": "Perimeter is the length round the outside. Inside lines do not count.",
+  "why": "Perimeter is the length around the outside. Inside lines do not count.",
   "say": [
    "Trace the outside.",
    "The long side is 10.",

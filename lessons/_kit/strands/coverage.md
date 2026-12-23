@@ -522,8 +522,8 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | k-find-a-part | Find a part | K.OA.1 | Addition and Subtraction | K.OA.A.3 | site unit, calendar agrees |
 | k-subtraction-find-a-part | Subtraction - find a part | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
 | k-subtraction-on-a-number-line | Subtraction on a number line | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
-| k-subtraction-take-away-cross-out-how-many-left | Subtraction - take away cross out (How many left ) | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
-| k-subtraction-take-away-how-many-left | Subtraction - take away (How many left ) | K.OA.1 | Addition and Subtraction | K.OA.A.2 | site unit, calendar agrees |
+| k-subtraction-take-away-cross-out-how-many-left | Subtraction - take away cross out (How many left) | K.OA.1 | Addition and Subtraction | K.OA.A.1 | site unit, calendar agrees |
+| k-subtraction-take-away-how-many-left | Subtraction - take away (How many left) | K.OA.1 | Addition and Subtraction | K.OA.A.2 | site unit, calendar agrees |
 | k-add-or-subtract-1-or-2 | Add or subtract 1 or 2 | K.OA.1 | Addition and Subtraction | K.OA.A.5 | site unit, calendar agrees |
 | k-add-and-subtract-within-5-written-vertically-column-form | Add and subtract within 5 written vertically (column form) | K.OA.2 | Addition and Subtraction | K.OA.A.5 | site unit, calendar agrees |
 | k-add-by-counting-on-within-20 | Add by counting on within 10 | K.OA.2 | Addition and Subtraction | K.OA.A.2, K.OA.A.1, K.CC.A.2 | site unit, calendar agrees |

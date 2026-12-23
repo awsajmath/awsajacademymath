@@ -241,7 +241,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we convert 5 hours to minutes.", steps=["1 hour = 60 minutes.", "5 hours = 5 × 60.", "Write 300."],
        point="Each hour is 60 minutes, so 5 hours is 5 groups of 60.", ell="Frame: “5 hours is ___ minutes.”", tier2="Conversion table: 1 to 5 hours.",
        watch="Writing 500 (100 minutes in an hour). Response: “An hour has 60 minutes.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2, 3, 4, 5]}],
-       support=_S(["Turn the minute hand of a clock all the way round 5 times.", "Count 60 each time: 60, 120, 180, 240, 300."], ["Bar of 5 parts, 60 each."], "“5 hours is 5 groups of 60 minutes.”",
+       support=_S(["Turn the minute hand of a clock all the way around 5 times.", "Count 60 each time: 60, 120, 180, 240, 300."], ["Bar of 5 parts, 60 each."], "“5 hours is 5 groups of 60 minutes.”",
                   [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3, 4, 5]}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 60, "total": "?", "answer": 300}])),
     gd(intro="In this box we subtract 1,659 from 4,108.", steps=["Ones: 8 − 9. 0 tens: exchange 1 hundred, then 1 ten. 18 − 9 = 9.", "Tens: 9 − 5 = 4.", "Hundreds: 0 − 6: exchange 1 thousand. 10 − 6 = 4.", "Thousands: 3 − 1 = 2. Write 2,449."],
        point="When a place does not have enough, we exchange 1 from the next place.", ell="Frame: “4,108 minus 1,659 is ___.”", tier2="Place value counters on a chart.",

@@ -306,7 +306,7 @@ def HOP(start, step, n, lo, hi, why=None):
     sgn = "+" if step > 0 else "−"
     return SP([f"Put a counter on {start} on a number line.", f"Jump {sgn} {abs(step)} each time. Say each landing number.", "Write each one in the next box."],
               [f"Draw {n} jumps of {sgn} {abs(step)} from {start}.", "Land on " + ", ".join(map(str, nums[1:])) + "."],
-              why or f"“The rule is the same every hop: {sgn} {abs(step)} from the last number.”", [JL(start, step, n, lo, hi)])
+              why or f"“The rule is the same every jump: {sgn} {abs(step)} from the last number.”", [JL(start, step, n, lo, hi)])
 
 
 SUPP = {

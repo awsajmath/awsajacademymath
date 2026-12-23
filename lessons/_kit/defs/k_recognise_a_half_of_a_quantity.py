@@ -3,7 +3,7 @@ Sources: WRM Y1 Summer Block 2 (Fractions) Step 3 teaching slides, worksheet (6 
 halves; tick the picture with half the counters circled; Jaber: “There are two groups, so each one is half”), TA
 pre-teach, true or false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: 2 EQUAL
 groups make halves; each group is half of the whole. Finding half by sharing is the next step. No ½ symbol.
-Pictures are our own: rows of objects with red rings round the groups. Year build yb35."""
+Pictures are our own: rows of objects with red rings around the groups. Year build yb35."""
 from defs._yb35 import (vis, big, fr, choices, TF, w4, wshape, wcmp, plates, rows_of, ringed, abc,
                         fin, N, guide, learn_guide, warm_guide, CNT, EQG, wide3)
 from defs._k_w11 import tower
@@ -85,7 +85,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1fxxK7G5ewyT4Aw0pwnRpO4QR92CXN
 L["guide"] = guide(
     one="When a whole group is split into 2 EQUAL groups, each group is half: “There are 2 equal groups. Each group is half of ___.”",
     dnm="2 groups are not always halves: the groups must be EQUAL (3 and 3 are halves; 2 and 4 are not).",
-    model="A row of objects with a ring round each group; plates; real counters moved into 2 groups.",
+    model="A row of objects with a ring around each group; plates; real counters moved into 2 groups.",
     avoid="The ½ symbol. Finding half by sharing (next step). Calling any 2 groups halves.",
     strands=["counting (fluency)", "shapes (last term)", "compare numbers (last month)", "doubles (last week)"],
     checks=["Count a group: 5 apples.", "Equal or not: 3 and 2 are not equal.", "Count the groups: 2."],
@@ -323,7 +323,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups halves?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 2 and 4 are not equal.', tool={'k': 'matchline', 'a': 2, 'b': 4, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
-        dict(mode='point', prompt='Point to the shows that halves.', at=2, correct_when='Points to B: 2 equal groups of 3.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'counters'}),
+        dict(mode='point', prompt='Point to the picture that shows halves.', at=2, correct_when='Points to B: 2 equal groups of 3.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is half of the stars circled?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 4 circled, 4 not circled: equal.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jaber right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 2 and 3 are not equal groups.', tool={'k': 'matchline', 'a': 2, 'b': 3, 'kind_a': 'ball', 'kind_b': 'ball', 'spread': 'even'}),
     ],
@@ -331,7 +331,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups halves?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 2 and 2 are equal.', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': 4, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups halves?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 1 and 3 are not equal.', tool={'k': 'matchline', 'a': 1, 'b': 3, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'counters'}),
-        dict(mode='point', prompt='Point to the shows that halves.', at=1, correct_when='Points to A: 4 and 4.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'counters'}),
+        dict(mode='point', prompt='Point to the picture that shows halves.', at=1, correct_when='Points to A: 4 and 4.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is half of the counters circled?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 5 and 5.', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'total': 10, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is half of the counters circled?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 4 and 2 are not equal.', tool={'k': 'matchline', 'a': 4, 'b': 2, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dana right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 3 and 4 are not equal.', tool={'k': 'matchline', 'a': 3, 'b': 4, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),

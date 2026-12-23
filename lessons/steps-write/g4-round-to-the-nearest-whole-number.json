@@ -316,7 +316,7 @@
    "make": [
     ["Take a paper strip from 9 to 10, cut into tenths.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0"}],
     ["Fold it in half. The fold is at 9.5. Count the tenths on each side.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "halfway 9.5", "y"]]}],
-    ["Put a counter on 9.5. It is on the fold. Which way does halfway round?", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "9.5", "r"]]}]
+    ["Put a counter on 9.5. It is on the fold. Which way does halfway around?", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "9.5", "r"]]}]
    ],
    "see": [
     ["Mark 9.5 between 9 and 10.", {"k": "line", "lo": 9, "hi": 10, "step": 0.1, "lab": "ends", "fmt": "d0", "pts": [[9.5, "9.5", "r"]]}],

@@ -31,7 +31,7 @@ L = dict(
     wrm="WRM Year 1 · Summer Block 6 · Step 3",
     prereq=[
         dict(q=wq("How many days in a week?", None, "{B} days"), a="7", slide="How many days are in a week?"),
-        dict(q=wq("Circle the day before Friday.", None, None) + mc(["Thursday", "Saturday"]), a="a) Thursday", slide="Which day comes before Friday?"),
+        dict(q=wq("Circle the day before Friday.", None, None) + mc(["Thursday", "Saturday"]), a="Thursday", slide="Which day comes before Friday?"),
         dict(q=wq("Count.", trk([10, 11, None], cell=64, h=60, fs=30)), a="12", slide="Count on: 10, 11, ___"),
     ],
     intro=dict(
@@ -111,7 +111,7 @@ attach(L, {
     "prereq": [
         N("In this problem we recall the days.", "There are 7 days in a week.", ["Say the days.", "Count them: 7."], "Choral: the days song.",
           "Use 7 day cards.", "Writing 5. Response: “Count all the day cards.”", tools=[{"k": "numcards", "from": 1, "to": 7}]),
-        N("In this problem we find the day before.", "Thursday comes before Friday.", ["Say the days.", "Circle Thursday."], "Frame: “Thursday is before Friday.”",
+        N("In this problem we find the day before.", "Thursday comes before Friday.", ["Say the days.", "Write Thursday."], "Frame: “Thursday is before Friday.”",
           "Use day cards.", "Circling Saturday. Response: “Before means it comes first.”"),
         N("In this problem we count to 12.", "After 11 comes 12: there are 12 months.", ["Say 10, 11.", "Write 12."], "Choral count.",
           "Use a number track.", "Writing 13. Response: “Count on 1.”", tools=[{"k": "numberline", "from": 0, "to": 12}]),
@@ -318,7 +318,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many days with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'calendar', 'month': 'June', 'year': 2026}),
-        dict(mode='point', prompt='Point to the day before Friday.', correct_when='Points to a) Thursday', tool={'k': 'calendar', 'month': 'June', 'year': 2026}),
+        dict(mode='point', prompt='Point to the day before Friday.', correct_when='Points to Thursday', tool={'k': 'calendar', 'month': 'June', 'year': 2026}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[11, 12, 13], answer=12, correct_when='Shows the 12 card: 12', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 11, 'hide': [12]}),
     ],
     "ido": [

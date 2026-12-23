@@ -42,7 +42,7 @@ L = dict(
         stem="There are ___ hours in a day. Each time happens ___ times a day.",
     ),
     ido=[
-        dict(prompt="The hour hand goes round 2 times. Add the hours.", svg=labeled([clock(12, 0, r=100), clock(12, 0, r=100)], gap=40),
+        dict(prompt="The hour hand goes around 2 times. Add the hours.", svg=labeled([clock(12, 0, r=100), clock(12, 0, r=100)], gap=40),
              work=frs("12 + 12 = {B}", "{B} hours"), a="24; 24 hours",
              notes="The hour hand goes all the way around once: 12 hours. It goes around again: 12 more. 12 + 12 = 24 hours."),
         dict(prompt="Circle the 2 times this clock shows in 1 day.", svg=clock(8, 0, r=110),
@@ -88,7 +88,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1cjZSHUTLgSCMbQMhV__qAERK77Z8n
 L["guide"] = guide(
     one="The hour hand goes around the clock 2 times a day, so 12 + 12 = 24 hours: “There are 24 hours in a day. Each time on a clock happens 2 times every day.”",
     dnm="a day is not only the time we are awake: the clock keeps going while we sleep. A new day starts at midnight, not when we wake up.",
-    model="A geared clock turned all the way round 2 times, then a day bar from midnight to midnight.",
+    model="A geared clock turned all the way around 2 times, then a day bar from midnight to midnight.",
     avoid="The 24-hour clock (13:00) and a.m. / p.m. (later).",
     strands=["doubles (fluency)", "minutes in an hour (last week)", "counting in 2s (last month)", "subtract (last term)"],
     checks=["Read 8 o'clock.", "60 minutes in an hour.", "Night and day."],
@@ -115,21 +115,21 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: hour, day, hour hand
                       point="A day is 24 hours because the hour hand goes around the 12 numbers 2 times: once for 12 hours, then 12 more.",
                       ell="Turn the hour hand on a real clock. Say “1 hour” at each number. Students echo “hour hand”.",
                       student="“There are 24 hours in a day.” Rehearse: choral, partner, on your own.",
-                      tier2="Students turn the hour hand round 2 times and put a cube down for each hour, then count 24 cubes.",
+                      tier2="Students turn the hour hand around 2 times and put a cube down for each hour, then count 24 cubes.",
                       watch="Students who think a day is only when they are awake. Response: “The clock keeps going at night.”")
 
 attach(L, {
     "prereq": [
         N("In this problem we read o'clock.", "The minute hand is on 12, the hour hand is on 8.", ["Minute hand on 12: o'clock.", "Hour hand on 8.", "Write 8."],
           "Frame: “It is 8 o'clock.”", "Use a teaching clock.", "Writing 12. Response: “Read the short hand.”", tools=[CL("8:00")]),
-        N("In this problem we recall a fact.", "60 minutes in 1 hour.", ["Remember: count in 5s round the clock.", "Circle 60."],
+        N("In this problem we recall a fact.", "60 minutes in 1 hour.", ["Remember: count in 5s around the clock.", "Circle 60."],
           "Frame: “1 hour is 60 minutes.”", "Count around a clock in 5s.", "Circling 12. Response: “Each number is 5 minutes.”", tools=[CL("12:00")]),
         N("In this problem we find night.", "The moon is up at night.", ["Think: night.", "Circle moon up."], "Gesture: sleep.",
           "Show day and night pictures.", "Circling sun up. Response: “When do we sleep?”"),
     ],
     "ido": [
         N("In this problem we add 2 turns.", "One turn of the hour hand is 12 hours. 2 turns is 24 hours.", ["1 turn: 12.", "2 turns: 12 + 12.", "Write 24."],
-          "Frame: “12 and 12 is 24.”", "Put a cube down for each hour.", "Writing 12. Response: “It goes round 2 times.”",
+          "Frame: “12 and 12 is 24.”", "Put a cube down for each hour.", "Writing 12. Response: “It goes around 2 times.”",
           say="“How many times does the hour hand go around in a day?”", tools=[CL("12:00")]),
         N("In this problem 8 o'clock comes 2 times.", "8 o'clock is in the morning and at night.", ["Read 8 o'clock.", "Morning: circle.", "Night: circle."],
           "Frame: “8 o'clock in the morning and 8 o'clock at night.”", "Picture cards: breakfast and bed.", "Circling only one. Response: “When else is it 8 o'clock?”",
@@ -165,8 +165,8 @@ attach(L, {
         N("In this problem we find the hours left.", "11 + 6 = 17. 24 − 17 = 7.", ["Add 11 and 6.", "Take it from 24.", "Write 7."],
           "Frame: “7 hours are left.”", "Bar of 24 squares.", "Writing 17. Response: “What is left?”",
           tell="“Find the missing part.”", reveals="Reads a day bar. Skip if overloaded.", tools=[{"k": "bar", "parts": [11, 6, 7]}]),
-        N("In this problem we explain why.", "The hour hand goes round 2 times; 12 + 12 = 24.", ["Write 2.", "Write 24."],
-          "Frame: “It goes round 2 times.”", "Turn a real clock.", "Writing 1. Response: “Does the day stop at 12?”",
+        N("In this problem we explain why.", "The hour hand goes around 2 times; 12 + 12 = 24.", ["Write 2.", "Write 24."],
+          "Frame: “It goes around 2 times.”", "Turn a real clock.", "Writing 1. Response: “Does the day stop at 12?”",
           tell="“Think of the hour hand.”", reveals="Explains 24 hours. Skip if overloaded.", tools=[CL("12:00")]),
     ],
     "exit": [
@@ -196,7 +196,7 @@ add_support(L, {
     ],
     "ido": [
         S(["Turn the hour hand of a toy clock round once: 12 hours.", "Turn it around again: 12 more.", "12 + 12 = 24."], ["Draw 2 clocks: day and night.", "Write 12 under each. 12 + 12 = 24."],
-          "“The hour hand goes round 2 times in 1 day.”", [_CK("12:00"), _DAY]),
+          "“The hour hand goes around 2 times in 1 day.”", [_CK("12:00"), _DAY]),
         S(["Set a toy clock to 8.", "Say: 8 in the morning, I go to school.", "Say: 8 at night, I go to bed."], ["Draw a day line 0 to 24.", "Mark 8 in the morning and 8 at night."],
           "“The clock shows 8 two times each day.”", [_CK("8:00"), NL(0, 24, step=1, labels=[0, 8, 12, 20, 24], marks=[8, 20])]),
         S(["Set a toy clock to 12.", "12 at night: midnight, we sleep.", "12 in the day: noon, we eat lunch."], ["Draw a day line.", "Mark midnight at the start and noon in the middle."],
@@ -212,7 +212,7 @@ add_support(L, {
           [_CK("12:00"), _DAY]),
     ],
     "youdo": [
-        S(["Turn the hour hand round 2 times.", "12 + 12 = 24."], ["Draw a day line 0 to 24."], "“1 day is 24 hours.”", [_CK("12:00"), _DAY]),
+        S(["Turn the hour hand around 2 times.", "12 + 12 = 24."], ["Draw a day line 0 to 24."], "“1 day is 24 hours.”", [_CK("12:00"), _DAY]),
         S(["Set a toy clock to 12.", "Act out lunch time: noon."], ["Draw a day line.", "Mark noon in the middle."], "“Noon is 12 in the day.”", [_CK("12:00"), _DAY]),
         S(["Clap 1 time. Use a timer: 1 second.", "It is very short."], ["Draw a short bar for seconds.", "Draw long bars for minutes and hours."], "“A clap takes 1 second.”", [_TIMER]),
         S(["Make 2 trains of 12 cubes.", "Join them: 24."], ["Draw a number line.", "Start at 12. Jump 12: 24."], "“12 + 12 = 24.”", [NL(0, 30, [12, 24, "+12"]), TF(10, 2)]),
@@ -224,7 +224,7 @@ add_support(L, {
         S(["Turn the hour hand round once: 12 hours.", "Round again: 12 more."], ["Draw 2 clocks. Write 12 under each.", "12 + 12 = 24."], "“2 times around: 24 hours.”", [_CK("12:00"), _DAY]),
     ],
     "exit": [
-        S(["Turn the hour hand round 2 times.", "12 + 12 = 24."], ["Draw a day line 0 to 24."], "“1 day is 24 hours.”", [_CK("12:00"), _DAY]),
+        S(["Turn the hour hand around 2 times.", "12 + 12 = 24."], ["Draw a day line 0 to 24."], "“1 day is 24 hours.”", [_CK("12:00"), _DAY]),
         S(["Set a toy clock to 12.", "Act out midnight: a new day starts."], ["Draw a day line.", "Mark midnight at 0."], "“A new day starts at midnight.”", [_CK("12:00"), _DAY]),
     ],
 })
@@ -234,8 +234,8 @@ warm_guides(L, [
       "Frame: “12 + 12 = ___.”", "Build 12 twice with rods and cubes.", "Writing 14. Response: “Add the tens too.”", [BUN(12), COL("+", 12, 12)],
       S(["Build 12 twice with rods and cubes.", "Push them together: 2 rods and 4 cubes."], ["Draw 1 stick and 2 dots, twice.", "Count: 24."], "“12 and 12 is 24.”", [BUN(24), COL("+", 12, 12)])),
     W("In this box we say the minutes in 1 hour.", ["The minute hand goes all the way around.", "Count in 5s: 5, 10 ... 60.", "Write 60 minutes."], "1 hour = 60 minutes.",
-      "Frame: “1 hour is ___ minutes.”", "Move the minute hand on a toy clock.", "Writing 12 or 100. Response: “Count in 5s round the clock.”", [_CK("12:00")],
-      S(["Move the minute hand round a toy clock.", "Count in 5s at each number: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."], "“All the way around is 60 minutes.”", [_CK("12:00")])),
+      "Frame: “1 hour is ___ minutes.”", "Move the minute hand on a toy clock.", "Writing 12 or 100. Response: “Count in 5s around the clock.”", [_CK("12:00")],
+      S(["Move the minute hand around a toy clock.", "Count in 5s at each number: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."], "“All the way around is 60 minutes.”", [_CK("12:00")])),
     W("In this box we count in 2s.", ["Say 18, 20, 22.", "Add 2 each time.", "Next is 24."], "Counting in 2s: 2 more each time.",
       "Frame: “After 22 comes ___.”", "Use a hundred square.", "Writing 23. Response: “We count in 2s.”", [NL(16, 26, [18, 20, "+2"], [20, 22, "+2"], [22, 24, "+2"]), HUND([18, 20, 22, 24])],
       S(["Put out pairs of cubes.", "Count on in 2s from 18: 20, 22, 24."], ["Draw jumps of 2 on a number line.", "Write each number."], "“2 more each time.”",

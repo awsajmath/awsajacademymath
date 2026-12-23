@@ -151,7 +151,7 @@ for p, g in zip(L["prereq"], [
         stuck="Gate: if a child cannot count 4 objects touching each once, count real objects in a line before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Touch each one and say a number. The last number tells how many.",
-                       ell="Pre-teach 3 words: count (touch and say), in all (arms round the group), same amount (two hands level).",
+                       ell="Pre-teach 3 words: count (touch and say), in all (arms around the group), same amount (two hands level).",
                        student="“There are 4 ___. I counted 4.” Rehearse: choral, partner, on your own.",
                        tier2="Model first with real objects on a five frame or in a line. Leave them out while the child says the total.")
 for p, g in zip(L["ido"], [

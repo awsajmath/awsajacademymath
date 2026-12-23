@@ -242,7 +242,7 @@ L["warm4_guides"] = [
                      say="“Back to 10 first, then the rest.”", tools=[{"k": "tenframe", "count": 10, "count2": 2}, {"k": "numberline", "from": 5, "to": 13, "jumps": [[12, 10, "−2"], [10, 7, "−3"]]}])),
     _gd(intro="In this box we read half past 4.", steps=["The long hand points to 6: half past.", "The short hand is past 4.", "Write 4."], point="At half past, the long hand has gone half way around from 12.",
         ell="Frame: “It is half past 4.”", tier2="Use a geared clock.", watch="Writing 6 (the long hand). Response: “The short hand tells the hour.”", tools=[{"k": "clock", "time": "4:30"}],
-        support=dict(concrete=["Set a geared clock to 4 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 5."], visual=["Draw a clock. Shade the half the long hand went around."],
+        support=dict(concrete=["Set a geared clock to 4 o'clock.", "Turn the long hand half way around to 6.", "The short hand moves half way to 5."], visual=["Draw a clock. Shade the half the long hand went around."],
                      say="“Half past 4 is half an hour after 4 o'clock.”", tools=[{"k": "clock", "time": "4:00", "to": "4:30"}])),
     _gd(intro="In this box we count in 10s.", steps=["Read 30, 40, 50.", "10 more: 60.", "10 more: 70."], point="Counting in 10s adds 1 ten each time.",
         ell="Count aloud together with a clap on each number.", tier2="Lay down ten rods.", watch="Writing 51, 52. Response: “We count in 10s.”", tools=[{"k": "hundred", "multiples": 10}],

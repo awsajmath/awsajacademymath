@@ -61,8 +61,8 @@ TITLES = {
     'Number bonds within 10': 'k_bondsin10', 'Part-whole model': 'k_pwm',
     'Subtract ones using number bonds': 'k_subbond', 'Subtraction - counting back': 'k_countback',
     'Subtraction - find a part': 'k_subpart', 'Subtraction - finding the difference': 'k_diff',
-    'Subtraction - take away (How many left )': 'k_takeleft',
-    'Subtraction - take away cross out (How many left )': 'k_takecross',
+    'Subtraction - take away (How many left)': 'k_takeleft',
+    'Subtraction - take away cross out (How many left)': 'k_takecross',
     'Subtraction on a number line': 'k_subnl', 'Systematic number bonds within 10': 'k_systematic',
     'Write number sentences': 'k_write',
 }

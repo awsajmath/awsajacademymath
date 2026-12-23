@@ -234,7 +234,7 @@ _sup26(L, {
            "“Every button here has 2 holes. They are sorted by holes.”", [_BTN7]),
         _S(["Roll each button: the round ones roll.", "Put round ones in one hoop, the others in the other."], ["Trace each button in the first hoop: round.", "Trace the others: not round."],
            "“These are round. These are not round. Sorted by shape.”", [{"k": "shapes2d", "shapes": ["circle", "square"]}]),
-        _S(["Put out toy animals: bird, cow, bee, dog, duck, cat.", "Make them fly or walk.", "Put the ones that fly in a hoop."], ["Point to each animal: can it fly?", "Draw a ring round the ones that fly."],
+        _S(["Put out toy animals: bird, cow, bee, dog, duck, cat.", "Make them fly or walk.", "Put the ones that fly in a hoop."], ["Point to each animal: can it fly?", "Draw a ring around the ones that fly."],
            "“Can fly, cannot fly: that is one way. Is there another way?”", [{"k": "datatable", "cols": ["can fly", "cannot fly"], "rows": ["animals"], "data": [["?", "?"]], "answers": [3, 3]}]),
         _S(["Children stand in 2 hoops on the floor: hat, no hat.", "Then move to new hoops: long hair, short hair."], ["Point to each child in the picture.", "Say: hat or no hat?"],
            "“The rule tells you which group to stand in.”", [{"k": "objects", "label": "Children", "items": [{"kind": "teddy", "n": 3, "color": "brown"}]}]),

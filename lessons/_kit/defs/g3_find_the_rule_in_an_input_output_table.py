@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
         ell="Thumbs up or down, then the frame.", tier2="Check each pair with counters.", watch="Circling Yes after one pair. Response: “Check the next pair.”"),
     _gd(intro="1 table has 4 chairs. How many chairs for 3 and 4 tables?", steps=["1 table → 4 chairs.", "2 tables → 8 chairs.", "The rule is multiply by 4.", "3 × 4 = 12, 4 × 4 = 16."],
         tools=[{"k": "equalgroups", "groups": 4, "each": 4, "item": "chairs"}, {"k": "multchart", "col": 4}], point="Each table adds 4 more chairs, so chairs = tables × 4.", student="“3 tables have 12 chairs.”",
-        ell="Point to the chair picture. Frame: “___ tables have ___ chairs.”", tier2="Draw 4 chairs round each table.",
+        ell="Point to the chair picture. Frame: “___ tables have ___ chairs.”", tier2="Draw 4 chairs around each table.",
         watch="Writing 9, 10 (adds 1). Response: “Each table brings 4 chairs.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

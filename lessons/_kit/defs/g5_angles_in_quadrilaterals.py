@@ -203,7 +203,7 @@ def _S(concrete, visual, say, tools, ideas=None):
 
 def _miss(known, ans, x="x"):
     tot = sum(known); ks = " + ".join(str(k) for k in known)
-    return _S([f"Draw the quadrilateral on paper. Tear off the 4 corners.", "Fit the corners round a dot: they make a full turn, 360°.",
+    return _S([f"Draw the quadrilateral on paper. Tear off the 4 corners.", "Fit the corners around a dot: they make a full turn, 360°.",
                f"The known corners {ks} make {tot}°. The gap left is {x}."],
               [f"Draw a bar for 360°. Split it into {ks} and ?.", f"{tot} + ? = 360, so ? = {ans}°."],
               "“The 4 angles fill a full turn, so they sum to 360°.”", [BAR(list(known), ans), AN(ans)])

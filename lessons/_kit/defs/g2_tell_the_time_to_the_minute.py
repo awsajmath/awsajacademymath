@@ -88,7 +88,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1XX2FK6MGIGDFwoR5Ke7U7KU9jkv7-
 L["guide"] = guide(
     one="Read the time to the minute by finding the 5-minute number first, then counting on in ones: “It is ___ minutes past ___” or “___ minutes to ___”; minutes past + minutes to = 60.",
     dnm="on the “to” side count BACK to the 12, and name the next hour: 31 minutes past 2 is 29 minutes to 3, not to 2.",
-    model="A clock with all 60 minute marks and the 5s round the outside; a part-whole bar of 60 (41 and 19).",
+    model="A clock with all 60 minute marks and the 5s around the outside; a part-whole bar of 60 (41 and 19).",
     avoid="Digital clocks (next step); bonds to 100 instead of 60.",
     strands=["multiply (fluency)", "time (last week)", "number bonds to 60 (last month)", "subtract 2-digit numbers (last term)"],
     checks=["Read quarter to.", "41 + 19 = 60.", "Count on in 1s."],
@@ -96,7 +96,7 @@ L["guide"] = guide(
     vocab=[("minute", "each small mark on the clock is 1 minute"), ("past", "minutes after the hour"), ("to", "minutes before the next hour")],
     words=["“Each little mark is 1 minute.”", "“Which 5s number is just before the hand?”", "“Which hour is the hour hand going to?”"],
     routine="Which side? Find the 5s number before the hand. Count on (past) or back (to) in 1s. Name the hour.",
-    route=["Show the 60 small marks round the edge.", "Find the 5s number just before the hand.", "Count on in 1s: 23 past.",
+    route=["Show the 60 small marks around the edge.", "Find the 5s number just before the hand.", "Count on in 1s: 23 past.",
            "Left side: count back to 12 in 1s: 8 to.", "Past + to = 60: 41 past 1 is 19 to 2.", "Name the right hour; draw the hands."],
     ido_watch=["<b>Counts up on the to side:</b> “Count back to the 12.”", "<b>Uses 100:</b> “There are 60 minutes in an hour, not 100.”"],
     talk="Partner A sets a time. Partner B says it past and to, and checks they add to 60. Swap.",

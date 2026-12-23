@@ -28,7 +28,7 @@ def us_title(t):
 
 
 # the JS spelling helpers (in the patch-managed CL_LOOKUP block, so patch_site_lessons.py keeps them) and their Python twins
-FAM = 'recogn|subit|visual|organ|categor|memor|summar|general|emphas|prior'
+FAM = 'recogn|unit|subit|visual|organ|categor|memor|summar|general|emphas|prior'
 JS_SP = ('function usSp(s){return String(s).replace(/\\b(' + FAM + ')is(e|es|ed|ing|ation)\\b/gi,"$1iz$2")'
          '.replace(/\\b(centi|milli|kilo|)(met|lit)re(s?)\\b/gi,"$1$2er$3").replace(/\\bcolour/gi,"color");}'
          'function ukSp(s){return String(s).replace(/\\b(' + FAM + ')iz(e|es|ed|ing|ation)\\b/gi,"$1is$2");}')

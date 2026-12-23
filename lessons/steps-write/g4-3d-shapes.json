@@ -337,7 +337,7 @@
     ["Read the clues: 2 faces are triangles and 3 faces are rectangles.", {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]}],
     ["Draw the 5 faces joined flat. This is a net.", {"k": "grid", "x": [0, 8], "y": [0, 7], "noax": true, "polys": [{"p": [[1, 1.8], [3, 1.8], [3, 4.6], [1, 4.6]], "c": "b"}, {"p": [[3, 1.8], [5, 1.8], [5, 4.6], [3, 4.6]], "c": "b"}, {"p": [[5, 1.8], [7, 1.8], [7, 4.6], [5, 4.6]], "c": "b"}, {"p": [[3, 4.6], [5, 4.6], [4.0, 6.332]], "c": "o"}, {"p": [[3, 1.8], [5, 1.8], [4.0, 0.06800000000000006]], "c": "o"}]}],
     ["Fold it. The 2 triangles match. They are the 2 ends.", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
-    ["A solid with 2 matching ends and rectangles round the sides is a prism. What shape is each end?", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
+    ["A solid with 2 matching ends and rectangles around the sides is a prism. What shape is each end?", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
     ["So write the name. Use the shape of the ends first, then prism.", {"k": "eq", "rows": ["? prism"]}]
    ],
    "write": [
@@ -371,7 +371,7 @@
     ["Hold a party hat. Touch the flat face: 1 circle. Touch the point at the top.", {"k": "gk", "p": [["row", ["sol", "cone", "party hat"], ["sh", "circle", {"z": 80}]]]}],
     ["Hold a can. Touch the 2 flat faces: 2 circles. Roll the can.", {"k": "gk", "p": [["row", ["sol", "cylinder", "can"], ["sh", "circle", {"z": 80}], ["sh", "circle", {"z": 80}]]]}],
     ["Hold a tent. Touch the bottom: a square. Touch the sides: 4 triangles.", {"k": "gk", "p": [["row", ["sol", "pyramid", "tent"], ["sh", "square", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}], ["sh", "triangle", {"z": 80}]]]}],
-    ["Hold a ball. Feel it all round. It has no flat face.", {"k": "gk", "p": [["row", ["sol", "sphere", "ball"]]]}]
+    ["Hold a ball. Feel it all around. It has no flat face.", {"k": "gk", "p": [["row", ["sol", "sphere", "ball"]]]}]
    ],
    "see": [
     ["Look at A. It has 1 circle face, 1 curved surface and a point.", [{"k": "own", "marks": [["ring", 4, 3, 156, 168]]}, {"k": "gk", "p": [["row", ["sh", "circle", {"z": 80}]]]}]],

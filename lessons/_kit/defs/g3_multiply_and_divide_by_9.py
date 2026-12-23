@@ -190,7 +190,7 @@ _SUP = {
           "“9 is 1 less than 10. Each row has 1 too many, so we take away 1 group of 6.”", "Try 2 × 9 first: 20 − 2 = 18.", [ARR10(6)]),
     ],
     "wedo": [
-        S(["Put 9 cups on the table.", "Share 27 counters, 1 in each cup, round and round.", "Count 1 cup: 3."],
+        S(["Put 9 cups on the table.", "Share 27 counters, 1 in each cup, around and around.", "Count 1 cup: 3."],
           ["Draw 9 circles for the tanks.", "Draw 1 dot in each, then again, until 27.", "Count the dots in 1 circle."],
           "“We share 27 into 9 equal groups. 9 × 3 = 27, so each tank has 3.”", "Share 9 counters into 9 cups first.", [BAR_T(27, 9, 3), EQG_T(9, 3)]),
         S(["Make 3 rows of 9 counters.", "Say: 3 rows of 9 = 27. 9 columns of 3 = 27.", "Share the 27 back into 3 rows, then into 9 columns."],

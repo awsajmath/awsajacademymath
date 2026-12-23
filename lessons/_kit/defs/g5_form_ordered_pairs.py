@@ -273,7 +273,7 @@ _sup(L, {
     ],
     "ido": [
         ([TT("add 1", "add 2", [0, 1, 2, 3, 4], [0, 2, 4, 6, 8]), CG([(0, 0), (1, 2), (2, 4), (3, 6), (4, 8)])],
-         ["Write the table on cards: one card a column.", "Hold up one column card.", "Read top then bottom: (1, 2)."], ["Draw a ring round one column.", "Write the pair under it: x first."], "“Corresponding terms are in the same column. Each column is one point.”"),
+         ["Write the table on cards: one card a column.", "Hold up one column card.", "Read top then bottom: (1, 2)."], ["Draw a ring around one column.", "Write the pair under it: x first."], "“Corresponding terms are in the same column. Each column is one point.”"),
         ([CG([(0, 0), (1, 2), (2, 4), (3, 6), (4, 8)]), TT("add 1", "add 2", [0, 1, 2, 3, 4], [0, 2, 4, 6, 8])],
          ["Put a counter on each point: across x, up y.", "Lay a ruler along the counters."], ["Plot the dots.", "Join them: a straight line."], "“y grows 2 for every 1 x, so the points climb in a straight line.”"),
     ],

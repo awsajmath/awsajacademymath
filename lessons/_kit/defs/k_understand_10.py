@@ -241,7 +241,7 @@ add_support(L, {
     "wedo": [
         S(["Put 9 cubes on a ten frame.", "Find the empty space. Add 1 cube: 10."], ["Draw 9 dots on a ten frame.", "Draw 1 more dot in the gap."], "“9 is not full. 1 more makes 10.”", [TF_(9)]),
         S(["Show 5 fingers and 5 fingers.", "Put 5 red and 5 yellow on a ten frame."], ["Draw 5 dots on top and 5 below.", "The frame is full: 10."], "“5 and 5 make 10.”", [TF_(5, 5), {"k": "fingers", "n": 10}]),
-        S(["Put 10 cubes on a ten frame: each cube is 1 one.", "Snap them into 1 rod: 1 ten."], ["Draw 10 dots in a frame.", "Draw a ring round all 10: 1 ten."], "“10 ones make 1 ten, not 10 tens.”", [TF_(10), ROD]),
+        S(["Put 10 cubes on a ten frame: each cube is 1 one.", "Snap them into 1 rod: 1 ten."], ["Draw 10 dots in a frame.", "Draw a ring around all 10: 1 ten."], "“10 ones make 1 ten, not 10 tens.”", [TF_(10), ROD]),
         S(FILLC(6), FILLV(6), "“6 and 4 make 10.”", [TF_(6)]),
     ],
     "youdo": [

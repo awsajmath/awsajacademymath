@@ -3,7 +3,7 @@
  "slides": [
   {
    "n": 1,
-   "say": "Today a string helps us compare 2 things that can not move.",
+   "say": "Today a string helps us compare 2 things that cannot move.",
    "ask": "Which word means goes farther, longer or shorter?",
    "look_for": {
     "right": "Longer.",
@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Today we compare 2 things that we can not put side by side.",
+   "say": "Today we compare 2 things that we cannot put side by side.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to order lengths and heights.",
@@ -61,7 +61,7 @@
    "ask": "Is the rug longer than the string?",
    "look_for": {
     "right": "Yes. So the rug is longer than the table.",
-    "mistake": "Says we can not tell: does not use the string."
+    "mistake": "Says we cannot tell: does not use the string."
    }
   },
   {

@@ -245,7 +245,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we convert 3 minutes to seconds.", steps=["1 minute = 60 seconds.", "3 minutes = 3 × 60.", "Write 180."],
        point="Each minute is 60 seconds, so 3 minutes is 3 groups of 60.", ell="Frame: “3 minutes is ___ seconds.”", tier2="Conversion table: 1, 2, 3 minutes.",
        watch="Writing 300. Response: “1 minute is 60 seconds.”", tools=[{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "timer"}],
-       support=_S(["Watch the second hand go round 3 times.", "Count 60, 120, 180."], ["Bar of 3 parts, 60 each."], "“3 groups of 60 seconds.”",
+       support=_S(["Watch the second hand go around 3 times.", "Count 60, 120, 180."], ["Bar of 3 parts, 60 each."], "“3 groups of 60 seconds.”",
                   [{"k": "convert", "pair": "min-s", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 60, "total": "?", "answer": 180}])),
     gd(intro="In this box we find 3 quarters of 12.", steps=["Share 12 into 4 equal groups: 3 each.", "Take 3 groups: 9.", "Write 9."],
        point="3 quarters is 3 of the 4 equal parts.", ell="Frame: “3 quarters of 12 is ___.”", tier2="12 counters in 4 groups.",

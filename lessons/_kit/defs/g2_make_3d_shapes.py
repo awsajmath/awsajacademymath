@@ -143,8 +143,8 @@ attach(L, {
         N("In this problem we check Tariq's idea.", "We can count the edges first: straws = edges.", ["Count the pyramid's edges: 8.", "So 8 straws.", "Circle False."],
           "Frame: “I know it needs 8 straws because it has 8 edges.”", "Point to each edge on the picture.", "Circling True. Response: “Can we count the edges now?”",
           tools=[S3("square pyramid")]),
-        N("In this problem we think about cubes.", "Cubes have flat faces and straight edges, so they can not make a curve.", ["Look at the cone.", "It has a curve.", "Circle False."],
-          "Frame: “Cubes can not make a curved surface.”", "Try with real cubes.", "Circling True. Response: “Can you make it round?”", tools=[S3("cone")]),
+        N("In this problem we think about cubes.", "Cubes have flat faces and straight edges, so they cannot make a curve.", ["Look at the cone.", "It has a curve.", "Circle False."],
+          "Frame: “Cubes cannot make a curved surface.”", "Try with real cubes.", "Circling True. Response: “Can you make it round?”", tools=[S3("cone")]),
     ],
     "youdo": [
         N("In this problem we count a frame.", "A triangle-based pyramid: 6 straws, 4 balls.", ["1. Touch each straw.", "2. Touch each ball.", "3. Write both."],

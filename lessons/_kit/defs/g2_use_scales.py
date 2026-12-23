@@ -231,7 +231,7 @@ warm(L, [
     Wn("In this box we find 10 × 5.", ["5 groups of 10.", "Count in 10s: 10, 20 ... 50.", "Write 50."], "10 × 5 is 5 tens: 50.", "Frame: “5 tens is ___.”",
        "Give 5 rods of 10.", "Writing 15 (10 + 5). Response: “5 groups of 10. Count in 10s.”", [BUN(50), EQ(5, 10)],
        S(["Lay out 5 rods. Count in 10s: 50."], ["Draw 5 sticks. Write 10, 20 ... 50."], "“5 tens is 50.”", [BUN(50)])),
-    Wn("In this box we read the time.", ["The short hand is just past 8.", "The long hand points to 4: count in 5s to 20.", "8:20 a.m."], "Count the minutes in 5s round the clock.",
+    Wn("In this box we read the time.", ["The short hand is just past 8.", "The long hand points to 4: count in 5s to 20.", "8:20 a.m."], "Count the minutes in 5s around the clock.",
        "Frame: “It is 8:20 in the morning.”", "Use a real clock.", "Writing 4:40 (hands swapped). Response: “The short hand is the hour.”",
        [CLK("8:20", digital=True, hands=True)],
        S(["Set a toy clock to 8 o’clock. Move the long hand to 4: 5, 10, 15, 20."], ["Draw a clock. Write 5, 10, 15, 20 by 1 to 4."], "“20 minutes past 8 is 8:20.”",

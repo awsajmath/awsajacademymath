@@ -144,7 +144,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Help: count back 4 from 10 on fingers; count in twos on a hundred square; count the rods as 10s; add 4 tens to 32 on a hundred square.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the flat shape.", steps=["Look at A and B.", "Which is flat?", "Circle A: the triangle."], tools=[SH("triangle"), S3("square pyramid")],
-        point="A 2D shape is flat; a 3D shape is solid.", say="“Which one is flat?”", ell="Gesture: flat hand for 2D, two hands round a solid for 3D.",
+        point="A 2D shape is flat; a 3D shape is solid.", say="“Which one is flat?”", ell="Gesture: flat hand for 2D, two hands around a solid for 3D.",
         tier2="Hold a triangle tile and a real pyramid.", watch="Circling the pyramid (same color). Response: “Is it flat or solid?”",
         stuck="Gate: if naming is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find the cone.", steps=["Name each solid.", "Find the one with a point and a round face.", "Circle B."], tools=[S3("cylinder", "cone", "square pyramid")],

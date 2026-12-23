@@ -361,7 +361,7 @@
    "fp": "1ds55f6",
    "make": [
     ["Put out 3 plates. Put 2 counters on each.", {"k": "grp", "n": 3, "each": 2}],
-    ["Put a string round 1 plate.", {"k": "grp", "n": 3, "each": 2, "ring": [0]}],
+    ["Put a string around 1 plate.", {"k": "grp", "n": 3, "each": 2, "ring": [0]}],
     ["Count the plates, not the counters. How many plates?", {"k": "grp", "n": 3, "each": 2, "ring": [0], "names": ["1", "?", "?"]}],
     ["There are 3 equal groups.", {"k": "grp", "n": 3, "each": 2, "ring": [0], "names": ["1", "2", "3"]}]
    ],

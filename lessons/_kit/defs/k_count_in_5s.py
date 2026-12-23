@@ -102,7 +102,7 @@ L["guide"] = guide(
            "Shade the 5s on a hundred square: they end in 5 or 0.", "Fill missing numbers forwards, then backwards."],
     ido_watch=["<b>Counts 1 by 1:</b> “Count the whole hand: 5.”", "<b>Says 16 after 15:</b> “One more GROUP of 5.”"],
     talk="Partner A taps each group; partner B says the 5s number. Swap.",
-    wedo_watch=["<b>Counting back adds 5:</b> “Back means 5 less.”", "<b>Agrees with Jassim:</b> “Look at the hundred square. Is 21 shaded?”"],
+    wedo_watch=["<b>Counting back adds 5:</b> “Back means 5 less.”", "<b>Agrees with Jassim:</b> “Look at the last digit. Does 21 end in 5 or 0?”"],
     stuck="Count 3 hands to 15 together, then carry on.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: count on in 5s to 25 with hands and tracks. Leave counting back and the hundred square until counting on is secure.",
@@ -145,7 +145,7 @@ fin(L, {
         N("In this problem we count back.", "30, 25, 20, 15, 10: each is 5 less.", ["Say 30, 25.", "5 less: 20.", "After 15: 10."],
           "Frame: “Counting back, 5 less.”", "Fold fingers down 5 at a time.", "Writing 35. Response: “Back means less.”", tools=[NL5(10, 30)]),
         N("In this problem we check Jassim.", "Numbers in the 5s end in 5 or 0, so 21 is wrong. After 15 comes 20.", ["Say 5, 10, 15.", "Next is 20.", "Circle False."],
-          "Frame: “Jassim is wrong. After 15 comes 20.”", "Hundred square with 5s shaded.", "Circling True. Response: “Is 21 shaded?”", tools=[HS(1, 30)]),
+          "Frame: “Jassim is wrong. After 15 comes 20.”", "Hundred square with 5s shaded.", "Circling True. Response: “Does 21 end in 5 or 0?”", tools=[HS(1, 30)]),
     ],
     "youdo": [
         N("In this problem we count hands.", "4 hands: 5, 10, 15, 20.", ["Point to each hand.", "Say the 5s.", "Write 10, 15, 20."],

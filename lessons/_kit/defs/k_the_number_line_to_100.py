@@ -126,7 +126,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Let students point first. Help: count the empty spaces in the ten frame; find both numbers on a number track; count on from 5 with fingers; count in 10s with ten rods.")
 for p, g in zip(L["prereq"], [
     _gd(point="Counting on, each number is 1 more; after 69 the ones start again and the tens grow: 70.", say="“68, 69, what comes next?”", ell="Choral count; stretch “seven-TY”.", tier2="Count beads on a bead string.",
-        watch="Circling 610. Response: “After 69 comes seventy: 70.”"),
+        watch="Writing 610. Response: “After 69 comes seventy: 70.”"),
     _gd(point="After 79 we have 10 more ones, which make a new ten: 80.", say="“What comes after 79?”", ell="Frame: “After 79 comes 80.”", tier2="Say 77, 78, 79, 80 slowly together.",
         watch="Saying 70. Response: “79, then a new ten: eighty.”", stuck="Gate: if this breaks, run the instructional assistant pre-teach chalk line first."),
     _gd(point="Each mark is the next number, so we count on mark by mark: 26, 27, 28.", say="“Touch each mark and say the number.”", ell="Teach “mark”: point to one small line.", tier2="Put a counter on each mark as you count.",

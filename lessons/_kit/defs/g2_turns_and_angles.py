@@ -156,7 +156,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: clockwise, countercl
 
 attach(L, {
     "prereq": [
-        N("In this problem we count in 5s.", "The minute hand counts in 5s round the clock: 30 is next.", ["Say 15, 20, 25.", "Add 5: 30."],
+        N("In this problem we count in 5s.", "The minute hand counts in 5s around the clock: 30 is next.", ["Say 15, 20, 25.", "Add 5: 30."],
           "Frame: “After 25 comes 30.”", "Count around a clock face in 5s.", "Writing 26. Response: “We count in 5s.”", tools=[{"k": "numberline", "from": 0, "to": 60, "step": 5}]),
         N("In this problem we find half.", "Half is 1 of 2 equal parts: 8 split into 2 equal groups is 4 and 4.", ["Share 8 into 2 groups.", "Each group: 4."],
           "Frame: “Half of 8 is 4.”", "Share 8 counters.", "Writing 16 (double). Response: “Half is smaller.”", tools=[{"k": "counters", "n": 8}]),
@@ -177,7 +177,7 @@ attach(L, {
         N("In this problem we find where the arrow faces.", "A half turn from N: S.", ["Start at N.", "Turn 2 quarters.", "Face S."], "Frame: “It faces S now.”",
           "Turn your body.", "Saying E. Response: “A half turn is 2 quarters.”", tools=[TU(2)]),
         N("In this problem the clock hand turns.", "12 to 3 is a quarter of the clock face, clockwise.", ["Start at 12.", "Move to 3: 1 quarter.", "Clockwise."],
-          "Frame: “The minute hand makes a quarter turn clockwise.”", "Turn the geared clock hand.", "Saying half turn. Response: “Is 3 halfway round?”", tools=[CL("12:15")]),
+          "Frame: “The minute hand makes a quarter turn clockwise.”", "Turn the geared clock hand.", "Saying half turn. Response: “Is 3 halfway around?”", tools=[CL("12:15")]),
         N("In this problem we check what Wafa says.", "A half turn is 2 quarters either way: both end facing the opposite way, S. Wafa is right.",
           ["Turn half clockwise: S.", "Turn half counterclockwise: S.", "The same place."], "Frame: “Wafa is right because ___.”",
           "Do both turns with your body.", "Saying no. Response: “Where do you face after each one?”", tools=[TU(2), TU(2, "counterclockwise")]),
@@ -191,7 +191,7 @@ attach(L, {
           "Turn your body.", "Circling N. Response: “Clockwise from E goes down.”", tell="“Follow the orange arrow.”", tools=[TU(1, s="right")]),
         N("In this problem we use a three-quarter turn.", "★★ 3 quarters counterclockwise from N: W, S, E.", ["Start at N.", "Turn 1 quarter: W.", "2: S.", "3: E."],
           "Frame: “It faces E now.”", "Turn your body and count.", "Circling W. Response: “Count 3 quarters.”", tell="“Count each quarter turn.”", tools=[TU(3, "counterclockwise")]),
-        N("In this problem the clock hand turns.", "★★ 12 to 6 is halfway round: a half turn clockwise.", ["Start at 12.", "Move to 6.", "Half the clock: a half turn."],
+        N("In this problem the clock hand turns.", "★★ 12 to 6 is halfway around: a half turn clockwise.", ["Start at 12.", "Move to 6.", "Half the clock: a half turn."],
           "Frame: “The minute hand makes a half turn clockwise.”", "Turn the geared clock.", "Circling quarter. Response: “Is 6 a quarter or half way around?”",
           tell="“Clock hands always turn clockwise.”", tools=[CL("12:30")]),
         N("In this problem we check 3 sentences.", "★★ 4 quarters = full; a full turn faces the same way; 2 quarters = half.", ["Read one sentence.", "Do it with your body.", "Circle True or False."],
@@ -251,7 +251,7 @@ _add_support(L, {
               _S(["Face the E wall.", "Turn to face the W wall. Count the quarters: 2."], ["Draw the turn on a compass from E to W.", "2 quarters: a half turn."], "“2 quarter turns make a half turn.”",
                  [TUE("half", "clockwise", "E")]),
               BODY("quarter", "clockwise", "E", "S"), BODY("three-quarter", "counterclockwise", "N", "E"), HAND(12, 6, "half", "12:30"),
-              _S(["Do 4 quarter turns: back where you started.", "Do 2 quarter turns: you face the opposite way."], ["Draw 4 quarters round a circle: a full turn.", "Draw 2 quarters: a half turn."],
+              _S(["Do 4 quarter turns: back where you started.", "Do 2 quarter turns: you face the opposite way."], ["Draw 4 quarters around a circle: a full turn.", "Draw 2 quarters: a half turn."],
                  "“Turn your body to check each one.”", [{"k": "turns", "turn": "full", "end": True}, {"k": "turns", "turn": "half", "end": True}]),
               _S(["Face W. Make a quarter turn clockwise: N.", "Make a half turn: S."], ["Draw a compass.", "Draw turn 1 (W to N), then turn 2 (N to S)."], "“Step 1: the first turn. Step 2: the second turn.”",
                  [TUE("quarter", "clockwise", "W"), TUE("half", "clockwise", "N")]),

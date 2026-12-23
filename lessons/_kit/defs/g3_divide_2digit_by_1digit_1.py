@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“One row for each group. Share the tens equally.”</li><li>“Now share the ones. How many in one row?”</li><li>“A ten is left over. Exchange it for 10 ones.”</li></ul>
 <h4>Routine</h4><p>Read it, share it (tens, then ones), exchange if needed, read one row, check with ×.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>84 ÷ 4: no exchange. Share tens, share ones, read one row: 21.</li><li>96 ÷ 4: 1 ten left. Exchange it: 16 ones. 24.</li><li>51 ÷ 3: 2 tens left. Exchange: 21 ones. 17.</li></ol>
-<h4>Watch for</h4><ul><li><b>Dividing the tens as ones</b> (96 ÷ 3 as 9 ÷ 3 = 3): “9 tens ÷ 3 = 3 tens. That is 30.”</li><li><b>Unequal rows:</b> deal one to each row, round and round.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Dividing the tens as ones</b> (96 ÷ 3 as 9 ÷ 3 = 3): “9 tens ÷ 3 = 3 tens. That is 30.”</li><li><b>Unequal rows:</b> deal one to each row, around and around.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A deals the tens and ones, partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Ali (52 ÷ 4, “I can't”):</b> “Exchange the ten for 10 ones, then share.”</li><li><b>50 and 7 for ÷ 3:</b> “Which parts are in the 3 times table?”</li></ul>
 <h4>If stuck</h4><p>No-exchange first (66 ÷ 3). Forced choice: “Does the ten share equally? Yes or no?”</p>""",
@@ -153,7 +153,7 @@ for p, g in zip(L["ido"], [
         tools=[PVC(84), PW(84, [80, 4]), SH(84, 4, 21)],
         point="One row is one group, so one row is the answer. 2 tens and 1 one is 21.", say="“Share the tens. Now share the ones. How many in one row?”",
         student="“8 tens ÷ 4 = 2 tens each. 4 ones ÷ 4 = 1 one each.”",
-        ell="Point to one row as you say “one group”.", tier2="Deal real counters, one to each row, round and round.",
+        ell="Point to one row as you say “one group”.", tier2="Deal real counters, one to each row, around and around.",
         watch="Sharing the ones first. Response: “Start with the tens.”"),
     _gd(intro="In this problem we share 96 into 4 groups. A ten is left over.",
         steps=["Share the 9 tens: 2 tens in each row.", "1 ten is left. Exchange it for 10 ones.", "Now 16 ones. Share them: 4 in each row.", "Read one row: 24."],

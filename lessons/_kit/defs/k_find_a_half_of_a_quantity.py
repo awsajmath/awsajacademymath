@@ -126,7 +126,7 @@ fin(L, {
     ],
     "ido": [
         N("In this problem we find half of 8 candies.", "We share 8 into 2 equal groups: 4 and 4. 1 group is half, so half of 8 is 4.",
-          ["Deal 1 sweet to each plate.", "Keep going until none are left.", "Check: 4 and 4, equal.", "Count 1 plate: 4."],
+          ["Deal 1 candy to each plate.", "Keep going until none are left.", "Check: 4 and 4, equal.", "Count 1 plate: 4."],
           "Gesture “half”: 1 hand up of 2.", "Real counters and 2 plates.", "Writing 8. Response: “Half is only 1 of the 2 groups.”",
           say="“Share it into 2 equal groups. 1 group is half.”", student="“Half of 8 is 4.”", tools=[SHARE(8, 2, "sweets")]),
     ],

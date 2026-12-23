@@ -17,7 +17,7 @@
   "9df31d152f": "× has *priority*. | 6 × 2 = 12. / 10 + 12 = [22], not 32. / Lulwa is [not right].",
   "e5955c30c8": "+ and − are / on the *same level*. / I go left to right. | 10 − 3 = [7]. / [7] + 4 = [11].",
   "ac49e642fe": "× has *greater priority* / than +. | 3 × 5 = [15]. / 4 + [15] = [19].",
-  "9ca7c3b588": "*Brackets* change / the order. | [(35 − 27)] ÷ 2 = 4. / [(3 + 2)] × 4 = 20.",
+  "daaee72922": "*Brackets* change / the order. | [(35 − 27)] ÷ 2 = 4. / [(3 + 2)] × 4 = 20.",
   "193737e1ed": "3 friends get 7 each. / × has *greater priority*. | 35 − 3 × 7 / = 35 − [21] / = [14].",
   "c7a013a2a8": "× has *greater priority* / than +. | 9 × 13 = [117]. / 25 + [117] = [142].",
   "4fe5c61838": "*Brackets* come first. | [(5 + 5)] × 5. / [10] × 5 = [50].",
