@@ -4773,8 +4773,8 @@
         if (re === ASKIS ? !o.last || /[<>]/.test(t) || !A.includes(r) || P.includes(r) || was(r, said + ' ' + head, true) : re === ASKPH && P.includes(r) && !A.includes(r) || told ? true : o.last || re === ASKFR ? was(r, said) : (said + ' ' + head.slice(0, m.index)).includes(m[0].replace(/\u2044/g, '/'))) continue;   // worked out before; "So the total is 76": only an answer nobody has said yet
         if (re === ASKFR && (P.includes(r) || was(r, said + ' ' + head.slice(0, m.index), true))) continue;
         const ops = vals(m[1]), place = /\b(?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths):\s*$/i.test(t.slice(0, m.index));   // "Tens: 2 + 3 = 5": digits, not the problem's own numbers
-        if (re === ASKEQ && !place && P.includes(r) && !ops.every(x => P.includes(x))) {   // "8 + 7 = 15" for "8 + ? = 15": the part is what is found
-          const z = ops.findIndex(x => A.includes(x) && !P.includes(x)); if (z >= 0 && was(ops[z], said + ' ' + t.slice(0, m.index), true)) continue;
+        if (re === ASKEQ && !place && (P.includes(r) || (o.last && !A.includes(r) && ops.some(x => /\//.test(x) && A.includes(x)))) && !ops.every(x => P.includes(x))) {   // "8 + 7 = 15" for "8 + ? = 15": the part is what is found
+          const z = ops.findIndex(x => A.includes(x) && !P.includes(x)); if (z >= 0 && was(ops[z], (said + ' ' + t.slice(0, m.index)).replace(/\u2044/g, '/').replace(/(\d) (\d+\/\d+)/g, (y, w, f) => f === ops[z] ? w : y), true)) continue;
           if (z >= 0) {
           let q = 0; for (const y of t.slice(m.index, at).replace(/\u2044/g, '/').matchAll(NV)) if (q++ === z) { const i = m.index + y.index; put({ text: t.slice(0, i) + '?' + t.slice(i + y[0].length, end) + '.', res: ops[z], more: [], at: end }); break; }
           break; } }
@@ -4796,7 +4796,7 @@
     const was = {}; (before || []).forEach(x => { was[x] = (was[x] || 0) + 1; });
     const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w, eq) => { if (eq && !t.children.length) { const c = t.textContent, i = c.lastIndexOf('=') + 1; if (has(c.slice(i), n)) { t.textContent = c.slice(0, i) + c.slice(i).replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); return; } } const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
     const fresh = [...host.querySelectorAll('svg text')].filter(t => { const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
-    if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
+    if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : ask.res === '1' && mine.length > 2 ? [] : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
     fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
   }
   // an answer that takes the place of a ? stays inside its box: the letters get smaller (360 ran over a box drawn for one digit)
