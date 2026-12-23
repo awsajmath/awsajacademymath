@@ -99,6 +99,10 @@
     Q => { const m = Q.W.match(/(\d+)([a-z]) \+ (\d+) = (\d+)/); if (!m || !/solve/i.test(Q.W)) return null; const [k, l, c, t] = [+m[1], m[2], +m[3], +m[4]], u = t - c; if (u % k) return null; return [sum(`${t} − ${c}`, `Take away the ${c} extra. So ${k}${l} = ${b(u)}.`), sum(`${u} ÷ ${k}`, `Share by ${k}. So ${l} = ${b(u / k)}.`)]; },
     // a factor tree: 30 = 2 × 15, 15 = 3 × 5
     Q => { if (!/factor tree/i.test(Q.W)) return null; const m = Q.W.match(/(?:factors of|tree for) (\d+)/i); if (!m) return null; const T = +m[1]; let a = T; const L = [], P = [], sp = v => { for (let i = 2; i * i <= v; i++) if (v % i === 0) return i; return v; };
+      // the first split drawn in the tree: 45 → 9 × 5, then 9 → 3 × 3
+      const g = Q.K.match(re(`^\\s*${T} → (\\d+) × (\\d+) →`));
+      if (g && g[1] * g[2] === T) { const todo = [T], S = v => v === T ? [+g[1], +g[2]] : [sp(v), v / sp(v)]; while (todo.length) { const v = todo.shift(), [q, w] = S(v); L.push([q, w, v]); [q, w].forEach(k => sp(k) === k ? P.push(k) : todo.push(k)); } P.sort((x, y) => x - y);
+        return L.map(([q, w, v], i) => sum(`${q} × ${w}`, `${v} = ${q} × ${w}.${i === L.length - 1 ? ` All prime now. So ${T} = ${b(P.join(' × '))}.` : ` Next, split ${b(L[i + 1][2])}.`}`)); }
       while (sp(a) !== a) { const q = sp(a); P.push(q); L.push([q, a / q, a]); a /= q; } P.push(a); return L.map(([q, r, v], i) => sum(`${q} × ${r}`, `${v} = ${q} × ${r}.${i === L.length - 1 ? ` All prime now. So ${T} = ${b(P.join(' × '))}.` : ` Next, split ${b(r)}.`}`)); },
     // prime numbers, one number at a time
     Q => { const m = Q.W.match(/which (?:numbers )?are prime(?: numbers)?\?(?: Circle(?: them| all)?\.?)?\s*([\d ,]+)$/i); if (!m) return null; return nums(m[1]).map(a => ({ x: String(a), t: `Is ${a} prime?`, n: [a], v: [], a: /./.test(Q.K) && nums(Q.K).includes(a) ? 'Yes' : 'No', lead: 'Look for factors.' })); },
@@ -123,7 +127,7 @@
       if (!(Z > A)) return null; const inn = v => v >= A && v <= Z;
       if (/left of|to the left|right of/i.test(Q.W)) { all(Q.W, '(?:does|Is|^|\\. |right )\\s*(\\d[\\d,]*) (?:go\\b|is to the left|to the left)').forEach(m => { if (inn(num(m[1]))) L.push(mk(num(m[1]), 'side', A, Z)); }); if (L.length) return L; }
       const w = Q.W.match(/(?:which arrow shows|arrow to estimate|estimate where|arrows? for) ([\d, and]+)/i); if (w) { const V = nums(w[1]).filter(inn); return V.map(v => mk(v, 'put', A, Z)); }
-      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A|estimate/i.test(Q.W) && !/True|Yes|same number/.test(Q.W)) { const ab = Q.K.match(/\bAbout ([\d,]*\d)/), V = ab ? [num(ab[1])] : uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
+      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A|estimate/i.test(Q.W) && !/True|Yes|same number/.test(Q.W)) { const ab = Q.K.match(/\bAbout ([\d,]*\d)/), V = ab ? [num(ab[1])] : uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈|\\b[A-D]) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
       return null;
     },
     // numbers below zero: order, the coldest, the greater one
@@ -151,7 +155,11 @@
     // "Write one fraction equal to 4/6."
     Q => { const m = Q.W.match(/one fraction equal to (\d+)\/(\d+)/i); if (!m) return null; const g = gcd(+m[1], +m[2]), n = g > 1 ? m[1] / g : m[1] * 2, d = g > 1 ? m[2] / g : m[2] * 2; return [{ x: `${m[1]}/${m[2]} = ?/${d}`, t: `${m[1]}/${m[2]} = ?/${d}`, n: [m[1] / m[2]], v: [n / d], a: `${n}/${d}`, lead: 'Find an equal fraction.', fin: `One answer is ${b(`${n}/${d}`)}.` }]; },
     // the rest of 1 whole: "5/9 + _/9 = 1"
-    Q => { const m = Q.W.match(/(?<!\d |[\d/])(\d+)\/(\d+) \+ \/(\d+) = 1(?![\d/])/); return m && m[2] === m[3] && +m[1] < +m[2] ? [{ x: `${m[1]}/${m[2]} + ? = 1`, t: `${m[1]}/${m[2]} + ?/${m[2]} = 1`, n: [m[1] / m[2]], v: [(m[2] - m[1]) / m[2]], a: `${m[2] - m[1]}/${m[2]}`, lead: 'Make 1 whole.' }] : null; },
+    Q => { const m = Q.W.match(/(?<!\d |[\d/])(\d+)\/(\d+) \+ (?:\/(\d+) )?= 1(?![\d/])/); return m && (!m[3] || m[2] === m[3]) && +m[1] < +m[2] ? [{ x: `${m[1]}/${m[2]} + ? = 1`, t: `${m[1]}/${m[2]} + ?/${m[2]} = 1`, n: [m[1] / m[2]], v: [(m[2] - m[1]) / m[2]], a: `${m[2] - m[1]}/${m[2]}`, lead: 'Make 1 whole.' }] : null; },
+    // "1/2 = 4" with the empty box over the 4, and the key 2
+    Q => { const m = Q.W.match(/(?<![\d/])(\d+)\/(\d+)\s*=\s*(\d+)\s*$/), k = m && Q.K.match(/^\s*(\d+)\s*\.?\s*$/); return k && k[1] * m[2] === m[1] * m[3] ? [{ x: `${m[1]}/${m[2]} = ?/${m[3]}`, t: `${m[1]}/${m[2]} = ?/${m[3]}`, n: [m[1] / m[2]], v: [k[1] / m[3]], a: `${k[1]}/${m[3]}`, lead: 'Find the equal fraction.' }] : null; },
+    // fraction sums drawn in the picture, each with its answer open: "3 5/7 − 2/7 =", "9 4/9 − 5 ="
+    Q => { const L = uniq(all(Q.W, '(?<![\\d/.,])(?<![+−×÷(]\\s?)(' + X + ')\\s*=(?!\\s*[\\d/]+\\s*[+−×÷]?\\s*$)').map(m => m[1])).filter(x => /\//.test(x)), K = nums(Q.K); return L.length && K.length && L.every(x => K.some(k => same(k, val(x)))) ? L.map(x => sum(x)) : null; },
     // "Convert 107/10 by dividing."
     Q => { const m = Q.W.match(/convert (\d+)\/(\d+) by dividing/i); if (!m) return null; const q = Math.floor(m[1] / m[2]), r = m[1] % m[2]; return [Object.assign(sum(`${m[1]} ÷ ${m[2]}`, `So ${m[1]}/${m[2]} = ${b(`${q} ${r}/${m[2]}`)}.`), r ? { v: [q, r], a: `${q} r ${r}` } : {})]; },
     // a chain of fraction sums, 2 numbers at a time: "1/2 − 3/16 − 1/4", "5/6 + 11/9 − 1/2", "2/3 + 2/3 × 3"
@@ -169,7 +177,7 @@
     // a fraction is a division: "3 ÷ 4 = _", "2/3 = _ ÷ _", “3/5 = 5 ÷ 3”, "Which is the same as 7 ÷ 8?"
     Q => { if (!/÷/.test(Q.W + Q.K) || !/[a-z]/i.test(Q.W)) return null; const dec = /decimal|\d\.\d/i.test(Q.W + Q.K), L = [], put = (a, c, fin) => { if (a > 0 && c > 1 && a < c && !L.some(o => o.x === `${a} ÷ ${c}`)) L.push(Object.assign(sum(`${a} ÷ ${c}`, fin), dec ? {} : { a: `${a}/${c}` })); };
       if (dec) { all(Q.W, '(?<![\\d/])(\\d+)/(\\d+) =(?: (\\d+) ÷ (\\d+) =)?(?: (\\d*\\.\\d+))?').forEach(m => { const v = +(m[1] / m[2]).toFixed(6); put(+m[1], +m[2], `So ${m[1]}/${m[2]} = ${b(v)}.${m[5] && /True/.test(Q.W) ? ` ${b(same(+m[5], v) ? 'True.' : `False.`)}` : ''}`); }); return L; }
-      all(Q.W, '(?<![\\d/])(\\d+)/(\\d+) = ?(?:(\\d+) )?÷ ?(\\d+)?').forEach(m => put(+m[1], +m[2], `So ${m[1]}/${m[2]} = ${b(`${m[1]} ÷ ${m[2]}`)}.${m[3] && +m[3] !== +m[1] ? ` It is not ${m[3]} ÷ ${m[4]}.` : ''}`)); all(Q.W, '(?<![\\d/.])(\\d+) ÷ (\\d+)(?![\\d.])').forEach(m => put(+m[1], +m[2], '')); return L; },
+      all(Q.W, '(?<![\\d/])(\\d+)/(\\d+) = ?(?:(\\d+) )?÷ ?(\\d+(?![\\d/]))?').forEach(m => put(+m[1], +m[2], `So ${m[1]}/${m[2]} = ${b(`${m[1]} ÷ ${m[2]}`)}.${m[3] && +m[3] !== +m[1] ? ` It is not ${m[3]} ÷ ${m[4]}.` : ''}`)); all(Q.W, '(?<![\\d/.])(\\d+) ÷ (\\d+)(?![\\d.])').forEach(m => put(+m[1], +m[2], '')); return L; },
     // "Is 5/4 greater than 1 or less than 1?"
     Q => { const m = Q.W.match(/Is (\d+\/\d+) (?:greater|less) than 1\b/i); return m ? [{ x: `${m[1]}, 1`, t: `Compare ${m[1]} and 1.`, n: [num(m[1])], v: [], a: `${m[1]} ${num(m[1]) > 1 ? '>' : num(m[1]) < 1 ? '<' : '='} 1`, lead: '', fin: `${m[1]} is ${b(num(m[1]) > 1 ? 'greater' : 'less')} than 1.` }] : null; },
     // a missing first or second number: "_ − 40 = 255", "487 − _ = 417"

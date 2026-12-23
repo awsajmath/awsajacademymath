@@ -958,12 +958,12 @@
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
-    if (own || !window.AwsajProbParts) return null;
-    // no plan at all: the problem read again as small sums (probparts.js)
+    if (!window.AwsajProbParts) return null;
+    // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
     const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
-    for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { const r = fitParts(ctx, null, R); if (r) return r; }
+    for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2) continue; const r = fitParts(ctx, own, R); if (r) return r; }
     return null;
   }
   // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
@@ -1015,7 +1015,7 @@
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
     if (ctx.dplan && ctx.part && ctx.part.fin) {
-      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
+      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
     }
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
