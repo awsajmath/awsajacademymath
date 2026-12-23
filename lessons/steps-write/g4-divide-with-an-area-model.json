@@ -423,13 +423,6 @@
    "4 times 3 tens is 12 tens."
   ],
   "answer": "4 × 30 = 120.",
-  "pic": {
-   "fp": "9iqt4d",
-   "see": [
-    ["Look at the money. There are 4 rows. Each row is 3 notes of QR 10. That is QR 30.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]]]}],
-    ["4 × 30 is 4 rows of 3 tens. Count the notes. Each note is 1 ten.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["t", "? tens", "n", 28]]}],
-    ["So find 4 × 3 tens. Write how much money it is.", [{"k": "gk", "p": [["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]], ["mon", ["n10", "n10", "n10"]]]}, {"k": "eq", "rows": ["4 × 30 = ? tens = ?"]}]]
-   ]
-  }
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["t", "3 tens", "n", 28]]}, {"k": "gk", "p": [["b10", 0, 3, 0], ["b10", 0, 3, 0], ["b10", 0, 3, 0], ["b10", 0, 3, 0], ["eq", "4 × 3 tens = ? tens", 34]]}, [{"k": "pv", "cols": "H T O", "rows": [["4 × 3", "12"], ["4 × 30", "120"]], "move": [0, 1]}, {"k": "eq", "rows": ["4 × 30 = 120"]}]]
  }
 }
