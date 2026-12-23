@@ -7137,6 +7137,119 @@
 "how": "a lesson problem with new numbers",
 "numbers_changed": {}
 }
+},
+"NW-A5": {
+"student": "<div data-q=\"youdo-2\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.OA.A.1 · K.OA.A.2</span><span class=\"num\">3</span><span class=\"prompt\">Count the yellow counters. Circle how many were added.</span></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374.0 300.0\" width=\"374.0\" height=\"300.0\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:249.408px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><g transform=\"translate(3,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"40\" cy=\"40\" r=\"25.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"76\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"112\" cy=\"40\" r=\"25.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"184\" cy=\"40\" r=\"25.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"220\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"256\" cy=\"40\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"292\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"328\" cy=\"40\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"4\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"40\" cy=\"112\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"76\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"112\" cy=\"112\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"184\" cy=\"112\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"220\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"292\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/></g><g transform=\"translate(0,188) scale(1) translate(-0,-0)\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"104\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"49.0\" y=\"78.32\" font-family=\"Andika, sans-serif\" font-size=\"62\" font-weight=\"700\" text-anchor=\"middle\">3</text></g><g transform=\"translate(138,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"104\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"49.0\" y=\"78.32\" font-family=\"Andika, sans-serif\" font-size=\"62\" font-weight=\"700\" text-anchor=\"middle\">8</text></g><g transform=\"translate(276,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"104\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"49.0\" y=\"78.32\" font-family=\"Andika, sans-serif\" font-size=\"62\" font-weight=\"700\" text-anchor=\"middle\">5</text></g></g></svg></div></div>",
+"key": "<div data-q=\"youdo-2\" class=\"cell youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">K.OA.A.1 · K.OA.A.2</span><span class=\"num\">3</span><span class=\"prompt\">Count the yellow counters. Circle how many were added.</span></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 374.0 300.0\" width=\"374.0\" height=\"300.0\" style=\"max-height:none !important;max-width:none !important;width:310.929px;height:249.408px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:38.0mm\"><g transform=\"translate(3,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"40\" cy=\"40\" r=\"25.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"76\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"112\" cy=\"40\" r=\"25.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"184\" cy=\"40\" r=\"25.92\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"220\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"256\" cy=\"40\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"292\" y=\"4\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"328\" cy=\"40\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"4\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"40\" cy=\"112\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"76\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"112\" cy=\"112\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"148\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"184\" cy=\"112\" r=\"25.92\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"220\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"292\" y=\"76\" width=\"72\" height=\"72\" fill=\"#fffdf6\" stroke=\"#222\" stroke-width=\"2.6\"/></g><g transform=\"translate(0,188) scale(1) translate(-0,-0)\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"104\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"49.0\" y=\"78.32\" font-family=\"Andika, sans-serif\" font-size=\"62\" font-weight=\"700\" text-anchor=\"middle\">3</text></g><g transform=\"translate(138,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"104\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"49.0\" y=\"78.32\" font-family=\"Andika, sans-serif\" font-size=\"62\" font-weight=\"700\" text-anchor=\"middle\">8</text></g><g transform=\"translate(276,0) scale(1) translate(-0,-0)\"><rect x=\"4\" y=\"4\" width=\"90\" height=\"104\" rx=\"12\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"49.0\" y=\"78.32\" font-family=\"Andika, sans-serif\" font-size=\"62\" font-weight=\"700\" text-anchor=\"middle\">5</text></g></g></svg></div><div class=\"knote krow\">Answer: 5 (on the right)</div></div>",
+"item": {
+"ccss": [
+"K.OA.A.1",
+"K.OA.A.2"
+],
+"prompt": "Count the yellow counters. Circle how many were added.",
+"form_prompt": "Count the yellow counters. Circle how many were added.",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "5",
+"accept": [
+"5"
+],
+"paper_answer": "5",
+"answer_full": "5 (on the right)",
+"help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+"read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"source_lesson": {
+"id": "PK_How_many_did_I_add",
+"title": "How many did I add",
+"url": "/lessons/pk-how-many-did-i-add/",
+"week": "W29",
+"problem": "You Do 1",
+"helper": "stack",
+"slug": "pk-how-many-did-i-add"
+},
+"how": "a lesson problem with new numbers",
+"numbers_changed": {}
+}
+},
+"NW-S4": {
+"student": "<div data-q=\"youdo-1\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.NF.A.1</span><span class=\"num\">2</span><span class=\"prompt\">How much of the bar is shaded? Write the fraction.</span></div><div class=\"vis\"><svg data-wp=\"2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 130\" width=\"280\" height=\"130\" style=\"max-height:none !important;max-width:none !important;width:449.208px;height:208.561px;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><rect data-cell=\"0\" x=\"10\" y=\"10\" width=\"65\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"75\" y=\"10\" width=\"65\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"140\" y=\"10\" width=\"65\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"205\" y=\"10\" width=\"65\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 114\" width=\"74\" height=\"114\" style=\"max-height:none !important;max-width:none !important;width:84px;height:129px;margin-left:auto !important;margin-right:auto !important\"><line x1=\"8.0\" y1=\"56.0\" x2=\"66.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg></div></div>",
+"key": "<div data-q=\"youdo-1\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.NF.A.1</span><span class=\"num\">2</span><span class=\"prompt\">How much of the bar is shaded? Write the fraction.</span></div><div class=\"vis\"><svg data-wp=\"2\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 130\" width=\"280\" height=\"130\" style=\"max-height:none !important;max-width:none !important;width:449.208px;height:208.561px;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><rect data-cell=\"0\" x=\"10\" y=\"10\" width=\"65\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"75\" y=\"10\" width=\"65\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"140\" y=\"10\" width=\"65\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"205\" y=\"10\" width=\"65\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 114\" width=\"74\" height=\"114\" style=\"max-height:none !important;max-width:none !important;width:84px;height:129px;margin-left:auto !important;margin-right:auto !important\"><line x1=\"8.0\" y1=\"56.0\" x2=\"66.0\" y2=\"56.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"9.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.0\" y=\"61.0\" width=\"50.0\" height=\"42.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"37\" y=\"40\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#c62828\" text-anchor=\"middle\">3</text><text x=\"37\" y=\"92\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"28\" fill=\"#c62828\" text-anchor=\"middle\">4</text></svg></div></div>",
+"item": {
+"ccss": [
+"3.NF.A.1"
+],
+"prompt": "How much of the bar is shaded? Write the fraction.",
+"form_prompt": "How much of the bar is shaded? Write the fraction.",
+"form": "as on paper",
+"kind": "text",
+"choices": [],
+"answer": "3/4",
+"accept": [
+"3/4",
+"3 / 4"
+],
+"paper_answer": "3/4",
+"answer_full": "3/4",
+"help": "Say: \"How much of the bar is shaded? Write the fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"How much of the bar is shaded? Write the fraction.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ parts",
+"scoring": "auto",
+"picture": true,
+"source_lesson": {
+"id": "G3_Understand_the_whole",
+"title": "Understand the whole",
+"url": "/lessons/g3-understand-the-whole/",
+"week": "W17",
+"problem": "You Do 1",
+"helper": "BAR",
+"slug": "g3-understand-the-whole"
+},
+"how": "a lesson problem with new numbers",
+"numbers_changed": {}
+}
+},
+"NW-M1": {
+"student": "<div data-q=\"youdo-8\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.A.4</span><span class=\"num\">9</span><span class=\"prompt\">Find the missing number.</span></div><p class=\"ans big\" style=\"font-size:11.50mm\"><span class=\"u nu\">4 × <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:11.64mm;width:11.64mm;--dsq:11.64mm\"><span class=\"dc\"></span></span> = 20</span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-8\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.A.4</span><span class=\"num\">9</span><span class=\"prompt\">Find the missing number.</span></div><p class=\"ans big\" style=\"font-size:11.50mm\"><span class=\"u nu\">4 × <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:11.64mm;width:11.64mm;--dsq:11.64mm\"><span class=\"dc\"><span class=\"kd\">5</span></span></span> = 20</span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"ccss": [
+"3.OA.A.4"
+],
+"prompt": "Find the missing number.",
+"form_prompt": "Find the missing number. 4 × ___ = 20",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "5",
+"accept": [
+"5"
+],
+"paper_answer": "5",
+"answer_full": "5",
+"help": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 20\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "4 × ___ = 20",
+"scoring": "auto",
+"picture": false,
+"source_lesson": {
+"id": "G3_Factor_pairs",
+"title": "Factor pairs",
+"url": "/lessons/g3-factor-pairs/",
+"week": "W11",
+"problem": "You Do 3",
+"helper": "",
+"slug": "g3-factor-pairs"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
 }
 },
 "places": [
@@ -11942,7 +12055,7 @@
 {
 "dir": "rung-multiplication-division-operations-pk",
 "form": "rung-postb",
-"n": "4",
+"n": "3",
 "was": "906ba0de3942",
 "q": "NW-G3",
 "fit": [
@@ -11959,9 +12072,10 @@
 "P",
 "E"
 ],
-"gap": 72.8,
-"kgap": 59.9,
-"old": "02-087"
+"old": "02-087",
+"gap": 71.4,
+"kgap": 58.5,
+"refit": true
 },
 {
 "dir": "rung-multiplication-division-operations-pk",
@@ -15353,6 +15467,274 @@
 "week": "W00",
 "pacings": [],
 "old": "asked twice in this form (9 and 10)"
+},
+{
+"dir": "rung-operations-algebra-pk",
+"form": "rung-pre",
+"n": "6",
+"q": "NW-A1",
+"was": "0b9c7cb04bee",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W29",
+"old": "PK_How_many_did_I_add"
+},
+{
+"dir": "rung-operations-algebra-pk",
+"form": "rung-post",
+"n": "5",
+"q": "NW-A2",
+"was": "20da55cb1a22",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W29",
+"old": "PK_How_many_did_I_add"
+},
+{
+"dir": "rung-operations-algebra-pk",
+"form": "rung-post",
+"n": "6",
+"q": "NW-A3",
+"was": "0b9c7cb04bee",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W29",
+"old": "PK_How_many_did_I_add"
+},
+{
+"dir": "rung-operations-algebra-pk",
+"form": "rung-postb",
+"n": "5",
+"q": "NW-A4",
+"was": "20da55cb1a22",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W29",
+"old": "PK_How_many_did_I_add"
+},
+{
+"dir": "rung-operations-algebra-pk",
+"form": "rung-postb",
+"n": "6",
+"q": "NW-A5",
+"was": "0b9c7cb04bee",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W29",
+"old": "PK_How_many_did_I_add"
+},
+{
+"dir": "rung-fractions-decimals-percentages-g3",
+"form": "rung-postb",
+"n": "1",
+"q": "NW-W4",
+"was": "486f0c012ef6",
+"fit": [
+0.6,
+0.85
+],
+"kfit": [
+0.5,
+0.85
+],
+"week": "W17",
+"old": "G3_Understand_the_whole",
+"kgap": 11.1
+},
+{
+"dir": "rung-fractions-decimals-percentages-g3",
+"form": "rung-postb",
+"n": "2",
+"q": "NW-S4",
+"was": "62d76c9cdf1e",
+"fit": [
+0.9,
+1
+],
+"kfit": [
+0.9,
+1
+],
+"week": "W17",
+"old": "G3_Understand_the_whole",
+"gap": 18.6,
+"kgap": 18.6
+},
+{
+"dir": "rung-measurement-k",
+"form": "rung-pre",
+"n": "7",
+"q": "NW-C1",
+"was": "7758f5f27eaa",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W16",
+"old": "K_Compare_capacity",
+"gap": 12.5,
+"kgap": 8.5
+},
+{
+"dir": "rung-measurement-k",
+"form": "rung-pre",
+"n": "8",
+"q": "04-086",
+"was": "31613bef5326",
+"fit": [
+0.7,
+1
+],
+"kfit": [
+0.6,
+1
+],
+"week": "W16",
+"old": "K_Compare_capacity",
+"kgap": 20.9
+},
+{
+"dir": "rung-multiplication-division-operations-g3",
+"form": "rung-postb",
+"n": "12",
+"q": "NW-M1",
+"was": "93721dbffdbe",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W11",
+"old": "G3_Factor_pairs"
+},
+{
+"dir": "rung-multiplication-division-operations-pk",
+"form": "rung-post",
+"n": "4",
+"q": "NW-G1",
+"was": "1d3a0445be29",
+"fit": [
+1.25,
+1
+],
+"kfit": [
+1.25,
+1
+],
+"week": "W33",
+"old": "PK_Grouping",
+"gap": 7.5
+},
+{
+"dir": "rung-multiplication-division-operations-pk",
+"form": "rung-postb",
+"n": "4",
+"q": "NW-G2",
+"was": "beb2f592dee6",
+"fit": [
+0.6,
+1
+],
+"kfit": [
+0.5,
+1
+],
+"week": "W33",
+"old": "PK_Grouping",
+"gap": 52.6,
+"kgap": 59.6
+},
+{
+"dir": "rung-statistics-data-g2",
+"form": "rung-pre",
+"n": "4",
+"q": "NW-P4",
+"was": "c661a01c4b5c",
+"fit": [
+0.7,
+0.72
+],
+"kfit": [
+0.7,
+0.72
+],
+"week": "",
+"old": "G2_Interpret_bar_charts"
+},
+{
+"dir": "rung-statistics-data-g2",
+"form": "rung-post",
+"n": "3",
+"q": "NW-P1",
+"was": "73f78e24f598",
+"fit": [
+1.25,
+1
+],
+"kfit": [
+1.25,
+1
+],
+"week": "",
+"old": "G2_Interpret_bar_charts",
+"gap": 14.2,
+"kgap": 14.2
+},
+{
+"dir": "rung-statistics-data-g2",
+"form": "rung-post",
+"n": "4",
+"q": "NW-P2",
+"was": "397963549593",
+"fit": [
+1.25,
+1
+],
+"kfit": [
+1.25,
+1
+],
+"week": "",
+"old": "G2_Interpret_bar_charts",
+"gap": 14.2,
+"kgap": 14.2
 }
 ]
 }
