@@ -196,6 +196,13 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     if (pl) tryOf(p).forEach((t, i) => { if (t) { pl.steps[i].try = t; if (t.hand) { const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } } });
     return pl;
   }
+  // one word as the answer: a choice of 2; True or False after the last sentence gets its question
+  function wordAsk(say) {
+    const C = window.AwsajCount; if (!C) return null; const up1 = w => w[0].toUpperCase() + w.slice(1).toLowerCase(), PR = { heavy: 'light', light: 'heavy', heavier: 'lighter', lighter: 'heavier', 'more cubes': 'fewer cubes', down: 'up', up: 'down' }, h = C.ends(say);
+    const t = h.replace(/<span class="dm-a">([^<]*)<\/span>\.?\s*$/, (m, w) => /^(true|false)$/i.test(w) ? `True or false? [[True|False:${up1(w)}]]` : /^(yes|no)$/i.test(w) ? `Yes or no? [[Yes|No:${up1(w)}]]` : m).replace(/<span class="dm-a">([^<]*)<\/span>/g, (m, w) => PR[w] ? `[[${[w, PR[w]].sort().join('|')}:${w}]]` : m);
+    return t !== h ? { ask: C.slotsOf(t) } : null;
+  }
+  window.AwsajWordAsk = wordAsk;
   /* Try it on the balance: the problem's own 2 things go on it, or cubes go on 1 at a time until it is level. The other
      steps are a choice: which one, yes or no */
   function tryOf(p) {
@@ -209,6 +216,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       if (a && b && a !== b && Z[2].win != null && Z[2].win < 2 && p.kind === 'compare' && !/ than the /.test(st[2].say)) { const up = /Up means/.test(st[2].say), W = [a, b].map(x => cap(x)); T[2] = { ask: `Which one is ${up ? 'lighter' : 'heavier'}? [[${W.join('|')}:${W[Z[2].win]}]]`, hint: up ? 'The lighter side goes up.' : 'The heavier side goes down.' }; } }
     if (p.kind === 'balanced') { const lv = !!Z[last].lv; T[0] = see(0, `Is one side down? [[Yes|No:${lv ? 'No' : 'Yes'}]]`); T[last] = { ask: `Is this scale balanced? [[Yes|No:${lv ? 'Yes' : 'No'}]]`, hint: 'Balanced means no side is down.' }; }
     if (p.kind === 'level') { T[0] = see(0, 'Is a side down? [[Yes|No:No]]'); T[last] = /level\./.test(st[last].say) ? { ask: 'Is the scale level? [[Yes|No:Yes]]' } : { ask: 'Do the 2 sides have the same mass? [[Yes|No:Yes]]' }; }
+    if (!T[last]) { const w = wordAsk(st[last].say); if (w) T[last] = w; }
     return T;
   }
   // the student's balance: the things or the cubes wait under it; the side with more goes down
@@ -677,6 +685,24 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   DRAW.lb = Z => { let q = `<path d="M130 236H470" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><path d="M190 240L170 306H430L410 240Z" fill="#e4e9ef" stroke="${INK}" stroke-width="5"/>${T(`${Z.win || Z.k * 16} ounces`, 300, 274, 34, Z.win ? BL : INK)}`; for (let i = 0; i < Z.k; i++) q += M('l' + i, `<path d="M${232 - 72 + i * 96} ${100}h80l14 128h-108z" fill="${PC.y[0]}" stroke="${YL}" stroke-width="5" stroke-linejoin="round"/>${T('1 pound', 200 + i * 96, 152, 20)}`) + M('z' + i, T('16 oz', 200 + i * 96, 192, 27, OR)); if (Z.win) q += M('cap', box(150, 14, 300, 56, 'a', `${Z.k} × 16 = ${Z.win}`, 34, 1)); return [q, 314]; };
   const dSand = DRAW.sand; DRAW.sand = Z => dSand({ ...Z, s: Z.S });
 
+  /* Try it on these balances: the student puts the 2 things on, or adds cubes 1 at a time until it is level */
+  function tryTask(p, pl) {
+    const C = window.AwsajCount; if (!C) return; const Z = p.steps.map(x => x.Z), n = Z.length, cl = x => JSON.parse(JSON.stringify(x)), none = k => !k || k.c === 0; let used = 0;
+    const put = (i, t) => { used = 1; pl.steps[i].try = Object.assign({ move: true }, t); const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); };
+    for (let i = 1; i < n - 1 && !used; i++) { const A = Z[i - 1], B = Z[i]; if (A.s !== 'bal' || B.s !== 'bal') continue; const q = x => x && x.c == null;
+      if (none(A.L) && none(A.R) && q(B.L) && q(B.R)) put(i, { ask: 'Put 1 thing on each side. Tap them.', start: S => { S.dm = { task: 1, Z: { s: 'bal', d: 0 } }; S.cm = { t: 'two', L: cl(B.L), R: cl(B.R), end: B.d }; }, check: S => !!(S.dm.Z.L && S.dm.Z.R) || 'Put 1 thing on each side.' });
+      else if (q(A.L) && q(B.L) && none(A.R) && B.R && B.R.c > 0 && B.R.c <= 10 && !B.R.off && /^(?:Add|Put)\b/.test(p.steps[i].say)) { const k = B.R.c, lv = !B.d;
+        put(i, { ask: lv ? 'Add cubes to the other side. Stop when it is level. Tap +.' : `Put ${k} cube${k === 1 ? '' : 's'} on the other side. Tap +.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: { c: 0 }, d: -1 }) }; S.cm = { t: 'cube', n: k, lv, end: B.d }; }, check: S => { const c = S.dm.Z.R.c; return c === k || (!c ? 'Tap + to put 1 cube on.' : lv ? c < k ? 'It is not level yet.' : 'Too many cubes. Take 1 off.' : `You put ${c}.`); } }); } }
+    pl.steps.forEach((x, i) => { const w = x.try === undefined ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; });
+  }
+  function drawTask(ctx) {
+    const C = window.AwsajCount, s = ctx.s, m = s.cm, Z = s.dm.Z; const set = () => { const c = Z.R ? Z.R.c : 0; Z.d = m.t === 'cube' ? (m.lv ? Math.sign(c - m.n) : c === m.n ? m.end : -1) : Z.L && Z.R ? m.end : Z.L ? -1 : Z.R ? 1 : 0; };
+    let [q, H] = DRAW.bal(Z);
+    if (m.t === 'cube') { q += C.hit('+', 386, H + 6, 184, 84, { t: '+', l: 'Put 1 cube on', fs: 70 }) + (Z.R.c ? C.hit('-', 30, H + 6, 184, 84, { t: '−', back: 1, l: 'Take 1 cube off', fs: 70 }) : ''); H += 98; C.taps(ctx, a => { if (a === '+') { if (Z.R.c >= Math.min(12, m.n + 3)) return false; Z.R.c++; } else Z.R.c--; set(); }); }
+    else { ['L', 'R'].forEach((k, i) => { const x = i ? 478 : 122; if (Z[k]) { q += C.hit(k, x - 110, 100, 220, 190, { back: 1, bare: 1, l: 'Take this off' }); return; } q += pic(m[k], x, H + 104, 100) + T(cap(nm(m[k])), x, H + 122, fit(cap(nm(m[k])), 190, 24)) + C.hit(k, x - 110, H + 2, 220, 138, { l: 'Put this on the scale' }); }); H += 146; C.taps(ctx, a => { Z[a] = Z[a] ? undefined : m[a]; set(); }); }
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="A balance scale">${q}</svg>`; size(ctx, 600, Math.round(H));
+  }
+
   /* ---------------- into the tools: init keeps the task, demo tries its plan first, draw shows its pictures */
   const fixT = t => { if (!t || typeof t !== 'object' || !PLAN[t.t]) return null; return t; };
   function plan(t, I, Pb) {
@@ -686,8 +712,8 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   function hook(def) {
     if (!def || def._task) return; def._task = 1; const i0 = def.init, d0 = def.demo, w0 = def.draw;
     def.init = function (cfg, ctx) { const s = i0.call(this, cfg, ctx); if (s && fixT(cfg && cfg.task)) s.task = cfg.task; return s; };
-    def.demo = function (ctx, Pb) { let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* no start */ } const t = s && fixT(s.task); if (t) { const p = plan(t, SM.info(Pb), Pb); if (p) return SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = { task: 1, Z: x.Z }; }, mo: x.mo })) }); } return d0 ? d0.call(this, ctx, Pb) : null; };
-    def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
+    def.demo = function (ctx, Pb) { let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* no start */ } const t = s && fixT(s.task); if (t) { const p = plan(t, SM.info(Pb), Pb); if (p) { const pl = SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = { task: 1, Z: x.Z }; }, mo: x.mo })) }); if (pl) try { tryTask(p, pl); } catch (e) { console.warn('try', e); } return pl; } } return d0 ? d0.call(this, ctx, Pb) : null; };
+    def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (ctx.s.cm && window.AwsajCount && window.AwsajCount.moving(ctx)) { drawTask(ctx); return; } if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
   }
   window.AwsajTask = { hook, plan, draw: DRAW };
   ['clock', 'timeline', 'timer', 'jug', 'scale'].forEach(k => hook(TK.defs[k]));

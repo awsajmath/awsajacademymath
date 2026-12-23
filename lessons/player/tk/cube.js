@@ -542,7 +542,7 @@
   const colr = c => c === 'g' ? DMG : c === 'r' ? DMR : c === 'b' ? DMB : c === 'k' ? 'var(--ink, #1A1614)' : c;
   // where everything goes in a picture DW wide and H high
   function lay(D, H) {
-    const W = DW, pos = {}, top = 84, bot = 74 + (D.note ? 66 : 0), G = { pos, W, H };
+    const W = DW, pos = {}, top = D.big ? 26 : 84, bot = 74 + (D.note ? 66 : 0) - (D.big ? 34 : 0), G = { pos, W, H };
     if (D.pairs) {
       const all = D.T.flatMap(t => t.cs), cols = Math.ceil(all.length / 2);
       const q = Math.min(74, (W - 140) / (cols * 1.14), (H - top - bot) / 2.4), gx = q * 1.14, gy = q * 1.1;
@@ -667,7 +667,7 @@
     if (nw.length && nw.length <= 10 && !B.pairs && B.T.length === A.T.length && /\b(?:put|count on|make)\b/i.test(say)) { const i = b[nw[0]].i; if (nw.some(k => b[k].i !== i)) return null; const n = nw.length;
       return { w: 4, move: true, ask: `${C.ends(raw).replace(LISTC, '').replace(/ \d+ is .*$/, '')} Tap +.`, start: base(S => { S.dm.T.forEach(t => { t.b = null; }); S.dm.hm = Math.max(...B.T.map(t => t.cs.length)) + 1; S.cm = { t: 'add', i, k0: A.T[i].cs.length, src: cl(nw.map(k => b[k].c)) }; }), check: S => { const k = S.dm.T[i].cs.length - S.cm.k0; return k === n || (!k ? 'Tap + to put 1 cube.' : /count on to/i.test(say) ? `Now there are ${S.dm.T.reduce((x, t) => x + t.cs.length, 0)}.` : `You put ${k} more.`); } }; }
     const mv = ids.filter(k => a[k] && a[k].i !== b[k].i);
-    if (B.pairs && !A.pairs && nB <= 20 && nB > 1) return { w: 5, move: true, ask: 'Make pairs. Tap 2 cubes at a time.', start: S => { S.dm = cl(B); S.dm.pk = []; S.cm = { t: 'pair' }; }, check: S => S.dm.pk.length === Math.floor(nB / 2) || 'Some have no partner yet.' };
+    if (B.pairs && B.pairs.boxes && !(A.pairs && A.pairs.boxes) && nB <= 20 && nB > 1) return { w: 5, move: true, ask: 'Make pairs. Tap 2 cubes at a time.', start: S => { S.dm = cl(B); S.dm.pk = []; S.cm = { t: 'pair' }; }, check: S => S.dm.pk.length === Math.floor(nB / 2) || 'Some have no partner yet.' };
     if (mv.length && mv.length <= 10 && !nw.length && !B.pairs && nB === Object.keys(a).length && new Set(mv.map(k => a[k].i)).size === 1 && new Set(mv.map(k => b[k].i)).size === 1) { const from = a[mv[0]].i, to = b[mv[0]].i, end = B.T[to].cs.length, k0 = A.T[to].cs.length; if (end !== k0 + mv.length) return null;
       return { w: 5, move: true, ask: `${C.doSay(raw).replace(/: move .*$/, '.').replace(/ 10 and \d+\./, '')} Tap a cube to move it.`, start: base(S => { S.dm.T.forEach(t => { t.t = null; t.b = null; t.cs.forEach(c => { delete c.l; }); }); S.dm.hm = Math.max(S.dm.hm, end); S.cm = { t: 'join', from, to, k0 }; }), check: S => { const k = S.dm.T[to].cs.length; return k === end || (k === k0 ? 'Tap a cube to move it.' : S.dm.T[from].cs.length && end !== 10 ? 'Some cubes are not on top yet.' : `That tower has ${k}.`); } }; }
     const lb = ids.filter(k => b[k].c.l && !(a[k] && a[k].c.l && nB > 1 && a[k].c.l !== '1')); 
@@ -682,7 +682,8 @@
     const px = ctx.v.box.clientWidth / DW || 1, mw = Math.max(q, 56 / px), pcx = T.length > 1 ? Math.abs(G.cx(1) - G.cx(0)) - 4 : 999, cw = Math.max(q, Math.min(Math.max(mw, q + 2 * wide), pcx));
     const col = (a, i, j0, j1, o) => { const [, y1] = cell(i, j0), y0 = j1 == null ? 6 : Math.max(6, Math.min(cell(i, j1)[1], j1 === j0 && o.one ? 1e4 : y1 + q - 56 / px)); return C.hit(a, G.cx(i) - cw / 2, y0, cw, y1 + q - y0, Object.assign({ bare: 1 }, o)); };
     const halo = (i, j, t) => { const [x, y] = cell(i, j); return `<g pointer-events="none"><rect x="${x}" y="${y}" width="${q}" height="${q}" rx="${q * 0.12}" ${C.HALO.replace('stroke-width="5" stroke-dasharray="13 9"', `stroke-width="${Math.min(5, q * 0.09)}" stroke-dasharray="${q * 0.2} ${q * 0.13}"`)}/>${t ? `<text x="${x + q / 2}" y="${y + q / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-size="${q * 0.8}" font-weight="800" fill="${DMB}">+</text>` : ''}</g>`; };
-    if (m.t === 'build' || m.t === 'add') T.forEach((t, i) => { if (m.t === 'add' && i !== m.i) return; const n = t.cs.length, lo = m.t === 'add' ? m.k0 : 0; if (n < (D.hm || 11)) g += halo(i, n, 1) + col('+' + i, i, n, null, { l: 'Put 1 cube' }); if (n > lo) g += col('-' + i, i, lo, n - 1, { back: 1, l: 'Take 1 cube back' }); });
+    const plus = (i, j) => { const w = Math.max(q, Math.min(52 / px, pcx)), h = Math.max(q, Math.min(44 / px, w)), y1 = cell(i, j)[1] + q, f = Math.min(w, h); return `<g pointer-events="none"><rect x="${G.cx(i) - w / 2}" y="${y1 - h}" width="${w}" height="${h}" rx="${f * 0.16}" ${C.HALO}/><text x="${G.cx(i)}" y="${y1 - h / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-size="${f * 0.85}" font-weight="800" fill="${DMB}">+</text></g>`; };
+    if (m.t === 'build' || m.t === 'add') T.forEach((t, i) => { if (m.t === 'add' && i !== m.i) return; const n = t.cs.length, lo = m.t === 'add' ? m.k0 : 0; if (n < (D.hm || 11)) g += plus(i, n) + col('+' + i, i, n, null, { l: 'Put 1 cube' }); if (n > lo) g += col('-' + i, i, lo, n - 1, { back: 1, l: 'Take 1 cube back' }); });
     if (m.t === 'off') { let i = T.length - 1; const on = t => t.cs.filter(c => c.s !== 'off').length; while (i > 0 && !on(T[i])) i--; T.forEach((t, k) => t.cs.forEach(c => { if (c.s === 'off') { const [x, y, z] = G.pos[c.id]; g += C.hit('b' + c.id, x, y, Math.max(z, cw), z, { back: 1, bare: 1, l: 'Put this cube back' }); } })); const n = on(T[i]); if (n) g += halo(i, n - 1) + col('o' + i, i, 0, n - 1, { l: 'Take 1 cube off' }); }
     if (m.t === 'join') { const f = T[m.from].cs.length, n = T[m.to].cs.length; for (let j = 0; j < f; j++) g += halo(m.from, j); if (f) g += col('m', m.from, 0, f - 1, { l: 'Move 1 cube' }); if (n > m.k0) g += col('u', m.to, 0, n - 1, { back: 1, l: 'Move 1 cube back' }); }
     if (m.t === 'pair') for (let k = 0; k < G.full; k++) if (!D.pk.includes(k)) { const [x, y, w, h] = G.pb(k); g += C.hit('p' + k, x, y, w, h, { r: q * 0.2, l: 'Make a pair' }); }
@@ -1681,7 +1682,7 @@
       // going), a new shape (the room changed under a glide) starts the glide again on the new picture
       if (s.dm) {
         const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.6)), 420, 1300);
-        ctx._dmH = H; const out = renderDemo(s.dm, H), C = window.AwsajCount; if (C && s.cm && C.moving(ctx)) out.svg = out.svg.replace('</svg>', tryHits(ctx, H, C) + '</svg>');
+        ctx._dmH = H; const C = window.AwsajCount; s.dm.big = !!(C && s.cm && C.moving(ctx)); const out = renderDemo(s.dm, H); if (C && s.cm && C.moving(ctx)) out.svg = out.svg.replace('</svg>', tryHits(ctx, H, C) + '</svg>');
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
         }

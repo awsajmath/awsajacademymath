@@ -149,7 +149,7 @@
       // Try it: the student makes the story: the new ones come in, or some go, 1 tap each
       const C = window.AwsajCount;
       if (C && !s.qb && b > 0) steps[1].try = { move: true, ask: C.doSay(steps[1].say) + (leave ? ' Tap to take 1 away.' : ' Tap to put 1 in.'), start: S => { set(S, 1, 0, 0); S.in = itemsAt(S, 0); S.rev.b = true; S.cm = { t: leave ? 'out' : 'in' }; },
-        check: S => { const k = inN(S), d = Math.abs(k - a); return k === n || (!d ? leave ? 'Tap 1 to take it away.' : 'Tap 1 in the box.' : leave ? `You took away ${d}.` : `You put in ${d}.`); } };
+        check: S => { const k = inN(S), d = Math.abs(k - a); return k === n || (!d ? leave ? 'Tap 1 to take it away.' : 'Tap the blue box.' : leave ? `You took away ${d}.` : `You put in ${d}.`); } };
       if (C) { const L = C.listAsk(steps[steps.length - 1].say); if (L) steps[steps.length - 1].try = L; }
       const eq = done => `${TK.EQ.g(a)}${TK.EQ.op(leave ? '-' : '+')}${s.qb ? TK.EQ.a(b, done) : `<span class="eq-o">${b}</span>`}<span class="eq-op">=</span>${s.qb ? TK.EQ.g(n) : TK.EQ.a(n, done)}`;
       return { eq, steps, hidden: true };
@@ -201,8 +201,11 @@
       }
       const C = window.AwsajCount;
       if (C && C.moving(ctx)) {
-        const out = s.cm.t === 'out'; s.in.forEach((inn, i) => { if (!out && i < s.a) return; const go = inn === out, [x, y] = inn ? G.slot(i) : G.tslot(outIdx(s, i)), z = inn ? G.sz : G.bsz, p = inn ? 5 : 1; g += C.hit('i' + i, x - p, y - p, z + 2 * p, z + 2 * p, { back: !go, bare: !go, r: 14, l: go ? out ? 'Take 1 away' : 'Put 1 in' : 'Put 1 back' }).replace('stroke-width="5"', 'stroke-width="3"').replace('13 9', '8 6'); });
-        C.taps(ctx, a => { const i = +a.slice(1); if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && s.in[i] === out) ctx._anim = () => def.hopIn(ctx, [i]); s.in[i] = !s.in[i]; });
+        const out = s.cm.t === 'out', more = s.in.some((x, i) => x === out && (out || i >= s.a));
+        // the big touch place: the whole Coming box (or the whole picture, when some go); a tap moves 1
+        if (more) g += out ? C.hit('T', 6, TOP, TX - 14, H - TOP - 6, { bare: 1, l: 'Take 1 away' }) : `<rect x="${TX}" y="${TY}" width="${TW}" height="${TH}" rx="14" ${C.HALO} pointer-events="none"/>` + C.hit('T', TX - 6, TY - 4, TW + 12, H - TY, { bare: 1, l: 'Put 1 in' });
+        s.in.forEach((inn, i) => { if (!out && i < s.a) return; const go = inn === out; if (go && !out) return; const [x, y] = inn ? G.slot(i) : G.tslot(outIdx(s, i)), z = inn ? G.sz : G.bsz, p = inn ? 5 : 1; g += C.hit('i' + i, x - p, y - p, z + 2 * p, z + 2 * p, { back: !go, bare: !go, r: 14, l: go ? out ? 'Take 1 away' : 'Put 1 in' : 'Put 1 back' }).replace('stroke-width="5"', 'stroke-width="3"').replace('13 9', '8 6'); });
+        C.taps(ctx, a => { const i = a === 'T' ? out ? s.in.lastIndexOf(true) : s.in.findIndex((x, j) => !x && j >= s.a) : +a.slice(1); if (i < 0) return; if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && s.in[i] === out) ctx._anim = () => def.hopIn(ctx, [i]); s.in[i] = !s.in[i]; });
       } else delete s.cm;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="A story: ${esc(TABS[s.ph])}, ${inN(s)} ${esc(word(s, 2))} ${esc(PLACE[s.scene] || '')}">${g}</svg>`;
       size(ctx, W, H);
