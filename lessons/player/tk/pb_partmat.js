@@ -198,7 +198,7 @@
       if (side) { ask = 'p'; kn = /inside|log/i.test(side[1]) ? 'b' : 'a'; S.pic = 1; }
       else if (made && +made[1] === w && (+made[2] === a || +made[2] === b)) { ask = 'p'; }
       else if (/^\d+ and \d+ make\b/i.test(x)) ask = 'w';
-      else if (two || /find the parts\. the whole is|\b(?:another|different) way\b|in each (?:field|hoop)|could each|put \d+ spots|2 (?:car parks|fields|hoops)|\bin and out\b|show 2 parts|throw \d|shake and drop|counters to make|on both sides/i.test(x)) ask = 's';
+      else if (two || /find the parts\. the whole is|\b(?:another|different) way\b|in each (?:field|hoop)|could each|put \d+ spots|2 (?:car parks|parking lots|fields|hoops)|\bin and out\b|show 2 parts|throw \d|shake and drop|counters to make|on both sides/i.test(x)) ask = 's';
       else if (/\b2 ways\b|\b2 parts\b|\b2 plates\b|\b2 colors\b|red and yellow|number bond|write the bond/i.test(x) || (inn && !sn.some(n => n !== w))) ask = 's';
       else if (/other part|missing part|other plate|other wing|plus what|draw the (?:beanbags|frogs)|do not have|are not|in the cup|how many more|hid(?:e|ing|es)|the rest|flew|fly away|\bate\b|\bleft\b|did i add|write the subtraction/i.test(x) || (inn && sn.length) || /\d+ (?:is|and) (?:\d+ )?(?:and|make)/i.test(x) && S0.cup) ask = 'p';
       else if (/in all|altogether|the whole|both plates|how many\b|\btotal\b|count .* circle the number|explain what you see|count again|count all|count them|count the legs/i.test(x) && !/find 2/i.test(x)) ask = 'w';
