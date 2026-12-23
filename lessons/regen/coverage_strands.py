@@ -325,6 +325,51 @@ def pic_text(svg):
     return " ".join(x for x in (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", lab))).strip() for lab in labels) if x)
 
 
+# an addition or subtraction calculation (its second number may be the next one's first: "18 + 2 = 20 + 5")
+CALC_RX = re.compile(r"(?<![\d,.])(\d[\d,]*) ([+−]) (?=(\d[\d,]*)(?![\d,]*[./]\d))")
+CALC_TYPES = {"addsub_tens", "addsub_column", "addsub_objects", "addsub_numberline", "check_addsub", "addsub_balance", "addsub_add",
+              "addsub_sub2", "addsub_double", "addsub_doubleis2"}
+
+
+def main_calc(text, claim=False):
+    """(a, op, b): the lesson problem's own calculation, the instruction's ("Find 18 + 7. | 18 + 2 = 20 + 5 =") or else the
+    biggest one under it ("70 + 20 = 700 + 200 ="); None when there is none"""
+    first, _, rest = text.partition(" | ") if " | " in text else (text.lstrip("| "), "", "")
+    if not claim:
+        first = re.sub(r"(?<![\d,])\d[\d,]* [+−] \d[\d,]* = \d[\d,]*", " ", first)  # a fact it gives, not the problem
+    for s in (first, rest or text):
+        cs_ = [(int(a.replace(",", "")), op, int(b.replace(",", ""))) for a, op, b in CALC_RX.findall(s)]
+        cs_ = [c for c in cs_ if c[1] == "+" or c[0] >= c[2]]
+        if cs_:
+            return max(cs_, key=lambda c: c[0] + c[2] if c[1] == "+" else c[0])
+    return None
+
+
+def calc_key(text, claim=False):
+    """"exchanges (0, 1, 2 or more) | band of the biggest number, the answer too" of that calculation (regen.js calcKey):
+    a lesson on "418 + 7 across a 10" regenerates with an exchange, and "212 + 147, no exchange" without one"""
+    c = main_calc(text, claim)
+    if not c:
+        return None
+    top = c[0] + c[2] if c[1] == "+" else c[0]
+    return f"{min(2, addsub_params._exch(c[0], c[2], c[1])) if top > 10 else 0}|{band(top)}"  # within 10 is never an exchange
+
+
+def pic_calc(pictext, answer):
+    """(a, op, b) of a column sum drawn as a picture, one digit in each box ("H T O 3 6 2 2 0 5 +", answer 567): the
+    split of its digits that gives the answer"""
+    m = re.fullmatch(r"(?:[A-Za-z]+ )*((?:\d[ ,]*)+)([+−])", (pictext or "").strip())
+    nums = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", answer or "")]
+    if not m or not nums:
+        return None
+    d, op = re.sub(r"\D", "", m.group(1)), m.group(2)
+    for i in range(len(d) - 1, 0, -1):
+        a, b = int(d[:i]), int(d[i:])
+        if (a + b if op == "+" else a - b) in nums and a >= 10:
+            return a, op, b
+    return None
+
+
 def size_key(text):
     """"band of the biggest number | most decimal places" of the lesson problem's numbers (regen.js sizeKey)"""
     tk = NUM_RX.findall(re.sub(r"\b1 whole\b", " ", text.replace("[PIC]", " ")))  # "1 whole" is the unit, not the size
@@ -360,7 +405,8 @@ def wording_params(t, text):
         if t == "addsub_tens":
             m = re.search(r"[\d,]+ ?[+−-] ?([\d,]+)", text)
             if m:
-                b = m.group(1).replace(",", "")
+                c = main_calc(text)
+                b = str(c[2]) if c else m.group(1).replace(",", "")
                 if len(b.strip("0")) == 1 and b.rstrip("0") == b.strip("0"):
                     P["unit"] = 10 ** (len(b) - len(b.rstrip("0")))
     elif t in ("fractions_addsub", "fractions_dec_addsub"):
@@ -474,8 +520,8 @@ def params_for(t, text, grade, answer="", pic=()):
     answer (coverage.key_number) and as regen.js sizeKey falls back to a generated problem's answer."""
     P = dict(grade=grade)
     if t in cpv.GRADES or t.startswith("yn_"):  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
-        P.update(cpv.wording_params(t, text))
-        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
+        P.update(cpv.wording_params(t, text, answer or "") if t == "sequence" else cpv.wording_params(t, text))
+        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) and t != "sequence" else answer or "")  # the answer only when the words have no number (a track: always, "Count in 4s." gives only the step)
         if t.startswith("yn_"):
             P["key"] = None  # sized by n (Regen.tierFor), as the CPV types are
         return P
@@ -512,6 +558,17 @@ def params_for(t, text, grade, answer="", pic=()):
         if k:
             P["kind"] = k
     P["key"] = size_key(_size_text(t, text)) or size_key(" ".join(pic or ()) + " " + (answer or ""))
+    ck = calc_key(text, t == "check_addsub") if t in CALC_TYPES else None
+    if t == "addsub_column" and not ck:
+        c = pic_calc(pic_text(getattr(pic, "svg", "")), answer)
+        if c:
+            P["key"], ck, P["op"] = f"{band(c[0])}|0", calc_key("%d %s %d" % c), c[1]
+    if ck:
+        P["key"] = (size_key(_size_text(t, text)) or P["key"]) + "|" + ck  # its exchanges and its answer's size too
+    if t.startswith("multdiv_") or t == "check_multdiv":
+        P.update(multdiv_params.own_tier(t, text, grade))  # the lesson's own two numbers (the size key sees only the bigger one)
+        if "tier" in P:
+            P["key"] = None
     if t == "fractions_dec_shaded" and answer:
         # the picture is the problem: its size is the answer's (a decimal, or a fraction when it asks for one), as
         # regen.js sizeKey reads a generated picture problem's answer; the words' "1 hundredth", "/100" are not its size
@@ -522,6 +579,12 @@ def params_for(t, text, grade, answer="", pic=()):
         P["key"] = k or P["key"]
     if t.startswith("fractions_"):
         P.update(fractions_params.wording(t, text, answer, pic, P))  # lettered choices (form, nch, key), times_whole order / kind
+    if t == "fractions_dec_sequence" and re.search(r"\bin tenths\.", text):  # one tenth at a time, the easiest level (audit, 22 Dec)
+        P["tier"] = 0
+    if t == "fractions_dec_round":  # the place the lesson rounds to is a tier field (audit, 22 Dec: "6.47 to the nearest whole number" kept)
+        m = re.search(r"whole number|(\d) decimal places?|nearest (tenth|hundredth)", text)
+        if m:
+            P["to"] = int(m.group(1)) if m.group(1) else {"tenth": 1, "hundredth": 2}.get(m.group(2), 0)
     return P
 
 
@@ -552,6 +615,10 @@ _WHOLE_SENTENCE = re.compile(r"(?<![\d.,])\d[\d,]*(?: [+−×÷] (?:\d[\d,]*(?![
 
 
 def _size_text(t, text):
+    if t == "addsub_three":  # "5 + 9 + 1 = 15": sized by its numbers, not by a total the lesson shows
+        m = re.search(r"\d+ \+ \d+ \+ \d+", text)
+        if m:
+            return m.group(0)
     text = re.sub(r"\b(?:next|missing|first|last) \d (?:terms|numbers)\b", " ", text)  # "Find the next 2 terms": a count, not a size
     if t.startswith("fractions_dec_") and re.search(r"\d\.\d", text):
         cut = _WHOLE_SENTENCE.sub(" ", text)

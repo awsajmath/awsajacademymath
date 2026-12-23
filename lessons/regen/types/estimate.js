@@ -128,7 +128,7 @@
 
   // ------------------------------------------------------------ est_arrow
   Regen.register('est_arrow', {
-    label: 'Estimate: what number could the arrow show?', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'Estimate: what number could the arrow show?', ownOrder: true, grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: {},
     tiers: function () { return tierList(['out', 'half', 'near'], ['out', 'half', 'near']); },
     defaultTier: defaultsBy({ K: { s: 1, start: 1, kind: 'half' }, G1: { s: 2, start: 0, kind: 'half' }, G2: { s: 3, start: 0, kind: 'half' },
@@ -182,7 +182,7 @@
 
   // ------------------------------------------------------------ est_which
   Regen.register('est_which', {
-    label: 'Estimate: which arrow shows the number?', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'Estimate: which arrow shows the number?', ownOrder: true, grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: {},
     tiers: function () { return tierList(['half2', 'half3', 'near3'], ['half2', 'half3', 'near3']); },
     defaultTier: defaultsBy({ K: { s: 1, start: 1, kind: 'half3' }, G1: { s: 2, start: 0, kind: 'half3' }, G2: { s: 3, start: 0, kind: 'half3' },
@@ -228,7 +228,7 @@
 
   // ------------------------------------------------------------ est_closer
   Regen.register('est_closer', {
-    label: 'Estimate: which end is the number closer to?', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'Estimate: which end is the number closer to?', ownOrder: true, grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: {},
     tiers: function () { return tierList(['pic-clear', 'pic-near', 'nopic-near'], ['pic-clear', 'pic-near', 'nopic-near']); },
     defaultTier: defaultsBy({ K: { s: 1, start: 1, kind: 'pic-clear' }, G1: { s: 2, start: 1, kind: 'pic-clear' }, G2: { s: 3, start: 1, kind: 'pic-near' },
@@ -265,13 +265,14 @@
 
   // ------------------------------------------------------------ est_half
   Regen.register('est_half', {
-    label: 'Halfway between two numbers', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    label: 'Halfway between two numbers', ownOrder: true, grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: {},
     tiers: function () { return tierList(['pic'], ['pic', 'nopic']); },
     defaultTier: defaultsBy({ K: { s: 2, start: 1, kind: 'pic' }, G1: { s: 2, start: 1, kind: 'pic' }, G2: { s: 3, start: 1, kind: 'pic' },
       G3: { s: 4, start: 1, kind: 'pic' }, G4: { s: 5, start: 1, kind: 'nopic' }, G5: { s: 7, start: 1, kind: 'pic' } }),
     pick: function (r, t) {
-      var L = pickLine(r, t, true);
+      // from 0: the end changes (0 to 14, 0 to 60, 0 to 800), so Same is not the same problem again (audit, 22 Dec)
+      var L = t.start ? pickLine(r, t, true) : { a: 0, b: t.s === 0 ? 2 * ri(r, 2, 5) : t.s === 1 ? 2 * ri(r, 6, 10) : 2 * ri(r, 2, 5) * Math.pow(10, t.s - 1) };
       return { a: L.a, b: L.b, pic: t.kind === 'pic' };
     },
     build: function (v, P) {

@@ -153,7 +153,10 @@ async function sheetSet(b) {
     const nd = NODE[slug + '|' + level];
     ok(nd && JSON.stringify(nd.slice().sort()) === JSON.stringify(r.answers.slice().sort()), `${slug} ${level}: the browser's problems are not the node plan's (skill fit not used?): ${JSON.stringify(r.answers)} vs ${JSON.stringify(nd)}`);
     // the lesson the skill fit was made for: every problem adds or takes 10s across a 100 (2- and 3-digit numbers)
-    if (slug === 'g2-add-10s-across-a-100') r.sums.forEach((t) => { const m = /(\d+) ([+−]) (\d+)/.exec(t);
+    if (slug === 'g2-add-10s-across-a-100') r.sums.forEach((t) => {
+      const two = /(\d+) \+ (\d+) = \?[\s\S]*\? \+ (\d+) = \?/.exec(t);   // a two-step story: both steps add 10s, and the total is past a 100
+      if (two) { ok(+two[2] % 10 === 0 && +two[3] % 10 === 0 && Math.floor(+two[1] / 100) !== Math.floor((+two[1] + +two[2] + +two[3]) / 100), `g2-add-10s-across-a-100 ${level}: "${t}" does not add 10s across a 100`); return; }
+      const m = /(\d+) ([+−]) (\d+)/.exec(t);
       ok(m && +m[3] % 10 === 0 && +m[3] < 100 && Math.floor(+m[1] / 100) !== Math.floor((m[2] === '+' ? +m[1] + +m[3] : +m[1] - +m[3]) / 100), `g2-add-10s-across-a-100 ${level}: "${t}" does not add 10s across a 100`); });
   }
   console.log(`  lesson set: ${list.length} lessons x 2 levels, ${types.size} problem types`);
@@ -162,7 +165,7 @@ async function sheetSet(b) {
   const none = await p.evaluate(async () => { window.LESSON = { id: 'No_such_lesson', title: 'x' }; return AwsajXpSheet.available(); });
   ok(none === false, 'a lesson with no taught types: available() is false');
   // a lesson whose taught types make too few problems on its skill (no engine type divides by 1 or by itself): no sheet
-  const few = await p.evaluate(async () => { window.LESSON = { id: 'G3_Divide_a_number_by_1_and_itself', title: 'x' }; return AwsajXpSheet.available(); });
+  const few = await p.evaluate(async () => { window.LESSON = { id: 'G1_Hours_in_a_day', title: 'x' }; return AwsajXpSheet.available(); });
   ok(few === false, 'a lesson with fewer than 6 problems on its skill: available() is false');
   await p.close();
 }

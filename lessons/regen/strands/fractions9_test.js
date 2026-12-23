@@ -27,7 +27,7 @@ const solve = {
       H.ok(ends.length === 2 && labels(svg).join(' ') === '0 1' && dots.length === d - 1 && dots.every((x, i) => Math.abs(x - (ends[0] + (ends[1] - ends[0]) * (i + 1) / d)) < 0.02), 'fractions_intervals: draw: a line from 0 to 1 with a dot where each mark goes');
       const km = [...key.matchAll(/<line data-k="1" x1="([\d.]+)"/g)].map((m) => +m[1]);
       H.ok(km.length === d - 1 && km.every((x, i) => Math.abs(x - dots[i]) < 0.02) && !/data-k=/.test(svg), 'fractions_intervals: draw: the key has a red mark at each dot');
-      let txt = (d - 1) + ' marks, one at each dot';
+      let txt = d === 2 ? '1 mark, at the dot' : (d - 1) + ' marks, one at each dot';
       if (dm[2]) {
         const k = +dm[3], A = /<g data-part="pointA"><circle cx="([\d.]+)"/.exec(key);
         H.ok(+dm[4] === d && k > 0 && k < d && !!A && Math.abs(+A[1] - (ends[0] + (ends[1] - ends[0]) * k / d)) < 0.02, 'fractions_intervals: drawmark: A sits at ' + k + '/' + d);
@@ -180,4 +180,4 @@ const leak = {
   }
 };
 
-module.exports = { strand: 'fractions9', solve, params, pages, leak };
+module.exports = { strand: 'fractions9', solve: require('./fractions_test.js').withWords(solve), params, pages, leak };

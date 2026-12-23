@@ -105,7 +105,7 @@
     }
     var same = fits.filter(function (f) { return f.model === ownModel; });
     if (same.length >= 2) fits = same;
-    if (!(Rg.TYPES[g.type] || {}).formLadder) fits.sort(function (a, b) { return (a.size - b.size) || (a.tier - b.tier); });
+    if (!(Rg.TYPES[g.type] || {}).formLadder && !(Rg.TYPES[g.type] || {}).ownOrder) fits.sort(function (a, b) { return (a.size - b.size) || (a.tier - b.tier); });
     var at = -1;
     fits.forEach(function (f, j) { if (f.tier === own.params.tier) at = j; });
     if (at < 0 && fits.length) {
