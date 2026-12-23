@@ -25,7 +25,7 @@ def ww(W): return (200 - 8 * (W - 1)) / W
 
 
 class K:
-    unit_first = False; verb = 'Multiply'; title = ''; num = False
+    unit_first = False; verb = 'Multiply'; title = ''; num = False; cnt = None      # cnt: a story asks for this count, not for the number itself
     def __init__(s, *v): s.set(*v); assert s.R[2] and (not s.R[1] or gcd(s.R[1], s.R[2]) == 1), s.e; s.r = S(s.R)
     def okw(s): v = s.wrong()[0]; return val(v) != val(s.R) and val(v) > 0 and (not v[1] or gcd(v[1], v[2]) == 1 or s.anyform)
     anyform = True
@@ -246,7 +246,7 @@ class Imp(K):
 class Mix(K):
     """w n/d as an improper fraction"""
     title = 'Change to an improper fraction'; verb = 'Change'
-    def set(s, w, n, d): s.w, s.n, s.d = w, n, d; s.t = w * d + n; s.R = (0, s.t, d); s.e = S((w, n, d)); s.items = [(w, n, d, BL)]; s.key = d
+    def set(s, w, n, d): s.w, s.n, s.d = w, n, d; s.t = s.cnt = w * d + n; s.R = (0, s.t, d); s.e = S((w, n, d)); s.items = [(w, n, d, BL)]; s.key = d
     def true(s): return s.w + F(s.n, s.d)
     @staticmethod
     def make(r, L): d = r.choice(L['d']); return r.choice(range(1, L['w'])), r.choice(range(1, d)), d
@@ -275,7 +275,7 @@ def summed(p, n, fin=''):
 
 
 def calc(n, done=0, pic=False):
-    return summed(P(n.ask(), n.how(), n.r, n.tools(), (n.say(), f'{n.e} = [{n.r}].' if not n.num else f'The number is [{n.r}].'), n.cv(), q=n.num or isinstance(n, (Imp, Mix)), done=done, pic=svg(100 if isinstance(n, FxF) else 70, n.bar(20, 74) if isinstance(n, FxF) else n.bar(28, 36, 0) if isinstance(n, Of) and not done else n.bar(28, 36)) if pic else ''), n)
+    return summed(P(n.ask(), n.how(), n.r, n.tools(), (n.say(), f'{n.e} = [{n.r}].' if not n.num else f'The number is [{n.r}].'), n.cv(), q=n.num or n.ask()[0].isalpha(), done=done, pic=svg(100 if isinstance(n, FxF) else 70, n.bar(20, 74) if isinstance(n, FxF) else n.bar(28, 36, 0) if isinstance(n, Of) and not done else n.bar(28, 36)) if pic else ''), n)
 
 
 def said(n, v): return f'{n.e} = {v}' if not n.num else f'{n.e}. The number is {v}'
@@ -328,7 +328,7 @@ WHY = {'Mul': 'There are equal groups, so we multiply.', 'FxF': 'We find a part 
        'Of': 'We find a part <b>of</b> the whole.', 'Whole': 'We know a part. We find the {y:whole}.', 'Imp': 'We put the parts into wholes.', 'Mix': 'We count all the parts.'}
 SAY = {'Mul': 'There are equal groups, / so I multiply.', 'FxF': 'I find a part of a part, / so I multiply.', 'Div': 'I share equally, / so I divide.', 'WdU': 'I ask how many parts fit, / so I divide.',
        'Of': 'I know the whole. / I find a part of it.', 'Whole': 'I know a part. / I find the whole.', 'Imp': 'I put the parts into wholes.', 'Mix': 'I count all the parts.'}
-def kind(n): k = type(n).__name__; return 'Div' if k in ('DivA', 'DivB', 'DivU') else 'Of' if k == 'OfX' else k
+def kind(n): k = type(n).__name__; return 'Div' if k in ('DivA', 'DivB', 'DivU') else 'Of' if k == 'OfX' else 'Eqv' if k.startswith('Eqv') else k
 
 
 def story(n, s_, done):
@@ -341,7 +341,7 @@ def eqn(n): return {'Whole': f'the whole = [[{n.r}]]'}.get(kind(n), f'{n.e} = [[
 
 
 def word(n, s_, done=0):
-    k = kind(n); r = str(n.t) if k == 'Mix' else n.r; ans = f'{r} {s_[2]}'; v = {'Whole': 'Find', 'Of': 'Find', 'Imp': 'Change', 'Mix': 'Count'}.get(k, n.verb)
+    k = kind(n); r = str(n.cnt) if n.cnt is not None else n.r; ans = f'{r} {s_[2][:-1] if r == "1" and s_[2].endswith("s") else s_[2]}'; v = {'Whole': 'Find', 'Of': 'Find', 'Imp': 'Change', 'Mix': 'Count'}.get(k, n.verb)
     if k == 'Of': e = f'{n.a}/{n.b} of {n.n}'
     line = f'{v}: ' + (f'{e} = [[{n.r}]]' if k == 'Of' else f'{n.w} × {n.d} + {n.n} = [[{n.t}]]' if k == 'Mix' else eqn(n))
     say2 = f'The whole is [{n.r}]' if k == 'Whole' else f'{n.w} × {n.d} + {n.n} = [{n.t}]' if k == 'Mix' else f'{e if k == "Of" else n.e} = [{n.r}]'
@@ -349,7 +349,7 @@ def word(n, s_, done=0):
 
 
 # ------------------------------------------------------------------ the charts
-def chartA(n): c, bad, sy = n.cards(); return chart(n.title, n.e if isinstance(n, (Imp, Mix)) else n.ask() if not n.num else f'{n.a}/{n.b} of a number is {n.p}.', c, bad, sy)
+def chartA(n): c, bad, sy = n.cards(); return chart(n.title, n.e if isinstance(n, (Imp, Mix)) else n.ask() if not n.ask().endswith('=') and not n.num else n.ask() if not n.num else f'{n.a}/{n.b} of a number is {n.p}.', c, bad, sy)
 
 
 def chartB(n):
@@ -365,13 +365,14 @@ def chartB(n):
 
 def chartC(n, s_):
     x = word(n, s_, 1); k = kind(n); un = s_[2]; R = n.R
-    bar = n.bar(26, 88) if k == 'FxF' else (eq(26, n.items, 24) if k not in ('Whole', 'Imp', 'Mix') else '') + n.bar(66 if k != 'Whole' else 60, 40)
+    bar = n.bar(26, 88) if k == 'FxF' else (eq(26, n.items, 24) if k not in ('Whole', 'Imp', 'Mix', 'Eqv', 'Simp') else '') + n.bar(66 if k != 'Whole' else 60, 40)
     what = {'Mul': 'Color the {b:size of 1 group} and {o:how many groups}.', 'FxF': 'Color the {b:first fraction} and the {o:part of it}.', 'Div': 'Color the {b:amount} and {o:how many shares}.', 'WdU': 'Color the {b:whole amount} and the {o:size of 1 part}.',
-            'Of': 'Color the {b:whole} and the {o:fraction}.', 'Whole': 'Color the {o:fraction} and {o:how many} that is.', 'Imp': 'Color {b:how many parts} and {o:how many make 1 whole}.', 'Mix': 'Color the {b:wholes and parts} and {o:how many make 1 whole}.'}[k] + (' Draw a square.' if k == 'FxF' else ' Draw a bar.')
+            'Of': 'Color the {b:whole} and the {o:fraction}.', 'Whole': 'Color the {o:fraction} and {o:how many} that is.', 'Imp': 'Color {b:how many parts} and {o:how many make 1 whole}.', 'Mix': 'Color the {b:wholes and parts} and {o:how many make 1 whole}.', 'Eqv': 'Color the {b:fraction} and {o:how many parts} in all.', 'Simp': 'Color the {b:part} and the {o:whole}.'}[k] + (' Draw a square.' if k == 'FxF' else ' Draw a line.' if getattr(n, 'ln', False) else ' Draw a bar.')
     if k == 'Whole': lines = [[I(n.p, OR), '÷', I(n.a), '=', I(n.k)], [I(n.k), '×', I(n.b), '=', I(R[0], '#111', None, None, YE)]]
     elif k == 'Of': lines = [[I(n.n, BL), '÷', I(n.b), '=', I(n.k)], [I(n.k), '×', I(n.a, OR), '=', I(R[0], '#111', None, None, YE)]]
     elif k == 'Imp': lines = [[I(n.t, BL), '÷', I(n.d, OR), '=', I(n.w), 'r', I(n.n)], ['=', (*R, '#111', YE, YE, YE)]]
     elif k == 'Mix': lines = [[I(n.w, BL), '×', I(n.d, OR), '=', I(n.w * n.d)], [I(n.w * n.d), '+', I(n.n, BL), '=', I(n.t, '#111', None, None, YE)]]; R = I(n.t)
+    elif k == 'Eqv': lines = [[(0, n.a, n.b, BL), '=', (0, n.N, n.D, '#111', YE, YE)], [I(n.N, '#111', None, None, YE), 'of', I(n.D, OR)]]; R = I(n.N)
     else: lines = [n.items, ['=', (*R, '#111', YE, YE, YE)]]
     H = 130; st = (H - 8) / 2; pic = ''.join(eq(4 + st * (i + .5), l, 25) for i, l in enumerate(lines))
     r = S(R); z = 27 if len(un) < 9 else 21; kw = mxw(*R, 32); uw = len(un) * z * .56 + 12; x0 = 110 - (kw + uw + 6) / 2
@@ -420,14 +421,14 @@ def lesson(slug, C, L, info):
             v = c.make(rng, L)
             if not good(c, v): continue
             n = c(*v)
-            if n.e in seen or not n.ok() or not f(n): continue
+            if n.ask() in seen or not n.ok() or not f(n): continue
             if used.get(n.key, 0) >= 2 + (_ > 3000) + (_ > 20000) * 9: continue
             assert n.true() == val(n.R), n.e
-            seen.add(n.e); used[n.key] = used.get(n.key, 0) + 1; return n
+            seen.add(n.ask()); used[n.key] = used.get(n.key, 0) + 1; return n
         raise SystemExit(f'no numbers for {slug} {c.__name__}')
     neat = lambda n: n.neat()
     who = [w for w in WHO if w != 'Omar']; rng.shuffle(who); st = list(WP[Cs[0].__name__]); rng.shuffle(st)
-    first = [chartA(nx(lambda n: n.neat() and (not isinstance(n, Mul) or n.n <= 5), c)) for c in Cs]; B = nx(lambda n: n.neat() and n.okw(), Cs[0]); X = nx(neat, Cs[0]); sc = st.pop()
+    first = [chartA(nx(lambda n: n.neat() and (not isinstance(n, Mul) or n.n <= 5), c)) for c in Cs]; B = nx(lambda n: n.neat() and n.okw(), Cs[0]); X = nx(lambda n: n.neat() and n.cnt != 1, Cs[0]); sc = st.pop()
     q = sorted(st, key=lambda x: len(x[0] + x[1]))[:2]; st = [x for x in st if x not in q] + q[::-1]      # the shortest stories go with the steps
     w = lambda d=0, c=None: word(nx(neat if d else lambda n: True, c), st.pop(), d)
     ty = []

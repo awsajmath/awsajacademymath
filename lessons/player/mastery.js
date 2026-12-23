@@ -26,6 +26,8 @@
   M.exit.forEach((p, i) => { p.n = i + 1; p.id = 'mastery-' + (++n); });
 
   // the sum of a problem, for a tool that cannot read its words (player/tk/tk.js partsOf): { t: '2/5 × 3 =', a: '1 1/5', fin: a story's last line }
+  // the answer the Steps write on the line of "1/3 ___ 8/9": only the sign (Show answer has the whole line)
+  A.sign = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id), m = p && / ___ /.test(p.text) && / ([<>=]) /.exec(p.atext); return m ? m[1] : ''; };
   A.sum = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.sum ? { t: p.sum[0], a: p.sum[1], fin: p.sum[2] } : null; };
 
   /* ---------------------------------------------------------------- the paper */

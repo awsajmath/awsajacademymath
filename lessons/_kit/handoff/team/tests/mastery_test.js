@@ -5,7 +5,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3], DIR = path.join(__dirname, '../../../..');
 const SL = fs.readdirSync(DIR).filter(d => fs.existsSync(path.join(DIR, d, 'mastery.js')) && /^(pk|k|g\d)-/.test(d) && (!ONLY || d.startsWith(ONLY)));
 let ok = 0, bad = 0; const no = (t, m) => { bad++; console.log('  ✗', t, m); }, yes = () => { ok++; };
-const core = s => { s = String(s).replace(/^(?:No|Yes)\. The number is ([\d,]+)\..*$/, '$1').replace(/^No\. .*?= ([^=]+?)\. .*$|^Yes\. .*= (.*)\.$/, '$1$2').replace(/^QR /, ''); return (s.match(/^(\d+ )?\d+\/\d+/) || [s.split(' ')[0]])[0]; };   // 1 2/5 L -> 1 2/5
+const core = s => { s = String(s); const cmp = /^[\d /]+ [<>=] [\d /]+$/.exec(s); if (cmp) return s; s = s.replace(/^(?:No|Yes)\. The number is ([\d,]+)\..*$/, '$1').replace(/^No\. .*?= ([^=]+?)\. .*$|^Yes\. .*= (.*)\.$/, '$1$2').replace(/^QR /, ''); return (s.match(/^(\d+ )?\d+\/\d+/) || [s.split(' ')[0]])[0]; };   // 1 2/5 L -> 1 2/5
 async function lesson(b, l) {
   const w = {}; new Function('window', fs.readFileSync(path.join(DIR, l, 'mastery.js'), 'utf8'))(w);
   const M = w.MASTERY, P = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).map((p, i) => ({ q: 'mastery-' + (i + 1), a: core(p.atext), t: p.text, tools: p.tools }));
@@ -19,7 +19,7 @@ async function lesson(b, l) {
     const t = `${l.slice(0, 2)} ${x.q} "${x.t.slice(0, 44)}" (${x.a}):`;
     const r = await p.evaluate(async x => {
       const sl = ms => new Promise(r => setTimeout(r, ms)), S = AwsajPlayer.slides, i = S.findIndex(s => s.dataset.msq === x.q);
-      const flat = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.fr, .sfrac').forEach(f => { f.textContent = ' ' + [...f.children].map(k => k.textContent).join('/') + ' '; }); return d.textContent.replace(/⁄/g, '/').replace(/[\u200a\u00a0]/g, ' ').replace(/\s+/g, ' ').trim(); };
+      const flat = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.fr, .sfrac, .ps-fr').forEach(f => { f.textContent = ' ' + [...f.children].map(k => k.textContent).join('/') + ' '; }); return d.textContent.replace(/⁄/g, '/').replace(/[\u200a\u00a0]/g, ' ').replace(/\s+/g, ' ').trim(); };
       AwsajPlayer.nav.go(i); await sl(150); const s = S[i], out = { o: [], tools: [] }, cp = AwsajPlayer.currentProblem(); if (!cp || cp.key !== x.q) out.o.push('the guide shows ' + (cp && cp.key));
       const R = s.getBoundingClientRect(), bar = s.querySelector('.bar').getBoundingClientRect();
       s.querySelectorAll('.prompt, .ms-two, .ms-ck > div, .ms-two svg').forEach(e => { const q = e.getBoundingClientRect(); if (q.right > R.right || q.bottom > R.bottom + 1 || q.top < bar.bottom - 1) out.o.push('past the slide: ' + e.className); });

@@ -975,6 +975,12 @@
     } catch (e) { return null; } finally { Object.assign(ctx, keep); }
   }
   // the parts this tool can work through, each with its own set-up, or null
+  const planSays = (p, a) => new RegExp('(?<![\\d/.,]|\\d )' + a.replace(/\./g, '\\.') + '(?![\\d/]|[.,]\\d)').test(planText(p).replace(/\s+/g, ' '));
+  function storyEnd(ctx, p) {
+    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
+    const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
+    return ms && ms.fin && planSays(p, ms.a) && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+  }
   function partsOf(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
     const el = probEl(); if (!el) return null;
@@ -984,7 +990,7 @@
     // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
     // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
     const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
-    if (ms && !(own && new RegExp('(?<![\\d/.,]|\\d )' + ms.a.replace(/\./g, '\\.') + '(?![\\d/]|[.,]\\d)').test(planText(own).replace(/\s+/g, ' ')))) { const r = fitParts(ctx, null, [{ x: ms.t.replace(/ =$/, ''), t: ms.t, n: numsIn(ms.t), v: numsIn(ms.a), a: ms.a, lead: 'Work out.', fin: ms.fin }]); if (r) return r; }
+    if (ms && !(own && planSays(own, ms.a))) { const r = fitParts(ctx, null, [{ x: ms.t.replace(/ =$/, ''), t: ms.t, n: numsIn(ms.t), v: numsIn(ms.a), a: ms.a, lead: 'Work out.', fin: ms.fin }]); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
     const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[?!:”]\s*|(?<!\d)\.\s*|\.\s+)[1-9]\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -1069,9 +1075,11 @@
     }
     // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
-    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
-    if (ctx.dplan && ctx.part && ctx.part.fin) {
-      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
+    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
+    // Hamad.") when the tool's own plan has the numbers but not who or what
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
+    if (fin) {
+      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
     }
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {

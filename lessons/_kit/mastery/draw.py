@@ -12,7 +12,7 @@ def T(s):
     s = re.sub(r'(<span class="ms-[boyrg]">[^<>]{1,14}</span>[.,:?](?: ✓)?)', r'<span style="white-space:nowrap">\1</span>', s)   # its full stop stays on the line
     f = r'<span class="sfrac"><span class="fn">\2</span><span class="fd">\3</span></span>'
     s = re.sub(r'(?<![\d/,.])(\d+ )(\d+)/(\d+)(?![\d/])', r'<span style="white-space:nowrap">\1' + f + '</span>', s)      # a mixed number stays on one line
-    return re.sub(r'(?<![\d/])()(\d+)/(\d+)(?![\d/])', f, s)
+    return re.sub(r'(?<![\d/])()(\d+|\?)/(\d+)(?![\d/])', f, s)
 
 
 def keep(s):

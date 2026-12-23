@@ -3127,7 +3127,7 @@
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
     // Mastery Practice (mastery.js): each problem's slide carries its key
-    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) at[q] = { el: s, kind: 'slide' }; });
+    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) { at[q] = { el: s, kind: 'slide' }; const g = window.AwsajMastery && window.AwsajMastery.sign && window.AwsajMastery.sign(q); if (g) at[q].ans = g; } });
     // Homework (homework.js): one question per slide, with the paper's own steps
     secs.forEach(s => { const q = s.dataset.sec === 'Homework' && s.dataset.q; if (q && GP[q]) at[q] = { el: s, kind: 'slide', ans: GP[q].pans || '' }; });
     return at;
