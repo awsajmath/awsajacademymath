@@ -1183,7 +1183,7 @@
       if (o.ans) s += o.ans.d ? fdpFr(W / 2, y + 44, o.ans.n, o.ans.d, { size: 34, top: BLUE, bot: BLUE }) : txt(W / 2, y + 34, o.ans.t, { size: 32, fill: BLUE, w: 800 });
       return svg(W, H, s); }
     if (side) { const blocks = [], nf = slots.facts || 0, fz = t => t.length > 21 ? 23 : 28, A = o.ans && o.ans.t, fw = Math.max(slots.factW || 0, slots.ans ? slots.ans * 20 : 0) + 24;   // each block keeps its place from the first step to the last
-      const facts = (x, y, l) => (o.facts || []).slice(-nf).map((t, i) => { const m = /^(\d+ ÷ \d+ =) (\d+)$/.exec(t), Y = y + l / 2 + i * l; return m ? txt(x + 34, Y, m[1], { size: 28, w: 700, anchor: 'end' }) + txt(x + 44, Y, m[2], { size: 28, w: 700, anchor: 'start' }) : txt(x, Y, t, { size: fz(t), w: 700 }); }).join(''), ans = (x, y) => A ? txt(x, y, A, { size: Math.min(34, (wide ? 440 : 520) / A.length), fill: BLUE, w: 800 }) : '';
+      const facts = (x, y, l) => (o.facts || []).slice(-nf).map((t, i) => { const m = /^(\d+ ÷ \d+ =) (\d+ squares)$/.exec(t), Y = y + l / 2 + i * l; return m ? txt(x + 14, Y, m[1], { size: 28, w: 700, anchor: 'end' }) + txt(x + 24, Y, m[2], { size: 28, w: 700, anchor: 'start' }) : txt(x, Y, t, { size: fz(t), w: 700 }); }).join(''), ans = (x, y) => A ? txt(x, y, A, { size: Math.min(34, (wide ? 440 : 520) / A.length), fill: BLUE, w: 800 }) : '';
       if (wide) { if (nf || slots.ans) blocks.push({ w: fw, d: x => facts(x, 262 - (nf * 36 + (slots.ans ? 48 : 0)) / 2, 36) + ans(x, 262 - (nf * 36 + 48) / 2 + nf * 36 + 26) }); }
       else if (nf) blocks.push({ h: nf * 38, d: (x, y) => facts(x, y - nf * 19, 38) });
       if (slots.model) blocks.push({ h: 185, w: 280, d: (x, y) => o.model ? fosModel(o.model, x, y + 7) : '' });
@@ -1264,7 +1264,7 @@
               const L = [[p(3, 1), p(3, 2)], [p(3, 1), p(5, 1)], [p(5, 0), p(5, 1)]]; addLines(L); st.tour = L.map(l => ({ s: 0, box: l })); return; }
             const L = /of each part/i.test(s) ? [chord('v', .25), chord('v', .75)] : /^Draw 2 lines/i.test(s) ? [chord('v', 1 / 3), chord('v', 2 / 3)] : /\bacross\b/i.test(s) && !/\bor\b/.test(s) ? [chord('h', .5)] : [chord('v', .5)];
             addLines(L); st.tour = L.map(l => ({ s: 0, box: l })); return; }
-          if ((m = /(\d+) ÷ (\d+) = (\d+)/i.exec(s))) { fact('div', `${m[1]} ÷ ${m[2]} = ${m[3]}`); fact('div2', `${m[3]} squares in each`); st.tour = [{ s: 0 }]; return; }
+          if ((m = /(\d+) ÷ (\d+) = (\d+)/i.exec(s))) { fact('div', `${m[1]} ÷ ${m[2]} = ${m[3]} squares`); st.tour = [{ s: 0 }]; return; }
           if (/^Count each part/i.test(s)) { const v = [...s.matchAll(/\d+/g)].map(z => +z[0]); setNum(0, idx(0), z => v[z]); st.tour = tourP(0, idx(0)); return; }
           if (/^Space the lines/i.test(s)) { st.tour = tourP(0, idx(0)); return; } }
         if (/^Count the squares in each part/i.test(s)) { const v = [...s.matchAll(/\d+/g)].map(z => +z[0]); setNum(0, P, z => v[z]); st.tour = tourP(0, P); return; }
