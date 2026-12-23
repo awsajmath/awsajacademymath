@@ -88,22 +88,44 @@
         `<text class="rd-t" x="${f1(xx + 15)}" y="${f1(yy + h / 2 + s * 0.36)}" font-size="${f1(s)}" font-weight="${on ? 800 : 700}" fill="${off ? OFF : INK}"><tspan fill="${off ? OFF : c}" font-weight="800">${a}</tspan> ${b}</text>`; };
     return row(x, y, 'up', '5 or more,', UP, OR, ORF) + (side ? row(x + bw + 12, y, 'rest', '4 or less,', REST, BL, BLF) : row(x, y + h + 10, 'rest', '4 or less,', REST, BL, BLF));
   }
+  // an arrowhead that points straight down: its tip at (x, y); the curve that ends in it stops at (x, y - len + 3)
+  const headDown = (x, y, w, len, c, id) => `<path data-id="${id}" d="M${f1(x)},${f1(y)} L${f1(x - w / 2)},${f1(y - len)} H${f1(x + w / 2)}Z" fill="${c}" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  // a hop from (a, y) up and over to b: it lands straight down on the line, h high, the head no wider than the hop allows
+  function hopTo(a, b, y0, y1, h, sw, id) {
+    const w = clamp(Math.abs(b - a) * 0.6, 10, sw * 3.8), len = w * 0.86, e = y1 - len + 3, k = Math.min(y0, e) - h * 1.15;
+    return `<path data-id="${id}-hop" d="M${f1(a)},${f1(y0)} C${f1(a)},${f1(k)} ${f1(b)},${f1(k)} ${f1(b)},${f1(e)}" fill="none" stroke="${GR}" stroke-width="${sw}" stroke-linecap="round"/>` + headDown(b, y1, w, len, GR, id + '-tip');
+  }
+  // the arrow down a side of the mountain, from the ball to the foot: the lowest curve that stays clear of every digit it passes
+  function overDigits(x, y, foot, by, s, room, boxes) {
+    let best = null;
+    for (let o = 26; o <= room; o += 6) for (let lift = 0; lift <= 40; lift += 5) for (const q of [0.7, 0.85, 1, 1.15]) {
+      const ex = foot + s * o, c1 = [x + (ex - x) * 0.55, y - lift], c2 = [ex, by - (by - y) * q], e = [ex, by - 24]; let gap = 99;
+      for (let i = 0; i <= 40; i++) { const t = i / 40, u = 1 - t, m = j => u * u * u * [x, y][j] + 3 * u * u * t * c1[j] + 3 * u * t * t * c2[j] + t * t * t * e[j], px = m(0), py = m(1);
+        boxes.forEach(b => { gap = Math.min(gap, Math.hypot(Math.max(b.x0 - px, 0, px - b.x1), Math.max(b.y0 - py, 0, py - b.y1))); }); }
+      const cost = Math.max(0, 11 - gap) * 100 + lift + (o - 26) + Math.abs(q - 0.85) * 20;
+      if (!best || cost < best.cost) best = { cost, ex, d: `M${f1(x)},${f1(y)} C${f1(c1[0])},${f1(c1[1])} ${f1(c2[0])},${f1(c2[1])} ${f1(e[0])},${f1(e[1])}` };
+    }
+    return best;
+  }
   // the mountain: 0 to 4 on the side that rests, 5 to 9 on the side that goes up; d = the neighbor sits on its spot
-  function hill(x0, x1, pk, by, d) {
+  function hill(x0, x1, pk, by, d, room) {
     const mx = (x0 + x1) / 2, RX = (x1 - x0) / 2, ay = x => by - (by - pk) * (1 - ((x - mx) / RX) ** 2), at = i => x0 + (x1 - x0) * (i + 0.75) / 10.5, lit = d != null, up = d >= 5, fs = clamp((x1 - x0) / 19, 24, 30);
     const half = (a, b) => { let p = `M${f1(a)},${by}`; for (let i = 0; i <= 30; i++) { const x = a + (b - a) * i / 30; p += ` L${f1(x)},${f1(ay(x))}`; } return p + ` L${f1(b)},${by}Z`; };
     const curve = (a, b) => { let p = ''; for (let i = 0; i <= 40; i++) { const x = a + (b - a) * i / 40; p += (i ? ' L' : 'M') + f1(x) + ',' + f1(ay(x)); } return p; };
     let g = `<path data-id="h-rest" d="${half(x0, mx)}" fill="${lit && !up ? BLF : '#F6F3EC'}"/><path data-id="h-up" d="${half(mx, x1)}" fill="${lit && up ? ORF : '#F6F3EC'}"/>` +
       `<path d="${curve(x0, x1)}" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M${f1(x0 - 12)},${by}H${f1(x1 + 12)}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M${f1(mx)},${pk}V${by}" stroke="#9AA3AE" stroke-width="3.5" stroke-dasharray="9 7"/>`;
-    for (let i = 0; i < 10; i++) { const x = at(i), y = ay(x), s = i < 5 ? -1 : 1, off = lit && (i >= 5) !== up;
-      if (i !== d) g += T(x + s * Math.min(16, Math.abs(x - mx) / RX * 30), y - 14, i, { s: fs, c: off ? OFF : i < 5 ? BL : OR }); }
+    const boxes = [];
+    for (let i = 0; i < 10; i++) { const x = at(i), y = ay(x), s = i < 5 ? -1 : 1, off = lit && (i >= 5) !== up, tx = x + s * Math.min(16, Math.abs(x - mx) / RX * 30);
+      if (lit && !off && i !== d) boxes.push({ x0: tx - fs * 0.32, x1: tx + fs * 0.32, y0: y - 14 - fs * 0.74, y1: y - 14 });
+      if (i !== d) g += T(tx, y - 14, i, { s: fs, c: off ? OFF : i < 5 ? BL : OR }); }
     const ls = clamp((x1 - x0) / 24, 20, 25);
     g += T(x0 + RX * 0.54, by - 13, REST, { s: ls, w: 800, c: lit && up ? OFF : BL }) + T(mx + RX * 0.46, by - 13, UP, { s: ls, w: 800, c: lit && !up ? OFF : OR });
     if (lit) {
-      const x = at(d), y = ay(x), ex = up ? x1 + 26 : x0 - 26, c = up ? OR : BL, sx = x + (up ? 1 : -1) * fs * 0.95;
+      const x = at(d), y = ay(x), c = up ? OR : BL, sd = up ? 1 : -1, r = fs * 0.86;
       // the way down its own side (the ball rolls along this one), and the arrow that shows it
       g += `<path data-id="h-roll" d="${(() => { let p = ''; const a = x, b = up ? x1 : x0; for (let i = 0; i <= 24; i++) { const q = a + (b - a) * i / 24; p += (i ? ' L' : 'M') + f1(q) + ',' + f1(ay(q) - 12); } return p; })()}" fill="none" stroke="none"/>`;
-      if (Math.abs(ex - x) > 60) g += `<path data-id="h-arr" d="M${f1(sx)},${f1(y - 22)} Q${f1(ex + (up ? 6 : -6))},${f1(y - 18)} ${f1(ex)},${by - 24}" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/><path data-id="h-tip" d="M${f1(ex - 13)},${by - 28} h26 l-13,20z" fill="${c}"/>`;
+      const o = overDigits(x + sd * r * 0.5, y - 6 - r - 7, up ? x1 : x0, by, sd, room || 44, boxes);
+      g += `<path data-id="h-arr" d="${o.d}" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/>` + headDown(o.ex, by - 6, 25, 21, c, 'h-tip');
       g += `<circle data-id="h-ball" cx="${f1(x)}" cy="${f1(y - 6)}" r="${f1(fs * 0.86)}" fill="${c}" stroke="#fff" stroke-width="4"/>` + T(x, y - 6 + fs * 0.38, d, { s: fs + 3, w: 800, c: '#fff', id: 'h-d' });
     }
     return g;
@@ -126,12 +148,12 @@
   // the number line from the place below to the place above, halfway marked, the hop to the nearer end
   function line(it, x0, x1, y) {
     const up = it.up, lo = it.lo, hi = it.hi, nx = x0 + (x1 - x0) * it.f, ax = up ? x1 : x0; let g = `<path d="M${x0 - 22},${y}H${x1 + 22}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`;
-    for (let i = 0; i <= 10; i++) { const x = x0 + (x1 - x0) * i / 10, b = i % 5 === 0; g += `<path d="M${f1(x)},${y - (b ? 20 : 11)}V${y + (b ? 20 : 11)}" stroke="${INK}" stroke-width="${b ? 5 : 3}"/>`; }
+    for (let i = 0; i <= 10; i++) { const x = x0 + (x1 - x0) * i / 10, b = i % 5 === 0, land = !it.exact && i === (up ? 10 : 0); g += `<path d="M${f1(x)},${land ? y : y - (b ? 20 : 11)}V${y + (b ? 20 : 11)}" stroke="${INK}" stroke-width="${b ? 5 : 3}"/>`; }
     const s = Math.min(30, (x1 - x0) * 0.36 / tw(hi, 1)), end = (x, t, on) => { const w = tw(t, s) + 26; return (on ? R(x - w / 2, y + 28, w, 48, { c: BL, sw: 4, id: 'l-box' }) : '') + T(x, y + 52 + s * 0.36, t, { s, w: 800, c: on ? BL : INK, id: on ? 'l-ans' : '' }); };
     g += end(x0, lo, !up) + end(x1, hi, up) + T((x0 + x1) / 2, y + 48, it.mid, { s: Math.min(26, s), c: SOFT }) + T((x0 + x1) / 2, y + 76, 'halfway', { s: 22, c: SOFT });
-    if (!it.exact) { const far = Math.abs(ax - nx), h = clamp(far * 0.55, 26, 74); g += `<path data-id="l-hop" d="M${f1(nx)},${y - 18} Q${f1((nx + ax) / 2)},${f1(y - 18 - h)} ${f1(ax)},${y - 22}" fill="none" stroke="${GR}" stroke-width="6" stroke-linecap="round"/><path data-id="l-tip" d="M${f1(ax - 12)},${y - 36} h24 l-12,19z" fill="${GR}"/>`; }
-    const ls = Math.min(30, s + 2), lw = tw(it.raw, ls), lx = clamp(nx + (it.exact ? 0 : up ? -lw / 2 + 6 : lw / 2 - 6), x0 - 30 + lw / 2, x1 + 30 - lw / 2);
-    return g + `<circle data-id="l-dot" cx="${f1(nx)}" cy="${y}" r="15" fill="${OR}" stroke="#fff" stroke-width="3"/>` + T(lx, y - 62 - (Math.abs(ax - nx) > (x1 - x0) * 0.3 ? 12 : 0), it.raw, { s: ls, w: 800, c: OR, id: 'l-n' });
+    if (!it.exact) g += hopTo(nx, ax, y - 14, y - 4, clamp(Math.abs(ax - nx) * 0.4, 30, 70), 6, 'l');
+    const ls = Math.min(30, s + 2), lw = tw(it.raw, ls), lx = it.exact ? nx : up ? Math.max(nx - lw / 2 - 12, x0 - 30 + lw / 2) : Math.min(nx + lw / 2 + 12, x1 + 30 - lw / 2);
+    return g + `<circle data-id="l-dot" cx="${f1(nx)}" cy="${y}" r="15" fill="${OR}" stroke="#fff" stroke-width="3"/>` + T(lx, y - 32, it.raw, { s: ls, w: 800, c: OR, id: 'l-n' });
   }
   const chip = (x, y, w, h, it, s, short) => { const up = it.up, t = it.same ? (short ? 'keep' : 'keep it') : short ? (up ? 'up' : 'rest') : up ? UP : REST; return R(x, y, w, h, { f: it.same ? HD : up ? ORF : BLF, c: it.same ? '#B9AFA2' : up ? OR : BL, sw: 4, r: 13, id: 'chip' }) + T(x + w / 2, y + h / 2 + s * 0.36, t, { s, w: 800, c: it.same ? SOFT : up ? OR : BL }); };
   const arrow = (x, y, c) => `<path d="M${f1(x)},${y}h20" stroke="${c || SOFT}" stroke-width="4.5" stroke-linecap="round"/><path d="M${f1(x + 18)},${y - 9}l13,9l-13,9z" fill="${c || SOFT}"/>`;
@@ -174,8 +196,8 @@
       const m = Math.max(74, tw(it.hi, 30) / 2 + 24); return { g: g + line(it, m, W - m, y0), W, h: y0 + 92 };
     }
     const hd = head(it, st), hh = N() ? 190 : 172;
-    if (S()) { const h = Math.max(hd.h, 250), x0 = 392, w = W - x0; return { g: hd.g + (st <= 3 ? hill(x0 + 34, W - 40, h / 2 - 62, h / 2 + 92, st >= 3 ? it.nb : null) : chart(it, x0, h / 2 - 96, w - 6, st, 74)), W, h }; }
-    if (st <= 3) { const x0 = N() ? 58 : 110; return { g: hd.g + hill(x0, W - x0, hd.h + 44, hd.h + 44 + hh - 38, st >= 3 ? it.nb : null), W, h: hd.h + 44 + hh - 34 }; }
+    if (S()) { const h = Math.max(hd.h, 250), x0 = 392, w = W - x0; return { g: hd.g + (st <= 3 ? hill(x0 + 34, W - 40, h / 2 - 62, h / 2 + 92, st >= 3 ? it.nb : null, 26) : chart(it, x0, h / 2 - 96, w - 6, st, 74)), W, h }; }
+    if (st <= 3) { const x0 = N() ? 58 : 110; return { g: hd.g + hill(x0, W - x0, hd.h + 60, hd.h + 60 + hh - 38, st >= 3 ? it.nb : null), W, h: hd.h + 60 + hh - 34 }; }
     return { g: hd.g + chart(it, 6, hd.h + 8, W - 12, st, 66), W, h: hd.h + 8 + 38 + 132 + 6 };
   }
   // several numbers, one row each; on = how many rows are open; target: the ones that land on it are ticked at the end
@@ -208,19 +230,20 @@
   // the check of several numbers: a number line each, the place below at the left end, the place above at the right end, the
   // number on it and the hop to its nearer end (green box); a table names the place of each line
   function picLines(V) {
-    const W = DW, its = V.items.filter(it => !it.same), n = its.length, tab = V.of === 'table', rh = clamp(430 / n, 62, 128), lab = its.map(it => RR.placeLabel(it.e, it.pre)), need = (tab ? Math.max(...lab.map(t => tw(t, 1))) : 0) + 2 * Math.max(...its.map(it => Math.max(tw(it.lo, 1), tw(it.hi, 1)))), s = Math.min(clamp(rh * 0.36, 24, 34), (W * 0.62 - 150) / need), ud = 34, half = it => it.pre && /\.\d$/.test(it.mid) ? it.mid + '0' : it.mid, lw = tab ? Math.max(...lab.map(t => tw(t, s))) + 22 : 0;
+    const W = DW, its = V.items.filter(it => !it.same), n = its.length, tab = V.of === 'table', rh = clamp(430 / n, 62, 128), lab = its.map(it => RR.placeLabel(it.e, it.pre)), need = (tab ? Math.max(...lab.map(t => tw(t, 1))) : 0) + 2 * Math.max(...its.map(it => Math.max(tw(it.lo, 1), tw(it.hi, 1)))), s = Math.min(clamp(rh * 0.36, 24, 34), (W * 0.62 - 150) / need), ud = 42, half = it => it.pre && /\.\d$/.test(it.mid) ? it.mid + '0' : it.mid, lw = tab ? Math.max(...lab.map(t => tw(t, s))) + 22 : 0;
     const ew = Math.max(...its.map(it => Math.max(tw(it.lo, s), tw(it.hi, s)))) + 24, x0 = 10 + lw + ud + ew + 20, x1 = W - 10 - ew - 20 - ud; let g = '', y = 6;
     its.forEach((it, i) => {
       const cy = y + rh * 0.6, nx = x0 + (x1 - x0) * it.f, ax = it.up ? x1 : x0, tk = clamp(rh * 0.12, 8, 14), id = 'v' + i, bh = s * 1.45;
       if (tab) g += T(10, cy + s * 0.36, lab[i], { a: 'start', s, w: 800, c: BL });
       g += `<path d="M${f1(x0)},${f1(cy)}H${f1(x1)}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
-      for (let k = 0; k <= 10; k++) { const x = x0 + (x1 - x0) * k / 10, b = k % 5 === 0; g += `<path d="M${f1(x)},${f1(cy - (b ? tk : tk * 0.55))}v${f1(b ? tk * 2 : tk * 1.1)}" stroke="${INK}" stroke-width="${b ? 4 : 2.5}"/>`; }
+      for (let k = 0; k <= 10; k++) { const x = x0 + (x1 - x0) * k / 10, b = k % 5 === 0, land = !it.exact && k === (it.up ? 10 : 0); g += `<path d="M${f1(x)},${f1(land ? cy : cy - (b ? tk : tk * 0.55))}V${f1(cy + (b ? tk : tk * 0.55))}" stroke="${INK}" stroke-width="${b ? 4 : 2.5}"/>`; }
       [[it.lo, x0 - 20 - ew / 2, !it.up], [it.hi, x1 + 20 + ew / 2, it.up]].forEach(([t, x, on]) => { g += (on ? R(x - ew / 2 + 2, cy - bh / 2, ew - 4, bh, { f: GRF, c: GR, sw: 4, r: 10, id: id + '-box' }) : '') + T(x, cy + s * 0.36, t, { s, w: 800, c: on ? GR : INK, id: on ? id + '-a' : '' }); });
       g += upDown(it.up ? W - 22 : lw + 26, cy, Math.min(46, rh * 0.6), it, id + '-ud');
       g += T((x0 + x1) / 2, cy + tk + s * 0.72, n > 4 ? half(it) : `halfway ${half(it)}`, { s: s * 0.76, c: SOFT });
-      if (!it.exact) { const far = Math.abs(ax - nx), h = clamp(far * 0.3, 10, rh * 0.2), e = ax + (it.up ? -5 : 5), d = it.up ? 1 : -1; g += `<path data-id="${id}-hop" d="M${f1(nx)},${f1(cy - 10)} Q${f1((nx + ax) / 2)},${f1(cy - 12 - h * 1.6)} ${f1(e)},${f1(cy - 9)}" fill="none" stroke="${GR}" stroke-width="5" stroke-linecap="round"/><path data-id="${id}-tip" d="M${f1(e + d * 4)},${f1(cy - 2)} l${-d * 15},${-4} l${d * 9},${-12}z" fill="${GR}"/>`; }
-      const w = tw(it.raw, s), up = it.up ? -1 : 1, lx = clamp(nx + (it.exact ? 0 : up * w * 0.5), x0 + w / 2 - 14, x1 - w / 2 + 14);
-      g += `<circle data-id="${id}-dot" cx="${f1(nx)}" cy="${f1(cy)}" r="${f1(clamp(rh * 0.11, 8, 12))}" fill="${OR}" stroke="#fff" stroke-width="2.5"/>` + T(lx, cy - 14 - clamp(Math.abs(ax - nx) * 0.3, 10, rh * 0.2) * 0.35, it.raw, { s, w: 800, c: OR, id: id + '-n' });
+      const dr = clamp(rh * 0.11, 8, 12), w = tw(it.raw, s);
+      if (!it.exact) g += hopTo(nx, ax, cy - dr, cy - 3, clamp(Math.abs(ax - nx) * 0.4, rh * 0.16, rh * 0.34), 5, id);
+      const lx = it.exact ? nx : it.up ? Math.max(nx - w / 2 - 9, x0 + w / 2 - 14) : Math.min(nx + w / 2 + 9, x1 - w / 2 + 14);
+      g += `<circle data-id="${id}-dot" cx="${f1(nx)}" cy="${f1(cy)}" r="${f1(clamp(rh * 0.11, 8, 12))}" fill="${OR}" stroke="#fff" stroke-width="2.5"/>` + T(lx, cy - tk - 4, it.raw, { s, w: 800, c: OR, id: id + '-n' });
       y += rh; if (i < n - 1) g += `<path d="M14,${f1(y)}H${W - 14}" stroke="#E5DED1" stroke-width="2.5"/>`;
     });
     return { g, W, h: y + 4 };

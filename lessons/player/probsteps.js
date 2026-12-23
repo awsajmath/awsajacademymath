@@ -698,7 +698,7 @@
     s += tx(500, 138, '4 or less, let it rest', ` font-size="32" font-weight="800" fill="#9CC3FF" style="stroke:none"`);
     /* the Rounding mountain: 0 to 9 over the top, the neighbor's ball on its number from the decide step */
     const MX0 = 40, MX1 = 560, MY = 458, PK = 300, ay = X => MY - (PK > 0 ? (MY - PK) * (1 - Math.pow((X - (MX0 + MX1) / 2) / ((MX1 - MX0) / 2), 2)) : 0);
-    s += tx((MX0 + MX1) / 2, 240, 'Rounding mountain', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.olive}"`);
+    s += tx((MX0 + MX1) / 2, 226, 'Rounding mountain', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.olive}"`);
     let hp = `M${MX0},${MY}`; for (let X = MX0; X <= MX1; X += 10) hp += ` L${X},${ay(X).toFixed(1)}`;
     s += `<path d="${hp} Z" fill="${RD.hill}"/><path d="${hp}" fill="none" stroke="#8A7300" stroke-width="5" stroke-linecap="round"/>`;
     s += `<line x1="${(MX0 + MX1) / 2}" y1="${PK - 10}" x2="${(MX0 + MX1) / 2}" y2="${MY}" stroke="#9AA3AE" stroke-width="3" stroke-dasharray="8 7"/>`;
@@ -707,8 +707,15 @@
     s += tx(MX0 + (MX1 - MX0) * 0.25, MY + 36, '0 to 4: let it rest', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.blue}"`);
     s += tx(MX0 + (MX1 - MX0) * 0.75, MY + 36, '5 to 9: up the score', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.orange}"`);
     if (k >= 2) { const X = dX(x.dd), Y = ay(X);
-      if (k >= 3) { const dir = x.up ? 1 : -1, X2 = x.up ? MX1 - 6 : MX0 + 6;
-        s += `<path d="M${(X + dir * 30).toFixed(1)},${(Y + 4).toFixed(1)} Q${((X + X2) / 2 + dir * 10).toFixed(1)},${(Y - 30).toFixed(1)} ${X2},${MY - 22}" fill="none" stroke="${x.up ? RD.ball : RD.blue}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>`; }
+      /* the arrow down its own side, over the digits: the lowest curve that stays clear of them, a head that points straight down */
+      if (k >= 3) { const dir = x.up ? 1 : -1, sx = X + dir * 14, sy = Y - 34, col = x.up ? RD.orange : RD.blue; let best = null;
+        for (const o of [20, 26]) for (let lift = 0; lift <= 30; lift += 5) for (const q of [0.7, 0.85, 1, 1.15]) {
+          const ex = (x.up ? MX1 : MX0) + dir * o, c1 = [sx + (ex - sx) * 0.55, sy - lift], c2 = [ex, MY - (MY - sy) * q], e = [ex, MY - 23]; let gap = 99;
+          for (let i = 0; i <= 40; i++) { const t = i / 40, u = 1 - t, at = j => u * u * u * [sx, sy][j] + 3 * u * u * t * c1[j] + 3 * u * t * t * c2[j] + t * t * t * e[j];
+            for (let g = x.up ? x.dd + 1 : 0; g < (x.up ? 10 : x.dd); g++) { const GX = dX(g) + dir * 14, GY = ay(dX(g)) - 16; gap = Math.min(gap, Math.hypot(Math.max(Math.abs(at(0) - GX) - 11, 0), Math.max(GY - 25 - at(1), 0, at(1) - GY))); } }
+          const cost = Math.max(0, 10 - gap) * 100 + lift + o + Math.abs(q - 0.85) * 20;
+          if (!best || cost < best.cost) best = { cost, ex, d: `M${sx.toFixed(1)},${sy.toFixed(1)} C${c1.map(n => n.toFixed(1))} ${c2.map(n => n.toFixed(1))} ${e}` }; }
+        s += `<path d="${best.d}" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" class="rd-over"/><path d="M${best.ex},${MY - 5} l-11,-19 h22z" fill="${col}" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`; }
       s += `<circle cx="${X.toFixed(1)}" cy="${Y.toFixed(1)}" r="27" fill="${RD.ball}" stroke="#fff" stroke-width="4" class="rd-ball"/>` + tx(X, Y + 12, x.dd, ` text-anchor="middle" font-size="34" font-weight="800" fill="#fff" style="stroke:none"`); }
     /* the place value chart: the number, then the rolled up (or resting) row; the digits after it turn to 0 */
     if (k >= 3) {
@@ -740,7 +747,9 @@
     s += `<line x1="${L0 - 26}" y1="${NY}" x2="${R0 + 26}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
     for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 18 : 10)}" x2="${X}" y2="${NY + (big ? 18 : 10)}" stroke="${RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
     const fin = !!v.final, ansHi = x.up, nX = NX(x.n);
-    s += tx((L0 + R0) / 2, NY - 30, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
+    /* "halfway" keeps to the side the jump does not use, so the jump never crosses it */
+    const hw = ('halfway ' + midSay(x)).length * 12.5, hx = ansHi ? Math.min((L0 + R0) / 2, nX - 24 - hw / 2) : Math.max((L0 + R0) / 2, nX + 24 + hw / 2);
+    s += tx(+hx.toFixed(1), NY - 30, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 56, str, 'res', 36) : tx(X, NY + 62, str, ` text-anchor="middle" font-size="36" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     if (fin) { const arc = hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 60, ' class="ps-hop rd-ans"'); s += arc.svg; }
