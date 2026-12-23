@@ -304,6 +304,8 @@
     const two = t.trim().match(new RegExp(`^(?:★|\\s)*${NUM}\\s+${NUM}$`)); if (two && v != null && [two[1], two[2]].some(x => near(nv(x), v))) return [nv(two[1]), nv(two[2])];
     // no compare: a digit to fill in ("12 ,345 < 127,345"), equal numbers to find, a number said in tenths or hundredths, two units, "=" already there
     if (/\d ,\d{3}|\d,\s?[_□]|[_□]\s?,?\d/.test(t) || /\bequal to\b|=\s*(tenths|hundredths)|missing digit/i.test(t)) return null;
+    // "Plank C is 0.145 m shorter than plank B": a sum with a difference in it, nothing to put in order
+    if (/\d\s*(?:km|cm|mm|kg|mL|m|g|L)?\s+(?:shorter|longer|taller|heavier|lighter|older|younger|greater|smaller|bigger|larger|more|less|fewer) than (?!\s*\d)/i.test(t) && /\b(?:total|altogether|in all|how (?:long|tall|heavy|much|many))\b/i.test(t)) return null;
     if (!CMPW.test(t) || /\d\s*[+\-−–×÷*]\s*\d|\d\s+(more|less|fewer) than|\bround/i.test(t) || v == null) return null;
     let L = wordNums(t);
     if ((!L.some(x => near(x.n, v)) || L.some(x => x.n >= 1e7)) && Number.isInteger(v)) {
