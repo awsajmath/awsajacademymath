@@ -15,7 +15,7 @@ let pass = 0, fail = 0; const bad = m => { fail++; console.log('FAIL ' + m); };
       if (!(w.steps || []).length || !/^So\b/.test(w.steps[w.steps.length - 1])) bad(`${slug} ${q}: last step is not a So line`); else pass++;
       if (!w.why || /point to the part of the picture|the step that found/i.test(w.why)) bad(`${slug} ${q}: Why "${w.why}"`); else pass++;
     }
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); await ctx.addInitScript(() => { window.AWSAJ_CPA_OFF = true; });
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); await ctx.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; });
     const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(String(e)));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html`); await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 45000 });
     const res = await p.evaluate(async W => { const A = window.AwsajSteps, list = A.list().map(x => x.q), out = {};

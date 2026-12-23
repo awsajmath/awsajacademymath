@@ -1185,7 +1185,10 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const pc = G.color || '#0F7C7A';
     const cellOf = o => {
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-card"><div class="pp-pic">${o.image ? `<img src="${esc(cutSrc(o.image))}" alt="">` : ''}</div></div>`;
-      const kn = isKey ? `<div class="knote">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
+      // the boxes already hold the whole answer in red (kdup): the line may go when the key would need a second page
+      const an = String(o.paper_answer || o.answer || '').replace(/,/g, ''), kdup = isKey && !o.answer_full && (fitsBoxes(an) || /^\d+\/\d+$/.test(an)) &&
+        (vis.match(/<span class="pp-kd">([^<]*)<\/span>/g) || []).map(plain).join('') === an.replace('/', '');
+      const kn = isKey ? `<div class="knote${kdup ? ' kdup' : ''}">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
       return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${o._qi}" class="pp-card`);
     };
     // the optional extra page (Tim, 6 Dec): the paper's last questions, on a page of their own with its own score and
@@ -1438,6 +1441,15 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
           st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
           if (best(first).ok) { tk = k; break; }
         }
+      }
+      // an answer key: without the "Answer: 9" lines that repeat what the boxes say (kdup), when that keeps it on one page
+      if (!best(first).ok && first.querySelector('.kdup')) {
+        const was = st.textContent, HIDE = '.kdup{display:none}';
+        for (const k of [1, 0.97, 0.94, 0.91, 0.88, 0.85]) {
+          st.textContent = HIDE + (k < 1 ? `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}` : '');
+          if (best(first).ok) { tk = k; break; }
+        }
+        if (!best(first).ok) st.textContent = was;
       }
       if (tk === 1 && !st.textContent) st.remove();
     }
