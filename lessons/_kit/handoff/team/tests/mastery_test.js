@@ -48,6 +48,23 @@ async function lesson(b, l) {
   await p.evaluate(() => { location.hash = 'sheet'; }); await p.reload(); await p.waitForFunction(() => [...document.querySelectorAll('.spage .plabel')].some(x => /Mastery Practice/.test(x.textContent)), null, { timeout: 40000 }).then(yes, () => no(l, 'no Mastery Practice pages in the PDF view'));
   const v = await p.evaluate(() => ({ n: [...document.querySelectorAll('.spage .plabel')].filter(x => /Mastery Practice/.test(x.textContent)).length, q: new Set((AwsajPlayer.sheetMap || []).filter(m => /^mastery-/.test(m.q)).map(m => m.q)).size }));
   v.n === M.types.length * 2 + 1 && v.q === P.length ? yes() : no(l, 'PDF view: ' + JSON.stringify(v));
+  // there: the Mastery part in the top bar opens on the first anchor chart; Next goes through every chart and problem in order,
+  // each with its own teacher note; Show answer writes the answer in the problem
+  const gaps = await p.evaluate(async M => {
+    const sl = ms => new Promise(r => setTimeout(r, ms)), q = () => (AwsajPlayer.nav.sheetQ() || {}).q, bad = [];
+    const part = [...document.querySelectorAll('#partbar .pb-name')].find(x => /Mastery/.test(x.textContent)); if (!part) return ['no Mastery part in the top bar'];
+    part.click(); await sl(500); let n = 0;
+    const want = M.types.flatMap((t, i) => ['mchart-' + (i + 1)].concat(t.finish.concat(t.own).map(() => 'mastery-' + (++n)))).concat(M.exit.map(() => 'mastery-' + (++n)));
+    for (let i = 0; i < want.length; i++) {
+      if (q() !== want[i]) { bad.push(`stop ${i + 1} is ${q()}, not ${want[i]}`); break; }
+      if (!LESSON.guideProblems[want[i]]) bad.push(want[i] + ': no teacher note');
+      if (want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle(); await sl(500);
+        const c = [...document.querySelectorAll('#sheet iframe.hframe')].map(f => f.contentDocument.querySelector(`[data-q="${want[i]}"] .mg-note, [data-q="${want[i]}"] [data-mg-rev]`)).find(Boolean); if (!c) bad.push(want[i] + ': Show answer writes nothing'); AwsajPlayer.answer.toggle(); }
+      [...document.querySelectorAll('button')].find(x => x.offsetWidth && x.innerText.trim() === 'Next').click(); await sl(150);
+    }
+    return bad;
+  }, M);
+  gaps.length ? no(l, 'PDF view: ' + gaps.join('; ')) : yes();
   if (errs.length) no(l, errs[0]);
   await ctx.close();
 }

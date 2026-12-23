@@ -85,8 +85,8 @@
     // Mastery Practice: one entry per problem; its place in the PDF view is known once its pages are loaded there
     const ms = slides.map((s, i) => i).filter(isMsSlide);
     if (ms.length) {
-      const items = ms.filter(i => slides[i].dataset.msq).map(i => { const key = slides[i].dataset.msq;
-        return { label: (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
+      const items = ms.map(i => { const d = slides[i].dataset, key = d.msq || d.msc;
+        return { label: d.msc ? 'Anchor chart ' + key.slice(7) : (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
       toc.push({ sec: 'MP', title: 'Mastery Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
     }
     const hs = slides.map((s, i) => i).filter(isHwSlide);
