@@ -17468,7 +17468,6 @@
   const CF_W = { half: 2, halves: 2, quarter: 4, quarters: 4 }; Object.keys(CF_N).forEach(d => { CF_N[d].forEach(x => { if (!CF_W[x]) CF_W[x] = +d; }); });
   // the fraction tools' colors (tk/mixedfrac.js, Tim 19 Dec): orange, green, then purple and pink for lists; blue only for an answer
   const CF_FILL = ['#F6B26B', '#93C47D', '#C9A7E0', '#F4B6CF'], CF_COL = ['#B4530A', '#3F7A2A', '#6B3F94', '#A8326B'], CF_CW = ['orange', 'green', 'purple', 'pink'];
-  const CF_P = Object.assign({}, ASF_P, { f: CF_FILL, e: CF_COL });
   const CF_KIT = new Set([2, 3, 4, 5, 6, 8, 10, 12]);   // the fraction strip pieces a kit has
   const cfPl = d => CF_N[d][1], cfSg = d => CF_N[d][0], cfV = f => f.w + f.n / f.d, cfS = f => `${f.w ? f.w + ' ' : ''}${f.n}/${f.d}`;
   const cfSame = (f, g) => f.w === g.w && f.n === g.n && f.d === g.d;
@@ -17541,27 +17540,6 @@
     if ((out.blanks || out.signs.length) && !out.order) return null;   // < or > and blank fractions: only with smallest → greatest
     return out;
   }
-  // bars the same length, lined up at the left, one per fraction: u wholes long (thick lines between wholes), each whole in d
-  // parts (o.sub[i]: each part split again, dashed); o.ends: a gold line at the end of each shaded part
-  function cfBars(fs, o) { const [b, h] = cfBarsB(fs, o, 0); return svg(660, h, b); }
-  // the bars from y0: [svg body, bottom]. o.stage 0: outlines (and the lines between wholes), 1: split, 2 (default): shaded;
-  // o.nolab: no fraction names (paper strips); o.ends: gold end lines (more room under the last bar)
-  function cfBarsB(fs, o, y0) {
-    o = o || {}; const st = o.stage == null ? 2 : o.stage, u = Math.max(1, ...fs.map(f => Math.ceil(cfV(f) - 1e-9))), LW = o.nolab ? 24 : fs.some(f => f.w) ? 112 : 84, W = 660, BW = W - LW - 24, BH = 50, GAP = 22, sub = o.sub || [];
-    let s = '', y = y0 + 14; const ends = [];
-    fs.forEach((f, i) => { const k = sub[i] || 1, per = f.d * k, n = u * per, cw = BW / n, sh = st < 2 ? 0 : (f.w * f.d + f.n) * k;
-      s += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="#fff"/>`; if (sh) s += `<rect x="${LW}" y="${y}" width="${sh * cw}" height="${BH}" fill="${CF_FILL[i]}"/>`;
-      for (let j = 1; j < n; j++) { const xx = LW + j * cw; if (j % per === 0) s += `<line x1="${xx}" x2="${xx}" y1="${y - 4}" y2="${y + BH + 4}" stroke="${INK}" stroke-width="4.5"/>`;
-        else if (st >= 1 && (!o.partOnly || Math.floor(j / per) === f.w)) s += j % k ? `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${GOLD}" stroke-width="2.2" stroke-dasharray="6 4"/>` : `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${INK}" stroke-width="2.2"/>`; }
-      s += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
-      if (!o.nolab) s += txt(LW - 14, y + BH / 2 + 1, cfS(f), { size: 24, anchor: 'end', fill: CF_COL[i] });
-      ends.push({ x: LW + sh * cw, y }); y += BH + GAP; });
-    if (o.ends) ends.forEach(e => { s += `<line x1="${e.x}" x2="${e.x}" y1="${e.y - 9}" y2="${e.y + BH + 9}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round"/>`; });
-    if (u > 1) for (let j = 0; j <= u; j++) s += txt(LW + j * BW / u, y + 4 + (o.ends ? 8 : 0), j, { size: 18, w: 600, fill: '#5F6B7A' });
-    return [s, y + (u > 1 ? 30 : -GAP + 14) + (o.ends ? 12 : 0)];
-  }
-  // fraction strips for compare: a 1 whole strip, then one row of 1/d pieces per fraction (the fill colors in order), each from the start
-  const cfStrips = rows => asfStrips(rows.map((r, i) => Array.from({ length: r.n }, () => ({ d: r.d, col: i }))), { P: CF_P });
   // how to compare: {kind, D (common denominator), N (common numerator), sub (split of each bar), wholes}
   function cfPlan(fs, G, helpers, hintD) {
     const ds = new Set(fs.map(f => f.d)), ns = new Set(fs.map(f => f.n)), anyW = fs.some(f => f.w);
@@ -17591,6 +17569,104 @@
     if (!D || D > 24 || hD.some(h => h.d !== D) || fs.some(f => D % f.d)) return null;
     return { kind: 'common-denominator', D, sub: fs.map(f => D / f.d) };
   }
+  /* The moving pictures of compare-fractions (Make it, See it, Write it): one bar for each fraction, always the same whole, so the same
+     length and lined up at the left. The parts are equal; the shaded parts are the numerator. Each step says what comes next: the parts are
+     shaded one at a time, one part of each bar is lit, the shaded parts are counted (a number in each), a part is split again (dashed
+     lines, the new name at the end of the bar), gold lines show where the shading ends. The sign, the ring or the order: last step, blue.
+     C: {prs: [{fs (the fractions), fd (drawn: with the same wholes only the fraction parts), sameW}], kind, dir, kit, rc (words at
+     the right end), noEq}; S: {b: [[a state for each bar]], full, eq, ring, ord} */
+  const CFW_ON = '#FFE08A', CFW_Q = '#C98A00', CFW_N = '#6E4300';
+  const cfwTk = (f, c) => ({ w: f.w || '', n: String(f.n), d: String(f.d), col: c, dcol: c });
+  const cfwWord = x => CF_W[x] || CF_W[x.replace(/s$/, '')] || 0;
+  function cfwPic(C, S) {
+    const W = 660, NB = C.prs.reduce((a, p) => a + p.fs.length, 0), anyW = C.prs.some((p, j) => (S.full[j] ? p.fs : p.fd).some(f => f.w)), LW = anyW ? 100 : 72, RC = C.rc ? 112 : 24, BW = W - LW - RC, BH = NB > 3 ? 44 : 52, GAP = NB > 3 ? 20 : 24;
+    let o = '', top = '', y = 12, i9 = 0; const Y = {}, jobs = [], at = (b, h) => { top += b == null ? h : fdpAt(b, h); };
+    if (C.kit && !anyW && C.prs[0].fd.every(f => f.n <= f.d)) { o += `<rect x="${LW}" y="${y}" width="${BW}" height="38" rx="4" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(LW + BW / 2, y + 20, '1 whole', { size: 20 }); y += 38 + 14; }
+    C.prs.forEach((p, j) => { const fs = S.full[j] ? p.fs : p.fd, u = Math.max(1, ...fs.map(f => Math.ceil(cfV(f) - 1e-9))); if (j) { if (!S.b[j].every(b => b.hid)) o += `<line x1="20" x2="640" y1="${y - GAP / 2 + 2}" y2="${y - GAP / 2 + 2}" stroke="#D9D2C3" stroke-width="2" stroke-dasharray="8 6"/>`; y += 8; }
+      fs.forEach((f, i) => { jobs.push({ j, i, f, u, y, b: S.b[j][i] }); y += BH + GAP; });
+      if (u > 1) { if (!S.b[j].every(b => b.hid)) for (let k = 0; k <= u; k++) o += txt(LW + k * BW / u, y - GAP / 2 + 6, k, { size: 20, w: 600, fill: '#5F6B7A' }); y += 18; } });
+    const rank = q => { const r = S.ord ? S.ord.findIndex(z => z[0] === q.j && z[1] === q.i) : -1; return r < 0 ? 99 : r; };
+    const seq = jobs.map((q, k) => [q, k]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(x => x[0]);
+    seq.forEach(({ i, f, u, y, b }) => { if (b.hid || b.stage < 0) return; const n9 = b.nw || {}, k = b.sub || 1, per = f.d * k, cw = BW / (u * per), WW = BW / u, X = c => LW + c * cw, sh = b.stage < 2 ? 0 : (f.w * f.d + f.n) * k, col = CF_FILL[i];
+      const nx = () => i9++, G = (n, x, w, h0) => { top += fdpG(n, x, y - (h0 || 0), w, BH + 2 * (h0 || 0)); };
+      // the shaded parts: a whole at a time, then the parts, or all at once when there are many
+      const un = []; for (let w = 0; w < f.w; w++) un.push([w * per, (w + 1) * per, 1]); for (let q = 0; q < f.n; q++) un.push([f.w * per + q * k, f.w * per + (q + 1) * k]);
+      let body = C.kit ? '' : `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="#fff"/>`, lines = '';
+      if (n9.box) { const t = nx(); G(t, LW, C.kit ? sh * cw : BW); }
+      if (b.stage >= 2) { const many = un.length > 12, tn = n9.shade ? un.map(() => many ? null : nx()) : null, t0 = n9.shade && many ? nx() : null;
+        if (t0 != null) G(t0, LW, sh * cw);
+        un.forEach((z, q) => { const pc = C.kit ? z[2] ? [[z[0], z[1], '1 whole']] : Array.from({ length: k }, (_, e) => [z[0] + e, z[0] + e + 1, `1/${per}`]) : [z], h = pc.map(e => `<rect x="${(X(e[0]) + (C.kit ? 1 : 0)).toFixed(2)}" y="${y}" width="${((e[1] - e[0]) * cw - (C.kit ? 2 : 0)).toFixed(2)}" height="${BH}" ${C.kit ? 'rx="4" ' : ''}fill="${col}"${C.kit ? ` stroke="${INK}" stroke-width="2"` : ''}/>` + (C.kit && e[2] !== '' && !b.cnt && !(b.wh && z[2]) && (e[1] - e[0]) * cw >= 32 ? txt((X(e[0]) + X(e[1])) / 2, y + BH / 2 + 1, e[2], { size: (e[1] - e[0]) * cw >= 44 ? 18 : 14, w: 600 }) : '')).join('');
+          const t = tn && tn[q] != null ? tn[q] : t0; body += t == null ? h : fdpAt(t, h); if (tn && tn[q] != null) G(tn[q], X(z[0]), (z[1] - z[0]) * cw); }); }
+      o += body;
+      if (b.one) { const t = n9.one ? nx() : null, h = `<rect x="${X(f.w * per) + 2}" y="${y + 2}" width="${cw - 4}" height="${BH - 4}" fill="${CFW_ON}" stroke="${CFW_Q}" stroke-width="5"/>`; if (t != null) { o += fdpAt(t, h); G(t, X(f.w * per), cw); } else o += h; }
+      if (!C.kit) { const thin = cw < 9;
+        for (let c = 1; c < u * per; c++) { const w = Math.floor(c / per), xx = X(c).toFixed(1); if (c % per === 0) lines += `<line x1="${xx}" x2="${xx}" y1="${y - 5}" y2="${y + BH + 5}" stroke="${INK}" stroke-width="5"/>`;
+          else if (b.stage >= 1 && c % k === 0 && (!f.w || w === f.w)) lines += `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${INK}" stroke-width="${thin ? 1.6 : 2.4}"/>`; }
+        lines += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+        // each part split again
+        if (k > 1) { const ps = []; for (let w = f.w ? f.w : 0; w < (f.w ? f.w + 1 : u); w++) for (let q = 0; q < f.d; q++) ps.push(w * per + q * k); const each = n9.split && ps.length <= 12, t0 = n9.split && !each ? nx() : null; if (t0 != null) G(t0, LW, BW);
+          ps.forEach(c => { let h = ''; for (let e = 1; e < k; e++) h += `<line x1="${X(c + e).toFixed(1)}" x2="${X(c + e).toFixed(1)}" y1="${y}" y2="${y + BH}" stroke="${CFW_N}" stroke-width="${thin ? 1.4 : 2.2}" stroke-dasharray="6 4"/>`; const t = each ? nx() : t0; lines += t == null ? h : fdpAt(t, h); if (each) G(t, X(c), k * cw); }); } }
+      else if (n9.split) { const t = nx(); G(t, LW, sh * cw); }
+      o += lines;
+      const rx = LW + BW + 12;
+      if (b.conv) { const t = n9.conv ? nx() : null, h = txt(rx, y + BH / 2 + 1, '=', { size: 25, anchor: 'start' }) + txt(rx + 22, y + BH / 2 + 1, b.conv, { size: 25, anchor: 'start', fill: CFW_N, w: 800 }); at(t, h); if (t != null) G(t, LW, sh * cw); }
+      else if (b.den) { const t = n9.den ? nx() : null; at(t, txt(rx, y + BH / 2 + 1, `${per} parts`, { size: 23, anchor: 'start', fill: CFW_N, w: 700 })); if (t != null) G(t, LW, u > 1 ? WW : BW); }
+      if (b.wh) for (let w = 0; w < f.w; w++) { const t = n9.wh ? nx() : null; at(t, txt(LW + (w + .5) * WW, y + BH / 2 + 1, w + 1, { size: 30, w: 800, fill: '#1C2A3A' })); if (t != null) G(t, LW + w * WW, WW); }
+      if (n9.part && f.n) { const t = nx(); G(t, LW + f.w * WW, WW); }
+      if (b.cnt) { const c0 = f.w * per, m = f.n * k, big = cw >= 24; if (big) for (let q = 0; q < m; q++) { const t = n9.cnt ? nx() : null; at(t, txt(X(c0 + q + .5), y + BH / 2 + 1, q + 1, { size: Math.min(26, cw * (q > 8 ? .62 : .8)), w: 800, fill: '#1C2A3A' })); if (t != null) G(t, X(c0 + q), cw); }
+        else { const t = n9.cnt ? nx() : null; const cz = Math.min(42, m * cw - 4); at(t, (m > 1 ? `<rect x="${X(c0 + m / 2) - cz / 2}" y="${y + 9}" width="${cz}" height="${BH - 18}" rx="7" fill="#fff"/>` : '') + txt(X(c0 + m / 2), y + BH / 2 + 1, m, { size: m > 1 ? 25 : 21, w: 800, fill: '#1C2A3A' })); if (t != null) G(t, X(c0), m * cw); } }
+      if (b.ends && sh) { const t = n9.ends ? nx() : null, x = X(sh), h = `<line x1="${x}" x2="${x}" y1="${y - 8}" y2="${y + BH + 8}" stroke="${CFW_Q}" stroke-width="7" stroke-linecap="round"/>`; at(t, h); if (t != null) top += fdpG(t, x - 9, y - 9, 18, BH + 18); }
+      o += aswLine([cfwTk(f, CF_COL[i])], y + BH / 2 - 1, { cx: LW / 2 - 4, size: 22, max: LW - 10 });
+    });
+    if (S.ring != null) { const q = jobs[S.ring]; top += `<rect x="4" y="${q.y - 11}" width="${LW + BW + 12}" height="${BH + 22}" rx="14" fill="none" stroke="${BLUE}" stroke-width="6"/>`; }
+    y -= GAP - 12; if (!C.noEq) { if (S.eq) { const h = aswLine(S.eq, y + 40, { cx: W / 2, size: 31, max: 640 }); top += h; } y += 84; }
+    return svg(W, y, o + top);
+  }
+  // the picture of step K of the steps all (See it or Write it): every step before it is done, and only the new step moves
+  function cfwRun(C, all, K, o) {
+    o = o || {}; const N = all.length, isL = k => o.write && k === N - 1, draws = /^Draw \d bars/, S = { b: C.prs.map((p, j) => p.fs.map(() => ({ stage: draws.test(all[0]) ? -1 : 2, sub: 1, hid: j > 0 && !o.write }))), full: C.prs.map(p => p.sameW && all.some(x => /wholes are the same|They are the same/.test(x))), eq: null };
+    const DEN = /(?:Order|Compare) the denominators|: (?:the whole has )?\d+ (?:equal )?parts(?! each)|has \d+ equal parts|of \d+ equal parts/, GEN = /parts in a whole|[Mm]ore (?:equal )?parts|Most equal parts|Fewer parts|the greater the denominator/;
+    const CMP = /Compare the (?:shaded|numerators)|Compare the [a-z-]+(?:s|ths): \d|Compare their|Order the|numerators|[Cc]ount the shaded|\d+ (?:parts?|[a-z-]+) is (?:more|less)|: \d+ is (?:more|less)|parts? each|both have \d+ parts|numerator \d|\d+ (?:[a-z-]+ )?are the same|the same fraction|Now compare/, ONE = /smaller|bigger|biggest|smallest|one part|1 shaded part|same-size|same size|one small part/;
+    let next = [];
+    for (let k = 0; k <= K; k++) { const t = all[k]; S.b.flat().forEach(b => { b.nw = null; }); S.ord = null; next.forEach(j => { S.full[j] = false; S.b[j].forEach(b => { b.wh = b.ends = b.cnt = false; }); }); next = [];
+      const put = (bs, key, v) => bs.forEach(b => { b[key] = v === undefined ? true : v; b.nw = Object.assign(b.nw || {}, { [key]: true }); }), mark = (bs, key) => bs.forEach(b => { b.nw = Object.assign(b.nw || {}, { [key]: true }); });
+      const first = (bs, keys) => { const q = keys.find(z => !bs.every(b => b[z])); if (q) put(bs, q); else mark(bs, 'ends'); };
+      if (isL(k)) { S.b.flat().forEach(b => { b.ends = true; }); continue; }
+      const F = [...t.matchAll(/(?:(\d+) )?(\d+)\/(\d+)/g)].map(m => ({ w: +(m[1] || 0), n: +m[2], d: +m[3] })), hit = C.prs.map(p => F.some(f => p.fs.some(g => cfSame(f, g)) || p.fd.some(g => cfSame(f, g)))), js = C.prs.map((_, j) => j).filter(j => !hit.some(Boolean) || hit[j]), bs = js.flatMap(j => S.b[j]).filter(b => !b.hid), dOf = b => { for (let j = 0; j < S.b.length; j++) { const i = S.b[j].indexOf(b); if (i >= 0) return C.prs[j].fd[i]; } }, all2 = S.b.flat().filter(b => !b.hid);
+      const by = f => { S.ord = C.prs.flatMap((p, j) => p.fs.map((g, i) => [j, i, f(p.fd[i], g)])).sort((a, b) => a[2] - b[2]); };
+      if (!o.write && /^(?:So .*Then do the same|Do the same for|Compare \S+(?: \S+)? and )/.test(t) && C.prs[1] && S.b[1][0].hid) { S.b[1].forEach((b, i) => { b.hid = false; b.stage = 2; b.sub = C.prs[1].sub ? C.prs[1].sub[i] : 1; }); S.full[1] = false; mark(S.b[1], 'shade'); continue; }
+      if (draws.test(t)) { const sh = /Shade/.test(t); bs.forEach(b => { b.stage = sh ? 2 : /\bparts\b/.test(t) ? 1 : 0; }); mark(bs, sh ? 'shade' : 'box'); continue; }
+      if (/^Split/.test(t) && bs.every(b => b.stage < 1)) { bs.forEach(b => { b.stage = 1; }); mark(bs, 'box'); continue; }
+      if (/^Shade/.test(t) && bs.some(b => b.stage < 2)) { bs.forEach(b => { b.stage = 2; }); mark(bs, 'shade'); continue; }
+      let did = false; const cmp0 = CMP.test(t) && !/^Make the numerators/.test(t) || /Now both bars have/.test(t);
+      { const m = /Make the (denominator|numerator)s the same: (?:(\d+) × (\d+) = )?(\d+)/.exec(t); if (m) { S.eq = m[2] ? arwT(`${m[2]} × ${m[3]} = ${m[4]}`) : [{ k: 'n', n: `same ${m[1]}: ${m[4]}` }]; did = true; } }
+      [...t.matchAll(/[Ss]plit each ([a-z-]+) (?:of the \w+ bar )?into (\d+)/g)].forEach(m => { const d = cfwWord(m[1]), q = bs.filter(b => dOf(b).d === d && b.sub === 1); if (q.length) { q.forEach(b => { b.sub = +m[2]; b.one = b.cnt = false; }); mark(q, 'split'); did = true; } });
+      [...t.matchAll(/(\d+)\/(\d+) = (\d+)\/(\d+)/g)].forEach(m => { const v = m.slice(1).map(Number), q = bs.filter(b => { const f = dOf(b); return f.n === v[0] && f.d === v[1] && v[2] * v[1] === v[0] * v[3] && v[3] % v[1] === 0 && !b.conv; }); if (q.length) { q.forEach(b => { if (b.sub !== v[3] / v[1]) { b.sub = v[3] / v[1]; b.one = b.cnt = false; mark([b], 'split'); } }); put(q, 'conv', `${v[2]}/${v[3]}`); did = true; } });
+      if (/fraction part is less than 1 whole/.test(t)) { mark(bs, 'part'); put(bs, 'ends'); continue; }
+      if (/same length|same whole|the same size\.$/.test(t) && /bars|strips/.test(t)) { mark(bs, 'box'); continue; }
+      if (/gold lines/.test(t)) { put(bs, 'ends'); continue; }
+      if (/^Look at the shaded parts|^Compare the fractions/.test(t)) { mark(bs, 'shade'); continue; }
+      if (/[Ww]holes?\b/.test(t) && !GEN.test(t) && !/the whole has/.test(t) && !/have the same wholes/.test(t)) { const sm = /wholes are the same|They are the same/.test(t); if (!bs.every(b => b.wh) && bs.some(b => C.prs.some((p, j) => S.b[j].includes(b) && S.full[j] || p.fs.some(f => f.w)))) put(bs, 'wh'); else { if (/Order|So/.test(t)) by((f, g) => (C.dir === 'greatest' ? -1 : 1) * cfV(g)); if (bs.every(b => b.ends)) mark(bs, 'wh'); else put(bs, 'ends'); } if (sm) next = js.filter(j => C.prs[j].sameW); continue; }
+      if (/have the same wholes/.test(t)) { const q = C.prs.flatMap((p, j) => p.fs.map((f, i) => F.some(g => cfSame(f, g)) ? S.b[j][i] : null)).filter(Boolean); put(q, 'cnt'); put(q, 'ends'); continue; }
+      if (DEN.test(t)) { const wd = [...t.matchAll(/([A-Za-z-]+): \d+/g)].map(m => cfwWord(m[1].toLowerCase())).filter(Boolean), nm = bs.filter(b => { const f = dOf(b); return F.some(g => g.n === f.n && g.d === f.d); }), q = wd.length ? bs.filter(b => wd.includes(dOf(b).d)) : nm.length && nm.length < bs.length ? nm : bs; if (/Order/.test(t)) by(f => (/smallest first/.test(t) ? 1 : -1) * f.d); first(q, ['den', 'one', 'ends']); continue; }
+      if (/, then compare the numerators/.test(t)) { first(bs, ['den', 'ends']); continue; }
+      if (GEN.test(t)) { const cv = bs.some(b => b.sub > 1); first(bs, new Set(bs.map(b => dOf(b).d * b.sub)).size > 1 && !cv && !all.slice(k + 1).some(x => DEN.test(x)) && !/[Ll]ook at one/.test(t) ? ['den', 'one', 'ends'] : ['one', 'ends']); continue; }
+      if (did && cmp0 && bs.some(b => b.nw && b.nw.conv)) { put(bs, 'ends'); continue; }   // the new name of the fraction is the number to compare
+      if (cmp0) { if (/Order/.test(t)) by((f, g) => (C.dir === 'greatest' ? -1 : 1) * cfV(g)); if (!bs.every(b => b.cnt)) { bs.forEach(b => { b.one = false; }); put(bs.filter(b => !b.cnt), 'cnt'); } else if (did) continue; else if (bs.every(b => b.ends)) mark(bs, 'cnt'); if (/more|less|Order|the same|equal|Write/.test(t) && !/Now both/.test(t) && !bs.every(b => b.ends)) put(bs.filter(b => !b.ends), 'ends'); continue; }
+      if (did) continue;
+      if (ONE.test(t)) { const L = t.toLowerCase(); if (/then/.test(L)) by(f => { const q = L.indexOf(cfPl(f.d)); return q < 0 ? 999 : q; }); first(bs, ['one', 'ends']); continue; }
+      first(bs, ['ends']); }
+    if (isL(K)) { S.b.flat().forEach(b => { b.nw = null; });
+      if (C.kind === 'pick') { const v = C.prs[0].fs.map(cfV); S.ring = (C.dir === 'greater' ? v[0] > v[1] : v[0] < v[1]) ? 0 : 1; S.eq = C.prs[0].sameW ? [cfwTk(C.prs[0].fs[S.ring], BLUE)] : null; }
+      else if (C.kind === 'order') { const q = C.prs[0].fs.slice().sort((a, b) => (C.dir === 'greatest' ? -1 : 1) * (cfV(a) - cfV(b))); S.eq = q.flatMap((f, i) => (i ? [{ k: 'n', n: ',', col: BLUE }] : []).concat([cfwTk(f, BLUE)])); }
+      else S.eq = C.prs.flatMap((p, j) => { const [a, b] = p.fs, l = (a.w * a.d + a.n) * b.d, r = (b.w * b.d + b.n) * a.d; return (j ? [{ k: 'n', n: '\u2003\u2003' }] : []).concat([cfwTk(a), { k: 'n', n: l < r ? '<' : l > r ? '>' : '=', col: BLUE }, cfwTk(b)]); }); }
+    return S;
+  }
+  // the words at the right end of the bars keep their room in every step
+  const cfwC = (C, all, o) => { let rc = false; for (let k = 0; k < all.length; k++) if (cfwRun(C, all, k, o).b.flat().some(b => b.conv || b.den)) rc = true; return Object.assign({}, C, { rc }); };
+  const cfwWrite = C => { let key = '', D = null; return (said, now, o) => { const all = ((o || {}).all || []).map(aswFlat); if (all.join('|') !== key) { key = all.join('|'); D = cfwC(C, all, { write: true }); } return cfwPic(D, cfwRun(D, all, o.k, { write: true })); }; };
+  // Make it: pieces of a fraction strip kit, or folded paper strips; st: what every row shows, nw: what is new in this step
+  const cfwMake = (C, st, nw) => cfwPic(Object.assign({}, C, { prs: C.prs.slice(0, 1), noEq: true }), { b: C.prs.slice(0, 1).map(p => p.fs.map((f, i) => Object.assign({ stage: 2, sub: st.sub ? st.sub[i] : 1, nw: { [nw]: true } }, st, { sub: st.sub ? st.sub[i] : 1 }))), full: [true], eq: null });
   T.push({ id: 'compare-fractions', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
@@ -17665,38 +17741,35 @@
     const k = fs.length, two = k === 2, names = fs.map(cfS), dn = fd.map(cfS), [a, b] = fs;
     const inner = plan.kind === 'wholes' ? plan.inner : plan.kind;
     const dsame = new Set(fs.map(f => f.d)).size === 1, lenT = u > 1 ? `, ${u} wholes long` : '', D = plan.D;
-    const subC = inner === 'common-denominator' || inner === 'common-numerator' ? sub : null;
-    const po = plan.kind === 'wholes' && plan.diff && k > 2 && u > 1 && !dsame;   // order by wholes, 3 bars: split only the whole that is part shaded
-    const bars = o => () => cfBars(fd, Object.assign({ partOnly: po }, o));
     const pp = n => `${n} ${n === 1 ? 'part' : 'parts'}`;
     const sameN = fd.every(f => !f.w && f.n === fd[0].n);
     // the split of each part for a common denominator (each denominator once)
     const spl = inner === 'common-denominator' ? fs.map((f, i) => ({ f, k: sub[i] })).filter(x => x.k > 1).filter((x, i, arr) => arr.findIndex(y => y.f.d === x.f.d) === i) : [];
     // See it: one idea per step
     const see = [];
-    if (sameW) see.push({ text: `The wholes are the same: ${a.w}. Compare only ${cmdList(dn)}.`, pic: () => cfBars(fs) });
-    see.push({ text: `Draw ${k} bars the same length${lenT}, one under the other. Line them up at the left.`, pic: bars({ stage: 0 }) });
+    if (sameW) see.push({ text: `The wholes are the same: ${a.w}. Compare only ${cmdList(dn)}.` });
+    see.push({ text: `Draw ${k} bars the same length${lenT}, one under the other. Line them up at the left.` });
     see.push({ text: dsame ? `Split each ${u > 1 ? 'whole' : 'bar'} into ${fd[0].d} equal parts.`
       : two ? (u > 1 ? `Split each whole of the top bar into ${fd[0].d} equal parts and each whole of the bottom bar into ${fd[1].d}.` : `Split the top bar into ${fd[0].d} equal parts and the bottom bar into ${fd[1].d}.`)
       : u > 1 && k === 3 ? `Split the top bar's wholes into ${fd[0].d} parts, the middle into ${fd[1].d}, the bottom into ${fd[2].d}.`
-      : `Split ${u > 1 ? 'each whole of ' : ''}the bars into ${cmdList(fd.map(f => String(f.d)))} equal parts, from the top.`, pic: bars({ stage: 1 }) });
+      : `Split ${u > 1 ? 'each whole of ' : ''}the bars into ${cmdList(fd.map(f => String(f.d)))} equal parts, from the top.` });
     const shadeL = cmdList(dn.map((x, i) => `${x} in ${CF_CW[i]}`));
-    see.push({ text: sameN ? `Shade ${pp(fd[0].n)} on each bar: ${shadeL}.` : `Shade ${shadeL}.`, pic: bars({}) });
+    see.push({ text: sameN ? `Shade ${pp(fd[0].n)} on each bar: ${shadeL}.` : `Shade ${shadeL}.` });
     let so;
     if (plan.kind === 'wholes' && plan.diff) {
-      see.push({ text: `Count the full wholes in each bar: ${cmdList(fs.map(f => String(f.w)))}.`, pic: bars({}) });
-      (plan.ties || []).forEach(g => see.push({ text: `${cmdList(g.map(cfS))} have the same wholes. Compare their ${cfPl(g[0].d)}: ${cmdList(g.map(f => String(f.n)))}.`, pic: bars({ ends: true }) }));
+      see.push({ text: `Count the full wholes in each bar: ${cmdList(fs.map(f => String(f.w)))}.` });
+      (plan.ties || []).forEach(g => see.push({ text: `${cmdList(g.map(cfS))} have the same wholes. Compare their ${cfPl(g[0].d)}: ${cmdList(g.map(f => String(f.n)))}.` }));
       so = 'wholes';
     } else if (inner === 'same-denominator') {
-      see.push({ text: `All the parts are ${cfPl(fd[0].d)}. Count the shaded ${cfPl(fd[0].d)} on each bar.`, pic: bars({}) }); so = 'ends';
+      see.push({ text: `All the parts are ${cfPl(fd[0].d)}. Count the shaded ${cfPl(fd[0].d)} on each bar.` }); so = 'ends';
     } else if (inner === 'same-numerator') {
-      see.push({ text: 'The more parts in a whole, the smaller each part. Look at one part on each bar.', pic: bars({}) }); so = 'ends';
+      see.push({ text: 'The more parts in a whole, the smaller each part. Look at one part on each bar.' }); so = 'ends';
     } else if (inner === 'common-denominator') {
-      see.push({ text: `Make the denominators the same: ${D}. ${spl.map(x => `Split each ${cfSg(x.f.d)} into ${x.k} equal parts.`).join(' ')} Now all the bars are in ${cfPl(D)}.`, pic: bars({ sub }) }); so = 'common';
+      see.push({ text: `Make the denominators the same: ${D}. ${spl.map(x => `Split each ${cfSg(x.f.d)} into ${x.k} equal parts.`).join(' ')} Now all the bars are in ${cfPl(D)}.` }); so = 'common';
     } else if (inner === 'common-numerator') {
       const i = plan.at;
-      see.push({ text: `Make the numerators the same: ${plan.N}. Split each ${cfSg(fs[i].d)} of the ${i ? 'bottom' : 'top'} bar into ${sub[i]} equal parts. Now both bars have ${plan.N} shaded parts.`, pic: bars({ sub }) });
-      see.push({ text: 'The more parts in a whole, the smaller each part. Look at one small part on each bar.', pic: bars({ sub }) }); so = 'ends';
+      see.push({ text: `Make the numerators the same: ${plan.N}. Split each ${cfSg(fs[i].d)} of the ${i ? 'bottom' : 'top'} bar into ${sub[i]} equal parts. Now both bars have ${plan.N} shaded parts.` });
+      see.push({ text: 'The more parts in a whole, the smaller each part. Look at one small part on each bar.' }); so = 'ends';
     } else return null;
     const look = so === 'ends' ? 'look at the gold lines' : so === 'common' ? `count the shaded ${cfPl(D)} on each bar` : 'compare the wholes';
     const what = plan.kind === 'wholes' ? 'number' : 'fraction';
@@ -17704,34 +17777,36 @@
     if (kind === 'order') soT = so === 'wholes' ? `So put the numbers in order of their wholes${plan.ties && plan.ties.length ? `, then their ${cfPl(plan.ties[0][0].d)}` : ''}. Write the numbers, ${dir} first.` : `So ${look}. Write the fractions, ${dir} first.`;
     else if (kind === 'pick') soT = `So ${look}. Circle the ${dir} ${what}.`;
     else soT = `So ${look}. Write ${sign || '<, > or ='}. The open side faces the greater ${what}.`;
-    let soPic = bars({ ends: true, sub: subC });
     if (pairs[1]) {   // 2 pairs: the second pair is done the same way (its bars under the first pair's)
       const p2 = pairs[1], same2 = plan2.kind === 'wholes' && !plan2.diff, fd2 = same2 ? p2.map(f => ({ w: 0, n: f.n, d: f.d })) : p2, sub2 = plan2.sub || null;
       if (Math.max(1, ...fd2.map(f => Math.ceil(cfV(f) - 1e-9))) > 5 || p2.some((f, i) => Math.max(1, ...fd2.map(g => Math.ceil(cfV(g) - 1e-9))) * f.d * (sub2 ? sub2[i] : 1) > 60)) return null;
       const doT = plan.kind === 'wholes' && plan2.diff !== plan.diff ? `Compare ${cfS(p2[0])} and ${cfS(p2[1])}. Look at the wholes first.` : `Do the same for ${cfS(p2[0])} and ${cfS(p2[1])}.`;
       if (kind !== 'order' && kind !== 'pick') soT = `So write ${sign || '<, > or ='} for each pair.${/=/.test(sign || '=') ? ' Equal bars get =.' : ''}`;
       else soT += ` Then do the same for ${cfS(p2[0])} and ${cfS(p2[1])}.`;
-      const pic2 = e2 => () => { const [b1, h1] = cfBarsB(fd, { ends: true, sub: subC }, 0), [b2, h2] = cfBarsB(fd2, { ends: e2, sub: sub2 }, h1 + 16); return svg(660, h2, b1 + `<line x1="20" x2="640" y1="${h1 + 8}" y2="${h1 + 8}" stroke="#D9D2C3" stroke-width="2" stroke-dasharray="8 6"/>` + b2); };
-      see.push({ text: doT, pic: pic2(false) });
-      soPic = pic2(true);
+      see.push({ text: doT });
     }
-    see.push({ text: soT, pic: soPic });
+    see.push({ text: soT });
     if (see.some(x => /undefined|NaN/.test(x.text))) return null;
+    // the moving pictures: See it from its own words, Write it from the written steps
+    const C9 = { kind, dir, prs: pairs.map((p, j) => { const pl = j ? plan2 : plan, sw = pl.kind === 'wholes' && !pl.diff; return { fs: p, fd: sw ? p.map(f => ({ w: 0, n: f.n, d: f.d })) : p, sameW: sw, sub: /^common/.test(pl.inner || pl.kind) ? pl.sub : null }; }) };
+    const seeT = see.map(x => aswFlat(x.text)), CS = Object.assign(cfwC(C9, seeT), { noEq: true }), W9 = r => cuMark(r, cfwWrite(C9));
+    see.forEach((x, i) => { x.pic = () => cfwPic(CS, cfwRun(CS, seeT, i)); });
     if (quick) {
       if (inner === 'common-numerator' || plan.kind === 'wholes' || k !== 2) return null;
       const split = dsame ? `each ${u > 1 ? 'whole ' : ''}in ${a.d} equal parts` : `in ${a.d} and ${b.d} equal parts`, sh = a.n === b.n ? `Shade ${pp(a.n)} on each.` : `Shade ${pp(a.n)} and ${pp(b.n)}.`;
       const tail = inner === 'same-denominator' ? `Compare the shaded ${cfPl(a.d)}.` : inner === 'same-numerator' ? 'Look at the size of one part.' : `Split the parts so both bars are in ${cfPl(D)}. Compare the shaded ${cfPl(D)}.`;
-      const q = { text: `Draw 2 bars the same length${lenT}, ${split}. ${sh} ${tail}`, pic: bars({ sub: inner === 'common-denominator' ? sub : null }) };
-      return { type: 'compare-fractions', kind: plan.kind, make: [], see: [q] };
+      const q = { text: `Draw 2 bars the same length${lenT}, ${split}. ${sh} ${tail}` };
+      q.pic = () => { const S = cfwRun(CS, [aswFlat(q.text)], 0); if (inner === 'common-denominator') S.b[0].forEach((b, i) => { b.sub = sub[i]; }); return cfwPic(CS, S); };
+      return W9({ type: 'compare-fractions', kind: plan.kind, make: [], see: [q] });
     }
     // Make it: fraction strip pieces a kit has (halves to twelfths, no sevenths, ninths or elevenths); other parts: paper strips folded
     const proper = fs.every(f => !f.w && f.n <= f.d && f.n > 0);
     const kit = fs.every(f => CF_KIT.has(f.d)) && (inner !== 'common-denominator' || CF_KIT.has(D));
     const dl = [...new Set(fs.map(f => f.d))], pcs = ds => cmdList(ds.map(d => `1/${d}`)) + ' pieces';
-    const coverT = `Cover each row with 1/${D} pieces. Count the 1/${D} pieces in each row.`, coverP = () => cfStrips(fs.map(f => ({ n: (f.w * f.d + f.n) * D / f.d, d: D })));
+    const coverT = `Cover each row with 1/${D} pieces. Count the 1/${D} pieces in each row.`;
     const foldT = row => spl.map(x => `Fold each part of the ${sameW ? `${x.f.n}/${x.f.d}` : cfS(x.f)} ${row ? 'row' : 'strip'} into ${x.k} equal parts.`).join(' ') + ` Count the shaded ${cfPl(D)} on each ${row ? 'row' : 'strip'}.`;
     let make;
-    if (inner === 'common-numerator') make = [{ text: `Fold 2 paper strips the same length: one into ${a.d} equal parts, one into ${b.d}. Shade ${pp(a.n)} and ${pp(b.n)}.`, pic: () => cfBars(fs, { nolab: true }) },
+    if (inner === 'common-numerator') make = [{ text: `Fold 2 paper strips the same length: one into ${a.d} equal parts, one into ${b.d}. Shade ${pp(a.n)} and ${pp(b.n)}.` },
       { text: `Fold each part of the ${names[plan.at]} strip again, into ${sub[plan.at]} equal parts. Now both strips have ${plan.N} shaded parts. Compare the size of the parts.` }];
     else if (sameW) {
       const ws = `${a.w} whole strip${a.w === 1 ? '' : 's'} in each row`;
@@ -17751,18 +17826,21 @@
         { text: inner === 'common-denominator' ? `Lay the rows under each other, from the same start. ${foldT(true)}` : 'Lay the rows under each other, from the same start. Look at the ends of the shading.' }];
       if (!kit && !two && !dsame) return null;
     } else if (kit) {
-      make = [{ text: `Make ${cmdList(names)} with fraction strip pieces, ${k} rows under a 1 whole strip. Start each row at the left.`, pic: () => cfStrips(fs) }];
-      if (inner === 'common-denominator') make.push({ text: coverT, pic: coverP });
+      make = [{ text: `Make ${cmdList(names)} with fraction strip pieces, ${k} rows under a 1 whole strip. Start each row at the left.` }];
+      if (inner === 'common-denominator') make.push({ text: coverT });
       else if (inner === 'same-numerator') make.push({ text: `Each row has ${a.n} ${a.n === 1 ? 'piece' : 'pieces'}. Lay the rows under each other, from the same start. Look at the size of the pieces and the right ends of the rows.` });
       else make.push({ text: 'Lay the rows under each other, from the same start. Look at the right ends of the rows.' });
     } else {   // paper strips folded into equal parts
       const fold = dsame ? `${k} paper strips the same length, each into ${a.d} equal parts` : two ? `2 paper strips the same length: one into ${a.d} equal parts, one into ${b.d}` : `${k} paper strips the same length: into ${cmdList(fs.map(f => String(f.d)))} equal parts, from the top`;
-      make = [{ text: `Fold ${fold}. ${two && sameN ? `Shade ${pp(a.n)} on each.` : two ? `Shade ${pp(a.n)} and ${pp(b.n)}.` : `Shade ${cmdList(names)}, one on each strip.`}`, pic: () => cfBars(fs, { nolab: true }) }];
+      make = [{ text: `Fold ${fold}. ${two && sameN ? `Shade ${pp(a.n)} on each.` : two ? `Shade ${pp(a.n)} and ${pp(b.n)}.` : `Shade ${cmdList(names)}, one on each strip.`}` }];
       if (inner === 'common-denominator') make.push({ text: 'Lay the strips under each other, from the same start.' }, { text: foldT() });
       else if (inner === 'same-numerator') make.push({ text: `Each strip has ${pp(a.n)} shaded. Lay the strips under each other, from the same start. Look at the size of the parts.` });
       else make.push({ text: 'Lay the strips under each other, from the same start. Look at the ends of the shading.' });
     }
-    return { type: 'compare-fractions', kind: kind === 'order' ? 'order' : plan.kind, make, see };
+    // Make it: the same strips in every step; what the words say to do is the new part
+    const KC = Object.assign({}, C9, { kit }), last9 = make.length - 1, su = C9.prs[0].sub;
+    make.forEach((m, i) => { const conv = i === last9 && su; m.pic = () => i === 0 ? cfwMake(KC, {}, 'shade') : conv ? cfwMake(KC, inner === 'common-numerator' ? { sub: su, one: true } : kit ? { sub: su } : { sub: su, cnt: true }, inner === 'common-numerator' ? 'one' : 'split') : plan.kind === 'wholes' && plan.diff ? cfwMake(KC, { wh: true }, 'wh') : inner === 'same-numerator' ? cfwMake(KC, { one: true, ends: true }, 'one') : cfwMake(KC, { ends: true }, 'ends'); });
+    return W9({ type: 'compare-fractions', kind: kind === 'order' ? 'order' : plan.kind, make, see });
   } });
 
   /* ---------------------------------------------------------------- add-sub-mixed: add and subtract mixed numbers (G3-G5)
