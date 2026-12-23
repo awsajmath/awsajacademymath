@@ -596,6 +596,8 @@
 .gp-main{min-width:0}
 .gp-scroll{display:grid;gap:14px;min-width:0;padding:14px 14px 18px;max-height:max(560px,calc(100vh - 96px));overflow:auto;overscroll-behavior:contain;background:var(--bg,#FBF7EF)}
 .gp-scroll:focus{outline:none}
+/* a jump to one of these stops below the sticky top bar, not under it (Tim, 23 Dec) */
+#maStrand,#maLessons,#maLessonList,[data-plan-part]{scroll-margin-top:88px}
 /* Plan the year */
 .gp-plan{display:grid;gap:16px;padding:16px 40px 0}
 .gp-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
@@ -653,6 +655,9 @@
 .gp-yu.now span{overflow-wrap:normal;-webkit-line-clamp:3}
 .gp-yu.now{outline:2px solid #F6C96A;outline-offset:-5px}
 .gp-yu.tight{flex:1 1 0;justify-content:center;padding:3px 5px;font-weight:800}
+/* the unit now beside short units: it gives them room, or the next domain covers them and they cannot be tapped (Grade 1, W15 to W18) */
+.gp-yus:has(.tight) .gp-yu.now:not(.tight){min-width:0;padding:3px 5px}
+.gp-yus:has(.gp-yu.now:not(.tight)) .gp-yu.tight{flex:0 1 24px;min-width:20px;padding:3px 2px}
 .gp-yu.now{border:3px solid #1A1614;box-shadow:3px 3px 0 #1A1614;font-weight:800;z-index:1}
 .gp-uok{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#2E7D32;color:#fff;font-style:normal;font-weight:800;font-size:11px;flex:0 0 auto}
 .gp-yline{grid-column:1 / -1;grid-row:4;margin:6px 0 0;font-size:14px;color:var(--ink-2,#3a3430)}

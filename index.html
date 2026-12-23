@@ -1278,9 +1278,13 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
   React.useEffect(() => { const f = e => { const d = dlRef.current; if (d && d.open && !d.contains(e.target)) d.open = false; }; document.addEventListener("click", f); return () => document.removeEventListener("click", f); }, []);
   // the week-by-week panel opens at this week (it scrolls on its own; the page does not move)
   // (again while the rows above it finish drawing, unless the teacher has scrolled the panel meanwhile)
-  React.useEffect(() => { if (tab === "plan") return; let last = null; const go = () => { const sc = document.getElementById("maLessonList"); if (!sc || !/auto|scroll/.test(getComputedStyle(sc).overflowY)) return;
+  // where an item sits in the panel, in the panel's own scroll pixels: the site is drawn at 90% (html zoom, and A+ zooms the body),
+  // so the distances on screen are divided by that zoom before they are used to scroll (Tim, 23 Dec: a unit did not open at its top)
+  const gpY = (sc, t) => { const R = sc.getBoundingClientRect(), z = R.height / sc.offsetHeight || 1; return Math.max(0, (t.getBoundingClientRect().top - R.top) / z + sc.scrollTop - 8); };
+  const gpJumped = React.useRef(false);   // the teacher tapped a unit: do not go back to this week
+  React.useEffect(() => { if (tab === "plan") return; let last = null; gpJumped.current = false; const go = () => { const sc = document.getElementById("maLessonList"); if (gpJumped.current || !sc || !/auto|scroll/.test(getComputedStyle(sc).overflowY)) return;
     if (last != null && Math.abs(sc.scrollTop - last) > 2) return; const w = sc.querySelector(".ll-wk.now");
-    sc.scrollTop = w ? Math.max(0, w.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop - 8) : 0; last = sc.scrollTop; };
+    sc.scrollTop = w ? gpY(sc, w) : 0; last = sc.scrollTop; };
     const T = [80, 450, 1200, 2500].map(ms => setTimeout(go, ms)); return () => T.forEach(clearTimeout); }, [sel, pace, tab, !!asA, grade.id]);
   React.useEffect(() => { if (tab !== "plan" || !part) return; const t = setTimeout(() => { const e = document.querySelector('[data-plan-part="' + part + '"]'); if (e) e.scrollIntoView({ block: "start" }); }, 60); return () => clearTimeout(t); }, [tab, part]);
   if (!pg || !units.length) return h("p", { style: { padding: "28px 40px", fontSize: 16 } }, "No units planned for this grade yet.");
@@ -1620,10 +1624,13 @@ function MaGradeLessons({ grade, data, tab, part, setTab, setPart }) {
         return h("p", { className: "gp-yline", "data-year-now-unit": N0.id }, h("b", { className: "gp-unow" }, "Now"), " ", code(N0.c, N0.x) + " Unit " + N0.n + ": ", h("b", null, UNm(N0.id)), " \u00b7 " + wr2(N0.w),
           nx.length ? " \u00b7 Next: " + nx.map(o => "Unit " + o.n + " " + UNm(o.id) + " (" + wr2(o.w) + ")").join(", ") : "",
           sib.some(o => o.done) ? " \u00b7 Taught: " + sib.filter(o => o.done).map(o => UNm(o.id)).join(", ") : ""); })()));
-  // scroll the week-by-week panel (or the page, on a phone) to an item
-  const gpScrollTo = t => { const sc = document.getElementById("maLessonList"); if (!t) return;
-    if (sc && /auto|scroll/.test(getComputedStyle(sc).overflowY) && sc.contains(t)) { sc.scrollTo({ top: Math.max(0, t.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop - 8), behavior: "smooth" }); if (sc.getBoundingClientRect().top < 0 || sc.getBoundingClientRect().top > innerHeight * 0.6) sc.scrollIntoView({ behavior: "smooth", block: "start" }); }
-    else t.scrollIntoView({ behavior: "smooth", block: "start" }); };
+  // scroll the week-by-week panel (or the page, on a phone) to an item, and keep it clear of the sticky top bar
+  const gpScrollTo = t => { const sc = document.getElementById("maLessonList"); if (!t) return; gpJumped.current = true;
+    const bar = document.getElementById("maTop"), off = (bar && /sticky|fixed/.test(getComputedStyle(bar).position) ? bar.getBoundingClientRect().height : 0) + 10;
+    const page = e => window.scrollBy({ top: e.getBoundingClientRect().top - off, behavior: "smooth" });
+    if (sc && /auto|scroll/.test(getComputedStyle(sc).overflowY) && sc.contains(t)) { sc.scrollTo({ top: gpY(sc, t), behavior: "smooth" });
+      const box = sc.closest(".gp-main") || sc, y = box.getBoundingClientRect().top; if (y < off - 10 || sc.getBoundingClientRect().top > innerHeight * 0.6) page(box); }
+    else page(t); };
   const jump = id => { if (fold[id]) setFold(f => Object.assign({}, f, { [id]: false })); setTimeout(() => gpScrollTo(document.querySelector('#maLessonList [data-unit-card="' + id + '"]')), 40); };
   const thisWkIn = rows.some(r => r.wk === wkNow);
   const unitsPanel = h("aside", { className: "gp-panel gp-units", "aria-label": "Units in order" },
