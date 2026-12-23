@@ -233,12 +233,15 @@ def slots(uid, good, k, nf):
                 v = as_lesson(uid, l, x, k_ * (1000 if isn and k_ else 1))
                 if sig(v[0]) not in seen: return v
             return None
+        def codes(l, v): return itemize(uid, 'post', 1, l, *v)['ccss'][:1]
         grid = [[None] * nf for _ in range(need)]
         order = ([1, 2, 0] if nf == 3 else list(range(nf)))      # After A and After B get their own questions first
         q = list(pool); again = 0
         for i in order:
             for j in range(need):
                 v = None; lx = None
+                want = grid[j][order[0]] and codes(*grid[j][order[0]])       # the same standard as this question on the other forms, when there is one
+                if want: q.sort(key=lambda t_: codes(t_[0], (t_[1][2][0], t_[1][2][1], t_[1][1])) != want)
                 for a_ in range(len(q)):
                     lx = q.pop(0); v = one(*lx)
                     if v and lx[1][2][1]['how'] == 'numbers': q.append(lx)       # it can come again, with new numbers
