@@ -259,6 +259,7 @@
     const D = { S0, V, W, ps, F: F0, P, n: ps.length, ctr: S0.ctr !== false && V.every(x => Number.isInteger(x) && x <= SMALL), text: P.text || '' };
     let plan = null, slack = false;
     if (unk.length === 1 && unk[0] === 'w') plan = wholeDemo(D, false);
+    else if (unk.length === 1 && ps.length === 2 && ps.includes(0) && ps.includes(W) && /tens and ones/i.test(D.text)) { plan = splitDemo(D, [0, 1]); slack = true; }      // 50 is 5 tens and 0 ones
     else if (unk.length === 1) {
       const pl = ps.map(place), pv = ps.length > 2 && !D.ctr && pl.every(Boolean) && new Set(pl.map(x => x[2])).size === ps.length;      // 2,607 = 2,000 + ? + 7: its digits
       plan = pv ? splitDemo(D, [+unk[0].slice(1)]) : partDemo(D, +unk[0].slice(1)); slack = true;

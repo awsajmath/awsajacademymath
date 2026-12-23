@@ -77,11 +77,14 @@
   // one move of the Show me on the shared motion kit (tk/motion.js): it waits, then plays
   const seqOf = svg => { const M = window.AwsajMotion; if (!svg || !M || !Element.prototype.animate) return null; const q = M.seq(svg); let n = 0;
     return { go: (el, kf, delay, dur, ease) => { if (!el) return; n++; const T = delay + dur, e = ease || 'cubic-bezier(.3,.7,.25,1)'; q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: e }, k, { offset: (delay + dur * (k.offset != null ? k.offset : i / (kf.length - 1))) / T }))), { ms: T, with: true }); }, play: () => n ? q.play() : null }; };
+  const BACK = t => { const m = t.match(/(?:^|[.:?!]) ?([×÷]) (10{1,3}|1,000) = ([\d,]*\d(?:\.\d+)?)/); return m ? { n: m[3], op: m[1] === '×' ? '÷' : '×', by: +m[2].replace(',', '') } : null; };
   const FADE = [{ opacity: 0 }, { opacity: 1 }];
   const def = {
     key: 'pvslide', title: 'Place value slider', icon: '↔️', place: 'tab', kit: 'Number', headH: 0, winId: 'p-pvslide', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.62, 980),
     init(cfg) { return parse(cfg); },
+    // "[ ] × 100 = 52,000": the missing number is found by sliding back (52,000 ÷ 100)
+    fromProb(cfg, P) { const b = BACK((P && P.text) || ''); return b && digitsOf(cfg.n).map(x => x.d).join('') === digitsOf(b.n).map(x => x.d).join('') ? Object.assign({}, cfg, b) : null; },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
     read() { return []; },
@@ -108,12 +111,13 @@
       const zs = L1.zeros, nd = L1.at.filter(x => x.drop).length;
       if (zs.length) s3 += mul ? `0 fills the empty place${zs.length > 1 ? 's' : ''}. ` : `0 goes in the ${zs.map(p => PV[p][2]).join(' and ')}. `;
       if (nd) s3 += `The 0${nd > 1 ? 's' : ''} after the point drop${nd > 1 ? '' : 's'} off. `;
-      const why = `Each digit is ${fmtN(s0.by)} times ${mul ? 'bigger' : 'smaller'}.`;
+      const bk = BACK((P && P.text) || ''), miss = bk && bk.op === s0.op && bk.by === s0.by && fmtN(bk.n).replace(/,/g, '') === s0.nTxt.replace(/,/g, '');
+      const why = miss ? `Check: ${res} ${mul ? '÷' : '×'} ${fmtN(s0.by)} = ${s0.nTxt}.` : `Each digit is ${fmtN(s0.by)} times ${mul ? 'bigger' : 'smaller'}.`;
       const echo = `${mul ? 'Multiply' : 'Divide'} by ${esc(fmtN(s0.by))}. Slide ${k} place${k > 1 ? 's' : ''} ${dir}.`;   // givens: plain
       const steps = [
         { say: s1, run: S => { S.row2 = false; S.shift = 0; S.lit = 'r1'; }, anim: c => def.inOrder(c, '[data-r1]') },
         { say: s2, run: S => { S.row2 = true; S.shift = S.tgt; S.lit = 'r2'; }, anim: c => def.slide(c, s0.tgt) },
-        { say: s3 + `${s0.nTxt} ${s0.op} ${fmtN(s0.by)} = ${SP('a', res)}.` + TK.EQ.end(why, echo), run: S => { S.lit = ''; S.done = true; }, anim: c => def.inOrder(c, '[data-r2]') },
+        { say: s3 + `${s0.nTxt} ${s0.op} ${fmtN(s0.by)} = ${SP('a', res)}.${miss ? `<br>The missing number is ${SP('a', res)}.` : ''}` + TK.EQ.end(why, echo), run: S => { S.lit = ''; S.done = true; }, anim: c => def.inOrder(c, '[data-r2]') },
       ];
       return { eq: d => `${TK.EQ.g(s0.nTxt)}${TK.EQ.op(s0.op)}${TK.EQ.g(fmtN(s0.by))}<span class="eq-op">=</span>${TK.EQ.a(res, d)}`, steps, hint: 'Drag the digits left or right.', hidden: true };
     },
