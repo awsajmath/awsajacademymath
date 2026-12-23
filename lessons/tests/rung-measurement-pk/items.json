@@ -463,12 +463,17 @@
        "ccss_label": "K.MD.A.1",
        "prompt": "Which jug holds more? Circle it.",
        "form_prompt": "Which jug holds more? Circle it.",
-       "form": "as on paper",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "the big jug",
        "accept": [
-        "the big jug"
+        "the big jug",
+        "The big jug",
+        "big",
+        "Big",
+        "big jug",
+        "Big jug"
        ],
        "paper_answer": "the big jug",
        "answer_full": "the big jug (it holds 5 stones; the small jug holds 3)",
@@ -506,12 +511,17 @@
        "ccss_label": "K.MD.A.1",
        "prompt": "Which jug holds more? Circle it.",
        "form_prompt": "Which jug holds more? Circle it.",
-       "form": "as on paper",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "the big jug",
        "accept": [
-        "the big jug"
+        "the big jug",
+        "The big jug",
+        "big",
+        "Big",
+        "big jug",
+        "Big jug"
        ],
        "paper_answer": "the big jug",
        "answer_full": "the big jug (it holds 4 stones; the small jug holds 3)",

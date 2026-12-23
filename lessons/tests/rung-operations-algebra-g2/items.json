@@ -377,9 +377,9 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether?",
-       "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Show your work on paper. Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
        "answer": "45",
        "accept": [
@@ -644,9 +644,9 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether?",
-       "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Show your work on paper. Type the total.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
        "answer": "45",
        "accept": [

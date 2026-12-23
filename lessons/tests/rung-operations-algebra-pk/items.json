@@ -470,20 +470,20 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
+       "paper_answer": "3",
+       "answer_full": "3 (on the left)",
        "points": 1,
-       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -494,10 +494,10 @@
         "title": "How many did I add",
         "url": "/lessons/pk-how-many-did-i-add/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-how-many-did-i-add"
@@ -695,12 +695,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
+       "paper_answer": "1",
+       "answer_full": "1 (on the right)",
        "points": 1,
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -717,7 +717,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-how-many-did-i-add"
@@ -731,20 +731,20 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
+       "paper_answer": "3",
+       "answer_full": "3 (in the middle)",
        "points": 1,
-       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -755,10 +755,10 @@
         "title": "How many did I add",
         "url": "/lessons/pk-how-many-did-i-add/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-how-many-did-i-add"
@@ -952,12 +952,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
+       "paper_answer": "4",
+       "answer_full": "4 (on the right)",
        "points": 1,
        "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -974,7 +974,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-how-many-did-i-add"
@@ -988,20 +988,20 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
-       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "5",
        "accept": [
-        "2"
+        "5"
        ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
+       "paper_answer": "5",
+       "answer_full": "5 (on the right)",
        "points": 1,
-       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1012,10 +1012,10 @@
         "title": "How many did I add",
         "url": "/lessons/pk-how-many-did-i-add/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "a lesson problem with new numbers",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-how-many-did-i-add"

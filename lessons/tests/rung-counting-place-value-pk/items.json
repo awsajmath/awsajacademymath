@@ -324,13 +324,13 @@
        "review": false,
        "ccss_label": "K.CC.B.5 · K.NBT.A.1",
        "prompt": "Draw counters to show 18.",
-       "form_prompt": "Draw counters to show 18. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw counters to show 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "10 counters in the first frame and 8 in the second",
        "answer_full": "10 counters in the first frame and 8 in the second",

@@ -859,13 +859,13 @@
        "review": false,
        "ccss_label": "K.G.B.6",
        "prompt": "Draw a line to make 2 equal parts.",
-       "form_prompt": "Draw a line to make 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a line to make 2 equal parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle",
+       "answer": "1",
        "accept": [
-        "middle"
+        "1"
        ],
        "paper_answer": "a line through the middle",
        "answer_full": "a line through the middle (up and down, across or corner to corner)",

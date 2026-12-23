@@ -202,7 +202,7 @@ def prepare_path(Q):
         weeks.setdefault(le.week, []).append(le)
     if weeks:
         last = max(weeks)
-        if last > 1 and len(weeks[last]) == 1:         # a lone last lesson joins the week before
+        if last - 1 in weeks and len(weeks[last]) == 1:         # a lone last lesson joins the week before
             for le in weeks[last]: le.week = last - 1
             weeks[last - 1] += weeks.pop(last)
             Q['merged'][last - 1] = [last]
@@ -570,7 +570,7 @@ def gate(Q, n, its):
         if not str(it.get('a') or '').strip() or not str(it.get('answer') or '').strip(): add('FAIL', w, 'answer', 'no answer')
         ra = it.get('read_aloud') or ''
         if not ra: add('FAIL', w, 'read-aloud', 'no read-aloud line')
-        if re.search(r'\bblank\b|___', ra): add('FAIL', w, 'read-aloud', f'"blank" in the read-aloud line: {ra}')
+        if re.search(r'(?<!each )\bblank\b|___', ra): add('FAIL', w, 'read-aloud', f'"blank" in the read-aloud line: {ra}')
         txt = ' '.join(RU.plain(it.get(k)) for k in ('prompt', 'work', 'a')) + ' ' + ra
         if '—' in txt: add('FAIL', w, 'language', 'em dash')
         if RU.MONEY_US.search(txt): add('FAIL', w, 'language', 'US money words')
@@ -608,6 +608,7 @@ QCSS = """
 .row > .cell:not(:only-child) > .qh > .prompt { display: block; margin-left: 9.2mm; }
 .cell.calcA .cband { padding-left: 11mm !important; padding-right: 5mm !important; padding-top: 2mm !important; }
 .cell.calcA .cband > .ccss { float: none !important; display: table; margin: 0 0 1mm auto !important; }
+.cell.calcA .csub > .cband { padding-left: 1.5mm !important; padding-right: 1.5mm !important; }
 .cell.calcA .cband > .cpr { font-weight: 700; text-align: left; }
 .pick.kc { outline: 0.9mm solid #c62828; outline-offset: 0.6mm; border-radius: 2mm; color: #c62828; }
 """

@@ -16,54 +16,6 @@
    "not_used": []
   },
   {
-   "rung": "RUNG.multiplication-division-operations.K",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 2,
-   "n_crit_all": 2,
-   "roles": [
-    "core step",
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 30,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.multiplication-division-operations.G1",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
-   "roles": [
-    "core step",
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 33,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.multiplication-division-operations.G2",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 2,
-   "n_crit_all": 2,
-   "roles": [
-    "key skill",
-    "prerequisite"
-   ],
-   "items": 6,
-   "warn": 21,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.multiplication-division-operations.G3",
    "test": true,
    "fail": 0,
@@ -79,34 +31,25 @@
    "not_used": []
   },
   {
-   "rung": "RUNG.multiplication-division-operations.G4",
-   "test": true,
-   "fail": 0,
-   "skills": 7,
-   "n_crit": 7,
-   "n_crit_all": 7,
-   "roles": [
-    "key skill"
-   ],
-   "items": 14,
-   "warn": 33,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.multiplication-division-operations.G5",
    "test": true,
    "fail": 0,
-   "skills": 6,
-   "n_crit": 6,
+   "skills": 5,
+   "n_crit": 5,
    "n_crit_all": 6,
    "roles": [
     "key skill"
    ],
-   "items": 12,
-   "warn": 34,
+   "items": 10,
+   "warn": 28,
    "dropped": {},
-   "not_used": []
+   "not_used": [
+    {
+     "step": "g5-divide-by-a-2-digit-number-with-an-area-model",
+     "role": "key skill",
+     "why": "too few questions for three different forms"
+    }
+   ]
   }
  ],
  "layout": {
@@ -125,51 +68,6 @@
    "fail": [],
    "warn": 2
   },
-  "RUNG.multiplication-division-operations.K rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.multiplication-division-operations.K rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 4
-  },
-  "RUNG.multiplication-division-operations.K rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.multiplication-division-operations.G1 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.multiplication-division-operations.G1 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.multiplication-division-operations.G1 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.multiplication-division-operations.G2 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.multiplication-division-operations.G2 rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.multiplication-division-operations.G2 rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 1
-  },
   "RUNG.multiplication-division-operations.G3 rung-pre": {
    "pages": 6,
    "fail": [],
@@ -185,30 +83,15 @@
    "fail": [],
    "warn": 5
   },
-  "RUNG.multiplication-division-operations.G4 rung-pre": {
+  "RUNG.multiplication-division-operations.G5 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.multiplication-division-operations.G5 rung-post": {
    "pages": 4,
    "fail": [],
    "warn": 2
-  },
-  "RUNG.multiplication-division-operations.G4 rung-post": {
-   "pages": 4,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.multiplication-division-operations.G4 rung-postb": {
-   "pages": 4,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.multiplication-division-operations.G5 rung-pre": {
-   "pages": 4,
-   "fail": [],
-   "warn": 6
-  },
-  "RUNG.multiplication-division-operations.G5 rung-post": {
-   "pages": 5,
-   "fail": [],
-   "warn": 5
   },
   "RUNG.multiplication-division-operations.G5 rung-postb": {
    "pages": 3,

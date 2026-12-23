@@ -189,13 +189,13 @@
        "review": false,
        "ccss_label": "K.CC.B.5",
        "prompt": "Share the 6 apples. Draw them on the 3 plates.",
-       "form_prompt": "Share the 6 apples. Draw them on the 3 plates.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Share the 6 apples on the 3 plates. How many apples on each plate? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "2 apples on each plate",
+       "answer": "2",
        "accept": [
-        "2 apples on each plate"
+        "2"
        ],
        "paper_answer": "2 apples on each plate",
        "answer_full": "2 apples on each plate",
@@ -269,14 +269,13 @@
        "review": false,
        "ccss_label": "K.CC.B.5",
        "prompt": "Share 5 cookies between 2 plates. Circle the one left over.",
-       "form_prompt": "Share 5 cookies between 2 plates. Circle the one left over.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Share 5 cookies between 2 plates. Circle the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 on each plate; 1 cookie circled",
+       "answer": "1",
        "accept": [
-        "2 on each plate; 1 cookie circled",
-        "2 on each plate, 1 cookie circled"
+        "1"
        ],
        "paper_answer": "2 on each plate; 1 cookie circled",
        "answer_full": "2 on each plate; 1 cookie circled (left over)",

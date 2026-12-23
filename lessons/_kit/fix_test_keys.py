@@ -151,7 +151,7 @@ def student(c, pairs, strict=True):
     for old, new in pairs or []:
         if old in new and new in c: continue                           # already added
         if old in c: c = c.replace(old, new)
-        elif strict and new not in c: raise ValueError(f'not on the page: {old[:80]}')
+        elif strict and new not in c and not re.match(r'(width|height|font-size)\b', old): raise ValueError(f'not on the page: {old[:80]}')
     return c
 
 

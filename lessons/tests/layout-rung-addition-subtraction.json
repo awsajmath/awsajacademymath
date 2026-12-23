@@ -1,37 +1,6 @@
 {
  "gate": [
   {
-   "rung": "RUNG.addition-subtraction.PK",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
-   "roles": [
-    "core step",
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 12,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.addition-subtraction.K",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 12,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.addition-subtraction.G1",
    "test": true,
    "fail": 0,
@@ -62,21 +31,6 @@
    "not_used": []
   },
   {
-   "rung": "RUNG.addition-subtraction.G3",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 24,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.addition-subtraction.G4",
    "test": true,
    "fail": 0,
@@ -87,42 +41,12 @@
     "key skill"
    ],
    "items": 8,
-   "warn": 21,
+   "warn": 27,
    "dropped": {},
    "not_used": []
   }
  ],
  "layout": {
-  "RUNG.addition-subtraction.PK rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.addition-subtraction.PK rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.addition-subtraction.PK rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.addition-subtraction.K rung-pre": {
-   "pages": 5,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.addition-subtraction.K rung-post": {
-   "pages": 5,
-   "fail": [],
-   "warn": 4
-  },
-  "RUNG.addition-subtraction.K rung-postb": {
-   "pages": 5,
-   "fail": [],
-   "warn": 5
-  },
   "RUNG.addition-subtraction.G1 rung-pre": {
    "pages": 5,
    "fail": [],
@@ -153,21 +77,6 @@
    "fail": [],
    "warn": 4
   },
-  "RUNG.addition-subtraction.G3 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.addition-subtraction.G3 rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.addition-subtraction.G3 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 6
-  },
   "RUNG.addition-subtraction.G4 rung-pre": {
    "pages": 3,
    "fail": [],
@@ -176,12 +85,12 @@
   "RUNG.addition-subtraction.G4 rung-post": {
    "pages": 2,
    "fail": [],
-   "warn": 2
+   "warn": 0
   },
   "RUNG.addition-subtraction.G4 rung-postb": {
    "pages": 2,
    "fail": [],
-   "warn": 4
+   "warn": 2
   }
  }
 }

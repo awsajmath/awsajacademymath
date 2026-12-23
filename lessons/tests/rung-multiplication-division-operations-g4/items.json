@@ -450,14 +450,13 @@
        "ccss_label": "4.NBT.B.5",
        "prompt": "A school buys 3 printers at QR 1,265 each. It pays with QR 5,000. Find the change.",
        "form_prompt": "A school buys 3 printers at QR 1,265 each. It pays with QR 5,000. Find the change. QR ___",
-       "form": "as on paper",
-       "kind": "text",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "1,205; 1,265; 3; 3,795; 5,000; 3,795; 1,205",
+       "answer": "1,205",
        "accept": [
-        "1,205; 1,265; 3; 3,795; 5,000; 3,795; 1,205",
-        "1205; 1265; 3; 3795; 5000; 3795; 1205",
-        "1,205, 1,265, 3, 3,795, 5,000, 3,795, 1,205"
+        "1,205",
+        "1205"
        ],
        "paper_answer": "QR 1,205",
        "answer_full": "QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
@@ -622,10 +621,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 8 = 32; 32",
+       "answer": "4; 8; 32",
        "accept": [
-        "4; 8 = 32; 32",
-        "4, 8 = 32, 32"
+        "4; 8; 32",
+        "4;8;32",
+        "4, 8, 32",
+        "8; 4; 32",
+        "8;4;32",
+        "8, 4, 32"
        ],
        "paper_answer": "j = 4 × 8 = 32",
        "answer_full": "j = 4 × 8 = 32. Jaber has QR 32.",
@@ -634,7 +637,7 @@
        "read_aloud": "Say: \"Khadija has QR 8. Jaber has 4 times as much money. How much does Jaber have?\" Point to the picture. Read the answer line: \"j = blank × blank Jaber has QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "j = ___ × ___ Jaber has QR ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g4/img/RUNG_multiplication-division-operations_G4-rung-pre-8.png",
        "source_lesson": {

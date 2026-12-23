@@ -164,8 +164,8 @@
        "paper_answer": "the pencil",
        "answer_full": "the pencil (middle). “The pencil matches the pencil.”",
        "points": 1,
-       "help": "Find the match. Say: “The matches the.”.",
-       "read_aloud": "Find the match. Say: “The matches the.”.",
+       "help": "Find the match. Say: “The blank matches the blank.”",
+       "read_aloud": "Find the match. Say: “The blank matches the blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -456,19 +456,19 @@
        "title": "Find 1, 2 and 3"
       },
       {
-       "slug": "pk-subitise-1-2-and-3",
-       "id": "PK_Subitise_1_2_and_3",
-       "title": "Subitize 1, 2 and 3"
-      },
-      {
        "slug": "pk-represent-1-2-and-3",
        "id": "PK_Represent_1_2_and_3",
        "title": "Represent 1, 2 and 3"
+      },
+      {
+       "slug": "pk-find-4-and-5",
+       "id": "PK_Find_4_and_5",
+       "title": "Find 4 and 5"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -502,9 +502,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-counting-place-value-pk W02 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W02 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-pk W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -615,109 +627,6 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.5"
-       ],
-       "prompt": "Look at the dots. Circle the number.",
-       "form_prompt": "Look at the dots. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Look at the dots. Circle the number.",
-       "read_aloud": "Look at the dots. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w02.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitize 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "slug": "pk-subitise-1-2-and-3",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5"
-       ],
-       "prompt": "Circle the plates with 3 dots.",
-       "form_prompt": "Circle the plates with 3 dots. Choose the 2 plates.",
-       "form": "rephrased",
-       "kind": "choice",
-       "choices": [
-        "first",
-        "second",
-        "third",
-        "fourth"
-       ],
-       "answer": "first; third",
-       "accept": [
-        "first",
-        "third"
-       ],
-       "paper_answer": "the first and third plates",
-       "answer_full": "the first and third plates (3 dots)",
-       "points": 1,
-       "help": "Circle the plates with 3 dots.",
-       "read_aloud": "Circle the plates with 3 dots.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitize 1, 2 and 3",
-        "url": "/lessons/pk-subitise-1-2-and-3/",
-        "slug": "pk-subitise-1-2-and-3",
-        "week": "Week 2",
-        "problem": "You Do 5",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w02-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
         "K.CC.A.3",
         "K.CC.B.5"
        ],
@@ -742,7 +651,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-pk/w02.html",
-        "cell": "youdo-4"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
@@ -762,8 +671,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-pk-w02-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-pk-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -791,7 +700,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-pk/w02.html",
-        "cell": "youdo-5"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "PK_Represent_1_2_and_3",
@@ -804,6 +713,104 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-pk-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Count the cookies out loud. How many?",
+       "read_aloud": "Count the cookies out loud. How many?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-pk/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "slug": "pk-find-4-and-5",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-pk-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many ducks? Circle the number.",
+       "form_prompt": "How many ducks? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "How many ducks? Circle the number.",
+       "read_aloud": "How many ducks? Circle the number.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-pk/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "slug": "pk-find-4-and-5",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -834,19 +841,19 @@
        "title": "1 more"
       },
       {
+       "slug": "pk-introduce-zero",
+       "id": "PK_Introduce_zero",
+       "title": "Introduce zero"
+      },
+      {
        "slug": "pk-1-less",
        "id": "PK_1_less",
        "title": "1 less"
-      },
-      {
-       "slug": "pk-composition-of-1-2-and-3",
-       "id": "PK_Composition_of_1_2_and_3",
-       "title": "Composition of 1, 2 and 3"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -862,12 +869,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W03 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W03 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -880,12 +881,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W03 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W03 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -895,6 +890,12 @@
         "where": "quiz-path-counting-place-value-pk W03 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-pk W03 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -997,7 +998,7 @@
         "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1007,6 +1008,111 @@
       {
        "id": "quiz-path-counting-place-value-pk-w03-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the tree with zero apples.",
+       "form_prompt": "Circle the tree with zero apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree with no apples",
+       "answer_full": "the tree with no apples (on the left)",
+       "points": 1,
+       "help": "Circle the tree with zero apples.",
+       "read_aloud": "Circle the tree with zero apples.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-pk/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Introduce_zero",
+        "title": "Introduce zero",
+        "url": "/lessons/pk-introduce-zero/",
+        "slug": "pk-introduce-zero",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "opts"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-pk-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the 0.",
+       "form_prompt": "Circle the 0. Where is the 0? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
+       "accept": [
+        "middle",
+        "the middle",
+        "the middle one",
+        "in the middle",
+        "the middle card",
+        "second",
+        "2nd",
+        "the second one"
+       ],
+       "paper_answer": "0",
+       "answer_full": "0 (in the middle)",
+       "points": 1,
+       "help": "Circle the 0.",
+       "read_aloud": "Circle the 0.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-pk/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_Introduce_zero",
+        "title": "Introduce zero",
+        "url": "/lessons/pk-introduce-zero/",
+        "slug": "pk-introduce-zero",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "numcards"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-pk-w03-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1033,7 +1139,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-pk/w03.html",
-        "cell": "youdo-2"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "PK_1_less",
@@ -1053,8 +1159,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-pk-w03-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-pk-w03-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1081,7 +1187,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-pk/w03.html",
-        "cell": "youdo-3"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "PK_1_less",
@@ -1094,102 +1200,6 @@
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w03-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Count all the apples. Circle the number.",
-       "form_prompt": "Count all the apples. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Count all the apples. Circle the number.",
-       "read_aloud": "Count all the apples. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w03.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_of_1_2_and_3",
-        "title": "Composition of 1, 2 and 3",
-        "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "slug": "pk-composition-of-1-2-and-3",
-        "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w03-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Color the counters red and yellow.",
-       "form_prompt": "Color the counters red and yellow. How many do you color? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "any split of 3 into red and yellow, e.g",
-       "answer_full": "any split of 3 into red and yellow, e.g. 2 red and 1 yellow",
-       "points": 1,
-       "help": "Color the counters red and yellow.",
-       "read_aloud": "Color the counters red and yellow.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w03.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_of_1_2_and_3",
-        "title": "Composition of 1, 2 and 3",
-        "url": "/lessons/pk-composition-of-1-2-and-3/",
-        "slug": "pk-composition-of-1-2-and-3",
-        "week": "Week 3",
-        "problem": "You Do 5",
-        "helper": "row"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1215,24 +1225,24 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "pk-find-4-and-5",
-       "id": "PK_Find_4_and_5",
-       "title": "Find 4 and 5"
+       "slug": "pk-subitise-0-to-5",
+       "id": "PK_Subitise_0_to_5",
+       "title": "Subitize 0 to 5"
       },
       {
-       "slug": "pk-subitise-4-and-5",
-       "id": "PK_Subitise_4_and_5",
-       "title": "Subitize 4 and 5"
+       "slug": "pk-represent-0-to-5",
+       "id": "PK_Represent_0_to_5",
+       "title": "Represent 0 to 5"
       },
       {
-       "slug": "pk-represent-4-and-5",
-       "id": "PK_Represent_4_and_5",
-       "title": "Represent 4 and 5"
+       "slug": "pk-find-6-7-and-8",
+       "id": "PK_Find_6_7_and_8",
+       "title": "Find 6, 7 and 8"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -1242,21 +1252,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W04 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W04 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W04 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1299,23 +1297,26 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Count the cookies out loud. How many?",
-       "form_prompt": "Count the cookies out loud. How many?",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Circle how many dots.",
+       "form_prompt": "Circle how many dots. First plate: (a) ___ dots. Second plate: (b) ___ dots. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "5; 0",
        "accept": [
-        "5"
+        "5; 0",
+        "5, 0",
+        "five; zero",
+        "five, zero",
+        "5 and 0"
        ],
-       "paper_answer": "5",
-       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "paper_answer": "5 for the first plate, 0 for the empty plate",
+       "answer_full": "5 for the first plate, 0 for the empty plate",
        "points": 1,
-       "help": "Count the cookies out loud. How many?",
-       "read_aloud": "Count the cookies out loud. How many?",
+       "help": "Circle how many dots.",
+       "read_aloud": "Circle how many dots.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1326,16 +1327,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "PK_Find_4_and_5",
-        "title": "Find 4 and 5",
-        "url": "/lessons/pk-find-4-and-5/",
-        "slug": "pk-find-4-and-5",
+        "id": "PK_Subitise_0_to_5",
+        "title": "Subitize 0 to 5",
+        "url": "/lessons/pk-subitise-0-to-5/",
+        "slug": "pk-subitise-0-to-5",
         "week": "Week 4",
         "problem": "Exit ticket 1",
-        "helper": "line_of"
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1348,23 +1349,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "How many ducks? Circle the number.",
-       "form_prompt": "How many ducks? Circle the number.",
-       "form": "as on paper",
+       "prompt": "Circle how many candles.",
+       "form_prompt": "Circle how many candles. Type the number that you circle.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "2",
        "accept": [
-        "5"
+        "2",
+        "two",
+        "2 candles"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "How many ducks? Circle the number.",
-       "read_aloud": "How many ducks? Circle the number.",
+       "help": "Circle how many candles.",
+       "read_aloud": "Circle how many candles.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1375,16 +1377,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "PK_Find_4_and_5",
-        "title": "Find 4 and 5",
-        "url": "/lessons/pk-find-4-and-5/",
-        "slug": "pk-find-4-and-5",
+        "id": "PK_Subitise_0_to_5",
+        "title": "Subitize 0 to 5",
+        "url": "/lessons/pk-subitise-0-to-5/",
+        "slug": "pk-subitise-0-to-5",
         "week": "Week 4",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1397,10 +1399,11 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Circle the 2 plates with 5 dots.",
-       "form_prompt": "Circle the 2 plates with 5 dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the picture that shows 0.",
+       "form_prompt": "Circle the picture that shows 0. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1408,11 +1411,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the ring of 5 and the 2 and 3 plate",
-       "answer_full": "the ring of 5 and the 2 and 3 plate (both 5)",
+       "paper_answer": "the empty five frame",
+       "answer_full": "the empty five frame",
        "points": 1,
-       "help": "Circle the 2 plates with 5 dots.",
-       "read_aloud": "Circle the 2 plates with 5 dots.",
+       "help": "Circle the picture that shows 0.",
+       "read_aloud": "Circle the picture that shows 0.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1423,13 +1426,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Subitise_4_and_5",
-        "title": "Subitize 4 and 5",
-        "url": "/lessons/pk-subitise-4-and-5/",
-        "slug": "pk-subitise-4-and-5",
+        "id": "PK_Represent_0_to_5",
+        "title": "Represent 0 to 5",
+        "url": "/lessons/pk-represent-0-to-5/",
+        "slug": "pk-represent-0-to-5",
         "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "side"
+        "problem": "You Do 6",
+        "helper": "opts"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1445,26 +1448,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Look at the dots. Circle how many.",
-       "form_prompt": "Look at the dots. Circle how many. First plate: (a) ___ dots. Second plate: (b) ___ dots. Type the answers in order, with a ; between them.",
+       "prompt": "Count the apples. Circle the number.",
+       "form_prompt": "Count the apples. Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 5",
+       "answer": "3",
        "accept": [
-        "4; 5",
-        "4, 5",
-        "four; five",
-        "four, five",
-        "4 and 5"
+        "3"
        ],
-       "paper_answer": "4 for the first plate, 5 for the second plate",
-       "answer_full": "4 for the first plate, 5 for the second plate",
+       "paper_answer": "3",
+       "answer_full": "3 (circle the 3)",
        "points": 1,
-       "help": "Look at the dots. Circle how many.",
-       "read_aloud": "Look at the dots. Circle how many.",
+       "help": "Count the apples. Circle the number.",
+       "read_aloud": "Count the apples. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1475,13 +1475,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Subitise_4_and_5",
-        "title": "Subitize 4 and 5",
-        "url": "/lessons/pk-subitise-4-and-5/",
-        "slug": "pk-subitise-4-and-5",
+        "id": "PK_Represent_0_to_5",
+        "title": "Represent 0 to 5",
+        "url": "/lessons/pk-represent-0-to-5/",
+        "slug": "pk-represent-0-to-5",
         "week": "Week 4",
         "problem": "Exit ticket 1",
-        "helper": "side"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -1497,23 +1497,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.3",
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "Color 4 boxes. Leave 1 gap.",
-       "form_prompt": "Color 4 boxes. Leave 1 gap. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the dots. Point to the number.",
+       "form_prompt": "Count the dots. Point to the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "4 boxes colored, 1 box left white",
-       "answer_full": "4 boxes colored, 1 box left white",
+       "paper_answer": "6 (points to the 6 card)",
+       "answer_full": "6 (points to the 6 card)",
        "points": 1,
-       "help": "Color 4 boxes. Leave 1 gap.",
-       "read_aloud": "Color 4 boxes. Leave 1 gap.",
+       "help": "Count the dots. Point to the number.",
+       "read_aloud": "Count the dots. Point to the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1524,13 +1524,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "PK_Represent_4_and_5",
-        "title": "Represent 4 and 5",
-        "url": "/lessons/pk-represent-4-and-5/",
-        "slug": "pk-represent-4-and-5",
+        "id": "PK_Find_6_7_and_8",
+        "title": "Find 6, 7 and 8",
+        "url": "/lessons/pk-find-6-7-and-8/",
+        "slug": "pk-find-6-7-and-8",
         "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "_w"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1546,23 +1546,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.3",
+        "K.CC.B.4",
         "K.CC.B.5"
        ],
-       "prompt": "How many camels? Circle the number.",
-       "form_prompt": "How many camels? Circle the number.",
+       "prompt": "Count the strawberries. Circle the number.",
+       "form_prompt": "Count the strawberries. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "6",
        "accept": [
-        "4"
+        "6"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (the 4 circled)",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "How many camels? Circle the number.",
-       "read_aloud": "How many camels? Circle the number.",
+       "help": "Count the strawberries. Circle the number.",
+       "read_aloud": "Count the strawberries. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1573,12 +1573,12 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "PK_Represent_4_and_5",
-        "title": "Represent 4 and 5",
-        "url": "/lessons/pk-represent-4-and-5/",
-        "slug": "pk-represent-4-and-5",
+        "id": "PK_Find_6_7_and_8",
+        "title": "Find 6, 7 and 8",
+        "url": "/lessons/pk-find-6-7-and-8/",
+        "slug": "pk-find-6-7-and-8",
         "week": "Week 4",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -1608,24 +1608,24 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "pk-composition-of-4-and-5",
-       "id": "PK_Composition_of_4_and_5",
-       "title": "Composition of 4 and 5"
+       "slug": "pk-represent-6-7-and-8",
+       "id": "PK_Represent_6_7_and_8",
+       "title": "Represent 6, 7 and 8"
       },
       {
-       "slug": "pk-composition-of-1-5",
-       "id": "PK_Composition_of_1_5",
-       "title": "Composition of 1 - 5"
+       "slug": "pk-find-9-and-10",
+       "id": "PK_Find_9_and_10",
+       "title": "Find 9 and 10"
       },
       {
-       "slug": "pk-introduce-zero",
-       "id": "PK_Introduce_zero",
-       "title": "Introduce zero"
+       "slug": "pk-represent-9-and-10",
+       "id": "PK_Represent_9_and_10",
+       "title": "Represent 9 and 10"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -1647,21 +1647,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W05 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W05 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1677,7 +1665,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1686,10 +1674,11 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.3"
+        "K.CC.A.3",
+        "K.CC.B.5"
        ],
-       "prompt": "Color the five frame red and yellow.",
-       "form_prompt": "Color the five frame red and yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color 7. Fill the top row first.",
+       "form_prompt": "Color 7. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1697,11 +1686,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any 2 parts of 5, e.g",
-       "answer_full": "any 2 parts of 5, e.g. 3 red and 2 yellow",
+       "paper_answer": "the top row",
+       "answer_full": "the top row (5) and 2 in the bottom row colored",
        "points": 1,
-       "help": "Color the five frame red and yellow.",
-       "read_aloud": "Color the five frame red and yellow.",
+       "help": "Color 7. Fill the top row first.",
+       "read_aloud": "Color 7. Fill the top row first.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1712,13 +1701,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "PK_Composition_of_4_and_5",
-        "title": "Composition of 4 and 5",
-        "url": "/lessons/pk-composition-of-4-and-5/",
-        "slug": "pk-composition-of-4-and-5",
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "slug": "pk-represent-6-7-and-8",
         "week": "Week 5",
-        "problem": "You Do 5",
-        "helper": "ff"
+        "problem": "You Do 1",
+        "helper": "tenframe"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1734,24 +1723,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.3"
+        "K.CC.A.3",
+        "K.CC.B.5"
        ],
-       "prompt": "There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.",
-       "form_prompt": "There are 5 frogs. 2 are on the log. How many are in the pool? Type the number.",
-       "form": "as on paper",
+       "prompt": "Match the plate to the ten frame.",
+       "form_prompt": "Match the plate to the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3",
-        "three",
-        "3 frogs"
+        "1"
        ],
-       "paper_answer": "3. “2 is a part and 3 is a part",
-       "answer_full": "3. “2 is a part and 3 is a part. The whole is 5.”",
+       "paper_answer": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
+       "answer_full": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
        "points": 1,
-       "help": "There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.",
-       "read_aloud": "There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.",
+       "help": "Match the plate to the ten frame.",
+       "read_aloud": "Match the plate to the ten frame.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1762,13 +1750,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "PK_Composition_of_4_and_5",
-        "title": "Composition of 4 and 5",
-        "url": "/lessons/pk-composition-of-4-and-5/",
-        "slug": "pk-composition-of-4-and-5",
+        "id": "PK_Represent_6_7_and_8",
+        "title": "Represent 6, 7 and 8",
+        "url": "/lessons/pk-represent-6-7-and-8/",
+        "slug": "pk-represent-6-7-and-8",
         "week": "Week 5",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1784,24 +1772,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.3"
+        "K.CC.B.4",
+        "K.CC.B.5"
        ],
-       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Type the number.",
+       "prompt": "Count the cookies. Circle the number.",
+       "form_prompt": "Count the cookies. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "10",
        "accept": [
-        "4",
-        "four",
-        "4 beanbags"
+        "10"
        ],
-       "paper_answer": "4. “1 is a part and 4 is a part",
-       "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
+       "paper_answer": "10",
+       "answer_full": "10",
        "points": 1,
-       "help": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "read_aloud": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
+       "help": "Count the cookies. Circle the number.",
+       "read_aloud": "Count the cookies. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1812,16 +1799,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "slug": "pk-composition-of-1-5",
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "slug": "pk-find-9-and-10",
         "week": "Week 5",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1834,22 +1821,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.3"
+        "K.CC.B.4",
+        "K.CC.B.5"
        ],
-       "prompt": "Count the beanbags outside. Circle the number.",
-       "form_prompt": "Count the beanbags outside. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Circle every card that shows 10.",
+       "form_prompt": "Circle every card that shows 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
         "1"
        ],
-       "paper_answer": "1",
-       "answer_full": "1",
+       "paper_answer": "the hands and the ten frame",
+       "answer_full": "the hands and the ten frame",
        "points": 1,
-       "help": "Count the beanbags outside. Circle the number.",
-       "read_aloud": "Count the beanbags outside. Circle the number.",
+       "help": "Circle every card that shows 10.",
+       "read_aloud": "Circle every card that shows 10.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1860,16 +1848,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "slug": "pk-composition-of-1-5",
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "slug": "pk-find-9-and-10",
         "week": "Week 5",
-        "problem": "You Do 1",
-        "helper": "side"
+        "problem": "You Do 6",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1883,10 +1871,10 @@
        "review_of": null,
        "ccss": [
         "K.CC.A.3",
-        "K.CC.B.4"
+        "K.CC.B.5"
        ],
-       "prompt": "Circle the tree with zero apples.",
-       "form_prompt": "Circle the tree with zero apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Match each picture to its number.",
+       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1894,11 +1882,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the tree with no apples",
-       "answer_full": "the tree with no apples (on the left)",
+       "paper_answer": "ten frame to 10; fingers to 9",
+       "answer_full": "ten frame to 10; fingers to 9",
        "points": 1,
-       "help": "Circle the tree with zero apples.",
-       "read_aloud": "Circle the tree with zero apples.",
+       "help": "Match each picture to its number.",
+       "read_aloud": "Match each picture to its number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1909,13 +1897,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "PK_Introduce_zero",
-        "title": "Introduce zero",
-        "url": "/lessons/pk-introduce-zero/",
-        "slug": "pk-introduce-zero",
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "slug": "pk-represent-9-and-10",
         "week": "Week 5",
-        "problem": "You Do 2",
-        "helper": "opts"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1932,29 +1920,22 @@
        "review_of": null,
        "ccss": [
         "K.CC.A.3",
-        "K.CC.B.4"
+        "K.CC.B.5"
        ],
-       "prompt": "Circle the 0.",
-       "form_prompt": "Circle the 0. Where is the 0? Type left, middle or right.",
+       "prompt": "Circle the bead string that shows 9.",
+       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "middle",
+       "answer": "bottom",
        "accept": [
-        "middle",
-        "the middle",
-        "the middle one",
-        "in the middle",
-        "the middle card",
-        "second",
-        "2nd",
-        "the second one"
+        "bottom"
        ],
-       "paper_answer": "0",
-       "answer_full": "0 (in the middle)",
+       "paper_answer": "the bottom bead string",
+       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
        "points": 1,
-       "help": "Circle the 0.",
-       "read_aloud": "Circle the 0.",
+       "help": "Circle the bead string that shows 9.",
+       "read_aloud": "Circle the bead string that shows 9.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1965,13 +1946,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "PK_Introduce_zero",
-        "title": "Introduce zero",
-        "url": "/lessons/pk-introduce-zero/",
-        "slug": "pk-introduce-zero",
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "slug": "pk-represent-9-and-10",
         "week": "Week 5",
-        "problem": "You Do 4",
-        "helper": "numcards"
+        "problem": "You Do 6",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2000,24 +1981,24 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "pk-find-0-to-5",
-       "id": "PK_Find_0_to_5",
-       "title": "Find 0 to 5"
+       "slug": "pk-compare-numbers-to-10",
+       "id": "PK_Compare_numbers_to_10",
+       "title": "Compare numbers to 10"
       },
       {
-       "slug": "pk-subitise-0-to-5",
-       "id": "PK_Subitise_0_to_5",
-       "title": "Subitize 0 to 5"
+       "slug": "pk-build-numbers-beyond-10-10-13",
+       "id": "PK_Build_numbers_beyond_10_10_13",
+       "title": "Build numbers beyond 10 (10 -13)"
       },
       {
-       "slug": "pk-represent-0-to-5",
-       "id": "PK_Represent_0_to_5",
-       "title": "Represent 0 to 5"
+       "slug": "pk-build-numbers-beyond-10-14-20",
+       "id": "PK_Build_numbers_beyond_10_14_20",
+       "title": "Build numbers beyond 10 (14-20)"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -2051,6 +2032,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-counting-place-value-pk W06 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W06 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -2063,7 +2050,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2072,11 +2059,11 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
+        "K.CC.C.6",
+        "K.CC.C.7"
        ],
-       "prompt": "Circle the plate with 0 dates.",
-       "form_prompt": "Circle the plate with 0 dates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "1. Circle the group with more. 2. Compare the stars: same or different?",
+       "form_prompt": "1. Circle the group with more. 2. Compare the stars: same or different? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2084,11 +2071,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the empty plate",
-       "answer_full": "the empty plate (in the middle)",
+       "paper_answer": "8 cookies is more than 6 strawberries; the two rows of stars are the same",
+       "answer_full": "8 cookies is more than 6 strawberries; the two rows of stars are the same (5 and 5, none left over)",
        "points": 1,
-       "help": "Circle the plate with 0 dates.",
-       "read_aloud": "Circle the plate with 0 dates.",
+       "help": "1. Circle the group with more. 2. Compare the stars: same or different?",
+       "read_aloud": "1. Circle the group with more. 2. Compare the stars: same or different?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2099,13 +2086,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "PK_Find_0_to_5",
-        "title": "Find 0 to 5",
-        "url": "/lessons/pk-find-0-to-5/",
-        "slug": "pk-find-0-to-5",
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "slug": "pk-compare-numbers-to-10",
         "week": "Week 6",
-        "problem": "You Do 4",
-        "helper": "stack"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2121,11 +2108,11 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
+        "K.CC.C.6",
+        "K.CC.C.7"
        ],
-       "prompt": "Match the cards with the same amount.",
-       "form_prompt": "Match the cards with the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the 2 dominoes with the same number of spots.",
+       "form_prompt": "Circle the 2 dominoes with the same number of spots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2133,11 +2120,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 fingers to 2; the empty card to 0",
-       "answer_full": "2 fingers to 2; the empty card to 0",
+       "paper_answer": "2 and 5, and 3 and 4",
+       "answer_full": "2 and 5, and 3 and 4 (both 7)",
        "points": 1,
-       "help": "Match the cards with the same amount.",
-       "read_aloud": "Match the cards with the same amount.",
+       "help": "Circle the 2 dominoes with the same number of spots.",
+       "read_aloud": "Circle the 2 dominoes with the same number of spots.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2148,13 +2135,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "PK_Find_0_to_5",
-        "title": "Find 0 to 5",
-        "url": "/lessons/pk-find-0-to-5/",
-        "slug": "pk-find-0-to-5",
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "slug": "pk-compare-numbers-to-10",
         "week": "Week 6",
         "problem": "You Do 5",
-        "helper": "match"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2170,26 +2157,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.5"
+        "K.CC.B.5",
+        "K.NBT.A.1"
        ],
-       "prompt": "Circle how many dots.",
-       "form_prompt": "Circle how many dots. First plate: (a) ___ dots. Second plate: (b) ___ dots. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Draw 2 pom-poms in the empty box. Make 12.",
+       "form_prompt": "Draw 2 pom-poms in the empty box. Make 12. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 0",
+       "answer": "1",
        "accept": [
-        "5; 0",
-        "5, 0",
-        "five; zero",
-        "five, zero",
-        "5 and 0"
+        "1"
        ],
-       "paper_answer": "5 for the first plate, 0 for the empty plate",
-       "answer_full": "5 for the first plate, 0 for the empty plate",
+       "paper_answer": "2 pom-poms drawn: 12",
+       "answer_full": "2 pom-poms drawn: 12 (10 and 2)",
        "points": 1,
-       "help": "Circle how many dots.",
-       "read_aloud": "Circle how many dots.",
+       "help": "Draw 2 pom-poms in the empty box. Make 12.",
+       "read_aloud": "Draw 2 pom-poms in the empty box. Make 12.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2200,13 +2184,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Subitise_0_to_5",
-        "title": "Subitize 0 to 5",
-        "url": "/lessons/pk-subitise-0-to-5/",
-        "slug": "pk-subitise-0-to-5",
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "slug": "pk-build-numbers-beyond-10-10-13",
         "week": "Week 6",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2222,24 +2206,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.5"
+        "K.CC.B.5",
+        "K.NBT.A.1"
        ],
-       "prompt": "Circle how many candles.",
-       "form_prompt": "Circle how many candles. Type the number that you circle.",
-       "form": "rephrased",
+       "prompt": "Match each picture to its number.",
+       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2",
-        "two",
-        "2 candles"
+        "1"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "10 and 3 to 13; 10 and 1 to 11",
+       "answer_full": "10 and 3 to 13; 10 and 1 to 11",
        "points": 1,
-       "help": "Circle how many candles.",
-       "read_aloud": "Circle how many candles.",
+       "help": "Match each picture to its number.",
+       "read_aloud": "Match each picture to its number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2250,13 +2233,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Subitise_0_to_5",
-        "title": "Subitize 0 to 5",
-        "url": "/lessons/pk-subitise-0-to-5/",
-        "slug": "pk-subitise-0-to-5",
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "slug": "pk-build-numbers-beyond-10-10-13",
         "week": "Week 6",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2272,11 +2255,11 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
+        "K.CC.B.5",
+        "K.NBT.A.1"
        ],
-       "prompt": "Circle the picture that shows 0.",
-       "form_prompt": "Circle the picture that shows 0. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2284,11 +2267,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the empty five frame",
-       "answer_full": "the empty five frame",
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
        "points": 1,
-       "help": "Circle the picture that shows 0.",
-       "read_aloud": "Circle the picture that shows 0.",
+       "help": "Color 16 cubes. Say: “16 has 10 and blank.”",
+       "read_aloud": "Color 16 cubes. Say: “16 has 10 and blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2299,16 +2282,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "PK_Represent_0_to_5",
-        "title": "Represent 0 to 5",
-        "url": "/lessons/pk-represent-0-to-5/",
-        "slug": "pk-represent-0-to-5",
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "slug": "pk-build-numbers-beyond-10-14-20",
         "week": "Week 6",
-        "problem": "You Do 6",
-        "helper": "opts"
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2321,23 +2304,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
+        "K.CC.B.5",
+        "K.NBT.A.1"
        ],
-       "prompt": "Count the apples. Circle the number.",
-       "form_prompt": "Count the apples. Circle the number.",
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "15",
        "accept": [
-        "3"
+        "15"
        ],
-       "paper_answer": "3",
-       "answer_full": "3 (circle the 3)",
+       "paper_answer": "15",
+       "answer_full": "15",
        "points": 1,
-       "help": "Count the apples. Circle the number.",
-       "read_aloud": "Count the apples. Circle the number.",
+       "help": "Count the cubes. Circle the number.",
+       "read_aloud": "Count the cubes. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2348,12 +2331,12 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "PK_Represent_0_to_5",
-        "title": "Represent 0 to 5",
-        "url": "/lessons/pk-represent-0-to-5/",
-        "slug": "pk-represent-0-to-5",
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "slug": "pk-build-numbers-beyond-10-14-20",
         "week": "Week 6",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -2383,24 +2366,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "pk-composition",
-       "id": "PK_Composition",
-       "title": "Composition"
+       "slug": "pk-continue-patterns-beyond-10-14-20",
+       "id": "PK_Continue_patterns_beyond_10_14_20",
+       "title": "Continue patterns beyond 10 (14-20)"
       },
       {
-       "slug": "pk-conceptual-subitising-to-5",
-       "id": "PK_Conceptual_subitising_to_5",
-       "title": "Conceptual subitizing to 5"
-      },
-      {
-       "slug": "pk-find-6-7-and-8",
-       "id": "PK_Find_6_7_and_8",
-       "title": "Find 6, 7 and 8"
+       "slug": "pk-verbal-counting-patterns",
+       "id": "PK_Verbal_counting_patterns",
+       "title": "Verbal counting patterns"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -2422,15 +2400,15 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W07 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-counting-place-value-pk W07 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-path-counting-place-value-pk W07 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -2443,2285 +2421,20 @@
         "where": "quiz-path-counting-place-value-pk W07 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-pk W07 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-path-counting-place-value-pk-w07-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Show 2 parts of 5. Color some red. Color the rest yellow.",
-       "form_prompt": "Show 2 parts of 5. Color some red. Color the rest yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any 2 parts, for example 3 red and 2 yellow: “The whole is 5",
-       "answer_full": "any 2 parts, for example 3 red and 2 yellow: “The whole is 5. 3 is a part and 2 is a part.”",
-       "points": 1,
-       "help": "Show 2 parts of 5. Color some red. Color the rest yellow.",
-       "read_aloud": "Show 2 parts of 5. Color some red. Color the rest yellow.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w07.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Composition",
-        "title": "Composition",
-        "url": "/lessons/pk-composition/",
-        "slug": "pk-composition",
-        "week": "Week 7",
-        "problem": "Exit ticket 1",
-        "helper": "_rings"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w07-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Count the whole. Circle the number.",
-       "form_prompt": "Count the whole. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Count the whole. Circle the number.",
-       "read_aloud": "Count the whole. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w07.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Composition",
-        "title": "Composition",
-        "url": "/lessons/pk-composition/",
-        "slug": "pk-composition",
-        "week": "Week 7",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w07-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.3"
-       ],
-       "prompt": "Circle how many in all.",
-       "form_prompt": "Circle how many in all. How many counters in all? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4",
-        "four",
-        "4 counters"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4 (2 red and 2 yellow)",
-       "points": 1,
-       "help": "Circle how many in all.",
-       "read_aloud": "Circle how many in all.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w07.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitizing to 5",
-        "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "slug": "pk-conceptual-subitising-to-5",
-        "week": "Week 7",
-        "problem": "You Do 2",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w07-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.3"
-       ],
-       "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
-       "form_prompt": "Look at the plate. Say: “I see (a) ___ and (b) ___. There are (c) ___.” Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 4; 5",
-       "accept": [
-        "1; 4; 5",
-        "1, 4, 5",
-        "4; 1; 5",
-        "4, 1, 5"
-       ],
-       "paper_answer": "“I see 1 and 4. There are 5 in all.” (4 and 1 is also right.)",
-       "answer_full": "“I see 1 and 4. There are 5 in all.” (4 and 1 is also right.)",
-       "points": 1,
-       "help": "Look at the plate. Say: “I see and. There are.”.",
-       "read_aloud": "Look at the plate. Say: “I see and. There are.”.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w07.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitizing to 5",
-        "url": "/lessons/pk-conceptual-subitising-to-5/",
-        "slug": "pk-conceptual-subitising-to-5",
-        "week": "Week 7",
-        "problem": "Exit ticket 1",
-        "helper": "dplate"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w07-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "prompt": "Count the dots. Point to the number.",
-       "form_prompt": "Count the dots. Point to the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6 (points to the 6 card)",
-       "answer_full": "6 (points to the 6 card)",
-       "points": 1,
-       "help": "Count the dots. Point to the number.",
-       "read_aloud": "Count the dots. Point to the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w07.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Find_6_7_and_8",
-        "title": "Find 6, 7 and 8",
-        "url": "/lessons/pk-find-6-7-and-8/",
-        "slug": "pk-find-6-7-and-8",
-        "week": "Week 7",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w07-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "prompt": "Count the strawberries. Circle the number.",
-       "form_prompt": "Count the strawberries. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Count the strawberries. Circle the number.",
-       "read_aloud": "Count the strawberries. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w07.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Find_6_7_and_8",
-        "title": "Find 6, 7 and 8",
-        "url": "/lessons/pk-find-6-7-and-8/",
-        "slug": "pk-find-6-7-and-8",
-        "week": "Week 7",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w08": {
-     "name": "Week 8 quiz",
-     "week": 8,
-     "unit_week": 8,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-pk/w08.pdf",
-     "key": "quiz-path-counting-place-value-pk/w08-key.pdf",
-     "html": "quiz-path-counting-place-value-pk/w08.html",
-     "key_html": "quiz-path-counting-place-value-pk/w08-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-represent-6-7-and-8",
-       "id": "PK_Represent_6_7_and_8",
-       "title": "Represent 6, 7 and 8"
-      },
-      {
-       "slug": "pk-composition-of-6-7-and-8",
-       "id": "PK_Composition_of_6_7_and_8",
-       "title": "Composition of 6, 7 and 8"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 9,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W08 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-pk-w08-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Color 7. Fill the top row first.",
-       "form_prompt": "Color 7. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the top row",
-       "answer_full": "the top row (5) and 2 in the bottom row colored",
-       "points": 1,
-       "help": "Color 7. Fill the top row first.",
-       "read_aloud": "Color 7. Fill the top row first.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w08.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Represent_6_7_and_8",
-        "title": "Represent 6, 7 and 8",
-        "url": "/lessons/pk-represent-6-7-and-8/",
-        "slug": "pk-represent-6-7-and-8",
-        "week": "Week 8",
-        "problem": "You Do 1",
-        "helper": "tenframe"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w08-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Match the plate to the ten frame.",
-       "form_prompt": "Match the plate to the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
-       "answer_full": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
-       "points": 1,
-       "help": "Match the plate to the ten frame.",
-       "read_aloud": "Match the plate to the ten frame.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w08.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Represent_6_7_and_8",
-        "title": "Represent 6, 7 and 8",
-        "url": "/lessons/pk-represent-6-7-and-8/",
-        "slug": "pk-represent-6-7-and-8",
-        "week": "Week 8",
-        "problem": "You Do 5",
-        "helper": "match"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w08-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Draw 7 counters on the ten frame. Fill the top row first.",
-       "form_prompt": "Draw 7 counters on the ten frame. Fill the top row first. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "7: the top row full",
-       "answer_full": "7: the top row full (5) and 2 below. Then ask: “The top row is full. How many is that?” (5)",
-       "points": 1,
-       "help": "Draw 7 counters on the ten frame. Fill the top row first.",
-       "read_aloud": "Draw 7 counters on the ten frame. Fill the top row first.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w08.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Represent_6_7_and_8",
-        "title": "Represent 6, 7 and 8",
-        "url": "/lessons/pk-represent-6-7-and-8/",
-        "slug": "pk-represent-6-7-and-8",
-        "week": "Week 8",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w08-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Draw 3 spots on the other wing. Make 6.",
-       "form_prompt": "Draw 3 spots on the other wing. Make 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 spots drawn on the empty wing: 3 and 3 make 6",
-       "answer_full": "3 spots drawn on the empty wing: 3 and 3 make 6",
-       "points": 1,
-       "help": "Draw 3 spots on the other wing. Make 6.",
-       "read_aloud": "Draw 3 spots on the other wing. Make 6.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w08.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_of_6_7_and_8",
-        "title": "Composition of 6, 7 and 8",
-        "url": "/lessons/pk-composition-of-6-7-and-8/",
-        "slug": "pk-composition-of-6-7-and-8",
-        "week": "Week 8",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w08-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "The whole is 6. How many spots on the other wing?",
-       "form_prompt": "The whole is 6. How many spots on the other wing?",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 (4 is a part and 2 is a part. The whole is 6.)",
-       "answer_full": "2 (4 is a part and 2 is a part. The whole is 6.)",
-       "points": 1,
-       "help": "The whole is 6. How many spots on the other wing?",
-       "read_aloud": "The whole is 6. How many spots on the other wing?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w08.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_of_6_7_and_8",
-        "title": "Composition of 6, 7 and 8",
-        "url": "/lessons/pk-composition-of-6-7-and-8/",
-        "slug": "pk-composition-of-6-7-and-8",
-        "week": "Week 8",
-        "problem": "Exit ticket 1",
-        "helper": "_bug"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w08-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Count the spots. Circle the whole.",
-       "form_prompt": "Count the spots. Circle the whole.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Count the spots. Circle the whole.",
-       "read_aloud": "Count the spots. Circle the whole.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w08.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_of_6_7_and_8",
-        "title": "Composition of 6, 7 and 8",
-        "url": "/lessons/pk-composition-of-6-7-and-8/",
-        "slug": "pk-composition-of-6-7-and-8",
-        "week": "Week 8",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w09": {
-     "name": "Week 9 quiz",
-     "week": 9,
-     "unit_week": 9,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-pk/w09.pdf",
-     "key": "quiz-path-counting-place-value-pk/w09-key.pdf",
-     "html": "quiz-path-counting-place-value-pk/w09.html",
-     "key_html": "quiz-path-counting-place-value-pk/w09-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-double-to-8-find-a-double",
-       "id": "PK_Double_to_8_find_a_double",
-       "title": "Double to 8 (find a double)"
-      },
-      {
-       "slug": "pk-combine-2-groups",
-       "id": "PK_Combine_2_groups",
-       "title": "Combine 2 groups"
-      },
-      {
-       "slug": "pk-find-9-and-10",
-       "id": "PK_Find_9_and_10",
-       "title": "Find 9 and 10"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W09 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W09 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W09 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W09 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-pk-w09-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Double or not double? Circle.",
-       "form_prompt": "Double or not double? Circle.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "double",
-       "accept": [
-        "double"
-       ],
-       "paper_answer": "double",
-       "answer_full": "double (thumb up): 2 and 2",
-       "points": 1,
-       "help": "Double or not double? Circle.",
-       "read_aloud": "Double or not double? Circle.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w09.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Double_to_8_find_a_double",
-        "title": "Double to 8 (find a double)",
-        "url": "/lessons/pk-double-to-8-find-a-double/",
-        "slug": "pk-double-to-8-find-a-double",
-        "week": "Week 9",
-        "problem": "You Do 2",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w09-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Circle the double.",
-       "form_prompt": "Circle the double. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "bottom",
-       "accept": [
-        "bottom"
-       ],
-       "paper_answer": "the bottom pair",
-       "answer_full": "the bottom pair (4 and 4)",
-       "points": 1,
-       "help": "Circle the double.",
-       "read_aloud": "Circle the double.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w09.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Double_to_8_find_a_double",
-        "title": "Double to 8 (find a double)",
-        "url": "/lessons/pk-double-to-8-find-a-double/",
-        "slug": "pk-double-to-8-find-a-double",
-        "week": "Week 9",
-        "problem": "You Do 5",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w09-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "form_prompt": "4 fish here. Draw 1 fish in the box. How many in all? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5",
-        "five",
-        "5 fish"
-       ],
-       "paper_answer": "1 fish drawn in the box: 5 in all",
-       "answer_full": "1 fish drawn in the box: 5 in all",
-       "points": 1,
-       "help": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "read_aloud": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w09.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Combine_2_groups",
-        "title": "Combine 2 groups",
-        "url": "/lessons/pk-combine-2-groups/",
-        "slug": "pk-combine-2-groups",
-        "week": "Week 9",
-        "problem": "You Do 5",
-        "helper": "_w"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "4",
-        "6": "5",
-        "7": "6"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w09-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "prompt": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "form_prompt": "3 fish here. Draw 1 fish in the box. How many in all? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4",
-        "four",
-        "4 fish"
-       ],
-       "paper_answer": "1 fish drawn in the box: 4 in all",
-       "answer_full": "1 fish drawn in the box: 4 in all",
-       "points": 1,
-       "help": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "read_aloud": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w09.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Combine_2_groups",
-        "title": "Combine 2 groups",
-        "url": "/lessons/pk-combine-2-groups/",
-        "slug": "pk-combine-2-groups",
-        "week": "Week 9",
-        "problem": "You Do 5",
-        "helper": "_w"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "3",
-        "6": "4",
-        "7": "5"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w09-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "prompt": "Count the cookies. Circle the number.",
-       "form_prompt": "Count the cookies. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Count the cookies. Circle the number.",
-       "read_aloud": "Count the cookies. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w09.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Find_9_and_10",
-        "title": "Find 9 and 10",
-        "url": "/lessons/pk-find-9-and-10/",
-        "slug": "pk-find-9-and-10",
-        "week": "Week 9",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w09-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "prompt": "Circle every card that shows 10.",
-       "form_prompt": "Circle every card that shows 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the hands and the ten frame",
-       "answer_full": "the hands and the ten frame",
-       "points": 1,
-       "help": "Circle every card that shows 10.",
-       "read_aloud": "Circle every card that shows 10.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w09.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Find_9_and_10",
-        "title": "Find 9 and 10",
-        "url": "/lessons/pk-find-9-and-10/",
-        "slug": "pk-find-9-and-10",
-        "week": "Week 9",
-        "problem": "You Do 6",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w10": {
-     "name": "Week 10 quiz",
-     "week": 10,
-     "unit_week": 10,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-pk/w10.pdf",
-     "key": "quiz-path-counting-place-value-pk/w10-key.pdf",
-     "html": "quiz-path-counting-place-value-pk/w10.html",
-     "key_html": "quiz-path-counting-place-value-pk/w10-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-compare-numbers-to-10",
-       "id": "PK_Compare_numbers_to_10",
-       "title": "Compare numbers to 10"
-      },
-      {
-       "slug": "pk-represent-9-and-10",
-       "id": "PK_Represent_9_and_10",
-       "title": "Represent 9 and 10"
-      },
-      {
-       "slug": "pk-conceptual-subitising-to-10",
-       "id": "PK_Conceptual_subitising_to_10",
-       "title": "Conceptual subitizing to 10"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W10 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W10 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W10 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W10 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W10 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W10 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-pk-w10-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
-       ],
-       "prompt": "1. Circle the group with more. 2. Compare the stars: same or different?",
-       "form_prompt": "1. Circle the group with more. 2. Compare the stars: same or different? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "8 cookies is more than 6 strawberries; the two rows of stars are the same",
-       "answer_full": "8 cookies is more than 6 strawberries; the two rows of stars are the same (5 and 5, none left over)",
-       "points": 1,
-       "help": "1. Circle the group with more. 2. Compare the stars: same or different?",
-       "read_aloud": "1. Circle the group with more. 2. Compare the stars: same or different?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w10.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Compare_numbers_to_10",
-        "title": "Compare numbers to 10",
-        "url": "/lessons/pk-compare-numbers-to-10/",
-        "slug": "pk-compare-numbers-to-10",
-        "week": "Week 10",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w10-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
-       ],
-       "prompt": "Circle the 2 dominoes with the same number of spots.",
-       "form_prompt": "Circle the 2 dominoes with the same number of spots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 and 5, and 3 and 4",
-       "answer_full": "2 and 5, and 3 and 4 (both 7)",
-       "points": 1,
-       "help": "Circle the 2 dominoes with the same number of spots.",
-       "read_aloud": "Circle the 2 dominoes with the same number of spots.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w10.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Compare_numbers_to_10",
-        "title": "Compare numbers to 10",
-        "url": "/lessons/pk-compare-numbers-to-10/",
-        "slug": "pk-compare-numbers-to-10",
-        "week": "Week 10",
-        "problem": "You Do 5",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w10-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Match each picture to its number.",
-       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "ten frame to 10; fingers to 9",
-       "answer_full": "ten frame to 10; fingers to 9",
-       "points": 1,
-       "help": "Match each picture to its number.",
-       "read_aloud": "Match each picture to its number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w10.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Represent_9_and_10",
-        "title": "Represent 9 and 10",
-        "url": "/lessons/pk-represent-9-and-10/",
-        "slug": "pk-represent-9-and-10",
-        "week": "Week 10",
-        "problem": "You Do 5",
-        "helper": "match"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w10-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3",
-        "K.CC.B.5"
-       ],
-       "prompt": "Circle the bead string that shows 9.",
-       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "bottom",
-       "accept": [
-        "bottom"
-       ],
-       "paper_answer": "the bottom bead string",
-       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
-       "points": 1,
-       "help": "Circle the bead string that shows 9.",
-       "read_aloud": "Circle the bead string that shows 9.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w10.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Represent_9_and_10",
-        "title": "Represent 9 and 10",
-        "url": "/lessons/pk-represent-9-and-10/",
-        "slug": "pk-represent-9-and-10",
-        "week": "Week 10",
-        "problem": "You Do 6",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w10-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.3"
-       ],
-       "prompt": "Look at the plate. Say: “I see ___ and ___. There are ___.”",
-       "form_prompt": "Look at the plate. Say: “I see (a) ___ and (b) ___. There are (c) ___.” Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 2; 8",
-       "accept": [
-        "6; 2; 8",
-        "6, 2, 8",
-        "2; 6; 8",
-        "2, 6, 8"
-       ],
-       "paper_answer": "“I see 6 and 2",
-       "answer_full": "“I see 6 and 2. There are 8 in all.”",
-       "points": 1,
-       "help": "Look at the plate. Say: “I see and. There are.”.",
-       "read_aloud": "Look at the plate. Say: “I see and. There are.”.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w10.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Conceptual_subitising_to_10",
-        "title": "Conceptual subitizing to 10",
-        "url": "/lessons/pk-conceptual-subitising-to-10/",
-        "slug": "pk-conceptual-subitising-to-10",
-        "week": "Week 10",
-        "problem": "Exit ticket 1",
-        "helper": "dotgroups"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w10-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.3"
-       ],
-       "prompt": "Color the ten frame. Show 10 in 2 parts.",
-       "form_prompt": "Color the ten frame. Show 10 in 2 parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10 shown in two parts in two colors, for example 9 and 1 or 5 and 5",
-       "answer_full": "10 shown in two parts in two colors, for example 9 and 1 or 5 and 5",
-       "points": 1,
-       "help": "Color the ten frame. Show 10 in 2 parts.",
-       "read_aloud": "Color the ten frame. Show 10 in 2 parts.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w10.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Conceptual_subitising_to_10",
-        "title": "Conceptual subitizing to 10",
-        "url": "/lessons/pk-conceptual-subitising-to-10/",
-        "slug": "pk-conceptual-subitising-to-10",
-        "week": "Week 10",
-        "problem": "Exit ticket 2",
-        "helper": "tenframe"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w11": {
-     "name": "Week 11 quiz",
-     "week": 11,
-     "unit_week": 11,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-pk/w11.pdf",
-     "key": "quiz-path-counting-place-value-pk/w11-key.pdf",
-     "html": "quiz-path-counting-place-value-pk/w11.html",
-     "key_html": "quiz-path-counting-place-value-pk/w11-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-composition-to-10",
-       "id": "PK_Composition_to_10",
-       "title": "Composition to 10"
-      },
-      {
-       "slug": "pk-bonds-to-10-2-parts",
-       "id": "PK_Bonds_to_10_2_parts",
-       "title": "Bonds to 10 (2 parts)"
-      },
-      {
-       "slug": "pk-make-arrangements-of-10",
-       "id": "PK_Make_arrangements_of_10",
-       "title": "Make arrangements of 10"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W11 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W11 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W11 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W11 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W11 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W11 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 3
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-pk-w11-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Draw the other part. The whole is 6.",
-       "form_prompt": "Draw the other part. The whole is 6. How many do you draw? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 dots drawn on the empty side",
-       "answer_full": "2 dots drawn on the empty side",
-       "points": 1,
-       "help": "Draw the other part. The whole is 6.",
-       "read_aloud": "Draw the other part. The whole is 6.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w11.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_to_10",
-        "title": "Composition to 10",
-        "url": "/lessons/pk-composition-to-10/",
-        "slug": "pk-composition-to-10",
-        "week": "Week 11",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w11-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Circle 2 plates that make 10.",
-       "form_prompt": "Circle 2 plates that make 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "7 and 3",
-       "answer_full": "7 and 3",
-       "points": 1,
-       "help": "Circle 2 plates that make 10.",
-       "read_aloud": "Circle 2 plates that make 10.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w11.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Composition_to_10",
-        "title": "Composition to 10",
-        "url": "/lessons/pk-composition-to-10/",
-        "slug": "pk-composition-to-10",
-        "week": "Week 11",
-        "problem": "You Do 5",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w11-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3",
-        "K.OA.A.4"
-       ],
-       "prompt": "Count the gaps. Circle the number.",
-       "form_prompt": "Count the gaps. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Count the gaps. Circle the number.",
-       "read_aloud": "Count the gaps. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w11.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Bonds_to_10_2_parts",
-        "title": "Bonds to 10 (2 parts)",
-        "url": "/lessons/pk-bonds-to-10-2-parts/",
-        "slug": "pk-bonds-to-10-2-parts",
-        "week": "Week 11",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w11-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3",
-        "K.OA.A.4"
-       ],
-       "prompt": "Match the parts that make 10.",
-       "form_prompt": "Match the parts that make 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "7 to 3; 4 to 6",
-       "answer_full": "7 to 3; 4 to 6",
-       "points": 1,
-       "help": "Match the parts that make 10.",
-       "read_aloud": "Match the parts that make 10.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w11.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Bonds_to_10_2_parts",
-        "title": "Bonds to 10 (2 parts)",
-        "url": "/lessons/pk-bonds-to-10-2-parts/",
-        "slug": "pk-bonds-to-10-2-parts",
-        "week": "Week 11",
-        "problem": "You Do 5",
-        "helper": "match"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w11-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.3"
-       ],
-       "prompt": "Circle every group of 10.",
-       "form_prompt": "Circle every group of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 groups: the 2 rows of 5 and the circle",
-       "answer_full": "2 groups: the 2 rows of 5 and the circle (not the 8)",
-       "points": 1,
-       "help": "Circle every group of 10.",
-       "read_aloud": "Circle every group of 10.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w11.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Make_arrangements_of_10",
-        "title": "Make arrangements of 10",
-        "url": "/lessons/pk-make-arrangements-of-10/",
-        "slug": "pk-make-arrangements-of-10",
-        "week": "Week 11",
-        "problem": "You Do 5",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w11-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.3"
-       ],
-       "prompt": "1. Explain: “___ and ___. ___ in all.” 2. Count again.",
-       "form_prompt": "Explain: “(a) ___ and (b) ___. (c) ___ in all.” Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 4; 10",
-       "accept": [
-        "6; 4; 10",
-        "6, 4, 10",
-        "4; 6; 10",
-        "4, 6, 10"
-       ],
-       "paper_answer": "“6 here and 4 here",
-       "answer_full": "“6 here and 4 here. 10 in all.” Still 10 when moved.",
-       "points": 1,
-       "help": "1. Explain: “ and. in all.” 2. Count again.",
-       "read_aloud": "1. Explain: “ and. in all.” 2. Count again.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w11.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Make_arrangements_of_10",
-        "title": "Make arrangements of 10",
-        "url": "/lessons/pk-make-arrangements-of-10/",
-        "slug": "pk-make-arrangements-of-10",
-        "week": "Week 11",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w12": {
-     "name": "Week 12 quiz",
-     "week": 12,
-     "unit_week": 12,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-pk/w12.pdf",
-     "key": "quiz-path-counting-place-value-pk/w12-key.pdf",
-     "html": "quiz-path-counting-place-value-pk/w12.html",
-     "key_html": "quiz-path-counting-place-value-pk/w12-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-build-numbers-beyond-10-10-13",
-       "id": "PK_Build_numbers_beyond_10_10_13",
-       "title": "Build numbers beyond 10 (10 -13)"
-      },
-      {
-       "slug": "pk-continue-patterns-beyond-10-10-13",
-       "id": "PK_Continue_patterns_beyond_10_10_13",
-       "title": "Continue patterns beyond 10 (10-13)"
-      },
-      {
-       "slug": "pk-build-numbers-beyond-10-14-20",
-       "id": "PK_Build_numbers_beyond_10_14_20",
-       "title": "Build numbers beyond 10 (14-20)"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 8,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W12 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-pk-w12-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.NBT.A.1"
-       ],
-       "prompt": "Draw 2 pom-poms in the empty box. Make 12.",
-       "form_prompt": "Draw 2 pom-poms in the empty box. Make 12. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 pom-poms drawn: 12",
-       "answer_full": "2 pom-poms drawn: 12 (10 and 2)",
-       "points": 1,
-       "help": "Draw 2 pom-poms in the empty box. Make 12.",
-       "read_aloud": "Draw 2 pom-poms in the empty box. Make 12.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w12.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "PK_Build_numbers_beyond_10_10_13",
-        "title": "Build numbers beyond 10 (10 -13)",
-        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
-        "slug": "pk-build-numbers-beyond-10-10-13",
-        "week": "Week 12",
-        "problem": "You Do 4",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w12-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.NBT.A.1"
-       ],
-       "prompt": "Match each picture to its number.",
-       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10 and 3 to 13; 10 and 1 to 11",
-       "answer_full": "10 and 3 to 13; 10 and 1 to 11",
-       "points": 1,
-       "help": "Match each picture to its number.",
-       "read_aloud": "Match each picture to its number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w12.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "PK_Build_numbers_beyond_10_10_13",
-        "title": "Build numbers beyond 10 (10 -13)",
-        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
-        "slug": "pk-build-numbers-beyond-10-10-13",
-        "week": "Week 12",
-        "problem": "You Do 5",
-        "helper": "match"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w12-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.2",
-        "K.CC.B.4"
-       ],
-       "prompt": "Count on. Circle what comes next.",
-       "form_prompt": "Count on. Circle what comes next.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "13",
-       "answer_full": "13",
-       "points": 1,
-       "help": "Count on. Circle what comes next.",
-       "read_aloud": "Count on. Circle what comes next.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w12.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Continue_patterns_beyond_10_10_13",
-        "title": "Continue patterns beyond 10 (10-13)",
-        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
-        "slug": "pk-continue-patterns-beyond-10-10-13",
-        "week": "Week 12",
-        "problem": "You Do 2",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w12-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.2",
-        "K.CC.B.4"
-       ],
-       "prompt": "Find the missing number. Circle it.",
-       "form_prompt": "Find the missing number. Circle it.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "11",
-       "accept": [
-        "11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11",
-       "points": 1,
-       "help": "Find the missing number. Circle it.",
-       "read_aloud": "Find the missing number. Circle it.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w12.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Continue_patterns_beyond_10_10_13",
-        "title": "Continue patterns beyond 10 (10-13)",
-        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
-        "slug": "pk-continue-patterns-beyond-10-10-13",
-        "week": "Week 12",
-        "problem": "You Do 4",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w12-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.NBT.A.1"
-       ],
-       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
-       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
-       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
-       "points": 1,
-       "help": "Color 16 cubes. Say: “16 has 10 and.”.",
-       "read_aloud": "Color 16 cubes. Say: “16 has 10 and.”.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w12.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "PK_Build_numbers_beyond_10_14_20",
-        "title": "Build numbers beyond 10 (14-20)",
-        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
-        "slug": "pk-build-numbers-beyond-10-14-20",
-        "week": "Week 12",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w12-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5",
-        "K.NBT.A.1"
-       ],
-       "prompt": "Count the cubes. Circle the number.",
-       "form_prompt": "Count the cubes. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15",
-       "points": 1,
-       "help": "Count the cubes. Circle the number.",
-       "read_aloud": "Count the cubes. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w12.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "PK_Build_numbers_beyond_10_14_20",
-        "title": "Build numbers beyond 10 (14-20)",
-        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
-        "slug": "pk-build-numbers-beyond-10-14-20",
-        "week": "Week 12",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w13": {
-     "name": "Week 13 quiz",
-     "week": 13,
-     "unit_week": 13,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-pk/w13.pdf",
-     "key": "quiz-path-counting-place-value-pk/w13-key.pdf",
-     "html": "quiz-path-counting-place-value-pk/w13.html",
-     "key_html": "quiz-path-counting-place-value-pk/w13-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "pk-continue-patterns-beyond-10-14-20",
-       "id": "PK_Continue_patterns_beyond_10_14_20",
-       "title": "Continue patterns beyond 10 (14-20)"
-      },
-      {
-       "slug": "pk-verbal-counting-beyond-20",
-       "id": "PK_Verbal_counting_beyond_20",
-       "title": "Verbal counting beyond 20"
-      },
-      {
-       "slug": "pk-verbal-counting-patterns",
-       "id": "PK_Verbal_counting_patterns",
-       "title": "Verbal counting patterns"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-pk W13 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-pk-w13-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -4750,7 +2463,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w13.html",
+        "html": "quiz-path-counting-place-value-pk/w07.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -4758,7 +2471,7 @@
         "title": "Continue patterns beyond 10 (14-20)",
         "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
         "slug": "pk-continue-patterns-beyond-10-14-20",
-        "week": "Week 13",
+        "week": "Week 7",
         "problem": "You Do 4",
         "helper": "stack"
        },
@@ -4771,7 +2484,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-pk-w13-2",
+       "id": "quiz-path-counting-place-value-pk-w07-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -4792,15 +2505,15 @@
        "paper_answer": "13: “13 comes after 12.”",
        "answer_full": "13: “13 comes after 12.”",
        "points": 1,
-       "help": "Find the missing tower. Say: “ comes after.”.",
-       "read_aloud": "Find the missing tower. Say: “ comes after.”.",
+       "help": "Find the missing tower. Say: “blank comes after blank.”",
+       "read_aloud": "Find the missing tower. Say: “blank comes after blank.”",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w13.html",
+        "html": "quiz-path-counting-place-value-pk/w07.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
@@ -4808,9 +2521,58 @@
         "title": "Continue patterns beyond 10 (14-20)",
         "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
         "slug": "pk-continue-patterns-beyond-10-14-20",
-        "week": "Week 13",
+        "week": "Week 7",
         "problem": "Exit ticket 1",
         "helper": "stairs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-pk-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Circle its number.",
+       "form_prompt": "Find the missing tower. Circle its number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Find the missing tower. Circle its number.",
+       "read_aloud": "Find the missing tower. Circle its number.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-pk/w07.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "slug": "pk-continue-patterns-beyond-10-14-20",
+        "week": "Week 7",
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -4821,105 +2583,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-pk-w13-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "prompt": "Circle what comes after 26.",
-       "form_prompt": "Circle what comes after 26. Type the number that you circle.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "27",
-       "accept": [
-        "27",
-        "twenty-seven"
-       ],
-       "paper_answer": "27",
-       "answer_full": "27",
-       "points": 1,
-       "help": "Circle what comes after 26.",
-       "read_aloud": "Circle what comes after 26.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w13.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "PK_Verbal_counting_beyond_20",
-        "title": "Verbal counting beyond 20",
-        "url": "/lessons/pk-verbal-counting-beyond-20/",
-        "slug": "pk-verbal-counting-beyond-20",
-        "week": "Week 13",
-        "problem": "You Do 4",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w13-4",
+       "id": "quiz-path-counting-place-value-pk-w07-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "prompt": "What comes after 24? Circle it.",
-       "form_prompt": "What comes after 24? Circle it.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "25",
-       "answer_full": "25 (on the left; 52 = the digits swapped). Then: count on from 18 aloud: 18, 19, 20, 21, 22, 23, 24, 25",
-       "points": 1,
-       "help": "What comes after 24? Circle it.",
-       "read_aloud": "What comes after 24? Circle it.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w13.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Verbal_counting_beyond_20",
-        "title": "Verbal counting beyond 20",
-        "url": "/lessons/pk-verbal-counting-beyond-20/",
-        "slug": "pk-verbal-counting-beyond-20",
-        "week": "Week 13",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-pk-w13-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4946,15 +2611,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w13.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-counting-place-value-pk/w07.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "PK_Verbal_counting_patterns",
         "title": "Verbal counting patterns",
         "url": "/lessons/pk-verbal-counting-patterns/",
         "slug": "pk-verbal-counting-patterns",
-        "week": "Week 13",
+        "week": "Week 7",
         "problem": "You Do 4",
         "helper": "stack"
        },
@@ -4967,8 +2632,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-pk-w13-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-pk-w07-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4995,7 +2660,57 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-pk/w13.html",
+        "html": "quiz-path-counting-place-value-pk/w07.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "slug": "pk-verbal-counting-patterns",
+        "week": "Week 7",
+        "problem": "You Do 5",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-pk-w07-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Circle what comes next.",
+       "form_prompt": "Circle what comes next. 17, 18, 19, (a) ___ Circle 20 or 10. 27, 28, 29, (b) ___ Circle 20 or 30. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; 30",
+       "accept": [
+        "20; 30",
+        "20, 30"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20 (after 19), then 30 (after 29)",
+       "points": 1,
+       "help": "Circle what comes next.",
+       "read_aloud": "Circle what comes next.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-pk/w07.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -5003,12 +2718,12 @@
         "title": "Verbal counting patterns",
         "url": "/lessons/pk-verbal-counting-patterns/",
         "slug": "pk-verbal-counting-patterns",
-        "week": "Week 13",
-        "problem": "You Do 5",
-        "helper": "stack"
+        "week": "Week 7",
+        "problem": "Exit ticket 1",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5028,17 +2743,31 @@
   "pk-identify-a-set",
   "pk-explore-sorting-techniques",
   "pk-create-sorting-rules",
+  "pk-subitise-1-2-and-3",
+  "pk-subitise-4-and-5",
+  "pk-represent-4-and-5",
+  "pk-composition-of-4-and-5",
+  "pk-composition-of-1-5",
+  "pk-find-0-to-5",
+  "pk-composition-of-1-2-and-3",
+  "pk-composition",
+  "pk-conceptual-subitising-to-5",
+  "pk-composition-of-6-7-and-8",
+  "pk-make-pairs-odd-and-even",
+  "pk-double-to-8-find-a-double",
   "pk-double-to-8-make-a-double",
+  "pk-combine-2-groups",
   "pk-conceptual-subitising",
+  "pk-conceptual-subitising-to-10",
+  "pk-composition-to-10",
+  "pk-bonds-to-10-2-parts",
+  "pk-make-arrangements-of-10",
   "pk-bonds-to-10-3-parts",
   "pk-doubles-to-10-find-a-double",
   "pk-doubles-to-10-make-a-double",
-  "pk-explore-even-and-odd"
+  "pk-explore-even-and-odd",
+  "pk-continue-patterns-beyond-10-10-13",
+  "pk-verbal-counting-beyond-20"
  ],
- "left_out": [
-  {
-   "lesson": "pk-make-pairs-odd-and-even",
-   "why": "no problem that makes a quiz item"
-  }
- ]
+ "left_out": []
 }

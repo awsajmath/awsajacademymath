@@ -32,21 +32,28 @@
      "key": "quiz-path-fractions-decimals-percentages-g2/w01-key.pdf",
      "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g2/w01-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
-     "merged_weeks": [],
+     "merged_weeks": [
+      2
+     ],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "id": "G2_Partition_rectangle_rows_columns_squares",
-       "title": "Partition a rectangle into rows and columns of squares"
+       "slug": "g1-unit-fractions",
+       "id": "G1_Unit_fractions",
+       "title": "Unit fractions"
       },
       {
        "slug": "g2-understand-the-whole",
        "id": "G2_Understand_the_whole",
        "title": "Understand the whole"
+      },
+      {
+       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+       "id": "G2_Partition_rectangle_rows_columns_squares",
+       "title": "Partition a rectangle into rows and columns of squares"
       }
      ],
      "gate": {
@@ -61,21 +68,27 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g2 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g2 W01 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g2 W01 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -94,16 +107,10 @@
         "where": "quiz-path-fractions-decimals-percentages-g2 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g2 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -112,25 +119,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.2"
+        "1.G.A.3"
        ],
-       "prompt": "Are these same-size squares? Circle.",
-       "form_prompt": "Are these same-size squares? Circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "1 part is shaded. How many equal parts are there?",
+       "form_prompt": "1 part is shaded. How many equal parts are there? ___ parts",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "Yes",
+       "answer": "3",
        "accept": [
-        "Yes",
-        "yes"
+        "3"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "3 equal parts",
+       "answer_full": "3 equal parts",
        "points": 1,
-       "help": "Are these same-size squares? Circle.",
-       "read_aloud": "Are these same-size squares? Circle.",
+       "help": "1 part is shaded. How many equal parts are there? What number is missing in 1 box?",
+       "read_aloud": "1 part is shaded. How many equal parts are there? What number is missing in 1 box?",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -139,16 +145,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "slug": "g1-unit-fractions",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "rect_grid"
+        "problem": "Exit ticket 1",
+        "helper": "circle_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -161,24 +167,26 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.2"
+        "1.G.A.3"
        ],
-       "prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the equal parts. How many are shaded?",
+       "form_prompt": "Count the equal parts: (a) ___ parts How many are shaded? (b) ___ shaded Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "2; 1",
        "accept": [
-        "12"
+        "2; 1",
+        "2;1",
+        "2, 1"
        ],
-       "paper_answer": "12 squares",
-       "answer_full": "12 squares (4 rows of 3)",
+       "paper_answer": "2 equal parts. 1 part shaded.",
+       "answer_full": "2 equal parts. 1 part shaded.",
        "points": 1,
-       "help": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
-       "read_aloud": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "help": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
+       "read_aloud": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
        "model_boxes": false,
-       "answer_line": "___ squares",
+       "answer_line": "___ parts ___ shaded",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -187,62 +195,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "rect_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g2-w01-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 5; 10",
-       "accept": [
-        "2; 5; 10",
-        "2, 5, 10"
-       ],
-       "paper_answer": "2 rows of 5",
-       "answer_full": "2 rows of 5 · 10 squares",
-       "points": 1,
-       "help": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
-       "read_aloud": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
-       "model_boxes": false,
-       "answer_line": "___ rows ___ in each row ___ squares",
-       "scoring": "teacher",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "slug": "g1-unit-fractions",
         "week": "Week 1",
         "problem": "You Do 1",
-        "helper": "rect_grid"
+        "helper": "kite2"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -253,8 +212,8 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g2-w01-4",
-       "n": 4,
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -298,8 +257,8 @@
        }
       },
       {
-       "id": "quiz-path-fractions-decimals-percentages-g2-w01-5",
-       "n": 5,
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -344,28 +303,78 @@
        }
       },
       {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 3; 12",
+       "accept": [
+        "4; 3; 12",
+        "4, 3, 12"
+       ],
+       "paper_answer": "4 rows of 3",
+       "answer_full": "4 rows of 3 · 12 squares",
+       "points": 1,
+       "help": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "read_aloud": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "model_boxes": false,
+       "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-fractions-decimals-percentages-g2-w01-6",
        "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.G.A.3"
+        "2.G.A.2"
        ],
-       "prompt": "All the parts are shaded. Complete.",
-       "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
+       "prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "12",
        "accept": [
-        "3"
+        "12"
        ],
-       "paper_answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares (4 + 4 + 4)",
        "points": 1,
-       "help": "All 3 parts are shaded. Complete.",
-       "read_aloud": "All 3 parts are shaded. Complete.",
+       "help": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
+       "read_aloud": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
        "model_boxes": false,
-       "answer_line": "___ thirds = 1 whole",
+       "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -374,16 +383,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "slug": "g2-understand-the-whole",
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "BAR"
+        "problem": "You Do 4",
+        "helper": "rect_grid"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -399,5 +408,10 @@
  "strand_name": "Fractions, Decimals and Percentages",
  "lessons_per_week": 3,
  "skipped_optional": [],
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "g1-recognise-a-third",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
 }

@@ -99,7 +99,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 41,
+    "warn": 42,
     "findings": [
      {
       "level": "WARN",
@@ -172,6 +172,12 @@
       "where": "RUNG.measurement.G5 Step pre 12",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G5_Volume_of_composite_solids as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G5 Step pre 13",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Fraction_line_plots as the lesson has it"
      },
      {
       "level": "WARN",
@@ -877,20 +883,20 @@
        ],
        "review": false,
        "ccss_label": "5.MD.B.2",
-       "prompt": "Find the total water in all 8 cups.",
-       "form_prompt": "Find the total water in all 8 cups. ___ liters",
+       "prompt": "Find the total water in all 6 cups.",
+       "form_prompt": "Find the total water in all 6 cups. ___ liters",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "¼ + ¼ + ½ + ½ + ½ + 1 = 4",
+       "answer": "¼ + ¼ + ½ + ½ + ½ + 1 = 3",
        "accept": [
-        "¼ + ¼ + ½ + ½ + ½ + 1 = 4"
+        "¼ + ¼ + ½ + ½ + ½ + 1 = 3"
        ],
-       "paper_answer": "¼ + ¼ + ½ + ½ + ½ + 1 = 4 liters",
-       "answer_full": "¼ + ¼ + ½ + ½ + ½ + 1 = 4 liters",
+       "paper_answer": "¼ + ¼ + ½ + ½ + ½ + 1 = 3 liters",
+       "answer_full": "¼ + ¼ + ½ + ½ + ½ + 1 = 3 liters",
        "points": 1,
-       "help": "Say: \"Find the total water in all 8 cups.\" Point to the picture. Read the answer line: \"blank liters\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total water in all 8 cups.\" Point to the picture. Read the answer line: \"blank liters\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total water in all 6 cups.\" Point to the picture. Read the answer line: \"blank liters\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total water in all 6 cups.\" Point to the picture. Read the answer line: \"blank liters\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "___ liters",
        "scoring": "auto",
@@ -904,12 +910,8 @@
         "problem": "You Do 7",
         "helper": "fplot"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8",
-        "3": "4",
-        "4": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 7,
        "step": "g5-fraction-line-plots"
       },
@@ -922,14 +924,16 @@
        "review": false,
        "ccss_label": "5.MD.B.2",
        "prompt": "1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker.",
-       "form_prompt": "1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker. ___ liter",
-       "form": "as on paper",
+       "form_prompt": "1. Find the total water in the 8 beakers. 2. Share it equally. Find the water in each beaker. ___ liter Type the fraction.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½",
+       "answer": "1/2",
        "accept": [
-        "Total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½",
-        "total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½"
+        "1/2",
+        "½",
+        "0.5",
+        "4/8"
        ],
        "paper_answer": "Total: ½ + 2 + 1½ = 4 liters",
        "answer_full": "Total: ½ + 2 + 1½ = 4 liters. 4 ÷ 8 = ½ liter in each beaker.",

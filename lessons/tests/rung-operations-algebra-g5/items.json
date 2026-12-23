@@ -29,15 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "G5_Order_of_operations",
-     "title": "Order of operations",
-     "week": "W00",
-     "codes": [
-      "5.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
      "id": "G5_Evaluate_expressions_with_brackets",
      "title": "Evaluate expressions with parentheses, brackets and braces",
      "week": "W00",
@@ -76,131 +67,95 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Order_of_operations as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Order_of_operations as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Evaluate_expressions_with_brackets as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step pre 7",
+      "where": "RUNG.operations-algebra.G5 Step pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step pre 8",
+      "where": "RUNG.operations-algebra.G5 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step pre 9",
+      "where": "RUNG.operations-algebra.G5 Step pre 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step pre 10",
+      "where": "RUNG.operations-algebra.G5 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Order_of_operations as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Order_of_operations as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step post 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Evaluate_expressions_with_brackets as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step post 7",
+      "where": "RUNG.operations-algebra.G5 Step post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step post 8",
+      "where": "RUNG.operations-algebra.G5 Step post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step post 9",
+      "where": "RUNG.operations-algebra.G5 Step post 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step post 10",
+      "where": "RUNG.operations-algebra.G5 Step post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Order_of_operations as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "RUNG.operations-algebra.G5 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Order_of_operations as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step postb 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Evaluate_expressions_with_brackets as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step postb 7",
+      "where": "RUNG.operations-algebra.G5 Step postb 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step postb 8",
+      "where": "RUNG.operations-algebra.G5 Step postb 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step postb 9",
+      "where": "RUNG.operations-algebra.G5 Step postb 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G5 Step postb 10",
+      "where": "RUNG.operations-algebra.G5 Step postb 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Form_ordered_pairs as the lesson has it"
      }
@@ -211,94 +166,12 @@
      "name": "Before",
      "paper": "rung-operations-algebra-g5/rung-pre.pdf",
      "key": "rung-operations-algebra-g5/rung-pre-key.pdf",
-     "pages": 3,
-     "minutes": 10,
+     "pages": 2,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_operations-algebra_G5-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "19",
-       "accept": [
-        "19",
-        "3 × 5 = 15, 4 + 15 = 19"
-       ],
-       "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
-       "answer_full": "3 × 5 = 15, 4 + 15 = 19",
-       "points": 1,
-       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-order-of-operations"
-      },
-      {
-       "id": "RUNG_operations-algebra_G5-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps on paper. Then work it out. (4 + 3) × 5 = ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "35",
-       "accept": [
-        "35",
-        "4 + 3 = 7, 7 × 5 = 35"
-       ],
-       "paper_answer": "4 + 3 = 7, 7 × 5 = 35",
-       "answer_full": "4 + 3 = 7, 7 × 5 = 35",
-       "points": 1,
-       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-order-of-operations"
-      },
-      {
-       "id": "RUNG_operations-algebra_G5-rung-pre-3",
-       "n": 3,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -325,7 +198,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -340,12 +213,12 @@
         "3": "5",
         "5": "8"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G5-rung-pre-2",
+       "n": 2,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -371,7 +244,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-2.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -382,12 +255,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_operations-algebra_G5-rung-pre-3",
+       "n": 3,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -412,7 +285,7 @@
        "answer_line": "Subtract ___ from ___ , then multiply by ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -427,12 +300,12 @@
         "6": "8",
         "15": "25"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_operations-algebra_G5-rung-pre-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -455,7 +328,7 @@
        "answer_line": "2 × (3,345 + 578) is ___ times as large as 3,345 + 578.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -470,12 +343,12 @@
         "678": "578",
         "2345": "3345"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_operations-algebra_G5-rung-pre-5",
+       "n": 5,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -514,7 +387,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-7.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -525,12 +398,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-generate-two-sequences-using-two-different-rules"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_operations-algebra_G5-rung-pre-6",
+       "n": 6,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -554,7 +427,7 @@
        "answer_line": "Wheels = ___ × cars",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-8.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -565,12 +438,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-generate-two-sequences-using-two-different-rules"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-9",
-       "n": 9,
+       "id": "RUNG_operations-algebra_G5-rung-pre-7",
+       "n": 7,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -597,7 +470,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-9.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -608,12 +481,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-form-ordered-pairs-from-corresponding-terms"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-pre-10",
-       "n": 10,
+       "id": "RUNG_operations-algebra_G5-rung-pre-8",
+       "n": 8,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -643,7 +516,7 @@
        "answer_line": "x: add ___ y: add ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-10.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -654,7 +527,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-form-ordered-pairs-from-corresponding-terms"
       }
      ]
@@ -663,94 +536,12 @@
      "name": "After · Form A",
      "paper": "rung-operations-algebra-g5/rung-post.pdf",
      "key": "rung-operations-algebra-g5/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 10,
+     "pages": 2,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_operations-algebra_G5-rung-post-1",
        "n": 1,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "142",
-       "accept": [
-        "142",
-        "9 × 13 = 117, 25 + 117 = 142"
-       ],
-       "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
-       "answer_full": "9 × 13 = 117, 25 + 117 = 142",
-       "points": 1,
-       "help": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-1.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-order-of-operations"
-      },
-      {
-       "id": "RUNG_operations-algebra_G5-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "19",
-       "accept": [
-        "19",
-        "3 × 5 = 15, 4 + 15 = 19"
-       ],
-       "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
-       "answer_full": "3 × 5 = 15, 4 + 15 = 19",
-       "points": 1,
-       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-2.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-order-of-operations"
-      },
-      {
-       "id": "RUNG_operations-algebra_G5-rung-post-3",
-       "n": 3,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -777,7 +568,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -792,12 +583,12 @@
         "3": "4",
         "5": "7"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G5-rung-post-2",
+       "n": 2,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -823,7 +614,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-2.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -834,12 +625,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-5",
-       "n": 5,
+       "id": "RUNG_operations-algebra_G5-rung-post-3",
+       "n": 3,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -864,7 +655,7 @@
        "answer_line": "Subtract ___ from ___ , then multiply by ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -879,12 +670,12 @@
         "6": "8",
         "15": "45"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-6",
-       "n": 6,
+       "id": "RUNG_operations-algebra_G5-rung-post-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -907,7 +698,7 @@
        "answer_line": "3 × (2,145 + 698) is ___ times as large as 2,145 + 698.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -922,12 +713,12 @@
         "678": "698",
         "2345": "2145"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-7",
-       "n": 7,
+       "id": "RUNG_operations-algebra_G5-rung-post-5",
+       "n": 5,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -952,7 +743,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-7.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -963,12 +754,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-generate-two-sequences-using-two-different-rules"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-8",
-       "n": 8,
+       "id": "RUNG_operations-algebra_G5-rung-post-6",
+       "n": 6,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -992,7 +783,7 @@
        "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-8.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1003,12 +794,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-generate-two-sequences-using-two-different-rules"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-9",
-       "n": 9,
+       "id": "RUNG_operations-algebra_G5-rung-post-7",
+       "n": 7,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1033,7 +824,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-9.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1044,12 +835,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-form-ordered-pairs-from-corresponding-terms"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-post-10",
-       "n": 10,
+       "id": "RUNG_operations-algebra_G5-rung-post-8",
+       "n": 8,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1073,7 +864,7 @@
        "answer_line": "Each y is ___ times x.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-10.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1084,7 +875,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-form-ordered-pairs-from-corresponding-terms"
       }
      ]
@@ -1093,94 +884,12 @@
      "name": "After · Form B",
      "paper": "rung-operations-algebra-g5/rung-postb.pdf",
      "key": "rung-operations-algebra-g5/rung-postb-key.pdf",
-     "pages": 3,
-     "minutes": 10,
+     "pages": 2,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_operations-algebra_G5-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps on paper. Then work it out. (4 + 3) × 5 = ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "35",
-       "accept": [
-        "35",
-        "4 + 3 = 7, 7 × 5 = 35"
-       ],
-       "paper_answer": "4 + 3 = 7, 7 × 5 = 35",
-       "answer_full": "4 + 3 = 7, 7 × 5 = 35",
-       "points": 1,
-       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-1.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-order-of-operations"
-      },
-      {
-       "id": "RUNG_operations-algebra_G5-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "142",
-       "accept": [
-        "142",
-        "9 × 13 = 117, 25 + 117 = 142"
-       ],
-       "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
-       "answer_full": "9 × 13 = 117, 25 + 117 = 142",
-       "points": 1,
-       "help": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-2.png",
-       "source_lesson": {
-        "id": "G5_Order_of_operations",
-        "title": "Order of operations",
-        "url": "/lessons/g5-order-of-operations/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Q"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "g5-order-of-operations"
-      },
-      {
-       "id": "RUNG_operations-algebra_G5-rung-postb-3",
-       "n": 3,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -1207,7 +916,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-1.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -1222,12 +931,12 @@
         "3": "5",
         "5": "9"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G5-rung-postb-2",
+       "n": 2,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -1253,7 +962,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-2.png",
        "source_lesson": {
         "id": "G5_Evaluate_expressions_with_brackets",
         "title": "Evaluate expressions with parentheses, brackets and braces",
@@ -1264,12 +973,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-5",
-       "n": 5,
+       "id": "RUNG_operations-algebra_G5-rung-postb-3",
+       "n": 3,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -1294,7 +1003,7 @@
        "answer_line": "Subtract ___ from ___ , then multiply by ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-5.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-3.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1309,12 +1018,12 @@
         "6": "8",
         "15": "35"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_operations-algebra_G5-rung-postb-4",
+       "n": 4,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -1337,7 +1046,7 @@
        "answer_line": "3 × (2,325 + 688) is ___ times as large as 2,325 + 688.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-6.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-4.png",
        "source_lesson": {
         "id": "G5_Write_and_interpret_numerical_expressions",
         "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
@@ -1352,12 +1061,12 @@
         "678": "688",
         "2345": "2325"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-7",
-       "n": 7,
+       "id": "RUNG_operations-algebra_G5-rung-postb-5",
+       "n": 5,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1381,7 +1090,7 @@
        "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-7.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-5.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1392,12 +1101,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-generate-two-sequences-using-two-different-rules"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_operations-algebra_G5-rung-postb-6",
+       "n": 6,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1421,7 +1130,7 @@
        "answer_line": "___ times",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-8.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-6.png",
        "source_lesson": {
         "id": "G5_Generate_two_sequences",
         "title": "Generate two sequences using two different rules",
@@ -1432,12 +1141,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-generate-two-sequences-using-two-different-rules"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-9",
-       "n": 9,
+       "id": "RUNG_operations-algebra_G5-rung-postb-7",
+       "n": 7,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1464,7 +1173,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-9.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-7.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1475,12 +1184,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-form-ordered-pairs-from-corresponding-terms"
       },
       {
-       "id": "RUNG_operations-algebra_G5-rung-postb-10",
-       "n": 10,
+       "id": "RUNG_operations-algebra_G5-rung-postb-8",
+       "n": 8,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -1504,7 +1213,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-10.png",
+       "image": "/lessons/tests/rung-operations-algebra-g5/img/RUNG_operations-algebra_G5-rung-postb-8.png",
        "source_lesson": {
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
@@ -1515,7 +1224,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-form-ordered-pairs-from-corresponding-terms"
       }
      ]
@@ -1534,16 +1243,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "g5-order-of-operations",
-   "title": "Order of operations",
-   "ccss": "5.OA.A.1",
-   "role": "key skill",
-   "lessons": [
-    "G5_Order_of_operations"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
    "title": "Evaluate expressions with parentheses, brackets and braces",
    "ccss": "5.OA.A.1",
@@ -1553,7 +1252,7 @@
    ]
   },
   {
-   "skill": 3,
+   "skill": 2,
    "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
    "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
    "ccss": "5.OA.A.2",
@@ -1563,7 +1262,7 @@
    ]
   },
   {
-   "skill": 4,
+   "skill": 3,
    "step": "g5-generate-two-sequences-using-two-different-rules",
    "title": "Generate two sequences using two different rules",
    "ccss": "5.OA.B.3",
@@ -1573,7 +1272,7 @@
    ]
   },
   {
-   "skill": 5,
+   "skill": 4,
    "step": "g5-form-ordered-pairs-from-corresponding-terms",
    "title": "Form ordered pairs from corresponding terms",
    "ccss": "5.OA.B.3",
@@ -1583,10 +1282,16 @@
    ]
   }
  ],
- "not_used": [],
+ "not_used": [
+  {
+   "step": "g5-order-of-operations",
+   "role": "key skill",
+   "why": "too few questions for three different forms"
+  }
+ ],
  "dropped": {
-  "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
   "G5_Write_and_interpret_numerical_expressions Exit ticket 1": "answer",
+  "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
   "G5_Write_and_interpret_numerical_expressions You Do 2": "answer"
  }
 }

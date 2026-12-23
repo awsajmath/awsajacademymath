@@ -415,71 +415,154 @@
      "key": "quiz-path-measurement-k/w02-key.pdf",
      "html": "quiz-path-measurement-k/w02.html",
      "key_html": "quiz-path-measurement-k/w02-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-measure-mass",
+       "id": "K_Measure_mass",
+       "title": "Measure mass"
+      },
+      {
        "slug": "k-compare-mass",
        "id": "K_Compare_mass",
        "title": "Compare mass"
       },
       {
-       "slug": "k-compare-capacity",
-       "id": "K_Compare_capacity",
-       "title": "Compare capacity"
+       "slug": "k-full-and-empty",
+       "id": "K_Full_and_empty",
+       "title": "Full and empty"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-k W02 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-k W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-measurement-k W02 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-k W02 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-measurement-k W02 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-k W02 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-path-measurement-k-w02-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Count the cubes. How many cubes?",
+       "read_aloud": "Count the cubes. How many cubes?",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
+        "slug": "k-measure-mass",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "lv"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "2"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Count the cubes. How many cubes?",
+       "read_aloud": "Count the cubes. How many cubes?",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
+        "slug": "k-measure-mass",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "lv"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "8": "7"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -507,7 +590,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-k/w02.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Compare_mass",
@@ -529,8 +612,8 @@
        }
       },
       {
-       "id": "quiz-path-measurement-k-w02-2",
-       "n": 2,
+       "id": "quiz-path-measurement-k-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -558,7 +641,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-k/w02.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Compare_mass",
@@ -580,99 +663,48 @@
        }
       },
       {
-       "id": "quiz-path-measurement-k-w02-3",
-       "n": 3,
+       "id": "quiz-path-measurement-k-w02-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.A.1"
        ],
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes. ___ cubes",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Count the cubes. How many cubes?",
-       "read_aloud": "Count the cubes. How many cubes?",
-       "model_boxes": false,
-       "answer_line": "___ cubes",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-k/w02.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/k-compare-mass/",
-        "slug": "k-compare-mass",
-        "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "cube_scale"
-       },
-       "how": "numbers changed",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {
-        "7": "5"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-k-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "prompt": "Circle the container with the greatest capacity.",
-       "form_prompt": "Circle the container with the greatest capacity.",
+       "prompt": "Which can hold more? Circle.",
+       "form_prompt": "Which can hold more? Circle.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "A",
-        "B",
-        "C"
+        "B"
        ],
-       "answer": "B",
+       "answer": "A",
        "accept": [
-        "B",
-        "b"
+        "A",
+        "a"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "A",
+       "answer_full": "A (the bucket)",
        "points": 1,
-       "help": "Circle the container with the greatest capacity. Is it A, B or C?",
-       "read_aloud": "Circle the container with the greatest capacity. Is it A, B or C?",
+       "help": "Which can hold more? Circle. Is it A or B?",
+       "read_aloud": "Which can hold more? Circle. Is it A or B?",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-k/w02.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Compare_capacity",
-        "title": "Compare capacity",
-        "url": "/lessons/k-compare-capacity/",
-        "slug": "k-compare-capacity",
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "slug": "k-full-and-empty",
         "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": "holds_row"
+        "problem": "You Do 1",
+        "helper": "glasses_ab"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -683,8 +715,284 @@
        }
       },
       {
-       "id": "quiz-path-measurement-k-w02-5",
-       "n": 5,
+       "id": "quiz-path-measurement-k-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "prompt": "Circle the word.",
+       "form_prompt": "Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "full",
+        "empty"
+       ],
+       "answer": "empty",
+       "accept": [
+        "empty"
+       ],
+       "paper_answer": "empty",
+       "answer_full": "empty",
+       "points": 1,
+       "help": "Circle the word. Is it full or empty?",
+       "read_aloud": "Circle the word. Is it full or empty?",
+       "model_boxes": false,
+       "answer_line": "full empty",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "slug": "k-full-and-empty",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "glass"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-k/w03.pdf",
+     "key": "quiz-path-measurement-k/w03-key.pdf",
+     "html": "quiz-path-measurement-k/w03.html",
+     "key_html": "quiz-path-measurement-k/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [
+      4
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-measure-capacity",
+       "id": "K_Measure_capacity",
+       "title": "Measure capacity"
+      },
+      {
+       "slug": "k-compare-capacity",
+       "id": "K_Compare_capacity",
+       "title": "Compare capacity"
+      },
+      {
+       "slug": "k-months-of-the-year",
+       "id": "K_Months_of_the_year",
+       "title": "Months of the year"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-k W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-k W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-k W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-k W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-k-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the full cups.",
+       "form_prompt": "Count the full cups. The capacity is ___ cups.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Count the full cups.",
+       "read_aloud": "Count the full cups.",
+       "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
+        "slug": "k-measure-capacity",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "cups_fill"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "prompt": "Which has the greater capacity? Circle it.",
+       "form_prompt": "Which has the greater capacity? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A (8 cups)",
+       "points": 1,
+       "help": "Which has the greater capacity? Circle it. Is it A or B?",
+       "read_aloud": "Which has the greater capacity? Circle it. Is it A or B?",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
+        "slug": "k-measure-capacity",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": "labeled"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "9": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cups. Write <, > or =.",
+       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "=",
+       "answer_full": "=",
+       "points": 1,
+       "help": "Count the cups. Write <, > or =. Which sign goes between 3 and 3: greater than, less than or equal to?",
+       "read_aloud": "Count the cups. Write <, > or =. Which sign goes between 3 and 3: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "3 ___ 3",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "slug": "k-compare-capacity",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "holds_row"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w03-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -714,15 +1022,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-measurement-k/w02.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-measurement-k/w03.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "slug": "k-compare-capacity",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 1",
         "helper": "holds_row"
        },
@@ -735,51 +1043,103 @@
        }
       },
       {
-       "id": "quiz-path-measurement-k-w02-6",
-       "n": 6,
+       "id": "quiz-path-measurement-k-w03-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.MD.A.2"
+        "K.CC.A.1"
        ],
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Circle the container with the greater capacity.",
+       "prompt": "Circle the month after May.",
+       "form_prompt": "Circle the month after May.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "A",
-        "B"
+        "March",
+        "June"
        ],
-       "answer": "B",
+       "answer": "June",
        "accept": [
-        "B",
-        "b"
+        "June",
+        "june"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "June",
+       "answer_full": "June",
        "points": 1,
-       "help": "Circle the container with the greater capacity. Is it A or B?",
-       "read_aloud": "Circle the container with the greater capacity. Is it A or B?",
+       "help": "Circle the month after May. Is it March or June?",
+       "read_aloud": "Circle the month after May. Is it March or June?",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "March June",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-measurement-k/w02.html",
+        "html": "quiz-path-measurement-k/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Months_of_the_year",
+        "title": "Months of the year",
+        "url": "/lessons/k-months-of-the-year/",
+        "slug": "k-months-of-the-year",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "CARDS"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Circle the missing month.",
+       "form_prompt": "Circle the missing month.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "September",
+        "November"
+       ],
+       "answer": "November",
+       "accept": [
+        "November",
+        "november"
+       ],
+       "paper_answer": "November",
+       "answer_full": "November",
+       "points": 1,
+       "help": "Circle the missing month. Is it September or November?",
+       "read_aloud": "Circle the missing month. Is it September or November?",
+       "model_boxes": false,
+       "answer_line": "September November",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w03.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "K_Compare_capacity",
-        "title": "Compare capacity",
-        "url": "/lessons/k-compare-capacity/",
-        "slug": "k-compare-capacity",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "holds_row"
+        "id": "K_Months_of_the_year",
+        "title": "Months of the year",
+        "url": "/lessons/k-months-of-the-year/",
+        "slug": "k-months-of-the-year",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "CARDS"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -795,14 +1155,13 @@
  "strand_name": "Measurement",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "k-measure-mass",
-  "k-full-and-empty",
-  "k-compare-volume",
-  "k-measure-capacity",
-  "k-before-and-after",
-  "k-months-of-the-year"
+  "k-compare-volume"
  ],
  "left_out": [
+  {
+   "lesson": "k-before-and-after",
+   "why": "no problem that makes a quiz item"
+  },
   {
    "lesson": "k-days-of-the-week",
    "why": "no problem that makes a quiz item"

@@ -1020,14 +1020,18 @@
        "review": true,
        "ccss_label": "Review · 2.MD.D.10",
        "prompt": "Joud says: “Both classes got the same number of stickers on Wednesday.” Is Joud right? Explain why.",
-       "form_prompt": "Joud says: “Both classes got the same number of stickers on Wednesday.” Is Joud right? Explain why. Yes No Class 3: (a) ___ Class 4: (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Joud says: “Both classes got the same number of stickers on Wednesday.” Is Joud right? Type Yes or No: (a) ___ Class 3: (b) ___ Class 4: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20; 40",
+       "answer": "No; 20; 40",
        "accept": [
-        "20; 40",
-        "20, 40"
+        "No; 20; 40",
+        "No;20;40",
+        "No, 20, 40",
+        "no; 20; 40",
+        "no;20;40",
+        "no, 20, 40"
        ],
        "paper_answer": "No",
        "answer_full": "No. Class 3: 20. Class 4: 40.",
@@ -1036,7 +1040,7 @@
        "read_aloud": "Say: \"Joud says: “Both classes got the same number of stickers on Wednesday.” Is Joud right? Explain why.\" Point to the picture. Read the answer line: \"Yes No Class 3: blank Class 4: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No Class 3: ___ Class 4: ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-2.png",
        "source_lesson": {

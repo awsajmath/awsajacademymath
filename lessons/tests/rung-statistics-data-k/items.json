@@ -29,15 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "PK_Explore_height",
-     "title": "Explore height",
-     "week": "W00",
-     "codes": [
-      "K.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
      "id": "K_Sort_count_find_total",
      "title": "Sort into categories, count each group and find the total",
      "week": "W00",
@@ -50,173 +41,20 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step pre 1",
-      "rule": "alignment",
-      "msg": "PK_Explore_height is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Explore_height as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step pre 2",
-      "rule": "alignment",
-      "msg": "PK_Explore_height is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Explore_height as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step post 1",
-      "rule": "alignment",
-      "msg": "PK_Explore_height is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Explore_height as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step post 2",
-      "rule": "alignment",
-      "msg": "PK_Explore_height is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_height as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step postb 1",
-      "rule": "alignment",
-      "msg": "PK_Explore_height is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Explore_height as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step postb 2",
-      "rule": "alignment",
-      "msg": "PK_Explore_height is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.statistics-data.K Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Explore_height as the lesson has it"
-     }
-    ]
+    "warn": 0,
+    "findings": []
    },
    "forms": {
     "pre": {
      "name": "Before",
      "paper": "rung-statistics-data-k/rung-pre.pdf",
      "key": "rung-statistics-data-k/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 1,
+     "minutes": 2,
      "items": [
       {
        "id": "RUNG_statistics-data_K-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Draw a tower that is taller than this tower.",
-       "form_prompt": "Draw a tower that is taller than this tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "a tower drawn that reaches higher than the purple tower",
-       "answer_full": "a tower drawn that reaches higher than the purple tower",
-       "points": 1,
-       "help": "Say: \"Draw a tower that is taller than this tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw a tower that is taller than this tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-pre-1.png",
-       "source_lesson": {
-        "id": "PK_Explore_height",
-        "title": "Explore height",
-        "url": "/lessons/pk-explore-height/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-explore-height"
-      },
-      {
-       "id": "RUNG_statistics-data_K-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Show the tall tower. 2. Show the short tower.",
-       "form_prompt": "1. Show the tall tower. 2. Show the short tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "tall: green tower; short: yellow tower. “The green tower is tall.”",
-       "answer_full": "tall: green tower; short: yellow tower. “The green tower is tall.”",
-       "points": 1,
-       "help": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-pre-2.png",
-       "source_lesson": {
-        "id": "PK_Explore_height",
-        "title": "Explore height",
-        "url": "/lessons/pk-explore-height/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "heights"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-explore-height"
-      },
-      {
-       "id": "RUNG_statistics-data_K-rung-pre-3",
-       "n": 3,
        "ccss": [
         "K.MD.B.3",
         "K.CC.B.5"
@@ -242,7 +80,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -257,12 +95,12 @@
         "5": "3",
         "8": "5"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-sort-into-categories-count-each-group-and-find-the-total"
       },
       {
-       "id": "RUNG_statistics-data_K-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_statistics-data_K-rung-pre-2",
+       "n": 2,
        "ccss": [
         "K.MD.B.3",
         "K.CC.B.5"
@@ -290,7 +128,7 @@
        "answer_line": "balloons bananas",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -304,7 +142,7 @@
         "5": "3",
         "7": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-sort-into-categories-count-each-group-and-find-the-total"
       }
      ]
@@ -313,92 +151,12 @@
      "name": "After · Form A",
      "paper": "rung-statistics-data-k/rung-post.pdf",
      "key": "rung-statistics-data-k/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 1,
+     "minutes": 2,
      "items": [
       {
        "id": "RUNG_statistics-data_K-rung-post-1",
        "n": 1,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Show the tall tower. 2. Show the short tower.",
-       "form_prompt": "1. Show the tall tower. 2. Show the short tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "tall: green tower; short: yellow tower. “The green tower is tall.”",
-       "answer_full": "tall: green tower; short: yellow tower. “The green tower is tall.”",
-       "points": 1,
-       "help": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Show the tall tower. 2. Show the short tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-post-1.png",
-       "source_lesson": {
-        "id": "PK_Explore_height",
-        "title": "Explore height",
-        "url": "/lessons/pk-explore-height/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "heights"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-explore-height"
-      },
-      {
-       "id": "RUNG_statistics-data_K-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the tall tree.",
-       "form_prompt": "Circle the tall tree. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the big tree",
-       "answer_full": "the big tree (left)",
-       "points": 1,
-       "help": "Say: \"Circle the tall tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the tall tree.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-post-2.png",
-       "source_lesson": {
-        "id": "PK_Explore_height",
-        "title": "Explore height",
-        "url": "/lessons/pk-explore-height/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-explore-height"
-      },
-      {
-       "id": "RUNG_statistics-data_K-rung-post-3",
-       "n": 3,
        "ccss": [
         "K.MD.B.3",
         "K.CC.B.5"
@@ -424,7 +182,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-post-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -439,12 +197,12 @@
         "5": "4",
         "8": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-sort-into-categories-count-each-group-and-find-the-total"
       },
       {
-       "id": "RUNG_statistics-data_K-rung-post-4",
-       "n": 4,
+       "id": "RUNG_statistics-data_K-rung-post-2",
+       "n": 2,
        "ccss": [
         "K.MD.B.3",
         "K.CC.B.5"
@@ -472,7 +230,7 @@
        "answer_line": "balloons bananas",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-post-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -486,7 +244,7 @@
         "5": "3",
         "7": "5"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-sort-into-categories-count-each-group-and-find-the-total"
       }
      ]
@@ -495,92 +253,12 @@
      "name": "After · Form B",
      "paper": "rung-statistics-data-k/rung-postb.pdf",
      "key": "rung-statistics-data-k/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 1,
+     "minutes": 2,
      "items": [
       {
        "id": "RUNG_statistics-data_K-rung-postb-1",
        "n": 1,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the short bottle.",
-       "form_prompt": "Circle the short bottle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the blue bottle",
-       "answer_full": "the blue bottle (left)",
-       "points": 1,
-       "help": "Say: \"Circle the short bottle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the short bottle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-postb-1.png",
-       "source_lesson": {
-        "id": "PK_Explore_height",
-        "title": "Explore height",
-        "url": "/lessons/pk-explore-height/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-explore-height"
-      },
-      {
-       "id": "RUNG_statistics-data_K-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Circle the 2 towers that are the same height.",
-       "form_prompt": "Circle the 2 towers that are the same height. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the red tower and the yellow tower",
-       "answer_full": "the red tower and the yellow tower",
-       "points": 1,
-       "help": "Say: \"Circle the 2 towers that are the same height.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the 2 towers that are the same height.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-postb-2.png",
-       "source_lesson": {
-        "id": "PK_Explore_height",
-        "title": "Explore height",
-        "url": "/lessons/pk-explore-height/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-explore-height"
-      },
-      {
-       "id": "RUNG_statistics-data_K-rung-postb-3",
-       "n": 3,
        "ccss": [
         "K.MD.B.3",
         "K.CC.B.5"
@@ -606,7 +284,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-postb-3.png",
+       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-postb-1.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -620,12 +298,12 @@
         "3": "2",
         "5": "6"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-sort-into-categories-count-each-group-and-find-the-total"
       },
       {
-       "id": "RUNG_statistics-data_K-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_statistics-data_K-rung-postb-2",
+       "n": 2,
        "ccss": [
         "K.MD.B.3",
         "K.CC.B.5"
@@ -653,7 +331,7 @@
        "answer_line": "balloons bananas",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-postb-4.png",
+       "image": "/lessons/tests/rung-statistics-data-k/img/RUNG_statistics-data_K-rung-postb-2.png",
        "source_lesson": {
         "id": "K_Sort_count_find_total",
         "title": "Sort into categories, count each group and find the total",
@@ -667,7 +345,7 @@
         "5": "4",
         "7": "5"
        },
-       "skill": 2,
+       "skill": 1,
        "step": "k-sort-into-categories-count-each-group-and-find-the-total"
       }
      ]
@@ -686,16 +364,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "pk-explore-height",
-   "title": "Explore height",
-   "ccss": "K.MD.A.1",
-   "role": "earlier step",
-   "lessons": [
-    "PK_Explore_height"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "k-sort-into-categories-count-each-group-and-find-the-total",
    "title": "Sort into categories, count each group and find the total",
    "ccss": "K.MD.B.3, K.CC.B.5",

@@ -39,48 +39,30 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "pk-explore-sharing",
+       "id": "PK_Explore_sharing",
+       "title": "Explore sharing"
+      },
+      {
        "slug": "pk-sharing",
        "id": "PK_Sharing",
        "title": "Sharing"
       },
       {
-       "slug": "pk-grouping",
-       "id": "PK_Grouping",
-       "title": "Grouping"
-      },
-      {
-       "slug": "pk-explore-sharing",
-       "id": "PK_Explore_sharing",
-       "title": "Explore sharing"
+       "slug": "pk-explore-grouping",
+       "id": "PK_Explore_grouping",
+       "title": "Explore grouping"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-pk W01 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-pk W01 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-pk W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-pk W01 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -111,6 +93,12 @@
         "where": "quiz-path-multiplication-division-operations-pk W01 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
@@ -120,6 +108,104 @@
       {
        "id": "quiz-path-multiplication-division-operations-pk-w01-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no (5 and 1: one plate has more)",
+       "points": 1,
+       "help": "Compare the plates. Circle yes if it is fair.",
+       "read_aloud": "Compare the plates. Circle yes if it is fair.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "slug": "pk-explore-sharing",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as another assessment, new numbers",
+       "numbers_changed": {
+        "3": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no (5 and 2)",
+       "answer_full": "no (5 and 2)",
+       "points": 1,
+       "help": "Compare the plates. Circle yes if it is fair.",
+       "read_aloud": "Compare the plates. Circle yes if it is fair.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "slug": "pk-explore-sharing",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -151,7 +237,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-pk/w01.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "PK_Sharing",
@@ -171,8 +257,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-pk-w01-2",
-       "n": 2,
+       "id": "quiz-path-multiplication-division-operations-pk-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -204,7 +290,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-pk/w01.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "PK_Sharing",
@@ -224,8 +310,253 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-pk-w01-3",
-       "n": 3,
+       "id": "quiz-path-multiplication-division-operations-pk-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle.",
+       "form_prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three",
+        "3 fields"
+       ],
+       "paper_answer": "3 fields (3 groups of 2; 6 sheep in all)",
+       "answer_full": "3 fields (3 groups of 2; 6 sheep in all)",
+       "points": 1,
+       "help": "Put the 6 sheep 2 in a field. How many fields do you use? Circle.",
+       "read_aloud": "Put the 6 sheep 2 in a field. How many fields do you use? Circle.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_grouping",
+        "title": "Explore grouping",
+        "url": "/lessons/pk-explore-grouping/",
+        "slug": "pk-explore-grouping",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Draw a loop around each group of 2.",
+       "form_prompt": "Draw a loop around each group of 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 loops with 2 balls in each",
+       "answer_full": "3 loops with 2 balls in each",
+       "points": 1,
+       "help": "Draw a loop around each group of 2.",
+       "read_aloud": "Draw a loop around each group of 2.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_grouping",
+        "title": "Explore grouping",
+        "url": "/lessons/pk-explore-grouping/",
+        "slug": "pk-explore-grouping",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "spread"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-pk/w02.pdf",
+     "key": "quiz-path-multiplication-division-operations-pk/w02-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-pk/w02.html",
+     "key_html": "quiz-path-multiplication-division-operations-pk/w02-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "pk-grouping",
+       "id": "PK_Grouping",
+       "title": "Grouping"
+      },
+      {
+       "slug": "pk-even-and-odd-sharing",
+       "id": "PK_Even_and_odd_sharing",
+       "title": "Even and odd sharing"
+      },
+      {
+       "slug": "pk-play-with-and-build-doubles",
+       "id": "PK_Play_with_and_build_doubles",
+       "title": "Play with and build doubles"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 9,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02",
+        "rule": "count",
+        "msg": "5 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W02 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "1. Circle groups of 3. 2. Color the one left over.",
+       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. How many groups of 3 are there? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 groups"
+       ],
+       "paper_answer": "2 loops of 3 seeds; 1 seed left over, colored",
+       "answer_full": "2 loops of 3 seeds; 1 seed left over, colored",
+       "points": 1,
+       "help": "1. Circle groups of 3. 2. Color the one left over.",
+       "read_aloud": "1. Circle groups of 3. 2. Color the one left over.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "slug": "pk-grouping",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -251,15 +582,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-multiplication-division-operations-pk/w02.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "PK_Grouping",
         "title": "Grouping",
         "url": "/lessons/pk-grouping/",
         "slug": "pk-grouping",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 1",
         "helper": "_w"
        },
@@ -272,100 +603,53 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-pk-w01-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-pk-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.3"
        ],
-       "prompt": "Count the groups of 3. Circle the number.",
-       "form_prompt": "Count the groups of 3. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Count the groups of 3. Circle the number.",
-       "read_aloud": "Count the groups of 3. Circle the number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "slug": "pk-grouping",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-pk-w01-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.5"
-       ],
-       "prompt": "Share the 4 cookies. Draw them on the plates.",
-       "form_prompt": "Share the 4 cookies. Draw them on the plates. How many on each plate? Type the number.",
-       "form": "as on paper",
+       "prompt": "Share the 4 counters. Draw 2 equal groups.",
+       "form_prompt": "Share the 4 counters. Draw 2 equal groups. How many counters are on each plate? Type the number.",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "2",
        "accept": [
         "2",
         "two",
-        "2 cookies",
+        "2 counters",
         "2 on each plate",
-        "2 cookies on each plate",
+        "2 counters on each plate",
+        "2 each",
         "2 and 2"
        ],
-       "paper_answer": "2 cookies on each plate",
-       "answer_full": "2 cookies on each plate",
+       "paper_answer": "2 counters on each plate",
+       "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Share the 4 cookies. Draw them on the plates.",
-       "read_aloud": "Share the 4 cookies. Draw them on the plates.",
+       "help": "Share the 4 counters. Draw 2 equal groups.",
+       "read_aloud": "Share the 4 counters. Draw 2 equal groups.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-multiplication-division-operations-pk/w02.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "PK_Explore_sharing",
-        "title": "Explore sharing",
-        "url": "/lessons/pk-explore-sharing/",
-        "slug": "pk-explore-sharing",
-        "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "to_share"
+        "id": "PK_Even_and_odd_sharing",
+        "title": "Even and odd sharing",
+        "url": "/lessons/pk-even-and-odd-sharing/",
+        "slug": "pk-even-and-odd-sharing",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -373,50 +657,96 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-pk-w01-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-pk-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.B.5"
+        "K.OA.A.1"
        ],
-       "prompt": "Compare the plates. Circle yes if it is fair.",
-       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "prompt": "Double 4. Draw 4 more counters. Circle how many.",
+       "form_prompt": "Double 4. Draw 4 more counters. Circle how many.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "no",
+       "answer": "8",
        "accept": [
-        "no"
+        "8"
        ],
-       "paper_answer": "no",
-       "answer_full": "no (5 and 1: one plate has more)",
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
        "points": 1,
-       "help": "Compare the plates. Circle yes if it is fair.",
-       "read_aloud": "Compare the plates. Circle yes if it is fair.",
+       "help": "Double 4. Draw 4 more counters. Circle how many.",
+       "read_aloud": "Double 4. Draw 4 more counters. Circle how many.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-multiplication-division-operations-pk/w02.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "PK_Explore_sharing",
-        "title": "Explore sharing",
-        "url": "/lessons/pk-explore-sharing/",
-        "slug": "pk-explore-sharing",
-        "week": "Week 1",
-        "problem": "You Do 2",
+        "id": "PK_Play_with_and_build_doubles",
+        "title": "Play with and build doubles",
+        "url": "/lessons/pk-play-with-and-build-doubles/",
+        "slug": "pk-play-with-and-build-doubles",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
         "helper": "stack"
        },
-       "how": "numbers changed",
-       "reuse": "same lesson problem as another assessment, new numbers",
-       "numbers_changed": {
-        "3": "5"
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Draw the same spots on the other wing.",
+       "form_prompt": "Draw the same spots on the other wing. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 spots drawn; double 2 is 4",
+       "answer_full": "2 spots drawn; double 2 is 4",
+       "points": 1,
+       "help": "Draw the same spots on the other wing.",
+       "read_aloud": "Draw the same spots on the other wing.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w02.html",
+        "cell": "youdo-4"
        },
+       "source_lesson": {
+        "id": "PK_Play_with_and_build_doubles",
+        "title": "Play with and build doubles",
+        "url": "/lessons/pk-play-with-and-build-doubles/",
+        "slug": "pk-play-with-and-build-doubles",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -430,10 +760,6 @@
  "strand": "multiplication-division-operations",
  "strand_name": "Multiplication and Division",
  "lessons_per_week": 3,
- "skipped_optional": [
-  "pk-explore-grouping",
-  "pk-even-and-odd-sharing",
-  "pk-play-with-and-build-doubles"
- ],
+ "skipped_optional": [],
  "left_out": []
 }

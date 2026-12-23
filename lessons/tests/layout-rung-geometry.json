@@ -16,36 +16,6 @@
    "not_used": []
   },
   {
-   "rung": "RUNG.geometry.K",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 30,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.geometry.G1",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 30,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.geometry.G2",
    "test": true,
    "fail": 0,
@@ -72,21 +42,6 @@
    ],
    "items": 6,
    "warn": 16,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.geometry.G4",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 21,
    "dropped": {},
    "not_used": []
   },
@@ -123,36 +78,6 @@
    "fail": [],
    "warn": 1
   },
-  "RUNG.geometry.K rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.geometry.K rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.geometry.K rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.geometry.G1 rung-pre": {
-   "pages": 5,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.geometry.G1 rung-post": {
-   "pages": 5,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.geometry.G1 rung-postb": {
-   "pages": 4,
-   "fail": [],
-   "warn": 1
-  },
   "RUNG.geometry.G2 rung-pre": {
    "pages": 2,
    "fail": [],
@@ -182,21 +107,6 @@
    "pages": 2,
    "fail": [],
    "warn": 3
-  },
-  "RUNG.geometry.G4 rung-pre": {
-   "pages": 4,
-   "fail": [],
-   "warn": 4
-  },
-  "RUNG.geometry.G4 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.geometry.G4 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
   },
   "RUNG.geometry.G5 rung-pre": {
    "pages": 2,

@@ -260,50 +260,6 @@
        ],
        "review": false,
        "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of P.",
-       "form_prompt": "Write the coordinates of P.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(6, 4)",
-       "accept": [
-        "(6, 4)"
-       ],
-       "paper_answer": "(6, 4)",
-       "answer_full": "(6, 4)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of P.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of P.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G3_Describe_position_using_coordinates",
-        "title": "Describe position using coordinates",
-        "url": "/lessons/g3-describe-position-using-coordinates/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "hstack"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "5": "6",
-        "6": "8"
-       },
-       "skill": 2,
-       "step": "g3-describe-position-using-coordinates"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
        "prompt": "Circle the right word. In (7, 3) the first number is the …",
        "form_prompt": "Circle the right word. In (7, 3) the first number is the …",
        "form": "as on paper",
@@ -325,7 +281,7 @@
        "answer_line": "x-coordinate y-coordinate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-4.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Describe_position_using_coordinates",
         "title": "Describe position using coordinates",
@@ -338,6 +294,51 @@
        "numbers_changed": {
         "2": "3",
         "5": "7"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of G and H.",
+       "form_prompt": "Write the coordinates of G and H.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 7); (6, 0)",
+       "accept": [
+        "(0, 7); (6, 0)",
+        "(0, 7), (6, 0)"
+       ],
+       "paper_answer": "(0, 7); (6, 0)",
+       "answer_full": "G (0, 7), H (6, 0)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "5": "7",
+        "6": "8"
        },
        "skill": 2,
        "step": "g3-describe-position-using-coordinates"
@@ -543,50 +544,6 @@
        ],
        "review": false,
        "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of P.",
-       "form_prompt": "Write the coordinates of P.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(7, 4)",
-       "accept": [
-        "(7, 4)"
-       ],
-       "paper_answer": "(7, 4)",
-       "answer_full": "(7, 4)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of P.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of P.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-3.png",
-       "source_lesson": {
-        "id": "G3_Describe_position_using_coordinates",
-        "title": "Describe position using coordinates",
-        "url": "/lessons/g3-describe-position-using-coordinates/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "hstack"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "5": "7",
-        "6": "8"
-       },
-       "skill": 2,
-       "step": "g3-describe-position-using-coordinates"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
        "prompt": "Circle the right word. In (4, 3) the first number is the …",
        "form_prompt": "Circle the right word. In (4, 3) the first number is the …",
        "form": "as on paper",
@@ -608,7 +565,7 @@
        "answer_line": "x-coordinate y-coordinate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G3_Describe_position_using_coordinates",
         "title": "Describe position using coordinates",
@@ -621,6 +578,51 @@
        "numbers_changed": {
         "2": "3",
         "5": "4"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of G and H.",
+       "form_prompt": "Write the coordinates of G and H.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 3); (2, 0)",
+       "accept": [
+        "(0, 3); (2, 0)",
+        "(0, 3), (2, 0)"
+       ],
+       "paper_answer": "(0, 3); (2, 0)",
+       "answer_full": "G (0, 3), H (2, 0)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3",
+        "6": "4"
        },
        "skill": 2,
        "step": "g3-describe-position-using-coordinates"
@@ -827,50 +829,6 @@
        ],
        "review": false,
        "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of P.",
-       "form_prompt": "Write the coordinates of P.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(3, 2)",
-       "accept": [
-        "(3, 2)"
-       ],
-       "paper_answer": "(3, 2)",
-       "answer_full": "(3, 2)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of P.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of P.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-3.png",
-       "source_lesson": {
-        "id": "G3_Describe_position_using_coordinates",
-        "title": "Describe position using coordinates",
-        "url": "/lessons/g3-describe-position-using-coordinates/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "hstack"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "5": "3",
-        "6": "4"
-       },
-       "skill": 2,
-       "step": "g3-describe-position-using-coordinates"
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
        "prompt": "Circle the right word. In (6, 3) the first number is the …",
        "form_prompt": "Circle the right word. In (6, 3) the first number is the …",
        "form": "as on paper",
@@ -892,7 +850,7 @@
        "answer_line": "x-coordinate y-coordinate",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-4.png",
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-3.png",
        "source_lesson": {
         "id": "G3_Describe_position_using_coordinates",
         "title": "Describe position using coordinates",
@@ -905,6 +863,51 @@
        "numbers_changed": {
         "2": "3",
         "5": "6"
+       },
+       "skill": 2,
+       "step": "g3-describe-position-using-coordinates"
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Write the coordinates of G and H.",
+       "form_prompt": "Write the coordinates of G and H.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 6); (5, 0)",
+       "accept": [
+        "(0, 6); (5, 0)",
+        "(0, 6), (5, 0)"
+       ],
+       "paper_answer": "(0, 6); (5, 0)",
+       "answer_full": "G (0, 6), H (5, 0)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of G and H.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g5/img/RUNG_geometry_G5-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G3_Describe_position_using_coordinates",
+        "title": "Describe position using coordinates",
+        "url": "/lessons/g3-describe-position-using-coordinates/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5",
+        "5": "6",
+        "6": "7"
        },
        "skill": 2,
        "step": "g3-describe-position-using-coordinates"

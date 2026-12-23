@@ -1,55 +1,6 @@
 {
  "gate": [
   {
-   "rung": "RUNG.fractions-decimals-percentages.PK",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
-   "roles": [
-    "core step",
-    "key skill",
-    "prerequisite"
-   ],
-   "items": 6,
-   "warn": 18,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.fractions-decimals-percentages.K",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
-   "roles": [
-    "core step",
-    "earlier step",
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 24,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.fractions-decimals-percentages.G1",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
-   "roles": [
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 18,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.fractions-decimals-percentages.G2",
    "test": true,
    "fail": 0,
@@ -66,133 +17,33 @@
    "not_used": []
   },
   {
-   "rung": "RUNG.fractions-decimals-percentages.G3",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 23,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.fractions-decimals-percentages.G4",
-   "test": true,
-   "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
-   "n_crit_all": 5,
-   "roles": [
-    "key skill"
-   ],
-   "items": 10,
-   "warn": 30,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.decimals-percents.G4",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
-   "roles": [
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 12,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.fractions-decimals-percentages.G5",
    "test": true,
    "fail": 0,
-   "skills": 6,
-   "n_crit": 6,
+   "skills": 5,
+   "n_crit": 5,
    "n_crit_all": 7,
    "roles": [
     "key skill"
    ],
-   "items": 12,
-   "warn": 50,
+   "items": 10,
+   "warn": 44,
    "dropped": {},
    "not_used": [
     {
      "step": "g5-add-and-subtract-any-two-fractions",
      "role": "key skill",
      "why": "only one problem makes an item"
+    },
+    {
+     "step": "g5-divide-a-fraction-by-an-integer",
+     "role": "key skill",
+     "why": "too few questions for three different forms"
     }
    ]
-  },
-  {
-   "rung": "RUNG.decimals-percents.G5",
-   "test": true,
-   "fail": 0,
-   "skills": 7,
-   "n_crit": 7,
-   "n_crit_all": 10,
-   "roles": [
-    "key skill"
-   ],
-   "items": 14,
-   "warn": 18,
-   "dropped": {},
-   "not_used": []
   }
  ],
  "layout": {
-  "RUNG.fractions-decimals-percentages.PK rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.fractions-decimals-percentages.PK rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.fractions-decimals-percentages.PK rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 4
-  },
-  "RUNG.fractions-decimals-percentages.K rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.fractions-decimals-percentages.K rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.fractions-decimals-percentages.K rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.fractions-decimals-percentages.G1 rung-pre": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.fractions-decimals-percentages.G1 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.fractions-decimals-percentages.G1 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 1
-  },
   "RUNG.fractions-decimals-percentages.G2 rung-pre": {
    "pages": 3,
    "fail": [],
@@ -208,80 +59,20 @@
    "fail": [],
    "warn": 4
   },
-  "RUNG.fractions-decimals-percentages.G3 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.fractions-decimals-percentages.G3 rung-post": {
-   "pages": 4,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.fractions-decimals-percentages.G3 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.fractions-decimals-percentages.G4 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.fractions-decimals-percentages.G4 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.fractions-decimals-percentages.G4 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.decimals-percents.G4 rung-pre": {
-   "pages": 2,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.decimals-percents.G4 rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.decimals-percents.G4 rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 4
-  },
   "RUNG.fractions-decimals-percentages.G5 rung-pre": {
    "pages": 3,
    "fail": [],
-   "warn": 0
-  },
-  "RUNG.fractions-decimals-percentages.G5 rung-post": {
-   "pages": 5,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.fractions-decimals-percentages.G5 rung-postb": {
-   "pages": 4,
-   "fail": [],
    "warn": 4
   },
-  "RUNG.decimals-percents.G5 rung-pre": {
+  "RUNG.fractions-decimals-percentages.G5 rung-post": {
    "pages": 4,
    "fail": [],
-   "warn": 9
+   "warn": 1
   },
-  "RUNG.decimals-percents.G5 rung-post": {
-   "pages": 4,
+  "RUNG.fractions-decimals-percentages.G5 rung-postb": {
+   "pages": 3,
    "fail": [],
-   "warn": 6
-  },
-  "RUNG.decimals-percents.G5 rung-postb": {
-   "pages": 4,
-   "fail": [],
-   "warn": 11
+   "warn": 0
   }
  }
 }

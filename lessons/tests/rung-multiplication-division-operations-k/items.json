@@ -300,13 +300,18 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough?",
-       "form_prompt": "Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough? Yes No Tariq has ___ balloons.",
-       "form": "as on paper",
-       "kind": "number",
+       "form_prompt": "Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough? Type Yes or No: (a) ___ Tariq has (b) ___ balloons. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "50",
+       "answer": "Yes; 50",
        "accept": [
-        "50"
+        "Yes; 50",
+        "Yes;50",
+        "Yes, 50",
+        "yes; 50",
+        "yes;50",
+        "yes, 50"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. 10, 20, 30, 40, 50. Tariq has 50.",

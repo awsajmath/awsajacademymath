@@ -48,15 +48,6 @@
      "tested": true
     },
     {
-     "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-     "title": "Divide by a 2-digit number with an area model",
-     "week": "W00",
-     "codes": [
-      "5.NBT.B.6"
-     ],
-     "tested": true
-    },
-    {
      "id": "G5_Introduction_to_long_division",
      "title": "Introduction to long division",
      "week": "W00",
@@ -87,7 +78,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 34,
+    "warn": 28,
     "findings": [
      {
       "level": "WARN",
@@ -117,35 +108,23 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Introduction_to_long_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Introduction_to_long_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step pre 9",
-      "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Solve_problems_with_division as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step pre 10",
+      "where": "RUNG.multiplication-division-operations.G5 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Solve_problems_with_division as the lesson has it"
      },
@@ -177,47 +156,35 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G5 Step post 7",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step post 9",
-      "rule": "ccss",
-      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step post 9",
-      "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Solve_problems_with_division as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step post 10",
+      "where": "RUNG.multiplication-division-operations.G5 Step post 8",
       "rule": "ccss",
       "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step post 10",
+      "where": "RUNG.multiplication-division-operations.G5 Step post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Solve_problems_with_division as the lesson has it"
      },
@@ -249,47 +216,35 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Introduction_to_long_division as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Divide_by_a_2digit_number_with_an_area_model as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Introduction_to_long_division as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.G5 Step postb 7",
+      "rule": "ccss",
+      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.G5 Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Introduction_to_long_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step postb 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Introduction_to_long_division as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step postb 9",
-      "rule": "ccss",
-      "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step postb 9",
-      "rule": "numbers",
       "msg": "no number to change: You Do 4 of G5_Solve_problems_with_division as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step postb 10",
+      "where": "RUNG.multiplication-division-operations.G5 Step postb 8",
       "rule": "ccss",
       "msg": "4.NBT.B.6 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.G5 Step postb 10",
+      "where": "RUNG.multiplication-division-operations.G5 Step postb 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Solve_problems_with_division as the lesson has it"
      }
@@ -300,8 +255,8 @@
      "name": "Before",
      "paper": "rung-multiplication-division-operations-g5/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-g5/rung-pre-key.pdf",
-     "pages": 4,
-     "minutes": 12,
+     "pages": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G5-rung-pre-1",
@@ -405,13 +360,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6,237",
+       "answer": "6,300; 6,300; 6,237",
        "accept": [
-        "6,237",
-        "6237"
+        "6,300; 6,300; 6,237",
+        "6,300;6,300;6,237",
+        "6300; 6300; 6237"
        ],
-       "paper_answer": "6,237",
-       "answer_full": "6,300; 6,237",
+       "paper_answer": "63 × 100 = 6,300; 6,300 − 63 = 6,237",
+       "answer_full": "63 × 100 = 6,300; 6,300 − 63 = 6,237",
        "points": 1,
        "help": "Say: \"Find 63 × 99. Use 63 × 100, then adjust.\" Point to the picture. Read the answer line: \"63 × 100 = blank blank − 63 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 63 × 99. Use 63 × 100, then adjust.\" Point to the picture. Read the answer line: \"63 × 100 = blank blank − 63 = blank\". Do not read out numbers that are only in the picture.",
@@ -486,86 +442,6 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.6",
-       "prompt": "Find 1,656 ÷ 36. Use the area model.",
-       "form_prompt": "Find 1,656 ÷ 36. Use the area model. 1,656 ÷ 36 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "46",
-       "accept": [
-        "46"
-       ],
-       "paper_answer": "46",
-       "answer_full": "46 (40 + 6)",
-       "points": 1,
-       "help": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,656 ÷ 36 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-divide-by-a-2-digit-number-with-an-area-model"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Find 896 ÷ 28. Use the area model.",
-       "form_prompt": "Find 896 ÷ 28. Use the area model. 896 ÷ 28 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32",
-       "accept": [
-        "32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "32 (30 + 2)",
-       "points": 1,
-       "help": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "896 ÷ 28 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-divide-by-a-2-digit-number-with-an-area-model"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
        "prompt": "6,120 ÷ 17 = 360. Find the missing number. 6,480 ÷ ___ = 360.",
        "form_prompt": "6,120 ÷ 17 = 360. Find the missing number. 6,480 ÷ ___ = 360.",
        "form": "as on paper",
@@ -595,12 +471,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-introduction-to-long-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -624,7 +500,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-6.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -635,12 +511,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-introduction-to-long-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-9",
-       "n": 9,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-7",
+       "n": 7,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -671,7 +547,7 @@
        "answer_line": "a) 500 ÷ 200 = 2.5 b) 1,200 ÷ 300 = 4 c) 4,800 ÷ 60 = 8 d) 90 ÷ 5 = 18",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-9.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-7.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -682,13 +558,13 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-solve-problems-with-division",
        "multi": true
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-10",
-       "n": 10,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-8",
+       "n": 8,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -713,7 +589,7 @@
        "answer_line": "768 ÷ 24 = ___ ___ coaches are needed.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-10.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-8.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -724,12 +600,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-solve-problems-with-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-11",
-       "n": 11,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-9",
+       "n": 9,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -753,7 +629,7 @@
        "answer_line": "7.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-11.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-9.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -767,12 +643,12 @@
         "5.7": "7.7",
         "57": "77"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g5-multiply-by-10-100-and-1000"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-pre-12",
-       "n": 12,
+       "id": "RUNG_multiplication-division-operations_G5-rung-pre-10",
+       "n": 10,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -796,7 +672,7 @@
        "answer_line": "0.96 × 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-12.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-pre-10.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -810,7 +686,7 @@
         "0.86": "0.96",
         "86": "96"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g5-multiply-by-10-100-and-1000"
       }
      ]
@@ -819,8 +695,8 @@
      "name": "After · Form A",
      "paper": "rung-multiplication-division-operations-g5/rung-post.pdf",
      "key": "rung-multiplication-division-operations-g5/rung-post-key.pdf",
-     "pages": 5,
-     "minutes": 12,
+     "pages": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G5-rung-post-1",
@@ -919,13 +795,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "8,300; 8,300; 8,217",
        "accept": [
-        "8,217",
-        "8217"
+        "8,300; 8,300; 8,217",
+        "8,300;8,300;8,217",
+        "8300; 8300; 8217"
        ],
-       "paper_answer": "8,217",
-       "answer_full": "8,300; 8,217",
+       "paper_answer": "83 × 100 = 8,300; 8,300 − 83 = 8,217",
+       "answer_full": "83 × 100 = 8,300; 8,300 − 83 = 8,217",
        "points": 1,
        "help": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
@@ -1001,86 +878,6 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.6",
-       "prompt": "Find 1,656 ÷ 36. Use the area model.",
-       "form_prompt": "Find 1,656 ÷ 36. Use the area model. 1,656 ÷ 36 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "46",
-       "accept": [
-        "46"
-       ],
-       "paper_answer": "46",
-       "answer_full": "46 (40 + 6)",
-       "points": 1,
-       "help": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,656 ÷ 36 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-5.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-divide-by-a-2-digit-number-with-an-area-model"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Find 896 ÷ 28. Use the area model.",
-       "form_prompt": "Find 896 ÷ 28. Use the area model. 896 ÷ 28 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32",
-       "accept": [
-        "32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "32 (30 + 2)",
-       "points": 1,
-       "help": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "896 ÷ 28 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-6.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-divide-by-a-2-digit-number-with-an-area-model"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
        "prompt": "Divide 714 ÷ 42. Use long division.",
        "form_prompt": "Divide 714 ÷ 42. Use long division.",
        "form": "as on paper",
@@ -1099,7 +896,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-5.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -1110,12 +907,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-introduction-to-long-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-8",
-       "n": 8,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1139,7 +936,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-6.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -1150,12 +947,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-introduction-to-long-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-9",
-       "n": 9,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-7",
+       "n": 7,
        "ccss": [
         "4.NBT.B.6"
        ],
@@ -1180,7 +977,7 @@
        "answer_line": "800 ÷ 4 = ___ 68 ÷ 4 = ___ 868 ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-9.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-7.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1191,12 +988,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-solve-problems-with-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-10",
-       "n": 10,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-8",
+       "n": 8,
        "ccss": [
         "4.NBT.B.6"
        ],
@@ -1221,7 +1018,7 @@
        "answer_line": "600 ÷ 6 = ___ 36 ÷ 6 = ___ 636 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-10.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-8.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1232,12 +1029,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-solve-problems-with-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-11",
-       "n": 11,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-9",
+       "n": 9,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1261,7 +1058,7 @@
        "answer_line": "6.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-11.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-9.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1275,12 +1072,12 @@
         "5.7": "6.7",
         "57": "67"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g5-multiply-by-10-100-and-1000"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-post-12",
-       "n": 12,
+       "id": "RUNG_multiplication-division-operations_G5-rung-post-10",
+       "n": 10,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1304,7 +1101,7 @@
        "answer_line": "0.76 × 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-12.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-post-10.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1318,7 +1115,7 @@
         "0.86": "0.76",
         "86": "76"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g5-multiply-by-10-100-and-1000"
       }
      ]
@@ -1328,7 +1125,7 @@
      "paper": "rung-multiplication-division-operations-g5/rung-postb.pdf",
      "key": "rung-multiplication-division-operations-g5/rung-postb-key.pdf",
      "pages": 3,
-     "minutes": 12,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_G5-rung-postb-1",
@@ -1426,13 +1223,14 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7,227",
+       "answer": "7,300; 7,300; 7,227",
        "accept": [
-        "7,227",
-        "7227"
+        "7,300; 7,300; 7,227",
+        "7,300;7,300;7,227",
+        "7300; 7300; 7227"
        ],
-       "paper_answer": "7,227",
-       "answer_full": "7,300; 7,227",
+       "paper_answer": "73 × 100 = 7,300; 7,300 − 73 = 7,227",
+       "answer_full": "73 × 100 = 7,300; 7,300 − 73 = 7,227",
        "points": 1,
        "help": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 73 × 99. Use 73 × 100, then adjust.\" Point to the picture. Read the answer line: \"73 × 100 = blank blank − 73 = blank\". Do not read out numbers that are only in the picture.",
@@ -1506,86 +1304,6 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.B.6",
-       "prompt": "Find 1,656 ÷ 36. Use the area model.",
-       "form_prompt": "Find 1,656 ÷ 36. Use the area model. 1,656 ÷ 36 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "46",
-       "accept": [
-        "46"
-       ],
-       "paper_answer": "46",
-       "answer_full": "46 (40 + 6)",
-       "points": 1,
-       "help": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture. Read the answer line: \"1,656 ÷ 36 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1,656 ÷ 36 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-5.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-divide-by-a-2-digit-number-with-an-area-model"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Find 896 ÷ 28. Use the area model.",
-       "form_prompt": "Find 896 ÷ 28. Use the area model. 896 ÷ 28 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32",
-       "accept": [
-        "32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "32 (30 + 2)",
-       "points": 1,
-       "help": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture. Read the answer line: \"896 ÷ 28 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "896 ÷ 28 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-6.png",
-       "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "g5-divide-by-a-2-digit-number-with-an-area-model"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-7",
-       "n": 7,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
        "prompt": "Divide 442 ÷ 13. Multiples of 13: 13, 26, 39, 52, 65.",
        "form_prompt": "Divide 442 ÷ 13. Multiples of 13: 13, 26, 39, 52, 65.",
        "form": "as on paper",
@@ -1604,7 +1322,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-7.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-5.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -1615,12 +1333,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-introduction-to-long-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_multiplication-division-operations_G5-rung-postb-6",
+       "n": 6,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1644,7 +1362,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-8.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-6.png",
        "source_lesson": {
         "id": "G5_Introduction_to_long_division",
         "title": "Introduction to long division",
@@ -1655,12 +1373,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "g5-introduction-to-long-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-9",
-       "n": 9,
+       "id": "RUNG_multiplication-division-operations_G5-rung-postb-7",
+       "n": 7,
        "ccss": [
         "4.NBT.B.6"
        ],
@@ -1684,7 +1402,7 @@
        "answer_line": "___ ÷ 7 = ___ ___ ÷ 7 = ___ 952 ÷ 7 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-9.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-7.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1695,12 +1413,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-solve-problems-with-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-10",
-       "n": 10,
+       "id": "RUNG_multiplication-division-operations_G5-rung-postb-8",
+       "n": 8,
        "ccss": [
         "4.NBT.B.6"
        ],
@@ -1725,7 +1443,7 @@
        "answer_line": "480 ÷ 2 = ___ ___ ÷ 3 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-10.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-8.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_division",
         "title": "Solve problems with division",
@@ -1736,12 +1454,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g5-solve-problems-with-division"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-11",
-       "n": 11,
+       "id": "RUNG_multiplication-division-operations_G5-rung-postb-9",
+       "n": 9,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1765,7 +1483,7 @@
        "answer_line": "8.7 × 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-11.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-9.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1779,12 +1497,12 @@
         "5.7": "8.7",
         "57": "87"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g5-multiply-by-10-100-and-1000"
       },
       {
-       "id": "RUNG_multiplication-division-operations_G5-rung-postb-12",
-       "n": 12,
+       "id": "RUNG_multiplication-division-operations_G5-rung-postb-10",
+       "n": 10,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1808,7 +1526,7 @@
        "answer_line": "0.66 × 100 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-12.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-g5/img/RUNG_multiplication-division-operations_G5-rung-postb-10.png",
        "source_lesson": {
         "id": "G5_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
@@ -1822,7 +1540,7 @@
         "0.86": "0.66",
         "86": "66"
        },
-       "skill": 6,
+       "skill": 5,
        "step": "g5-multiply-by-10-100-and-1000"
       }
      ]
@@ -1861,16 +1579,6 @@
   },
   {
    "skill": 3,
-   "step": "g5-divide-by-a-2-digit-number-with-an-area-model",
-   "title": "Divide by a 2-digit number with an area model",
-   "ccss": "5.NBT.B.6",
-   "role": "key skill",
-   "lessons": [
-    "G5_Divide_by_a_2digit_number_with_an_area_model"
-   ]
-  },
-  {
-   "skill": 4,
    "step": "g5-introduction-to-long-division",
    "title": "Introduction to long division",
    "ccss": "5.NBT.B.6",
@@ -1880,7 +1588,7 @@
    ]
   },
   {
-   "skill": 5,
+   "skill": 4,
    "step": "g5-solve-problems-with-division",
    "title": "Solve problems with division",
    "ccss": "5.NBT.B.6, 4.OA.A.3",
@@ -1890,7 +1598,7 @@
    ]
   },
   {
-   "skill": 6,
+   "skill": 5,
    "step": "g5-multiply-by-10-100-and-1000",
    "title": "Multiply by 10, 100 and 1,000",
    "ccss": "5.NBT.A.2",
@@ -1900,6 +1608,12 @@
    ]
   }
  ],
- "not_used": [],
+ "not_used": [
+  {
+   "step": "g5-divide-by-a-2-digit-number-with-an-area-model",
+   "role": "key skill",
+   "why": "too few questions for three different forms"
+  }
+ ],
  "dropped": {}
 }

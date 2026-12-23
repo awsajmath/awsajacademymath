@@ -39,49 +39,25 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-multiples-of-3",
-       "id": "G3_Multiples_of_3",
-       "title": "Multiples of 3"
+       "slug": "g1-introduce-the-multiplication-symbol",
+       "id": "G1_Introduce_the_multiplication_symbol",
+       "title": "Introduce the multiplication symbol"
       },
       {
-       "slug": "g3-multiply-and-divide-by-6",
-       "id": "G3_Multiply_and_divide_by_6",
-       "title": "Multiply and divide by 6"
+       "slug": "g2-use-arrays",
+       "id": "G2_Use_arrays",
+       "title": "Use arrays"
       },
       {
-       "slug": "g3-6-times-table-and-division-facts",
-       "id": "G3_6_times_table_and_division_facts",
-       "title": "6 times-table and division facts"
+       "slug": "g2-multiples-of-2",
+       "id": "G2_Multiples_of_2",
+       "title": "Multiples of 2"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 2,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W01 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W01 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W01 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W01 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g3 W01 5",
@@ -96,7 +72,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 0
      },
      "items": [
       {
@@ -105,24 +81,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.OA.C.7"
+        "3.OA.A.1"
        ],
-       "prompt": "Find 15 × 3. Partition 15 into 10 and 5.",
-       "form_prompt": "Find 15 × 3. Partition 15 into 10 and 5. 15 × 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. There are (a) ___ equal groups of (b) ___ . (c) ___ × (d) ___ = 30 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "5; 6; 5; 6",
        "accept": [
-        "45"
+        "5; 6; 5; 6",
+        "5, 6, 5, 6"
        ],
-       "paper_answer": "10 × 3 = 30, 5 × 3 = 15",
-       "answer_full": "10 × 3 = 30, 5 × 3 = 15. 30 + 15 = 45.",
+       "paper_answer": "30",
+       "answer_full": "5 groups of 6 · 5 × 6 = 30",
        "points": 1,
-       "help": "Find 15 × 3. Partition 15 into 10 and 5. What is 15 times 3?",
-       "read_aloud": "Find 15 × 3. Partition 15 into 10 and 5. What is 15 times 3?",
+       "help": "Complete the sentences. What numbers are missing in the number sentence?",
+       "read_aloud": "Complete the sentences. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "15 × 3 = ___",
+       "answer_line": "There are ___ equal groups of ___ . ___ × ___ = 30",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -131,17 +108,21 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "slug": "g3-multiples-of-3",
+        "id": "G1_Introduce_the_multiplication_symbol",
+        "title": "Introduce the multiplication symbol",
+        "url": "/lessons/g1-introduce-the-multiplication-symbol/",
+        "slug": "g1-introduce-the-multiplication-symbol",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "split_mult"
+        "problem": "You Do 1",
+        "helper": "plates"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "4": "5",
+        "5": "6",
+        "20": "30"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -153,44 +134,519 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.OA.C.7"
+        "3.OA.A.1"
        ],
-       "prompt": "Circle all the multiples of 3.",
-       "form_prompt": "Choose all the multiples of 3.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "9",
-        "14",
-        "15",
-        "20",
-        "18"
-       ],
-       "answer": "9; 15; 18",
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. There are (a) ___ equal groups of (b) ___ . (c) ___ × (d) ___ = 12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4; 3; 4",
        "accept": [
-        "9",
-        "15",
-        "18"
+        "3; 4; 3; 4",
+        "3, 4, 3, 4"
        ],
-       "paper_answer": "9, 15 and 18",
-       "answer_full": "9, 15 and 18",
+       "paper_answer": "12",
+       "answer_full": "3 groups of 4 · 3 × 4 = 12",
        "points": 1,
-       "help": "Circle all the multiples of 3.",
-       "read_aloud": "Circle all the multiples of 3.",
+       "help": "Complete the sentences. What numbers are missing in the number sentence?",
+       "read_aloud": "Complete the sentences. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "9 14 15 20 18",
+       "answer_line": "There are ___ equal groups of ___ . ___ × ___ = 12",
        "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Introduce_the_multiplication_symbol",
+        "title": "Introduce the multiplication symbol",
+        "url": "/lessons/g1-introduce-the-multiplication-symbol/",
+        "slug": "g1-introduce-the-multiplication-symbol",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "plates"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "20": "12"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Draw an array to show 4 × 10. Write both facts.",
+       "form_prompt": "Draw an array to show 4 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 rows of 10. 4; 10; 4; 0 and 10; 4; 40",
+       "accept": [
+        "4 rows of 10. 4; 10; 4; 0 and 10; 4; 40",
+        "4 rows of 10. 4, 10, 4, 0 and 10, 4, 40"
+       ],
+       "paper_answer": "4 rows of 10",
+       "answer_full": "4 rows of 10. 4 × 10 = 40 and 10 × 4 = 40",
+       "points": 1,
+       "help": "Draw an array to show 4 × 10. Write both facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Draw an array to show 4 × 10. Write both facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "slug": "g2-use-arrays",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "WR"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "30": "40"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Draw an array to show 5 × 10. Write both facts.",
+       "form_prompt": "Draw an array to show 5 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5 rows of 10. 5; 10; 5; 0 and 10; 5; 50",
+       "accept": [
+        "5 rows of 10. 5; 10; 5; 0 and 10; 5; 50",
+        "5 rows of 10. 5, 10, 5, 0 and 10, 5, 50"
+       ],
+       "paper_answer": "5 rows of 10",
+       "answer_full": "5 rows of 10. 5 × 10 = 50 and 10 × 5 = 50",
+       "points": 1,
+       "help": "Draw an array to show 5 × 10. Write both facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Draw an array to show 5 × 10. Write both facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Use_arrays",
+        "title": "Use arrays",
+        "url": "/lessons/g2-use-arrays/",
+        "slug": "g2-use-arrays",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "WR"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "5",
+        "30": "50"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.3",
+        "2.OA.C.4"
+       ],
+       "prompt": "Count back in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count back in 2s. Fill in the missing numbers. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 10; 8; 4",
+       "accept": [
+        "14; 10; 8; 4",
+        "14, 10, 8, 4"
+       ],
+       "paper_answer": "14, 10, 8, 4",
+       "answer_full": "14, 10, 8, 4",
+       "points": 1,
+       "help": "Count back in 2s. Fill in the missing numbers.",
+       "read_aloud": "Count back in 2s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_2",
+        "title": "Multiples of 2",
+        "url": "/lessons/g2-multiples-of-2/",
+        "slug": "g2-multiples-of-2",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.3",
+        "2.OA.C.4"
+       ],
+       "prompt": "How many groups of 2?",
+       "form_prompt": "How many groups of 2? (a) ___ × 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 12",
+       "accept": [
+        "6; 12",
+        "6, 12"
+       ],
+       "paper_answer": "6 × 2 = 12",
+       "answer_full": "6 × 2 = 12",
+       "points": 1,
+       "help": "How many groups of 2? What numbers are missing in the number sentence?",
+       "read_aloud": "How many groups of 2? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ × 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_2",
+        "title": "Multiples of 2",
+        "url": "/lessons/g2-multiples-of-2/",
+        "slug": "g2-multiples-of-2",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w02.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w02-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w02.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-multiples-of-5-and-10",
+       "id": "G2_Multiples_of_5_and_10",
+       "title": "Multiples of 5 and 10"
+      },
+      {
+       "slug": "g2-multiples-of-10",
+       "id": "G2_Multiples_of_10",
+       "title": "Multiples of 10"
+      },
+      {
+       "slug": "g1-make-equal-groups-grouping",
+       "id": "G1_Make_equal_groups_grouping",
+       "title": "Make equal groups – grouping"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. ___ dirhams",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40"
+       ],
+       "paper_answer": "40 dirhams",
+       "answer_full": "40 dirhams",
+       "points": 1,
+       "help": "Count the money. How many dirhams?",
+       "read_aloud": "Count the money. How many dirhams?",
+       "model_boxes": false,
+       "answer_line": "___ dirhams",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "slug": "g2-multiples-of-5-and-10",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "coins"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. A multiple of 10 has a (a) ___ in the ones place. A multiple of 5 has a (b) ___ or a (c) ___ in the ones place. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0; 5; 0",
+       "accept": [
+        "0; 5; 0",
+        "0, 5, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "0 · 5 or 0",
+       "points": 1,
+       "help": "Complete.",
+       "read_aloud": "Complete.",
+       "model_boxes": false,
+       "answer_line": "A multiple of 10 has a ___ in the ones place. A multiple of 5 has a ___ or a ___ in the ones place.",
+       "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Multiples_of_3",
-        "title": "Multiples of 3",
-        "url": "/lessons/g3-multiples-of-3/",
-        "slug": "g3-multiples-of-3",
-        "week": "Week 1",
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "slug": "g2-multiples-of-5-and-10",
+        "week": "Week 2",
         "problem": "You Do 3",
         "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "prompt": "How much money?",
+       "form_prompt": "How much money? 6 × 10 = ___ dh",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "60",
+       "accept": [
+        "60"
+       ],
+       "paper_answer": "60 dh",
+       "answer_full": "60 dh",
+       "points": 1,
+       "help": "How much money?",
+       "read_aloud": "How much money?",
+       "model_boxes": false,
+       "answer_line": "6 × 10 = ___ dh",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_10",
+        "title": "Multiples of 10",
+        "url": "/lessons/g2-multiples-of-10/",
+        "slug": "g2-multiples-of-10",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "coins_svg"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "prompt": "Circle the multiples of 10.",
+       "form_prompt": "Circle the multiples of 10.",
+       "form": "rephrased",
+       "kind": "choice",
+       "choices": [
+        "50",
+        "65",
+        "700",
+        "120",
+        "243",
+        "510",
+        "91",
+        "302"
+       ],
+       "answer": "50; 700; 120; 510",
+       "accept": [
+        "50",
+        "700",
+        "120",
+        "510"
+       ],
+       "paper_answer": "50, 700, 120, 510. Example: I know 50 is a multiple of 10 because the ones digit is 0.",
+       "answer_full": "50, 700, 120, 510. Example: I know 50 is a multiple of 10 because the ones digit is 0.",
+       "points": 1,
+       "help": "Circle the multiples of 10.",
+       "read_aloud": "Circle the multiples of 10.",
+       "model_boxes": false,
+       "answer_line": "I know ___ is a multiple of 10 because ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_10",
+        "title": "Multiples of 10",
+        "url": "/lessons/g2-multiples-of-10/",
+        "slug": "g2-multiples-of-10",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -202,8 +658,1306 @@
        "multi": true
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w01-3",
+       "id": "quiz-path-multiplication-division-operations-g3-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "How many groups of 5 can you make from 30?",
+       "form_prompt": "How many groups of 5 can you make from 30? ___ groups",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6 (30 ÷ 5 = 6)",
+       "points": 1,
+       "help": "How many groups of 5 can you make from 30?",
+       "read_aloud": "How many groups of 5 can you make from 30?",
+       "model_boxes": false,
+       "answer_line": "___ groups",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Make_equal_groups_grouping",
+        "title": "Make equal groups – grouping",
+        "url": "/lessons/g1-make-equal-groups-grouping/",
+        "slug": "g1-make-equal-groups-grouping",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "5",
+        "20": "30",
+        "5": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "How many groups of 2 can you make from 10?",
+       "form_prompt": "How many groups of 2 can you make from 10? ___ groups",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (10 ÷ 2 = 5)",
+       "points": 1,
+       "help": "How many groups of 2 can you make from 10?",
+       "read_aloud": "How many groups of 2 can you make from 10?",
+       "model_boxes": false,
+       "answer_line": "___ groups",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Make_equal_groups_grouping",
+        "title": "Make equal groups – grouping",
+        "url": "/lessons/g1-make-equal-groups-grouping/",
+        "slug": "g1-make-equal-groups-grouping",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "2",
+        "20": "10"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w03.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w03-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w03.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-make-equal-groups-sharing",
+       "id": "G1_Make_equal_groups_sharing",
+       "title": "Make equal groups – sharing"
+      },
+      {
+       "slug": "g2-sharing-and-grouping",
+       "id": "G2_Sharing_and_grouping",
+       "title": "Sharing and grouping"
+      },
+      {
+       "slug": "g1-divide-by-5",
+       "id": "G1_Divide_by_5",
+       "title": "Divide by 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "Share 10 into 2 equal groups.",
+       "form_prompt": "Share 10 into 2 equal groups. 10 ÷ 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Share 10 into 2 equal groups. What is 10 divided by 2?",
+       "read_aloud": "Share 10 into 2 equal groups. What is 10 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "10 ÷ 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Make_equal_groups_sharing",
+        "title": "Make equal groups – sharing",
+        "url": "/lessons/g1-make-equal-groups-sharing/",
+        "slug": "g1-make-equal-groups-sharing",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "Circle all the pictures that show 12 shared equally into 3 groups.",
+       "form_prompt": "Circle all the pictures that show 12 shared equally into 3 groups.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "A; B",
+       "accept": [
+        "A",
+        "B"
+       ],
+       "paper_answer": "A and B",
+       "answer_full": "A and B",
+       "points": 1,
+       "help": "Circle all the pictures that show 12 shared equally into 3 groups. Is it A, B or C?",
+       "read_aloud": "Circle all the pictures that show 12 shared equally into 3 groups. Is it A, B or C?",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Make_equal_groups_sharing",
+        "title": "Make equal groups – sharing",
+        "url": "/lessons/g1-make-equal-groups-sharing/",
+        "slug": "g1-make-equal-groups-sharing",
+        "week": "Week 3",
+        "problem": "You Do 5",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w03-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "Circle groups of 5. How many groups?",
+       "form_prompt": "Circle groups of 5. How many groups? 30 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Circle groups of 5. How many groups? What is 30 divided by 5?",
+       "read_aloud": "Circle groups of 5. How many groups? What is 30 divided by 5?",
+       "model_boxes": false,
+       "answer_line": "30 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Sharing_and_grouping",
+        "title": "Sharing and grouping",
+        "url": "/lessons/g2-sharing-and-grouping/",
+        "slug": "g2-sharing-and-grouping",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "5",
+        "20": "30",
+        "5": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "Circle groups of 5. How many groups?",
+       "form_prompt": "Circle groups of 5. How many groups? ___ groups",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 groups",
+       "answer_full": "4 groups",
+       "points": 1,
+       "help": "Circle groups of 5. How many groups?",
+       "read_aloud": "Circle groups of 5. How many groups?",
+       "model_boxes": false,
+       "answer_line": "___ groups",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Sharing_and_grouping",
+        "title": "Sharing and grouping",
+        "url": "/lessons/g2-sharing-and-grouping/",
+        "slug": "g2-sharing-and-grouping",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "cubes"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "6": "5",
+        "30": "20",
+        "5": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "Make groups of 5. Find the groups.",
+       "form_prompt": "Make groups of 5. Find the groups. 10 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Make groups of 5. Find the groups. What is 10 divided by 5?",
+       "read_aloud": "Make groups of 5. Find the groups. What is 10 divided by 5?",
+       "model_boxes": false,
+       "answer_line": "10 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Divide_by_5",
+        "title": "Divide by 5",
+        "url": "/lessons/g1-divide-by-5/",
+        "slug": "g1-divide-by-5",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "G5"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "5 children share 50 riyals equally. Find how much each child gets.",
+       "form_prompt": "5 children share 50 riyals equally. Find how much each child gets. Each child gets ___ riyals.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10 riyals",
+       "answer_full": "10 riyals",
+       "points": 1,
+       "help": "5 children share 50 riyals equally. Find how much each child gets.",
+       "read_aloud": "5 children share 50 riyals equally. Find how much each child gets.",
+       "model_boxes": false,
+       "answer_line": "Each child gets ___ riyals.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Divide_by_5",
+        "title": "Divide by 5",
+        "url": "/lessons/g1-divide-by-5/",
+        "slug": "g1-divide-by-5",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w04.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w04-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w04-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-divide-by-10",
+       "id": "G1_Divide_by_10",
+       "title": "Divide by 10"
+      },
+      {
+       "slug": "g2-multiply-by-3",
+       "id": "G2_Multiply_by_3",
+       "title": "Multiply by 3"
+      },
+      {
+       "slug": "g2-the-3-times-table",
+       "id": "G2_The_3_times_table",
+       "title": "The 3 times table"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "80 crayons. 10 fit in a pack. How many packs?",
+       "form_prompt": "80 crayons. 10 fit in a pack. How many packs? 80 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 packs",
+       "answer_full": "8 packs",
+       "points": 1,
+       "help": "80 crayons. 10 fit in a pack. How many packs? What is 80 divided by 10?",
+       "read_aloud": "80 crayons. 10 fit in a pack. How many packs? What is 80 divided by 10?",
+       "model_boxes": false,
+       "answer_line": "80 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Divide_by_10",
+        "title": "Divide by 10",
+        "url": "/lessons/g1-divide-by-10/",
+        "slug": "g1-divide-by-10",
+        "week": "Week 4",
+        "problem": "You Do 1",
+        "helper": "tens_rows"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "60": "80",
+        "6": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "Share 60 counters between 10 boxes. Draw them.",
+       "form_prompt": "Share 60 counters between 10 boxes. Draw them. 60 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 in each box",
+       "answer_full": "6 in each box · 60 ÷ 10 = 6",
+       "points": 1,
+       "help": "Share 60 counters between 10 boxes. Draw them. What is 60 divided by 10?",
+       "read_aloud": "Share 60 counters between 10 boxes. Draw them. What is 60 divided by 10?",
+       "model_boxes": false,
+       "answer_line": "60 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Divide_by_10",
+        "title": "Divide by 10",
+        "url": "/lessons/g1-divide-by-10/",
+        "slug": "g1-divide-by-10",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "boxes10"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "40": "60",
+        "4": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.1",
+        "3.OA.C.7"
+       ],
+       "prompt": "There are 4 equal groups of 3. Write the addition and the multiplication.",
+       "form_prompt": "There are 4 equal groups of 3. Write the addition and the multiplication. 3 + 3 + 3 + 3 = (a) ___ (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "12; 4; 12",
+       "accept": [
+        "12; 4; 12",
+        "12, 4, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12",
+       "points": 1,
+       "help": "There are 4 equal groups of 3. Write the addition and the multiplication. What is 3 plus 3 plus 3 plus 3? What numbers are missing in the number sentence?",
+       "read_aloud": "There are 4 equal groups of 3. Write the addition and the multiplication. What is 3 plus 3 plus 3 plus 3? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "3 + 3 + 3 + 3 = ___ ___ × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "slug": "g2-multiply-by-3",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.1",
+        "3.OA.C.7"
+       ],
+       "prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
+       "form_prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3. 6 × 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "9, 12, 15, 18",
+       "answer_full": "9, 12, 15, 18 · 6 × 3 = 18",
+       "points": 1,
+       "help": "Count in 3s. Write the missing numbers. Then complete 6 × 3. What is 6 times 3?",
+       "read_aloud": "Count in 3s. Write the missing numbers. Then complete 6 × 3. What is 6 times 3?",
+       "model_boxes": false,
+       "answer_line": "6 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "slug": "g2-multiply-by-3",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": "jumps"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
+       "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 3; 18; 18; 3; 6",
+       "accept": [
+        "6; 3; 18; 18; 3; 6",
+        "3; 6; 18; 18; 3; 6",
+        "6; 3; 18; 18; 6; 3",
+        "3; 6; 18; 18; 6; 3",
+        "6, 3, 18, 18, 3, 6",
+        "3, 6, 18, 18, 3, 6",
+        "6, 3, 18, 18, 6, 3",
+        "3, 6, 18, 18, 6, 3"
+       ],
+       "paper_answer": "6 × 3 = 18",
+       "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
+       "points": 1,
+       "help": "An array has 6 groups of 3. Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "An array has 6 groups of 3. Write one × fact and one ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_The_3_times_table",
+        "title": "The 3 times table",
+        "url": "/lessons/g2-the-3-times-table/",
+        "slug": "g2-the-3-times-table",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": "label"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Use 12 × 3 = 36 to find 14 × 3.",
+       "form_prompt": "Use 12 × 3 = 36 to find 14 × 3. 14 × 3 = 36 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 42",
+       "accept": [
+        "6; 42",
+        "6, 42"
+       ],
+       "paper_answer": "36 + 6 = 42",
+       "answer_full": "36 + 6 = 42",
+       "points": 1,
+       "help": "Use 12 × 3 = 36 to find 14 × 3. What numbers are missing in the number sentence?",
+       "read_aloud": "Use 12 × 3 = 36 to find 14 × 3. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "14 × 3 = 36 + ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_The_3_times_table",
+        "title": "The 3 times table",
+        "url": "/lessons/g2-the-3-times-table/",
+        "slug": "g2-the-3-times-table",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": "label"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w05.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w05-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w05-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-multiply-by-4",
+       "id": "G2_Multiply_by_4",
+       "title": "Multiply by 4"
+      },
+      {
+       "slug": "g2-the-4-times-table",
+       "id": "G2_The_4_times_table",
+       "title": "The 4 times-table"
+      },
+      {
+       "slug": "g2-reasoning-about-multiplication",
+       "id": "G2_Reasoning_about_multiplication",
+       "title": "Reasoning about multiplication"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W05 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W05 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W05 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W05 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.1",
+        "3.OA.C.7"
+       ],
+       "prompt": "An array has 4 rows of 5. Write two × facts.",
+       "form_prompt": "An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 5; 2; 0, 5; 4; 20",
+       "accept": [
+        "4; 5; 2; 0, 5; 4; 20",
+        "4, 5, 2, 0, 5, 4, 20"
+       ],
+       "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
+       "answer_full": "4 × 5 = 20, 5 × 4 = 20",
+       "points": 1,
+       "help": "An array has 4 rows of 5. Write two × facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "An array has 4 rows of 5. Write two × facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_4",
+        "title": "Multiply by 4",
+        "url": "/lessons/g2-multiply-by-4/",
+        "slug": "g2-multiply-by-4",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": "array"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.1",
+        "3.OA.C.7"
+       ],
+       "prompt": "Double it twice to find 6 × 4.",
+       "form_prompt": "Double it twice to find 6 × 4. 6 × 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "6 → 12 → 24",
+       "answer_full": "6 → 12 → 24. 6 × 4 = 24",
+       "points": 1,
+       "help": "Double it twice to find 6 × 4. What is 6 times 4?",
+       "read_aloud": "Double it twice to find 6 × 4. What is 6 times 4?",
+       "model_boxes": false,
+       "answer_line": "6 × 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_4",
+        "title": "Multiply by 4",
+        "url": "/lessons/g2-multiply-by-4/",
+        "slug": "g2-multiply-by-4",
+        "week": "Week 5",
+        "problem": "Exit ticket 2",
+        "helper": "dd"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact.",
+       "form_prompt": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 7; 28; 28; 4; 7",
+       "accept": [
+        "4; 7; 28; 28; 4; 7",
+        "7; 4; 28; 28; 4; 7",
+        "4; 7; 28; 28; 7; 4",
+        "7; 4; 28; 28; 7; 4",
+        "4, 7, 28, 28, 4, 7",
+        "7, 4, 28, 28, 4, 7",
+        "4, 7, 28, 28, 7, 4",
+        "7, 4, 28, 28, 7, 4"
+       ],
+       "paper_answer": "4 × 7 = 28",
+       "answer_full": "4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)",
+       "points": 1,
+       "help": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_The_4_times_table",
+        "title": "The 4 times-table",
+        "url": "/lessons/g2-the-4-times-table/",
+        "slug": "g2-the-4-times-table",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": "array"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Count in 4s. Fill in the missing numbers.",
+       "form_prompt": "Count in 4s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "12; 20; 28",
+       "accept": [
+        "12; 20; 28",
+        "12, 20, 28"
+       ],
+       "paper_answer": "12, 20, 28",
+       "answer_full": "12, 20, 28",
+       "points": 1,
+       "help": "Count in 4s. Fill in the missing numbers.",
+       "read_aloud": "Count in 4s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_The_4_times_table",
+        "title": "The 4 times-table",
+        "url": "/lessons/g2-the-4-times-table/",
+        "slug": "g2-the-4-times-table",
+        "week": "Week 5",
+        "problem": "You Do 2",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w05-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate.",
+       "form_prompt": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "bowl",
+        "plate"
+       ],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 · 5 · a plate (5 > 2)",
+       "points": 1,
+       "help": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate. Is it bowl or plate?",
+       "read_aloud": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate. Is it bowl or plate?",
+       "model_boxes": false,
+       "answer_line": "10 ÷ 5 = ___ 10 ÷ 2 = ___ bowl plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "slug": "g2-reasoning-about-multiplication",
+        "week": "Week 5",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "2",
+        "4": "5",
+        "12": "10"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w05-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "bowl",
+        "plate"
+       ],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 · 5 · a plate (5 > 4)",
+       "points": 1,
+       "help": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate. Is it bowl or plate?",
+       "read_aloud": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate. Is it bowl or plate?",
+       "model_boxes": false,
+       "answer_line": "20 ÷ 5 = ___ 20 ÷ 4 = ___ bowl plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w05.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "slug": "g2-reasoning-about-multiplication",
+        "week": "Week 5",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w06": {
+     "name": "Week 6 quiz",
+     "week": 6,
+     "unit_week": 6,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w06.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w06-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w06.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w06-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-multiply-and-divide-by-6",
+       "id": "G3_Multiply_and_divide_by_6",
+       "title": "Multiply and divide by 6"
+      },
+      {
+       "slug": "g3-6-times-table-and-division-facts",
+       "id": "G3_6_times_table_and_division_facts",
+       "title": "6 times-table and division facts"
+      },
+      {
+       "slug": "g3-multiply-and-divide-by-9",
+       "id": "G3_Multiply_and_divide_by_9",
+       "title": "Multiply and divide by 9"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W06 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W06 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 5
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w06-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -242,7 +1996,7 @@
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
         "slug": "g3-multiply-and-divide-by-6",
-        "week": "Week 1",
+        "week": "Week 6",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -255,8 +2009,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w01-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-g3-w06-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -288,7 +2042,7 @@
         "title": "Multiply and divide by 6",
         "url": "/lessons/g3-multiply-and-divide-by-6/",
         "slug": "g3-multiply-and-divide-by-6",
-        "week": "Week 1",
+        "week": "Week 6",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -301,8 +2055,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w01-5",
-       "n": 5,
+       "id": "quiz-path-multiplication-division-operations-g3-w06-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -334,7 +2088,7 @@
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
         "slug": "g3-6-times-table-and-division-facts",
-        "week": "Week 1",
+        "week": "Week 6",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -347,8 +2101,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w01-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-g3-w06-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -381,7 +2135,7 @@
         "title": "6 times-table and division facts",
         "url": "/lessons/g3-6-times-table-and-division-facts/",
         "slug": "g3-6-times-table-and-division-facts",
-        "week": "Week 1",
+        "week": "Week 6",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -392,89 +2146,10 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "unit_week": 2,
-     "block": null,
-     "subtitle": "Multiplication and division pathway · review day",
-     "paper": "quiz-path-multiplication-division-operations-g3/w02.pdf",
-     "key": "quiz-path-multiplication-division-operations-g3/w02-key.pdf",
-     "html": "quiz-path-multiplication-division-operations-g3/w02.html",
-     "key_html": "quiz-path-multiplication-division-operations-g3/w02-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g3-multiply-and-divide-by-9",
-       "id": "G3_Multiply_and_divide_by_9",
-       "title": "Multiply and divide by 9"
       },
       {
-       "slug": "g3-9-times-table-and-division-facts",
-       "id": "G3_9_times_table_and_division_facts",
-       "title": "9 times-table and division facts"
-      },
-      {
-       "slug": "g3-multiply-and-divide-by-7",
-       "id": "G3_Multiply_and_divide_by_7",
-       "title": "Multiply and divide by 7"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W02 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W02 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W02 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W02 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W02 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W02 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 6
-     },
-     "items": [
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w02-1",
-       "n": 1,
+       "id": "quiz-path-multiplication-division-operations-g3-w06-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -501,15 +2176,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w02.html",
-        "cell": "youdo-0"
+        "html": "quiz-path-multiplication-division-operations-g3/w06.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_9",
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
         "slug": "g3-multiply-and-divide-by-9",
-        "week": "Week 2",
+        "week": "Week 6",
         "problem": "You Do 1",
         "helper": "frames"
        },
@@ -522,8 +2197,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w02-2",
-       "n": 2,
+       "id": "quiz-path-multiplication-division-operations-g3-w06-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -555,7 +2230,7 @@
         "title": "Multiply and divide by 9",
         "url": "/lessons/g3-multiply-and-divide-by-9/",
         "slug": "g3-multiply-and-divide-by-9",
-        "week": "Week 2",
+        "week": "Week 6",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -566,10 +2241,89 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w07": {
+     "name": "Week 7 quiz",
+     "week": 7,
+     "unit_week": 7,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w07.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w07-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w07.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w07-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-9-times-table-and-division-facts",
+       "id": "G3_9_times_table_and_division_facts",
+       "title": "9 times-table and division facts"
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w02-3",
-       "n": 3,
+       "slug": "g2-multiply-by-8",
+       "id": "G2_Multiply_by_8",
+       "title": "Multiply by 8"
+      },
+      {
+       "slug": "g2-the-8-times-table",
+       "id": "G2_The_8_times_table",
+       "title": "The 8 times-table"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W07 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W07 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w07-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -601,7 +2355,7 @@
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "slug": "g3-9-times-table-and-division-facts",
-        "week": "Week 2",
+        "week": "Week 7",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -614,8 +2368,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w02-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-g3-w07-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -647,7 +2401,7 @@
         "title": "9 times-table and division facts",
         "url": "/lessons/g3-9-times-table-and-division-facts/",
         "slug": "g3-9-times-table-and-division-facts",
-        "week": "Week 2",
+        "week": "Week 7",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -660,8 +2414,270 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w02-5",
+       "id": "quiz-path-multiplication-division-operations-g3-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.1",
+        "3.OA.C.7"
+       ],
+       "prompt": "How many counters?",
+       "form_prompt": "How many counters? 2 × 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "How many counters? What is 2 times 8?",
+       "read_aloud": "How many counters? What is 2 times 8?",
+       "model_boxes": false,
+       "answer_line": "2 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w07.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiply_by_8",
+        "title": "Multiply by 8",
+        "url": "/lessons/g2-multiply-by-8/",
+        "slug": "g2-multiply-by-8",
+        "week": "Week 7",
+        "problem": "You Do 1",
+        "helper": "G8"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w07-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.1",
+        "3.OA.C.7"
+       ],
+       "prompt": "7 bags. 8 dates in each bag. How many dates?",
+       "form_prompt": "7 bags. 8 dates in each bag. How many dates? (a) ___ dates 7 × 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "56; 56",
+       "accept": [
+        "56; 56",
+        "56, 56"
+       ],
+       "paper_answer": "56 dates; 7 × 8 = 56",
+       "answer_full": "56 dates; 7 × 8 = 56",
+       "points": 1,
+       "help": "7 bags. 8 dates in each bag. How many dates? What is 7 times 8?",
+       "read_aloud": "7 bags. 8 dates in each bag. How many dates? What is 7 times 8?",
+       "model_boxes": false,
+       "answer_line": "___ dates 7 × 8 = ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Multiply_by_8",
+        "title": "Multiply by 8",
+        "url": "/lessons/g2-multiply-by-8/",
+        "slug": "g2-multiply-by-8",
+        "week": "Week 7",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w07-5",
        "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7",
+        "3.OA.A.3"
+       ],
+       "prompt": "Count back in 8s. Complete the track.",
+       "form_prompt": "Count back in 8s. Complete the track. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "72; 64; 56; 48",
+       "accept": [
+        "72; 64; 56; 48",
+        "72, 64, 56, 48"
+       ],
+       "paper_answer": "72, 64, 56, 48",
+       "answer_full": "72, 64, 56, 48",
+       "points": 1,
+       "help": "Count back in 8s. Complete the track.",
+       "read_aloud": "Count back in 8s. Complete the track.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w07.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_The_8_times_table",
+        "title": "The 8 times-table",
+        "url": "/lessons/g2-the-8-times-table/",
+        "slug": "g2-the-8-times-table",
+        "week": "Week 7",
+        "problem": "You Do 1",
+        "helper": "ctrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w07-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7",
+        "3.OA.A.3"
+       ],
+       "prompt": "How many?",
+       "form_prompt": "How many? 4 × 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "32",
+       "accept": [
+        "32"
+       ],
+       "paper_answer": "32",
+       "answer_full": "32",
+       "points": 1,
+       "help": "How many? What is 4 times 8?",
+       "read_aloud": "How many? What is 4 times 8?",
+       "model_boxes": false,
+       "answer_line": "4 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w07.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_The_8_times_table",
+        "title": "The 8 times-table",
+        "url": "/lessons/g2-the-8-times-table/",
+        "slug": "g2-the-8-times-table",
+        "week": "Week 7",
+        "problem": "You Do 3",
+        "helper": "ring_groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w08": {
+     "name": "Week 8 quiz",
+     "week": 8,
+     "unit_week": 8,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w08.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w08-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w08.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w08-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-multiply-and-divide-by-7",
+       "id": "G3_Multiply_and_divide_by_7",
+       "title": "Multiply and divide by 7"
+      },
+      {
+       "slug": "g3-7-times-table-and-division-facts",
+       "id": "G3_7_times_table_and_division_facts",
+       "title": "7 times-table and division facts"
+      },
+      {
+       "slug": "g3-multiply-by-1-and-0",
+       "id": "G3_Multiply_by_1_and_0",
+       "title": "Multiply by 1 and 0"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W08 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W08 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W08 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 5
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w08-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -694,7 +2710,7 @@
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
         "slug": "g3-multiply-and-divide-by-7",
-        "week": "Week 2",
+        "week": "Week 8",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -707,8 +2723,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w02-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-g3-w08-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -736,15 +2752,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w02.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-multiplication-division-operations-g3/w08.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G3_Multiply_and_divide_by_7",
         "title": "Multiply and divide by 7",
         "url": "/lessons/g3-multiply-and-divide-by-7/",
         "slug": "g3-multiply-and-divide-by-7",
-        "week": "Week 2",
+        "week": "Week 8",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -755,184 +2771,9 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "unit_week": 3,
-     "block": null,
-     "subtitle": "Multiplication and division pathway · review day",
-     "paper": "quiz-path-multiplication-division-operations-g3/w03.pdf",
-     "key": "quiz-path-multiplication-division-operations-g3/w03-key.pdf",
-     "html": "quiz-path-multiplication-division-operations-g3/w03.html",
-     "key_html": "quiz-path-multiplication-division-operations-g3/w03-key.html",
-     "pages": 3,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g3-7-times-table-and-division-facts",
-       "id": "G3_7_times_table_and_division_facts",
-       "title": "7 times-table and division facts"
       },
       {
-       "slug": "g3-11-times-table-and-division-facts",
-       "id": "G3_11_times_table_and_division_facts",
-       "title": "11 times-table and division facts"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W03 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 6
-     },
-     "items": [
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w03-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "True; False",
-       "answer_full": "True; False (8); True",
-       "points": 1,
-       "help": "Circle True or False.",
-       "read_aloud": "Circle True or False.",
-       "model_boxes": false,
-       "answer_line": "7 × 7 = 49 True False 56 ÷ 7 = 7 True False 8 × 7 = 7 × 8 True False",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_7_times_table_and_division_facts",
-        "title": "7 times-table and division facts",
-        "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "slug": "g3-7-times-table-and-division-facts",
-        "week": "Week 3",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w03-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "180",
-       "accept": [
-        "180"
-       ],
-       "paper_answer": "180 pages",
-       "answer_full": "180 pages",
-       "points": 1,
-       "help": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "read_aloud": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
-       "model_boxes": false,
-       "answer_line": "___ pages",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "slug": "g3-multiply-by-10",
-        "week": "Week 4",
-        "problem": "You Do 3",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {
-        "7": "6",
-        "40": "30",
-        "280": "180"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w03-3",
+       "id": "quiz-path-multiplication-division-operations-g3-w08-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -940,82 +2781,33 @@
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Fill in each blank.",
+       "form_prompt": "Fill in each blank. 7 × (a) ___ = 77 24 ÷ (b) ___ = 8 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "11; 3",
        "accept": [
-        "1"
+        "11; 3",
+        "11, 3"
        ],
-       "paper_answer": "35; 5; 5; 5",
-       "answer_full": "35; 5; 5; 5",
+       "paper_answer": "11; 3",
+       "answer_full": "11; 3",
        "points": 1,
-       "help": "Write the fact family. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "Write the fact family. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "help": "Fill in each blank. What number is missing in 7 times box equals 77? What number is missing in 24 divided by box equals 8?",
+       "read_aloud": "Fill in each blank. What number is missing in 7 times box equals 77? What number is missing in 24 divided by box equals 8?",
        "model_boxes": false,
-       "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
+       "answer_line": "7 × ___ = 77 24 ÷ ___ = 8",
        "scoring": "teacher",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w03.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_7_times_table_and_division_facts",
         "title": "7 times-table and division facts",
         "url": "/lessons/g3-7-times-table-and-division-facts/",
         "slug": "g3-7-times-table-and-division-facts",
-        "week": "Week 3",
-        "problem": "You Do 2",
-        "helper": "num_cards"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w03-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide by 11.",
-       "form_prompt": "Divide by 11. 55 ÷ 11 = (a) ___ 44 ÷ 11 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 4",
-       "accept": [
-        "5; 4",
-        "5, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "5; 4",
-       "points": 1,
-       "help": "Divide by 11. What numbers are missing in the number sentence?",
-       "read_aloud": "Divide by 11. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "55 ÷ 11 = ___ 44 ÷ 11 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "Week 3",
+        "week": "Week 8",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1028,41 +2820,41 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w03-5",
-       "n": 5,
+       "id": "quiz-path-multiplication-division-operations-g3-w08-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
         "3.OA.B.6",
         "3.OA.C.7"
        ],
-       "prompt": "Use 10 and 1.",
-       "form_prompt": "Use 10 and 1. 10 × 3 = (a) ___ 1 × 3 = (b) ___ 11 × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 3 × 7 = (a) ___ 9 × 7 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "30; 3; 33",
+       "answer": "21; 63",
        "accept": [
-        "30; 3; 33",
-        "30, 3, 33"
+        "21; 63",
+        "21, 63"
        ],
-       "paper_answer": "33",
-       "answer_full": "30; 3; 33",
+       "paper_answer": "63",
+       "answer_full": "21; 63",
        "points": 1,
-       "help": "Use 10 and 1. What numbers are missing in the number sentence?",
-       "read_aloud": "Use 10 and 1. What numbers are missing in the number sentence?",
+       "help": "Find the answers. What is 3 times 7? What is 9 times 7?",
+       "read_aloud": "Find the answers. What is 3 times 7? What is 9 times 7?",
        "model_boxes": false,
-       "answer_line": "10 × 3 = ___ 1 × 3 = ___ 11 × 3 = ___",
+       "answer_line": "3 × 7 = ___ 9 × 7 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "Week 3",
+        "id": "G3_7_times_table_and_division_facts",
+        "title": "7 times-table and division facts",
+        "url": "/lessons/g3-7-times-table-and-division-facts/",
+        "slug": "g3-7-times-table-and-division-facts",
+        "week": "Week 8",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1075,47 +2867,100 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w03-6",
+       "id": "quiz-path-multiplication-division-operations-g3-w08-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "Write a multiplication for the strawberries.",
+       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 1; 3",
+       "accept": [
+        "3; 1; 3",
+        "1; 3; 3",
+        "3, 1, 3",
+        "1, 3, 3"
+       ],
+       "paper_answer": "3 × 1 = 3",
+       "answer_full": "3 × 1 = 3",
+       "points": 1,
+       "help": "Write a multiplication for the strawberries. What numbers are missing in the number sentence?",
+       "read_aloud": "Write a multiplication for the strawberries. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w08.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_by_1_and_0",
+        "title": "Multiply by 1 and 0",
+        "url": "/lessons/g3-multiply-by-1-and-0/",
+        "slug": "g3-multiply-by-1-and-0",
+        "week": "Week 8",
+        "problem": "You Do 1",
+        "helper": "plates"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w08-6",
        "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
+        "3.OA.B.5"
        ],
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 6 × 11 = (a) ___ 2 × 11 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "66; 22",
+       "answer": "1",
        "accept": [
-        "66; 22",
-        "66, 22"
+        "1"
        ],
-       "paper_answer": "22",
-       "answer_full": "66; 22",
+       "paper_answer": "31 and 0",
+       "answer_full": "31 and 0",
        "points": 1,
-       "help": "Find the answers. What is 6 times 11? What is 2 times 11?",
-       "read_aloud": "Find the answers. What is 6 times 11? What is 2 times 11?",
+       "help": "Complete. What numbers are missing in the number sentence?",
+       "read_aloud": "Complete. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "6 × 11 = ___ 2 × 11 = ___",
+       "answer_line": "31 × 1 = ___ 31 × 0 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_11_times_table_and_division_facts",
-        "title": "11 times-table and division facts",
-        "url": "/lessons/g3-11-times-table-and-division-facts/",
-        "slug": "g3-11-times-table-and-division-facts",
-        "week": "Week 3",
-        "problem": "You Do 2",
+        "id": "G3_Multiply_by_1_and_0",
+        "title": "Multiply by 1 and 0",
+        "url": "/lessons/g3-multiply-by-1-and-0/",
+        "slug": "g3-multiply-by-1-and-0",
+        "week": "Week 8",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "11": "31"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1123,111 +2968,162 @@
       }
      ]
     },
-    "w04": {
-     "name": "Week 4 quiz",
-     "week": 4,
-     "unit_week": 4,
+    "w09": {
+     "name": "Week 9 quiz",
+     "week": 9,
+     "unit_week": 9,
      "block": null,
      "subtitle": "Multiplication and division pathway · review day",
-     "paper": "quiz-path-multiplication-division-operations-g3/w04.pdf",
-     "key": "quiz-path-multiplication-division-operations-g3/w04-key.pdf",
-     "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-     "key_html": "quiz-path-multiplication-division-operations-g3/w04-key.html",
-     "pages": 3,
-     "minutes": 12,
-     "merged_weeks": [
-      5
-     ],
+     "paper": "quiz-path-multiplication-division-operations-g3/w09.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w09-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w09.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w09-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g3-divide-a-number-by-1-and-itself",
+       "id": "G3_Divide_a_number_by_1_and_itself",
+       "title": "Divide a number by 1 and itself"
+      },
       {
        "slug": "g3-one-step-multiplication-and-division-word-problems",
        "id": "G3_One_step_multiplication_and_division_word_problems",
        "title": "One-step multiplication and division word problems"
       },
       {
-       "slug": "g3-factor-pairs",
-       "id": "G3_Factor_pairs",
-       "title": "Factor pairs"
-      },
-      {
-       "slug": "g3-multiply-by-10",
-       "id": "G3_Multiply_by_10",
-       "title": "Multiply by 10"
-      },
-      {
-       "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
-       "id": "G3_Divide_2digit_by_1digit_1",
-       "title": "Divide a 2-digit number by a 1-digit number (1)"
+       "slug": "g3-multiply-three-numbers",
+       "id": "G3_Multiply_three_numbers",
+       "title": "Multiply three numbers"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 3",
+        "where": "quiz-path-multiplication-division-operations-g3 W09 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g3 W04 8",
+        "where": "quiz-path-multiplication-division-operations-g3 W09 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 0
      },
      "items": [
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-1",
+       "id": "quiz-path-multiplication-division-operations-g3-w09-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.B.6"
+       ],
+       "prompt": "3 cookies. Put 1 cookie on each plate. How many plates?",
+       "form_prompt": "3 cookies. Put 1 cookie on each plate. How many plates? 3 ÷ 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 plates",
+       "answer_full": "3 plates (3 ÷ 1 = 3)",
+       "points": 1,
+       "help": "3 cookies. Put 1 cookie on each plate. How many plates? What is 3 divided by 1?",
+       "read_aloud": "3 cookies. Put 1 cookie on each plate. How many plates? What is 3 divided by 1?",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w09.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Divide_a_number_by_1_and_itself",
+        "title": "Divide a number by 1 and itself",
+        "url": "/lessons/g3-divide-a-number-by-1-and-itself/",
+        "slug": "g3-divide-a-number-by-1-and-itself",
+        "week": "Week 9",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.B.6"
+       ],
+       "prompt": "Find the missing numbers.",
+       "form_prompt": "Find the missing numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "45",
+       "answer_full": "48 · 45",
+       "points": 1,
+       "help": "Find the missing numbers. What number is missing in box divided by 1 equals 48? What number is missing in 45 divided by box equals 1?",
+       "read_aloud": "Find the missing numbers. What number is missing in box divided by 1 equals 48? What number is missing in 45 divided by box equals 1?",
+       "model_boxes": false,
+       "answer_line": "___ ÷ 1 = 48 45 ÷ ___ = 1",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Divide_a_number_by_1_and_itself",
+        "title": "Divide a number by 1 and itself",
+        "url": "/lessons/g3-divide-a-number-by-1-and-itself/",
+        "slug": "g3-divide-a-number-by-1-and-itself",
+        "week": "Week 9",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "15": "45",
+        "18": "48"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w09-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1260,20 +3156,20 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-        "cell": "youdo-0"
+        "html": "quiz-path-multiplication-division-operations-g3/w09.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
         "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
         "slug": "g3-one-step-multiplication-and-division-word-problems",
-        "week": "Week 4",
+        "week": "Week 9",
         "problem": "You Do 4",
         "helper": "side"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "3",
         "6": "4",
@@ -1285,8 +3181,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-2",
-       "n": 2,
+       "id": "quiz-path-multiplication-division-operations-g3-w09-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1319,20 +3215,20 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-        "cell": "youdo-1"
+        "html": "quiz-path-multiplication-division-operations-g3/w09.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
         "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
         "slug": "g3-one-step-multiplication-and-division-word-problems",
-        "week": "Week 4",
+        "week": "Week 9",
         "problem": "You Do 4",
         "helper": "side"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "6",
         "6": "7",
@@ -1344,8 +3240,213 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-3",
-       "n": 3,
+       "id": "quiz-path-multiplication-division-operations-g3-w09-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "Write the multiplications for the arrays.",
+       "form_prompt": "Write the multiplications for the arrays. 2 × 5 = (a) ___ (b) ___ × 2 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 10; 20",
+       "accept": [
+        "10; 10; 20",
+        "10, 10, 20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "2 × 5 = 10. 10 × 2 = 20.",
+       "points": 1,
+       "help": "Write the multiplications for the arrays. What is 2 times 5? What numbers are missing in the number sentence?",
+       "read_aloud": "Write the multiplications for the arrays. What is 2 times 5? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "2 × 5 = ___ ___ × 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w09.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "slug": "g3-multiply-three-numbers",
+        "week": "Week 9",
+        "problem": "You Do 1",
+        "helper": "arr_groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w09-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "True or false? 7 × 8 = 7 × 4 × 2",
+       "form_prompt": "True or false? 7 × 8 = 7 × 4 × 2",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 4 × 2 = 8.",
+       "points": 1,
+       "help": "True or false? 7 × 8 = 7 × 4 × 2 Is it False or True?",
+       "read_aloud": "True or false? 7 × 8 = 7 × 4 × 2 Is it False or True?",
+       "model_boxes": false,
+       "answer_line": "False True 4 × 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w09.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_three_numbers",
+        "title": "Multiply three numbers",
+        "url": "/lessons/g3-multiply-three-numbers/",
+        "slug": "g3-multiply-three-numbers",
+        "week": "Week 9",
+        "problem": "You Do 5",
+        "helper": "eq"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w10": {
+     "name": "Week 10 quiz",
+     "week": 10,
+     "unit_week": 10,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g3/w10.pdf",
+     "key": "quiz-path-multiplication-division-operations-g3/w10-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g3/w10.html",
+     "key_html": "quiz-path-multiplication-division-operations-g3/w10-key.html",
+     "pages": 3,
+     "minutes": 12,
+     "merged_weeks": [
+      11
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-factor-pairs",
+       "id": "G3_Factor_pairs",
+       "title": "Factor pairs"
+      },
+      {
+       "slug": "g3-multiply-by-10",
+       "id": "G3_Multiply_by_10",
+       "title": "Multiply by 10"
+      },
+      {
+       "slug": "g2-link-multiplication-and-division",
+       "id": "G2_Link_multiplication_and_division",
+       "title": "Link multiplication and division"
+      },
+      {
+       "slug": "g3-related-facts-multiplication-and-division",
+       "id": "G3_Related_facts_multiplication_and_division",
+       "title": "Related facts - multiplication and division"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 9,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10",
+        "rule": "count",
+        "msg": "8 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g3 W10 8",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 7
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w10-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1374,15 +3475,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-multiplication-division-operations-g3/w10.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "slug": "g3-factor-pairs",
-        "week": "Week 4",
+        "week": "Week 10",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1395,8 +3496,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-g3-w10-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1427,7 +3528,7 @@
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "slug": "g3-factor-pairs",
-        "week": "Week 4",
+        "week": "Week 10",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1440,8 +3541,59 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-5",
-       "n": 5,
+       "id": "quiz-path-multiplication-division-operations-g3-w10-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "prompt": "Use the place value chart. Work out 41 × 10.",
+       "form_prompt": "Use the place value chart. Work out 41 × 10. 41 × 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "410",
+       "accept": [
+        "410"
+       ],
+       "paper_answer": "410",
+       "answer_full": "410",
+       "points": 1,
+       "help": "Use the place value chart. Work out 41 × 10. What is 41 times 10?",
+       "read_aloud": "Use the place value chart. Work out 41 × 10. What is 41 times 10?",
+       "model_boxes": false,
+       "answer_line": "41 × 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g3/w10.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "slug": "g3-multiply-by-10",
+        "week": "Week 10",
+        "problem": "You Do 5",
+        "helper": "pvx"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "31": "41",
+        "310": "410"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w10-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1472,7 +3624,7 @@
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "slug": "g3-multiply-by-10",
-        "week": "Week 4",
+        "week": "Week 10",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1489,93 +3641,43 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-g3-w10-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.6",
+        "3.OA.C.7"
        ],
-       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
-       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Use 8 ÷ 2 = 4.",
+       "form_prompt": "Use 8 ÷ 2 = 4. 80 ÷ 2 = (a) ___ 80 ÷ 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "480",
+       "answer": "40; 20",
        "accept": [
-        "480"
+        "40; 20",
+        "40, 20"
        ],
-       "paper_answer": "480 pages",
-       "answer_full": "480 pages",
+       "paper_answer": "20",
+       "answer_full": "40; 20",
        "points": 1,
-       "help": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
-       "read_aloud": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "help": "Use 8 ÷ 2 = 4. What is 80 divided by 2? What is 80 divided by 4?",
+       "read_aloud": "Use 8 ÷ 2 = 4. What is 80 divided by 2? What is 80 divided by 4?",
        "model_boxes": false,
-       "answer_line": "___ pages",
+       "answer_line": "80 ÷ 2 = ___ 80 ÷ 4 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "slug": "g3-multiply-by-10",
-        "week": "Week 4",
-        "problem": "You Do 3",
-        "helper": "Constant"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "8",
-        "40": "60",
-        "280": "480"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-7",
-       "n": 7,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.B.5"
-       ],
-       "prompt": "Complete. Find 86 ÷ 2.",
-       "form_prompt": "Complete. Find 86 ÷ 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "40 + 3 = 43",
-       "answer_full": "40 + 3 = 43",
-       "points": 1,
-       "help": "Complete. Find 86 ÷ 2.",
-       "read_aloud": "Complete. Find 86 ÷ 2.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-        "cell": "youdo-6"
-       },
-       "source_lesson": {
-        "id": "G3_Divide_2digit_by_1digit_1",
-        "title": "Divide a 2-digit number by a 1-digit number (1)",
-        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
-        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "pwd"
+        "id": "G2_Link_multiplication_and_division",
+        "title": "Link multiplication and division",
+        "url": "/lessons/g2-link-multiplication-and-division/",
+        "slug": "g2-link-multiplication-and-division",
+        "week": "Week 10",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1586,44 +3688,138 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-8",
+       "id": "quiz-path-multiplication-division-operations-g3-w10-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 240 ÷ 80 = 3.",
+       "points": 1,
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
+       "model_boxes": false,
+       "answer_line": "240 ÷ 80 = 30 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Link_multiplication_and_division",
+        "title": "Link multiplication and division",
+        "url": "/lessons/g2-link-multiplication-and-division/",
+        "slug": "g2-link-multiplication-and-division",
+        "week": "Week 10",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w10-7",
+       "n": 7,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.3",
+        "3.OA.B.6"
+       ],
+       "prompt": "I know 8 × 6 = 48. Complete.",
+       "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 600 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "480; 4,800",
+       "accept": [
+        "480; 4,800",
+        "480; 4800",
+        "480, 4,800"
+       ],
+       "paper_answer": "4,800",
+       "answer_full": "480. 4,800.",
+       "points": 1,
+       "help": "I know 8 × 6 = 48. Complete. What is 80 times 6? What is 8 times 600?",
+       "read_aloud": "I know 8 × 6 = 48. Complete. What is 80 times 6? What is 8 times 600?",
+       "model_boxes": false,
+       "answer_line": "80 × 6 = ___ 8 × 600 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "slug": "g3-related-facts-multiplication-and-division",
+        "week": "Week 10",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w10-8",
        "n": 8,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.OA.B.5"
+        "3.NBT.A.3",
+        "3.OA.B.6"
        ],
-       "prompt": "Read one row. Find 48 ÷ 4.",
-       "form_prompt": "Read one row. Find 48 ÷ 4. 48 ÷ 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "I know 8 × 7 = 56. Complete.",
+       "form_prompt": "I know 8 × 7 = 56. Complete. 80 × 7 = (a) ___ 800 × 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "560; 5,600",
        "accept": [
-        "12"
+        "560; 5,600",
+        "560; 5600",
+        "560, 5,600"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "5,600",
+       "answer_full": "560. 5,600.",
        "points": 1,
-       "help": "Read one row. Find 48 ÷ 4. What is 48 divided by 4?",
-       "read_aloud": "Read one row. Find 48 ÷ 4. What is 48 divided by 4?",
+       "help": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
+       "read_aloud": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
        "model_boxes": false,
-       "answer_line": "48 ÷ 4 = ___",
+       "answer_line": "80 × 7 = ___ 800 × 7 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-        "cell": "youdo-7"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Divide_2digit_by_1digit_1",
-        "title": "Divide a 2-digit number by a 1-digit number (1)",
-        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
-        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
-        "week": "Week 4",
-        "problem": "You Do 2",
-        "helper": "share"
+        "id": "G3_Related_facts_multiplication_and_division",
+        "title": "Related facts - multiplication and division",
+        "url": "/lessons/g3-related-facts-multiplication-and-division/",
+        "slug": "g3-related-facts-multiplication-and-division",
+        "week": "Week 10",
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1642,19 +3838,12 @@
  "strand_name": "Multiplication and Division",
  "lessons_per_week": 3,
  "skipped_optional": [
+  "g3-multiples-of-3",
   "g3-the-3-6-and-9-times-tables",
-  "g3-multiply-by-1-and-0",
-  "g3-divide-a-number-by-1-and-itself",
-  "g3-multiply-three-numbers",
+  "g3-11-times-table-and-division-facts",
+  "g3-12-times-table-and-division-facts",
   "g3-use-factor-pairs",
-  "g3-correspondence-problems",
-  "g3-efficient-multiplication",
-  "g3-related-facts-multiplication-and-division"
+  "g3-correspondence-problems"
  ],
- "left_out": [
-  {
-   "lesson": "g3-12-times-table-and-division-facts",
-   "why": "no problem that makes a quiz item"
-  }
- ]
+ "left_out": []
 }

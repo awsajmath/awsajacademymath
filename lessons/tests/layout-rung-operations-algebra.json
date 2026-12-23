@@ -1,72 +1,6 @@
 {
  "gate": [
   {
-   "rung": "RUNG.operations-algebra.PK",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 2,
-   "n_crit_all": 2,
-   "roles": [
-    "core step",
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 30,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.operations-algebra.K",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
-   "roles": [
-    "core step",
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 7,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.operations-algebra.G1",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
-   "roles": [
-    "core step",
-    "key skill",
-    "prerequisite"
-   ],
-   "items": 6,
-   "warn": 9,
-   "dropped": {},
-   "not_used": []
-  },
-  {
-   "rung": "RUNG.operations-algebra.G2",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
-   "roles": [
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 14,
-   "dropped": {
-    "G2_Two_step_word_problems You Do 5": "answer"
-   },
-   "not_used": []
-  },
-  {
    "rung": "RUNG.operations-algebra.G3",
    "test": true,
    "fail": 0,
@@ -82,101 +16,32 @@
    "not_used": []
   },
   {
-   "rung": "RUNG.operations-algebra.G4",
-   "test": true,
-   "fail": 0,
-   "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
-   "roles": [
-    "key skill"
-   ],
-   "items": 6,
-   "warn": 17,
-   "dropped": {},
-   "not_used": []
-  },
-  {
    "rung": "RUNG.operations-algebra.G5",
    "test": true,
    "fail": 0,
-   "skills": 5,
-   "n_crit": 5,
+   "skills": 4,
+   "n_crit": 4,
    "n_crit_all": 5,
    "roles": [
     "key skill"
    ],
-   "items": 10,
-   "warn": 21,
+   "items": 8,
+   "warn": 15,
    "dropped": {
-    "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
     "G5_Write_and_interpret_numerical_expressions Exit ticket 1": "answer",
+    "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
     "G5_Write_and_interpret_numerical_expressions You Do 2": "answer"
    },
-   "not_used": []
+   "not_used": [
+    {
+     "step": "g5-order-of-operations",
+     "role": "key skill",
+     "why": "too few questions for three different forms"
+    }
+   ]
   }
  ],
  "layout": {
-  "RUNG.operations-algebra.PK rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 4
-  },
-  "RUNG.operations-algebra.PK rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.operations-algebra.PK rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 6
-  },
-  "RUNG.operations-algebra.K rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.operations-algebra.K rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.operations-algebra.K rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.operations-algebra.G1 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.operations-algebra.G1 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.operations-algebra.G1 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.operations-algebra.G2 rung-pre": {
-   "pages": 2,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.operations-algebra.G2 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 3
-  },
-  "RUNG.operations-algebra.G2 rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 6
-  },
   "RUNG.operations-algebra.G3 rung-pre": {
    "pages": 2,
    "fail": [],
@@ -192,33 +57,18 @@
    "fail": [],
    "warn": 2
   },
-  "RUNG.operations-algebra.G4 rung-pre": {
-   "pages": 2,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.operations-algebra.G4 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 6
-  },
-  "RUNG.operations-algebra.G4 rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
   "RUNG.operations-algebra.G5 rung-pre": {
-   "pages": 3,
+   "pages": 2,
    "fail": [],
    "warn": 1
   },
   "RUNG.operations-algebra.G5 rung-post": {
-   "pages": 3,
+   "pages": 2,
    "fail": [],
    "warn": 0
   },
   "RUNG.operations-algebra.G5 rung-postb": {
-   "pages": 3,
+   "pages": 2,
    "fail": [],
    "warn": 0
   }
