@@ -6,7 +6,7 @@
    The lesson is found from its LESSON.wrm ("WRM Year 2 · Autumn Block 2 · Step 6"); custom lessons with no WRM step
    fall back to the pacing page's title match (resForEnrich).
    usage: (python3 -m http.server 8811 from the repo root) node lessons/_kit/build_lesson_res.js [port]
-   Re-run after index.html's data changes. */
+   Re-run after index.html's data changes, after build_ws_extra.js; then build_ixl_links.py, which puts back the full IXL list. */
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..'), PORT = process.argv[2] || 8811;
@@ -39,7 +39,7 @@ function lessons() {
     const out = {};
     for (const l of L) {
       const e = { t: l.title };
-      let hit = null;
+      let hit = null, w = null;
       const m = l.wrm.match(/WRM (Year \d|Reception) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)/);
       if (m) { const g = yearToGrade[m[1]], bk = g && blockKey(g, m[2], m[3]); if (bk) hit = resFor(g, bk, m[4]); }
       if (!hit) { const xs = resForEnrich(l.grade, l.title); hit = xs && xs[0]; }
@@ -48,11 +48,13 @@ function lessons() {
         e.wrb = hit.grade.yn + ' · ' + hit.block.n.replace(/^\d+\s*/, '') + (hit.stepNo ? ' · Step ' + hit.stepNo : '');
         try { e.pd = cpdForLesson(hit.grade.yn, hit.block.n, l.title).map(c => ({ l: c.l, u: c.u, n: c.tip })); } catch (x) { e.pd = []; }
         const unit = hit.block.n.replace(/^.*? - /, '');
-        const w = wsFind(hit.gid, unit, l.title) || wsFind(l.grade, unit, l.title);
-        if (w) {
-          const one = x => { const i = typeof x === 'number' ? x : x[0], s = WS.s[i]; return s ? { n: s[1], u: drive(s[0]), g: s[2] } : null; };
-          e.ws = { c: (w.c || []).map(one).filter(Boolean), p: (w.p || []).map(one).filter(Boolean) };
-        }
+        w = wsFind(hit.gid, unit, l.title) || wsFind(l.grade, unit, l.title);
+      }
+      // the same sheets as the pacing page, for lessons made for this site too (Tim 23 Dec)
+      w = w || wsFind(l.grade, '', l.title);
+      if (w) {
+        const one = x => { const i = typeof x === 'number' ? x : x[0], s = WS.s[i]; return s ? { n: s[1], u: drive(s[0]), g: s[2] } : null; };
+        e.ws = {}; for (const k of ['c', 'p', 'r']) { const xs = (w[k] || []).map(one).filter(Boolean); if (xs.length || k !== 'r') e.ws[k] = xs; }
       }
       try { e.ixl = ixlForLesson(l.grade, l.title).map(x => ({ n: x.n, u: x.u })); } catch (x) { e.ixl = []; }
       const q = l.title.replace(/\((?:US|UK)[^)]*\)/g, '').trim();
@@ -78,6 +80,10 @@ function lessons() {
       pap('warmup-core.json') && { l: 'Warm-up', n: 'Warm-up paper (slides, key and print)', u: paper('warmup') },
       pap('homework-core.json') && { l: 'Homework', n: 'Homework paper (slides, key and print)', u: paper('homework') }].filter(Boolean);
   }
+  // the hand-picked top-up to 5 sheets (home/ws_extra.json, build_ws_extra.js; run that first)
+  const XT = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/ws_extra.json'), 'utf8'));
+  for (const [slug, x] of Object.entries(XT)) { const e = res[slug]; if (!e) continue; e.ws = e.ws || { c: [], p: [] }; const have = new Set(['c', 'p', 'r'].flatMap(k => (e.ws[k] || []).map(y => y.n)));
+    for (const k of ['p', 'r']) (x[k] || []).forEach(y => { if (have.has(y.t)) return; have.add(y.t); (e.ws[k] = e.ws[k] || []).push({ n: y.t, u: `https://drive.google.com/file/d/${y.i}/view`, g: y.g }); }); }
   for (const [slug, e] of Object.entries(res)) fs.writeFileSync(path.join(dir, slug + '.json'), JSON.stringify(e));
   console.log(`${n} lessons, ${wr} with White Rose files`);
 })();

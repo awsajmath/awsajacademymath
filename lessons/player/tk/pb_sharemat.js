@@ -27,6 +27,12 @@
   const counts = s => Array.from({ length: nC(s) }, (_, i) => at(s, i).length);
   const onPlates = s => s.it.filter(x => x.loc >= 0).length;
   const gNum = () => W2.gradeNum(TK.util.grade());
+  // are all m things, in rows of per, inside the oval plate (pw wide, ph + 8 high)?
+  function inOval(m, per, z, pad, pw, ph) {
+    const R = z * .42, rx = pw / 2 - R, ry = ph / 2 + 4 - R;
+    for (let i = 0; i < m; i++) { const x = (i % per - (per - 1) / 2) * (z + 6), y = pad / 2 + z / 2 + Math.floor(i / per) * (z + 6) - ph / 2; if ((x / rx) ** 2 + (y / ry) ** 2 > 1) return false; }
+    return true;
+  }
   // the drawing is W wide: 1100, or narrower when that draws it bigger in its room (fluid 'both', chosen in draw)
   function geo(s) {
     const W = s._w || W0, pl = s._pl, kid = s.plate === 'child' ? 26 : 0;
@@ -36,20 +42,23 @@
     const c0 = rowsMode ? 1 : n <= 4 ? Math.max(1, n) : n <= 6 ? 3 : n <= 12 ? 4 : n <= 24 ? 6 : 8, cols = s._cols ? clamp(s._cols, 1, c0) : c0, rows = Math.ceil(n / cols);
     const m = Math.max(1, ...counts(s), s.mode === 'group' ? s.E : Math.ceil((s.mode === 'build' ? 5 * s.G : s.T) / Math.max(1, s.G)));
     const pw = (W - 40) / cols - 20;
-    let z, per, ph;
+    let z, per, ph, pad = 40;
     if (rowsMode) { per = Math.max(1, m); z = clamp((pw - 150) / per - 6, 18, 80); ph = z + (pl ? 24 : 40); }
-    else { per = Math.min(5, m); const r = Math.ceil(m / per); z = clamp(Math.min((pw - 30) / per - 6, 72), 16, 72); ph = Math.max(r * (z + 6) + 40, 70); }
+    else { per = Math.min(5, m); const r = Math.ceil(m / per); z = clamp(Math.min((pw - 30) / per - 6, 72), 16, 72); ph = Math.max(r * (z + 6) + pad, 70);
+      // an oval plate is narrow at its top and bottom: a taller plate, then smaller things, until the corner ones are on it
+      if (s.plate !== 'box') while (!inOval(m, per, z, pad, pw, ph) && z > 16) { if (pad < 76) pad += 6; else z = Math.max(16, z - 2); ph = Math.max(r * (z + 6) + pad, 70); }
+    }
     const lab = pl && rowsMode ? 6 : 36, cells = []; let y = pileH + 14;
     for (let i = 0; i < n; i++) { const c = i % cols, r = Math.floor(i / cols); cells.push({ x: 20 + c * (pw + 20) + 10, y: y + r * (ph + lab + 8 + kid), w: pw, h: ph }); }
     const H = y + rows * (ph + lab + 8 + kid) + 4;
-    return { pz, pcols, pileH, cells, z, per, rowsMode, H };
+    return { pz, pcols, pileH, cells, z, per, pad, rowsMode, H };
   }
   function posOf(s, Gm) {
     const pos = {};
     at(s, -1).forEach((x, i) => { pos[x.id] = { x: 30 + (i % Gm.pcols) * (Gm.pz + 8) + Gm.pz / 2, y: 60 + Math.floor(i / Gm.pcols) * (Gm.pz + 8) + Gm.pz / 2, z: Gm.pz }; });
     for (let c = 0; c < nC(s); c++) {
       const cell = Gm.cells[c], xs = at(s, c), x0 = cell.x + (Gm.rowsMode ? 120 : (cell.w - Math.min(Gm.per, Math.max(xs.length, 1)) * (Gm.z + 6)) / 2) + Gm.z / 2 + 3;
-      xs.forEach((x, i) => { const col = Gm.rowsMode ? i : i % Gm.per, row = Gm.rowsMode ? 0 : Math.floor(i / Gm.per); pos[x.id] = { x: x0 + col * (Gm.z + 6), y: cell.y + (s._pl && Gm.rowsMode ? 12 : 20) + Gm.z / 2 + row * (Gm.z + 6), z: Gm.z }; });
+      xs.forEach((x, i) => { const col = Gm.rowsMode ? i : i % Gm.per, row = Gm.rowsMode ? 0 : Math.floor(i / Gm.per); pos[x.id] = { x: x0 + col * (Gm.z + 6), y: cell.y + (s._pl && Gm.rowsMode ? 12 : Gm.pad / 2) + Gm.z / 2 + row * (Gm.z + 6), z: Gm.z }; });
     }
     return pos;
   }

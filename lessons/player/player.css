@@ -177,6 +177,9 @@ body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(
 #bar{scrollbar-width:thin}
 
 .stephide{visibility:hidden}
+/* answer slides (Tim 23 Dec): the red digits in a problem's answer box wait with its green answer line */
+:is(.acell,.ccell,.ylist.ans li):has(.stephide) .kd{visibility:hidden}
+:is(.acell,.ccell,.ylist.ans li):has(.stephide) .jbox>.jp.ans::after{background:#fff;border-color:#333}
 .acell,.ccell,.ylist.ans li{cursor:pointer}
 
 /* resize handles for tools */

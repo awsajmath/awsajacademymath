@@ -1,5 +1,6 @@
 /* MW4K top-up (Tim 16 Dec, thread "Make standards and IXL links work in More resources", Q6: related first, then
-   prerequisite): every lesson with fewer than 3 MathWorksheets4Kids sheets gets more, to 3 at least:
+   prerequisite; Tim 23 Dec: 5 or more on every lesson, each with tools and steps): every lesson with fewer than 5 such
+   MathWorksheets4Kids sheets gets more, to 5 at least:
      1 Related: the "practise this skill" sheets of other lessons that share a CCSS code and a title word with it
        (home/std_index.json), nearest grade first;
      2 Prerequisite: the "practise this skill" sheets of its support lessons (home/support_chains.json), nearest grade first.
@@ -10,7 +11,9 @@
    Run after lessons/_kit/build_std_index.js and lessons/_kit/build_ixl_links.py. */
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
-const ROOT = path.resolve(__dirname, '..', '..'), PORT = process.argv[2] || 8811, MIN = 3;
+const ROOT = path.resolve(__dirname, '..', '..'), PORT = process.argv[2] || 8811, MIN = 5;
+// only sheets whose problems open with tools and steps count (Tim 23 Dec)
+const OK = new Set(fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)).filter(o => [o.p].concat((o.more || []).map(m => m.p)).some(p => p && p.length)).map(o => o.id));
 const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
 const STOP = new Set('a an the and of to in on with by for from up numbers number using use within solve problems problem'.split(' '));
 const tok = t => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => !STOP.has(w) && !/^\d+$/.test(w)).map(w => w.replace(/s$/, '')));
@@ -32,9 +35,9 @@ const tok = t => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).fil
     const r = await p2.evaluate(() => WORKSHEETS.s.map(s => ({ i: s[0], t: s[1], g: s[2] || '', k: s[3] || '' }))); await b2.close(); return r; })();
   const out = {}; let n0 = 0, n1 = 0, still = 0;
   for (const [s] of STD.l) {
-    const w = W[s], have = new Set([...w.c, ...w.p, ...w.r].map(x => x.t)); if (have.size >= MIN) continue; n0++;
+    const w = W[s], all = new Set([...w.c, ...w.p, ...w.r].map(x => x.t)), have = new Set([...w.c, ...w.p, ...w.r].filter(x => OK.has(x.i)).map(x => x.t)); if (have.size >= MIN) continue; n0++;
     const x = PK[s] || {}, e = {};
-    ['r', 'p'].forEach(k => { const l = (x[k] || []).map(i => SH[i]).filter(y => y && !have.has(y.t)); l.forEach(y => have.add(y.t)); if (l.length) e[k] = l; });
+    ['r', 'p'].forEach(k => { const l = (x[k] || []).map(i => SH[i]).filter(y => y && !all.has(y.t)); l.forEach(y => { all.add(y.t); if (OK.has(y.i)) have.add(y.t); }); if (l.length) e[k] = l; });
     if (e.r || e.p) { out[s] = e; n1++; }
     if (have.size < MIN) still++;
   }
@@ -48,5 +51,5 @@ const tok = t => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).fil
     cnt[code] = [ids.length, ix.size, ws.size];
   }
   fs.writeFileSync(path.join(ROOT, 'home', 'std_counts.json'), JSON.stringify(cnt));
-  console.log('lessons under', MIN, 'sheets:', n0, '| topped up:', n1, '| still under', MIN + ':', still);
+  console.log('lessons under', MIN, 'sheets:', n0, '| topped up:', n1, '| still under', MIN + ':', still); process.exit(still ? 1 : 0);
 })();
