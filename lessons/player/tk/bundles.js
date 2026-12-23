@@ -127,12 +127,14 @@
   }
   const live = it => it.s !== 'x' && it.s !== 'ghost' && it.s !== 'dim';
   // where everything goes for a room H high (the picture is DW wide): the stick length fits the fullest row
-  function lay(D, H) {
-    const top = TOP + 10, bot = H - 14 - (D.nt || D.no ? NOTEH : 0), mid = (top + bot) / 2;
-    const zr = D.two ? [[top, mid], [mid, bot]] : [[top, bot]];
+  function lay(D0, H) {
+    let D = D0; const PD = D.pad ? 78 : 0;      // Try it: room under each row for the + box, and the sticks laid out for the whole number
+    if (D.pad) { D = Object.assign({}, D, { T: D.T.slice(), O: D.O.slice() }); Object.keys(D.pad).forEach(k => { const L = k[2] === '1' ? D.T : D.O, r = +k[0]; for (let i = L.filter(x => !D.two || x.r === r).length; i < D.pad[k]; i++) L.push({ id: 'z' + k + i, r, s: '' }); }); }
+    const top = TOP + 10, bot = H - 14 - (!PD && (D.nt || D.no) ? NOTEH : 0), mid = (top + bot) / 2;
+    const zr = D.two ? [[top, mid - PD], [mid, bot - PD]] : [[top, bot - PD]];
     const lab = { t: D.T.some(x => x.l), o: D.O.some(x => x.l) };
     const tG = zr.map((z, r) => D.T.filter(x => !D.two || x.r === r));
-    const oAll = D.oAll || !D.two, oZ = oAll ? [[top, bot]] : zr, oG = oZ.map((z, r) => D.O.filter(x => oAll || x.r === r));
+    const oAll = D.oAll || !D.two, oZ = oAll ? [[top, bot - PD]] : zr, oG = oZ.map((z, r) => D.O.filter(x => oAll || x.r === r));
     const lines = (n, P) => Math.max(1, Math.ceil(n / P)), gap = 26;
     const per = (z, n, P, lb) => (z[1] - z[0] - 16) / lines(n, P) - (lb ? LABH : 0) - gap;
     // two rows: each row's tens on one line (a long row gets narrower bundles), so the sticks keep their length
@@ -152,7 +154,7 @@
       else if (!oAll) place(oG[r], PO, DOX + 22, PIO, OSW, lab.o, ys);
     });
     if (D.two && oAll) { const z = oZ[0], hO = bh(oG[0].length, PO, lab.o); place(oG[0], PO, DOX + 22, PIO, OSW, lab.o, z[0] + (z[1] - z[0] - hO) / 2); }
-    return { pos, L, mid: D.two ? mid : null, oAll, H };
+    return { pos, L, mid: D.two ? mid : null, oAll, H, zr };
   }
   const bbox = (G, ids) => {
     const P = ids.map(id => G.pos[id]).filter(Boolean); if (!P.length) return null;
@@ -523,7 +525,20 @@
     const G = bag(), D0 = G.D(false); D0.T = G.T(t); D0.O = G.O(o);
     return { eq: K.eq || (() => ''), steps: frameSteps(K.steps.map(d => { const D = cl(D0), L = d.lit || []; if (L.length === 1) { D.lit = L[0] === 1 ? 't' : 'o'; if (L[0] === 1) D.nt = { t: tw(t), c: 'k' }; else D.no = { t: ow(o), c: 'k' }; } return { say: d.say, D }; })) };
   }
+  /* the moves in Try it (TK.hand in pvchart.js) on the plan's picture s.dm: BA0 by row (the first step: make the numbers),
+     BA the tens and ones together (tie, untie, take away) */
+  const liv = (S, k, rows) => (k[2] === '1' ? S.dm.T : S.dm.O).filter(x => live(x) && (!rows || !S.dm.two || x.r === +k[0]));
+  const setB = rows => (S, k, v) => { const c = k[2] === '1' ? 'T' : 'O', L = liv(S, k, rows), D = S.dm; if (L.length > v) { const go = new Set(L.slice(v).map(x => x.id)); D[c] = D[c].filter(x => !go.has(x.id)); } else for (let i = L.length; i < v; i++) { S.tm.id = (S.tm.id || 0) + 1; D[c].push({ id: 'm' + S.tm.id, r: D.two && !rows ? 1 : +k[0], s: '' }); } };
+  const BA0 = { keys: S => S.dm ? (S.dm.two ? ['0:1', '0:0', '1:1', '1:0'] : ['0:1', '0:0']) : null, n: (S, k) => liv(S, k, 1).length, set: setB(1), row: k => +k[0], p: k => +k[2], key: (r, p) => r + ':' + p };
+  const BA = Object.assign({}, BA0, { keys: S => S.dm ? ['0:1', '0:0'] : null, n: (S, k) => liv(S, k).length, set: setB(0) });
   function demo(ctx, P) {
+    const pl = demo0(ctx, P), H = TK.hand; if (!pl || !H) return pl;
+    const S0 = JSON.parse(ctx.start), PV = TK.defs.pvchart, q = pl.q, n = pl.n != null ? pl.n : S0.t * 10 + S0.o;
+    H.counts(pl.steps, S0, BA, { A0: BA0, ones: 'sticks', two: q === 'add' || q === 'cmp' ? 'cmp' : null, given: q && !['count', 'make', 'tens'].includes(q) ? undefined : PV.givenOf(P || {}, n) });
+    pl.steps.forEach(x => { const m = x.try && x.try.move && x.try.start; if (m) x.try.start = S => { m(S); const D = S.dm; if (!D) return; D.nt = D.no = D.lit = D.arrow = D.ring = null; [D.T, D.O].forEach(L => L.forEach(i => { i.s = ''; delete i.l; })); if (S.tm.t === 'add') D.pad = S.tm.fit; else if (S.tm.t === 'take') D.pad = {}; }; });
+    return pl;
+  }
+  function demo0(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
@@ -574,7 +589,7 @@
     }
     if (!st || st.length < 2 || st.length > 6) return null;
     // Try it's hints are in the picture (tap a ten: untie it; tap: tie 10 ones): a hint line in the switch row was cut off in a narrow tab
-    return { eq, steps: frameSteps(st) };
+    return { eq, steps: frameSteps(st), q: Q.kind, n: Q.kind === 'count' || Q.kind === 'make' ? Q.t * 10 + Q.o : null };
   }
 
   // Try it: a part that came from a tie or an untie glides from where it came from (no motion with reduce motion)
@@ -711,6 +726,8 @@
       // a tap in Show me leaves the steps keeping what shows: Try it goes on from the plan's picture
       if (s.dm && !(ctx.stp && ctx.stp.demo)) { s.t = clamp(s.dm.T.filter(live).length, 0, LIM.t); s.o = clamp(s.dm.O.filter(live).length, 0, LIM.o); delete s.dm; this.sync(s); }
       // Show me: the plan's own picture, shaped to fill the room
+      const dm0 = !s.dm && ctx.tr && !ctx.tr.done && !ctx.tr.k && ctx.dplan && ctx.dplan.steps[0].run;      // Try it, step 1 not worked yet: the plan's picture with nothing counted
+      if (dm0) { dm0(s); const D = s.dm; if (D) { D.nt = D.no = D.lit = null; D.T.concat(D.O).forEach(x => { delete x.l; }); } }
       if (s.dm) {
         const H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.6)), 420, 1300);
         ctx._dmH = H; const out = renderDemo(s.dm, H);
@@ -719,7 +736,13 @@
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
         }
-        size(ctx, out.W, out.H); return;
+        size(ctx, out.W, out.H);
+        if (TK.hand && TK.hand.on(ctx)) {
+          v.box.innerHTML = out.svg; ctx._dmSvg = null; const G = lay(s.dm, H), rows = s.tm.t === 'add' && !Object.keys(s.tm.to).every(k => k[0] === '0' && !s.dm.two), A = s.dm.two && rows ? BA0 : BA;
+          const col = k => k[2] === '1' ? [0, DTW] : [DOX, DOW], bot = k => (G.zr[s.dm.two ? +k[0] : 0] || G.zr[0])[1];
+          TK.hand.paint(ctx, A, { plus: k => { const c = col(k); return [c[0] + 16, bot(k) + 8, c[1] - 32, 64]; }, back: k => { const c = col(k); return [c[0] + c[1] / 2 - 70, bot(k) + 8, 140, 60]; }, piece: (k, i) => { const x = liv(s, k, A === BA0)[i]; return G.pos[x.id]; } });
+        }
+        return;
       }
       ctx._dmSvg = null;
       Object.defineProperty(s, '_sh', { value: 0, writable: true, configurable: true, enumerable: false });
