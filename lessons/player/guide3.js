@@ -32,7 +32,7 @@
       e.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ' ' + n.textContent.trim() + '/' + d.textContent.trim() + ' '; }); }
     return e.textContent.replace(/\s+/g, ' ').replace(/\s+([,.;:?!)])/g, '$1').replace(/\(\s+/g, '(').trim(); };
   // house wording: no em dashes, never "test" (the word in a note: "check")
-  const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
+  const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\b(start (?:at|with|from)) [★☆]+/gi, '$1 the star').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
   // a line's html: its fractions (4/7, the mixed number 3 3/4 as 3 beside 3/4) stacked like the slide (Tim, 10 Dec)
   const frHtml = s => esc(s).replace(/(^|[^\d/.,])(\d+)\s*\/\s*(\d+)(?![\d/])/g, (m, a, n, d) => `${a}<span class="g3fr" aria-label="${n}/${d}"><span class="g3fn">${n}</span><span class="g3fd">${d}</span></span>`);
   // SAY is spoken: a decimal is read with its place value (4.62 "4 and 62 hundredths", 0.6 "6 tenths"); money as written
