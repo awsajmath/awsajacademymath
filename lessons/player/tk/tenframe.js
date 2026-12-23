@@ -143,7 +143,63 @@
     if (!an && /\bhow many (?:now|are in|in the other)/i.test(R.q) || /\bfold\b|\bfewer\b|\border\b|\bmiddle\b|QR|\bstickers\b/i.test(R.q) || C.off({ kind: Q.kind, n: Q.n }, R)) return null;
     return an && !an.includes(String(v)) ? null : Q;
   }
-  function demo(ctx, P) {
+  /* Try it, one step at a time: the steps where a hand does the work. Found from the picture before and after each step:
+     put counters in (tap a box), take away or color (tap the counters), move counters to fill the first frame. At most 2 a problem. */
+  const HD = () => TK.hand, inFr = (s, i) => Math.floor(i / per(s));
+  function hands(d, S0) {
+    if (!d || !HD()) return d; const cl = x => JSON.parse(JSON.stringify(x)), M = []; let S = cl(S0);
+    d.steps.forEach((x, k) => {
+      const A = cl(S); try { x.run && x.run(S); } catch (e) { return; } const Z = cl(S); if (!k) { A.f = Z.f.map(() => 0); A.col = {}; }
+      const add = Z.f.map((c, i) => c && !A.f[i] ? i : -1).filter(i => i >= 0), off = A.f.map((c, i) => c && !Z.f[i] ? i : -1).filter(i => i >= 0), tin = Z.f.map((c, i) => c && A.f[i] && (Z.col || {})[i] !== (A.col || {})[i] ? i : -1).filter(i => i >= 0);
+      const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), w = HD().text(h.replace(/<br>/g, ' ')), one = n => n === 1; let m = null;
+      const base = o => Object.assign({ k, A, Z, run: k ? null : x.run }, o);
+      if (!k && /^Touch each counter once/.test(w) && add.length <= 14) m = base({ t: 'tint', ids: add, w: 3, n: add.length, col: Z.col[add[0]], ask: h, all: true });
+      else if (/^(Count|Look|Here|A full|The top)/.test(w)) m = null;
+      else if (add.length && off.length === add.length) m = base({ t: 'move', to: add, from: off, w: 4, n: add.length, col: (Z.col || {})[add[0]], ask: h.replace(/ Now there are 10\./, '') + (one(add.length) ? ' Tap it.' : ' Tap them.') });
+      else if (add.length && !off.length) m = base({ t: 'add', ids: add, w: k ? 2.5 : 1, n: add.length, fv: Z.f[add[0]], col: (Z.col || {})[add[0]], ask: h.replace(/ That makes [\s\S]*$/, '') + (one(add.length) ? ' Tap a box.' : ' Tap the boxes.') });
+      else if (off.length && !add.length) m = base({ t: 'take', ids: off, w: 3, n: off.length, col: (Z.gone || {})[off[0]] || DC.g, ask: h.replace(/ Now there are 10\./, '') + (one(off.length) ? ' Tap it.' : ' Tap them.') });
+      else if (tin.length && /^One part|^Make \d/.test(w)) m = base({ t: 'tint', ids: tin, w: 3, n: tin.length, col: Z.col[tin[0]], ask: h + (one(tin.length) ? ' Tap it.' : ' Tap them.') });
+      if (m) M.push(m);
+    });
+    const keep = M.filter(m => m.n <= HD().MAX).sort((a, b) => b.w - a.w || a.k - b.k).slice(0, 2);
+    M.forEach(m => { if (!('try' in d.steps[m.k])) d.steps[m.k].try = keep.includes(m) ? tryOf(m) : /dm-a"/.test(d.steps[m.k].say) ? undefined : false; if (d.steps[m.k].try === undefined) delete d.steps[m.k].try; });
+    d.steps.forEach(x => { if ('try' in x) return; const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), bx = (z, c) => z.replace(new RegExp(`<span class="dm-[${c}]">(\\d+)</span>`, 'g'), '[[$1]]');
+      if (/Split /.test(h)) x.try = { ask: bx(h.replace(/<span class="dm-o">(\d+)<\/span> needs/, '$1 needs'), 'opg') };
+      else if (/^Count (the|what)[^:]*: 1, .*dm-a/.test(h)) x.try = { ask: bx(h.replace(/: 1, (\d+, )*/, ': '), 'a') }; });
+    d.steps.forEach(x => { if (!('try' in x)) { const a = HD().ask(x.say); if (a && a.includes('[[')) x.try = { ask: a }; } });
+    return d;
+  }
+  const cN = n => `${n} counter${n === 1 ? '' : 's'}`;
+  function tryOf(m) {
+    const did = S => m.t === 'add' ? N(S) - N(m.A) : m.t === 'take' ? N(m.A) - N(S) : S.tm.on.length;
+    return { move: true, ask: m.ask,
+      start: S => { if (m.run) { m.run(S); if (m.t === 'add') S.f = S.f.map(() => 0); S.col = {}; S.tag = null; S.num = {}; S.ring = {}; } S.tm = { t: m.t, on: [], back: {} }; },
+      next: c => nextOf(c.s, m),
+      check: S => { const n = did(S); if (n === m.n) return true;
+        if (!n) return m.t === 'add' ? 'Tap an empty box. A counter goes in.' : m.t === 'take' ? 'Tap a counter to take it away.' : m.t === 'move' ? 'Tap a counter. It moves to the first frame.' : 'Tap a counter.';
+        return m.t === 'add' ? `You put in ${cN(n)}. Count again.` : m.t === 'take' ? `You took away ${cN(n)}. Count again.` : m.t === 'move' ? 'The first frame is not full yet.' : m.all ? 'Some counters are not touched yet.' : `You tapped ${cN(n)}. Count again.`; }, m };
+  }
+  // the box or counter with the dashed line: the next one to tap
+  function nextOf(s, m) {
+    if (m.t === 'add') { const Z = m.ids.map(i => inFr(s, i)), a = m.ids.find(i => !s.f[i]); return a != null ? a : s.f.findIndex((c, i) => !c && Z.includes(inFr(s, i))); }
+    if (m.t === 'move') { const L = m.from.filter(i => s.f[i]); return m.to.some(i => !s.f[i]) && L.length ? L[L.length - 1] : -1; }
+    if (m.t === 'take') { for (let i = s.f.length - 1; i >= 0; i--) if (s.f[i]) return i; return -1; }
+    return s.f.findIndex((c, i) => c && !s.tm.on.includes(i));
+  }
+  function handDraw(ctx, G) {
+    if (!HD() || !HD().on(ctx)) return; const s = ctx.s, t = ctx.dplan.steps[ctx.tr.k].try, m = t && t.m; if (!m) return; const T = [], nx = nextOf(s, m), Z = m.t === 'add' ? m.ids.map(i => inFr(s, i)) : [];
+    const put = (i, k, l, f) => { const [x, y, w, h] = G.box(i), d = k === 'hit' ? 0 : 5; T.push({ q: 'c', i, b: [x + d, y + d, w - 2 * d, h - 2 * d], k, l, f }); };
+    s.f.forEach((c, i) => {
+      if (m.t === 'add') { if (!c && Z.includes(inFr(s, i))) put(i, i === nx ? 'plus' : 'hit', 'Put in 1 counter', () => { s.f[i] = m.fv; if (m.col) s.col[i] = m.col; }); else if (c && !m.A.f[i]) put(i, 'hit', 'Take it off', () => { s.f[i] = 0; delete s.col[i]; }); }
+      if (m.t === 'take') { if (c) put(i, i === nx ? 'ring' : 'hit', 'Take it away', () => { s.tm.back[i] = [c, s.col[i]]; s.gone = s.gone || {}; s.gone[i] = m.col; s.f[i] = 0; delete s.col[i]; }); else if (s.tm.back[i]) put(i, 'hit', 'Put it back', () => { s.f[i] = s.tm.back[i][0]; if (s.tm.back[i][1]) s.col[i] = s.tm.back[i][1]; delete s.tm.back[i]; delete s.gone[i]; }); }
+      if (m.t === 'tint' && c) { const on = s.tm.on.indexOf(i); put(i, i === nx ? 'ring' : 'hit', 'Counter', () => { if (on < 0) { s.tm.back[i] = s.col[i]; s.col[i] = m.col; s.tm.on.push(i); } else { if (s.tm.back[i]) s.col[i] = s.tm.back[i]; else delete s.col[i]; s.tm.on.splice(on, 1); } }); }
+      if (m.t === 'move' && c) { const was = s.tm.back[i]; if (was != null) put(i, 'hit', 'Put it back', () => { s.f[was] = c; if (s.col[i]) s.col[was] = s.col[i]; s.f[i] = 0; delete s.col[i]; delete s.tm.back[i]; s.tm.on.pop(); });
+        else if (inFr(s, i) === inFr(s, m.from[0])) put(i, i === nx ? 'ring' : 'hit', 'Move it', () => { const j = m.to.find(z => !s.f[z]); if (j == null) return false; s.f[j] = c; if (s.col[i] || m.col) s.col[j] = m.col || s.col[i]; s.f[i] = 0; delete s.col[i]; s.tm.back[j] = i; s.tm.on.push(j); }); }
+    });
+    HD().show(ctx, T);
+  }
+  function demo(ctx, P) { const d = demo0(ctx, P); return d && d.own ? hands(d, JSON.parse(ctx.start)) : d; }
+  function demo0(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start); if (!Array.isArray(S0.f)) return null;
     // the counting kit reads the problem (every number sentence and story of the lessons); what the frame has no steps of its own
@@ -163,15 +219,15 @@
     }, en = Q.J && (Q.kind === 'sum' || Q.kind === 'part') ? C.end(Q.J) : endOf(), last = steps[steps.length - 1];
     steps[steps.length - 1] = Object.assign({}, last, { say: last.say + TK.EQ.end(en[0], en[1], en[2]) });
     steps.forEach((x, i) => { if (i) x.anim = anim; });
-    if (Q.J) return { eq: C.eq(Q.J), steps, hint: Q.kind === 'count' ? 'Touch each counter once. Count.' : Q.kind === 'sum' ? 'Now you try. Tap the boxes.' : 'Now you try it.', job: Q.J };
+    if (Q.J) return { own: 1, eq: C.eq(Q.J), steps, hint: Q.kind === 'count' ? 'Touch each counter once. Count.' : Q.kind === 'sum' ? 'Now you try. Tap the boxes.' : 'Now you try it.', job: Q.J };
     const E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
     const W = x => `<span class="eq-w">${x}</span>`;
-    if (Q.kind === 'count') return { eq: done => `${W('How many?')}${E.a(Q.n, done)}`, steps };
-    if (Q.kind === 'double') return { eq: done => `${W('Double')}${E.g(Q.a)}${eqOp}${E.a(Q.r, done)}`, steps };
-    if (Q.kind === 'one') return { eq: Q.w === 'both' ? done => `${W('1 less')}${E.a(Q.n - 1, done)}${E.g(Q.n)}${E.a(Q.n + 1, done)}${W('1 more')}`
+    if (Q.kind === 'count') return { own: 1, eq: done => `${W('How many?')}${E.a(Q.n, done)}`, steps };
+    if (Q.kind === 'double') return { own: 1, eq: done => `${W('Double')}${E.g(Q.a)}${eqOp}${E.a(Q.r, done)}`, steps };
+    if (Q.kind === 'one') return { own: 1, eq: Q.w === 'both' ? done => `${W('1 less')}${E.a(Q.n - 1, done)}${E.g(Q.n)}${E.a(Q.n + 1, done)}${W('1 more')}`
       : done => `${W(`1 ${Q.w} than`)}${E.g(Q.n)}${W('is')}${E.a(Q.r, done)}`, steps };
     const eq = Q.kind !== 'sum' ? null : Q.role === 'b' ? done => `${E.g(Q.a)}${E.op(Q.op)}${E.a(Q.b, done)}${eqOp}${E.g(Q.r)}` : done => `${E.g(Q.a)}${E.op(Q.op)}${E.g(Q.b)}${eqOp}${E.a(Q.r, done)}`;
-    return { eq, steps };
+    return { own: 1, eq, steps };
   }
   const soSum = (Q, sg) => Q.so ? Q.so(SP('a', Q.r)) : Q.role === 'b' ? `So ${Q.a} ${sg} ${SP('a', Q.b)} = ${Q.r}.` : `So ${Q.a} ${sg} ${Q.b} = ${SP('a', Q.r)}.`;
   function addSteps(Q, S0) {
@@ -486,7 +542,7 @@
     draw(ctx) {
       const C = window.AwsajCount; if (C && C.scene(ctx, { plain: true, grid: true, pic: c => `<circle r="39" class="tf-c1"${c ? ` style="fill:${c};stroke:rgba(0,0,0,.45)"` : ''}/>` })) return;
       { const k = snap(ctx.s), j = JSON.stringify(k); if (ctx._tfk !== j) { ctx._tf0 = ctx._tf1; ctx._tf1 = k; ctx._tfk = j; } }
-      Object.defineProperty(ctx.s, '_sm', { value: !!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo), writable: true, configurable: true, enumerable: false });
+      Object.defineProperty(ctx.s, '_sm', { value: !!((ctx.mode === 'show' || ctx.tr) && ctx.stp && ctx.stp.demo), writable: true, configurable: true, enumerable: false });
       this.fitRoom(ctx);
       const { s, v } = ctx, G = geo(s), sel = new Set(ctx.sel && ctx.sel.ids || []), fsel = ctx.sel && ctx.sel.frame;
       let g = '';
@@ -525,7 +581,7 @@
           bx(mx, top, bd.w, 'y') + bx(mx - 46, bot, bd.a, bd.ca || 'o') + bx(mx + 46, bot, bd.b, 'g') + `</g>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
       ctx.minFs = s.nf > 1 && !s._sm ? Math.min(40, 28 * (ctx.z || 1)) : undefined; size(ctx, G.W, G.H);
-      fitOne(ctx);
+      fitOne(ctx); handDraw(ctx, G);
     },
     add(ctx, i) { const s = ctx.s; if (i == null) i = s.f.indexOf(0); if (i < 0) { if (s.nf >= 10) { ctx.toast('Every frame is full'); return false; } this.grow(s, s.f.length + 1); i = s.f.indexOf(0); } s.f[i] = s.paint; delete s.col[i]; },
     takeLast(ctx) { const s = ctx.s; for (let i = s.f.length - 1; i >= 0; i--) if (s.f[i]) { s.f[i] = 0; delete s.col[i]; return; } ctx.toast('There are no counters to take away'); return false; },

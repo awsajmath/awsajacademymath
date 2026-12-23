@@ -152,7 +152,7 @@
       if (/dm-a"/.test(h) || /[+×÷=]|\d − \d/.test(t)) return null;
       const N = d => `(?:<(?:span|b)[^>]*>)?${d}(?:</(?:span|b)>)?`, box = (re, f) => { const m = h.match(re); return m ? h.slice(0, m.index) + f(m) + h.slice(m.index + m[0].length) : null; };
       let r; if ((r = t.match(/^(.*?)\b(Count[^:.]*): (\d[\d, …]*)\./)) && !/\d/.test(r[2])) {      // "Count the tens: 10, 20, 30."
-        const L = r[3].split(/, | … /).map(x => x.trim()).filter(Boolean), z = L.pop(); return `${esc(r[1])}${esc(r[2])}: ${L.length > 3 ? L.slice(0, 2).join(', ') + ' … ' : L.length ? L.join(', ') + (r[3].includes('…') ? ' … ' : ', ') : ''}[[${z}]].`; }
+        const L = r[3].split(/, | … /).map(x => x.trim()).filter(Boolean), z = L.pop(); return `${esc(r[1])}${esc(r[2])}: ${L.length > (L[0] === '1' ? 2 : 3) ? L.slice(0, 2).join(', ') + ' … ' : L.length ? L.join(', ') + (r[3].includes('…') ? ' … ' : ', ') : ''}[[${z}]].`; }
       if (/^No [a-z ]+\.\s*Write 0\. /.test(t)) return h.replace('Write 0', 'Write [[0]]');
       if (/ is \d+\. \S/.test(t)) return null;
       // "The 5 is in the tens place. 5 tens." / "Find the 7. It is in the tens place."
