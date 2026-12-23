@@ -257,7 +257,7 @@
           lengths in any unit drawn to size on 1 ruler; with a thing: which measure is about as long as it
         | { t: 'unit', thing, size, units, tall, tool }        each unit laid along the thing: too many, too long, or it fits
         | { t: 'meter', to: 'cm' | 'mm', claim }              a meter stick counted in 10s or 100s        | { t: 'two' } 8 cm = mm, 350 cm = m cm
-        | { t: 'sides', shape, s, u, claim, ask }             the sides slide off the shape onto the ruler: the perimeter   (ask: opp, what)
+        | { t: 'sides', shape, s, u, claim, ask, vary }       the sides slide off the shape onto the ruler: the perimeter   (ask: opp, what)
         | { t: 'plot', data, den, ask, at, n, who }           Xs stand on the ruler above each length
         | { t: 'graph', xs, ys, step, max, xl, yl, ask, at }  a straight ruler from the point to the scale; joins the points (cats, v1, v2, names: bars)
         | { t: 'line', kd, p, ask, all }                      line, line segment, ray drawn along the ruler
@@ -335,12 +335,12 @@
     // the sides of a shape in one line on the ruler
     function sides() {
       const s = j.s, u = j.u || 'cm', tot = s.reduce((p, q) => p + q, 0), n = s.length, nmS = j.name || { rect: 'rectangle', tri: 'triangle', trap: 'shape', join: 'shape' }[j.shape], NW = { 3: '3 sides', 4: '4 sides' }[n], B = (k, x) => Object.assign({ jt: 'sides', shape: j.shape, s, u, k, L: tot + (tot > 24 ? 2 : 1) }, x), sum = s.join(' + ');
-      if (j.ask === 'opp') { const v = s[0]; if (!has(v)) return null; const D = x => Object.assign({ jt: 'sides', shape: 'rect', s, u, k: 0, L: v + 2, opp: 1 }, x); return { kind: 'sides', eq: d => EQH('Missing side', `${v} ${u}`, d), steps: [{ say: `Look at the ${nmS}. We know the top: ${y(`${v} ${u}`)}. The bottom is missing.`, D: D({ hide: 1, mv: [['light', '[data-sd="2"]']] }) }, { say: `Measure the top on the ruler. It is ${o(`${v} ${u}`)}.`, D: D({ hide: 1, k: 1, mv: [['unroll', '0']] }) }, { say: `Now measure the bottom. It is the same: ${a(`${v} ${u}`)}.` + EN('Opposite sides of a rectangle are equal.', `The bottom is <b>${v} ${u}</b> too.`), D: D({ k: 1, from2: 1, mv: [['unroll', '2'], ['fade', '[data-sl="2"]']] }) }] }; }
+      if (j.ask === 'opp') { const v = s[0]; if (!has(v)) return null; const D = x => Object.assign({ jt: 'sides', shape: 'rect', s, u, k: 0, L: v + 2, opp: 1 }, x); if (j.claim && (j.claim === v || !okA(false))) return null; const nm = j.who || 'The problem'; if (j.claim) return { kind: 'sides', eq: eqR(`Can the bottom be ${j.claim} ${u}?`, vd(false)), steps: [{ say: `Look at the ${nmS}. ${nm} says the top is ${y(`${v} ${u}`)} and the bottom is ${y(`${j.claim} ${u}`)}. Check it.`, D: D({ hide: 1, mv: [['light', '[data-sd="2"]']] }) }, { say: `Put the top on the ruler. It is ${o(`${v} ${u}`)}.`, D: D({ hide: 1, k: 1, mv: [['unroll', '0']] }) }, { say: `Put the bottom on the ruler. It has the same length: ${g(`${v} ${u}`)}. So ${v} and ${j.claim} cannot both be right. The answer is ${a(vd(false))}.` + EN('Opposite sides of a rectangle are equal.', `Top <b>${v} ${u}</b>, bottom <b>${v} ${u}</b>.`), D: D({ k: 1, from2: 1, mv: [['unroll', '2'], ['fade', '[data-sl="2"]']] }) }] }; return { kind: 'sides', eq: d => EQH('Missing side', `${v} ${u}`, d), steps: [{ say: `Look at the ${nmS}. We know the top: ${y(`${v} ${u}`)}. The bottom is missing.`, D: D({ hide: 1, mv: [['light', '[data-sd="2"]']] }) }, { say: `Measure the top on the ruler. It is ${o(`${v} ${u}`)}.`, D: D({ hide: 1, k: 1, mv: [['unroll', '0']] }) }, { say: `Now measure the bottom. It is the same: ${a(`${v} ${u}`)}.` + EN('Opposite sides of a rectangle are equal.', `The bottom is <b>${v} ${u}</b> too.`), D: D({ k: 1, from2: 1, mv: [['unroll', '2'], ['fade', '[data-sl="2"]']] }) }] }; }
       if (j.ask === 'what') return !has('around') ? null : { kind: 'sides', eq: eqR('Perimeter', 'the distance around'), steps: [{ say: `Look at this ${nmS}. Put your finger on 1 corner.`, D: B(0, { nolab: 1, mv: [['light', '[data-sd]']] }) }, { say: 'Go along every side until you are back. That is the way around.', D: B(0, { nolab: 1, arr: 1, mv: [['draw', '[data-sd]', { gap: 700 }]] }) }, { say: 'Put the sides in one line on the ruler. We can measure this distance.', D: B(n, { nolab: 1, mv: s.map((_, i) => ['unroll', String(i)]) }) }, { say: `Perimeter is ${a('the distance around')}. The space inside is the area.` + EN('Perimeter is a length, so a ruler can measure it.', 'Perimeter: <b>around</b>. Area: <b>inside</b>.'), D: B(n, { nolab: 1, q: 1, mv: [['draw', '[data-br]'], ['light', '[data-pc]']] }) }] };
-      if (!has(tot)) return null; let w = ''; if (j.claim) { if (!okA(j.claim === tot)) return null; w = vd(j.claim === tot); }
+      if (!has(tot) && !(j.vary && /answers? vary/i.test(I.answer))) return null; let w = ''; if (j.claim) { if (!okA(j.claim === tot)) return null; w = vd(j.claim === tot); }
       const S = [{ say: j.read ? `Read the 2 rulers. The long side is ${o(`${s[0]} ${u}`)}. The short side is ${g(`${s[1]} ${u}`)}. Opposite sides are equal.` : j.shape === 'join' ? `Trace the outside only. The dashed line is inside now. The sides are ${y(s.map(v => `${v} ${u}`).join(', '))}.` : `Perimeter is all the way around. The ${NW} are ${y(s.map(v => `${v} ${u}`).join(', '))}.`, D: B(0, { mv: [['draw', '[data-sd]', { gap: 450 }]] }) }, { say: `Take the 1st side. Put it on the ruler. Start at 0. It ends at ${o(String(s[0]))}.`, D: B(1, { mv: [['unroll', '0']] }) }];
       S.push({ say: `Put the other sides next to it, one by one. ${s.slice(1).reduce((p, v) => { p.t += v; p.L.push(String(p.t)); return p; }, { t: s[0], L: [] }).L.slice(0, -1).map(v => g(v)).join(', ')}${n > 2 ? ' ...' : ''}`, D: B(n, { q: 1, mv: s.slice(1).map((_, i) => ['unroll', String(i + 1)]) }) });
-      S.push({ say: `The line ends at ${a(String(tot))}. ${sum} = ${a(`${tot} ${u}`)}.${w ? ` Not ${j.claim} ${u}. ${a(w)}.` : ''}` + EN('We add every side on the outside once.', `The perimeter is <b>${tot} ${u}</b>.`), D: B(n, { ans: `${tot} ${u}`, mv: [['fade', '[data-ans]']] }) });
+      S.push({ say: `The line ends at ${a(String(tot))}. ${sum} = ${a(`${tot} ${u}`)}.${j.vary ? ` ${j.vary}` : ''}${w ? ` Not ${j.claim} ${u}. ${a(w)}.` : ''}` + EN('We add every side on the outside once.', `The perimeter is <b>${tot} ${u}</b>.`), D: B(n, { ans: `${tot} ${u}`, mv: [['fade', '[data-ans]']] }) });
       return { kind: 'sides', eq: d => w ? `${EQW(`Perimeter ${j.claim} ${u}?`)}${TK.EQ.a(w, d)}` : EQH('Perimeter', `${tot} ${u}`, d), steps: S };
     }
     // Xs above the ruler's marks
@@ -576,9 +576,22 @@
       return q;
     };
   }
+  /* Try it: lay 1 block in each space up to the end (+), move the dot to the length that is wanted, tap the longer one, tap
+     the lengths in order. The other steps keep their boxes */
+  function tryOf(p, Y) {
+    const S = p.steps, bare = x => x.replace(/<[^>]+>/g, '');
+    return S.map((x, i) => { const B = x.D, A = i && S[i - 1].D, say = bare(window.AwsajCount.ends(x.say)); if (!A || B.jt || A.jt || B.nl) return undefined;
+      if (p.kind === 'draw' && B.dot && B.dot.length === 2 && A.dot && A.dot.length === 1 && Number.isInteger(B.dot[1]) && B.dot[1] <= 15) return Y.step({ ask: `${bare(S[0].say).split(/(?<=[a-z0-9])\. /)[0]}. Move the dot. Tap →.`, want: B.dot[1], max: Math.min(B.dot[1] + 2, Math.floor(B.L)), none: 'Tap → to start.', low: 'Too short.', high: 'Too long. Tap ←.', plus: '→', minus: '←', plusL: 'Move the dot 1 on', minusL: 'Move the dot 1 back', D: v => ({ ...B, blk: null, dot: [0, v] }) });
+      if (B.blk && !A.blk && B.blk.n > 1 && B.blk.n <= 12 && B.objs.length === 1 && /^Count/.test(say)) { const k = B.blk.k; return Y.step({ ask: `${k === 10 ? 'Count each cm as 10 mm.' : B.objs[0].a ? 'Count the spaces, not the marks.' : `Count the ${B.blk.r ? 'whole ' : ''}spaces to the end.`} Tap +.`, want: B.blk.n, max: Math.min(B.blk.n + 1, Math.floor(B.L - B.objs[0].a)), low: 'Go to the end.', high: 'Too far. Tap −.', plusL: 'Count 1 more space', D: v => ({ ...B, gb: 0, blk: { n: v, k } }) }); }
+      if (B.objs.length > 1 && B.num && B.was && A.objs.length === B.objs.length) { const W = B.objs.map(q => A.objs.findIndex(z => z.n === q.n && z.b === q.b)); if (W.every(z => z >= 0) && new Set(W).size === W.length) return Y.pick({ ask: `Tap them in order. ${(say.match(/(Longest|Shortest) first/) || ['Shortest first'])[0]}.`, at: '[data-ob]', key: 'ob', seq: 1, want: W, D: A, hint: 'Look at the end of each one.' }); }
+      const wn = (B.win || []).filter(z => !(A.win || []).includes(z)); if (/^(many|compare)$/.test(p.kind) && wn.length === 1 && B.objs.length > 1 && A.objs.length === B.objs.length && !/[<>=]/.test(say)) { const q = Y.which(x.say, 1); if (q) return Y.pick({ ask: q, at: '[data-ob]', key: 'ob', want: wn, D: A, hint: 'Look at the end of each one.' }); }
+      return undefined; });
+  }
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I = SM.info(Pb); p = s.job ? jobOf(s.job, I) : planOf(s, s.q ? Object.assign(I, { text: s.q, low: SM.lower(s.q) }) : I); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
-    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.jt ? moveJob(x.D) : moveDm(x.D, i ? p.steps[i - 1].D : null) })) });
+    if (p) p.steps = p.steps.filter(Boolean);
+    const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.jt ? moveJob(x.D) : moveDm(x.D, i ? p.steps[i - 1].D : null) })) });
+    return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y)) : pl;
   }
   const def = {
     demo,
@@ -638,6 +651,7 @@
     },
     summary: ctx => { const s = ctx.s, a = val(s, s.ox); return { unit: s.cm ? 'cm' : 'in', len: s.len, marks: D(s), length: Math.round(s.olen * 1000) / 1000, start: Math.round(a * 1000) / 1000, end: Math.round((a + s.olen) * 1000) / 1000, pins: s.pins.slice(), object: s.object, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, sel = ctx.sel || {}, W = WOf(s), p = P(s), n = s.len * D(s), RW = s.len * p + 40, ex = s.ox + s.olen * p;
       let g = `<g data-obj="1"${sel.obj ? ' class="sel"' : ''}><rect class="w3-hit" x="${s.ox - 8}" y="${OY - 10}" width="${s.olen * p + 16}" height="${OH + 20}" rx="10"/>${objSVG(s.object, s.ox, OY, s.olen * p, OH, s.col.obj || OBJC[s.object])}</g>`;

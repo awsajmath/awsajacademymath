@@ -196,9 +196,10 @@
     else if (D) D = Object.assign({}, D, { names: D.p.map(() => D.names), at: D.p.map(() => D.at) });
     if (!D || !(only || KINDS[D.kind])) return false;
     const NAME = 'Steps', make = x => { if (!only) return KINDS[D.kind](x); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
-      return { q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [] }; };
+      return { only: true, q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [], end: root.AwsajSheetOwn && root.AwsajSheetOwn.end(x[0], x.slice(1)), slide: x[0] === 'para', graph: x[0] === 'ask', draws: /^(tri|para|cells|ordinal|lines|weigh|ask)$/.test(x[0]) }; };
     const A = () => root.AwsajAplus || {}, nm = (j, i = pg) => (D.names[i] || [])[j] || j + 1;
-    let pg = -1, cur = -1, k = 0, M = null;
+    let pg = -1, cur = -1, pt = 0, k = 0, M = null;
+    const partsOf = (p, j) => only && Y.parts && D.p[p] && D.p[p][j] && Y.parts(D.p[p][j]) || null;
     const pane = document.createElement('div'); pane.id = 'mwSteps';
     const host = document.getElementById('guide'); if (!host) return false;
     host.parentElement.classList.add('mw-st'); host.after(pane);
@@ -218,23 +219,38 @@
       sp.querySelectorAll('.mw-n').forEach((b, j) => b.classList.toggle('on', on && j === cur)); }); }
     // the tools read the problem's words and answer from here (tk.js probEl), so that they can show it step by step; never on the screen
     function tell() { const w = M && (M.w || { html: M.line(false), ans: M.ans }), d = w && document.createElement('div'); if (d) { d.innerHTML = (w.html || esc(w.text)) + (w.ans == null || w.ans === '' ? '' : ` <div class="answer">Answer: ${esc(w.ans)}</div>`); } root.AwsajSheetProblem = d || null; }
-    function pick(p, j) { pg = p; cur = j; k = 0; drop(); M = j < 0 ? null : make(D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}` : ''); }
-    const goTo = () => { const n = (D.p[pg] || []).length; return `<button type="button" data-g="-1"${cur ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${cur === n - 1 ? ' disabled' : ''}>${cur < n - 1 ? `Problem ${esc(nm(cur + 1))} ›` : 'Done'}</button>`; };
+    /* a tool with no Show me for this problem shows our own steps (tk.js replan): the tool's own picture first (the real thing), then our pictures.
+       before: asked before the tool's own Show me (a parallelogram: its tools only know the rectangle).
+       Only for the problem's own set-ups, never for another tool the teacher opens. */
+    root.AwsajSheetShow = (k, cfg, before) => { if (before && !(M && M.slide)) return null;
+      const o = M && M.only && M.own.length && M.tools.some(t => (t.k === k || t.k === (cfg || {}).k) && Object.keys(t).every(f => f === 'k' || JSON.stringify(t[f]) === JSON.stringify((cfg || {})[f]))) ? M : null; if (!o) return null;
+      const n = o.own.length, chip = (h, z) => `<span class="dm-own${z ? ' z' : ''}">${h}</span>`; let pic = '';
+      return { sheetOwn: true, eq: d => `<span class="dm-own-eq">${o.line(!!d)}</span>`, steps: o.own.map((x, i) => { pic = x.tp || x.pic || pic; const p = i || o.draws ? pic : '', z = i === n - 1;
+        return { say: chip(x.say, z) + (x.eq ? ` <span class="dm-own-e">${chip(x.eq, z)}</span>` : '') + (z && o.end ? `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${o.end[0]}</span><span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${o.end[1]}</span>` : ''), run: S => { S.own = p; } }; }) };
+    };
+    function pick(p, j, part = 0) { pg = p; cur = j; pt = part; k = 0; drop(); const P = partsOf(p, j); M = j < 0 ? null : make(P ? P[pt].x : D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}${P ? `, ${P[pt].n}` : ''}` : ''); }
+    // the next part of this problem, then the next problem
+    const more = () => { const P = partsOf(pg, cur); return P && pt < P.length - 1 ? P[pt + 1].n : ''; }, isEnd = () => !more() && cur === (D.p[pg] || []).length - 1;
+    const nextName = () => more() ? `${esc(more())} ›` : isEnd() ? 'Done' : `Problem ${esc(nm(cur + 1))} ›`;
+    const next = () => more() ? pick(pg, cur, pt + 1) : pick(pg, cur + 1), prev = () => { if (pt) pick(pg, cur, pt - 1); else pick(pg, cur - 1, (partsOf(pg, cur - 1) || [0]).length - 1); };
+    const goTo = () => `<button type="button" data-g="-1"${cur || pt ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${isEnd() ? ' disabled' : ''}>${nextName()}</button>`;
     // the Show me of the problem's own tool, inside the tab: the first tool that can show this problem step by step
     let tool = null;
     function drop() { pane.classList.remove('has-tool'); if (tool) { tool.destroy(); tool = null; } }
     function embed(nums) {
       const TK = root.AwsajTK; if (!TK || !TK.embed || !M.mine) return false;
       drop(); pane.classList.add('has-tool'); pane.innerHTML = nums + '<div class="tool"></div>'; const at = pane.querySelector('.tool');
-      for (let i = 0; i < M.tools.length && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
+      // a question about a graph: only the graph of the sheet's own kind, else our own steps, which draw that kind
+      for (let i = 0; i < (M.graph ? 1 : M.tools.length) && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan && !c.dplan.sheetOwn) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
       if (!tool) { drop(); return false; }
       // the problem's other tools are in the Tools tab, so the picture gets the room here
       pane.insertAdjacentHTML('beforeend', `<div class="go">${goTo()}</div>`);
       const on = pane.querySelector('.nums .on'); if (on) { const r = on.parentElement; r.scrollLeft = on.offsetLeft - r.offsetLeft - r.clientWidth / 2 + 22; }
       tool.draw(); return true;
     }
+    const partRow = () => { const P = partsOf(pg, cur); return P ? `<div class="parts" role="group" aria-label="Parts of problem ${esc(nm(cur))}">${P.map((x, i) => `<button type="button" data-pt="${i}" class="${i === pt ? 'on' : ''}"${i === pt ? ' aria-current="true"' : ''}>${esc(x.n)}</button>`).join('')}</div>` : ''; };
     function draw() {
-      const list = D.p[pg] || [], nums = `<div class="nums" role="group" aria-label="Problems on this page">${list.map((_, j) => `<button type="button" data-j="${j}" class="${j === cur ? 'on' : ''}"${j === cur ? ' aria-current="true"' : ''}>${nm(j)}</button>`).join('')}</div>`;
+      const list = D.p[pg] || [], nums = `<div class="nums" role="group" aria-label="Problems on this page">${list.map((_, j) => `<button type="button" data-j="${j}" class="${j === cur ? 'on' : ''}"${j === cur ? ' aria-current="true"' : ''}>${nm(j)}</button>`).join('')}</div>` + partRow();
       if (!M) { pane.innerHTML = list.length ? `<h3>Pick a problem</h3>${nums}` : '<h3>No problems to open on this page</h3><p>The Tools tab works on every page.</p>'; return; }
       const tl = M.tools.map((t, i) => `<button type="button" data-t="${i}">${esc(A().toolName ? A().toolName(t.k) : t.k)}</button>`).join('');
       if (only && !M.steps.length) { if (!M.first && embed(nums)) return; if (M.own.length) M.steps = M.own; }
@@ -243,15 +259,16 @@
       pane.innerHTML = nums + `<div class="q">${M.line(last, k + 1)}</div><div class="pic">${s.pic || ''}</div><div class="no">Step ${k + 1} of ${n}</div>` +
         M.steps.slice(0, k).map((x, i) => `<div class="old"><i>${i + 1}</i><span>${x.say}${x.eq ? ` <span class="e">${x.eq}</span>` : ''}</span></div>`).join('') +
         `<div class="now" aria-live="polite"><div>${s.say}</div>${s.eq ? `<div class="e">${s.eq}</div>` : ''}</div>` +
-        `<div class="go"><button type="button" data-g="-1"${k || cur ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${last && cur === list.length - 1 ? ' disabled' : ''}>${last ? (cur < list.length - 1 ? `Problem ${nm(cur + 1)} ›` : 'Done') : 'Next step ›'}</button></div>` +
+        `<div class="go"><button type="button" data-g="-1"${k || cur || pt ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${last && isEnd() ? ' disabled' : ''}>${last ? nextName() : 'Next step ›'}</button></div>` +
         `<div class="tl"><b>★ Tools with these numbers</b><div>${tl}</div></div>`;
       const now = pane.querySelector('.now'); if (now.scrollIntoView && k) pane.querySelector('.go').scrollIntoView({ block: 'nearest' });
     }
     pane.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b || b.closest('.tool')) return;
       if (b.dataset.j) pick(pg, +b.dataset.j);
+      else if (b.dataset.pt) pick(pg, cur, +b.dataset.pt);
       else if (b.dataset.t) A().openTool(Object.assign({}, M.tools[+b.dataset.t]));
-      else if (b.dataset.g) { const g = +b.dataset.g; if (g > 0 && k < M.steps.length - 1) { k++; draw(); } else if (g > 0) pick(pg, cur + 1); else if (k) { k--; draw(); } else if (cur) { pick(pg, cur - 1); if (!tool) { k = Math.max(0, M.steps.length - 1); draw(); } } }
+      else if (b.dataset.g) { const g = +b.dataset.g; if (g > 0 && k < M.steps.length - 1) { k++; draw(); } else if (g > 0) next(); else if (k) { k--; draw(); } else if (cur || pt) { prev(); if (!tool) { k = Math.max(0, M.steps.length - 1); draw(); } } }
     });
     const tick = () => { tabName(); marks(); const p = api.page(); if (p !== pg && document.querySelector('.mw-n')) pick(p, D.p[p] && D.p[p].length ? 0 : -1); };
     setInterval(tick, 250); tick();

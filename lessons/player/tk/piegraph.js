@@ -5,6 +5,10 @@
      total  how many in all, when the graph shows percents or fractions     unit  '$' or a word    from  where slice 1 starts (degrees, 0 = top)
      ask    ['most'] ['least'] ['total'] ['frac', i] ['pct', i(, j)] ['val', i(, j)] ['not', i] ['cmp', i, j] ['diff', i, j]
             ['same'] ['is', v] ['pair', v] ['times', i, k] ['whose', n] ['deg', i]          (i, j: slice numbers from 0)
+            ['than', i, '1/4'] more or less than this fraction     ['whole', i, n] slice i is n: how many in all
+            ['each', d, 'deg' | 'n'] the circle in d equal parts: 1 part first, then the degrees of every slice, or how many (total)
+     fills  the slide's own colors, one for each slice: 'orange' 'blue' 'green' 'yellow' 'purple' 'pink' 'white'
+     fin    { say: 'words with [answer]', why, echo, eq: [label, answer] }   the last step in the problem's own words
    answer(cfg) gives the answer as text (also used by lessons/_kit/build_mw4k_p1.js to check every problem).
    Free use (Try it): tap a slice to light it up; the right side shows its fraction, percent and number. */
 (function (root) {
@@ -38,6 +42,9 @@
     if (w === 'times') { const k = fr(j); return find(val(i) * k[0] / k[1]).map(nm).join(' and '); }
     if (w === 'whose') { const k = v.findIndex(x => Math.abs(x * R.total - i) < 1e-6); return k < 0 ? '' : nm(k); }
     if (w === 'deg') return big(v[i] * 360) + '°';
+    if (w === 'than') { const d = v[i] - R.N(fr(j)); return Math.abs(d) < 1e-9 ? 'the same' : d < 0 ? 'less' : 'more'; }
+    if (w === 'whole') return big(j / v[i]);
+    if (w === 'each') return v.map((x, k) => `${nm(k)} ${j === 'deg' ? big(x * 360) + '°' : R.m(x * R.total)}`).join(', ');
     return '';
   }
   if (typeof module !== 'undefined' && module.exports) { module.exports = { read, answer }; return; }
@@ -47,9 +54,10 @@
   const { esc, NS, HELPBTN, size } = TK.util;
   const BLUE = '#1857b8', INK = '#1d2733', GREY = '#5b6675', W = 760, H = 390, CX = 200, CY = 196, RR = 180;
   const FILL = ['#ffd8b5', '#bbd7f5', '#cdeedb', '#fff0b8', '#dccff3', '#f9cfdc', '#cfe9ee', '#e4dccb'];
+  const HUE = { orange: 0, blue: 1, green: 2, yellow: 3, purple: 4, pink: 5 };
   function parse(c) {
-    c = c || {}; const ok = Array.isArray(c.vals) && c.vals.length > 1 && c.vals.every(v => fr(v)[0] > 0), o = { cats: ok ? c.cats || c.vals.map((v, i) => 'ABCDEFGH'[i]) : ['A', 'B', 'C'], vals: ok ? c.vals.slice(0, 8) : ['1/2', '1/4', '1/4'], u: c.u == null ? 'n' : c.u, total: +c.total || 0, unit: c.unit || '', from: +c.from || 0, ask: ok && Array.isArray(c.ask) ? c.ask : null };
-    if (!ok) o.u = ''; return Object.assign(o, { hi: [], side: [], cut: 0, draw: o.ask && o.ask[0] === 'deg' ? 0 : -1, bar: null, all: false, pick: -1 });
+    c = c || {}; const ok = Array.isArray(c.vals) && c.vals.length > 1 && c.vals.every(v => fr(v)[0] > 0), o = { cats: ok ? c.cats || c.vals.map((v, i) => 'ABCDEFGH'[i]) : ['A', 'B', 'C'], vals: ok ? c.vals.slice(0, 8) : ['1/2', '1/4', '1/4'], u: c.u == null ? 'n' : c.u, total: +c.total || 0, unit: c.unit || '', from: +c.from || 0, ask: ok && Array.isArray(c.ask) ? c.ask : null, fin: c.fin || null, fills: Array.isArray(c.fills) ? c.fills : null, ref: null };
+    if (!ok) o.u = ''; return Object.assign(o, { hi: [], side: [], cut: 0, draw: o.ask && (o.ask[0] === 'deg' || o.ask[0] === 'each' && o.ask[2] === 'deg') ? 0 : -1, bar: null, all: false, pick: -1 });
   }
 
   /* ---------------- Show me: hi = the lit slices, side = the lines at the right, cut = the circle in equal parts, bar = the whole as a bar */
@@ -57,9 +65,14 @@
   const AF = t => `<span class="dm-a"${/\//.test(t) ? ' style="display:inline-block;padding:.12em .4em .22em"' : ''}>${FR(t)}</span>`, BF = t => `<b>${FR(t)}</b>`;
   const mo = (q, svg) => { const c = [...svg.querySelectorAll('.pg-c')], h = [...svg.querySelectorAll('.pg-h')], n = [...svg.querySelectorAll('.pg-n')]; if (h.length) q.light(h); if (c.length) q.draw(c, { gap: Math.min(200, 1400 / c.length) }); if (n.length) q.appear(n, { gap: 380 }); };
   const boxed = t => esc(t).replace(/[\d.,]*\d/, m => `[[${m}]]`);   // Try it: the number as a box, its $ or % stays
+  // the last step in the problem's own words (True, "Circle b)")
   function plan(s) {
+    const p = plan0(s), f = s.fin; if (!p || !f) return p; const mk = t => esc(t).replace(/\[(.*?)\]/g, (m, x) => A(x)), L = p.steps[p.steps.length - 1];
+    L.say = mk(f.say) + SM.end(f.why, f.echo); if (f.eq) p.eq = d => `<span class="eq-op">${esc(f.eq[0])}</span>${SM.box(f.eq[1], d)}`; L.try = false; return p;
+  }
+  function plan0(s) {
     if (!s.ask) return null; const R = read(s), [w, i, j] = s.ask, nm = k => s.cats[k], ans = answer(s); if (!ans) return null;
-    const go = o => S => Object.assign(S, { hi: [], side: [], cut: 0, bar: null }, o), two = j != null && ['pct', 'val', 'frac'].includes(w), hs = two ? [i, j] : [i], who = two ? `${nm(i)} and ${nm(j)}` : nm(i), v = R.S.map(R.N), L = k => R.label(R.V[k]), sh = two ? add(R.S[i], R.S[j]) : R.S[i];
+    const go = o => S => Object.assign(S, { hi: [], side: [], cut: 0, bar: null, ref: null }, o), two = j != null && ['pct', 'val', 'frac'].includes(w), hs = two ? [i, j] : [i], who = two ? `${nm(i)} and ${nm(j)}` : nm(i), v = R.S.map(R.N), L = k => R.label(R.V[k]), sh = two ? add(R.S[i], R.S[j]) : R.S[i];
     const all = s.vals.map((x, k) => k), names = ans.split(' and '), idx = names.map(n => s.cats.indexOf(n)).filter(k => k >= 0), step = (say, o, t) => ({ say, run: go(o), mo, try: t }), tot = R.m(R.total);
     const box = ans, eq = (l, t = box) => d => `<span class="eq-op">${l} =</span>${SM.box(t, d)}`.replace(/>(\d+)\/(\d+)</, (m, a, b) => '>' + FR(a + '/' + b) + '<');
     const P = (hint, e, steps) => ({ kind: w, hint, eq: e, steps });
@@ -100,6 +113,27 @@
       const why = { same: 'The same number means the same size slice.', is: 'Every number on the graph belongs to one slice.', pair: 'Try the slices two at a time.', times: 'Find the first number. Then look for the new one.', whose: 'Write the part over the whole. Then find that slice.' }[w];
       return P('Read the number in every slice.', eq('It is'), [step(first, { hi: w === 'times' ? [i] : [], side: w === 'times' ? [[nm(i), L(i)], ['Look for', tv]] : [] }), step('Read the number in every slice.', { hi: idx, side: idx.map(q => [nm(q), L(q)]) }, tapIt({ same: 'Tap two slices with the same number.', pair: `Tap two slices that make ${B(f(i))}.`, is: `Tap ${idx.length > 1 ? `${idx.length} slices that say` : 'the slice that says'} ${BF(f(i))}.` }[w] || (idx.length > 1 ? `Tap ${idx.length} slices with that number.` : 'Tap the slice with that number.'), idx, 'Read the number in every slice.')), step(`${w === 'pair' ? `${idx.map(L).join(' + ')} = ${f(i)}. ` : ''}It is ${A(ans)}.` + SM.end(why, 'Read every slice. / Find the match.'), { hi: idx, side: idx.map(q => [nm(q), L(q)]).concat([['', ans, 1]]) }, false)]);
     }
+    const cap = t => t[0].toUpperCase() + t.slice(1), Nm = k => esc(cap(nm(k))), Who = who ? esc(cap(who)) : '', cnt = n => `${n} part${n === 1 ? '' : 's'}`;
+    if (w === 'than') {
+      const f = fr(j), d = lcm(R.S[i][1], f[1]), n = R.S[i][0] * d / R.S[i][1], m = f[0] * d / f[1], sign = ans === 'the same' ? 'the same as' : ans + ' than';
+      return P(`Find ${j} of the circle first.`, d => `<span class="eq-op">${Who} is</span>${SM.box(`${ans} than ${j}`, d)}`, [step(`Find ${B(who)}. The circle has ${B(d)} equal parts.`, { hi: hs, cut: d }, find),
+        step(`${FR(j)} of ${d} parts is ${B(cnt(m))}.`, { hi: [], cut: d, ref: [i, m / d], side: [[j, cnt(m)]] }, { ask: `${FR(j)} of ${d} parts is [[${m}]] part${m === 1 ? '' : 's'}.` }),
+        step(`${Who} is ${B(cnt(n))}. ${n} is ${sign} ${m}, so it is ${A(ans)} ${ans === 'the same' ? 'as' : 'than'} ${FR(j)}.` + SM.end('Count equal parts. Then compare.', `${{ '1/2': 'Half', '1/3': '1 third', '1/4': '1 fourth' }[j] || j} is ${cnt(m)}. / ${n} is ${sign} ${m}.`), { hi: hs, cut: d, ref: [i, m / d], side: [[j, cnt(m)], [who, cnt(n)], ['', `${ans} ${ans === 'the same' ? '' : 'than ' + j}`.trim(), 1]] }, { ask: `${Who} is ${cnt(n)}. ${n} is [[less|more:${ans}]] than ${m}.` })]);
+    }
+    if (w === 'whole') {
+      const n = R.S[i][0], d = R.S[i][1], one = big(j / n), u = s.unit && s.unit !== '$' ? ' ' + s.unit : '';
+      return P('Find 1 part first.', eq('In all'), [step(`Find ${B(who)}. It is ${B(j + u)}.`, { hi: hs, side: [[who, String(j)]] }, find),
+        step(`Cut the circle into ${B(d)} equal parts. ${Who} is ${cnt(n)}, so 1 part is ${B(one)}.`, { hi: hs, cut: d, side: [[who, String(j)], ['1 part', one]], bar: { den: d, num: n, one } }, { ask: `The circle has ${d} equal parts. ${Who} is ${cnt(n)}, so 1 part is [[${one}]].` }),
+        step(`All ${d} parts: ${d} × ${one} = ${A(ans)}${esc(u)}.` + SM.end('Every equal part has the same number.', `1 part is ${one}. / ${d} parts are ${ans}.`), { hi: all, cut: d, side: [[who, String(j)], ['1 part', one], ['In all', ans, 1]], bar: { den: d, num: d, one } })]);
+    }
+    if (w === 'each') {
+      const d = i, deg = j === 'deg', top = deg ? 360 : R.total, m = x => deg ? big(x) + '°' : R.m(x), one = top / d, k = R.S.map(f => f[0] * d / f[1]), val = q => m(k[q] * one), rest = all.slice(1), D = q => deg ? { draw: q } : {}; if (k.some(x => x % 1)) return null;
+      const ln = q => [nm(q), val(q)], how = q => `${Nm(q)}: ${k[q] === 1 ? '1 part' : `${k[q]} × ${m(one)}`} = ${B(val(q))}`;
+      return P('Find 1 part first.', eq('1 part', m(one)), [step(`The whole is ${B(m(top))}. It has ${B(d)} equal parts. ${big(top)} ÷ ${d} = ${B(m(one))}, so 1 part is ${m(one)}.`, { cut: d, side: [['The whole', m(top)], ['1 part', m(one)]], ...D(0) }, { ask: `The whole is ${m(top)}. It has ${d} equal parts. ${big(top)} ÷ ${d} = ${boxed(m(one))}.` }),
+        step(`${Nm(0)} is ${cnt(k[0])}: ${k[0]} × ${m(one)} = ${B(val(0))}.`, { hi: [0], cut: d, side: [['1 part', m(one)], ln(0)], ...D(1) }, { ask: `${Nm(0)} is ${cnt(k[0])}: ${k[0]} × ${m(one)} = ${boxed(val(0))}.` }),
+        step(rest.map(how).join('. ') + '.', { hi: rest, cut: d, side: all.map(ln), ...D(all.length) }, false),
+        step(all.map(q => `${q ? esc(nm(q)) : Nm(q)} ${A(val(q))}`).join(', ') + '.' + SM.end(`${all.map(val).join(' + ')} = ${m(top)}. That is the whole.`, 'Find 1 part first. / Then count the parts.'), { cut: d, side: all.map(q => [...ln(q), 1]), ...D(all.length) }, false)]);
+    }
     if (w === 'deg') { const f = F(R.S[i]); return P('The whole circle is 360°.', eq(esc(nm(i))), [step(`Find the whole: ${all.map(L).join(' + ')} = ${B(tot)}. The whole circle is ${B('360°')}.`, { draw: i, side: [['The whole', tot], ['Circle', '360°']] }), step(`${esc(nm(i))} is ${esc(L(i))} of ${esc(tot)}. That is ${BF(f)} of the circle.`, { draw: i, side: [[nm(i), f], ['Circle', '360°']] }, { ask: `${esc(nm(i))} is ${boxed(L(i))} of ${esc(tot)}.` }), step(`${FR(f)} of 360° = ${A(ans)}. Measure ${ans} and draw the slice.` + SM.end(`360 ÷ ${R.S[i][1]}${R.S[i][0] > 1 ? ' × ' + R.S[i][0] : ''} = ${ans.replace('°', '')}.`, `The circle is 360 degrees. / This slice is ${ans.replace('°', '')}.`), { draw: i + 1, hi: [i], side: [[nm(i), f], ['Angle', ans, 1]] })]); }
     return null;
   }
@@ -113,13 +147,13 @@
     if (n < deg.length) g += `<circle cx="${CX}" cy="${CY}" r="${RR}" fill="#fff" stroke="${INK}" stroke-width="4"/><circle cx="${CX}" cy="${CY}" r="5" fill="${INK}"/><path d="M${CX} ${CY}V${CY - RR}" stroke="${INK}" stroke-width="4"/>`;
     deg.forEach((d, i) => {
       if (i >= n) { a += d; return; } const [x, y] = at(a, RR), [u, v] = at(a + d, RR), on = hi.includes(i), p = `M${CX} ${CY}L${x.toFixed(1)} ${y.toFixed(1)}A${RR} ${RR} 0 ${d > 180 ? 1 : 0} 1 ${u.toFixed(1)} ${v.toFixed(1)}Z`, mid = a + d / 2;
-      g += `<path data-pt="${i}" ${on ? 'class="pg-h"' : ''} d="${p}" fill="${FILL[i % 8]}" stroke="${INK}" stroke-width="3" stroke-linejoin="round" ${hi.length && !on ? 'fill-opacity=".45"' : ''}/>`; if (on) lit += `<path d="${p}" fill="none" stroke="${INK}" stroke-width="8" stroke-linejoin="round" pointer-events="none"/>`;
+      g += `<path data-pt="${i}" ${on ? 'class="pg-h"' : ''} d="${p}" fill="${s.fills ? s.fills[i] === 'white' ? '#fff' : FILL[HUE[s.fills[i]] || 0] : FILL[i % 8]}" stroke="${INK}" stroke-width="3" stroke-linejoin="round" ${hi.length && !on ? 'fill-opacity=".45"' : ''}/>`; if (on) lit += `<path d="${p}" fill="none" stroke="${INK}" stroke-width="8" stroke-linejoin="round" pointer-events="none"/>`;
       const lab = s.draw >= 0 ? (d < 40 ? '' : Math.round(d * 100) / 100 + '°') : R.label(R.V[i]), rr = d < 30 ? RR * .76 : d < 60 ? RR * .68 : RR * .6, [lx, ly] = at(mid, rr), w = s.cats[i], half = Math.min(d >= 180 ? 160 : 2 * rr * Math.sin(Math.min(90, d / 2) * Math.PI / 180) * (Math.abs(Math.cos(mid * Math.PI / 180)) > .7 || d > 90 ? 1 : 1.3) + 10, 170), words = w.length > 9 && w.includes(' ') ? w.split(' ') : [w], long = Math.max(...words.map(z => z.length)), fs = Math.max(13, Math.min(21, half / (long * .62))), tall = /\//.test(lab), lh = fs * 1.08, h = words.length * lh + (lab ? (tall ? 40 : 24) : 0); let ty = ly - h / 2 + lh / 2;
       const rim = d < 22; if (rim) { const [ox, oy] = at(mid, RR * .62); top += V(ox, oy, lab || '', tall ? 14 : 16, INK) ; top += T(...at(mid, RR * .84), words.join(' ').slice(0, 9), 13, INK); }
       else { words.forEach(z => { top += T(lx, ty, z, fs, INK, s.cut ? 'paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round"' : ''); ty += lh; }); if (lab) top += V(lx, ty + (tall ? 9 : 2), lab, tall ? 17 : 21, INK); }
       a += d;
     });
-    g += lit; if (s.cut) for (let i = 0; i < s.cut; i++) { const [x, y] = at(s.from + i * 360 / s.cut, RR); g += `<path class="pg-c" d="M${CX} ${CY}L${x.toFixed(1)} ${y.toFixed(1)}" stroke="${BLUE}" stroke-width="3.5" fill="none" pointer-events="none"/>`; }
+    g += lit; if (s.ref) { const b = s.from + deg.slice(0, s.ref[0]).reduce((x, y) => x + y, 0), e = s.ref[1] * 360, [x, y] = at(b, RR), [u, v] = at(b + e, RR); g += `<path class="pg-n" d="M${CX} ${CY}L${x.toFixed(1)} ${y.toFixed(1)}A${RR} ${RR} 0 ${e > 180 ? 1 : 0} 1 ${u.toFixed(1)} ${v.toFixed(1)}Z" fill="none" stroke="#c2600f" stroke-width="9" stroke-dasharray="16 9" pointer-events="none"/>`; } if (s.cut) for (let i = 0; i < s.cut; i++) { const [x, y] = at(s.from + i * 360 / s.cut, RR); g += `<path class="pg-c" d="M${CX} ${CY}L${x.toFixed(1)} ${y.toFixed(1)}" stroke="${BLUE}" stroke-width="3.5" fill="none" pointer-events="none"/>`; }
     g += top;
     let S = s.side || []; if (s.pick >= 0) { const i = s.pick, f = R.S[i]; S = [[s.cats[i], R.u ? R.label(R.V[i]) : F(f)], ['Fraction', F(f)], ['Percent', (R.N(f) * 100 % 1 ? '≈ ' : '') + +(R.N(f) * 100).toFixed(1) + '%']].concat(R.total && R.u !== 'n' ? [['How many', R.m(+(R.N(f) * R.total).toFixed(2))]] : []); }
     if (s.all && s.ask && !fin0) S = [['Answer', answer(s), 1]];
