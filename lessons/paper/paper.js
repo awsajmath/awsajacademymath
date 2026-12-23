@@ -385,7 +385,10 @@
     }
     if (d.versions) Object.keys(d.versions).forEach(v => { const V = d.versions[v] || {};
       Object.keys(V.forms || {}).forEach(f => { const F = V.forms[f];
-        out.push({ id: v + '/' + f, name: F.name, version: V.name, paper: F.paper, key: F.key, minutes: F.minutes, items: (F.items || []).map(x => Object.assign({}, x)) }); }); });
+        // a unit's Before form opens with Part 1 (the key skills at earlier grades), as its paper does; Part 2 numbers on from it
+        const p1 = f === 'pre' && d.part1 && Array.isArray(d.part1.items) ? d.part1.items : [];
+        out.push({ id: v + '/' + f, name: F.name, version: V.name, paper: F.paper, key: F.key, minutes: F.minutes,
+          items: p1.map(x => Object.assign({}, x, { _sec: 'Part 1' })).concat((F.items || []).map((x, i) => Object.assign({}, x, p1.length ? { _sec: 'Part 2', n: p1.length + i + 1 } : {}))) }); }); });
     if (d.forms && !d.versions) Object.keys(d.forms).forEach(f => { const F = d.forms[f] || {}, items = [], secs = F.sections || [{ items: F.items || [] }];
       secs.forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: secs.length > 1 ? s.title || '' : '' }))));
       const paper = F.paper || (d.paper && typeof d.paper === 'object' ? d.paper[f] : '') || '';
@@ -1008,6 +1011,50 @@
     const ans = ch[ai] != null && !isSvg(ch[ai]) ? plain(ch[ai]) : plain(it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer == null ? '' : it.answer);
     return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, st ? { psteps: st } : {});
   }
+  /* ---------------------------------------------------------------- 1c. help on an assessment (Tim, 23 Dec: "all assessments should be able
+     to use tools, show me, and step by step animations for all problems"), &help=1. lessons/tests/help/<folder>.json names
+     the lesson problem each question comes from: {"<question id>": {l: "<lesson>", q: "youdo-3"}}. That problem's guide note
+     (Best tools, Make it, See it), its written steps (steps-write) and the problem as its lesson shows it are read from
+     the lesson itself, so a corrected lesson corrects the assessment too. A question with other numbers than its lesson has
+     its own card, write and ask in the file. Built by lessons/_kit/build_assess_help.py. */
+  const lessonOf = {};
+  function lessonHelp(slug) {
+    return lessonOf[slug] || (lessonOf[slug] = Promise.all([
+      fetch(site('lessons/' + slug + '/')).then(r => r.ok ? r.text() : ''),
+      fetch(site('lessons/steps-write/' + slug + '.json')).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    ]).then(([html, write]) => ({ L: window.awsajLessonOf(html) || {}, doc: new DOMParser().parseFromString(html, 'text/html'), write })).catch(() => null));
+  }
+  // a You Do or Exit problem on its lesson's slides (as places() in player/probsteps.js finds it)
+  function lessonProblem(X, key) {
+    const secs = [...X.doc.querySelectorAll('#stage > section')], GP = X.L.guideProblems || {}, lab = (GP[key] || {}).label || '', part = key.split('-')[0];
+    const bar = s => { const b = s.querySelector(':scope > .bar'); return b ? b.textContent.trim() : ''; };
+    const at = re => { const m = re.exec(lab); return m ? +m[1] - 1 : -1; }, count = re => Object.keys(GP).filter(k => re[0].test(k) && re[1].test(GP[k].label || '')).length;
+    let list = [], i = -1, n = 0, at0 = '';
+    if (/^Extra Practice \d/.test(lab)) { i = at(/^Extra Practice (\d+)/); n = count([/./, /^Extra Practice \d+/]); list = secs.filter(s => s.dataset.sec === 'You Do' && /^Extra Practice/.test(bar(s))); }
+    else if (part === 'youdo') {
+      i = at(/^You Do (\d+)/); n = count([/^youdo-/, /^You Do \d+/]);
+      const yl = secs.find(s => s.dataset.sec === 'You Do' && s.querySelector('.ylist') && !s.querySelector('.ylist.ans'));
+      list = yl ? [...yl.querySelectorAll('.ylist > li')] : []; at0 = '.ylist > li';
+      if (list.length !== n) { list = secs.filter(s => s.dataset.sec === 'You Do' && s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s))); at0 = ''; }
+    } else if (part === 'exit') { i = at(/^Exit (\d+)/); n = count([/^exit-/, /^Exit \d+/]); const e = secs.find(s => s.dataset.sec === 'Exit'); at0 = '.egrid > .ecell'; list = e ? [...e.querySelectorAll(at0)] : []; }
+    else if (part === 'pre') { const c = secs.find(s => s.dataset.sec === 'Check' && s.querySelector('.ccell') && !s.querySelector('.aval')), ks = Object.keys(GP).filter(k => /^pre-/.test(k)).map(k => +k.slice(4)).sort((a, b) => a - b);
+      at0 = '.cgrid > .ccell'; list = c ? [...c.querySelectorAll(at0)] : []; n = ks.length; i = ks.indexOf(+key.slice(4)); }
+    const e = list.length === n ? list[i] : null;
+    return e ? { html: e.closest('section').outerHTML, at: at0, i } : { html: '' };   // its slide, and where the problem is on it
+  }
+  async function helpFor(src, F) {
+    let H; try { H = await getJSON(site(src.replace(/^\/+/, '').replace(/([^/]+)\/items\.json$/, 'help/$1.json'))); } catch (e) { return null; }
+    const out = {};
+    await Promise.all(F.items.map(async it => {
+      const h = H[it.id]; if (!h) return;
+      const X = h.l ? await lessonHelp(h.l) : null, g = X && (X.L.guideProblems || {})[h.q];
+      const card = h.card || (g && g.html) || ''; if (!card) return;
+      const at = X && !h.ask ? lessonProblem(X, h.q) : { html: h.ask || '' };
+      out[it.id] = { card, write: h.write || (h.ask ? null : X && X.write[h.q]) || null,
+        ask: { id: h.id || (X && X.L.id) || '', grade: h.grade || (X && X.L.grade) || '', title: h.title || (X && X.L.title) || '', slug: h.l || '', q: h.q || '', html: at.html, at: at.at || '', i: at.i || 0 } };
+    }));
+    return out;
+  }
   const paperFile = src => { const m = /(?:^|\/)lessons\/papers\/([^/]+)\/([^/]+)\.json$/.exec(src || ''); return m ? m[1] + '/' + m[2] : ''; };
   function build(d, F, isKey, srcPath, cells, nav, flu, help) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
@@ -1019,7 +1066,7 @@
     const xtra = F.items.map(it => !!it._extra), nMain = xtra.filter(x => !x).length, nX = items.length - nMain;
     const label = (o, i) => (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
     const stage = [], notes = [], GS = [], GI = [], GP = {}, WR = {}, AS = {};
-    const grade = A.grade || (d.grades && (d.grades.length === 1 || help) ? d.grades[d.grades.length - 1] : '');   // a strand assessment covers many grades: with help on, the pictures need one (its highest)
+    const grade = A.grade || (d.grades && (d.grades.length === 1 || help) ? d.grades[d.grades.length - 1] : '');   // a strand assessment covers many grades: with help on, the page's is the highest (each question's pictures use its own: L.paper.asks)
     // title slide
     stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
       `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
@@ -1044,7 +1091,7 @@
       const g = H ? `<div class="gq"><div class="gqh">${esc(lab)}</div>${H.card}</div>` : guideFor(o, T, isKey, lab);
       if (H && H.write) WR[k] = H.write;
       if (H && H.ask) AS[k] = H.ask;
-      GS.push(g); GI.push(''); GP[k] = isKey || H || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
+      GS.push(g); GI.push(''); GP[k] = isKey || H || /warm|home|exit/i.test(A.kind || '') ? paperProb(H ? Object.assign({}, F.items[i], { steps: null, solution: null }) : F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
       notes.push(esc(o.read_aloud || words0(o)));
     });
     const L = {
@@ -1664,8 +1711,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
     let flu = null;
     if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
-    let help = null;
-    if (Q.get('help') === '1' && !F.generic) { try { help = await getJSON(site(src.replace(/^\/+/, '').replace(/([^/]+)\/items\.json$/, 'help/$1.json'))); } catch (e) { help = null; } }
+    const help = Q.get('help') === '1' && !F.generic ? await helpFor(src, F) : null;
     const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu, help);
     document.open(); document.write(html); document.close();
   })();

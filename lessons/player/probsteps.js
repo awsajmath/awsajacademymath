@@ -30,6 +30,22 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const icon = n => { const I = window.AwsajIcons; return I && I.has && I.has(n) ? I.svg(n, { cls: 'lu' }) : ''; };
 
+  /* an assessment question with help on (lessons/paper/paper.js, L.paper.asks): the problem as its lesson shows it. Its lesson slide
+     is kept off the screen, and the types (cpa_types.js) and the Steps read the problem there, as they do in the lesson:
+     AwsajAsk(q) = {el, tpl, slug, q, id, grade, title}, or null when the question has none. */
+  const ASKS = {};
+  window.AwsajAsk = q => {
+    if (q in ASKS) return ASKS[q];
+    const a = L.paper && L.paper.asks && L.paper.asks[q]; if (!a || !a.html || !document.body) return a ? null : (ASKS[q] = null);
+    const h = document.createElement('div'); h.className = 'ask-src'; h.setAttribute('aria-hidden', 'true'); h.inert = true;
+    h.style.cssText = 'position:fixed;left:-20000px;top:0;width:1600px;height:900px;visibility:hidden;pointer-events:none'; h.innerHTML = a.html;
+    const sec = h.firstElementChild; if (!sec) return (ASKS[q] = null);
+    sec.style.display = 'block'; document.body.appendChild(h);
+    const L0 = a.at ? [...sec.querySelectorAll(a.at)] : [], el = a.at ? L0[a.i] : sec, tpl = el && el.tagName === 'LI' ? [...sec.querySelectorAll('template.ypop')][a.i] || null : null;
+    return (ASKS[q] = el ? Object.assign({}, a, { el, tpl }) : null);
+  };
+  let ASK = null;   // the ask of the problem whose steps are being made
+
   /* ---------------------------------------------------------------- colors: one per role (PROBSTEPS.md) */
   const C = {
     given: '#1565C0',          // the numbers given in the problem (grid blue x): + underline
@@ -3361,7 +3377,7 @@
     return '';
   }
   function cardPicHTML(it) {
-    const pic = it.el && it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .wvis svg, .ymini svg, .vis svg, .pvis img, .cvis img, .evis img, .wvis img, :scope > svg, :scope > img');
+    const from = it.ask ? it.ask.el : it.el, pic = from && from.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .wvis svg, .ymini svg, .vis svg, .pvis img, .cvis img, .evis img, .wvis img, :scope > svg, :scope > img');
     if (!pic || pic.closest('.pm, button')) return '';
     const c = pic.cloneNode(true); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
     c.classList.add('ps-ownpic'); c.removeAttribute('width'); c.removeAttribute('height');
@@ -3465,8 +3481,8 @@
   const HW = { hop: 'jump', hops: 'jumps', hopped: 'jumped', hopping: 'jumping' };
   const house = t => String(t).replace(/\b([Hh])(op|ops|opped|opping)\b/g, (m, h, r) => { const w = HW['h' + r]; return h === 'H' ? w[0].toUpperCase() + w.slice(1) : w; })
     .replace(/\b([Ll])ots of\b/g, (m, l) => (l === 'L' ? 'Groups' : 'groups') + ' of')
-    .replace(/\b(\d+) over (\d+)\b/g, (m, n, d) => fracLesson() ? `${n}/${d}` : m);   // a fraction lesson's "1 over 4" is written 1/4 (stacked)
-  const fracLesson = () => { const L = window.LESSON || {}; return /fraction|half|halves|third|quarter|fourth|tenth|hundredth|equal parts|whole/i.test(String(L.title || '') + ' ' + String(L.slug || location.pathname)); };
+    .replace(/(?<![\d,])(\d+) over (\d+)\b(?!,\d)/g, (m, n, d) => fracLesson() ? `${n}/${d}` : m);   // a fraction lesson's "1 over 4" is written 1/4 (stacked)
+  const fracLesson = () => { const L = window.LESSON || {}; return /fraction|half|halves|third|quarter|fourth|tenth|hundredth|equal parts|whole/i.test(ASK ? ASK.title + ' ' + ASK.slug : String(L.title || '') + ' ' + String(L.slug || location.pathname)); };
   // fractions in the notes stacked (numerator over denominator), the numbers keep their colours
   const stackFr = h => String(h).replace(/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)[\/\u2044]((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)(?![\d/\u2044])/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
     .replace(/((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)\s*\u2044\s*((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
@@ -3584,17 +3600,18 @@
   async function resolve(it) {
     if (it.data) return it.data;
     try { it.el.awsajQ = it.q; } catch (e) { }   // the type gaps-g4-g5 finds the problem's own pictures by it
-    const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
+    const ask = it.ask, from = ask ? ask.el : it.el, tpl = ask ? ask.tpl : it.tpl;   // an assessment question is read as its lesson shows it
+    const tnode = tpl ? (() => { const d = document.createElement('div'); d.appendChild(tpl.content.cloneNode(true)); return d; })() : from;
     // the steps, their source and the picture come from the problem as main reads it (text, ans); what the Steps show then
     // reads it again with its fractions and decimals as on the slide (shownText, shownAns; Tim, 10 Dec)
     const text = textOf(tnode, true), shownText = it.text = textOf(tnode);
     it.boxes = boxesOf(tnode);
-    const ansNode = it.ansEl || (it.ans ? null : it.el.querySelector('.answer'));
-    const ans = it.ans || (ansNode || {}).textContent || '', shownAns = ansNode ? textFr(ansNode) : ans;
+    const ansNode = it.ansEl || (ask && from.querySelector('.answer')) || (it.ans ? null : it.el.querySelector('.answer'));
+    const ans = (ask && ansNode ? ansNode.textContent : it.ans) || (ansNode || {}).textContent || '', shownAns = ansNode ? textFr(ansNode) : ans;
     // the sources in turn (engine, paper, guide, the problem itself); one whose steps do not fit the card (another problem's
     // numbers, an answer that is not the card's) is skipped; when none fits the problem has no Steps and is listed to fix
     // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
-    const card = { el: it.el, tpl: it.tpl, ans };
+    const card = { el: from, tpl, ans };
     const cands = [
       async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => { const p = String(t).split(/\s*\|\|\s*/); return p.length > 1 ? { text: p.join(' '), split: p[0] } : { text: t }; }), type: it.m ? it.m.type : '', write: w } : null; },
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
@@ -3633,7 +3650,7 @@
       const tf = (ansT.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase()), tfL = (lt.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase());
       const dg = t => String(t).replace(/^\s*(for example|e\.g\.)\s*/i, '').replace(/\D/g, ''), sameD = dg(ansT).length > 1 && dg(lt).includes(dg(ansT));   // fractions read two ways (8⁄14 and 814)
       if ((!an.every(x => ln.some(y => near(x, y))) && !sameD) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
-    if (!src.example) cardExtras(src, it.el);
+    if (!src.example) cardExtras(src, from);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
     // M16: a money or decimal + / − goes in columns even where the lesson's own steps were kept in words
     if (!src.example) src.decText = shownText;   // the problem as shown: its decimals whole (the main reading can drop the digits after a slide point)
@@ -3656,7 +3673,7 @@
     // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
     if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
     SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
-    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
+    SKIPN = skipOf(src); ASK = ask || null; let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; ASK = null; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
     if (!pvw && src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
     // a two-part story whose steps draw one bar: the bar is the picture, not part 1 worked out in columns from the first step
@@ -3674,7 +3691,7 @@
       const own = cardPicHTML(it);   // only when the card has its own picture to show instead (never a blank side)
       // a number line only where the lesson's method is one (quality check round 3, 11 Dec: 20 of 40 runs drew a line for a
       // bar, column, part-whole, fraction or shape method): counting on or back, jumps, make 10, 1 more or less
-      const allT = src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt, slug = String((window.LESSON || {}).slug || location.pathname);
+      const allT = src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt, slug = it.ask ? it.ask.slug : String((window.LESSON || {}).slug || location.pathname);
       const lineWay = /number ?line|\bjump|\bhop|count(?:s|ing)? (?:on|back|up|in \d|by \d)|skip[- ]count|make (?:a )?(?:10|ten)\b|next (?:10|ten|hundred|100)|bridg|\b\d+ (?:more|less) than\b|\b(?:more|less) than \d/i.test(allT)
         || /number-line|counting|count-|1-more|1-less|more-and-less|more-or-less|across-a?-?10|making-10|make-10|add-10s|subtract-10s/.test(slug)
         // equal jumps for repeated addition (4 + 4 + 4) unless the steps work with groups
@@ -5363,11 +5380,12 @@
       const q = key.replace(/^prereq-/, 'pre-');
       const m = (R2.list || []).find(x => x.q === q && x.cl);
       const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', ansEl: pl.ansEl || null, tpl: pl.tpl || null, m: m || null, guide: guideSteps(q, false, pl), paper: ownPaper(q) };
+      it.ask = window.AwsajAsk(q);
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = async () => {
       // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
-      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && w.pic && (w.steps || []).length); }
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || L.paper) && (w.steps || []).length); }
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;

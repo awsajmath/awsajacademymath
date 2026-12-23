@@ -363,7 +363,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     + 'g2-multiples-of-5-and-10:ido-0 g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange:wedo-0 g4-square-numbers:ido-0 g4-square-numbers:wedo-0 g4-square-numbers:youdo-0 g3-two-step-word-problems-with-the-four-operations:wedo-3 g4-solve-problems-with-multiplication-and-division:wedo-2 g1-four-operations-with-lengths-and-heights:wedo-3 g2-multiply-by-8:wedo-1 g3-perimeter-of-a-rectangle:wedo-3').split(' '));
   function ttaOwn(S, t, el) {
     const sv = ttaOwnPic(el); if (!sv || sv.tagName.toLowerCase() !== 'svg') return null;
-    const slug = (/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), key = `${slug}:${el.awsajQ}`, L = S.length - 1, num = (e, k) => parseFloat(e.getAttribute(k)) || 0;
+    const A = el.awsajAsk, slug = A ? A.slug : (/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), key = `${slug}:${A ? A.q : el.awsajQ}`, L = S.length - 1, num = (e, k) => parseFloat(e.getAttribute(k)) || 0;
     const rects = c => [...c.querySelectorAll('rect')].map(e => ({ e, x: num(e, 'x'), y: num(e, 'y'), w: num(e, 'width'), h: num(e, 'height') })), texts = c => [...c.querySelectorAll('text')].map(e => ({ e, s: e.textContent.trim(), x: num(e, 'x'), y: num(e, 'y') })).filter(z => z.s);
     const T0 = texts(sv), empt = c => { const T1 = texts(c); return rects(c).filter(q => /^(white|#fff(fff)?)$/i.test(q.e.getAttribute('fill') || '') && q.e.getAttribute('stroke') && q.w >= 24 && q.h >= 24 && !q.e.getAttribute('stroke-dasharray') && !T1.some(z => z.x > q.x - 2 && z.x < q.x + q.w + 2 && z.y > q.y && z.y < q.y + q.h + 4)); };
     const E0 = empt(sv), all = T0.map(z => z.s).join('|'), sc = ttaScenes(S, t), ansT = S[L], corr = slug === 'g3-correspondence-problems' && /Shirts|\+|honey/.test(all);
@@ -32505,7 +32505,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   const ghFp = t => { let h = 5381; for (const c of String(t).toLowerCase().replace(/[^a-z0-9]/g, '')) h = (h * 33 + c.charCodeAt(0)) % 4294967291; return h.toString(36); };
   // the lesson's entries: the same file the Write it steps come from (probsteps.js), read once
-  let ghData = window.AWSAJ_STEPS_WRITE || null;
+  let ghData = window.AWSAJ_STEPS_WRITE || ((window.LESSON || {}).paper || {}).write || null;   // an assessment with help on carries its questions' entries (lessons/paper/paper.js)
   (function () { if (ghData || !/^(PK\d?|K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
@@ -32532,11 +32532,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // an assessment question with help on (lessons/paper/paper.js): the types read the problem as its lesson shows it (LESSON.paper.asks:
   // the lesson's id, grade and title, and the problem in the lesson's own words), then the page's own values go back
   function forProblem(el, ctx) {
-    const L = window.LESSON || {}, a = L.paper && L.paper.asks && el && L.paper.asks[(el.dataset || {}).q || el.awsajQ];
+    const L = window.LESSON || {}, a = L.paper && L.paper.asks && el && window.AwsajAsk ? window.AwsajAsk((el.dataset || {}).q || el.awsajQ) : null;
     if (!a) return forProblemHere(el, ctx);
-    const was = { id: L.id, grade: L.grade, title: L.title }, sec = document.createElement('section'); sec.innerHTML = a.html || ''; sec.awsajQ = el.awsajQ;
+    const was = { id: L.id, grade: L.grade, title: L.title };
+    a.el.awsajQ = el.awsajQ; a.el.awsajAsk = a;
     Object.assign(L, { id: a.id || L.id, grade: a.grade || L.grade, title: a.title || L.title });
-    try { return forProblemHere(a.html ? sec : el, Object.assign({}, ctx, { grade: L.grade })); } finally { Object.assign(L, was); }
+    try { return forProblemHere(a.el, Object.assign({}, ctx, { grade: L.grade })); } finally { Object.assign(L, was); }
   }
   function forProblemHere(el, ctx) {
     const out = [];
