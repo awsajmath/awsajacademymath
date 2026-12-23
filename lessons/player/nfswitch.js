@@ -110,7 +110,7 @@
 .fdw .fdlad button.at{background:#F6C96A}
 .fdw .fdlad button.done{background:#B9D2AE}
 .fdw .fdlad button.cur{outline:3px solid #1F4E8C;outline-offset:1px}
-.fdw .fdnote{font:500 13px Lexend,sans-serif;color:#55606C}`;
+.fdw .fdnote{font:500 13px Lexend,sans-serif;color:#55606C;padding-left:24px}`;
   function doorsHtml(c) {
     const { I, esc: e, D, lv, lessonLevel } = c, N = D.levels.length, lvN = lv ? lv.l : lessonLevel;
     const skills = (lv ? lv.skills : []).slice(0, 6).map((id, i) => {

@@ -239,7 +239,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .ccol{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%;padding:16px}.nf .ctrk{display:flex;gap:10px;align-items:center;justify-content:center}
 .nf .cst,.nf .cgo{width:92px;height:92px;border-radius:50%;background:#1F4E8C;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 34px Andika,Lexend;flex:none}.nf .cst small,.nf .cgo{font:700 13px Lexend;letter-spacing:.08em;text-transform:uppercase}.nf .cgo{background:none;color:#1F4E8C}
 .nf .ctl{min-width:84px;height:72px;border:2px solid #9DB0C8;border-radius:12px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 26px Andika,Lexend;padding:0 8px;color:#1C2733;flex:none}.nf .ctl small{font:400 14px Lexend;color:var(--mute)}
-.nf .ctl.now{background:#F6C96A;border-color:#1A1614}.nf .ctl.todo{border-style:dashed;color:#8A9BB3}.nf .ctl.cr{min-width:clamp(140px,9.5vw,190px);height:clamp(132px,17vh,184px);gap:2px;font-size:clamp(26px,3vh,34px)}.nf .ctl.cr b{font:700 clamp(46px,5.6vh,64px)/1.1 Andika,Lexend;color:#8A9BB3}.nf .ctl.cr.on b{color:#C62828}.nf .ctl.cr.now{background:#FFF4DC}
+.nf .ctl.now{background:#F6C96A;border-color:#1A1614}.nf .ctl.todo{border-style:dashed;color:#6B7D96}.nf .ctl.cr{min-width:clamp(140px,9.5vw,190px);height:clamp(132px,17vh,184px);gap:2px;font-size:clamp(26px,3vh,34px)}.nf .ctl.cr b{font:700 clamp(46px,5.6vh,64px)/1.1 Andika,Lexend;color:#6B7D96}.nf .ctl.cr.on b{color:#C62828}.nf .ctl.cr.now{background:#FFF4DC}
 .nf .cbig{font-size:200px;line-height:1.05;white-space:nowrap;color:#1F4E8C;max-width:100%}.nf .csay{font:400 26px Lexend;color:#38424D;text-align:center}
 .nf .mk1 .bigf{line-height:1.1;white-space:nowrap}
 .nf .stf b.o{border:2.5px solid #1C2733;background:#fff;box-sizing:border-box}
@@ -374,7 +374,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .rdkinds8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .nf .rdkind{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:112px;min-width:0;padding:12px 14px;background:#fff;border:3px solid #D6CDBD;border-top:8px solid var(--kc);border-radius:12px;font-family:var(--rdf);color:var(--rdink);text-align:left}
 .nf .rdkind:hover{border-color:var(--rdink);border-top-color:var(--kc)}
-.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx .gpic svg{max-height:1.4em}
+.nf .rdkx{font-size:24px;color:#1F4E8C;height:42px;max-width:100%;display:flex;align-items:center;white-space:nowrap;overflow:hidden}.nf .rdkx.lg{display:block;white-space:normal;font-size:17px;line-height:1.2}.nf .rdkx .gpic svg{max-height:1.4em}
 .nf .rdkind b{font:800 20px var(--rdf)}.nf .rdkind small{font:500 14px var(--rdf);color:#3B322A}
 .nf .rdkh{display:flex;align-items:center;gap:12px;margin:2px 0 10px}.nf .rdkh i{width:18px;height:18px;border-radius:4px;background:var(--kc);border:2px solid var(--rdink)}.nf .rdkh h2{font:800 28px var(--rdf);margin:0}.nf .rdkh small{font:500 16px var(--rdf);color:#3B322A}
 .nf .rdglbl{font:600 13px var(--rdmono);letter-spacing:.14em;text-transform:uppercase;color:#3B322A;margin:12px 0 6px;padding-bottom:4px;border-bottom:2px solid var(--rdink)}.nf .rdglbl small{text-transform:none;letter-spacing:0;font-family:var(--rdf);color:#6B6158;margin-left:8px}
@@ -403,7 +403,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .rdgo span{display:flex;align-items:center;gap:8px}.nf .rdgo .ic{fill:#1A1614}.nf .rdgo small{font:600 13.5px Archivo,Lexend,sans-serif;color:#3B322A;margin-top:3px}
 .nf .rdstep{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;margin-top:10px;padding:6px 14px;border:3px solid #1A1614;border-radius:12px;background:#fff;color:#1A1614;text-align:left;font:800 18px Archivo,Lexend,sans-serif}
 .nf .rdstep small{display:block;font:500 13px Archivo,Lexend,sans-serif;color:#55606C}
-.nf .rdrow3{display:flex;gap:6px;margin-top:10px}.nf .rdrow3 .b{flex:1;min-width:0;padding:0 8px;font-size:15px}
+.nf .rdrow3{display:flex;gap:6px;margin-top:10px}.nf .rdrow3 .b{flex:1 1 auto;min-width:0;padding:0 5px;gap:5px;font-size:14.5px}.nf .rdrow3 .ic{width:18px;height:18px}
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
@@ -849,7 +849,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (!RD.kind) {
       const tiles = KINDS.map(([k, name, col]) => { const list = all.filter(x => x.k === k), mine = list.filter(x => x.g === GID), ex = (mine[0] || list[0]);
         const D = ex && cache[ex.g] && cache[ex.g].v, sk = D && skillOf(D, ex.s[0]), f = sk && sk.facts[Math.min(1, sk.facts.length - 1)];
-        return `<button class="rdkind" data-act="rdkind" data-v="${k}" style="--kc:${col}"><span class="rdkx fact">${f ? factHTML(f, false) : ''}</span><b>${esc(name)}</b><small>${list.length} skills · ${mine.length} in ${GNAME(GID)}</small></button>`; }).join('');
+        return `<button class="rdkind" data-act="rdkind" data-v="${k}" style="--kc:${col}"><span class="rdkx fact${f && String(f.t || '').length > 25 ? ' lg' : ''}">${f ? factHTML(f, false) : ''}</span><b>${esc(name)}</b><small>${list.length} skills · ${mine.length} in ${GNAME(GID)}</small></button>`; }).join('');
       return `<button class="rdup" data-act="rdsub" data-v="">${I('left')} Which facts</button>` + rdQ(1, 'By kind of maths', 'Tap a group, then a skill. Up to 6 skills, mixed.') + recentHTML() + `<div class="rdkinds8">${tiles}</div>`;
     }
     const K = KINDS.find(x => x[0] === RD.kind), list = all.filter(x => x.k === RD.kind), gi = GRADES.indexOf(GID);

@@ -264,9 +264,11 @@
     pop.innerHTML = `<b class="as-ph">Assess this unit</b>` + items.map((x, i) => `<label class="as-pi as-${esc(x.kind || 'unit')}"><input type="checkbox" data-i="${i}"${done.includes(x.label) ? ' checked' : ''}><span>${esc(x.label)}${x.when ? `<small>${esc(x.when)}</small>` : ''}</span>` +
       (x.href ? `<a href="${esc(url(x.href))}" target="_blank" rel="noreferrer">Open</a>` : '') + '</label>').join('') + '<p class="as-pn">Ticks are saved on this device only.</p>';
     document.body.appendChild(pop);
+    // the website zooms its page (html 90%, A- / A+ on the body): our px are zoomed, the button's rect is not
+    const z = (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) * (parseFloat(getComputedStyle(document.body).zoom) || 1);
     const r = b.getBoundingClientRect(), W = pop.offsetWidth, sx = window.scrollX || 0, sy = window.scrollY || 0;
-    pop.style.left = Math.max(8 + sx, Math.min(r.left + sx, sx + document.documentElement.clientWidth - W - 8)) + 'px';
-    pop.style.top = (r.bottom + sy + 6) + 'px';
+    pop.style.left = Math.max(8, Math.min((r.left + sx) / z, (sx + window.innerWidth) / z - W - 24)) + 'px';
+    pop.style.top = (r.bottom + sy) / z + 6 + 'px';
     popBtn = b; b.setAttribute('aria-expanded', 'true');
     pop.addEventListener('change', e => {
       const c = e.target.closest('input[data-i]'); if (!c) return;

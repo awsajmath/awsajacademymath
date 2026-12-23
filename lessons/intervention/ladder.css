@@ -52,7 +52,7 @@
 .pwl-card .as-unit .as-b.as-key,.pwl-card .as-unit .as-b.as-sl{color:var(--pwl-green-ink) !important}
 .pwl-card .as-ck b{background:var(--pwl-green-bg);color:var(--pwl-green-ink)}
 .pwl .ll-ub .as-strip{grid-template-columns:1fr}
-.pwl .as-more{margin:0 0 8px}
+.pwl .as-more{margin:0 0 8px}.pwl .as-more>summary{color:var(--pwl-green-ink)}
 .pwl-before .n{margin:0 0 8px}
 /* closed rung: the lessons fold away; a bar says how many, between First day and Last day */
 .pwl .pw-rung[data-open="0"] .pw-body{display:none}
