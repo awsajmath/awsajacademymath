@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says Dawood says 49:</b> “Dawood stops at 40. Is 49 before 40?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 1 to 50 grid on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count on and back from 20 to 50, and say the number before and after. Leave the both-ends track and Mariam and Yousef (★★★) until one-ended tracks are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40, 41: counts on across 40.</li><li>43 and 33: before and after past 20.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>40, 41: counts on across 40.</li></ul>
 <h4>Show call</h4><p>Show the track 36, 37, 38, 39, 14, 41, 42. “True or false? Which number is wrong?” (False: 14 should be 40.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The number after ___ is ___.” “The number before ___ is ___.” “I am counting forwards / backwards.”</p><h4>Support</h4><p>A 1 to 50 grid and a counter to move on the tables.</p>""",

@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Cover the ones with a hand; compare the tens alone.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and ten frames on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count tens, compare tens, then ones, say the sentence. Leave the tens and ones words (★★★) until symbols are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>53 &gt; 47. Shows: compares the tens first.</li><li>Sara has more: 40 &gt; 36. Shows: compares the value, not how many pieces.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>53 &gt; 47. Shows: compares the tens first.</li></ul>
 <h4>Show call</h4><p>Show 58 and 6 tens. “Which is greater? How do you know?” (6 tens, because 6 tens is more than 5 tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>Rods and cubes on the tables. A card with &lt; and &gt; and an open mouth drawn on each.</p>""",

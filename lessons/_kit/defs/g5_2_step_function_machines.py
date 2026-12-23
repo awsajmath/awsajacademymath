@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Cover box 2 while doing box 1. Use small inputs (1, 2, 3) first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students write the middle number in the small box every time.</p>
 <h4>Skip if overloaded</h4><p>Protect: run forwards, run backwards (inverse in reverse order), and “order can matter”. Reduce or skip: the one-step and ticket problems until forwards and backwards are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 → × 5 → + 4 → 19. Shows: runs a 2-step machine forwards.</li><li>× 5 then − 4 gives 51: undo − 4 (51 + 4 = 55), then undo × 5 (55 ÷ 5 = 11). Shows: finds a missing input with the inverse in reverse order.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 → × 5 → + 4 → 19. Shows: runs a 2-step machine forwards.</li></ul>
 <h4>Show call</h4><p>Show × 3 → − 1 and − 1 → × 3 with input 4 (outputs 11 and 9). “Same functions. Why are the outputs different?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“First I ___, that gives ___, then I ___.” · “To undo it I ___ first, then ___.”</p><h4>Support</h4><p>A times table square on the table. The small box between the steps holds the middle number.</p>""",

@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Colors both parts:</b> “A half is 1 part. Color 1 of the 2 parts.”</li><li><b>Only one right line:</b> “Show me another way. Is it still 2 equal parts?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep paper shapes, scissors and a ruler on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: split one shape into 2 equal parts and check. Leave “3 different ways” and Majid (★★★) until one clean half is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A line through the middle of the rectangle. Shows: makes a half.</li><li>No, not equal. Shows: judges by equal parts, not by 2 pieces.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A line through the middle of the rectangle. Shows: makes a half.</li></ul>
 <h4>Show call</h4><p>Show Majid's rectangle. Majid says: “I split it in half.” “True or false? How can we fix it?” (False. Draw the line in the middle so the parts are equal.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“To find a half, I split the whole into 2 equal parts.” “Each part is a half.” “It is split in half because the parts are equal.”</p><h4>Support</h4><p>Paper shapes to fold and a ruler for straight lines.</p>""",

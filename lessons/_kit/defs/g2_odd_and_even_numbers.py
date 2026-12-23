@@ -265,7 +265,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use real cubes and a smaller number (6 or 7), then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: make pairs to decide odd or even, and the doubles fact. Leave the ★★★ Saad and riddle problems until pairing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15 objects: 7 pairs, 1 left over, odd. Shows: pairing to decide odd or even.</li><li>18 = 9 + 9. Shows: an even number as a sum of two equal addends.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15 objects: 7 pairs, 1 left over, odd. Shows: pairing to decide odd or even.</li></ul>
 <h4>Show call</h4><p>Show 17 = 8 + 9: “Is this a doubles fact? Is 17 even?” (no: 8 and 9 are not equal, 1 is left over).</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is even. Every one has a partner.” “___ is odd. 1 is left over.” “___ = ___ + ___.”</p><h4>Support</h4><p>Keep cubes, counters and 2 paper cups (for sharing) on the tables.</p>""",

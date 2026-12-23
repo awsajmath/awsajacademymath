@@ -135,7 +135,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Draw the sketch on a real grid.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Grids and rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: the ★ rectangles and squares and one ★★. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>(1, 5). Shows: uses same x and same y.</li><li>(6, 6). Shows: adds the side length to both coordinates.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>(1, 5). Shows: uses same x and same y.</li></ul>
 <h4>Show call</h4><p>Show (5, 1) for the first one. “Is it a new vertex?”</p>""",
     "Sheet": sheet_guide("“This vertex is level with ___, so its y-coordinate is ___.” “It is above ___, so its x-coordinate is ___.”", "Grids, rulers, a sketch-to-grid card."),
 }

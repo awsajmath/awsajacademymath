@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use 4 double-sided counters: turn some over each time.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters, ten frames and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: see 2 parts, write the bond, find more than one way. Leave the coloring grid and the ★★★ questions until bonds to 6 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 8, one part 6: the other part is 2, 6 + 2 = 8. Shows: finds a missing part and writes the bond.</li><li>Joud: 5 + 1 is a bond to 5? No, 5 + 1 = 6. Shows: checks the whole and explains.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Whole 8, one part 6: the other part is 2, 6 + 2 = 8. Shows: finds a missing part and writes the bond.</li></ul>
 <h4>Show call</h4><p>Show a part-whole model with whole 5: “Have we found all the bonds to 5? How do you know?” (0 + 5, 1 + 4, 2 + 3, 3 + 2, 4 + 1, 5 + 0)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ and ___ are a number bond to ___.”</p><h4>Support</h4><p>Double-sided counters, ten frames and cubes on the tables. Students can put counters on the printed circles.</p>""",

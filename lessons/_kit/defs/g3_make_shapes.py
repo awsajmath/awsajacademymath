@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Build it with real square tiles first, then copy it onto the grid.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and squared paper on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw and finish shapes with a given area. Leave Tamim and Wafa (★★★) until making shapes is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 shaded, shade 5 more to make 8: counts on from what is there.</li><li>Draw an area of 5: makes a shape of whole squares.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 shaded, shade 5 more to make 8: counts on from what is there.</li></ul>
 <h4>Show call</h4><p>Show Rashid's corner squares. “Is this 1 shape? How do you know?” (No: they must share a side.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ squares inside the shape. The area of the shape is ___ square units.” “The shapes are different, but the area is the same.”</p><h4>Support</h4><p>Square tiles, squared paper, colored pencils.</p>""",

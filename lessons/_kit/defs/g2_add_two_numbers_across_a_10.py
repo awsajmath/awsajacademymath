@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a 2-digit addition first (28 + 43) with base 10, then go back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a chart on the tables. Plain additions are on grid paper: one digit in each square, the small 1 under the tens.</p>
 <h4>Skip if overloaded</h4><p>Protect: one exchange in the ones, built then written, and Asma's mistake. Leave the ★★★ missing digits and the two-step problem until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>136 + 457 = 593. Shows: exchanges 13 ones and adds the new ten.</li><li>28 + 43 = 71, yes. Shows: knows the ones make 11, so we exchange.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>136 + 457 = 593. Shows: exchanges 13 ones and adds the new ten.</li></ul>
 <h4>Show call</h4><p>Show Nasser's 239 + 145 = 374. “What did Nasser forget? What is the answer?” (the exchanged ten: 384.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“10 ones is the same as 1 ten, so I exchange.” “I write the 1 under the tens and add it.”</p><h4>Support</h4><p>Base 10, place value counters and a place value chart.</p>""",

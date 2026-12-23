@@ -122,7 +122,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Say the bond to 10 first (6 + 4 = 10), then read it as tenths.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Ten frames with 0.1 counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 10 tenths = 1 whole, find the missing tenths with the ten frame or the square. Leave the ★★★ problems until the bonds with pictures are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.1 + 0.9 = 1; 1/10 + 9/10 = 1. Shows: a tenths bond as a decimal and a fraction.</li><li>0.9 + 0.1 = 1, not 0.10. Shows: 10 tenths = 1 whole.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.1 + 0.9 = 1; 1/10 + 9/10 = 1. Shows: a tenths bond as a decimal and a fraction.</li></ul>
 <h4>Show call</h4><p>Draw a part-whole model: whole 1, parts 0.5 and 0.2. “What is the missing part? Write it two ways.” (0.3, 3/10.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ tenths + ___ tenths = 1 whole.” “10 tenths make 1 whole.”</p><h4>Support</h4><p>Ten frames with 0.1 counters, a whole square in 10 columns and a 100-bead rack.</p>""",

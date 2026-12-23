@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give the first jump (270 + 30 = 300), then ask “How many tens are left?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and blank number lines on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: jump to the next hundred, then add the rest, on a number line. Leave the ★★★ missing digit and tank problems until one method is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>376 + 50: + 30 to 406, + 20 to 426. Shows: bridges the hundred on a line.</li><li>568 + 70 = 638; the tens and the hundreds changed. Shows: knows the hundreds digit changes too.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>376 + 50: + 30 to 406, + 20 to 426. Shows: bridges the hundred on a line.</li></ul>
 <h4>Show call</h4><p>Show Amir's claim. “Always, sometimes or never true? Prove it with 271 + 50 and 712 + 50.” (Sometimes: 321, 762.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The next hundred is ___.” “I add ___ to get to ___. Then I add ___ more.” “10 tens make 1 hundred, so the hundreds digit changes.”</p><h4>Support</h4><p>Base 10, a 10s track and blank number lines on the tables.</p>""",

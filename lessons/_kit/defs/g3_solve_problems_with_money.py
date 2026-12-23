@@ -1,4 +1,4 @@
-"""Grade 3 · Solve problems with money (US: dollars & cents) (2.MD.C.8, 4.MD.A.2), taught in Qatari money (QR 3 and 60 dh), no decimal point in Grade 3 (Tim, 27 Nov); whole-number steps within 1,000.
+"""Grade 3 · Solve problems with money (riyals and dirhams) (2.MD.C.8, 4.MD.A.2), taught in Qatari money (QR 3 and 60 dh), no decimal point in Grade 3 (Tim, 27 Nov); whole-number steps within 1,000.
 Sources: WRM Y4 Summer Block 2 (Money) Step 6 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Choose the operation for a money word problem by drawing a bar model first
 (more, each, share, difference, change), then calculate. Pictures redrawn: bar models (part-whole, equal parts,
@@ -26,7 +26,7 @@ L = dict(
     id="G3_Solve_problems_with_money", warm_h=30, check_h=46,
     tools=["barmodel", "coins", "numberline", "column"],
     grade="Grade 3",
-    title="Solve problems with money (US: dollars & cents)",
+    title="Solve problems with money (riyals and dirhams)",
     ican="I can solve word problems with money.",
     ccss="2.MD.C.8, 4.MD.A.2",
     wrm="WRM Year 4 · Summer Block 2 · Step 6",

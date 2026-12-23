@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>30 + 10 = 400:</b> “Count the tens: 3 and 1 make 4 tens. 4 tens is 40.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep tens rods and cubes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: ones fact then tens fact, and the ___ + 7 = 13 pairs. Leave the dates story until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 + 3 = 9, 60 + 30 = 90. Shows: uses the ones fact for tens.</li><li>7 + 4 = 11, 11 − 4 = 7. Shows: links add and subtract.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 + 3 = 9, 60 + 30 = 90. Shows: uses the ones fact for tens.</li></ul>
 <h4>Show call</h4><p>“If 2 + 6 = 8, what is 80 − 60? How do you know?” (20: 8 tens take away 6 tens is 2 tens.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“If ___ + ___ = ___, then ___ + ___ = ___.”</p><h4>Support</h4><p>Tens rods, cubes and a part-whole mat.</p>""",

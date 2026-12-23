@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts on fingers:</b> go back to the ten frame and rehearse the bond.</li><li><b>Subtraction starts with a part:</b> “The whole comes first.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters out.</p>
 <h4>Skip if overloaded</h4><p>Protect: recall the bond, change it to tens, say the stem. Leave the ★★★ problems and the hundreds rows until tens are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: uses the bond for tens and hundreds.</li><li>Ahmed is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: uses the bond for tens and hundreds.</li></ul>
 <h4>Show call</h4><p>Show “1 + 8 = 9”. “So what is 10 + 80? 100 + 800? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ + ___ = ___, so ___ + ___ = ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100) and ten frames.</p>""",

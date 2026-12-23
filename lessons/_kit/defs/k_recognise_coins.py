@@ -85,7 +85,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts all coins:</b> “Touch only the 5 dh coins.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each question aloud. Real or paper coins on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: naming each coin by its value. Leave Tamim (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Finds the 50 dh coin.</li><li>Counts the 25 dh coins: 2.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Finds the 50 dh coin.</li></ul>
 <h4>Show call</h4><p>Hold up a 5 dh and a 10 dh coin. “Which has the greater value? How do you know?” (10: read the number.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“This is a ___ dirham coin.” “Its value is ___ dirhams.”</p><h4>Support</h4><p>Paper coins 1, 5, 10, 25, 50 dh and QR notes.</p>""",

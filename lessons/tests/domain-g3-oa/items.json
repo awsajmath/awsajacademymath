@@ -482,7 +482,7 @@
     },
     {
      "id": "G3_Calculate_with_money",
-     "title": "Calculate with money (US: dollars & cents)",
+     "title": "Calculate with money (riyals and dirhams)",
      "week": "W13",
      "codes": [
       "3.OA.D.8",
@@ -1581,7 +1581,7 @@
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-pre-13.png",
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "week": "W13",
         "problem": "Exit ticket 1",
@@ -1632,7 +1632,7 @@
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-pre-14.png",
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "week": "W13",
         "problem": "Exit ticket 2",
@@ -2431,7 +2431,7 @@
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-post-13.png",
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "week": "W13",
         "problem": "You Do 1",
@@ -2482,7 +2482,7 @@
        "image": "/lessons/tests/domain-g3-oa/img/DOMAIN_G3_OA-domain-post-14.png",
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "week": "W13",
         "problem": "You Do 2",

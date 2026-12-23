@@ -149,7 +149,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Oval ticked as a circle:</b> “Is it round all the way, or stretched?”</li><li><b>House called a triangle:</b> “Count the sides: 5.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a named shape card of each shape on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name circle, triangle, square, rectangle. Leave Laith and the cube face until the 4 names are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A turned square: 4 sides, square. Shows: names in any turn.</li><li>Triangles B and C, not the house. Shows: counts sides, does not guess.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A turned square: 4 sides, square. Shows: names in any turn.</li></ul>
 <h4>Show call</h4><p>Hold up a turned square and the house shape. “Which is a square? Which is not a triangle? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“This is a ___. It has ___ straight sides.”</p><h4>Support</h4><p>Real flat shape cards, a feely bag, a can and a box.</p>""",
