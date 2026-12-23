@@ -414,7 +414,9 @@
       const m = /(\d[\d,.]*\s*[×÷+−\-]\s*\d[\d,.]*(\s*[×÷+−\-]\s*\d[\d,.]*)*\s*=\s*\d[\d,.]*)/.exec(last);
       say = m ? echo(m[1].replace(/\.$/, '')) : [];
     }
-    return { say: say.map(x => String(x).trim()).filter(Boolean), ans: String(ans).trim() };
+    say = say.map(x => String(x).trim()).filter(Boolean); ans = String(ans).trim();
+    const bare = x => String(x || '').replace(/[\s.!]+/g, '').toLowerCase(); if (say.length && bare(say[say.length - 1]) === bare(ans)) ans = '';   // the class says the answer already: not twice
+    return { say, ans };
   }
   function fitKnow(box, lines) {   // 3 or more lines: smaller words; then shrink until the card is inside the Steps
     const note = box.querySelector('.ps-big .ps-note.cpa-know'); if (!note) return;
