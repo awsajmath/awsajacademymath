@@ -829,37 +829,38 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 41 × 10.",
-       "form_prompt": "Use the place value chart. Work out 41 × 10. 41 × 10 = ___",
+       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "410",
+       "answer": "480",
        "accept": [
-        "410"
+        "480"
        ],
-       "paper_answer": "410",
-       "answer_full": "410",
+       "paper_answer": "480 pages",
+       "answer_full": "480 pages",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 41 × 10.\" Point to the picture. Read the answer line: \"41 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "41 × 10 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-pre-13.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "41",
-        "310": "410"
+        "7": "8",
+        "40": "60",
+        "280": "480"
        },
        "skill": 7,
        "step": "g3-multiply-by-10"
@@ -1436,37 +1437,38 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 21 × 10.",
-       "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "210",
+       "answer": "180",
        "accept": [
-        "210"
+        "180"
        ],
-       "paper_answer": "210",
-       "answer_full": "210",
+       "paper_answer": "180 pages",
+       "answer_full": "180 pages",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "21 × 10 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-post-13.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "21",
-        "310": "210"
+        "7": "6",
+        "40": "30",
+        "280": "180"
        },
        "skill": 7,
        "step": "g3-multiply-by-10"
@@ -2042,22 +2044,22 @@
        ],
        "review": false,
        "ccss_label": "3.NBT.A.3",
-       "prompt": "Use the place value chart. Work out 61 × 10.",
-       "form_prompt": "Use the place value chart. Work out 61 × 10. 61 × 10 = ___",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "610",
+       "answer": "120",
        "accept": [
-        "610"
+        "120"
        ],
-       "paper_answer": "610",
-       "answer_full": "610",
+       "paper_answer": "120",
+       "answer_full": "120",
        "points": 1,
-       "help": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the place value chart. Work out 61 × 10.\" Point to the picture. Read the answer line: \"61 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "61 × 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-g3/img/RUNG_multiplication-division-operations_G3-rung-postb-13.png",
@@ -2066,13 +2068,14 @@
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "pvx"
+        "problem": "You Do 4",
+        "helper": "vcol"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "31": "61",
-        "310": "610"
+        "5": "4",
+        "60": "30",
+        "300": "120"
        },
        "skill": 7,
        "step": "g3-multiply-by-10"

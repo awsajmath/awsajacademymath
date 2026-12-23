@@ -398,22 +398,27 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "prompt": "Circle the container with the greatest capacity.",
+       "form_prompt": "Circle the container with the greatest capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greatest capacity.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the container with the greatest capacity.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 ___ 3",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-7.png",
@@ -422,13 +427,11 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W16",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 2,
@@ -694,22 +697,26 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
        "points": 1,
-       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 ___ 4",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-7.png",
@@ -718,13 +725,11 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W16",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -982,22 +987,26 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
        "points": 1,
-       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "3 ___ 3",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-5.png",
@@ -1006,13 +1015,11 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W16",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 2,
@@ -1194,22 +1201,26 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
+       "prompt": "Circle the container with the smaller capacity.",
+       "form_prompt": "Circle the container with the smaller capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "4 ___ 4",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-5.png",
@@ -1218,13 +1229,11 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W16",
-        "problem": "You Do 4",
+        "problem": "You Do 3",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1482,22 +1491,27 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "prompt": "Circle the container with the greatest capacity.",
+       "form_prompt": "Circle the container with the greatest capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greatest capacity.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the container with the greatest capacity.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 ___ 3",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-5.png",
@@ -1506,13 +1520,11 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W16",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 2,
@@ -1694,22 +1706,26 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 ___ 4",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-5.png",
@@ -1718,13 +1734,11 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W16",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "holds_row"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
