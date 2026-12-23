@@ -858,6 +858,155 @@
       if (on) s += txt(x + cw / 2, 152, ch, { size: 28, w: 800, fill: '#6E4300' }); }
     return svg(Math.max(W, 220), 176, s);
   }
+  /* ---- add or take away in one place, Write it: the picture follows the written words, one change at a time ----
+     a place value chart with the pieces and the digits under them; a number line; the rows of a hundred square; ten frames (K) */
+  const ASP_DK = '#6E4300';
+  // the place value chart: cols[k] = the pieces of a column, one letter each: n (there), + (new, gold), x (crossed out), g (exchanged: an empty outline)
+  // o.caps[k]: the most pieces a column holds in any step, so the chart keeps its size; o.digs[k]: the number under a column; o.hot: the column that changes;
+  // o.tag {k, s}; o.arrow [from, to, words]; o.tour: columns to ring; o.done: the answer, in blue; o.eqs: the number sentences under the chart
+  function aspChart(cols, o) {
+    const n = cols.length, blk = o.blk, cw0 = n >= 5 ? 50 : 40, L = k => blk ? (k === 0 ? { w: 30, h: 30, c: 2 } : k === 1 ? { w: 20, h: 104, c: 5 } : k === 3 ? { w: 56, h: 56, c: 2 } : { w: 44, h: 44, c: 2 }) : { w: cw0, h: cw0, c: 2 };
+    const bw = k => L(k).c * L(k).w, nb = k => Math.max(1, Math.ceil(o.caps[k] / 10)), CW = k => Math.max(118, nb(k) * (bw(k) + 14) + 18), rowsH = k => Math.max(1, Math.ceil(Math.min(o.caps[k], 10) / L(k).c)) * L(k).h;
+    const top = 40, inner = Math.max(...cols.map((_, k) => rowsH(k))) + 54, dy = top + inner + 10, H0 = dy + 62; let x = 10, s = defs; const xs = [];
+    for (let k = n - 1; k >= 0; k--) { xs[k] = x; x += CW(k); } const W = x + 10;
+    for (let k = n - 1; k >= 0; k--) {
+      const x0 = xs[k], w = CW(k), l = L(k), gx = x0 + (w - (nb(k) * bw(k) + (nb(k) - 1) * 14)) / 2;
+      s += `<rect ${pvCol(k, !cols[k].length)} x="${x0}" y="${top}" width="${w}" height="${inner}" fill="#fff" stroke="${INK}" stroke-width="2"/><rect x="${x0}" y="${top - 38}" width="${w}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x0 + w / 2, top - 18, PHD[k], { size: 22, fill: PCOL[k] });
+      [...cols[k]].forEach((z, i) => { const b = Math.floor(i / 10), j = i % 10, cx = gx + b * (bw(k) + 14) + (j % l.c) * l.w, cy = top + 12 + Math.floor(j / l.c) * l.h, off = z === 'x' || z === 'g', st = off ? MUTE : z === '+' ? GOLD : INK, sw = z === '+' ? 4 : 1.6, dash = off ? 'stroke-dasharray="4 3"' : '', pc = off ? '' : `data-n="${PV_W[k]}"`;
+        if (blk) { const f = off ? '#fff' : '#7FB2E5', ln = off ? '#D5DAE1' : '#0D3C78', bx = (X, Y, a, b2) => `<rect ${pc} x="${X}" y="${Y}" width="${a}" height="${b2}" fill="${f}" stroke="${st}" stroke-width="${sw}" ${dash}/>`;
+          if (k === 0) s += bx(cx + 2, cy + 2, l.w - 4, l.h - 4);
+          else if (k === 1) { let g = ''; for (let c = 1; c < 10; c++) g += `M${cx + 3} ${cy + 2 + c * 10}H${cx + l.w - 3}`; s += bx(cx + 2, cy + 2, l.w - 4, l.h - 4) + `<path d="${g}" stroke="${ln}" stroke-width="0.8" fill="${ln}"/>`; }
+          else { let g = ''; const a = k === 3 ? l.w - 8 : l.w - 4; for (let c = 1; c < 10; c++) g += `M${cx + 2 + c * a / 10} ${cy + 3}V${cy + 1 + a}M${cx + 3} ${cy + 2 + c * a / 10}H${cx + 1 + a}`; s += bx(cx + 2, cy + 2, a, a) + `<path d="${g}" stroke="${ln}" stroke-width="0.6" fill="${ln}"/>`; }
+        } else { const lab = fmt(10 ** k), fs = lab.length <= 2 ? 15 : lab.length <= 3 ? 13 : lab.length <= 5 ? 12 : 10;
+          s += `<circle ${pc} cx="${cx + l.w / 2}" cy="${cy + l.h / 2}" r="${l.w / 2 - 3}" fill="${off ? '#fff' : PCOL[k]}" stroke="${st}" stroke-width="${sw}" ${dash}/>` + (off || k >= 4 ? '' : txt(cx + l.w / 2, cy + l.h / 2 + 1, lab, { size: fs, fill: '#fff' })); }
+        if (z === 'x') s += `<path d="M${cx + 4} ${cy + 4}L${cx + l.w - 4} ${cy + l.h - 4}M${cx + l.w - 4} ${cy + 4}L${cx + 4} ${cy + l.h - 4}" fill="none" stroke="${GOLD}" stroke-width="4" stroke-linecap="round"/>`; });
+      if (o.tag && o.tag.k === k) s += txt(x0 + w / 2, top + inner - 17, o.tag.s, { size: 23, w: 800, fill: ASP_DK });
+      const v = o.digs[k], hot = o.hot === k && !o.done; if (v !== '') s += `<rect x="${x0 + 8}" y="${dy}" width="${w - 16}" height="50" rx="6" fill="${o.done ? '#E8F0FB' : hot ? '#FFF3C4' : '#fff'}" stroke="${o.done ? BLUE : hot ? GOLD : '#9AA4B2'}" stroke-width="${o.done || hot ? 3 : 2}"/>` + txt(x0 + w / 2, dy + 27, v, { size: String(v).length > 2 ? 27 : 34, w: 800, fill: o.done ? BLUE : hot ? ASP_DK : INK }) + (o.strike === k ? `<path d="M${x0 + w / 2 - 20} ${dy + 42}L${x0 + w / 2 + 20} ${dy + 8}" fill="none" stroke="${RED}" stroke-width="4" stroke-linecap="round"/>` : '');
+    }
+    if (o.arrow) { const [f, t, str] = o.arrow, xa = xs[f] + CW(f) / 2, xb = xs[t] + CW(t) / 2, y = top + inner - 24, m = (xa + xb) / 2, sg = Math.sign(xb - xa); s += `<path d="M${xa - sg * 44} ${y}L${xb + sg * 32} ${y}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><rect x="${m - 42}" y="${y - 15}" width="84" height="30" rx="6" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(m, y + 1, str, { size: 19, fill: ASP_DK }); }
+    if (o.tour) o.tour.forEach((k, i) => { if (xs[k] != null) s += fdpG(i, xs[k] + 5, 6, CW(k) - 10, H0 - 16); });
+    return aspFit(W, H0, s, o.eqs);
+  }
+  // the number sentences under a picture, one line each: [{l: '32 − 10 =', v: '22', on: said, blue: the answer}]
+  function aspFit(W, H, s, eqs) {
+    if (!eqs || !eqs.length) return svg(W, H, s);
+    const lw = Math.max(...eqs.map(e => e.l.length)) * 13, bw = Math.max(...eqs.map(e => String(e.v).length)) * 16 + 24, fit = (w, h) => Math.min(1.9 / w, 1 / h), side = fit(W + lw + bw + 42, Math.max(H, eqs.length * 52)) > fit(Math.max(W, lw + bw + 40), H + 8 + eqs.length * 46), W2 = side ? W + 20 + lw + bw + 22 : Math.max(W, lw + bw + 40), x = side ? W + 20 + lw : (W2 - lw - bw - 12) / 2 + lw;
+    if (!side && W2 > W) s = `<g transform="translate(${(W2 - W) / 2},0)">${s}</g>`;
+    eqs.forEach((e, i) => { const y = side ? H / 2 + (i - (eqs.length - 1) / 2) * 52 : H + 24 + i * 46; s += txt(x, y + 1, e.l, { size: 23, anchor: 'end' }) + `<rect x="${x + 12}" y="${y - 19}" width="${bw}" height="38" rx="6" fill="${e.on && e.blue ? '#E8F0FB' : '#fff'}" stroke="${e.on && e.blue ? BLUE : INK}" stroke-width="2.6"/>` + (e.on ? txt(x + 12 + bw / 2, y + 1, e.v, { size: 24, w: 800, fill: e.blue ? BLUE : INK }) : ''); });
+    return svg(W2, side ? Math.max(H, eqs.length * 52) : H + 8 + eqs.length * 46, s);
+  }
+  // a number line with a tick every u from the start number: legs [{pts, done}] jumps from the start; o.mark: a hundred or thousand to get past; o.split {b, p, q, on}; o.ans: blue numbers; o.tour: numbers to ring
+  function aspLine(a, u, legs, o) {
+    const all = [a].concat(...legs.map(g => g.pts)), mn = Math.min(...all), mx = Math.max(...all), len = fmt(mx).length, W = 660, x0 = Math.max(34, len * 7 + 12); let lo, hi;
+    const most = len <= 2 ? 11 : len <= 3 ? 10 : 7; if (mx <= 10 && u === 1) { lo = 0; hi = 10; } else if (u === 1 && len <= 3) { lo = Math.floor(mn / 10) * 10; hi = Math.max(lo + 10, mx); } else { lo = mn - (mn >= u ? u : 0); hi = mx + u; for (let i = 0; (hi - lo) / u + 1 < Math.min(most, 7); i++) { if (i % 2 && lo >= u) lo -= u; else hi += u; } }
+    const N = Math.round((hi - lo) / u), st = (W - 2 * x0) / N, X = v => x0 + (v - lo) / u * st, fs = Math.min(23, Math.max(15, (st - 8) / (len * .62))), bw = Math.min(st - 3, len * fs * .62 + 16), hOf = d => 28 + Math.min(44, d / u * st * .2);
+    let top = 0; legs.forEach(g => { let v = a; g.pts.forEach(p => { top = Math.max(top, hOf(Math.abs(p - v))); v = p; }); }); const Y = (o.split ? 118 : 12) + Math.max(74, top + 44) + (o.mk ? 26 : 0); let s = defs + `<line x1="${x0 - 24}" x2="${W - x0 + 24}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    const landed = []; legs.forEach(g => { if (g.done) landed.push(g.pts[g.done - 1]); });
+    for (let i = 0; i <= N; i++) { const v = lo + i * u, x = X(v), an = o.ans && o.ans.includes(v), k = an ? BLUE : v === a ? RED : landed.includes(v) ? GOLD : '';
+      s += `<line x1="${x}" x2="${x}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2.2"/>`; if (an || v === a) s += `<rect x="${x - bw / 2}" y="${Y + 17}" width="${bw}" height="38" rx="6" fill="${an ? '#E8F0FB' : '#FDECEC'}" stroke="${k}" stroke-width="3"/>`;
+      s += txt(x, Y + 37, fmt(v), { size: +fs.toFixed(1), w: k ? 800 : 600, fill: k === GOLD ? ASP_DK : k || INK }); }
+    if (o.mark != null) { const x = X(o.mark); s += `<path d="M${x} ${Y - top - 38}V${Y + 14}" fill="none" stroke="${SEE}" stroke-width="3" stroke-dasharray="7 5"/>` + txt(x, Y - top - 52, fmt(o.mark), { size: 20, fill: SEE }); }
+    legs.forEach(g => { let v = a; g.pts.slice(0, g.done).forEach(p => { const xa = X(v), xb = X(p), m = (xa + xb) / 2, h = hOf(Math.abs(p - v)), l = (p > v ? '+' : '−') + fmt(Math.abs(p - v)), lw = l.length * 11 + 12;
+      s += `<path d="M${xa} ${Y - 6}Q${m} ${Y - 6 - 2 * h} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + (lw <= st * Math.abs(p - v) / u + 4 ? `<rect x="${m - lw / 2}" y="${Y - h - 38}" width="${lw}" height="28" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` : '') + txt(m, Y - h - 23, l, { size: 18, fill: ASP_DK }); v = p; }); });
+    if (o.tour) o.tour.forEach((v, i) => { s += fdpG(i, X(v) - Math.max(bw, 30) / 2, Y + 15, Math.max(bw, 30), 42); });
+    if (o.split && o.split.on) { const z = o.split, cx = W / 2, bx = (x, y, v) => { const w = Math.max(56, fmt(v).length * 16 + 18); return `<rect x="${x - w / 2}" y="${y - 20}" width="${w}" height="40" rx="6" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3"/>` + txt(x, y + 1, fmt(v), { size: 23, w: 800, fill: ASP_DK }); };
+      s += bx(cx, 24, z.b) + (z.on === 'top' ? '' : `<path d="M${cx - 12} 44L${cx - 42} 68" fill="none" stroke="${INK}" stroke-width="2.6"/><path d="M${cx + 12} 44L${cx + 42} 68" fill="none" stroke="${INK}" stroke-width="2.6"/>` + bx(cx - 50, 88, z.p) + bx(cx + 50, 88, z.q)); }
+    return aspFit(W, Y + 64, s, o.eqs);
+  }
+  // the rows of a hundred square round a: moves [{d: −10 or 10, on}]
+  function aspSquare(a, moves, o) {
+    const r = Math.floor((a - 1) / 10), r0 = Math.max(0, r - 2), r1 = Math.min(9, r + 2), c = 52, X = v => 14 + ((v - 1) % 10) * c, Y = v => 12 + (Math.floor((v - 1) / 10) - r0) * c; let s = defs, z = '';
+    for (let v = r0 * 10 + 1; v <= r1 * 10 + 10; v++) { const m = moves.find(q => q.on && a + q.d === v), an = m && o.last && (!o.only || o.only === v), k = v === a ? RED : an ? BLUE : m ? GOLD : ''; const q = `<rect x="${X(v)}" y="${Y(v)}" width="${c}" height="${c}" fill="${v === a ? '#FDECEC' : an ? '#E8F0FB' : m ? '#FFF3C4' : '#fff'}" stroke="${k || '#9AA4B2'}" stroke-width="${k ? 4 : 1.6}"/>` + txt(X(v) + c / 2, Y(v) + c / 2 + 1, v, { size: 21, w: k ? 800 : 500, fill: k === GOLD ? ASP_DK : k || INK }); if (k) z += q; else s += q; }
+    s += z; moves.forEach(q => { if (q.on) s += `<path d="M${X(a) + c - 8} ${Y(a) + c / 2 + (q.d > 0 ? 6 : -6)}L${X(a) + c - 8} ${Y(a) + (q.d > 0 ? c + 16 : -16)}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>`; });
+    if (o.tour) o.tour.forEach((v, i) => { s += fdpG(i, X(v) + 4, Y(v) + 4, c - 8, c - 8); });
+    return aspFit(28 + 10 * c, 24 + (r1 - r0 + 1) * c, s, o.eqs);
+  }
+  // "1,000, 100, 10 and 1 more and less than 3,615": one row for each place, less at the left and more at the right
+  function aspTable(a, ps, st, last) {
+    const cw = [130, 150, 170, 150], x = [10, 140, 290, 460], hd = ['', 'less', fmt(a), 'more']; let s = '';
+    hd.forEach((h, j) => { if (j) s += `<rect x="${x[j]}" y="10" width="${cw[j]}" height="46" fill="${j === 2 ? '#FDECEC' : '#F3F5F8'}" stroke="${INK}" stroke-width="2"/>` + txt(x[j] + cw[j] / 2, 34, h, { size: 24, w: 800, fill: j === 2 ? RED : INK }); });
+    ps.forEach((k, i) => { const y = 56 + i * 56, u = 10 ** k, cell = (j, v, on, t) => { const d = String(fmt(v)); return `<rect x="${x[j]}" y="${y}" width="${cw[j]}" height="56" fill="${on && last ? '#E8F0FB' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + (on ? (t == null ? '' : fdpG(t, x[j] + 6, y + 6, cw[j] - 12, 44)) + qfAt(t, txt(x[j] + cw[j] / 2, y + 29, d, { size: 25, w: 800, fill: last ? BLUE : INK })) : ''); };
+      s += `<rect x="${x[0]}" y="${y}" width="${cw[0]}" height="56" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x[0] + cw[0] / 2, y + 29, fmt(u), { size: 24, w: 800, fill: PCOL[k] }) + (st.t === 'places' ? fdpG(i, x[0] + 6, y + 6, cw[0] - 12, 44) : '') + cell(1, a - u, st.less, st.t === 'less' ? i : null) + cell(3, a + u, st.more, st.t === 'more' ? i : null);
+      s += `<rect x="${x[2]}" y="${y}" width="${cw[2]}" height="56" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(x[2] + cw[2] / 2, y + 29, PLC[k], { size: 21, w: 600, fill: PCOL[k] }); });
+    return svg(620, 66 + ps.length * 56, s);
+  }
+  const aspNs = z => [...String(z).matchAll(/\d{1,3}(?:,\d{3})+|\d+/g)].map(m => pnum(m[0]));
+  // the chart of one op {a, d, k, m} after st = {ap: added or taken away, res: the new digit is said, ex: exchanges done}
+  function aspState(q, st, blk, o) {
+    const n = Math.max(ndig(q.a), ndig(q.a + q.d), q.k + 1, 2), add = q.d > 0, d0 = dgt(q.a, n), caps = d0.slice(), exs = []; let c = d0.slice(), cols = [], ar = null;
+    if (add) { let t = d0.slice(); t[q.k] += q.m; caps[q.k] = Math.max(caps[q.k], t[q.k]); for (let j = q.k; j + 1 < n && t[j] >= 10; j++) { exs.push(j); t[j] -= 10; t[j + 1] += 1; caps[j + 1] = Math.max(caps[j + 1], t[j + 1]); } }
+    else { const b = borrow(q.a, q.k, q.m, n); if (!b) return null; b.ex.forEach(i => { exs.push(i); }); const t = d0.slice(); exs.forEach(i => { t[i] -= 1; t[i - 1] += 10; caps[i - 1] = Math.max(caps[i - 1], t[i - 1]); }); }
+    const E = exs.length, ex = o.last ? E : Math.min(st.ex || 0, E), ap = o.last || st.ap || (add && ex > 0), res = o.last || st.res, mk = (v, z) => z.repeat(Math.max(0, v));
+    if (add) {
+      if (ap) c[q.k] += q.m; const plus = ap && !ex; for (let i = 0; i < ex; i++) { c[exs[i]] -= 10; c[exs[i] + 1] += 1; }
+      cols = c.map((v, k) => mk(v, 'n')); if (plus) cols[q.k] = mk(d0[q.k], 'n') + mk(q.m, '+');
+      if (ex && st.show && !o.last) { const j = exs[ex - 1]; cols[j] = mk(10, 'g') + mk(c[j], 'n'); cols[j + 1] = mk(c[j + 1] - 1, 'n') + '+'; ar = [j, j + 1, '10 → 1']; }
+    } else {
+      for (let i = 0; i < ex; i++) { c[exs[i]] -= 1; c[exs[i] - 1] += 10; } cols = c.map(v => mk(v, 'n'));
+      if (ex && st.show && !o.last && !ap) { const i = exs[ex - 1]; cols[i] = mk(c[i], 'n') + 'g'; cols[i - 1] = mk(c[i - 1] - 10, 'n') + mk(10, '+'); ar = [i, i - 1, '1 → 10']; }
+      if (ap) { c[q.k] -= q.m; cols[q.k] = mk(c[q.k], 'n') + mk(q.m, 'x'); }
+    }
+    const digs = c.map(String); if (ap && !res && !(add && ex)) digs[q.k] = add ? `${d0[q.k]} + ${q.m}` : `${c[q.k] + q.m} − ${q.m}`;
+    const N = o.last ? ndig(q.a + q.d) : n; if (o.last) for (let k = N; k < n; k++) digs[k] = '';
+    return aspChart(cols, { caps, blk, digs, hot: ex > 1 ? exs[ex - 1] : q.k, strike: o.strike, done: o.last, arrow: ar, tag: ap && !(add && ex) ? { k: q.k, s: (add ? '+ ' : '− ') + q.m } : null, tour: o.tour ? o.tour(n) : null, eqs: o.eqs });
+  }
+  function aspWrite(P) {   // P: {ops, two, K, blocks, t}
+    const flat = z => String(z || '').replace(/\u00a0/g, ' '), base = P.ops.concat(P.two ? [Object.assign({ why: 'eq' }, P.two)] : []), K = P.K;
+    const kindOf = A => /\bLine up the digits\b/.test(A) ? 'col' : /hundred square|\brows?\b/.test(A) ? 'sq' : base.length >= 6 ? 'table' : /\bI know 7 \+ 3|\b4 and 6 make 10\b/.test(A) ? 'ten' : /\bCount the boxes in tens\b/.test(A) ? 'tens'
+      : K && /ten frame|Count the (?:balls|children)|\bCount 5\.|Count in fives/.test(A) ? 'frame' : K && !/base 10/.test(A) ? 'line'
+      : /\bjump|number line|Step (?:on|back)|\bStart at \d|\b[Cc]ount (?:on|back) (?!3 ones)/i.test(A) && !/start at 47, count on 2: 49/.test(A) || /− \d+ = \d+, then/.test(A) ? 'line' : 'chart';
+    const oneA = base.every(q => q.a === base[0].a && q.why === 'ml'), eqOf = (q, on, blue) => q.why === 'gap' ? { l: `${fmt(q.a)} − ${fmt(q.a + q.d)} =`, v: q.m, on, blue } : ({ l: q.why === 'ml' && oneA && base.length > 1 ? `${fmt(q.m * 10 ** q.k)} ${q.d > 0 ? 'more' : 'less'}:` : q.why === 'ml' ? `${fmt(q.m * 10 ** q.k)} ${q.d > 0 ? 'more' : 'less'} than ${fmt(q.a)} is` : q.sw ? `${fmt(q.m * 10 ** q.k)} + ${fmt(q.a)} =` : `${fmt(q.a)} ${q.d > 0 ? '+' : '−'} ${fmt(q.m * 10 ** q.k)} =`, v: fmt(q.a + q.d), on, blue });
+    // which op a step talks about: its number sentence, "10 less than 32", its amount, less or more; −1 when it names none
+    const pick = (z, W, cur) => { const ns = aspNs(z), has = v => ns.includes(v), sg = /\b(less|takes?|minus|subtract|spends|sells|lost|eats)\b|−/i.test(z), pl = /\b(more|adds?|plus|gets|bakes)\b|\+/i.test(z);
+      let i = W.findIndex(q => { const b = q.m * 10 ** q.k, e = z.replace(/,/g, ''); return new RegExp(`(?<!\\d)${q.a} ${q.d > 0 ? '\\+' : '−'} ${b}(?!\\d)`).test(e) || (q.d > 0 && new RegExp(`(?<!\\d)${b} \\+ ${q.a}(?!\\d)`).test(e)) || new RegExp(`(?<!\\d)${b} ${q.d > 0 ? 'more' : 'less'} than ${q.a}(?!\\d)`).test(e); }); if (i >= 0) return i;
+      if (W.length < 2) return -1;
+      const at = W.map((q, j) => has(q.a) && q.a > 9 ? j : -1).filter(j => j >= 0); if (at.length === 1) return at[0];
+      const amt = W.map((q, j) => has(q.m * 10 ** q.k) && (sg === pl || (q.d > 0 ? pl : sg)) ? j : -1).filter(j => j >= 0); if (amt.length === 1) return amt[0]; if (amt.includes(cur)) return cur;
+      if (sg !== pl) { const dir = W.map((q, j) => (q.d > 0 ? pl : sg) ? j : -1).filter(j => j >= 0); if (dir.length === 1) return dir[0]; if (amt.length > 1) return amt.find(j => dir.includes(j)) ?? -1; }
+      return -1; };
+    const AP = /\b(?:adds?|added|take|takes|took|cross|crossed|gets|bakes|sells|spends|lost|plus|minus|becomes?|go up|go down|Put|count on|new rods)\b|\d hundreds and \d hundreds|\d [a-z]* ?[+−] ?\d|: \d+ [a-z]+ and \d+ ones?|\bThink\b/i, CP = /^Copy/, NRES = /Count the new/, NAP = /^(?:Point|We add, so|We subtract, so|Less means|The amount|Count the (?:ones|base)[^+−]*$|Add the ones: 3 is)|^[\d,]+ (?:is|has) [\d,]+ [a-z ]+\.$|\bcarries\b/;
+    const RES = /=\s*\d|\bbecomes?\b|\bNow \d|\bare left\b|\bThat is \d|^(?:Count: )?\d+ [a-z]+(?:, \d+ [a-z]+)*,? (?:and )?\d+ ones?\.|: \d+ [a-z]+ and \d+ ones?|\bThe ones are \d|: [\d,]*\d\.|\. [\d,]*\d(?:\.|, not)|\. \d+ tens? and \d+ ones?|\b[Cc]ount on \d ones|\bones is \d|Count the tens and ones|(?<!\d0 )\bis \d (?:one|ten|hundred|thousand)s?\.|Write 0|make 1 hundred|: \d+ [a-z]+\.$|Add 1: \d/;
+    function draw(all, k, last, tourOn) {
+      const L = all.slice(0, k + 1), now = L[k], A = all.join(' '), kind = kindOf(A); if (kind === 'col') return null;
+      const W = base.map(q => Object.assign({}, q)), q0 = W[0];
+      if (kind === 'line') { W.forEach(q => { if (q.sw && q.k === 0 && q.a < 10 && new RegExp(`\\bfrom ${q.m}(?!\\d)`).test(A)) { const a = q.m; q.m = q.a; q.a = a; q.d = q.m; q.sw = false; } });
+        const ch = W.length === 1 && /(?<!\d)(\d+) ([+−]) (\d) = (\d+)\..*?(?<!\d)(\d+) \2 (\d) = (\d+)/.exec(A); if (ch && q0.k === 0 && +ch[1] === q0.a && ch[4] === ch[5]) { q0.d = +ch[7] - q0.a; q0.m = Math.abs(q0.d); } }
+      if (kind === 'table') { const st = { more: false, less: false, t: '' }; L.forEach((z, i) => { if (i === all.length - 1 && last) { st.more = st.less = true; st.t = ''; return; } const m = /^More/.test(z), l = /^Less/.test(z); if (m) st.more = true; if (l) st.less = true; if (i === k) st.t = m ? 'more' : l ? 'less' : 'places'; }); return aspTable(q0.a, [...new Set(W.map(q => q.k))].sort((x, y) => y - x), st, last); }
+      if (kind === 'ten') { const m = q0.m, b = 10 - m, tens = k > 0, Q = Array.from({ length: 10 }, (_, i) => ({ c: i < m ? RED : BLUE, n: tens ? 10 : null })), w0 = qfEqW('100', String(m * 10), String(b * 10)); return qfWFrames(1, Q, { w0, eq: qfEq(w0, '100', '−', m * 10, b * 10, last, [20 + C / 2, 20 + C * 1.5, 20 + 2 * C + 34], BLUE), under: [{ s: tens ? `${m * 10} + ${b * 10} = 100` : `${m} + ${b} = 10`, t: last ? null : 0 }] }); }
+      if (kind === 'tens') { const ma = q0.a / 10, mb = q0.m, w0 = qfEqW(q0.a, mb * 10, q0.a + q0.d); return qfWTens(10, ma, mb, false, { w0, eq: qfEq(w0, q0.a, '+', k > 0 ? mb * 10 : null, q0.a + q0.d, last, [76, 200, 304], BLUE), showB: k > 0, n: 'tot', now: false, capA: `${ma} tens`, capB: `${mb} tens`, tourA: k === 0 ? 0 : null, tourB: k === 1 ? 0 : null }); }
+      // follow the steps up to this one
+      const extra = z => { const add = (a, d, why) => { if (a < 10 || a + d < 0 || W.some(q => q.a === a && q.d === d)) return; const p = onePlace(d); if (p) W.push({ a, d, k: p.k, m: p.m, why }); }; let m;
+        if ((m = /\bThink (\d+) (less|more) than (\d+)/.exec(z))) add(+m[3], (m[2] === 'more' ? 1 : -1) * +m[1], 'ml'); if ((m = /\bis \? less than (\d+): \w+ \d − \d = (\d)/.exec(z))) add(+m[1], -m[2], 'gap'); if ((m = /^(\d+) is (\d+) more than \?/.exec(z))) add(+m[1], -m[2], 'eq'); };
+      all.forEach(extra); let cur = 0; const S = [], seen = [0], st = i => (S[i] = S[i] || { ap: false, res: false, ex: 0, done: 0 }); st(0);
+      const legs = new Map(), legOf = q => { if (legs.has(q)) return legs.get(q); const u = 10 ** q.k, sg = Math.sign(q.d), b = q.m * u; let p = 0, m;
+        const sp = /\bSplit (?:the )?([\d,]+) into ([\d,]+) and ([\d,]+)|(?<![\d,])([\d,]+) is ([\d,]+) and ([\d,]+)\b/.exec(A); if (sp && pnum(sp[1] || sp[4]) === b) p = pnum(sp[2] || sp[5]); else if ((m = new RegExp(`(?<![\\d])${q.a} − (\\d+) = (\\d+), then`).exec(A.replace(/,(?=\d{3})/g, '')))) p = +m[1];
+        const r = p > 0 && p < b ? { split: { b, p, q: b - p }, pts: [q.a + sg * p, q.a + q.d] } : { pts: Array.from({ length: q.m }, (_, i) => q.a + sg * u * (i + 1)) }; legs.set(q, r); return r; };
+      L.forEach((z, i) => { const end = i === all.length - 1; if (end && last) return;
+        if (/^Go back to \d/.test(z) && cur + 1 < W.length) { cur++; st(cur); if (!seen.includes(cur)) seen.push(cur); return; }
+        const pt = /^Partition (\d+)/.exec(all[0]), j = pt ? W.findIndex(q => q.a === +pt[1]) : pick(z, W, cur); if (j >= 0) { cur = j; st(cur); if (!seen.includes(cur)) seen.push(cur); } const s = st(cur), q = W[cur]; s.show = false;
+        if (kind === 'line') { const g = legOf(q), M = g.pts.length;
+          if (g.split) { const n1 = fmt(g.split.p).replace(/,/g, ''), zz = z.replace(/,(?=\d{3})/g, ''), mv = new RegExp(`Jump (?:back to \\d+: )?[+−] ?${n1}(?!\\d)|(?<!\\d)${q.a} [+−] ${n1} =|\\b2 tens\\. Jump − ${n1}\\b`).test(zz), mv2 = new RegExp(`Jump [+−] ?${g.split.q}(?!\\d)|(?<!\\d)${Math.abs(g.pts[0])} [+−] ${g.split.q} =`).test(zz); if (mv && !s.done) s.done = 1; else if (mv2) s.done = 2; if (new RegExp(`\\bSplit\\b|\\b${g.split.b} is ${g.split.p} and`).test(zz)) s.split = true; else if (!s.split && /take away \d tens/.test(z)) s.split = 'top'; if (mv && /then/.test(z)) s.split = true; if (mv && /then/.test(z)) s.done = 2; }
+          else if (/\bjump|count on|count back|\bstep|\bgo back 1\b|\bgo up\b|next number|number (?:just )?(?:before|after)|\bmove 1|comes?\b|forward|\bAdd 1\b|\badd (?:one|\d)|take away|^Count on|^1 (?:more|less) than \d+ is \d/i.test(z) && !/^(?:Find|Circle|Say \d|Count: |The number just)[^.]*\d+\.$|^Counting on|takes a long/i.test(z) || /^The number just before/.test(z)) { s.done = /\bagain\b|\b1 more jump\b/.test(z) ? Math.min(M, s.done + 1) : /^(?:Draw 1 jump|Jump (?:forward |back )?1: )/.test(z) ? Math.min(M, s.done + 1) : M; } else { const e = /= (\d+)\.$/.exec(z), at = e ? g.pts.indexOf(+e[1]) : -1; if (at >= 0) s.done = Math.max(s.done, at + 1); } }
+        else { const e = (z.match(/\bExchange\b/g) || []).length || (/\b10 tens make 1 hundred\b/.test(z) ? 1 : 0); if (e) { s.ap = s.ap || q.d > 0; s.res = q.d > 0; s.ex += e; s.show = true; } else if (AP.test(z) && !NAP.test(z)) { s.ap = true; if (q.d < 0) s.ex = 9; } if (!e && s.ap && (RES.test(z) || CP.test(z)) && !NRES.test(z)) s.res = true; if (e && /\d ones \+ 1 one = 10/.test(z)) s.res = true; s.z = i; } });
+      if (last && P.two) cur = base.length - 1;
+      const q = W[cur], s = S[cur] || st(cur), same = W.map((x, i) => i).filter(i => W[i].a === q.a), multi = W.length > 1 || base.length > 1;
+      const said = L.slice(0, last ? L.length : k + 1).join(' '), eqs = multi ? W.map((x, i) => eqOf(x, last || (P.two && i === 0 && aspNs(said).includes(x.a + x.d) && !last), last)) : [];
+      if (eqs.length && P.two && !last && !eqs[0].on) eqs[1].l = eqs[1].l.replace(/^[\d,]+ /, '');   // step 1's answer is not given away in step 2
+      if (kind === 'sq') { const mv = same.map(i => ({ d: W[i].d, on: last || S[i] && L.some(z => W[i].d < 0 ? /\b(?:Go|go) up\b/.test(z) : /\b(?:Go|go) down\b/.test(z)) })); const nums = !last && tourOn ? aspNs(now).filter(v => v > (Math.floor((q.a - 1) / 10) - 2) * 10 && v <= (Math.floor((q.a - 1) / 10) + 3) * 10 && v > 10) : []; return aspSquare(q.a, mv, { last, eqs, tour: nums.length ? nums : tourOn ? [q.a] : null }); }
+      if (kind === 'frame') { const n = q.a, n2 = q.a + q.d, more = last || k > 0 && L.slice(1).some(z => /\bmore\b|\bAdd\b|next number|new ball/.test(z) && !/^16 and/.test(z)) , tot = Math.max(n, n2), ct = L.map(z => /(?:: |Count the \w+: )((?:\d+(?:, then |, ))*\d+)\./.exec(z)).find(Boolean), Q = Array.from({ length: more ? tot : n }, (_, i) => ({ c: i < n ? RED : BLUE })); let t = 0;
+        const nowC = /: (?:\d+(?:, then |, ))+\d+\.$/.exec(now) && !last; if (ct) aspNs(ct[1]).forEach(v => { if (Q[v - 1]) { Q[v - 1].n = v; if (nowC && /five|children/.test(now)) Q[v - 1].t = t++; } }); else if (/\bCount (?:on|the balls: )/.test(A)) Q[n - 1].n = n;
+        if (more && (last || /next number|Count on|: 6\b/.test(said)) && Q[tot - 1]) { Q[tot - 1].n = tot; if (!last && (tourOn || /next number|Count on/.test(now))) Q[tot - 1].t = t++; }
+        const w0 = qfEqW(n, q.m, n2); return qfWFrames(tot > 10 ? 2 : 1, Q, { w0, eq: qfEq(w0, n, '+', more ? q.m : null, n2, last, [20 + C / 2, 20 + C * 1.5, 20 + 2 * C + 34], BLUE) }); }
+      if (kind === 'line') { const u = Math.min(...same.map(i => 10 ** W[i].k)), G = same.map(i => { const g = legOf(W[i]); return { pts: g.pts, done: last ? g.pts.length : S[i] ? S[i].done : 0, split: g.split }; }), g = legOf(q), big = 10 ** (q.k + 1), mk = q.k > 0 && /hundred|\bpast\b|passes/.test(A) && q.m * 10 ** q.k !== big ? (q.d > 0 ? (Math.floor(q.a / big) + 1) * big : Math.floor((q.a - 1) / big) * big) : null;
+        const ok = mk != null && (mk - q.a) / 10 ** q.k % 1 !== 0 && (q.d > 0 ? mk < q.a + q.d : mk > q.a + q.d) ? mk : null, on = ok != null && (last || aspNs(said).includes(ok)) ? ok : null, list = aspNs(now).filter(v => v !== q.a && g.pts.includes(v) || v === q.a), end = S[cur] && s.done ? g.pts[s.done - 1] : q.a;
+        const tour = !tourOn ? null : list.length > 1 || list.length && list[0] !== q.a ? list : [end];
+        return aspLine(q.a, u, G, { mk: ok != null && aspNs(all.join(' ')).includes(ok), mark: on, split: g.split ? Object.assign({ on: last || s.split }, g.split) : null, ans: last ? same.map(i => W[i].a + W[i].d) : null, tour, eqs }); }
+      const named = [['hundred thousand', 5], ['ten thousand', 4], ['thousand', 3], ['hundred', 2], ['ten', 1], ['one', 0]], tr = tourOn ? n => { const every = Array.from({ length: n }, (_, i) => n - 1 - i); if (/back together|each place/.test(now)) return every; if (/\bother\b/.test(now)) return every.filter(i => i !== q.k);
+        let z = now.toLowerCase(); const hit = []; named.forEach(([w, i]) => { const re = new RegExp(`\\b${w}s?\\b`), m = re.exec(z); if (m && i < n) { hit.push([m.index, i]); z = z.replace(new RegExp(`\\b${w}s?\\b`, 'g'), r => '#'.repeat(r.length)); } }); return hit.length ? hit.sort((x, y) => x[0] - y[0]).map(h => h[1]) : [q.k]; } : null;
+      return aspState(q, s, P.blocks, { last, eqs, tour: tr, strike: /in front of a number/.test(now) ? q.k : null });
+    }
+    return (said, now, o) => { const all = (o.all || []).map(flat), k = o.k || 0; let h = draw(all, k, !!o.last, false); if (h == null) return ''; if (!o.last && k > 0 && h === draw(all, k - 1, false, false)) h = draw(all, k, false, true); return h; };
+  }
   const ASP_CORE = /^(1-more|1-less|1-more-and-1-less|1-more-1-less|add-or-subtract-1-or-2|10-more-10-less|add-and-subtract-1s|add-and-subtract-10s|add-and-subtract-100s|find-1-10-or-100-more-or-less|add-10s-across-a-100|subtract-10s-across-a-100|add-and-subtract-1s-10s-100s-and-1000s|find-1-10-100-1000-more-or-less|10-100-1000-10000-100000-more-or-less)$/;
   T.push({ id: 'add-sub-one-place', match(t, ctx) {
     ctx = ctx || {}; const card = ctx.card || {};
@@ -903,7 +1052,6 @@
     const o0 = use[0], same = use.length > 1 && use[1].a === o0.a;
     const opName = o => o.sw ? `${fmt(o.m * 10 ** o.k)} + ${fmt(o.a)}` : `${fmt(o.a)} ${o.d > 0 ? '+' : '−'} ${fmt(o.m * 10 ** o.k)}`;   // the problem's own order
     const rest = many > 2 && !allSame ? useAll.slice(2) : [];
-    const andL = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0];   // the other facts in a list of different numbers
     // a two-step story ("1. 295 + 400 = 2. − 100 ="): step 2 starts where step 1 ends (never said); declined when step 2 is a missing number or needs an exchange
     let two = null;
     const m2 = /(?:^|\s)1\.\s/.test(t) ? new RegExp(`\\s2\\.\\s*([+−])\\s*${N}\\s*=`).exec(t) : null;
@@ -933,14 +1081,14 @@
       if (small) {
         const rd = say === 'counters', one = rd ? 'counter' : 'cube', row = o.a > 10 ? `: a row of 10 and ${o.a - 10} more` : '';
         if (first) make.push({ text: !o.a ? `Start with no ${say}.` : rd ? `Put out ${o.a} counter${o.a === 1 ? '' : 's'}${row}.` : o.a > 10 ? `Make ${o.a} cubes${row}.` : `Make a train of ${o.a} cube${o.a === 1 ? '' : 's'}.`, pic: () => cubesPic(o.a, { round: rd }) });
-        else make.push({ text: rd ? `Put out ${o.a} counters again.` : `Make ${o.a} cubes again.` });
+        else make.push({ text: rd ? `Put out ${o.a} counters again.` : `Make ${o.a} cubes again.`, pic: () => cubesPic(o.a, { round: rd }) });
         if (o.d > 0) make.push({ text: `Add ${o.m} more ${one}${o.m > 1 ? 's' : ''}. Count them all.`, pic: () => cubesPic(o.a, { add: o.m, round: rd }) });
         else make.push({ text: `Take ${o.m} ${one}${o.m > 1 ? 's' : ''} away. Count the ${say} left.`, pic: () => cubesPic(o.a, { gone: o.m, round: rd }) });
         return;
       }
       const tool = blocks ? 'base ten' : 'place value counters', pw = parts(o.a);
       if (first) make.push({ text: `Make ${fmt(o.a)} with ${tool}${pw.length > 1 ? `: ${pw.join(', ').replace(/, ([^,]*)$/, ' and $1')}` : ''}.`, pic: () => pvPic(d, { blocks }) });
-      else make.push({ text: `Make ${fmt(o.a)} again.` });
+      else make.push({ text: `Make ${fmt(o.a)} again.`, pic: () => pvPic(d, { blocks }) });
       const where = `${o.d > 0 ? 'to' : 'from'} the ${PLC[o.k]}`;
       if (o.d > 0) {   // one step per action: add, then each exchange with its own picture
         const c2 = d.slice(); c2[o.k] += o.m;
@@ -960,14 +1108,17 @@
         make.push({ text: `Take ${o.m} ${unitW(o.k, o.m)} away ${where}.`, pic: () => pvPic(br.d, { blocks, gone: { k: o.k, m: o.m } }) });
       }
     };
+    // one more fact done "the same way": one step for each fact, its own picture
+    const aspSame = o => ({ text: `Do ${opName(o)} the same way.`, pic: () => { const c = dgt(o.a, nOf(o)); if (small) return cubesPic(o.a, o.d > 0 ? { add: o.m, round: say === 'counters' } : { gone: o.m, round: say === 'counters' }); if (o.d > 0) { c[o.k] += o.m; return pvPic(c, { blocks, add: { k: o.k, m: o.m } }); } const b = borrow(o.a, o.k, o.m, nOf(o)); return b ? pvPic(b.d, { blocks, gone: { k: o.k, m: o.m } }) : pvPic(c, { blocks }); } });
     makeOp(o0, true);
     if (two) { const n2 = Math.max(ndig(two.a), ndig(two.a + two.d), nOf(o0));
       make.push({ text: two.d > 0 ? `Step 2: add ${two.m} ${unitW(two.k, two.m)} to the ${PLC[two.k]}.` : `Step 2: take ${two.m} ${unitW(two.k, two.m)} away from the ${PLC[two.k]}.`,
         pic: () => two.d > 0 ? pvPic(dgt(two.a + two.d, n2), { blocks, add: { k: two.k, m: two.m } }) : pvPic(dgt(two.a, n2), { blocks, gone: { k: two.k, m: two.m } }) }); }
     if (same) makeOp(use[1], false);
-    else if (use.length > 1) make.push({ text: `Do ${andL([use[1], ...rest].map(opName))} the same way.` });
-    if (many > 2 && allSame) { const left = many - use.length, nw = ['', 'one', 'two', 'three', 'four', 'five', 'six'][left] || left;
-      make.push({ text: ops.every(q => q.why === 'ml') && new Set(ops.map(q => q.k)).size >= 3 ? 'Do the same in each of the other columns, one at a time.' : `Do the other ${nw} the same way.` }); }
+    else if (use.length > 1) [use[1], ...rest].forEach(o => make.push(aspSame(o)));
+    if (many > 2 && allSame) {
+      if (ops.every(q => q.why === 'ml') && new Set(ops.map(q => q.k)).size >= 3) make.push({ text: 'Do the same in each of the other columns, one at a time.', pic: () => aspTable(o0.a, [...new Set(useAll.map(q => q.k))].sort((x, y) => y - x), { more: true, less: true, t: 'more' }, false) });
+      else useAll.filter(q => !use.includes(q)).forEach(o => make.push(aspSame(o))); }
     // See it: the jumps, then the column that changes
     const legOf = o => { const n = nOf(o), dd = dgt(o.a, n), col = o.d > 0 ? dd[o.k] + o.m : dd[o.k] - o.m, u = 10 ** o.k, sg = Math.sign(o.d);
       if (o.k > 0 && o.m > 1 && (col > 9 || col < 0) && (core && /across|jump|split|number line/i.test(lid + ' ' + t) || o.m > 5)) {   // jump to the next hundred (or thousand) first
@@ -987,7 +1138,7 @@
       see.push({ text: `${onLine(o0)}, start at ${fmt(o0.a)}. ${jw(o0, g0)}`, pic: linePic(o0, [g0], [o0.d]) });
       see.push({ text: `Go back to ${fmt(o0.a)}. ${jw(use[1], g1)}`, pic: linePic(o0, [g0, g1], [o0.d, use[1].d]) }); }
     else use.forEach(o => { const g = legOf(o); see.push({ text: `${use.length > 1 ? `${opName(o)}: ` : lineWord(o) + ' '}${o.sw ? `${use.length > 1 ? 'start' : 'Start'} at ${fmt(o.a)}, the bigger number` : 'Start at ' + fmt(o.a)}. ${jw(o, g)}`, pic: linePic(o, [g]) }); });
-    if (rest.length) see.push({ text: `Do ${andL(rest.map(opName))} the same way.` });
+    rest.forEach(o => see.push({ text: `Do ${opName(o)} the same way.`, pic: linePic(o, [legOf(o)]) }));
     if (two) { const g0 = legOf(o0), g2 = legOf(two);
       see.push({ text: `Step 2: from where you stopped, ${jw(two, g2).replace(/^Draw/, 'draw').replace(/^Jump/, 'jump')}`, pic: () => jumpLinePic(o0.a, [g0.concat(g2)]) }); }
     if (!small && !K && vmax >= 10) {
@@ -1005,9 +1156,10 @@
       if (two) tx += ` Step 2: ${two.d > 0 ? 'add' : 'take away'} ${unit(two)} in the ${PLC[two.k]} column.`;
       see.push({ text: tx, pic: () => digitsPic(o0.a, n, o0.k, ch, { too: ex && !changeQ ? too : [] }) });
     }
+    const wr = aspWrite({ ops: useAll, two, K, blocks, t }); see.forEach(x => { x.write = wr; x.always = 'all'; });
     if (ctx.mode === 'quick') { const last = see[see.length - 1];
       if (same && see.length === 2) { const g0 = legOf(o0), g1 = legOf(use[1]), j1 = jw(use[1], g1);
-        return { type: 'add-sub-one-place', make: [], see: [{ text: `${onLine(o0)}, start at ${fmt(o0.a)}. ${jw(o0, g0).replace(/\.$/, '')}. Go back and ${j1[0].toLowerCase() + j1.slice(1)}`, pic: last.pic }] }; }
+        return { type: 'add-sub-one-place', make: [], see: [{ text: `${onLine(o0)}, start at ${fmt(o0.a)}. ${jw(o0, g0).replace(/\.$/, '')}. Go back and ${j1[0].toLowerCase() + j1.slice(1)}`, pic: last.pic, write: wr, always: 'all' }] }; }
       return { type: 'add-sub-one-place', make: [], see: [last] }; }
     return { type: 'add-sub-one-place', make, see };
   } });
