@@ -3128,6 +3128,8 @@
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
     // Mastery Practice (mastery.js): each problem's slide carries its key
     secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) at[q] = { el: s, kind: 'slide' }; });
+    // Homework (homework.js): one question per slide, with the paper's own steps
+    secs.forEach(s => { const q = s.dataset.sec === 'Homework' && s.dataset.q; if (q && GP[q]) at[q] = { el: s, kind: 'slide', ans: GP[q].pans || '' }; });
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
@@ -3451,7 +3453,7 @@
   }
   // a paper question's own steps (the paper player puts the item's steps_detail / steps in GP[q].psteps)
   function ownPaper(q) {
-    const g = L.paper && GP[q]; if (!g || !g.psteps) return null;
+    const g = (L.paper || /^hw-/.test(q)) && GP[q]; if (!g || !g.psteps) return null;
     const st = paperSteps({ steps_detail: Array.isArray(g.psteps) && g.psteps.length && typeof g.psteps[0] === 'object' ? g.psteps : null, steps: g.psteps });
     return st ? { item: { paper_answer: g.pans || '', kind: g.pkind || '' }, steps: st } : null;
   }
@@ -5173,7 +5175,7 @@
      it opens the matching slide problem (the sheet's data-q is the slide problem's key, as regenbtns.js maps them) in
      the pop-up; a sheet problem with no slide problem is built from its own data (the lesson's paper item, its guide
      steps, its Regenerate match). */
-  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q)-\d+$/;
+  const SQ = /^(warm|pre|ido|wedo|youdo|exit|q|hw)-\d+$/;
   const SH = { items: {}, own: {} };
   const frames = () => (P && P.sheetPages ? P.sheetPages() : []).map(pg => pg && pg.el && pg.el.querySelector('iframe.hframe')).filter(Boolean);
   function sheetHost(q) {

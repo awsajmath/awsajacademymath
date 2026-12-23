@@ -98,7 +98,7 @@
     def.init = (c, ctx) => { cur = !!(c && c.job && planOf(c)); if (!cur) return o.init.call(def, c, ctx); const p = planOf(c); return { job: c, D: p.steps[0].D, tr: { at: {}, rg: {} }, rev: {} }; };
     if (o.redirect) def.redirect = (c, P) => c && c.job ? null : o.redirect.call(def, c, P);
     def.hideAnswer = (c, A) => c && c.job || !o.hideAnswer ? c : o.hideAnswer.call(def, c, A);
-    via('demo', ctx => { const s = JSON.parse(ctx.start), p = planOf(s.job); return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: (q, svg) => motion(q, svg, i ? p.steps[i - 1].D : null, x.D) })) }); });
+    via('demo', ctx => { const s = JSON.parse(ctx.start), p = planOf(s.job), d = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: (q, svg) => motion(q, svg, i ? p.steps[i - 1].D : null, x.D) })) }); return d && Object.assign(d, { guide: 1 }); });      // the steps make the Try it, also in Side and top view
     via('draw', ctx => { const s = ctx.s; cur = true; draw(ctx, s.dm && ctx.mode === 'show' ? s.dm : s.D, s.dm && ctx.mode === 'show' ? null : s.tr); });
     via('read', () => []); via('steps', () => []); if (o.hasAnswer) via('hasAnswer', () => false); if (o.answer) via('answer', () => {}); if (o.fix) via('fix', () => {});
     via('controls', ctx => [{ t: 'btn', k: 'jclear', label: 'Start again', ic: 'reset', run: () => { ctx.s.tr = { at: {}, rg: {} }; } }]);
@@ -120,7 +120,23 @@
     swap('help', HP); swap('tips', ['Ask students to say what will happen before each step.', 'Show me works the problem step by step.']); swap('coach', [HELPBTN]);
     return def;
   }
-  window.AwsajJobs = { wrap, K, J, planOf };
+  /* Try it by hand for the pictures of Position and Side and top view: the class taps the right picture, thing or place.
+     A tap stands for the step that would tell the answer, and the last step is then read (try: false). */
+  function hand(p, X) {
+    const c = X.ctx.s && X.ctx.s.job, D = X.D, S = p.steps, n = S.length - 1; if (!c || D.some(d => !d || !d.el)) return;
+    const box = (e, w, h, ok, l) => ({ x: e.x - w / 2, y: e.y - h / 2, w, h, ok, l }), pick = (i, ask, P, hint) => { const m = P.filter(q => q.ok).length; if (!m || m === P.length) return false; S[i].try = X.move({ t: 'pick', one: m === 1, ask, hint, places: () => P.map(q => Object.assign({}, q)) }); return true; };
+    const G = D[n].el.filter(e => /^g\d*$/.test(e.i) && e.t === 'g'), things = D[0].el.filter(e => /^p\d+$/.test(e.i)), near = e => G.some(q => Math.abs(q.x - e.x) < 14 && Math.abs(q.y - e.y) < 14), read = () => { S[n].try = false; };
+    if (p.kind === 'look at each picture') { const F = D[0].el.filter(e => /^f\d+$/.test(e.i)), w = 640 / (F.length || 1) - 16; if (pick(2, `Look at each picture. Tap ${SM.y(`the ${c.obj} ${c.want} the ${c.base}`)}.`, F.map(e => box(e, w, 320, near(e), 'A picture')), 'Look where it is. Then look at the other picture.')) read(); return; }
+    if (p.kind === 'left and right of it') { const P = things.filter(e => c.items[+e.i.slice(1)] !== c.of), w = Math.min(620 / c.items.length - 10, 190), one = P.filter(near).length === 1; if (pick(2, `Start at the ${c.of}. Move your finger ${c.ask || 'right'}. Tap ${one ? 'the one you find' : 'each one you find'}.`, P.map(e => box(e, w, w, near(e), 'A thing')), 'Look at the orange arrow. Go that way.')) read(); return; }
+    if (p.kind === 'between') {
+      const m = c.items.indexOf(c.of), w = Math.min(620 / c.items.length - 10, 190), P = f => things.map(e => box(e, w, w, f(+e.i.slice(1)), 'A thing'));
+      if (c.find) { if (pick(1, `Look for the ${c.items[m - 1]} and the ${c.items[m + 1]}. Tap the one between them.`, P(i => i === m), 'Between means 1 thing on each side.')) read(); return; }
+      pick(1, `Tap the 2 things next to the ${c.of}, 1 on each side.`, P(i => i === m - 1 || i === m + 1), 'Look at each side.'); return;
+    }
+    if (p.kind === 'walk along the road') { pick(n, c.ask === 'first' ? 'Which place is first? Tap it.' : 'Where does the road end? Tap the place.', things.map(e => box(e, e.z, e.z, near(e), 'A place')), c.ask === 'first' ? 'Look for number 1.' : 'Look where the child stopped.'); return; }
+    if (/^find it/.test(p.kind) && G.length === 1 && things.length > 1 && !(p.kind === 'find it on the map' && !c.find)) pick(n, 'Tap the one we look for.', things.map(e => box(e, e.z || 120, e.z || 120, near(e), 'A thing')));
+  }
+  window.AwsajJobs = { wrap, K, J, planOf, hand };
 })();
 /* Position and Side and top view: the set-up field job (Tim, 22 Dec), drawn by window.AwsajJobs.
      row    { items: [names or shapes, '' = empty], ask: 'middle' | 'right' | 'left', of }      a finger moves along the row
@@ -355,5 +371,6 @@
     SPOTS,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  if (window.AwsajTap && window.AwsajJobs) window.AwsajTap.wrap(def, window.AwsajJobs.hand, c => !!(c.s && c.s.job));      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();
