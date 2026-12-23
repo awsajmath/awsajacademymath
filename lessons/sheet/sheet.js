@@ -56,16 +56,41 @@
     show(b);
   }
 
+  /* ---------- a quick start ----------
+     The player has about 170 small files, and they load one another in a line. While the sheet comes from Drive they are all
+     asked for at once (files.js), and page 1 shows as soon as it is here: a picture over the page until the player is ready. */
+  function ready() {
+    const root = new URL('../../', location.href).href, W = PLAYER + 'vendor/pdf.worker.min.js';
+    // what draws page 1 comes first, then all the rest together
+    const heads = ['player.css', 'tools.css', 'tools3d.css', 'toolscol.css', 'nav.css'].map(f => fetch(PLAYER + f).then(r => r.text()).catch(() => ''));   // the page's own styles: with them here, the new page shows at once
+    let came; const here = new Promise(ok => { came = ok; });   // all of them are here: writing the new page before that would stop them half way
+    const all = () => { ['tools', 'steps', 'keys'].forEach(f => fetch(root + 'home/mw4k_' + f + '.json').catch(() => { }));   // the numbers' own data, for the browser's store
+      came(Promise.all((window.AwsajSheetFiles || []).map(f => new Promise(ok => { const l = document.createElement('link'); l.rel = 'preload'; l.as = /\.css$/.test(f) ? 'style' : 'script'; l.href = root + f; l.onload = l.onerror = ok; document.head.append(l); })))); };
+    const lib = new Promise((ok, no) => { const s = document.createElement('script'); s.src = PLAYER + 'vendor/pdf.min.js'; s.onload = () => ok(window.pdfjsLib); s.onerror = no; document.head.append(s); });
+    const both = Promise.all([lib, fetch(W).then(r => { if (!r.ok) throw Error('no worker'); return r.blob(); })]).then(([J, b]) => { J.GlobalWorkerOptions.workerSrc = URL.createObjectURL(b); return J; }); both.then(all, all); return { lib: both, css: Promise.all([here, ...heads]) };
+  }
+  const COVER = img => `<div id="mwCover" style="position:fixed;inset:0;z-index:99999;background:#E9E6DE;font:700 17px 'Segoe UI',sans-serif;color:#1A1614"><div style="position:absolute;left:0;right:0;top:0;height:52px;background:#fff;display:flex;align-items:center;gap:14px;padding:0 16px"><a href="${esc(backUrl)}" style="color:#1A1614;border:2px solid #1A1614;border-radius:9px;padding:7px 13px;text-decoration:none">‹ ${from ? 'Back to the lesson' : 'Back to the website'}</a><span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(title)}</span><span role="status" style="color:#0D47A1">Getting the pens and tools ready…</span></div><div style="position:absolute;left:12px;right:12px;top:64px;bottom:12px;text-align:center">${img}</div></div>`;
+  const CIMG = 'max-width:100%;max-height:100%;background:#fff;box-shadow:0 2px 12px #0003';
+  async function cover(buf, lib) {
+    const J = await lib;
+    const pdf = await J.getDocument({ data: buf.slice(0) }).promise, page = await pdf.getPage(1), v = page.getViewport({ scale: 1 }), vp = page.getViewport({ scale: 1240 / v.width });
+    const c = document.createElement('canvas'); c.width = Math.round(vp.width); c.height = Math.round(vp.height);
+    await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+    document.body.insertAdjacentHTML('beforeend', COVER('')); c.style.cssText = CIMG; document.querySelector('#mwCover > div:last-child').append(c);   // on the screen now; the picture below is for the next page
+    const url = await new Promise(ok => c.toBlob(b => ok(b ? URL.createObjectURL(b) : ''), 'image/jpeg', 0.9)); pdf.destroy();
+    return url ? `<img src="${url}" alt="Page 1" style="${CIMG}">` : '';
+  }
+
   /* ---------- the sheet in the player ---------- */
-  function show(buf) {
+  function show(buf, img) {
     const L = {
-      id: 'sheet_' + (id || title.replace(/\W+/g, '_')), grade, gradeName: grade ? grade.replace(/^G(\d)$/, 'Grade $1') : '', title,
+      id: 'sheet_' + (id || title.replace(/\W+/g, '_')), mwSheet: 1, grade, gradeName: grade ? grade.replace(/^G(\d)$/, 'Grade $1') : '', title,
       tools: [], notes: [''], guide: {}, guideSlides: [], partsNav: [], sheet: URL.createObjectURL(new Blob([buf], { type: 'application/pdf' }))
     };
     const P = f => esc(PLAYER + f);
     const page = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
       `<title>${esc(title)}</title>` + ['player.css', 'tools.css', 'tools3d.css', 'toolscol.css', 'nav.css'].map(f => `<link rel="stylesheet" href="${P(f)}">`).join('') +
-      `<link rel="stylesheet" href="${esc(HERE + 'sheet.css')}"></head><body class="mwsheet">` +
+      `<link rel="stylesheet" href="${esc(HERE + 'sheet.css')}"></head><body class="mwsheet">${img ? COVER(img) : ''}` +
       `<div id="wrap"><div id="stage"><section data-sec="Title"><div class="titlebox" style="background:#1F4E8C">${esc(title)}</div></section>` +
       '<div id="paper"></div><div id="manip"></div><canvas id="ink" width="1600" height="900"></canvas></div></div>' +
       `<script>window.LESSON = ${JSON.stringify(L).replace(/</g, '\\u003c')};<\/script>` +
@@ -103,6 +128,8 @@
       if (a !== on) { on = a; pg.querySelectorAll('.b').forEach((b, i) => { b.classList.toggle('on', i === a); if (i === a) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); }
     };
     setInterval(place, 250); place();
+    // the picture of page 1 goes when the real page is drawn and the side tabs are there (or after 20 s, whatever happens)
+    const cv = document.getElementById('mwCover'); if (cv) { const t0 = Date.now(), w = setInterval(() => { const c = document.querySelector('.spage canvas'); if (n && c && c.offsetWidth > 100 && document.querySelector('.ap-tab') || Date.now() - t0 > 20000) { clearInterval(w); setTimeout(() => cv.remove(), 150); } }, 60); }
     pg.onclick = e => { const b = e.target.closest('[data-p]'); if (b) go(+b.dataset.p); };
     function go(i) { if (A().sheetPage) A().sheetPage(Math.max(0, Math.min(n - 1, i))); }
     // Back, Next and the arrow keys turn the sheet's pages; Print asks: clean or with the writing
@@ -180,7 +207,12 @@
   document.title = title;
   (async () => {
     if (DRIVE_KEY && id) document.getElementById('mwStart').innerHTML = `<h1>${esc(title)}</h1><p>Opening the sheet…</p>`;
-    for (const s of SOURCES) { try { const b = await s(id); if (b && isPdf(b)) return show(b); } catch (e) { } }
+    const go = DRIVE_KEY && id ? ready() : null; if (go) go.lib.catch(() => { });
+    const most = (p, ms) => Promise.race([p.catch(() => ''), new Promise(ok => setTimeout(ok, ms, ''))]);
+    for (const s of SOURCES) { try { const b = await s(id); if (b && isPdf(b)) {
+      const img = await most(cover(b, go.lib), 6000); if (img) await most(go.css, 8000);
+      return show(b, img);
+    } } catch (e) { } }
     start(DRIVE_KEY && id ? 'The sheet did not open from Drive. You can still open it this way:' : '');
   })();
 })();
