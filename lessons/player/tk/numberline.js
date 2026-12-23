@@ -218,7 +218,7 @@
       if (m) { try { const a = JSON.parse(txt(m[1])).answer; if (a != null && a !== '') ans = String(a); } catch (e) { /* */ } }
       if (!ans) { m = h.match(/Students say: ([\s\S]*?)<\/p>/i); if (m) ans = [...new Set([...m[1].split('|').pop().matchAll(/\[([^\]]+)\]/g)].map(x => txt(x[1])))].join(' ; '); } }   // the answer line only, each once: a blank can repeat
     const c = el.cloneNode(true);
-    c.querySelectorAll('.answer, .a, .aval, .bar, .badge, .st, small').forEach(x => x.remove());
+    c.querySelectorAll('.answer, .a, .aval, .bar, .badge, .st, small, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     c.querySelectorAll('.jbox, .sbox').forEach(x => { x.textContent = ' □ '; });
     const words = plainT(TK.textOf(c, false, true).replace(/_{2,}/g, ' □ ').replace(/[★]+/g, ' ').replace(/([1-9])\.(?=0\.\d)/g, '$1. '));
     if (!words && !ans) return null;
@@ -544,7 +544,7 @@
   const UR = 'mm|cm|km|kg|mL|m|g|L|seconds?|minutes?|hours?|days?|dh';
   // every word and number on the problem, the picture's too, one space between them
   function rawOf(el, sep) {
-    if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('style, script, .answer, .a, .aval, .bar, .badge, .st, small, .jbox, .sbox, .wtag, .ps-btn, .psb, .pm, .np-strip, button').forEach(x => x.remove());
+    if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('style, script, .answer, .a, .aval, .bar, .badge, .st, small, .jbox, .sbox, .wtag, .ps-btn, .psb, .pm, .np-strip, button, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     const w = document.createTreeWalker(c, 4), o = []; while (w.nextNode()) { const t = w.currentNode.nodeValue.trim(); if (t) o.push(t); } return plainT(o.join(typeof sep === 'string' ? sep : ' ').replace(/[★]+/g, ' '));
   }
   function amts(t) {
@@ -754,7 +754,20 @@
     const z = T[T.length - 1]; z.say += TK.EQ.end(z.why, z.ec); void neg;
     return { eq: null, steps: T };
   }
+  // one jump that starts, ends or passes below zero: −7 + 3, 0 − 1, −2 + 6. place: { hop: [start, change], m: 'hop' }
+  function hopDemo(S0) {
+    const [a, d] = S0.place.hop, z = a + d, F = v => String(v).replace('-', '−'), on = d > 0; if (![a, z].every(v => v >= S0.a && v <= S0.z) || !d || Math.abs(d) > 20) return null;
+    const base = S => { S.hide = {}; S.marks = []; S.jumps = []; S.shown = 0; S.col = { ['v' + key(a)]: C_Y }; S.marker = a; }, n = Math.abs(d), ones = n === 1 ? '1 space' : `${n} spaces`;
+    const steps = [
+      { say: `Start at ${SP('y', F(a))}.`, run: base },
+      { say: `${on ? 'Add' : 'Take away'} ${SP('o', n)}. Go ${on ? 'right' : 'left'} ${ones}.`, run: S => { base(S); S.jumps = [{ a, b: z, t: `${on ? '+' : '−'}${n}` }]; S.shown = 1; S.col.j0 = C_P[0]; S.marker = null; }, anim: c => hopJ(c, [0]) },
+      { say: `We land on ${SP('a', F(z))}. So ${F(a)} ${on ? '+' : '−'} ${n} = ${SP('a', F(z))}.` + TK.EQ.end(on ? 'Numbers get greater as we go right.' : 'Numbers get smaller as we go left.', `Start at <b>${F(a)}</b>. Go ${on ? 'right' : 'left'} <b>${n}</b>. Land on <b>${F(z)}</b>.`),
+        run: S => { base(S); S.jumps = [{ a, b: z, t: `${on ? '+' : '−'}${n}` }]; S.shown = 1; S.col.j0 = C_P[0]; S.col['v' + key(z)] = C_A; S.marker = z; } },
+    ];
+    return { eq: null, steps };
+  }
   function placeDemo(S0) {
+    if (S0.place.hop) return hopDemo(S0);
     if (S0.place.vs) return belowDemo(S0);
     const { v, m } = S0.place, a = S0.a, z = S0.z, h = +((a + z) / 2).toFixed(6), lo = v < h - 1e-9, eq = Math.abs(v - h) < 1e-9, F = x => (+(+x).toFixed(6)).toLocaleString('en-US', { maximumFractionDigits: 6 }).replace('-', '−');
     if (!(v >= a && v <= z)) return null;
@@ -1046,7 +1059,7 @@
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
       return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
-        marks, jumps, place: C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : C.place && Array.isArray(C.place.vs) ? { vs: C.place.vs.map(Number).filter(Number.isFinite), m: String(C.place.m || 'up') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
+        marks, jumps, place: C.place && Array.isArray(C.place.hop) ? { hop: C.place.hop.map(Number), m: 'hop' } : C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : C.place && Array.isArray(C.place.vs) ? { vs: C.place.vs.map(Number).filter(Number.isFinite), m: String(C.place.m || 'up') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },
@@ -1161,7 +1174,7 @@
           `<line class="nl-tick" x1="${p.x}" y1="${G.lineY - t}" x2="${p.x}" y2="${G.lineY + t}" stroke-width="${t >= 22 ? 4 : 3}" pointer-events="none"/>`;
         // a "?" mark on a number the line writes (3 when the answer is 12/4): the number goes over the line
         const qm = qAt.has(p.key) && base(p) && s.marks.find(m => m.q && key(m.v) === p.key);
-        if (qm && qm.ans != null && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
+        if (qm && qm.ans != null && String(qm.ans) !== fmtV(s, p.v) && !(s.jumps.length && Math.abs(p.v - Math.round(p.v)) > 1e-6)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
         if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - G.qw / 2}" y="${G.y0 + p.dy - 4}" width="${G.qw}" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + p.dy + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
         // a "?" number once shown is an answer: blue (Tim: answers in blue)
         else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab"${s.hide[p.key] ? ' style="--good:var(--dm-blue)"' : ''}>${label(s, G, p.v, p.x, G.y0 + p.dy, s.hide[p.key] ? 'atxt' : 't-ink')}</g>`; SH.push(fmtV(s, p.v)); }

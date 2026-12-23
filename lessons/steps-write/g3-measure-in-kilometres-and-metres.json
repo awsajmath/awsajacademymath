@@ -188,8 +188,8 @@
  "youdo-3": {
   "goal": "We decide: >, < or = for each pair.",
   "steps": [
-   "3 km = 3,000 m. Compare 3,000 m and 3,100 m: <.",
-   "4 km 300 m = 4,000 + 300 = 4,300 m. Equal: =.",
+   "3 km = 3,000 m. That is less than 3,100 m.",
+   "4 km 300 m = 4,000 + 300 = 4,300 m. They are the same.",
    "So 3 km < 3,100 m and 4 km 300 m = 4,300 m."
   ],
   "why": "Change km to m first, then compare the numbers.",
@@ -198,7 +198,8 @@
    "Compare.",
    "<, then =."
   ],
-  "answer": "3 km < 3,100 m and 4 km 300 m = 4,300 m."
+  "answer": "3 km < 3,100 m and 4 km 300 m = 4,300 m.",
+  "keep": [{"k": "gk", "p": [["bar", [["3 km", [[3000, "3,000 m", "r"]]], ["", [[3100, "3,100 m", "b"]]]], {}], ["eq", "3,000 m {b:<} 3,100 m", 32]]}, {"k": "gk", "p": [["pw", "4,300 m", ["4,000 m", "300 m"]], ["eq", "4,300 m {b:=} 4,300 m", 32]]}, {"k": "gk", "p": [["bar", [["3 km", [[3000, "3,000 m", "r"]]], ["", [[3100, "3,100 m", "b"]]]], {}], ["eq", "3 km {b:<} 3,100 m", 34], ["eq", "4 km 300 m {b:=} 4,300 m", 34]]}]
  },
  "youdo-6": {
   "goal": "We find: how far Noor runs in total.",
@@ -262,7 +263,8 @@
    "Check each one.",
    "False, True, True."
   ],
-  "answer": "Circle False, True, True."
+  "answer": "Circle False, True, True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "1 km = 100 m", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "2 km = 2,000 m", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "1,500 m = 1 km 500 m", 30], {"gap": 30}]]]}]
  },
  "youdo-5": {
   "goal": "We find: the lengths in order, shortest first.",
@@ -341,6 +343,7 @@
    "A pencil is short.",
    "Use cm."
   ],
-  "answer": "Use cm for a pencil."
+  "answer": "Use cm for a pencil.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["em", "✏️", "pencil"], ["opt", ["cm", "m", "km"], {}], {"gap": 50}]]}]
  }
 }

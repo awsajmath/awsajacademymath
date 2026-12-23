@@ -346,7 +346,8 @@
    "greater than 1."
   ],
   "answer": "The non-unit fractions are 3/4, 2/3 and 4/5.",
-  "note": "The card text does not list the fraction cards; 1/2 and 1/5 as the unit fractions are taken from the guide's watch-for line."
+  "note": "The card text does not list the fraction cards; 1/2 and 1/5 as the unit fractions are taken from the guide's watch-for line.",
+  "keep": [{"k": "gk", "p": [["opt", ["1/2", "3/4", "2/3", "1/5", "4/5"], {}]]}, {"k": "gk", "p": [["opt", ["1/2", ["3/4", "now"], "2/3", "1/5", "4/5"], {}], ["fr", [[3, 4, "3/4", "o"]]]]}, {"k": "gk", "p": [["opt", ["1/2", "3/4", ["2/3", "now"], "1/5", "4/5"], {}], ["fr", [[2, 3, "2/3", "o"]]]]}, {"k": "gk", "p": [["opt", ["1/2", "3/4", "2/3", "1/5", ["4/5", "now"]], {}], ["fr", [[4, 5, "4/5", "o"]]]]}, {"k": "gk", "p": [["opt", [["1/2", "now"], "3/4", "2/3", ["1/5", "now"], "4/5"], {}], ["fr", [[1, 2, "1/2", "o"], [1, 5, "1/5", "g"]]]]}, {"k": "gk", "p": [["opt", [["1/2", "dim"], ["3/4", "now"], ["2/3", "now"], ["1/5", "dim"], ["4/5", "now"]], {}], ["fr", [[3, 4, "3/4"], [2, 3, "2/3"], [4, 5, "4/5"]]]]}]
  },
  "youdo-4": {
   "goal": "We find: the circled fraction.",
@@ -413,7 +414,8 @@
    "3 of 3 equal parts.",
    "I circle False."
   ],
-  "answer": "False: 3/3 is a fraction, 3 of 3 equal parts, the whole."
+  "answer": "False: 3/3 is a fraction, 3 of 3 equal parts, the whole.",
+  "keep": [0, {"k": "gk", "p": [["pie", [[3, 3]]], ["eq", "{r:3} of {r:3} parts", 38]]}, {"k": "gk", "p": [["fr", [[3, 3, "3/3"]]], ["t", "the whole", "k", 26]]}, 2, {"k": "gk", "p": [["pie", [[3, 3, "3/3"]]], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: the shape that shows 2/4.",

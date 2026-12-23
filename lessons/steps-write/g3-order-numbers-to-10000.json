@@ -475,7 +475,8 @@
    "2,600 is the greater."
   ],
   "answer": "2,600 is the greater number.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [{"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {"hl": 0}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {"hl": 1}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {"hl": 1}], ["opt", ["2,540", "2,600"], {}]]}]
  },
  "pre-1": {
   "goal": "We find: the sign for 178 and 175.",
@@ -491,7 +492,8 @@
    "8 ones is more.",
    "178 > 175."
   ],
-  "answer": "178 > 175: 178 is greater than 175."
+  "answer": "178 > 175: 178 is greater than 175.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "7", "8"], ["1", "7", "5"]], {}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "7", "8"], ["1", "7", "5"]], {"hl": [0, 1]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "7", "8"], ["1", "7", "5"]], {"hl": 2}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "7", "8"], ["1", "7", "5"]], {"hl": 2}], ["eq", "178 {b:>} 175", 44], ["opt", ["<", ">", "="], {}]]}]
  },
  "warm-0": {
   "goal": "We find: 72 − 38.",

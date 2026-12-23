@@ -649,6 +649,6 @@
    "I wake up before school."
   ],
   "answer": "wake up",
-  "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -4, -4, 142, 164]], "h": 220, "crop": [-8, -8, 310, 174]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {}]]}]]
+  "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -6, -6, 146, 200, "b"]], "h": 210, "crop": [-14, -14, 302, 216]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {"now": 0}], ["t", "First I wake up. Then school.", "n", 26]]}]]
  }
 }

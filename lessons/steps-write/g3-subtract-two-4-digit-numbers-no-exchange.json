@@ -352,7 +352,8 @@
    "Find the hundreds column.",
    "4,562 has 5 hundreds."
   ],
-  "answer": "4,562 has 5 hundreds."
+  "answer": "4,562 has 5 hundreds.",
+  "keep": [0, {"k": "gk", "p": [["tbl", [["Thousands", "Hundreds", "Tens", "Ones"], ["4", "5", "6", "2"], ["4 thousands", "5 hundreds", "6 tens", "2 ones"]], {}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "5", "6", "2"]], {"hl": 1}], ["eq", "4,562 has {b:5} hundreds", 36]]}]
  },
  "wedo-2": {
   "goal": "We decide: is 6,293 − 190 = 6,103 true?",

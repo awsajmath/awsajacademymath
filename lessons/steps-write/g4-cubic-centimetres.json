@@ -505,8 +505,8 @@
  "exit-1": {
   "goal": "We find: a solid made of 11 unit cubes.",
   "steps": [
-   "Make a bottom row of 6 cubes.",
-   "Put 5 more cubes on top of it. Count all the cubes.",
+   "Draw 6 cubes joined in a row.",
+   "Join 5 more cubes to the end. Count all the cubes.",
    "So 6 + 5 = 11 cubes: the volume is 11 cubic units."
   ],
   "why": "Volume is the number of unit cubes. Any solid with 11 cubes is right.",
@@ -515,7 +515,7 @@
    "6 + 5 = 11.",
    "The volume is 11 cubes."
   ],
-  "answer": "For example a row of 6 cubes with 5 cubes on top (any solid of 11 cubes is right).",
-  "keep": [[{"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "gk", "p": [["t", "bottom row: 6 cubes", "k", 28]]}], [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "gk", "p": [["eq", "6 + 5 = [?]", 34]]}], [{"k": "arr", "r": 1, "c": 5, "as": "cube"}, {"k": "arr", "r": 1, "c": 6, "as": "cube"}, {"k": "gk", "p": [["eq", "6 + 5 = {b:11} cubes", 34]]}]]
+  "answer": "For example a row of 11 joined cubes (any solid of 11 cubes is right).",
+  "keep": [[{"k": "box", "l": 6, "w": 1, "h": 1, "cubes": true, "labs": ["6 cubes"]}], [{"k": "box", "l": 11, "w": 1, "h": 1, "cubes": true, "labs": ["6 cubes and 5 more"]}, {"k": "gk", "p": [["eq", "6 + 5 = [?]", 34]]}], [{"k": "box", "l": 11, "w": 1, "h": 1, "cubes": true, "labs": ["11 cubes"]}, {"k": "gk", "p": [["eq", "6 + 5 = {b:11} cubic units", 34]]}]]
  }
 }

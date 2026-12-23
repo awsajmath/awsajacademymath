@@ -445,7 +445,8 @@
     ["So add the hundreds. Write the digit. Read the whole number.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "6", "b", 32], ["t", 175, 168, "7", "b", 32]]}]
    ]
   },
-  "fill": ["5"]
+  "fill": ["5"],
+  "mid": {"3": ["5"]}
  },
  "youdo-5": {
   "goal": "We find: 480 + 309.",
@@ -477,6 +478,7 @@
     ["So add the hundreds. Write the digit. Read the whole number.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "8", "b", 32], ["t", 175, 168, "9", "b", 32]]}]
    ]
   },
-  "fill": ["7"]
+  "fill": ["7"],
+  "mid": {"3": ["7"]}
  }
 }

@@ -341,7 +341,16 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       .then(function () { var G = activeG(), sv = G && savedOf(G.id); if (!G && active) { active = ''; lsPut(AKEY, ''); } if (G && !NOTE && sv && sv.g !== G.g) NOTE = { id: G.id, last: sv, now: suggest(G) }; setGL(S.g, S.l); draw(); })
       .catch(function () { document.getElementById('app').innerHTML = '<p>The fluency facts could not load. Check the internet connection and try again.</p>'; });
   }
-  load();
+  /* Re-audit 23 Dec (S10, option A "First group picked, its level"): when the teacher has groups and none was picked on this
+     page before, the first group chip starts picked and the Level picker opens on that group's level (its last level here,
+     else its suggestion: the calendar's level for a grade-level group, Level 1 of its rung for an Intervention group).
+     Whole class is never the first pick; a teacher who wants it taps it, and the page remembers the last group used. */
+  (function first() {
+    var G = active ? null : teachGroups().filter(function (x) { return !x.whole; })[0];
+    if (!G) return load();
+    (IDX ? Promise.resolve() : fetch('lessons/player/fluency/index.json').then(function (r) { return r.json(); }).then(function (d) { IDX = d; }))
+      .then(function () { return pickGroup(G.id); }).catch(load);
+  })();
 })();
 </script>
 </body>

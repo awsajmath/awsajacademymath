@@ -1,0 +1,423 @@
+{
+ "warm-0": {
+  "goal": "We find: how many stars there are.",
+  "steps": [
+   "Look at the stars.",
+   "Touch each star. Count. How many?",
+   "So there are 6 stars."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 stars."
+  ],
+  "answer": "There are 6 stars.",
+  "pic": {
+   "fp": "wkwvki",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 39, 42, "1", "k", 34], ["t", 127, 42, "2", "k", 34], ["t", 215, 42, "3", "k", 34], ["t", 39, 130, "4", "k", 34], ["t", 127, 130, "5", "k", 34], ["t", 215, 130, "?", "k", 34]]},
+    {"k": "own", "marks": [["t", 39, 42, "1", "k", 34], ["t", 127, 42, "2", "k", 34], ["t", 215, 42, "3", "k", 34], ["t", 39, 130, "4", "k", 34], ["t", 127, 130, "5", "k", 34], ["t", 215, 130, "6", "b", 42]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the 2 ladybugs.",
+   "Count each side. Which sides match?",
+   "So 3 and 3 is a double. Circle it."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "3 on this side.",
+   "3 on that side.",
+   "3 and 3 is a double."
+  ],
+  "answer": "The first ladybug is the double. It has 3 and 3.",
+  "pic": {
+   "fp": "1ezp2wj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 409, 184]},
+    {"k": "own", "crop": [-4, -4, 409, 184], "marks": [["paint", "M54 70.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M54 103a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M54 135.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M108.5 70.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M108.5 103a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M108.5 135.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M266.4 70.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M266.4 103a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M266.4 135.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M321.1 80.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M321.1 122.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 67, 70.5, "1", "k", 25], ["t", 67, 103, "2", "k", 25], ["t", 67, 135.5, "3", "k", 25], ["t", 121.5, 70.5, "1", "k", 25], ["t", 121.5, 103, "2", "k", 25], ["t", 121.5, 135.5, "?", "k", 25], ["t", 279.4, 70.5, "1", "k", 25], ["t", 279.4, 103, "2", "k", 25], ["t", 279.4, 135.5, "3", "k", 25], ["t", 334.1, 80.2, "1", "k", 25], ["t", 334.1, 122.5, "?", "k", 25]]},
+    {"k": "own", "crop": [-4, -4, 409, 184], "marks": [["paint", "M54 70.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M54 103a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M54 135.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M108.5 70.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M108.5 103a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M108.5 135.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M266.4 70.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M266.4 103a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M266.4 135.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M321.1 80.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M321.1 122.5a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 67, 70.5, "1", "k", 25], ["t", 67, 103, "2", "k", 25], ["t", 67, 135.5, "3", "k", 25], ["t", 121.5, 70.5, "1", "k", 25], ["t", 121.5, 103, "2", "k", 25], ["t", 121.5, 135.5, "3", "b", 33], ["t", 279.4, 70.5, "1", "k", 25], ["t", 279.4, 103, "2", "k", 25], ["t", 279.4, 135.5, "3", "k", 25], ["t", 334.1, 80.2, "1", "k", 25], ["t", 334.1, 122.5, "2", "k", 25], ["path", "M13 -1h162.5a14 14 0 0 1 14 14v149.5a14 14 0 0 1 -14 14h-162.5a14 14 0 0 1 -14 -14v-149.5a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which is under?",
+   "So this ball is under. Circle it."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "The ball is under the table."
+  ],
+  "answer": "The ball is under the table in the picture on the right.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 428, 178]},
+    {"k": "own", "crop": [-6, -6, 428, 178], "marks": [["oval", 72, 33, 52, 52], ["oval", 292, 94, 52, 52]]},
+    {"k": "own", "crop": [-6, -6, 428, 178], "marks": [["path", "M232 -2h172a14 14 0 0 1 14 14v142a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-142a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the balance.",
+   "Look at each side. Which side is down?",
+   "So the melon is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Heavy goes down.",
+   "The melon is down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 14, 332, 166]},
+    {"k": "own", "crop": [-10, 14, 332, 166], "marks": [["arrow", 12, 44, 12, 96], ["arrow", 311, 80, 311, 132]]},
+    {"k": "own", "crop": [-10, 14, 332, 166], "marks": [["oval", 197, 66, 108, 92, "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the part that goes again and again.",
+  "steps": [
+   "Point and say each color.",
+   "Red, red, blue. It goes again. Which card?",
+   "So this card matches. Circle it."
+  ],
+  "why": "Red, red, blue goes again and again.",
+  "say": [
+   "Red, red, blue.",
+   "Red, red, blue again.",
+   "This card matches."
+  ],
+  "answer": "The card on the left shows the repeat: red, red, blue.",
+  "pic": {
+   "fp": "hds2gt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 458, 222]},
+    {"k": "own", "crop": [-4, -4, 458, 222], "marks": [["ring", 9, 9, 210, 62], ["ring", 231, 9, 210, 62]]},
+    {"k": "own", "crop": [-4, -4, 458, 222], "marks": [["ring", 9, 9, 210, 62], ["ring", 231, 9, 210, 62], ["path", "M32 104h198a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-198a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Point and say each picture.",
+   "Stone, stick goes again. What is next?",
+   "So the stick is next. Circle it."
+  ],
+  "why": "Stone, stick goes again and again. After stone comes stick.",
+  "say": [
+   "Stone, stick, stone, stick.",
+   "Stone. Next is stick."
+  ],
+  "answer": "The stick comes next.",
+  "pic": {
+   "fp": "1uo1ui0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 0, 494, 212]},
+    {"k": "own", "crop": [-4, 0, 494, 212], "marks": [["ring", 7, 13, 156, 60], ["ring", 167, 13, 156, 60]]},
+    {"k": "own", "crop": [-4, 0, 494, 212], "marks": [["ring", 7, 13, 156, 60], ["ring", 167, 13, 156, 60], ["fill", 417, 16, 52, 53, "w"], ["line", 445.5, 43.0, 452.0, 27.72863711409618, "o"], ["paint", "M419.5 57.7L469.5 37.7L466.5 30.3L416.5 50.3Z", "o"], ["path", "M418 54L468 34", "o"], ["path", "M268 104h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the rule of the pattern.",
+  "steps": [
+   "Point and say each color.",
+   "Find green. Where does green come again?",
+   "So the rule is green, blue, red."
+  ],
+  "why": "The rule is the part that goes again and again.",
+  "say": [
+   "Green, blue, red.",
+   "Then green comes again.",
+   "The rule: green, blue, red."
+  ],
+  "answer": "The rule is green, blue, red.",
+  "pic": {
+   "fp": "12rddka",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 806, 278], "marks": [["fill", -4, 176, 275, 100, "w"], ["paint", "M47.0 195.8L80.3 225.4L47.0 255.0L13.7 225.4Z", "g", 1], ["paint", "M135.0 195.8L168.3 225.4L135.0 255.0L101.7 225.4Z", "b", 1], ["paint", "M223.0 195.8L256.3 225.4L223.0 255.0L189.7 225.4Z", "r", 1]]},
+    {"k": "own", "crop": [-4, -2, 806, 278], "marks": [["fill", -4, 176, 275, 100, "w"], ["paint", "M47.0 195.8L80.3 225.4L47.0 255.0L13.7 225.4Z", "g", 1], ["paint", "M135.0 195.8L168.3 225.4L135.0 255.0L101.7 225.4Z", "b", 1], ["paint", "M223.0 195.8L256.3 225.4L223.0 255.0L189.7 225.4Z", "r", 1], ["ring", 5, 186, 84, 79], ["ring", 269, 186, 84, 79], ["ring", 533, 186, 84, 79]]},
+    {"k": "own", "crop": [-4, -2, 806, 278], "marks": [["fill", -4, 176, 275, 100, "w"], ["paint", "M47.0 195.8L80.3 225.4L47.0 255.0L13.7 225.4Z", "g", 1], ["paint", "M135.0 195.8L168.3 225.4L135.0 255.0L101.7 225.4Z", "b", 1], ["paint", "M223.0 195.8L256.3 225.4L223.0 255.0L189.7 225.4Z", "r", 1], ["path", "M33 181.4h204a30 30 0 0 1 30 30v28a30 30 0 0 1 -30 30h-204a30 30 0 0 1 -30 -30v-28a30 30 0 0 1 30 -30Z", "b"], ["fill", 218, 70, 236, 40, "w"], ["t", 336, 92, "green, blue, red", "b", 21]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how to show the pattern.",
+  "steps": [
+   "Say the rule: stick, stone, stone.",
+   "Do it again. What comes next?",
+   "So stick, stone, stone goes again and again."
+  ],
+  "why": "We do the rule the same way each time.",
+  "say": [
+   "My rule is stick, stone, stone.",
+   "I do it again and again."
+  ],
+  "answer": "The pattern is stick, stone, stone, again and again.",
+  "pic": {
+   "fp": "1k1ex45",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 0, 770, 250], "marks": [["ring", 4, 184, 247, 48], ["fill", 256, 182, 250, 52, "w"], ["t", 379, 211, "?", "k", 30], ["fill", 508, 182, 250, 52, "w"], ["t", 631, 211, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, 0, 770, 250], "marks": [["ring", 4, 184, 247, 48], ["ring", 256, 184, 247, 48], ["fill", 508, 182, 250, 52, "w"], ["t", 631, 211, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, 0, 770, 250], "marks": [["path", "M18 184h219a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-219a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "b"], ["path", "M270 184h219a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-219a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "b"], ["path", "M522 184h219a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-219a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how to finish the bracelet.",
+  "steps": [
+   "Point and say each color.",
+   "Red, red, blue goes again. What is next?",
+   "So the last 3 are red, red, blue."
+  ],
+  "why": "The part red, red, blue goes again and again.",
+  "say": [
+   "Red, red, blue.",
+   "Red, red, blue again."
+  ],
+  "answer": "The last 3 beads are red, red, blue.",
+  "pic": {
+   "fp": "fascf8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 678, 84]},
+    {"k": "own", "crop": [-4, -6, 678, 84], "marks": [["ring", 22, 0, 208, 72], ["ring", 232, 0, 208, 72], ["t", 476, 36, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -6, 678, 84], "marks": [["ring", 22, 0, 208, 72], ["ring", 232, 0, 208, 72], ["paint", "M446 36a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M516 36a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "r", 1], ["paint", "M586 36a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "b", 1], ["path", "M456 0h180a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-180a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: if it is a pattern yet.",
+  "steps": [
+   "Say the rule: cup, cup, spoon.",
+   "It is there 1 time. Is it a pattern?",
+   "Not yet. What do we put next?",
+   "So put cup, cup, spoon again."
+  ],
+  "why": "A pattern does the rule again and again.",
+  "say": [
+   "1 time is not a pattern yet.",
+   "Do it again.",
+   "Cup, cup, spoon."
+  ],
+  "answer": "It is not a pattern yet. Do cup, cup, spoon again.",
+  "pic": {
+   "fp": "dbjjm0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 16, 182, 266, 71]]},
+    {"k": "own", "marks": [["ring", 16, 182, 266, 71], ["t", 149, 166, "1 time", "k", 26]]},
+    {"k": "own", "marks": [["ring", 16, 182, 266, 71], ["ring", 286, 169, 280, 93]]},
+    {"k": "own", "marks": [["ring", 16, 182, 266, 71], ["fill", 296, 182, 72, 66, "w"], ["fill", 390, 182, 72, 66, "w"], ["fill", 484, 182, 72, 66, "w"], ["path", "M354 203.2q18 4 -2 24", "n"], ["paint", "M308 191.2h48l-6 52h-36Z", "b"], ["path", "M448 203.2q18 4 -2 24", "n"], ["paint", "M402 191.2h48l-6 52h-36Z", "b"], ["line", 489, 243.2, 531, 205.2, "n"], ["paint", "M528 207.2q-3 -14 8 -22q10 -8 18 -1q7 8 -1 18q-10 11 -25 5Z", "n"], ["path", "M299 169h253a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-253a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the rule on the plate.",
+  "steps": [
+   "Start at the top. Say the color.",
+   "Go around. What part goes again?",
+   "So the rule is red, yellow."
+  ],
+  "why": "Red, yellow goes again and again around the plate.",
+  "say": [
+   "Red, yellow, red, yellow.",
+   "The rule is red, yellow."
+  ],
+  "answer": "The rule is red, yellow.",
+  "pic": {
+   "fp": "1v64p5h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["oval", 124, 14, 56, 56]]},
+    {"k": "own", "marks": [["oval", 124, 14, 56, 56], ["path", "M163 98A55 55 0 1 1 107 121", "o"], ["path", "M98 129L108 119L116 132", "o"]]},
+    {"k": "own", "marks": [["path", "M162.7 16.1L240.5 48.3A28 28 0 0 1 219.1 100.1L141.3 67.9A28 28 0 0 1 162.7 16.1Z", "b"]]}
+   ]
+  },
+  "note": "Yellow, red is right too: a pattern around a plate can start anywhere."
+ },
+ "wedo-3": {
+  "goal": "We find: the rule of the pattern.",
+  "steps": [
+   "Point and say each picture.",
+   "Where do the 2 palms come again?",
+   "So the rule is palm, palm, camel."
+  ],
+  "why": "The rule is the part that goes again and again.",
+  "say": [
+   "Palm, palm, camel.",
+   "Then palm, palm comes again."
+  ],
+  "answer": "The rule is palm, palm, camel.",
+  "pic": {
+   "fp": "vp1eva",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 842, 116]},
+    {"k": "own", "crop": [-4, -8, 842, 116], "marks": [["ring", 8, -2, 172, 98], ["ring", 284, -2, 172, 98], ["ring", 560, -2, 172, 98]]},
+    {"k": "own", "crop": [-4, -8, 842, 116], "marks": [["path", "M17 -2h247a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-247a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how to color the plate.",
+  "steps": [
+   "Say the rule: blue, yellow.",
+   "After blue, yellow, what comes next?",
+   "So go around: blue, yellow, blue, yellow."
+  ],
+  "why": "Blue, yellow goes again and again around the plate.",
+  "say": [
+   "Blue, yellow.",
+   "Blue, yellow again.",
+   "All the way around."
+  ],
+  "answer": "The plate goes blue, yellow, blue, yellow, all the way around.",
+  "pic": {
+   "fp": "1ritdn8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["path", "M163.1 15.2L240.9 47.4A29 29 0 0 1 218.7 101.0L140.9 68.8A29 29 0 0 1 163.1 15.2Z", "y"]]},
+    {"k": "own", "marks": [["path", "M163.1 15.2L240.9 47.4A29 29 0 0 1 218.7 101.0L140.9 68.8A29 29 0 0 1 163.1 15.2Z", "y"], ["t", 262, 152, "?", "k", 30]]},
+    {"k": "own", "marks": [["paint", "M126 42a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["paint", "M203.8 74.2a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["paint", "M236 152a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["paint", "M203.8 229.8a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["paint", "M126 262a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["paint", "M48.2 229.8a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["paint", "M16 152a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["paint", "M48.2 74.2a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: a way to make our own rule.",
+  "steps": [
+   "Pick 2 colors. We pick green and yellow.",
+   "Color box 1. What goes in box 2?",
+   "So here is 1 way. All boxes match."
+  ],
+  "why": "The rule is the same in each box, and that makes a pattern.",
+  "say": [
+   "My rule is green, yellow.",
+   "Green, yellow again."
+  ],
+  "answer": "All 3 boxes are green, yellow.",
+  "pic": {
+   "fp": "u178n5",
+   "first": true,
+   "see": [],
+   "write": [
+    [{"k": "own", "h": 300}, {"k": "own", "crop": [0, 3000, 624, 72], "marks": [["paint", "M80 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "g", 1], ["t", 186.0, 3036, "green", "k", 28], ["paint", "M392 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["t", 498.0, 3036, "yellow", "k", 28]]}],
+    {"k": "own", "marks": [["paint", "M16 51a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "g", 1], ["paint", "M102 51a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "y", 1], ["t", 261, 51, "?", "k", 30], ["t", 347, 51, "?", "k", 30]]},
+    {"k": "own", "marks": [["paint", "M16 51a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "g", 1], ["paint", "M102 51a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "y", 1], ["paint", "M226 51a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "g", 1], ["paint", "M312 51a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "y", 1], ["paint", "M121 169a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "g", 1], ["paint", "M207 169a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "y", 1]]}
+   ]
+  },
+  "note": "Open task: any 2 colors are right when all 3 boxes are the same."
+ },
+ "exit-0": {
+  "goal": "We find: a way to color a necklace.",
+  "steps": [
+   "Pick 2 colors. We pick red and blue.",
+   "Color red, blue. What comes next?",
+   "So here is 1 way: red, blue."
+  ],
+  "why": "Red, blue goes again and again.",
+  "say": [
+   "My rule is red, blue.",
+   "Red, blue again and again."
+  ],
+  "answer": "My rule is red, blue.",
+  "pic": {
+   "fp": "jehjb7",
+   "first": true,
+   "see": [],
+   "write": [
+    [{"k": "own", "h": 300}, {"k": "own", "crop": [0, 3000, 624, 72], "marks": [["paint", "M80 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["t", 186.0, 3036, "red", "k", 28], ["paint", "M392 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["t", 498.0, 3036, "blue", "k", 28]]}],
+    {"k": "own", "marks": [["paint", "M146 37a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M211 54.4a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["t", 279.6, 102, "?", "k", 30]]},
+    {"k": "own", "marks": [["paint", "M146 37a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M211 54.4a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["paint", "M258.6 102a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M276 167a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["paint", "M258.6 232a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M211 279.6a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["paint", "M146 297a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M81 279.6a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["paint", "M33.4 232a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M16 167a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["paint", "M33.4 102a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M81 54.4a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["t", 167, 152, "My rule is", "k", 26], ["t", 167, 186, "red, blue.", "b", 28]]}
+   ]
+  },
+  "note": "Open task: any rule is right when it repeats the same way around the necklace."
+ },
+ "youdo-1": {
+  "goal": "We find: the pattern with the rule star, flower.",
+  "steps": [
+   "Say the rule: star, flower.",
+   "Read each line. Which goes star, flower?",
+   "So the top line matches. Circle it."
+  ],
+  "why": "The top line goes star, flower, star, flower.",
+  "say": [
+   "The rule is star, flower.",
+   "Star, flower, star, flower."
+  ],
+  "answer": "The top line has the rule star, flower.",
+  "pic": {
+   "fp": "1enbm7p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 656, 266], "marks": [["ring", 10, 69, 204, 116]]},
+    {"k": "own", "crop": [-4, -6, 656, 266], "marks": [["ring", 290, 15, 168, 86], ["ring", 290, 153, 168, 86]]},
+    {"k": "own", "crop": [-4, -6, 656, 266], "marks": [["path", "M286 -2h344a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-344a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a way to make a rule with 3 colors.",
+  "steps": [
+   "Pick 3 colors: red, blue, yellow.",
+   "Color box 1. What goes in box 2?",
+   "So here is 1 way. Both boxes match."
+  ],
+  "why": "The 3 colors are in the same order in both boxes.",
+  "say": [
+   "My rule: red, blue, yellow.",
+   "Red, blue, yellow again."
+  ],
+  "answer": "Both boxes are red, blue, yellow.",
+  "pic": {
+   "fp": "1r12vf9",
+   "first": true,
+   "see": [],
+   "write": [
+    [{"k": "own", "h": 300}, {"k": "own", "crop": [0, 3000, 624, 72], "marks": [["paint", "M28 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["t", 134.0, 3036, "red", "k", 28], ["paint", "M236 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["t", 342.0, 3036, "blue", "k", 28], ["paint", "M444 3036a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["t", 550.0, 3036, "yellow", "k", 28]]}],
+    {"k": "own", "marks": [["paint", "M14 14h84v84h-84Z", "r", 1], ["paint", "M110 14h84v84h-84Z", "b", 1], ["paint", "M206 14h84v84h-84Z", "y", 1], ["t", 56, 192, "?", "k", 30], ["t", 152, 192, "?", "k", 30], ["t", 248, 192, "?", "k", 30]]},
+    {"k": "own", "marks": [["paint", "M14 14h84v84h-84Z", "r", 1], ["paint", "M110 14h84v84h-84Z", "b", 1], ["paint", "M206 14h84v84h-84Z", "y", 1], ["paint", "M14 150h84v84h-84Z", "r", 1], ["paint", "M110 150h84v84h-84Z", "b", 1], ["paint", "M206 150h84v84h-84Z", "y", 1]]}
+   ]
+  },
+  "note": "Open task: any 3 colors are right when both boxes have the same order."
+ }
+}

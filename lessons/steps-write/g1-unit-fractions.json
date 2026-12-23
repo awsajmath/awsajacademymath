@@ -271,7 +271,8 @@
    "4 apples are 4 equal parts.",
    "1 fourth is circled."
   ],
-  "answer": "1/4 of the apples is circled."
+  "answer": "1/4 of the apples is circled.",
+  "keep": [{"k": "gk", "p": [["row", ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["eq", "4 apples", 32]]}, {"k": "gk", "p": [["row", ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["fr", [[0, 4]]], ["t", "4 equal parts", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 1, {"t": "🍎"}], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["eq", "1 circled", 32]]}, 2, {"k": "gk", "p": [["row", ["grp", 1, 1, {"t": "🍎"}], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["fr", [[1, 4, "1/4"]]], ["t", "1/4 is circled", "b", 34]]}]
  },
  "youdo-2": {
   "goal": "We find: the fraction that is shaded.",
@@ -470,7 +471,8 @@
    "60 is 6 tens.",
    "60 + 2 = 62."
   ],
-  "answer": "60 + 2 = 62."
+  "answer": "60 + 2 = 62.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 2]}], ["eq", "6 tens and 2 ones", 30]]}, {"k": "gk", "p": [["b10", 0, 6, 2, {}], ["pv", ["Tens", "Ones"], [["?", "?"]], {}]]}, {"k": "gk", "p": [["nl", 58, 65, 1, {"j": [[60, 62, "+2"]], "m": {"60": "r", "62": "b"}, "l": 1}], ["eq", "60 + 2 = {b:62}", 38]]}]
  },
  "warm-1": {
   "goal": "We find: how many sides the shape has.",

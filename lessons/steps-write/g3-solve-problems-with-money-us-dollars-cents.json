@@ -285,7 +285,7 @@
   "goal": "We find: 3 × QR 2 = ?",
   "steps": [
    "3 × QR 2 is 3 groups of QR 2.",
-   "Count in 2s, 3 times: 2, 4, 6.",
+   "Count in 2s, 3 times. Where do you land?",
    "So 3 × QR 2 = QR 6."
   ],
   "why": "3 groups of 2 make 6. The unit is riyals.",
@@ -293,7 +293,8 @@
    "3 groups of 2.",
    "3 × 2 = 6. 6 riyals."
   ],
-  "answer": "3 × QR 2 = QR 6."
+  "answer": "3 × QR 2 = QR 6.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["n1", "n1"], {"lab": "QR 2"}], ["mon", ["n1", "n1"], {"lab": "QR 2"}], ["mon", ["n1", "n1"], {"lab": "QR 2"}], {"gap": 18}]]}, 1, {"k": "gk", "p": [["row", ["mon", ["n1", "n1"], {"lab": "QR 2"}], ["mon", ["n1", "n1"], {"lab": "QR 2"}], ["mon", ["n1", "n1"], {"lab": "QR 2"}], {"gap": 18}], ["nl", 0, 6, 1, {"m": {"6": "b"}, "j": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"]], "l": [0, 2, 4]}], ["eq", "3 × QR 2 = QR {b:6}", 38]]}]
  },
  "wedo-2": {
   "goal": "We find: which calculation gives the change, and how much it is.",
@@ -346,7 +347,8 @@
    "Half of 50 is 25.",
    "QR 3 and 25 dh."
   ],
-  "answer": "False. The pen costs QR 3 and 25 dh."
+  "answer": "False. The pen costs QR 3 and 25 dh.",
+  "keep": [2, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["book", "6", "50"], ["pen: half", "3", "?"]], {"hl": [[2, 1]]}], ["eq", "6 ÷ 2 = {b:3}", 34]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["book", "6", "50"], ["pen: half", "3", "25"]], {"hl": [[2, 2]]}], ["eq", "50 ÷ 2 = {b:25}", 34]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["book", "6", "50"], ["pen: half", "3", "25"], ["Ali says", "3", "50"]], {"hl": [[2, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["book", "6", "50"], ["pen: half", "3", "25"], ["Ali says", "3", "50"]], {"hl": [[2, 2], [3, 2]]}], ["eq", "The pen costs QR {b:3} and {b:25} dh.", 26], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-5": {
   "goal": "We find: which totals are less than QR 10 (1,000 dh).",
@@ -362,7 +364,8 @@
    "960 is less than 1,000.",
    "1,025 is more than 1,000."
   ],
-  "answer": "2 × QR 4 and 80 dh, and 3 × QR 3 and 20 dh, are less than QR 10."
+  "answer": "2 × QR 4 and 80 dh, and 3 × QR 3 and 20 dh, are less than QR 10.",
+  "keep": [{"k": "gk", "p": [["bar", [["total", [[480, "480 dh", "r"], [480, "480 dh", "r"]]], ["QR 10", [[1000, "1,000 dh", "k"]]]], {}], ["eq", "2 × 480 = {b:960}", 34], ["eq", "960 < 1,000", 34]]}, {"k": "gk", "p": [["bar", [["total", [[650, "650 dh", "r"], [375, "375 dh", "b"]]], ["QR 10", [[1000, "1,000 dh", "k"]]]], {}], ["eq", "650 + 375 = {b:1,025}", 34], ["eq", "1,025 > 1,000", 34]]}, {"k": "gk", "p": [["bar", [["total", [[320, "320 dh", "r"], [320, "320 dh", "r"], [320, "320 dh", "r"]]], ["QR 10", [[1000, "1,000 dh", "k"]]]], {}], ["eq", "3 × 320 = {b:960}", 34], ["eq", "960 < 1,000", 34]]}, {"k": "cards", "items": [["2 × QR 4 and 80 dh", "960 dh: less than QR 10"], ["QR 6 and 50 dh + QR 3 and 75 dh", "1,025 dh: more than QR 10"], ["3 × QR 3 and 20 dh", "960 dh: less than QR 10"]], "now": [0, 2], "w": 1}]
  },
  "youdo-6": {
   "goal": "We find: how much Ali pays for 3 caps with QR 5 off.",

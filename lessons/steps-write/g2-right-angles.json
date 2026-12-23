@@ -263,7 +263,8 @@
    "A half turn is 2 right angles.",
    "Turned? Still a right angle."
   ],
-  "answer": "True, True, False. A turned right angle is still a right angle."
+  "answer": "True, True, False. A turned right angle is still a right angle.",
+  "keep": [0, {"k": "gk", "p": [["row", ["turn", 0, 180, "half turn"], ["turn", 0, 90, "quarter turn"], ["turn", 90, 90, "quarter turn"], {"gap": 20}]]}, 2, {"k": "gk", "p": [["row", ["turn", 0, 90, "1. True"], ["turn", 0, 180, "2. True"], ["sh", [[50, 0], [100, 50], [50, 100], [0, 50]], {"v": 1, "lab": "3. False"}], {"gap": 30}]]}]
  },
  "ido-0": {
   "goal": "We decide: is this a right angle?",

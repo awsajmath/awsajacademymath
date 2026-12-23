@@ -80,8 +80,8 @@
   "goal": "We find: the day before Friday.",
   "steps": [
    "Say the days in order.",
-   "Tuesday, Wednesday, Thursday, Friday.",
-   "Step back 1 from Friday.",
+   "Find Friday.",
+   "Step back 1 from Friday. Which day is it?",
    "So Thursday comes before Friday."
   ],
   "why": "The days are always in the same order: Thursday, then Friday.",
@@ -89,14 +89,15 @@
    "Thursday, Friday.",
    "Thursday is before Friday."
   ],
-  "answer": "Thursday comes before Friday."
+  "answer": "Thursday comes before Friday.",
+  "keep": [{"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "?", "Friday"], {"per": 4}]]}, {"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "?", "Friday"], {"per": 4, "now": 3}]]}, {"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "?", "Friday"], {"per": 4, "now": 2}], ["t", "1 step back from Friday", "n", 26]]}, {"k": "gk", "p": [["trk", ["Tuesday", "Wednesday", "Thursday", "Friday"], {"per": 4, "now": 2}], ["t", "Thursday comes before Friday.", "b", 30]]}]
  },
  "warm-2": {
   "goal": "We find: the day after Monday.",
   "steps": [
    "Say the days in order.",
-   "Sunday, Monday, Tuesday.",
-   "Step on 1 from Monday.",
+   "Find Monday.",
+   "Step on 1 from Monday. Which day is it?",
    "So Tuesday comes after Monday."
   ],
   "why": "The days are always in the same order: Monday, then Tuesday.",
@@ -104,7 +105,8 @@
    "Sunday, Monday, Tuesday.",
    "Tuesday is after Monday."
   ],
-  "answer": "Tuesday comes after Monday."
+  "answer": "Tuesday comes after Monday.",
+  "keep": [{"k": "gk", "p": [["trk", ["Sunday", "Monday", "?", "Wednesday"], {"per": 4}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?", "Wednesday"], {"per": 4, "now": 1}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?", "Wednesday"], {"per": 4, "now": 2}], ["t", "1 step on from Monday", "n", 26]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday", "Wednesday"], {"per": 4, "now": 2}], ["t", "Tuesday comes after Monday.", "b", 30]]}]
  },
  "wedo-3": {
   "goal": "We decide: does a year have 10 months?",
@@ -165,7 +167,8 @@
    "April, May, June, July, August.",
    "May, June, July are between."
   ],
-  "answer": "May, June and July are between April and August."
+  "answer": "May, June and July are between April and August.",
+  "keep": [{"k": "gk", "p": [["trk", ["April", "May", "June", "July", "August"], {"now": [0, 4]}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "July", "August"], {"now": [1, 2, 3]}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "July", "August", "September"], {"now": 5, "per": 3}]]}, {"k": "gk", "p": [["t", "April, May, June, July, August", "n", 28], ["t", "May, June and July are in the middle.", "b", 26], ["opt", ["May", "June", "July", "September"], {"per": 4}]]}]
  },
  "warm-1": {
   "goal": "We find: the number after 11.",

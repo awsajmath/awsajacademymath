@@ -295,8 +295,8 @@
   "steps": [
    "10 × 0 is 10 groups of 0.",
    "Every group is empty.",
-   "There is nothing to count. The total is 0.",
-   "So 10 × 0 = 0, not 10. Circle False."
+   "There is nothing to count.",
+   "So circle False. 10 × 0 = 0, not 10."
   ],
   "why": "Groups of 0 have nothing in them.",
   "say": [
@@ -304,7 +304,8 @@
    "0 groups of 10 is 0.",
    "10 × 0 = 0."
   ],
-  "answer": "False. 10 × 0 = 0."
+  "answer": "False. 10 × 0 = 0.",
+  "keep": [0, 0, 1, {"k": "gk", "p": [["grp", 10, 0, {}], ["eq", "10 × 0 = {b:0}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "pre-1": {
   "goal": "We find: how many cubes in 3 rods of 10.",

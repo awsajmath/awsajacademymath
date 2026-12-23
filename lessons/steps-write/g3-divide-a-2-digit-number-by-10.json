@@ -226,7 +226,8 @@
    "The digits move.",
    "47 ÷ 10 = 4.7."
   ],
-  "answer": "47 ÷ 10 = 4.7."
+  "answer": "47 ÷ 10 = 4.7.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["4", "7", ""]], {"pt": 1, "names": ["47"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["4", "7", ""], ["", "?", "?"]], {"pt": 1, "names": ["47", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["4", "7", ""], ["", "4", "?"]], {"pt": 1, "names": ["47", "÷ 10"], "hl": [1, 2]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["4", "7", ""], ["", "4", "7"]], {"pt": 1, "names": ["47", "÷ 10"]}], ["eq", "47 ÷ 10 = {b:4.7}", 36]]}]
  },
  "ido-2": {
   "goal": "We find: 43 ÷ 10, split into 40 and 3.",
@@ -380,7 +381,8 @@
    "11 becomes 1.1.",
    "It is true."
   ],
-  "answer": "True: 1 ten becomes 1 one, 1 one becomes 1 tenth."
+  "answer": "True: 1 ten becomes 1 one, 1 one becomes 1 tenth.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "?", "?"]], {"pt": 1, "names": ["11", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "1", "1"]], {"pt": 1, "names": ["11", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "1", "1"]], {"pt": 1, "names": ["11", "÷ 10"]}], ["eq", "11 ÷ 10 = 1.1", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "1", "1"]], {"pt": 1, "names": ["11", "÷ 10"]}], ["eq", "11 ÷ 10 = {b:1.1}", 36], ["opt", ["True", "False"], {}]]}]
  },
  "pre-1": {
   "goal": "We find: 37 = 30 + ?",

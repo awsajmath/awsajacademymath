@@ -1,0 +1,469 @@
+{
+ "warm-0": {
+  "goal": "We find: the green apple.",
+  "steps": [
+   "Point to each apple. What color is it?",
+   "This apple is red. Look for green.",
+   "So B is the green apple. Circle it."
+  ],
+  "why": "We look at the color: green.",
+  "say": [
+   "Red. Green. Yellow.",
+   "This apple is green."
+  ],
+  "answer": "The green apple is in the middle.",
+  "pic": {
+   "fp": "1knpenx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 532, 126]},
+    {"k": "own", "crop": [-4, -8, 532, 126], "marks": [["path", "M66 -3h76a20 20 0 0 1 20 20v76a20 20 0 0 1 -20 20h-76a20 20 0 0 1 -20 -20v-76a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 532, 126], "marks": [["path", "M247 -3h76a20 20 0 0 1 20 20v76a20 20 0 0 1 -20 20h-76a20 20 0 0 1 -20 -20v-76a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand. Find the fingers up.",
+   "Touch and count. How many are up?",
+   "So 2 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2.",
+   "2 fingers are up."
+  ],
+  "answer": "2 fingers are up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -30, 129, 178]},
+    {"k": "own", "crop": [-10, -30, 129, 178], "marks": [["t", 55, -10, "1", "k", 34], ["t", 80, -4, "?", "k", 28]]},
+    {"k": "own", "crop": [-10, -30, 129, 178], "marks": [["t", 55, -10, "1", "k", 34], ["t", 82, -4, "2", "b", 42]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the card that matches.",
+  "steps": [
+   "Look at the first card. What is it?",
+   "It is a cat. Is this a cat?",
+   "So this is a cat too. Circle it."
+  ],
+  "why": "Match means find the same: a cat and a cat.",
+  "say": [
+   "A cat and a cat.",
+   "They match."
+  ],
+  "answer": "The cat in the middle matches.",
+  "pic": {
+   "fp": "s9txbx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 544, 140], "marks": [["path", "M17 4h76a20 20 0 0 1 20 20v76a20 20 0 0 1 -20 20h-76a20 20 0 0 1 -20 -20v-76a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 544, 140], "marks": [["path", "M191 11h62a20 20 0 0 1 20 20v62a20 20 0 0 1 -20 20h-62a20 20 0 0 1 -20 -20v-62a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 544, 140], "marks": [["path", "M313 11h62a20 20 0 0 1 20 20v62a20 20 0 0 1 -20 20h-62a20 20 0 0 1 -20 -20v-62a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: all the stones.",
+  "steps": [
+   "Point to each thing. What is it?",
+   "This is a leaf. Look for the stones.",
+   "So these 3 are stones. Circle them."
+  ],
+  "why": "All the stones go together. A leaf is not a stone.",
+  "say": [
+   "Stone, stone, stone.",
+   "3 stones."
+  ],
+  "answer": "There are 3 stones.",
+  "pic": {
+   "fp": "1jgruip",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 4, 322, 156]},
+    {"k": "own", "crop": [4, 4, 322, 156], "marks": [["path", "M259 46h45a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-45a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [4, 4, 322, 156], "marks": [["path", "M25 27h43a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-43a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "b"], ["path", "M83 99h43a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-43a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "b"], ["path", "M177 93h43a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-43a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: all the red buttons.",
+  "steps": [
+   "Point to each button. What color is it?",
+   "This one is blue. Find the red ones.",
+   "So these 2 buttons are red. Circle them."
+  ],
+  "why": "All the red buttons go together.",
+  "say": [
+   "Red and red.",
+   "2 buttons are red."
+  ],
+  "answer": "2 buttons are red.",
+  "pic": {
+   "fp": "h8u05a",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 2, 378, 84]},
+    {"k": "own", "crop": [2, 2, 378, 84], "marks": [["oval", 104, 6, 76, 76]]},
+    {"k": "own", "crop": [2, 2, 378, 84], "marks": [["oval", 6, 6, 76, 76, "b"], ["oval", 202, 6, 76, 76, "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: what is the same and what is different.",
+  "steps": [
+   "Look at the buttons. Same color?",
+   "Both are blue. Trace each one. Same shape?",
+   "So same color, but not the same shape."
+  ],
+  "why": "Two things can be the same in one way and different in another.",
+  "say": [
+   "Blue and blue: same.",
+   "Round and square: different."
+  ],
+  "answer": "The buttons are the same color. They are a different shape.",
+  "pic": {
+   "fp": "jpx2ko",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 2, 264, 142]},
+    {"k": "own", "crop": [2, 2, 264, 142], "marks": [["path", "M13 54a41 41 0 1 0 82 0a41 41 0 1 0 -82 0Z", "y"], ["path", "M185 15h58a10 10 0 0 1 10 10v58a10 10 0 0 1 -10 10h-58a10 10 0 0 1 -10 -10v-58a10 10 0 0 1 10 -10Z", "y"], ["t", 134, 54, "?", "k", 30]]},
+    {"k": "own", "crop": [2, 2, 264, 142], "marks": [["t", 54, 120, "round", "b", 34], ["t", 214, 120, "square", "b", 34]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how the buttons are sorted.",
+  "steps": [
+   "Look in the first hoop. What is the same?",
+   "These are red. Are these red?",
+   "So they are sorted by color."
+  ],
+  "why": "The red ones are in one hoop.",
+  "say": [
+   "Red, red, red.",
+   "These are not red.",
+   "Sorted by color."
+  ],
+  "answer": "The buttons are sorted by color: red and not red.",
+  "pic": {
+   "fp": "hal0ph",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["path", "M86 44h178a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-178a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["path", "M436 42h242a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-242a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "y"], ["t", 175.0, 181, "red", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["t", 175.0, 181, "red", "b", 36], ["t", 557.0, 181, "not red", "b", 36]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the new way the buttons are sorted.",
+  "steps": [
+   "Look in the first hoop. What is the same?",
+   "These are big. Are these big?",
+   "So they are sorted by size."
+  ],
+  "why": "The big ones are in one hoop. The small ones are in the other.",
+  "say": [
+   "Big, big, big.",
+   "Small, small, small, small.",
+   "Sorted by size."
+  ],
+  "answer": "The buttons are sorted by size: big and small.",
+  "pic": {
+   "fp": "1r9cb8w",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 696, 206], "marks": [["path", "M54 42h220a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-220a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-2, -2, 696, 206], "marks": [["path", "M420 44h214a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-214a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "y"], ["t", 164.0, 181, "big", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 696, 206], "marks": [["t", 164.0, 181, "big", "b", 36], ["t", 527.0, 181, "small", "b", 36]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how the buttons are sorted.",
+  "steps": [
+   "Count the holes in each button. How many?",
+   "2 holes here. How many holes here?",
+   "So they are sorted by holes."
+  ],
+  "why": "All the buttons in a hoop have the same number of holes.",
+  "say": [
+   "2 holes here.",
+   "4 holes here.",
+   "Sorted by holes."
+  ],
+  "answer": "The buttons are sorted by holes: 2 holes and 4 holes.",
+  "pic": {
+   "fp": "hal0ph",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["path", "M52 44h244a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["path", "M470 46h176a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-176a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["t", 174.0, 181, "2 holes", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["t", 174.0, 181, "2 holes", "b", 36], ["t", 558.0, 181, "4 holes", "b", 36]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how the buttons are sorted.",
+  "steps": [
+   "Trace each button here. What is the same?",
+   "These are round. Are these round?",
+   "So they are sorted by shape."
+  ],
+  "why": "The round ones are in one hoop.",
+  "say": [
+   "These are round.",
+   "These are not round.",
+   "Sorted by shape."
+  ],
+  "answer": "The buttons are sorted by shape: round and not round.",
+  "pic": {
+   "fp": "hal0ph",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["path", "M52 46h244a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["path", "M436 44h244a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"], ["t", 174.0, 181, "round", "k", 32]]},
+    {"k": "own", "crop": [-2, -2, 736, 206], "marks": [["t", 174.0, 181, "round", "b", 36], ["t", 558.0, 181, "not round", "b", 36]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: where the last button goes.",
+  "steps": [
+   "Look in each hoop. Which one is red?",
+   "Look at the last button. What color is it?",
+   "So it is red. It goes in the red hoop."
+  ],
+  "why": "The first hoop has only red buttons.",
+  "say": [
+   "The heart is red.",
+   "It goes with the red ones."
+  ],
+  "answer": "The last button is red. It goes in the red hoop.",
+  "pic": {
+   "fp": "1bzlo5u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -46, 774, 208]},
+    {"k": "own", "crop": [-2, -46, 774, 208], "marks": [["path", "M697 42h58a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-2, -46, 774, 208], "marks": [["fill", 685, 45, 82, 74, "w"], ["paint", "M253 103.65C215.3 77.55 235.6 48.55 253 67.4C270.4 48.55 290.7 77.55 253 103.65Z", "r", 1], ["paint", "M243.39999999999998 77.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0Z", "w", 1], ["paint", "M255.0 77.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0Z", "w", 1], ["path", "M720 74Q500 -80 262 40M285 38L262 40L275 21", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: 2 ways to sort the animals.",
+  "steps": [
+   "Point to each animal. Can it fly?",
+   "These can fly. The others can not.",
+   "Now look at color. Which ones are yellow?",
+   "So another way is color: these are yellow."
+  ],
+  "why": "The same animals can be sorted in more than 1 way.",
+  "say": [
+   "Can fly. Can not fly.",
+   "Yellow. Not yellow."
+  ],
+  "answer": "One way is: can fly and can not fly. Another way is: yellow and not yellow.",
+  "pic": {
+   "fp": "lt1esx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [10, 16, 506, 204]},
+    {"k": "own", "crop": [10, 16, 506, 204], "marks": [["path", "M31 26h65a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-65a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"], ["path", "M130 93h61a14 14 0 0 1 14 14v39a14 14 0 0 1 -14 14h-61a14 14 0 0 1 -14 -14v-39a14 14 0 0 1 14 -14Z", "y"], ["path", "M438 76h54a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [10, 16, 506, 204]},
+    {"k": "own", "crop": [10, 16, 506, 204], "marks": [["path", "M31 26h65a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-65a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "b"], ["path", "M438 76h54a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "These are 2 ways. Other ways are right too, such as 4 legs and not 4 legs."
+ },
+ "wedo-4": {
+  "goal": "We find: 2 groups: hat and no hat.",
+  "steps": [
+   "Look at each child. Who has a hat?",
+   "This child has no hat. Who else?",
+   "So hats stand here. No hats stand there."
+  ],
+  "why": "We can sort people too.",
+  "say": [
+   "Hat: stand here.",
+   "No hat: stand there."
+  ],
+  "answer": "2 children have a hat. 2 children have no hat.",
+  "pic": {
+   "fp": "1iipu91",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, -4, 486, 150]},
+    {"k": "own", "crop": [4, -4, 486, 150], "marks": [["path", "M154 39h54a12 12 0 0 1 12 12v76a12 12 0 0 1 -12 12h-54a12 12 0 0 1 -12 -12v-76a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [0, 3000, 624, 210], "marks": [["oval", 6, 3034, 296, 172, "g"], ["oval", 322, 3034, 296, 172, "g"], ["t", 154, 3016, "hat", "b", 30], ["t", 470, 3016, "no hat", "b", 30], ["paint", "M70.075 3186.75L78.625 3145.9Q100 3137.35 121.375 3145.9L129.925 3186.75Z", "b", 1], ["paint", "M81 3125a19.0 19.0 0 1 0 38.0 0a19.0 19.0 0 1 0 -38.0 0Z", "o", 0], ["paint", "M91.26 3123.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M104.56 3123.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M100 3070.85L119.665 3105.05L80.335 3105.05Z", "p", 1], ["paint", "M96.96 3069.9a3.04 3.04 0 1 0 6.08 0a3.04 3.04 0 1 0 -6.08 0Z", "y", 1], ["paint", "M178.075 3186.75L186.625 3145.9Q208 3137.35 229.375 3145.9L237.925 3186.75Z", "b", 1], ["paint", "M189 3125a19.0 19.0 0 1 0 38.0 0a19.0 19.0 0 1 0 -38.0 0Z", "o", 0], ["paint", "M199.26 3123.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M212.56 3123.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M208 3070.85L227.665 3105.05L188.335 3105.05Z", "p", 1], ["paint", "M204.96 3069.9a3.04 3.04 0 1 0 6.08 0a3.04 3.04 0 1 0 -6.08 0Z", "y", 1], ["paint", "M396.075 3173.75L404.625 3132.9Q426 3124.35 447.375 3132.9L455.925 3173.75Z", "b", 1], ["paint", "M407 3112a19.0 19.0 0 1 0 38.0 0a19.0 19.0 0 1 0 -38.0 0Z", "o", 0], ["paint", "M417.26 3110.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M430.56 3110.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M484.075 3173.75L492.625 3132.9Q514 3124.35 535.375 3132.9L543.925 3173.75Z", "b", 1], ["paint", "M495 3112a19.0 19.0 0 1 0 38.0 0a19.0 19.0 0 1 0 -38.0 0Z", "o", 0], ["paint", "M505.26 3110.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1], ["paint", "M518.56 3110.1a2.09 2.09 0 1 0 4.18 0a2.09 2.09 0 1 0 -4.18 0Z", "p", 1]]}
+   ]
+  },
+  "note": "Then the students sort again in a new way, such as long sleeves and short sleeves."
+ },
+ "youdo-0": {
+  "goal": "We find: all the big buttons.",
+  "steps": [
+   "Point to each button. Is it big?",
+   "This one is small. Find the big ones.",
+   "So these 3 are big. Circle them."
+  ],
+  "why": "Big buttons go together. The color does not matter.",
+  "say": [
+   "Big, big, big.",
+   "3 big buttons."
+  ],
+  "answer": "There are 3 big buttons.",
+  "pic": {
+   "fp": "1bgfjex",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 2, 312, 242]},
+    {"k": "own", "crop": [2, 2, 312, 242], "marks": [["oval", 132, 54, 52, 52]]},
+    {"k": "own", "crop": [2, 2, 312, 242], "marks": [["oval", 7, 7, 94, 94, "b"], ["oval", 215, 7, 94, 94, "b"], ["oval", 150, 145, 94, 94, "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: all the round buttons.",
+  "steps": [
+   "Trace each button. Is it round?",
+   "This one has corners. Find the round ones.",
+   "So these 3 are round. Circle them."
+  ],
+  "why": "Round buttons are like a circle. They have no corners.",
+  "say": [
+   "Round, round, round.",
+   "3 round buttons."
+  ],
+  "answer": "There are 3 round buttons.",
+  "pic": {
+   "fp": "14ef7w4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 2, 340, 230]},
+    {"k": "own", "crop": [2, 2, 340, 230], "marks": [["path", "M145 14h54a9 9 0 0 1 9 9v54a9 9 0 0 1 -9 9h-54a9 9 0 0 1 -9 -9v-54a9 9 0 0 1 9 -9Z", "y"], ["dot", 138, 16, "y"], ["dot", 138, 84, "y"], ["dot", 206, 16, "y"], ["dot", 206, 84, "y"]]},
+    {"k": "own", "crop": [2, 2, 340, 230], "marks": [["oval", 6, 6, 88, 88, "b"], ["oval", 250, 6, 88, 88, "b"], ["oval", 189, 136, 88, 88, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: all the red buttons.",
+  "steps": [
+   "Point to each button. What color is it?",
+   "This one is blue. Find the red ones.",
+   "So these 3 are red. Circle them."
+  ],
+  "why": "All the red buttons go together.",
+  "say": [
+   "Red, red, red.",
+   "3 red buttons."
+  ],
+  "answer": "There are 3 red buttons.",
+  "pic": {
+   "fp": "nlcwtn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 0, 340, 230]},
+    {"k": "own", "crop": [2, 0, 340, 230], "marks": [["path", "M143 7h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [2, 0, 340, 230], "marks": [["oval", 6, 6, 88, 88, "b"], ["path", "M263 8h62a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"], ["path", "M195 128h76a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: all the buttons with 2 holes.",
+  "steps": [
+   "Look at each button. How many holes?",
+   "Count the holes here. 4 holes. Leave it.",
+   "So these 3 have 2 holes. Circle them."
+  ],
+  "why": "We count the holes, not the color or the shape.",
+  "say": [
+   "1, 2. It has 2 holes.",
+   "3 buttons have 2 holes."
+  ],
+  "answer": "3 buttons have 2 holes.",
+  "pic": {
+   "fp": "q9b0e4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [2, 2, 364, 242]},
+    {"k": "own", "crop": [2, 2, 364, 242], "marks": [["oval", 137, 7, 94, 94], ["t", 167, 37, "1", "k", 24], ["t", 201, 37, "2", "k", 24], ["t", 167, 71, "3", "k", 24], ["t", 201, 71, "4", "k", 24]]},
+    {"k": "own", "crop": [2, 2, 364, 242], "marks": [["oval", 7, 7, 94, 94, "b"], ["path", "M281 7h66a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"], ["oval", 202, 145, 94, 94, "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: 1 more button for each hoop.",
+  "steps": [
+   "Look in each hoop. What color?",
+   "These are red. Draw 1 more red.",
+   "So these are blue. Draw 1 more blue."
+  ],
+  "why": "All the buttons in a hoop are the same color.",
+  "say": [
+   "Red goes with red.",
+   "Blue goes with blue."
+  ],
+  "answer": "There is 1 more red button and 1 more blue button.",
+  "pic": {
+   "fp": "15wtl0k",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 332, 344]},
+    {"k": "own", "crop": [-2, -2, 332, 344], "marks": [["paint", "M250 79a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r", 1], ["paint", "M267.3292682926829 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M281.4756097560975 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1]]},
+    {"k": "own", "crop": [-2, -2, 332, 344], "marks": [["paint", "M250 79a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r", 1], ["paint", "M267.3292682926829 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M281.4756097560975 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M250 261a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "b", 1], ["paint", "M267.3292682926829 261.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M281.4756097560975 261.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1]]}
+   ]
+  },
+  "note": "The new button can be any shape. Only the color must be right."
+ },
+ "exit-0": {
+  "goal": "We find: a way to sort the buttons.",
+  "steps": [
+   "Look at the buttons. Pick a way.",
+   "I pick size. This is big. Find more.",
+   "So I sorted by size: big and small."
+  ],
+  "why": "The big ones go together. The small ones go together.",
+  "say": [
+   "3 big buttons.",
+   "3 small buttons.",
+   "I sorted by size."
+  ],
+  "answer": "I sorted by size: big and small.",
+  "pic": {
+   "fp": "w5fsow",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 613, 143]},
+    {"k": "own", "crop": [-4, -4, 613, 143], "marks": [["oval", 22.200000000000003, 22.200000000000003, 90, 90]]},
+    {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["oval", 6, 3034, 300, 162, "g"], ["oval", 318, 3034, 300, 162, "g"], ["t", 156, 3016, "big", "b", 30], ["t", 468, 3016, "small", "b", 30], ["paint", "M32 3115a38 38 0 1 0 76 0a38 38 0 1 0 -76 0Z", "r", 1], ["paint", "M54.7073 3105.73a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M73.2439 3105.73a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M54.7073 3124.27a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M73.2439 3124.27a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M118 3115a38 38 0 1 0 76 0a38 38 0 1 0 -76 0Z", "y", 1], ["paint", "M140.707 3105.73a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M159.244 3105.73a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M140.707 3124.27a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M159.244 3124.27a6.024390243902439 6.024390243902439 0 1 0 12.048780487804878 0a6.024390243902439 6.024390243902439 0 1 0 -12.048780487804878 0Z", "w", 1], ["paint", "M211.317 3078h61.3659q6.31707 0 6.31707 6.31707v61.3659q0 6.31707 -6.31707 6.31707h-61.3659q-6.31707 0 -6.31707 -6.31707v-61.3659q0 -6.31707 6.31707 -6.31707Z", "r", 1], ["paint", "M227.11 3105.98a5.865853658536586 5.865853658536586 0 1 0 11.731707317073171 0a5.865853658536586 5.865853658536586 0 1 0 -11.731707317073171 0Z", "w", 1], ["paint", "M245.159 3105.98a5.865853658536586 5.865853658536586 0 1 0 11.731707317073171 0a5.865853658536586 5.865853658536586 0 1 0 -11.731707317073171 0Z", "w", 1], ["paint", "M227.11 3124.02a5.865853658536586 5.865853658536586 0 1 0 11.731707317073171 0a5.865853658536586 5.865853658536586 0 1 0 -11.731707317073171 0Z", "w", 1], ["paint", "M245.159 3124.02a5.865853658536586 5.865853658536586 0 1 0 11.731707317073171 0a5.865853658536586 5.865853658536586 0 1 0 -11.731707317073171 0Z", "w", 1], ["paint", "M382.585 3094h34.8293q3.58537 0 3.58537 3.58537v34.8293q0 3.58537 -3.58537 3.58537h-34.8293q-3.58537 0 -3.58537 -3.58537v-34.8293q0 -3.58537 3.58537 -3.58537Z", "b", 1], ["paint", "M391.549 3115a3.3292682926829267 3.3292682926829267 0 1 0 6.658536585365853 0a3.3292682926829267 3.3292682926829267 0 1 0 -6.658536585365853 0Z", "w", 1], ["paint", "M401.793 3115a3.3292682926829267 3.3292682926829267 0 1 0 6.658536585365853 0a3.3292682926829267 3.3292682926829267 0 1 0 -6.658536585365853 0Z", "w", 1], ["paint", "M447 3115a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M459.549 3115a3.3292682926829267 3.3292682926829267 0 1 0 6.658536585365853 0a3.3292682926829267 3.3292682926829267 0 1 0 -6.658536585365853 0Z", "w", 1], ["paint", "M469.793 3115a3.3292682926829267 3.3292682926829267 0 1 0 6.658536585365853 0a3.3292682926829267 3.3292682926829267 0 1 0 -6.658536585365853 0Z", "w", 1], ["paint", "M515 3115a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "b", 1], ["paint", "M527.549 3115a3.3292682926829267 3.3292682926829267 0 1 0 6.658536585365853 0a3.3292682926829267 3.3292682926829267 0 1 0 -6.658536585365853 0Z", "w", 1], ["paint", "M537.793 3115a3.3292682926829267 3.3292682926829267 0 1 0 6.658536585365853 0a3.3292682926829267 3.3292682926829267 0 1 0 -6.658536585365853 0Z", "w", 1]]}
+   ]
+  },
+  "note": "This is 1 way. Sorting by color, by shape or by holes is right too. Then the students sort in another way."
+ }
+}

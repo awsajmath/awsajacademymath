@@ -314,7 +314,8 @@
    "2 × 10 = 20.",
    "False, True, True."
   ],
-  "answer": "7 + 3 is False. 2 × (7 + 3) is True. 20 cm is True."
+  "answer": "7 + 3 is False. 2 × (7 + 3) is True. 20 cm is True.",
+  "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[7, "7", "r"], [3, "3", "b"], [7, "7", "r"], [3, "3", "b"]]]], {"top": "20 cm"}], ["eq", "2 × 10 = {b:20} cm", 36]]}, {"k": "gk", "p": [["bar", [["", [[7, "7", "r"], [3, "3", "b"], [7, "7", "r"], [3, "3", "b"]]]], {"top": "20 cm"}], ["col", ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "Perimeter = 7 + 3", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "Perimeter = 2 × (7 + 3)", 30], {"gap": 30}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "Perimeter = 20 cm", 30], {"gap": 30}]]]}]
  },
  "youdo-7": {
   "goal": "We find: the perimeters of A and B, and why they are the same.",

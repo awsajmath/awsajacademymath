@@ -304,7 +304,8 @@
    "5 ÷ 10 is 0.5.",
    "Two of them match."
   ],
-  "answer": "Circle 5 ÷ 10 and 5 tenths."
+  "answer": "Circle 5 ÷ 10 and 5 tenths.",
+  "keep": [{"k": "gk", "p": [["opt", [["5 ÷ 10", "now"], "50 ÷ 10", "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "5", "", ""], ["", "0", "5", ""]], {"pt": 1, "names": ["5", "÷ 10"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", ["50 ÷ 10", "now"], "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["5", "0", "", ""], ["", "5", "", ""]], {"pt": 1, "names": ["50", "÷ 10"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", ["5 tenths", "now"], "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "5", ""]], {"pt": 1, "names": ["5 tenths"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", "5 tenths", ["0.05", "now"]], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "0", "5"]], {"pt": 1, "names": ["0.05"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "5", ""], ["", "0", "5", ""]], {"pt": 1, "names": ["5 ÷ 10", "5 tenths"]}], ["eq", "5 ÷ 10 = 5 tenths = {b:0.5}", 28]]}]
  },
  "youdo-4": {
   "goal": "We decide: true or false for each one.",
@@ -337,7 +338,8 @@
    "0.7 is more.",
    "0.4 is the same."
   ],
-  "answer": "> (0.7 > 0.3) and = (0.4 = 0.4)."
+  "answer": "> (0.7 > 0.3) and = (0.4 = 0.4).",
+  "keep": [{"k": "gk", "p": [["fr", [[7, 10, "7 ÷ 10"], [3, 10, "3 ÷ 10", "g"]]], ["row", ["eq", "7 ÷ 10 = 0.7", 28], ["eq", "3 ÷ 10 = 0.3", 28], {"gap": 40}]]}, {"k": "gk", "p": [["fr", [[7, 10, "7 ÷ 10"], [3, 10, "3 ÷ 10", "g"]]], ["eq", "0.7 {b:>} 0.3", 36]]}, {"k": "gk", "p": [["fr", [[4, 10, "4 ÷ 10"], [4, 10, "0.4", "g"]]], ["eq", "0.4 {b:=} 0.4", 36]]}, {"k": "gk", "p": [["eq", "7 ÷ 10  {b:>}  3 ÷ 10", 40], ["t", "0.7 is more than 0.3", "k", 24], ["eq", "4 ÷ 10  {b:=}  0.4", 40], ["t", "0.4 is the same as 0.4", "k", 24]]}]
  },
  "youdo-7": {
   "goal": "We find: how much rice is in each bag.",

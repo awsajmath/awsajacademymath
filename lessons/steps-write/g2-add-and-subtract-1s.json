@@ -346,8 +346,8 @@
    "Omar adds 5. The answer ends in 5.",
    "Work back: 5 − 5 = 0.",
    "Omar's number ends in 0.",
-   "A number that ends in 0 is even.",
-   "So Omar's number was even."
+   "Look for 0 in the 2 rows: even and odd.",
+   "So circle even. Omar's number ends in 0."
   ],
   "why": "0 + 5 = 5, so the number ended in 0, and numbers that end in 0 are even.",
   "say": [
@@ -356,7 +356,8 @@
    "It ends in 0.",
    "It is even."
   ],
-  "answer": "Omar's number was even. It ends in 0."
+  "answer": "Omar's number was even. It ends in 0.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[5, 0, "−5"]], "m": {"5": "r", "0": "b"}}], ["eq", "5 − 5 = {b:0}", 38]]}, {"k": "gk", "p": [["eq", "{b:0} + 5 = 5", 38], ["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {}]]}, {"k": "gk", "p": [["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {"hl": [[0, 1]]}]]}, {"k": "gk", "p": [["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {"hl": [[0, 1]]}], ["opt", ["odd", "even"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: 461 − 1. Circle the answer.",

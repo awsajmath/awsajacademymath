@@ -224,6 +224,7 @@
      holds each answer box with its answer. A P that is not the problem on screen (a test, an old caller) is read from P. */
   const PROB = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   function slideEl() {
+    const pe = TK.probEl(); if (pe && pe.dataset && pe.dataset.pw) return null;      // one part of a problem that is read by its own words (probparts.js pw)
     try {
       const cp = window.AwsajPlayer && window.AwsajPlayer.currentProblem && window.AwsajPlayer.currentProblem(); if (!cp || !cp.key) return null;
       const nv = window.AwsajNav, toc = (nv && (typeof nv.toc === 'function' ? nv.toc() : nv.toc)) || [];
@@ -236,7 +237,7 @@
   function clean(el) {
     const c = el.cloneNode(true), A = [], J = [], tx = document.createTextNode.bind(document);
     c.querySelectorAll('.wansv, .answer, .a.stephide, li > .a, .aval').forEach(x => { A.push(x.textContent.replace(/^\s*(Answer:?|=)\s*/i, '').trim()); x.remove(); });
-    c.querySelectorAll('.bar, .st').forEach(x => x.remove());
+    c.querySelectorAll('.bar, .st, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     c.querySelectorAll('.yw, .opt').forEach(x => x.before(tx(' ')));
     c.querySelectorAll('.jbox, .dstrip').forEach(j => { J.push(j.getAttribute('data-an') || ''); j.replaceWith(tx(' □ ')); });
     return { q: TK.textOf(c, false, true), at: A.join(' | '), ans: J };

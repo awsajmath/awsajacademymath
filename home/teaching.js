@@ -174,6 +174,10 @@
     if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: AW() ? AW().WHEN_STRAND + " · places students" : "Places students", cal: iv ? L.a : tDate(L, "strand:" + sl) || strandDay(L, sl, D), must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
+      var ex = L.tAt && L.tAt.exam, own = L.tAt && L.tAt["upost:" + r.id];
+      // Tim, 23 Dec (S01 B): the domain assessment sits on the last school day of its domain and takes the place of the
+      // unit assessment that would have been there, so a unit with no own step that ends in the exam's week has none.
+      if (!own && ex && last && last.x.wk === ex.wk) return;
       var pd = tDate(L, "upost:" + r.id) || (last && last.date);
       if (pd) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: pd, must: true, unit: r.id, uname: r.name }); });
     if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });
@@ -337,7 +341,7 @@
         where: AW() ? AW().whereLine({ grade: g.grade, dom: nx.name, unit: unitOfStrand(nx, sl, D) }) : "" }); }).filter(Boolean);
   }
   function assessOf(v, D) {
-    if (!v.C) return { all: [], up: null, next: [], past: [] };
+    if (!v.C) return { all: [], up: null, sug: null, first: null, late: [], next: [], past: [] };
     var g = v.g, t = today(), all = (v.old || []).concat(v.tests, quizzesOf(v, D), newStrands(v, D));
     // one assessment a day: a "strand assessment again" (suggested) moves past days that already hold another assessment
     // (with assessments on their own days, two blocks' assessments can meet: G3's OA and Base Ten domain assessments)
@@ -351,9 +355,13 @@
     // R02: Upcoming = the next one not given and not skipped (a late REQUIRED one first); a suggested one waits in Past assessments
     var late = all.filter(function (x) { return !x.state && x.req && x.date < t && x.date >= g.since; });
     var soon = all.filter(function (x) { return !x.state && !x.wkSkip && x.date >= t; });
-    var up = late[0] || soon[0] || null, next = soon.filter(function (x) { return x !== up; }).slice(0, 3);
-    var past = all.filter(function (x) { return x !== up && next.indexOf(x) < 0 && (x.date < t || x.state); }).reverse();
-    return { all: all, up: up, late: late, next: next, past: past };
+    // S02 A (23 Dec): the next REQUIRED one is always on top (a suggested one by date no longer hides it); the next
+    // suggested one waits under it as a small line (sug) with Paper and Skip. first = the next one by date (Your path's step)
+    var first = late[0] || soon[0] || null, rq = late[0] || soon.filter(function (x) { return x.req; })[0] || null;
+    var up = rq || soon[0] || null, sug = up && up.req ? soon.filter(function (x) { return !x.req; })[0] || null : null;
+    var next = soon.filter(function (x) { return x !== up && x !== sug; }).slice(0, 3);
+    var past = all.filter(function (x) { return x !== up && x !== sug && next.indexOf(x) < 0 && (x.date < t || x.state); }).reverse();
+    return { all: all, up: up, sug: sug, first: first, late: late, next: next, past: past };
   }
 
   // ---------- the three-part button (PRINT Paper | SHOW On the board | CHECK Key). Local `mt-` version in Team 1's look,
@@ -389,6 +397,18 @@
       x.files.paper ? h("button", { type: "button", className: "ll-b", onClick: printIt(x.files.paper), title: "Print the paper" }, Ic("print"), "Print") : null,
       h(GiveBtn, { x: x, g: g }),
       !x.req ? h("button", { type: "button", className: "aw-skip", "data-mt-skip": x.key, "aria-pressed": x.state === "x", title: "Suggested: you can skip it. A skipped one stops showing as Upcoming.", onClick: function (e) { e.stopPropagation(); Store.give(g.id, x.key, x.state === "x" ? "" : "x"); } }, x.state === "x" ? "Skipped · undo" : "Skip") : null);
+  }
+
+  // S02 A: the next suggested assessment as a small line under the required one: SUGGESTED name · day, Paper and Skip.
+  // Shared by Home (group cards) and My Teaching (Upcoming strip, folded band). x: an assess() item, g: its group
+  function SugLine(props) {
+    var x = props.x, g = props.g; if (!x || !g) return null;
+    var t = today(), when = nice(x.date) + (x.date === t ? " (today)" : "");
+    return h("div", { className: "aw-sugl", "data-aw-sug": x.key },
+      h("span", { className: "aw-sugt" }, AW() ? AW().Tag(h, false) : null, h("b", null, x.name), " \u00b7 ", h("span", { className: "aw-sugd" }, when)),
+      x.files && x.files.paper ? h("a", { className: "ll-b ll-pdf aw-sugp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 14), "Paper") : null,
+      h("button", { type: "button", className: "aw-skip", "data-aw-sug-skip": x.key, "data-mt-skip": props.mt ? x.key : null, title: "Suggested: you can skip it. A skipped one stops showing here.",
+        onClick: function (e) { e.stopPropagation(); Store.give(g.id, x.key, "x"); } }, "Skip"));
   }
 
   // ---------- pop-ups on the line and the day tiles (mockup 38): hover shows one, a click keeps it open
@@ -520,6 +540,7 @@
           h(WhereL, { x: x }),
           h("div", { className: "mt-upw" }, h("b", null, whenTxt(x.date)), " · " + nice(x.date)),
           h("small", null, x.sub), h(AssessActs, { x: x, g: g }), h(MoveDate, { x: x, g: g }),
+          A.sug ? h(SugLine, { x: A.sug, g: g, mt: 1 }) : null,
           many ? h("p", { className: "mt-fine red" }, plural(many - 1, "more assessment") + " not marked given: see Past assessments.") : null)
           : h("p", { className: "mt-fine" }, "No assessment coming up in this " + (v.iv ? "strand window." : "domain."))),
       h("div", { className: "mt-coming" }, h("span", { className: "mt-lbl" }, "Coming up"), AW() ? AW().Rule(h) : null,
@@ -790,6 +811,6 @@
       nexts.length ? h(NextPop, { vs: nexts, D: D, onLater: later("next") }) : null);
   }
 
-  window.AwsajTeaching = { Page: Page, store: Store, view: view, assess: assessOf, strandDay: strandDay, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
+  window.AwsajTeaching = { Page: Page, SugLine: SugLine, store: Store, view: view, assess: assessOf, strandDay: strandDay, ui: { get: uiGet, open: setOpen, pin: setPin, all: setAll }, shareLink: shareLink, unpack: unpack, KEY: KEY,
     week: weekBlocks, lists: calLists, examDay: examDay, tDate: tDate, sched: sched, placeOf: placeOf, lessonWords: lessonWords, clOf: clOf, Row: Row, pathCol: pathCol, today: today, nice: nice, sdBetween: sdBetween };   // used by Home (home.js, wave 2)
 })();

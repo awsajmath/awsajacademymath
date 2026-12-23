@@ -1,165 +1,422 @@
 {
  "exit-0": {
-  "goal": "We find: the square, and we say where it is.",
+  "goal": "We find: where the square is.",
   "steps": [
-   "Find the square: 4 sides, all the same.",
-   "Look up from the square. Find the triangle.",
-   "Look at the side of the square. Find the rectangle.",
-   "So the square is below the triangle. It is next to the rectangle."
+   "Find the square.",
+   "Look up. What is above it?",
+   "Look next to it. What is there?",
+   "So it is below the triangle, next to the rectangle."
   ],
-  "why": "The triangle is higher up than the square, and the rectangle is at its side.",
+  "why": "We use a shape near it to say where it is.",
   "say": [
-   "I say where 2 ways.",
-   "The square is below the triangle.",
-   "It is next to the rectangle."
+   "Below the triangle.",
+   "Next to the rectangle."
   ],
-  "answer": "The square is below the triangle and next to the rectangle.",
-  "note": "Answer key is empty; answer taken from the guide (This shows and Teacher words)."
+  "answer": "The square is below the red triangle. It is next to the green rectangle.",
+  "note": "Answer key is empty; answer taken from the guide (This shows and Teacher words).",
+  "pic": {
+   "fp": "wio860",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 344, 344], "marks": [["ring", 33, 193, 114, 114]]},
+    {"k": "own", "crop": [-2, -2, 344, 344], "marks": [["ring", 33, 193, 114, 114], ["arrow", 90, 235, 90, 118, "k"]]},
+    {"k": "own", "crop": [-2, -2, 344, 344], "marks": [["ring", 33, 193, 114, 114], ["ring", 28, 36, 124, 110], ["arrow", 105, 250, 200, 250, "k"]]},
+    {"k": "own", "crop": [-2, -2, 344, 344], "marks": [["ring", 33, 193, 114, 114, "b"], ["ring", 28, 36, 124, 110], ["ring", 167, 198, 166, 104]]}
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: where the blue square is.",
   "steps": [
    "Find the blue square.",
-   "Look at the side of the blue square.",
-   "Find the shape at its side.",
+   "Look next to it. What is there?",
    "So the blue square is next to the red triangle."
   ],
-  "why": "The red triangle is at the side of the blue square, so it is next to it.",
+  "why": "Next to means at its side.",
   "say": [
    "Next to means at the side.",
-   "The blue square is next to",
-   "the red triangle."
+   "It is next to the triangle."
   ],
-  "answer": "The blue square is next to the red triangle."
+  "answer": "The blue square is next to the red triangle.",
+  "pic": {
+   "fp": "19mgiww",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112], ["arrow", 190, 85, 112, 85, "k"]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112, "b"], ["ring", 11, 18, 128, 114]]}
+   ]
+  },
+  "note": "Other right answers: next to the yellow circle, above the purple circle."
  },
  "ido-1": {
-  "goal": "We find: where the blue square is, using 2 shapes.",
+  "goal": "We find: where the blue square is.",
   "steps": [
    "Find the blue square.",
-   "Look at one side. Find the red triangle.",
-   "Look at the other side. Find the yellow circle.",
-   "So it is between the red triangle and the yellow circle."
+   "Look at each side. What is there?",
+   "So it is between the red triangle and yellow circle."
   ],
-  "why": "The blue square has a shape on each side, so it is between them.",
+  "why": "Between means 1 shape is on each side.",
   "say": [
-   "Between uses 2 shapes.",
-   "One on each side.",
-   "It is between the red triangle",
-   "and the yellow circle."
+   "Triangle here. Circle here.",
+   "The square is between them."
   ],
-  "answer": "The blue square is between the red triangle and the yellow circle."
+  "answer": "The blue square is between the red triangle and the yellow circle.",
+  "pic": {
+   "fp": "85l1qu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112], ["arrow", 190, 85, 112, 85, "k"], ["arrow", 222, 85, 298, 85, "k"]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 149, 19, 112, 112, "b"], ["ring", 11, 18, 128, 114], ["oval", 280, 20, 110, 110]]}
+   ]
+  }
  },
  "pre-0": {
-  "goal": "We find: the rectangle. We circle it.",
+  "goal": "We find: the rectangle.",
   "steps": [
-   "Look at each shape.",
-   "Count the sides of each shape.",
-   "Find 2 long sides and 2 short sides.",
-   "So the rectangle is in the middle. Circle it."
+   "Look at the 3 shapes.",
+   "Count the sides. Which has 4?",
+   "So B is the rectangle. Circle it."
   ],
-  "why": "It has 4 straight sides, 2 long and 2 short, so it is a rectangle.",
+  "why": "A rectangle has 4 sides: 2 long and 2 short.",
   "say": [
-   "A rectangle has",
-   "2 long sides, 2 short sides.",
-   "The middle shape is the rectangle."
+   "4 sides.",
+   "2 are long. 2 are short.",
+   "It is a rectangle."
   ],
-  "answer": "I circle the rectangle in the middle."
+  "answer": "The shape in the middle (B) is the rectangle.",
+  "pic": {
+   "fp": "2vxyra",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 672, 140]},
+    {"k": "own", "crop": [-4, -6, 672, 140], "marks": [["t", 356, 21, "1", "k", 24], ["t", 433, 63, "2", "k", 24], ["t", 356, 106, "3", "k", 24], ["t", 280, 63, "?", "k", 24], ["t", 568, 62, "1", "k", 24], ["t", 624, 62, "2", "k", 24], ["t", 596, 103, "?", "k", 24]]},
+    {"k": "own", "crop": [-4, -6, 672, 140], "marks": [["t", 356, 21, "1", "k", 24], ["t", 433, 63, "2", "k", 24], ["t", 356, 106, "3", "k", 24], ["t", 280, 63, "4", "k", 24], ["path", "M270 -3h173a14 14 0 0 1 14 14v105a14 14 0 0 1 -14 14h-173a14 14 0 0 1 -14 -14v-105a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We decide: how else to say where the orange square is.",
+  "goal": "We find: 2 ways to say where the orange square is.",
   "steps": [
    "Find the orange square.",
-   "Look at its side. The purple circle is there.",
-   "Look up from it. The yellow circle is there.",
-   "So it is next to the purple circle and below the yellow circle."
+   "Look next to it. What is there?",
+   "Look up. What is above it?",
+   "So it is next to purple and below yellow."
   ],
-  "why": "The purple circle is at its side, and the yellow circle is higher up.",
+  "why": "We can use a different shape to help.",
   "say": [
-   "I can say it 2 ways.",
-   "It is next to the purple circle.",
+   "Next to the purple circle.",
    "Below the yellow circle."
   ],
-  "answer": "The orange square is next to the purple circle, and it is below the yellow circle."
+  "answer": "The orange square is next to the purple circle. It is below the yellow circle.",
+  "pic": {
+   "fp": "1ixdnij",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 279, 149, 112, 112]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 279, 149, 112, 112], ["arrow", 318, 205, 235, 205, "k"]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 279, 149, 112, 112], ["oval", 150, 150, 110, 110], ["arrow", 335, 190, 335, 100, "k"]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["ring", 279, 149, 112, 112, "b"], ["oval", 150, 150, 110, 110], ["oval", 280, 20, 110, 110]]}
+   ]
+  }
  },
  "wedo-2": {
-  "goal": "We find: a square on the floor, and say where it is.",
+  "goal": "We find: a square and where it is.",
   "steps": [
    "Look at the shapes on the floor.",
-   "Find a square: 4 sides, all the same.",
-   "Find a shape near it to help.",
-   "So the orange square is next to the purple triangle."
+   "Find a square. What is next to it?",
+   "So the square is next to the purple triangle."
   ],
-  "why": "The purple triangle is at the side of the orange square, so it is next to it.",
+  "why": "Next to means at its side.",
   "say": [
-   "I find a shape near it.",
-   "The orange square is next to",
-   "the purple triangle."
+   "Here is the orange square.",
+   "It is next to the triangle."
   ],
-  "answer": "For example, the orange square is next to the purple triangle, or the blue square is next to the red triangle."
+  "answer": "The orange square is next to the purple triangle.",
+  "pic": {
+   "fp": "e1ntaj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 444, 316]},
+    {"k": "own", "crop": [-2, -2, 444, 316], "marks": [["ring", 218, 148, 80, 80], ["arrow", 266, 192, 350, 204, "k"]]},
+    {"k": "own", "crop": [-2, -2, 444, 316], "marks": [["ring", 218, 148, 80, 80, "b"], ["ring", 326, 166, 90, 92]]}
+   ]
+  },
+  "note": "Also right: the blue square is next to the red triangle."
  },
  "wedo-3": {
-  "goal": "We decide: where to put the circle.",
+  "goal": "We find: where the circle goes.",
   "steps": [
-   "Listen: put the circle above the square.",
-   "Put the square down first.",
-   "Above means higher up.",
-   "Put the circle higher up than the square.",
+   "Find the square and the circle.",
+   "Put the square down. Where is above?",
    "So the circle goes above the square."
   ],
-  "why": "Above means higher up, so the circle sits higher than the square.",
+  "why": "Above means higher up.",
   "say": [
    "Above means higher up.",
-   "The circle goes above the square."
+   "The circle is above the square."
   ],
-  "answer": "The circle goes above the square, higher up."
+  "answer": "The circle goes above the square.",
+  "pic": {
+   "fp": "12vxwpp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 434, 136], "marks": [["ring", -5, -5, 126, 126], ["oval", 155, 4, 108, 108]]},
+    [{"k": "own", "crop": [-10, -10, 434, 136], "h": 130}, {"k": "own", "crop": [0, 3000, 624, 262], "marks": [["paint", "M262 3150h100v100h-100Z", "b", 1], ["t", 312, 3088, "?", "k", 36], ["arrow", 220, 3230, 220, 3060, "k"]]}],
+    [{"k": "own", "crop": [-10, -10, 434, 136], "h": 130}, {"k": "own", "crop": [0, 3000, 624, 262], "marks": [["paint", "M262 3150h100v100h-100Z", "b", 1], ["paint", "M266 3092a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z", "y", 1], ["oval", 258, 3038, 108, 108, "b"]]}]
+   ]
+  }
  },
  "youdo-0": {
-  "goal": "We find: the shape next to the circle. We circle it.",
+  "goal": "We find: the shape next to the circle.",
   "steps": [
-   "Find the circle first.",
-   "Look at the side of the circle.",
-   "Find the shape at its side.",
-   "So the orange square is next to the circle. Circle it."
+   "Find the circle.",
+   "Look next to it. What is there?",
+   "So the orange square is next to it. Circle it."
   ],
-  "why": "The orange square is at the side of the circle, so it is next to it.",
+  "why": "Next to means at its side.",
   "say": [
    "Next to means at the side.",
-   "The orange square is next to",
-   "the circle."
+   "The square is next to it."
   ],
-  "answer": "I circle the orange square."
+  "answer": "The orange square is next to the circle.",
+  "pic": {
+   "fp": "1lix1a5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 284, 284], "marks": [["oval", 18, 18, 114, 114]]},
+    {"k": "own", "crop": [-2, -2, 284, 284], "marks": [["oval", 18, 18, 114, 114], ["arrow", 95, 75, 185, 75, "k"]]},
+    {"k": "own", "crop": [-2, -2, 284, 284], "marks": [["path", "M164 20h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-1": {
-  "goal": "We find: the shape above the square. We circle it.",
+  "goal": "We find: the shape above the square.",
   "steps": [
    "Find the square.",
-   "Look up from the square.",
-   "Find the shape higher up.",
-   "So the red triangle is above the square. Circle it."
+   "Look up. What is above it?",
+   "So the triangle is above it. Circle it."
   ],
-  "why": "The red triangle is higher up than the square, so it is above it.",
+  "why": "Above means higher up.",
   "say": [
    "Above means higher up.",
-   "The red triangle is",
-   "above the square."
+   "The triangle is above the square."
   ],
-  "answer": "I circle the red triangle at the top."
+  "answer": "The red triangle is above the square.",
+  "pic": {
+   "fp": "piwp9z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-40, -2, 218, 378], "marks": [["ring", 16, 134, 106, 106]], "h": 440},
+    {"k": "own", "crop": [-40, -2, 218, 378], "marks": [["ring", 16, 134, 106, 106], ["arrow", 69, 185, 69, 88, "k"]], "h": 440},
+    {"k": "own", "crop": [-40, -2, 218, 378], "marks": [["path", "M23 17h92a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "b"]], "h": 440}
+   ]
+  }
  },
  "youdo-3": {
-  "goal": "We decide: where to draw a triangle above the square.",
+  "goal": "We find: where to draw the triangle.",
   "steps": [
    "Find the square.",
-   "Look at the space higher up than the square.",
-   "Draw 3 straight sides there.",
-   "Check: 3 sides, 3 corners.",
-   "So the triangle is drawn above the square."
+   "Look up. Where is above?",
+   "So draw a triangle above the square."
   ],
-  "why": "The triangle is higher up than the square, so it is above it.",
+  "why": "Above means higher up.",
   "say": [
    "Above means higher up.",
-   "I draw the triangle",
-   "above the square."
+   "Draw 3 sides here."
   ],
-  "answer": "I draw a triangle in the space above the square."
+  "answer": "The triangle is above the square.",
+  "pic": {
+   "fp": "1fusriw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 264, 384], "marks": [["ring", 133, 133, 114, 114]], "h": 440},
+    {"k": "own", "crop": [-2, -2, 264, 384], "marks": [["ring", 133, 133, 114, 114], ["arrow", 190, 190, 190, 112, "k"], ["t", 190, 75, "?", "k", 36]], "h": 440},
+    {"k": "own", "crop": [-2, -2, 264, 384], "marks": [["paint", "M145 118L235 118L190 36Z", "r", 1]], "h": 440}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. How many?",
+   "So 4 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 fingers."
+  ],
+  "answer": "There are 4 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -24, 144, 202]},
+    {"k": "own", "crop": [-4, -24, 144, 202], "marks": [["t", 26, 20, "1", "k", 30], ["t", 48, 3, "2", "k", 30], ["t", 74, -4, "3", "k", 30], ["t", 105, 5, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -24, 144, 202], "marks": [["t", 26, 20, "1", "k", 30], ["t", 48, 3, "2", "k", 30], ["t", 74, -4, "3", "k", 30], ["t", 105, 5, "4", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many cars are left.",
+  "steps": [
+   "There were 5 cars. 2 drive away.",
+   "Count the cars left. How many?",
+   "So 3 cars are left."
+  ],
+  "why": "2 cars drive away, so we do not count them.",
+  "say": [
+   "5 cars. 2 drive away.",
+   "3 cars are left."
+  ],
+  "answer": "3 cars are left.",
+  "pic": {
+   "fp": "165pc0j",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 266, 172], "marks": [["ring", 1, 90, 76, 74], ["ring", 89, 90, 76, 74]]},
+    {"k": "own", "crop": [-6, -2, 266, 172], "marks": [["t", 39, 78, "1", "k", 30], ["t", 127, 78, "2", "k", 30], ["t", 215, 78, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -2, 266, 172], "marks": [["t", 39, 78, "1", "k", 30], ["t", 127, 78, "2", "k", 30], ["t", 215, 78, "3", "b", 38]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at both sides. Are they the same?",
+   "3 and 3. Count them all. How many?",
+   "So there are 6 dots."
+  ],
+  "why": "Both sides are the same: 3 and 3.",
+  "say": [
+   "3 and 3.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots. 3 and 3 make 6.",
+  "pic": {
+   "fp": "1cg7cos",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 232, 122]},
+    {"k": "own", "crop": [-2, -2, 232, 122], "marks": [["paint", "M21.5 31.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M49 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M76.5 86.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M131.5 31.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M159 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M186.5 86.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["t", 31.5, 31.5, "1", "k", 26], ["t", 59, 59, "2", "k", 26], ["t", 86.5, 86.5, "3", "k", 26], ["t", 141.5, 31.5, "4", "k", 26], ["t", 169, 59, "5", "k", 26], ["t", 196.5, 86.5, "?", "k", 26]]},
+    {"k": "own", "crop": [-2, -2, 232, 122], "marks": [["paint", "M21.5 31.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M49 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M76.5 86.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M131.5 31.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M159 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["paint", "M186.5 86.5a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "y", 1], ["t", 31.5, 31.5, "1", "k", 26], ["t", 59, 59, "2", "k", 26], ["t", 86.5, 86.5, "3", "k", 26], ["t", 141.5, 31.5, "4", "k", 26], ["t", 169, 59, "5", "k", 26], ["t", 196.5, 86.5, "6", "b", 34]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the taller tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Put both on the floor. Which goes higher?",
+   "So the red tower is taller. Circle it."
+  ],
+  "why": "The taller tower goes up higher.",
+  "say": [
+   "Look at the top.",
+   "The red tower is taller."
+  ],
+  "answer": "The red tower is taller.",
+  "pic": {
+   "fp": "1hmmj3u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-40, -8, 264, 290]},
+    {"k": "own", "crop": [-40, -8, 264, 290], "marks": [["fill", 0, 66, 54, 142, "w"], ["paint", "M4 136h44v44h-44Z", "b", 1], ["paint", "M4 180h44v44h-44Z", "b", 1], ["paint", "M4 224h44v44h-44Z", "b", 1], ["line", -20, 271, 204, 271, "k"]]},
+    {"k": "own", "crop": [-40, -8, 264, 290], "marks": [["fill", 0, 66, 54, 142, "w"], ["paint", "M4 136h44v44h-44Z", "b", 1], ["paint", "M4 180h44v44h-44Z", "b", 1], ["paint", "M4 224h44v44h-44Z", "b", 1], ["line", -20, 271, 204, 271, "k"], ["path", "M142 -4h32a14 14 0 0 1 14 14v252a14 14 0 0 1 -14 14h-32a14 14 0 0 1 -14 -14v-252a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "On the card the blue tower does not stand on the same floor line as the red one. Stand both towers on the floor to compare."
+ },
+ "pre-1": {
+  "goal": "We find: the ball on the box.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which is on top?",
+   "So the ball on the right is on top. Circle it."
+  ],
+  "why": "On means it sits on top.",
+  "say": [
+   "On means on top.",
+   "The ball is on the box."
+  ],
+  "answer": "The ball is on the box in the picture on the right.",
+  "pic": {
+   "fp": "1wxq5rj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 424, 178]},
+    {"k": "own", "crop": [-8, -8, 424, 178], "marks": [["oval", 28.700000000000003, 90.8, 52, 52], ["oval", 286, 45.900000000000006, 52, 52]]},
+    {"k": "own", "crop": [-8, -8, 424, 178], "marks": [["path", "M227 -3h170a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-170a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: where the purple circle is.",
+  "steps": [
+   "Find the purple circle.",
+   "Look up. What is above it?",
+   "So the purple circle is below the blue square."
+  ],
+  "why": "Below means lower down.",
+  "say": [
+   "Below means lower down.",
+   "It is below the square."
+  ],
+  "answer": "The purple circle is below the blue square.",
+  "pic": {
+   "fp": "1lkjzk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["oval", 150, 150, 110, 110]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["oval", 150, 150, 110, 110], ["arrow", 205, 190, 205, 100, "k"]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["oval", 150, 150, 110, 110, "b"], ["ring", 149, 19, 112, 112]]}
+   ]
+  },
+  "note": "Also right: between the green rectangle and the orange square."
+ },
+ "youdo-2": {
+  "goal": "We find: the shape between the 2 circles.",
+  "steps": [
+   "Find the 2 circles.",
+   "Look in the middle. What is there?",
+   "So the orange square is between them. Circle it."
+  ],
+  "why": "Between means in the middle of 2 shapes.",
+  "say": [
+   "Circle here. Circle here.",
+   "The square is between them."
+  ],
+  "answer": "The orange square is between the 2 circles.",
+  "pic": {
+   "fp": "1wse8eb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["oval", 21, 21, 108, 108], ["oval", 281, 21, 108, 108]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["oval", 21, 21, 108, 108], ["oval", 281, 21, 108, 108], ["arrow", 95, 75, 176, 75, "k"], ["arrow", 315, 75, 234, 75, "k"]]},
+    {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["path", "M166 22h78a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

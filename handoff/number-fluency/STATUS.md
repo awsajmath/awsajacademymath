@@ -18,3 +18,22 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - Checks: node lessons/_kit/check_nfprint.js (pictures, stacked, division, numbering, no grade on paper). Fit sweep: every grade x level x page x options, no cell spills (script was /tmp/nf2/sweep.js, scratch).
 - Pictures: /mnt/project-files/number-fluency/print-built/.
 - Not built (catalog, later): homework half page, ladder 20, eight-up, four-box cards/work, chains, step practice, level map, progress chart (no student data), answer-only templates beyond the recording paper.
+
+## Change a round while it runs (23 Dec, Tim)
+- A tap on the page (Pointer), the seconds, the time bar or the "7 seconds" words pauses and opens the settings (adjHTML): seconds, Easier / Harder, problems. New seconds give the problem its whole new time.
+- Easier / Harder (lvStep, stepPick) also stand beside the seconds while the round runs. A level goes one step on the ladder and over to the next grade at its end; one skill goes to its neighbor in the same strand. Problems already done keep their marks.
+- Each problem and each big answer card has its own pen page (penKey). After a round the answers open one by one on the big screen (SET.reveal 'big'; SET.oneBy moves old saved settings once).
+- Test: node lessons/_kit/handoff/team/tests/nf_midround_test.js PORT
+
+## The top bar over Number Fluency (Tim, 23 Dec)
+- Resources, Print, How this works and More opened UNDER the Number Fluency screen (z-index 70 to 9700 under 9750). While it is
+  open `<html>` has the class `nf-over`, which raises them above the panel and its pens; a running round pauses.
+- In More, a lesson button (Guide, Tools, Highlight...) brings the lesson to the front first (`ANYWHERE` lists the ones that stay).
+- A new top-bar panel must be added to that CSS rule and to `TOPS`. Test: `nf_topbar_test.js`.
+
+## Print for this drill (Tim, 23 Dec: choice B)
+- Run a drill shows the sheets at the right at every step (`shHTML`, `shList`, `shDoc` in numfluency.js): the drill's answer sheet,
+  its own page when the facts have one, Mixed, By section, Single skill. Paused in a round: "Sheets" on the settings bar.
+- Packet 1, 2, 3, 4, 5 or 10 days (`SET.pdays`): a page a day (5 = Monday to Friday), keys at the end; Single skill goes day by day.
+- `opt.fresh` (nfprint.js twinRows): later sets no longer print a fact twice side by side. The sheet code carries it, so codes
+  printed before still rebuild the same sheet. Test: `nf_drillsheets_test.js`.
