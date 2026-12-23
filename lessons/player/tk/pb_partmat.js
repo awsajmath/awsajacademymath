@@ -127,7 +127,7 @@
         anim: c => morph(c, i ? S[i - 1] : null, d) }));
       return { eq, steps, hint: 'Drag a counter into a part, or tap it. Tap a ? to check.' };
     };
-    const nums = (x.replace(/\b[123] (?:different )?(?:ways|parts|plates|colors|colours|groups|facts|children|car parks|fields|hoops)\b/gi, ' ').match(/\d+/g) || []).map(Number), gl = (z, d) => z === '' || (d < 5 && [a, b, w].some(v => z.startsWith(String(v)) && gl(z.slice(String(v).length), d + 1))),
+    const nums = (x.replace(/\b[123] (?:different )?(?:ways|parts|plates|colors|colours|groups|facts|children|car parks|parking lots|fields|hoops)\b/gi, ' ').match(/\d+/g) || []).map(Number), gl = (z, d) => z === '' || (d < 5 && [a, b, w].some(v => z.startsWith(String(v)) && gl(z.slice(String(v).length), d + 1))),
       ok = n => n === a || n === b || n === w || gl(String(n), 0), is1 = (n, v) => n != null && (n === v || (n > w && String(n).startsWith(String(v)) && String(n).length > String(v).length));   // "= 52. 3 + 2 = 5": the page's text runs an answer on
     if (/\bone more\b|\bnow\?|how many on the .* now|\+ \d+ equal to|circle all|true or false\.? the whole/i.test(x)) return null;
     /* 7 + 5 is the same as 10 + ?: make 10 first */
@@ -190,7 +190,7 @@
     const story = x.split(/(?<=[.?!])\s*(?=[\d+−= ]*(?:[+−=]|$))/)[0];
     if (!ask) {
       if (eqs.length) return null;
-      const sn = (story.replace(/\b[123] (?:different )?(?:ways|parts|plates|colors|colours|groups|facts|children|car parks|fields|hoops)\b/gi, ' ').match(/\d+/g) || []).map(Number).reduce((L, n) => L.concat(n !== a && n !== b && n !== w && gl(String(n), 0) ? [a, b, w].filter(v => String(n).includes(String(v))) : n), []);
+      const sn = (story.replace(/\b[123] (?:different )?(?:ways|parts|plates|colors|colours|groups|facts|children|car parks|parking lots|fields|hoops)\b/gi, ' ').match(/\d+/g) || []).map(Number).reduce((L, n) => L.concat(n !== a && n !== b && n !== w && gl(String(n), 0) ? [a, b, w].filter(v => String(n).includes(String(v))) : n), []);
       const tf = /true or false/i.test(x);
       if (!tf && sn.some(n => !ok(n))) return null;
       const inn = /\binside\b/i.test(x) && /\boutside\b/i.test(x) ? ['inside', 'outside'] : /\bon the log\b/i.test(x) && /\bin the pool\b/i.test(x) ? ['on the log', 'in the pool'] : null;
