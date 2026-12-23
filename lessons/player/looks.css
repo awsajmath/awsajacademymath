@@ -609,3 +609,16 @@ html.ly44 #coachRow #stChip:is(.up,.flash){background:#B3261E;border-color:#B326
 html.ly44 #coachRow #stChip.done{background:#E7F3E8;border-color:#2E7D32;color:#1B5E20}
 html[data-look] #coachRow #stChip:is(.up,.flash) small{color:#fff}
 html[data-look] #coachRow #stChip.done small{color:#1B5E20}
+/* ---------- Number Fluency reading fixes (audit 6, 22 Dec): the generated Dark rules turned gold and blue fills dark but
+   kept their dark ink; switches and picked choices lost their "on" color */
+:host([data-look=dark]) .nf .rdpills button.on,:host([data-look=dark]) .nf .rdwhole:not(.on),:host([data-look=dark]) .nf .rdchain i:last-child{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .rdwhole.on{color:#F6EEDC}
+:host([data-look=dark]) .nf .rdbar b{color:#1A1614}
+:host([data-look=dark]) .nf .nftopic,:host([data-look=dark]) .nf .nftopic :is(b,.sub,.ex){color:#1A1614}
+:host([data-look=dark]) .nf .cgo{background:none}
+:host([data-look=dark]) .nf .thumbs .no{color:#FF8A80;border-color:#FF8A80}
+:host([data-look=dark]) .nf .tog.on{background:#3567AD}
+:host([data-look=dark]) .nf .tog::after{background:#F6EEDC}
+:host([data-look=dark]) .nf .seg button.on{background:#5A5048}
+html[data-look=dark][data-nf=home] .seg button.on{background:#F6C96A;color:#1A1614}
+:host([data-look=lavender]) .nf .rddot:not(.now):not(.done) small{color:#CFC9F2}

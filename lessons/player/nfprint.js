@@ -257,22 +257,24 @@
   function head(o, key) {
     const time = o.time ? `<div class="bx time"><span class="lb">Time</span><span class="tv"><i class="ic">${WATCH}</i>${o.time}</span><span class="tn">Stop when the timer stops.</span></div>` : '';
     const score = `<div class="bx score"><span class="lb">Score</span><span class="sv">${key ? `<u class="kv">${o.total}</u>` : '<u></u>'} / ${o.total}</span></div>`;
+    // many or long skill names: one compact line under the title and boxes, so the problems keep their room
+    const many = o.tags.join('').length > 58, tags = `<div class="tags">${o.tags.map(t => `<span class="tag${/^Levels? |· Levels? /.test(t) ? ' lv' : /^Set |day$/.test(t) ? ' set' : ''}">${esc(t)}</span>`).join('')}</div>`;
     return `<div class="top"><div class="nd">${key ? '<b class="fort">For the teacher</b>' : '<span>Name:</span><i class="ln" style="width:74mm"></i><span class="dt">Date:</span><i class="ln" style="width:30mm"></i>'}</div><div class="pg">${o.pg}</div></div>
-<div class="head"><div class="hl"><div class="brand"><i class="mark">${BOLT}</i>Number Fluency<span class="cd">Code ${esc(o.code)}</span></div>
+<div class="head${many ? ' many' : ''}"><div class="hl"><div class="brand"><i class="mark">${BOLT}</i>Number Fluency<span class="cd">Code ${esc(o.code)}</span></div>
 <h1>${esc(o.title)}${key ? '<span class="keytag">Answer key</span>' : ''}</h1>
-<div class="tags">${o.tags.map(t => `<span class="tag${/^Levels? |· Levels? /.test(t) ? ' lv' : /^Set |day$/.test(t) ? ' set' : ''}">${esc(t)}</span>`).join('')}</div></div>
-<div class="hr">${o.qr && !key ? `<div class="qr" title="Scan to mark this sheet on the board">${o.qr}<span>Mark it</span></div>` : ''}${time}${score}</div></div>
-<div class="instr">${key ? 'The same page with the answers in red.' : o.instr}</div>`;
+${many ? '' : tags}</div>
+<div class="hr">${o.qr && !key ? `<div class="qr" title="Scan to mark this sheet on the board">${o.qr}<span>Mark it</span></div>` : ''}${time}${score}</div>${many ? tags : ''}</div>
+<div class="instr${!key && o.instr.length > 78 ? ' ln2' : ''}">${key ? 'The same page with the answers in red.' : o.instr}</div>`;
   }
   // opt.topic (CCSS ladders, Tim 20 Dec option B): the topic of the week as a short strip in the foot, beside the ladder's facts
   const topicFoot = t => t ? `<span class="tw"><b>Topic of the week</b> ${esc(t.weeks)}: ${esc(t.name)}${t.ex && t.ex.length ? ' · Try ' + esc(t.ex[0]) : ''}</span>` : '';
-  const foot = (o, key) => `<div class="foot"><span>Number Fluency · ${esc(o.foot)} · code ${esc(o.code)}${key ? ' · answer key' : ''}</span>${o.topic ? topicFoot(o.topic) : '<span>Awsaj Academy</span>'}</div>`;
+  const foot = (o, key) => `<div class="foot"><span class="fl"><span>Number Fluency · ${esc(o.foot)}</span><span>&nbsp;· code ${esc(o.code)}${key ? ' · answer key' : ''}</span></span>${o.topic ? topicFoot(o.topic) : '<span>Awsaj Academy</span>'}</div>`;
   const sheet = (o, body, key) => `<section class="sheet${key ? ' key' : ''}">${head(o, key)}<div class="body">${body}</div>${foot(o, key)}</section>`;
   const cell = (n, h, cls, span) => `<div class="c${cls ? ' ' + cls : ''}"${span > 1 ? ` style="grid-column:span ${span}"` : ''}><b class="n">${n}</b>${h}</div>`;
   function grid(cols, cells, rowH, cls, flex) {
     if (Array.isArray(rowH) && typeof rowH[0] === 'string') { flex = true; }
-    const rows = Array.isArray(rowH) ? `grid-template-rows:${rowH.map(h => typeof h === 'string' ? 'minmax(0,' + h + ')' : h.toFixed(1) + 'mm').join(' ')}` : `grid-auto-rows:${flex ? '1fr' : rowH.toFixed(1) + 'mm'}`;
-    return `<div class="g${cls ? ' ' + cls : ''}" style="--c:${cols};${rows};${flex ? 'flex:1' : 'flex:none'}">${cells.join('')}</div>`;
+    const rows = Array.isArray(rowH) ? `grid-template-rows:${rowH.map(h => typeof h === 'string' ? 'minmax(0,' + h + ')' : 'minmax(0,' + h.toFixed(1) + 'mm)').join(' ')}` : `grid-auto-rows:${flex ? '1fr' : 'minmax(0,' + rowH.toFixed(1) + 'mm)'}`;
+    return `<div class="g${cls ? ' ' + cls : ''}" style="--c:${cols};${rows};${flex ? 'flex:1' : 'flex:0 1 auto'}">${cells.join('')}</div>`;
   }
   // rows fill the space when they are many; few rows keep a friendly height and leave the rest white
   function rowsH(space, rows, min) { const h = space / rows; return h > min * 1.9 ? { h: min * 1.9, flex: false } : { h, flex: true }; }
@@ -487,7 +489,7 @@
       let st = 0; const P3 = [A, B, C].map((s, j) => { const p = { L: PARTS[j][0], name: PARTS[j][1], hint: PARTS[j][2], s, j, from: st, to: st + s.length }; st += s.length; return p; }).filter(p => p.s.length);
       secs = P3.map(p => ({ L: p.L, name: p.name, from: p.from, to: p.to }));
       o = { title: 'Division three ways', instr: (P3.length < 3 ? 'Every problem is a division. Write each answer.' : 'Every problem is a division. It can be written three ways.') + go, foot: 'Division three ways' };
-      const lg = [A, B, C].flat().some(x => String(x[0]).length > 4) ? ' long' : '';
+      const lg = [A, B, C].flat().some(x => String(x[0]).length > 4) ? ' long' + ([A, B, C].flat().some(x => String(x[0]).length > 6) ? ' xl' : '') : '';
       const one3 = (p, x, i, key) => cell(p.from + i + 1, p.j === 0 ? `<div class="h stk">${esc(x[0])} ÷ ${esc(x[1])} =<br>${box(x[2], key)}</div>` : p.j === 1 ? ldiv(x[0], x[1], x[2], key) : `<div class="h stk"><span class="bigfr">${frac(x[0], x[1])}</span> =<br>${box(x[2], key)}</div>`);
       const gap = 6 - pl.rows.reduce((a, b) => a + b, 0);   // a short sheet keeps the full sheet's row size and leaves the rest white
       mk = key => P3.map(p => sec(p.L, p.name, p.hint, p.s.length, pl.rows[p.j], grid(5, p.s.map((x, i) => one3(p, x, i, key)), Array(pl.rows[p.j]).fill('1fr'), 'insec' + lg, false))).join('') + (gap > 0 ? `<div style="flex:${gap} 1 0"></div>` : '');
@@ -572,6 +574,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .keytag{font:700 9pt Lexend;letter-spacing:.09em;text-transform:uppercase;background:var(--red);color:#fff;border-radius:1.3mm;padding:1mm 2.4mm}
 .tags{display:flex;gap:1.8mm;flex-wrap:wrap}
 .tag{font:400 9.5pt Lexend;border:1.2px solid var(--line);border-radius:10mm;padding:.7mm 3mm;color:var(--ink);background:#fff}
+.head.many{flex-wrap:wrap;row-gap:1.6mm}.many .tags{flex:0 0 100%;gap:1.2mm}.many .tag{font-size:8.5pt;padding:.4mm 2.2mm}
 .tag.lv{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
 .tag.set{background:var(--gold);border-color:#C99A2E;font-weight:700}
 .hr{display:flex;gap:2.5mm;flex:none}
@@ -583,7 +586,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .sv{font:700 15pt Lexend;margin-top:.6mm;white-space:nowrap}
 .sv u{display:inline-block;min-width:11mm;border-bottom:1.6px solid var(--ink);text-decoration:none;text-align:center;height:7mm;vertical-align:bottom}
 .sv u.kv{color:var(--red);border:0}
-.instr{font-size:12.5pt;font-weight:700;padding:2.2mm 0}
+.instr{font-size:12.5pt;font-weight:700;padding:2.2mm 0}.instr.ln2{font-size:10.5pt}
 .body{flex:1;min-height:0;display:flex;flex-direction:column;gap:2.5mm}
 .qr{display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 6.5pt Lexend;color:var(--blue);letter-spacing:.04em;text-transform:uppercase;gap:.4mm}.qr svg{width:17mm;height:17mm;display:block}
 .beatbar .bst{display:flex;align-items:center;gap:2mm;margin-left:auto;color:var(--mute);font-size:10.5pt}.beatbar .st{width:7mm;height:7mm;color:#C99A2E;display:inline-block}
@@ -593,7 +596,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .sb .n{position:static;width:6mm;height:6mm;line-height:6mm;font-size:8.5pt}
 .swk{margin-left:auto;display:grid;grid-template-columns:repeat(3,auto);gap:1.2mm 3mm;align-content:center;font-size:11pt}.swk span{display:flex;align-items:center;gap:1.5mm;white-space:nowrap}.swk b{font-weight:700;min-width:9mm;text-align:right}.swk i{font:700 12pt Lexend;font-style:normal;width:7mm;height:7mm;line-height:7mm;text-align:center;border-radius:1.4mm;background:var(--blue);color:#fff}
 .foot{display:flex;justify-content:space-between;font-size:7.5pt;color:#6B7280;padding-top:2mm;margin-top:auto}
-.foot>span:not(.tw){white-space:nowrap;flex:0 0 auto}.foot .tw{flex:0 1 auto;min-width:0;margin:-0.8mm 3mm;padding:0.3mm 1.5mm;line-height:1.1;border:0.4mm solid #1A1614;border-radius:1.5mm;background:#FFF4CF;color:#1A1614;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.foot .tw b{font-weight:800}
+.foot>span:not(.tw){white-space:nowrap;flex:0 0 auto}.foot>.fl{display:flex;flex:0 1 auto!important;min-width:0;margin-right:3mm}.fl>span{flex:none}.fl>span:first-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}.foot .tw{flex:0 1 auto;min-width:0;margin:-0.8mm 3mm;padding:0.3mm 1.5mm;line-height:1.1;border:0.4mm solid #1A1614;border-radius:1.5mm;background:#FFF4CF;color:#1A1614;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.foot .tw b{font-weight:800}
 .g{display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));background:#fff;border:1.4px solid var(--blue);border-radius:2.5mm;overflow:hidden;min-height:0}
 .c{background:#fff;outline:.5px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
 .c.runtop{border-top:2.4px solid var(--blue)}
@@ -616,7 +619,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .fr{display:inline-flex;flex-direction:column;align-items:center;font-size:.78em;line-height:1.05;vertical-align:middle;margin:0 .5mm}
 .fr b{font-weight:400;padding:0 .8mm}.fr b:first-child{border-bottom:1.6px solid currentColor}
 .bigfr{font-size:18pt}
-.long .h.stk .bigfr{font-size:13pt}.long .h.stk{font-size:11.5pt;padding-top:7mm;line-height:1.15}.long .ld{font-size:11.5pt}
+.long .h.stk .bigfr{font-size:13pt}.long .h.stk{font-size:11.5pt;padding-top:7mm;line-height:1.15}.long .ld{font-size:11.5pt}.xl .h.stk{font-size:10.5pt}.xl .ld{font-size:11.5pt}.xl .ld .dv{padding-right:.8mm}
 .ld{display:flex;flex-direction:column;align-items:flex-end;font-size:17pt;padding-top:3mm}
 .ld .q{height:8.5mm;color:var(--red);font-weight:700;padding-right:1.5mm;min-width:12mm;text-align:right;border:1.4px dashed #9AA3AE;border-radius:1.2mm;margin-bottom:1mm;line-height:8mm}
 .key .ld .q{border-color:transparent}

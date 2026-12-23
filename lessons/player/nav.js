@@ -361,6 +361,18 @@
     });
     return out.join('\n');
   }
+  // a page the browser lays out taller than its paper is made smaller to fit (as in sheetkey.js), or its last problem would be cut
+  async function fitPages(d) {
+    await new Promise(r => setTimeout(r, 50)); if (d.body) d.body.getBoundingClientRect();   // the fonts are listed after the first layout
+    if (d.fonts) await Promise.all([...d.fonts].map(f => f.load().catch(() => {})));
+    // a teacher card longer than one page would leave its last lines alone on the next: a little smaller, so it stays whole
+    d.querySelectorAll('.twgrid').forEach(g => [...g.querySelectorAll('.card')].forEach((c, i) => { const room = (i < 2 ? 254 : 268) * 96 / 25.4;
+      g.style.alignItems = 'start'; for (let z = .97; z > .78 && c.getBoundingClientRect().height > room; z -= .03) c.style.zoom = z; g.style.alignItems = ''; }));
+    d.querySelectorAll('.pbody').forEach(pb => { const bl = [...pb.querySelectorAll('.blk')], hs = bl.map(b => Math.min(parseFloat(b.style.height) || 0, pb.clientHeight));
+      const tall = () => pb.scrollHeight > pb.clientHeight + 2;
+      const over = () => tall() || [...pb.querySelectorAll('.row')].some(r => { const e = r.getBoundingClientRect().bottom + 3; return [...r.children].some(c => c.getBoundingClientRect().bottom > e || (!c.matches('.calcA') && Math.max(...[...c.children].map(x => x.getBoundingClientRect().bottom)) > c.getBoundingClientRect().bottom - 6)); });
+      if (tall()) for (let z = .97; z > .6 && over(); z -= .03) bl.forEach((b, i) => { b.style.zoom = z; if (hs[i]) b.style.height = hs[i] / z + 'px'; }); });
+  }
   async function openCombined(sel, layout) {
     const w = window.open('', '_blank');
     if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
@@ -411,7 +423,7 @@
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${esc(lessonBase())}"><title>${esc(head)} · Print</title>
 <style>${css}</style>
 <style>
-@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
+@page{size:A4;margin:0}@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
 .imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
@@ -424,7 +436,7 @@
 @media print{#ppbar{display:none}body{background:#fff}}
 </style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;
-    try { w.document.open(); w.document.write(html); w.document.close(); }
+    try { w.document.open(); w.document.write(html); w.document.close(); fitPages(w.document).catch(() => {}); }
     catch (e) { toast('The print document could not open: ' + e.message); }
   }
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
@@ -835,7 +847,7 @@ td{vertical-align:top;padding:2mm;border-bottom:1px solid #ccc}tr{break-inside:a
 .sup p,.sup ol{margin:0 0 1mm}.sup ol{padding-left:5mm}.sup b.sh{color:#1f6b4a}tr.suprow td{border-bottom:1px solid #ccc}td.suph{font:700 9pt Lexend,sans-serif;color:#1f6b4a;text-align:right}td.sup{border-radius:0;margin:0}
 td:first-child{width:23%}td b.t{font:700 10.5pt Lexend,sans-serif;color:#1f4e8c;display:block}
 td .q{font-style:italic;color:#444;font-size:9pt;font-family:Andika,Lexend,sans-serif}.ptl{font-size:9pt;margin-top:1mm}
-tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
+tr.sec{break-after:avoid}tr.sec td{background:var(--pc,#1f4e8c);color:#fff;font:700 10pt Lexend,sans-serif;padding:1.3mm 2mm}
 .none{font:11pt Lexend,sans-serif;color:#666;margin-top:20px}
 `;
     const bodyHtml = `<div class="hd"><h1>${esc(L.title || '')}</h1><span>${esc([L.gradeName || L.grade, 'Teacher wording', what].filter(Boolean).join(' · '))}${L.ccss ? ' · ' + esc(L.ccss) : ''}</span></div>

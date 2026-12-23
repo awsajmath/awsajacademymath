@@ -324,7 +324,7 @@ window.__stampAll=function(){document.querySelectorAll('[data-stamp]').forEach(f
 @font-face{font-family:Andika;src:url(${D}fonts/andika-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Andika;src:url(${D}fonts/andika-700.woff) format('woff');font-weight:700}
 html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.shw{position:relative;overflow:hidden;margin:0 auto;border:1.5px solid #bbb;border-radius:4px;background:#fff}
+.shw{contain:strict;position:relative;overflow:hidden;margin:0 auto;border:1.5px solid #bbb;border-radius:4px;background:#fff}
 .shs{position:absolute;left:0;top:0;width:1600px;height:900px;transform-origin:0 0;background:#fff;overflow:hidden;font-family:Andika,'Segoe UI',sans-serif}
 .shs section{display:block!important}
 .tpage,.fold,.imgpage,.flupg,.pk-blank,.hnote{width:210mm;height:297mm;box-sizing:border-box;background:#fff;break-after:page;page-break-after:always;overflow:hidden;position:relative}
@@ -407,6 +407,10 @@ ${main}
   // in the print window: each model scaled to fill its box (never more than 1.9x), then the adult's words fit their half
   const FOLD_JS = `window.__fitFolds=function(){
 document.querySelectorAll('.fold .fm').forEach(function(fm){var i=fm.querySelector('.fmi');if(!i)return;i.style.zoom=1;var q=i.querySelector('[data-q]');if(q&&(i.scrollWidth>q.offsetWidth+4||i.scrollHeight>q.offsetHeight+4)){i.style.width=q.offsetWidth+'px';i.style.height=q.offsetHeight+'px';i.style.overflow='hidden';}var W=fm.clientWidth-8,H=fm.clientHeight-8,w=i.scrollWidth,h=i.scrollHeight;if(q&&i.style.overflow==='hidden'){w=q.offsetWidth;h=q.offsetHeight;}if(!w||!h)return;var k=Math.min(W/w,H/h,2.8);i.style.zoom=Math.max(.3,k);fm.dataset.zoom=k.toFixed(2);});
+document.querySelectorAll('.shsh .pbody:not(.fmbody)').forEach(function(p){var b=[].slice.call(p.querySelectorAll('.blk')),z,H=b.map(function(x){return Math.min(parseFloat(x.dataset.fh||(x.dataset.fh=x.style.height))||0,p.clientHeight)});
+  function low(c){return Math.max.apply(0,[].map.call(c.children,function(x){return x.getBoundingClientRect().bottom}))}
+  function over(){return p.scrollHeight>p.clientHeight+2||[].some.call(p.querySelectorAll('.row'),function(r){var e=r.getBoundingClientRect().bottom+3;return [].some.call(r.children,function(c){var B=c.getBoundingClientRect().bottom;return B>e||(!c.matches('.calcA')&&low(c)>B-6)})})}
+  if(p.scrollHeight>p.clientHeight+2)for(z=.97;z>.6&&over();z-=.03)b.forEach(function(x,i){x.style.zoom=z;if(H[i])x.style.height=H[i]/z+'px'})});
 document.querySelectorAll('.flupg').forEach(function(f){var i=f.querySelector('.flu');if(!i)return;i.style.zoom=1;var H=f.clientHeight-parseFloat(getComputedStyle(f).paddingTop)-parseFloat(getComputedStyle(f).paddingBottom);if(i.scrollHeight>H)i.style.zoom=Math.max(.5,H/i.scrollHeight).toFixed(3);});
 // too long at 60%: the Watch for lines go, then the Ask lines, then smaller still
 document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=function(){return b.scrollHeight>b.clientHeight+2;};
