@@ -1682,7 +1682,7 @@
       // going), a new shape (the room changed under a glide) starts the glide again on the new picture
       if (s.dm) {
         const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.6)), 420, 1300);
-        ctx._dmH = H; const C = window.AwsajCount; s.dm.big = !!(C && s.cm && C.moving(ctx)); const out = renderDemo(s.dm, H); if (C && s.cm && C.moving(ctx)) out.svg = out.svg.replace('</svg>', tryHits(ctx, H, C) + '</svg>');
+        ctx._dmH = H; const C = window.AwsajCount; { const D = s.dm; D.big = !!(C && s.cm && C.moving(ctx)) || !!ctx.tr && !!D.T && !D.pairs && !D.plus && !D.more && !D.ring && !D.note && !D.T.some(t => t.t || t.cs.some(c => c.s)); } const out = renderDemo(s.dm, H); if (C && s.cm && C.moving(ctx)) out.svg = out.svg.replace('</svg>', tryHits(ctx, H, C) + '</svg>');
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
         }

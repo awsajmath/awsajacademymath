@@ -74,11 +74,11 @@
      looks at how many fingers are up */
   function moveOf(C) {
     const F = n => `${n} ${n === 1 ? 'finger is' : 'fingers are'} up.`;
-    return (A, B, say, i, last) => {
+    return (A, B, say, i, last, raw) => {
       if (last) return null; const U0 = A ? A.up : new Array(10).fill(false), n0 = U0.filter(Boolean).length, n1 = B.up.filter(Boolean).length, c2 = (u, h) => u.slice(h * 5, h * 5 + 5).filter(Boolean).length;
       const set = (S, m) => { S.up = U0.slice(); S.bd = A ? JSON.parse(JSON.stringify(A.bd || {})) : {}; S.hb = {}; S.cnt = 0; S.cm = m; };
       if (n0 !== n1 && /\bput\b/i.test(say)) { const up = n1 > n0, two = /same on the other hand/i.test(say);
-        return { w: up ? A ? 3 : 2 : 4, task: { move: true, ask: C.doSay(say) + (up ? ' Tap a hand.' : ' Tap a hand to put 1 down.'), start: S => { const h0 = [c2(U0, 0), c2(U0, 1)]; set(S, { t: up ? 'up' : 'dn', h0, on: [0, 1].filter(h => up ? h0[h] < 5 && !(two && h0[h] > h0[1 - h]) : h0[h] > 0) }); if (!up) S.bd = {}; },
+        return { w: up ? A ? 3 : 2 : 4, task: { move: true, ask: C.doSay(raw) + (up ? ' Tap a hand.' : ' Tap a hand to put 1 down.'), start: S => { const h0 = [c2(U0, 0), c2(U0, 1)]; set(S, { t: up ? 'up' : 'dn', h0, on: [0, 1].filter(h => up ? h0[h] < 5 && !(two && h0[h] > h0[1 - h]) : h0[h] > 0) }); if (!up) S.bd = {}; },
           check: S => { const n = N(S); if (two && c2(S.up, 0) !== c2(S.up, 1)) return 'The 2 hands are not the same.'; return n === n1 || (n === n0 ? up ? 'Tap a hand to put 1 finger up.' : 'Tap a hand to put 1 finger down.' : F(n)); } } }; }
       const nw = Object.keys(B.bd || {}).filter(k => B.bd[k][0] && !((A && A.bd[k]) || [])[0]).map(Number).sort((a, b) => a - b); if (!A || !nw.length || n0 !== n1) return null; const L = nw.map(k => B.bd[k][0]), f = n1 > 5 && nw[0] === 5 ? 5 : 0;
       return { w: 3, task: { move: true, ask: f ? 'Start at 5. Touch each finger. Count on.' : 'Touch each finger. Count.', start: S => { set(S, { t: 'num', ids: nw, L: L.map((x, j) => f + j + 1), c: B.bd[nw[0]][1] }); }, check: S => S.cm.ids.every(k => (S.bd[k] || [])[0]) || 'Touch the fingers with no number.' } };

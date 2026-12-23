@@ -743,7 +743,7 @@
   // a tool's own plan (st: steps with say and run(S)) as tasks: of(A, B, words, i) reads the move between two states
   function own(st, of) {
     const S = {}, Z = [], cp = x => JSON.parse(JSON.stringify(x)); st.forEach(x => { x.run(S); Z.push(cp(S)); });
-    const M = st.map((x, i) => { const w = ends(x.say).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); let m = null; try { m = of(i ? Z[i - 1] : null, Z[i], w, i, i === st.length - 1); } catch (e) { m = null; } return m; }), K = best2(M.map(m => (m && m.w) || 0));
+    const M = st.map((x, i) => { const w = ends(x.say).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); let m = null; try { m = of(i ? Z[i - 1] : null, Z[i], w, i, i === st.length - 1, x.say); } catch (e) { m = null; } return m; }), K = best2(M.map(m => (m && m.w) || 0));
     st.forEach((x, i) => { const m = K.includes(i) ? M[i] : null; if (m) { x.try = m.task; const an = x.anim; if (an) x.anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } else if (x.try === undefined) x.try = (M[i] && M[i].ask) || listAsk(x.say); });
     return st;
   }

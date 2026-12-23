@@ -80,11 +80,11 @@
      count them. The next bead to touch has the blue dashed ring; Check looks at how many are on the left */
   const cp = x => JSON.parse(JSON.stringify(x)), sumR = r => r.reduce((a, b) => a + b, 0);
   function moveOf(C) {
-    return (A, B, say, i, last) => {
+    return (A, B, say, i, last, raw) => {
       if (last) return null; const R0 = A ? A.rows : B.rows.map(() => 0), n0 = sumR(R0), n1 = sumR(B.rows), pick = (S, m) => { S.rows = R0.slice(); S.mk = A ? cp(A.mk || {}) : {}; S.rl = A ? cp(A.rl || {}) : {}; S.cm = m; };
       const own = /on top|below|\brows?\b/i.test(say) && B.rows.length === 2 || /\brows? of\b/i.test(say), nw = Object.keys(B.mk || {}).filter(k => B.mk[k][1] && !((A && A.mk[k]) || [])[1]);
       if (/\bslide\b/i.test(say) && R0.join() !== B.rows.join() && Math.abs(n1 - n0) <= 100) {
-        const up = n1 > n0, cl = own || n1 === n0, ask = C.doSay(say).replace(/Now there are \d+\.?/, '').trim() + ' Tap or drag a bead.';
+        const up = n1 > n0, cl = own || n1 === n0, ask = C.doSay(raw).replace(/Now there are \d+\.?/, '').trim() + ' Tap or drag a bead.';
         return { w: n1 === n0 ? 5 : n1 < n0 ? 4 : A ? 3 : 2, task: { move: true, ask, start: S => pick(S, { t: 'slide', up, n0, goal: B.rows.slice(), dir: cl ? B.rows.map((x, j) => Math.sign(x - (R0[j] || 0))) : null }),
           check: S => { const t = sumR(S.rows); if (cl ? S.rows.join() === B.rows.join() : t === n1) return true; if (t === n0 && S.rows.join() === R0.join()) return 'Tap a bead to slide it.';
             if (cl) { const r = S.rows.findIndex((x, j) => x !== B.rows[j]); return S.rows.length === 2 ? `${r ? 'Bottom' : 'Top'} row: ${S.rows[r]} on the left.` : `Look at row ${r + 1}. It has ${S.rows[r]}.`; }
