@@ -37,7 +37,7 @@
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
       (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN} · ${esc(M.std)} · Awsaj Academy</small></div>`) + `${body}<div class="ms-ft">Awsaj Academy · Mastery Practice · ${esc(M.title)} · page ${k} of ${N}</div></div>`);
     M.types.forEach((t, i) => {
-      page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, front: read the chart, then finish it.`) + t.chart + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
+      page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, front: read the chart, then finish it.`) + `<div data-q="mchart-${i + 1}">${t.chart}</div>` + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
         `<div class="ms-pg">${t.finish.map(p => cell(p, key, true) + work(p, key)).join('')}</div>`);
       page(2 * i + 2, bar('Mastery Practice', `Type ${i + 1} of ${total}, back: on your own.`) + '<div class="ms-sh">On your own<small>Use the same steps. Show your work.</small></div>' +
         `<div class="ms-pg">${t.own.map(p => cell(p, key)).join('')}</div>`);
@@ -80,9 +80,11 @@
   }
   M.types.forEach((t, i) => {
     const k = `Type ${i + 1} of ${total}: ${t.name}`, h3 = [...t.chart.matchAll(/<h4><i>\d<\/i>(.*?)<\/h4>/g)].map(m => m[1]);
-    add(`<section data-sec="You Do" data-ms="chart">${head('Mastery Practice', k, NAVY)}<div class="ms ms-cw">${t.chart}</div></section>`,
+    const cg = `<h4>Introduce</h4><p>We read the chart first.</p><h4>Teaching point</h4><p>${esc(t.name)}: the same steps work for every problem of this type.</p><h4>How to do it</h4>${li(h3.map(x => x + ': read the words, then point to the colors in the picture.'))}<h4>Tell students</h4><p>“Point to step 1, step 2, step 3. The colors show how.”</p>`;
+    GP['mchart-' + (i + 1)] = { label: 'Anchor chart ' + (i + 1), sec: 'You Do', html: cg, intro: 'We read the chart first.' };
+    add(`<section data-sec="You Do" data-ms="chart" data-msc="mchart-${i + 1}">${head('Mastery Practice', k, NAVY)}<div class="ms ms-cw">${t.chart}</div></section>`,
       `STUDENTS: We read the chart first.\nSAY: “Point to step 1, step 2, step 3. The colors show how.”\nDO: ${h3.map((x, j) => `${j + 1}. ${x}.`).join(' ')}`,
-      `<h4>Introduce</h4><p>We read the chart first.</p><h4>Teaching point</h4><p>${esc(t.name)}: the same steps work for every problem of this type.</p><h4>How to do it</h4>${li(h3.map(x => x + ': read the words, then point to the colors in the picture.'))}<h4>Tell students</h4><p>“Point to step 1, step 2, step 3. The colors show how.”</p>`,
+      cg,
       'We read the chart first.');
     t.finish.forEach(p => problem(p, k + ' · Finish it', t));
     t.own.forEach(p => problem(p, k + ' · On your own', t));
