@@ -3360,7 +3360,7 @@
  ],
  "g5-recipes": [
   {
-   "has": "200 g is 4 lots of 50 g. Each lot makes 4 cakes: 4 × 4 = 16",
+   "has": "200 g is 4 lots of 50 g. Each group makes 4 cakes: 4 × 4 = 16",
    "old": {
     "k": "barmodel",
     "mode": "equal",

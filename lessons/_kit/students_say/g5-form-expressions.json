@@ -3,9 +3,9 @@
  "scripts": {
   "e2faf771fb": "12 is 10 and 2. / I *split* the 12. | 6 × 10 = [60]. / 6 × 2 = [12]. / 6 × 12 = [72].",
   "fc803fdacf": "The tens digit is 7. / *7 rounds up* / to the next hundred. | 4,678 rounds / to [4,700].",
-  "c972eb4d5a": "1 fourth of 20 / is [5]. / 3 fourths is 3 lots of [5]. | 3 × [5] = [15]. / 3 fourths of 20 / is [15].",
+  "c972eb4d5a": "1 fourth of 20 / is [5]. / 3 fourths is 3 groups of [5]. | 3 × [5] = [15]. / 3 fourths of 20 / is [15].",
   "9741fdbb17": "A *straight angle* / is 180°. | 180 − 110 = [70]. / The angle is [70]°.",
-  "43c41f631d": "1 fourth of 20 / is [5]. / 3 fourths is 3 lots of [5]. | 3 × [5] = [15]. / 3 fourths of 20 / is [15].",
+  "43c41f631d": "1 fourth of 20 / is [5]. / 3 fourths is 3 groups of [5]. | 3 × [5] = [15]. / 3 fourths of 20 / is [15].",
   "afb4b36ef0": "A machine does / the steps *in order*. | 5 × 3 = [15]. / 15 + 2 = [17].",
   "9d1586e52e": "*More than* / means add. | 10 + 3 = [13]. / 3 more than 10 / is [13].",
   "ee65791773": "Adding equal groups / is *multiply*. | 4 + 4 + 4 / is 3 groups of [4]. / 3 × [4].",

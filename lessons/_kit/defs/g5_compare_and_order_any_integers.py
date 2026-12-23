@@ -138,7 +138,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem the numbers have different lengths.", "7 digits against 6: 3,218,000 is greater.", ["Count the digits.", "Write &gt;."], "Frame: “3,218,000 has more digits.”",
-          "Chart.", "Writing &lt; (3 &lt; 3, 2 &lt; 9). Response: “Line up the ones.”", tools=[PV(3218000)]),
+          "Chart.", "Writing &lt; (3 = 3, 2 &lt; 9). Response: “Line up the ones.”", tools=[PV(3218000)]),
         N("In this problem we find missing digits.", "The thousands decide: 7 must be greater than the missing digit, so 0 to 6.", ["HTh, TTh same.", "Th: 7 &gt; ?", "Digits 0 to 6."],
           "Frame: “The digit must be less than 7.”", "Try digits on a chart.", "Writing 7. Response: “Is it true if they are equal?”", tools=[PV(127345, COLS6)]),
         N("In this problem we order heights.", "Thousands first: 8, 8, 6, 5. Then A and C by hundreds: 8 &gt; 6.", ["Thousands: A and C have 8.", "Hundreds: A 8, C 6.", "A, C, B, D."],

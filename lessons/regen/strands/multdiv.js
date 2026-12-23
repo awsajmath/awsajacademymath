@@ -182,7 +182,7 @@
     for (i = 0; i <= n; i++) body += '<line x1="' + (x0 + i * cw) + '" y1="' + (4 + hh) + '" x2="' + (x0 + i * cw) + '" y2="' + yb + '" stroke="#ccc" stroke-width="1.2"/>';
     return svgWrap(xr + 6, yb + 6, body, 'column multiplication');
   }
-  // short division (bus stop): divisor, bracket, dividend digits; empty cells for the answer above
+  // short division: divisor, bracket, dividend digits; empty cells for the answer above
   // key: the answer digits in red in the top row, over their places (no leading zeros)
   function busPic(dividend, divisor, key) {
     var d = String(dividend), s = String(divisor), cell = 52, fs = 32, n = d.length, dw = s.length * 26 + 30;

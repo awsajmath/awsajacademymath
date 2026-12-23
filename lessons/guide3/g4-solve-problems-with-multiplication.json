@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "101 is 1 more than 100, so we add 1 lot.",
+   "say": "101 is 1 more than 100, so we add 1 group.",
    "ask": "What is 43 × 101?",
    "look_for": {
     "right": "4,343",

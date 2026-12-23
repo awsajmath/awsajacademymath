@@ -160,7 +160,7 @@ L = dict(
              notes="Watch the word: 9 BAGS, not 9 candies. ASK: 'How many bags are left?' (7). Then 7 × 12 = 84. Or 16 × 12 = 192, 9 × 12 = 108, 192 − 108 = 84."),
     ],
     youdo=[
-        dict(stars=1, prompt="There are 8 pencils in a pack. Ms Laith buys 5 packs. Ms Laith gives out 26 pencils. How many are left?",
+        dict(stars=1, prompt="There are 8 pencils in a pack. Mr. Laith buys 5 packs. Mr. Laith gives out 26 pencils. How many are left?",
              work=STEPS(f"5 × 8 = {BOX}", f"{BOX} − 26 =") + ANS("pencils"), multistep=True, a="5 × 8 = 40; 40 − 26 = 14 pencils"),
         dict(stars=1, prompt="A cinema has 9 rows of 12 seats. 85 people come. How many seats are empty?",
              work=STEPS(f"9 × 12 = {BOX}", f"{BOX} − 85 =") + ANS("seats"), multistep=True, a="9 × 12 = 108; 108 − 85 = 23 seats"),
@@ -285,7 +285,7 @@ for p, g in zip(L["youdo"], [
         point="★ × then −. Step 1 is started.",
         tell="“Step 1 is started for you. Look out for “left”: that means subtract.”",
         ell="Pre-teach “pack” and “gives out”. Frame: “First I can work out the pencils. Then I subtract 26.”",
-        tier2="Draw 5 packs of 8 if needed.", watch="40 + 26. Say: “Ms Laith gives them out. More or fewer now?”"),
+        tier2="Draw 5 packs of 8 if needed.", watch="40 + 26. Say: “Mr. Laith gives them out. More or fewer now?”"),
     _gd(intro="In this problem we find how many seats are empty.",
         steps=["Step 1: all seats: 9 × 12 = 108.", "Step 2: empty seats: 108 − 85 = 23.", "Check the question: empty seats. 23."],
         tools=[{"k": "array", "rows": 9, "cols": 12, "showTotal": True}, {"k": "barmodel", "mode": "partwhole", "whole": 108, "parts": [85, "?"], "unit": "seats", "answer": 23, "label": "Step 2: empty seats"}],
@@ -518,7 +518,7 @@ _sb(L, {
         [{"k": "barbuilder", "story": "There are 12 candies in a bag. Friends have 16 bags. They eat 9 bags. How many candies are left?", "target": {"mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 16, "parts": [9, "?"], "unit": "bags", "answer": 7, "label": "Step 1: bags left"}],
     ],
     "youdo": [
-        [{"k": "barbuilder", "story": "There are 8 pencils in a pack. Ms Laith buys 5 packs. Ms Laith gives out 26 pencils. How many are left?", "target": {"mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs"}, {"k": "equalgroups", "groups": 5, "each": 8, "total": "?"}],
+        [{"k": "barbuilder", "story": "There are 8 pencils in a pack. Mr. Laith buys 5 packs. Mr. Laith gives out 26 pencils. How many are left?", "target": {"mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 5, "each": 8, "total": "?", "unit": "pencils", "answer": 40, "label": "Step 1: 5 packs"}, {"k": "equalgroups", "groups": 5, "each": 8, "total": "?"}],
         [{"k": "barbuilder", "story": "A cinema has 9 rows of 12 seats. 85 people come. How many seats are empty?", "target": {"mode": "partwhole", "whole": 108, "parts": [85, "?"], "unit": "seats", "answer": 23, "label": "Step 2: empty seats", "k": "barmodel"}}, {"k": "barmodel", "mode": "partwhole", "whole": 108, "parts": [85, "?"], "unit": "seats", "answer": 23, "label": "Step 2: empty seats"}, {"k": "array", "rows": 9, "cols": 12, "showTotal": True}],
         [{"k": "barbuilder", "story": "Apples cost QR 2 each. Bananas cost QR 1 each. Saad buys 6 apples and 5 bananas. How much does Saad pay?", "target": {"mode": "equal", "groups": 6, "each": 2, "total": "?", "unit": "QR", "answer": 12, "label": "Step 1: apples", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 6, "each": 2, "total": "?", "unit": "QR", "answer": 12, "label": "Step 1: apples"}, {"k": "equalgroups", "groups": 6, "each": 2, "total": "?"}],
         [{"k": "barbuilder", "story": "Noor plays marbles with 8 friends. They have 3 bags of 123 marbles. They share them equally. How many does each person get?", "target": {"mode": "equal", "groups": 3, "each": 123, "total": "?", "unit": "marbles", "answer": 369, "label": "Step 1: 3 bags", "k": "barmodel"}}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 123, "total": "?", "unit": "marbles", "answer": 369, "label": "Step 1: 3 bags"}],

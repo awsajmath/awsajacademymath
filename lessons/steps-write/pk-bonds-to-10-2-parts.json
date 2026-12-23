@@ -300,7 +300,7 @@
   "goal": "We find: 2 parts for 10 cars.",
   "steps": [
    "There are 10 cars in 2 parking lots.",
-   "Count each lot. How many?",
+   "Count each group. How many?",
    "So 9 and 1 make 10."
   ],
   "why": "The cars are in 2 parts. All together there are 10.",

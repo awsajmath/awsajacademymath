@@ -267,7 +267,7 @@ L = dict(
              a="4/32, 100/800, 5/40"),
         dict(stars=3, prompt="Eman is wrong. Explain why.",
              svg=tiny([["", (16, 20), "and", (20, 25), "are not equivalent"], "because 16 does not go into 20."]),
-             work=lines(2), a="Both are equivalent to 4/5: 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5. So they are equivalent."),
+             work=lines(2), a="Both are equivalent to 4/5: 16/20 = 4/5 (÷ 4 top and bottom) and 20/25 = 4/5 (÷ 5 top and bottom). So they are equivalent."),
         dict(stars=3, prompt="Circle the fractions equivalent to 9/12.", svg=cards([(18, 24), (12, 15), (81, 108), (3, 4), (36, 60)]),
              a="18/24, 81/108, 3/4"),
     ],
@@ -296,7 +296,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Line up rows on the fraction wall: 3/4 = 6/8.</li><li>Name the relationship: “both × the same number.”</li><li>A × pair where both arrows match: 3/5 = 12/20.</li><li>A non-example where they do not: 2/3 and 8/15.</li></ol>
 <h4>Watch for</h4><ul><li><b>Checks only the top:</b> “Check BOTH arrows. Do they match?”</li><li><b>Adds: “3/4 = 4/5, both + 1”:</b> “What do you × 3 by to get 4? We use × or ÷, never +.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A finds the top arrow, partner B finds the bottom arrow. Together: “Same number? Equivalent!”</p>
-<h4>Watch for</h4><ul><li><b>Only knows the × direction:</b> “What common factor divides both?” 8/12 ÷ 4 = 2/3.</li><li><b>“Common factor” unclear:</b> list the factors of both numbers, ring the shared ones, chorus.</li></ul>
+<h4>Watch for</h4><ul><li><b>Only knows the × direction:</b> “What common factor divides both?” 8/12 = 2/3 (÷ 4 top and bottom).</li><li><b>“Common factor” unclear:</b> list the factors of both numbers, ring the shared ones, chorus.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Are both × by the SAME number, yes or no?” Then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a fraction wall and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the wall, judge with matched × / ÷ arrows. Leave the ★★★ problems until recognizing is secure.</p>""",
@@ -544,7 +544,7 @@ _sup(L["youdo"][6], [FB(16, 20), FB(20, 25), FB(4, 5)],
      "“Two fractions equal to the same fraction are equal to each other.”")
 _sup(L["youdo"][7], [FB(9, 12), FB(3, 4), {"k": "multchart", "col": 3}],
      ["1. Make 9/12 and 3/4 with fraction strips: the same length.", "2. Test each card with × or ÷ on top and bottom."],
-     ["1. 3/4 × 6 = 18/24; 3/4 × 27 = 81/108.", "2. 12/15 is + 3 (not equivalent); 36/60 is 3/5 (not)."],
+     ["1. 3/4 = 18/24 (× 6 top and bottom); 3/4 = 81/108 (× 27 top and bottom).", "2. 12/15 is + 3 (not equivalent); 36/60 is 3/5 (not)."],
      "“We find the number for the top and check the bottom uses the same number.”")
 ARROW(L["exit"][0], (3, 4), (12, 16), 4, "×", True)
 _sup(L["exit"][1], [FB(5, 7), FB(10, 14), {"k": "multchart", "col": 7}],

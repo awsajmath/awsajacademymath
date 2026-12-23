@@ -113,7 +113,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A calculation with more than one operation is not always done left to right: brackets first, then × and ÷, then + and −. “Which operation has greater priority? Do that part first.”</p>
 <div class="dnm"><b>Do not miss:</b> operations have a priority order, and brackets change what you do first. × and ÷ share a level; + and − share a level: on one level, work left to right.</div>
 <h4>Key model</h4><p>WRM's priority pyramid (brackets, powers, × ÷, + −) with counter arrays. Orange step badges under the signs show the order: 1 first.</p>
-<h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
+<h4>Avoid</h4><p>Teaching “PEMDAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read an array as a multiplication: 2 × 4 = 8.</li><li>Build 5 × 4, then add 4: 24.</li><li>Same level, left to right: 8 − 3 + 2 = 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the instructional assistant pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
@@ -181,7 +181,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="+ and − share a level: left to right.", say="“Same level: left to right.”",
         ell="Gesture: finger sweeps left to right. Frame: “+ and − are on the same level, so I go left to right.”",
         tier2="Point to the + − level on the pyramid: both signs are on one step.",
-        watch="10 − 7 = 3 (doing + first, from BODMAS).", stuck="Use a number line: start at 10, back 3, on 4."),
+        watch="10 − 7 = 3 (doing + first, from PEMDAS).", stuck="Use a number line: start at 10, back 3, on 4."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="★ × before +.",
@@ -317,7 +317,7 @@ upgrade(L, {
         dict(intro="In this problem we draw brackets to make it true.", point="★★ Brackets change the order: (35 − 27) ÷ 2 = 8 ÷ 2 = 4; (3 + 2) × 4 = 20.",
              steps="1. Work it out with no brackets. 2. Try brackets around two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",
              tell="“Try, then check. Brackets go around the part you want first.”", ell="Frame: “I put brackets round ___ so it is ___.”",
-             tier2="Forced choice: “Brackets around 35 − 27, or round 27 ÷ 2?” Then check.",
+             tier2="Forced choice: “Brackets around 35 − 27, or around 27 ÷ 2?” Then check.",
              watch="Brackets around 27 ÷ 2 (not a whole number). Response: “Work it out. Is it 4?”"),
         dict(intro="In this problem Amna gives stickers to friends.", tools=[ARR(3, 7)]),
         dict(intro="In this problem Dana spends riyals on books.",

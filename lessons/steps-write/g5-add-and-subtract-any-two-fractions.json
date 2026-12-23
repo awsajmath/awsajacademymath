@@ -263,7 +263,7 @@
    "20 is in the 4 and 5 times tables. Split each fourth into 5 and each fifth into 4.",
    "1/5 = 4/20 and 3/4 = 15/20. Now both are twentieths.",
    "Add the numerators. The denominator stays 20.",
-   "So 4/20 + 15/20 = 19/20. Noor drinks 19/20 l in all."
+   "So 4/20 + 15/20 = 19/20. Noor drinks 19/20 L in all."
   ],
   "why": "We can only add parts of the same size. We change to one size first.",
   "say": [
@@ -271,7 +271,7 @@
    "20 is in both times tables.",
    "Then add the numerators."
   ],
-  "answer": "1/5 = 4/20; 3/4 = 15/20; 4/20 + 15/20 = 19/20 (Noor drinks 19/20 l in all)"
+  "answer": "1/5 = 4/20; 3/4 = 15/20; 4/20 + 15/20 = 19/20 (Noor drinks 19/20 L in all)"
  },
  "pre-2": {
   "goal": "We find: 5/8 + 1/4.",
