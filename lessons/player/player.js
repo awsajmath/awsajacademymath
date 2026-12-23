@@ -586,7 +586,7 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = countText();
     const a = slides[cur].querySelector('.answer');
-    if (a) a.hidden = true;
+    if (a) { a.hidden = true; const n = a.textContent.length; a.classList.toggle('long', n > 44 && n <= 130); a.classList.toggle('xlong', n > 130); }
     try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
     syncAns();
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
