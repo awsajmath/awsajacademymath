@@ -236,6 +236,17 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .goal.not{background:#3A2F14;color:#FFC870}
 :host([data-look=dark]) .nf .mlist div{border:2px solid #5A5048}
 :host([data-look=dark]) .nf .seat{color:#8FB8F0;background:#242A35}
+:host([data-look=dark]) .nf .shs{background:#18301E}
+:host([data-look=dark]) .nf .shh b{color:#86D9A0}
+:host([data-look=dark]) .nf .shl{color:#F6EEDC}
+:host([data-look=dark]) .nf .shh .seg{background:#36302B}
+:host([data-look=dark]) .nf .shp{border:2px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .sh.pk .shp{box-shadow:4px 4px 0 -1px #fff,4px 4px 0 0 #000,8px 8px 0 -1px #fff,8px 8px 0 0 #000}
+:host([data-look=dark]) .nf .shp iframe{background:#36302B}
+:host([data-look=dark]) .nf .sh>small{color:#F6EEDC}
+:host([data-look=dark]) .nf .sh>.b{background:#36302B}
+:host([data-look=dark]) .nf .rdside{border-left:3px solid #A39887;background:#18301E}
+:host([data-look=dark]) .nf .shover{background:#18301E}
 :host([data-look=dark]) .nf .tstrip button:is(.left,:host([data-look=dark]) .meta):hover{border-color:#8FB8F0}
 :host([data-look=dark]) .nf .adj{background:#36302B;color:#F6EEDC;border:3px solid #8FB8F0}
 :host([data-look=dark]) .nf .adj .al{color:#D2C7B4}

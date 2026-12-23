@@ -30,3 +30,10 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
   open `<html>` has the class `nf-over`, which raises them above the panel and its pens; a running round pauses.
 - In More, a lesson button (Guide, Tools, Highlight...) brings the lesson to the front first (`ANYWHERE` lists the ones that stay).
 - A new top-bar panel must be added to that CSS rule and to `TOPS`. Test: `nf_topbar_test.js`.
+
+## Print for this drill (Tim, 23 Dec: choice B)
+- Run a drill shows the sheets at the right at every step (`shHTML`, `shList`, `shDoc` in numfluency.js): the drill's answer sheet,
+  its own page when the facts have one, Mixed, By section, Single skill. Paused in a round: "Sheets" on the settings bar.
+- Packet 1, 2, 3, 4, 5 or 10 days (`SET.pdays`): a page a day (5 = Monday to Friday), keys at the end; Single skill goes day by day.
+- `opt.fresh` (nfprint.js twinRows): later sets no longer print a fact twice side by side. The sheet code carries it, so codes
+  printed before still rebuild the same sheet. Test: `nf_drillsheets_test.js`.

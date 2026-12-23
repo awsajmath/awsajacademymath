@@ -36,6 +36,13 @@ for (const g of GRADES) {
     }
   }
 }
+// 23 Dec: a packet of 5 days (opt.fresh) never prints a fact twice side by side after day 1, when the facts allow it
+let side = 0;
+for (const g of GRADES) for (const lv of JSON.parse(fs.readFileSync(path.join(DIR, g + '.json'), 'utf8')).levels) {
+  if (new Set(lv.facts.map(keyOf)).size < 12) continue;
+  const doc = NP.doc('across', [{ name: 'Level ' + lv.l, level: lv.l, grade: g, facts: lv.facts }], { code: 4242 + lv.l, sets: 5, fresh: true, small: /K/.test(g) });
+  if (doc) doc.items.slice(1).forEach((it, d) => it.list.forEach((f, i) => { if (i && keyOf(f) === keyOf(it.list[i - 1])) { side++; bad.push([g, 'packet day ' + (d + 2), 'Level ' + lv.l, f.t + ' twice side by side']); } }));
+}
 // 22 Dec audit: things the printed page must keep true (read from the HTML, not from the plan)
 let auditBad = 0;
 const FAILA = m => { auditBad++; console.log('  FAIL ' + m); };
@@ -74,5 +81,5 @@ else {
 }
 console.log(`${docs} documents, ${sheets} sheets; most repeats of one fact by type: ${JSON.stringify(worst)}`);
 (VERB ? bad : bad.slice(0, 25)).forEach(b => console.log('  REPEAT ' + b.join(' · ')));
-console.log(`${bad.length} sheets print a fact more than twice; ${fitBad} grade-fit failures; ${auditBad} audit failures.`);
+console.log(`${bad.length} faults (a fact more than twice, or twice side by side); ${fitBad} grade-fit failures; ${auditBad} audit failures.`);
 process.exit(bad.length || fitBad || auditBad ? 1 : 0);

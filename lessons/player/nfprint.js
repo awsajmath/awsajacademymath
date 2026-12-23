@@ -9,7 +9,7 @@
    API: window.AwsajNFPrint = { TYPES, plan(type, picks, opt), doc(type, picks, opt), open(type, picks, opt) }
      picks: [{ name, level, facts: [{t, a, f, x, d, p}] }] (each pick's whole pool)
      opt: { count: 'fit'|20|30|40, timer: 0|30|60|120|180|300 (seconds), key: bool, keys: 'each'|'end'|'none', sets: 1-10, code: number, fonts: url,
-       week: bool (5 sets named Monday to Friday), beat: bool, secret: bool, fold: bool (homework half page), qrUrl: code => url } */
+       week: bool (5 sets named Monday to Friday), days: bool (a packet: the sets are named Day 1, Day 2 ...), beat: bool, secret: bool, fold: bool (homework half page), qrUrl: code => url } */
 (function () {
   'use strict';
   if (window.AwsajNFPrint) return;
@@ -146,9 +146,33 @@
     }
     return rows;
   }
+  // the same facts, none beside its own copy (fresh sheets only, so older codes rebuild the same page)
+  function apart(list) {
+    const L = list.slice(), eq = (a, b) => a && b && keyOf(a) === keyOf(b);
+    for (let i = 1; i < L.length; i++) if (eq(L[i], L[i - 1])) for (let j = 0; j < L.length; j++) {
+      if (Math.abs(j - i) < 2 || eq(L[j], L[i - 1]) || eq(L[j], L[i + 1]) || eq(L[i], L[j - 1]) || eq(L[i], L[j + 1])) continue;
+      [L[i], L[j]] = [L[j], L[i]]; break;
+    }
+    return L;
+  }
   // twin set 2: the same shape as set 1 (same skill and width at each place), new facts
-  function twinRows(shape, pools, cols, r, avoid) {
+  // fresh (23 Dec, sheets of a packet): when the facts run out, the one least used on this sheet, then on the days before,
+  // so no fact is printed twice side by side. The sheet code says it, so sheets printed before are still rebuilt as they were.
+  function twinRows(shape, pools, cols, r, avoid, fresh) {
     const P = pools.map(f => shuffle(f, r)), seen = new Set(avoid);
+    if (fresh) {
+      const was = new Map(); avoid.forEach(k => was.set(k, (was.get(k) || 0) + 1)); let last = null;
+      return shape.map(row => row.map(({ k, s, m }) => {
+        const pool = P[k] || P[0]; let best = null, low = Infinity;
+        for (const f of pool) {
+          const key = keyOf(f), sp = spanOf(f, cols), on = uses(key); if (on >= REP) continue;
+          const c = (sp > s || rowMin(f) > (m || 99) ? 1e6 : 0) + on * 1e4 + (last && last.a === f.a ? 5e3 : 0) + (was.get(key) || 0) * 10 + (sp === s ? 0 : 1);
+          if (c < low) { low = c; best = f; }
+        }
+        if (!best) return null;
+        use(keyOf(best)); last = best; return { f: Object.assign({ k }, best), s };
+      }).filter(Boolean)).filter(row => row.length);
+    }
     return shape.map(row => row.map(({ k, s, m }) => {
       const pool = P[k] || P[0], fits = f => spanOf(f, cols) <= s && rowMin(f) <= (m || 99);
       const free = f => uses(keyOf(f)) < REP;   // no fact more than twice on the sheet
@@ -411,7 +435,7 @@ ${many ? '' : tags}</div>
     const tags = sk.slice(0, mt).concat(sk.length > mt ? ['and ' + (sk.length - mt) + ' more'] : []);
     const lt = levelTag(picks); if (lt) tags.push(lt);
     if (pl.short) tags.push('Short sheet');
-    if (opt.sets > 1) tags.push(opt.week && opt.sets === 5 ? DAYS[setNo - 1] : 'Set ' + setNo + ' of ' + opt.sets);   // a week pack names the days
+    if (opt.sets > 1) tags.push(opt.week && opt.sets === 5 ? DAYS[setNo - 1] : (opt.days ? 'Day ' : 'Set ') + setNo + ' of ' + opt.sets);   // a week pack names the days
     const time = opt.timer ? TIMES[opt.timer] : '';
     const space = BODY - xH(type, opt);
     const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : opt.beat ? BEAT : '';
@@ -429,11 +453,11 @@ ${many ? '' : tags}</div>
       const mixed = !one;
       let rowsA;
       if (pl.big) {   // PK4 and K: big boxes, up to 12, rows share the page
-        let list = draw(pools, pl.n, r, avoid); if (mixed) list = shuffle(list, r); used.push(...list);
+        let list = draw(pools, pl.n, r, avoid); if (mixed) list = shuffle(list, r); if (opt.fresh) list = apart(list); used.push(...list);
         const rows = Math.max(1, Math.ceil(list.length / pl.cols)), rh = rowsH(space, rows, 34);
         o = { title: one ? (/^Level \d+$/.test(names[0]) ? 'Fluency facts' : names[0]) : 'Mixed review', instr: 'Solve. Write one number in each box.' + go, foot: one ? names[0] : 'Mixed review' };
         mk = key => grid(pl.cols, list.map((f, i) => cell(i + 1, inner(f, key))), rh.h, 'big', rh.flex);
-      } else if (opt.shape) rowsA = twinRows(opt.shape, pools, pl.cols, r, avoid);
+      } else if (opt.shape) rowsA = twinRows(opt.shape, pools, pl.cols, r, avoid, opt.fresh);
       else {
         let list = draw(pools, opt.count === 'fit' || !opt.count ? pl.cap + 12 : pl.n, r, avoid);
         if (mixed) list = shuffle(list, r);
@@ -517,9 +541,11 @@ ${many ? '' : tags}</div>
       const parts = picks.map((p, i) => doc('across', [p], Object.assign({}, opt, { keys: atEnd ? 'each' : opt.keys, code: (opt.code || 1000) + i, codeStr: opt.codeEach ? opt.codeEach[i] : null }))).filter(Boolean);
       if (!parts.length) return null;
       let pg = 0;
-      const pages = parts.map(d => d.html.match(/<\/div>(<section[\s\S]*)<\/body>/)[1]).join('').replace(/<div class="pg">\d+<\/div>/g, m => { return m; });
       // number the student sheets 1, 2, 3 and give each key the number of its sheet
-      const secs = pages.split('<section class="sheet').slice(1).map(sec => { const key = /^ key/.test(sec); if (!key) pg++; return { key, h: '<section class="sheet' + sec.replace(/<div class="pg">\d+<\/div>/, '<div class="pg">' + pg + '</div>') }; });
+      // a packet for days: every skill of day 1, then every skill of day 2 (a page tells its day by its place in its own part)
+      const byDay = parts.flatMap(d => { const L = d.html.match(/<\/div>(<section[\s\S]*)<\/body>/)[1].split('<section class="sheet').slice(1); let q = 0; return L.map(h => ({ h, day: /^ key/.test(h) ? q : ++q })); });
+      if (opt.days) byDay.sort((a, b) => a.day - b.day);
+      const secs = byDay.map(x => x.h).map(sec => { const key = /^ key/.test(sec); if (!key) pg++; return { key, h: '<section class="sheet' + sec.replace(/<div class="pg">\d+<\/div>/, '<div class="pg">' + pg + '</div>') }; });
       const out = atEnd ? secs.filter(x => !x.key).concat(secs.filter(x => x.key)).map(x => x.h).join('') : secs.map(x => x.h).join('');
       const n = parts.reduce((t, d) => t + d.n, 0), np = parts.reduce((t, d) => t + d.pages, 0);
       return { n, items: parts.flatMap(d => d.items), pages: np, html: parts[0].html.replace(/<div class="tools">[\s\S]*<\/body>/, `<div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; ${np} A4 pages: a page for each skill${opt.key ? (atEnd ? ', then all the answer keys' : ', each followed by its answer key') : ''}.</div>${out}</body>`) };
