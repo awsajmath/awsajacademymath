@@ -311,6 +311,11 @@
           const w = fr.contentWindow, d = fr.contentDocument;
           for (let i = 0; i < 100 && !w.__report && d.readyState !== 'complete'; i++) await new Promise(r => setTimeout(r, 100));
           await new Promise(r => setTimeout(r, 150));
+          // a page the browser lays out taller than its paper is made smaller to fit (as in sheetkey.js), or its last problem would be cut
+          if (d.fonts) await d.fonts.ready;
+          d.querySelectorAll('.pbody').forEach(pb => { const bl = [...pb.querySelectorAll('.blk')], hs = bl.map(b => Math.min(parseFloat(b.style.height) || 0, pb.clientHeight));
+            const over = () => pb.scrollHeight > pb.clientHeight + 2 || [...pb.querySelectorAll('.row')].some(r => { const e = r.getBoundingClientRect().bottom + 3; return [...r.children].some(c => c.getBoundingClientRect().bottom > e); });
+            if (pb.scrollHeight > pb.clientHeight + 2) for (let z = .97; z > .6 && over(); z -= .03) bl.forEach((b, i) => { b.style.zoom = z; if (hs[i]) b.style.height = hs[i] / z + 'px'; }); });
           const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i).map(x => x.cloneNode(true));
           // the sheet's style: inline, or the shared file it links (lessons/styles/, publish.py share_styles, Tim 14 Dec)
           const css = (await Promise.all([...d.querySelectorAll('style, link[data-shared-style]')].map(x => x.tagName === 'STYLE' ? x.textContent
