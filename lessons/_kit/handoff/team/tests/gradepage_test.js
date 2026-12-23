@@ -1,5 +1,6 @@
-// The grade page, wave 2 (Tim, 20 Dec: mockups 33 right and 30 A): poster in the open domain's colour with the countdown and the
-// pacing, the year strip, two tabs (Teach, Plan the year), Downloads menu; the old tabs are still reachable under Plan the year.
+// The grade page as one chart with three rows (Tim, 23 Dec: "B: One chart, three rows"; home/pacing.js): 1 Domain, 2 Unit, 3 Lessons.
+// Five tabs: Teach, Quarters, Units, Standards, Assessments. A domain opens its units, a unit opens its lessons and assessments in
+// place, a standard opens every lesson for it, and every lesson is one line.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/gradepage_test.js PORT
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -18,41 +19,50 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.goto(BASE + 'index.html'); await p.waitForSelector('#maTop', { timeout: 20000 });
   for (const g of ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']) {
     await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(150);
-    await p.click(`#maTiles [data-tile=${g}]`); await p.waitForSelector('#maUnits [data-unit]'); await p.waitForTimeout(1200);
+    await p.click(`#maTiles [data-tile=${g}]`); await p.waitForSelector('#maUnits [data-unit]'); await p.waitForSelector('#maLessonList [data-lesson-row]'); await p.waitForTimeout(700);
     const R = await p.evaluate(() => {
-      const U = document.querySelector('#maUnits'), P = U.querySelector('.gp-poster'), strip = [...U.querySelectorAll('.gp-year [data-unit]')];
-      const sel = strip.find(e => e.getAttribute('aria-pressed') === 'true');
-      return { tab: U.dataset.tab, poster: !!P, col: P && getComputedStyle(P.querySelector('.gp-hl')).backgroundColor, selCol: sel && getComputedStyle(sel).backgroundColor,
-        days: (U.querySelector('[data-gp-days]') || {}).textContent, paces: U.querySelectorAll('.gp-poster [data-pace-btn]').length, n: strip.length,
-        here: !!U.querySelector('.gp-year [data-this-week]'), selWeeks: sel && sel.querySelector('small').textContent.split(' \u00b7 ')[0], meta: (U.querySelector('[data-block-summary]') || {}).textContent || '',
-        dls: U.querySelectorAll('[data-gp-dl]').length, list: !!U.querySelector('#maLessonList [data-lesson-row]'), unitsPanel: U.querySelectorAll('.gp-units [data-gp-unit]').length,
-        overlap: strip.some((e, i) => i && e.getBoundingClientRect().left < strip[i - 1].getBoundingClientRect().right - 1) };
+      const U = document.querySelector('#maUnits'), P = U.querySelector('.pc-poster'), cells = [...U.querySelectorAll('.pc-rw.do [data-unit]')], sel = cells.find(e => e.getAttribute('aria-pressed') === 'true');
+      const bg = e => getComputedStyle(e).backgroundColor;
+      return { tab: U.dataset.tab, poster: !!P, rows: [...U.querySelectorAll('.pc-one > .pc-rw > .pc-rl')].map(e => e.textContent), selCol: sel && bg(sel.querySelector('.k')), days: (U.querySelector('[data-gp-days]') || {}).textContent,
+        paces: U.querySelectorAll('.pc-poster [data-pace-btn]').length, n: cells.length, now: cells.filter(e => /This week/.test(e.textContent)).length, dates: cells.every(e => /\b(Aug|Sep|Oct|Nov|Dec|Jan|Feb|Mar|Apr|May|Jun)\b/.test(e.textContent) && /W\d\d/.test(e.textContent)),
+        dls: U.querySelectorAll('[data-gp-dl]').length, tabs: [...U.querySelectorAll('[data-grade-tab]')].map(e => e.textContent).join(), over: document.documentElement.scrollWidth - innerWidth };
     });
-    ok(R.tab === 'teach' && R.poster, `${g}: opens on Teach with the poster`);
-    ok(R.col && R.col === R.selCol, `${g}: the poster has the open domain's colour (${R.col} / ${R.selCol})`);
+    ok(R.tab === 'teach' && R.poster && R.rows.join() === '1Domain,2Unit,3Lessons', `${g}: opens on Teach, one chart: 1 Domain, 2 Unit, 3 Lessons (${R.rows})`);
+    ok(R.selCol && R.selCol !== 'rgba(0, 0, 0, 0)', `${g}: the open domain is in its colour (${R.selCol})`);
     ok(/^(\d+|\u2713)$/.test(R.days || ''), `${g}: the countdown shows a number (${R.days})`);
     ok(R.paces === 3, `${g}: pacing Standard / Priority / Essential in the header`);
-    ok(R.n > 1 && R.here && !R.overlap, `${g}: year strip with ${R.n} blocks, "This week", no overlap`);
-    ok(R.meta.startsWith(R.selWeeks), `${g}: the strip and the poster give the same weeks (${R.selWeeks} / ${R.meta})`);
+    ok(R.n > 1 && R.now >= 1 && R.dates, `${g}: ${R.n} domains, each with its dates and weeks, "This week" on one`);
     ok(R.dls >= (g === 'PK' ? 2 : 4), `${g}: Downloads menu (${R.dls} links)`);
-    ok(R.list, `${g}: Teach lists the lessons`);
-    // another domain from the strip: the poster follows; "Back to this week's domain" comes back
-    const other = await p.evaluate(() => [...document.querySelectorAll('.gp-year [data-unit]')].find(e => e.getAttribute('aria-pressed') !== 'true').dataset.unit);
-    await p.click(`.gp-year [data-unit="${other}"]`); await p.waitForTimeout(300);
-    ok(await p.evaluate(u => document.querySelector(`.gp-year [data-unit="${u}"]`).getAttribute('aria-pressed') === 'true' && document.querySelector('.gp-poster').dataset.gpPoster === u, other), `${g}: a strip block opens its domain in the poster`);
-    if (await p.$('[data-gp-thisdomain]')) { await p.click('[data-gp-thisdomain]'); await p.waitForTimeout(200); }
-    // Plan the year: the four old tabs open in place
-    await p.click('[data-grade-tab=plan]'); await p.waitForTimeout(300);
-    ok(await p.evaluate(() => document.querySelector('#maUnits').dataset.tab === 'plan' && document.querySelectorAll('[data-plan-part]').length === 4), `${g}: Plan the year has the four panels`);
-    for (const k of ['overview', 'units', 'ccss', 'assess']) {
-      await p.click(`[data-plan-part=${k}] .gp-pt`); await p.waitForTimeout(500);
-      ok(await p.evaluate(k => { const e = document.querySelector(`[data-plan-part=${k}] .gp-pbody`); return !!e && e.innerText.length > 100; }, k), `${g}: Plan the year > ${k} opens`);
-      // the Units panel numbers domains as the strip does (audit 20 Dec: NBT showed D3)
-      if (g === 'G3' && k === 'units') ok(await p.evaluate(() => /D1\s*NBT/.test(document.querySelector('[data-plan-part=units] .gp-pbody').innerText)), 'G3: Units panel: D1 is Base Ten');
-    }
-    // the Units panel numbers domains as the strip does (audit 20 Dec)
-    await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(200);
+    ok(R.tabs === 'Teach,Quarters,Units,Standards,Assessments', `${g}: the five tabs, no Overview (${R.tabs})`);
+    ok(R.over <= 1, `${g}: no sideways scroll (${R.over})`);
+    // another domain: its units follow; a unit opens its lessons
+    const other = await p.evaluate(() => [...document.querySelectorAll('.pc-rw.do [data-unit]')].find(e => e.getAttribute('aria-pressed') !== 'true').dataset.unit);
+    await p.click(`.pc-rw.do [data-unit="${other}"]`); await p.waitForTimeout(200);
+    ok(await p.evaluate(u => document.querySelector(`.pc-rw.do [data-unit="${u}"]`).getAttribute('aria-pressed') === 'true' && [...document.querySelectorAll('#maLessonList [data-lesson-row]')].every(r => r.dataset.block === u), other), `${g}: a domain shows its own units and lessons`);
+    await p.click('[data-gp-thisweek]'); await p.waitForTimeout(200);
+    ok(await p.evaluate(() => /This week/.test(document.querySelector('.pc-rw.do [aria-pressed=true]').textContent)), `${g}: Go to this week comes back`);
+    // Quarters: four quarters; a unit goes to its lessons
+    await p.click('[data-grade-tab=quarters]'); await p.waitForTimeout(150);
+    ok(await p.$$eval('[data-quarter]', L => L.length === 4 && L.every(e => e.querySelector('[data-plan-domain]'))), `${g}: Quarters: four quarters, each with its domains`);
+    // Units: every unit has its dates, and opens its lessons in place
+    await p.click('[data-grade-tab=units]'); await p.waitForTimeout(150);
+    const U1 = await p.$$eval('[data-units-row]', L => ({ n: L.length, d: L.every(e => /W\d\d/.test(e.textContent)) })); await p.click('[data-units-row]'); await p.waitForTimeout(150);
+    ok(U1.n > 2 && U1.d && await p.evaluate(() => document.querySelectorAll('.pc-uu.open [data-lesson-row]').length > 0), `${g}: Units: ${U1.n} units with their weeks; one opens its lessons in place`);
+    if (g === 'G3') ok(await p.evaluate(() => /^D1/.test(document.querySelector('[data-units-row]').textContent)), 'G3: Units starts at D1');
+    // Standards: a standard opens every lesson for it
+    await p.click('[data-grade-tab=std]'); await p.waitForSelector('[data-std-row]'); await p.waitForTimeout(250);
+    const S = await p.evaluate(() => { const c = [...document.querySelectorAll('[data-std-row]')], x = c.find(e => /[1-9]\d* lessons?/.test(e.textContent)); if (!x) return null; x.click(); return { code: x.dataset.stdRow, n: +/(\d+) lessons?/.exec(x.querySelector('small').textContent)[1] }; }); await p.waitForTimeout(250);
+    ok(S && await p.evaluate(s => document.querySelector('[data-std-open]').dataset.stdOpen === s.code && document.querySelectorAll('[data-std-lesson-row]').length === s.n, S), `${g}: Standards: ${S && S.code} opens its ${S && S.n} lessons`);
+    // Assessments: required first, then the unit's by pacing, then the weekly quizzes
+    await p.click('[data-grade-tab=assess]'); await p.waitForTimeout(250);
+    const As = await p.evaluate(() => ({ req: document.querySelectorAll('[data-as-exam]').length, pc: new Set([...document.querySelectorAll('[data-pace-col]')].map(e => e.dataset.paceCol)).size, wk: document.querySelectorAll('[data-as-week]').length }));
+    ok((As.req === 1 || g === 'PK') && As.pc === 3 && As.wk > 0, `${g}: Assessments: domain assessment, three pacings, weekly quizzes ${JSON.stringify(As)}`);
+    await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(100);
   }
+  // a standard's code on a lesson row opens every lesson for it, over the page
+  await p.click('#maLessonList [data-std-all]'); await p.waitForSelector('[data-std-dialog]');
+  ok(await p.evaluate(() => document.querySelectorAll('[data-std-dialog] [data-std-lesson-row]').length > 0), 'a standard code on a row opens its lessons'); await p.keyboard.press('Escape'); await p.waitForTimeout(150);
+  ok(!(await p.$('[data-std-dialog]')), 'Escape closes it');
   await p.click('[data-nav=home]').catch(() => { }); await p.waitForTimeout(150); await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('[data-gp-countdown]'); await p.waitForTimeout(1500);
   // G3: the countdown date is the domain assessment day the site gives everywhere (home/home.js yearAssessments)
   const C = await p.evaluate(() => new Promise(r => AwsajAssess.load('').then(as => { const cd = document.querySelector('[data-gp-countdown]').dataset.gpCountdown;

@@ -26,7 +26,7 @@
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || '';
   const siteRoot = new URL('../../', location.href);
 
-  let P, el, decks = null, warmPaper = null, exitPaper = null;
+  let P, el, decks = null;
   // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
   // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
@@ -111,8 +111,8 @@
         const url = p => { const src = p.url || (p.levels && (p.levels.core || p.levels.support || Object.values(p.levels)[0])); if (!src) return '';
           return p.url ? new URL(p.url, siteRoot).href : new URL('lessons/paper/?src=' + encodeURIComponent(src) + '&back=' + encodeURIComponent(back), siteRoot).href; };
         decks = parts.filter(p => p && p.key && p.key !== 'warmup' && p.key !== 'exit').map(p => ({ key: p.key, name: p.name, url: url(p), slides: p.slides, today: !!p.today }));
-        const w = parts.find(p => p && p.key === 'warmup'); warmPaper = w ? url(w) : null;
-        const x = parts.find(p => p && p.key === 'exit'); exitPaper = x ? url(x) : null;
+        const w = parts.find(p => p && p.key === 'warmup'); L.warmPaper = w ? url(w) : '';   // Print lists these two (nav.js); no icons on the bar (Tim, 23 Dec)
+        const x = parts.find(p => p && p.key === 'exit'); L.exitPaper = x ? url(x) : '';
         L.partsNav = [{ key: 'lesson', name: 'Lesson', url: back, current: true }].concat(decks.map(d => Object.assign({ current: false }, d)));
       });
   }
@@ -129,8 +129,6 @@
         (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
         dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
-        (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
-        (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
         '</div></div>';
     });
     h += '</div><div class="pb-pills">';

@@ -215,7 +215,7 @@
   // ---------- lesson rows: a Taught button before Sheet / Slides (the grade lesson lists and the Intervention strand pages)
   var slugOf = function (p) { return String(p || '').replace(/[#?].*$/, '').replace(/\/(index\.html)?$/, '').split('/').pop(); };
   function rows() {
-    [].forEach.call(document.querySelectorAll('.ll-ls > .ll-lb'), function (lb) {
+    [].forEach.call(document.querySelectorAll('.ll-ls > .ll-lb, .pc-row:not(.pc-lh) > .ll-lb'), function (lb) {
       if (lb.hasAttribute('data-awp-own')) return;      // the Progress page's own rows mark their own class
       var a = lb.querySelector('a[data-open-lesson],a[data-slides-lesson]'), b = lb.querySelector(':scope > .awp-t');
       var key = a ? slugOf(a.getAttribute('data-open-lesson') || a.getAttribute('data-slides-lesson')) : '';

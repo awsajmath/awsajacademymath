@@ -82,8 +82,8 @@ async function ctxWith(b, groups, setup) {
   ok(R7.strands.length === 8 && R7.strands.every(s => want[s[0]] && s[1] === 'Short path ' + want[s[0]][0] + ' · Full path ' + want[s[0]][1]), 'R07 strand cards "Short path N · Full path N": ' + R7.strands.map(s => s[1]).join(' | '));
   // the G3 card's count = the grade page's year strip total
   const g3 = R7.tiles.find(t => t[0] === 'G3')[3];
-  await p.click('[data-tile=G3]'); await p.waitForSelector('.gp-yb small', { timeout: 20000 }); await p.waitForTimeout(500);
-  const strip = await p.evaluate(() => [...document.querySelectorAll('.gp-yb small')].reduce((a, e) => a + (+(/(\d+) lessons?/.exec(e.textContent) || [0, 0])[1]), 0));
+  await p.click('[data-tile=G3]'); await p.waitForSelector('.pc-rw.do [data-unit] small', { timeout: 20000 }); await p.waitForTimeout(500);
+  const strip = await p.evaluate(() => [...document.querySelectorAll('.pc-rw.do [data-unit] small')].reduce((a, e) => a + (+(/(\d+) lessons?/.exec(e.textContent) || [0, 0])[1]), 0));
   ok(g3 === strip && g3 > 0, 'R07 the Grade 3 card count = the grade page year strip total: ' + g3 + ' vs ' + strip);
   // strand pages: Short / Full counts and the kicker from the rungs
   const sp = await b.newPage();

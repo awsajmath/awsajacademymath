@@ -14,12 +14,15 @@
   {"n": 12, "say": "The crayon starts at 3, not 0.", "ask": "What is 9 − 3?", "look_for": {"right": "No. The crayon starts at 3: 9 − 3 = 6 cm. The pencil is 7 cm.", "mistake": "Agrees with Dawood that the crayon is 9 cm."}},
   {"n": 13, "say": "Compare the numbers.", "ask": "Which is less, 9 or 12?", "look_for": {"right": "9 cm, 12 cm, 15 cm", "mistake": "Writes 12 cm first: copies the order on the slide."}},
   {"n": 14, "say": "2 m is much longer than 12 cm.", "ask": "Is 2 m longer than 12 cm?", "look_for": {"right": "2 m", "mistake": "Circles 12 cm because 12 is more than 2."}},
-  {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What is half of 22?", "look_for": {"right": "1: A, C, B · 2: B · 3: 18 cm, 25 cm, 31 cm · 4: B is 11 m · A (22 m), C (14 m), B (11 m)", "mistake": "4: puts B before C: forgets B is only 11 m."}},
-  {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "Which is the shortest, 18, 25 or 31 cm?", "look_for": {"right": "1: A, C, B · 2: B · 3: 18 cm, 25 cm, 31 cm · 4: B is 11 m · A (22 m), C (14 m), B (11 m)", "mistake": "3: writes 31 cm first: starts with the longest."}},
-  {"n": 17, "say": "Show me what you learned today on your own.", "ask": "Which line is the longest?", "look_for": {"right": "B, A, C", "mistake": "Starts with the shortest line."}},
-  {"n": 18, "say": "This time, start with the longest.", "ask": "Which bar is the longest?", "look_for": {"right": "C, A, B", "mistake": "Starts with the shortest bar."}},
-  {"n": 19, "say": "Think about the units.", "ask": "Is 1 m the same as 100 cm?", "look_for": {"right": "False. 1 m is 100 cm.", "mistake": "Says True because 15 is more than 1."}},
-  {"n": 20, "say": "More than one is right.", "ask": "Is 1 m longer than 10 cm?", "look_for": {"right": "12 cm and 1 m", "mistake": "Circles only 12 cm."}},
-  {"n": 21, "say": "Use the word cm.", "ask": "How many cm are in 1 m?", "look_for": {"right": "1 m is 100 cm. 9 cm is less than 100 cm.", "mistake": "Agrees with Nouf because 9 is more than 1."}},
-  {"n": 22, "say": "Start with the shortest.", "ask": "Which is the shortest, 6, 9 or 4 cm?", "look_for": {"right": "4 cm, 6 cm, 9 cm", "mistake": "Starts with 6 cm, the first one."}}
+  {"n": 15, "say": "Find the shortest first.", "ask": "Which line is the shortest?", "look_for": {"right": "A, C, B", "mistake": "Writes A, B, C by habit."}},
+  {"n": 16, "say": "Count the cubes.", "ask": "Which tower has the most cubes?", "look_for": {"right": "B", "mistake": "Circles C."}},
+  {"n": 17, "say": "Look at the tens first.", "ask": "Which length has the fewest tens?", "look_for": {"right": "18 cm, 25 cm, 31 cm", "mistake": "Writes 25 first."}},
+  {"n": 18, "say": "2 steps: find B, then order.", "ask": "What is half of 22?", "look_for": {"right": "B is 11 m · A (22 m), C (14 m), B (11 m)", "mistake": "Leaves B out."}},
+  {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "Which is the shortest, 18, 25 or 31 cm?", "look_for": {"right": "1: A, C, B · 2: B · 3: 18 cm, 25 cm, 31 cm · 4: B is 11 m · A (22 m), C (14 m), B (11 m)", "mistake": "3: writes 31 cm first: starts with the longest."}},
+  {"n": 20, "say": "Show me what you learned today on your own.", "ask": "Which line is the longest?", "look_for": {"right": "B, A, C", "mistake": "Starts with the shortest line."}},
+  {"n": 21, "say": "This time, start with the longest.", "ask": "Which bar is the longest?", "look_for": {"right": "C, A, B", "mistake": "Starts with the shortest bar."}},
+  {"n": 22, "say": "Think about the units.", "ask": "Is 1 m the same as 100 cm?", "look_for": {"right": "False. 1 m is 100 cm.", "mistake": "Says True because 15 is more than 1."}},
+  {"n": 23, "say": "More than one is right.", "ask": "Is 1 m longer than 10 cm?", "look_for": {"right": "12 cm and 1 m", "mistake": "Circles only 12 cm."}},
+  {"n": 24, "say": "Use the word cm.", "ask": "How many cm are in 1 m?", "look_for": {"right": "1 m is 100 cm. 9 cm is less than 100 cm.", "mistake": "Agrees with Nouf because 9 is more than 1."}},
+  {"n": 25, "say": "Start with the shortest.", "ask": "Which is the shortest, 6, 9 or 4 cm?", "look_for": {"right": "4 cm, 6 cm, 9 cm", "mistake": "Starts with 6 cm, the first one."}}
  ]}

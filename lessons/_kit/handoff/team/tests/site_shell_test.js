@@ -31,18 +31,18 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(!T.crumbs, 'no breadcrumb on Home');
   // grade page: underline, breadcrumb, lesson rows
   await p.click('[data-grade=G3]'); await p.waitForSelector('.ll-lb3'); await p.waitForTimeout(800);
-  const G = await p.evaluate(() => { const rows = [...document.querySelectorAll('.ll-ls .ll-lb3')];
+  const G = await p.evaluate(() => { const rows = [...document.querySelectorAll('#maLessonList .pc-row .ll-lb3')];
     const r0 = rows[0], labels = [...r0.querySelectorAll('.ll-gl')].map(e => e.textContent);
-    const ak = document.querySelector('.ll-lb3 .ll-akey');
+    const ak = document.querySelector('#maLessonList .ab3-blk .ab3-p:last-child');
     return { cur: !!document.querySelector('#maTop [data-grade=G3].ma-cur'), crumb: document.querySelector('.ma-crumbs').innerText.replace(/\n/g, ' > '),
       labels, rows: rows.length, teach: [...r0.querySelectorAll('.ll-g-teach .ll-b')].map(e => e.textContent.trim()), prac: [...r0.querySelectorAll('.ll-g-practice .ll-b')].map(e => e.textContent.trim()),
-      help: !!r0.querySelector('.ll-g-help [data-group-view]') && !!r0.querySelector('.ll-g-help [data-more-res]'), akey: ak ? getComputedStyle(ak).color : '' }; });
+      help: !!r0.querySelector('.ll-g-help [data-group-view]') && !!r0.querySelector('.ll-g-help [data-more-res]'), akey: ak ? getComputedStyle(ak).backgroundColor : '' }; });
   ok(G.cur, 'Grade 3 pill underlined');
   ok(/^Home > Grade 3 > .+/.test(G.crumb), 'breadcrumb: ' + G.crumb);
-  ok(G.rows > 10 && G.labels.join() === 'TEACH,PRACTICE,HELP', 'lesson rows in TEACH / PRACTICE / HELP ' + G.labels);
-  ok(G.teach.slice(0, 2).join() === 'PDF,Slides' && G.prac[0] === 'Print' && G.prac.includes('Answer key') && G.help, 'every button in its group ' + G.teach + ' | ' + G.prac);
-  ok(G.akey === 'rgb(91, 63, 168)', 'Answer key is purple ' + G.akey);
-  const tr = await p.evaluate(() => { const L = [...document.querySelectorAll('.ll-tr .ab3-blk')].map(b => Math.round(b.getBoundingClientRect().left - b.closest('.ll-tr').getBoundingClientRect().left)); return { n: L.length, xs: [...new Set(L)] }; });
+  ok(G.rows > 2 && /TEACH,PRACTICE,HELP/i.test(G.labels.join()), 'lesson rows in TEACH / PRACTICE / HELP ' + G.labels);
+  ok(G.teach.slice(0, 2).join() === 'PDF,Slides' && G.prac[0] === 'Print' && G.prac.some(t => /^Mastery/.test(t)) && !G.prac.includes('Answer key') && G.help, 'every button in its group ' + G.teach + ' | ' + G.prac);
+  ok(G.akey === 'rgb(91, 63, 168)', 'the Key part is purple ' + G.akey);
+  const tr = await p.evaluate(() => { const L = [...document.querySelectorAll('#maLessonList .pc-test .ab3-blk')].map(b => Math.round(b.getBoundingClientRect().right - b.closest('.pc-test').getBoundingClientRect().right)); return { n: L.length, xs: [...new Set(L)] }; });
   ok(tr.n > 3 && tr.xs.length === 1, 'lesson list assessment rows: the block sits at the same place in every row ' + JSON.stringify(tr));
   await p.click('.ma-crumbs [data-crumb=home]'); await p.waitForTimeout(400);
   ok(!(await p.$('.ma-crumbs')), 'breadcrumb Home goes home');
