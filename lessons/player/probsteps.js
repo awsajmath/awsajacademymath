@@ -3006,6 +3006,7 @@
   }
   // the problem's numbers as boxes: the ones the step uses lit, the answer box filled on the last step
   function drawChips(p, st) {
+    if (p.fig) return p.fig[st.final ? 1 : 0].replace('<svg', '<svg class="ps-svg ps-chips" role="img"');
     const n = p.list.length + 1, cw = Math.min(200, 940 / n), H = 150; let s = svgOpen(H, 'ps-chips', 'numbers');
     p.list.forEach((x, i) => { const cx = 500 - n * cw / 2 + cw * i + cw / 2, now = st.now.includes(i) || st.lit.some(y => near(y, x)), done = st.done.includes(i);
       s += `<rect x="${cx - cw / 2 + 8}" y="30" width="${cw - 16}" height="86" rx="14" fill="${now ? C.nowFill : '#fff'}" stroke="${now ? C.now : done ? C.done : C.given}" stroke-width="${now ? 6 : 3}"/>` + T(cx, 90, fmt(x), ` text-anchor="middle" font-size="${Math.min(44, cw / (String(x).length * 0.62 + 0.5))}"` + roleTxt(now ? 'now' : 'given')); });
@@ -3143,7 +3144,7 @@
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
     // Mastery Practice (mastery.js): each problem's slide carries its key
-    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) at[q] = { el: s, kind: 'slide' }; });
+    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) { at[q] = { el: s, kind: 'slide' }; const g = window.AwsajMastery && window.AwsajMastery.sign && window.AwsajMastery.sign(q); if (g) at[q].ans = g; } });
     // Homework (homework.js): one question per slide, with the paper's own steps
     secs.forEach(s => { const q = s.dataset.sec === 'Homework' && s.dataset.q; if (q && GP[q]) at[q] = { el: s, kind: 'slide', ans: GP[q].pans || '' }; });
     return at;
@@ -3771,11 +3772,14 @@
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD && !pvw) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = gp ? null : factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
+    // a Mastery Practice problem with its own picture (the percent bar, the hundred square): in place of number boxes or bare words;
+    // fg[2]: the last step is a column subtraction, so the column stays
+    { const fg = !src.example && window.AwsajMastery && window.AwsajMastery.fig && window.AwsajMastery.fig(it.q); if (fg && it.data && !(fg[2] && modelVis(it.data.model) === 'column')) { model = { kind: 'chips', list: [], ans: ansCore(src.answer), fig: fg }; it.data = { src, model, plan: plan(model, src.steps), it }; delete S.words[it.q]; } }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) askKnow(L, src.why.replace(/^Why\? /, '')); } catch (e) { }
-    try { src.goal = model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
+    try { src.goal = model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src); const L = src.steps[src.steps.length - 1], so = msSo(it, src, L) || soOf(it.data);
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
       else if (so && L) {
@@ -3785,7 +3789,7 @@
         // "Count back 1: 2. So 1 less than 3 is 2." / "46. So 40 + 6 = 46.": the bare answer before the So sentence goes (round 3)
         if (!bare && L.text) { const t0 = L.text; L.text = L.text.replace(/:\s*([\d,.]+(?:\s*[⁄\/]\s*\d+)?)\s*\.?\s*$/, (m, v) => has(v) ? '.' : m).replace(/(^|[.!?]\s+)([\d,.]+)\.\s*$/, (m, pre, v) => has(v) ? pre : m).trim();
           if (!L.text) L.text = ''; else if (L.text !== t0 && !/[.!?]$/.test(L.text)) L.text += '.'; }
-        L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
+        L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '').replace(/[\w%²³]$/, '$&.') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
     // L5: the written goal and Why win; the last step already holds its So line
     if (src.write) { if (src.write.goal) src.goal = src.write.goal; if (src.write.why) { src.why = 'Why? ' + src.write.why; const L = src.steps[src.steps.length - 1]; if (L) { askKnow(L, src.write.why); L.text = src.write.steps[src.write.steps.length - 1]; L.so = L.text; L.change = ''; } } }
@@ -4030,6 +4034,11 @@
     if (box && mathOnly(box)) return 'We find: ' + box.replace(/□/g, '?').replace(/[.]$/, '');
     if (imp) return 'We ' + lowF(imp).replace(/□/g, '?').replace(/[.]$/, '') + '.';
     return box ? 'We find the missing number' + ((box.match(/□/g) || []).length > 1 ? 's.' : '.') : '';
+  }
+  // a Mastery Practice word problem ends in one plain sentence that always reads right: "So the answer is 4 3/8 km."
+  function msSo(it, src, L) {
+    if (!/^mastery/.test(it.q) || src.example || !L || !/\?\s*$/.test(src.prompt || '') || /^Answer:|(^|[.!?]\s+)So\b/.test(L.text || '') || YESNO.test(qParts(src.prompt).q || '')) return '';
+    const a = ansCore(src.answer); return /\d/.test(a) ? `So the answer is ${a}.` : '';
   }
   function soOf(data) {
     const cs = chSplit(data.src); if (!cs) return soOf0(data);
@@ -4922,8 +4931,8 @@
     const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
-      const last = i === M - 1 && !(ask && i === k), tx = ask && i === k ? ask.text : s.text;
-      const so = last ? soLine(data, s.text) : '';
+      const last = i === M - 1 && !(ask && i === k); let tx = ask && i === k ? ask.text : s.text;
+      const so = last ? soLine(data, s.text) : ''; if (so && /[\w%]$/.test(tx || '')) tx += '.';      // "7 × 5% = 35%. So the percent walked is 35%."
       return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(tx, last)}${so ? ` <span class="ps-l ps-so">${stackFr(noteHTML(so, st.given, ansNums, true, true))}</span>` : ''}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${!(ask && i === k) && s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-decide button').forEach(b => { b.onclick = e => { e.stopPropagation(); (st.choice = st.choice || {})[k] = b.dataset.v; show(st, k); }; });
