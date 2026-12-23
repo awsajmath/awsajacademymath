@@ -11,7 +11,8 @@
    Every other sheet (Tim, 23 Dec: numbers and steps on every page): the same blue numbers and frame, and the 3 best tools open with
    the problem's own numbers. Steps: the Show me of the first of these tools that can show this problem, inside the tab; when no
    tool can, the steps of ownsteps.js. Numbers: home/mw4k_p1/<0 to 31>.json { id: { at: [[x, y]
-   of each printed number], f: [[x, y, w, h] of each frame] (thousandths of the page), n: names, p: [[type, numbers...]] } };
+   of each printed number], f: [[x, y, w, h] of each frame] (thousandths of the page), n: names, p: [[type, numbers...]], more: [the same for
+   page 2, page 3, ...; no at and f when they are those of page 1; 0 when there is nothing to open] } };
    types.js makes the tools from them. */
 (function (root) {
   'use strict';
@@ -190,11 +191,13 @@
   root.AwsajSheetSteps = async function (id, dataUrl, api) {
     const all = await fetch(dataUrl).then(r => r.ok ? r.json() : {}).catch(() => ({})), Y = root.AwsajMwTypes; let D = all[id], only = false;
     if ((!D || !KINDS[D.kind]) && Y) { const e = (await fetch(new URL('mw4k_p1/' + Y.shard(id) + '.json', dataUrl)).then(r => r.ok ? r.json() : {}).catch(() => ({})))[id];
-      D = e && { p: [e.p], names: e.n, c: e.at.map(a => a.map(v => v / 1000)), at: e.f.map(a => a.map(v => v / 1000)) }; only = true; }
+      const part = l => l.map(a => a.map(v => v / 1000)), P = e ? [e].concat(e.more || []) : [];
+      D = e && { p: P.map(g => g.p || []), names: P.map(g => g.n), c: P.map(g => g.p && part(g.at || e.at)), at: P.map(g => g.p && part(g.f || e.f)) }; only = true; }
+    else if (D) D = Object.assign({}, D, { names: D.p.map(() => D.names), at: D.p.map(() => D.at) });
     if (!D || !(only || KINDS[D.kind])) return false;
     const NAME = 'Steps', make = x => { if (!only) return KINDS[D.kind](x); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
       return { q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [] }; };
-    const A = () => root.AwsajAplus || {}, nm = i => (D.names || [])[i] || i + 1;
+    const A = () => root.AwsajAplus || {}, nm = (j, i = pg) => (D.names[i] || [])[j] || j + 1;
     let pg = -1, cur = -1, k = 0, M = null;
     const pane = document.createElement('div'); pane.id = 'mwSteps';
     const host = document.getElementById('guide'); if (!host) return false;
@@ -204,14 +207,14 @@
     const tabName = () => { const t = document.querySelector('.ap-tab[data-id=guide]'); if (t && t.querySelector('.tn').textContent !== NAME) { t.querySelector('.tn').textContent = NAME; t.title = 'Steps (each problem, one step at a time)'; } };
     // the blue numbers and the gold frame on the sheet
     const marks = () => document.querySelectorAll('.spage').forEach((sp, i) => {
-      if (!D.p[i] || sp.querySelector('.mw-n')) return;
+      if (!D.p[i] || !D.p[i].length || sp.querySelector('.mw-n')) return;
       const cv = sp.querySelector('canvas:not(.sink)'), W = () => [cv.offsetLeft, cv.offsetTop, cv.offsetWidth, cv.offsetHeight];
       const lay = document.createElement('div'); lay.className = 'mw-lay'; const w = W(); Object.assign(lay.style, { left: w[0] / sp.offsetWidth * 100 + '%', top: w[1] / sp.offsetHeight * 100 + '%', width: w[2] / sp.offsetWidth * 100 + '%', height: w[3] / sp.offsetHeight * 100 + '%' });
-      lay.innerHTML = '<span class="mw-fr" hidden></span>' + D.p[i].map((_, j) => `<button type="button" class="mw-n" data-i="${i}" data-j="${j}" style="left:${(D.c ? D.c[j][0] : D.at[j][0] + D.n[0] - (j > 8 ? D.n[2] || 0 : 0)) * 100}%;top:${(D.c ? D.c[j][1] : D.at[j][1] + D.n[1]) * 100}%" aria-label="Steps for problem ${nm(j)}">${nm(j)}</button>`).join('');
+      lay.innerHTML = '<span class="mw-fr" hidden></span>' + D.p[i].map((_, j) => `<button type="button" class="mw-n" data-i="${i}" data-j="${j}" style="left:${(D.c ? D.c[i][j][0] : D.at[i][j][0] + D.n[0] - (j > 8 ? D.n[2] || 0 : 0)) * 100}%;top:${(D.c ? D.c[i][j][1] : D.at[i][j][1] + D.n[1]) * 100}%" aria-label="Steps for problem ${esc(nm(j, i))}">${esc(nm(j, i))}</button>`).join('');
       sp.append(lay);
       lay.addEventListener('click', e => { const b = e.target.closest('.mw-n'); if (b) { pick(+b.dataset.i, +b.dataset.j); A().activate && A().activate('guide'); } });
     });
-    function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; if (on) { const a = D.at[cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
+    function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; if (on) { const a = D.at[pg][cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
       sp.querySelectorAll('.mw-n').forEach((b, j) => b.classList.toggle('on', on && j === cur)); }); }
     // the tools read the problem's words and answer from here (tk.js probEl), so that they can show it step by step; never on the screen
     function tell() { const w = M && (M.w || { html: M.line(false), ans: M.ans }), d = w && document.createElement('div'); if (d) { d.innerHTML = (w.html || esc(w.text)) + (w.ans == null || w.ans === '' ? '' : ` <div class="answer">Answer: ${esc(w.ans)}</div>`); } root.AwsajSheetProblem = d || null; }

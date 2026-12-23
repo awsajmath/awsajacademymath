@@ -1,10 +1,11 @@
 /* node lessons/_kit/mw4k_showsteps_test.js [port] [part of parts, e.g. 0/4] [each: how many problems of each kind, 12]
+   ONLY=tools: only the problems with no steps in ownsteps.js, each one once (these need a tool that can show them)
    In the browser: samples of every kind of problem on the MW4K sheets have steps, from one of the problem's tools (its Show me) or
    from ownsteps.js, as the Steps tab picks them. Needs a server on the repo (python3 -m http.server 8811). */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), { T, words } = require('../sheet/types.js'), { own, first } = require('../sheet/ownsteps.js');
-const [port = 8811, pt = '0/1', each = 12] = process.argv.slice(2), [a, b] = pt.split('/').map(Number), by = {};
-fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).forEach(l => { const o = JSON.parse(l); [o.p || []].concat((o.more || []).map(m => m.p)).forEach((pg, q) => pg.forEach((x, j) => {
-  const mine = typeof x[0] === 'string' && T[x[0]] && x[0] !== o.t, v = mine ? x : [o.t, ...(x[0] === o.t ? x.slice(1) : x)]; (by[v[0]] = by[v[0]] || []).push([`${o.id} page ${q + 1} problem ${j + 1}`, v]); })); });
+const [port = 8811, pt = '0/1', each = 12] = process.argv.slice(2), [a, b] = pt.split('/').map(Number), by = {}, seen = new Set();
+fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).forEach(l => { const o = JSON.parse(l); [o.p || []].concat((o.more || []).map(m => m.p || [])).forEach((pg, q) => pg.forEach((x, j) => {
+  const mine = typeof x[0] === 'string' && T[x[0]] && x[0] !== o.t, v = mine ? x : [o.t, ...(x[0] === o.t ? x.slice(1) : x)]; if (process.env.ONLY) { const k = JSON.stringify(v); if (seen.has(k) || own(v[0], v.slice(1))) return; seen.add(k); } (by[v[0]] = by[v[0]] || []).push([`${o.id} page ${q + 1} problem ${j + 1}`, v]); })); });
 let J = []; for (const k in by) { const L = by[k], st = Math.max(1, L.length / each); for (let q = 0; q < L.length; q += st) J.push(L[Math.floor(q)]); } J = J.filter((_, i) => i % b === a);
 (async () => {
   const br = await chromium.launch(), p = await (await br.newContext({ viewport: { width: 1300, height: 800 }, serviceWorkers: 'block' })).newPage(); let bad = 0, tool = 0, mine = 0;

@@ -3,7 +3,7 @@
    empty until the last step; no broken numbers or pictures. Lists the kinds and problems with no steps (a tool must show those). */
 const fs = require('fs'), path = require('path'), { T } = require('../sheet/types.js'), { own, KINDS } = require('../sheet/ownsteps.js');
 let n = 0, bad = 0; const no = {}, fail = (...m) => { if (bad++ < 25) console.log('FAIL', ...m); }, nrm = s => String(s).replace(/[,\s]|°.|ml$|[a-z]+$/gi, '').replace(/−/g, '-');
-fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).forEach(l => { const o = JSON.parse(l); [o.p || []].concat(o.more ? o.more.map(m => m.p) : []).forEach((pg, q) => pg.forEach((x, j) => {
+fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).forEach(l => { const o = JSON.parse(l); [o.p || []].concat(o.more ? o.more.map(m => m.p || []) : []).forEach((pg, q) => pg.forEach((x, j) => {
   const mine = typeof x[0] === 'string' && T[x[0]] && x[0] !== o.t, v = mine ? x : [o.t, ...(x[0] === o.t ? x.slice(1) : x)]; if (!KINDS.includes(v[0])) return; n++;
   const m = T[v[0]](...v.slice(1)), w = own(v[0], v.slice(1)), at = `${o.id} page ${q + 1} problem ${j + 1} ${JSON.stringify(v).slice(0, 80)}`; if (!w) { (no[v[0]] = no[v[0]] || []).push(at); return; }
   if (w.ans !== null && w.ans !== '' && m.ans !== '' && String(w.ans) !== String(m.ans) && nrm(w.ans) !== nrm(m.ans)) fail(at, 'answer', w.ans, 'not', m.ans);
