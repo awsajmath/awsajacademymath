@@ -528,5 +528,27 @@
       HELPBTN],
     vals,
   };
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js), the same for the rule table (tk/ruletable.js): tap the box we do not
+     know, tap the wrong number, the way back and the rule are choices */
+  if (window.AwsajTap) window.AwsajRule.tryIt = c => {
+    const AT = window.AwsajTap, { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), one = D.k === 'm' && D.rows && D.rows.length === 1, ends = [{ id: 'in', q: '[data-in="0"]' }, { id: 'out', q: '[data-out="0"]' }];
+    const op = w => { const m = /^([×÷+−]) ([\d.,]+)$/.exec(w); if (!m) return null; const v = { '×': '÷', '÷': '×', '+': '−', '−': '+' }[m[1]]; return AT.rnd([w, `${v} ${m[2]}`, `${m[1] === '×' || m[1] === '÷' ? '−' : '×'} ${m[2]}`]); };
+    { const m = say.match(/^(.*To go back, do) ([×÷+−] [\d.,]+)\.$/); if (m && op(m[2])) return { ask: `${m[1]} [[${op(m[2]).join('|')}:${m[2]}]].`, hint: 'Going back does the opposite.' }; }
+    if (one && !i && /We need the input\./.test(say)) return { ask: `${S[0]} Which box do we need to find? Tap it.`, cand: ends, ans: ['in'], hint: 'The number goes in on the left. It comes out on the right.', dm: Object.assign({}, D, { rows: [Object.assign({}, D.rows[0], { inv: null })] }) };
+    if (one && !i && /^Put \S+ in the machine\. The rule is/.test(say)) return { ask: `${S[0]} Where does it go in? Tap the box.`, cand: ends, ans: ['in'], hint: 'Look at the arrows. They go from left to right.', dm: Object.assign({}, D, { rows: [Object.assign({}, D.rows[0], { in: '?' })] }) };
+    if (D.k === 'q' && D.bad && D.bad.length === 1 && !(P.bad || []).length && /wrong jump|not \+|not −/.test(say)) return { ask: 'Check the next jumps. Which number is wrong? Tap it.', cand: D.s.map((_, j) => ({ id: j, q: `[data-b="${j}"]` })).slice(1), ans: D.bad, hint: 'Do the rule to the number before it.' };
+    if (/^Look at the jumps\./.test(say)) { const J = T.filter(t => /^[\d.,]+ to [\d.,]+ is [×÷+−] [\d.,]+\.$/.test(t)); if (J.length && D.k === 'q') return { ask: `Look at the jumps. ${J.map(t => t.replace(/([\d.,]+)\.$/, '[[$1]].')).join(' ')}`, dm: Object.assign({}, D, { arcs: [], op: '?' }), hint: 'How much more or less is the next number?' }; }
+    { const m = say.match(/^([\d.,]+) times what is ([\d.,]+)\? [\d.,]+ × ([\d.,]+) = [\d.,]+\.$/); if (m) return { ask: `${m[1]} times what is ${m[2]}? ${m[1]} × [[${m[3]}]] = ${m[2]}.` }; }
+    { const m = say.match(/^([\d.,]+) ([×÷]) ([\d.,]+) = ([\d.,]+)\. So we (?:multiply|divide) by [\d.,]+\.$/); if (m) return { ask: `${m[1]} ${m[2]} [[${m[3]}]] = ${m[4]}.` }; }
+    { const m = say.match(/^(.*? goes to [\d.,]+)\. .*so one step is ([×÷+−]) ([\d.,]+)\./); if (m) return { ask: `${m[1]}. One step is ${m[2]} [[${m[3]}]].` }; }
+    if (/^The rule is .*Do it to every number\.$/.test(say)) return false;
+    if (kind === 'which ones' && i === n - 1 && S.length > 2) { const q = AT.words(S.filter((_, j) => !/^Circle/.test(T[j])).join(' ')); if (q) return { ask: q }; }
+    if (/^.* = .*We are back at/.test(say)) { const h = S.slice(1).join(' '), q = AT.words(h, w => op(w)); if (q) return { ask: q, hint: 'The inverse undoes it.' }; }
+    const own = (w, a) => { if (!a) return null; const m = /^([\d.]+)([a-z])$/.exec(w); if (m) return AT.rnd([w, `${m[2]} + ${m[1]}`, `${m[2]} − ${m[1]}`]); return /^[×÷+−] /.test(w) ? op(w) : null; };
+    const q = AT.count(c.html) || AT.words(c.html, own); return q ? { ask: q } : null;
+  };
+  if (window.AwsajTap) window.AwsajTap.tool(def, c => window.AwsajRule.tryIt(c));
+/*END TRY*/
   TK.define(def);
 })();
