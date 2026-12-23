@@ -196,7 +196,8 @@
       g += `<g class="dm-it" data-id="${it.id}" opacity="${op}">${stick(x, y, w, h).replace('/>', it.s === 'new' ? ' style="fill:#f6d9a0"/>' : '/>')}</g>` + cross(it, x, y, w, h);
       if (it.l) g += lab(x + w / 2, y - 12, ['L' + it.id, it.l], it.l.length > 2 ? 19 : 24);
     });
-    const rb = ringBox(D, G);
+    const rb = ringBox(D, G), tb = D.tring && bbox(G, D.T.slice(0, 10).map(x => x.id));
+    if (tb) g += `<rect data-id="ring" x="${tb[0] - 9}" y="${tb[1] - 9}" width="${tb[2] + 18}" height="${tb[3] + 18}" rx="18" fill="none" stroke="${DMB}" stroke-width="5" pathLength="100" stroke-dasharray="100 0" pointer-events="none"/>`;
     if (rb) g += `<rect data-id="ring" x="${rb[0]}" y="${rb[1]}" width="${rb[2]}" height="${rb[3]}" rx="18" fill="none" stroke="${DMB}" stroke-width="5" pathLength="100" stroke-dasharray="100 0" pointer-events="none"/>`;
     if (D.arrow === 'tie' && rb) {
       const nw = D.T.find(x => x.s === 'new'), p = nw && G.pos[nw.id];
@@ -217,7 +218,7 @@
   // ten that slides in from the right), what is new fades in (labels one after another), a ring draws first
   function morph(ctx, D0, D1) {
     const svg = ctx.svg(), H = ctx._dmH; if (!svg || !H || !Element.prototype.animate) return null;
-    const G0 = lay(D0, H), G1 = lay(D1, H), ring = D1.ring && !D0.ring ? 480 : 0;
+    const G0 = lay(D0, H), G1 = lay(D1, H), ring = (D1.ring && !D0.ring) || (D1.tring && !D0.tring) ? 480 : 0;
     const had = new Set((renderDemo(D0, H).svg.match(/data-id="[^"]+"/g) || []).map(x => x.slice(9, -1)));
     const st0 = {}; D0.T.concat(D0.O).forEach(it => { st0[it.id] = it.s; });
     const mq = window.AwsajMotion.seq(svg), go0 = mover(mq, { duration: 550, easing: 'cubic-bezier(.3,.7,.25,1)' });
@@ -291,8 +292,10 @@
     D = cl(D); D.lit = 't'; D.nt = { t: tw(tt), c: 'k' }; D.no = oo ? { t: ow(oo), c: 'k' } : null;
     st.push({ say: tb || x ? `Add the tens: ${ta}${tb ? ' + ' + tb : ''}${x ? ' + 1' : ''} = ${Bb(tt)}.` : `The tens stay ${Bb(ta)}.`, D });
     D = cl(D); D.lit = null;
+    // 10 tens or more: they make 1 hundred, said and ringed before the answer
+    if (tt >= 10) { D = cl(D); D.tring = 1; st.push({ say: `Ring 10 tens. 10 tens make ${Bb('1 hundred')}.` + (tt > 10 ? `<br>${tw(tt - 10)} more.` : ''), D }); D = cl(D); }
     if (tensOnly) st.push({ say: `${ta} tens + ${tb} tens = ${A(tt)} tens. That is ${R}.` + TK.EQ.end(`${ta} + ${tb} = ${tt}, so ${tt} tens.`, `${Bb(ta)} tens and ${Bb(tb)} tens is ${Bb(tt)} tens.`), D });
-    else st.push({ say: `${lead ? lead(A(R)) : `${a} + ${b} = ${A(R)}`}.` + TK.EQ.end(`${tw(tt)}${oo ? ' and ' + ow(oo) : ''} is ${R}.`, x ? `Ones first. Tie a ten. ${Bb(R)}.` : !os ? `Add the tens. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D });
+    else st.push({ say: `${lead ? lead(A(R)) : `${a} + ${b} = ${A(R)}`}.` + TK.EQ.end(TK.EQ.placeWhy('+', [a, b]) || `${tw(tt)}${oo ? ' and ' + ow(oo) : ''} is ${R}.`, x ? `Ones first. Tie a ten. ${Bb(R)}.` : !os ? `Add the tens. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D });
     return st;
   }
   // take away: make the number, untie a ten when there are not enough ones, cross out the ones, then the tens
@@ -310,7 +313,7 @@
     if (ob) { D = cl(D); D.O.slice(oh - ob).forEach(i => { i.s = 'x'; }); D.no = { t: `${oh - ob} left`, c: 'k' }; st.push({ say: `Take away ${ow(ob)}: ${oh} − ${ob} = ${Bb(oh - ob)}.`, D }); }
     if (tb) { D = cl(D); D.T.slice(th - tb).forEach(i => { i.s = 'x'; }); D.nt = { t: `${th - tb} left`, c: 'k' }; st.push({ say: `Take away ${tw(tb)}: ${th} − ${tb} = ${Bb(th - tb)}.`, D }); }
     else if (ob) { D = cl(D); D.nt = { t: `${th} left`, c: 'k' }; }
-    st.push({ say: `${lead ? lead(A(R)) : `${a} − ${b} = ${A(R)}`}.` + TK.EQ.end(`Check: ${R} + ${b} = ${a}.`, x ? `Untie a ten. Take away. ${Bb(R)}.` : !ob ? `Take away the tens. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D: cl(D) });
+    st.push({ say: `${lead ? lead(A(R)) : `${a} − ${b} = ${A(R)}`}.` + TK.EQ.end(TK.EQ.placeWhy('-', [a, b]) || `Check: ${R} + ${b} = ${a}.`, x ? `Untie a ten. Take away. ${Bb(R)}.` : !ob ? `Take away the tens. ${Bb(R)}.` : `Ones first, then tens. ${Bb(R)}.`), D: cl(D) });
     return st;
   }
   // 10 more / 10 less (1 more / 1 less, not across a ten): one ten (one) slides in or out, only that place changes

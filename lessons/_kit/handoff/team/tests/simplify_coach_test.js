@@ -54,8 +54,8 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     else {
       const N = await p.evaluate(() => ({ bar: [...document.querySelectorAll('#lyBot .sb-in > .sb-b')].filter(x => x.offsetWidth).map(x => x.dataset.sb), rail: [...document.querySelectorAll('#apPen > button')].filter(x => x.offsetWidth).map(x => x.dataset.rk || x.dataset.pa),
         view: [...document.querySelectorAll('#aphdr [data-lv]')].map(x => x.dataset.lv) }));
-      ok(N.bar.join() === 'back,next,clear,answer' && N.rail.join() === 'point,pen,color,board,zin,zout,focus,undo,redo,fs' && N.view.join() === 'slides,pdf,both',
-        `${tag}: the buttons: bottom bar Back, Next, Clear, Show answer; rail Pointer, Pen, Magic color, Board, zoom, Undo, Redo, Full screen; Slides | PDF | Both in the top bar (${N.bar} / ${N.rail} / ${N.view})`);
+      ok(N.bar.join() === 'back,next,clear,answer' && N.rail.join() === 'point,pen,hl,color,board,zin,zout,focus,undo,redo,fs' && N.view.join() === 'slides,pdf,both',
+        `${tag}: the buttons: bottom bar Back, Next, Clear, Show answer; rail Pointer, Pen, Highlight, Magic color, Board, zoom, Undo, Redo, Full screen; Slides | PDF | Both in the top bar (${N.bar} / ${N.rail} / ${N.view})`);
     }
     // resize: drag the edge, the slide refits
     const e0 = await box(p, '#apEdge');

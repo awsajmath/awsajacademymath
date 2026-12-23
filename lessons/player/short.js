@@ -487,7 +487,7 @@
   /* ------------------------------------------------------------------ the chip (bottom bar in A+, top bar in classic) */
   const CSS = `
 .sh-chip{display:none;align-items:center;gap:8px;min-height:44px;padding:3px 10px;border-radius:10px;border:2px solid #b38600;background:#FFD23F;color:#1a1614;font:700 14px/1.15 Lexend,'Segoe UI',sans-serif;cursor:pointer;text-align:center;white-space:nowrap}
-html.short-on .sh-chip{display:inline-flex}.sh-chip small{display:block;font-weight:400;font-size:12.5px}html.aplus #apNav .sh-chip{max-width:88px;padding:3px 6px}.sh-chip span{overflow:hidden;max-width:100%}.sh-chip small{overflow:hidden;text-overflow:ellipsis;font-size:11.5px}.sh-chip .lu{width:20px;height:20px;flex:none}
+html.short-on .sh-chip{display:inline-flex}.sh-chip small{display:block;font-weight:400;font-size:12.5px}html.aplus #apNav .sh-chip{max-width:88px;padding:3px 6px}.sh-chip span{overflow:hidden;max-width:100%}.sh-chip small{overflow:hidden;text-overflow:ellipsis;font-size:12px}.sh-chip .lu{width:20px;height:20px;flex:none}
 html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
 #navbar .sh-chip{margin-right:10px}
 #shBox{position:fixed;inset:0;z-index:9800;display:none;align-items:flex-start;justify-content:center;background:rgba(20,18,16,.55);padding:16px;overflow:auto;font:16px/1.35 Lexend,'Segoe UI',sans-serif;color:#1a1614}
@@ -524,7 +524,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
 #shBox .shblk{width:100%;font-size:14px;font-weight:700;margin-top:4px}
 .sh-th{display:block;position:relative;overflow:hidden;border-radius:6px;background:#fff;flex:none}
 .sh-th iframe{position:absolute;left:0;top:0;width:1600px;height:900px;border:0;transform-origin:0 0;pointer-events:none}
-.sh-th.sh-ic{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#4b3a8c;background:#f1edfb;font:700 11px/1.15 Lexend,sans-serif;text-align:center;padding:4px;box-sizing:border-box}.sh-th.sh-ic .lu{width:22px;height:22px}
+.sh-th.sh-ic{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#4b3a8c;background:#f1edfb;font:700 12px/1.15 Lexend,sans-serif;text-align:center;padding:4px;box-sizing:border-box}.sh-th.sh-ic .lu{width:22px;height:22px}
 #shBox .shhw{margin-top:14px;border:3px solid #2e7d32;border-radius:14px;background:#eef7ee;padding:10px 14px}
 #shBox .shhw h4{margin:0 0 6px;font-size:20px;color:#1b5e20;display:flex;align-items:center;gap:8px}#shBox .shhw h4 .lu{width:24px;height:24px}
 #shBox .shhw dl{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;margin:0;align-items:center}

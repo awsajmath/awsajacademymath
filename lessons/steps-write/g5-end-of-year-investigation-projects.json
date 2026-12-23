@@ -136,7 +136,8 @@
    "3 × 2 = 6.",
    "6 × 2 = 12 cm³."
   ],
-  "answer": "The volume is 12 cm³."
+  "answer": "The volume is 12 cm³.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: QR 2.50 × 4.",

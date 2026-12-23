@@ -474,7 +474,7 @@
   let size = (() => { try { const v = +localStorage.getItem('awsajPlayer:penSize'); return v >= 0 && v <= 2 && localStorage.getItem('awsajPlayer:penSize') !== null ? v : 1; } catch (e) { return 1; } })();
   /* the pen bar's two sliders (Tim, 5 Dec, night): Size (the pen's width, 2 to 40) and Transparency (0 to 90 %). Both are
      remembered on this device. The Size slider starts at the Settings size (thin / medium / thick) and goes back to it
-     when that size is changed; the highlighter and the eraser grow and shrink with it. */
+     when that size is changed; the eraser grows and shrinks with it. */
   const PEN_W = [2, 40], PEN_T = [0, 90];
   const lsNum = (k, lo, hi) => { try { const v = localStorage.getItem(k); if (v === null || v === '' || isNaN(+v)) return null; return Math.max(lo, Math.min(hi, +v)); } catch (e) { return null; } };
   let penW = lsNum('awsajPlayer:penW', PEN_W[0], PEN_W[1]), penT = lsNum('awsajPlayer:penT', PEN_T[0], PEN_T[1]) || 0;
@@ -484,6 +484,16 @@
     penW = Math.max(PEN_W[0], Math.min(PEN_W[1], Math.round(+v) || SIZES.pen[size]));
     try { localStorage.setItem('awsajPlayer:penW', String(penW)); } catch (e) { }
   }
+  // the Highlighter has its own color, size and transparency (Tim, 23 Dec: "similar options as to the pen and magic marker")
+  const HL_COLS = [['#ffd400', 'Yellow'], ['#3ddc5b', 'Green'], ['#29b6f6', 'Blue'], ['#ff5ca8', 'Pink'], ['#ff9100', 'Orange'], ['#a566ff', 'Purple']], HL_W = [8, 70], HL_T = 65;
+  let hlC = (() => { try { const c = localStorage.getItem('awsajPlayer:hlColor'); return HL_COLS.some(x => x[0] === c) ? c : HL_COLS[0][0]; } catch (e) { return HL_COLS[0][0]; } })();
+  let hlW = lsNum('awsajPlayer:hlW', HL_W[0], HL_W[1]), hlT = (v => v == null ? HL_T : v)(lsNum('awsajPlayer:hlT', PEN_T[0], PEN_T[1]));
+  const curHlW = () => hlW == null ? SIZES.hl[size] : hlW;
+  const hlSave = (k, v) => { try { localStorage.setItem('awsajPlayer:' + k, String(v)); } catch (e) { } };
+  const HL = { colors: HL_COLS, range: { w: HL_W, t: PEN_T }, color: () => hlC, w: curHlW, t: () => hlT,
+    setColor: c => { if (HL_COLS.some(x => x[0] === c)) hlSave('hlColor', hlC = c); },
+    setW: v => hlSave('hlW', hlW = Math.max(HL_W[0], Math.min(HL_W[1], Math.round(+v) || curHlW()))),
+    setT: v => hlSave('hlT', hlT = Math.max(PEN_T[0], Math.min(PEN_T[1], Math.round(+v) || 0))) };
   function setPenT(v) {
     penT = Math.max(PEN_T[0], Math.min(PEN_T[1], Math.round(+v) || 0));
     try { localStorage.setItem('awsajPlayer:penT', String(penT)); } catch (e) { }
@@ -1510,7 +1520,7 @@
   function drawStroke(c, s, from) {
     const P = s.p; if (!P.length) return;
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
-    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = (s.hl ? 0.35 : 1) * (s.a == null ? 1 : s.a);
+    c.strokeStyle = s.c; c.lineWidth = s.w; c.globalAlpha = Math.min(1, (s.hl ? 0.35 : 1) * (s.a == null ? 1 : s.a));
     c.beginPath();
     if (P.length < 3) { c.moveTo(P[0][0], P[0][1]); c.lineTo((P[1] || P[0])[0] + (P.length === 1 ? 0.1 : 0), (P[1] || P[0])[1]); }
     else {                                       // smooth: quadratic curves through the midpoints
@@ -1523,7 +1533,8 @@
     c.stroke(); c.restore();
   }
   function newStroke(p, k) {
-    const s = { c: tool === 'hl' ? '#ffd400' : color, w: (tool === 'hl' ? SIZES.hl[size] * penScale() : curPenW()) * k, hl: tool === 'hl', p: [p] };
+    const hl = tool === 'hl', s = { c: hl ? hlC : color, w: (hl ? curHlW() : curPenW()) * k, hl, p: [p] };
+    if (hl) { if (hlT !== HL_T) s.a = Math.round((1 - hlT / 100) / 0.35 * 1000) / 1000; return s; }     // a highlighter line is drawn at 35% (drawStroke) times this
     if (penT > 0) s.a = Math.round((1 - penT / 100) * 100) / 100;     // only a see-through stroke keeps an "a"
     return s;
   }
@@ -1681,6 +1692,7 @@
   function setSize(n) {
     size = Math.max(0, Math.min(2, n));
     try { localStorage.setItem('awsajPlayer:penSize', String(size)); localStorage.removeItem('awsajPlayer:penW'); } catch (e) { }
+    hlW = null; try { localStorage.removeItem('awsajPlayer:hlW'); } catch (e) { }
     penW = null;                              // the Size slider starts again from the Settings size
     try { window.dispatchEvent(new Event('awsaj:pensize')); } catch (e) { }
     document.querySelectorAll('.sz').forEach(b => b.classList.toggle('on', +b.dataset.sz === size));
@@ -3543,7 +3555,7 @@
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, steps, sync: () => syncAns() },
-    color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
+    color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, hl: HL, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ,
     sheetGoing: () => mode === 'sheet' && sheetQ && performance.now() < goHold ? sheetQ.p : -1,   /* the page the sheet is still scrolling to, or -1 */ toast, fit,
