@@ -358,7 +358,8 @@
   function fillLast(st) {   // on the last step, once the answer shows
     const k = st.k, host = st.box.querySelector('.ps-parts'), src = st.data.src || {}; if (!host || st.ask || window.AWSAJ_FILL_OFF) return;
     const said = String(((src.steps || [])[k] || {}).text || '');
-    if (k !== st.data.plan.M - 1) { const m = (lastOf(st).mid || {})[k + 1], Q = m ? qMarks(host) : []; if (m && Q.length === m.length) putAll(Q, m); else try { fillAll(host, said, true); } catch (e) { console.warn('cpa fill', e); } return; }   // <q>.mid: { written step (from 1): what goes in each ? } try { ringPick(host, said); } catch (e) { console.warn('cpa ring', e); }
+    if (k !== st.data.plan.M - 1) { const m = (lastOf(st).mid || {})[k + 1], Q = m ? qMarks(host) : []; if (m && Q.length === m.length) putAll(Q, m); else try { fillAll(host, said, true); } catch (e) { console.warn('cpa fill', e); } return; }   // <q>.mid: { written step (from 1): what goes in each ? }
+    try { ringPick(host, said); } catch (e) { console.warn('cpa ring', e); }
     const bx = lastOf(st).box; if (bx) try { const B = blankBoxes(host); if (B.length === bx.length) B.forEach((e, i) => { if (bx[i] != null && bx[i] !== '') putBox(e, bx[i]); }); else console.warn('cpa box', B.length, bx.length); } catch (e) { console.warn('cpa box', e); }   // <q>.box: what goes in each empty answer box of the last picture
     const own = fillOf(st), Q = own ? qMarks(host) : [];
     if (own && Q.length === own.length) { putAll(Q, own); return; }
