@@ -367,8 +367,8 @@
   "steps": [
    "7 bags. 8 dates in each bag.",
    "That is 7 groups of 8: 7 × 8.",
-   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
-   "So there are 56 dates. 7 × 8 = 56."
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, ...",
+   "So the next one is 56. There are 56 dates. 7 × 8 = 56."
   ],
   "why": "7 jumps of 8 land on 56.",
   "say": [
@@ -376,7 +376,8 @@
    "Count in 8s.",
    "7 × 8 = 56."
   ],
-  "answer": "There are 56 dates."
+  "answer": "There are 56 dates.",
+  "keep": [{"k": "grp", "n": 7, "each": 8, "as": "dot"}, [{"k": "grp", "n": 7, "each": 8, "as": "dot", "names": ["8", "8", "8", "8", "8", "8", "8"]}, {"k": "eq", "rows": ["7 × 8 = ?"]}], {"k": "grp", "n": 7, "each": 8, "as": "dot", "names": ["8", "16", "24", "32", "40", "48", "?"]}, [{"k": "grp", "n": 7, "each": 8, "as": "dot", "names": ["8", "16", "24", "32", "40", "48", "56"]}, {"k": "gk", "p": [["eq", "7 × 8 = {b:56} dates", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: use 9 × 4 = 36 to find 9 × 8.",

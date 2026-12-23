@@ -236,7 +236,8 @@
    "The last number is how many."
   ],
   "answer": "There are 9 crayons.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide. Card note: this is a counting card, not a number line card."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide. Card note: this is a counting card, not a number line card.",
+  "keep": [{"k": "own", "marks": [["ring", 0, 0, 46, 142]]}, {"k": "own", "marks": [["t", 23, 104, "1", "w", 26], ["t", 79, 104, "2", "w", 26], ["t", 135, 104, "3", "w", 26], ["t", 191, 104, "4", "w", 26], ["t", 247, 104, "5", "w", 26], ["t", 23, 260, "6", "w", 26], ["t", 79, 260, "7", "w", 26], ["t", 135, 260, "8", "w", 26], ["t", 191, 260, "?", "w", 26]]}, [{"k": "own", "marks": [["t", 23, 104, "1", "w", 26], ["t", 79, 104, "2", "w", 26], ["t", 135, 104, "3", "w", 26], ["t", 191, 104, "4", "w", 26], ["t", 247, 104, "5", "w", 26], ["t", 23, 260, "6", "w", 26], ["t", 79, 260, "7", "w", 26], ["t", 135, 260, "8", "w", 26], ["t", 191, 260, "9", "w", 26]], "h": 230}, {"k": "gk", "p": [["eq", "{b:9} crayons", 34]]}]]
  },
  "youdo-1": {
   "goal": "We find: the number the arrow points to.",

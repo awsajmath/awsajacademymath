@@ -64,7 +64,8 @@
    "Lina has QR 25."
   ],
   "answer": "QR 45; QR 25",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "QR 45"}]}, {"k": "gk", "p": [["eq", "30 + 15 = 45", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "QR 45"}, {"lab": "", "parts": [[20, "spends QR 20", "y"], [25, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "45 − 20 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[30, "QR 30", "r"], [15, "QR 15", "b"]], "top": "QR 45"}, {"lab": "", "parts": [[20, "spends QR 20", "y"], [25, "QR 25", "g"]]}]}, {"k": "gk", "p": [["eq", "45 − 20 = {b:25}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: QR 8 + QR 5, then the change from QR 20.",
@@ -99,7 +100,8 @@
    "Take away QR 17.",
    "Saad has QR 10."
   ],
-  "answer": "QR 10"
+  "answer": "QR 10",
+  "keep": [{"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[15, "QR 15", "r"], [12, "QR 12", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[15, "QR 15", "r"], [12, "QR 12", "b"]]]], {"top": "QR 27"}]]}, {"k": "gk", "p": [["t", "Step 2"], ["bar", [["", [[17, "QR 17", "e"], [10, "?", "g"]]]], {"top": "QR 27"}], ["eq", "27 − 7 = 20", 34]]}, {"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[15, "QR 15", "r"], [12, "QR 12", "b"]]]], {"top": "QR 27"}], ["t", "Step 2"], ["bar", [["", [[17, "QR 17", "e"], [10, "QR 10", "g"]]]], {"top": "QR 27"}], ["eq", "20 − 10 = {b:10}", 32]]}]
  },
  "ido-1": {
   "goal": "We find: 36 dh + 25 dh, then the change from QR 1.",

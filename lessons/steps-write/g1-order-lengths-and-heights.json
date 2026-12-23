@@ -199,7 +199,8 @@
    "The longest goes furthest."
   ],
   "answer": "The order is B, A, C.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 44, 2, 44, 182, "r"]]}, {"k": "own", "marks": [["dot", 308, 16, "r"], ["dot", 440, 72, "r"], ["dot", 220, 128, "r"]]}, {"k": "own", "marks": [["dot", 440, 72, "r"], ["dot", 220, 128, "r"], ["t", 390, 102, "goes furthest", "r", 24], ["t", 290, 128, "ends first", "r", 24]]}, [{"k": "own", "marks": [["t", 340, 16, "2nd", "b", 26], ["t", 405, 100, "1st: longest", "b", 26], ["t", 310, 128, "3rd: shortest", "b", 26]]}, {"k": "gk", "p": [["eq", "{b:B, A, C}", 38]]}]]
  },
  "youdo-2": {
   "goal": "We find: the bars in order, longest to shortest.",
@@ -295,7 +296,8 @@
    "B is half of A.",
    "Half of 22 is 11."
   ],
-  "answer": "B is 11 m. The order is A (22 m), C (14 m), B (11 m)."
+  "answer": "B is 11 m. The order is A (22 m), C (14 m), B (11 m).",
+  "keep": [1, 2, {"k": "bar", "rows": [{"lab": "A", "parts": [[11, "11 m", "r"], [11, "11 m", "r"]], "top": "22 m"}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "gk", "p": [["eq", "A, C, B", 40]]}]]
  },
  "youdo-4": {
   "goal": "We decide: is 15 cm longer than 1 m?",

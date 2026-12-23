@@ -75,7 +75,8 @@
    "1 square = 10 children."
   ],
   "answer": "1 square = 10 children.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "bar", "rows": [{"n": [5, 10, "", "y"], "top": "50 children"}]}, {"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, [{"k": "bar", "rows": [{"n": [5, 10, "?", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"n": [5, 10, "10", "y"], "top": "50 children"}]}, {"k": "eq", "rows": ["50 ÷ 5 = 10", "1 square = 10 children"]}]]
  },
  "wedo-0": {
   "goal": "We find: the key for Eman's pictogram.",
@@ -496,5 +497,23 @@
     ["So count in 5s for blue and for green. Finish every row.", {"k": "own", "marks": [["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24], ["t", 166.0, 218, "?", "r", 24], ["t", 166.0, 278, "?", "r", 24]], "crop": [-2, -2, 408, 333]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the circles for each pet.",
+  "steps": [
+   "Read the key: 1 circle = 2 pets. Count in 2s.",
+   "4 cats. Count 2, 4: draw 2 circles.",
+   "10 dogs. Count 2, 4, 6, 8, 10: draw 5 circles.",
+   "7 fish. Count 2, 4, 6, then 1 more: draw 3 circles and half a circle.",
+   "So draw 2 circles for cats, 5 for dogs, and 3 and a half for fish."
+  ],
+  "why": "1 circle is 2 pets, so half a circle is 1 pet.",
+  "say": [
+   "1 circle is 2 pets.",
+   "Count in 2s.",
+   "Half a circle is 1 pet."
+  ],
+  "answer": "Cats: 2 circles. Dogs: 5 circles. Fish: 3 and a half circles.",
+  "keep": [{"k": "own", "marks": [["ring", 276, 6, 240, 48]]}, {"k": "own", "marks": [["ring", 134, 131, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 191, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 251, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M404,261 a17,17 0 0 0 0,34 Z", "b"]]}, {"k": "own", "marks": [["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M404,261 a17,17 0 0 0 0,34 Z", "b"]]}]
  }
 }

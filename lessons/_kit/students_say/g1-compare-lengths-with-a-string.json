@@ -1,0 +1,30 @@
+{
+ "slug": "g1-compare-lengths-with-a-string",
+ "scripts": {
+  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "becee8fa48": "They *start* / at the same place. / Longer goes farther. | The [ribbon] is longer / than the pencil.",
+  "dd48770392": "Compare the *tens* first. / 3 tens is less / than 6 tens. | 36 [<] 63.",
+  "50d882d2d3": "10 *take away* 3. / Count what is left. | 10 − 3 = [7].",
+  "b95fd83b86": "They *start* / at the same place. / Longer goes farther. | The [stick] is longer / than the crayon.",
+  "30b5aab824": "Line up the *ends* / before we compare. | The pencil and the pen / start together: [no].",
+  "b0451cd750": "*Same length* means / they start together / and stop together. | The string is as long / as the box: [yes].",
+  "92a696f190": "The *string* is / as long as the table. / The rug is longer. | So the rug is [longer] / than the table.",
+  "9d26afa953": "The *string* is / as long as the shelf. / The desk is longer. | The [desk] is longer / than the shelf.",
+  "5384434079": "The *string* is / as long as the bench. / The mat is shorter. | The [mat] is shorter / than the bench.",
+  "4fa52ff4e0": "The *string* is / in the middle. / 1 is longer, 1 is shorter. | The [window] is longer / than the picture.",
+  "9fb9cfc1bc": "The *string* is / in the middle. / 1 is longer, 1 is shorter. | The [ribbon] is longer / than the crayon.",
+  "e50e0971e8": "A string can *bend*. / Pull it straight, / then compare. | Path [A] is longer / than path B.",
+  "73d022124c": "Shorter than the *string*, / then the string, / then longer. | [B], [C], [A].",
+  "b6c80e880d": "The *string* is / as long as the door. / The board is longer. | [False]. The board is longer / than the door.",
+  "b8021b2cdc": "The *string* is / as long as the book. / The pencil is longer. | The pencil is [longer] / than the book.",
+  "8298eaf302": "The *string* is / as long as the scarf. / The belt is shorter. | The [belt] is shorter / than the scarf.",
+  "966bef1823": "The *string* is / in the middle. / 1 is longer, 1 is shorter. | The [stick] is longer / than the leaf.",
+  "ce171d89b4": "The *string* is / as long as the door. / The rug is longer. | The [rug] is longer / than the door.",
+  "90c6610f72": "The *string* is / as long as the bed. / The lamp is shorter. | [False]. The lamp is shorter / than the bed.",
+  "f3edbbe3de": "Both are as long / as the same *string*. | The ribbons are / the same length: [yes].",
+  "49f12aa039": "A string can *bend*. / Pull it straight, / then compare. | Path [B] is longer / than path A.",
+  "bbc1c45c37": "Longer than the *string*, / then the string, / then shorter. | [C], [B], [A].",
+  "8bf54510a3": "The string starts / at the *end*, / not in the middle. | Start at the [end]. / The table is [longer] / than the string.",
+  "606c5b5e07": "The *string* is / in the middle. / 1 is longer, 1 is shorter. | The [stick] is shorter / than the broom."
+ }
+}

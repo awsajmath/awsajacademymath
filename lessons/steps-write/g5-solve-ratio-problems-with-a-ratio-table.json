@@ -88,7 +88,8 @@
    "20 yellow cubes."
   ],
   "answer": "20 yellow cubes",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 268, 82, 104, 168]]}, {"k": "own", "marks": [["ring", 268, 82, 204, 84], ["t", 388, 28, "5", "o", 36]]}, {"k": "own", "marks": [["ring", 268, 164, 204, 84], ["t", 388, 28, "5", "o", 36], ["t", 388, 302, "5", "o", 36]]}, {"k": "own", "marks": [["t", 388, 28, "5", "o", 36], ["t", 388, 302, "5", "o", 36], ["fill", 386, 179, 68, 56, "w"], ["t", 420, 207, "20", "b", 40]]}]
  },
  "exit-1": {
   "goal": "We find: the stickers for 8 stars.",
@@ -105,7 +106,8 @@
    "20 stickers."
   ],
   "answer": "20 stickers",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 218, 82, 104, 168]]}, {"k": "own", "marks": [["ring", 218, 164, 204, 84], ["t", 338, 302, "4", "o", 36]]}, {"k": "own", "marks": [["ring", 218, 82, 204, 84], ["t", 338, 28, "4", "o", 36], ["t", 338, 302, "4", "o", 36]]}, {"k": "own", "marks": [["t", 338, 28, "4", "o", 36], ["t", 338, 302, "4", "o", 36], ["fill", 336, 97, 68, 56, "w"], ["t", 370, 125, "20", "b", 40]]}]
  },
  "ido-0": {
   "goal": "We find: the students for 3 teachers.",

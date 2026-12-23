@@ -260,7 +260,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "908 < 972 < 9,000 < 90,000.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "youdo-3": {
   "goal": "We find: the numbers in order, smallest first.",

@@ -115,7 +115,7 @@
   "goal": "We find: 0.56 + 0.12, using 56 + 12 = 68.",
   "steps": [
    "0.56 is 56 hundredths. 0.12 is 12 hundredths.",
-   "Shade 56 squares in red. Then shade 12 more in blue.",
+   "Shade 56 squares in orange. Then shade 12 more in green.",
    "56 hundredths + 12 hundredths = 68 hundredths.",
    "So 0.56 + 0.12 = 0.68."
   ],
@@ -126,7 +126,8 @@
    "0.56 + 0.12 = 0.68."
   ],
   "answer": "0.56 + 0.12 = 0.68.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": [56, 12], "names": ["0.56", "0.12"]}, {"k": "sq100", "n": 56, "n2": 12}, [{"k": "sq100", "n": 56, "n2": 12, "h": 210}, {"k": "eq", "rows": ["56 + 12 = 68"]}], [{"k": "sq100", "n": 56, "n2": 12, "h": 210}, {"k": "eq", "rows": ["0.56 + 0.12 = 0.68"]}]]
  },
  "exit-1": {
   "goal": "We find: 0.5 + 0.12.",

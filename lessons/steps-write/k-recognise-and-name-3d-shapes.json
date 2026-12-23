@@ -667,5 +667,21 @@
     ["So circle the shape that fits the 2 clues.", [{"k": "cards", "items": ["It rolls.", "It has 2 flat faces."]}, {"k": "own", "h": 190, "marks": [["x", 281, 42, 98, 102]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Say each name: cube, cylinder, cone.",
+   "A cylinder has 2 flat circles and 1 curved side. Look for it.",
+   "So B is the cylinder. Circle B."
+  ],
+  "why": "A can is a cylinder too.",
+  "say": [
+   "I say each name.",
+   "2 flat circles and 1 curved side.",
+   "B is the cylinder."
+  ],
+  "answer": "B is the cylinder.",
+  "keep": [{"k": "own", "marks": [["t", 66, 154, "cube", "k", 24], ["t", 198, 154, "cylinder", "k", 24], ["t", 330, 154, "cone", "k", 24]], "crop": [0, 0, 396, 172]}, {"k": "own", "marks": [["line", 170, 52, 226, 52, "r"], ["line", 170, 122, 226, 122, "r"]], "crop": [0, 0, 396, 172]}, {"k": "own", "marks": [["ring", 152, 4, 92, 132], ["t", 66, 154, "cube", "k", 24], ["t", 198, 154, "cylinder", "k", 24], ["t", 330, 154, "cone", "k", 24]], "crop": [0, 0, 396, 172]}]
  }
 }

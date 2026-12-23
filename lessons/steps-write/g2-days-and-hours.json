@@ -206,7 +206,8 @@
    "1 week is 7 days."
   ],
   "answer": "1 day = 24 hours. 1 week = 7 days.",
-  "note": "Exit answer key is empty; 24 and 7 are from the guide."
+  "note": "Exit answer key is empty; 24 and 7 are from the guide.",
+  "keep": [[{"k": "clock", "times": ["12:00", "12:00"], "names": ["1 time: 12 hours", "2 times: 12 more"]}, {"k": "eq", "rows": ["12 + 12 = 24"]}], {"k": "tab", "head": ["1", "2", "3", "4", "5", "6", "7"], "rows": [["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]]}, [{"k": "bar", "rows": [{"lab": "1 day", "parts": [[12, "12 hours", "r"], [12, "12 hours", "b"]], "top": "24 hours"}]}, {"k": "tab", "head": ["1", "2", "3", "4", "5", "6", "7"], "rows": [["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]]}, {"k": "eq", "rows": ["1 day = 24 hours", "1 week = 7 days"]}]]
  },
  "exit-1": {
   "goal": "We find: the hours in 4 days.",
@@ -223,7 +224,8 @@
    "4 days is 96 hours."
   ],
   "answer": "4 days = 96 hours.",
-  "note": "Exit answer key is empty; 96 is from the guide."
+  "note": "Exit answer key is empty; 96 is from the guide.",
+  "keep": [[{"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24], "jumps": [[0, 24, "day 1"]]}, {"k": "eq", "rows": ["1 day = 24 hours"]}], {"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24, 48, 72], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"]]}, [{"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24, 48, 72, 96], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"], [72, 96, "day 4"]]}, {"k": "eq", "rows": ["72 + 24 = 96"]}], [{"k": "line", "lo": 0, "hi": 96, "step": 24, "lab": [0, 24, 48, 72, 96], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"], [72, 96, "day 4"]]}, {"k": "eq", "rows": ["4 days = 96 hours"]}]]
  },
  "youdo-1": {
   "goal": "We decide: the hours in 1 day.",

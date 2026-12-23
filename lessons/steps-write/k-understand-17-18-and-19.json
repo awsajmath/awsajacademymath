@@ -289,7 +289,8 @@
    "19 is 1 ten, 9 ones."
   ],
   "answer": "19 is 1 ten and 9 ones.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 0, 0, 238, 100]]}, {"k": "own", "marks": [["t", 27, 149, "1", "k", 22], ["t", 73, 149, "2", "k", 22], ["t", 119, 149, "3", "k", 22], ["t", 165, 149, "4", "k", 22], ["t", 211, 149, "5", "k", 22], ["t", 27, 195, "6", "k", 22], ["t", 73, 195, "7", "k", 22], ["t", 119, 195, "8", "k", 22], ["t", 165, 195, "?", "k", 22]]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"]]], ["eq", "19 = {b:1} ten and {b:9} ones", 32]]}]]
  },
  "youdo-3": {
   "goal": "We find: the number on the ten frames.",

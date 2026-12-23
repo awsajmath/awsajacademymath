@@ -91,7 +91,8 @@
    "60 children have 1 TV."
   ],
   "answer": "3/5 of 100 = 60 children",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "own", "h": 230}, {"k": "eq", "rows": ["5 equal parts = 100 children"]}], [{"k": "pie", "pies": [{"parts": [[1, "1 TV", "b"], [1, "1 TV", "b"], [1, "1 TV", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["1 TV: 3/5 of 100"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "20", "o"], [1, "20", "g"]]}]}, {"k": "eq", "rows": ["100 ÷ 5 = 20"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "eq", "rows": ["3 × 20 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "20", "b"], [1, "20", "b"], [1, "20", "b"], [1, "2 TVs", "o"], [1, "0 TVs", "g"]], "ring": [0, 1, 2]}]}, {"k": "gk", "p": [["eq", "1 TV: 3 × 20 = {b:60} children", 36]]}]]
  },
  "ido-2": {
   "goal": "We find: how many chose mango or apple.",

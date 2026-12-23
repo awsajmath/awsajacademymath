@@ -77,7 +77,8 @@
    "The volume is 20 mL."
   ],
   "answer": "20 mL",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"]]}, {"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"], ["ring", 26, 185, 50, 40]]}, [{"k": "own", "marks": [["line", 80, 204.8, 310, 204.8, "r"], ["ring", 26, 185, 50, 40]], "h": 280}, {"k": "gk", "p": [["eq", "{b:20} mL", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of water.",

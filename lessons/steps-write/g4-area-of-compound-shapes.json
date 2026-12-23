@@ -176,7 +176,8 @@
    "Add the 2 areas."
   ],
   "answer": "The area is 46 cm².",
-  "note": "The answer key is empty. The answer (46 cm²) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (46 cm²) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["A: 2 × 8 = 16 cm²"]}], [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["fill", 172.2, 146.4, 180, 150, "g"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["B: 6 × 5 = 30 cm²"]}], [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["fill", 172.2, 146.4, 180, 150, "g"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["16 + 30 = 46 cm²"]}]]
  },
  "exit-1": {
   "goal": "We find: the area of the shape.",
@@ -193,7 +194,8 @@
    "The area is 36 m²."
   ],
   "answer": "The area is 36 m².",
-  "note": "The answer key is empty. The answer (36 m²) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (36 m²) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 m", "", "", "6 m"], "cut": [[5, 2, 5, 6], [5, 2, 8, 2]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 m", "", "", "6 m"], "cut": [[5, 2, 5, 6], [5, 2, 8, 2]], "grid": true}], "h": 250}, {"k": "eq", "rows": ["8 × 6 = 48 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 4], [0, 4]], "sides": ["3 m", "4 m"], "grid": true, "c": "o", "t": "cut-out corner"}], "h": 250}, {"k": "eq", "rows": ["3 × 4 = 12 m²"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 2], [5, 2], [5, 6], [0, 6]], "sides": ["8 m", "", "3 m", "4 m", "", "6 m"]}], "h": 250}, {"k": "eq", "rows": ["48 − 12 = 36 m²"]}]]
  },
  "youdo-1": {
   "goal": "We find: the area of the shape.",

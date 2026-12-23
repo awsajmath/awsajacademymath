@@ -396,5 +396,22 @@
     ["So draw whole circles to 30. Then draw a part of a circle for the last 5. Write how many.", {"k": "own", "marks": [["path", "M185 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 214, 46, "10", "b", 24], ["path", "M257 46 a29 29 0 1 0 58 0 a29 29 0 1 0 -58 0", "o"], ["t", 286, 46, "20", "b", 24]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many circles show 20 books.",
+  "steps": [
+   "Read the key: 1 circle = 5 books.",
+   "Count in 5s. Draw 1 circle for each count: 5, 10.",
+   "Go on to 20: 15, 20. Then count the circles.",
+   "So 20 books = 4 circles."
+  ],
+  "why": "4 groups of 5 is 20.",
+  "say": [
+   "1 circle is 5 books.",
+   "I count in 5s to 20.",
+   "I draw 4 circles."
+  ],
+  "answer": "20 books = 4 circles.",
+  "keep": [{"k": "own", "marks": [["ring", 180, 92, 250, 68]]}, {"k": "own", "marks": [["path", "M184,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M256,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["t", 214, 46, "5", "b", 30], ["t", 286, 46, "10", "b", 30]]}, {"k": "own", "marks": [["path", "M184,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M256,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M328,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M400,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["t", 214, 46, "5", "b", 30], ["t", 286, 46, "10", "b", 30], ["t", 358, 46, "15", "b", 30], ["t", 430, 46, "20", "b", 30]]}, [{"k": "own", "marks": [["path", "M184,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M256,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M328,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["path", "M400,46 a30,30 0 1 0 60,0 a30,30 0 1 0 -60,0", "b"], ["t", 214, 46, "5", "b", 30], ["t", 286, 46, "10", "b", 30], ["t", 358, 46, "15", "b", 30], ["t", 430, 46, "20", "b", 30]]}, {"k": "gk", "p": [["eq", "20 books = {b:4} circles", 36]]}]]
  }
 }

@@ -401,7 +401,8 @@
    "7 + 60 = 67."
   ],
   "answer": "False. 7 + 60 = 67.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "note": "Exit answer key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 7, {}], ["eq", "60 + 7 = ?", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 7, {}], ["pv", ["Tens", "Ones"], [["6", "7"]], {}]]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "7"], ["7", "6"]], {"hl": 0, "names": ["7 + 60", "76"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "7"], ["7", "6"]], {"hl": 0, "names": ["7 + 60", "76"]}], ["eq", "7 + 60 = {b:67}", 38], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]
  },
  "youdo-3": {
   "goal": "We find: 60 + 7 = ?",

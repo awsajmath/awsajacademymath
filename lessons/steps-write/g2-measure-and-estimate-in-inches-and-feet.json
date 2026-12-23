@@ -421,5 +421,22 @@
     ["So keep jumping to 6. Write how many inches. Circle True or False.", [{"k": "own", "marks": [["path", "M76,14 Q106.0,-14 136,14", "r"], ["t", 106.0, -14.0, "1", "r", 20], ["path", "M136,14 Q166.0,-14 196,14", "r"], ["t", 166.0, -14.0, "2", "r", 20], ["t", 226, -6, "?", "r", 24]], "crop": [0, -46, 402, 188]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: about how long a guitar is.",
+  "steps": [
+   "a) 3 cm is shorter than a finger. Too short.",
+   "b) 3 inches is shorter than a hand. Too short.",
+   "d) 3 meters is longer than a bed. Too long.",
+   "So a guitar is about 3 feet long. Circle c)."
+  ],
+  "why": "A guitar is much longer than a hand and shorter than a bed. 3 feet fits.",
+  "say": [
+   "3 inches is too short.",
+   "3 meters is too long.",
+   "A guitar is about 3 feet long."
+  ],
+  "answer": "c) 3 feet",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 3 cm", "b) 3 inches", "c) 3 feet", "d) 3 meters"], {"per": 2}]]}, [{"k": "bar", "rows": [{"parts": [[3, "", "r"]], "lab": "3 cm"}, {"parts": [[7.6, "", "g"]], "lab": "3 inches"}]}, {"k": "gk", "p": [["opt", [["a) 3 cm", "dim"], ["b) 3 inches", "dim"], "c) 3 feet", "d) 3 meters"], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[3, "", "r"]], "lab": "3 cm"}, {"parts": [[7.6, "", "g"]], "lab": "3 inches"}, {"parts": [[91, "", "b"]], "lab": "3 feet"}, {"parts": [[300, "", "y"]], "lab": "3 meters"}]}, {"k": "gk", "p": [["opt", [["a) 3 cm", "dim"], ["b) 3 inches", "dim"], "c) 3 feet", ["d) 3 meters", "dim"]], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[3, "", "r"]], "lab": "3 cm"}, {"parts": [[7.6, "", "g"]], "lab": "3 inches"}, {"parts": [[91, "", "b"]], "lab": "3 feet"}, {"parts": [[300, "", "y"]], "lab": "3 meters"}]}, {"k": "gk", "p": [["opt", [["a) 3 cm", "dim"], ["b) 3 inches", "dim"], ["c) 3 feet", "now"], ["d) 3 meters", "dim"]], {"per": 2}]]}]]
  }
 }

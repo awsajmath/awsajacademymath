@@ -474,5 +474,23 @@
     ["So put the tens and the ones together. Write the total.", [{"k": "own", "marks": [["t", 32, 134, "19", "n", 24], ["t", 141, 134, "11", "n", 24], ["t", 286, 134, "36", "n", 24]], "crop": [-8, -8, 358.8, 158], "h": 140}, {"k": "gk", "p": [["pw", "?", ["50", "16"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the total of 34, 12, 21 and 23.",
+  "steps": [
+   "Split each number into tens and ones.",
+   "Add the ones: 4 + 2 + 1 + 3 = 10.",
+   "Add the tens: 30 + 10 + 20 + 20 = 80.",
+   "So 80 + 10 = 90. 34 + 12 + 21 + 23 = 90."
+  ],
+  "why": "Tens add to tens. Ones add to ones. Then we put the 2 totals together.",
+  "say": [
+   "Tens and ones.",
+   "The ones make 10.",
+   "The tens make 80.",
+   "The total is 90."
+  ],
+  "answer": "Tens: 80. Ones: 10. 80 + 10 = 90.",
+  "keep": [{"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "?", "?"]], "hc": []}, {"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "?", "10"]], "hc": [2]}, {"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "80", "10"]], "hc": [1]}, [{"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "80", "10"]], "hc": []}, {"k": "eq", "rows": ["80 + 10 = 90"]}]]
  }
 }

@@ -301,14 +301,15 @@
    "25 is 5 squared."
   ],
   "answer": "Yes. 25 = 5 × 5 = 5², so 25 is a square number.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "eq", "rows": ["? × ? = 25"]}, [{"k": "arr", "r": 5, "c": 5, "rcuts": [1, 2, 3, 4], "h": 210}, {"k": "eq", "rows": ["5 × 5 = 25"]}], {"k": "arr", "r": 5, "c": 5, "as": "sq", "top": "5", "side": "5"}, [{"k": "arr", "r": 5, "c": 5, "as": "sq", "top": "5", "side": "5", "h": 210}, {"k": "eq", "rows": ["25 = 5 × 5 = 5²"]}]]
  },
  "exit-1": {
   "goal": "We decide: what is 6², and is Nasser right that it is 12?",
   "steps": [
    "Squared means times itself, not times 2.",
    "6² means 6 × 6.",
-   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "Count in 6s, 6 times.",
    "So 6² = 6 × 6 = 36. Nasser is wrong: Nasser did 6 × 2."
   ],
   "why": "6 rows of 6 make 36. 12 is 6 × 2.",
@@ -318,7 +319,8 @@
    "Nasser did 6 × 2."
   ],
   "answer": "6² = 6 × 6 = 36, so Nasser is wrong.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "cards", "items": [["6 × 6", "6 times itself"], ["6 × 2", "6 times 2"]], "w": 2, "now": [0]}, [{"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6", "h": 210}, {"k": "eq", "rows": ["6² = 6 × 6 = ?"]}], {"k": "line", "lo": 0, "hi": 36, "step": 6, "jumps": [[0, 6, "1"], [6, 12, "2"], [12, 18, "3"], [18, 24, "4"], [24, 30, "5"], [30, 36, "6"]], "ask": [36]}, [{"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6", "h": 210}, {"k": "eq", "rows": ["6² = 6 × 6 = 36", "6 × 2 = 12"]}]]
  },
  "youdo-7": {
   "goal": "We find: why 16 is a square number.",

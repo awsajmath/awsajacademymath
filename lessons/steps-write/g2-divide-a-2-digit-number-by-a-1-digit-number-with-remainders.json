@@ -162,7 +162,8 @@
    "26 ÷ 4 = 6 r 2."
   ],
   "answer": "26 ÷ 4 = 6 r 2.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 26], "jumps": []}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"]]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 26, 28], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"]], "shade": [[24, 26, "y"]], "pts": [[26, "26", "r"]]}, [{"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 26], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"]], "shade": [[24, 26, "y"]], "pts": [[26, "26", "r"]]}, {"k": "eq", "rows": ["26 ÷ 4 = 6 r 2"]}]]
  },
  "youdo-1": {
   "goal": "We find: 19 ÷ 4 = ? r ?",
@@ -386,5 +387,23 @@
     ["So keep counting the loops. Do not forget the last one. Write how many groups.", {"k": "own", "marks": [["t", 82, -13, "1", "b", 26], ["t", 260, -13, "2", "b", 26], ["t", 204, 98, "?", "r", 28]], "crop": [-2, -30, 730, 156]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: can the remainder be 5? Then we find 23 ÷ 5.",
+  "steps": [
+   "Start with 23. Make groups of 5.",
+   "4 groups of 5 make 20. There are 3 left over.",
+   "5 left over would make 1 more group. So the remainder must be less than 5.",
+   "So circle No. 23 ÷ 5 = 4 r 3."
+  ],
+  "why": "When we divide by 5, we can have 0, 1, 2, 3 or 4 left over. 5 left over make a new group.",
+  "say": [
+   "Make groups of 5.",
+   "4 groups, 3 left over.",
+   "5 left over make 1 more group.",
+   "23 ÷ 5 = 4 r 3."
+  ],
+  "answer": "No. 23 ÷ 5 = 4 r 3.",
+  "keep": [{"k": "gk", "p": [["cu", [[23, "r"]], {"per": 10}]]}, {"k": "grp", "n": 4, "each": 5, "left": 3}, [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["3 is less than 5"]}], [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["23 ÷ 5 = 4 r 3"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  }
 }

@@ -239,21 +239,21 @@
   "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241"]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241", ["× 100", "5241??"]], "move": [0, 1]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241", ["× 100", "524,100"]], "ring": [[1, "T"], [1, "O"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["52,410", ["÷ 10", "????"]]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["52,410", ["÷ 10", "5,241"]], "move": [0, 1]}, {"k": "eq", "rows": ["5,241 × 100 = 524,100"]}]]
  },
  "exit-1": {
-  "goal": "We find: 10 × 10.",
+  "goal": "We decide: is 46 × 10 × 10 the same as 46 × 20?",
   "steps": [
-   "Write 10 in a place value chart: 1 ten.",
-   "× 10: every digit moves 1 place to the left.",
-   "1 ten becomes 1 hundred.",
-   "Write 0 in each empty place up to the ones.",
-   "So 10 × 10 = 100."
+   "46 × 10: every digit moves 1 place to the left. 46 × 10 = 460.",
+   "460 × 10: every digit moves 1 more place to the left. 460 × 10 = 4,600.",
+   "Now 46 × 20: 46 × 2 = 92, and 92 × 10 = 920.",
+   "So circle No. 46 × 10 × 10 = 4,600 and 46 × 20 = 920. × 10 × 10 is × 100, not × 20."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "why": "× 10 × 10 is the same as × 100. It is not × 20.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "10 × 10 = 100."
+   "46 × 10 × 10 = 4,600.",
+   "46 × 20 = 920.",
+   "No: × 100 is not × 20."
   ],
-  "answer": "10 × 10 = 100."
+  "answer": "No. 46 × 10 × 10 = 4,600 and 46 × 20 = 920.",
+  "keep": [[{"k": "pv", "cols": "Th H T O", "rows": [["46", "46"], ["× 10", "460"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["46 × 10 = 460"]}], [{"k": "pv", "cols": "Th H T O", "rows": [["× 10", "460"], ["× 10", "4,600"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["460 × 10 = 4,600"]}], [{"k": "eq", "rows": ["46 × 10 × 10 = 4,600", "46 × 20 = 920"]}, {"k": "cards", "items": ["Yes", "No"]}], [{"k": "eq", "rows": ["4,600 ≠ 920"]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]]
  },
  "youdo-3": {
   "goal": "We find: 39,000 ÷ 100.",

@@ -514,5 +514,22 @@
     ["So circle True or False. Then write the correct sum.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,321", "421", "438,???"]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: 625,300 − 199,999 in a quick way.",
+  "steps": [
+   "199,999 is 1 less than 200,000. Use 200,000, a round number.",
+   "Subtract 200,000 first: 625,300 − 200,000 = 425,300.",
+   "We took away 1 too many. Add 1 back.",
+   "So circle a) − 200,000, then + 1. The answer is 425,301."
+  ],
+  "why": "200,000 is 1 more than 199,999, so we take away 1 too many and add 1 back.",
+  "say": [
+   "625,300 − 200,000 = 425,300.",
+   "I took away 1 too many.",
+   "425,300 + 1 = 425,301."
+  ],
+  "answer": "a) − 200,000, then + 1. The answer is 425,301.",
+  "keep": [{"k": "eq", "rows": ["199,999 + 1 = 200,000", "199,999 = 200,000 − 1"], "size": 34}, {"k": "open", "stops": ["425,300", "", "625,300"], "jumps": [[2, 0, "− 200,000"]], "at": [0, 22, 100]}, {"k": "open", "stops": ["425,300", "?", "625,300"], "jumps": [[2, 0, "− 200,000"], [0, 1, "+ 1", "b"]], "at": [0, 22, 100]}, [{"k": "open", "stops": ["425,300", "425,301", "625,300"], "jumps": [[2, 0, "− 200,000"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100], "h": 210}, {"k": "cards", "items": ["a) − 200,000, then + 1", "b) − 200,000, then − 1", "c) − 100,000, then + 1"], "w": 1, "now": [0]}]]
  }
 }

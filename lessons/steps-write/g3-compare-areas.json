@@ -150,7 +150,8 @@
    "A > B."
   ],
   "answer": "A > B (9 > 7).",
-  "note": "The answer key is empty. The answer (A > B (9 > 7)) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (A > B (9 > 7)) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 49, 19, "3", "k", 30], ["t", 49, 49, "6", "k", 30], ["t", 49, 79, "9", "k", 30]]}, {"k": "own", "marks": [["t", 49, 19, "3", "k", 30], ["t", 49, 49, "6", "k", 30], ["t", 49, 79, "9", "k", 30], ["t", 157, 19, "4", "k", 30], ["t", 157, 49, "3", "k", 30]]}, [{"k": "own", "h": 250}, {"k": "eq", "rows": ["9 [>] 7", "A [>] B"]}]]
  },
  "exit-1": {
   "goal": "We find: the shape with the greater area.",
@@ -166,7 +167,8 @@
    "I circle B."
   ],
   "answer": "Shape B has the greater area (9).",
-  "note": "The answer key is empty. The answer (B, 9 > 8) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (B, 9 > 8) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 15, 15, "1", "k", 20], ["t", 37, 15, "2", "k", 20], ["t", 59, 15, "3", "k", 20], ["t", 81, 15, "4", "k", 20], ["t", 103, 15, "5", "k", 20], ["t", 125, 15, "6", "k", 20], ["t", 147, 15, "7", "k", 20], ["t", 169, 15, "8", "k", 20]]}, {"k": "own", "marks": [["t", 15, 15, "1", "k", 20], ["t", 37, 15, "2", "k", 20], ["t", 59, 15, "3", "k", 20], ["t", 81, 15, "4", "k", 20], ["t", 103, 15, "5", "k", 20], ["t", 125, 15, "6", "k", 20], ["t", 147, 15, "7", "k", 20], ["t", 169, 15, "8", "k", 20], ["t", 261, 15, "3", "k", 22], ["t", 261, 37, "6", "k", 22], ["t", 261, 59, "9", "k", 22]]}, [{"k": "own", "h": 220, "marks": [["ring", 240, 80, 42, 36]]}, {"k": "eq", "rows": ["9 [>] 8"]}]]
  },
  "youdo-2": {
   "goal": "We find: each area, then <, > or =.",

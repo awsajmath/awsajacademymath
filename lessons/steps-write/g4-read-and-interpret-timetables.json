@@ -608,5 +608,22 @@
     ["So count the dashes in the 08:30 column. Write how many stations.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "g"]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the time the 13:30 bus arrives at the Health center.",
+  "steps": [
+   "Find the Bus station row. Find 13:30 in that row.",
+   "This is our bus. Read down its column. Stay in this column.",
+   "Find the Health center row. Go across to our column.",
+   "So the bus arrives at the Health center at 14:20."
+  ],
+  "why": "Each column is 1 bus. Each row is 1 place.",
+  "say": [
+   "Find the bus.",
+   "Read down the column.",
+   "Stop at the Health center: 14:20."
+  ],
+  "answer": "14:20",
+  "keep": [{"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 438, 8, 116, 46]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 8, 170, 296, 46], ["arrow", 312, 216, 432, 216, "r"]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 441, 171, 110, 44], ["ring", 8, 170, 296, 46]]}]
  }
 }

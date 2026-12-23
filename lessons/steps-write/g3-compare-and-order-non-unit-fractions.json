@@ -14,7 +14,8 @@
    "The same fraction is equal."
   ],
   "answer": "5/6 > 2/6, and 3/7 = 3/7.",
-  "note": "Answer key is empty; the answer comes from the guide (5/6 > 2/6, 3/7 = 3/7). The card text does not show the fractions."
+  "note": "Answer key is empty; the answer comes from the guide (5/6 > 2/6, 3/7 = 3/7). The card text does not show the fractions.",
+  "keep": [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 210}, [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 210}, {"k": "eq", "rows": ["5/6 [>] 2/6"]}], [{"k": "frac", "items": [[3, 7, "3/7", "o"], [3, 7, "3/7", "g"]], "h": 210}, {"k": "eq", "rows": ["3/7 [=] 3/7"]}], [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 130}, {"k": "eq", "rows": ["5/6 [>] 2/6"], "size": 30, "h": 210}, {"k": "frac", "items": [[3, 7, "3/7", "o"], [3, 7, "3/7", "g"]], "h": 130}, {"k": "eq", "rows": ["3/7 [=] 3/7"], "size": 30}]]
  },
  "exit-1": {
   "goal": "We find: which is greater, 4/5 or 4/7, and why.",

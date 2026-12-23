@@ -104,8 +104,8 @@
    "Draw 2 bars. b is the short bar. a is as long as b, and 5 more.",
    "The 2 bars together make 13.",
    "Take away the extra 5: work out 13 − 5. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is b.",
-   "Add 5 to b to get a.",
+   "Share the 8 into 2 equal parts. 1 part is b.",
+   "1 part is 4. Add 5 to get a.",
    "So b = 4 and a = 9. Check: 4 + 9 = 13."
   ],
   "why": "Without the extra, the 2 bars are equal.",
@@ -115,7 +115,8 @@
    "b = 4, a = 9."
   ],
   "answer": "b = 4, a = 9.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[4, "", "b"], [5, "5", "o"]], "lab": "a"}, {"parts": [[4, "", "g"]], "lab": "b"}]}, [{"k": "bar", "rows": [{"parts": [[4, "", "b"], [5, "5", "o"]], "lab": "a"}, {"parts": [[4, "", "g"]], "lab": "b"}]}, {"k": "eq", "rows": ["a + b = 13"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[4, "?", "b"], [5, "5", "o", "x"]], "lab": "a"}, {"parts": [[4, "?", "g"]], "lab": "b"}]}, {"k": "eq", "rows": ["13 − 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[4, "?", "b"], [5, "5", "o", "x"]], "lab": "a"}, {"parts": [[4, "?", "g"]], "lab": "b"}]}, {"k": "eq", "rows": ["13 − 5 = 8", "8 ÷ 2 = ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [5, "5", "o"]], "lab": "a"}, {"parts": [[4, "4", "g"]], "lab": "b"}]}, {"k": "eq", "rows": ["a = 4 + 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [5, "5", "o"]], "lab": "a"}, {"parts": [[4, "4", "g"]], "lab": "b"}]}, {"k": "gk", "p": [["eq", "b = {b:4},  a = 4 + 5 = {b:9}", 34], ["eq", "4 + 9 = 13", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: p and q, when p + q = 30 and q is double p.",

@@ -210,7 +210,8 @@
    "7,000 ÷ 100 = 70.",
    "Ali is not right."
   ],
-  "answer": "No. 7,000 ÷ 100 = 70. Ali moved the digits only 1 place."
+  "answer": "No. 7,000 ÷ 100 = 70. Ali moved the digits only 1 place.",
+  "keep": [1, 1, 2, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["7", "0", "0", "0"], ["", "", "7", "0"], ["", "7", "0", "0"]], {"names": ["7,000", "÷ 100", "Ali"]}], ["eq", "7,000 ÷ 100 = {b:70}", 34], ["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]
  },
  "exit-0": {
   "goal": "We find: 2,300 ÷ 100.",
@@ -226,15 +227,16 @@
    "The digits move.",
    "2,300 ÷ 100 = 23."
   ],
-  "answer": "2,300 ÷ 100 = 23."
+  "answer": "2,300 ÷ 100 = 23.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "2,300"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "Th H T O", "rows": [["start", "2,300"], ["÷ 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2,300 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "2,300"], ["÷ 100", "23"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2,300 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "2,300"], ["÷ 100", "23"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2,300 ÷ 100 = {b:23}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 600 ÷ 10 and 600 ÷ 100.",
   "steps": [
    "Write 600 in a place value chart.",
-   "600 ÷ 10: digits move 1 place right. 600 ÷ 10 = 60.",
-   "600 ÷ 100: digits move 2 places right. 600 ÷ 100 = 6.",
-   "So 600 ÷ 10 = 60 and 600 ÷ 100 = 6."
+   "600 ÷ 10: every digit moves 1 place right.",
+   "600 ÷ 100: every digit moves 2 places right.",
+   "So 600 ÷ 10 = 60 and 600 ÷ 100 = 6. The digits move more places when we divide by 100."
   ],
   "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
   "say": [
@@ -242,7 +244,8 @@
    "10: 1 place. 100: 2 places.",
    "60, 6."
   ],
-  "answer": "600 ÷ 10 = 60 and 600 ÷ 100 = 6."
+  "answer": "600 ÷ 10 = 60 and 600 ÷ 100 = 6.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["start", "600"], ["", ""]], "same": true}, [{"k": "pv", "cols": "H T O", "rows": [["start", "600"], ["÷ 10", "60"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "600 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "600"], ["÷ 100", "6"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "600 ÷ 100 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "600"], ["÷ 10", "60"], ["÷ 100", "6"]], "same": true}, {"k": "gk", "p": [["eq", "600 ÷ 10 = {b:60}", 36], ["eq", "600 ÷ 100 = {b:6}", 36]]}]]
  },
  "youdo-4": {
   "goal": "We find: 2,500 ÷ 100.",
@@ -273,7 +276,8 @@
    "8 thousands become 8 tens.",
    "Circle 80."
   ],
-  "answer": "Circle b) 80."
+  "answer": "Circle b) 80.",
+  "keep": [1, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["8", "0", "0", "0"], ["", "", "8", "0"]], {"names": ["8,000", "÷ 100"]}], ["opt", [["a) 8", "dim"], ["b) 80", "now"], ["c) 800", "dim"], ["d) 8,000", "dim"]]]]}]
  },
  "youdo-3": {
   "goal": "We decide: true or false for each one.",
@@ -289,7 +293,8 @@
    "3,000 ÷ 100 = 30.",
    "True, false, true."
   ],
-  "answer": "True. False (3,000 ÷ 100 = 30). True."
+  "answer": "True. False (3,000 ÷ 100 = 30). True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False"], ["600 ÷ 100 = 6", "True"], ["3,000 ÷ 100 = 300", "False"], ["4,700 ÷ 100 = 47", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-5": {
   "goal": "We find: the missing numbers.",

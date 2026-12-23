@@ -90,7 +90,8 @@
    "5 fifths is 1."
   ],
   "answer": "The missing fractions are 3/5 and 4/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["path", "M34,30 Q70,-2 106,30", "g"], ["path", "M106,30 Q142,-2 178,30", "g"], ["path", "M178,30 Q214,-2 250,30", "g"], ["path", "M250,30 Q286,-2 322,30", "g"], ["path", "M322,30 Q358,-2 394,30", "g"]]}, {"k": "own", "marks": [["dot", 178, 34, "b"], ["path", "M178,30 Q214,-2 250,30", "r"], ["path", "M250,30 Q286,-2 322,30", "r"], ["path", "M322,30 Q358,-2 394,30", "r"]]}, {"k": "own", "marks": [["path", "M178,30 Q214,-2 250,30", "r"], ["path", "M250,30 Q286,-2 322,30", "r"], ["path", "M322,30 Q358,-2 394,30", "r"], ["t", 250, 67, "3", "b", 24], ["t", 250, 104, "5", "b", 24], ["t", 322, 67, "4", "b", 24], ["t", 322, 104, "5", "b", 24]]}]
  },
  "exit-1": {
   "goal": "We find: the fraction the arrow points to.",

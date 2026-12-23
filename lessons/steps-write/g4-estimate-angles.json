@@ -537,5 +537,22 @@
    ]
   },
   "note": "Accept an estimate from 110° to 130°."
+ },
+ "exit-0": {
+  "goal": "We find: the best estimate for the angle.",
+  "steps": [
+   "Look at the angle. Compare it with a right angle.",
+   "A right angle is 90°. This angle is bigger, so it is obtuse.",
+   "40° is smaller than 90°. 90° is a right angle. Only 1 choice is more than 90°.",
+   "So the best estimate is 140°."
+  ],
+  "why": "The angle opens more than a right angle, so it is more than 90°.",
+  "say": [
+   "Compare with 90°.",
+   "It is obtuse.",
+   "About 140°."
+  ],
+  "answer": "140°",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"]]}], [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"], [50, "", "y"]]}], [{"k": "own", "h": 140}, {"k": "gk", "p": [["opt", ["40°", "90°", ["140°", "now"]], {"per": 3}]]}]]
  }
 }

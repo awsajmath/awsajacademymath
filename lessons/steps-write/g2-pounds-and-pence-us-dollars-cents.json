@@ -301,7 +301,8 @@
    "It is 7 riyals and 65 dirhams."
   ],
   "answer": "The total is 7 riyals and 65 dirhams.",
-  "note": "Exit answer key is empty; the guide says notes 7 riyals and coins 65 dirhams."
+  "note": "Exit answer key is empty; the guide says notes 7 riyals and coins 65 dirhams.",
+  "keep": [{"k": "own", "marks": [["ring", 0, 4, 316, 62], ["t", 52, 82, "QR 5", "r", 28], ["t", 158, 82, "QR 6", "r", 28], ["t", 264, 82, "QR 7", "r", 28]], "crop": [-6, -4, 540, 112]}, {"k": "own", "marks": [["ring", 318, -2, 208, 74], ["t", 356, 90, "50", "r", 28], ["t", 430, 90, "60", "r", 28], ["t", 494, 90, "65", "r", 28]], "crop": [-6, -4, 540, 112]}, [{"k": "own", "marks": [["t", 158, 88, "QR 7", "b", 32], ["t", 425, 90, "65 dh", "b", 32]], "crop": [-6, -4, 540, 112]}, {"k": "gk", "p": [["t", "7 riyals and 65 dirhams", "b", 30]]}]]
  },
  "youdo-4": {
   "goal": "We find: the coins that make 60 dirhams.",

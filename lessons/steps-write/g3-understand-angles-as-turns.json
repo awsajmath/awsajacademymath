@@ -61,14 +61,15 @@
    "A quarter turn clockwise."
   ],
   "answer": "A quarter turn. Direction: clockwise.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 50, 48, "start", "k", 26], ["t", 128, 118, "end", "r", 26]]}, {"k": "own", "marks": [["path", "M89 89L89 5A84 84 0 0 1 173 89z", "o"], ["t", 122, 56, "1", "o", 44]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "clockwise"], ["turn", 0, -90, "counterclockwise"]]]}, [{"k": "own", "h": 210}, {"k": "gk", "p": [["clk", 3, 0, {"a": [0, 15], "r": 70}]]}], [{"k": "own", "h": 250, "marks": [["path", "M89 89L89 5A84 84 0 0 1 173 89z", "o"]]}, {"k": "gk", "p": [["eq", "{b:a quarter turn, clockwise}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: which way I face after a half turn.",
   "steps": [
    "I start facing north. Each quarter turn moves 1 letter around the circle.",
    "A half turn is 2 quarter turns.",
-   "Move 2 letters.",
+   "Move 2 letters from N: first E, then the next letter.",
    "So N, E, S. I face south."
   ],
   "why": "A half turn is 2 quarter turns, so we face the opposite way.",
@@ -78,7 +79,8 @@
    "I face south."
   ],
   "answer": "I face south.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["path", "M137.6 77.6A60 60 0 0 1 197.6 137.6", "o"], ["ring", 237, 117, 36, 40]]}, {"k": "own", "marks": [["path", "M137.6 77.6A60 60 0 0 1 197.6 137.6", "o"], ["t", 192, 83, "1", "o", 36], ["path", "M197.6 137.6A60 60 0 0 1 137.6 197.6", "o"], ["t", 192, 192, "2", "o", 36]]}, {"k": "own", "marks": [["path", "M137.6 77.6A60 60 0 0 1 197.6 137.6", "o"], ["t", 192, 83, "1", "o", 36], ["path", "M197.6 137.6A60 60 0 0 1 137.6 197.6", "o"], ["t", 192, 192, "2", "o", 36], ["ring", 237, 117, 36, 40], ["ring", 119, 236, 36, 38]]}, {"k": "own", "marks": [["arrow", 137.6, 137.6, 137.6, 226, "b"], ["ring", 119, 236, 36, 38]]}]
  },
  "ido-0": {
   "goal": "We find: the size and the direction of the turn.",

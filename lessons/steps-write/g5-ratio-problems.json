@@ -57,7 +57,8 @@
    "40 oranges."
   ],
   "answer": "40 oranges",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "4"], ["10", "?"]]}, {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "4"], ["10", "?"]], "side": [[0, 1, "× 10"]], "hc": [0]}, {"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "4"], ["10", "?"]], "side": [[0, 1, "× 10"]], "hc": [1]}, [{"k": "tab", "head": ["apples", "oranges"], "rows": [["1", "4"], ["10", "40"]], "side": [[0, 1, "× 10"]]}, {"k": "gk", "p": [["eq", "4 × 10 = {b:40} oranges", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the cows when there are 35 animals.",
@@ -74,7 +75,8 @@
    "10 cows."
   ],
   "answer": "10 cows",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "top": "35 animals"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "5", "o"], [1, "5", "o"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"], [1, "5", "g"]], "top": "35 animals"}]}, {"k": "eq", "rows": ["35 ÷ 7 = 5"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "5", "o"], [1, "5", "o"], [1, "5", "w"], [1, "5", "w"], [1, "5", "w"], [1, "5", "w"], [1, "5", "w"]], "top": "35 animals", "under": [[0, 1, "cows = ?"]]}]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "5", "o"], [1, "5", "o"], [1, "5", "w"], [1, "5", "w"], [1, "5", "w"], [1, "5", "w"], [1, "5", "w"]], "top": "35 animals", "under": [[0, 1, "10"]]}]}, {"k": "gk", "p": [["eq", "2 × 5 = {b:10} cows", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the blue beads for 8 red beads.",

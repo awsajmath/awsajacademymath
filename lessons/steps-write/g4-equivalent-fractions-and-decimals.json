@@ -281,7 +281,8 @@
    "3/5 is 0.6."
   ],
   "answer": "1/4 = 0.25 and 3/5 = 0.6.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-2": {
   "goal": "We find: 4/5 = ?/100 = ?.",

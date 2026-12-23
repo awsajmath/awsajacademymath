@@ -20,7 +20,7 @@
   "steps": [
    "There are 3 equal groups. Each group has 6.",
    "Write one 6 for each group: 6 + 6 + 6.",
-   "Count in 6s: 6, 12, 18.",
+   "Count in 6s: 6, 12, ...",
    "So 6 + 6 + 6 = 18."
   ],
   "why": "Each 6 is one group, so counting in 6s adds all the groups.",
@@ -30,14 +30,15 @@
    "Count in 6s: 6, 12, 18."
   ],
   "answer": "6 + 6 + 6 = 18",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grp", 3, 6, {"k": "ring"}]]}, [{"k": "gk", "p": [["grp", 3, 6, {"k": "ring"}]]}, {"k": "gk", "p": [["eq", "6 + 6 + 6 = [?]", 38]]}], {"k": "gk", "p": [["grp", 3, 6, {"k": "ring", "lab": ["6", "12", "?"]}]]}, [{"k": "gk", "p": [["grp", 3, 6, {"k": "ring", "lab": ["6", "12", "18"]}]]}, {"k": "gk", "p": [["eq", "6 + 6 + 6 = {b:18}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: the addition for the groups in the picture.",
   "steps": [
    "There are 3 equal groups. Each group has 5.",
    "Write one 5 for each group: 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s: 5, 10, ...",
    "So 5 + 5 + 5 = 15."
   ],
   "why": "Each 5 is one group, so counting in 5s adds all the groups.",
@@ -47,7 +48,8 @@
    "Count in 5s: 5, 10, 15."
   ],
   "answer": "5 + 5 + 5 = 15",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "crop": [0, 0, 289, 122]}, [{"k": "own", "crop": [0, 0, 289, 122]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = [?]", 38]]}], {"k": "own", "marks": [["t", 45.5, 108, "5", "b", 24], ["t", 144.5, 108, "10", "b", 24], ["t", 243.5, 108, "?", "b", 24]], "crop": [0, 0, 289, 122]}, [{"k": "own", "marks": [["t", 45.5, 108, "5", "b", 24], ["t", 144.5, 108, "10", "b", 24], ["t", 243.5, 108, "15", "b", 24]], "crop": [0, 0, 289, 122]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = {b:15}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: how many groups of 6, and how many cakes in all.",
@@ -284,7 +286,8 @@
    "4 threes make 12.",
    "2 fives make 10."
   ],
-  "answer": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3 make 12."
+  "answer": "6 + 6, 4 + 4 + 4 and 3 + 3 + 3 + 3 make 12.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["6 + 6 = 12", "now"], ["4 + 4 + 4 = 12", "now"], ["5 + 5 = 10", "dim"], ["3 + 3 + 3 + 3 = 12", "now"]], {"per": 2}]]}]
  },
  "youdo-7": {
   "goal": "We decide: are 2, 2, 2 and 3 equal groups?",

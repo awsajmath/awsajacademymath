@@ -33,11 +33,11 @@
  "exit-0": {
   "goal": "We find: how many ice creams were sold on Friday.",
   "steps": [
-   "Find the Friday row. The key: 1 star = 10.",
-   "Half a star is half of 10. That is 5.",
+   "Read the key: 1 star = 10 ice creams. Look at the Friday row.",
+   "Half a star is half of 10: 5 ice creams.",
    "The Friday row has 2 whole stars and half a star.",
-   "Count in 10s for the whole stars. Then add 5 for the half.",
-   "So 10, 20. 20 + 5 = 25. 25 ice creams were sold on Friday."
+   "Count the stars in the row: 10, 20, and the half star.",
+   "So 25 ice creams were sold on Friday."
   ],
   "why": "Each star is 10, so we count in 10s. Half a star is half of 10.",
   "say": [
@@ -47,7 +47,8 @@
    "25 ice creams were sold on Friday."
   ],
   "answer": "25 ice creams were sold on Friday.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
+  "keep": [{"k": "own", "marks": [["ring", 62, 4, 335, 50], ["ring", 4, 371, 390, 54]]}, {"k": "own", "marks": [["ring", 272, 374, 28, 46], ["t", 340, 398, "5", "b", 26]]}, {"k": "own", "marks": [["ring", 174, 374, 94, 46], ["ring", 272, 374, 28, 46]]}, {"k": "own", "marks": [["t", 197, 436, "10", "b", 24], ["t", 246, 436, "20", "b", 24], ["t", 290, 436, "+5", "b", 24]], "crop": [0, 300, 401, 149]}, [{"k": "own", "marks": [["t", 197, 436, "10", "b", 24], ["t", 246, 436, "20", "b", 24], ["t", 290, 436, "25", "b", 24]], "crop": [0, 300, 401, 149]}, {"k": "eq", "rows": ["10 + 10 + 5 = 25"]}]]
  },
  "ido-0": {
   "goal": "We find: how many ice creams were sold on Wednesday.",

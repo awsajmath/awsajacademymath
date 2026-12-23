@@ -166,7 +166,8 @@
    "It is 20 minutes past 2."
   ],
   "answer": "The time is 20 minutes past 2.",
-  "note": "Exit key is empty on the card; the time 2:20 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 2:20 is read from the card’s clock.",
+  "keep": [[{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["trk", ["5", "10", "15", "20"], {}]]}], {"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"], ["ring", 112, 63, 48, 48]]}, [{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:20} minutes past {b:2}", 38]]}]]
  },
  "youdo-1": {
   "goal": "We find: what time the clock shows.",

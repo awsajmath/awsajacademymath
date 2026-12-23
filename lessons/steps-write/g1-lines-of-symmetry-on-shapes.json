@@ -59,7 +59,8 @@
    "Both sides are the same."
   ],
   "answer": "A vertical line straight down the middle of the rectangle and of the triangle. Both sides are the same.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 126, 20, 126, 138, "b"]]}, {"k": "own", "marks": [["ring", 8, 8, 86, 140], ["fill", 18, 18, 32.75, 120, "y"], ["arrow", 34, 78, 67, 78, "b"]]}, {"k": "own", "marks": [["ring", 158, 8, 131, 140], ["path", "M223.5,18 L169,138 L223.5,138 Z", "y"], ["arrow", 203, 108, 244, 108, "b"]]}, {"k": "own", "marks": [["line", 50.75, 8, 50.75, 148, "r"], ["line", 223.5, 8, 223.5, 148, "r"]]}]
  },
  "exit-1": {
   "goal": "We decide: does this triangle have a vertical line of symmetry.",

@@ -545,5 +545,39 @@
     ["So circle the angle you can find with 540 ÷ 5. Then work it out.", [{"k": "own", "marks": [["path", "M66.5,296.0 L92.5,296.0 A26,26 0 0 0 58.5,271.3 Z", "o"], ["path", "M210.5,296.0 L218.5,271.3 A26,26 0 0 0 184.5,296.0 Z", "o"], ["path", "M255,159.0 L234.0,143.7 A26,26 0 0 0 247.0,183.7 Z", "o"], ["path", "M138.5,74.4 L117.5,89.7 A26,26 0 0 0 159.5,89.7 Z", "o"], ["path", "M22,159.0 L30.0,183.7 A26,26 0 0 0 43.0,143.7 Z", "o"], ["path", "M366.8,296 L392.8,296.0 A26,26 0 0 0 364.1,270.1 Z", "g"], ["path", "M510.8,296 L526.8,275.5 A26,26 0 0 0 484.8,296.0 Z", "p"], ["path", "M592.1,192 L588.9,166.2 A26,26 0 0 0 576.1,212.5 Z", "b"], ["path", "M577.4,72.9 L552.0,67.5 A26,26 0 0 0 580.6,98.7 Z", "r"], ["path", "M338,22 L340.7,47.9 A26,26 0 0 0 363.4,27.4 Z", "y"]], "h": 170}, {"k": "cards", "items": ["a", "b"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the sum of the angles in an octagon.",
+  "steps": [
+   "An octagon has 8 sides.",
+   "Draw lines from 1 corner to the other corners. They make 8 − 2 = 6 triangles.",
+   "The angles in each triangle add to 180°. Find 6 × 180°.",
+   "So 8 − 2 = 6 triangles and 6 × 180° = 1,080°."
+  ],
+  "why": "The 6 triangles fill the octagon, so their angles make the angles of the octagon.",
+  "say": [
+   "8 sides make 6 triangles.",
+   "Each triangle is 180°.",
+   "6 × 180° = 1,080°."
+  ],
+  "answer": "8 − 2 = 6 triangles. 6 × 180° = 1,080°.",
+  "keep": [{"k": "shape", "shapes": [{"reg": 8, "t": "8 sides"}]}, [{"k": "shape", "shapes": [{"reg": 8, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6]]}], "h": 210}, {"k": "eq", "rows": ["8 − 2 = 6 triangles"]}], [{"k": "shape", "shapes": [{"reg": 8, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6]], "t": "180° in each triangle"}], "h": 210}, {"k": "eq", "rows": ["6 × 180° = ?"]}], [{"k": "shape", "shapes": [{"reg": 8, "cut": [[0, 2], [0, 3], [0, 4], [0, 5], [0, 6]]}], "h": 210}, {"k": "eq", "rows": ["8 − 2 = 6 triangles", "6 × 180° = 1,080°"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: angle a in the regular octagon.",
+  "steps": [
+   "A regular octagon has 8 equal angles. Angle a is one of them.",
+   "The 8 angles add to 1,080°. Draw 1,080° in 8 equal parts.",
+   "Share 1,080° into 8 equal parts: 1,080° ÷ 8.",
+   "So 1,080° ÷ 8 = 135°. a = 135°."
+  ],
+  "why": "The octagon is regular, so its 8 angles are equal.",
+  "say": [
+   "8 equal angles.",
+   "They add to 1,080°.",
+   "1,080° ÷ 8 = 135°."
+  ],
+  "answer": "1,080° ÷ 8 = 135°",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"n": [8, 135, "a", "b"], "top": "1,080°"}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"n": [8, 135, "a", "b"], "top": "1,080°"}]}, {"k": "eq", "rows": ["1,080° ÷ 8 = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 109, 92, "135°", "b", 28]]}, {"k": "bar", "rows": [{"n": [8, 135, "135°", "b"], "top": "1,080°"}]}, {"k": "eq", "rows": ["1,080° ÷ 8 = 135°"]}]]
  }
 }

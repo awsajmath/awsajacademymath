@@ -96,7 +96,8 @@
    "16 − 3 = 13."
   ],
   "answer": "6 − 3 = 3. 16 − 3 = 13.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 0, {"x": 3}]]}, {"k": "gk", "p": [["tf", 6, 0, {"x": 3}], ["eq", "6 − 3 = [?]", 38]]}, {"k": "gk", "p": [["tf", 10, 0], ["tf", 0, 6], ["eq", "16 = 10 + 6", 38]]}, {"k": "gk", "p": [["tf", 10, 0], ["tf", 0, 6, {"x": 3}], ["eq", "16 − 3 = [?]", 38]]}, {"k": "gk", "p": [["tf", 10, 0], ["tf", 0, 6, {"x": 3}], ["eq", "6 − 3 = {b:3}", 34], ["eq", "16 − 3 = {b:13}", 34]]}]
  },
  "exit-1": {
   "goal": "We find: 18 − 2. We use 8 − 2 = 6.",

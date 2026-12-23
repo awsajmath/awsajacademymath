@@ -133,7 +133,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 0.405, 0.45, 0.546, 0.654.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.45", "0.654", "0.546", "0.405"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "ring": [[0, "th"]]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.450", "0.654", "0.546", "0.405"], "hl": ["h"], "ring": [[0, "h"], [3, "h"]]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.405", "0.450", "0.546", "0.654"]}, {"k": "eq", "rows": ["0.405 < 0.45 < 0.546 < 0.654"], "size": 30}]]
  },
  "youdo-4": {
   "goal": "We find: the number less than 0.7.",

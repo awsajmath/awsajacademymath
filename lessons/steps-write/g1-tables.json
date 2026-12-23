@@ -150,7 +150,8 @@
    "6 more chose chocolate."
   ],
   "answer": "13 − 7 = 6. 6 more chose chocolate.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 186, 48], ["ring", 4, 108, 186, 48]]}, {"k": "own", "marks": [["ring", 194, 56, 156, 48], ["ring", 194, 108, 156, 48]]}, {"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "13 − 7 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "6 more", "g"]]}]}, {"k": "gk", "p": [["eq", "13 − 7 = {b:6}", 38]]}]]
  },
  "wedo-0": {
   "goal": "We find: how many children chose tennis.",

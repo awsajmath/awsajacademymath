@@ -237,7 +237,7 @@
   "steps": [
    "Write 5.093 in a place value chart.",
    "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Write each missing digit in its box.",
+   "Look at the tenths, hundredths and thousandths digits. Each one goes in a box.",
    "So the boxes are 0, 9 and 3."
   ],
   "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
@@ -246,7 +246,8 @@
    "Write each digit in its box."
   ],
   "answer": "5.093 = 5 × 1 + 0 × 1/10 + 9 × 1/100 + 3 × 1/1000.",
-  "note": "Empty Exit key; the answer is worked out from the card. The 0 tenths is written as 0 × 1/10, as the card's teaching point shows."
+  "note": "Empty Exit key; the answer is worked out from the card. The 0 tenths is written as 0 × 1/10, as the card's teaching point shows.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "h": 170}, {"k": "eq", "rows": ["5.093 = 5 × 1 + ? × 1/10", "+ ? × 1/100 + ? × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "eq", "rows": ["5.093 = 5 × 1 + ? × 1/10", "+ ? × 1/100 + ? × 1/1000"], "size": 32}], [{"k": "pv", "cols": "O . t h th", "rows": ["5.093"], "hl": ["t", "h", "th"], "h": 170}, {"k": "gk", "p": [["eq", "5.093 = 5 × 1 + {b:0} × 1/10", 32], ["eq", "+ {b:9} × 1/100 + {b:3} × 1/1000", 32]]}]]
  },
  "youdo-2": {
   "goal": "We find: 3 + 0.4 + 0.06 as one number.",

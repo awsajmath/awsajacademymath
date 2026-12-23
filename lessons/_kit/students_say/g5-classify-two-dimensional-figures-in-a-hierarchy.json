@@ -20,7 +20,7 @@
   "fe0ecc02c2": "Turning a shape / does *not change* / its angles. | A rectangle has / [4] right angles.",
   "5534ba384c": "A rectangle needs / *4 right angles*. / [Not all] parallelograms have them. | All parallelograms are rectangles: / [false].",
   "8bb07d6058": "A rectangle needs / [4 right angles]. / A square has them. | A square is a rectangle / because it has / [4 right angles].",
-  "c7e3a8514f": "Every *quadrilateral* has 4 sides. / Sides and angles / give its best name. | For example: [square], / [rectangle], [trapezoid].",
+  "14ea64e799": "A rhombus has / *4 equal sides*. | All rhombuses are squares: / [false]. / A square must have / 4 [right] angles.",
   "4588cc4118": "A *parallelogram* has / 2 pairs of parallel sides, / even with another name. | I circle [A], [C] and [E].",
   "d07c122ac2": "A rhombus needs / [4 equal sides]. / Every square has them. | A square is a rhombus / because it has / [4 equal sides].",
   "490c8a0499": "This parallelogram has / no right angles. / Its sides are *not all equal*. | It is a [quadrilateral] / and a [parallelogram].",

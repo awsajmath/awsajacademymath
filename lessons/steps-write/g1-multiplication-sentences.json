@@ -139,7 +139,8 @@
    "5 × 4 = 20."
   ],
   "answer": "5 × 4 = 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide. The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide. The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 36.3, 87, "1", "b", 30], ["t", 116.89999999999999, 87, "2", "b", 30], ["t", 197.5, 87, "3", "b", 30], ["t", 278.09999999999997, 87, "4", "b", 30], ["t", 358.7, 87, "5", "b", 30]], "crop": [0, 0, 395, 102]}, [{"k": "own", "marks": [["ring", 1, 1, 70.6, 70.6]]}, {"k": "gk", "p": [["eq", "1 group: {b:4}", 38]]}], [{"k": "own"}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 4, "+4", 0], [4, 8, "+4", 0], [8, 12, "+4", 0], [12, 16, "+4", 0], [16, 20, "+4", 0]], "m": {}, "l": 4}]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "5 × 4 = {b:20}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: the groups sentence and the multiplication.",
@@ -373,5 +374,22 @@
     ["So circle the coin that is worth the most.", {"k": "own"}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: a multiplication that makes 12.",
+  "steps": [
+   "The total is 12 dots. Put them in equal groups.",
+   "Try groups of 4. Ring 4 dots at a time until none are left.",
+   "Count the groups. Each group has 4.",
+   "So 3 × 4 = 12. 2 × 6 = 12 is right too."
+  ],
+  "why": "3 groups of 4 make 12.",
+  "say": [
+   "The total is 12.",
+   "I make groups of 4.",
+   "3 groups of 4 is 12."
+  ],
+  "answer": "3 × 4 = 12 (or 4 × 3, 2 × 6, 6 × 2, 1 × 12, 12 × 1).",
+  "keep": [{"k": "gk", "p": [["cu", [[12, "r"]], {"per": 13}], ["eq", "? × ? = 12", 38]]}, {"k": "gk", "p": [["grp", 3, 4, {"k": "ring"}], ["eq", "? × ? = 12", 38]]}, {"k": "gk", "p": [["grp", 3, 4, {"k": "ring", "lab": ["1", "2", "3"]}], ["eq", "? × 4 = 12", 38]]}, {"k": "gk", "p": [["grp", 3, 4, {"k": "ring", "lab": ["1", "2", "3"]}], ["eq", "{b:3} × {b:4} = 12", 38]]}]
  }
 }

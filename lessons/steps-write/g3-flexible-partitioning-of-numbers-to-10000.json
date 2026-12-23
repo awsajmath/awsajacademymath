@@ -229,7 +229,8 @@
    "Circle False."
   ],
   "answer": "False. 50 tens = 500.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens = 100"}]]}, [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 5 × 100 = 500", 36]]}], [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 500, not 5,000", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "ido-2": {
   "goal": "We find: the value of 20 hundreds.",
@@ -260,7 +261,8 @@
    "3,200 = 3,200.",
    "302 > 32."
   ],
-  "answer": "=, >"
+  "answer": "=, >",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["opt", ["32 hundreds"], {"z": 32}], ["eq", "{b:=}", 50], ["opt", ["3,200"], {"z": 32}], {"gap": 16}], ["row", ["opt", ["30 tens + 2 ones"], {"z": 32}], ["eq", "{b:>}", 50], ["opt", ["32"], {"z": 32}], {"gap": 16}]]}]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 4,600?",

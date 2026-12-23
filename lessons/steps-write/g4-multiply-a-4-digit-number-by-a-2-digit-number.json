@@ -80,7 +80,8 @@
    "Add the 2 rows."
   ],
   "answer": "1,234 + 24,680 = 25,914. 1,234 × 21 = 25,914.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "ans": ""}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234"], "ans": ""}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234", "24,680"], "ans": ""}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234", "24,680"], "ans": "?????"}, {"k": "col", "op": "×", "rows": ["1,234", "21"], "heads": true, "more": ["1,234", "24,680"], "ans": "25,914"}]
  },
  "ido-0": {
   "goal": "We find: 2,342 × 21.",

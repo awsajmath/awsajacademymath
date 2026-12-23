@@ -60,7 +60,8 @@
    "180° − 58° = 122°."
   ],
   "answer": "a = 122°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 200}, {"k": "gk", "p": [["eq", "straight line = 180°", 38]]}], [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 200}, {"k": "gk", "p": [["eq", "180° − 58° = [?]", 38]]}], [{"k": "own", "marks": [["line", 26, 158.6, 366, 158.6, "o"]], "h": 190}, {"k": "gk", "p": [["eq", "180° − 58° = {b:122°}", 38], ["eq", "a = {b:122°}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: angle a around the point.",

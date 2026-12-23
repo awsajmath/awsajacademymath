@@ -573,5 +573,39 @@
     ["So find the longer green part. Circle that calculation.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["983 − 410", "983 − 510"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 4,560 − 917 and 4,560 − 1,380.",
+  "steps": [
+   "Both start with 4,560.",
+   "Compare what is taken away: 917 is less than 1,380.",
+   "Take away less, and more is left.",
+   "So 4,560 − 917 > 4,560 − 1,380."
+  ],
+  "why": "Both start at the same number. The smaller take-away leaves more.",
+  "say": [
+   "Both start with 4,560.",
+   "917 is less than 1,380.",
+   "4,560 − 917 is greater."
+  ],
+  "answer": "4,560 − 917 > 4,560 − 1,380",
+  "keep": [{"k": "gk", "p": [["eq", "[4,560] − 917  ?  [4,560] − 1,380", 34]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[917, "917", "r"], [3643, "?", "b"]], "top": "4,560"}, {"lab": "", "parts": [[1380, "1,380", "r"], [3180, "?", "b"]], "top": "4,560"}]}, {"k": "gk", "p": [["eq", "917 < 1,380", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[917, "917", "r"], [3643, "more left", "b"]], "top": "4,560"}, {"lab": "", "parts": [[1380, "1,380", "r"], [3180, "less left", "b"]], "top": "4,560"}]}, {"k": "gk", "p": [["eq", "Take away less: more is left.", 34]]}], {"k": "gk", "p": [["eq", "4,560 − 917 {b:>} 4,560 − 1,380", 34]]}]
+ },
+ "exit-1": {
+  "goal": "We decide: which answer is greater, 872 + 316 or 872 + 416?",
+  "steps": [
+   "Both start with 872.",
+   "Compare what is added: 316 is less than 416.",
+   "Add more, and the total is more.",
+   "So 872 + 416 is greater. Circle 872 + 416."
+  ],
+  "why": "Both start at the same number. The bigger number added makes the bigger total.",
+  "say": [
+   "Both start with 872.",
+   "416 is more than 316.",
+   "872 + 416 is greater."
+  ],
+  "answer": "872 + 416 is greater.",
+  "keep": [{"k": "gk", "p": [["eq", "[872] + 316      [872] + 416", 34]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[872, "872", "b"], [316, "316", "g"]], "top": "?"}, {"lab": "", "parts": [[872, "872", "b"], [416, "416", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "316 < 416", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[872, "872", "b"], [316, "316", "g"]], "top": "less"}, {"lab": "", "parts": [[872, "872", "b"], [416, "416", "g"]], "top": "more"}]}, {"k": "gk", "p": [["eq", "Add more: the total is more.", 34]]}], {"k": "gk", "p": [["opt", ["872 + 316", ["872 + 416", "now"]], {"per": 2}]]}]
  }
 }

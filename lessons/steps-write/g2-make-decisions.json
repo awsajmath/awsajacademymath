@@ -480,5 +480,23 @@
     ["So circle add or subtract. Write how much is left.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many boxes in all.",
+  "steps": [
+   "Read it two times. Circle 46 and 37.",
+   "37 more boxes: the parts go together. So we add.",
+   "Draw a Put together bar. The parts are 46 and 37.",
+   "Write 46 + 37 = ?",
+   "So 46 + 37 = 83. The whole is 83 boxes."
+  ],
+  "why": "The 2 parts are put together to make the whole, so we add.",
+  "say": [
+   "The parts are 46 and 37.",
+   "I need to add.",
+   "46 + 37 = 83."
+  ],
+  "answer": "Add. 46 + 37 = 83.",
+  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "?"}], ["eq", "46 + 37 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "83"}], ["eq", "46 + 37 = {b:83}", 38]]}]
  }
 }

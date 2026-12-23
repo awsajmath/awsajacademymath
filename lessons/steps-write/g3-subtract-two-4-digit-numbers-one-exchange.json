@@ -57,7 +57,8 @@
    "1 hundred = 10 tens."
   ],
   "answer": "1 hundred = 10 tens.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["t", "=", "k", 50], ["b10", 0, 10, 0]]]}, [{"k": "gk", "p": [["b10", 0, 10, 0]]}, {"k": "cards", "items": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "?"], "w": 10}], [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["t", "=", "k", 50], ["b10", 0, 10, 0]]]}, {"k": "gk", "p": [["eq", "1 hundred = {b:10} tens", 44]]}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",

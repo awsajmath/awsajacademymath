@@ -3,7 +3,7 @@ Sources: WRM Y6 Autumn Block 5 (Converting units) Step 2 teaching slides, worksh
 teaching guide (Curriculum Hub). State the fact first (“There are 1,000 m in 1 km”), then decide the direction: a big
 unit to a smaller unit gives more units, so multiply; a small unit to a bigger unit gives fewer units, so divide, by 10,
 100 or 1,000. Compare only in the same unit. A conversion ladder (km, m, cm, mm) shows × going down and ÷ going up.
-CCSS test type added (gaps_by_lesson.md, MD test Q1): convert km to m and m to cm (2 km = 2,000 m, 7 m = 700 cm) in
+CCSS test type added (gaps_by_lesson.md, MD test Q1): convert km to m and cm to m (2 km = 2,000 m, 600 cm = 6 m) in
 You Do and the exit ticket. We never say "move the decimal point" or "add a zero": the digits move to a new place
 value. US spelling (meter, liter). Test formats: compare with <, > or =, "circle all that apply", True / False,
 "Explain why". Year build yb45 (24 Nov)."""
@@ -61,7 +61,7 @@ L = dict(
              a="No. m to km is small to big, so there are fewer km: divide by 1,000 (3,000 m = 3 km)."),
     ],
     youdo=[
-        dict(stars=1, prompt="Convert.", work=frs("2 km = {B} m", "7 m = {B} cm"), a="2,000 m. 700 cm."),
+        dict(stars=1, prompt="Convert.", work=frs("2 km = {B} m", "600 cm = {B} m"), a="2,000 m. 6 m."),
         dict(stars=1, prompt="Convert.", work=frs("5 kg = {B} g", "3 L = {B} mL"), a="5,000 g. 3,000 mL."),
         dict(stars=1, prompt="Convert.", work=frs("6,000 g = {B} kg", "80 mm = {B} cm"), a="6 kg. 8 cm."),
         dict(stars=2, prompt="Convert.", work=frs("2.5 kg = {B} g", "0.5 L = {B} mL", "1.25 m = {B} cm"), a="2,500 g. 500 mL. 125 cm."),
@@ -75,7 +75,7 @@ L = dict(
              work=choices(["Dana", "Amir", "Both"]) + lines(1), a="Both. × 100 then × 10 is the same as × 1,000. 1.05 m = 1,050 mm."),
     ],
     exit=[
-        dict(wide=True, prompt="Convert.", work=fr("4 km = {B} m&nbsp;&nbsp;&nbsp; 9 m = {B} cm"), a="4,000 m. 900 cm."),
+        dict(wide=True, prompt="Convert.", work=fr("4 km = {B} m&nbsp;&nbsp;&nbsp; 900 cm = {B} m"), a="4,000 m. 9 m."),
         dict(wide=True, prompt="Which is greater: 15 cm or 1.5 m? Show how you know.", work=fr("1.5 m = {B} cm") + fr("{B} is greater."),
              a="1.5 m = 150 cm. 1.5 m is greater."),
     ],
@@ -107,7 +107,7 @@ L["guide"] = guide(
     stuck="Go back to the fact with a real object: “1 m stick = 100 cm. So 3 sticks?”",
     indep="Check every student's first ★ problem within 2 minutes. The ladder and the facts stay on the board. Place value charts on every desk.",
     skip="Protect: the facts, multiply or divide, and km to m and m to cm. Leave the car and Dana and Amir (★★★) until direction is secure.",
-    exits=["4 km = 4,000 m and 9 m = 900 cm: converts big to small.", "1.5 m = 150 cm > 15 cm: same unit before comparing."],
+    exits=["4 km = 4,000 m and 900 cm = 9 m: chooses × or ÷.", "1.5 m = 150 cm > 15 cm: same unit before comparing."],
     show="Show the flour problem. “3 bags of 200 g: how many kg? Why did we divide by 1,000 at the end?”",
     stems="“There are ___ in 1 ___, so to go from ___ to ___ I ___ by ___.” “Big to small, so I multiply.” “Small to big, so I divide.”",
     support="Conversion ladder, a place value chart, a meter stick (cm and mm), a 1 L jug, a 1 kg bag.",
@@ -154,9 +154,9 @@ attach(L, {
           "Test it: 1,000 m × 1,000 = 1,000,000 km? Too big.", "Agreeing with Ebtisam. Response: “More or fewer km than m?”", tools=[CV("km-m")]),
     ],
     "youdo": [
-        N("In this problem we convert km to m and m to cm.", "★ Big to small: multiply. 2 km = 2,000 m; 7 m = 700 cm.",
+        N("In this problem we convert km to m and cm to m.", "★ Big to small: multiply. 2 km = 2,000 m. Small to big: divide. 600 cm = 6 m.",
           "1. Say the fact. 2. Multiply by 1,000 or 100. 3. Write the unit.", "Frame: “There are 1,000 m in 1 km.”",
-          "Use the ladder.", "Writing 200 m. Response: “1 km is 1,000 m.”", tell="“Big unit to small unit: multiply.”", tools=[CV("km-m", [1, 2, 7])]),
+          "Use the ladder.", "Writing 60,000 m (multiplied both). Response: “A meter is bigger than a centimeter. Do we need more or fewer?”", tell="“Is the new unit smaller or bigger? Smaller: multiply. Bigger: divide.”", tools=[CV("km-m", [1, 2, 3])]),
         N("In this problem we convert kg and L.", "★ 5 kg = 5,000 g; 3 L = 3,000 mL.", "1. Say the fact. 2. Multiply by 1,000.",
           "Frame: “There are 1,000 g in 1 kg.”", "Use fact cards.", "Writing 500 g. Response: “1 kg is 1,000 g.”",
           tell="“Kilo means 1,000.”", tools=[CV("kg-g", [1, 5])]),
@@ -180,8 +180,8 @@ attach(L, {
           "Work both on place value charts.", "Choosing only one. Response: “Do both. Same answer?”", tell="“Try both ways.”", tools=[CV("m-cm", [1.05])]),
     ],
     "exit": [
-        N("In this problem we convert km and m.", "4,000 m; 900 cm.", "1. Multiply by 1,000 and by 100.", "Read it aloud.", "Allow the ladder.",
-          "Dividing. Note it; reteach big to small: multiply.", reveals="Converts km to m and m to cm (assessment type)."),
+        N("In this problem we convert both ways.", "4,000 m; 9 m.", ["Big to small: × 1,000.", "Small to big: ÷ 100."], "Read it aloud.", "Allow the ladder.",
+          "90,000 m (multiplied both). Response: “Is a meter bigger or smaller than a centimeter? So more or fewer?”", reveals="Chooses × or ÷ to convert km to m and cm to m."),
         N("In this problem we compare.", "1.5 m = 150 cm > 15 cm.", "1. Convert. 2. Compare.", "Read it aloud.", "Allow the ladder.",
           "Choosing 15 cm. Note it; reteach the same unit first.", reveals="Converts before comparing."),
     ],
@@ -293,7 +293,7 @@ _sb(L, {
         [{"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 4000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {"k": "convert", "pair": "km-m"}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], "moves": True}],
     ],
     "youdo": [
-        [{"k": "doublenumberline", "top": {"from": 0, "to": 7, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 7000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [7, 7000]]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 7]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [7, 7000]], "moves": True}],
+        [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "km"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "m"}, "pairs": [[1, 1000], [2, 2000], [3, 3000]]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}, {"k": "ratiotable", "rows": ["km", "m"], "pairs": [[1, 1000], [2, 2000], [3, 3000]], "moves": True}],
         [{"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 5000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [5, 5000]]}, {"k": "convert", "pair": "kg-g", "rows": [1, 5]}, {"k": "ratiotable", "rows": ["kg", "g"], "pairs": [[1, 1000], [5, 5000]], "moves": True}],
         [{"k": "doublenumberline", "top": {"from": 0, "to": 8, "step": 1, "label": "cm"}, "bottom": {"from": 0, "to": 80, "step": 10, "label": "mm"}, "pairs": [[8, 80]]}, {"k": "convert", "pair": "cm-mm", "rows": [8]}, {"k": "ratiotable", "rows": ["cm", "mm"], "pairs": [[8, 80]], "moves": True}],
         [{"k": "doublenumberline", "top": {"from": 0, "to": 3, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 3000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [2.5, 2500]]}, {"k": "convert", "pair": "kg-g", "rows": [1, 2.5]}, {"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "2.5"}],
@@ -330,7 +330,7 @@ _sst(L, {
         ({"k": "convert", "pair": "km-m", "rows": [1, 3]}, {"k": "convert", "pair": "km-m"}),
     ],
     "youdo": [
-        ({"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 7]}),
+        ({"k": "convert", "pair": "km-m", "rows": [1, 2]}, {"k": "convert", "pair": "km-m", "rows": [1, 2, 3]}),
         ({"k": "convert", "pair": "kg-g", "rows": [1, 5]}, {"k": "doublenumberline", "top": {"from": 0, "to": 5, "step": 1, "label": "kg"}, "bottom": {"from": 0, "to": 5000, "step": 1000, "label": "g"}, "pairs": [[1, 1000], [5, 5000]]}),
         ({"k": "convert", "pair": "cm-mm", "rows": [1, 8]}, {"k": "convert", "pair": "cm-mm", "rows": [8]}),
         ({"k": "pvchart", "cols": ["Th", "H", "T", "O", "t", "h"], "digits": "2.5"}, {"k": "convert", "pair": "kg-g", "rows": [1, 2.5]}),

@@ -213,7 +213,8 @@
    "A leap year has 1 more.",
    "365 + 1 = 366."
   ],
-  "answer": "True. A leap year has 366 days."
+  "answer": "True. A leap year has 366 days.",
+  "keep": [0, 1, -1, {"k": "gk", "p": [["bar", [["leap year", [[80, "365 days", "r"], [14, "1 more", "g"]]]], {"top": "366 days"}], ["eq", "{r:365} + {g:1} = {b:366}", 38], ["opt", [["True", "now"], ["False", "dim"]]]]}]
  },
  "youdo-1": {
   "goal": "We find: which month comes after June?",
@@ -391,5 +392,40 @@
     ["So read the day name at the top. Write the full name of the day.", [{"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}, {"k": "eq", "rows": ["June 15 is a ? ."]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the days in a year and in a leap year.",
+  "steps": [
+   "A year has 12 months.",
+   "Add the days in all 12 months. That is 1 year.",
+   "A leap year has 1 more day. February has 29 days, not 28.",
+   "So a year has 365 days. A leap year has 366 days."
+  ],
+  "why": "The 12 months have 365 days. A leap year has 1 more day in February: 365 + 1 = 366.",
+  "say": [
+   "A year has 365 days.",
+   "A leap year has 1 more day.",
+   "That is 366 days."
+  ],
+  "answer": "A year has 365 days. A leap year has 366 days.",
+  "keep": [{"k": "cards", "items": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "w": 6}, {"k": "cards", "items": [["Jan", "31 days"], ["Feb", "28 days"], ["Mar", "31 days"], ["Apr", "30 days"], ["May", "31 days"], ["Jun", "30 days"], ["Jul", "31 days"], ["Aug", "31 days"], ["Sep", "30 days"], ["Oct", "31 days"], ["Nov", "30 days"], ["Dec", "31 days"]], "w": 6}, {"k": "cards", "items": [["Jan", "31 days"], ["Feb", "29 days"], ["Mar", "31 days"], ["Apr", "30 days"], ["May", "31 days"], ["Jun", "30 days"], ["Jul", "31 days"], ["Aug", "31 days"], ["Sep", "30 days"], ["Oct", "31 days"], ["Nov", "30 days"], ["Dec", "31 days"]], "w": 6, "now": [1]}, {"k": "tab", "head": ["", "February", "days in all"], "rows": [["year", "28 days", "365"], ["leap year", "29 days", "366"]], "first": true, "hc": [2]}]
+ },
+ "exit-1": {
+  "goal": "We decide: <, > or = for 5 weeks and 1 month.",
+  "steps": [
+   "Change weeks to days. 1 week is 7 days. Make 5 jumps of 7.",
+   "5 × 7 = 35. 5 weeks is 35 days.",
+   "1 month has 28, 29, 30 or 31 days. Draw 2 bars: 35 days and 31 days.",
+   "So 35 is more than 31: 5 weeks > 1 month."
+  ],
+  "why": "5 weeks is 35 days. The longest month has only 31 days.",
+  "say": [
+   "1 week is 7 days.",
+   "5 weeks is 35 days.",
+   "A month has 31 days at most.",
+   "5 weeks is longer."
+  ],
+  "answer": "5 weeks > 1 month.",
+  "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ask": [35]}, [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ring": [35], "h": 210}, {"k": "eq", "rows": ["5 × 7 = 35"]}], {"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}]}, [{"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}], "h": 210}, {"k": "eq", "rows": ["5 weeks [>] 1 month"]}]]
  }
 }

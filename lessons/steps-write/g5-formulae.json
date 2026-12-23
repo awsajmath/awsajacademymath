@@ -34,8 +34,8 @@
   "steps": [
    "9h means 9 × h. Put in h = 5.",
    "9 × 5 = 45.",
-   "Add 3: 45 + 3 = 48.",
-   "So c = 48."
+   "Add 3. Work out 45 + 3.",
+   "So 45 + 3 = 48. c = 48."
   ],
   "why": "9 × 5 + 3 = 48.",
   "say": [
@@ -43,7 +43,8 @@
    "c = 48."
   ],
   "answer": "9 × 5 = 45. c = 48.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [[{"k": "gk", "p": [["eq", "c = 9 × h + 3", 38], ["eq", "h = 5", 38]]}], {"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "?", "mid": ["45"]}, {"k": "gk", "p": [["eq", "45 + 3 = [?]", 38]]}], [{"k": "mach", "in": "5", "ops": ["× 9", "+ 3"], "out": "48", "mid": ["45"]}, {"k": "gk", "p": [["eq", "c = {b:48}", 38]]}]]
  },
  "ido-1": {
   "goal": "We find: l when s = 5. The formula is l = 8s.",
@@ -609,5 +610,22 @@
     ["So multiply 10 and 25 by 2. Write c in the 2 empty boxes.", {"k": "own", "marks": [["t", 199, 100, "8", "r", 32], ["t", 199, 164, "?", "r", 32], ["t", 199, 228, "?", "r", 32]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: a formula for the cost, c.",
+  "steps": [
+   "Circle QR 3 to start and QR 2 for each km.",
+   "k km cost 2 × k. Multiply k by 2.",
+   "2 × k is 2k. Then add the QR 3 to start.",
+   "So the formula is c = 2k + 3."
+  ],
+  "why": "Each km is QR 2, and the QR 3 is paid one time.",
+  "say": [
+   "QR 2 for each km: 2k.",
+   "Add QR 3.",
+   "c = 2k + 3."
+  ],
+  "answer": "c = 2k + 3",
+  "keep": [{"k": "story", "nums": ["QR 3 to start", "QR 2 for each km"], "q": "Write a formula for the cost (c)."}, {"k": "mach", "in": "k", "ops": ["× 2", "+ 3"], "out": "c", "mid": ["?"]}, [{"k": "mach", "in": "k", "ops": ["× 2", "+ 3"], "out": "c", "mid": ["2k"]}, {"k": "gk", "p": [["eq", "c = [?]", 38]]}], [{"k": "mach", "in": "k", "ops": ["× 2", "+ 3"], "out": "c", "mid": ["2k"]}, {"k": "gk", "p": [["eq", "c = {b:2k + 3}", 38]]}]]
  }
 }

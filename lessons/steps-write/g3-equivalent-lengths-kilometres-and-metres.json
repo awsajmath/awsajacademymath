@@ -139,9 +139,9 @@
  "exit-0": {
   "goal": "We find: 7 km = ? m and 9,000 m = ? km.",
   "steps": [
-   "Big to small: multiply. Small to big: divide.",
-   "7 km: 1 km = 1,000 m. 7 × 1,000 = 7,000.",
-   "9,000 m: 1,000 m = 1 km. 9,000 ÷ 1,000 = 9.",
+   "7 km: 1 km is 1,000 m. Big unit to small unit: multiply.",
+   "Count in 1,000s, 7 times: 7 × 1,000.",
+   "9,000 m: 1,000 m is 1 km. Small unit to big unit: divide. Work out 9,000 ÷ 1,000.",
    "So 7 km = 7,000 m and 9,000 m = 9 km."
   ],
   "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
@@ -150,13 +150,14 @@
    "Small to big: divide."
   ],
   "answer": "7 km = 7,000 m and 9,000 m = 9 km.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": [["km to m", "× 1,000"], ["m to km", "÷ 1,000"]]}, [{"k": "dline", "top": ["km", 0, 1, 7], "bot": ["m", 0, "1,000", "?"], "at": [0, 1, 7], "jumps": []}, {"k": "gk", "p": [["eq", "7 × 1,000 = [?]", 36]]}], [{"k": "dline", "top": ["km", 0, 1, "?"], "bot": ["m", 0, "1,000", "9,000"], "at": [0, 1, 9], "jumps": []}, {"k": "gk", "p": [["eq", "9,000 ÷ 1,000 = [?]", 36]]}], {"k": "gk", "p": [["eq", "7 km = {b:7,000} m", 46], ["eq", "9,000 m = {b:9} km", 46]]}]
  },
  "exit-1": {
   "goal": "We find: 6,450 m = ? km ? m.",
   "steps": [
-   "Split 6,450: 6,000 and 450.",
-   "6,000 m = 6 km. 450 m are left.",
+   "Split 6,450 m: 6,000 m and 450 m.",
+   "1,000 m is 1 km. Count the 1,000s in 6,000 m. 450 m are left.",
    "So 6,450 m = 6 km 450 m."
   ],
   "why": "6 km is 6,000 m, and 6,000 + 450 = 6,450.",
@@ -166,7 +167,8 @@
    "6 km 450 m."
   ],
   "answer": "6,450 m = 6 km 450 m.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[6000, "6,000", "b"], [1000, "450", "g"]], "top": "6,450 m"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "450 m", "g"]], "top": "6,450 m", "under": [[0, 5, "6,000 m"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "450 m", "g"]], "top": "6,450 m", "under": [[0, 5, "6 km"]]}]}, {"k": "gk", "p": [["eq", "6,450 m = {b:6} km {b:450} m", 36]]}]]
  },
  "youdo-2": {
   "goal": "We find: 1 km 600 m = ? m.",

@@ -68,7 +68,8 @@
    "10 × 5 = 50."
   ],
   "answer": "(5 + 5) × 5 = 50.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "eq", "rows": ["5 + [5 × 5]", "5 + 25 = 30   ✗ not 50"]}, {"k": "eq", "rows": ["[(5 + 5)] × 5 = ?"]}, {"k": "eq", "rows": ["(5 + 5) × 5", "10 × 5 = 50   ✓"]}, {"k": "gk", "p": [["eq", "{b:(5 + 5)} × 5 = 50", 36]]}]
  },
  "ido-1": {
   "goal": "We find: 2 + 5 × 2. × is higher on the pyramid than +.",
@@ -200,7 +201,8 @@
    "25 + 117 = 142."
   ],
   "answer": "25 + 9 × 13 = 142.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["25 + [9 × 13] = ?"]}, {"k": "eq", "rows": ["25 + [9 × 13]", "9 × 13 = 117"]}, {"k": "eq", "rows": ["25 + 117 = ?"]}, [{"k": "eq", "rows": ["25 + 117 = 142"]}, {"k": "gk", "p": [["eq", "25 + 9 × 13 = {b:142}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many apples Dhiyab has.",

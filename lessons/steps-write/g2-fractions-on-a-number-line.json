@@ -74,7 +74,8 @@
    "Each interval is 1/4."
   ],
   "answer": "1/4",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["path", "M37,30 Q74,-6 111,30", "r"], ["path", "M117,30 Q154,-6 191,30", "b"], ["path", "M197,30 Q234,-6 271,30", "g"], ["path", "M277,30 Q314,-6 351,30", "o"], ["t", 74, 62, "1", "b", 26], ["t", 154, 62, "2", "b", 26], ["t", 234, 62, "3", "b", 26], ["t", 314, 62, "4", "b", 26]], "crop": [0, -6, 388, 112]}, [{"k": "own", "marks": [["path", "M37,30 Q74,-6 111,30", "r"], ["path", "M117,30 Q154,-6 191,30", "b"], ["path", "M197,30 Q234,-6 271,30", "g"], ["path", "M277,30 Q314,-6 351,30", "o"], ["t", 74, 62, "1", "b", 26], ["t", 154, 62, "2", "b", 26], ["t", 234, 62, "3", "b", 26], ["t", 314, 62, "4", "b", 26]], "crop": [0, -6, 388, 112]}, {"k": "bar", "rows": [{"n": [4, 1, "", "y"], "top": "1 whole"}]}], {"k": "own", "marks": [["path", "M37,30 Q74,-6 111,30", "r"], ["path", "M117,30 Q154,-6 191,30", "b"], ["path", "M197,30 Q234,-6 271,30", "g"], ["path", "M277,30 Q314,-6 351,30", "o"], ["t", 74, 62, "1/4", "b", 26], ["t", 154, 62, "1/4", "b", 26], ["t", 234, 62, "1/4", "b", 26], ["t", 314, 62, "1/4", "b", 26]], "crop": [0, -6, 388, 112]}]
  },
  "exit-1": {
   "goal": "We find: how many lines go inside 0 and 1.",
@@ -90,7 +91,8 @@
    "Count the lines inside."
   ],
   "answer": "4 lines",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 1, "step": 0.2, "lab": "ends"}, {"k": "line", "lo": 0, "hi": 1, "step": 0.2, "lab": "ends", "ring": [0, 1]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.2, "lab": "ends", "pts": [[0.2, "", "r"], [0.4, "", "r"], [0.6, "", "r"], [0.8, "", "r"]]}, {"k": "line", "lo": 0, "hi": 1, "step": 0.2, "lab": "ends", "pts": [[0.2, "1", "b"], [0.4, "2", "b"], [0.6, "3", "b"], [0.8, "4", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: the fraction for each interval.",

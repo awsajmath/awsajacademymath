@@ -61,6 +61,7 @@
  "warm-2": {
   "goal": "We find: the missing number in ? + 8 = 20.",
   "steps": [
+   "Draw a bar. 20 is the whole. 8 is one part.",
    "Undo + 8: take 8 away from 20.",
    "So 12 + 8 = 20."
   ],
@@ -70,7 +71,8 @@
    "Work out what is left.",
    "12 + 8 = 20."
   ],
-  "answer": "12 + 8 = 20."
+  "answer": "12 + 8 = 20.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[12, "?", "o"], [8, "8", "b"]], "top": "20"}]}, [{"k": "bar", "rows": [{"parts": [[12, "?", "o"], [8, "8", "b", "x"]], "top": "20"}]}, {"k": "eq", "rows": ["20 − 8 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [8, "8", "b"]], "top": "20"}]}, {"k": "gk", "p": [["eq", "{b:12} + 8 = 20", 36]]}]]
  },
  "exit-0": {
   "goal": "We find: n in n + 9 = 20.",
@@ -86,7 +88,8 @@
    "n = 11."
   ],
   "answer": "n = 11. Check: 11 + 9 = 20.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[11, "n", "o"], [9, "9", "b"]], "top": "20"}]}, [{"k": "bar", "rows": [{"parts": [[11, "n", "o"], [9, "9", "b", "x"]], "top": "20"}]}, {"k": "eq", "rows": ["20 − 9 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[11, "11", "o"], [9, "9", "b"]], "top": "20"}]}, {"k": "gk", "p": [["eq", "n = {b:11}", 36], ["eq", "{b:11} + 9 = 20", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: n in 7 × n = 56.",
@@ -102,7 +105,8 @@
    "n = 8."
   ],
   "answer": "n = 8. Check: 7 × 8 = 56.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"n": [7, 8, "n", "o"], "top": "56"}]}, [{"k": "bar", "rows": [{"n": [7, 8, "n", "o"], "top": "56"}]}, {"k": "eq", "rows": ["56 ÷ 7 = ?"], "size": 36}], [{"k": "bar", "rows": [{"n": [7, 8, "8", "o"], "top": "56"}]}, {"k": "gk", "p": [["eq", "n = {b:8}", 36], ["eq", "7 × {b:8} = 56", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: n in n + 4 = 11.",
@@ -341,7 +345,8 @@
    "Do × 4.",
    "24 comes out."
   ],
-  "answer": "6 × 4 = 24. The output is 24."
+  "answer": "6 × 4 = 24. The output is 24.",
+  "keep": [{"k": "mach", "in": "6", "ops": ["× 4"], "out": "?"}, [{"k": "mach", "in": "6", "ops": ["× 4"], "out": "?"}, {"k": "grp", "n": 6, "each": 4, "as": "dot"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], [{"k": "mach", "in": "6", "ops": ["× 4"], "out": "24"}, {"k": "gk", "p": [["eq", "6 × 4 = {b:24}", 36]]}]]
  },
  "youdo-7": {
   "goal": "We find: the equation for 5 boxes and 40 pens, then n.",

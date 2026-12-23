@@ -129,7 +129,8 @@
    "165 cm is left."
   ],
   "answer": "2 m = 200 cm. 200 − 35 = 165 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["2 m = 200 cm"]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "35 cm", "r"], [165, "?", "w"]], "top": "200 cm"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "35 cm", "r"], [165, "165 cm", "b"]], "top": "200 cm"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[35, "35 cm", "r"], [165, "165 cm", "b"]], "top": "200 cm"}]}, {"k": "eq", "rows": ["35 + 165 = 200 ✓"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[35, "cut off", "r"], [165, "165 cm", "b"]], "top": "200 cm"}]}, {"k": "gk", "p": [["eq", "{b:165 cm} is left", 36]]}]]
  },
  "warm-3": {
   "goal": "We find: 3,600 + 2,750.",
@@ -271,7 +272,8 @@
    "QR 22.50."
   ],
   "answer": "QR 22.50",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 ticket", "7", "50"], ["3 tickets", "21", "?"]], "first": true, "hc": [1]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "tab", "head": ["", "Riyals", "Dirhams"], "rows": [["1 ticket", "7", "50"], ["3 tickets", "21", "150"]], "first": true, "hc": [2]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["150 dh = QR 1 and 50 dh", "QR 21 + QR 1 = ?"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "QR 7.50", "g"], [1, "QR 7.50", "g"], [1, "QR 7.50", "g"]], "top": "QR 22.50"}]}, {"k": "gk", "p": [["eq", "3 × QR 7.50 = {b:QR 22.50}", 36]]}]]
  },
  "wedo-2": {
   "goal": "We decide: which choice is the volume of the box.",

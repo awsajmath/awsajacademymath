@@ -13,7 +13,8 @@
    "and all angles equal."
   ],
   "answer": "All the sides are equal and all the angles are equal.",
-  "note": "Answer key is empty; answer taken from the guide (equal; equal)."
+  "note": "Answer key is empty; answer taken from the guide (equal; equal).",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "t": "square"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", "5 cm"], "ticks": [1, 1, 1, 1]}]}, {"k": "eq", "rows": ["sides: ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "right": [0, 1, 2, 3], "ang": ["90°", "90°", "90°", "90°"]}]}, {"k": "eq", "rows": ["angles: ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3]}]}, {"k": "tab", "head": ["All the sides are", "All the angles are"], "rows": [["equal", "equal"]]}]]
  },
  "exit-1": {
   "goal": "We decide: is a shape with 5 equal sides and unequal angles regular or irregular?",
@@ -30,7 +31,8 @@
    "It is irregular."
   ],
   "answer": "The shape is irregular.",
-  "note": "Answer key is empty; answer taken from the guide (irregular)."
+  "note": "Answer key is empty; answer taken from the guide (irregular).",
+  "keep": [{"k": "cards", "items": ["regular", "irregular"]}, {"k": "tab", "head": ["Regular shape", "This shape"], "rows": [["equal sides", "?"], ["equal angles", "?"]]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [2, 7.464], [0, 4]], "ticks": [1, 1, 1, 1, 1]}]}, {"k": "tab", "head": ["Regular shape", "This shape"], "rows": [["equal sides", "yes"], ["equal angles", "?"]], "hr": [0]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [2, 7.464], [0, 4]], "ang": ["90°", "90°", "150°", "60°", "150°"]}]}, {"k": "tab", "head": ["Regular shape", "This shape"], "rows": [["equal sides", "yes"], ["equal angles", "no"]], "hr": [1]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [2, 7.464], [0, 4]], "ticks": [1, 1, 1, 1, 1], "ang": ["90°", "90°", "150°", "60°", "150°"]}]}, {"k": "cards", "items": ["regular", "irregular"], "now": [1], "dim": [0]}]]
  },
  "ido-0": {
   "goal": "We decide: is each shape, A and B, regular or irregular?",

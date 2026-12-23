@@ -14,7 +14,8 @@
    "4 sticks make a square."
   ],
   "answer": "It has 4 sides. It is a square.",
-  "note": "Answer key is empty; used the guide's 'This shows 4, square'."
+  "note": "Answer key is empty; used the guide's 'This shows 4, square'.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We decide: how to draw a rectangle on the dots.",

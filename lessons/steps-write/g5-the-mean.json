@@ -94,7 +94,8 @@
    "The mean is 6."
   ],
   "answer": "The mean is 6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, [{"k": "cards", "items": ["4", "8", "9", "3"], "w": 4}, {"k": "gk", "p": [["t", "4 numbers", "k", 30]]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, {"k": "bar", "rows": [{"n": [4, 6, "?", "o"], "top": "24"}]}, {"k": "eq", "rows": ["24 ÷ 4 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"], [8, "8", "b"], [9, "9", "g"], [3, "3", "y"]], "top": "24"}]}, {"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "top": "24"}]}, {"k": "gk", "p": [["eq", "24 ÷ 4 = {b:6}", 36]]}]]
  },
  "ido-1": {
   "goal": "We find: the mean of 3, 9, 6 and 10.",

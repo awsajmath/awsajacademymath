@@ -517,5 +517,22 @@
     ["So count the red and the blue edges. Write what Mo missed.", {"k": "own", "marks": [["line", 70.3, 52.8, 124, 75.3, "r"], ["line", 124, 75.3, 97.2, 14, "r"], ["line", 97.2, 14, 70.3, 52.8, "r"], ["line", 14, 86.4, 70.3, 52.8, "b"], ["line", 67.7, 108.9, 124, 75.3, "b"], ["line", 40.8, 47.6, 97.2, 14, "b"], ["line", 14, 86.4, 67.7, 108.9, "r"], ["line", 67.7, 108.9, 40.8, 47.6, "r"], ["line", 40.8, 47.6, 14, 86.4, "r"]]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: do all 3D shapes have at least 1 vertex?",
+  "steps": [
+   "A vertex is a corner point. A cube has 8 vertices.",
+   "Check other 3D shapes. A cone has 1 vertex. Does a sphere have one?",
+   "A sphere is round all over. It has no vertices.",
+   "So not all 3D shapes have a vertex. Circle False."
+  ],
+  "why": "One shape with no vertex is enough. A sphere has 0 vertices.",
+  "say": [
+   "A cube has 8 vertices.",
+   "A sphere has 0 vertices.",
+   "It is false."
+  ],
+  "answer": "False. A sphere has no vertices.",
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}, {"k": "gk", "p": [["row", ["sol", "cube", "8 vertices"]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "8"], ["sol", "cone", "1"], ["sol", "sphere", "?"]]]}, {"k": "gk", "p": [["row", ["sol", "sphere", "0 edges, 0 vertices"]]]}, [{"k": "gk", "p": [["row", ["sol", "sphere", "0 vertices"]]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  }
 }

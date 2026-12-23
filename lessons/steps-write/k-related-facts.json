@@ -393,5 +393,23 @@
     ["So circle Yes or No. Then finish the fact.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "13 − 4 = [?]", 44]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: which facts are true.",
+  "steps": [
+   "6 + 2 = 8. The parts are 6 and 2. The whole is 8.",
+   "Are the same 2 parts in 2 + 6 = 8?",
+   "Is the whole first in 8 − 6 = 2?",
+   "Is the whole first in 6 − 8 = 2?",
+   "So 2 + 6 = 8 and 8 − 6 = 2 are True. 6 − 8 = 2 is False."
+  ],
+  "why": "A subtract fact starts with the whole.",
+  "say": [
+   "The whole is 8.",
+   "Take away starts with the whole.",
+   "6 − 8 = 2 is false."
+  ],
+  "answer": "2 + 6 = 8 True, 8 − 6 = 2 True, 6 − 8 = 2 False",
+  "keep": [{"k": "gk", "p": [["pw", "8", ["6", "2"]]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[2] + [6] = 8", 38]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[8] − 6 = 2", 38]]}, {"k": "gk", "p": [["pw", "8", ["6", "2"]], ["eq", "[6] − 8 = 2", 38]]}, {"k": "gk", "p": [["tbl", [["2 + 6 = 8", "True"], ["8 − 6 = 2", "True"], ["6 − 8 = 2", "False"]]]]}]
  }
 }

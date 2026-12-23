@@ -124,7 +124,8 @@
    "20 miles ≈ 32 km."
   ],
   "answer": "20 miles ≈ 32 km.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: 40 km ≈ ? miles.",
@@ -141,7 +142,8 @@
    "40 km ≈ 25 miles."
   ],
   "answer": "40 km ≈ 25 miles.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We find: 20 miles ≈ ? km.",

@@ -95,7 +95,8 @@
    "The denominator stays 8."
   ],
   "answer": "5/8 + 2/8 = 7/8 (7 eighths)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["fr", [[5, 8, ""]], {"g": [0]}]]}, {"k": "gk", "p": [["fr", [[5, 8, ""]], {"g": [2]}]]}, [{"k": "gk", "p": [["fr", [[5, 8, ""]], {"g": [2]}]]}, {"k": "own", "marks": [["t", 257, 30, "?", "k", 34], ["t", 257, 82, "8", "k", 40]], "h": 170}], [{"k": "gk", "p": [["fr", [[5, 8, ""]], {"g": [2]}]]}, {"k": "own", "marks": [["t", 257, 30, "7", "b", 40], ["t", 257, 82, "8", "b", 40]], "h": 170}]]
  },
  "ido-0": {
   "goal": "We find: the total in sevenths.",

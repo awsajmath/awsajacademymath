@@ -242,7 +242,8 @@
    "20 − 12 = 8.",
    "20:40 is 8:40 p.m."
   ],
-  "answer": "20:40 is c) 8:40 p.m."
+  "answer": "20:40 is c) 8:40 p.m.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["eq", "20 − 12 = {b:8}", 34], ["row", ["dig", "20:40"], ["eq", "=", 40], ["dig", "8:40"], ["t", "p.m.", "k", 30], {"gap": 18}], ["opt", [["a) 2:40 p.m.", "dim"], ["b) 8:40 a.m.", "dim"], ["c) 8:40 p.m.", "now"], ["d) 10:40 p.m.", "dim"]], {"per": 2}]]}]
  },
  "youdo-4": {
   "goal": "We decide: is 07:00 the same as 7:00 p.m.?",
@@ -344,7 +345,8 @@
    "00:20 is 12:20 a.m."
   ],
   "answer": "00:20 is 12:20 a.m.",
-  "note": "Exit answer key is empty; 12:20 a.m. is from the guide."
+  "note": "Exit answer key is empty; 12:20 a.m. is from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [0, "00", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [0, "12 a.m.", "r"]], "jumps": []}, {"k": "gk", "p": [["row", ["dig", "00:20"], ["t", "→", "k", 40], ["dig", "?:20"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["dig", "00:20"], ["t", "=", "k", 40], ["clk", 12, 20, {"lab": "12:20 a.m."}], {"gap": 30}]]}]
  },
  "youdo-7": {
   "goal": "We decide: why ‘always subtract 12’ is wrong.",

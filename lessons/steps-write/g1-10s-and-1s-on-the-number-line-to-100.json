@@ -247,7 +247,8 @@
    "The arrow is on 53."
   ],
   "answer": "The arrow is on 53.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "own"}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "pts": [[50, "start", "r"], [53, "?"]], "jumps": [[50, 51, "+1"], [51, 52, "+1"]]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "ask": [53], "jumps": [[50, 51, "1"], [51, 52, "2"], [52, 53, "3"]]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 51, 52, 53, 60], "ring": [53], "jumps": [[50, 51, "+1"], [51, 52, "+1"], [52, 53, "+1"]]}]
  },
  "youdo-3": {
   "goal": "We find: the number the arrow points to.",

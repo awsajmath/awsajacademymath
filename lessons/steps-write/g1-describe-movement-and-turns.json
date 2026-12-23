@@ -47,7 +47,8 @@
    "Circle counterclockwise."
   ],
   "answer": "counterclockwise (a left turn is a quarter turn counterclockwise)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0], ["turn", 0, 90, "clockwise"], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0], ["turn", 0, -90, "counterclockwise"], {"gap": 50}]]}, {"k": "own"}, {"k": "gk", "p": [["row", ["turn", 0, 90, "clock hands: right"], ["turn", 0, -90, "turn left"], {"gap": 50}]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["clockwise", ["counterclockwise", "now"]], {"per": 2}]]}]]
  },
  "pre-0": {
   "goal": "We find: how many squares does the token move.",

@@ -153,7 +153,8 @@
    "The 3rd angle is 65°."
   ],
   "answer": "The 3rd angle is 65° (180 − 45 − 70 = 65).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "rule", "hi": 6, "unit": "cm", "obj": [0, 5, "5 cm"]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, {"k": "angle", "from": 110, "parts": [[70, "70°", "g"]], "prot": "l"}, {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "?"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "?"]}]}, {"k": "gk", "p": [["eq", "180 − 45 − 70 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "65°"]}]}, {"k": "gk", "p": [["eq", "180 − 45 − 70 = {b:65}", 38]]}]]
  },
  "youdo-2": {
   "goal": "We find: how to draw a 7 cm line with a 70° angle at one end.",
@@ -548,5 +549,23 @@
     ["So choose the rectangle with a perimeter of 14. Draw it on the squared paper.", [{"k": "own", "marks": [], "h": 190}, {"k": "tab", "head": ["Rectangle", "Area", "Perimeter"], "rows": [["12 by 1", "12", "26"], ["6 by 2", "12", "16"], ["4 by 3", "12", "?"]]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: which tool draws a 45° angle?",
+  "steps": [
+   "We want to draw a 45° angle. We need a tool that shows degrees.",
+   "A ruler shows cm. It draws straight lines.",
+   "Squared paper shows squares. It does not show degrees.",
+   "A protractor shows degrees, from 0 to 180.",
+   "So circle b) a protractor."
+  ],
+  "why": "Angles are measured in degrees, and a protractor shows degrees.",
+  "say": [
+   "A ruler is for length.",
+   "A protractor is for angles.",
+   "I circle b."
+  ],
+  "answer": "b) a protractor",
+  "keep": [{"k": "gk", "p": [["opt", ["a) a ruler", "b) a protractor", "c) squared paper"], {"per": 3, "z": 26}]]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]]}, {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "6 cm"]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [6, 1], [6, 4], [1, 4]], "c": "g"}]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, {"k": "gk", "p": [["opt", ["a) a ruler", ["b) a protractor", "now"], "c) squared paper"], {"per": 3, "z": 26}]]}]]
  }
 }

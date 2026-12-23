@@ -111,7 +111,13 @@
    "0, −4, −8 and −12."
   ],
   "answer": "0, −4, −8, −12",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "pic": {
+   "fp": "14mgt7y",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [4, 8], "ask": [0, -4, -8, -12], "ring": [4, 8]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [4, 8], "ask": [0, -4, -8, -12], "jumps": [[8, 4, "−4"]]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "lab": [0, 4, 8], "ask": [-4, -8, -12], "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]]}, {"k": "line", "lo": -12, "hi": 8, "step": 4, "ask": [], "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]]}, [{"k": "line", "lo": -12, "hi": 8, "step": 4, "jumps": [[8, 4, "−4"], [4, 0, "−4"], [0, -4, "−4"], [-4, -8, "−4"], [-8, -12, "−4"]], "ring": [0, -4, -8, -12]}, {"k": "gk", "p": [["eq", "8, 4, {b:0}, {b:−4}, {b:−8}, {b:−12}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the next 3 numbers after −20, −15, −10.",

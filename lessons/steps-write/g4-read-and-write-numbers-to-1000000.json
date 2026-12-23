@@ -46,10 +46,10 @@
  "exit-0": {
   "goal": "We find: 207,045 in expanded form and in words.",
   "steps": [
-   "Split 207,045 at the comma: 207 and 045.",
+   "Write 207,045 in a place value chart. Split it at the comma: 207 and 045.",
    "207 is two hundred seven: say thousand.",
    "045 is forty-five.",
-   "Write what each digit that is not 0 is worth.",
+   "4 digits are not 0. What is each one worth?",
    "So 207,045 is two hundred seven thousand, forty-five. 207,045 = 200,000 + 7,000 + 40 + 5."
   ],
   "why": "Read each group of 3, then say its name.",
@@ -59,14 +59,15 @@
    "Say thousand."
   ],
   "answer": "two hundred seven thousand, forty-five. 207,045 = 200,000 + 7,000 + 40 + 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"], "hl": ["HTh", "TTh", "Th"]}, {"k": "gk", "p": [["t", "two hundred seven thousand", "k", 26]]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"], "hl": ["H", "T", "O"]}, {"k": "gk", "p": [["t", "forty-five", "k", 26]]}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"], "ring": [[0, "HTh"], [0, "Th"], [0, "T"], [0, "O"]]}, {"k": "eq", "rows": ["207,045 = ? + ? + ? + ?"], "size": 30}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["207,045"]}, {"k": "eq", "rows": ["200,000 + 7,000 + 40 + 5"], "size": 30}, {"k": "gk", "p": [["t", "two hundred seven thousand, forty-five", "b", 26]]}]]
  },
  "exit-1": {
   "goal": "We find: three hundred six thousand, fifteen in standard form.",
   "steps": [
-   "Three hundred six thousand: 306 before the comma.",
-   "Fifteen needs 3 digits after the comma: 0, 1, 5.",
-   "So the number is 306,015."
+   "Three hundred six thousand: write 306 before the comma.",
+   "Fifteen is 1 ten and 5 ones. There must be 3 digits after the comma. What goes in the hundreds?",
+   "So write 0 in the hundreds. The number is 306,015."
   ],
   "why": "After the comma there are always 3 digits; 0 holds the hundreds.",
   "say": [
@@ -75,7 +76,8 @@
    "306,015."
   ],
   "answer": "306,015",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["three hundred six thousand", "fifteen"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,???"], "hl": ["HTh", "TTh", "Th"]}], {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,?15"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,015"]}, {"k": "tab", "head": ["three hundred six thousand", "fifteen"], "rows": [["306", "015"]]}]]
  },
  "ido-0": {
   "goal": "We find: 481,384 in words.",

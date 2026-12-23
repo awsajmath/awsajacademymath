@@ -14,7 +14,8 @@
    "It is one fourth: 1/4."
   ],
   "answer": "Color 1 of the 4 equal parts, and write 1/4.",
-  "note": "The answer key is empty; the answer 1/4 is from the guide."
+  "note": "The answer key is empty; the answer 1/4 is from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 49, 49, "1", "k", 25], ["t", 139, 49, "2", "k", 25], ["t", 229, 49, "3", "k", 25], ["t", 319, 49, "4", "k", 25]]}, {"k": "own", "marks": [["fill", 6, 6, 87, 86, "b"]]}, [{"k": "own", "marks": [["fill", 6, 6, 87, 86, "b"]]}, {"k": "gk", "p": [["eq", "?/4", 60]]}], [{"k": "own", "marks": [["fill", 6, 6, 87, 86, "b"]]}, {"k": "gk", "p": [["eq", "{b:1/4}", 60]]}]]
  },
  "exit-1": {
   "goal": "We decide: does this show a fourth?",

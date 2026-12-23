@@ -301,7 +301,8 @@
    "20 is 2 tens, 0 ones."
   ],
   "answer": "20 is 2 tens and 0 ones.",
-  "note": "Exit answer key is empty; the answer is worked out from the guide."
+  "note": "Exit answer key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 114, 116, "1 ten", "b", 26], ["t", 364, 116, "1 ten", "b", 26]], "crop": [0, 0, 478, 132]}, [{"k": "own", "marks": [["t", 114, 116, "1 ten", "b", 26], ["t", 364, 116, "1 ten", "b", 26]], "crop": [0, 0, 478, 132], "h": 130}, {"k": "gk", "p": [["t", "extra counters: none", "k", 28]]}], [{"k": "own", "marks": [["t", 114, 116, "1 ten", "b", 26], ["t", 364, 116, "1 ten", "b", 26]], "crop": [0, 0, 478, 132], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "0"]]]]}], [{"k": "own", "marks": [["t", 114, 116, "1 ten", "b", 26], ["t", 364, 116, "1 ten", "b", 26]], "crop": [0, 0, 478, 132], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]], ["eq", "20 = {b:2} tens and {b:0} ones", 32]]}]]
  },
  "youdo-3": {
   "goal": "We find: the number on the 2 full ten frames.",

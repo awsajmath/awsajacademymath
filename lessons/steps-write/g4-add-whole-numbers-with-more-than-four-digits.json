@@ -97,7 +97,8 @@
    "32,461 + 4,352 = 36,813."
   ],
   "answer": "32,461 + 4,352 = 36,813.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "carry": {}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "____3", "hi": [0], "carry": {}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "___13", "hi": [1], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "__813", "hi": [2], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "36,813", "hi": [3, 4], "carry": {"2": "1"}}, {"k": "col", "op": "+", "rows": ["32,461", "4,352"], "heads": true, "ans": "36,813", "carry": {"2": "1"}}]
  },
  "exit-1": {
   "goal": "We find: 54,937 + 23,592.",

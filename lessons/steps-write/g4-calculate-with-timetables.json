@@ -554,5 +554,22 @@
     ["So write the train. Find when it leaves Al Wakra. Jump to 11:00, then to the end.", [{"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}, {"k": "open", "stops": ["?", "11:00", "?"], "at": [0, 40, 55], "jumps": [[0, 1, "? min"], [1, 2, "? min"]]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: the time of the next bus at the Souq.",
+  "steps": [
+   "Find the Souq row.",
+   "Read the times in this row: 07:58 and 08:23. Bus C does not stop there.",
+   "It is 08:20 now. 07:58 is before 08:20, so that bus is gone.",
+   "So the first time after 08:20 is 08:23. The next bus is at 08:23."
+  ],
+  "why": "The next bus is the first time after now in the Souq row.",
+  "say": [
+   "It is 08:20.",
+   "07:58 is before 08:20.",
+   "The next bus is at 08:23."
+  ],
+  "answer": "The next bus is at 08:23.",
+  "keep": [{"k": "own", "marks": [["ring", 5, 122, 447, 54]]}, {"k": "own", "marks": [["ring", 193, 124, 124, 50], ["ring", 325, 124, 124, 50]]}, [{"k": "own", "h": 230, "marks": [["x", 200, 128, 110, 42]]}, {"k": "open", "stops": ["07:58", "08:20 now", "08:23"], "jumps": []}], [{"k": "own", "h": 230, "marks": [["x", 200, 128, 110, 42], ["ring", 325, 124, 124, 50]]}, {"k": "open", "stops": ["07:58", "08:20 now", "08:23"], "jumps": [[1, 2, "next bus"]]}]]
  }
 }

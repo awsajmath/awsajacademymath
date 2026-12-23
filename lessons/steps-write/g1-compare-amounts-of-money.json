@@ -137,7 +137,8 @@
    "9 is less than 20.",
    "Write the sign <."
   ],
-  "answer": "QR 10 and 9 dh < QR 10 and 20 dh."
+  "answer": "QR 10 and 9 dh < QR 10 and 20 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["A", "10", "9"], ["B", "10", "20"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "{r:QR 10 and 9 dh}  <  {b:QR 10 and 20 dh}", 32]]}]
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the two amounts.",
@@ -153,7 +154,8 @@
    "20 is less than 27.",
    "Write the sign <."
   ],
-  "answer": "QR 3 and 20 dh < QR 3 and 27 dh."
+  "answer": "QR 3 and 20 dh < QR 3 and 27 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 3 and 20 dh"], {"z": 28}], ["eq", "{b:<}", 50], ["opt", ["QR 3 and 27 dh"], {"z": 28}], {"gap": 16}]]}]
  },
  "wedo-2": {
   "goal": "We decide: who has more, Bilal or Amal?",
@@ -476,5 +478,22 @@
     ["So circle Yes or No. Use the bars to tell why.", [{"k": "own", "h": 170, "crop": [-8, -8, 482, 220]}, {"k": "gk", "p": [["bar", [["A", [[5, "5", "y"], [5, "5", "y"], [5, "5", "y"], [5, "5", "y"]]], ["B", [[25, "25", "o"], [10, "10", "g"]]]], {}], ["opt", ["Yes", "No"], {}]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 2 pairs of amounts.",
+  "steps": [
+   "Look at the first pair. Compare the riyals: 4 and 7.",
+   "Look at the second pair. The riyals are the same: 8 and 8.",
+   "The riyals are the same, so compare the dirhams: 30 and 3.",
+   "So QR 4 and 15 dh < QR 7 and 15 dh. QR 8 and 30 dh > QR 8 and 3 dh."
+  ],
+  "why": "Compare the riyals first. If they are the same, compare the dirhams.",
+  "say": [
+   "Compare the riyals.",
+   "If they are the same,",
+   "compare the dirhams."
+  ],
+  "answer": "QR 4 and 15 dh < QR 7 and 15 dh. QR 8 and 30 dh > QR 8 and 3 dh.",
+  "keep": [{"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 4 and 15 dh", "4", "15"], ["QR 7 and 15 dh", "7", "15"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 2], [2, 2]]}]]}, {"k": "gk", "p": [["eq", "QR 4 and 15 dh {b:<} QR 7 and 15 dh", 32], ["eq", "QR 8 and 30 dh {b:>} QR 8 and 3 dh", 32]]}]
  }
 }

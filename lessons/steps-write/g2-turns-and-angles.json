@@ -112,7 +112,8 @@
    "Aisha faces E."
   ],
   "answer": "Aisha faces E.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["opt", ["N", "E", "S", "W"], {"per": 4}]]}, {"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0, 0, 0, 1.6, ""]]}, {"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0.4, 2, 2, 0.4, ""], [2, -0.4, 0.4, -2, ""], [-0.4, -2, -2, -0.4, ""], [-2, 0.4, -0.4, 2, ""]]}, {"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0, 0, 0, 1.6, ""], [0.4, 2, 2, 0.4, ""]]}, [{"k": "grid", "x": [-3, 3], "y": [-3, 3], "noax": true, "pts": [[0, 2, "N", "b"], [2, 0, "E", "b"], [0, -2, "S", "b"], [-2, 0, "W", "b"]], "arrows": [[0, 0, 1.6, 0, ""]], "h": 230}, {"k": "gk", "p": [["opt", ["N", ["E", "now"], "S", "W"], {"per": 4}]]}]]
  },
  "exit-1": {
   "goal": "We decide: which turn is 12 to 9.",

@@ -62,7 +62,8 @@
    "The ones stay apart."
   ],
   "answer": "3a + 2 + a + a = 5a + 2.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "cards", "items": ["3a", ["2", "ones"], "a", "a"], "now": [0, 2, 3]}, [{"k": "bar", "rows": [{"lab": "a terms", "parts": [[1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"]], "top": "3a + a + a"}, {"lab": "ones", "parts": [[1, "1", "y"], [1, "1", "y"]]}]}, {"k": "gk", "p": [["eq", "3 + 1 + 1 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "a terms", "parts": [[1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"]], "top": "?"}, {"lab": "ones", "parts": [[1, "1", "y"], [1, "1", "y"]]}]}, {"k": "gk", "p": [["t", "2 ones stay apart", "k", 28]]}], [{"k": "bar", "rows": [{"lab": "a terms", "parts": [[1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"], [1, "a", "b"]], "top": "5a"}, {"lab": "ones", "parts": [[1, "1", "y"], [1, "1", "y"]]}]}, {"k": "gk", "p": [["eq", "3a + 2 + a + a = {b:5a + 2}", 34]]}]]
  },
  "wedo-3": {
   "goal": "We find: 3y + 4 + 2y in its simplest form.",
@@ -584,5 +585,22 @@
     6
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: an expression for each one.",
+  "steps": [
+   "y is a number we do not know. Draw a bar for y.",
+   "5 more than y: add 5 to the bar.",
+   "Double y: draw 2 bars of y.",
+   "So 5 more than y = y + 5, and double y = 2y."
+  ],
+  "why": "More than means add. Double means 2 times.",
+  "say": [
+   "5 more: add 5.",
+   "Double: 2 times.",
+   "y + 5 and 2y."
+  ],
+  "answer": "5 more than y = y + 5. Double y = 2y.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[10, "y", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[10, "y", "b"], [5, "5", "r"]]}]}, {"k": "gk", "p": [["eq", "5 more than y = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[10, "y", "b"], [10, "y", "b"]]}]}, {"k": "gk", "p": [["eq", "double y = [?]", 38]]}], {"k": "gk", "p": [["eq", "5 more than y = {b:y + 5}", 42], ["eq", "double y = {b:2y}", 42]]}]
  }
 }

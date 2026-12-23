@@ -14,7 +14,8 @@
    "3 × 4 × 5 = 60."
   ],
   "answer": "3 × 4 × 5 = 60.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 80, 8, 130, 58]]}, [{"k": "own", "marks": [["ring", 80, 8, 130, 58]], "h": 140}, {"k": "gk", "p": [["eq", "4 × 5 = 20", 36]]}], [{"k": "own", "marks": [["ring", 80, 8, 130, 58]], "h": 140}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "20 × 3 = 60", 36]]}], [{"k": "own", "marks": [["ring", 80, 8, 130, 58], ["t", 311, 37, "60", "b", 68]], "h": 140}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "3 × 4 × 5 = {b:60}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is 2 × 7 × 4 = 4 × 7 × 2 true or false?",

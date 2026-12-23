@@ -44,7 +44,8 @@
    "The denominator stays 8."
   ],
   "answer": "4/8",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3/8 + 1/8 = ?/8"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3/8 + 1/8 = 4/8"]}]]
  },
  "exit-1": {
   "goal": "We find: 3/5 + 4/5.",
@@ -63,7 +64,8 @@
    "5 fifths make 1 whole."
   ],
   "answer": "7/5 = 1 2/5",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}, {"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3/5 + 4/5 = ?/5"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"]], "top": "1 whole"}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["5/5 = 1 whole"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}], "h": 210}, {"k": "eq", "rows": ["3/5 + 4/5 = 7/5 = 1 2/5"]}]]
  },
  "ido-0": {
   "goal": "We find: 2/7 + 4/7.",

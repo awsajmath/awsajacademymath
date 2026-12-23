@@ -128,7 +128,8 @@
    "2.4 ÷ 0.3 = 8."
   ],
   "answer": "24 ÷ 3 = 8, so 2.4 ÷ 0.3 = 8.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["divisor", "0.3"], ["× 10", "3"]], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["", "2.4"], ["× 10", "24"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2.4 ÷ 0.3 = [?]", 46], ["eq", "24 ÷ 3 = [?]", 46]]}, [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = [?]", 38]]}], [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = {b:8}", 38], ["eq", "2.4 ÷ 0.3 = {b:8}", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: how many 0.2s are in 1.",
@@ -271,7 +272,8 @@
    "Now I divide 27 by 9.",
    "2.7 ÷ 0.9 = 3."
   ],
-  "answer": "27 ÷ 9 = 3. 2.7 ÷ 0.9 = 3."
+  "answer": "27 ÷ 9 = 3. 2.7 ÷ 0.9 = 3.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["tbl", [["", "divided by", "answer"], ["2.7", "0.9", "3"], ["× 10", "× 10", "same"], ["27", "9", "3"]], {"hl": [[3, 0], [3, 1], [3, 2]]}], ["eq", "27 ÷ 9 = {b:3}", 34], ["eq", "2.7 ÷ 0.9 = {b:3}", 34]]}]
  },
  "exit-1": {
   "goal": "We find: how many 0.2s are in 0.6.",

@@ -659,5 +659,38 @@
     ["So can it stack too? Circle Yes or No.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the odd one out.",
+  "steps": [
+   "Name each shape: cube, cube, cube, cylinder.",
+   "3 shapes are cubes. Look for the one that is not a cube.",
+   "So the cylinder is the odd one out. Circle the 4th shape."
+  ],
+  "why": "The other 3 shapes are cubes.",
+  "say": [
+   "Cube, cube, cube, cylinder.",
+   "3 are cubes.",
+   "The cylinder is different."
+  ],
+  "answer": "The cylinder, the 4th shape",
+  "keep": [{"k": "own", "marks": [["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}, {"k": "own", "marks": [["ring", 10, 0, 348, 128], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}, {"k": "own", "marks": [["ring", 376, -2, 110, 130], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}]
+ },
+ "exit-1": {
+  "goal": "We find: which shapes are spheres and which are cylinders.",
+  "steps": [
+   "Look at each shape. Balls are spheres. Cans are cylinders.",
+   "A and C are spheres. Write A and C in spheres.",
+   "B and D are cylinders. Write B and D in cylinders.",
+   "So spheres: A, C. Cylinders: B, D."
+  ],
+  "why": "A sphere is round all over. A cylinder has 2 flat circles.",
+  "say": [
+   "I name each shape.",
+   "A and C are spheres.",
+   "B and D are cylinders."
+  ],
+  "answer": "Spheres: A, C. Cylinders: B, D.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 32, 72, 112], ["ring", 184, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40]]}, {"k": "own", "marks": [["ring", 96, 32, 72, 112], ["ring", 272, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}, {"k": "own", "marks": [["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}]
  }
 }

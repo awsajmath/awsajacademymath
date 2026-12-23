@@ -16,7 +16,8 @@
    "I color 1."
   ],
   "answer": "The rectangle is split into 4 equal parts, and 1 part is colored.",
-  "note": "The answer key is empty; the answer (4 equal parts, 1 colored) is from the guide."
+  "note": "The answer key is empty; the answer (4 equal parts, 1 colored) is from the guide.",
+  "keep": [-1, -1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We decide: is a fourth colored?",
@@ -34,7 +35,8 @@
    "I circle Yes."
   ],
   "answer": "Yes, a fourth is colored.",
-  "note": "The answer key is empty; the answer Yes is from the guide."
+  "note": "The answer key is empty; the answer Yes is from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "ido-0": {
   "goal": "We find: how to split the circle into 4 equal parts with 2 lines.",

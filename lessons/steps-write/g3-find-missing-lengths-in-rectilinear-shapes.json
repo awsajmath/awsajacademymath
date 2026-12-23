@@ -608,5 +608,38 @@
     ["So finish the sentence. Is the ? side a part or the whole? Then subtract.", [{"k": "own", "marks": [["ring", 448.2, 106.0, 44, 44]], "h": 160}, {"k": "cards", "items": ["part", "whole", "13 − 9 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the missing side.",
+  "steps": [
+   "Find the whole. The bottom side is 6 cm.",
+   "Find the part. The top side is 4 cm.",
+   "So 6 − 4 = 2. The missing side is 2 cm."
+  ],
+  "why": "The top side and the missing side together are as long as the bottom side.",
+  "say": [
+   "The whole is 6 cm.",
+   "One part is 4 cm.",
+   "6 − 4 = 2."
+  ],
+  "answer": "2 cm",
+  "keep": [{"k": "own", "marks": [["ring", 212, 316, 100, 46]]}, {"k": "own", "marks": [["ring", 212, 316, 100, 46], ["ring", 162, 6, 100, 46]]}, {"k": "own", "marks": [["fill", 340, 102, 60, 44, "w"], ["t", 366, 128, "2 cm", "b", 36]]}]
+ },
+ "exit-1": {
+  "goal": "We find: the missing side on the left.",
+  "steps": [
+   "The missing side goes up and down, on the left.",
+   "Find the 2 sides on the right that go up and down: 4 cm and 3 cm.",
+   "Together they are as long as the missing side. Add: 4 + 3.",
+   "So 4 + 3 = 7. The missing side is 7 cm."
+  ],
+  "why": "The 2 short vertical sides on the right are as long as the left side.",
+  "say": [
+   "I find the vertical sides.",
+   "4 + 3 = 7.",
+   "The missing side is 7 cm."
+  ],
+  "answer": "The missing side is 7 cm.",
+  "keep": [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"]]}, {"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]]}, [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = [?]", 36]]}], [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"], ["fill", 50, 150, 54, 52, "w"], ["t", 58, 176, "7 cm", "b", 30]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7} cm", 36]]}]]
  }
 }

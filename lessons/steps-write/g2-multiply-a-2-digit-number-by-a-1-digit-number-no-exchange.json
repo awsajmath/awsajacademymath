@@ -96,8 +96,8 @@
   "steps": [
    "Partition 23: 20 + 3.",
    "2 × 20 = 40. 2 × 3 = 6.",
-   "40 + 6 = 46.",
-   "So 23 × 2 = 46."
+   "Add the parts: 40 + 6.",
+   "So 40 + 6 = 46, and 23 × 2 = 46."
   ],
   "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 23.",
   "say": [
@@ -106,15 +106,16 @@
    "Add the parts: 46."
   ],
   "answer": "2 × 20 = 40. 2 × 3 = 6. 23 × 2 = 46.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}], ["eq", "23 = {b:20} + {r:3}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 2, 3], ["b10", 0, 2, 3]]]}, {"k": "gk", "p": [["eq", "2 × {b:20} = 40     2 × {r:3} = 6", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 3], ["b10", 0, 2, 3]]]}, {"k": "gk", "p": [["eq", "40 + 6 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 2, 3], ["b10", 0, 2, 3]]]}, {"k": "gk", "p": [["eq", "40 + 6 = {b:46}", 32], ["eq", "23 × 2 = {b:46}", 32]]}]]
  },
  "exit-1": {
   "goal": "We find: 14 × 2 = .",
   "steps": [
    "Partition 14: 10 + 4.",
    "4 × 2 = 8. 10 × 2 = 20.",
-   "8 + 20 = 28.",
-   "So 14 × 2 = 28."
+   "Add the parts: 20 + 8.",
+   "So 20 + 8 = 28, and 14 × 2 = 28."
   ],
   "why": "Multiplying each part by 2 and adding gives the same as multiplying all of 14.",
   "say": [
@@ -123,7 +124,8 @@
    "Add the parts: 28."
   ],
   "answer": "14 × 2 = 28.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 1, 4, {"lab": "14"}], ["eq", "14 = {b:10} + {r:4}", 34]]}, [{"k": "gk", "p": [["col", ["b10", 0, 1, 4], ["b10", 0, 1, 4]]]}, {"k": "gk", "p": [["eq", "{r:4} × 2 = 8     {b:10} × 2 = 20", 30]]}], [{"k": "gk", "p": [["col", ["b10", 0, 1, 4], ["b10", 0, 1, 4]]]}, {"k": "gk", "p": [["eq", "20 + 8 = ?", 32]]}], [{"k": "gk", "p": [["col", ["b10", 0, 1, 4], ["b10", 0, 1, 4]]]}, {"k": "gk", "p": [["eq", "20 + 8 = {b:28}", 32], ["eq", "14 × 2 = {b:28}", 32]]}]]
  },
  "ido-1": {
   "goal": "We find: 24 × 2 = .",

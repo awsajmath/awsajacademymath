@@ -320,25 +320,27 @@
    "8, 16 and 24."
   ],
   "answer": "The first 3 common multiples of 4 and 8 are 8, 16 and 24.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "", "", "", "", "", ""]], "first": true, "ring": []}, {"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "4", "8", "12", "16", "20", "24"]], "first": true, "ring": []}, {"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "4", "8", "12", "16", "20", "24"]], "first": true, "ring": [[0, 2], [1, 2], [0, 4], [1, 4], [0, 6], [1, 6]]}, [{"k": "tab", "rows": [["8s", "", "8", "", "16", "", "24"], ["4s", "4", "8", "12", "16", "20", "24"]], "first": true, "ring": [[0, 2], [1, 2], [0, 4], [1, 4], [0, 6], [1, 6]]}, {"k": "gk", "p": [["eq", "both: {b:8, 16, 24}", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: in how many days Nia and Khadija next play on the same day.",
   "steps": [
-   "Same day means the first common multiple of 4 and 6.",
-   "Count in 6s: 6, 12.",
-   "Check each in the 4s: 4, 8, 12.",
-   "12 is the first number in both lists.",
-   "So they next play on the same day in 12 days."
+   "They both play today. That is day 0.",
+   "Nia plays every 4 days. Count in 4s.",
+   "Khadija plays every 6 days. Count in 6s.",
+   "Same day means the first number in both lists. Look for it.",
+   "So the first common multiple of 4 and 6 is 12. They next play on the same day in 12 days."
   ],
   "why": "12 = 4 × 3 = 6 × 2.",
   "say": [
-   "I find the first common multiple.",
-   "Of 4 and 6.",
+   "I count in 4s and in 6s.",
+   "I find the first number in both.",
    "They play again in 12 days."
   ],
   "answer": "They next play on the same day in 12 days.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [], "lab": [0], "pts": [[0, "today", "g"]]}, [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]], "lab": [0, 4, 8, 12]}, {"k": "gk", "p": [["t", "Nia: 4, 8, 12", "b", 28]]}], [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"]], "lab": [0, 4, 6, 8, 12]}, {"k": "gk", "p": [["t", "Nia: 4, 8, 12", "b", 28]]}, {"k": "gk", "p": [["t", "Khadija: 6, 12", "b", 28]]}], [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"]], "lab": [0, 4, 6, 8, 12]}, {"k": "gk", "p": [["eq", "first day in both lists: [?]", 32]]}], [{"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"]], "lab": [0, 4, 6, 8, 12], "ring": [12]}, {"k": "gk", "p": [["eq", "first day in both lists: {b:12}", 32]]}]]
  },
  "youdo-2": {
   "goal": "We decide: which number is the first common multiple of 3 and 4?",

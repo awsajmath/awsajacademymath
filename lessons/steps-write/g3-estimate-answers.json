@@ -129,7 +129,8 @@
    "500 + 300 = 800.",
    "Circle 800."
   ],
-  "answer": "The best estimate is b) 800."
+  "answer": "The best estimate is b) 800.",
+  "keep": [0, 1, 2, [{"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": "ends", "pts": [[498, "498", "r"]], "ring": [500]}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": "ends", "pts": [[307, "307", "r"]], "ring": [300]}, {"k": "gk", "p": [["eq", "{b:500} + {b:300} = {b:800}", 34], ["opt", [["a) 700", "dim"], ["b) 800", "now"], ["c) 900", "dim"], ["d) 1,000", "dim"]]]]}]]
  },
  "wedo-2": {
   "goal": "We decide: whose estimate of 3,456 + 2,389 is closer to 5,845?",
@@ -197,7 +198,8 @@
    "1,500 + 2,300 = 3,800.",
    "There are 3,794 books."
   ],
-  "answer": "The estimate is 3,800 books. The exact number is 3,794 books."
+  "answer": "The estimate is 3,800 books. The exact number is 3,794 books.",
+  "keep": [2, 2, 3, {"k": "gk", "p": [["bar", [["", [[1476, "1,476", "r"], [2318, "2,318", "b"]]]], {"top": "3,794 books"}], ["eq", "Estimate: 1,500 + 2,300 = 3,800", 28], ["eq", "Exact: 1,476 + 2,318 = {b:3,794}", 28]]}]
  },
  "youdo-6": {
   "goal": "We decide: which have an answer of about 600?",
@@ -221,7 +223,7 @@
   "steps": [
    "607 is between 600 and 700. It rounds to 600.",
    "395 is between 300 and 400. It rounds to 400.",
-   "600 + 400 = 1,000.",
+   "Add: 600 + 400.",
    "So 607 + 395 is about 1,000."
   ],
   "why": "607 rounds to 600 and 395 rounds to 400. 600 + 400 = 1,000.",
@@ -231,7 +233,8 @@
    "The estimate is 1,000."
   ],
   "answer": "607 + 395 is about 1,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 600, "hi": 700, "step": 10, "lab": "ends", "half": 650.0, "pts": [[607, "607", "r"]], "ring": [600]}, {"k": "gk", "p": [["eq", "607 is about 600", 36]]}], [{"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": "ends", "half": 350.0, "pts": [[395, "395", "r"]], "ring": [400]}, {"k": "gk", "p": [["eq", "395 is about 400", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[600, "600", "b"], [400, "400", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "600 + 400 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[600, "600", "b"], [400, "400", "g"]], "top": "1,000"}]}, {"k": "gk", "p": [["eq", "600 + 400 = {b:1,000}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is the estimate sensible for 1,002?",

@@ -122,7 +122,8 @@
    "The missing part is 600 g."
   ],
   "answer": "400 g + 600 g = 1 kg.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[400, "400 g", "r"], [600, "?", "w", "d"]], "top": "1 kg = 1,000 g"}]}, {"k": "line", "lo": 400, "hi": 1000, "step": 100, "lab": 100, "u": "", "jumps": [[400, 500, "+100"], [500, 600, "+100"], [600, 700, "+100"], [700, 800, "+100"], [800, 900, "+100"], [900, 1000, "+100"]]}, [{"k": "bar", "rows": [{"parts": [[400, "400 g", "r"], [600, "600 g", "b"]], "top": "1 kg = 1,000 g"}]}, {"k": "eq", "rows": ["400 g + 600 g = 1 kg"]}]]
  },
  "youdo-2": {
   "goal": "We find: 400 g + ? g = 1 kg.",

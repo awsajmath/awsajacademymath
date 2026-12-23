@@ -447,7 +447,8 @@
    "Share them into 2 groups.",
    "50 in each."
   ],
-  "answer": "100 ÷ 2 = 50."
+  "answer": "100 ÷ 2 = 50.",
+  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[1, "5 tens", "b"], [1, "5 tens", "b"]]]], {"top": "10 tens"}], ["eq", "100 ÷ 2 = {b:50}", 38]]}]
  },
  "warm-3": {
   "goal": "We find: 150, 200, 250, ?",

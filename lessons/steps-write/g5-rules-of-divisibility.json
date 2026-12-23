@@ -614,5 +614,44 @@
     ["So put a tick in each box that works.", {"k": "own", "marks": []}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: is 702 divisible by 3, 6 and 9?",
+  "steps": [
+   "Add the digits of 702: 7 + 0 + 2 = 9.",
+   "÷ 3 and ÷ 9: look at the digit sum. Is 9 in the 3 times table? Is 9 in the 9 times table?",
+   "÷ 6: the number must be even, and ÷ 3 must work. 702 ends in 2.",
+   "So ÷ 3 Yes, ÷ 6 Yes, ÷ 9 Yes: the digit sum is 9 and 702 is even."
+  ],
+  "why": "The digit sum 9 is in the 3 and 9 times tables. 702 is even too, so ÷ 6 works.",
+  "say": [
+   "7 + 0 + 2 = 9.",
+   "702 is even.",
+   "Yes for 3, 6 and 9."
+  ],
+  "answer": "÷ 3 Yes, ÷ 6 Yes, ÷ 9 Yes. The digit sum is 9 and 702 is even.",
+  "keep": [{"k": "eq", "rows": ["7 + 0 + 2 = 9"], "size": 36}, [{"k": "eq", "rows": ["7 + 0 + 2 = 9"], "size": 36}, {"k": "tab", "head": ["rule", "702", "works?"], "rows": [["÷ 3: digit sum in the 3s", "9", "?"], ["÷ 9: digit sum in the 9s", "9", "?"]]}], [{"k": "eq", "rows": ["7 + 0 + 2 = 9"], "size": 36}, {"k": "tab", "head": ["rule", "702", "works?"], "rows": [["÷ 3: digit sum in the 3s", "9", "?"], ["÷ 9: digit sum in the 9s", "9", "?"], ["÷ 6: even, and ÷ 3", "ends in 2", "?"]]}], {"k": "tab", "head": ["rule", "702", "works?"], "rows": [["÷ 3: digit sum in the 3s", "9", "Yes"], ["÷ 9: digit sum in the 9s", "9", "Yes"], ["÷ 6: even, and ÷ 3", "ends in 2", "Yes"]]}]
+ },
+ "exit-1": {
+  "goal": "We decide: is every number ending in 4 divisible by 4?",
+  "steps": [
+   "Read the choices: True, False.",
+   "Test a number that ends in 4: 14.",
+   "Make groups of 4: 14 ÷ 4 = 3 r 2. 2 are left over.",
+   "So circle False. 14 ends in 4, but it is not divisible by 4."
+  ],
+  "why": "One number that does not work is enough. 14 does not work.",
+  "say": [
+   "Test 14.",
+   "14 ÷ 4 = 3 r 2.",
+   "It is False."
+  ],
+  "answer": "False. 14 ends in 4, but 14 ÷ 4 = 3 r 2.",
+  "pic": {
+   "fp": "98mfvz",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 4}]]}, [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 11}]]}, {"k": "gk", "p": [["eq", "14 ends in 4", 36]]}], [{"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"], "size": 36}], [{"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"], "size": 36}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  }
 }

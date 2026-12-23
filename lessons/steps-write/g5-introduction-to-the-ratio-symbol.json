@@ -79,7 +79,8 @@
    "Yellow first: 5 : 4."
   ],
   "answer": "red : yellow = 4 : 5; yellow : red = 5 : 4",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [5, "y"]], {"per": 11}], ["t", "4 red, 5 yellow", "k", 28]]}, {"k": "gk", "p": [["cu", [[4, "r"], [5, "y"]], {"per": 11}], ["eq", "red : yellow = {r:4} : {o:5}", 36]]}, {"k": "gk", "p": [["cu", [[4, "r"], [5, "y"]], {"per": 11}], ["eq", "red : yellow = 4 : 5", 34], ["eq", "yellow : red = {o:5} : {r:4}", 34]]}, {"k": "gk", "p": [["cu", [[4, "r"], [5, "y"]], {"per": 11}], ["eq", "red : yellow = {b:4 : 5}", 34], ["eq", "yellow : red = {b:5 : 4}", 34]]}]
  },
  "pre-1": {
   "goal": "We find: how many times as many 8 is as 4.",
@@ -94,7 +95,8 @@
    "8 ÷ 4 = 2.",
    "8 is 2 times as many."
   ],
-  "answer": "8 is 2 times as many as 4."
+  "answer": "8 is 2 times as many as 4.",
+  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[4, "4", "r"]]], ["", [[4, "4", "b"], [4, "4", "b"]]]], {"under": "2 times"}], ["eq", "8 ÷ 4 = {b:2}", 38]]}]
  },
  "warm-1": {
   "goal": "We find: 3/5 + 1/5.",
@@ -549,5 +551,22 @@
     ["So keep jumping: 3 for boats, 4 for cars. Fill the 4 boxes.", {"k": "own", "marks": [["t", 326.5, 179, "?", "r", 34], ["t", 517.7, 179, "?", "r", 34], ["t", 422.1, 15, "?", "r", 34], ["t", 517.7, 15, "?", "r", 34], ["path", "M141.2,-14 Q183.0,-48 224.8,-14", "r"], ["t", 183.0, -46, "+ 3", "r", 24], ["path", "M236.8,-14 Q278.65,-48 320.5,-14", "r"], ["t", 278.65, -46, "+ 3", "r", 24], ["path", "M332.5,-14 Q374.3,-48 416.1,-14", "r"], ["t", 374.3, -46, "+ 3", "r", 24], ["path", "M428.1,-14 Q469.90000000000003,-48 511.70000000000005,-14", "r"], ["t", 469.90000000000003, -46, "+ 3", "r", 24], ["path", "M141.2,126 Q183.0,92 224.8,126", "b"], ["t", 183.0, 94, "+ 4", "b", 24], ["path", "M236.8,126 Q278.65,92 320.5,126", "b"], ["t", 278.65, 94, "+ 4", "b", 24], ["path", "M332.5,126 Q374.3,92 416.1,126", "b"], ["t", 374.3, 94, "+ 4", "b", 24], ["path", "M428.1,126 Q469.90000000000003,92 511.70000000000005,126", "b"], ["t", 469.90000000000003, 94, "+ 4", "b", 24]], "crop": [-4, -62, 564, 274]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is 4 : 1 the same as 1 : 4?",
+  "steps": [
+   "4 : 1 means 4 red for every 1 blue.",
+   "1 : 4 means 1 red for every 4 blue.",
+   "Look at the 2 pictures. They are not the same.",
+   "So circle False. 4 : 1 is not the same as 1 : 4, because the order of the numbers matters."
+  ],
+  "why": "The first number goes with the first thing. Changing the order changes the ratio.",
+  "say": [
+   "4 red for 1 blue.",
+   "1 red for 4 blue.",
+   "False: the order matters."
+  ],
+  "answer": "False. 4 : 1 is not the same as 1 : 4; the order matters.",
+  "keep": [-1, {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 : 1 → 4 red for every 1 blue", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}], ["t", "1 : 4 → 1 red for every 4 blue", "k", 26]]}, [{"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}]]}, {"k": "eq", "rows": ["4 : 1 ≠ 1 : 4"]}, {"k": "cards", "items": ["True", "False"]}], [{"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}]]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
  }
 }

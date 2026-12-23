@@ -518,5 +518,40 @@
     ["So work out 100 + 25. Write the answer to 25 × 5.", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["100 + 25 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 720 ÷ 9 and 720 ÷ 8.",
+  "steps": [
+   "Start with the fact: 8 × 9 = 72.",
+   "Turn it into division: 72 ÷ 9 = 8 and 72 ÷ 8 = 9.",
+   "720 is 10 times as big as 72. It is 72 tens.",
+   "Share 72 tens into 9 equal groups. Then share 72 tens into 8 equal groups.",
+   "So 720 ÷ 9 = 80 and 720 ÷ 8 = 90."
+  ],
+  "why": "720 is 10 times 72, so each answer is 10 times as big too.",
+  "say": [
+   "8 × 9 = 72.",
+   "720 is 72 tens.",
+   "80 and 90."
+  ],
+  "answer": "720 ÷ 9 = 80 and 720 ÷ 8 = 90.",
+  "keep": [[{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 250}, {"k": "eq", "rows": ["8 × 9 = 72"], "size": 36}], [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 230}, {"k": "eq", "rows": ["72 ÷ 9 = 8", "72 ÷ 8 = 9"], "size": 36}], {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1], "same": true}, [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}], [{"k": "bar", "rows": [{"n": [9, 80, "80", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 90, "90", "g"], "top": "720"}]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 85 × 6.",
+  "steps": [
+   "The bar shows 5 groups of 85. That is 425.",
+   "85 × 6 is 6 groups of 85: 1 more group.",
+   "Add 1 more 85 to 425.",
+   "So 85 × 6 = 425 + 85 = 510."
+  ],
+  "why": "6 groups of 85 is 5 groups of 85 and 1 more group.",
+  "say": [
+   "85 × 5 = 425.",
+   "1 more 85.",
+   "85 × 6 = 510."
+  ],
+  "answer": "85 × 6 = 510.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 434, 68]]}, {"k": "own", "marks": [["ring", 434, 56, 90, 68]]}, [{"k": "own", "marks": [["ring", 434, 56, 90, 68]], "h": 230}, {"k": "eq", "rows": ["425 + 85 = ?"], "size": 36}], [{"k": "own", "marks": [["fill", 240, 144, 48, 36, "w"], ["t", 264, 163, "510", "b", 30]], "h": 230}, {"k": "gk", "p": [["eq", "85 × 6 = 425 + 85 = {b:510}", 36]]}]]
  }
 }

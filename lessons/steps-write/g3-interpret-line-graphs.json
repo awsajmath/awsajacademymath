@@ -78,7 +78,8 @@
    "Year 2 is 11 m."
   ],
   "answer": "The tree is 11 m tall in year 2.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 161, 306, 34, 34], ["arrow", 177.8, 296, 177.8, 100], ["dot", 177.8, 92.1, "r"]]}, {"k": "own", "marks": [["arrow", 177.8, 296, 177.8, 100], ["arrow", 172, 92.1, 118, 92.1], ["dot", 177.8, 92.1, "r"]]}, {"k": "own", "marks": [["arrow", 177.8, 296, 177.8, 100], ["arrow", 172, 92.1, 118, 92.1], ["ring", 66, 56, 44, 72]]}, [{"k": "own", "marks": [["arrow", 177.8, 296, 177.8, 100], ["arrow", 172, 92.1, 118, 92.1]], "h": 290}, {"k": "gk", "p": [["eq", "10,  {b:11},  12", 36], ["eq", "year 2: {b:11 m}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the year when the tree was 7 m.",
@@ -95,7 +96,8 @@
    "It was year 4."
   ],
   "answer": "The tree was 7 m in year 4.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 70, 130, 42, 74], ["dot", 115.2, 167, "r"]]}, {"k": "own", "marks": [["arrow", 118, 167, 297, 167], ["dot", 302.9, 167, "r"]]}, {"k": "own", "marks": [["arrow", 118, 167, 297, 167], ["dot", 302.9, 167, "r"], ["arrow", 302.9, 172, 302.9, 294]]}, [{"k": "own", "marks": [["arrow", 118, 167, 297, 167], ["dot", 302.9, 167, "r"], ["arrow", 302.9, 172, 302.9, 294], ["ring", 286, 306, 34, 34]], "h": 290}, {"k": "gk", "p": [["eq", "7 m: year {b:4}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the temperature at 10 o'clock.",

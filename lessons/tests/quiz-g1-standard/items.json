@@ -4650,8 +4650,8 @@
      "key": "quiz-g1-standard/w16-key.pdf",
      "html": "quiz-g1-standard/w16.html",
      "key_html": "quiz-g1-standard/w16-key.html",
-     "pages": 2,
-     "minutes": 8,
+     "pages": 3,
+     "minutes": 9,
      "merged_weeks": [
       17
      ],
@@ -4680,6 +4680,11 @@
        "title": "Order lengths and heights"
       },
       {
+       "slug": "g1-compare-lengths-with-a-string",
+       "id": "G1_Compare_lengths_with_a_string",
+       "title": "Compare lengths with a string"
+      },
+      {
        "slug": "g1-o-clock-and-half-past",
        "id": "G1_Oclock_and_half_past",
        "title": "O'clock and half past"
@@ -4699,12 +4704,6 @@
       "fail": 0,
       "warn": 7,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g1-standard W16",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g1-standard W16 1",
@@ -4740,10 +4739,16 @@
         "where": "quiz-g1-standard W16 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W16 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4854,6 +4859,54 @@
        "section": "week",
        "review_of": null,
        "ccss": [
+        "1.MD.A.1"
+       ],
+       "prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form_prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
+       "accept": [
+        "stick"
+       ],
+       "paper_answer": "stick",
+       "answer_full": "stick",
+       "points": 1,
+       "help": "Which is shorter, the broom or the stick? Use the string.",
+       "read_aloud": "Which is shorter, the broom or the stick? Use the string.",
+       "model_boxes": false,
+       "answer_line": "broom stick",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w16.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "slug": "g1-compare-lengths-with-a-string",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-standard-w16-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
         "1.MD.B.3"
        ],
        "prompt": "Draw the hands. Show 9:30.",
@@ -4877,7 +4930,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w16.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
@@ -4897,8 +4950,8 @@
        }
       },
       {
-       "id": "quiz-g1-standard-w16-4",
-       "n": 4,
+       "id": "quiz-g1-standard-w16-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -4908,28 +4961,28 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle the shapes with 1 equal part shaded.",
-       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "1 part is circled. How many equal parts are there?",
+       "form_prompt": "1 part is circled. How many equal parts are there? ___ parts",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "4 equal parts",
+       "answer_full": "4 equal parts",
        "points": 1,
-       "help": "Circle the shapes with 1 equal part shaded.",
-       "read_aloud": "Circle the shapes with 1 equal part shaded.",
+       "help": "1 part is circled. How many equal parts are there? How many parts? What number is missing in 1 box?",
+       "read_aloud": "1 part is circled. How many equal parts are there? How many parts? What number is missing in 1 box?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w16.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Unit_fractions",
@@ -4937,11 +4990,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "labeled"
+        "problem": "You Do 2",
+        "helper": "ring_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4949,8 +5002,8 @@
        }
       },
       {
-       "id": "quiz-g1-standard-w16-5",
-       "n": 5,
+       "id": "quiz-g1-standard-w16-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 12,
@@ -4981,7 +5034,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-standard/w16.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",

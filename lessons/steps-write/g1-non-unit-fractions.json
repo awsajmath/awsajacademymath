@@ -30,7 +30,8 @@
    "Four fifths is shaded."
   ],
   "answer": "The fraction is 4/5 (four fifths).",
-  "note": "The answer key is empty; the answer 4/5 is from the guide."
+  "note": "The answer key is empty; the answer 4/5 is from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26], ["t", 256, 49, "5", "k", 26]]}, [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26], ["t", 256, 49, "5", "k", 26]]}, {"k": "gk", "p": [["eq", "?/5", 60]]}], [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26]]}, {"k": "gk", "p": [["eq", "?/5", 60]]}], [{"k": "own", "marks": [["t", 32, 49, "1", "k", 26], ["t", 88, 49, "2", "k", 26], ["t", 144, 49, "3", "k", 26], ["t", 200, 49, "4", "k", 26]]}, {"k": "gk", "p": [["eq", "4/5", 60]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:4/5}", 60]]}, {"k": "gk", "p": [["t", "four fifths", "b", 28]]}]]
  },
  "exit-1": {
   "goal": "We find: the non-unit fraction.",

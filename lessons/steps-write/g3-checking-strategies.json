@@ -81,7 +81,8 @@
    "8 − 3 = 5.",
    "Subtract undoes add."
   ],
-  "answer": "The inverse of add is subtract."
+  "answer": "The inverse of add is subtract.",
+  "keep": [0, 1, 1, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[5, 8, "add 3"], [8, 5, "subtract 3", "b"]]}, {"k": "gk", "p": [["eq", "add → {b:subtract}", 38]]}]]
  },
  "pre-2": {
   "goal": "We find: is 5 + 3 equal to 3 + 5?",
@@ -462,5 +463,40 @@
     ["So add the 2 parts in columns. Is the answer the same as the whole?", [{"k": "col", "op": "+", "rows": ["415", "152"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: a subtraction that checks 3,215 + 1,432 = 4,647.",
+  "steps": [
+   "The whole is 4,647. The parts are 3,215 and 1,432.",
+   "Take away one part. The answer must be the other part.",
+   "Subtract in columns. Ones: 7 − 5 = 2. Tens: 4 − 1 = 3.",
+   "So 4,647 − 3,215 = 1,432. It is the other part, so the addition is right."
+  ],
+  "why": "Whole − part = the other part. We get 1,432 back.",
+  "say": [
+   "The whole is 4,647.",
+   "I take away 3,215.",
+   "I get 1,432 back."
+  ],
+  "answer": "4,647 − 3,215 = 1,432.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[3215, "3,215", "b"], [1432, "1,432", "g"]], "top": "4,647"}]}, [{"k": "bar", "rows": [{"parts": [[3215, "3,215", "b"], [1432, "?", "w"]], "top": "4,647"}], "h": 210}, {"k": "eq", "rows": ["4,647 − 3,215 = ?"]}], {"k": "col", "op": "−", "rows": ["4,647", "3,215"], "ans": "__32", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "−", "rows": ["4,647", "3,215"], "ans": "1,432", "heads": true}]
+ },
+ "exit-1": {
+  "goal": "We decide: is Mo right?",
+  "steps": [
+   "If Mo is right, 2,317 + 1,195 gives back 3,412.",
+   "Add the ones: 7 + 5 = 12. Write 2 and a small 1 over the tens.",
+   "Add the tens: 1 + 9 + 1 = 11. Add the hundreds: 3 + 1 + 1 = 5.",
+   "Add the thousands: 2 + 1 = 3. The check gives 3,512.",
+   "So 3,512 is not 3,412. Mo is not right. Circle No."
+  ],
+  "why": "The 2 parts must add to the whole. 2,317 + 1,195 = 3,512, not 3,412.",
+  "say": [
+   "I add to check.",
+   "2,317 + 1,195 = 3,512.",
+   "It is not 3,412. No."
+  ],
+  "answer": "No. 2,317 + 1,195 = 3,512, not 3,412.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[2317, "2,317", "b"], [1195, "1,195", "g"]], "top": "3,412 ?"}]}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "___2", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "_512", "heads": true, "hi": [1, 2], "carry": {"1": "1", "2": "1"}}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "3,512", "heads": true, "carry": {"1": "1", "2": "1"}}, [{"k": "eq", "rows": [["3,512", "the check"], ["3,412", "what Mo started with"]], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
  }
 }
