@@ -141,7 +141,22 @@
    "10 dh less takes 1 ten.",
    "The ones stay the same."
   ],
-  "answer": "The new prices are 5 dh, 12 dh, 25 dh and 76 dh."
+  "answer": "The new prices are 5 dh, 12 dh, 25 dh and 76 dh.",
+  "pic": {
+   "fp": "1l1utky",
+   "make": [
+    ["Make 15 dh with a 10 dh coin and a 5 dh coin.", {"k": "gk", "p": [["mon", ["c10", "c5"]]]}],
+    ["10 dh less: take the 10 dh coin away.", {"k": "gk", "p": [["mon", ["c10", "c5"], {"x": [0]}]]}],
+    ["Make 22 dh. Take 1 ten away.", {"k": "gk", "p": [["mon", ["c10", "c10", "c1", "c1"], {"x": [0]}]]}],
+    ["Make 35 and 86 with rods and cubes. Take 1 rod from each.", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35 dh", "x": [0, 1, 0]}], ["b10", 0, 8, 6, {"lab": "86 dh", "x": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each old price.", {"k": "own", "marks": [["ring", 4, 74, 64, 38], ["ring", 102, 74, 64, 38], ["ring", 200, 74, 64, 38], ["ring", 298, 74, 64, 38]]}],
+    ["Draw 15 and 22. Cross out 1 ten in each.", [{"k": "own", "marks": [["ring", 4, 74, 64, 38], ["ring", 102, 74, 64, 38]], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 1, 5, {"lab": "15 dh", "x": [0, 1, 0]}], ["b10", 0, 2, 2, {"lab": "22 dh", "x": [0, 1, 0]}], {"gap": 70}]]}]],
+    ["Draw 35 and 86. Cross out 1 ten in each.", [{"k": "own", "marks": [["ring", 200, 74, 64, 38], ["ring", 298, 74, 64, 38]], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {"lab": "35 dh", "x": [0, 1, 0]}], ["b10", 0, 8, 6, {"lab": "86 dh", "x": [0, 1, 0]}], {"gap": 50}]]}]],
+    ["So write the 4 new prices. Each has 1 ten less.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["Old price", "15 dh", "22 dh", "35 dh", "86 dh"], "rows": [["10 dh less", "?", "?", "?", "?"]], "first": true}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 10 less and 10 more for each number in the table.",
@@ -158,7 +173,23 @@
    "The ones stay the same."
   ],
   "answer": "10 less and 10 more: 14 and 34, then 51 and 71.",
-  "note": "Card text shows only 'Complete the table'; the numbers 24 and 61 are worked out from the key."
+  "note": "Card text shows only 'Complete the table'; the numbers 24 and 61 are worked out from the key.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Build 24. Take 1 rod away. This is 10 less.", {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "10 less than 24", "x": [0, 1, 0]}]]}],
+    ["Build 24 again. Add 1 rod. This is 10 more.", {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "10 more than 24", "a": [0, 1, 0]}]]}],
+    ["Build 61. Take 1 rod away.", {"k": "gk", "p": [["b10", 0, 6, 1, {"lab": "10 less than 61", "x": [0, 1, 0]}]]}],
+    ["Build 61 again. Add 1 rod.", {"k": "gk", "p": [["b10", 0, 6, 1, {"lab": "10 more than 61", "a": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["Read the 2 numbers in the middle: 24 and 61.", {"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 124, 94, 114, 46]]}],
+    ["Find 24. Go up 1 row. This is 10 less.", [{"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 6, 44, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 11, 40, {"m": {"24": "r", "14": "?", "34": "?"}, "a": [[24, 14]]}]]}]],
+    ["Go down 1 row from 24. This is 10 more.", [{"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 242, 44, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 11, 40, {"m": {"24": "r", "14": "?", "34": "?"}, "a": [[24, 34]]}]]}]],
+    ["Do the same for 61. Go up 1 row and down 1 row.", [{"k": "own", "marks": [["ring", 124, 94, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 242, 94, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 51, 80, {"m": {"61": "r", "51": "?", "71": "?"}, "a": [[61, 51], [61, 71]]}]]}]],
+    ["So write the 4 numbers in the table.", {"k": "own", "marks": [["ring", 6, 44, 114, 46], ["ring", 242, 44, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 242, 94, 114, 46]]}]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the answers to the two column sums.",
@@ -176,7 +207,23 @@
    "25 and 62."
   ],
   "answer": "The answers are 25 and 62.",
-  "note": "Card text shows only the instruction; the sums 15 + 10 and 72 − 10 are worked out from the guide."
+  "note": "Card text shows only the instruction; the sums 15 + 10 and 72 − 10 are worked out from the guide.",
+  "pic": {
+   "fp": "qyumns",
+   "make": [
+    ["Build 15 with 1 rod and 5 cubes.", {"k": "gk", "p": [["b10", 0, 1, 5, {"lab": "15"}]]}],
+    ["Add 1 rod. Did the cubes change?", {"k": "gk", "p": [["b10", 0, 1, 5, {"lab": "15 + 10", "a": [0, 1, 0]}]]}],
+    ["Build 72 with 7 rods and 2 cubes.", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72"}]]}],
+    ["Take 1 rod away. Did the cubes change?", {"k": "gk", "p": [["b10", 0, 7, 2, {"lab": "72 − 10", "x": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["15 + 10. Start with the ones: 5 + 0. Write 5.", {"k": "own", "marks": [["path", "M108 6h54v219h-54z", "o"], ["t", 135, 196, "5", "b", 40]]}],
+    ["Now look at the tens: 1 ten and 1 ten.", {"k": "own", "marks": [["path", "M50 6h54v219h-54z", "o"], ["t", 135, 196, "5", "b", 40]]}],
+    ["72 − 10. Start with the ones: 2 − 0. Write 2.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["path", "M332 6h54v219h-54z", "o"], ["t", 359, 196, "2", "b", 40]]}],
+    ["Now look at the tens: 7 tens take away 1 ten.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["t", 359, 196, "2", "b", 40], ["path", "M274 6h54v219h-54z", "o"]]}],
+    ["So write the tens digits under the lines.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["t", 359, 196, "2", "b", 40], ["t", 77, 196, "?", "b", 40], ["t", 301, 196, "?", "b", 40]]}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how much Khadija and Joud have.",
@@ -257,7 +304,23 @@
    "The ones digit is always 6."
   ],
   "answer": "The missing numbers are 26 and 46. The ones digit is always 6.",
-  "note": "Card text shows only the instruction; the column 16 to 56 is read from the guide."
+  "note": "Card text shows only the instruction; the column 16 to 56 is read from the guide.",
+  "pic": {
+   "fp": "uixl6n",
+   "make": [
+    ["Build 16 with 1 rod and 6 cubes.", {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16"}]]}],
+    ["Add 1 rod. This is the next number down.", {"k": "gk", "p": [["b10", 0, 1, 6, {"lab": "16 and 10 more", "a": [0, 1, 0]}]]}],
+    ["Build 36. Add 1 rod.", {"k": "gk", "p": [["b10", 0, 3, 6, {"lab": "36 and 10 more", "a": [0, 1, 0]}]]}],
+    ["Look at the cubes. Do they change?", {"k": "gk", "p": [["row", ["b10", 0, 1, 6, {"lab": "16"}], ["b10", 0, 3, 6, {"lab": "36"}], ["b10", 0, 5, 6, {"lab": "56"}], {"gap": 44}]]}]
+   ],
+   "see": [
+    ["Read the numbers in the column: 16, 36, 56.", {"k": "own", "marks": [["ring", 6, 6, 48, 48], ["ring", 6, 110, 48, 48], ["ring", 6, 214, 48, 48]]}],
+    ["Find 16 on the hundred square. Go down 1 row: 10 more.", [{"k": "own", "marks": [["ring", 6, 6, 48, 48], ["ring", 6, 58, 48, 48]], "h": 150, "crop": [-2, 0, 64, 112]}, {"k": "gk", "p": [["hs", 11, 60, {"m": {"16": "r", "26": "?", "36": "r", "46": "?", "56": "r"}, "a": [[16, 26]]}]]}]],
+    ["Go down 1 row from 36: 10 more.", [{"k": "own", "marks": [["ring", 6, 110, 48, 48], ["ring", 6, 162, 48, 48]], "h": 150, "crop": [-2, 104, 64, 112]}, {"k": "gk", "p": [["hs", 11, 60, {"m": {"16": "r", "26": "?", "36": "r", "46": "?", "56": "r"}, "a": [[36, 46]]}]]}]],
+    ["Look at the ones digits in 16, 36 and 56.", {"k": "own", "marks": [["ring", 29.5, 17, 17, 27], ["ring", 29.5, 121, 17, 27], ["ring", 29.5, 225, 17, 27]]}],
+    ["So write the 2 numbers. Then write the ones digit.", {"k": "own", "marks": [["ring", 6, 58, 48, 48], ["ring", 6, 162, 48, 48]]}]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: is 10 more than 36 equal to 40?",
@@ -307,7 +370,22 @@
    "Only the tens change."
   ],
   "answer": "Row 1 is 38, 48, 58, and row 2 is 70, 80, 90.",
-  "note": "Card text shows only 'Complete the table'; the given numbers 38 and 90 are read from the guide."
+  "note": "Card text shows only 'Complete the table'; the given numbers 38 and 90 are read from the guide.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Row 1: build 38. Add 1 rod.", {"k": "gk", "p": [["b10", 0, 3, 8, {"lab": "38 and 10 more", "a": [0, 1, 0]}]]}],
+    ["Add 1 more rod. This is 10 more again.", {"k": "gk", "p": [["b10", 0, 3, 8, {"lab": "38 and 10 more, and 10 more", "a": [0, 2, 0]}]]}],
+    ["Row 2: build 90. Take 1 rod away.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "10 less than 90", "x": [0, 1, 0]}]]}],
+    ["Take 1 more rod away. This is 10 less again.", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "10 less, and 10 less again", "x": [0, 2, 0]}]]}]
+   ],
+   "see": [
+    ["Row 1 starts with 38. Row 2 ends with 90.", {"k": "own", "marks": [["ring", 6, 44, 114, 46], ["ring", 242, 94, 114, 46]]}],
+    ["Row 1: go right. Each box is 10 more.", [{"k": "own", "marks": [["ring", 6, 44, 350, 46]], "h": 150}, {"k": "open", "stops": ["38", "?", "?"], "jumps": [[0, 1, "+10"], [1, 2, "+10"]]}]],
+    ["Row 2: go left from 90. Each box is 10 less.", [{"k": "own", "marks": [["ring", 6, 94, 350, 46]], "h": 150}, {"k": "open", "stops": ["?", "?", "90"], "jumps": [[2, 1, "−10"], [1, 0, "−10"]]}]],
+    ["So write the missing numbers in the table.", {"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 242, 44, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 124, 94, 114, 46]]}]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 12 − 5 = ?",

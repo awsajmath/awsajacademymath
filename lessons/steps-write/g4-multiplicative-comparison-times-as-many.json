@@ -304,82 +304,160 @@
   "pic": {
    "fp": "17u7cxb",
    "see": [
-    [
-     "The clock shows 2:30. The next hour is 3:00.",
-     {
-      "k": "clock",
-      "times": [
-       "2:30",
-       "3:00"
-      ],
-      "names": [
-       "start",
-       "next hour"
-      ]
-     }
-    ],
-    [
-     "Jump 30 minutes to 3:00. 40 is 30 and 10. Jump 10 more minutes.",
-     {
-      "k": "open",
-      "stops": [
-       "2:30",
-       "3:00",
-       "?"
-      ],
-      "at": [
-       0,
-       30,
-       40
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "30 min"
-       ],
-       [
-        1,
-        2,
-        "10 min"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the time 10 minutes after 3:00.",
-     {
-      "k": "open",
-      "stops": [
-       "2:30",
-       "3:00",
-       "?"
-      ],
-      "at": [
-       0,
-       30,
-       40
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "30 min"
-       ],
-       [
-        1,
-        2,
-        "10 min"
-       ],
-       [
-        0,
-        2,
-        "40 min",
-        "b"
-       ]
-      ]
-     }
-    ]
+    ["The clock shows 2:30. The next hour is 3:00.", {"k": "clock", "times": ["2:30", "3:00"], "names": ["start", "next hour"]}],
+    ["Jump 30 minutes to 3:00. 40 is 30 and 10. Jump 10 more minutes.", {"k": "open", "stops": ["2:30", "3:00", "?"], "at": [0, 30, 40], "jumps": [[0, 1, "30 min"], [1, 2, "10 min"]]}],
+    ["So write the time 10 minutes after 3:00.", {"k": "open", "stops": ["2:30", "3:00", "?"], "at": [0, 30, 40], "jumps": [[0, 1, "30 min"], [1, 2, "10 min"], [0, 2, "40 min", "b"]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how to write 5 + 5 + 5 with ×.",
+  "steps": [
+   "Each group has 5.",
+   "There are 3 groups of 5.",
+   "5 + 5 + 5 is the same as 3 × 5.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "Adding the same number again and again is multiplying.",
+  "say": [
+   "3 groups of 5.",
+   "3 times 5.",
+   "3 times 5 is 15."
+  ],
+  "answer": "5 + 5 + 5 = 3 × 5 = 15.",
+  "pic": {
+   "fp": "yjegwu",
+   "see": [
+    ["Look at the picture. There are 5 dots in each group.", {"k": "own", "marks": [["ring", 3, 3, 74, 102]], "crop": [-6, -6, 256, 170]}],
+    ["How many groups are there?", [{"k": "own", "marks": [["ring", 3, 3, 74, 102], ["ring", 85, 3, 74, 102], ["ring", 167, 3, 74, 102]], "crop": [-6, -6, 256, 120]}, {"k": "eq", "rows": ["5 + 5 + 5 = ? × 5"]}]],
+    ["There are 3 groups. 5 + 5 + 5 is the same as 3 × 5.", [{"k": "own", "marks": [["ring", 3, 3, 74, 102], ["ring", 85, 3, 74, 102], ["ring", 167, 3, 74, 102]], "crop": [-6, -6, 256, 120]}, {"k": "eq", "rows": ["5 + 5 + 5 = 3 × 5"]}]],
+    ["So count the groups in 5s. Write the total.", [{"k": "own", "marks": [["t", 40, 130, "5", "b", 30], ["t", 122, 130, "10", "b", 30], ["t", 204, 130, "?", "b", 30]], "crop": [-6, -6, 256, 170]}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: which bars show 12 is 3 times as many as 4?",
+  "steps": [
+   "3 times as many as 4 means 3 copies of 4.",
+   "A has 4, 4 and 4. That is 3 copies.",
+   "B has 4 and 3 more: 4 + 3 = 7. That is not 12.",
+   "So circle A. 12 = 3 × 4."
+  ],
+  "why": "Times as many means copies. 3 more means add 3.",
+  "say": [
+   "A has 3 copies of 4.",
+   "B has 3 more.",
+   "12 is 3 times 4."
+  ],
+  "answer": "A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
+  "pic": {
+   "fp": "t4ckv",
+   "make": [
+    ["Make A. Put down 1 row of 4 counters. Then put down 3 rows of 4.", {"k": "gk", "p": [["col", ["cu", [[4, "o"]], {"per": 11}], ["cu", [[12, "b"]], {"per": 4}]]]}],
+    ["Now make B. Put down 1 row of 4. Then put down 4 counters and 3 more.", {"k": "gk", "p": [["col", ["cu", [[4, "o"]], {"per": 11}], ["cu", [[4, "b"], [3, "g"]], {"per": 11}]]]}],
+    ["Look at A and B. Which one has only rows of 4? Point to it.", {"k": "gk", "p": [["row", ["col", ["t", "A", "b"], ["cu", [[4, "o"]], {"per": 4}], ["cu", [[12, "b"]], {"per": 4}]], ["col", ["t", "B", "b"], ["cu", [[4, "o"]], {"per": 11}], ["cu", [[4, "b"], [3, "g"]], {"per": 11}]]]]}]
+   ],
+   "see": [
+    ["Look at the bars. The top bar is 4 in A and in B.", {"k": "own", "marks": [["ring", 16, 44, 58, 60], ["ring", 284, 44, 58, 60]]}],
+    ["3 times as many as 4 means 3 copies of 4. Look at the long bar in A. How many 4s?", {"k": "own", "marks": [["ring", 16, 114, 158, 60]]}],
+    ["There are 3 copies of 4 in A. Now look at the long bar in B. How many 4s?", {"k": "own", "marks": [["path", "M20,118 H170 V170 H20 Z M70,118 V170 M120,118 V170", "r"], ["ring", 284, 114, 108, 60]]}],
+    ["B has 1 copy of 4 and 3 more. 3 more is not a copy of 4.", {"k": "own", "marks": [["path", "M288,118 H338 V170 H288 Z", "r"], ["path", "M341,118 H388 V170 H341 Z", "o"]]}],
+    ["So circle A or B: which one has 3 copies of 4? Then write the equation for 12.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the equation for the bars.",
+  "steps": [
+   "The big bar is 28. The small bar is 7.",
+   "Count the copies of 7 in the big bar. There are 4.",
+   "28 is 4 times as many as 7.",
+   "So write 28 = 4 × 7."
+  ],
+  "why": "Times as many means equal copies. The word is means =.",
+  "say": [
+   "The small bar is 7.",
+   "There are 4 copies.",
+   "28 equals 4 times 7."
+  ],
+  "answer": "28 = 4 × 7.",
+  "pic": {
+   "fp": "c09xwe",
+   "make": [
+    ["Put down 1 row of 7 cubes. This is the small amount.", {"k": "arr", "r": 1, "c": 7, "as": "cube"}],
+    ["Now make the big amount, 28. Put down 1 more row of 7 each time.", [{"k": "arr", "r": 4, "c": 7, "as": "cube", "on": 14}, {"k": "eq", "rows": ["14, ?, ?"]}]],
+    ["All 28 cubes are down. How many rows of 7?", [{"k": "arr", "r": 4, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["28 = ? rows of 7"]}]]
+   ],
+   "see": [
+    ["Look at the bars. The small bar is 7. The big bar is 28.", {"k": "own", "marks": []}],
+    ["How many copies of 7 are in the big bar?", [{"k": "own", "marks": [["ring", 92, 74, 232, 60]]}, {"k": "eq", "rows": ["28 is ? times as many as 7"]}]],
+    ["There are 4 copies of 7. 28 is 4 times as many as 7.", [{"k": "own", "marks": [["ring", 92, 74, 232, 60]]}, {"k": "eq", "rows": ["28 is 4 times as many as 7"]}]],
+    ["So write the equation: the big number = the copies × the small number.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["? = ? × ?"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the equation for 15 is 3 times as many as 5.",
+  "steps": [
+   "15 is the big number. It is made of copies of 5.",
+   "There are 3 copies of 5. Copies means ×.",
+   "3 + 5 = 8. 5 − 3 = 2. They are not 15.",
+   "5 = 3 × 15 has 5 as the big number. That is wrong.",
+   "So circle b) 15 = 3 × 5."
+  ],
+  "why": "Times as many means ×. The word is means =.",
+  "say": [
+   "Times as many means ×.",
+   "3 copies of 5.",
+   "15 equals 3 times 5."
+  ],
+  "answer": "b) 15 = 3 × 5.",
+  "pic": {
+   "fp": "j5al4c",
+   "make": [
+    ["Put down 1 row of 5 cubes. This is the small amount.", {"k": "arr", "r": 1, "c": 5, "as": "cube"}],
+    ["Put down rows of 5 until you have 15 cubes. How many rows of 5?", [{"k": "arr", "r": 3, "c": 5, "as": "cube"}, {"k": "eq", "rows": ["15 is ? times as many as 5"]}]],
+    ["3 rows of 5. 15 is 3 times as many as 5.", [{"k": "arr", "r": 3, "c": 5, "as": "cube"}, {"k": "eq", "rows": ["15 is 3 times as many as 5"]}]],
+    ["Try 3 + 5 with counters: 3 red and 5 blue. Does it make 15?", {"k": "gk", "p": [["cu", [[3, "r"], [5, "b"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the bars. The small bar is 5. The big bar is 15.", {"k": "own", "marks": []}],
+    ["How many copies of 5 are in the big bar?", [{"k": "own", "marks": [["ring", 92, 74, 176, 60]], "h": 170}, {"k": "eq", "rows": ["15 is ? times as many as 5"]}]],
+    ["There are 3 copies of 5. Copies means ×, not + or −.", [{"k": "own", "marks": [["ring", 92, 74, 176, 60]], "h": 170}, {"k": "cards", "items": ["a) 15 = 3 + 5", "b) 15 = 3 × 5", "c) 5 = 3 × 15", "d) 15 = 5 − 3"], "w": 2, "dim": [0, 3]}]],
+    ["Look at b) and c). The big number is equal to the copies. Which number is the big one?", [{"k": "own", "marks": [["ring", 272, 88, 44, 34]], "h": 170}, {"k": "cards", "items": ["a) 15 = 3 + 5", "b) 15 = 3 × 5", "c) 5 = 3 × 15", "d) 15 = 5 − 3"], "w": 2, "dim": [0, 3], "now": [1, 2]}]],
+    ["So circle the equation that matches the bars.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["a) 15 = 3 + 5", "b) 15 = 3 × 5", "c) 5 = 3 × 15", "d) 15 = 5 − 3"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: l, the number of stickers Luay has.",
+  "steps": [
+   "Maha has 7. Shade 1 box and write 7.",
+   "3 times as many means 3 copies of 7.",
+   "Shade 3 boxes for Luay. Write 7 in each box.",
+   "So l = 3 × 7 = 21. Luay has 21 stickers."
+  ],
+  "why": "3 times as many means 3 equal copies.",
+  "say": [
+   "Maha has 1 box of 7.",
+   "Luay has 3 boxes of 7.",
+   "3 times 7 is 21."
+  ],
+  "answer": "Shade 1 box (7) for Maha and 3 boxes (7 each) for Luay. l = 3 × 7 = 21 stickers.",
+  "pic": {
+   "fp": "q1w4o",
+   "make": [
+    ["Put out 7 stickers for Maha.", {"k": "grp", "n": 1, "each": 7, "as": "star", "names": ["Maha"]}],
+    ["Luay has 3 times as many. Make 3 groups. Put 7 stickers in the first group.", {"k": "grp", "n": 3, "each": 7, "as": "star", "done": 1, "names": ["Luay", "Luay", "Luay"]}],
+    ["Fill the next group too. 7 + 7 = ?", [{"k": "grp", "n": 3, "each": 7, "as": "star", "done": 2, "names": ["Luay", "Luay", "Luay"]}, {"k": "eq", "rows": ["7 + 7 = ?"]}]],
+    ["7 + 7 = 14. Now fill the last group. Count on. How many stickers for Luay?", [{"k": "grp", "n": 3, "each": 7, "as": "star", "done": 2, "names": ["Luay", "Luay", "Luay"]}, {"k": "eq", "rows": ["14 + 7 = ?"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Look at the bars for Maha and Luay.", {"k": "own", "marks": [], "crop": [0, 0, 390, 138]}],
+    ["Maha has 7 stickers. Shade 1 box for Maha. Write 7 in it.", {"k": "own", "marks": [["fill", 80, 8, 50, 52, "o"], ["t", 105, 34, "7", "n", 24]], "crop": [0, 0, 390, 138]}],
+    ["Luay has 3 times as many. How many boxes do we shade for Luay?", {"k": "own", "marks": [["fill", 80, 8, 50, 52, "o"], ["t", 105, 34, "7", "n", 24], ["ring", 76, 74, 258, 60], ["t", 366, 104, "?", "b", 30]], "crop": [0, 0, 390, 138]}],
+    ["3 times as many is 3 copies. Shade 3 boxes for Luay. Write 7 in each one.", {"k": "own", "marks": [["fill", 80, 8, 50, 52, "o"], ["t", 105, 34, "7", "n", 24], ["fill", 80, 78, 50, 52, "b"], ["t", 105, 104, "7", "n", 24], ["fill", 130, 78, 50, 52, "b"], ["t", 155, 104, "7", "n", 24], ["fill", 180, 78, 50, 52, "b"], ["t", 205, 104, "7", "n", 24]], "crop": [0, 0, 390, 138]}],
+    ["So find how many stickers Luay has. Write the equation.", [{"k": "own", "marks": [["fill", 80, 8, 50, 52, "o"], ["t", 105, 34, "7", "n", 24], ["fill", 80, 78, 50, 52, "b"], ["t", 105, 104, "7", "n", 24], ["fill", 130, 78, 50, 52, "b"], ["t", 155, 104, "7", "n", 24], ["fill", 180, 78, 50, 52, "b"], ["t", 205, 104, "7", "n", 24]], "crop": [0, 0, 390, 138]}, {"k": "eq", "rows": ["l = ? × ? = ?"]}]]
    ]
   }
  }

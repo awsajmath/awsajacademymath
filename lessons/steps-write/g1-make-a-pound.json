@@ -63,18 +63,34 @@
   "goal": "We decide: do the coins make QR 1?",
   "steps": [
    "Each coin is 10 dh. Count in 10s.",
-   "10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
-   "The coins make 100 dh. 100 dh is QR 1.",
-   "So the coins make 100 dh. Yes, it makes QR 1."
+   "First 5 coins: 10, 20, 30, 40, 50.",
+   "Count on: 60, 70, 80, 90.",
+   "So the last coin makes 100 dh. Yes, it makes QR 1."
   ],
-  "why": "10 coins of 10 dh make 100 dh, and 100 dh is QR 1.",
+  "why": "QR 1 is 100 dh. 10 coins of 10 dh make the same.",
   "say": [
    "Count in 10s.",
    "10 coins make 100 dh.",
    "That is QR 1."
   ],
   "answer": "100 dh. Yes, it makes QR 1.",
-  "note": "The coins are only in the picture; the guide counts ten 10 dh coins."
+  "pic": {
+   "fp": "9hqyfk",
+   "make": [
+    ["Take 10 play coins. Each coin is 10 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]]}],
+    ["Put 5 coins in the first row. How many dh?", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"]], ["t", "5 coins = ? dh", "r", 26]]}],
+    ["5 coins make 50 dh. Put 5 more coins under them.", {"k": "gk", "p": [["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["t", "50 dh", "n", 26]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["t", "? dh", "r", 26]]]}],
+    ["Count all the coins. Look at the QR 1 note. Is it the same?", [{"k": "gk", "p": [["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["t", "50 dh", "n", 26]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["t", "? dh", "r", 26]]]}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["t", "QR 1 = 100 dh", "n", 28], {"gap": 30}]]}]]
+   ],
+   "see": [
+    ["Look at the coins. Read the value: each coin is 10 dh.", {"k": "own"}],
+    ["Count the first 5 coins in 10s. How many dh?", {"k": "own", "marks": [["ring", 2, 3, 344, 64], ["t", 174, 90, "?", "r", 26]], "crop": [0, -4, 698, 124]}],
+    ["10, 20, 30, 40, 50. That is 50 dh.", {"k": "own", "marks": [["t", 34, 90, "10", "b", 26], ["t", 104, 90, "20", "b", 26], ["t", 174, 90, "30", "b", 26], ["t", 244, 90, "40", "b", 26], ["t", 314, 90, "50", "b", 26]], "crop": [0, -4, 698, 124]}],
+    ["Count on from 50. Point to each coin. What do you say next?", {"k": "own", "marks": [["t", 34, 90, "10", "b", 26], ["t", 104, 90, "20", "b", 26], ["t", 174, 90, "30", "b", 26], ["t", 244, 90, "40", "b", 26], ["t", 314, 90, "50", "b", 26], ["t", 384, 90, "?", "r", 26], ["t", 454, 90, "?", "r", 26], ["t", 524, 90, "?", "r", 26], ["t", 594, 90, "?", "r", 26], ["t", 664, 90, "?", "r", 26]], "crop": [0, -4, 698, 124]}],
+    ["60, 70, 80, 90. One coin is left.", {"k": "own", "marks": [["t", 34, 90, "10", "b", 26], ["t", 104, 90, "20", "b", 26], ["t", 174, 90, "30", "b", 26], ["t", 244, 90, "40", "b", 26], ["t", 314, 90, "50", "b", 26], ["t", 384, 90, "60", "b", 26], ["t", 454, 90, "70", "b", 26], ["t", 524, 90, "80", "b", 26], ["t", 594, 90, "90", "b", 26], ["t", 664, 90, "?", "r", 26]], "crop": [0, -4, 698, 124]}],
+    ["So write how many dh. Is it the same as QR 1? Circle Yes or No.", [{"k": "own", "marks": [["t", 34, 90, "10", "b", 26], ["t", 104, 90, "20", "b", 26], ["t", 174, 90, "30", "b", 26], ["t", 244, 90, "40", "b", 26], ["t", 314, 90, "50", "b", 26], ["t", 384, 90, "60", "b", 26], ["t", 454, 90, "70", "b", 26], ["t", 524, 90, "80", "b", 26], ["t", 594, 90, "90", "b", 26], ["t", 664, 90, "?", "r", 26]], "crop": [0, -4, 698, 124]}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["t", "= 100 dh", "n", 28], ["opt", ["Yes", "No"], {"per": 2}], {"gap": 26}]]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We find: 32 dh + ? = 100 dh",
@@ -142,10 +158,10 @@
  "wedo-3": {
   "goal": "We decide: is 50 dh + 25 dh + 25 dh equal to QR 1?",
   "steps": [
-   "Start with the biggest: 50 dh.",
-   "Count on 25: 75. Count on 25: 100.",
-   "100 dh is QR 1.",
-   "So circle True. 50 + 25 + 25 = 100 dh = QR 1."
+   "Start with the biggest coin: 50 dh.",
+   "50 + 25 = 75.",
+   "QR 1 is 100 dh.",
+   "So 75 + 25 = 100. That is QR 1. Circle True."
   ],
   "why": "The coins add to 100 dh, and 100 dh is 1 riyal.",
   "say": [
@@ -153,7 +169,24 @@
    "100 dh is QR 1.",
    "It is true."
   ],
-  "answer": "True. 50 + 25 + 25 = 100 dh = QR 1."
+  "answer": "True. 50 + 25 + 25 = 100 dh = QR 1.",
+  "pic": {
+   "fp": "1impnyd",
+   "make": [
+    ["Put 50 dh, 25 dh and 25 dh on the table.", {"k": "gk", "p": [["mon", ["c50", "c25", "c25"]]]}],
+    ["Put the two 25 dh coins together. 25 + 25 = ?", {"k": "gk", "p": [["row", ["mon", ["c25", "c25"]], ["t", "? dh", "r", 28]]]}],
+    ["25 + 25 = 50. That is the same as a 50 dh coin.", {"k": "gk", "p": [["row", ["mon", ["c25", "c25"]], ["t", "50 dh", "n", 28]], ["row", ["mon", ["c50"]], ["t", "50 dh", "n", 28]]]}],
+    ["Count 50 and 50. Is it the same as QR 1?", [{"k": "gk", "p": [["row", ["mon", ["c50"]], ["mon", ["c25", "c25"]], ["t", "? dh", "r", 28]]]}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["t", "QR 1 = 100 dh", "n", 28], {"gap": 30}]]}]]
+   ],
+   "see": [
+    ["Read the value of each coin.", {"k": "own"}],
+    ["Start with the 50 dh coin. Jump 50.", [{"k": "own", "marks": [["ring", 4, 1, 68, 68]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 50, "50 dh"]]}]],
+    ["Now a 25 dh coin. 50 + 25 = ?", [{"k": "own", "marks": [["ring", 82, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]], "ask": [75]}]],
+    ["50 + 25 = 75. We are at 75.", [{"k": "own", "marks": [["ring", 82, 3, 64, 64]], "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]], "pts": [[75, "", "r"]]}]],
+    ["Find QR 1 on the line. QR 1 is 100 dh.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]], "pts": [[75, "", "r"], [100, "QR 1", "b"]]}]],
+    ["So jump the last 25 dh from 75. Do you stop at QR 1? Circle True or False.", [{"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": 25, "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]], "pts": [[75, "", "r"], [100, "QR 1", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: how many 50 dh coins make QR 1.",
@@ -241,20 +274,37 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
  },
  "youdo-2": {
-  "goal": "We find: the total of the coins, and circle it.",
+  "goal": "We find: how many dh the coins make.",
   "steps": [
-   "Start with the 25 dh coins, then the 10s, then the 5.",
-   "Count on to the last coin: 100 dh.",
-   "So circle 100 dh."
+   "Start with the biggest coins.",
+   "25 + 25 + 25 = 75.",
+   "75 + 10 + 10 = 95.",
+   "So 95 + 5 = 100. Circle 100 dh."
   ],
-  "why": "The coins count on to exactly 100 dh.",
+  "why": "Start with the biggest coins, then count on. It is easier.",
   "say": [
    "Biggest first.",
    "Count on.",
    "It is 100 dh."
   ],
   "answer": "Circle 100 dh.",
-  "note": "The coins are only in the picture; the guide counts the 25s, then the 10s, then 5, to 100."
+  "pic": {
+   "fp": "cyphpt",
+   "make": [
+    ["Take the same coins. Put them in 2 rows.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25"]], ["mon", ["c10", "c10", "c5"]]]}],
+    ["Look at the small row. 10 + 10 + 5 = ?", {"k": "gk", "p": [["mon", ["c25", "c25", "c25"]], ["row", ["mon", ["c10", "c10", "c5"]], ["t", "? dh", "r", 28]]]}],
+    ["10 + 10 + 5 = 25. That is the same as a 25 dh coin.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25"]], ["row", ["mon", ["c10", "c10", "c5"]], ["t", "25 dh", "n", 28]]]}],
+    ["Exchange the small coins for a 25 dh coin. Count in 25s.", {"k": "gk", "p": [["row", ["mon", ["c25", "c25", "c25", "c25"]], ["t", "? dh", "r", 28]]]}]
+   ],
+   "see": [
+    ["Read the value of each coin.", {"k": "own"}],
+    ["Count the 25 dh coins first: 25, 50, ?", {"k": "own", "marks": [["t", 36, 88, "25", "b", 24], ["t", 110, 88, "50", "b", 24], ["t", 184, 88, "?", "r", 24]], "crop": [0, -4, 428, 116]}],
+    ["25, 50, 75. The 25 dh coins make 75 dh.", {"k": "own", "marks": [["t", 36, 88, "25", "b", 24], ["t", 110, 88, "50", "b", 24], ["t", 184, 88, "75", "b", 24]], "crop": [0, -4, 428, 116]}],
+    ["Count on the 10 dh coins. 75 and 10 more, and 10 more = ?", {"k": "own", "marks": [["t", 36, 88, "25", "b", 24], ["t", 110, 88, "50", "b", 24], ["t", 184, 88, "75", "b", 24], ["t", 256, 88, "?", "r", 24], ["t", 326, 88, "?", "r", 24]], "crop": [0, -4, 428, 116]}],
+    ["75, 85, 95.", {"k": "own", "marks": [["t", 36, 88, "25", "b", 24], ["t", 110, 88, "50", "b", 24], ["t", 184, 88, "75", "b", 24], ["t", 256, 88, "85", "b", 24], ["t", 326, 88, "95", "b", 24]], "crop": [0, -4, 428, 116]}],
+    ["So count on the 5 dh coin. Circle the answer.", [{"k": "own", "marks": [["t", 36, 88, "25", "b", 24], ["t", 110, 88, "50", "b", 24], ["t", 184, 88, "75", "b", 24], ["t", 256, 88, "85", "b", 24], ["t", 326, 88, "95", "b", 24], ["t", 395, 88, "?", "r", 24]], "crop": [0, -4, 428, 116]}, {"k": "cards", "items": ["90 dh", "100 dh", "110 dh"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the coins that make QR 1.",

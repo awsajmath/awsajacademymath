@@ -17,186 +17,9 @@
   "pic": {
    "fp": "kmx1sx",
    "see": [
-    [
-     "Count in 4s from 0. Draw a jump for each 4.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 24,
-      "step": 2,
-      "lab": 2,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ],
-       [
-        16,
-        20,
-        "4"
-       ],
-       [
-        20,
-        24,
-        "4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now count in 6s from 0. Draw these jumps under the line.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        4,
-        "4"
-       ],
-       [
-        4,
-        8,
-        "4"
-       ],
-       [
-        8,
-        12,
-        "4"
-       ],
-       [
-        12,
-        16,
-        "4"
-       ],
-       [
-        16,
-        20,
-        "4"
-       ],
-       [
-        20,
-        24,
-        "4"
-       ],
-       [
-        0,
-        6,
-        "6",
-        "b"
-       ],
-       [
-        6,
-        12,
-        "6",
-        "b"
-       ],
-       [
-        12,
-        18,
-        "6",
-        "b"
-       ],
-       [
-        18,
-        24,
-        "6",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the card where a jump of 4 and a jump of 6 both land.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 24,
-       "step": 2,
-       "lab": 2,
-       "jumps": [
-        [
-         0,
-         4,
-         "4"
-        ],
-        [
-         4,
-         8,
-         "4"
-        ],
-        [
-         8,
-         12,
-         "4"
-        ],
-        [
-         12,
-         16,
-         "4"
-        ],
-        [
-         16,
-         20,
-         "4"
-        ],
-        [
-         20,
-         24,
-         "4"
-        ],
-        [
-         0,
-         6,
-         "6",
-         "b"
-        ],
-        [
-         6,
-         12,
-         "6",
-         "b"
-        ],
-        [
-         12,
-         18,
-         "6",
-         "b"
-        ],
-        [
-         18,
-         24,
-         "6",
-         "b"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "16",
-        "18",
-        "24"
-       ]
-      }
-     ]
-    ]
+    ["Count in 4s from 0. Draw a jump for each 4.", {"k": "line", "lo": 0, "hi": 24, "step": 2, "lab": 2, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"]]}],
+    ["Now count in 6s from 0. Draw these jumps under the line.", {"+": 1, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"], [12, 18, "6", "b"], [18, 24, "6", "b"]]}],
+    ["So circle the card where a jump of 4 and a jump of 6 both land.", [{"k": "line", "lo": 0, "hi": 24, "step": 2, "lab": 2, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [0, 6, "6", "b"], [6, 12, "6", "b"], [12, 18, "6", "b"], [18, 24, "6", "b"]]}, {"k": "cards", "items": ["16", "18", "24"]}]]
    ]
   }
  },
@@ -529,5 +352,110 @@
   ],
   "answer": "( ) = 8; [ ] = 16; { } = 10; Answer 50.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 3 × [2 + (8 − 6)] equal to 8?",
+  "steps": [
+   "Parentheses first: 8 − 6 = 2.",
+   "Then the brackets: 2 + 2 = 4.",
+   "Jaber did 3 × 2 + 2 = 8. Jaber did not work inside the brackets first.",
+   "So 3 × 4 = 12, not 8. Jaber is not correct. Circle No."
+  ],
+  "why": "The 3 multiplies everything inside the brackets, not only the first 2.",
+  "say": [
+   "Parentheses first.",
+   "Then brackets.",
+   "3 times 4 is 12, not 8."
+  ],
+  "answer": "No. 3 × [2 + (8 − 6)] = 12, not 8.",
+  "pic": {
+   "fp": "1e5bb7",
+   "make": [
+    ["Start inside the ( ). Take 8 counters. Take 6 away. How many are left?", [{"k": "arr", "r": 1, "c": 8, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["8 − 6 = ?"]}]],
+    ["2 are left.", [{"k": "arr", "r": 1, "c": 8, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["8 − 6 = 2"]}]],
+    ["Now the [ ]. Put 2 counters with the 2 that are left. How many now?", [{"k": "arr", "r": 1, "c": 4, "as": "dot", "cuts": [2]}, {"k": "eq", "rows": ["2 + 2 = ?"]}]],
+    ["Now there are 4.", [{"k": "arr", "r": 1, "c": 4, "as": "dot", "cuts": [2]}, {"k": "eq", "rows": ["2 + 2 = 4"]}]],
+    ["3 × [ ] means 3 groups of 4. The first group is ready. Make the others.", {"k": "grp", "n": 3, "each": 4, "done": 1}]
+   ],
+   "see": [
+    ["Look at the colors. The blue ( ) is inside the green [ ]. Work from the inside out.", {"k": "own", "marks": []}],
+    ["Work in the blue ( ) first: 8 − 6 = ?", {"k": "own", "marks": [["t", 53.9, 114.6, "?", "b", 40]]}],
+    ["8 − 6 = 2. Write 2 in the blue box.", {"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40]]}],
+    ["Now the green [ ]: 2 + 2 = ?", {"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40], ["t", 150.8, 114.6, "?", "g", 40]]}],
+    ["2 + 2 = 4. Write 4 in the green box.", {"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40], ["t", 150.8, 114.6, "4", "g", 40]]}],
+    ["Jaber made 3 groups of 2, then added 2. We need 3 groups of the whole [ ].", [{"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40], ["t", 150.8, 114.6, "4", "g", 40], ["t", 247.7, 114.6, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2"], [2, "2"], [2, "2"], [2, "+ 2", "g"]], "lab": "Jaber"}, {"parts": [[4, "4"], [4, "4"], [4, "4"]], "lab": "3 × [4]"}]}]],
+    ["So find 3 × 4. Is it 8? Circle Yes or No.", [{"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40], ["t", 150.8, 114.6, "4", "g", 40], ["t", 247.7, 114.6, "?", "r", 36]], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: are (18 − 6) ÷ 3 and 2 × (5 − 3) equal?",
+  "steps": [
+   "Top, parentheses first: 18 − 6 = 12.",
+   "Then divide: 12 ÷ 3 = 4.",
+   "Bottom, parentheses first: 5 − 3 = 2. Then multiply 2 by 2.",
+   "So 2 × 2 = 4. Both are 4. Circle =."
+  ],
+  "why": "Two expressions can look different and have the same value.",
+  "say": [
+   "Parentheses first.",
+   "Top is 4. Bottom is 4.",
+   "They are equal."
+  ],
+  "answer": "Both are 4. Circle =.",
+  "pic": {
+   "fp": "1i8efl0",
+   "make": [
+    ["Top: take 18 counters. Take 6 away. How many are left?", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["18 − 6 = ?"]}]],
+    ["12 are left.", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["18 − 6 = 12"]}]],
+    ["Share the 12 counters into 3 cups. How many in each cup?", [{"k": "arr", "r": 2, "c": 6, "as": "dot"}, {"k": "grp", "n": 3, "each": 4, "done": 0}]],
+    ["Bottom: take 5 counters. Take 3 away. How many are left?", [{"k": "arr", "r": 1, "c": 5, "as": "dot", "xo": 3}, {"k": "eq", "rows": ["5 − 3 = ?"]}]],
+    ["2 are left.", [{"k": "arr", "r": 1, "c": 5, "as": "dot", "xo": 3}, {"k": "eq", "rows": ["5 − 3 = 2"]}]],
+    ["Make 2 groups of 2. The first group is ready. How many counters in 2 groups?", {"k": "grp", "n": 2, "each": 2, "done": 1}]
+   ],
+   "see": [
+    ["Look at the 2 lines. The blue part is in ( ). We do it first.", {"k": "own", "marks": []}],
+    ["Write 1 in the circle under ( ). Write 2 in the other circle. This is the order.", {"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26], ["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]]}],
+    ["Top, ( ) first: 18 − 6 = ?", [{"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26]], "h": 150, "crop": [0, 0, 392.8, 116]}, {"k": "bar", "rows": [{"parts": [[12, "?"], [6, "− 6", "w", "x"]], "top": "18"}, {"n": [3, 4, "?", "g"]}]}]],
+    ["18 − 6 = 12. Then cut 12 into 3 equal parts. How big is 1 part?", [{"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26]], "h": 150, "crop": [0, 0, 392.8, 116]}, {"k": "bar", "rows": [{"parts": [[12, "12"], [6, "− 6", "w", "x"]], "top": "18"}, {"n": [3, 4, "?", "g"]}]}]],
+    ["Bottom, ( ) first: 5 − 3 = ?", [{"k": "own", "marks": [["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 150, "crop": [0, 130, 392.8, 112]}, {"k": "bar", "rows": [{"parts": [[2, "?"], [3, "− 3", "w", "x"]], "top": "5"}, {"n": [2, 2, "?", "g"], "under": [[0, 1, "?"]]}]}]],
+    ["5 − 3 = 2. Then make 2 groups of 2. How big are the 2 groups?", [{"k": "own", "marks": [["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 150, "crop": [0, 130, 392.8, 112]}, {"k": "bar", "rows": [{"parts": [[2, "2"], [3, "− 3", "w", "x"]], "top": "5"}, {"n": [2, 2, "2", "g"], "under": [[0, 1, "?"]]}]}]],
+    ["So write the 2 answers. Circle = if they are the same. Circle ≠ if they are not.", [{"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26], ["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 230}, {"k": "cards", "items": ["=", "≠"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: where the ( ) and [ ] go to make 12.",
+  "steps": [
+   "2 × 6 = 12. The other numbers must make 6.",
+   "3 + 4 = 7 and 7 − 1 = 6. This part must come first.",
+   "Put ( ) round 3 + 4. Put [ ] round all of 3 + 4 − 1.",
+   "So 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12."
+  ],
+  "why": "The brackets make us do 3 + 4 − 1 before we multiply by 2.",
+  "say": [
+   "2 times 6 is 12.",
+   "3 plus 4 minus 1 is 6.",
+   "Brackets go round this part."
+  ],
+  "answer": "2 × [(3 + 4) − 1] = 12.",
+  "pic": {
+   "fp": "tuoofa",
+   "make": [
+    ["Put the cards on the table in this order. We want the answer 12.", {"k": "cards", "items": ["2", "×", "3", "+", "4", "−", "1", "=", "12"], "w": 9}],
+    ["Take 12 counters. Make 2 equal rows. How many counters are in each row?", {"k": "arr", "r": 2, "c": 6, "as": "dot", "on": 0, "side": "2 ×", "top": "?"}],
+    ["Now use the other cards: 3 + 4 − 1. Put 3 counters, then 4 more. Take 1 away.", {"k": "arr", "r": 1, "c": 7, "as": "dot", "cuts": [3], "xo": 1}]
+   ],
+   "see": [
+    ["With no ( ), we multiply first: 2 × 3 = ?", [{"k": "own", "marks": [["path", "M5,10 H113 V62 H5 Z", "r"]], "h": 80}, {"k": "eq", "rows": ["2 × 3 = ?"]}]],
+    ["2 × 3 = 6. Then add 4 and take away 1: 6 + 4 − 1 = ?", [{"k": "own", "marks": [["path", "M5,10 H113 V62 H5 Z", "r"]], "h": 80}, {"k": "eq", "rows": ["2 × 3 = 6", "6 + 4 − 1 = ?"]}]],
+    ["6 + 4 − 1 = 9. We want 12. This is not 12!", [{"k": "own", "marks": [["path", "M5,10 H113 V62 H5 Z", "r"]], "h": 80}, {"k": "eq", "rows": ["2 × 3 = 6", "6 + 4 − 1 = 9"]}]],
+    ["We need 12. 2 times what number makes 12? Cut a bar of 12 into 2 parts.", [{"k": "own", "marks": [], "h": 80}, {"k": "bar", "rows": [{"top": "12", "n": [2, 6, "?"]}]}]],
+    ["Look at the other numbers: 3 + 4 − 1. Where do you land?", [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[0, 3, "3"], [3, 7, "+ 4"], [7, 6, "− 1", "b"]], "ask": [6]}]],
+    ["Do this part first, then × 2. ( ) and [ ] tell us what to do first.", [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "cards", "items": ["(  )", "[  ]"]}]],
+    ["So draw [ ] with ( ) inside it. Then work it out to check that you get 12.", [{"k": "own", "marks": [], "h": 80}, {"k": "cards", "items": ["(  )", "[  ]"]}]]
+   ]
+  },
+  "note": "2 × (3 + 4 − 1) = 12 is also right, but the card asks for ( ) and [ ]."
  }
 }

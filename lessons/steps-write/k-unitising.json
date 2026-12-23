@@ -177,5 +177,366 @@
    "There are 7 apples."
   ],
   "answer": "There are 7 apples."
+ },
+ "warm-2": {
+  "goal": "We find: the number after 19.",
+  "steps": [
+   "Say 17, 18, 19.",
+   "Each number is 1 more.",
+   "Find 1 more than 19.",
+   "So 19 + 1 = 20. Write 20."
+  ],
+  "why": "1 more than 19 fills the second ten.",
+  "say": [
+   "17, 18, 19 ...",
+   "The next number is 1 more.",
+   "After 19 comes 20."
+  ],
+  "answer": "The next number is 20.",
+  "pic": {
+   "fp": "ibgoim",
+   "see": [
+    ["Point to each number. Say it: 17, 18, 19.", {"k": "own", "crop": [-6, -50, 276, 124]}],
+    ["Now jump 1 more from 19.", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}],
+    ["Look at 19 on ten frames. 1 box is empty.", [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}, {"k": "gk", "p": [["tf", 19, 0]]}]],
+    ["So put 1 more counter in. Write the next number.", [{"k": "own", "crop": [-6, -50, 276, 124], "h": 130, "marks": [["path", "M168,2 Q196.0,-44 224,1 m0,1 l-13,-5 M224,1 l1,-14", "g"], ["t", 196.0, -36, "1 more", "g", 18], ["t", 228, 34.0, "?", "b", 34]]}, {"k": "gk", "p": [["tf", 19, 0], ["eq", "19 + 1 = [?]", 38]]}]]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Touch each dot once.",
+   "Say the numbers: 1, 2 ...",
+   "So the last number is 4. There are 4 dots."
+  ],
+  "why": "The last number we say is how many.",
+  "say": [
+   "Touch and count.",
+   "There are 4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "1wyig86",
+   "see": [
+    ["Look at the counter. Point to the dots.", {"k": "own", "crop": [-64.0, -4, 256, 136], "h": 260}],
+    ["Touch each dot. Count: 1, 2 ...", {"k": "own", "crop": [-64.0, -4, 256, 136], "h": 260, "marks": [["t", 43.6, 24.020000000000003, "1", "r", 19], ["t", 84.4, 24.020000000000003, "2", "r", 19]]}],
+    ["So write the last number you say.", [{"k": "own", "crop": [-64.0, -4, 256, 136], "h": 210, "marks": [["t", 43.6, 24.020000000000003, "1", "r", 19], ["t", 84.4, 24.020000000000003, "2", "r", 19]]}, {"k": "gk", "p": [["eq", "[?] dots", 40]]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the value of the counter.",
+  "steps": [
+   "Look at the 1 counter.",
+   "Touch each dot. Count them.",
+   "The number of dots is the value.",
+   "So there are 5 dots. The value is 5."
+  ],
+  "why": "1 counter can be worth more than 1. The dots tell its value.",
+  "say": [
+   "Count the dots.",
+   "There are 5 dots.",
+   "The value is 5."
+  ],
+  "answer": "The value is 5.",
+  "pic": {
+   "fp": "9it3sz",
+   "make": [
+    ["Take 1 big counter with dots.", {"k": "own", "crop": [-84.0, -4, 336, 176], "h": 260}],
+    ["Put 1 cube on each dot.", {"k": "own", "crop": [-84.0, -4, 336, 176], "h": 260, "marks": [["path", "M43.8,43.8 h26.0 v26.0 h-26.0 Z", "r"], ["path", "M98.2,43.8 h26.0 v26.0 h-26.0 Z", "r"]]}],
+    ["Do all the dots. How many cubes?", [{"k": "own", "crop": [-84.0, -4, 336, 176], "h": 210, "marks": [["path", "M43.8,43.8 h26.0 v26.0 h-26.0 Z", "r"], ["path", "M98.2,43.8 h26.0 v26.0 h-26.0 Z", "r"]]}, {"k": "gk", "p": [["eq", "Value = [?]", 40]]}]]
+   ],
+   "see": [
+    ["This is 1 counter. Look at the dots on it.", {"k": "own", "crop": [-84.0, -4, 336, 176], "h": 260}],
+    ["Touch each dot. Count: 1, 2 ...", {"k": "own", "crop": [-84.0, -4, 336, 176], "h": 260, "marks": [["t", 56.8, 30.9, "1", "r", 25], ["t", 111.2, 30.9, "2", "r", 25]]}],
+    ["The number of dots is the value.", [{"k": "own", "crop": [-84.0, -4, 336, 176], "h": 210, "marks": [["t", 56.8, 30.9, "1", "r", 25], ["t", 111.2, 30.9, "2", "r", 25]]}, {"k": "gk", "p": [["eq", "dots = value", 34]]}]],
+    ["So count all the dots. Write the value.", [{"k": "own", "crop": [-84.0, -4, 336, 176], "h": 210, "marks": [["t", 56.8, 30.9, "1", "r", 25], ["t", 111.2, 30.9, "2", "r", 25]]}, {"k": "gk", "p": [["eq", "Value = [?]", 40]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which coin has the same value as the counter?",
+  "steps": [
+   "Count the dots on the counter.",
+   "The number of dots is the value.",
+   "Read the coins: 1 dh, 5 dh, 10 dh.",
+   "So the counter has 10 dots. Circle the 10 dh coin."
+  ],
+  "why": "The dots tell the value of the counter. The number tells the value of the coin.",
+  "say": [
+   "The counter is worth 10.",
+   "Read each coin.",
+   "Circle the 10 dh coin."
+  ],
+  "answer": "The 10 dh coin has the same value as the counter.",
+  "pic": {
+   "fp": "yr5jhs",
+   "make": [
+    ["Take 1 big counter. Look at the dots.", {"k": "own", "crop": [-48.8, -6, 233.60000000000002, 148], "h": 220}],
+    ["Put 1 cube on each dot. Count them.", {"k": "own", "crop": [-48.8, -6, 233.60000000000002, 148], "h": 220, "marks": [["path", "M23.1,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M41.6,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M60.0,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M78.4,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M96.9,42.7 h16.0 v16.0 h-16.0 Z", "r"]]}],
+    ["Put out the 3 coins. Read them: 1 dh, 5 dh, 10 dh.", [{"k": "own", "crop": [-48.8, -6, 233.60000000000002, 148], "h": 180, "marks": [["path", "M23.1,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M41.6,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M60.0,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M78.4,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M96.9,42.7 h16.0 v16.0 h-16.0 Z", "r"]]}, {"k": "gk", "p": [["mon", ["c1", "c5", "c10"]]]}]],
+    ["Which coin has the same value as the counter?", [{"k": "own", "crop": [-48.8, -6, 233.60000000000002, 148], "h": 180, "marks": [["path", "M23.1,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M41.6,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M60.0,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M78.4,42.7 h16.0 v16.0 h-16.0 Z", "r"], ["path", "M96.9,42.7 h16.0 v16.0 h-16.0 Z", "r"]]}, {"k": "gk", "p": [["mon", ["c1", "c5", "c10"]], ["eq", "Value = [?]", 36]]}]]
+   ],
+   "see": [
+    ["Look at the counter and the 3 coins.", {"k": "own", "crop": [-8, -10, 430, 172]}],
+    ["Look at the top row of dots. How many?", {"k": "own", "crop": [-8, -10, 430, 172], "marks": [["path", "M20.700000000000003,40.300000000000004 h94.60000000000001 v20.8 h-94.60000000000001 Z", "b"], ["t", 68.0, 150, "value ?", "b", 22]]}],
+    ["There are 5. Count on: 6, 7 ...", {"k": "own", "crop": [-8, -10, 430, 172], "marks": [["t", 156, 50.7, "5", "b", 24], ["t", 31.1, 67.74, "6", "r", 18], ["t", 49.6, 67.74, "7", "r", 18], ["t", 68.0, 150, "value ?", "b", 22]]}],
+    ["The number of dots is the value.", {"k": "own", "crop": [-8, -10, 430, 172], "marks": [["t", 68.0, 150, "value ?", "b", 22]]}],
+    ["Now read the number on each coin.", {"k": "own", "crop": [-8, -10, 430, 172], "marks": [["path", "M206,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["path", "M276,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["path", "M349,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["t", 68.0, 150, "value ?", "b", 22]]}],
+    ["So circle the coin with the same value.", {"k": "own", "crop": [-8, -10, 430, 172], "marks": [["t", 68.0, 150, "value ?", "b", 22]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: Amal says the total is 4. True or False?",
+  "steps": [
+   "Amal counted the counters, not the dots.",
+   "Each counter is worth 2.",
+   "Count the 4 counters in 2s.",
+   "So 2, 4, 6, 8. Circle False. The total is 8."
+  ],
+  "why": "Each counter is worth 2, so we count in 2s.",
+  "say": [
+   "Each counter is worth 2.",
+   "Count in 2s.",
+   "The total is 8."
+  ],
+  "answer": "False. The total value is 8.",
+  "pic": {
+   "fp": "bctfb9",
+   "make": [
+    ["Take 2 cubes for each counter.", [{"k": "own", "crop": [-90, -6, 394, 226], "h": 180}, {"k": "grp", "n": 4, "each": 2, "as": "cube"}]],
+    ["Count in 2s: 2, 4 ...", {"k": "grp", "n": 4, "each": 2, "names": ["2", "4", "?", "?"], "as": "cube"}],
+    ["Count to the last 2 cubes. Is the total 4?", [{"k": "grp", "n": 4, "each": 2, "names": ["2", "4", "?", "?"], "as": "cube"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ],
+   "see": [
+    ["Amal says the total is 4. Look at the counters.", {"k": "own", "crop": [-90, -6, 394, 226], "h": 300}],
+    ["Amal counted the counters: 1, 2, 3, 4.", {"k": "own", "crop": [-90, -6, 394, 226], "h": 300, "marks": [["t", -24, 50, "1", "r", 28], ["t", 238, 50, "2", "r", 28], ["t", -24, 164, "3", "r", 28], ["t", 238, 164, "4", "r", 28]]}],
+    ["But look at the dots. What is 1 counter worth?", {"k": "own", "crop": [-90, -6, 394, 226], "h": 300, "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", -40, 50, "?", "b", 28]]}],
+    ["It has 2 dots. It is worth 2.", {"k": "own", "crop": [-90, -6, 394, 226], "h": 300, "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", -40, 50, "2", "b", 28]]}],
+    ["Count all the counters in 2s: 2, 4 ...", {"k": "own", "crop": [-90, -6, 394, 226], "h": 300, "marks": [["t", -42, 50, "2", "b", 28], ["t", 256, 50, "4", "b", 28], ["t", -42, 164, "?", "b", 28], ["t", 256, 164, "?", "b", 28]]}],
+    ["So circle True or False. Write the total.", [{"k": "own", "crop": [-90, -6, 394, 226], "h": 200, "marks": [["t", -42, 50, "2", "b", 28], ["t", 256, 50, "4", "b", 28], ["t", -42, 164, "?", "b", 28], ["t", 256, 164, "?", "b", 28]]}, {"k": "gk", "p": [["eq", "“The total is 4.”", 34], ["opt", ["True", "False"]], ["eq", "Total = [?]", 34]]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the value of the counter.",
+  "steps": [
+   "Look at the 1 counter.",
+   "Touch each dot. Count them.",
+   "The number of dots is the value.",
+   "So there are 2 dots. The value is 2."
+  ],
+  "why": "1 counter can be worth more than 1. The dots tell its value.",
+  "say": [
+   "Count the dots.",
+   "There are 2 dots.",
+   "The value is 2."
+  ],
+  "answer": "The value is 2.",
+  "pic": {
+   "fp": "9it3sz",
+   "make": [
+    ["Take 1 big counter with dots.", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260}],
+    ["Put 1 cube on each dot.", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260, "marks": [["path", "M38.825,62.625 h22.75 v22.75 h-22.75 Z", "r"]]}],
+    ["Do all the dots. How many cubes?", [{"k": "own", "crop": [-74.0, -4, 296, 156], "h": 210, "marks": [["path", "M38.825,62.625 h22.75 v22.75 h-22.75 Z", "r"]]}, {"k": "gk", "p": [["eq", "Value = [?]", 40]]}]]
+   ],
+   "see": [
+    ["This is 1 counter. Look at the dots on it.", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260}],
+    ["Touch each dot. Count: 1 ...", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260, "marks": [["t", 50.2, 51.260000000000005, "1", "r", 22]]}],
+    ["The number of dots is the value.", [{"k": "own", "crop": [-74.0, -4, 296, 156], "h": 210, "marks": [["t", 50.2, 51.260000000000005, "1", "r", 22]]}, {"k": "gk", "p": [["eq", "dots = value", 34]]}]],
+    ["So count all the dots. Write the value.", [{"k": "own", "crop": [-74.0, -4, 296, 156], "h": 210, "marks": [["t", 50.2, 51.260000000000005, "1", "r", 22]]}, {"k": "gk", "p": [["eq", "Value = [?]", 40]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the value of the counter.",
+  "steps": [
+   "Look at the 1 counter.",
+   "The top row has 5 dots.",
+   "Count on: 6, 7 ...",
+   "The number of dots is the value.",
+   "So there are 10 dots. The value is 10."
+  ],
+  "why": "1 counter can be worth more than 1. The dots tell its value.",
+  "say": [
+   "Count the dots.",
+   "There are 10 dots.",
+   "The value is 10."
+  ],
+  "answer": "The value is 10.",
+  "pic": {
+   "fp": "9it3sz",
+   "make": [
+    ["Take 1 big counter with dots.", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260}],
+    ["Put 1 cube on each dot. Do the top row.", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260, "marks": [["path", "M24.950000000000003,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M45.05,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M65.25,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M85.45,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M105.55,46.35 h17.5 v17.5 h-17.5 Z", "r"]]}],
+    ["Do the next row. How many cubes in all?", [{"k": "own", "crop": [-74.0, -4, 296, 156], "h": 210, "marks": [["path", "M24.950000000000003,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M45.05,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M65.25,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M85.45,46.35 h17.5 v17.5 h-17.5 Z", "r"], ["path", "M105.55,46.35 h17.5 v17.5 h-17.5 Z", "r"]]}, {"k": "gk", "p": [["eq", "Value = [?]", 40]]}]]
+   ],
+   "see": [
+    ["This is 1 counter. Look at the dots on it.", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260}],
+    ["Look at the top row. How many dots?", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260, "marks": [["path", "M21.700000000000003,43.1 h104.6 v24 h-104.6 Z", "b"], ["t", 177.6, 55.1, "?", "b", 18]]}],
+    ["There are 5. Count on: 6, 7 ...", {"k": "own", "crop": [-74.0, -4, 296, 156], "h": 260, "marks": [["t", 177.6, 55.1, "5", "b", 26], ["t", 33.7, 75.98, "6", "r", 16], ["t", 53.8, 75.98, "7", "r", 16]]}],
+    ["The number of dots is the value.", [{"k": "own", "crop": [-74.0, -4, 296, 156], "h": 210, "marks": [["t", 177.6, 55.1, "5", "b", 26], ["t", 33.7, 75.98, "6", "r", 16], ["t", 53.8, 75.98, "7", "r", 16]]}, {"k": "gk", "p": [["eq", "dots = value", 34]]}]],
+    ["So count all the dots. Write the value.", [{"k": "own", "crop": [-74.0, -4, 296, 156], "h": 210, "marks": [["t", 177.6, 55.1, "5", "b", 26], ["t", 33.7, 75.98, "6", "r", 16], ["t", 53.8, 75.98, "7", "r", 16]]}, {"k": "gk", "p": [["eq", "Value = [?]", 40]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the total value of the counters.",
+  "steps": [
+   "Each counter has 1 dot. Its value is 1.",
+   "Touch each counter. Count in 1s.",
+   "So 1, 2, 3. The total is 3."
+  ],
+  "why": "Each counter is worth 1, so we count in 1s.",
+  "say": [
+   "Each counter is worth 1.",
+   "Count in 1s.",
+   "The total is 3."
+  ],
+  "answer": "The total is 3.",
+  "pic": {
+   "fp": "toe17f",
+   "make": [
+    ["Put out 3 counters. Look at the dots.", {"k": "own", "crop": [-6, -6, 340, 146]}],
+    ["Put 1 cube on each dot. Count: 1, 2 ...", {"k": "own", "crop": [-6, -6, 340, 146], "marks": [["path", "M38.75,38.75 h22.5 v22.5 h-22.5 Z", "r"], ["path", "M152.75,38.75 h22.5 v22.5 h-22.5 Z", "r"], ["t", 50, 118, "1", "b", 26], ["t", 164, 118, "2", "b", 26], ["t", 278, 118, "", "b", 26]]}],
+    ["Do the last one. How many cubes?", [{"k": "own", "crop": [-6, -6, 340, 146], "h": 190, "marks": [["path", "M38.75,38.75 h22.5 v22.5 h-22.5 Z", "r"], ["path", "M152.75,38.75 h22.5 v22.5 h-22.5 Z", "r"], ["t", 50, 118, "1", "b", 26], ["t", 164, 118, "2", "b", 26], ["t", 278, 118, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "Total = [?]", 38]]}]]
+   ],
+   "see": [
+    ["Look at the counters.", {"k": "own", "crop": [-6, -6, 340, 146]}],
+    ["Look at 1 counter. What is its value?", {"k": "own", "crop": [-6, -6, 340, 146], "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", 50, 118, "?", "b", 26]]}],
+    ["It has 1 dot. Its value is 1.", {"k": "own", "crop": [-6, -6, 340, 146], "marks": [["path", "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0", "b"], ["t", 50, 118, "1", "b", 26]]}],
+    ["Count all the counters in 1s: 1, 2 ...", {"k": "own", "crop": [-6, -6, 340, 146], "marks": [["t", 50, 118, "1", "b", 26], ["t", 164, 118, "2", "b", 26], ["t", 278, 118, "?", "b", 26]]}],
+    ["So say the last number. Write the total.", [{"k": "own", "crop": [-6, -6, 340, 146], "h": 190, "marks": [["t", 50, 118, "1", "b", 26], ["t", 164, 118, "2", "b", 26], ["t", 278, 118, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "Total = [?]", 38]]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which coin has the same value as the counter?",
+  "steps": [
+   "Count the dots on the counter.",
+   "The number of dots is the value.",
+   "Read the coins: 10 dh, 1 dh, 5 dh.",
+   "So the counter has 5 dots. Circle the 5 dh coin."
+  ],
+  "why": "The dots tell the value of the counter. The number tells the value of the coin.",
+  "say": [
+   "The counter is worth 5.",
+   "Read each coin.",
+   "Circle the 5 dh coin."
+  ],
+  "answer": "The 5 dh coin has the same value as the counter.",
+  "pic": {
+   "fp": "yr5jhs",
+   "make": [
+    ["Take 1 big counter. Look at the dots.", {"k": "own", "crop": [-46.4, -6, 220.8, 140], "h": 220}],
+    ["Put 1 cube on each dot. Count them.", {"k": "own", "crop": [-46.4, -6, 220.8, 140], "h": 220, "marks": [["path", "M33.85,33.85 h19.5 v19.5 h-19.5 Z", "r"], ["path", "M74.65,33.85 h19.5 v19.5 h-19.5 Z", "r"]]}],
+    ["Put out the 3 coins. Read them: 10 dh, 1 dh, 5 dh.", [{"k": "own", "crop": [-46.4, -6, 220.8, 140], "h": 180, "marks": [["path", "M33.85,33.85 h19.5 v19.5 h-19.5 Z", "r"], ["path", "M74.65,33.85 h19.5 v19.5 h-19.5 Z", "r"]]}, {"k": "gk", "p": [["mon", ["c10", "c1", "c5"]]]}]],
+    ["Which coin has the same value as the counter?", [{"k": "own", "crop": [-46.4, -6, 220.8, 140], "h": 180, "marks": [["path", "M33.85,33.85 h19.5 v19.5 h-19.5 Z", "r"], ["path", "M74.65,33.85 h19.5 v19.5 h-19.5 Z", "r"]]}, {"k": "gk", "p": [["mon", ["c10", "c1", "c5"]], ["eq", "Value = [?]", 36]]}]]
+   ],
+   "see": [
+    ["Look at the counter and the 3 coins.", {"k": "own", "crop": [-8, -10, 422, 164]}],
+    ["Touch each dot. Count: 1, 2 ...", {"k": "own", "crop": [-8, -10, 422, 164], "marks": [["t", 43.6, 24.640000000000004, "1", "r", 18], ["t", 84.4, 24.640000000000004, "2", "r", 18], ["t", 64.0, 142, "value ?", "b", 22]]}],
+    ["The number of dots is the value.", {"k": "own", "crop": [-8, -10, 422, 164], "marks": [["t", 64.0, 142, "value ?", "b", 22]]}],
+    ["Now read the number on each coin.", {"k": "own", "crop": [-8, -10, 422, 164], "marks": [["path", "M201,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["path", "M272,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["path", "M342,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["t", 64.0, 142, "value ?", "b", 22]]}],
+    ["So circle the coin with the same value.", {"k": "own", "crop": [-8, -10, 422, 164], "marks": [["t", 64.0, 142, "value ?", "b", 22]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many dirhams in all.",
+  "steps": [
+   "Each coin is worth 10 dirhams.",
+   "There are 4 coins.",
+   "Count in 10s, once for each coin.",
+   "So 10, 20, 30, 40. The total is 40 dirhams."
+  ],
+  "why": "Each coin is worth 10, so we count in 10s.",
+  "say": [
+   "Each coin is 10 dirhams.",
+   "Count in 10s.",
+   "40 dirhams."
+  ],
+  "answer": "The total value is 40 dirhams.",
+  "pic": {
+   "fp": "18h05vh",
+   "make": [
+    ["Put out 4 coins. Each coin is 10 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10"]]]}],
+    ["Touch 1 coin at a time. Count: 10, 20 ...", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10"]], ["trk", ["10", "20", "", ""]]]}],
+    ["Touch the other 2 coins. Say the next numbers.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10"]], ["trk", ["10", "20", "?", "?"]]]}]
+   ],
+   "see": [
+    ["Look at the coins. Read the number on each.", {"k": "own", "crop": [-6, -38, 302, 114]}],
+    ["1 coin is 10 dirhams. Count in 10s: 10, 20 ...", {"k": "own", "crop": [-6, -38, 302, 114], "marks": [["t", 34, -18, "10", "b", 26], ["t", 108, -18, "20", "b", 26], ["t", 182, -18, "?", "b", 26], ["t", 256, -18, "?", "b", 26]]}],
+    ["Use a number line. Jump 10 for each coin.", [{"k": "own", "crop": [-6, -38, 302, 114], "h": 160, "marks": [["t", 34, -18, "10", "b", 26], ["t", 108, -18, "20", "b", 26], ["t", 182, -18, "?", "b", 26], ["t", 256, -18, "?", "b", 26]]}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"]]}]],
+    ["So jump for all the coins. Write where you land.", [{"k": "own", "crop": [-6, -38, 302, 114], "h": 160, "marks": [["t", 34, -18, "10", "b", 26], ["t", 108, -18, "20", "b", 26], ["t", 182, -18, "?", "b", 26], ["t", 256, -18, "?", "b", 26]]}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which set has a total value of 10?",
+  "steps": [
+   "A: each counter is worth 5. Count in 5s: 5, 10.",
+   "B: each counter is worth 2. Count in 2s: 2, 4, 6.",
+   "So set A makes 10. Circle A."
+  ],
+  "why": "The dots tell how much each counter is worth.",
+  "say": [
+   "A: 5, 10.",
+   "B: 2, 4, 6.",
+   "Circle set A."
+  ],
+  "answer": "Set A has a total value of 10. Set B is 6.",
+  "pic": {
+   "fp": "k31wsv",
+   "make": [
+    ["Set A: put 5 cubes for each counter.", [{"k": "own", "crop": [-20, -8, 238, 140], "h": 140}, {"k": "grp", "n": 2, "each": 5, "names": ["", ""], "as": "cube"}]],
+    ["Count in 5s: 5 ... What comes next?", [{"k": "own", "crop": [-20, -8, 238, 140], "h": 140}, {"k": "grp", "n": 2, "each": 5, "names": ["5", "?"], "as": "cube"}]],
+    ["Set B: put 2 cubes for each counter.", [{"k": "own", "crop": [238, -8, 324, 140], "h": 140}, {"k": "grp", "n": 3, "each": 2, "names": ["", "", ""], "as": "cube"}]],
+    ["Count in 2s: 2, 4 ... What comes next?", [{"k": "own", "crop": [238, -8, 324, 140], "h": 140}, {"k": "grp", "n": 3, "each": 2, "names": ["2", "4", "?"], "as": "cube"}]],
+    ["Which set makes 10?", [{"k": "grp", "n": 2, "each": 5, "names": ["5", "?"], "as": "cube"}, {"k": "grp", "n": 3, "each": 2, "names": ["2", "4", "?"], "as": "cube"}]]
+   ],
+   "see": [
+    ["Look at set A and set B. We want a total of 10.", {"k": "own", "crop": [-6, -48, 562, 182]}],
+    ["Look at A. How much is 1 counter worth?", {"k": "own", "crop": [-6, -48, 562, 182], "marks": [["path", "M6,44 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0", "b"], ["t", 48, -24, "?", "b", 26]]}],
+    ["It is worth 5. Count in 5s: 5 ...", {"k": "own", "crop": [-6, -48, 562, 182], "marks": [["t", 48, -24, "5", "b", 26], ["t", 150, -24, "?", "b", 26]]}],
+    ["Look at B. How much is 1 counter worth?", {"k": "own", "crop": [-6, -48, 562, 182], "marks": [["path", "M256,44 a42,42 0 1,0 84,0 a42,42 0 1,0 -84,0", "b"], ["t", 48, -24, "5", "b", 26], ["t", 150, -24, "?", "b", 26], ["t", 298, -24, "?", "b", 26]]}],
+    ["It is worth 2. Count in 2s: 2, 4 ...", {"k": "own", "crop": [-6, -48, 562, 182], "marks": [["t", 48, -24, "5", "b", 26], ["t", 150, -24, "?", "b", 26], ["t", 298, -24, "2", "b", 26], ["t", 400, -24, "4", "b", 26], ["t", 502, -24, "?", "b", 26]]}],
+    ["So circle the set that makes 10.", {"k": "own", "crop": [-6, -48, 562, 182], "marks": [["t", 48, -24, "5", "b", 26], ["t", 150, -24, "?", "b", 26], ["t", 298, -24, "2", "b", 26], ["t", 400, -24, "4", "b", 26], ["t", 502, -24, "?", "b", 26]]}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: which coin has the same value as the counter?",
+  "steps": [
+   "Count the dots on the counter.",
+   "The number of dots is the value.",
+   "Read the coins: 5 dh, 10 dh, 1 dh.",
+   "So the counter has 1 dot. Circle the 1 dh coin."
+  ],
+  "why": "The dots tell the value of the counter. The number tells the value of the coin.",
+  "say": [
+   "The counter is worth 1.",
+   "Read each coin.",
+   "Circle the 1 dh coin."
+  ],
+  "answer": "The 1 dh coin has the same value as the counter.",
+  "pic": {
+   "fp": "yr5jhs",
+   "make": [
+    ["Take 1 big counter. Look at the dots.", {"k": "own", "crop": [-44.0, -6, 208.0, 132], "h": 220}],
+    ["Put 1 cube on each dot. How many cubes?", {"k": "own", "crop": [-44.0, -6, 208.0, 132], "h": 220, "marks": [["path", "M50.875,50.875 h18.25 v18.25 h-18.25 Z", "r"]]}],
+    ["Put out the 3 coins. Read them: 5 dh, 10 dh, 1 dh.", [{"k": "own", "crop": [-44.0, -6, 208.0, 132], "h": 180, "marks": [["path", "M50.875,50.875 h18.25 v18.25 h-18.25 Z", "r"]]}, {"k": "gk", "p": [["mon", ["c5", "c10", "c1"]]]}]],
+    ["Which coin has the same value as the counter?", [{"k": "own", "crop": [-44.0, -6, 208.0, 132], "h": 180, "marks": [["path", "M50.875,50.875 h18.25 v18.25 h-18.25 Z", "r"]]}, {"k": "gk", "p": [["mon", ["c5", "c10", "c1"]], ["eq", "Value = [?]", 36]]}]]
+   ],
+   "see": [
+    ["Look at the counter and the 3 coins.", {"k": "own", "crop": [-8, -10, 414, 156]}],
+    ["Look at the counter. How many dots?", {"k": "own", "crop": [-8, -10, 414, 156], "marks": [["path", "M1,60.0 a59.0,59.0 0 1,0 118,0 a59.0,59.0 0 1,0 -118,0", "b"], ["t", 60.0, 134, "value ?", "b", 22]]}],
+    ["The number of dots is the value.", {"k": "own", "crop": [-8, -10, 414, 156], "marks": [["t", 60.0, 134, "value ?", "b", 22]]}],
+    ["Now read the number on each coin.", {"k": "own", "crop": [-8, -10, 414, 156], "marks": [["path", "M192,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["path", "M265,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["path", "M336,35 a31,31 0 1,0 62,0 a31,31 0 1,0 -62,0", "b"], ["t", 60.0, 134, "value ?", "b", 22]]}],
+    ["So circle the coin with the same value.", {"k": "own", "crop": [-8, -10, 414, 156], "marks": [["t", 60.0, 134, "value ?", "b", 22]]}]
+   ]
+  }
  }
 }

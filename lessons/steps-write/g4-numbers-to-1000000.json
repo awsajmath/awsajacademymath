@@ -137,13 +137,29 @@
    "436,320."
   ],
   "answer": "436,320",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "ik8uc5",
+   "make": [
+    ["Make 406,320 with counters. How many ten thousands are there?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 6, "H": 3, "T": 2}], "hl": ["TTh"]}],
+    ["There are 0 ten thousands. Take 3 more counters. Put them in the ten thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "TTh": 3, "Th": 6, "H": 3, "T": 2}], "add": {"TTh": 3}}],
+    ["Count each column again. Read the new number.", {"+": 1, "add": {}, "hl": ["TTh"]}]
+   ],
+   "see": [
+    ["Look at the chart. The red ring is on the ten thousands.", {"k": "own", "marks": []}],
+    ["Count the counters in each column. How many are in the ten thousands?", {"k": "own", "marks": [["t", 37, 232, "4", "r", 32], ["t", 103, 232, "?", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}],
+    ["There are none. The number is 406,320.", {"k": "own", "marks": [["t", 37, 232, "4", "r", 32], ["t", 103, 232, "0", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}],
+    ["Add 3 counters to the ten thousands. 0 + 3 = ?", {"k": "own", "marks": [["path", "M80.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M105.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M93,115 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["t", 37, 232, "4", "r", 32], ["t", 103, 232, "?", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}],
+    ["So write the new number. Only the ten thousands digit changes.", {"k": "own", "marks": [["path", "M80.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M105.5,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M93,115 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["t", 37, 232, "4", "r", 32], ["t", 103, 232, "?", "r", 32], ["t", 169, 232, "6", "r", 32], ["t", 235, 232, "3", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "0", "r", 32]], "crop": [0, 0, 404, 254]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: 60,000 + 20 = ?",
   "steps": [
-   "60,000 is 6 ten thousands. 20 is 2 tens.",
-   "No thousands, hundreds and ones: write 0 there.",
+   "60,000: write 6 in the ten thousands.",
+   "20: write 2 in the tens.",
+   "There are no thousands, hundreds or ones. Write 0 there.",
    "So 60,000 + 20 = 60,020."
   ],
   "why": "Each part fills one place; 0 holds the thousands, hundreds and ones.",
@@ -156,68 +172,15 @@
   "pic": {
    "fp": "1dy4c6k",
    "see": [
-    [
-     "Write 60,000 in the chart. The 6 is in the ten thousands.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       [
-        "",
-        "60,000"
-       ]
-      ],
-      "hl": [
-       "TTh"
-      ]
-     }
-    ],
-    [
-     "Write 20 under it. The 2 is in the tens.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       [
-        "",
-        "60,000"
-       ],
-       [
-        "+",
-        "20"
-       ]
-      ],
-      "hl": [
-       "TTh",
-       "T"
-      ]
-     }
-    ],
-    [
-     "So put the 2 parts together. Write 0 in each place that is empty.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       [
-        "",
-        "60,000"
-       ],
-       [
-        "+",
-        "20"
-       ],
-       [
-        "=",
-        "??,???"
-       ]
-      ],
-      "hl": [
-       "TTh",
-       "T"
-      ]
-     }
-    ]
+    ["Write 60,000 in the chart. The 6 is in the ten thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "60,000"]], "hl": ["TTh"]}],
+    ["Write 20 under it. The 2 is in the tens.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "60,000"], ["+", "20"]], "hl": ["TTh", "T"]}],
+    ["So put the 2 parts together. Write 0 in each place that is empty.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "60,000"], ["+", "20"], ["=", "??,???"]], "hl": ["TTh", "T"]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },
@@ -251,7 +214,24 @@
    "403,210: circle False."
   ],
   "answer": "False: 403,210. The ten thousands place is empty, so write 0.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "19whbdl",
+   "make": [
+    ["Make the number in the picture with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 3, "H": 2, "T": 1}]}],
+    ["Make Khadija's number, 43,210, in the row under it.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 3, "H": 2, "T": 1}, {"TTh": 4, "Th": 3, "H": 2, "T": 1}]}],
+    ["Look at the 4 counters in each row. Are they in the same place?", {"+": 1, "hl": ["HTh", "TTh"]}]
+   ],
+   "see": [
+    ["Look at the chart. Khadija says it is 43,210.", {"k": "own", "marks": []}],
+    ["Count the hundred thousands. How many?", {"k": "own", "marks": [["ring", 6, 40, 62, 133], ["t", 37, 198, "?", "r", 32]], "crop": [0, 0, 404, 220]}],
+    ["There are 4. Now look at the ten thousands. How many counters?", {"k": "own", "marks": [["ring", 72, 40, 62, 133], ["t", 37, 198, "4", "r", 32], ["t", 103, 198, "?", "r", 32]], "crop": [0, 0, 404, 220]}],
+    ["There are no counters. Which digit shows an empty place?", {"k": "own", "marks": [["ring", 72, 40, 62, 133], ["t", 37, 198, "4", "r", 32], ["t", 103, 198, "?", "r", 32], ["t", 169, 198, "3", "r", 32], ["t", 235, 198, "2", "r", 32], ["t", 301, 198, "1", "r", 32], ["t", 367, 198, "0", "r", 32]], "crop": [0, 0, 404, 220]}],
+    ["Now write Khadija's 43,210 in a chart. Where is the 4?", [{"k": "own", "marks": [["t", 37, 207, "4", "r", 32], ["t", 103, 207, "?", "r", 32], ["t", 169, 207, "3", "r", 32], ["t", 235, 207, "2", "r", 32], ["t", 301, 207, "1", "r", 32], ["t", 367, 207, "0", "r", 32]], "crop": [0, 0, 404, 232], "h": 170}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["43,210"], "ring": [[0, "TTh"]]}]],
+    ["Khadija's 4 is in the ten thousands. Our 4 is in the hundred thousands.", [{"k": "own", "marks": [["ring", 8, 184, 58, 46], ["t", 37, 207, "4", "r", 32], ["t", 103, 207, "?", "r", 32], ["t", 169, 207, "3", "r", 32], ["t", 235, 207, "2", "r", 32], ["t", 301, 207, "1", "r", 32], ["t", 367, 207, "0", "r", 32]], "crop": [0, 0, 404, 232], "h": 170}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["43,210"], "ring": [[0, "TTh"]]}]],
+    ["So circle True or False. Write the right number.", [{"k": "own", "marks": [["t", 37, 207, "4", "r", 32], ["t", 103, 207, "?", "r", 32], ["t", 169, 207, "3", "r", 32], ["t", 235, 207, "2", "r", 32], ["t", 301, 207, "1", "r", 32], ["t", 367, 207, "0", "r", 32]], "crop": [0, 0, 404, 232], "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: the value of the 7 in 472,692, 47,964 and 23,671.",
@@ -288,148 +268,16 @@
   "pic": {
    "fp": "1ssn7o2",
    "make": [
-    [
-     "Build 834,492 and 6,207 with counters. Count the thousands (Th) in each row.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "O": 2,
-        "T": 9,
-        "H": 4,
-        "Th": 4,
-        "TTh": 3,
-        "HTh": 8
-       },
-       {
-        "O": 7,
-        "H": 2,
-        "Th": 6
-       }
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "Build 328,704 and 180,000. Count the thousands in each row.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "O": 4,
-        "H": 7,
-        "Th": 8,
-        "TTh": 2,
-        "HTh": 3
-       },
-       {
-        "TTh": 8,
-        "HTh": 1
-       }
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "Put the number cards on the table. Which number has 8 thousand counters?",
-     {
-      "k": "cards",
-      "items": [
-       "834,492",
-       "6,207",
-       "328,704",
-       "180,000"
-      ],
-      "w": 4
-     }
-    ]
+    ["Build 834,492 and 6,207 with counters. Count the thousands (Th) in each row.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 2, "T": 9, "H": 4, "Th": 4, "TTh": 3, "HTh": 8}, {"O": 7, "H": 2, "Th": 6}], "hl": ["Th"]}],
+    ["Build 328,704 and 180,000. Count the thousands in each row.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 4, "H": 7, "Th": 8, "TTh": 2, "HTh": 3}, {"TTh": 8, "HTh": 1}], "hl": ["Th"]}],
+    ["Put the number cards on the table. Which number has 8 thousand counters?", {"k": "cards", "items": ["834,492", "6,207", "328,704", "180,000"], "w": 4}]
    ],
    "see": [
-    [
-     "Write the 4 numbers in the chart. Put the ones under O.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "834,492",
-       "6,207",
-       "328,704",
-       "180,000"
-      ]
-     }
-    ],
-    [
-     "Count 4 places from the right: ones, tens, hundreds, thousands. Shade that column.",
-     {
-      "+": 1,
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "Look at 834,492. The 8 is in the first column. What digit is in the thousands?",
-     {
-      "+": 1,
-      "ring": [
-       [
-        0,
-        "HTh"
-       ],
-       [
-        0,
-        "Th"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look at 180,000 the same way. Then check 6,207 and 328,704.",
-     {
-      "+": 1,
-      "ring": [
-       [
-        0,
-        "Th"
-       ],
-       [
-        1,
-        "Th"
-       ],
-       [
-        2,
-        "Th"
-       ],
-       [
-        3,
-        "Th"
-       ],
-       [
-        3,
-        "TTh"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the number with an 8 in the thousands place.",
-     {
-      "k": "cards",
-      "items": [
-       "834,492",
-       "6,207",
-       "328,704",
-       "180,000"
-      ],
-      "w": 4
-     }
-    ]
+    ["Write the 4 numbers in the chart. Put the ones under O.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["834,492", "6,207", "328,704", "180,000"]}],
+    ["Count 4 places from the right: ones, tens, hundreds, thousands. Shade that column.", {"+": 1, "hl": ["Th"]}],
+    ["Look at 834,492. The 8 is in the first column. What digit is in the thousands?", {"+": 1, "ring": [[0, "HTh"], [0, "Th"]]}],
+    ["Look at 180,000 the same way. Then check 6,207 and 328,704.", {"+": 1, "ring": [[0, "Th"], [1, "Th"], [2, "Th"], [3, "Th"], [3, "TTh"]]}],
+    ["So circle the number with an 8 in the thousands place.", {"k": "cards", "items": ["834,492", "6,207", "328,704", "180,000"], "w": 4}]
    ]
   }
  },
@@ -513,136 +361,15 @@
   "pic": {
    "fp": "6c4b42",
    "make": [
-    [
-     "Build 124,306 with counters.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "O": 6,
-        "H": 3,
-        "Th": 4,
-        "TTh": 2,
-        "HTh": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Point to the 4 counters for the digit 4. Take the others off.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 4
-       }
-      ],
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "Each counter is worth 1,000. Count them in thousands.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 1,
-      "as": "txt",
-      "t": "1,000"
-     }
-    ]
+    ["Build 124,306 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 6, "H": 3, "Th": 4, "TTh": 2, "HTh": 1}]}],
+    ["Point to the 4 counters for the digit 4. Take the others off.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 4}], "hl": ["Th"]}],
+    ["Each counter is worth 1,000. Count them in thousands.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "1,000"}]
    ],
    "see": [
-    [
-     "Write 124,306 in the chart. Find the 4.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "124,306"
-      ],
-      "ring": [
-       [
-        0,
-        "Th"
-       ]
-      ]
-     }
-    ],
-    [
-     "Count from the right: ones, tens, hundreds, thousands. The 4 is in the thousands.",
-     {
-      "+": 1,
-      "hl": [
-       "Th"
-      ]
-     }
-    ],
-    [
-     "The worth of 4 changes with its place. Look at the row for thousands.",
-     {
-      "k": "tab",
-      "head": [
-       "4 in the...",
-       "is worth"
-      ],
-      "rows": [
-       [
-        "ones",
-        "4"
-       ],
-       [
-        "hundreds",
-        "400"
-       ],
-       [
-        "thousands",
-        "?"
-       ],
-       [
-        "ten thousands",
-        "40,000"
-       ]
-      ],
-      "hr": [
-       2
-      ]
-     }
-    ],
-    [
-     "So circle what 4 thousands are worth.",
-     [
-      {
-       "k": "pv",
-       "cols": "HTh TTh Th H T O",
-       "rows": [
-        "124,306"
-       ],
-       "ring": [
-        [
-         0,
-         "Th"
-        ]
-       ],
-       "hl": [
-        "Th"
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 4",
-        "b) 400",
-        "c) 4,000",
-        "d) 40,000"
-       ],
-       "w": 4
-      }
-     ]
-    ]
+    ["Write 124,306 in the chart. Find the 4.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["124,306"], "ring": [[0, "Th"]]}],
+    ["Count from the right: ones, tens, hundreds, thousands. The 4 is in the thousands.", {"+": 1, "hl": ["Th"]}],
+    ["The worth of 4 changes with its place. Look at the row for thousands.", {"k": "tab", "head": ["4 in the...", "is worth"], "rows": [["ones", "4"], ["hundreds", "400"], ["thousands", "?"], ["ten thousands", "40,000"]], "hr": [2]}],
+    ["So circle what 4 thousands are worth.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["124,306"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "cards", "items": ["a) 4", "b) 400", "c) 4,000", "d) 40,000"], "w": 4}]]
    ]
   }
  },
@@ -681,120 +408,15 @@
   "pic": {
    "fp": "q4t9qu",
    "make": [
-    [
-     "Build 512,064 and 152,064 with counters. How many hundred thousands (HTh) are in each row?",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "O": 4,
-        "T": 6,
-        "Th": 2,
-        "TTh": 1,
-        "HTh": 5
-       },
-       {
-        "O": 4,
-        "T": 6,
-        "Th": 2,
-        "TTh": 5,
-        "HTh": 1
-       }
-      ],
-      "hl": [
-       "HTh"
-      ]
-     }
-    ],
-    [
-     "Build 500,300 and 50,300. Count the hundred thousands again.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "H": 3,
-        "HTh": 5
-       },
-       {
-        "H": 3,
-        "TTh": 5
-       }
-      ],
-      "hl": [
-       "HTh"
-      ]
-     }
-    ],
-    [
-     "Put the number cards on the table. Count the digits. Which card has only 5 digits?",
-     {
-      "k": "cards",
-      "items": [
-       "512,064",
-       "152,064",
-       "500,300",
-       "50,300"
-      ],
-      "w": 4
-     }
-    ]
+    ["Build 512,064 and 152,064 with counters. How many hundred thousands (HTh) are in each row?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 4, "T": 6, "Th": 2, "TTh": 1, "HTh": 5}, {"O": 4, "T": 6, "Th": 2, "TTh": 5, "HTh": 1}], "hl": ["HTh"]}],
+    ["Build 500,300 and 50,300. Count the hundred thousands again.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"H": 3, "HTh": 5}, {"H": 3, "TTh": 5}], "hl": ["HTh"]}],
+    ["Put the number cards on the table. Count the digits. Which card has only 5 digits?", {"k": "cards", "items": ["512,064", "152,064", "500,300", "50,300"], "w": 4}]
    ],
    "see": [
-    [
-     "Write the 4 numbers in the chart. Put the ones under O.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "512,064",
-       "152,064",
-       "500,300",
-       "50,300"
-      ]
-     }
-    ],
-    [
-     "Every number has a 5. Ring the first 5 in each number.",
-     {
-      "+": 1,
-      "ring": [
-       [
-        0,
-        "HTh"
-       ],
-       [
-        1,
-        "TTh"
-       ],
-       [
-        2,
-        "HTh"
-       ],
-       [
-        3,
-        "TTh"
-       ]
-      ]
-     }
-    ],
-    [
-     "Hundred thousands is the 6th place from the right. Shade it. 50,300 has only 5 digits.",
-     {
-      "+": 1,
-      "hl": [
-       "HTh"
-      ]
-     }
-    ],
-    [
-     "So circle all the numbers with a 5 in the shaded column.",
-     {
-      "+": 1,
-      "ring": []
-     }
-    ]
+    ["Write the 4 numbers in the chart. Put the ones under O.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["512,064", "152,064", "500,300", "50,300"]}],
+    ["Every number has a 5. Ring the first 5 in each number.", {"+": 1, "ring": [[0, "HTh"], [1, "TTh"], [2, "HTh"], [3, "TTh"]]}],
+    ["Hundred thousands is the 6th place from the right. Shade it. 50,300 has only 5 digits.", {"+": 1, "hl": ["HTh"]}],
+    ["So circle all the numbers with a 5 in the shaded column.", {"+": 1, "ring": []}]
    ]
   }
  },
@@ -812,7 +434,22 @@
    "504,521."
   ],
   "answer": "504,521",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {
+   "fp": "zbdcfw",
+   "make": [
+    ["Make 304,521 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 3, "Th": 4, "H": 5, "T": 2, "O": 1}]}],
+    ["Take 2 more counters. Put them in the hundred thousands. How many are there now?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "Th": 4, "H": 5, "T": 2, "O": 1}], "add": {"HTh": 2}}],
+    ["Count each column again. Read the new number.", {"+": 1, "add": {}, "hl": ["HTh"]}]
+   ],
+   "see": [
+    ["Look at the chart. Count the counters in each column.", {"k": "own", "marks": []}],
+    ["How many are in the hundred thousands?", {"k": "own", "marks": [["ring", 7, 42, 60, 164], ["t", 37, 232, "?", "r", 32], ["t", 103, 232, "0", "r", 32], ["t", 169, 232, "4", "r", 32], ["t", 235, 232, "5", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "1", "r", 32]], "crop": [0, 0, 404, 254]}],
+    ["There are 3. The number is 304,521.", {"k": "own", "marks": [["ring", 7, 42, 60, 164], ["t", 37, 232, "3", "r", 32], ["t", 103, 232, "0", "r", 32], ["t", 169, 232, "4", "r", 32], ["t", 235, 232, "5", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "1", "r", 32]], "crop": [0, 0, 404, 254]}],
+    ["Add 2 counters to the hundred thousands. 3 + 2 = ?", {"k": "own", "marks": [["ring", 7, 42, 60, 164], ["path", "M14.5,140 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M39.5,140 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["t", 37, 232, "?", "r", 32], ["t", 103, 232, "0", "r", 32], ["t", 169, 232, "4", "r", 32], ["t", 235, 232, "5", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "1", "r", 32]], "crop": [0, 0, 404, 254]}],
+    ["So write the new number. Only the hundred thousands digit changes.", {"k": "own", "marks": [["path", "M14.5,140 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["path", "M39.5,140 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z", "r"], ["t", 37, 232, "?", "r", 32], ["t", 103, 232, "0", "r", 32], ["t", 169, 232, "4", "r", 32], ["t", 235, 232, "5", "r", 32], ["t", 301, 232, "2", "r", 32], ["t", 367, 232, "1", "r", 32]], "crop": [0, 0, 404, 254]}]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We decide: is the 8 worth more than the 7 in 578,620?",
@@ -831,132 +468,15 @@
   "pic": {
    "fp": "cjss91",
    "make": [
-    [
-     "Build 578,620 with counters.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "T": 2,
-        "H": 6,
-        "Th": 8,
-        "TTh": 7,
-        "HTh": 5
-       }
-      ]
-     }
-    ],
-    [
-     "Keep the 7 ten thousands and the 8 thousands. Take the others off.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 8,
-        "TTh": 7
-       }
-      ],
-      "hl": [
-       "TTh",
-       "Th"
-      ]
-     }
-    ],
-    [
-     "You need 10 thousands to exchange for 1 ten thousand. Can you make 1 ten thousand with 8 thousands?",
-     {
-      "+": 1,
-      "hl": [
-       "Th"
-      ]
-     }
-    ]
+    ["Build 578,620 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"T": 2, "H": 6, "Th": 8, "TTh": 7, "HTh": 5}]}],
+    ["Keep the 7 ten thousands and the 8 thousands. Take the others off.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 8, "TTh": 7}], "hl": ["TTh", "Th"]}],
+    ["You need 10 thousands to exchange for 1 ten thousand. Can you make 1 ten thousand with 8 thousands?", {"+": 1, "hl": ["Th"]}]
    ],
    "see": [
-    [
-     "Write 578,620 in the chart. Ring the 7 and the 8.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "578,620"
-      ],
-      "ring": [
-       [
-        0,
-        "TTh"
-       ],
-       [
-        0,
-        "Th"
-       ]
-      ]
-     }
-    ],
-    [
-     "The 7 is 7 ten thousands. Draw 7 boxes of 10,000.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "the 7",
-        "n": [
-         7,
-         10000,
-         "10,000",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The 8 is 8 thousands. Draw 8 small boxes of 1,000. Which bar is longer?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "the 7",
-        "n": [
-         7,
-         10000,
-         "10,000",
-         "o"
-        ]
-       },
-       {
-        "lab": "the 8",
-        "n": [
-         8,
-         1000,
-         "",
-         "g"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write what each digit is worth. Then circle True or False.",
-     [
-      {
-       "k": "eq",
-       "rows": [
-        "8 is worth ?",
-        "7 is worth ?"
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "True",
-        "False"
-       ]
-      }
-     ]
-    ]
+    ["Write 578,620 in the chart. Ring the 7 and the 8.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["578,620"], "ring": [[0, "TTh"], [0, "Th"]]}],
+    ["The 7 is 7 ten thousands. Draw 7 boxes of 10,000.", {"k": "bar", "rows": [{"lab": "the 7", "n": [7, 10000, "10,000", "o"]}]}],
+    ["The 8 is 8 thousands. Draw 8 small boxes of 1,000. Which bar is longer?", {"k": "bar", "rows": [{"lab": "the 7", "n": [7, 10000, "10,000", "o"]}, {"lab": "the 8", "n": [8, 1000, "", "g"]}]}],
+    ["So write what each digit is worth. Then circle True or False.", [{"k": "eq", "rows": ["8 is worth ?", "7 is worth ?"]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
  },
@@ -978,170 +498,16 @@
   "pic": {
    "fp": "ksxyy4",
    "make": [
-    [
-     "Build 99,999 with counters. Every column has 9.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "O": 9,
-        "T": 9,
-        "H": 9,
-        "Th": 9,
-        "TTh": 9
-       }
-      ]
-     }
-    ],
-    [
-     "Put 1 more one. Now there are 10 ones.",
-     {
-      "+": 1,
-      "cnt": [
-       {
-        "O": 10,
-        "T": 9,
-        "H": 9,
-        "Th": 9,
-        "TTh": 9
-       }
-      ],
-      "add": {
-       "O": 1
-      }
-     }
-    ],
-    [
-     "Exchange 10 ones for 1 ten. Now there are 10 tens. Exchange again and again.",
-     {
-      "+": 1,
-      "cnt": [
-       {
-        "T": 10,
-        "H": 9,
-        "Th": 9,
-        "TTh": 9
-       }
-      ],
-      "add": {
-       "T": 1
-      }
-     }
-    ],
-    [
-     "Now there are 10 ten thousands. Exchange them for 1 counter. Which new column does it go in?",
-     {
-      "+": 1,
-      "cnt": [
-       {
-        "TTh": 10
-       }
-      ],
-      "add": {
-       "TTh": 1
-      },
-      "hl": [
-       "HTh"
-      ]
-     }
-    ]
+    ["Build 99,999 with counters. Every column has 9.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 9, "T": 9, "H": 9, "Th": 9, "TTh": 9}]}],
+    ["Put 1 more one. Now there are 10 ones.", {"+": 1, "cnt": [{"O": 10, "T": 9, "H": 9, "Th": 9, "TTh": 9}], "add": {"O": 1}}],
+    ["Exchange 10 ones for 1 ten. Now there are 10 tens. Exchange again and again.", {"+": 1, "cnt": [{"T": 10, "H": 9, "Th": 9, "TTh": 9}], "add": {"T": 1}}],
+    ["Now there are 10 ten thousands. Exchange them for 1 counter. Which new column does it go in?", {"+": 1, "cnt": [{"TTh": 10}], "add": {"TTh": 1}, "hl": ["HTh"]}]
    ],
    "see": [
-    [
-     "Draw a line. 99,999 has 5 digits. It is the greatest 5-digit number.",
-     {
-      "k": "line",
-      "lo": 99997,
-      "hi": 100003,
-      "step": 1,
-      "ask": [],
-      "pts": [
-       [
-        99999,
-        null
-       ]
-      ],
-      "lab": [
-       99997,
-       99998,
-       99999
-      ]
-     }
-    ],
-    [
-     "Count 1 more. The next number needs 6 digits. It is the smallest 6-digit number.",
-     {
-      "k": "line",
-      "lo": 99997,
-      "hi": 100003,
-      "step": 1,
-      "ask": [
-       100000
-      ],
-      "pts": [
-       [
-        99999,
-        null
-       ]
-      ],
-      "lab": [
-       99997,
-       99998,
-       99999
-      ],
-      "jumps": [
-       [
-        99999,
-        100000,
-        "+ 1"
-       ]
-      ]
-     }
-    ],
-    [
-     "All the other 6-digit numbers are further right.",
-     {
-      "k": "line",
-      "lo": 99997,
-      "hi": 100003,
-      "step": 1,
-      "ask": [
-       100000
-      ],
-      "pts": [
-       [
-        99999,
-        null
-       ]
-      ],
-      "jumps": [
-       [
-        99999,
-        100000,
-        "+ 1"
-       ]
-      ],
-      "shade": [
-       [
-        100000,
-        100003,
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the smallest 6-digit number. Write how much more it is than 99,999.",
-     {
-      "k": "eq",
-      "rows": [
-       "smallest 6-digit number = ?",
-       "? is _ more than 99,999"
-      ],
-      "size": 30
-     }
-    ]
+    ["Draw a line. 99,999 has 5 digits. It is the greatest 5-digit number.", {"k": "line", "lo": 99997, "hi": 100003, "step": 1, "ask": [], "pts": [[99999, null]], "lab": [99997, 99998, 99999]}],
+    ["Count 1 more. The next number needs 6 digits. It is the smallest 6-digit number.", {"k": "line", "lo": 99997, "hi": 100003, "step": 1, "ask": [100000], "pts": [[99999, null]], "lab": [99997, 99998, 99999], "jumps": [[99999, 100000, "+ 1"]]}],
+    ["All the other 6-digit numbers are further right.", {"k": "line", "lo": 99997, "hi": 100003, "step": 1, "ask": [100000], "pts": [[99999, null]], "jumps": [[99999, 100000, "+ 1"]], "shade": [[100000, 100003, "g"]]}],
+    ["So write the smallest 6-digit number. Write how much more it is than 99,999.", {"k": "eq", "rows": ["smallest 6-digit number = ?", "? is _ more than 99,999"], "size": 30}]
    ]
   }
  },
@@ -1179,125 +545,9 @@
   "pic": {
    "fp": "6w3cle",
    "see": [
-    [
-     "Say the places from the right: ones, tens, hundreds, thousands, ten thousands.",
-     {
-      "k": "tab",
-      "head": [
-       "Place",
-       "Worth"
-      ],
-      "rows": [
-       [
-        "ones",
-        "1"
-       ],
-       [
-        "tens",
-        "10"
-       ],
-       [
-        "hundreds",
-        "100"
-       ],
-       [
-        "thousands",
-        "1,000"
-       ],
-       [
-        "ten thousands",
-        "10,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "Each place is 10 times the place before it.",
-     {
-      "+": 1,
-      "side": [
-       [
-        0,
-        1,
-        "× 10"
-       ],
-       [
-        1,
-        2,
-        "× 10"
-       ],
-       [
-        2,
-        3,
-        "× 10"
-       ],
-       [
-        3,
-        4,
-        "× 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "So find 10 times 1 ten thousand. Write the name of that place.",
-     {
-      "+": 1,
-      "rows": [
-       [
-        "ones",
-        "1"
-       ],
-       [
-        "tens",
-        "10"
-       ],
-       [
-        "hundreds",
-        "100"
-       ],
-       [
-        "thousands",
-        "1,000"
-       ],
-       [
-        "ten thousands",
-        "10,000"
-       ],
-       [
-        "?",
-        "100,000"
-       ]
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 10"
-       ],
-       [
-        1,
-        2,
-        "× 10"
-       ],
-       [
-        2,
-        3,
-        "× 10"
-       ],
-       [
-        3,
-        4,
-        "× 10"
-       ],
-       [
-        4,
-        5,
-        "× 10"
-       ]
-      ]
-     }
-    ]
+    ["Say the places from the right: ones, tens, hundreds, thousands, ten thousands.", {"k": "tab", "head": ["Place", "Worth"], "rows": [["ones", "1"], ["tens", "10"], ["hundreds", "100"], ["thousands", "1,000"], ["ten thousands", "10,000"]]}],
+    ["Each place is 10 times the place before it.", {"+": 1, "side": [[0, 1, "× 10"], [1, 2, "× 10"], [2, 3, "× 10"], [3, 4, "× 10"]]}],
+    ["So find 10 times 1 ten thousand. Write the name of that place.", {"+": 1, "rows": [["ones", "1"], ["tens", "10"], ["hundreds", "100"], ["thousands", "1,000"], ["ten thousands", "10,000"], ["?", "100,000"]], "side": [[0, 1, "× 10"], [1, 2, "× 10"], [2, 3, "× 10"], [3, 4, "× 10"], [4, 5, "× 10"]]}]
    ]
   }
  }

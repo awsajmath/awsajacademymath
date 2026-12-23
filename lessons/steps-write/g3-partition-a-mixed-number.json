@@ -113,5 +113,545 @@
    "Is it 3 and 5 eighths?"
   ],
   "answer": "3 + 5/8, 2 + 1 5/8 and 3 1/8 + 4/8 make 3 5/8."
+ },
+ "ido-0": {
+  "goal": "We find: what mixed number the bars show.",
+  "steps": [
+   "Count the full bars: 2. That is 2 wholes.",
+   "Each bar has 5 equal parts. The parts are fifths.",
+   "In the last bar, 3 parts are shaded. That is 3/5.",
+   "So 2 + 3/5 = 2 3/5. The mixed number is 2 3/5."
+  ],
+  "why": "A mixed number has a whole number part and a fraction part.",
+  "say": [
+   "2 full bars: 2 wholes.",
+   "3 of 5 parts: 3 fifths.",
+   "2 and 3 fifths."
+  ],
+  "answer": "The bars show 2 3/5.",
+  "pic": {
+   "fp": "1tugoio",
+   "make": [
+    ["Make the same picture with paper strips. Use whole strips and fifths.", {"k": "frac", "items": [[1, 1, ""], [1, 1, ""], [3, 5, "", "g"]]}],
+    ["Look at the strips with no cuts. How many whole strips are there?", {"k": "frac", "items": [[1, 1, ""], [1, 1, ""], [3, 5, "", "g"]], "ring": [0, 1]}],
+    ["There are 2 whole strips. That is 2 wholes.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [3, 5, "", "g"]], "ring": [0, 1]}],
+    ["Look at the last strip. It is cut into 5 equal parts. How many parts do you have?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [3, 5, "", "g"]], "ring": [2]}]
+   ],
+   "see": [
+    ["Look at the bars. They are the same size. Each bar is 1 whole.", {"k": "own"}],
+    ["Look at 1 bar. How many equal parts does it have?", {"k": "own", "marks": [["ring", 3, 4, 310, 48], ["t", 350, 28.0, "?"]], "crop": [0, 0, 390, 160]}],
+    ["It has 5 equal parts. The parts are fifths.", {"k": "own", "marks": [["ring", 3, 4, 310, 48], ["t", 350, 28.0, "5"]], "crop": [0, 0, 390, 160]}],
+    ["Look for full bars. How many bars are full?", [{"k": "own", "crop": [0, 0, 390, 160]}, {"k": "eq", "rows": ["? ?/5"]}]],
+    ["2 bars are full. That is 2 wholes.", [{"k": "own", "marks": [["ring", 3, 4, 310, 48], ["ring", 3, 54, 310, 48], ["t", 350, 28.0, "1"], ["t", 350, 78.0, "1"]], "crop": [0, 0, 390, 160]}, {"k": "eq", "rows": ["2 ?/5"]}]],
+    ["So count the shaded fifths in the last bar. Write the wholes, then the fraction.", [{"k": "own", "marks": [["ring", 3, 104, 310, 48], ["t", 350, 128.0, "?"], ["t", 350, 28.0, "1"], ["t", 350, 78.0, "1"]], "crop": [0, 0, 390, 160]}, {"k": "eq", "rows": ["2 ?/5"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the whole number part and the fraction part of 3 1/4.",
+  "steps": [
+   "3 1/4 means 3 wholes and 1 fourth more.",
+   "Write 3 in the first part.",
+   "Write the fraction in the other part.",
+   "So 3 1/4 = 3 + 1/4. The parts are 3 and 1/4."
+  ],
+  "why": "A mixed number is a whole number and a fraction added together.",
+  "say": [
+   "3 wholes and 1 fourth.",
+   "The parts are 3 and 1 fourth."
+  ],
+  "answer": "The parts are 3 and 1/4: 3 1/4 = 3 + 1/4.",
+  "pic": {
+   "fp": "cn0g7j",
+   "make": [
+    ["Build 3 1/4. Put down 3 whole circles and 1 fourth.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle"}],
+    ["Partition means split into parts. Put the wholes together. How many wholes?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["There are 3 wholes. This is the whole number part.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}, {"k": "eq", "rows": ["3 + ?/?"]}]],
+    ["Look at the piece that is left. What fraction is it?", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 4, "", "g"]], "as": "circle", "ring": [3]}, {"k": "eq", "rows": ["3 + ?/?"]}]]
+   ],
+   "see": [
+    ["Look at the model. 3 1/4 is all of it. The 2 empty circles are its parts.", {"k": "own"}],
+    ["Draw 3 1/4 as a bar. How many wholes do you see?", [{"k": "own", "marks": [["t", 52, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "3 1/4", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.25, "", "g"]], "under": [[0, 2, "?"]]}]}]],
+    ["There are 3 wholes. Write 3 in one part.", [{"k": "own", "marks": [["t", 52, 182, "3", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "3 1/4", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.25, "", "g"]], "under": [[0, 2, "3"]]}]}]],
+    ["Look at the green part. What is left after the 3 wholes?", [{"k": "own", "marks": [["t", 52, 182, "3", null, 28], ["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "3 1/4", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.25, "", "g"]], "under": [[0, 2, "3"], [3, 3, "?"]]}]}]],
+    ["So write the fraction that is left in the other part.", [{"k": "own", "marks": [["t", 52, 182, "3", null, 28], ["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "eq", "rows": ["3 1/4 = 3 + ?/?"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 2 ways to partition 4 2/5.",
+  "steps": [
+   "4 2/5 is 4 wholes and 2 fifths.",
+   "First way: take all 4 wholes. The fraction is left.",
+   "Second way: take 3 wholes. 4 − 3 = 1.",
+   "1 whole and the 2 fifths are left.",
+   "So 4 2/5 = 4 + 2/5 and 4 2/5 = 3 + 1 2/5."
+  ],
+  "why": "The amount does not change. We only move 1 whole to the other part.",
+  "say": [
+   "4 and 2 fifths.",
+   "3 and 1 and 2 fifths.",
+   "Both make 4 and 2 fifths."
+  ],
+  "answer": "4 2/5 = 4 + 2/5 and 4 2/5 = 3 + 1 2/5.",
+  "pic": {
+   "fp": "zsbbqy",
+   "make": [
+    ["Build 4 2/5. Put down 4 whole circles and 2 fifths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle"}],
+    ["First way: put all 4 wholes in one part. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3]}],
+    ["Second way: put only 3 wholes in one part. How many wholes are left? 4 − 3 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["4 − 3 = 1. 1 whole is left.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [3]}, {"k": "eq", "rows": ["4 − 3 = 1"]}]],
+    ["The fifths are left too. Say all that is left.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [3, 4]}]
+   ],
+   "see": [
+    ["Look at the 2 models. Both split 4 2/5. One part is 4. Then one part is 3.", {"k": "own"}],
+    ["First way: take 4 wholes. What is left? Write it.", [{"k": "own", "marks": [["t", 245, 248, "?", null, 36]], "h": 170, "crop": [0, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "4 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 3, "4"], [4, 5, "?"]]}]}]],
+    ["Second way: take only 3 wholes. How many wholes are left? 4 − 3 = ?", [{"k": "own", "marks": [["t", 593, 248, "?", null, 36]], "h": 170, "crop": [342, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "4 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 2, "3"], [3, 3, "?"]]}]}]],
+    ["4 − 3 = 1. 1 whole is left.", [{"k": "own", "marks": [["t", 593, 248, "?", null, 36]], "h": 170, "crop": [342, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "4 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 2, "3"], [3, 3, "1"]]}]}]],
+    ["Look again. The green fifths are left too.", [{"k": "own", "marks": [["t", 593, 248, "?", null, 36]], "h": 170, "crop": [342, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "4 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 2, "3"], [3, 5, "?"]]}]}]],
+    ["So write the 1 whole and the fifths together in the last circle.", [{"k": "own", "marks": [["t", 593, 248, "?", null, 36]], "h": 170, "crop": [342, 0, 330, 318]}, {"k": "eq", "rows": ["4 2/5 = 3 + 1 ?/5"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: what mixed number the bars show.",
+  "steps": [
+   "Count the full bars: 1. That is 1 whole.",
+   "Each bar has 6 equal parts. The parts are sixths.",
+   "In the last bar, 5 parts are shaded. That is 5/6.",
+   "So 1 + 5/6 = 1 5/6. The mixed number is 1 5/6."
+  ],
+  "why": "A mixed number has a whole number part and a fraction part.",
+  "say": [
+   "1 full bar: 1 whole.",
+   "5 of 6 parts: 5 sixths.",
+   "1 and 5 sixths."
+  ],
+  "answer": "The bars show 1 5/6.",
+  "pic": {
+   "fp": "1tugoio",
+   "make": [
+    ["Make the same picture with paper strips. Use whole strips and sixths.", {"k": "frac", "items": [[1, 1, ""], [5, 6, "", "g"]]}],
+    ["Look at the strips with no cuts. How many whole strips are there?", {"k": "frac", "items": [[1, 1, ""], [5, 6, "", "g"]], "ring": [0]}],
+    ["There is 1 whole strip. That is 1 whole.", {"k": "frac", "items": [[1, 1, "1"], [5, 6, "", "g"]], "ring": [0]}],
+    ["Look at the last strip. It is cut into 6 equal parts. How many parts do you have?", {"k": "frac", "items": [[1, 1, "1"], [5, 6, "", "g"]], "ring": [1]}]
+   ],
+   "see": [
+    ["Look at the bars. They are the same size. Each bar is 1 whole.", {"k": "own"}],
+    ["Look at 1 bar. How many equal parts does it have?", {"k": "own", "marks": [["ring", 3, 4, 310, 48], ["t", 350, 28.0, "?"]], "crop": [0, 0, 390, 110]}],
+    ["It has 6 equal parts. The parts are sixths.", {"k": "own", "marks": [["ring", 3, 4, 310, 48], ["t", 350, 28.0, "6"]], "crop": [0, 0, 390, 110]}],
+    ["Look for full bars. How many bars are full?", [{"k": "own", "crop": [0, 0, 390, 110]}, {"k": "eq", "rows": ["? ?/6"]}]],
+    ["1 bar is full. That is 1 whole.", [{"k": "own", "marks": [["ring", 3, 4, 310, 48], ["t", 350, 28.0, "1"]], "crop": [0, 0, 390, 110]}, {"k": "eq", "rows": ["1 ?/6"]}]],
+    ["So count the shaded sixths in the last bar. Write the wholes, then the fraction.", [{"k": "own", "marks": [["ring", 3, 54, 310, 48], ["t", 350, 78.0, "?"], ["t", 350, 28.0, "1"]], "crop": [0, 0, 390, 110]}, {"k": "eq", "rows": ["1 ?/6"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the whole number part and the fraction part of 5 6/7.",
+  "steps": [
+   "5 6/7 means 5 wholes and 6 sevenths more.",
+   "Write 5 in the first part.",
+   "Write the fraction in the other part.",
+   "So 5 6/7 = 5 + 6/7. The parts are 5 and 6/7."
+  ],
+  "why": "A mixed number is a whole number and a fraction added together.",
+  "say": [
+   "5 wholes and 6 sevenths.",
+   "The parts are 5 and 6 sevenths."
+  ],
+  "answer": "The parts are 5 and 6/7: 5 6/7 = 5 + 6/7.",
+  "pic": {
+   "fp": "cn0g7j",
+   "make": [
+    ["Build 5 6/7. Put down 5 whole circles and 6 sevenths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle"}],
+    ["Put the wholes together. How many wholes are there?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4]}],
+    ["There are 5 wholes. This is the whole number part.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["5 + ?/?"]}]],
+    ["Look at the last circle. It is cut into 7 equal parts. How many parts do you have?", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [6, 7, "", "g"]], "as": "circle", "ring": [5]}, {"k": "eq", "rows": ["5 + ?/7"]}]]
+   ],
+   "see": [
+    ["Look at the model. We split 5 6/7 into a whole number and a fraction.", {"k": "own"}],
+    ["Look at the bar for 5 6/7. How many wholes are there?", [{"k": "own", "marks": [["t", 52, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "5 6/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 4, "?"]]}]}]],
+    ["There are 5 wholes. Write 5 in one part.", [{"k": "own", "marks": [["t", 52, 182, "5", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "5 6/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 4, "5"]]}]}]],
+    ["The small green parts are sevenths. How many sevenths are left?", [{"k": "own", "marks": [["t", 52, 182, "5", null, 28], ["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "5 6/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 4, "5"], [5, 10, "?"]]}]}]],
+    ["So write the fraction that is left in the other part.", [{"k": "own", "marks": [["t", 52, 182, "5", null, 28], ["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "eq", "rows": ["5 6/7 = 5 + ?/7"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the missing fraction in each number sentence.",
+  "steps": [
+   "6 5/8 is 6 wholes and a fraction. We have the 6.",
+   "The fraction part is missing.",
+   "4 1/3 is 4 wholes and a fraction. We have the 4.",
+   "So 6 5/8 = 6 + 5/8 and 4 + 1/3 = 4 1/3."
+  ],
+  "why": "Take away the wholes. Only the fraction part is left.",
+  "say": [
+   "6 and 5 eighths.",
+   "4 and 1 third.",
+   "The fraction part is missing."
+  ],
+  "answer": "The missing fractions are 5/8 and 1/3.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Build 6 5/8 with 6 whole circles and 5 eighths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle"}],
+    ["Take the 6 wholes away. What is left? Count the eighths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle", "ring": [6]}],
+    ["Now build 4 1/3 with 4 whole circles and 1 third.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 3, "", "g"]], "as": "circle"}],
+    ["Take the 4 wholes away. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 3, "", "g"]], "as": "circle", "ring": [4]}]
+   ],
+   "see": [
+    ["Look at the 2 number sentences. In each one, a fraction is missing.", {"k": "own"}],
+    ["Look at the first one. 6 5/8 is all of it. The part 6 is the 6 wholes.", [{"k": "own", "h": 130, "crop": [-4, 0, 256, 88]}, {"k": "bar", "rows": [{"top": "6 5/8", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"]], "under": [[0, 5, "6"]]}]}]],
+    ["The green parts are eighths. How many eighths are left? Write the fraction.", [{"k": "own", "h": 130, "crop": [-4, 0, 256, 88]}, {"k": "bar", "rows": [{"top": "6 5/8", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"]], "under": [[0, 5, "6"], [6, 10, "?"]]}]}]],
+    ["Now the next one. 4 1/3 is all of it. The part 4 is the 4 wholes.", [{"k": "own", "h": 130, "crop": [-4, 98, 256, 88]}, {"k": "bar", "rows": [{"top": "4 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "g"]], "under": [[0, 3, "4"]]}]}]],
+    ["So look at the part that is left. Write the missing fraction.", [{"k": "own", "h": 130, "crop": [-4, 98, 256, 88]}, {"k": "bar", "rows": [{"top": "4 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "g"]], "under": [[0, 3, "4"], [4, 4, "?"]]}]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the missing part of 3 2/5.",
+  "steps": [
+   "3 2/5 is 3 wholes and 2 fifths.",
+   "One part is 1 whole. Take it away from the wholes.",
+   "3 − 1 = 2. The fifths stay.",
+   "So 3 2/5 = 1 + 2 2/5. The missing part is 2 2/5."
+  ],
+  "why": "The 2 parts together must make 3 2/5.",
+  "say": [
+   "Take away 1 whole.",
+   "2 wholes and 2 fifths are left."
+  ],
+  "answer": "The missing part is 2 2/5.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 3 2/5. Put down 3 whole circles and 2 fifths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle"}],
+    ["Put 1 whole in the first part. How many wholes are left? 3 − 1 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [0]}],
+    ["3 − 1 = 2. 2 wholes are left.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [1, 2]}, {"k": "eq", "rows": ["3 − 1 = 2"]}]],
+    ["The fifths are left too. Say all that is left for the other part.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 5, "", "g"]], "as": "circle", "ring": [1, 2, 3]}]
+   ],
+   "see": [
+    ["Look at the model. 3 2/5 is all of it. One part is 1. The other part is missing.", {"k": "own"}],
+    ["Draw 3 2/5 as a bar. The part 1 is 1 whole.", [{"k": "own", "marks": [["ring", 4, 133, 96, 96]], "h": 170}, {"k": "bar", "rows": [{"top": "3 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 0, "1"]]}]}]],
+    ["How many wholes are left? 3 − 1 = ?", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "3 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 0, "1"], [1, 2, "?"]]}]}]],
+    ["3 − 1 = 2. 2 wholes are left.", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "3 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 0, "1"], [1, 2, "2"]]}]}]],
+    ["Look again. The green fifths are left too.", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "3 2/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"], [0.2, "", "g"]], "under": [[0, 0, "1"], [1, 4, "?"]]}]}]],
+    ["So write the wholes and the fifths that are left in the empty circle.", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "eq", "rows": ["3 2/5 = 1 + 2 ?/5"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: what mixed number the bars show.",
+  "steps": [
+   "Count the full bars: 3. That is 3 wholes.",
+   "Each bar has 6 equal parts. The parts are sixths.",
+   "In the last bar, 1 part is shaded. That is 1/6.",
+   "So 3 + 1/6 = 3 1/6. The mixed number is 3 1/6."
+  ],
+  "why": "A mixed number has a whole number part and a fraction part.",
+  "say": [
+   "3 full bars: 3 wholes.",
+   "1 of 6 parts: 1 sixth.",
+   "3 and 1 sixth."
+  ],
+  "answer": "The bars show 3 1/6.",
+  "pic": {
+   "fp": "1tugoio",
+   "make": [
+    ["Make the same picture with paper strips. Use whole strips and sixths.", {"k": "frac", "items": [[1, 1, ""], [1, 1, ""], [1, 1, ""], [1, 6, "", "g"]]}],
+    ["Look at the strips with no cuts. How many whole strips are there?", {"k": "frac", "items": [[1, 1, ""], [1, 1, ""], [1, 1, ""], [1, 6, "", "g"]], "ring": [0, 1, 2]}],
+    ["There are 3 whole strips. That is 3 wholes.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 6, "", "g"]], "ring": [0, 1, 2]}],
+    ["Look at the last strip. It is cut into 6 equal parts. How many parts do you have?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 6, "", "g"]], "ring": [3]}]
+   ],
+   "see": [
+    ["Look at the bars. They are the same size. Each bar is 1 whole.", {"k": "own"}],
+    ["Look at 1 bar. How many equal parts does it have?", {"k": "own", "marks": [["ring", 3, 4, 310, 44], ["t", 350, 26.0, "?"]], "crop": [0, 0, 390, 194]}],
+    ["It has 6 equal parts. The parts are sixths.", {"k": "own", "marks": [["ring", 3, 4, 310, 44], ["t", 350, 26.0, "6"]], "crop": [0, 0, 390, 194]}],
+    ["Look for full bars. How many bars are full?", [{"k": "own", "crop": [0, 0, 390, 194]}, {"k": "eq", "rows": ["? ?/6"]}]],
+    ["3 bars are full. That is 3 wholes.", [{"k": "own", "marks": [["ring", 3, 4, 310, 44], ["ring", 3, 50, 310, 44], ["ring", 3, 96, 310, 44], ["t", 350, 26.0, "1"], ["t", 350, 72.0, "1"], ["t", 350, 118.0, "1"]], "crop": [0, 0, 390, 194]}, {"k": "eq", "rows": ["3 ?/6"]}]],
+    ["So count the shaded sixths in the last bar. Write the wholes, then the fraction.", [{"k": "own", "marks": [["ring", 3, 142, 310, 44], ["t", 350, 164.0, "?"], ["t", 350, 26.0, "1"], ["t", 350, 72.0, "1"], ["t", 350, 118.0, "1"]], "crop": [0, 0, 390, 194]}, {"k": "eq", "rows": ["3 ?/6"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the missing part in each model.",
+  "steps": [
+   "3 1/2 is wholes and a fraction. We have the wholes.",
+   "The fraction part is missing.",
+   "1 7/9 is a whole and a fraction. We have the fraction.",
+   "The whole number part is missing.",
+   "So 3 1/2 = 3 + 1/2 and 1 7/9 = 1 + 7/9. Write 1/2 and 1."
+  ],
+  "why": "A mixed number is a whole number part and a fraction part.",
+  "say": [
+   "3 and 1 half.",
+   "1 and 7 ninths."
+  ],
+  "answer": "The missing parts are 1/2 and 1.",
+  "pic": {
+   "fp": "pbt85y",
+   "make": [
+    ["Build 3 1/2 with 3 whole circles and 1 half.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 2, "", "g"]], "as": "circle"}],
+    ["Take the 3 wholes away. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 2, "", "g"]], "as": "circle", "ring": [3]}],
+    ["Now build 1 7/9 with 1 whole circle and 7 ninths.", {"k": "frac", "items": [[1, 1, "1"], [7, 9, "", "g"]], "as": "circle"}],
+    ["Take the 7 ninths away. What is left?", {"k": "frac", "items": [[1, 1, "1"], [7, 9, "", "g"]], "as": "circle", "ring": [0]}]
+   ],
+   "see": [
+    ["Look at the 2 models. In each model, 1 part is missing.", {"k": "own"}],
+    ["First model: 3 1/2 is all of it. One part is the 3 wholes.", [{"k": "own", "marks": [["t", 245, 248, "?", null, 36]], "h": 170, "crop": [0, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "3 1/2", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.5, "", "g"]], "under": [[0, 2, "3"]]}]}]],
+    ["What is left after the 3 wholes? Write it in the empty circle.", [{"k": "own", "marks": [["t", 245, 248, "?", null, 36]], "h": 170, "crop": [0, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "3 1/2", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.5, "", "g"]], "under": [[0, 2, "3"], [3, 3, "?"]]}]}]],
+    ["Next model: 1 7/9 is all of it. One part is the 7 ninths.", [{"k": "own", "marks": [["t", 427, 248, "?", null, 36]], "h": 170, "crop": [342, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "1 7/9", "parts": [[1, "1", "o"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"]], "under": [[1, 7, "7/9"]]}]}]],
+    ["So look at the part that is not green. Write it in the empty circle.", [{"k": "own", "marks": [["t", 427, 248, "?", null, 36]], "h": 170, "crop": [342, 0, 330, 318]}, {"k": "bar", "rows": [{"top": "1 7/9", "parts": [[1, "1", "o"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"], [0.1111111111111111, "1/9", "g"]], "under": [[0, 0, "?"], [1, 7, "7/9"]]}]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part in each number sentence.",
+  "steps": [
+   "7 1/5 is wholes and a fraction. We have the fraction.",
+   "The whole number part is missing.",
+   "8 2/9 is wholes and a fraction. We have the 8 wholes.",
+   "The fraction part is missing.",
+   "So 7 1/5 = 7 + 1/5 and 8 + 2/9 = 8 2/9. Write 7 and 2/9."
+  ],
+  "why": "A mixed number is a whole number part and a fraction part.",
+  "say": [
+   "7 and 1 fifth.",
+   "8 and 2 ninths."
+  ],
+  "answer": "The missing parts are 7 and 2/9.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Build 7 1/5 with whole circles and 1 fifth.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 5, "", "g"]], "as": "circle"}],
+    ["Take the 1 fifth away. Count what is left.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 5, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4, 5, 6]}],
+    ["Now build 8 2/9 with 8 whole circles and 2 ninths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 9, "", "g"]], "as": "circle"}],
+    ["Take the 8 wholes away. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [2, 9, "", "g"]], "as": "circle", "ring": [8]}]
+   ],
+   "see": [
+    ["Look at the 2 number sentences. In each one, a part is missing.", {"k": "own"}],
+    ["Look at the first one. 7 1/5 is all of it. The green part is 1/5.", [{"k": "own", "h": 130, "crop": [-4, 0, 277, 88]}, {"k": "bar", "rows": [{"top": "7 1/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"]], "under": [[7, 7, "1/5"]]}]}]],
+    ["How many wholes are left? Write the number.", [{"k": "own", "h": 130, "crop": [-4, 0, 277, 88]}, {"k": "bar", "rows": [{"top": "7 1/5", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.2, "", "g"]], "under": [[0, 6, "?"], [7, 7, "1/5"]]}]}]],
+    ["Now the next one. 8 2/9 is all of it. The part 8 is the 8 wholes.", [{"k": "own", "h": 130, "crop": [-4, 98, 277, 88]}, {"k": "bar", "rows": [{"top": "8 2/9", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"]], "under": [[0, 7, "8"]]}]}]],
+    ["So look at the green ninths that are left. Write the missing fraction.", [{"k": "own", "h": 130, "crop": [-4, 98, 277, 88]}, {"k": "bar", "rows": [{"top": "8 2/9", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"]], "under": [[0, 7, "8"], [8, 9, "?"]]}]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the missing part of 5 7/9.",
+  "steps": [
+   "5 7/9 is 5 wholes and 7 ninths.",
+   "One part is 3 wholes. Take it away from the wholes.",
+   "5 − 3 = 2. The ninths stay.",
+   "So 5 7/9 = 3 + 2 7/9. The missing part is 2 7/9."
+  ],
+  "why": "The 2 parts together must make 5 7/9.",
+  "say": [
+   "Take away 3 wholes.",
+   "2 wholes and 7 ninths are left."
+  ],
+  "answer": "The missing part is 2 7/9.",
+  "pic": {
+   "fp": "rmpc3",
+   "make": [
+    ["Build 5 7/9. Put down 5 whole circles and 7 ninths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [7, 9, "", "g"]], "as": "circle"}],
+    ["Put 3 wholes in the first part. How many wholes are left? 5 − 3 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [7, 9, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["5 − 3 = 2. 2 wholes are left.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [7, 9, "", "g"]], "as": "circle", "ring": [3, 4]}, {"k": "eq", "rows": ["5 − 3 = 2"]}]],
+    ["The ninths are left too. Say all that is left for the other part.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [7, 9, "", "g"]], "as": "circle", "ring": [3, 4, 5]}]
+   ],
+   "see": [
+    ["Look at the model. 5 7/9 is all of it. One part is 3. The other part is missing.", {"k": "own"}],
+    ["Draw 5 7/9 as a bar. The part 3 is 3 wholes.", [{"k": "own", "marks": [["ring", 4, 133, 96, 96]], "h": 170}, {"k": "bar", "rows": [{"top": "5 7/9", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"]], "under": [[0, 2, "3"]]}]}]],
+    ["How many wholes are left? 5 − 3 = ?", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "5 7/9", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"]], "under": [[0, 2, "3"], [3, 4, "?"]]}]}]],
+    ["5 − 3 = 2. 2 wholes are left.", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "5 7/9", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"]], "under": [[0, 2, "3"], [3, 4, "2"]]}]}]],
+    ["Look again. The green ninths are left too.", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "bar", "rows": [{"top": "5 7/9", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"], [0.1111111111111111, "", "g"]], "under": [[0, 2, "3"], [3, 11, "?"]]}]}]],
+    ["So write the wholes and the ninths that are left in the empty circle.", [{"k": "own", "marks": [["t", 178, 182, "?", null, 28]], "h": 170}, {"k": "eq", "rows": ["5 7/9 = 3 + 2 ?/9"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: who partitions 6 4/7 correctly?",
+  "steps": [
+   "Jassim: 6 + 4/7 = 6 4/7.",
+   "Saad: add the wholes first. 2 + 4 = 6.",
+   "Saad: 6 wholes and 4/7 make 6 4/7.",
+   "So circle Both. Both pairs of parts make 6 4/7."
+  ],
+  "why": "We can split a mixed number in many ways. The parts must make the same amount.",
+  "say": [
+   "Jassim: 6 and 4 sevenths.",
+   "Saad: 2 and 4 and 4 sevenths.",
+   "Both make 6 and 4 sevenths."
+  ],
+  "answer": "Both are right: 6 + 4/7 = 6 4/7 and 2 + 4 4/7 = 6 4/7.",
+  "pic": {
+   "fp": "lrc0jt",
+   "make": [
+    ["Build 6 4/7 with 6 whole circles and 4 sevenths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle"}],
+    ["Split it like Jassim: 6 wholes in one part, 4 sevenths in the other. Is any piece left out?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle", "ring": [0, 1, 2, 3, 4, 5]}],
+    ["Put it back. Split it like Saad: 2 wholes in one part.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle", "ring": [0, 1]}],
+    ["Look at the other pieces. Do they make Saad's other part, 4 4/7?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [4, 7, "", "g"]], "as": "circle", "ring": [2, 3, 4, 5, 6]}]
+   ],
+   "see": [
+    ["Look at the 2 models. Both start with 6 4/7. Read the parts under it.", {"k": "own"}],
+    ["Look at Jassim's parts: 6 and 4/7. Do they fill the whole bar?", [{"k": "own", "h": 180, "crop": [0, 0, 330, 358]}, {"k": "bar", "rows": [{"top": "6 4/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 5, "6"], [6, 9, "4/7"]]}]}]],
+    ["Look at Saad's parts: 2 and 4 4/7. How many wholes? 2 + 4 = ?", [{"k": "own", "h": 180, "crop": [342, 0, 330, 358]}, {"k": "bar", "rows": [{"top": "6 4/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 1, "2"], [2, 5, "4"]]}]}]],
+    ["2 + 4 = 6. Saad has 6 wholes.", [{"k": "own", "h": 180, "crop": [342, 0, 330, 358]}, {"k": "bar", "rows": [{"top": "6 4/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 5, "6 wholes"]]}]}]],
+    ["Look at the 4/7 too. Do Saad's parts fill the whole bar?", [{"k": "own", "h": 180, "crop": [342, 0, 330, 358]}, {"k": "bar", "rows": [{"top": "6 4/7", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"], [0.14285714285714285, "", "g"]], "under": [[0, 1, "2"], [2, 9, "4 4/7"]]}]}]],
+    ["So ask: whose parts make 6 4/7? Circle a word.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Jassim", "Saad", "Both"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the missing mixed number in each number sentence.",
+  "steps": [
+   "4 3/4 has 4 wholes. One part is 3. 4 − 3 = 1.",
+   "1 whole and the fourths are left.",
+   "5 1/3 has 5 wholes. One part is 2. 5 − 2 = 3.",
+   "3 wholes and the third are left.",
+   "So 4 3/4 = 3 + 1 3/4 and 2 + 3 1/3 = 5 1/3."
+  ],
+  "why": "Take away the wholes we have. The fraction stays in the other part.",
+  "say": [
+   "1 and 3 fourths are left.",
+   "3 and 1 third are left."
+  ],
+  "answer": "The missing numbers are 1 3/4 and 3 1/3.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Build 4 3/4. Put 3 wholes in the first part. How many wholes are left? 4 − 3 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [3, 4, "", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["4 − 3 = 1. 1 whole is left, and the fourths. Say all that is left.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [3, 4, "", "g"]], "as": "circle", "ring": [3, 4]}, {"k": "eq", "rows": ["4 − 3 = 1"]}]],
+    ["Now build 5 1/3. Put 2 wholes in the first part. How many wholes are left? 5 − 2 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 3, "", "g"]], "as": "circle", "ring": [0, 1]}],
+    ["5 − 2 = 3. 3 wholes are left, and the third. Say all that is left.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 1, "1"], [1, 3, "", "g"]], "as": "circle", "ring": [2, 3, 4, 5]}, {"k": "eq", "rows": ["5 − 2 = 3"]}]]
+   ],
+   "see": [
+    ["Look at the 2 number sentences. In each one, a mixed number is missing.", {"k": "own"}],
+    ["Look at the first one. Take 3 wholes from 4 3/4. How many wholes are left? 4 − 3 = ?", [{"k": "own", "h": 130, "crop": [-4, 0, 304, 88]}, {"k": "bar", "rows": [{"top": "4 3/4", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.25, "", "g"], [0.25, "", "g"], [0.25, "", "g"]], "under": [[0, 2, "3"], [3, 3, "?"]]}]}]],
+    ["4 − 3 = 1. 1 whole is left.", [{"k": "own", "h": 130, "crop": [-4, 0, 304, 88]}, {"k": "bar", "rows": [{"top": "4 3/4", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.25, "", "g"], [0.25, "", "g"], [0.25, "", "g"]], "under": [[0, 2, "3"], [3, 3, "1"]]}]}]],
+    ["The green fourths are left too. Write the wholes and the fourths.", [{"k": "own", "h": 130, "crop": [-4, 0, 304, 88]}, {"k": "bar", "rows": [{"top": "4 3/4", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.25, "", "g"], [0.25, "", "g"], [0.25, "", "g"]], "under": [[0, 2, "3"], [3, 6, "?"]]}]}]],
+    ["Now the next one. Take 2 wholes from 5 1/3. How many wholes are left? 5 − 2 = ?", [{"k": "own", "h": 130, "crop": [-4, 98, 304, 88]}, {"k": "bar", "rows": [{"top": "5 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "g"]], "under": [[0, 1, "2"], [2, 4, "?"]]}]}]],
+    ["5 − 2 = 3. 3 wholes are left.", [{"k": "own", "h": 130, "crop": [-4, 98, 304, 88]}, {"k": "bar", "rows": [{"top": "5 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "g"]], "under": [[0, 1, "2"], [2, 4, "3"]]}]}]],
+    ["So look at all that is left. Write the wholes and the third.", [{"k": "own", "h": 130, "crop": [-4, 98, 304, 88]}, {"k": "bar", "rows": [{"top": "5 1/3", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [0.3333333333333333, "", "g"]], "under": [[0, 1, "2"], [2, 5, "?"]]}]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: 3 different ways to partition 2 5/8.",
+  "steps": [
+   "2 5/8 is 2 wholes and 5 eighths.",
+   "First way: take 2 wholes. The 5 eighths are left.",
+   "Second way: take 1 whole. 1 whole and 5 eighths are left.",
+   "Third way: take 2 wholes and 1 eighth. 5 − 1 = 4. 4 eighths are left.",
+   "So 2 5/8 = 2 + 5/8, or 1 + 1 5/8, or 2 1/8 + 4/8."
+  ],
+  "why": "We can move wholes or eighths. The parts must always make 2 5/8.",
+  "say": [
+   "2 and 5 eighths.",
+   "1 and 1 and 5 eighths.",
+   "The amount stays the same."
+  ],
+  "answer": "For example: 2 + 5/8, 1 + 1 5/8 and 2 1/8 + 4/8.",
+  "pic": {
+   "fp": "e4ce2p",
+   "make": [
+    ["Build 2 5/8 with 2 whole circles and 5 eighths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle"}],
+    ["One way: put the 2 wholes in one part. What is left?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle", "ring": [0, 1]}],
+    ["Another way: put only 1 whole in one part. What is left now?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [5, 8, "", "g"]], "as": "circle", "ring": [0]}],
+    ["Now split the eighths. Move 1 eighth to the 2 wholes. How many eighths are left? 5 − 1 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 8, "1/8", "g"], [4, 8, "?", "g"]], "as": "circle", "ring": [0, 1, 2]}],
+    ["5 − 1 = 4. Now find a way of your own.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [1, 8, "1/8", "g"], [4, 8, "4/8", "g"]], "as": "circle", "ring": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Look at the 3 models. We split 2 5/8 in 3 different ways.", {"k": "own"}],
+    ["First way: take the 2 wholes. What is left?", [{"k": "own", "h": 150, "crop": [-2, 0, 304, 290]}, {"k": "bar", "rows": [{"top": "2 5/8", "parts": [[1, "1", "o"], [1, "1", "o"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"]], "under": [[0, 1, "2"], [2, 6, "?"]]}]}]],
+    ["Second way: take only 1 whole. What is left?", [{"k": "own", "h": 150, "crop": [310, 0, 304, 290]}, {"k": "bar", "rows": [{"top": "2 5/8", "parts": [[1, "1", "o"], [1, "1", "o"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"]], "under": [[0, 0, "1"], [1, 6, "?"]]}]}]],
+    ["Third way: split the eighths. Take 2 1/8. How many eighths are left? 5 − 1 = ?", [{"k": "own", "h": 150, "crop": [622, 0, 304, 290]}, {"k": "bar", "rows": [{"top": "2 5/8", "parts": [[1, "1", "o"], [1, "1", "o"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"]], "under": [[0, 2, "2 1/8"], [3, 6, "?"]]}]}]],
+    ["5 − 1 = 4. There are 4 eighths left.", [{"k": "own", "h": 150, "crop": [622, 0, 304, 290]}, {"k": "bar", "rows": [{"top": "2 5/8", "parts": [[1, "1", "o"], [1, "1", "o"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"], [0.125, "", "g"]], "under": [[0, 2, "2 1/8"], [3, 6, "4/8"]]}]}]],
+    ["So write 2 parts in each model. The parts must make 2 5/8.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["2 5/8 = ? + ?"]}]]
+   ]
+  },
+  "note": "Many answers are possible, for example 1 2/8 + 1 3/8. Check that the 2 parts make 2 5/8."
+ },
+ "exit-1": {
+  "goal": "We find: the missing part of 2 4/5.",
+  "steps": [
+   "2 4/5 is 2 wholes and 4 fifths.",
+   "One part is 1 whole. Take it away: 2 − 1 = 1.",
+   "1 whole and the fifths are left.",
+   "So 2 4/5 = 1 + 1 4/5. Write 1 4/5."
+  ],
+  "why": "The 2 parts together must make 2 4/5.",
+  "say": [
+   "Take away 1 whole.",
+   "1 whole and 4 fifths are left."
+  ],
+  "answer": "2 4/5 = 1 + 1 4/5. The missing number is 1 4/5.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Build 2 4/5. Put down 2 whole circles and 4 fifths.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [4, 5, "", "g"]], "as": "circle"}],
+    ["Put 1 whole in the first part. How many wholes are left? 2 − 1 = ?", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [4, 5, "", "g"]], "as": "circle", "ring": [0]}],
+    ["2 − 1 = 1. 1 whole is left.", [{"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [4, 5, "", "g"]], "as": "circle", "ring": [1]}, {"k": "eq", "rows": ["2 − 1 = 1"]}]],
+    ["The fifths are left too. Say all that is left.", {"k": "frac", "items": [[1, 1, "1"], [1, 1, "1"], [4, 5, "", "g"]], "as": "circle", "ring": [1, 2]}]
+   ],
+   "see": [
+    ["Look at the number sentence. 2 4/5 is all of it. One part is 1.", {"k": "own"}],
+    ["Draw 2 4/5 as a bar. Take 1 whole. How many wholes are left? 2 − 1 = ?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "2 4/5", "parts": [[1, "1", "o"], [1, "1", "o"], [0.2, "1/5", "g"], [0.2, "1/5", "g"], [0.2, "1/5", "g"], [0.2, "1/5", "g"]], "under": [[0, 0, "1"], [1, 1, "?"]]}]}]],
+    ["2 − 1 = 1. 1 whole is left.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "2 4/5", "parts": [[1, "1", "o"], [1, "1", "o"], [0.2, "1/5", "g"], [0.2, "1/5", "g"], [0.2, "1/5", "g"], [0.2, "1/5", "g"]], "under": [[0, 0, "1"], [1, 1, "1 left"]]}]}]],
+    ["Look again. The green fifths are left too.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "2 4/5", "parts": [[1, "1", "o"], [1, "1", "o"], [0.2, "1/5", "g"], [0.2, "1/5", "g"], [0.2, "1/5", "g"], [0.2, "1/5", "g"]], "under": [[0, 0, "1"], [1, 5, "?"]]}]}]],
+    ["So write the whole and the fifths that are left in the boxes.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["2 4/5 = 1 + 1 ?/5"]}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the next number when we count on in thirds.",
+  "steps": [
+   "We add 1/3 each time.",
+   "2/3 + 1/3 = 1.",
+   "Add 1/3 to 1 whole.",
+   "So 1 + 1/3 = 1 1/3. Write 1 1/3 in the box."
+  ],
+  "why": "After 1 whole we keep counting thirds: 1 whole and 1 third.",
+  "say": [
+   "Add 1 third each time.",
+   "3 thirds make 1 whole.",
+   "Next is 1 and 1 third."
+  ],
+  "answer": "The next number is 1 1/3.",
+  "pic": {
+   "fp": "6j9tei",
+   "see": [
+    ["Read the first 2 numbers. We count on in thirds.", {"k": "own"}],
+    ["Look at 2/3 and 1 on the line. How big is the jump?", [{"k": "own", "marks": [["ring", 6, 6, 80, 72], ["ring", 100, 6, 80, 72]], "h": 130}, {"k": "line", "lo": 0, "hi": 2, "step": 0.3333333333333333, "fmt": "f3", "jumps": [[0.6666666666666666, 1, "?"]], "lab": [0, 0.3333333333333333, 0.6666666666666666, 1, 2]}]],
+    ["The jump is 1/3. 3 thirds make 1 whole.", [{"k": "own", "marks": [["ring", 6, 6, 80, 72], ["ring", 100, 6, 80, 72]], "h": 130}, {"k": "line", "lo": 0, "hi": 2, "step": 0.3333333333333333, "fmt": "f3", "jumps": [[0.6666666666666666, 1, "+ 1/3"]], "lab": [0, 0.3333333333333333, 0.6666666666666666, 1, 2]}]],
+    ["So jump 1/3 more from 1. Write the number in the empty box.", [{"k": "own", "marks": [["ring", 194, 6, 80, 72]], "h": 130}, {"k": "line", "lo": 0, "hi": 2, "step": 0.3333333333333333, "fmt": "f3", "jumps": [[0.6666666666666666, 1, "+ 1/3"], [1, 1.3333333333333333, "+ 1/3"]], "lab": [0, 0.3333333333333333, 0.6666666666666666, 1, 2], "ask": [1.3333333333333333]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: what fraction of the bar is shaded.",
+  "steps": [
+   "There are 5 equal parts. Write 5 under the line.",
+   "Count the shaded parts: 3.",
+   "Write 3 on top.",
+   "So 3/5 of the bar is shaded."
+  ],
+  "why": "The bottom number tells how many equal parts. The top number tells how many are shaded.",
+  "say": [
+   "5 equal parts.",
+   "3 parts are shaded.",
+   "3 fifths."
+  ],
+  "answer": "3/5 of the bar is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the bar. The parts are equal. Some parts are shaded.", {"k": "own"}],
+    ["Count all the parts. How many equal parts are there?", [{"k": "own", "marks": [["ring", 7, 7, 266, 50]]}, {"k": "eq", "rows": ["?/?"], "size": 44}]],
+    ["There are 5 equal parts. Write 5 under the line.", [{"k": "own", "marks": [["ring", 7, 7, 266, 50]]}, {"k": "eq", "rows": ["?/5"], "size": 44}]],
+    ["So count only the shaded parts. Write that number on top.", [{"k": "own", "marks": [["ring", 7, 7, 162, 50]]}, {"k": "eq", "rows": ["?/5"], "size": 44}]]
+   ]
+  }
  }
 }

@@ -187,33 +187,63 @@
  "wedo-3": {
   "goal": "We decide: are 4 notes of QR 5 worth the same as 2 notes of QR 10?",
   "steps": [
-   "4 notes of QR 5: count in 5s: 5, 10, 15, 20.",
-   "2 notes of QR 10: count in 10s: 10, 20.",
-   "Both are QR 20.",
+   "Count A in 5s: 5, 10, 15, 20.",
+   "Count B in 10s: 10, 20.",
+   "Look at the 2 totals. Are they the same?",
    "So circle True. Both are QR 20."
   ],
-  "why": "4 × 5 = 20 and 2 × 10 = 20.",
+  "why": "2 notes of QR 5 make 1 note of QR 10.",
   "say": [
    "5, 10, 15, 20.",
    "10, 20.",
    "It is true."
   ],
-  "answer": "True. Both are QR 20."
+  "answer": "True. Both are QR 20.",
+  "pic": {
+   "fp": "1ai9yfg",
+   "make": [
+    ["Lay out A and B with notes.", {"k": "gk", "p": [["col", ["mon", ["n5", "n5", "n5", "n5"], {"lab": "A"}], ["mon", ["n10", "n10"], {"lab": "B"}]]]}],
+    ["Exchange 2 notes of QR 5 for 1 note of QR 10.", {"k": "gk", "p": [["col", ["mon", ["n10", "n5", "n5"], {"lab": "A"}], ["mon", ["n10", "n10"], {"lab": "B"}]]]}],
+    ["Can you do it again? Will A look like B?", "="]
+   ],
+   "see": [
+    ["Look at the notes in A. Look at the notes in B.", {"k": "own"}],
+    ["Count A in 5s.", {"k": "own", "marks": [["t", 85, 74, "5", "b", 21], ["t", 251, 74, "10", "b", 21], ["t", 85, 170, "15", "b", 21], ["t", 244, 166, "?", "o", 13]]}],
+    ["Count B in 10s.", {"k": "own", "marks": [["t", 85, 282, "10", "g", 21], ["t", 244, 278, "?", "o", 13]]}],
+    ["Jump for each note. A is on top. B is under the line.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 15, 25], "jumps": [[0, 5, "QR 5"], [5, 10, "QR 5"], [10, 15, "QR 5"], [15, 20, "QR 5"], [0, 10, "QR 10", "b"], [10, 20, "QR 10", "b"]]}]],
+    ["So do A and B stop at the same place? Circle True or False.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the note worth the most.",
   "steps": [
    "Read each value: 5, 50, 10, 1.",
-   "50 is the biggest number.",
-   "So circle QR 50."
+   "Put them in order from small to big.",
+   "1, 5 and 10 are smaller than the last note.",
+   "So the last note is QR 50. Circle QR 50."
   ],
-  "why": "QR 50 is worth more than QR 10, QR 5 and QR 1.",
+  "why": "QR 50 is 5 tens. QR 10 is only 1 ten.",
   "say": [
    "Read each value.",
    "50 is the most.",
    "Circle QR 50."
   ],
-  "answer": "Circle QR 50."
+  "answer": "QR 50 is worth the most.",
+  "pic": {
+   "fp": "1xp9vcs",
+   "make": [
+    ["Lay out 1 of each note.", {"k": "gk", "p": [["mon", ["n5", "n50"]], ["mon", ["n10", "n1"]]]}],
+    ["Put 5 cubes by QR 5 and 1 cube by QR 1.", {"k": "gk", "p": [["col", ["row", ["mon", ["n5"]], ["b10", 0, 0, 5, {}], {"gap": 60}], ["row", ["mon", ["n1"]], ["b10", 0, 0, 1, {}], {"gap": 60}]]]}],
+    ["Put 1 rod by QR 10. Put rods by QR 50. Keep going.", {"k": "gk", "p": [["col", ["row", ["mon", ["n10"]], ["b10", 0, 1, 0, {}], {"gap": 60}], ["row", ["mon", ["n50"]], ["b10", 0, 2, 0, {}], ["eq", "[?]", 40], {"gap": 40}]]]}]
+   ],
+   "see": [
+    ["Read the number on each note.", {"k": "own"}],
+    ["Put QR 1, QR 5 and QR 10 on the number line.", [{"k": "own", "marks": [["path", "M3 3H155V85H3Z", "r"], ["path", "M3 99H155V181H3Z", "g"], ["path", "M169 99H321V181H169Z", "b"]], "h": 170}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "pts": [[1, "1", "b"], [5, "5", "r"], [10, "10", "g"]]}]],
+    ["Put QR 50 on the line too. Which dot is farthest from 0?", [{"k": "own", "marks": [["path", "M169 3H321V85H169Z", "p"]], "h": 170}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "pts": [[1, "1", "b"], [5, "5", "r"], [10, "10", "g"], [50, "50", "p"]]}]],
+    ["So circle the note worth the most.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how much money Amna and Ali have in all.",
@@ -246,7 +276,22 @@
    "Sara has more."
   ],
   "answer": "Sara has more money: QR 16.",
-  "note": "The notes are only in the picture; the guide gives the counts."
+  "note": "The notes are only in the picture; the guide gives the counts.",
+  "pic": {
+   "fp": "16p7en4",
+   "make": [
+    ["Lay out the notes for Sara and Omar.", {"k": "gk", "p": [["col", ["mon", ["n5", "n5", "n5", "n1"], {"lab": "Sara"}], ["mon", ["n10", "n5"], {"lab": "Omar"}]]]}],
+    ["Exchange 2 of Sara's QR 5 notes for 1 QR 10 note.", {"k": "gk", "p": [["col", ["mon", ["n10", "n5", "n1"], {"lab": "Sara"}], ["mon", ["n10", "n5"], {"lab": "Omar"}]]]}],
+    ["Match the same notes. Who has a note with no match?", "="]
+   ],
+   "see": [
+    ["Look at Sara's notes. Look at Omar's notes.", {"k": "own"}],
+    ["Count Sara's notes in 5s. Then add 1.", {"k": "own", "marks": [["t", 145, 74, "5", "b", 21], ["t", 311, 74, "10", "b", 21], ["t", 145, 170, "15", "b", 21], ["t", 304, 166, "?", "o", 13]]}],
+    ["Count Omar's notes. Start with the big note.", {"k": "own", "marks": [["t", 145, 282, "10", "g", 21], ["t", 304, 278, "?", "o", 13]]}],
+    ["Draw a bar for each. Which bar is longer?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["bar", [["Sara", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"], [1, "1", "g"]]], ["Omar", [[10, "10", "b"], [5, "5", "r"]]]]]]}]],
+    ["So circle Sara or Omar. Say why.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Sara", "Omar"]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: how much money in all.",
@@ -294,6 +339,91 @@
    "A has more."
   ],
   "answer": "A has more money: QR 12.",
-  "note": "The notes are only in the picture; the amounts are from the key."
+  "note": "The notes are only in the picture; the amounts are from the key.",
+  "pic": {
+   "fp": "17ofao1",
+   "make": [
+    ["Lay out the notes for A and B.", {"k": "gk", "p": [["col", ["mon", ["n5", "n5", "n1", "n1"], {"lab": "A"}], ["mon", ["n10", "n1"], {"lab": "B"}]]]}],
+    ["Exchange the 2 QR 5 notes for 1 QR 10 note.", {"k": "gk", "p": [["col", ["mon", ["n10", "n1", "n1"], {"lab": "A"}], ["mon", ["n10", "n1"], {"lab": "B"}]]]}],
+    ["Match the same notes. Which set has a note with no match?", "="]
+   ],
+   "see": [
+    ["Look at the notes in A. Look at the notes in B.", {"k": "own"}],
+    ["Count A. Start with the QR 5 notes.", {"k": "own", "marks": [["t", 85, 74, "5", "b", 21], ["t", 251, 74, "10", "b", 21], ["t", 85, 170, "11", "b", 21], ["t", 244, 166, "?", "o", 13]]}],
+    ["Count B. Start with the QR 10 note.", {"k": "own", "marks": [["t", 85, 282, "10", "g", 21], ["t", 244, 278, "?", "o", 13]]}],
+    ["Draw a bar for each. Which bar is longer?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["bar", [["A", [[5, "5", "r"], [5, "5", "r"], [1, "1", "g"], [1, "1", "g"]]], ["B", [[10, "10", "b"], [1, "1", "g"]]]]]]}]],
+    ["So circle A or B. Say why.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the shape with 3 fourths shaded.",
+  "steps": [
+   "Each shape has 4 equal parts.",
+   "B has 1 part shaded.",
+   "Count the shaded parts in A: 1, 2, 3.",
+   "So A has 3 fourths shaded. Circle A."
+  ],
+  "why": "4 equal parts are fourths. 3 of them are 3 fourths.",
+  "say": [
+   "There are 4 equal parts.",
+   "3 parts are shaded.",
+   "Circle A."
+  ],
+  "answer": "A has 3 fourths shaded.",
+  "pic": {
+   "fp": "564uwx",
+   "see": [
+    ["Each shape has 4 equal parts. Point to them.", {"k": "own"}],
+    ["Count the blue parts in A. Count the blue parts in B.", {"k": "own", "marks": [["path", "M5 1H111V107H5Z", "r"], ["path", "M153 1H259V107H153Z", "g"]]}],
+    ["So circle the letter with 3 of 4 parts blue.", {"k": "own"}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the next 2 numbers when we count in 10s.",
+  "steps": [
+   "Read 40, 50, 60.",
+   "Each number is 1 more ten.",
+   "6 tens and 1 more ten. Then 1 more ten.",
+   "So the next numbers are 70 and 80."
+  ],
+  "why": "Counting in 10s adds 1 ten each time.",
+  "say": [
+   "40, 50, 60,",
+   "70, 80.",
+   "Each number is 10 more."
+  ],
+  "answer": "The next 2 numbers are 70 and 80.",
+  "pic": {
+   "fp": "1w0zozv",
+   "see": [
+    ["Point to 40, 50 and 60. Read them.", {"k": "own", "marks": [["ring", 6, 6, 188, 56]]}],
+    ["Look at the rods. 1 more ten each time.", [{"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+10", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+10", "r", 17]], "crop": [0, -42, 328, 112], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 6, 0, {"lab": "60"}], {"gap": 44}]]}]],
+    ["So jump 10 more, two times. Write the 2 numbers.", {"k": "own", "marks": [["path", "M41.0 2Q68.0 -24 95.0 2", "r"], ["t", 68.0, -23, "+10", "r", 17], ["path", "M105.0 2Q132.0 -24 159.0 2", "r"], ["t", 132.0, -23, "+10", "r", 17], ["path", "M169.0 2Q196.0 -24 223.0 2", "r"], ["t", 196.0, -23, "+10", "r", 17], ["path", "M233.0 2Q260.0 -24 287.0 2", "r"], ["t", 260.0, -23, "+10", "r", 17], ["t", 228.0, 36, "?", "o", 24], ["t", 292.0, 36, "?", "o", 24]], "crop": [0, -42, 328, 112]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: what this note is worth.",
+  "steps": [
+   "Find the number on the note.",
+   "Read the number and the word: 5 riyals.",
+   "So the note is worth QR 5."
+  ],
+  "why": "The number on a note tells how many riyals.",
+  "say": [
+   "The note says 5.",
+   "It is worth 5 riyals."
+  ],
+  "answer": "The note is worth QR 5.",
+  "pic": {
+   "fp": "1iazkk4",
+   "see": [
+    ["Look at the note.", {"k": "own"}],
+    ["Find the number on the note. Read it.", {"k": "own", "marks": [["path", "M30 19H128V57H30Z", "b"]]}],
+    ["So circle the choice with the same number.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["QR 5", "QR 1"]}]]
+   ]
+  }
  }
 }

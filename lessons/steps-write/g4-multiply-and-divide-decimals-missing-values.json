@@ -207,128 +207,15 @@
   "pic": {
    "fp": "1oqjpfz",
    "make": [
-    [
-     "Make 3.4. For × 100, move all counters 2 places left. Read the number.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "cnt": [
-       {
-        "O": 3,
-        "t": 4
-       },
-       {
-        "H": 3,
-        "T": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Make 9. For ÷ 100, move all counters 2 places right. Are they in the tenths?",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "cnt": [
-       {
-        "O": 9
-       },
-       {
-        "h": 9
-       }
-      ]
-     }
-    ],
-    [
-     "Make 0.5. For × 1,000, move all counters 3 places left. Read the number.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "cnt": [
-       {
-        "t": 5
-       },
-       {
-        "H": 5
-       }
-      ]
-     }
-    ]
+    ["Make 3.4. For × 100, move all counters 2 places left. Read the number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 3, "t": 4}, {"H": 3, "T": 4}]}],
+    ["Make 9. For ÷ 100, move all counters 2 places right. Are they in the tenths?", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 9}, {"h": 9}]}],
+    ["Make 0.5. For × 1,000, move all counters 3 places left. Read the number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"t": 5}, {"H": 5}]}]
    ],
    "see": [
-    [
-     "3.4 × 100: each digit moves 2 places left. Write 0 in the ones place.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "rows": [
-       "3.4",
-       "340"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "9 ÷ 100: the 9 moves 2 places right. It lands in the hundredths.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "rows": [
-       "9",
-       "0.09"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "0.5 × 1,000: the 5 moves 3 places left. It lands in the hundreds.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "rows": [
-       "0.5",
-       "500"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "So look at each row. Same number: True. Different number: False.",
-     {
-      "k": "tab",
-      "head": [
-       "Card says",
-       "Chart shows",
-       "True or False"
-      ],
-      "rows": [
-       [
-        "3.4 × 100 = 340",
-        "340",
-        "?"
-       ],
-       [
-        "9 ÷ 100 = 0.9",
-        "0.09",
-        "?"
-       ],
-       [
-        "0.5 × 1,000 = 500",
-        "500",
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["3.4 × 100: each digit moves 2 places left. Write 0 in the ones place.", {"k": "pv", "cols": "H T O . t h", "rows": ["3.4", "340"], "move": [0, 1]}],
+    ["9 ÷ 100: the 9 moves 2 places right. It lands in the hundredths.", {"k": "pv", "cols": "H T O . t h", "rows": ["9", "0.09"], "move": [0, 1]}],
+    ["0.5 × 1,000: the 5 moves 3 places left. It lands in the hundreds.", {"k": "pv", "cols": "H T O . t h", "rows": ["0.5", "500"], "move": [0, 1]}],
+    ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Chart shows", "True or False"], "rows": [["3.4 × 100 = 340", "340", "?"], ["9 ÷ 100 = 0.9", "0.09", "?"], ["0.5 × 1,000 = 500", "500", "?"]]}]
    ]
   }
  },
@@ -368,69 +255,16 @@
   "pic": {
    "fp": "1y3a08j",
    "see": [
-    [
-     "Write 3 in the chart. × 10 moves it to the tens: 1 place.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "rows": [
-       "3",
-       "30",
-       ""
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "100 = 10 × 10. × 10 again moves it to the hundreds: 1 more place.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "rows": [
-       "3",
-       "30",
-       "300"
-      ],
-      "move": [
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "So count the places from 3 to 300. Circle 1, 2 or 3.",
-     [
-      {
-       "k": "pv",
-       "cols": "H T O",
-       "rows": [
-        "3",
-        "300"
-       ],
-       "move": [
-        0,
-        1
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "1",
-        "2",
-        "3"
-       ]
-      }
-     ]
-    ]
+    ["Write 3 in the chart. × 10 moves it to the tens: 1 place.", {"k": "pv", "cols": "H T O", "rows": ["3", "30", ""], "move": [0, 1]}],
+    ["100 = 10 × 10. × 10 again moves it to the hundreds: 1 more place.", {"k": "pv", "cols": "H T O", "rows": ["3", "30", "300"], "move": [1, 2]}],
+    ["So count the places from 3 to 300. Circle 1, 2 or 3.", [{"k": "pv", "cols": "H T O", "rows": ["3", "300"], "move": [0, 1]}, {"k": "cards", "items": ["1", "2", "3"]}]]
    ]
   }
  },
  "pre-1": {
   "goal": "We find: which way the digits move for ÷ 10.",
   "steps": [
+   "45 is 4 tens and 5 ones.",
    "45 ÷ 10 = 4.5. The number gets smaller.",
    "The 4 moves from the tens to the ones.",
    "So the digits move right. Circle right."
@@ -444,58 +278,15 @@
   "pic": {
    "fp": "16afvhb",
    "see": [
-    [
-     "Write 45 in the chart: 4 tens and 5 ones.",
-     {
-      "k": "pv",
-      "cols": "T O . t",
-      "rows": [
-       "45",
-       ""
-      ]
-     }
-    ],
-    [
-     "÷ 10 makes it smaller. 45 ÷ 10 = 4.5. Write 4.5 under it.",
-     {
-      "k": "pv",
-      "cols": "T O . t",
-      "rows": [
-       "45",
-       "4.5"
-      ]
-     }
-    ],
-    [
-     "So find the 4 in both rows. Circle which way it moved: left or right.",
-     [
-      {
-       "k": "pv",
-       "cols": "T O . t",
-       "rows": [
-        "45",
-        "4.5"
-       ],
-       "ring": [
-        [
-         0,
-         "T"
-        ],
-        [
-         1,
-         "O"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "left",
-        "right"
-       ]
-      }
-     ]
-    ]
+    ["Write 45 in the chart: 4 tens and 5 ones.", {"k": "pv", "cols": "T O . t", "rows": ["45", ""]}],
+    ["÷ 10 makes it smaller. 45 ÷ 10 = 4.5. Write 4.5 under it.", {"k": "pv", "cols": "T O . t", "rows": ["45", "4.5"]}],
+    ["So find the 4 in both rows. Circle which way it moved: left or right.", [{"k": "pv", "cols": "T O . t", "rows": ["45", "4.5"], "ring": [[0, "T"], [1, "O"]]}, {"k": "cards", "items": ["left", "right"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },
@@ -516,107 +307,9 @@
   "pic": {
    "fp": "26963d",
    "see": [
-    [
-     "Draw a right angle. It is a square corner: 90°.",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          90,
-          "90°"
-         ]
-        ],
-        "t": "right"
-       }
-      ]
-     }
-    ],
-    [
-     "Draw a smaller angle and a bigger angle. The bigger one is obtuse.",
-     {
-      "k": "angle",
-      "angles": [
-       {
-        "parts": [
-         [
-          40,
-          "",
-          "g"
-         ]
-        ],
-        "t": "?"
-       },
-       {
-        "parts": [
-         [
-          90,
-          "90°"
-         ]
-        ],
-        "t": "right"
-       },
-       {
-        "parts": [
-         [
-          130,
-          "",
-          "p"
-         ]
-        ],
-        "t": "obtuse"
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the name of the smaller angle.",
-     [
-      {
-       "k": "angle",
-       "angles": [
-        {
-         "parts": [
-          [
-           40,
-           "",
-           "g"
-          ]
-         ],
-         "t": "?"
-        },
-        {
-         "parts": [
-          [
-           90,
-           "90°"
-          ]
-         ],
-         "t": "right"
-        },
-        {
-         "parts": [
-          [
-           130,
-           "",
-           "p"
-          ]
-         ],
-         "t": "obtuse"
-        }
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "acute",
-        "right",
-        "obtuse"
-       ]
-      }
-     ]
-    ]
+    ["Draw a right angle. It is a square corner: 90°.", {"k": "angle", "angles": [{"parts": [[90, "90°"]], "t": "right"}]}],
+    ["Draw a smaller angle and a bigger angle. The bigger one is obtuse.", {"k": "angle", "angles": [{"parts": [[40, "", "g"]], "t": "?"}, {"parts": [[90, "90°"]], "t": "right"}, {"parts": [[130, "", "p"]], "t": "obtuse"}]}],
+    ["So circle the name of the smaller angle.", [{"k": "angle", "angles": [{"parts": [[40, "", "g"]], "t": "?"}, {"parts": [[90, "90°"]], "t": "right"}, {"parts": [[130, "", "p"]], "t": "obtuse"}]}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
    ]
   }
  },
@@ -638,111 +331,115 @@
   "pic": {
    "fp": "6qtih8",
    "make": [
-    [
-     "Make 380 with counters. This is the end number.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "cnt": [
-       {
-        "H": 3,
-        "T": 8
-       }
-      ]
-     }
-    ],
-    [
-     "Go back. The inverse of × 100 is ÷ 100. First ÷ 10: move 1 place right.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "cnt": [
-       {
-        "T": 3,
-        "O": 8
-       }
-      ]
-     }
-    ],
-    [
-     "÷ 10 again: move the counters to the gold columns. Read the start number.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "cnt": [
-       {
-        "T": 3,
-        "O": 8
-       }
-      ],
-      "hl": [
-       "O",
-       "t"
-      ]
-     }
-    ]
+    ["Make 380 with counters. This is the end number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 3, "T": 8}]}],
+    ["Go back. The inverse of × 100 is ÷ 100. First ÷ 10: move 1 place right.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"T": 3, "O": 8}]}],
+    ["÷ 10 again: move the counters to the gold columns. Read the start number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"T": 3, "O": 8}], "hl": ["O", "t"]}]
    ],
    "see": [
-    [
-     "Draw the machine. A number goes in, × 100, and 380 comes out.",
-     {
-      "k": "mach",
-      "in": "?",
-      "ops": [
-       "× 100"
-      ],
-      "out": "380"
-     }
-    ],
-    [
-     "We want the start. Go back with the inverse: ÷ 100.",
-     {
-      "+": 1,
-      "back": [
-       "÷ 100"
-      ]
-     }
-    ],
-    [
-     "÷ 100: each digit of 380 moves 2 places right.",
-     {
-      "k": "pv",
-      "cols": "H T O . t h",
-      "rows": [
-       "380",
-       "?.?"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ],
-    [
-     "So circle the start number. Check: is it 380 after × 100?",
-     [
-      {
-       "k": "mach",
-       "in": "?",
-       "ops": [
-        "× 100"
-       ],
-       "out": "380",
-       "back": [
-        "÷ 100"
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 38",
-        "b) 3.8",
-        "c) 0.38",
-        "d) 3,800"
-       ]
-      }
-     ]
-    ]
+    ["Draw the machine. A number goes in, × 100, and 380 comes out.", {"k": "mach", "in": "?", "ops": ["× 100"], "out": "380"}],
+    ["We want the start. Go back with the inverse: ÷ 100.", {"+": 1, "back": ["÷ 100"]}],
+    ["÷ 100: each digit of 380 moves 2 places right.", {"k": "pv", "cols": "H T O . t h", "rows": ["380", "?.?"], "move": [0, 1]}],
+    ["So circle the start number. Check: is it 380 after × 100?", [{"k": "mach", "in": "?", "ops": ["× 100"], "out": "380", "back": ["÷ 100"]}, {"k": "cards", "items": ["a) 38", "b) 3.8", "c) 0.38", "d) 3,800"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: Rashid's start number.",
+  "steps": [
+   "The end number is 4.32. The start is missing.",
+   "Rashid did ÷ 10. × 10 undoes it.",
+   "× 10: every digit moves 1 place left.",
+   "So 4.32 × 10 = 43.2. The start number is 43.2."
+  ],
+  "why": "× 10 undoes ÷ 10. Check: 43.2 ÷ 10 = 4.32.",
+  "say": [
+   "Start at the end.",
+   "× 10 undoes ÷ 10.",
+   "Digits move 1 place left."
+  ],
+  "answer": "Rashid's start number is 43.2.",
+  "pic": {
+   "fp": "iwv5ys",
+   "make": [
+    ["Put 4.32 on the chart with counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 4, "t": 3, "h": 2}]}],
+    ["÷ 10 moved every digit 1 place right. Move the 4 ones back, 1 place left. What are they now?", {"+": 1, "hl": ["O"]}],
+    ["They are 4 tens now.", {"k": "pv", "cols": "T O . t h", "cnt": [{"O": 4, "t": 3, "h": 2}, {"T": 4}], "hl": ["T"]}],
+    ["Move the 3 tenths and the 2 hundredths 1 place left too. Read the start number.", {"+": 1, "hl": ["t", "h"]}]
+   ],
+   "see": [
+    ["Look at the machine. The start box is empty. The end is 4.32.", {"k": "own", "marks": [["ring", 190, 36, 110, 88]]}],
+    ["We go back from the end to the start. What undoes ÷ 10?", {"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "?", "r", 24]], "crop": [0, 0, 304, 190]}],
+    ["× 10 undoes ÷ 10. Now find 4.32 × 10.", {"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190]}],
+    ["× 10: every digit moves 1 place left. Where does the 4 go?", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", ""], "ring": [[0, "O"]]}]],
+    ["The 4 ones become 4 tens.", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "4?.?"], "hl": ["T"]}]],
+    ["So move the 3 and the 2 the same way. Write the start number.", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "4?.?"], "hl": ["O", "t"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: was 27.5 multiplied or divided?",
+  "steps": [
+   "The 2 was 2 tens. Now it is 2 ones.",
+   "The 7 and the 5 moved the same way.",
+   "2.75 is smaller than 27.5.",
+   "So circle divided. The digits moved 1 place to the right."
+  ],
+  "why": "÷ 10 makes every digit worth 10 times less, so it moves 1 place right.",
+  "say": [
+   "Find the same digit.",
+   "Count the places.",
+   "Smaller number: divided."
+  ],
+  "answer": "The number was divided by 10. The digits moved 1 place to the right.",
+  "pic": {
+   "fp": "1l2ippx",
+   "make": [
+    ["Put 27.5 on the chart with counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "O": 7, "t": 5}]}],
+    ["Put 2.75 in the row under it.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "O": 7, "t": 5}, {"O": 2, "t": 7, "h": 5}]}],
+    ["Put a finger on the 2 tens. Slide it to the 2 counters in the row below. Which way did it move?", {"+": 1, "hl": ["T", "O"]}],
+    ["Do it again with the 7 counters. Then the 5 counters. Is it the same move?", {"+": 1, "hl": ["O", "t", "h"]}]
+   ],
+   "see": [
+    ["Look at the chart. The top number is 27.5. The number under it is 2.75.", {"k": "own", "marks": []}],
+    ["Find the 2 in both rows. The top 2 is 2 tens. What is the 2 under it?", {"k": "own", "marks": [["ring", 164, 192, 50, 42]]}],
+    ["It is 2 ones. Count the places from tens to ones. Did the 2 move left or right?", {"k": "own", "marks": [["ring", 164, 192, 50, 42], ["arrow", 150, 176, 176, 204, "r"]]}],
+    ["Do the 7 and the 5 move the same way?", {"k": "own", "marks": [["arrow", 203, 176, 230, 204, "r"], ["arrow", 258, 176, 284, 204, "r"]]}],
+    ["Yes, they do. × 10 makes a number greater. ÷ 10 makes it smaller. Look at 27.5 and 2.75.", [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "pts": [[27.5, "27.5", "o"], [2.75, "2.75", "b"]]}]],
+    ["So circle multiplied or divided. Write how many places, and left or right.", [{"k": "own", "marks": [["arrow", 150, 176, 176, 204, "r"]], "h": 170}, {"k": "cards", "items": ["multiplied", "divided", "left", "right"], "w": 2}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: my number.",
+  "steps": [
+   "The end number is 37.2. Work backward.",
+   "Undo ÷ 100 first. 37.2 × 100 = 3,720.",
+   "Then undo × 1,000. Use ÷ 1,000.",
+   "So 3,720 ÷ 1,000 = 3.72. My number is 3.72."
+  ],
+  "why": "We undo the last step first. Check: 3.72 × 1,000 = 3,720 and 3,720 ÷ 100 = 37.2.",
+  "say": [
+   "Start at the end.",
+   "Undo the last step first.",
+   "Then undo the first step."
+  ],
+  "answer": "My number is 3.72.",
+  "pic": {
+   "fp": "49v9nr",
+   "make": [
+    ["Put 37.2 on the chart with counters.", {"k": "pv", "cols": "Th H T O . t h", "cnt": [{"T": 3, "O": 7, "t": 2}]}],
+    ["Undo ÷ 100 first. Move every counter 2 places left. What number is it?", {"+": 1, "hl": ["T", "O", "t"]}],
+    ["It is 3,720.", {"k": "pv", "cols": "Th H T O . t h", "cnt": [{"T": 3, "O": 7, "t": 2}, {"Th": 3, "H": 7, "T": 2}], "hl": ["Th", "H", "T"]}],
+    ["Undo × 1,000. Move every counter 3 places right. Read your number.", {"+": 1}]
+   ],
+   "see": [
+    ["Look at the machine. The first box is empty. The end is 37.2.", {"k": "own", "marks": [["ring", 440, 36, 110, 88]]}],
+    ["Start at the end. Undo the last step first. What undoes ÷ 100?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "?", "r", 24]], "crop": [0, 0, 554, 196]}],
+    ["× 100 undoes ÷ 100. 37.2 × 100 = ?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}],
+    ["37.2 × 100 = 3,720. It goes in the middle box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30]], "crop": [0, 0, 554, 196]}],
+    ["Now undo × 1,000. What undoes it?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "?", "r", 24]], "crop": [0, 0, 554, 196]}],
+    ["÷ 1,000 undoes it. Every digit moves 3 places right.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24]], "crop": [0, 0, 554, 196]}],
+    ["So find 3,720 ÷ 1,000. Write my number in the first box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24], ["t", 54, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}]
    ]
   }
  }

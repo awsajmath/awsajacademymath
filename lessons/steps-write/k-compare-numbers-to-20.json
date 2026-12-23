@@ -256,5 +256,340 @@
    "10 is less than 13."
   ],
   "answer": "Any number less than 17 works, like 15. Any number less than 13 works, like 10."
+ },
+ "warm-2": {
+  "goal": "We find: how many counters are left.",
+  "steps": [
+   "There are 9 counters.",
+   "1 counter is taken away.",
+   "Count the counters that are left.",
+   "So 9 − 1 = 8. There are 8 counters now."
+  ],
+  "why": "Take 1 away and there is 1 less.",
+  "say": [
+   "9 counters.",
+   "Take 1 away.",
+   "8 counters are left."
+  ],
+  "answer": "9 − 1 = 8. There are 8 counters now.",
+  "pic": {
+   "fp": "170khah",
+   "see": [
+    ["There were 9. Find the 1 taken away.", {"k": "own", "marks": [["path", "M129,45 h40 v40 h-40 Z", "b"]]}],
+    ["Count the counters without an X.", {"k": "own", "marks": [["t", 23, 23, "1", "w", 46], ["t", 65, 23, "2", "w", 46], ["t", 107, 23, "3", "w", 46], ["t", 149, 23, "4", "w", 46], ["t", 191, 23, "5", "w", 46], ["t", 23, 65, "6", "w", 46], ["t", 65, 65, "7", "w", 46], ["t", 107, 65, "?", "b", 46]]}],
+    ["So write how many are left.", [{"k": "own"}, {"k": "gk", "p": [["eq", "9 − 1 = [?]", 44]]}]]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "Count on: 11, 12, 13, 14, 15 ...",
+   "So the arrow is on 16. Write 16."
+  ],
+  "why": "Each mark on the line is 1 more.",
+  "say": [
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "The arrow is on 16."
+  ],
+  "answer": "The arrow is on 16.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Point to 10. This is the start.", {"k": "own", "marks": [["ring", 4, 74, 36, 30]]}],
+    ["Jump to the arrow. Each jump is 1 more.", {"k": "own", "marks": [["ring", 4, 74, 36, 30], ["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}],
+    ["So count on from 10. Write the number.", {"k": "own", "marks": [["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the tower with more cubes.",
+  "steps": [
+   "The first tower has 3 cubes.",
+   "The second tower has 8 cubes.",
+   "Match the cubes. The second tower has some left.",
+   "So 8 is more than 3. Circle the second tower."
+  ],
+  "why": "The tower with cubes left over has more.",
+  "say": [
+   "3 cubes.",
+   "8 cubes.",
+   "8 is more than 3."
+  ],
+  "answer": "The second tower has more cubes. 8 is more than 3.",
+  "pic": {
+   "fp": "p3x989",
+   "see": [
+    ["Count the cubes in each tower.", {"k": "own", "crop": [-25, -2, 126, 132], "marks": [["t", 15.5, 116.5, "1", "k", 29], ["t", 15.5, 101.5, "2", "k", 29], ["t", 15.5, 86.5, "3", "k", 29], ["t", 60.5, 116.5, "1", "k", 29], ["t", 60.5, 101.5, "2", "k", 29], ["t", 60.5, 86.5, "3", "k", 29], ["t", 60.5, 71.5, "4", "k", 29], ["t", 60.5, 56.5, "5", "k", 29], ["t", 60.5, 41.5, "6", "k", 29], ["t", 60.5, 26.5, "7", "k", 29], ["t", 60.5, 11.5, "8", "k", 29]]}],
+    ["Match the cubes. Which tower has some left?", {"k": "own", "crop": [-25, -2, 126, 132], "marks": [["line", 24, 116.5, 52, 116.5, "b"], ["line", 24, 101.5, 52, 101.5, "b"], ["line", 24, 86.5, 52, 86.5, "b"]]}],
+    ["So circle the tower with more cubes.", {"k": "own", "crop": [-25, -2, 126, 132]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: who made the greater number?",
+  "steps": [
+   "Top ten frames: Omar has 10. Hamad has 10.",
+   "Omar: 10 and 7 more is 17.",
+   "Hamad: 10 and 3 more is 13.",
+   "Find 17 and 13 on the line. Which is further along?",
+   "So 17 is greater than 13. Circle Omar."
+  ],
+  "why": "17 is further along the number line than 13.",
+  "say": [
+   "Omar has 17.",
+   "Hamad has 13.",
+   "17 is greater than 13."
+  ],
+  "answer": "Omar has 17. Hamad has 13. Omar made the greater number.",
+  "pic": {
+   "fp": "1w8mbd7",
+   "make": [
+    ["Build Omar's number. Fill the ten frame first.", {"k": "own", "crop": [0, 0, 165.0, 184]}],
+    ["Build Hamad's number next to it.", {"k": "own"}],
+    ["Cover the first tens. They are the same.", {"k": "own", "marks": [["fill", 5, 49, 146, 62, "w"], ["path", "M6,50 h144 v60 h-144 Z", "k"], ["t", 78.0, 80, "10", "k", 46], ["fill", 179, 49, 146, 62, "w"], ["path", "M180,50 h144 v60 h-144 Z", "k"], ["t", 252.0, 80, "10", "k", 46]]}],
+    ["Look at the other ten frames. Who has more?", {"k": "own", "marks": [["fill", 5, 49, 146, 62, "w"], ["path", "M6,50 h144 v60 h-144 Z", "k"], ["t", 78.0, 80, "10", "k", 46], ["fill", 179, 49, 146, 62, "w"], ["path", "M180,50 h144 v60 h-144 Z", "k"], ["t", 252.0, 80, "10", "k", 46], ["path", "M6,118 h144 v60 h-144 Z", "b"], ["path", "M180,118 h144 v60 h-144 Z", "b"]]}]
+   ],
+   "see": [
+    ["Look at the top ten frames. Omar has 10. Hamad has 10.", {"k": "own", "marks": [["path", "M6,50 h144 v60 h-144 Z", "b"], ["path", "M180,50 h144 v60 h-144 Z", "b"]]}],
+    ["Count on from 10 for Omar.", {"k": "own", "marks": [["path", "M6,118 h144 v60 h-144 Z", "b"], ["t", 22.0, 134.0, "11", "w", 26], ["t", 50.0, 134.0, "12", "w", 26], ["t", 78.0, 134.0, "13", "w", 26], ["t", 106.0, 134.0, "14", "w", 26], ["t", 134.0, 134.0, "15", "w", 26], ["t", 22.0, 162.0, "16", "w", 26], ["t", 50.0, 162.0, "17", "w", 26]]}],
+    ["Count on from 10 for Hamad.", {"k": "own", "marks": [["path", "M180,118 h144 v60 h-144 Z", "b"], ["t", 22.0, 134.0, "11", "w", 26], ["t", 50.0, 134.0, "12", "w", 26], ["t", 78.0, 134.0, "13", "w", 26], ["t", 106.0, 134.0, "14", "w", 26], ["t", 134.0, 134.0, "15", "w", 26], ["t", 22.0, 162.0, "16", "w", 26], ["t", 50.0, 162.0, "17", "w", 26], ["t", 196.0, 134.0, "11", "w", 26], ["t", 224.0, 134.0, "12", "w", 26], ["t", 252.0, 134.0, "13", "w", 26]]}],
+    ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[17, "Omar", "r"], [13, "Hamad", "b"]]}]],
+    ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Omar", "Hamad"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: who made the greater number?",
+  "steps": [
+   "Top ten frames: Aisha has 10. Khalid has 10.",
+   "Aisha: 10 and 5 more is 15.",
+   "Khalid: 10 and 10 more is 20.",
+   "Find 15 and 20 on the line. Which is further along?",
+   "So 20 is greater than 15. Circle Khalid."
+  ],
+  "why": "20 is further along the number line than 15.",
+  "say": [
+   "Aisha has 15.",
+   "Khalid has 20.",
+   "20 is greater than 15."
+  ],
+  "answer": "Aisha has 15. Khalid has 20. Khalid made the greater number.",
+  "pic": {
+   "fp": "lwa14i",
+   "make": [
+    ["Build Aisha's number. Fill the ten frame first.", {"k": "own", "crop": [0, 0, 145.0, 168]}],
+    ["Build Khalid's number next to it.", {"k": "own"}],
+    ["Cover the first tens. They are the same.", {"k": "own", "marks": [["fill", 5, 49, 126, 54, "w"], ["path", "M6,50 h124 v52 h-124 Z", "k"], ["t", 68.0, 76, "10", "k", 46], ["fill", 159, 49, 126, 54, "w"], ["path", "M160,50 h124 v52 h-124 Z", "k"], ["t", 222.0, 76, "10", "k", 46]]}],
+    ["Look at the other ten frames. Who has more?", {"k": "own", "marks": [["fill", 5, 49, 126, 54, "w"], ["path", "M6,50 h124 v52 h-124 Z", "k"], ["t", 68.0, 76, "10", "k", 46], ["fill", 159, 49, 126, 54, "w"], ["path", "M160,50 h124 v52 h-124 Z", "k"], ["t", 222.0, 76, "10", "k", 46], ["path", "M6,110 h124 v52 h-124 Z", "b"], ["path", "M160,110 h124 v52 h-124 Z", "b"]]}]
+   ],
+   "see": [
+    ["Look at the top ten frames. Aisha has 10. Khalid has 10.", {"k": "own", "marks": [["path", "M6,50 h124 v52 h-124 Z", "b"], ["path", "M160,50 h124 v52 h-124 Z", "b"]]}],
+    ["Count on from 10 for Aisha.", {"k": "own", "marks": [["path", "M6,110 h124 v52 h-124 Z", "b"], ["t", 20.0, 124.0, "11", "w", 26], ["t", 44.0, 124.0, "12", "w", 26], ["t", 68.0, 124.0, "13", "w", 26], ["t", 92.0, 124.0, "14", "w", 26], ["t", 116.0, 124.0, "15", "w", 26]]}],
+    ["Count on from 10 for Khalid.", {"k": "own", "marks": [["path", "M160,110 h124 v52 h-124 Z", "b"], ["t", 20.0, 124.0, "11", "w", 26], ["t", 44.0, 124.0, "12", "w", 26], ["t", 68.0, 124.0, "13", "w", 26], ["t", 92.0, 124.0, "14", "w", 26], ["t", 116.0, 124.0, "15", "w", 26], ["t", 174.0, 124.0, "11", "w", 26], ["t", 198.0, 124.0, "12", "w", 26], ["t", 222.0, 124.0, "13", "w", 26], ["t", 246.0, 124.0, "14", "w", 26], ["t", 270.0, 124.0, "15", "w", 26], ["t", 174.0, 148.0, "16", "w", 26], ["t", 198.0, 148.0, "17", "w", 26], ["t", 222.0, 148.0, "18", "w", 26], ["t", 246.0, 148.0, "19", "w", 26], ["t", 270.0, 148.0, "20", "w", 26]]}],
+    ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[15, "Aisha", "r"], [20, "Khalid", "b"]]}]],
+    ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Aisha", "Khalid"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: a number between 12 and 17.",
+  "steps": [
+   "Jar B has more than 12.",
+   "Jar B has fewer than 17.",
+   "Look between 12 and 17 on the line.",
+   "So jar B can have 13, 14, 15 or 16 candies. Write 1 number."
+  ],
+  "why": "Between means more than 12 and fewer than 17.",
+  "say": [
+   "More than 12.",
+   "Fewer than 17.",
+   "14 is between 12 and 17."
+  ],
+  "answer": "Jar B has 13, 14, 15 or 16 candies.",
+  "pic": {
+   "fp": "18cxzu4",
+   "make": [
+    ["Make a floor line from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 1}],
+    ["Put card A on 12. Put card C on 17.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]]}]],
+    ["Stand between A and C. Say your number.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]], "jumps": [[12, 17, "B ?"]]}]]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back.", {"k": "own"}],
+    ["Jar B has more than jar A. Point to 12.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"]]}],
+    ["Jar B has fewer than jar C. Point to 17.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]}],
+    ["Find 12 and 17 on the line. B is between.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]], "jumps": [[12, 17, "B ?"]]}]],
+    ["So choose 1 number between. Write it.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]]}]]
+   ]
+  },
+  "note": "Any one of 13, 14, 15 and 16 is right."
+ },
+ "youdo-0": {
+  "goal": "We decide: who made the greater number?",
+  "steps": [
+   "Top ten frames: Ali has 10. Noor has 10.",
+   "Ali: 10 and 1 more is 11.",
+   "Noor: 10 and 8 more is 18.",
+   "Find 11 and 18 on the line. Which is further along?",
+   "So 18 is greater than 11. Circle Noor."
+  ],
+  "why": "18 is further along the number line than 11.",
+  "say": [
+   "Ali has 11.",
+   "Noor has 18.",
+   "18 is greater than 11."
+  ],
+  "answer": "Ali has 11. Noor has 18. Noor made the greater number.",
+  "pic": {
+   "fp": "1pkq33u",
+   "make": [
+    ["Build Ali's number. Fill the ten frame first.", {"k": "own", "crop": [0, 0, 127.0, 152]}],
+    ["Build Noor's number next to it.", {"k": "own"}],
+    ["Cover the first tens. They are the same.", {"k": "own", "marks": [["fill", 6, 49, 106, 46, "w"], ["path", "M7,50 h104 v44 h-104 Z", "k"], ["t", 59.0, 72, "10", "k", 46], ["fill", 142, 49, 106, 46, "w"], ["path", "M143,50 h104 v44 h-104 Z", "k"], ["t", 195.0, 72, "10", "k", 46]]}],
+    ["Look at the other ten frames. Who has more?", {"k": "own", "marks": [["fill", 6, 49, 106, 46, "w"], ["path", "M7,50 h104 v44 h-104 Z", "k"], ["t", 59.0, 72, "10", "k", 46], ["fill", 142, 49, 106, 46, "w"], ["path", "M143,50 h104 v44 h-104 Z", "k"], ["t", 195.0, 72, "10", "k", 46], ["path", "M7,102 h104 v44 h-104 Z", "b"], ["path", "M143,102 h104 v44 h-104 Z", "b"]]}]
+   ],
+   "see": [
+    ["Look at the top ten frames. Ali has 10. Noor has 10.", {"k": "own", "marks": [["path", "M7,50 h104 v44 h-104 Z", "b"], ["path", "M143,50 h104 v44 h-104 Z", "b"]]}],
+    ["Count on from 10 for Ali.", {"k": "own", "marks": [["path", "M7,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25]]}],
+    ["Count on from 10 for Noor.", {"k": "own", "marks": [["path", "M143,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 155.0, 114.0, "11", "w", 25], ["t", 175.0, 114.0, "12", "w", 25], ["t", 195.0, 114.0, "13", "w", 25], ["t", 215.0, 114.0, "14", "w", 25], ["t", 235.0, 114.0, "15", "w", 25], ["t", 155.0, 134.0, "16", "w", 25], ["t", 175.0, 134.0, "17", "w", 25], ["t", 195.0, 134.0, "18", "w", 25]]}],
+    ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[11, "Ali", "r"], [18, "Noor", "b"]]}]],
+    ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Ali", "Noor"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: who made the greater number?",
+  "steps": [
+   "Top ten frames: Mona has 10. Rami has 10.",
+   "Mona: 10 and 4 more is 14.",
+   "Rami: 10 and 9 more is 19.",
+   "Find 14 and 19 on the line. Which is further along?",
+   "So 19 is greater than 14. Circle Rami."
+  ],
+  "why": "19 is further along the number line than 14.",
+  "say": [
+   "Mona has 14.",
+   "Rami has 19.",
+   "19 is greater than 14."
+  ],
+  "answer": "Mona has 14. Rami has 19. Rami made the greater number.",
+  "pic": {
+   "fp": "18gdxjy",
+   "make": [
+    ["Build Mona's number. Fill the ten frame first.", {"k": "own", "crop": [0, 0, 127.0, 152]}],
+    ["Build Rami's number next to it.", {"k": "own"}],
+    ["Cover the first tens. They are the same.", {"k": "own", "marks": [["fill", 6, 49, 106, 46, "w"], ["path", "M7,50 h104 v44 h-104 Z", "k"], ["t", 59.0, 72, "10", "k", 46], ["fill", 142, 49, 106, 46, "w"], ["path", "M143,50 h104 v44 h-104 Z", "k"], ["t", 195.0, 72, "10", "k", 46]]}],
+    ["Look at the other ten frames. Who has more?", {"k": "own", "marks": [["fill", 6, 49, 106, 46, "w"], ["path", "M7,50 h104 v44 h-104 Z", "k"], ["t", 59.0, 72, "10", "k", 46], ["fill", 142, 49, 106, 46, "w"], ["path", "M143,50 h104 v44 h-104 Z", "k"], ["t", 195.0, 72, "10", "k", 46], ["path", "M7,102 h104 v44 h-104 Z", "b"], ["path", "M143,102 h104 v44 h-104 Z", "b"]]}]
+   ],
+   "see": [
+    ["Look at the top ten frames. Mona has 10. Rami has 10.", {"k": "own", "marks": [["path", "M7,50 h104 v44 h-104 Z", "b"], ["path", "M143,50 h104 v44 h-104 Z", "b"]]}],
+    ["Count on from 10 for Mona.", {"k": "own", "marks": [["path", "M7,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 39.0, 114.0, "12", "w", 25], ["t", 59.0, 114.0, "13", "w", 25], ["t", 79.0, 114.0, "14", "w", 25]]}],
+    ["Count on from 10 for Rami.", {"k": "own", "marks": [["path", "M143,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 39.0, 114.0, "12", "w", 25], ["t", 59.0, 114.0, "13", "w", 25], ["t", 79.0, 114.0, "14", "w", 25], ["t", 155.0, 114.0, "11", "w", 25], ["t", 175.0, 114.0, "12", "w", 25], ["t", 195.0, 114.0, "13", "w", 25], ["t", 215.0, 114.0, "14", "w", 25], ["t", 235.0, 114.0, "15", "w", 25], ["t", 155.0, 134.0, "16", "w", 25], ["t", 175.0, 134.0, "17", "w", 25], ["t", 195.0, 134.0, "18", "w", 25], ["t", 215.0, 134.0, "19", "w", 25]]}],
+    ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[14, "Mona", "r"], [19, "Rami", "b"]]}]],
+    ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Mona", "Rami"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: who made the greater number?",
+  "steps": [
+   "Top ten frames: Salma has 10. Yousef has 10.",
+   "Salma: 10 and 6 more is 16.",
+   "Yousef: 10 and 2 more is 12.",
+   "Find 16 and 12 on the line. Which is further along?",
+   "So 16 is greater than 12. Circle Salma."
+  ],
+  "why": "16 is further along the number line than 12.",
+  "say": [
+   "Salma has 16.",
+   "Yousef has 12.",
+   "16 is greater than 12."
+  ],
+  "answer": "Salma has 16. Yousef has 12. Salma made the greater number.",
+  "pic": {
+   "fp": "16xd5uw",
+   "make": [
+    ["Build Salma's number. Fill the ten frame first.", {"k": "own", "crop": [0, 0, 127.0, 152]}],
+    ["Build Yousef's number next to it.", {"k": "own"}],
+    ["Cover the first tens. They are the same.", {"k": "own", "marks": [["fill", 6, 49, 106, 46, "w"], ["path", "M7,50 h104 v44 h-104 Z", "k"], ["t", 59.0, 72, "10", "k", 46], ["fill", 142, 49, 106, 46, "w"], ["path", "M143,50 h104 v44 h-104 Z", "k"], ["t", 195.0, 72, "10", "k", 46]]}],
+    ["Look at the other ten frames. Who has more?", {"k": "own", "marks": [["fill", 6, 49, 106, 46, "w"], ["path", "M7,50 h104 v44 h-104 Z", "k"], ["t", 59.0, 72, "10", "k", 46], ["fill", 142, 49, 106, 46, "w"], ["path", "M143,50 h104 v44 h-104 Z", "k"], ["t", 195.0, 72, "10", "k", 46], ["path", "M7,102 h104 v44 h-104 Z", "b"], ["path", "M143,102 h104 v44 h-104 Z", "b"]]}]
+   ],
+   "see": [
+    ["Look at the top ten frames. Salma has 10. Yousef has 10.", {"k": "own", "marks": [["path", "M7,50 h104 v44 h-104 Z", "b"], ["path", "M143,50 h104 v44 h-104 Z", "b"]]}],
+    ["Count on from 10 for Salma.", {"k": "own", "marks": [["path", "M7,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 39.0, 114.0, "12", "w", 25], ["t", 59.0, 114.0, "13", "w", 25], ["t", 79.0, 114.0, "14", "w", 25], ["t", 99.0, 114.0, "15", "w", 25], ["t", 19.0, 134.0, "16", "w", 25]]}],
+    ["Count on from 10 for Yousef.", {"k": "own", "marks": [["path", "M143,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 39.0, 114.0, "12", "w", 25], ["t", 59.0, 114.0, "13", "w", 25], ["t", 79.0, 114.0, "14", "w", 25], ["t", 99.0, 114.0, "15", "w", 25], ["t", 19.0, 134.0, "16", "w", 25], ["t", 155.0, 114.0, "11", "w", 25], ["t", 175.0, 114.0, "12", "w", 25]]}],
+    ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[16, "Salma", "r"], [12, "Yousef", "b"]]}]],
+    ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Salma", "Yousef"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "youdo-9": {
+  "goal": "We decide: is Nasser right about 8 and 14?",
+  "steps": [
+   "14 has 1 full ten and 4 ones.",
+   "8 has no full ten.",
+   "Nasser looks only at the 4 ones in 14.",
+   "So circle No. 14 is greater than 8."
+  ],
+  "why": "Look at the tens first. A full ten is more than 8 ones.",
+  "say": [
+   "14 has a full ten.",
+   "8 has no full ten.",
+   "14 is greater than 8."
+  ],
+  "answer": "No. 14 has a ten and 8 has no ten. 14 is greater than 8.",
+  "pic": {
+   "fp": "177e0uo",
+   "make": [
+    ["Put 8 counters on a ten frame.", {"k": "own", "crop": [0, 0, 135, 104]}],
+    ["Put 14 counters on 2 ten frames.", {"k": "own"}],
+    ["Look at the top ten frames. Which is full?", {"k": "own", "marks": [["path", "M6,50 h114 v48 h-114 Z", "b"], ["path", "M150,50 h114 v48 h-114 Z", "b"]]}]
+   ],
+   "see": [
+    ["Read what Nasser says. Find 8 and 14.", {"k": "own"}],
+    ["Nasser looks here: 8 and 4.", {"k": "own", "marks": [["path", "M6,50 h114 v48 h-114 Z", "b"], ["path", "M150,106 h114 v48 h-114 Z", "b"]]}],
+    ["Now look here. 14 has this ten too.", {"k": "own", "marks": [["path", "M150,50 h114 v48 h-114 Z", "b"]]}],
+    ["Find 8 and 14 on the line. Which is further along?", [{"k": "own", "h": 160}, {"k": "line", "lo": 5, "hi": 15, "step": 1, "pts": [[8, "8", "r"], [14, "14", "b"]]}]],
+    ["So circle Yes or No. Then circle greater or less.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "14 is [?] than 8", 34], ["opt", ["greater", "less"]]]}]]
+   ]
+  }
  }
 }

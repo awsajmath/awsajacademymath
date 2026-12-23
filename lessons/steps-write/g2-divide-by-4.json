@@ -81,20 +81,27 @@
   "answer": "5 × 4 = 20."
  },
  "pre-1": {
-  "goal": "We find: count in 4s: 4, 8, 12, ?",
+  "goal": "We find: the next number when we count in 4s.",
   "steps": [
-   "Each number is 4 more.",
-   "Check: 4 + 4 = 8. 8 + 4 = 12.",
-   "12 + 4 = 16.",
-   "So the numbers are 4, 8, 12, 16."
+   "4 + 4 = 8. 8 + 4 = 12.",
+   "Each number is 4 more. Jump 4 more from 12.",
+   "So 12 + 4 = 16. The next number is 16."
   ],
-  "why": "One more jump of 4 from 12 lands on 16.",
+  "why": "When we count in 4s, we add 4 each time.",
   "say": [
    "Count in 4s.",
-   "Add 4 each time.",
-   "4, 8, 12, 16."
+   "4, 8, 12, 16.",
+   "12 and 4 more is 16."
   ],
-  "answer": "The numbers are 4, 8, 12, 16."
+  "answer": "The next number is 16.",
+  "pic": {
+   "fp": "hjd5ss",
+   "see": [
+    ["Read the boxes: 4, 8, 12. The last box is empty.", {"k": "own"}],
+    ["Go from 4 to 8. It is 4 more. Each jump is 4 more.", [{"k": "own", "marks": [["path", "M35,-2 Q62.0,-42 89,-2", "g"], ["path", "M78.0,-11 L89,-2 L91.0,-15", "g"], ["t", 62.0, -35, "+4", "g", 20]], "crop": [-4, -50, 244.0, 112]}, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 21, "lab": "4 + 4 = 8"}]]}]],
+    ["So jump 4 more each time. Write the next number.", {"k": "own", "marks": [["path", "M35,-2 Q62.0,-42 89,-2", "g"], ["path", "M78.0,-11 L89,-2 L91.0,-15", "g"], ["t", 62.0, -35, "+4", "g", 20], ["path", "M93,-2 Q120.0,-42 147,-2", "g"], ["path", "M136.0,-11 L147,-2 L149.0,-15", "g"], ["t", 120.0, -35, "+4", "g", 20], ["path", "M151,-2 Q178.0,-42 205,-2", "g"], ["path", "M194.0,-11 L205,-2 L207.0,-15", "g"], ["t", 178.0, -35, "+4", "g", 20], ["t", 207, 30.0, "?", "r", 28]], "crop": [-4, -50, 244.0, 112]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: 12 ÷ 2 = ? (half of 12)",

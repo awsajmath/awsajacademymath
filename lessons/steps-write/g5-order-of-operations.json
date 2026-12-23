@@ -19,56 +19,9 @@
   "pic": {
    "fp": "nisnj3",
    "see": [
-    [
-     "Put 12 dots in rows of 3. Then try rows of 5. Is the last row full?",
-     [
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 3,
-       "on": 12,
-       "side": "3s"
-      },
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 5,
-       "on": 12,
-       "side": "5s"
-      }
-     ]
-    ],
-    [
-     "Try rows of 6. Then try rows of 8. Is the last row full?",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 6,
-       "on": 12,
-       "side": "6s"
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 8,
-       "on": 12,
-       "side": "8s"
-      }
-     ]
-    ],
-    [
-     "So circle the numbers that make full rows.",
-     {
-      "k": "cards",
-      "items": [
-       "3",
-       "5",
-       "6",
-       "8"
-      ]
-     }
-    ]
+    ["Put 12 dots in rows of 3. Then try rows of 5. Is the last row full?", [{"k": "arr", "r": 4, "c": 3, "on": 12, "side": "3s"}, {"k": "arr", "r": 3, "c": 5, "on": 12, "side": "5s"}]],
+    ["Try rows of 6. Then try rows of 8. Is the last row full?", [{"k": "arr", "r": 2, "c": 6, "on": 12, "side": "6s"}, {"k": "arr", "r": 2, "c": 8, "on": 12, "side": "8s"}]],
+    ["So circle the numbers that make full rows.", {"k": "cards", "items": ["3", "5", "6", "8"]}]
    ]
   }
  },
@@ -409,143 +362,15 @@
   "pic": {
    "fp": "cn0bob",
    "make": [
-    [
-     "Take 35 counters for the stickers. Put them in rows of 7.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 7,
-      "as": "dot"
-     }
-    ],
-    [
-     "Each friend gets 7. Give away 3 rows, one for each friend.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 7,
-      "as": "dot",
-      "xo": 21
-     }
-    ],
-    [
-     "Count the counters that are left.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 7,
-      "xo": 21
-     }
-    ]
+    ["Take 35 counters for the stickers. Put them in rows of 7.", {"k": "arr", "r": 5, "c": 7, "as": "dot"}],
+    ["Each friend gets 7. Give away 3 rows, one for each friend.", {"k": "arr", "r": 5, "c": 7, "as": "dot", "xo": 21}],
+    ["Count the counters that are left.", {"k": "arr", "r": 5, "c": 7, "xo": 21}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 35, 3 and 7.",
-     {
-      "k": "story",
-      "nums": [
-       "35 stickers",
-       "3 friends",
-       "7 each"
-      ],
-      "q": "How many stickers are left?"
-     }
-    ],
-    [
-     "Draw a bar for 35 stickers. Cut off 7 for each of the 3 friends.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "35",
-        "parts": [
-         [
-          7,
-          "7",
-          "o"
-         ],
-         [
-          7,
-          "7",
-          "o"
-         ],
-         [
-          7,
-          "7",
-          "o"
-         ],
-         [
-          14,
-          "?",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "3 friends"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The friends get 3 groups of 7. Write 3 × 7. It is worked out first: 21.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "35",
-        "parts": [
-         [
-          21,
-          "3 × 7 = 21",
-          "o"
-         ],
-         [
-          14,
-          "?",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write one calculation: the start, take away the groups. Then find how many are left.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "35",
-         "parts": [
-          [
-           21,
-           "21",
-           "o",
-           "x"
-          ],
-          [
-           14,
-           "?",
-           "w"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "_ − _ × _ = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 35, 3 and 7.", {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"}],
+    ["Draw a bar for 35 stickers. Cut off 7 for each of the 3 friends.", {"k": "bar", "rows": [{"top": "35", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"], [14, "?", "w"]], "under": [[0, 2, "3 friends"]]}]}],
+    ["The friends get 3 groups of 7. Write 3 × 7. It is worked out first: 21.", {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]}],
+    ["So write one calculation: the start, take away the groups. Then find how many are left.", [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "21", "o", "x"], [14, "?", "w"]]}]}, {"k": "eq", "rows": ["_ − _ × _ = ?"]}]]
    ]
   }
  },
@@ -568,161 +393,83 @@
   "pic": {
    "fp": "97c7sl",
    "make": [
-    [
-     "Make QR 100 with notes. Put QR 25 more next to it.",
-     {
-      "k": "money",
-      "items": [
-       "QR 50",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 5",
-       "QR 5",
-       "QR 5",
-       "QR 5",
-       "QR 5"
-      ]
-     }
-    ],
-    [
-     "Exchange one QR 10 note for two QR 5 notes. The total is the same.",
-     {
-      "k": "money",
-      "items": [
-       "QR 50",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 5",
-       "QR 5",
-       "QR 5",
-       "QR 5",
-       "QR 5",
-       "QR 5",
-       "QR 5"
-      ]
-     }
-    ],
-    [
-     "Pay QR 5 for each of the 7 books. Count what is left.",
-     {
-      "+": 1,
-      "x": 7
-     }
-    ]
+    ["Make QR 100 with notes. Put QR 25 more next to it.", {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5"]}],
+    ["Exchange one QR 10 note for two QR 5 notes. The total is the same.", {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5"]}],
+    ["Pay QR 5 for each of the 7 books. Count what is left.", {"+": 1, "x": 7}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR 100, QR 25, 7 and QR 5.",
-     {
-      "k": "story",
-      "nums": [
-       "QR 100",
-       "QR 25 more",
-       "7 books",
-       "QR 5 each"
-      ],
-      "q": "How much money is left?"
-     }
-    ],
-    [
-     "Draw a bar for all the money: 100 + 25 = 125.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "125",
-        "parts": [
-         [
-          100,
-          "100",
-          "o"
-         ],
-         [
-          25,
-          "25",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw the 7 books under it. Each book costs QR 5: 7 × 5 = 35.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "money",
-        "parts": [
-         [
-          100,
-          "100",
-          "o"
-         ],
-         [
-          25,
-          "25",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "books",
-        "parts": [
-         [
-          35,
-          "7 × 5",
-          "p"
-         ],
-         [
-          90,
-          "?",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write one calculation: the start, the money added, take away the books. Then find what is left.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "125",
-         "parts": [
-          [
-           35,
-           "35",
-           "p",
-           "x"
-          ],
-          [
-           90,
-           "?",
-           "w"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "_ + _ − _ × _ = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle QR 100, QR 25, 7 and QR 5.", {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"}],
+    ["Draw a bar for all the money: 100 + 25 = 125.", {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]}],
+    ["Draw the 7 books under it. Each book costs QR 5: 7 × 5 = 35.", {"k": "bar", "rows": [{"lab": "money", "parts": [[100, "100", "o"], [25, "25", "g"]]}, {"lab": "books", "parts": [[35, "7 × 5", "p"], [90, "?", "w", "d"]]}]}],
+    ["So write one calculation: the start, the money added, take away the books. Then find what is left.", [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "?", "w"]]}]}, {"k": "eq", "rows": ["_ + _ − _ × _ = ?"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: both answers, and why they are different.",
+  "steps": [
+   "Top: × is first. 2 × 3 = 6.",
+   "Then subtract. 8 − 6 = 2.",
+   "Bottom: the brackets are first. 8 − 2 = 6.",
+   "So 6 × 3 = 18. The answers are 2 and 18, because the brackets change the order."
+  ],
+  "why": "We do × before −. Brackets tell us to do − first.",
+  "say": [
+   "No brackets: multiply first.",
+   "Brackets: do them first.",
+   "The order changes the answer."
+  ],
+  "answer": "8 − 2 × 3 = 2 and (8 − 2) × 3 = 18. The brackets change the order.",
+  "pic": {
+   "fp": "1jz31bh",
+   "make": [
+    ["Top: 2 × 3 is 2 rows of 3 cubes. How many cubes?", {"k": "arr", "r": 2, "c": 3, "as": "cube"}],
+    ["2 × 3 = 6. Now take 8 cubes. You must take 6 away from the 8. What will be left?", [{"k": "arr", "r": 1, "c": 8, "as": "cube"}, {"k": "eq", "rows": ["8 − 6 = ?"]}]],
+    ["Bottom: take 8 cubes. This time take 2 away first. How many are left?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "xo": 2}],
+    ["8 − 2 = 6. Now make 3 groups of 6. Is it the same as the top answer?", [{"k": "grp", "n": 3, "each": 6, "as": "cube", "done": 1}, {"k": "eq", "rows": ["6 × 3 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the two rows. The numbers are the same. Circles 1 and 2 show the order.", {"k": "own", "marks": []}],
+    ["Top row: there are no brackets, so × is first. 2 × 3 = ?", {"k": "own", "marks": [["path", "M98,14 H206 V64 H98 Z", "r"]]}],
+    ["2 × 3 = 6. Then take the 6 away from 8.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M98,14 H206 V64 H98 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "?", "w"], [6, "6", "n", "x"]], "top": "8"}]}]],
+    ["Bottom row: the brackets are first. 8 − 2 = ?", {"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]]}],
+    ["8 − 2 = 6. Then make 3 groups of 6.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"n": [3, 6, "6"], "top": "?"}]}]],
+    ["So write both answers. Say what the brackets change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where the brackets go.",
+  "steps": [
+   "Top: try − first. 35 − 27 = 8.",
+   "Check: 8 ÷ 2 = 4. This is true.",
+   "Bottom: try + first. 3 + 2 = 5.",
+   "Check: 5 × 4 = 20. This is true.",
+   "So (35 − 27) ÷ 2 = 4 and (3 + 2) × 4 = 20."
+  ],
+  "why": "We do the part in brackets first. The brackets change the order.",
+  "say": [
+   "Do the brackets first.",
+   "Then do the other step.",
+   "Check the answer."
+  ],
+  "answer": "(35 − 27) ÷ 2 = 4 and (3 + 2) × 4 = 20.",
+  "pic": {
+   "fp": "jniwaj",
+   "make": [
+    ["Take 35 cubes. Try − first: take 27 away. How many are left?", {"k": "arr", "r": 5, "c": 7, "as": "cube", "xo": 27}],
+    ["35 − 27 = 8. Share the 8 cubes into 2 equal groups. How many are in each group?", [{"k": "arr", "r": 2, "c": 4, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 2 = ?"]}]],
+    ["Now the bottom row. Try + first: put 3 cubes and 2 cubes together. How many?", {"k": "arr", "r": 1, "c": 5, "as": "cube", "cuts": [3]}],
+    ["3 + 2 = 5. Make 4 groups of 5. Do you get 20?", {"k": "grp", "n": 4, "each": 5, "as": "cube", "done": 2}]
+   ],
+   "see": [
+    ["Look at the two rows. They are not true yet. In the top row, ÷ is first. 27 ÷ 2 = ?", {"k": "own", "marks": [["path", "M100,16 H212 V64 H100 Z", "r"]]}],
+    ["27 ÷ 2 = 13.5. Then 35 − 13.5 = ?", [{"k": "own", "marks": [["path", "M100,16 H212 V64 H100 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[13.5, "13.5", "n", "x"], [21.5, "?", "o"]], "top": "35"}]}]],
+    ["35 − 13.5 = 21.5. That is not 4. Try − first. 35 − 27 = ?", [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[27, "27", "n", "x"], [8, "?", "o"]], "top": "35"}]}]],
+    ["35 − 27 = 8. Then 8 ÷ 2 = ? Is it 4?", [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 4, "?"], "top": "8"}]}]],
+    ["8 ÷ 2 = 4. Yes. Now the bottom row. × is first. 2 × 4 = ?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [4, "4", "o"], [4, "4", "o"]], "under": [[1, 2, "?"]]}]}]],
+    ["2 × 4 = 8. Then 3 + 8 = ? Is it 20?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [8, "8", "o"]], "top": "?"}]}]],
+    ["So 3 + 8 = 11 is not 20. Try + first. Then draw brackets in both rows and check.", [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["3 + 2 = ?", "? × 4 = 20"]}]]
    ]
   }
  }

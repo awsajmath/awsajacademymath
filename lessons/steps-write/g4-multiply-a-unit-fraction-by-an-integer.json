@@ -206,79 +206,9 @@
   "pic": {
    "fp": "1dboi9n",
    "see": [
-    [
-     "Draw a time line from 3:25 to 4:10.",
-     {
-      "k": "open",
-      "stops": [
-       "3:25",
-       "4:10"
-      ],
-      "at": [
-       0,
-       45
-      ]
-     }
-    ],
-    [
-     "Jump to the next o'clock: 3:25 to 4:00 is 35 minutes.",
-     {
-      "k": "open",
-      "stops": [
-       "3:25",
-       "4:00",
-       "4:10"
-      ],
-      "at": [
-       0,
-       35,
-       45
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "35 min"
-       ]
-      ]
-     }
-    ],
-    [
-     "So jump on to 4:10. Add the 2 jumps. Write the minutes.",
-     [
-      {
-       "k": "open",
-       "stops": [
-        "3:25",
-        "4:00",
-        "4:10"
-       ],
-       "at": [
-        0,
-        35,
-        45
-       ],
-       "jumps": [
-        [
-         0,
-         1,
-         "35 min"
-        ],
-        [
-         1,
-         2,
-         "10 min"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "35 + 10 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw a time line from 3:25 to 4:10.", {"k": "open", "stops": ["3:25", "4:10"], "at": [0, 45]}],
+    ["Jump to the next o'clock: 3:25 to 4:00 is 35 minutes.", {"k": "open", "stops": ["3:25", "4:00", "4:10"], "at": [0, 35, 45], "jumps": [[0, 1, "35 min"]]}],
+    ["So jump on to 4:10. Add the 2 jumps. Write the minutes.", [{"k": "open", "stops": ["3:25", "4:00", "4:10"], "at": [0, 35, 45], "jumps": [[0, 1, "35 min"], [1, 2, "10 min"]]}, {"k": "eq", "rows": ["35 + 10 = ?"]}]]
    ]
   }
  },
@@ -298,43 +228,9 @@
   "pic": {
    "fp": "3907a1",
    "see": [
-    [
-     "Draw a row of 3 dots for the first 3.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 3,
-      "top": "3",
-      "on": 3
-     }
-    ],
-    [
-     "Draw a new row for each 3 in 3 + 3 + 3 + 3.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 3,
-      "top": "3"
-     }
-    ],
-    [
-     "So count the rows of 3. Write the number in the box.",
-     [
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 3,
-       "top": "3",
-       "side": "?"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3 + 3 + 3 + 3 = ? × 3"
-       ]
-      }
-     ]
-    ]
+    ["Draw a row of 3 dots for the first 3.", {"k": "arr", "r": 4, "c": 3, "top": "3", "on": 3}],
+    ["Draw a new row for each 3 in 3 + 3 + 3 + 3.", {"k": "arr", "r": 4, "c": 3, "top": "3"}],
+    ["So count the rows of 3. Write the number in the box.", [{"k": "arr", "r": 4, "c": 3, "top": "3", "side": "?"}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = ? × 3"]}]]
    ]
   }
  },
@@ -355,309 +251,305 @@
   "pic": {
    "fp": "q55fr0",
    "make": [
-    [
-     "Cut 9 paper strips. Each strip is 1/4 of a meter long.",
-     {
-      "k": "cards",
-      "items": [
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m"
-      ],
-      "w": 5
-     }
-    ],
-    [
-     "Sara uses 5 pieces. Move 5 strips away.",
-     {
-      "k": "cards",
-      "items": [
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m",
-       "1/4 m"
-      ],
-      "w": 5,
-      "dim": [
-       4,
-       5,
-       6,
-       7,
-       8
-      ]
-     }
-    ],
-    [
-     "Lay the strips that are left end to end. Measure them with a meter stick.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "1/4 m",
-          "o"
-         ],
-         [
-          1,
-          "1/4 m",
-          "o"
-         ],
-         [
-          1,
-          "1/4 m",
-          "o"
-         ],
-         [
-          1,
-          "1/4 m",
-          "o"
-         ]
-        ],
-        "top": "?"
-       }
-      ]
-     }
-    ]
+    ["Cut 9 paper strips. Each strip is 1/4 of a meter long.", {"k": "cards", "items": ["1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m"], "w": 5}],
+    ["Sara uses 5 pieces. Move 5 strips away.", {"k": "cards", "items": ["1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m", "1/4 m"], "w": 5, "dim": [4, 5, 6, 7, 8]}],
+    ["Lay the strips that are left end to end. Measure them with a meter stick.", {"k": "bar", "rows": [{"parts": [[1, "1/4 m", "o"], [1, "1/4 m", "o"], [1, "1/4 m", "o"], [1, "1/4 m", "o"]], "top": "?"}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 1/4 m, 9 and 5.",
-     {
-      "k": "story",
-      "nums": [
-       "1/4 m",
-       "9 pieces",
-       "5 pieces"
-      ],
-      "q": "How long are the pieces left in total?"
-     }
-    ],
-    [
-     "Draw 9 equal pieces. Each one is 1/4 m.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          8,
-          "9 pieces"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Sara uses 5 pieces. Cross out 5. 9 − 5 = 4 pieces are left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o"
-         ],
-         [
-          1,
-          "1/4",
-          "o",
-          "x"
-         ],
-         [
-          1,
-          "1/4",
-          "o",
-          "x"
-         ],
-         [
-          1,
-          "1/4",
-          "o",
-          "x"
-         ],
-         [
-          1,
-          "1/4",
-          "o",
-          "x"
-         ],
-         [
-          1,
-          "1/4",
-          "o",
-          "x"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          3,
-          "4 left"
-         ],
-         [
-          4,
-          8,
-          "5 used"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Start at 0. Make 4 jumps of 1/4 m.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.25,
-      "fmt": "f4",
-      "lab": [
-       0,
-       0.25,
-       0.5,
-       0.75,
-       1.25,
-       1.5,
-       1.75,
-       2
-      ],
-      "ask": [
-       1
-      ],
-      "jumps": [
-       [
-        0.0,
-        0.25,
-        "1/4"
-       ],
-       [
-        0.25,
-        0.5,
-        "1/4"
-       ],
-       [
-        0.5,
-        0.75,
-        "1/4"
-       ],
-       [
-        0.75,
-        1.0,
-        "1/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write where the last jump lands. That is the length in meters.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.25,
-      "fmt": "f4",
-      "lab": [
-       0,
-       0.25,
-       0.5,
-       0.75,
-       1.25,
-       1.5,
-       1.75,
-       2
-      ],
-      "ask": [
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        1,
-        "4 × 1/4"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 1/4 m, 9 and 5.", {"k": "story", "nums": ["1/4 m", "9 pieces", "5 pieces"], "q": "How long are the pieces left in total?"}],
+    ["Draw 9 equal pieces. Each one is 1/4 m.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]], "under": [[0, 8, "9 pieces"]]}]}],
+    ["Sara uses 5 pieces. Cross out 5. 9 − 5 = 4 pieces are left.", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o", "x"], [1, "1/4", "o", "x"], [1, "1/4", "o", "x"], [1, "1/4", "o", "x"], [1, "1/4", "o", "x"]], "under": [[0, 3, "4 left"], [4, 8, "5 used"]]}]}],
+    ["Start at 0. Make 4 jumps of 1/4 m.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5, 0.75, 1.25, 1.5, 1.75, 2], "ask": [1], "jumps": [[0.0, 0.25, "1/4"], [0.25, 0.5, "1/4"], [0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"]]}],
+    ["So write where the last jump lands. That is the length in meters.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "fmt": "f4", "lab": [0, 0.25, 0.5, 0.75, 1.25, 1.5, 1.75, 2], "ask": [1], "jumps": [[0, 1, "4 × 1/4"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the addition and the multiplication for the blue parts.",
+  "steps": [
+   "The whole has 8 equal parts. Each part is 1/8.",
+   "3 parts are blue. That is 3 groups of 1/8.",
+   "Add 1/8 three times. The parts stay eighths.",
+   "So 1/8 + 1/8 + 1/8 = 3/8. The multiplication is 3 × 1/8 = 3/8."
+  ],
+  "why": "Adding 1/8 three times is 3 × 1/8. The parts stay eighths.",
+  "say": [
+   "1 part is 1 eighth.",
+   "There are 3 parts.",
+   "3 times 1 eighth is 3 eighths."
+  ],
+  "answer": "1/8 + 1/8 + 1/8 = 3/8 and 3 × 1/8 = 3/8.",
+  "pic": {
+   "fp": "1mvmwqz",
+   "make": [
+    ["Fold a paper strip into 8 equal parts. Each part is 1 eighth.", {"k": "frac", "items": [[0, 8]]}],
+    ["Put 1 piece of 1/8 on the strip.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"]]}]}],
+    ["Put 1 more piece next to it. How many eighths now?", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 7, "1 whole"]]}]}],
+    ["Now there are 2 eighths. Go on until you have the same as the card.", [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar. It is 1 whole. All the parts are equal.", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "1 whole", "r", 24]], "crop": [0, -46, 440, 116]}],
+    ["Count all the parts. How many equal parts are in 1 whole?", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "? parts", "r", 24]], "crop": [0, -46, 440, 116]}],
+    ["There are 8 equal parts. Each part is 1/8.", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "8 parts", "r", 24], ["t", 36.25, 33, "1/8", "n", 22], ["t", 88.75, 33, "1/8", "n", 22], ["t", 141.25, 33, "1/8", "n", 22], ["t", 193.75, 33, "1/8", "n", 22], ["t", 246.25, 33, "1/8", "n", 22], ["t", 298.75, 33, "1/8", "n", 22], ["t", 351.25, 33, "1/8", "n", 22], ["t", 403.75, 33, "1/8", "n", 22]], "crop": [0, -46, 440, 116]}],
+    ["Now look at the blue parts. How many blue parts are there?", {"k": "own", "marks": [["ring", 6, 6, 165.5, 54], ["t", 36.25, 33, "1/8", "n", 22], ["t", 88.75, 33, "1/8", "n", 22], ["t", 141.25, 33, "1/8", "n", 22], ["t", 193.75, 33, "1/8", "n", 22], ["t", 246.25, 33, "1/8", "n", 22], ["t", 298.75, 33, "1/8", "n", 22], ["t", 351.25, 33, "1/8", "n", 22], ["t", 403.75, 33, "1/8", "n", 22]], "crop": [0, -46, 440, 116]}],
+    ["So write the addition. Then write the multiplication.", [{"k": "own", "marks": [["ring", 6, 6, 165.5, 54], ["t", 36.25, 33, "1/8", "n", 22], ["t", 88.75, 33, "1/8", "n", 22], ["t", 141.25, 33, "1/8", "n", 22], ["t", 193.75, 33, "1/8", "n", 22], ["t", 246.25, 33, "1/8", "n", 22], ["t", 298.75, 33, "1/8", "n", 22], ["t", 351.25, 33, "1/8", "n", 22], ["t", 403.75, 33, "1/8", "n", 22]], "crop": [0, -46, 440, 116]}, {"k": "eq", "rows": ["? + ? + ? = ?/8", "? × 1/8 = ?/8"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the multiplication for the blue parts.",
+  "steps": [
+   "The whole has 10 equal parts. Each part is 1/10.",
+   "4 parts are blue.",
+   "That is 4 groups of 1/10. The parts stay tenths.",
+   "So 4 × 1/10 = 4/10."
+  ],
+  "why": "Multiply the number of parts. The size of the parts stays 1/10.",
+  "say": [
+   "1 part is 1 tenth.",
+   "There are 4 parts.",
+   "4 times 1 tenth is 4 tenths."
+  ],
+  "answer": "4 × 1/10 = 4/10.",
+  "pic": {
+   "fp": "18pqzsn",
+   "make": [
+    ["Fold a paper strip into 10 equal parts. Each part is 1 tenth.", {"k": "frac", "items": [[0, 10]]}],
+    ["Put 1 piece of 1/10 on the strip.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "1 whole"]]}]}],
+    ["Put 1 more piece next to it. How many tenths now?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "1 whole"]]}]}],
+    ["Now there are 2 tenths. Go on until you have the same as the card.", [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar. It is 1 whole. All the parts are equal.", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "1 whole", "r", 24]], "crop": [0, -46, 440, 116]}],
+    ["Count all the parts. How many equal parts are in 1 whole?", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "? parts", "r", 24]], "crop": [0, -46, 440, 116]}],
+    ["There are 10 equal parts. Each part is 1/10.", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "10 parts", "r", 24], ["t", 31.0, 33, "1/10", "n", 22], ["t", 73.0, 33, "1/10", "n", 22], ["t", 115.0, 33, "1/10", "n", 22], ["t", 157.0, 33, "1/10", "n", 22], ["t", 199.0, 33, "1/10", "n", 22], ["t", 241.0, 33, "1/10", "n", 22], ["t", 283.0, 33, "1/10", "n", 22], ["t", 325.0, 33, "1/10", "n", 22], ["t", 367.0, 33, "1/10", "n", 22], ["t", 409.0, 33, "1/10", "n", 22]], "crop": [0, -46, 440, 116]}],
+    ["Now look at the blue parts. How many blue parts are there?", {"k": "own", "marks": [["ring", 6, 6, 176, 54], ["t", 31.0, 33, "1/10", "n", 22], ["t", 73.0, 33, "1/10", "n", 22], ["t", 115.0, 33, "1/10", "n", 22], ["t", 157.0, 33, "1/10", "n", 22], ["t", 199.0, 33, "1/10", "n", 22], ["t", 241.0, 33, "1/10", "n", 22], ["t", 283.0, 33, "1/10", "n", 22], ["t", 325.0, 33, "1/10", "n", 22], ["t", 367.0, 33, "1/10", "n", 22], ["t", 409.0, 33, "1/10", "n", 22]], "crop": [0, -46, 440, 116]}],
+    ["So write the number of blue parts × 1/10. Then write the answer.", [{"k": "own", "marks": [["ring", 6, 6, 176, 54], ["t", 31.0, 33, "1/10", "n", 22], ["t", 73.0, 33, "1/10", "n", 22], ["t", 115.0, 33, "1/10", "n", 22], ["t", 157.0, 33, "1/10", "n", 22], ["t", 199.0, 33, "1/10", "n", 22], ["t", 241.0, 33, "1/10", "n", 22], ["t", 283.0, 33, "1/10", "n", 22], ["t", 325.0, 33, "1/10", "n", 22], ["t", 367.0, 33, "1/10", "n", 22], ["t", 409.0, 33, "1/10", "n", 22]], "crop": [0, -46, 440, 116]}, {"k": "eq", "rows": ["? × 1/10 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the multiplication for the blue parts.",
+  "steps": [
+   "The whole has 7 equal parts. Each part is 1/7.",
+   "4 parts are blue.",
+   "That is 4 groups of 1/7. The parts stay sevenths.",
+   "So 4 × 1/7 = 4/7."
+  ],
+  "why": "Multiply the number of parts. The size of the parts stays 1/7.",
+  "say": [
+   "1 part is 1 seventh.",
+   "There are 4 parts.",
+   "4 times 1 seventh is 4 sevenths."
+  ],
+  "answer": "4 × 1/7 = 4/7.",
+  "pic": {
+   "fp": "18pqzsn",
+   "make": [
+    ["Fold a paper strip into 7 equal parts. Each part is 1 seventh.", {"k": "frac", "items": [[0, 7]]}],
+    ["Put 1 piece of 1/7 on the strip.", {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 6, "1 whole"]]}]}],
+    ["Put 1 more piece next to it. How many sevenths now?", {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 6, "1 whole"]]}]}],
+    ["Now there are 2 sevenths. Go on until you have the same as the card.", [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the bar. It is 1 whole. All the parts are equal.", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "1 whole", "r", 24]], "crop": [0, -46, 440, 116]}],
+    ["Count all the parts. How many equal parts are in 1 whole?", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "? parts", "r", 24]], "crop": [0, -46, 440, 116]}],
+    ["There are 7 equal parts. Each part is 1/7.", {"k": "own", "marks": [["path", "M10,2 V-8 H430 V2", "n"], ["t", 220, -26, "7 parts", "r", 24], ["t", 40.0, 33, "1/7", "n", 22], ["t", 100.0, 33, "1/7", "n", 22], ["t", 160.0, 33, "1/7", "n", 22], ["t", 220.0, 33, "1/7", "n", 22], ["t", 280.0, 33, "1/7", "n", 22], ["t", 340.0, 33, "1/7", "n", 22], ["t", 400.0, 33, "1/7", "n", 22]], "crop": [0, -46, 440, 116]}],
+    ["Now look at the blue parts. How many blue parts are there?", {"k": "own", "marks": [["ring", 6, 6, 248, 54], ["t", 40.0, 33, "1/7", "n", 22], ["t", 100.0, 33, "1/7", "n", 22], ["t", 160.0, 33, "1/7", "n", 22], ["t", 220.0, 33, "1/7", "n", 22], ["t", 280.0, 33, "1/7", "n", 22], ["t", 340.0, 33, "1/7", "n", 22], ["t", 400.0, 33, "1/7", "n", 22]], "crop": [0, -46, 440, 116]}],
+    ["So write the number of blue parts × 1/7. Then write the answer.", [{"k": "own", "marks": [["ring", 6, 6, 248, 54], ["t", 40.0, 33, "1/7", "n", 22], ["t", 100.0, 33, "1/7", "n", 22], ["t", 160.0, 33, "1/7", "n", 22], ["t", 220.0, 33, "1/7", "n", 22], ["t", 280.0, 33, "1/7", "n", 22], ["t", 340.0, 33, "1/7", "n", 22], ["t", 400.0, 33, "1/7", "n", 22]], "crop": [0, -46, 440, 116]}, {"k": "eq", "rows": ["? × 1/7 = ?"]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 1/2 × 7 as a fraction and as a mixed number.",
+  "steps": [
+   "Each part is 1/2. There are 7 blue parts.",
+   "1/2 × 7 = 7/2.",
+   "2 halves make 1 whole.",
+   "Put the 7 halves in pairs. Each pair is 1 whole.",
+   "So 1/2 × 7 = 7/2 = 3 1/2."
+  ],
+  "why": "Every 2 halves make 1 whole.",
+  "say": [
+   "7 times 1 half is 7 halves.",
+   "2 halves make 1 whole.",
+   "3 wholes and 1 half."
+  ],
+  "answer": "1/2 × 7 = 7/2 = 3 1/2.",
+  "pic": {
+   "fp": "1bdathh",
+   "make": [
+    ["Take 7 paper pieces. Each piece is 1/2.", {"k": "frac", "items": [[1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2], [1, 2]]}],
+    ["Fill 1 whole strip. How many pieces of 1/2 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "?", "w"]]}]}],
+    ["It needs 2 pieces. 2 halves make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "1/2", "o"]]}]}],
+    ["Go on with the other 5 pieces. How many whole strips? Is a piece left?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/2", "o"], [1, "1/2", "o"]]}, {"lab": "5 more", "parts": [[1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"], [1, "1/2", "o"]]}]}]
+   ],
+   "see": [
+    ["Look at the 4 bars. Each bar is 1 whole, cut into 2 equal parts.", {"k": "own", "marks": [], "crop": [0, 0, 420, 196]}],
+    ["The blue parts show 1/2 × 7. How many halves are in the first bar?", {"k": "own", "marks": [["ring", 5, 6, 310, 46], ["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 368, 29, "?", "b", 30]], "crop": [0, 0, 420, 196]}],
+    ["There are 2 halves. 2 halves make 1 whole.", {"k": "own", "marks": [["ring", 5, 6, 310, 46], ["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 368, 29, "1", "b", 30]], "crop": [0, 0, 420, 196]}],
+    ["Now count every half that is blue. How many halves in all?", [{"k": "own", "marks": [["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 85, 75, "1/2", "n", 22], ["t", 235, 75, "1/2", "n", 22], ["t", 85, 121, "1/2", "n", 22], ["t", 235, 121, "1/2", "n", 22], ["t", 85, 167, "1/2", "n", 22]], "crop": [0, 0, 420, 196]}, {"k": "eq", "rows": ["1/2 × 7 = ?/2"]}]],
+    ["So write the halves. Then count the full bars and the half that is left.", [{"k": "own", "marks": [["t", 85, 29, "1/2", "n", 22], ["t", 235, 29, "1/2", "n", 22], ["t", 85, 75, "1/2", "n", 22], ["t", 235, 75, "1/2", "n", 22], ["t", 85, 121, "1/2", "n", 22], ["t", 235, 121, "1/2", "n", 22], ["t", 85, 167, "1/2", "n", 22], ["t", 368, 29, "1", "b", 30], ["t", 368, 75, "?", "b", 30], ["t", 368, 121, "?", "b", 30]], "crop": [0, 0, 420, 196]}, {"k": "eq", "rows": ["1/2 × 7 = ?/2 = ? ?/2"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 3 × 5/8 as a fraction and as a mixed number.",
+  "steps": [
+   "3 × 5/8 is 3 groups of 5 eighths.",
+   "Multiply the top number: 3 × 5 = 15. The parts stay eighths.",
+   "3 × 5/8 = 15/8.",
+   "8 eighths make 1 whole. Take 8 from 15.",
+   "So 15 − 8 = 7. 3 × 5/8 = 15/8 = 1 7/8."
+  ],
+  "why": "Multiply only the number of parts. Then make 1 whole from 8 eighths.",
+  "say": [
+   "3 groups of 5 eighths.",
+   "It is 15 eighths.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "3 × 5/8 = 15/8 = 1 7/8.",
+  "pic": {
+   "fp": "1stwcpj",
+   "make": [
+    ["Take 5 paper pieces of 1/8. This is 5/8.", {"k": "frac", "items": [[5, 8, "", "o"]]}],
+    ["Do it 3 times. How many eighths? 5 × 3 = ?", [{"k": "frac", "items": [[5, 8, "", "o"], [5, 8, "", "o"], [5, 8, "", "o"]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]],
+    ["5 × 3 = 15 eighths. Fill 1 whole strip. How many eighths does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]]}]}],
+    ["It needs 8 eighths. Put the rest on a new strip. How many are left?", [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"]]}, {"lab": "New", "parts": [[8, "?", "w"]]}]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the 2 bars. Each bar is 1 whole, cut into 8 equal parts.", {"k": "own", "marks": []}],
+    ["The blue parts show 3 groups of 5/8. Here is the first group of 5.", {"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20]]}],
+    ["Here are the other 2 groups of 5. How many blue parts in all? 5 × 3 = ?", [{"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["path", "M275.5,14 H426.5 V46 H275.5 Z", "g"], ["path", "M13.0,62 H111.5 V94 H13.0 Z", "g"], ["path", "M118.0,62 H374.0 V94 H118.0 Z", "p"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20], ["t", 298.5, 30, "1", "g", 20], ["t", 351.0, 30, "2", "g", 20], ["t", 403.5, 30, "3", "g", 20], ["t", 36.0, 78, "4", "g", 20], ["t", 88.5, 78, "5", "g", 20], ["t", 141.0, 78, "1", "p", 20], ["t", 193.5, 78, "2", "p", 20], ["t", 246.0, 78, "3", "p", 20], ["t", 298.5, 78, "4", "p", 20], ["t", 351.0, 78, "5", "p", 20]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]],
+    ["5 × 3 = 15. There are 15 eighths. How many eighths fill the first bar?", [{"k": "own", "marks": [["ring", 5, 6, 430, 48]]}, {"k": "eq", "rows": ["the first bar = ? eighths"]}]],
+    ["8 eighths fill the first bar. That is 1 whole. Look at the second bar.", [{"k": "own", "marks": [["ring", 5, 54, 430, 48]]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]],
+    ["So write the answer 2 ways: all the eighths, and 1 whole and the eighths left.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 5/8 = ?/8 = 1 ?/8"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Maha right that 5 bricks are 5/50 m long?",
+  "steps": [
+   "1 meter has 10 equal parts. 1 brick is 1/10 m.",
+   "5 bricks are 5 groups of 1/10 m.",
+   "The parts stay tenths. Maha multiplied the bottom number too: 10 × 5 = 50.",
+   "So 5 × 1/10 = 5/10 m, not 5/50 m. Circle No."
+  ],
+  "why": "Multiply the top number only. The bottom number tells the size of the part. It stays 10.",
+  "say": [
+   "1 brick is 1 tenth.",
+   "5 bricks are 5 tenths.",
+   "The bottom number stays 10."
+  ],
+  "answer": "No. 5 × 1/10 = 5/10 m. The bottom number stays 10.",
+  "pic": {
+   "fp": "149uwcu",
+   "make": [
+    ["Take a 1 meter paper strip. Fold it into 10 equal parts.", {"k": "frac", "items": [[0, 10, "1 m"]]}],
+    ["1 brick is 1/10 m. Put 1 brick on the strip.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
+    ["Put down 5 bricks. How many tenths of a meter is this?", [{"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["5 bricks = ? tenths of 1 m"]}]],
+    ["Now show 5/50 m. Fold a strip into 50 parts. Take 5. Is it as long as 5 bricks?", {"k": "bar", "rows": [{"lab": "5 bricks", "parts": [[5, "1/10", "o"], [5, "1/10", "o"], [5, "1/10", "o"], [5, "1/10", "o"], [5, "1/10", "o"], [25, "", "w"]]}, {"lab": "5/50 m", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the bar. The bar is 1 meter. The 5 blue parts are the bricks.", {"k": "own", "marks": [["path", "M10,2 V-6 H430 V2", "n"], ["t", 220, -22, "1 m", "r", 22]], "crop": [0, -40, 440, 100]}],
+    ["How many equal parts are in 1 meter?", {"k": "own", "marks": [["path", "M10,2 V-6 H430 V2", "n"], ["t", 220, -22, "? parts", "r", 22]], "crop": [0, -40, 440, 100]}],
+    ["There are 10 parts. Each brick is 1/10 m. The parts are tenths.", {"k": "own", "marks": [["path", "M10,2 V-6 H430 V2", "n"], ["t", 220, -22, "10 parts", "r", 22], ["t", 31.0, 30, "1/10", "n", 20], ["t", 73.0, 30, "1/10", "n", 20], ["t", 115.0, 30, "1/10", "n", 20], ["t", 157.0, 30, "1/10", "n", 20], ["t", 199.0, 30, "1/10", "n", 20]], "crop": [0, -40, 440, 100]}],
+    ["Maha says 5/50 m. That is 1 meter cut into 50 parts. Take 5 parts. Compare.", [{"k": "own", "marks": [["t", 31.0, 30, "1/10", "n", 20], ["t", 73.0, 30, "1/10", "n", 20], ["t", 115.0, 30, "1/10", "n", 20], ["t", 157.0, 30, "1/10", "n", 20], ["t", 199.0, 30, "1/10", "n", 20]], "crop": [9, 4, 422, 50]}, {"k": "bar", "rows": [{"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5/50"]]}]}]],
+    ["So is Maha right? Circle Yes or No. Write how long the 5 bricks are.", [{"k": "own", "marks": [["t", 31.0, 30, "1/10", "n", 20], ["t", 73.0, 30, "1/10", "n", 20], ["t", 115.0, 30, "1/10", "n", 20], ["t", 157.0, 30, "1/10", "n", 20], ["t", 199.0, 30, "1/10", "n", 20]], "crop": [0, 0, 440, 60]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 6 × 1/4 as a fraction and as a mixed number.",
+  "steps": [
+   "Each jump is 1/4. There are 6 jumps.",
+   "6 × 1/4 = 6/4.",
+   "4 fourths make 1 whole. Take 4 from 6.",
+   "So 6 − 4 = 2. 6 × 1/4 = 6/4 = 1 2/4."
+  ],
+  "why": "4 fourths make 1 whole. The other fourths are left.",
+  "say": [
+   "6 jumps of 1 fourth.",
+   "It is 6 fourths.",
+   "4 fourths make 1 whole."
+  ],
+  "answer": "6 × 1/4 = 6/4 = 1 2/4.",
+  "pic": {
+   "fp": "1avhneu",
+   "make": [
+    ["Take 6 paper pieces. Each piece is 1/4.", {"k": "frac", "items": [[1, 4], [1, 4], [1, 4], [1, 4], [1, 4], [1, 4]]}],
+    ["Fill 1 whole strip. How many pieces of 1/4 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "?", "w"], [1, "?", "w"]]}]}],
+    ["It needs 4 pieces. 4 fourths make 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}],
+    ["Put the other pieces on a new strip. How many fourths are left?", [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"lab": "New", "parts": [[4, "?", "w"]]}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]
+   ],
+   "see": [
+    ["Look at the number line. Each jump is 1/4. The jumps show 6 × 1/4.", {"k": "own", "marks": [], "crop": [0, 30, 588, 193]}],
+    ["Count the jumps in fourths. How many fourths get to 1?", {"k": "own", "marks": [["t", 99, 170, "1/4", "b", 26], ["t", 164, 170, "2/4", "b", 26], ["t", 229, 170, "3/4", "b", 26], ["path", "M34,202 H294", "r"], ["t", 164, 226, "?", "b", 30]], "crop": [0, 30, 588, 216]}],
+    ["4 fourths get to 1. 4/4 is 1 whole.", {"k": "own", "marks": [["t", 99, 170, "1/4", "b", 26], ["t", 164, 170, "2/4", "b", 26], ["t", 229, 170, "3/4", "b", 26], ["path", "M34,202 H294", "r"], ["t", 164, 226, "4 fourths = 1", "r", 24]], "crop": [0, 30, 588, 216]}],
+    ["The jumps go past 1. How many more jumps are there after 1?", {"k": "own", "marks": [["ring", 298, 26, 130, 98]], "crop": [0, 18, 588, 200]}],
+    ["So write all the fourths. Then write 1 whole and the fourths left.", [{"k": "own", "marks": [], "crop": [0, 30, 588, 193]}, {"k": "eq", "rows": ["6 × 1/4 = ?/4 = 1 ?/4"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing number in ? × 1/9.",
+  "steps": [
+   "The left side adds 1/9 again and again.",
+   "Count each 1/9. Each one is 1 group.",
+   "So there are 4 groups of 1/9. Write 4: 4 × 1/9."
+  ],
+  "why": "Adding the same fraction again and again is multiplying.",
+  "say": [
+   "The same fraction is added.",
+   "I count the ninths.",
+   "It is 4 times 1 ninth."
+  ],
+  "answer": "4. 1/9 + 1/9 + 1/9 + 1/9 = 4 × 1/9.",
+  "pic": {
+   "fp": "hx9jy2",
+   "make": [
+    ["Fold a paper strip into 9 equal parts. Each part is 1/9.", {"k": "frac", "items": [[0, 9]]}],
+    ["Put on 1/9 for the first 1/9 in the sum.", [{"k": "own", "marks": [["ring", 7.799999999999997, 8, 52, 94]], "crop": [-4, 0, 597, 109]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["Put on 1/9 for the next one. How many pieces now?", [{"k": "own", "marks": [["ring", 110.19999999999999, 8, 52, 94]], "crop": [-4, 0, 597, 109]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["2 pieces. Go on: 1 piece for each 1/9 in the sum. Count the pieces.", [{"k": "own", "marks": [["ring", 212.6, 8, 52, 94], ["ring", 315, 8, 52, 94]], "crop": [-4, 0, 597, 109]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]]
+   ],
+   "see": [
+    ["Look at the sum. The same number, 1/9, is added again and again.", {"k": "own", "marks": []}],
+    ["Count each 1/9 on the left. How many so far?", {"k": "own", "marks": [["ring", 7.799999999999997, 8, 52, 94], ["ring", 110.19999999999999, 8, 52, 94], ["t", 33.8, 122, "1", "r", 30], ["t", 136.2, 122, "?", "r", 30]], "crop": [-4, 0, 597, 146]}],
+    ["2 so far. Count on to the = sign.", {"k": "own", "marks": [["ring", 212.6, 8, 52, 94], ["ring", 315, 8, 52, 94], ["t", 33.8, 122, "1", "r", 30], ["t", 136.2, 122, "2", "r", 30], ["t", 238.6, 122, "?", "r", 30], ["t", 341, 122, "?", "r", 30]], "crop": [-4, 0, 597, 146]}],
+    ["Shade 1 part for each 1/9. The size of the part stays 1/9.", [{"k": "own", "marks": [], "crop": [-4, 0, 597, 109]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
+    ["So write how many times 1/9 is added.", {"k": "own", "marks": [["ring", 414, 18, 68, 70]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the answer to 7 × 1/3.",
+  "steps": [
+   "7 × 1/3 means 7 groups of 1/3.",
+   "The parts stay thirds. The bottom number is 3.",
+   "b) and c) have 21 as the bottom number. They are not right.",
+   "So 7 × 1/3 = 7/3. Circle a)."
+  ],
+  "why": "Multiply the top number. The bottom number stays the same.",
+  "say": [
+   "7 groups of 1 third.",
+   "The parts stay thirds.",
+   "It is 7 thirds."
+  ],
+  "answer": "a) 7/3. It is the same as 2 1/3.",
+  "pic": {
+   "fp": "eu61dc",
+   "make": [
+    ["Take 7 paper pieces. Each piece is 1/3.", {"k": "frac", "items": [[1, 3], [1, 3], [1, 3], [1, 3], [1, 3], [1, 3], [1, 3]]}],
+    ["Fill 1 whole strip. How many pieces of 1/3 does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/3", "o"], [1, "?", "w"], [1, "?", "w"]]}]}],
+    ["It needs 3 pieces. Put the other pieces on new strips. Do the pieces change size?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}, {"lab": "New", "parts": [[1, "1/3", "o"], [1, "?", "w"], [1, "?", "w"]]}, {"lab": "New", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"]]}]}]
+   ],
+   "see": [
+    ["Look at the problem. 7 × 1/3 means 7 groups of 1/3.", {"k": "own", "marks": []}],
+    ["Draw 3 bars in thirds. Shade 1/3, then 1/3 more. How many thirds now?", [{"k": "own", "marks": [], "h": 130}, {"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 whole"], [3, 5, "1 whole"], [6, 8, "1 whole"]]}]}]],
+    ["There are 2 thirds. We add parts. The parts stay thirds, not twenty-firsts.", [{"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 whole"], [3, 5, "1 whole"], [6, 8, "1 whole"]]}]}, {"k": "cards", "items": ["a) 7/3", "b) 7/21", "c) 1/21", "d) 8/3"], "w": 4, "dim": [1, 2]}]],
+    ["Go on: shade 1/3 for each of the 7 groups. How many thirds will be shaded?", [{"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 whole"], [3, 5, "1 whole"], [6, 8, "1 whole"]]}]}, {"k": "eq", "rows": ["7 × 1/3 = ?/3"]}]],
+    ["So shade all 7 groups. Count the thirds. Circle the answer.", [{"k": "bar", "rows": [{"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 whole"], [3, 5, "1 whole"], [6, 8, "1 whole"]]}]}, {"k": "cards", "items": ["a) 7/3", "b) 7/21", "c) 1/21", "d) 8/3"], "w": 4}]]
    ]
   }
  }

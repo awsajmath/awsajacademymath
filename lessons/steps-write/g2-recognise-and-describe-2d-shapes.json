@@ -107,34 +107,65 @@
   "goal": "We find: how many sides and vertices the shape has.",
   "steps": [
    "Put a dot on one vertex to start.",
-   "Tick each side once: 1, 2, 3, 4, 5, 6.",
-   "Touch each vertex once: 1, 2, 3, 4, 5, 6.",
+   "Count each side once. Stop at the dot.",
+   "Count each vertex once. Stop at the dot.",
    "So it has 6 sides and 6 vertices."
   ],
-  "why": "Each side ends at a vertex, so its 6 sides meet at 6 vertices.",
+  "why": "A side ends at each vertex, and the next side starts there. The two counts match.",
   "say": [
-   "I count the sides",
-   "and the vertices.",
+   "I count each side once.",
+   "I count each vertex once.",
    "6 sides, 6 vertices."
   ],
-  "answer": "The shape has 6 sides and 6 vertices."
+  "answer": "The shape has 6 sides and 6 vertices.",
+  "pic": {
+   "fp": "105zbrg",
+   "make": [
+    ["Take the shape card. Put a counter on one vertex to start.", {"k": "own", "marks": [["dot", 18, 78.5, "b"]]}],
+    ["Put a straw on each side. Go around once. How many straws do you need?", {"k": "own", "marks": [["line", 18, 78.5, 67.5, 18, "r"], ["line", 67.5, 18, 183, 23.5, "r"], ["dot", 18, 78.5, "b"], ["t", 117.0, 86.8, "?", "n", 36]]}],
+    ["Now put a counter on each vertex. How many counters do you need?", {"k": "own", "marks": [["dot", 18, 78.5, "b"], ["dot", 67.5, 18, "b"], ["t", 117.0, 86.8, "?", "n", 36]]}]
+   ],
+   "see": [
+    ["Look at the shape. A side is a straight line. A vertex is a corner.", {"k": "own", "marks": [["line", 18, 78.5, 67.5, 18, "r"], ["dot", 183, 23.5, "b"], ["t", 62.3, 58.4, "side", "r", 28], ["t", 158.5, 47.0, "vertex", "b", 28]]}],
+    ["Put a dot on one vertex. This is the start.", {"k": "own", "marks": [["dot", 18, 78.5, "b"]]}],
+    ["Trace each side once. Count: 1, 2, ... Stop at the dot. How many sides?", {"k": "own", "marks": [["line", 18, 78.5, 67.5, 18, "r"], ["line", 67.5, 18, 183, 23.5, "r"], ["t", 60.5, 57.5, "1", "r", 32], ["t", 122.8, 40.6, "2", "r", 32], ["dot", 18, 78.5, "b"], ["t", 117.0, 86.8, "?", "n", 36]]}],
+    ["Now count the vertices. Touch each corner once. How many vertices?", {"k": "own", "marks": [["dot", 18, 78.5, "b"], ["dot", 67.5, 18, "b"], ["t", 37.9, 80.2, "1", "b", 32], ["t", 79.2, 34.2, "2", "b", 32], ["t", 117.0, 86.8, "?", "n", 36]]}],
+    ["So write the 2 numbers: sides and vertices.", {"k": "own", "marks": [["dot", 18, 78.5, "b"], ["t", 117.0, 74.75, "sides ?", "r", 30], ["t", 117.0, 102.75, "vertices ?", "b", 30]]}]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: the name of the shape.",
   "steps": [
-   "Mark a start vertex with a dot.",
-   "Count each side once: 1, 2, 3, 4.",
-   "It is not a square. It is not a rectangle.",
-   "4 straight sides make a quadrilateral.",
-   "So it is a quadrilateral."
+   "Put a dot on one vertex to start.",
+   "Count each side once. There are 4 straight sides.",
+   "The sides are not equal. It is not a square.",
+   "So the shape is a quadrilateral."
   ],
-  "why": "It has 4 straight sides, so it is a quadrilateral, even with sides that are not equal.",
+  "why": "Every closed shape with 4 straight sides is a quadrilateral.",
   "say": [
-   "4 straight sides",
-   "is a quadrilateral.",
+   "It has 4 straight sides.",
+   "The sides are not equal.",
    "It is a quadrilateral."
   ],
-  "answer": "It is a quadrilateral."
+  "answer": "It is a quadrilateral.",
+  "pic": {
+   "fp": "1spspn2",
+   "make": [
+    ["Take the shape card. Put a straw on each side. Go around once.", {"k": "own", "marks": [["line", 18, 48, 168, 18, "r"], ["line", 168, 18, 204, 144, "r"], ["dot", 18, 48, "b"]]}],
+    ["Lift the straws off. Lay them in rows. How many straws are there?", {"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 183.0, 20, "r"], ["line", 30, 46, 161.0, 46, "r"], ["line", 30, 72, 193.8, 72, "r"], ["line", 30, 98, 152.4, 98, "r"]], "crop": [0, 0, 240, 120], "h": 260}],
+    ["There are 4 straws. The shape has 4 straight sides.", {"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 183.0, 20, "r"], ["t", 14, 20, "1", "r", 28], ["line", 30, 46, 161.0, 46, "r"], ["t", 14, 46, "2", "r", 28], ["line", 30, 72, 193.8, 72, "r"], ["t", 14, 72, "3", "r", 28], ["line", 30, 98, 152.4, 98, "r"], ["t", 14, 98, "4", "r", 28]], "crop": [0, 0, 240, 120], "h": 260}],
+    ["Look at the word cards. Which name is for 4 straight sides?", [{"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 183.0, 20, "r"], ["t", 14, 20, "1", "r", 28], ["line", 30, 46, 161.0, 46, "r"], ["t", 14, 46, "2", "r", 28], ["line", 30, 72, 193.8, 72, "r"], ["t", 14, 72, "3", "r", 28], ["line", 30, 98, 152.4, 98, "r"], ["t", 14, 98, "4", "r", 28]], "crop": [0, 0, 240, 120], "h": 200}, {"k": "cards", "items": ["triangle", "quadrilateral", "pentagon", "hexagon"], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the shape. Put a dot on one vertex to start.", {"k": "own", "marks": [["dot", 18, 48, "b"]]}],
+    ["Trace each side once. Stop at the dot. How many sides?", {"k": "own", "marks": [["line", 18, 48, 168, 18, "r"], ["line", 168, 18, 204, 144, "r"], ["t", 97.7, 52.4, "1", "r", 32], ["t", 166.3, 84.4, "2", "r", 32], ["dot", 18, 48, "b"], ["t", 108.0, 94.5, "?", "n", 36]]}],
+    ["There are 4 straight sides.", {"k": "own", "marks": [["line", 18, 48, 168, 18, "r"], ["line", 168, 18, 204, 144, "r"], ["line", 204, 144, 42, 168, "r"], ["line", 42, 168, 18, 48, "r"], ["t", 97.7, 52.4, "1", "r", 32], ["t", 166.3, 84.4, "2", "r", 32], ["t", 118.3, 136.6, "3", "r", 32], ["t", 49.7, 104.6, "4", "r", 32], ["dot", 18, 48, "b"]]}],
+    ["Look at the length of each side. Are the 4 sides all equal?", {"k": "own", "marks": [["line", 18, 48, 168, 18, "r"], ["line", 168, 18, 204, 144, "b"], ["line", 204, 144, 42, 168, "g"], ["line", 42, 168, 18, 48, "p"]]}],
+    ["The 4 sides are not equal. The shape is not a square.", {"k": "own", "marks": [["line", 18, 48, 168, 18, "r"], ["line", 168, 18, 204, 144, "b"], ["line", 204, 144, 42, 168, "g"], ["line", 42, 168, 18, 48, "p"], ["t", 108.0, 94.5, "not equal", "n", 30]]}],
+    ["So find the name for a shape with 4 sides. Write it.", [{"k": "own", "marks": [["line", 18, 48, 168, 18, "r"], ["line", 168, 18, 204, 144, "r"], ["line", 204, 144, 42, 168, "r"], ["line", 42, 168, 18, 48, "r"], ["t", 97.7, 52.4, "1", "r", 32], ["t", 166.3, 84.4, "2", "r", 32], ["t", 118.3, 136.6, "3", "r", 32], ["t", 49.7, 104.6, "4", "r", 32]], "h": 200}, {"k": "cards", "items": ["triangle", "quadrilateral", "pentagon", "hexagon"], "w": 2}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: if Esraa is right that only shape A is a hexagon.",
@@ -174,68 +205,131 @@
  "youdo-0": {
   "goal": "We find: the name of the shape.",
   "steps": [
-   "Mark a start vertex with a dot.",
-   "Count each side once: 1, 2, 3.",
-   "3 straight sides make a triangle, even if not equal.",
-   "So it is a triangle."
+   "Put a dot on one vertex to start.",
+   "Count each side once. There are 3 straight sides.",
+   "The sides do not have to be equal.",
+   "So the shape is a triangle."
   ],
-  "why": "It has 3 straight sides, so it is a triangle.",
+  "why": "Every closed shape with 3 straight sides is a triangle.",
   "say": [
-   "3 straight sides",
-   "is a triangle.",
+   "It has 3 straight sides.",
    "It is a triangle."
   ],
-  "answer": "It is a triangle."
+  "answer": "It is a triangle.",
+  "pic": {
+   "fp": "1spspn2",
+   "make": [
+    ["Take the shape card. Put a straw on each side. Go around once.", {"k": "own", "marks": [["line", 56.5, 18, 216, 139, "r"], ["line", 216, 139, 18, 139, "r"], ["dot", 56.5, 18, "b"]]}],
+    ["Lift the straws off. Lay them in rows. How many straws are there?", {"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 230.2, 20, "r"], ["line", 30, 46, 228.0, 46, "r"], ["line", 30, 72, 157.0, 72, "r"]], "crop": [0, 0, 240, 94], "h": 260}],
+    ["There are 3 straws. The shape has 3 straight sides.", {"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 230.2, 20, "r"], ["t", 14, 20, "1", "r", 28], ["line", 30, 46, 228.0, 46, "r"], ["t", 14, 46, "2", "r", 28], ["line", 30, 72, 157.0, 72, "r"], ["t", 14, 72, "3", "r", 28]], "crop": [0, 0, 240, 94], "h": 260}],
+    ["Look at the word cards. Which name is for 3 straight sides?", [{"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 230.2, 20, "r"], ["t", 14, 20, "1", "r", 28], ["line", 30, 46, 228.0, 46, "r"], ["t", 14, 46, "2", "r", 28], ["line", 30, 72, 157.0, 72, "r"], ["t", 14, 72, "3", "r", 28]], "crop": [0, 0, 240, 94], "h": 200}, {"k": "cards", "items": ["triangle", "quadrilateral", "pentagon", "hexagon"], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the shape. Put a dot on one vertex to start.", {"k": "own", "marks": [["dot", 56.5, 18, "b"]]}],
+    ["Trace each side once. Stop at the dot. How many sides?", {"k": "own", "marks": [["line", 56.5, 18, 216, 139, "r"], ["line", 216, 139, 18, 139, "r"], ["t", 118.4, 87.6, "1", "r", 32], ["t", 108.1, 121.1, "2", "r", 32], ["dot", 56.5, 18, "b"], ["t", 96.8, 98.7, "?", "n", 36]]}],
+    ["There are 3 straight sides.", {"k": "own", "marks": [["line", 56.5, 18, 216, 139, "r"], ["line", 216, 139, 18, 139, "r"], ["line", 18, 139, 56.5, 18, "r"], ["t", 118.4, 87.6, "1", "r", 32], ["t", 108.1, 121.1, "2", "r", 32], ["t", 56.2, 84.9, "3", "r", 32], ["dot", 56.5, 18, "b"]]}],
+    ["So find the name for a shape with 3 sides. Write it.", [{"k": "own", "marks": [["line", 56.5, 18, 216, 139, "r"], ["line", 216, 139, 18, 139, "r"], ["line", 18, 139, 56.5, 18, "r"], ["t", 118.4, 87.6, "1", "r", 32], ["t", 108.1, 121.1, "2", "r", 32], ["t", 56.2, 84.9, "3", "r", 32]], "h": 200}, {"k": "cards", "items": ["triangle", "quadrilateral", "pentagon", "hexagon"], "w": 2}]]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: how many sides and vertices the shape has.",
   "steps": [
    "Put a dot on one vertex to start.",
-   "Tick each side once: 1, 2, 3, 4, 5.",
-   "Touch each vertex once: 1, 2, 3, 4, 5.",
+   "Count each side once. Stop at the dot.",
+   "Count each vertex once. Stop at the dot.",
    "So it has 5 sides and 5 vertices."
   ],
-  "why": "It is a pentagon: its 5 sides meet at 5 vertices.",
+  "why": "A side ends at each vertex, and the next side starts there. The two counts match.",
   "say": [
-   "I count the sides",
-   "and the vertices.",
+   "I count each side once.",
+   "I count each vertex once.",
    "5 sides, 5 vertices."
   ],
-  "answer": "The shape has 5 sides and 5 vertices."
+  "answer": "The shape has 5 sides and 5 vertices.",
+  "pic": {
+   "fp": "105zbrg",
+   "make": [
+    ["Take the shape card. Put a counter on one vertex to start.", {"k": "own", "marks": [["dot", 84.6, 18, "b"]]}],
+    ["Put a straw on each side. Go around once. How many straws do you need?", {"k": "own", "marks": [["line", 84.6, 18, 151.1, 66.4, "r"], ["line", 151.1, 66.4, 125.7, 144.6, "r"], ["dot", 84.6, 18, "b"], ["t", 84.6, 88.0, "?", "n", 36]]}],
+    ["Now put a counter on each vertex. How many counters do you need?", {"k": "own", "marks": [["dot", 84.6, 18, "b"], ["dot", 151.1, 66.4, "b"], ["t", 84.6, 88.0, "?", "n", 36]]}]
+   ],
+   "see": [
+    ["Look at the shape. A side is a straight line. A vertex is a corner.", {"k": "own", "marks": [["line", 84.6, 18, 151.1, 66.4, "r"], ["dot", 125.7, 144.6, "b"], ["t", 104.9, 60.0, "side", "r", 28], ["t", 105.7, 117.1, "vertex", "b", 28]]}],
+    ["Put a dot on one vertex. This is the start.", {"k": "own", "marks": [["dot", 84.6, 18, "b"]]}],
+    ["Trace each side once. Count: 1, 2, ... Stop at the dot. How many sides?", {"k": "own", "marks": [["line", 84.6, 18, 151.1, 66.4, "r"], ["line", 151.1, 66.4, 125.7, 144.6, "r"], ["t", 106.1, 58.4, "1", "r", 32], ["t", 119.4, 99.3, "2", "r", 32], ["dot", 84.6, 18, "b"], ["t", 84.6, 88.0, "?", "n", 36]]}],
+    ["Now count the vertices. Touch each corner once. How many vertices?", {"k": "own", "marks": [["dot", 84.6, 18, "b"], ["dot", 151.1, 66.4, "b"], ["t", 84.6, 38.0, "1", "b", 32], ["t", 132.1, 72.6, "2", "b", 32], ["t", 84.6, 88.0, "?", "n", 36]]}],
+    ["So write the 2 numbers: sides and vertices.", {"k": "own", "marks": [["dot", 84.6, 18, "b"], ["t", 84.56, 76.0, "sides ?", "r", 30], ["t", 84.56, 104.0, "vertices ?", "b", 30]]}]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We find: the name of the shape.",
   "steps": [
-   "Count the sides: 4 straight sides.",
-   "Test each vertex with a paper corner: 4 right angles.",
-   "Compare the sides: 2 long, 2 short.",
-   "Not all sides are equal, so it is not a square.",
-   "So it is a rectangle."
+   "Count the sides. There are 4 straight sides.",
+   "Test each vertex with a paper corner. There are 4 right angles.",
+   "Compare the sides: 2 are long and 2 are short.",
+   "It is not a square, because the sides are not all equal.",
+   "So the shape is a rectangle."
   ],
-  "why": "It has 4 right angles, with 2 long sides and 2 short sides, so it is a rectangle.",
+  "why": "A rectangle has 4 right angles. A square also has 4 equal sides.",
   "say": [
-   "4 sides: 2 long, 2 short.",
-   "4 right angles.",
+   "It has 4 right angles.",
+   "2 sides are long, 2 are short.",
    "It is a rectangle."
   ],
-  "answer": "It is a rectangle."
+  "answer": "It is a rectangle.",
+  "pic": {
+   "fp": "1spspn2",
+   "make": [
+    ["Take the shape card. Put a paper corner on one vertex. Does it fit?", {"k": "own", "marks": [["fill", 20, 20, 22, 22, "y"]]}],
+    ["It fits. It is a right angle. Test the other 3 vertices. Do they fit?", {"k": "own", "marks": [["fill", 20, 20, 22, 22, "y"], ["t", 103.5, 63, "?", "n", 36]]}],
+    ["All 4 vertices fit. Now cut a paper strip as long as the top side. Which other sides does it fit?", {"k": "own", "marks": [["fill", 20, 20, 22, 22, "y"], ["fill", 165, 20, 22, 22, "y"], ["fill", 165, 84, 22, 22, "y"], ["fill", 20, 84, 22, 22, "y"], ["path", "M20,12 L187,12", "o"], ["t", 103.5, 63, "?", "n", 36]], "crop": [0, -4, 207, 130]}],
+    ["It fits the bottom side only. The other 2 sides are short.", {"k": "own", "marks": [["fill", 20, 20, 22, 22, "y"], ["fill", 165, 20, 22, 22, "y"], ["fill", 165, 84, 22, 22, "y"], ["fill", 20, 84, 22, 22, "y"], ["path", "M20,114 L187,114", "o"], ["t", 103.5, 96, "long", "r", 28], ["t", 103.5, 30, "long", "r", 28], ["t", 40, 63, "short", "b", 28], ["t", 167, 63, "short", "b", 28]], "crop": [0, -4, 207, 130]}]
+   ],
+   "see": [
+    ["Look at the shape. Trace each side once. How many sides?", {"k": "own", "marks": [["line", 18, 18, 189, 18, "r"], ["line", 189, 18, 189, 108, "r"], ["t", 103.5, 34.0, "1", "r", 32], ["t", 173.0, 63.0, "2", "r", 32], ["dot", 18, 18, "b"], ["t", 103.5, 63.0, "?", "n", 36]]}],
+    ["There are 4 straight sides.", {"k": "own", "marks": [["line", 18, 18, 189, 18, "r"], ["line", 189, 18, 189, 108, "r"], ["line", 189, 108, 18, 108, "r"], ["line", 18, 108, 18, 18, "r"], ["t", 103.5, 34.0, "1", "r", 32], ["t", 173.0, 63.0, "2", "r", 32], ["t", 103.5, 92.0, "3", "r", 32], ["t", 34.0, 63.0, "4", "r", 32]]}],
+    ["Trace the top and the bottom in red. Trace the other 2 sides in blue. Are all 4 sides equal?", {"k": "own", "marks": [["line", 18, 18, 189, 18, "r"], ["line", 189, 108, 18, 108, "r"], ["line", 189, 18, 189, 108, "b"], ["line", 18, 108, 18, 18, "b"], ["t", 103.5, 63.0, "?", "n", 36]]}],
+    ["No. 2 sides are long and 2 sides are short.", {"k": "own", "marks": [["line", 18, 18, 189, 18, "r"], ["line", 189, 108, 18, 108, "r"], ["line", 189, 18, 189, 108, "b"], ["line", 18, 108, 18, 18, "b"], ["t", 103.5, 96, "long", "r", 28], ["t", 103.5, 30, "long", "r", 28], ["t", 40, 63, "short", "b", 28], ["t", 167, 63, "short", "b", 28]]}],
+    ["All 4 vertices are right angles.", {"k": "own", "marks": [["fill", 20, 20, 22, 22, "y"], ["fill", 165, 20, 22, 22, "y"], ["fill", 165, 84, 22, 22, "y"], ["fill", 20, 84, 22, 22, "y"], ["line", 18, 18, 189, 18, "r"], ["line", 189, 108, 18, 108, "r"], ["line", 189, 18, 189, 108, "b"], ["line", 18, 108, 18, 18, "b"]]}],
+    ["So write the name: 4 right angles, 2 long sides, 2 short sides.", [{"k": "own", "marks": [["fill", 20, 20, 22, 22, "y"], ["fill", 165, 20, 22, 22, "y"], ["fill", 165, 84, 22, 22, "y"], ["fill", 20, 84, 22, 22, "y"], ["line", 18, 18, 189, 18, "r"], ["line", 189, 108, 18, 108, "r"], ["line", 189, 18, 189, 108, "b"], ["line", 18, 108, 18, 18, "b"]], "h": 200}, {"k": "cards", "items": ["triangle", "square", "rectangle", "pentagon"], "w": 2}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the name of each shape.",
   "steps": [
-   "A: 4 equal sides and 4 right angles. A square.",
-   "B: count the sides: 5. A pentagon.",
-   "C: count the sides: 6. A hexagon.",
-   "So A is a square, B a pentagon, C a hexagon."
+   "A has 4 equal sides and 4 right angles. A is a square.",
+   "B has 5 straight sides. B is a pentagon.",
+   "C has 6 straight sides.",
+   "So A is a square, B is a pentagon and C is a hexagon."
   ],
-  "why": "A has 4 equal sides and 4 right angles, B has 5 sides and C has 6 sides.",
+  "why": "The number of sides gives the name.",
   "say": [
-   "The number of sides gives the name.",
    "A is a square.",
    "B is a pentagon.",
    "C is a hexagon."
   ],
-  "answer": "A is a square, B is a pentagon and C is a hexagon."
+  "answer": "A is a square, B is a pentagon and C is a hexagon.",
+  "pic": {
+   "fp": "1h1maww",
+   "make": [
+    ["Take the 3 shape cards. Put a straw on each side of A. How many straws?", {"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["t", 70.0, 115.0, "?", "n", 36]]}],
+    ["Do the same with B. How many straws?", {"k": "own", "marks": [["line", 280.1, 18, 356.2, 73.3, "r"], ["line", 356.2, 73.3, 327.1, 162.7, "r"], ["t", 280.1, 98.0, "?", "n", 36]]}],
+    ["Do the same with C. How many straws?", {"k": "own", "marks": [["line", 562, 24, 602, 93.3, "r"], ["line", 602, 93.3, 562, 162.6, "r"], ["t", 522.0, 93.3, "?", "n", 36]]}],
+    ["Put a word card with each shape.", [{"k": "own"}, {"k": "cards", "items": ["hexagon", "square", "pentagon"]}]]
+   ],
+   "see": [
+    ["Look at the 3 shapes. Trace each side of A once. How many sides?", {"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26]]}],
+    ["A has 4 sides. They are all equal, with 4 right angles.", {"k": "own", "marks": [["fill", 23, 68, 14, 14, "y"], ["fill", 103, 68, 14, 14, "y"], ["fill", 103, 148, 14, 14, "y"], ["fill", 23, 148, 14, 14, "y"], ["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["line", 118, 163, 22, 163, "r"], ["line", 22, 163, 22, 67, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26], ["t", 70.0, 139.0, "3", "r", 26], ["t", 46.0, 115.0, "4", "r", 26]]}],
+    ["Now trace B. How many sides?", {"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["line", 118, 163, 22, 163, "r"], ["line", 22, 163, 22, 67, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26], ["t", 70.0, 139.0, "3", "r", 26], ["t", 46.0, 115.0, "4", "r", 26], ["line", 280.1, 18, 356.2, 73.3, "r"], ["line", 356.2, 73.3, 327.1, 162.7, "r"], ["t", 304.0, 65.1, "1", "r", 26], ["t", 318.8, 110.6, "2", "r", 26], ["t", 280.1, 98.0, "?", "n", 36]]}],
+    ["B has 5 sides. The 5 sides are straight.", {"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["line", 118, 163, 22, 163, "r"], ["line", 22, 163, 22, 67, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26], ["t", 70.0, 139.0, "3", "r", 26], ["t", 46.0, 115.0, "4", "r", 26], ["line", 280.1, 18, 356.2, 73.3, "r"], ["line", 356.2, 73.3, 327.1, 162.7, "r"], ["line", 327.1, 162.7, 233.1, 162.7, "r"], ["line", 233.1, 162.7, 204, 73.3, "r"], ["line", 204, 73.3, 280.1, 18, "r"], ["t", 304.0, 65.1, "1", "r", 26], ["t", 318.8, 110.6, "2", "r", 26], ["t", 280.1, 138.7, "3", "r", 26], ["t", 241.4, 110.6, "4", "r", 26], ["t", 256.2, 65.1, "5", "r", 26]]}],
+    ["Now trace C. How many sides?", {"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["line", 118, 163, 22, 163, "r"], ["line", 22, 163, 22, 67, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26], ["t", 70.0, 139.0, "3", "r", 26], ["t", 46.0, 115.0, "4", "r", 26], ["line", 280.1, 18, 356.2, 73.3, "r"], ["line", 356.2, 73.3, 327.1, 162.7, "r"], ["line", 327.1, 162.7, 233.1, 162.7, "r"], ["line", 233.1, 162.7, 204, 73.3, "r"], ["line", 204, 73.3, 280.1, 18, "r"], ["t", 304.0, 65.1, "1", "r", 26], ["t", 318.8, 110.6, "2", "r", 26], ["t", 280.1, 138.7, "3", "r", 26], ["t", 241.4, 110.6, "4", "r", 26], ["t", 256.2, 65.1, "5", "r", 26], ["line", 562, 24, 602, 93.3, "r"], ["line", 602, 93.3, 562, 162.6, "r"], ["t", 561.2, 70.7, "1", "r", 26], ["t", 561.2, 115.9, "2", "r", 26], ["t", 522.0, 93.3, "?", "n", 36]]}],
+    ["C has 6 sides. The 6 sides are straight.", {"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["line", 118, 163, 22, 163, "r"], ["line", 22, 163, 22, 67, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26], ["t", 70.0, 139.0, "3", "r", 26], ["t", 46.0, 115.0, "4", "r", 26], ["line", 280.1, 18, 356.2, 73.3, "r"], ["line", 356.2, 73.3, 327.1, 162.7, "r"], ["line", 327.1, 162.7, 233.1, 162.7, "r"], ["line", 233.1, 162.7, 204, 73.3, "r"], ["line", 204, 73.3, 280.1, 18, "r"], ["t", 304.0, 65.1, "1", "r", 26], ["t", 318.8, 110.6, "2", "r", 26], ["t", 280.1, 138.7, "3", "r", 26], ["t", 241.4, 110.6, "4", "r", 26], ["t", 256.2, 65.1, "5", "r", 26], ["line", 562, 24, 602, 93.3, "r"], ["line", 602, 93.3, 562, 162.6, "r"], ["line", 562, 162.6, 482, 162.6, "r"], ["line", 482, 162.6, 442, 93.3, "r"], ["line", 442, 93.3, 482, 24, "r"], ["line", 482, 24, 562, 24, "r"], ["t", 561.2, 70.7, "1", "r", 26], ["t", 561.2, 115.9, "2", "r", 26], ["t", 522.0, 138.6, "3", "r", 26], ["t", 482.8, 115.9, "4", "r", 26], ["t", 482.8, 70.7, "5", "r", 26], ["t", 522.0, 48.0, "6", "r", 26]]}],
+    ["So write the name of each shape. Use the number of sides.", [{"k": "own", "marks": [["line", 22, 67, 118, 67, "r"], ["line", 118, 67, 118, 163, "r"], ["line", 118, 163, 22, 163, "r"], ["line", 22, 163, 22, 67, "r"], ["t", 70.0, 91.0, "1", "r", 26], ["t", 94.0, 115.0, "2", "r", 26], ["t", 70.0, 139.0, "3", "r", 26], ["t", 46.0, 115.0, "4", "r", 26], ["line", 280.1, 18, 356.2, 73.3, "r"], ["line", 356.2, 73.3, 327.1, 162.7, "r"], ["line", 327.1, 162.7, 233.1, 162.7, "r"], ["line", 233.1, 162.7, 204, 73.3, "r"], ["line", 204, 73.3, 280.1, 18, "r"], ["t", 304.0, 65.1, "1", "r", 26], ["t", 318.8, 110.6, "2", "r", 26], ["t", 280.1, 138.7, "3", "r", 26], ["t", 241.4, 110.6, "4", "r", 26], ["t", 256.2, 65.1, "5", "r", 26], ["line", 562, 24, 602, 93.3, "r"], ["line", 602, 93.3, 562, 162.6, "r"], ["line", 562, 162.6, 482, 162.6, "r"], ["line", 482, 162.6, 442, 93.3, "r"], ["line", 442, 93.3, 482, 24, "r"], ["line", 482, 24, 562, 24, "r"], ["t", 561.2, 70.7, "1", "r", 26], ["t", 561.2, 115.9, "2", "r", 26], ["t", 522.0, 138.6, "3", "r", 26], ["t", 482.8, 115.9, "4", "r", 26], ["t", 482.8, 70.7, "5", "r", 26], ["t", 522.0, 48.0, "6", "r", 26]]}, {"k": "cards", "items": ["hexagon", "square", "pentagon"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: all the quadrilaterals.",
@@ -275,20 +369,34 @@
  "youdo-6": {
   "goal": "We find: the math name of Rashid's shape, and why.",
   "steps": [
-   "House is not a math name.",
-   "Mark a start vertex with a dot.",
-   "Count each side once: 1, 2, 3, 4, 5.",
-   "5 straight sides make a pentagon.",
+   "House tells what it looks like. It is not a math name.",
+   "Put a dot on one vertex to start.",
+   "Count each side once. Stop at the dot.",
    "So it is a pentagon because it has 5 straight sides."
   ],
-  "why": "It has 5 straight sides, so its math name is pentagon, not house.",
+  "why": "The number of sides gives the math name.",
   "say": [
-   "The number of sides",
-   "gives the name.",
+   "House is not a math name.",
    "It has 5 straight sides.",
    "It is a pentagon."
   ],
-  "answer": "It is a pentagon because it has 5 straight sides."
+  "answer": "It is a pentagon because it has 5 straight sides.",
+  "pic": {
+   "fp": "q7fkws",
+   "make": [
+    ["Take the shape card. Put a straw on each side. Go around once.", {"k": "own", "marks": [["line", 18, 83, 93, 18, "r"], ["line", 93, 18, 168, 83, "r"], ["dot", 18, 83, "b"]]}],
+    ["Lift the straws off. Lay them in rows. How many straws are there?", {"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 129.2, 20, "r"], ["line", 30, 46, 129.2, 46, "r"], ["line", 30, 72, 115.0, 72, "r"], ["line", 30, 98, 180.0, 98, "r"], ["line", 30, 124, 115.0, 124, "r"]], "crop": [0, 0, 240, 146], "h": 260}],
+    ["There are 5 straws. The shape has 5 straight sides.", {"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 129.2, 20, "r"], ["t", 14, 20, "1", "r", 28], ["line", 30, 46, 129.2, 46, "r"], ["t", 14, 46, "2", "r", 28], ["line", 30, 72, 115.0, 72, "r"], ["t", 14, 72, "3", "r", 28], ["line", 30, 98, 180.0, 98, "r"], ["t", 14, 98, "4", "r", 28], ["line", 30, 124, 115.0, 124, "r"], ["t", 14, 124, "5", "r", 28]], "crop": [0, 0, 240, 146], "h": 260}],
+    ["Look at the word cards. Which math name is for 5 straight sides?", [{"k": "own", "marks": [["fill", -50, -50, 900, 900, "w"], ["line", 30, 20, 129.2, 20, "r"], ["t", 14, 20, "1", "r", 28], ["line", 30, 46, 129.2, 46, "r"], ["t", 14, 46, "2", "r", 28], ["line", 30, 72, 115.0, 72, "r"], ["t", 14, 72, "3", "r", 28], ["line", 30, 98, 180.0, 98, "r"], ["t", 14, 98, "4", "r", 28], ["line", 30, 124, 115.0, 124, "r"], ["t", 14, 124, "5", "r", 28]], "crop": [0, 0, 240, 146], "h": 200}, {"k": "cards", "items": ["triangle", "quadrilateral", "pentagon", "hexagon"], "w": 2}]]
+   ],
+   "see": [
+    ["Look at the shape. Put a dot on one vertex to start.", {"k": "own", "marks": [["dot", 18, 83, "b"]]}],
+    ["Trace each side once. Stop at the dot. How many sides?", {"k": "own", "marks": [["line", 18, 83, 93, 18, "r"], ["line", 93, 18, 168, 83, "r"], ["t", 67.0, 66.9, "1", "r", 32], ["t", 119.0, 66.9, "2", "r", 32], ["dot", 18, 83, "b"], ["t", 93.0, 104.0, "?", "n", 36]]}],
+    ["There are 5 straight sides.", {"k": "own", "marks": [["line", 18, 83, 93, 18, "r"], ["line", 93, 18, 168, 83, "r"], ["line", 168, 83, 168, 168, "r"], ["line", 168, 168, 18, 168, "r"], ["line", 18, 168, 18, 83, "r"], ["t", 67.0, 66.9, "1", "r", 32], ["t", 119.0, 66.9, "2", "r", 32], ["t", 148.8, 120.0, "3", "r", 32], ["t", 93.0, 148.0, "4", "r", 32], ["t", 37.2, 120.0, "5", "r", 32], ["dot", 18, 83, "b"]]}],
+    ["Is house a math name? Math names tell the number of sides.", [{"k": "own", "marks": [["line", 18, 83, 93, 18, "r"], ["line", 93, 18, 168, 83, "r"], ["line", 168, 83, 168, 168, "r"], ["line", 168, 168, 18, 168, "r"], ["line", 18, 168, 18, 83, "r"], ["t", 67.0, 66.9, "1", "r", 32], ["t", 119.0, 66.9, "2", "r", 32], ["t", 148.8, 120.0, "3", "r", 32], ["t", 93.0, 148.0, "4", "r", 32], ["t", 37.2, 120.0, "5", "r", 32]], "h": 200}, {"k": "cards", "items": [["house", "what it looks like"], ["?", "math name"]]}]],
+    ["So find the name for a shape with 5 sides. Write it.", [{"k": "own", "marks": [["line", 18, 83, 93, 18, "r"], ["line", 93, 18, 168, 83, "r"], ["line", 168, 83, 168, 168, "r"], ["line", 168, 168, 18, 168, "r"], ["line", 18, 168, 18, 83, "r"], ["t", 67.0, 66.9, "1", "r", 32], ["t", 119.0, 66.9, "2", "r", 32], ["t", 148.8, 120.0, "3", "r", 32], ["t", 93.0, 148.0, "4", "r", 32], ["t", 37.2, 120.0, "5", "r", 32]], "h": 200}, {"k": "cards", "items": ["triangle", "quadrilateral", "pentagon", "hexagon"], "w": 2}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: a quadrilateral that is not a square.",
@@ -371,5 +479,29 @@
    "52 − 17 = 35."
   ],
   "answer": "52 − 17 = 35."
+ },
+ "pre-2": {
+  "goal": "We decide: which shape is closed?",
+  "steps": [
+   "Trace A. There is a gap, and the line stops.",
+   "Trace B. The line comes back to the start.",
+   "So B is closed. Circle b) B."
+  ],
+  "why": "The sides of a closed shape join up with no gap.",
+  "say": [
+   "A has a gap.",
+   "B has no gap.",
+   "B is closed."
+  ],
+  "answer": "b) B is closed.",
+  "pic": {
+   "fp": "sqcu4k",
+   "see": [
+    ["Look at A and B. A closed shape has no gap. Its sides join all the way around.", {"k": "own"}],
+    ["Start at the dot. Trace A. Can you get back to the dot with no gap?", {"k": "own", "marks": [["path", "M18,43 L18,100 L102,100 L72,28", "r"], ["dot", 18, 43, "b"]]}],
+    ["Start at the dot. Trace B. Can you get back to the dot with no gap?", {"k": "own", "marks": [["path", "M212,18 L260,96 L164,96 Z", "r"], ["dot", 212, 18, "b"]]}],
+    ["So circle the shape that is closed.", {"k": "own"}]
+   ]
+  }
  }
 }

@@ -350,5 +350,72 @@
    "20 past 4 is 4:20."
   ],
   "answer": "False. 20 past 4 is 4:20."
+ },
+ "youdo-6": {
+  "goal": "We find: all the clocks that show 6:35.",
+  "steps": [
+   "A: the minute hand is at 35. The hour hand is past 6.",
+   "B: the hour is 6. The minutes are 35.",
+   "C: the hour hand is past 7. It shows 7:35.",
+   "D: the hour is 7. It shows 7:25.",
+   "So circle A and B. They show 6:35."
+  ],
+  "why": "The hour and the minutes must both match.",
+  "say": [
+   "Read the hour.",
+   "Read the minutes.",
+   "A and B show 6:35."
+  ],
+  "answer": "A and B show 6:35.",
+  "pic": {
+   "fp": "fbn9qu",
+   "make": [
+    ["Take a toy clock. Show 6 o'clock.", {"k": "gk", "p": [["clk", 6, 0]]}],
+    ["Turn the minute hand to 35. Count in 5s: 5, 10, ... At which number do you stop?", {"k": "gk", "p": [["clk", 6, 0, {"a": [0, 10]}]]}],
+    ["35 is at the 7. The hour hand moved past 6. This is 6:35.", {"k": "gk", "p": [["clk", 6, 35, {"a": [0, 35]}]]}],
+    ["Hold your clock beside A, B, C and D. Which clocks show the same time?", [{"k": "gk", "p": [["clk", 6, 35, {"r": 60}]]}, {"k": "own", "h": 250}]]
+   ],
+   "see": [
+    ["Look at the 4 clocks. We look for 6:35. That is 35 minutes after 6.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": []}],
+    ["Look at A and C. The red minute hands point to 7. How many minutes is that?", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203]]}],
+    ["Count in 5s to the 7: 5, 10, 15, 20, 25, 30, 35. It is 35 minutes.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24]]}],
+    ["Now look at the blue hour hands. Which number did each hand pass last?", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: ?", "r", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
+    ["On A, the hour hand passed 6. The hour is 6. Do the same for C.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 3, 0, 203, 203], ["ring", 3, 259, 203, 203], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
+    ["Look at B and D. The hour is before the dots. The minutes are after the dots.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 256, 85, 218, 118], ["ring", 256, 341, 218, 118], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
+    ["So check each clock. The hour must be 6. The minutes must be 35. Circle all of them.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why Tariq is wrong, and the right time.",
+  "steps": [
+   "6:05 is 5 minutes after 6. We need 5 minutes before 6.",
+   "It is not 6 yet. The hour is still 5.",
+   "A full hour is 60 minutes. Go back 5 minutes.",
+   "So 60 − 5 = 55. It is 5:55."
+  ],
+  "why": "5 minutes to 6 is before 6 o'clock. 6:05 is after 6 o'clock.",
+  "say": [
+   "It is not 6 yet.",
+   "60 − 5 = 55.",
+   "It is 5:55."
+  ],
+  "answer": "60 − 5 = 55. It is 5:55.",
+  "pic": {
+   "fp": "dvge8h",
+   "make": [
+    ["Take a toy clock. Show 6 o'clock.", {"k": "gk", "p": [["clk", 6, 0]]}],
+    ["Turn the minute hand back 5 minutes, from the 12 to the 11. This is 5 minutes to 6.", {"k": "gk", "p": [["clk", 5, 55, {"a": [60, 55]}]]}],
+    ["Now show Tariq's time, 6:05. The minute hand is past the 12.", {"k": "gk", "p": [["clk", 6, 5, {"a": [0, 5]}]]}],
+    ["Look at the 2 clocks. On which clock is it not 6 o'clock yet?", {"k": "gk", "p": [["row", ["clk", 5, 55, {"lab": "5 minutes to 6", "r": 84}], ["clk", 6, 5, {"lab": "6:05", "r": 84}], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at the clock. It shows 5 minutes to 6. It is not 6 o'clock yet.", {"k": "own"}],
+    ["Look at Tariq's time. 6:05 is 5 minutes after 6. Is it the same?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["clk", 6, 5, {"lab": "6:05", "r": 80}]]}]],
+    ["A full hour is 60 minutes. We need 5 minutes before 60. 60 − 5 = ?", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "jumps": [[60, 55, "− 5"]], "pts": [[55, "?", "r"]]}]],
+    ["Now look at the blue hour hand. It is not at 6 yet. Which hour is it still in?", {"k": "own", "marks": [["ring", 84, 100, 34, 48]]}],
+    ["So write 60 − 5. Then write the hour and the minutes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["60 − 5 = ?", "It is ? : ?"]}]]
+   ]
+  }
  }
 }

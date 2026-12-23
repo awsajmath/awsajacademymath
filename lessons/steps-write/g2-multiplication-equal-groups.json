@@ -190,5 +190,321 @@
    "Equal means the same."
   ],
   "answer": "Equal means the same."
+ },
+ "pre-0": {
+  "goal": "We find: how many counters are in the group.",
+  "steps": [
+   "Touch each counter one time.",
+   "Top row: 1, 2. Next row: 3, 4.",
+   "Count on with the last row.",
+   "So we count 5, 6. There are 6 counters in the group."
+  ],
+  "why": "Each counter gets one number. The last number tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5, 6.",
+   "There are 6 counters."
+  ],
+  "answer": "There are 6 counters in the group.",
+  "pic": {
+   "fp": "71d7ko",
+   "see": [
+    ["Look at the plate. There is 1 group of counters. We want to know how many.", {"k": "own", "crop": [-24, -2, 137, 93], "h": 300}],
+    ["Touch each counter one time. Start with the top row: 1, 2.", {"k": "own", "marks": [["t", -10, 24.2, "1", "b", 36], ["t", 99, 24.2, "2", "b", 36]], "crop": [-24, -2, 137, 93], "h": 300}],
+    ["Count on with the next row: 3, 4.", {"k": "own", "marks": [["t", -10, 24.2, "1", "b", 36], ["t", 99, 24.2, "2", "b", 36], ["t", -10, 44.5, "3", "b", 36], ["t", 99, 44.5, "4", "b", 36]], "crop": [-24, -2, 137, 93], "h": 300}],
+    ["So count the last row too. The last number you say is how many.", {"k": "own", "marks": [["t", -10, 24.2, "1", "b", 36], ["t", 99, 24.2, "2", "b", 36], ["t", -10, 44.5, "3", "b", 36], ["t", 99, 44.5, "4", "b", 36], ["t", 99, 64.8, "?", "b", 36]], "crop": [-24, -2, 137, 93], "h": 300}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: are the groups equal or not equal?",
+  "steps": [
+   "Count each plate: 4, 4 and 3.",
+   "Equal means the same number in every group.",
+   "3 is not the same as 4.",
+   "So the groups are not equal."
+  ],
+  "why": "All the groups must have the same number. One plate has fewer.",
+  "say": [
+   "4, 4 and 3.",
+   "3 is not the same as 4.",
+   "The groups are not equal."
+  ],
+  "answer": "The groups are not equal: 4, 4 and 3.",
+  "pic": {
+   "fp": "im6ci7",
+   "see": [
+    ["Look at the 3 plates. Equal groups have the same number on every plate.", {"k": "own"}],
+    ["Count the counters on each plate. How many are on each one?", {"k": "own", "marks": [["t", 34.5, 82, "?", "b", 30], ["t", 111.5, 82, "?", "b", 30], ["t", 188.5, 82, "?", "b", 30]], "crop": [0, 0, 223, 96]}],
+    ["The plates have 4, 4 and 3 counters.", {"k": "own", "marks": [["t", 34.5, 82, "4", "b", 30], ["t", 111.5, 82, "4", "b", 30], ["t", 188.5, 82, "3", "b", 30]], "crop": [0, 0, 223, 96]}],
+    ["So look at the 3 numbers. Are they all the same? Say equal or not equal.", [{"k": "own", "marks": [["t", 34.5, 82, "4", "b", 30], ["t", 111.5, 82, "4", "b", 30], ["t", 188.5, 82, "3", "b", 30]], "crop": [0, 0, 223, 96], "h": 200}, {"k": "cards", "items": ["equal", "not equal"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: which pictures have equal groups?",
+  "steps": [
+   "A: 2 and 2. The same number.",
+   "B: 3, 3 and 2. Not the same.",
+   "C: 4, 4 and 4. The same number.",
+   "D: 1 and 3. Not the same.",
+   "So circle A and C."
+  ],
+  "why": "Equal groups have the same number in every group. The color does not matter.",
+  "say": [
+   "Count each plate.",
+   "A: 2 and 2.",
+   "C: 4, 4 and 4.",
+   "A and C have equal groups."
+  ],
+  "answer": "A and C have equal groups.",
+  "pic": {
+   "fp": "1kg9ucv",
+   "make": [
+    ["Build A with counters on plates: 2 and 2. Build B: 3, 3 and 2.", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 2, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 2, {"k": "ring", "c": ["y"], "lab": ""}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 3, {"k": "ring", "c": ["g"], "lab": ""}], ["grp", 1, 3, {"k": "ring", "c": ["g"], "lab": ""}], ["grp", 1, 2, {"k": "ring", "c": ["g"], "lab": ""}]]]}],
+    ["Count the counters on each plate. How many are on each one?", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 2, {"k": "ring", "c": ["b"], "lab": "?"}], ["grp", 1, 2, {"k": "ring", "c": ["y"], "lab": "?"}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 3, {"k": "ring", "c": ["g"], "lab": "?"}], ["grp", 1, 3, {"k": "ring", "c": ["g"], "lab": "?"}], ["grp", 1, 2, {"k": "ring", "c": ["g"], "lab": "?"}]]]}],
+    ["A has 2 and 2. Color does not matter. B has 3, 3 and 2.", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 2, {"k": "ring", "c": ["b"], "lab": "2"}], ["grp", 1, 2, {"k": "ring", "c": ["y"], "lab": "2"}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 3, {"k": "ring", "c": ["g"], "lab": "3"}], ["grp", 1, 3, {"k": "ring", "c": ["g"], "lab": "3"}], ["grp", 1, 2, {"k": "ring", "c": ["g"], "lab": "2"}]]]}],
+    ["Now build C and D. Count each plate. Which picture has the same number on every plate?", {"k": "gk", "p": [["row", ["t", "C:", "n", 28], ["grp", 1, 4, {"k": "ring", "c": ["o"], "lab": "?"}], ["grp", 1, 4, {"k": "ring", "c": ["o"], "lab": "?"}], ["grp", 1, 4, {"k": "ring", "c": ["o"], "lab": "?"}]], ["row", ["t", "D:", "n", 28], ["grp", 1, 1, {"k": "ring", "c": ["b"], "lab": "?"}], ["grp", 1, 3, {"k": "ring", "c": ["b"], "lab": "?"}]]]}]
+   ],
+   "see": [
+    ["Look at the 4 pictures. Equal groups have the same number on every plate.", {"k": "own"}],
+    ["Count each plate in A. Count each plate in B.", {"k": "own", "marks": [["t", 47, -18, "?", "b", 30], ["t", 149, -18, "?", "b", 30], ["t", 313, -18, "?", "b", 30], ["t", 415, -18, "?", "b", 30], ["t", 517, -18, "?", "b", 30]], "crop": [-4, -36, 572, 184]}],
+    ["A has 2 and 2. B has 3, 3 and 2.", {"k": "own", "marks": [["t", 47, -18, "2", "b", 30], ["t", 149, -18, "2", "b", 30], ["t", 313, -18, "3", "b", 30], ["t", 415, -18, "3", "b", 30], ["t", 517, -18, "2", "b", 30]], "crop": [-4, -36, 572, 184]}],
+    ["Count each plate in C. Count each plate in D.", {"k": "own", "marks": [["fill", -4, 96, 572, 61, "w"], ["t", 47, 140, "?", "b", 30], ["t", 149, 140, "?", "b", 30], ["t", 251, 140, "?", "b", 30], ["t", 415, 140, "?", "b", 30], ["t", 517, 140, "?", "b", 30]], "crop": [-4, 115, 572, 191]}],
+    ["C has 4, 4 and 4. D has 1 and 3.", {"k": "own", "marks": [["fill", -4, 96, 572, 61, "w"], ["t", 47, 140, "4", "b", 30], ["t", 149, 140, "4", "b", 30], ["t", 251, 140, "4", "b", 30], ["t", 415, 140, "1", "b", 30], ["t", 517, 140, "3", "b", 30]], "crop": [-4, 115, 572, 191]}],
+    ["So look at the numbers in each picture. All the same? Circle the letter.", [{"k": "own", "marks": [["t", 47, -18, "2", "b", 30], ["t", 149, -18, "2", "b", 30], ["t", 313, -18, "3", "b", 30], ["t", 415, -18, "3", "b", 30], ["t", 517, -18, "2", "b", 30]], "crop": [-4, -36, 572, 184], "h": 170}, {"k": "own", "marks": [["fill", -4, 96, 572, 61, "w"], ["t", 47, 140, "4", "b", 30], ["t", 149, 140, "4", "b", 30], ["t", 251, 140, "4", "b", 30], ["t", 415, 140, "1", "b", 30], ["t", 517, 140, "3", "b", 30]], "crop": [-4, 115, 572, 191], "h": 170}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which picture goes with each card?",
+  "steps": [
+   "Count the groups first. Then count the dots in 1 group.",
+   "Top picture: 5 groups with 4 in each.",
+   "Middle picture: 4 groups with 5 in each.",
+   "Bottom picture: 4 groups with 4 in each.",
+   "So 4 groups of 5: middle. 4 groups of 4: bottom. 5 groups of 4: top."
+  ],
+  "why": "4 groups of 5 and 5 groups of 4 are different pictures.",
+  "say": [
+   "First, how many groups?",
+   "Then, how many in each?",
+   "4 groups of 5: the middle."
+  ],
+  "answer": "4 groups of 5: middle. 4 groups of 4: bottom. 5 groups of 4: top.",
+  "pic": {
+   "fp": "1ag39nm",
+   "make": [
+    ["Read the first card. Put out 4 cups. Put 5 counters in each cup.", {"k": "gk", "p": [["t", "4 groups of 5", "n", 26], ["grp", 4, 5, {"k": "ring", "c": ["g"]}]]}],
+    ["Change it to 4 groups of 4. How many counters do you take from each cup?", {"k": "gk", "p": [["t", "We want 4 groups of 4", "n", 26], ["grp", 4, 5, {"k": "ring", "c": ["g"]}]]}],
+    ["Take 1 from each cup. Now there are 4 groups of 4.", {"k": "gk", "p": [["t", "4 groups of 4", "n", 26], ["grp", 4, 4, {"k": "ring", "c": ["g"]}]]}],
+    ["Change it to 5 groups of 4. Add 1 more cup of 4.", {"k": "gk", "p": [["t", "5 groups of 4", "n", 26], ["grp", 5, 4, {"k": "ring", "c": ["g"]}]]}]
+   ],
+   "see": [
+    ["Read the cards. The first number is how many groups. The second is how many in each group.", {"k": "own", "crop": [-4, -4, 620, 452]}],
+    ["Top picture: count the groups. Then count the dots in 1 group.", {"k": "own", "marks": [["path", "M262,0 L482,0 L482,148 L262,148 Z", "o"], ["t", 552, 58, "? groups", "b", 22], ["t", 552, 90, "of ?", "b", 22]], "crop": [-4, -4, 620, 452]}],
+    ["The top picture has 5 groups. There are 4 dots in each group.", {"k": "own", "marks": [["path", "M262,0 L482,0 L482,148 L262,148 Z", "o"], ["t", 552, 58, "5 groups", "b", 22], ["t", 552, 90, "of 4", "b", 22]], "crop": [-4, -4, 620, 452]}],
+    ["Count the groups in the middle picture and in the bottom picture.", {"k": "own", "marks": [["path", "M262,148 L482,148 L482,296 L262,296 Z", "o"], ["path", "M262,296 L482,296 L482,444 L262,444 Z", "o"], ["t", 552, 58, "5 groups", "b", 22], ["t", 552, 90, "of 4", "b", 22], ["t", 552, 206, "? groups", "b", 22], ["t", 552, 238, "of ?", "b", 22], ["t", 552, 354, "? groups", "b", 22], ["t", 552, 386, "of ?", "b", 22]], "crop": [-4, -4, 620, 452]}],
+    ["Both have 4 groups. Now count the dots in 1 group of each picture.", {"k": "own", "marks": [["path", "M270,155 L334,155 L334,219 L270,219 Z", "o"], ["path", "M270,310 L327,310 L327,367 L270,367 Z", "o"], ["t", 552, 58, "5 groups", "b", 22], ["t", 552, 90, "of 4", "b", 22], ["t", 552, 206, "4 groups", "b", 22], ["t", 552, 238, "of ?", "b", 22], ["t", 552, 354, "4 groups", "b", 22], ["t", 552, 386, "of ?", "b", 22]], "crop": [-4, -4, 620, 452]}],
+    ["So find the card with the same words. Draw a line from each card to its picture.", {"k": "own", "marks": [["t", 552, 58, "5 groups", "b", 22], ["t", 552, 90, "of 4", "b", 22], ["t", 552, 206, "4 groups", "b", 22], ["t", 552, 238, "of ?", "b", 22], ["t", 552, 354, "4 groups", "b", 22], ["t", 552, 386, "of ?", "b", 22]], "crop": [-4, -4, 620, 452]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many counters are on the 5 plates altogether.",
+  "steps": [
+   "There are 5 plates. 5 is the number of groups.",
+   "There are 0 counters on each plate.",
+   "Add all the groups: 0 + 0 + 0 + 0 + 0.",
+   "So 5 × 0 = 0. Circle a) 0."
+  ],
+  "why": "The groups are empty. The number of plates is not the number of counters.",
+  "say": [
+   "5 groups of 0.",
+   "All the plates are empty.",
+   "0 altogether."
+  ],
+  "answer": "a) 0. 5 groups of 0 is 0.",
+  "pic": {
+   "fp": "2t7g3c",
+   "make": [
+    ["Put out 5 plates.", {"k": "gk", "p": [["grp", 5, 0, {"k": "ring"}]]}],
+    ["First, put 1 counter on each plate. How many counters altogether?", {"k": "gk", "p": [["grp", 5, 1, {"k": "ring"}], ["t", "altogether: ?", "n", 26]]}],
+    ["5 plates with 1 counter: 5 counters altogether.", {"k": "gk", "p": [["grp", 5, 1, {"k": "ring"}], ["t", "altogether: 5", "n", 26]]}],
+    ["Now take the counters off. 0 on each plate. How many counters altogether?", {"k": "gk", "p": [["grp", 5, 0, {"k": "ring"}], ["t", "altogether: ?", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at the 5 plates. Each plate is 1 group.", {"k": "own"}],
+    ["How many counters are on each plate? Write the number under each plate.", {"k": "own", "marks": [["t", 37, 88, "?", "b", 30], ["t", 119, 88, "?", "b", 30], ["t", 201, 88, "?", "b", 30], ["t", 283, 88, "?", "b", 30], ["t", 365, 88, "?", "b", 30]], "crop": [-3, -2, 408, 108]}],
+    ["There are 0 counters on each plate. This is 5 groups of 0.", {"k": "own", "marks": [["t", 37, 88, "0", "b", 30], ["t", 119, 88, "0", "b", 30], ["t", 201, 88, "0", "b", 30], ["t", 283, 88, "0", "b", 30], ["t", 365, 88, "0", "b", 30]], "crop": [-3, -2, 408, 108]}],
+    ["So count all the counters, not the plates. Circle a, b, c or d.", [{"k": "own", "marks": [["t", 37, 88, "0", "b", 30], ["t", 119, 88, "0", "b", 30], ["t", 201, 88, "0", "b", 30], ["t", 283, 88, "0", "b", 30], ["t", 365, 88, "0", "b", 30]], "crop": [-3, -2, 408, 108], "h": 160}, {"k": "cards", "items": ["a) 0", "b) 1", "c) 5", "d) 50"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: are the groups in A and in B equal?",
+  "steps": [
+   "Equal groups have the same number in every group.",
+   "A: 4, 4 and 4. The numbers are the same.",
+   "B: 2, 4 and 3. The numbers are not the same.",
+   "So A is equal. B is not equal."
+  ],
+  "why": "We count each group. Looking is not enough.",
+  "say": [
+   "A: 4, 4, 4. Equal.",
+   "B: 2, 4, 3. Not equal."
+  ],
+  "answer": "A is equal. B is not equal.",
+  "pic": {
+   "fp": "pldi9j",
+   "make": [
+    ["Build A on plates: 4, 4 and 4. Build B: 2, 4 and 3.", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 4, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 4, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 4, {"k": "ring", "c": ["b"], "lab": ""}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 2, {"k": "ring", "c": ["r"], "lab": ""}], ["grp", 1, 4, {"k": "ring", "c": ["r"], "lab": ""}], ["grp", 1, 3, {"k": "ring", "c": ["r"], "lab": ""}]]]}],
+    ["Take 1 counter from every plate. Do it again. Which plate in B is empty first?", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 4, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 4, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 4, {"k": "ring", "c": ["b"], "lab": ""}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 2, {"k": "ring", "c": ["r"], "lab": "?"}], ["grp", 1, 4, {"k": "ring", "c": ["r"], "lab": "?"}], ["grp", 1, 3, {"k": "ring", "c": ["r"], "lab": "?"}]]]}],
+    ["The plate with 2 is empty first. In A, do all the plates finish together?", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 2, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 2, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 2, {"k": "ring", "c": ["b"], "lab": ""}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 0, {"k": "ring", "c": ["r"], "lab": "empty"}], ["grp", 1, 2, {"k": "ring", "c": ["r"], "lab": ""}], ["grp", 1, 1, {"k": "ring", "c": ["r"], "lab": ""}]]]}]
+   ],
+   "see": [
+    ["Look at A and B. Equal groups have the same number on every plate.", {"k": "own", "h": 360}],
+    ["Count each plate in A. How many are on each one?", {"k": "own", "marks": [["t", 42, -17, "?", "b", 30], ["t", 134, -17, "?", "b", 30], ["t", 226, -17, "?", "b", 30]], "crop": [-60, -34, 388, 164]}],
+    ["A has 4, 4 and 4.", {"k": "own", "marks": [["t", 42, -17, "4", "b", 30], ["t", 134, -17, "4", "b", 30], ["t", 226, -17, "4", "b", 30]], "crop": [-60, -34, 388, 164]}],
+    ["Count each plate in B. How many are on each one?", {"k": "own", "marks": [["fill", -60, 90, 388, 50, "w"], ["t", 42, 127, "?", "b", 30], ["t", 134, 127, "?", "b", 30], ["t", 226, 127, "?", "b", 30]], "crop": [-60, 103, 388, 177]}],
+    ["B has 2, 4 and 3.", {"k": "own", "marks": [["fill", -60, 90, 388, 50, "w"], ["t", 42, 127, "2", "b", 30], ["t", 134, 127, "4", "b", 30], ["t", 226, 127, "3", "b", 30]], "crop": [-60, 103, 388, 177]}],
+    ["So look at the numbers. All the same? Circle equal or not equal for A and for B.", [{"k": "own", "marks": [["fill", 95, 86, 78, 56, "w"], ["fill", 95, 232, 78, 44, "w"], ["t", -26, 42, "A", "n", 30], ["t", -26, 186, "B", "n", 30], ["t", 42, -16, "4", "b", 30], ["t", 134, -16, "4", "b", 30], ["t", 226, -16, "4", "b", 30], ["t", 42, 128, "2", "b", 30], ["t", 134, 128, "4", "b", 30], ["t", 226, 128, "3", "b", 30]], "crop": [-60, -34, 388, 264], "h": 290}, {"k": "tab", "first": true, "head": ["", "circle one"], "rows": [["A", "equal / not equal"], ["B", "equal / not equal"]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which picture goes with each card?",
+  "steps": [
+   "Count the groups first. Then count the dots in 1 group.",
+   "Top picture: 4 groups with 3 in each.",
+   "Middle picture: 3 groups with 4 in each.",
+   "Bottom picture: 3 groups with 3 in each.",
+   "So 3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top."
+  ],
+  "why": "3 groups of 4 and 4 groups of 3 are different pictures.",
+  "say": [
+   "First, how many groups?",
+   "Then, how many in each?",
+   "3 groups of 4: the middle."
+  ],
+  "answer": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top.",
+  "pic": {
+   "fp": "1ag39nm",
+   "make": [
+    ["Read the first card. Put out 3 cups. Put 4 counters in each cup.", {"k": "gk", "p": [["t", "3 groups of 4", "n", 26], ["grp", 3, 4, {"k": "ring", "c": ["r"]}]]}],
+    ["Change it to 3 groups of 3. How many counters do you take from each cup?", {"k": "gk", "p": [["t", "We want 3 groups of 3", "n", 26], ["grp", 3, 4, {"k": "ring", "c": ["r"]}]]}],
+    ["Take 1 from each cup. Now there are 3 groups of 3.", {"k": "gk", "p": [["t", "3 groups of 3", "n", 26], ["grp", 3, 3, {"k": "ring", "c": ["r"]}]]}],
+    ["Change it to 4 groups of 3. Add 1 more cup of 3.", {"k": "gk", "p": [["t", "4 groups of 3", "n", 26], ["grp", 4, 3, {"k": "ring", "c": ["r"]}]]}]
+   ],
+   "see": [
+    ["Read the cards. The first number is how many groups. The second is how many in each group.", {"k": "own", "crop": [-4, -4, 600, 409]}],
+    ["Top picture: count the groups. Then count the dots in 1 group.", {"k": "own", "marks": [["path", "M262,0 L460,0 L460,133.6 L262,133.6 Z", "o"], ["t", 530, 51.8, "? groups", "b", 22], ["t", 530, 81.8, "of ?", "b", 22]], "crop": [-4, -4, 600, 409]}],
+    ["The top picture has 4 groups. There are 3 dots in each group.", {"k": "own", "marks": [["path", "M262,0 L460,0 L460,133.6 L262,133.6 Z", "o"], ["t", 530, 51.8, "4 groups", "b", 22], ["t", 530, 81.8, "of 3", "b", 22]], "crop": [-4, -4, 600, 409]}],
+    ["Count the groups in the middle picture and in the bottom picture.", {"k": "own", "marks": [["path", "M262,133.6 L460,133.6 L460,267.2 L262,267.2 Z", "o"], ["path", "M262,267.2 L460,267.2 L460,400.79999999999995 L262,400.79999999999995 Z", "o"], ["t", 530, 51.8, "4 groups", "b", 22], ["t", 530, 81.8, "of 3", "b", 22], ["t", 530, 185.4, "? groups", "b", 22], ["t", 530, 215.4, "of ?", "b", 22], ["t", 530, 319, "? groups", "b", 22], ["t", 530, 349, "of ?", "b", 22]], "crop": [-4, -4, 600, 409]}],
+    ["Both have 3 groups. Now count the dots in 1 group of each picture.", {"k": "own", "marks": [["path", "M270,172 L327,172 L327,229 L270,229 Z", "o"], ["path", "M270,305.6 L327,305.6 L327,362.6 L270,362.6 Z", "o"], ["t", 530, 51.8, "4 groups", "b", 22], ["t", 530, 81.8, "of 3", "b", 22], ["t", 530, 185.4, "3 groups", "b", 22], ["t", 530, 215.4, "of ?", "b", 22], ["t", 530, 319, "3 groups", "b", 22], ["t", 530, 349, "of ?", "b", 22]], "crop": [-4, -4, 600, 409]}],
+    ["So find the card with the same words. Draw a line from each card to its picture.", {"k": "own", "marks": [["t", 530, 51.8, "4 groups", "b", 22], ["t", 530, 81.8, "of 3", "b", 22], ["t", 530, 185.4, "3 groups", "b", 22], ["t", 530, 215.4, "of ?", "b", 22], ["t", 530, 319, "3 groups", "b", 22], ["t", 530, 349, "of ?", "b", 22]], "crop": [-4, -4, 600, 409]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 4 groups of 2 in the array.",
+  "steps": [
+   "1 counter and the one under it make a group of 2.",
+   "Circle 2 groups. 2 + 2 = 4.",
+   "Circle 1 more group. 4 + 2 = 6.",
+   "So circle the last group. 6 + 2 = 8. 2 + 2 + 2 + 2 = 8."
+  ],
+  "why": "An array is made of equal groups. Each group here has 2 counters.",
+  "say": [
+   "4 groups of 2.",
+   "2, 4, 6, 8.",
+   "8 altogether."
+  ],
+  "answer": "Circle 4 groups of 2. 2 + 2 + 2 + 2 = 8.",
+  "pic": {
+   "fp": "1xeej62",
+   "make": [
+    ["Put out 2 rows of 4 counters.", {"k": "gk", "p": [["row", ["arr", 2, 4]]]}],
+    ["Push 1 column to the side. It has 2 counters. It is 1 group of 2.", {"k": "gk", "p": [["row", ["arr", 2, 1], ["arr", 2, 3]]]}],
+    ["Push 1 more column to the side. 2 groups of 2: 2 + 2 = ?", {"k": "gk", "p": [["row", ["arr", 2, 1], ["arr", 2, 1], ["arr", 2, 2]]]}],
+    ["2 + 2 = 4. Push the other columns apart. How many counters in 4 groups of 2?", {"k": "gk", "p": [["row", ["arr", 2, 1], ["arr", 2, 1], ["arr", 2, 1], ["arr", 2, 1]]]}]
+   ],
+   "see": [
+    ["Look at the array. It has 2 rows. Find a group of 2: one counter and the one under it.", {"k": "own", "h": 300}],
+    ["Circle 1 group of 2. Then circle the next group. 2 + 2 = ?", {"k": "own", "marks": [["ring", 3, 2, 42, 92], ["ring", 51, 2, 42, 92], ["t", 24, 112, "2", "b", 30], ["t", 72, 112, "?", "b", 30]], "crop": [-3, -2, 198, 130], "h": 330}],
+    ["2 + 2 = 4. There are 4 counters in 2 groups.", {"k": "own", "marks": [["ring", 3, 2, 42, 92], ["ring", 51, 2, 42, 92], ["t", 24, 112, "2", "b", 30], ["t", 72, 112, "4", "b", 30]], "crop": [-3, -2, 198, 130], "h": 330}],
+    ["So circle 2 more groups of 2. Count on 2 each time. Write the total.", [{"k": "own", "marks": [["ring", 3, 2, 42, 92], ["ring", 51, 2, 42, 92], ["t", 24, 112, "2", "b", 30], ["t", 72, 112, "4", "b", 30], ["t", 168, 112, "?", "b", 30]], "crop": [-3, -2, 198, 130], "h": 330}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    3
+   ]
+  },
+  "note": "4 groups of 2 can also be circled along the rows: 2 pairs in each row. The total is the same."
+ },
+ "youdo-7": {
+  "goal": "We find: how many more counters to draw.",
+  "steps": [
+   "There are 5 groups of 3. We need 5 groups of 4.",
+   "3 + 1 = 4. Each group needs 1 more.",
+   "There are 5 groups. Draw 1 more in each group.",
+   "So 5 × 1 = 5. Faisal draws 5 more counters."
+  ],
+  "why": "The number of groups stays the same. Only the number in each group changes.",
+  "say": [
+   "Each group needs 1 more.",
+   "5 groups.",
+   "5 more counters."
+  ],
+  "answer": "Draw 1 more in each row. That is 5 more counters.",
+  "pic": {
+   "fp": "1pk8qcm",
+   "make": [
+    ["Put out 5 rows of 3 counters. Each row is 1 group of 3.", {"k": "gk", "p": [["arr", 5, 3]]}],
+    ["We want 4 in each group. Look at the top row. 3 + ? = 4", {"k": "gk", "p": [["cu", [[3, "r"], [1, "e"]], {"per": 11, "lab": "3 + ? = 4"}]]}],
+    ["3 + 1 = 4. Add 1 counter to the top row.", {"k": "gk", "p": [["cu", [[3, "r"], [1, "b"]], {"per": 11, "lab": "3 + 1 = 4"}]]}],
+    ["Do the same for every row. How many new counters do you put down?", {"k": "gk", "p": [["col", ["cu", [[3, "r"], [1, "b"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Look at the picture. There are 5 rows. Each row is a group of 3.", {"k": "own", "marks": [["ring", 3, 4, 98, 30]], "crop": [-45, -2, 230, 170], "h": 320}],
+    ["We need 5 groups of 4. Look at the top row. How many more does it need?", {"k": "own", "marks": [["ring", 3, 4, 130, 30], ["t", 115, 19, "?", "b", 28]], "crop": [-45, -2, 230, 170], "h": 320}],
+    ["1 more. 3 + 1 = 4. Draw 1 blue counter in the top row.", {"k": "own", "marks": [["ring", 3, 4, 130, 30], ["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"]], "crop": [-45, -2, 230, 170], "h": 320}],
+    ["So draw more counters in the other rows. Every row must have 4. Count the new counters.", {"k": "own", "marks": [["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"], ["t", 115, 147, "?", "b", 28]], "crop": [-45, -2, 230, 170], "h": 320}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: are the groups in A and in B equal?",
+  "steps": [
+   "Each group needs the same number.",
+   "A: 5, 5 and 5. The numbers are the same.",
+   "B: 4, 5 and 4. The numbers are not the same.",
+   "So A is equal. B is not equal because each group needs the same number."
+  ],
+  "why": "Equal groups have the same number in every group.",
+  "say": [
+   "A: 5, 5, 5. Equal.",
+   "B: 4, 5, 4. Not equal.",
+   "Each group needs the same number."
+  ],
+  "answer": "A is equal: 5, 5, 5. B is not equal: 4, 5, 4. Each group needs the same number.",
+  "pic": {
+   "fp": "1vxl4oo",
+   "make": [
+    ["Build A on plates: 5, 5 and 5. Build B: 4, 5 and 4.", {"k": "gk", "p": [["row", ["t", "A:", "n", 28], ["grp", 1, 5, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 5, {"k": "ring", "c": ["b"], "lab": ""}], ["grp", 1, 5, {"k": "ring", "c": ["b"], "lab": ""}]], ["row", ["t", "B:", "n", 28], ["grp", 1, 4, {"k": "ring", "c": ["r"], "lab": ""}], ["grp", 1, 5, {"k": "ring", "c": ["r"], "lab": ""}], ["grp", 1, 4, {"k": "ring", "c": ["r"], "lab": ""}]]]}],
+    ["Put the counters of each plate in B in a line. Are the 3 lines the same length?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"], [1, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]]}],
+    ["No. The line of 5 is 1 counter longer.", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]]}],
+    ["Now put the counters of each plate in A in a line. Are the 3 lines the same length?", {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]]}]
+   ],
+   "see": [
+    ["Look at A and B. Equal groups have the same number on every plate.", {"k": "own"}],
+    ["Count each plate in A. How many are on each one?", {"k": "own", "marks": [["t", 34.5, -15, "?", "b", 30], ["t", 111.5, -15, "?", "b", 30], ["t", 188.5, -15, "?", "b", 30]], "crop": [-3, -32, 492, 150]}],
+    ["A has 5, 5 and 5.", {"k": "own", "marks": [["t", 34.5, -15, "5", "b", 30], ["t", 111.5, -15, "5", "b", 30], ["t", 188.5, -15, "5", "b", 30]], "crop": [-3, -32, 492, 150]}],
+    ["Count each plate in B. How many are on each one?", {"k": "own", "marks": [["t", 34.5, -15, "5", "b", 30], ["t", 111.5, -15, "5", "b", 30], ["t", 188.5, -15, "5", "b", 30], ["t", 297.5, -15, "?", "b", 30], ["t", 374.5, -15, "?", "b", 30], ["t", 451.5, -15, "?", "b", 30]], "crop": [-3, -32, 492, 150]}],
+    ["B has 4, 5 and 4.", {"k": "own", "marks": [["t", 34.5, -15, "5", "b", 30], ["t", 111.5, -15, "5", "b", 30], ["t", 188.5, -15, "5", "b", 30], ["t", 297.5, -15, "4", "b", 30], ["t", 374.5, -15, "5", "b", 30], ["t", 451.5, -15, "4", "b", 30]], "crop": [-3, -32, 492, 150]}],
+    ["So circle equal or not equal for A and for B. Finish the sentence: “B is not equal because ...”", [{"k": "own", "marks": [["t", 34.5, -15, "5", "b", 30], ["t", 111.5, -15, "5", "b", 30], ["t", 188.5, -15, "5", "b", 30], ["t", 297.5, -15, "4", "b", 30], ["t", 374.5, -15, "5", "b", 30], ["t", 451.5, -15, "4", "b", 30]], "crop": [-3, -32, 492, 150]}, {"k": "tab", "first": true, "head": ["", "circle one"], "rows": [["A", "equal / not equal"], ["B", "equal / not equal"]]}]]
+   ]
+  }
  }
 }

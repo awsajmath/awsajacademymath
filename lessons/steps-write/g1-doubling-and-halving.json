@@ -296,5 +296,123 @@
    "The numbers are 7 and 10."
   ],
   "answer": "7 and 10. Double 7 = 14. Half of 10 = 5."
+ },
+ "pre-2": {
+  "goal": "We decide: are the 2 parts equal?",
+  "steps": [
+   "Count the top part: 4.",
+   "Count the bottom part: 2.",
+   "Equal parts have the same number.",
+   "So 4 and 2 are not equal. Circle No."
+  ],
+  "why": "2 counters on top have no match.",
+  "say": [
+   "The top part has 4.",
+   "The bottom part has 2.",
+   "They are not equal."
+  ],
+  "answer": "No. 4 and 2 are not equal.",
+  "pic": {
+   "fp": "r7rwkl",
+   "see": [
+    ["Look at the top part. Look at the bottom part.", {"k": "own"}],
+    ["Match 1 counter on top with 1 counter below.", {"k": "own", "marks": [["line", 24, 34, 24, 58, "r"], ["line", 54, 34, 54, 58, "r"]]}],
+    ["So are the 2 parts equal? Circle Yes or No.", [{"k": "own", "marks": [["line", 24, 34, 24, 58, "r"], ["line", 54, 34, 54, 58, "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: which picture shows doubling.",
+  "steps": [
+   "Double means the same number again.",
+   "A has 4 red and 2 yellow. This is not the same.",
+   "B has 4 red and 4 yellow. This is the same.",
+   "So B shows doubling. Double 4 is 4 + 4 = 8. Circle B."
+  ],
+  "why": "Double means 2 equal parts.",
+  "say": [
+   "Double 4 is 4 and 4.",
+   "B shows 4 and 4.",
+   "B shows doubling."
+  ],
+  "answer": "B shows doubling: 4 and 4 more make 8.",
+  "pic": {
+   "fp": "7ezh18",
+   "make": [
+    ["Make picture A. Put out 4 red counters. Add 2 yellow.", {"k": "gk", "p": [["col", ["t", "A", "n", 26], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[2, "y"]], {"per": 11}]]]}],
+    ["Make picture B. Put out 4 red counters. Add 4 yellow.", {"k": "gk", "p": [["col", ["t", "B", "n", 26], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]]}],
+    ["Double means the same number again. Match red and yellow in A and B.", {"k": "gk", "p": [["row", ["col", ["t", "A", "n", 26], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[2, "y"]], {"per": 11}]], ["col", ["t", "B", "n", 26], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]], {"gap": 60}]]}]
+   ],
+   "see": [
+    ["Look at picture A. Look at picture B.", {"k": "own"}],
+    ["Each picture starts with 4 red. Double means add the same number again.", {"k": "own", "marks": [["path", "M36 -2H206V72H36Z", "b"], ["path", "M36 86H206V160H36Z", "b"]], "crop": [-4, -8, 466, 174]}],
+    ["Look at A. How many yellow counters are added?", {"k": "own", "marks": [["path", "M287 -2H457V72H287Z", "b"]], "crop": [-4, -8, 466, 174]}],
+    ["Look at B. How many yellow counters are added?", {"k": "own", "marks": [["path", "M287 86H457V160H287Z", "b"]], "crop": [-4, -8, 466, 174]}],
+    ["So where are red and yellow the same? Circle A or B.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: which picture shows halving.",
+  "steps": [
+   "Halving makes 2 equal parts.",
+   "A has 4 and 4. These are equal.",
+   "B has 5 and 3. These are not equal.",
+   "So A shows halving. Half of 8 is 4. Circle A."
+  ],
+  "why": "Half means 2 equal parts, not just 2 parts.",
+  "say": [
+   "Half means 2 equal parts.",
+   "4 and 4 are equal.",
+   "A shows halving."
+  ],
+  "answer": "A shows halving: 8 makes 4 and 4.",
+  "pic": {
+   "fp": "ktlg2z",
+   "make": [
+    ["Take 8 counters. Put them in 1 row.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}]]}],
+    ["Make picture A. Put 4 on top and 4 below.", {"k": "gk", "p": [["col", ["t", "A", "n", 26], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]]}],
+    ["Make picture B. Put 5 on top and 3 below.", {"k": "gk", "p": [["col", ["t", "B", "n", 26], ["cu", [[5, "b"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]]}],
+    ["Half means 2 equal parts. Match the counters in A and B.", {"k": "gk", "p": [["row", ["col", ["t", "A", "n", 26], ["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]], ["col", ["t", "B", "n", 26], ["cu", [[5, "b"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Look at picture A. Look at picture B.", {"k": "own"}],
+    ["Each picture starts with 8. Half means 2 equal parts.", {"k": "own", "marks": [["path", "M36 16H206V90H36Z", "b"], ["path", "M36 133H206V207H36Z", "b"]], "crop": [-4, -8, 470, 232]}],
+    ["Look at the 2 parts in A. Count each part.", {"k": "own", "marks": [["path", "M285 -3H449V109H285Z", "b"]], "crop": [-4, -8, 470, 232]}],
+    ["Look at the 2 parts in B. Count each part.", {"k": "own", "marks": [["path", "M285 121H459V219H285Z", "b"]], "crop": [-4, -8, 470, 232]}],
+    ["So where are the 2 parts equal? Circle A or B.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["A", "B"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is Amir correct?",
+  "steps": [
+   "Half of Khadija's number is 6.",
+   "The number has 2 equal parts: 6 and 6.",
+   "Amir halved 6. That gives 3, not Khadija's number.",
+   "So Amir is not correct. Circle No. 6 + 6 = 12. Khadija's number is 12."
+  ],
+  "why": "Half is 6, so the number is double 6.",
+  "say": [
+   "Half of the number is 6.",
+   "6 and 6 make 12.",
+   "Khadija's number is 12."
+  ],
+  "answer": "No. Khadija's number is 12.",
+  "pic": {
+   "fp": "o4jjbj",
+   "make": [
+    ["Khadija says half is 6. Put 6 counters on 1 plate.", {"k": "gk", "p": [["grp", 1, 6, {"lab": ["half"]}]]}],
+    ["The other half is the same. How many go on plate 2?", {"k": "gk", "p": [["row", ["grp", 1, 6, {"lab": ["half"]}], ["grp", 1, 0, {"lab": ["half"], "t": "?"}], {"gap": 30}]]}],
+    ["Fill plate 2. Count all the counters. Is it 3, like Amir says?", "="]
+   ],
+   "see": [
+    ["Read what Khadija says. Then read what Amir says.", {"k": "own"}],
+    ["Half is 1 of 2 equal parts. One part is 6.", [{"k": "own", "marks": [["path", "M1 1H235V51H1Z", "b"]], "h": 150, "crop": [-4, -4, 244, 120]}, {"k": "bar", "rows": [{"lab": "Khadija", "top": "?", "parts": [[6, "6"], [6, "?", "w"]]}]}]],
+    ["The other part is the same. Khadija's number is both parts.", [{"k": "own", "marks": [["path", "M1 1H235V51H1Z", "b"]], "h": 150, "crop": [-4, -4, 244, 120]}, {"k": "bar", "rows": [{"lab": "Khadija", "top": "?", "parts": [[6, "6"], [6, "6"]]}]}]],
+    ["Amir says 3. Is it as long as both parts?", [{"k": "own", "marks": [["path", "M1 59H205V111H1Z", "g"]], "h": 150, "crop": [-4, -4, 244, 120]}, {"k": "bar", "rows": [{"lab": "Khadija", "top": "?", "parts": [[6, "6"], [6, "6"]]}, {"lab": "Amir", "parts": [[3, "3", "g"]]}]}]],
+    ["So circle Yes or No. Then write Khadija's number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "6 + 6 = [?]", 34]]}]]
+   ]
+  }
  }
 }

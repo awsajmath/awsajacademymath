@@ -312,5 +312,92 @@
    "A circle below, a heart above."
   ],
   "answer": "A circle in the square under the star; a heart in the square over the star."
+ },
+ "pre-0": {
+  "goal": "We find: the higher balloon.",
+  "steps": [
+   "Look at the red balloon and the blue balloon.",
+   "Draw a line across the top of each balloon.",
+   "Look at the 2 lines. Which is further up?",
+   "So the red balloon is higher. Circle it."
+  ],
+  "why": "Higher means further up.",
+  "say": [
+   "Higher means further up.",
+   "The red balloon is higher."
+  ],
+  "answer": "The red balloon is higher.",
+  "pic": {
+   "fp": "10w8t84",
+   "see": [
+    ["Look at the 2 balloons.", {"k": "own", "crop": [-10, -6, 300, 318]}],
+    ["Draw a line across the top of each balloon.", {"k": "own", "crop": [-10, -6, 300, 318], "marks": [["line", 20, 14, 260, 14, "r"], ["line", 20, 124, 260, 124, "b"]]}],
+    ["So circle the balloon that is further up.", {"k": "own", "crop": [-10, -6, 300, 318]}]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the top cube and the bottom cube.",
+  "steps": [
+   "The top cube is the highest.",
+   "The bottom cube is the lowest.",
+   "So color the top cube red and the bottom cube blue."
+  ],
+  "why": "Top is the highest place. Bottom is the lowest place.",
+  "say": [
+   "The top is the highest.",
+   "The bottom is the lowest."
+  ],
+  "answer": "The top cube is red. The bottom cube is blue.",
+  "pic": {
+   "fp": "156xlab",
+   "make": [
+    ["Build a tower of 4 white cubes.", {"k": "own", "crop": [-90, -6, 304, 276]}],
+    ["Touch the highest cube. It is the top.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", -4, 36, 26, 36, "r"], ["t", -32, 36, "top", "r", 30]]}],
+    ["Touch the lowest cube. It is the bottom.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", -4, 36, 26, 36, "r"], ["t", -32, 36, "top", "r", 30], ["arrow", -4, 228, 26, 228, "b"], ["t", -44, 228, "bottom", "b", 30]]}]
+   ],
+   "see": [
+    ["Look at the tower. Point up. Point down.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 120, 120, 14, "k"], ["arrow", 120, 144, 120, 250, "k"], ["t", 152, 30, "up", "k", 30], ["t", 160, 236, "down", "k", 30]]}],
+    ["Go up. Stop at the last cube. This is the top.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 228, 120, 36, "r"], ["path", "M30,4 h64 v64 h-64 Z", "r"], ["t", -10, 36, "top", "r", 30]]}],
+    ["Go down. Stop at the last cube. This is the bottom.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 36, 120, 228, "b"], ["path", "M30,196 h64 v64 h-64 Z", "b"], ["t", -26, 228, "bottom", "b", 30]]}],
+    ["So color the top cube and the bottom cube.", [{"k": "own", "crop": [-90, -6, 304, 276], "h": 230}, {"k": "cards", "items": ["top: red", "bottom: blue"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is the green cube above the red cube?",
+  "steps": [
+   "The red cube is at the top.",
+   "The green cube is lower than the red cube.",
+   "Lower means below, not above.",
+   "So the green cube is below the red cube. Circle False."
+  ],
+  "why": "Above means higher up. Below means lower down.",
+  "say": [
+   "Above means higher up.",
+   "Green is lower than red.",
+   "Green is below red."
+  ],
+  "answer": "False. The green cube is below the red cube. It is above the yellow cube.",
+  "pic": {
+   "fp": "1hxfnz7",
+   "make": [
+    ["Put down the yellow cube. Put green on it.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["fill", 28, 0, 70, 66.7, "w"]]}],
+    ["Put the red cube on the green cube.", {"k": "own", "crop": [-70, -4, 264, 208]}],
+    ["Touch the red cube. Now touch the green cube.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["dot", 62, 36, "k"], ["dot", 62, 100, "k"]]}]
+   ],
+   "see": [
+    ["Read what Talal says. Look at the tower.", {"k": "own", "crop": [-70, -4, 264, 208]}],
+    ["Find the green cube. Find the red cube.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["t", 134, 36, "red", "r", 30], ["t", 144, 100, "green", "g", 30], ["arrow", 112, 36, 97, 36, "k"], ["arrow", 114, 100, 97, 100, "k"]]}],
+    ["Above means higher up. Go from red to green. Is it up or down?", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["arrow", 14, 36, 14, 100, "k"], ["t", 134, 36, "red", "r", 30], ["t", 144, 100, "green", "g", 30]]}],
+    ["So circle True or False.", [{"k": "own", "crop": [-70, -4, 264, 208], "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

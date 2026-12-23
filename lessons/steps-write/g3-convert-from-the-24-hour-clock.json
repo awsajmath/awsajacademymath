@@ -109,24 +109,54 @@
    "12:30 is 12:30 p.m.",
    "Dalal is not right."
   ],
-  "answer": "False. 12:30 is 12:30 p.m."
+  "answer": "False. 12:30 is 12:30 p.m.",
+  "pic": {
+   "fp": "vt6yft",
+   "make": [
+    ["Make a paper line for 1 day. It has 24 hours. Fold it in half to find noon.", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[0, "midnight", "n"], [12, "noon", "n"], [24, "midnight", "n"]]}],
+    ["Write a.m. on the first half. Write p.m. on the second half.", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "jumps": [[0, 12, "a.m."], [12, 24, "p.m."]]}],
+    ["Put your finger on 12, noon. Move 30 minutes on. Which half are you in?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12.5, "12:30", "r"]], "jumps": [[0, 12, "a.m."], [12, 24, "p.m."]]}]
+   ],
+   "see": [
+    ["Look at the clock. It is a 24-hour clock. It shows 12:30.", {"k": "own"}],
+    ["Look at the 24 hours of a day. 0 is midnight. 12 is noon.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[0, "midnight", "n"], [12, "noon", "n"], [24, "midnight", "n"]]}]],
+    ["Before noon is a.m. Noon and after is p.m.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "jumps": [[0, 12, "a.m."], [12, 24, "p.m."]]}]],
+    ["Find 12:30 on the line. Then find 30 minutes after midnight. Are they the same time?", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12.5, "12:30", "g"], [0.5, "12:30 a.m.", "o"]]}]],
+    ["So is 12:30 on this clock 12:30 a.m.? Circle True or False.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We find: where the hands go for 19:50.",
   "steps": [
-   "19 is 13 or more. Jump back 12 hours: 19 − 12 = 7.",
+   "19 is more than 12. Take away 12 hours: 19 − 12 = 7.",
    "19:50 is 7:50 p.m.",
-   "50 minutes: the long hand is on the 10.",
-   "The short hand is nearly at 8.",
+   "Count in 5s to 50. That is 10 jumps of 5.",
+   "7:50 is almost 8 o'clock.",
    "So draw the long hand on 10 and the short hand nearly at 8."
   ],
-  "why": "19:50 is 7:50 p.m.: 50 minutes is the 10, and 7:50 is almost 8 o’clock.",
+  "why": "19:50 is 7:50 p.m. The long hand shows the minutes. The short hand shows the hour.",
   "say": [
    "19 − 12 = 7.",
    "19:50 is 7:50 p.m.",
-   "Long hand on 10."
+   "The long hand is on 10."
   ],
-  "answer": "19:50 is 7:50 p.m.: the long hand is on 10, the short hand nearly at 8."
+  "answer": "19:50 is 7:50 p.m.: the long hand is on 10, the short hand nearly at 8.",
+  "pic": {
+   "fp": "1g08l8d",
+   "make": [
+    ["Look at the hour, 19. Count on from 12: 13 is 1 o'clock, 14 is 2 o'clock.", {"k": "tab", "head": ["24-hour clock", "13", "14", "15", "16", "17", "18", "19"], "rows": [["12-hour clock", "1", "2", "3", "4", "5", "6", "?"]], "first": true}],
+    ["Take a clock with hands. Set the short hand to that hour. Put the long hand on 12.", {"k": "gk", "p": [["clk", 7, 0]]}],
+    ["Turn the long hand. Count in 5s. It shows 30 minutes now. Go on to 50 minutes. Watch the short hand move too.", {"k": "gk", "p": [["clk", 7, 30, {"a": [0, 30]}]]}]
+   ],
+   "see": [
+    ["Look at the time, 19:50. The clock has no hands yet.", {"k": "own"}],
+    ["Change the hour first. 19 is more than 12. Jump back 12 hours.", [{"k": "own", "marks": [["ring", 4, 66, 250, 104]], "h": 130}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 19, 24], "jumps": [[19, 7, "− 12"]], "ask": [7]}]],
+    ["Now the minutes. Count in 5s from 12. Keep going to 50.", {"k": "own", "marks": [["t", 444.0, 3.0, "5", "r", 20], ["t", 485.0, 44.0, "10", "r", 20], ["t", 500.0, 100.0, "15", "r", 20], ["t", 485.0, 156.0, "20", "r", 20], ["t", 444.0, 197.0, "25", "r", 20], ["t", 388.0, 212.0, "30", "r", 20]], "crop": [-4, -30, 560, 290]}],
+    ["The short hand moves between 2 numbers. Look at these 2 other times.", {"k": "clock", "times": ["4:10", "4:50"], "names": ["4:10: just past 4", "4:50: nearly at 5"]}],
+    ["So draw the long hand for 50 minutes. Then draw the short hand.", {"k": "own"}]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: the arrival time as a 12-hour time.",
@@ -228,19 +258,34 @@
  "youdo-5": {
   "goal": "We find: where the hands go for 14:25.",
   "steps": [
-   "14 is 13 or more. Jump back 12 hours: 14 − 12 = 2.",
+   "14 is more than 12. Take away 12 hours: 14 − 12 = 2.",
    "14:25 is 2:25 p.m.",
-   "25 minutes: the long hand is on the 5.",
-   "The short hand is just past 2.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25.",
+   "2:25 is after 2 o'clock and before 3 o'clock.",
    "So draw the long hand on 5 and the short hand just past 2."
   ],
-  "why": "14:25 is 2:25 p.m.: 25 minutes is the 5, and 2:25 is just after 2 o’clock.",
+  "why": "14:25 is 2:25 p.m. The long hand shows the minutes. The short hand shows the hour.",
   "say": [
    "14 − 12 = 2.",
    "14:25 is 2:25 p.m.",
-   "Long hand on 5."
+   "The long hand is on 5."
   ],
-  "answer": "14:25 is 2:25 p.m.: the long hand is on 5, the short hand just past 2."
+  "answer": "14:25 is 2:25 p.m.: the long hand is on 5, the short hand just past 2.",
+  "pic": {
+   "fp": "1g08gyi",
+   "make": [
+    ["Look at the hour, 14. Count on from 12: 13 is 1 o'clock. What is 14?", {"k": "tab", "head": ["24-hour clock", "13", "14"], "rows": [["12-hour clock", "1", "?"]], "first": true}],
+    ["Take a clock with hands. Set the short hand to that hour. Put the long hand on 12.", {"k": "gk", "p": [["clk", 2, 0]]}],
+    ["Turn the long hand. Count in 5s. It shows 10 minutes now. Go on to 25 minutes. Watch the short hand move too.", {"k": "gk", "p": [["clk", 2, 10, {"a": [0, 10]}]]}]
+   ],
+   "see": [
+    ["Look at the time, 14:25. The clock has no hands yet.", {"k": "own"}],
+    ["Change the hour first. 14 is more than 12. Jump back 12 hours.", [{"k": "own", "marks": [["ring", 4, 66, 250, 104]], "h": 130}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 14, 24], "jumps": [[14, 2, "− 12"]], "ask": [2]}]],
+    ["Now the minutes. Count in 5s from 12. Keep going to 25.", {"k": "own", "marks": [["t", 444.0, 3.0, "5", "r", 20], ["t", 485.0, 44.0, "10", "r", 20]], "crop": [-4, -30, 560, 290]}],
+    ["The short hand moves between 2 numbers. Look at these 2 other times.", {"k": "clock", "times": ["4:10", "4:50"], "names": ["4:10: just past 4", "4:50: nearly at 5"]}],
+    ["So draw the long hand for 25 minutes. Then draw the short hand.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the end time of lunch as a 12-hour time.",

@@ -20,11 +20,9 @@
   "goal": "We find: the unit fractions.",
   "steps": [
    "A unit fraction has 1 on top.",
-   "Look at the top number of each fraction.",
-   "1/2: 1 on top. Circle it.",
-   "1/4: 1 on top. Circle it.",
-   "3/4: 3 on top. Do not circle it.",
-   "So circle 1/2 and 1/4."
+   "2/3 has 2 on top. Do not circle it.",
+   "3/4 has 3 on top. Do not circle it.",
+   "So circle 1/2 and 1/4. They have 1 on top."
   ],
   "why": "1/2 and 1/4 have 1 on top, so they are unit fractions.",
   "say": [
@@ -33,7 +31,25 @@
    "I circle 1 half",
    "and 1 fourth."
   ],
-  "answer": "1/2 and 1/4 are the unit fractions."
+  "answer": "1/2 and 1/4 are the unit fractions.",
+  "pic": {
+   "fp": "14vjrek",
+   "make": [
+    ["Fold paper strips for the first 2 cards.", {"k": "frac", "items": [[0, 2], [0, 3]]}],
+    ["Color the top number of parts: 1 and 2.", {"k": "frac", "items": [[1, 2, "1/2"], [2, 3, "2/3"]]}],
+    ["Count the colored parts on each strip. Which strip has only 1?", "="],
+    ["Fold strips for 1/4 and 3/4. How many parts will you color?", {"k": "frac", "items": [[0, 4, "1/4"], [0, 4, "3/4"]]}]
+   ],
+   "see": [
+    ["Read the fractions on the cards.", {"k": "own"}],
+    ["Look at 1/2. How many parts are shaded?", [{"k": "own", "marks": [["ring", 2, 2, 68, 100]], "h": 130}, {"k": "frac", "items": [[1, 2, "1/2"]]}]],
+    ["1 part is shaded. The top number is 1.", [{"k": "own", "marks": [["ring", 22, 10, 28, 38]], "h": 130}, {"k": "frac", "items": [[1, 2, "1/2"]]}]],
+    ["Look at 2/3. How many parts are shaded?", [{"k": "own", "marks": [["ring", 84, 2, 68, 100]], "h": 130}, {"k": "frac", "items": [[2, 3, "2/3"]]}]],
+    ["2 parts are shaded. The top number is 2.", [{"k": "own", "marks": [["ring", 104, 10, 28, 38]], "h": 130}, {"k": "frac", "items": [[2, 3, "2/3"]]}]],
+    ["Now look at the top number on each card.", {"k": "own", "marks": [["ring", 22, 10, 28, 38], ["ring", 104, 10, 28, 38], ["ring", 186, 10, 28, 38], ["ring", 268, 10, 28, 38]]}],
+    ["So circle each card with 1 on top.", {"k": "own"}]
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: the fraction of the triangle that Amir shades.",
@@ -73,10 +89,8 @@
  "ido-2": {
   "goal": "We find: each fraction, and what is the same.",
   "steps": [
-   "Count the equal parts of each shape: 2, 3, 4.",
-   "Each shape has 1 part shaded.",
-   "Write 1/2, 1/3 and 1/4.",
-   "Look at the top numbers: all are 1.",
+   "Count the equal parts: A has 2, B has 3, C has 4.",
+   "1 part is shaded in each shape.",
    "More equal parts means each part is smaller.",
    "So the fractions are 1/2, 1/3 and 1/4. All have 1 on top."
   ],
@@ -84,10 +98,27 @@
   "say": [
    "All have 1 on top.",
    "More equal parts",
-   "means smaller parts.",
-   "1 half is greater than 1 fourth."
+   "means smaller parts."
   ],
-  "answer": "The fractions are 1/2, 1/3 and 1/4, and all have 1 on top."
+  "answer": "The fractions are 1/2, 1/3 and 1/4, and all have 1 on top.",
+  "pic": {
+   "fp": "1uyfl97",
+   "make": [
+    ["Fold 3 paper strips: 2 parts, 3 parts, 4 parts.", {"k": "frac", "items": [[0, 2], [0, 3], [0, 4]]}],
+    ["Color 1 part of each strip.", {"k": "frac", "items": [[1, 2, ""], [1, 3, ""], [1, 4, ""]]}],
+    ["How many parts are colored on each strip?", "="],
+    ["Only 1 part of each strip. Which colored part is smallest?", "="]
+   ],
+   "see": [
+    ["Look at shapes A, B and C.", {"k": "own"}],
+    ["Look at A. How many equal parts? How many are shaded?", {"k": "own", "marks": [["path", "M6 2H100V160H6Z", "o"]]}],
+    ["A has 2 equal parts. 1 part is shaded.", {"k": "own", "marks": [["path", "M6 2H100V160H6Z", "o"], ["t", 53, 42, "1", "b", 26], ["t", 53, 118, "2", "b", 26]]}],
+    ["Look at B and C. How many equal parts?", {"k": "own", "marks": [["path", "M138 2H232V160H138Z", "o"], ["path", "M270 2H364V160H270Z", "o"]]}],
+    ["B has 3 equal parts. C has 4 equal parts.", {"k": "own", "marks": [["path", "M138 2H232V160H138Z", "o"], ["path", "M270 2H364V160H270Z", "o"], ["t", 185, 29, "1", "b", 28], ["t", 185, 79, "2", "b", 28], ["t", 185, 129, "3", "b", 28], ["t", 317, 23, "1", "b", 28], ["t", 317, 60, "2", "b", 28], ["t", 317, 98, "3", "b", 28], ["t", 317, 135, "4", "b", 28]]}],
+    ["Look at the shaded parts. How many in each shape?", {"k": "own", "marks": [["ring", 5, 1, 96, 80], ["ring", 137, 1, 96, 55], ["ring", 269, 1, 96, 43]]}],
+    ["So write 3 fractions. Say what is the same.", [{"k": "own", "h": 210}, {"k": "eq", "rows": ["A: ?/2     B: ?/3     C: ?/4"]}]]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: are the parts equal?",
@@ -136,7 +167,24 @@
    "2 fourths has 2 on top.",
    "I circle No."
   ],
-  "answer": "No, 2/4 is not a unit fraction."
+  "answer": "No, 2/4 is not a unit fraction.",
+  "pic": {
+   "fp": "2bxsb3",
+   "make": [
+    ["Fold a paper circle into 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Color 2 parts.", {"k": "frac", "items": [[2, 4, ""]], "as": "circle"}],
+    ["Make a unit fraction too. Color only 1 part.", {"k": "frac", "items": [[2, 4, "2/4"], [1, 4, "1/4", "g"]], "as": "circle"}],
+    ["Look at both circles. Are they the same?", "="]
+   ],
+   "see": [
+    ["Look at the circle. It has 4 equal parts.", {"k": "own"}],
+    ["How many parts are shaded?", {"k": "own", "marks": [["t", 82, 42, "1", "b", 28], ["t", 82, 82, "?", "b", 28]]}],
+    ["2 parts are shaded.", {"k": "own", "marks": [["t", 82, 42, "1", "b", 28], ["t", 82, 82, "2", "b", 28]]}],
+    ["Look at these unit fractions. How many parts are shaded?", [{"k": "own", "h": 170}, {"k": "frac", "items": [[1, 2, "1/2", "g"], [1, 3, "1/3", "g"]], "as": "circle"}]],
+    ["A unit fraction has 1 part shaded.", "="],
+    ["So look at 2/4 again. Circle Yes or No.", [{"k": "own", "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is 1/4 a unit fraction?",
@@ -153,7 +201,24 @@
    "1 fourth has 1 on top.",
    "I circle Yes."
   ],
-  "answer": "Yes, 1/4 is a unit fraction."
+  "answer": "Yes, 1/4 is a unit fraction.",
+  "pic": {
+   "fp": "1eazm0x",
+   "make": [
+    ["Fold a paper circle into 4 equal parts.", {"k": "frac", "items": [[0, 4, ""]], "as": "circle"}],
+    ["Color 1 part.", {"k": "frac", "items": [[1, 4, ""]], "as": "circle"}],
+    ["Look at the 4 parts. Are they the same size?", "="],
+    ["Look at the top number of 1/4. What does it count?", {"k": "frac", "items": [[1, 4, "1/4"]], "as": "circle"}]
+   ],
+   "see": [
+    ["Look at the circle. Are the 4 parts equal?", {"k": "own"}],
+    ["The parts are equal. How many are shaded?", {"k": "own", "marks": [["t", 82, 42, "?", "b", 28]]}],
+    ["1 part is shaded.", {"k": "own", "marks": [["t", 82, 42, "1", "b", 28]]}],
+    ["Look at these unit fractions. What is the top number?", [{"k": "own", "h": 170}, {"k": "frac", "items": [[1, 2, "1/2", "g"], [1, 3, "1/3", "g"]], "as": "circle"}]],
+    ["A unit fraction has 1 on top.", "="],
+    ["So look at 1/4 again. Circle Yes or No.", [{"k": "own", "h": 210}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: 2 equal parts of the square, and the fraction for 1 part.",
@@ -243,11 +308,9 @@
   "goal": "We find: the unit fractions.",
   "steps": [
    "A unit fraction has 1 on top.",
-   "1/2: 1 on top. Circle it.",
-   "1/4: 1 on top. Circle it.",
-   "1/3: 1 on top. Circle it.",
-   "3/4: 3 on top. Do not circle it.",
-   "So circle 1/2, 1/4 and 1/3."
+   "2/3 has 2 on top. Do not circle it.",
+   "3/4 has 3 on top. Do not circle it.",
+   "So circle 1/2, 1/4 and 1/3. They have 1 on top."
   ],
   "why": "1/2, 1/4 and 1/3 each have 1 on top, so they are unit fractions.",
   "say": [
@@ -256,16 +319,33 @@
    "I circle 1 half, 1 fourth",
    "and 1 third."
   ],
-  "answer": "1/2, 1/4 and 1/3 are the unit fractions."
+  "answer": "1/2, 1/4 and 1/3 are the unit fractions.",
+  "pic": {
+   "fp": "14vjrek",
+   "make": [
+    ["Fold paper strips for the first 3 cards.", {"k": "frac", "items": [[0, 2], [0, 3], [0, 4]]}],
+    ["Color the top number of parts: 1, 2 and 3.", {"k": "frac", "items": [[1, 2, "1/2"], [2, 3, "2/3"], [3, 4, "3/4"]]}],
+    ["Count the colored parts on each strip. Which strip has only 1?", "="],
+    ["Fold strips for 1/4 and 1/3. How many parts will you color?", {"k": "frac", "items": [[0, 4, "1/4"], [0, 3, "1/3"]]}]
+   ],
+   "see": [
+    ["Read the fractions on the cards.", {"k": "own"}],
+    ["Look at 1/2. How many parts are shaded?", [{"k": "own", "marks": [["ring", 2, 2, 68, 100]], "h": 130}, {"k": "frac", "items": [[1, 2, "1/2"]]}]],
+    ["1 part is shaded. The top number is 1.", [{"k": "own", "marks": [["ring", 22, 10, 28, 38]], "h": 130}, {"k": "frac", "items": [[1, 2, "1/2"]]}]],
+    ["Look at 2/3. How many parts are shaded?", [{"k": "own", "marks": [["ring", 84, 2, 68, 100]], "h": 130}, {"k": "frac", "items": [[2, 3, "2/3"]]}]],
+    ["2 parts are shaded. The top number is 2.", [{"k": "own", "marks": [["ring", 104, 10, 28, 38]], "h": 130}, {"k": "frac", "items": [[2, 3, "2/3"]]}]],
+    ["Now look at the top number on each card.", {"k": "own", "marks": [["ring", 22, 10, 28, 38], ["ring", 104, 10, 28, 38], ["ring", 186, 10, 28, 38], ["ring", 268, 10, 28, 38], ["ring", 350, 10, 28, 38]]}],
+    ["So circle each card with 1 on top.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the fraction that is circled.",
   "steps": [
    "Count the groups, not the balls: 3.",
-   "Check: each group has 2 balls, so the groups are equal.",
+   "Each group has 2 balls. The groups are equal.",
    "1 group is circled.",
-   "Write 1 on top and 3 on the bottom.",
-   "So 1/3 (one third) of the balls is circled."
+   "So 1 of 3 equal groups is circled. Write 1/3."
   ],
   "why": "1 of the 3 equal groups is circled, so it is 1/3 of the balls.",
   "say": [
@@ -273,7 +353,24 @@
    "1 group is 1 third",
    "of the balls."
   ],
-  "answer": "1/3 of the balls is circled."
+  "answer": "1/3 of the balls is circled.",
+  "pic": {
+   "fp": "1ds55f6",
+   "make": [
+    ["Put out 3 plates. Put 2 counters on each.", {"k": "grp", "n": 3, "each": 2}],
+    ["Put a string round 1 plate.", {"k": "grp", "n": 3, "each": 2, "ring": [0]}],
+    ["Count the plates, not the counters. How many plates?", {"k": "grp", "n": 3, "each": 2, "ring": [0], "names": ["1", "?", "?"]}],
+    ["There are 3 equal groups.", {"k": "grp", "n": 3, "each": 2, "ring": [0], "names": ["1", "2", "3"]}]
+   ],
+   "see": [
+    ["Look at the groups. Each group has 2 balls.", {"k": "own", "crop": [-8, -8, 260, 134]}],
+    ["Count the groups, not the balls. How many?", {"k": "own", "marks": [["t", 38, 134, "1", "b", 28], ["t", 122, 134, "?", "b", 28], ["t", 206, 134, "?", "b", 28]], "crop": [-8, -8, 260, 158]}],
+    ["There are 3 equal groups.", {"k": "own", "marks": [["t", 38, 134, "1", "b", 28], ["t", 122, 134, "2", "b", 28], ["t", 206, 134, "3", "b", 28]], "crop": [-8, -8, 260, 158]}],
+    ["Find the thick black line. How many groups are circled?", {"k": "own", "marks": [["ring", -6, -7, 88, 132]], "crop": [-12, -12, 268, 164]}],
+    ["1 group is circled.", {"k": "own", "marks": [["ring", -6, -7, 88, 132], ["t", 38, 134, "1", "b", 28]], "crop": [-12, -12, 268, 164]}],
+    ["So write circled groups on top, all groups below.", [{"k": "own", "h": 190, "crop": [-8, -8, 260, 134]}, {"k": "eq", "rows": ["?/?"], "size": 44}]]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: 4 equal parts of the square, and the fraction for 1 part.",
@@ -308,7 +405,24 @@
    "2 thirds has 2 on top.",
    "Nouf is not right."
   ],
-  "answer": "No, Nouf is not right: 2/3 is not a unit fraction."
+  "answer": "No, Nouf is not right: 2/3 is not a unit fraction.",
+  "pic": {
+   "fp": "bopnpt",
+   "make": [
+    ["Fold a paper strip into 3 equal parts.", {"k": "frac", "items": [[0, 3]]}],
+    ["Color 2 parts. This is 2/3.", {"k": "frac", "items": [[2, 3, "2/3"]]}],
+    ["Make a unit fraction too. Color only 1 part.", {"k": "frac", "items": [[2, 3, "2/3"], [1, 3, "1/3", "g"]]}],
+    ["Look at both strips. Are they the same?", "="]
+   ],
+   "see": [
+    ["Look at the bar. It has 3 equal parts.", {"k": "own"}],
+    ["How many parts are shaded?", {"k": "own", "marks": [["t", 44, 44, "1", "b", 28], ["t", 124, 44, "?", "b", 22]]}],
+    ["2 parts are shaded.", {"k": "own", "marks": [["t", 44, 44, "1", "b", 28], ["t", 124, 44, "2", "b", 28]]}],
+    ["Look at these unit fractions. What is the top number?", [{"k": "own", "h": 130}, {"k": "frac", "items": [[1, 2, "1/2", "g"], [1, 4, "1/4", "g"]]}]],
+    ["A unit fraction has 1 on top.", "="],
+    ["So look at 2/3 again. Is Nouf right? Circle Yes or No.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 + 7 = ?",
@@ -354,5 +468,77 @@
    "60 + 2 = 62."
   ],
   "answer": "60 + 2 = 62."
+ },
+ "warm-1": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Start at 1 side.",
+   "Go round. Count each side once.",
+   "So the shape has 6 sides."
+  ],
+  "why": "Each straight edge is 1 side.",
+  "say": [
+   "A side is a straight edge.",
+   "1, 2, 3, 4, 5, 6.",
+   "It has 6 sides."
+  ],
+  "answer": "The shape has 6 sides.",
+  "pic": {
+   "fp": "1f7uwva",
+   "see": [
+    ["Look at the shape. A side is a straight edge.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"]], "crop": [-40, -26, 208, 160]}],
+    ["Start here. Put a finger on side 1.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, -10, "1", "r", 28]], "crop": [-40, -26, 208, 160]}],
+    ["Go round to the next side. This is side 2.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 64, -10, "1", "r", 28], ["t", 124, 24, "2", "r", 28]], "crop": [-40, -26, 208, 160]}],
+    ["So count each side once. Stop at side 1. Write how many.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 64, -10, "1", "r", 28], ["t", 124, 24, "2", "r", 28], ["t", 126, 90, "?", "b", 28]], "crop": [-40, -26, 208, 160]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Each jump is 10.",
+   "Count in 10s to the mark before the arrow: 80.",
+   "So 80 + 10 = 90. The arrow is on 90."
+  ],
+  "why": "The marks go up in 10s.",
+  "say": [
+   "Each jump is 10.",
+   "80 and 10 more is 90.",
+   "The arrow is on 90."
+  ],
+  "answer": "The arrow is on 90.",
+  "pic": {
+   "fp": "k6c9q3",
+   "see": [
+    ["Look at the number line. Find the red arrow.", {"k": "own", "marks": [["fill", 352, 78, 28, 26, "w"], ["t", 366, 91, "?", "b", 28], ["ring", 350, 3, 32, 48]]}],
+    ["Jump from 0 to 10. How big is the jump?", {"k": "own", "marks": [["fill", 352, 78, 28, 26, "w"], ["t", 366, 91, "?", "b", 28], ["path", "M24 48Q43.0 24 62 48", "r"], ["t", 43.0, 17.943749999999998, "?", "b", 26]], "crop": [0, -20, 428, 126]}],
+    ["Each jump is 10.", {"k": "own", "marks": [["fill", 352, 78, 28, 26, "w"], ["t", 366, 91, "?", "b", 28], ["path", "M24 48Q43.0 24 62 48", "r"], ["t", 43.0, 22.8925, "10", "b", 26], ["path", "M62 48Q81.0 24 100 48", "r"], ["t", 81.0, 22.8925, "10", "b", 26]], "crop": [0, -20, 428, 126]}],
+    ["So count in 10s to the arrow. Write the number.", {"k": "own", "marks": [["fill", 352, 78, 28, 26, "w"], ["t", 366, 91, "?", "b", 28], ["path", "M24 48Q43.0 24 62 48", "r"], ["t", 43.0, 22.8925, "10", "b", 26], ["path", "M62 48Q81.0 24 100 48", "r"], ["t", 81.0, 22.8925, "10", "b", 26], ["path", "M100 48Q119.0 24 138 48", "r"], ["t", 119.0, 22.8925, "10", "b", 26], ["path", "M138 48Q157.0 24 176 48", "r"], ["t", 157.0, 22.8925, "10", "b", 26], ["path", "M176 48Q195.0 24 214 48", "r"], ["t", 195.0, 22.8925, "10", "b", 26], ["path", "M214 48Q233.0 24 252 48", "r"], ["t", 233.0, 22.8925, "10", "b", 26], ["path", "M252 48Q271.0 24 290 48", "r"], ["t", 271.0, 22.8925, "10", "b", 26], ["path", "M290 48Q309.0 24 328 48", "r"], ["t", 309.0, 22.8925, "10", "b", 26]], "crop": [0, -20, 428, 126]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many equal parts.",
+  "steps": [
+   "All the parts are the same size.",
+   "Touch each part once. Count them.",
+   "So there are 4 equal parts."
+  ],
+  "why": "Equal parts are the same size.",
+  "say": [
+   "The parts are the same size.",
+   "1, 2, 3, 4.",
+   "There are 4 equal parts."
+  ],
+  "answer": "There are 4 equal parts.",
+  "pic": {
+   "fp": "183l0y2",
+   "see": [
+    ["Look at the big triangle. It is cut into parts.", {"k": "own", "marks": [["path", "M69 4L134 116.6H4Z", "r"]]}],
+    ["Look at 2 of the parts. Are they the same size?", {"k": "own", "marks": [["path", "M69 4L101.5 60.3H36.5Z", "r"], ["path", "M101.5 60.3L134 116.6H69Z", "g"]]}],
+    ["They are the same size. The parts are equal.", {"k": "own", "marks": [["path", "M69 4L101.5 60.3H36.5Z", "r"], ["path", "M101.5 60.3L134 116.6H69Z", "g"], ["t", 69, 43, "=", "b", 28], ["t", 101.5, 99, "=", "b", 28]]}],
+    ["So count each part once. Write how many.", {"k": "own", "marks": [["t", 69, 43, "1", "b", 28], ["t", 101.5, 99, "2", "b", 28]]}]
+   ]
+  }
  }
 }

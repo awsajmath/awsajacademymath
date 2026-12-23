@@ -265,5 +265,177 @@
    "Quarter past is after."
   ],
   "answer": "The order is quarter to 4, 4 o’clock, quarter past 4."
+ },
+ "warm-2": {
+  "goal": "We find: how many quarters make a whole.",
+  "steps": [
+   "The circle has equal parts.",
+   "Each part is 1 quarter.",
+   "Count the parts: 1, 2, 3 ...",
+   "So 4 quarters make a whole."
+  ],
+  "why": "A quarter is 1 of 4 equal parts.",
+  "say": [
+   "Count the equal parts.",
+   "4 quarters make 1 whole."
+  ],
+  "answer": "4 quarters make a whole.",
+  "pic": {
+   "fp": "1k5dgm9",
+   "see": [
+    ["Look at the whole circle. The parts are equal.", {"k": "own"}],
+    ["Point to 1 part. It is 1 quarter.", {"k": "own", "marks": [["path", "M48 48L48 4A44 44 0 0 1 92 48Z", "r"], ["t", 70, 26, "1", "n", 36]]}],
+    ["So count all the quarters. Write how many make a whole.", {"k": "own", "marks": [["t", 70, 26, "1", "n", 36], ["t", 70, 70, "?", "r", 30], ["t", 26, 70, "?", "r", 30], ["t", 26, 26, "?", "r", 30]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: is 1 quarter of the circle shaded?",
+  "steps": [
+   "There are 4 equal parts.",
+   "4 equal parts are quarters.",
+   "1 part is shaded.",
+   "So 1 quarter is shaded. Circle yes."
+  ],
+  "why": "1 of the 4 equal parts is shaded. That is 1 quarter.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 quarter is shaded."
+  ],
+  "answer": "Yes, 1 quarter of the circle is shaded.",
+  "pic": {
+   "fp": "1di6nvs",
+   "see": [
+    ["Look at the circle. How many equal parts?", {"k": "own"}],
+    ["4 equal parts. They are quarters.", {"k": "own", "marks": [["t", 61.0, 23.0, "1", "n", 36], ["t", 61.0, 61.0, "2", "n", 36], ["t", 23.0, 61.0, "3", "n", 36], ["t", 23.0, 23.0, "4", "n", 36]]}],
+    ["How many parts are shaded?", {"k": "own", "marks": [["path", "M42 42L42 4A38 38 0 0 1 80 42Z", "r"]]}],
+    ["1 part is shaded.", {"k": "own", "marks": [["path", "M42 42L42 4A38 38 0 0 1 80 42Z", "r"], ["t", 61.0, 23.0, "1", "n", 36]]}],
+    ["So circle yes or no.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the number on the right side of the clock.",
+  "steps": [
+   "12 is at the top.",
+   "Go round a quarter of the way, to the right side.",
+   "So the number on the right side is 3. Circle 3."
+  ],
+  "why": "3 is a quarter of the way round from 12.",
+  "say": [
+   "12 is at the top.",
+   "3 is on the right side."
+  ],
+  "answer": "The number on the right side is 3.",
+  "pic": {
+   "fp": "1kkjs8c",
+   "see": [
+    ["Point to 12 at the top.", {"k": "own", "marks": [["ring", 83.0, 18.0, 34, 32]], "crop": [-10, -10, 220, 220]}],
+    ["Go round to the right side. It is a quarter of the way.", {"k": "own", "marks": [["ring", 83.0, 18.0, 34, 32], ["path", "M100.0 -1.0A101 101 0 0 1 201.0 100.0", "g"]], "crop": [-10, -10, 220, 220]}],
+    ["So circle the number on the right side.", {"k": "own", "marks": [["path", "M100.0 -1.0A101 101 0 0 1 201.0 100.0", "g"]], "crop": [-10, -10, 220, 220]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the clock that shows quarter to 5.",
+  "steps": [
+   "Quarter to: the long hand is on 9.",
+   "On B and C, the long hand is on 3. That is quarter past.",
+   "Quarter to 5: the short hand is just before 5.",
+   "So circle A. It shows quarter to 5."
+  ],
+  "why": "At quarter to 5, 1 quarter of an hour is left to 5 o’clock.",
+  "say": [
+   "The long hand is on 9.",
+   "The short hand is before 5.",
+   "A shows quarter to 5."
+  ],
+  "answer": "Clock A shows quarter to 5.",
+  "pic": {
+   "fp": "1g0acin",
+   "make": [
+    ["Set your clock to 5 o’clock.", {"k": "gk", "p": [["clk", 5, 0]]}],
+    ["Turn the long hand back 1 quarter. Where will it stop?", {"k": "clock", "times": ["5:00"], "shade": [45, 60]}],
+    ["It stops on 9. This is quarter to 5.", {"k": "clock", "times": ["4:45"], "shade": [45, 60]}],
+    ["Look at the short hand. Is it at 5?", {"k": "gk", "p": [["clk", 4, 45]]}],
+    ["Not yet. It is just before 5.", {"k": "gk", "p": [["clk", 4, 45, {"lab": "just before 5"}]]}]
+   ],
+   "see": [
+    ["Look at the 3 clocks.", {"k": "own", "crop": [-8, -10, 704, 256]}],
+    ["Quarter to: 1 quarter is left to 12. Which number is that?", [{"k": "own", "crop": [-8, -10, 704, 256]}, {"k": "gk", "p": [["clk", 5, 0, {"a": [45, 60], "lab": "1 quarter to 12"}]]}]],
+    ["It is 9. Is the long red hand on 9 on each clock?", {"k": "own", "marks": [["ring", 21.0, 84.0, 34, 32], ["ring", 261.0, 84.0, 34, 32], ["ring", 501.0, 84.0, 34, 32]], "crop": [-8, -10, 704, 256]}],
+    ["Now look at the short blue hand. Is it just before 5?", {"k": "own", "marks": [["ring", 120.0, 141.2, 34, 32], ["ring", 360.0, 141.2, 34, 32], ["ring", 600.0, 141.2, 34, 32]], "crop": [-8, -10, 704, 256]}],
+    ["So circle the clock that shows quarter to 5.", {"k": "own", "crop": [-8, -10, 704, 256]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the clocks that show quarter past.",
+  "steps": [
+   "Quarter past: the long hand is on 3.",
+   "A: the long hand is on 3. Yes.",
+   "B: the long hand is on 9. No.",
+   "C: the long hand is on 3. Yes.",
+   "D: the long hand is on 12. No.",
+   "So circle A and C."
+  ],
+  "why": "At quarter past, the long hand is a quarter of the way round, on 3.",
+  "say": [
+   "Look at the long hand.",
+   "On 3 is quarter past.",
+   "I circle A and C."
+  ],
+  "answer": "A and C show quarter past.",
+  "pic": {
+   "fp": "14g0sh6",
+   "make": [
+    ["Set your clock to 1 o’clock.", {"k": "gk", "p": [["clk", 1, 0]]}],
+    ["Turn the long hand 1 quarter round. Where will it stop?", {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 15]}]]}],
+    ["It stops on 3. This is quarter past 1.", {"k": "gk", "p": [["clk", 1, 15, {"a": [0, 15]}]]}],
+    ["Now turn the long hand to 9. Is it still quarter past?", {"k": "gk", "p": [["clk", 1, 45]]}],
+    ["No. The long hand is on 9. This is quarter to.", {"k": "gk", "p": [["clk", 1, 45, {"a": [45, 60], "lab": "quarter to 2"}]]}]
+   ],
+   "see": [
+    ["Look at the 4 clocks. Point to 3 on each clock.", {"k": "own", "marks": [["ring", 153.0, 84.0, 34, 32], ["ring", 393.0, 84.0, 34, 32], ["ring", 633.0, 84.0, 34, 32], ["ring", 873.0, 84.0, 34, 32]], "crop": [-6, -6, 940, 252]}],
+    ["Clock A. Is the long red hand on 3?", [{"k": "own", "marks": [["ring", 3, -1, 202, 202]], "h": 130, "crop": [-6, -6, 940, 252]}, {"k": "own", "marks": [["ring", 153.0, 84.0, 34, 32]], "crop": [-2, -4, 212, 208], "h": 230}]],
+    ["Clock B. Is the long red hand on 3?", [{"k": "own", "marks": [["ring", 243, -1, 202, 202]], "h": 130, "crop": [-6, -6, 940, 252]}, {"k": "own", "marks": [["ring", 393.0, 84.0, 34, 32]], "crop": [238, -4, 212, 208], "h": 230}]],
+    ["Clock C. Is the long red hand on 3?", [{"k": "own", "marks": [["ring", 483, -1, 202, 202]], "h": 130, "crop": [-6, -6, 940, 252]}, {"k": "own", "marks": [["ring", 633.0, 84.0, 34, 32]], "crop": [478, -4, 212, 208], "h": 230}]],
+    ["Clock D. Is the long red hand on 3?", [{"k": "own", "marks": [["ring", 723, -1, 202, 202]], "h": 130, "crop": [-6, -6, 940, 252]}, {"k": "own", "marks": [["ring", 873.0, 84.0, 34, 32]], "crop": [718, -4, 212, 208], "h": 230}]],
+    ["So circle all the clocks with the long hand on 3.", {"k": "own", "crop": [-6, -6, 940, 252]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the right time, and why Joud is wrong.",
+  "steps": [
+   "The long hand is not on 3. It is not quarter past.",
+   "1 quarter is left to 12. It is quarter to.",
+   "The short hand is just before the next hour.",
+   "So it is quarter to 4, because the minute hand points to 9."
+  ],
+  "why": "The short hand shows the hour. The long hand shows quarter to.",
+  "say": [
+   "The long hand is on 9.",
+   "The short hand is before 4.",
+   "It is quarter to 4."
+  ],
+  "answer": "It is quarter to 4 because the minute hand points to 9.",
+  "pic": {
+   "fp": "1qe18v1",
+   "make": [
+    ["Make Joud’s time. Set your clock to 9 o’clock.", {"k": "gk", "p": [["clk", 9, 0]]}],
+    ["Turn the long hand 1 quarter round. Where will it stop?", {"k": "gk", "p": [["clk", 9, 0, {"a": [0, 15]}]]}],
+    ["It stops on 3. This is quarter past 9.", {"k": "gk", "p": [["clk", 9, 15, {"a": [0, 15]}]]}],
+    ["Look at the clock on the card. Is it the same?", [{"k": "gk", "p": [["clk", 9, 15, {"lab": "quarter past 9", "r": 75}]]}, {"k": "own", "h": 190}]]
+   ],
+   "see": [
+    ["Read what Joud says. Look at the clock.", {"k": "own"}],
+    ["Quarter past: the long hand is on 3. Is it on 3 here?", {"k": "own", "marks": [["ring", 149.0, 84.0, 34, 32], ["ring", 19, 84, 78, 32]]}],
+    ["No. 1 quarter is left to 12. It is quarter to.", {"k": "own", "marks": [["path", "M-1.0 100.0A101 101 0 0 1 100.0 -1.0", "g"]], "crop": [-10, -10, 220, 220]}],
+    ["Look at the short blue hand. Which number comes next?", {"k": "own", "marks": [["ring", 102, 94, 50, 36]]}],
+    ["So write the next hour. Then write where the long hand points.", [{"k": "own", "h": 220}, {"k": "eq", "rows": ["quarter to ?", "points to ?"], "size": 28}]]
+   ]
+  }
  }
 }

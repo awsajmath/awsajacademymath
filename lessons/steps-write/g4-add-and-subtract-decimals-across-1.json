@@ -326,47 +326,9 @@
   "pic": {
    "fp": "375wfy",
    "see": [
-    [
-     "This frame is 1 whole. It has 10 squares. Each square is 1 tenth.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 5,
-      "on": 0,
-      "as": "sq",
-      "top": "1 whole"
-     }
-    ],
-    [
-     "0.8 is 8 tenths. Shade 8 squares.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 5,
-      "on": 8,
-      "as": "sq",
-      "top": "1 whole"
-     }
-    ],
-    [
-     "So count the empty squares. Write that many tenths as a decimal.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 8,
-       "as": "sq",
-       "top": "1 whole"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "0.8 + ? = 1"
-       ]
-      }
-     ]
-    ]
+    ["This frame is 1 whole. It has 10 squares. Each square is 1 tenth.", {"k": "arr", "r": 2, "c": 5, "on": 0, "as": "sq", "top": "1 whole"}],
+    ["0.8 is 8 tenths. Shade 8 squares.", {"k": "arr", "r": 2, "c": 5, "on": 8, "as": "sq", "top": "1 whole"}],
+    ["So count the empty squares. Write that many tenths as a decimal.", [{"k": "arr", "r": 2, "c": 5, "on": 8, "as": "sq", "top": "1 whole"}, {"k": "eq", "rows": ["0.8 + ? = 1"]}]]
    ]
   }
  },
@@ -388,183 +350,15 @@
   "pic": {
    "fp": "lza7mh",
    "make": [
-    [
-     "Each square is 0.1. A full frame is 1 whole. Put 9 tenths in the first frame.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 9,
-       "as": "sq"
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 0,
-       "as": "sq"
-      }
-     ]
-    ],
-    [
-     "Put 4 tenths in the second frame.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 9,
-       "as": "sq"
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 4,
-       "as": "sq"
-      }
-     ]
-    ],
-    [
-     "Move 1 tenth to fill the first frame. Now you have 1 whole and more tenths.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 10,
-       "as": "sq"
-      },
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 5,
-       "on": 3,
-       "as": "sq"
-      }
-     ]
-    ]
+    ["Each square is 0.1. A full frame is 1 whole. Put 9 tenths in the first frame.", [{"k": "arr", "r": 2, "c": 5, "on": 9, "as": "sq"}, {"k": "arr", "r": 2, "c": 5, "on": 0, "as": "sq"}]],
+    ["Put 4 tenths in the second frame.", [{"k": "arr", "r": 2, "c": 5, "on": 9, "as": "sq"}, {"k": "arr", "r": 2, "c": 5, "on": 4, "as": "sq"}]],
+    ["Move 1 tenth to fill the first frame. Now you have 1 whole and more tenths.", [{"k": "arr", "r": 2, "c": 5, "on": 10, "as": "sq"}, {"k": "arr", "r": 2, "c": 5, "on": 3, "as": "sq"}]]
    ],
    "see": [
-    [
-     "Start at 0.9. Jump 0.1. You land on 1.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.5,
-      "step": 0.1,
-      "lab": [
-       0,
-       0.5,
-       0.9,
-       1,
-       1.5
-      ],
-      "pts": [
-       [
-        0.9,
-        "start"
-       ]
-      ],
-      "jumps": [
-       [
-        0.9,
-        1,
-        "0.1"
-       ]
-      ]
-     }
-    ],
-    [
-     "0.4 is 0.1 and 0.3. Jump the 0.3 that is left.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0.9,
-        1,
-        "0.1"
-       ],
-       [
-        1,
-        1.3,
-        "0.3"
-       ]
-      ],
-      "ask": [
-       1.3
-      ]
-     }
-    ],
-    [
-     "Now find Khawla's 0.13 on the line. It is near 0. Is it more than 0.9?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        0.9,
-        "start"
-       ],
-       [
-        0.13,
-        "0.13",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Write the correct sum.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 1.5,
-       "step": 0.1,
-       "lab": [
-        0,
-        0.5,
-        0.9,
-        1,
-        1.5
-       ],
-       "pts": [
-        [
-         0.9,
-         "start"
-        ],
-        [
-         0.13,
-         "0.13",
-         "r"
-        ]
-       ],
-       "jumps": [
-        [
-         0.9,
-         1,
-         "0.1"
-        ],
-        [
-         1,
-         1.3,
-         "0.3"
-        ]
-       ],
-       "ask": [
-        1.3
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "0.9 + 0.1 = 1",
-        "0.9 + 0.4 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Start at 0.9. Jump 0.1. You land on 1.", {"k": "line", "lo": 0, "hi": 1.5, "step": 0.1, "lab": [0, 0.5, 0.9, 1, 1.5], "pts": [[0.9, "start"]], "jumps": [[0.9, 1, "0.1"]]}],
+    ["0.4 is 0.1 and 0.3. Jump the 0.3 that is left.", {"+": 1, "jumps": [[0.9, 1, "0.1"], [1, 1.3, "0.3"]], "ask": [1.3]}],
+    ["Now find Khawla's 0.13 on the line. It is near 0. Is it more than 0.9?", {"+": 1, "pts": [[0.9, "start"], [0.13, "0.13", "r"]]}],
+    ["So circle True or False. Write the correct sum.", [{"k": "line", "lo": 0, "hi": 1.5, "step": 0.1, "lab": [0, 0.5, 0.9, 1, 1.5], "pts": [[0.9, "start"], [0.13, "0.13", "r"]], "jumps": [[0.9, 1, "0.1"], [1, 1.3, "0.3"]], "ask": [1.3]}, {"k": "eq", "rows": ["0.9 + 0.1 = 1", "0.9 + 0.4 = ?"]}]]
    ]
   }
  },
@@ -587,308 +381,16 @@
   "pic": {
    "fp": "1f7vhct",
    "make": [
-    [
-     "Cut a paper strip for 1 whole. Under it put strips for 0.6 and 0.5. Compare the ends.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1",
-        "parts": [
-         [
-          1,
-          "1 whole",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "parts": [
-         [
-          0.6,
-          "0.6",
-          "o"
-         ],
-         [
-          0.5,
-          "0.5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Do the same with 0.3 and 0.6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1",
-        "parts": [
-         [
-          1,
-          "1 whole",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "parts": [
-         [
-          0.6,
-          "0.6",
-          "o"
-         ],
-         [
-          0.5,
-          "0.5",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "B",
-        "parts": [
-         [
-          0.3,
-          "0.3",
-          "o"
-         ],
-         [
-          0.6,
-          "0.6",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now 0.75 and 0.3, then 0.45 and 0.5. Which strips go past 1 whole?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1",
-        "parts": [
-         [
-          1,
-          "1 whole",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "parts": [
-         [
-          0.6,
-          "0.6",
-          "o"
-         ],
-         [
-          0.5,
-          "0.5",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "B",
-        "parts": [
-         [
-          0.3,
-          "0.3",
-          "o"
-         ],
-         [
-          0.6,
-          "0.6",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "C",
-        "parts": [
-         [
-          0.75,
-          "0.75",
-          "o"
-         ],
-         [
-          0.3,
-          "0.3",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "D",
-        "parts": [
-         [
-          0.45,
-          "0.45",
-          "o"
-         ],
-         [
-          0.5,
-          "0.5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip for 1 whole. Under it put strips for 0.6 and 0.5. Compare the ends.", {"k": "bar", "rows": [{"lab": "1", "parts": [[1, "1 whole", "n"]]}, {"lab": "A", "parts": [[0.6, "0.6", "o"], [0.5, "0.5", "g"]]}]}],
+    ["Do the same with 0.3 and 0.6.", {"k": "bar", "rows": [{"lab": "1", "parts": [[1, "1 whole", "n"]]}, {"lab": "A", "parts": [[0.6, "0.6", "o"], [0.5, "0.5", "g"]]}, {"lab": "B", "parts": [[0.3, "0.3", "o"], [0.6, "0.6", "g"]]}]}],
+    ["Now 0.75 and 0.3, then 0.45 and 0.5. Which strips go past 1 whole?", {"k": "bar", "rows": [{"lab": "1", "parts": [[1, "1 whole", "n"]]}, {"lab": "A", "parts": [[0.6, "0.6", "o"], [0.5, "0.5", "g"]]}, {"lab": "B", "parts": [[0.3, "0.3", "o"], [0.6, "0.6", "g"]]}, {"lab": "C", "parts": [[0.75, "0.75", "o"], [0.3, "0.3", "g"]]}, {"lab": "D", "parts": [[0.45, "0.45", "o"], [0.5, "0.5", "g"]]}]}]
    ],
    "see": [
-    [
-     "Draw 0.6 + 0.5 as 2 jumps from 0. The yellow part is more than 1.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.05,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.6,
-        "0.6"
-       ],
-       [
-        0.6,
-        1.1,
-        "0.5"
-       ]
-      ],
-      "shade": [
-       [
-        1,
-        1.2,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 0.3 + 0.6. Does it go past 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.05,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.3,
-        "0.3"
-       ],
-       [
-        0.3,
-        0.9,
-        "0.6"
-       ]
-      ],
-      "shade": [
-       [
-        1,
-        1.2,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 0.75 + 0.3. From 0.75 to 1 is 0.25. 0.3 is more than 0.25.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.05,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.75,
-        "0.75"
-       ],
-       [
-        0.75,
-        1.05,
-        "0.3"
-       ]
-      ],
-      "shade": [
-       [
-        1,
-        1.2,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 0.45 + 0.5. Does it go past 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 1.2,
-      "step": 0.05,
-      "lab": [
-       0,
-       1
-      ],
-      "jumps": [
-       [
-        0,
-        0.45,
-        "0.45"
-       ],
-       [
-        0.45,
-        0.95,
-        "0.5"
-       ]
-      ],
-      "shade": [
-       [
-        1,
-        1.2,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle each sum that goes past 1.",
-     {
-      "k": "cards",
-      "items": [
-       "0.6 + 0.5",
-       "0.3 + 0.6",
-       "0.75 + 0.3",
-       "0.45 + 0.5"
-      ],
-      "w": 2
-     }
-    ]
+    ["Draw 0.6 + 0.5 as 2 jumps from 0. The yellow part is more than 1.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.05, "lab": [0, 1], "jumps": [[0, 0.6, "0.6"], [0.6, 1.1, "0.5"]], "shade": [[1, 1.2, "y"]]}],
+    ["Draw 0.3 + 0.6. Does it go past 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.05, "lab": [0, 1], "jumps": [[0, 0.3, "0.3"], [0.3, 0.9, "0.6"]], "shade": [[1, 1.2, "y"]]}],
+    ["Draw 0.75 + 0.3. From 0.75 to 1 is 0.25. 0.3 is more than 0.25.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.05, "lab": [0, 1], "jumps": [[0, 0.75, "0.75"], [0.75, 1.05, "0.3"]], "shade": [[1, 1.2, "y"]]}],
+    ["Draw 0.45 + 0.5. Does it go past 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.05, "lab": [0, 1], "jumps": [[0, 0.45, "0.45"], [0.45, 0.95, "0.5"]], "shade": [[1, 1.2, "y"]]}],
+    ["So circle each sum that goes past 1.", {"k": "cards", "items": ["0.6 + 0.5", "0.3 + 0.6", "0.75 + 0.3", "0.45 + 0.5"], "w": 2}]
    ]
   }
  },
@@ -910,164 +412,39 @@
   "pic": {
    "fp": "i5fa8l",
    "make": [
-    [
-     "Shade 1.78: 1 full hundred square and 78 more squares.",
-     {
-      "k": "sq100",
-      "n": [
-       100,
-       78
-      ],
-      "names": [
-       "1",
-       "0.78"
-      ]
-     }
-    ],
-    [
-     "0.8 is 80 squares. First take away the 78 squares. You need to take 2 more.",
-     {
-      "k": "sq100",
-      "n": [
-       100,
-       0
-      ],
-      "names": [
-       "1",
-       "78 taken"
-      ]
-     }
-    ],
-    [
-     "Take 2 squares from the full square. Is a full square still there?",
-     {
-      "k": "sq100",
-      "n": [
-       98,
-       0
-      ],
-      "names": [
-       "?",
-       "78 taken"
-      ]
-     }
-    ]
+    ["Shade 1.78: 1 full hundred square and 78 more squares.", {"k": "sq100", "n": [100, 78], "names": ["1", "0.78"]}],
+    ["0.8 is 80 squares. First take away the 78 squares. You need to take 2 more.", {"k": "sq100", "n": [100, 0], "names": ["1", "78 taken"]}],
+    ["Take 2 squares from the full square. Is a full square still there?", {"k": "sq100", "n": [98, 0], "names": ["?", "78 taken"]}]
    ],
    "see": [
-    [
-     "Mark 1.78 on the line. It is 0.78 more than 1.",
-     {
-      "k": "line",
-      "lo": 0.9,
-      "hi": 1.8,
-      "step": 0.1,
-      "pts": [
-       [
-        1.78,
-        "1.78"
-       ]
-      ],
-      "jumps": [
-       [
-        1,
-        1.78,
-        "0.78"
-       ]
-      ]
-     }
-    ],
-    [
-     "Compare 0.8 and 0.78. 0.8 is 0.80. Look at the tenths.",
-     {
-      "k": "pv",
-      "cols": "O . t h",
-      "rows": [
-       "0.80",
-       "0.78"
-      ],
-      "hl": [
-       "t"
-      ]
-     }
-    ],
-    [
-     "Jump back 0.78 from 1.78. You land on 1. You need to jump back 0.02 more.",
-     {
-      "k": "line",
-      "lo": 0.9,
-      "hi": 1.8,
-      "step": 0.1,
-      "pts": [
-       [
-        1.78,
-        "1.78"
-       ]
-      ],
-      "jumps": [
-       [
-        1.78,
-        1,
-        "0.78"
-       ]
-      ]
-     }
-    ],
-    [
-     "Look closely near 1. Jump back 0.02 more. Which side of 1 are you on?",
-     {
-      "k": "line",
-      "lo": 0.95,
-      "hi": 1.05,
-      "step": 0.01,
-      "lab": [
-       0.95,
-       1,
-       1.05
-      ],
-      "jumps": [
-       [
-        1,
-        0.98,
-        "0.02"
-       ]
-      ],
-      "ask": [
-       0.98
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Write what 1.78 − 0.8 is.",
-     [
-      {
-       "k": "line",
-       "lo": 0.95,
-       "hi": 1.05,
-       "step": 0.01,
-       "lab": [
-        0.95,
-        1,
-        1.05
-       ],
-       "jumps": [
-        [
-         1,
-         0.98,
-         "0.02"
-        ]
-       ],
-       "ask": [
-        0.98
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1.78 − 0.8 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Mark 1.78 on the line. It is 0.78 more than 1.", {"k": "line", "lo": 0.9, "hi": 1.8, "step": 0.1, "pts": [[1.78, "1.78"]], "jumps": [[1, 1.78, "0.78"]]}],
+    ["Compare 0.8 and 0.78. 0.8 is 0.80. Look at the tenths.", {"k": "pv", "cols": "O . t h", "rows": ["0.80", "0.78"], "hl": ["t"]}],
+    ["Jump back 0.78 from 1.78. You land on 1. You need to jump back 0.02 more.", {"k": "line", "lo": 0.9, "hi": 1.8, "step": 0.1, "pts": [[1.78, "1.78"]], "jumps": [[1.78, 1, "0.78"]]}],
+    ["Look closely near 1. Jump back 0.02 more. Which side of 1 are you on?", {"k": "line", "lo": 0.95, "hi": 1.05, "step": 0.01, "lab": [0.95, 1, 1.05], "jumps": [[1, 0.98, "0.02"]], "ask": [0.98]}],
+    ["So circle True or False. Write what 1.78 − 0.8 is.", [{"k": "line", "lo": 0.95, "hi": 1.05, "step": 0.01, "lab": [0.95, 1, 1.05], "jumps": [[1, 0.98, "0.02"]], "ask": [0.98]}, {"k": "eq", "rows": ["1.78 − 0.8 = ?"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 0.5.",
+  "steps": [
+   "0.5 is 5 tenths. 0.2 is 2 tenths.",
+   "Take 2 tenths away from 5 tenths.",
+   "So 5 tenths − 2 tenths = 3 tenths. The missing part is 0.3."
+  ],
+  "why": "The 2 parts make the whole. All the parts are tenths, like 5 = 2 + 3.",
+  "say": [
+   "5 tenths is the whole.",
+   "2 tenths is one part.",
+   "3 tenths is the other part."
+  ],
+  "answer": "0.5 is 0.2 and 0.3.",
+  "pic": {
+   "fp": "siw6q6",
+   "see": [
+    ["The whole is 0.5. One part is 0.2. We need the other part.", {"k": "own", "marks": [["ring", 262, 168, 90, 58]]}],
+    ["Draw 0.5 as 5 tenths. Each part is 1 tenth.", {"k": "bar", "rows": [{"parts": [[0.1, "0.1", "w"], [0.1, "0.1", "w"], [0.1, "0.1", "w"], [0.1, "0.1", "w"], [0.1, "0.1", "w"]], "top": "0.5"}]}],
+    ["So color 2 tenths for 0.2. Write the other part as a decimal.", [{"k": "bar", "rows": [{"parts": [[0.1, "0.1", "w"], [0.1, "0.1", "w"], [0.1, "0.1", "w"], [0.1, "0.1", "w"], [0.1, "0.1", "w"]], "top": "0.5"}]}, {"k": "eq", "rows": ["0.2 + ? = 0.5"]}]]
    ]
   }
  }

@@ -215,7 +215,21 @@
    "463 − 40 = 423."
   ],
   "answer": "463 − 40 = 423.",
-  "note": "Eman's number (463) is in the picture, not the card text; it comes from the guide."
+  "note": "Eman's number (463) is in the picture, not the card text; it comes from the guide.",
+  "pic": {
+   "fp": "4uz8cs",
+   "make": [
+    ["Build Eman's number: 4 flats, 6 rods and 3 cubes.", {"k": "gk", "p": [["b10", 4, 6, 3]]}],
+    ["40 is 4 tens. Take away 1 rod first. That is 10.", {"k": "gk", "p": [["b10", 4, 6, 3, {"x": [0, 1, 0]}]]}],
+    ["Take away 3 more rods. Count what is left.", {"k": "gk", "p": [["b10", 4, 6, 3, {"x": [0, 1, 0]}]]}]
+   ],
+   "see": [
+    ["Look at Eman's number. Count the hundreds, the tens and the ones.", {"k": "own"}],
+    ["Write the number in the chart: 4 hundreds, 6 tens, 3 ones.", [{"k": "own", "h": 170}, {"k": "pv", "cols": "H T O", "rows": ["463"]}]],
+    ["Take away 40. It is 4 tens and 0 ones. Look at the tens.", [{"k": "own", "h": 170, "marks": [["ring", 109, 40, 100, 190]]}, {"k": "pv", "cols": "H T O", "rows": ["463", "40"], "hl": ["T"]}]],
+    ["So take 4 tens from 6 tens. The hundreds and ones stay. Write the answer.", [{"k": "own", "h": 170, "marks": [["ring", 109, 40, 100, 190]]}, {"k": "pv", "cols": "H T O", "rows": ["463", "40", "4?3"], "hl": ["T"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in ? − 40 = 255 and 487 − ? = 417.",
@@ -359,5 +373,28 @@
    "It is 3:30."
   ],
   "answer": "The time is 3:30 (half past 3)."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens are in 342.",
+  "steps": [
+   "3 flats are 3 hundreds. 2 cubes are 2 ones.",
+   "1 rod is 1 ten. Count the rods.",
+   "So there are 4 rods. 342 has 4 tens."
+  ],
+  "why": "The middle digit of 342 tells the tens.",
+  "say": [
+   "Rods are tens.",
+   "I count 4 rods.",
+   "342 has 4 tens."
+  ],
+  "answer": "342 has 4 tens.",
+  "pic": {
+   "fp": "h9xbme",
+   "see": [
+    ["Look at 342. Find the flats, the rods and the cubes.", {"k": "own", "marks": [["t", 87, 78, "hundreds", "n", 22], ["t", 198, 78, "tens", "n", 22], ["t", 251, 78, "ones", "n", 22]], "crop": [-4, -8, 288, 102]}],
+    ["1 rod is 1 ten. Look only at the rods.", {"k": "own", "marks": [["path", "M180,-3 H229 V61 H180 Z", "r"], ["t", 198, 78, "tens", "n", 22]], "crop": [-4, -8, 288, 102]}],
+    ["So count the rods. Write how many tens.", {"+": 1}]
+   ]
+  }
  }
 }

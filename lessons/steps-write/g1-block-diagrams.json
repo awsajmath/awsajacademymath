@@ -230,5 +230,266 @@
    "Double 4 is 8."
   ],
   "answer": "Double 4 is 8."
+ },
+ "pre-0": {
+  "goal": "We find: how many yellow blocks.",
+  "steps": [
+   "Each block is 1.",
+   "Start at the bottom. Touch each block and count.",
+   "So 1, 2, 3, 4, 5, 6. There are 6 blocks."
+  ],
+  "why": "Each block counts as 1.",
+  "say": [
+   "I touch each block.",
+   "1, 2, 3, 4, 5, 6.",
+   "There are 6 blocks."
+  ],
+  "answer": "There are 6 blocks.",
+  "pic": {
+   "fp": "ez8ymn",
+   "see": [
+    ["Look at column A. Point to the yellow blocks.", {"k": "own", "marks": [["ring", 43, 74, 76, 162]]}],
+    ["Touch each yellow block. Start at the bottom: 1, 2.", {"k": "own", "marks": [["t", 81, 220, "1", "n", 22], ["t", 81, 194, "2", "n", 22]]}],
+    ["So count to the top yellow block. Write how many.", {"k": "own", "marks": [["t", 81, 220, "1", "n", 22], ["t", 81, 194, "2", "n", 22], ["t", 81, 168, "?", "n", 22], ["t", 81, 142, "?", "n", 22], ["t", 81, 116, "?", "n", 22], ["t", 81, 90, "?", "n", 22]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the flavor 0 children chose.",
+  "steps": [
+   "0 children means no blocks.",
+   "Mint has 3 blocks. Vanilla has 4 blocks.",
+   "So lemon has no blocks. Circle lemon."
+  ],
+  "why": "No blocks in a column means 0 children.",
+  "say": [
+   "Look for no blocks.",
+   "Lemon has 0 blocks.",
+   "0 children chose lemon."
+  ],
+  "answer": "0 children chose lemon.",
+  "pic": {
+   "fp": "1eb1kmk",
+   "make": [
+    ["Build a cube train for mint: 3 cubes.", {"k": "bar", "rows": [{"lab": "mint", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Build a cube train for vanilla: 4 cubes.", {"k": "bar", "rows": [{"lab": "mint", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "vanilla", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Look at lemon on the diagram. How many cubes do you take?", [{"k": "own", "marks": [["ring", 238, 179, 96, 139]]}, {"k": "bar", "rows": [{"lab": "mint", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "vanilla", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "lemon", "parts": [[1, "?", "w"]]}]}]]
+   ],
+   "see": [
+    ["Point to each flavor. Read its name.", {"k": "own", "marks": [["ring", 37, 294, 493, 24]]}],
+    ["Find 0 on the scale. 0 children means no blocks.", {"k": "own", "marks": [["ring", 14, 271, 30, 28]]}],
+    ["Look at mint. Does it have blocks?", {"k": "own", "marks": [["ring", 142, 205, 96, 113]]}],
+    ["Look at lemon. Then look at vanilla. Do they have blocks?", {"k": "own", "marks": [["ring", 238, 179, 96, 139], ["ring", 334, 179, 96, 139]]}],
+    ["So circle the flavor with no blocks.", [{"k": "own"}, {"k": "cards", "items": ["mint", "lemon", "vanilla"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the most popular color.",
+  "steps": [
+   "The most popular color has the tallest column.",
+   "Read the tops: orange 9, red 5, blue 9.",
+   "So yellow is the tallest, 11. Circle yellow."
+  ],
+  "why": "More blocks means more children.",
+  "say": [
+   "Find the tallest column.",
+   "Yellow is the tallest.",
+   "Yellow is the most popular."
+  ],
+  "answer": "Yellow is the most popular color, with 11.",
+  "pic": {
+   "fp": "fzk7dh",
+   "make": [
+    ["Build a cube train for yellow. Use 11 cubes.", {"k": "bar", "rows": [{"lab": "yellow", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["Build trains for orange, red and blue: 9, 5 and 9.", {"k": "bar", "rows": [{"lab": "yellow", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}, {"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Line up the trains. Which train is the longest?", "="]
+   ],
+   "see": [
+    ["Point to each color. Read its name.", {"k": "own", "marks": [["ring", 46, 300, 360, 25]]}],
+    ["Most popular means the most children. Look for the tallest column.", {"k": "own", "marks": [["arrow", 0, 289, 0, 40, "r"]], "crop": [-14, 0, 428, 327]}],
+    ["Put a ruler across the top of orange. Which column is taller?", {"k": "own", "marks": [["line", 46, 91, 406, 91, "r"]]}],
+    ["So circle the color with the tallest column.", [{"k": "own"}, {"k": "cards", "items": ["yellow", "orange", "red", "blue"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many blocks to shade for each sport.",
+  "steps": [
+   "Read the number for each sport in the table.",
+   "Find the number on the scale.",
+   "Shade from the bottom up to the number.",
+   "So shade 8 for football, 5 for tennis and 2 for running."
+  ],
+  "why": "1 block is 1 child.",
+  "say": [
+   "Read the number.",
+   "Find it on the scale.",
+   "Shade up to it."
+  ],
+  "answer": "Shade football 8, tennis 5 and running 2 blocks.",
+  "pic": {
+   "fp": "1wwcrn2",
+   "make": [
+    ["Read the table. Build a train of 8 cubes for football.", [{"k": "own", "crop": [0, 0, 324, 212], "marks": [["ring", 4, 56, 316, 48]]}, {"k": "bar", "rows": [{"lab": "football", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}]],
+    ["Build a train of 5 cubes for tennis.", [{"k": "own", "crop": [0, 0, 324, 212], "marks": [["ring", 4, 108, 316, 48]]}, {"k": "bar", "rows": [{"lab": "football", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}, {"lab": "tennis", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]],
+    ["Build a train of 2 cubes for running.", [{"k": "own", "crop": [0, 0, 324, 212], "marks": [["ring", 4, 160, 316, 48]]}, {"k": "bar", "rows": [{"lab": "football", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}, {"lab": "tennis", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "running", "parts": [[1, "", "b"], [1, "", "b"]]}]}]]
+   ],
+   "see": [
+    ["Read the table. Football is 8.", {"k": "own", "marks": [["ring", 4, 56, 316, 48]]}],
+    ["Find 8 on the scale. Draw a line across the football column.", {"k": "own", "marks": [["ring", 4, 56, 316, 48], ["ring", 376, 63, 28, 28], ["line", 408, 77, 518, 77, "r"]]}],
+    ["Shade from the bottom. Stop at the line.", {"k": "own", "marks": [["line", 408, 77, 518, 77, "r"], ["fill", 408, 259, 110, 26, "y"], ["fill", 408, 233, 110, 26, "y"], ["arrow", 463, 225, 463, 86, "n"]]}],
+    ["Tennis is 5. Running is 2. Find 5 and 2 on the scale.", {"k": "own", "marks": [["line", 408, 77, 518, 77, "r"], ["fill", 408, 259, 110, 26, "y"], ["fill", 408, 233, 110, 26, "y"], ["ring", 4, 108, 316, 48], ["ring", 4, 160, 316, 48], ["ring", 376, 141, 28, 28], ["ring", 376, 219, 28, 28]]}],
+    ["So finish shading. Shade each column up to its number.", {"k": "own", "marks": [["line", 408, 77, 518, 77, "r"], ["fill", 408, 259, 110, 26, "y"], ["fill", 408, 233, 110, 26, "y"], ["ring", 410, 290, 326, 28]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the least popular pet.",
+  "steps": [
+   "The least popular pet has the shortest column.",
+   "Read the tops: cat 6, dog 8, bird 5.",
+   "So fish is the shortest, 2. Circle fish."
+  ],
+  "why": "Fewer blocks means fewer children.",
+  "say": [
+   "Find the shortest column.",
+   "Fish is the shortest.",
+   "Fish is the least popular."
+  ],
+  "answer": "Fish is the least popular pet, with 2.",
+  "pic": {
+   "fp": "n49zc1",
+   "make": [
+    ["Build cube trains for cat and dog: 6 and 8.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "dog", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Build cube trains for fish and bird: 2 and 5.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "dog", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "fish", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "bird", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["Line up the trains. Which train is the shortest?", "="]
+   ],
+   "see": [
+    ["Point to each pet. Read its name.", {"k": "own", "marks": [["ring", 46, 296, 336, 25]]}],
+    ["Least popular means the fewest children. Look for the shortest column.", {"k": "own", "marks": [["arrow", 0, 30, 0, 285, "r"]], "crop": [-14, 0, 404, 323]}],
+    ["Put a ruler across the top of bird. Which column is shorter?", {"k": "own", "marks": [["line", 46, 155, 382, 155, "r"]]}],
+    ["So circle the pet with the shortest column.", [{"k": "own"}, {"k": "cards", "items": ["cat", "dog", "fish", "bird"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which blocks to shade for red.",
+  "steps": [
+   "Each block is 1.",
+   "Start at the bottom. Shade and count.",
+   "So 1, 2, 3, 4. Stop at 4 on the scale."
+  ],
+  "why": "1 block is 1, so 4 blocks is 4.",
+  "say": [
+   "I start at the bottom.",
+   "1, 2, 3, 4.",
+   "I stop at 4."
+  ],
+  "answer": "Shade 4 blocks for red.",
+  "pic": {
+   "fp": "1g11vn0",
+   "make": [
+    ["Take 4 red cubes.", {"k": "gk", "p": [["b10", 0, 0, 4, {"lab": "4 cubes"}]]}],
+    ["Put them in a tower. Each cube is 1 block.", {"k": "gk", "p": [["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}]]}]
+   ],
+   "see": [
+    ["Find 4 on the scale.", {"k": "own", "marks": [["ring", 18, 76, 26, 29]]}],
+    ["Draw a line across at 4.", {"k": "own", "marks": [["ring", 18, 76, 26, 29], ["line", 46, 90, 156, 90, "r"]]}],
+    ["Shade the bottom block. This is 1.", {"k": "own", "marks": [["line", 46, 90, 156, 90, "r"], ["fill", 46, 186, 110, 32, "r"], ["t", 101, 202, "1", "n", 22]]}],
+    ["So shade more blocks, one by one. Stop at the line.", {"k": "own", "marks": [["line", 46, 90, 156, 90, "r"], ["fill", 46, 186, 110, 32, "r"], ["t", 101, 202, "1", "n", 22], ["arrow", 101, 182, 101, 98, "n"]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many blocks to shade for each item.",
+  "steps": [
+   "Scissors: 4 marks.",
+   "Eraser: 5 and 4 more.",
+   "Pen: 5 and 1 more.",
+   "So shade 4 for scissors, 9 for eraser and 6 for pen."
+  ],
+  "why": "1 tally mark is 1 block.",
+  "say": [
+   "A bundle is 5.",
+   "Count on.",
+   "1 mark is 1 block."
+  ],
+  "answer": "Shade scissors 4, eraser 9 and pen 6 blocks.",
+  "pic": {
+   "fp": "cy746y",
+   "make": [
+    ["Scissors: take 1 cube for each tally mark.", [{"k": "own", "crop": [0, 0, 364, 212], "marks": [["ring", 164, 56, 196, 48]]}, {"k": "bar", "rows": [{"lab": "scissors", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}]],
+    ["Eraser: take 5 cubes for the bundle. Then take 4 more.", [{"k": "own", "crop": [0, 0, 364, 212], "marks": [["ring", 164, 108, 196, 48]]}, {"k": "bar", "rows": [{"lab": "scissors", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "eraser", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}]],
+    ["Pen: take 5 cubes for the bundle. Then take 1 more.", [{"k": "own", "crop": [0, 0, 364, 212], "marks": [["ring", 164, 160, 196, 48]]}, {"k": "bar", "rows": [{"lab": "scissors", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "eraser", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "pen", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"]]}]}]]
+   ],
+   "see": [
+    ["Count the scissors marks: 1, 2, 3, 4.", {"k": "own", "marks": [["ring", 164, 56, 196, 48]]}],
+    ["Find 4 on the scale. Shade up from the bottom.", {"k": "own", "marks": [["ring", 416, 167, 28, 28], ["line", 448, 181, 558, 181, "r"], ["fill", 448, 259, 110, 26, "y"], ["arrow", 503, 251, 503, 190, "n"]]}],
+    ["Eraser: the bundle is 5. Count on 4 more.", {"k": "own", "marks": [["line", 448, 181, 558, 181, "r"], ["fill", 448, 259, 110, 26, "y"], ["ring", 164, 108, 196, 48]]}],
+    ["Pen: the bundle is 5. Count on 1 more.", {"k": "own", "marks": [["line", 448, 181, 558, 181, "r"], ["fill", 448, 259, 110, 26, "y"], ["ring", 164, 160, 196, 48]]}],
+    ["So find each number on the scale. Shade up to it.", {"k": "own", "marks": [["line", 448, 181, 558, 181, "r"], ["fill", 448, 259, 110, 26, "y"], ["ring", 450, 290, 326, 28]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the pets chosen by more than 5 children.",
+  "steps": [
+   "More than 5 means 6 or more.",
+   "Cat 6: yes. Dog 8: yes.",
+   "Fish 2: no. Bird 5: no.",
+   "So circle cat and dog."
+  ],
+  "why": "5 is not more than 5, so bird does not fit.",
+  "say": [
+   "More than 5 is above 5.",
+   "Cat is 6. Dog is 8.",
+   "Circle cat and dog."
+  ],
+  "answer": "Cat and dog were chosen by more than 5 children.",
+  "pic": {
+   "fp": "uyosax",
+   "make": [
+    ["Build cube trains for the 4 pets: 6, 8, 2 and 5.", {"k": "bar", "rows": [{"lab": "cat", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "dog", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "fish", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "bird", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["Make a train of 5 cubes. Put it at the top.", {"k": "bar", "rows": [{"lab": "5", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}, {"lab": "cat", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "dog", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "fish", "parts": [[1, "", "b"], [1, "", "b"]]}, {"lab": "bird", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
+    ["Which trains are longer than the train of 5?", "="]
+   ],
+   "see": [
+    ["Find 5 on the scale.", {"k": "own", "marks": [["ring", 18, 141, 24, 28]]}],
+    ["Put a ruler across at 5.", {"k": "own", "marks": [["ring", 18, 141, 24, 28], ["line", 46, 155, 382, 155, "r"]]}],
+    ["Look at bird. It stops at 5. 5 is not more than 5.", {"k": "own", "marks": [["line", 46, 155, 382, 155, "r"], ["ring", 298, 155, 84, 163]]}],
+    ["Look at cat, dog and fish. Do they go above the line?", {"k": "own", "marks": [["line", 46, 155, 382, 155, "r"], ["ring", 46, 296, 252, 25]]}],
+    ["So circle all the pets that go above the line.", [{"k": "own", "marks": [["line", 46, 155, 382, 155, "r"]]}, {"k": "cards", "items": ["cat", "dog", "fish", "bird"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: did 2 more children choose orange than red?",
+  "steps": [
+   "Read the tops: orange 9, red 5.",
+   "Take 5 away from 9 to find how many more.",
+   "So 9 − 5 = 4. It is 4 more, not 2. Circle No."
+  ],
+  "why": "The extra blocks show how many more.",
+  "say": [
+   "Orange is 9. Red is 5.",
+   "9 − 5 = 4.",
+   "4 more chose orange."
+  ],
+  "answer": "No. 4 more children chose orange than red.",
+  "pic": {
+   "fp": "d3o9gp",
+   "make": [
+    ["Build an orange train with 9 cubes.", {"k": "bar", "rows": [{"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Build a red train with 5 cubes. Put it below.", {"k": "bar", "rows": [{"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
+    ["Count the orange cubes with no red cube below. Is it 2?", {"k": "bar", "rows": [{"lab": "orange", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[5, 8, "?"]]}, {"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}]
+   ],
+   "see": [
+    ["Read the top of orange: 9.", {"k": "own", "marks": [["line", 46, 91, 226, 91, "r"], ["ring", 16, 77, 26, 28]]}],
+    ["Read the top of red: 5.", {"k": "own", "marks": [["line", 46, 179, 316, 179, "r"], ["ring", 16, 165, 26, 28]]}],
+    ["Look at the orange blocks above the red line. Is it 2?", {"k": "own", "marks": [["line", 46, 179, 316, 179, "r"], ["path", "M136 91H226V179H136Z", "b"]]}],
+    ["So circle Yes or No. Then finish 9 − 5.", [{"k": "own", "marks": [["line", 46, 179, 316, 179, "r"], ["path", "M136 91H226V179H136Z", "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "9 − 5 = [?]", 32]]}]]
+   ]
+  }
  }
 }

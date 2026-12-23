@@ -284,5 +284,192 @@
    "Now it is 30 °C."
   ],
   "answer": "It is 15 °C warmer at 12 o'clock. Now it is 30 °C."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the plant 3 cm on day 2?",
+  "steps": [
+   "The scale goes up in 2s: 0, 2, 4, 6.",
+   "Find day 2. Go up to the line, then across to the scale.",
+   "The point is on a number of the scale. It is not between 2 and 4.",
+   "So the plant is 4 cm on day 2. Ahmed is not right. Circle No."
+  ],
+  "why": "Each line on the scale is 2 cm more, not 1 cm more.",
+  "say": [
+   "The scale goes up in 2s.",
+   "I go up, then across.",
+   "Day 2 is 4 cm."
+  ],
+  "answer": "No. The scale goes up in 2s. The plant is 4 cm on day 2.",
+  "pic": {
+   "fp": "c8xgoq",
+   "make": [
+    ["Make a floor number line like the scale. Count in 2s: 0, 2, 4, 6, 8.", {"k": "line", "lo": 0, "hi": 8, "step": 2}],
+    ["Put a counter on 3. 3 is halfway from 2 to 4. There is no mark at 3.", {"k": "line", "lo": 0, "hi": 8, "step": 2, "pts": [[3, "3", "o"]]}],
+    ["Now point to the first 2 marks after 0. Is the next mark after 2 a 3?", {"k": "line", "lo": 0, "hi": 8, "step": 2, "ring": [2, 4]}]
+   ],
+   "see": [
+    ["Look at the graph. Ahmed looks at day 2 and says 3 cm.", {"k": "own", "marks": [["ring", 187.5, 308, 34, 34]]}],
+    ["Look at the numbers at the side: 0, 2, 4, 6. How much is each step up?", {"k": "own", "marks": [["path", "M74 183.75H110V308.0H74Z", "r"], ["t", 144, 216.125, "+ ?", "r", 26]]}],
+    ["Each step up is 2 cm. The scale goes up in 2s.", {"k": "own", "marks": [["path", "M74 183.75H110V308.0H74Z", "r"], ["t", 144, 216.125, "+ 2", "r", 26]]}],
+    ["Find day 2. Go up to the line. Then go across to the scale.", {"k": "own", "marks": [["ring", 187.5, 308, 34, 34], ["arrow", 204.5, 296, 204.5, 241.5, "o"], ["arrow", 195.5, 232.5, 118.2, 232.5, "o"]]}],
+    ["So read the number at the side. Is it 3 cm? Circle Yes or No. Write why.", [{"k": "own", "marks": [["arrow", 204.5, 296, 204.5, 241.5, "o"], ["arrow", 195.5, 232.5, 118.2, 232.5, "o"]], "h": 260}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the day when the plant was 12 cm.",
+  "steps": [
+   "Find 12 cm at the side.",
+   "Go across from 12 until you touch the line.",
+   "Go straight down to the days.",
+   "So the plant was 12 cm on day 6. Circle c)."
+  ],
+  "why": "The point shows the height at the side and the day at the bottom.",
+  "say": [
+   "I find 12 cm.",
+   "I go across, then down.",
+   "It is day 6."
+  ],
+  "answer": "c) The plant was 12 cm on day 6.",
+  "pic": {
+   "fp": "8dv9ce",
+   "make": [
+    ["The plant grows 2 cm each day. Join 2 cubes for day 1. We want to get to 12 cm.", {"k": "bar", "rows": [{"lab": "day 1", "n": [2, 1, "", "g"]}, {"lab": "day ?", "parts": [[12, "12 cm", "w", "d"]]}]}],
+    ["Join 2 more cubes for each new day. Day 2 is 4 cm. Day 3 is 6 cm.", {"k": "bar", "rows": [{"lab": "day 1", "n": [2, 1, "", "g"]}, {"lab": "day 2", "n": [4, 1, "", "g"]}, {"lab": "day 3", "n": [6, 1, "", "g"]}, {"lab": "day ?", "parts": [[12, "12 cm", "w", "d"]]}]}],
+    ["Day 4 is 8 cm. Go on, 2 more each day. Stop at 12 cm. How many days do you need?", {"k": "bar", "rows": [{"lab": "day 1", "n": [2, 1, "", "g"]}, {"lab": "day 2", "n": [4, 1, "", "g"]}, {"lab": "day 3", "n": [6, 1, "", "g"]}, {"lab": "day 4", "n": [8, 1, "", "g"]}, {"lab": "day ?", "parts": [[12, "12 cm", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the graph. Days are at the bottom. The height in cm is at the side.", {"k": "own"}],
+    ["Find 12 cm at the side. Put your finger on it.", {"k": "own", "marks": [["ring", 72, 83.5, 40, 34]]}],
+    ["Go across from 12 until you touch the blue line.", {"k": "own", "marks": [["ring", 72, 83.5, 40, 34], ["arrow", 117.2, 101.5, 374.09999999999997, 101.5, "o"]]}],
+    ["Now go straight down from this point to the days.", {"k": "own", "marks": [["arrow", 117.2, 101.5, 374.09999999999997, 101.5, "o"], ["arrow", 383.09999999999997, 109.5, 383.09999999999997, 294, "o"]]}],
+    ["So read the day at the bottom. Circle a), b), c) or d).", [{"k": "own", "marks": [["arrow", 117.2, 101.5, 374.09999999999997, 101.5, "o"], ["arrow", 383.09999999999997, 109.5, 383.09999999999997, 294, "o"]], "h": 260}, {"k": "cards", "items": ["a) day 4", "b) day 5", "c) day 6", "d) day 7"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how the height changed, and a reason.",
+  "steps": [
+   "In year 3 the tree is 13 m.",
+   "In year 4 the tree is 7 m. The line goes down.",
+   "Take the new height away from the old height.",
+   "So 13 − 7 = 6. The tree is 6 m shorter. A storm can break the top."
+  ],
+  "why": "A line that goes down shows that the height got less.",
+  "say": [
+   "The line goes down.",
+   "The tree is 6 m shorter.",
+   "A storm broke the top."
+  ],
+  "answer": "The height went down by 6 m. For example, the top broke off in a storm.",
+  "pic": {
+   "fp": "9ded9a",
+   "make": [
+    ["Make a cube tower for year 3. Use 13 cubes. Each cube is 1 m.", {"k": "bar", "rows": [{"lab": "year 3", "n": [13, 1, "", "g"]}]}],
+    ["Make a tower for year 4. Use 7 cubes.", {"k": "bar", "rows": [{"lab": "year 3", "n": [13, 1, "", "g"]}, {"lab": "year 4", "n": [7, 1, "", "o"]}]}],
+    ["Put one tower under the other. How many cubes are missing in year 4?", {"k": "bar", "rows": [{"lab": "year 3", "n": [13, 1, "", "g"]}, {"lab": "year 4", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [6, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the graph. It shows the height of a tree for 6 years.", {"k": "own"}],
+    ["Find year 3. The tree is 13 m. Find year 4. The tree is 7 m.", {"k": "own", "marks": [["ring", 225.32, 39.71800000000002, 30, 30], ["t", 242.32, 20, "13 m", "r", 20], ["ring", 287.88, 152.002, 30, 30], ["t", 306.88, 197.002, "7 m", "r", 20]], "crop": [-42, 0, 555, 400]}],
+    ["Look at the line from year 3 to year 4. Does it go up or down?", {"k": "own", "marks": [["arrow", 254.32, 60.71800000000002, 312.88, 155.002, "r"]]}],
+    ["The line goes down. The tree is shorter. How many meters shorter?", [{"k": "own", "marks": [["arrow", 254.32, 60.71800000000002, 312.88, 155.002, "r"]], "h": 210}, {"k": "bar", "rows": [{"lab": "year 3", "parts": [[13, "13 m", "g"]]}, {"lab": "year 4", "parts": [[7, "7 m", "o"], [6, "?", "w", "d"]]}]}]],
+    ["Now think of a reason. What can make a tree shorter?", {"k": "cards", "items": ["a storm", "a saw", "the sun"], "w": 3}],
+    ["So write how many meters the tree went down. Then write your reason.", [{"k": "own", "marks": [["arrow", 254.32, 60.71800000000002, 312.88, 155.002, "r"]], "h": 210}, {"k": "bar", "rows": [{"lab": "year 3", "parts": [[13, "13 m", "g"]]}, {"lab": "year 4", "parts": [[7, "7 m", "o"], [6, "?", "w", "d"]]}]}]]
+   ]
+  },
+  "note": "Other good reasons are correct, for example: a person cut the top."
+ },
+ "youdo-2": {
+  "goal": "We find: the hottest time.",
+  "steps": [
+   "A higher point means a higher temperature.",
+   "At 8 o'clock it is 20 °C. At 10 o'clock it is 25 °C.",
+   "Look for the highest point. Go down to the time.",
+   "So it was hottest at 12 o'clock: 35 °C. Circle c)."
+  ],
+  "why": "The highest point shows the highest temperature.",
+  "say": [
+   "I look for the highest point.",
+   "I go down to the time.",
+   "It is 12 o'clock."
+  ],
+  "answer": "c) It was hottest at 12 o'clock (35 °C).",
+  "pic": {
+   "fp": "y8yvu",
+   "make": [
+    ["Set a paper thermometer for 8 o'clock. The graph shows 20 °C.", [{"k": "own", "h": 230, "marks": [["ring", 97.2, 307, 36, 34]]}, {"k": "gk", "p": [["row", ["thm", 0, 40, 10, 20, {"lab": "8 o'clock"}]]]}]],
+    ["Now set one for 10 o'clock. The graph shows 25 °C. This is hotter.", [{"k": "own", "h": 230, "marks": [["ring", 222.32, 307, 36, 34]]}, {"k": "gk", "p": [["row", ["thm", 0, 40, 10, 20, {"lab": "8 o'clock"}], ["thm", 0, 40, 10, 25, {"lab": "10 o'clock"}]]]}]],
+    ["Read 12 o'clock on the graph. Color this thermometer. Which one is highest?", [{"k": "own", "h": 230, "marks": [["ring", 347.44, 307, 36, 34]]}, {"k": "gk", "p": [["row", ["thm", 0, 40, 10, 20, {"lab": "8 o'clock"}], ["thm", 0, 40, 10, 25, {"lab": "10 o'clock"}], ["thm", 0, 40, 10, 0, {"lab": "12 o'clock ?"}]]]}]]
+   ],
+   "see": [
+    ["Look at the graph. Time is at the bottom. Temperature is at the side.", {"k": "own"}],
+    ["Find the 3 times: 8, 10 and 12 o'clock.", {"k": "own", "marks": [["ring", 97.2, 307, 36, 34], ["ring", 222.32, 307, 36, 34], ["ring", 347.44, 307, 36, 34]]}],
+    ["Go up from each time to the red line. A higher point means it is hotter.", {"k": "own", "marks": [["ring", 97.2, 307, 36, 34], ["ring", 222.32, 307, 36, 34], ["ring", 347.44, 307, 36, 34], ["arrow", 115.2, 296, 115.2, 176.0, "o"], ["arrow", 240.32, 296, 240.32, 143.25, "o"], ["arrow", 365.44, 296, 365.44, 77.75, "o"]]}],
+    ["So find the highest point. Read its time. Circle a), b) or c).", [{"k": "own", "marks": [["arrow", 115.2, 296, 115.2, 176.0, "o"], ["arrow", 240.32, 296, 240.32, 143.25, "o"], ["arrow", 365.44, 296, 365.44, 77.75, "o"]], "h": 260}, {"k": "cards", "items": ["a) 8 o'clock", "b) 10 o'clock", "c) 12 o'clock"], "w": 3}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is each sentence about the tree true or false?",
+  "steps": [
+   "Year 3: go up to the line, then across. It is 13 m. This is true.",
+   "From year 3 to year 4 the line goes down. Taller every year is false.",
+   "Year 4: go up to the line, then across to the side.",
+   "So year 4 is 7 m. The answers are True, False, True."
+  ],
+  "why": "We check each sentence with the points on the graph.",
+  "say": [
+   "Year 3 is 13 m.",
+   "The line goes down once.",
+   "Year 4 is 7 m."
+  ],
+  "answer": "True. False. True.",
+  "pic": {
+   "fp": "iv93kw",
+   "make": [
+    ["Make a cube tower for year 1. Read the graph: 9 m. Use 9 cubes.", [{"k": "own", "h": 170, "marks": [["ring", 97.2, 248, 36, 34]]}, {"k": "bar", "rows": [{"lab": "year 1", "n": [9, 1, "", "g"]}]}]],
+    ["Make a tower for year 2: 11 cubes. The tree is taller.", [{"k": "own", "h": 170, "marks": [["ring", 189.76, 248, 36, 34]]}, {"k": "bar", "rows": [{"lab": "year 1", "n": [9, 1, "", "g"]}, {"lab": "year 2", "n": [11, 1, "", "g"]}]}]],
+    ["Read years 3 and 4 on the graph. Make these towers. Is each tower taller?", [{"k": "own", "marks": [["ring", 282.32, 248, 36, 34], ["ring", 374.88, 248, 36, 34]], "h": 170}, {"k": "bar", "rows": [{"lab": "year 1", "n": [9, 1, "", "g"]}, {"lab": "year 2", "n": [11, 1, "", "g"]}]}]]
+   ],
+   "see": [
+    ["Look at the tree graph. Years are at the bottom. Height in m is at the side.", {"k": "own"}],
+    ["Sentence 1: 13 m in year 3. Find year 3. Go up, then across. Read the height.", [{"k": "own", "marks": [["ring", 282.32, 248, 36, 34], ["arrow", 300.32, 236, 300.32, 59.41, "o"], ["arrow", 291.32, 50.41, 118.2, 50.41, "o"]]}, {"k": "cards", "items": [["The tree is 13 m in year 3.", "True or False?"]]}]],
+    ["Sentence 2: taller every year. Follow the line from year 1. Does it always go up?", [{"k": "own", "marks": [["arrow", 123.2, 94.13, 199.76, 65.27000000000001, "r"], ["arrow", 215.76, 65.27000000000001, 292.32, 36.41, "r"], ["ring", 286.32, 36.41, 120.56, 114.58000000000001]]}, {"k": "cards", "items": [["The tree gets taller every year.", "True or False?"]]}]],
+    ["Sentence 3: 7 m in year 4. Find year 4. Go up, then across. Read the height.", [{"k": "own", "marks": [["ring", 374.88, 248, 36, 34], ["arrow", 392.88, 236, 392.88, 145.99, "o"], ["arrow", 383.88, 136.99, 118.2, 136.99, "o"]]}, {"k": "cards", "items": [["In year 4 the tree is 7 m.", "True or False?"]]}]],
+    ["So circle True or False for each sentence.", [{"k": "own", "h": 230}, {"k": "cards", "items": [["13 m in year 3", "True or False?"], ["always taller", "True or False?"], ["7 m in year 4", "True or False?"]], "w": 3}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: all the times when it was 25 °C.",
+  "steps": [
+   "25 is halfway from 20 to 30.",
+   "Go across the graph at 25.",
+   "The line touches 2 points. Go down from each point.",
+   "So it was 25 °C at 9 o'clock and at 10 o'clock."
+  ],
+  "why": "The line is flat there. The temperature stayed the same.",
+  "say": [
+   "I go across at 25.",
+   "I look for all the points.",
+   "9 o'clock and 10 o'clock."
+  ],
+  "answer": "It was 25 °C at 9 o'clock and 10 o'clock.",
+  "pic": {
+   "fp": "1withdt",
+   "make": [
+    ["Take a paper thermometer. Set it to 20 °C.", {"k": "gk", "p": [["row", ["thm", 0, 40, 10, 20, {"lab": "20 °C"}]]]}],
+    ["Set one to 25 °C. It is halfway from 20 to 30.", {"k": "gk", "p": [["row", ["thm", 0, 40, 10, 20, {"lab": "20 °C"}], ["thm", 0, 40, 10, 25, {"lab": "25 °C"}]]]}],
+    ["Now lay a ruler across the graph at this height. Where does it touch the red line?", {"k": "own", "marks": [["line", 115.2, 134.25, 428, 134.25, "g"]]}]
+   ],
+   "see": [
+    ["Look at the graph. Time is at the bottom. Temperature is at the side.", {"k": "own"}],
+    ["We need 25 °C. Look at 20 and 30 at the side. What is halfway?", {"k": "own", "marks": [["ring", 72, 152.0, 40, 30], ["ring", 72, 86.5, 40, 30], ["t", 92, 134.25, "?", "r", 22]]}],
+    ["Halfway from 20 to 30 is 25.", {"k": "own", "marks": [["ring", 72, 152.0, 40, 30], ["ring", 72, 86.5, 40, 30], ["t", 91, 134.25, "25", "r", 24]]}],
+    ["Draw a line across the graph at 25. Look at each point it touches.", {"k": "own", "marks": [["t", 91, 134.25, "25", "r", 24], ["line", 115.2, 134.25, 428, 134.25, "g"]]}],
+    ["So go down from each point it touches. Read the time. Circle all the times.", [{"k": "own", "marks": [["line", 115.2, 134.25, 428, 134.25, "g"]], "h": 250}, {"k": "cards", "items": ["8 o'clock", "9 o'clock", "10 o'clock", "11 o'clock"], "w": 4}]]
+   ]
+  }
  }
 }

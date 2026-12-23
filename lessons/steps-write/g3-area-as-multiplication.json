@@ -361,5 +361,36 @@
    "4 × 30 = 120."
   ],
   "answer": "4 × 30 = 120."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the area 9 square units?",
+  "steps": [
+   "Bilal added the sides: 3 + 6 = 9.",
+   "Area is the number of squares inside.",
+   "There are 3 rows of 6 squares. Multiply 3 × 6.",
+   "So 3 × 6 = 18. The area is 18 square units, not 9. Circle No."
+  ],
+  "why": "Equal rows of squares: multiply to count them all.",
+  "say": [
+   "3 rows of 6 squares.",
+   "Multiply to find the area.",
+   "Bilal added the sides."
+  ],
+  "answer": "No. Bilal added 3 + 6. The area is 3 × 6 = 18 square units.",
+  "pic": {
+   "fp": "5x3a69",
+   "make": [
+    ["Draw a rectangle on paper. Make 3 rows of 6 squares.", {"k": "arr", "r": 3, "c": 6, "as": "sq", "on": 0, "top": "6", "side": "3"}],
+    ["Take square tiles. Put 1 row of 6 tiles on it.", {"k": "arr", "r": 3, "c": 6, "as": "sq", "on": 6, "top": "6", "side": "3"}],
+    ["Put 1 more row of 6. Fill the last row too. Count the tiles in 6s.", {"k": "arr", "r": 3, "c": 6, "as": "sq", "on": 12, "top": "6", "side": "3"}]
+   ],
+   "see": [
+    ["Look at the 2 sides. One side is 3. The other side is 6.", {"k": "own", "marks": [["ring", 38, 80, 34, 38], ["ring", 160, 6, 36, 38]], "crop": [30, 0, 266, 164]}],
+    ["Bilal says 9 square units. Color 9 squares. Is the rectangle full?", {"k": "own", "marks": [["fill", 70, 46, 36, 36, "b"], ["fill", 106, 46, 36, 36, "b"], ["fill", 142, 46, 36, 36, "b"], ["fill", 178, 46, 36, 36, "b"], ["fill", 214, 46, 36, 36, "b"], ["fill", 250, 46, 36, 36, "b"], ["fill", 70, 82, 36, 36, "b"], ["fill", 106, 82, 36, 36, "b"], ["fill", 142, 82, 36, 36, "b"]], "crop": [30, 0, 266, 164]}],
+    ["Bilal did 3 + 6. This adds 2 sides. Area counts all the squares inside.", {"k": "own", "marks": [["line", 70, 46, 70, 154, "r"], ["line", 70, 46, 286, 46, "r"]], "crop": [30, 0, 266, 164]}],
+    ["Look at the rows. There are 3 rows. Each row has 6 squares.", {"k": "own", "marks": [["path", "M74 50H282V78H74Z", "r"], ["path", "M74 86H282V114H74Z", "b"], ["path", "M74 122H282V150H74Z", "g"]], "crop": [30, 0, 266, 164]}],
+    ["So multiply: 3 rows, 6 squares in each row. Write the area. Circle Yes or No.", [{"k": "own", "h": 160, "crop": [30, 0, 266, 164]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

@@ -190,7 +190,25 @@
    "Multiply: 7 × 100.",
    "700 crayons."
   ],
-  "answer": "Circle 100 × 7 and 7 × 100 (700 crayons)."
+  "answer": "Circle 100 × 7 and 7 × 100 (700 crayons).",
+  "pic": {
+   "fp": "fgecz5",
+   "make": [
+    ["Take 1 hundred flat for 1 box of 100 crayons.", {"k": "gk", "p": [["b10", 1, 0, 0, {"lab": "1 box: 100"}]]}],
+    ["Take 1 flat for each box. Stop at 7.", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "7 boxes"}]]}],
+    ["Count in 100s: 100, 200, ... How many crayons in all?", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "? crayons"}]]}],
+    ["Now make 100 + 7: 1 flat and 7 small cubes. Is it the same as 7 flats?", {"k": "gk", "p": [["row", ["b10", 1, 0, 7, {"lab": "100 + 7"}], ["b10", 7, 0, 0, {"lab": "7 boxes"}], {"gap": 30}]]}]
+   ],
+   "see": [
+    ["Read the story two times. Each box has 100 crayons. Count the boxes.", {"k": "own"}],
+    ["There are 7 boxes. That is 7 equal groups of 100.", {"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84]}],
+    ["Look at 100 + 7. It is 1 box and 7 more crayons. Is that all the boxes?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [7, "", "g"]], "under": [[1, 1, "7"]]}]}]],
+    ["Look at 7 + 100. The 2 numbers are turned around. Is it a different total?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"parts": [[7, "", "g"], [100, "100", "o"]], "under": [[0, 0, "7"]]}]}]],
+    ["Look at 7 × 100. It means 7 groups of 100. Does the picture show that?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"n": [7, 100, "100", "o"]}]}]],
+    ["Look at 100 × 7. The factors are turned around. Does the product change?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "cards", "items": ["100 + 7", "100 × 7", "7 + 100", "7 × 100"], "w": 4, "now": [1]}]],
+    ["So circle every way that gives the total of all 7 boxes.", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "cards", "items": ["100 + 7", "100 × 7", "7 + 100", "7 × 100"], "w": 4}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: the sign between 45 × 100 and 45 × 10.",
@@ -207,7 +225,25 @@
    "Write >."
   ],
   "answer": "45 × 100 > 45 × 10 (4,500 > 450).",
-  "note": "The two sides are only in the picture; the key gives 45 × 100 and 45 × 10."
+  "note": "The two sides are only in the picture; the key gives 45 × 100 and 45 × 10.",
+  "pic": {
+   "fp": "1ekxwjr",
+   "make": [
+    ["Build 45 with counters: 4 tens and 5 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}]}],
+    ["45 × 10: move every counter 1 column to the left. What number will it be?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}, {}]}],
+    ["Now 4 are in the hundreds and 5 in the tens. It is 450.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}, {"H": 4, "T": 5}]}],
+    ["Build 45 again. 45 × 100: move every counter 2 columns. Is it more than 450?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}, {}]}]
+   ],
+   "see": [
+    ["Look at both sides. Both start with 45. What is different?", {"k": "own", "marks": [["path", "M4 24H166V74H4Z", "o"], ["path", "M232 24H384V74H232Z", "o"]]}],
+    ["Work out 45 × 10. Each digit moves 1 place to the left. What number is it?", [{"k": "own", "marks": [["path", "M232 24H384V74H232Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", ""]}]],
+    ["45 × 10 = 450.", [{"k": "own", "marks": [["path", "M232 24H384V74H232Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "450"], "move": [0, 1]}]],
+    ["Now 45 × 100. Each digit moves 2 places to the left. What number is it?", [{"k": "own", "marks": [["path", "M4 24H166V74H4Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", ""]}]],
+    ["45 × 100 = 4,500.", [{"k": "own", "marks": [["path", "M4 24H166V74H4Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "4,500"], "move": [0, 1]}]],
+    ["Compare the 2 products. Look at the thousands first.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [["45 × 100", "4,500"], ["45 × 10", "450"]], "hl": ["Th"]}]],
+    ["So write <, > or = in the circle.", [{"k": "own", "marks": [["t", 202, 48, "?", "o", 34]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [["45 × 100", "4,500"], ["45 × 10", "450"]], "hl": ["Th"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",
@@ -278,19 +314,37 @@
  "youdo-4": {
   "goal": "We decide: the sign in each circle.",
   "steps": [
-   "Work out each side with the place value chart.",
-   "Both sides of the first one are the same.",
-   "Both sides of the second one are the same.",
-   "So write = and =."
+   "36 × 100 = 3,600. 100 × 36 has the same factors.",
+   "The order does not change the product. 100 × 36 is also 3,600.",
+   "30 × 10 = 300.",
+   "3 × 100 = 300.",
+   "So write = and =. Both sides are the same each time."
   ],
-  "why": "Each pair makes the same number.",
+  "why": "The order of the factors does not change the product. 30 tens and 3 hundreds are the same.",
   "say": [
    "Work out each side.",
-   "They are the same.",
+   "3,600 and 3,600.",
+   "300 and 300.",
    "Write = and =."
   ],
-  "answer": "= and =.",
-  "note": "The facts are only in the picture; the key gives = and =."
+  "answer": "36 × 100 = 100 × 36 and 30 × 10 = 3 × 100. Write = and =.",
+  "pic": {
+   "fp": "1ekxwjr",
+   "make": [
+    ["Make 3 × 100 with 3 hundred flats.", {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "3 × 100"}]]}],
+    ["Make 30 × 10 with ten rods. Start with 10 rods. Put them side by side.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 rods"}]]}],
+    ["How many hundreds do 10 tens make? Put a hundred flat beside them to check.", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 1, 0, 0, {"lab": "1 flat"}], {"gap": 60}]]}],
+    ["10 tens make 1 hundred. How many flats can you make with all 30 rods?", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 10, 0, {"lab": "10 rods"}]]}]
+   ],
+   "see": [
+    ["Look at the first one. Which numbers are on each side?", {"k": "own", "marks": [["path", "M4 24H168V74H4Z", "o"], ["path", "M236 24H400V74H236Z", "o"]]}],
+    ["Work out 36 × 100. Each digit moves 2 places to the left. What number is it?", [{"k": "own", "marks": [["path", "M4 24H168V74H4Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["36", ""]}]],
+    ["36 × 100 = 3,600. Now look at 100 × 36. Does the order change the product?", [{"k": "own", "marks": [["path", "M236 24H400V74H236Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["36", "3,600"], "move": [0, 1]}]],
+    ["Now the second one. 30 × 10: the digits move 1 place to the left. What number is it?", [{"k": "cards", "items": ["30 × 10", "?", "3 × 100"], "now": [0]}, {"k": "pv", "cols": "Th H T O", "rows": ["30", ""]}]],
+    ["30 × 10 = 300. 3 × 100: the digit 3 moves 2 places. What number is it?", [{"k": "cards", "items": ["30 × 10", "?", "3 × 100"], "now": [2]}, {"k": "pv", "cols": "Th H T O", "rows": [["30 × 10", "300"], ["3 × 100", ""]]}]],
+    ["So compare the 2 sides of each one. Write <, > or = in each circle.", [{"k": "own", "marks": [["t", 202, 48, "?", "o", 34]], "h": 140}, {"k": "cards", "items": ["30 × 10", "?", "3 × 100"]}]]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: who has the bigger number, and how much bigger.",

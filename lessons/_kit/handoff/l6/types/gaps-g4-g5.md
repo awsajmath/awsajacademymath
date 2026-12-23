@@ -11,6 +11,19 @@
 ## Picture specs
 `{"k": kind, ...}` or a list of 2. `"="` repeats the step before; `{"+": 1, key: value}` changes only those keys. "?" draws a gold box. The keys of each kind are in the comment above it in the code. Unknown keys throw. Kinds: line, open, pv, bar, frac, arr, area, col, sq100, tab, cards, eq, grid, shape, box, clock, chart, pie, bal, mach, grp, rule, jug, dial, angle, dline, tree, venn, money, rom, story.
 
+## 23 Dec: K to Grade 3 too, and the card's own picture
+The type now runs on K to G5 (3,200 more problems, data in `lessons/steps-write/`). Three rules from Tim:
+- **The card's real picture comes first and stays.** See it step 1 is `{"k": "own"}` (money, clocks, graphs, objects); later steps are `[{"k": "own", "h": 150}, working picture]`.
+- **Everything a step names is in its picture.**
+- **Ask first, answer on the next click.** Step A "5 + 8 = ?" (part ringed, "?" in the picture), step B "5 + 8 = 13." Never both in one Make it / See it step.
+
+New kinds:
+- `own`: the card's own drawing, read live from the slide. Keys `n` (which svg, 0 first), `crop` [x, y, w, h], `h` (largest height), `marks` in the drawing's own viewBox units: ring, fill ("w" covers), dot, t, line, arrow, x, path.
+- `gk`: the K-G3 blocks (cubes, ten frames, coins, rods, clocks). Key `p`.
+- `sq100` `shade` needs `nums`. gk `b10` does not cross out when `a` and `x` are used together.
+
+Make it / See it are written one `[text, picture]` a line in the json files.
+
 ## Rules used
 - Warm-up and Check: See it only, 2 or 3 steps. All others: Make it 2 to 4, See it 3 to 5. A picture on every step, drawn to scale with the card's own numbers.
 - The final answer is never told or drawn before the last Write it line, which starts with "So". Middle results are fine.
@@ -291,3 +304,16 @@ Warm-up answers: "= " now comes only before a number or an amount (`aval_eq` in 
 - g5-volume-of-a-cuboid: wedo-2, youdo-4, youdo-7
 - g5-volume-of-composite-solids: warm-2
 - g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words: pre-2, warm-1, youdo-6, youdo-7
+
+## 23 Dec: Write it, and two cards with the same words
+
+- Write it keeps the checked See it pictures. `ghNear` pairs each written step with the See it step whose words are nearest (never going
+  back; the last written step takes the last picture). To choose by hand, add `"w": [0, 1, 1, 3]` to `<q>.pic`: one See it picture number per
+  written step (counted from 0, only steps that have a picture).
+- When the written method is another one than See it (long multiplication), `"write": [spec, ...]` gives each written step its own picture
+  ("=" keeps the one before). Better: make Write it use the same method as See it.
+- probsteps.js shows the written steps word for word for this type (`gp`): no general model and no steps scripted from one. The Part 1 / Part 2
+  tabs are off (`.cpa-gaps`).
+- The card is found by its words (`fp`) AND its key: probsteps.js sets `el.awsajQ = q`. 360 cards share their words with another card of the
+  same lesson (only the picture's numbers differ), and showed that other card's steps before this.
+- The last picture's ? turns into the answer only when the answer is one number.

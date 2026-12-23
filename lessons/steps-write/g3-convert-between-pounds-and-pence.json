@@ -124,10 +124,11 @@
  "youdo-3": {
   "goal": "We find: the 2 missing amounts in the table.",
   "steps": [
-   "QR 2 is 200 dh. 200 + 30 = 230.",
-   "Split 905: 900 + 5.",
-   "900 dh is QR 9. 5 dh stays.",
-   "So the table says 230 dh and QR 9 and 5 dh."
+   "QR 1 is 100 dh. QR 2 is 200 dh.",
+   "Row 1: add 200 dh and 30 dh.",
+   "Row 2: split 905 dh into 900 dh and 5 dh.",
+   "Change 900 dh to riyals: 900 ÷ 100. The 5 dh stays.",
+   "So QR 2 and 30 dh = 230 dh, and 905 dh = QR 9 and 5 dh."
   ],
   "why": "Every QR 1 is 100 dh, both ways.",
   "say": [
@@ -135,7 +136,22 @@
    "900 dh is QR 9.",
    "230 dh. QR 9 and 5 dh."
   ],
-  "answer": "QR 2 and 30 dh = 230 dh. 905 dh = QR 9 and 5 dh."
+  "answer": "QR 2 and 30 dh = 230 dh. 905 dh = QR 9 and 5 dh.",
+  "pic": {
+   "fp": "128at4r",
+   "make": [
+    ["Put down QR 2 and 30 dh with play money.", {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "5 dh"]}],
+    ["Exchange each QR 1 for 100 dh. Count on: 100, 200. Then add the 30 dh.", {"k": "gk", "p": [["trk", ["100 dh", "100 dh", "25 dh", "5 dh"]]]}],
+    ["Now take 905 dh. Make piles of 100 dh. Each pile is QR 1.", {"k": "bar", "rows": [{"lab": "dirhams", "top": "905 dh", "parts": [[100, "100", "b"], [100, "100", "b"], [705, "make more piles", "w", "d"]]}, {"lab": "riyals", "parts": [[100, "QR 1", "g"], [100, "QR 1", "g"], [705, "?", "w", "d"]]}]}]
+   ],
+   "see": [
+    ["Look at the table. Both sides of a row are the same amount of money.", {"k": "own"}],
+    ["Row 1: change QR 2 to dirhams. Each QR 1 is 100 dh. Then add 30 dh.", [{"k": "own", "marks": [["ring", 2, 70, 494, 62]], "h": 150}, {"k": "bar", "rows": [{"top": "? dh", "parts": [[100, "100 dh", "g"], [100, "100 dh", "g"], [30, "30", "y"]], "under": [[0, 1, "QR 2"]]}]}]],
+    ["Row 2: split 905 dh into hundreds and the rest.", [{"k": "own", "marks": [["ring", 2, 134, 494, 62]], "h": 150}, {"k": "gk", "p": [["pw", "905 dh", ["900 dh", "5 dh"]]]}]],
+    ["Change the 900 dh to riyals. 100 dh is QR 1. The 5 dh stays.", [{"k": "own", "marks": [["ring", 2, 134, 494, 62]], "h": 150}, {"k": "tab", "head": ["dirhams", "100", "200", "300", "...", "900"], "rows": [["riyals", "QR 1", "QR 2", "QR 3", "...", "?"]], "first": true}]],
+    ["So write the 2 missing amounts in the table.", {"k": "own"}]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: how much money Ali has in riyals and dirhams.",

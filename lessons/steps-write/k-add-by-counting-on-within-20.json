@@ -337,5 +337,91 @@
    "Ali is not correct."
   ],
   "answer": "No, Ali is not correct. 6 + 3 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: the number after 6.",
+  "steps": [
+   "Say 4, 5, 6.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 6.",
+   "So the next number is 7."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "4, 5, 6 ...",
+   "1 more than 6.",
+   "The next number is 7."
+  ],
+  "answer": "The next number is 7.",
+  "pic": {
+   "fp": "14oqcrt",
+   "see": [
+    ["Touch 4, 5, 6. Say them.", {"k": "own", "marks": [["ring", 4, 8, 214, 88]]}],
+    ["Each jump is 1 more. Jump from 6.", {"k": "own", "crop": [-40, -42, 368, 162], "marks": [["t", 264, 69, "?", "b", 30], ["path", "M28 12 Q64.0 -28 100 12 M89 7 L100 12 L99 0", "r"], ["t", 64.0, -22, "1 more", "r", 18], ["path", "M108 12 Q144.0 -28 180 12 M169 7 L180 12 L179 0", "r"], ["t", 144.0, -22, "1 more", "r", 18], ["path", "M188 12 Q224.0 -28 260 12 M249 7 L260 12 L259 0", "r"], ["t", 224.0, -22, "1 more", "r", 18]]}],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 224, 42, 80, 55]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: who finds 5 + 4 the right way?",
+  "steps": [
+   "Start at 5. 5 is not a jump.",
+   "The first jump lands on 6.",
+   "Mo says 5 for the first jump. Mo is not correct.",
+   "So Rashid is correct. 5 + 4 = 9."
+  ],
+  "why": "5 is the start number. Count only the jumps.",
+  "say": [
+   "Start at 5.",
+   "The first jump is 6.",
+   "6, 7, 8, 9. Rashid is correct."
+  ],
+  "answer": "Rashid is correct. 5 + 4 = 9.",
+  "pic": {
+   "fp": "unkk48",
+   "make": [
+    ["Stand on 5. Do not jump yet.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]]}],
+    ["Jump 1. Say the number you land on.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"]]}],
+    ["Jump 3 more times. Say each number.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"], [8, 9, "4"]]}]
+   ],
+   "see": [
+    ["Point to 5. We start here.", {"k": "own"}],
+    ["Look at the first jump. Where does it land?", {"k": "own", "marks": [["ring", 80, 20, 68, 56]]}],
+    ["Read Mo's 4 numbers. Read Rashid's 4 numbers.", {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th"], "rows": [["Mo", "5", "6", "7", "8"], ["Rashid", "6", "7", "8", "9"]], "first": true}],
+    ["Look at jump 1. Who says the right number?", [{"k": "own", "h": 170, "marks": [["ring", 80, 20, 68, 56]]}, {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th"], "rows": [["Mo", "5", "6", "7", "8"], ["Rashid", "6", "7", "8", "9"]], "first": true, "hc": [1]}]],
+    ["So circle the name of who is correct.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Mo", "Rashid"]]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: 2 + 6 = ?",
+  "steps": [
+   "There are 2 birds and 6 more.",
+   "Start at the greater number.",
+   "Then count on the other number.",
+   "So circle 6. Count 7, 8. 2 + 6 = 8."
+  ],
+  "why": "Start at the greater number. Then there are fewer jumps.",
+  "say": [
+   "Start at 6.",
+   "Count on 2: 7, 8.",
+   "2 add 6 is 8."
+  ],
+  "answer": "Circle 6. 2 + 6 = 8. There are 8 birds now.",
+  "pic": {
+   "fp": "dyq0q8",
+   "make": [
+    ["Make a row of 2 and a row of 6.", {"k": "gk", "p": [["col", ["cu", [[2, "g"]], {"per": 11}], ["cu", [[6, "b"]], {"per": 11}]]]}],
+    ["Which row is longer? Start with it.", {"k": "gk", "p": [["col", ["row", ["eq", "2"], ["cu", [[2, "g"]], {"per": 11}]], ["row", ["eq", "6"], ["cu", [[6, "b"]], {"per": 11}]]]]}],
+    ["Add the other row. Count on.", {"k": "gk", "p": [["cu", [[6, "b"], [2, "g"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the birds.", {"k": "own"}],
+    ["Point to 2 birds. Point to 6 birds.", {"k": "own", "marks": [["ring", 2, 2, 120, 60], ["ring", 213, 2, 361, 60]]}],
+    ["Start at 2. Count on 6 jumps.", [{"k": "own", "marks": [["ring", 2, 2, 120, 60]]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": [0, 1, 2, 3, 4, 5, 6, 7, 9], "ask": [8], "pts": [[2]], "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"], [6, 7, "5"], [7, 8, "6"]]}]],
+    ["Start at 6. Count on 2. Which has fewer jumps?", [{"k": "own", "marks": [["ring", 213, 2, 361, 60]]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": [0, 1, 2, 3, 4, 5, 6, 7, 9], "ask": [8], "pts": [[6]], "jumps": [[6, 7, "1"], [7, 8, "2"]]}]],
+    ["So circle the greater number. Count on from it. Write how many now.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["2", "6"]], ["eq", "2 + 6 = [?]", 44]]}]]
+   ]
+  }
  }
 }

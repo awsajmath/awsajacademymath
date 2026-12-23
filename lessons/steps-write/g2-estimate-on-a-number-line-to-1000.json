@@ -145,7 +145,22 @@
    "Less is left.",
    "More is right."
   ],
-  "answer": "300 is to the left. 800 is to the right."
+  "answer": "300 is to the left. 800 is to the right.",
+  "pic": {
+   "fp": "1d1cezv",
+   "make": [
+    ["Put tape on the floor. Put 0 at one end and 1,000 at the other end.", {"k": "line", "lo": 0, "hi": 1000, "step": 1000, "lab": [0, 1000]}],
+    ["Make a mark for every 100. Fold the tape in half to find 500.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500}],
+    ["Start at 0. Walk 3 marks. Stand on 300. You did not get to 500.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[300, "300", "g"]]}],
+    ["Now walk to 800. Do you pass 500?", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[300, "300", "g"]]}, {"k": "cards", "items": [["800", "put this card"]]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1,000. 500 is halfway.", {"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114]}],
+    ["Put 300 on the line. 3 hundreds are less than 5 hundreds.", {"k": "own", "marks": [["dot", 139.4, 22, "g"], ["t", 139.4, -2, "300", "g", 22]], "crop": [0, -24, 400, 114]}],
+    ["Compare 800 with 500. Look at the hundreds: 8 hundreds and 5 hundreds.", [{"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114], "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["500", "800"], "hl": ["H"]}]],
+    ["So find the side for each number. Circle left or right for 300 and for 800.", [{"k": "own", "marks": [["dot", 139.4, 22, "g"], ["t", 139.4, -2, "300", "g", 22]], "crop": [0, -24, 400, 114]}, {"k": "cards", "items": [["300", "left or right?"], ["800", "left or right?"]]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the number halfway between 600 and 800.",
@@ -223,7 +238,21 @@
    "The arrow is before it.",
    "Circle 300."
   ],
-  "answer": "The arrow is closer to 300."
+  "answer": "The arrow is closer to 300.",
+  "pic": {
+   "fp": "12n0v3z",
+   "make": [
+    ["Put tape on the floor, from 300 to 400. Make a mark every 10.", {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400]}],
+    ["Count 2 marks from 300. Put an arrow card there.", {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400], "pts": [[320, "arrow", "o"]]}],
+    ["Walk from the arrow to 300. It is 2 marks. Now walk to 400. Which walk is shorter?", {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400], "jumps": [[320, 300, "2 marks"]], "pts": [[320, "arrow", "o"]]}]
+   ],
+   "see": [
+    ["Look at the line and the arrow. The line goes from 300 to 400.", {"k": "own"}],
+    ["Find halfway. It is 350. The arrow is before 350.", {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "350", "r", 22]]}],
+    ["Count the marks from 300 to the arrow. It is 2 marks.", {"k": "own", "marks": [["path", "M34,88 H100.4", "g"], ["dot", 67.2, 88, "g"], ["dot", 100.4, 88, "g"], ["t", 67.2, 56, "2 marks", "g", 18], ["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "350", "r", 22]]}],
+    ["So count the marks from the arrow to 400. Circle the number that is closer.", [{"k": "own", "marks": [["path", "M34,88 H100.4", "g"], ["dot", 67.2, 88, "g"], ["dot", 100.4, 88, "g"], ["t", 67.2, 56, "2 marks", "g", 18], ["t", 233, 56, "? marks", "r", 18]]}, {"k": "cards", "items": ["300", "400"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is each number left or right of halfway?",
@@ -239,7 +268,22 @@
    "Less is left.",
    "More is right."
   ],
-  "answer": "99 is to the left. 501 is to the right."
+  "answer": "99 is to the left. 501 is to the right.",
+  "pic": {
+   "fp": "c4vq4a",
+   "make": [
+    ["Put tape on the floor. Put 0 at one end and 1,000 at the other end.", {"k": "line", "lo": 0, "hi": 1000, "step": 1000, "lab": [0, 1000]}],
+    ["Make a mark for every 100. Fold the tape in half to find 500.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500}],
+    ["The first mark is 100. 99 is 1 less. Stand just before the first mark.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[99, "99", "g"]]}],
+    ["Now find 501. It is 1 more than 500. Do you pass 500?", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[99, "99", "g"]]}, {"k": "cards", "items": [["501", "put this card"]]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1,000. 500 is halfway.", {"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114]}],
+    ["Put 99 on the line. It has no hundreds. It is less than 500.", {"k": "own", "marks": [["dot", 78.6, 22, "g"], ["t", 78.6, -2, "99", "g", 22]], "crop": [0, -24, 400, 114]}],
+    ["Compare 501 with 500. Both have 5 hundreds. 501 has 1 more one.", [{"k": "own", "marks": [["ring", 170, 41, 60, 36]], "crop": [0, -24, 400, 114], "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["500", "501"], "hl": ["O"]}]],
+    ["So find the side for each number. Circle left or right for 99 and for 501.", [{"k": "own", "marks": [["dot", 78.6, 22, "g"], ["t", 78.6, -2, "99", "g", 22]], "crop": [0, -24, 400, 114]}, {"k": "cards", "items": [["99", "left or right?"], ["501", "left or right?"]]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: about what numbers the arrows point to.",
@@ -308,7 +352,22 @@
    "109 is 100 and 9.",
    "Circle No."
   ],
-  "answer": "Circle No. 109 goes just after 100."
+  "answer": "Circle No. 109 goes just after 100.",
+  "pic": {
+   "fp": "zsakb",
+   "make": [
+    ["Put tape on the floor, from 100 to 200. Make a mark every 10.", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 200]}],
+    ["Put Dawood's card, 109, near 200. This is where Dawood puts it.", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 200], "pts": [[190, "109", "o"]]}],
+    ["Stand on 100. Walk 10 steps of 1 to the first mark. This is 110.", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 110, 200], "jumps": [[100, 110, "10"]], "pts": [[190, "109", "o"]]}],
+    ["109 is 1 step before 110. Is Dawood's card in the right place?", [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 110, 200], "pts": [[190, "109", "o"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "see": [
+    ["Look at Dawood's arrow. It says 109. The line goes from 100 to 200.", {"k": "own"}],
+    ["Find halfway. It is 150. 109 is less than 150.", {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22]]}],
+    ["Mark 110. It is 10 more than 100. 109 is just before 110.", {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 67.2, 58, "110", "g", 22]]}],
+    ["So is Dawood's arrow in the right place? Circle Yes or No. Draw a better arrow.", [{"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 67.2, 58, "110", "g", 22]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We decide: where Huda's number goes on the other line.",
@@ -325,7 +384,23 @@
    "Find halfway on 0 to 500.",
    "Draw near 500."
   ],
-  "answer": "Huda's number is about 400. On the 0 to 500 line, draw it past halfway, close to 500."
+  "answer": "Huda's number is about 400. On the 0 to 500 line, draw it past halfway, close to 500.",
+  "pic": {
+   "fp": "4mirrl",
+   "make": [
+    ["Make a paper strip from 0 to 1,000. Mark every 100. Fold it to find 500.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500}],
+    ["Put a counter where Huda's arrow is. It is 1 mark before 500. What is the number?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "half": 500, "pts": [[400, "?", "o"]]}],
+    ["Make a strip from 0 to 500. It is the same length. Fold it to find 250.", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "pts": [[400, "?", "o"]]}, {"k": "line", "lo": 0, "hi": 500, "step": 50, "lab": [0, 250, 500], "half": 250}]],
+    ["Now put a counter on the new strip for the same number. Is it before or after 250?", [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "pts": [[400, "?", "o"]]}, {"k": "line", "lo": 0, "hi": 500, "step": 50, "lab": [0, 100, 200, 250, 300, 500], "half": 250}]]
+   ],
+   "see": [
+    ["Look at the 2 lines. The top line ends at 1,000. The bottom line ends at 500.", {"k": "own", "marks": [["ring", 604, 108, 92, 42], ["ring", 634, 221, 64, 34]], "crop": [0, 0, 700, 278]}],
+    ["Top line: halfway is 500. Huda's arrow is a little before 500.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24]], "crop": [0, 0, 700, 278]}],
+    ["Mark the hundreds: 100, 200, 300. Count one more to the arrow.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 108.9, 78, 108.9, 98, "g"], ["line", 169.2, 78, 169.2, 98, "g"], ["line", 229.4, 78, 229.4, 98, "g"], ["t", 108.9, 126, "100", "g", 20], ["t", 169.2, 126, "200", "g", 20], ["t", 221.4, 126, "300", "g", 20]], "crop": [0, 0, 700, 278]}],
+    ["Bottom line: halfway is 250. Mark the hundreds here too.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24], ["line", 160.4, 192, 160.4, 212, "g"], ["line", 286.8, 192, 286.8, 212, "g"], ["line", 413.2, 192, 413.2, 212, "g"], ["line", 539.6, 192, 539.6, 212, "g"], ["t", 160.4, 240, "100", "g", 20], ["t", 286.8, 240, "200", "g", 20]], "crop": [0, 0, 700, 278]}],
+    ["So write Huda's number. Then draw an arrow for it on the bottom line.", {"k": "own", "marks": [["line", 350, 68, 350, 108, "r"], ["t", 350, 126, "500", "r", 24], ["line", 350, 182, 350, 222, "r"], ["t", 350, 240, "250", "r", 24], ["t", 333.7, 30, "?", "r", 30], ["line", 160.4, 192, 160.4, 212, "g"], ["line", 286.8, 192, 286.8, 212, "g"], ["line", 413.2, 192, 413.2, 212, "g"], ["line", 539.6, 192, 539.6, 212, "g"], ["t", 160.4, 240, "100", "g", 20], ["t", 286.8, 240, "200", "g", 20]], "crop": [0, 0, 700, 278]}]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: where 250 goes on the number line.",
@@ -388,5 +463,51 @@
    "150, 200, 250, 300."
   ],
   "answer": "The missing number is 300."
+ },
+ "warm-1": {
+  "goal": "We decide: which group has more money?",
+  "steps": [
+   "First group: 25 + 25 = 50 dirhams.",
+   "Second group: 10 + 10 + 10 + 10 = 40 dirhams.",
+   "So 50 is more than 40. Circle the two 25 dh coins."
+  ],
+  "why": "More coins is not always more money. We count the value.",
+  "say": [
+   "Count the value.",
+   "50 dirhams and 40 dirhams.",
+   "50 is more."
+  ],
+  "answer": "The two 25 dh coins have more money: 50 dirhams, not 40.",
+  "pic": {
+   "fp": "1hlnd6v",
+   "see": [
+    ["Look at the 2 groups of coins. Read the value on each coin.", {"k": "own", "marks": [["path", "M2,1 H144 V69 H2 Z", "g"], ["path", "M186,1 H460 V69 H186 Z", "p"]], "crop": [-6, -8, 474, 112]}],
+    ["Count the first group: 25, 50. It is 50 dirhams.", {"k": "own", "marks": [["path", "M2,1 H144 V69 H2 Z", "g"], ["t", 36, 86, "25", "g", 26], ["t", 110, 86, "50", "g", 26]], "crop": [-6, -8, 474, 112]}],
+    ["So count the second group in 10s. Then circle the group with more money.", {"k": "own", "marks": [["t", 36, 86, "25", "g", 26], ["t", 110, 86, "50", "g", 26], ["t", 218, 86, "10", "p", 26], ["t", 288, 86, "20", "p", 26], ["t", 428, 86, "?", "r", 26]], "crop": [-6, -8, 474, 112]}]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many dots are in 3 rows of 4.",
+  "steps": [
+   "Each row has 4 dots.",
+   "Count in 4s: 4, 8, and 4 more.",
+   "So 3 × 4 = 12. There are 12 dots."
+  ],
+  "why": "The rows are equal groups, so we can count in 4s.",
+  "say": [
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "There are 12 dots.",
+  "pic": {
+   "fp": "1ek9gf8",
+   "see": [
+    ["Look at the dots. There are 3 rows. Each row has 4 dots.", {"k": "own", "marks": [["path", "M2,4 H140 V36 H2 Z", "g"], ["path", "M2,38 H140 V70 H2 Z", "g"], ["path", "M2,72 H140 V104 H2 Z", "g"]], "crop": [-30, -4, 240, 116]}],
+    ["Count in 4s, row by row. 1 row is 4. 2 rows are 8.", {"k": "own", "marks": [["path", "M2,4 H140 V36 H2 Z", "g"], ["path", "M2,38 H140 V70 H2 Z", "g"], ["t", 164, 20, "4", "g", 24], ["t", 164, 54, "8", "g", 24]], "crop": [-30, -4, 240, 116]}],
+    ["So add 4 more for the last row. Write how many dots.", {"k": "own", "marks": [["path", "M2,72 H140 V104 H2 Z", "r"], ["t", 164, 20, "4", "g", 24], ["t", 164, 54, "8", "g", 24], ["t", 164, 88, "?", "r", 24]], "crop": [-30, -4, 240, 116]}]
+   ]
+  }
  }
 }

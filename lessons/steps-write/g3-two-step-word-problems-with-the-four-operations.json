@@ -206,5 +206,152 @@
    "58 + 36 = 94."
   ],
   "answer": "58 + 36 = 94."
+ },
+ "warm-2": {
+  "goal": "We find: what fraction of the bar is shaded.",
+  "steps": [
+   "The bar has 2 equal parts. The bottom number is 2.",
+   "Count the shaded parts for the top number.",
+   "So 1 of the 2 parts is shaded. The fraction is 1/2."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "say": [
+   "2 equal parts.",
+   "1 part is shaded.",
+   "One half."
+  ],
+  "answer": "1/2",
+  "pic": {
+   "fp": "161aq8x",
+   "see": [
+    ["Look at the bar. It is cut into equal parts.", {"k": "own"}],
+    ["Count all the parts, blue and white. How many? This number goes at the bottom.", [{"k": "own", "marks": [["path", "M6 6 h200 v64 h-200 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
+    ["There are 2 equal parts. Write 2 at the bottom.", [{"k": "own", "marks": [["path", "M6 6 h200 v64 h-200 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/2"]}]],
+    ["So count only the blue parts. Write this number at the top.", [{"k": "own", "marks": [["path", "M6 6 h100 v64 h-100 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/2"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of the bar.",
+  "steps": [
+   "The whole is 20. One part is 12.",
+   "Whole take away part gives the other part.",
+   "So 20 − 12 = 8. The missing part is 8."
+  ],
+  "why": "The 2 parts together make the whole. We take away the part we know.",
+  "say": [
+   "The whole is 20.",
+   "Take away 12.",
+   "The missing part is 8."
+  ],
+  "answer": "The missing part is 8.",
+  "pic": {
+   "fp": "2148za",
+   "see": [
+    ["Look at the bar. The whole is 20. One part is 12. Find the ? part.", {"k": "own"}],
+    ["Take away the 12 from the whole. First take away 10. 20 − 10 = ?", [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[20, 10, "− 10"]], "ask": [10]}]],
+    ["20 − 10 = 10. We need to take away 2 more.", [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 10, 20], "jumps": [[20, 10, "− 10"]]}]],
+    ["So take away 2 more. Write the number for the ? part.", [{"k": "own", "marks": [["path", "M112 54 h68 v56 h-68 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 10, 20], "jumps": [[20, 10, "− 10"], [10, 8, "− 2"]], "ask": [8]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many cars the students need.",
+  "steps": [
+   "First find all the students.",
+   "18 + 3 = 21. There are 21 students.",
+   "Then make groups of 3, one group for each car.",
+   "So 21 ÷ 3 = 7. They need 7 cars."
+  ],
+  "why": "We put all the students together first. Then we make equal groups.",
+  "say": [
+   "18 and 3 is 21.",
+   "Groups of 3 in 21.",
+   "7 cars."
+  ],
+  "answer": "18 + 3 = 21. 21 ÷ 3 = 7 cars.",
+  "pic": {
+   "fp": "jjof9c",
+   "make": [
+    ["Put out 18 red counters. Add 3 blue counters. How many students in all?", {"k": "gk", "p": [["cu", [[18, "r"], [3, "b"]], {"per": 14}]]}],
+    ["There are 21 students.", {"k": "gk", "p": [["cu", [[18, "r"], [3, "b"]], {"per": 14, "lab": "21 students"}]]}],
+    ["Put 3 counters in the first car. Take away 3 from the row.", {"k": "gk", "p": [["grp", 1, 3, {"k": "box", "lab": ["car 1"]}], ["cu", [[15, "r"], [3, "b"]], {"per": 14}]]}],
+    ["Fill one more car. Go on until all the counters are used. How many cars?", {"k": "gk", "p": [["grp", 2, 3, {"k": "box", "lab": ["car 1", "car 2"]}], ["cu", [[12, "r"], [3, "b"]], {"per": 14}], ["eq", "[?] cars", 32]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 18, 3 and 3. The bar shows all the students.", {"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]]}],
+    ["First put all the students together. 18 + 3 = ?", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "?"}]}]],
+    ["18 + 3 = 21. There are 21 students.", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "21"}]}]],
+    ["Each car has 3. How many students are in 2 cars?", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ask": [6]}]],
+    ["2 cars have 6 students. Go on until you get to 21.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]]}]],
+    ["So count the jumps of 3 from 0 to 21. Write how many cars.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 9, 21], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many teams there are.",
+  "steps": [
+   "First find all the children.",
+   "16 + 12 = 28. There are 28 children.",
+   "Then make groups of 4, one group for each team.",
+   "So 28 ÷ 4 = 7. There are 7 teams."
+  ],
+  "why": "We put all the children together first. Then we make equal groups.",
+  "say": [
+   "16 and 12 is 28.",
+   "Groups of 4 in 28.",
+   "7 teams."
+  ],
+  "answer": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
+  "pic": {
+   "fp": "1j2h821",
+   "make": [
+    ["Put out 16 red counters for the boys and 12 blue counters for the girls. How many children?", {"k": "gk", "p": [["cu", [[16, "r"], [12, "b"]], {"per": 14}]]}],
+    ["There are 28 children.", {"k": "gk", "p": [["cu", [[16, "r"], [12, "b"]], {"per": 14, "lab": "28 children"}]]}],
+    ["Put 4 counters in the first team. Take away 4 from the row.", {"k": "gk", "p": [["grp", 1, 4, {"k": "box", "lab": ["team 1"]}], ["cu", [[12, "r"], [12, "b"]], {"per": 14}]]}],
+    ["Fill one more team. Go on until all the counters are used. How many teams?", {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "lab": ["team 1", "team 2"]}], ["cu", [[8, "r"], [12, "b"]], {"per": 14}], ["eq", "[?] teams", 32]]}]
+   ],
+   "see": [
+    ["Read the story two times. Circle 16, 12 and 4. The bar shows all the children.", {"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]]}],
+    ["First put all the children together. 16 + 12 = ?", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "?"}]}]],
+    ["16 + 12 = 28. There are 28 children.", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "28"}]}]],
+    ["Each team has 4. How many children are in 2 teams?", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]], "ask": [8]}]],
+    ["2 teams have 8 children. Go on until you get to 28.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]]}]],
+    ["So count the jumps of 4 from 0 to 28. Write how many teams.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 28], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: which bar matches, and how many stickers Fatima has.",
+  "steps": [
+   "The story has 3 groups of 6 and 5 more.",
+   "Bar A has three 6s and one 5. Bar B has only one 6.",
+   "3 × 6 = 18. The packs have 18 stickers.",
+   "So circle A. 18 + 5 = 23. Fatima has 23 stickers."
+  ],
+  "why": "The bar must show every part of the story: 3 equal groups and 5 more.",
+  "say": [
+   "3 groups of 6 is 18.",
+   "5 more is 23.",
+   "Bar A matches."
+  ],
+  "answer": "A. 3 × 6 = 18. 18 + 5 = 23 stickers.",
+  "pic": {
+   "fp": "1lne6dx",
+   "make": [
+    ["Make 3 rows of 6 cubes. Each row is 1 pack of stickers.", {"k": "arr", "r": 3, "c": 6, "as": "cube"}],
+    ["How many cubes are in the 3 rows?", {"k": "arr", "r": 3, "c": 6, "as": "cube", "top": "6", "side": "3 packs"}],
+    ["There are 18 cubes. Now put out 5 more cubes.", [{"k": "arr", "r": 3, "c": 6, "as": "cube", "top": "18"}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5 more"}]],
+    ["Count on 5 from 18. How many cubes in all?", [{"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5 more cubes"}, {"k": "line", "lo": 16, "hi": 26, "step": 1, "lab": [18, 19, 20], "jumps": [[18, 19, ""], [19, 20, ""]]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle 3, 6 and 5. Look at bars A and B.", {"k": "own"}],
+    ["Fatima has 3 packs of 6. How many 6s must the bar have?", [{"k": "own", "h": 220}, {"k": "grp", "n": 3, "each": 6, "as": "star", "names": "6"}]],
+    ["It must have three 6s and one 5. Count the 6s in bar A and in bar B.", {"k": "own", "marks": [["path", "M10 54 h180 v56 h-180 Z", "r"], ["path", "M70 216 h60 v56 h-60 Z", "r"], ["t", 222, 142, "?", "r", 26], ["t", 222, 245, "?", "r", 26]]}],
+    ["Now solve. First find the 3 packs. 3 × 6 = ?", [{"k": "own", "h": 170}, {"k": "grp", "n": 3, "each": 6, "as": "star", "names": "6"}]],
+    ["3 × 6 = 18. The packs have 18 stickers.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]],
+    ["So circle the bar that matches. Then add the 5 more. Write n.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]]
+   ]
+  }
  }
 }

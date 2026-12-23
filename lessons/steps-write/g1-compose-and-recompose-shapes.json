@@ -110,7 +110,21 @@
    "Split 1 half again.",
    "1 half and 2 quarters."
   ],
-  "answer": "1 line across the middle, then 1 line from the center down to the edge: 1 half circle and 2 quarter circles."
+  "answer": "1 line across the middle, then 1 line from the center down to the edge: 1 half circle and 2 quarter circles.",
+  "pic": {
+   "fp": "1e10dqq",
+   "make": [
+    ["Take 1 half circle and 2 quarter circles.", {"k": "own", "marks": [["path", "M344 -5H498V149H344Z", "g"]], "crop": [0, -10, 506, 336]}],
+    ["Put the half circle on the big circle.", {"k": "own", "marks": [["fill", 360, 4, 100, 56, "w"], ["path", "M10 160A150 150 0 0 1 310 160Z", "o"]], "crop": [0, -10, 506, 336]}],
+    ["Put 1 quarter circle under it. Where does the other go?", {"k": "own", "marks": [["fill", 360, 4, 100, 56, "w"], ["fill", 360, 80, 56, 56, "w"], ["path", "M10 160A150 150 0 0 1 310 160Z", "o"], ["path", "M160 160H310A150 150 0 0 1 160 310Z", "p"]], "crop": [0, -10, 506, 336]}]
+   ],
+   "see": [
+    ["Draw 1 line across the middle.", {"k": "own", "marks": [["line", 10, 160, 310, 160, "r"]]}],
+    ["Leave the top part. It is 1 half circle.", {"k": "own", "marks": [["line", 10, 160, 310, 160, "r"], ["t", 160, 95, "1 half circle", "n", 26]]}],
+    ["Put a dot in the center.", {"k": "own", "marks": [["line", 10, 160, 310, 160, "r"], ["t", 160, 95, "1 half circle", "n", 26], ["dot", 160, 160, "b"]]}],
+    ["So draw a line from the dot down. Count the parts.", "="]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: 1 line that shows 2 half circles.",
@@ -126,7 +140,21 @@
    "2 equal parts.",
    "2 half circles."
   ],
-  "answer": "1 line across the middle (or from top to bottom) makes 2 half circles."
+  "answer": "1 line across the middle (or from top to bottom) makes 2 half circles.",
+  "note": "The line from top to bottom is right too.",
+  "pic": {
+   "fp": "1jw3yfi",
+   "make": [
+    ["Take a paper circle.", {"k": "own"}],
+    ["Fold it in half. The edges touch.", {"k": "own", "marks": [["fill", 0, 0, 200, 97, "w"], ["line", 10, 100, 190, 100, "n"]]}],
+    ["Open it. Find your fold line.", {"k": "own"}]
+   ],
+   "see": [
+    ["Put a dot on 1 end of a dashed line.", {"k": "own", "marks": [["dot", 10, 100, "r"]]}],
+    ["Go through the center. Stop at the other end.", {"k": "own", "marks": [["dot", 10, 100, "r"], ["dot", 100, 100, "r"], ["dot", 190, 100, "r"]]}],
+    ["So trace that 1 line. Are the 2 parts equal?", "="]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the shape the 2 triangles make.",
@@ -193,5 +221,399 @@
   ],
   "answer": "4",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the rectangle.",
+  "steps": [
+   "The first shape has 3 sides. It is a triangle.",
+   "The last shape is round. It has 0 straight sides.",
+   "So the second shape has 2 long and 2 short sides. Circle it."
+  ],
+  "why": "A rectangle like this has 2 long sides and 2 short sides.",
+  "say": [
+   "4 sides.",
+   "2 long and 2 short.",
+   "It is a rectangle."
+  ],
+  "answer": "The second shape is the rectangle.",
+  "pic": {
+   "fp": "2vxyra",
+   "see": [
+    ["Trace the first shape. Count its sides.", {"k": "own", "marks": [["path", "M48.0 12.0L84.0 76.8L12.0 76.8Z", "r"], ["t", 15, 42, "1", "b", 30], ["t", 81, 42, "2", "b", 30], ["t", 48, 95, "3", "b", 30]], "crop": [0, -4, 320, 112]}],
+    ["Trace the other 2 shapes. Count their straight sides.", {"k": "own", "marks": [["path", "M124.0 12.0L196.0 12.0L196.0 48.0L124.0 48.0Z", "b"], ["path", "M272 12A36 36 0 1 1 271.9 12Z", "g"]], "crop": [0, -4, 320, 112]}],
+    ["So circle the shape with 2 long and 2 short sides.", {"k": "own", "crop": [0, -4, 320, 112]}]
+   ],
+   "w": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Touch each side once.",
+   "So count: 1, 2, 3, 4, 5, 6. A hexagon has 6 sides."
+  ],
+  "why": "Every hexagon has 6 sides.",
+  "say": [
+   "Touch each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides.",
+  "pic": {
+   "fp": "1tk4q0a",
+   "see": [
+    ["Trace 1 side. Say 1.", {"k": "own", "marks": [["line", 70.0, 10.0, 90.0, 44.6, "r"], ["t", 74.0, 30.8, "1", "b", 34]]}],
+    ["Go around. Count each side once.", {"k": "own", "marks": [["line", 70.0, 10.0, 90.0, 44.6, "r"], ["t", 74.0, 30.8, "1", "b", 34], ["line", 90.0, 44.6, 70.0, 79.3, "r"], ["t", 74.0, 58.5, "2", "b", 34], ["line", 70.0, 79.3, 30.0, 79.3, "r"], ["t", 50.0, 72.4, "3", "b", 34]]}],
+    ["So count to the last side. Write the number.", {"k": "own", "marks": [["line", 70.0, 10.0, 90.0, 44.6, "r"], ["t", 74.0, 30.8, "1", "b", 34], ["line", 90.0, 44.6, 70.0, 79.3, "r"], ["t", 74.0, 58.5, "2", "b", 34], ["line", 70.0, 79.3, 30.0, 79.3, "r"], ["t", 50.0, 72.4, "3", "b", 34], ["t", 50.0, 16.9, "?", "b", 34]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the cube.",
+  "steps": [
+   "The first solid is round. It is a ball.",
+   "The last solid has a point and 1 circle face. It is a cone.",
+   "So the second solid has only square faces. Circle the cube."
+  ],
+  "why": "All the faces of a cube are squares.",
+  "say": [
+   "It has flat faces.",
+   "All the faces are squares.",
+   "It is a cube."
+  ],
+  "answer": "The second solid is the cube.",
+  "pic": {
+   "fp": "fsmgr2",
+   "see": [
+    ["Point to the first solid. Can you find a flat face?", {"k": "own", "marks": [["ring", 17, 7, 88, 88]], "crop": [0, -2, 366, 112]}],
+    ["Look at the other 2 solids. Find their flat faces.", {"k": "own", "marks": [["path", "M218.1 71.7L218.1 24.2L191.0 40.5L191.0 88.0Z", "r"], ["path", "M147.5 77.8L191.0 88.0L191.0 40.5L147.5 30.3Z", "r"], ["path", "M174.7 14.0L218.1 24.2L191.0 40.5L147.5 30.3Z", "r"], ["path", "M274.0 77.9A31.1 9.9 0 0 1 336.20000000000005 77.9A31.1 9.9 0 0 1 274.0 77.9Z", "b"]]}],
+    ["So circle the solid with only square faces.", {"k": "own"}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "The bottom row has 3 cubes.",
+   "There is 1 more cube on top.",
+   "So 3 + 1 = 4. There are 4 cubes."
+  ],
+  "why": "Every cube counts once, on the bottom or on top.",
+  "say": [
+   "3 in the bottom row.",
+   "1 more on top.",
+   "4 cubes."
+  ],
+  "answer": "There are 4 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "make": [
+    ["Build this shape with real cubes.", {"k": "own"}],
+    ["Take the top cube off. Put it on the table.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sol", "cube"], ["sol", "cube"], {"gap": -55}], ["sol", "cube", "top cube"]]}],
+    ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "3"], ["sol", "cube", "?"], {"gap": 14}]]}]
+   ],
+   "see": [
+    ["Look at the bottom row. Count the cubes.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38]]}],
+    ["Look up. Count on for the top cube.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38], ["t", 29, 45, "?"]]}],
+    ["So write how many cubes.", [{"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38], ["t", 29, 45, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "The bottom row has 3 cubes.",
+   "The tower has 2 more cubes on top.",
+   "So 3 + 2 = 5. There are 5 cubes."
+  ],
+  "why": "Every cube counts once, on the bottom or on top.",
+  "say": [
+   "3 in the bottom row.",
+   "2 more on top.",
+   "5 cubes."
+  ],
+  "answer": "There are 5 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "make": [
+    ["Build this shape with real cubes.", {"k": "own"}],
+    ["Take the top cubes off. Put them on the table.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sol", "cube"], ["sol", "cube"], {"gap": -55}], ["row", ["sol", "cube"], ["sol", "cube"], {"gap": 30}]]}],
+    ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "3"], ["sol", "cube", "?"], ["sol", "cube", "?"], {"gap": 14}]]}]
+   ],
+   "see": [
+    ["Look at the bottom row. Count the cubes.", {"k": "own", "marks": [["t", 27, 126, "1", "n", 38], ["t", 69, 126, "2", "n", 38], ["t", 111, 126, "3", "n", 38]]}],
+    ["Look up the tower. Count on for each cube.", {"k": "own", "marks": [["t", 27, 126, "1", "n", 38], ["t", 69, 126, "2", "n", 38], ["t", 111, 126, "3", "n", 38], ["t", 69, 84, "?"], ["t", 69, 42, "?"]]}],
+    ["So write how many cubes.", [{"k": "own", "marks": [["t", 27, 126, "1", "n", 38], ["t", 69, 126, "2", "n", 38], ["t", 111, 126, "3", "n", 38], ["t", 69, 84, "?"], ["t", 69, 42, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "The bottom row has 2 cubes.",
+   "The top row has 2 cubes.",
+   "So 2 + 2 = 4. There are 4 cubes."
+  ],
+  "why": "Every cube counts once, on the bottom or on top.",
+  "say": [
+   "2 on the bottom.",
+   "2 on top.",
+   "4 cubes."
+  ],
+  "answer": "There are 4 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "make": [
+    ["Build this shape with real cubes.", {"k": "own"}],
+    ["Take the top row off. Put it on the table.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sol", "cube"], {"gap": -55}], ["row", ["sol", "cube"], ["sol", "cube"], {"gap": -55}]]}],
+    ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "?"], ["sol", "cube", "?"], {"gap": 14}]]}]
+   ],
+   "see": [
+    ["Look at the bottom row. Count the cubes.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38]]}],
+    ["Look at the top row. Count on for each cube.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 29, 45, "?"], ["t", 75, 45, "?"]]}],
+    ["So write how many cubes.", [{"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 29, 45, "?"], ["t", 75, 45, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes are in the tower.",
+  "steps": [
+   "Start at the bottom.",
+   "Go up. Count each cube once.",
+   "So count: 1, 2, 3, 4, 5. There are 5 cubes."
+  ],
+  "why": "Every cube counts once.",
+  "say": [
+   "Start at the bottom.",
+   "Count up.",
+   "5 cubes."
+  ],
+  "answer": "There are 5 cubes.",
+  "pic": {
+   "fp": "2mpwbi",
+   "make": [
+    ["Build this tower with real cubes.", {"k": "own"}],
+    ["Take the cubes off, one by one.", {"k": "own", "crop": [-30, 70, 260, 160], "marks": [["fill", 0, 0, 88, 98.5, "w"], ["path", "M6 100L24 86H64L46 100ZM64 86V101", "n"], ["fill", 100, 180, 40, 40, "b"], ["path", "M100 180H140V220H100Z", "n"], ["path", "M100 180L118 166H158L140 180M158 166V206L140 220", "n"], ["fill", 166, 180, 40, 40, "b"], ["path", "M166 180H206V220H166Z", "n"], ["path", "M166 180L184 166H224L206 180M224 166V206L206 220", "n"]]}],
+    ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "3"], ["sol", "cube", "?"], ["sol", "cube", "?"], {"gap": 14}]]}]
+   ],
+   "see": [
+    ["Start at the bottom cube. Say 1.", {"k": "own", "marks": [["t", 26, 200, "1", "n", 32]]}],
+    ["Go up. Count each cube once.", {"k": "own", "marks": [["t", 26, 200, "1", "n", 32], ["t", 26, 160, "2", "n", 32], ["t", 26, 120, "3", "n", 32]]}],
+    ["So count to the top. Write the number.", [{"k": "own", "marks": [["t", 26, 200, "1", "n", 32], ["t", 26, 160, "2", "n", 32], ["t", 26, 120, "3", "n", 32], ["t", 26, 40, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the shape 2 rectangles make.",
+  "steps": [
+   "2 blue squares make a rectangle.",
+   "2 pink squares make a rectangle.",
+   "Put the long sides together. All 4 sides are equal.",
+   "So the 2 rectangles make a bigger square. Circle square."
+  ],
+  "why": "Small shapes join to make a new, bigger shape.",
+  "say": [
+   "2 squares make a rectangle.",
+   "2 rectangles make a big square."
+  ],
+  "answer": "The 2 rectangles make a bigger square.",
+  "pic": {
+   "fp": "1csluwk",
+   "make": [
+    ["Join 2 blue squares. They make a rectangle.", {"k": "grid", "x": [0, 8], "y": [0, 6], "noax": true, "polys": [{"p": [[2, 3.5], [4, 3.5], [4, 5.5], [2, 5.5]], "c": "b"}, {"p": [[4, 3.5], [6, 3.5], [6, 5.5], [4, 5.5]], "c": "b"}]}],
+    ["Join 2 pink squares. They make a rectangle.", {"k": "grid", "x": [0, 8], "y": [0, 6], "noax": true, "polys": [{"p": [[2, 3.5], [4, 3.5], [4, 5.5], [2, 5.5]], "c": "b"}, {"p": [[4, 3.5], [6, 3.5], [6, 5.5], [4, 5.5]], "c": "b"}, {"p": [[2, 0.5], [4, 0.5], [4, 2.5], [2, 2.5]], "c": "r"}, {"p": [[4, 0.5], [6, 0.5], [6, 2.5], [4, 2.5]], "c": "r"}]}],
+    ["Push the long sides together. What shape is it?", {"k": "grid", "x": [0, 8], "y": [0, 6], "noax": true, "polys": [{"p": [[2, 3.5], [4, 3.5], [4, 5.5], [2, 5.5]], "c": "b"}, {"p": [[4, 3.5], [6, 3.5], [6, 5.5], [4, 5.5]], "c": "b"}, {"p": [[2, 0.5], [4, 0.5], [4, 2.5], [2, 2.5]], "c": "r"}, {"p": [[4, 0.5], [6, 0.5], [6, 2.5], [4, 2.5]], "c": "r"}], "arrows": [[4, 2.6, 4, 3.4]]}]
+   ],
+   "see": [
+    ["Trace around the blue rectangle.", {"k": "own", "marks": [["path", "M10.0 10.0L154.0 10.0L154.0 82.0L10.0 82.0Z", "b"]]}],
+    ["Trace around the pink rectangle.", {"k": "own", "marks": [["path", "M10.0 10.0L154.0 10.0L154.0 82.0L10.0 82.0Z", "b"], ["path", "M242.0 10.0L386.0 10.0L386.0 82.0L242.0 82.0Z", "r"]]}],
+    ["Move the pink one up. Will all 4 sides be equal?", [{"k": "own", "h": 110, "marks": [["path", "M10.0 10.0L154.0 10.0L154.0 82.0L10.0 82.0Z", "b"], ["path", "M242.0 10.0L386.0 10.0L386.0 82.0L242.0 82.0Z", "r"]]}, {"k": "grid", "x": [-6, 14], "y": [0, 6], "noax": true, "polys": [{"p": [[2, 3.5], [4, 3.5], [4, 5.5], [2, 5.5]], "c": "b"}, {"p": [[4, 3.5], [6, 3.5], [6, 5.5], [4, 5.5]], "c": "b"}, {"p": [[2, 0.5], [4, 0.5], [4, 2.5], [2, 2.5]], "c": "r"}, {"p": [[4, 0.5], [6, 0.5], [6, 2.5], [4, 2.5]], "c": "r"}], "arrows": [[4, 2.6, 4, 3.4]]}]],
+    ["So circle the shape they make.", [{"k": "own"}, {"k": "cards", "items": ["square", "triangle"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the shape 2 squares make.",
+  "steps": [
+   "2 yellow triangles make a square.",
+   "2 orange triangles make a square.",
+   "Put the squares side by side. There are 2 long sides and 2 short sides.",
+   "So the 2 squares make a rectangle. Circle rectangle."
+  ],
+  "why": "Small shapes join to make a new, bigger shape.",
+  "say": [
+   "2 triangles make a square.",
+   "2 squares make a rectangle."
+  ],
+  "answer": "The 2 squares make a rectangle.",
+  "pic": {
+   "fp": "k34nz5",
+   "make": [
+    ["Join 2 yellow triangles. They make a square.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0.5, 3.5], [0.5, 1], [3.0, 1]], "c": "y"}, {"p": [[0.5, 3.5], [3.0, 3.5], [3.0, 1]], "c": "y"}]}],
+    ["Join 2 orange triangles. They make a square.", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0.5, 3.5], [0.5, 1], [3.0, 1]], "c": "y"}, {"p": [[0.5, 3.5], [3.0, 3.5], [3.0, 1]], "c": "y"}, {"p": [[5, 3.5], [5, 1], [7.5, 1]], "c": "o"}, {"p": [[5, 3.5], [7.5, 3.5], [7.5, 1]], "c": "o"}]}],
+    ["Push the 2 squares together. What shape is it?", {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0.5, 3.5], [0.5, 1], [3.0, 1]], "c": "y"}, {"p": [[0.5, 3.5], [3.0, 3.5], [3.0, 1]], "c": "y"}, {"p": [[5, 3.5], [5, 1], [7.5, 1]], "c": "o"}, {"p": [[5, 3.5], [7.5, 3.5], [7.5, 1]], "c": "o"}], "arrows": [[4.9, 2.25, 3.2, 2.25]]}]
+   ],
+   "see": [
+    ["Trace around the yellow square.", {"k": "own", "marks": [["path", "M10.0 10.0L82.0 10.0L82.0 82.0L10.0 82.0Z", "r"]]}],
+    ["Trace around the orange square.", {"k": "own", "marks": [["path", "M10.0 10.0L82.0 10.0L82.0 82.0L10.0 82.0Z", "r"], ["path", "M170.0 10.0L242.0 10.0L242.0 82.0L170.0 82.0Z", "b"]]}],
+    ["Push them together. Which sides will be long?", [{"k": "own", "h": 120, "marks": [["path", "M10.0 10.0L82.0 10.0L82.0 82.0L10.0 82.0Z", "r"], ["path", "M170.0 10.0L242.0 10.0L242.0 82.0L170.0 82.0Z", "b"]]}, {"k": "grid", "x": [-4, 12], "y": [0, 5], "noax": true, "polys": [{"p": [[0.5, 3.5], [0.5, 1], [3.0, 1]], "c": "y"}, {"p": [[0.5, 3.5], [3.0, 3.5], [3.0, 1]], "c": "y"}, {"p": [[5, 3.5], [5, 1], [7.5, 1]], "c": "o"}, {"p": [[5, 3.5], [7.5, 3.5], [7.5, 1]], "c": "o"}], "arrows": [[4.9, 2.25, 3.2, 2.25]]}]],
+    ["So circle the shape they make.", [{"k": "own"}, {"k": "cards", "items": ["rectangle", "triangle"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: lines that show 2 triangles and 2 rhombuses.",
+  "steps": [
+   "The dashed lines show 6 triangles.",
+   "2 triangles make 1 rhombus. Leave out the line between them.",
+   "Do it again for 2 other triangles.",
+   "So trace the other 4 lines. You see 2 triangles and 2 rhombuses."
+  ],
+  "why": "2 triangles join to make 1 rhombus.",
+  "say": [
+   "2 triangles make 1 rhombus.",
+   "Leave out 2 lines.",
+   "2 triangles and 2 rhombuses."
+  ],
+  "answer": "Trace 4 of the 6 dashed lines: 2 triangles and 2 rhombuses.",
+  "pic": {
+   "fp": "1wa4qej",
+   "make": [
+    ["Put 6 triangle blocks on the hexagon.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6]], "c": "g"}, {"p": [[3.5, 3], [5.0, 5.6], [2.0, 5.6]], "c": "g"}, {"p": [[3.5, 3], [2.0, 5.6], [0.5, 3.0]], "c": "g"}, {"p": [[3.5, 3], [0.5, 3.0], [2.0, 0.4]], "c": "g"}, {"p": [[3.5, 3], [2.0, 0.4], [5.0, 0.4]], "c": "g"}, {"p": [[3.5, 3], [5.0, 0.4], [6.5, 3.0]], "c": "g"}]}],
+    ["Take off 2 triangles. Put 1 rhombus there.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[3.5, 3], [2.0, 5.6], [0.5, 3.0]], "c": "g"}, {"p": [[3.5, 3], [0.5, 3.0], [2.0, 0.4]], "c": "g"}, {"p": [[3.5, 3], [2.0, 0.4], [5.0, 0.4]], "c": "g"}, {"p": [[3.5, 3], [5.0, 0.4], [6.5, 3.0]], "c": "g"}]}],
+    ["Now exchange 2 more triangles for this rhombus.", {"k": "grid", "x": [0, 10], "y": [0, 6], "noax": true, "polys": [{"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[3.5, 3], [2.0, 5.6], [0.5, 3.0]], "c": "g"}, {"p": [[3.5, 3], [0.5, 3.0], [2.0, 0.4]], "c": "g"}, {"p": [[3.5, 3], [2.0, 0.4], [5.0, 0.4]], "c": "g"}, {"p": [[3.5, 3], [5.0, 0.4], [6.5, 3.0]], "c": "g"}, {"p": [[8.6, 0.4], [10.1, 3.0], [8.6, 5.6000000000000005], [7.1, 3.0]], "c": "b"}]}]
+   ],
+   "see": [
+    ["Find 2 triangles next to each other.", {"k": "own", "marks": [["dot", 72.0, 27.9, "b"], ["dot", 103.0, 45.8, "b"]]}],
+    ["Trace around both. This is 1 rhombus.", {"k": "own", "marks": [["path", "M72.0 63.7L41.0 10.0L103.0 10.0L134.0 63.7Z", "b"]]}],
+    ["Find 2 more triangles for the next rhombus.", {"k": "own", "marks": [["path", "M72.0 63.7L41.0 10.0L103.0 10.0L134.0 63.7Z", "b"], ["dot", 72.0, 99.5, "g"], ["dot", 41.0, 81.6, "g"]]}],
+    ["So trace the lines around them. Count the triangles left.", "="]
+   ]
+  },
+  "note": "Many answers are right: leave out any 2 lines that are not next to each other."
+ },
+ "wedo-2": {
+  "goal": "We find: lines that show 4 triangles and 1 rhombus.",
+  "steps": [
+   "Put a dot in the center.",
+   "Draw lines from the dot to 5 corners next to each other.",
+   "The lines make 4 triangles.",
+   "So the last part has 4 sides. It is the rhombus. You see 4 triangles and 1 rhombus."
+  ],
+  "why": "2 triangles make 1 rhombus, so one part is bigger.",
+  "say": [
+   "Start at the center.",
+   "5 lines to 5 corners.",
+   "4 triangles and 1 rhombus."
+  ],
+  "answer": "5 lines from the center make 4 triangles and 1 rhombus.",
+  "pic": {
+   "fp": "11kv3ub",
+   "make": [
+    ["Take 4 triangle blocks and 1 rhombus block.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}, {"p": [[10.2, 3.1], [13.2, 3.1], [11.7, 5.7]], "c": "g"}, {"p": [[15.2, 0.4], [16.7, 3.0], [15.2, 5.6000000000000005], [13.7, 3.0]], "c": "b"}]}],
+    ["Put the rhombus on the hexagon.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}, {"p": [[10.2, 3.1], [13.2, 3.1], [11.7, 5.7]], "c": "g"}]}],
+    ["Fill the rest with triangles. Leave no gaps.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[3.5, 3], [2.0, 5.6], [0.5, 3.0]], "c": "g"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}]}]
+   ],
+   "see": [
+    ["Put a dot in the center of the hexagon.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"]]}],
+    ["Draw a line from the dot to 1 corner.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"]]}],
+    ["Draw a line to the next corner. Find the triangle.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"], ["line", 160.0, 139.9, 310.0, 139.9, "r"]]}],
+    ["So keep going. Stop at 5 lines. Count the shapes.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"], ["line", 160.0, 139.9, 310.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 269.8, "r"]]}]
+   ]
+  },
+  "note": "The rhombus can be in any place."
+ },
+ "wedo-4": {
+  "goal": "We find: 1 line that makes 2 triangles.",
+  "steps": [
+   "Pick 1 corner.",
+   "Find the corner across from it.",
+   "So draw 1 straight line between them. You see 2 triangles."
+  ],
+  "why": "Each part has 3 sides, so each part is a triangle.",
+  "say": [
+   "Corner to corner.",
+   "1 line.",
+   "2 triangles."
+  ],
+  "answer": "1 line from corner to corner makes 2 triangles.",
+  "pic": {
+   "fp": "zyu87d",
+   "make": [
+    ["Take a paper rectangle and a straw.", {"k": "own", "marks": [["line", 2, 102, 158, 102, "o"]], "crop": [-4, 0, 168, 112]}],
+    ["Find 2 corners across from each other.", {"k": "own", "marks": [["line", 2, 102, 158, 102, "o"], ["dot", 10, 10, "b"], ["dot", 150, 80, "b"]], "crop": [-4, 0, 168, 112]}],
+    ["Put the straw on the 2 dots. What parts do you see?", "="]
+   ],
+   "see": [
+    ["Look at the 4 corners.", {"k": "own", "marks": [["dot", 10, 10, "n"], ["dot", 150, 10, "n"], ["dot", 150, 80, "n"], ["dot", 10, 80, "n"]]}],
+    ["Pick 1 corner. Put a dot on it.", {"k": "own", "marks": [["dot", 10, 10, "r"]]}],
+    ["Put a dot on the corner across from it.", {"k": "own", "marks": [["dot", 10, 10, "r"], ["dot", 150, 80, "r"]]}],
+    ["So draw 1 line between the dots. Count the triangles.", "="]
+   ]
+  },
+  "note": "The line can go between the other 2 corners too."
+ },
+ "youdo-6": {
+  "goal": "We find: lines that show 1 trapezoid and 3 triangles.",
+  "steps": [
+   "Trace the line across the middle.",
+   "The top half is 1 trapezoid.",
+   "In the bottom half, trace 2 lines from the center.",
+   "So the bottom half has 3 triangles. You see 1 trapezoid and 3 triangles."
+  ],
+  "why": "3 triangles are the same size as 1 trapezoid.",
+  "say": [
+   "1 line across the middle.",
+   "2 lines from the center.",
+   "1 trapezoid and 3 triangles."
+  ],
+  "answer": "1 line across the middle and 2 lines from the center: 1 trapezoid and 3 triangles.",
+  "pic": {
+   "fp": "1ecq9o1",
+   "make": [
+    ["Put 1 trapezoid block on the hexagon.", {"k": "grid", "x": [0, 14], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0]], "c": "r"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[8.6, 3.1], [11.6, 3.1], [10.1, 5.7]], "c": "g"}]}],
+    ["Put 1 triangle block under it.", {"k": "grid", "x": [0, 14], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0]], "c": "r"}, {"p": [[3.5, 3], [0.5, 3.0], [2.0, 0.4]], "c": "g"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}]}],
+    ["Fill the rest with triangles. Leave no gaps.", "="]
+   ],
+   "see": [
+    ["Trace the dashed line across the middle.", {"k": "own", "marks": [["line", 10.0, 63.7, 134.0, 63.7, "r"]]}],
+    ["Trace the top half. It is 1 trapezoid.", {"k": "own", "marks": [["path", "M10.0 63.7L41.0 10.0L103.0 10.0L134.0 63.7Z", "r"]]}],
+    ["Put a dot in the center. Find 2 dashed lines below.", {"k": "own", "marks": [["path", "M10.0 63.7L41.0 10.0L103.0 10.0L134.0 63.7Z", "r"], ["dot", 72.0, 63.7, "b"]]}],
+    ["So trace those 2 lines. Count the triangles.", "="]
+   ]
+  },
+  "note": "Any line across the middle is right. The trapezoid can be in the other half."
+ },
+ "youdo-8": {
+  "goal": "We decide: do 2 triangles always make a square?",
+  "steps": [
+   "Look at Lulwa's shape. It is 2 triangles.",
+   "It has 3 sides. A square has 4 sides.",
+   "So these 2 triangles make a big triangle, not a square. Circle False."
+  ],
+  "why": "The same 2 pieces can make different shapes.",
+  "say": [
+   "It has 3 sides.",
+   "It is a big triangle.",
+   "Not always a square."
+  ],
+  "answer": "False. These 2 triangles make a bigger triangle.",
+  "pic": {
+   "fp": "1wmj6qx",
+   "make": [
+    ["Take a paper square. Cut from corner to corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "g", "cut": [[0, 2]]}]}],
+    ["Join the 2 triangles. Make a square.", {"k": "grid", "x": [-3, 9], "y": [0, 4.5], "noax": true, "polys": [{"p": [[2, 0.5], [5, 0.5], [5, 3.5]], "c": "g"}, {"p": [[1.5, 1], [4.5, 4], [1.5, 4]], "c": "g"}]}],
+    ["Turn 1 triangle. Make Lulwa's shape.", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at Lulwa's shape. Then read what Lulwa says.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["2 triangles always make a square."]}]],
+    ["Trace around Lulwa's shape.", {"k": "own", "marks": [["path", "M10 80L80 10L150 80Z", "r"]]}],
+    ["Count the sides. Go around.", {"k": "own", "marks": [["path", "M10 80L80 10L150 80Z", "r"], ["t", 35, 38, "1", "b", 30], ["t", 125, 38, "2", "b", 30], ["t", 80, 95, "?"]], "crop": [0, 0, 160, 106]}],
+    ["So is it a square? Circle True or False.", [{"k": "own", "marks": [["path", "M10 80L80 10L150 80Z", "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

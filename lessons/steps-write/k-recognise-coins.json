@@ -109,5 +109,356 @@
    "1 is less than 10."
   ],
   "answer": "10 is more than 1."
+ },
+ "ido-0": {
+  "goal": "We find: the 10 dh coin.",
+  "steps": [
+   "Read each number: 1, 5, 10, 25, 50.",
+   "The number tells the name of the coin.",
+   "So circle the coin that says 10. This is a 10 dirham coin."
+  ],
+  "why": "The number on a coin tells its value.",
+  "say": [
+   "Read the number.",
+   "It says 10.",
+   "This is a 10 dirham coin."
+  ],
+  "answer": "Circle the 10 dh coin. This is a 10 dirham coin.",
+  "pic": {
+   "fp": "wi282k",
+   "make": [
+    ["Lay out 5 coins.", {"k": "own", "crop": [-6, -8, 380.0, 86.0]}],
+    ["Touch the first coin. Read its number. What coin is it?", {"k": "own", "crop": [-6, -8, 380.0, 120.0], "marks": [["path", "M2.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"], ["t", 31.0, 91, "?", "b", 24]]}],
+    ["The number is 1. It is a 1 dh coin.", {"k": "own", "crop": [-6, -8, 380.0, 120.0], "marks": [["path", "M2.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"], ["t", 31.0, 91, "1 dh", "r", 24]]}],
+    ["Read the other coins. Pick up the coin that says 10.", {"k": "own", "crop": [-6, -8, 380.0, 120.0], "marks": [["t", 101.0, 91, "?", "b", 24], ["t", 174.0, 91, "?", "b", 24], ["t", 250.0, 91, "?", "b", 24], ["t", 330.0, 91, "?", "b", 24]]}]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 380.0, 86.0]}],
+    ["The number names the coin. Point to 1. Say: 1 dirham coin.", [{"k": "own", "crop": [-6, -8, 380.0, 86.0], "h": 130, "marks": [["path", "M2.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"]]}, {"k": "gk", "p": [["t", "This is a 1 dirham coin.", "k", 30]]}]],
+    ["Point to 5. Say: 5 dirham coin.", [{"k": "own", "crop": [-6, -8, 380.0, 86.0], "h": 130, "marks": [["path", "M70.0,35.0 a31.0,31.0 0 1,0 62.0,0 a31.0,31.0 0 1,0 -62.0,0", "r"]]}, {"k": "gk", "p": [["t", "This is a 5 dirham coin.", "k", 30]]}]],
+    ["Look at the next 3 coins. Find the number 10.", [{"k": "own", "crop": [-6, -8, 380.0, 86.0], "h": 130, "marks": [["path", "M142.0,-3 H366.0 V71 H142.0 Z", "b"]]}, {"k": "cards", "items": ["10"]}]],
+    ["So circle the 10 dh coin. Then say the sentence.", [{"k": "own", "crop": [-6, -8, 380.0, 86.0], "h": 130}, {"k": "gk", "p": [["t", "This is a ? dirham coin.", "k", 30]]}]]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many coins and how many notes.",
+  "steps": [
+   "Coins are round. Count them: 1, 2 ...",
+   "Notes are paper. Count them: 1 ...",
+   "So there are 3 coins and 2 notes."
+  ],
+  "why": "A coin is round and hard. A note is paper.",
+  "say": [
+   "Coins are round.",
+   "Notes are paper.",
+   "3 coins. 2 notes."
+  ],
+  "answer": "There are 3 coins and 2 notes.",
+  "pic": {
+   "fp": "10kamht",
+   "make": [
+    ["Lay out these coins and notes.", {"k": "own", "crop": [-6, -8, 446, 86]}],
+    ["Feel a coin. It is round and hard. Feel a note. It is paper.", {"k": "own", "crop": [-6, -8, 446, 116], "marks": [["path", "M222.0,35.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["t", 256, 88, "coin", "r", 26], ["path", "M2,4 h100 v62 h-100 Z", "b"], ["t", 52, 88, "note", "b", 26]]}],
+    ["Take 2 trays. Put the notes here. Put the coins here.", {"k": "own", "crop": [-6, -8, 446, 186], "marks": [["path", "M10,92 h190 v76 h-190 Z", "b"], ["t", 105, 130, "notes", "b", 26], ["path", "M226,92 h204 v76 h-204 Z", "r"], ["t", 328, 130, "coins", "r", 26]]}],
+    ["Count each tray. Start with these. How many notes? How many coins?", {"k": "own", "crop": [-6, 84, 446, 124], "marks": [["path", "M10,92 h190 v76 h-190 Z", "b"], ["t", 105, 190, "notes", "b", 26], ["path", "M226,92 h204 v76 h-204 Z", "r"], ["t", 328, 190, "coins", "r", 26], ["path", "M22,108 h80 v44 h-80 Z", "k"], ["t", 62, 130, "QR 1", "k", 20], ["t", 160, 130, "?", "b", 30], ["path", "M238.0,130.0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0", "k"], ["t", 264, 130, "25", "k", 18], ["t", 380, 130, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to all the money. Some are coins. Some are notes.", {"k": "own", "crop": [-6, -8, 446, 86]}],
+    ["Coins are round. Touch each coin. Count from 1.", {"k": "own", "crop": [-6, -8, 446, 116], "marks": [["path", "M222.0,35.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["t", 256, 88, "1", "r", 26]]}],
+    ["Count on to the last coin. How many coins?", {"k": "own", "crop": [-6, -8, 446, 116], "marks": [["path", "M222.0,35.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["path", "M300.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"], ["path", "M374.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"], ["t", 256, 88, "1", "r", 26], ["t", 332, 88, "2", "r", 26], ["t", 403, 88, "?", "b", 26]]}],
+    ["Notes are paper. Touch each note. Count from 1.", {"k": "own", "crop": [-6, -8, 446, 116], "marks": [["path", "M2,4 h100 v62 h-100 Z", "b"], ["t", 52, 88, "1", "b", 26]]}],
+    ["Count on to the last note. How many notes?", {"k": "own", "crop": [-6, -8, 446, 116], "marks": [["path", "M2,4 h100 v62 h-100 Z", "b"], ["path", "M112,4 h100 v62 h-100 Z", "b"], ["t", 52, 88, "1", "b", 26], ["t", 162, 88, "?", "b", 26]]}],
+    ["So write how many coins and how many notes.", [{"k": "own", "h": 130, "crop": [-6, -8, 446, 86]}, {"k": "gk", "p": [["eq", "[?] coins   [?] notes", 40]]}]]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the 25 dh coin.",
+  "steps": [
+   "Read each number: 5, 25, 1, 50.",
+   "Look for the number 25.",
+   "So circle the second coin. It says 25."
+  ],
+  "why": "The number on a coin tells its value.",
+  "say": [
+   "Read each coin.",
+   "Find the number 25.",
+   "This is the 25 dh coin."
+  ],
+  "answer": "The second coin is the 25 dh coin.",
+  "pic": {
+   "fp": "l4djqm",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 306.0, 86.0]}],
+    ["Touch the first coin. Read its number.", {"k": "own", "crop": [-6, -8, 306.0, 120.0], "marks": [["path", "M2.0,35.0 a31.0,31.0 0 1,0 62.0,0 a31.0,31.0 0 1,0 -62.0,0", "r"], ["t", 33.0, 91, "?", "b", 24]]}],
+    ["It says 5. Is it the 25 dh coin?", {"k": "own", "crop": [-6, -8, 306.0, 120.0], "marks": [["path", "M2.0,35.0 a31.0,31.0 0 1,0 62.0,0 a31.0,31.0 0 1,0 -62.0,0", "r"], ["t", 33.0, 91, "5", "r", 24]]}],
+    ["No. Read the other coins. Pick up the coin that says 25.", {"k": "own", "crop": [-6, -8, 306.0, 120.0], "marks": [["t", 108.0, 91, "?", "b", 24], ["t", 181.0, 91, "?", "b", 24], ["t", 256.0, 91, "?", "b", 24]]}]
+   ],
+   "see": [
+    ["Point to each coin.", {"k": "own", "crop": [-6, -8, 306.0, 86.0]}],
+    ["We look for the number 25.", [{"k": "own", "crop": [-6, -8, 306.0, 86.0], "h": 130}, {"k": "cards", "items": ["25"]}]],
+    ["Read the first 2 coins. Do you see it?", [{"k": "own", "crop": [-6, -8, 306.0, 86.0], "h": 130, "marks": [["path", "M2.0,-3 H142.0 V71 H2.0 Z", "b"]]}, {"k": "cards", "items": ["25"]}]],
+    ["Read the last 2 coins. Do you see it?", [{"k": "own", "crop": [-6, -8, 306.0, 86.0], "h": 130, "marks": [["path", "M152.0,-3 H292.0 V71 H152.0 Z", "b"]]}, {"k": "cards", "items": ["25"]}]],
+    ["So circle the coin that says 25.", {"k": "own", "crop": [-6, -8, 306.0, 86.0]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the 1 dh coin.",
+  "steps": [
+   "Read each number: 10, 25, 1, 5.",
+   "Look for the number 1.",
+   "So circle the third coin. It says 1."
+  ],
+  "why": "The number on a coin tells its value.",
+  "say": [
+   "Read each coin.",
+   "Find the number 1.",
+   "This is the 1 dh coin."
+  ],
+  "answer": "The third coin is the 1 dh coin.",
+  "pic": {
+   "fp": "7mhbod",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 298.0, 86.0]}],
+    ["Touch the first coin. Read its number.", {"k": "own", "crop": [-6, -8, 298.0, 120.0], "marks": [["path", "M2.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"], ["t", 34.0, 91, "?", "b", 24]]}],
+    ["It says 10. Is it the 1 dh coin?", {"k": "own", "crop": [-6, -8, 298.0, 120.0], "marks": [["path", "M2.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"], ["t", 34.0, 91, "10", "r", 24]]}],
+    ["No. Read the other coins. Pick up the coin that says 1.", {"k": "own", "crop": [-6, -8, 298.0, 120.0], "marks": [["t", 110.0, 91, "?", "b", 24], ["t", 183.0, 91, "?", "b", 24], ["t", 253.0, 91, "?", "b", 24]]}]
+   ],
+   "see": [
+    ["Point to each coin.", {"k": "own", "crop": [-6, -8, 298.0, 86.0]}],
+    ["We look for the number 1.", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130}, {"k": "cards", "items": ["1"]}]],
+    ["Read the first 2 coins. Do you see it?", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130, "marks": [["path", "M2.0,-3 H144.0 V71 H2.0 Z", "b"]]}, {"k": "cards", "items": ["1"]}]],
+    ["Read the last 2 coins. Do you see it?", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130, "marks": [["path", "M154.0,-3 H284.0 V71 H154.0 Z", "b"]]}, {"k": "cards", "items": ["1"]}]],
+    ["So circle the coin that says 1.", {"k": "own", "crop": [-6, -8, 298.0, 86.0]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many 5 dh coins.",
+  "steps": [
+   "Read the number on each coin.",
+   "Touch only the 5 dh coins.",
+   "Count them: 1, 2 ...",
+   "So there are 3 coins of 5 dh."
+  ],
+  "why": "Count only one kind of coin.",
+  "say": [
+   "Read each coin.",
+   "Count only the 5 dh coins.",
+   "3 coins."
+  ],
+  "answer": "There are 3 coins of 5 dh.",
+  "pic": {
+   "fp": "12w3yph",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 364.0, 86.0]}],
+    ["Read each coin. Is it a 5 dh coin?", {"k": "own", "crop": [-6, -8, 364.0, 120.0], "marks": [["t", 33.0, 91, "?", "b", 24], ["t", 106.0, 91, "?", "b", 24], ["t", 179.0, 91, "?", "b", 24], ["t", 249.0, 91, "?", "b", 24], ["t", 319.0, 91, "?", "b", 24]]}],
+    ["Move every 5 dh coin to the tray.", {"k": "own", "crop": [-6, -8, 364.0, 178], "marks": [["path", "M20,96 h312.0 v64 h-312.0 Z", "b"], ["t", 176.0, 128, "5 dh coins", "b", 24]]}],
+    ["Count the coins in the tray. Start with this one. How many?", {"k": "own", "crop": [-6, 88, 364.0, 82], "marks": [["path", "M20,96 h312.0 v64 h-312.0 Z", "b"], ["path", "M34.0,128.0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0", "k"], ["t", 58, 128, "5 dh", "k", 24], ["t", 292.0, 128, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 364.0, 86.0]}],
+    ["Look at the first coin. Is it a 5 dh coin?", {"k": "own", "crop": [-6, -8, 364.0, 120.0], "marks": [["path", "M2.0,35.0 a31.0,31.0 0 1,0 62.0,0 a31.0,31.0 0 1,0 -62.0,0", "r"], ["t", 33.0, 91, "?", "b", 24]]}],
+    ["Yes. Put a tick under it. Count 1.", {"k": "own", "crop": [-6, -8, 364.0, 120.0], "marks": [["path", "M2.0,35.0 a31.0,31.0 0 1,0 62.0,0 a31.0,31.0 0 1,0 -62.0,0", "r"], ["path", "M24.0,86 l7,8 l13,-17", "g"]]}],
+    ["Look at the next coin. Is it a 5 dh coin?", {"k": "own", "crop": [-6, -8, 364.0, 120.0], "marks": [["path", "M74.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"], ["path", "M24.0,86 l7,8 l13,-17", "g"], ["t", 106.0, 91, "?", "b", 24]]}],
+    ["No. It gets no tick. Check the other 3 coins the same way.", {"k": "own", "crop": [-6, -8, 364.0, 120.0], "marks": [["path", "M148.0,-3 H350.0 V71 H148.0 Z", "b"], ["path", "M24.0,86 l7,8 l13,-17", "g"], ["t", 179.0, 91, "?", "b", 24], ["t", 249.0, 91, "?", "b", 24], ["t", 319.0, 91, "?", "b", 24]]}],
+    ["So finish the ticks. Count them. Write how many.", [{"k": "own", "crop": [-6, -8, 364.0, 120.0], "h": 170, "marks": [["path", "M24.0,86 l7,8 l13,-17", "g"], ["t", 179.0, 91, "?", "b", 24], ["t", 249.0, 91, "?", "b", 24], ["t", 319.0, 91, "?", "b", 24]]}, {"k": "gk", "p": [["eq", "[?] coins", 40]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many 10 dh coins.",
+  "steps": [
+   "Read the number on each coin.",
+   "Touch only the 10 dh coins.",
+   "Count them: 1, 2, 3 ...",
+   "So there are 4 coins of 10 dh."
+  ],
+  "why": "Count only one kind of coin.",
+  "say": [
+   "Read each coin.",
+   "Count only the 10 dh coins.",
+   "4 coins."
+  ],
+  "answer": "There are 4 coins of 10 dh.",
+  "pic": {
+   "fp": "dhdr34",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 452.0, 86.0]}],
+    ["Read each coin. Is it a 10 dh coin?", {"k": "own", "crop": [-6, -8, 452.0, 120.0], "marks": [["t", 34.0, 91, "?", "b", 24], ["t", 105.0, 91, "?", "b", 24], ["t", 176.0, 91, "?", "b", 24], ["t", 254.0, 91, "?", "b", 24], ["t", 332.0, 91, "?", "b", 24], ["t", 406.0, 91, "?", "b", 24]]}],
+    ["Move every 10 dh coin to the tray.", {"k": "own", "crop": [-6, -8, 452.0, 178], "marks": [["path", "M20,96 h400.0 v64 h-400.0 Z", "b"], ["t", 220.0, 128, "10 dh coins", "b", 24]]}],
+    ["Count the coins in the tray. Start with this one. How many?", {"k": "own", "crop": [-6, 88, 452.0, 82], "marks": [["path", "M20,96 h400.0 v64 h-400.0 Z", "b"], ["path", "M34.0,128.0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0", "k"], ["t", 58, 128, "10", "k", 24], ["t", 380.0, 128, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 452.0, 86.0]}],
+    ["Look at the first coin. Is it a 10 dh coin?", {"k": "own", "crop": [-6, -8, 452.0, 120.0], "marks": [["path", "M2.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"], ["t", 34.0, 91, "?", "b", 24]]}],
+    ["Yes. Put a tick under it. Count 1.", {"k": "own", "crop": [-6, -8, 452.0, 120.0], "marks": [["path", "M2.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"], ["path", "M25.0,86 l7,8 l13,-17", "g"]]}],
+    ["Look at the next coin. Is it a 10 dh coin?", {"k": "own", "crop": [-6, -8, 452.0, 120.0], "marks": [["path", "M76.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"], ["path", "M25.0,86 l7,8 l13,-17", "g"], ["t", 105.0, 91, "?", "b", 24]]}],
+    ["No. It gets no tick. Check the other 4 coins the same way.", {"k": "own", "crop": [-6, -8, 452.0, 120.0], "marks": [["path", "M144.0,-3 H438.0 V71 H144.0 Z", "b"], ["path", "M25.0,86 l7,8 l13,-17", "g"], ["t", 176.0, 91, "?", "b", 24], ["t", 254.0, 91, "?", "b", 24], ["t", 332.0, 91, "?", "b", 24], ["t", 406.0, 91, "?", "b", 24]]}],
+    ["So finish the ticks. Count them. Write how many.", [{"k": "own", "crop": [-6, -8, 452.0, 120.0], "h": 170, "marks": [["path", "M25.0,86 l7,8 l13,-17", "g"], ["t", 176.0, 91, "?", "b", 24], ["t", 254.0, 91, "?", "b", 24], ["t", 332.0, 91, "?", "b", 24], ["t", 406.0, 91, "?", "b", 24]]}, {"k": "gk", "p": [["eq", "[?] coins", 40]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: how many 25 dh coins.",
+  "steps": [
+   "Read the number on each coin.",
+   "Touch only the 25 dh coins.",
+   "Count them: 1 ...",
+   "So there are 2 coins of 25 dh."
+  ],
+  "why": "Count only one kind of coin.",
+  "say": [
+   "Read each coin.",
+   "Count only the 25 dh coins.",
+   "2 coins."
+  ],
+  "answer": "There are 2 coins of 25 dh.",
+  "pic": {
+   "fp": "ap4ynx",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 230.0, 86.0]}],
+    ["Read each coin. Is it a 25 dh coin?", {"k": "own", "crop": [-6, -8, 230.0, 120.0], "marks": [["t", 36.0, 91, "?", "b", 24], ["t", 109.0, 91, "?", "b", 24], ["t", 182.0, 91, "?", "b", 24]]}],
+    ["Move every 25 dh coin to the tray.", {"k": "own", "crop": [-6, -8, 230.0, 178], "marks": [["path", "M20,96 h178.0 v64 h-178.0 Z", "b"], ["t", 109.0, 128, "25 dh coins", "b", 24]]}],
+    ["Count the coins in the tray. Start with this one. How many?", {"k": "own", "crop": [-6, 88, 230.0, 82], "marks": [["path", "M20,96 h178.0 v64 h-178.0 Z", "b"], ["path", "M34.0,128.0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0", "k"], ["t", 58, 128, "25", "k", 24], ["t", 158.0, 128, "?", "b", 30]]}]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 230.0, 86.0]}],
+    ["Look at the first coin. Is it a 25 dh coin?", {"k": "own", "crop": [-6, -8, 230.0, 120.0], "marks": [["path", "M2.0,35.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["t", 36.0, 91, "?", "b", 24]]}],
+    ["Yes. Put a tick under it. Count 1.", {"k": "own", "crop": [-6, -8, 230.0, 120.0], "marks": [["path", "M2.0,35.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"], ["path", "M27.0,86 l7,8 l13,-17", "g"]]}],
+    ["Look at the next coin. Is it a 25 dh coin?", {"k": "own", "crop": [-6, -8, 230.0, 120.0], "marks": [["path", "M80.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"], ["path", "M27.0,86 l7,8 l13,-17", "g"], ["t", 109.0, 91, "?", "b", 24]]}],
+    ["No. It gets no tick. Now check the last coin.", {"k": "own", "crop": [-6, -8, 230.0, 120.0], "marks": [["path", "M148.0,-3 H216.0 V71 H148.0 Z", "b"], ["path", "M27.0,86 l7,8 l13,-17", "g"], ["t", 182.0, 91, "?", "b", 24]]}],
+    ["So finish the ticks. Count them. Write how many.", [{"k": "own", "crop": [-6, -8, 230.0, 120.0], "h": 170, "marks": [["path", "M27.0,86 l7,8 l13,-17", "g"], ["t", 182.0, 91, "?", "b", 24]]}, {"k": "gk", "p": [["eq", "[?] coins", 40]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: all the 50 dh coins.",
+  "steps": [
+   "First 2 coins: 50 and 5. The first coin is 50.",
+   "Next 2 coins: 50 and 25. The third coin is 50.",
+   "Last 2 coins: 1 and 50. The last coin is 50.",
+   "So circle the first, third and last coins. That is 3 coins."
+  ],
+  "why": "All means every one. Check each coin.",
+  "say": [
+   "Read each coin.",
+   "Circle each 50 dh coin.",
+   "There are 3."
+  ],
+  "answer": "Circle the first, third and sixth coins. There are 3 coins of 50 dh.",
+  "pic": {
+   "fp": "1d9rpf7",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 470.0, 86.0]}],
+    ["Read each coin. Is it a 50 dh coin?", {"k": "own", "crop": [-6, -8, 470.0, 120.0], "marks": [["t", 38.0, 91, "?", "b", 24], ["t", 115.0, 91, "?", "b", 24], ["t", 192.0, 91, "?", "b", 24], ["t", 272.0, 91, "?", "b", 24], ["t", 345.0, 91, "?", "b", 24], ["t", 420.0, 91, "?", "b", 24]]}],
+    ["Move every 50 dh coin to the tray.", {"k": "own", "crop": [-6, -8, 470, 178], "marks": [["path", "M20,96 h418 v64 h-418 Z", "b"], ["t", 229, 128, "50 dh coins", "b", 24]]}]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 470.0, 86.0]}],
+    ["We look for the number 50. There can be more than one.", [{"k": "own", "crop": [-6, -8, 470.0, 86.0], "h": 110}, {"k": "cards", "items": ["50"]}]],
+    ["Read the first 2 coins. Do you see 50?", [{"k": "own", "crop": [-6, -8, 470.0, 86.0], "h": 110, "marks": [["path", "M2.0,-3 H146.0 V71 H2.0 Z", "b"]]}, {"k": "cards", "items": ["50"]}]],
+    ["Read the next 2 coins. Do you see 50?", [{"k": "own", "crop": [-6, -8, 470.0, 86.0], "h": 110, "marks": [["path", "M156.0,-3 H306.0 V71 H156.0 Z", "b"]]}, {"k": "cards", "items": ["50"]}]],
+    ["Read the last 2 coins. Do you see 50?", [{"k": "own", "crop": [-6, -8, 470.0, 86.0], "h": 110, "marks": [["path", "M316.0,-3 H456.0 V71 H316.0 Z", "b"]]}, {"k": "cards", "items": ["50"]}]],
+    ["So circle all the coins that say 50.", {"k": "own", "crop": [-6, -8, 470.0, 86.0]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the coin with the greatest value.",
+  "steps": [
+   "Read each number: 10, 50, 5.",
+   "The number on the coin is its value.",
+   "So 50 is the greatest number. Circle the 50 dh coin."
+  ],
+  "why": "The value is the number on the coin, not the size of the coin.",
+  "say": [
+   "Read each number.",
+   "50 is the greatest.",
+   "Circle the 50 dh coin."
+  ],
+  "answer": "The 50 dh coin has the greatest value.",
+  "pic": {
+   "fp": "k066gd",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 234.0, 86.0]}],
+    ["Put a number card under each coin.", {"k": "own", "crop": [-6, -8, 234.0, 120.0], "marks": [["path", "M14.0,76 h40 v30 h-40 Z", "k"], ["t", 34.0, 91, "10", "k", 34], ["path", "M92.0,76 h40 v30 h-40 Z", "k"], ["t", 112.0, 91, "50", "k", 34], ["path", "M169.0,76 h40 v30 h-40 Z", "k"], ["t", 189.0, 91, "5", "k", 34]]}],
+    ["Put the cards in order. Which number is the smallest?", [{"k": "own", "crop": [-6, -8, 234.0, 120.0], "h": 170, "marks": [["path", "M14.0,76 h40 v30 h-40 Z", "k"], ["t", 34.0, 91, "10", "k", 26], ["path", "M92.0,76 h40 v30 h-40 Z", "k"], ["t", 112.0, 91, "50", "k", 26], ["path", "M169.0,76 h40 v30 h-40 Z", "k"], ["t", 189.0, 91, "5", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]],
+    ["5 is the smallest. Put it first. Now put the others in order.", [{"k": "own", "crop": [-6, -8, 234.0, 120.0], "h": 170, "marks": [["path", "M14.0,76 h40 v30 h-40 Z", "k"], ["t", 34.0, 91, "10", "k", 26], ["path", "M92.0,76 h40 v30 h-40 Z", "k"], ["t", 112.0, 91, "50", "k", 26]]}, {"k": "gk", "p": [["trk", ["5", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 234.0, 86.0]}],
+    ["The value is the number on the coin. Find 10 on the line.", [{"k": "own", "crop": [-6, -8, 234.0, 86.0], "h": 130, "marks": [["path", "M2.0,35.0 a32.0,32.0 0 1,0 64.0,0 a32.0,32.0 0 1,0 -64.0,0", "r"]]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60]}]],
+    ["10 is here. Now find 50 on the line.", [{"k": "own", "crop": [-6, -8, 234.0, 86.0], "h": 130, "marks": [["path", "M76.0,35.0 a36.0,36.0 0 1,0 72.0,0 a36.0,36.0 0 1,0 -72.0,0", "r"]]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "pts": [[10, "10 dh", "r"]]}]],
+    ["50 is here. Now find 5 on the line.", [{"k": "own", "crop": [-6, -8, 234.0, 86.0], "h": 130, "marks": [["path", "M158.0,35.0 a31.0,31.0 0 1,0 62.0,0 a31.0,31.0 0 1,0 -62.0,0", "r"]]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "pts": [[10, "10 dh", "r"], [50, "50 dh", "r"]]}]],
+    ["5 is here. Numbers to the right are greater. Which is the greatest?", [{"k": "own", "crop": [-6, -8, 234.0, 86.0], "h": 130}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 10, 20, 30, 40, 50, 60], "pts": [[10, "10 dh", "r"], [50, "50 dh", "r"], [5, "5 dh", "r"]]}]],
+    ["So circle the coin with the greatest value.", {"k": "own", "crop": [-6, -8, 234.0, 86.0]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the coin with the smallest value.",
+  "steps": [
+   "Read each number: 25, 5, 10, 1.",
+   "The number on the coin is its value.",
+   "So 1 is the smallest number. Circle the 1 dh coin."
+  ],
+  "why": "The value is the number on the coin, not the size of the coin.",
+  "say": [
+   "Read each number.",
+   "1 is the smallest.",
+   "Circle the 1 dh coin."
+  ],
+  "answer": "The 1 dh coin has the smallest value.",
+  "pic": {
+   "fp": "1off9r8",
+   "make": [
+    ["Lay out these coins.", {"k": "own", "crop": [-6, -8, 298.0, 86.0]}],
+    ["Put a number card under each coin.", {"k": "own", "crop": [-6, -8, 298.0, 120.0], "marks": [["path", "M16.0,76 h40 v30 h-40 Z", "k"], ["t", 36.0, 91, "25", "k", 34], ["path", "M91.0,76 h40 v30 h-40 Z", "k"], ["t", 111.0, 91, "5", "k", 34], ["path", "M164.0,76 h40 v30 h-40 Z", "k"], ["t", 184.0, 91, "10", "k", 34], ["path", "M235.0,76 h40 v30 h-40 Z", "k"], ["t", 255.0, 91, "1", "k", 34]]}],
+    ["Put the cards in order. Which number is the greatest?", [{"k": "own", "crop": [-6, -8, 298.0, 120.0], "h": 170, "marks": [["path", "M16.0,76 h40 v30 h-40 Z", "k"], ["t", 36.0, 91, "25", "k", 26], ["path", "M91.0,76 h40 v30 h-40 Z", "k"], ["t", 111.0, 91, "5", "k", 26], ["path", "M164.0,76 h40 v30 h-40 Z", "k"], ["t", 184.0, 91, "10", "k", 26], ["path", "M235.0,76 h40 v30 h-40 Z", "k"], ["t", 255.0, 91, "1", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?", "?"]]]}]],
+    ["25 is the greatest. Put it first. Now put the others in order.", [{"k": "own", "crop": [-6, -8, 298.0, 120.0], "h": 170, "marks": [["path", "M91.0,76 h40 v30 h-40 Z", "k"], ["t", 111.0, 91, "5", "k", 26], ["path", "M164.0,76 h40 v30 h-40 Z", "k"], ["t", 184.0, 91, "10", "k", 26], ["path", "M235.0,76 h40 v30 h-40 Z", "k"], ["t", 255.0, 91, "1", "k", 26]]}, {"k": "gk", "p": [["trk", ["25", "?", "?", "?"]]]}]]
+   ],
+   "see": [
+    ["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 298.0, 86.0]}],
+    ["The value is the number on the coin. Find 25 on the line.", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130, "marks": [["path", "M2.0,35.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 5, 10, 15, 20, 25, 30]}]],
+    ["25 is here. Now find 5 and 10 on the line.", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130, "marks": [["path", "M80.0,-3 H216.0 V71 H80.0 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"]]}]],
+    ["5 and 10 are here. Now find 1 on the line.", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130, "marks": [["path", "M226.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}]],
+    ["1 is here. Numbers to the left are smaller. Which is the smallest?", [{"k": "own", "crop": [-6, -8, 298.0, 86.0], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"], [1, "1 dh", "r"]]}]],
+    ["So circle the coin with the smallest value.", {"k": "own", "crop": [-6, -8, 298.0, 86.0]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is Tamim right?",
+  "steps": [
+   "A coin is round and hard.",
+   "QR 1 is not round. It is made of paper.",
+   "Paper money is a note.",
+   "So No. Tamim is not right. QR 1 is a note."
+  ],
+  "why": "Coins are round and hard. Notes are paper money.",
+  "say": [
+   "A coin is round.",
+   "QR 1 is paper.",
+   "QR 1 is a note."
+  ],
+  "answer": "No. QR 1 is a note, not a coin.",
+  "pic": {
+   "fp": "1kw0vto",
+   "make": [
+    ["Take a QR 1 note and a 1 dh coin.", {"k": "own", "crop": [-8, -6, 190, 82]}],
+    ["Feel the coin. It is round and hard.", {"k": "own", "crop": [-8, -6, 190, 82], "marks": [["path", "M112.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"]]}],
+    ["Feel QR 1. Is it hard? Can you fold it?", {"k": "own", "crop": [-8, -6, 190, 82], "marks": [["path", "M6,10 h92 v50 h-92 Z", "r"]]}]
+   ],
+   "see": [
+    ["Read what Tamim says. Point to QR 1.", [{"k": "gk", "p": [["t", "Tamim: QR 1 is a coin.", "k", 30]]}, {"k": "own", "h": 190, "crop": [-8, -6, 190, 82]}]],
+    ["Trace the 1 dh. A coin is round.", {"k": "own", "crop": [-8, -6, 190, 82], "marks": [["path", "M112.0,35.0 a29.0,29.0 0 1,0 58.0,0 a29.0,29.0 0 1,0 -58.0,0", "r"]]}],
+    ["Trace QR 1. Is it round?", {"k": "own", "crop": [-8, -6, 190, 82], "marks": [["path", "M6,10 h92 v50 h-92 Z", "r"]]}],
+    ["It has 4 straight sides, and it is made of paper.", {"k": "own", "crop": [-8, -6, 190, 82], "marks": [["path", "M6,10 h92 v50 h-92 Z", "r"]]}],
+    ["So circle Yes or No.", [{"k": "own", "h": 150, "crop": [-8, -6, 190, 82]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  }
 }

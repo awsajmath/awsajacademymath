@@ -291,5 +291,143 @@
    "They are not equal groups."
   ],
   "answer": "No. One group has 3, not 2."
+ },
+ "pre-0": {
+  "goal": "We find: how many are in each group.",
+  "steps": [
+   "There are 4 groups.",
+   "Look at 1 group. Touch each dot.",
+   "The groups are equal. Each group has the same number.",
+   "So count 1 group: 1, 2, 3. There are 3 in each group."
+  ],
+  "why": "Equal groups all have the same number in them.",
+  "say": [
+   "4 equal groups.",
+   "3 in each group."
+  ],
+  "answer": "There are 3 in each group.",
+  "pic": {
+   "fp": "1hflh9c",
+   "see": [
+    ["Point to each group. There are 4 groups.", {"k": "own", "crop": [-5, -5, 172, 172], "marks": [["path", "M-0.8999999999999986 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"], ["path", "M84.3 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"], ["path", "M-0.8999999999999986 123.8a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"], ["path", "M84.3 123.8a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"]]}],
+    ["Look at 1 group. Touch each dot in it.", {"k": "own", "crop": [-5, -5, 172, 172], "marks": [["path", "M-0.8999999999999986 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"]]}],
+    ["So count the dots in 1 group. Write the number.", "="]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the next 2 numbers when we count in 2s.",
+  "steps": [
+   "Read: 2, 4, 6. Each number is 2 more.",
+   "Start at 6. Jump 2.",
+   "Then jump 2 again.",
+   "So 6 + 2 = 8 and 8 + 2 = 10. The numbers are 8 and 10."
+  ],
+  "why": "Counting in 2s adds 2 each time.",
+  "say": [
+   "Count in 2s.",
+   "2, 4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 8 and 10.",
+  "pic": {
+   "fp": "1dzy5n8",
+   "see": [
+    ["Read the numbers: 2, 4, 6. Each number is 2 more.", {"k": "own", "marks": [["ring", 4, 4, 206, 54]]}],
+    ["Start at 6. Draw 2 more jumps of 2.", {"k": "own", "marks": [["path", "M41 -2Q72 -34 103 -2", "r"], ["path", "M95 -8L103 -2L104 -12", "r"], ["t", 72.0, -29.0, "+2", "r", 20], ["path", "M111 -2Q142 -34 173 -2", "r"], ["path", "M165 -8L173 -2L174 -12", "r"], ["t", 142.0, -29.0, "+2", "r", 20], ["path", "M181 -2Q212 -34 243 -2", "r"], ["path", "M235 -8L243 -2L244 -12", "r"], ["t", 212.0, -29.0, "+2", "r", 20], ["path", "M251 -2Q282 -34 313 -2", "r"], ["path", "M305 -8L313 -2L314 -12", "r"], ["t", 282.0, -29.0, "+2", "r", 20], ["t", 247, 31, "?", "g", 32], ["t", 317, 31, "?", "g", 32]], "crop": [0, -36, 354, 98]}],
+    ["So write the 2 numbers in the empty boxes.", {"k": "own", "marks": [["ring", 214, 4, 66, 54], ["ring", 284, 4, 66, 54]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is 5 + 5 the same as 2 + 2 + 2 + 2 + 2?",
+  "steps": [
+   "Count the top picture in 5s: 2 groups of 5.",
+   "5 + 5 = 10.",
+   "Count the bottom picture in 2s: 2, 4, 6, 8, 10.",
+   "So the totals are the same. Circle True. Both make 10."
+  ],
+  "why": "Different equal groups can make the same total.",
+  "say": [
+   "2 groups of 5 is 10.",
+   "5 groups of 2 is 10.",
+   "It is true."
+  ],
+  "answer": "True. Both make 10.",
+  "pic": {
+   "fp": "16rv2fj",
+   "make": [
+    ["Make 2 towers of 5 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "cuts": [5], "top": "5 + 5"}],
+    ["Make 5 towers of 2 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "cuts": [2, 4, 6, 8], "top": "2 + 2 + 2 + 2 + 2"}],
+    ["Put 1 counter for each cube. Is one line longer?", {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 11}], ["cu", [[2, "r"], [2, "b"], [2, "r"], [2, "b"], [2, "r"]], {"per": 11}]]}]
+   ],
+   "see": [
+    ["Look at the 2 pictures: groups of 5 and groups of 2.", {"k": "own"}],
+    ["Draw a bar with 2 parts of 5.", [{"k": "own", "marks": [["ring", 2, 2, 156, 72]], "h": 140}, {"k": "bar", "rows": [{"lab": "5 + 5", "parts": [[5, "5"], [5, "5"]], "top": "?"}]}]],
+    ["Draw a bar with 5 parts of 2 under it.", [{"k": "own", "marks": [["ring", 0, 80, 372, 76]], "h": 140, "crop": [-4, 0, 380, 160]}, {"k": "bar", "rows": [{"lab": "5 + 5", "parts": [[5, "5"], [5, "5"]], "top": "?"}, {"lab": "2s", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 4, "?"]]}]}]],
+    ["Look at the ends of the bars. Count each bar.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "5 + 5", "parts": [[5, "5"], [5, "5"]], "top": "?"}, {"lab": "2s", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 4, "?"]]}]}]],
+    ["So circle True or False. Write what both make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the addition that matches the picture.",
+  "steps": [
+   "Count the plates: 3 plates.",
+   "Count the dots on 1 plate: 4.",
+   "Write one number for each plate.",
+   "So 3 plates of 4 is 4 + 4 + 4. Circle 4 + 4 + 4."
+  ],
+  "why": "The addition has one number for each group.",
+  "say": [
+   "3 groups.",
+   "4 in each group.",
+   "4 + 4 + 4."
+  ],
+  "answer": "The addition 4 + 4 + 4 matches the picture.",
+  "pic": {
+   "fp": "q6wmqc",
+   "make": [
+    ["Put out 3 plates.", {"k": "grp", "n": 3, "each": 4, "done": 0}],
+    ["Put 4 counters on each plate.", {"k": "grp", "n": 3, "each": 4}],
+    ["Put a number card under each plate. How many are on it?", {"k": "grp", "n": 3, "each": 4, "names": "?"}]
+   ],
+   "see": [
+    ["Count the plates: 1, 2, 3.", {"k": "own", "marks": [["t", 38.6, 92, "1", "b", 20], ["t", 123.8, 92, "2", "b", 20], ["t", 209, 92, "3", "b", 20]], "crop": [0, 0, 248, 106]}],
+    ["Count the dots on 1 plate: 1, 2, 3, 4.", {"k": "own", "crop": [-5, -5, 258, 88], "marks": [["path", "M-0.8999999999999986 38.6a39.5 39.5 0 1 0 79 0a39.5 39.5 0 1 0 -79 0", "o"]]}],
+    ["Look at 4 + 4. It is only 2 plates of 4.", [{"k": "own", "h": 120}, {"k": "grp", "n": 2, "each": 4, "names": "4"}]],
+    ["Look at 3 + 3 + 3. It is 3 plates of 3.", [{"k": "own", "h": 120}, {"k": "grp", "n": 3, "each": 3, "names": "3"}]],
+    ["So circle the addition that matches the plates.", [{"k": "own"}, {"k": "cards", "items": ["4 + 4 + 4", "3 + 3 + 3", "3 + 4", "4 + 4"], "w": 4}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many 10 dh coins and 5 dh coins make 20 dh.",
+  "steps": [
+   "1. Count in 10s to 20: 10 + 10 = 20.",
+   "2. Count in 5s to 20: 5 + 5 + 5 + 5 = 20.",
+   "Now count the coins in each line.",
+   "So 2 coins of 10 dh make 20 dh. 4 coins of 5 dh make 20 dh."
+  ],
+  "why": "A 5 dh coin is smaller in value, so we need more coins.",
+  "say": [
+   "10 + 10 = 20. 2 coins.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "4 coins of 5 dh."
+  ],
+  "answer": "2 coins of 10 dh make 20 dh, and 4 coins of 5 dh make 20 dh.",
+  "pic": {
+   "fp": "1fnny58",
+   "make": [
+    ["Take 10 dh coins one by one. Count in 10s. Stop at 20.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"]]]}],
+    ["Now take 5 dh coins. Count in 5s. Stop at 20.", {"k": "gk", "p": [["mon", ["c5", "c5", "c5", "c5", "c5", "c5", "c5"]]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to each coin.", {"k": "own"}],
+    ["Draw a bar for 20 dh.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}]}]],
+    ["Cut a bar of 20 into parts of 10. Start with 1 part.", [{"k": "own", "marks": [["ring", 4, 5, 60, 60]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "?", "w", "d"]]}]}]],
+    ["Cut a bar of 20 into parts of 5. Start with 1 part.", [{"k": "own", "marks": [["ring", 140, 5, 58, 60]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "?", "w", "d"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [15, "?", "w", "d"]]}]}]],
+    ["So finish each bar. Count the parts. Write how many coins.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "?", "w", "d"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [15, "?", "w", "d"]]}]}]]
+   ]
+  }
  }
 }

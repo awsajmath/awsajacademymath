@@ -372,177 +372,47 @@
   "pic": {
    "fp": "1nhalmo",
    "make": [
-    [
-     "Make square A with tiles: 6 rows of 6.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 6,
-      "as": "sq",
-      "top": "6",
-      "side": "6"
-     }
-    ],
-    [
-     "Use the same 36 tiles for B. B is 9 long. Put 9 tiles in the first row.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 9,
-      "as": "sq",
-      "top": "9"
-     }
-    ],
-    [
-     "Make more rows of 9 until all 36 tiles are used. Count the rows.",
-     {
-      "k": "arr",
-      "r": 4,
-      "c": 9,
-      "as": "sq",
-      "top": "9",
-      "side": "?"
-     }
-    ]
+    ["Make square A with tiles: 6 rows of 6.", {"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6"}],
+    ["Use the same 36 tiles for B. B is 9 long. Put 9 tiles in the first row.", {"k": "arr", "r": 1, "c": 9, "as": "sq", "top": "9"}],
+    ["Make more rows of 9 until all 36 tiles are used. Count the rows.", {"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9", "side": "?"}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 6 cm, same area and 9 cm.",
-     {
-      "k": "story",
-      "nums": [
-       "6 cm",
-       "same area",
-       "9 cm"
-      ],
-      "q": "Find the area of A. Find the width of B."
-     }
-    ],
-    [
-     "Draw square A. It has 6 rows of 6 squares: 6 × 6 = 36.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          6,
-          0
-         ],
-         [
-          6,
-          6
-         ],
-         [
-          0,
-          6
-         ]
-        ],
-        "c": "o",
-        "grid": true,
-        "sides": [
-         "6 cm",
-         "6 cm",
-         "",
-         ""
-        ],
-        "t": "A"
-       }
-      ]
-     }
-    ],
-    [
-     "B has the same area, 36 squares. B is 9 cm long. We do not know the width.",
-     {
-      "k": "shape",
-      "shapes": [
-       {
-        "p": [
-         [
-          0,
-          0
-         ],
-         [
-          9,
-          0
-         ],
-         [
-          9,
-          4
-         ],
-         [
-          0,
-          4
-         ]
-        ],
-        "c": "g",
-        "sides": [
-         "9 cm",
-         "?",
-         "",
-         ""
-        ],
-        "t": "B",
-        "in": "36 squares"
-       }
-      ]
-     }
-    ],
-    [
-     "How many rows of 9 make 36? Count in 9s: 9, 18, 27, 36.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 36,
-      "step": 3,
-      "lab": 9,
-      "jumps": [
-       [
-        0,
-        9,
-        "9"
-       ],
-       [
-        9,
-        18,
-        "9"
-       ],
-       [
-        18,
-        27,
-        "9"
-       ],
-       [
-        27,
-        36,
-        "9"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the area of A. Then count the rows of 9 to find the width of B.",
-     [
-      {
-       "k": "arr",
-       "r": 4,
-       "c": 9,
-       "as": "sq",
-       "top": "9",
-       "side": "?"
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "9 × ? = 36"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 6 cm, same area and 9 cm.", {"k": "story", "nums": ["6 cm", "same area", "9 cm"], "q": "Find the area of A. Find the width of B."}],
+    ["Draw square A. It has 6 rows of 6 squares: 6 × 6 = 36.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "grid": true, "sides": ["6 cm", "6 cm", "", ""], "t": "A"}]}],
+    ["B has the same area, 36 squares. B is 9 cm long. We do not know the width.", {"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 4], [0, 4]], "c": "g", "sides": ["9 cm", "?", "", ""], "t": "B", "in": "36 squares"}]}],
+    ["How many rows of 9 make 36? Count in 9s: 9, 18, 27, 36.", {"k": "line", "lo": 0, "hi": 36, "step": 3, "lab": 9, "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"]]}],
+    ["So write the area of A. Then count the rows of 9 to find the width of B.", [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9", "side": "?"}, {"k": "eq", "rows": ["9 × ? = 36"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is the area of a 4 cm by 3 cm rectangle 7 square cm?",
+  "steps": [
+   "Reem added the sides: 4 + 3 = 7.",
+   "Area is the number of squares inside.",
+   "There are 3 rows of 4 squares. Multiply.",
+   "So 4 × 3 = 12 square cm, not 7. Circle False."
+  ],
+  "why": "Area counts all the squares inside. Multiply the rows by the squares in a row.",
+  "say": [
+   "1 row has 4 squares.",
+   "There are 3 rows.",
+   "The area is 12 square centimeters."
+  ],
+  "answer": "False. Reem added. The area is 4 × 3 = 12 square cm.",
+  "pic": {
+   "fp": "2vc5po",
+   "make": [
+    ["Draw a 4 cm by 3 cm rectangle. Put 1 row of 4 square tiles in it.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 4, "top": "4 cm", "side": "3 cm"}],
+    ["Reem says 7 square cm. Put 7 tiles in it. Is the rectangle full?", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 7, "top": "4 cm", "side": "3 cm"}],
+    ["Put tiles in all the empty places too. Then count: 3 rows of 4.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 7, "top": "4 cm", "side": "3 cm", "hr": [0, 1, 2]}]
+   ],
+   "see": [
+    ["Look at the 2 sides: 4 cm and 3 cm.", {"k": "own", "marks": [], "crop": [-5, 26, 335, 174]}],
+    ["Reem did 4 + 3 = ?", {"k": "own", "marks": [["path", "M86.8,148 L222.8,148 L222.8,46", "r"], ["t", 154.8, 97, "4 + 3 = ?", "n", 25]], "crop": [-5, 26, 335, 174]}],
+    ["4 + 3 = 7. This adds 2 sides. It does not count the squares inside.", {"k": "own", "marks": [["path", "M86.8,148 L222.8,148 L222.8,46", "r"], ["t", 154.8, 97, "4 + 3 = 7", "n", 25]], "crop": [-5, 26, 335, 174]}],
+    ["Area is the squares inside. 1 row has 4 squares, each 1 square cm.", {"k": "own", "marks": [["line", 120.8, 46, 120.8, 148, "n"], ["line", 154.8, 46, 154.8, 148, "n"], ["line", 188.8, 46, 188.8, 148, "n"], ["line", 86.8, 80, 222.8, 80, "n"], ["line", 86.8, 114, 222.8, 114, "n"], ["fill", 86.8, 46, 136, 34, "o"]], "crop": [-5, 26, 335, 174]}],
+    ["So count 3 rows of 4 squares. Is the area 7? Circle True or False.", [{"k": "own", "marks": [["line", 120.8, 46, 120.8, 148, "n"], ["line", 154.8, 46, 154.8, 148, "n"], ["line", 188.8, 46, 188.8, 148, "n"], ["line", 86.8, 80, 222.8, 80, "n"], ["line", 86.8, 114, 222.8, 114, "n"]], "crop": [-5, 26, 335, 174]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
  }

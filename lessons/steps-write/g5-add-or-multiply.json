@@ -127,88 +127,9 @@
   "pic": {
    "fp": "b3iil1",
    "see": [
-    [
-     "Draw a bar of 30. Draw a bar of 5 under it, to the same scale.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          30,
-          "30"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the bar of 30 into parts of 5.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         6,
-         5,
-         "5"
-        ],
-        "top": "30"
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So count the parts. Write how many times the size of 5 it is.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         6,
-         5,
-         "5"
-        ],
-        "top": "30",
-        "under": [
-         [
-          0,
-          5,
-          "? parts"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw a bar of 30. Draw a bar of 5 under it, to the same scale.", {"k": "bar", "rows": [{"parts": [[30, "30"]]}, {"parts": [[5, "5", "g"]]}]}],
+    ["Cut the bar of 30 into parts of 5.", {"k": "bar", "rows": [{"n": [6, 5, "5"], "top": "30"}, {"parts": [[5, "5", "g"]]}]}],
+    ["So count the parts. Write how many times the size of 5 it is.", {"k": "bar", "rows": [{"n": [6, 5, "5"], "top": "30", "under": [[0, 5, "? parts"]]}, {"parts": [[5, "5", "g"]]}]}]
    ]
   }
  },
@@ -228,48 +149,9 @@
   "pic": {
    "fp": "11jmdxb",
    "see": [
-    [
-     "Try it with a number. Start with 2. The machine does × 4. It gives 8.",
-     {
-      "k": "mach",
-      "in": "2",
-      "ops": [
-       "× 4"
-      ],
-      "out": "8"
-     }
-    ],
-    [
-     "Now go back from 8 to 2. Cut 8 into 4 equal parts. One part is 2.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         2,
-         "2"
-        ],
-        "shade": 1,
-        "top": "8"
-       }
-      ]
-     }
-    ],
-    [
-     "So write the step that takes 8 back to 2.",
-     {
-      "k": "mach",
-      "in": "2",
-      "ops": [
-       "× 4"
-      ],
-      "out": "8",
-      "back": [
-       "?"
-      ]
-     }
-    ]
+    ["Try it with a number. Start with 2. The machine does × 4. It gives 8.", {"k": "mach", "in": "2", "ops": ["× 4"], "out": "8"}],
+    ["Now go back from 8 to 2. Cut 8 into 4 equal parts. One part is 2.", {"k": "bar", "rows": [{"n": [4, 2, "2"], "shade": 1, "top": "8"}]}],
+    ["So write the step that takes 8 back to 2.", {"k": "mach", "in": "2", "ops": ["× 4"], "out": "8", "back": ["?"]}]
    ]
   }
  },
@@ -292,192 +174,16 @@
   "pic": {
    "fp": "119eqna",
    "make": [
-    [
-     "Take 1 rod of 10 cubes. Take 10 more rods. Make a square of 100.",
-     {
-      "k": "arr",
-      "r": 11,
-      "c": 10,
-      "rcuts": [
-       1
-      ],
-      "as": "sq"
-     }
-    ],
-    [
-     "Put the 1 rod on the 100. Count the cubes that are not covered: 10, 20, 30...",
-     {
-      "k": "arr",
-      "r": 10,
-      "c": 10,
-      "rcuts": [
-       1
-      ],
-      "as": "sq"
-     }
-    ],
-    [
-     "Now count all the rods in the 100. How many rods of 10 are there?",
-     {
-      "k": "arr",
-      "r": 10,
-      "c": 10,
-      "rcuts": [
-       1,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       8,
-       9
-      ],
-      "as": "sq"
-     }
-    ]
+    ["Take 1 rod of 10 cubes. Take 10 more rods. Make a square of 100.", {"k": "arr", "r": 11, "c": 10, "rcuts": [1], "as": "sq"}],
+    ["Put the 1 rod on the 100. Count the cubes that are not covered: 10, 20, 30...", {"k": "arr", "r": 10, "c": 10, "rcuts": [1], "as": "sq"}],
+    ["Now count all the rods in the 100. How many rods of 10 are there?", {"k": "arr", "r": 10, "c": 10, "rcuts": [1, 2, 3, 4, 5, 6, 7, 8, 9], "as": "sq"}]
    ],
    "see": [
-    [
-     "Sentence 1: how much more? Mark 10 on the bar of 100. The rest is 90.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "g"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          10,
-          "10"
-         ],
-         [
-          90,
-          "90 more",
-          "w"
-         ]
-        ],
-        "top": "100"
-       }
-      ]
-     }
-    ],
-    [
-     "Sentence 2: how many times the size? Cut 100 into parts of 10. There are 10 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "g"
-         ]
-        ]
-       },
-       {
-        "n": [
-         10,
-         10,
-         "10"
-        ],
-        "top": "100"
-       }
-      ]
-     }
-    ],
-    [
-     "Sentence 3: look at 1 of the 10 equal parts. One part is a tenth of 100.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "g"
-         ]
-        ]
-       },
-       {
-        "n": [
-         10,
-         10,
-         "10"
-        ],
-        "shade": 1,
-        "top": "100"
-       }
-      ]
-     }
-    ],
-    [
-     "Sentence 4: draw 10 more than 10. 10 + 10 = 20. Compare it with 100.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          10,
-          "10",
-          "g"
-         ],
-         [
-          10,
-          "10",
-          "p"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          100,
-          "100"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle every sentence that is true.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "True or false?"
-      ],
-      "rows": [
-       [
-        "100 is 90 more than 10",
-        "?"
-       ],
-       [
-        "100 is 10 times the size of 10",
-        "?"
-       ],
-       [
-        "10 is a tenth the size of 100",
-        "?"
-       ],
-       [
-        "100 is 10 more than 10",
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Sentence 1: how much more? Mark 10 on the bar of 100. The rest is 90.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"]]}, {"parts": [[10, "10"], [90, "90 more", "w"]], "top": "100"}]}],
+    ["Sentence 2: how many times the size? Cut 100 into parts of 10. There are 10 parts.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"]]}, {"n": [10, 10, "10"], "top": "100"}]}],
+    ["Sentence 3: look at 1 of the 10 equal parts. One part is a tenth of 100.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"]]}, {"n": [10, 10, "10"], "shade": 1, "top": "100"}]}],
+    ["Sentence 4: draw 10 more than 10. 10 + 10 = 20. Compare it with 100.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [10, "10", "p"]]}, {"parts": [[100, "100"]]}]}],
+    ["So circle every sentence that is true.", {"k": "tab", "head": ["", "True or false?"], "rows": [["100 is 90 more than 10", "?"], ["100 is 10 times the size of 10", "?"], ["10 is a tenth the size of 100", "?"], ["100 is 10 more than 10", "?"]]}]
    ]
   }
  },
@@ -498,612 +204,16 @@
   "pic": {
    "fp": "1cjit19",
    "make": [
-    [
-     "Make a line of 5 cubes and a line of 10 cubes.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Rule + 5: put 5 more cubes on each time. Make the next line.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Rule × 2: make 2 copies of the last line each time. Make the next line.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Make a line of 5 cubes and a line of 10 cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
+    ["Rule + 5: put 5 more cubes on each time. Make the next line.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["Rule × 2: make 2 copies of the last line each time. Make the next line.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}]
    ],
    "see": [
-    [
-     "Rule 1 is + 5. From 5 to 10 is a jump of 5.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 25,
-      "step": 5,
-      "lab": [
-       0,
-       5,
-       10,
-       25
-      ],
-      "jumps": [
-       [
-        5,
-        10,
-        "+ 5"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make 2 more jumps. Every jump is the same size.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        5,
-        10,
-        "+ 5"
-       ],
-       [
-        10,
-        15,
-        "+ 5"
-       ],
-       [
-        15,
-        20,
-        "+ 5"
-       ]
-      ],
-      "ask": [
-       15,
-       20
-      ]
-     }
-    ],
-    [
-     "Rule 2 is × 2. 10 is 2 copies of 5. Draw 2 copies of 10 next.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          5,
-          "5"
-         ]
-        ]
-       },
-       {
-        "n": [
-         2,
-         5,
-         "5",
-         "o"
-        ]
-       },
-       {
-        "n": [
-         2,
-         10,
-         "10",
-         "g"
-        ],
-        "top": "?"
-       }
-      ]
-     }
-    ],
-    [
-     "Then make 2 copies again. The jumps get bigger and bigger.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 45,
-      "step": 5,
-      "lab": [
-       0,
-       5,
-       10,
-       30
-      ],
-      "jumps": [
-       [
-        5,
-        10,
-        "× 2"
-       ],
-       [
-        10,
-        20,
-        "× 2"
-       ],
-       [
-        20,
-        40,
-        "× 2"
-       ]
-      ],
-      "ask": [
-       20,
-       40
-      ]
-     }
-    ],
-    [
-     "So write the next 2 numbers for each rule.",
-     {
-      "k": "tab",
-      "head": [
-       "Rule",
-       "1st",
-       "2nd",
-       "3rd",
-       "4th"
-      ],
-      "rows": [
-       [
-        "+ 5",
-        5,
-        10,
-        "?",
-        "?"
-       ],
-       [
-        "× 2",
-        5,
-        10,
-        "?",
-        "?"
-       ]
-      ],
-      "first": true
-     }
-    ]
+    ["Rule 1 is + 5. From 5 to 10 is a jump of 5.", {"k": "line", "lo": 0, "hi": 25, "step": 5, "lab": [0, 5, 10, 25], "jumps": [[5, 10, "+ 5"]]}],
+    ["Make 2 more jumps. Every jump is the same size.", {"+": 1, "jumps": [[5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"]], "ask": [15, 20]}],
+    ["Rule 2 is × 2. 10 is 2 copies of 5. Draw 2 copies of 10 next.", {"k": "bar", "rows": [{"parts": [[5, "5"]]}, {"n": [2, 5, "5", "o"]}, {"n": [2, 10, "10", "g"], "top": "?"}]}],
+    ["Then make 2 copies again. The jumps get bigger and bigger.", {"k": "line", "lo": 0, "hi": 45, "step": 5, "lab": [0, 5, 10, 30], "jumps": [[5, 10, "× 2"], [10, 20, "× 2"], [20, 40, "× 2"]], "ask": [20, 40]}],
+    ["So write the next 2 numbers for each rule.", {"k": "tab", "head": ["Rule", "1st", "2nd", "3rd", "4th"], "rows": [["+ 5", 5, 10, "?", "?"], ["× 2", 5, 10, "?", "?"]], "first": true}]
    ]
   }
  },
@@ -1125,624 +235,16 @@
   "pic": {
    "fp": "1wa8we0",
    "make": [
-    [
-     "Make a line of 6 cubes and a line of 24 cubes.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the line of 24 into lines of 6. Count how many copies of 6 there are.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "b"
-         ],
-         [
-          1,
-          "",
-          "b"
-         ],
-         [
-          1,
-          "",
-          "b"
-         ],
-         [
-          1,
-          "",
-          "b"
-         ],
-         [
-          1,
-          "",
-          "b"
-         ],
-         [
-          1,
-          "",
-          "b"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now put the 6 on the 24. Count the extra cubes. That is how many more.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Make a line of 6 cubes and a line of 24 cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Cut the line of 24 into lines of 6. Count how many copies of 6 there are.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Now put the 6 on the 24. Count the extra cubes. That is how many more.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}]
    ],
    "see": [
-    [
-     "Draw 24 and 6 to the same scale. 24 is the bigger number.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          24,
-          "24"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "How many times the size? Cut 24 into parts of 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         6,
-         "6"
-        ],
-        "top": "24"
-       },
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "How many more? Mark 6 on the 24. The extra is 24 − 6 = 18.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "6"
-         ],
-         [
-          18,
-          "18 more",
-          "w"
-         ]
-        ],
-        "top": "24"
-       },
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Check d). 6 times the size of 6 is 6 × 6 = 36. Compare it with 24.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          24,
-          "24"
-         ]
-        ]
-       },
-       {
-        "n": [
-         6,
-         6,
-         "6",
-         "p"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the sentence that is true for 24 and 6.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 24 is 4 times the size of 6",
-       "b) 24 is 4 more than 6",
-       "c) 6 is 18 times the size of 24",
-       "d) 24 is 6 times the size of 6"
-      ],
-      "w": 1
-     }
-    ]
+    ["Draw 24 and 6 to the same scale. 24 is the bigger number.", {"k": "bar", "rows": [{"parts": [[24, "24"]]}, {"parts": [[6, "6", "g"]]}]}],
+    ["How many times the size? Cut 24 into parts of 6.", {"k": "bar", "rows": [{"n": [4, 6, "6"], "top": "24"}, {"parts": [[6, "6", "g"]]}]}],
+    ["How many more? Mark 6 on the 24. The extra is 24 − 6 = 18.", {"k": "bar", "rows": [{"parts": [[6, "6"], [18, "18 more", "w"]], "top": "24"}, {"parts": [[6, "6", "g"]]}]}],
+    ["Check d). 6 times the size of 6 is 6 × 6 = 36. Compare it with 24.", {"k": "bar", "rows": [{"parts": [[24, "24"]]}, {"n": [6, 6, "6", "p"]}]}],
+    ["So circle the sentence that is true for 24 and 6.", {"k": "cards", "items": ["a) 24 is 4 times the size of 6", "b) 24 is 4 more than 6", "c) 6 is 18 times the size of 24", "d) 24 is 6 times the size of 6"], "w": 1}]
    ]
   }
  },
@@ -1762,421 +264,15 @@
   "pic": {
    "fp": "14l2ju6",
    "make": [
-    [
-     "Make a line of 3 cubes and a line of 9 cubes.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the 9 into lines of 3. How many copies of 3 are there?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Make a line of 4 cubes. Put 5 more on. Compare it with 20 cubes.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Make a line of 3 cubes and a line of 9 cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Cut the 9 into lines of 3. How many copies of 3 are there?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["Make a line of 4 cubes. Put 5 more on. Compare it with 20 cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]
    ],
    "see": [
-    [
-     "Sentence 1: draw 9 and 3 to the same scale.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          9,
-          "9"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut 9 into parts of 3. Count the copies.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         3,
-         "3"
-        ],
-        "top": "9"
-       },
-       {
-        "parts": [
-         [
-          3,
-          "3",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Sentence 2: draw 5 more than 4. 4 + 5 = 9. Compare it with 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          20,
-          "20"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          4,
-          "4",
-          "g"
-         ],
-         [
-          5,
-          "5 more",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each sentence.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "True or false?"
-      ],
-      "rows": [
-       [
-        "9 is 3 times the size of 3",
-        "?"
-       ],
-       [
-        "20 is 5 more than 4",
-        "?"
-       ]
-      ]
-     }
-    ]
+    ["Sentence 1: draw 9 and 3 to the same scale.", {"k": "bar", "rows": [{"parts": [[9, "9"]]}, {"parts": [[3, "3", "g"]]}]}],
+    ["Cut 9 into parts of 3. Count the copies.", {"k": "bar", "rows": [{"n": [3, 3, "3"], "top": "9"}, {"parts": [[3, "3", "g"]]}]}],
+    ["Sentence 2: draw 5 more than 4. 4 + 5 = 9. Compare it with 20.", {"k": "bar", "rows": [{"parts": [[20, "20"]]}, {"parts": [[4, "4", "g"], [5, "5 more", "p"]]}]}],
+    ["So circle True or False for each sentence.", {"k": "tab", "head": ["", "True or false?"], "rows": [["9 is 3 times the size of 3", "?"], ["20 is 5 more than 4", "?"]]}]
    ]
   }
  },
@@ -2197,430 +293,274 @@
   "pic": {
    "fp": "bztmz2",
    "make": [
-    [
-     "Make a line of 2 cubes and a line of 6 cubes.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Mo's way: how many cubes did we add to 2? Add the same number to 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Amir's way: how many copies of 2 make 6? Make the same number of copies of 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ]
-        ]
-       },
-       {
-        "parts": [
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "g"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ],
-         [
-          1,
-          "",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Make a line of 2 cubes and a line of 6 cubes.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
+    ["Mo's way: how many cubes did we add to 2? Add the same number to 6.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
+    ["Amir's way: how many copies of 2 make 6? Make the same number of copies of 6.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 2, 6, 10 and 18.",
-     {
-      "k": "story",
-      "nums": [
-       "2, 6",
-       "Mo: 10",
-       "Amir: 18"
-      ],
-      "q": "Who is right?"
-     }
-    ],
-    [
-     "Mo adds. Draw the jump from 2 to 6 and from 6 to 10. Are the jumps the same size?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 12,
-      "step": 1,
-      "lab": [
-       0,
-       2,
-       4,
-       6,
-       8,
-       10,
-       12
-      ],
-      "jumps": [
-       [
-        2,
-        6,
-        "+ ?"
-       ],
-       [
-        6,
-        10,
-        "+ ?"
-       ]
-      ]
-     }
-    ],
-    [
-     "Amir multiplies. Cut 6 into 2s. Cut 18 into 6s. Is it the same number of copies?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2,
-          "2"
-         ]
-        ]
-       },
-       {
-        "n": [
-         3,
-         2,
-         "2",
-         "o"
-        ],
-        "top": "6"
-       },
-       {
-        "n": [
-         3,
-         6,
-         "6",
-         "g"
-        ],
-        "top": "18"
-       }
-      ]
-     }
-    ],
-    [
-     "So write what Mo adds and what Amir multiplies by. Decide who is right.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "Rule",
-       "1st",
-       "2nd",
-       "3rd"
-      ],
-      "rows": [
-       [
-        "Mo",
-        "+ ?",
-        2,
-        6,
-        10
-       ],
-       [
-        "Amir",
-        "× ?",
-        2,
-        6,
-        18
-       ]
-      ],
-      "first": true
-     }
-    ]
+    ["Read the story two times. Circle 2, 6, 10 and 18.", {"k": "story", "nums": ["2, 6", "Mo: 10", "Amir: 18"], "q": "Who is right?"}],
+    ["Mo adds. Draw the jump from 2 to 6 and from 6 to 10. Are the jumps the same size?", {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 2, 4, 6, 8, 10, 12], "jumps": [[2, 6, "+ ?"], [6, 10, "+ ?"]]}],
+    ["Amir multiplies. Cut 6 into 2s. Cut 18 into 6s. Is it the same number of copies?", {"k": "bar", "rows": [{"parts": [[2, "2"]]}, {"n": [3, 2, "2", "o"], "top": "6"}, {"n": [3, 6, "6", "g"], "top": "18"}]}],
+    ["So write what Mo adds and what Amir multiplies by. Decide who is right.", {"k": "tab", "head": ["", "Rule", "1st", "2nd", "3rd"], "rows": [["Mo", "+ ?", 2, 6, 10], ["Amir", "× ?", 2, 6, 18]], "first": true}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "From 4 to 8 is + 4. From 8 to 12 is + 4.",
+   "The step is the same each time.",
+   "So 12 + 4 = 16. The next number is 16."
+  ],
+  "why": "A sequence repeats the same step.",
+  "say": [
+   "The step is plus 4.",
+   "12 plus 4 is 16."
+  ],
+  "answer": "The next number is 16.",
+  "pic": {
+   "fp": "yjdrll",
+   "see": [
+    ["Look at 4 and 8. Find them on the number line. What is the jump?", [{"k": "own", "h": 110, "marks": [["ring", 4, 2, 190, 78]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[4, 8, "+ ?"]], "ask": [16]}]],
+    ["Look at 8 and 12. Is it the same jump, + 4?", [{"k": "own", "h": 110, "marks": [["ring", 106, 2, 190, 78]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[4, 8, "+ 4"], [8, 12, "+ 4"]], "ask": [16]}]],
+    ["So jump + 4 again from 12. Write the number where you land.", [{"k": "own", "h": 110, "marks": [["ring", 208, 2, 190, 78]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"]], "ask": [16]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many more 8 is than 2.",
+  "steps": [
+   "Start at 2. How many more to get to 8?",
+   "2 + ? = 8.",
+   "So 8 − 2 = 6. 8 is 6 more than 2."
+  ],
+  "why": "Adding links two numbers by the difference. + 6 goes from 2 to 8 and − 6 goes back.",
+  "say": [
+   "2 plus 6 is 8.",
+   "8 minus 6 is 2.",
+   "8 is 6 more than 2."
+  ],
+  "answer": "8 is 6 more than 2.",
+  "pic": {
+   "fp": "1nil9bf",
+   "make": [
+    ["Make a tower of 2 cubes. Make a tower of 8 cubes.", {"k": "bar", "rows": [{"lab": "A", "n": [2, 1, "", "o"]}, {"lab": "B", "n": [8, 1, "", "o"]}]}],
+    ["Match 2 cubes in B with the 2 cubes in A. Count the extra cubes.", {"k": "bar", "rows": [{"lab": "A", "n": [2, 1, "", "o"]}, {"lab": "B", "parts": [[1, ""], [1, ""], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[2, 7, "? more"]]}]}],
+    ["Take the extra cubes off B. Now B is the same as A.", {"k": "bar", "rows": [{"lab": "A", "n": [2, 1, "", "o"]}, {"lab": "B", "parts": [[1, ""], [1, ""], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"]], "under": [[2, 7, "− ?"]]}]}]
+   ],
+   "see": [
+    ["Look at 2 and 8. Draw a bar for 2 and a bar for 8. Start them at the same place.", [{"k": "own", "h": 170, "marks": [["fill", 150, 4, 90, 42, "w"], ["fill", 150, 215, 90, 42, "w"], ["t", 191, 26, "+ ?", "r", 32], ["t", 191, 236, "− ?", "r", 32]], "crop": [0, 0, 382, 272]}, {"k": "bar", "rows": [{"parts": [[2, "2"]], "lab": "A"}, {"parts": [[8, "8", "g"]], "lab": "B"}]}]],
+    ["Mark 2 in the B bar. The other part is how many more.", {"k": "bar", "rows": [{"parts": [[2, "2"]], "lab": "A"}, {"parts": [[2, "2"], [6, "?", "g"]], "lab": "B"}]}],
+    ["Start at 2 on a number line. Jump to 8. How long is the jump?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[2, 8, "+ ?"]]}],
+    ["Now go back from 8 to 2. It is the same number, but we take away.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[2, 8, "+ ?"], [8, 2, "− ?", "b"]]}],
+    ["So write how many more 8 is than 2.", [{"k": "own", "h": 170, "marks": [["fill", 150, 4, 90, 42, "w"], ["fill", 150, 215, 90, 42, "w"], ["t", 191, 26, "+ ?", "r", 32], ["t", 191, 236, "− ?", "r", 32]], "crop": [0, 0, 382, 272]}, {"k": "bar", "rows": [{"parts": [[2, "2"]], "lab": "A"}, {"parts": [[2, "2"], [6, "?", "g"]], "lab": "B"}]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 2 numbers that can come next.",
+  "steps": [
+   "From 3 to 6 is + 3. It is also × 2.",
+   "Add 3 again: 6 + 3 = 9.",
+   "Now multiply by 2 again.",
+   "So 6 × 2 = 12. The next number can be 9 or 12."
+  ],
+  "why": "Two numbers can fit an adding rule and a multiplying rule. Each rule gives its own next number.",
+  "say": [
+   "Add 3: the next is 9.",
+   "Times 2: the next is 12.",
+   "Both can be right."
+  ],
+  "answer": "Add 3: 9. Multiply by 2: 12.",
+  "pic": {
+   "fp": "7rmkbk",
+   "make": [
+    ["Make a tower of 3 cubes. Make a tower of 6 cubes.", {"k": "bar", "rows": [{"lab": "first", "n": [3, 1, "", "o"]}, {"lab": "second", "n": [6, 1, "", "o"]}]}],
+    ["Add 3: put 3 cubes on a tower of 6. How many cubes now?", {"k": "bar", "rows": [{"lab": "first", "n": [3, 1, "", "o"]}, {"lab": "second", "n": [6, 1, "", "o"]}, {"parts": [[6, "6"], [3, "+ 3", "g"]], "lab": "next"}]}],
+    ["Multiply by 2: make the tower of 6 two times. How many cubes now?", {"k": "bar", "rows": [{"lab": "first", "n": [3, 1, "", "o"]}, {"lab": "second", "n": [6, 1, "", "o"]}, {"parts": [[6, "6"], [6, "6", "g"]], "lab": "next"}]}]
+   ],
+   "see": [
+    ["Look at 3 and 6. How can you go from 3 to 6?", {"k": "own", "marks": []}],
+    ["One way is + 3. Start at 3. Jump + 3. You land on 6.", {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": [0, 3, 6], "jumps": [[3, 6, "+ 3"]]}],
+    ["Use + 3 again. Jump from 6. Where do you land?", {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": [0, 3, 6], "jumps": [[3, 6, "+ 3"], [6, 9, "+ 3"]], "ask": [9]}],
+    ["The other way is × 2. 6 is 2 groups of 3. The next is 2 groups of 6.", {"k": "bar", "rows": [{"parts": [[3, "3"]], "lab": "first"}, {"parts": [[3, "3"], [3, "3"]], "lab": "second"}, {"parts": [[6, "6", "g"], [6, "6", "g"]], "lab": "next", "top": "?"}]}],
+    ["So write 2 answers: one for + 3 and one for × 2.", {"k": "eq", "rows": ["6 + 3 = ?", "6 × 2 = ?"]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is 16 the next number after 4 and 12?",
+  "steps": [
+   "From 4 to 12 is + 8. From 12 to 16 is only + 4. The step is not the same.",
+   "Add 8 again: 12 + 8 = 20.",
+   "4 × 3 = 12. Now multiply by 3 again.",
+   "So 12 × 3 = 36. Circle Disagree. The next number is 20 (+ 8) or 36 (× 3)."
+  ],
+  "why": "A sequence repeats the same step. 4 + 12 adds the two numbers. It does not repeat the step.",
+  "say": [
+   "Use the same step again.",
+   "Plus 8 gives 20.",
+   "Times 3 gives 36."
+  ],
+  "answer": "Disagree. With the same step, the next number is 20 (+ 8) or 36 (× 3).",
+  "pic": {
+   "fp": "1v60p4i",
+   "make": [
+    ["Make a tower of 4 cubes. Make a tower of 12 cubes.", {"k": "bar", "rows": [{"lab": "first", "n": [4, 1, "", "o"]}, {"lab": "second", "n": [12, 1, "", "o"]}]}],
+    ["12 is 8 more than 4. Add 8 again to 12. How many cubes?", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "first"}, {"parts": [[4, "4"], [8, "+ 8", "g"]], "lab": "second"}, {"parts": [[12, "12"], [8, "+ 8", "g"]], "lab": "next"}]}],
+    ["12 is also 3 groups of 4. Make 3 groups of 12. How many cubes?", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "first"}, {"parts": [[4, "4"], [4, "4"], [4, "4"]], "lab": "second"}, {"parts": [[12, "12", "g"], [12, "12", "g"], [12, "12", "g"]], "lab": "next"}]}]
+   ],
+   "see": [
+    ["Look at 4 and 12. A rule uses the same step every time.", {"k": "own", "marks": []}],
+    ["Look at Amal's numbers. First + 8, then + 4. Is it the same step?", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 12, 16], "jumps": [[4, 12, "+ 8"], [12, 16, "+ 4"]]}],
+    ["Use + 8 again. Jump from 12. Where do you land?", {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 12], "jumps": [[4, 12, "+ 8"], [12, 20, "+ 8"]], "ask": [20]}],
+    ["Try × 3. 12 is 3 groups of 4. The next is 3 groups of 12.", {"k": "bar", "rows": [{"parts": [[4, "4"]], "lab": "first"}, {"parts": [[4, "4"], [4, "4"], [4, "4"]], "lab": "second"}, {"parts": [[12, "12", "g"], [12, "12", "g"], [12, "12", "g"]], "lab": "next", "top": "?"}]}],
+    ["So circle Agree or Disagree. Then write the 2 next numbers.", [{"k": "cards", "items": ["Agree", "Disagree"]}, {"k": "eq", "rows": ["12 + 8 = ?", "12 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the 3 missing numbers on the bottom line.",
+  "steps": [
+   "The first pair is 2 and 6. 2 × 3 = 6. The rule is × 3.",
+   "4 × 3 = 12.",
+   "6 × 3 = 18.",
+   "So 8 × 3 = 24. The missing numbers are 12, 18 and 24."
+  ],
+  "why": "On a double number line, every pair has the same multiplying rule.",
+  "say": [
+   "Go down: times 3.",
+   "The rule is always the same.",
+   "12, 18, 24."
+  ],
+  "answer": "The missing numbers are 12, 18 and 24.",
+  "pic": {
+   "fp": "1h6646f",
+   "make": [
+    ["Put out 2 cubes. Put 6 cubes under them. How many groups of 2 do you see?", {"k": "bar", "rows": [{"lab": "top", "n": [2, 1, ""]}, {"lab": "bottom", "n": [6, 1, "", "g"]}]}],
+    ["6 is 3 groups of 2. Now put out 4 cubes.", [{"k": "arr", "r": 3, "c": 2, "as": "cube", "side": "× 3"}, {"k": "arr", "r": 1, "c": 4, "as": "cube"}]],
+    ["Make 3 rows of 4 cubes. Here is the first row. How many cubes in all?", {"k": "arr", "r": 3, "c": 4, "as": "cube", "on": 4, "side": "× 3"}]
+   ],
+   "see": [
+    ["Look at the first pair, 2 and 6. Go down: 2 × 3 = 6.", {"k": "own", "marks": [["path", "M102,8 H208 V236 H102 Z", "y"], ["t", 134, 120, "× 3", "r", 26]]}],
+    ["The rule is the same for every pair. Write × 3 next to every line.", {"k": "own", "marks": [["t", 134, 120, "× 3", "r", 26], ["t", 274, 120, "× 3", "r", 26], ["t", 414, 120, "× 3", "r", 26], ["t", 554, 120, "× 3", "r", 26]]}],
+    ["Go down from 4. Make 3 groups of 4.", [{"k": "own", "marks": [["path", "M242,8 H336 V186 H242 Z", "y"], ["t", 134, 120, "× 3", "r", 26], ["t", 274, 120, "× 3", "r", 26], ["t", 414, 120, "× 3", "r", 26], ["t", 554, 120, "× 3", "r", 26], ["t", 310, 212, "?", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[4, "4", "g"], [4, "4", "g"], [4, "4", "g"]], "top": "?"}]}]],
+    ["Go down from 6. Make 3 groups of 6. Do the same for 8.", [{"k": "own", "marks": [["path", "M382,8 H476 V186 H382 Z", "y"], ["path", "M522,8 H616 V186 H522 Z", "y"], ["t", 134, 120, "× 3", "r", 26], ["t", 274, 120, "× 3", "r", 26], ["t", 414, 120, "× 3", "r", 26], ["t", 554, 120, "× 3", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "g"], [6, "6", "g"], [6, "6", "g"]]}, {"parts": [[8, "8", "g"], [8, "8", "g"], [8, "8", "g"]]}]}]],
+    ["So write the 3 missing numbers on the bottom line.", {"k": "own", "marks": [["t", 134, 120, "× 3", "r", 26], ["t", 274, 120, "× 3", "r", 26], ["t", 414, 120, "× 3", "r", 26], ["t", 554, 120, "× 3", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the 3 missing numbers on the bottom line.",
+  "steps": [
+   "The first pair is 3 and 12. 3 × 4 = 12. The rule is × 4.",
+   "6 × 4 = 24.",
+   "9 × 4 = 36.",
+   "So 12 × 4 = 48. The missing numbers are 24, 36 and 48."
+  ],
+  "why": "On a double number line, every pair has the same multiplying rule.",
+  "say": [
+   "Go down: times 4.",
+   "The rule is always the same.",
+   "24, 36, 48."
+  ],
+  "answer": "The missing numbers are 24, 36 and 48.",
+  "pic": {
+   "fp": "1h6646f",
+   "make": [
+    ["Put out 3 cubes. Put 12 cubes under them. How many groups of 3 do you see?", {"k": "bar", "rows": [{"lab": "top", "n": [3, 1, ""]}, {"lab": "bottom", "n": [12, 1, "", "g"]}]}],
+    ["12 is 4 groups of 3. Now put out 6 cubes.", [{"k": "arr", "r": 4, "c": 3, "as": "cube", "side": "× 4"}, {"k": "arr", "r": 1, "c": 6, "as": "cube"}]],
+    ["Make 4 rows of 6 cubes. Here is the first row. How many cubes in all?", {"k": "arr", "r": 4, "c": 6, "as": "cube", "on": 6, "side": "× 4"}]
+   ],
+   "see": [
+    ["Look at the first pair, 3 and 12. Go down: 3 × 4 = 12.", {"k": "own", "marks": [["path", "M102,8 H208 V236 H102 Z", "y"], ["t", 134, 120, "× 4", "r", 26]]}],
+    ["The rule is the same for every pair. Write × 4 next to every line.", {"k": "own", "marks": [["t", 134, 120, "× 4", "r", 26], ["t", 274, 120, "× 4", "r", 26], ["t", 414, 120, "× 4", "r", 26], ["t", 554, 120, "× 4", "r", 26]]}],
+    ["Go down from 6. Make 4 groups of 6.", [{"k": "own", "marks": [["path", "M242,8 H336 V186 H242 Z", "y"], ["t", 134, 120, "× 4", "r", 26], ["t", 274, 120, "× 4", "r", 26], ["t", 414, 120, "× 4", "r", 26], ["t", 554, 120, "× 4", "r", 26], ["t", 310, 212, "?", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "g"], [6, "6", "g"], [6, "6", "g"], [6, "6", "g"]], "top": "?"}]}]],
+    ["Go down from 9. Make 4 groups of 9. Do the same for 12.", [{"k": "own", "marks": [["path", "M382,8 H476 V186 H382 Z", "y"], ["path", "M522,8 H616 V186 H522 Z", "y"], ["t", 134, 120, "× 4", "r", 26], ["t", 274, 120, "× 4", "r", 26], ["t", 414, 120, "× 4", "r", 26], ["t", 554, 120, "× 4", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[9, "9", "g"], [9, "9", "g"], [9, "9", "g"], [9, "9", "g"]]}, {"parts": [[12, "12", "g"], [12, "12", "g"], [12, "12", "g"], [12, "12", "g"]]}]}]],
+    ["So write the 3 missing numbers on the bottom line.", {"k": "own", "marks": [["t", 134, 120, "× 4", "r", 26], ["t", 274, 120, "× 4", "r", 26], ["t", 414, 120, "× 4", "r", 26], ["t", 554, 120, "× 4", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: what to add to 5 to make 15, and how to go back.",
+  "steps": [
+   "5 + ? = 15.",
+   "The gap from 5 to 15 is the number we add.",
+   "So 15 − 5 = 10. The top box is + 10. The bottom box is − 10."
+  ],
+  "why": "Taking away undoes adding. The number is the same.",
+  "say": [
+   "5 plus 10 is 15.",
+   "15 minus 10 is 5."
+  ],
+  "answer": "The top box is + 10 and the bottom box is − 10.",
+  "pic": {
+   "fp": "117m521",
+   "make": [
+    ["Make a tower of 5 cubes. Make a tower of 15 cubes.", {"k": "bar", "rows": [{"lab": "5", "n": [5, 1, "", "o"]}, {"lab": "15", "n": [15, 1, "", "o"]}]}],
+    ["Match 5 cubes. The green cubes are extra. Count them.", {"k": "bar", "rows": [{"lab": "5", "n": [5, 1, "", "o"]}, {"lab": "15", "parts": [[1, ""], [1, ""], [1, ""], [1, ""], [1, ""], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[5, 14, "? more"]]}]}],
+    ["Take the extra cubes away. The tower goes back to 5.", {"k": "bar", "rows": [{"lab": "5", "n": [5, 1, "", "o"]}, {"lab": "15", "parts": [[1, ""], [1, ""], [1, ""], [1, ""], [1, ""], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"], [1, "", "g", "x"]], "under": [[5, 14, "− ?"]]}]}]
+   ],
+   "see": [
+    ["Look at the arrows. The top arrow goes from 5 to 15. The bottom arrow goes back.", {"k": "own", "marks": []}],
+    ["Draw a bar for 5 and a bar for 15. Find the extra part.", {"k": "bar", "rows": [{"parts": [[5, "5"]], "lab": "5"}, {"parts": [[5, "5"], [10, "?", "g"]], "lab": "15"}]}],
+    ["Jump from 5 to 15. Then jump back. Both jumps are the same length.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 15], "jumps": [[5, 15, "+ ?"], [15, 5, "− ?", "b"]]}],
+    ["So write + and the number on top. Write − and the number under.", {"k": "own", "marks": [["t", 191, 31, "+ ?", "r", 30], ["t", 191, 240, "− ?", "r", 30]]}]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what to multiply 5 by to make 15, and how to go back.",
+  "steps": [
+   "5 × ? = 15.",
+   "Count in fives to 15: 5, 10, 15.",
+   "So 5 × 3 = 15 and 15 ÷ 3 = 5. The top box is × 3. The bottom box is ÷ 3."
+  ],
+  "why": "Dividing undoes multiplying. The number is the same.",
+  "say": [
+   "5 times 3 is 15.",
+   "15 divided by 3 is 5."
+  ],
+  "answer": "The top box is × 3 and the bottom box is ÷ 3.",
+  "pic": {
+   "fp": "884xm",
+   "make": [
+    ["Make a tower of 5 cubes. Make a tower of 15 cubes.", {"k": "bar", "rows": [{"lab": "5", "n": [5, 1, "", "o"]}, {"lab": "15", "n": [15, 1, "", "o"]}]}],
+    ["Make more towers of 5. Put them in a row until you reach 15. Count the towers.", {"k": "bar", "rows": [{"lab": "15", "n": [15, 1, "", "o"]}, {"parts": [[5, "5"], [5, "5"], [5, "?", "o", "d"]], "lab": "towers"}]}],
+    ["Now go back. Break 15 cubes into equal towers of 5. How many towers?", {"k": "bar", "rows": [{"lab": "15", "n": [15, 1, "", "o"]}, {"parts": [[5, "5"], [10, "more towers of 5?", "w", "d"]], "lab": "towers"}]}]
+   ],
+   "see": [
+    ["Look at the arrows. The top arrow goes from 5 to 15. The bottom arrow goes back.", {"k": "own", "marks": []}],
+    ["Draw a bar for 15. How many groups of 5 are the same length?", {"k": "bar", "rows": [{"parts": [[15, "15", "g"]]}, {"parts": [[5, "5"], [10, "more groups of 5?", "w", "d"]]}]}],
+    ["Start at 0. Jump 5 each time until you reach 15. Count the jumps.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [15]}],
+    ["So write × and the number on top. Write ÷ and the number under.", {"k": "own", "marks": [["t", 191, 31, "× ?", "r", 30], ["t", 191, 240, "÷ ?", "r", 30]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many times the size of A bar B is.",
+  "steps": [
+   "A is 1 part. Its size is 3.",
+   "Every part of B is a copy of A. Count the copies.",
+   "So B has 4 copies of A. B is 4 times the size of A."
+  ],
+  "why": "Times the size tells how many copies of A make B.",
+  "say": [
+   "A is 1 part.",
+   "B is 4 parts.",
+   "B is 4 times A."
+  ],
+  "answer": "B is 4 times the size of A.",
+  "pic": {
+   "fp": "1r8u482",
+   "make": [
+    ["Make tower A with 3 cubes. Make tower B with 3 cubes for each part of bar B.", [{"k": "own"}, {"k": "bar", "rows": [{"lab": "A", "n": [3, 1, "", "o"]}, {"lab": "B", "n": [12, 1, "", "o"]}]}]],
+    ["Break B into towers the same size as A. Here is the first one. How many can you make?", {"k": "bar", "rows": [{"lab": "A", "n": [3, 1, "", "o"]}, {"lab": "B", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 2, "1 copy"], [3, 11, "? more copies"]]}]}]
+   ],
+   "see": [
+    ["Look at bar A. It is 1 part. Its size is 3.", {"k": "own", "marks": [["ring", 42, 3, 138, 64]]}],
+    ["Look at the first part of B. It is the same size as A. That is 1 copy of A.", {"k": "own", "marks": [["ring", 42, 3, 138, 64], ["ring", 42, 83, 138, 64], ["t", 111, 75, "1", "r", 14]]}],
+    ["So count all the copies of A in B. Write the number.", {"k": "own", "marks": [["t", 111, 75, "1", "r", 18], ["t", 241, 75, "2", "r", 18], ["t", 420, 75, "keep counting", "r", 18]]}]
    ]
   }
  }

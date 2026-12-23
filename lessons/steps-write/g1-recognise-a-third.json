@@ -38,20 +38,34 @@
  "ido-0": {
   "goal": "We find: the fraction that is shaded.",
   "steps": [
-   "Count the parts of the circle: 3.",
-   "Check: the 3 parts are the same size.",
-   "Count the shaded parts: 1.",
-   "Write 1 on top and 3 on the bottom.",
-   "So 1 third (1/3) of the circle is shaded."
+   "The parts are the same size.",
+   "Count the equal parts. There are 3.",
+   "Count the shaded parts. There is 1.",
+   "So 1 of 3 equal parts is shaded: 1/3, 1 third."
   ],
-  "why": "1 of the 3 equal parts is shaded, so it is 1 third.",
+  "why": "The top number is the shaded parts. The bottom number is all the equal parts.",
   "say": [
-   "A third is 1",
-   "of 3 equal parts.",
-   "3 equal parts, 1 shaded.",
+   "3 equal parts.",
+   "1 part is shaded.",
    "It is 1 third."
   ],
-  "answer": "1 third (1/3) of the circle is shaded."
+  "answer": "1 third (1/3) of the circle is shaded.",
+  "pic": {
+   "fp": "j198we",
+   "make": [
+    ["Take these paper parts. Put one on top of another.", {"k": "shape", "shapes": [{"p": [[4.33, 5.0], [8.66, 2.5], [8.43, 2.13], [8.16, 1.79], [7.87, 1.46], [7.54, 1.17], [7.2, 0.9], [6.83, 0.67], [6.44, 0.47], [6.04, 0.3], [5.62, 0.17], [5.2, 0.08], [4.77, 0.02], [4.33, 0.0], [3.89, 0.02], [3.46, 0.08], [3.04, 0.17], [2.62, 0.3], [2.22, 0.47], [1.83, 0.67], [1.46, 0.9], [1.12, 1.17], [0.79, 1.46], [0.5, 1.79], [0.23, 2.13], [0.0, 2.5]], "c": "o"}, {"p": [[4.33, 5.0], [8.66, 2.5], [8.43, 2.13], [8.16, 1.79], [7.87, 1.46], [7.54, 1.17], [7.2, 0.9], [6.83, 0.67], [6.44, 0.47], [6.04, 0.3], [5.62, 0.17], [5.2, 0.08], [4.77, 0.02], [4.33, 0.0], [3.89, 0.02], [3.46, 0.08], [3.04, 0.17], [2.62, 0.3], [2.22, 0.47], [1.83, 0.67], [1.46, 0.9], [1.12, 1.17], [0.79, 1.46], [0.5, 1.79], [0.23, 2.13], [0.0, 2.5]], "c": "o"}, {"p": [[4.33, 5.0], [8.66, 2.5], [8.43, 2.13], [8.16, 1.79], [7.87, 1.46], [7.54, 1.17], [7.2, 0.9], [6.83, 0.67], [6.44, 0.47], [6.04, 0.3], [5.62, 0.17], [5.2, 0.08], [4.77, 0.02], [4.33, 0.0], [3.89, 0.02], [3.46, 0.08], [3.04, 0.17], [2.62, 0.3], [2.22, 0.47], [1.83, 0.67], [1.46, 0.9], [1.12, 1.17], [0.79, 1.46], [0.5, 1.79], [0.23, 2.13], [0.0, 2.5]], "c": "o"}]}],
+    ["They are the same size. Make a circle with them.", {"k": "frac", "as": "circle", "items": [[0, 3]]}],
+    ["Count the equal parts in the circle.", {"k": "frac", "as": "circle", "items": [[0, 3]]}],
+    ["There are 3 equal parts. Color 1 part.", {"k": "frac", "as": "circle", "items": [[1, 3]]}]
+   ],
+   "see": [
+    ["Look at the circle. Are the parts the same size?", {"k": "own"}],
+    ["Yes, the parts are equal. Count the parts.", {"k": "own", "marks": [["path", "M104 104V4M104 104L190.6 154M104 104L17.4 154", "r"]]}],
+    ["There are 3 equal parts. How many are shaded?", {"k": "own", "marks": [["t", 154.2, 75.0, "1", "n", 44], ["t", 104.0, 162.0, "2", "n", 44], ["t", 53.8, 75.0, "3", "n", 44]]}],
+    ["1 of the 3 equal parts is shaded.", {"k": "own", "marks": [["path", "M104 104L104.0 4.0A100 100 0 0 1 190.6 154.0Z", "y"], ["t", 154.2, 75.0, "1", "n", 44]]}],
+    ["So write the fraction. The number of equal parts goes at the bottom.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["1/?"]}]]
+   ]
+  }
  },
  "ido-1": {
   "goal": "We decide: does this show a third?",
@@ -155,18 +169,32 @@
  "wedo-2": {
   "goal": "We decide: is the shape split into halves, thirds or fourths?",
   "steps": [
-   "Count the parts of the shape: 3.",
-   "Check: the 3 parts are the same size.",
-   "3 equal parts are thirds.",
-   "So circle thirds."
+   "The parts are the same size.",
+   "Count the equal parts. There are 3.",
+   "Halves are 2 equal parts. Fourths are 4 equal parts.",
+   "So circle thirds. Thirds are 3 equal parts."
   ],
-  "why": "The shape has 3 equal parts, and 3 equal parts are thirds.",
+  "why": "The number of equal parts tells the name.",
   "say": [
-   "I count the equal parts",
-   "to name them.",
+   "Count the equal parts.",
    "3 equal parts are thirds."
   ],
-  "answer": "The shape is split into thirds."
+  "answer": "The shape is split into thirds.",
+  "pic": {
+   "fp": "otc0r3",
+   "make": [
+    ["Cut out the triangle. Cut on the lines.", {"k": "own", "marks": [["path", "M124 4V124L227.9 184M124 124L20.1 184", "r"]]}],
+    ["Put one part on top of another. Are they the same size?", {"k": "shape", "shapes": [{"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "c": "o"}, {"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "c": "o"}, {"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "c": "o"}]}],
+    ["Yes, the parts are equal. Count them.", {"k": "shape", "shapes": [{"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "t": "?", "c": "o"}, {"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "t": "?", "c": "o"}, {"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "t": "?", "c": "o"}]}],
+    ["There are 3 equal parts.", {"k": "shape", "shapes": [{"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "t": "1", "c": "o"}, {"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "t": "2", "c": "o"}, {"p": [[0.0, 0.0], [3.12, 1.8], [6.23, 0.0]], "t": "3", "c": "o"}]}]
+   ],
+   "see": [
+    ["Look at the shape. Are the parts the same size?", {"k": "own"}],
+    ["Yes, the parts are equal. Count the parts.", {"k": "own", "marks": [["path", "M124 4V124L227.9 184M124 124L20.1 184", "r"]]}],
+    ["There are 3 equal parts.", {"k": "own", "marks": [["t", 158, 103, "1", "n", 36], ["t", 124, 164, "2", "n", 36], ["t", 90, 103, "3", "n", 36]]}],
+    ["So circle the name for 3 equal parts.", [{"k": "own", "marks": [["t", 158, 103, "1", "n", 24], ["t", 124, 164, "2", "n", 24], ["t", 90, 103, "3", "n", 24]], "h": 210}, {"k": "cards", "items": ["halves", "thirds", "fourths"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: how much is shaded.",
@@ -222,19 +250,34 @@
  "youdo-2": {
   "goal": "We find: how much is shaded.",
   "steps": [
-   "Count the equal parts: 2.",
-   "Count the shaded parts: 1.",
-   "1 of 2 equal parts is one half.",
+   "Count the equal parts. There are 2.",
+   "Count the shaded parts. There is 1.",
+   "1 of 2 equal parts is shaded.",
    "So circle A, one half."
   ],
-  "why": "The shape has 2 equal parts and 1 is shaded, so it is one half, not one third.",
+  "why": "1 of 2 equal parts is one half. One third is 1 of 3 equal parts.",
   "say": [
-   "A half is 1",
-   "of 2 equal parts.",
-   "I circle A,",
-   "one half."
+   "2 equal parts.",
+   "1 part is shaded.",
+   "It is one half."
   ],
-  "answer": "A, one half, is shaded."
+  "answer": "A: one half is shaded.",
+  "pic": {
+   "fp": "104zzdk",
+   "make": [
+    ["Fold a paper circle in half.", {"k": "shape", "shapes": [{"p": [[5.0, 10.0], [5.65, 9.96], [6.29, 9.83], [6.91, 9.62], [7.5, 9.33], [8.04, 8.97], [8.54, 8.54], [8.97, 8.04], [9.33, 7.5], [9.62, 6.91], [9.83, 6.29], [9.96, 5.65], [10.0, 5.0], [9.96, 4.35], [9.83, 3.71], [9.62, 3.09], [9.33, 2.5], [8.97, 1.96], [8.54, 1.46], [8.04, 1.03], [7.5, 0.67], [6.91, 0.38], [6.29, 0.17], [5.65, 0.04], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96]], "t": "circle", "c": "o"}, {"p": [[0, 5.0], [0.0, 10.0], [0.65, 9.96], [1.29, 9.83], [1.91, 9.62], [2.5, 9.33], [3.04, 8.97], [3.54, 8.54], [3.97, 8.04], [4.33, 7.5], [4.62, 6.91], [4.83, 6.29], [4.96, 5.65], [5.0, 5.0], [4.96, 4.35], [4.83, 3.71], [4.62, 3.09], [4.33, 2.5], [3.97, 1.96], [3.54, 1.46], [3.04, 1.03], [2.5, 0.67], [1.91, 0.38], [1.29, 0.17], [0.65, 0.04], [0.0, 0.0]], "t": "fold 1", "c": "o"}]}],
+    ["Open the circle. Count the equal parts.", {"k": "frac", "as": "circle", "items": [[0, 2]]}],
+    ["There are 2 equal parts. Color 1 part.", {"k": "frac", "as": "circle", "items": [[1, 2]]}],
+    ["How many parts did you color?", {"k": "frac", "as": "circle", "items": [[1, 2, "? of 2 parts"]]}]
+   ],
+   "see": [
+    ["Look at the circle. Count the equal parts.", {"k": "own"}],
+    ["There are 2 equal parts.", {"k": "own", "marks": [["t", 40.0, 78.0, "1", "n", 44], ["t", 116.0, 78.0, "2", "n", 44]]}],
+    ["Now count the shaded parts.", {"k": "own", "marks": [["path", "M78 78L78.0 4.0A74 74 0 0 1 78.0 152.0Z", "y"]]}],
+    ["1 of the 2 equal parts is shaded.", {"k": "own", "marks": [["path", "M78 78L78.0 4.0A74 74 0 0 1 78.0 152.0Z", "y"], ["t", 116.0, 78.0, "1", "n", 44]]}],
+    ["So read the choices. Circle the words for 1 of 2 equal parts.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["A. one half", "B. one third", "C. one fourth"]}]]
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: all the shapes with 1 third shaded.",
@@ -256,18 +299,32 @@
  "youdo-4": {
   "goal": "We decide: is the shape split into halves, thirds or fourths?",
   "steps": [
-   "Count the parts of the shape: 4.",
-   "Check: the 4 parts are the same size.",
-   "4 equal parts are fourths.",
-   "So circle fourths."
+   "The parts are the same size.",
+   "Count the equal parts. There are 4.",
+   "Halves are 2 equal parts. Thirds are 3 equal parts.",
+   "So circle fourths. Fourths are 4 equal parts."
   ],
-  "why": "The shape has 4 equal parts, and 4 equal parts are fourths.",
+  "why": "The number of equal parts tells the name.",
   "say": [
-   "I count the equal parts",
-   "to name them.",
+   "Count the equal parts.",
    "4 equal parts are fourths."
   ],
-  "answer": "The shape is split into fourths."
+  "answer": "The shape is split into fourths.",
+  "pic": {
+   "fp": "otc0r3",
+   "make": [
+    ["Fold a paper circle in half.", {"k": "shape", "shapes": [{"p": [[5.0, 10.0], [5.65, 9.96], [6.29, 9.83], [6.91, 9.62], [7.5, 9.33], [8.04, 8.97], [8.54, 8.54], [8.97, 8.04], [9.33, 7.5], [9.62, 6.91], [9.83, 6.29], [9.96, 5.65], [10.0, 5.0], [9.96, 4.35], [9.83, 3.71], [9.62, 3.09], [9.33, 2.5], [8.97, 1.96], [8.54, 1.46], [8.04, 1.03], [7.5, 0.67], [6.91, 0.38], [6.29, 0.17], [5.65, 0.04], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96]], "t": "circle", "c": "o"}, {"p": [[5.0, 5.0], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96], [5.0, 10.0]], "t": "fold 1", "c": "o"}]}],
+    ["Fold it in half again.", {"k": "shape", "shapes": [{"p": [[5.0, 10.0], [5.65, 9.96], [6.29, 9.83], [6.91, 9.62], [7.5, 9.33], [8.04, 8.97], [8.54, 8.54], [8.97, 8.04], [9.33, 7.5], [9.62, 6.91], [9.83, 6.29], [9.96, 5.65], [10.0, 5.0], [9.96, 4.35], [9.83, 3.71], [9.62, 3.09], [9.33, 2.5], [8.97, 1.96], [8.54, 1.46], [8.04, 1.03], [7.5, 0.67], [6.91, 0.38], [6.29, 0.17], [5.65, 0.04], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96]], "t": "circle", "c": "o"}, {"p": [[5.0, 5.0], [5.0, 0.0], [4.35, 0.04], [3.71, 0.17], [3.09, 0.38], [2.5, 0.67], [1.96, 1.03], [1.46, 1.46], [1.03, 1.96], [0.67, 2.5], [0.38, 3.09], [0.17, 3.71], [0.04, 4.35], [0.0, 5.0], [0.04, 5.65], [0.17, 6.29], [0.38, 6.91], [0.67, 7.5], [1.03, 8.04], [1.46, 8.54], [1.96, 8.97], [2.5, 9.33], [3.09, 9.62], [3.71, 9.83], [4.35, 9.96], [5.0, 10.0]], "t": "fold 1", "c": "o"}, {"p": [[5.0, 0.0], [0.0, 0.0], [0.01, 0.33], [0.04, 0.65], [0.1, 0.98], [0.17, 1.29], [0.27, 1.61], [0.38, 1.91], [0.52, 2.21], [0.67, 2.5], [0.84, 2.78], [1.03, 3.04], [1.24, 3.3], [1.46, 3.54], [1.7, 3.76], [1.96, 3.97], [2.22, 4.16], [2.5, 4.33], [2.79, 4.48], [3.09, 4.62], [3.39, 4.73], [3.71, 4.83], [4.02, 4.9], [4.35, 4.96], [4.67, 4.99], [5.0, 5.0]], "t": "fold 2", "c": "o"}]}],
+    ["Open the circle. Count the equal parts.", {"k": "frac", "as": "circle", "items": [[0, 4]]}],
+    ["There are 4 equal parts.", {"k": "shape", "shapes": [{"p": [[0, 0], [0.0, 5.0], [0.33, 4.99], [0.65, 4.96], [0.98, 4.9], [1.29, 4.83], [1.61, 4.73], [1.91, 4.62], [2.21, 4.48], [2.5, 4.33], [2.78, 4.16], [3.04, 3.97], [3.3, 3.76], [3.54, 3.54], [3.76, 3.3], [3.97, 3.04], [4.16, 2.78], [4.33, 2.5], [4.48, 2.21], [4.62, 1.91], [4.73, 1.61], [4.83, 1.29], [4.9, 0.98], [4.96, 0.65], [4.99, 0.33], [5.0, 0.0]], "t": "1", "c": "o"}, {"p": [[0, 0], [0.0, 5.0], [0.33, 4.99], [0.65, 4.96], [0.98, 4.9], [1.29, 4.83], [1.61, 4.73], [1.91, 4.62], [2.21, 4.48], [2.5, 4.33], [2.78, 4.16], [3.04, 3.97], [3.3, 3.76], [3.54, 3.54], [3.76, 3.3], [3.97, 3.04], [4.16, 2.78], [4.33, 2.5], [4.48, 2.21], [4.62, 1.91], [4.73, 1.61], [4.83, 1.29], [4.9, 0.98], [4.96, 0.65], [4.99, 0.33], [5.0, 0.0]], "t": "2", "c": "o"}, {"p": [[0, 0], [0.0, 5.0], [0.33, 4.99], [0.65, 4.96], [0.98, 4.9], [1.29, 4.83], [1.61, 4.73], [1.91, 4.62], [2.21, 4.48], [2.5, 4.33], [2.78, 4.16], [3.04, 3.97], [3.3, 3.76], [3.54, 3.54], [3.76, 3.3], [3.97, 3.04], [4.16, 2.78], [4.33, 2.5], [4.48, 2.21], [4.62, 1.91], [4.73, 1.61], [4.83, 1.29], [4.9, 0.98], [4.96, 0.65], [4.99, 0.33], [5.0, 0.0]], "t": "3", "c": "o"}, {"p": [[0, 0], [0.0, 5.0], [0.33, 4.99], [0.65, 4.96], [0.98, 4.9], [1.29, 4.83], [1.61, 4.73], [1.91, 4.62], [2.21, 4.48], [2.5, 4.33], [2.78, 4.16], [3.04, 3.97], [3.3, 3.76], [3.54, 3.54], [3.76, 3.3], [3.97, 3.04], [4.16, 2.78], [4.33, 2.5], [4.48, 2.21], [4.62, 1.91], [4.73, 1.61], [4.83, 1.29], [4.9, 0.98], [4.96, 0.65], [4.99, 0.33], [5.0, 0.0]], "t": "4", "c": "o"}]}]
+   ],
+   "see": [
+    ["Look at the circle. Are the parts the same size?", {"k": "own"}],
+    ["Yes, the parts are equal. Count the parts.", {"k": "own", "marks": [["path", "M82 4V160M4 82H160", "r"]]}],
+    ["There are 4 equal parts.", {"k": "own", "marks": [["t", 114.5, 49.5, "1", "n", 44], ["t", 114.5, 114.5, "2", "n", 44], ["t", 49.5, 114.5, "3", "n", 44], ["t", 49.5, 49.5, "4", "n", 44]]}],
+    ["So circle the name for 4 equal parts.", [{"k": "own", "marks": [["t", 114.5, 49.5, "1", "n", 26], ["t", 114.5, 114.5, "2", "n", 26], ["t", 49.5, 114.5, "3", "n", 26], ["t", 49.5, 49.5, "4", "n", 26]], "h": 200}, {"k": "cards", "items": ["halves", "thirds", "fourths"]}]]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: 3 equal parts with 2 lines, then color 1 third.",
@@ -308,20 +365,36 @@
  "youdo-7": {
   "goal": "We decide: is Amna right that 1 third is bigger than 1 half?",
   "steps": [
-   "Look at the 2 bars: they are the same size.",
-   "One bar is in 2 equal parts, one is in 3.",
+   "The 2 bars are the same size.",
+   "A has 3 equal parts. B has 2 equal parts.",
    "More equal parts means smaller parts.",
-   "Compare the shaded parts: 1 half is bigger than 1 third.",
-   "So circle No and circle bigger. Amna is not right."
+   "So 1 half is bigger than 1 third. Circle No and bigger."
   ],
-  "why": "The same whole split into 2 parts makes bigger parts than split into 3, so 1 half is bigger.",
+  "why": "The same bar cut into 2 parts has bigger parts than a bar cut into 3.",
   "say": [
-   "More equal parts",
-   "means smaller parts.",
-   "1 half is bigger than 1 third.",
+   "More equal parts, smaller parts.",
+   "1 half is bigger.",
    "Amna is not right."
   ],
-  "answer": "No, Amna is not right: 1 half is bigger than 1 third."
+  "answer": "No. 1 half is bigger than 1 third.",
+  "pic": {
+   "fp": "1epv8hy",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip A into 3 equal parts.", {"k": "frac", "items": [[0, 3, "A"], [0, 1]]}],
+    ["Fold strip B into 2 equal parts.", {"k": "frac", "items": [[0, 3, "A"], [0, 2, "B"]]}],
+    ["Color 1 part of each strip. Compare the 2 colored parts.", {"k": "frac", "items": [[1, 3, "A"], [1, 2, "B"]]}]
+   ],
+   "see": [
+    ["Read what Amna says. Look at bars A and B.", [{"k": "own"}, {"k": "cards", "items": ["“1 third is bigger than 1 half.”"]}]],
+    ["Count the equal parts in each bar.", {"k": "own", "marks": [["path", "M8 4H268V74H8Z", "r"], ["path", "M316 4H576V74H316Z", "r"]]}],
+    ["A has 3 equal parts. B has 2 equal parts.", {"k": "own", "marks": [["t", 51, 39, "1", "n", 30], ["t", 138, 39, "2", "n", 30], ["t", 225, 39, "3", "n", 30], ["t", 381, 39, "1", "n", 30], ["t", 511, 39, "2", "n", 30]]}],
+    ["Now name the shaded part in each bar.", {"k": "own", "marks": [["path", "M8 4H94.7V74H8Z", "r"], ["path", "M316 4H446V74H316Z", "r"]]}],
+    ["A shows 1 third. B shows 1 half.", {"k": "own", "marks": [["path", "M8 4H94.7V74H8Z", "r"], ["path", "M316 4H446V74H316Z", "r"], ["t", 51, 39, "1 third", "n", 22], ["t", 381, 39, "1 half", "n", 22]]}],
+    ["Put the bars together. Compare the colored parts.", [{"k": "own", "h": 120}, {"k": "frac", "items": [[1, 3, "A"], [1, 2, "B"]]}]],
+    ["So circle Yes or No. Then circle bigger or smaller.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["row", ["t", "1 half is", "k", 30], ["opt", ["bigger", "smaller"], {}]]]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 9 + 6 = ?",
