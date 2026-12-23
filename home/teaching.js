@@ -392,14 +392,16 @@
   }
 
   // ---------- pop-ups on the line and the day tiles (mockup 38): hover shows one, a click keeps it open
+  // the page is zoomed (html 90%, A- / A+ on the body): rects are on the screen's scale, our px are zoomed
+  function zoomOf() { return [document.documentElement, document.body].reduce(function (z, e) { return z * (parseFloat(getComputedStyle(e).zoom) || 1); }, 1); }
   function usePop(boxRef) {
     var s = React.useState(null), pop = s[0], tm = React.useRef(0);
     var show = function (o, el, pin) {
       clearTimeout(tm.current);
       if (pin && pop && pop.pin && pop.id === o.id) { s[1](null); return; }
-      var B = boxRef.current && boxRef.current.getBoundingClientRect(), R = el.getBoundingClientRect(), w = Math.min(660, (B ? B.width : 700) - 16);
-      var left = B ? Math.max(8, Math.min(R.left - B.left, B.width - w - 8)) : 0;
-      s[1](Object.assign({}, o, { pin: !!pin, top: B ? R.bottom - B.top + 6 : 0, left: left, w: w }));
+      var B = boxRef.current && boxRef.current.getBoundingClientRect(), R = el.getBoundingClientRect(), z = zoomOf(), bw = B ? B.width / z : 700, w = Math.min(660, bw - 16);
+      var left = B ? Math.max(8, Math.min((R.left - B.left) / z, bw - w - 8)) : 0;
+      s[1](Object.assign({}, o, { pin: !!pin, top: B ? (R.bottom - B.top) / z + 6 : 0, left: left, w: w }));
     };
     var leave = function () { clearTimeout(tm.current); tm.current = setTimeout(function () { s[1](function (p) { return p && p.pin ? p : null; }); }, 220); };
     var stay = function () { clearTimeout(tm.current); };

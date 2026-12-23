@@ -77,11 +77,14 @@
   // one move of the Show me on the shared motion kit (tk/motion.js): it waits, then plays
   const seqOf = svg => { const M = window.AwsajMotion; if (!svg || !M || !Element.prototype.animate) return null; const q = M.seq(svg); let n = 0;
     return { go: (el, kf, delay, dur, ease) => { if (!el) return; n++; const T = delay + dur, e = ease || 'cubic-bezier(.3,.7,.25,1)'; q.to(el, [Object.assign({}, kf[0], { offset: 0 })].concat(kf.map((k, i) => Object.assign({ easing: e }, k, { offset: (delay + dur * (k.offset != null ? k.offset : i / (kf.length - 1))) / T }))), { ms: T, with: true }); }, play: () => n ? q.play() : null }; };
+  const BACK = t => { const m = t.match(/(?:^|[.:?!]) ?([×÷]) (10{1,3}|1,000) = ([\d,]*\d(?:\.\d+)?)/); return m ? { n: m[3], op: m[1] === '×' ? '÷' : '×', by: +m[2].replace(',', '') } : null; };
   const FADE = [{ opacity: 0 }, { opacity: 1 }];
   const def = {
     key: 'pvslide', title: 'Place value slider', icon: '↔️', place: 'tab', kit: 'Number', headH: 0, winId: 'p-pvslide', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.62, 980),
     init(cfg) { return parse(cfg); },
+    // "[ ] × 100 = 52,000": the missing number is found by sliding back (52,000 ÷ 100)
+    fromProb(cfg, P) { const b = BACK((P && P.text) || ''); return b && digitsOf(cfg.n).map(x => x.d).join('') === digitsOf(b.n).map(x => x.d).join('') ? Object.assign({}, cfg, b) : null; },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
     read() { return []; },
@@ -108,13 +111,18 @@
       const zs = L1.zeros, nd = L1.at.filter(x => x.drop).length;
       if (zs.length) s3 += mul ? `0 fills the empty place${zs.length > 1 ? 's' : ''}. ` : `0 goes in the ${zs.map(p => PV[p][2]).join(' and ')}. `;
       if (nd) s3 += `The 0${nd > 1 ? 's' : ''} after the point drop${nd > 1 ? '' : 's'} off. `;
-      const why = `Each digit is ${fmtN(s0.by)} times ${mul ? 'bigger' : 'smaller'}.`;
+      const bk = BACK((P && P.text) || ''), miss = bk && bk.op === s0.op && bk.by === s0.by && fmtN(bk.n).replace(/,/g, '') === s0.nTxt.replace(/,/g, '');
+      const why = miss ? `Check: ${res} ${mul ? '÷' : '×'} ${fmtN(s0.by)} = ${s0.nTxt}.` : `Each digit is ${fmtN(s0.by)} times ${mul ? 'bigger' : 'smaller'}.`;
       const echo = `${mul ? 'Multiply' : 'Divide'} by ${esc(fmtN(s0.by))}. Slide ${k} place${k > 1 ? 's' : ''} ${dir}.`;   // givens: plain
       const steps = [
         { say: s1, run: S => { S.row2 = false; S.shift = 0; S.lit = 'r1'; }, anim: c => def.inOrder(c, '[data-r1]') },
         { say: s2, run: S => { S.row2 = true; S.shift = S.tgt; S.lit = 'r2'; }, anim: c => def.slide(c, s0.tgt) },
-        { say: s3 + `${s0.nTxt} ${s0.op} ${fmtN(s0.by)} = ${SP('a', res)}.` + TK.EQ.end(why, echo), run: S => { S.lit = ''; S.done = true; }, anim: c => def.inOrder(c, '[data-r2]') },
+        { say: s3 + `${s0.nTxt} ${s0.op} ${fmtN(s0.by)} = ${SP('a', res)}.${miss ? `<br>The missing number is ${SP('a', res)}.` : ''}` + TK.EQ.end(why, echo), run: S => { S.lit = ''; S.done = true; }, anim: c => def.inOrder(c, '[data-r2]') },
       ];
+      // Try it: read the number in the chart, slide the digits (a move), read the answer
+      if (TK.hand) { if (parts.length <= 4) steps[0].try = { ask: `Put ${s0.nTxt} in the chart: ${parts.map(x => x.replace(/^\d/, '[[$&]]')).join(', ')}.` };
+        steps[1].try = { move: true, m: 1, ask: `${mul ? 'Multiply' : 'Divide'} by ${fmtN(s0.by)}.<br>Slide the digits. Tap an arrow.`, start: S => { steps[1].run(S); S.shift = 0; S.tm = { t: 'slide', sh: 0, want: s0.tgt }; },
+          check: S => S.shift === s0.tgt ? true : !S.shift ? 'Tap an arrow to slide the digits.' : S.shift * s0.tgt < 0 ? `${mul ? 'Multiply: the number gets bigger' : 'Divide: the number gets smaller'}. Slide the other way.` : `You slid ${plc(Math.abs(S.shift))}. Count the 0s in ${fmtN(s0.by)}.` }; }
       return { eq: d => `${TK.EQ.g(s0.nTxt)}${TK.EQ.op(s0.op)}${TK.EQ.g(fmtN(s0.by))}<span class="eq-op">=</span>${TK.EQ.a(res, d)}`, steps, hint: 'Drag the digits left or right.', hidden: true };
     },
     // Show me step 2: the row comes down from row 1, then slides across (Web Animations); the orange 0s come in after
@@ -129,9 +137,9 @@
       return mq.play();
     },
     draw(ctx) {
-      const s = ctx.s, G = geo(s), W = G.W, cw = G.cw, show = ctx.mode === 'show', on2 = !show || s.row2, fin = s.done || s.all;
+      const s = ctx.s, G = geo(s), W = G.W, cw = G.cw, mv = !!(TK.hand && TK.hand.on(ctx)), gr = !!ctx.tr, ask0 = gr && !ctx.tr.done && !ctx.tr.k && !!TK.hand, show = ctx.mode === 'show' || gr, on2 = !ask0 && (!show || s.row2), HT = H + (mv ? 24 : 0), fin = s.done || s.all;
       const cwI = cw - 18, ch = RH - 12;
-      let g = `<rect x="0" y="0" width="${W}" height="${H}" fill="#fff"/>`;
+      let g = `<rect x="0" y="0" width="${W}" height="${HT}" fill="#fff"/>`;
       // headers and column bodies
       G.C.forEach(p => {
         const x = G.X(p), nm = PV[p][0].split('|'), dec = p < 0;
@@ -148,8 +156,8 @@
       if (on2) g += lab(R2, `${s.op} ${fmtN(s.by)}`, C_O, C_OB);
       // row 1: the number, yellow cards (its own 0 places light)
       const L0 = layout(s.dg, 0);
-      s.dg.forEach(x => { if (G.C.includes(x.p)) g += `<g data-r1="1">${card(G.X(x.p) + 9, R1 + 6, cwI, ch, x.d, C_Y, s.lit === 'r1' ? C_OB : C_YB, INK)}</g>`; });
-      L0.zeros.forEach(p => { if (G.C.includes(p)) g += `<g opacity=".7">${card(G.X(p) + 9, R1 + 6, cwI, ch, 0, '#fff8dc', C_YB, INK)}</g>`; });
+      if (!ask0) s.dg.forEach(x => { if (G.C.includes(x.p)) g += `<g data-r1="1">${card(G.X(x.p) + 9, R1 + 6, cwI, ch, x.d, C_Y, s.lit === 'r1' ? C_OB : C_YB, INK)}</g>`; });
+      if (!ask0) L0.zeros.forEach(p => { if (G.C.includes(p)) g += `<g opacity=".7">${card(G.X(p) + 9, R1 + 6, cwI, ch, 0, '#fff8dc', C_YB, INK)}</g>`; });
       // row 2: where the digits land
       if (!on2) g += `<rect x="${G.x0 + 6}" y="${R2 + 6}" width="${G.C.length * cw - 12}" height="${ch}" rx="14" fill="none" stroke="#c5ccd6" stroke-width="3" stroke-dasharray="10 8"/>`;
       else {
@@ -182,8 +190,13 @@
       }
       if (hasPt) [R1, R2].forEach(y => { g += `<circle cx="${px}" cy="${y + RH - 14}" r="11" fill="${INK}" pointer-events="none"/>`; });
       const defs = `<defs><marker id="pvs-ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="${C_OB}"/></marker></defs>`;
-      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Place value chart: ${esc(s.nTxt)} ${s.op} ${fmtN(s.by)}">${defs}${g}</svg>`;
-      size(ctx, W, H);
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${HT}" xmlns="${NS}" role="img" aria-label="Place value chart: ${esc(s.nTxt)} ${s.op} ${fmtN(s.by)}">${defs}${g}</svg>`;
+      size(ctx, W, HT); if (!mv) return;
+      { const [mn, mx] = shiftRange(s), y = R2 + RH + 40, xr = G.x0 + G.C.length * cw, go = n => { n = clamp(n, Math.max(mn, -3), Math.min(mx, 3)); if (n === s.shift) return false; s.shift = n; s.tm.sh = n; };
+        TK.hand.show(ctx, [{ b: [G.x0, y, 96, 66], k: 'left', l: 'Slide 1 place left', f: () => go(s.shift + 1) }, { b: [xr - 96, y, 96, 66], k: 'right', l: 'Slide 1 place right', f: () => go(s.shift - 1) }], {
+          down: p => { if (p[1] < R2 || p[1] > R2 + RH) return false; ctx._sl = [p[0], s.shift]; },
+          move: p => { if (!ctx._sl) return; const n = clamp(ctx._sl[1] - Math.round((p[0] - ctx._sl[0]) / cw), Math.max(mn, -3), Math.min(mx, 3)); if (n !== ctx.s.shift) ctx.act(() => { ctx.s.shift = n; ctx.s.tm.sh = n; }); },
+          up: () => { ctx._sl = null; } }); }
     },
     parts: '[data-row2], [data-nudge]',
     partLabel: (ctx, el) => el.dataset.nudge != null ? (el.dataset.nudge === '1' ? 'Slide one place left' : 'Slide one place right') : 'The digits (drag left or right)',

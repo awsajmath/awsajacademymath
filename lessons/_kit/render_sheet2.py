@@ -840,6 +840,8 @@ def _lettered(p_inner, bottom, width=None):
     width: the card's text width in mm (CELL_W): a list too wide for it gets a smaller type size (_lch_fit)."""
     items = [x for t, x in _top_spans(p_inner) if re.search(r'class="(?:ch|pick)\b', t)]
     if not items: return None
+    # the blue ring is the letter: a letter typed in the words goes ("C  c) 3 tenths" -> "C  3 tenths"; print audit, 23 Dec)
+    bare = [re.sub(r'^((?:<[^>]+>)*)\(?([A-Ha-h])[.)](?:\s|&nbsp;)*(?=\S)', lambda m, L=AB[k]: m.group(1) if m.group(2).upper() == L else m.group(0), x) for k, x in enumerate(items)]
     if not bottom:
         # in the middle of a problem ("41 is [less than] [greater than] 38", "Circle <, > or ="): the choices ARE the
         # question, so they are circled in place, bare and big, with no letters (DESIGN_RULES 2, Tim, 4 Dec)
@@ -854,6 +856,7 @@ def _lettered(p_inner, bottom, width=None):
     elif not bottom: cols = n                                           # in the middle of a problem: one row
     else: cols = 1 if n <= 4 else 2 if n <= 8 and longest <= 7 or n <= 4 else 3 if longest <= 3 else 2
     rows = -(-n // cols)
+    items = bare
     cells = ''.join(f'<span class="lc"><span class="L">{AB[k]}</span><span class="v">{x}</span></span>' for k, x in enumerate(items))
     cls = 'lch' + (' pic' if pic else '') + (' bot' if bottom else ' mid') + (f' cols{cols}' if bottom and not pic else '')
     st = '' if pic else _lch_style(_lch_fit(items, width, cols=cols))

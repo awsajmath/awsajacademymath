@@ -132,7 +132,7 @@ const CASES = [
   ["fingers-oneless","pk-conceptual-subitising",1,2,"6 counters. 1 less. Circle how many.","","5","1 less than 6 is 5"],
   ["fingers-share","pk-play-with-and-build-doubles",17,-1,"★★★ Circle the number doubled to make 10.","","5 (double 5 is 10)","Double 5 = 10"],
   ["fingers-count6give","pk-represent-6-7-and-8",18,0,"Draw 7 counters on the ten frame. Fill the top row first.","","","Show 7"],
-  ["fingers-nb","pk-1-less",11,-1,"Count back: 5, 4, 3, 2, 1, blast off! What number is before 3?","","2. The number before 3 is 2.","2 comes before 3"],
+  ["fingers-nb","pk-1-less",11,-1,"Count back: 5, 4, 3, 2, 1, blast off! What number is before 3?","","2. The number before 3 is 2.","1 less than 3 is 2"],
   ["dice-double","g1-block-diagrams",1,3,"Double 4 = □","8","","Double 4 = 8"],
   ["dice-groups","g1-make-equal-groups",10,-1,"Look at the dice. Complete the sentence. There are □ equal groups of □","2 4","2 equal groups of 4","2 groups of 4"],
   ["dice-sumx","g1-recognise-a-quarter",1,0,"8 + 8 = □","16","","8 + 8 = 16"],

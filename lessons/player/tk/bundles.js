@@ -56,6 +56,11 @@
   const hid = (ctx, c) => !!(ctx.s.hq && ctx.s.hq[c]) && !ctx.shown('q' + c);
   const stick = (x, y, w = 10, h = 112) => `<rect class="st-stick" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>`;
   function ten(x, y, h = 112) { let g = ''; for (let j = 0; j < 10; j++) g += stick(x + j * 10.6, y, 10, h); return g + `<rect class="st-b10" x="${x - 4}" y="${y + h / 2 - 6}" width="114" height="15" rx="4"/>`; }
+  // a stick or a bundle of 10 for the equal groups picture (u: a tenth of a stick's length)
+  function groupStick(p, x, y, u, [w, h]) {
+    if (!p) return stick(x, y, w * u, h * u);
+    let g = ''; for (let j = 0; j < 10; j++) g += stick(x + j * w * u / 10, y, w * u / 10.6, h * u); return g + `<rect class="st-b10" x="${x - 3}" y="${y + h * u / 2 - 5}" width="${w * u + 6}" height="${Math.max(9, u * 1.1)}" rx="4"/>`;
+  }
   function hundred() {
     let g = '';
     for (let k = 0; k < 10; k++) { const bx = k * 21; for (let j = 0; j < 4; j++) g += `<rect class="st-stick" x="${bx + j * 4.5}" y="0" width="4" height="120" rx="1.5"/>`; g += `<rect class="st-b10" x="${bx - 1}" y="30" width="20" height="8" rx="2"/>`; }
@@ -122,12 +127,14 @@
   }
   const live = it => it.s !== 'x' && it.s !== 'ghost' && it.s !== 'dim';
   // where everything goes for a room H high (the picture is DW wide): the stick length fits the fullest row
-  function lay(D, H) {
-    const top = TOP + 10, bot = H - 14 - (D.nt || D.no ? NOTEH : 0), mid = (top + bot) / 2;
-    const zr = D.two ? [[top, mid], [mid, bot]] : [[top, bot]];
+  function lay(D0, H) {
+    let D = D0; const PD = D.pad ? 78 : 0;      // Try it: room under each row for the + box, and the sticks laid out for the whole number
+    if (D.pad) { D = Object.assign({}, D, { T: D.T.slice(), O: D.O.slice() }); Object.keys(D.pad).forEach(k => { const L = k[2] === '1' ? D.T : D.O, r = +k[0]; for (let i = L.filter(x => !D.two || x.r === r).length; i < D.pad[k]; i++) L.push({ id: 'z' + k + i, r, s: '' }); }); }
+    const top = TOP + 10, bot = H - 14 - (!PD && (D.nt || D.no) ? NOTEH : 0), mid = (top + bot) / 2;
+    const zr = D.two ? [[top, mid - PD], [mid, bot - PD]] : [[top, bot - PD]];
     const lab = { t: D.T.some(x => x.l), o: D.O.some(x => x.l) };
     const tG = zr.map((z, r) => D.T.filter(x => !D.two || x.r === r));
-    const oAll = D.oAll || !D.two, oZ = oAll ? [[top, bot]] : zr, oG = oZ.map((z, r) => D.O.filter(x => oAll || x.r === r));
+    const oAll = D.oAll || !D.two, oZ = oAll ? [[top, bot - PD]] : zr, oG = oZ.map((z, r) => D.O.filter(x => oAll || x.r === r));
     const lines = (n, P) => Math.max(1, Math.ceil(n / P)), gap = 26;
     const per = (z, n, P, lb) => (z[1] - z[0] - 16) / lines(n, P) - (lb ? LABH : 0) - gap;
     // two rows: each row's tens on one line (a long row gets narrower bundles), so the sticks keep their length
@@ -147,7 +154,7 @@
       else if (!oAll) place(oG[r], PO, DOX + 22, PIO, OSW, lab.o, ys);
     });
     if (D.two && oAll) { const z = oZ[0], hO = bh(oG[0].length, PO, lab.o); place(oG[0], PO, DOX + 22, PIO, OSW, lab.o, z[0] + (z[1] - z[0] - hO) / 2); }
-    return { pos, L, mid: D.two ? mid : null, oAll, H };
+    return { pos, L, mid: D.two ? mid : null, oAll, H, zr };
   }
   const bbox = (G, ids) => {
     const P = ids.map(id => G.pos[id]).filter(Boolean); if (!P.length) return null;
@@ -177,7 +184,7 @@
     const lab = (x, y, t, fs) => `<text data-id="${t[0]}" x="${x}" y="${y}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="${DMB}" pointer-events="none">${t[1]}</text>`;
     const cross = (it, x, y, w, h) => it.s === 'x' ? `<g data-id="${it.id}x" pointer-events="none" stroke="${DMR}" stroke-width="7" stroke-linecap="round"><path d="M${x - 6} ${y + 8}L${x + w + 6} ${y + h - 8}"/>${w > 40 ? `<path d="M${x + w + 6} ${y + 8}L${x - 6} ${y + h - 8}"/>` : ''}</g>` : '';
     D.T.forEach(it => {
-      const p = G.pos[it.id]; if (!p) return; const [x, y, w, h] = p, op = it.s === 'ghost' ? 0.28 : it.s === 'x' ? 0.35 : 1;
+      const p = G.pos[it.id]; if (!p) return; const [x, y, w, h] = p, op = it.s === 'ghost' || it.s === 'soft' ? 0.28 : it.s === 'x' ? 0.35 : 1;
       g += `<g class="dm-it" data-id="${it.id}" opacity="${op}">${tenD(x, y, h, w)}` +
         (it.s === 'new' ? `<rect x="${x - 12}" y="${y - 10}" width="${w + 24}" height="${h + 20}" rx="12" fill="none" stroke="${DMG}" stroke-width="4" stroke-dasharray="12 8"/>` : '') + '</g>';
       if (it.s === 'ghost') g += `<rect data-id="${it.id}g" x="${x - 12}" y="${y - 10}" width="${w + 24}" height="${h + 20}" rx="12" fill="none" stroke="${DMR}" stroke-width="4" stroke-dasharray="12 8" pointer-events="none"/>`;
@@ -482,7 +489,9 @@
     const said = new RegExp(`(?<![\\d.])${t0} tens?,? (?:and )?${o0} ones?\\b`, 'i').test(text);
     if (!said && /\d+\s*,\s*\d+\s*,\s*\d+/.test(text)) return null;      // "10, 20, 30, __": a count in tens, not this number
     if (ans.length && !has(n0) && !(o0 >= 10 && ans.every(v => [n0, t0 + tensOf(o0), onesOf(o0)].includes(v)))) return null;
-    if (/\b(after|before|count in|in 10s|odd|even|round|nearest|between|order|pattern|skip)\b/i.test(text)) return null;
+    // "Count in tens. How many cubes?": this many, the steps count the rods in tens
+    const tens = /\bcount in (?:tens|10s)\b[^\d]*\bhow many\b/i.test(text) && o0 === 0;
+    if (!tens && /\b(after|before|count in|in 10s|odd|even|round|nearest|between|order|pattern|skip)\b/i.test(text)) return null;
     if (n0 === 0) return null;
     // only a problem that asks for this number: said in tens and ones, "Write the number", "How many", 7 × 10. Any other
     // words (34 × 10, 23 ÷ 5, "in Roman numerals") would get a count that does not answer them: no plan
@@ -492,12 +501,53 @@
       /write the number|what (?:number|is the number)|how many|count the|tens and ones|there are|ten tens/i.test(text))) return null;
     return { kind: 'count', t: t0, o: o0 };
   }
+  /* more kinds (22 Dec): 18 × 10 as 18 tens (10 tens make 100), the number an arrow points to between two tens, and the one
+     number questions of the place value chart (54 in words, a multiple of 10, tens and ones: PV.placeRead, PV.placeMore) */
+  function timesTen(t, eqn, ask) {
+    const K = bag(), st = []; let D = K.D(false); D.T = K.T(t); const h = Math.floor(t / 10), r = t % 10, n = t * 10, parts = Array(h).fill(100).concat(r ? [r * 10] : []);
+    st.push({ say: `${Y(eqn)} is ${Bb(tw(t))}.`, D });
+    if (h) { const mk = (a, b, nt) => { const X = cl(D); X.T.forEach((x, i) => { x.s = i >= a && i < b ? '' : 'soft'; }); X.nt = { t: nt, c: 'k' }; return X; };
+      st.push({ say: `10 tens make ${Bb('100')}.${h > 1 ? `<br>${h * 10} tens make ${Bb(h * 100)}.` : ''}`, D: mk(0, h * 10, `${h * 10} tens = ${h * 100}`) });
+      if (r) st.push({ say: `${tw(r)} more: that is ${Bb(r * 10)}.`, D: mk(h * 10, t, `${r} tens = ${r * 10}`) }); }
+    else { const X = cl(D); X.T.forEach((x, i) => { x.l = String((i + 1) * 10); }); st.push({ say: `Count in tens: ${Bb(list(1, t).map(v => v * 10).join(', '))}.`, D: X }); }
+    st.push({ say: `${parts.length > 1 ? `${h * 100} + ${r * 10} = ${n}.<br>` : ''}${ask ? ask : `So ${eqn} = ${A(n)}`}.` + TK.EQ.end(`${tw(t)} is ${n}.`, `${Bb(tw(t))} is ${Bb(n)}.`), D: cl(D) });
+    return st;
+  }
+  function moreDemo(P, t, o) {
+    const PV = TK.defs.pvchart, n = t * 10 + o; if (!PV || !P) return null;
+    const x = PV.probWords(P).replace(/(\d),(?=\d{3})/g, '$1'), E = TK.EQ, op = '<span class="eq-op">=</span>', ans = (P.ans || []).filter(Number.isFinite), has = v => !ans.length || ans.includes(v); let m;
+    if (!o && t >= 2 && t <= 30 && ((m = x.match(/(?<![\d.])(\d+) × 10(?!\d)/)) || (m = x.match(/(?<![\d.])10 × (\d+)(?!\d)/))) && +m[1] === t && has(n)) return { eq: done => `${E.g(t)}${E.op('*')}${E.g(10)}${op}${E.a(n, done)}`, steps: frameSteps(timesTen(t, m[0])) };
+    if (!o && t >= 2 && t <= 30 && (m = x.match(/× 10 = (\d+)|10 × \D{0,4}= (\d+)/)) && +(m[1] || m[2]) === n && has(t)) return { eq: done => `${E.a(t, done)}${E.op('*')}${E.g(10)}${op}${E.g(n)}`, steps: frameSteps(timesTen(t, `${n}`, `${n} is ${tw(t)}, so ${A(t)} × 10 = ${n}`)) };
+    if (o < 10 && /arrows? (?:points?|is|are) (?:to|on|at)|arrows? show/i.test(x) && has(n) && n > 0 && n < 100) {
+      const st = countPlan(t, o, false), z = st[st.length - 1]; if (o) st[0].say = `The arrow is between ${Bb(t * 10)} and ${Bb(t * 10 + 10)}.<br>So there ${t === 1 ? 'is' : 'are'} ${tw(t)}.`;
+      z.say = z.say.replace(/^.*?(?=<span class="dm-whyl">)/, `${t ? tw(t) : ''}${o ? ` and ${ow(o)}` : ''}. The arrow points to ${A(n)}.`); return { eq: () => '', steps: frameSteps(st) };
+    }
+    if (o > 9 || t > 19) return null;
+    const K = PV.placeRead(P, n) || PV.placeMore(P, n); if (!K || !['words', 'name', 'places', 'parts', 'ones', 'unit', 'value', 'where'].includes(K.kind) || K.steps.some(d => d.v && +d.v !== n) || +K.v !== n) return null;
+    const G = bag(), D0 = G.D(false); D0.T = G.T(t); D0.O = G.O(o);
+    return { eq: K.eq || (() => ''), steps: frameSteps(K.steps.map(d => { const D = cl(D0), L = d.lit || []; if (L.length === 1) { D.lit = L[0] === 1 ? 't' : 'o'; if (L[0] === 1) D.nt = { t: tw(t), c: 'k' }; else D.no = { t: ow(o), c: 'k' }; } return { say: d.say, D }; })) };
+  }
+  /* the moves in Try it (TK.hand in pvchart.js) on the plan's picture s.dm: BA0 by row (the first step: make the numbers),
+     BA the tens and ones together (tie, untie, take away) */
+  const liv = (S, k, rows) => (k[2] === '1' ? S.dm.T : S.dm.O).filter(x => live(x) && (!rows || !S.dm.two || x.r === +k[0]));
+  const setB = rows => (S, k, v) => { const c = k[2] === '1' ? 'T' : 'O', L = liv(S, k, rows), D = S.dm; if (L.length > v) { const go = new Set(L.slice(v).map(x => x.id)); D[c] = D[c].filter(x => !go.has(x.id)); } else for (let i = L.length; i < v; i++) { S.tm.id = (S.tm.id || 0) + 1; D[c].push({ id: 'm' + S.tm.id, r: D.two && !rows ? 1 : +k[0], s: '' }); } };
+  const BA0 = { keys: S => S.dm ? (S.dm.two ? ['0:1', '0:0', '1:1', '1:0'] : ['0:1', '0:0']) : null, n: (S, k) => liv(S, k, 1).length, set: setB(1), row: k => +k[0], p: k => +k[2], key: (r, p) => r + ':' + p };
+  const BA = Object.assign({}, BA0, { keys: S => S.dm ? ['0:1', '0:0'] : null, n: (S, k) => liv(S, k).length, set: setB(0) });
   function demo(ctx, P) {
+    const pl = demo0(ctx, P), H = TK.hand; if (!pl || !H) return pl;
+    const S0 = JSON.parse(ctx.start), PV = TK.defs.pvchart, q = pl.q, n = pl.n != null ? pl.n : S0.t * 10 + S0.o;
+    H.counts(pl.steps, S0, BA, { A0: BA0, ones: 'sticks', two: q === 'add' || q === 'cmp' ? 'cmp' : null, given: q && !['count', 'make', 'tens'].includes(q) ? undefined : PV.givenOf(P || {}, n) });
+    pl.steps.forEach(x => { const m = x.try && x.try.move && x.try.start; if (m) x.try.start = S => { m(S); const D = S.dm; if (!D) return; D.nt = D.no = D.lit = D.arrow = D.ring = null; [D.T, D.O].forEach(L => L.forEach(i => { i.s = ''; delete i.l; })); if (S.tm.t === 'add') D.pad = S.tm.fit; else if (S.tm.t === 'take') D.pad = {}; }; });
+    return pl;
+  }
+  function demo0(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
     if (S0.h || !Number.isInteger(S0.t) || !Number.isInteger(S0.o) || S0.t * 10 + S0.o > 199) return null;
-    const Q = readProb(P, S0); if (!Q) return null;
+    const Q = readProb(P, S0);
+    // equal groups (48 ÷ 4, 23 × 3): the bundles shared first, a left over ten untied (sharePlan in pvchart.js)
+    if (!Q) { const PV = TK.defs.pvchart, z = PV && PV.shareOf(P, S0.t * 10 + S0.o), zp = z && Number.isInteger(z.a) && Number.isInteger(z.q) ? PV.sharePlan(z, 'sticks', 40) : null; return zp || moreDemo(P, S0.t, S0.o); }
     const E = TK.EQ, W = x => `<span class="eq-w">${x}</span>`, eqOp = '<span class="eq-op">=</span>';
     let st = null, eq = null;
     if (Q.kind === 'count') {
@@ -541,7 +591,7 @@
     }
     if (!st || st.length < 2 || st.length > 6) return null;
     // Try it's hints are in the picture (tap a ten: untie it; tap: tie 10 ones): a hint line in the switch row was cut off in a narrow tab
-    return { eq, steps: frameSteps(st) };
+    return { eq, steps: frameSteps(st), q: Q.kind, n: Q.kind === 'count' || Q.kind === 'make' ? Q.t * 10 + Q.o : null };
   }
 
   // Try it: a part that came from a tie or an untie glides from where it came from (no motion with reduce motion)
@@ -559,6 +609,12 @@
     key: 'bundles', title: 'Hundreds, tens and ones', icon: '🥢', place: 'tab', kit: 'Counting', headH: 0, fluid: 'both',
     demo,
     winW: (ctx, AW) => Math.min(ctx.s.showH ? 1000 : 820, AW * 0.62),
+    // 48 ÷ 4 with only its answer (or a part) loaded: the number to share
+    fromProb(c, P) {
+      const PV = TK.defs.pvchart; if (!c || !P || !PV || c.hundreds || c.number != null || isQ(c.tens) || isQ(c.ones)) return null;
+      const t = int(c.tens, 0), o = int(c.ones, 0), v = t * 10 + o; if (readProb(P, { h: 0, t, o })) return null;
+      const z = PV.shareOf(P, v); return z && z.a !== v && Number.isInteger(z.a) && z.a < 100 && PV.sharePlan(z, 'sticks', 40) ? Object.assign({}, c, { tens: Math.floor(z.a / 10), ones: z.a % 10 }) : null;
+    },
     init(cfg) {
       const c = Object.keys(cfg).length ? cfg : { tens: 2, ones: 4 };
       const n = num(c.number, NaN), from = { h: Math.floor(n / 100), t: Math.floor(n / 10) % 10, o: n % 10 };
@@ -667,10 +723,13 @@
       s[c] = v; if (c === 'h') s.showH = true; if (d > 0) s.col[c].push(null); else s.col[c].pop();
     },
     draw(ctx) {
+      if (ctx.s.pm && TK.defs.pvchart.shareDraw(ctx, groupStick)) return;
       const { s, v } = ctx, rm = ctx.room(); this.sync(s);
       // a tap in Show me leaves the steps keeping what shows: Try it goes on from the plan's picture
       if (s.dm && !(ctx.stp && ctx.stp.demo)) { s.t = clamp(s.dm.T.filter(live).length, 0, LIM.t); s.o = clamp(s.dm.O.filter(live).length, 0, LIM.o); delete s.dm; this.sync(s); }
       // Show me: the plan's own picture, shaped to fill the room
+      const dm0 = !s.dm && ctx.tr && !ctx.tr.done && !ctx.tr.k && ctx.dplan && ctx.dplan.steps[0].run;      // Try it, step 1 not worked yet: the plan's picture with nothing counted
+      if (dm0) { dm0(s); const D = s.dm; if (D) { D.nt = D.no = D.lit = null; D.T.concat(D.O).forEach(x => { delete x.l; }); } }
       if (s.dm) {
         const H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.6)), 420, 1300);
         ctx._dmH = H; const out = renderDemo(s.dm, H);
@@ -679,7 +738,13 @@
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
         }
-        size(ctx, out.W, out.H); return;
+        size(ctx, out.W, out.H);
+        if (TK.hand && TK.hand.on(ctx)) {
+          v.box.innerHTML = out.svg; ctx._dmSvg = null; const G = lay(s.dm, H), rows = s.tm.t === 'add' && !Object.keys(s.tm.to).every(k => k[0] === '0' && !s.dm.two), A = s.dm.two && rows ? BA0 : BA;
+          const col = k => k[2] === '1' ? [0, DTW] : [DOX, DOW], bot = k => (G.zr[s.dm.two ? +k[0] : 0] || G.zr[0])[1];
+          TK.hand.paint(ctx, A, { plus: k => { const c = col(k); return [c[0] + 16, bot(k) + 8, c[1] - 32, 64]; }, back: k => { const c = col(k); return [c[0] + c[1] / 2 - 70, bot(k) + 8, 140, 60]; }, piece: (k, i) => { const x = liv(s, k, A === BA0)[i]; return G.pos[x.id]; } });
+        }
+        return;
       }
       ctx._dmSvg = null;
       Object.defineProperty(s, '_sh', { value: 0, writable: true, configurable: true, enumerable: false });
@@ -785,5 +850,6 @@
       HELPBTN],
     box, cols, value,
   };
+  (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);
 })();

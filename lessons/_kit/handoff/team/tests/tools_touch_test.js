@@ -56,7 +56,8 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'geoboard', 'clock', 'timeline', 'rounding', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
-  'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
+  // (position is not here: it opens Position scene)
+  'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
   'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide', 'thermometer', 'symmetry', 'tangram', 'picturegraph'];
 // a problem for each tool (Show steps, screenshots)
@@ -148,6 +149,8 @@ async function open(b, o = {}) {
   const ctx = await b.newContext({ viewport: { width: o.W || 1366, height: o.H || 768 }, deviceScaleFactor: 1, reducedMotion: o.rm ? 'reduce' : 'no-preference' });
   await ctx.addInitScript(() => {
     try { if (!sessionStorage.getItem('ttInit')) { localStorage.clear(); sessionStorage.setItem('ttInit', '1'); }
+      // the tools' own controls are tested here: Try it one step at a time (tryit_*_test.js) is off
+      localStorage.setItem('awsajTK:pref:free', '1');
       localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
   });
   const p = await ctx.newPage();

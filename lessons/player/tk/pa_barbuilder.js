@@ -769,7 +769,121 @@
     if (z >= 1000) l.say = l.say.replace('<span class="dm-whyl">', ` That is ${Ay(nm(z))}.<span class="dm-whyl">`);
     return { steps: frameSteps(r.steps), eq: r.eq };
   }
+  /* ---- the last kinds (22 Dec): the lesson's own working read as sums, inverse checks, a fact used again, 3 × (a sum) and the
+     sum, calculations compared without working them out, times as large, a fraction of an amount */
+  const FQ = () => { const el = TK.probEl && TK.probEl(); if (!el || !TK.FracShow) return null; const Q = TK.FracShow.read(el), z = t => String(t || '').replace(/★+/g, ' ').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/[−–]/g, '-').replace(/\s+/g, ' ').trim(); return { q: z(Q.q), A: z(Q.A), pic: Q.pic.map(z) }; };
+  const addTail = (r, t) => { const l = r.steps[r.steps.length - 1]; l.say = l.say.replace('<span class="dm-whyl"', ` ${t}<span class="dm-whyl"`); return r; };
+  const OPS = { '+': '+', '-': '−', '×': '×', '÷': '÷' }, opE = { '+': '+', '-': '-', '×': '*', '÷': '/' };
+  // "12 × 85 = 1020", "QR 480 - QR 24 = QR 456", "0.56 + 1.12 + 0.975 = 2.655 m": [{ op, n: [..], r, u }]
+  function sumsIn(t) {
+    const out = [], N = '(?:QR )?\\[?(\\d+(?:\\.\\d+)?)\\]?(?: (?:cm|mm|m|km|g|kg|mL|L)\\b)?', re = new RegExp(`(?:([A-Z][a-z]+)[^.:;=\\d]*(?:=|:) )?${N}((?: [-+×÷] ${N})+) = ${N}(?: ([a-zA-Z]+))?`, 'g'); let m;
+    while ((m = re.exec(t))) { const all = m[0].slice(m[0].indexOf(m[1] ? (/[=:]/.exec(m[0]) || [''])[0] : '') + (m[1] ? 1 : 0)), lhs = all.slice(0, all.lastIndexOf('=')), ops = [...lhs.matchAll(/ ([-+×÷]) /g)].map(x => x[1]), n = (lhs.match(/\d+(?:\.\d+)?/g) || []).map(Number), r = +(all.slice(all.lastIndexOf('=')).match(/\d+(?:\.\d+)?/) || [])[0];
+      if (new Set(ops).size !== 1 || n.length !== ops.length + 1 || (n.length > 2 && ops[0] !== '+')) return null; const v = ops[0] === '+' ? n.reduce((a, b) => a + b, 0) : ops[0] === '-' ? n[0] - n[1] : ops[0] === '×' ? n[0] * n[1] : n[0] / n[1]; if (!near(round(v, 6), r)) return null; out.push({ op: ops[0], n, r, name: m[1] || '', u: (all.slice(all.lastIndexOf('=')).match(/\d (cm|mm|m|km|g|kg|mL|L)\b/) || [])[1] || (/= (?:\[)?QR/.test(all) ? 'QR' : '') }); }
+    return out;
+  }
+  function modelFor(s, unit) {
+    const [a, b] = s.n, o = { unit: s.u || unit || '' }; if (!(s.r > 0) || s.n.some(x => !(x > 0))) return null;
+    if (s.op === '+') return s.n.length < 6 ? mPw(s.n, s.r, 'w', o) : null; if (s.op === '-') return mPw([b, s.r], a, 'p1', o);
+    if (s.op === '÷') return Number.isInteger(b) && b < 61 && b > 1 ? mEq(b, s.r, 'e', o) : null;
+    const g = Number.isInteger(a) && a < 61 && a > 1 ? a : Number.isInteger(b) && b < 61 && b > 1 ? b : null; return g ? mEq(g, g === a ? b : a, 't', o) : null;
+  }
+  const sumT = s => s.n.map(F).join(` ${OPS[s.op]} `);
+  function working(L, unit) {
+    if (!L || !L.length || L.length > 3) return null; const Ms = L.map(s => modelFor(s, unit)); if (Ms.some(m => !m)) return null; const S = Ms.map(m => planOf(m).steps), k = L.length, z = L[k - 1], made = L.slice(0, -1).map(s => s.r);
+    const steps = k === 1 ? S[0] : [soft(S[0][0])].concat(...S.slice(0, -1).map(x => soft(x[x.length - 1])), S[k - 1].slice(1)), left = made.slice();
+    return { steps, eq: done => z.n.map(v => { const i = left.findIndex(x => near(x, v)); return i >= 0 && !done ? Ea(v, false) : Eg(v); }).join(Eo(opE[z.op])) + Eis + Ea(z.r, done) };
+  }
+  const sg = (id, u, f, t, st, dash) => ({ id, u, f, t: t == null ? '' : t, st: st || '', dash: !!dash });
+  // a sum and its inverse: the 2 parts and the whole, then the sentences asked for
+  function inverse(p, q, w, first, list, say3, eqT) {
+    const row = { id: 'r0', segs: [sg('s0', p, 'o', nfmt(p)), sg('s1', q, 'g', nfmt(q))] }, br = { id: 'br0', r: 0, a: 0, b: 1, t: nfmt(w), st: '' }, D = { rows: [row], braces: [br] }, note = { id: 'note', t: [[list.length > 2 ? 'the same 3 numbers each time' : list.join('   and   '), 'a']] }, rule = { id: 'note', t: [['part + part = whole', 'b'], [' · ', ''], ['whole − part = part', 'b']] };
+    return { steps: [{ say: `${first} The whole is ${Yy(F(w))}. The parts are ${Oo(F(p))} and ${Gg(F(q))}.`, D: { rows: [row] , braces: [br] } }, { say: 'Adding joins the parts. Subtracting takes 1 part away from the whole. One undoes the other.', D: Object.assign(clone(D), { note: rule }) },
+      { say: say3 + TK.EQ.end('Adding and subtracting are inverses. They use the same 3 numbers.', `The ${B('whole')} take away a ${B('part')} is a ${B('part')}.`), D: Object.assign(clone(D), { note }) }], eq: done => Ew(eqT) + Ea(done ? list[0] : '', done) };
+  }
+  // calculations side by side: what is the same, what is different. how: 'sign' (2 of them) or 'most' (the greatest answer)
+  function calcs(C, how, key) {
+    const op = C[0].op, n = C.length; if (n < 2 || n > 4 || C.some(c => c.op !== op || !(c.a > 0 && c.b > 0) || (op === '-' && c.a <= c.b))) return null; const v = C.map(c => op === '+' ? c.a + c.b : c.a - c.b), sA = C.every(c => c.a === C[0].a), sB = C.every(c => c.b === C[0].b); if (!sA && !sB && how === 'sign') return null;
+    const T2 = c => `${F(c.a)} ${OPS[op]} ${F(c.b)}`, L = C.map((c, i) => ({ c, i, v: v[i] })), top = L.slice().sort((a, b) => b.v - a.v), nm = ['A', 'B', 'C', 'D'], sc = op === '+' ? Math.max(...v) : Math.max(...C.map(c => c.a)), w = top[0].i, eq0 = near(top[0].v, top[1].v); if (eq0) return null;
+    const R = f => C.map((c, i) => ({ id: 'r' + i, name: nm[i], segs: op === '+' ? (f ? [sg('a' + i, c.a, 'o', nfmt(c.a)), sg('b' + i, c.b, 'g', nfmt(c.b))] : [sg('a' + i, c.a, 'o', nfmt(c.a))]) : f ? [sg('a' + i, c.a - c.b, 'o', '?', 'q'), sg('b' + i, c.b, 'w', nfmt(c.b), '', true)] : [sg('a' + i, c.a, 'o', nfmt(c.a))] }));
+    const names = C.map((c, i) => `${nm[i]}: ${T2(c)}`), same = sA ? `They all ${op === '+' ? 'have' : 'start with'} ${Oo(F(C[0].a))}.`.replace('all ', n === 2 ? 'both ' : 'all ') : sB ? `They all ${op === '+' ? 'add' : 'take away'} ${Gg(F(C[0].b))}.`.replace('all ', n === 2 ? 'both ' : 'all ') : 'Look at both parts of each bar.', sgn = v[0] > v[1] ? '&gt;' : '&lt;';
+    const rule = op === '+' ? 'Add more and the total is greater.' : sA ? 'Take away more and less is left.' : 'Start with more and more is left.', big = C[w], diff = sA ? (op === '+' ? `${nm[w]} adds the most: ${F(big.b)}.` : `${nm[w]} takes away the least: ${F(big.b)}. So the most is left.`) : sB ? `${nm[w]} starts with the most: ${F(big.a)}.` : `${nm[w]} is the longest bar.`;
+    const last = how === 'sign' ? `${diff.replace('the most:', n === 2 ? 'more:' : 'the most:').replace('the least:', n === 2 ? 'less:' : 'the least:').replace('So the most', n === 2 ? 'So more' : 'So the most')} ${T2(C[0])} ${Ay(sgn)} ${T2(C[1])}.` : `${n === 2 ? diff.replace('the most:', 'more:').replace('the least:', 'less:').replace('So the most', 'So more') : diff} The ${n === 2 ? 'greater' : 'greatest'} answer is ${Ay(T2(big))}.`;
+    return { steps: [{ say: `Do not work them out. ${names.join('. ')}.`, D: { rows: R(0), scale: sc } }, { say: `${same} What is different?`, D: { rows: R(1), scale: sc } }, { say: last + TK.EQ.end(rule, op === '+' ? `${B('Add more')}: a greater total.` : sA ? `${B('Take away more')}: less is left.` : `${B('Start with more')}: more is left.`), D: { rows: R(1).map((r, i) => i === w ? Object.assign(r, { segs: r.segs.map(s => s.t === '?' ? Object.assign(s, { t: 'more', st: 'a' }) : s) }) : r), scale: sc, note: { id: 'note', t: how === 'sign' ? [[T2(C[0]), ''], [v[0] > v[1] ? ' > ' : ' < ', 'a'], [T2(C[1]), '']] : [[T2(big), 'a']] } } }],
+      eq: how === 'sign' ? done => Eg(T2(C[0])) + Ea(v[0] > v[1] ? '>' : '<', done) + Eg(T2(C[1])) : done => Ew(n === 2 ? 'Greater:' : 'Greatest:') + Ea(done ? T2(big) : '', done) };
+  }
+  const calcIn = s => { const m = String(s).replace(/^[a-dA-D][):] ?/, '').match(/^\s*(\d+(?:\.\d+)?) ([-+]) (\d+(?:\.\d+)?)\s*$/); return m ? { a: +m[1], op: m[2], b: +m[3] } : null; };
+  // k × (a sum) beside the sum: k bars of the same length
+  function kTimes(k, ex, o) {
+    const j = (o && o.j) || 1, div = o && o.div, N = Math.max(k, j), big = div ? 1 : k, X = ex.replace(/-/g, '−').replace(/\d{4,}/g, x => F(+x)), row = (id, nm, n, f) => ({ id, name: nm, segs: Array.from({ length: n }, (_, i) => sg(id + i, 1, f || alt(i), n > 4 ? '' : X)) }); if (N > 8 || N < 2) return null;
+    const R1 = div ? { id: 'ra', name: 'all of it', segs: [sg('ra0', k, 'o', X)] } : row('ra', j === 1 ? '1 of them' : `${j} of them`, j, j === 1 ? 'o' : null), R2 = div ? { id: 'rb', name: `÷ ${k}`, segs: Array.from({ length: k }, (_, i) => sg('rb' + i, 1, i ? 'w' : 'g', '', '', !!i)) } : row('rb', `${k} of them`, k), W = div ? (k === 2 ? 'half as large' : `1/${k} of the size`) : j > 1 ? null : `${k} times as large`; void big;
+    const D1 = { rows: [R1], scale: N }, D2 = { rows: [R1, R2], scale: N, line: j === 1 && !div ? { r: 0, s: 0 } : null }; if (!D2.line) delete D2.line; const e = done => (div ? Ew(`(${esc(X)}) ÷ ${k} is`) + Ea(done ? W : '', done) : j > 1 ? Eg(`${k} × (${X})`) + Ea(k > j ? '>' : '<', done) + Eg(`${j} × (${X})`) : Ew(`${k} × (${esc(X)}) is`) + Ea(k, done) + Ew('times as large'));
+    return { steps: [{ say: j > 1 ? `Both have ${B(esc(X))} in the brackets. ${j} × means ${j} of them.` : `This bar is ${Oo(esc(X))}. Do not work it out.`, D: D1 }, { say: div ? `÷ ${k} cuts it into ${B(k)} equal parts. Take 1 part.` : `${k} × (${esc(X)}) means ${B(k)} of them. Draw ${k} bars the same size.`, D: D2 },
+      { say: (div ? `1 of ${k} equal parts is ${Ay(W)}.` : j > 1 ? `${k} of them is ${k > j ? 'more' : 'less'} than ${j} of them. The larger one is ${Ay(`${Math.max(k, j)} × (${esc(X)})`)}.` : `It is ${Ay(k)} times as large as ${esc(X)}.`) + TK.EQ.end('The part in the brackets is the same, so we only look at the number outside.', div ? `Divide by ${B(k)}: ${B(k === 2 ? 'half' : `1 of ${k} parts`)}.` : j > 1 ? `${B(Math.max(k, j))} of them is more than ${B(Math.min(k, j))} of them.` : `${B(k)} of them is ${B(k)} times as large.`), D: Object.assign(clone(D2), { note: { id: 'note', t: div || j === 1 ? [[W, 'a']] : [[`${Math.max(k, j)} of them`, 'a'], [' is more', '']] } }) }], eq: e };
+  }
+  function lastModel(S0, P) {
+    const Z = FQ(); if (!Z) return null; const { q, A } = Z, T = S0.T, unit = S0.unit || (T && T.unit) || ''; let m;
+    const opts = [...q.matchAll(/\{([^}]*)\}/g)].map(x => x[1].trim());
+    /* brackets: 4 × (2,345 + 678) and 2,345 + 678 */
+    const EX = '(\\d+(?:\\.\\d+)? [-+] \\d+(?:\\.\\d+)?)', two = [...q.matchAll(new RegExp(`(\\d+) × \\(${EX}\\)`, 'g'))], div = q.match(new RegExp(`\\(${EX}\\) ÷ (\\d+)`));
+    if (/larger|greater/i.test(q) && two.length === 2 && opts.length === 2 && two[0][2] === two[1][2] && +two[0][1] !== +two[1][1]) { const a = +two[0][1], b = +two[1][1]; return !A || A.includes(`${Math.max(a, b)} × (`) ? kTimes(a, two[0][2], { j: b }) : null; }
+    if (/compare|times as large|as large/i.test(q) && (two.length || div) && !/work it out:/i.test(q)) { const k = two.length ? +two[0][1] : +div[2], ex = two.length ? two[0][2] : div[1]; if (q.split(ex).length < 3) return null; if (div && !two.length) { if (k !== 2 && !/1\/\d/.test(A)) return null; return !A || /half/i.test(A) ? kTimes(k, ex, { div: 1 }) : null; } const s = (A.match(/\d+/) || [])[0] || (q.match(/\[(\d+)\]/) || [])[1]; return s == null || parseInt(s, 10) === k || new RegExp(`(^|\\D)${k} times`).test(A) ? kTimes(k, ex) : null; }
+    if ((m = q.match(new RegExp(`\\(${EX}\\) \\+ (\\d+) is \\2 times as large`))) && /^No/.test(A)) { const r = kTimes(+m[2], m[1]); return r && addTail(r, `+ ${m[2]} only adds ${m[2]}. ${Ay('No')}: write ${Ay(`${m[2]} × (${esc(m[1].replace(/-/g, '−').replace(/\d{4,}/g, x => F(+x)))})`)}.`); }
+    if ((m = q.match(/words that match (\d+) × \((\d+) - (\d+)\)/)) && opts.length === 2) { const d = m[2] - m[3], s = working([{ op: '-', n: [+m[2], +m[3]], r: d }, { op: '×', n: [+m[1], d], r: m[1] * d }]), L = (A.match(/^([A-D])\b/) || [])[1]; if (!s || !L) return null; s.steps[0].say = 'Do the brackets first. ' + s.steps[0].say; s.eq = done => Eg(`${m[1]} × (${m[2]} − ${m[3]})`) + Ew('matches') + Ea(L, done); return addTail(s, `Subtract first, then multiply: ${Ay(L)}.`); }
+    /* calculations compared without working them out */
+    if ((m = q.match(/(\d+ [-+] \d+) \[[^\]]*\] (\d+ [-+] \d+)/)) && /<, > or =/.test(q)) { const C = [calcIn(m[1]), calcIn(m[2])], r = calcs(C, 'sign'); if (!r) return null; const v = C.map(c => c.op === '+' ? c.a + c.b : c.a - c.b); return !A || A.trim()[0] === (v[0] > v[1] ? '>' : '<') ? r : null; }
+    if (/great(?:er|est)/i.test(q) && /answer/i.test(q) && !/than/i.test(q) && opts.length > 1 && opts.length < 5) { const C = opts.map(calcIn); if (C.every(Boolean)) { const v = C.map(c => c.op === '+' ? c.a + c.b : c.a - c.b), w = C[v.indexOf(Math.max(...v))]; return A && !A.includes(`${w.a} ${w.op} ${w.b}`) ? null : calcs(C, 'most'); } }
+    /* the inverse */
+    if ((m = q.match(/(\d+) ([-+]) (\d+) = (\d+)/)) && /inverse|fact family|checks? it|is wrong/i.test(q)) {
+      const a = +m[1], b = +m[3], c = +m[4], plus = m[2] === '+', ok = plus ? a + b === c : a - b === c, p = plus ? a : c, x = b, w = plus ? c : a, subs = [`${F(w)} − ${F(x)}`, `${F(w)} − ${F(p)}`], adds = [`${F(p)} + ${F(x)}`, `${F(x)} + ${F(p)}`], n0 = s => String(s).replace(/−/g, '-').replace(/,/g, '');
+      if (/is wrong/i.test(q)) { const t = a + b, r = c - b; if (ok || !plus || r <= 0 || !A.includes(String(r)) || !A.includes(String(t))) return null; const z = planOf(mPw([b, r], c, 'p1', { unit: '' })); z.steps[0].say = `Check with subtraction. ${z.steps[0].say}`; z.eq = done => Eg(c) + Eo('-') + Eg(b) + Eis + Ea(r, done); return addTail(z, `It is not ${F(a)}, so the total is wrong. The correct total is ${Ay(F(t))}.`); }
+      if (!ok) return null; const given = `${F(a)} ${OPS[m[2]]} ${F(b)} = ${F(c)}.`;
+      if (/fact family/i.test(q)) { const L = plus ? [`${adds[1]} = ${F(w)}`, `${subs[0]} = ${F(p)}`, `${subs[1]} = ${F(x)}`] : [`${subs[1]} = ${F(x)}`, `${adds[0]} = ${F(w)}`, `${adds[1]} = ${F(w)}`]; const r = inverse(p, x, w, `We know ${given}`, L, `The other facts: ${L.map(Ay).join(', ')}.`, 'Facts:'); return r; }
+      const kind = plus ? subs : adds, pick = opts.length ? kind.filter(s => opts.some(o => n0(o) === n0(s))) : (() => { const f = q.match(/\[?(\d+)\]? ([-+]) \[?(\d+)\]? = \[(\d+)\]/); const s = f && kind.find(k => n0(k) === `${f[1]} ${f[2]} ${f[3]}`); return s ? [s] : []; })(); if (!pick.length || (opts.length && A && !pick.every(s => A.includes(n0(s))))) return null;
+      return inverse(p, x, w, `We know ${given}`, pick, plus ? `So take away: ${pick.map(s => Ay(`${s} = ${s === subs[0] ? F(p) : F(x)}`)).join(' and ')}.` : `So add the parts: ${pick.map(s => Ay(`${s} = ${F(w)}`)).join(' and ')}.`, plus ? 'Check by subtracting:' : 'Check by adding:');
+    }
+    /* 26 × 15 = 390, so 26 × 16 is one more 26 */
+    if ((m = q.match(/(\d+) × (\d+) = (\d+)\. use (?:it|this) to work out (\d+) × (\d+)/i)) && m[1] === m[4] && Math.abs(m[5] - m[2]) === 1 && m[1] * m[2] === +m[3]) { const a = +m[1], t = +m[3], up = +m[5] > +m[2], r = up ? t + a : t - a; if (A && !A.includes(String(r))) return null; const z = planOf(up ? mPw([t, a], r, 'w', { unit: '' }) : mPw([a, r], t, 'p1', { unit: '' })); z.steps[0].say = `${F(a)} × ${m[2]} = ${Oo(F(t))}: ${m[2]} groups of ${F(a)}. ${F(a)} × ${m[5]} is 1 group ${up ? 'more' : 'less'}.`; z.eq = done => Eg(`${F(a)} × ${m[5]}`) + Eis + Eg(t) + Eo(up ? '+' : '-') + Eg(a) + Eis + Ea(r, done); return z; }
+    /* how many times the size */
+    if ((m = q.match(/(\d+) is how many times the size of (\d+)/i) || (/times the size/i.test(q) && (q + A).match(/(\d+) is \d+ times the size of (\d+)/))) && m[1] % m[2] === 0) { const b = +m[1], s = +m[2], n = b / s; if (n < 2 || n > 12 || !new RegExp(`(?<!\\d)${n}(?!\\d)`).test(q)) return null; const M = { kind: 'tm', V: { b0: b, b1: s, n }, N: { b0: b, b1: s, n }, ask: 'n', ans: n, unit: '', text: '', big: 'b0', small: 'b1', n, Lb: null, Ls: null, G: n }, r = tmPlan(M, texts(M)), l = r.steps[r.steps.length - 1]; l.say = l.say.replace(/The big bar has (<span[^>]*>\d+<\/span>) times as many/, `${b} is $1 times the size of ${s}`); r.steps[0].say = `The short bar is ${Gg(s)}. The long bar is ${Oo(b)}.`; return r; }
+    if ((m = q.match(/B is \[(\d+)\] times the size of A/)) && T && T.items) { const g = num((T.items.find(x => x.k === 'g') || {}).v), e = num((T.items.find(x => x.k === 'e') || {}).v), k = +m[1]; if (g !== k || !fin(e) || k > 12) return null; const M = { kind: 'tm', V: { b0: g * e, b1: e, n: k }, N: { b0: g * e, b1: e, n: k }, ask: 'n', ans: k, unit: '', text: '', big: 'b0', small: 'b1', n: k, Lb: 'B', Ls: 'A', G: k }, r = tmPlan(M, texts(M)), l = r.steps[r.steps.length - 1]; r.steps[0].say = `A is ${Gg(e)}. B is ${Oo(g * e)}.`; l.say = l.say.replace(/B has (<span[^>]*>\d+<\/span>) times as many/, 'B is $1 times the size of A'); return r; }
+    /* add or multiply: the next number, 2 ways */
+    { let a, b; if ((m = q.match(/next number in (\d+), (\d+) is/))) { a = +m[1]; b = +m[2]; } else if (/what comes next\? find 2 answers/i.test(q) && (m = Z.pic.join(' ').match(/^(\d+) ?,? ?(\d+)/))) { a = +m[1]; b = +m[2]; }
+      if (a && b > a && b % a === 0) { const d = b - a, k = b / a, r1 = b + d, r2 = b * k; if (![r1, r2].every(x => new RegExp(`(?<!\\d)${x}(?!\\d)`).test(q + ' ' + A))) return null; const x = planOf(mPw([b, d], r1, 'w', { unit: '' })).steps, y = planOf(mEq(k, b, 't', { unit: '' })).steps, l = y[y.length - 1], who = /who is right/i.test(q) && /^Both/.test(A);
+        return { steps: [{ say: `From ${a} to ${b}: add ${B(d)}, or multiply by ${B(k)}.`, D: x[0].D }, { say: `Add ${d} again: ${b} + ${d} = ${B(r1)}.`, D: JSON.parse(JSON.stringify(x[x.length - 1].D).replace(/"st":"a"/g, '"st":""')) }, Object.assign(y[0], { say: `Or multiply by ${k} again: ${k} groups of ${b}.` }), { say: `${b} × ${k} = ${Ay(r2)}. The next number is ${Ay(r1)} or ${Ay(r2)}.${who ? ` ${Ay('Both')} are right.` : ''}` + TK.EQ.end('With only 2 numbers, there can be 2 rules.', `${B('Add ' + d)}, or ${B('multiply by ' + k)}.`), D: l.D }], eq: done => Ew('Next:') + Ea(r1, done) + Ew('or') + Ea(r2, done) }; } }
+    /* a fraction of an amount; a fraction shared */
+    if ((m = q.match(/^(\d+)\/(\d+) of (\d+) = \[(\d+)\]/)) && +m[3] * m[1] / m[2] === +m[4] && m[2] <= 12) return fracOf(+m[1], +m[2], +m[3], '', false);
+    if ((m = A.match(/(\d+)\/(\d+) ÷ (\d+)/)) && +m[3] > 1) { const a = +m[1], b = +m[2], n = +m[3], k = n / PA.gcd(a, n), D = b * k, AA = a * k, mm = AA / n, pre = A.match(/(\d+)\/(\d+) - (\d+)\/(\d+) = (\d+)\/(\d+)/); if (D > 40 || n > 12 || a >= b || !new RegExp(`(?<!\\d)${mm}/${D}(?!\\d)`).test(A)) return null; const r = fsPlan({ a, b, k, D, AA, m: mm, G: n, ans: `${mm}/${D}` }); if (pre && pre[5] === m[1] && pre[6] === m[2]) r.steps[0].say = `First, what is left: ${pre[1]}/${pre[2]} − ${pre[3]}/${pre[4]} = ${B(`${a}/${b}`)}. ` + r.steps[0].say; else if (pre) return null; return r; }
+    /* "36 ounces (32 + 4)" */
+    if ((m = A.match(/^(\d+) (\w+) \((\d+) \+ (\d+)\)$/)) && +m[3] + +m[4] === +m[1]) { const c = q.match(/(\d+) (\w+) (?:and )?(\d+) (\w+)/), r = planOf(mPw([+m[3], +m[4]], +m[1], 'w', { unit: m[2] })); if (!c || +c[3] !== +m[4]) return null; r.steps[0].say = `First change ${c[1]} ${c[2]} to ${m[2]}: ${c[1]} × ${m[3] / c[1]} = ${B(m[3])}. ` + r.steps[0].say; return r; }
+    /* "how much shorter the crayon is than the pencil": only those 2 bars */
+    if ((m = q.match(/how (?:much|many) (shorter|longer|taller|more|less|heavier|lighter) (?:is )?the (\w+) (?:is )?than the (\w+)/i))) { const v = n => +((q.match(new RegExp(`the ${n} (?:is|has|weighs|holds) (\\d+(?:\\.\\d+)?)`, 'i')) || [])[1] || NaN), a = v(m[2]), b = v(m[3]), h = Math.max(a, b), l = Math.min(a, b), d = round(h - l, 6); if (!(d > 0) || (A && !new RegExp(`(?<![\\d.])${d}(?![\\d.])`).test(A))) return null; const nm = t => t[0].toUpperCase() + t.slice(1); const r = planOf(mCmp(h, l, 'd', { unit, text: '', Lb: nm(a > b ? m[2] : m[3]), Ls: nm(a > b ? m[3] : m[2]) })), z = r.steps[r.steps.length - 1]; if (a > b === /shorter|less|lighter/i.test(m[1])) return null; z.say = z.say.replace(/(The gap is .*?<\/span>)\. .*?(?=<span class="dm-whyl")/, `$1. The ${m[2]} is ${Ay(d + (unit ? ' ' + unit : ''))} ${m[1]} than the ${m[3]}.`); return r; }
+    /* "one quarter full", then change the unit */
+    if ((m = q.match(/holds (\d+) (\w+)\. it is (?:one|a) (half|third|quarter|fifth) full/i))) { const n = { half: 2, third: 3, quarter: 4, fifth: 5 }[m[3].toLowerCase()], e = m[1] / n, z = A.match(/^(\d+) \w+ = (\d+) (\w+)/); if (z && +z[1] === e && z[2] % e === 0) { const r = working([{ op: '÷', n: [+m[1], n], r: e, u: m[2] }, { op: '×', n: [e, z[2] / e], r: +z[2], u: z[3] }], ''); if (r) { r.steps[0].say = `1 ${m[3]} full: cut the tank into ${B(n)} equal parts. ` + r.steps[0].say; return r; } } }
+    /* the lesson's own working, sum by sum */
+    if (/true or false|circle|<, >/i.test(q)) return null;
+    let L = sumsIn(A), src = A; if (L && !L.length) { src = q.replace(/\[(\d+(?:\.\d+)?)\]/g, '$1'); L = sumsIn(src);
+      if (L && !L.length && (m = src.match(/(\d+) × (\d+) = \[\] ?\w*(?: ;)? (\d+) - \[\] = \[\]/))) { const p = m[1] * m[2], r = m[3] - p; if (A.includes(String(p)) && A.includes(String(r))) L = [{ op: '×', n: [+m[1], +m[2]], r: p }, { op: '-', n: [+m[3], p], r }]; } }
+    if (!L) return null;
+    if (!L.length) { const nq = (q.replace(/\[[^\]]*\]/g, ' ').match(/\d+(?:\.\d+)?/g) || []).map(Number).filter(x => x !== 1), a0 = (A.match(/^\D*(\d+)/) || q.match(/\[(\d+)\]/) || [])[1]; if (nq.length === 2 && a0 && near(nq[0] * nq[1], +a0) && /each|every|in 1 |how many/i.test(q)) L = [{ op: '×', n: nq, r: +a0 }]; else return null; }
+    // two results to compare: "The truck goes 801 km further"
+    if (L.length === 2 && L[0].r !== L[1].r && /further|how much more|how many more|difference/i.test(q)) { const d = Math.abs(L[0].r - L[1].r), h = Math.max(L[0].r, L[1].r); if (new RegExp(`(?<!\\d)${d}(?!\\d)`).test(A.replace(/^.*= \d+[^.]*\. /, '')) && ![...L[0].n, ...L[1].n].includes(d)) { const z = c0 => { const l = c0[c0.length - 1]; l.say = l.say.replace(/(The gap is .*?<\/span>)\. .*?(?=<span class="dm-whyl")/, `$1.${/^[A-Z][^=\d]*\d[^=]*$/.test(t0) ? ' ' + esc(t0.replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1,')) : ''}`); return c0; }, t0 = (A.match(/[^.]*\.?$/) || [''])[0].trim(), S = L.map(s => modelFor(s, unit)).map(M => M && planOf(M).steps); if (S.some(s => !s)) return null; const hi = L[0].r === h ? 0 : 1, c = planOf(mCmp(h, Math.min(L[0].r, L[1].r), 'd', { unit: L[0].u || unit, text: '', Lb: L[hi].name || null, Ls: L[1 - hi].name || null })).steps; z(c); return { steps: S.map((s, i) => { const x = soft(s[s.length - 1]); x.say = (L[i].name ? `${esc(L[i].name)}: ` : '') + x.say; return x; }).concat(c.slice(1)), eq: done => (done ? Eg(h) : Ea(h, false)) + Eo('-') + (done ? Eg(h - d) : Ea(h - d, false)) + Eis + Ea(d, done) }; } }
+    // each sum starts from a number the problem gives, or from the sum before it
+    const got = [], pn = ((q + ' ' + Z.pic.join(' ')).match(/\d+(?:\.\d+)?/g) || []).map(Number), conv = [...src.matchAll(/([\d.]+|\d+ \w+ of a \w+) ?(kg|L|m|km|g|mL|cm)? = (?=(\d+(?:\.\d+)?) (kg|g|mL|L|cm|m)\b)/g)].filter(x => !/[-+×÷] ?$/.test(src.slice(0, x.index)) && +x[1] !== +x[3]);
+    const used = L.map(s => { const o = s.n.every(v => pn.some(x => near(x, v)) || got.some(x => near(x, v)) || conv.some(x => near(+x[3], v)) || pn.some(x => near(x * 1000, v) || near(x * 100, v)) || (/octagon|pentagon|hexagon/i.test(q) && [5, 6, 8].includes(v)) || (v < 13 && pn.some(x => pn.some(y => near(x * v, y))))); got.push(s.r); return o; }); if (used.includes(false)) return null;
+    for (let i = 1; i < L.length; i++) if (!L.slice(i).some(s => s.n.some(v => near(v, L[i - 1].r)))) return null;
+    const r = working(L, unit); if (!r) return null; const pre = conv.filter(x => L[0].n.concat(L.length > 1 ? L[1].n : []).some(v => near(v, +x[3]))), post = conv.find(x => near(+x[1], L[L.length - 1].r));
+    if (!pre.length) L.forEach(s => s.n.forEach(v => { if (!pn.some(x => near(x, v)) && !L.some(z => near(z.r, v))) { const x = pn.find(y => near(y * 1000, v)); if (x) { const u = (q.match(new RegExp(`(?<![\\d.])${x} (kg|L|km)\\b`)) || [])[1]; if (u) pre.push([0, x, u, v, { kg: 'g', L: 'mL', km: 'm' }[u]]); } } }));
+    if (pre.length) r.steps[0].say = `Use one unit: ${pre.map(x => `${x[1]}${x[2] ? ' ' + x[2] : ''} = ${B(F(+x[3]) + ' ' + x[4])}`).join(', ')}. ` + r.steps[0].say;
+    if ((m = A.match(/^(\d+) is (\d+) × (\d+)\./)) && L[0].op === '×' && +m[1] === m[2] * m[3] && L[0].n.includes(+m[2])) r.steps[0].say = `${m[1]} is ${B(m[2])} times ${m[3]}, so use ${B(m[2])} times as much. ` + r.steps[0].say;
+    if (post) addTail(r, `That is ${Ay(`${post[3]} ${post[4]}`)}.`);
+    return r;
+  }
   function demo(ctx, P) {
+    const d = demo0(ctx, P); if (d || !ctx.start) return d; let r = null; try { r = lastModel(JSON.parse(ctx.start), P); } catch (e) { r = null; }
+    if (!r || r.steps.length < 2 || r.steps.length > 6 || r.steps.some(s => /NaN|undefined/.test(s.say))) return null;
+    return { steps: frameSteps(r.steps), eq: done => (ctx.mode === 'try' && !(ctx.s || {}).all && !((ctx.s || {}).tr || {}).done ? storyEq(ctx) : r.eq(done || ctx.mode === 'try')) };
+  }
+  function demo0(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     // bars written in kg and g: every number in g first, then the answer back in kg and g
@@ -1016,7 +1130,7 @@
   }
 
   const def = {
-    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder', fluid: 'both',
+    key: 'barbuilder', ownTry: true, title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder', fluid: 'both',
     demo,
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,

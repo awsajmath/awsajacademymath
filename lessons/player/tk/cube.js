@@ -483,7 +483,9 @@
 .wyt .cu-slot.cu-nw:not(.hi) { stroke: none; }
 .wyt .cu-hint { fill: var(--dm-blue, #1857b8); font-weight: 700; pointer-events: none; }
 .wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="cube"] .wy-mrow { flex-wrap: wrap; }
-.wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="cube"] .wy-eqn { flex-basis: auto; min-width: 0; }`;
+.wyt.narrow.dmstack.wy-hasdm:not(.wy-dmon)[data-tool="cube"] .wy-eqn { flex-basis: auto; min-width: 0; }
+/* Try it in a thin panel: Back and Check stay on their own row under the number keys (the sorter's css puts them on the keys' row) */
+.wyt.narrow.dmstack.wy-thin[data-tool="cube"] .wy-dm:has(.tr-card) .dm-nav { grid-column: 1 / -1; grid-row: 3; justify-self: stretch; }`;
     document.head.appendChild(st);
   }
   const cnt = s => s.tw.reduce((a, t) => a + t.length, 0);
@@ -540,7 +542,7 @@
   const colr = c => c === 'g' ? DMG : c === 'r' ? DMR : c === 'b' ? DMB : c === 'k' ? 'var(--ink, #1A1614)' : c;
   // where everything goes in a picture DW wide and H high
   function lay(D, H) {
-    const W = DW, pos = {}, top = 84, bot = 74 + (D.note ? 66 : 0), G = { pos, W, H };
+    const W = DW, pos = {}, top = D.big && !D.T.some(t => t.t) ? 26 : 84, bot = 74 + (D.note ? 66 : 0) - (D.big && !D.T.some(t => t.b) ? 34 : 0), G = { pos, W, H };
     if (D.pairs) {
       const all = D.T.flatMap(t => t.cs), cols = Math.ceil(all.length / 2);
       const q = Math.min(74, (W - 140) / (cols * 1.14), (H - top - bot) / 2.4), gx = q * 1.14, gy = q * 1.1;
@@ -550,7 +552,7 @@
       return G;
     }
     const n = D.T.length, lab = D.T.some(t => t.cs.some(c => c.l)) ? 1 : 0;
-    const hm = Math.max(3, ...D.T.map(t => t.cs.length + (t.cs.some(c => c.s === 'off') ? 0.9 : 0)));
+    const hm = Math.max(3, D.hm || 0, ...D.T.map(t => t.cs.length + (t.cs.some(c => c.s === 'off') ? 0.9 : 0)));
     const q = Math.min(100, (H - top - bot) / (hm * 1.06), W / (n * (2.3 + lab) + 0.8)), gap = q * 0.06;
     const pc = n > 1 ? Math.min((W - 3.2 * q) / (n - 1), Math.max(116, q * (n > 2 ? 3.1 : 4.4))) : 0, base = H - bot;
     const cx = i => W / 2 + (i - (n - 1) / 2) * pc;
@@ -573,7 +575,7 @@
   function renderDemo(D, H) {
     const G = lay(D, H), W = DW, q = G.q; let g = `<rect class="w2-mat" x="4" y="4" width="${W - 8}" height="${H - 8}" rx="18"/>`;
     if (D.pairs) {
-      if (D.pairs.boxes) for (let k = 0; k < G.full; k++) { const [x, y, w, h] = G.pb(k); g += `<rect data-id="pb${k}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${q * 0.2}" fill="none" stroke="${DMB}" stroke-width="3" stroke-opacity=".45" pointer-events="none"/>`; }
+      if (D.pairs.boxes) for (let k = 0; k < G.full; k++) { if (D.pk && !D.pk.includes(k)) continue; const [x, y, w, h] = G.pb(k); g += `<rect data-id="pb${k}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${q * 0.2}" fill="none" stroke="${DMB}" stroke-width="3" stroke-opacity=".45" pointer-events="none"/>`; }
     } else if (D.line) {
       const y = G.lvl(D.line.j), i0 = Math.min(D.line.i0, D.line.i1), i1 = Math.max(D.line.i0, D.line.i1);
       g += `<path data-id="line" d="M${G.cx(i0) - q * 1.1} ${y}H${G.cx(i1) + q * 1.25}" stroke="${GREY}" stroke-width="4" stroke-dasharray="12 9" pointer-events="none"/>`;
@@ -638,10 +640,66 @@
     if (!moves) svg.querySelectorAll('.dm-it').forEach((el, i) => { const op = +(el.getAttribute('opacity') || 1); go(el, [{ opacity: op }, { opacity: op * 0.25, offset: 0.4 }, { opacity: op }], { delay: Math.min(i, 24) * 60, duration: 420 }); });
     return mq.play();
   }
-  const frameSteps = list => list.map((x, i) => {
-    const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;
-    return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: prev ? ctx => morph(ctx, prev, x.D) : null };
-  });
+  const frameSteps = list => { const T = tries(list); return list.map((x, i) => {
+    const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null, t = T[i];
+    return { say: x.say, run: S => { S.dm = JSON.parse(j); delete S.cm; }, anim: prev ? ctx => t && t.hand && ctx.tr && ctx.tr.done ? null : morph(ctx, prev, x.D) : null, try: t };
+  }); };
+  /* ---------------- Try it: the student builds the towers, puts one on top of the other, takes cubes off, makes pairs or
+     touches each cube to count it. The move is read from the step before (A) and this step (B); at most 2 a problem. The
+     student's picture is s.dm too, s.cm says which move it is; the place to touch has the blue dashed line */
+  const LISTC = /:\s*<b>\d+(?:(?:, | … )\d+)*<\/b>/g, onT = D => { const m = {}; D.T.forEach((t, i) => t.cs.forEach((c, j) => { m[c.id] = { i, j, c }; })); return m; };
+  function tries(list) {
+    const C = window.AwsajCount; if (!C) return [];
+    const M = list.map((x, i) => { try { return x.D && x.D.T ? moveOf(i ? list[i - 1].D : null, x.D, C.ends(x.say).replace(/<[^>]+>/g, ''), i === list.length - 1, x.say, C) : null; } catch (e) { return null; } }), K = C.best2(M.map(m => m ? m.w : 0));
+    return list.map((x, i) => { if (K.includes(i)) return Object.assign({ hand: 1 }, M[i]); const h = C.ends(x.say); const one = h.match(/^(.*<span class="dm-a">(\d+)<\/span>\.) (?:Circle <span class="dm-a">\2<\/span>|\2 is the next number)\.\s*$/) || h.match(/^(.*<span class="dm-a">(\d+)<\/span>\.) <span class="dm-a">\2<\/span> is the next number\.\s*$/); if (one) return { ask: C.slotsOf(one[1]) }; const wd = i === list.length - 1 && (h.match(/^.*So <span class="dm-a">\d+<\/span>(?=, the <span class="dm-a">[^<]*<\/span>, (is [a-z ]+)\.)/)); if (wd) return { ask: `${C.slotsOf(wd[0])} ${wd[1]}.` }; if (/: <span class="dm-a">a double<\/span>\.\s*$/.test(h)) return { ask: h.replace(/: <span class="dm-a">a double<\/span>\.\s*$/, '. Is it a double? [[Yes|No:Yes]]') }; const LT = x.D && x.D.T ? x.D.T.map(t => t.t && String(t.t.t)).filter(t => /^[A-F]$/.test(t || '')).sort() : []; if (LT.length > 1 && /<span class="dm-a">[A-F]<\/span>/.test(h)) return { ask: C.slotsOf(h.replace(/<span class="dm-a">([A-F])<\/span>/g, (m, v) => `[[${LT.join('|')}:${v}]]`)) }; if (!LISTC.test(h)) return undefined; LISTC.lastIndex = 0; const t = h.replace(LISTC, '').trim(); return i === list.length - 1 && /dm-a/.test(t) ? { ask: C.slotsOf(t) } : undefined; });
+  }
+  function moveOf(A, B, say, last, raw, C) {
+    const b = onT(B), nB = Object.keys(b).length, tn = (D, i) => D.T.length > 1 ? `${cap(CN[(D.T[i].cs[0] || {}).b % 8] || 'This')} tower: ` : '';
+    if (!A) {      // build the towers
+      if (!/^(?:make|get)\b/i.test(say) || B.pairs || nB > 14 || nB < 1 || B.T.some(t => t.cs.length > 10 || !t.cs.length) || B.T.length > 4) return null; const need = B.T.map(t => t.cs.length);
+      return { w: 2, move: true, ask: `${C.doSay(raw).replace(/ Line up the bottoms\./, '').replace(/\.$/, need.length > 1 && !need.every(v => new RegExp(`\\b${v}\\b`).test(say)) ? `: ${need.slice(0, -1).join(', ')} and ${need[need.length - 1]}.` : '.')} Tap +.`, start: S => { const D = cl(B); D.T.forEach(t => { t.cs = []; t.b = t.t && String(t.t.t).length === 1 ? t.t.t : null; t.t = null; }); D.hm = Math.max(...need) + 1; D.line = D.ring = D.more = null; S.dm = D; S.cm = { t: 'build', need, src: cl(B.T.map(t => t.cs)) }; },
+        check: S => { const k = need.findIndex((v, i) => S.dm.T[i].cs.length !== v); return k < 0 || (S.dm.T.every(t => !t.cs.length) ? 'Tap + to put 1 cube.' : `${tn(B, k)}you have ${S.dm.T[k].cs.length}.`.replace(/^y/, 'Y')); } };
+    }
+    const a = onT(A), ids = Object.keys(b), nw = ids.filter(k => !a[k]), off = ids.filter(k => b[k].c.s === 'off' && a[k] && a[k].c.s !== 'off'), base = f => S => { S.dm = cl(A); S.dm.ring = S.dm.more = S.dm.plus = S.dm.note = null; S.dm.hm = Math.max(...B.T.map(t => t.cs.length), ...A.T.map(t => t.cs.length)); f(S); };
+    if (off.length && off.length <= 10) { const n = off.length, R = nB - n, t = last ? C.slotsOf(C.ends(raw).replace(/ \d+ comes just before \d+\./, '')) : C.doSay(raw);
+      return { w: 4, move: true, ask: t + ' Tap a cube to take it off.', start: base(S => { S.dm.T.forEach(z => { z.b = z.t = null; z.cs.forEach(c => { delete c.l; }); }); S.cm = { t: 'off' }; }), check: S => { const k = S.dm.T.flatMap(z => z.cs).filter(c => c.s === 'off').length; return k === n || (k ? `You took off ${k}.` : 'Tap the top cube.'); }, R }; }
+    if (last) return null;
+    if (nw.length && nw.length <= 10 && !B.pairs && B.T.length === A.T.length && /\b(?:put|count on|make)\b/i.test(say)) { const i = b[nw[0]].i; if (nw.some(k => b[k].i !== i)) return null; const n = nw.length;
+      return { w: 4, move: true, ask: `${C.ends(raw).replace(LISTC, '').replace(/ \d+ is .*$/, '')} Tap +.`, start: base(S => { S.dm.T.forEach(t => { t.b = t.t = null; }); S.dm.hm = Math.max(...B.T.map(t => t.cs.length)) + 1; S.cm = { t: 'add', i, k0: A.T[i].cs.length, src: cl(nw.map(k => b[k].c)) }; }), check: S => { const k = S.dm.T[i].cs.length - S.cm.k0; return k === n || (!k ? 'Tap + to put 1 cube.' : /count on to/i.test(say) ? `Now there are ${S.dm.T.reduce((x, t) => x + t.cs.length, 0)}.` : `You put ${k} more.`); } }; }
+    const mv = ids.filter(k => a[k] && a[k].i !== b[k].i);
+    if (B.pairs && B.pairs.boxes && !(A.pairs && A.pairs.boxes) && nB <= 20 && nB > 1) return { w: 5, move: true, ask: 'Make pairs. Tap 2 cubes at a time.', start: S => { S.dm = cl(B); S.dm.pk = []; S.cm = { t: 'pair' }; }, check: S => S.dm.pk.length === Math.floor(nB / 2) || 'Some have no partner yet.' };
+    if (mv.length && mv.length <= 10 && !nw.length && !B.pairs && nB === Object.keys(a).length && new Set(mv.map(k => a[k].i)).size === 1 && new Set(mv.map(k => b[k].i)).size === 1) { const from = a[mv[0]].i, to = b[mv[0]].i, end = B.T[to].cs.length, k0 = A.T[to].cs.length; if (end !== k0 + mv.length) return null;
+      return { w: 5, move: true, ask: `${C.doSay(raw).replace(/: move .*$/, '.').replace(/ 10 and \d+\./, '')} Tap a cube to move it.`, start: base(S => { S.dm.T.forEach(t => { t.t = null; t.b = null; t.cs.forEach(c => { delete c.l; }); }); S.dm.hm = Math.max(S.dm.hm, end); S.cm = { t: 'join', from, to, k0 }; }), check: S => { const k = S.dm.T[to].cs.length; return k === end || (k === k0 ? 'Tap a cube to move it.' : S.dm.T[from].cs.length && end !== 10 ? 'Some cubes are not on top yet.' : `That tower has ${k}.`); } }; }
+    const lb = ids.filter(k => b[k].c.l && !(a[k] && a[k].c.l && nB > 1 && a[k].c.l !== '1')); 
+    if (!nw.length && !mv.length && lb.length > 1 && lb.length <= 10 && !B.pairs) { const L = lb.map(k => +b[k].c.l).sort((x, y) => x - y); if (L.some((v, j) => !v || j && v !== L[j - 1] + 1)) return null;
+      return { w: 3, move: true, ask: L[0] > 1 ? `Start at ${L[0] - 1}. Touch each cube. Count on.` : 'Touch each cube. Count.', start: base(S => { S.dm.T.forEach((t, i) => { t.b = null; t.side = B.T[i].side; t.cs.forEach(c => { if (lb.includes(c.id)) delete c.l; }); }); S.cm = { t: 'num', ids: lb, L }; }), check: S => S.dm.T.every(t => t.cs.every(c => !lb.includes(c.id) || c.l)) || 'Touch the cubes with no number.' }; }
+    return null;
+  }
+  // the places to touch, on the student's picture
+  function tryHits(ctx, H, C) {
+    const D = ctx.s.dm, m = ctx.s.cm, G = lay(D, H), q = G.q, T = D.T; let g = ''; const cell = (i, j) => [G.cx(i) - q / 2, G.base - 4 - (j + 1) * q - j * G.gap], wide = Math.min(q * 0.35, 30);
+    // a big touch place: the whole column of a tower, at least 56 px wide, over the cube's own dashed line
+    const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, px = rm.w > 40 && rm.h > 40 ? Math.min(rm.w / DW, rm.h / H) : ctx.v.box.clientWidth / DW || 1, mw = Math.max(q, 80 / px), many = m.t === 'build' || m.t === 'join' || m.t === 'num' && T.filter(t => t.cs.some(c => m.ids.includes(c.id))).length > 1, pcx = T.length > 1 && many ? Math.abs(G.cx(1) - G.cx(0)) - 4 : 999, cw = Math.max(q, Math.min(Math.max(mw, q + 2 * wide), pcx));
+    const col = (a, i, j0, j1, o) => { const [, y1] = cell(i, j0), y0 = j1 == null ? 6 : Math.max(6, Math.min(cell(i, j1)[1], j1 === j0 && o.one ? 1e4 : y1 + q - 56 / px)); return C.hit(a, G.cx(i) - cw / 2, y0, cw, Math.max(y1 + q - y0, j1 == null ? 56 / px : 0), Object.assign({ bare: 1 }, o)); };
+    const halo = (i, j, t) => { const [x, y] = cell(i, j); return `<g pointer-events="none"><rect x="${x}" y="${y}" width="${q}" height="${q}" rx="${q * 0.12}" ${C.HALO.replace('stroke-width="5" stroke-dasharray="13 9"', `stroke-width="${Math.min(5, q * 0.09)}" stroke-dasharray="${q * 0.2} ${q * 0.13}"`)}/>${t ? `<text x="${x + q / 2}" y="${y + q / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-size="${q * 0.8}" font-weight="800" fill="${DMB}">+</text>` : ''}</g>`; };
+    const plus = (i, j) => { const w = Math.max(q, Math.min(52 / px, pcx)), h = Math.max(q, Math.min(44 / px, w)), y1 = cell(i, j)[1] + q, f = Math.min(w, h); return `<g pointer-events="none"><rect x="${G.cx(i) - w / 2}" y="${y1 - h}" width="${w}" height="${h}" rx="${f * 0.16}" ${C.HALO}/><text x="${G.cx(i)}" y="${y1 - h / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-size="${f * 0.85}" font-weight="800" fill="${DMB}">+</text></g>`; };
+    if (m.t === 'build' || m.t === 'add') T.forEach((t, i) => { if (m.t === 'add' && i !== m.i) return; const n = t.cs.length, lo = m.t === 'add' ? m.k0 : 0; if (n > lo) g += col('-' + i, i, lo, n - 1, { back: 1, l: 'Take 1 cube back' }); if (n < (D.hm || 11)) g += plus(i, n) + col('+' + i, i, n, null, { l: 'Put 1 cube' }); });
+    if (m.t === 'off') { let i = T.length - 1; const on = t => t.cs.filter(c => c.s !== 'off').length; while (i > 0 && !on(T[i])) i--; T.forEach((t, k) => t.cs.forEach(c => { if (c.s === 'off') { const [x, y, z] = G.pos[c.id]; g += C.hit('b' + c.id, x, y, Math.max(z, cw), z, { back: 1, bare: 1, l: 'Put this cube back' }); } })); const n = on(T[i]); if (n) g += halo(i, n - 1) + col('o' + i, i, 0, n - 1, { l: 'Take 1 cube off' }); }
+    if (m.t === 'join') { const f = T[m.from].cs.length, n = T[m.to].cs.length; for (let j = 0; j < f; j++) g += halo(m.from, j); if (f) g += col('m', m.from, 0, f - 1, { l: 'Move 1 cube' }); if (n > m.k0) g += col('u', m.to, 0, n - 1, { back: 1, l: 'Move 1 cube back' }); }
+    if (m.t === 'pair') for (let k = 0; k < G.full; k++) if (!D.pk.includes(k)) { const [x, y, w, h] = G.pb(k); g += C.hit('p' + k, x, y, w, h, { r: q * 0.2, l: 'Make a pair' }); }
+    if (m.t === 'num') T.forEach((t, i) => { const L = t.cs.filter(c => m.ids.includes(c.id) && !c.l), sm = q * px < 56; t.cs.forEach((c, j) => { if (L.includes(c)) g += halo(i, j) + (sm ? '' : col('n' + c.id, i, j, j, { one: 1, l: 'Count this cube' })); }); if (sm && L.length) g += col('n' + L[0].id, i, 0, t.cs.length - 1, { l: 'Count the next cube' }); });
+    C.taps(ctx, a => {
+      const k = a.slice(1), i = +k;
+      if (a[0] === '+') { const t = T[i], j = t.cs.length - (m.t === 'add' ? m.k0 : 0), S = m.t === 'add' ? m.src : m.src[i]; t.cs.push(S[j] ? Object.assign(cl(S[j]), { l: undefined }) : { id: `x${i}_${t.cs.length}`, b: S[0].b, s: '' }); return; }
+      if (a[0] === '-') { T[i].cs.pop(); return; }
+      if (a[0] === 'o') { const L = T[i].cs.filter(c => c.s !== 'off'); L[L.length - 1].s = 'off'; return; }
+      if (a[0] === 'b') { const L = T.flatMap(t => t.cs), z = L.find(c => c.s === 'off'); z.s = ''; return; }
+      if (a === 'm') { T[m.to].cs.push(T[m.from].cs.shift()); return; } if (a === 'u') { T[m.from].cs.unshift(T[m.to].cs.pop()); return; }
+      if (a[0] === 'p') { D.pk.push(i); return; }
+      if (a[0] === 'n') { const L = T.flatMap(t => t.cs), z = L.find(c => c.id === k); z.l = String(m.L[L.filter(c => m.ids.includes(c.id) && c.l).length]); }
+    });
+    return g;
+  }
   const cap = w => w[0].toUpperCase() + w.slice(1);
   // the words a compare uses (the problem's own): the bigger and the smaller side, and why
   const FAM = {
@@ -1624,7 +1682,7 @@
       // going), a new shape (the room changed under a glide) starts the glide again on the new picture
       if (s.dm) {
         const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, H = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.6)), 420, 1300);
-        ctx._dmH = H; const out = renderDemo(s.dm, H);
+        ctx._dmH = H; const C = window.AwsajCount; { const D = s.dm; D.big = !!(C && s.cm && C.moving(ctx)) || !!ctx.tr && !!D.T && !D.pairs && !D.plus && !D.more && !D.ring && !D.note && !D.T.some(t => t.t || t.cs.some(c => c.s)); } const out = renderDemo(s.dm, H); if (C && s.cm && C.moving(ctx)) out.svg = out.svg.replace('</svg>', tryHits(ctx, H, C) + '</svg>');
         if (ctx._dmSvg !== out.svg || !ctx.svg()) {
           v.box.innerHTML = out.svg; ctx._dmSvg = out.svg;
         }
