@@ -558,6 +558,12 @@
     ["No. They are brown, gray and yellow.", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 161, "brown, gray, yellow", "k", 25]]}],
     ["Say each name in the 2 hoops. What are they?", {"k": "own", "marks": [["path", "M8,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["path", "M232,76 a98,68 0 1,0 196,0 a98,68 0 1,0 -196,0", "y"], ["t", 106, 122, "?", "b", 22], ["t", 330, 122, "?", "b", 22]]}],
     ["So what is the same in each hoop? Circle it.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

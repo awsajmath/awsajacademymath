@@ -226,7 +226,7 @@
   "goal": "We find: the rectangle.",
   "steps": [
    "The first shape has 3 sides. It is a triangle.",
-   "The last shape has 4 equal sides. It is a square.",
+   "The last shape is round. It has 0 straight sides.",
    "So the second shape has 2 long and 2 short sides. Circle it."
   ],
   "why": "A rectangle like this has 2 long sides and 2 short sides.",
@@ -240,8 +240,13 @@
    "fp": "2vxyra",
    "see": [
     ["Trace the first shape. Count its sides.", {"k": "own", "marks": [["path", "M48.0 12.0L84.0 76.8L12.0 76.8Z", "r"], ["t", 15, 42, "1", "b", 30], ["t", 81, 42, "2", "b", 30], ["t", 48, 95, "3", "b", 30]], "crop": [0, -4, 320, 112]}],
-    ["Trace the other 2 shapes. Count their sides.", {"k": "own", "marks": [["path", "M124.0 12.0L196.0 12.0L196.0 48.0L124.0 48.0Z", "b"], ["path", "M236.0 12.0L308.0 12.0L308.0 84.0L236.0 84.0Z", "g"]], "crop": [0, -4, 320, 112]}],
+    ["Trace the other 2 shapes. Count their straight sides.", {"k": "own", "marks": [["path", "M124.0 12.0L196.0 12.0L196.0 48.0L124.0 48.0Z", "b"], ["path", "M272 12A36 36 0 1 1 271.9 12Z", "g"]], "crop": [0, -4, 320, 112]}],
     ["So circle the shape with 2 long and 2 short sides.", {"k": "own", "crop": [0, -4, 320, 112]}]
+   ],
+   "w": [
+    0,
+    1,
+    2
    ]
   }
  },

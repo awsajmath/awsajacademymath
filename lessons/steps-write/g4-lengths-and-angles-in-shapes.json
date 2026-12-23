@@ -372,10 +372,16 @@
    ],
    "see": [
     ["Look at the L shape. Read the 4 lengths. Point to a and b.", {"k": "own", "marks": []}],
-    ["Go across. The top and side a together are as long as the bottom, 10 cm.", {"k": "own", "marks": [["path", "M141.8,332.2 L501.8,332.2", "r"], ["path", "M141.8,62.2 L321.8,62.2", "b"], ["path", "M321.8,212.2 L501.8,212.2", "o"]]}],
-    ["Draw the bottom, 10 cm. Draw 6 cm and a under it.", [{"k": "own", "marks": [["path", "M141.8,332.2 L501.8,332.2", "r"], ["path", "M141.8,62.2 L321.8,62.2", "b"], ["path", "M321.8,212.2 L501.8,212.2", "o"]], "h": 170}, {"k": "bar", "rows": [{"lab": "bottom", "parts": [[10, "10 cm", "r"]]}, {"lab": "top + a", "parts": [[6, "6 cm", "b"], [4, "a", "o", "d"]]}]}]],
-    ["Now go up. The 3 cm side and side b together are as long as the left, 7 cm.", [{"k": "own", "marks": [["path", "M141.8,332.2 L141.8,62.2", "r"], ["path", "M321.8,62.2 L321.8,212.2", "b"], ["path", "M501.8,212.2 L501.8,332.2", "o"]], "h": 170}, {"k": "bar", "rows": [{"lab": "left", "parts": [[7, "7 cm", "r"]]}, {"lab": "right + b", "parts": [[3, "3 cm", "b"], [4, "b", "o", "d"]]}]}]],
-    ["So subtract 2 times. Write a and b.", [{"k": "own", "marks": [["path", "M321.8,212.2 L501.8,212.2", "o"], ["path", "M501.8,212.2 L501.8,332.2", "o"]]}, {"k": "eq", "rows": ["a = 10 − 6 = ? cm", "b = 7 − 3 = ? cm"]}]]
+    ["Go across. The top and side a together are as long as the bottom, 10 cm.", {"k": "own", "marks": [["path", "M141.8,328.2 L521.8,328.2", "r"], ["path", "M141.8,62.2 L369.8,62.2", "b"], ["path", "M369.8,176.2 L521.8,176.2", "o"]]}],
+    ["Draw the bottom, 10 cm. Draw 6 cm and a under it.", [{"k": "own", "marks": [["path", "M141.8,328.2 L521.8,328.2", "r"], ["path", "M141.8,62.2 L369.8,62.2", "b"], ["path", "M369.8,176.2 L521.8,176.2", "o"]], "h": 170}, {"k": "bar", "rows": [{"lab": "bottom", "parts": [[10, "10 cm", "r"]]}, {"lab": "top + a", "parts": [[6, "6 cm", "b"], [4, "a", "o", "d"]]}]}]],
+    ["Now go up. The 3 cm side and side b together are as long as the left, 7 cm.", [{"k": "own", "marks": [["path", "M141.8,328.2 L141.8,62.2", "r"], ["path", "M369.8,62.2 L369.8,176.2", "b"], ["path", "M521.8,176.2 L521.8,328.2", "o"]], "h": 170}, {"k": "bar", "rows": [{"lab": "left", "parts": [[7, "7 cm", "r"]]}, {"lab": "right + b", "parts": [[3, "3 cm", "b"], [4, "b", "o", "d"]]}]}]],
+    ["So subtract 2 times. Write a and b.", [{"k": "own", "marks": [["path", "M369.8,176.2 L521.8,176.2", "o"], ["path", "M521.8,176.2 L521.8,328.2", "o"]]}, {"k": "eq", "rows": ["a = 10 − 6 = ? cm", "b = 7 − 3 = ? cm"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

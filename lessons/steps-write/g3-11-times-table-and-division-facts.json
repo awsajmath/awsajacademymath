@@ -196,8 +196,8 @@
  "wedo-3": {
   "goal": "We decide: is it true that the 11s always have 2 digits the same?",
   "steps": [
-   "99, 110 and 121 each have 2 digits the same.",
-   "Try the next one: 12 × 11 = 132.",
+   "99 and 110 each have 2 digits the same.",
+   "12 × 11 = 132, so 132 is in the 11s.",
    "Look at the digits of 132: 1, 3 and 2.",
    "\"Always\" means every number. Check if 132 fits.",
    "So 132 does not fit. Fatima is wrong. Circle False."
@@ -226,6 +226,13 @@
     ["12 × 11 = 132. Yes, 132 is in the 11s.", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "line", "lo": 0, "hi": 132, "step": 11, "lab": [0, 55, 110, 132], "jumps": [[0, 11, ""], [11, 22, ""], [22, 33, ""], [33, 44, ""], [44, 55, ""], [55, 66, ""], [66, 77, ""], [77, 88, ""], [88, 99, ""], [99, 110, ""], [110, 121, ""], [121, 132, ""]]}]],
     ["Look at the digits of 132. Are 2 digits the same?", [{"k": "own", "h": 120, "marks": [["ring", 229, 9, 100, 56]]}, {"k": "cards", "items": ["1", "3", "2"]}]],
     ["So does every number fit the word \"always\"? Circle True or False.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    6
    ]
   }
  },

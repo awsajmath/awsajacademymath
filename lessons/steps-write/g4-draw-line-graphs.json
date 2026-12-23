@@ -373,9 +373,14 @@
   "pic": {
    "fp": "13kyh5o",
    "see": [
-    ["Look at the table. The top row shows the times. The next row shows the cookies (biscuits).", {"k": "own", "marks": []}],
+    ["Look at the table. The top row shows the times. The next row shows the cookies.", {"k": "own", "marks": []}],
     ["Find 10 am in the top row.", {"k": "own", "marks": [["path", "M234,4 L330,4 L330,50 L234,50 Z", "y"]]}],
     ["So go down from 10 am. Write the number of cookies under it.", {"k": "own", "marks": [["path", "M234,4 L330,4 L330,96 L234,96 Z", "y"]]}]
+   ],
+   "w": [
+    1,
+    2,
+    2
    ]
   }
  },
@@ -448,7 +453,7 @@
  "wedo-2": {
   "goal": "We decide: is Dalal right to plot 51 on the 50 line?",
   "steps": [
-   "The red dot shows 51. It is near the 50 line.",
+   "Dalal's red dot is on the 50 line.",
    "From 50 to 60 there are 10 small steps.",
    "51 is 1 small step after 50.",
    "So the answer is No. 51 goes a little above the 50 line."
@@ -467,13 +472,13 @@
     ["Put your finger on 50. Go to 51. How many small steps do you go?", {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "jumps": [[50, 51, "? steps"]]}]
    ],
    "see": [
-    ["Look at the graph. The red dot shows 51. Find the 50 line.", {"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"], ["ring", 60, 52, 42, 30]]}],
+    ["Look at the graph. The red dot is where Dalal plots 51. Find the 50 line.", {"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"], ["ring", 60, 52, 42, 30]]}],
     ["Zoom in on the dot. The blue line is the 50 line. Is the middle of the dot on it?", {"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "crop": [158, 30, 82, 50]}],
     ["From 50 to 60 there are 10 small steps. Where is 51?", [{"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "h": 170}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": "ends", "jumps": [[50, 51, "+ 1"]]}]],
     ["So does 51 go on the 50 line? Circle Yes or No. Say why.", [{"k": "own", "marks": [["line", 107.5, 67.1, 190, 67.1, "b"], ["line", 207, 67.1, 380.8, 67.1, "b"]], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
    ],
    "w": [
-    0,
+    1,
     2,
     2,
     3

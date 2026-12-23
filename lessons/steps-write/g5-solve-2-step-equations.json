@@ -169,12 +169,11 @@
  "wedo-0": {
   "goal": "We find: 2y and y in 2y + 4 = 16.",
   "steps": [
-   "The scale is level: 2y + 4 on one side, 16 on the other.",
-   "Undo + 4 first: take 4 off both sides. It is still level.",
+   "2 boxes of y and 4 more make 16: 2y + 4 = 16.",
    "Draw a bar. 16 is the whole. The parts are 2 equal parts of y, and 4.",
-   "Work out 16 − 4.",
+   "Undo + 4 first. 16 − 4 = 12, so 2y = 12.",
    "Then undo × 2: share 2y into 2 equal parts. y is 1 part.",
-   "So 2y = 12 and y = 6."
+   "So 12 ÷ 2 = 6. y = 6."
   ],
   "why": "Undo the + or − first. Then undo the ×.",
   "say": [
@@ -198,6 +197,13 @@
     ["Take away the 4 counters. What is left for the 2 boxes? 16 − 4 = ?", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48]]}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y", "x"]], "under": [[0, 1, "2y = ?"]]}]}]],
     ["The 2 boxes hold the same number. Share 2y into 2 equal parts.", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48], ["ring", 0, 3, 112, 113]]}, {"k": "bar", "rows": [{"top": "16", "parts": [[6, "y", "b"], [6, "y", "b"], [4, "4", "y", "x"]], "under": [[0, 0, "y = ?"]]}]}]],
     ["So write 2y first. Then divide by 2 and write y.", [{"k": "own", "h": 130, "marks": [["x", 258, 48, 48, 48], ["x", 322, 48, 48, 48], ["x", 386, 48, 48, 48], ["x", 450, 48, 48, 48]]}, {"k": "eq", "rows": ["2y = ?", "y = ?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -258,12 +264,11 @@
  "youdo-2": {
   "goal": "We find: 3n and n in 3n + 2 = 17.",
   "steps": [
-   "The scale is level: 3n + 2 on one side, 17 on the other.",
-   "Undo + 2 first: take 2 off both sides. It is still level.",
+   "3 boxes of n and 2 more make 17: 3n + 2 = 17.",
    "Draw a bar. 17 is the whole. The parts are 3 equal parts of n, and 2.",
-   "Work out 17 − 2.",
+   "Undo + 2 first. 17 − 2 = 15, so 3n = 15.",
    "Then undo × 3: share 3n into 3 equal parts. n is 1 part.",
-   "So 3n = 15 and n = 5."
+   "So 15 ÷ 3 = 5. n = 5."
   ],
   "why": "Undo the + or − first. Then undo the ×.",
   "say": [
@@ -287,6 +292,13 @@
     ["Take away the 2 counters. What is left for the 3 boxes? 17 − 2 = ?", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48]]}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y", "x"]], "under": [[0, 2, "3n = ?"]]}]}]],
     ["The 3 boxes hold the same number. Share 3n into 3 equal parts.", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48], ["ring", 0, 3, 112, 113]]}, {"k": "bar", "rows": [{"top": "17", "parts": [[5, "n", "b"], [5, "n", "b"], [5, "n", "b"], [2, "2", "y", "x"]], "under": [[0, 0, "n = ?"]]}]}]],
     ["So write 3n first. Then divide by 3 and write n.", [{"k": "own", "h": 130, "marks": [["x", 378, 48, 48, 48], ["x", 442, 48, 48, 48]]}, {"k": "eq", "rows": ["3n = ?", "n = ?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },

@@ -411,6 +411,14 @@
     ["Now write 514 again. Where do the 5, the 1 and the 4 go?", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", ""]}]],
     ["5 hundreds, 1 ten, 4 ones. Each digit goes in its own column.", [{"k": "own", "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", "514"]}]],
     ["So compare the 2 charts. Circle Yes or No. Then subtract, ones first.", [{"k": "own", "marks": [["t", 283, 45, "Yes", "k", 30], ["t", 283, 95, "No", "k", 30]], "h": 170, "crop": [0, 0, 330, 134]}, {"k": "pv", "cols": "Th H T O", "rows": ["2,815", "514", "????"]}]]
+   ],
+   "w": [
+    4,
+    5,
+    5,
+    5,
+    5,
+    5
    ]
   }
  },
