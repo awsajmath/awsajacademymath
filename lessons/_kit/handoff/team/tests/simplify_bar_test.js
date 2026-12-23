@@ -4,7 +4,7 @@
 // cut off at 1366 px; the keyboard shortcuts still work.
 // The A+ player now opens in the one-top-bar layout ("ly44", design review 44a, Tim 19 Dec; lessons/player/coach.js). There
 // the same buttons live in named places, each with its word: the bottom bar (Back, the count, Next, Clear, Show answer, and
-// the pins), the pen rail (Pointer, Pen, Magic, Board, zoom, Undo, Redo, Full screen; Eraser in the Pen's flyout), the top
+// the pins), the pen rail (Pointer, Pen, Highlight, Magic, Board, zoom, Undo, Redo, Full screen; Eraser in the Pen's flyout), the top
 // bar (Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; Magic answer in
 // More). Each check below says what it protects and checks it on that layout (W3 Fixes, 20 Dec); classic keeps the 7.
 //   node lessons/_kit/handoff/team/tests/simplify_bar_test.js PORT [slug ...]
@@ -39,7 +39,7 @@ async function lyLayout(p, tag) {
   ['Back', 'Next', 'Clear', 'Show answer'].forEach((w, i) => ok(L.bot[i] && L.bot[i].w === w, `${tag}: bottom bar button ${i + 1} reads ${w} (${L.bot[i] && L.bot[i].w})`));
   ok(/Slide \d+ of \d+/.test(L.count), `${tag}: the count between Back and Next (${L.count.replace(/\s+/g, ' ')})`);
   // the rail: the pens (Pen, Magic color), Board, zoom, Undo, Redo and Full screen, each with its word under it
-  ok(L.rail.map(x => x.w).join() === 'Pointer,Pen,Magic,Board,In,Out,Focus,Undo,Redo,Full screen', `${tag}: the rail reads Pointer, Pen, Magic, Board, In, Out, Focus, Undo, Redo, Full screen (${L.rail.map(x => x.w)})`);
+  ok(L.rail.map(x => x.w).join() === 'Pointer,Pen,Highlight,Magic,Board,In,Out,Focus,Undo,Redo,Full screen', `${tag}: the rail reads Pointer, Pen, Highlight, Magic, Board, In, Out, Focus, Undo, Redo, Full screen (${L.rail.map(x => x.w)})`);
   // the top bar: Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
   ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, How this works, More (${L.top.map(x => x.id)})`);
   ok(L.top.every(x => x.w.length > 1) && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
@@ -101,16 +101,18 @@ async function lesson(b, slug, layout) {
     ok(await tool() === 'point', `${tag}: ${k} tapped again -> pointer`);
   }
   else {
-    // ly44: the rail's Pen turns the pen on and lights up; tapped again it opens its flyout (colours, size, Eraser, Clear);
+    // ly44: the rail's Pen turns the pen on and lights up; its tab opens its flyout (colours, size, Eraser, Clear);
     // the rail's Pointer goes back to the pointer. The Eraser is in the Pen's flyout; the Pointer ends it too
     await p.click(S.pen); await p.waitForTimeout(200);
     ok(await tool() === 'pen' && await p.$eval(S.pen, e => e.classList.contains('on')), `${tag}: pen on (the rail's Pen)`);
-    await p.click(S.pen); await p.waitForTimeout(200);
-    ok(await p.evaluate(() => { const f = document.querySelector('#apPen .ap-fly'); return !!f && !f.hidden && !!f.querySelector('[data-pa=eraser]'); }), `${tag}: the Pen tapped again opens its flyout, with the Eraser`);
+    await p.click('#apPen .ap-opt'); await p.waitForTimeout(200);
+    ok(await p.evaluate(() => { const f = document.querySelector('#apPen .ap-fly'); return !!f && !f.hidden && !!f.querySelector('[data-pa=eraser]'); }), `${tag}: the Pen's tab opens its flyout, with the Eraser`);
     await p.click('#apPen .ap-fly [data-pa=eraser]'); await p.waitForTimeout(200);
     ok(await tool() === 'eraser' && await p.$eval(S.pen, e => e.classList.contains('on')), `${tag}: eraser on (from the Pen's flyout; the Pen stays lit)`);
     await p.click(S.point); await p.waitForTimeout(200);
     ok(await tool() === 'point' && await p.$eval(S.point, e => e.classList.contains('on')), `${tag}: the rail's Pointer -> pointer`);
+    await p.click(S.pen); await p.waitForTimeout(150); await p.click(S.pen); await p.waitForTimeout(200);
+    ok(await tool() === 'point', `${tag}: the Pen tapped again turns it off (Tim, 23 Dec)`);
   }
   // the keys still work and the bar (ly44: the rail) follows them
   await p.keyboard.press('p'); await p.waitForTimeout(250);
@@ -220,20 +222,20 @@ async function lesson(b, slug, layout) {
   await p.keyboard.press('Escape');
   await p.reload(); await p.waitForFunction(() => window.AwsajBar && window.AwsajBar.ready && document.querySelector('#sbar .sb-b'));
   await p.waitForTimeout(600);
-  const pinned = await p.evaluate(() => ({ ids: [...document.querySelectorAll('#sbar .sb-b.pinned')].map(x => x.dataset.sb), sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth,
+  const pinned = await p.evaluate(() => ({ ids: [...document.querySelectorAll('#sbar .sb-b.pinned, #apPen > [data-sb]')].map(x => x.dataset.sb), sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth,
     r: Math.max(...[...document.querySelectorAll('#sbar .sb-b')].map(x => x.getBoundingClientRect().right)) }));
-  ok(pinned.ids.join() === 'hl,undo,xp', `${tag}: 3 pins kept after reload (${pinned.ids})`);
+  ok(pinned.ids.join() === (ly ? 'xp' : 'hl,undo,xp'), `${tag}: 3 pins kept after reload (${pinned.ids})`);
   if (!ly) ok(pinned.sw <= pinned.cw && pinned.r <= 1366, `${tag}: with 3 pins nothing is cut off at 1366 px`);
   else ok(await p.evaluate(() => { const bs = [...document.querySelectorAll('#lyBot .sb-b, #lyBot #sbCount, #lyBot #lyUnit, #lyBot #coachBarF')].filter(x => x.offsetWidth).map(x => x.getBoundingClientRect());
     return bs.every(b => b.left >= 0 && b.right <= innerWidth + 0.5) && bs.every((a, i) => bs.every((c, j) => i === j || !(a.left < c.right - 1 && c.left < a.right - 1))); }),
     `${tag}: with 3 pins nothing is cut off or overlapping in the bottom bar at 1366 px`);
   await p.evaluate(() => window.__hit = new Set()); await p.evaluate(() => document.addEventListener('click', e => window.__hit.add(e.target), true));
-  await p.click('#sbar [data-sb=hl]'); await p.waitForTimeout(200);
+  await p.click(ly ? '#apPen [data-rk=hl]' : '#sbar [data-sb=hl]'); await p.waitForTimeout(200);
   ok(await tool() === 'hl', `${tag}: pinned Highlight works`);
   await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
   // Reset puts back the buttons the bar had at the start (classic: the 10 since Clear joined the bar, S12; ly44: Back, Next, Clear, Show answer)
   const nNow = await p.$$eval('#sbar .sb-in > .sb-b', x => x.length);
-  ok(await p.$$eval('#sbar .sb-b.pinned', x => x.length) === 0 && nNow === geo.n0 && nNow === (ly ? 4 : 10), `${tag}: Reset -> the ${geo.n0} again (${nNow})`);
+  ok(await p.$$eval('#sbar .sb-b.pinned, #apPen > [data-sb]', x => x.length) === 0 && nNow === geo.n0 && nNow === (ly ? 4 : 10), `${tag}: Reset -> the ${geo.n0} again (${nNow})`);
   ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
   await ctx.close();
 }

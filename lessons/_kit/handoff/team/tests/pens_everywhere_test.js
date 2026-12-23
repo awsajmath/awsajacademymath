@@ -127,6 +127,7 @@ const parts = {
     ok(await R(r => r.querySelectorAll('.box.on').length === 4) && s.ink === 1 && Object.keys(s.marks).length === 1, 'fluency: Show all works with the pen on, and the ink and the color stay');
     await rail('eraser'); await drag(p, 360, 690, 0, 50); ok((await st()).ink === 0, 'fluency: the eraser rubs the line out');
     await rail('undo'); ok((await st()).ink === 1, 'fluency: Undo brings it back'); await rail('clear'); s = await st(); ok(!s.ink && !Object.keys(s.marks).length, 'fluency: Clear clears the ink and the colors');
+    for (const t of ['pen', 'magic']) { await rail(t); const on = (await st()).tool; await rail(t); ok(on === t && (await st()).tool === 'point', `fluency: a second tap turns ${t} off`); }
     await R(r => r.querySelector('[data-act=fnext]').click()); await wait(300); await R(r => r.querySelector('[data-act=stop]').click()); await wait(300);
     ok(await R(r => r.querySelector('.nfp').hidden), 'fluency: the rail goes when the round stops');
     ok(!p.errs.length, 'fluency: no page errors ' + p.errs.join(' | ').slice(0, 200));
