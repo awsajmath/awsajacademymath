@@ -653,11 +653,11 @@
         const sz = Math.min(Rb.w * 0.95, Rb.h * 1.3, hy * 1.9), cx = Rb.x + lw / 2, cy = gy - hy * 0.5;
         g += `<g data-id="tv">${topArt(main, cx, cy, sz)}`;
         (V.with || []).forEach((it, j, arr) => { g += topArt(it.k, cx + (j - (arr.length - 1) / 2) * sz * 0.4, cy, sz * 0.26); });
-        g += '</g>' + `<g data-id="barrow">${drawBlockArrow(L.x + lw + 8, gy - hy * 0.5 - 10, Rb.x - L.x - lw - 16)}</g>` + TX(Rb.x + lw / 2, capY, 'like a bird looking down', { sz: 22, c: C.bl, id: 'cap2' });
+        g += '</g>' + `<g data-id="barrow">${drawBlockArrow(L.x + lw + 8, gy - hy * 0.5 - 10, Rb.x - L.x - lw - 16)}</g>` + TX(Rb.x + lw / 2, capY, 'like a bird looking down', { sz: Math.min(22, 22 * lw / tw('like a bird looking down', 22)), c: C.bl, id: 'cap2' });
       }
       return g;
     }
-    if (V.mode === 'match' && bx.h < 300) {
+    if (V.mode === 'match' && bx.h < 400) {
       // a short box: each pair in a row, the side picture, an arrow, the shape from above
       const n = V.pairs.length, cw = (bx.w - 20) / n, mid = bx.y + bx.h / 2 - 8;
       g += TX(bx.x + 14, bx.y + 18, 'side', { sz: 18, a: 'start', c: C.mut }) + TX(bx.x + bx.w - 14, bx.y + 18, 'from above', { sz: 18, a: 'end', c: C.mut });
@@ -683,7 +683,8 @@
     }
     // mode both: the map (from above) and the model (from the side)
     const half = (bx.w - 24) / 2, Lb = { x: bx.x + 8, y: bx.y + TT(bx), w: half, h: bx.h - TT(bx) - 10 }, Rb = { x: bx.x + 16 + half, y: bx.y + TT(bx), w: half, h: bx.h - TT(bx) - 10 };
-    g += TX(Lb.x + half / 2, bx.y + TT(bx) / 2, 'The map (from above)', { sz: TF(bx), c: '#3B322A' }) + TX(Rb.x + half / 2, bx.y + TT(bx) / 2, 'The model (from the side)', { sz: TF(bx), c: '#3B322A' });
+    const tz = Math.min(TF(bx), TF(bx) * (half - 10) / tw('The model (from the side)', TF(bx)));
+    g += TX(Lb.x + half / 2, bx.y + TT(bx) / 2, 'The map (from above)', { sz: tz, c: '#3B322A' }) + TX(Rb.x + half / 2, bx.y + TT(bx) / 2, 'The model (from the side)', { sz: tz, c: '#3B322A' });
     const sq = squeeze(V.sd);
     g += mapG(sq, Lb, { rings: V.ringM ? { [V.x.i]: V.ringM } : {} }).g;
     g += sideBoard(sq, Rb, { rings: V.ringS ? { [V.x.i]: V.ringS } : {}, grass: true });
@@ -694,7 +695,8 @@
   function cmpScene(V, bx) {
     const half = (bx.w - 30) / 2, cap = V.cap && bx.h >= 260 ? 40 : 0, L = { x: bx.x + 10, y: bx.y + TT(bx), w: half, h: bx.h - TT(bx) - 10 - cap }, Rb = { x: bx.x + 20 + half, y: bx.y + TT(bx), w: half, h: bx.h - TT(bx) - 10 - cap };
     let g = TX(L.x + half / 2, bx.y + TT(bx) / 2, V.both ? 'The map' : 'The plan', { sz: TF(bx), c: '#3B322A' }) + TX(Rb.x + half / 2, bx.y + TT(bx) / 2, 'The model', { sz: TF(bx), c: '#3B322A' });
-    const sdA = V.sd, sdB = V.sdB || V.sd;
+    // empty columns and rows go from both boards alike, so the things are bigger and still match
+    const n0 = V.sd.items.length, sq = squeeze(Object.assign({}, V.sd, { items: V.sd.items.concat((V.sdB || V.sd).items) })), sdA = Object.assign({}, sq, { items: sq.items.slice(0, n0) }), sdB = Object.assign({}, sq, { items: sq.items.slice(n0) });
     // both boards from above (the approved mockup E): where each thing is shows best on a plan
     g += `<g data-id="pa">${mapG(sdA, L, { rings: V.ringA || {} }).g}</g><g data-id="pb">${mapG(sdB, Rb, { rings: V.ringB || {} }).g}</g>`;
     if (cap) g += TX(bx.x + bx.w / 2, bx.y + bx.h - 20, V.cap, { sz: 21, c: C.bl, id: 'cap' });
@@ -923,7 +925,7 @@
     try { ctx._tv = p; } catch (e) { /* */ }
     if (!p || p.steps.length < 2 || p.steps.length > 6 || p.steps.some(x => /NaN|undefined/.test(x.say))) { try { ctx._tv = null; } catch (e) { /* */ } return null; }
     return {
-      kind: p.kind, look: p.look, steps: frameSteps(p.steps),
+      kind: p.kind, look: p.look, steps: frameSteps(p.steps), guide: p.kind !== 'pos' && p.tryAns == null,      // no hands-on task of its own: the steps make the Try it
       eq: done => {
         const s = ctx.s || S0, on = done || (ctx.mode === 'try' && (!!s.all || !!(s.tr && s.tr.done)));
         const h = p.eq(on), len = h.replace(/<[^>]+>/g, '').length, k = len > 24 ? Math.max(0.6, 24 / len) : 1, kn = len > 16 ? Math.max(0.55, 16 / len) : 1;
@@ -1156,7 +1158,45 @@
     coach: [HELPBTN],
     readProb, planOf, routeOrder, statements, relParts,
   };
+  /* Try it for the plans with no drag or tap task of their own (the way on a map, side and top views, copying): the steps by hand */
+  function handOf(p, X) {
+    if (X.ctx.s && X.ctx.s.job) return window.AwsajJobs.hand(p, X); const R = X.ctx._tv ? X.ctx._tv.R : null; if (!R) return; const S = p.steps, D = X.D, n = S.length;
+    const at = (c, q, ok, l) => { const e = X.els(c.v.box, q)[0], r = e && X.boxOf(e); return r && X.grow(r, 2, { ok, l }); };
+    const pick = (i, ask, it, sd, side, hint) => { S[i].try = X.move({ t: 'pick', one: 1, ask, hint, places: c => sd.items.map(z => at(c, side.replace('#', z.i), z.i === it.i, nm(z.k))).filter(Boolean) }); };
+    const quietD = o => { p._bare = Object.assign({}, D[0], o); };
+    const MT = '[data-id="mt#"]', two = (a, b) => (a < b ? [a, b] : [b, a]);
+    if (R.kind === 'route') {
+      const sd = D[0].sd, RO = R.RO, st = (R.list || []).filter(x => x !== RO.end).slice(0, 3); quietD({ o: Object.assign({}, D[0].o, { rings: {}, walk: null }), cap: '' });
+      pick(0, `We start at ${the(RO.start)}. Tap ${the(RO.start)}.`, RO.start, sd, MT); st.forEach((x, j) => pick(j + 1, `${j ? 'Then we go' : 'First we go'} to ${the(x)}. Tap ${the(x)}.`, x, sd, MT, 'Look for its picture on the map.'));
+      return pick(n - 1, `We stop at ${the(RO.end)}. Tap the end of the way.`, RO.end, sd, MT, 'Follow the path to the end.');
+    }
+    if (R.kind === 'views' && R.mode === 'one') { S[1].try = { ask: 'A bird looks down from above. Can it see the legs? [[Yes|No:No]]', hint: 'Look at the picture from above. Can you find the legs?' }; return; }
+    if (R.kind === 'views' && R.mode === 'match') {
+      const sh = [...new Set(R.pairs.map(q => q.sh))]; if (sh.length < 2) sh.push(sh[0] === 'circle' ? 'square' : 'circle');
+      R.pairs.forEach((q, i) => { S[i + 1].try = { ask: `Look from above. What shape is ${the(q.it.k)}? [[${two(...sh.slice(0, 2)).join('|')}:${q.sh}]]`, hint: 'Look at the shape under it.' }; }); return;
+    }
+    if (R.kind === 'views') { const sd = D[0].sd; quietD({ ringM: null }); pick(0, `Find ${the(R.x.k)} on the map. Tap it.`, R.x, sd, MT); return pick(1, `Now find ${the(R.x.k)} on the model. Tap it.`, R.x, sd, '[data-id="st#"]', 'Look for the same thing, seen from the side.'); }
+    if (R.mode === 'tower') {
+      const L = D[0].items; quietD({ n: 0 });
+      L.forEach((z, j) => { S[j].try = X.move({ t: 'pick', one: 1, ask: j ? `Which cube goes ${j === n - 1 ? 'on top' : 'next'}? Tap it on the tower.` : 'Which cube goes at the bottom? Tap it on the tower.', hint: 'Go from the bottom to the top.', places: c => L.map((q, i) => at(c, `[data-id="a${i}"]`, i === j, nm(q.k))).filter(Boolean) }); }); return;
+    }
+    if (R.mode === 'put') {
+      const sd = D[0].sd, id = `[data-id="st${R.x.i}"]`; quietD({ ringM: null }); pick(0, `Find ${the(R.x.k)} on the map. Tap it.`, R.x, sd, MT);
+      S[1].try = X.move({ t: 'pick', one: 1, ask: `Where ${be(R.x.k) === 'are' ? 'do' : 'does'} ${the(R.x.k)} go on the model? Tap the place.`, hint: 'Look at the map again. What is it next to?', places: c => {
+        const z = X.pic(c, 2, b => ({ r: X.boxOf(X.els(b, id)[0]), o: X.els(b, '[data-id^="st"]').filter(e => !e.matches(id)).map(X.boxOf).filter(Boolean) })); if (!z || !z.r) return null;
+        // the other places: over or under the thing's place, and at the height of its place beside the others
+        const f = c.v.box.querySelector('svg').getScreenCTM(), g = 54 / (f && f.a || 1), q0 = { x: z.r.x + z.r.w / 2, y: z.r.y + z.r.h / 2 }, C2 = q => [q.x + q.w / 2, q.y + q.h / 2], all = z.o.map(q => [...C2(q), g * 0.6]).concat([[q0.x, q0.y, g]]), free = [];
+        z.o.map(C2).flatMap(([x, y]) => [[x, q0.y], [q0.x, y]]).forEach(([x, y]) => { if (free.length < 2 && all.every(([u, v, k]) => Math.abs(u - x) > k || Math.abs(v - y) > k)) { free.push({ x: x - z.r.w / 2, y: y - z.r.h / 2, w: z.r.w, h: z.r.h }); all.push([x, y, g]); } });
+        return [Object.assign({}, z.r, { ok: true, l: 'A place' })].concat(free.slice(0, 2).map(q => Object.assign(q, { ok: false, l: 'A place' }))).sort((q, r) => q.x - r.x);
+      } });
+      return;
+    }
+    const PB = '[data-id="pb"] [data-id="mt#"]';
+    if (R.mode === 'same') { S[1].try = { ask: 'Look at the plan. Find each thing on the model. Is every thing in the same place? [[Yes|No:Yes]]' }; S[2].try = { ask: 'So, are they the same? [[Yes|No:Yes]]' }; return; }
+    if (R.mode === 'diff') { const it = D[1].sd.items.find(z => z.i === R.mv.i); S[1].try = null; pick(1, 'One thing on the model is in a different place. Tap it on the model.', it, D[0].sdB, PB, 'Check each thing with the plan, one by one.'); S[2].try = { ask: 'So, are they the same? [[Yes|No:No]]' }; }
+  }
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf, c => !!(c.s && c.s.job) || !!(c._tv && c._tv.kind !== 'pos' && c._tv.tryAns == null));      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { topview: ['👁️ Side and top view', c => TK.open('topview', c)] });
 })();
