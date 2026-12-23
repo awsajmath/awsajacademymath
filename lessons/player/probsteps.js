@@ -3485,6 +3485,7 @@
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
     if (it.data) return it.data;
+    try { it.el.awsajQ = it.q; } catch (e) { }   // the type gaps-g4-g5 finds the problem's own pictures by it
     const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
     // the steps, their source and the picture come from the problem as main reads it (text, ans); what the Steps show then
     // reads it again with its fractions and decimals as on the slide (shownText, shownAns; Tim, 10 Dec)
@@ -3544,11 +3545,15 @@
     if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
     // place value: the chart holds the number the steps work on; an exchange keeps the See it counters (never the card's empty circles)
     // only on a place value problem (cpa_types.js names its type): a column addition also says "Write 46 over 27" and "Exchange 10 ones"
-    try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); } catch (e) { }
+    // a problem with its own checked pictures (type gaps-g4-g5, words + pictures in steps-write) shows its own written steps, word for
+    // word: no general model and no steps scripted from one (a cube's faces became "Find 3 on the number line")
+    let gp = false;
+    try { if (src.from === 'write' && src.write && src.write.pic && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
+    try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); gp = !!cp && cp.type === 'gaps-g4-g5' && src.steps.length === src.write.steps.length; } catch (e) { }
     let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
     // a number pattern, "10 o'clock" a clock, "count" numbered the shaded squares, "look across from the top" ringed the title)
-    const own = src.from === 'write' && !src.example ? ownPicOf(it, src) : null;
+    const own = gp ? { all: true, html: cardPicHTML(it) || '' } : src.from === 'write' && !src.example ? ownPicOf(it, src) : null;
     if (own && own.all && !pvw) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
     // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
     if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
@@ -3638,10 +3643,10 @@
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
-      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
+      const pb0 = gp ? null : pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD && !pvw) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
-    try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
+    try { const fm = gp ? null : factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
@@ -4021,7 +4026,7 @@
       sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
     build(st);
     // Make it, See it, Write it (L6, cpa.js): the Make it and See it steps run before these steps; opts.stage opens there
-    const CPA = window.AwsajCPA; st.pre = CPA && CPA.pre && !data.src.example ? CPA.pre(it.el) : null; st.pi = -1;   // a worked example of another problem: Write it only
+    const CPA = window.AwsajCPA; try { it.el.awsajQ = it.q; } catch (e) { } st.pre = CPA && CPA.pre && !data.src.example ? CPA.pre(it.el) : null; st.pi = -1;   // a worked example of another problem: Write it only
     if (st.pre && opts.step == null && opts.stage !== 'write') { const f = opts.stage ? st.pre.lines.findIndex(x => x.stage === opts.stage) : 0; if (f >= 0 && st.pre.lines.length) st.pi = f; }
     if (st.pi >= 0) showPre(st); else show(st, opts.step != null ? opts.step : 0);
     document.body.classList.add('ps-open');

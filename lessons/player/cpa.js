@@ -264,7 +264,8 @@
     if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
-    if (a && qs.length === 1 && st.k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
+    const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
+    if (a && one && qs.length === 1 && st.k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it

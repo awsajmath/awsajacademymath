@@ -304,3 +304,14 @@ Warm-up answers: "= " now comes only before a number or an amount (`aval_eq` in 
 - g5-volume-of-a-cuboid: wedo-2, youdo-4, youdo-7
 - g5-volume-of-composite-solids: warm-2
 - g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words: pre-2, warm-1, youdo-6, youdo-7
+
+## 23 Dec: Write it, and two cards with the same words
+
+- Write it keeps the checked See it pictures. `ghNear` pairs each written step with the See it step whose words are nearest (never going
+  back; the last written step takes the last picture). To choose by hand, add `"w": [0, 1, 1, 3]` to `<q>.pic`: one See it picture number per
+  written step (counted from 0, only steps that have a picture).
+- probsteps.js shows the written steps word for word for this type (`gp`): no general model and no steps scripted from one. The Part 1 / Part 2
+  tabs are off (`.cpa-gaps`).
+- The card is found by its words (`fp`) AND its key: probsteps.js sets `el.awsajQ = q`. 360 cards share their words with another card of the
+  same lesson (only the picture's numbers differ), and showed that other card's steps before this.
+- The last picture's ? turns into the answer only when the answer is one number.

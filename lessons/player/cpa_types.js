@@ -26517,23 +26517,24 @@
   // Write it keeps these checked pictures too (Tim, 22 Dec: every step's words match its picture): each written step shows the
   // See it picture whose words are nearest to its own, never going back, and the last step the last one
   function ghNear(W, S) {   // W written steps, S See it steps -> the S number for each W
-    const bag = x => new Set((String(x).toLowerCase().replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:[.\/]\d+)?|[a-z]{3,}/g) || []).filter(w => !/^(the|and|for|now|look|write|with|its|are|has|have|this|that|then|one|two|can|you|first|next|same|from)$/.test(w))), wt = w => /\d/.test(w) ? 2 : 1;
+    const bag = x => new Set((String(x).replace(/^([A-Z][a-z]|A (?!has|is)|I )/, s => s.toLowerCase()).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:[.\/]\d+)?|\b[A-Z]\b|[A-Za-z]{3,}/g) || []).map(w => w.length > 1 ? w.toLowerCase() : w).filter(w => !/^(the|and|for|now|look|write|with|its|are|has|have|this|that|then|one|two|can|you|first|next|same|from)$/.test(w))), wt = w => /[\dA-Z]/.test(w) ? 2 : 1;
     const sb = S.map(bag), n = W.length, m = S.length, sc = W.map((w, i) => { const a = bag(w); return sb.map((b, j) => { let s = 0, u = 0; a.forEach(x => { u += wt(x); if (b.has(x)) s += wt(x); }); b.forEach(x => { if (!a.has(x)) u += wt(x); }); return (u ? s / u : 0) - 0.3 * Math.abs((n > 1 ? i / (n - 1) : 1) - (m > 1 ? j / (m - 1) : 1)); }); });
     const best = [], from = [];
     for (let i = 0; i < n; i++) { best[i] = []; from[i] = []; let top = -1e9, at = 0; for (let j = 0; j < m; j++) { if (i && best[i - 1][j] > top) { top = best[i - 1][j]; at = j; } best[i][j] = (i ? top : 0) + sc[i][j]; from[i][j] = at; } }
     const out = []; let j = m - 1; for (let i = n - 1; i >= 0; i--) { out[i] = j; j = from[i][j]; } return out;
   }
-  function ghWrite(see) { const L = see.filter(x => x.pic), z = L[L.length - 1]; if (z) { z.always = 'all'; z.write = (said, now, o) => { const at = ghNear(o.all, L.map(x => x.text)); return L[o.last ? L.length - 1 : at[Math.min(o.k, at.length - 1)] || 0].pic(); }; } return see; }
+  function ghWrite(see, w) { const L = see.filter(x => x.pic), z = L[L.length - 1]; if (z) { z.always = 'all'; z.write = (said, now, o) => { const at = w && w.length === o.all.length ? w : ghNear(o.all, L.map(x => x.text)); if (w && at === w) return L[at[o.k]].pic(); return L[o.last ? L.length - 1 : at[Math.min(o.k, at.length - 1)] || 0].pic(); }; } return see; }
   const ghFp = t => { let h = 5381; for (const c of String(t).toLowerCase().replace(/[^a-z0-9]/g, '')) h = (h * 33 + c.charCodeAt(0)) % 4294967291; return h.toString(36); };
   // the lesson's entries: the same file the Write it steps come from (probsteps.js), read once
   let ghData = window.AWSAJ_STEPS_WRITE || null;
   (function () { if (ghData || !/^(K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
-  window.AwsajGaps = { pic: ghPic, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; } };
+  window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; } };
   T.push({ id: 'gaps-g4-g5', match(t, ctx) {   // K to G3 too (22 Dec): any problem no type above claims, once its steps are in its steps-write file
     if (!ghData) return null; ghEl = ctx && ctx.el || null; const f = ghFp(t);
-    for (const q in ghData) { const p = ghData[q] && ghData[q].pic; if (p && p.fp === f) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see)) }; }
+    const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures
+    for (const q in ghData) { if (q0 && ghData[q0] && q !== q0) continue; const p = ghData[q] && ghData[q].pic; if (p && p.fp === f) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see), p.w) }; }
     return null;
   } });
 
