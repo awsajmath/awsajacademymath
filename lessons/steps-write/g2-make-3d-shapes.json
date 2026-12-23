@@ -189,6 +189,11 @@
     ["Look at the picture graph. Find the Dog row.", {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"]]}],
     ["Read the key. 1 circle is 1 child.", {"k": "own", "marks": [["path", "M46,125 H306 V169 H46 Z", "g"]]}],
     ["So point to each circle in the Dog row. Count: 1, 2, and go on. Write the number.", {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"], ["t", 152, 93, "1", "n", 20], ["t", 200, 93, "2", "n", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M46,125 H306 V169 H46 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"], ["t", 152, 93, "1", "n", 20], ["t", 200, 93, "2", "n", 20]]},
+    {"k": "own", "marks": [["path", "M6,66 H422 V120 H6 Z", "r"], ["t", 152, 93, "1", "b", 30], ["t", 200, 93, "2", "b", 30], ["t", 248, 93, "3", "b", 30], ["t", 296, 93, "4", "b", 30], ["t", 344, 93, "5", "b", 30]]}
    ]
   }
  },
@@ -449,7 +454,8 @@
     ["Write the numbers in a table. Ali has 10 straws and 6 balls.", [{"k": "own", "crop": [-14, -2, 166, 140], "h": 170}, {"k": "tab", "head": ["", "straws", "balls"], "rows": [["Ali has", "10", "6"], ["The pyramid needs", "?", "?"]], "first": true}]],
     ["So does Ali have enough straws and enough balls? Circle Yes or No.", [{"k": "own", "marks": [["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "o"]], "crop": [-14, -2, 166, 140], "h": 200}, {"k": "gk", "p": [["tbl", [["", "straws", "balls"], ["Ali has", "10", "6"], ["It needs", "?", "?"]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["8", "5"]
  },
  "youdo-2": {
   "goal": "We find: the kit for a cube.",
@@ -513,7 +519,8 @@
     ["Now there are 2 prisms. Each prism has the same number of edges.", [{"k": "own", "h": 170}, {"k": "own", "h": 170}]],
     ["So write the edges of 1 prism. Then add the same number again for 2 prisms.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"top": "? straws", "parts": [[1, "prism 1: ?", "b"], [1, "prism 2: ?", "o"]]}]}]]
    ]
-  }
+  },
+  "fill": ["24", "12", "12"]
  },
  "youdo-7": {
   "goal": "We decide: is it a new shape?",

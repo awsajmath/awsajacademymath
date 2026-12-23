@@ -273,7 +273,8 @@
     ["Look at the last bar. It has 4 equal parts. How many parts are blue?", {"k": "own", "marks": [["path", "M243 3 H359 V65 H243 Z", "y"]]}],
     ["So write the number of full bars. Then write the fraction for the last bar.", [{"k": "own"}, {"k": "eq", "rows": ["? ?/4"]}]]
    ]
-  }
+  },
+  "fill": ["2", "1"]
  },
  "ido-2": {
   "goal": "We find: the order from smallest to greatest.",
@@ -305,7 +306,8 @@
     ["The number on the left is smaller. The number on the right is greater.", {"k": "line", "lo": 3, "hi": 4, "step": 0.16666666666666666, "lab": [3, 4], "fmt": "f6", "pts": [[3.6666666666666665, "3 4/6", "g"], [3.5, "3 3/6", "p"]]}],
     ["So write the 4 numbers. Start with the smallest.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["1 1/6", "3 3/6", "3 4/6", "5 2/6"]
  },
  "wedo-1": {
   "goal": "We decide: is 6 7/9 < 6 2/9 true or false?",
@@ -365,6 +367,12 @@
     ["Look at the whole number on each card. It tells you where to start.", {"k": "own", "marks": [["ring", 153, 34, 30, 40], ["ring", 271, 34, 30, 40], ["ring", 389, 34, 30, 40], ["dot", 30, 130, "r"], ["dot", 310, 130, "r"]], "crop": [-4, -6, 628, 240]}],
     ["Look at the fraction. The top number tells you how many steps to go to the right.", {"k": "own", "marks": [["ring", 192, 18, 30, 34], ["ring", 310, 18, 30, 34], ["ring", 428, 18, 30, 34]], "crop": [-4, -6, 628, 240]}],
     ["So start at the whole, count the steps and draw an arrow for each card.", {"k": "own", "marks": [["dot", 30, 130, "r"], ["dot", 310, 130, "r"]], "crop": [-4, -6, 628, 240]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 65, 158, "1/4", "r", 22], ["t", 135, 158, "1/4", "r", 22], ["t", 205, 158, "1/4", "r", 22], ["t", 275, 158, "1/4", "r", 22]], "crop": [-4, -6, 628, 240]},
+    {"k": "own", "marks": [["dot", 30, 130, "r"], ["path", "M30 126Q65 98 100 126", "o"]], "crop": [-4, -6, 628, 240]},
+    {"k": "own", "marks": [["dot", 310, 130, "r"], ["path", "M310 126Q345 98 380 126", "o"]], "crop": [-4, -6, 628, 240]},
+    {"k": "own", "marks": [["arrow", 100, 180, 100, 138, "b"], ["t", 100, 208, "1 1/4", "b", 28], ["arrow", 380, 180, 380, 138, "b"], ["t", 380, 208, "2 1/4", "b", 28], ["arrow", 520, 180, 520, 138, "b"], ["t", 520, 208, "2 3/4", "b", 28]], "crop": [-4, -6, 628, 240]}
    ]
   }
  },
@@ -425,6 +433,12 @@
     ["Look at the full bars in each row. Both halves are colored. Count them.", {"k": "own", "marks": [["path", "M2 2 H222 V54 H2 Z", "y"], ["path", "M2 58 H148 V110 H2 Z", "y"]], "crop": [-4, -4, 306, 120]}],
     ["Now look at the bar that is not full. How many halves are colored in it?", {"k": "own", "marks": [["path", "M225 2 H295 V54 H225 Z", "y"], ["path", "M151 58 H221 V110 H151 Z", "y"]], "crop": [-4, -4, 306, 120]}],
     ["So write a mixed number for each row. Then compare the wholes. Write < or >.", [{"k": "own", "crop": [-4, -4, 306, 120]}, {"k": "gk", "p": [["row", ["t", "top row"], ["eq", "[] [?] []", 44], ["t", "bottom row"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M2 2 H222 V54 H2 Z", "y"], ["path", "M2 58 H148 V110 H2 Z", "y"]], "crop": [-4, -4, 306, 120]},
+    {"k": "own", "marks": [["path", "M2 2 H222 V54 H2 Z", "y"], ["path", "M2 58 H148 V110 H2 Z", "y"]], "crop": [-4, -4, 306, 120]},
+    [{"k": "own", "crop": [-4, -4, 306, 120]}, {"k": "gk", "p": [["row", ["t", "top row"], ["eq", "[] [?] []", 44], ["t", "bottom row"]]]}],
+    [{"k": "own", "crop": [-4, -4, 306, 120]}, {"k": "gk", "p": [["row", ["t", "top row"], ["eq", "{b:3 1/2} {b:>} {b:2 1/2}", 44], ["t", "bottom row"]]]}]
    ]
   }
  },
@@ -456,6 +470,12 @@
     ["Look at the second pair. The wholes are 13 and 6.", {"k": "own", "marks": [["ring", 0, 178, 78, 66], ["ring", 250, 178, 44, 66]], "crop": [-4, -2, 373, 282]}],
     ["8/9 looks big, but it is less than 1 whole. 6 8/9 is still before 7.", {"k": "line", "lo": 6, "hi": 14, "step": 1, "pts": [[13.11111111111111, "13 1/9", "r"], [6.888888888888889, "6 8/9", "b"]]}],
     ["So use the wholes to compare. Write < or > in each circle.", {"k": "own", "crop": [-4, -2, 373, 282]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 20, 38, 38, 56], ["ring", 240, 38, 38, 56]], "crop": [-4, -2, 373, 282]},
+    {"k": "own", "marks": [["ring", 0, 178, 78, 66], ["ring", 250, 178, 44, 66]], "crop": [-4, -2, 373, 282]},
+    {"k": "line", "lo": 6, "hi": 14, "step": 1, "pts": [[13.11111111111111, "13 1/9", "r"], [6.888888888888889, "6 8/9", "b"]]},
+    {"k": "own", "marks": [["t", 182.5, 64, ">", "b", 60], ["t", 196.5, 210, ">", "b", 60]], "crop": [-4, -2, 373, 282]}
    ]
   }
  },
@@ -488,7 +508,8 @@
     ["2 4/5 and 2 1/5 are both between 2 and 3. Count 4 steps and 1 step from 2.", {"k": "line", "lo": 2, "hi": 3, "step": 0.2, "lab": [2, 3], "fmt": "f5", "pts": [[2.8, "2 4/5", "g"], [2.2, "2 1/5", "p"]]}],
     ["So write the 4 numbers. Start with the smallest.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["4/5", "2 1/5", "2 4/5", "7 1/5"]
  },
  "youdo-7": {
   "goal": "We find: a number between 2 3/5 and 4 1/5.",
@@ -520,6 +541,7 @@
     ["So choose one mark in the yellow part. Write its number in the box.", [{"k": "line", "lo": 2, "hi": 5, "step": 0.2, "lab": 1, "pts": [[2.6, "2 3/5", "r"], [4.2, "4 1/5", "b"]], "shade": [[2.6, 4.2, "y"]]}, {"k": "own", "crop": [-4, 0, 592, 124]}]]
    ]
   },
-  "note": "Many answers are possible. Every number greater than 2 3/5 and less than 4 1/5 is correct, for example 2 4/5, 3, 3 1/5, 3 4/5 or 4."
+  "note": "Many answers are possible. Every number greater than 2 3/5 and less than 4 1/5 is correct, for example 2 4/5, 3, 3 1/5, 3 4/5 or 4.",
+  "box": ["3 1/5"]
  }
 }

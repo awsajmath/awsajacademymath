@@ -206,7 +206,8 @@
     ["1 cm is 10 mm. The green line is 7 cm. Count in 10s to 7 cm.", [{"k": "own", "marks": [["line", 24, 16, 388, 16, "g"]], "h": 130, "crop": [0, 4, 568, 162]}, {"k": "dline", "top": ["cm", 0, 1, 2, 3, 4, 5, 6, 7], "bot": ["mm", 0, 10, 20, 30, 40, 50, 60, 70], "jumps": [[0, 1, "+ 10", "b"], [1, 2, "+ 10", "b"], [2, 3, "+ 10", "b"], [3, 4, "+ 10", "b"], [4, 5, "+ 10", "b"], [5, 6, "+ 10", "b"], [6, 7, "+ 10", "b"]]}]],
     ["So write the cm and the mm. Then add the extra mm to 70 mm.", {"k": "own", "marks": [["line", 24, 16, 388, 16, "g"], ["t", 206, 2, "7 cm = 70 mm", "g", 22], ["line", 388, 16, 408.8, 16, "r"], ["t", 440, 2, "+ ? mm", "r", 22]], "crop": [0, -20, 568, 186]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "wedo-2": {
   "goal": "We find: the length equal to 2 m.",
@@ -264,7 +265,8 @@
     ["mm to cm is ÷ 10. Each digit moves 1 place right.", {"k": "pv", "cols": "T O . t", "rows": [["mm", "45"], ["cm", "?.?"]], "hl": ["O"], "ring": [[0, "T"]]}],
     ["So decide: is it 450 cm? Circle True or False. Write the cm.", {"k": "eq", "rows": ["45 mm = 45 ÷ 10 = ? cm"]}]
    ]
-  }
+  },
+  "fill": ["4.5"]
  },
  "youdo-2": {
   "goal": "We find: the length of the pencil in mm.",
@@ -293,6 +295,11 @@
     ["Look at 1 cm. It has 10 small spaces. Each space is 1 mm.", {"k": "own", "marks": [["path", "M24,76 V70 H76 V76", "r"], ["fill", 10, 20, 86, 46, "w"], ["t", 50, 57, "10 mm", "r", 22]], "crop": [10, 44, 80, 104]}],
     ["Go along the pencil. Each cm is 10 mm more. Count on in 10s.", [{"k": "own", "marks": [["line", 24, 16, 336, 16, "g"]], "h": 130, "crop": [0, 4, 568, 162]}, {"k": "dline", "top": ["cm", 0, 1, 2, 3, 4, 5, 6], "bot": ["mm", 0, 10, 20, 30, "", "", "?"], "jumps": [[0, 1, "+ 10", "b"], [1, 2, "+ 10", "b"], [2, 3, "+ 10", "b"], [3, 4, "+ 10", "b"], [4, 5, "+ 10", "b"], [5, 6, "+ 10", "b"]]}]],
     ["So write the cm at the tip. Then write 10 mm for each cm.", {"k": "own", "marks": [["line", 24, 14, 336, 14, "g"], ["t", 180, -2, "? cm = ? mm", "g", 24]], "crop": [0, -20, 568, 186]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["arrow", 336, 6, 336, 28, "r"], ["t", 24, 14, "0", "r", 22], ["t", 336, -10, "?", "r", 22]], "crop": [0, -26, 568, 192]},
+    {"k": "own", "marks": [["path", "M24,76 V70 H76 V76", "r"], ["fill", 10, 20, 86, 46, "w"], ["t", 50, 57, "10 mm", "r", 22]], "crop": [10, 44, 80, 104]},
+    {"k": "own", "marks": [["line", 24, 14, 336, 14, "g"], ["t", 180, -8, "6 cm = 60 mm", "b", 30]], "crop": [0, -28, 568, 194]}
    ]
   }
  },
@@ -324,7 +331,8 @@
     ["Take away 45 on a number line. Jump back 40, then 5.", {"k": "line", "lo": 140, "hi": 200, "step": 5, "lab": [140, 160, 180, 200], "jumps": [[200, 160, "− 40"], [160, 155, "− 5"]], "pts": [[155, "?", "g"]]}],
     ["So write how many cm are left.", [{"k": "bar", "rows": [{"top": "200 cm", "parts": [[155, "?", "w"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}, {"k": "eq", "rows": ["200 − 45 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["155 cm", "155"]
  },
  "youdo-4": {
   "goal": "We decide: True or False for each.",
@@ -354,7 +362,8 @@
     ["Look at 2 km = 2,000 m. 1 km is 1,000 m. Jump 2 times.", {"k": "dline", "top": ["km", 0, 1, 2], "bot": ["m", 0, "1,000", "2,000"], "jumps": [[0, 1, "+ 1,000", "b"], [1, 2, "+ 1,000", "b"]]}],
     ["So check each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1 m = 1,000 mm", "?"], ["50 cm = 5 m", "?"], ["2 km = 2,000 m", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-5": {
   "goal": "We find: the lengths in order, shortest first.",
@@ -399,7 +408,8 @@
     ["Look at the 2 steps. m to cm is × 100. Then cm to mm is × 10.", {"k": "mach", "in": "1 m", "ops": ["× 100", "× 10"], "mid": ["100 cm"], "out": "? mm"}],
     ["So write how many mm are in 1 m. Write what to multiply by.", {"k": "eq", "rows": ["100 × 10 = ?", "1 m = ? mm", "m to mm: × ?"]}]
    ]
-  }
+  },
+  "fill": ["1,000", "1,000", "1,000"]
  },
  "warm-1": {
   "goal": "We find: 6/10 as a decimal.",

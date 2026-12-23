@@ -410,6 +410,12 @@
     ["Now add the tens: 6 + 4 + the small 1. Is it 10 or more?", {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24], ["ring", 97, 37, 52, 196]]}],
     ["Look at the hundreds: 5 + 3. Is there a new hundred from the tens?", {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24], ["ring", 43, 37, 52, 108]]}],
     ["So count the exchanges. Ahmed says only one. Circle True or False.", [{"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24]]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 151, 37, 52, 108], ["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24]]},
+    {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24], ["t", 123, 175, "1", "g", 30], ["t", 69, 216, "1", "g", 24], ["ring", 97, 37, 52, 196]]},
+    {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24], ["t", 123, 175, "1", "g", 30], ["t", 69, 216, "1", "g", 24], ["t", 69, 175, "9", "g", 30], ["ring", 43, 37, 52, 196]]},
+    [{"k": "own", "marks": [["t", 177, 175, "2", "b", 30], ["t", 123, 216, "1", "b", 24], ["t", 123, 175, "1", "b", 30], ["t", 69, 216, "1", "b", 24], ["t", 69, 175, "9", "b", 30]]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },
@@ -447,6 +453,7 @@
     ["Think of the 3 hundreds. 1 hundred and 1 hundred are here. What is missing?", [{"k": "own", "h": 170, "marks": [["t", 139, 50, "1", "g", 19], ["t", 85, 104, "1", "g", 19], ["ring", 43, 37, 52, 164]]}, {"k": "gk", "p": [["pw", "300", ["?", "100", "100"]]]}]],
     ["So write the missing digit in the box. Add again to check.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["t", 85, 104, "1", "g", 19]]}]
    ]
-  }
+  },
+  "box": ["1"]
  }
 }

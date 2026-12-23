@@ -305,7 +305,8 @@
     ["Count the hundreds: 4 × 2 hundreds = 8 hundreds.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}], "hl": ["H"]}, {"k": "eq", "rows": ["4 × 2 hundreds = 8 hundreds"]}]],
     ["So write how much 8 hundreds are worth.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}], "hl": ["H"]}, {"k": "eq", "rows": ["8 hundreds = ?"]}]]
    ]
-  }
+  },
+  "fill": ["800"]
  },
  "wedo-2": {
   "goal": "We decide: is 1,432 × 4 = 416,128 true?",
@@ -345,7 +346,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["5,728"]
  },
  "youdo-2": {
   "goal": "We find: the closest estimate for 4,812 × 2.",
@@ -402,7 +404,8 @@
     ["Find the cost of the 3 printers: 1,265 × 3 = 3,795.", {"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[3795, "3,795", "o"], [1205, "?", "w", "d"]]}]}],
     ["So take 3,795 away from 5,000. Write the change.", [{"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[3795, "3,795", "o"], [1205, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["5,000 − 3,795 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["1,205", "1,205"]
  },
  "youdo-7": {
   "goal": "We decide: is 7,423 × 0 = 7,423 true?",
@@ -430,7 +433,8 @@
     ["Go down the table. Each time there is 1 group less: take away 7,423.", {"k": "tab", "head": ["groups", "total"], "rows": [["3", "22,269"], ["2", "14,846"], ["1", "7,423"], ["0", "?"]], "side": [[0, 1, "− 7,423"], [1, 2, "− 7,423"]], "hr": [2]}],
     ["So take away the last group. Write what is left. Then circle True or False.", {"k": "tab", "head": ["groups", "total"], "rows": [["3", "22,269"], ["2", "14,846"], ["1", "7,423"], ["0", "?"]], "side": [[0, 1, "− 7,423"], [1, 2, "− 7,423"], [2, 3, "− 7,423"]], "hr": [3]}]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "ido-1": {
   "goal": "We find: 2,114 × 3.",
@@ -465,7 +469,8 @@
     ["3 + 1 = 4. Write 4 tens.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["ring", 176, 175, 56, 60]]}],
     ["So multiply the hundreds and the thousands by 3. Write the whole number.", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["ring", 56, 6, 116, 162], ["t", 84, 206, "?", "r", 34], ["t", 144, 206, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["6", "3"]
  },
  "ido-2": {
   "goal": "We find: 3,504 × 5.",
@@ -503,7 +508,8 @@
     ["Now the thousands: 3 × 5, then add the 2 new thousands. How many?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["ring", 116, 6, 56, 162], ["t", 144, 206, "?", "r", 34]]}],
     ["So write the thousands. Read the whole number. Is it close to 17,500?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["t", 84, 206, "?", "r", 34], ["t", 144, 206, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["1", "7"]
  },
  "exit-1": {
   "goal": "We find: an estimate, then 2,607 × 4.",

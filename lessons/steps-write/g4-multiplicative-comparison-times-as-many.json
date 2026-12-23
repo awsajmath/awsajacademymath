@@ -318,7 +318,8 @@
     ["Jump 30 minutes to 3:00. 40 is 30 and 10. Jump 10 more minutes.", {"k": "open", "stops": ["2:30", "3:00", "?"], "at": [0, 30, 40], "jumps": [[0, 1, "30 min"], [1, 2, "10 min"]]}],
     ["So write the time 10 minutes after 3:00.", {"k": "open", "stops": ["2:30", "3:00", "?"], "at": [0, 30, 40], "jumps": [[0, 1, "30 min"], [1, 2, "10 min"], [0, 2, "40 min", "b"]]}]
    ]
-  }
+  },
+  "fill": ["3:10"]
  },
  "pre-0": {
   "goal": "We find: how to write 5 + 5 + 5 with ×.",
@@ -343,7 +344,8 @@
     ["There are 3 groups. 5 + 5 + 5 is the same as 3 × 5.", [{"k": "own", "marks": [["ring", 3, 3, 74, 102], ["ring", 85, 3, 74, 102], ["ring", 167, 3, 74, 102]], "crop": [-6, -6, 256, 120]}, {"k": "eq", "rows": ["5 + 5 + 5 = 3 × 5"]}]],
     ["So count the groups in 5s. Write the total.", [{"k": "own", "marks": [["t", 40, 130, "5", "b", 30], ["t", 122, 130, "10", "b", 30], ["t", 204, 130, "?", "b", 30]], "crop": [-6, -6, 256, 170]}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["15", "15"]
  },
  "wedo-3": {
   "goal": "We decide: which bars show 12 is 3 times as many as 4?",

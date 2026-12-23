@@ -254,7 +254,8 @@
     ["Go around. Count each side once.", {"k": "own", "marks": [["line", 63.0, 18.0, 108.0, 50.7, "r"], ["line", 108.0, 50.7, 90.8, 103.6, "r"], ["line", 90.8, 103.6, 35.2, 103.6, "r"], ["t", 80.5, 41.2, "1", "b", 28], ["t", 91.4, 74.6, "2", "b", 28], ["t", 63.0, 95.2, "3", "b", 28]]}],
     ["So count to the last side. Write the number.", {"k": "own", "marks": [["line", 63.0, 18.0, 108.0, 50.7, "r"], ["line", 108.0, 50.7, 90.8, 103.6, "r"], ["line", 90.8, 103.6, 35.2, 103.6, "r"], ["t", 80.5, 41.2, "1", "b", 28], ["t", 91.4, 74.6, "2", "b", 28], ["t", 63.0, 95.2, "3", "b", 28], ["t", 49.5, 46.8, "?"]]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "wedo-0": {
   "goal": "We decide: is Talal right that a cube has 3 faces?",
@@ -317,7 +318,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["2", "3"]
  },
  "wedo-2": {
   "goal": "We find: how many flat faces and curved surfaces.",
@@ -346,7 +348,8 @@
     ["Trace the side. It bends. It is not flat.", {"k": "own", "marks": [["path", "M14 32.4A54 18.4 0 0 0 122 32.4V155.4A54 18.4 0 0 1 14 155.4Z", "g"]], "crop": [-30, 0, 196, 188]}],
     ["So write how many are flat. Write how many are curved.", [{"k": "own", "crop": [-30, 0, 196, 188]}, {"k": "eq", "rows": ["? flat faces", "? curved surface"]}]]
    ]
-  }
+  },
+  "fill": ["2", "1"]
  },
  "wedo-3": {
   "goal": "We find: the shape with 1 curved surface and 1 circle face.",
@@ -407,7 +410,8 @@
     ["D: count 2 faces. Look behind. Look under it.", {"k": "own", "marks": [["t", 662.3, 137.0, "1", "n", 32], ["t", 707.6, 115.8, "2", "n", 32]], "crop": [600, 6, 186, 182]}],
     ["So write 1 number for each letter.", [{"k": "own"}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["?", "?", "?", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["6", "5", "6", "5"]
  },
  "youdo-5": {
   "goal": "We find: the letter for each card.",
@@ -437,7 +441,8 @@
     ["C: trace the circle face. Look for more.", {"k": "own", "marks": [["path", "M474.00000000000006 150.5A46.2 14.8 0 0 1 566.4000000000001 150.5A46.2 14.8 0 0 1 474.00000000000006 150.5Z", "r"]], "crop": [425, 0, 190, 185]}],
     ["So write 1 letter on each line.", [{"k": "own"}, {"k": "tab", "head": ["faces", "letter"], "rows": [["1 circle face, 1 curved surface", "?"], ["2 circle faces, 1 curved surface", "?"], ["no faces, 1 curved surface", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": ["C", "A", "B"]
  },
  "youdo-7": {
   "goal": "We find: how many cubes Dawood can cover.",
@@ -465,6 +470,11 @@
     ["1 cube has 6 faces. It needs 6 stickers.", [{"k": "own"}, {"k": "eq", "rows": ["1 cube = 6 stickers"]}]],
     ["Jump 6. That is 1 cube.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 2, "jumps": [[0, 6, "1 cube"]]}]],
     ["So keep jumping 6. Stop at 18. Count the jumps.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 2, "jumps": [[0, 6, "1 cube"]], "ring": [18]}]]
+   ],
+   "write": [
+    [{"k": "own"}, {"k": "eq", "rows": ["1 cube = 6 stickers"]}],
+    [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 6, 12, 18], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"]]}],
+    [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 6, 12, 18], "jumps": [[0, 6, "1 cube"], [6, 12, "2 cubes"], [12, 18, "3 cubes"]]}, {"k": "gk", "p": [["eq", "18 stickers = {b:3} cubes", 32]]}]
    ]
   }
  },

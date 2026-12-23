@@ -349,6 +349,12 @@
     ["3 + 3 = 6. Color 6. Count on 3 more. Which number is next?", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["ring", 245, 5, 34, 34], ["ring", 285, 5, 34, 34], ["ring", 325, 5, 34, 34]]}],
     ["6 + 3 = 9. Color 9. See the pattern: skip 2 squares, color 1 square.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"]]}],
     ["So keep counting in 3s to 30. Color each number you land on.", {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"]]},
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["ring", 125, 5, 34, 34], ["ring", 165, 5, 34, 34], ["ring", 205, 5, 34, 34]]},
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"]]},
+    {"k": "own", "marks": [["fill", 82, 2, 40, 40, "g"], ["fill", 202, 2, 40, 40, "g"], ["fill", 322, 2, 40, 40, "g"], ["fill", 42, 42, 40, 40, "g"], ["fill", 162, 42, 40, 40, "g"], ["fill", 282, 42, 40, 40, "g"], ["fill", 2, 82, 40, 40, "g"], ["fill", 122, 82, 40, 40, "g"], ["fill", 242, 82, 40, 40, "g"], ["fill", 362, 82, 40, 40, "g"]]}
    ]
   }
  },
@@ -381,6 +387,12 @@
     ["3 + 3 = 6. That is QR 6. Add week 3. How much now?", [{"k": "own", "marks": [["path", "M4 46 h258 v52 h-258 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "?"]]}]],
     ["6 + 3 = 9. That is QR 9 for 3 weeks.", [{"k": "own", "marks": [["path", "M4 46 h258 v52 h-258 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"]]}]],
     ["So keep counting in 3s for 5 weeks. Write the total.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9, 12], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"], [9, 12, "QR 3"], [12, 15, "QR 3"]], "ask": [15]}],
+    [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9, 12], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"], [9, 12, "QR 3"], [12, 15, "QR 3"]], "ask": [15]}],
+    [{"k": "own", "h": 140, "marks": [["t", 219, 20, "15", "b", 26]]}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 3, 6, 9, 12, 15], "jumps": [[0, 3, "QR 3"], [3, 6, "QR 3"], [6, 9, "QR 3"], [9, 12, "QR 3"], [12, 15, "QR 3"]], "pts": [[15, "", "b"]]}, {"k": "gk", "p": [["eq", "5 × 3 = {b:15}", 34]]}]
    ]
   }
  },
@@ -414,7 +426,8 @@
     ["Find the next empty box. Jump 3 from 30.", [{"k": "own", "marks": [["ring", 310, 6, 70, 50]]}, {"k": "line", "lo": 21, "hi": 36, "step": 3, "lab": [21, 24, 30, 36], "jumps": [[21, 24, "+ 3"], [24, 27, "+ 3"], [30, 33, "+ 3"]], "ask": [27, 33]}]],
     ["So add 3 to the number before each empty box. Write the 2 numbers.", {"k": "own", "marks": [["ring", 158, 6, 70, 50], ["ring", 310, 6, 70, 50]]}]
    ]
-  }
+  },
+  "box": ["27", "33"]
  },
  "youdo-7": {
   "goal": "We find: how much taller Mariam's tower is.",
@@ -448,6 +461,7 @@
     ["The red part shows how much taller Mariam's tower is.", {"k": "own", "marks": [["path", "M208 70 h196 v50 h-196 Z", "r"], ["t", 306, 38, "?", "n", 26]]}],
     ["So take Omar's 7 cm away from 21 cm. Write how much taller.", [{"k": "own", "marks": [["path", "M208 70 h196 v50 h-196 Z", "r"], ["t", 306, 38, "?", "n", 26]]}, {"k": "eq", "rows": ["21 − 7 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["14", "14"]
  }
 }

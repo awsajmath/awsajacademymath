@@ -241,7 +241,8 @@
     ["Read A and B the same way. Count the tenths after 0 and after 1.", {"k": "own", "marks": [["ring", 116, 20, 34, 72], ["ring", 457, 20, 34, 72], ["t", 133, 0, "?", "r", 22], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22], ["t", 474, 0, "?", "r", 22]], "crop": [0, -22, 700, 154]}],
     ["So start at the left. Write the 4 numbers in order, smallest first.", {"k": "own", "marks": [["arrow", 60, 128, 640, 128, "b"], ["t", 133, 0, "?", "r", 22], ["t", 288, 0, "0.8", "r", 22], ["t", 381, 0, "1.1", "r", 22], ["t", 474, 0, "?", "r", 22]], "crop": [0, -22, 700, 164]}]
    ]
-  }
+  },
+  "fill": ["0.3", "1.4"]
  },
  "wedo-1": {
   "goal": "We decide: is Nouf's ascending order right?",
@@ -274,6 +275,12 @@
     ["0 tenths is less than 3 tenths and 9 tenths. 0.07 is the smallest.", {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"], "ring": [[0, "t"]]}],
     ["Look at Nouf's order again. Where is 1.56? Where should the greatest number go?", {"k": "own", "marks": [["ring", 11, 48, 42, 20]]}],
     ["So circle Yes or No. Then write the 4 numbers, smallest first.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"], "ring": [[2, "O"]]},
+    {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "1.56", "0.98"], "hl": ["O"], "ring": [[2, "O"]]},
+    {"k": "pv", "cols": "O . t h", "rows": ["0.07", "0.36", "0.98"], "hl": ["t"], "ring": [[0, "t"]]},
+    [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}, {"k": "gk", "p": [["eq", "{b:0.07}, {b:0.36}, {b:0.98}, {b:1.56}", 34]]}]
    ]
   }
  },

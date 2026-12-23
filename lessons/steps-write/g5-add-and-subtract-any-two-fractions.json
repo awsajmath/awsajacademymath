@@ -372,7 +372,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "wedo-3": {
   "goal": "We find: both answers, and if they are equal.",
@@ -403,7 +404,8 @@
     ["Look past 1. 12 twelfths make 1. 24 twenty-fourths make 1. What is left?", [{"k": "line", "lo": 0, "hi": 1.25, "step": 0.08333333333333333, "fmt": "f12", "lab": [0, 1], "jumps": [[0, 0.25, "3/12"], [0.25, 1.0833333333333333, "10/12"]], "ring": [1]}, {"k": "line", "lo": 0, "hi": 1.25, "step": 0.041666666666666664, "fmt": "f24", "lab": [0, 1], "jumps": [[0, 0.25, "6/24"], [0.25, 1.0833333333333333, "20/24"]], "ring": [1]}]],
     ["So write both answers. Compare them. Circle Yes or No.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "box": ["13", "1", "1", "26", "1", "2"]
  },
  "youdo-2": {
   "goal": "We find: 1/5 + 1/2.",
@@ -463,6 +465,7 @@
     ["7/12 is left. Saad adds 1/3. That is 4/12.", [{"k": "jug", "jugs": [{"max": 12, "step": 1, "lab": 12, "lev": 7, "t": "tank"}]}, {"k": "bar", "rows": [{"parts": [[7, "7/12", "o"], [5, "", "w"]], "lab": "tank"}, {"parts": [[4, "4/12", "g"]], "lab": "add"}]}]],
     ["So put the two parts together. Write how full the tank is.", [{"k": "bar", "rows": [{"parts": [[7, "7/12", "o"], [5, "", "w"]], "lab": "tank"}, {"parts": [[4, "4/12", "g"]], "lab": "add"}]}, {"k": "eq", "rows": ["7/12 + 4/12 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["11/12"]
  }
 }

@@ -59,6 +59,12 @@
     ["24 is like 4. Point to 4 on the top line.", {"k": "own", "marks": [["ring", 224.8, 6, 44, 78]]}],
     ["29 is like 9. Point to 9 on the top line.", {"k": "own", "marks": [["ring", 490.79999999999995, 6, 44, 78]]}],
     ["So go straight down from 4 and 9. Mark 24 and 29.", {"k": "own", "marks": [["ring", 224.8, 6, 44, 78], ["ring", 490.79999999999995, 6, 44, 78]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 224.8, 6, 44, 78]]},
+    {"k": "own", "marks": [["ring", 490.79999999999995, 6, 44, 78]]},
+    {"k": "own", "marks": [["ring", 224.8, 6, 44, 78], ["ring", 490.79999999999995, 6, 44, 78], ["arrow", 246.8, 150, 246.8, 213, "b"], ["arrow", 512.8, 150, 512.8, 213, "b"], ["t", 246.8, 252, "24", "b", 28], ["t", 512.8, 252, "29", "b", 28]]}
    ]
   }
  },
@@ -208,6 +214,12 @@
     ["28 is more than 25.", [{"k": "own", "marks": [["ring", 275, 106, 50, 34]]}, {"k": "gk", "p": [["bar", [["28", [[28, "28", "r"]]], ["25", [[25, "25", "b"]]]]]]}]],
     ["Point to 20, 25, 30. Which way do numbers get bigger?", {"k": "own", "marks": [["ring", 275, 106, 50, 34], ["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}],
     ["So circle where 28 goes.", [{"k": "own"}, {"k": "cards", "items": ["left of 25", "right of 25"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 275, 106, 50, 34]]},
+    [{"k": "own", "marks": [["ring", 275, 106, 50, 34]]}, {"k": "gk", "p": [["bar", [["28", [[28, "28", "r"]]], ["25", [[25, "25", "b"]]]]]]}],
+    {"k": "own", "marks": [["ring", 275, 106, 50, 34], ["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]},
+    [{"k": "own", "marks": [["fill", 150, 0, 87, 86.3, "w"], ["fill", 420.6, 4.0, 78.0, 38.0, "w"], ["path", "M420.6,4 L498.6,4 L498.6,42 L420.6,42 Z", "b"], ["t", 459.6, 23.5, "28", "b", 28], ["arrow", 459.6, 44, 459.6, 80, "b"]]}, {"k": "cards", "items": ["left of 25", "right of 25"], "now": [1]}]
    ]
   }
  },
@@ -237,6 +249,12 @@
     ["43 is less than 45.", [{"k": "own", "marks": [["ring", 275, 41, 50, 34]]}, {"k": "gk", "p": [["bar", [["43", [[43, "43", "r"]]], ["45", [[45, "45", "b"]]]]]]}]],
     ["Point to 40, 45, 50. Which way do numbers get bigger?", {"k": "own", "marks": [["ring", 275, 41, 50, 34], ["ring", 9.0, 41, 50, 34], ["ring", 541.0, 41, 50, 34]]}],
     ["So circle where 43 goes.", [{"k": "own"}, {"k": "cards", "items": ["left of 45", "right of 45"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 275, 41, 50, 34]]},
+    [{"k": "own", "marks": [["ring", 275, 41, 50, 34]]}, {"k": "gk", "p": [["bar", [["43", [[43, "43", "r"]]], ["45", [[45, "45", "b"]]]]]]}],
+    [{"k": "own"}, {"k": "cards", "items": ["left of 45", "right of 45"]}],
+    [{"k": "own", "marks": [["fill", 154.6, -68.0, 78.0, 38.0, "w"], ["path", "M154.6,-68 L232.6,-68 L232.6,-30 L154.6,-30 Z", "b"], ["t", 193.6, -48.5, "43", "b", 28], ["arrow", 193.6, -28, 193.6, 8, "b"]], "crop": [0, -72, 600, 152]}, {"k": "cards", "items": ["left of 45", "right of 45"], "now": [0]}]
    ]
   }
  },
@@ -283,6 +301,12 @@
     ["23 is less than 25.", [{"k": "own", "marks": [["ring", 275, 41, 50, 34]]}, {"k": "gk", "p": [["bar", [["23", [[23, "23", "r"]]], ["25", [[25, "25", "b"]]]]]]}]],
     ["Point to 20, 25, 30. Which way do numbers get bigger?", {"k": "own", "marks": [["ring", 275, 41, 50, 34], ["ring", 9.0, 41, 50, 34], ["ring", 541.0, 41, 50, 34]]}],
     ["So circle where 23 goes.", [{"k": "own"}, {"k": "cards", "items": ["left of 25", "right of 25"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 275, 41, 50, 34]]},
+    [{"k": "own", "marks": [["ring", 275, 41, 50, 34]]}, {"k": "gk", "p": [["bar", [["23", [[23, "23", "r"]]], ["25", [[25, "25", "b"]]]]]]}],
+    [{"k": "own"}, {"k": "cards", "items": ["left of 25", "right of 25"]}],
+    [{"k": "own", "marks": [["fill", 154.6, -68.0, 78.0, 38.0, "w"], ["path", "M154.6,-68 L232.6,-68 L232.6,-30 L154.6,-30 Z", "b"], ["t", 193.6, -48.5, "23", "b", 28], ["arrow", 193.6, -28, 193.6, 8, "b"]], "crop": [0, -72, 600, 152]}, {"k": "cards", "items": ["left of 25", "right of 25"], "now": [0]}]
    ]
   }
  },
@@ -312,6 +336,12 @@
     ["48 is more than 45.", [{"k": "own", "marks": [["ring", 275, 41, 50, 34]]}, {"k": "gk", "p": [["bar", [["48", [[48, "48", "r"]]], ["45", [[45, "45", "b"]]]]]]}]],
     ["Point to 40, 45, 50. Which way do numbers get bigger?", {"k": "own", "marks": [["ring", 275, 41, 50, 34], ["ring", 9.0, 41, 50, 34], ["ring", 541.0, 41, 50, 34]]}],
     ["So circle where 48 goes.", [{"k": "own"}, {"k": "cards", "items": ["left of 45", "right of 45"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 275, 41, 50, 34]]},
+    [{"k": "own", "marks": [["ring", 275, 41, 50, 34]]}, {"k": "gk", "p": [["bar", [["48", [[48, "48", "r"]]], ["45", [[45, "45", "b"]]]]]]}],
+    [{"k": "own"}, {"k": "cards", "items": ["left of 45", "right of 45"]}],
+    [{"k": "own", "marks": [["fill", 420.6, -68.0, 78.0, 38.0, "w"], ["path", "M420.6,-68 L498.6,-68 L498.6,-30 L420.6,-30 Z", "b"], ["t", 459.6, -48.5, "48", "b", 28], ["arrow", 459.6, -28, 459.6, 8, "b"]], "crop": [0, -72, 600, 152]}, {"k": "cards", "items": ["left of 45", "right of 45"], "now": [1]}]
    ]
   }
  },
@@ -450,6 +480,12 @@
     ["Read both ends of the real line: 20 and 40.", {"k": "own", "marks": [["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}],
     ["Halfway is 30. 31 is 1 more than 30.", {"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24], ["ring", 275, 106, 50, 34]]}],
     ["So circle where 31 goes.", [{"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24]]}, {"k": "cards", "items": ["near 20", "just past 30", "near 40"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]},
+    {"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24], ["ring", 275, 106, 50, 34]]},
+    {"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24], ["ring", 275, 106, 50, 34]]},
+    [{"k": "own", "marks": [["fill", 17, 0, 87, 74.5, "w"], ["fill", 40, 70, 40, 16.3, "w"], ["t", 300, 125.8, "30", "k", 24], ["fill", 287.6, 4.0, 78.0, 38.0, "w"], ["path", "M287.6,4 L365.6,4 L365.6,42 L287.6,42 Z", "b"], ["t", 326.6, 23.5, "31", "b", 28], ["arrow", 326.6, 44, 326.6, 80, "b"]]}, {"k": "cards", "items": ["near 20", "just past 30", "near 40"], "now": [1]}]
    ]
   }
  },
@@ -552,6 +588,12 @@
     ["Read it two times. Teacher reads, class says it back. Point to the apples.", {"k": "own"}],
     ["Count each group: 4 apples and 3 apples.", {"k": "own", "marks": [["ring", 2, 2, 202, 70], ["ring", 230, 2, 202, 70]]}],
     ["So start at 4. Count on 3 more. Write how many.", [{"k": "own", "marks": [["ring", 230, 2, 202, 70]], "h": 110}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 1, 2, 3, 4], "pts": [[4]], "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"]], "ask": [7]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 2, 2, 202, 70], ["ring", 230, 2, 202, 70]]},
+    {"k": "own", "marks": [["ring", 2, 2, 202, 70], ["ring", 230, 2, 202, 70]]},
+    [{"k": "own", "marks": [["ring", 230, 2, 202, 70]], "h": 110}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 1, 2, 3, 4], "pts": [[4]], "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"]], "ask": [7]}],
+    [{"k": "own", "marks": [["ring", 230, 2, 202, 70]], "h": 110}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 1, 2, 3, 4, 7], "pts": [[4], [7, "", "b"]], "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"]]}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7}", 36]]}]
    ]
   }
  },
@@ -577,7 +619,8 @@
     ["Jump to the next mark. It is 1 more than 43.", {"k": "own", "marks": [["dot", 150.8, 22, "r"], ["path", "M150.8 4Q180.0 -32 209.2 4", "g"], ["path", "M200.2 -3L209.2 4L209.2 -7", "g"], ["t", 180.0, -22.8, "1 more", "g", 16], ["t", 209.2, 61, "?", "g", 26]], "crop": [0, -34, 360, 122]}],
     ["So write the missing number in the box.", {"k": "own", "marks": [["ring", 180, 39, 58, 44]]}]
    ]
-  }
+  },
+  "box": ["44"]
  },
  "pre-2": {
   "goal": "We decide: is 7 to the left or right of 5?",

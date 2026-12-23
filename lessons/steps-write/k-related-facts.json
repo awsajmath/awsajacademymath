@@ -166,7 +166,8 @@
     ["Start at 3. Count on 4 more.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 1, 2, 3, 4, 5, 6, 8], "ask": [7], "pts": [[3]], "jumps": [[3, 4, "1"], [4, 5, "2"], [5, 6, "3"], [6, 7, "4"]]}]],
     ["So write how many 3 and 4 make.", {"k": "own", "marks": [["t", 65, 30, "?", "b", 40]]}]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "ido-0": {
   "goal": "We find: the 4 facts for 10, 4 and 14.",
@@ -200,7 +201,8 @@
     ["Start with the whole again. Take away 4.", [{"k": "own", "h": 170, "marks": [["path", "M235.0,38.0 a34.0,34.0 0 1,0 68.0,0 a34.0,34.0 0 1,0 -68.0,0", "b"], ["x", 292, 106, 40, 40], ["x", 9, 83, 110, 20]]}, {"k": "gk", "p": [["eq", "14 − 4 = [?]", 36]]}]],
     ["So write the answer to all 4 facts.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "10 + 4 = [?]     14 − 10 = [?]", 36], ["eq", "4 + 10 = [?]     14 − 4 = [?]", 36]]}]]
    ]
-  }
+  },
+  "fill": ["14", "4", "14", "10"]
  },
  "wedo-0": {
   "goal": "We find: the 4 facts for 11, 6 and 17.",
@@ -234,7 +236,8 @@
     ["Start with the whole again. Take away 6.", [{"k": "own", "h": 140, "marks": [["x", 188, 60, 80, 44]]}, {"k": "gk", "p": [["eq", "17 − 6 = [?]", 36]]}]],
     ["So write the answer to all 4 facts.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["eq", "11 + 6 = [?]     17 − 11 = [?]", 36], ["eq", "6 + 11 = [?]     17 − 6 = [?]", 36]]}]]
    ]
-  }
+  },
+  "fill": ["17", "6", "17", "11"]
  },
  "wedo-1": {
   "goal": "We find: the 2 facts that match the ten frames.",

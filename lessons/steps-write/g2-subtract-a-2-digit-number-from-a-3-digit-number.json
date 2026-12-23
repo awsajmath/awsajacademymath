@@ -406,7 +406,8 @@
     ["Tens: 2 take away 3. Not enough. Exchange 1 hundred for 10 tens. How many tens now?", [{"k": "own", "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "__5", "heads": true, "hi": [1]}]],
     ["So take 3 tens from 12 tens. Is Lulwa right? Circle Yes or No. Finish the subtraction.", [{"k": "own", "marks": [["path", "M224,84 h74 v40 h-74 Z", "n"], ["t", 261, 104, "Yes", "n", 22], ["path", "M314,84 h74 v40 h-74 Z", "n"], ["t", 351, 104, "No", "n", 22]], "crop": [0, -4, 400, 215], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "??5", "heads": true, "ex": {"1": "12", "2": "4"}}]]
    ]
-  }
+  },
+  "fill": ["9", "4"]
  },
  "youdo-7": {
   "goal": "We find: the 2 missing digits.",
@@ -443,6 +444,7 @@
     ["7 + 7 = 14. Put back the exchanged ten, too: 14 + 1 = ?", {"k": "own", "marks": [["path", "M98,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34], ["t", 292, 120, "14 + 1 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
     ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 123, 63, "?", "r", 28], ["t", 177, 119, "?", "r", 28]], "h": 190}, {"k": "eq", "rows": ["376 + 7? = 4?5"]}]]
    ]
-  }
+  },
+  "fill": ["5", "9", "9", "5"]
  }
 }

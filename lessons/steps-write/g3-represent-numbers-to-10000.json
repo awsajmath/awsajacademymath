@@ -327,7 +327,8 @@
     ["In Badr's number the 1 is 1 hundred. In the counters the 1 is 1 thousand.", [{"k": "own", "marks": [["t", 56, 170, "1", "r", 26], ["t", 164, 170, "3", "r", 26], ["t", 272, 170, "4", "r", 26], ["t", 380, 170, "?", "r", 26], ["path", "M3 3 h106 v142 h-106 Z", "r"]], "crop": [-3, -3, 442, 196], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": [["Badr", "134"]], "ring": [[0, "H"]]}]],
     ["So look at the empty ones place. Which digit goes there? Write the number.", {"k": "own", "marks": [["t", 56, 170, "1", "r", 26], ["t", 164, 170, "3", "r", 26], ["t", 272, 170, "4", "r", 26], ["t", 380, 170, "?", "r", 26], ["path", "M327 3 h106 v142 h-106 Z", "r"]], "crop": [-3, -3, 442, 196]}]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-4": {
   "goal": "We decide: did Mo make 3,250?",
@@ -360,7 +361,8 @@
     ["Look at the 5 in each number. Is it in the same place?", [{"k": "own", "marks": [["t", 56, 170, "3", "r", 26], ["t", 164, 170, "2", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "5", "r", 26]], "crop": [-3, -3, 442, 196], "h": 180}, {"k": "pv", "cols": "Th H T O", "rows": [["Mo wants", "3,250"], ["Mo made", "32?5"]], "ring": [[0, "T"], [1, "O"]]}]],
     ["So write the number Mo made. Circle Yes or No.", [{"k": "own", "marks": [["t", 56, 170, "3", "r", 26], ["t", 164, 170, "2", "r", 26], ["t", 272, 170, "?", "r", 26], ["t", 380, 170, "5", "r", 26]], "crop": [-3, -3, 442, 196], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-6": {
   "goal": "We find: the number shown on the Gattegno chart.",
@@ -393,7 +395,8 @@
     ["600 is 6 hundreds. Write 6 in the hundreds.", [{"k": "own", "marks": [["path", "M1 36 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["36??"], "hl": ["H"]}]],
     ["So do the same for row 3 and row 4. Write the number.", [{"k": "own", "marks": [["path", "M1 70 h524 v34 h-524 Z", "r"], ["path", "M1 104 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["36??"], "hl": ["T", "O"]}]]
    ]
-  }
+  },
+  "fill": ["2", "4"]
  },
  "youdo-7": {
   "goal": "We find: two 4-digit numbers from the cards 2, 0, 5 and 3.",
@@ -426,7 +429,8 @@
     ["Start one number with 2. Start the other number with 5.", [{"k": "own", "h": 110}, {"k": "pv", "cols": "Th H T O", "rows": [["Number 1", "2???"], ["Number 2", "5???"]], "hl": ["Th"]}]],
     ["So put the other cards in the empty places. Write your 2 numbers.", [{"k": "own", "h": 110}, {"k": "pv", "cols": "Th H T O", "rows": [["Number 1", "2???"], ["Number 2", "5???"]], "hl": ["H", "T", "O"]}]]
    ]
-  }
+  },
+  "fill": ["3", "5", "0", "0", "2", "3"]
  },
  "warm-3": {
   "goal": "We find: the change from QR 2 for 75 dh.",

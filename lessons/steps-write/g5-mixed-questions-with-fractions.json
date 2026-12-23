@@ -163,7 +163,8 @@
     ["Put 1 long side and 1 short side together. This is the first box.", [{"k": "own", "marks": [["line", 120, 70, 420, 70, "r"], ["line", 120, 70, 120, 220, "r"]], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4", "o"], [0.5, "2/4", "g"]], "top": "?"}]}]],
     ["So add these 2 sides. Then double it to go all the way around.", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[1.25, "1 1/4", "o"], [0.5, "2/4", "g"], [1.25, "1 1/4", "o"], [0.5, "2/4", "g"]], "top": "Perimeter = ?"}]}]]
    ]
-  }
+  },
+  "fill": ["3 1/2 m"]
  },
  "youdo-4": {
   "goal": "We find: what fraction of an hour the comic is.",
@@ -233,7 +234,8 @@
     ["Then add the other 2/3. Make 1 more jump from 2. Count the small marks after 2.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]]}],
     ["So write each answer. The 2 answers are different.", {"k": "eq", "rows": ["(2/3 + 2/3) × 3 = ?", "2/3 + 2/3 × 3 = ?"]}]
    ]
-  }
+  },
+  "fill": ["4", "2 2/3"]
  },
  "warm-3": {
   "goal": "We decide: how 0.7 and 0.65 compare.",
@@ -286,7 +288,8 @@
     ["Omar makes half of the recipe. Shade half of the 6 parts.", {"k": "bar", "rows": [{"top": "1 1/2 cups", "n": [6, 1.0, "1/4", "o"], "shade": 3, "under": [[0, 2, "Omar"]]}]}],
     ["So count the shaded fourths. Write how much rice Omar needs.", {"k": "bar", "rows": [{"top": "1 1/2 cups", "n": [6, 1.0, "1/4", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["3/4"]
  },
  "wedo-2": {
   "goal": "We find: (2/3 + 2/3) ÷ 3.",
@@ -317,7 +320,8 @@
     ["Share the 12 ninths into 3 equal groups. Shade 1 group.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[9, "", "n"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "4/3", "under": [[0, 3, "group 1"], [4, 7, "group 2"], [8, 11, "group 3"]]}]}],
     ["So count the ninths in 1 group. Write the fraction.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[9, "", "n"]]}, {"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "lab": "4/3", "under": [[0, 3, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["4/9"]
  },
  "wedo-3": {
   "goal": "We decide: is half of a half of a half an eighth?",
@@ -344,6 +348,11 @@
     ["Half of the half: cut it into 2 equal parts. Take 1. It is 1/4 of the whole.", {"k": "frac", "items": [[1, 1, "1", "n"], [1, 2, "1/2"], [1, 4, "1/4", "g"]]}],
     ["Half of the fourth: cut it into 2 equal parts. Take 1. Count the parts in the whole.", {"k": "frac", "items": [[1, 1, "1", "n"], [1, 2, "1/2"], [1, 4, "1/4", "g"], [1, 8, "?", "p"]]}],
     ["So compare that part with an eighth. Circle True or False. Explain.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "frac", "items": [[1, 1, "1", "n"], [1, 2, "1/2"], [1, 4, "1/4", "g"]]},
+    {"k": "frac", "items": [[1, 1, "1", "n"], [1, 2, "1/2"], [1, 4, "1/4", "g"], [1, 8, "?", "p"]]},
+    [{"k": "frac", "items": [[1, 1, "1", "n"], [1, 2, "1/2"], [1, 4, "1/4", "g"], [1, 8, "1/8", "p"]]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },
@@ -377,7 +386,8 @@
     ["Take half of the 1/4 cup. Cut it into 2 equal parts. Each part is 1/8 cup.", {"k": "bar", "rows": [{"top": "2 1/4 cups", "parts": [[8, "1", "o"], [8, "1", "w"], [1, "1/8", "o"], [1, "1/8", "w"]]}]}],
     ["So put the 2 shaded parts together. Write how much flour Mona needs.", [{"k": "bar", "rows": [{"top": "2 1/4 cups", "parts": [[8, "1", "o"], [8, "1", "w"], [1, "1/8", "o"], [1, "1/8", "w"]]}]}, {"k": "eq", "rows": ["1/2 × 2 1/4 = ? cups"]}]]
    ]
-  }
+  },
+  "fill": ["1 1/8"]
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the square.",
@@ -407,7 +417,8 @@
     ["4 fourths make 1 m. Put the fourths in groups of 4.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "y"], [1, "1/4", "y"], [1, "1/4", "y"]], "under": [[0, 3, "1 m"], [4, 7, "1 m"], [8, 11, "1 m"]]}]}],
     ["So count the meters. Circle that perimeter.", {"+": 1}]
    ]
-  }
+  },
+  "fill": ["3 m"]
  },
  "youdo-6": {
   "goal": "We find: how many boys wear glasses.",
@@ -438,7 +449,8 @@
     ["Now draw only the 16 boys. Cut this bar into 4 equal parts. Shade 1 part.", {"k": "bar", "rows": [{"lab": "children", "n": [3, 8, "8", "o"], "shade": 2, "under": [[0, 1, "16 boys"]]}, {"lab": "boys", "n": [4, 4, "", "g"], "shade": 1}]}],
     ["So work out 16 ÷ 4. Write how many boys wear glasses.", {"k": "bar", "rows": [{"lab": "children", "n": [3, 8, "8", "o"], "shade": 2, "under": [[0, 1, "16 boys"]]}, {"lab": "boys", "n": [4, 4, "", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
@@ -469,6 +481,12 @@
     ["Line 2: 2/3 + 2/3 = 4/3. Make 3 jumps of 4/3. Look at 4.", {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]}],
     ["Line 3: cut one whole into 9 parts and one into 12 parts. Compare 1 part of each.", {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]}],
     ["So answer the question in each row. Circle True or False.", {"k": "tab", "head": ["line", "look at"], "rows": [["2/3 + 2/3 × 3 = 4", "Does it make 4?"], ["(2/3 + 2/3) × 3 = 4", "Does it make 4?"], ["1/9 > 1/12", "Is 1/9 greater?"]]}]
+   ],
+   "write": [
+    {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 0.6666666666666666, "+ 2/3"], [0.6666666666666666, 1.3333333333333333, "+ 2/3"], [1.3333333333333333, 2.0, "+ 2/3"], [2.0, 2.6666666666666665, "+ 2/3"]], "ring": [4]},
+    {"k": "line", "lo": 0, "hi": 5, "step": 0.3333333333333333, "lab": [0, 1, 2, 3, 4, 5], "jumps": [[0.0, 1.3333333333333333, "+ 4/3"], [1.3333333333333333, 2.6666666666666665, "+ 4/3"], [2.6666666666666665, 4.0, "+ 4/3"]], "ring": [4]},
+    {"k": "frac", "items": [[1, 9, "1/9"], [1, 12, "1/12", "g"]]},
+    {"k": "tab", "head": ["line", "check", "answer"], "rows": [["2/3 + 2/3 × 3 = 4", "It makes 2 2/3", "False"], ["(2/3 + 2/3) × 3 = 4", "It makes 4", "True"], ["1/9 > 1/12", "1/9 is greater", "True"]], "hc": [2]}
    ]
   }
  },
@@ -503,7 +521,8 @@
     ["Put 1 long side and 1 short side together. This is the first box.", [{"k": "own", "marks": [["line", 120, 70, 420, 70, "r"], ["line", 120, 70, 120, 220, "r"]], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[2.6, "2 6/10", "o"], [1.3, "1 3/10", "g"]], "top": "?"}]}]],
     ["So add these 2 sides. Then double it to go all the way around.", [{"k": "own", "marks": [], "crop": [0, 0, 500, 262], "h": 150}, {"k": "bar", "rows": [{"parts": [[2.6, "2 6/10", "o"], [1.3, "1 3/10", "g"], [2.6, "2 6/10", "o"], [1.3, "1 3/10", "g"]], "top": "Perimeter = ?"}]}]]
    ]
-  }
+  },
+  "fill": ["7 4/5 m"]
  },
  "exit-1": {
   "goal": "We find: 2/3 + 2/3 × 3.",

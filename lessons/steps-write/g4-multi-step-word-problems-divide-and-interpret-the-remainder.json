@@ -294,7 +294,8 @@
     ["Cut it into 4 equal parts. Give each person 1 part.", {"k": "frac", "items": [[0, 4, "4 equal parts"]], "as": "circle"}],
     ["So write the fraction of the pizza that 1 person gets.", {"k": "frac", "items": [[1, 4, "?"]], "as": "circle"}]
    ]
-  }
+  },
+  "fill": ["1/4"]
  },
  "youdo-6": {
   "goal": "We decide: are 7 vans enough?",
@@ -323,6 +324,12 @@
     ["Draw 7 vans of 5. 7 × 5 = 35 people.", {"k": "bar", "rows": [{"top": "7 vans: 35 people", "n": [7, 5, "5", "o"]}]}],
     ["Draw all 38 people under it. 38 is longer than 35.", {"k": "bar", "rows": [{"lab": "vans", "n": [7, 5, "5", "o"]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]]}]}],
     ["So look at the 3 people with no van. Circle Yes or No. Write how many vans.", {"k": "bar", "rows": [{"lab": "vans", "n": [7, 5, "5", "o"]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]], "under": [[1, 1, "?"]]}]}]
+   ],
+   "write": [
+    [{"k": "story", "nums": ["38 people", "5 per van", "7 vans"], "q": "Are 7 vans right?"}, {"k": "eq", "rows": ["38 ÷ 5 = 7 r 3"]}],
+    {"k": "bar", "rows": [{"top": "7 vans: 35 people", "n": [7, 5, "5", "o"]}]},
+    {"k": "bar", "rows": [{"lab": "vans", "n": [7, 5, "5", "o"]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]], "under": [[1, 1, "van?"]]}]},
+    [{"k": "bar", "rows": [{"lab": "vans", "top": "7 + 1 = 8 vans", "parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "+ 1", "b"]]}, {"lab": "people", "parts": [[35, "35", "g"], [3, "3", "y"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -356,7 +363,8 @@
     ["Give the 15 children a bus too. It has 30 seats. Some seats are empty.", {"k": "bar", "rows": [{"parts": [[30, "30", "g"], [30, "30", "g"], [15, "15", "y"], [15, "?", "w", "d"]], "under": [[0, 0, "bus"], [1, 1, "bus"], [2, 3, "bus"]]}]}],
     ["So write how many buses. Then write how many seats are empty.", {"k": "bar", "rows": [{"parts": [[30, "30", "g"], [30, "30", "g"], [15, "15", "y"], [15, "?", "w", "d"]], "under": [[0, 3, "? buses"]]}]}]
    ]
-  }
+  },
+  "fill": ["15", "3"]
  },
  "wedo-0": {
   "goal": "We find: how much pizza each person gets.",
@@ -462,292 +470,12 @@
     ["So decide: do the cards left over fill a page? Circle one card. Write the full pages.", [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"]}]]
    ],
    "write": [
-    {
-     "k": "own",
-     "marks": [
-      [
-       "path",
-       "M8,46 L528,46 L528,96 L8,96 Z",
-       "r"
-      ]
-     ]
-    },
-    [
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        200,
-        2,
-        136,
-        30,
-        "w"
-       ],
-       [
-        "t",
-        268,
-        18,
-        "c = 45",
-        "b",
-        26
-       ]
-      ],
-      "h": 130
-     },
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          15,
-          "?",
-          "w"
-         ]
-        ],
-        "top": "45 cards",
-        "under": [
-         [
-          0,
-          4,
-          "5 pages"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    "=",
-    [
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        200,
-        2,
-        136,
-        30,
-        "w"
-       ],
-       [
-        "t",
-        268,
-        18,
-        "c = 45",
-        "b",
-        26
-       ]
-      ],
-      "h": 130
-     },
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ],
-         [
-          3,
-          "?",
-          "w"
-         ]
-        ],
-        "top": "45 cards",
-        "under": [
-         [
-          0,
-          4,
-          "5 pages"
-         ],
-         [
-          5,
-          6,
-          "2 more"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        200,
-        2,
-        136,
-        30,
-        "w"
-       ],
-       [
-        "t",
-        268,
-        18,
-        "c = 45",
-        "b",
-        26
-       ]
-      ],
-      "h": 130
-     },
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "o"
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ],
-         [
-          6,
-          "6",
-          "g"
-         ],
-         [
-          3,
-          "3",
-          "w"
-         ]
-        ],
-        "top": "45 cards",
-        "under": [
-         [
-          0,
-          4,
-          "5 pages"
-         ],
-         [
-          5,
-          6,
-          "2 more"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        200,
-        2,
-        136,
-        30,
-        "w"
-       ],
-       [
-        "t",
-        268,
-        18,
-        "c = 45",
-        "b",
-        26
-       ]
-      ],
-      "h": 130
-     },
-     {
-      "k": "cards",
-      "items": [
-       "Round up",
-       "Drop it",
-       "Share it"
-      ]
-     }
-    ]
+    {"k": "own", "marks": [["path", "M8,46 L528,46 L528,96 L8,96 Z", "r"]]},
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [15, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [15, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "g"], [6, "6", "g"], [3, "?", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"], [5, 6, "2 more"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "g"], [6, "6", "g"], [3, "3", "w"]], "top": "45 cards", "under": [[0, 4, "5 pages"], [5, 6, "2 more"]]}]}],
+    [{"k": "own", "marks": [["fill", 200, 2, 136, 30, "w"], ["t", 268, 18, "c = 45", "b", 26]], "h": 130}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "g"], [6, "6", "g"], [3, "3", "w"]], "top": "45 cards", "under": [[0, 6, "7 full pages"]]}]}, {"k": "gk", "p": [["eq", "45 ÷ 6 = {b:7} r {b:3}", 34]]}, {"k": "cards", "items": ["Round up", "Drop it", "Share it"], "now": [1]}]
    ]
   }
  },

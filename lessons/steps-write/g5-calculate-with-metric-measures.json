@@ -181,7 +181,8 @@
     ["Now change m to km. 1,000 m is 1 km. The run is longer than 1 km.", {"k": "dline", "top": ["m", 0, "1,000", "?"], "bot": ["km", 0, 1, "?"], "at": [0, 1000, 1200]}],
     ["So write the meters. Then divide the meters by 1,000 and write the kilometers.", {"k": "eq", "rows": ["3 × 400 = ? m", "? m ÷ 1,000 = ? km"]}]
    ]
-  }
+  },
+  "fill": ["1,200", "1,200", "1.2"]
  },
  "wedo-0": {
   "goal": "We find: how much juice is in each glass.",
@@ -212,7 +213,8 @@
     ["Cut the 1,800 mL into 6 equal parts, 1 for each glass.", {"k": "bar", "rows": [{"top": "2,000 mL", "parts": [[200, "200", "g", "x"], [300, "", "o"], [300, "", "o"], [300, "", "o"], [300, "", "o"], [300, "", "o"], [300, "", "o"]], "under": [[1, 6, "1,800 mL"]]}]}],
     ["So divide 1,800 by 6. Write how many mL are in 1 glass.", {"k": "bar", "rows": [{"top": "2,000 mL", "parts": [[200, "200", "g", "x"], [300, "", "o"], [300, "", "o"], [300, "", "o"], [300, "", "o"], [300, "", "o"], [300, "", "o"]], "under": [[1, 1, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["300"]
  },
  "wedo-1": {
   "goal": "We find: how much water is left.",
@@ -243,7 +245,8 @@
     ["Sara pours out 500 mL more. Cross it out too.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [500, "500", "g", "x"], [250, "", "w"]]}]}],
     ["So take 250 and 500 away from 1,000. Write how many mL are left.", {"k": "bar", "rows": [{"top": "1,000 mL", "parts": [[250, "250", "o", "x"], [500, "500", "g", "x"], [250, "", "w"]], "under": [[2, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["250"]
  },
  "wedo-3": {
   "goal": "We decide: is each sentence True or False?",
@@ -273,7 +276,8 @@
     ["Sentence 3: 3,000 mL + 200 mL = 3,200 mL. Is that the same as 203 mL?", {"k": "bar", "rows": [{"top": "3,200 mL", "parts": [[3000, "3,000 mL", "o"], [200, "200", "g"]]}, {"parts": [[203, "203", "n"]]}]}],
     ["So decide for each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1.5 m + 50 cm = 2 m", "?"], ["2 kg − 500 g = 1.5 kg", "?"], ["3 L + 200 mL = 203 mL", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✓", "✗"]
  },
  "youdo-1": {
   "goal": "We find: how much water is in 3 jugs, in mL.",
@@ -300,6 +304,11 @@
     ["Change 1.5 L to mL. 1 L is 1,000 mL and 0.5 L is 500 mL. That is 1,500 mL.", {"k": "dline", "top": ["L", 0, "0.5", "1", "1.5"], "bot": ["mL", 0, "500", "1,000", "1,500"], "at": [0, 0.5, 1, 1.5]}],
     ["Draw a bar with 3 equal parts. Each part is 1 jug: 1,500 mL.", {"k": "bar", "rows": [{"top": "?", "n": [3, 1500, "1,500 mL", "o"]}]}],
     ["So multiply 1,500 by 3. Write the answer in mL.", "="]
+   ],
+   "write": [
+    {"k": "dline", "top": ["L", 0, "0.5", "1", "1.5"], "bot": ["mL", 0, "500", "1,000", "1,500"], "at": [0, 0.5, 1, 1.5]},
+    {"k": "bar", "rows": [{"top": "?", "n": [3, 1500, "1,500 mL", "o"]}]},
+    {"k": "bar", "rows": [{"top": "4,500 mL", "n": [3, 1500, "1,500 mL", "o"]}]}
    ]
   }
  },
@@ -332,7 +341,8 @@
     ["The numbers under the line are grams. 1,000 g is 1 kg. The box is between 4 kg and 5 kg.", {"k": "line", "lo": 0, "hi": 5000, "step": 1000, "pts": [[1000, "1 kg", "g"], [2000, "2 kg", "g"], [3000, "3 kg", "g"], [4000, "4 kg", "g"], [5000, "5 kg", "g"]]}],
     ["So add 3,500 and 700 to get the grams. Divide by 1,000 to get the kilograms.", {"k": "eq", "rows": ["3,500 + 700 = ? g", "? g ÷ 1,000 = ? kg"]}]
    ]
-  }
+  },
+  "fill": ["4,200", "4,200", "4.2"]
  },
  "youdo-4": {
   "goal": "We find: how much rain Dalal collects in all.",
@@ -359,6 +369,11 @@
     ["Change 1/4 L to mL. Cut 1,000 mL into 4 equal parts: 1,000 ÷ 4 = 250.", {"k": "bar", "rows": [{"top": "1 L = 1,000 mL", "n": [4, 250, "250", "g"], "shade": 1, "under": [[0, 0, "1/4 L"]]}]}],
     ["Draw a bar for the 2 days: 220 mL and 250 mL, side by side.", {"k": "bar", "rows": [{"top": "?", "parts": [[220, "Monday: 220", "o"], [250, "Tuesday: 250", "g"]]}]}],
     ["So put the 2 parts together: 220 + 250. Write how many mL in all.", "="]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "1 L = 1,000 mL", "n": [4, 250, "250", "g"], "shade": 1, "under": [[0, 0, "1/4 L"]]}]},
+    {"k": "bar", "rows": [{"top": "?", "parts": [[220, "Monday: 220", "o"], [250, "Tuesday: 250", "g"]]}]},
+    {"k": "bar", "rows": [{"top": "470 mL", "parts": [[220, "Monday: 220", "o"], [250, "Tuesday: 250", "g"]]}]}
    ]
   }
  },
@@ -390,7 +405,8 @@
     ["Look at the choices. Some are in g and some are in kg. 1,000 g is 1 kg.", {"k": "cards", "items": ["a) 2 kg", "b) 1,208 g", "c) 9.2 kg", "d) 2,000 kg"]}],
     ["So add 1,200 and 800. Change the total to kg. Circle the choice that matches.", [{"k": "bar", "rows": [{"top": "?", "parts": [[1200, "1,200 g", "o"], [800, "800 g", "g"]]}]}, {"k": "cards", "items": ["a) 2 kg", "b) 1,208 g", "c) 9.2 kg", "d) 2,000 kg"]}]]
    ]
-  }
+  },
+  "fill": ["2,000"]
  },
  "youdo-6": {
   "goal": "We find: the mass of the suitcase.",
@@ -452,7 +468,8 @@
     ["1 kg is 1,000 g. 360 g is less than 1 kg.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": "ends", "pts": [[360, "360 g", "o"], [1000, "1 kg", "g"]], "u": " g"}],
     ["So write the grams in kg. Divide by 1,000: each digit moves 3 places right.", {"k": "pv", "cols": "H T O . t h th", "rows": [["g", "360"], ["kg", "?.???"]]}]
    ]
-  }
+  },
+  "fill": ["0", "3", "6", "0"]
  },
  "ido-1": {
   "goal": "We find: the mass of 4 parcels in kilograms.",
@@ -487,7 +504,8 @@
     ["Find 1,000 g in the bar. 1,000 g is 1 kg.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "bar", "rows": [{"top": "1,704 g", "parts": [[1000, "1,000 g", "g"], [704, "704 g", "y"]], "under": [[0, 0, "1 kg"], [1, 1, "part of 1 kg"]]}]}]],
     ["So divide the grams by 1,000. Write the kilograms with a decimal point.", [{"k": "own", "marks": [["t", 280, 24, "1,704 g", "b", 24]], "h": 120}, {"k": "eq", "rows": ["1,704 g ÷ 1,000 = ? kg"]}]]
    ]
-  }
+  },
+  "fill": ["1.704"]
  },
  "wedo-2": {
   "goal": "We find: the length of the lion in meters.",
@@ -518,7 +536,8 @@
     ["The lion is 228 cm. Every 100 cm is 1 meter.", [{"k": "own", "marks": [["fill", 190, 6, 140, 27, "w"], ["t", 260, 20, "lion: 228 cm", "b", 22]], "h": 130}, {"k": "bar", "rows": [{"top": "228 cm", "parts": [[100, "100 cm", "o"], [100, "100 cm", "o"], [28, "28", "w"]], "under": [[0, 0, "1 m"], [1, 1, "1 m"]]}]}]],
     ["So divide the centimeters by 100. Write the meters with a decimal point.", [{"k": "own", "marks": [["fill", 190, 6, 140, 27, "w"], ["t", 260, 20, "lion: 228 cm", "b", 22]], "h": 130}, {"k": "eq", "rows": ["228 cm ÷ 100 = ? m"]}]]
    ]
-  }
+  },
+  "fill": ["228 cm", "2.28"]
  },
  "exit-0": {
   "goal": "We find: the mass of 3 parcels in kg.",

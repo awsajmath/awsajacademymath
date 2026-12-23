@@ -336,6 +336,12 @@
     ["Find the Cat row. Put your finger on the word Cat.", {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"]]}],
     ["Read the key. 1 circle is 1 child.", {"k": "own", "marks": [["path", "M42,125 h268 v47 h-268 Z", "r"]], "crop": [0, 0, 428, 176]}],
     ["So count the circles in the Cat row. Write how many children.", {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"], ["t", 152, 35, "1", "n", 24], ["t", 200, 35, "2", "n", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M42,125 h268 v47 h-268 Z", "r"]], "crop": [0, 0, 428, 176]},
+    {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"], ["t", 152, 35, "1", "n", 24], ["t", 200, 35, "2", "n", 24]]},
+    {"k": "own", "marks": [["path", "M4,6 h420 v58 h-420 Z", "r"], ["t", 152, 35, "1", "b", 30], ["t", 200, 35, "2", "b", 30], ["t", 248, 35, "3", "b", 30], ["t", 296, 35, "4", "b", 30]]}
    ]
   }
  },
@@ -370,7 +376,8 @@
     ["Go up 1 more line. Add 2 again.", {"k": "own", "marks": [["path", "M6,242 Q-24,226.0 6,210", "g"], ["path", "M-7,214 L6,210 L4,223", "g"], ["t", -36, 226.0, "+2", "g", 22], ["path", "M6,196 Q-24,180.0 6,164", "g"], ["path", "M-7,168 L6,164 L4,177", "g"], ["t", -36, 180.0, "+2", "g", 22], ["t", 37, 202, "2", "g", 26], ["t", 37, 156, "?", "r", 26]], "crop": [-66, -2, 460, 300]}],
     ["So add 2 for each line. Write a number in every box, up to the top.", {"k": "own", "marks": [["path", "M6,242 Q-24,226.0 6,210", "g"], ["path", "M-7,214 L6,210 L4,223", "g"], ["t", -36, 226.0, "+2", "g", 22], ["path", "M6,196 Q-24,180.0 6,164", "g"], ["path", "M-7,168 L6,164 L4,177", "g"], ["t", -36, 180.0, "+2", "g", 22], ["path", "M6,150 Q-24,134.0 6,118", "g"], ["path", "M-7,122 L6,118 L4,131", "g"], ["t", -36, 134.0, "+2", "g", 22], ["path", "M6,104 Q-24,88.0 6,72", "g"], ["path", "M-7,76 L6,72 L4,85", "g"], ["t", -36, 88.0, "+2", "g", 22], ["path", "M6,58 Q-24,42.0 6,26", "g"], ["path", "M-7,30 L6,26 L4,39", "g"], ["t", -36, 42.0, "+2", "g", 22], ["t", 37, 202, "2", "g", 26], ["t", 37, 156, "?", "r", 26], ["t", 37, 110, "?", "r", 26], ["t", 37, 64, "?", "r", 26], ["t", 37, 18, "?", "r", 26]], "crop": [-66, -2, 460, 300]}]
    ]
-  }
+  },
+  "fill": ["4", "6", "8", "10"]
  },
  "wedo-3": {
   "goal": "We decide: must the bars be the same width?",
@@ -431,7 +438,8 @@
     ["Check Car. The table says 6. The bar goes up to 6. It matches.", {"k": "own", "marks": [["path", "M4,104 h238 v46 h-238 Z", "r"], ["line", 338, 50.9, 442, 50.9, "r"], ["ring", 310, 34, 28, 32]], "crop": [-2, -2, 622, 298]}],
     ["So check Walk. Read the table, then read the bar. Circle the bar that does not match.", {"k": "own", "marks": [["path", "M4,154 h238 v46 h-238 Z", "r"], ["t", 558, 170, "?", "r", 26]], "crop": [-2, -2, 622, 298]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-7": {
   "goal": "We find: how many votes in all, and how many more chose Yellow than Red.",

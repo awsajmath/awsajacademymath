@@ -386,7 +386,8 @@
     ["Now the coins: 50 dh and 10 dh. Start at 50. Count on 10.", {"k": "own", "marks": [["path", "M107,0 h143 v70 h-143 Z", "o"], ["t", 160, 92, "50 + 10 = ? dh", "n", 28]], "crop": [-4, -4, 262, 116]}],
     ["So write the riyals first. Then write the dirhams.", {"k": "own", "marks": [["t", 52, 90, "QR ?", "n", 28], ["t", 178, 90, "? dh", "n", 28]], "crop": [-4, -4, 262, 110]}]
    ]
-  }
+  },
+  "fill": ["2", "60"]
  },
  "youdo-3": {
   "goal": "We find: the missing part of QR 8 and 86 dh.",
@@ -453,6 +454,7 @@
     ["5 − 2 = 3. QR 3 are left. Next, the dirhams.", [{"k": "own", "marks": [["path", "M532,0 h146 v70 h-146 Z", "o"]], "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"top": "QR 5 and 75 dh", "parts": [[250, "QR 2 and 50 dh", "g"], [325, "left: QR 3 and ? dh", "y"]]}]}]],
     ["So take 50 dh from 75 dh. Write how much is left.", [{"k": "own", "marks": [["path", "M532,0 h146 v70 h-146 Z", "o"]], "crop": [-6, -4, 692, 78], "h": 70}, {"k": "bar", "rows": [{"top": "QR 5 and 75 dh", "parts": [[250, "QR 2 and 50 dh", "g"], [325, "left: QR 3 and ? dh", "y"]]}]}]]
    ]
-  }
+  },
+  "fill": ["25"]
  }
 }

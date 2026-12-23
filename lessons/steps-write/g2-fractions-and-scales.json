@@ -85,7 +85,8 @@
     ["Count all the parts: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 166.5, 39, "3", "g", 26], ["t", 231.5, 39, "4", "g", 26]]}, {"k": "cards", "items": ["?/4"]}]],
     ["So count the blue part. Write this number at the top.", [{"k": "own", "marks": [["path", "M5,5 H68 V73 H5 Z", "r"]]}, {"k": "cards", "items": ["?/4"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "pre-0": {
   "goal": "We find: how many equal parts are in the bar.",
@@ -107,6 +108,11 @@
     ["Look at the bar. The lines cut it into equal parts.", {"k": "own"}],
     ["Touch each part and count. Start at the left: 1, 2.", {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26]]}],
     ["So keep counting to the end of the bar. Write how many equal parts.", {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 231.5, 39, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 166.5, 39, "3", "g", 26], ["t", 231.5, 39, "?", "r", 26]]},
+    {"k": "own", "marks": [["t", 36.5, 39, "1", "g", 26], ["t", 101.5, 39, "2", "g", 26], ["t", 166.5, 39, "3", "g", 26], ["t", 231.5, 39, "4", "b", 26]]}
    ]
   }
  },
@@ -131,7 +137,8 @@
     ["Count all the parts: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 47.4, 39, "1", "g", 26], ["t", 134.1, 39, "2", "g", 26], ["t", 220.8, 39, "3", "g", 26]]}, {"k": "cards", "items": ["?/3"]}]],
     ["So count only the blue parts. Write this number at the top.", [{"k": "own", "marks": [["path", "M5,5 H176 V73 H5 Z", "r"]]}, {"k": "cards", "items": ["?/3"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "ido-0": {
   "goal": "We find: the fraction at the arrow.",
@@ -161,7 +168,8 @@
     ["Start at 0. The first part is 1 fourth.", [{"k": "own", "marks": [["fill", 50, 92, 100.0, 36, "g"], ["t", 100.0, 152, "1", "g", 26]]}, {"k": "cards", "items": ["?/4"]}]],
     ["So count the parts from 0 to the arrow. Write the top number.", [{"k": "own", "marks": [["fill", 50, 92, 100.0, 36, "g"], ["t", 100.0, 152, "1", "g", 26], ["t", 300.0, 152, "?", "r", 26]]}, {"k": "cards", "items": ["?/4"]}]]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "wedo-0": {
   "goal": "We find: the fraction at the arrow.",
@@ -190,7 +198,8 @@
     ["Count all the equal parts from 0 to 1: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "2", "g", 26], ["t", 383.3, 152, "3", "g", 26]]}, {"k": "cards", "items": ["?/3"]}]],
     ["So count the parts from 0 to the arrow. Write the top number.", [{"k": "own", "marks": [["t", 116.7, 152, "?", "r", 26]]}, {"k": "cards", "items": ["?/3"]}]]
    ]
-  }
+  },
+  "fill": ["1", "1"]
  },
  "youdo-0": {
   "goal": "We find: the fraction at the arrow.",
@@ -219,7 +228,8 @@
     ["Count all the equal parts from 0 to 1: 1, 2. Write 2 at the bottom.", [{"k": "own", "marks": [["t", 150.0, 152, "1", "g", 26], ["t", 350.0, 152, "2", "g", 26]]}, {"k": "cards", "items": ["?/2"]}]],
     ["So count the parts from 0 to the arrow. Write the top number.", [{"k": "own", "marks": [["t", 150.0, 152, "?", "r", 26]]}, {"k": "cards", "items": ["?/2"]}]]
    ]
-  }
+  },
+  "fill": ["1", "1"]
  },
  "youdo-4": {
   "goal": "We decide: which fraction is at the arrow?",
@@ -248,6 +258,11 @@
     ["Count all the equal parts from 0 to 1: 1, 2, 3. Write 3 at the bottom.", [{"k": "own", "marks": [["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "2", "g", 26], ["t", 383.3, 152, "3", "g", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}]],
     ["Start at 0. The first part is 1 third.", [{"k": "own", "marks": [["fill", 50, 92, 133.33333333333334, 36, "g"], ["t", 116.7, 152, "1", "g", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}]],
     ["So count the parts from 0 to the arrow. Circle the right fraction.", [{"k": "own", "marks": [["fill", 50, 92, 133.33333333333334, 36, "g"], ["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "?", "r", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 116.7, 152, "1", "g", 26], ["t", 250.0, 152, "2", "g", 26], ["t", 383.3, 152, "3", "g", 26]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}],
+    [{"k": "own", "marks": [["fill", 50, 92, 133.3, 36, "g"], ["fill", 183.3, 92, 133.3, 36, "g"], ["t", 116.7, 152, "1", "g", 28], ["t", 250, 152, "2", "g", 28]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"]}],
+    [{"k": "own", "marks": [["fill", 50, 92, 133.3, 36, "g"], ["fill", 183.3, 92, 133.3, 36, "g"], ["t", 116.7, 152, "1", "g", 28], ["t", 250, 152, "2", "b", 30]]}, {"k": "cards", "items": ["a) 1/3", "b) 2/3", "c) 3/3"], "now": [1]}]
    ]
   }
  },
@@ -278,7 +293,8 @@
     ["Count all the equal parts from 0 to 1: 1, 2. Write 2 at the bottom.", [{"k": "own", "marks": [["t", 150.0, 115, "1", "g", 26], ["t", 350.0, 115, "2", "g", 26]]}, {"k": "cards", "items": ["?/2 m"]}]],
     ["So count the parts next to the ribbon. Write the top number.", [{"k": "own", "marks": [["t", 150.0, 115, "?", "r", 26]]}, {"k": "cards", "items": ["?/2 m"]}]]
    ]
-  }
+  },
+  "fill": ["1", "1"]
  },
  "youdo-1": {
   "goal": "We find: how long the ribbon is.",
@@ -307,7 +323,8 @@
     ["Count all the equal parts from 0 to 1: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 100.0, 115, "1", "g", 26], ["t", 200.0, 115, "2", "g", 26], ["t", 300.0, 115, "3", "g", 26], ["t", 400.0, 115, "4", "g", 26]]}, {"k": "cards", "items": ["?/4 m"]}]],
     ["So count the parts next to the ribbon. Write the top number.", [{"k": "own", "marks": [["t", 100.0, 115, "?", "r", 26]]}, {"k": "cards", "items": ["?/4 m"]}]]
    ]
-  }
+  },
+  "fill": ["1", "1"]
  },
  "wedo-1": {
   "goal": "We find: how much water is in the jug.",
@@ -337,7 +354,8 @@
     ["Start at the bottom. The first part is 1 fourth of a liter.", [{"k": "own", "marks": [["fill", 30, 265.0, 170, 65.0, "g"], ["t", 140, 297.5, "1", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]],
     ["So count the parts with water. Write the top number.", [{"k": "own", "marks": [["fill", 30, 265.0, 170, 65.0, "g"], ["t", 140, 297.5, "1", "n", 26], ["t", 140, 167.5, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["?/4 liter"]}]]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "youdo-2": {
   "goal": "We find: how much water is in the jug.",
@@ -367,7 +385,8 @@
     ["Start at the bottom. The first part is 1 third of a liter.", [{"k": "own", "marks": [["fill", 30, 243.3, 170, 86.7, "g"], ["t", 140, 286.7, "1", "n", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]],
     ["So count the parts with water. Write the top number.", [{"k": "own", "marks": [["fill", 30, 243.3, 170, 86.7, "g"], ["t", 140, 286.7, "1", "n", 26], ["t", 140, 200.0, "?", "r", 26]], "h": 260}, {"k": "cards", "items": ["?/3 liter"]}]]
    ]
-  }
+  },
+  "fill": ["2", "2"]
  },
  "wedo-2": {
   "goal": "We find: how heavy the bag is.",
@@ -396,7 +415,8 @@
     ["Count all the equal parts from 0 to 1 kg: 1, 2, 3, 4. Write 4 at the bottom.", [{"k": "own", "marks": [["t", 86.5, 137.1, "1", "g", 26], ["t", 147.1, 76.5, "2", "g", 26], ["t", 232.9, 76.5, "3", "g", 26], ["t", 293.5, 137.1, "4", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]],
     ["So count the parts from 0 to the needle. Write the top number.", [{"k": "own", "marks": [["t", 86.5, 137.1, "?", "r", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]]
    ]
-  }
+  },
+  "fill": ["1", "1"]
  },
  "youdo-3": {
   "goal": "We find: how heavy the box is.",
@@ -426,7 +446,8 @@
     ["Start at 0. The first part is 1 fourth of a kilogram.", [{"k": "own", "marks": [["path", "M130.0,180.0 L44.0,180.0 A146,146 0 0 1 86.8,76.8 L147.6,137.6 A60,60 0 0 0 130.0,180.0 Z", "g"], ["t", 86.5, 137.1, "1", "g", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]],
     ["So count the parts from 0 to the needle. Write the top number.", [{"k": "own", "marks": [["path", "M130.0,180.0 L44.0,180.0 A146,146 0 0 1 86.8,76.8 L147.6,137.6 A60,60 0 0 0 130.0,180.0 Z", "g"], ["t", 86.5, 137.1, "1", "g", 26], ["t", 232.9, 76.5, "?", "r", 26]], "h": 240}, {"k": "cards", "items": ["?/4 kg"]}]]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "wedo-3": {
   "goal": "We find: the fraction at each mark.",
@@ -456,7 +477,8 @@
     ["There are 4 equal parts. Write 4 in every bottom box.", {"k": "own", "marks": [["t", 150, 223, "4", "n", 30], ["t", 250, 223, "4", "n", 30], ["t", 350, 223, "4", "n", 30]]}],
     ["So count the parts from 0 to each mark. Write the top numbers.", {"k": "own", "marks": [["fill", 50, 92, 100, 36, "g"], ["t", 150, 223, "4", "n", 30], ["t", 250, 223, "4", "n", 30], ["t", 350, 223, "4", "n", 30], ["t", 150, 165, "?", "r", 24], ["t", 250, 165, "?", "r", 24], ["t", 350, 165, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["1", "2", "3"]
  },
  "youdo-5": {
   "goal": "We find: where 1 fourth is on the line.",
@@ -485,6 +507,11 @@
     ["Count the equal parts from 0 to 1: 1, 2, 3, 4. Each part is 1 fourth.", {"k": "own", "marks": [["t", 100, 152, "1", "g", 26], ["t", 200, 152, "2", "g", 26], ["t", 300, 152, "3", "g", 26], ["t", 400, 152, "4", "g", 26]]}],
     ["1/4 means 1 of the 4 equal parts.", [{"k": "own", "h": 170}, {"k": "cards", "items": [["1/4", "1 of 4 equal parts"]]}]],
     ["So put your finger on 0. Move along 1 part. Draw the arrow there.", {"k": "own", "marks": [["dot", 50, 110, "r"], ["t", 50, 60, "start", "r", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 100, 152, "1", "g", 26], ["t", 200, 152, "2", "g", 26], ["t", 300, 152, "3", "g", 26], ["t", 400, 152, "4", "g", 26]]},
+    {"k": "own", "marks": [["fill", 50, 92, 100, 36, "g"], ["t", 100, 152, "1", "g", 28], ["dot", 50, 110, "r"], ["t", 50, 60, "start", "r", 24]]},
+    {"k": "own", "marks": [["fill", 50, 92, 100, 36, "g"], ["t", 100, 152, "1", "g", 28], ["arrow", 150, 44, 150, 92, "b"], ["t", 150, 24, "1/4", "b", 30]]}
    ]
   }
  },
@@ -579,7 +606,8 @@
     ["Scale C: count from 0 to the needle. It is 2 parts. Bag C is 2/4 kg.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}]],
     ["So count the parts on scale B. Then circle the heaviest bag.", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "cards", "items": [["a) A", "1/4 kg"], ["b) B", "?/4 kg"], ["c) C", "2/4 kg"]]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "exit-0": {
   "goal": "We find: how heavy the bag is.",

@@ -20,7 +20,8 @@
     ["Look at the counters. Each line is 1 more.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["col", ["cu", [[4, "b"]], {"lab": "4", "per": 11}], ["cu", [[4, "b"], [1, "y"]], {"lab": "5", "per": 11}], ["cu", [[5, "b"], [1, "y"]], {"lab": "6", "per": 11}]]]}]],
     ["So say 1 more than 6. Write it.", {"k": "own", "marks": [["path", "M39 2Q66.0 -30 93 2", "g"], ["path", "M84 -5L93 2L93 -9", "g"], ["t", 66.0, -23.9, "+1", "g", 18], ["path", "M101 2Q128.0 -30 155 2", "g"], ["path", "M146 -5L155 2L155 -9", "g"], ["t", 128.0, -23.9, "+1", "g", 18], ["path", "M163 2Q190.0 -30 217 2", "g"], ["path", "M208 -5L217 2L217 -9", "g"], ["t", 190.0, -23.9, "+1", "g", 18], ["t", 221, 33, "?", "g", 34]], "crop": [0, -34, 256, 100]}]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "warm-1": {
   "goal": "We find: the row with more.",
@@ -90,7 +91,8 @@
     ["Start at 0. Count in 10s: 10, 20, 30.", {"k": "own", "marks": [["fill", 271, 79, 38, 25, "y"], ["ring", 271, 79, 38, 25], ["t", 290, 92.0, "?", "n", 20], ["ring", 45.0, 79, 34, 25], ["ring", 83.0, 79, 34, 25], ["ring", 121.0, 79, 34, 25]]}],
     ["So count in 10s to the arrow. Write the number.", {"k": "own", "marks": [["fill", 271, 79, 38, 25, "y"], ["ring", 271, 79, 38, 25], ["t", 290, 92.0, "?", "n", 20], ["ring", 45.0, 79, 34, 25], ["ring", 83.0, 79, 34, 25], ["ring", 121.0, 79, 34, 25], ["ring", 159.0, 79, 34, 25], ["ring", 197.0, 79, 34, 25], ["ring", 235.0, 79, 34, 25]]}]
    ]
-  }
+  },
+  "fill": ["70"]
  },
  "pre-0": {
   "goal": "We find: the whole. The parts are 4 and 2.",
@@ -198,7 +200,8 @@
     ["The whole can go first. Then the 2 parts.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 150}, {"k": "gk", "p": [["bar", [["", [[5, "5", "r"], [3, "3", "y"]]]], {"top": "?"}], ["eq", "whole = part + part", 34]]}]],
     ["So write the whole first.", [{"k": "own", "marks": [["fill", 54, 2, 84, 84, "w"], ["path", "M56 44a40 40 0 1 0 80 0a40 40 0 1 0 -80 0M77 79.5L74 88M115 79.5L118 88", "n"], ["t", 96, 44, "?", "g", 40]], "h": 170}, {"k": "gk", "p": [["eq", "[?] = 5 + 3"]]}]]
    ]
-  }
+  },
+  "fill": ["8", "8"]
  },
  "wedo-0": {
   "goal": "We find: 4 + 5 = ? We know 5 + 4 = 9.",
@@ -373,7 +376,8 @@
     ["Switch the parts for the next fact. Which goes first?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["bar", [["", [[1, "?", "y"], [2, "?", "r"]]]], {"top": "3"}]]}]],
     ["So write 2 facts. Put 3 last.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] + [] = []"], ["eq", "[] + [] = []"]]}]]
    ]
-  }
+  },
+  "box": ["2", "1", "3", "1", "2", "3"]
  },
  "youdo-2": {
   "goal": "We find: 2 more facts with the whole first.",
@@ -404,7 +408,8 @@
     ["Switch the parts for the next fact. Which goes first?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["bar", [["", [[1, "?", "y"], [2, "?", "r"]]]], {"top": "3"}]]}]],
     ["So write 2 facts. Put 3 first.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] = [] + []"], ["eq", "[] = [] + []"]]}]]
    ]
-  }
+  },
+  "box": ["3", "2", "1", "3", "1", "2"]
  },
  "youdo-3": {
   "goal": "We find: a fact from the cards 6, 9, 3. The whole goes first.",
@@ -435,7 +440,8 @@
     ["The whole goes first. Then the parts.", [{"k": "own"}, {"k": "gk", "p": [["eq", "whole = part + part", 34]]}]],
     ["So write the fact. Put the whole first.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] = [] + []"]]}]]
    ]
-  }
+  },
+  "box": ["9", "6", "3"]
  },
  "exit-0": {
   "goal": "We find: 2 facts with the whole first. Parts 6 and 1, whole 7.",

@@ -230,7 +230,8 @@
     ["30 is 2 more than 28. Jump back 2.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["67", "?", "97"], "jumps": [[0, 2, "+30"], [2, 1, "− 2", "b"]], "at": [0, 25, 30]}]],
     ["So circle add or subtract. Write the total score.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["95"]
  },
  "ido-1": {
   "goal": "We find: how many cookies are left.",
@@ -262,7 +263,8 @@
     ["26 is 20 and 6. Jump back 6 more.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["?", "44", "64"], "jumps": [[2, 1, "− 20"], [1, 0, "− 6"]], "at": [38, 44, 64]}]],
     ["So circle add or subtract. Write how many cookies are left.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["38"]
  },
  "wedo-0": {
   "goal": "We find: how many riyals Nouf has.",
@@ -293,7 +295,8 @@
     ["20 is 2 more than 18. Jump forward 2.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["36", "?", "56"], "jumps": [[2, 0, "− 20"], [0, 1, "+2", "b"]], "at": [0, 4, 20]}]],
     ["So circle add or subtract. Write how much Nouf has.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["38"]
  },
  "wedo-2": {
   "goal": "We find: how many boxes the 3 factories pack altogether.",
@@ -329,7 +332,8 @@
     ["7 + 8 + 6 = 21. The ones make 21.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: 60"], [3, 5, "ones: 21"]]}]}]],
     ["So circle add or subtract. Add the tens and the ones. Write the total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["81"]
  },
  "wedo-3": {
   "goal": "We find: 62 + 29.",
@@ -358,7 +362,8 @@
     ["Jump 30 from 62. Write 92 in the first empty box.", {"k": "own", "marks": [["t", 189, 46, "92", "b", 28]]}],
     ["So go back 1 from 92. Write the last number and the answer.", {"k": "own", "marks": [["t", 189, 46, "92", "b", 28], ["t", 343, 46, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": ["91"]
  },
  "youdo-0": {
   "goal": "We find: Mo's total score.",
@@ -388,7 +393,8 @@
     ["Start at 45. 32 is 30 and 2. Jump 30, then jump 2.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["45", "75", "?"], "jumps": [[0, 1, "+30"], [1, 2, "+2"]], "at": [0, 30, 35]}]],
     ["So circle add or subtract. Write Mo's total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["77"]
  },
  "youdo-1": {
   "goal": "We find: how many cookies are left.",
@@ -418,7 +424,8 @@
     ["Start at 80. 35 is 30 and 5. Jump back 30, then jump back 5.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["?", "50", "80"], "jumps": [[2, 1, "− 30"], [1, 0, "− 5"]], "at": [44, 50, 80]}]],
     ["So circle add or subtract. Write how many cookies are left.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["45"]
  },
  "youdo-3": {
   "goal": "We find: how far Car B goes.",
@@ -448,7 +455,8 @@
     ["Start at 45. 26 is 20 and 6. Jump 20, then jump 6.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["45", "65", "?"], "jumps": [[0, 1, "+20"], [1, 2, "+6"]], "at": [0, 20, 26]}]],
     ["So circle add or subtract. Write how far Car B goes.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["71"]
  },
  "youdo-4": {
   "goal": "We find: how many dirhams are left.",
@@ -479,7 +487,8 @@
     ["40 is 1 more than 39. Jump forward 1.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["52", "?", "92"], "jumps": [[2, 0, "− 40"], [0, 1, "+1", "b"]], "at": [0, 7, 40]}]],
     ["So circle add or subtract. Write how much is left.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
-  }
+  },
+  "fill": ["53"]
  },
  "exit-0": {
   "goal": "We find: how many boxes in all.",

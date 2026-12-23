@@ -381,7 +381,8 @@
     ["Look at the numbers Mo used. They start at 0 on the wrong side of the angle.", {"k": "angle", "parts": [[40, "", "o"]], "prot": true, "from": 140}],
     ["So write the degrees of a square corner. Then write what Mo read wrong.", [{"k": "angle", "parts": [[40, "", "o"]], "prot": true, "from": 140}, {"k": "eq", "rows": ["An acute angle is less than ? °", "Mo read the wrong ?"]}]]
    ]
-  }
+  },
+  "fill": ["90", "scale"]
  },
  "wedo-1": {
   "goal": "We decide: which angles are obtuse?",

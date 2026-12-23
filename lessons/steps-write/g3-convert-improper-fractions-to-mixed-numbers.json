@@ -107,7 +107,8 @@
     ["Jump in 5s from 0. Do not go past 23.", [{"k": "own", "crop": [0, 0, 262, 118], "h": 130}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 23], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [23]}]],
     ["So write the number of jumps. After r, write how many are left over.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["4", "3"]
  },
  "pre-2": {
   "goal": "We find: how many fifths make 1 whole.",
@@ -129,7 +130,8 @@
     ["Each part is 1 fifth. Count the parts.", {"k": "own", "marks": [["t", 36, 28, "1/5", "n", 22], ["t", 96, 28, "1/5", "n", 22], ["t", 156, 28, "?", "n", 22], ["t", 216, 28, "?", "n", 22], ["t", 276, 28, "?", "n", 22]]}],
     ["So write how many fifths make 1 whole. Write it over the 5.", {"k": "own", "marks": [["ring", 68, 78, 70, 52]]}]
    ]
-  }
+  },
+  "box": ["5"]
  },
  "ido-0": {
   "goal": "We find: how many wholes and thirds are in 10/3.",
@@ -160,7 +162,8 @@
     ["Look at the last counter. It is not in a group. It is 1 third.", {"k": "own", "marks": [["ring", 238, 102, 72, 72]], "crop": [-2, -2, 458, 186]}],
     ["So write the number of groups. Then write the number of thirds left.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["3", "1"]
  },
  "ido-1": {
   "goal": "We find: 15/4 as a mixed number.",
@@ -190,7 +193,8 @@
     ["Look at the last bar. It is not full. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 158, 328, 48]], "crop": [-6, -6, 720, 220]}],
     ["So write the number of full bars. Then write how many fourths are in the last bar.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["3", "3"]
  },
  "ido-2": {
   "goal": "We find: 17/5 as a mixed number.",
@@ -221,7 +225,8 @@
     ["The number of groups is the whole number. The remainder is the top of the fraction.", {"k": "own", "marks": [["arrow", 674, 93, 650, 160, "r"], ["arrow", 824, 93, 748, 144, "r"]], "crop": [-6, -4, 892, 262]}],
     ["So divide 17 by 5. Then write the mixed number.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["3", "2", "3", "2"]
  },
  "wedo-0": {
   "goal": "We find: how many wholes and fifths are in 12/5.",
@@ -252,7 +257,8 @@
     ["Look at the last row. These counters do not make a group of 5.", {"k": "own", "marks": [["ring", 8, 188, 132, 68]], "crop": [-6, -6, 352, 276]}],
     ["So write the number of groups. Then write the number of fifths left.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["2", "2"]
  },
  "wedo-1": {
   "goal": "We find: 13/6 as a mixed number.",
@@ -282,7 +288,8 @@
     ["Look at the last bar. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 106, 338, 48]], "crop": [-6, -6, 732, 168]}],
     ["So write the number of full bars. Then write how many sixths are in the last bar.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["2", "1"]
  },
  "wedo-2": {
   "goal": "We find: 10/4 as a mixed number.",
@@ -313,7 +320,8 @@
     ["Go on from 2 to 10/4. Count the small spaces after 2.", {"k": "own", "marks": [["ring", 458, 2, 120, 48]], "crop": [0, -92, 712, 236]}],
     ["So write the whole number before the point. Then write the fourths after it.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["2", "2"]
  },
  "youdo-0": {
   "goal": "We find: 7/3 as a mixed number.",
@@ -342,6 +350,12 @@
     ["Circle 3 counters. 3 thirds make 1 whole.", [{"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"]], "crop": [-6, -4, 560, 96]}, {"k": "frac", "items": [[3, 3, "3/3 = 1"]]}]],
     ["Count 3 more counters. Can you circle another group?", {"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"]], "crop": [-6, -4, 560, 96]}],
     ["So count your groups. Then count the thirds left. Write the mixed number.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"]], "crop": [-6, -4, 560, 96]}, {"k": "frac", "items": [[3, 3, "3/3 = 1"]]}],
+    {"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"], ["path", "M260 6 H424 Q448 6 448 44 Q448 82 424 82 H260 Q236 82 236 44 Q236 6 260 6 Z", "r"]], "crop": [-6, -4, 560, 96]},
+    {"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"], ["path", "M260 6 H424 Q448 6 448 44 Q448 82 424 82 H260 Q236 82 236 44 Q236 6 260 6 Z", "r"], ["ring", 468, 8, 72, 72]], "crop": [-6, -4, 560, 96]},
+    {"k": "own", "marks": [["path", "M30 6 H194 Q218 6 218 44 Q218 82 194 82 H30 Q6 82 6 44 Q6 6 30 6 Z", "r"], ["path", "M260 6 H424 Q448 6 448 44 Q448 82 424 82 H260 Q236 82 236 44 Q236 6 260 6 Z", "r"], ["t", 355, 165, "2", "b", 44], ["t", 448, 138.5, "1", "b", 34]]}
    ]
   }
  },
@@ -405,7 +419,8 @@
     ["Jump in 4s to 18. Each jump is 1 whole cake. How many jumps fit?", [{"k": "own", "crop": [-6, -6, 226, 100], "h": 120}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 18], "jumps": [[0, 4, "1 cake"], [4, 8, "1 cake"]], "ring": [18]}]],
     ["So write the number of whole cakes. Then write how many fourths are left.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["4", "2"]
  },
  "youdo-2": {
   "goal": "We find: 11/3 as a mixed number.",
@@ -435,7 +450,8 @@
     ["Look at the last bar. It is not full. Count only the blue parts.", {"k": "own", "marks": [["ring", 2, 146, 328, 44]], "crop": [-6, -6, 400, 200]}],
     ["So write the number of full bars. Then write how many thirds are in the last bar.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["3", "2"]
  },
  "youdo-4": {
   "goal": "We find: 23/6 as a mixed number.",
@@ -466,7 +482,8 @@
     ["The number of groups is the whole number. The remainder is the top of the fraction.", {"k": "own", "marks": [["arrow", 312, 93, 288, 160, "r"], ["arrow", 462, 93, 386, 144, "r"]]}],
     ["So divide 23 by 6. Then write the mixed number.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["3", "5", "3", "5"]
  },
  "youdo-5": {
   "goal": "We find: the finished mixed number for 19/8.",
@@ -474,7 +491,7 @@
    "19 ÷ 8: count in 8s: 8, 16. That is 2 wholes.",
    "19 − 16 = 3. 3 eighths are left.",
    "The parts stay eighths. d) has nineteenths, not eighths.",
-   "c) is the same amount, but it is not finished: 11/8 is more than 1 whole.",
+   "c) has only 1 whole. 19/8 has 2 wholes.",
    "So 19/8 = 2 3/8. Circle a)."
   ],
   "why": "The denominator tells the size of the parts. It does not change.",
@@ -494,12 +511,19 @@
    "see": [
     ["Look at 19/8. Then read the 4 choices.", {"k": "own"}],
     ["The pieces are eighths. Look for a choice that does not have eighths.", {"k": "own", "marks": [["ring", 226, 254, 176, 92]], "crop": [-4, -4, 412, 360]}],
-    ["Look at c). It is the same amount as 19/8. Can the 11/8 make 1 more whole?", [{"k": "own", "marks": [["ring", 2, 254, 180, 92]], "crop": [-4, 132, 412, 224], "h": 130}, {"k": "frac", "items": [[11, 8, "11/8"]]}]],
+    ["Look at c). It is 1 whole and 3 eighths. Count the eighths. Are there 19?", [{"k": "own", "marks": [["ring", 2, 254, 152, 92]], "crop": [-4, 132, 412, 224], "h": 130}, {"k": "frac", "items": [[11, 8, "1 3/8"]]}]],
     ["Divide to check a) and b). Jump in 8s to 19. How many jumps fit?", [{"k": "own", "crop": [-4, 132, 412, 112], "h": 110}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 19], "jumps": [[0, 8, "8"]], "ring": [19]}]],
     ["So make all the wholes. Count the eighths left. Circle the answer.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "crop": [-4, -4, 412, 122], "h": 110}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 16, 19], "jumps": [[0, 8, "8"], [8, 16, "8"]], "ring": [19]}],
+    [{"k": "own", "crop": [-4, -4, 412, 122], "h": 110}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 16, 19], "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 19, "3"]], "ring": [19]}],
+    {"k": "own", "marks": [["ring", 226, 254, 176, 92]], "crop": [-4, -4, 412, 360]},
+    {"k": "own", "marks": [["ring", 2, 254, 152, 92]], "crop": [-4, -4, 412, 360]},
+    {"k": "own", "marks": [["fill", 240, 20, 60, 80, "w"], ["t", 283, 59, "2 3/8", "b", 44], ["path", "M16 142h124q14 0 14 14v64q0 14 -14 14h-124q-14 0 -14 -14v-64q0 -14 14 -14Z", "b"]], "crop": [-4, -4, 412, 360]}
    ]
   },
-  "note": "c) 1 11/8 has the same value as 19/8, but it is not a finished mixed number: 11/8 is more than 1 whole."
+  "note": "c) 1 3/8 = 11/8. This is less than 19/8. It has 1 whole, but 19/8 has 2 wholes."
  },
  "youdo-7": {
   "goal": "We find: the fractions that are equal to a whole number.",
@@ -569,7 +593,8 @@
     ["So circle Yes or No for Amir. Write why. Then write the mixed number.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "note": "4 8/6 has the same value as 32/6. It is not finished, because the fraction part is more than 1 whole."
+  "note": "4 8/6 has the same value as 32/6. It is not finished, because the fraction part is more than 1 whole.",
+  "box": ["5", "2"]
  },
  "youdo-3": {
   "goal": "We decide: did Khadija finish the mixed number for 22/5?",
@@ -600,7 +625,8 @@
     ["So circle Yes or No for Khadija. Write why. Then write the mixed number.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "note": "3 7/5 has the same value as 22/5. It is not finished, because the fraction part is more than 1 whole."
+  "note": "3 7/5 has the same value as 22/5. It is not finished, because the fraction part is more than 1 whole.",
+  "box": ["4", "2"]
  },
  "exit-0": {
   "goal": "We find: 11/4 as a mixed number.",

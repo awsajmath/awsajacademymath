@@ -337,7 +337,8 @@
     ["Look: the same numbers, first in ones, then in tens.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["1 one + 7 ones = ? ones", "1 ten + 7 tens = ? tens"]}]],
     ["So write the 2 wholes.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["1 + 7 = ?", "10 + 70 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["8", "80", "8", "80"]
  },
  "youdo-2": {
   "goal": "We find: 6 + 2 and 60 + 20.",
@@ -370,7 +371,8 @@
     ["Look: the same numbers, first in ones, then in tens.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["6 ones + 2 ones = ? ones", "6 tens + 2 tens = ? tens"]}]],
     ["So write the 2 wholes.", [{"k": "own", "marks": [["t", 65, 30, "?", "b", 22], ["t", 219, 30, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["6 + 2 = ?", "60 + 20 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["8", "80", "8", "80"]
  },
  "ido-1": {
   "goal": "We find: 7 − 1 and 70 − 10.",
@@ -404,7 +406,8 @@
     ["Start at 70. Jump back 1 ten. Where do you land?", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22], ["path", "M187 1H331V145H187Z", "r"]], "crop": [-6, -6, 344, 158], "h": 170}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 70, 100], "ask": [60], "jumps": [[70, 60, "− 10"]]}]],
     ["So write both missing parts.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["7 − 1 = ?", "70 − 10 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6", "60", "6", "60"]
  },
  "exit-0": {
   "goal": "We find: 6 + 3 and 60 + 30.",

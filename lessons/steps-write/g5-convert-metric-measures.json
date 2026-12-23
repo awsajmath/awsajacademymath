@@ -63,7 +63,26 @@
    "Small to big: divide."
   ],
   "answer": "2 km = 2,000 m and 600 cm = 6 m.",
-  "pic": {"fp": "14yzqmn", "first": true, "see": [["Look at the units. km to m is big to small. cm to m is small to big.", {"k": "cards", "items": [["1 km", "1,000 m"], ["1 m", "100 cm"]]}], ["2 km: × 1,000. Each digit moves 3 places left. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "?,???"]], "move": [0, 1]}], ["The 2 is in the thousands place. It is 2,000 m.", {"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "2,000"]], "move": [0, 1]}], ["600 cm: ÷ 100. Each digit moves 2 places right. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "?"]], "move": [0, 1]}], ["The 6 is in the ones place. It is 6 m.", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "6"]], "move": [0, 1]}], ["So 2 km = 2,000 m and 600 cm = 6 m.", [{"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "2,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "6"]], "move": [0, 1]}]]], "w": [0, 1, 2, 3, 4, 5]}
+  "pic": {
+   "fp": "14yzqmn",
+   "first": true,
+   "see": [
+    ["Look at the units. km to m is big to small. cm to m is small to big.", {"k": "cards", "items": [["1 km", "1,000 m"], ["1 m", "100 cm"]]}],
+    ["2 km: × 1,000. Each digit moves 3 places left. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "?,???"]], "move": [0, 1]}],
+    ["The 2 is in the thousands place. It is 2,000 m.", {"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "2,000"]], "move": [0, 1]}],
+    ["600 cm: ÷ 100. Each digit moves 2 places right. How many m?", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "?"]], "move": [0, 1]}],
+    ["The 6 is in the ones place. It is 6 m.", {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "6"]], "move": [0, 1]}],
+    ["So 2 km = 2,000 m and 600 cm = 6 m.", [{"k": "pv", "cols": "Th H T O", "rows": [["km", "2"], ["m", "2,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["cm", "600"], ["m", "6"]], "move": [0, 1]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
  },
  "youdo-3": {
   "goal": "We find: 2.5 kg = ? g and 0.5 L = ? mL and 1.25 m = ? cm.",
@@ -182,7 +201,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["0.6"]
  },
  "wedo-2": {
   "goal": "We decide: <, > or = for each pair.",
@@ -212,7 +232,8 @@
     ["1 m is 100 cm. Mark 100 cm and 101 cm.", {"k": "line", "lo": 98, "hi": 103, "step": 1, "pts": [[100, "1 m", "o"], [101, "101 cm", "g"]]}],
     ["So compare the numbers in each pair. Write the 3 signs.", {"k": "eq", "rows": ["15 cm ? 150 cm", "5,100 mL ? 5,100 mL", "101 cm ? 100 cm"]}]
    ]
-  }
+  },
+  "fill": ["<", "=", ">"]
  },
  "wedo-3": {
   "goal": "We decide: m to km, multiply by 1,000?",
@@ -247,7 +268,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["÷", "÷"]
  },
  "youdo-6": {
   "goal": "We find: the car's mass in kg, then in g.",
@@ -277,6 +299,12 @@
     ["Step 1: 1.3 × 1,000. Each digit moves 3 places left.", {"k": "pv", "cols": "Th H T O . t", "rows": [["t", "1.3"], ["kg", "1,300"]], "move": [0, 1]}],
     ["Step 2: 1,300 × 1,000. The 1 moves 3 places left, from Th to M.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "?,???,???"]], "ring": [[0, "Th"]], "hl": ["M"]}],
     ["So move the 3 too, and fill the empty places with 0. Write the kg and the g.", {"+": 1, "ring": [[0, "H"]], "hl": ["HTh"]}]
+   ],
+   "write": [
+    {"k": "story", "nums": ["1.3 t", "1 t = 1,000 kg"], "q": "What is the mass in kg? In g?"},
+    {"k": "pv", "cols": "Th H T O . t", "rows": [["t", "1.3"], ["kg", "1,300"]], "move": [0, 1]},
+    {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "?,???,???"]], "ring": [[0, "Th"]], "hl": ["M"]},
+    {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "1,300,000"]], "ring": [], "hl": []}
    ]
   }
  },
@@ -325,7 +353,8 @@
     ["1 cm is 10 mm, so 5 cm is 50 mm. Mark 50 mm and 60 mm.", {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "5 cm", "g"], [60, "60 mm", "o"]], "u": ""}],
     ["So compare the numbers in each pair. Write the 3 signs.", {"k": "eq", "rows": ["300 m ? 1,000 m", "4,200 g ? 4,200 g", "60 mm ? 50 mm"]}]
    ]
-  }
+  },
+  "fill": ["<", "=", ">"]
  },
  "youdo-5": {
   "goal": "We decide: which equal 1.5 m?",
@@ -386,7 +415,8 @@
     ["Draw Amir's way: × 1,000. Each digit moves 3 places left.", {"k": "pv", "cols": "Th H T O . t h", "rows": [["m", "1.05"], ["mm", "?,???"]], "hl": ["Th"], "ring": [[0, "O"]]}],
     ["So find both answers. Are they the same? Circle who is right.", [{"k": "mach", "in": "1.05", "ops": ["× 100", "× 10"], "mid": ["105"], "out": "?"}, {"k": "mach", "in": "1.05", "ops": ["× 1,000"], "out": "?"}]]
    ]
-  }
+  },
+  "fill": ["1,050", "1,050"]
  },
  "pre-2": {
   "goal": "We decide: which is longest: 1 cm, 1 m or 1 mm?",
@@ -437,6 +467,12 @@
     ["Write 3.4 in the chart: 3 ones and 4 tenths.", {"k": "pv", "cols": "Th H T O . t", "rows": ["3.4"]}],
     ["× 1,000 moves each digit 3 places left. Count from the ones: tens, hundreds, thousands.", {"k": "pv", "cols": "Th H T O . t", "rows": [["", "3.4"], ["× 1,000", "?,???"]], "hl": ["Th"], "ring": [[0, "O"]]}],
     ["So move the 4 three places too. Fill the empty places with 0. Circle the number.", {"+": 1, "hl": ["H"], "ring": [[0, "t"]]}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "Th H T O . t", "rows": ["3.4"]},
+    {"k": "pv", "cols": "Th H T O . t", "rows": [["", "3.4"], ["× 1,000", "?,???"]], "hl": ["Th"], "ring": [[0, "O"]]},
+    {"k": "pv", "cols": "Th H T O . t", "rows": [["", "3.4"], ["× 1,000", "3,4??"]], "hl": ["Th", "H"], "ring": []},
+    [{"k": "pv", "cols": "Th H T O . t", "rows": [["", "3.4"], ["× 1,000", "3,400"]], "hl": [], "ring": []}, {"k": "cards", "items": ["340", "3,400", "34,000"]}]
    ]
   }
  },
@@ -494,6 +530,12 @@
     ["Write 2,500 in the chart: 2 thousands and 5 hundreds.", {"k": "pv", "cols": "Th H T O", "rows": ["2,500"]}],
     ["÷ 100 moves each digit 2 places right. The 2 moves from Th to T.", {"k": "pv", "cols": "Th H T O", "rows": [["", "2,500"], ["÷ 100", "??"]], "hl": ["T"], "ring": [[0, "Th"]]}],
     ["So move the 5 two places right too. Circle the number.", {"+": 1, "hl": ["O"], "ring": [[0, "H"]]}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "Th H T O", "rows": ["2,500"]},
+    {"k": "pv", "cols": "Th H T O", "rows": [["", "2,500"], ["÷ 100", "??"]], "hl": ["T"], "ring": [[0, "Th"]]},
+    {"k": "pv", "cols": "Th H T O", "rows": [["", "2,500"], ["÷ 100", "2?"]], "hl": ["T", "O"], "ring": [[0, "H"]]},
+    [{"k": "pv", "cols": "Th H T O", "rows": [["", "2,500"], ["÷ 100", "25"]], "hl": [], "ring": []}, {"k": "cards", "items": ["2.5", "25", "250"]}]
    ]
   }
  },

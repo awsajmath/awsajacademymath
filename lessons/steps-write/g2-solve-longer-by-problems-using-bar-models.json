@@ -147,7 +147,8 @@
     5,
     5
    ]
-  }
+  },
+  "fill": ["17"]
  },
  "wedo-0": {
   "goal": "We find: how much longer Omar's stick is.",
@@ -189,7 +190,8 @@
     5,
     5
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "youdo-4": {
   "goal": "We find: how much longer Noor's rope is.",
@@ -231,7 +233,8 @@
     5,
     5
    ]
-  }
+  },
+  "fill": ["27"]
  },
  "wedo-3": {
   "goal": "We find: how much longer the table is.",
@@ -276,7 +279,8 @@
     6,
     6
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "youdo-0": {
   "goal": "We find: how much longer the pencil is.",
@@ -309,7 +313,8 @@
     ["The first jump is 2. Now jump from 10 to 15. How far is it?", [{"k": "own", "marks": [["ring", 231.3, 6, 112.7, 54]], "h": 130}, {"k": "line", "lo": 5, "hi": 20, "step": 1, "lab": [8, 10, 15], "jumps": [[8, 10, "2"], [10, 15, "?"]]}]],
     ["So add the 2 jumps, 2 and 5. Write how many cm.", [{"k": "own", "marks": [["ring", 231.3, 6, 112.7, 54]], "h": 130}, {"k": "line", "lo": 5, "hi": 20, "step": 1, "lab": [8, 10, 15], "jumps": [[8, 10, "2"], [10, 15, "5"]]}]]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "youdo-2": {
   "goal": "We find: how much longer the red ribbon is.",
@@ -340,7 +345,8 @@
     ["Find 50 − 20 = ? Count on in tens. This is 1 jump of 10.", [{"k": "own", "marks": [["ring", 198, 6, 146, 54]], "h": 130}, {"k": "line", "lo": 10, "hi": 60, "step": 5, "lab": [20, 30, 50], "jumps": [[20, 30, "10"]]}]],
     ["So keep jumping 10 to 50. Count the tens. Write how many cm.", [{"k": "own", "marks": [["ring", 198, 6, 146, 54]], "h": 130}, {"k": "line", "lo": 10, "hi": 60, "step": 5, "lab": [20, 30, 50], "jumps": [[20, 30, "10"], [30, 50, "?"]]}]]
    ]
-  }
+  },
+  "fill": ["30", "20"]
  },
  "youdo-5": {
   "goal": "We find: how long Yusuf's ribbon is.",
@@ -373,6 +379,12 @@
     ["You land on 40. 7 and how many more make 9?", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"]]}]],
     ["7 and 2 make 9. Jump back 2 more from 40.", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "ask": [38]}]],
     ["So write the number where you land. That is Yusuf's ribbon.", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "ask": [38]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 98, 6, 198, 54]]}, {"k": "eq", "rows": ["? + 9 = 47"]}],
+    [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"]]}],
+    [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "ask": [38]}],
+    [{"k": "own", "h": 130, "marks": [["ring", 98, 6, 198, 54], ["fill", 172, 10, 50, 46, "w"], ["t", 197, 33, "38", "b", 28]]}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "pts": [[38, "38", "b"]]}, {"k": "gk", "p": [["eq", "47 − 9 = {b:38}", 30]]}]
    ]
   }
  },
@@ -405,6 +417,12 @@
     ["Blue is longer. It is as long as red, and 15 more. Put the 2 parts together.", [{"k": "own", "marks": [["path", "M262.7,2 V140", "r"]]}, {"k": "eq", "rows": ["30 + 15 = ?"]}]],
     ["Start at 30. Jump 10. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30], "jumps": [[30, 40, "10"]], "ask": [40]}]],
     ["So jump the last 5 from 40. Write how many inches.", [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 40], "jumps": [[30, 40, "10"], [40, 45, "5"]], "ask": [45]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M262.7,2 V140", "r"]]}, {"k": "eq", "rows": ["30 + 15 = ?"]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30], "jumps": [[30, 40, "10"]], "ask": [40]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 40], "jumps": [[30, 40, "10"], [40, 45, "5"]], "ask": [45]}],
+    [{"k": "bar", "rows": [{"lab": "red", "parts": [[30, "30", "r"], [15, "15", "w", "d"]]}, {"lab": "blue", "parts": [[45, "45", "b"]]}]}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 40, 45], "jumps": [[30, 40, "10"], [40, 45, "5"]], "ring": [45]}, {"k": "gk", "p": [["eq", "30 + 15 = {b:45}", 32]]}]
    ]
   }
  },
@@ -443,6 +461,12 @@
     3,
     4,
     4
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M238.9,2 V140", "r"]]}, {"k": "eq", "rows": ["24 + 18 = ?"]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"]]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"], [34, 42, "8"]], "ask": [42]}],
+    [{"k": "own", "h": 130, "marks": [["fill", 196, 86, 50, 46, "w"], ["fill", 196, 86, 50, 46, "y"], ["t", 221, 109, "42", "b", 28]]}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"], [34, 42, "8"]], "pts": [[42, "42", "b"]]}, {"k": "gk", "p": [["eq", "24 + 18 = {b:42}", 30]]}]
    ]
   }
  },
@@ -485,7 +509,8 @@
     5,
     5
    ]
-  }
+  },
+  "fill": ["73", "73"]
  },
  "exit-1": {
   "goal": "We find: how long the rug is.",
@@ -516,6 +541,12 @@
     ["The rug is longer. It is as long as the mat, and 26 more. Put the 2 parts together.", [{"k": "own", "marks": [["path", "M247.5,2 V140", "r"]]}, {"k": "eq", "rows": ["40 + 26 = ?"]}]],
     ["Start at 40. Jump 20. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40], "jumps": [[40, 60, "20"]], "ask": [60]}]],
     ["So jump the last 6 from 60. Write how many inches.", [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 60], "jumps": [[40, 60, "20"], [60, 66, "6"]], "ask": [66]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M247.5,2 V140", "r"]]}, {"k": "eq", "rows": ["40 + 26 = ?"]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40], "jumps": [[40, 60, "20"]], "ask": [60]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 60], "jumps": [[40, 60, "20"], [60, 66, "6"]], "ask": [66]}],
+    [{"k": "bar", "rows": [{"lab": "mat", "parts": [[40, "40", "b"], [26, "26", "w", "d"]]}, {"lab": "rug", "parts": [[66, "66", "g"]]}]}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 60, 66], "jumps": [[40, 60, "20"], [60, 66, "6"]], "ring": [66]}, {"k": "gk", "p": [["eq", "40 + 26 = {b:66}", 32]]}]
    ]
   }
  },
@@ -550,7 +581,8 @@
     ["Find 9 − 5 = ? Count on from 5. This is 1 jump of 1 inch.", {"k": "own", "marks": [["path", "M244,82 Q264.0,58 284,82", "g"], ["path", "M273.0,73 L284,82 L286.0,69", "g"], ["t", 264.0, 50, "1", "g", 20]]}],
     ["So keep jumping from 6 to 9. Count all the jumps. Write how many inches.", {"k": "own", "marks": [["path", "M244,82 Q264.0,58 284,82", "g"], ["path", "M273.0,73 L284,82 L286.0,69", "g"], ["t", 264.0, 50, "1", "g", 20], ["t", 344.0, 59, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "wedo-1": {
   "goal": "We find: how much longer the straw is than the eraser.",
@@ -583,7 +615,8 @@
     ["Find 7 − 2 = ? Count on from 2. This is 1 jump of 1 inch.", {"k": "own", "marks": [["path", "M124,82 Q144.0,58 164,82", "g"], ["path", "M153.0,73 L164,82 L166.0,69", "g"], ["t", 144.0, 50, "1", "g", 20]]}],
     ["So keep jumping from 3 to 7. Count all the jumps. Write how many inches.", {"k": "own", "marks": [["path", "M124,82 Q144.0,58 164,82", "g"], ["path", "M153.0,73 L164,82 L166.0,69", "g"], ["t", 144.0, 50, "1", "g", 20], ["t", 244.0, 59, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-1": {
   "goal": "We find: how much longer the marker is than the eraser.",
@@ -616,7 +649,8 @@
     ["Find 6 − 2 = ? Count on from 2. This is 1 jump of 1 inch.", {"k": "own", "marks": [["path", "M124,82 Q144.0,58 164,82", "g"], ["path", "M153.0,73 L164,82 L166.0,69", "g"], ["t", 144.0, 50, "1", "g", 20]]}],
     ["So keep jumping from 3 to 6. Count all the jumps. Write how many inches.", {"k": "own", "marks": [["path", "M124,82 Q144.0,58 164,82", "g"], ["path", "M153.0,73 L164,82 L166.0,69", "g"], ["t", 144.0, 50, "1", "g", 20], ["t", 224.0, 59, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-3": {
   "goal": "We find: how far Ali runs.",
@@ -657,7 +691,8 @@
     5,
     5
    ]
-  }
+  },
+  "fill": ["37"]
  },
  "exit-0": {
   "goal": "We find: how much longer the black ribbon is.",

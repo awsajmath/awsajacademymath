@@ -288,6 +288,12 @@
     ["Put 3 tenths in the chart. Put 0.03 under it. Is the 3 in the same place?", {"k": "pv", "cols": "O . t h", "rows": [["3 tenths", "0.3"], ["0.03", "0.03"]], "hl": ["t"]}],
     ["Write 1.07 in the chart. Look at the place of the 1 and the place of the 7.", {"k": "pv", "cols": "O . t h", "rows": ["1.07"], "ring": [[0, "O"], [0, "h"]]}],
     ["So circle True or False for each one.", {"k": "cards", "items": ["0.5 = 0.50", "3 tenths = 0.03", "1.07 = 1 one and 7 hundredths"], "w": 1}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h", "rows": ["0.5", "0.50"], "hl": ["h"]},
+    {"k": "pv", "cols": "O . t h", "rows": [["3 tenths", "0.3"], ["0.03", "0.03"]], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t h", "rows": ["1.07"], "ring": [[0, "O"], [0, "h"]]},
+    {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["0.5 = 0.50", "True"], ["3 tenths = 0.03", "False"], ["1.07 = 1 one and 7 hundredths", "True"]]}
    ]
   }
  },
@@ -343,7 +349,8 @@
     ["Each part is 1 tenth of the bar. Look at the shaded parts.", {"k": "own", "marks": [["t", 18.6, 26, "1/10", "n", 28], ["t", 47.8, 26, "1/10", "n", 28], ["t", 77.0, 26, "1/10", "n", 28], ["path", "M4,4 L91.6,4 L91.6,48 L4,48 Z", "y"]], "crop": [-4, -4, 308, 60]}],
     ["So write the shaded parts on top. Write all the parts under the line.", [{"k": "own", "marks": [["path", "M4,4 L91.6,4 L91.6,48 L4,48 Z", "y"]], "crop": [-4, -4, 308, 60]}, {"k": "eq", "rows": [["?/?", "shaded parts over all the parts"]]}]]
    ]
-  }
+  },
+  "fill": ["3", "10"]
  },
  "ido-0": {
   "goal": "We find: how much of the square is shaded, as a decimal.",
@@ -374,7 +381,8 @@
     ["Look at the next column. It is not full. Count its shaded squares. Each one is 1 hundredth.", {"k": "own", "marks": [["path", "M70,4 L92,4 L92,114 L70,114 Z", "y"], ["t", 316, 59, "? hundredths", "n", 22], ["arrow", 244, 59, 96, 59, "n"]], "crop": [-6, -8, 400, 244]}],
     ["So write the tenths, then the hundredths, after the decimal point.", [{"k": "own", "marks": [["path", "M4,4 L70,4 L70,224 L4,224 Z", "y"], ["path", "M70,4 L92,4 L92,114 L70,114 Z", "y"]], "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"]}]]
    ]
-  }
+  },
+  "fill": ["3", "5"]
  },
  "wedo-0": {
   "goal": "We find: the tenths and hundredths in 0.83.",
@@ -404,7 +412,8 @@
     ["Count the purple counters. These hundredths go with the 80 hundredths.", {"k": "own", "marks": [["path", "M245.5,43 L360.5,43 L360.5,167 L245.5,167 Z", "y"], ["t", 183, 186, "80 hundredths", "n", 21], ["t", 303, 186, "? hundredths", "n", 21]], "crop": [0, 0, 366, 200]}],
     ["So write the hundredths. Then write how many tenths and hundredths make 0.83.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["83 hundredths = 80 hundredths + ? hundredths", "0.83 = ? tenths and ? hundredths"], "size": 24}]]
    ]
-  }
+  },
+  "fill": ["3", "8", "3"]
  },
  "wedo-2": {
   "goal": "We decide: is Asma right that 7 ones and 2 hundredths is 7.2?",
@@ -434,7 +443,8 @@
     ["Write Asma's number, 7.2, under it. Look at the place of the 2.", [{"k": "own", "marks": [], "h": 110}, {"k": "pv", "cols": "O . t h", "rows": [["Chart", "7.?2"], ["Asma", "7.2"]], "ring": [[0, "h"], [1, "t"]]}]],
     ["So is the 2 in the same place? Circle Yes or No. Then write the number.", [{"k": "pv", "cols": "O . t h", "rows": [["Chart", "7.?2"], ["Asma", "7.2"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-3": {
   "goal": "We find: the place of A, B, C and D on the number line.",
@@ -465,6 +475,13 @@
     ["C is 0.02. It has 0 tenths. Zoom in on 0 to 0.1. Count 2 small marks.", [{"k": "own", "marks": [["fill", 34, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0, "hi": 0.1, "step": 0.01, "lab": "ends", "half": 0.05, "jumps": [], "fmt": "d1"}]],
     ["D is 0.86. Zoom in on 0.8 to 0.9. Is 0.86 before or after the halfway line?", [{"k": "own", "marks": [["fill", 523.6, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0.8, "hi": 0.9, "step": 0.01, "lab": "ends", "half": 0.85, "jumps": [], "fmt": "d1"}]],
     ["So put a dot for each number on the line. Write its letter over the dot.", [{"k": "own", "marks": [], "crop": [0, 50, 680, 130]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.53"], ["C", "0.02"], ["D", "0.86"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M34.0,100 Q64.6,54 95.2,100", "b"], ["path", "M95.2,100 Q125.8,54 156.4,100", "b"], ["path", "M156.4,100 Q187.0,54 217.6,100", "b"], ["path", "M217.6,100 Q248.2,54 278.8,100", "b"], ["t", 64.6, 62, "0.1", "b", 20], ["t", 125.8, 62, "0.1", "b", 20], ["t", 187.0, 62, "0.1", "b", 20], ["t", 248.2, 62, "0.1", "b", 20]], "crop": [0, 40, 680, 140]},
+    [{"k": "own", "marks": [["fill", 340.0, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0.5, "hi": 0.6, "step": 0.01, "lab": "ends", "half": 0.55, "jumps": [], "fmt": "d1"}],
+    [{"k": "own", "marks": [["fill", 34, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0, "hi": 0.1, "step": 0.01, "lab": "ends", "half": 0.05, "jumps": [], "fmt": "d1"}],
+    [{"k": "own", "marks": [["fill", 523.6, 104, 61.2, 32, "y"]], "crop": [0, 50, 680, 130]}, {"k": "line", "lo": 0.8, "hi": 0.9, "step": 0.01, "lab": "ends", "half": 0.85, "jumps": [], "fmt": "d1"}],
+    [{"k": "own", "marks": [["dot", 278.8, 120, "b"], ["t", 278.8, 82, "A", "b", 28], ["dot", 358.4, 120, "b"], ["t", 358.4, 82, "B", "b", 28], ["dot", 46.2, 120, "b"], ["t", 46.2, 82, "C", "b", 28], ["dot", 560.3, 120, "b"], ["t", 560.3, 82, "D", "b", 28]], "crop": [0, 50, 680, 130]}, {"k": "cards", "items": [["A", "0.4"], ["B", "0.53"], ["C", "0.02"], ["D", "0.86"]]}]
    ]
   }
  },
@@ -497,7 +514,8 @@
     ["For the smallest number, start with the smallest digit in the ones. Then use the next smallest.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]], "hl": ["O"]}]],
     ["So write both numbers. Check that you used 0, 2 and 5 in each one.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]]}]]
    ]
-  }
+  },
+  "fill": ["5", "2", "0", "0", "2", "5"]
  },
  "youdo-1": {
   "goal": "We find: the shaded part as a decimal.",
@@ -527,6 +545,7 @@
     ["Count the shaded squares. Each one is 1 hundredth.", {"k": "own", "marks": [["path", "M4,4 L26,4 L26,180 L4,180 Z", "y"], ["t", -78, 92, "? hundredths", "n", 22], ["arrow", -10, 92, 2, 92, "n"]], "crop": [-150, -8, 390, 244]}],
     ["So write the tenths digit, then the hundredths digit, in the chart.", [{"k": "own", "marks": [["path", "M4,4 L26,4 L26,180 L4,180 Z", "y"]], "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"]}]]
    ]
-  }
+  },
+  "fill": ["0", "8"]
  }
 }

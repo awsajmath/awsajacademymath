@@ -97,7 +97,8 @@
     ["Which digits are left? They are the thousands.", {"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"], ["path", "M4,38 H194 V100 H4 Z", "p"]], "crop": [-10, -8, 412, 120]}],
     ["So put a comma between the two groups. Write the number.", [{"k": "own", "marks": [["path", "M196,38 H388 V100 H196 Z", "r"], ["path", "M4,38 H194 V100 H4 Z", "p"]], "crop": [-10, -8, 412, 120], "h": 170}, {"k": "cards", "items": [["3,678,42", "Amir's commas"], ["?", "your comma"]]}]]
    ]
-  }
+  },
+  "fill": ["367,842"]
  },
  "pre-0": {
   "goal": "We find: the value of the 4 in 415,208.",
@@ -206,7 +207,8 @@
     ["200,000 is 2 hundred thousands. Write 2 in the small part.", {"k": "bar", "rows": [{"top": "5,200,000", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [2, "2", "g"]], "under": [[0, 5, "hundred thousands"]]}]}],
     ["So count all the hundred thousands. Circle True or False.", [{"k": "bar", "rows": [{"top": "5,200,000", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [2, "2", "g"]], "under": [[0, 5, "? hundred thousands"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["52"]
  },
  "youdo-0": {
   "goal": "We find: the number shown.",
@@ -471,7 +473,8 @@
     ["Put 10 hundred thousands together: 10 × 100,000 = 1,000,000.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100,000"}],
     ["So the place on the left is worth 1,000,000. Write its name.", {"k": "tab", "head": ["Place", "Worth"], "rows": [["thousands", "1,000"], ["ten thousands", "10,000"], ["hundred thousands", "100,000"], ["?", "1,000,000"]], "side": [[0, 1, "× 10"], [1, 2, "× 10"], [2, 3, "× 10"]]}]
    ]
-  }
+  },
+  "fill": ["millions"]
  },
  "pre-2": {
   "goal": "We find: the place of the first 0 in 302,530.",

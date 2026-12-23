@@ -45,7 +45,8 @@
     ["Now look at the blue flowers. How many are blue?", {"k": "own", "marks": [["ring", 8, -1, 180, 78]], "crop": [0, -3, 658, 112]}],
     ["So write the 2 numbers and the fraction. Blue flowers go on top.", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "10"]
  },
  "ido-1": {
   "goal": "We find: the fraction that is shaded.",
@@ -178,7 +179,8 @@
     ["5 + 2 = 7. Jassim gives away 7/10. Cross out 7 parts.", [{"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30], ["x", 107, 42, 14, 30], ["x", 127, 42, 14, 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "g", "x"], [1, "1/10", "g", "x"], [1, "1/10", "y"], [1, "1/10", "y"], [1, "1/10", "y"]], "under": [[0, 6, "7/10"]]}]}]],
     ["So write the fraction that is left. 10 tenths is the whole.", [{"k": "own", "marks": [["x", 7, 42, 14, 30], ["x", 27, 42, 14, 30], ["x", 47, 42, 14, 30], ["x", 67, 42, 14, 30], ["x", 87, 42, 14, 30], ["x", 107, 42, 14, 30], ["x", 127, 42, 14, 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "o", "x"], [1, "1/10", "g", "x"], [1, "1/10", "g", "x"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[7, 9, "?"]]}]}]]
    ]
-  }
+  },
+  "fill": ["3/10"]
  },
  "youdo-0": {
   "goal": "We find: the fraction that is shaded.",
@@ -256,6 +258,12 @@
     ["Look at the first box. Jump 1/10 from 3/10.", [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}]],
     ["Look at the next 2 boxes. Jump 1/10 from 5/10. Then jump 1/10 again.", [{"k": "own", "marks": [["ring", 134, 132, 34, 42], ["ring", 207, 132, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]],
     ["So write the 3 missing fractions.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}],
+    [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}],
+    [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}],
+    {"k": "own", "marks": [["fill", 203, 26, 33, 44, "w"], ["t", 219.3, 49, "4/10", "b", 50], ["fill", 135, 130, 32, 44, "w"], ["t", 150.8, 153, "6/10", "b", 50], ["fill", 208, 130, 33, 44, "w"], ["t", 224.2, 153, "7/10", "b", 50]]}
    ]
   }
  },
@@ -326,6 +334,12 @@
     ["Look at the first arrow. Count the jumps from 0: 1/10, 2/10 ...", {"k": "own", "marks": [["ring", 128, 1, 60, 92], ["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24]]}],
     ["Look at the second arrow. Halfway is 5/10. Count on from 5/10.", {"k": "own", "marks": [["ring", 256, 1, 60, 92], ["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24], ["t", 190, 142, "5/10", "b", 24]]}],
     ["So write a fraction in each box.", {"k": "own", "marks": [["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24], ["t", 190, 142, "5/10", "b", 24]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 30, 102, 62, 102, "r"]]},
+    {"k": "own", "marks": [["line", 30, 102, 62, 102, "r"], ["t", 62, 142, "1/10", "b", 24]]},
+    {"k": "own", "marks": [["ring", 128, 1, 60, 92], ["t", 62, 142, "1/10", "b", 24], ["t", 94, 142, "2/10", "b", 24]]},
+    {"k": "own", "marks": [["t", 62, 144, "1/10", "b", 26], ["t", 94, 144, "2/10", "b", 26], ["t", 126, 144, "3/10", "b", 26], ["t", 158, 144, "4/10", "b", 26], ["t", 190, 144, "5/10", "b", 26], ["t", 222, 144, "6/10", "b", 26], ["t", 254, 144, "7/10", "b", 26], ["t", 286, 144, "8/10", "b", 26], ["t", 318, 144, "9/10", "b", 26], ["t", 158, 35, "4/10", "b", 42], ["t", 286, 35, "8/10", "b", 42]]}
    ]
   }
  },
@@ -400,7 +414,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["3/10"]
  },
  "exit-1": {
   "goal": "We find: what comes next when we count in tenths.",
@@ -431,7 +446,8 @@
     ["Look at the line in tenths. Start at 9/10. Jump 1/10 more.", [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 170}, {"k": "line", "lo": 0.4, "hi": 1, "step": 0.1, "fmt": "f10", "lab": [0.5, 0.8, 0.9], "jumps": [[0.8, 0.9, "1/10"], [0.9, 1, "1/10"]], "ask": [1]}]],
     ["So write what comes next. Then write the whole number it makes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? = ?"]}]]
    ]
-  }
+  },
+  "fill": ["1", "10/10", "1"]
  },
  "warm-1": {
   "goal": "We find: what time the clock shows.",
@@ -511,7 +527,8 @@
     ["Now look at the blue parts. How many are shaded?", {"k": "own", "marks": [["ring", 2, 1, 83, 50]], "crop": [-4, -3, 170, 58]}],
     ["So write the fraction. Shaded parts go on top. All the parts go at the bottom.", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]
    ]
-  }
+  },
+  "fill": ["4", "8"]
  },
  "pre-1": {
   "goal": "We find: the fraction that is not shaded.",
@@ -536,7 +553,8 @@
     ["The white parts are not shaded. Count them.", {"k": "own", "marks": [["ring", 95, 1, 63, 50]], "crop": [-4, -3, 170, 58]}],
     ["So write the fraction. White parts go on top. All the parts go at the bottom.", [{"k": "own", "marks": [["ring", 95, 1, 63, 50]], "crop": [-4, -3, 170, 58]}, {"k": "eq", "rows": ["?/?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "5"]
  },
  "pre-2": {
   "goal": "We find: the missing part of 8/8.",
@@ -562,6 +580,7 @@
     ["4 + 3 = 7. 7/8 is colored. The whole is 8/8.", [{"k": "own", "marks": [["ring", 74, 2, 68, 68]], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"]], "under": [[0, 6, "7/8"]]}]}]],
     ["So write the missing part. It makes 8/8.", [{"k": "own", "marks": [["ring", 74, 82, 68, 68]], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "?", "w"]], "top": "8/8"}]}]]
    ]
-  }
+  },
+  "fill": ["1/8", "1/8"]
  }
 }

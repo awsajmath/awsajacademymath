@@ -263,7 +263,8 @@
     ["Put all the strips in 1 row. Add: 10 + 20 + 30 = 60.", {"k": "bar", "rows": [{"top": "60", "parts": [[10, "10", "o"], [10, "10", "g"], [10, "10", "g"], [10, "10", "p"], [10, "10", "p"], [10, "10", "p"]]}]}],
     ["So share 60 into 3 equal parts. Write how much is in 1 part.", [{"k": "bar", "rows": [{"top": "60", "parts": [[10, "10", "o"], [10, "10", "g"], [10, "10", "g"], [10, "10", "p"], [10, "10", "p"], [10, "10", "p"]]}, {"n": [3, 20, "?", "w"]}]}, {"k": "eq", "rows": ["60 ÷ 3 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["20", "20", "20", "20"]
  },
  "pre-0": {
   "goal": "We find: the coordinates of point P.",
@@ -292,7 +293,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["2", "5"]
  },
  "ido-1": {
   "goal": "We decide: what happens between 2 hours and 3 hours?",
@@ -390,6 +392,13 @@
     ["Day 1 is 8 km. Put a point above 1, at 8.", [{"k": "own", "marks": [["ring", 6, 63, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
     ["Day 2 is 6 km. Put a point. Join the 2 points with a ruler.", [{"k": "own", "marks": [["ring", 6, 119, 306, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]],
     ["So put the points for days 3, 4 and 5. Join them in order.", [{"k": "own", "marks": [["ring", 6, 175, 306, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 306, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["", "", "", "", ""], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [null, null, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [["ring", 6, 63, 306, 106]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, null, null, null], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [["ring", 6, 175, 306, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, 7, 9, 5], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["1", "2", "3", "4", "5"], "vals": [8, 6, 7, 9, 5], "max": 10, "step": 2, "xl": "Day", "yl": "Distance (km)"}]
    ]
   }
  },
@@ -426,6 +435,14 @@
     ["At 8:00 it is 20°C. Put a point above 8:00, at 20.", [{"k": "own", "marks": [["ring", 6, 63, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
     ["At 10:00 it is 24°C. Put a point. Join the 2 points with a ruler.", [{"k": "own", "marks": [["ring", 6, 119, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]],
     ["So put the points for 12:00, 14:00 and 16:00. Join them in order.", [{"k": "own", "marks": [["ring", 6, 175, 286, 166]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 6, 6, 286, 52]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [null, null, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [["ring", 6, 63, 286, 106]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, null, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [["ring", 6, 175, 286, 50]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, null, null], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [["ring", 6, 231, 286, 110]], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, 32, 28], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}],
+    [{"k": "own", "marks": [], "h": 165}, {"k": "chart", "as": "line", "cats": ["8:00", "10:00", "12:00", "14:00", "16:00"], "vals": [20, 24, 30, 32, 28], "max": 40, "step": 4, "xl": "Time", "yl": "Temperature (°C)"}]
    ]
   },
   "note": "Other scales are fine too, for example 0 to 40 in 5s."
@@ -491,7 +508,8 @@
     ["Go across from 15 to the blue line. Do not use the red line.", {"k": "own", "marks": [["arrow", 100, 232.8, 344, 232.8, "r"]]}],
     ["So go down from that point. Circle the month you meet.", [{"k": "own", "marks": [["arrow", 100, 232.8, 344, 232.8, "r"], ["arrow", 353.7, 240, 353.7, 300, "r"], ["fill", 334, 342, 40, 24, "w"], ["t", 354, 354, "?", "r", 20]], "h": 300}, {"k": "cards", "items": ["a) February", "b) April", "c) June"]}]]
    ]
-  }
+  },
+  "fill": ["Apr"]
  },
  "youdo-7": {
   "goal": "We find: what 1 square is worth, and the distance after 4 hours.",

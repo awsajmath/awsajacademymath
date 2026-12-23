@@ -296,7 +296,8 @@
     ["Go round. Touch each side one time and count: 1, 2, 3 ...", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "", "", ""], "trace": [0, 1, 2]}]}],
     ["So count to the last side. Write how many sides there are.", {"k": "shape", "shapes": [{"reg": 6, "sides": ["1", "2", "3", "4", "5", " ?"], "trace": [0, 1, 2, 3, 4, 5]}]}]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "pre-1": {
   "goal": "We find: the vertical line.",
@@ -386,6 +387,12 @@
     ["Look at the left corner. How many squares is it from the line?", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["arrow", 86, 86, 162, 86, "g"], ["t", 126, 110, "?", "g", 24]]}],
     ["It is 2 squares from the line. The matching corner is 2 squares away on the right.", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["arrow", 86, 86, 162, 86, "g"], ["t", 126, 110, "2", "g", 24], ["arrow", 166, 86, 242, 86, "g"], ["t", 206, 110, "2", "g", 24], ["dot", 246, 86, "r"]]}],
     ["So join the new corner to the 2 ends of the line. Count the sides.", {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["dot", 246, 86, "r"], ["t", 276, 86, "?", "r", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"]]},
+    {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"]]},
+    {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["arrow", 86, 86, 162, 86, "g"], ["t", 126, 110, "2", "g", 24], ["arrow", 166, 86, 242, 86, "g"], ["t", 206, 110, "2", "g", 24], ["dot", 246, 86, "r"]]},
+    {"k": "own", "marks": [["line", 166, 20, 166, 272, "b"], ["path", "M166,46 L86,86 L166,246", "r"], ["dot", 86, 86, "r"], ["dot", 246, 86, "r"], ["path", "M166,46 L246,86 L166,246", "r"], ["t", 112, 50, "1", "b", 26], ["t", 220, 50, "2", "b", 26], ["t", 104, 180, "3", "b", 26], ["t", 228, 180, "4", "b", 26]]}
    ]
   },
   "note": "Many answers are possible: a kite or a trapezoid with 2 equal slanted sides."
@@ -419,6 +426,12 @@
     ["The 2 halves match. This is 1 line of symmetry.", {"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["path", "M133,38 L223.4,103.6 L188.8,209.9 L133,209.9 Z", "r"]]}],
     ["Go to the next corner. Draw a line to the middle of its opposite side.", {"k": "own", "marks": [["dot", 223.4, 103.6, "r"], ["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]]}],
     ["So each corner gives 1 line. Count the corners. Circle a), b), c) or d).", [{"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]], "h": 230}, {"k": "cards", "items": ["a) 1", "b) 2", "c) 4", "d) 5"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 133, 38, "r"], ["line", 133, 28, 133, 219.9, "b"]]},
+    {"k": "own", "marks": [["line", 133, 28, 133, 219.9, "b"], ["path", "M133,38 L223.4,103.6 L188.8,209.9 L133,209.9 Z", "r"]]},
+    [{"k": "own", "marks": [["line", 133, 28, 133, 219.9, "b"], ["line", 232.91012694018616, 100.5084816705144, 50.389873059813844, 159.84151832948558, "b"]], "h": 230}, {"k": "cards", "items": ["a) 1", "b) 2", "c) 4", "d) 5"]}],
+    [{"k": "own", "marks": [["line", 133.0, 28.0, 133.0, 219.9, "b"], ["line", 232.9, 100.5, 50.4, 159.8, "b"], ["line", 194.7, 218.0, 81.9, 62.7, "b"], ["line", 71.3, 218.0, 184.1, 62.7, "b"], ["line", 33.1, 100.5, 215.6, 159.8, "b"]], "h": 230}, {"k": "cards", "items": ["a) 1", "b) 2", "c) 4", "d) 5"]}]
    ]
   }
  },
@@ -485,6 +498,7 @@
     ["Look at the top corner and the bottom corner. Does the red part cover the right part?", {"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"], ["ring", 182, 62, 72, 36], ["ring", 182, 182, 72, 36]]}],
     ["So finish the sentence. Tell what the 2 parts do not do.", [{"k": "own", "marks": [["path", "M195.0,80.0 L140.0,80.0 L140.0,200.0 L240.0,200.0 Z", "r"]], "h": 230}, {"k": "eq", "rows": ["The 2 parts do not ?"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["match"]
  }
 }

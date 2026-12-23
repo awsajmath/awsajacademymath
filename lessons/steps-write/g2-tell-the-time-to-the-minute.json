@@ -350,7 +350,8 @@
     ["It is 1 more. From 21 to 22 is 1 more again. We count in 1s.", {"k": "own", "marks": [["path", "M36,2 Q68.0,-50 100,2", "g"], ["path", "M89.0,-7 L100,2 L102.0,-11", "g"], ["t", 68.0, -37, "+1", "g", 20], ["path", "M100,2 Q132.0,-50 164,2", "g"], ["path", "M153.0,-7 L164,2 L166.0,-11", "g"], ["t", 132.0, -37, "+1", "g", 20]], "crop": [-6, -54, 276, 126]}],
     ["So count 1 more from 22. Write the number.", {"k": "own", "marks": [["path", "M36,2 Q68.0,-50 100,2", "g"], ["path", "M89.0,-7 L100,2 L102.0,-11", "g"], ["t", 68.0, -37, "+1", "g", 20], ["path", "M100,2 Q132.0,-50 164,2", "g"], ["path", "M153.0,-7 L164,2 L166.0,-11", "g"], ["t", 132.0, -37, "+1", "g", 20], ["path", "M164,2 Q196.0,-50 228,2", "g"], ["path", "M217.0,-7 L228,2 L230.0,-11", "g"], ["t", 196.0, -37, "+1", "g", 20], ["t", 228, 36, "?", "r", 26]], "crop": [-6, -54, 276, 126]}]
    ]
-  }
+  },
+  "fill": ["23"]
  },
  "youdo-6": {
   "goal": "We decide: is 35 minutes past 10 the same as 25 minutes to 11?",
@@ -414,6 +415,7 @@
     ["Now check the hour hand. The hour hand is past the 2 already. It does not go back.", {"k": "own", "marks": [["ring", 143, 53, 28, 30]]}],
     ["So look where the hour hand is going. Write that number in both boxes.", [{"k": "own", "h": 240}, {"k": "eq", "rows": ["The hour hand is going to ?", "It is 29 minutes to ?"], "size": 26}]]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  }
 }

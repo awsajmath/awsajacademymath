@@ -347,7 +347,8 @@
     ["25 minutes is 10 + 10 + 5. Jump 10 to 9:25. Jump 10 to 9:35.", {"k": "open", "stops": ["9:15", "9:25", "9:35", "?"], "at": [0, 10, 20, 25], "jumps": [[0, 1, "10 min"], [1, 2, "10 min"]]}],
     ["So jump the last 5 minutes. Write the time.", {"k": "open", "stops": ["9:15", "9:25", "9:35", "?"], "at": [0, 10, 20, 25], "jumps": [[0, 1, "10 min"], [1, 2, "10 min"], [2, 3, "5 min"]]}]
    ]
-  }
+  },
+  "fill": ["9:40"]
  },
  "warm-2": {
   "goal": "We find: 180° − 95°.",
@@ -435,7 +436,8 @@
     ["20 + 9 = 29. Look at the 2 jumps together.", [{"k": "own", "marks": [["path", "M146,134 h106 v60 h-106 Z", "r"], ["path", "M256,134 h126 v60 h-126 Z", "r"]], "h": 170}, {"k": "line", "lo": 14, "hi": 30, "step": 1, "lab": [16, 20, 29], "jumps": [[16, 20, "+ 4"], [20, 29, "+ 9"]]}]],
     ["So add the 2 jumps. Circle the answer.", [{"k": "line", "lo": 14, "hi": 30, "step": 1, "lab": [16, 20, 29], "jumps": [[16, 20, "+ 4"], [20, 29, "+ 9"], [16, 29, "?", "b"]]}, {"k": "cards", "items": ["a) 7", "b) 13", "c) 29"]}]]
    ]
-  }
+  },
+  "fill": ["13"]
  },
  "youdo-6": {
   "goal": "We find: the 5 missing numbers in the table.",
@@ -468,7 +470,8 @@
     ["The Chess column has 1 empty box: ? + 12 = 19", {"k": "own", "marks": [["path", "M111,70 h101 v188 h-101 Z", "r"], ["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30], ["t", 161.5, 100, "?", "r", 30]]}],
     ["So finish the Chess column. Then finish the Boys row and the Puzzles column the same way.", {"k": "own", "marks": [["t", 381.5, 164, "20", "b", 30], ["t", 161.5, 164, "12", "b", 30], ["t", 161.5, 100, "?", "r", 30], ["t", 274, 100, "?", "r", 30], ["t", 274, 228, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["7", "13", "21"]
  },
  "youdo-7": {
   "goal": "We find: the grand total, and what Mo did wrong.",

@@ -285,7 +285,8 @@
     ["B and C both end between 2 and 3. Which mark is closer for each one?", {"k": "own", "marks": [["arrow", 177.4, 76, 177.4, 148, "r"], ["arrow", 145.2, 116, 145.2, 148, "r"], ["path", "M123,163 H195 V193 H123 Z", "o"]], "crop": [0, 0, 438, 204]}],
     ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 438, 204], "h": 190}, {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A pencil", "?"], ["B crayon", "?"], ["C eraser", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["6", "3", "2"]
  },
  "wedo-0": {
   "goal": "We find: the length of each object in centimeters.",
@@ -319,7 +320,8 @@
     ["B ends between 4 and 5. C ends between 7 and 8. Which mark is closer for each one?", {"k": "own", "marks": [["arrow", 200.8, 76, 200.8, 148, "r"], ["arrow", 274.4, 116, 274.4, 148, "r"], ["path", "M159,163 H217 V193 H159 Z", "o"], ["path", "M255,163 H313 V193 H255 Z", "g"]], "crop": [0, 0, 436, 204]}],
     ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 436, 204], "h": 190}, {"k": "tab", "head": ["Object", "Length (cm)"], "rows": [["A ribbon", "?"], ["B stick", "?"], ["C glue", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["8", "5", "7"]
  },
  "youdo-0": {
   "goal": "We find: the length of each object in inches.",
@@ -351,7 +353,8 @@
     ["B ends between 2 and 3. Which mark is closer?", {"k": "own", "marks": [["arrow", 177.4, 71, 177.4, 103, "r"], ["path", "M123,118 H195 V148 H123 Z", "o"]], "crop": [0, 0, 346, 154]}],
     ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 346, 154], "h": 190}, {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A straw", "?"], ["B crayon", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "youdo-3": {
   "goal": "We find: the length of each object in centimeters.",
@@ -385,7 +388,8 @@
     ["B ends between 7 and 8. C ends between 9 and 10. Which mark is closer for each one?", {"k": "own", "marks": [["arrow", 271.2, 76, 271.2, 148, "r"], ["arrow", 338.4, 116, 338.4, 148, "r"], ["path", "M255,163 H313 V193 H255 Z", "o"], ["path", "M319,163 H377 V193 H319 Z", "g"]], "crop": [0, 0, 436, 204]}],
     ["So write each closest number in its row of the table.", [{"k": "own", "crop": [0, 0, 436, 204], "h": 190}, {"k": "tab", "head": ["Object", "Length (cm)"], "rows": [["A eraser", "?"], ["B crayon", "?"], ["C stick", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["4", "7", "9"]
  },
  "ido-1": {
   "goal": "We find: the longest object in the table.",

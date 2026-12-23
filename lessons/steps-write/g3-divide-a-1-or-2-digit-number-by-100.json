@@ -96,7 +96,8 @@
     ["÷ 100: every digit moves 2 places right. The 4 moves from the tens to the tenths.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", ".4"]], "hl": ["t"], "move": [0, 1]}],
     ["So move the 8 in the same way. Write 0 in the ones. Write 48 ÷ 100. Circle Yes or No.", {"k": "pv", "cols": "T O . t h", "rows": ["48", ["÷ 100", "0.4?"]], "hl": ["h"]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "wedo-1": {
   "goal": "We find: 90 ÷ 100.",

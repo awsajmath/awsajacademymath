@@ -384,7 +384,8 @@
     ["Cut the 10 into 2 equal parts: 5 and 5. Cut the 8 into 2 equal parts: 4 and 4.", {"k": "own", "marks": [["line", 0, 97, 166, 97, "b"], ["line", 67, 136, 67, 208, "g"], ["t", 186, 81, "5", "b", 24], ["t", 186, 113, "5", "b", 24], ["t", 34, 222, "4", "g", 24], ["t", 116, 222, "4", "g", 24]], "crop": [-4, 0, 310, 238]}],
     ["So put a 5 and a 4 together. Write half of 18. Is Majid correct?", [{"k": "own", "marks": [["line", 0, 97, 166, 97, "b"], ["line", 67, 136, 67, 208, "g"], ["t", 186, 81, "5", "b", 24], ["t", 186, 113, "5", "b", 24], ["t", 34, 222, "4", "g", 24], ["t", 116, 222, "4", "g", 24], ["t", 254, 150, "5 + 4", "o", 26], ["t", 254, 186, "?", "r", 28]], "crop": [-4, 0, 310, 238]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "youdo-6": {
   "goal": "We decide: is Saad's number 2?",
@@ -414,6 +415,7 @@
     ["Joud says 2. Half of 2 is 1. Look: is this the same as Saad's half?", [{"k": "own", "marks": [["ring", 0, 60, 206, 52]], "crop": [-4, -4, 214, 120]}, {"k": "bar", "rows": [{"lab": "Saad's half", "parts": [[4, "4", "b"]]}, {"lab": "half of 2", "parts": [[1, "1", "o"]]}]}]],
     ["So put 2 halves of 4 together. Write Saad's number. Is Joud correct?", [{"k": "bar", "rows": [{"lab": "Saad", "top": "Saad's number: ?", "parts": [[4, "4", "b"], [4, "4", "b"]]}, {"lab": "Joud says", "parts": [[2, "2", "o"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  }
 }

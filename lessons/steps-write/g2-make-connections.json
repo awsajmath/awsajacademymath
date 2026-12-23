@@ -281,7 +281,8 @@
     ["500 is 5 hundreds. 300 is 3 hundreds. The same digits are now in the hundreds.", [{"k": "gk", "p": [["row", ["b10", 5, 0, 0, {"lab": "500"}], ["b10", 3, 0, 0, {"lab": "300"}]]]}, {"k": "pv", "cols": "H T O", "rows": [["", "500"], ["+", "300"], ["=", "?00"]], "hl": ["H"]}]],
     ["So write how many tens and how many hundreds. Write the two numbers.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["50 + 30 = ? tens = ?", "500 + 300 = ? hundreds = ?"]}]]
    ]
-  }
+  },
+  "fill": ["8", "80", "8", "800"]
  },
  "ido-1": {
   "goal": "We find: 2 facts for the bar model.",
@@ -345,7 +346,8 @@
     ["5 + 4 = 9. Write 9.", {"k": "own", "marks": [["path", "M108,35 H162 V147 H108 Z", "r"], ["t", 189, 174, "0", "b", 40], ["t", 135, 174, "9", "b", 40]]}],
     ["So add the hundreds. Then check with the fact you know: 35 + 24 = 59.", [{"k": "own", "marks": [["path", "M54,35 H108 V147 H54 Z", "r"], ["t", 189, 174, "0", "b", 40], ["t", 135, 174, "9", "b", 40], ["t", 81, 174, "?", "r", 40]], "h": 290}, {"k": "eq", "rows": ["35 + 24 = 59"]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-5": {
   "goal": "We find: why 325 = 300 + 20 + 5.",
@@ -376,7 +378,8 @@
     ["The small cubes are ones. This is the 5 in 325.", [{"k": "own", "marks": [["path", "M303,0 H341 V88 H303 Z", "r"]], "h": 130, "crop": [-4, -4, 348, 96]}, {"k": "pv", "cols": "H T O", "rows": ["325"], "hl": ["O"]}]],
     ["So write how many hundreds, tens and ones. Then finish the last sentence.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["325 = ? hundreds, ? tens, ? ones", "300 + 20 + 5 shows the same ?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "2", "5", "number"]
  },
  "youdo-1": {
   "goal": "We find: 2 subtraction facts for the bar model.",

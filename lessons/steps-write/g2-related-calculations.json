@@ -302,7 +302,8 @@
     ["Each ten is 10 ones. Now count in 20s: 20, ...", {"k": "own", "marks": [["t", 92, 206, "20", "n", 28], ["t", 286, 206, "?", "r", 28], ["t", 480, 206, "?", "r", 28]], "crop": [0, 0, 572, 232], "h": 250}],
     ["So write how many tens. Then write the same number in ones.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["3 × 2 tens = ? tens", "3 × 20 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6", "60"]
  },
  "wedo-0": {
   "goal": "We find: 4 × 3 and 4 × 30.",

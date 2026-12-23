@@ -91,7 +91,8 @@
     ["÷ 10: every digit moves 1 place right. The 1 moves from the tens to the ones.", {"k": "own", "marks": [["t", 136, 258, "1", "b", 34]]}],
     ["So move the 3 in the same way. Write 13 ÷ 10. Circle Agree or Disagree.", {"k": "own", "marks": [["t", 136, 258, "1", "b", 34], ["arrow", 152, 208, 206, 238, "o"], ["ring", 186, 235, 76, 46]]}]
    ]
-  }
+  },
+  "box": ["3"]
  },
  "wedo-3": {
   "goal": "We decide: is 37 ÷ 10 = 370?",
@@ -122,7 +123,8 @@
     ["÷ 10: every digit moves 1 place right. The 3 moves from the tens to the ones.", {"k": "own", "marks": [["t", 416, 251, "3", "b", 32]]}],
     ["So move the 7 in the same way. Write 37 ÷ 10. Circle Yes or No.", {"k": "own", "marks": [["t", 416, 251, "3", "b", 32], ["arrow", 432, 204, 482, 232, "o"], ["ring", 462, 229, 68, 44]]}]
    ]
-  }
+  },
+  "box": ["7"]
  },
  "youdo-0": {
   "goal": "We find: 80 ÷ 10 and 8 ÷ 10.",
@@ -257,7 +259,8 @@
     ["3 ones ÷ 10 = 3 tenths. Write 0.3.", {"k": "own", "marks": [["t", 83, 196, "4", "b", 30], ["t", 203, 196, "0.3", "b", 30], ["ring", 168, 75, 70, 70]]}],
     ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "4", "b", 30], ["t", 203, 196, "0.3", "b", 30], ["t", 33, 261, "4", "b", 30], ["t", 125, 261, "0.3", "b", 30], ["ring", 187, 231, 96, 58]]}]
    ]
-  }
+  },
+  "box": ["4.3"]
  },
  "wedo-2": {
   "goal": "We find: 56 ÷ 10, one part at a time.",
@@ -290,7 +293,8 @@
     ["6 ones ÷ 10 = 6 tenths. Write 0.6.", {"k": "own", "marks": [["t", 83, 196, "5", "b", 30], ["t", 203, 196, "0.6", "b", 30], ["ring", 168, 75, 70, 70]]}],
     ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "5", "b", 30], ["t", 203, 196, "0.6", "b", 30], ["t", 33, 261, "5", "b", 30], ["t", 125, 261, "0.6", "b", 30], ["ring", 187, 231, 96, 58]]}]
    ]
-  }
+  },
+  "box": ["5.6"]
  },
  "youdo-6": {
   "goal": "We find: all that equal 4.5.",
@@ -341,7 +345,8 @@
     ["1 one ÷ 10 = 1 tenth. Write 0.1.", {"k": "own", "marks": [["t", 83, 196, "7", "b", 30], ["t", 203, 196, "0.1", "b", 30], ["ring", 168, 75, 70, 70]]}],
     ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "7", "b", 30], ["t", 203, 196, "0.1", "b", 30], ["t", 33, 261, "7", "b", 30], ["t", 125, 261, "0.1", "b", 30], ["ring", 187, 231, 96, 58]]}]
    ]
-  }
+  },
+  "box": ["7.1"]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers.",

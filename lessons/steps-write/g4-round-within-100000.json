@@ -285,6 +285,13 @@
     ["Nearest 1,000. 72,315 is between 72,000 and 73,000. Which is nearer?", [{"k": "own", "marks": [["ring", 236, 216, 146, 66]], "h": 170}, {"k": "line", "lo": 72000, "hi": 73000, "step": 100.0, "lab": "ends", "half": 72500.0, "pts": [[72315, "72,315", "r"]]}]],
     ["Nearest 10,000. 72,315 is between 70,000 and 80,000. Which is nearer?", [{"k": "own", "marks": [["ring", 236, 286, 146, 66]], "h": 170}, {"k": "line", "lo": 70000, "hi": 80000, "step": 1000.0, "lab": "ends", "half": 75000.0, "pts": [[72315, "72,315", "r"]]}]],
     ["So write the 4 numbers. Do the same for 15,555. Look one place to the right each time.", [{"k": "own", "marks": [["ring", 384, 74, 150, 280]], "h": 170}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["15,555"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 309, 109, "72,320", "b", 18], ["t", 309, 179, "72,300", "b", 18]], "h": 220}, {"k": "line", "lo": 72300, "hi": 72400, "step": 10.0, "lab": "ends", "pts": [[72315, "72,315", "r"]], "half": 72350.0}],
+    [{"k": "own", "marks": [["t", 309, 109, "72,320", "b", 18], ["t", 309, 179, "72,300", "b", 18], ["t", 309, 249, "72,000", "b", 18], ["t", 309, 319, "70,000", "b", 18]], "h": 220}, {"k": "line", "lo": 72000, "hi": 73000, "step": 100.0, "lab": "ends", "pts": [[72315, "72,315", "r"]], "half": 72500.0}],
+    [{"k": "own", "marks": [["t", 309, 109, "72,320", "b", 18], ["t", 309, 179, "72,300", "b", 18], ["t", 309, 249, "72,000", "b", 18], ["t", 309, 319, "70,000", "b", 18], ["t", 459, 109, "15,560", "b", 18], ["t", 459, 179, "15,600", "b", 18]], "h": 220}, {"k": "line", "lo": 15500, "hi": 15600, "step": 10.0, "lab": "ends", "pts": [[15555, "15,555", "r"]], "half": 15550.0}],
+    [{"k": "own", "marks": [["t", 309, 109, "72,320", "b", 18], ["t", 309, 179, "72,300", "b", 18], ["t", 309, 249, "72,000", "b", 18], ["t", 309, 319, "70,000", "b", 18], ["t", 459, 109, "15,560", "b", 18], ["t", 459, 179, "15,600", "b", 18], ["t", 459, 249, "16,000", "b", 18], ["t", 459, 319, "20,000", "b", 18]], "h": 220}, {"k": "line", "lo": 15000, "hi": 16000, "step": 100.0, "lab": "ends", "pts": [[15555, "15,555", "r"]], "half": 15500.0}],
+    {"k": "own", "marks": [["t", 309, 109, "72,320", "b", 30], ["t", 309, 179, "72,300", "b", 30], ["t", 309, 249, "72,000", "b", 30], ["t", 309, 319, "70,000", "b", 30], ["t", 459, 109, "15,560", "b", 30], ["t", 459, 179, "15,600", "b", 30], ["t", 459, 249, "16,000", "b", 30], ["t", 459, 319, "20,000", "b", 30]]}
    ]
   }
  },
@@ -351,7 +358,8 @@
     ["Now jump the other way. 20,000 is 4,555 away. Which ten thousand is nearer?", {"+": 1, "jumps": [[24555, 30000, "5,445"], [24555, 20000, "4,555"]]}],
     ["So write the thousands digit. Then write the nearer ten thousand.", [{"k": "pv", "cols": "TTh Th H T O", "hl": ["Th"], "rows": ["2?,555"]}, {"k": "eq", "rows": ["24,555 rounds to ?"]}]]
    ]
-  }
+  },
+  "fill": ["4", "20,000"]
  },
  "youdo-7": {
   "goal": "We find: the smallest and greatest whole numbers that round to 90,000.",
@@ -381,6 +389,12 @@
     ["Jump 5,000 from 90,000. This is 95,000. It rounds up to 100,000: it is out.", {"k": "line", "lo": 80000, "hi": 100000, "step": 5000, "ask": [85000], "jumps": [[90000, 95000, "5,000"]], "shade": [[85000, 95000, "y"]], "lab": [80000, 90000, 100000, 95000]}],
     ["Look closely at 95,000. What whole number is 1 before it?", {"k": "line", "lo": 94997, "hi": 95001, "step": 1, "lab": [94997, 94998, 95000, 95001], "ask": [94999], "jumps": [[95000, 94999, "1 less"]], "pts": [[95000]]}],
     ["So write the smallest and the greatest number.", [{"k": "line", "lo": 80000, "hi": 100000, "step": 5000, "ask": [85000], "shade": [[85000, 95000, "y"]], "lab": [80000, 90000, 100000]}, {"k": "line", "lo": 94997, "hi": 95001, "step": 1, "lab": [94997, 94998, 95000, 95001], "ask": [94999]}]]
+   ],
+   "write": [
+    {"k": "line", "lo": 80000, "hi": 100000, "step": 5000, "ask": [85000], "jumps": [[80000, 85000, "5,000"]], "lab": [80000, 90000, 100000]},
+    {"k": "line", "lo": 80000, "hi": 100000, "step": 5000, "ask": [85000], "jumps": [[90000, 95000, "5,000"]], "shade": [[85000, 95000, "y"]], "lab": [80000, 90000, 100000, 95000]},
+    {"k": "line", "lo": 94997, "hi": 95001, "step": 1, "lab": [94997, 94998, 95000, 95001], "ask": [94999], "jumps": [[95000, 94999, "1 less"]], "pts": [[95000]]},
+    [{"k": "line", "lo": 80000, "hi": 100000, "step": 5000, "shade": [[85000, 95000, "y"]], "lab": [80000, 90000, 100000], "pts": [[85000, "85,000", "b"]]}, {"k": "line", "lo": 94997, "hi": 95001, "step": 1, "lab": [94997, 94998, 95000, 95001], "pts": [[94999, "94,999", "b"]]}]
    ]
   }
  },
@@ -453,6 +467,12 @@
     ["4,700 is 4 thousands and 7 hundreds. Mark it on a number line.", {"k": "line", "lo": 3000, "hi": 6000, "step": 100, "lab": [3000, 6000], "pts": [[4700, "4,700"]]}],
     ["Each long mark is a thousand. Find the thousand just before and the thousand just after.", {"+": 1, "ask": [4000, 5000]}],
     ["So write the 2 thousands on each side of 4,700.", "="]
+   ],
+   "write": [
+    {"k": "line", "lo": 3000, "hi": 6000, "step": 100, "lab": [3000, 6000], "pts": [[4700, "4,700"]]},
+    {"k": "line", "lo": 3000, "hi": 6000, "step": 100, "lab": [3000, 6000], "pts": [[4700, "4,700"]]},
+    {"k": "line", "lo": 3000, "hi": 6000, "step": 100, "lab": [3000, 6000], "pts": [[4700, "4,700"]], "ask": [4000, 5000]},
+    [{"k": "line", "lo": 3000, "hi": 6000, "step": 100, "lab": 1000, "pts": [[4700, "4,700"]], "ring": [4000, 5000]}, {"k": "gk", "p": [["eq", "4,700 is between {b:4,000} and {b:5,000}", 30]]}]
    ]
   }
  },
@@ -478,7 +498,8 @@
     ["1,000 more means 1 more thousands counter. Add it. Only the Th column changes.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "Th": 4, "H": 4, "T": 5}], "add": {"Th": 1}, "hl": ["Th"]}],
     ["So write the new thousands digit. The other digits stay the same.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["23,450", "2?,450"], "hl": ["Th"]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "warm-2": {
   "goal": "We find: how many dirhams are in QR 1.",

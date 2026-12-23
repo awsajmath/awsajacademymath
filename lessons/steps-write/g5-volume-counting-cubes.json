@@ -320,7 +320,8 @@
     ["Share 12 into the 4 parts: 12 ÷ 4 = 3 in each part.", {"k": "bar", "rows": [{"top": "12", "n": [4, 3, "3", "w"]}]}],
     ["So shade 3 parts and count them all. Write how many.", {"k": "bar", "rows": [{"top": "12", "n": [4, 3, "3", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "youdo-5": {
   "goal": "We decide: True or False for each sentence.",
@@ -352,7 +353,8 @@
     ["Look at sentence 3. Draw 4 layers with 5 cubes in each. 1 cube is 1 cm³.", {"k": "arr", "r": 4, "c": 5, "as": "cube", "rcuts": [1, 2, 3]}],
     ["So circle True or False for each sentence.", {"k": "cards", "items": [["1", "3 × 2 × 2 is 12?"], ["2", "hidden: not counted?"], ["3", "4 layers of 5 is 20?"]]}]
    ]
-  }
+  },
+  "fill": [" ✓", " ✗", " ✓"]
  },
  "youdo-7": {
   "goal": "We find: a length, width and height that make 24.",
@@ -383,7 +385,8 @@
     ["So choose your layer. Write long × wide × tall that makes 24.", {"k": "eq", "rows": ["_ × _ × _ = 24"]}]
    ]
   },
-  "note": "Many answers: any 3 whole numbers that multiply to 24, for example 6 × 2 × 2, 2 × 2 × 6 or 8 × 3 × 1."
+  "note": "Many answers: any 3 whole numbers that multiply to 24, for example 6 × 2 × 2, 2 × 2 × 6 or 8 × 3 × 1.",
+  "box": ["4", "3", "2"]
  },
  "pre-1": {
   "goal": "We find: how many squares there are.",

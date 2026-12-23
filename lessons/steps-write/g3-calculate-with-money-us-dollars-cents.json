@@ -449,6 +449,7 @@
     ["Look at the dirhams. The whole is 50. One part is 20.", [{"k": "own", "h": 120, "marks": [["path", "M6 6H482V60H6Z", "r"]]}, {"k": "bar", "rows": [{"lab": "Dirhams", "top": "50", "parts": [[20, "20", "g"], [30, "?", "y"]]}]}]],
     ["So find 8 − 5 riyals and 50 − 20 dirhams. Write the missing part.", [{"k": "own"}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
    ]
-  }
+  },
+  "fill": ["QR 3.30", "3", "30"]
  }
 }

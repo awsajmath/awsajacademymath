@@ -256,7 +256,8 @@
     ["Jump 2.2 more for each kg: 2.2, 4.4, 6.6.", {"+": 1, "bot": ["lb", 0, "2.2", "4.4", "6.6", ""], "jumps": [[0, 1, "+ 2.2", "b"], [1, 2, "+ 2.2", "b"], [2, 3, "+ 2.2", "b"]]}],
     ["So jump to 4 kg. Circle the number of pounds.", {"+": 1, "bot": ["lb", 0, "2.2", "4.4", "6.6", "?"], "jumps": [[0, 1, "+ 2.2", "b"], [1, 2, "+ 2.2", "b"], [2, 3, "+ 2.2", "b"], [3, 4, "+ 2.2", "b"]]}]
    ]
-  }
+  },
+  "fill": ["8.8"]
  },
  "youdo-6": {
   "goal": "We find: about how many pounds is 25 kg.",
@@ -287,7 +288,8 @@
     ["5 kg is half of 10 kg. Half of 22 lb is 11 lb.", {"k": "tab", "head": ["kg", "1", "10", "20", "5"], "rows": [["lb", "2.2", "22", "44", "11"]], "first": true, "ring": [[0, 2], [0, 4]]}],
     ["So add the 2 parts in pounds.", {"k": "bar", "rows": [{"lab": "kg", "top": "25 kg", "parts": [[20, "20 kg", "o"], [5, "5 kg", "g"]]}, {"lab": "lb", "parts": [[20, "44 lb", "o"], [5, "11 lb", "g"]], "under": [[0, 1, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["55"]
  },
  "youdo-5": {
   "goal": "We decide: True or False for each.",
@@ -317,7 +319,8 @@
     ["1 inch is about 2.5 cm. Draw 3 inches next to 3 cm. Are they the same?", {"k": "bar", "rows": [{"lab": "3 inches", "n": [3, 2.5, "2.5 cm", "o"]}, {"lab": "3 cm", "n": [3, 1, "1", "g"]}]}],
     ["So check each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["10 miles is about 16 km", "?"], ["1 kg is heavier than 1 lb", "?"], ["3 inches is about 3 cm", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✓", "✗"]
  },
  "youdo-7": {
   "goal": "We find: Ali's height in inches, then about how many cm.",
@@ -348,7 +351,8 @@
     ["50 groups of 2.5 cm is 125 cm. 4 groups of 2.5 cm is 10 cm.", {"k": "tab", "head": ["inches", "1", "50", "4"], "rows": [["cm (about)", "2.5", "125", "10"]], "first": true}],
     ["So add the cm. Write the inches and the cm.", {"k": "bar", "rows": [{"lab": "inches", "parts": [[50, "50", "o"], [4, "4", "g"]]}, {"lab": "cm", "parts": [[50, "125", "o"], [4, "10", "g"]], "under": [[0, 1, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["135"]
  },
  "warm-1": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -419,7 +423,8 @@
     ["Jump 2.5 on a number line. Then jump 2.5 more.", {"k": "line", "lo": 0, "hi": 6, "step": 0.5, "lab": [0, 1, 2, 3, 4, 6, 2.5], "jumps": [[0, 2.5, "+ 2.5"], [2.5, 5, "+ 2.5"]], "ask": [5]}],
     ["So add the whole cm. Then add the 2 halves.", {"k": "bar", "rows": [{"top": "?", "parts": [[2, "2 cm", "o"], [2, "2 cm", "o"], [0.5, "0.5", "g"], [0.5, "0.5", "g"]]}]}]
    ]
-  }
+  },
+  "fill": ["5 cm"]
  },
  "warm-2": {
   "goal": "We decide: which is bigger, 1/4 or 1/6?",

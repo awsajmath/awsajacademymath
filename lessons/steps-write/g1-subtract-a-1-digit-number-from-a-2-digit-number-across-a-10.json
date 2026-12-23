@@ -115,7 +115,8 @@
     ["Look at Talal's drawing. 7 ones are crossed out. How many are left?", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["13 − 7 = ?"]}]],
     ["So write 1 ten and the ones that are left.", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["23 − 7 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6", "16"]
  },
  "youdo-4": {
   "goal": "We decide: is Amna correct that 34 − 7 = 33?",
@@ -288,6 +289,11 @@
     ["Draw a bar for 8. One part is 6. How big is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "8", "parts": [[6, "6", "r"], [2, "?", "w"]]}]}]],
     ["Start at 6. Jump 1 to 7. Are you at 8?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 1]], "m": {"6": "r", "8": "b"}}]]}]],
     ["So keep going to 8. Write how many jumps.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "?", 1]], "m": {"6": "r", "8": "b"}}]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "?", 1]], "m": {"6": "r", "8": "b"}}]]}],
+    [{"k": "own", "marks": [["t", 100, 97.6, "2", "b", 26]], "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "2", 1]], "m": {"6": "r", "8": "b"}}]]}]
    ]
   }
  },

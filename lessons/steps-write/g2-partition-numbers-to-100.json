@@ -68,7 +68,8 @@
     ["30 + 10 = 40. The next number is 10 more each time.", {"k": "own", "marks": [["path", "M44,0 Q84.0,-44 124,0", "g"], ["path", "M113.0,-9 L124,0 L126.0,-13", "g"], ["t", 84.0, -35, "+ 10", "g", 20], ["path", "M128,0 Q166.0,-44 204,0", "g"], ["path", "M193.0,-9 L204,0 L206.0,-13", "g"], ["t", 166.0, -35, "+ 10", "g", 20]], "crop": [0, -52, 328, 126]}],
     ["So add 10 more to 50. Write the next number.", {"k": "own", "marks": [["path", "M44,0 Q84.0,-44 124,0", "g"], ["path", "M113.0,-9 L124,0 L126.0,-13", "g"], ["t", 84.0, -35, "+ 10", "g", 20], ["path", "M128,0 Q166.0,-44 204,0", "g"], ["path", "M193.0,-9 L204,0 L206.0,-13", "g"], ["t", 166.0, -35, "+ 10", "g", 20], ["path", "M208,0 Q246.0,-44 284,0", "g"], ["path", "M273.0,-9 L284,0 L286.0,-13", "g"], ["t", 246.0, -35, "+ 10", "g", 20], ["t", 284, 36, "?", "r", 34]], "crop": [0, -52, 328, 126]}]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "pre-0": {
   "goal": "We find: how many tens in 47.",
@@ -122,6 +123,12 @@
     ["Now look at 2 rods. 10 + 10 = ?", {"k": "own", "marks": [["path", "M0,0 h45 v158 h-45 Z", "r"], ["t", 11.5, 172, "10", "b", 17], ["t", 33.5, 172, "?", "r", 17]], "crop": [-50, -6, 232, 196]}],
     ["10 + 10 = 20. The 2 rods are worth 20.", {"k": "own", "marks": [["path", "M0,0 h45 v158 h-45 Z", "r"], ["t", 11.5, 172, "10", "b", 17], ["t", 33.5, 172, "20", "b", 17]], "crop": [-50, -6, 232, 196]}],
     ["So keep counting in 10s to the last rod. Write the last number.", {"k": "own", "marks": [["t", 11.5, 172, "10", "b", 17], ["t", 33.5, 172, "20", "b", 17], ["t", 121.5, 172, "?", "r", 17]], "crop": [-50, -6, 232, 196]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M0,0 h23 v158 h-23 Z", "r"], ["t", 11.5, 172, "10", "b", 24]], "crop": [-50, -6, 232, 196]},
+    {"k": "own", "marks": [["t", 11.5, 172, "1", "r", 24], ["t", 33.5, 172, "2", "r", 24], ["t", 55.5, 172, "3", "r", 24], ["t", 77.5, 172, "4", "r", 24], ["t", 99.5, 172, "5", "r", 24], ["t", 121.5, 172, "6", "r", 24]], "crop": [-50, -6, 232, 196]},
+    {"k": "own", "marks": [["t", 11.5, 172, "10", "b", 24], ["t", 33.5, 172, "20", "b", 24], ["t", 55.5, 172, "30", "b", 24], ["t", 77.5, 172, "40", "b", 24], ["t", 99.5, 172, "50", "b", 24], ["t", 121.5, 172, "?", "r", 17]], "crop": [-50, -6, 232, 196]},
+    [{"k": "own", "marks": [["t", 11.5, 172, "10", "b", 24], ["t", 33.5, 172, "20", "b", 24], ["t", 55.5, 172, "30", "b", 24], ["t", 77.5, 172, "40", "b", 24], ["t", 99.5, 172, "50", "b", 24], ["t", 121.5, 172, "60", "b", 24]], "crop": [-50, -6, 232, 196]}, {"k": "gk", "p": [["eq", "6 tens = {b:60}", 36]]}]
    ]
   }
  },
@@ -203,7 +210,8 @@
     ["Now look at the cubes. Each cube is 1 one. How many ones?", {"k": "own", "marks": [["path", "M142,93 h44 v65 h-44 Z", "r"], ["t", 66, 177, "6 tens", "b", 17], ["t", 167, 177, "? ones", "r", 17]], "crop": [-12, -8, 492, 254]}],
     ["So write what the tens are worth in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 66, 177, "6 tens", "b", 17], ["t", 167, 177, "? ones", "r", 17], ["t", 282, 184, "?", "r", 34], ["t", 422, 184, "?", "r", 34]], "crop": [-12, -8, 492, 254]}]
    ]
-  }
+  },
+  "fill": ["5", "60", "5"]
  },
  "wedo-2": {
   "goal": "We find: 78 written 2 ways, ? + ? = 78 and 78 = ? + ?",
@@ -299,7 +307,8 @@
     ["Now look at the cubes. Each cube is 1 one. How many ones?", {"k": "own", "marks": [["path", "M98,93 h44 v65 h-44 Z", "r"], ["t", 44, 177, "4 tens", "b", 17], ["t", 123, 177, "? ones", "r", 17]], "crop": [-12, -8, 448, 254]}],
     ["So write what the tens are worth in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 44, 177, "4 tens", "b", 17], ["t", 123, 177, "? ones", "r", 17], ["t", 238, 184, "?", "r", 34], ["t", 378, 184, "?", "r", 34]], "crop": [-12, -8, 448, 254]}]
    ]
-  }
+  },
+  "fill": ["6", "40", "6"]
  },
  "youdo-1": {
   "goal": "We find: the parts of 72.",
@@ -331,7 +340,8 @@
     ["Now look at the cubes. Each cube is 1 one. How many ones?", {"k": "own", "marks": [["path", "M164,135 h44 v23 h-44 Z", "r"], ["t", 78, 177, "7 tens", "b", 17], ["t", 189, 177, "? ones", "r", 17]], "crop": [-12, -8, 514, 254]}],
     ["So write what the tens are worth in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 78, 177, "7 tens", "b", 17], ["t", 189, 177, "? ones", "r", 17], ["t", 304, 184, "?", "r", 34], ["t", 444, 184, "?", "r", 34]], "crop": [-12, -8, 514, 254]}]
    ]
-  }
+  },
+  "fill": ["2", "70", "2"]
  },
  "youdo-2": {
   "goal": "We find: the parts of 39.",
@@ -363,7 +373,8 @@
     ["Now look at the cubes. Each cube is 1 one. How many ones?", {"k": "own", "marks": [["path", "M76,51 h44 v107 h-44 Z", "r"], ["t", 34, 177, "3 tens", "b", 17], ["t", 101, 177, "? ones", "r", 17]], "crop": [-12, -8, 426, 254]}],
     ["So write what the tens are worth in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 34, 177, "3 tens", "b", 17], ["t", 101, 177, "? ones", "r", 17], ["t", 216, 184, "?", "r", 34], ["t", 356, 184, "?", "r", 34]], "crop": [-12, -8, 426, 254]}]
    ]
-  }
+  },
+  "fill": ["9", "30", "9"]
  },
  "youdo-3": {
   "goal": "We find: 91 = 90 + ?",
@@ -408,7 +419,8 @@
     ["Look at the part 4. It is 4 ones. Draw 4 cubes beside the rods.", [{"k": "own", "marks": [["t", 136, 60, "?", "r", 40], ["ring", 154, 148, 116, 116]], "h": 170}, {"k": "gk", "p": [["b10", 0, 7, 4, {"lab": "7 tens and 4 ones"}]]}]],
     ["So put the 2 parts together. Write the whole.", [{"k": "own", "marks": [["t", 136, 60, "?", "r", 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 7, 4, {"lab": "70 + 4 = ?"}]]}]]
    ]
-  }
+  },
+  "fill": ["74", "74"]
  },
  "youdo-5": {
   "goal": "We decide: which one is the same as 58.",
@@ -509,7 +521,8 @@
     ["There are 6 ones outside the ring.", {"k": "own", "marks": [["t", -34, 80, "1 ten", "b", 22], ["path", "M32,51 h44 v107 h-44 Z", "r"], ["t", 112, 104, "1 ten", "b", 22], ["t", 112, 20, "6 ones", "b", 22]], "crop": [-110, -20, 300, 184]}],
     ["So count all the red ones. Then count all the tens and ones. Write the 2 numbers.", [{"k": "own", "marks": [["t", -34, 80, "1 ten", "b", 22], ["path", "M32,51 h44 v107 h-44 Z", "r"], ["t", 112, 104, "1 ten", "b", 22], ["t", 112, 20, "6 ones", "b", 22]], "crop": [-110, -20, 300, 184], "h": 240}, {"k": "eq", "rows": ["1 ten and ? ones make ?"]}]]
    ]
-  }
+  },
+  "fill": ["16", "26"]
  },
  "exit-0": {
   "goal": "We find: the tens and ones in 67.",

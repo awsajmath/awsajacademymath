@@ -385,7 +385,8 @@
     ["Look at B and D. The hour is before the dots. The minutes are after the dots.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["ring", 256, 85, 218, 118], ["ring", 256, 341, 218, 118], ["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}],
     ["So check each clock. The hour must be 6. The minutes must be 35. Circle all of them.", {"k": "own", "crop": [-190, -6, 670, 512], "h": 420, "marks": [["t", -98, 86, "35 minutes", "b", 24], ["t", -98, 345, "35 minutes", "b", 24], ["t", -98, 118, "hour: 6", "b", 24], ["t", -98, 377, "hour: ?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "youdo-7": {
   "goal": "We find: why Tariq is wrong, and the right time.",
@@ -417,6 +418,7 @@
     ["Now look at the blue hour hand. It is not at 6 yet. Which hour is it still in?", {"k": "own", "marks": [["ring", 84, 100, 34, 48]]}],
     ["So write 60 − 5. Then write the hour and the minutes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["60 − 5 = ?", "It is ? : ?"]}]]
    ]
-  }
+  },
+  "fill": ["55", "5", "55"]
  }
 }

@@ -427,6 +427,7 @@
     ["Laith's 3.4 has the 4 in the tenths column. Where are the 4 counters?", [{"k": "own", "marks": [["ring", 307, 51, 144, 100]], "h": 170}, {"k": "pv", "cols": "O . t h", "rows": ["3.4"], "hl": ["t"]}]],
     ["So circle Yes or No. Then write a digit for every column.", [{"k": "own", "marks": [["t", 79, 137, "3", "r"], ["t", 229, 101, "?", "r", 30], ["t", 410, 140, "4", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  }
 }

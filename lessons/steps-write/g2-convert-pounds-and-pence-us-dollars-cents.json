@@ -126,7 +126,8 @@
     ["So count on 1 and 1. Write the riyals and the dirhams.", [{"k": "own", "marks": [["path", "M2,-1 h218 v72 h-218 Z", "g"], ["t", 111, 90, "100 dh = QR 1", "g", 22], ["t", 264, 90, "50", "o", 22], ["t", 338, 90, "60", "o", 22], ["t", 408, 90, "70", "o", 22], ["t", 507, 90, "?", "r", 24]], "crop": [0, -6, 570, 116]}, {"k": "eq", "rows": ["QR ? and ? dh"]}]]
    ]
   },
-  "note": "50 and 50 also make QR 1. The total is the same."
+  "note": "50 and 50 also make QR 1. The total is the same.",
+  "fill": ["72", "1", "72"]
  },
  "ido-1": {
   "goal": "We find: QR 1 and 65 dh in dirhams.",
@@ -383,6 +384,7 @@
     ["Start at 45. Jump 5 to 50. Then jump 50 to 100.", [{"k": "own", "h": 150}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 60, 70, 80, 90, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}]],
     ["So put the 2 jumps together. Write the other part.", [{"k": "own", "marks": [["t", 178, 177, "?", "r", 36]], "h": 150}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 60, 70, 80, 90, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}]]
    ]
-  }
+  },
+  "fill": ["55"]
  }
 }

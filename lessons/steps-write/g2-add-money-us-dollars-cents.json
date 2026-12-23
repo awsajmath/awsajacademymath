@@ -339,7 +339,8 @@
     ["Add the riyals: 2 + 2. The dirhams stay in their own column.", [{"k": "own", "h": 150, "marks": [["path", "M12,78 H129 V106 H12 Z", "r"], ["path", "M167,78 H284 V106 H167 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true, "hc": [1]}]],
     ["So add the dirhams too: 20 + 15. Write the total in QR and dh.", [{"k": "own", "h": 150, "marks": [["path", "M9,108 H132 V138 H9 Z", "r"], ["path", "M164,108 H287 V138 H164 Z", "r"]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["book 1", "2", "20"], ["book 2", "2", "15"], ["total", "?", "?"]], "first": true, "hc": [2]}]]
    ]
-  }
+  },
+  "fill": ["4", "35"]
  },
  "youdo-3": {
   "goal": "We find: the total at the top of the bar.",
@@ -370,7 +371,8 @@
     ["Partition each part. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150, "marks": [["t", 154, 39, "?", "r", 34]]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}]],
     ["So add the riyals. Then add the dirhams. Write the total at the top.", [{"k": "tab", "head": ["", "QR", "dh"], "rows": [["part 1", "2", "50"], ["part 2", "3", "40"], ["total", "?", "?"]], "first": true}, {"k": "own", "marks": [["t", 154, 39, "?", "r", 34]]}]]
    ]
-  }
+  },
+  "fill": ["5", "90", "QR 5 and 90 dh"]
  },
  "youdo-1": {
   "goal": "We find: the total cost.",
@@ -401,7 +403,8 @@
     ["Partition each price. Write the riyals and the dirhams in a table.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true}]],
     ["So add the riyals. Then add the dirhams. Write the total cost.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["ball", "3", "20"], ["car", "2", "40"], ["total", "?", "?"]], "first": true, "hr": [2]}]]
    ]
-  }
+  },
+  "fill": ["5", "60"]
  },
  "youdo-6": {
   "goal": "We find: 2 things Eman can buy with QR 6.",
@@ -434,7 +437,8 @@
     ["So choose 2 things that fit in QR 6. Add their prices to check. Circle them.", [{"k": "own"}, {"k": "bar", "rows": [{"lab": "Eman has", "parts": [[600, "QR 6", "y"]]}, {"lab": "2 things", "parts": [[600, "?", "w", "d"]]}]}]]
    ]
   },
-  "note": "Many answers. Every pair fits QR 6 except the ball and the cap (QR 6 and 30 dh)."
+  "note": "Many answers. Every pair fits QR 6 except the ball and the cap (QR 6 and 30 dh).",
+  "fill": ["QR 3 and 85 dh"]
  },
  "youdo-7": {
   "goal": "We decide: does Mariam have enough money?",

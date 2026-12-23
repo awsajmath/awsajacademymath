@@ -122,7 +122,8 @@
     ["Maha says the number is 20. Draw 20 under it. Is 20 bigger than 1 part?", {"k": "bar", "rows": [{"n": [10, 200, "200", "o"], "top": "100%", "under": [[0, 0, "10%"]], "shade": 1}, {"parts": [[20, "", "g"]], "lab": "20"}]}],
     ["So decide if Maha is right. Then count all 10 parts to find the number.", {"k": "bar", "rows": [{"n": [10, 200, "200", "o"], "top": "?", "under": [[0, 0, "10%"]], "shade": 1}]}]
    ]
-  }
+  },
+  "fill": ["2,000"]
  },
  "wedo-2": {
   "goal": "We find: 1%, then the number, when 12% is 36.",
@@ -153,7 +154,8 @@
     ["Every square is 1%. Every square is 3. There are 100 squares.", {"k": "sq100", "n": 100, "names": ["100 squares of 3"]}],
     ["So find 100 groups of 3. Write the number.", [{"k": "sq100", "n": 100}, {"k": "eq", "rows": ["100% = 100 × 3 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["300"]
  },
  "wedo-3": {
   "goal": "We find: the number when 25% of it is 35, and circle it.",
@@ -183,7 +185,8 @@
     ["70 is only 2 parts: 50%. The number has more parts.", {"k": "bar", "rows": [{"n": [4, 35, "35", "o"], "top": "100%", "under": [[0, 1, "50% = 70"]], "shade": 1}]}],
     ["So count all the parts. Circle the number.", [{"k": "bar", "rows": [{"n": [4, 35, "35", "o"], "top": "?", "under": [[0, 3, "100%"]], "shade": 1}]}, {"k": "cards", "items": ["a) 8.75", "b) 70", "c) 140", "d) 350"]}]]
    ]
-  }
+  },
+  "fill": ["140"]
  },
  "youdo-0": {
   "goal": "We find: the number when 25% of it is 60.",
@@ -230,7 +233,8 @@
     ["10% of the next number is 40. 10 parts of 10% make 100%. Each part is 40.", {"k": "bar", "rows": [{"n": [10, 40, "40", "g"], "top": "100%", "under": [[0, 0, "10%"]], "shade": 1}]}],
     ["So count all the parts in each bar. Write the 2 numbers.", {"k": "bar", "rows": [{"n": [5, 60, "60", "o"], "top": "?", "shade": 1}, {"n": [10, 40, "40", "g"], "top": "?", "shade": 1}]}]
    ]
-  }
+  },
+  "fill": ["300", "400"]
  },
  "youdo-6": {
   "goal": "We find: how many girls there are.",
@@ -262,7 +266,8 @@
     ["All 10 parts are the same. 100% is 10 × 47 = 470 children.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"]], "top": "470 children", "under": [[0, 3, "188 boys"]]}]}],
     ["So take the boys away from all the children. Write how many girls.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"]], "top": "470 children", "under": [[0, 3, "188 boys"], [4, 9, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["282"]
  },
  "exit-0": {
   "goal": "We find: the number when 25% of it is 45.",
@@ -360,6 +365,12 @@
     ["Draw a bar for 300. Mark parts of 30. Color 1 part.", {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "300", "shade": 1}]}],
     ["The whole bar is 100%. 1 part is 100% ÷ 10.", {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "100%", "under": [[0, 0, "100% ÷ 10"]], "shade": 1}]}],
     ["So write the percent for the colored part in each bar.", {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "lab": "400", "under": [[0, 0, "?"]], "shade": 1}, {"n": [10, 30, "30", "g"], "lab": "300", "under": [[0, 0, "?"]], "shade": 1}]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "top": "400", "shade": 1}]},
+    {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "300", "shade": 1}]},
+    [{"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "top": "100%", "under": [[0, 0, "100% ÷ 4"]], "shade": 1}]}, {"k": "bar", "rows": [{"n": [10, 30, "30", "g"], "top": "100%", "under": [[0, 0, "100% ÷ 10"]], "shade": 1}]}],
+    {"k": "bar", "rows": [{"n": [4, 100, "100", "o"], "lab": "400", "under": [[0, 0, "25%"]], "shade": 1}, {"n": [10, 30, "30", "g"], "lab": "300", "under": [[0, 0, "10%"]], "shade": 1}]}
    ]
   }
  },
@@ -425,7 +436,8 @@
     ["Share 30 into the 6 parts. 10% is 30 ÷ 6 = 5. Every part is 5.", {"k": "bar", "rows": [{"n": [10, 5, "5", "o"], "top": "100%", "under": [[0, 5, "60% = 30"]], "shade": 6}]}],
     ["So count all 10 parts to find the number. Then write why 18 is wrong.", {"k": "bar", "rows": [{"n": [10, 5, "5", "o"], "top": "?", "under": [[0, 5, "60% = 30"]], "shade": 6}]}]
    ]
-  }
+  },
+  "fill": ["50"]
  },
  "pre-2": {
   "goal": "We find: 70 × 10.",
@@ -512,86 +524,10 @@
     ["So mark 25% to the end of the bar. Count the parts.", {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%", "under": [[0, 3, "? parts"]]}]}]
    ],
    "write": [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         25,
-         "25%",
-         "o"
-        ],
-        [
-         75,
-         "",
-         "w"
-        ]
-       ],
-       "top": "100%"
-      }
-     ]
-    },
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         25,
-         "25%",
-         "o"
-        ],
-        [
-         25,
-         "25%",
-         "o"
-        ],
-        [
-         50,
-         "",
-         "w"
-        ]
-       ],
-       "top": "100%"
-      }
-     ]
-    },
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "n": [
-        4,
-        25,
-        "25%",
-        "o"
-       ],
-       "top": "100%"
-      }
-     ]
-    },
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "n": [
-        4,
-        25,
-        "25%",
-        "o"
-       ],
-       "top": "100%",
-       "under": [
-        [
-         0,
-         3,
-         "4 parts"
-        ]
-       ]
-      }
-     ]
-    }
+    {"k": "bar", "rows": [{"parts": [[25, "25%", "o"], [75, "", "w"]], "top": "100%"}]},
+    {"k": "bar", "rows": [{"parts": [[25, "25%", "o"], [25, "25%", "o"], [50, "", "w"]], "top": "100%"}]},
+    {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%"}]},
+    {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%", "under": [[0, 3, "4 parts"]]}]}
    ]
   }
  }

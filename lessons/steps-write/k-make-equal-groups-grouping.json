@@ -297,7 +297,8 @@
     ["89 is 8 tens and 9 ones.", [{"k": "own", "marks": [["ring", 129, 5, 60, 56]], "h": 120}, {"k": "gk", "p": [["b10", 0, 8, 9]]}]],
     ["So add 1 more. The ones make a new ten. Write the number.", [{"k": "own", "marks": [["t", 221, 33, "?", "b", 34]], "h": 120}, {"k": "gk", "p": [["b10", 0, 8, 9, {"a": [0, 0, 1]}]]}]]
    ]
-  }
+  },
+  "fill": ["90"]
  },
  "pre-1": {
   "goal": "We find: how many apples are in each group.",
@@ -321,7 +322,8 @@
     ["Count the apples in the first group.", {"k": "own", "marks": [["path", "M43.0,9 H157.0 a31.0,31.0 0 0,1 0,62 H43.0 a31.0,31.0 0 0,1 0,-62 Z", "b"], ["t", 44, 43, "1", "k", 32], ["t", 100, 43, "2", "k", 32], ["t", 156, 43, "?", "k", 32]]}],
     ["So count the other groups. Is it the same number? Write it.", {"k": "own", "marks": [["t", 44, 43, "1", "k", 32], ["t", 100, 43, "2", "k", 32], ["t", 156, 43, "?", "k", 32]]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-2": {
   "goal": "We decide: do 12 counters make 6 groups of 2?",
@@ -384,6 +386,13 @@
     ["Loop 2 counters. This is 1 group.", {"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["t", 70, 35, "1", "b", 34]]}],
     ["Loop the next 2. Keep going.", {"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["path", "M145,5 h130 v60 h-130 Z", "b"], ["t", 70, 35, "1", "b", 34], ["t", 210, 35, "2", "b", 34]]}],
     ["So finish the loops. Count them. Circle True or False.", [{"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["path", "M145,5 h130 v60 h-130 Z", "b"]], "h": 220}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["t", 70, 35, "1", "b", 34]]},
+    {"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["path", "M145,5 h130 v60 h-130 Z", "b"], ["t", 70, 35, "1", "b", 34], ["t", 210, 35, "2", "b", 34]]},
+    {"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["path", "M145,5 h130 v60 h-130 Z", "b"], ["t", 70, 35, "1", "b", 34], ["t", 210, 35, "2", "b", 34]]},
+    [{"k": "own", "marks": [["path", "M5,5 h130 v60 h-130 Z", "b"], ["t", 70, 35, "1", "b", 30], ["path", "M145,5 h130 v60 h-130 Z", "b"], ["t", 210, 35, "2", "b", 30], ["path", "M5,75 h130 v60 h-130 Z", "b"], ["t", 70, 105, "3", "b", 30], ["path", "M145,75 h130 v60 h-130 Z", "b"], ["t", 210, 105, "4", "b", 30]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },
@@ -415,7 +424,8 @@
     ["Touch each loop. Count the groups.", {"k": "own", "marks": [["t", 222, 42, "1", "b", 36], ["t", 222, 112, "2", "b", 36], ["t", 222, 182, "?", "b", 36]], "crop": [-4, 0, 250, 224]}],
     ["So say the last number. Write how many groups.", [{"k": "own", "h": 220}, {"k": "eq", "rows": ["? groups of 3"], "size": 34}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-3": {
   "goal": "We decide: are the groups equal?",

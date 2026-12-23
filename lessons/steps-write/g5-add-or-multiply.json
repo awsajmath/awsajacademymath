@@ -132,7 +132,8 @@
     ["Cut the bar of 30 into parts of 5.", {"k": "bar", "rows": [{"n": [6, 5, "5"], "top": "30"}, {"parts": [[5, "5", "g"]]}]}],
     ["So count the parts. Write how many times the size of 5 it is.", {"k": "bar", "rows": [{"n": [6, 5, "5"], "top": "30", "under": [[0, 5, "? parts"]]}, {"parts": [[5, "5", "g"]]}]}]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "pre-1": {
   "goal": "We find: the step that undoes × 4.",
@@ -154,7 +155,8 @@
     ["Now go back from 8 to 2. Cut 8 into 4 equal parts. One part is 2.", {"k": "bar", "rows": [{"n": [4, 2, "2"], "shade": 1, "top": "8"}]}],
     ["So write the step that takes 8 back to 2.", {"k": "mach", "in": "2", "ops": ["× 4"], "out": "8", "back": ["?"]}]
    ]
-  }
+  },
+  "fill": ["÷ 4"]
  },
  "wedo-3": {
   "goal": "We decide: which sentences are true for 10 and 100?",
@@ -186,7 +188,8 @@
     ["Sentence 4: draw 10 more than 10. 10 + 10 = 20. Compare it with 100.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [10, "10", "p"]]}, {"parts": [[100, "100"]]}]}],
     ["So circle every sentence that is true.", {"k": "tab", "head": ["", "True or false?"], "rows": [["100 is 90 more than 10", "?"], ["100 is 10 times the size of 10", "?"], ["10 is a tenth the size of 100", "?"], ["100 is 10 more than 10", "?"]]}]
    ]
-  }
+  },
+  "fill": [null, "✓", "✓", "✓", "✗"]
  },
  "youdo-3": {
   "goal": "We find: the next 2 numbers for each rule.",
@@ -216,7 +219,8 @@
     ["Then make 2 copies again. The jumps get bigger and bigger.", {"k": "line", "lo": 0, "hi": 45, "step": 5, "lab": [0, 5, 10, 30], "jumps": [[5, 10, "× 2"], [10, 20, "× 2"], [20, 40, "× 2"]], "ask": [20, 40]}],
     ["So write the next 2 numbers for each rule.", {"k": "tab", "head": ["Rule", "1st", "2nd", "3rd", "4th"], "rows": [["+ 5", 5, 10, "?", "?"], ["× 2", 5, 10, "?", "?"]], "first": true}]
    ]
-  }
+  },
+  "fill": ["15", "20", "20", "40"]
  },
  "youdo-5": {
   "goal": "We decide: which sentence is true for 6 and 24?",
@@ -275,7 +279,8 @@
     ["Sentence 2: draw 5 more than 4. 4 + 5 = 9. Compare it with 20.", {"k": "bar", "rows": [{"parts": [[20, "20"]]}, {"parts": [[4, "4", "g"], [5, "5 more", "p"]]}]}],
     ["So circle True or False for each sentence.", {"k": "tab", "head": ["", "True or false?"], "rows": [["9 is 3 times the size of 3", "?"], ["20 is 5 more than 4", "?"]]}]
    ]
-  }
+  },
+  "fill": [null, "✓", "✗"]
  },
  "youdo-7": {
   "goal": "We decide: who is right, Mo or Amir?",
@@ -304,7 +309,8 @@
     ["Amir multiplies. Cut 6 into 2s. Cut 18 into 6s. Is it the same number of copies?", {"k": "bar", "rows": [{"parts": [[2, "2"]]}, {"n": [3, 2, "2", "o"], "top": "6"}, {"n": [3, 6, "6", "g"], "top": "18"}]}],
     ["So write what Mo adds and what Amir multiplies by. Decide who is right.", {"k": "tab", "head": ["", "Rule", "1st", "2nd", "3rd"], "rows": [["Mo", "+ ?", 2, 6, 10], ["Amir", "× ?", 2, 6, 18]], "first": true}]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "pre-2": {
   "goal": "We find: the next number.",
@@ -326,7 +332,8 @@
     ["Look at 8 and 12. Is it the same jump, + 4?", [{"k": "own", "h": 110, "marks": [["ring", 106, 2, 190, 78]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[4, 8, "+ 4"], [8, 12, "+ 4"]], "ask": [16]}]],
     ["So jump + 4 again from 12. Write the number where you land.", [{"k": "own", "h": 110, "marks": [["ring", 208, 2, 190, 78]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[4, 8, "+ 4"], [8, 12, "+ 4"], [12, 16, "+ 4"]], "ask": [16]}]]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "ido-0": {
   "goal": "We find: how many more 8 is than 2.",
@@ -356,7 +363,8 @@
     ["Now go back from 8 to 2. It is the same number, but we take away.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[2, 8, "+ ?"], [8, 2, "− ?", "b"]]}],
     ["So write how many more 8 is than 2.", [{"k": "own", "h": 170, "marks": [["fill", 150, 4, 90, 42, "w"], ["fill", 150, 215, 90, 42, "w"], ["t", 191, 26, "+ ?", "r", 32], ["t", 191, 236, "− ?", "r", 32]], "crop": [0, 0, 382, 272]}, {"k": "bar", "rows": [{"parts": [[2, "2"]], "lab": "A"}, {"parts": [[2, "2"], [6, "?", "g"]], "lab": "B"}]}]]
    ]
-  }
+  },
+  "fill": ["6", "6", "6"]
  },
  "ido-2": {
   "goal": "We find: 2 numbers that can come next.",
@@ -449,7 +457,8 @@
     ["Go down from 6. Make 3 groups of 6. Do the same for 8.", [{"k": "own", "marks": [["path", "M382,8 H476 V186 H382 Z", "y"], ["path", "M522,8 H616 V186 H522 Z", "y"], ["t", 134, 120, "× 3", "r", 26], ["t", 274, 120, "× 3", "r", 26], ["t", 414, 120, "× 3", "r", 26], ["t", 554, 120, "× 3", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "g"], [6, "6", "g"], [6, "6", "g"]]}, {"parts": [[8, "8", "g"], [8, "8", "g"], [8, "8", "g"]]}]}]],
     ["So write the 3 missing numbers on the bottom line.", {"k": "own", "marks": [["t", 134, 120, "× 3", "r", 26], ["t", 274, 120, "× 3", "r", 26], ["t", 414, 120, "× 3", "r", 26], ["t", 554, 120, "× 3", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["12", "18", "24"]
  },
  "youdo-4": {
   "goal": "We find: the 3 missing numbers on the bottom line.",
@@ -480,7 +489,8 @@
     ["Go down from 9. Make 4 groups of 9. Do the same for 12.", [{"k": "own", "marks": [["path", "M382,8 H476 V186 H382 Z", "y"], ["path", "M522,8 H616 V186 H522 Z", "y"], ["t", 134, 120, "× 4", "r", 26], ["t", 274, 120, "× 4", "r", 26], ["t", 414, 120, "× 4", "r", 26], ["t", 554, 120, "× 4", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}, {"k": "bar", "rows": [{"parts": [[9, "9", "g"], [9, "9", "g"], [9, "9", "g"], [9, "9", "g"]]}, {"parts": [[12, "12", "g"], [12, "12", "g"], [12, "12", "g"], [12, "12", "g"]]}]}]],
     ["So write the 3 missing numbers on the bottom line.", {"k": "own", "marks": [["t", 134, 120, "× 4", "r", 26], ["t", 274, 120, "× 4", "r", 26], ["t", 414, 120, "× 4", "r", 26], ["t", 554, 120, "× 4", "r", 26], ["t", 310, 212, "?", "r", 30], ["t", 450, 212, "?", "r", 30], ["t", 590, 212, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["24", "36", "48"]
  },
  "youdo-0": {
   "goal": "We find: what to add to 5 to make 15, and how to go back.",
@@ -508,7 +518,8 @@
     ["Jump from 5 to 15. Then jump back. Both jumps are the same length.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 15], "jumps": [[5, 15, "+ ?"], [15, 5, "− ?", "b"]]}],
     ["So write + and the number on top. Write − and the number under.", {"k": "own", "marks": [["t", 191, 31, "+ ?", "r", 30], ["t", 191, 240, "− ?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "youdo-1": {
   "goal": "We find: what to multiply 5 by to make 15, and how to go back.",
@@ -536,7 +547,8 @@
     ["Start at 0. Jump 5 each time until you reach 15. Count the jumps.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [15]}],
     ["So write × and the number on top. Write ÷ and the number under.", {"k": "own", "marks": [["t", 191, 31, "× ?", "r", 30], ["t", 191, 240, "÷ ?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "youdo-2": {
   "goal": "We find: how many times the size of A bar B is.",
@@ -562,6 +574,11 @@
     ["Look at bar A. It is 1 part. Its size is 3.", {"k": "own", "marks": [["ring", 42, 3, 138, 64]]}],
     ["Look at the first part of B. It is the same size as A. That is 1 copy of A.", {"k": "own", "marks": [["ring", 42, 3, 138, 64], ["ring", 42, 83, 138, 64], ["t", 111, 75, "1", "r", 14]]}],
     ["So count all the copies of A in B. Write the number.", {"k": "own", "marks": [["t", 111, 75, "1", "r", 18], ["t", 241, 75, "2", "r", 18], ["t", 420, 75, "keep counting", "r", 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 42, 3, 138, 64]]},
+    {"k": "own", "marks": [["t", 111, 75, "1", "b", 24], ["t", 241, 75, "2", "b", 24], ["t", 371, 75, "?", "b", 24], ["t", 501, 75, "?", "b", 24]]},
+    {"k": "own", "marks": [["t", 111, 75, "1", "b", 24], ["t", 241, 75, "2", "b", 24], ["t", 371, 75, "3", "b", 24], ["t", 501, 75, "4", "b", 24]]}
    ]
   }
  },

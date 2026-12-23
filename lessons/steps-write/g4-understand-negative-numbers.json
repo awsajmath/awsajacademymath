@@ -317,7 +317,8 @@
     ["Jump down only 1 from 0. Look at the box: what number is there?", {"+": 1, "jumps": [[0, -1, "1 less"]]}],
     ["So decide: is Laith right? Write the number that comes after 0.", {"k": "cards", "items": ["2", "1", "0", "?"]}]
    ]
-  }
+  },
+  "fill": ["−1"]
  },
  "wedo-3": {
   "goal": "We find: the coldest temperature.",
@@ -405,7 +406,8 @@
     ["Mark −5 °C and −1 °C. They are below 0. Which one is further down?", {"k": "line", "lo": -6, "hi": 4, "step": 1, "vert": true, "pts": [[3, "", "o"], [-5, "", "b"], [-1, "", "p"]], "lab": 1}],
     ["So read the marks from the bottom up. Write them in order.", [{"k": "line", "lo": -6, "hi": 4, "step": 1, "vert": true, "pts": [[3, "", "o"], [-5, "", "b"], [-1, "", "p"]], "lab": 1}, {"k": "cards", "items": [["?", "coldest"], ["?", ""], ["?", "warmest"]]}]]
    ]
-  }
+  },
+  "fill": ["−5 °C", "−1 °C", "3 °C"]
  },
  "youdo-7": {
   "goal": "We decide: is −10 greater than −1?",
@@ -435,7 +437,8 @@
     ["Look only at −10 and −1. Which one is further right?", {"k": "line", "lo": -11, "hi": 1, "step": 1, "pts": [[-1, "", "b"], [-10]], "lab": 1}],
     ["So decide: is Saad right? Write the greater number.", {"k": "eq", "rows": ["? is greater."]}]
    ]
-  }
+  },
+  "fill": ["−1"]
  },
  "youdo-1": {
   "goal": "We find: the number at A.",
@@ -465,6 +468,12 @@
     ["A is to the left. These numbers are less than 0. They have a minus sign.", {"k": "own", "marks": [["path", "M2,126 H274 V164 H2 Z", "g"], ["t", 150, 34, "less than 0", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}],
     ["Jump left from 0. The first jump lands on −1.", {"k": "own", "marks": [["path", "M298.0,80 Q273.4,42 249.8,80", "g"], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}],
     ["So jump on to A. Count the jumps. Write the number with its minus sign.", {"k": "own", "marks": [["path", "M298.0,80 Q273.4,42 249.8,80 M244.8,80 Q220.2,42 196.60000000000002,80", "g"], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 278, 76, 44, 90], ["ring", 116, 48, 49, 62], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]},
+    {"k": "own", "marks": [["line", 300, 74, 300, 120, "g"], ["t", 150, 34, "left", "g", 24], ["t", 450, 34, "right", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]},
+    {"k": "own", "marks": [["path", "M298,82 Q273.4,46 249.8,82 M244.8,82 Q220.2,46 196.6,82 M191.6,82 Q172,46 145,90", "g"], ["t", 273.4, 46, "1", "g", 24], ["t", 220.2, 46, "2", "g", 24], ["t", 172, 46, "3", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]},
+    {"k": "own", "marks": [["path", "M298,82 Q273.4,46 249.8,82 M244.8,82 Q220.2,46 196.6,82 M191.6,82 Q172,46 145,90", "g"], ["t", 273.4, 46, "1", "g", 24], ["t", 220.2, 46, "2", "g", 24], ["t", 172, 46, "3", "g", 24], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "−3", "b", 32]], "crop": [-6, 14, 612, 158]}
    ]
   }
  },

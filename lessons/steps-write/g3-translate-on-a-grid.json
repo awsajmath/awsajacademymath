@@ -371,7 +371,8 @@
     ["It moves 3 squares. Look at the top right vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 173.4, 81.19999999999999, "r"], ["arrow", 173.4, 81.19999999999999, 319.7, 81.19999999999999, "r"], ["dot", 325.4, 81.19999999999999, "r"], ["t", 249.4, 54.599999999999994, "?", "r", 24]]}],
     ["So did every vertex move the same? Circle True or False. Say why.", [{"k": "own", "marks": [["dot", 97.4, 157.2, "r"], ["arrow", 97.4, 157.2, 205.70000000000002, 157.2, "r"], ["dot", 211.4, 157.2, "r"], ["t", 154.4, 180.0, "3", "r", 26], ["dot", 173.4, 81.19999999999999, "r"], ["arrow", 173.4, 81.19999999999999, 319.7, 81.19999999999999, "r"], ["dot", 325.4, 81.19999999999999, "r"], ["t", 249.4, 54.599999999999994, "?", "r", 24]], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-6": {
   "goal": "We find: all the moves that take (2, 1) to (5, 4).",
@@ -433,6 +434,12 @@
     ["We move left. Which number changes: the across number or the up number?", [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "?"]], "first": true}]],
     ["Only the across number changes. The up number stays 1.", [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "1"]], "first": true, "hc": [1]}]],
     ["So count 2 squares left from 5. Circle the new point.", [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"]], "h": 200}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["arrow", 261.6, 164.8, 225.6, 164.8, "r"]], "h": 200}, {"k": "tab", "head": ["", "across", "up"], "rows": [["D", "5", "1"], ["new point", "?", "1"]], "first": true, "hc": [1]}],
+    [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"]], "h": 200}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4}],
+    [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["path", "M221.6 156.8 Q201.6 120.8 181.6 156.8", "r"], ["dot", 181.6, 164.8, "b"], ["t", 172, 102, "(3, 1)", "b", 36]], "h": 270}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4, "now": [1]}]
    ]
   }
  }

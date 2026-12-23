@@ -303,7 +303,8 @@
     ["90 is 9 tens. 30 is 3 tens.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "9 tens"}], ["b10", 0, 3, 0, {"lab": "3 tens"}]]]}]],
     ["So take 3 tens from 9 tens. Write the other part.", [{"k": "own", "marks": [["t", 160, 170, "?", "r", 34]], "h": 170}, {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "9 tens − 3 tens = ? tens"}]]}]]
    ]
-  }
+  },
+  "fill": ["60", "6"]
  },
  "ido-0": {
   "goal": "We find: each sum, and which digit changes.",
@@ -437,7 +438,8 @@
     ["Now the tens. 4 tens − 2 tens = ?", {"k": "own", "marks": [["path", "M114,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "8", "b", 36], ["t", 144, 201, "?", "r", 36]]}],
     ["So write the tens. Take away nothing in the hundreds. Write the hundreds.", {"k": "own", "marks": [["t", 208, 201, "8", "b", 36], ["t", 144, 201, "?", "r", 36], ["t", 80, 201, "?", "r", 36]]}]
    ]
-  }
+  },
+  "fill": ["2", "7"]
  },
  "youdo-2": {
   "goal": "We find: 405 + 30.",
@@ -469,7 +471,8 @@
     ["Now the tens. 0 tens + 3 tens = ?", {"k": "own", "marks": [["path", "M114,40 h60 V232 h-60 Z", "p"], ["t", 208, 201, "5", "b", 36], ["t", 144, 201, "?", "r", 36]]}],
     ["So write the tens. Add nothing in the hundreds. Write the hundreds.", {"k": "own", "marks": [["t", 208, 201, "5", "b", 36], ["t", 144, 201, "?", "r", 36], ["t", 80, 201, "?", "r", 36]]}]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  },
  "exit-0": {
   "goal": "We find: which digit changed.",

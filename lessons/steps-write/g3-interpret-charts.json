@@ -460,7 +460,8 @@
     ["Draw a bar for 30 cars. Cut it into 3 equal parts, 1 part for each circle.", [{"k": "own", "marks": [["path", "M170 6H396V86H170Z", "r"]], "h": 150, "crop": [0, 0, 482, 250]}, {"k": "bar", "rows": [{"n": [3, 10, "?", "o"], "top": "30 cars"}]}]],
     ["So how many cars are in 1 part? Circle a), b) or c).", [{"k": "bar", "rows": [{"n": [3, 10, "?", "o"], "top": "30 cars"}]}, {"k": "cards", "items": ["a) 1 car", "b) 5 cars", "c) 10 cars"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10", "10"]
  },
  "exit-1": {
   "goal": "We decide: is what Eman says true or false?",

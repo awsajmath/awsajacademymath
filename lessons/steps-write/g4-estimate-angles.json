@@ -58,7 +58,8 @@
     2,
     2
    ]
-  }
+  },
+  "fill": ["45", "45"]
  },
  "exit-1": {
   "goal": "We find: about how big the angle is.",
@@ -222,6 +223,11 @@
     ["Draw a bar. Shade 1/2 of it.", {"k": "frac", "items": [[1, 2, "1/2"]]}],
     ["Draw a bar of the same length under it. Cut it into 6 equal parts: sixths.", {"k": "frac", "items": [[1, 2, "1/2"], [0, 6, "?/6"]]}],
     ["So count the sixths that fit under 1/2. Circle that fraction.", [{"k": "frac", "items": [[1, 2, "1/2"], [0, 6, "?/6"]]}, {"k": "cards", "items": ["2/6", "3/6", "4/6"]}]]
+   ],
+   "write": [
+    {"k": "frac", "items": [[1, 2, "1/2"], [0, 6, "?/6"]]},
+    {"k": "frac", "items": [[1, 2, "1/2"], [0, 6, "?/6"]]},
+    [{"k": "frac", "items": [[1, 2, "1/2"], [3, 6, "3/6", "b"]]}, {"k": "cards", "items": ["2/6", "3/6", "4/6"], "now": [1]}]
    ]
   }
  },
@@ -390,7 +396,8 @@
     ["Draw a bar for 90°. Cut it into 2 equal parts. Angle a is 1 part.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "90°", "parts": [[45, "a = ?", "o"], [45, "", "w"]]}]}]],
     ["So work out half of 90. Write the number for angle a.", {"k": "own", "marks": [["t", 222, 235, "?"]]}]
    ]
-  }
+  },
+  "fill": ["45°"]
  },
  "wedo-2": {
   "goal": "We decide: is this angle about 150°?",
@@ -474,6 +481,11 @@
     ["Draw a blue line to the left. This makes a straight line: 180°.", {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"], ["t", 280, 214, "180°", "b"], ["path", "M340,260 A60,60 0 0 0 220,260", "b"]], "crop": [70, 60, 420, 250]}],
     ["170° is 10° less than 180°. A 10° gap is very small. Look at it.", [{"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"]], "crop": [70, 215, 410, 70], "h": 110}, {"k": "angle", "from": 170, "parts": [[10, "", "g"]], "t": "10° gap"}]],
     ["So draw the second side just over the blue line. Draw the arc.", {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"], ["t", 130, 215, "?"]], "crop": [70, 60, 420, 250]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"], ["t", 280, 214, "180°", "b"], ["path", "M340,260 A60,60 0 0 0 220,260", "b"]], "crop": [70, 60, 420, 250]},
+    [{"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["dot", 280, 260, "k"]], "crop": [70, 215, 410, 70], "h": 110}, {"k": "angle", "from": 170, "parts": [[10, "", "g"]], "t": "10° gap"}],
+    {"k": "own", "marks": [["line", 100, 260, 280, 260, "b"], ["line", 280, 260, 460, 260, "k"], ["line", 280, 260, 102.7, 228.7, "r"], ["dot", 280, 260, "k"], ["path", "M340,260 A60,60 0 0 0 220.9,249.6", "r"], ["t", 280, 180, "170°", "r", 30]], "crop": [70, 60, 420, 250]}
    ]
   }
  },
@@ -536,7 +548,8 @@
     ["So write more or less in the first space. Write your estimate in the second space.", [{"k": "own", "marks": [["line", 87, 134.6, 87.0, 19.6, "b"], ["t", 131, 27.6, "90°", "b", 20], ["line", 87, 134.6, 5.7, 53.3, "b"], ["t", -34.3, 45.3, "135°", "b", 20]], "crop": [-76.6, -2.4, 329.6, 165.4], "h": 210}, {"k": "cards", "items": ["more", "less", "about ?°"]}]]
    ]
   },
-  "note": "Accept an estimate from 110° to 130°."
+  "note": "Accept an estimate from 110° to 130°.",
+  "fill": ["120"]
  },
  "exit-0": {
   "goal": "We find: the best estimate for the angle.",

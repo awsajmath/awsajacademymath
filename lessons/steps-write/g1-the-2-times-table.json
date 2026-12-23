@@ -101,7 +101,8 @@
     ["1 plate is 1 group of 2. Point to the next group.", {"k": "own", "marks": [["ring", 77, 1, 66, 66], ["t", 34, 82, "1", "b", 28]], "crop": [0, 0, 296, 96]}],
     ["So count the plates. Write how many groups.", {"k": "own", "marks": [["t", 34, 82, "1", "b", 28], ["t", 110, 82, "2", "b", 28], ["t", 186, 82, "?", "b", 28], ["t", 262, 82, "?", "b", 28]], "crop": [0, 0, 296, 96]}]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  },
  "pre-2": {
   "goal": "We find: 2 + 2 + 2 written with ×.",
@@ -150,7 +151,8 @@
     ["2 and 2 more is 4.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 8, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"]], "hide": [6]}]],
     ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 8, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]], "ask": [6]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "ido-1": {
   "goal": "We find: the fact for the array.",
@@ -184,7 +186,8 @@
     ["We are at 4. Keep jumping in 2s.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"]], "hide": [8]}]],
     ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 10, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "ask": [8]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "wedo-0": {
   "goal": "We find: how many shoes, and the fact.",
@@ -218,7 +221,8 @@
     ["We are at 4. Keep jumping in 2s.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 16, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"], [10, 12, "2"]], "hide": [14]}]],
     ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 16, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"], [10, 12, "2"], [12, 14, "2"]], "ask": [14]}]]
    ]
-  }
+  },
+  "fill": ["14"]
  },
  "wedo-1": {
   "goal": "We find: the missing numbers on the number line.",
@@ -270,7 +274,8 @@
     ["We are at 4. Keep jumping in 2s.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "hide": [10]}]],
     ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"]], "ask": [10]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "wedo-3": {
   "goal": "We find: ? × 2 = 18",
@@ -322,7 +327,8 @@
     ["We are at 4. Keep jumping in 2s.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"]], "hide": [10]}]],
     ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"]], "ask": [10]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "youdo-1": {
   "goal": "We find: 3 × 2 = ?",

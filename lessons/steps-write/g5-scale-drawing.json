@@ -192,7 +192,8 @@
     ["Cut the last 1 into 2 halves.", {"k": "bar", "rows": [{"parts": [[7, "7"], [0.5, ""], [0.5, "", "g"], [7, "7", "g"]], "top": "15", "under": [[1, 2, "1/2 + 1/2"]]}]}],
     ["So put one half with each 7. Write how much 1 part is.", {"k": "bar", "rows": [{"parts": [[7, "7"], [0.5, ""]], "top": "?"}, {"parts": [[0.5, "", "g"], [7, "7", "g"]], "top": "?"}]}]
    ]
-  }
+  },
+  "fill": ["7.5", "7.5"]
  },
  "warm-2": {
   "goal": "We find: 180 − 65.",
@@ -214,7 +215,8 @@
     ["Draw 180 as a bar. Mark the 65. The rest is the other angle.", {"k": "bar", "rows": [{"parts": [[65, "65"], [115, "?", "b"]], "top": "180"}]}],
     ["So take 65 from 180. Jump back 60 to 120. Jump back 5 more. Write where you land.", {"k": "open", "stops": ["?", "120", "180"], "at": [0, 13, 65], "jumps": [[2, 1, "− 60"], [1, 0, "− 5"]]}]
    ]
-  }
+  },
+  "fill": ["115"]
  },
  "wedo-3": {
   "goal": "We find: how long the real wall is.",
@@ -273,7 +275,8 @@
     ["Draw the wall on squared paper. Stop in the middle of a square. This is allowed.", {"k": "bar", "rows": [{"parts": [[2, "2 m", "w"], [2, "2 m", "w"]], "lab": "squares"}, {"parts": [[2, "2 m"], [1, "1 m"]], "lab": "wall"}]}],
     ["So write how many squares the wall is. Circle True or False.", {"k": "dline", "top": ["squares", 0, 1, "?", 2], "bot": ["m", 0, 2, 3, 4], "at": [0, 1, 1.5, 2]}]
    ]
-  }
+  },
+  "fill": ["1 1/2"]
  },
  "pre-1": {
   "goal": "We find: how many squares long the rectangle is.",
@@ -300,6 +303,11 @@
     0,
     1,
     2
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"]]},
+    {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"], ["fill", 38, 38, 34, 34, "y"], ["t", 55, 55, "1", "r", 22]]},
+    {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"], ["fill", 38, 38, 136, 34, "y"], ["t", 55, 55, "1", "r", 28], ["t", 89, 55, "2", "r", 28], ["t", 123, 55, "3", "r", 28], ["t", 157, 55, "4", "r", 28], ["t", 106, 20, "4 squares", "b", 28]]}
    ]
   }
  },
@@ -366,7 +374,8 @@
     ["The width is 3 groups of 5 m. 3 × 5 = ?", [{"k": "own", "marks": [["line", 38, 38, 38, 140, "r"], ["t", 106.0, 158.0, "4", "r", 22], ["t", 22.0, 89.0, "3", "r", 22]], "h": 160}, {"k": "bar", "rows": [{"n": [4, 5, "5 m"], "top": "? m", "lab": "length"}, {"n": [3, 5, "5 m", "g"], "top": "? m", "lab": "width"}]}]],
     ["So write the real length and the real width in meters.", {"k": "own", "marks": [["t", 106.0, 158.0, "?", "r", 22], ["t", 22.0, 89.0, "?", "r", 22]]}]
    ]
-  }
+  },
+  "fill": ["20 m", "15 m"]
  },
  "youdo-2": {
   "goal": "We find: the real length of the field.",
@@ -396,7 +405,8 @@
     ["2 squares are 20 m. The length is 6 groups of 10 m. 6 × 10 = ?", [{"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "6", "r", 22]], "h": 150}, {"k": "bar", "rows": [{"n": [6, 10, "10 m"], "under": [[0, 1, "20 m"]], "top": "? m"}]}]],
     ["So write the real length in meters.", {"k": "own", "marks": [["line", 36, 132, 228, 132, "r"], ["t", 132.0, 149.0, "?", "r", 22]]}]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "youdo-7": {
   "goal": "We find: the real length and width of the room.",
@@ -427,7 +437,8 @@
     ["The width is 4 groups of 2 m. 4 × 2 = ?", [{"k": "own", "marks": [["line", 34, 34, 34, 154, "r"], ["t", 124.0, 170.0, "6", "r", 22], ["t", 20.0, 94.0, "4", "r", 22]], "h": 160}, {"k": "bar", "rows": [{"n": [6, 2, "2 m"], "top": "? m", "lab": "length"}, {"n": [4, 2, "2 m", "g"], "top": "? m", "lab": "width"}]}]],
     ["So write the real length and the real width in meters.", {"k": "own", "marks": [["t", 124.0, 170.0, "?", "r", 22], ["t", 16, 94.0, "?", "r", 22]]}]
    ]
-  }
+  },
+  "fill": ["12 m", "8 m"]
  },
  "wedo-1": {
   "goal": "We decide: is it true that B is not a scale drawing of A?",
@@ -491,7 +502,8 @@
     ["Now 1 square is 12 cm. How many jumps of 12 cm do you need?", [{"k": "own", "marks": [["path", "M4,284 H404 V354 H4 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": [0, 12], "u": " cm", "jumps": []}]],
     ["So write the number of squares in each empty box.", {"k": "own", "marks": [["t", 304, 179, "?", "r", 40], ["t", 304, 249, "?", "r", 40], ["t", 304, 319, "?", "r", 40]]}]
    ]
-  }
+  },
+  "fill": ["4", "3", "1"]
  },
  "youdo-4": {
   "goal": "We decide: which shapes are scale drawings of A?",

@@ -354,6 +354,12 @@
     ["B has 5 sides and 5 lines. Look down the table. What do you notice?", [{"k": "own", "marks": [["path", "M206 4 L368 4 L368 160 L206 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "", ""]], "first": true}]],
     ["Now look at C. Count its sides.", [{"k": "own", "marks": [["path", "M404 4 L568 4 L568 160 L404 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "?", "?"]], "first": true}]],
     ["So use the pattern. Write how many lines C has.", "="]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M8 4 L170 4 L170 160 L8 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "", ""], ["C", "", ""]], "first": true}],
+    [{"k": "own", "marks": [["path", "M206 4 L368 4 L368 160 L206 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "", ""]], "first": true}],
+    [{"k": "own", "marks": [["path", "M404 4 L568 4 L568 160 L404 160 Z", "o"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "?", "?"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M404 4 L568 4 L568 160 L404 160 Z", "o"], ["line", 409.0, 84.0, 559.0, 84.0, "r"], ["line", 419.0, 46.5, 549.0, 121.5, "r"], ["line", 446.5, 19.0, 521.5, 149.0, "r"], ["line", 484.0, 9.0, 484.0, 159.0, "r"], ["line", 521.5, 19.0, 446.5, 149.0, "r"], ["line", 549.0, 46.5, 419.0, 121.5, "r"]], "h": 150}, {"k": "tab", "head": ["Shape", "Sides", "Lines of symmetry"], "rows": [["A", "3", "3"], ["B", "5", "5"], ["C", "6", "6"]], "first": true}]
    ]
   }
  },
@@ -454,6 +460,12 @@
     ["Try a line from corner to corner. Fold the top part over. Does the red shape fit?", {"k": "own", "marks": [["line", 20, 212, 260, 68, "r"], ["path", "M145.9 256.5 L240.0 80.0 L40.0 200.0 Z", "r"]], "crop": [0, 30, 280, 250]}],
     ["No, it sticks out. The line from corner to corner does not work.", "="],
     ["So count only the lines that work. Circle one choice.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["a) 0", "b) 1", "c) 2", "d) 4"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 140, 60, 140, 220, "r"]]},
+    {"k": "own", "marks": [["line", 20, 140, 260, 140, "r"]]},
+    {"k": "own", "marks": [["line", 20, 212, 260, 68, "r"], ["path", "M145.9 256.5 L240.0 80.0 L40.0 200.0 Z", "r"]], "crop": [0, 30, 280, 250]},
+    [{"k": "own", "h": 200, "marks": [["line", 140, 60, 140, 220, "r"], ["line", 20, 140, 260, 140, "r"]]}, {"k": "cards", "items": ["a) 0", "b) 1", "c) 2", "d) 4"], "now": [2]}]
    ]
   }
  },

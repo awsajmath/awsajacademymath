@@ -359,6 +359,12 @@
     ["Try sides of 2 cm. Count around. 2 + 2 + 2 + 2 = ?", {"k": "own", "marks": [["path", "M46,46 h80 v80 h-80 Z", "r"]]}],
     ["2 + 2 + 2 + 2 = 8. That is less than 12 cm. The sides must be longer.", {"k": "own", "marks": [["path", "M46,46 h80 v80 h-80 Z", "r"], ["fill", 64, 72, 44, 28, "w"], ["t", 86, 86, "8 cm", "r", 24]]}],
     ["So try longer sides. Draw the square with 12 cm around it. Write how long each side is.", {"k": "own", "marks": [["dot", 46, 46, "r"], ["arrow", 46, 46, 84, 46, "r"], ["arrow", 46, 46, 46, 84, "r"], ["t", 106, 28, "?", "r", 22], ["t", 26, 106, "?", "r", 22]]}]
+   ],
+   "write": [
+    {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "c": "y"}]},
+    {"k": "own", "marks": [["path", "M46,46 h80 v80 h-80 Z", "r"], ["fill", 64, 72, 44, 28, "w"], ["t", 86, 86, "8 cm", "r", 24]]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["?", "?", "?", "?"], "ticks": [1, 1, 1, 1], "c": "y", "in": "12 cm around"}]},
+    {"k": "own", "marks": [["path", "M46,46 h120 v120 h-120 Z", "b"], ["t", 106, 28, "3 cm", "b", 22], ["t", 106, 184, "3 cm", "b", 22], ["t", 193, 106, "3 cm", "b", 22], ["t", 20, 106, "3 cm", "b", 22]], "crop": [-10, -6, 350, 256]}
    ]
   }
  },
@@ -391,6 +397,12 @@
     ["Half of 12 is 6. The top and one side make 6 cm together.", {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M80,190 V70 H320", "r"], ["path", "M320,70 V190 H80", "b"], ["t", 200, 44, "6 cm", "r", 26], ["t", 200, 216, "6 cm", "b", 26]]}],
     ["Find 2 numbers that make 6. Start with 1. What goes with it?", [{"k": "own", "marks": [["path", "M46,86 V46 H86", "r"], ["arrow", 86, 46, 126, 46, "r"], ["t", 166, 45, "?", "r", 22], ["t", 24, 66, "1", "r", 22]], "h": 220}, {"k": "eq", "rows": ["1 + ? = 6", "2 + ? = 6"]}]],
     ["So draw one rectangle for each pair. Count around each one. It must be 12 cm.", [{"k": "own", "h": 260}, {"k": "eq", "rows": ["1 + ? = 6", "2 + ? = 6"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M80,190 V70 H320", "r"], ["path", "M320,70 V190 H80", "b"], ["t", 200, 44, "? cm", "r", 26], ["t", 200, 216, "? cm", "b", 26]]},
+    {"k": "own", "marks": [["fill", 1, 1, 410, 284, "w"], ["path", "M80,190 V70 H320", "r"], ["path", "M320,70 V190 H80", "b"], ["t", 200, 44, "6 cm", "r", 26], ["t", 200, 216, "6 cm", "b", 26]]},
+    [{"k": "own", "marks": [["path", "M46,86 V46 H86", "r"], ["arrow", 86, 46, 126, 46, "r"], ["t", 166, 45, "?", "r", 22], ["t", 24, 66, "1", "r", 22]], "h": 220}, {"k": "eq", "rows": ["1 + ? = 6", "2 + ? = 6"]}],
+    [{"k": "own", "h": 300, "marks": [["fill", 46, 46, 200, 40, "r"], ["path", "M46 46H246V86H46Z", "r"], ["t", 146, 27, "5 cm", "r", 28], ["t", 284, 66, "1 cm", "r", 28], ["fill", 46, 166, 160, 80, "b"], ["path", "M46 166H206V246H46Z", "b"], ["t", 126, 147, "4 cm", "b", 28], ["t", 244, 206, "2 cm", "b", 28]]}, {"k": "gk", "p": [["eq", "1 + {b:5} = 6", 30], ["eq", "2 + {b:4} = 6", 30]]}]
    ]
   },
   "note": "3 cm by 3 cm (a square) is also correct. Any way of turning the rectangles is correct."
