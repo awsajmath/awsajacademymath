@@ -15,6 +15,7 @@
                                  hint, dm (the picture to tap on), quiet (one dashed place around all of them) }
        a building task         { ask, add: { from, to, set(D, n), at: css or [x, y, w, h] or svg => [..] }, hint } each tap adds 1, the − takes 1 off
        a box or a choice       { ask: '... [[30]] ... [[more|less:more]]' }
+       dm with a box in the first step: the picture to look at (else the tool's own first picture)
        at most 2 of the steps get a move: the others keep the box.
      AwsajTap.boxes(html, w => [choices] | null)   the step's words with its answers as boxes, words as choices; null when the automatic box is as good.
        What says the answer again after the box is left out. */
@@ -57,7 +58,7 @@
     if (T.add) {
       const a = T.add, R = rects(svg, { cand: [Object.assign({ id: 'plus' }, typeof a.at === 'function' ? { r: a.at(svg) } : Array.isArray(a.at) ? { r: a.at } : { q: a.at })] })[0]; if (!R) return; const [x, y, w, hh] = R.r, b = Math.min(56 / z, hh);
       h = `<g class="tap-p" data-tap="plus" role="button" tabindex="0" aria-label="Add 1"><rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(hh)}" rx="${f1(8 / z)}" fill="${BLUE}" fill-opacity=".05" stroke="${BLUE}" stroke-width="${f1(sw)}" stroke-dasharray="${dash}"/>${a.sign === false ? '' : `<text x="${f1(x + w - b * .55)}" y="${f1(y + hh / 2)}" font-size="${f1(b * .8)}" font-weight="800" fill="${BLUE}" text-anchor="middle" dominant-baseline="central">+</text>`}</g>` +
-        (S.n > (a.from || 0) ? `<g class="tap-p" data-tap="less" role="button" tabindex="0" aria-label="Take 1 off"><rect x="${f1(x + w - b * 2.2)}" y="${f1(y + (hh - b) / 2)}" width="${f1(b)}" height="${f1(b)}" rx="${f1(8 / z)}" fill="#fff" stroke="${BLUE}" stroke-width="${f1(sw)}"/><text x="${f1(x + w - b * 1.7)}" y="${f1(y + hh / 2)}" font-size="${f1(b * .8)}" font-weight="800" fill="${BLUE}" text-anchor="middle" dominant-baseline="central">−</text></g>` : '');
+        (S.n > (a.from || 0) && a.max !== a.to ? `<g class="tap-p" data-tap="less" role="button" tabindex="0" aria-label="Take 1 off"><rect x="${f1(x + w - b * 2.2)}" y="${f1(y + (hh - b) / 2)}" width="${f1(b)}" height="${f1(b)}" rx="${f1(8 / z)}" fill="#fff" stroke="${BLUE}" stroke-width="${f1(sw)}"/><text x="${f1(x + w - b * 1.7)}" y="${f1(y + hh / 2)}" font-size="${f1(b * .8)}" font-weight="800" fill="${BLUE}" text-anchor="middle" dominant-baseline="central">−</text></g>` : '');
     } else {
       const R = rects(svg, T); if (T.quiet && R.length) { const x0 = Math.min(...R.map(c => c.r[0])), y0 = Math.min(...R.map(c => c.r[1])), x1 = Math.max(...R.map(c => c.r[0] + c.r[2])), y1 = Math.max(...R.map(c => c.r[1] + c.r[3])); h += `<rect class="tap-h" x="${f1(x0)}" y="${f1(y0)}" width="${f1(x1 - x0)}" height="${f1(y1 - y0)}" rx="${f1(8 / z)}" fill="none" stroke="${BLUE}" stroke-width="${f1(sw)}" stroke-dasharray="${dash}"/>`; }
       R.forEach(c => { const p = S.pk.includes(c.id), [x, y, w, hh] = c.r, cx = x + w / 2, cy = y + hh / 2; h += `<g class="tap-p${p ? ' on' : ''}" data-tap="${esc(c.id)}" role="button" tabindex="0" aria-pressed="${p}">` + (T.quiet ? `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(hh)}" fill="#fff" fill-opacity="0"/>${p ? `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(13 / z)}" fill="${BLUE}" stroke="#fff" stroke-width="${f1(3 / z)}"/>` : ''}` : `<rect x="${f1(x + sw)}" y="${f1(y + sw)}" width="${f1(Math.max(1, w - 2 * sw))}" height="${f1(Math.max(1, hh - 2 * sw))}" rx="${f1(8 / z)}" fill="${BLUE}" fill-opacity="${p ? '.2' : '.04'}" stroke="${BLUE}" stroke-width="${f1(p ? sw * 1.7 : sw)}"${p ? '' : ` stroke-dasharray="${dash}"`}/>`) + '</g>'; });
@@ -83,10 +84,10 @@
       const p = dm.apply(this, arguments); if (!p || !p.steps || !gen) return p; let L = null;
       const plan = c0 => { if (L) return L; let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* none */ } const X = s ? JSON.parse(ctx.start) : { rev: {} }, was = ctx._anim, n = p.steps.length; ctx._anim = false; const Ds = p.steps.map(x => { try { x.run && x.run(X); } catch (e) { /* the picture as it is */ } return JSON.parse(JSON.stringify(X.dm || {})); }); ctx._anim = was;
         let m = 0; const all = p.steps.map(x => plain(x.say)); L = p.steps.map((x, i) => { let T = null; const c = { i, n, k: p.kind, say: all[i], html: x.say, D: Ds[i], P: i ? Ds[i - 1] : bare(Ds[0]), D1: Ds[i + 1], Ds, s: s || {}, ctx: c0, all, m }; try { T = gen(c); } catch (e) { console.warn('try it', def.key, e); }
-          if (T === false) return false; if (!T || !T.ask) return null; if (T.cand || T.add) { if (m > 1 || T.cand && !T.ans.length && !T.ok) return T.alt ? { ask: T.alt } : null; m++; return moveOf(T, c); } return { ask: T.ask, hint: T.hint }; }); return L; };
+          if (!i) c0._first = T && T.dm && !T.cand && !T.add ? T.dm : null; if (T === false) return false; if (!T || !T.ask) return null; if (T.cand || T.add) { if (m > 1 || T.cand && !T.ans.length && !T.ok) return T.alt ? { ask: T.alt } : null; m++; return moveOf(T, c); } return { ask: T.ask, hint: T.hint }; }); return L; };
       p.steps.forEach((x, i) => { if (x.try === undefined) x.try = c => plan(c || ctx)[i]; }); return p;
     };
-    def.draw = function (ctx) { ctx.v.box.querySelectorAll('.tap-g').forEach(e => e.remove()); if (!on(ctx)) return dr.apply(this, arguments); ctx.mode = 'show'; try { dr.apply(this, arguments); } finally { ctx.mode = 'try'; } try { overlay(ctx); } catch (e) { console.warn('try it', def.key, e); } };
+    def.draw = function (ctx) { ctx.v.box.querySelectorAll('.tap-g').forEach(e => e.remove()); const t0 = ctx.tr; if (t0 && !t0.k && !t0.move && !t0.read && !t0.done && ctx.mode === 'show' && ctx._first && ctx.s && !ctx.s.dm) ctx.s.dm = JSON.parse(JSON.stringify(ctx._first)); if (!on(ctx)) return dr.apply(this, arguments); ctx.mode = 'show'; try { dr.apply(this, arguments); } finally { ctx.mode = 'try'; } try { overlay(ctx); } catch (e) { console.warn('try it', def.key, e); } };
     ['note', 'read', 'controls'].forEach(k => { const f = def[k]; if (typeof f === 'function') def[k] = function (ctx) { return on(ctx) ? k === 'note' ? '' : [] : f.apply(this, arguments); }; });
     return def;
   }
@@ -105,7 +106,7 @@
   const words = (html, own, D) => boxes(html, (w, a) => { const L = opt(w, a, own, D), t = plain(html).toLowerCase(); return L && !L.some(z => lw(z) !== lw(w) && t.includes('not ' + lw(z)) ) ? L : null; });
   const opt = (w, a, own, D) => ((own && own(w, a)) || (a || pair(w) && !/^(x|y|line|square)$/i.test(w) ? pair(w) || a && (who(w) || letters(w, D)) : null));
   // "Count the vertices: 1, 2, 3, 4." asks for the last number only
-  const count = html => { const t = plain(html), m = /^((?:\d\. )?(?:Now )?[Cc]ount[^:.]*): 1(?:, \d+)*(?: \.\.\.)?,? ?(\d+)?\.$/.exec(t); if (!m) return null; const N = m[2] || '1'; return +N > 1 ? `${m[1]}. There are [[${N}]].` : null; };
+  const count = html => { const t = plain(html), m = /^((?:\d\. )?(?:Now )?[Cc]ount[^:.]*): 1, (?:[\d, .]*, )?(\d+)\.$/.exec(t); return m ? `${m[1]}. How many? [[${m[2]}]]` : null; };
   // the first step's picture with nothing of the step on it: the grid and what the problem gives
   const clean = (D, J, ring) => { const B = (J.base || []).map(q => q[1]).concat(ring ? D.el.filter(e => e.t !== 'g').map(e => e.i) : []); return Object.assign({}, D, { el: D.el.filter(e => /^(gl|ax|mir|xx|yy|xt|yt|x\d+|y\d+|Ln?\d.*)$/.test(e.i) || e.t === 'p' && !/h$/.test(e.i) || B.some(b => e.i === b || e.i === b + 'l' || e.i === b + 'h' || e.i === b + 'n')) }); };
   // the pictures of a set-up `job` (position.js): a grid with numbers along the sides

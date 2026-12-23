@@ -36,8 +36,9 @@ const R = CASES.filter(r => !only || only.split(',').includes(r[2])).filter((_, 
         await shot(`${t.k + 1}a`);
         if (t.move) {
           nm++; let z = await check(); if (z.done) { er(S + 'Check passed with no tap'); break; } if (!z.msg) er(S + 'no hint');
-          const T = await C(`c => { const T = c._tap; return T.add ? { from: T.add.from || 0, to: T.add.to } : { ans: T.pick ? T.pick : T.ans.map(String), any: !!T.any, ids: [...c.root.querySelectorAll('[data-tap]')].map(e => e.dataset.tap) }; }`);
-          if (T.to != null) { for (let q = T.from; q < T.to + 1; q++) await tap('plus'); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(S + 'too many was taken'); await shot(`${t.k + 1}b`); await tap('less'); z = await check(); }
+          const T = await C(`c => { const T = c._tap; return T.add ? { from: T.add.from || 0, to: T.add.to, max: T.add.max || T.add.to + 5 } : { ans: T.pick ? T.pick : T.ans.map(String), any: !!T.any, ids: [...c.root.querySelectorAll('[data-tap]')].map(e => e.dataset.tap) }; }`);
+          if (T.to != null && T.max === T.to) { if (T.to > 1) { for (let q = T.from; q < T.to - 1; q++) await tap('plus'); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(S + 'too few was taken'); await shot(`${t.k + 1}b`); } await tap('plus'); z = await check(); }
+          else if (T.to != null) { for (let q = T.from; q < T.to + 1; q++) await tap('plus'); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(S + 'too many was taken'); await shot(`${t.k + 1}b`); await tap('less'); z = await check(); }
           else { const wr = T.ids.find(x => !T.ans.includes(x)); if (wr) { await tap(wr); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(S + 'a wrong tap was taken'); await shot(`${t.k + 1}b`); if (!T.any && T.ans.length > 1) await tap(wr); } else if (!T.any && T.ans.length < 2) er(S + 'nothing to choose from'); for (const x of T.any ? T.ans.slice(0, 1) : T.ans) await tap(x); z = await check(); }
           if (!z.done) { er(S + `the right taps were not taken (${z.msg})`); break; } if (!/Right!/.test(z.t)) er(S + 'no "Right!"'); await p.waitForTimeout(SHOT ? 1500 : 350); continue;
         }
