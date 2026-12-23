@@ -65,19 +65,105 @@
      Make it: counters on ten frames, the known part turned red (find a part), or the two parts pushed together (find
      the whole). See it: the part-whole (cherry) model with the unknown as a gold ?. K: See it is point to the picture. */
   const YEL = '#F2B705';
-  function bondFrames(n, col) {   // n counters on ten frames (one or two), col(i) -> color
-    const fr = n > 10 ? 2 : 1; let s = '';
-    for (let f = 0; f < fr; f++) s += frame(20 + f * (5 * C + 24), 20, i => { const k = f * 10 + i; return k < n ? { c: col(k) } : null; });
-    return svg(40 + fr * 5 * C + (fr - 1) * 24, 2 * C + 40, s);
+  // One frame for every step: the part-whole model on the left, the counters (or the number line, when the words jump) on the right.
+  // p: {w, a, b, find: 'w' | 'b', left, line}; a: the known part (red), b: the other part (yellow). s: one state of nbStates.
+  const NB_C = { r: RED, y: '#F2B705', b: '#8FB9E8' };
+  function nbScene(p, s) {
+    const { w, a, b } = p, tour = s.tour || [], T = (k, x, y, W, H) => tour.includes(k) ? fdpG(tour.indexOf(k), x, y, W, H) : '';
+    let g = defs;
+    if (!s.only) { const R = 50, P = { w: [165, 62], l: [72, 236], r: [258, 236] }, known = p.left ? 'r' : 'l', un = p.left ? 'l' : 'r';
+      g += `<line x1="165" y1="112" x2="72" y2="186" stroke="${INK}" stroke-width="3"/><line x1="165" y1="112" x2="258" y2="186" stroke="${INK}" stroke-width="3"/>`;
+      const put = (k, v, bg, col, lab) => { const [x, y] = P[k], q = v === '?', fs = String(v).length > 1 ? 40 : 44; g += `<circle cx="${x}" cy="${y}" r="${R}" fill="${q ? '#FFF8E1' : bg}" stroke="${q ? GOLD : col === BLUE ? BLUE : INK}" stroke-width="${q || col === BLUE ? 4 : 3}"/>` + (v === '' ? '' : txt(x, y + 2, v, { size: fs, w: 800, fill: q ? GOLD : col })) + (k === 'w' ? txt(x + R + 12, y, 'whole', { size: 20, w: 600, fill: '#5F6B7A', anchor: 'start' }) : txt(x, y + R + 20, lab || 'part', { size: 20, w: 600, fill: '#5F6B7A' })); if (s.no === k) g += `<path d="M${x - 34} ${y + 34}L${x + 34} ${y - 34}" stroke="${RED}" stroke-width="6" fill="none"/>`; };
+      put('w', s.wh, '#E8F0FB', s.ans === 'w' ? BLUE : INK); put(known, s.pa, '#FDECEC', RED); put(un, s.pb, '#FFF1C2', s.ans === 'b' ? BLUE : '#6E4300');
+      g += T('w', 115, 12, 100, 100) + T('a', P[known][0] - 50, 186, 100, 100) + T('b', P[un][0] - 50, 186, 100, 100) + (tour.includes('digit') ? fdpG(tour.indexOf('digit'), 167, 40, 28, 44) : ''); }
+    const X0 = s.only ? 40 : 372, W = 400, cx = X0 + W / 2; let bot = 0;
+    if (s.facts) { s.facts.forEach((f, i) => { const y = 34 + (i % 4) * 58, x = X0 + (i < 4 ? 90 : 310), z = txt(x, y, f, { size: 30, fill: s.ans === 'f' ? BLUE : INK }); g += s.ans !== 'f' && i >= (s.factsNew || 0) ? fdpG(i - (s.factsNew || 0), x - 88, y - 22, 176, 44) + fdpAt(i - (s.factsNew || 0), z) : z; }); return svg(800, 330, g); }
+    if (p.line) { const hi = Math.max(w, 5), lo = w > 10 ? Math.max(0, a - 2) : 0, dx = (W - 20) / (hi - lo), X = v => X0 + 10 + (v - lo) * dx, Y = 170; bot = 250;
+      g += `<line x1="${X(lo) - 8}" x2="${X(hi) + 8}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3.4"/>`;
+      for (let v = lo; v <= hi; v++) { const on = (s.mark || []).includes(v), fs = Math.min(23, dx * .8); g += (on ? `<rect x="${(X(v) - 15).toFixed(1)}" y="${Y + 16}" width="30" height="32" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>` : '') + `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>` + txt(+X(v).toFixed(1), Y + 33, v, { size: fs, fill: on ? '#6E4300' : INK }); }
+      if (s.dot != null) g += `<ellipse cx="${X(s.dot)}" cy="${Y}" rx="10" ry="10" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
+      for (let i = 0; i < (s.jumps || 0); i++) { const x1 = X(a + i), x2 = X(a + i + 1), h = Math.min(58, dx * 1.1); g += `<path d="M${x1.toFixed(1)} ${Y - 14}Q${((x1 + x2) / 2).toFixed(1)} ${(Y - 14 - h).toFixed(1)} ${x2.toFixed(1)} ${Y - 14}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; if (s.jn) g += txt(((x1 + x2) / 2).toFixed(1), (Y - 14 - h / 2 - 14).toFixed(1), i + 1, { size: Math.min(22, dx * .7), fill: '#6E4300' }); }
+      if (s.jumps && s.lab != null) { const x1 = X(a), x2 = X(w); g += `<path d="M${x1} ${Y - 78}V${Y - 88}H${x2}V${Y - 78}" fill="none" stroke="${INK}" stroke-width="2.4"/>` + txt((x1 + x2) / 2, Y - 108, s.lab, { size: 28, fill: s.ans ? BLUE : INK }); }
+    } else if (s.apart) { const c = 40, grp = (n, x0, col) => { for (let i = 0; i < n; i++) g += `<circle cx="${x0 + (i % 5) * c + 20}" cy="${40 + Math.floor(i / 5) * c}" r="16" fill="${NB_C[col]}" stroke="${INK}" stroke-width="1.8"/>`; }; grp(a, 20, 'r'); grp(b, 260, 'y');
+    } else { const two = w > 10, c = two ? (s.only ? 48 : 52) : 66, per = 5, fw = per * c, fx = () => cx - fw / 2, y0 = two ? 8 : 40, fy = f => y0 + f * (2 * c + 14);
+      const at = i => { const f = Math.floor(i / 10), k = i % 10; return [fx(f) + (k % per) * c, fy(f) + Math.floor(k / per) * c]; };
+      for (let i = 0; i < w; i++) { const [x, y] = at(i); g += `<rect x="${x}" y="${y}" width="${c}" height="${c}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; }
+      s.cells.forEach((z, i) => { if (!z || i >= w) return; const [x, y] = at(i), m = c / 2, r = c * .4, q = z.n != null ? txt(x + m, y + m + 1, z.n, { size: Math.round(c * (String(z.n).length > 1 ? .4 : .46)), w: 800, fill: z.c === 'r' ? '#fff' : INK }) : '', k = z.c ? (z.el ? `<ellipse cx="${x + m}" cy="${y + m}" rx="${r}" ry="${r}" fill="${NB_C[z.c]}" stroke="${INK}" stroke-width="1.8"/>` : `<circle cx="${x + m}" cy="${y + m}" r="${r}" fill="${NB_C[z.c]}" stroke="${INK}" stroke-width="1.8"/>`) : z.g ? `<ellipse cx="${x + m}" cy="${y + m}" rx="${r}" ry="${r}" fill="#fff" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>` : '';
+        const cr = z.x ? `<path d="M${x + 6} ${y + c - 6}L${x + c - 6} ${y + 6}" stroke="${INK}" stroke-width="4" fill="none"/>` : '';
+const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y + 4, c - 8, c - 8) + fdpAt(z.t, by ? k + q : q) : k + q) + cr; });
+      for (let f = 0; f < (two ? 2 : 1); f++) { const nn = two && f ? w - 10 : Math.min(10, w); g += T('f' + f, fx(f), fy(f), fw, Math.ceil(nn / per) * c); }
+      bot = two ? 260 : y0 + Math.ceil(w / per) * c + 40;
+      if (s.note) g += txt(cx, bot, s.note, { size: 30 });
+      else if (s.lab != null) g += `<ellipse cx="${cx - 26}" cy="${bot}" rx="15" ry="15" fill="${NB_C.y}" stroke="${INK}" stroke-width="1.8"/>` + txt(cx + 4, bot + 1, s.lab, { size: 34, anchor: 'start', fill: s.ans === 'b' ? BLUE : INK });
+    }
+    if (s.eq) g += txt(cx, Math.max(300, bot + 44), s.eq, { size: 36, w: 800 });
+    return svg(s.only ? 480 : 800, s.only ? 230 : 330, g);
   }
-  function pwPic(w, a, b, ask, red) {  // whole w, parts a (left) and b (right); ask: 'a' | 'b' | 'w' shows a gold ?; red: the known red part ('a' | 'b')
-    red = red || 'a'; const R = 54, cx = 250, P = [[cx, 76, w, 'w', '#E8F0FB', 'whole'], [120, 260, a, 'a', red === 'a' ? '#FDECEC' : '#FFE07A', 'part'], [380, 260, b, 'b', red === 'b' ? '#FDECEC' : '#FFE07A', 'part']];
-    let s = `<line x1="${cx}" y1="${76 + R}" x2="120" y2="${260 - R}" stroke="${INK}" stroke-width="3"/><line x1="${cx}" y1="${76 + R}" x2="380" y2="${260 - R}" stroke="${INK}" stroke-width="3"/>`;
-    for (const [x, y, v, k, bg, lab] of P) { const q = k === ask;
-      s += `<circle cx="${x}" cy="${y}" r="${R}" fill="${q ? '#FFF8E1' : bg}" stroke="${q ? GOLD : INK}" stroke-width="${q ? 4 : 3}"/>` + txt(x, y + 2, q ? '?' : v, { size: 44, w: 800, fill: q ? GOLD : k === red ? RED : k === 'w' ? INK : '#6E4300' })
-        + (k === 'w' ? txt(x + R + 14, y, lab, { size: 20, w: 600, fill: '#5F6B7A', anchor: 'start' }) : txt(x, y + R + 22, lab, { size: 20, w: 600, fill: '#5F6B7A' })); }
-    return svg(520, 350, s);
+  // what each step's words have said so far -> one state a step
+  function nbStates(p, all) {
+    const { w, a, b } = p, S = all.map(x => String(x).replace(/<[^>]+>/g, '').replace(/\u00a0/g, ' ')), A = S.join(' '), L = S.length - 1, F = p.find;
+    p = Object.assign({}, p, { line: /\bjumps?\b|number line|close together/i.test(A) }); const back = /count back|take away (part|\d+ from)/i.test(A), tens = /\b1 ten and\b/.test(A) && a < 10 && w > 10, own = (n, x) => new RegExp(`(?<![\\d])${n}(?!\\d)`).test(x);
+    const out = []; let st = { wh: '', pa: '', pb: '?', cells: [], jumps: 0 }; if (F === 'w') st.pb = ''; const wait = F === 'b' && !own(a, S[0]) && L > 1 && own(a, S[1]) && /part|out\b|red/.test(S[1]) ? 1 : 0;
+    const facts = /all 8 facts/.test(p.t), claimP = F === 'b' ? (/missing number is (\d+)\./.exec(p.t) || /other part is (\d+)\./.exec(p.t) || [])[1] : null, claimW = F === 'w' ? (/whole is (\d+)\. Is/.exec(p.t) || [])[1] : null; let FL = [];
+    const fill = (c, from, n, f) => { for (let i = 0; i < n; i++) c[from + i] = Object.assign({}, c[from + i], f(i)); };
+    S.forEach((x, k) => { const last = k === L || x === S[L], said = S.slice(0, k + 1).join(' '), n = Object.assign({}, st, { cells: st.cells.slice(), tour: null, note: null, no: null, factsNew: 0 }), c = n.cells; let m;
+      const list = [...x.matchAll(/\d+(?:, \d+)+|: (\d+)(?=\.)/g)].map(z => (z[1] || z[0]).split(', ').map(Number)).find(z => z.every((v, i) => !i || Math.abs(v - z[i - 1]) === 1));
+      n.wh = F === 'w' ? (last ? w : claimW === String(w) ? w : claimW && !/not right|Count on/.test(x) ? claimW : '?') : w; n.pa = k >= wait ? a : ''; if (F === 'w') n.pb = own(b, said) || k > 0 ? b : '';
+      const ld = F === 'w' && list && list[0] === b + 1 && a !== b && !/Count (?:the )?(red|\w+: )/.test(x) || st.ld; n.ld = ld;
+      if (facts) { const q = [...x.matchAll(/\d+ [+−] \d+ = \d+|\d+ = \d+ [+−] \d+/g)].map(z => z[0]); if (last) { n.facts = FL.length ? FL : null; } else { n.factsNew = FL.length; FL = FL.concat(q); n.facts = FL; } n.wh = w; n.pa = a; n.pb = b; if (last) n.ans = 'f'; out.push(st = n); return; }
+      if (F === 'w') {   // both parts are given: count them all
+        const g1 = ld ? ['y', b, 'r', a] : ['r', a, 'y', b]; if (st.ld !== ld && ld) c.length = 0;
+        const showB = own(b, x) || k > 0 || !/^Count/.test(x); fill(c, 0, g1[1], () => ({ c: g1[0] })); if (showB) fill(c, g1[1], g1[3], () => ({ c: g1[2] }));
+        if (/^Count (?!on)/.test(x) && !st.r1) { fill(c, 0, a, i => ({ n: i + 1 })); n.r1 = 1; }
+        if (list && list[0] === g1[1] + 1 && list[list.length - 1] === w || /^Count the yellow/.test(x)) { fill(c, g1[1], g1[3], i => ({ n: g1[1] + i + 1 })); if (!n.r1 && c[g1[1] - 1]) c[g1[1] - 1] = Object.assign({}, c[g1[1] - 1], { n: g1[1] }); }
+        if (/bigger/.test(x)) { n.tour = /^\d/.test(x) ? ['a', 'w'] : null; if (/cannot/.test(x)) n.no = 'w'; }
+        if ((m = /^(\d+) is put first/.exec(x)) || /is a part, not the whole/.test(x)) n.tour = m ? ['a'] : ['a', 'w'];
+        if (last) { n.ans = claimW === String(w) ? null : 'w'; n.wh = w; }
+      } else if (p.line) {
+        if (/close together/.test(x)) n.mark = [a, w]; else if (own(a, x) && /^(Start|Find|The whole|Draw|Touch)|part is|\bhas\b/.test(x)) { n.mark = [a, w].filter(v => own(v, x)); if (/Start|Find|Touch/.test(x)) n.dot = a; }
+        if (list && list[0] === a + 1 || /Jump to|Make \d+ jumps|^The jumps/.test(x) || last) { n.jumps = b; n.dot = a; n.mark = [a, w]; }
+        if (n.jumps && /Count the jumps|\d jumps|^The jumps|That is|\bjumps:/.test(x) || last) n.jn = 1;
+        if (/^The jumps/.test(x)) n.lab = '?'; if (/That is \d|Count the jumps: \d+\./.test(x) || last) n.lab = b;
+      } else if (tens) {   // 19 is 1 ten and 9 ones: the ten waits, the ones are the small bond
+        const o1 = w - 10, r = o1 - a; fill(c, 0, 10, () => ({ c: 'b' })); if (/make \d/.test(x) || k > 0) fill(c, 10, a, () => ({ c: 'r' }));
+        if (list && list[0] === a + 1) fill(c, 10 + a, r, i => ({ c: 'y', n: a + i + 1 })); if (/^What|what make/.test(x)) n.tour = ['f1']; if ((m = /That is (\d+)/.exec(x))) n.lab = +m[1];
+        if (/Put back the ten/.test(x)) { n.tour = ['f0']; n.note = `10 + ${r} = ${b}`; n.lab = null; } if (/^\d+ is 1 ten/.test(x)) n.tour = ['f0', 'f1'];
+        if (last) fill(c, 10 + a, r, () => ({ c: 'y' }));
+      } else if (back) {   // the whole, take away the known part
+        if (!k) fill(c, 0, w, () => ({ c: 'y' })); fill(c, w - a, a, i => c[w - a + i] && c[w - a + i].g ? {} : { c: 'r' });
+        if (list && list[0] === w - 1) fill(c, w - a, a, i => ({ c: null, g: 1, x: 0, n: w - (a - i), o: a - i }));
+        else if (/take away part/i.test(x)) fill(c, w - a, a, () => ({ x: 1 })); if (/^\d+ − \d+ = \d+, so/.test(x)) { n.note = `${w} − ${a} = ${b}`; }
+        if (last) n.lab = b;
+      } else {
+        const R = k >= wait ? a : 0; fill(c, 0, R, () => ({ c: 'r' })); const Y = f => fill(c, a, b, f);
+        if ((m = /Read (\d+) \+ (\d+) = /.exec(x))) { c.length = 0; fill(c, 0, +m[1], () => ({ c: 'r' })); fill(c, +m[1], +m[2], () => ({ c: 'y' })); n.note = `${m[1]} + ${m[2]} = ${w}`; n.pa = +m[1]; n.pb = +m[2]; n.rd = 1; }
+        else if ((m = /^(\d+) is 1 less/.exec(x))) { c.length = a; n.pa = a; n.pb = '?'; for (let i = a + 1; i < w; i++) c[i] = { c: 'y' }; n.tour = ['a']; } else if (/^The other part is 1 more/.test(x)) { Y(() => ({ c: 'y' })); n.lab = b; }
+        if ((m = /^Check: \d+ \+ (\d+) = (\d+)/.exec(x))) { fill(c, a, +m[1], () => ({ c: 'y' })); n.note = `${a} + ${m[1]} = ${m[2]}`; n.pb = +m[1]; n.no = p.left ? 'l' : 'r'; n.ck = 1; } else if (st.ck) { c.length = a; n.ck = 0; n.pb = '?'; }
+        if (claimP && !last && /bigger/.test(x)) { n.pb = +claimP; n.tour = ['b', 'w']; if (/False/.test(x)) n.no = p.left ? 'l' : 'r'; } else if (claimP && !n.ck) n.pb = '?';
+        if (/\bempty\b/.test(x)) { Y(i => ({ n: i + 1 })); }
+        else if ((m = /Count on (\d+) from \d+ to 10/.exec(x))) { fill(c, a, +m[1], i => ({ c: 'y', n: a + i + 1 })); n.note = m[1]; }
+        else if (/1 more ten to 20/.test(x)) { fill(c, 10, 10, () => ({ c: 'y' })); n.note = `${10 - a} and 10`; } else if (/^\d+ and 10 make/.test(x)) n.lab = b;
+        else if ((m = /Think: (\d+ \+ \d+ = 10)/.exec(x))) { n.tour = ['f1']; n.note = m[1]; } else if (/is 2 (tens|full frames)/.test(x)) n.tour = ['f0', 'f1']; else if (/^(\d+ is the full frame|The first frame is full)/.test(x)) n.tour = ['f0']; else if (/second frame must/.test(x)) Y(() => ({ c: 'y' }));
+        else if (/^(\d+ is 1 ten|The ones are|Say )/.test(x)) n.tour = /^The ones/.test(x) ? ['digit'] : /^Say/.test(x) ? ['w'] : ['f0', 'f1']; if (/last digit|the ones: \d|^The ones are/.test(x)) { n.tour = ['digit']; Y(() => ({ c: 'y' })); }
+        if (/Count the ones/.test(x)) Y(i => ({ c: 'y', n: i + 1 }));
+        else if (list && list[0] === a + 1 && list[list.length - 1] === w || new RegExp(`Count on from ${a} to ${w}\\b`).test(x)) Y(i => Object.assign({ n: a + i + 1 }, /Lift the cup/.test(A) ? {} : { c: 'y' }));
+        else if (/^Draw \d|bond to 10|Lift the cup/.test(x)) Y(() => ({ c: 'y' }));
+        if (new RegExp(`(That is|new ones:|squares:|boxes:|jumps:|Draw|3 and|Count the yellow:) ${b}\\b(?![,\\d])`).test(x)) n.lab = b;
+        if (/^A ten rod is 10/.test(x)) n.tour = ['f0'];
+        if (last) { Y(() => ({ c: 'y' })); if (n.lab != null) n.lab = b; }
+      }
+      if (F === 'b') { if (last) { n.pb = b; n.ans = 'b'; n.wh = w; n.pa = a; } if (/^Point to/.test(x)) n.tour = ['w', 'a']; }
+      if (F === 'b' && !last && !n.tour && k && /whole is|(is|That is) one part|One part is/i.test(x) && !/^Draw/.test(x)) n.tour = [/whole is/.test(x) ? 'w' : '', /part is|one part/i.test(x) ? 'a' : '', /find the other/.test(x) ? 'b' : ''].filter(Boolean);
+      if ((m = /\bIs (\d+ = \d+ [+−] \d+) right/.exec(p.t)) && !last) n.eq = m[1]; if (/^Write the whole first/.test(x)) n.eq = `${w}`; else if (/^Take away the part/.test(x)) n.eq = `${w} − ${a}`; else if (st.eq && !last && !/right\?/.test(p.t)) n.eq = `${w} − ${a} = ?`;
+      if (last) { m = /\d+ [+−] \d+ = \d+|\d+ = \d+ [+−] \d+|\d+ and \d+ make \d+/.exec(x); const v = F === 'w' ? w : b; if (m) { let hit = 0; const pos = [...m[0].matchAll(/\d+/g)], P2 = /=/.test(m[0]) && /\+/.test(m[0]) && F === 'b' ? (p.left ? pos.filter(z => +z[0] === b)[0] : pos.filter(z => +z[0] === b).pop()) : pos.filter(z => +z[0] === v).pop(); n.eq = P2 && !(claimW === String(w)) ? m[0].slice(0, P2.index) + `<tspan fill="${BLUE}">${v}</tspan>` + m[0].slice(P2.index + P2[0].length) : m[0]; void hit; } }
+      out.push(st = n); });
+    // a counter that comes in with its number is shown when the count gets to it; a number that is new: a gold box goes to it
+    const el = []; out.forEach((s, k) => s.cells.forEach((z, i) => { if (z && z.c && el[i] == null) el[i] = z.n != null && k > 0; }));
+    out.forEach((s, k) => { const was = k ? out[k - 1].cells : []; let t = 0; const nw = []; s.cells.forEach((z, i) => { if (!z) return; if (z.n != null && (!was[i] || was[i].n !== z.n)) nw.push([z.o != null ? z.o : i, i]); }); nw.sort((x, y) => x[0] - y[0]); const ti = new Map(nw.map(q => [q[1], t++]));
+      s.cells = s.cells.map((z, i) => z ? Object.assign({}, z, { el: el[i], t: ti.has(i) && !(s.tour || []).length ? ti.get(i) : null }) : z); });
+    return [p, out];
   }
+  const nbWrite = p => { let key = '', R = null; return (said, now, o) => { const k = o.all.join('|'); if (k !== key) { key = k; R = nbStates(p, o.all); } return nbScene(R[0], R[1][o.k]); }; };
   T.push({ id: 'number-bonds', match(t) {
     const G = String((window.LESSON || {}).grade || '').toUpperCase(); if (!/^(K|G1|G2)$/.test(G)) return null;
     if (/[×÷]|\d\s*of\b|\d\s*\/\s*\d|fact famil/i.test(t)) return null;   // fractions of, fact families: other types
@@ -91,17 +177,18 @@
     else if ((m = /(\d+) = \+ (\d+)/.exec(t)) || (m = /(\d+) = (\d+) \+(?! *\d)/.exec(t))) { w = +m[1]; a = +m[2]; left = / = \+ /.test(m[0]); }
     else return null;
     const K = G === 'K';
-    if (w != null) { if (!(w <= 20 && a < w && a >= 0)) return null; const r = w - a;
-      return { type: 'number-bonds',
-        make: [{ text: `Count out ${w} counters.`, pic: () => bondFrames(w, () => YEL) },
-          { text: `Turn ${a} counter${a === 1 ? '' : 's'} red.`, pic: () => bondFrames(w, i => i < a ? RED : YEL) }],
-        see: [{ text: K ? `Point to the whole, ${w}. Point to the part, ${a}.` : `Draw a part-whole model. Whole ${w}, part ${a}.`, pic: () => left ? pwPic(w, r, a, 'a', 'b') : pwPic(w, a, r, 'b') }] };
+    if (w != null) { if (!(w <= 20 && a < w && a >= 0)) return null; const r = w - a, q = { w, a, b: r, find: 'b', left, t }, c = (n, f) => Array.from({ length: n }, (_, i) => ({ c: f(i) })), on = z => () => nbScene(q, Object.assign({ wh: w, pa: a, pb: '?' }, z));
+      return cuMark({ type: 'number-bonds',
+        make: [{ text: `Count out ${w} counters.`, pic: on({ only: true, cells: c(w, () => 'y') }) },
+          { text: `Turn ${a} counter${a === 1 ? '' : 's'} red.`, pic: on({ only: true, cells: c(w, i => i < a ? 'r' : 'y') }) }],
+        see: [{ text: K ? `Point to the whole, ${w}. Point to the part, ${a}.` : `Draw a part-whole model. Whole ${w}, part ${a}.`, pic: on({ cells: c(a, () => 'r'), tour: ['w', 'a'] }) }] }, nbWrite(q));
     }
     if (!(a + b <= 20)) return null;
-    return { type: 'number-bonds',
-      make: [{ text: `Put ${a} red and ${b} yellow counter${b === 1 ? '' : 's'}.`, pic: () => bondFrames(a + b, i => i < a ? RED : YEL) },
-        { text: 'Push them together. Count them all.', pic: () => bondFrames(a + b, i => i < a ? RED : YEL) }],
-      see: [{ text: K ? `Point to the parts, ${a} and ${b}.` : `Draw a part-whole model. Parts ${a} and ${b}.`, pic: () => pwPic(a + b, a, b, 'w') }] };
+    const q = { w: a + b, a, b, find: 'w', t }, c = Array.from({ length: a + b }, (_, i) => ({ c: i < a ? 'r' : 'y' })), on = z => () => nbScene(q, Object.assign({ wh: '?', pa: a, pb: b, cells: c }, z));
+    return cuMark({ type: 'number-bonds',
+      make: [{ text: `Put ${a} red and ${b} yellow counter${b === 1 ? '' : 's'}.`, pic: on({ only: true, apart: true }) },
+        { text: 'Push them together. Count them all.', pic: on({ only: true }) }],
+      see: [{ text: K ? `Point to the parts, ${a} and ${b}.` : `Draw a part-whole model. Parts ${a} and ${b}.`, pic: on({ tour: ['a', 'b'] }) }] }, nbWrite(q));
   } });
 
   /* ---------------------------------------------------------------- times-table-array: multiply and divide facts
