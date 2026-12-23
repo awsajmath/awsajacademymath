@@ -213,7 +213,8 @@
    "Jump 20 to 12:00.",
    "Jump 10 to 12:10."
   ],
-  "answer": "11:40 plus 30 minutes is 12:10."
+  "answer": "11:40 plus 30 minutes is 12:10.",
+  "keep": [{"k": "gk", "p": [["pw", "30", ["20", "10"]], ["t", "minutes", "k", 24]]}, {"k": "open", "stops": ["11:40", "12:00", "?"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["11:40", "12:00", "12:10"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"], [1, 2, "+10 min"]]}, [{"k": "open", "stops": ["11:40", "12:00", "12:10"], "at": [0, 20, 30], "jumps": [[0, 1, "+20 min"], [1, 2, "+10 min"]]}, {"k": "gk", "p": [["eq", "11:40 + 30 minutes = {b:12:10}", 30]]}]]
  },
  "ido-0": {
   "goal": "We find: the name of the shape we draw.",

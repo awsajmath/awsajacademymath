@@ -1,0 +1,499 @@
+{
+ "warm-0": {
+  "goal": "We find: the ball on the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which is on top?",
+   "So the ball on the right is on. Circle it."
+  ],
+  "why": "On means on top of the table.",
+  "say": [
+   "On means on top.",
+   "The ball is on the table."
+  ],
+  "answer": "The ball is on the table in the picture on the right.",
+  "pic": {
+   "fp": "14p4088",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 558, 178]},
+    {"k": "own", "crop": [-6, -6, 558, 178], "marks": [["oval", 133, 93, 54, 54], ["oval", 421, 32, 54, 54]]},
+    {"k": "own", "crop": [-6, -6, 558, 178], "marks": [["path", "M362 -2h172a14 14 0 0 1 14 14v142a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-142a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Point to each. Which has 2 flat circles?",
+   "So this is the cylinder. Circle it."
+  ],
+  "why": "A cylinder has 2 flat circles and a round side.",
+  "say": [
+   "2 flat circles.",
+   "This is the cylinder."
+  ],
+  "answer": "The cylinder is on the left. It has 2 flat circles.",
+  "pic": {
+   "fp": "irlyn3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -30, 694, 206]},
+    {"k": "own", "crop": [-4, -30, 694, 206], "marks": [["arrow", 129, -26, 129, 20], ["arrow", 360, -26, 360, 24], ["arrow", 604, -26, 604, 24]]},
+    {"k": "own", "crop": [-4, -30, 694, 206], "marks": [["path", "M74 -2h109a14 14 0 0 1 14 14v147a14 14 0 0 1 -14 14h-109a14 14 0 0 1 -14 -14v-147a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Look. The top frame is full: 10.",
+   "Count on from 10. How many?",
+   "So there are 13 counters. Circle 13."
+  ],
+  "why": "A full frame is 10. We count on from 10.",
+  "say": [
+   "10. 11, 12, 13.",
+   "10 and 3 is 13."
+  ],
+  "answer": "There are 13 counters. 10 and 3 is 13.",
+  "pic": {
+   "fp": "1tc3f5z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 264, 306], "marks": [["ring", 33, 0, 178, 76], ["t", 236, 38, "10", "k", 29.8]]},
+    {"k": "own", "crop": [-4, -4, 264, 306], "marks": [["ring", 33, 0, 178, 76], ["t", 236, 38, "10", "k", 29.8], ["t", 54, 143, "11", "k", 19.9], ["t", 88, 143, "12", "k", 19.9], ["t", 127, 143, "?", "k", 19.9]]},
+    {"k": "own", "crop": [-4, -4, 264, 306], "marks": [["ring", 33, 0, 178, 76], ["t", 236, 38, "10", "k", 29.8], ["t", 54, 143, "11", "k", 19.9], ["t", 88, 143, "12", "k", 19.9], ["t", 122, 143, "13", "b", 27.3], ["path", "M13 193h66a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many boxes are empty.",
+  "steps": [
+   "Look at the frame. Find the empty boxes.",
+   "Count the empty boxes. How many?",
+   "So 3 boxes are empty. Circle 3."
+  ],
+  "why": "A frame has 10 boxes. 7 and 3 make 10.",
+  "say": [
+   "1, 2, 3 empty boxes.",
+   "7 and 3 make 10."
+  ],
+  "answer": "3 boxes are empty. 7 and 3 make 10.",
+  "pic": {
+   "fp": "1723lbn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 320, 284]},
+    {"k": "own", "crop": [-6, -6, 320, 284], "marks": [["t", 154, 94, "1", "k", 37.5], ["t", 214, 94, "2", "k", 37.5], ["t", 274, 94, "?", "k", 37.5]]},
+    {"k": "own", "crop": [-6, -6, 320, 284], "marks": [["t", 154, 94, "1", "k", 37.5], ["t", 214, 94, "2", "k", 37.5], ["t", 274, 94, "3", "b", 45.5], ["path", "M39 157h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes there are.",
+  "steps": [
+   "Look. The yellow cubes are 10.",
+   "Count on from 10. How many?",
+   "So there are 15 cubes. Circle 15."
+  ],
+  "why": "The yellow part is 10. We count on from 10.",
+  "say": [
+   "10. 11, 12, 13, 14, 15.",
+   "10 and 5 is 15."
+  ],
+  "answer": "There are 15 cubes. 10 and 5 is 15.",
+  "pic": {
+   "fp": "14svc49",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 448, 184], "marks": [["ring", 0, 0, 284, 36], ["t", 144, 54, "10", "k", 33.4]]},
+    {"k": "own", "crop": [-4, -4, 448, 184], "marks": [["ring", 0, 0, 284, 36], ["t", 144, 54, "10", "k", 33.4], ["t", 298, 52, "11", "k", 22.3], ["t", 326, 52, "12", "k", 22.3], ["t", 354, 52, "13", "k", 22.3], ["t", 382, 52, "14", "k", 22.3], ["t", 418, 52, "?", "k", 22.3]]},
+    {"k": "own", "crop": [-4, -4, 448, 184], "marks": [["ring", 0, 0, 284, 36], ["t", 144, 54, "10", "k", 33.4], ["t", 298, 52, "11", "k", 22.3], ["t", 326, 52, "12", "k", 22.3], ["t", 354, 52, "13", "k", 22.3], ["t", 382, 52, "14", "k", 22.3], ["t", 410, 52, "15", "b", 27.9], ["path", "M65 75h62a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 1 more than 14.",
+  "steps": [
+   "Point and say: 12, 13, 14.",
+   "Step 1 more. What is it?",
+   "So 15 is 1 more than 14. Circle 15."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "12, 13, 14, 15.",
+   "15 is 1 more than 14."
+  ],
+  "answer": "15 is 1 more than 14.",
+  "pic": {
+   "fp": "gthzkr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 296, 276]},
+    {"k": "own", "crop": [-4, -46, 296, 276], "marks": [["path", "M179.0 -1Q214.0 -44.4 249.0 3M248.4 -3.7L249.0 3L242.7 0.5", "o"], ["ring", 142, 2, 74, 74]]},
+    {"k": "own", "crop": [-4, -46, 296, 276], "marks": [["path", "M179.0 -1Q214.0 -44.4 249.0 3M248.4 -3.7L249.0 3L242.7 0.5", "o"], ["fill", 221, 11, 56, 56, "w"], ["t", 247.5, 42.69, "15", "b", 56.4], ["path", "M29 113h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point and say: 10, 11, 12, 13, 14.",
+   "Step 1 more. What comes after 14?",
+   "So tower 15 is missing."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "14, 15, 16.",
+   "15 comes after 14.",
+   "15 comes before 16."
+  ],
+  "answer": "Tower 15 is missing. 15 comes after 14 and before 16.",
+  "pic": {
+   "fp": "17n7bzg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 792, 464]},
+    {"k": "own", "crop": [-4, -4, 792, 464], "marks": [["path", "M320 426Q356.0 462 392 426M383.2 428.1L392 426L389.9 434.8", "o"], ["ring", 290, 370, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 792, 464], "marks": [["fill", 367, 97, 50, 264, "w"], ["paint", "M368 346h48v18h-48Z", "y", 1], ["paint", "M368 328h48v18h-48Z", "y", 1], ["paint", "M368 310h48v18h-48Z", "y", 1], ["paint", "M368 292h48v18h-48Z", "y", 1], ["paint", "M368 274h48v18h-48Z", "y", 1], ["paint", "M368 256h48v18h-48Z", "y", 1], ["paint", "M368 238h48v18h-48Z", "y", 1], ["paint", "M368 220h48v18h-48Z", "y", 1], ["paint", "M368 202h48v18h-48Z", "y", 1], ["paint", "M368 184h48v18h-48Z", "y", 1], ["paint", "M368 166h48v18h-48Z", "b", 1], ["paint", "M368 148h48v18h-48Z", "b", 1], ["paint", "M368 130h48v18h-48Z", "b", 1], ["paint", "M368 112h48v18h-48Z", "b", 1], ["paint", "M368 94h48v18h-48Z", "b", 1], ["fill", 367, 375, 50, 44.4, "w"], ["t", 392, 400, "15", "b", 25.2]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point and count from 10 to 17.",
+   "Step 1 more. What comes after 17?",
+   "So tower 18 is missing."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "17, 18, 19.",
+   "18 comes after 17.",
+   "18 comes before 19."
+  ],
+  "answer": "Tower 18 is missing. 18 comes after 17 and before 19.",
+  "pic": {
+   "fp": "10gpvq2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 792, 464]},
+    {"k": "own", "crop": [-4, -4, 792, 464], "marks": [["path", "M536 426Q572.0 462 608 426M599.2 428.1L608 426L605.9 434.8", "o"], ["ring", 506, 370, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 792, 464], "marks": [["fill", 583, 43, 50, 318, "w"], ["paint", "M584 346h48v18h-48Z", "y", 1], ["paint", "M584 328h48v18h-48Z", "y", 1], ["paint", "M584 310h48v18h-48Z", "y", 1], ["paint", "M584 292h48v18h-48Z", "y", 1], ["paint", "M584 274h48v18h-48Z", "y", 1], ["paint", "M584 256h48v18h-48Z", "y", 1], ["paint", "M584 238h48v18h-48Z", "y", 1], ["paint", "M584 220h48v18h-48Z", "y", 1], ["paint", "M584 202h48v18h-48Z", "y", 1], ["paint", "M584 184h48v18h-48Z", "y", 1], ["paint", "M584 166h48v18h-48Z", "b", 1], ["paint", "M584 148h48v18h-48Z", "b", 1], ["paint", "M584 130h48v18h-48Z", "b", 1], ["paint", "M584 112h48v18h-48Z", "b", 1], ["paint", "M584 94h48v18h-48Z", "b", 1], ["paint", "M584 76h48v18h-48Z", "b", 1], ["paint", "M584 58h48v18h-48Z", "b", 1], ["paint", "M584 40h48v18h-48Z", "b", 1], ["fill", 583, 375, 50, 44.4, "w"], ["t", 608, 400, "18", "b", 25.2]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point and say: 10, 11, 12.",
+   "Step 1 more. What comes after 12?",
+   "So tower 13 is missing."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "12, 13, 14.",
+   "13 comes after 12.",
+   "13 comes before 14."
+  ],
+  "answer": "Tower 13 is missing. 13 comes after 12 and before 14.",
+  "pic": {
+   "fp": "15r8bd6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 792, 464]},
+    {"k": "own", "crop": [-4, -4, 792, 464], "marks": [["path", "M176 426Q212.0 462 248 426M239.2 428.1L248 426L245.9 434.8", "o"], ["ring", 146, 370, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 792, 464], "marks": [["fill", 223, 133, 50, 228, "w"], ["paint", "M224 346h48v18h-48Z", "y", 1], ["paint", "M224 328h48v18h-48Z", "y", 1], ["paint", "M224 310h48v18h-48Z", "y", 1], ["paint", "M224 292h48v18h-48Z", "y", 1], ["paint", "M224 274h48v18h-48Z", "y", 1], ["paint", "M224 256h48v18h-48Z", "y", 1], ["paint", "M224 238h48v18h-48Z", "y", 1], ["paint", "M224 220h48v18h-48Z", "y", 1], ["paint", "M224 202h48v18h-48Z", "y", 1], ["paint", "M224 184h48v18h-48Z", "y", 1], ["paint", "M224 166h48v18h-48Z", "b", 1], ["paint", "M224 148h48v18h-48Z", "b", 1], ["paint", "M224 130h48v18h-48Z", "b", 1], ["fill", 223, 375, 50, 44.4, "w"], ["t", 248, 400, "13", "b", 25.2]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point and say: 12, 13.",
+   "Step 1 more. What comes after 13?",
+   "So tower 14 is missing. Circle 14."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "13, 14, 15.",
+   "14 comes after 13.",
+   "14 comes before 15."
+  ],
+  "answer": "Tower 14 is missing. 14 comes after 13 and before 15.",
+  "pic": {
+   "fp": "yesz37",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 400, 538]},
+    {"k": "own", "crop": [-4, -4, 400, 538], "marks": [["path", "M114 386Q155.0 422 196 386M187.1 387.5L196 386L193.3 394.6", "o"], ["ring", 84, 330, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 400, 538], "marks": [["fill", 171, 47, 50, 274, "w"], ["paint", "M172 304h48v20h-48Z", "y", 1], ["paint", "M172 284h48v20h-48Z", "y", 1], ["paint", "M172 264h48v20h-48Z", "y", 1], ["paint", "M172 244h48v20h-48Z", "y", 1], ["paint", "M172 224h48v20h-48Z", "y", 1], ["paint", "M172 204h48v20h-48Z", "y", 1], ["paint", "M172 184h48v20h-48Z", "y", 1], ["paint", "M172 164h48v20h-48Z", "y", 1], ["paint", "M172 144h48v20h-48Z", "y", 1], ["paint", "M172 124h48v20h-48Z", "y", 1], ["paint", "M172 104h48v20h-48Z", "b", 1], ["paint", "M172 84h48v20h-48Z", "b", 1], ["paint", "M172 64h48v20h-48Z", "b", 1], ["paint", "M172 44h48v20h-48Z", "b", 1], ["fill", 171, 335, 50, 44.4, "w"], ["t", 196, 360, "14", "b", 22.6], ["path", "M83 421h70a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point to 15. Then there is a gap.",
+   "Step 1 more. What comes after 15?",
+   "So tower 16 is missing. Circle 16."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "15, 16, 17.",
+   "16 comes after 15.",
+   "16 comes before 17."
+  ],
+  "answer": "Tower 16 is missing. 16 comes after 15 and before 17.",
+  "pic": {
+   "fp": "yesz37",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 400, 598]},
+    {"k": "own", "crop": [-4, -4, 400, 598], "marks": [["path", "M32 446Q73.0 482 114 446M105.1 447.5L114 446L111.3 454.6", "o"], ["ring", 2, 390, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 400, 598], "marks": [["fill", 89, 67, 50, 314, "w"], ["paint", "M90 364h48v20h-48Z", "y", 1], ["paint", "M90 344h48v20h-48Z", "y", 1], ["paint", "M90 324h48v20h-48Z", "y", 1], ["paint", "M90 304h48v20h-48Z", "y", 1], ["paint", "M90 284h48v20h-48Z", "y", 1], ["paint", "M90 264h48v20h-48Z", "y", 1], ["paint", "M90 244h48v20h-48Z", "y", 1], ["paint", "M90 224h48v20h-48Z", "y", 1], ["paint", "M90 204h48v20h-48Z", "y", 1], ["paint", "M90 184h48v20h-48Z", "y", 1], ["paint", "M90 164h48v20h-48Z", "b", 1], ["paint", "M90 144h48v20h-48Z", "b", 1], ["paint", "M90 124h48v20h-48Z", "b", 1], ["paint", "M90 104h48v20h-48Z", "b", 1], ["paint", "M90 84h48v20h-48Z", "b", 1], ["paint", "M90 64h48v20h-48Z", "b", 1], ["fill", 89, 395, 50, 44.4, "w"], ["t", 114, 420, "16", "b", 20.3], ["path", "M83 481h70a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point and say: 16, 17, 18.",
+   "Step 1 more. What comes after 18?",
+   "So tower 19 is missing. Circle 19."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "18, 19, 20.",
+   "19 comes after 18.",
+   "19 comes before 20."
+  ],
+  "answer": "Tower 19 is missing. 19 comes after 18 and before 20.",
+  "pic": {
+   "fp": "yesz37",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 400, 618]},
+    {"k": "own", "crop": [-4, -4, 400, 618], "marks": [["path", "M196 466Q237.0 502 278 466M269.1 467.5L278 466L275.3 474.6", "o"], ["ring", 166, 410, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 400, 618], "marks": [["fill", 253, 27, 50, 374, "w"], ["paint", "M254 384h48v20h-48Z", "y", 1], ["paint", "M254 364h48v20h-48Z", "y", 1], ["paint", "M254 344h48v20h-48Z", "y", 1], ["paint", "M254 324h48v20h-48Z", "y", 1], ["paint", "M254 304h48v20h-48Z", "y", 1], ["paint", "M254 284h48v20h-48Z", "y", 1], ["paint", "M254 264h48v20h-48Z", "y", 1], ["paint", "M254 244h48v20h-48Z", "y", 1], ["paint", "M254 224h48v20h-48Z", "y", 1], ["paint", "M254 204h48v20h-48Z", "y", 1], ["paint", "M254 184h48v20h-48Z", "b", 1], ["paint", "M254 164h48v20h-48Z", "b", 1], ["paint", "M254 144h48v20h-48Z", "b", 1], ["paint", "M254 124h48v20h-48Z", "b", 1], ["paint", "M254 104h48v20h-48Z", "b", 1], ["paint", "M254 84h48v20h-48Z", "b", 1], ["paint", "M254 64h48v20h-48Z", "b", 1], ["paint", "M254 44h48v20h-48Z", "b", 1], ["paint", "M254 24h48v20h-48Z", "b", 1], ["fill", 253, 415, 50, 44.4, "w"], ["t", 278, 440, "19", "b", 19.7], ["path", "M239 501h70a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the missing tower.",
+  "steps": [
+   "Point and say: 11, 12.",
+   "Step 1 more. What comes after 12?",
+   "So tower 13 is missing."
+  ],
+  "why": "Each tower has 1 more cube.",
+  "say": [
+   "12, 13, 14.",
+   "13 comes after 12.",
+   "13 comes before 14."
+  ],
+  "answer": "Tower 13 is missing. 13 comes after 12 and before 14.",
+  "pic": {
+   "fp": "13t804d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 536, 404]},
+    {"k": "own", "crop": [-4, -4, 536, 404], "marks": [["path", "M148 366Q206.0 402 264 366M255.0 366.0L264 366L260.0 374.0", "o"], ["ring", 118, 310, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 536, 404], "marks": [["fill", 239, 47, 50, 254, "w"], ["paint", "M240 284h48v20h-48Z", "y", 1], ["paint", "M240 264h48v20h-48Z", "y", 1], ["paint", "M240 244h48v20h-48Z", "y", 1], ["paint", "M240 224h48v20h-48Z", "y", 1], ["paint", "M240 204h48v20h-48Z", "y", 1], ["paint", "M240 184h48v20h-48Z", "y", 1], ["paint", "M240 164h48v20h-48Z", "y", 1], ["paint", "M240 144h48v20h-48Z", "y", 1], ["paint", "M240 124h48v20h-48Z", "y", 1], ["paint", "M240 104h48v20h-48Z", "y", 1], ["paint", "M240 84h48v20h-48Z", "b", 1], ["paint", "M240 64h48v20h-48Z", "b", 1], ["paint", "M240 44h48v20h-48Z", "b", 1], ["fill", 239, 315, 50, 44.4, "w"], ["t", 264, 340, "13", "b", 30.1]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the numbers next to 16.",
+  "steps": [
+   "Put your finger on 16.",
+   "Step back 1. What comes before?",
+   "15. Now step on 1. What comes after?",
+   "So 16 is after 15 and before 17."
+  ],
+  "why": "After is 1 more. Before is 1 less.",
+  "say": [
+   "15, 16, 17.",
+   "16 comes after 15.",
+   "16 comes before 17."
+  ],
+  "answer": "16 comes after 15 and before 17.",
+  "pic": {
+   "fp": "1a10o70",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "16", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 52, "?", "k", 42.8], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 52, "?", "k", 42.8]]},
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "16", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 52, "?", "k", 42.8], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 52, "?", "k", 42.8], ["path", "M236 0Q194.0 -56 152 0M162.2 -4.1L152 0L153.0 -11.0", "o"]]},
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "16", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 57, "15", "b", 73.0], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 52, "?", "k", 42.8], ["path", "M252 0Q294.0 -56 336 0M335.0 -11.0L336 0L325.8 -4.1", "o"]]},
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "16", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 57, "15", "b", 73.0], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 57, "17", "b", 73.0], ["path", "M236 0Q194.0 -56 152 0M162.2 -4.1L152 0L153.0 -11.0", "o"], ["path", "M252 0Q294.0 -56 336 0M335.0 -11.0L336 0L325.8 -4.1", "o"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the numbers next to 12.",
+  "steps": [
+   "Put your finger on 12.",
+   "Step back 1. What comes before?",
+   "11. Now step on 1. What comes after?",
+   "So 12 is after 11 and before 13."
+  ],
+  "why": "After is 1 more. Before is 1 less.",
+  "say": [
+   "11, 12, 13.",
+   "12 comes after 11.",
+   "12 comes before 13."
+  ],
+  "answer": "12 comes after 11 and before 13.",
+  "pic": {
+   "fp": "1uew6n5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "12", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 52, "?", "k", 42.8], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 52, "?", "k", 42.8]]},
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "12", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 52, "?", "k", 42.8], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 52, "?", "k", 42.8], ["path", "M236 0Q194.0 -56 152 0M162.2 -4.1L152 0L153.0 -11.0", "o"]]},
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "12", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 57, "11", "b", 73.0], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 52, "?", "k", 42.8], ["path", "M252 0Q294.0 -56 336 0M335.0 -11.0L336 0L325.8 -4.1", "o"]]},
+    {"k": "own", "crop": [-4, -60, 496, 168], "marks": [["fill", 199, 7, 90, 90, "w"], ["t", 244, 57, "12", "k", 73.0], ["oval", 203, 11, 82, 82], ["fill", 103, 7, 90, 90, "w"], ["t", 148, 57, "11", "b", 73.0], ["fill", 295, 7, 90, 90, "w"], ["t", 340, 57, "13", "b", 73.0], ["path", "M236 0Q194.0 -56 152 0M162.2 -4.1L152 0L153.0 -11.0", "o"], ["path", "M252 0Q294.0 -56 336 0M335.0 -11.0L336 0L325.8 -4.1", "o"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the order of the towers.",
+  "steps": [
+   "Look at the 4 towers. Which is shortest?",
+   "Put the shortest first. What comes next?",
+   "Put 1 more cube each time.",
+   "So 14 is first. Then 15, 16, 17."
+  ],
+  "why": "Each tower has 1 more cube than the one before.",
+  "say": [
+   "The shortest is first.",
+   "14, 15, 16, 17."
+  ],
+  "answer": "The order is 14, 15, 16, 17. Tower 14 is first.",
+  "pic": {
+   "fp": "lks8yc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 216, 356]},
+    [{"k": "own", "crop": [-4, -4, 216, 356], "marks": [["ring", 57, 57, 34, 287]], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 250], "marks": [["paint", "M130 3203h44v11h-44Z", "y", 1], ["paint", "M130 3192h44v11h-44Z", "y", 1], ["paint", "M130 3181h44v11h-44Z", "y", 1], ["paint", "M130 3170h44v11h-44Z", "y", 1], ["paint", "M130 3159h44v11h-44Z", "y", 1], ["paint", "M130 3148h44v11h-44Z", "y", 1], ["paint", "M130 3137h44v11h-44Z", "y", 1], ["paint", "M130 3126h44v11h-44Z", "y", 1], ["paint", "M130 3115h44v11h-44Z", "y", 1], ["paint", "M130 3104h44v11h-44Z", "y", 1], ["paint", "M130 3093h44v11h-44Z", "b", 1], ["paint", "M130 3082h44v11h-44Z", "b", 1], ["paint", "M130 3071h44v11h-44Z", "b", 1], ["paint", "M130 3060h44v11h-44Z", "b", 1], ["t", 152, 3232, "14", "k", 28], ["paint", "M230 3049h44v165h-44Z", "w", 1], ["t", 252, 3134, "?", "k", 30]]}],
+    [{"k": "own", "crop": [-4, -4, 216, 356], "marks": [["ring", 57, 57, 34, 287], ["ring", 177, 37, 34, 307], ["ring", -3, 17, 34, 327]], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 250], "marks": [["paint", "M130 3203h44v11h-44Z", "y", 1], ["paint", "M130 3192h44v11h-44Z", "y", 1], ["paint", "M130 3181h44v11h-44Z", "y", 1], ["paint", "M130 3170h44v11h-44Z", "y", 1], ["paint", "M130 3159h44v11h-44Z", "y", 1], ["paint", "M130 3148h44v11h-44Z", "y", 1], ["paint", "M130 3137h44v11h-44Z", "y", 1], ["paint", "M130 3126h44v11h-44Z", "y", 1], ["paint", "M130 3115h44v11h-44Z", "y", 1], ["paint", "M130 3104h44v11h-44Z", "y", 1], ["paint", "M130 3093h44v11h-44Z", "b", 1], ["paint", "M130 3082h44v11h-44Z", "b", 1], ["paint", "M130 3071h44v11h-44Z", "b", 1], ["paint", "M130 3060h44v11h-44Z", "b", 1], ["t", 152, 3232, "14", "k", 28], ["paint", "M230 3203h44v11h-44Z", "y", 1], ["paint", "M230 3192h44v11h-44Z", "y", 1], ["paint", "M230 3181h44v11h-44Z", "y", 1], ["paint", "M230 3170h44v11h-44Z", "y", 1], ["paint", "M230 3159h44v11h-44Z", "y", 1], ["paint", "M230 3148h44v11h-44Z", "y", 1], ["paint", "M230 3137h44v11h-44Z", "y", 1], ["paint", "M230 3126h44v11h-44Z", "y", 1], ["paint", "M230 3115h44v11h-44Z", "y", 1], ["paint", "M230 3104h44v11h-44Z", "y", 1], ["paint", "M230 3093h44v11h-44Z", "b", 1], ["paint", "M230 3082h44v11h-44Z", "b", 1], ["paint", "M230 3071h44v11h-44Z", "b", 1], ["paint", "M230 3060h44v11h-44Z", "b", 1], ["paint", "M230 3049h44v11h-44Z", "b", 1], ["t", 252, 3232, "15", "k", 28], ["paint", "M330 3203h44v11h-44Z", "y", 1], ["paint", "M330 3192h44v11h-44Z", "y", 1], ["paint", "M330 3181h44v11h-44Z", "y", 1], ["paint", "M330 3170h44v11h-44Z", "y", 1], ["paint", "M330 3159h44v11h-44Z", "y", 1], ["paint", "M330 3148h44v11h-44Z", "y", 1], ["paint", "M330 3137h44v11h-44Z", "y", 1], ["paint", "M330 3126h44v11h-44Z", "y", 1], ["paint", "M330 3115h44v11h-44Z", "y", 1], ["paint", "M330 3104h44v11h-44Z", "y", 1], ["paint", "M330 3093h44v11h-44Z", "b", 1], ["paint", "M330 3082h44v11h-44Z", "b", 1], ["paint", "M330 3071h44v11h-44Z", "b", 1], ["paint", "M330 3060h44v11h-44Z", "b", 1], ["paint", "M330 3049h44v11h-44Z", "b", 1], ["paint", "M330 3038h44v11h-44Z", "b", 1], ["t", 352, 3232, "16", "k", 28], ["paint", "M430 3027h44v187h-44Z", "w", 1], ["t", 452, 3134, "?", "k", 30]]}],
+    [{"k": "own", "crop": [-4, -4, 216, 356], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 250], "marks": [["paint", "M130 3203h44v11h-44Z", "y", 1], ["paint", "M130 3192h44v11h-44Z", "y", 1], ["paint", "M130 3181h44v11h-44Z", "y", 1], ["paint", "M130 3170h44v11h-44Z", "y", 1], ["paint", "M130 3159h44v11h-44Z", "y", 1], ["paint", "M130 3148h44v11h-44Z", "y", 1], ["paint", "M130 3137h44v11h-44Z", "y", 1], ["paint", "M130 3126h44v11h-44Z", "y", 1], ["paint", "M130 3115h44v11h-44Z", "y", 1], ["paint", "M130 3104h44v11h-44Z", "y", 1], ["paint", "M130 3093h44v11h-44Z", "b", 1], ["paint", "M130 3082h44v11h-44Z", "b", 1], ["paint", "M130 3071h44v11h-44Z", "b", 1], ["paint", "M130 3060h44v11h-44Z", "b", 1], ["t", 152, 3232, "14", "b", 28], ["paint", "M230 3203h44v11h-44Z", "y", 1], ["paint", "M230 3192h44v11h-44Z", "y", 1], ["paint", "M230 3181h44v11h-44Z", "y", 1], ["paint", "M230 3170h44v11h-44Z", "y", 1], ["paint", "M230 3159h44v11h-44Z", "y", 1], ["paint", "M230 3148h44v11h-44Z", "y", 1], ["paint", "M230 3137h44v11h-44Z", "y", 1], ["paint", "M230 3126h44v11h-44Z", "y", 1], ["paint", "M230 3115h44v11h-44Z", "y", 1], ["paint", "M230 3104h44v11h-44Z", "y", 1], ["paint", "M230 3093h44v11h-44Z", "b", 1], ["paint", "M230 3082h44v11h-44Z", "b", 1], ["paint", "M230 3071h44v11h-44Z", "b", 1], ["paint", "M230 3060h44v11h-44Z", "b", 1], ["paint", "M230 3049h44v11h-44Z", "b", 1], ["t", 252, 3232, "15", "b", 28], ["paint", "M330 3203h44v11h-44Z", "y", 1], ["paint", "M330 3192h44v11h-44Z", "y", 1], ["paint", "M330 3181h44v11h-44Z", "y", 1], ["paint", "M330 3170h44v11h-44Z", "y", 1], ["paint", "M330 3159h44v11h-44Z", "y", 1], ["paint", "M330 3148h44v11h-44Z", "y", 1], ["paint", "M330 3137h44v11h-44Z", "y", 1], ["paint", "M330 3126h44v11h-44Z", "y", 1], ["paint", "M330 3115h44v11h-44Z", "y", 1], ["paint", "M330 3104h44v11h-44Z", "y", 1], ["paint", "M330 3093h44v11h-44Z", "b", 1], ["paint", "M330 3082h44v11h-44Z", "b", 1], ["paint", "M330 3071h44v11h-44Z", "b", 1], ["paint", "M330 3060h44v11h-44Z", "b", 1], ["paint", "M330 3049h44v11h-44Z", "b", 1], ["paint", "M330 3038h44v11h-44Z", "b", 1], ["t", 352, 3232, "16", "b", 28], ["paint", "M430 3203h44v11h-44Z", "y", 1], ["paint", "M430 3192h44v11h-44Z", "y", 1], ["paint", "M430 3181h44v11h-44Z", "y", 1], ["paint", "M430 3170h44v11h-44Z", "y", 1], ["paint", "M430 3159h44v11h-44Z", "y", 1], ["paint", "M430 3148h44v11h-44Z", "y", 1], ["paint", "M430 3137h44v11h-44Z", "y", 1], ["paint", "M430 3126h44v11h-44Z", "y", 1], ["paint", "M430 3115h44v11h-44Z", "y", 1], ["paint", "M430 3104h44v11h-44Z", "y", 1], ["paint", "M430 3093h44v11h-44Z", "b", 1], ["paint", "M430 3082h44v11h-44Z", "b", 1], ["paint", "M430 3071h44v11h-44Z", "b", 1], ["paint", "M430 3060h44v11h-44Z", "b", 1], ["paint", "M430 3049h44v11h-44Z", "b", 1], ["paint", "M430 3038h44v11h-44Z", "b", 1], ["paint", "M430 3027h44v11h-44Z", "b", 1], ["t", 452, 3232, "17", "b", 28], ["path", "M134 3051h36a14 14 0 0 1 14 14v170a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-170a14 14 0 0 1 14 -14Z", "b"]]}]
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: the missing birthday card.",
+  "steps": [
+   "Point and say: 14, 15. Then a gap.",
+   "Step 1 more. What comes after 15?",
+   "So 16 is missing."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "14, 15, 16, 17.",
+   "16 is missing."
+  ],
+  "answer": "16 is missing. 16 comes after 15.",
+  "pic": {
+   "fp": "1ynnlpb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -58, 496, 166]},
+    {"k": "own", "crop": [-4, -58, 496, 166], "marks": [["path", "M148.0 -1Q196.0 -60.519999999999996 244.0 3M242.9 -8.3L244.0 3L233.4 -1.1", "o"], ["ring", 98, 2, 100, 100]]},
+    {"k": "own", "crop": [-4, -58, 496, 166], "marks": [["path", "M148.0 -1Q196.0 -60.519999999999996 244.0 3M242.9 -8.3L244.0 3L233.4 -1.1", "o"], ["fill", 203, 11, 82, 82, "w"], ["t", 242.5, 57.4, "16", "b", 75.5]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the number after 19.",
+  "steps": [
+   "Point and say: 17, 18, 19.",
+   "Step 1 more. What comes after 19?",
+   "So 20 comes after 19. Circle 20."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "17, 18, 19, 20.",
+   "20 comes after 19."
+  ],
+  "answer": "20 comes after 19.",
+  "pic": {
+   "fp": "1wicnou",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -52, 336, 294]},
+    {"k": "own", "crop": [-4, -52, 336, 294], "marks": [["path", "M204.0 -1Q244.0 -50.6 284.0 3M283.3 -4.6L284.0 3L276.9 0.2", "o"], ["ring", 162, 2, 84, 84]]},
+    {"k": "own", "crop": [-4, -52, 336, 294], "marks": [["path", "M204.0 -1Q244.0 -50.6 284.0 3M283.3 -4.6L284.0 3L276.9 0.2", "o"], ["fill", 251, 11, 66, 66, "w"], ["t", 282.5, 48.23, "20", "b", 60.7], ["path", "M44 123h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the number before 20.",
+  "steps": [
+   "Put your finger on 20.",
+   "Step back 1. What number is it?",
+   "So 19 comes before 20. Circle 19."
+  ],
+  "why": "When we step back 1, we get 1 less.",
+  "say": [
+   "20. Step back 1.",
+   "19 comes before 20."
+  ],
+  "answer": "19 comes before 20.",
+  "pic": {
+   "fp": "n5w28k",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -52, 336, 294]},
+    {"k": "own", "crop": [-4, -52, 336, 294], "marks": [["path", "M284.0 -1Q244.0 -50.6 204.0 3M211.1 0.2L204.0 3L204.7 -4.6", "o"], ["ring", 242, 2, 84, 84]]},
+    {"k": "own", "crop": [-4, -52, 336, 294], "marks": [["path", "M284.0 -1Q244.0 -50.6 204.0 3M211.1 0.2L204.0 3L204.7 -4.6", "o"], ["fill", 171, 11, 66, 66, "w"], ["t", 202.5, 48.23, "19", "b", 60.7], ["path", "M212 123h72a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how to color the missing tower.",
+  "steps": [
+   "Point and say: 15, 16. Then a gap.",
+   "Step 1 more. What comes after 16?",
+   "It is 17. Color 10 cubes yellow.",
+   "So color 7 blue. 10 and 7 is 17."
+  ],
+  "why": "17 is 1 more than 16. 17 is 10 and 7.",
+  "say": [
+   "15, 16, 17.",
+   "10 yellow and 7 blue."
+  ],
+  "answer": "The missing tower is 17. It has 10 yellow cubes and 7 blue cubes.",
+  "pic": {
+   "fp": "k65hco",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 400, 474]},
+    {"k": "own", "crop": [-4, -4, 400, 474], "marks": [["path", "M114 446Q155.0 478 196 446M187.1 447.0L196 446L192.8 454.4", "o"], ["ring", 84, 390, 60, 54.4]]},
+    {"k": "own", "crop": [-4, -4, 400, 474], "marks": [["fill", 171, 395, 50, 44.4, "w"], ["t", 196, 420, "17", "b", 25.7], ["paint", "M172 364h48v20h-48Z", "y", 1], ["paint", "M172 344h48v20h-48Z", "y", 1], ["paint", "M172 324h48v20h-48Z", "y", 1], ["paint", "M172 304h48v20h-48Z", "y", 1], ["paint", "M172 284h48v20h-48Z", "y", 1], ["paint", "M172 264h48v20h-48Z", "y", 1], ["paint", "M172 244h48v20h-48Z", "y", 1], ["paint", "M172 224h48v20h-48Z", "y", 1], ["paint", "M172 204h48v20h-48Z", "y", 1], ["paint", "M172 184h48v20h-48Z", "y", 1]]},
+    {"k": "own", "crop": [-4, -4, 400, 474], "marks": [["fill", 171, 395, 50, 44.4, "w"], ["t", 196, 420, "17", "b", 25.7], ["paint", "M172 364h48v20h-48Z", "y", 1], ["paint", "M172 344h48v20h-48Z", "y", 1], ["paint", "M172 324h48v20h-48Z", "y", 1], ["paint", "M172 304h48v20h-48Z", "y", 1], ["paint", "M172 284h48v20h-48Z", "y", 1], ["paint", "M172 264h48v20h-48Z", "y", 1], ["paint", "M172 244h48v20h-48Z", "y", 1], ["paint", "M172 224h48v20h-48Z", "y", 1], ["paint", "M172 204h48v20h-48Z", "y", 1], ["paint", "M172 184h48v20h-48Z", "y", 1], ["paint", "M172 164h48v20h-48Z", "b", 1], ["paint", "M172 144h48v20h-48Z", "b", 1], ["paint", "M172 124h48v20h-48Z", "b", 1], ["paint", "M172 104h48v20h-48Z", "b", 1], ["paint", "M172 84h48v20h-48Z", "b", 1], ["paint", "M172 64h48v20h-48Z", "b", 1], ["paint", "M172 44h48v20h-48Z", "b", 1]]}
+   ]
+  }
+ }
+}

@@ -71,22 +71,23 @@
   "steps": [
    "From 599 to 600 is 1.",
    "From 500 to 599 is 99.",
-   "So 599 is closer to 600."
+   "So circle 600. 599 is closer to 600."
   ],
   "why": "1 is a much smaller jump than 99.",
   "say": [
    "599 is 1 away from 600.",
    "599 is closer to 600."
   ],
-  "answer": "599 is closer to 600."
+  "answer": "599 is closer to 600.",
+  "keep": [{"k": "gk", "p": [["nl", 590, 600, 1, {"j": [[599, 600, "1"]], "m": {"599": "r"}, "l": [590, 600]}]]}, {"k": "gk", "p": [["nl", 500, 600, 10, {"j": [[500, 599, "99"]], "m": {"599": "r"}, "l": [500, 550]}]]}, {"k": "gk", "p": [["nl", 500, 600, 10, {"j": [], "m": {"599": "r"}, "l": [500, 550, 600]}], ["opt", ["500", "600"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: an estimate for 492 + 39, then the exact total.",
   "steps": [
-   "492 is close to 500. 39 is close to 40.",
+   "492 rounds to 500. 39 rounds to 40.",
    "Estimate: 500 + 40 = 540.",
    "Exact: 492 + 39. Ones: 2 + 9 = 11. Tens: 9 + 3 + 1 = 13.",
-   "Hundreds: 4 + 1 = 5. The exact total is 531.",
+   "Hundreds: add 4 and the new 1.",
    "So the estimate is 540 and the exact total is 531. They are close."
   ],
   "why": "The estimate shows that 531 is sensible.",
@@ -95,7 +96,8 @@
    "39 is close to 40.",
    "About 540. Exactly 531."
   ],
-  "answer": "Estimate: 500 + 40 = 540. Exact: 531."
+  "answer": "Estimate: 500 + 40 = 540. Exact: 531.",
+  "keep": [[{"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": "ends", "half": 450, "pts": [[492, "492", "r"]]}, {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": "ends", "half": 35, "pts": [[39, "39", "r"]]}], [{"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": "ends", "half": 450, "pts": [[492, "492", "r"]]}, {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": "ends", "half": 35, "pts": [[39, "39", "r"]]}, {"k": "gk", "p": [["eq", "500 + 40 = {b:540}", 38]]}], {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["", "1", ""], ["4", "9", "2"], ["", "3", "9"], ["", "3", "1"]], {"names": ["new", "", "+", "total"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "1", ""], ["4", "9", "2"], ["", "3", "9"], ["?", "3", "1"]], {"names": ["new", "", "+", "total"], "hl": 0}]]}, {"k": "gk", "p": [["nl", 525, 545, 1, {"j": [], "m": {"540": "b", "531": "b"}, "l": [525, 545]}], ["eq", "500 + 40 = {b:540}", 38], ["eq", "492 + 39 = {b:531}", 38]]}]
  },
  "ido-1": {
   "goal": "We decide: is 327 sensible for 547 − 22?",
@@ -134,10 +136,10 @@
  "wedo-1": {
   "goal": "We find: an estimate for 296 + 48, then the exact total.",
   "steps": [
-   "296 is close to 300. 48 is close to 50.",
+   "296 rounds to 300. 48 rounds to 50.",
    "Estimate: 300 + 50 = 350.",
    "Exact: 296 + 48. Ones: 6 + 8 = 14. Tens: 9 + 4 + 1 = 14.",
-   "Hundreds: 2 + 1 = 3. The exact total is 344.",
+   "Hundreds: add 2 and the new 1.",
    "So the estimate is 350 and the exact total is 344. They are close."
   ],
   "why": "The estimate shows that 344 is sensible.",
@@ -146,7 +148,8 @@
    "48 is close to 50.",
    "About 350. Exactly 344."
   ],
-  "answer": "Estimate: 300 + 50 = 350. Exact: 344."
+  "answer": "Estimate: 300 + 50 = 350. Exact: 344.",
+  "keep": [[{"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": "ends", "half": 250, "pts": [[296, "296", "r"]]}, {"k": "line", "lo": 40, "hi": 50, "step": 1, "lab": "ends", "half": 45, "pts": [[48, "48", "r"]]}], [{"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": "ends", "half": 250, "pts": [[296, "296", "r"]]}, {"k": "line", "lo": 40, "hi": 50, "step": 1, "lab": "ends", "half": 45, "pts": [[48, "48", "r"]]}, {"k": "gk", "p": [["eq", "300 + 50 = {b:350}", 38]]}], {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["", "1", ""], ["2", "9", "6"], ["", "4", "8"], ["", "4", "4"]], {"names": ["new", "", "+", "total"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "1", ""], ["2", "9", "6"], ["", "4", "8"], ["?", "4", "4"]], {"names": ["new", "", "+", "total"], "hl": 0}]]}, {"k": "gk", "p": [["nl", 340, 355, 1, {"j": [], "m": {"350": "b", "344": "b"}, "l": [340, 355]}], ["eq", "300 + 50 = {b:350}", 38], ["eq", "296 + 48 = {b:344}", 38]]}]
  },
  "wedo-2": {
   "goal": "We decide: can 32 and 31 children go on a bus with 60 seats?",
@@ -180,15 +183,16 @@
    "219 is before 250.",
    "651 is past 650."
   ],
-  "answer": "486 is closer to 500, 219 to 200 and 651 to 700."
+  "answer": "486 is closer to 500, 219 to 200 and 651 to 700.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["t", "486:", "k", 30], ["opt", ["400", "500"], {}], {"gap": 20}], ["row", ["t", "219:", "k", 30], ["opt", ["200", "300"], {}], {"gap": 20}], ["row", ["t", "651:", "k", 30], ["opt", ["600", "700"], {}], {"gap": 20}]]}]
  },
  "youdo-2": {
   "goal": "We find: an estimate for 705 − 194, then the exact answer.",
   "steps": [
-   "705 is close to 700. 194 is close to 200.",
+   "705 rounds to 700. 194 rounds to 200.",
    "Estimate: 700 − 200 = 500.",
    "Exact: exchange 1 hundred. 705 is 6 hundreds, 10 tens and 5 ones.",
-   "Ones: 5 − 4 = 1. Tens: 10 − 9 = 1. Hundreds: 6 − 1 = 5.",
+   "Ones: 5 − 4 = 1. Tens: 10 − 9 = 1. Hundreds: take 1 from 6.",
    "So the estimate is 500 and the exact answer is 511. They are close."
   ],
   "why": "The estimate shows that 511 is sensible.",
@@ -197,7 +201,8 @@
    "194 is close to 200.",
    "About 500. Exactly 511."
   ],
-  "answer": "Estimate: 700 − 200 = 500. Exact: 511."
+  "answer": "Estimate: 700 − 200 = 500. Exact: 511.",
+  "keep": [[{"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": "ends", "half": 750, "pts": [[705, "705", "r"]]}, {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "half": 150, "pts": [[194, "194", "r"]]}], [{"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": "ends", "half": 750, "pts": [[705, "705", "r"]]}, {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "half": 150, "pts": [[194, "194", "r"]]}, {"k": "gk", "p": [["eq", "700 − 200 = {b:500}", 38]]}], {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "0", "5"], ["6", "10", "5"]], {"names": ["705", "is"], "hl": [0, 1]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "10", "5"], ["1", "9", "4"], ["?", "1", "1"]], {"names": ["705", "− 194", "left"], "hl": 0}]]}, {"k": "gk", "p": [["nl", 495, 515, 1, {"j": [], "m": {"500": "b", "511": "b"}, "l": [495, 515]}], ["eq", "700 − 200 = {b:500}", 38], ["eq", "705 − 194 = {b:511}", 38]]}]
  },
  "youdo-3": {
   "goal": "We decide: is there enough juice left for a 300 ml cup?",
@@ -232,7 +237,8 @@
    "78 is about 80.",
    "About 220: more than 200."
   ],
-  "answer": "No. 140 + 80 = 220, and 220 is more than 200."
+  "answer": "No. 140 + 80 = 220, and 220 is more than 200.",
+  "keep": [{"k": "gk", "p": [["nl", 130, 140, 1, {"j": [], "m": {"135": "r"}, "l": [130, 135, 140]}], ["nl", 70, 80, 1, {"j": [], "m": {"78": "r"}, "l": [70, 75, 80]}]]}, {"k": "gk", "p": [["nl", 130, 140, 1, {"j": [], "m": {"135": "r"}, "l": [130, 135, 140]}], ["nl", 70, 80, 1, {"j": [], "m": {"78": "r"}, "l": [70, 75, 80]}], ["eq", "140 + 80 = 220", 38]]}, {"k": "gk", "p": [["bar", [["prices", [[140, "140", "r"], [80, "80", "b"]]], ["Sara", [[200, "200", "g"]]]], {}], ["eq", "220 > 200", 38]]}, {"k": "gk", "p": [["bar", [["prices", [[135, "135", "r"], [78, "78", "b"]]], ["Sara", [[200, "200", "g"]]]], {}], ["eq", "135 + 78 = 213", 38]]}, {"k": "gk", "p": [["bar", [["prices", [[135, "135", "r"], [78, "78", "b"]]], ["Sara", [[200, "200", "g"]]]], {}], ["eq", "213 > 200", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "warm-2": {
   "goal": "We find: the order of 325, 352 and 235, smallest first.",

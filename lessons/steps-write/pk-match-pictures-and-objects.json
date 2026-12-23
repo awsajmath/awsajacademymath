@@ -1,0 +1,542 @@
+{
+ "warm-0": {
+  "goal": "We find: the yellow duck.",
+  "steps": [
+   "Look at the 3 ducks.",
+   "Say each color. Which one is yellow?",
+   "So circle the yellow duck on the right."
+  ],
+  "why": "We look at the color to find the yellow duck.",
+  "say": [
+   "Red, blue, yellow.",
+   "This duck is yellow."
+  ],
+  "answer": "The yellow duck is on the right.",
+  "pic": {
+   "fp": "1h1pe4c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-5.4, -5.4, 368.7, 112.7]},
+    {"k": "own", "crop": [-5.4, -5.4, 368.7, 112.7], "marks": [["path", "M17.0 0.6h68.0a16.4 16.4 0 0 1 16.4 16.4v68.0a16.4 16.4 0 0 1 -16.4 16.4h-68.0a16.4 16.4 0 0 1 -16.4 -16.4v-68.0a16.4 16.4 0 0 1 16.4 -16.4Z", "y"], ["path", "M145.0 0.6h68.0a16.4 16.4 0 0 1 16.4 16.4v68.0a16.4 16.4 0 0 1 -16.4 16.4h-68.0a16.4 16.4 0 0 1 -16.4 -16.4v-68.0a16.4 16.4 0 0 1 16.4 -16.4Z", "y"], ["path", "M273.0 0.6h68.0a16.4 16.4 0 0 1 16.4 16.4v68.0a16.4 16.4 0 0 1 -16.4 16.4h-68.0a16.4 16.4 0 0 1 -16.4 -16.4v-68.0a16.4 16.4 0 0 1 16.4 -16.4Z", "y"]]},
+    {"k": "own", "crop": [-5.4, -5.4, 368.7, 112.7], "marks": [["path", "M273.0 0.6h68.0a16.4 16.4 0 0 1 16.4 16.4v68.0a16.4 16.4 0 0 1 -16.4 16.4h-68.0a16.4 16.4 0 0 1 -16.4 -16.4v-68.0a16.4 16.4 0 0 1 16.4 -16.4Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. Count. How many?",
+   "So 2 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 fingers."
+  ],
+  "answer": "There are 2 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-24.1, -26.1, 157.3, 174.3]},
+    {"k": "own", "crop": [-24.1, -26.1, 157.3, 174.3], "marks": [["t", 53, -9, "1", "k", 30], ["t", 82, -4, "?", "k", 24]]},
+    {"k": "own", "crop": [-24.1, -26.1, 157.3, 174.3], "marks": [["t", 53, -9, "1", "k", 30], ["t", 82, -4, "2", "b", 38]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the small ball.",
+  "steps": [
+   "Look at the 2 balls.",
+   "Which ball takes up less space?",
+   "So circle the small ball on the right."
+  ],
+  "why": "Small means it takes up less space.",
+  "say": [
+   "This one is big.",
+   "This one is small."
+  ],
+  "answer": "The small ball is on the right.",
+  "pic": {
+   "fp": "1fy393v",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-3.8, -3.8, 257.5, 145.5]},
+    {"k": "own", "crop": [-3.8, -3.8, 257.5, 145.5], "marks": [["oval", 12, 12, 114, 114], ["oval", 183, 71, 62, 62]]},
+    {"k": "own", "crop": [-3.8, -3.8, 257.5, 145.5], "marks": [["oval", 183, 71, 62, 62, "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the match for the ball.",
+  "steps": [
+   "Look at the top. It is a ball.",
+   "It is round. It is yellow.",
+   "Which one below is the same?",
+   "So the ball is the same. Circle it."
+  ],
+  "why": "The match is the same shape and the same color.",
+  "say": [
+   "This is a ball.",
+   "The ball matches the ball."
+  ],
+  "answer": "The ball matches the ball. They are the same.",
+  "pic": {
+   "fp": "1g0oewt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-5.7, -5.7, 351.3, 237.3], "marks": [["path", "M130.0 0.5h80.0a16.5 16.5 0 0 1 16.5 16.5v80.0a16.5 16.5 0 0 1 -16.5 16.5h-80.0a16.5 16.5 0 0 1 -16.5 -16.5v-80.0a16.5 16.5 0 0 1 16.5 -16.5Z", "y"]]},
+    {"k": "own", "crop": [-5.7, -5.7, 351.3, 237.3], "marks": [["oval", 133, 20, 74, 74]]},
+    {"k": "own", "crop": [-5.7, -5.7, 351.3, 237.3], "marks": [["path", "M17.0 130.5h62.0a16.5 16.5 0 0 1 16.5 16.5v62.0a16.5 16.5 0 0 1 -16.5 16.5h-62.0a16.5 16.5 0 0 1 -16.5 -16.5v-62.0a16.5 16.5 0 0 1 16.5 -16.5Z", "y"], ["path", "M139.0 130.5h62.0a16.5 16.5 0 0 1 16.5 16.5v62.0a16.5 16.5 0 0 1 -16.5 16.5h-62.0a16.5 16.5 0 0 1 -16.5 -16.5v-62.0a16.5 16.5 0 0 1 16.5 -16.5Z", "y"], ["path", "M261.0 130.5h62.0a16.5 16.5 0 0 1 16.5 16.5v62.0a16.5 16.5 0 0 1 -16.5 16.5h-62.0a16.5 16.5 0 0 1 -16.5 -16.5v-62.0a16.5 16.5 0 0 1 16.5 -16.5Z", "y"]]},
+    {"k": "own", "crop": [-5.7, -5.7, 351.3, 237.3], "marks": [["path", "M139.0 130.5h62.0a16.5 16.5 0 0 1 16.5 16.5v62.0a16.5 16.5 0 0 1 -16.5 16.5h-62.0a16.5 16.5 0 0 1 -16.5 -16.5v-62.0a16.5 16.5 0 0 1 16.5 -16.5Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the one that is the same as the spoon.",
+  "steps": [
+   "Look at the spoon in the yellow box.",
+   "It has a round top.",
+   "Which one is the same?",
+   "So the spoon is the same. Circle it."
+  ],
+  "why": "The match is the same shape and the same color.",
+  "say": [
+   "This is a spoon.",
+   "The spoon matches the spoon."
+  ],
+  "answer": "The spoon in the middle is the same.",
+  "pic": {
+   "fp": "1q420mn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-9.0, -9.0, 620.1, 160.1], "marks": [["path", "M17.0 5.0h96.0a18.0 18.0 0 0 1 18.0 18.0v96.0a18.0 18.0 0 0 1 -18.0 18.0h-96.0a18.0 18.0 0 0 1 -18.0 -18.0v-96.0a18.0 18.0 0 0 1 18.0 -18.0Z", "y"]]},
+    {"k": "own", "crop": [-9.0, -9.0, 620.1, 160.1], "marks": [["oval", 44, 18, 42, 54]]},
+    {"k": "own", "crop": [-9.0, -9.0, 620.1, 160.1], "marks": [["path", "M211.0 13.0h80.0a18.0 18.0 0 0 1 18.0 18.0v80.0a18.0 18.0 0 0 1 -18.0 18.0h-80.0a18.0 18.0 0 0 1 -18.0 -18.0v-80.0a18.0 18.0 0 0 1 18.0 -18.0Z", "y"], ["path", "M351.0 13.0h80.0a18.0 18.0 0 0 1 18.0 18.0v80.0a18.0 18.0 0 0 1 -18.0 18.0h-80.0a18.0 18.0 0 0 1 -18.0 -18.0v-80.0a18.0 18.0 0 0 1 18.0 -18.0Z", "y"], ["path", "M491.0 13.0h80.0a18.0 18.0 0 0 1 18.0 18.0v80.0a18.0 18.0 0 0 1 -18.0 18.0h-80.0a18.0 18.0 0 0 1 -18.0 -18.0v-80.0a18.0 18.0 0 0 1 18.0 -18.0Z", "y"]]},
+    {"k": "own", "crop": [-9.0, -9.0, 620.1, 160.1], "marks": [["path", "M351.0 13.0h80.0a18.0 18.0 0 0 1 18.0 18.0v80.0a18.0 18.0 0 0 1 -18.0 18.0h-80.0a18.0 18.0 0 0 1 -18.0 -18.0v-80.0a18.0 18.0 0 0 1 18.0 -18.0Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the pear.",
+  "steps": [
+   "Look at the 3 fruits.",
+   "Say each name. Which one is the pear?",
+   "So circle the pear in the middle."
+  ],
+  "why": "We say the name and look for that fruit.",
+  "say": [
+   "Apple, pear, banana.",
+   "I can see a pear."
+  ],
+  "answer": "The pear is in the middle.",
+  "pic": {
+   "fp": "fsw3rr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.1, -7.1, 486.2, 154.2]},
+    {"k": "own", "crop": [-7.1, -7.1, 486.2, 154.2], "marks": [["path", "M17.0 -0.1h106.10000000000001a17.1 17.1 0 0 1 17.1 17.1v106.10000000000001a17.1 17.1 0 0 1 -17.1 17.1h-106.10000000000001a17.1 17.1 0 0 1 -17.1 -17.1v-106.10000000000001a17.1 17.1 0 0 1 17.1 -17.1Z", "y"], ["path", "M183.0 -0.1h106.10000000000001a17.1 17.1 0 0 1 17.1 17.1v106.10000000000001a17.1 17.1 0 0 1 -17.1 17.1h-106.10000000000001a17.1 17.1 0 0 1 -17.1 -17.1v-106.10000000000001a17.1 17.1 0 0 1 17.1 -17.1Z", "y"], ["path", "M349.0 -0.1h106.10000000000001a17.1 17.1 0 0 1 17.1 17.1v106.10000000000001a17.1 17.1 0 0 1 -17.1 17.1h-106.10000000000001a17.1 17.1 0 0 1 -17.1 -17.1v-106.10000000000001a17.1 17.1 0 0 1 17.1 -17.1Z", "y"]]},
+    {"k": "own", "crop": [-7.1, -7.1, 486.2, 154.2], "marks": [["path", "M183.0 -0.1h106.10000000000001a17.1 17.1 0 0 1 17.1 17.1v106.10000000000001a17.1 17.1 0 0 1 -17.1 17.1h-106.10000000000001a17.1 17.1 0 0 1 -17.1 -17.1v-106.10000000000001a17.1 17.1 0 0 1 17.1 -17.1Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the match for the pear.",
+  "steps": [
+   "Look at the top. It is a pear.",
+   "It is green. The bottom is big.",
+   "Which card shows the same thing?",
+   "So this card matches the pear. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a pear.",
+   "The pear matches the picture."
+  ],
+  "answer": "The pear matches the pear card.",
+  "pic": {
+   "fp": "1gcitt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M193.0 -0.4h119.89999999999999a17.4 17.4 0 0 1 17.4 17.4v119.89999999999999a17.4 17.4 0 0 1 -17.4 17.4h-119.89999999999999a17.4 17.4 0 0 1 -17.4 -17.4v-119.89999999999999a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["oval", 210, 52, 86, 82]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M17.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M149.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M281.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M413.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M149.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the match for the sheep.",
+  "steps": [
+   "Look at the top. It is a sheep.",
+   "It has a black face.",
+   "Which card shows the same thing?",
+   "So this card matches the sheep. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a sheep.",
+   "The sheep matches the picture."
+  ],
+  "answer": "The sheep matches the sheep card.",
+  "pic": {
+   "fp": "mc0w4x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M193.0 -0.4h119.89999999999999a17.4 17.4 0 0 1 17.4 17.4v119.89999999999999a17.4 17.4 0 0 1 -17.4 17.4h-119.89999999999999a17.4 17.4 0 0 1 -17.4 -17.4v-119.89999999999999a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["oval", 197, 50, 40, 44]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M17.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M149.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M281.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M413.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M281.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the picture card for the duck.",
+  "steps": [
+   "Look at the top. It is a duck.",
+   "The sheep and acorn are not the same.",
+   "Look at the last 2. Which matches?",
+   "So this card matches the duck. Circle it."
+  ],
+  "why": "The match is the same shape and the same color.",
+  "say": [
+   "Not the sheep. Not the acorn.",
+   "The duck matches the picture."
+  ],
+  "answer": "The duck matches the duck card.",
+  "pic": {
+   "fp": "m3f5dx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M193.0 -0.4h119.89999999999999a17.4 17.4 0 0 1 17.4 17.4v119.89999999999999a17.4 17.4 0 0 1 -17.4 17.4h-119.89999999999999a17.4 17.4 0 0 1 -17.4 -17.4v-119.89999999999999a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M17.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M149.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M281.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M413.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["line", 417.4, 201.4, 484.59999999999997, 268.6, "r"], ["line", 484.59999999999997, 201.4, 417.4, 268.6, "r"], ["path", "M281.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the match for the button.",
+  "steps": [
+   "Look at the top. It is a button.",
+   "It has 4 holes.",
+   "Which card shows the same thing?",
+   "So this card matches the button. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a button.",
+   "The button matches the picture."
+  ],
+  "answer": "The button matches the button card.",
+  "pic": {
+   "fp": "1kzl6px",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M193.0 -0.4h119.89999999999999a17.4 17.4 0 0 1 17.4 17.4v119.89999999999999a17.4 17.4 0 0 1 -17.4 17.4h-119.89999999999999a17.4 17.4 0 0 1 -17.4 -17.4v-119.89999999999999a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["ring", 227, 51, 52, 52]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M17.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M149.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M281.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"], ["path", "M413.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "y"]]},
+    {"k": "own", "crop": [-7.6, -7.6, 521.2, 305.2], "marks": [["path", "M413.0 179.6h75.9a17.4 17.4 0 0 1 17.4 17.4v75.9a17.4 17.4 0 0 1 -17.4 17.4h-75.9a17.4 17.4 0 0 1 -17.4 -17.4v-75.9a17.4 17.4 0 0 1 17.4 -17.4Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the match for the teddy.",
+  "steps": [
+   "Look at the top. It is a teddy.",
+   "It has 2 round ears.",
+   "Which shadow has the same shape?",
+   "So this shadow matches the teddy. Circle it."
+  ],
+  "why": "A shadow has the same shape but no color.",
+  "say": [
+   "Look at the ears.",
+   "This is the teddy shadow."
+  ],
+  "answer": "The teddy shadow is in the middle.",
+  "pic": {
+   "fp": "15w1u16",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.1, -7.1, 404.2, 298.2], "marks": [["path", "M140.0 -0.2h109.9a17.2 17.2 0 0 1 17.2 17.2v109.9a17.2 17.2 0 0 1 -17.2 17.2h-109.9a17.2 17.2 0 0 1 -17.2 -17.2v-109.9a17.2 17.2 0 0 1 17.2 -17.2Z", "y"]]},
+    {"k": "own", "crop": [-7.1, -7.1, 404.2, 298.2], "marks": [["oval", 160, 17, 28, 28], ["oval", 202, 17, 28, 28]]},
+    {"k": "own", "crop": [-7.1, -7.1, 404.2, 298.2], "marks": [["path", "M17.0 169.8h79.9a17.2 17.2 0 0 1 17.2 17.2v79.9a17.2 17.2 0 0 1 -17.2 17.2h-79.9a17.2 17.2 0 0 1 -17.2 -17.2v-79.9a17.2 17.2 0 0 1 17.2 -17.2Z", "y"], ["path", "M155.0 169.8h79.9a17.2 17.2 0 0 1 17.2 17.2v79.9a17.2 17.2 0 0 1 -17.2 17.2h-79.9a17.2 17.2 0 0 1 -17.2 -17.2v-79.9a17.2 17.2 0 0 1 17.2 -17.2Z", "y"], ["path", "M293.0 169.8h79.9a17.2 17.2 0 0 1 17.2 17.2v79.9a17.2 17.2 0 0 1 -17.2 17.2h-79.9a17.2 17.2 0 0 1 -17.2 -17.2v-79.9a17.2 17.2 0 0 1 17.2 -17.2Z", "y"]]},
+    {"k": "own", "crop": [-7.1, -7.1, 404.2, 298.2], "marks": [["path", "M155.0 169.8h79.9a17.2 17.2 0 0 1 17.2 17.2v79.9a17.2 17.2 0 0 1 -17.2 17.2h-79.9a17.2 17.2 0 0 1 -17.2 -17.2v-79.9a17.2 17.2 0 0 1 17.2 -17.2Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: if the 2 cards match.",
+  "steps": [
+   "Look at the 2 cards.",
+   "Look at the shape. Look at the color.",
+   "Are they the same or different?",
+   "So they are the same. Shout “match!”"
+  ],
+  "why": "2 cards match when they show the same thing.",
+  "say": [
+   "A leaf and a leaf.",
+   "They are the same.",
+   "Match!"
+  ],
+  "answer": "Yes, the cards match. Both cards show a leaf.",
+  "pic": {
+   "fp": "zvdzwc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-9.7, -9.7, 667.4, 215.4]},
+    {"k": "own", "crop": [-9.7, -9.7, 667.4, 215.4], "marks": [["oval", 171, 63, 88, 68], ["oval", 387, 63, 88, 68]]},
+    {"k": "own", "crop": [-9.7, -9.7, 667.4, 215.4], "marks": [["path", "M135.0 -1.3h162.0a18.3 18.3 0 0 1 18.3 18.3v162.0a18.3 18.3 0 0 1 -18.3 18.3h-162.0a18.3 18.3 0 0 1 -18.3 -18.3v-162.0a18.3 18.3 0 0 1 18.3 -18.3Z", "y"], ["path", "M351.0 -1.3h162.0a18.3 18.3 0 0 1 18.3 18.3v162.0a18.3 18.3 0 0 1 -18.3 18.3h-162.0a18.3 18.3 0 0 1 -18.3 -18.3v-162.0a18.3 18.3 0 0 1 18.3 -18.3Z", "y"]]},
+    {"k": "own", "crop": [-9.7, -9.7, 667.4, 215.4], "marks": [["path", "M135.0 -1.3h162.0a18.3 18.3 0 0 1 18.3 18.3v162.0a18.3 18.3 0 0 1 -18.3 18.3h-162.0a18.3 18.3 0 0 1 -18.3 -18.3v-162.0a18.3 18.3 0 0 1 18.3 -18.3Z", "b"], ["path", "M351.0 -1.3h162.0a18.3 18.3 0 0 1 18.3 18.3v162.0a18.3 18.3 0 0 1 -18.3 18.3h-162.0a18.3 18.3 0 0 1 -18.3 -18.3v-162.0a18.3 18.3 0 0 1 18.3 -18.3Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: the box for the pencil.",
+  "steps": [
+   "Look at the top. It is a pencil.",
+   "Look at the picture on each box.",
+   "Which box shows a pencil?",
+   "So the pencil goes in the middle box."
+  ],
+  "why": "The picture shows what goes in the box.",
+  "say": [
+   "This box shows a pencil.",
+   "The pencil goes here."
+  ],
+  "answer": "The pencil goes in the middle box.",
+  "pic": {
+   "fp": "1cgdmw8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8.5, -8.5, 485.1, 359.1], "marks": [["path", "M189.0 -0.8h90.0a17.8 17.8 0 0 1 17.8 17.8v90.0a17.8 17.8 0 0 1 -17.8 17.8h-90.0a17.8 17.8 0 0 1 -17.8 -17.8v-90.0a17.8 17.8 0 0 1 17.8 -17.8Z", "y"]]},
+    {"k": "own", "crop": [-8.5, -8.5, 485.1, 359.1], "marks": [["path", "M37 158h66a10 10 0 0 1 10 10v49a10 10 0 0 1 -10 10h-66a10 10 0 0 1 -10 -10v-49a10 10 0 0 1 10 -10Z", "y"], ["path", "M201 158h66a10 10 0 0 1 10 10v49a10 10 0 0 1 -10 10h-66a10 10 0 0 1 -10 -10v-49a10 10 0 0 1 10 -10Z", "y"], ["path", "M365 158h66a10 10 0 0 1 10 10v49a10 10 0 0 1 -10 10h-66a10 10 0 0 1 -10 -10v-49a10 10 0 0 1 10 -10Z", "y"]]},
+    {"k": "own", "crop": [-8.5, -8.5, 485.1, 359.1], "marks": [["path", "M17.0 147.2h106.0a17.8 17.8 0 0 1 17.8 17.8v160.0a17.8 17.8 0 0 1 -17.8 17.8h-106.0a17.8 17.8 0 0 1 -17.8 -17.8v-160.0a17.8 17.8 0 0 1 17.8 -17.8Z", "y"], ["path", "M181.0 147.2h106.0a17.8 17.8 0 0 1 17.8 17.8v160.0a17.8 17.8 0 0 1 -17.8 17.8h-106.0a17.8 17.8 0 0 1 -17.8 -17.8v-160.0a17.8 17.8 0 0 1 17.8 -17.8Z", "y"], ["path", "M345.0 147.2h106.0a17.8 17.8 0 0 1 17.8 17.8v160.0a17.8 17.8 0 0 1 -17.8 17.8h-106.0a17.8 17.8 0 0 1 -17.8 -17.8v-160.0a17.8 17.8 0 0 1 17.8 -17.8Z", "y"]]},
+    {"k": "own", "crop": [-8.5, -8.5, 485.1, 359.1], "marks": [["path", "M181.0 147.2h106.0a17.8 17.8 0 0 1 17.8 17.8v160.0a17.8 17.8 0 0 1 -17.8 17.8h-106.0a17.8 17.8 0 0 1 -17.8 -17.8v-160.0a17.8 17.8 0 0 1 17.8 -17.8Z", "b"], ["arrow", 234, 112, 234, 158, "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the match for the apple.",
+  "steps": [
+   "Look at the top. It is an apple.",
+   "It is round. It is red.",
+   "Which card shows the same thing?",
+   "So this card matches the apple. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see an apple.",
+   "The apple matches the picture."
+  ],
+  "answer": "The apple matches the apple card.",
+  "pic": {
+   "fp": "o7g673",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M137.0 0.0h100.0a17.0 17.0 0 0 1 17.0 17.0v100.0a17.0 17.0 0 0 1 -17.0 17.0h-100.0a17.0 17.0 0 0 1 -17.0 -17.0v-100.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M155 9h62a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M17.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M149.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M281.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M17.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the match for the teddy.",
+  "steps": [
+   "Look at the top. It is a teddy.",
+   "It has 2 round ears.",
+   "Which card shows the same thing?",
+   "So this card matches the teddy. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a teddy.",
+   "The teddy matches the picture."
+  ],
+  "answer": "The teddy matches the teddy card.",
+  "pic": {
+   "fp": "o7g673",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M137.0 0.0h100.0a17.0 17.0 0 0 1 17.0 17.0v100.0a17.0 17.0 0 0 1 -17.0 17.0h-100.0a17.0 17.0 0 0 1 -17.0 -17.0v-100.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["oval", 153, 16, 28, 28], ["oval", 193, 16, 28, 28]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M17.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M149.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M281.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M149.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the match for the key.",
+  "steps": [
+   "Look at the top. It is a key.",
+   "It has a round end.",
+   "Which card shows the same thing?",
+   "So this card matches the key. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a key.",
+   "The key matches the picture."
+  ],
+  "answer": "The key matches the key card.",
+  "pic": {
+   "fp": "o7g673",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M137.0 0.0h100.0a17.0 17.0 0 0 1 17.0 17.0v100.0a17.0 17.0 0 0 1 -17.0 17.0h-100.0a17.0 17.0 0 0 1 -17.0 -17.0v-100.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["oval", 137, 42, 50, 50]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M17.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M149.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M281.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M281.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the match for the mug.",
+  "steps": [
+   "Look at the top. It is a mug.",
+   "It has a handle.",
+   "Which card shows the same thing?",
+   "So this card matches the mug. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a mug.",
+   "The mug matches the picture."
+  ],
+  "answer": "The mug matches the mug card.",
+  "pic": {
+   "fp": "1iwe4e2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M137.0 0.0h100.0a17.0 17.0 0 0 1 17.0 17.0v100.0a17.0 17.0 0 0 1 -17.0 17.0h-100.0a17.0 17.0 0 0 1 -17.0 -17.0v-100.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["oval", 206, 43, 36, 52]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M17.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M149.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"], ["path", "M281.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "y"]]},
+    {"k": "own", "crop": [-6.8, -6.8, 387.5, 283.5], "marks": [["path", "M149.0 160.0h76.0a17.0 17.0 0 0 1 17.0 17.0v76.0a17.0 17.0 0 0 1 -17.0 17.0h-76.0a17.0 17.0 0 0 1 -17.0 -17.0v-76.0a17.0 17.0 0 0 1 17.0 -17.0Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the match for the ball.",
+  "steps": [
+   "Look at the top. It is a ball.",
+   "It is round. It is yellow.",
+   "Which card shows the same thing?",
+   "So this card matches the ball. Circle it."
+  ],
+  "why": "The picture shows the same thing, even when it is smaller.",
+  "say": [
+   "I can see a ball.",
+   "The ball matches the picture."
+  ],
+  "answer": "The ball matches the ball card.",
+  "pic": {
+   "fp": "1263ful",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["path", "M132.0 -0.1h109.99999999999999a17.1 17.1 0 0 1 17.1 17.1v109.99999999999999a17.1 17.1 0 0 1 -17.1 17.1h-109.99999999999999a17.1 17.1 0 0 1 -17.1 -17.1v-109.99999999999999a17.1 17.1 0 0 1 17.1 -17.1Z", "y"]]},
+    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["oval", 138, 23, 98, 98]]},
+    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["path", "M17.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "y"], ["path", "M149.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "y"], ["path", "M281.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "y"]]},
+    {"k": "own", "crop": [-7.0, -7.0, 388.0, 294.0], "marks": [["path", "M281.0 169.9h76.0a17.1 17.1 0 0 1 17.1 17.1v76.0a17.1 17.1 0 0 1 -17.1 17.1h-76.0a17.1 17.1 0 0 1 -17.1 -17.1v-76.0a17.1 17.1 0 0 1 17.1 -17.1Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the shadow for each picture.",
+  "steps": [
+   "Touch the teddy. Where is its shadow?",
+   "Teddy goes with teddy. Now the duck.",
+   "Duck goes with duck. Now the mug.",
+   "So mug goes with mug. All match."
+  ],
+  "why": "A shadow has the same shape but no color.",
+  "say": [
+   "Teddy and teddy shadow.",
+   "Duck and duck shadow.",
+   "Mug and mug shadow."
+  ],
+  "answer": "The teddy, the duck and the mug each go with their own shadow.",
+  "pic": {
+   "fp": "1p5zzri",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-9.1, -9.1, 386.2, 382.2], "marks": [["path", "M17.0 -1.0h70.1a18.0 18.0 0 0 1 18.0 18.0v70.1a18.0 18.0 0 0 1 -18.0 18.0h-70.1a18.0 18.0 0 0 1 -18.0 -18.0v-70.1a18.0 18.0 0 0 1 18.0 -18.0Z", "y"]]},
+    {"k": "own", "crop": [-9.1, -9.1, 386.2, 382.2], "marks": [["line", 124, 52, 244, 182, "b"], ["path", "M17.0 129.0h70.1a18.0 18.0 0 0 1 18.0 18.0v70.1a18.0 18.0 0 0 1 -18.0 18.0h-70.1a18.0 18.0 0 0 1 -18.0 -18.0v-70.1a18.0 18.0 0 0 1 18.0 -18.0Z", "y"]]},
+    {"k": "own", "crop": [-9.1, -9.1, 386.2, 382.2], "marks": [["line", 124, 52, 244, 182, "b"], ["line", 124, 182, 244, 312, "b"], ["path", "M17.0 259.0h70.1a18.0 18.0 0 0 1 18.0 18.0v70.1a18.0 18.0 0 0 1 -18.0 18.0h-70.1a18.0 18.0 0 0 1 -18.0 -18.0v-70.1a18.0 18.0 0 0 1 18.0 -18.0Z", "y"]]},
+    {"k": "own", "crop": [-9.1, -9.1, 386.2, 382.2], "marks": [["line", 124, 52, 244, 182, "b"], ["line", 124, 182, 244, 312, "b"], ["line", 124, 312, 244, 52, "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the card for each thing.",
+  "steps": [
+   "Touch the apple. Where is its card?",
+   "Apple goes with apple. Now the car.",
+   "Car goes with car. Now the fish.",
+   "So fish goes with fish. All match."
+  ],
+  "why": "Each card shows the same thing.",
+  "say": [
+   "Apple and apple card.",
+   "Car and car card.",
+   "Fish and fish card."
+  ],
+  "answer": "The apple, the car and the fish each go with their own card.",
+  "pic": {
+   "fp": "191r1ln",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-9.7, -9.7, 395.4, 407.4], "marks": [["path", "M17.0 2.7h70.0a18.3 18.3 0 0 1 18.3 18.3v70.0a18.3 18.3 0 0 1 -18.3 18.3h-70.0a18.3 18.3 0 0 1 -18.3 -18.3v-70.0a18.3 18.3 0 0 1 18.3 -18.3Z", "y"]]},
+    {"k": "own", "crop": [-9.7, -9.7, 395.4, 407.4], "marks": [["line", 124, 56, 244, 194, "b"], ["path", "M17.0 140.7h70.0a18.3 18.3 0 0 1 18.3 18.3v70.0a18.3 18.3 0 0 1 -18.3 18.3h-70.0a18.3 18.3 0 0 1 -18.3 -18.3v-70.0a18.3 18.3 0 0 1 18.3 -18.3Z", "y"]]},
+    {"k": "own", "crop": [-9.7, -9.7, 395.4, 407.4], "marks": [["line", 124, 56, 244, 194, "b"], ["line", 124, 194, 244, 332, "b"], ["path", "M17.0 278.7h70.0a18.3 18.3 0 0 1 18.3 18.3v70.0a18.3 18.3 0 0 1 -18.3 18.3h-70.0a18.3 18.3 0 0 1 -18.3 -18.3v-70.0a18.3 18.3 0 0 1 18.3 -18.3Z", "y"]]},
+    {"k": "own", "crop": [-9.7, -9.7, 395.4, 407.4], "marks": [["line", 124, 56, 244, 194, "b"], ["line", 124, 194, 244, 332, "b"], ["line", 124, 332, 244, 56, "b"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the 2 cards that match.",
+  "steps": [
+   "Look at the 4 cards.",
+   "Say each name. Which 2 are the same?",
+   "So the 2 balls match. Circle both."
+  ],
+  "why": "2 cards match when they show the same thing.",
+  "say": [
+   "Car, ball, cat, ball.",
+   "Ball and ball match."
+  ],
+  "answer": "The 2 ball cards match.",
+  "pic": {
+   "fp": "2ml9us",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-7.5, -7.5, 517.1, 121.1]},
+    {"k": "own", "crop": [-7.5, -7.5, 517.1, 121.1], "marks": [["path", "M17.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"], ["path", "M149.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"], ["path", "M281.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"], ["path", "M413.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"]]},
+    {"k": "own", "crop": [-7.5, -7.5, 517.1, 121.1], "marks": [["path", "M149.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "b"], ["path", "M413.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "b"]]}
+   ]
+  }
+ }
+}

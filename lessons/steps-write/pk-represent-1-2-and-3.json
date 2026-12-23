@@ -1,0 +1,502 @@
+{
+ "warm-0": {
+  "goal": "We find: the blue fish.",
+  "steps": [
+   "Look at the 3 fish.",
+   "Point to each fish. Which is blue?",
+   "So the fish on the right is blue. Circle it."
+  ],
+  "why": "Blue is a color. We look at each fish to find blue.",
+  "say": [
+   "Red, yellow, blue.",
+   "This fish is blue."
+  ],
+  "answer": "The blue fish is on the right.",
+  "pic": {
+   "fp": "1fypswk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 538, 126]},
+    {"k": "own", "crop": [-8, -8, 538, 126], "marks": [["ring", 48, -1, 112, 112], ["ring", 229, -1, 112, 112], ["ring", 410, -1, 112, 112]]},
+    {"k": "own", "crop": [-8, -8, 538, 126], "marks": [["path", "M421 -4h90a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the set with more buttons.",
+  "steps": [
+   "Look at the 2 sets of buttons.",
+   "Draw lines. Match 1 button to 1 button.",
+   "Which buttons have no partner?",
+   "So the set on the right has more. Circle it."
+  ],
+  "why": "The set with buttons left over has more.",
+  "say": [
+   "Match 1 to 1.",
+   "3 have no partner.",
+   "This set has more."
+  ],
+  "answer": "The set on the right has more buttons. It has 5.",
+  "pic": {
+   "fp": "12t0kc3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 426, 170]},
+    {"k": "own", "crop": [-6, -6, 426, 170], "marks": [["path", "M45 101Q173 205 301 135", "o"], ["path", "M113 101Q173 160 233 135", "o"]]},
+    {"k": "own", "crop": [-6, -6, 426, 170], "marks": [["path", "M45 101Q173 205 301 135", "o"], ["path", "M113 101Q173 160 233 135", "o"], ["oval", 208, 20, 50, 50], ["oval", 276, 20, 50, 50], ["oval", 344, 20, 50, 50]]},
+    {"k": "own", "crop": [-6, -6, 426, 170], "marks": [["path", "M45 101Q173 205 301 135", "o"], ["path", "M113 101Q173 160 233 135", "o"], ["path", "M200 -2h202a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-202a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the lighter one.",
+  "steps": [
+   "Look at the ball and the bricks.",
+   "Look at the balance. Which side is up?",
+   "So the ball is lighter. Circle it."
+  ],
+  "why": "The heavy side goes down. The light side goes up.",
+  "say": [
+   "The ball side is up.",
+   "Up is lighter.",
+   "The ball is lighter."
+  ],
+  "answer": "The ball is lighter than the bricks.",
+  "pic": {
+   "fp": "12pkgrz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 342, 199]},
+    {"k": "own", "crop": [-6, -6, 342, 199], "marks": [["arrow", 140, 72, 140, 30, "o"], ["arrow", 262, 58, 262, 100, "o"]]},
+    {"k": "own", "crop": [-6, -6, 342, 199], "marks": [["arrow", 140, 72, 140, 30, "o"], ["arrow", 262, 58, 262, 100, "o"], ["path", "M35 26h66a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Look at the pattern.",
+   "Star, flower. What comes next?",
+   "So a flower comes next. Circle it."
+  ],
+  "why": "Star, flower is the part that repeats. After a star comes a flower.",
+  "say": [
+   "Star, flower, star, flower.",
+   "Star, then flower.",
+   "A flower is next."
+  ],
+  "answer": "A flower comes next.",
+  "pic": {
+   "fp": "1prv2ai",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 470, 182]},
+    {"k": "own", "crop": [-6, -6, 470, 182], "marks": [["ring", -2, -2, 154, 74], ["ring", 154, -2, 154, 74]]},
+    {"k": "own", "crop": [-6, -6, 470, 182], "marks": [["ring", -2, -2, 154, 74], ["ring", 154, -2, 154, 74], ["fill", 391, 1, 66, 66, "w"], ["paint", "M413.2 19a10.8 10.8 0 1 0 21.6 0a10.8 10.8 0 1 0 -21.6 0Z", "r"], ["paint", "M427.5 29.4a10.8 10.8 0 1 0 21.6 0a10.8 10.8 0 1 0 -21.6 0Z", "r"], ["paint", "M422.0 46.1a10.8 10.8 0 1 0 21.6 0a10.8 10.8 0 1 0 -21.6 0Z", "r"], ["paint", "M404.4 46.1a10.8 10.8 0 1 0 21.6 0a10.8 10.8 0 1 0 -21.6 0Z", "r"], ["paint", "M398.9 29.4a10.8 10.8 0 1 0 21.6 0a10.8 10.8 0 1 0 -21.6 0Z", "r"], ["paint", "M415 34a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "y", 1], ["path", "M254 82h62a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many dots are on the plate.",
+  "steps": [
+   "Look at the dots.",
+   "See them at once. How many?",
+   "So there are 3 dots. Circle 3."
+  ],
+  "why": "The 3 dots make a triangle. We see 3 at once.",
+  "say": [
+   "See the dots at once.",
+   "It is a triangle.",
+   "3 dots."
+  ],
+  "answer": "There are 3 dots, so we circle 3.",
+  "pic": {
+   "fp": "1945c5z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 318, 282]},
+    {"k": "own", "crop": [-6, -6, 318, 282], "marks": [["path", "M153 54L128 100L178 100Z", "o"]]},
+    {"k": "own", "crop": [-6, -6, 318, 282], "marks": [["path", "M153 54L128 100L178 100Z", "o"], ["path", "M241 177h52a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many bananas there are.",
+  "steps": [
+   "Look at the bananas.",
+   "Touch each banana. Count. How many?",
+   "So there are 2 bananas. Circle 2."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 bananas."
+  ],
+  "answer": "There are 2 bananas, so we circle 2.",
+  "pic": {
+   "fp": "15oq8yf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 318, 226]},
+    {"k": "own", "crop": [-6, -6, 318, 226], "marks": [["t", 80, 104, "1", "k", 34], ["t", 232, 104, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 318, 226], "marks": [["t", 80, 104, "1", "k", 34], ["t", 232, 104, "2", "b", 42], ["path", "M128 122h50a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many bears there are.",
+  "steps": [
+   "Look at the bears.",
+   "Touch each bear. Count. How many?",
+   "So there are 3 bears."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 bears in all."
+  ],
+  "answer": "There are 3 bears in all.",
+  "pic": {
+   "fp": "2bmtp5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 476, 196]},
+    {"k": "own", "crop": [-6, -6, 476, 196], "marks": [["t", 79, 172, "1", "k", 34], ["t", 262, 172, "2", "k", 34], ["t", 415, 172, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 476, 196], "marks": [["t", 79, 172, "1", "k", 34], ["t", 262, 172, "2", "k", 34], ["t", 415, 172, "3", "b", 42]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many cups there are.",
+  "steps": [
+   "Look at the cups. 1 for each bear.",
+   "Touch each cup. Count. How many?",
+   "So there are 3 cups."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 cups in all."
+  ],
+  "answer": "There are 3 cups in all.",
+  "pic": {
+   "fp": "lkcdy6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 430, 144]},
+    {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 55, 122, "1", "k", 34], ["t", 205, 122, "2", "k", 34], ["t", 355, 122, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 55, 122, "1", "k", 34], ["t", 205, 122, "2", "k", 34], ["t", 355, 122, "3", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many plates there are.",
+  "steps": [
+   "Look. 1 and 2 are counted.",
+   "Touch the last plate. What number?",
+   "So there are 3 plates."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 plates in all."
+  ],
+  "answer": "There are 3 plates in all.",
+  "pic": {
+   "fp": "o15vfe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 434, 184]},
+    {"k": "own", "crop": [-6, -6, 434, 184], "marks": [["oval", 306, 6, 110, 110], ["t", 361, 148, "?", "k", 40]]},
+    {"k": "own", "crop": [-6, -6, 434, 184], "marks": [["t", 361, 148, "3", "b", 48]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many bowls there are.",
+  "steps": [
+   "Look at the bowls.",
+   "Touch each bowl. Count. How many?",
+   "So there are 3 bowls."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 bowls in all."
+  ],
+  "answer": "There are 3 bowls in all.",
+  "pic": {
+   "fp": "2lwcpf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 430, 144]},
+    {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 58, 124, "1", "k", 34], ["t", 208, 124, "2", "k", 34], ["t", 358, 124, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 430, 144], "marks": [["t", 58, 124, "1", "k", 34], ["t", 208, 124, "2", "k", 34], ["t", 358, 124, "3", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many spoons there are.",
+  "steps": [
+   "Look at the spoons.",
+   "Touch each spoon. Count. How many?",
+   "So there are 3 spoons."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 spoons in all."
+  ],
+  "answer": "There are 3 spoons in all.",
+  "pic": {
+   "fp": "q26n3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 430, 146]},
+    {"k": "own", "crop": [-6, -6, 430, 146], "marks": [["t", 42, 126, "1", "k", 34], ["t", 192, 126, "2", "k", 34], ["t", 342, 126, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 430, 146], "marks": [["t", 42, 126, "1", "k", 34], ["t", 192, 126, "2", "k", 34], ["t", 342, 126, "3", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many candles go on the cake.",
+  "steps": [
+   "Baby Bear is 3. Look at the cake.",
+   "Draw 1 candle for each year. How many?",
+   "So 3 candles go on the cake."
+  ],
+  "why": "Baby Bear is 3, so the cake gets 1 candle for each year: 3.",
+  "say": [
+   "Baby Bear is 3.",
+   "1, 2, 3 candles."
+  ],
+  "answer": "There are 3 candles on the cake.",
+  "pic": {
+   "fp": "1s3p0rc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 272, 233]},
+    {"k": "own", "crop": [-6, -6, 272, 233], "marks": [["paint", "M74 72h12v38h-12Z", "b", 1], ["paint", "M74 61a6 10 0 1 0 12 0a6 10 0 1 0 -12 0Z", "o", 1], ["paint", "M124 72h12v38h-12Z", "y", 1], ["paint", "M124 61a6 10 0 1 0 12 0a6 10 0 1 0 -12 0Z", "o", 1], ["t", 80, 165, "1", "k", 40], ["t", 130, 165, "2", "k", 40], ["t", 180, 165, "?", "k", 40]]},
+    {"k": "own", "crop": [-6, -6, 272, 233], "marks": [["paint", "M74 72h12v38h-12Z", "b", 1], ["paint", "M74 61a6 10 0 1 0 12 0a6 10 0 1 0 -12 0Z", "o", 1], ["paint", "M124 72h12v38h-12Z", "y", 1], ["paint", "M124 61a6 10 0 1 0 12 0a6 10 0 1 0 -12 0Z", "o", 1], ["paint", "M174 72h12v38h-12Z", "g", 1], ["paint", "M174 61a6 10 0 1 0 12 0a6 10 0 1 0 -12 0Z", "o", 1], ["t", 80, 165, "1", "k", 40], ["t", 130, 165, "2", "k", 40], ["t", 180, 165, "3", "b", 48]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how many counters to put on the five frame.",
+  "steps": [
+   "Look at the claps.",
+   "Count the claps. How many?",
+   "So put 2 counters on the frame."
+  ],
+  "why": "We put 1 counter for each clap.",
+  "say": [
+   "Clap, clap.",
+   "2 claps.",
+   "2 counters."
+  ],
+  "answer": "There are 2 claps, so we put 2 counters on the five frame.",
+  "pic": {
+   "fp": "adyubv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 654, 140]},
+    {"k": "own", "crop": [-6, -6, 654, 140], "marks": [["t", 54, 124, "1", "k", 34], ["t", 170, 124, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 654, 140], "marks": [["t", 54, 124, "1", "k", 34], ["t", 170, 124, "2", "b", 42], ["paint", "M297 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["paint", "M367 54a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples.",
+   "Touch each apple. Count. How many?",
+   "So there are 2 apples. Circle 2."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 apples."
+  ],
+  "answer": "There are 2 apples, so we circle 2.",
+  "pic": {
+   "fp": "13d167x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 584, 134]},
+    {"k": "own", "crop": [-6, -6, 584, 134], "marks": [["t", 49, 116, "1", "k", 34], ["t", 169, 116, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 584, 134], "marks": [["t", 49, 116, "1", "k", 34], ["t", 169, 116, "2", "b", 42], ["path", "M410 5h50a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many cups there are.",
+  "steps": [
+   "Look at the cups.",
+   "Touch each cup. Count. How many?",
+   "So there are 3 cups. Circle 3."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 cups."
+  ],
+  "answer": "There are 3 cups, so we circle 3.",
+  "pic": {
+   "fp": "1xy9l8x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 312, 206]},
+    {"k": "own", "crop": [-6, -6, 312, 206], "marks": [["t", 41, 96, "1", "k", 34], ["t", 147, 96, "2", "k", 34], ["t", 253, 96, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 312, 206], "marks": [["t", 41, 96, "1", "k", 34], ["t", 147, 96, "2", "k", 34], ["t", 253, 96, "3", "b", 42], ["path", "M218 112h44a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many bananas there are.",
+  "steps": [
+   "Look at the banana.",
+   "Touch the banana. Count. How many?",
+   "So there is 1 banana. Circle 1."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1.",
+   "1 banana."
+  ],
+  "answer": "There is 1 banana, so we circle 1.",
+  "pic": {
+   "fp": "4u8dyp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 264, 206]},
+    {"k": "own", "crop": [-6, -6, 264, 206], "marks": [["t", 125, 98, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 264, 206], "marks": [["t", 125, 98, "1", "b", 42], ["path", "M14 112h44a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how to show 3 on the five frame.",
+  "steps": [
+   "Look at the five frame.",
+   "Put counters in the boxes. Count.",
+   "So 3 counters are on the frame."
+  ],
+  "why": "We put 1 counter in each box and stop at 3.",
+  "say": [
+   "1, 2, 3.",
+   "Stop at 3.",
+   "3 counters."
+  ],
+  "answer": "There are 3 counters on the five frame.",
+  "pic": {
+   "fp": "1gmuhfb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 520, 150]},
+    {"k": "own", "crop": [-6, -6, 520, 150], "marks": [["paint", "M20 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["paint", "M120 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["t", 54, 132, "1", "k", 34], ["t", 154, 132, "2", "k", 34], ["t", 254, 132, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 520, 150], "marks": [["paint", "M20 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["paint", "M120 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["paint", "M220 54a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z", "r", 1], ["t", 54, 132, "1", "k", 34], ["t", 154, 132, "2", "k", 34], ["t", 254, 132, "3", "b", 42]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw 1 candle on the cake.",
+  "steps": [
+   "Look at the cake.",
+   "Find the top of the cake.",
+   "So draw 1 candle on top."
+  ],
+  "why": "1 candle is just one.",
+  "say": [
+   "Draw 1 candle.",
+   "Just 1."
+  ],
+  "answer": "There is 1 candle on the cake.",
+  "pic": {
+   "fp": "cxs60",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 242, 208]},
+    {"k": "own", "crop": [-6, -6, 242, 208], "marks": [["ring", 18, 91, 194, 22]]},
+    {"k": "own", "crop": [-6, -6, 242, 208], "marks": [["paint", "M109 58h12v40h-12Z", "b", 1], ["paint", "M109 47a6 10 0 1 0 12 0a6 10 0 1 0 -12 0Z", "o", 1], ["t", 115, 150, "1", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how to color 3 cups.",
+  "steps": [
+   "Look at the 5 cups.",
+   "Color 1 cup at a time. Count.",
+   "So 3 cups are colored. Stop."
+  ],
+  "why": "We count as we color and stop at 3.",
+  "say": [
+   "Color and count.",
+   "1, 2, 3.",
+   "Stop at 3."
+  ],
+  "answer": "3 cups are colored.",
+  "pic": {
+   "fp": "17tlety",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 516, 120]},
+    {"k": "own", "crop": [-6, -6, 516, 120], "marks": [["paint", "M16 20L66 20L60.8 72L21.2 72Z", "b", 1], ["paint", "M120 20L170 20L164.8 72L125.2 72Z", "b", 1], ["t", 41, 100, "1", "k", 34], ["t", 145, 100, "2", "k", 34], ["t", 249, 100, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 516, 120], "marks": [["paint", "M16 20L66 20L60.8 72L21.2 72Z", "b", 1], ["paint", "M120 20L170 20L164.8 72L125.2 72Z", "b", 1], ["paint", "M224 20L274 20L268.8 72L229.2 72Z", "b", 1], ["t", 41, 100, "1", "k", 34], ["t", 145, 100, "2", "k", 34], ["t", 249, 100, "3", "b", 42]]}
+   ]
+  },
+  "note": "Any 3 cups colored is right."
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw 2 spoons.",
+  "steps": [
+   "Look at the empty box.",
+   "Draw 1 spoon. Count: 1.",
+   "So draw 1 more. Now there are 2 spoons."
+  ],
+  "why": "We draw 1 spoon, then 1 more. 1 and 1 more is 2.",
+  "say": [
+   "Draw 1 spoon.",
+   "Draw 1 more.",
+   "2 spoons."
+  ],
+  "answer": "There are 2 spoons in the box.",
+  "pic": {
+   "fp": "1a10ipq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 400, 190]},
+    {"k": "own", "crop": [-6, -6, 400, 190], "marks": [["paint", "M145 70h10v62h-10Z", "n", 1], ["paint", "M133 52a17 25 0 1 0 34 0a17 25 0 1 0 -34 0Z", "n", 1], ["t", 150, 156, "1", "k", 34]]},
+    {"k": "own", "crop": [-6, -6, 400, 190], "marks": [["paint", "M145 70h10v62h-10Z", "n", 1], ["paint", "M133 52a17 25 0 1 0 34 0a17 25 0 1 0 -34 0Z", "n", 1], ["paint", "M235 70h10v62h-10Z", "n", 1], ["paint", "M223 52a17 25 0 1 0 34 0a17 25 0 1 0 -34 0Z", "n", 1], ["t", 150, 156, "1", "k", 34], ["t", 240, 156, "2", "b", 40]]}
+   ]
+  },
+  "note": "The spoons can be drawn anywhere in the box."
+ }
+}

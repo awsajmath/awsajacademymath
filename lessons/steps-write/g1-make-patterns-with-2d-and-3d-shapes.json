@@ -236,7 +236,8 @@
    "The ones stay the same.",
    "32 + 40 = 72."
   ],
-  "answer": "32 + 40 = 72."
+  "answer": "32 + 40 = 72.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 2, {"a": [0, 4, 0]}], ["eq", "3 tens + 4 tens = 7 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 2, {"a": [0, 4, 0]}], ["eq", "7 tens and {r:2} ones", 30]]}, {"k": "gk", "p": [["nl", 30, 80, 1, {"j": [[32, 42, "+10", 0], [42, 52, "+10", 0], [52, 62, "+10", 0], [62, 72, "+10", 0]], "m": {"32": "r", "72": "b"}, "l": [40, 50, 60, 80]}], ["eq", "32 + 40 = {b:72}", 38]]}]
  },
  "pre-2": {
   "goal": "We find: what comes after up, down, up, down.",
@@ -251,7 +252,8 @@
    "Up, down, up, down.",
    "After down comes up."
   ],
-  "answer": "Up comes next."
+  "answer": "Up comes next.",
+  "keep": [0, {"k": "gk", "p": [["trk", ["up", "down", "up", "down", "?"], {"now": 3}]]}, 1, {"k": "gk", "p": [["row", ["em", "⬆️", "up", 84], ["em", "⬇️", "down", 84], ["em", "⬆️", "up", 84], ["em", "⬇️", "down", 84], ["em", "⬆️", "up", 84], {"gap": 18}], ["trk", ["up", "down", "up", "down", "up"], {"now": 4}]]}]
  },
  "youdo-0": {
   "goal": "We find: the next shape.",
@@ -267,15 +269,16 @@
    "The last one is a circle.",
    "A rectangle comes next."
   ],
-  "answer": "The next shape is a rectangle."
+  "answer": "The next shape is a rectangle.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], {"gap": 16}], ["eq", "next: {b:rectangle}", 32]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing shape.",
   "steps": [
    "The cylinder comes 2 times. The pattern starts again there.",
    "After the second cylinder comes a sphere.",
-   "A sphere must come after the first cylinder too.",
-   "So the missing shape is a sphere."
+   "The same shape must come after the first cylinder.",
+   "So the missing shape is a sphere. Circle sphere."
   ],
   "why": "The part that repeats is cylinder, sphere, cone.",
   "say": [
@@ -283,7 +286,8 @@
    "The part repeats.",
    "A sphere is missing."
   ],
-  "answer": "The missing shape is a sphere."
+  "answer": "The missing shape is a sphere.",
+  "keep": [0, 2, 2, {"k": "gk", "p": [["row", ["sol", "cylinder", null], ["sol", "sphere", null], ["sol", "cone", null], ["sol", "cylinder", null], ["sol", "sphere", null], {"gap": 16}], ["opt", ["cylinder", "sphere", "cone"], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: the 10th shape.",
@@ -298,7 +302,8 @@
    "Circles: 2, 4, 6, 8, 10.",
    "The 10th is a circle."
   ],
-  "answer": "The 10th shape is a circle."
+  "answer": "The 10th shape is a circle.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["sh", "hexagon", {"c": "o", "z": 64, "lab": "1"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "2"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "3"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "4"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "5"}], {"gap": 30}], ["row", ["sh", "circle", {"c": "g", "z": 64, "lab": "6"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "7"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "8"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "9"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "10"}], {"gap": 30}], ["opt", ["hexagon", ["circle", "now"]], {}]]}]
  },
  "pre-0": {
   "goal": "We decide: which shape is 2D?",

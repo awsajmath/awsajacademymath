@@ -121,7 +121,8 @@
    "Seven is 7.",
    "Zero is 0."
   ],
-  "answer": "Seven is 7. Zero is 0."
+  "answer": "Seven is 7. Zero is 0.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["col", ["tf", 7, 0, {}], ["eq", "seven {b:7}", 38]], ["col", ["tf", 0, 0, {}], ["eq", "zero {b:0}", 38]], {"gap": 50}]]}]
  },
  "youdo-0": {
   "goal": "We find: the number for one and for ten.",
@@ -135,7 +136,8 @@
    "One is 1.",
    "Ten is 10."
   ],
-  "answer": "One is 1. Ten is 10."
+  "answer": "One is 1. Ten is 10.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["col", ["tf", 1, 0, {}], ["eq", "one {b:1}", 38]], ["col", ["tf", 10, 0, {}], ["eq", "ten {b:10}", 38]], {"gap": 50}]]}]
  },
  "youdo-1": {
   "goal": "We find: the number for four and for six.",
@@ -149,7 +151,8 @@
    "Four is 4.",
    "Six is 6."
   ],
-  "answer": "Four is 4. Six is 6."
+  "answer": "Four is 4. Six is 6.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["col", ["tf", 4, 0, {}], ["eq", "four {b:4}", 38]], ["col", ["tf", 6, 0, {}], ["eq", "six {b:6}", 38]], {"gap": 50}]]}]
  },
  "youdo-2": {
   "goal": "We find: the number for two and for nine.",

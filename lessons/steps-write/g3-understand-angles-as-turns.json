@@ -318,7 +318,8 @@
    "A quarter turn ends right.",
    "A full turn ends up."
   ],
-  "answer": "a) and c) end pointing down."
+  "answer": "a) and c) end pointing down.",
+  "keep": [-1, 0, 1, 2, 3, [{"k": "gk", "p": [["row", ["turn", 0, 180, "a: down"], ["turn", 0, 90, "b: right"], ["turn", 0, -180, "c: down"], ["turn", 0, 360, "d: up"], {"gap": 14}]]}, {"k": "cards", "items": ["a) half turn clockwise", "b) quarter turn clockwise", "c) half turn counterclockwise", "d) full turn"], "now": [], "w": 2}]]
  },
  "youdo-7": {
   "goal": "We decide: do both turns end in the same place?",

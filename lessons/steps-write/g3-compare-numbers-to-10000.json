@@ -371,7 +371,8 @@
    "The hundreds decide.",
    "6, 7, 8 or 9."
   ],
-  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938)."
+  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938).",
+  "keep": [0, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "6", "3", "8"]], {"names": ["", ""], "hl": 3}], ["eq", "4,638 > 4,632  Yes", 30]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "5", "3", "8"]], {"names": ["", ""], "hl": 1}], ["eq", "4,538 < 4,632  No", 30]]}, {"k": "gk", "p": [["row", ["col", ["eq", "4,632 < {b:4,638}", 36], ["eq", "4,632 < {b:4,838}", 36]], ["col", ["eq", "4,632 < {b:4,738}", 36], ["eq", "4,632 < {b:4,938}", 36]], {"gap": 50}]]}]
  },
  "youdo-7": {
   "goal": "We find: the greatest number with the cards 1, 4, 5 and 7.",
@@ -420,7 +421,8 @@
    "4 tens is more.",
    "145 > 129."
   ],
-  "answer": "145 > 129: 145 is greater than 129."
+  "answer": "145 > 129: 145 is greater than 129.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "4", "5"], ["1", "2", "9"]], {"names": ["", ""], "hl": 1}], ["eq", "145 {b:>} 129", 44]]}]
  },
  "warm-0": {
   "goal": "We find: 46 + 37 = .",

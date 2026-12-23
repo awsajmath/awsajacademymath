@@ -234,7 +234,8 @@
    "Lines inside: 1 fewer than parts.",
    "6 parts, 5 lines."
   ],
-  "answer": "6 equal parts need 5 lines inside."
+  "answer": "6 equal parts need 5 lines inside.",
+  "keep": [0, 1, 2, [{"k": "line", "lo": 0, "hi": 1, "step": 0.16666666666666666, "lab": "ends", "pts": [[0.16666666666666666, "1", "b"], [0.3333333333333333, "2", "b"], [0.5, "3", "b"], [0.6666666666666666, "4", "b"], [0.8333333333333334, "5", "b"]]}, {"k": "gk", "p": [["eq", "6 parts − 1 = {b:5} lines", 34], ["opt", ["5 lines", "6 lines", "7 lines"], {}]]}]]
  },
  "pre-0": {
   "goal": "We find: how many equal parts are in the bar.",

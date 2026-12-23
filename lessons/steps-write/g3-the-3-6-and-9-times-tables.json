@@ -53,7 +53,7 @@
   "steps": [
    "Add the tens: 4 tens + 3 tens = 7 tens.",
    "Keep the 5 ones.",
-   "7 tens and 5 ones is 75.",
+   "Write 7 tens and 5 ones as a number.",
    "So 45 + 30 = 75."
   ],
   "why": "30 is 3 tens, so only the tens digit changes.",
@@ -62,7 +62,8 @@
    "Keep the 5 ones.",
    "45 + 30 = 75."
   ],
-  "answer": "45 + 30 = 75."
+  "answer": "45 + 30 = 75.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 0]}], ["eq", "4 tens + 3 tens = {b:7} tens", 32]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 0]}], ["eq", "7 tens and {r:5} ones", 32]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 0]}], ["eq", "7 tens and 5 ones = [?]", 32]]}, {"k": "gk", "p": [["nl", 35, 85, 10, {"m": {"45": "r", "75": "b"}, "j": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]], "l": [55, 65]}], ["eq", "45 + 30 = {b:75}", 38]]}]
  },
  "pre-0": {
   "goal": "We find: 5 × 3 = ?",

@@ -52,7 +52,7 @@
   "goal": "We find: 13 − 8 = ?",
   "steps": [
    "Take away 3 first: 13 − 3 = 10.",
-   "Then take away 5 more: 10 − 5 = 5.",
+   "Then take away 5 more. 3 and 5 is 8.",
    "So 13 − 8 = 5."
   ],
   "why": "8 is 3 and 5.",
@@ -60,7 +60,8 @@
    "Start at 13.",
    "13 − 8 = 5."
   ],
-  "answer": "13 − 8 = 5."
+  "answer": "13 − 8 = 5.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 15, 1, {"j": [[13, 10, "−3"]], "m": {"13": "r", "10": "k"}, "l": [0, 5, 15]}], ["eq", "13 − 3 = 10", 38]]}, {"k": "gk", "p": [["nl", 0, 15, 1, {"j": [[13, 10, "−3", 0], [10, 5, "−5"]], "m": {"13": "r", "10": "k", "5": "?"}, "l": [0, 15]}], ["eq", "10 − 5 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 15, 1, {"j": [[13, 10, "−3", 0], [10, 5, "−5", 0]], "m": {"13": "r", "5": "b"}, "l": [0, 10, 15]}], ["eq", "13 − 8 = {b:5}", 38]]}]
  },
  "pre-2": {
   "goal": "We find: 55 − 10 = ?",
@@ -75,7 +76,8 @@
    "The ones stay the same.",
    "55 − 10 = 45."
   ],
-  "answer": "55 − 10 = 45."
+  "answer": "55 − 10 = 45.",
+  "keep": [0, 0, {"k": "gk", "p": [["nl", 35, 65, 10, {"j": [[55, 45, "−10", 0]], "m": {"55": "r", "45": "b"}, "l": []}], ["eq", "55 − 10 = {b:45}", 38]]}]
  },
  "exit-1": {
   "goal": "We decide: does 22 + 28 make 50?",
@@ -115,7 +117,7 @@
    "74 − 40 = 34. Then 34 − 6 = 28.",
    "28 is not 38. The total 74 is wrong.",
    "Fix it. Ones: 6 + 8 = 14.",
-   "Tens: 40 + 30 = 70. Then 70 + 14 = 84.",
+   "Tens: 40 + 30 = 70. Then add the 14.",
    "So 74 − 46 = 28: circle No. The right total is 84."
   ],
   "why": "Talal did not count the new ten from 6 + 8 = 14.",
@@ -124,14 +126,15 @@
    "Talal is not correct.",
    "46 + 38 = 84."
   ],
-  "answer": "74 − 46 = 28, not 38. No. 46 + 38 = 84."
+  "answer": "74 − 46 = 28, not 38. No. 46 + 38 = 84.",
+  "keep": [{"k": "gk", "p": [["nl", 20, 80, 2, {"j": [[74, 34, "−40"], [34, 28, "−6"]], "m": {"74": "r", "28": "k"}, "l": []}], ["eq", "74 − 46 = 28", 38]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [28, "28", "b"]]]], {"top": "74"}], ["t", "Talal needs 38. Only 28 is left.", "k", 26]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["3", "8"], ["", "4"]], {"names": ["new ten", "", "+", "total"], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["3", "8"], ["?", "4"]], {"names": ["new ten", "", "+", "total"], "hl": 0}]]}, {"k": "gk", "p": [["eq", "74 − 46 = {b:28}, not 38", 38], ["eq", "46 + 38 = {b:84}", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: 90 − 35 − 25 = ?",
   "steps": [
    "After the first read: 90 − 35 = 55.",
-   "After the second read: 55 − 25 = 30.",
-   "Check: 35 + 25 = 60, and 60 + 30 = 90.",
+   "After the second read: take 25 from 55.",
+   "Check: 35 + 25 = 60 pages read. 60 and the pages left must make 90.",
    "So 30 pages are left."
   ],
   "why": "The pages read and the pages left make 90.",
@@ -140,7 +143,8 @@
    "55 − 25 = 30.",
    "30 + 25 + 35 = 90."
   ],
-  "answer": "30 pages are left."
+  "answer": "30 pages are left.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[35, "35", "r"], [55, "55", "y"]]]], {"top": "90 pages"}], ["eq", "90 − 35 = 55", 38]]}, {"k": "gk", "p": [["bar", [["", [[35, "35", "r"], [25, "25", "b"], [30, "?", "e"]]]], {"top": "90 pages"}], ["eq", "55 − 25 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[60, "60 read", "g"], [30, "?", "e"]]]], {"top": "90 pages"}], ["eq", "35 + 25 = 60", 38]]}, {"k": "gk", "p": [["bar", [["", [[35, "35", "r"], [25, "25", "b"], [30, "30 left", "y"]]]], {"top": "90 pages"}], ["eq", "90 − 35 − 25 = {b:30}", 38], ["eq", "60 + 30 = 90", 30]]}]
  },
  "warm-3": {
   "goal": "We find: how many dirhams in all.",

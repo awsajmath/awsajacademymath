@@ -296,11 +296,10 @@
  "youdo-7": {
   "goal": "We find: the total for both classes.",
   "steps": [
-   "3B, ones: exchange a ten. 16 − 8 = 8.",
-   "3B: 426 − 118 = 308.",
-   "Both: 426 + 308. Ones: 6 + 8 = 14.",
-   "426 + 308 = 734.",
-   "So both classes collect 734 riyals."
+   "Class 3A collects 426. Class 3B collects 118 less.",
+   "Find 3B: 426 − 118 = 308.",
+   "Put both classes together: 426 + 308.",
+   "So 3B collects 308 riyals, and both classes collect 734 riyals."
   ],
   "why": "3B is 118 less than 3A, and both means put together.",
   "say": [
@@ -308,7 +307,8 @@
    "426 + 308 = 734.",
    "734 riyals in total."
   ],
-  "answer": "Class 3B collects 308 riyals. Both classes collect 734 riyals."
+  "answer": "Class 3B collects 308 riyals. Both classes collect 734 riyals.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["3A", [[426, "426", "r"]]], ["3B", [[308, "308", "b"], [118, "118 less", "e"]]]], {}], ["eq", "426 − 118 = {b:308}", 38]]}, {"k": "gk", "p": [["bar", [["", [[426, "3A: 426", "r"], [308, "3B: 308", "b"]]]], {"top": "?"}], ["eq", "426 + 308 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[426, "3A: 426", "r"], [308, "3B: 308", "b"]]]], {"top": "734"}], ["eq", "426 + 308 = {b:734}", 38]]}]
  },
  "ido-1": {
   "goal": "We decide: which one needs an exchange? Then we find 234 − 125.",

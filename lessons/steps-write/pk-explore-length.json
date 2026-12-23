@@ -1,0 +1,428 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 7 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch 1. Say 1 number.",
+   "The last number is 7.",
+   "7 dots."
+  ],
+  "answer": "There are 7 dots.",
+  "pic": {
+   "fp": "1leuwu8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 148, 148]},
+    {"k": "own", "crop": [0, 0, 148, 148], "marks": [["paint", "M45.6 39.4a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M85.6 39.4a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M25.700000000000003 74a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M65.6 74a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M105.5 74a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M45.7 108.6a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M85.6 108.6a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["t", 54, 39.4, "1", "k", 26], ["t", 94, 39.4, "2", "k", 26], ["t", 34.1, 74, "3", "k", 26], ["t", 74, 74, "4", "k", 26], ["t", 113.9, 74, "5", "k", 26], ["t", 54.1, 108.6, "6", "k", 26], ["t", 94, 108.6, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 0, 148, 148], "marks": [["paint", "M45.6 39.4a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M85.6 39.4a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M25.700000000000003 74a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M65.6 74a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M105.5 74a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M45.7 108.6a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["paint", "M85.6 108.6a8.4 8.4 0 1 0 16.8 0a8.4 8.4 0 1 0 -16.8 0Z", "y", 1], ["t", 54, 39.4, "1", "k", 26], ["t", 94, 39.4, "2", "k", 26], ["t", 34.1, 74, "3", "k", 26], ["t", 74, 74, "4", "k", 26], ["t", 113.9, 74, "5", "k", 26], ["t", 54.1, 108.6, "6", "k", 26], ["t", 94, 108.6, "7", "b", 34]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the pair of shoes.",
+  "steps": [
+   "Look at the 2 shoes in each box.",
+   "Which box has 2 that match?",
+   "So the 2 red shoes match. Circle them."
+  ],
+  "why": "A pair is 2 things that match.",
+  "say": [
+   "Red and blue do not match.",
+   "Red and red match.",
+   "They are a pair."
+  ],
+  "answer": "The pair is the 2 red shoes on the bottom.",
+  "pic": {
+   "fp": "dpw3ki",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 184, 206]},
+    {"k": "own", "crop": [-6, -6, 184, 206], "marks": [["ring", 13, 28, 144, 36], ["ring", 13, 132, 144, 36]]},
+    {"k": "own", "crop": [-6, -6, 184, 206], "marks": [["path", "M13 103h146a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-146a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many pencils there are.",
+  "steps": [
+   "Look at the pencils.",
+   "Touch each pencil. Count. How many?",
+   "So there are 7 pencils. Circle 7."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch 1. Say 1 number.",
+   "The last number is 7.",
+   "7 pencils."
+  ],
+  "answer": "There are 7 pencils.",
+  "pic": {
+   "fp": "1pp1kcp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 349, 208]},
+    {"k": "own", "crop": [0, 0, 349, 208], "marks": [["t", 28.9, 120, "1", "k", 26], ["t", 62.17, 120, "2", "k", 26], ["t", 95.44, 120, "3", "k", 26], ["t", 128.71, 120, "4", "k", 26], ["t", 161.98000000000002, 120, "5", "k", 26], ["t", 195.25000000000003, 120, "6", "k", 26], ["t", 228.52, 120, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 0, 349, 208], "marks": [["t", 28.9, 120, "1", "k", 26], ["t", 62.17, 120, "2", "k", 26], ["t", 95.44, 120, "3", "k", 26], ["t", 128.71, 120, "4", "k", 26], ["t", 161.98000000000002, 120, "5", "k", 26], ["t", 195.25000000000003, 120, "6", "k", 26], ["t", 228.52, 120, "7", "b", 34], ["path", "M292 69h37a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-37a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the cat next to the box.",
+  "steps": [
+   "Look at each cat and box.",
+   "Which cat is at the side?",
+   "So this cat is next to it. Circle it."
+  ],
+  "why": "Next to means at the side.",
+  "say": [
+   "This cat is in the box.",
+   "This cat is at the side.",
+   "It is next to the box."
+  ],
+  "answer": "The cat on the right is next to the box.",
+  "pic": {
+   "fp": "s8wx1y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 424, 174]},
+    {"k": "own", "crop": [-4, -4, 424, 174], "marks": [["oval", 73, 68, 50, 34], ["oval", 344, 91, 52, 54]]},
+    {"k": "own", "crop": [-4, -4, 424, 174], "marks": [["path", "M233 -1h170a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-170a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the 2 ends of the pencil.",
+  "steps": [
+   "Look at the pencil.",
+   "Touch 1 end. Where is the other?",
+   "So here are the 2 ends. Circle both."
+  ],
+  "why": "An end is where the pencil starts or stops.",
+  "say": [
+   "1 end is here.",
+   "1 end is there.",
+   "A pencil has 2 ends."
+  ],
+  "answer": "The 2 ends are the eraser and the point.",
+  "pic": {
+   "fp": "1i6i3tk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 440, 70]},
+    {"k": "own", "crop": [-10, -10, 440, 70], "marks": [["ring", -3, 1, 31, 48]]},
+    {"k": "own", "crop": [-10, -10, 440, 70], "marks": [["path", "M11 1h3a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-3a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "b"], ["path", "M385 1h25a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-25a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: if the 2 ribbons are the same.",
+  "steps": [
+   "Look at the 2 ribbons.",
+   "Put them together. Do the ends match?",
+   "So yes, they are the same. Circle yes."
+  ],
+  "why": "They start together and stop together.",
+  "say": [
+   "They start together.",
+   "They stop together.",
+   "They are the same."
+  ],
+  "answer": "Yes, the 2 ribbons are the same.",
+  "pic": {
+   "fp": "1eapxu3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 560, 80], "marks": [["ring", 10, 12, 162, 40], ["ring", 210, 12, 162, 40]]},
+    [{"k": "own", "crop": [-6, -8, 560, 80]}, {"k": "own", "crop": [0, 3000, 624, 150], "marks": [["paint", "M172 3016h280l-24 26l24 26h-280l24 -26Z", "r", 1], ["paint", "M172 3082h280l-24 26l24 26h-280l24 -26Z", "r", 1], ["line", 172, 3004, 172, 3146, "o"], ["line", 452, 3004, 452, 3146, "o"]]}],
+    [{"k": "own", "crop": [-6, -8, 560, 80], "marks": [["oval", 396, -4, 72, 72, "b"]]}, {"k": "own", "crop": [0, 3000, 624, 150], "marks": [["paint", "M172 3016h280l-24 26l24 26h-280l24 -26Z", "r", 1], ["paint", "M172 3082h280l-24 26l24 26h-280l24 -26Z", "r", 1], ["line", 172, 3004, 172, 3146, "o"], ["line", 452, 3004, 452, 3146, "o"]]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the long one.",
+  "steps": [
+   "Look at the ruler and the feather.",
+   "Go from end to end. Which goes far?",
+   "So the ruler is long. Circle it."
+  ],
+  "why": "A long thing goes far from end to end.",
+  "say": [
+   "The feather stops first.",
+   "The ruler goes far.",
+   "The ruler is long."
+  ],
+  "answer": "The ruler is long.",
+  "pic": {
+   "fp": "riljwc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -8, 484, 200]},
+    {"k": "own", "crop": [-12, -8, 484, 200], "marks": [["arrow", 4, 70, 456, 70], ["arrow", 10, 180, 74, 180]]},
+    {"k": "own", "crop": [-12, -8, 484, 200], "marks": [["path", "M10 0h440a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-440a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the long one.",
+  "steps": [
+   "Look at the clip and the stick.",
+   "Go from end to end. Which goes far?",
+   "So the stick is long. Circle it."
+  ],
+  "why": "A long thing goes far from end to end.",
+  "say": [
+   "The clip stops first.",
+   "The stick goes far.",
+   "The stick is long."
+  ],
+  "answer": "The stick is long.",
+  "pic": {
+   "fp": "riljwc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, 0, 466, 140]},
+    {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["arrow", 3, 42, 88, 42], ["arrow", 3, 126, 438, 126]]},
+    {"k": "own", "crop": [-12, 0, 466, 140], "marks": [["path", "M10 69h421a14 14 0 0 1 14 14v23a14 14 0 0 1 -14 14h-421a14 14 0 0 1 -14 -14v-23a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the short one.",
+  "steps": [
+   "Look at the stick and the ribbon.",
+   "Go from end to end. Which stops first?",
+   "So the ribbon is short. Circle it."
+  ],
+  "why": "A short thing does not go far from end to end.",
+  "say": [
+   "The stick goes far.",
+   "The ribbon stops first.",
+   "The ribbon is short."
+  ],
+  "answer": "The ribbon is short. The stick is long.",
+  "pic": {
+   "fp": "1xwtg89",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 0, 420, 140]},
+    {"k": "own", "crop": [-10, 0, 420, 140], "marks": [["arrow", 3, 58, 397, 58], ["arrow", 10, 126, 140, 126]]},
+    {"k": "own", "crop": [-10, 0, 420, 140], "marks": [["path", "M15 77h120a14 14 0 0 1 14 14v12a14 14 0 0 1 -14 14h-120a14 14 0 0 1 -14 -14v-12a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the short one.",
+  "steps": [
+   "Look at the clip and the pencil.",
+   "Go from end to end. Which stops first?",
+   "So the clip is short. Circle it."
+  ],
+  "why": "A short thing does not go far from end to end.",
+  "say": [
+   "The pencil goes far.",
+   "The clip stops first.",
+   "The clip is short."
+  ],
+  "answer": "The clip is short. The pencil is long.",
+  "pic": {
+   "fp": "1xwtg89",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -2, 380, 134]},
+    {"k": "own", "crop": [-10, -2, 380, 134], "marks": [["arrow", 4, 44, 87, 44], ["arrow", 4, 118, 358, 118]]},
+    {"k": "own", "crop": [-10, -2, 380, 134], "marks": [["path", "M10 4h71a14 14 0 0 1 14 14v3a14 14 0 0 1 -14 14h-71a14 14 0 0 1 -14 -14v-3a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the long one.",
+  "steps": [
+   "Look at the worm and the snake.",
+   "Go from end to end. Which goes far?",
+   "So the snake is long. Circle it."
+  ],
+  "why": "A long thing goes far from end to end.",
+  "say": [
+   "The worm stops first.",
+   "The snake goes far.",
+   "The snake is long."
+  ],
+  "answer": "The snake is long.",
+  "pic": {
+   "fp": "1vhony6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -2, 422, 178]},
+    {"k": "own", "crop": [-10, -2, 422, 178], "marks": [["arrow", 6, 46, 120, 46], ["arrow", 6, 162, 398, 162]]},
+    {"k": "own", "crop": [-10, -2, 422, 178], "marks": [["path", "M11 98h380a14 14 0 0 1 14 14v27a14 14 0 0 1 -14 14h-380a14 14 0 0 1 -14 -14v-27a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the short one.",
+  "steps": [
+   "Look at the pencil and the crayon.",
+   "Go from end to end. Which stops first?",
+   "So the crayon is short. Circle it."
+  ],
+  "why": "A short thing does not go far from end to end.",
+  "say": [
+   "The pencil goes far.",
+   "The crayon stops first.",
+   "The crayon is short."
+  ],
+  "answer": "The crayon is short.",
+  "pic": {
+   "fp": "1fcudns",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, 0, 400, 144]},
+    {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["arrow", 4, 50, 378, 50], ["arrow", 8, 130, 118, 130]]},
+    {"k": "own", "crop": [-10, 0, 400, 144], "marks": [["path", "M15 83h97a14 14 0 0 1 14 14v10a14 14 0 0 1 -14 14h-97a14 14 0 0 1 -14 -14v-10a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the box for the pink straw.",
+  "steps": [
+   "Look at the pink straw.",
+   "Go from end to end. Long or short?",
+   "So it is long. Put it in long."
+  ],
+  "why": "The straw goes far from end to end, like the spoon.",
+  "say": [
+   "The straw goes far.",
+   "It is long.",
+   "It goes in long."
+  ],
+  "answer": "The straw is long. It goes in the long box.",
+  "pic": {
+   "fp": "y61gaa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 606, 290], "marks": [["ring", 144, 0, 310, 32]]},
+    {"k": "own", "crop": [-4, -6, 606, 290], "marks": [["arrow", 153, 40, 445, 40]]},
+    {"k": "own", "crop": [-4, -6, 606, 290], "marks": [["fill", 146, -2, 306, 40, "w"], ["paint", "M22.0 196h244a8.0 8.0 0 0 1 0 16h-244a8.0 8.0 0 0 1 0 -16Z", "r"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the box for the key.",
+  "steps": [
+   "Look at the key.",
+   "Go from end to end. Long or short?",
+   "So it is short. Put it in short."
+  ],
+  "why": "The key does not go far from end to end.",
+  "say": [
+   "The key stops soon.",
+   "It is short.",
+   "It goes in short."
+  ],
+  "answer": "The key is short. It goes in the short box.",
+  "pic": {
+   "fp": "y61gaa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 606, 308], "marks": [["ring", 241, -2, 115, 54]]},
+    {"k": "own", "crop": [-4, -6, 606, 308], "marks": [["arrow", 249, 58, 349, 58]]},
+    {"k": "own", "crop": [-4, -6, 606, 308], "marks": [["fill", 240, -2, 116, 56, "w"], ["paint", "M488.6 205h5.4v11.9h-5.4Z", "y", 1], ["paint", "M476.7 205h5.4v9.5h-5.4Z", "y", 1], ["paint", "M436.4 200.9h66.6v8.2h-66.6Z", "y", 1], ["paint", "M404.7 205a18.7 18.7 0 1 0 37.4 0a18.7 18.7 0 1 0 -37.4 0Z", "y", 1], ["paint", "M416.59999999999997 205a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0Z", "w"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which one is long and which is short.",
+  "steps": [
+   "Look at the cube train and the key.",
+   "Go from end to end. Which goes far?",
+   "So the train is long. The key is short."
+  ],
+  "why": "Long goes far from end to end. Short does not.",
+  "say": [
+   "The train goes far.",
+   "The key stops first.",
+   "Match long and short."
+  ],
+  "answer": "The train goes with long. The key goes with short.",
+  "pic": {
+   "fp": "1afel52",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 0, 486, 248]},
+    {"k": "own", "crop": [-4, 0, 486, 248], "marks": [["arrow", 19, 62, 299, 62], ["arrow", 368, 62, 458, 62]]},
+    {"k": "own", "crop": [-4, 0, 486, 248], "marks": [["line", 159, 54, 122, 90, "b"], ["line", 410, 54, 374, 90, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the long one and the short one.",
+  "steps": [
+   "Look at the scarf and the clip.",
+   "Go from end to end. Which goes far?",
+   "So the scarf is long. The clip is short."
+  ],
+  "why": "Long goes far from end to end. Short does not.",
+  "say": [
+   "The scarf goes far.",
+   "The clip stops first.",
+   "Scarf long. Clip short."
+  ],
+  "answer": "The scarf is long. The clip is short.",
+  "pic": {
+   "fp": "jfzlm4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -4, 500, 144]},
+    {"k": "own", "crop": [-10, -4, 500, 144], "marks": [["arrow", 2, 60, 478, 60], ["arrow", 3, 130, 97, 130]]},
+    {"k": "own", "crop": [-10, -4, 500, 144], "marks": [["path", "M11 2h458a14 14 0 0 1 14 14v18a14 14 0 0 1 -14 14h-458a14 14 0 0 1 -14 -14v-18a14 14 0 0 1 14 -14Z", "b"], ["path", "M10 94h79a14 14 0 0 1 14 14v3a14 14 0 0 1 -14 14h-79a14 14 0 0 1 -14 -14v-3a14 14 0 0 1 14 -14Z", "b"], ["t", 240, 68, "long", "b", 28], ["t", 142, 110, "short", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw a long and a short worm.",
+  "steps": [
+   "Draw a worm that goes far.",
+   "Now draw a worm that stops soon.",
+   "So here is 1 way: long and short."
+  ],
+  "why": "A long worm goes far from end to end.",
+  "say": [
+   "This worm goes far.",
+   "This worm stops soon.",
+   "1 long. 1 short."
+  ],
+  "answer": "One worm is long and one worm is short.",
+  "pic": {
+   "fp": "upjlru",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["paint", "M40 50.0L46 52.9L52 55.3L58 56.7L64 56.9L70 55.9L76 53.8L82 51.0L88 48.0L94 45.4L100 43.6L106 43.0L112 43.6L118 45.4L124 48.0L130 51.0L136 53.8L142 55.9L148 56.9L154 56.7L160 55.3L166 52.9L172 50.0L178 47.1L184 44.7L190 43.3L196 43.1L202 44.1L208 46.2L214 49.0L220 52.0L226 54.6L232 56.4L238 57.0L244 56.4L250 54.6L256 51.9L262 49.0L268 46.2L274 44.1L280 43.1L286 43.3L292 44.7L298 47.1L304 50.1L310 53.0L316 55.3L322 56.7L328 56.9L334 55.9L340 53.7a12.0 12.0 0 0 1 0 24L340 77.7L334 79.9L328 80.9L322 80.7L316 79.3L310 77.0L304 74.1L298 71.1L292 68.7L286 67.3L280 67.1L274 68.1L268 70.2L262 73.0L256 75.9L250 78.6L244 80.4L238 81.0L232 80.4L226 78.6L220 76.0L214 73.0L208 70.2L202 68.1L196 67.1L190 67.3L184 68.7L178 71.1L172 74.0L166 76.9L160 79.3L154 80.7L148 80.9L142 79.9L136 77.8L130 75.0L124 72.0L118 69.4L112 67.6L106 67.0L100 67.6L94 69.4L88 72.0L82 75.0L76 77.8L70 79.9L64 80.9L58 80.7L52 79.3L46 76.9L40 74.0a12.0 12.0 0 0 1 0 -24Z", "g", 1], ["paint", "M341 62.733575524781614a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "n"]]},
+    {"k": "own", "marks": [["paint", "M40 50.0L46 52.9L52 55.3L58 56.7L64 56.9L70 55.9L76 53.8L82 51.0L88 48.0L94 45.4L100 43.6L106 43.0L112 43.6L118 45.4L124 48.0L130 51.0L136 53.8L142 55.9L148 56.9L154 56.7L160 55.3L166 52.9L172 50.0L178 47.1L184 44.7L190 43.3L196 43.1L202 44.1L208 46.2L214 49.0L220 52.0L226 54.6L232 56.4L238 57.0L244 56.4L250 54.6L256 51.9L262 49.0L268 46.2L274 44.1L280 43.1L286 43.3L292 44.7L298 47.1L304 50.1L310 53.0L316 55.3L322 56.7L328 56.9L334 55.9L340 53.7a12.0 12.0 0 0 1 0 24L340 77.7L334 79.9L328 80.9L322 80.7L316 79.3L310 77.0L304 74.1L298 71.1L292 68.7L286 67.3L280 67.1L274 68.1L268 70.2L262 73.0L256 75.9L250 78.6L244 80.4L238 81.0L232 80.4L226 78.6L220 76.0L214 73.0L208 70.2L202 68.1L196 67.1L190 67.3L184 68.7L178 71.1L172 74.0L166 76.9L160 79.3L154 80.7L148 80.9L142 79.9L136 77.8L130 75.0L124 72.0L118 69.4L112 67.6L106 67.0L100 67.6L94 69.4L88 72.0L82 75.0L76 77.8L70 79.9L64 80.9L58 80.7L52 79.3L46 76.9L40 74.0a12.0 12.0 0 0 1 0 -24Z", "g", 1], ["paint", "M341 62.733575524781614a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "n"], ["paint", "M40 134.0L46 136.9L52 139.3L58 140.7L64 140.9L70 139.9L76 137.8L82 135.0L88 132.0L94 129.4L100 127.6L106 127.0a12.0 12.0 0 0 1 0 24L106 151.0L100 151.6L94 153.4L88 156.0L82 159.0L76 161.8L70 163.9L64 164.9L58 164.7L52 163.3L46 160.9L40 158.0a12.0 12.0 0 0 1 0 -24Z", "r", 1], ["paint", "M107 136.00001259159444a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "n"]]},
+    {"k": "own", "marks": [["paint", "M40 50.0L46 52.9L52 55.3L58 56.7L64 56.9L70 55.9L76 53.8L82 51.0L88 48.0L94 45.4L100 43.6L106 43.0L112 43.6L118 45.4L124 48.0L130 51.0L136 53.8L142 55.9L148 56.9L154 56.7L160 55.3L166 52.9L172 50.0L178 47.1L184 44.7L190 43.3L196 43.1L202 44.1L208 46.2L214 49.0L220 52.0L226 54.6L232 56.4L238 57.0L244 56.4L250 54.6L256 51.9L262 49.0L268 46.2L274 44.1L280 43.1L286 43.3L292 44.7L298 47.1L304 50.1L310 53.0L316 55.3L322 56.7L328 56.9L334 55.9L340 53.7a12.0 12.0 0 0 1 0 24L340 77.7L334 79.9L328 80.9L322 80.7L316 79.3L310 77.0L304 74.1L298 71.1L292 68.7L286 67.3L280 67.1L274 68.1L268 70.2L262 73.0L256 75.9L250 78.6L244 80.4L238 81.0L232 80.4L226 78.6L220 76.0L214 73.0L208 70.2L202 68.1L196 67.1L190 67.3L184 68.7L178 71.1L172 74.0L166 76.9L160 79.3L154 80.7L148 80.9L142 79.9L136 77.8L130 75.0L124 72.0L118 69.4L112 67.6L106 67.0L100 67.6L94 69.4L88 72.0L82 75.0L76 77.8L70 79.9L64 80.9L58 80.7L52 79.3L46 76.9L40 74.0a12.0 12.0 0 0 1 0 -24Z", "g", 1], ["paint", "M341 62.733575524781614a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "n"], ["paint", "M40 134.0L46 136.9L52 139.3L58 140.7L64 140.9L70 139.9L76 137.8L82 135.0L88 132.0L94 129.4L100 127.6L106 127.0a12.0 12.0 0 0 1 0 24L106 151.0L100 151.6L94 153.4L88 156.0L82 159.0L76 161.8L70 163.9L64 164.9L58 164.7L52 163.3L46 160.9L40 158.0a12.0 12.0 0 0 1 0 -24Z", "r", 1], ["paint", "M107 136.00001259159444a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "n"], ["t", 190, 98, "long", "b", 28], ["t", 160, 146, "short", "b", 28]]}
+   ]
+  },
+  "note": "Any 2 worms are right when one goes clearly farther from end to end."
+ }
+}

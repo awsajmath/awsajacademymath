@@ -227,7 +227,8 @@
    "1 ten and 3 ones is 13.",
    "13 is less than 14."
   ],
-  "answer": "1 ten and 3 ones is less than 14."
+  "answer": "1 ten and 3 ones is less than 14.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 1, 3, {"a": [0, 0, 0], "lab": "1 ten and 3 ones: 13"}]]}, {"k": "gk", "p": [["b10", 0, 1, 4, {"a": [0, 0, 0], "lab": "14: 1 ten and 4 ones"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "1 ten"}], {"gap": 60}]]}, 2, {"k": "gk", "p": [["row", ["b10", 0, 1, 3, {"a": [0, 0, 0], "lab": "1 ten and 3 ones"}], ["b10", 0, 1, 4, {"a": [0, 0, 0], "lab": "14"}], {"gap": 60}], ["eq", "13 {b:<} 14", 38], ["opt", ["greater than", "less than"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: the greatest number. fifteen, 9, twenty, 10",
@@ -244,7 +245,8 @@
    "Twenty is 20.",
    "Twenty is the greatest."
   ],
-  "answer": "Twenty (20) is the greatest number."
+  "answer": "Twenty (20) is the greatest number.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 1, 5, {"a": [0, 0, 0], "lab": "fifteen: 15"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 9, {"a": [0, 0, 0], "lab": "9"}], ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "10"}], {"gap": 70}]]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 0, 0], "lab": "twenty: 20"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 5, {"a": [0, 0, 0], "lab": "fifteen"}], ["b10", 0, 0, 9, {"a": [0, 0, 0], "lab": "9"}], ["b10", 0, 2, 0, {"a": [0, 0, 0], "lab": "twenty"}], ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "10"}], {"gap": 26}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 5, {"a": [0, 0, 0], "lab": "fifteen"}], ["b10", 0, 0, 9, {"a": [0, 0, 0], "lab": "9"}], ["b10", 0, 2, 0, {"a": [0, 0, 0], "lab": "twenty"}], ["b10", 0, 1, 0, {"a": [0, 0, 0], "lab": "10"}], {"gap": 26}], ["opt", ["fifteen", "9", "twenty", "10"], {"per": 4}]]}]
  },
  "youdo-8": {
   "goal": "We find: a number less than 17 and a number less than 13.",

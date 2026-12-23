@@ -89,7 +89,8 @@
    "The ones stay the same.",
    "45 − 20 = 25."
   ],
-  "answer": "45 − 20 = 25."
+  "answer": "45 − 20 = 25.",
+  "keep": [{"k": "gk", "p": [["nl", 15, 55, 10, {"j": [[45, 35, "−10", 1], [35, 25, "−10", 1]], "m": {"45": "r", "25": "?"}, "l": []}], ["eq", "4 tens − 2 tens = 2 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"x": [0, 2, 0]}], ["eq", "{r:5} ones stay", 30]]}, {"k": "gk", "p": [["nl", 15, 55, 10, {"j": [[45, 35, "−10", 0], [35, 25, "−10", 0]], "m": {"45": "r", "25": "b"}, "l": []}], ["eq", "45 − 20 = {b:25}", 38]]}]
  },
  "warm-3": {
   "goal": "We decide: 67 < 76 or 67 > 76?",
@@ -97,7 +98,7 @@
    "Compare the tens first.",
    "67 has 6 tens. 76 has 7 tens.",
    "6 tens is less than 7 tens.",
-   "So 67 < 76."
+   "So circle <. 67 < 76."
   ],
   "why": "76 has more tens, and the open side looks at the bigger number.",
   "say": [
@@ -105,7 +106,8 @@
    "6 tens is less than 7 tens.",
    "67 is less than 76."
   ],
-  "answer": "67 is less than 76: 67 < 76."
+  "answer": "67 is less than 76: 67 < 76.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 6, 7, {"lab": "67"}], ["b10", 0, 7, 6, {"lab": "76"}], {"gap": 60}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "7"], ["7", "6"]], {"hl": 0, "names": ["67", "76"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "7"], ["7", "6"]], {"hl": 0, "names": ["67", "76"]}], ["eq", "6 tens is less than 7 tens", 30]]}, {"k": "gk", "p": [["row", ["b10", 0, 6, 7, {"lab": "67"}], ["b10", 0, 7, 6, {"lab": "76"}], {"gap": 60}], ["eq", "67 {b:<} 76", 46], ["opt", ["<", ">"], {}]]}]
  },
  "ido-0": {
   "goal": "We find: how much longer the red ribbon is.",

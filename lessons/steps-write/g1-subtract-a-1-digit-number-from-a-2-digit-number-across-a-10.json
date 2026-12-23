@@ -124,7 +124,7 @@
   "steps": [
    "7 is 4 and 3.",
    "Take 4 first to reach 30: 34 − 4 = 30.",
-   "Take 3 more: 30 − 3 = 27.",
+   "Take 3 more: 30 − 3.",
    "So circle No. 34 − 7 = 27. Amna took 4 from 7."
   ],
   "why": "We take 7 away from 34, not 4 from 7.",
@@ -133,7 +133,8 @@
    "Then take 3 more.",
    "34 − 7 = 27."
   ],
-  "answer": "No. 34 − 7 = 27."
+  "answer": "No. 34 − 7 = 27.",
+  "keep": [{"k": "gk", "p": [["eq", "34 − 7 = [?]", 38], ["pw", "7", ["4", "3"]]]}, 1, 2, {"k": "gk", "p": [["nl", 25, 35, 1, {"j": [[34, 30, "−4", 0], [30, 27, "−3", 0]], "m": {"34": "r", "33": "p", "27": "b"}, "l": 1}], ["eq", "34 − 7 = {b:27}, not 33", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "warm-2": {
   "goal": "We find: 25 dh + 5 dh = ?",

@@ -1,0 +1,519 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the 2 hands.",
+   "Touch each finger up. How many?",
+   "So there are 6 fingers."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "5 on one hand.",
+   "1 on the other.",
+   "6 fingers."
+  ],
+  "answer": "There are 6 fingers up.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 187, 122]},
+    {"k": "own", "crop": [-6, -6, 187, 122], "marks": [["t", 8, 33, "1", "k", 24], ["t", 25, 23, "2", "k", 24], ["t", 43, 18, "3", "k", 24], ["t", 61, 25, "4", "k", 24], ["t", 70, 53, "5", "k", 24], ["t", 145, 22, "?", "k", 22]]},
+    {"k": "own", "crop": [-6, -6, 187, 122], "marks": [["t", 8, 33, "1", "k", 24], ["t", 25, 23, "2", "k", 24], ["t", 43, 18, "3", "k", 24], ["t", 61, 25, "4", "k", 24], ["t", 70, 53, "5", "k", 24], ["t", 145, 22, "6", "b", 32]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many counters.",
+  "steps": [
+   "Look at the counters and the cards.",
+   "Touch each counter. How many?",
+   "So there are 7. Circle 7."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1 to 7.",
+   "7 counters."
+  ],
+  "answer": "There are 7 counters. Circle 7.",
+  "pic": {
+   "fp": "xy3h74",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 220, 180]},
+    {"k": "own", "crop": [-6, -6, 220, 180], "marks": [["t", 24, 24, "1", "k", 22], ["t", 64, 24, "2", "k", 22], ["t", 104, 24, "3", "k", 22], ["t", 144, 24, "4", "k", 22], ["t", 184, 24, "5", "k", 22], ["t", 24, 64, "6", "k", 22], ["t", 64, 64, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -6, 220, 180], "marks": [["t", 24, 24, "1", "k", 22], ["t", 64, 24, "2", "k", 22], ["t", 104, 24, "3", "k", 22], ["t", 144, 24, "4", "k", 22], ["t", 184, 24, "5", "k", 22], ["t", 24, 64, "6", "k", 22], ["t", 64, 64, "7", "b", 30], ["path", "M87 100h34a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the one that holds less.",
+  "steps": [
+   "Look at the mug and the bucket.",
+   "Fill both with water. Which has less?",
+   "So the mug holds less. Circle it."
+  ],
+  "why": "The mug is smaller inside, so less water fits.",
+  "say": [
+   "Fill both with water.",
+   "Less fits in the mug.",
+   "The mug holds less."
+  ],
+  "answer": "The mug holds less.",
+  "pic": {
+   "fp": "13i66cd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 356, 210]},
+    {"k": "own", "crop": [-8, -8, 356, 210], "marks": [["fill", 18, 98, 77, 77, "b"], ["paint", "M203 72L307 72L297 176L214 176Z", "b"]]},
+    {"k": "own", "crop": [-8, -8, 356, 210], "marks": [["fill", 18, 98, 77, 77, "b"], ["paint", "M203 72L307 72L297 176L214 176Z", "b"], ["path", "M11 69h128a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the big teddy.",
+  "steps": [
+   "Look at the 2 teddies.",
+   "The feet line up. Which goes higher?",
+   "So the teddy on the right is big. Circle it."
+  ],
+  "why": "The big teddy goes up higher from the same feet.",
+  "say": [
+   "The feet line up.",
+   "This one goes higher.",
+   "It is big."
+  ],
+  "answer": "The teddy on the right is big.",
+  "pic": {
+   "fp": "2jeeze",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 294, 170]},
+    {"k": "own", "crop": [-8, -8, 294, 170], "marks": [["line", -4, 70, 284, 70, "r"], ["ring", 150, 2, 104, 74]]},
+    {"k": "own", "crop": [-8, -8, 294, 170], "marks": [["line", -4, 70, 284, 70, "r"], ["path", "M135 -3h132a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-132a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many children.",
+  "steps": [
+   "Look at the children.",
+   "Touch each child. How many?",
+   "So there are 6 children."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch each child.",
+   "1 to 6.",
+   "6 children."
+  ],
+  "answer": "There are 6 children.",
+  "pic": {
+   "fp": "wnig1y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 436, 106]},
+    {"k": "own", "crop": [-4, -4, 436, 106], "marks": [["t", 34, 86, "1", "k", 30], ["t", 106, 86, "2", "k", 30], ["t", 178, 86, "3", "k", 30], ["t", 250, 86, "4", "k", 30], ["t", 322, 86, "5", "k", 30], ["t", 394, 86, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 436, 106], "marks": [["t", 34, 86, "1", "k", 30], ["t", 106, 86, "2", "k", 30], ["t", 178, 86, "3", "k", 30], ["t", 250, 86, "4", "k", 30], ["t", 322, 86, "5", "k", 30], ["t", 394, 86, "6", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the 2 socks that match.",
+  "steps": [
+   "Look at the 3 socks.",
+   "Point to each sock. Say its color.",
+   "So the 2 red socks match. Circle them."
+  ],
+  "why": "Socks that match are the same color.",
+  "say": [
+   "Red, blue, red.",
+   "The red socks match."
+  ],
+  "answer": "The 2 red socks (the first and the last) match.",
+  "pic": {
+   "fp": "1jfu8nx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 322, 120]},
+    {"k": "own", "crop": [-6, -6, 322, 120], "marks": [["t", 48, 100, "red", "r", 24], ["t", 162, 100, "blue", "b", 24], ["t", 276, 100, "red", "r", 24]]},
+    {"k": "own", "crop": [-6, -6, 322, 120], "marks": [["t", 48, 100, "red", "r", 24], ["t", 162, 100, "blue", "b", 24], ["t", 276, 100, "red", "r", 24], ["path", "M32 0h36a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"], ["path", "M260 0h36a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: if 6 children can all have a partner.",
+  "steps": [
+   "Look at the 6 children.",
+   "Make a pair: 1 on top, 1 under.",
+   "Loop each pair. Is one left over?",
+   "So 3 pairs, none left. 6 is even."
+  ],
+  "why": "Everyone has a partner, so 6 is even.",
+  "say": [
+   "3 pairs.",
+   "No one left over.",
+   "6 is even."
+  ],
+  "answer": "3 pairs. 6 is even. Everyone has a partner.",
+  "pic": {
+   "fp": "1s4bzao",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 520, 220]},
+    {"k": "own", "crop": [-6, -6, 520, 220], "marks": [["path", "M35 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 520, 220], "marks": [["path", "M35 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"], ["path", "M135 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"], ["path", "M235 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 520, 220], "marks": [["path", "M35 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "b"], ["path", "M135 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "b"], ["path", "M235 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "b"], ["t", 454, 54, "even", "b", 32]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: if 7 children can all have a partner.",
+  "steps": [
+   "Look at the 7 children.",
+   "Make a pair: 1 on top, 1 under.",
+   "Loop each pair. Is one left over?",
+   "So 1 is left over. 7 is odd."
+  ],
+  "why": "3 pairs and 1 left over. One has no partner, so 7 is odd.",
+  "say": [
+   "3 pairs.",
+   "1 left over.",
+   "7 is odd."
+  ],
+  "answer": "3 pairs and 1 left over. 7 is odd.",
+  "pic": {
+   "fp": "198yuh9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 520, 220]},
+    {"k": "own", "crop": [-6, -6, 520, 220], "marks": [["path", "M35 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 520, 220], "marks": [["path", "M35 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"], ["path", "M135 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"], ["path", "M235 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "y"], ["ring", 310, 10, 88, 88]]},
+    {"k": "own", "crop": [-6, -6, 520, 220], "marks": [["path", "M35 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "b"], ["path", "M135 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "b"], ["path", "M235 6h38a24 24 0 0 1 24 24v148a24 24 0 0 1 -24 24h-38a24 24 0 0 1 -24 -24v-148a24 24 0 0 1 24 -24Z", "b"], ["ring", 310, 10, 88, 88], ["t", 454, 54, "odd", "b", 32]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: if 8 children can all have a partner.",
+  "steps": [
+   "Look at the 8 children.",
+   "Make a pair: 1 on top, 1 under.",
+   "Loop each pair. Is one left over?",
+   "So 4 pairs, none left. 8 is even."
+  ],
+  "why": "Everyone has a partner, so 8 is even.",
+  "say": [
+   "4 pairs.",
+   "No one left over.",
+   "8 is even."
+  ],
+  "answer": "4 pairs. 8 is even. Everyone has a partner.",
+  "pic": {
+   "fp": "qdlpnu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 500, 212]},
+    {"k": "own", "crop": [-6, -6, 500, 212], "marks": [["path", "M35 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 500, 212], "marks": [["path", "M35 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "y"], ["path", "M131 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "y"], ["path", "M227 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "y"], ["path", "M323 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 500, 212], "marks": [["path", "M35 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "b"], ["path", "M131 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "b"], ["path", "M227 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "b"], ["path", "M323 6h34a24 24 0 0 1 24 24v140a24 24 0 0 1 -24 24h-34a24 24 0 0 1 -24 -24v-140a24 24 0 0 1 24 -24Z", "b"], ["t", 436, 54, "even", "b", 32]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: if 7 socks make pairs, odd or even.",
+  "steps": [
+   "Look at the 7 socks.",
+   "Loop the green pair. Is one left?",
+   "The orange sock is alone. Odd or even?",
+   "So 7 is odd. Circle odd."
+  ],
+  "why": "3 pairs and 1 left over. One has no partner, so 7 is odd.",
+  "say": [
+   "3 pairs.",
+   "1 sock left over.",
+   "7 is odd."
+  ],
+  "answer": "3 pairs and 1 left over. 7 is odd.",
+  "pic": {
+   "fp": "10xg380",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 726, 258]},
+    {"k": "own", "crop": [-6, -6, 726, 258], "marks": [["path", "M467 6h86a30 30 0 0 1 30 30v32a30 30 0 0 1 -30 30h-86a30 30 0 0 1 -30 -30v-32a30 30 0 0 1 30 -30Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 726, 258], "marks": [["path", "M467 6h86a30 30 0 0 1 30 30v32a30 30 0 0 1 -30 30h-86a30 30 0 0 1 -30 -30v-32a30 30 0 0 1 30 -30Z", "y"], ["ring", 643, 8, 64, 90]]},
+    {"k": "own", "crop": [-6, -6, 726, 258], "marks": [["path", "M467 6h86a30 30 0 0 1 30 30v32a30 30 0 0 1 -30 30h-86a30 30 0 0 1 -30 -30v-32a30 30 0 0 1 30 -30Z", "b"], ["ring", 643, 8, 64, 90], ["path", "M384 126h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: if 5 socks is odd or even.",
+  "steps": [
+   "Look at the 5 socks.",
+   "Count the loops. How many pairs?",
+   "There are 2 pairs. Is one left over?",
+   "So 1 is left over. 5 is odd."
+  ],
+  "why": "2 pairs and 1 left over, so 5 is odd.",
+  "say": [
+   "2 pairs.",
+   "1 sock left over.",
+   "5 is odd."
+  ],
+  "answer": "2 pairs and 1 left over. 5 is odd.",
+  "pic": {
+   "fp": "1wgqb00",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -6, 552, 148]},
+    {"k": "own", "crop": [-12, -6, 552, 148], "marks": [["t", 84, 124, "1", "k", 30], ["t", 304, 124, "?", "k", 30]]},
+    {"k": "own", "crop": [-12, -6, 552, 148], "marks": [["t", 84, 124, "1", "k", 30], ["t", 304, 124, "2", "k", 30], ["ring", 460, 8, 66, 98]]},
+    {"k": "own", "crop": [-12, -6, 552, 148], "marks": [["t", 84, 124, "1", "k", 30], ["t", 304, 124, "2", "k", 30], ["ring", 460, 8, 66, 98], ["t", 493, 126, "odd", "b", 34]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: if 6 shoes is odd or even.",
+  "steps": [
+   "Look at the 6 shoes.",
+   "Count the pairs. How many?",
+   "There are 3. Is one left over?",
+   "So no shoe is alone. 6 is even."
+  ],
+  "why": "Every shoe has a partner, so 6 is even.",
+  "say": [
+   "3 pairs.",
+   "None left over.",
+   "6 is even."
+  ],
+  "answer": "3 pairs. 6 is even.",
+  "pic": {
+   "fp": "1t0gok2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -6, 632, 186]},
+    {"k": "own", "crop": [-12, -6, 632, 186], "marks": [["t", 84, 128, "1", "k", 30], ["t", 304, 128, "2", "k", 30], ["t", 524, 128, "?", "k", 30]]},
+    {"k": "own", "crop": [-12, -6, 632, 186], "marks": [["t", 84, 128, "1", "k", 30], ["t", 304, 128, "2", "k", 30], ["t", 524, 128, "3", "k", 30]]},
+    {"k": "own", "crop": [-12, -6, 632, 186], "marks": [["t", 84, 128, "1", "k", 30], ["t", 304, 128, "2", "k", 30], ["t", 524, 128, "3", "k", 30], ["t", 304, 166, "even", "b", 34]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the pairs of socks.",
+  "steps": [
+   "Look at the 4 socks.",
+   "Find 2 socks that match. Loop them.",
+   "So there are 2 pairs. Loop each pair."
+  ],
+  "why": "A pair is 2 socks that match.",
+  "say": [
+   "Find 2 the same.",
+   "Loop them.",
+   "2 pairs."
+  ],
+  "answer": "2 loops, each round 2 socks of one color.",
+  "pic": {
+   "fp": "127c3zc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -12, 396, 124]},
+    {"k": "own", "crop": [-12, -12, 396, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "y"]]},
+    {"k": "own", "crop": [-12, -12, 396, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M235.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the pairs of socks.",
+  "steps": [
+   "Look at the 6 socks.",
+   "Find 2 socks that match. Loop them.",
+   "So there are 3 pairs. Loop each pair."
+  ],
+  "why": "A pair is 2 socks that match.",
+  "say": [
+   "Find 2 the same.",
+   "Loop them.",
+   "3 pairs."
+  ],
+  "answer": "3 loops, each round 2 socks of one color.",
+  "pic": {
+   "fp": "127c3zc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -12, 594, 124]},
+    {"k": "own", "crop": [-12, -12, 594, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "y"]]},
+    {"k": "own", "crop": [-12, -12, 594, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M235.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M433.8 9.5h106.23999999999995a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999995a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the pairs of socks.",
+  "steps": [
+   "Look at the 8 socks.",
+   "Find 2 socks that match. Loop them.",
+   "So there are 4 pairs. Loop each pair."
+  ],
+  "why": "A pair is 2 socks that match.",
+  "say": [
+   "Find 2 the same.",
+   "Loop them.",
+   "4 pairs."
+  ],
+  "answer": "4 loops, each round 2 socks of one color.",
+  "pic": {
+   "fp": "127c3zc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -12, 792, 124]},
+    {"k": "own", "crop": [-12, -12, 792, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "y"]]},
+    {"k": "own", "crop": [-12, -12, 792, 124], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M235.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M433.8 9.5h106.23999999999995a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999995a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M631.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the pairs of socks.",
+  "steps": [
+   "Look at the 6 socks.",
+   "Find 2 socks that match. Loop them.",
+   "So there are 3 pairs. Loop each pair."
+  ],
+  "why": "A pair is 2 socks that match.",
+  "say": [
+   "Find 2 the same.",
+   "Loop them.",
+   "3 pairs."
+  ],
+  "answer": "3 loops, each round 2 socks of one color.",
+  "pic": {
+   "fp": "127c3zc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -12, 396, 244]},
+    {"k": "own", "crop": [-12, -12, 396, 244], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "y"]]},
+    {"k": "own", "crop": [-12, -12, 396, 244], "marks": [["path", "M37.8 9.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M235.8 9.5h106.24000000000001a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.24000000000001a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"], ["path", "M37.8 129.5h106.23999999999998a22 22 0 0 1 22 22v45.120000000000005a22 22 0 0 1 -22 22h-106.23999999999998a22 22 0 0 1 -22 -22v-45.120000000000005a22 22 0 0 1 22 -22Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: if 6 is odd or even, then 7.",
+  "steps": [
+   "Look at the 6 cubes.",
+   "Loop each pair. Is one alone?",
+   "Put in 1 more cube. Pair again.",
+   "So 6 is even. 7 is odd."
+  ],
+  "why": "6 makes 3 pairs, none left. 7 makes 3 pairs and 1 left over.",
+  "say": [
+   "6: 3 pairs.",
+   "6 is even.",
+   "7: 1 left over.",
+   "7 is odd."
+  ],
+  "answer": "6 is even: 3 pairs, none left over. 7 is odd: 3 pairs and 1 left over.",
+  "pic": {
+   "fp": "19x8z7o",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -14, 780, 166]},
+    {"k": "own", "crop": [-8, -14, 780, 166], "marks": [["path", "M30 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M100 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M170 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -14, 780, 166], "marks": [["path", "M30 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M100 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M170 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["paint", "M227.2 17.2h43.7v43.7h-43.7Z", "b", 1], ["ring", 219, 9, 60, 60]]},
+    {"k": "own", "crop": [-8, -14, 780, 166], "marks": [["path", "M30 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M100 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["path", "M170 8h18a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-18a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"], ["paint", "M227.2 17.2h43.7v43.7h-43.7Z", "b", 1], ["ring", 219, 9, 60, 60], ["t", 497, 2, "6", "b", 30], ["t", 685, 2, "7", "b", 30], ["path", "M430 13h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"], ["path", "M618 13h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the sock with no partner.",
+  "steps": [
+   "Look at the 5 socks.",
+   "Each loop has a pair. Find the rest.",
+   "So the green sock is alone. Circle it."
+  ],
+  "why": "A sock with no match has no partner.",
+  "say": [
+   "Red pair. Blue pair.",
+   "Green has no partner."
+  ],
+  "answer": "The green sock has no partner.",
+  "pic": {
+   "fp": "1ljkupq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -6, 384, 228]},
+    {"k": "own", "crop": [-12, -6, 384, 228], "marks": [["t", 83, 112, "1", "k", 28], ["t", 281, 112, "2", "k", 28]]},
+    {"k": "own", "crop": [-12, -6, 384, 228], "marks": [["t", 83, 112, "1", "k", 28], ["t", 281, 112, "2", "k", 28], ["path", "M29 128h36a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: if 7 cubes is odd or even.",
+  "steps": [
+   "Look at the 7 cubes.",
+   "Loop each pair. Is one left over?",
+   "1 cube has no partner. Odd or even?",
+   "So 7 is odd. Circle odd."
+  ],
+  "why": "3 pairs and 1 left over, so 7 is odd.",
+  "say": [
+   "3 pairs.",
+   "1 cube left over.",
+   "7 is odd."
+  ],
+  "answer": "3 pairs and 1 left over. 7 is odd.",
+  "pic": {
+   "fp": "t0a99r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 358, 262]},
+    {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["ring", 200, 6, 46, 46]]},
+    {"k": "own", "crop": [-6, -6, 358, 262], "marks": [["path", "M68 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M118 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["path", "M168 8h10a16 16 0 0 1 16 16v60a16 16 0 0 1 -16 16h-10a16 16 0 0 1 -16 -16v-60a16 16 0 0 1 16 -16Z", "y"], ["ring", 200, 6, 46, 46], ["path", "M200 130h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: if 8 apples is odd or even.",
+  "steps": [
+   "Look at the 8 apples.",
+   "Join 1 apple on top to 1 under.",
+   "Join them all. Is one left over?",
+   "So 8 is even. Circle even."
+  ],
+  "why": "Every apple has a partner, so 8 is even.",
+  "say": [
+   "4 pairs.",
+   "None left over.",
+   "8 is even."
+  ],
+  "answer": "4 pairs. 8 is even.",
+  "pic": {
+   "fp": "i9ppcs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 364, 296]},
+    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "o"]]},
+    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "o"], ["line", 115, 53.6, 124.6, 93.6, "o"], ["line", 197, 53.6, 206.6, 93.6, "o"], ["line", 279, 53.6, 288.6, 93.6, "o"]]},
+    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "b"], ["line", 115, 53.6, 124.6, 93.6, "b"], ["line", 197, 53.6, 206.6, 93.6, "b"], ["line", 279, 53.6, 288.6, 93.6, "b"], ["path", "M15 164h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

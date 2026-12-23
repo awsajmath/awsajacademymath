@@ -278,8 +278,8 @@
   "steps": [
    "Step 1: turn 2 is 277 + 114 = 391.",
    "Step 2: add both turns: 277 + 391.",
-   "Ones: 7 + 1 = 8. Tens: 7 + 9 = 16. Write 6 and exchange.",
-   "Hundreds: 2 + 3 + 1 = 6.",
+   "Add the ones: 7 + 1 = 8. Add the tens: 7 + 9 = 16. Write 6. 10 tens make 1 new hundred.",
+   "Add the hundreds: 2 + 3 + 1 = 6.",
    "So Noora scores 668 points in total."
   ],
   "why": "The total is turn 1 and turn 2 together.",
@@ -288,7 +288,8 @@
    "277 + 391 = 668.",
    "668 points in total."
   ],
-  "answer": "Turn 2 is 391. Noora scores 668 points in total."
+  "answer": "Turn 2 is 391. Noora scores 668 points in total.",
+  "keep": [{"k": "gk", "p": [["bar", [["turn 1", [[277, "277", "r"]]], ["turn 2", [[277, "277", "r"], [114, "114", "b"]]]], {}], ["eq", "277 + 114 = {b:391}", 32]]}, {"k": "gk", "p": [["bar", [["", [[277, "turn 1: 277", "r"], [391, "turn 2: 391", "g"]]]], {"top": "?"}], ["eq", "277 + 391 = [?]", 32]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "", ""], ["2", "7", "7"], ["3", "9", "1"], ["", "6", "8"]], {"names": ["new", "277", "+ 391", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "", ""], ["2", "7", "7"], ["3", "9", "1"], ["6", "6", "8"]], {"names": ["new", "277", "+ 391", "="], "hl": 0}]]}, {"k": "gk", "p": [["bar", [["", [[277, "turn 1: 277", "r"], [391, "turn 2: 391", "g"]]]], {"top": "668 points"}], ["eq", "277 + 391 = {b:668}", 38]]}]
  },
  "wedo-1": {
   "goal": "We decide: where is the exchange?",

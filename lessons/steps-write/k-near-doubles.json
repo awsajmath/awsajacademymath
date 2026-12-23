@@ -286,7 +286,7 @@
    "3 and 3 are the same. It is a double.",
    "3 and 4 are 1 apart. Yes.",
    "3 and 8 are 5 apart. No.",
-   "So 3 + 4 is the near double. Circle it."
+   "So circle 3 + 4. It is the near double."
   ],
   "why": "4 is just 1 more than 3.",
   "say": [
@@ -294,7 +294,8 @@
    "A near double is 1 apart.",
    "3 and 4 are 1 apart."
   ],
-  "answer": "The near double is 3 + 4."
+  "answer": "The near double is 3 + 4.",
+  "keep": [{"k": "gk", "p": [["opt", ["3 + 3", "3 + 4", "3 + 8"], {}]]}, 0, 1, 2, {"k": "gk", "p": [["col", ["cu", [[3, "r"]]], ["cu", [[4, "b"]]]], ["t", "1 extra dot", "n", 24], ["opt", ["3 + 3", "3 + 4", "3 + 8"], {}]]}]
  },
  "youdo-4": {
   "goal": "We find: all the near doubles. 2 + 3, 5 + 5, 6 + 7, 1 + 4",
@@ -311,7 +312,8 @@
    "2 and 3 are 1 apart.",
    "6 and 7 are 1 apart."
   ],
-  "answer": "The near doubles are 2 + 3 and 6 + 7."
+  "answer": "The near doubles are 2 + 3 and 6 + 7.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["col", ["cu", [[2, "r"]]], ["cu", [[3, "b"]]]], ["col", ["cu", [[6, "r"]]], ["cu", [[7, "b"]]]], {"gap": 60}], ["t", "each has 1 extra dot", "n", 24], ["opt", ["2 + 3", "5 + 5", "6 + 7", "1 + 4"], {"per": 4}]]}]
  },
  "warm-2": {
   "goal": "We find: the number after 89.",

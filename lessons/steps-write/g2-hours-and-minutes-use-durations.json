@@ -392,7 +392,7 @@
   "steps": [
    "The minute hand goes around once in 1 hour.",
    "Each number on the clock is 5 more minutes.",
-   "Count in 5s, 12 times: 5, 10, 15, 20 ... 55, 60.",
+   "Count in 5s all the way around, 12 times: 5, 10, 15 ...",
    "So 1 hour is 60 minutes: circle 60."
   ],
   "why": "12 jumps of 5 minutes make 60 minutes.",
@@ -400,6 +400,7 @@
    "Once around is 1 hour.",
    "1 hour is 60 minutes."
   ],
-  "answer": "1 hour is 60 minutes."
+  "answer": "1 hour is 60 minutes.",
+  "keep": [0, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 15]}], ["trk", ["5", "10", "15"], {"j": "+5"}]]}, 1, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 60]}], ["eq", "1 hour = {b:60} minutes", 32], ["opt", ["12", "60", "100"], {}]]}]
  }
 }

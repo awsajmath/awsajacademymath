@@ -80,7 +80,8 @@
    "I find 30 on the scale.",
    "The bar stops at 30."
   ],
-  "answer": "The Red bar stops at 30."
+  "answer": "The Red bar stops at 30.",
+  "keep": [{"k": "own", "marks": [["ring", 234, 226, 62, 38]]}, {"k": "own", "marks": [["ring", 20, 4, 46, 226]]}, {"k": "own", "marks": [["ring", 24, 50, 42, 36]]}, {"k": "own", "marks": [["ring", 24, 50, 42, 36], ["line", 70, 68, 310, 68, "r"]]}, {"k": "own", "marks": [["paint", "M220 218V68H310V218Z", "r", 1], ["path", "M220 218V68H310V218Z", "b"]]}]
  },
  "ido-1": {
   "goal": "We find: where the dates bar stops.",

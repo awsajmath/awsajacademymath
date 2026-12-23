@@ -1,18 +1,428 @@
 {
  "warm-1": {
-  "goal": "We find: the triangle. We circle it.",
+  "goal": "We find: the triangle.",
   "steps": [
    "Look at the 3 shapes.",
-   "Touch each corner once. Count the corners.",
-   "Find the shape with 3 corners.",
-   "So the triangle is in the middle. Circle it."
+   "Touch each corner. Which shape has 3?",
+   "So the triangle has 3 corners. Circle it."
   ],
-  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 straight sides and 3 corners.",
   "say": [
-   "A triangle has",
-   "3 sides, 3 corners.",
-   "I circle the triangle."
+   "1, 2, 3 corners.",
+   "It is a triangle."
   ],
-  "answer": "I circle the triangle in the middle."
+  "answer": "The triangle is in the middle. It has 3 corners.",
+  "pic": {
+   "fp": "s4kp8g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 8, 304, 102]},
+    {"k": "own", "crop": [-6, 8, 304, 102], "marks": [["paint", "M142 37.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M117 79.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M167 79.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M21 39.4a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M59 39.4a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M21 77.4a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M59 77.4a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1]]},
+    {"k": "own", "crop": [-6, 8, 304, 102], "marks": [["paint", "M142 37.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M117 79.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["paint", "M167 79.5a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z", "g", 1], ["t", 146, 27, "1", "k", 22], ["t", 113, 86, "2", "k", 22], ["t", 179, 86, "3", "k", 22], ["path", "M112 11h68a14 14 0 0 1 14 14v67a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-67a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each one. Count. How many?",
+   "So there are 4 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M21.6 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 32], ["t", 105.4, 32.6, "2", "k", 32], ["t", 32.6, 105.4, "3", "k", 32], ["t", 105.4, 105.4, "?", "k", 32]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M21.6 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 32], ["t", 105.4, 32.6, "2", "k", 32], ["t", 32.6, 105.4, "3", "k", 32], ["t", 105.4, 105.4, "4", "b", 40]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the taller tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "They start together. Which goes higher?",
+   "So the orange tower is taller. Circle it."
+  ],
+  "why": "Taller means it goes higher from the same line.",
+  "say": [
+   "They start on the same line.",
+   "The orange one goes higher."
+  ],
+  "answer": "The orange tower is taller.",
+  "pic": {
+   "fp": "1hmmj3u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-60, 20, 298, 192]},
+    {"k": "own", "crop": [-60, 20, 298, 192], "marks": [["line", 4, 200, 174, 200, "g"], ["oval", 0, 105, 64, 26], ["oval", 112, 25, 64, 26]]},
+    {"k": "own", "crop": [-60, 20, 298, 192], "marks": [["path", "M128 27h32a14 14 0 0 1 14 14v152a14 14 0 0 1 -14 14h-32a14 14 0 0 1 -14 -14v-152a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many ducks.",
+  "steps": [
+   "Look at the ducks.",
+   "Touch each duck. Count. How many?",
+   "So there are 6 ducks. Circle 6."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5, 6.",
+   "6 ducks."
+  ],
+  "answer": "There are 6 ducks.",
+  "pic": {
+   "fp": "1lzwxjd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 514, 200]},
+    {"k": "own", "crop": [-8, -8, 514, 200], "marks": [["t", 32, 82, "1", "k", 26], ["t", 116, 82, "2", "k", 26], ["t", 200, 82, "3", "k", 26], ["t", 284, 82, "4", "k", 26], ["t", 368, 82, "5", "k", 26], ["t", 452, 82, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 514, 200], "marks": [["t", 32, 82, "1", "k", 26], ["t", 116, 82, "2", "k", 26], ["t", 200, 82, "3", "k", 26], ["t", 284, 82, "4", "k", 26], ["t", 368, 82, "5", "k", 26], ["t", 452, 82, "6", "b", 34], ["path", "M224 97h50a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: what happens first.",
+  "steps": [
+   "Look: a flower and a seed.",
+   "Point to each one. Which comes first?",
+   "So the seed comes first. Circle it."
+  ],
+  "why": "The flower grows from the seed.",
+  "say": [
+   "First the seed.",
+   "Then the flower."
+  ],
+  "answer": "The seed comes first.",
+  "pic": {
+   "fp": "1ofc9fm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 302, 144]},
+    {"k": "own", "crop": [-8, -8, 302, 144], "marks": [["oval", 34, 4, 60, 62], ["oval", 205, 51, 34, 26]]},
+    {"k": "own", "crop": [-8, -8, 302, 144], "marks": [["path", "M169 -3h106a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the timer that has finished.",
+  "steps": [
+   "Look at the 2 timers.",
+   "Find the sand. Which is all down?",
+   "So this timer has finished. Circle it."
+  ],
+  "why": "When all the sand is at the bottom, the time is up.",
+  "say": [
+   "All the sand is down.",
+   "The time has finished."
+  ],
+  "answer": "The timer on the left has finished.",
+  "pic": {
+   "fp": "1ediob9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 232, 140]},
+    {"k": "own", "crop": [-8, -8, 232, 140], "marks": [["oval", 5, 66, 72, 50], ["oval", 139, 15, 72, 50]]},
+    {"k": "own", "crop": [-8, -8, 232, 140], "marks": [["path", "M9 -5h65a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-65a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the steps for a cheese sandwich.",
+  "steps": [
+   "Look at the 3 pictures.",
+   "First, the bread. What comes next?",
+   "Then, the cheese. What comes last?",
+   "So finally, the sandwich is ready."
+  ],
+  "why": "We need the bread first to make a sandwich.",
+  "say": [
+   "First the bread.",
+   "Then the cheese.",
+   "Finally the sandwich."
+  ],
+  "answer": "First the bread, then the cheese, finally the sandwich is ready.",
+  "pic": {
+   "fp": "3qk9o0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 640, 247]},
+    {"k": "own", "crop": [-8, -8, 640, 247], "marks": [["path", "M11 -3h166a14 14 0 0 1 14 14v166a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-166a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 640, 247], "marks": [["path", "M11 -3h166a14 14 0 0 1 14 14v166a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-166a14 14 0 0 1 14 -14Z", "y"], ["path", "M229 -3h166a14 14 0 0 1 14 14v166a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-166a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 640, 247], "marks": [["path", "M11 -3h166a14 14 0 0 1 14 14v166a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-166a14 14 0 0 1 14 -14Z", "y"], ["path", "M229 -3h166a14 14 0 0 1 14 14v166a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-166a14 14 0 0 1 14 -14Z", "y"], ["path", "M447 -3h166a14 14 0 0 1 14 14v166a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-166a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what Joud does on Thursday.",
+  "steps": [
+   "Point and say the days.",
+   "Stop at Thursday. What do you see?",
+   "So on Thursday Joud bakes cookies."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "Wednesday, Thursday.",
+   "On Thursday Joud bakes cookies."
+  ],
+  "answer": "On Thursday Joud bakes cookies.",
+  "pic": {
+   "fp": "1gy12de",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -52, 692, 204]},
+    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M52 -2Q96.0 -52 140 -2M138.0 -13.8L140 -2L128.5 -5.5", "o"], ["path", "M156 -2Q196.0 -52 236 -2M234.5 -13.9L236 -2L224.7 -6.1", "o"], ["path", "M252 -2Q292.0 -52 332 -2M330.5 -13.9L332 -2L320.7 -6.1", "o"], ["path", "M348 -2Q392.0 -52 436 -2M434.0 -13.8L436 -2L424.5 -5.5", "o"], ["path", "M399 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M399 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the day after Friday.",
+  "steps": [
+   "Find Friday. Point to it.",
+   "Step 1 day on. What day is it?",
+   "So Saturday comes after Friday."
+  ],
+  "why": "After means the next day.",
+  "say": [
+   "Friday, Saturday.",
+   "Saturday comes after Friday."
+  ],
+  "answer": "Saturday comes after Friday.",
+  "pic": {
+   "fp": "1ut3eo3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M495 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M495 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "y"], ["path", "M532 -2Q580.0 -52 628 -2M625.4 -13.7L628 -2L616.4 -5.0", "o"]]},
+    {"k": "own", "crop": [-6, -52, 692, 204], "marks": [["path", "M532 -2Q580.0 -52 628 -2M625.4 -13.7L628 -2L616.4 -5.0", "o"], ["fill", 586, 52, 84, 84, "w"], ["t", 628, 94, "Sat", "b", 38], ["path", "M591 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the day for P.E.",
+  "steps": [
+   "Look. The ball is for P.E.",
+   "Say the days. Stop at Tuesday.",
+   "So the ball goes on Tuesday."
+  ],
+  "why": "Each day has its own place in the week.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "P.E. is on Tuesday."
+  ],
+  "answer": "P.E. is on Tuesday. The ball goes there.",
+  "pic": {
+   "fp": "1fn1scp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -52, 692, 300], "marks": [["paint", "M304 202a36 36 0 1 0 72 0a36 36 0 1 0 -72 0Z", "y", 1], ["path", "M306 196Q340 212 374 196", "k"], ["path", "M334 167Q352 202 334 237", "k"]]},
+    {"k": "own", "crop": [-6, -52, 692, 300], "marks": [["path", "M52 -2Q96.0 -52 140 -2M138.0 -13.8L140 -2L128.5 -5.5", "o"], ["path", "M156 -2Q200.0 -52 244 -2M242.0 -13.8L244 -2L232.5 -5.5", "o"], ["path", "M207 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "y"], ["paint", "M304 202a36 36 0 1 0 72 0a36 36 0 1 0 -72 0Z", "y", 1], ["path", "M306 196Q340 212 374 196", "k"], ["path", "M334 167Q352 202 334 237", "k"]]},
+    {"k": "own", "crop": [-6, -52, 692, 300], "marks": [["fill", 202, 52, 84, 84, "w"], ["paint", "M212 94a32 32 0 1 0 64 0a32 32 0 1 0 -64 0Z", "y", 1], ["path", "M214 88Q244 104 274 88", "k"], ["path", "M238 63Q256 94 238 125", "k"], ["path", "M207 -1h74a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the order of the plant pictures.",
+  "steps": [
+   "Look at the 3 plant pictures.",
+   "What happens first?",
+   "First, the seed. What comes next?",
+   "So first seed, then sprout, finally flower."
+  ],
+  "why": "A plant grows: seed, sprout, flower.",
+  "say": [
+   "First the seed.",
+   "Then the sprout.",
+   "Finally the flower."
+  ],
+  "answer": "First the seed, then the sprout, finally the flower.",
+  "pic": {
+   "fp": "11bfpvc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 610, 366]},
+    {"k": "own", "crop": [-8, -6, 610, 366], "marks": [["paint", "M3 188h172v132h-172Z", "w", 1], ["paint", "M211 188h172v132h-172Z", "w", 1], ["paint", "M419 188h172v132h-172Z", "w", 1], ["t", 89.0, 254.0, "?", "k", 30], ["t", 89.0, 339.55128205128204, "1", "k", 32], ["t", 297.0, 339.55128205128204, "2", "k", 32], ["t", 505.0, 339.55128205128204, "3", "k", 32]]},
+    {"k": "own", "crop": [-8, -6, 610, 366], "marks": [["paint", "M3 188h172v132h-172Z", "w", 1], ["paint", "M211 188h172v132h-172Z", "w", 1], ["paint", "M419 188h172v132h-172Z", "w", 1], ["paint", "M50.6 269.4L127.4 269.4L127.4 307.8L50.6 307.8Z", "o"], ["paint", "M45.5 261.7L132.5 261.7L132.5 274.5L45.5 274.5Z", "o"], ["paint", "M80.0 254.0a9.0 5.8 0 1 0 17.9 0a9.0 5.8 0 1 0 -17.9 0Z", "o"], ["path", "M117.2 213.0l0.0 23.0M108.2 228.4l9.0 9.0l9.0 -9.0", "b"], ["t", 297.0, 254.0, "?", "k", 30], ["t", 89.0, 339.55128205128204, "1", "k", 32], ["t", 297.0, 339.55128205128204, "2", "k", 32], ["t", 505.0, 339.55128205128204, "3", "k", 32]]},
+    {"k": "own", "crop": [-8, -6, 610, 366], "marks": [["paint", "M3 188h172v132h-172Z", "w", 1], ["paint", "M211 188h172v132h-172Z", "w", 1], ["paint", "M419 188h172v132h-172Z", "w", 1], ["paint", "M50.6 269.4L127.4 269.4L127.4 307.8L50.6 307.8Z", "o"], ["paint", "M45.5 261.7L132.5 261.7L132.5 274.5L45.5 274.5Z", "o"], ["paint", "M80.0 254.0a9.0 5.8 0 1 0 17.9 0a9.0 5.8 0 1 0 -17.9 0Z", "o"], ["path", "M117.2 213.0l0.0 23.0M108.2 228.4l9.0 9.0l9.0 -9.0", "b"], ["paint", "M258.6 269.4L335.4 269.4L335.4 307.8L258.6 307.8Z", "o"], ["paint", "M253.5 261.7L340.5 261.7L340.5 274.5L253.5 274.5Z", "o"], ["path", "M297.0 261.7L297.0 236.1", "g"], ["paint", "M276.5 236.1a10.2 5.1 0 1 0 20.5 0a10.2 5.1 0 1 0 -20.5 0Z", "g", 1], ["paint", "M297.0 236.1a10.2 5.1 0 1 0 20.5 0a10.2 5.1 0 1 0 -20.5 0Z", "g", 1], ["paint", "M466.6 269.4L543.4 269.4L543.4 307.8L466.6 307.8Z", "o"], ["paint", "M461.5 261.7L548.5 261.7L548.5 274.5L461.5 274.5Z", "o"], ["path", "M505.0 261.7L505.0 220.7", "g"], ["paint", "M479.4 243.8a12.8 5.8 0 1 0 25.6 0a12.8 5.8 0 1 0 -25.6 0Z", "g", 1], ["paint", "M505.0 238.6a12.8 5.8 0 1 0 25.6 0a12.8 5.8 0 1 0 -25.6 0Z", "g", 1], ["paint", "M498.1 206.0a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z", "r"], ["paint", "M507.2 212.6a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z", "r"], ["paint", "M503.8 223.4a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z", "r"], ["paint", "M492.4 223.4a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z", "r"], ["paint", "M489.0 212.6a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0Z", "r"], ["paint", "M499.2 215.6a5.8 5.8 0 1 0 11.5 0a5.8 5.8 0 1 0 -11.5 0Z", "y", 1], ["t", 89.0, 339.55128205128204, "1", "b", 32], ["t", 297.0, 339.55128205128204, "2", "b", 32], ["t", 505.0, 339.55128205128204, "3", "b", 32]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the order of the chick pictures.",
+  "steps": [
+   "Look at the 3 chick pictures.",
+   "What happens first?",
+   "First, the egg. What comes next?",
+   "So first egg, then crack, finally chick."
+  ],
+  "why": "The chick grows inside the egg. Then it comes out.",
+  "say": [
+   "First the egg.",
+   "Then the egg cracks.",
+   "Finally the chick comes out."
+  ],
+  "answer": "First the egg, then the crack, finally the chick.",
+  "pic": {
+   "fp": "1dpvsh2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 610, 366]},
+    {"k": "own", "crop": [-8, -6, 610, 366], "marks": [["paint", "M3 188h172v132h-172Z", "w", 1], ["paint", "M211 188h172v132h-172Z", "w", 1], ["paint", "M419 188h172v132h-172Z", "w", 1], ["t", 89.0, 254.0, "?", "k", 30], ["t", 89.0, 339.55128205128204, "1", "k", 32], ["t", 297.0, 339.55128205128204, "2", "k", 32], ["t", 505.0, 339.55128205128204, "3", "k", 32]]},
+    {"k": "own", "crop": [-8, -6, 610, 366], "marks": [["paint", "M3 188h172v132h-172Z", "w", 1], ["paint", "M211 188h172v132h-172Z", "w", 1], ["paint", "M419 188h172v132h-172Z", "w", 1], ["paint", "M58.3 260.4a30.7 38.4 0 1 0 61.4 0a30.7 38.4 0 1 0 -61.4 0Z", "y"], ["t", 297.0, 254.0, "?", "k", 30], ["t", 89.0, 339.55128205128204, "1", "k", 32], ["t", 297.0, 339.55128205128204, "2", "k", 32], ["t", 505.0, 339.55128205128204, "3", "k", 32]]},
+    {"k": "own", "crop": [-8, -6, 610, 366], "marks": [["paint", "M3 188h172v132h-172Z", "w", 1], ["paint", "M211 188h172v132h-172Z", "w", 1], ["paint", "M419 188h172v132h-172Z", "w", 1], ["paint", "M58.3 260.4a30.7 38.4 0 1 0 61.4 0a30.7 38.4 0 1 0 -61.4 0Z", "y"], ["paint", "M266.3 260.4a30.7 38.4 0 1 0 61.4 0a30.7 38.4 0 1 0 -61.4 0Z", "y"], ["path", "M271.4 254.0L284.2 243.8L297.0 256.6L309.8 243.8L322.6 254.0", "k"], ["paint", "M471.7 269.4L482.0 261.7L492.2 271.9L505.0 261.7L517.8 271.9L528.0 261.7L538.3 269.4Q538.3 305.2 505.0 305.2Q471.7 305.2 471.7 269.4Z", "y"], ["paint", "M484.7 250.8a20.3 16.9 0 1 0 40.6 0a20.3 16.9 0 1 0 -40.6 0Z", "y", 1], ["paint", "M498.2 231.9a11.8 11.8 0 1 0 23.7 0a11.8 11.8 0 1 0 -23.7 0Z", "y", 1], ["paint", "M520.5 229.7L530.9 233.1L520.5 236.4Z", "o", 1], ["path", "M511.2 229.1h4.5", "k"], ["path", "M492.3 248.0Q502.2 257.8 512.0 249.4", "k"], ["path", "M500.8 266.9L499.4 271.4", "o"], ["path", "M510.6 266.9L512.0 271.4", "o"], ["t", 89.0, 339.55128205128204, "1", "b", 32], ["t", 297.0, 339.55128205128204, "2", "b", 32], ["t", 505.0, 339.55128205128204, "3", "b", 32]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the order of the sandwich pictures.",
+  "steps": [
+   "Look at the 3 sandwich pictures.",
+   "What happens first?",
+   "First, the bread. What comes next?",
+   "So first bread, then cheese, finally sandwich."
+  ],
+  "why": "We need the bread first to make a sandwich.",
+  "say": [
+   "First the bread.",
+   "Then the cheese.",
+   "Finally the sandwich."
+  ],
+  "answer": "First the bread, then the cheese, finally the sandwich.",
+  "pic": {
+   "fp": "17j0tv5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -5, 476, 288]},
+    {"k": "own", "crop": [-6, -5, 476, 288], "marks": [["paint", "M3 136h122v110h-122Z", "w", 1], ["paint", "M171 136h122v110h-122Z", "w", 1], ["paint", "M339 136h122v110h-122Z", "w", 1], ["t", 64.0, 191.0, "?", "k", 30], ["t", 64.0, 261.2564102564103, "1", "k", 32], ["t", 232.0, 261.2564102564103, "2", "k", 32], ["t", 400.0, 261.2564102564103, "3", "k", 32]]},
+    {"k": "own", "crop": [-6, -5, 476, 288], "marks": [["paint", "M3 136h122v110h-122Z", "w", 1], ["paint", "M171 136h122v110h-122Z", "w", 1], ["paint", "M339 136h122v110h-122Z", "w", 1], ["paint", "M31.5 230.0L31.5 187.4Q21.5 156.5 48.5 156.5Q64.0 147.2 79.5 156.5Q106.5 156.5 96.5 187.4L96.5 230.0Z", "y"], ["t", 232.0, 191.0, "?", "k", 30], ["t", 64.0, 261.2564102564103, "1", "k", 32], ["t", 232.0, 261.2564102564103, "2", "k", 32], ["t", 400.0, 261.2564102564103, "3", "k", 32]]},
+    {"k": "own", "crop": [-6, -5, 476, 288], "marks": [["paint", "M3 136h122v110h-122Z", "w", 1], ["paint", "M171 136h122v110h-122Z", "w", 1], ["paint", "M339 136h122v110h-122Z", "w", 1], ["paint", "M31.5 230.0L31.5 187.4Q21.5 156.5 48.5 156.5Q64.0 147.2 79.5 156.5Q106.5 156.5 96.5 187.4L96.5 230.0Z", "y"], ["paint", "M199.5 230.0L199.5 187.4Q189.5 156.5 216.5 156.5Q232.0 147.2 247.5 156.5Q274.5 156.5 264.5 187.4L264.5 230.0Z", "y"], ["paint", "M211.1 178.5L255.0 178.5L252.9 209.8L213.2 209.8Z", "y", 1], ["paint", "M361.3 201.4L438.7 201.4L438.7 216.1L361.3 216.1Z", "y"], ["paint", "M359.2 201.4L440.8 201.4L436.6 194.1L419.3 199.4L400.0 193.1L380.7 199.4L363.4 194.1Z", "y", 1], ["paint", "M361.3 194.1L361.3 184.7Q361.3 170.1 400.0 170.1Q438.7 170.1 438.7 184.7L438.7 194.1Z", "y"], ["path", "M380.7 180.6L384.5 178.5", "o"], ["path", "M407.7 182.6L412.4 180.6", "o"], ["t", 64.0, 261.2564102564103, "1", "b", 32], ["t", 232.0, 261.2564102564103, "2", "b", 32], ["t", 400.0, 261.2564102564103, "3", "b", 32]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: what comes first.",
+  "steps": [
+   "Look: a sandwich and bread.",
+   "Touch each one. Which comes first?",
+   "So the bread comes first. Circle it."
+  ],
+  "why": "We need bread first to make a sandwich.",
+  "say": [
+   "First the bread.",
+   "Then the sandwich."
+  ],
+  "answer": "The bread comes first.",
+  "pic": {
+   "fp": "b4kxor",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 392, 174]},
+    {"k": "own", "crop": [-8, -8, 392, 174], "marks": [["path", "M11 -3h136a14 14 0 0 1 14 14v136a14 14 0 0 1 -14 14h-136a14 14 0 0 1 -14 -14v-136a14 14 0 0 1 14 -14Z", "y"], ["path", "M229 -3h136a14 14 0 0 1 14 14v136a14 14 0 0 1 -14 14h-136a14 14 0 0 1 -14 -14v-136a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 392, 174], "marks": [["path", "M229 -3h136a14 14 0 0 1 14 14v136a14 14 0 0 1 -14 14h-136a14 14 0 0 1 -14 -14v-136a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the towers from short to tall.",
+  "steps": [
+   "Look at the towers. Which is shortest?",
+   "1 cube is shortest. Write 1. Next?",
+   "3 cubes is next. Write 2. Last?",
+   "So the tallest is last. Write 3."
+  ],
+  "why": "From short to tall: 1 cube, 3 cubes, 5 cubes.",
+  "say": [
+   "1 cube is first.",
+   "3 cubes is second.",
+   "5 cubes is third."
+  ],
+  "answer": "The order is 3, 1, 2. The tower of 1 is first, then 3, then 5.",
+  "pic": {
+   "fp": "22vlyc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 338, 206]},
+    {"k": "own", "crop": [-8, -8, 338, 206], "marks": [["path", "M155 63h12a8 8 0 0 1 8 8v12a8 8 0 0 1 -8 8h-12a8 8 0 0 1 -8 -8v-12a8 8 0 0 1 8 -8Z", "y"], ["t", 161, 149, "1", "b", 56]]},
+    {"k": "own", "crop": [-8, -8, 338, 206], "marks": [["path", "M267 37h12a8 8 0 0 1 8 8v38a8 8 0 0 1 -8 8h-12a8 8 0 0 1 -8 -8v-38a8 8 0 0 1 8 -8Z", "y"], ["t", 161, 149, "1", "b", 56], ["t", 273, 149, "2", "b", 56]]},
+    {"k": "own", "crop": [-8, -8, 338, 206], "marks": [["t", 161, 149, "1", "b", 56], ["t", 273, 149, "2", "b", 56], ["t", 49, 149, "3", "b", 56]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what happens next.",
+  "steps": [
+   "Look: first a seed, then a sprout.",
+   "The sprout grows. What comes next?",
+   "So the flower comes next. Circle it."
+  ],
+  "why": "The sprout grows into a flower.",
+  "say": [
+   "Seed, sprout, flower.",
+   "The flower is next."
+  ],
+  "answer": "The flower comes next.",
+  "pic": {
+   "fp": "1um7m6y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 462, 274], "marks": [["path", "M11 -3h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M187 -3h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 462, 274], "marks": [["path", "M90 141h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"], ["path", "M264 141h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 462, 274], "marks": [["fill", 351, 4, 96, 96, "w"], ["paint", "M371.4 63.1L426.7 63.1L426.7 90.8L371.4 90.8Z", "o"], ["paint", "M367.7 57.6L430.4 57.6L430.4 66.8L367.7 66.8Z", "o"], ["path", "M399.1 57.6L399.1 28.1", "g"], ["paint", "M380.6 44.7a9.2 4.1 0 1 0 18.4 0a9.2 4.1 0 1 0 -18.4 0Z", "g", 1], ["paint", "M399.1 41.0a9.2 4.1 0 1 0 18.4 0a9.2 4.1 0 1 0 -18.4 0Z", "g", 1], ["paint", "M394.1 17.5a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "r"], ["paint", "M400.6 22.3a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "r"], ["paint", "M398.1 30.0a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "r"], ["paint", "M390.1 30.0a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "r"], ["paint", "M387.6 22.3a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "r"], ["paint", "M394.9 24.4a4.1 4.1 0 1 0 8.3 0a4.1 4.1 0 1 0 -8.3 0Z", "y", 1], ["path", "M264 141h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: what happens finally.",
+  "steps": [
+   "Look: an egg, then a crack.",
+   "What comes out of the egg?",
+   "So a chick comes out. Draw it."
+  ],
+  "why": "Finally means at the end. The egg cracks and the chick comes out.",
+  "say": [
+   "First the egg.",
+   "Then the crack.",
+   "Finally the chick."
+  ],
+  "answer": "Finally, the chick comes out.",
+  "pic": {
+   "fp": "1wg47my",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 442, 146]},
+    {"k": "own", "crop": [-8, -8, 442, 146], "marks": [["t", 361, 65, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 442, 146], "marks": [["paint", "M331.3 78.4L340.4 71.6L349.4 80.7L360.8 71.6L372.2 80.7L381.2 71.6L390.3 78.4Q390.3 110.2 360.8 110.2Q331.3 110.2 331.3 78.4Z", "y"], ["paint", "M342.8 62.0a18.0 15.0 0 1 0 36.0 0a18.0 15.0 0 1 0 -36.0 0Z", "y", 1], ["paint", "M354.8 45.2a10.5 10.5 0 1 0 21.0 0a10.5 10.5 0 1 0 -21.0 0Z", "y", 1], ["paint", "M374.5 43.2L383.8 46.2L374.5 49.2Z", "o", 1], ["path", "M366.3 42.7h4.0", "k"], ["path", "M349.6 59.5Q358.3 68.2 367.0 60.7", "k"], ["path", "M357.1 76.2L355.8 80.2", "o"], ["path", "M365.8 76.2L367.0 80.2", "o"]]}
+   ]
+  }
  }
 }

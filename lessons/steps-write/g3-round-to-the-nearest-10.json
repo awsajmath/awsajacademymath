@@ -133,7 +133,8 @@
    "Is it 240?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 240: 235, 239, 244."
+  "answer": "The numbers that round to 240: 235, 239, 244.",
+  "keep": [{"k": "cards", "items": [["234", "→ ?"], ["235", "→ ?"], ["239", "→ ?"], ["244", "→ ?"], ["245", "→ ?"], ["248", "→ ?"]], "now": [], "w": 3}, {"k": "cards", "items": [["234", "→ 230"], ["235", "→ 240"], ["239", "→ 240"], ["244", "→ ?"], ["245", "→ ?"], ["248", "→ ?"]], "now": [0, 1, 2], "w": 3}, {"k": "cards", "items": [["234", "→ 230"], ["235", "→ 240"], ["239", "→ 240"], ["244", "→ 240"], ["245", "→ 250"], ["248", "→ 250"]], "now": [3, 4, 5], "w": 3}, {"k": "cards", "items": [["234", "→ 230"], ["235", "→ 240"], ["239", "→ 240"], ["244", "→ 240"], ["245", "→ 250"], ["248", "→ 250"]], "now": [], "w": 3}]
  },
  "youdo-1": {
   "goal": "We find: 23 rounded to the nearest 10.",
@@ -256,7 +257,8 @@
    "Is it 380?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 380: 379, 381, 375."
+  "answer": "The numbers that round to 380: 379, 381, 375.",
+  "keep": [{"k": "cards", "items": [["389", "→ ?"], ["379", "→ ?"], ["371", "→ ?"], ["381", "→ ?"], ["375", "→ ?"], ["385", "→ ?"]], "now": [], "w": 3}, {"k": "cards", "items": [["389", "→ 390"], ["379", "→ 380"], ["371", "→ 370"], ["381", "→ ?"], ["375", "→ ?"], ["385", "→ ?"]], "now": [0, 1, 2], "w": 3}, {"k": "cards", "items": [["389", "→ 390"], ["379", "→ 380"], ["371", "→ 370"], ["381", "→ 380"], ["375", "→ 380"], ["385", "→ 390"]], "now": [3, 4, 5], "w": 3}, {"k": "cards", "items": [["389", "→ 390"], ["379", "→ 380"], ["371", "→ 370"], ["381", "→ 380"], ["375", "→ 380"], ["385", "→ 390"]], "now": [], "w": 3}]
  },
  "youdo-6": {
   "goal": "We decide: is Mona right that 562 rounds to 570?",
@@ -272,14 +274,16 @@
    "It is before halfway.",
    "562 rounds to 560."
   ],
-  "answer": "No. 562 rounds to 560."
+  "answer": "No. 562 rounds to 560.",
+  "keep": [{"k": "gk", "p": [["nl", 560, 570, 1, {"m": {"562": "r"}, "j": [], "l": [560, 570]}]]}, {"k": "gk", "p": [["nl", 560, 570, 1, {"m": {"562": "r", "565": "y"}, "j": [], "l": [560, 570]}]]}, {"k": "gk", "p": [["nl", 560, 570, 1, {"m": {"562": "r", "565": "y"}, "j": [[562, 560, "2"], [562, 570, "8"]], "l": [560, 570]}]]}, {"k": "gk", "p": [["nl", 560, 570, 1, {"m": {"562": "r", "560": "b"}, "j": [[562, 560, "2"], [562, 570, "8"]], "l": [565, 570]}], ["eq", "562 rounds to {b:560}", 34], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-7": {
   "goal": "We decide: is 49 the greatest whole number that rounds to 50?",
   "steps": [
-   "50 is the ten for 45 up to 54.",
-   "54 is before halfway between 50 and 60, so it rounds to 50.",
+   "49 rounds to 50. Is there a greater number that does?",
+   "51 is greater than 49. It rounds to 50 too.",
    "55 is halfway, so it rounds up to 60.",
+   "Find the last whole number before 55.",
    "So circle False. The greatest is 54."
   ],
   "why": "54 is still nearer 50 than 60, and 55 is halfway, so it rounds up.",
@@ -288,7 +292,8 @@
    "55 rounds up to 60.",
    "The greatest is 54."
   ],
-  "answer": "False. The greatest is 54."
+  "answer": "False. The greatest is 54.",
+  "keep": [0, 1, 2, 3, [{"k": "line", "lo": 40, "hi": 60, "step": 1, "lab": [40, 45, 50, 55, 60], "shade": [[45, 54, "g"]], "pts": [[49, "49", "o"], [54, "54", "b"]]}, {"k": "gk", "p": [["t", "45 up to 54 round to 50.", "k", 24], ["opt", ["True", "False"], {}]]}]]
  },
  "warm-3": {
   "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 10 dh.",
@@ -382,7 +387,8 @@
    "Find the ones column.",
    "The ones digit in 73 is 3."
   ],
-  "answer": "The ones digit in 73 is 3."
+  "answer": "The ones digit in 73 is 3.",
+  "keep": [0, {"k": "gk", "p": [["tbl", [["Tens", "Ones"], ["7", "3"], ["7 tens", "3 ones"]], {}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "3"]], {"hl": 1}], ["eq", "ones digit: {b:3}", 36]]}]
  },
  "pre-1": {
   "goal": "We find: 73 is between 70 and which ten?",

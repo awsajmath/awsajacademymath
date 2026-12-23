@@ -337,7 +337,8 @@
    "9 is IX.",
    "49 is XLIX."
   ],
-  "answer": "False. 49 = XLIX."
+  "answer": "False. 49 = XLIX.",
+  "keep": [-1, 0, {"k": "gk", "p": [["trk", ["X", "X", "X", "X", "V", "I", "I", "I", "I"], {"now": [0, 1, 2, 3, 5, 6, 7, 8]}], ["t", "4 X letters and 4 I letters: not allowed", "k", 24]]}, 1, {"k": "gk", "p": [["nl", 0, 60, 10, {"m": {"50": "b", "40": "r"}, "j": [[50, 40, "−10"]]}], ["eq", "XL = {r:40}", 38]]}, {"k": "gk", "p": [["nl", 0, 12, 1, {"m": {"10": "b", "9": "r"}, "j": [[10, 9, "−1"]]}], ["eq", "IX = {r:9}", 38]]}, [{"k": "rom", "s": "XLIX", "vals": false, "grp": [["XL", "40"], ["IX", "9"]]}, {"k": "gk", "p": [["eq", "49 = {b:XLIX}", 38], ["opt", ["True", "False"], {}]]}]]
  },
  "youdo-7": {
   "goal": "We find: 2 other numbers with the same total as V and II.",
@@ -353,7 +354,8 @@
    "6 + 1 = 7.",
    "4 + 3 = 7."
   ],
-  "answer": "Ahmed could roll VI and I (or IV and III)."
+  "answer": "Ahmed could roll VI and I (or IV and III).",
+  "keep": [{"k": "gk", "p": [["bar", [["Jassim", [[5, "V = 5", "r"], [2, "II = 2", "b"]]]], {}], ["eq", "V + II = 5 + 2 = {b:7}", 34]]}, {"k": "gk", "p": [["bar", [["Jassim", [[5, "V = 5", "r"], [2, "II = 2", "b"]]], ["Ahmed", [[6, "6", "g"], [1, "1", "y"]]], ["or", [[4, "4", "g"], [3, "3", "y"]]]], {}]]}, {"k": "gk", "p": [["tbl", [["1", "2", "3", "4", "5", "6"], ["I", "II", "III", "IV", "V", "VI"]], {"hl": [[1, 5], [1, 0], [1, 3], [1, 2]]}]]}, {"k": "gk", "p": [["bar", [["Jassim", [[5, "V = 5", "r"], [2, "II = 2", "b"]]], ["Ahmed", [[6, "VI = 6", "g"], [1, "I", "y"]]], ["or", [[4, "IV = 4", "g"], [3, "III = 3", "y"]]]], {}], ["eq", "{b:VI} and {b:I}   or   {b:IV} and {b:III}", 34]]}]
  },
  "wedo-0": {
   "goal": "We find: the value of each letter.",

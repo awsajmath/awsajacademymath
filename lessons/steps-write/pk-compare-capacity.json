@@ -1,0 +1,435 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the fingers that are up.",
+   "Touch each finger. How many?",
+   "So 2 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2.",
+   "2 fingers."
+  ],
+  "answer": "There are 2 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-20, -26, 150, 176]},
+    {"k": "own", "crop": [-20, -26, 150, 176], "marks": [["t", 53, -5, "1", "k", 30], ["t", 80, 1, "?", "k", 30]]},
+    {"k": "own", "crop": [-20, -26, 150, 176], "marks": [["t", 53, -5, "1", "k", 30], ["t", 80, 1, "2", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the top. It is a ball.",
+   "Which one below is the same?",
+   "So the ball is the same. Circle it."
+  ],
+  "why": "The same means it looks just like it.",
+  "say": [
+   "Same shape. Same color.",
+   "This ball is the same."
+  ],
+  "answer": "The ball (B) is the same.",
+  "pic": {
+   "fp": "zsw7bq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 506, 268], "marks": [["path", "M197 -4h104a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 506, 268], "marks": [["path", "M58.3 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M231.6 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M404.8 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 506, 268], "marks": [["path", "M231.6 147h82a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the blue sock.",
+  "steps": [
+   "Look at the 3 socks.",
+   "Point to each one. Which is blue?",
+   "So this sock is blue. Circle it."
+  ],
+  "why": "We look at the color to find it.",
+  "say": [
+   "Blue, red, yellow.",
+   "This sock is blue."
+  ],
+  "answer": "The sock on the left (A) is blue.",
+  "pic": {
+   "fp": "1fyzy0q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 534, 126]},
+    {"k": "own", "crop": [-4, -8, 534, 126], "marks": [["path", "M60.2 -3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "y"], ["path", "M241.4 -3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "y"], ["path", "M422.6 -3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 534, 126], "marks": [["path", "M60.2 -3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the group with more apples.",
+  "steps": [
+   "Look at the 2 groups of apples.",
+   "Match 1 to 1. Which has extra apples?",
+   "So 4 is more than 2. Circle 4."
+  ],
+  "why": "The group with extra apples has more.",
+  "say": [
+   "4 apples and 2 apples.",
+   "4 is more than 2."
+  ],
+  "answer": "The group on the left has more apples. It has 4.",
+  "pic": {
+   "fp": "12t0kc3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -12, 438, 182]},
+    [{"k": "own", "crop": [-12, -12, 438, 182], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 188], "marks": [["line", 132, 3060, 132, 3130, "o"], ["paint", "M106 3042a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 132, 3018, 135, 3007, "o"], ["paint", "M135 3010q10 -12 22 -2q-10 12 -22 2Z", "g", 1], ["paint", "M106 3152a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 132, 3128, 135, 3117, "o"], ["paint", "M135 3120q10 -12 22 -2q-10 12 -22 2Z", "g", 1], ["line", 252, 3060, 252, 3130, "o"], ["paint", "M226 3042a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 252, 3018, 255, 3007, "o"], ["paint", "M255 3010q10 -12 22 -2q-10 12 -22 2Z", "g", 1], ["paint", "M226 3152a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 252, 3128, 255, 3117, "o"], ["paint", "M255 3120q10 -12 22 -2q-10 12 -22 2Z", "g", 1], ["paint", "M346 3042a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 372, 3018, 375, 3007, "o"], ["paint", "M375 3010q10 -12 22 -2q-10 12 -22 2Z", "g", 1], ["t", 372, 3150, "?", "k", 30], ["paint", "M466 3042a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 492, 3018, 495, 3007, "o"], ["paint", "M495 3010q10 -12 22 -2q-10 12 -22 2Z", "g", 1], ["t", 492, 3150, "?", "k", 30]]}],
+    {"k": "own", "crop": [-12, -12, 438, 182], "marks": [["path", "M9 -5h208a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-208a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"], ["t", 45, 49, "1", "k", 30], ["t", 113, 49, "2", "k", 30], ["t", 181, 49, "3", "k", 30], ["t", 45, 117, "4", "k", 30], ["t", 301, 83, "1", "k", 30], ["t", 369, 83, "2", "k", 30]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the full cup and the empty cup.",
+  "steps": [
+   "Look inside the 2 cups.",
+   "Look for water. Which cup is full?",
+   "Which cup has nothing inside?",
+   "So this is full. That is empty."
+  ],
+  "why": "Full: no more fits. Empty: nothing is inside.",
+  "say": [
+   "Full is up to the top.",
+   "Empty is nothing inside."
+  ],
+  "answer": "The first cup is full. The second cup is empty.",
+  "pic": {
+   "fp": "qt6w0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, 8, 334, 152]},
+    {"k": "own", "crop": [-14, 8, 334, 152], "marks": [["oval", 0, 20, 104, 18], ["oval", 188, 20, 104, 18]]},
+    {"k": "own", "crop": [-14, 8, 334, 152], "marks": [["path", "M10 14h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"], ["path", "M198 14h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-14, 8, 334, 152], "marks": [["path", "M10 14h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"], ["path", "M198 14h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"], ["t", 56, 148, "full", "b", 28], ["t", 244, 148, "empty", "b", 28]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the bigger box.",
+  "steps": [
+   "Look at the 2 boxes.",
+   "Put them together. Which one sticks out?",
+   "So the box on the right is bigger."
+  ],
+  "why": "Bigger means it takes up more space.",
+  "say": [
+   "Put them together.",
+   "This box is bigger."
+  ],
+  "answer": "The big box on the right is bigger.",
+  "pic": {
+   "fp": "tgr5am",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 322, 170]},
+    {"k": "own", "crop": [-8, -8, 322, 170], "marks": [["path", "M146 93h60v55h-60Z", "r"], ["arrow", 82, 120, 140, 120]]},
+    {"k": "own", "crop": [-8, -8, 322, 170], "marks": [["path", "M153 -3h142a14 14 0 0 1 14 14v130a14 14 0 0 1 -14 14h-142a14 14 0 0 1 -14 -14v-130a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: what could be inside the box.",
+  "steps": [
+   "Look at the box.",
+   "Look at the frog. Does it fit?",
+   "Look at the camel. Does it fit?",
+   "So the frog fits. The camel does not."
+  ],
+  "why": "A thing fits when it is smaller than the box.",
+  "say": [
+   "The frog is small.",
+   "It fits in the box."
+  ],
+  "answer": "A frog could be inside the box. A camel could not.",
+  "pic": {
+   "fp": "11mvf73",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -6, 524, 192], "marks": [["path", "M14 8h130a14 14 0 0 1 14 14v142a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-142a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -6, 524, 192], "marks": [["path", "M213 97h58a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -6, 524, 192], "marks": [["path", "M346 8h138a14 14 0 0 1 14 14v136a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-136a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -6, 524, 192], "marks": [["fill", 200, 100, 84, 72, "w"], ["paint", "M34 122a34 24 0 1 0 68 0a34 24 0 1 0 -68 0Z", "g", 1], ["paint", "M40.8 98a11.2 11.2 0 1 0 22.4 0a11.2 11.2 0 1 0 -22.4 0Z", "w", 1], ["paint", "M72.8 98a11.2 11.2 0 1 0 22.4 0a11.2 11.2 0 1 0 -22.4 0Z", "w", 1], ["dot", 52, 98, "k"], ["dot", 84, 98, "k"], ["path", "M54 126q14 10 28 0", "k"], ["path", "M40 78h56a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"], ["arrow", 240, 132, 162, 132]]}
+   ]
+  },
+  "note": "Other small things are right too."
+ },
+ "ido-1": {
+  "goal": "We find: what fits in each box.",
+  "steps": [
+   "Look at the 3 boxes.",
+   "Which box fits each thing?",
+   "Put the small car in the small box.",
+   "So the pencil and the bottle fit too."
+  ],
+  "why": "A long thing needs a long box. A tall thing needs a tall box.",
+  "say": [
+   "Small car, small box.",
+   "Long pencil, long box.",
+   "Tall bottle, tall box."
+  ],
+  "answer": "The car fits the small box. The pencil fits the long box. The bottle fits the tall box.",
+  "pic": {
+   "fp": "1mci8qe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 447, 308]},
+    {"k": "own", "crop": [-8, -6, 447, 308], "marks": [["paint", "M32 190h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M29 182h26v10h-26Z", "g", 1], ["paint", "M140 250v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M148 250a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M176 250a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M270 240h14v16h-14Z", "r", 1], ["paint", "M284 240h84v16h-84Z", "y", 1], ["paint", "M368 240l24 8l-24 8Z", "o"], ["t", 34, 142, "?", "k", 30], ["t", 191, 142, "?", "k", 30], ["t", 365, 95, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 447, 308], "marks": [["paint", "M6 151v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M14 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M42 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M32 190h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M29 182h26v10h-26Z", "g", 1], ["paint", "M270 240h14v16h-14Z", "r", 1], ["paint", "M284 240h84v16h-84Z", "y", 1], ["paint", "M368 240l24 8l-24 8Z", "o"], ["t", 191, 142, "?", "k", 30], ["t", 365, 95, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -6, 447, 184], "marks": [["paint", "M6 151v-14h10l7 -13h20l9 13h10v14Z", "r", 1], ["paint", "M14 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M42 151a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "n", 1], ["paint", "M130 132h14v16h-14Z", "r", 1], ["paint", "M144 132h84v16h-84Z", "y", 1], ["paint", "M228 132l24 8l-24 8Z", "o"], ["paint", "M355 48h20v16q12 6 12 20v66q0 6 -6 6h-32q-6 0 -6 -6v-66q0 -14 12 -20Z", "b"], ["paint", "M352 40h26v10h-26Z", "g", 1]]}
+   ]
+  },
+  "note": "Other things that fit in a box are right too."
+ },
+ "wedo-0": {
+  "goal": "We find: the bottle that holds more.",
+  "steps": [
+   "Look at the 2 bottles.",
+   "Pour the small one in. Is there room?",
+   "So the big bottle holds more. Circle it."
+  ],
+  "why": "The small one fits in, and there is still room.",
+  "say": [
+   "Pour it in.",
+   "There is still room.",
+   "The big bottle holds more."
+  ],
+  "answer": "The big bottle holds more.",
+  "pic": {
+   "fp": "ttjpo8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -14, 280, 184]},
+    {"k": "own", "crop": [-6, -14, 280, 184], "marks": [["fill", 24.8, 46, 78.4, 76, "w"], ["fill", 206.8, 95, 42.6, 50, "w"], ["fill", 209, 140, 38, 10, "w"], ["fill", 213, 145, 30, 7.4, "w"], ["path", "M228 66Q150.0 -14 72 44M78.0 43.5L72 44L74.2 38.4", "o"], ["path", "M42 50h44a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -14, 280, 184], "marks": [["path", "M30 -6h68a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: if the bucket or the cup holds more.",
+  "steps": [
+   "Look at the bucket and the cup.",
+   "Pour 1 cup in. Is the bucket full?",
+   "So the bucket holds more. Circle it."
+  ],
+  "why": "Many cups go in before the bucket is full.",
+  "say": [
+   "Pour 1 cup in.",
+   "There is still room.",
+   "The bucket holds more."
+  ],
+  "answer": "The bucket holds more than the cup.",
+  "pic": {
+   "fp": "zqnkh5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -12, 284, 182]},
+    {"k": "own", "crop": [-6, -12, 284, 182], "marks": [["paint", "M11.7 38.5L116.3 38.5L102.5 153L25.5 153Z", "w"], ["paint", "M22.2459 126L105.754 126L102.5 153L25.5 153Z", "b"], ["paint", "M197 97.6L251 97.6L243 154L205 154Z", "w"], ["path", "M224 90Q145.0 4 66 110M71.6 107.8L66 110L66.5 104.0", "o"]]},
+    {"k": "own", "crop": [-6, -12, 284, 182], "marks": [["path", "M16 -4h96a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the full bottle and the empty bottle.",
+  "steps": [
+   "Look inside the 2 bottles.",
+   "Look for water. Which one is full?",
+   "Which one has nothing inside?",
+   "So this is full. That is empty."
+  ],
+  "why": "Full: no more fits. Empty: nothing is inside.",
+  "say": [
+   "This bottle is full.",
+   "This bottle is empty."
+  ],
+  "answer": "The first bottle is full. The second bottle is empty.",
+  "pic": {
+   "fp": "e1ixwd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -12, 350, 194]},
+    {"k": "own", "crop": [-6, -12, 350, 194], "marks": [["path", "M28 -5h64a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "y"], ["path", "M242 -5h64a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -12, 350, 194], "marks": [["path", "M28 -5h64a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "y"], ["path", "M242 -5h64a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "y"], ["t", 60, 168, "full", "k", 28]]},
+    {"k": "own", "crop": [-6, -12, 350, 194], "marks": [["path", "M28 -5h64a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "b"], ["path", "M242 -5h64a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "b"], ["t", 60, 168, "full", "b", 28], ["t", 274, 168, "empty", "b", 28]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: which one holds more.",
+  "steps": [
+   "Guess. Which one holds more?",
+   "Fill the cup to the top.",
+   "Pour it in the bottle. Is there room?",
+   "So the bottle holds more. Circle it."
+  ],
+  "why": "The cup of water fits in, and there is still room.",
+  "say": [
+   "Fill the cup.",
+   "Pour it in the bottle.",
+   "The bottle holds more."
+  ],
+  "answer": "The bottle holds more than the cup.",
+  "pic": {
+   "fp": "1w71poe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -12, 308, 184]},
+    {"k": "own", "crop": [-6, -12, 308, 184], "marks": [["paint", "M199.5 75.5L272 75.5L262 153L210 153Z", "b"]]},
+    {"k": "own", "crop": [-6, -12, 308, 184], "marks": [["paint", "M24 104H104V144q0 9 -9 9H33q-9 0 -9 -9Z", "b"], ["path", "M236 68Q150.0 -10 64 48M70.0 47.7L64 48L66.5 42.5", "o"], ["path", "M42 46h44a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -12, 308, 184], "marks": [["paint", "M24 104H104V144q0 9 -9 9H33q-9 0 -9 -9Z", "b"], ["path", "M30 -6h68a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Test it with your own bottle and cup. The answer can be different."
+ },
+ "youdo-0": {
+  "goal": "We find: the one that holds more.",
+  "steps": [
+   "Look at the cup and the bucket.",
+   "Pour 1 cup in. Is the bucket full?",
+   "So the bucket holds more. Circle it."
+  ],
+  "why": "Many cups go in before the bucket is full.",
+  "say": [
+   "Pour 1 cup in.",
+   "There is still room.",
+   "The bucket holds more."
+  ],
+  "answer": "The bucket holds more than the cup.",
+  "pic": {
+   "fp": "kkv8f8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -10, 270, 168]},
+    {"k": "own", "crop": [-8, -10, 270, 168], "marks": [["paint", "M151.269 118L228.731 118L225.5 143L154.5 143Z", "b"], ["path", "M28 88Q109.0 4 190 102M189.2 96.1L190 102L184.3 100.1", "o"]]},
+    {"k": "own", "crop": [-8, -10, 270, 168], "marks": [["path", "M146 -3h88a14 14 0 0 1 14 14v126a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-126a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the box that fits each toy.",
+  "steps": [
+   "Look at the big teddy. Which box fits?",
+   "The big box fits. Draw a line.",
+   "Look at the small ball. Which box fits?",
+   "So the small box fits the small ball."
+  ],
+  "why": "A toy fits in a box that is bigger than it.",
+  "say": [
+   "Big teddy, big box.",
+   "Small ball, small box."
+  ],
+  "answer": "The big teddy goes to the big box. The small ball goes to the small box.",
+  "pic": {
+   "fp": "1bsv9q3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 4, 518, 406], "marks": [["path", "M10 8h144a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-144a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, 4, 518, 406], "marks": [["line", 184, 94, 284, 308, "b"]]},
+    {"k": "own", "crop": [-8, 4, 518, 406], "marks": [["line", 184, 94, 284, 308, "b"], ["path", "M96 265h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, 4, 518, 406], "marks": [["line", 184, 94, 284, 308, "b"], ["line", 184, 308, 284, 94, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the cup that holds more.",
+  "steps": [
+   "Look at the 2 cups.",
+   "Fill the small cup with water.",
+   "Pour it in the big one. Any room?",
+   "So the big cup holds more."
+  ],
+  "why": "The small cup fits in, and there is still room.",
+  "say": [
+   "Pour it in.",
+   "There is still room.",
+   "The big cup holds more."
+  ],
+  "answer": "The big cup holds more.",
+  "pic": {
+   "fp": "18jwfmg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 18, 346, 158]},
+    {"k": "own", "crop": [-8, 18, 346, 158], "marks": [["paint", "M256.4 108.8L307.6 108.8L300.2 163L263.8 163Z", "b"]]},
+    {"k": "own", "crop": [-8, 18, 346, 158], "marks": [["paint", "M24.7015 136L111.298 136L107.8 162.8L28.2 162.8Z", "b"], ["path", "M282 102Q177.0 40 72 120M78.0 119.4L72 120L74.2 114.4", "o"], ["path", "M40 46h54a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, 18, 346, 158], "marks": [["paint", "M24.7015 136L111.298 136L107.8 162.8L28.2 162.8Z", "b"], ["path", "M16 29h118a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the full cup.",
+  "steps": [
+   "Look inside the 3 cups.",
+   "Which cup has water to the top?",
+   "So the middle cup is full. Circle it."
+  ],
+  "why": "Full means up to the top. No more fits.",
+  "say": [
+   "Look at the water.",
+   "This cup is full."
+  ],
+  "answer": "The cup in the middle is full.",
+  "pic": {
+   "fp": "e7ugjm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 8, 422, 116]},
+    {"k": "own", "crop": [-6, 8, 422, 116], "marks": [["oval", 0, 18, 96, 17], ["oval", 150, 18, 96, 17], ["oval", 300, 18, 96, 17]]},
+    {"k": "own", "crop": [-6, 8, 422, 116], "marks": [["path", "M162 15h84a14 14 0 0 1 14 14v77a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-77a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a thing that fits in the box.",
+  "steps": [
+   "Look at the big box.",
+   "What is smaller than the box?",
+   "So here is 1 way. Draw a ball."
+  ],
+  "why": "A small thing fits inside a big box.",
+  "say": [
+   "The ball is smaller.",
+   "It fits in the box."
+  ],
+  "answer": "A ball fits in the box.",
+  "pic": {
+   "fp": "mu4qyy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 254, 190]},
+    {"k": "own", "crop": [-6, -4, 254, 190], "marks": [["t", 114, 98, "?", "k", 60]]},
+    {"k": "own", "crop": [-6, -4, 254, 190], "marks": [["paint", "M66 112a48 48 0 1 0 96 0a48 48 0 1 0 -96 0Z", "r", 1], ["path", "M68 98Q114 74 160 98", "k"]]}
+   ]
+  },
+  "note": "Any thing that is smaller than the box is right."
+ }
+}

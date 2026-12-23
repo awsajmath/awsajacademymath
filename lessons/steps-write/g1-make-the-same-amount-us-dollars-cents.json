@@ -269,7 +269,8 @@
    "2 jumps make 10.",
    "It is 2 coins."
   ],
-  "answer": "One 10 dh coin is worth the same as 2 coins of 5 dh."
+  "answer": "One 10 dh coin is worth the same as 2 coins of 5 dh.",
+  "keep": [1, 2, {"k": "gk", "p": [["bar", [["10 dh coin", [[10, "10", "r"]]], ["5 dh coins", [[5, "5", "b"], [5, "5", "b"]]]], {}], ["row", ["mon", ["c10"], {}], ["eq", "=", 40], ["mon", ["c5", "c5"], {}], {"gap": 20}], ["eq", "{b:2} coins of 5 dh", 30]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing coin.",
@@ -285,7 +286,8 @@
    "The coin is 10 dh."
   ],
   "answer": "The missing coin is 10 dh.",
-  "note": "The coins are only in the picture; the guide gives the whole 60 dh and the part 50 dh."
+  "note": "The coins are only in the picture; the guide gives the whole 60 dh and the part 50 dh.",
+  "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[50, "50 dh", "r"], [10, "10", "b"]]]], {"top": "60 dh"}], ["mon", ["c50", "c10"], {}], ["eq", "50 + {b:10} = 60 dh", 32]]}]
  },
  "youdo-6": {
   "goal": "We find: how much money Mo has, then 3 coins for it.",
@@ -425,7 +427,8 @@
    "Sara: two 25s.",
    "Both are 50 dh."
   ],
-  "answer": "Ali: 10, 10, 10, 10, 10 dh. Sara: 25, 25 dh. Both are 50 dh."
+  "answer": "Ali: 10, 10, 10, 10, 10 dh. Sara: 25, 25 dh. Both are 50 dh.",
+  "keep": [{"k": "gk", "p": [["bar", [["Ali", [[10, "?", "e"], [10, "?", "e"], [10, "?", "e"], [10, "?", "e"], [10, "?", "e"]]], ["Sara", [[25, "?", "e"], [25, "?", "e"]]]], {"top": "50 dh"}]]}, {"k": "gk", "p": [["bar", [["Ali", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["Sara", [[25, "?", "e"], [25, "?", "e"]]]], {"top": "50 dh"}], ["mon", ["c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "gk", "p": [["bar", [["Ali", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["Sara", [[25, "25", "b"], [25, "25", "b"]]]], {"top": "50 dh"}], ["mon", ["c25", "c25"], {}]]}, {"k": "gk", "p": [["row", ["t", "Ali", "r", 26], ["mon", ["c10", "c10", "c10", "c10", "c10"], {}], ["eq", "= {b:50} dh", 32], {"gap": 20}], ["row", ["t", "Sara", "b", 26], ["mon", ["c25", "c25"], {}], ["eq", "= {b:50} dh", 32], {"gap": 20}]]}]
  },
  "exit-1": {
   "goal": "We find: the set worth the same as 50 dh.",
