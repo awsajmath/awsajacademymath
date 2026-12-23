@@ -531,6 +531,7 @@
         go(`Move ${SP('p', f)}. Now there are ${T}.`, d => { d.it.forEach(t => { if (t.at >= T + e) t.at = a + (t.at - T - e); }); });
         go(`${T} and ${SP('g', e)} make ${SP('a', r)}.<br>${S}`); return st;
       }
+      if (b === 0) { go(`Add ${SP('g', 0)}. Nothing changes: still ${SP('a', a)}.<br>${S}`); return st; }
       go(`Put out ${SP('g', b)} more.`, d => { d.it.push(...mk(b, 'g', a, a)); });
       if (J.same && J.same[0] !== a && J.same[J.same[2] ? 1 : 0] >= 1) {          // 10 + 6 = 12 + □: the same 16, seen as 12 and some more
         const c = J.same[2] ? J.same[0] : J.same[1], e = r - c;

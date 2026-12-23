@@ -520,6 +520,7 @@
       // the click at the end of a drag must not focus a problem
       box.addEventListener('click', e => { if (C.noClick && Date.now() - C.noClick < 350) { e.stopImmediatePropagation(); e.stopPropagation(); e.preventDefault(); } }, true);
       box.addEventListener('wheel', e => {
+        if (document.documentElement.classList.contains('ly-both')) return;      // Both: the wheel scrolls the pages
         e.preventDefault();
         if (!C.free) C.release();
         const T = liveT(), p = loc(e);
@@ -528,7 +529,8 @@
         clearTimeout(C._wt); C._wt = setTimeout(camHTML, 120);
       }, { passive: false });
       // the box never scrolls (scrollIntoView, keepSheetPlace): the camera moves the pages
-      box.addEventListener('scroll', () => { if (box.scrollTop || box.scrollLeft) { box.scrollTop = 0; box.scrollLeft = 0; } });
+      box.addEventListener('scroll', () => { if (document.documentElement.classList.contains('ly-both')) return;      // Both (coach.js): the sheet beside the slide scrolls
+        if (box.scrollTop || box.scrollLeft) { box.scrollTop = 0; box.scrollLeft = 0; } });
       return C;
     }
     function pageRect(C, r) { const ps = C.pages(); const p = ps.find(x => x.offsetTop <= r.y + r.h / 2 && x.offsetTop + x.offsetHeight >= r.y + r.h / 2) || ps[0]; return p ? { x: 0, y: p.offsetTop, w: 794, h: p.offsetHeight } : r; }
@@ -776,7 +778,7 @@
       const part = (NAV.toc || []).find(p => p.slides.includes(N.cur()));
       return part ? part.title : (N.cur() === 0 ? 'Title' : 'Slide ' + (N.cur() + 1));
     }
-    const PCOL = { 'Warm-up': '#A4500E', 'Where we are': '#1F4E8C', Check: '#5B3F86', Learn: '#17706A', 'I Do': '#1F5FA8', 'We Do': '#2B6E2F', 'You Do': '#7A5A0B', Exit: '#A93226', XP: '#7E3480', MP: '#14325C' };
+    const PCOL = { 'Warm-up': '#A4500E', 'Where we are': '#1F4E8C', Check: '#5B3F86', Learn: '#17706A', 'I Do': '#1F5FA8', 'We Do': '#2B6E2F', 'You Do': '#7A5A0B', Exit: '#A93226', XP: '#7E3480', MP: '#14325C', HW: '#1E6B2E' };
     function partColor() {
       if (view === 'slides') { const part = (NAV.toc || []).find(p => p.slides.includes(N.cur())); return (part && PCOL[part.sec]) || '#38506B'; }
       const q = N.sheetQ(), part = q && (NAV.toc || []).find(p => p.items.some(it => it.sheet === q) || (q.q && p.pfx === q.q.split('-')[0]));

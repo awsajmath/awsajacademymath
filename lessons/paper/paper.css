@@ -110,11 +110,26 @@
 .bar .pp-flu-s button{min-height:56px;min-width:0;padding:0 16px;font:700 22px Lexend,sans-serif;border:2px solid #fff;border-radius:10px;background:rgba(255,255,255,.92);color:#0F5F5D}
 
 /* a stacked fraction (warm-up banks): <span class="frac"><i>3</i><u>4</u></span> */
-.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:3px solid currentColor}
+:is(.paperplayer,.pp-q) .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}:is(.paperplayer,.pp-q) .frac i,:is(.paperplayer,.pp-q) .frac u{font-style:normal;text-decoration:none;padding:0 .15em}:is(.paperplayer,.pp-q) .frac u{border-top:3px solid currentColor}
 /* a lesson-data fraction in a question's words or answer line: <span class="sfrac"><span class="fn">1</span><span class="fd">2</span></span>
    (5 Dec: the slides had no rule for it, so 1/2 showed as 12; the printed paper has its own, in paper.js PRINT_CSS) */
-.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:3px solid currentColor}
+:is(.paperplayer,.pp-q) .sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}:is(.paperplayer,.pp-q) .sfrac>.fn,:is(.paperplayer,.pp-q) .sfrac>.fd{display:block;padding:0 .12em}:is(.paperplayer,.pp-q) .sfrac>.fd{border-top:3px solid currentColor}
 
 /* M13 (Tim, 10 Dec, option B): a sequence with a missing number keeps its answer box in the missing place, on one line
    with the numbers (paper.js seqSplit, seqFact): the run of numbers and boxes never wraps */
 .pp-seq{display:inline-block;white-space:nowrap}.pp-seq .pp-box{margin:0 4px}
+
+/* homework inside the lesson (player/homework.js; Tim, 23 Dec: "the same style as the rest of the lesson"): no box around the
+   question, its number at the slide's top left and its words in the middle, as on the lesson's own slides */
+section[data-sec="Homework"] .pp-body{left:110px;right:110px;top:max(126px,var(--st-top,0px));bottom:max(14px,var(--st-bot,0px))}
+section[data-sec="Homework"] .pp-card{border:0;border-radius:0;padding:0;max-width:none;justify-content:center;gap:24px}
+section[data-sec="Homework"] .pp-ch{justify-content:center;text-align:center}
+section[data-sec="Homework"] .pp-card.pp-side .pp-ch{justify-content:flex-start;text-align:left}
+section[data-sec="Homework"] .pp-choices{align-self:center}
+/* words or numbers to circle: in boxes, as the lesson's choices */
+section[data-sec="Homework"] .pp-circle{gap:50px;font-size:calc(150px*var(--cf,1))}
+section[data-sec="Homework"] .pp-circle>span:not(:has(svg)){white-space:nowrap;line-height:1.25;border:4px solid #9aa3ad;border-radius:16px;padding:0 .3em}
+section[data-sec="Homework"] .pp-hascircle .pp-ch{padding-top:12px}
+/* a quick fact with a picture: the picture in the middle, as big as the room allows */
+section[data-sec="Homework"] .pp-fpic{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
+section[data-sec="Homework"] .pp-fpic svg{width:100%!important;height:100%!important;max-width:none!important;max-height:380px!important}

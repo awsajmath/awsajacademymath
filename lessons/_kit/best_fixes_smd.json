@@ -3631,6 +3631,64 @@
      },
      "new": null,
      "why": "an open task, a flat shape, or a solid that is not in the set-up"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "sphere",
+       "cylinder"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "sphere": "red",
+       "cylinder": "purple"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "actions": [
+       "clap",
+       "stamp",
+       "tap"
+      ],
+      "repeats": 1,
+      "blanks": 1
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "cube",
+       "sphere",
+       "cylinder"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "sphere": "red",
+       "cylinder": "purple"
+      },
+      "len": 6,
+      "actions": [
+       "cube",
+       "sphere",
+       "cylinder"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "]\"></div><h5>Teacher words</h5><p>“Count from the first. The 4th is a cube.”</p></details>",
@@ -3661,6 +3719,31 @@
      },
      "new": null,
      "why": "Pattern blocks cannot show this problem; Pattern maker is in the row"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shape"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "rectangle",
+       "square",
+       "triangle"
+      ],
+      "cols": {
+       "rectangle": "blue",
+       "square": "blue",
+       "triangle": "blue"
+      },
+      "len": 7,
+      "next": 2
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "attern goes rectangle, square, triangle. Next is a square, then a triangle.”</p></details>",
@@ -3681,6 +3764,69 @@
      },
      "new": null,
      "why": "an open task, a flat shape, or a solid that is not in the set-up"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "mistake": 5
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "mistake": 5,
+      "things": [
+       "cube",
+       "cone",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "cone": "pink",
+       "sphere": "red",
+       "pyramid": "pink"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "actions": [
+       "clap",
+       "stamp",
+       "tap"
+      ],
+      "repeats": 2,
+      "mistake": 5
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "mistake": 5,
+      "things": [
+       "cube",
+       "cone",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "cone": "pink",
+       "sphere": "red",
+       "pyramid": "pink"
+      },
+      "len": 6,
+      "actions": [
+       "cube",
+       "cone",
+       "sphere"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "></div><h5>Teacher words</h5><p>“Say the rule. Find the one that breaks it.”</p></details>",
@@ -3713,6 +3859,57 @@
      },
      "new": null,
      "why": "Pattern blocks cannot show this problem; Pattern maker is in the row"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shape"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "triangle up",
+       "triangle down"
+      ],
+      "cols": {
+       "triangle": "green"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "triangle up",
+       "triangle down"
+      ],
+      "cols": {
+       "triangle up": "green",
+       "triangle down": "green"
+      },
+      "len": 5
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "triangle up",
+       "triangle down"
+      ],
+      "cols": {
+       "triangle": "green"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": " words</h5><p>“The pattern goes up, down. Next is a triangle pointing down.”</p></details>",
@@ -3734,6 +3931,495 @@
     }
    ],
    "pre": "ot;}]\"></div><h5>Teacher words</h5><p>“Say each pattern. Which one matches?”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "circle": "blue",
+       "triangle": "yellow",
+       "square": "green"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "actions": [
+       "clap",
+       "stamp",
+       "tap"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "circle",
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "circle": "blue",
+       "triangle": "yellow",
+       "square": "green"
+      },
+      "len": 6,
+      "actions": [
+       "circle",
+       "triangle",
+       "square"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": " words</h5><p>“The pattern goes circle, triangle, square. Next is a circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "repeats": 3,
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cone",
+       "cuboid",
+       "pyramid"
+      ],
+      "cols": {
+       "cone": "green",
+       "cuboid": "pink",
+       "pyramid": "yellow"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "actions": [
+       "clap",
+       "stamp",
+       "tap"
+      ],
+      "repeats": 3,
+      "blanks": 1
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "cone",
+       "cuboid",
+       "pyramid"
+      ],
+      "cols": {
+       "cone": "green",
+       "cuboid": "pink",
+       "pyramid": "yellow"
+      },
+      "len": 6,
+      "actions": [
+       "cone",
+       "cuboid",
+       "pyramid"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "l\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 10}]\"></div><h5>Teacher words</h5><p>“Keep the pattern going to the 10th.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right one.&quot;, &quot;choices&quot;: [&quot;cone&quot;,"
+  },
+  {
+   "q": "smd-23dec ido-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "square",
+       "circle"
+      ],
+      "cols": {
+       "square": "blue",
+       "circle": "yellow"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "square",
+       "circle"
+      ],
+      "cols": {
+       "square": "blue",
+       "circle": "yellow"
+      },
+      "len": 5,
+      "actions": [
+       "square",
+       "circle"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "h5>Teacher words</h5><p>“The pattern goes square, circle. Next is a circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cone",
+       "cuboid",
+       "pyramid"
+      ],
+      "cols": {
+       "cone": "green",
+       "cuboid": "pink",
+       "pyramid": "yellow"
+      },
+      "len": 7
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "actions": [
+       "clap",
+       "stamp",
+       "tap"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "cone",
+       "cuboid",
+       "pyramid"
+      ],
+      "cols": {
+       "cone": "green",
+       "cuboid": "pink",
+       "pyramid": "yellow"
+      },
+      "len": 7,
+      "actions": [
+       "cone",
+       "cuboid",
+       "pyramid"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "her words</h5><p>“The pattern goes cone, cuboid, pyramid. Next is a cuboid.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "smd-23dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "big circle",
+       "small circle"
+      ],
+      "cols": {
+       "big circle": "blue",
+       "small circle": "blue"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "actions": [
+       "big clap",
+       "small clap"
+      ],
+      "repeats": 2,
+      "blanks": 1
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "things": [
+       "big circle",
+       "small circle"
+      ],
+      "cols": {
+       "big circle": "blue",
+       "small circle": "blue"
+      },
+      "len": 6,
+      "actions": [
+       "big circle",
+       "small circle"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "her words</h5><p>“The pattern goes big, small, small. Next is a big circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "smd-23dec youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "orange",
+       "sphere": "blue"
+      },
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "cube",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "orange",
+       "sphere": "blue"
+      },
+      "len": 4,
+      "actions": [
+       "cube",
+       "sphere"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "ol><h5>Teacher words</h5><p>“The pattern goes cube, sphere. Next is a cube.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "smd-23dec youdo-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "repeats": 2,
+      "blanks": 0
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "things": [
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "triangle": "yellow",
+       "square": "pink"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AAB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AAB",
+      "things": [
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "triangle": "yellow",
+       "square": "pink"
+      },
+      "len": 6,
+      "actions": [
+       "triangle",
+       "square"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "words</h5><p>“Triangle, triangle, square repeats. That is the part to ring.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-7",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "cylinder",
+       "pyramid"
+      ],
+      "cols": {
+       "cylinder": "blue",
+       "pyramid": "red"
+      },
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "things": [
+       "cylinder",
+       "pyramid"
+      ],
+      "cols": {
+       "cylinder": "blue",
+       "pyramid": "red"
+      },
+      "len": 6,
+      "actions": [
+       "cylinder",
+       "pyramid"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "ow.</li></ol><h5>Teacher words</h5><p>“Say each pattern. Which one matches?”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -6462,6 +7148,64 @@
     }
    ],
    "pre": "rds</h5><p>“It is the same arrow each time. It makes a half turn each time.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "triangle",
+       "arrow"
+      ],
+      "cols": {
+       "triangle": "green",
+       "arrow": "=red up"
+      },
+      "len": 3
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "triangle",
+       "arrow"
+      ],
+      "cols": {
+       "triangle": "green",
+       "arrow": "=red up"
+      },
+      "len": 3,
+      "actions": [
+       "triangle",
+       "arrow"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "eacher words</h5><p>“2 shapes take turns: triangle, arrow, triangle, arrow.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -45236,6 +45980,39 @@
    "post": ""
   }
  ],
+ "k-1-more-1-less": [
+  {
+   "q": "smd-23dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "repeats": 2,
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "triangle",
+       "circle"
+      ],
+      "cols": {
+       "triangle": "green",
+       "circle": "red"
+      },
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "><p>“The pattern repeats triangle, circle. After a circle comes a triangle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  }
+ ],
  "k-20-30-40-and-50": [
   {
    "q": "smd-22dec exit-0",
@@ -51825,6 +52602,46 @@
      },
      "new": null,
      "why": "2D shapes cannot show this problem; Pattern maker is in the row"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "square"
+      ],
+      "len": 6,
+      "next": 2
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "colors",
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "square"
+      ],
+      "len": 6,
+      "next": 2
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "cle, circle, square repeats, so we can say what comes next: circle, circle.”</p></details>",
@@ -51892,6 +52709,44 @@
      },
      "new": null,
      "why": "Pattern blocks cannot show this problem; Pattern maker is in the row"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "square"
+      ],
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "colors",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AAB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "square"
+      ],
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "p>“Circle, circle, square repeats, so we can say what comes next: a circle.”</p></details>",
@@ -52019,6 +52874,29 @@
      },
      "new": null,
      "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "triangle",
+       "square"
+      ],
+      "cols": {
+       "triangle": "red",
+       "square": "blue"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "</h5><p>“Triangle, square repeats, so we can say what comes next: a square.”</p></details>",
@@ -52119,9 +52997,144 @@
      },
      "new": null,
      "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "cylinder"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "cylinder": "blue"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "</h5><p>“Cube, cylinder repeats, so we can say what comes next: a cylinder.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "pyramid",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "pyramid": "purple",
+       "sphere": "red"
+      },
+      "len": 4,
+      "next": 2
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "colors",
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "cube",
+       "pyramid",
+       "sphere"
+      ],
+      "cols": {
+       "cube": "yellow",
+       "pyramid": "purple",
+       "sphere": "red"
+      },
+      "len": 4,
+      "next": 2
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "d, sphere repeats, so we can say what comes next: a pyramid, then a sphere.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "cylinder",
+       "cone"
+      ],
+      "cols": {
+       "cylinder": "blue",
+       "cone": "orange"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "cylinder",
+       "cone"
+      ],
+      "cols": {
+       "cylinder": "blue",
+       "cone": "orange"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "ords</h5><p>“Cylinder, cone repeats, so we can say what comes next: a cone.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
@@ -55611,6 +56624,52 @@
      },
      "new": null,
      "why": "no numbers for cube towers in the problem"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 2,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "red circle",
+       "blue circle"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "red circle",
+       "blue circle"
+      ],
+      "len": 5,
+      "actions": [
+       "red circle",
+       "blue circle"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "]\"></div><h5>Teacher words</h5><p>“Red, blue repeats. After red comes blue.”</p></details>",
@@ -55641,6 +56700,55 @@
    ],
    "pre": "v><h5>Teacher words</h5><p>“Each tower is 10 and 1 more cube than the last.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  }
+ ],
+ "pk-build-numbers-beyond-10-14-20": [
+  {
+   "q": "smd-23dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "blanks": 1,
+      "repeats": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "heart"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "colors",
+      "blanks": 1,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "heart"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "></div><h5>Teacher words</h5><p>“Star, heart, heart repeats. Next is heart.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-combine-2-groups": [
@@ -56200,6 +57308,57 @@
    ],
    "pre": "}]\"></div><h5>Teacher words</h5><p>“Same shape. The color can be different.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec warm-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "blanks": 0,
+      "mistake": 5,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "mistake": 5,
+      "things": [
+       "cat",
+       "dog"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 0,
+      "mistake": 5,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "mistake": 5,
+      "things": [
+       "cat",
+       "dog"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "iv><h5>Teacher words</h5><p>“Cat, dog, cat, dog, cat. The 5th one is wrong.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-compare-length": [
@@ -57066,6 +58225,63 @@
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
+ "pk-continue-patterns-beyond-10-10-13": [
+  {
+   "q": "smd-23dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 0,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "triangle"
+      ],
+      "cols": {
+       "circle": "green",
+       "triangle": "orange"
+      },
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 0,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "triangle"
+      ],
+      "cols": {
+       "circle": "green",
+       "triangle": "orange"
+      },
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "5>Teacher words</h5><p>“Circle, triangle, again and again. It is a pattern.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  }
+ ],
  "pk-copy-2-d-shape-pictures": [
   {
    "q": "smd-22dec exit-0",
@@ -57418,6 +58634,106 @@
    ],
    "pre": "iv><h5>Teacher words</h5><p>“Red, blue repeats. The 5th cube should be red.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 2,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "red",
+       "blue"
+      ],
+      "len": 7
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 2,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "red",
+       "blue"
+      ],
+      "len": 7
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "ue. The blue comes next.” The same part repeats, so we know what comes next.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AABB",
+      "items": "objects",
+      "blanks": 2,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AABB",
+      "items": "shapes",
+      "things": [
+       "ball",
+       "block"
+      ],
+      "cols": {
+       "block": "red"
+      },
+      "len": 9
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AABB",
+      "items": "shapes",
+      "blanks": 2,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AABB",
+      "items": "shapes",
+      "things": [
+       "ball",
+       "block"
+      ],
+      "cols": {
+       "block": "red"
+      },
+      "len": 9
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "ck. The ball comes next.” The same part repeats, so we know what comes next.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-copy-and-continue-simple-patterns": [
@@ -57480,6 +58796,130 @@
    ],
    "pre": "iv><h5>Teacher words</h5><p>“My copy is the same: red, yellow, red, yellow.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "blanks": 1,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "date",
+       "banana"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 1,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "date",
+       "banana"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "ana. The date comes next.” It goes again and again, so we know what is next.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "smd-23dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "blanks": 1,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "cat",
+       "dog"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 1,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "cat",
+       "dog"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": " dog. The cat comes next.” It goes again and again, so we know what is next.</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
+  },
+  {
+   "q": "smd-23dec youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "repeats": 2,
+      "blanks": 2,
+      "items": "objects"
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "ball",
+       "car"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "div><h5>Teacher words</h5><p>“The pattern is ball, car. The car comes next.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-create-own-maps-and-plans-from-story-situations": [
@@ -58470,6 +59910,26 @@
      },
      "new": null,
      "why": "copying colors in order: towers of plain cubes do not show it"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 0,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "red",
+       "yellow"
+      ],
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
     }
    ],
    "pre": "/div><h5>Teacher words</h5><p>“Copy means the same color in the same place.”</p></details>",
@@ -58559,6 +60019,165 @@
    ],
    "pre": "ot;: 3}]\"></div><h5>Teacher words</h5><p>“2 easy pictures, again and again.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec ido-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "blanks": 0,
+      "mistake": 5,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "mistake": 5,
+      "things": [
+       "ball",
+       "car"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 0,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "ball",
+       "car"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 5,
+      "mistake": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "h5>Teacher words</h5><p>“After car comes ball. Car, car breaks the pattern.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 2,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "ball"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 3
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "blanks": 2,
+      "repeats": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "ball"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 3
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "</div><h5>Teacher words</h5><p>“Star, ball, star ... after star comes ball.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "blanks": 0,
+      "mistake": 5,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "mistake": 5,
+      "things": [
+       "apple",
+       "banana"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "blanks": 0,
+      "repeats": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "apple",
+       "banana"
+      ],
+      "len": 5,
+      "mistake": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "cher words</h5><p>“After banana comes apple. Banana, banana is the mistake.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-create-sorting-rules": [
@@ -61938,6 +63557,167 @@
    ],
    "pre": ", 3]}]\"></div><h5>Teacher words</h5><p>“The cube has flat faces. It stacks.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "objects",
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "ball",
+       "car"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 7
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "colors",
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABB",
+      "items": "shapes",
+      "things": [
+       "ball",
+       "car"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 7
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "actions": [
+       "clap",
+       "stamp",
+       "stamp"
+      ],
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABB",
+      "things": [
+       "ball",
+       "car"
+      ],
+      "cols": {
+       "ball": "yellow"
+      },
+      "len": 7,
+      "actions": [
+       "ball",
+       "car"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "</div><h5>Teacher words</h5><p>“Ball, car, car. After the ball comes a car.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "objects",
+      "repeats": 2,
+      "blanks": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "apple",
+       "banana",
+       "pear"
+      ],
+      "len": 8
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "colors",
+      "repeats": 2,
+      "blanks": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "ABC",
+      "items": "shapes",
+      "things": [
+       "apple",
+       "banana",
+       "pear"
+      ],
+      "len": 8
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "actions": [
+       "clap",
+       "stamp",
+       "tap"
+      ],
+      "repeats": 2,
+      "blanks": 3
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "ABC",
+      "things": [
+       "apple",
+       "banana",
+       "pear"
+      ],
+      "len": 8,
+      "actions": [
+       "apple",
+       "banana",
+       "pear"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "div><h5>Teacher words</h5><p>“Apple, banana, pear. After banana comes pear.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-identify-units-of-repeating-patterns": [
@@ -62911,6 +64691,381 @@
    ],
    "pre": "y&quot;]}]\"></div><h5>Teacher words</h5><p>“Down is heavier. Up is lighter.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "repeats": 3,
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "blue",
+       "yellow"
+      ],
+      "len": 7
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 3,
+      "blanks": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "blue",
+       "yellow"
+      ],
+      "len": 7,
+      "actions": [
+       "blue",
+       "yellow"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "iv><h5>Teacher words</h5><p>“Blue, yellow repeats. After blue comes yellow.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-2",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "repeats": 4,
+      "blanks": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "red",
+       "green"
+      ],
+      "len": 5,
+      "next": 3
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "repeats": 4,
+      "blanks": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "red",
+       "green"
+      ],
+      "len": 5,
+      "next": 3
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 4,
+      "blanks": 3
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "red",
+       "green"
+      ],
+      "len": 5,
+      "next": 3,
+      "actions": [
+       "red",
+       "green"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "r words</h5><p>“The pattern keeps going on the next row: green, red, green.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "repeats": 3,
+      "blanks": 0
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "moon"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 3,
+      "show": "letters"
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "show": "letters",
+      "things": [
+       "star",
+       "moon"
+      ],
+      "len": 6,
+      "actions": [
+       "star",
+       "moon"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "repeats": 3,
+      "blanks": 0
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "moon"
+      ],
+      "len": 6
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "<h5>Teacher words</h5><p>“Star, moon repeats. This is a star, moon pattern.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec youdo-0",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "repeats": 2,
+      "blanks": 1
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "triangle"
+      ],
+      "cols": {
+       "circle": "green",
+       "triangle": "orange"
+      },
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "repeats": 2,
+      "blanks": 1,
+      "mistake": 3
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "circle",
+       "triangle"
+      ],
+      "cols": {
+       "circle": "green",
+       "triangle": "orange"
+      },
+      "len": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2,
+      "show": "letters"
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "show": "letters",
+      "things": [
+       "circle",
+       "triangle"
+      ],
+      "cols": {
+       "circle": "green",
+       "triangle": "orange"
+      },
+      "len": 4,
+      "actions": [
+       "circle",
+       "triangle"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "iv><h5>Teacher words</h5><p>“Circle, triangle repeats. That is the pattern.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "repeats": 2,
+      "blanks": 4
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "heart"
+      ],
+      "cols": {
+       "heart": "pink"
+      },
+      "len": 4,
+      "next": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "repeats": 2,
+      "blanks": 4
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "heart"
+      ],
+      "cols": {
+       "heart": "pink"
+      },
+      "len": 4,
+      "next": 4
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2,
+      "blanks": 4
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "star",
+       "heart"
+      ],
+      "cols": {
+       "heart": "pink"
+      },
+      "len": 4,
+      "next": 4,
+      "actions": [
+       "star",
+       "heart"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "></div><h5>Teacher words</h5><p>“Star, heart repeats. Same order each time.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-recognise-and-name-3-d-shapes": [
@@ -63344,6 +65499,59 @@
    ],
    "pre": ": true}]\"></div><h5>Teacher words</h5><p>“1 counter for each clap: 2 claps.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "star",
+       "flower"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "star",
+       "flower"
+      ],
+      "len": 5,
+      "actions": [
+       "star",
+       "flower"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": " 2}]\"></div><h5>Teacher words</h5><p>“Star, flower repeats. Next is flower.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],
  "pk-represent-4-and-5": [
@@ -65019,6 +67227,79 @@
     }
    ],
    "pre": "rcle&quot;]}]\"></div><h5>Teacher words</h5><p>“Round all the way: a circle.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  },
+  {
+   "q": "smd-23dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "objects",
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "apple",
+       "banana"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "actions": [
+       "clap",
+       "stamp"
+      ],
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "actionpattern",
+      "pattern": "AB",
+      "things": [
+       "apple",
+       "banana"
+      ],
+      "len": 5,
+      "actions": [
+       "apple",
+       "banana"
+      ]
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    },
+    {
+     "old": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "colors",
+      "repeats": 2,
+      "blanks": 2
+     },
+     "new": {
+      "k": "patternmaker",
+      "pattern": "AB",
+      "items": "shapes",
+      "things": [
+       "apple",
+       "banana"
+      ],
+      "len": 5
+     },
+     "why": "the same colors, shapes and length as the problem's own picture"
+    }
+   ],
+   "pre": "lanks&quot;: 2}]\"></div><h5>Teacher words</h5><p>“After apple comes banana.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   }
  ],

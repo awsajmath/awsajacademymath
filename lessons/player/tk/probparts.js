@@ -368,7 +368,16 @@
       m = W.match(/^(\d) tens\. Count in 10s\.$/); if (m) return [{ x: `${m[1]} tens`, t: 'How many?', n: [], v: [m[1] * 10], a: String(m[1] * 10), lead: 'Count the tens.', fin: '' }];
       m = /^Match each double/.test(W) && all(K, 'Double (\\d+) → (\\d+ \\+ \\d+)'); if (m && m.length > 1) return m.map(x => sum(x[2], `${x[2]} is Double ${b(x[1])}.`, { set: [{ n: 2 * x[1], layout: 'domino', parts: [+x[1], +x[1]] }] }));
       if (/remainder of 1 when you divide by 5/.test(W)) return [sum('1 × 5', `Then 1 more is 6. Numbers that end in ${b(6)} have 1 left: ${b('4,326')}.`), sum('2 × 5', `Then 1 more is 11. Numbers that end in ${b(1)} have 1 left: ${b('6,781')} and ${b('3,551')}.`)];
+      // A: 3/4 of a number is 30. B: 5/6 of a number is 30. Which whole is greater?
+      m = /Which whole is greater/.test(W) && all(W, '([A-D]): (\\d+)/(\\d+) of a number is (\\d+)'); if (m && m.length === 2) { const L = m.map(x => ({ n: x[1], q: [+x[2], +x[3], +x[4]], T: x[4] / x[2] * x[3] })), z = L[0].T > L[1].T ? L[0] : L[1], y = z === L[0] ? L[1] : L[0]; return L.every(l => Number.isInteger(l.q[2] / l.q[0])) && L[0].T !== L[1].T ? L.map((l, i) => ({ x: `${l.n}: ${l.q[0]}/${l.q[1]}`, t: `${l.q[0]}/${l.q[1]} of a number is ${l.q[2]}. Find the whole.`, n: l.q, v: [l.T], a: String(l.T), lead: '', fin: i ? `${z.T} is more than ${y.T}. ${b(z.n)} is greater.` : '', set: [k === 'barbuilder' ? { story: `${l.q[0]}/${l.q[1]} of a number is ${l.q[2]}. Find the whole.`, target: { mode: 'equal', groups: l.q[1], each: l.q[2] / l.q[0], total: '?', answer: l.T } } : k === 'barmodel' ? { groups: l.q[1], each: l.q[2] / l.q[0], answer: l.T } : { total: l.q[2], groups: l.q[1] }] })) : null; }
       return null; }),
   ];
-  window.AwsajProbParts = { rules: Q => { const out = []; RULES.forEach(r => { let L = null; try { L = few(r(Q)); } catch (e) { L = null; } if (L) out.push(L); }); return out; } };
+  // the closing line of a problem that a rule above only works out: what the sum tells us about the question
+  const CLOSE = [
+    Q => { const m = Q.W.match(/^Is (\d+) × (\d+) more or less than ([\d,]+)\?/); if (!m) return ''; const T = num(m[3]), v = m[1] * m[2], up = [m[1], m[2]].map(n => Math.round(n / 10) * 10); if (up[0] * up[1] !== T || v === T) return ''; const less = +m[1] < up[0] && +m[2] < up[1], more = +m[1] > up[0] && +m[2] > up[1]; return less || more ? `${m[1]} and ${m[2]} are both ${less ? 'smaller' : 'greater'}. So ${m[1]} × ${m[2]} is ${b(less ? 'less' : 'more')} than ${m[3]}.` : ''; },
+    Q => { const m = /How much more fills the whole\?/.test(Q.W) && Q.K.match(/Not shaded: \d+ tenths = (0\.\d)/); return m ? `${m[1] === '0.1' ? '1 tenth is' : `${m[1] * 10} tenths are`} not shaded: ${b(m[1])}. Together they make ${b(1)} whole.` : ''; },
+    Q => /sum of 2 odd numbers is even/.test(Q.W) && /^always/i.test(Q.K) ? `The 2 odd ones make a pair. The sum is ${b('always')} even.` : '',
+  ];
+  window.AwsajProbParts = { rules: Q => { const out = []; RULES.forEach(r => { let L = null; try { L = few(r(Q)); } catch (e) { L = null; } if (L) out.push(L); });
+    const end = CLOSE.reduce((t, f) => { try { return t || f(Q); } catch (e) { return t; } }, ''); if (end) out.forEach(L => { const z = L[L.length - 1]; if (!z.fin) L[L.length - 1] = Object.assign({}, z, { fin: end }); }); return out; } };
 }());

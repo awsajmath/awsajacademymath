@@ -5,7 +5,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3], DIR = path.join(__dirname, '../../../..');
 const SL = fs.readdirSync(DIR).filter(d => fs.existsSync(path.join(DIR, d, 'mastery.js')) && /^(pk|k|g\d)-/.test(d) && (!ONLY || d.startsWith(ONLY)));
 let ok = 0, bad = 0; const no = (t, m) => { bad++; console.log('  ✗', t, m); }, yes = () => { ok++; };
-const core = s => String(s).replace(/^No\. .*= ([\d,]+)\..*$|^Yes\. .*= ([\d,]+)\.$/, '$1$2').replace(/^QR /, '').split(' ')[0];
+const core = s => { s = String(s).replace(/^No\. .*?= ([^=]+?)\. .*$|^Yes\. .*= (.*)\.$/, '$1$2').replace(/^QR /, ''); return (s.match(/^(\d+ )?\d+\/\d+/) || [s.split(' ')[0]])[0]; };   // 1 2/5 L -> 1 2/5
 async function lesson(b, l) {
   const w = {}; new Function('window', fs.readFileSync(path.join(DIR, l, 'mastery.js'), 'utf8'))(w);
   const M = w.MASTERY, P = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).map((p, i) => ({ q: 'mastery-' + (i + 1), a: core(p.atext), t: p.text, tools: p.tools }));
@@ -58,8 +58,9 @@ async function lesson(b, l) {
     for (let i = 0; i < want.length; i++) {
       if (q() !== want[i]) { bad.push(`stop ${i + 1} is ${q()}, not ${want[i]}`); break; }
       if (!LESSON.guideProblems[want[i]]) bad.push(want[i] + ': no teacher note');
-      if (want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle(); await sl(500);
-        const c = [...document.querySelectorAll('#sheet iframe.hframe')].map(f => f.contentDocument.querySelector(`[data-q="${want[i]}"] .mg-note, [data-q="${want[i]}"] [data-mg-rev]`)).find(Boolean); if (!c) bad.push(want[i] + ': Show answer writes nothing'); AwsajPlayer.answer.toggle(); }
+      if (want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle();
+        const find = () => [...document.querySelectorAll('#sheet iframe.hframe')].map(f => f.contentDocument.querySelector(`[data-q="${want[i]}"] .mg-note, [data-q="${want[i]}"] [data-mg-rev]`)).find(Boolean); let c; for (let t = 0; t < 50 && !(c = find()); t++) await sl(100); // a busy computer can need more than half a second
+        if (!c) bad.push(want[i] + ': Show answer writes nothing'); AwsajPlayer.answer.toggle(); }
       [...document.querySelectorAll('button')].find(x => x.offsetWidth && x.innerText.trim() === 'Next').click(); await sl(150);
     }
     return bad;

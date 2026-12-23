@@ -167,7 +167,7 @@ for p, g in zip(L["youdo"], [
         tell="“Change a cube, not a stick.”", watch="Writing 28 or 48. Response: “1 cube, not 1 stick.”"),
     _gd(point="★★ No picture: count on or back one.", ell="Read each line aloud. Students say it before writing.", tier2="Give a 0 to 50 track to step on.",
         steps="1. Read: more or less? 2. More: say the next number. 3. Less: say the number before.", tell="“Look out for 10: the tens digit changes.”",
-        watch="1 less than 10 is 19 or 0. Response: “10, back 1: 9.”"),
+        watch="1 less than 41 is 42 or 30. Response: “41, back 1: 40.”"),
     _gd(point="★★★ A missing start: step the other way.", ell="Read “1 more than ___ is 24” as “What number has 24 after it?”", tier2="Use the track: find 24 and step back.",
         steps="1. Find the number you know on the track. 2. “1 more than ___ is 24”: step left, 23. 3. “1 less than ___ is 27”: step right, 28.",
         tell="“Start at the number you know. Step the other way.”", watch="Writing 25 for the first one. Response: “Which number has 24 after it?”",

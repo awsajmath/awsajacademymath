@@ -13,12 +13,14 @@
   {"n": 11, "say": "Say the pattern out loud.", "ask": "What comes after the rectangle?", "look_for": {"right": "square, triangle", "mistake": "Draws triangle, square: swaps the order."}},
   {"n": 12, "say": "Check each shape in the pattern.", "ask": "Is shape E a cone?", "look_for": {"right": "E: a pyramid, not a cone.", "mistake": "Circles B: mixes up the cone and the pyramid."}},
   {"n": 13, "say": "Look at the sizes in the pattern.", "ask": "What comes after small, small?", "look_for": {"right": "big circle", "mistake": "Circles small circle: repeats the last size."}},
-  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What comes next?", "look_for": {"right": "1: rectangle · 2: sphere · 3: circle (hexagons are 1st, 3rd, 5th...; circles are 2nd, 4th, 6th, 8th, 10th)", "mistake": "Counts to the 10th and loses count."}},
-  {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "Which shapes are in the even places?", "look_for": {"right": "1: rectangle · 2: sphere · 3: circle (hexagons are 1st, 3rd, 5th...; circles are 2nd, 4th, 6th, 8th, 10th)", "mistake": "Writes hexagon for the 10th shape."}},
-  {"n": 16, "say": "Show me what you learned today on your own.", "ask": "What comes next?", "look_for": {"right": "1: circle · 2: cone (positions 1, 4, 7, 10 are cones)", "mistake": "Counts to the 10th and loses count."}},
-  {"n": 17, "say": "Point to each solid as you say it.", "ask": "What comes after the sphere?", "look_for": {"right": "cube", "mistake": "Circles sphere, repeating the last shape."}},
-  {"n": 18, "say": "Find where the pattern starts again.", "ask": "What is the repeating part?", "look_for": {"right": "triangle, triangle, square", "mistake": "Circles only triangle, square."}},
-  {"n": 19, "say": "Look at which way the triangle points.", "ask": "Which way does the next triangle point?", "look_for": {"right": "a triangle pointing down", "mistake": "Draws the triangle pointing up."}},
-  {"n": 20, "say": "All are squares, so look at the color.", "ask": "What color comes next?", "look_for": {"right": "blue", "mistake": "Circles red, repeating the last color."}},
-  {"n": 21, "say": "Check the whole row, not just the start.", "ask": "Which row goes cylinder, pyramid, pyramid?", "look_for": {"right": "B", "mistake": "Picks a row that only starts right."}}
+  {"n": 14, "say": "Say the pattern aloud before you draw.", "ask": "What comes after a circle?", "look_for": {"right": "rectangle", "mistake": "Draws a circle."}},
+  {"n": 15, "say": "Say the pattern.", "ask": "What comes after a cylinder?", "look_for": {"right": "sphere", "mistake": "Circles cone (copies the next shape)."}},
+  {"n": 16, "say": "Keep the pattern going in your head to the 10th.", "ask": "Which shape is 2nd, 4th and 6th?", "look_for": {"right": "circle (hexagons are 1st, 3rd, 5th...; circles are 2nd, 4th, 6th, 8th, 10th)", "mistake": "Answers hexagon."}},
+  {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "Which shapes are in the even places?", "look_for": {"right": "1: rectangle · 2: sphere · 3: circle (hexagons are 1st, 3rd, 5th...; circles are 2nd, 4th, 6th, 8th, 10th)", "mistake": "Writes hexagon for the 10th shape."}},
+  {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What comes next?", "look_for": {"right": "1: circle · 2: cone (positions 1, 4, 7, 10 are cones)", "mistake": "Counts to the 10th and loses count."}},
+  {"n": 19, "say": "Point to each solid as you say it.", "ask": "What comes after the sphere?", "look_for": {"right": "cube", "mistake": "Circles sphere, repeating the last shape."}},
+  {"n": 20, "say": "Find where the pattern starts again.", "ask": "What is the repeating part?", "look_for": {"right": "triangle, triangle, square", "mistake": "Circles only triangle, square."}},
+  {"n": 21, "say": "Look at which way the triangle points.", "ask": "Which way does the next triangle point?", "look_for": {"right": "a triangle pointing down", "mistake": "Draws the triangle pointing up."}},
+  {"n": 22, "say": "All are squares, so look at the color.", "ask": "What color comes next?", "look_for": {"right": "blue", "mistake": "Circles red, repeating the last color."}},
+  {"n": 23, "say": "Check the whole row, not just the start.", "ask": "Which row goes cylinder, pyramid, pyramid?", "look_for": {"right": "B", "mistake": "Picks a row that only starts right."}}
  ]}

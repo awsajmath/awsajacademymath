@@ -259,6 +259,8 @@
        stays for a plain ÷ and a fraction of an amount. */
     demo(ctx, P) {
       if (!ctx.start) return null; P = P || {};
+      // 2/7 of a number is 20: the 20 is shared into 2 parts, never into 7
+      if (window.AwsajArr && /(?<![\d/])[2-9]\/\d+ of a number is/i.test(String(P.text || ''))) { const w = window.AwsajArr.more(P, { look: 'plates' }); if (w && w.kind === 'whole') return w; }
       const ARR = window.AwsajArr, S0 = JSON.parse(ctx.start), T0 = S0.big ? S0.bigT : S0.items.length;
       const R = S0.mode === 'group' ? Math.floor(T0 / S0.E) : S0.G, C = S0.mode === 'share' ? Math.floor(T0 / S0.G) : S0.E;
       let G = null; try { G = ARR && R >= 1 && C >= 1 ? ARR.goal(P, R, C, R * C, { N: T0 }) : null; } catch (e) { G = null; }

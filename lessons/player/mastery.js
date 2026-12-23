@@ -91,6 +91,8 @@
   });
   M.exit.forEach(p => problem(p, 'On your own', null, true));
   stage.insertAdjacentHTML('beforeend', html.join(''));
+  // lessons/<slug>/#mastery opens the lesson on its Mastery part (player.js reads the slide from the address)
+  if (/^#mastery\b/.test(location.hash)) history.replaceState(history.state, '', '#slide=' + ([...document.querySelectorAll('#stage section')].findIndex(x => x.dataset.ms) + 1));
   // the chart fills its slide: as big as its width and height allow, set when the slide first shows
   if (window.ResizeObserver) {
     const ro = new ResizeObserver(es => es.forEach(({ target: w }) => { const c = w.firstElementChild; if (!w.clientHeight) return;

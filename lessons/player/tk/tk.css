@@ -461,6 +461,7 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-bar.wy-short3b .wy-bl .wy-b .ic, .wy-bar.wy-short3b .wy-bl .wy-eye svg { display: none; }   /* last before a second row */
 .wy-bar.wy-short3b .wy-bl .wy-b, .wy-bar.wy-short3b .wy-bl .wy-eye { padding: 0 9px; } .wy-bar.wy-short3b .wy-bl { gap: 6px; }
 /* still too wide (a narrow tab): the bar takes two rows (a tab has height to spare) */
+.wy-bar.wy-short3c { gap: 6px; padding-left: 8px; padding-right: 8px; } .wy-bar.wy-short3c .wy-bl :is(.wy-b, .wy-eye) { padding: 0 5px; min-width: 60px; } .wy-bar.wy-short3c .wy-bl, .wy-bar.wy-short3c .wy-br { gap: 5px; }
 .wy-bar.wy-short4 { flex-wrap: wrap; }
 /* a narrow bar: hidden Answer / Steps give their room back (they hold their place only where there is room) */
 @container wybar (max-width: 560px) { .wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; }
