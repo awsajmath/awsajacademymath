@@ -213,10 +213,30 @@
       const lay = document.createElement('div'); lay.className = 'mw-lay'; const w = W(); Object.assign(lay.style, { left: w[0] / sp.offsetWidth * 100 + '%', top: w[1] / sp.offsetHeight * 100 + '%', width: w[2] / sp.offsetWidth * 100 + '%', height: w[3] / sp.offsetHeight * 100 + '%' });
       lay.innerHTML = '<span class="mw-fr" hidden></span>' + D.p[i].map((_, j) => `<button type="button" class="mw-n" data-i="${i}" data-j="${j}" style="left:${(D.c ? D.c[i][j][0] : D.at[i][j][0] + D.n[0] - (j > 8 ? D.n[2] || 0 : 0)) * 100}%;top:${(D.c ? D.c[i][j][1] : D.at[i][j][1] + D.n[1]) * 100}%" aria-label="Steps for problem ${esc(nm(j, i))}">${esc(nm(j, i))}</button>`).join('');
       sp.append(lay);
-      lay.addEventListener('click', e => { const b = e.target.closest('.mw-n'); if (b) { pick(+b.dataset.i, +b.dataset.j); A().activate && A().activate('guide'); } });
+      lay.addEventListener('click', e => { const b = e.target.closest('.mw-n'); if (b) { e.stopPropagation(); tap(+b.dataset.i, +b.dataset.j); } });
     });
     function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; if (on) { const a = D.at[pg][cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
       sp.querySelectorAll('.mw-n').forEach((b, j) => b.classList.toggle('on', on && j === cur)); }); }
+    // the hand on a problem: a click anywhere in its box opens it, not only on its number (a pen writes there, and a drag moves the page)
+    const under = e => { const sp = e.target.closest && e.target.closest('.spage'), lay = sp && sp.querySelector('.mw-lay'); if (!lay || document.body.classList.contains('inking') || /\bmg-(color|answer)\b/.test(document.body.className)) return null;
+      const i = [...document.querySelectorAll('.spage')].indexOf(sp), b = lay.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
+      const L = (D.at[i] || []).map((a, j) => [j, a]).filter(([, a]) => x >= a[0] && x <= a[0] + a[2] && y >= a[1] && y <= a[1] + a[3]).sort((p, q) => p[1][2] * p[1][3] - q[1][2] * q[1][3]);
+      return L.length && D.p[i][L[0][0]] ? [i, L[0][0]] : null; };
+    const sheet = document.getElementById('sheet'); let from = null;
+    sheet.addEventListener('pointerdown', e => { from = [e.clientX, e.clientY]; }, true);
+    sheet.addEventListener('click', e => { if (from && Math.hypot(e.clientX - from[0], e.clientY - from[1]) > 8) return; const h = under(e); if (h) tap(...h); });
+    sheet.addEventListener('pointermove', e => { if (!e.buttons) sheet.classList.toggle('mw-over', !!under(e)); });
+    /* the problem goes into the tool that is open, or into Steps when that tool is not one of the problem's own (Tim, 23 Dec) */
+    function tap(i, j) { const tool = A().S && !A().S.collapsed && /^tool:/.test(A().S.active) ? A().W[A().S.active.slice(5)] : null;
+      pick(i, j); if (A().W) Object.values(A().W).forEach(w => { if (w.where !== 'tab') load(w); }); if (!(tool && load(tool)) && A().activate) A().activate('guide'); }
+    const seen = new WeakMap(), now = () => [pg, cur, pt].join();   // the problem each open tool shows
+    function load(w) {
+      const TK = root.AwsajTK, d = TK && TK.defs[w.k], t = M && M.mine && M.tools.find(t => t.k === w.k || d && TK.defs[t.k] === d); if (!t) return false;
+      A().openTool(Object.assign({}, t)); seen.set(w.el, now()); return true;
+    }
+    // a tool tab opened again after another problem was picked, or after a page turn
+    function fresh() { const w = A().S && A().W && /^tool:/.test(A().S.active) && !A().S.collapsed && A().W[A().S.active.slice(5)]; if (!w || !w.el) return;
+      if (seen.has(w.el) && seen.get(w.el) !== now()) load(w); seen.set(w.el, now()); }
     // the tools read the problem's words and answer from here (tk.js probEl), so that they can show it step by step; never on the screen
     function tell() { const w = M && (M.w || { html: M.line(false), ans: M.ans }), d = w && document.createElement('div'); if (d) { d.innerHTML = (w.html || esc(w.text)) + (w.ans == null || w.ans === '' ? '' : ` <div class="answer">Answer: ${esc(w.ans)}</div>`); } root.AwsajSheetProblem = d || null; }
     /* a tool with no Show me for this problem shows our own steps (tk.js replan): the tool's own picture first (the real thing), then our pictures.
@@ -270,7 +290,7 @@
       else if (b.dataset.t) A().openTool(Object.assign({}, M.tools[+b.dataset.t]));
       else if (b.dataset.g) { const g = +b.dataset.g; if (g > 0 && k < M.steps.length - 1) { k++; draw(); } else if (g > 0) next(); else if (k) { k--; draw(); } else if (cur || pt) { prev(); if (!tool) { k = Math.max(0, M.steps.length - 1); draw(); } } }
     });
-    const tick = () => { tabName(); marks(); const p = api.page(); if (p !== pg && document.querySelector('.mw-n')) pick(p, D.p[p] && D.p[p].length ? 0 : -1); };
+    const tick = () => { tabName(); marks(); const p = api.page(); if (p !== pg && document.querySelector('.mw-n')) pick(p, D.p[p] && D.p[p].length ? 0 : -1); fresh(); };
     setInterval(tick, 250); tick();
     if (A().activate) A().activate('guide');
     return true;
