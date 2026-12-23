@@ -1056,6 +1056,12 @@
     // an MW4K sheet's problem that this tool has no Show me for: the sheet's own steps (lessons/sheet/steps.js)
     if (!(p && Array.isArray(p.steps) && p.steps.length)) p = own();
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
+    // set-up field ex: the problem has no numbers, so the steps use an example and say so. ex: { say: the first step's words, eq: [question, answer] } or 1
+    const ex = ctx.dplan && ctx.loaded && ctx.loaded.ex;
+    if (ex) {
+      const z = p.steps[0], w = ex.say || z.say, D0 = p.steps.D0; p.steps = [Object.create(z, { say: { value: /^For example/.test(w) ? w : `<b>For example:</b> ${w}`, enumerable: true } })].concat(p.steps.slice(1)); if (D0) p.steps.D0 = D0;
+      if (ex.eq) p.eq = d => `${window.AwsajTK.EQ.op(ex.eq[0])}${window.AwsajTK.EQ.a(ex.eq[1], d)}`;
+    }
     // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
