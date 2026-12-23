@@ -122,7 +122,7 @@ const CASES = [
   ["doublenumberline", "cmp", "g2-units-of-time:ido-2", ["C", "A", "B"], 1],
   ["doublenumberline", "ratio", "g5-proportion-problems:ido-2", ["100", "100 g"], 1],
   ["zoomline", "round", "g3-11-times-table-and-division-facts:warm-2", ["70"], 1],
-  ["zoomline", "near", "g3-round-to-the-nearest-whole-number:youdo-3", ["4.6", "5.4"], 1],
+  ["zoomline", "zone", "g3-round-to-the-nearest-whole-number:youdo-3", ["4.6", "5.4"], 1],
   ["numbertrack", "both", "pk-continue-patterns-beyond-10-14-20:wedo-1", ["15", "17"], 1],
   ["numbertrack", "place", "g1-10s-and-1s-on-the-number-line-to-100:exit-1", ["59", "50", "60"], 1]
 ].filter(c => (!process.env.ONLY || c[0] === process.env.ONLY) && (!process.env.KIND || c[1] === process.env.KIND) && (!process.env.NEW || c[4]));
