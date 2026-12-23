@@ -16627,27 +16627,72 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
      for 2 numbers a line from each dot to its partner, the dots with no partner ringed. The last step asks; no step names
      which number is greater. */
   const CS_COL = [RED, BLUE, '#2E7D32', '#6A1B9A'];
-  const csX = (j, x0) => x0 + j * 26 + Math.floor(j / 5) * 10;   // dot j in a row, a gap after each 5
-  // rows of dots, one per number, lined up at the left; o.match: lines between the 2 rows' partners; o.ring: ring the dots with no partner
-  function csRows(ns, o) {
-    o = o || {}; const LW = 76, x0 = LW + 22, RH = o.match ? 92 : 64, mx = Math.max(...ns, 1);
-    const W = csX(mx - 1, x0) + 34, H = 20 + ns.length * RH - (o.match ? 28 : 0) + 10; let s = '';
-    const yOf = i => 40 + i * RH;
-    if (o.match && ns.length === 2) { const m = Math.min(ns[0], ns[1]);
-      for (let j = 0; j < m; j++) s += `<line x1="${csX(j, x0)}" x2="${csX(j, x0)}" y1="${yOf(0) + 12}" y2="${yOf(1) - 12}" stroke="${MUTE}" stroke-width="2.4"/>`; }
-    ns.forEach((n, i) => { const y = yOf(i), col = CS_COL[i % CS_COL.length];
-      s += box(LW / 2 + 4, y, n, col, 26);
-      for (let j = 0; j < n; j++) s += `<circle cx="${csX(j, x0)}" cy="${y}" r="10" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`; });
-    if (o.ring && ns.length === 2 && ns[0] !== ns[1]) { const big = ns[0] > ns[1] ? 0 : 1, a = Math.min(...ns), b = Math.max(...ns), y = yOf(big);
-      s += `<rect x="${csX(a, x0) - 14}" y="${y - 17}" width="${csX(b - 1, x0) - csX(a, x0) + 28}" height="34" rx="17" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
-    return svg(W, H, s);
+  // One frame for every step: a row of dots for each number, partners joined, the dots with no partner counted, and one answer line under them
+  // (the cards to circle, "7 ? 4", the words, or the places of an order). q: {kind, ns, pairs, names, dir, ask}; s: one state of cmpStates.
+  function cmpScene(q, s) {
+    const ns = s.ns, mx = Math.max(...ns, 1), W = 800, x0 = 150, d = mx > 10 ? 30.5 : 56, r = mx > 10 ? 12.5 : 20, gp = mx > 10 ? 8 : 14, X = j => x0 + j * d + Math.floor(j / 5) * gp, k3 = ns.length > 2, RH = k3 ? 230 / ns.length : 100, Y = i => (k3 ? RH / 2 + 6 : 52) + i * RH;
+    const F = z => (+z).toFixed(1), tour = s.tour || [], T = (k, x, y, w, h) => tour.map((z, i) => z === k ? fdpG(i, F(x), F(y), F(w), F(h)) : '').join(''), names = s.names || []; let g = '';
+    if (s.track) { const c = 37, lo = 1; for (let v = lo; v <= 20; v++) { const x = 28 + (v - lo) * c, on = ns.includes(v); g += `<rect x="${x}" y="90" width="${c}" height="52" fill="${on ? '#FFE08A' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>` + txt(x + c / 2, 117, v, { size: 21 }) + T('t' + v, x + 2, 92, c - 4, 48); } g += s.path ? `<path d="M${28 + (Math.min(...ns) - .5) * c} 78V62H${28 + (Math.max(...ns) - .5) * c}V78" fill="none" stroke="${GOLD}" stroke-width="4"/>` : ''; }
+    else if (s.tower) { const c = Math.min(24, 200 / mx), base = 224; g += `<line x1="230" x2="570" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`; ns.forEach((n, i) => { const x = 310 + i * 130; for (let j = 0; j < (s.rows === 0 ? 0 : n); j++) g += `<rect x="${x}" y="${F(base - (j + 1) * c)}" width="${c}" height="${F(c)}" fill="${CS_COL[i]}" stroke="${INK}" stroke-width="1.6"/>`; g += txt(x - 26, base - 18, n, { size: 28, fill: CS_COL[i] }) + T('r' + i, x - 2, base - n * c - 2, c + 4, n * c + 4); }); }
+    else ns.forEach((n, i) => { const y = Y(i), col = CS_COL[i % CS_COL.length], ty = names[i] ? y - 14 : y;
+      g += `<rect x="58" y="${F(ty - 21)}" width="52" height="42" rx="8" fill="#fff" stroke="${col}" stroke-width="3"/>` + txt(84, F(ty + 1), n, { size: 27, fill: col }) + (names[i] ? txt(84, F(y + 24), names[i], { size: 20, w: 600 }) : '') + T('n' + i, 60, ty - 19, 48, 38);
+      const vis = s.rows == null || i < s.rows ? n : 0; for (let j = 0; j < vis; j++) { const u = s.cnt && s.left === i && j >= Math.min(...ns), nr = u ? j - Math.min(...ns) : 0; g += `<circle cx="${F(X(j))}" cy="${F(y)}" r="${r}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; if (u) { const z = txt(F(X(j)), F(y + 1), nr + 1, { size: r * 1.15, fill: '#fff' }); g += s.cntNew ? fdpG(nr, F(X(j) - r), F(y - r), 2 * r, 2 * r) + fdpAt(nr, z) : z; } }
+      if (n) g += T('r' + i, X(0) - r - 2, y - r - 4, X(n - 1) - X(0) + 2 * r + 4, 2 * r + 8) + T('e' + i, X(n - 1) - r - 1, y - r - 1, 2 * r + 2, 2 * r + 2);
+      if (s.ten && n > 9) { g += `<rect x="${F(X(0) - r - 5)}" y="${F(y - r - 7)}" width="${F(X(9) - X(0) + 2 * r + 10)}" height="${2 * r + 14}" rx="10" fill="none" stroke="${GOLD}" stroke-width="3.5"/>` + T('x' + i, X(0) - r - 5, y - r - 7, X(9) - X(0) + 2 * r + 10, 2 * r + 14); if (n > 10) g += T('o' + i, X(10) - r - 2, y - r - 5, X(n - 1) - X(10) + 2 * r + 4, 2 * r + 10); } });
+    if (s.match && ns.length === 2) { const m = Math.min(...ns); for (let j = 0; j < m; j++) g += `<line x1="${F(X(j))}" x2="${F(X(j))}" y1="${F(Y(0) + r + 2)}" y2="${F(Y(1) - r - 2)}" stroke="${MUTE}" stroke-width="3"/>`;
+      if (s.ring && ns[0] !== ns[1]) { const b = ns[0] > ns[1] ? 0 : 1, n = ns[b], z = `<rect x="${F(X(m) - r - 7)}" y="${F(Y(b) - r - 7)}" width="${F(X(n - 1) - X(m) + 2 * r + 14)}" height="${2 * r + 14}" rx="${r + 7}" fill="none" stroke="${GOLD}" stroke-width="4"/>`; g += (s.cntNew ? fdpAt(n - m - 1, z) : z) + T('u', X(m) - r, Y(b) - r, X(n - 1) - X(m) + 2 * r, 2 * r); } }
+    // the answer line
+    const y = 292, cell = (x, w, t, on, dash) => `<rect x="${F(x - w / 2)}" y="${y - 25}" width="${F(w)}" height="50" rx="9" fill="#fff" stroke="${on ? BLUE : dash ? GOLD : INK}" stroke-width="${on ? 4 : 3}"/>` + txt(F(x), y + 1, t, { size: 30, w: 800, fill: on ? BLUE : t === '?' ? GOLD : INK }), at = (i, x, w) => T('c' + i, x - w / 2 + 2, y - 23, w - 4, 46);
+    const esc = z => z === '<' ? '&lt;' : z === '>' ? '&gt;' : z;
+    if (q.kind === 'pick') q.ns.forEach((n, i) => { const x = 400 + (i - (q.ns.length - 1) / 2) * 110; g += txt(x, y + 1, n, { size: 32, w: 800, fill: s.ans === n ? BLUE : INK }) + at(i, x, 64) + (s.ans === n ? `<path d="M${x - 34} ${y}a34 28 0 1 0 68 0a34 28 0 1 0 -68 0" fill="none" stroke="${BLUE}" stroke-width="4.5"/>` : ''); });
+    else if (q.kind === 'sign') q.pairs.forEach((p, i) => { const x = 400 + (i - (q.pairs.length - 1) / 2) * 250; g += txt(x - 66, y + 1, p[0], { size: 34, w: 800 }) + txt(x + 66, y + 1, p[1], { size: 34, w: 800 }) + cell(x, 56, s.sg ? esc(s.sg[i]) : '?', !!s.sg && s.ans != null, 1) + (i ? '' : at(0, x - 66, 56) + at(1, x + 66, 56)); });
+    else if (q.kind === 'words') g += txt(222, y + 1, `${q.pairs[0][0]} is`, { size: 30, anchor: 'end' }) + cell(345, 210, s.word || '?', !!s.word, 1) + txt(468, y + 1, q.pairs[0][1], { size: 30, anchor: 'start' });
+    else if (q.kind === 'story') g += (s.who ? txt(388, y + 1, `${s.who} has`, { size: 30, anchor: 'end' }) + cell(470, 130, s.word || '?', !!s.word, 1) : cell(400, 150, s.word || '?', !!s.word, 1));
+    else if (q.kind === 'order') { const L = q.ns.length; for (let i = 0; i < L; i++) { const x = 400 + (i - (L - 1) / 2) * 96, v = (s.put || [])[i]; g += cell(x, 70, v == null ? '' : v, s.ans != null, 0) + (v == null ? '' : at(i, x, 70)); } }
+    return svg(W, 330, g);
   }
+  // what each step's words have done so far -> one state a step
+  function cmpStates(q, all) {
+    const S = all.map(x => String(x).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\u00a0/g, ' ')), A = S.join(' '), L = S.length - 1, out = [], asc = q.ns.slice().sort((a, b) => a - b), want = q.dir && /great|bigg/.test(q.dir) ? asc.slice().reverse() : asc;
+    const nm = q.names || (/^([A-Z][a-z]+(?: [A-Z])?) is (\d+)\. ([A-Z][a-z]+(?: [A-Z])?) is (\d+)\./.exec(S[0]) || []).filter((z, i) => i === 1 || i === 3), rowsAt = S.findIndex(x => /\b(Draw|Line up|Make a row|Match the dots|Build|Find \d+ and)\b/.test(x));
+    let st = { ns: q.ns, names: nm, rows: rowsAt > 0 ? 0 : null, ten: /1 ten\b/.test(A), track: /number track/.test(A), tower: /Build \d+ cubes/.test(A), put: [], who: q.ask || ((/(?:Circle the word\. .*?([A-Z][a-z]+) has \.\.\.)/.exec(q.t || '') || [])[1]) };
+    if (st.ten || st.track) st.rows = null; if (st.who == null && q.kind === 'story' && !/same/.test(S[L])) st.who = (/So ([A-Z][a-z]+) has/.exec(S[L]) || [])[1];
+    S.forEach((x, k) => { const last = k === L, n = Object.assign({}, st, { tour: null, cntNew: false, put: st.put.slice() }), NN = (x.match(/\d+/g) || []).map(Number); let m;
+      if (last && !q.see) {
+        if (q.kind === 'pick') n.ans = want[0]; else if (q.kind === 'sign') { n.sg = q.pairs.map(p => p[0] > p[1] ? '>' : p[0] < p[1] ? '<' : '='); n.ans = 1; } else if (q.kind === 'words') n.word = q.pairs[0][0] > q.pairs[0][1] ? 'greater than' : q.pairs[0][0] < q.pairs[0][1] ? 'less than' : 'equal to';
+        else if (q.kind === 'story') n.word = /\bthe same\b/.test(x) ? 'same' : (/has (fewer|more)/.exec(x) || [])[1]; else if (q.kind === 'order') { n.put = want; n.ans = 1; } out.push(st = n); return; }
+      const pr = (m = /(?:Match the dots for|Draw) (\d+)(?: dots)? and (\d+)/.exec(x)) ? [+m[1], +m[2]] : null; if (pr && q.pairs.length > 1 && (pr[0] !== n.ns[0] || pr[1] !== n.ns[1])) { n.ns = pr; n.match = n.ring = n.cnt = false; }
+      const [a, b] = n.ns, two = n.ns.length === 2, big = a > b ? 0 : 1, sm = 1 - big, idx = v => n.ns.indexOf(v);
+      if (/\b(Draw|Line up|Make a row|Match the dots|Build)\b/.test(x) && !/^Draw a line/.test(x)) n.rows = null;
+      if (/Match|line from (each|the) top/.test(x)) n.match = true;
+      if (two && a !== b && !/Are any dots left/.test(x) && /no partner|Ring any/.test(x) && (/\d/.test(x) || /Ring any/.test(x) || /has|have/.test(x))) { n.match = n.ring = true; n.left = big; if (/\d/.test(x) && !/Ring any/.test(x) || /All/.test(x)) { n.cntNew = !st.cnt || st.ns !== n.ns; n.cnt = true; } }
+      else if (/Every dot has a partner/.test(x) || /same number of dots|more dots or fewer|row has more dots/.test(x)) { if (!n.match || st.match) n.tour = ['r0', 'r1']; n.match = n.match || /Every/.test(x); }
+      if (n.cntNew) { out.push(st = n); return; }
+      if (/^(The \d+ (?:row|tower)|The row (?:of|for) \d+)/.test(x)) { const v = NN[0], i = idx(v); n.tour = v ? ['r' + i].concat(n.tower || n.rows === 0 ? [] : ['n' + i]) : ['n' + i]; if (q.kind === 'order') { const p = want.indexOf(v); n.put[p] = v; } }
+      else if (/in between|goes between/.test(x)) { const v = NN[0]; n.tour = ['n' + idx(v)]; n.put[want.indexOf(v)] = v; }
+      else if (/^Which row is|right end|longest\?/.test(x) && !/^(Make|Draw)/.test(x)) n.tour = n.ns.map((v, i) => 'e' + i);
+      else if (/left over\?/.test(x)) n.tour = ['u', 'n' + big]; else if (/runs out first/.test(x)) n.tour = ['e' + sm, 'n' + sm];
+      else if (n.track) { n.tour = /later/.test(x) ? ['t' + NN[0]] : NN.slice(0, 2).map(v => 't' + v); if (/later/.test(x)) n.path = true; }
+      else if (n.ten) n.tour = /1 ten/.test(x) ? ['x0', 'x1'] : /ones/.test(x) ? (NN[0] === n.ns[1] % 10 ? ['o1', 'o0'] : ['o0', 'o1']) : ['n0', 'n1'];
+      else if (/Read the choices/.test(x)) n.tour = q.ns.map((v, i) => 'c' + i);
+      else if (/open side|sign faces/.test(x)) { n.tour = ['c' + big]; if (q.kind === 'sign' && (m = /\d+ ([<>=]) \d+/.exec(x))) { n.sg = [m[1]]; } }
+      else if (/^Start each|line the rows up/i.test(x)) n.tour = n.ns.map((v, i) => 'r' + i);
+      else if (/^They are equal|So they (are|have)/.test(x)) n.tour = ['r0', 'r1'];
+      else if (!n.tour && /(more|less|greater|fewer) than|^The card says|^Count the|^[A-Z][a-z]+(?: [A-Z])? is \d|^Read \d/.test(x)) n.tour = NN.filter(v => idx(v) >= 0).map((v, i, z) => 'n' + (a === b ? i : idx(v))).filter((z, i, c) => c.indexOf(z) === i);
+      else if (!n.tour && (m = /^([A-Z][a-z]+) has (more|fewer)/.exec(x))) n.tour = ['r' + Math.max(0, nm.indexOf(m[1]))]; else if (/no dots/.test(x) && a * b === 0 && !/Draw/.test(x)) n.tour = ['n' + (a === 0 ? 0 : 1)];
+      if (q.see && /^So /.test(x)) n.tour = n.ns.map((v, i) => (two ? 'r' : 'n') + i);
+      out.push(st = n); });
+    return out;
+  }
+  const cmpWrite = q => { let key = '', R = null; return (said, now, o) => { const k = o.all.join('|'); if (k !== key) { key = k; R = cmpStates(q, o.all); } return cmpScene(q, R[o.k]); }; };
+  const cmpOn = (q, L) => { const R = cmpStates(Object.assign({ see: true }, q), L.map(x => x.text)); return L.map((x, i) => ({ text: x.text, pic: () => cmpScene(q, R[i]) })); };
   // cube towers side by side on one base, a number box under each (and a name under that)
-  function csTowers(ns, names) {
+  function csTowers(ns, names, look, was) {   // look: a gold box goes to each tower in turn; was: the order before (each tower keeps its color)
     const mx = Math.max(...ns, 1), c = mx > 10 ? 15 : 24, gap = 4, TW = Math.max(70, names ? Math.max(...names.map(x => x.length * 13 + 16)) : 70);
     const top = 14, hT = mx * c + Math.floor((mx - 1) / 5) * gap, base = top + hT, H = base + (names ? 104 : 70), W = 30 + ns.length * (TW + 20); let s = '';
     s += `<line x1="16" x2="${W - 16}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
-    ns.forEach((n, i) => { const cx = 30 + i * (TW + 20) + TW / 2, col = CS_COL[i % CS_COL.length];
+    ns.forEach((n, i) => { const cx = 30 + i * (TW + 20) + TW / 2, col = CS_COL[(was ? was.indexOf(n) : i) % CS_COL.length];
+      if (look && n) s += fdpG(i, cx - c / 2 - 6, base - n * c - Math.floor((n - 1) / 5) * gap, c + 12, n * c + Math.floor((n - 1) / 5) * gap);
       for (let j = 0; j < n; j++) { const y = base - (j + 1) * c - Math.floor(j / 5) * gap; s += `<rect x="${cx - c / 2 - 6}" y="${y}" width="${c + 12}" height="${c}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; }
       s += box(cx, base + 34, n, col, 24);
       if (names) s += txt(cx, base + 82, names[i], { size: 20 }); });
@@ -16707,14 +16752,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const two = ns.length === 2, list = cmdList(ns.map(String));
     const rest = pairs.slice(1).map(p => `${p[0]} and ${p[1]}`), restTxt = rest.length ? ` Do ${rest.join(', then ')} the same way.` : '';
     const dots = n => n === 0 ? 'no dots' : n === 1 ? '1 dot' : `${n} dots`;
-    const rows = o => () => csRows(ns, o);
+    const q = { kind, ns, pairs, names, dir, ask, t: w };
     // See it
     let see;
     if (two) {
       const [a, b] = ns;
       see = [{ text: a === 0 || b === 0 ? `Draw ${dots(Math.max(a, b))} in a row. The row for 0 has no dots.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}`
-        : `Draw ${dots(a)} in a row${names ? ` for ${names[0]}` : ''}. Draw ${dots(b)} in a row under it${names ? ` for ${names[1]}` : ''}. Start both rows at the left.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}`, pic: rows({}) },
-        { text: a === 0 || b === 0 ? 'Ring any dots with no partner.' : 'Draw a line from each top dot to the dot under it. Ring any dots with no partner.', pic: rows({ match: true, ring: true }) }];
+        : `Draw ${dots(a)} in a row${names ? ` for ${names[0]}` : ''}. Draw ${dots(b)} in a row under it${names ? ` for ${names[1]}` : ''}. Start both rows at the left.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}` },
+        { text: a === 0 || b === 0 ? 'Ring any dots with no partner.' : 'Draw a line from each top dot to the dot under it. Ring any dots with no partner.' }];
       const so1 = kind === 'sign' ? `So which row has more dots? ${so.charAt(0).toUpperCase() + so.slice(1)}. The open side faces the greater number.`
         : kind === 'words' ? (ask ? `So is ${a} ${ask} ${b}? Say it.` : `So circle the words that make it true.`)
         : kind === 'pick' ? `So circle the ${dir} number.`
@@ -16722,23 +16767,23 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       see.push({ text: so1 + restTxt });
     } else {
       const small = /small|least/.test(dir);
-      see = [{ text: `Draw a row of dots for each number, one row under the other: ${list}. Start each row at the left.${Math.max(...ns) > 5 ? ' Leave a gap after each 5 dots.' : ''}`, pic: rows({}) },
-        { text: kind === 'order' ? 'Look at the right end of each row. Which row is the shortest? Which row is the longest?' : `Look at the right end of each row. Which row is the ${small ? 'shortest' : 'longest'}?`, pic: null },
+      see = [{ text: `Draw a row of dots for each number, one row under the other: ${list}. Start each row at the left.${Math.max(...ns) > 5 ? ' Leave a gap after each 5 dots.' : ''}` },
+        { text: kind === 'order' ? 'Look at the right end of each row. Which row is the shortest? Which row is the longest?' : `Look at the right end of each row. Which row is the ${small ? 'shortest' : 'longest'}?` },
         { text: kind === 'order' ? `So write the numbers, ${dir} first.` : `So circle the ${dir} number.` }];
     }
     if (quick) {
       if (ns.includes(0)) return null;
-      const q = two ? `Line up ${dots(ns[0])} and ${dots(ns[1])}, one under the other. Match each dot with a partner. Are any dots left with no partner?`
+      const z = two ? `Line up ${dots(ns[0])} and ${dots(ns[1])}, one under the other. Match each dot with a partner. Are any dots left with no partner?`
         : `Make a row of dots for each number: ${list}. Line them up at the left. Which row is the ${kind === 'order' ? 'shortest? Which is the longest' : /small|least/.test(dir) ? 'shortest' : 'longest'}?`;
-      return { type: 'compare-small', kind, make: [], see: [{ text: q, pic: two ? rows({ match: true }) : rows({}) }] };
+      return cuMark({ type: 'compare-small', kind, make: [], see: cmpOn(q, [{ text: z }]) }, cmpWrite(q));
     }
     const tw = (n, i) => n === 0 ? `0 is no cubes: there is no tower for 0.` : `Build a tower of ${n} cube${n === 1 ? '' : 's'}${names ? ` for ${names[i]}` : ''}.`;
     const make = two
       ? [{ text: `${tw(ns[0], 0)} ${tw(ns[1], 1)}`, pic: () => csTowers(ns, names) },
-        { text: ns.includes(0) ? 'Look at the tower and the empty place for 0. Which has more cubes?' : 'Stand the towers side by side on the table. Is one tower taller? Or are they the same?' }]
+        { text: ns.includes(0) ? 'Look at the tower and the empty place for 0. Which has more cubes?' : 'Stand the towers side by side on the table. Is one tower taller? Or are they the same?', pic: () => csTowers(ns, names, true) }]
       : [{ text: `Build a cube tower for each number: ${list}.`, pic: () => csTowers(ns) },
-        { text: kind === 'order' ? `Stand the towers side by side. Put them in a row from the ${dir === 'smallest' ? 'shortest to the tallest' : 'tallest to the shortest'}.` : `Stand the towers side by side. Find the ${/small|least/.test(dir) ? 'shortest' : 'tallest'} tower.` }];
-    return { type: 'compare-small', kind, make, see };
+        { text: kind === 'order' ? `Stand the towers side by side. Put them in a row from the ${dir === 'smallest' ? 'shortest to the tallest' : 'tallest to the shortest'}.` : `Stand the towers side by side. Find the ${/small|least/.test(dir) ? 'shortest' : 'tallest'} tower.`, pic: () => kind === 'order' ? csTowers(ns.slice().sort((x, y) => dir === 'smallest' ? x - y : y - x), null, false, ns) : csTowers(ns, null, true) }];
+    return cuMark({ type: 'compare-small', kind, make, see: cmpOn(q, see) }, cmpWrite(q));
   } });
 
   /* ---------------------------------------------------------------- equal-groups: equal groups, repeated addition, how many ways (K-G3)
