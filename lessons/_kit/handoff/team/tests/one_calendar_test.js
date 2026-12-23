@@ -44,7 +44,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   // 21 Dec: every assessment on its own step in the pacing (Tim, 17 Dec: tests take their own day). G3 Standard W15 (Sun 3 to
   // Wed 6): 3 lessons, then the unit post-assessment on Wed 6; W16: OA domain exam Sun 10, Base Ten domain exam Mon 11 (after
   // the OA block, Tim 15 Dec), Fractions strand assessment Tue 12
-  ok(H.jan.some(x => /2027-01-10 domain REQ/.test(x)) && H.jan.some(x => /2027-01-11 domain REQ/.test(x)) && H.jan.some(x => /2027-01-06 unit sug/.test(x)), 'domain assessments Sun 10 + Mon 11 (required), unit assessment Wed 6 (suggested): ' + H.jan.join(', '));
+  ok(H.jan.some(x => /2027-01-06 domain REQ/.test(x)) && H.jan.some(x => /2027-01-10 domain REQ/.test(x)) && !H.jan.some(x => / unit /.test(x)), 'S01 B (23 Dec): OA domain assessment Wed 6, the last day of its domain, in place of the unit assessment; Base Ten Sun 10 (required): ' + H.jan.join(', '));
   ok(H.jan.some(x => /2027-01-12 strand REQ/.test(x)) && H.jan.filter(x => / strand2 sug/.test(x)).length === 4, 'next strand assessment Tue 12 (required), strand again (OA and Base Ten strands) on the next free days: ' + H.jan.join(', '));
   ok(H.rule === 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. The rest are suggested.', 'the rule line (20 Dec): ' + H.rule);
   ok(H.oa === '2026-12-15', 'the Operations and Algebra strand assessment is on its own day in W14, Tue 15 Dec, before its first lesson, not the domain\'s day 1: ' + H.oa);
@@ -70,7 +70,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
       req: t ? t.querySelectorAll('[data-aw-req="1"]').length : 0, sug: t ? t.querySelectorAll('[data-aw-req="0"]').length : 0, where: t ? t.querySelectorAll('[data-aw-where]').length : 0,
       skip: t ? t.querySelectorAll('[data-mt-skip]').length : 0, rule: !!document.querySelector('.mt-coming [data-aw-rule]') }; });
   ok((MT.l || '').indexOf(LINE) === 0, 'My Teaching: today tile says "' + LINE + '": ' + MT.l);
-  ok(/in 4 school days/.test(MT.fw || ''), 'My Teaching: Falcons domain assessment in 4 school days (Sun 10 Jan): ' + MT.fw);
+  ok(/in 3 school days/.test(MT.fw || ''), 'My Teaching: Falcons domain assessment in 3 school days (Wed 6 Jan): ' + MT.fw);
   ok(MT.req >= 1 && MT.sug >= 1, 'My Teaching: REQUIRED and SUGGESTED tags: ' + MT.req + ' / ' + MT.sug);
   ok(MT.where >= 3, 'My Teaching: unit and domain lines: ' + MT.where);
   ok(MT.skip >= 1, 'My Teaching: Skip next to Mark given on a suggested one');

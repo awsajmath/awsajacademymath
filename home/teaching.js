@@ -174,6 +174,10 @@
     if (!prev) sls.forEach(function (sl) { T({ key: "strand:" + sl + ":" + L.id, kind: "strand", name: "Strand assessment · " + strandName(D, sl), sub: AW() ? AW().WHEN_STRAND + " · places students" : "Places students", cal: iv ? L.a : tDate(L, "strand:" + sl) || strandDay(L, sl, D), must: true, slug: sl }); });
     if (!prev && !iv) L.rows.forEach(function (r) { var post = r.items.filter(function (i) { return i.t === "a" && i.cls === "post"; })[0]; if (!post) return;
       var ls = r.items.filter(function (i) { return i.t === "l"; }), last = ls.length && seq.filter(function (q) { return q.x === ls[ls.length - 1]; })[0];
+      var ex = L.tAt && L.tAt.exam, own = L.tAt && L.tAt["upost:" + r.id];
+      // Tim, 23 Dec (S01 B): the domain assessment sits on the last school day of its domain and takes the place of the
+      // unit assessment that would have been there, so a unit with no own step that ends in the exam's week has none.
+      if (!own && ex && last && last.x.wk === ex.wk) return;
       var pd = tDate(L, "upost:" + r.id) || (last && last.date);
       if (pd) T({ key: post.key, kind: "unit", name: "End of unit assessment", sub: r.name, cal: pd, must: true, unit: r.id, uname: r.name }); });
     if (L.end && L.end.length) T({ key: L.end[0].key, kind: "domain", name: "Domain assessment", sub: L.name + " · every " + GN[G] + " group", cal: xd, must: true, dom: L.dom, grade: G });

@@ -88,10 +88,10 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(await p.locator(card + ' [data-mt-pop]').count() === 0, 'moving away closes a hover pop-up');
   const dom = card + ' [data-mt-popat^="a:exam:"]', pop = card + ' [data-mt-pop]';
   await p.click(dom); await p.mouse.move(2, 2); await p.waitForTimeout(450);
-  ok(await p.locator(pop).count() === 1 && /Sun 10 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Sun 10 Jan)');
+  ok(await p.locator(pop).count() === 1 && /Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Wed 6 Jan)');
   ok(await p.locator(pop + ' .mt-3b .mt-3p').count() === 3 && await p.locator(pop + ' [data-mt-give]').count() === 1, 'assessment pop-up: Paper | On the board | Key and Mark given');
   await p.click(pop + ' .mt-link'); await p.fill(pop + ' input[type=date]', '2027-01-05'); await p.waitForSelector(pop + ' .mt-moved');
-  ok(/You moved this\. Calendar says Sun 10 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
+  ok(/You moved this\. Calendar says Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
   await p.click(pop + ' .mt-moved .mt-link'); await p.waitForTimeout(200);
   ok(await p.locator(pop + ' .mt-moved').count() === 0, 'Put it back');
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);

@@ -1057,10 +1057,13 @@
         var day2 = sDay[id] && plan.blocks[I.first.b].rows.length > I.first.j + 1;    // the strand assessment is on the unit's first day
         var s0 = at(I.first.b, I.first.j), s0b = day2 ? at(I.first.b, I.first.j + 1) : s0, s1 = at(I.end.b, I.end.j);
         if (s0b.wk === s0.wk && s0b.day === s0.day && day2) s0b = { wk: s0.wk, day: Math.min(weekInfo(s0.wk).days - 1, s0.day + 1) };
-        s0b = tAt("upre:" + id) || s0b; s1 = tAt("upost:" + id) || s1;
+        s0b = tAt("upre:" + id) || s0b;
+        // Tim, 23 Dec (S01 B): the domain assessment on the domain's last day takes the place of the unit assessment there
+        var xE = TA["exam:" + I.end.b], noPost = !tAt("upost:" + id) && xE && xE.wk === s1.wk;
+        s1 = tAt("upost:" + id) || s1;
         if (inc.unit) {
           add({ wk: s0b.wk, day: s0b.day, path: "grade", kind: "unit", type: "Unit pre-assessment · " + pace + " · first day of the unit", name: "Unit: " + nm, order: 2, key: "upre:" + id, src: f.pre, links: lk("Print", f.pre, "Key", f.preKey) });
-          add({ wk: s1.wk, day: s1.day, path: "grade", kind: "unit", type: "Unit post-assessment · " + pace + " · last day of the unit", name: "Unit: " + nm, order: 4, key: "upost:" + id, src: f.post, links: lk("Print", f.post, "Key", f.postKey) });
+          if (!noPost) add({ wk: s1.wk, day: s1.day, path: "grade", kind: "unit", type: "Unit post-assessment · " + pace + " · last day of the unit", name: "Unit: " + nm, order: 4, key: "upost:" + id, src: f.post, links: lk("Print", f.post, "Key", f.postKey) });
         }
       });
       if (inc.quiz && A.weeklyQuiz) Object.keys(byWk).sort().forEach(function (wk) {
@@ -1606,11 +1609,11 @@
     var t = TT(), td = tday(); if (!t || !t.lists || !D) return null;
     var L = t.lists(grade, "Standard", D); if (!L.length) return null;
     var cur = L[0]; L.forEach(function (x) { if (x.a <= td) cur = x; });
-    var i = L.indexOf(cur), nx = L[i + 1] || null, days = t.sdBetween ? t.sdBetween(td, cur.z) : 0;
+    var i = L.indexOf(cur), nx = L[i + 1] || null, xd = t.examDay ? t.examDay(cur) : cur.z, days = t.sdBetween ? t.sdBetween(td, xd) : 0;   // xd: the domain assessment's own day (Tim 23 Dec: every page shows the same day)
     var slugs = function (B) { return B ? (B.start || []).map(function (s) { return String(s.key).indexOf("strand:") === 0 ? s.key.slice(7) : ""; }).filter(Boolean) : []; };
     // the strand assessment to give: the domain now, or the next one when this domain has 10 school days or fewer left
     var aB = nx && slugs(nx).length && (cur.z < td || days <= 10) ? nx : cur;
-    return { L: L, cur: cur, next: nx, left: days, aB: aB, slugs: slugs(aB), slugsOf: slugs };
+    return { L: L, cur: cur, next: nx, xd: xd, left: days, aB: aB, slugs: slugs(aB), slugsOf: slugs };
   }
   var WK_ALL = function () { return weeks().length; };
   function Seg2(props) {
@@ -1682,7 +1685,7 @@
               h("b", null, B.name), h("small", null, B.wks[0] + (B.wks.length > 1 ? " to " + B.wks[B.wks.length - 1] : "")), now ? h("em", null, "You are here \u00b7 W" + String(wN).padStart(2, "0")) : null); })),
           h("div", { className: "hm2-y3" },
             h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Domain now"), h("div", { className: "hm2-cb" }, h("b", { className: "hm2-yn", "data-hm2-dom": Y.cur.id }, Y.cur.name), h("small", null, Y.cur.wks[0] + " to " + Y.cur.wks[Y.cur.wks.length - 1] + " \u00b7 " + niceD(Y.cur.a) + " to " + niceD(Y.cur.z)))),
-            h("div", { className: "hm2-card red" }, h("div", { className: "hm2-ch" }, "Domain assessment"), h("div", { className: "hm2-cb" }, h("b", { className: "hm2-yd", "data-hm2-exam": Y.cur.z }, niceD(Y.cur.z)), h("small", null, "The last school day of " + Y.cur.name + (Y.left > 0 ? " \u00b7 in " + plural(Y.left, "school day") : Y.cur.z === tday() ? " \u00b7 today" : "")))),
+            h("div", { className: "hm2-card red" }, h("div", { className: "hm2-ch" }, "Domain assessment"), h("div", { className: "hm2-cb" }, h("b", { className: "hm2-yd", "data-hm2-exam": Y.xd }, niceD(Y.xd)), h("small", null, (Y.xd > Y.cur.z ? "The first school day after the last lesson of " : "The last school day of ") + Y.cur.name + (Y.left > 0 ? " \u00b7 in " + plural(Y.left, "school day") : Y.xd === tday() ? " \u00b7 today" : "")))),
             h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Next domain"), h("div", { className: "hm2-cb" }, Y.next ? h(React.Fragment, null, h("b", { className: "hm2-yn" }, Y.next.name), h("small", null, "From " + niceD(Y.next.a) + ". Its strand assessment comes in step 3.")) : h("small", null, "This is the last domain of the year."))))),
         h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Schedule by", h("span", { className: "hm2-chs" }, "the stop day and test day for each group")),
           h("div", { className: "hm2-cb" }, h("div", { className: "hm2-sched", role: "group", "aria-label": "Schedule by" }, [["grade", "The grade level pathway", "Highly recommended"], ["pathway", "The Intervention pathway itself", ""], ["own", "My own dates", ""]].map(function (o) {
@@ -1694,7 +1697,7 @@
         h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, h("i", null, 3), "Strand assessment", aSl.length ? h("span", { className: "hm2-chs gold" }, aSl.map(function (sl) { return strandNm(D, sl); }).join(" \u00b7 ")) : null),
           h("div", { className: "hm2-cb" },
             Y && aB ? h("p", null, h("b", null, "Why this assessment now: "), aB === Y.cur ? Y.cur.name + " is the domain now, so give its strand assessment to the whole class."
-              : Y.cur.name + " ends with the domain assessment on " + niceD(Y.cur.z) + ". Next is " + aB.name + ", so give its strand assessment to the whole class.") : h("p", { className: "hm2-fine" }, D ? "Choose a grade in step 1 to see which strand assessment to give." : "Loading\u2026"),
+              : Y.cur.name + " ends with the domain assessment on " + niceD(Y.xd) + ". Next is " + aB.name + ", so give its strand assessment to the whole class.") : h("p", { className: "hm2-fine" }, D ? "Choose a grade in step 1 to see which strand assessment to give." : "Loading\u2026"),
             Y && Y.next && Y.slugsOf(Y.next).length && Y.slugsOf(Y.cur).length ? h("div", { className: "hm2-gpick" }, h("span", null, "For the domain"), h(Seg2, { label: "Which domain", value: aB.id, items: [[Y.cur.id, "Now: " + Y.cur.name], [Y.next.id, "Next: " + Y.next.name]], onChange: function (v) { set({ aDom: v }); } })) : null,
             aSl.map(function (sl) { var p = A ? A.pick(A.strandTest(T, sl)) : {};
               return h("div", { key: sl, className: "hm2-sa", "data-hm2-strand": sl }, h("b", null, strandNm(D, sl)),
