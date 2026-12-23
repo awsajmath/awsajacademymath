@@ -23524,7 +23524,7 @@
 "steps": [
 {
 "slug": "g3-add-two-4-digit-numbers-one-exchange",
-"title": "Add two 4-digit numbers - one exchange",
+"title": "Add two 3-digit numbers - one exchange",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -23532,7 +23532,7 @@
 },
 {
 "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
-"title": "Add two 4-digit numbers - more than one exchange",
+"title": "Add two 3-digit numbers - more than one exchange",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -23540,7 +23540,7 @@
 },
 {
 "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
-"title": "Subtract two 4-digit numbers - one exchange",
+"title": "Subtract two 3-digit numbers - one exchange",
 "kind": "core",
 "critical": true,
 "short": true,
