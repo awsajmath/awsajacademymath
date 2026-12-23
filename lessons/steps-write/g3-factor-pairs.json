@@ -160,9 +160,9 @@
   "steps": [
    "1 and 8: 1 × 8 = 8. Yes.",
    "2: 2 × 4 = 8. Yes.",
-   "3: 8 ÷ 3 leaves a remainder. No.",
+   "3: 3 × 2 = 6 and 3 × 3 = 9. We do not get 8. No.",
    "4: 4 × 2 = 8. Yes.",
-   "5: 8 ÷ 5 leaves a remainder. No.",
+   "5: 5 × 1 = 5 and 5 × 2 = 10. We do not get 8. No.",
    "So circle 1, 2, 4 and 8."
   ],
   "why": "1 × 8 = 8, 2 × 4 = 8, 4 × 2 = 8 and 8 × 1 = 8. The others leave a remainder.",
@@ -172,7 +172,8 @@
    "Circle 1, 2, 4 and 8."
   ],
   "answer": "1, 2, 4 and 8 are factors of 8.",
-  "note": "The card's choice list runs together in the lesson text (123458). The numbers 1, 2, 3, 4, 5, 8 are read from the guide and key."
+  "note": "The card's choice list runs together in the lesson text (123458). The numbers 1, 2, 3, 4, 5, 8 are read from the guide and key.",
+  "keep": [-1, -1, -1, -1, -1, {"k": "eq", "rows": ["1 × 8 = 8", "2 × 4 = 8"], "size": 36}]
  },
  "youdo-2": {
   "goal": "We find: the missing number in 3 × ☐ = 18.",

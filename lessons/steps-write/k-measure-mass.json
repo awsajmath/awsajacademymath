@@ -310,7 +310,7 @@
   "goal": "We find: the cubes that make the scale level.",
   "steps": [
    "The mass of the car is 5 cubes.",
-   "5 cubes make the scale level.",
+   "We need 5 cubes to make the scale level.",
    "Draw 1 cube at a time. Count each one.",
    "So draw 5 cubes in the empty pan. Stop at 5."
   ],
@@ -447,7 +447,7 @@
   "goal": "We find: the cubes that make the scale level.",
   "steps": [
    "The mass of the pencil is 3 cubes.",
-   "3 cubes make the scale level.",
+   "We need 3 cubes to make the scale level.",
    "Draw 1 cube at a time. Count each one.",
    "So draw 3 cubes in the empty pan. Stop at 3."
   ],
