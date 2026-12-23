@@ -380,7 +380,7 @@
       if (k === 'h') s.built = full && !s.layers ? v : Math.min(s.built, v);
     },
     // the cubes so far, once the edges of a layer show (a layer's cubes would give a hidden edge away)
-    note(ctx) { if (ctx.s.dm && ctx.mode === 'show') return ''; const s = ctx.s, lw = s.d.l * s.d.w; if (s.src.stack) return s.built ? `<span>Layer ${s.built}: ${W2.plural(layC(s, s.built - 1), 'cube')}. ${W2.plural(volC(s, s.built), 'cube')} so far</span>` : ''; if (!s.built || !ctx.shown('l') || !ctx.shown('w') || (!ctx.shown('h') && s.built >= s.d.h)) return ''; return `<span>${W2.plural(s.built, 'layer')} of ${lw}: ${W2.plural(s.built * lw, 'cube')} so far</span>`; },
+    note(ctx) { if (ctx.tr || ctx.s.dm && ctx.mode === 'show') return ''; const s = ctx.s, lw = s.d.l * s.d.w; if (s.src.stack) return s.built ? `<span>Layer ${s.built}: ${W2.plural(layC(s, s.built - 1), 'cube')}. ${W2.plural(volC(s, s.built), 'cube')} so far</span>` : ''; if (!s.built || !ctx.shown('l') || !ctx.shown('w') || (!ctx.shown('h') && s.built >= s.d.h)) return ''; return `<span>${W2.plural(s.built, 'layer')} of ${lw}: ${W2.plural(s.built * lw, 'cube')} so far</span>`; },
     summary: ctx => { const s = ctx.s; return { l: s.d.l, w: s.d.w, h: s.d.h, built: s.built, turn: s.turn, volume: volC(s), unit: s.unit, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
@@ -461,6 +461,11 @@
       HELPBTN],
     geo,
   };
-  if (window.AwsajTap) window.AwsajTap.wrap(def);      // Try it by hand (tk/shapes2d.js)
+  // "circle all": the last question is the one that does not fit, or each letter by itself
+  function handOf(p, X) {
+    const q = p.steps[p.steps.length - 1], m = X.text(q.say).match(/^Circle (\d+ × \d+ × \d+(?:(?:,| and|, and) \d+ × \d+ × \d+)*)\./); if (!m) return; const T = p.steps.slice(1, -1).map(x => X.text(x.say)).join(' '), all = [...T.matchAll(/(\d+ × \d+ × \d+) = (\d+)/g)].map(z => [z[1], z[2]]), ok = m[1].match(/\d+ × \d+ × \d+/g), no = all.filter(z => !ok.includes(z[0])), v = (all.find(z => ok.includes(z[0])) || [])[1]; if (no.length !== 1 || all.length < 2 || !v) return;
+    q.try = { ask: `Which box does not have a volume of ${v}? [[${all.map(z => z[0]).join('|')}:${no[0][0]}]]` };
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();

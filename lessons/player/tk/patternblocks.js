@@ -409,6 +409,6 @@
     coach: [{ at: ctx => { const p = def.trayC(ctx, Object.keys(lib(ctx.s))[0]); return p && { left: p[0] - 40, top: p[1] - 40, right: p[0] + 40, bottom: p[1] + 40, width: 80, height: 80 }; }, say: 'Drag a block onto the mat, or tap it.', side: 'right' }, HELPBTN],
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
-  if (window.AwsajTap) window.AwsajTap.wrap(def);      // Try it by hand (tk/shapes2d.js)
+  if (window.AwsajTap) window.AwsajTap.wrap(def, window.AwsajTurnShape);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();
