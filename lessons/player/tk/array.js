@@ -275,7 +275,7 @@
     return tiles ? `<rect x="${e1(x - r)}" y="${e1(y - r)}" width="${e1(2 * r)}" height="${e1(2 * r)}" fill="${f === DOT.p ? '#dbe7f3' : f}" stroke="#fff" stroke-width="1.5" data-d1="${id || ''}"/>` : `<circle cx="${e1(x)}" cy="${e1(y)}" r="${e1(r)}" fill="${f}" stroke="rgba(0,0,0,.35)" stroke-width="1.5" data-d1="${id || ''}"/>`;
   }
   ARR.scene = (D, w, h) => {
-    w = Math.max(240, w || 640); h = Math.max(D.low ? 70 : 150, h || 300);
+    w = Math.max(D.nar ? 120 : 240, w || 640); h = Math.max(D.low ? 70 : 150, h || 300);
     if (ARR.looks && ARR.looks[D.look]) return ARR.looks[D.look](D, w, h);      // a look from another file (grid.js: 'poly')
     if (D.look === 'box') return boxScene(D, w, h);
     if (D.look === 'plates') return plateScene(D, w, h);
@@ -394,7 +394,7 @@
   // factor pairs: the pairs found so far in a column, and the last one as rows of dots
   function pairScene(D, w, h) {
     const n = Math.max(D.slots || 1, D.list.length), f = clamp(Math.min(w / 21, (h - 12) / (n * 1.6)), 15, 32), cw = Math.max(...D.list.map(x => chipW(x.t, f, x.k)), chipW('10 × 10', f, 'n')), lx = Math.min(w * 0.3, cw + 30), y0 = h / 2 - (n - 1) * f * 0.8;
-    const sub = ARR.scene({ look: 'dots', R: D.R, C: D.C, col: 'row', ex: D.ex, exl: D.exl }, w - lx - 12, h);
+    const sub = ARR.scene({ look: 'dots', R: D.R, C: D.C, col: 'row', ex: D.ex, exl: D.exl, nar: 1 }, w - lx - 12, h);
     return { svg: D.list.map((x, i) => chip('li' + i, lx / 2 + 10, y0 + i * f * 1.6, x.t, f, x.k)).join('') + `<g transform="translate(${e1(lx + 8)} 0)">${sub.svg}</g>`, W: w, H: h };
   }
   // lists side by side: a number, then its factors in a row
@@ -432,17 +432,18 @@
       (far ? `<rect x="${e1(b.x)}" y="${e1(y - 24)}" width="${e1(b.w + 54)}" height="48" fill="transparent"/><circle cx="${e1(fx)}" cy="${e1(y)}" r="22" fill="#e3eefc" stroke="${TAP.st}" stroke-width="3" stroke-dasharray="7 5"/><text x="${e1(fx)}" y="${e1(y + 1)}" text-anchor="middle" dominant-baseline="central" font-size="36" font-weight="800" fill="${TAP.st}" pointer-events="none">+</text>` : txt ? `<text x="${e1(x)}" y="${e1(y + 1)}" text-anchor="middle" dominant-baseline="central" font-size="${e1(Math.min(o.f || 44, b.h * 0.95))}" font-weight="800" fill="${TAP.st}" pointer-events="none">${esc(txt)}</text>` : '') + '</g>'; };
   ARR.hand = (ctx, label) => {
     const S = ctx.s, T = S.T, D = Object.assign({}, S.D), rm = ctx.room(), W = rm.w, H = rm.h - 4, back = T.m === 'rows' && T.n > T.from || T.m === 'deal' && T.h.length;
+    const thin = W < 430 && D.look !== 'plates', lf = thin ? 4 : 60; if (thin && T.m !== 'look') D.rl = null;      // an upright tablet: the card says how many rows, the picture has the whole width
     const side = T.m === 'rows' && !T.of ? 60 : 0, N = T.m === 'deal' ? T.N - T.h.length : T.of ? T.of - T.n * T.C : 0, pile = T.m === 'deal' || T.of, ph = pile ? clamp(H * 0.2, 50, 92) : 0; D.low = 1;
     if (T.m === 'rows') { D.show = T.n; D.trk = 0; D.ex = 0; D.exl = null; D.tot = null; D.cap = null; D.nobr = 1; D.R = T.max; if (D.rl && D.rl.k !== 'y') D.rl = null; if (D.head && D.head.k !== 'y') D.head = null; }
     if (T.m === 'deal') { const g = Array(T.R).fill(0); T.h.forEach(i => { g[i]++; }); T.g = g; D.gs = g; D.trk = 1; D.show = T.R; D.fill = null; D.C = Math.max(T.C + 1, ...g); D.cap = null; D.cl = null; D.ex = 0; D.exl = null; D.tot = null; D.nobr = 1; if (D.head && D.head.k !== 'y') D.head = null; }
     if (T.m === 'color') { D.on = T.on; D.lit = null; D.tot = null; if (D.cap && D.cap.k !== 'y') D.cap = null; }
     if (T.m === 'cut') { D.sp = T.ax === 'r' ? 0 : T.at; D.sr = T.ax === 'r' ? T.at : 0; D.col = 'split'; D.join = 1; D.parts = null; const p = T.ax === 'r' ? [[T.at, D.C], [D.R - T.at, D.C]] : [[D.R, T.at], [D.R, D.C - T.at]]; D.cap = { t: p.map(q => q.join(' × ')).join('  and  '), k: 'n' }; }
-    const sc = ARR.scene(D, W - 2 * side, H - ph), G = sc.G || {}; let g = `<g transform="translate(${side} 0)">${sc.svg}`;
+    const sl = side && lf, sc = ARR.scene(D, W - side - sl, H - ph), G = sc.G || {}; let g = `<g transform="translate(${sl} 0)">${sc.svg}`;
     if (T.m === 'rows' && T.n < T.max && !(T.of && N < T.C)) { const b = G.at(T.n); g += zone('add', b, '+', { low: 1, label: 'Add 1' }); }
     if (T.m === 'deal' && !T.all && N > 0) for (let i = 0; i < T.R; i++) g += zone('to' + i, G.at(i), '', { clear: 1, label: `Put 1 in number ${i + 1}` });
     if (T.m === 'color') for (let i = 0; i < T.on.length; i++) g += zone('on' + i, D.ax === 'c' ? G.col(i) : G.at(i), '', { clear: 1, label: `Part ${i + 1}` });
     if (T.m === 'look' && T.ring != null && G.at) { const b = D.ax === 'c' ? G.col(T.ring) : G.at(T.ring); g += `<rect x="${e1(b.x)}" y="${e1(b.y)}" width="${e1(b.w)}" height="${e1(b.h)}" rx="${e1(b.rd ? b.w / 2 : 14)}" fill="none" stroke="${TAP.st}" stroke-width="3.5" stroke-dasharray="9 6" pointer-events="none"/>`; }
-    if (T.m === 'cut') { const v = T.ax !== 'r', p = (v ? G.x0 : G.y0) + T.at * G.cell; T.geo = [v ? G.x0 + side : G.y0, G.cell];
+    if (T.m === 'cut') { const v = T.ax !== 'r', p = (v ? G.x0 : G.y0) + T.at * G.cell; T.geo = [v ? G.x0 + sl : G.y0, G.cell];
       const a = v ? [p, G.y0 - G.mp - 2, p, G.y0 + G.ah + G.mp + 2] : [G.x0 - G.mp - 2, p, G.x0 + G.aw + G.mp + 2, p], hx = v ? p : a[2] + 4, hy = v ? G.y0 + G.ah / 2 : p;
       g += `<rect data-hand="cut" x="${e1(G.x0 - 20)}" y="${e1(G.y0 - 20)}" width="${e1(G.aw + 40)}" height="${e1(G.ah + 40)}" fill="transparent" style="cursor:pointer;touch-action:none"/><line x1="${e1(a[0])}" y1="${e1(a[1])}" x2="${e1(a[2])}" y2="${e1(a[3])}" stroke="${TAP.st}" stroke-width="5" stroke-dasharray="10 7" pointer-events="none"/>` +
         `<g data-hand="cut" style="cursor:${v ? 'ew' : 'ns'}-resize;touch-action:none"><circle cx="${e1(hx)}" cy="${e1(hy)}" r="26" fill="#e3eefc" stroke="${TAP.st}" stroke-width="3" stroke-dasharray="7 5"/><path d="${v ? `M${e1(hx - 6)} ${e1(hy - 8)} l-8 8 l8 8 M${e1(hx + 6)} ${e1(hy - 8)} l8 8 l-8 8` : `M${e1(hx - 8)} ${e1(hy - 6)} l8 -8 l8 8 M${e1(hx - 8)} ${e1(hy + 6)} l8 8 l8 -8`}" fill="none" stroke="${TAP.st}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`; }
@@ -489,7 +490,7 @@
     rows: (D, ask, o) => { o = o || {}; const w = NM(D), R = D.R, C = D.C; if (R < 2 || R > 12 || (o.from || 0) >= R) return undefined;
       return { move: true, ask, start: S => { S.D = D; S.T = { m: 'rows', n: o.from || 0, from: o.from || 0, C, max: R + 1, of: o.of || 0 }; },
         check: S => { const n = S.T.n; if (n === R) return true; if (!n) return 'Tap the + first.'; if (o.of) return `${n0f(o.of - n * C)} are left. Can you make 1 more ${w[0]}?`; return `You have ${cntW(n, w)}.${o.hint ? ' ' + o.hint : ''}`; } }; },
-    deal: (D, ask, N, o) => { o = o || {}; const w = NM(D), R = D.R, all = N > 15; if (R < 2 || R > 10 || D.C > 20 || N > 200) return undefined;
+    deal: (D, ask, N, o) => { o = o || {}; const w = NM(D), R = D.R, all = N > 15 || innerWidth < 900 && D.look !== 'plates' && D.C > 5; if (R < 2 || R > 10 || D.C > 20 || N > 200) return undefined;
       return { once: !!o.once, move: true, ask: ask + (all ? ` Tap the counters: 1 goes in each ${w[0]}.` : ` Tap a ${w[0]} to put 1 in.`), start: S => { S.D = D; S.T = { m: 'deal', N, R, C: D.C, h: Array.from({ length: (o.from || 0) * R }, (_, i) => i % R), all }; },
         check: S => { const T = S.T, g = Array(R).fill(0); T.h.forEach(i => { g[i]++; }); const l = N - T.h.length, eq = g.every(x => x === g[0]); if (o.once) return eq && g[0] === 1 ? true : !T.h.length ? (all ? 'Tap the counters.' : `Tap a ${w[0]}.`) : eq ? `Only 1 in each ${w[0]} for now.` : `Look at each ${w[0]}. Has every one got 1?`; if (eq && l < R) return true; if (!T.h.length) return all ? 'Tap the counters.' : `Tap a ${w[0]}.`; return eq || l >= R ? `${n0f(l)} are left. Put 1 more in each ${w[0]}.` : `The ${w[1]} are not equal. Look for the ${w[0]} with more.`; } }; },
     color: (D, ask, to) => { const n = D.ax === 'c' ? D.C : D.R; if (n > 12) return undefined; return { to, move: true, ask, start: S => { S.D = D; S.T = { m: 'color', on: Array(n).fill(false) }; }, check: S => { const k = S.T.on.filter(Boolean).length; return k === to ? true : k ? `You colored ${k} ${k === 1 ? 'part' : 'parts'}.` : 'Tap a part to color it.'; } }; },
