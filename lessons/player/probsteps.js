@@ -1889,7 +1889,8 @@
       const raw = (s.text || '') + ' ' + (s.change || ''), t = raw.toLowerCase(), last = k === steps.length - 1;
       let a = { type: 'none', objs: [] };
       const cp = colorParts(t);
-      if (/\bcount/.test(t)) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
+      // "Write each count" is about a number already found, not "count these"
+      if (/\bcount/.test(t.replace(/\b(?:each|the|your|its|this|that) counts?\b/g, ''))) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
         a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
       else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
       else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
@@ -1927,12 +1928,17 @@
         const f = Math.min(fs * .85, o.h * .4), w = f * (.7 + .62 * String(txt).length), cx = o.x - pad + w * .3, cy = o.y - pad + f * .3;
         return `<rect x="${(cx - w / 2).toFixed(1)}" y="${(cy - f * .62).toFixed(1)}" width="${w.toFixed(1)}" height="${(f * 1.24).toFixed(1)}" rx="${(f * .35).toFixed(1)}" fill="#fff" stroke="${C.now}" stroke-width="${(f * .09).toFixed(1)}"/><text class="ps-cnt" x="${cx.toFixed(1)}" y="${(cy + f * .36).toFixed(1)}" text-anchor="middle" font-size="${f.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; }
       return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="${fs.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; };
+    // the shapes' names: only on a single shape with no letter of its own, and only when no name would lie on another name
+    // or on another object (a card "A" was named "rectangle", 23 Dec)
+    const named = a => { const N = a.objs.filter(i => O0[i].shape && !O0[i].label && !(O0[i].n > 1)), B = N.map(i => { const o = O0[i], w = fs * .62 * o.shape.length, x = o.x + o.w / 2; return { i, l: x - w / 2, r: x + w / 2, t: o.y + o.h + pad + fs * .2, b: o.y + o.h + pad + fs * 1.25 }; });
+      const hit = (p, l, r, t, b) => p.l < r && p.r > l && p.t < b && p.b > t;
+      return B.some((p, k) => B.some((q, j) => j > k && hit(p, q.l, q.r, q.t, q.b)) || O0.some((o, j) => j !== p.i && hit(p, o.x, o.x + o.w, o.y, o.y + o.h))) ? [] : N; };
     const show = (a, role) => {
       if (!a) return '';
       let h = ''; const O = a.p ? p.pic.parts : O0;
       if (a.type === 'count') a.objs.forEach((i, n) => { h += ring(O[i], role === 'now' ? C.now : C.done, role === 'now' ? sw : sw * 0.6) + under(O[i], (n + 1) * (a.by || 1), role === 'now' ? (n === a.objs.length - 1 ? 'res' : 'now') : 'done'); });
       else if (a.type === 'ring') a.objs.forEach(i => { h += ring(O[i], role === 'res' ? C.res : role === 'now' ? C.now : C.done, role === 'done' ? sw * 0.7 : sw * 1.5); });
-      else if (a.type === 'all' || a.type === 'name') a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (a.type === 'name' && O[i].shape ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); });
+      else if (a.type === 'all' || a.type === 'name') { const NM = a.type === 'name' ? named(a) : []; a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (NM.includes(i) ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); }); }
       return h;
     };
     // the steps before: muted (only the last ring stays, so the picture does not fill up)
