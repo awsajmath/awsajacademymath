@@ -146,7 +146,7 @@ attach(L, {
           "Cube towers.", "Writing 8. Response: “How many rings?”", tell="“Count the groups.”", tools=[GRP(24)]),
         N("In this problem we share 8 onto 8 plates.", "★ 8 shared onto 8 plates gives 1 to each plate, because 1 × 8 = 8.", ["1. Count 1 plate.", "2. Write 1."], "Frame: “8 ÷ 8 = 1.”", "8 plates.", "Writing 8 or 0. Response: “How many on 1 plate?”",
           tell="“Count 1 plate.”", tools=[SH(8)]),
-        N("In this problem we use an 8s fact.", "★ Division undoes multiplication: 6 groups of 8 make 48, so 48 has 6 eights.", ["1. Read the fact.", "2. Turn it round.", "3. Write 6."], "Frame: “6 × 8 = 48, so 48 ÷ 8 = 6.”",
+        N("In this problem we use an 8s fact.", "★ Division undoes multiplication: 6 groups of 8 make 48, so 48 has 6 eights.", ["1. Read the fact.", "2. Turn it around.", "3. Write 6."], "Frame: “6 × 8 = 48, so 48 ÷ 8 = 6.”",
           "Multiplication chart.", "Writing 8. Response: “How many 8s?”", tell="“Use the fact.”", tools=[AR(6)]),
         N("In this problem we use a bar model.", "★★ The bar shows 32 as 4 equal parts of 8, so 32 has 4 eights and 32 split into 4 parts is 8 each.", ["1. Count the parts: 4.", "2. Each part: 8.", "3. Write 4 and 8."],
           "Frame: “32 ÷ 8 = 4. 32 ÷ 4 = 8.”", "Cube towers.", "Swapping the answers. Response: “÷ 8: how many 8s?”", tell="“Look at the parts and their size.”", tools=[GRP(32)]),
@@ -163,7 +163,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we share 32 between 8.", "Sharing into 8 equal groups: 4 each, because 4 × 8 = 32.", ["Share into 8.", "4 × 8 = 32, so 4 each."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="Sharing meaning of ÷ 8.", tools=[SH(32)]),
-        N("In this problem we use 5 × 8 = 40.", "Division undoes multiplication: 5 groups of 8 make 40, so 40 ÷ 8 = 5.", ["Read the fact.", "Turn the fact round: 40 ÷ 8 = 5."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="÷ 8 as the inverse of × 8.", tools=[AR(5)]),
+        N("In this problem we use 5 × 8 = 40.", "Division undoes multiplication: 5 groups of 8 make 40, so 40 ÷ 8 = 5.", ["Read the fact.", "Turn the fact around: 40 ÷ 8 = 5."], "Read the question aloud.", "Read aloud.", "Writing 8. Note it.", reveals="÷ 8 as the inverse of × 8.", tools=[AR(5)]),
     ],
 })
 # ---------------------------------------------------------------- 26 Nov: support card on every problem + warm-up guides

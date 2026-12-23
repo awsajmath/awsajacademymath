@@ -124,13 +124,13 @@ TM = {"k": "timer"}
 NL = lambda a, b, s, jumps=None: dict({"k": "numberline", "from": a, "to": b, "step": s, "labels": "all"}, **({"jumps": jumps} if jumps else {}))
 attach(L, {
     "prereq": [
-        N("In this problem we say a time fact.", "60 seconds fill 1 minute: the second hand goes round once.", ["Watch the second hand go round once.", "Count: 60 seconds.", "Write 60."],
+        N("In this problem we say a time fact.", "60 seconds fill 1 minute: the second hand goes around once.", ["Watch the second hand go around once.", "Count: 60 seconds.", "Write 60."],
           "Frame: “1 minute = 60 seconds.”", "Watch a stopwatch for 1 minute.", "Writing 100. Response: “Time is not in 100s. Count the second hand.”", tools=[TM, CV("min-s", [1])]),
         N("In this problem we convert 2 minutes.", "Each minute is 60 seconds, so 2 minutes is 60 + 60.", ["1 minute = 60 seconds.", "2 minutes = 60 + 60.", "120 seconds."],
           "Frame: “2 minutes = ___ seconds.”", "Jump 60, 60 on a number line.", "Writing 62 or 200. Response: “2 groups of 60.”",
           tools=[CV("min-s", [1, 2]), NL(0, 120, 20, [[0, 60, "+60"], [60, 120, "+60"]])]),
         N("In this problem we compare 2 units.", "1 hour is 60 minutes, so it is longer than 1 minute.", ["Find both on the ladder.", "1 hour = 60 minutes.", "Circle 1 hour."],
-          "Forced choice: “minute or hour?”", "Show both on a clock: the minute hand goes round once in 1 hour.", "Circling 1 minute. Response: “Which takes the minute hand all the way round?”",
+          "Forced choice: “minute or hour?”", "Show both on a clock: the minute hand goes around once in 1 hour.", "Circling 1 minute. Response: “Which takes the minute hand all the way around?”",
           stuck="Gate: if the facts are not secure, build the ladder first.", tools=[CL("8:00")]),
     ],
     "ido": [
@@ -225,7 +225,7 @@ _add_support(L, {
     "prereq": [
         _S(["Watch a timer run for 1 minute.", "Count the seconds: 60."], ["Draw a number line 0 to 60 in 10s.", "60 seconds is 1 minute."], "“1 minute is 60 seconds.”", [TM, CV("min-s", [1])]),
         _S(["Run the timer for 1 minute, then 1 more.", "60 + 60 = 120 seconds."], ["Draw 2 jumps of 60.", "Read the end: 120."], "“2 groups of 60.”", [NL(0, 120, 20, [[0, 60, "+60"], [60, 120, "+60"]])]),
-        _S(["Watch the minute hand go all the way round: 1 hour.", "Watch the second hand go round: 1 minute."], ["Find both on the unit ladder.", "1 hour is 60 minutes."], "“1 hour is much longer.”",
+        _S(["Watch the minute hand go all the way around: 1 hour.", "Watch the second hand go around: 1 minute."], ["Find both on the unit ladder.", "1 hour is 60 minutes."], "“1 hour is much longer.”",
            [CL("8:00"), CV("h-min", [1])]),
     ],
     "ido": [UNIT("write your name", 30, "seconds", "“Writing a name is quick: seconds.”"),

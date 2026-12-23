@@ -101,7 +101,7 @@ L["guide"] = guide(
                "<b>Thinks all acute angles are equal:</b> “Lay one on the other. Which opens more?”"],
     talk="Partner A opens the angle maker to match one angle; partner B matches the other; they say “Angle ___ is greater because it turns more.”",
     wedo_watch=["<b>Agrees with Rania:</b> “Trace A. Lay it on B. Do they match?”",
-                "<b>Orders the wrong way round:</b> “Read the word: greatest first.”"],
+                "<b>Orders the wrong way around:</b> “Read the word: greatest first.”"],
     stuck="Compare just 2 angles first; cover the others with paper.",
     indep="Check every student's first ★ problem within 2 minutes. Each student has an angle maker or tracing paper.",
     skip="Protect: compare 2 angles and order 3. Leave the drawing and Explain items until it is secure.",

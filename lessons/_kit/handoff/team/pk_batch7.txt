@@ -1,5 +1,5 @@
 PK B12 S7 "Patterns in the environment" (W27)
-PK B13 S1 "Build numbers beyond 10 (10 -13)" (W27)
+PK B13 S1 "Build numbers beyond 10 (10-13)" (W27)
 PK B13 S2 "Continue patterns beyond 10 (10-13)" (W27)
 PK B13 S3 "Build numbers beyond 10 (14-20)" (W27)
 PK B13 S4 "Continue patterns beyond 10 (14-20)" (W28)

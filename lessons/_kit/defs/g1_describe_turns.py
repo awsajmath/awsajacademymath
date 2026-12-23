@@ -1,6 +1,6 @@
 """Grade 1 · Describe turns.
 Sources: WRM Y2 Summer Block 4 (Position and direction) Step 3 teaching slides and its Guide D teaching guide
-(Curriculum Hub). A turn has 2 parts: how far it goes round (quarter, half, three-quarter, full) and which way
+(Curriculum Hub). A turn has 2 parts: how far it goes around (quarter, half, three-quarter, full) and which way
 (clockwise, counterclockwise: US words, never "anticlockwise"). No degrees, no "right angle", no left / right turns yet.
 Pictures are our own: an arrow, a pencil, a lollipop and a car before and after a turn, turn dials (the part of a
 full turn shaded) and clock faces with the turn direction. Test formats: 4-option multiple choice, true or false with
@@ -49,18 +49,18 @@ L = dict(
              a="3 o'clock", slide="What time is it: 3 o'clock or 6 o'clock?"),
     ],
     intro=dict(
-        vocab=[("turn", "spin round on the spot"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
+        vocab=[("turn", "spin around on the spot"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
         svg=row_of([clock_dir(True, r=60, fs=22), clock_dir(False, r=60, fs=22)], 30),
         rule="Say 2 things: how far it turns (quarter, half, three-quarter, full) and which way (clockwise or counterclockwise).",
         stem="The ___ has completed a ___ turn ___.",
     ),
     ido=[
-        dict(prompt="The arrow turns all the way round. Circle the turn.", svg=row_of([before_after("arrow", "up", "up", s=110), turn_dial(4, r=58)], 40),
+        dict(prompt="The arrow turns all the way around. Circle the turn.", svg=row_of([before_after("arrow", "up", "up", s=110), turn_dial(4, r=58)], 40),
              work=fr("It is a ___ turn.") + SIZE, a="full",
              notes="It goes all the way round and is back where it started. That is a full turn."),
         dict(prompt="Which way did the lollipop turn? Complete the sentence.", svg=ba("lollipop", "up", "left", False),
              work=sent(("quarter", "quarter"), ("clockwise", "counterclockwise")), a="a quarter turn counterclockwise",
-             notes="It went a quarter of the way round. Check with the clock: the hands go the other way. Quarter turn counterclockwise."),
+             notes="It went a quarter of the way around. Check with the clock: the hands go the other way. Quarter turn counterclockwise."),
     ],
     wedo=[
         dict(prompt="The arrow does a half turn. Draw the arrow after.", svg=before_after("arrow", "up", None, s=100), a="the arrow points down",
@@ -99,15 +99,15 @@ finish_warm(L, WARM4, "Give cubes for box 1, base-10 rods and cubes for box 2, a
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 4 · Step 3 · Describe turns"
 L["guide_url"] = "https://drive.google.com/file/d/1EmvcVRBQZRLhXAxlsn0IJ1BUuzYSJa6f/view"
 L["guide"] = guide(
-    one="A turn is described by how far it goes round (quarter, half, three-quarter, full) and which way (clockwise or counterclockwise): “The ___ has completed a ___ turn ___.”",
+    one="A turn is described by how far it goes around (quarter, half, three-quarter, full) and which way (clockwise or counterclockwise): “The ___ has completed a ___ turn ___.”",
     dnm="a turn has 2 parts: the size AND the direction. The clock face fixes which way is clockwise.",
     model="Turn your body or an arrow on the spot; a clock face beside it shows clockwise and the quarters.",
     avoid="Degrees and “right angle”; “left / right” for a turn (next step); the word “anticlockwise” (we say counterclockwise).",
     strands=["add within 20 (fluency)", "place value (last term)", "fractions (last month)", "count in 5s (last term)"],
     checks=["Cut in half: the circle.", "Left of / right of.", "3 o'clock on a clock."],
     gate="if students cannot show which way clock hands move, stop: trace the hands on a real clock before naming any direction.",
-    vocab=[("turn", "spin round on the spot"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
-    words=["“Has it gone all the way round, half or a quarter?”", "“Which way do clock hands go? That is clockwise.”", "“Say 2 things: how far, and which way.”"],
+    vocab=[("turn", "spin around on the spot"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
+    words=["“Has it gone all the way around, half or a quarter?”", "“Which way do clock hands go? That is clockwise.”", "“Say 2 things: how far, and which way.”"],
     routine="Point which way, turn it, say the size and direction, draw before and after.",
     route=["Turn the body: full, half, quarter.", "Watch a clock: that way is clockwise.", "Combine: “a quarter turn clockwise”.",
            "Check a turn with the clock face.", "Draw before and after.", "Reason: a half turn ends the same either way."],
@@ -117,7 +117,7 @@ L["guide"] = guide(
     stuck="Forced choice: “Clockwise or counterclockwise?” Then “Show me on the clock.”",
     indep="Check every student's first ★ problem within 2 minutes. Keep a clock face on each table. Read each question aloud.",
     skip="Protect: quarter and half turns with a direction. Leave three-quarter turns and “another turn” until quarter and half are secure.",
-    exits=["C (down): a half turn faces the opposite way.", "True: a full turn goes all the way round, back to the start."],
+    exits=["C (down): a half turn faces the opposite way.", "True: a full turn goes all the way around, back to the start."],
     show="Show an arrow pointing left, then pointing right. “What turn is this? How far, and which way?” (half turn; clockwise or counterclockwise)",
     stems="“The ___ has completed a ___ turn.” “It is a ___ turn clockwise / counterclockwise.”",
     support="A clock face, a paper arrow on a spot, pencils, space to turn bodies.",
@@ -142,9 +142,9 @@ attach(L, {
           stuck="Gate: if students cannot show which way the hands move, trace the hands on a real clock first.", tools=[CL("3:00")]),
     ],
     "ido": [
-        N("In this problem the arrow turns all the way round.", "All the way round, back where it started, is a full turn.", ["Look before and after.", "It faces the same way.", "Circle full."],
-          "Act it: stand, turn all the way round.", "Turn a paper arrow on a spot.", "Saying “no turn”. Response: “It moved all the way round.”",
-          say="“Watch. Has it gone all the way round, half or a quarter?”", student="“The arrow has completed a full turn.”", tools=[TU("up", "full", end=True)]),
+        N("In this problem the arrow turns all the way around.", "All the way around, back where it started, is a full turn.", ["Look before and after.", "It faces the same way.", "Circle full."],
+          "Act it: stand, turn all the way around.", "Turn a paper arrow on a spot.", "Saying “no turn”. Response: “It moved all the way around.”",
+          say="“Watch. Has it gone all the way around, half or a quarter?”", student="“The arrow has completed a full turn.”", tools=[TU("up", "full", end=True)]),
         N("In this problem we find the size and the way.", "Up to left is a quarter; it went the other way from the clock hands.", ["Size: a quarter.", "Check the clock: not the hands' way.", "Counterclockwise."],
           "Point the way first, then say the word.", "Turn a real lollipop stick on the clock face.", "Saying clockwise. Response: “Which way do the clock hands go?”",
           say="“Say 2 things: how far, and which way.”", student="“The lollipop has completed a quarter turn counterclockwise.”", tools=[TU("up", "quarter", "counterclockwise", hide=True)]),
@@ -165,8 +165,8 @@ attach(L, {
           "Turn a paper arrow.", "Circling quarter. Response: “Is it the opposite way?”", tell="“Look at before and after.”", tools=[TU("up", "half", hide=True)]),
         N("In this problem we find the way.", "The arrow goes the other way from the clock hands.", ["Trace the arrow.", "Is it the hands' way? No.", "Counterclockwise."],
           "Frame: “It turns counterclockwise.”", "Trace a real clock first.", "Circling clockwise. Response: “Which way do the hands go?”", tell="“Clockwise is the way clock hands go.”", tools=[TU("up", "quarter", "counterclockwise", hide=True), CL()]),
-        N("In this problem we draw a full turn.", "A full turn ends where it started.", ["It points right.", "All the way round.", "Draw it pointing right."], "Frame: “It is back where it started.”",
-          "Turn your body all the way round.", "Drawing it pointing left. Response: “All the way round: where does it end?”", tell="“Full turn: back to the start.”", tools=[TU("right", "full")]),
+        N("In this problem we draw a full turn.", "A full turn ends where it started.", ["It points right.", "All the way around.", "Draw it pointing right."], "Frame: “It is back where it started.”",
+          "Turn your body all the way around.", "Drawing it pointing left. Response: “All the way around: where does it end?”", tell="“Full turn: back to the start.”", tools=[TU("right", "full")]),
         N("In this problem we say size and way.", "Up to right is a quarter; the arrow shows clockwise.", ["Size: quarter.", "Way: clockwise.", "Circle both."],
           "Frame: “It is a quarter turn clockwise.”", "Turn a stick on a clock.", "Circling only 1 word. Response: “Say 2 things.”", tell="“Circle 2 words: how far and which way.”", tools=[TU("up", "quarter", hide=True)]),
         N("In this problem we draw a half turn.", "Half a turn faces the opposite way, either direction.", ["It points up.", "Halfway round.", "Draw it pointing down."], "Frame: “It faces the opposite way.”",
@@ -178,12 +178,12 @@ attach(L, {
           tell="“Check the way on the clock.”", reveals="Checks direction, not only size. Skip if overloaded.", tools=[TU("up", "quarter", "counterclockwise", char="car", hide=True)]),
         N("In this problem we find another turn.", "A quarter clockwise ends the same as three-quarters counterclockwise.", ["Start up.", "Go the other way: 9, 6, 3.", "3 quarters counterclockwise."],
           "Frame: “It is a three-quarter turn counterclockwise.”", "Turn a stick both ways on a clock.", "Writing quarter counterclockwise. Response: “Where does that end?”",
-          tell="“Go the other way round.”", reveals="Sees 2 turns that end the same. Skip if overloaded.", tools=[TU("up", "quarter"), TU("up", "three-quarter", "counterclockwise")]),
+          tell="“Go the other way around.”", reveals="Sees 2 turns that end the same. Skip if overloaded.", tools=[TU("up", "quarter"), TU("up", "three-quarter", "counterclockwise")]),
     ],
     "exit": [
         N("In this problem the arrow does a half turn.", "Up to down.", ["Halfway round.", "Circle C."], "Read the choices aloud.", "Read aloud; no prompting.",
           "Circling B (a quarter). Note it.", reveals="Half turn faces the opposite way.", tools=[TU("up", "half")]),
-        N("In this problem we check an idea.", "True: a full turn goes all the way round, so it ends where it started.", ["Think: all the way round.", "Circle True."], "Read the sentence aloud.", "Read aloud.",
+        N("In this problem we check an idea.", "True: a full turn goes all the way around, so it ends where it started.", ["Think: all the way around.", "Circle True."], "Read the sentence aloud.", "Read aloud.",
           "Circling False. Note it for tomorrow.", reveals="A full turn ends where it started.", tools=[TU("up", "full")]),
     ],
 })
@@ -203,8 +203,8 @@ def TURN(start, end_, size, way, kind="arrow", t=None):
     """a support card for one turn: body turn + paper arrow on a clock, then a before / after drawing."""
     return S([f"Put a paper {kind} on a clock face. Point it {start}.", f"Turn it {size} {way}" + (" (the way clock hands go)." if way == "clockwise" else " (the other way from clock hands)."),
               f"Stop. It points {end_}.", "Stand up and do the same turn with your body."],
-             ["Draw a circle. Draw the start line.", f"Shade the part of the circle it turned: {size}.", f"Draw an arrow round the circle {way}."],
-             f"“It turned {size} of the way round. It went {way}.”", t or [TU(start, size if size != "a full turn" else "full", way)])
+             ["Draw a circle. Draw the start line.", f"Shade the part of the circle it turned: {size}.", f"Draw an arrow around the circle {way}."],
+             f"“It turned {size} of the way around. It went {way}.”", t or [TU(start, size if size != "a full turn" else "full", way)])
 
 
 SUP = {

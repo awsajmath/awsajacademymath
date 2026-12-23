@@ -80,7 +80,7 @@ L["guide"] = guide(
     vocab=[("fact family", "the facts we get from one fact"), ("inverse", "subtract undoes add"), ("tens", "groups of 10")],
     words=["“If you know 5 + 3 = 8, what else do you know?”", "“Which digits stay the same? Which unit has changed?”",
            "“Say it: 5 tens plus 3 tens is equal to 8 tens.”", "“Use the fact you know to find the missing part.”"],
-    routine="Say the known fact → say it in units → scale to tens, then hundreds → turn it round (subtract) → use it.",
+    routine="Say the known fact → say it in units → scale to tens, then hundreds → turn it around (subtract) → use it.",
     route=["5 + 3 = 8 → 8 tens = 80 → 8 hundreds = 800.", "Bar model 900, 500, 400: the 4 facts.", "83 − 5 = 78, so 830 − 50 = 780."],
     ido_watch=["<b>50 + 60 = 111:</b> “5 tens + 6 tens = 11 tens. 11 tens is 110.”", "<b>Scales only one number:</b> “Both numbers become tens.”"],
     talk="A says the fact in ones. B says it in tens, then hundreds. Swap.",

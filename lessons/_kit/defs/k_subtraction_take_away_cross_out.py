@@ -195,7 +195,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem 5 frogs. 1 jumps away.", point="Take away 1: the frogs left are 1 fewer.",
         steps=["Count all the frogs: 5.", "1 is crossed out.", "Count the frogs left: 4.", "Count how many are left."],
         tools=[OB("frog", 5), CT(5)], tell="“Count only the frogs that are not crossed out.”",
-        ell="Hop your hand for “jumps away”. Frame: “Now there are ___.”", tier2="Put counters on the frogs; take 1 off.",
+        ell="Jump your hand for “jumps away”. Frame: “Now there are ___.”", tier2="Put counters on the frogs; take 1 off.",
         watch="Writing 5. Response: “1 jumped away. Is it still here?”"),
     _gd(intro="In this problem 6 balls. 3 are taken away.", point="Cross-outs are gone: half of the balls are left.",
         steps=["Count all the balls: 6.", "Count the crossed out: 3.", "Count the balls left: 3.", "Count how many are left."],

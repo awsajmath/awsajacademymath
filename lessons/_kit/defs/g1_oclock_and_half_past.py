@@ -113,7 +113,7 @@ L["guide"] = guide(
     support="A geared demo clock, pupil clocks, digital time cards.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: o’clock, half past, hour hand.",
-                      point="The minute hand goes all the way round in 1 hour. On 12 it is exactly the hour; on 6 it has gone half way round: half past. The hour hand moves halfway too.",
+                      point="The minute hand goes all the way around in 1 hour. On 12 it is exactly the hour; on 6 it has gone half way around: half past. The hour hand moves halfway too.",
                       ell="Point the long hand up: “o’clock.” Point it down: “half past.” Show 2:30 on a card: “half past 2.” Students echo.",
                       student="“When the minute hand points at 6, the time is half past 2.” Rehearse: choral, partner, on your own.",
                       tier2="Turn a geared clock from 2 o’clock to half past 2. Stop and point to each hand.")
@@ -125,11 +125,11 @@ attach(L, {
           stuck="Gate: if o’clock is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we name the hour hand.", "The hour hand is the short hand.", ["Look at both hands.", "Circle short."],
           "Frame: “The hour hand is short.”", "Lay a short and a long pencil on a clock.", "Circling long. Response: “Long is the minute hand.”", tools=[CLK(3)]),
-        N("In this problem we find 6 on the clock.", "6 is at the bottom, half way round from 12.", ["Count round from 12.", "Find the bottom number.", "Write 6."],
-          "Frame: “6 is at the bottom.”", "Count round the clock face together.", "Writing 12. Response: “12 is at the top.”"),
+        N("In this problem we find 6 on the clock.", "6 is at the bottom, half way around from 12.", ["Count around from 12.", "Find the bottom number.", "Write 6."],
+          "Frame: “6 is at the bottom.”", "Count around the clock face together.", "Writing 12. Response: “12 is at the top.”"),
     ],
     "ido": [
-        N("In this problem we read half past 2.", "The minute hand has gone half way round (6), so the hour hand has gone half way from 2 to 3. It has passed 2: half past 2, or 2:30.",
+        N("In this problem we read half past 2.", "The minute hand has gone half way around (6), so the hour hand has gone half way from 2 to 3. It has passed 2: half past 2, or 2:30.",
           ["Minute hand: 6, half past.", "Hour hand: between 2 and 3.", "It passed 2.", "Write 2."],
           "Point to each hand. Frame: “When the minute hand points at 6, the time is half past 2.”", "Turn a geared clock from 2 o’clock to half past 2.",
           "Saying half past 3. Response: “Which number has the hour hand passed?”", say="“Where does the minute hand point? Which number has the hour hand passed?”",
@@ -207,7 +207,7 @@ def S_half(h, write=False):
               f"Say “half past {h}”" + (f", then write {h}:30." if write else ".")],
              ["Draw a circle. Draw a line from 12 down to 6: 2 halves.", f"Shade the half from 12 to 6.",
               f"Draw the short hand between {h} and {n}."],
-             f"“The long hand has gone half way round. The short hand has gone half way from {h} to {n}.”",
+             f"“The long hand has gone half way around. The short hand has gone half way from {h} to {n}.”",
              [CLK(h, 30), CLD(h, 30)] if write else [CLK(h, 30), {"k": "fractioncircles"}])
 
 
@@ -223,7 +223,7 @@ SUPPORT = {
         S(["Lay a short pencil and a long pencil on a paper clock.", "Hold up the short one: “hour hand”.", "Hold up the long one: “minute hand”."],
           ["Draw a clock with a short thick hand and a long thin hand.", "Write H by the short hand."], "“The short hand tells the hour.”", [CLK(3)]),
         S(["Hold a paper plate clock.", "Put a finger on 12 at the top.", "Count round to the bottom: 6."], ["Draw a clock face.", "Draw a line from 12 straight down.", "Circle the number at the end: 6."],
-          "“6 is half way round from 12.”", [CLK(12, 30)]),
+          "“6 is half way around from 12.”", [CLK(12, 30)]),
     ],
     "ido": [S_half(2, True), S_half(4, True)],
     "wedo": [S_half(7), S_half(10, True), S_oclock(11), S_half(11)],
@@ -263,7 +263,7 @@ L["warm4_guides"] = [
           tier2="Stand up and turn the same way as the arrow.", watch="Circling clockwise. Response: “Which way do the clock hands go?”",
           tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}],
           support=S(["Hold a pencil pointing up.", "Turn it a quarter turn to the left.", "Check with a clock: the hands go the other way."],
-                    ["Draw a clock face.", "Draw the clockwise arrow round the top.", "Compare it with the turn in the box."], "“Clock hands go clockwise. This turn goes the other way.”",
+                    ["Draw a clock face.", "Draw the clockwise arrow around the top.", "Compare it with the turn in the box."], "“Clock hands go clockwise. This turn goes the other way.”",
                     [{"k": "turns", "start": "up", "turn": "quarter", "dir": "counterclockwise", "end": True}, {"k": "clock", "time": "12:15"}])),
     _gd_s(intro="In this box we add 50 and 30.", steps=["50 is 5 tens.", "30 is 3 tens.", "5 tens and 3 tens is 8 tens.", "Write 80."],
           point="We add tens like ones: 5 + 3 = 8, so 5 tens + 3 tens = 8 tens, 80.", ell="Frame: “5 tens and 3 tens is ___ tens.”",

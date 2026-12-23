@@ -1439,7 +1439,7 @@
         if (together) {
           for (let r = q; r < j; r++) { ticks[r] = 'now'; hops.push({ from: r - 1, to: r, role: 'now', lab: ruleTxt }); }
           const list = vals.slice(q, j).map(fmt).join(', ');
-          step({ text: `Keep going ${ruleTxt}: ${list}.`, say: `We keep hopping ${ruleTxt}: ${list}.`, lit: vals.slice(q, j) }, { together: true });
+          step({ text: `Keep going ${ruleTxt}: ${list}.`, say: `We keep jumping ${ruleTxt}: ${list}.`, lit: vals.slice(q, j) }, { together: true });
           break;
         }
         ticks[q] = 'now'; hops.push({ from: q - 1, to: q, role: 'now', lab: ruleTxt, check: afterGap && q === i });

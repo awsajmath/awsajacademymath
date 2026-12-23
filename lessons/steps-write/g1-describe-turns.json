@@ -85,13 +85,13 @@
   "steps": [
    "Look at the start and the end of the turn.",
    "Count the quarter turns: 1, 2, 3, 4.",
-   "It ends where it started: all the way round.",
+   "It ends where it started: all the way around.",
    "So it is a full turn."
   ],
-  "why": "4 quarter turns go all the way round, and that is a full turn.",
+  "why": "4 quarter turns go all the way around, and that is a full turn.",
   "say": [
    "Back where it started.",
-   "All the way round.",
+   "All the way around.",
    "It is a full turn."
   ],
   "answer": "It is a full turn."
@@ -198,18 +198,18 @@
   "goal": "We find: where the arrow points after a full turn.",
   "steps": [
    "Lay your pencil on the arrow. It points right.",
-   "A full turn is 4 quarter turns: all the way round.",
+   "A full turn is 4 quarter turns: all the way around.",
    "Turn the pencil 4 quarter turns: 1, 2, 3, 4.",
    "So draw the arrow pointing right, back where it started."
   ],
-  "why": "A full turn goes all the way round, so it ends where it started.",
+  "why": "A full turn goes all the way around, so it ends where it started.",
   "say": [
    "A full turn is 4 quarters.",
    "Back where it started.",
    "The arrow points right."
   ],
   "answer": "The arrow points right, back where it started.",
-  "keep": [0, {"k": "gk", "p": [["turn", 90, 360, "all the way round"]]}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], ["turn", 270, 90, "3"], ["turn", 360, 90, "4"], {"gap": 16}]]}, {"k": "shape", "shapes": [{"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "r", "t": "before"}, {"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "b", "t": "after"}]}],
+  "keep": [0, {"k": "gk", "p": [["turn", 90, 360, "all the way around"]]}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], ["turn", 270, 90, "3"], ["turn", 360, 90, "4"], {"gap": 16}]]}, {"k": "shape", "shapes": [{"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "r", "t": "before"}, {"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "b", "t": "after"}]}],
   "seePics": [-1, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], ["turn", 270, 90, "3"], ["turn", 360, 90, "4"], {"gap": 16}]]}, [{"k": "gk", "p": [["turn", 90, 360, "a full turn"]]}, {"k": "eq", "rows": ["after: ?"]}]]
  },
  "youdo-4": {
@@ -220,7 +220,7 @@
    "A half turn is 2 quarter turns. Turn 2 quarters: 1, 2.",
    "So draw the pencil pointing down."
   ],
-  "why": "A half turn goes halfway round, so the pencil faces the opposite way, either way round.",
+  "why": "A half turn goes halfway round, so the pencil faces the opposite way, either way around.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -251,17 +251,17 @@
    "Before, the candy points up.",
    "After, it points right.",
    "It turned the way clock hands go: clockwise.",
-   "Up to right is 1 quarter of the way round.",
+   "Up to right is 1 quarter of the way around.",
    "So it did a quarter turn clockwise."
   ],
-  "why": "4 quarter turns go all the way round. Up to right is 1 of them.",
+  "why": "4 quarter turns go all the way around. Up to right is 1 of them.",
   "say": [
    "It starts up.",
    "It stops right.",
    "A quarter turn clockwise."
   ],
   "answer": "It did a quarter turn clockwise.",
-  "keep": [{"k": "gk", "p": [["turn", 0, 0, "Before"]]}, 0, {"k": "gk", "p": [["turn", 0, 90, "clockwise"]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "1 quarter"], ["turn", 0, 360, "all the way round"], {"gap": 40}]]}, {"k": "gk", "p": [["turn", 0, 90, "Up to right"], ["opt", ["half turn clockwise", ["quarter turn clockwise", "now"]], {"z": 24}]]}]
+  "keep": [{"k": "gk", "p": [["turn", 0, 0, "Before"]]}, 0, {"k": "gk", "p": [["turn", 0, 90, "clockwise"]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "1 quarter"], ["turn", 0, 360, "all the way around"], {"gap": 40}]]}, {"k": "gk", "p": [["turn", 0, 90, "Up to right"], ["opt", ["half turn clockwise", ["quarter turn clockwise", "now"]], {"z": 24}]]}]
  },
  "youdo-6": {
   "goal": "We decide: did the car do a quarter turn clockwise?",
@@ -384,7 +384,7 @@
    ],
    "see": [
     ["Look at the 2 circles. Both turns start at the top.", {"k": "own", "marks": [["ring", 61, 5, 26, 24], ["ring", 251, 5, 26, 24]], "crop": [0, -14, 338, 190]}],
-    ["Clockwise: go round half the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"]], "crop": [0, -14, 338, 190]}],
+    ["Clockwise: go around half the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"]], "crop": [0, -14, 338, 190]}],
     ["Counterclockwise: go the other way from the top. Finish the half turn.", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.0 71.1", "b"], ["arrow", 200.2, 64.4, 201.0, 81.1, "b"]], "crop": [0, -14, 338, 190]}],
     ["So do both turns stop at the same place? Circle True or False.", [{"k": "own", "crop": [0, -14, 338, 190], "h": 230, "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.0 71.1", "b"], ["arrow", 200.2, 64.4, 201.0, 81.1, "b"]]}, {"k": "cards", "items": ["True", "False"]}]]
    ],
@@ -432,12 +432,12 @@
   "goal": "We decide: does a full turn end where it started?",
   "steps": [
    "The arrow starts here, at the top. It begins to turn.",
-   "A full turn goes all the way round.",
+   "A full turn goes all the way around.",
    "So the arrow is back where it started. Circle True."
   ],
-  "why": "A full turn is 4 quarter turns: all the way round.",
+  "why": "A full turn is 4 quarter turns: all the way around.",
   "say": [
-   "All the way round.",
+   "All the way around.",
    "Back to the start."
   ],
   "answer": "True",

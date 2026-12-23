@@ -45,7 +45,7 @@ L = dict(
         dict(prompt="Draw 4 groups of 5. Then find the total.", work=DRAW + eq("4 × 5 = {B}"), a="4 circles with 5 dots · 20",
              notes="DO: Draw 4 circles first. Then 5 dots in each. Count in 5s: 5, 10, 15, 20."),
         dict(prompt="Complete. Explain what is the same.", svg=svg.stack(plates(2, 5, r=16, color=RED), plates(5, 2, r=16, color=GRN), gap=26),
-             work=eq("2 × 5 = {B}") + eq("5 × 2 = {B}"), a="10 · 10. Same numbers, the other way round. Same total.",
+             work=eq("2 × 5 = {B}") + eq("5 × 2 = {B}"), a="10 · 10. Same numbers, the other way around. Same total.",
              notes="ASK: 'Top: how many groups? Bottom: how many groups?' Both make 10. SAY: '2 × 5 and 5 × 2 have the same total.'"),
         dict(prompt="Write the multiplication.", svg=plates(9, 1, r=20, per_row=3), work=MULT, a="9 × 1 = 9 (3 × 3 = 9 is right too: 3 rows of 3)",
              notes="ASK: 'How many in each group? Just 1.' SAY: '9 groups of 1 is 9.'"),
@@ -148,7 +148,7 @@ guides(L, "wedo", [
         ell="Teach “draw” with gestures.", tier2="Draw the circles for them.", watch="Drawing 5 groups of 4. Response: “How many groups? 4.”"),
     _gd(intro="In this problem we compare 2 × 5 and 5 × 2.", steps=["Top: 2 groups of 5 = 10.", "Bottom: 5 groups of 2 = 10.", "Same total."],
         tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}], point="Swap the numbers, the total stays the same.",
-        say="“What is the same? What is different?”", student="“They have the same numbers, the other way round.”",
+        say="“What is the same? What is different?”", student="“They have the same numbers, the other way around.”",
         ell="Frame: “The same: ___. Different: ___.”", tier2="Build both with counters and count.", watch="Thinking the totals differ. Response: “Count both pictures.”"),
     _gd(intro="In this problem each group has 1.", steps=["Count the groups: 9.", "1 in each.", "Write 9 × 1 = 9."],
         tools=[EG(9, 1)], point="Groups of 1: the total is the number of groups.", say="“9 groups of 1.”", student="“9 × 1 = 9.”",
@@ -308,7 +308,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ groups of ... = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '2 groups of ___ = ...', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '2 groups of 6 = ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '2 × ___ = ...', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '2 × 6 = ___.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}], correct_when='Says 2 groups of 6 = 12 · 2 × 6 = 12 (or holds up the cards): 2 groups of 6 = 12 · 2 × 6 = 12', tool={'k': 'equalgroups', 'groups': 2, 'each': 6, 'total': 12}),
         dict(mode='build', prompt='Use counters in equal groups to show 4 groups of 5.', correct_when='Builds it: 4 circles with 5 dots · 20', tool={'k': 'equalgroups', 'groups': 4, 'each': 5, 'total': 20}),
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '2 × 5 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '5 × 2 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 10 and 10 (or holds up the cards): 10 · 10. Same numbers, the other way round. Same total.', tool={'k': 'array', 'rows': 2, 'cols': 5, 'showTotal': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '2 × 5 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '5 × 2 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 10 and 10 (or holds up the cards): 10 · 10. Same numbers, the other way around. Same total.', tool={'k': 'array', 'rows': 2, 'cols': 5, 'showTotal': True}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}, {'prompt': '9 × ___ = ...', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '9 × 1 = ___.', 'choices': [8, 9, 10], 'answer': 9, 'card': 'fingers'}], correct_when='Says 9, 1 and 9 (or holds up the cards): 9 × 1 = 9', tool={'k': 'equalgroups', 'groups': 9, 'each': 1, 'total': 9}),
     ],
     "youdo": [

@@ -266,7 +266,7 @@ finish(L, {
     "exit": [
         dict(intro="In this problem we draw a circle and split it into fourths.",
              point="Fourths are 4 equal parts: 2 lines through the middle make 4 equal parts.",
-             ell="Read the task aloud once. Show 4 fingers: fourths.", tier2="No prompting. A round lid to draw round is fine.",
+             ell="Read the task aloud once. Show 4 fingers: fourths.", tier2="No prompting. A round lid to draw around is fine.",
              watch="4 parts that are not equal. Note it for tomorrow.", reveals="Makes 4 equal parts of a circle (assessment item).",
              tools=[{"k": "fractioncircles", "den": 4, "shaded": 0}]),
         dict(intro="In this problem we find the denominator of a hexagon.", point="6 equal parts: the denominator is 6, 1 sixth is shaded.",

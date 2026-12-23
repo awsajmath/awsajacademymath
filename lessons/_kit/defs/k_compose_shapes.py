@@ -237,7 +237,7 @@ def CNT(n, piece, big, tools):
 
 add_support(L, {
     "prereq": [
-        S(["Hold a square, a triangle and a rectangle block.", "Run a finger round each. Count the sides.", "Pick the one with 3 sides."], ["Draw a triangle.", "Number its 3 sides."],
+        S(["Hold a square, a triangle and a rectangle block.", "Run a finger around each. Count the sides.", "Pick the one with 3 sides."], ["Draw a triangle.", "Number its 3 sides."],
           "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "rectangle"], "show": ["sides"]}]),
         S(["Lay a straw along each side of a rectangle card.", "Count the straws: 4."], ["Draw a rectangle.", "Number each side: 1, 2, 3, 4."],
           "“A rectangle has 4 sides: 2 long and 2 short.”", [{"k": "shapes2d", "shape": "rectangle", "show": ["sides"]}]),
@@ -250,16 +250,16 @@ add_support(L, {
         CNT(6, "triangle", "hexagon", [PB(["triangle"] * 6, "hexagon")]),
     ],
     "wedo": [
-        S(["Give 2 paper squares.", "Join them side to side.", "Count the sides: 2 long, 2 short."], ["Draw 2 squares side by side.", "Trace round the outside: a rectangle."],
+        S(["Give 2 paper squares.", "Join them side to side.", "Count the sides: 2 long, 2 short."], ["Draw 2 squares side by side.", "Trace around the outside: a rectangle."],
           "“2 squares make a rectangle: the new shape is longer than it is tall.”", [PB(["square", "square"], "rectangle"), SH("square", "rectangle")]),
         CNT(3, "square", "rectangle", [PB(["square"] * 3, "rectangle"), GR(3, 1)]),
-        S(["Give 2 paper triangles.", "Join the 2 short straight sides.", "Count the outside sides: 3."], ["Draw the 2 triangles joined.", "Trace round the outside. Count the sides: 3."],
+        S(["Give 2 paper triangles.", "Join the 2 short straight sides.", "Count the outside sides: 3."], ["Draw the 2 triangles joined.", "Trace around the outside. Count the sides: 3."],
           "“The joined sides go inside. The outside has 3 sides: a larger triangle.”", [TG("triangle"), SH("right triangle", "triangle")]),
         S(["Fold a paper square corner to corner.", "Cut along the fold.", "Count the pieces: 2 triangles."], ["Draw a square.", "Draw 1 line from corner to corner."],
           "“A line from corner to corner cuts the square into 2 triangles.”", [TG("square"), SH("square", "right triangle")]),
     ],
     "youdo": [
-        S(["Give 2 paper rectangles, 2 squares long and 1 square tall.", "Put one on top of the other. Join the long sides."], ["Draw 2 long rectangles, one on top of the other.", "Trace round the outside: 4 equal sides."],
+        S(["Give 2 paper rectangles, 2 squares long and 1 square tall.", "Put one on top of the other. Join the long sides."], ["Draw 2 long rectangles, one on top of the other.", "Trace around the outside: 4 equal sides."],
           "“The 2 rectangles together are as tall as they are long: a square.”", [PB(["square"] * 4, "square"), SH("rectangle", "square")]),
         CNT(2, "triangle", "square", [TG("square"), SH("square", "right triangle")]),
         CNT(4, "square", "big square", [PB(["square"] * 4, "square"), GR(2, 2)]),
@@ -267,7 +267,7 @@ add_support(L, {
         S(["Fold a paper square in half, side to side.", "Cut along the fold.", "Count the pieces: 2 rectangles."], ["Draw a square.", "Draw 1 line across the middle."],
           "“A line across the middle makes 2 rectangles, each long and thin.”", [SH("square", "rectangle"), GR(2, 2)]),
         CNT(4, "square", "shape", [PB(["square"] * 4), GR(3, 2)]),
-        S(["Give 2 paper squares.", "Join them. Count the sides: 4."], ["Draw 2 squares side by side.", "Trace round the outside. Count the sides: 4."],
+        S(["Give 2 paper squares.", "Join them. Count the sides: 4."], ["Draw 2 squares side by side.", "Trace around the outside. Count the sides: 4."],
           "“A triangle has 3 sides. This shape has 4: a rectangle. Badr is wrong.”", [PB(["square", "square"], "rectangle"), SH("triangle", "rectangle")]),
         CNT(4, "triangle", "rectangle", [GR(2, 1), SH("rectangle", "right triangle")]),
     ],

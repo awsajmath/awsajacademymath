@@ -198,7 +198,7 @@ def pairs_of(n, kind="sock", s=1.0, per_row=6):
 
 
 def line2s(to=20, step=2, blanks=(), unit=26, hops=0, fs=19):
-    """a number line 0..to in 1s, every `step` labeled; hops = number of +step arcs drawn from 0;
+    """a number line 0..to in 1s, every `step` labeled; jumps = number of +step arcs drawn from 0;
     blanks = values whose label is an empty box to write in."""
     y = 74
     Wd = to * unit + 40

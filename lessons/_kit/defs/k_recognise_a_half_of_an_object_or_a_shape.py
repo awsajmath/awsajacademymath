@@ -525,7 +525,7 @@ L["warm4_guides"] = [
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
         tier2="Trace each shape with a finger. Count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "hideNames": True}],
-        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger around each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
                   "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
     _gd(intro="In this box we count in 10s.", steps=["Say 10, 20, 30.", "Say the next ten.", "Write 40."],
         point="Counting in 10s adds 1 ten each time: 3 tens, then 4 tens.", ell="Frame: “10, 20, 30, 40.”", tier2="Count bundles of 10 straws.",

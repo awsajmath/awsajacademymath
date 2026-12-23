@@ -298,7 +298,7 @@ L["warm4_guides"] = [
         point="Start at the bigger number and count on.", ell="Frame: “7 and 2 make 9.”", tier2="Show 7 fingers, then 2 more.",
         watch="Counting from 1 again. Response: “Say 7. Then count on.”",
         tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[7, 8, "+1"], [8, 9, "+1"]]}],
-        support=S(["Put 7 counters on a ten frame.", "Add 2 more.", "Count: 9."], ["Draw a number track 0 to 10.", "Start at 7. Hop 2: 8, 9."],
+        support=S(["Put 7 counters on a ten frame.", "Add 2 more.", "Count: 9."], ["Draw a number track 0 to 10.", "Start at 7. Jump 2: 8, 9."],
                   "“Start at 7. Count on 2.”", [{"k": "tenframe", "count": 9}, {"k": "numbertrack", "from": 0, "to": 10, "marker": 7}])),
 ]
 

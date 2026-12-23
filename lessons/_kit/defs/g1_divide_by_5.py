@@ -127,7 +127,7 @@ attach(L, {
           "Frame: “10 shared into 5 groups is 2 each.”", "Real plates and counters.", "Writing 5. Response: “How many on 1 plate?”",
           tools=[{"k": "barmodel", "mode": "share", "total": 10, "groups": 5, "each": "?"}]),
         N("In this problem we count jumps of 5.", "0, 5, 10, 15, 20, 25, 30: 6 jumps of 5 make 30, so 30 ÷ 5 = 6.", ["Start at 0.", "Jump 5 each time to 30.", "Count the jumps: 6."],
-          "Frame: “6 jumps of 5 make 30.”", "Hop a finger on the line.", "Writing 5. Response: “Count the jumps, not the numbers.”", tools=[NL(6)]),
+          "Frame: “6 jumps of 5 make 30.”", "Jump a finger on the line.", "Writing 5. Response: “Count the jumps, not the numbers.”", tools=[NL(6)]),
     ],
     "wedo": [
         N("In this problem we count 5 dh coins.", "25 dirhams is 5 coins of 5 dh. 25 ÷ 5 = 5.", ["Count in 5s: 5, 10, 15, 20, 25.", "5 coins."],

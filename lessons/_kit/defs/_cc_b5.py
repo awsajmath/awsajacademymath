@@ -326,7 +326,7 @@ def whole_bars(wholes, d, shade_all=False, uw=None, W=None, h=None, label=True, 
 
 
 def num_line_frac(wholes, d, W=380, jumps=True, fs=28):
-    """a number line 0 to `wholes`, ticks at every 1/d, whole numbers labeled, hops of 1/d drawn above (red)."""
+    """a number line 0 to `wholes`, ticks at every 1/d, whole numbers labeled, jumps of 1/d drawn above (red)."""
     x0, x1 = 20, W - 20
     n = wholes * d
     step = (x1 - x0) / n

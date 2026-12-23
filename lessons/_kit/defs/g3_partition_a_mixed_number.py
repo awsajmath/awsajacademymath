@@ -393,7 +393,7 @@ L["warm4_guides"] = [
        watch="Writing 8:45 or 9:07. Response: “The short hand has not reached 8. The long hand shows the minutes.”",
        support=dict(concrete=["Use a clock with hands. Set it to 7:00.", "Move the long hand round in 5s to the 9: 45 minutes."],
                     visual=["Write 5, 10, 15 … next to the numbers on the clock.", "Stop at the long hand: 45."],
-                    say="“The long hand goes all the way round in 60 minutes. On the 9 it is 45 minutes past.”", ideas="Read 7:30 first.",
+                    say="“The long hand goes all the way around in 60 minutes. On the 9 it is 45 minutes past.”", ideas="Read 7:30 first.",
                     tools=[{"k": "clock", "time": "7:45"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

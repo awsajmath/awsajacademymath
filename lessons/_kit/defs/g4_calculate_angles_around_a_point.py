@@ -37,7 +37,7 @@ L = dict(
         dict(q='<p class="big">360 − 130 =</p>', a="230", slide="360 − 130 = ___", calc=True),
     ],
     intro=dict(
-        vocab=[("full turn", "all the way round: 360°"), ("angles around a point", "angles that meet at 1 point and fill a full turn"),
+        vocab=[("full turn", "all the way around: 360°"), ("angles around a point", "angles that meet at 1 point and fill a full turn"),
                ("sum", "the total when we add")],
         svg=around([90, 120, 150]),
         rule="Angles around a point add up to 360°. To find a missing angle: add the angles you know. Then subtract from 360°.",
@@ -93,7 +93,7 @@ L["guide"] = guide(
     strands=["multiplication facts (fluency)", "perimeter (last week)", "decimals (last month)", "column subtraction (last term)"],
     checks=["A full turn is 360°.", "Angles on a straight line: 180 − 70 = 110.", "360 − 130 = 230."],
     gate="if students cannot say “a full turn is 360°”, show 4 right angles around a point first: 4 × 90° = 360°.",
-    vocab=[("full turn", "all the way round: 360°"), ("angles around a point", "they fill a full turn"), ("sum", "the total")],
+    vocab=[("full turn", "all the way around: 360°"), ("angles around a point", "they fill a full turn"), ("sum", "the total")],
     words=["“A full turn is 360°.”", "“Add the angles you know. Then take the total from 360°.”", "“Is your answer sensible? Check: do all the angles add to 360°?”"],
     routine="Point to the dot, trace the full turn with a finger, add the known angles, subtract from 360, check the sum is 360.",
     route=["A full turn: 4 right angles = 360°.", "One angle known: 360 − 130 = 230.", "Two angles known: add first (137 + 157 = 294), then 360 − 294 = 66.",
@@ -113,14 +113,14 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: full turn, angles around a point, sum.",
                       point="A full turn is 4 right angles, so 360°: any angles that meet at a point and fill the turn add up to 360°.",
-                      ell="Turn all the way round on the spot: “full turn, 360°”. Point to each angle and add aloud: “sum = total”.",
+                      ell="Turn all the way around on the spot: “full turn, 360°”. Point to each angle and add aloud: “sum = total”.",
                       student="“Angles around a point sum to 360°.” Rehearse: choral, partner, on your own.",
                       tier2="Cut a paper circle into 3 angles; put them back together around the dot: they make the full circle.",
                       watch="Students who think angles around a point make 180°. Response: “A straight line is half a turn. Around a point is a full turn.”")
 
 attach(L, {
     "prereq": [
-        N("In this problem we recall a full turn.", "A full turn is 4 right angles: 4 × 90° = 360°.", ["Turn all the way round.", "4 quarter turns.", "Write 360."],
+        N("In this problem we recall a full turn.", "A full turn is 4 right angles: 4 × 90° = 360°.", ["Turn all the way around.", "4 quarter turns.", "Write 360."],
           "Frame: “A full turn is 360°.”", "Show 4 right-angle corners around a dot.", "Writing 180. Response: “180° is a half turn.”", tools=[AN(360)]),
         N("In this problem we use a straight line.", "A straight line is 180°, so the missing angle is 180 − 70 = 110.", ["A straight line is 180°.", "180 − 70.", "Write 110."],
           "Frame: “Angles on a straight line sum to 180°.”", "Lay a ruler on the line.", "Writing 290. Response: “Is it a full turn or a straight line?”", tools=[AN(110)]),

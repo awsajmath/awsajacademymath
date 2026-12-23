@@ -4,8 +4,8 @@ square in the 4 sides hoop), the step page (notes and guidance, key questions, s
 squares and rectangles in different orientations, Bear in a Square, hide and find shapes and sort them into 2 hoops, build
 squares and rectangles with craft sticks) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
-from defs._pk_a import line_of, frame, side, stack, caption, one, hoops2, drawbox, INK
-from defs._pk_b3 import V, opts, shape, outline, SQ, RC
+from defs._pk_a import line_of, frame, side, stack, caption, one, drawbox, INK
+from defs._pk_b3 import V, opts, shape, outline, sort_loose, SQ, RC
 import svg
 
 F = lambda s: frame(s, pad=10)
@@ -98,8 +98,7 @@ L = dict(
              a="the square, the tall rectangle and the wide rectangle",
              notes="Put real shapes on the carpet. A child picks one up and traces it: 'How many sides?' Count together. "
                    "ASK: 'Does it have 4 sides?' Put the 4-sided shapes in a hoop. All say: 'It has 4 sides.'"),
-        dict(prompt="Sort the shapes: 4 sides or not 4 sides.", svg=hoops2(labels=(shape("square", 46), shape("circle", 46)), w=240, h=140,
-                                                                          inside=((shape("rect", 60), shape("square", 54, rot=45)), (shape("circle", 56), shape("tri", 56)))),
+        dict(prompt="Sort the shapes: 4 sides or not 4 sides.", svg=sort_loose(("4 sides", "not 4 sides"), (shape("rect", 76), shape("circle", 72), shape("square", 66, rot=45), shape("tri", 74))),
              a="4 sides: the rectangle and the turned square. Not 4 sides: the circle and the triangle.",
              notes="Lay out 2 hoops. Hold up each shape. Count the sides together, then a child puts it in a hoop. "
                    "ASK: 'Why does it go here?' Frame: 'It has 4 sides.' / 'It does not have 4 sides.'"),

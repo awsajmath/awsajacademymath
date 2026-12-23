@@ -77,11 +77,11 @@
  "ido-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 2 and 3. It has gone past 2.",
    "So the time is half past 2."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 2.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -108,12 +108,12 @@
  "wedo-1": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 10 and 11. It has gone past 10.",
    "Half past is 30 minutes. Now write it: the hour, then :, then the minutes.",
    "So it is half past 10. Write 10:30."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 10.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 10.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -124,7 +124,7 @@
  "wedo-2": {
   "goal": "We find: where the hands go for 11 o’clock.",
   "steps": [
-   "O’clock: the long hand goes all the way round, back to the top.",
+   "O’clock: the long hand goes all the way around, back to the top.",
    "The short hand points to the hour.",
    "So draw both hands: the long hand points to 12, and the short hand points to 11."
   ],
@@ -139,11 +139,11 @@
  "youdo-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 1 and 2. It has gone past 1.",
    "So the time is half past 1."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 1.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 1.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -219,14 +219,14 @@
  "youdo-5": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 5 and 6. It has gone past 5.",
    "a) 5 o’clock: no. The long hand is not on 12.",
    "b) half past 5: yes.",
    "c) half past 6: no. The short hand has gone past 5, not 6.",
    "So circle b) half past 5."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 5.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -237,12 +237,12 @@
  "exit-1": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 8 and 9. It has gone past 8.",
    "Half past is 30 minutes. Now write it: the hour, then :, then the minutes.",
    "So it is half past 8. Write 8:30."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 8.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 8.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",

@@ -55,7 +55,7 @@ def shifted(num, k):
     return ip + ("." + fp if fp else "")
 
 
-HOP_GAP = 7                  # px: each hop starts this far past a column center and lands this far before the next
+HOP_GAP = 7                  # px: each jump starts this far past a column center and lands this far before the next
 HOP_HEAD_L, HOP_HEAD_W = 13, 7.5
 
 
@@ -100,11 +100,11 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
     """Place value chart: num in the top row, num × 10^k (k < 0: ÷) in the row under it. The decimal point is a
     fixed dot on the Ones | Tenths line in both rows. Zeros that only hold a place are gray on top and orange in the
     answer. show=False leaves the bottom row empty for students to write in. span = (highest, lowest) exponent.
-    Tim, 4 Dec (handoff/mockups/hops/variant-1b): the leading digit (ringed) hops one place at a time, one
-    semicircle per place, each hop labeled "× 10" or "÷ 10" and the move named above ("× 100: 2 places left"); the
-    caption says every digit moves. Hops never touch: each starts HOP_GAP px past a column center and lands HOP_GAP px
-    before the next. When op hides the answer ("× ?", "? 10") the hops are labeled "?" and the move is not named.
-    arrows=False draws no hops (students draw them): the chart keeps its old layout with op beside the rows."""
+    Tim, 4 Dec (handoff/mockups/hops/variant-1b): the leading digit (ringed) jumps one place at a time, one
+    semicircle per place, each jump labeled "× 10" or "÷ 10" and the move named above ("× 100: 2 places left"); the
+    caption says every digit moves. Jumps never touch: each starts HOP_GAP px past a column center and lands HOP_GAP px
+    before the next. When op hides the answer ("× ?", "? 10") the jumps are labeled "?" and the move is not named.
+    arrows=False draws no jumps (students draw them): the chart keeps its old layout with op beside the rows."""
     ds = _digits(num)
     real = _real(ds)
     moved = {e + k: d for e, d in ds if e in real}
@@ -132,7 +132,7 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
     hh = 42
     r = cw / 2
     if hops:
-        hop_band = (r - HOP_GAP) + 10 + 30 + 34                     # hops, per-hop labels, the big label
+        hop_band = (r - HOP_GAP) + 10 + 30 + 34                     # jumps, per-hop labels, the big label
         yband = 4 + hh
         y1 = yband + hop_band
         y2 = y1 + rh
@@ -152,7 +152,7 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
         body += _t(x(e) + cw / 2, 4 + hh / 2 + 8, lab, 21 if len(lab) < 4 else 18)
         for yy in (y1, y2):
             body += f'<rect x="{x(e)}" y="{yy}" width="{cw}" height="{rh}" fill="white" stroke="#222" stroke-width="2"/>'
-        if hops:                                                       # the columns carry on through the hop band
+        if hops:                                                       # the columns carry on through the jump band
             if e != hi:
                 body += f'<line x1="{x(e)}" y1="{4 + hh}" x2="{x(e)}" y2="{y1}" stroke="#c9d3dc" stroke-width="1.5" stroke-dasharray="5 5"/>'
         elif e != hi:
@@ -171,7 +171,7 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
         body += _t(x(e) + cw / 2, y1 + rh / 2 + fs * 0.36, d, fs, fill="#222" if e in real else GREY)
     if hops:
         step = 1 if k > 0 else -1
-        e0 = max(real)                                                  # the leading digit hops
+        e0 = max(real)                                                  # the leading digit jumps
         yb = y1 - 4
         for i in range(n):
             a, b = cxe(e0 + i * step), cxe(e0 + (i + 1) * step)

@@ -2,7 +2,7 @@
  "slug": "g2-interpret-pictograms",
  "scripts": {
   "3bdfa8df8d": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, 25, [30]. / 5 × 6 = [30].",
-  "27e5255081": "In *1 hour*, / the hour is 1 more. / The minutes stay. | 1 hour after 3:15 / is [4:15].",
+  "8ca5ea5a7d": "In *1 hour*, / the hour is 1 more. / The minutes stay. | 1 hour after 3:15 / is [4:15].",
   "089e179947": "30 is *3 tens*. / Only the tens digit changes. | 55, 65, 75. / 45 + 30 = [75].",
   "0a87fffe4a": "25 and 25 / make [50]. | 25 + 25 = [50]. / [50] + 10 = [60]. / There are [60] dirhams.",
   "d0e85da03c": "*Multiply* is equal groups. / 4 groups of 10. | 10, 20, 30, [40]. / 10 × 4 = [40].",

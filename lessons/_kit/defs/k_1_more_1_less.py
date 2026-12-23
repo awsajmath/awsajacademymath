@@ -161,7 +161,7 @@ for p, g in zip(L["youdo"], [
         watch="Mixing up the two answers. Response: “Which is bigger, 13 or 15? More is bigger.”"),
     _gd(point="★★ Table: 1 less | Number | 1 more.", ell="Read the headings aloud together: “1 less, number, 1 more.”", tier2="Use a 0 to 50 track next to the table.",
         steps="1. Read the middle number. 2. Left box: count back 1. 3. Right box: count on 1.", tell="“The middle number is the start. Left is less, right is more.”",
-        watch="Writing 30 and 32 the wrong way round. Response: “Left is 1 less. Which is less?”"),
+        watch="Writing 30 and 32 the wrong way around. Response: “Left is 1 less. Which is less?”"),
     _gd(point="★★ Base 10: draw or write 1 less and 1 more.", ell="Frame: “1 less than 38 is 37.”", tier2="Build 38 with real base 10 and move 1 cube.",
         steps="1. Count the sticks: 10, 20, 30. Count the cubes: 38. 2. 1 less: take a cube, 37. 3. 1 more: add a cube, 39.",
         tell="“Change a cube, not a stick.”", watch="Writing 28 or 48. Response: “1 cube, not 1 stick.”"),

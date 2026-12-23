@@ -262,7 +262,7 @@
   "pic": {
    "fp": "1y9ims4",
    "make": [
-    ["Put the 5 tiles on the table. Slide a finger round each edge.", {"k": "own", "crop": [0, 0, 575, 135]}],
+    ["Put the 5 tiles on the table. Slide a finger around each edge.", {"k": "own", "crop": [0, 0, 575, 135]}],
     ["Put a ruler on one side of B. Is the side straight?", {"k": "own", "marks": [["fill", 212, 30, 14, 104, "y"], ["path", "M212 30H226V134H212Z", "n"]], "crop": [0, 0, 575, 140]}],
     ["The ruler fits. The side is straight.", {"k": "own", "marks": [["line", 213, 40, 213, 121, "r"], ["fill", 213, 30, 14, 104, "y"], ["path", "M213 30H227V134H213Z", "n"]], "crop": [0, 0, 575, 140]}],
     ["Try the ruler on A. Does it fit along the edge?", {"k": "own", "marks": [["fill", 98, 30, 14, 104, "y"], ["path", "M98 30H112V134H98Z", "n"]], "crop": [0, 0, 575, 140]}],
@@ -352,7 +352,7 @@
     ["Put the tiles in 2 piles, like the 2 groups.", {"k": "own"}],
     ["Take pile 1. Count the sides of each tile.", {"k": "own", "marks": [["path", "M115 61L115 121L55 121L55 61Z", "r"], ["path", "M191 83L169 121L131 99L153 61Z", "r"], ["path", "M153 137L153 197L93 197L93 137Z", "r"]], "crop": [0, 0, 250, 212]}],
     ["Each tile has 4 sides. Turn the tiles. Are the 4 sides equal?", {"k": "own", "marks": [["path", "M115 61L115 121L55 121L55 61Z", "r"], ["path", "M191 83L169 121L131 99L153 61Z", "r"], ["path", "M153 137L153 197L93 197L93 137Z", "r"], ["t", 85, 91, "4", "b", 26], ["t", 161, 91, "4", "b", 26], ["t", 123, 167, "4", "b", 26]], "crop": [0, 0, 250, 212]}],
-    ["Take pile 2. Slide a finger round each tile. Do you feel a corner?", {"k": "own", "marks": [["path", "M313 129A30 30 0 1 1 373 129A30 30 0 1 1 313 129Z", "r"], ["path", "M389 129A30 30 0 1 1 449 129A30 30 0 1 1 389 129Z", "r"]], "crop": [254, 0, 250, 212]}]
+    ["Take pile 2. Slide a finger around each tile. Do you feel a corner?", {"k": "own", "marks": [["path", "M313 129A30 30 0 1 1 373 129A30 30 0 1 1 313 129Z", "r"], ["path", "M389 129A30 30 0 1 1 449 129A30 30 0 1 1 389 129Z", "r"]], "crop": [254, 0, 250, 212]}]
    ],
    "see": [
     ["Look at the 2 groups. What is the same in each group?", {"k": "own"}],

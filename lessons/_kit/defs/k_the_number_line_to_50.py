@@ -128,13 +128,13 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Numbers sit on the marks; read the start, the end and the step.", ell="Pre-teach 3 words: number line, first number, last number. Point to each on a big line.",
                        student="“The first number is ___. The last number is ___. It goes up in ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Model first: hop along a floor number line, one hop per mark, then in 10s.")
+                       tier2="Model first: jump along a floor number line, one jump per mark, then in 10s.")
 for p, g in zip(L["ido"], [
     _gd(point="Track or line: numbers in boxes, or on marks.", say="“On a line the numbers sit on the marks.”", student="“On a number line, numbers go on the marks.”",
         ell="Point to a box, then to a mark; say each word.", tier2="Put a counter in a box on the track, then on a mark on the line.", watch="Writing numbers between the marks. Response: “The number sits ON the mark.”"),
     _gd(point="Label a 1s line that starts at 30.", say="“First 30, last 40, each jump is 1.”", student="“It goes up in 1s.”", ell="Read the three stems together.",
         tier2="Touch every mark and say its number.", watch="Writing 34 at 33. Response: “Count on from 32: next mark is 33.”"),
-    _gd(point="A line can go up in 10s and start at 10.", say="“The next mark is 20: each jump is 10.”", student="“It goes up in 10s.”", ell="Teach “jump” with a hop.",
+    _gd(point="A line can go up in 10s and start at 10.", say="“The next mark is 20: each jump is 10.”", student="“It goes up in 10s.”", ell="Teach “jump” with a jump.",
         tier2="Lay a ten rod for each jump.", watch="Writing 21, 22. Response: “Look at 10 and 20. How big is each jump?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -243,7 +243,7 @@ def NLQ(a, b, step, miss):
 
 def FILL(a, b, miss, say):
     """fill a 1s line: count on along the marks."""
-    return S(["Lay number cards " + str(a) + " to " + str(b) + " on a floor number line, 1 on each mark.", "Hop along: 1 hop for each mark. Say each number.",
+    return S(["Lay number cards " + str(a) + " to " + str(b) + " on a floor number line, 1 on each mark.", "Jump along: 1 jump for each mark. Say each number.",
               "Put the missing cards " + ", ".join(map(str, miss)) + " on their marks."],
              ["Draw the line with " + str(b - a + 1) + " marks.", "Start at " + str(a) + ". Write a number under every mark."],
              say, [NLQ(a, b, 1, miss), {"k": "hundred", "end": 100, "window": [(a // 10) * 10 + 1, (a // 10) * 10 + 20], "shade": list(miss)}])
@@ -251,11 +251,11 @@ def FILL(a, b, miss, say):
 
 add_support(L, {
     "prereq": [
-        S(["Show 3 tens and 6 ones with rods and cubes: 36.", "Add 1 cube at a time: 37, 38, 39."], ["Draw the track 36, 37, 38, ___.", "Hop on 1 box: 39."], "“1 more than 38 is 39, not 40.”",
+        S(["Show 3 tens and 6 ones with rods and cubes: 36.", "Add 1 cube at a time: 37, 38, 39."], ["Draw the track 36, 37, 38, ___.", "Jump on 1 box: 39."], "“1 more than 38 is 39, not 40.”",
           [NLQ(34, 40, 1, [39]), {"k": "bundles", "tens": 3, "ones": 9}]),
         S(["Lay ten rods down 1 at a time: 10, 20, 30.", "3 rods is 30."], ["Draw jumps of 10 on a line from 0.", "Write 10, 20, 30 under them."], "“Count in 10s: 1 more ten each time.”",
           [NLQ(0, 50, 10, [30]), {"k": "bundles", "tens": 3, "ones": 0}]),
-        S(["Build 27 with 2 rods and 7 cubes.", "Add 1 cube: 28."], ["Draw the track 26, 27, ___.", "Hop on 1 from 27: 28."], "“1 more is the next number: 28.”", [NLQ(25, 30, 1, [28])]),
+        S(["Build 27 with 2 rods and 7 cubes.", "Add 1 cube: 28."], ["Draw the track 26, 27, ___.", "Jump on 1 from 27: 28."], "“1 more is the next number: 28.”", [NLQ(25, 30, 1, [28])]),
     ],
     "ido": [
         S(["Put number cards in the boxes of a floor track.", "Now put the same cards on the marks of a floor line."], ["Draw a track with 10 in a box.", "Draw a line with 10 under a mark."],
@@ -267,7 +267,7 @@ add_support(L, {
           [{"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": "all", "marks": [23], "jumps": [[23, 22, ""], [22, 21, ""], [21, 20, ""]]}]),
         S(["Stand on 45 on a floor line.", "Step right: 46, 47, 48, 49, 50. These are greater than 45."], ["Draw the line 40 to 50.", "Ring 45. Color the marks to its right."],
           "“Greater than 45 is to the right. Do not circle 45.”", [{"k": "numberline", "from": 40, "to": 50, "step": 1, "labels": "all", "marks": [45], "jumps": [[45 + i, 46 + i, ""] for i in range(5)]}]),
-        S(["Put a counter on 30 on a floor line.", "Hop 1 mark at a time and count: 31 to 37.", "Stop at the arrow: 37."], ["Draw the line 30 to 40.", "Write a number under each mark from 30 to the arrow."],
+        S(["Put a counter on 30 on a floor line.", "Jump 1 mark at a time and count: 31 to 37.", "Stop at the arrow: 37."], ["Draw the line 30 to 40.", "Write a number under each mark from 30 to the arrow."],
           "“Start at 30. Count every mark: the arrow is on 37.”", [{"k": "numberline", "from": 30, "to": 40, "step": 1, "labels": [30, 40], "marks": [{"at": 37, "show": "?"}]}]),
     ],
     "youdo": [
@@ -276,7 +276,7 @@ add_support(L, {
         FILL(10, 20, [11, 14, 18], "“Start at 10. 11, 14, 18: the ones are the same as before.”"),
         S(["Put cards 28, 29, 30 on a floor line.", "Step back: 27, 26, 25. Step on: 31, 32."], ["Draw the line 25 to 32.", "Write the numbers from 28 back, then from 30 on."],
           "“Start from the numbers you know. Count back, then count on.”", [NLQ(25, 32, 1, [25, 26, 27, 31, 32])]),
-        S(["Put a counter on 20 on a floor line.", "Hop 1 mark at a time: 21 to 26."], ["Draw the line 20 to 30.", "Write a number under each mark up to the arrow: 26."],
+        S(["Put a counter on 20 on a floor line.", "Jump 1 mark at a time: 21 to 26."], ["Draw the line 20 to 30.", "Write a number under each mark up to the arrow: 26."],
           "“Count the marks from 20, not the gaps: 26.”", [{"k": "numberline", "from": 20, "to": 30, "step": 1, "labels": [20, 30], "marks": [{"at": 26, "show": "?"}]}]),
         S(["Lay ten rods along a 0 to 50 line, 1 for each jump.", "Count in tens to each arrow: 10, then 40."], ["Draw jumps of 10 from 0.", "Write 10, 20, 30, 40 under the marks."],
           "“Each mark is 10 more: 10 and 40.”", [NLQ(0, 50, 10, [10, 40]), {"k": "bundles", "tens": 4, "ones": 0}]),

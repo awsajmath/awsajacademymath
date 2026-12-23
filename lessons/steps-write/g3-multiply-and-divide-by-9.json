@@ -52,7 +52,7 @@
   "goal": "We find: the time 30 minutes after 4:15.",
   "steps": [
    "Start at 4:15.",
-   "30 minutes: the minute hand goes half way round.",
+   "30 minutes: the minute hand goes half way around.",
    "15 + 30 = 45 minutes. The hour is still 4.",
    "So 30 minutes after 4:15 is 4:45."
   ],

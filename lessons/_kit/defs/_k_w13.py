@@ -133,7 +133,7 @@ def tf3(a, b=0, c=0, cell=46, write=True):
 
 
 def nline(lo=0, hi=10, start=None, jumps=(), circles=(), unit=46, fs=26, write=True):
-    """0 to 10 number line. jumps = list of (count, color) hops of 1 drawn as arcs from `start`, one after another.
+    """0 to 10 number line. jumps = list of (count, color) jumps of 1 drawn as arcs from `start`, one after another.
     Numbers in `circles` are ringed."""
     n = hi - lo
     x0, y0 = 22, 80

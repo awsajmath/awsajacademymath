@@ -291,7 +291,7 @@ add_support(L, {
     "ido": [TOC(2, 8), TOC(4, 7)],
     "wedo": [
         TOC(3, 5), TOC(2, 3), TOC(1, 8),
-        S(["Build 23 with 2 rods and 3 cubes.", "Put each rod and cube on your drawing box.", "Draw round them."], ["Draw 2 long rods.", "Draw 3 small squares."],
+        S(["Build 23 with 2 rods and 3 cubes.", "Put each rod and cube on your drawing box.", "Draw around them."], ["Draw 2 long rods.", "Draw 3 small squares."],
           "“23 is 2 tens and 3 ones. A rod for each ten, a square for each one.”", [BU(2, 3), PV(23)]),
     ],
     "youdo": [
@@ -302,7 +302,7 @@ add_support(L, {
     ],
     "exit": [
         TOC(2, 4),
-        S(["Build 32 with 3 rods and 2 cubes.", "Put each one on your drawing box.", "Draw round them."], ["Draw 3 long rods.", "Draw 2 small squares."],
+        S(["Build 32 with 3 rods and 2 cubes.", "Put each one on your drawing box.", "Draw around them."], ["Draw 3 long rods.", "Draw 2 small squares."],
           "“32 is 3 tens and 2 ones.”", [BU(3, 2), PV(32)]),
     ],
 })

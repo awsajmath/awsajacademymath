@@ -84,7 +84,7 @@
    "make": [
     ["Take the 2 paper triangles. Put your finger on the long slanted side of each one.", {"k": "own", "marks": [["line", 130, 10, 10, 70, "b"], ["line", 338, 10, 218, 70, "b"]]}],
     ["Push the 2 blue sides together. Leave no gap.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "c": "p", "cut": [[0, 2]]}]}],
-    ["Run your finger round the outside. Count the sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "c": "p", "cut": [[0, 2]], "sides": ["1", "2", "3", "?"]}]}]
+    ["Run your finger around the outside. Count the sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 1], [0, 1]], "c": "p", "cut": [[0, 2]], "sides": ["1", "2", "3", "?"]}]}]
    ],
    "see": [
     ["Look at the 2 triangles. Find the long slanted side on each one.", {"k": "own", "marks": [["line", 130, 10, 10, 70, "b"], ["line", 338, 10, 218, 70, "b"]]}],
@@ -329,7 +329,7 @@
   "goal": "We find: how many sides a rectangle has.",
   "steps": [
    "Start at the top side. Say 1.",
-   "Trace round the shape.",
+   "Trace around the shape.",
    "Count each side once: 1, 2, 3 ...",
    "So a rectangle has 4 sides. Write 4."
   ],
@@ -451,7 +451,7 @@
  "youdo-6": {
   "goal": "We decide: is Badr's shape a triangle?",
   "steps": [
-   "Trace round the new shape.",
+   "Trace around the new shape.",
    "Count the sides: 1, 2, 3, 4.",
    "A triangle has 3 sides.",
    "So it is not a triangle. It is a rectangle. Circle False."
@@ -468,11 +468,11 @@
    "make": [
     ["Take 2 paper squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}, {"p": [[0, 0], [1, 0], [1, 1], [0, 1]], "c": "b"}]}],
     ["Push them together. The sides must touch.", {"k": "own", "marks": [["ring", 63, 4, 14, 72]]}],
-    ["Run your finger round the new shape. Count the sides.", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"], ["t", 70, -4, "1", "b", 18], ["t", 144, 40, "2", "b", 18], ["t", 70, 86, "3", "b", 18], ["t", -4, 40, "?", "b", 18]]}]
+    ["Run your finger around the new shape. Count the sides.", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"], ["t", 70, -4, "1", "b", 18], ["t", 144, 40, "2", "b", 18], ["t", 70, 86, "3", "b", 18], ["t", -4, 40, "?", "b", 18]]}]
    ],
    "see": [
     ["Teacher reads, class says it back. Look at Badr's 2 squares.", [{"k": "own"}, {"k": "gk", "p": [["t", "Badr says: “It is a triangle.”", "k", 24]]}]],
-    ["Trace round the outside of the new shape.", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"]]}],
+    ["Trace around the outside of the new shape.", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"]]}],
     ["Count the sides: 1, 2, 3 ...", {"k": "own", "crop": [-16, -14, 172, 110], "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"], ["t", 70, -4, "1", "b", 18], ["t", 144, 40, "2", "b", 18], ["t", 70, 86, "3", "b", 18], ["t", -4, 40, "?", "b", 18]]}],
     ["Look at a triangle. It has 3 sides. Is Badr's shape the same?", [{"k": "own", "h": 160, "marks": [["path", "M10,10 h120 v60 h-120 Z", "b"]]}, {"k": "gk", "p": [["sh", "triangle", {"n": 1, "lab": "triangle"}]]}]],
     ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]

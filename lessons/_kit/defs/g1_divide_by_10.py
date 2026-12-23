@@ -175,7 +175,7 @@ guides(L, "youdo", [
         tools=[GRP(60)], point="Count the groups of 10.", tell="“Count the rings, not the crayons.”", ell="Frame: “There are ___ packs.”",
         tier2="Count in 10s with a finger on each row.", watch="Writing 10. Response: “How many packs?”"),
     _gd(intro="In this problem we share 40 counters between 10 boxes.", steps=["1. Draw 1 dot in each box: 10.", "2. Again: 20, 30, 40.", "3. 4 in each box."],
-        tools=[SHARE(40)], point="Sharing between 10: one for each box, again and again.", tell="“One in each box, then go round again.”",
+        tools=[SHARE(40)], point="Sharing between 10: one for each box, again and again.", tell="“One in each box, then go around again.”",
         ell="Frame: “There are ___ in each box.”", tier2="Share real counters into 10 cups first.", watch="Drawing 10 in one box. Response: “Share fairly: one in each box.”"),
     _gd(intro="In this problem we divide 50 by 10.", steps=["1. How many tens in 50?", "2. Count in 10s: 5.", "3. Write 5 on the grid."],
         tools=[{"k": "bundles", "tens": 5, "ones": 0}], point="50 ÷ 10: 5 tens.", tell="“Count in 10s. Write the answer on the grid.”",
@@ -236,7 +236,7 @@ add_support(L, {
     ],
     "wedo": [
         _tens(80, say="“80 is 8 tens. 80 ÷ 10 = 8.”"),
-        S(["Make a floor number line in 10s.", "Hop 10 at a time from 0 to 90.", "Count the hops: 9."], ["Draw jumps of 10 from 0 to 90.", "Count the jumps."],
+        S(["Make a floor number line in 10s.", "Jump 10 at a time from 0 to 90.", "Count the hops: 9."], ["Draw jumps of 10 from 0 to 90.", "Count the jumps."],
           "“9 jumps of 10 make 90.”", [_J10(90), BUN(90)]),
         S(["Make 2 rows of 10 counters.", "2 rows of 10 is 20.", "20 split into rows of 10: 2 rows."], ["Draw the array: 2 rows of 10.", "Count the rows: 2."],
           "“2 × 10 = 20, so 20 ÷ 10 = 2.”", [ARR(2, 10), EQG(2, 10, total=20)]),

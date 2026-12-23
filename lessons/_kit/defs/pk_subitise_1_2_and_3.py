@@ -151,7 +151,7 @@ attach(L, {
             ell="Hold up 3 fingers for each plate.", tier2="Move 3 counters into a line, then a slant.",
             watch="Thinking a line is a new number. Response: “Count it to check: 3. Still 3.”"),
         _gd(intro="Look at the plates. How many dots?", steps=["Flash the first plate: 2.", "Flash the second plate: 1.", "Show fingers each time."],
-            tools=D(2), point="See 1 and 2 at once: 2 small groups we know make 3.", say="“How many? Show me.”", student="“There are 2 dots.” “There is 1 dot.”",
+            tools=D(2), point="See 2 at once, then 1 at once. 2 and 1 make 3.", say="“How many? Show me.”", student="“There are 2 dots.” “There is 1 dot.”",
             ell="For 1, say “There is 1 dot.”", tier2="Use real counters on a plate.",
             watch="Guessing a number. Response: “Look again. Show me on your fingers.”"),
         _gd(intro="Match the numbers to the dot plates.", steps=["Look at a plate.", "Say how many.", "Find the number card.", "Put it under the plate."],

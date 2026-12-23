@@ -241,7 +241,7 @@ def GS(pts):
 
 SUP = {
     "prereq": [
-        S(["Make a 6 by 4 rectangle with cm cubes or on a geoboard.", "Walk a finger round the edge. Count each cm: 20."], ["Draw it on grid paper.", "Write 6, 4, 6, 4 on the sides. Add."],
+        S(["Make a 6 by 4 rectangle with cm cubes or on a geoboard.", "Walk a finger around the edge. Count each cm: 20."], ["Draw it on grid paper.", "Write 6, 4, 6, 4 on the sides. Add."],
           "“Opposite sides are equal. Go all the way around.”", [G(6, 4)]),
         S(["Make a train of 17 cubes.", "Break off 9. Count what is left: 8."], ["Bar model: 17 on top, 9 and ? below.", "17 − 9 = 8."],
           "“The whole is 17. One part is 9. The other part is 17 − 9.”", [BAR(17, 9)]),
@@ -270,7 +270,7 @@ SUP = {
           "“Perimeter goes around. 27 counts the squares inside.”", [GS(W4)]),
     ],
     "youdo": [
-        S(["Copy the shape with cubes.", "Walk a finger round the edge, counting each square edge: 18."], ["Number the sides 1 to 6 and write each length."],
+        S(["Copy the shape with cubes.", "Walk a finger around the edge, counting each square edge: 18."], ["Number the sides 1 to 6 and write each length."],
           "“Count the short 1 cm sides too.”", [GS(Y1)]),
         S(["Make the shape with string on a geoboard (1 peg gap = 1 m).", "Count each side: 6, 2, 3, 4, 3, 6."], ["Tick each side as you add: 24 m."],
           "“The unit is meters.”", [GS(Y2)]),
@@ -284,10 +284,10 @@ SUP = {
           [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [3, "?", 3], "answer": 4}, GS(Y5)]),
         S(["Copy the shape on grid paper.", "Put a counter on each side: 6 counters.", "Find the sum with 6 numbers."], ["Number the sides. Match each number in sum b) to a side."],
           "“The sum needs one number for every side.”", [GS(Y6)]),
-        S(["Make a 9 by 3 rectangle with cm squares.", "Count the squares inside: 27 (area).", "Walk round the edge: 24 cm (perimeter)."],
+        S(["Make a 9 by 3 rectangle with cm squares.", "Count the squares inside: 27 (area).", "Walk around the edge: 24 cm (perimeter)."],
           ["Shade the inside on grid paper: 9 × 3 = 27.", "Trace the edge in a color: 9 + 3 + 9 + 3 = 24."], "“Area is the inside. Perimeter is the way around.”",
           [G(9, 3), {"k": "array", "rows": 3, "cols": 9, "showTotal": True}]),
-        S(["Cut shape A and rectangle B from grid paper.", "Lay string round each and compare the lengths: the same."],
+        S(["Cut shape A and rectangle B from grid paper.", "Lay string around each and compare the lengths: the same."],
           ["Find A: 4 + 1 + 2 + 3 + 6 + 4 = 20.", "Find B: 6 + 4 + 6 + 4 = 20."], "“The cut corner moves the sides in, not away. Both are 20 cm.”",
           [GS(Y8), G(6, 4)]),
     ],

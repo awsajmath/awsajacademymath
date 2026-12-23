@@ -35,11 +35,11 @@
  "warm-1": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
    "The short hand is between 9 and 10. It has gone past 9.",
    "So the time is quarter past 9."
   ],
-  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 9.",
+  "why": "A quarter of the way around is 15 minutes, so it is 15 minutes past 9.",
   "say": [
    "The long hand is on 3.",
    "That means quarter past.",
@@ -50,11 +50,11 @@
  "pre-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The long hand points to 3. It has gone a quarter of the way around: quarter past.",
    "The short hand is between 6 and 7. It has gone past 6.",
    "So the time is quarter past 6."
   ],
-  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 6.",
+  "why": "A quarter of the way around is 15 minutes, so it is 15 minutes past 6.",
   "say": [
    "The long hand is on 3.",
    "That means quarter past.",
@@ -434,7 +434,7 @@
     ["Look at the clock. The long hand points to the number 3.", {"k": "own", "marks": [["path", "M114.0 119.0L179.0 119.0L179.0 133.0L114.0 133.0Z", "o"]], "crop": [-14, -8, 280, 272]}],
     ["Look at a). Count in 5s from 12: 5, 10, ?", [{"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 218.0 126.0", "g"], ["dot", 126.0, 34.0, "g"], ["dot", 172.0, 46.3, "g"], ["dot", 205.7, 80.0, "g"], ["dot", 218.0, 126.0, "g"]], "crop": [-14, -8, 280, 272], "h": 235}, {"k": "cards", "items": ["a) 15 minutes past 12", "b) quarter past 12", "c) 3 minutes past 12"], "now": [0], "w": 2}]],
     ["We stop at 15 minutes. Does a) match?", [{"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 218.0 126.0", "g"], ["dot", 126.0, 34.0, "g"], ["dot", 172.0, 46.3, "g"], ["dot", 205.7, 80.0, "g"], ["dot", 218.0, 126.0, "g"], ["ring", 221.0, 112.0, 34, 28]], "crop": [-14, -8, 280, 272], "h": 235}, {"k": "cards", "items": ["a) 15 minutes past 12", "b) quarter past 12", "c) 3 minutes past 12"], "now": [0], "w": 2}]],
-    ["Look at b). How much of the clock did the long hand go round?", [{"k": "own", "marks": [["path", "M126 126L126.0 36.0A90 90 0 0 1 216.0 126.0Z", "g"], ["line", 126, 214, 126, 126, "g"], ["line", 38, 126, 126, 126, "g"]], "crop": [-14, -8, 280, 272], "h": 235}, {"k": "cards", "items": ["a) 15 minutes past 12", "b) quarter past 12", "c) 3 minutes past 12"], "now": [1], "w": 2}]],
+    ["Look at b). How much of the clock did the long hand go around?", [{"k": "own", "marks": [["path", "M126 126L126.0 36.0A90 90 0 0 1 216.0 126.0Z", "g"], ["line", 126, 214, 126, 126, "g"], ["line", 38, 126, 126, 126, "g"]], "crop": [-14, -8, 280, 272], "h": 235}, {"k": "cards", "items": ["a) 15 minutes past 12", "b) quarter past 12", "c) 3 minutes past 12"], "now": [1], "w": 2}]],
     ["Look at c). 3 minutes is only 3 small marks. Is the long hand there?", [{"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 154.4 38.5", "r"], ["dot", 154.4, 38.5, "r"]], "crop": [-14, -8, 280, 272], "h": 235}, {"k": "cards", "items": ["a) 15 minutes past 12", "b) quarter past 12", "c) 3 minutes past 12"], "now": [2], "w": 2}]],
     ["So circle all the ways that match the clock.", [{"k": "own", "crop": [-14, -8, 280, 272], "h": 235}, {"k": "cards", "items": ["a) 15 minutes past 12", "b) quarter past 12", "c) 3 minutes past 12"], "w": 2}]]
    ]
@@ -444,13 +444,13 @@
   "goal": "We decide: is 30 minutes past 5 the same as half past 5?",
   "steps": [
    "30 minutes past: the long hand is on 6.",
-   "Half past: the long hand goes half way round, to 6.",
+   "Half past: the long hand goes half way around, to 6.",
    "The hands are in the same place.",
    "So circle “the same”."
   ],
   "why": "30 minutes is half of the clock.",
   "say": [
-   "30 minutes is half way round.",
+   "30 minutes is half way around.",
    "The long hand is on 6.",
    "It is the same time."
   ],
@@ -460,14 +460,14 @@
    "make": [
     ["Set a toy clock to 5 o’clock.", {"k": "gk", "p": [["clk", 5, 0, {}]]}],
     ["Count in 5s to 30. Move the long hand as you count.", {"k": "gk", "p": [["clk", 5, 30, {"a": [0, 30], "lab": "30 minutes past 5"}]]}],
-    ["Fold a paper clock in half. Open it. Find half way round.", {"k": "gk", "p": [["pie", [[1, 2, "1 half"]]]]}],
+    ["Fold a paper clock in half. Open it. Find half way around.", {"k": "gk", "p": [["pie", [[1, 2, "1 half"]]]]}],
     ["Now set half past 5 on your clock. Did the long hand move?", {"k": "gk", "p": [["clk", 5, 30, {"lab": "half past 5"}]]}]
    ],
    "see": [
     ["Look at the clock. The long hand points to 6.", {"k": "own", "marks": [["path", "M133.0 114.0L133.0 179.0L119.0 179.0L119.0 114.0Z", "o"]], "crop": [-14, -8, 280, 272]}],
     ["Count in 5s from 12 to the long hand. How many minutes?", {"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 126.0 218.0", "g"], ["dot", 126.0, 34.0, "g"], ["dot", 172.0, 46.3, "g"], ["dot", 205.7, 80.0, "g"], ["dot", 218.0, 126.0, "g"], ["dot", 205.7, 172.0, "g"], ["dot", 172.0, 205.7, "g"], ["dot", 126.0, 218.0, "g"]], "crop": [-14, -8, 280, 272]}],
     ["30 minutes. This clock shows 30 minutes past 5.", {"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 126.0 218.0", "g"], ["dot", 126.0, 34.0, "g"], ["dot", 172.0, 46.3, "g"], ["dot", 205.7, 80.0, "g"], ["dot", 218.0, 126.0, "g"], ["dot", 205.7, 172.0, "g"], ["dot", 172.0, 205.7, "g"], ["dot", 126.0, 218.0, "g"], ["ring", 109.0, 224.0, 34, 28]], "crop": [-14, -8, 280, 272]}],
-    ["Now think of half past 5. The long hand goes half way round.", {"k": "own", "marks": [["path", "M126 126L126.0 36.0A90 90 0 0 1 126.0 216.0Z", "g"]], "crop": [-14, -8, 280, 272]}],
+    ["Now think of half past 5. The long hand goes half way around.", {"k": "own", "marks": [["path", "M126 126L126.0 36.0A90 90 0 0 1 126.0 216.0Z", "g"]], "crop": [-14, -8, 280, 272]}],
     ["So look at where the long hand stops each time. Circle the answer.", [{"k": "own", "marks": [["path", "M133.0 114.0L133.0 179.0L119.0 179.0L119.0 114.0Z", "o"]], "crop": [-14, -8, 280, 272], "h": 230}, {"k": "cards", "items": ["the same", "different"]}]]
    ]
   }

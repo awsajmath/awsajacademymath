@@ -40,6 +40,8 @@ section.on{display:block}
 .avis{margin:18px 0 0 70px}.avis svg,.avis img{max-height:140px;max-width:340px;width:auto;height:auto}
 .aval{position:absolute;right:26px;bottom:20px;font:700 50px Andika;color:#1E7B34}
 .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.cgrid:has(>.ccell:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}   /* 2 questions fill the slide */
+.ccell>.mg-note{position:absolute;left:84px;right:18px;top:14px;min-height:60px;margin:0;display:flex;align-items:center;justify-content:center;font-size:30px;line-height:1.15;color:#1E6B34;z-index:2}   /* Show answer: in the row of the number */
 .ccell{position:relative;border:3px solid #6A4C93;border-radius:8px;height:700px;padding:20px;text-align:center}
 .ccell .badge{position:absolute;left:18px;top:18px;background:#6A4C93}
 .ctxt{font:700 34px Andika;margin:6px 0 0 60px;text-align:left}.ctxt.huge{font-size:60px;text-align:center;margin:200px 0 0}

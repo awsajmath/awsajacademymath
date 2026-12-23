@@ -339,8 +339,8 @@ for p, g in zip(L["youdo"], [
         watch="Writing x + 2 × 3 or 3x × 2. Say: “What came out of box 1?”", reveals="Uses the 2n rule inside a two-step machine. Skip if overloaded."),
     _gd(point="★★★ Perimeter: add all four sides, then simplify.",
         steps="1. Trace each side: a, b, a, b. 2. Write a + b + a + b. 3. Put the a's together: 2a. 4. Put the b's together: 2b. 5. Write 2a + 2b.",
-        tell="“Perimeter is all the way round, four sides. Look out: a and b are different, so they stay apart.”",
-        ell="Pre-teach “perimeter” with a gesture: finger goes all round the edge.",
+        tell="“Perimeter is all the way around, four sides. Look out: a and b are different, so they stay apart.”",
+        ell="Pre-teach “perimeter” with a gesture: finger goes all around the edge.",
         student="“a + b + a + b is 2a + 2b.”", watch="Leaving a + b + a + b: “Correct, but tidy it.” Or adding a and b into 2ab.", tier2="Trace each side with a finger as you write it."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

@@ -106,7 +106,7 @@ L["guide"] = guide(
     words=["“How can you describe the number of A and the number of B?”", "“For every ___, how many ___ are there?”",
            "“How can you ring the counters to make the ratio simpler?”", "“What common factor can you divide both by?”"],
     routine="Count both amounts, ring equal groups, say “for every”, simplify by a common factor, say it the other way.",
-    route=["4 apples, 2 pears: say the sentence.", "Say it the other way round.", "Ring 1 blue + 2 orange groups.",
+    route=["4 apples, 2 pears: say the sentence.", "Say it the other way around.", "Ring 1 blue + 2 orange groups.",
            "Divide both by a common factor (12 and 6 by 6).", "Double number line: the ratio stays the same."],
     ido_watch=["<b>“1 more blue”:</b> “For every red, how MANY blue? Ring them.”", "<b>Swaps the order:</b> “Read the first word first.”"],
     talk="Partner A rings the groups; partner B says the “for every” sentence. Swap and say it the other way.",

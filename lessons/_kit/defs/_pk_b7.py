@@ -69,7 +69,7 @@ def mot(kind, cx, cy, s, col):
 
 def band(seq, n, s=80, gap=10, blanks=0, ring=False, bg="#fff7e0", q=False, write=False):
     """a border strip (fabric, wrapping paper) with motifs: seq = [(kind, color), ...] repeats for n motifs, then
-    `blanks` dashed boxes to draw or color in; ring = a blue loop round the first repeating part."""
+    `blanks` dashed boxes to draw or color in; ring = a blue loop around the first repeating part."""
     tot = n + blanks
     W, H = 16 + tot * (s + gap) - gap, s + 24
     b = f'<rect x="2" y="2" width="{W-4}" height="{H-4}" rx="12" fill="{bg}" stroke="{INK}" stroke-width="2.4"/>'

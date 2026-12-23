@@ -82,7 +82,7 @@ L["guide"] = guide(
     gate="if × and ÷ are not seen as inverses, build one array and read the 4 facts before anything else.",
     vocab=[("fact family", "facts with the same 3 numbers"), ("inverse", "the operation that undoes it"), ("multiple", "a number in the 7s")],
     words=["“What 3 numbers are in this fact family?”", "“What multiplied by 7 gives 56?”", "“How does 7 × 3 help with 70 × 3?”"],
-    routine="Say the × fact, turn it round, then the 2 ÷ facts; check with the array.",
+    routine="Say the × fact, turn it around, then the 2 ÷ facts; check with the array.",
     route=["Secure anchor facts: 7 × 1, 7 × 2, 7 × 5, 7 × 10.", "One array, 4 facts.", "Use the inverse to divide.", "Count on and back in 7s on a track.",
            "Scale by 10.", "Derive 7 × 12 = 7 × 10 + 7 × 2.", "Unknown factor pairs: 11 × ___ = 33, 18 ÷ ___ = 9."],
     ido_watch=["<b>Writes 56 ÷ 7 = 7:</b> “Count the rows: how many in each column?”", "<b>Loses the zero (70 × 3 = 21):</b> “21 tens is 210.”"],

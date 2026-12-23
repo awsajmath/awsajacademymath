@@ -229,7 +229,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count in 2s.", steps=["Say 2, 4, 6.", "Say the next number: 8.", "Write 8."],
         point="Counting in 2s, each number is 2 more.", ell="Frame: “After 6 comes 8.”", tier2="Count pairs of socks or cubes: 2, 4, 6, 8.",
         watch="Writing 7. Say: “2 more, not 1 more.”", tools=[TRT(1, 10, hide=[8])],
-        support=dict(concrete=["Make 4 pairs of cubes.", "Touch each pair: 2, 4, 6, 8."], visual=["Draw a track 1 to 10.", "Hop 2 at a time from 2: 4, 6, 8."],
+        support=dict(concrete=["Make 4 pairs of cubes.", "Touch each pair: 2, 4, 6, 8."], visual=["Draw a track 1 to 10.", "Jump 2 at a time from 2: 4, 6, 8."],
                      say="“Each pair is 2 more: 2, 4, 6, 8.”", tools=[{"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "cubes"}, TRT(1, 10, marker=6)])),
     _gd(intro="In this box we find the triangle.", steps=["Look at each shape.", "Count the sides: 3.", "Circle the triangle."],
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”", tier2="Trace a real triangle block.",

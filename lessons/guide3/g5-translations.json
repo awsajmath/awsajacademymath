@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "A translation keeps the shape the same way round.",
+   "say": "A translation keeps the shape the same way around.",
    "ask": "Which shape is flipped?",
    "look_for": {
     "right": "B and D. C is flipped, so it is not a translation.",

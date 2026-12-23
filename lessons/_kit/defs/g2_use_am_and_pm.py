@@ -209,7 +209,7 @@ def _order(times, first="earliest"):
 _add_support(L, {
     "prereq": [
         _S(["Set a geared clock to 3:00.", "Turn the minute hand to 2, counting 5, 10.", "Read 3:10."], ["Draw a clock. Write 5, 10 by the 1 and the 2."], "“Short hand: hour. Long hand: count in 5s.”", [CL("3:10")]),
-        _S(["Turn the hour hand of a clock once round: 12 hours.", "Turn it round again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes round 2 times a day.”", [TL]),
+        _S(["Turn the hour hand of a clock once around: 12 hours.", "Turn it around again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes round 2 times a day.”", [TL]),
         _S(["Give picture cards: breakfast, bed.", "Put them on a day line strip.", "Breakfast is near the start of the day."], ["Draw a sun by breakfast and a moon by bed."], "“Morning is the start of the day.”", [CL("7:00"), TL]),
     ],
     "ido": [_ap("7:00", "the sun is up", "a.m."), _ap("3:10", "school ends", "p.m."), _order(["10:00", "2:00", "8:00"])],

@@ -112,7 +112,7 @@ NL = lambda n: {"k": "numberline", "from": 0, "to": max(10, 2 * n), "step": 1, "
                 "jumps": [[2 * i, 2 * i + 2, "+2"] for i in range(n)]}
 guides(L, "prereq", [
     _gd(intro="In this problem we count in 2s.", steps=["Say 2, 4, 6.", "Add 2 more.", "Write 8."],
-        tools=[NL(4)], point="Count in 2s.", say="“Add 2 each time.”", ell="Clap on each number.", tier2="Hop on a number line.",
+        tools=[NL(4)], point="Count in 2s.", say="“Add 2 each time.”", ell="Clap on each number.", tier2="Jump on a number line.",
         watch="Writing 7. Response: “Add 2, not 1.”", stuck="Gate: if counting in 2s is shaky, count pairs of cubes first."),
     _gd(intro="In this problem we count groups of 2.", steps=["Touch each plate.", "Count the plates: 4."],
         tools=[EG(4)], point="See groups of 2.", say="“How many plates?”", ell="Frame: “___ groups of 2.”", tier2="Use real plates.",
@@ -213,7 +213,7 @@ add_support(L, {
     ],
     "wedo": [
         _t2(7, "shoes (cubes)", "“7 pairs of shoes: 7 × 2 = 14.”"),
-        S(["Make a floor number line.", "Hop 2 at a time. Say each number.", "Fill the gaps: 6, 8, 10, 14, 16."], ["Draw jumps of 2 from 0 to 16."], "“2 more each time.”", [_J2(16), HUND([2, 4, 6, 8, 10, 12, 14, 16])]),
+        S(["Make a floor number line.", "Jump 2 at a time. Say each number.", "Fill the gaps: 6, 8, 10, 14, 16."], ["Draw jumps of 2 from 0 to 16."], "“2 more each time.”", [_J2(16), HUND([2, 4, 6, 8, 10, 12, 14, 16])]),
         _t2(5, arr=True),
         _miss(18),
     ],

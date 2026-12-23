@@ -302,11 +302,11 @@ L["warm4_guides"] = [
        support=_sup(["Take 2 eighth strips and 5 eighth strips.", "Line them up: 5 eighths is longer."], ["Draw 2 bars of 8. Shade 2 and 5."],
                     "“Same size parts. 5 is more than 2.”", [{"k": "fractionbar", "den": 8, "shaded": 5}])),
     gd(intro="In this box we find the perimeter of a 6 cm by 4 cm rectangle.", steps=["Write all 4 sides: 6, 4, 6, 4.", "6 + 6 = 12. 4 + 4 = 8.", "12 + 8 = 20 cm."],
-       point="Perimeter is the distance all the way round, so we add all 4 sides.", ell="Frame: “The perimeter is 20 cm.”",
-       tier2="Trace round the rectangle and say each side.", watch="Writing 10 (2 sides) or 24 (area). Response: “How many sides?”",
+       point="Perimeter is the distance all the way around, so we add all 4 sides.", ell="Frame: “The perimeter is 20 cm.”",
+       tier2="Trace around the rectangle and say each side.", watch="Writing 10 (2 sides) or 24 (area). Response: “How many sides?”",
        tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 4, 6, 4], "unit": "cm", "answer": 20}],
        support=_sup(["Make the rectangle with 4 sticks: 6, 4, 6, 4 cm.", "Lay them in a line and measure: 20 cm."], ["Label all 4 sides. Add them."],
-                    "“Perimeter: all the way round, 4 sides.”", [{"k": "ruler", "unit": "cm", "length": 25, "start": 0, "end": 20}])),
+                    "“Perimeter: all the way around, 4 sides.”", [{"k": "ruler", "unit": "cm", "length": 25, "start": 0, "end": 20}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

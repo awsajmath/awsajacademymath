@@ -237,7 +237,7 @@ def _eg(g, e, thing="counters"):
 
 _sup(L["prereq"][0], **_eg(4, 3))
 _sup(L["prereq"][1], **_eg(3, 5) | dict(say="“5 + 5 + 5: count in 5s. 5, 10, 15.”"))
-_sup(L["prereq"][2], concrete=["Make pairs of cubes.", "Count the pairs in 2s: 2, 4, 6, 8, 10."], visual=["Draw a number track 0 to 10.", "Hop 2 each time: 8, then 10."],
+_sup(L["prereq"][2], concrete=["Make pairs of cubes.", "Count the pairs in 2s: 2, 4, 6, 8, 10."], visual=["Draw a number track 0 to 10.", "Jump 2 each time: 8, then 10."],
      say="“Each step is 2 more.”", tools=[{"k": "numbertrack", "from": 0, "to": 10, "hide": [8, 10]}, EG(5, 2)])
 _sup(L["ido"][0], **_eg(3, 6, "cakes"))
 _sup(L["ido"][1], **_eg(5, 3))

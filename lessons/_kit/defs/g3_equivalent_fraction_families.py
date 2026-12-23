@@ -363,7 +363,7 @@ L["warm4_guides"] = [
         point="The long hand counts minutes in 5s: 3 numbers is 15 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock with hands.",
         watch="Writing 3:30 (hands swapped). Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "6:15"}],
         support=dict(concrete=["Set a play clock to 6:00.", "Move the long hand to 3: 5, 10, 15."], visual=["Draw the clock face.", "Write 5, 10, 15 next to 1, 2, 3."],
-                     say="“Short hand: hour. Long hand: minutes in 5s.”", ideas="15 minutes is a quarter of the way round.", tools=[{"k": "clock", "time": "6:15"}])),
+                     say="“Short hand: hour. Long hand: minutes in 5s.”", ideas="15 minutes is a quarter of the way around.", tools=[{"k": "clock", "time": "6:15"}])),
     _gd(intro="In this box we subtract 604 − 258.", steps=["Ones: 4 − 8? No tens to exchange: exchange 1 hundred for 10 tens.", "Exchange 1 ten for 10 ones: 14 − 8 = 6.", "Tens: 9 − 5 = 4.", "Hundreds: 5 − 2 = 3. Answer: 346."],
         point="With 0 tens, we exchange a hundred first, then a ten.", ell="Frame: “604 − 258 = ___.”", tier2="Give base 10 blocks to make 604.",
         watch="Writing 454 (smaller from bigger in each column). Response: “Top number first: 4 − 8. Exchange.”", tools=[{"k": "column", "op": "−", "a": 604, "b": 258}],

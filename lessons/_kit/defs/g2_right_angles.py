@@ -117,7 +117,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: angle, right angle a
 
 attach(L, {
     "prereq": [
-        N("In this problem we join quarter turns.", "4 quarter turns go all the way round: a full turn.", ["Turn a quarter 4 times.", "You face the start again: full."],
+        N("In this problem we join quarter turns.", "4 quarter turns go all the way around: a full turn.", ["Turn a quarter 4 times.", "You face the start again: full."],
           "Frame: “4 quarter turns make a full turn.”", "Stand and turn 4 times.", "Saying half. Response: “Count the quarters: 1, 2, 3, 4.”", tools=[TU(4)]),
         N("In this problem we count corners.", "A rectangle has 4 corners: we will test them for right angles.", ["Touch each corner.", "Count: 4."],
           "Frame: “A rectangle has 4 corners.”", "Touch each corner of a book.", "Counting sides and corners twice. Response: “Touch each corner once.”", tools=[SH("rectangle")]),
@@ -216,7 +216,7 @@ def _shape(name, tool, n):
 
 
 _sup(L, {
-    "prereq": [_S(["Stand up. Make 4 quarter turns.", "You face the start again."], ["Draw a circle in 4 quarters. Shade all 4."], "“4 quarter turns go all the way round: a full turn.”", TU(4), {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
+    "prereq": [_S(["Stand up. Make 4 quarter turns.", "You face the start again."], ["Draw a circle in 4 quarters. Shade all 4."], "“4 quarter turns go all the way around: a full turn.”", TU(4), {"k": "fractionbar", "den": 4, "shaded": 4, "bars": 1}),
                _S(["Hold a book. Touch each corner.", "Count: 4."], ["Draw the rectangle. Dot each corner. Number them."], "“A rectangle has 4 corners.”", SH("rectangle")),
                _S(["Stand up. Make 2 quarter turns.", "You face the back."], ["Draw a circle in 4 quarters. Shade 2."], "“2 quarter turns make a half turn.”", TU(2), {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1})],
     "ido": [_chk(90, True),
@@ -245,7 +245,7 @@ L["warm4_guides"] = [
        watch="Writing 11 (added). Response: “× means groups.”", tools=[{"k": "array", "rows": 6, "cols": 5, "showTotal": True}],
        support=_S(["Make 6 towers of 5 cubes.", "Count in 5s."], ["Draw 6 rows of 5 dots.", "Count in 5s."], "“6 groups of 5 is 30.”", {"k": "equalgroups", "groups": 6, "each": 5, "total": 30})),
     gd(intro="We make a quarter turn.", steps=["The arrow faces N.", "Turn a quarter clockwise, the way clock hands go.", "It faces E."],
-       point="A quarter turn is 1 of 4 equal turns round a full circle.", ell="Frame: “It faces ___.”", tier2="Stand and turn your body.",
+       point="A quarter turn is 1 of 4 equal turns around a full circle.", ell="Frame: “It faces ___.”", tier2="Stand and turn your body.",
        watch="Choosing W (turned the other way). Response: “Clockwise: the way the clock hands go.”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["N", "E", "S", "W"]}],
        support=_S(["Stand up facing N (the board).", "Make a quarter turn clockwise. What do you face?"], ["Draw a circle with N, E, S, W. Draw the quarter turn arrow."], "“A quarter turn clockwise from N faces E.”",
                   {"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "around": ["N", "E", "S", "W"], "end": True})),

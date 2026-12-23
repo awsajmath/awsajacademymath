@@ -108,7 +108,7 @@
   "goal": "We find: the shape with a curved surface.",
   "steps": [
    "A is a cube. All its faces are flat.",
-   "B is a cylinder. Its side goes round.",
+   "B is a cylinder. Its side goes around.",
    "So B has a curved surface. Circle B."
   ],
   "why": "A curved surface is not flat. It bends round.",
