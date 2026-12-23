@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Segoe UI",system-ui,sans-serif}
 .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
-#pw{max-width:1240px;margin:0 auto;padding:16px 24px 40px}
+#pw{max-width:1800px;margin:0 auto;padding:16px 22px 40px}
 h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 .pw-top{display:flex;gap:8px;flex-wrap:wrap}
 .pw-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}

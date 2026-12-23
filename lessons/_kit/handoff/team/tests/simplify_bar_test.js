@@ -68,9 +68,9 @@ async function lesson(b, slug, layout) {
   if (ly) await lyLayout(p, tag);
   // the 7 buttons: there, labeled, big, inside 1366 px, not overlapping; the old bar hidden
   const geo = await p.evaluate(() => {
-    const bs = [...document.querySelectorAll('#sbar .sb-in > .sb-b')].map(x => { const r = x.getBoundingClientRect(); return { id: x.dataset.sb || x.id, w: r.width, h: r.height, l: r.left, r: r.right, t: x.textContent.trim() }; });
+    const bs = [...document.querySelectorAll('#sbar .sb-in > .sb-b:not([hidden])')].map(x => { const r = x.getBoundingClientRect(); return { id: x.dataset.sb || x.id, w: r.width, h: r.height, l: r.left, r: r.right, t: x.textContent.trim() }; });
     const old = document.querySelector(document.documentElement.classList.contains('aplus') ? '#apbar' : '#bar');
-    return { bs, n0: document.querySelectorAll('#sbar .sb-in > .sb-b').length, oldVis: old ? getComputedStyle(old).visibility : 'none', sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth };
+    return { bs, n0: document.querySelectorAll('#sbar .sb-in > .sb-b:not([hidden])').length, oldVis: old ? getComputedStyle(old).visibility : 'none', sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth };
   });
   if (!ly) {
     ok(geo.bs.length === 10, `${tag}: 10 buttons on the bar (Clear on the bar, S12) (${geo.bs.length})`);
@@ -234,7 +234,7 @@ async function lesson(b, slug, layout) {
   ok(await tool() === 'hl', `${tag}: pinned Highlight works`);
   await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
   // Reset puts back the buttons the bar had at the start (classic: the 10 since Clear joined the bar, S12; ly44: Back, Next, Clear, Show answer)
-  const nNow = await p.$$eval('#sbar .sb-in > .sb-b', x => x.length);
+  const nNow = await p.$$eval('#sbar .sb-in > .sb-b:not([hidden])', x => x.length);
   ok(await p.$$eval('#sbar .sb-b.pinned, #apPen > [data-sb]', x => x.length) === 0 && nNow === geo.n0 && nNow === (ly ? 4 : 10), `${tag}: Reset -> the ${geo.n0} again (${nNow})`);
   ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
   await ctx.close();
