@@ -59,7 +59,7 @@
   const take = (K, ctx, pools, n) => K.draw(pools, n, ctx.r, ctx.avoid, ctx.opt.order || spread(pools, n));
   function shortTags(ctx, nSkills) {
     const sk = ctx.names.filter(n => !/^Level \d+$/.test(n)), t = sk.slice(0, nSkills).concat(sk.length > nSkills ? ['and ' + (sk.length - nSkills) + ' more'] : []);
-    const lt = ctx.tags.filter(x => /^Levels? |^Set |^Short sheet$|^Grade |^PK4 |^K · /.test(x));
+    const lt = ctx.tags.filter(x => /^Levels? |^Set |^Short sheet$|^Grade |^PK4 |^K · |^(Mon|Tues|Wednes|Thurs|Fri)day$/.test(x));
     return t.concat(lt);
   }
   const short = (d, n) => 'Short sheet: these picks have ' + Math.round(d) + ' different facts that fit, so the page has ' + n + ' (each fact at most twice).';
@@ -69,7 +69,7 @@
   NP.add({
     id: 'sprint', name: 'Timed sprint', what: 'As many as you can in the time. "I got to number", "Right" and "My best so far".',
     sketch: '<b style="height:6px;background:#E6EEF8;border:1px solid #9DB4D6"></b>' + '<i></i>'.repeat(10),
-    css: '.g.spr .h{font-size:14pt}\n.h .rn{font-size:.78em}',
+    css: '.g.spr .h{font-size:14pt}.g.spr .fr.fb .db i{height:7.4mm;line-height:7.2mm;font-size:13pt}.g.spr .fr.fb b{padding:.4mm .8mm}.g.spr .h{padding-top:3.5mm}\n.h .rn{font-size:.78em}',
     plan(picks, opt, K) {
       const base = poolsOf(picks, f => plainFact(f) && f.f !== 'bar' && oneStep(f));
       if (!base.length) return { ok: false, why: 'Needs quick one-step facts. These picks have none.' };
@@ -166,12 +166,12 @@
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
       let list = take(K, ctx, pools, pl.n);
-      // easiest at the bottom: lower level first, then smaller numbers
-      if (!ctx.opt.order) list = list.map((f, j) => ({ f, j })).sort((a, b) => ((pl.pools[a.f.k].level || 0) - (pl.pools[b.f.k].level || 0)) || (size(a.f) - size(b.f)) || (a.j - b.j)).map(x => x.f);
+      // easiest at the bottom: lower level first, then smaller numbers (every set: twin sets climb too)
+      list = list.map((f, j) => ({ f, j })).sort((a, b) => ((pl.pools[a.f.k].level || 0) - (pl.pools[b.f.k].level || 0)) || (size(a.f) - size(b.f)) || (a.j - b.j)).map(x => x.f);
       const t = title1(ctx), lt = K.levelTag(ctx.picks);
       const rung = (f, n, key) => `<div class="rung${wid(f, K) > 66 ? ' sm' : ''}"><b class="n">${n}</b><span class="dtag">${K.esc(word(f, ctx.picks[f.pk].name))}</span>${inn(f, key, K)}</div>`;
       const H = pl.half || 10, col = (from, key) => `<div class="lcol">${list.slice(from, from + H).map((f, i) => rung(f, from + i + 1, key)).join('')}</div>`;
-      const tags = [t || 'One problem for each step'].concat(ctx.picks.length > 1 && !t ? [ctx.picks.length + ' picks'] : []).concat(lt ? [lt + ' ladder'] : []).concat(ctx.tags.filter(x => /^Set |^Short sheet$/.test(x)));
+      const tags = [t || 'One problem for each step'].concat(ctx.picks.length > 1 && !t ? [ctx.picks.length + ' picks'] : []).concat(lt ? [lt + ' ladder'] : []).concat(ctx.tags.filter(x => /^Set |^Short sheet$|^(Mon|Tues|Wednes|Thurs|Fri)day$/.test(x)));
       return {
         o: { title: 'Ladder: ' + list.length + ' steps', instr: 'Start at step 1 at the bottom and climb. Each step is a new problem.', foot: 'Ladder: ' + list.length + ' steps' + (t ? ' · ' + t : ''), tags },
         sprint: '', used: list,

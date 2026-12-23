@@ -13,7 +13,7 @@
 // Tim's lists, heavy to light (rank 0 is the heaviest); 'gift' is an empty box
 const LIST = {
   k: ['car', 'melon', 'bucket', 'book', 'can', 'apple', 'crayon', 'clip', 'balloon'],
-  pk: ['brick', 'stone', 'suitcase', 'melon', 'bucket', 'book', 'apple', 'teddy', 'key', 'gift', 'letter', 'leaf', 'feather', 'balloon']
+  pk: ['suitcase', 'melon', 'bucket', 'brick', 'stone', 'book', 'apple', 'teddy', 'key', 'gift', 'letter', 'leaf', 'feather', 'balloon']
 };
 const NAMES = { k: { bucket: 'bucket of water' }, pk: { bucket: 'bucket of apples', gift: 'big box' } };
 const EASY = { k: 5, pk: 7 }, FAR = 3, BIG = 1.8;
@@ -23,6 +23,8 @@ function objects(svg) {
     .map((m) => ({ i: +m[1], kind: m[2], lib: m[3], tx: +m[4], ty: +m[5], k: +m[6] }));
 }
 const viewW = (svg) => +/viewBox="0 0 ([\d.]+) /.exec(svg)[1];
+// real weights in kg (22 Dec audit: a stone was "heavier" than a suitcase): the right one weighs at least twice the next one
+const KG = { car: 1200, suitcase: 12, melon: 6, bucket: 5, brick: 2.5, stone: 2.2, book: 0.9, can: 0.4, teddy: 0.3, apple: 0.18, key: 0.03, gift: 0.05, crayon: 0.01, letter: 0.01, clip: 0.001, leaf: 0.001, feather: 0.0005, balloon: 0.002 };
 const rank = (L, kind) => LIST[L].indexOf(kind);
 const nameOf = (L, kind) => 'the ' + (NAMES[L][kind] || kind);
 
@@ -36,6 +38,8 @@ function ranked(H, p, what, objs, L, light) {
   const order = rs.map((r, i) => i).sort((a, b) => light ? rs[b] - rs[a] : rs[a] - rs[b]);
   const best = order[0], gap = Math.abs(rs[order[1]] - rs[best]);
   H.ok(gap >= FAR, what + ': the right one is far from the next one on the list (3 places or more)');
+  const kg = objs.map((o) => KG[o.kind]), others = kg.filter((x, i) => i !== best);
+  H.ok(light ? others.every((x) => x >= 2 * kg[best]) : others.every((x) => kg[best] >= 2 * x), what + ': really the ' + (light ? 'lightest' : 'heaviest') + ' (real weights)');
   if (objs.length === 3) H.ok(Math.abs(rs[order[2]] - rs[order[1]]) >= 2, what + ': 3 things: the other two are 2 places apart or more');
   return { rs, best, gap };
 }

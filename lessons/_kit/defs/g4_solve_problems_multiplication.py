@@ -7,7 +7,17 @@ import svg
 from lessons import SBOX, lines, choices, yes_no
 from defs._yb18 import gd as _gd
 from defs._g4_fractions import eqm, says, row, col
-from defs._g4_problems import S, bar_model, adjust_bar, BLUE, LORANGE
+from defs._g4_problems import S, bar_model, adjust_bar as _bar, BLUE, LORANGE
+
+
+def adjust_bar(n, m, w=440, h=90):
+    """The area bar; for × 99 the blue part is n × 99, and the bracket shows n × 100 (blue and red together)."""
+    b = _bar(n, m, w, h)
+    if m != 99: return b
+    x, r = 56 + w - 44, 56 + w
+    b = b.replace(f">{n} × 100<", ">#<").replace(f">{n} × 99<", f">{n} × 100<").replace(">#<", f">{n} × 99<")
+    b = b.replace(f"L {x:.1f} {h + 54:.1f} L {x:.1f} {h + 66:.1f}", f"L {r:.1f} {h + 54:.1f} L {r:.1f} {h + 66:.1f}")
+    return b.replace(f'<text x="{(56 + x) / 2:.1f}" y="{h + 92:.1f}"', f'<text x="{(56 + r) / 2:.1f}" y="{h + 92:.1f}"')
 
 ANS = lambda unit: f'<p class="frame" style="line-height:10mm">Answer: {SBOX} {unit}</p>'
 

@@ -69,7 +69,7 @@ const solve = {
       H.ok(want.length === 1, 'fractions_which: parts: one item has that value');
       return pickOne(p, H, want[0], [parts.length - 1], 'fractions_which: parts');
     }
-    if ((m = /^(\d+) squares are shaded\. Circle the decimal\.$/.exec(P))) {
+    if ((m = /^(\d+) squares? (?:is|are) shaded\. Circle the decimal\.$/.exec(P))) {
       const k = +m[1], sq = (String(p.picture).match(/<rect [^>]*fill="#9ecbe8"/g) || []).length, all = (String(p.picture).match(/<rect [^>]*width="26"/g) || []).length;
       H.ok(sq === k && all === 100, 'fractions_which: squares: a hundred square with ' + k + ' shaded');
       return pickOne(p, H, (k / 100).toFixed(2), [k > 9 ? 1 : 0], 'fractions_which: squares');
@@ -99,7 +99,7 @@ const solve = {
       const want = m[1] === 'how many places' ? String(pw) : m[1] === 'which way' ? (m[2] === '×' ? 'left' : 'right') : inv + ' ' + m[3];
       return pickOne(p, H, want, [pw], 'fractions_which: moves');
     }
-    if ((m = /^(?:Count in (tenths|hundredths): ([\d.]+), ([\d.]+), ([\d.]+)\. What comes next\? Circle it\.|What comes after ([\d.]+)\? Circle it\.)$/.exec(P))) {
+    if ((m = /^(?:Count in (tenths|hundredths): ([\d.]+), ([\d.]+), ([\d.]+)\. What comes next\? Circle it\.|Count in (?:tenths|hundredths)\. What comes after ([\d.]+)\? Circle it\.)$/.exec(P))) {
       const last = m[4] || m[5], dp = last.split('.')[1].length, u = dp === 2 ? 10 : 100;
       if (m[1]) H.ok((m[1] === 'hundredths') === (dp === 2) && th(m[3]) - th(m[2]) === u && th(m[4]) - th(m[3]) === u, 'fractions_which: next: the count goes up by 1 ' + m[1].slice(0, -1));
       const nx = th(last) + u, want = p.choices.items.filter((x) => th(x) === nx && !/\.\d*0$/.test(x));
@@ -153,7 +153,7 @@ const solve = {
       const dp = m[1].length - 2;
       return pickOne(p, H, ['Tenths', 'Hundredths', 'Thousandths'][dp - 1], [dp], 'fractions_which: col');
     }
-    if ((m = /^Wholes in (\d+)\/(\d+)\? Circle\.$/.exec(P))) {
+    if ((m = /^How many wholes are in (\d+)\/(\d+)\? Circle\.$/.exec(P))) {
       const n = +m[1], d = +m[2];
       return pickOne(p, H, String(Math.floor(n / d)), [d <= 4 ? 0 : d <= 8 ? 1 : 2], 'fractions_which: wholes');
     }
@@ -276,4 +276,4 @@ const params = {
 }
 const pages = [[[{ type: 'fractions_which', params: { grade: 'G4', kind: 'worth' } }, { type: 'fractions_which', params: { grade: 'G4', kind: 'numden' } }], { count: 6, level: 'mixed' }]];
 
-module.exports = { strand: 'fractions10', solve, params, pages };
+module.exports = { strand: 'fractions10', solve: require('./fractions_test.js').withWords(solve), params, pages };

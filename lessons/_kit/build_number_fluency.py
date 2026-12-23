@@ -55,6 +55,7 @@ def fact(it, sid):
         f['t'] = re.sub(r'_{2,}', '□', it['answer_line'])
     else:
         f['t'] = re.sub(r'\s*=\s*$', '', it['prompt']).strip()
+    f['t'] = re.sub(r'(?<![\d.,])\d{4,}(?![\d.])', lambda m: f'{int(m.group()):,}', f['t'])   # 3500 ÷ 7: 3,500 ÷ 7
     if disp in ('fraction-bar', 'long-division-bracket'):
         m = re.match(r'^\s*([\d,]+)\s*÷\s*([\d,]+)', it['prompt'])
         if m:
@@ -108,6 +109,9 @@ def wr_extras(g, new_skills):
         hit = [where[k] for k in o['keys'] if k in where]
         if len(hit) >= COVERED * len(o['keys']):
             wr_map[st] = sorted(set().union(*hit)); continue
+        m = [re.match(r'^(\d+) \+ (\d+)$', f['t']) for f in o['facts']]
+        if len(m) > 3 and all(m) and len({f['a'] for f in o['facts']}) == 1:   # Bonds to 10 (8 + 2, 7 + 3 …): every answer is 10, so ask for the part
+            for x, f in zip(m, o['facts']): f['t'], f['a'] = f'{x.group(1)} + □ = {f["a"]}', x.group(2)
         extras.append({'id': st, 'name': re.sub(r' \(review\)$', '', nm), 'strand': strand(st, o['name']), 'levels': [],
                        'facts': o['facts'], 'extra': 1})   # the old id: Run a drill's kinds and saved picks still know it
         wr_map[st] = 'extra'
@@ -134,7 +138,7 @@ def main():
                 sk = skills[st]
                 if L['level'] not in sk['levels']: sk['levels'].append(L['level'])
                 f = fact(it, st)
-                key = (f['t'], f['a'], f.get('f'), f.get('p', '')[:60] if f.get('p') else f.get('d'))
+                key = (f['t'], f['a'], f.get('f'), f.get('p') or f.get('d'))   # the whole picture: 1 and 4 is not 2 and 3
                 if key not in sk['_seen']:
                     sk['_seen'].add(key); sk['facts'].append(f)
                 if key not in seen:

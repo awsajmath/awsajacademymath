@@ -43,9 +43,9 @@ function solveStory(p, H) {
   const s = p.story, q = p.prompt, all = s + ' ' + q;
   let m;
   // ---- decimals: times, share, round
-  if ((m = new RegExp('runs ' + D + ' km every day for (\\d+) days').exec(s)) || (m = new RegExp('buys (\\d+) bananas\\. Each banana has a mass of ' + D + ' kg').exec(s)) ||
+  if ((m = new RegExp('runs ' + D + ' km every day for (\\d+) days').exec(s)) || (m = new RegExp('buys (\\d+) bags of dates\\. Each bag has a mass of ' + D + ' kg').exec(s)) ||
       (m = new RegExp('costs QR ' + D + '\\. \\w+ buys (\\d+) bottles').exec(s))) {
-    const x = /bananas/.test(s) ? m[2] : m[1], n = /bananas/.test(s) ? +m[1] : +m[2];
+    const x = /bags of dates/.test(s) ? m[2] : m[1], n = /bags of dates/.test(s) ? +m[1] : +m[2];
     return { answer: [decOut(qmul(num(x), Q(n)))], score: [dpOf(x) === 1 ? 0 : num(x)[0] < num(x)[1] ? 1 : 2] };
   }
   if ((m = new RegExp('has (\\d+) rods\\. Together they are ' + D + ' m long').exec(s)) || (m = new RegExp('is ' + D + ' m long\\. \\w+ cuts it into (\\d+) equal pieces').exec(s)) ||
@@ -66,7 +66,7 @@ function solveStory(p, H) {
     const n = +m[1], d = parts(m[2]).d;
     return { answer: [fmtInt(n * d)], score: [n > 6 || d > 6 ? 2 : n > 3 || d > 4 ? 1 : 0] };
   }
-  if ((m = new RegExp('has ' + FR + ' of a (?:pizza|cake|bar of chocolate)\\. \\w+ (?:cuts it into|shares it equally with) (\\d+)').exec(s))) {
+  if ((m = new RegExp('has ' + FR + ' of a (?:pizza|cake|bar of chocolate)\\. (?:\\w+ cuts it into )?(\\d+) (?:equal pieces|children share it equally|friends share it equally)').exec(s))) {
     const f = parts(m[1]), k = +m[2];
     return { answer: fracOut(qdiv(num(m[1]), Q(k))), score: [f.n % k === 0 ? 0 : f.n === 1 ? 1 : f.d >= 7 || k >= 5 ? 3 : 2] };
   }
@@ -89,6 +89,7 @@ function solveStory(p, H) {
   }
   if ((m = /(\d+\/\d+) of (?:them|it|the boxes)\b/.exec(s))) {
     const f = parts(m[1]), N = num((/QR ([\d,]+)|([\d,]+) (?:students|ml|date palms|people|boxes)/.exec(s) || []).slice(1).find(Boolean));
+    if (/in a class/.test(s)) H.ok(N[0] <= 32, 'fractions_story: a class has 32 students or fewer');
     const part = qmul(N, Q(f.n, f.d)), rest = /left\?$|rest/.test(all);
     H.ok(part[1] === 1, 'fractions_story: the part is a whole number');
     const a = rest ? qsub(N, part) : part, n = N[0];
@@ -102,6 +103,9 @@ function solveStory(p, H) {
   const diff = !add && /farther|taller|more kg|longer/.test(q);
   const a = add ? qadd(x, y) : qsub(x, y);
   H.ok(a[0] > 0, 'fractions_story: the answer is more than 0');
+  // the amounts make sense (audit, 22 Dec): nobody drinks 8 L or walks 6 km to school
+  if (/drinks .* L of water/.test(s)) H.ok(qcmp(a, Q(5, 2)) <= 0, 'fractions_story: nobody drinks more than 2 1/2 L');
+  if (/to school/.test(s)) H.ok(qcmp(x, Q(3)) <= 0 && qcmp(y, Q(3)) <= 0, 'fractions_story: nobody walks more than 3 km to school');
   if (/\//.test(xs + ys)) {
     const px = parts(xs), py = parts(ys), mix = (px.w ? 1 : 0) + (py.w ? 1 : 0);
     return { answer: fracOut(a), score: [ADDRANK[relOf(px.d, py.d) + mix]], kind: add ? 'add' : diff ? 'diff' : 'sub' };
@@ -153,4 +157,4 @@ const pages = [
   [[{ type: 'fractions_story', params: { grade: 'G5', kind: 'dmul' } }, { type: 'fractions_story', params: { grade: 'G5', kind: 'who' } }], { count: 6, level: 'mixed' }]
 ];
 
-module.exports = { strand: 'fractions6', solve, params, pages };
+module.exports = { strand: 'fractions6', solve: require('./fractions_test.js').withWords(solve), params, pages };

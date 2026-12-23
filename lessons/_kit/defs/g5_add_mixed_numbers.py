@@ -3,12 +3,33 @@ Sources: the step's Guide D teaching guide, teaching slides (add the wholes, the
 19/15 = 1 4/15 carried as a whole; Amir partitions and Wafa changes to improper fractions for 1 3/4 + 3 2/5) and
 worksheet. Denominators can be unrelated now (lowest common multiple). Pictures are our own: both mixed numbers as
 bars cut into the common denominator; the working is wholes, parts, total. Year build yb33."""
+from defs._yb33 import calc as _calc0, parts, W as WR
 from defs._yb33 import (M, padd, n_add, n_gen, two_bars, work_add, xeq, col, tools_mx, tools_fb, tools_fl, gurl, WORK, mults)
 from defs._cc_b5 import guide, learn_guide, calc
 from defs._cc_b2 import finish, warm_guide
 from defs._yb17 import markall, choices
 
 E = lambda *it, fs=40: xeq(list(it), fs=fs)
+
+import re as _re
+_padd0 = padd
+
+
+def padd(a, b, bars_=False, **kw):
+    """the last line of the working says "Total:", so it does not run on from the fraction line (5/6 = 3 5/6 is false)."""
+    d = _padd0(a, b, bars_=bars_, **kw)
+    r = _calc0(a, b, "+")
+    s = xeq([("m", None, None, r["D"])] + (["=", ("m", None, None, r["D"])] if r["cross"] else []), fs=38)
+    w, h = map(int, _re.search(r'viewBox="0 0 (\d+) (\d+)"', s).groups()); body = _re.sub(r'^<svg[^>]*>|</svg>$', '', s)
+    s = (f'<svg data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w + 92} {h}" width="{w + 92}" height="{h}">'
+         '<text x="6" y="66.7" font-family="Andika, sans-serif" font-size="28" font-weight="700">Total:</text>'
+         f'<g transform="translate(92,0)">{body}</g></svg>')
+    A, B, D = parts(a), parts(b), r["D"]
+    f = lambda p: (p[1], D) if p[2] == D else (None, D)
+    work = WR(col(E(str(A[0]), "+", str(B[0]), "=", "box", fs=38), E(f(A), "+", f(B), "=", (None, D), fs=38), s, gap=4))
+    d["svg"] = col(two_bars(a, b), work, gap=22) if bars_ else work
+    return d
+
 
 L = dict(
     id="G5_Add_mixed_numbers", warm_h=30, check_h=48,

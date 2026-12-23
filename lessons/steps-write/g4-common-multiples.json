@@ -89,7 +89,7 @@
    "List the 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
    "List the 5s: 5, 10, 15, 20, 25, 30 ...",
    "Ring each number in both lists.",
-   "So the common multiples of 3 and 5 are 15 and 30."
+   "So 15 and 30 are in both lists. They are common multiples of 3 and 5."
   ],
   "why": "15 = 3 × 5 = 5 × 3 and 30 = 3 × 10 = 5 × 6.",
   "say": [
@@ -97,7 +97,7 @@
    "in both times tables.",
    "15 and 30."
   ],
-  "answer": "The common multiples of 3 and 5 are 15 and 30."
+  "answer": "15 and 30 are in both lists. They are common multiples of 3 and 5."
  },
  "ido-2": {
   "goal": "We find: the first common multiple of 8 and 12, listing the greater number first.",
@@ -910,7 +910,7 @@
    "Count on in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.",
    "Count on in 9s: 9, 18, 27, 36 ... 90.",
    "Ring each number in both lists.",
-   "So the common multiples are 9, 18 and 27."
+   "So 9, 18 and 27 are in both lists. They are common multiples."
   ],
   "why": "9, 18 and 27 are in the 3s list and the 9s list. Every multiple of 9 is a multiple of 3.",
   "say": [

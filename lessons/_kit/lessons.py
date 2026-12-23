@@ -291,7 +291,7 @@ G4 = dict(
         dict(stars=2, wide=True, prompt="Circle the number that is <b>not</b> a multiple of 8.", work=choices([8, 56, 6, 16]), a="6"),
         dict(stars=3, wide=True, prompt="Write all the multiples of 15 between 100 and 160.", work=f'<p class="frame">{BOX}, {BOX}, {BOX}, {BOX}</p>',
              a="105, 120, 135, 150"),
-        dict(stars=3, wide=True, prompt="Rosie and Jack each think of a number. Could it be the same number? Circle Yes or No. Write a number.", img="g4_q8_rosie_jack.png", h=30,
+        dict(stars=3, wide=True, prompt="Reem and Jassim each think of a number. Could it be the same number? Circle Yes or No. Write a number.", img="g4_q8_rosie_jack.png", h=30,
              work=yes_no() + f'<p class="frame">They could both be thinking of {BOX}</p>', a="Yes, 30 (or 60, 90 ...)"),
     ],
     exit=[
@@ -346,7 +346,7 @@ FRESH = {
     "g4_s6_arrays": svg.dot_rows([1, 2, 3]),
     "g4_s6_dots": svg.dot_rows([1, 2, 3]),
     "g4_q1_counters": svg.stack(svg.frames_h(5), svg.frames_h(10), svg.frames_h(15), svg.frames_h(20)),
-    "g4_q8_rosie_jack": svg.side_by_side(svg.speech("Rosie", "My number is a|multiple of 3 and 5.", 190),
+    "g4_q8_rosie_jack": svg.side_by_side(svg.speech("Reem", "My number is a|multiple of 3 and 5.", 190),
                                          svg.speech("Jack", "My number is a|multiple of 2 and 10.", 190)),
 }
 
@@ -383,7 +383,7 @@ G4["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A multiple of a number is any number in its times table, the number times a whole number: “___ is a multiple of ___ because ___ × ___ = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the first multiple of a number is the number itself (3 × 1 = 3).</div>
 <h4>Key model</h4><p>Counter arrays beside the fact list n, 2n, 3n…, then a number line of multiples.</p>
-<h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps. Rosie and Jack (★★★) is reasoning only: do not teach the term.</p>""",
+<h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps. Reem and Jassim (★★★) is reasoning only: do not teach the term.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: rounding, subtract, divide, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 5, 10… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
 <div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the instructional assistant pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
@@ -396,7 +396,7 @@ G4["guide"] = {
 <h4>Watch for</h4><ul><li><b>Uneven steps in a track:</b> find the step size first, then count on in equal jumps.</li><li><b>Circles 13 or 23 because they have a 3:</b> “Is it in the 3 times table? 3 × what?”</li></ul>
 <h4>If stuck</h4><p>Use a smaller table (2s or 5s) first. Forced choice: “Is 20 in the 5 times table, yes or no?” before “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square and hundred square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: list and recognize multiples. Leave the multiples of 15 and Rosie and Jack (★★★) until listing is secure.</p>
+<h4>Skip if overloaded</h4><p>Protect: list and recognize multiples. Leave the multiples of 15 and Reem and Jassim (★★★) until listing is secure.</p>
 <h4>Avoid</h4><p>Do not accept “it ends in 5” as a test for multiples of 5 without checking: 20 and 110 are multiples of 5 with no digit 5.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>First 5 multiples of 6: 6, 12, 18, 24, 30. Shows: skip counts and lists.</li><li>Is 57 a multiple of 6? No: multiples of 6 are even, 57 is odd. Shows: tests with a reason.</li></ul>
 <h4>Show call</h4><p>7, 17, 37, 77: “Which are multiples of 7? How do you know?” (7 and 77: a 7 in the number is not a test.)</p>""",
@@ -1014,18 +1014,18 @@ for p, g in zip(G4["youdo"], [
         tier2="Card with 15, 30, 45, 60, 75, 90; count on in 15s from 90 on a number line.",
         watch="Writing 100 or 160, or missing 105. Response: “Is 100 in the 15 times table? Check each jump is 15.”",
         reveals="Whether students can step on from a known multiple. Skip if overloaded."),
-    _gd(intro="In this problem we check if Rosie and Jack can think of the same number.",
+    _gd(intro="In this problem we check if Reem and Jassim can think of the same number.",
         support=dict(concrete=["Put a red counter on 15, 30, 45, 60, 75, 90 (multiples of 3 and 5).", "Put a yellow counter on 10, 20, 30 ... 90 (multiples of 2 and 10).", "Find a square with both colors: 30."],
             visual=["Write 2 lists: 15, 30, 45, 60 and 10, 20, 30, 40.", "Circle a number in both lists: 30."],
             say="“The number must be on both lists.”",
             tools=[{"k": "hundred", "end": 100, "shade": [15, 30, 45, 60, 75, 90], "label": "Multiples of 3 and 5"}, {"k": "hundred", "end": 100, "multiples": 10, "label": "Multiples of 10"}]),
-        steps=["List the multiples of 10: 10, 20, 30 ...", "Test each one: is it a multiple of 3 and 5?", "30 works for Rosie and Jack.", "Circle Yes. Write 30."],
+        steps=["List the multiples of 10: 10, 20, 30 ...", "Test each one: is it a multiple of 3 and 5?", "30 works for Reem and Jassim.", "Circle Yes. Write 30."],
         tools=[{"k": "hundred", "end": 100, "multiples": 10}, {"k": "multchart", "col": 3}, {"k": "multchart", "col": 5}],
         point="★★★ A number can be in two times tables at once: 30 is 15 groups of 2, 10 groups of 3, 6 groups of 5 and 3 groups of 10.",
-        tell="“The number must work for Rosie and for Jack.”",
+        tell="“The number must work for Reem and for Jassim.”",
         ell="Read each speech bubble aloud. Frame: “They could both be thinking of ___.”",
         tier2="Give lists of multiples of 3 and 10 to compare.",
-        watch="Choosing 15 (not a multiple of 2 or 10). Response: “Check Jack's clue too.”",
+        watch="Choosing 15 (not a multiple of 2 or 10). Response: “Check Jassim's clue too.”",
         reveals="Whether students can reason systematically (30, 60, 90…). Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(G4["exit"], [

@@ -6,9 +6,15 @@ cross, take x from the vertical line and y from the horizontal line. A missing c
 corner and y from another. Side lengths: count the difference along a line. Reason, do not only count. Test formats:
 circle all that apply, True / False, "Explain why", a multi-step problem with its own working grid. Pictures are our
 own (a grid from −5 to 5). Year build yb60."""
+import re
 from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, qgrid, BLU, RED, GRN)
 
 XY = fr("({B}, {B})")
+def low(s):
+    """the letters of points at y = −1 go under the cross, clear of the numbers of the x axis."""
+    return re.sub(r'(<text x="[\d.]+" y=")([\d.]+)("[^>]*>[AB]</text>)', lambda m: f"{m[1]}{float(m[2]) + 52:g}{m[3]}", s)
+
+
 G = lambda **k: qgrid(5, cell=48, fs=30, write=True, **k)   # write=True: sized like a work grid (as a picture it printed about 25 mm)
 GT = {"k": "grid", "cols": 10, "rows": 10}
 
@@ -59,12 +65,12 @@ L = dict(
     wedo=[
         dict(prompt="E and F are on a vertical line. G is on the line too. Its y-coordinate is 1. Find G.",
              svg=G(lines=[((2, -5), (2, 5), RED)], pts={"E": (2, 4), "F": (2, -3)}), work=XY, a="(2, 1)"),
-        dict(prompt="ABCD is a rectangle. B is (4, 3). D is (−2, −4). Find A and C.", svg=G(pts={"B": (4, 3), "D": (-2, -4)}),
+        dict(prompt="ABCD is a rectangle. B is (4, 3). D is (−2, −4). A is the top left vertex. Find A and C.", svg=G(pts={"B": (4, 3), "D": (-2, -4)}),
              work=frs("A = ({B}, {B})", "C = ({B}, {B})"), a="A (−2, 3); C (4, −4)",
              notes="A is level with B (y = 3) and above D (x = −2). C is below B (x = 4) and level with D (y = −4)."),
         dict(prompt="Dalal says: “On a horizontal line, the x-coordinate stays the same.” Circle True or False.", work=TF,
              a="False. On a horizontal line the y-coordinate stays the same."),
-        dict(prompt="A (−1, 1) and B (3, 1) are 2 vertices of a square. Find the length of 1 side.", svg=G(pts={"A": (-1, 1), "B": (3, 1)}),
+        dict(prompt="A (−1, 1) and B (3, 1) are the bottom vertices of a square. Find the length of 1 side.", svg=G(pts={"A": (-1, 1), "B": (3, 1)}),
              work=fr("{B} units"), multistep=False, a="4 (3 − (−1) = 4)"),
     ],
     youdo=[
@@ -76,7 +82,7 @@ L = dict(
         dict(stars=2, prompt="ABCD is a rectangle. A is (−6, 5). B is (8, 5). C is (8, −2). Find D.", work=XY, a="(−6, −2)"),
         dict(stars=2, prompt="A line goes through (−3, 4) and (5, 4). Circle all the points on the line.", work=choices(["(0, 4)", "(4, 0)", "(−2, 4)", "(4, −3)"]),
              a="(0, 4) and (−2, 4)"),
-        dict(stars=2, prompt="A (−2, −1) and B (3, −1) are 2 vertices of a square. Find the length of 1 side.", svg=G(pts={"A": (-2, -1), "B": (3, -1)}),
+        dict(stars=2, prompt="A (−2, −1) and B (3, −1) are the bottom vertices of a square. Find the length of 1 side.", svg=low(G(pts={"A": (-2, -1), "B": (3, -1)})),
              work=fr("{B} units"), multistep=False, a="5"),
         dict(stars=3, prompt="A (−2, −1) and B (3, −1) are the bottom vertices of a square. Find the other 2 vertices.", work=True, multistep=True,
              a="Side = 3 − (−2) = 5. Go up 5: (3, 4) and (−2, 4)."),
