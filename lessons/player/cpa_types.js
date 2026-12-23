@@ -327,7 +327,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         else if (c && l && l[1] - l[0] === c.s && l[0] === c.s * (c.n + 1)) sc = hop(c.s, c.n + l.length, { from: c.n });
         else if (c && (m = /Keep counting: (\d+)\./.exec(x)) && +m[1] === c.s * (c.n + 1)) sc = hop(c.s, c.n + 1, { from: c.n, num: 1 });
         else if (c && (m = /One more jump lands on (\d+)/.exec(x)) && +m[1] === c.s * (c.n + 1)) sc = hop(c.s, c.n + 1, { from: c.n, num: 1 });
-        else if (to && +to[1] && (to[3] || to[2] % to[1] === 0)) sc = hop(+to[1], to[3] ? +to[3] : to[2] / to[1], { num: j ? 1 : 0 });
+        else if (to && +to[1] && (to[3] || to[2] % to[1] === 0)) { const n = to[3] ? +to[3] : to[2] / to[1]; sc = c && c.s === +to[1] && n < c.n ? (cur = Object.assign({}, c, { num: j ? 1 : 0, hi: n, from: 0 })) : hop(+to[1], n, { num: j ? 1 : 0 }); }
         else if (c && j) { const n = +j[1]; sc = n === c.n ? hop(c.s, c.n, { num: 1 }) : n < c.n ? (cur = Object.assign({}, c, { num: 1, hi: n, from: 0 })) : hop(c.s, n, { num: 1, from: c.n }); }
         else if (f) { const mo = /multiple of (\d+)|(\d+)s\b/.exec(t), mn = mo && +(mo[1] || mo[2]), s = f.o === '×' && f.a !== f.b && mn === f.a && f.b <= 12 && /multiple/.test(t) ? f.a : c && (f.o === '×' ? f.a === c.s && f.b <= 12 : 0) && f.b !== c.s ? f.a : f.o === '÷' ? f.b : f.a > 12 ? f.a : f.b, n = f.o === '÷' ? f.c : s === f.b && f.a <= 12 ? f.a : f.b;
           sc = /parts?\b/.test(x) && f.o === '÷' && f.b <= 12 ? (cur = { k: 'many', lines: [{ bar: f.b, q: f.c, tot: f.a, lab: f.s }] }) : hop(s, n, { num: 1, eq: f.s }); if (!sc && f.o === '÷' && f.b <= 12) sc = cur = { k: 'many', lines: [{ bar: f.b, q: f.c, tot: f.a, lab: f.s }] }; } }
@@ -349,10 +349,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const ans = fin && !R.length ? ((/(?:So |^)(\d+ [×÷+−] \d+(?: [×÷+−] \d+)* [<>=] [\d ×÷+−]*\d)/.exec(x) || [])[1] || '') : ''; if (eq || ans) { g += ttaT(ttaW / 2, h + 20, eq || ans, { size: 28, w: 800, fill: ans ? BLUE : INK }); }
       return [g, h, eq || ans]; });
     const H = Math.max(...P.map(p => p[1] + (p[2] ? 44 : 0))); return P.map(p => svg(ttaW, H + 6, p[0])); }
+  // a division fact as one count ("Count up in 3s to 24: ...", "Count the jumps: 8.", "So 24 ÷ 3 = 8."): the answer is the number of jumps
+  function ttaCount(S, el) { const m = /^Count up in (\d+)s to (\d+): [\d, ]+\.$/.exec(S[0]), e = /^So (\d+) ÷ (\d+) = (\d+)\.?$/.exec(S[2] || ''); if (S.length !== 3 || !m || !e || m[1] !== e[2] || m[2] !== e[1] || +e[3] > 12 || !/jumps?/.test(S[1]) || ttaOwnPic(el)) return null; const n = +e[3], w = n === 1 ? 'jump' : 'jumps';
+    return S.map((x, k) => svg(ttaW, 226, (k ? ttaT(ttaW / 2, 22, `${n} ${w}`, { size: 32, w: 800, fill: k === 2 ? BLUE : '#6E4300' }) : '') + ttaHops(48, +m[1], n, n, { num: k > 0 })[0] + (k === 2 ? ttaT(ttaW / 2, 200, `${e[1]} ÷ ${e[2]} = <tspan fill="${BLUE}">${n}</tspan>`, { size: 34, w: 800 }) : ''))); }
   function ttaWrite(r, t, ctx) {
     if (!r || !window.AwsajGaps || !AwsajGaps.data) return r;
     try { const d = AwsajGaps.data(ctx.el); if (!d || d.keep || d.pic || !Array.isArray(d.steps) || d.steps.length < 2) return r;
-      const S = d.steps.map(x => ttaClean(typeof x === 'string' ? x : (x && x.text) || '')), P = ttaOwn(S, t, ctx.el) || (ttaOwnPic(ctx.el) ? null : ttaMany(S, t) ? ttaPlan(S, t) : null);
+      const S = d.steps.map(x => ttaClean(typeof x === 'string' ? x : (x && x.text) || '')), P = ttaOwn(S, t, ctx.el) || ttaCount(S, ctx.el) || (ttaOwnPic(ctx.el) ? null : ttaMany(S, t) ? ttaPlan(S, t) : null);
       if (P && P.length === S.length) return cuMark(r, (said, now, o) => o.all.length === P.length ? P[o.k] : '');
     } catch (e) { console.warn('cpa tta', e); }
     return r; }
