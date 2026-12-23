@@ -546,3 +546,7 @@ body.fill .fillcell .aval{font-size:60px}
 .gbest .gbb.gbecho.on{background:#1F5FA8;color:#fff}
 .gbest .gbb.gbecho.on .gbe-i{color:#fff}
 html.aplus[data-theme=dark] .gbest .gbb.gbecho.on{background:#9CC3F5;color:#0f1a2a;border-color:#9CC3F5}
+/* a decimal stays on one line: the big point was a box of its own, so a line could end at "6." with "19" on the next; in the word cards it also got a word's green frame (final audit, 23 Dec) */
+html body section b.gdp{display:inline!important;transform:none!important;font-size:1.45em;line-height:0;margin:0 -.055em;border:0!important;padding:0!important;background:none!important;border-radius:0}
+/* one sum of several in a line (player.js keepSums): it moves to the next line whole */
+.eqkeep{display:inline-block;max-width:100%}

@@ -645,7 +645,7 @@ def slide(sec, inner, notes="", answer=""):
     try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
         import answer_boxes as _AB
         inner = _AB.given_points(inner)
-        if 'class="gdp"' in inner: inner = "<style>b.gdp{display:inline-block;font-weight:700;transform:scale(1.45);transform-origin:50% 78%}</style>" + inner
+        if 'class="gdp"' in inner: inner = "<style>b.gdp{display:inline;font-weight:700;font-size:1.45em;line-height:0;margin:0 -.055em}</style>" + inner
     except (ImportError, AttributeError):
         pass
     # the card goes when every number of the answer is in a joined box of the slide (the boxes then show it)

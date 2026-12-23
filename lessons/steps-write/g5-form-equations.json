@@ -386,21 +386,21 @@
   }
  },
  "wedo-2": {
-  "goal": "We decide: does x + 3 mean 3 lots of x?",
+  "goal": "We decide: does x + 3 mean 3 groups of x?",
   "steps": [
    "x + 3 is one x and 3 more.",
-   "3 lots of x is 3 groups of x: x + x + x.",
+   "3 groups of x is x + x + x.",
    "Test x = 5: 5 + 3 = 8, but 5 + 5 + 5 = 15. They are not the same.",
-   "So circle False. 3 lots of x is 3x."
+   "So circle False. 3 groups of x is 3x."
   ],
   "why": "+ 3 puts 3 more on. × 3 makes 3 equal groups.",
   "say": [
    "x + 3 means 3 more.",
    "3x means 3 groups of x."
   ],
-  "answer": "False. x + 3 is x add 3. 3 lots of x is 3x.",
+  "answer": "False. x + 3 is x add 3. 3 groups of x is 3x.",
   "pic": {
-   "fp": "1vdlehw",
+   "fp": "u7oeij",
    "make": [
     [
      "Build x + 3. Put 1 cup for x and 3 counters.",
@@ -419,7 +419,7 @@
      ]
     ],
     [
-     "Build 3 lots of x. Put 3 cups.",
+     "Build 3 groups of x. Put 3 cups.",
      {
       "k": "cards",
       "items": [
@@ -430,7 +430,7 @@
      }
     ],
     [
-     "Put 2 counters in each cup. x + 3 is the first line. 3 lots of x is the second. Count.",
+     "Put 2 counters in each cup. x + 3 is the first line. 3 groups of x is the second. Count.",
      [
       {
        "k": "arr",
@@ -449,7 +449,7 @@
         2,
         4
        ],
-       "top": "3 lots of x"
+       "top": "3 groups of x"
       }
      ]
     ]
@@ -484,13 +484,13 @@
           "d"
          ]
         ],
-        "lab": "3 lots of x"
+        "lab": "3 groups of x"
        }
       ]
      }
     ],
     [
-     "Draw 3 lots of x under it. That is 3 groups of x. Compare the bars.",
+     "Draw 3 groups of x under it. Compare the bars.",
      {
       "k": "bar",
       "rows": [
@@ -527,7 +527,7 @@
           "o"
          ]
         ],
-        "lab": "3 lots of x"
+        "lab": "3 groups of x"
        }
       ]
      }
@@ -570,13 +570,13 @@
           "o"
          ]
         ],
-        "lab": "3 lots of x"
+        "lab": "3 groups of x"
        }
       ]
      }
     ],
     [
-     "So circle True or False. Then write 3 lots of x the short way.",
+     "So circle True or False. Then write 3 groups of x the short way.",
      [
       {
        "k": "cards",

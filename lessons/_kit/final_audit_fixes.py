@@ -47,6 +47,9 @@ FIX = [
  ('*', r'\bTrace round\b', 'Trace around'), ('*', r'\btrace round\b', 'trace around'),
  ('*', r'\bRub out\b', 'Erase'), ('*', r'\brub out\b', 'erase'),
  ('*', r'\b(\d+ lot|\d+ lots) of (?=\d)', lambda m: m[1].replace('lot', 'group') + ' of '),
+ # lots of / lot of -> groups of / group of (Tim, 11 Dec: swap 'lots of' everywhere); "a lot of" is plain English and stays
+ ('*', r'(?<![Aa] )\b(L|l)ot(s?)((?:</?\w+[^>]*>)*) of\b', lambda m: ('G' if m[1] == 'L' else 'g') + 'roup' + m[2] + m[3] + ' of'),
+ ('*', r'\b(\d+) lots\b(?! of)', r'\1 groups'), ('*', r'\b(1|one)( more)? lot\b(?! of)', r'\1\2 group'),
  ('*', r'\b(the same|one) colour\b', r'\1 color'), ('*', r'\bcoloured\b', 'colored'),
  ('*', r' The site lists no EE for this standard(?:; it refers to [^<.]*(?:\.[A-Z0-9]+[^<.]*)*)?\.', ''),
  ('*', r'<h5>More ideas</h5><p>Use only after the exit ticket, to reteach\.</p>', ''),

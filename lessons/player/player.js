@@ -430,6 +430,28 @@
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
+  // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
+  // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
+  (function keepSums() {
+    const GAP = /[ \u2002\u2003]*(?:\u00a0[ \u00a0\u2002\u2003]+| [ \u00a0\u2002\u2003]+)/;
+    slides.forEach(s => s.querySelectorAll('.frame').forEach(f => {
+      if (!GAP.test(f.textContent)) return;
+      const runs = [[]];
+      [...f.childNodes].forEach(n => {
+        if (n.nodeType === 1 && (n.tagName === 'BR' || n.tagName === 'DIV' || n.tagName === 'P')) { runs.push([]); return; }
+        while (n.nodeType === 3) {
+          const m = n.data.includes('\n') ? null : GAP.exec(n.data); if (!m) break;
+          const gap = m.index ? n.splitText(m.index) : n, rest = gap.data.length > m[0].length ? gap.splitText(m[0].length) : null;
+          if (gap !== n) runs[runs.length - 1].push(n);
+          runs.push([]); if (!rest) return; n = rest;
+        }
+        runs[runs.length - 1].push(n);
+      });
+      const sum = r => { const x = r.map(n => n.textContent).join(''); return /[=<>]/.test(x) && x.length < 60 && !r.some(n => n.nodeType === 1 && n.querySelector('svg, img')); };
+      if (runs.filter(r => r.length).length < 2) return;
+      runs.filter(r => r.length > 1 && sum(r)).forEach(r => { const w = document.createElement('span'); w.className = 'eqkeep'; r[0].before(w); w.append(...r); });
+    }));
+  })();
   // You Do rows with a drawing: the rendered .q is a flex column (words over the drawing), so each text run and fraction
   // of the words was its own stacked line ("Find / 1/2 / + / 1/4"). Keep the words before the drawing in one line box.
   function yqWrap(root) {
@@ -1020,7 +1042,8 @@
       set(lo); const sz = fits() ? size() : 0;
       if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
     }
-    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
+    // key words smaller than the floor only for a much bigger picture, not for a few pixels (final audit, 23 Dec: Order decimals)
+    if (best && best.sz > s0 + (best.z < 0.75 ? 0.15 : 0.01)) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
     inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
     // the rule's layout was bigger: put it back
     inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;

@@ -16793,7 +16793,7 @@
         if (quick) see[0] = { text: `Draw a ratio table: ${A} ${unit}, ${cmdList(lst)}. Go to ${B} ${unit}: ${ops}. Do the same to ${use.length > 1 ? 'every ingredient' : `the ${use[0].it}`}.`, pic: () => rpTable(head, rows(true), { left: labs }) };
         const s0 = pl.steps[0], cards = [`${A} ${unit}`].concat(lst);
         const make = [{ text: `Lay out a card for each part of the recipe for ${A} ${unit}: ${cmdList(lst)}.`, pic: () => rpCards(cards) }];
-        if (hide) make.push({ text: s0.op === '×' ? `How many lots of ${A} ${unit} make ${B} ${unit}? Make that many copies of every card.` : `How many lots of ${B} ${unit} make ${A} ${unit}? Split every card into that many equal parts. Keep 1 part.` });
+        if (hide) make.push({ text: s0.op === '×' ? `How many groups of ${A} ${unit} make ${B} ${unit}? Make that many copies of every card.` : `How many lots of ${B} ${unit} make ${A} ${unit}? Split every card into that many equal parts. Keep 1 part.` });
         else if (s0.op === '×' && pl.steps.length === 1) make.push({ text: `${B} ${unit} is ${s0.k} times ${A} ${unit}. Make ${s0.k} copies of every card.`, pic: () => rpCards(cards, Math.min(s0.k, 4)) }, { text: 'Add up the copies of each card.', pic: () => rpCards(cards, Math.min(s0.k, 4)) });
         else { const prt = m => () => rpCards(Array.from({ length: Math.min(m, 6) }, () => `${s0.to} ${unit}`));
           make.push({ text: `Split every card into ${s0.k} equal parts. 1 part is for ${s0.to} ${unit}.`, pic: prt(s0.k) });

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "40 km is 5 lots of 8 km.",
+   "say": "40 km is 5 groups of 8 km.",
    "ask": "What is 40 km in miles?",
    "look_for": {
     "right": "25",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "160 is 20 lots of 8.",
+   "say": "160 is 20 groups of 8.",
    "ask": "What is 160 km in miles?",
    "look_for": {
     "right": "100 (8 × 20 = 160, 5 × 20 = 100)",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "45 is 9 lots of 5.",
+   "say": "45 is 9 groups of 5.",
    "ask": "What is 45 miles in km?",
    "look_for": {
     "right": "72 (× 9)",

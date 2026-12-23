@@ -6,7 +6,7 @@
   {"n": 4, "say": "Look at our path: today we see a pattern.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find the one that holds more.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you know.", "ask": "Which one is the star?", "look_for": {"right": "5: the star (on the right). The other shape is a circle · 6: the child claps, then jumps", "mistake": "Names the color, not the shape."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What do we do after clap?", "look_for": {"right": "5: the star (on the right). The other shape is a circle · 6: the child claps, then jumps", "mistake": "Does a different action, not clap, jump."}},
-  {"n": 7, "say": "A pattern shows the same thing again and again.", "ask": "What pattern has lots of spots?", "look_for": {"right": "A spotted pattern.", "mistake": "Says dots or lines, not the pattern word."}},
+  {"n": 7, "say": "A pattern shows the same thing again and again.", "ask": "What pattern has groups of spots?", "look_for": {"right": "A spotted pattern.", "mistake": "Says dots or lines, not the pattern word."}},
   {"n": 8, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A spotted pattern.", "mistake": "Says black dots, not spotted."}},
   {"n": 9, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A striped pattern.", "mistake": "Says lines, not striped."}},
   {"n": 10, "say": "Look at the lines on this fabric.", "ask": "What pattern do you see?", "look_for": {"right": "A check pattern.", "mistake": "Calls it striped: misses the lines going down."}},
