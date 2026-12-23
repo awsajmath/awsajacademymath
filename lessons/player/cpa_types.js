@@ -32512,8 +32512,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; }, data: el => ghData && el && ghData[el.awsajQ] || null, first: el => { const p = ghData && el && ghData[el.awsajQ] && ghData[el.awsajQ].pic; return !!(p && p.first); } };
   T.push({ id: 'gaps-g4-g5', match(t, ctx) {   // K to G3 too (22 Dec): any problem no type above claims, once its steps are in its steps-write file
     if (!ghData) return null; ghEl = ctx && ctx.el || null; const f = ghFp(t);
-    const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures
-    for (const q in ghData) { if (q0 && ghData[q0] && q !== q0) continue; const p = ghData[q] && ghData[q].pic; if (p && p.fp === f) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see), p.w, p.write) }; }
+    const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures. An assessment question's entry is for that question only: no fp
+    for (const q in ghData) { if (q0 && ghData[q0] && q !== q0) continue; const p = ghData[q] && ghData[q].pic; if (p && (p.fp === f || (!p.fp && q === q0))) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see), p.w, p.write) }; }
     return null;
   } });
 
