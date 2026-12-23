@@ -182,8 +182,9 @@
     // the strip carries the answer: the green answer banner stays off this slide, so nothing covers the problem
     setHas(sec, !!(sayV && sh));
     layer.hidden = false;
+    // the strip ends before the slide's Feedback and + buttons (22 px each on screen at any zoom), so it never hides them
     layer.innerHTML = (ic && icanOn ? `<div class="st-ican" style="top:${bb + GEO.gap}px;left:${side}px;right:50px;height:${GEO.ican}px"><b>I can</b><span>${esc(ic)}</span></div>` : '') +
-      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:50px;height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
+      (sayV && sh ? `<div class="st-say${/<br>/.test(sh) ? ' st-two' : ''}" style="bottom:${sayBottom(sec)}px;left:50px;right:max(50px, calc(60px * var(--pm-slide-u, 0)));height:${GEO.sayH}px"><b>Class echo</b><span class="st-own">${sh}</span></div>` : '');
   }
   // the green answer banner (Show answer) sits at the foot of the slide: the strip then goes just above it
   function sayBottom(sec) {
