@@ -910,7 +910,7 @@
   function cellAns(si, k, cls) {             // the answer of the k-th problem box on slide si (its own, or the answer slide's)
     const sl = slides[si]; if (!sl) return '';
     const cells = [...sl.querySelectorAll(PROB_SEL)], c = cells[k];
-    if (c && c.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[k] && L.warm4[k].a != null) return String(L.warm4[k].a);
+    if (c && c.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[k] && L.warm4[k].a != null) return String(L.warm4[k].a).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
     if (c && c.matches('.ecell')) {
       const a = clean(textOf(sl.querySelector('.answer'))), parts = a.split(/\s+\|\s+/);
       return parts.length === cells.length ? parts[k] : cells.length === 1 ? a : '';
@@ -1215,6 +1215,15 @@
       S.cells = [...S.cells, ...S.more.flatMap(g => g.cells)];
     }
     badLines(S.boxes.filter(own), vals).forEach(l => S.boxes.forEach(b => { if (own(b) && l.contains(b)) vals.delete(b); }));   // never show a wrong number
+    // a space drawn over (or under) a printed part of a fraction takes only its own part: "[ ]/12" gets 8, not 8/12
+    S.cells.forEach(c => {
+      const m = /^(\d+)\s*\/\s*(\d+)$/.exec(vals.get(c) || ''), sv = m && c.closest('svg'); if (!sv || pre(c)) return;
+      const r = c.getBoundingClientRect(), cx = r.left + r.width / 2; if (!r.width) return;
+      sv.querySelectorAll('text').forEach(x => { if (x.dataset.mg) return; const v = x.textContent.trim(), q = x.getBoundingClientRect(), mid = q.left + q.width / 2, y = q.top + q.height / 2;
+        if (Math.abs(mid - cx) > r.width / 2) return;
+        if (v === m[2] && y > r.bottom && y - r.bottom < r.height * 1.5) vals.set(c, m[1]);
+        else if (v === m[1] && y < r.top && r.top - y < r.height * 1.5) vals.set(c, m[2]); });
+    });
     const ch = choicesOf(prob, sheet, ans);
     const r = { vals, boxes: S.boxes, cells: S.cells, choices: ch.all, right: ch.right, ans: ans || '' };
     cache.set(prob, r); return r;
@@ -1263,6 +1272,9 @@
       if (slot.getAttribute('transform')) t.setAttribute('transform', slot.getAttribute('transform'));
       let fs = Math.min(bb.height * 0.62, bb.width * 0.62); t.setAttribute('font-size', fs);
       t.textContent = v; t.dataset.mg = 'txt'; t.style.pointerEvents = 'none'; slot.after(t); slot._mg = t;
+      const sr = slot.getBoundingClientRect();          // the "?" printed in the space goes while its answer shows
+      slot._mgq = [...slot.closest('svg').querySelectorAll('text')].filter(q => { if (q.dataset.mg || q.textContent.trim() !== '?') return false; const r = q.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return x > sr.left && x < sr.right && y > sr.top && y < sr.bottom; });
+      slot._mgq.forEach(q => { q.style.visibility = 'hidden'; });
       const tw = t.getBBox().width; if (tw > bb.width * 0.9) t.setAttribute('font-size', fs * bb.width * 0.88 / tw);
       return;
     }
@@ -1278,7 +1290,7 @@
   }
   function hideSlot(slot) {
     slot.removeAttribute('data-mg-on');
-    [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null;
+    [].concat(slot._mg || []).forEach(x => x.remove()); slot._mg = null; (slot._mgq || []).forEach(q => { q.style.visibility = ''; }); slot._mgq = null;
     slot.querySelectorAll && slot.querySelectorAll('.mg-a').forEach(x => x.remove());
     if (slot.nextSibling && slot.nextSibling.dataset && slot.nextSibling.dataset.mg === 'txt') slot.nextSibling.remove();
   }
@@ -1462,6 +1474,33 @@
     if (S.line && S.kind === 'slide') return !S.line.hidden;
     return S.root.getAttribute('data-mg-rev') === '1';
   }
+  // one warm-up box (warmans.js): its answer in its own spaces, or a ring round the right choice card. True when it shows there.
+  // Only when the spaces (or the cards) hold the whole answer: "QR 5 and 50 dh" is not 5, "3 eighths" is not 3 (the line says it)
+  function cellShow(p) {
+    const a = probAns({ kind: 'slide' }, p); if (!a) return false;
+    const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
+    const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
+    if (pills.length) {
+      const bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
+      const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
+      const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i]))));
+      const got = right.map(c => norm(textOf(c)));
+      if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
+      right.forEach(c => c.classList.add('mg-pick')); return true;
+    }
+    const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
+    let v = all.map(s => R.vals.get(s) || '');
+    const sign = all.length === 1 && /<[^<>]*>|compare/i.test(prompt(p)) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
+    if (sign) { if (sign.length !== 1) return false; v = [sign[0]]; }
+    else {
+      if (v.some(x => !x) || /[<>]/.test(main)) return false;
+      const rest = all.length === 1 && main.startsWith(v[0]) ? main.slice(v[0].length).trim() : null;
+      const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
+      if (!(rest === '' || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+    }
+    all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i]); s.setAttribute('data-mg-rev', '1'); });
+    return true;
+  }
   function revealIn(S) {
     let n = 0;
     S.probs.forEach(p => {
@@ -1487,7 +1526,7 @@
   function hideIn(root) {
     root.querySelectorAll('[data-mg-rev="1"]').forEach(s => { s.removeAttribute('data-mg-rev'); hideSlot(s); });
     root.querySelectorAll('[data-mg="note"]').forEach(x => x.remove());
-    root.querySelectorAll('.mg-circ').forEach(x => x.classList.remove('mg-circ'));
+    root.querySelectorAll('.mg-circ, .mg-pick').forEach(x => x.classList.remove('mg-circ', 'mg-pick'));
     root.querySelectorAll('.mg-tok').forEach(unwrap);
     root.removeAttribute('data-mg-rev');
   }
@@ -1528,6 +1567,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset }, stepsAnswer, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();
