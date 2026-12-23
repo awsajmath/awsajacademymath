@@ -17799,6 +17799,135 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (o.sums) s += txt(x0 + m * cw + 40, y + ch / 2, i === n - 1 ? '?' : (i + 1) * m, { size: 22, w: i === n - 1 ? 800 : 600, fill: i === n - 1 ? BLUE : '#5F6B7A' }); }
     return svg(W, H, s);
   }
+  /* the pictures of equal-groups (23 Dec): the groups of the problem in one row (boxes, plates, hands ...), a number line under them with a jump for each
+     group, and the sentences of the answer, their boxes filled in as the steps say them. Ways: one table for every step. */
+  const EG_ASK = '#6E4300', EG_CR = '#FFF8E1', egF = v => fmt(v);
+  // where a items sit in a group, from −1 to 1
+  function egSpots(a) {
+    const P = { 1: [[0, 0]], 2: [[-.45, 0], [.45, 0]], 3: [[0, -.45], [-.48, .42], [.48, .42]], 4: [[-.45, -.45], [.45, -.45], [-.45, .45], [.45, .45]], 5: [[-.55, -.55], [.55, -.55], [0, 0], [-.55, .55], [.55, .55]], 6: [[-.42, -.6], [.42, -.6], [-.42, 0], [.42, 0], [-.42, .6], [.42, .6]] }[a];
+    if (P) return P; const c = Math.ceil(a / 2); return Array.from({ length: a }, (_, i) => [((i % c) - (c - 1) / 2) * (1.7 / c), i < c ? -.32 : .32]);
+  }
+  // one group in the middle of (cx, cy), at most w wide and h high. noun: what holds the things; o: {col, on (gold), empty, n (how many things to draw)}
+  function egOne(noun, a, cx, cy, w, h, o) {
+    const st = o.on ? GOLD : INK, sw = o.on ? 5 : 2.4, n = o.empty ? 0 : a, col = o.col || RED; let s = '';
+    if (noun === 'rod' || noun === 'tower') { const q = Math.min(w * .8, h / a, 40), y0 = cy - q * a / 2; if (o.on) s += `<rect x="${cx - q / 2 - 7}" y="${y0 - 7}" width="${q + 14}" height="${q * a + 14}" rx="6" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+      for (let i = 0; i < n; i++) s += `<rect x="${cx - q / 2}" y="${y0 + (a - 1 - i) * q}" width="${q}" height="${q}" fill="${col}" stroke="${INK}" stroke-width="1.8"/>`; return s; }
+    if (noun === 'coin') { const r = Math.min(w / 2, h / 2, 50) - 3; return `<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r}" fill="#F3D3B8" stroke="${st}" stroke-width="${sw}"/>` + txt(cx, cy - r * .12, a, { size: r * .72, w: 800 }) + txt(cx, cy + r * .5, 'dh', { size: r * .4, w: 600 }); }
+    if (noun === 'hand') { const k = Math.min(w / 110, h / 130), X = cx - 50 * k, Y = cy - 62 * k, f = (x, y, l) => `<rect x="${X + x * k}" y="${Y + y * k}" width="${17 * k}" height="${l * k}" rx="${8.5 * k}" fill="#F6CF9B" stroke="${INK}" stroke-width="2"/>`;
+      return (o.on ? `<rect x="${cx - 60 * k}" y="${cy - 68 * k}" width="${120 * k}" height="${136 * k}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>` : '') + `<path d="M${X + 26 * k} ${Y + 58 * k}h${72 * k}v${44 * k}q0 ${22 * k} ${-24 * k} ${22 * k}h${-24 * k}q${-24 * k} 0 ${-24 * k} ${-22 * k}z" fill="#F6CF9B" stroke="${INK}" stroke-width="2"/>` + f(4, 44, 44) + f(27, 14, 58) + f(45, 4, 68) + f(63, 10, 62) + f(81, 24, 48); }
+    const wide = a > 6 && noun !== 'bag', bw = noun === 'pair' ? Math.min(w, 150) : wide ? Math.min(w, h * 2) : Math.min(w, h), bh = noun === 'pair' ? Math.min(h, bw * .72) : wide ? Math.min(h, bw * .55) : bw, box0 = (f, r, dash) => `<rect x="${cx - bw / 2 + 3}" y="${cy - bh / 2 + 3}" width="${bw - 6}" height="${bh - 6}" rx="${r}" fill="${f}" stroke="${st}" stroke-width="${sw}"${dash ? ' stroke-dasharray="7 5"' : ''}/>`;
+    let k = .36, dy = 0;
+    if (noun === 'box' || noun === 'die') s += box0(noun === 'die' ? '#fff' : EG_CR, bw * .13);
+    else if (noun === 'ring') s += box0('#fff', bh / 2);
+    else if (noun === 'pair') { s += box0('#fff', 12, !o.on); if (n) for (const e of [-1, 1]) { const q = bw * .0034, X = cx + (e < 0 ? -bw * .37 : bw * .03), Y = cy - 32 * q; s += `<path d="M${X} ${Y}h${36 * q}v${30 * q}l${50 * q} ${14 * q}q${12 * q} ${4 * q} ${12 * q} ${20 * q}h${-98 * q}z" fill="${col}" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/>`; } return s; }
+    else if (noun === 'bag') { const X = v => cx + v * bw / 2, Y = v => cy + v * bh / 2; s += `<path d="M${X(-.26)} ${Y(-.96)}L${X(.26)} ${Y(-.96)}L${X(.14)} ${Y(-.7)}Q${X(.98)} ${Y(-.2)} ${X(.9)} ${Y(.7)}Q${X(.86)} ${Y(.95)} ${X(.6)} ${Y(.95)}H${X(-.6)}Q${X(-.86)} ${Y(.95)} ${X(-.9)} ${Y(.7)}Q${X(-.98)} ${Y(-.2)} ${X(-.14)} ${Y(-.7)}Z" fill="#EEF6FC" stroke="${st}" stroke-width="${sw}" stroke-linejoin="round"/><path d="M${X(-.16)} ${Y(-.7)}H${X(.16)}" stroke="#E67E22" stroke-width="5" fill="none" stroke-dasharray="99 0"/>`; k = .28; dy = bh * .1; }
+    else { s += `<ellipse cx="${cx}" cy="${cy}" rx="${bw / 2 - 3}" ry="${bh / 2 - 3}" fill="${noun === 'plate' ? '#F4F4F4' : EG_CR}" stroke="${st}" stroke-width="${sw}"/>`; k = .31; }
+    const r = (a > 6 ? Math.min(bw * .068, bh * .13) : a === 6 && noun !== 'box' ? bw * .095 : bw * (a > 4 ? .11 : a > 1 ? .125 : .16)) * (noun === 'bag' ? .82 : 1);
+    egSpots(a).slice(0, n).forEach(([x, y]) => { s += DOT(cx + x * bw * (wide ? .42 : k * 1.05), cy + dy + y * bh * (wide ? .5 : k * 1.05), Math.min(r, 24), noun === 'die' ? '#222' : col); });
+    return s;
+  }
+  // a line of the answer: tokens [text, ask] at y; st: 'q' (?), 'k' (known, black), 'f' (the last step, blue)
+  function egLineAt(T, y, z, cx) {
+    const g = z * .3, ws = T.map(t => bmTw(t.v, z)), W = ws.reduce((p, q) => p + q, 0) + g * (T.length - 1); let x = (cx || 340) - W / 2, s = '';
+    T.forEach((t, i) => { const q = t.st === 'q'; s += txt(x + ws[i] / 2, y, q ? '?' : t.v, { size: z, w: 800, fill: q ? EG_ASK : t.st === 'f' ? BLUE : INK }); x += ws[i] + g; }); return s;
+  }
+  // D: {k, a, noun, col, w (the card's words), fin (the sentences of the answer)}. L: the steps' words, i: this step, z: {see, last}
+  function egScene(D, L, i, z) {
+    const { k, a } = D, n = L.map(t => String(t).replace(/\u00a0/g, ' ').replace(/(plate|ring)(?=\d)/g, '$1: ')), now = n[i], said = n.slice(0, i + 1).join(' '), see = z.see, last = z.last, all = n.join(' '), W = 680, T = k * a, num = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][k];
+    const line = /jump|number line/i.test(all), grid = k > 7 && !line, per = grid ? Math.ceil(Math.sqrt(k)) : k, rows = Math.ceil(k / per), cw = Math.min((line ? W - 64 : W) / per, line ? 205 : 230), ch = grid ? 78 : line ? (a === 10 && D.noun !== 'coin' ? 112 : Math.min(cw, k < 4 && D.fin.length < 2 ? 122 : 96)) : Math.min(cw, D.fin.length > 2 ? 150 : D.fin.length > 1 ? 176 : 200), lab = 34, x0 = (W - per * cw) / 2, C = j => [x0 + (j % per + .5) * cw, 8 + Math.floor(j / per) * (ch + lab) + ch / 2];
+    // what is known by now
+    const kK = !see && (last || new RegExp(`Count the \\w+: ${k}\\b|(?:There (?:are|is)|That is|has) (?:${k}|${num})\\b|\\b${k} (?:equal )?groups|Make ${k} jumps`).test(said)), aK = /Each \w+ (?:has|is) \d/.test(D.w) || /groups of \d+\.(?! \d+ \+)/.test(D.w) || !see && (last || new RegExp(`Count (?:in |on |the dots on )?1 \\w+: ${a}\\b|[Ee](?:ach|very) [\\w ]*?(?:has|is) ${a}\\b|groups of ${a}\\b|${num} ${a}s|A pair is ${a}`).test(said));
+    const cnt = [...said.matchAll(/(?:Count (?:the jumps )?in \d+s: |for each \w+: )((?:\d+, )*\d+)\./g)].pop(), sums = see ? /Count in that number|ount in \d+s/.test(said) ? k - 1 : 0 : last ? (cnt || line && !D.mo ? k : 0) : cnt ? cnt[1].split(', ').length : 0, TK = !see && (last || sums === k), ctx = !see && /count in \d+s/i.test(now) || see && /count in/i.test(now);
+    const idx = !see && new RegExp(`Count the (?!jumps)\\w+: |^There are ${k} (?:(?!equal|groups?\\b)\\w+|equal groups)\\.|^There are ${num}\\b`).test(now), cj = !line ? false : see ? /number of jumps/.test(now) : /Count the jumps: \d/.test(said), one = !see && /Count (?:in |on |the dots on )?1 \w+:/.test(now) , each = !see && /Write one|[Ee]very \w+ has|^Each \d+ in the/.test(now), ring = !see && !last && /is 1 group\.|(?:That is|There are) \d+ equal groups of/.test(now), seeC = see && /Count the groups/.test(now);
+    let s = defs;
+    for (let j = 0; j < k; j++) { const [x, y] = C(j), hand = D.noun === 'hand' || D.noun === 'rod' || D.noun === 'tower'; s += egOne(D.noun, a, x, y, cw * (hand ? .92 : .94), ch, { col: D.col, on: one ? j === 0 : ring || idx || seeC });
+      const v = line ? idx ? j + 1 : '' : idx || /^Count the \d+s: /.test(now) ? j + 1 : one ? (j ? '' : a) : each ? a : sums ? (j < sums ? (j + 1) * a : ctx || see || last || sums < k ? (j === k - 1 ? '?' : '') : '') : '';
+      if (v !== '') s += `<g data-at="${j}">` + txt(x, y + ch / 2 + 18, v, { size: 27, w: 800, fill: v === '?' ? EG_ASK : last && j === k - 1 ? BLUE : INK }) + '</g>';
+      if (idx || seeC || ctx || /^Count the \d+s: /.test(now)) s += bmTour(j, x - cw * .47, y - ch / 2, cw * .94, ch); }
+    if (one) { const [x, y] = C(0); s += bmTour(0, x - cw * .47, y - ch / 2, cw * .94, ch); }
+    let y = 8 + rows * (ch + lab) + (line ? 0 : 6);
+    if (line) { // the number line: each jump right under its group
+      const lx = x0, Y = y + 58, on = see || /number line|jump/i.test(said), J = see || /\bjumps? of|Make \d+ jump/.test(said); y += 0;
+      if (on) { s += mqLn(`M${lx - 14} ${Y}H${lx + per * cw + 14}`, INK, 3) + mqLn(`M${lx} ${Y - 10}V${Y + 10}`, INK, 3) + txt(lx, Y + 28, '0', { size: 26, w: 700 });
+        for (let j = 0; j < k; j++) { const xa = lx + j * cw, xb = xa + cw, m = (xa + xb) / 2; if (!J) continue;
+          s += mqLn(`M${xb} ${Y - 10}V${Y + 10}`, INK, 3) + `<path d="M${xa + 2} ${Y - 8}Q${m} ${Y - 74} ${xb - 3} ${Y - 9}" fill="none" stroke="${GOLD}" stroke-width="3.4" marker-end="url(#cpaAh)"/>`;
+          const jl = cj ? (see && j === k - 1 ? '?' : j + 1) : `+${a}`; s += `<g data-at="${j}">` + txt(m, Y - 20, jl, { size: cj ? 26 : 23, w: 800, fill: cj && !see ? INK : EG_ASK }) + '</g>'; if (cj && /ount the jumps|number of jumps/.test(now)) s += bmTour(j, m - 20, Y - 38, 40, 36);
+          const v = j < sums ? (j + 1) * a : sums && j === k - 1 ? '?' : ''; if (v !== '') s += `<g data-at="${j}">` + txt(xb, Y + 28, v, { size: 26, w: 800, fill: v === '?' ? EG_ASK : last && j === k - 1 && !D.mo ? BLUE : INK }) + '</g>'; } }
+      y = Y + 50; }
+    // the sentences, in the order of the answer
+    const tk = (v, ask, known) => ({ v: String(v), st: !ask ? 'g' : last && !see ? 'f' : known ? 'k' : 'q' }), given = D.gAdd, F = D.fin, zz = 34, gap = 46; let lines = [];
+    F.forEach(f => { const m = f.match(/\d+|[^\d]+/g).map(x => x.trim()).filter(Boolean), ty = /groups? of/.test(f) ? 'g' : /altogether/.test(f) ? 't' : /\+/.test(f) ? 'a' : 'm'; let c = 0; const nn = m.filter(x => /^\d/.test(x)).length;
+      const kt = m.map((x, j) => { if (!/^\d/.test(x)) return tk(x, false); c++; if (ty === 'g') return c === 1 ? tk(x, !D.gk, kK) : c === 2 ? tk(x, !D.gk || !aK, aK) : tk(x, true, TK);
+        if (ty === 't') return tk(x, true, TK); if (ty === 'a') { if (D.mo && c > k) return tk(x, true, c === k + 1 ? cj && !see && kK : cj && !see); return c <= k ? tk(x, !given, !see && new RegExp(`${a} \\+ ${a}`).test(said) || !see && last) : tk(x, !D.gT && !/\+ = \d/.test(D.w), TK); }
+        return c === 1 ? tk(x, !/(?<!= )\b\d+ ×/.test(D.w), !see && (last || said.includes(`${k} × ${a}`))) : c === 2 ? tk(x, !/× \d+/.test(D.w), !see && (last || said.includes(`${k} × ${a}`))) : tk(x, !/× = \d|× \d* ?= \d/.test(D.w), TK); });
+      const show = last || ty === 'a' && given || ty === 'g' && (see ? seeC : kK || aK) || ty === 'a' && new RegExp(`${a} \\+ ${a}`).test(said) || ty === 'm' && said.includes(`${k} × ${a}`); void nn;
+      lines.push([kt, show, ty]); });
+    if (lines.length > 2 && line) lines = lines.filter(l => l[2] !== 't');
+    lines.forEach(([t, show, ty], j) => { const Y = y + 22 + j * gap, w0 = t.reduce((p, q) => p + bmTw(q.v, zz) + 10, 0), z1 = Math.min(zz, zz * 660 / w0); if (show) s += egLineAt(t, Y, z1);
+      if (!see && ty === 'g' && /^The first number is the groups/.test(now)) { const ws = t.map(q => bmTw(q.v, z1)), g = z1 * .3, tot = ws.reduce((p, q) => p + q, 0) + g * (t.length - 1), xs = ws.map((q, e) => 340 - tot / 2 + ws.slice(0, e).reduce((p, r) => p + r + g, 0) + q / 2); s += txt(xs[0] - 26, Y + 38, 'groups', { size: 24, w: 700, fill: EG_ASK }) + txt(xs[2] + 26, Y + 38, 'in each', { size: 24, w: 700, fill: EG_ASK }) + mqLn(`M${xs[0] - 12} ${Y + 19}h24M${xs[2] - 12 - (a > 9 ? 8 : 0)} ${Y + 19}h${a > 9 ? 40 : 24}`, GOLD, 4); } });
+    if (seeC && !F.some(f => /groups? of/.test(f))) s += egLineAt([tk('?', true), tk('groups of', false), tk('?', true)].map((t, e) => e === 2 && aK ? tk(a, false) : t), y + 22, zz);
+    const H = y + Math.max(1, lines.length) * gap + (/The first number is the groups/.test(all) ? 42 : 0) - 4;
+    return svg(W, H, s);
+  }
+  // Make it: the groups of the picture on top (when the card has them), a plate for each under them; step 2: the counters, or the count
+  function egMake(D, t2) {
+    const { k, a } = D, W = 680, cw = Math.min(W / k, 170), x0 = (W - k * cw) / 2, X = j => x0 + (j + .5) * cw, rod = a === 10 && D.rod, ph = rod ? 150 : Math.min(cw, D.pic ? 118 : 150), top = D.pic ? ph + 24 : 8;
+    const dr = (full, cnt) => { let s = ''; for (let j = 0; j < k; j++) { if (D.pic) s += egOne(D.noun, a, X(j), 6 + ph / 2, cw * .92, ph, { col: D.col }); s += egOne(rod ? 'rod' : 'plate', a, X(j), top + ph / 2, cw * .94, ph, { col: RED, empty: !full });
+        if (cnt) s += `<g data-at="${j}">` + txt(X(j), top + ph + 20, j === k - 1 ? '?' : (j + 1) * a, { size: 28, w: 800, fill: j === k - 1 ? EG_ASK : INK }) + '</g>' + bmTour(j, X(j) - cw * .47, top, cw * .94, ph); }
+      if (D.gAdd) s += egLineAt([{ v: Array(k).fill(a).join(' + ') + ' =' }, D.gT ? { v: String(k * a) } : D.mo ? { v: '? × ?', st: 'g' } : { v: String(k * a), st: 'q' }], top + ph + 60, 32); return svg(W, top + ph + (D.gAdd ? 86 : D.pic ? 8 : 40), s); };
+    return D.pic ? [() => dr(false), () => dr(true)] : [() => dr(true), () => dr(true, true)];
+  }
+  // how many ways: n red counters (na) down the side, m blue (nb) across the top. o: {grid, pairs (rows), sums (said), last, see, eq}
+  function egWays(n, m, na, nb, o) {
+    const ch = Math.min(56, 300 / n), cw = Math.min(104, 330 / m), lw = Math.max(bmTw(`${n} ${na}`, 28) + 16, 100), x0 = lw + 54, tw = m * cw, W = Math.max(680, x0 + tw + 110), sh = (W - (x0 + tw + 90)) / 2, y0 = 92, r = Math.min(15, ch * .3); let s = '';
+    s += txt(sh + lw / 2, y0 + n * ch / 2, `${n} ${na}`, { size: 28, w: 800, fill: RED }) + txt(sh + x0 + tw / 2, 20, `${m} ${nb}`, { size: 28, w: 800, fill: BLUE });
+    for (let j = 0; j < m; j++) s += DOT(sh + x0 + (j + .5) * cw, y0 - 30, 15, BLUE);
+    for (let i = 0; i < n; i++) { const y = y0 + (i + .5) * ch; s += DOT(sh + x0 - 26, y, r, RED);
+      for (let j = 0; j < m; j++) { const x = sh + x0 + j * cw; if (o.grid) s += `<rect x="${x}" y="${y - ch / 2}" width="${cw}" height="${ch}" fill="#fff" stroke="${INK}" stroke-width="2"/>`; if (i < (o.pairs || 0)) s += DOT(x + cw / 2 - r * .9, y, r * .85, RED) + DOT(x + cw / 2 + r * .9, y, r * .85, BLUE); }
+      if (o.sums) { const v = i < o.sums ? (i + 1) * m : i === n - 1 ? '?' : ''; if (v !== '') s += `<g data-at="${i}">` + txt(sh + x0 + tw + 46, y, v, { size: 28, w: 800, fill: v === '?' ? EG_ASK : o.last && i === n - 1 ? BLUE : INK }) + '</g>'; if (o.tour) s += bmTour(i, sh + x0, y - ch / 2, tw, ch); } }
+    if (o.eq) { const q = o.last ? 'f' : o.eq === 1 ? 'q' : 'k'; s += egLineAt([{ v: String(n), st: o.last ? 'f' : 'k' }, { v: '×' }, { v: String(m), st: o.last ? 'f' : 'k' }, { v: '=' }, { v: String(n * m), st: q }, { v: o.wn }], y0 + n * ch + 34, 34, W / 2); }
+    return svg(W, y0 + n * ch + 60, s);
+  }
+  // a missing number of groups: n jumps of b up to a given total; o: {J (jumps drawn), land, num (jumps numbered, the last a ? until the last step), last, eq: tokens}
+  function egUp(n, b, o) {
+    const W = 680, x0 = 40, cw = (W - 80) / n, Y = 130; let s = defs + mqLn(`M${x0 - 16} ${Y}H${W - 24}`, INK, 3) + mqLn(`M${x0} ${Y - 11}V${Y + 11}M${W - 40} ${Y - 11}V${Y + 11}`, INK, 3) + txt(x0, Y + 32, '0', { size: 28, w: 700 });
+    for (let j = 0; j < n; j++) { const xa = x0 + j * cw, xb = xa + cw, m = (xa + xb) / 2, h = Math.min(100, cw * .95); if (j < o.J) { if (j < n - 1) s += mqLn(`M${xb} ${Y - 11}V${Y + 11}`, INK, 3); s += `<path d="M${xa + 2} ${Y - 9}Q${m} ${Y - 9 - h} ${xb - 3} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.8" marker-end="url(#cpaAh)"/>` + txt(m, Y - 22, `+${b}`, { size: 25, w: 800, fill: EG_ASK });
+          if (o.num) { const q = j === n - 1 && !o.last, yy = Y - 9 - h / 2 - 20; s += `<g data-at="${j}">` + txt(m, yy, q ? '?' : j + 1, { size: 30, w: 800, fill: q ? EG_ASK : o.last && j === n - 1 ? BLUE : INK }) + '</g>' + (o.last ? '' : bmTour(j, m - 22, yy - 20, 44, 40)); } }
+      if (o.land && j < n - 1) s += `<g data-at="${j}">` + txt(xb, Y + 32, egF((j + 1) * b), { size: 28, w: 800 }) + '</g>' + bmTour(j, xb - 24, Y + 14, 48, 36); }
+    s += txt(W - 40, Y + 32, egF(n * b), { size: 28, w: 800, fill: RED }); if (o.land && !o.num) s += bmTour(n - 1, W - 64, Y + 14, 48, 36);
+    if (o.eq) s += egLineAt(o.eq, Y + 86, 36); return svg(W, Y + 114, s);
+  }
+  // all the pictures of one problem
+  function egDraw(r, D, el) {
+    const c0 = t => String(t).replace(/\u00a0/g, ' ');
+    if (D.ways) { const [n, m, na, nb, wn] = D.ways, P = o => egWays(n, m, na, nb, Object.assign({ wn }, o)), M = [() => P({}), () => P({ pairs: n })], S = [{ grid: 1 }, { grid: 1, pairs: n }, { grid: 1, pairs: n, sums: n - 1, tour: 1, eq: 1 }];
+      r.make.forEach((x, i) => { x.pic = M[i]; }); r.see.forEach((x, i) => { x.pic = () => P(S[i]); });
+      return cuMark(r, (said, now, o) => { const L = o.all.map(c0), sd = L.slice(0, o.k + 1).join(' '), t = L[o.k], c = /Count in \d+s, row by row: ((?:\d+, )*\d+)\./.exec(sd), g = /Draw a table/.test(sd), b = /Each box is/.test(sd); return P({ grid: g, pairs: b ? n : /^For every/.test(L[0]) && !g ? 1 : 0, sums: o.last ? n : c ? c[1].split(', ').length : 0, tour: /^Count/.test(t), last: o.last, eq: o.last ? 2 : 0 }); }); }
+    if (D.up) { const { q, A, T0, na, nb } = D.up, eq = (z, one) => [{ v: String(D.up.flip ? q : A), st: D.up.flip ? z : 'g' }, { v: '×' }, { v: String(D.up.flip ? A : q), st: D.up.flip ? 'g' : z }, { v: '=' }, { v: String(T0) }].concat(one || []);
+      const cl = (nc, lb) => { const R = Math.min(18, 130 / A), d = R * 2.25, W = 680, w1 = na ? 150 : 0, cx = 340 - ((q * 84) + w1) / 2; let s = na ? txt(cx + 30, 18, na.replace(/ of .*/, ''), { size: 26, w: 800, fill: RED }) : ''; for (let j = 0; j < A; j++) s += DOT(cx + 30, 50 + j * d, R, RED);
+        for (let e = 0; e < nc; e++) { for (let j = 0; j < A; j++) s += DOT(cx + w1 + 42 + e * 84, 50 + j * d, R, BLUE); if (lb) s += txt(cx + w1 + 42 + e * 84, 50 + A * d + 8, (e + 1) * A, { size: 26, w: 800 }); }
+        if (lb) s += txt(cx + w1 + q * 42, 18, `? ${nb}`, { size: 26, w: 800, fill: EG_ASK }); return svg(W, 50 + A * d + 30, s); };
+      const cr = g => { let s = ''; const W = 680, gw = Math.min(200, 640 / q), R = 21; for (let e = 0; e < q; e++) { const cx = 340 + (e - (q - 1) / 2) * gw * 1.15; if (g) s += `<rect x="${cx - gw / 2}" y="20" width="${gw}" height="${gw * .9}" rx="26" fill="none" stroke="${GOLD}" stroke-width="4" stroke-dasharray="2000 0"/>`; egSpots(A).forEach(([x, y], j) => { const u = e * A + j; s += g ? DOT(cx + x * gw * .5, 20 + gw * .45 + y * gw * .42, R, RED) : DOT(340 + (u % 6 - 2.5) * 58 + (Math.floor(u / 6) % 2) * 20, 60 + Math.floor(u / 6) * 62, R, RED); }); } return svg(W, 250, s + txt(340, 232, g ? '? groups' : `${T0} counters`, { size: 28, w: 800, fill: g ? EG_ASK : INK })); };
+      if (r.make.length) { r.make[0].pic = na ? () => cl(0) : () => cr(0); r.make[1].pic = na ? () => cl(q, 1) : () => cr(1); }
+      r.see.forEach((x, i) => { x.pic = () => egUp(q, A, i ? { J: q, land: 1, num: 1, eq: eq('q') } : { J: q, land: 1 }); });
+      return cuMark(r, (said, now, o) => { const L = o.all.map(c0), sd = L.slice(0, o.k + 1).join(' '), up = /Count up in/.test(sd), nu = /Count the jumps/.test(sd); return egUp(q, A, { J: up ? q : /gives \d+ ways/.test(sd) || /Each group has/.test(sd) ? 1 : 0, land: up, num: nu || o.last, last: o.last, eq: eq(o.last ? 'f' : 'q') }); }); }
+    if (D.share) { const [g, c] = D.share, q = c / g, W = 680, pw = 600 / g, bar = (p, v, o) => { o = o || {}; let s = txt(340, 20, c, { size: 32, w: 800, fill: RED }) + mqLn('M40 54V42H640V54', INK, 2.6); for (let j = 0; j < (p ? g : 1); j++) s += `<rect x="${40 + j * (p ? pw : 600)}" y="60" width="${p ? pw : 600}" height="80" fill="${MQ_WS[1][0]}" stroke="${BLUE}" stroke-width="3"/>` + (p ? txt(40 + (j + .5) * pw, 101, v || '?', { size: 36, w: 800, fill: v ? o.last ? BLUE : INK : EG_ASK }) : '');
+          if (o.chk) s += egLineAt([{ v: Array(g).fill(q).join(' + ') }, { v: '=' }, { v: String(c) }], 172, 32); s += egLineAt([{ v: String(g) }, { v: '×' }, { v: String(q), st: o.last ? 'f' : 'q' }, { v: '=' }, { v: String(c) }], 222, 36); return svg(W, 250, s); };
+      const de = on => { let s = ''; for (let i = 0; i < c; i++) { const e = i % g, j = Math.floor(i / g), P = egSpots(q)[j], cx = 340 + (e - (g - 1) / 2) * 210; s += on ? DOT(cx + P[0] * 74, 130 + P[1] * 74, 20, RED) : DOT(340 + (i % 6 - 2.5) * 62, 100 + Math.floor(i / 6) * 62, 20, RED); }
+        let b = ''; if (on) for (let e = 0; e < g; e++) b += `<ellipse cx="${340 + (e - (g - 1) / 2) * 210}" cy="130" rx="98" ry="98" fill="#F4F4F4" stroke="${INK}" stroke-width="2.4"/>`; return svg(W, 280, b + s + txt(340, 256, on ? '? on each plate' : `${c} counters`, { size: 28, w: 800, fill: on ? EG_ASK : INK })); };
+      if (r.make.length) { r.make[0].pic = () => de(0); r.make[1].pic = () => de(1); } r.see.forEach((x, i) => { x.pic = () => { const h = bar(1, 0); return i ? h.replace('</svg>', `<rect x="43" y="63" width="${pw - 6}" height="74" fill="none" stroke="${GOLD}" stroke-width="6"/></svg>`) : h; }; });
+      return cuMark(r, (said, now, o) => { const sd = o.all.slice(0, o.k + 1).map(c0).join(' '); return bar(/Split it/.test(sd), /\d in each/.test(sd) || o.last ? q : 0, { chk: /Check: /.test(sd), last: o.last }); }); }
+    // groups: their size and number from the card's words, or from the written steps
+    const cv = [...(el && el.querySelectorAll ? el.querySelectorAll('svg') : [])].find(v => !v.closest('.cpa-pic, button'));
+    const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, get = all => { const st = (all || (d && d.steps) || []).map(x => c0(x && x.text || x)), J = st.join(' '), F = st[st.length - 1] || ''; let k = D.k, a = D.a; if (!k) { let m = /(\d+)(?: equal)? groups? of (\d+)/.exec(J); if (m) { k = +m[1]; a = +m[2]; } else if ((m = /\b(\d+)((?: \+ \1\b)+)/.exec(J))) { a = +m[1]; k = m[2].split('+').length; } else return null; }
+      let fin = (F.match(/\d+(?: equal)? groups? of \d+(?: = \d+| is \d+ in all)?|\d+(?: \+ \d+)+ (?:= \d+|is \d+ × \d+)|\d+ × \d+ = \d+|\d+ altogether/g) || []).map(x => x.replace(/ is (\d+) ×/, ' = $1 ×').replace(/ is (\d+) in all/, ' = $1').replace(/^(\d+) groups/, '$1 groups')); const add = Array(k).fill(a).join(' + '); if (D.gAdd && !fin.some(f => f.includes('+'))) fin.push(`${add} = ${k * a}`); if (!fin.length) fin = [D.mo ? `${add} = ${k} × ${a}` : `${k} equal groups of ${a}`];
+      const nm = /\b(box|tower|hand|dice|die|coin|pair|ring|bag|rod|plate)(?:e?s)?\b/i.exec(J), noun = nm ? nm[1].toLowerCase().replace('dice', 'die') : a === 10 && !cv ? 'rod' : 'group', fl = {}; if (cv) cv.querySelectorAll('circle, rect, path, polygon').forEach(e => { const f = (e.getAttribute('fill') || '').toUpperCase(), m = /^#([0-9A-F]{2})([0-9A-F]{2})([0-9A-F]{2})$/.exec(f); if (m) { const v = m.slice(1).map(h => parseInt(h, 16)); if (Math.max(...v) - Math.min(...v) > 90) fl[f] = (fl[f] || 0) + 1; } });
+      const top = Object.entries(fl).sort((x, y) => y[1] - x[1])[0]; return Object.assign({}, D, { k, a, fin, noun, col: top ? top[0] : RED, pic: r.kind === 'groups-picture', rod: a === 10 && r.kind !== 'groups-picture', gk: /\d+ equal groups of \d|\d+ equal groups\. \d/.test(D.w) }); };
+    const S = r.see.map(x => c0(x.text)), old = r.make.concat(r.see).map(x => x.pic), safe = (f, o) => () => { const E = get(); return E && E.k * E.a <= 100 && E.k > 1 ? f(E) : o ? o() : ''; };
+    r.make.forEach((x, i) => { x.pic = safe(E => egMake(E)[i](), old[i]); });
+    r.see.forEach((x, i) => { x.pic = safe(E => egScene(E, S, i, { see: true, last: i === S.length - 1 && S.length > 1 }), old[r.make.length + i]); });
+    return cuMark(r, (said, now, o) => { const E = get(o.all); return E ? egScene(E, o.all, o.k, { last: o.last }) : ''; });
+  }
   T.push({ id: 'equal-groups', match(t, ctx) {
     ctx = ctx || {};
     const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
@@ -17807,7 +17936,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     w = w.replace(/^[^\w★]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|Explain|Which|Draw|Ring|Match|Choose|Share|Move|Put the|missing group|correct|wrong|same|different|not equal|unequal|table)\b|\bsays?\b|Yes ?No|\b1\. .*\b2\. |[a-d]\)|___|\/|÷/i.test(w)) return null;
     if (/^(Place value|Money|Counting|Add and subtract|Add|Subtract|Time|Times tables|Multiply)(?=[A-Z0-9])/.test(w)) return null;   // a Warm-up review item
-    const ret = (kind, make, see) => quick ? { type: 'equal-groups', kind, make: [], see: [see[0]] } : { type: 'equal-groups', kind, make, see };
+    const ret = (kind, make, see, D) => egDraw(quick ? { type: 'equal-groups', kind, make: [], see: [see[0]] } : { type: 'equal-groups', kind, make, see }, Object.assign({ w }, D), ctx.el);
     const nums = (String(w).match(/\d+/g) || []).map(Number);
     let m;
     // how many ways: "3 shirts. 2 shorts. How many outfits? × =", "Rashid has 3 hats and 2 scarves. How many combinations? Write a multiplication. × ="
@@ -17818,7 +17947,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         { text: 'Put each red counter with every blue counter. Make a pair each time.', pic: () => egTable(n, k, na, nb, { bare: true, pairs: true }) }],
         [{ text: `Draw a table. Put the ${n} ${na} down the side and the ${k} ${nb} across the top.`, pic: () => egTable(n, k, na, nb, {}) },
           { text: `Each box is 1 way: 1 of the ${na} and 1 of the ${nb}. Each row has ${k} ways.`, pic: () => egTable(n, k, na, nb, { pairs: true }) },
-          { text: `So count in ${k}s, row by row. Write ${n} × ${k} and how many ${wn}.`, pic: () => egTable(n, k, na, nb, { pairs: true, sums: true }) }]);
+          { text: `So count in ${k}s, row by row. Write ${n} × ${k} and how many ${wn}.`, pic: () => egTable(n, k, na, nb, { pairs: true, sums: true }) }], { ways: [n, k, na, nb, wn] });
     }
     // how many ways, one number missing: "There are 12 combinations. There are 4 shirts. How many caps? 4 × = 12"
     m = /How many ([a-z]+)\? (\d+) × = (\d+)$/.exec(w);
@@ -17829,16 +17958,16 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       return ret('ways-missing', [{ text: `Take ${A} red counters for the ${na}. Put them in a column.` },
         { text: `Each one of the ${nb} makes ${A} ways. Put a column of ${A} blue counters next to them. Do it again until you have ${T0} blue counters.` }],
         [{ text: `There are ${T0} ways in all. Each one of the ${nb} gives ${A} ways. Count up in ${A}s to ${T0}.`, pic: () => egLine(q, A, { end: true }) },
-          { text: `So count the jumps. Write how many ${nb}.` }]);
+          { text: `So count the jumps. Write how many ${nb}.` }], { up: { q, A, T0, na, nb } });
     }
     // a missing number: "Use counters. Find the missing number. 3 × = 12" (3 groups) or "× 4 = 8" (groups of 4)
     m = /^Use counters\. Find the missing number\. (?:(\d+) × =|× (\d+) =) (\d+)$/.exec(w);
     if (m) {
       const c = +m[3], g = m[1] ? +m[1] : +m[2]; if (g < 2 || c % g || c / g < 2 || c / g > 10) return null;
       if (m[1]) return ret('missing-factor', [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Put out ${g} plates. Put the counters on the plates, one at a time, until they are all used.`, pic: () => platesPic(c, g, g) }],
-        [{ text: `${g} equal groups make ${c}. Draw a bar for ${c}. Split it into ${g} equal parts.`, pic: () => barPic(c, g) }, { text: 'So write how many are in each part.' }]);
+        [{ text: `${g} equal groups make ${c}. Draw a bar for ${c}. Split it into ${g} equal parts.`, pic: () => barPic(c, g) }, { text: 'So write how many are in each part.' }], { share: [g, c] });
       return ret('missing-factor', [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Make groups of ${g} until they are all used.` }],
-        [{ text: `Count up in ${g}s to ${c}. Make 1 jump for each group of ${g}.`, pic: () => egLine(c / g, g, { end: true }) }, { text: 'So count the jumps. Write the missing number.' }]);
+        [{ text: `Count up in ${g}s to ${c}. Make 1 jump for each group of ${g}.`, pic: () => egLine(c / g, g, { end: true }) }, { text: 'So count the jumps. Write the missing number.' }], { up: { q: c / g, A: g, T0: c, flip: true } });
     }
     // repeated addition in the text: "Add the groups. 2 + 2 + 2 + 2 =", "Write the addition as a multiplication. 5 + 5 + 5 = ×"
     m = /(?<![\d+] ?)\b(\d{1,2})((?: \+ \1\b)+) =(?! ?\d)/.exec(w);
@@ -17853,12 +17982,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const plate = a === 10 ? 'Put out 1 ten rod for each 10 in the addition.' : `Put out 1 plate for each ${a} in the addition. Put ${a} counter${a === 1 ? '' : 's'} on each plate.`;
       const make = [{ text: plate, pic: () => egPlates(k, a, { noK: true }) }, { text: a === 10 ? 'Count the cubes in 10s, rod by rod.' : `Count in ${a}s, plate by plate.` }];
       if (m2) return ret('repeated-addition', make,
-        [{ text: `Each ${a} in the addition is 1 group of ${a}.`, pic: () => egPlates(k, a, { noK: true }) }, { text: `So count the ${a}s. Write how many equal groups of ${a}.` }]);
+        [{ text: `Each ${a} in the addition is 1 group of ${a}.`, pic: () => egPlates(k, a, { noK: true }) }, { text: `So count the ${a}s. Write how many equal groups of ${a}.` }], { k, a, gAdd: true, gT: true });
       const so = multOnly ? `So write the multiplication: the number of jumps, then × ${a}.`
         : `So count in ${a}s with the jumps. Write the total${mult ? ' and the multiplication' : ''}${groups ? `. Write how many groups of ${a}` : ''}.`;
       return ret('repeated-addition', make,
         [{ text: `Draw a number line from 0. Make 1 jump of ${a} for each ${a} in the addition.`, pic: () => egLine(k, a) },
-          { text: so, pic: multOnly ? null : () => egLine(k, a, { vals: true }) }]);
+          { text: so, pic: multOnly ? null : () => egLine(k, a, { vals: true }) }], { k, a, gAdd: true, mo: multOnly });
     }
     // the groups said in words: "3 equal groups. 6 in each group. Write the addition. + + =", "There are 7 equal groups of 5. How many in all? Count in 5s. in all"
     m = /^(?:There are )?(\d+) equal groups(?: of (\d+))?\.(?: (\d+) in each group\.)? (Write the addition\. \+(?: \+)* =|How many in all\? Count in (\d+)s\. in all)$/.exec(w);
@@ -17867,7 +17996,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const plusN = m[4].startsWith('Write') ? m[4].split('+').length : 0; if (plusN && plusN !== k) return null;
       return ret('groups-total', [{ text: a === 10 ? `Put out ${k} ten rods.` : `Put out ${k} plates. Put ${a} counters on each plate.`, pic: () => egPlates(k, a) }, { text: `Count in ${a}s, plate by plate.` }],
         [{ text: `Draw a number line from 0. Make ${k} jumps of ${a}, 1 for each group.`, pic: () => egLine(k, a) },
-          { text: plusN ? 'So write the addition: 1 number for each group. Then write the total.' : `So count in ${a}s with the jumps. Write how many in all.`, pic: () => egLine(k, a, { vals: true }) }]);
+          { text: plusN ? 'So write the addition: 1 number for each group. Then write the total.' : `So count in ${a}s with the jumps. Write how many in all.`, pic: () => egLine(k, a, { vals: true }) }], { k, a });
     }
     // the numbers are in the card's own picture: "Complete the sentence. There are equal groups of .", "Count the groups. Count in each group."
     if (!ctx.el || !ctx.el.querySelector || !ctx.el.querySelector('svg')) return null;
@@ -17882,7 +18011,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const see = [{ text: each ? `${what}Count the groups.` : 'Count the groups. Then count how many are in 1 group.' }];
     if (all) see.push({ text: `Count in that number, group by group, to find how many in all.` });
     see.push({ text: `So write ${mul && add ? (/groups of/.test(rest) ? 'the groups sentence, the multiplication and the addition' : 'the addition and the multiplication') : mul && /groups of/.test(rest) ? 'the sentences: groups of, then groups × in each = in all' : mul ? 'the multiplication: groups × in each = in all' : add ? 'the addition: the number in 1 group, once for each group. Then write the total' : 'the numbers in the sentence'}.` });
-    return ret('groups-picture', make, see);
+    return ret('groups-picture', make, see, {});
   } });
 
   /* ---------------------------------------------------------------- add-sub-2-digit-no-exchange: add or subtract 2- to 5-digit numbers, no exchange (G1-G5)
