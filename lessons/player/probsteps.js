@@ -1082,7 +1082,7 @@
     const lastT = src.steps.length ? src.steps[src.steps.length - 1].text : '';
     const sign = /[<>=]/.exec(ansCore(A)) || /\bwrite\s*([<>=])/i.exec(lastT); if (!sign) return null;
     if (sign[1]) sign[0] = sign[1];
-    const tail = P.replace(/^[\s\S]*?(<\s*,\s*>\s*,?\s*or\s*=|>\s*,\s*<\s*,?\s*or\s*=)\.?/i, '');
+    const tail = P.replace(/^[\s\S]*?(<\s*,\s*>\s*,?\s*or\s*=|>\s*,\s*<\s*,?\s*or\s*=)\.?/i, '').replace(/\d[\d,]*\s*[a-zA-Z]+\s*=[\s\S]*$/, '');
     const qs = []; let m; QTY.lastIndex = 0;
     while ((m = QTY.exec(tail)) && qs.length < 3) {
       const u = (m[2] || '').toLowerCase(), v = +m[1].replace(/,/g, ''), u2 = (m[4] || '').toLowerCase();
@@ -2519,7 +2519,7 @@
   // place-value chart: one row per number, the place shown now lit; base-ten blocks for one number under 1,000
   function drawPV(p, st) {
     const W = p.steps ? p.steps[Math.min(st.k, p.steps.length - 1)] : null;   // the Write it chart: what each step names
-    const anyV = W && p.steps.some(x => x.vals.some(a => a.length)), D = String(Math.max(...p.list)).length, cw = Math.min(150, (D > 5 ? 860 : 700) / D), x0 = 500 - D * cw / 2 + (D > 5 ? 0 : 60), rh = anyV ? 116 : 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
+    const anyV = W && p.steps.some(x => x.vals.some(a => a.length)), D = String(Math.max(...p.list)).length, sgn = p.list.length === 2 && p.sign, cw = Math.min(150, (D > 5 ? (sgn ? 740 : 860) : 700) / D), x0 = 500 - D * cw / 2 + (D > 5 ? (sgn ? 40 : 0) : 60), rh = anyV ? 116 : 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
     const PL = PLACE.concat('millions'), on = j => W ? W.now.includes(j) : st.now.includes(j), was = j => W ? W.shown.some(a => a.includes(j)) : st.done.includes(j);
     let s = svgOpen(H, 'ps-pv', 'place value chart');
     for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = on(j), done = was(j);
@@ -4790,11 +4790,15 @@
   // the result in the picture: a number that is new in this step's drawing shows as ?, what is written after it waits
   function askMask(host, ask, before) {
     const was = {}; (before || []).forEach(x => { was[x] = (was[x] || 0) + 1; });
-    const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w) => { const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
+    const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w, eq) => { if (eq && !t.children.length) { const c = t.textContent, i = c.lastIndexOf('=') + 1; if (has(c.slice(i), n)) { t.textContent = c.slice(0, i) + c.slice(i).replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); return; } } const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
     const fresh = [...host.querySelectorAll('svg text')].filter(t => { const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
-    if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : mine).forEach(t => { n0++; put(t, ask.res, '?'); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
+    if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
     fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
   }
+  // an answer that takes the place of a ? stays inside its box: the letters get smaller (360 ran over a box drawn for one digit)
+  function fitQ(t) { try { const v = t.closest('svg'), b = t.getBBox(), mx = b.x + b.width / 2, my = b.y + b.height / 2; if (t.getAttribute('transform') || !b.width) return;
+    const r = [...v.querySelectorAll('rect')].filter(z => z.parentNode === t.parentNode && !z.getAttribute('transform')).map(z => z.getBBox()).filter(z => z.width < 200 && mx > z.x && mx < z.x + z.width && my > z.y && my < z.y + z.height).sort((x, y) => x.width - y.width)[0];
+    if (r && b.width > r.width - 8) t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * (r.width - 8) / b.width).toFixed(1) + 'px'; } catch (e) { } }
   let ASKEND = false;   // the last step asks: the columns not worked out yet light up, each with a ? (drawColumn)
   let ASKING = false;   // while a column step asks: its digit and its carry are not written yet (drawColumn)
   function show(st, k, first) {
@@ -4837,13 +4841,13 @@
           if (Q.length > 1) {   // as many "?" as boxes: each shows its own answer on the last step; else they stay "?"
             if (z < 0 || Q.length !== st.boxes.length) return;
             if (t.dataset.psQ == null) t.dataset.psQ = t.getAttribute('fill') || '';
-            if (atEnd) { t.textContent = st.boxes[z].el.dataset.v; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
-            else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); }
+            if (atEnd) { t.textContent = st.boxes[z].el.dataset.v; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); fitQ(t); }
+            else { t.textContent = '?'; t.style.fontSize = ''; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); }
             return; } }
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
-        if (qa && atEnd) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
-        else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); } }); } catch (e) { }
+        if (qa && atEnd) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); fitQ(t); }
+        else { t.textContent = '?'; t.style.fontSize = ''; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); } }); } catch (e) { }
     if (!mg[k]) try { partLight(st, wrap, k, M); } catch (e) { }
     if (!mg[k]) fitPics(st, wrap, now);
     // the jumps of this step play: a ball hops along each arc and bounces on landing (Tim, 11 Dec: "on all number line
@@ -5309,7 +5313,7 @@
 
   window.AwsajSteps = {
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
-    _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
+    _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),

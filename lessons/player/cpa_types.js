@@ -205,7 +205,7 @@
      Make it: cube towers of the step, added (or taken away) one tower at a time; counting on in 1s: a counter moved
      along a number track. See it: the number track with the jumps, given numbers plain, the gaps filled in blue last.
      The numbers come from the problem, else from its guide lines (ctx.card.tp); no numbers: the method alone. */
-  const NUMS = s => (String(s).replace(/(\d),(\d{3})/g, '$1$2').match(/\d+/g) || []).map(Number);
+  const NUMS = s => (String(s).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+/g) || []).map(Number);
   const fmt = v => Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : String(v);
   function runsOf(s, step) {         // every list "a, b, c" (2 or more) with one difference (step if known), and the gaps after it
     const out = [];
