@@ -306,6 +306,17 @@
     const p = userPt(el, x, y); if (!p) return false;
     try { return el.isPointInFill(p) || el.isPointInStroke(p); } catch (e) { return false; }
   }
+  // a part of a shape that a clip path hides is not there to tap (the shine of a thermometer's tube runs on, unseen, over its bulb)
+  function cutAway(el, x, y) {
+    for (let p = el; p && p.nodeType === 1 && p.tagName.toLowerCase() !== 'svg'; p = p.parentElement) {
+      const m = /url\(["']?#([^"')]+)/.exec(p.getAttribute('clip-path') || p.style.clipPath || ''), c = m && p.ownerDocument.getElementById(m[1]);
+      if (!c || c.getAttribute('clipPathUnits') === 'objectBoundingBox') continue;
+      const q = userPt(p, x, y), sh = [...c.children].filter(k => k.isPointInFill && !k.hasAttribute('transform'));
+      if (!q || !sh.length || sh.length !== c.children.length || c.hasAttribute('transform')) continue;
+      try { if (!sh.some(k => k.isPointInFill(q))) return true; } catch (e) { /* not drawn: leave it */ }
+    }
+    return false;
+  }
   /* Magic color (Tim, 5 Dec, night): part of a picture (below), else a number or a word under the finger (a number's digits
      are coloured; a word gets a soft highlight, the whole word), else a box (an answer box, a write-in box, any small
      framed box: it is filled). Tap again with the same colour to clear it. */
@@ -330,10 +341,11 @@
     for (let i = all.length - 1; i >= 0; i--) {
       const s = all[i];
       const r = s.getBoundingClientRect(), ar = r.width * r.height; if (!r.width && !r.height) continue;
-      if (!hits(s, ctx.x, ctx.y)) continue;
+      if (!hits(s, ctx.x, ctx.y) || cutAway(s, ctx.x, ctx.y)) continue;
       if (real.length >= 3 && ar >= 0.9 * sa) continue;      // a background panel behind the picture
       // a see-through shine on a tool's counter is not a part of its own
-      if (ctx.tool && !best && faint(s)) { if (!shine) shine = s; continue; }
+      // (nor is one straight stroke on a solid part: the vein of a leaf)
+      if (ctx.tool && !best && (faint(s) || oneStroke(s))) { if (!shine) shine = s; continue; }
       if (!best || ar < best.ar * 0.98) best = { s, ar };
       if (solidAt(s, ctx.x, ctx.y)) break;                    // what lies under a solid shape cannot be seen (Tim 23 Dec: the dot under a counter)
     }
@@ -353,6 +365,7 @@
   const PART_K = 2;                                  // the part's picture: 2 pixels for each screen pixel (sharp edges)
   // a tool's picture has unseen shapes too (the wide touch areas of its handles) and the pen's ink: never coloured
   const seen = s => { if (s.closest('.wy-ink') || s.dataset.mg) return false; const cs = cssOf(s); return cs.display !== 'none' && cs.visibility !== 'hidden' && (paints(cs, 'fill') || paints(cs, 'stroke')); };
+  const oneStroke = s => /^path$/i.test(s.tagName) && /^\s*M[^a-zA-Z]+[LlHhVv][^a-zA-Z]+$/.test(s.getAttribute('d') || '');
   const faint = s => { const cs = cssOf(s); return !paints(cs, 'stroke') && (+cs.fillOpacity * +cs.opacity < 0.6 || /rgba\([^)]*,\s*0?\.[0-5]\d*\)$/.test(cs.fill)); };
   function solidAt(s, x, y) {
     const cs = cssOf(s); if (cs.fill === 'none' || /^rgba|^url/.test(cs.fill) || +cs.fillOpacity < 0.95 || +cs.opacity < 0.95 || cs.visibility === 'hidden' || cs.display === 'none') return false;
@@ -414,6 +427,8 @@
     if (!sFilled) anchor = all.find(el => !(el.dataset && el.dataset.mg) && paints(cssOf(el), 'fill') && hits(el, ctx.x, ctx.y) && el.getBoundingClientRect().width * el.getBoundingClientRect().height <= sb.width * sb.height * 1.02)
       // an outline drawn on a bigger filled shape (the ring on a coin): right after that shape, or the colour lies under it, unseen
       || all.slice().reverse().find(el => !(el.dataset && el.dataset.mg) && before(el, s) && paints(cssOf(el), 'fill') && hits(el, ctx.x, ctx.y)) || null;
+    // a solid shape drawn over that one hides it: the colour goes on the solid one (the bulb of a thermometer, over its red line)
+    if (!sFilled && anchor) all.forEach(el => { if (!(el.dataset && el.dataset.mg) && before(anchor, el) && before(el, s) && solidAt(el, ctx.x, ctx.y)) anchor = el; });
     // a line under the solid shape the colour goes on is hidden by it (the rod under a bead): it cuts nothing
     const base = anchor && anchor !== s && solidAt(anchor, ctx.x, ctx.y) ? anchor : null;
     const lines = new Set(all.concat([...svg.querySelectorAll('line, polyline')]).filter(el => !inDefs(el) && !(el.dataset && el.dataset.mg) && isLine(el, s) && (el === s || (base ? before(base, el) : see || before(s, el)))));
