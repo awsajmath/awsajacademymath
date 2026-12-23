@@ -23913,6 +23913,60 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       s += txt(x0 + pw + (w - pw) / 2, 104, '. . .', { size: 30, w: 800, fill: MUTE }) + txt(x0 + w / 2, 170, o.ask ? `? parts of ${o.size}` : `parts of ${o.size}`, { size: 22, fill: o.ask ? BLUE : INK }); }
     return svg(W, 200, s);
   }
+  /* the pictures of share-group-divide (23 Dec): one drawing for all the steps of a problem. Sharing: the counters wait in rows, the plates are under
+     them, the counters go onto the plates, 1 plate is counted. Grouping: the counters, a ring round each group, the rings counted 1, 2, 3 ... */
+  const SGV_Q = '#6E4300', SGV_DOT = '#3A3F47';
+  function sgvThing(noun, x, y, r) {
+    if (noun === 'apples') return `<circle cx="${x}" cy="${y + r * .1}" r="${r * .88}" fill="${RED}" stroke="${INK}" stroke-width="1.8"/><path d="M${x} ${y - r * .72}q${r * .1} ${-r * .3} ${r * .5} ${-r * .3}q${-r * .06} ${r * .34} ${-r * .5} ${r * .3}Z" fill="#2E7D32" stroke="${INK}" stroke-width="1.2"/>`;
+    if (noun === 'cookies') return `<circle cx="${x}" cy="${y}" r="${r}" fill="#D9A25F" stroke="${INK}" stroke-width="1.8"/>` + [[-.5, -.05], [.05, -.55], [.55, -.1], [.02, .05], [-.25, .55], [.35, .5]].map(q => `<path d="M${x + q[0] * r - 2} ${y + q[1] * r}h4" stroke="#5A3410" stroke-width="4.5" stroke-linecap="round"/>`).join('');
+    if (noun === 'stars') return `<path d="${Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * .46 : r * 1.08; return (i ? 'L' : 'M') + (x + q * Math.cos(a)).toFixed(1) + ' ' + (y + q * Math.sin(a)).toFixed(1); }).join('')}Z" fill="${YEL}" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/>`;
+    if (noun === 'candies') r *= .88; if (noun === 'candies') return `<path d="M${x - r * .5} ${y}L${x - r * 1.1} ${y - r * .5}V${y + r * .5}ZM${x + r * .5} ${y}L${x + r * 1.1} ${y - r * .5}V${y + r * .5}Z" fill="#F5A3C7" stroke="${INK}" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="${x}" cy="${y}" rx="${r * .68}" ry="${r * .58}" fill="#E8589A" stroke="${INK}" stroke-width="1.8"/>`;
+    if (noun === 'cubes') return `<rect x="${x - r * .86}" y="${y - r * .86}" width="${r * 1.72}" height="${r * 1.72}" fill="#8DB9EE" stroke="${INK}" stroke-width="2"/>`;
+    return DOT(x, y, r, noun === 'dots' ? SGV_DOT : RED);
+  }
+  // the sentences and the list to circle from; a token {v, a: true} is asked (?) and then blue
+  function sgvEnd(D, z, y) {
+    let s = ''; const fin = z.last && !z.see;
+    if (z.last) D.lines.forEach((L, i) => { const T = L.map(t => t.a ? { v: String(t.v), st: fin ? 'f' : 'q' } : { v: String(t.v) }), w = T.reduce((p, t) => p + bmTw(t.v, 34) + 10, 0); s += egLineAt(T, y + 20 + i * 46, w > 660 ? 34 * 660 / w : 34); });
+    if (D.chips && (z.chips || z.last)) { const y2 = y + D.lines.length * 46 + 4, n = D.chips.length, cw = D.chips.some(c => c.t.length > 6) ? 190 : 130; D.chips.forEach((c, i) => { const x = 340 + (i - (n - 1) / 2) * (cw + 20), on = fin && c.ok; s += `<rect x="${x - cw / 2}" y="${y2}" width="${cw}" height="48" rx="${on ? 24 : 10}" fill="${on ? '#E8F0FB' : '#fff'}" stroke="${on ? BLUE : '#8A94A3'}" stroke-width="${on ? 4.5 : 2}"/>` + txt(x, y2 + 25, c.t, { size: 28, w: 800, fill: on ? BLUE : INK }); }); }
+    return s;
+  }
+  const sgvEndH = D => D.lines.length * 46 + (D.chips ? 56 : 0) + 4;
+  function sgvShare(D, L, i, z) {
+    const { c, b, tens } = D, n = tens || c, q = n / b, now = L[i], said = L.slice(0, i + 1).join(' '), W = 680, see = z.see, fin = z.last && !see, noun = z.make || !/dots/.test(L.join(' ')) ? 'counters' : 'dots';
+    if (/^Count the people/.test(now) || (!D.pre && /^(?:Read |Circle )/.test(now))) return '';
+    const cols = b <= 5 ? b : Math.ceil(b / 2), rows = Math.ceil(b / cols), pw = Math.min(250, W / cols - 12), ph = rows > 1 ? 92 : tens ? 124 : 128, cc = tens ? q : q <= 3 ? q : q === 4 ? 2 : q <= 6 ? 3 : q <= 8 ? 4 : 5, cr = tens ? 1 : Math.ceil(q / cc), P = tens ? 34 : Math.min(54, pw * .74 / cc, ph * .8 / cr), R = P * .42;
+    const per = n > 20 && !tens ? 20 : 10, prow = Math.ceil(n / per), PP = Math.min(P + 2, 620 / per), pileH = tens ? 92 : prow * PP + 10, y0 = 40, py = y0 + pileH, nm = D.names ? 28 : 0, rh = ph + nm + 44;
+    const story = /^(?:Read |Circle )/.test(now), plates = /plate|circles for|Deal /i.test(said), all = z.one || /Keep going|1 at a time/.test(said) || /Count the (?:dots|sticks|counters)/.test(said), dealt = all ? n : /Deal 1|Give 1/.test(said) ? b : 0, cnt = z.one || z.last || /^Count the/.test(now);
+    const el = (x, y) => { if (!tens) return sgvThing(noun, x, y, R); let r = `<rect x="${x - 9}" y="${y - 40}" width="18" height="80" rx="2" fill="${RED}" stroke="${INK}" stroke-width="1.8"/>`; for (let k = 1; k < 10; k++) r += mqLn(`M${x - 9} ${y - 40 + k * 8}h18`, '#fff', 1.3); return r; };
+    const what = tens ? `${tens} ${z.make ? 'ten rods' : 'ten sticks'}` : `${c} ${story ? D.thing || 'dots' : noun}`; let s = '';
+    if (story && D.pre) { const A = [`${c} ${D.thing}`, D.whoT], xs = [200, 480]; A.forEach((t, k) => { const a = t.split(' ')[0], u = t.slice(a.length + 1), wa = bmTw(a, 34), wu = bmTw(u, 34), x = xs[k] - (wa + wu + 26) / 2; s += txt(x + wa / 2, 110, a, { size: 34, w: 800 }) + txt(x + wa + 26 + wu / 2, 110, u, { size: 34, w: 700 }); if (/^Circle/.test(now)) s += `<rect x="${x - 12}" y="84" width="${wa + 24}" height="50" rx="25" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }); }
+    else s += txt(340, 18, what, { size: 26, w: 800 });
+    if (!story) for (let k = 0; k < n - dealt; k++) { const kk = k, r = Math.floor(kk / per), u = kk % per, inR = Math.min(per, n); s += el(340 + (u - (inR - 1) / 2) * (tens ? 40 : PP) + (per >= 10 && inR > 5 && !tens ? (Math.floor(u / 5) - (Math.ceil(inR / 5) - 1) / 2) * 10 : 0), tens ? y0 + 42 : y0 + (r + .5) * PP); }
+    if (plates && !story) for (let p = 0; p < b; p++) { const r = Math.floor(p / cols), inRow = Math.min(cols, b - r * cols), x = 340 + (p % cols - (inRow - 1) / 2) * (W / cols > 262 ? 262 : W / cols), y = py + r * rh + ph / 2 + 4, k = Math.floor(dealt / b), hot = p === 0 && cnt && !fin;
+      s += `<ellipse cx="${x}" cy="${y}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${hot ? GOLD : INK}" stroke-width="${hot ? 4.5 : 2.6}"/>`; for (let j = 0; j < k; j++) { const rr = Math.floor(j / cc), m = Math.min(cc, q - rr * cc), ex = x + (j % cc - (m - 1) / 2) * P, ey = y + (rr - (cr - 1) / 2) * P; s += el(ex, ey) + (cnt && (z.one || !z.last) && p === 0 ? bmTour(j, ex - P / 2 + 2, ey - (tens ? 42 : P / 2 - 2), P - 4, tens ? 84 : P - 4) : ''); }
+      if (D.names) s += txt(x, y + ph / 2 + 18, D.names[p] || '', { size: 24, w: 700 });
+      if (cnt && (p === 0 || fin)) s += txt(x, y + ph / 2 + nm + 22, fin ? q : '?', { size: 32, w: 800, fill: fin ? BLUE : SGV_Q }); }
+    const y = py + rows * rh + 10; return svg(W, y + sgvEndH(D), s + sgvEnd(D, z, y));
+  }
+  function sgvGroup(D, L, i, z) {
+    const { c, g } = D, k = c / g, now = L[i], said = L.slice(0, i + 1).join(' '), W = 680, fin = z.last && !z.see, noun = z.make ? 'counters' : D.noun || (/dots/.test(L.join(' ')) ? 'dots' : 'counters'), B = 262;
+    if (/^Count the things/.test(now)) { const per = Math.min(10, c), P = Math.min(64, 660 / per), rows = Math.ceil(c / per); let s = ''; for (let j = 0; j < c; j++) { const x = 340 + (j % per - (per - 1) / 2) * P, y = 34 + Math.floor(j / per) * P * 2.1; s += sgvThing(D.noun, x, y, P * .38) + DOT(x, y + P * .92, P * .32, RED); } return svg(W, rows * P * 2.1 + 14, s); }
+    const cc = g <= 5 ? g : Math.ceil(g / 2), cr = Math.ceil(g / cc), PF = q => Math.min(60, (W / q - 26) / cc, (B / Math.ceil(k / q) - 46) / cr), cols = Array.from({ length: k }, (_, q) => k - q).reduce((p, q) => PF(q) * (k % q ? .9 : 1) > PF(p) * (k % p ? .9 : 1) + .5 ? q : p), rows = Math.ceil(k / cols), P = PF(cols), R = P * .42, rw = cc * P + 12, rhh = cr * P + 12, gx = Math.min(W / cols, rw + 40), gy = rhh + 36, y0 = 40;
+    const things = !/^Read the choices/.test(now), rings = z.one || /until|Then circle|Ring each|around each|Keep |Count the rings/.test(said) ? k : /Take|Circle|Put/.test(said) ? 1 : 0, cnt = z.one || z.last || /^Count the rings/.test(now); let s = things ? txt(340, 18, `${c} ${noun}`, { size: 26, w: 800 }) : '';
+    if (things) for (let e = 0; e < k; e++) { const r = Math.floor(e / cols), m = Math.min(cols, k - r * cols), x = 340 + (e % cols - (cols - 1) / 2) * gx, y = y0 + r * gy + rhh / 2; void m;
+      for (let j = 0; j < g; j++) s += sgvThing(noun, x + (j % cc - (cc - 1) / 2) * P, y + (Math.floor(j / cc) - (cr - 1) / 2) * P, R);
+      if (e < rings) s += `<rect x="${x - rw / 2}" y="${y - rhh / 2}" width="${rw}" height="${rhh}" rx="${Math.min(22, rhh / 2)}" fill="none" stroke="${GOLD}" stroke-width="4"/>` + (cnt && (z.one || !z.last) ? bmTour(e, x - rw / 2, y - rhh / 2, rw, rhh) : '');
+      if (cnt) { const L1 = e === k - 1; s += txt(x, y + rhh / 2 + 17, L1 && !fin ? '?' : e + 1, { size: 26, w: 800, fill: L1 ? fin ? BLUE : SGV_Q : INK }); } }
+    const y = y0 + rows * gy + 6; return svg(W, y + sgvEndH(D), s + sgvEnd(D, Object.assign({ chips: /Read the choices/.test(said) }, z), y));
+  }
+  function sgvDraw(r, D, el) {
+    if (!D) return r; const G = window.AwsajGaps, dr = D.g ? sgvGroup : sgvShare, dd = () => { const d = G && G.data ? G.data(el) : null; return d && d.steps ? d.steps.map(x => String(x && x.text || x).replace(/\u00a0/g, ' ')) : []; };
+    const full = () => { if (D.c) { const W = dd(), q = D.g ? D.c / D.g : D.c / D.b; return /÷/.test(W[W.length - 1] || '') && !D.lines.some(l => /÷/.test(l[0].v)) ? Object.assign({}, D, { lines: D.lines.concat([[{ v: `${D.c} ÷ ${D.g || D.b} =` }, { v: q, a: true }]]) }) : D; } const m = /Count the ([a-z]+): (\d+)/.exec(dd().join(' ')), E = Object.assign({}, D); if (!m || m[2] % D.g) return null; E.c = +m[2]; E.noun = m[1]; E.lines = [[{ v: E.c / D.g, a: true }, { v: `groups of ${D.g}` }]]; return E; };
+    const nb = x => String(x).replace(/\u00a0/g, ' '), M = r.make.map(x => nb(x.text)), S = r.see.map(x => nb(x.text)); r.make.forEach((x, i) => { const o = x.pic; x.pic = () => { const E = full(); return E ? dr(E, M, i, { make: true, see: true }) : o ? o() : ''; }; });
+    r.see.forEach((x, i) => { const o = x.pic; if (/^(?:Read |Circle [\d]+ and|Count the people)/.test(S[i])) return; x.pic = () => { const E = full(); return E ? dr(E, S, i, { see: true, last: i === S.length - 1, one: S.length === 1 }) : o ? o() : ''; }; });
+    const q = cuMark(r, (said, now, o) => { const E = full(); return E ? dr(Object.assign({ pre: true }, E), o.all.map(nb), o.k, { last: o.last }) : ''; }); r.make.forEach(x => { if (x.pic) x.always = 'all'; }); return q;
+  }
   T.push({ id: 'share-group-divide', match(t, ctx) {
     ctx = ctx || {};
     const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
@@ -23923,7 +23977,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (quick) w = w.replace(/^(Divide|Division|Sharing|Grouping)(?=\d|[A-Z])/, '');
     // claimed shapes the filters would drop (design check, 21 Dec): a list to circle from, "Circle grouping or sharing.", the
     // drawing card "1. Draw 12 counters in 2 equal groups. 2. Write how many in each."
-    let mc = false, gs = false, mm;
+    let mc = false, gs = false, mm; const mcT = (/a\) ?\d+ ?b\) ?\d+ ?c\) ?\d+$/.exec(w) || [''])[0], chipsOf = q => mc ? [...mcT.matchAll(/([a-c]\)) ?(\d+)/g)].map(x => ({ t: `${x[1]} ${x[2]}`, ok: +x[2] === q })) : gs ? [{ t: 'grouping' }, { t: 'sharing', ok: true }] : null;
     w = w.replace(/ Circle (?:it|1)\. a\) ?\d+ ?b\) ?\d+ ?c\) ?\d+$/, () => { mc = true; return ''; });
     if ((mm = /^Circle how many groups of (\d+) you can make from (\d+)\. a\) ?\d+ ?b\) ?\d+ ?c\) ?\d+$/.exec(w))) { mc = true; w = `How many groups of ${mm[1]} can you make from ${mm[2]}?`; }
     if ((mm = /^(\d+) counters\. (\d+) equal groups\. (How many in each group\?) Circle grouping or sharing\. (There are in each group\.) grouping sharing$/.exec(w))) { gs = true; w = `Share ${mm[1]} counters into ${mm[2]} equal groups. ${mm[3]} ${mm[4]}`; }
@@ -23931,8 +23985,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if ((mc || gs) && quick) return null;
     if (/\b(True|False|Explain|Which|Yes|No|Match|Choose|correct|wrong|right|ways?|Then|more|left|over|remainder|riyals?|QR|dh|dollars?|cents?|mL|L|kg|g|cm|m|half|quarter|third|fifth|sixth|tenth)\b|\bsays?\b|\b[a-d]\)|___|\/|×|\+|−/.test(w)) return null;
     if (/\bCircle\b(?! groups of \d)|\bRing\b|\bsharing\b|\bgrouping\b|\b1\. /i.test(w)) return null;
-    const ret = (kind, make, see) => { if (mc) see = see.slice(0, -1).concat([{ text: 'So find your answer in the list. Circle it.', pic: see[see.length - 1].pic }]);
-      return quick ? { type: 'share-group-divide', kind, make: [], see: [see[0]] } : { type: 'share-group-divide', kind, make, see }; };
+    const ret = (kind, make, see, D) => { if (mc) see = see.slice(0, -1).concat([{ text: 'So find your answer in the list. Circle it.', pic: see[see.length - 1].pic }]);
+      return sgvDraw(quick ? { type: 'share-group-divide', kind, make: [], see: [see[0]] } : { type: 'share-group-divide', kind, make, see }, D, ctx.el); };
     const nums = (w.match(/\d+/g) || []).map(Number);
     // the rest of the words after the share or group: only the asks below may be left (all taken away, nothing remains)
     const restOK = (r, ok) => { r = ' ' + r + ' '; let prev; do { prev = r; for (const x of ok) r = r.replace(x, ' '); } while (r !== prev); return !r.trim(); };
@@ -23986,14 +24040,16 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         : gs ? `So write the ${thing2} ${at} 1 ${nn}. Then circle sharing or grouping.`
         : hasDiv ? `So write the ${thing2} ${at} 1 ${nn}. Then write the division: ${divW}.`
         : `So write the ${thing2} ${at} 1 ${nn}.`;
+      const dl = { v: `${c} ÷ ${b} =` }, SV = { c, b, tens: S.tens, thing: th || 'counters', names: S.plus ? [S.name].concat(Array.from({ length: S.plus }, () => 'friend')) : null, whoT: S.plus ? `${S.plus} ${S.plus === 1 ? 'friend' : 'friends'}` : `${b} ${what}`, chips: chipsOf(q),
+        lines: S.tens ? [[{ v: q / 10, a: true }, { v: `tens ${at} each ${nn}` }], [dl, { v: q, a: true }]] : (all3 ? [[{ v: `${c} altogether, ${b} groups,` }, { v: q, a: true }, { v: 'in each group' }]] : [[{ v: q, a: true }, { v: `${at} each ${nn}` }]]).concat(hasDiv ? [[dl, { v: q, a: true }]] : []) };
       const r2 = Math.min(2 * b, (S.tens || c) - 1);   // round 2: 2 on each plate, still not finished
       const seeS = story.concat([{ text: S.tens ? `Draw ${S.tens} ten sticks. ${drawT}` : `${drawT} Draw ${c} dots to share.`, pic: pl(0) },
         { text: `Deal 1 ${S.tens ? 'stick' : 'dot'} ${prep} each ${nn}.`, pic: pl(b) },
         { text: `Keep going, 1 at a time, until all ${S.tens || c} ${thing2} are dealt.`, pic: pl(r2) },
         { text: `Count the ${thing2} ${at} 1 ${nn}.`, pic: pl(S.tens || c) },
         { text: so, pic: pl(S.tens || c) }]);
-      if (quick) return ret('share', make, [{ text: `Deal ${c} counters ${prep} ${b} ${noun}, 1 at a time. Count 1 ${nn}.`, pic: () => sgdPlates(c, b, b, { what: noun }) }]);
-      return ret(S.tens ? 'share-tens' : 'share', make, seeS);
+      if (quick) return ret('share', make, [{ text: `Deal ${c} counters ${prep} ${b} ${noun}, 1 at a time. Count 1 ${nn}.`, pic: () => sgdPlates(c, b, b, { what: noun }) }], SV);
+      return ret(S.tens ? 'share-tens' : 'share', make, seeS, SV);
     }
     // group: c things put into groups of g
     let Gp = null;
@@ -24013,16 +24069,17 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (/ There are ([a-z]+)\. /.test(' ' + Gp.rest + ' ') && !(Gp.box && new RegExp(`There are ${Gp.box.replace(/(es|s)$/, '')}e?s\\.`).test(Gp.rest)) && !/There are groups\./.test(Gp.rest)) return null;
     const all3 = /There are altogether/.test(Gp.rest), div = /÷/.test(Gp.rest), boxW = Gp.box ? Gp.box.replace(/(es|s)$/, '') : '';
     if (!c) return ret('group-picture', [{ text: 'Count the things in the picture. Take 1 counter for each one.' }, { text: `Put ${g} counters together in a ring. Keep going until all the counters are in rings.`, pic: () => sgdRing(g, g, { only: true }) }],
-      [{ text: `Circle ${g} things in the picture. Then circle ${g} more. Keep going until every one is in a ring.`, pic: () => sgdRing(g, g, { only: true, sketch: true }) }, { text: 'Count the rings.' }, { text: 'So write the number of groups.' }]);
+      [{ text: `Circle ${g} things in the picture. Then circle ${g} more. Keep going until every one is in a ring.`, pic: () => sgdRing(g, g, { only: true, sketch: true }) }, { text: 'Count the rings.' }, { text: 'So write the number of groups.' }], { g, lines: [[]] });
+    const GV = { c, g, chips: chipsOf(q), lines: (all3 ? [[{ v: `${c} altogether,` }, { v: q, a: true }, { v: `groups, ${g} in each group` }]] : [[{ v: q, a: true }, { v: boxW ? `${boxW}s with ${g}` : `groups of ${g}` }]]).concat(div ? [[{ v: `${c} ÷ ${g} =` }, { v: q, a: true }]] : []) };
     const make = [{ text: `Count out ${c} counters${Gp.thing && Gp.thing !== 'counters' ? ` for the ${Gp.thing}` : ''}.`, pic: () => sgdLoose(c) },
       { text: boxW ? `Put ${g} counters on a plate. That is 1 ${boxW}.` : `Take ${g} counters. Put a ring around them. That is 1 group.`, pic: () => sgdRing(c, g) },
       { text: boxW ? `Keep filling plates with ${g} until all ${c} counters are used.` : `Keep making groups of ${g} until all ${c} counters are in rings.` }];
     // See it (decided): groups of n = ring groups of n, in every grade (the cards say "in rings", "in groups")
-    if (quick) return ret('group', make, [{ text: early ? `Count out ${c} counters. Put a ring around each ${g}. Count the rings.` : `Draw ${c} dots. Ring each ${g}. Count the rings.`, pic: () => sgdRing(c, g, { sketch: !early }) }]);
+    if (quick) return ret('group', make, [{ text: early ? `Count out ${c} counters. Put a ring around each ${g}. Count the rings.` : `Draw ${c} dots. Ring each ${g}. Count the rings.`, pic: () => sgdRing(c, g, { sketch: !early }) }], GV);
     const so = all3 ? `So write the total, the number of groups and the number in each group. Then write the division: ${c} ÷ ${g}.`
       : `So write the number of ${boxW ? `${boxW}s` : 'groups'}${div ? `. Then write ${c} ÷ ${g}` : ''}.`;
     return ret('group', make, [{ text: `Draw ${c} dots. Circle ${g} dots.`, pic: () => sgdRing(c, g, { sketch: true }) },
-      { text: `Then circle ${g} more, until every dot is in a ring.` }, { text: 'Count the rings.' }, { text: so }]);
+      { text: `Then circle ${g} more, until every dot is in a ring.` }, { text: 'Count the rings.' }, { text: so }], GV);
   } });
 
   /* ---------------------------------------------------------------- equation-balance: missing numbers and equations (balance)
