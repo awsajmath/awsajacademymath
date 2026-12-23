@@ -579,7 +579,7 @@
   "keep": [{"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 2, 158, 36, 44], ["line", 90, 180, 290, 180, "b"]]}]
  },
  "exit-1": {
-  "goal": "We draw: line segment RS.",
+  "goal": "We decide: how to draw line segment RS.",
   "steps": [
    "Find the 2 endpoints: R and S.",
    "Put your ruler on R and S.",

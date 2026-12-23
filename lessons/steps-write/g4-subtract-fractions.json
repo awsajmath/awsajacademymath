@@ -460,7 +460,7 @@
   }
  },
  "exit-1": {
-  "goal": "We explain: why 3/5 − 1/10 is not 2/5.",
+  "goal": "We decide: why 3/5 − 1/10 is not 2/5.",
   "steps": [
    "Look at the denominators: 5 and 10. The parts are not the same size.",
    "Split each fifth into 2: 3/5 = 6/10.",

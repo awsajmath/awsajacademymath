@@ -572,7 +572,7 @@
   }
  },
  "exit-0": {
-  "goal": "We show: 4 pin lengths on the line plot.",
+  "goal": "We find: where each pin length goes on the line plot.",
   "steps": [
    "Read the table. There are 4 pin lengths.",
    "The first pin is 1/8 inch. Draw 1 X above 1/8.",
