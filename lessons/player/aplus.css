@@ -577,8 +577,27 @@ html.aplus .ap-rb .ap-ic{width:21px;height:21px}
 html.aplus .ap-rb.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
 html.aplus .ap-rb.open{border-color:var(--c-acc);box-shadow:0 0 0 2px var(--c-acc)}
 html.aplus .ap-rb .mini{position:absolute;right:3px;bottom:3px;width:10px;height:10px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--c-line)}
-html.aplus .ap-fly{position:fixed;left:54px;z-index:48;background:var(--c-panel);border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--c-line);padding:10px 12px;display:flex;flex-direction:column;gap:9px;width:max-content}
+html.aplus .ap-fly{position:fixed;left:90px;z-index:48;background:var(--c-panel);border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--c-line);padding:10px 12px;display:flex;flex-direction:column;gap:9px;width:max-content}
 html.aplus .ap-fly[hidden]{display:none}
+/* the options tab of the pen that is on: its color and an arrow, beside its button (aplus.js .ap-opt) */
+html.aplus .ap-opt{position:fixed;left:48px;z-index:47;width:36px;box-sizing:border-box;padding:0 5px 0 6px;display:flex;align-items:center;justify-content:space-between;border:2px solid var(--c-acc);border-left:0;border-radius:0 10px 10px 0;background:var(--c-panel);color:var(--c-ink);box-shadow:2px 2px 6px rgba(0,0,0,.18);cursor:pointer}
+html.aplus .ap-opt i{width:13px;height:13px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--c-line);flex:none}
+html.aplus .ap-opt svg{width:7px;height:13px;flex:none}
+html.aplus .ap-opt[aria-expanded=true] svg{transform:rotate(180deg)}
+html.aplus.ap-penR .ap-opt{left:auto;right:48px;flex-direction:row-reverse;border:2px solid var(--c-acc);border-right:0;border-radius:10px 0 0 10px;padding:0 6px 0 5px}
+html.aplus.ap-penR .ap-opt svg{transform:rotate(180deg)}
+html.aplus.ap-penR .ap-opt[aria-expanded=true] svg{transform:none}
+/* Arrange: the buttons can be dragged up and down */
+html.aplus #apPen.arr>[data-ri]{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:2px dashed currentColor;outline-offset:-4px}
+html.aplus #apPen.arr>[data-ri] *{pointer-events:none}
+html.aplus #apPen>[data-ri].drag{cursor:grabbing;z-index:2;background:#FFF3D1;color:#1b1b1b;outline:3px solid var(--c-acc);box-shadow:0 6px 16px rgba(0,0,0,.35)}
+html.aplus .ap-arr{position:fixed;left:56px;top:calc(var(--ap-hdr) + 12px);z-index:48;width:270px;box-sizing:border-box;padding:14px 16px;border-radius:16px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);box-shadow:var(--shadow)}
+html.aplus .ap-arr b{font-size:17px}
+html.aplus .ap-arr p{margin:6px 0 12px;font-size:14.5px;line-height:1.35;color:var(--c-mute)}
+html.aplus .ap-arr div{display:flex;gap:8px}
+html.aplus .ap-arr .ap-btn{flex:1;min-width:0;padding:0 8px;min-height:44px;font-size:14.5px;white-space:nowrap}
+html.aplus .ap-arr .ap-btn:disabled{opacity:.45}
+html.aplus.ap-penR .ap-arr{left:auto;right:56px}
 html.aplus .ap-fh{font-size:13px;font-weight:700;color:var(--c-mute)}
 html.aplus .ap-fsw{display:grid;grid-template-columns:repeat(4,40px);gap:8px}
 html.aplus .ap-fly .ap-sls{padding:0;gap:4px}
@@ -610,7 +629,7 @@ html.aplus #apPen .ap-rviews button:disabled{opacity:.4}
 /* Sides (Tim 11 Dec, option A): Settings > Screen > Sides puts the pen rail and the Guide each on the left or the right.
    aplus.js sets html.ap-penR (rail on the right) and html.ap-deckL (Guide on the left); the stage fits between them. */
 html.aplus.ap-penR #apPen.ap-rail{left:auto;right:0;border-right:0;border-left:1px solid var(--c-line)}
-html.aplus.ap-penR .ap-fly{left:auto;right:54px}
+html.aplus.ap-penR .ap-fly{left:auto;right:90px}
 html.aplus.ap-penR #apdeck{right:48px}
 html.aplus.ap-deckL #apdeck{right:auto;left:48px;border-left:0;border-right:1px solid var(--c-line)}
 html.aplus.ap-deckL.ap-penR #apdeck{left:0}
