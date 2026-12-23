@@ -16082,7 +16082,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (circ) see[see.length - 1] = { text: `So find ${un} in the list. Circle it.` };
     // the picture of every step
     if (!D) D = kind === 'line' ? maLineD(ownVals()) : kind === 'triangle' ? eqTri ? maTriEq() : maTri(know, name) : kind === 'quadrilateral' ? maQuad(know, name) : null;
-    const kv = iso ? iso.top === 'unknown' ? [iso.b, iso.b] : [iso.top] : know, run = D ? maqRun({ D, kind, know: kv, tot, nU: iso ? iso.top === 'unknown' ? 1 : 2 : nU, name, poly, rect, s0: s0Card, baseI, vals: isoV || ownVals() }) : null;
+    const kv = iso ? iso.top === 'unknown' ? [iso.b, iso.b] : [iso.top] : know, run = D ? maRun({ D, kind, know: kv, tot, nU: iso ? iso.top === 'unknown' ? 1 : 2 : nU, name, poly, rect, s0: s0Card, baseI, vals: isoV || ownVals() }) : null;
     return maDress(quick ? { type: 'missing-angles', kind, make: [], see: [see[0]] } : { type: 'missing-angles', kind, make, see }, run);
   } });
   // a triangle drawn from its angles (the words alone): 2 known angles at the bottom, the unknown at the top
