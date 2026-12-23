@@ -325,16 +325,17 @@
  "warm-2": {
   "goal": "We find: 68 rounded to the nearest 10.",
   "steps": [
-   "68 is between 60 and 70.",
-   "Mark halfway: 65.",
-   "68 is after halfway.",
-   "68 is nearer 70 than 60.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 tens and 1 more is how many? || 7 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 68 rounds to 70."
   ],
   "why": "68 is after halfway, 65, so it is nearer 70.",
   "say": [
-   "68 is between 60 and 70.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "68 rounds to 70."
   ],
   "answer": "68 rounds to 70."

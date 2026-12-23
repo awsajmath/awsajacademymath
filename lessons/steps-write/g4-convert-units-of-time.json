@@ -451,16 +451,17 @@
  "warm-1": {
   "goal": "We find: 647 rounded to the nearest ten.",
   "steps": [
-   "647 is between 640 and 650.",
-   "Mark halfway: 645.",
-   "647 is after halfway.",
-   "647 is nearer 650 than 640.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 647 rounds to 650."
   ],
   "why": "647 is after halfway, 645, so it is nearer 650.",
   "say": [
-   "647 is between 640 and 650.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "647 rounds to 650."
   ],
   "answer": "647 rounds to 650."

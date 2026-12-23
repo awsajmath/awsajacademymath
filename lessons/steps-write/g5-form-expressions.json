@@ -33,16 +33,17 @@
  "warm-1": {
   "goal": "We find: 4,678 rounded to the nearest 100.",
   "steps": [
-   "4,678 is between 4,600 and 4,700.",
-   "Mark halfway: 4,650.",
-   "4,678 is after halfway.",
-   "4,678 is nearer 4,700 than 4,600.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 4,678 rounds to 4,700."
   ],
   "why": "4,678 is after halfway, 4,650, so it is nearer 4,700.",
   "say": [
-   "4,678 is between 4,600 and 4,700.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "4,678 rounds to 4,700."
   ],
   "answer": "4,678 rounds to 4,700."

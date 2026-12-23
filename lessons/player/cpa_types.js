@@ -2470,6 +2470,19 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const h = 262, rows = [got[0] && got[1] ? [`Estimate: ${sh} = ${es || last ? fmt(E) : '?'}`, last] : [`Estimate: ${got[0] ? fmt(R[0]) : '?'} ${sg === '+' ? '+' : '−'} ${got[1] ? fmt(R[1]) : '?'} = ?`, false]].concat(hasX ? [[`Exact: ${xs} = ${ex || last ? fmt(X) : '?'}`, last]] : []);
       return svg(640, h + rows.length * 42 + 12, L.map((y, i) => rnShort(y, 66 + i * 132, got[i])).join('') + rows.map(([z, bl], i) => txt(320, h + 24 + i * 42, z, { size: 28, fill: bl ? BLUE : INK })).join('')); };
   }
+  /* Write it as the Rounding tool does it (Tim, 23 Dec): the place circled, its neighbor underlined, the rule and the mountain, the place
+     value chart, the zeros, last the check on the number line; several places are the table. tk/rounding.js has the words and
+     the pictures (AwsajRounding.written); a step's picture is the one with its words. back: the picture without the tool */
+  function rnTool(el, back) {
+    let W; const key = z => String(z).replace(/\|\|/g, ' ').replace(/[^\w.]+/g, '').toLowerCase();
+    // read now, before the Steps window opens: its own words would be read as part of the problem
+    const read = () => { const R = window.AwsajRounding; if (W !== undefined || !R) return; try { W = el ? R.written(R.read(el)) : null; } catch (e) { W = null; } if (W) W.steps.forEach(x => { x.k = key(x.text); }); };
+    read();
+    return (said, now, o) => { const R = window.AwsajRounding; read();
+      if (!W) return back(said, now, o); let V = null, any = false; o.all.forEach((z, i) => { const m = W.steps.find(x => x.k === key(z)); if (m) any = true; if (m && i <= o.k) V = m.V; });
+      const P = o.last ? W.end : V || W.start, ex = o.all.slice(0, o.k + 1).map(z => /^(?:Exact|Actual|Add): .*\d = [^=]*\d/.exec(z)).filter(Boolean).pop();   // the exact answer under the estimate
+      return any ? R.pic(ex && P.op ? Object.assign({}, P, { note: ex[0] }) : P) : back(said, now, o); };
+  }
   T.push({ id: 'rounding', match(t, ctx) {
     ctx = ctx || {};
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
@@ -2491,8 +2504,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         { text: `On a number line from ${b.loSW} to ${b.hiSW}, halfway is ${b.midSW}. ${q(b)}`, pic: () => rnLine(b, { mid: true, at: true }) },
         { text: chk ? `${op} the two rounded numbers. That is the estimate. Is your answer near it?` : `${op} the two rounded numbers. That is the estimate.`, pic: () => rnStack([a, b].map(y => rnLine(y, { mid: true, at: true }))),
         write: said => rnStack([a, b].map(y => rnLine(y, { mid: true, at: true, jump: new RegExp(`${esc0(y.shown)} is between[^]*rounds to`).test(said) }))) }];   // both lines; in Write it each number jumps to its rounded number on its own step
-      if (ctx.mode === 'quick') return cuMark({ type: 'rounding', make: [], see: see.slice(0, 1) }, rnEstW(a, b, em[OP] === '+' ? '+' : '-'));
-      return cuMark({ type: 'rounding', make, see }, rnEstW(a, b, em[OP] === '+' ? '+' : '-'));
+      if (ctx.mode === 'quick') return cuMark({ type: 'rounding', make: [], see: see.slice(0, 1) }, rnTool(ctx.el, rnEstW(a, b, em[OP] === '+' ? '+' : '-')));
+      return cuMark({ type: 'rounding', make, see }, rnTool(ctx.el, rnEstW(a, b, em[OP] === '+' ? '+' : '-')));
     }
     const its = tasks.map(q => rnItem(q.raw, q.e, q.unit)); if (!its.length || its.some(x => !x)) return null;
     const x = its[0];
@@ -2519,7 +2532,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         make.push({ text: tx, pic: more(true) }); see.push({ text: tx, pic: more(false) });
       }
     }
-    const rnW = its.length > 1 ? rnManyW(its) : x.pre === 'QR ' && !tasks[0].unit ? rnOneW(x) : null, rnD = r => rnW ? cuMark(r, rnW) : r;
+    const rnW = rnTool(ctx.el, its.length > 1 ? rnManyW(its) : rnOneW(x)), rnD = r => cuMark(r, rnW);
     if (ctx.mode === 'quick') return rnD({ type: 'rounding', make: [], see: [{ text: `On a number line from ${x.loSW} to ${x.hiSW}, halfway is ${x.midSW}. ${x.half ? `${x.shownW} is right on halfway. Which way does halfway go?` : `Is ${x.shownW} ${nr} ${x.loSW} or ${x.hiSW}?`}`, pic: () => rnLine(x, { mid: true, at: true }) }] });
     return rnD({ type: 'rounding', make, see });
   } });
@@ -35896,6 +35909,11 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
 
   /* gk: the K to Grade 3 picture blocks (gkPic above) in a spec: p: [["tf", 8, 5]], or a list of blocks one under the other */
   GH.gk = { keys: 'p', draw(o) { const q = gkPic(o.p, 1), b = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(q), k = Math.min(640 / b[1], 400 / b[2], 1.5), W = b[1] * k, H = b[2] * k; return [H, q.replace(/^<svg[^>]*>/, `<svg x="${(640 - W) / 2}" y="0" width="${W}" height="${H}" viewBox="0 0 ${b[1]} ${b[2]}">`)]; } };
+
+  /* rnd: a picture of the Rounding tool (tk/rounding.js), for a problem that rounds to answer something else (circle the numbers, true or
+     false, an estimate): rd: {kind: one | list | table | est, it: [[number, place]], target, op}, at: the step of AwsajRounding.written, "start" or "end"; note: a line under an estimate */
+  GH.rnd = { keys: 'rd at note', draw(o) { const R = window.AwsajRounding, W = R && R.written && R.written(R.make(o.rd)), V = W && (o.at === 'end' || o.at === 'start' ? W[o.at] : (W.steps[o.at] || {}).V); if (!V) ghErr('rnd: nothing to draw');
+    const q = R.pic(o.note ? Object.assign({}, V, { note: o.note }) : V), b = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(q), k = 640 / b[1]; return [b[2] * k, q.replace('<svg ', `<svg x="0" y="0" width="640" height="${(b[2] * k).toFixed(1)}" `)]; } };
 
   function ghPic(spec) {   // a spec (or a list, drawn one under the other) as one svg
     let y = 0, body = ''; [].concat(spec).forEach(o => { const K = GH[o.k]; if (!K) ghErr('no kind ' + o.k); const [h, s] = K.draw(o); if (!(h > 0) || /NaN|undefined|Infinity/.test(s)) ghErr(o.k + ' did not draw'); body += y ? `<g transform="translate(0 ${y})">${s}</g>` : s; y += h + 14; }); return svg(640, Math.ceil(y - 14), body); }

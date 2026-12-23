@@ -77,16 +77,17 @@
  "warm-3": {
   "goal": "We find: 2,748 rounded to the nearest 10.",
   "steps": [
-   "2,748 is between 2,740 and 2,750.",
-   "Mark halfway: 2,745.",
-   "2,748 is after halfway.",
-   "2,748 is nearer 2,750 than 2,740.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 2,748 rounds to 2,750."
   ],
   "why": "2,748 is after halfway, 2,745, so it is nearer 2,750.",
   "say": [
-   "2,748 is between 2,740 and 2,750.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "2,748 rounds to 2,750."
   ],
   "answer": "2,748 rounds to 2,750."

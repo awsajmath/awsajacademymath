@@ -347,16 +347,17 @@
  "warm-1": {
   "goal": "We find: 4,562,318 rounded to the nearest million.",
   "steps": [
-   "4,562,318 is between 4,000,000 and 5,000,000.",
-   "Mark halfway: 4,500,000.",
-   "4,562,318 is after halfway.",
-   "4,562,318 is nearer 5,000,000 than 4,000,000.",
+   "Circle the millions digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 millions and 1 more is how many? || 5 millions.",
+   "Every digit to the right of the millions becomes 0.",
    "So 4,562,318 rounds to 5,000,000."
   ],
   "why": "4,562,318 is after halfway, 4,500,000, so it is nearer 5,000,000.",
   "say": [
-   "4,562,318 is between 4,000,000 and 5,000,000.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "4,562,318 rounds to 5,000,000."
   ],
   "answer": "4,562,318 rounds to 5,000,000."

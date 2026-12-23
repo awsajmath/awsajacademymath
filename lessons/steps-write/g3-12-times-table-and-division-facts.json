@@ -51,15 +51,17 @@
  "warm-3": {
   "goal": "We find: 467 rounded to the nearest 10.",
   "steps": [
-   "467 is between 460 and 470.",
-   "Look at the ones digit: 7.",
-   "7 is 5 or more, so round up.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 tens and 1 more is how many? || 7 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 467 rounds to 470."
   ],
   "why": "467 is 3 away from 470 and 7 away from 460.",
   "say": [
-   "467 is between 460 and 470.",
-   "7 ones. Round up.",
+   "7 is 5 or more.",
+   "Up the score.",
    "467 rounds to 470."
   ],
   "answer": "467 rounds to 470."

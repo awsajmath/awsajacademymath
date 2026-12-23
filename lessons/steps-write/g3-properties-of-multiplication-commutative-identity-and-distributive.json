@@ -2,15 +2,17 @@
  "warm-0": {
   "goal": "We find: 74 rounded to the nearest 10.",
   "steps": [
-   "74 is between 70 and 80.",
-   "Look at the ones digit: 4.",
-   "4 is less than 5. Round down.",
+   "Circle the tens digit: 7.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 7.",
+   "The digit to the right of the tens becomes 0.",
    "So 74 to the nearest 10 is 70."
   ],
   "why": "74 is closer to 70 than to 80.",
   "say": [
-   "74 is between 70 and 80.",
-   "4 ones. Round down.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "74 rounds to 70."
   ],
   "answer": "74 to the nearest 10 is 70."

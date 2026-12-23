@@ -558,16 +558,17 @@
  "warm-1": {
   "goal": "We find: 638 rounded to the nearest 10.",
   "steps": [
-   "638 is between 630 and 640.",
-   "Mark halfway: 635.",
-   "638 is after halfway.",
-   "638 is nearer 640 than 630.",
+   "Circle the tens digit: 3.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "3 tens and 1 more is how many? || 4 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 638 rounds to 640."
   ],
   "why": "638 is after halfway, 635, so it is nearer 640.",
   "say": [
-   "638 is between 630 and 640.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "638 rounds to 640."
   ],
   "answer": "638 rounds to 640."

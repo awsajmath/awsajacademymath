@@ -2,16 +2,17 @@
  "pre-0": {
   "goal": "We find: 3,845 rounded to the nearest 1,000.",
   "steps": [
-   "3,845 is between 3,000 and 4,000.",
-   "Mark halfway: 3,500.",
-   "3,845 is after halfway.",
-   "3,845 is nearer 4,000 than 3,000.",
+   "Circle the thousands digit: 3.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "3 thousands and 1 more is how many? || 4 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 3,845 rounds to 4,000."
   ],
   "why": "3,845 is after halfway, 3,500, so it is nearer 4,000.",
   "say": [
-   "3,845 is between 3,000 and 4,000.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "3,845 rounds to 4,000."
   ],
   "answer": "3,845 rounds to 4,000."
@@ -19,16 +20,17 @@
  "pre-1": {
   "goal": "We find: 3,845 rounded to the nearest 100.",
   "steps": [
-   "3,845 is between 3,800 and 3,900.",
-   "Mark halfway: 3,850.",
-   "3,845 is before halfway.",
-   "3,845 is nearer 3,800 than 3,900.",
+   "Circle the hundreds digit: 8.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 8.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 3,845 rounds to 3,800."
   ],
   "why": "3,845 is before halfway, 3,850, so it is nearer 3,800.",
   "say": [
-   "3,845 is between 3,800 and 3,900.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "3,845 rounds to 3,800."
   ],
   "answer": "3,845 rounds to 3,800."
@@ -36,8 +38,11 @@
  "ido-0": {
   "goal": "We find: an estimate of 4,616 + 7,475.",
   "steps": [
-   "4,616 is between 4,000 and 5,000. It rounds to 5,000.",
-   "7,475 is between 7,000 and 8,000. It rounds to 7,000.",
+   "4,616: circle the thousands digit, 4. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. 4,616 rounds to 5,000.",
+   "7,475: circle the thousands digit, 7. Its neighbor is 4.",
+   "4 is 4 or less. Let it rest. 7,475 rounds to 7,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "5,000 + 7,000 = 12,000.",
    "So 4,616 + 7,475 is about 12,000."
   ],
@@ -115,8 +120,11 @@
  "wedo-0": {
   "goal": "We find: an estimate of 2,937 + 1,870.",
   "steps": [
-   "2,937 is between 2,000 and 3,000. It rounds to 3,000.",
-   "1,870 is between 1,000 and 2,000. It rounds to 2,000.",
+   "2,937: circle the thousands digit, 2. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 2,937 rounds to 3,000.",
+   "1,870: circle the thousands digit, 1. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 1,870 rounds to 2,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "3,000 + 2,000 = 5,000.",
    "Actual: 2,937 + 1,870 = 4,807.",
    "So the estimate is 5,000 and the actual answer is 4,807. They are close."
@@ -133,7 +141,11 @@
   "goal": "We decide: is Mo right that 31,207 + 6,529 = 96,497?",
   "steps": [
    "Round both to the nearest 1,000.",
-   "31,207 rounds to 31,000. 6,529 rounds to 7,000.",
+   "31,207: circle the thousands digit, 1. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 31,207 rounds to 31,000.",
+   "6,529: circle the thousands digit, 6. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 6,529 rounds to 7,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "31,000 + 7,000 = 38,000.",
    "Check the problem: 96,497 is far from 38,000.",
    "So the answer is about 38,000. Circle No: Mo is wrong."
@@ -146,29 +158,17 @@
    "Mo is wrong."
   ],
   "answer": "31,000 + 7,000 = 38,000. No, Mo's answer is wrong.",
-  "pic": {
-   "fp": "1gie8ds",
-   "make": [
-    ["Build 31,207 and 6,529 with counters. Put ones under ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 1, "H": 2, "O": 7}, {"Th": 6, "H": 5, "T": 2, "O": 9}]}],
-    ["Round to thousands. 2 hundreds: stay at 31 thousands. 5 hundreds: go up to 7 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 1}, {"Th": 7}]}],
-    ["Build Mo's answer, 96,497, in a new chart. Count the ten thousands. Is it near your estimate?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 9, "Th": 6, "H": 4, "T": 9, "O": 7}], "hl": ["TTh"]}]
-   ],
-   "see": [
-    ["Find 31,207 on a line. Which thousand is nearer? 31,000.", {"k": "line", "lo": 31000, "hi": 32000, "step": 100, "lab": "ends", "pts": [[31207, "31,207"]], "half": 31500}],
-    ["Find 6,529. 6,500 is halfway. 6,529 is past it. It rounds up to 7,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 6500, 7000], "pts": [[6529, "6,529"]]}],
-    ["Jump 31,000. Then jump 7,000 more. The estimate is here.", {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": [0, 100000], "jumps": [[0, 31000, "31,000"], [31000, 38000, ""]], "ask": [38000]}],
-    ["Mark Mo's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[96497, "Mo: 96,497"]]}],
-    ["So write the estimate. Circle Yes if Mo's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["31,000 + 7,000 = ?"]}, {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": [0, 100000], "pts": [[96497, "Mo"]], "ask": [38000]}]]
-   ]
-  },
-  "fill": ["38,000", "38,000"]
+  "pic": {"fp": "1gie8ds", "make": [["Build 31,207 and 6,529 with counters. Put ones under ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 1, "H": 2, "O": 7}, {"Th": 6, "H": 5, "T": 2, "O": 9}]}], ["Round to thousands. 2 hundreds: stay at 31 thousands. 5 hundreds: go up to 7 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 3, "Th": 1}, {"Th": 7}]}], ["Build Mo's answer, 96,497, in a new chart. Count the ten thousands. Is it near your estimate?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 9, "Th": 6, "H": 4, "T": 9, "O": 7}], "hl": ["TTh"]}]], "see": [["Find 31,207 on a line. Which thousand is nearer? 31,000.", {"k": "line", "lo": 31000, "hi": 32000, "step": 100, "lab": "ends", "pts": [[31207, "31,207"]], "half": 31500}], ["Find 6,529. 6,500 is halfway. 6,529 is past it. It rounds up to 7,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 6500, 7000], "pts": [[6529, "6,529"]]}], ["Jump 31,000. Then jump 7,000 more. The estimate is here.", {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": [0, 100000], "jumps": [[0, 31000, "31,000"], [31000, 38000, ""]], "ask": [38000]}], ["Mark Mo's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[96497, "Mo: 96,497"]]}], ["So write the estimate. Circle Yes if Mo's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["31,000 + 7,000 = ?"]}, {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": [0, 100000], "pts": [[96497, "Mo"]], "ask": [38000]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["31,207", 3], ["6,529", 3]], "op": "+"}, "at": "end"}]}
  },
  "wedo-2": {
   "goal": "We decide: is 2,000 a good estimate for 7,151 − 5,957?",
   "steps": [
-   "7,151 rounds to 7,000.",
-   "5,957 rounds to 6,000, not 5,000.",
-   "Take 6,000 away from 7,000. Compare with 2,000.",
+   "7,151: circle the thousands digit, 7. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 7,151 rounds to 7,000.",
+   "5,957: circle the thousands digit, 5. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 5,957 rounds to 6,000.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "7,000 − 6,000 = 1,000.",
    "So 7,000 − 6,000 = 1,000, not 2,000. Circle False."
   ],
   "why": "5,957 is nearer 6,000, so the estimate is 1,000. The actual answer is 1,194.",
@@ -178,23 +178,7 @@
    "It is False."
   ],
   "answer": "False. 7,000 − 6,000 = 1,000.",
-  "pic": {
-   "fp": "1gykije",
-   "make": [
-    ["Build 7,151. It has 1 hundred. 4 or less stays: 7 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 1, "T": 5, "O": 1}], "hl": ["H"]}],
-    ["Build 5,957. Count the hundreds: 9. 5 or more rounds up.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 9, "T": 5, "O": 7}], "hl": ["H"]}],
-    ["Put 1 more thousand. Take the small counters off. Now it is 6 thousands, not 5.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6}], "add": {"Th": 1}}],
-    ["Take 7 thousands. Move 6 away. Count what is left. Is it 2,000?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7}], "gone": {"Th": 6}}]
-   ],
-   "see": [
-    ["Find 7,151 on a line. It is nearer 7,000.", {"k": "line", "lo": 7000, "hi": 8000, "step": 100, "lab": "ends", "pts": [[7151, "7,151"]], "half": 7500}],
-    ["Find 5,957. Is it nearer 5,000 or 6,000?", {"k": "line", "lo": 5000, "hi": 6000, "step": 100, "lab": "ends", "pts": [[5957, "5,957"]], "half": 5500}],
-    ["5,957 is almost 6,000. Draw a bar of 7,000. Take 6,000 away.", {"k": "bar", "rows": [{"top": "7,000", "parts": [[6000, "6,000", "o", "x"], [1000, "?", "w"]]}]}],
-    ["The card takes 5,000 away. Compare the 2 parts that are left.", {"k": "bar", "rows": [{"lab": "rounded", "parts": [[6000, "6,000", "o", "x"], [1000, "?", "w"]]}, {"lab": "card", "parts": [[5000, "5,000", "o", "x"], [2000, "2,000", "w"]]}]}],
-    ["So finish the estimate. Then circle True or False.", [{"k": "eq", "rows": ["7,000 − 6,000 = ?"]}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  },
-  "fill": ["1,000"]
+  "pic": {"fp": "1gykije", "make": [["Build 7,151. It has 1 hundred. 4 or less stays: 7 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 1, "T": 5, "O": 1}], "hl": ["H"]}], ["Build 5,957. Count the hundreds: 9. 5 or more rounds up.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 9, "T": 5, "O": 7}], "hl": ["H"]}], ["Put 1 more thousand. Take the small counters off. Now it is 6 thousands, not 5.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6}], "add": {"Th": 1}}], ["Take 7 thousands. Move 6 away. Count what is left. Is it 2,000?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7}], "gone": {"Th": 6}}]], "see": [["Find 7,151 on a line. It is nearer 7,000.", {"k": "line", "lo": 7000, "hi": 8000, "step": 100, "lab": "ends", "pts": [[7151, "7,151"]], "half": 7500}], ["Find 5,957. Is it nearer 5,000 or 6,000?", {"k": "line", "lo": 5000, "hi": 6000, "step": 100, "lab": "ends", "pts": [[5957, "5,957"]], "half": 5500}], ["5,957 is almost 6,000. Draw a bar of 7,000. Take 6,000 away.", {"k": "bar", "rows": [{"top": "7,000", "parts": [[6000, "6,000", "o", "x"], [1000, "?", "w"]]}]}], ["The card takes 5,000 away. Compare the 2 parts that are left.", {"k": "bar", "rows": [{"lab": "rounded", "parts": [[6000, "6,000", "o", "x"], [1000, "?", "w"]]}, {"lab": "card", "parts": [[5000, "5,000", "o", "x"], [2000, "2,000", "w"]]}]}], ["So finish the estimate. Then circle True or False.", [{"k": "eq", "rows": ["7,000 − 6,000 = ?"]}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["7,151", 3], ["5,957", 3]], "op": "−"}, "at": "end"}]}
  },
  "wedo-3": {
   "goal": "We decide: which shop made the most money?",
@@ -235,8 +219,11 @@
  "youdo-0": {
   "goal": "We find: an estimate of 3,912 + 2,104.",
   "steps": [
-   "3,912 is between 3,000 and 4,000. It rounds to 4,000.",
-   "2,104 is between 2,000 and 3,000. It rounds to 2,000.",
+   "3,912: circle the thousands digit, 3. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 3,912 rounds to 4,000.",
+   "2,104: circle the thousands digit, 2. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 2,104 rounds to 2,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "4,000 + 2,000 = 6,000.",
    "So 3,912 + 2,104 is about 6,000."
   ],
@@ -251,8 +238,11 @@
  "youdo-3": {
   "goal": "We decide: is 4,821 + 3,109 about 8,000?",
   "steps": [
-   "4,821 rounds to 5,000.",
-   "3,109 rounds to 3,000.",
+   "4,821: circle the thousands digit, 4. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 4,821 rounds to 5,000.",
+   "3,109: circle the thousands digit, 3. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 3,109 rounds to 3,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "5,000 + 3,000 = 8,000.",
    "So circle True."
   ],
@@ -263,21 +253,7 @@
    "It is True."
   ],
   "answer": "True. 5,000 + 3,000 = 8,000.",
-  "pic": {
-   "fp": "1m2ra23",
-   "make": [
-    ["Build 4,821. Count the hundreds: 8. 5 or more rounds up.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 2, "O": 1}], "hl": ["H"]}],
-    ["Put 1 more thousand. Take the small counters off. Now it is 5 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}], "add": {"Th": 1}}],
-    ["Build 3,109. Count the hundreds: 1. It stays at 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1, "O": 9}], "hl": ["H"]}],
-    ["Put the 5 thousands and the 3 thousands together. Are there 8?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}, {"Th": 3}]}]
-   ],
-   "see": [
-    ["Find 4,821. It is past halfway. It rounds up to 5,000.", {"k": "line", "lo": 4000, "hi": 5000, "step": 100, "lab": "ends", "pts": [[4821, "4,821"]], "half": 4500}],
-    ["Find 3,109. It is before halfway. It rounds to 3,000.", {"k": "line", "lo": 3000, "hi": 4000, "step": 100, "lab": "ends", "pts": [[3109, "3,109"]], "half": 3500}],
-    ["Jump 5,000. Then jump 3,000 more. Where do you land?", {"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "jumps": [[0, 5000, "5,000"], [5000, 8000, "3,000"]], "ask": [8000]}],
-    ["So add 5,000 and 3,000. Circle True if the total is 8,000. Circle False if it is not.", [{"k": "eq", "rows": ["5,000 + 3,000 = ?"]}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  }
+  "pic": {"fp": "1m2ra23", "make": [["Build 4,821. Count the hundreds: 8. 5 or more rounds up.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 2, "O": 1}], "hl": ["H"]}], ["Put 1 more thousand. Take the small counters off. Now it is 5 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}], "add": {"Th": 1}}], ["Build 3,109. Count the hundreds: 1. It stays at 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 1, "O": 9}], "hl": ["H"]}], ["Put the 5 thousands and the 3 thousands together. Are there 8?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}, {"Th": 3}]}]], "see": [["Find 4,821. It is past halfway. It rounds up to 5,000.", {"k": "line", "lo": 4000, "hi": 5000, "step": 100, "lab": "ends", "pts": [[4821, "4,821"]], "half": 4500}], ["Find 3,109. It is before halfway. It rounds to 3,000.", {"k": "line", "lo": 3000, "hi": 4000, "step": 100, "lab": "ends", "pts": [[3109, "3,109"]], "half": 3500}], ["Jump 5,000. Then jump 3,000 more. Where do you land?", {"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "jumps": [[0, 5000, "5,000"], [5000, 8000, "3,000"]], "ask": [8000]}], ["So add 5,000 and 3,000. Circle True if the total is 8,000. Circle False if it is not.", [{"k": "eq", "rows": ["5,000 + 3,000 = ?"]}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["4,821", 3], ["3,109", 3]], "op": "+"}, "at": "end"}]}
  },
  "youdo-6": {
   "goal": "We decide: can all the children fit on the bus for sure?",
@@ -364,8 +340,11 @@
  "youdo-1": {
   "goal": "We find: an estimate of 8,207 − 2,950.",
   "steps": [
-   "8,207 is between 8,000 and 9,000. It rounds to 8,000.",
-   "2,950 is between 2,000 and 3,000. It rounds to 3,000.",
+   "8,207: circle the thousands digit, 8. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 8,207 rounds to 8,000.",
+   "2,950: circle the thousands digit, 2. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 2,950 rounds to 3,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "8,000 − 3,000 = 5,000.",
    "So 8,207 − 2,950 is about 5,000."
   ],
@@ -380,9 +359,12 @@
  "youdo-2": {
   "goal": "We find: the estimate for 6,489 + 3,320, to the nearest 1,000.",
   "steps": [
-   "6,489 rounds to 6,000.",
-   "3,320 rounds to 3,000.",
-   "Add the 2 rounded numbers.",
+   "6,489: circle the thousands digit, 6. Its neighbor is 4.",
+   "4 is 4 or less. Let it rest. 6,489 rounds to 6,000.",
+   "3,320: circle the thousands digit, 3. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. 3,320 rounds to 3,000.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "6,000 + 3,000 = 9,000.",
    "So 6,000 + 3,000 = 9,000. Circle b) 9,000."
   ],
   "why": "6,489 is before halfway 6,500, so it rounds to 6,000, and 6,000 + 3,000 = 9,000.",
@@ -392,26 +374,16 @@
    "Circle 9,000."
   ],
   "answer": "The estimate is b) 9,000.",
-  "pic": {
-   "fp": "17ht4zy",
-   "make": [
-    ["Build 6,489. Count the hundreds: 4. 4 or less stays: 6 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 4, "T": 8, "O": 9}], "hl": ["H"]}],
-    ["Build 3,320. Count the hundreds: 3. It stays at 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 3, "T": 2}], "hl": ["H"]}],
-    ["Keep only the thousands. Put them together. Count them.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6}, {"Th": 3}]}]
-   ],
-   "see": [
-    ["Find 6,489. 6,500 is halfway. 6,489 is just before it. It rounds to 6,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 6500, 7000], "pts": [[6489, "6,489"]]}],
-    ["Find 3,320. It is before halfway. It rounds to 3,000.", {"k": "line", "lo": 3000, "hi": 4000, "step": 100, "lab": "ends", "pts": [[3320, "3,320"]], "half": 3500}],
-    ["Jump 6,000. Then jump 3,000 more.", {"k": "line", "lo": 0, "hi": 11000, "step": 1000, "lab": [0, 6000, 11000], "jumps": [[0, 6000, "6,000"], [6000, 9000, "3,000"]], "ask": [9000]}],
-    ["So circle the number where the jumps land.", [{"k": "line", "lo": 0, "hi": 11000, "step": 1000, "lab": [0, 6000, 11000], "jumps": [[0, 6000, "6,000"], [6000, 9000, "3,000"]], "ask": [9000]}, {"k": "cards", "items": ["a) 8,000", "b) 9,000", "c) 10,000", "d) 11,000"]}]]
-   ]
-  },
-  "fill": ["9,000"]
+  "pic": {"fp": "17ht4zy", "make": [["Build 6,489. Count the hundreds: 4. 4 or less stays: 6 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 4, "T": 8, "O": 9}], "hl": ["H"]}], ["Build 3,320. Count the hundreds: 3. It stays at 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 3, "T": 2}], "hl": ["H"]}], ["Keep only the thousands. Put them together. Count them.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6}, {"Th": 3}]}]], "see": [["Find 6,489. 6,500 is halfway. 6,489 is just before it. It rounds to 6,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 6500, 7000], "pts": [[6489, "6,489"]]}], ["Find 3,320. It is before halfway. It rounds to 3,000.", {"k": "line", "lo": 3000, "hi": 4000, "step": 100, "lab": "ends", "pts": [[3320, "3,320"]], "half": 3500}], ["Jump 6,000. Then jump 3,000 more.", {"k": "line", "lo": 0, "hi": 11000, "step": 1000, "lab": [0, 6000, 11000], "jumps": [[0, 6000, "6,000"], [6000, 9000, "3,000"]], "ask": [9000]}], ["So circle the number where the jumps land.", [{"k": "line", "lo": 0, "hi": 11000, "step": 1000, "lab": [0, 6000, 11000], "jumps": [[0, 6000, "6,000"], [6000, 9000, "3,000"]], "ask": [9000]}, {"k": "cards", "items": ["a) 8,000", "b) 9,000", "c) 10,000", "d) 11,000"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,489", 3], ["3,320", 3]], "op": "+"}, "at": "end"}]}
  },
  "youdo-4": {
   "goal": "We decide: is Amna right that 6,821 + 1,245 = 18,066?",
   "steps": [
-   "6,821 rounds to 7,000. 1,245 rounds to 1,000.",
+   "6,821: circle the thousands digit, 6. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 6,821 rounds to 7,000.",
+   "1,245: circle the thousands digit, 1. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 1,245 rounds to 1,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "7,000 + 1,000 = 8,000.",
    "18,066 is much too big.",
    "So 7,000 + 1,000 = 8,000. Circle No: Amna's answer is wrong."
@@ -423,29 +395,17 @@
    "Amna is wrong."
   ],
   "answer": "7,000 + 1,000 = 8,000. No, Amna's answer is wrong.",
-  "pic": {
-   "fp": "61031a",
-   "make": [
-    ["Build 6,821 and 1,245 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 6, "H": 8, "T": 2, "O": 1}, {"Th": 1, "H": 2, "T": 4, "O": 5}], "hl": ["H"]}],
-    ["Round to thousands. 8 hundreds: go up to 7 thousands. 2 hundreds: stay at 1 thousand.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 7}, {"Th": 1}]}],
-    ["Build Amna's answer, 18,066, in a new chart. It has 1 ten thousand. Does your estimate have one?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 8, "T": 6, "O": 6}], "hl": ["TTh"]}]
-   ],
-   "see": [
-    ["Find 6,821. It is past halfway. It rounds up to 7,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": "ends", "pts": [[6821, "6,821"]], "half": 6500}],
-    ["Find 1,245. It is before halfway. It rounds to 1,000.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "pts": [[1245, "1,245"]], "half": 1500}],
-    ["Jump 7,000. Then jump 1,000 more. The estimate is here.", {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "jumps": [[0, 7000, "7,000"], [7000, 8000, ""]], "ask": [8000]}],
-    ["Mark Amna's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[18066, "Amna: 18,066"]]}],
-    ["So write the estimate. Circle Yes if Amna's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["7,000 + 1,000 = ?"]}, {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "pts": [[18066, "Amna"]], "ask": [8000]}]]
-   ]
-  },
-  "fill": ["8,000", "8,000"]
+  "pic": {"fp": "61031a", "make": [["Build 6,821 and 1,245 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 6, "H": 8, "T": 2, "O": 1}, {"Th": 1, "H": 2, "T": 4, "O": 5}], "hl": ["H"]}], ["Round to thousands. 8 hundreds: go up to 7 thousands. 2 hundreds: stay at 1 thousand.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 7}, {"Th": 1}]}], ["Build Amna's answer, 18,066, in a new chart. It has 1 ten thousand. Does your estimate have one?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 8, "T": 6, "O": 6}], "hl": ["TTh"]}]], "see": [["Find 6,821. It is past halfway. It rounds up to 7,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": "ends", "pts": [[6821, "6,821"]], "half": 6500}], ["Find 1,245. It is before halfway. It rounds to 1,000.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "pts": [[1245, "1,245"]], "half": 1500}], ["Jump 7,000. Then jump 1,000 more. The estimate is here.", {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "jumps": [[0, 7000, "7,000"], [7000, 8000, ""]], "ask": [8000]}], ["Mark Amna's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[18066, "Amna: 18,066"]]}], ["So write the estimate. Circle Yes if Amna's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["7,000 + 1,000 = ?"]}, {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "pts": [[18066, "Amna"]], "ask": [8000]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": "end"}]}
  },
  "youdo-5": {
   "goal": "We find: 2,348 + 3,519, then an estimate to check it.",
   "steps": [
    "Add: 2,348 + 3,519 = 5,867.",
-   "2,348 is between 2,000 and 3,000. It rounds to 2,000.",
-   "3,519 is between 3,000 and 4,000. It rounds to 4,000.",
+   "2,348: circle the thousands digit, 2. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. 2,348 rounds to 2,000.",
+   "3,519: circle the thousands digit, 3. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 3,519 rounds to 4,000.",
+   "Check on the number line. Each number goes to its nearer end.",
    "2,000 + 4,000 = 6,000.",
    "So 2,348 + 3,519 = 5,867, and the estimate is 6,000. They are close."
   ],

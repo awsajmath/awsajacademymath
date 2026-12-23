@@ -477,7 +477,7 @@
   }
   /* ---------------------------------------------------------------- rounding (M14; Tim, 8 Dec: mockup D, locked in;
      handoff/mockups/rounding/D3.png, D4.png). On every rounding problem: the number written large, the digit in the place
-     we round to circled, the digit next to it (the decider) underlined; the rule card ("5 or more: Up. 4 or less: Rest."; the rhyme
+     we round to circled, the digit next to it (the neighbor) underlined; the rule card ("5 or more, up the score. 4 or less, let it rest."; the rhyme
      went, Tim 18 Dec: no rhymes), the Rounding mountain (0 to 4 rest, 5 to 9 roll over), the student decides Rest or Up before anything
      moves; then the digit rolls up (or rests) in a place value chart and every digit after it turns to 0; the number line is
      the second way to check. Five steps a number; a problem with several numbers ("Round each number ...") gives the first
@@ -490,7 +490,7 @@
   const RP_NUM = '(QR\\s*\\d+\\s+and\\s+\\d+\\s*dh|QR\\s*\\d+(?:\\.\\d+)?|\\$\\s?\\d[\\d,]*(?:\\.\\d+)?|\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)';
   const rpPlace = s => { s = String(s).toLowerCase().replace(/,/g, ''); if (/^\d+$/.test(s)) { const e = Math.log10(+s); return Number.isInteger(e) && e >= 1 ? e : null; } return RP_WORD[s] != null ? RP_WORD[s] : null; };
   const rpWord = (e, d) => (RP_NAME[e] || ['', ''])[d === 1 ? 0 : 1];
-  // one number to round: its digits by place (exponent), the decider, Rest or Up, the answer
+  // one number to round: its digits by place (exponent), the neighbor, Rest or Up, the answer
   function rpItem(raw, e) {
     raw = String(raw).trim();
     let pre = '', post = '', s = raw;
@@ -612,34 +612,34 @@
     its.forEach((x, j) => {
       const pw = rpWord(x.e, 2), D = x.dd, R = x.r, up = x.up, first = j === 0, fill = its.length > 1 ? { fill: [j] } : {};
       const newR = up ? R + 1 : R, rowTo = up ? (newR === 10 ? `${R} ${rpWord(x.e, R)} rolls up to 10 ${rpWord(x.e, 10)}: exchange 10 ${rpWord(x.e, 10)} for 1 ${rpWord(x.e + 1, 1)}.` : `${R} ${rpWord(x.e, R)} rolls up to ${newR} ${rpWord(x.e, newR)}.`) : `${R} ${rpWord(x.e, R)} rests: it stays ${R} ${rpWord(x.e, R)}.`;
-      const decided = up ? `${D} is 5 or more: Up!` : `${D} is 4 or less: Rest.`;
+      const decided = up ? `${D} is 5 or more. Up the score!` : `${D} is 4 or less. Let it rest.`;
       const zeros = x.e > 0 ? 'Every digit after it turns to 0.' : x.e === 0 && x.bot < 0 ? 'Every digit after it turns to 0, so we drop them.' : 'Every digit after it turns to 0, so we drop them.';
       const nearer = x.half ? `${x.shown} is halfway, and halfway goes up to ${x.ansS}.` : `${x.shown} is nearer ${x.ansS} than ${up ? x.loS : x.hiS}.`;
       const lit = [x.n];
       const V = (k, o) => Object.assign({ item: j, k, first }, o);
       if (first) {
         step({ text: `Circle the ${pw} digit: ${R}.`, say: `We round to the nearest ${rpLabel(x)}, so we circle the ${pw} digit: ${R}.`, ask: `Which digit is in the ${pw} place?`, look: { right: `${R} circled`, mistake: 'Circling the first digit instead of the digit in the place we round to.' }, lit }, V(0));
-        step({ text: `Underline the decider next to it: ${D}.`, say: `The digit next to it decides. We underline ${D}.`, ask: 'Which digit decides?', look: { right: `${D} underlined`, mistake: 'Looking at the wrong digit.' }, lit }, V(1));
-        step({ text: `You decide: is ${D} Rest or Up?`, say: `Compare ${D} with 5. 5 or more: Up. 4 or less: Rest. Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up' : 'Rest', mistake: up ? 'Rest: the decider was not compared with 5.' : 'Up: the decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
+        step({ text: `Underline its neighbor: ${D}.`, say: `The digit next to it decides. We underline ${D}.`, ask: 'Which digit decides?', look: { right: `${D} underlined`, mistake: 'Looking at the wrong digit.' }, lit }, V(1));
+        step({ text: `You decide: look at ${D}. Let it rest, or up the score?`, say: `Compare ${D} with 5. 5 or more, up the score. 4 or less, let it rest. Look at ${D}. Let it rest, or up the score?`, ask: `Look at ${D}. Let it rest, or up the score? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up the score' : 'Let it rest', mistake: up ? 'Let it rest: the neighbor was not compared with 5.' : 'Up the score: the neighbor was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
         step({ text: `${decided} ${rowTo}`, say: `${decided} ${rowTo}`, lit: [] }, V(3));
         step(Object.assign({ text: `${zeros} So ${x.shown} rounds to ${x.ansS}.`, say: `${zeros} ${x.shown} rounds to ${x.ansS}. Check on the number line: ${nearer}`, lit: [] }, fill), V(4, { final: true }));
       } else if (its[j - 1].raw === x.raw) {
-        step({ text: `Now to the nearest ${rpLabel(x)}: circle the ${pw} digit ${R}, underline the decider ${D}.`, say: `Now we round ${x.shown} to the nearest ${rpLabel(x)}. Circle the ${pw} digit, ${R}. Underline the decider, ${D}.`, lit }, V(1));
+        step({ text: `Now to the nearest ${rpLabel(x)}: circle the ${pw} digit ${R}, underline its neighbor ${D}.`, say: `Now we round ${x.shown} to the nearest ${rpLabel(x)}. Circle the ${pw} digit, ${R}. Underline its neighbor, ${D}.`, lit }, V(1));
       } else {
-        step({ text: `Next: ${x.shown}${its[j - 1].e !== x.e ? ` to the nearest ${rpLabel(x)}` : ''}. Circle the ${pw} digit ${R}, underline the decider ${D}.`, say: `Next number: ${x.shown}. Circle the ${pw} digit, ${R}. Underline the decider, ${D}.`, lit }, V(1));
+        step({ text: `Next: ${x.shown}${its[j - 1].e !== x.e ? ` to the nearest ${rpLabel(x)}` : ''}. Circle the ${pw} digit ${R}, underline its neighbor ${D}.`, say: `Next number: ${x.shown}. Circle the ${pw} digit, ${R}. Underline its neighbor, ${D}.`, lit }, V(1));
       }
       if (!first) {
-        step({ text: `You decide: is ${D} Rest or Up?`, say: `Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up?`, look: { right: up ? 'Up' : 'Rest', mistake: 'The decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
+        step({ text: `You decide: look at ${D}. Let it rest, or up the score?`, say: `Look at ${D}. Let it rest, or up the score?`, ask: `Look at ${D}. Let it rest, or up the score?`, look: { right: up ? 'Up the score' : 'Let it rest', mistake: 'The neighbor was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
         step(Object.assign({ text: `${decided} ${rowTo.replace(/\.$/, ',')} and every digit after it turns to 0: ${x.ansS}. Check: ${nearer}`, say: `${decided} ${x.shown} rounds to ${x.ansS}. ${nearer}`, lit: [] }, fill), V(4, { final: true, merged: true }));
       }
     });
-    const x0 = its[0], why = its.length > 1 ? 'Why? Point to each decider: 5 or more goes up, 4 or less rests.'
+    const x0 = its[0], why = its.length > 1 ? 'Why? Point to each neighbor: 5 or more goes up, 4 or less rests.'
       : `Why? Check on the number line: ${x0.half ? `${x0.shown} is halfway, and halfway goes up` : `${x0.shown} is nearer ${x0.ansS} than ${x0.up ? x0.loS : x0.hiS}`}.`;
     const same = its.every(x => x.raw === x0.raw);
     const goal = its.length === 1 ? `We find: ${x0.shown} to the nearest ${rpLabel(x0)}` : same ? `We find: ${x0.shown} to the nearest ${its.slice(0, -1).map(rpLabel).join(', ')} and ${rpLabel(its[its.length - 1])}` : `We find: each number to the nearest ${rpLabel(x0)}`;
     return { kind: 'round', vis: 'round', items: its, views, script, ans: its.map(x => x.ansS).join(' · '), why, goal };
   }
-  // the picture (viewBox 1000 wide): the number big (circled place, underlined decider), the rhyme card, the Rounding
+  // the picture (viewBox 1000 wide): the number big (circled place, underlined neighbor), the rule card, the Rounding
   // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
   const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
   // the Write it number line (L5 rounding): the number, the two multiples, halfway, the green jump to the nearer one
@@ -664,8 +664,8 @@
     if (p.line) return drawRoundLine(p, st);
     const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item], k = v.k;
     const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
-    let s = svgOpen(690, 'ps-round', 'rounding: the number, the rhyme, the Rounding mountain, the number line');
-    /* the number, big: one slot per character, the place circled, the decider underlined */
+    let s = svgOpen(690, 'ps-round', 'rounding: the number, the rule, the Rounding mountain, the number line');
+    /* the number, big: one slot per character, the place circled, the neighbor underlined */
     const ds = []; const nTop = Math.max(x.e, ...Object.keys(x.dig).map(Number));
     for (let e = nTop; e >= Math.min(...Object.keys(x.dig).map(Number), x.e - 1); e--) { ds.push({ e, d: x.dig[e] != null ? x.dig[e] : 0, ghost: x.dig[e] == null });
       if (e > 0 && e % 3 === 0) ds.push({ sep: ',' }); if (e === 0 && Object.keys(x.dig).some(z => +z < 0)) ds.push({ sep: '.' }); }
@@ -682,18 +682,18 @@
     const cR = ds.find(c => c.e === x.e), cD = ds.find(c => c.e === x.e - 1), lab = Math.max(22, Math.min(30, fs * 0.22));
     s += `<circle cx="${cR.x.toFixed(1)}" cy="${(y0 - fs * 0.36).toFixed(1)}" r="${(fs * 0.52).toFixed(1)}" fill="none" stroke="${RD.blue}" stroke-width="${Math.max(5, fs * 0.05).toFixed(1)}" class="rd-circle"/>`;
     // the two labels under their digits, pushed apart when they would touch
-    const lw = t => t.length * lab * 0.52, need = (lw('round this') + lw('decider')) / 2 + 12, gap = cD.x - cR.x;
+    const lw = t => t.length * lab * 0.52, need = (lw('round this') + lw('neighbor')) / 2 + 12, gap = cD.x - cR.x;
     let rX = cR.x, dX0 = cD.x; if (gap < need) { rX -= (need - gap) / 2; dX0 += (need - gap) / 2; if (rX - lw('round this') / 2 < 2) { rX = lw('round this') / 2 + 2; dX0 = rX + need; } }
     const ly = y0 + fs * 0.14 + lab + 6;
     s += tx(rX, ly, 'round this', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.blue}"`);
     if (k >= 1) { s += `<line x1="${(cD.x - fs * 0.34).toFixed(1)}" y1="${(y0 + fs * 0.13).toFixed(1)}" x2="${(cD.x + fs * 0.34).toFixed(1)}" y2="${(y0 + fs * 0.13).toFixed(1)}" stroke="${RD.orange}" stroke-width="${Math.max(6, fs * 0.07).toFixed(1)}" class="rd-under"/>`;
-      s += tx(dX0, ly, 'decider', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.orange}"`); }
+      s += tx(dX0, ly, 'neighbor', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.orange}"`); }
     /* the rule card (no rhyme) */
     s += `<rect x="480" y="18" width="516" height="150" rx="18" fill="#1F2937"/>`;
-    s += tx(500, 80, '5 or more: Up.', ` font-size="32" font-weight="800" fill="#FDBA4D" style="stroke:none"`);
+    s += tx(500, 80, '5 or more, up the score', ` font-size="32" font-weight="800" fill="#FDBA4D" style="stroke:none"`);
     s += `<path d="M962,52 l20,22 h-12 v18 h-16 v-18 h-12 z" fill="#FDBA4D"/>`;
-    s += tx(500, 138, '4 or less: Rest.', ` font-size="32" font-weight="800" fill="#9CC3FF" style="stroke:none"`);
-    /* the Rounding mountain: 0 to 9 over the top, the decider's ball on its number from the decide step */
+    s += tx(500, 138, '4 or less, let it rest', ` font-size="32" font-weight="800" fill="#9CC3FF" style="stroke:none"`);
+    /* the Rounding mountain: 0 to 9 over the top, the neighbor's ball on its number from the decide step */
     const MX0 = 40, MX1 = 560, MY = 458, PK = 300, ay = X => MY - (PK > 0 ? (MY - PK) * (1 - Math.pow((X - (MX0 + MX1) / 2) / ((MX1 - MX0) / 2), 2)) : 0);
     s += tx((MX0 + MX1) / 2, 240, 'Rounding mountain', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.olive}"`);
     let hp = `M${MX0},${MY}`; for (let X = MX0; X <= MX1; X += 10) hp += ` L${X},${ay(X).toFixed(1)}`;
@@ -701,8 +701,8 @@
     s += `<line x1="${(MX0 + MX1) / 2}" y1="${PK - 10}" x2="${(MX0 + MX1) / 2}" y2="${MY}" stroke="#9AA3AE" stroke-width="3" stroke-dasharray="8 7"/>`;
     const dX = i => MX0 + 22 + (MX1 - MX0 - 44) * (i + 0.5) / 10;
     for (let i = 0; i < 10; i++) { const X = dX(i), Y = ay(X); if (k >= 2 && i === x.dd) continue; s += tx(X - (i < 5 ? 14 : -14), Y - 16, i, ` text-anchor="middle" font-size="34" font-weight="800" fill="${i < 5 ? RD.blue : RD.orange}"`); }
-    s += tx(MX0 + (MX1 - MX0) * 0.25, MY + 36, '0 to 4: rest', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.blue}"`);
-    s += tx(MX0 + (MX1 - MX0) * 0.75, MY + 36, '5 to 9: roll over (up)', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.orange}"`);
+    s += tx(MX0 + (MX1 - MX0) * 0.25, MY + 36, '0 to 4: let it rest', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.blue}"`);
+    s += tx(MX0 + (MX1 - MX0) * 0.75, MY + 36, '5 to 9: up the score', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.orange}"`);
     if (k >= 2) { const X = dX(x.dd), Y = ay(X);
       if (k >= 3) { const dir = x.up ? 1 : -1, X2 = x.up ? MX1 - 6 : MX0 + 6;
         s += `<path d="M${(X + dir * 30).toFixed(1)},${(Y + 4).toFixed(1)} Q${((X + X2) / 2 + dir * 10).toFixed(1)},${(Y - 30).toFixed(1)} ${X2},${MY - 22}" fill="none" stroke="${x.up ? RD.ball : RD.blue}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>`; }
@@ -849,7 +849,9 @@
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
     }
     // the problem's own choices (no picture of its own): cross out, then circle
-    if (!src.pic && !src.example) { const chm = choiceModel(src, P, A); if (chm) return chm; }
+    // (not when every written step names its own picture: those pictures show, step by step)
+    const kept = src.write && Array.isArray(src.write.keep) && src.write.keep.length === src.steps.length;
+    if (!src.pic && !src.example && !kept) { const chm = choiceModel(src, P, A); if (chm) return chm; }
     // counting objects
     const last = src.steps.length ? nums(src.steps[src.steps.length - 1].text + ' ' + src.steps[src.steps.length - 1].change) : [];
     const cnt = an[0] != null ? an[0] : last[last.length - 1];
@@ -4009,6 +4011,24 @@
   }
   // a problem's own choices at the end of its line ("5 + 5 + 5 = □ 10 15 555", "Yes No"; round 6): the line without them,
   // the choices, and which one is the answer
+  // the choices that get the ring on the last step: every one the step names ("So circle 4,500, 4,950 and 5,050.", "Circle b) and d)."), as places in ch
+  function ringsOf(ch, last, answer, right) {
+    const one = right >= 0 ? [right] : [], norm = t => String(t).toLowerCase().replace(/\u00a0/g, ' ').replace(/(\d)[/⁄](?=\d)/g, '$1').replace(/^[a-f][).]\s+/, '').replace(/[.“”"'‘’]+(?=\s|$)|^[“"'‘]/g, '').trim(), C = ch.map(norm);
+    if (new Set(C).size < C.length) return [];   // True or False once for each line: no one ring says which
+    const letter = z => { const m = /^([a-f])(?:[).,:]|\s*\(|$)/i.exec(z.trim()); return m ? ch.findIndex(t => new RegExp('^' + m[1] + '(?:[).:]|\\s*\\(|$)', 'i').test(t)) : -1; };
+    const list = z => { const L = z.split(/,?\s+and\s+|,\s+|;\s+|\s*·\s*/).map(x => x.replace(/^\s*circle\s+/i, '').trim()).map(x => { const k = letter(x); return k >= 0 ? k : C.indexOf(norm(x.replace(/^the\s+/i, ''))); }); return L.every(k => k >= 0) ? [...new Set(L)] : null; };
+    // the choices whose words stand in the sentence, the longest first ("3 right, 3 up and 3 up, 3 right")
+    const inside = z => { let t = ' ' + norm(z) + ' '; const L = []; C.map((c, k) => [c, k]).filter(x => x[0]).sort((a, b) => b[0].length - a[0].length).forEach(([c, k]) => { const m = new RegExp('(?<![\\w.,/⁄−])' + c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w/⁄]|[.,]\\d)').exec(t); if (m) { L.push(k); t = t.slice(0, m.index) + ' | ' + t.slice(m.index + c.length); } }); return L.length ? L.sort((a, b) => a - b) : null; };
+    const told = [...last.matchAll(/(?<!\b(?:an?|the|this|each|one|\d+) )\bcircle:?\s+(?!is |has |stands |= )(.+?)\.?(?=\s*$|\.\s)/gi)].map(m => m[1]).pop();
+    const A = list(String(answer || '').replace(/^.*:\s*/, '').replace(/\.\s*$/, '')), many = A && A.length > 1 && A.length < ch.length ? A : null;
+    if (!told) return /\border is\b/i.test(last) ? [] : many || one;
+    const main = told.split(/,\s+(?:not|but|because|and write)\b|:\s|\s+because\b/)[0], k = letter(main);
+    if (/^all but\b/i.test(main)) { const X = inside(main); return X ? C.map((_, i) => i).filter(i => !X.includes(i)) : []; }
+    if (/^(?:them|these)\b/i.test(main)) return inside(last.replace(/\bcircle (?:them|these)\b.*$/i, '')) || one;
+    if (/^the first \d+\b/i.test(main)) return C.map((_, i) => i).slice(0, +/\d+/.exec(main)[0]);
+    const G = list(told) || list(main) || (k >= 0 ? [k] : inside(main)); if (!G) return many || (/^(?:the \d|sets?\b|all\b)/i.test(main) ? inside(told) || [] : one);
+    return /\d[/⁄]\d/.test(main) && G.length < main.split(/,\s+|\s+and\s+/).length ? [] : G;   // one it names is not found: no half a set of rings
+  }
   function chSplit(src) {
     let ch = (src.choices || []).map(t => String(t).replace(/\s+/g, ' ').trim()).filter(Boolean); if (src.chFrac) return null;
     const p = String(src.prompt || '').replace(/\s+/g, ' ').trim();
@@ -4019,7 +4039,8 @@
     if (ch.length < 2 || ch.length > 6 || i < 0) return null;
     const a = String(ansCore(src.answer || '') || (src.keys || [])[0] || '').toLowerCase().replace(/[.“”"']/g, '').trim(), norm = t => t.toLowerCase().replace(/^[a-f]\)\s*/, '').replace(/[.“”"']/g, '').trim();
     let right = ch.findIndex(t => norm(t) === a); if (right < 0) { const h = ch.map((t, j) => [j, norm(t)]).filter(([, t]) => t && new RegExp('(^|\\s)' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[\\s.,])').test(a)); if (h.length === 1) right = h[0][0]; }
-    return { stem: p.slice(0, i).trim(), after: p.slice(i + tail.length).trim(), ch, right };
+    const steps = src.steps || [], rights = ringsOf(ch, String((steps[steps.length - 1] || {}).text || ''), src.answer, right);
+    return { stem: p.slice(0, i).trim(), after: p.slice(i + tail.length).trim(), ch, right, rights };
   }
   const noChoices = (src, cs) => Object.assign({}, src, { prompt: (cs.stem + ' ' + cs.after).trim() });
   function goalOf(src) { const g = goalOf1(src); if (g !== 'We find the answer.') return g;
@@ -4660,7 +4681,7 @@
       } else if (!want && has) { b.el.innerHTML = b.empty; b.el.classList.remove('ps-filled'); }
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
-    if (st.cs && st.cs.right >= 0) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', +c.dataset.i === st.cs.right && k >= M - 1)); }
+    if (st.cs && st.cs.rights.length) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', st.cs.rights.includes(+c.dataset.i) && k >= M - 1)); }
     st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => c.classList.toggle('ps-ch-on', k >= M - 1));
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
@@ -4992,7 +5013,7 @@
   function decideHTML(st, k, dc) {
     const ch = (st.choice || {})[k], right = dc.up ? 'up' : 'rest';
     const fb = !ch ? '' : ch === right ? `<span class="ps-dfb ps-dok" role="status">Yes! ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}.</span>` : `<span class="ps-dfb ps-dno" role="status">Look again: ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}. Compare it with 5.</span>`;
-    return `<span class="ps-decide" role="group" aria-label="Rest or Up"><button type="button" class="ps-dec ps-rest${ch === 'rest' ? ' ps-on' : ''}" data-v="rest" aria-pressed="${ch === 'rest'}">Rest</button><button type="button" class="ps-dec ps-up${ch === 'up' ? ' ps-on' : ''}" data-v="up" aria-pressed="${ch === 'up'}">Up</button></span>${fb}`;
+    return `<span class="ps-decide" role="group" aria-label="Let it rest or up the score"><button type="button" class="ps-dec ps-rest${ch === 'rest' ? ' ps-on' : ''}" data-v="rest" aria-pressed="${ch === 'rest'}">Let it rest</button><button type="button" class="ps-dec ps-up${ch === 'up' ? ' ps-on' : ''}" data-v="up" aria-pressed="${ch === 'up'}">Up the score</button></span>${fb}`;
   }
   // a wide steps view (Tim, 5 Dec, night: pictures fill the Steps area): the picture left, as big as the room, the notes in
   // a column on the right (they scroll there); a short or narrow view keeps one column that scrolls

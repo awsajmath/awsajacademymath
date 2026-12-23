@@ -2,16 +2,17 @@
  "warm-3": {
   "goal": "We find: 7,481 rounded to the nearest 100.",
   "steps": [
-   "7,481 is between 7,400 and 7,500.",
-   "Mark halfway: 7,450.",
-   "7,481 is after halfway.",
-   "7,481 is nearer 7,500 than 7,400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 7,481 rounds to 7,500."
   ],
   "why": "7,481 is after halfway, 7,450, so it is nearer 7,500.",
   "say": [
-   "7,481 is between 7,400 and 7,500.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "7,481 rounds to 7,500."
   ],
   "answer": "7,481 rounds to 7,500."

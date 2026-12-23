@@ -177,24 +177,44 @@
     // the numbers and what they round to are one size; the answer column takes what it needs
     const aw = Math.max(...its.map(it => tw(it.ansS, 1))), fs = Math.min(rh * 0.62, 72, (W - 14 - ox - chW - (nar ? 88 : 108) - 28) / (wmax + aw)), as = fs, colR = clamp(aw * as + 28, nar ? 120 : 170, 330); let g = '', y = 6;
     its.forEach((it, i) => {
-      const cy = y + rh / 2, by = cy + fs * 0.33, on = i < V.on, cur = i === V.on - 1 && !V.end && !V.ask, id = 'n' + i;
+      const cy = y + rh / 2, by = cy + fs * 0.33, on = i < V.on, half = V.half && i === V.on - 1, cur = i === V.on - 1 && !V.end && !V.ask, id = 'n' + i;
       if (cur) g += R(4, y + 2, W - 8, rh - 4, { f: '#FFF9E6', r: 14, id: 'row' });
       if (V.op && i) g += T(28, cy + 17, V.op, { s: 50, w: 800 });
       const x0 = 14 + ox;
       if (it.same) g += T(x0, by, it.raw, { a: 'start', s: fs, w: 800, id: id + '-k' }); else g += number(it, x0, by, fs, { circle: on, under: on, id, tap: V.tap && i === V.tapRow ? true : false }).g;
       const cx = W - colR - 40 - chW - 8, chH = Math.min(60, rh - 10), ty = cy - chH / 2;
-      if (on) { g += `<g data-id="${id}-chip">${arrow(cx - 40, cy)}${chip(cx, ty, chW, chH, it, nar ? 26 : 25, nar)}</g><g data-id="${id}-arr">${arrow(cx + chW + 6, cy)}</g>`;
+      if (on && !half) { g += `<g data-id="${id}-chip">${arrow(cx - 40, cy)}${chip(cx, ty, chW, chH, it, nar ? 26 : 25, nar)}</g><g data-id="${id}-arr">${arrow(cx + chW + 6, cy)}</g>`;
         const hit = V.end && V.target != null && it.ansS === V.target; if (hit) g += R(W - colR + 2, y + 6, colR - 8, rh - 12, { c: BL, sw: 5, r: 14, id: 'hit' + i });
-        g += T(W - colR / 2, cy + as * 0.36, it.ansS, { s: as, w: 800, c: V.op || (V.target != null && !hit) ? GR : BL, id: id + '-a' }); }
+        g += T(W - colR / 2, cy + as * 0.36, it.ansS, { s: as, w: 800, c: V.op || (V.target != null && !hit) || (V.steps && !V.end) ? GR : BL, id: id + '-a' }); }
       y += rh; if (!V.op && i < n - 1) g += `<path d="M14,${f1(y)}H${W - 14}" stroke="#E5DED1" stroke-width="2.5"/>`;
     });
     if (V.op) {
       g += `<path d="M20,${y + 4}H${W - 20}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`; y += 12;
       const ex = its.map(it => it.ansS).join(` ${V.op} `), done = V.on > n, s = Math.min(66, (W - 40) / tw(`${ex} = ${V.ansS}`, 1.03));
-      if (done) { const sp = 0.3 * s, parts = []; its.forEach((it, i) => { if (i) parts.push([V.op, INK]); parts.push([it.ansS, GR]); }); parts.push(['=', INK]); const tot = parts.reduce((a, p) => a + tw(p[0], s) + sp, 0), aw2 = tw(V.ansS, s) + 28; let x = (W - tot - aw2) / 2; parts.forEach((p, i) => { const w = tw(p[0], s); g += T(x + w / 2, y + 66, p[0], { s, w: 800, c: p[1], id: 's' + i }); x += w + sp; }); g += R(x, y + 66 - s * 0.95, aw2, s * 1.24, { c: BL, sw: 5, r: 14, id: 'a-box' }) + T(x + aw2 / 2, y + 66, V.ansS, { s, w: 800, c: BL, id: 'a' }); y += 96; }
-      else if (!V.tap) { g += rule(12, y + 6, W - 24, V.on && !its[V.on - 1].same ? (its[V.on - 1].up ? 'up' : 'rest') : null, nar ? { h: 50, s: 30 } : { side: true, h: 56 }); y += nar ? 126 : 74; }
+      if (done) { const sp = 0.3 * s, parts = []; its.forEach((it, i) => { if (i) parts.push([V.op, INK]); parts.push([it.ansS, GR]); }); parts.push(['=', INK]); const tot = parts.reduce((a, p) => a + tw(p[0], s) + sp, 0), aw2 = tw(V.ansS, s) + 28; let x = (W - tot - aw2) / 2; parts.forEach((p, i) => { const w = tw(p[0], s); g += T(x + w / 2, y + 66, p[0], { s, w: 800, c: p[1], id: 's' + i }); x += w + sp; }); const ac = V.steps && !V.end ? GR : BL; g += R(x, y + 66 - s * 0.95, aw2, s * 1.24, { c: ac, sw: 5, r: 14, id: 'a-box' }) + T(x + aw2 / 2, y + 66, V.ansS, { s, w: 800, c: ac, id: 'a' }); y += 96;
+        if (V.note) { g += T(W / 2, y + 30, V.note, { s: Math.min(36, (W - 40) / tw(V.note, 1)), w: 700, id: 'note' }); y += 46; } }
+      else if (!V.tap) { g += rule(12, y + 6, W - 24, V.on && !V.half && !its[V.on - 1].same ? (its[V.on - 1].up ? 'up' : 'rest') : null, nar ? { h: 50, s: 30 } : { side: true, h: 56 }); y += nar ? 126 : 74; if (V.note) { g += T(W / 2, y + 30, V.note, { s: Math.min(36, (W - 40) / tw(V.note, 1)), w: 700, id: 'note' }); y += 46; } }
       else { if (V.ask) { g += T(W / 2, y + 62, `${ex} = ?`, { s, w: 800 }); y += 88; } else y += 8; }
-    }
+    } else if (V.rule) { const c = its[V.on - 1]; g += rule(12, y + 12, W - 24, c && !V.half && !V.end ? (c.up ? 'up' : 'rest') : null, nar ? { h: 50, s: 30 } : { side: true, h: 56 }); y += nar ? 130 : 78; }
+    return { g, W, h: y + 4 };
+  }
+  // the check of several numbers: a number line each, the place below at the left end, the place above at the right end, the
+  // number on it and the hop to its nearer end (green box); a table names the place of each line
+  function picLines(V) {
+    const W = DW, its = V.items.filter(it => !it.same), n = its.length, tab = V.of === 'table', rh = clamp(430 / n, 62, 128), lab = its.map(it => RR.placeLabel(it.e, it.pre)), need = (tab ? Math.max(...lab.map(t => tw(t, 1))) : 0) + 2 * Math.max(...its.map(it => Math.max(tw(it.lo, 1), tw(it.hi, 1)))), s = Math.min(clamp(rh * 0.36, 24, 34), (W * 0.62 - 130) / need), half = it => it.pre && /\.\d$/.test(it.mid) ? it.mid + '0' : it.mid, lw = tab ? Math.max(...lab.map(t => tw(t, s))) + 22 : 0;
+    const ew = Math.max(...its.map(it => Math.max(tw(it.lo, s), tw(it.hi, s)))) + 24, x0 = 10 + lw + ew + 20, x1 = W - 10 - ew - 20; let g = '', y = 6;
+    its.forEach((it, i) => {
+      const cy = y + rh * 0.6, nx = x0 + (x1 - x0) * it.f, ax = it.up ? x1 : x0, tk = clamp(rh * 0.12, 8, 14), id = 'v' + i, bh = s * 1.45;
+      if (tab) g += T(10, cy + s * 0.36, lab[i], { a: 'start', s, w: 800, c: BL });
+      g += `<path d="M${f1(x0)},${f1(cy)}H${f1(x1)}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`;
+      for (let k = 0; k <= 10; k++) { const x = x0 + (x1 - x0) * k / 10, b = k % 5 === 0; g += `<path d="M${f1(x)},${f1(cy - (b ? tk : tk * 0.55))}v${f1(b ? tk * 2 : tk * 1.1)}" stroke="${INK}" stroke-width="${b ? 4 : 2.5}"/>`; }
+      [[it.lo, x0 - 20 - ew / 2, !it.up], [it.hi, x1 + 20 + ew / 2, it.up]].forEach(([t, x, on]) => { g += (on ? R(x - ew / 2 + 2, cy - bh / 2, ew - 4, bh, { f: GRF, c: GR, sw: 4, r: 10, id: id + '-box' }) : '') + T(x, cy + s * 0.36, t, { s, w: 800, c: on ? GR : INK, id: on ? id + '-a' : '' }); });
+      g += T((x0 + x1) / 2, cy + tk + s * 0.72, n > 4 ? half(it) : `halfway ${half(it)}`, { s: s * 0.76, c: SOFT });
+      if (!it.exact) { const far = Math.abs(ax - nx), h = clamp(far * 0.3, 10, rh * 0.2), e = ax + (it.up ? -5 : 5), d = it.up ? 1 : -1; g += `<path data-id="${id}-hop" d="M${f1(nx)},${f1(cy - 10)} Q${f1((nx + ax) / 2)},${f1(cy - 12 - h * 1.6)} ${f1(e)},${f1(cy - 9)}" fill="none" stroke="${GR}" stroke-width="5" stroke-linecap="round"/><path data-id="${id}-tip" d="M${f1(e + d * 4)},${f1(cy - 2)} l${-d * 15},${-4} l${d * 9},${-12}z" fill="${GR}"/>`; }
+      const w = tw(it.raw, s), up = it.up ? -1 : 1, lx = clamp(nx + (it.exact ? 0 : up * w * 0.5), x0 + w / 2 - 14, x1 - w / 2 + 14);
+      g += `<circle data-id="${id}-dot" cx="${f1(nx)}" cy="${f1(cy)}" r="${f1(clamp(rh * 0.11, 8, 12))}" fill="${OR}" stroke="#fff" stroke-width="2.5"/>` + T(lx, cy - 14 - clamp(Math.abs(ax - nx) * 0.3, 10, rh * 0.2) * 0.35, it.raw, { s, w: 800, c: OR, id: id + '-n' });
+      y += rh; if (i < n - 1) g += `<path d="M14,${f1(y)}H${W - 14}" stroke="#E5DED1" stroke-width="2.5"/>`;
+    });
     return { g, W, h: y + 4 };
   }
   // several estimates: a, b, c, d: one sum a row
@@ -212,14 +232,16 @@
     const W = DW - 12, x0 = 6, its = V.items, dec = its[0].bot < 0, nar = N(), top = Math.max(...its.map(i => i.top), ...its.map(i => Math.max(...Object.keys(i.rd).map(Number)))), es = []; for (let e = top; e >= its[0].bot; e--) es.push(e);
     const lab = its.map(i => RR.placeLabel(i.e, i.pre)), ls = dec ? (nar ? 19 : 22) : 27, lw = Math.max(nar ? 112 : 130, ...lab.map(t => tw(t, ls) + 22)), pt = dec ? 14 : 0, wl = Math.max(...its.map(i => tw(i.ansS, 1)), tw(its[0].raw, 0.85)), ww = clamp(wl * 32 + 22, nar ? 120 : 140, W * 0.27), cw = Math.min(112, (W - lw - ww - pt) / es.length), rh = S() ? clamp(250 / (its.length + 1), 42, 60) : clamp((nar ? 470 : 340) / (its.length + 1), 46, 82), fs = Math.min(40, rh * 0.68, cw * 0.86), hh = 38, tot = lw + ww + pt + cw * es.length, X = x0 + (W - tot) / 2;
     const full = es.every(e => tw(RR.name(e, 2), 19) < cw - 6), px = []; let x = X + lw; es.forEach(e => { if (e === -1) { px['.'] = x + pt / 2; x += pt; } px[e] = x + cw / 2; x += cw; }); const xe = x, rid = V.on, ws = Math.min(32, (ww - 18) / wl);
-    let y = 6, g = R(X, y, tot, hh, { f: HD, r: 0 }) + T(X + 10, y + 27, 'Round to', { s: 20, a: 'start' }) + T(xe + ww / 2, y + 27, 'We write', { s: 20 }); es.forEach(e => { g += T(px[e], y + 27, full ? RR.name(e, 2).replace(/^./, c => c.toUpperCase()) : SHORT[e], { s: full ? 19 : Math.min(22, cw / 2.05) }); }); y += hh;
+    let y = 6, g = R(X, y, tot, hh, { f: HD, r: 0 }) + T(X + 10, y + 27, 'Round to', { s: 20, a: 'start' }) + T(xe + ww / 2, y + 27, 'We write', { s: 20 }); es.forEach(e => { g += T(px[e], y + 27, full ? RR.name(e, 2).replace(/^./, c => c.toUpperCase()) : SHORT[e], { s: full ? 19 : Math.min(22, cw / 2.4) }); }); y += hh;
     const base = y, mid = () => y + rh / 2;
     g += R(X, y, tot, rh, { r: 0 }) + T(X + 10, mid() + 7, lw < 146 ? 'number' : 'the number', { s: 20, a: 'start', c: SOFT }) + T(xe + ww / 2, mid() + ws * 0.32, its[0].raw, { s: ws * 0.85 }); es.forEach(e => { if (its[0].dig[e] != null && !(its[0].pad && e === its[0].e)) g += T(px[e], mid() + fs * 0.36, its[0].dig[e], { s: fs, w: 800 }); }); if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800 }); y += rh;
     its.forEach((it, i) => { const on = i < V.on, cur = i === rid - 1; g += R(X, y, tot, rh, { f: cur ? '#FFF9E6' : '#fff', r: 0 }) + T(X + 10, mid() + ls * 0.36, lab[i], { s: ls, a: 'start', w: 800, c: on ? BL : OFF });
-      if (on) { es.forEach(e => { const z = e < it.e, d = it.rd[e]; if (d == null) return; if (z) g += R(px[e] - cw / 2 + 4, y + 5, cw - 8, rh - 10, { f: GRF, r: 7, id: `t${i}-z${e}` });
+      if (on && cur && V.half) { es.forEach(e => { const d = it.dig[e]; if (d == null) return; if (e === it.e) { const r = Math.min(rh * 0.44, cw * 0.48); g += `<path data-id="t${i}-c" d="M${f1(px[e])},${f1(mid() - r)} A${f1(r)},${f1(r)} 0 1 0 ${f1(px[e] + 0.1)},${f1(mid() - r)}" fill="#fff" stroke="${BL}" stroke-width="4"/>`; }
+        if (e === it.e - 1) g += `<path data-id="t${i}-u" d="M${f1(px[e] - fs * 0.36)},${f1(mid() + fs * 0.48)}h${f1(fs * 0.72)}" stroke="${OR}" stroke-width="5" stroke-linecap="round"/>`; g += T(px[e], mid() + fs * 0.36, d, { s: fs, w: 800, c: e === it.e ? BL : e === it.e - 1 ? OR : INK, id: `t${i}-d${e}` }); }); if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800 }); }
+      else if (on) { es.forEach(e => { const z = e < it.e, d = it.rd[e]; if (d == null) return; if (z) g += R(px[e] - cw / 2 + 4, y + 5, cw - 8, rh - 10, { f: GRF, r: 7, id: `t${i}-z${e}` });
         if (e === it.e) { const r = Math.min(rh * 0.44, cw * 0.48); g += `<path data-id="t${i}-c" d="M${f1(px[e])},${f1(mid() - r)} A${f1(r)},${f1(r)} 0 1 0 ${f1(px[e] + 0.1)},${f1(mid() - r)}" fill="#fff" stroke="${BL}" stroke-width="4"/>`; }
         g += T(px[e], mid() + fs * 0.36, d, { s: fs, w: 800, c: z ? GR : e === it.e ? BL : INK, id: `t${i}-d${e}` }); });
-      if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800, c: it.e >= 0 ? OFF : INK }); g += T(xe + ww / 2, mid() + ws * 0.36, it.ansS, { s: ws, w: 800, c: BL, id: `t${i}-a` }); }
+      if (dec) g += T(px['.'], mid() + fs * 0.36, '.', { s: fs, w: 800, c: it.e >= 0 ? OFF : INK }); g += T(xe + ww / 2, mid() + ws * 0.36, it.ansS, { s: ws, w: 800, c: V.steps && !V.end ? GR : BL, id: `t${i}-a` }); }
       if (V.tap && !on) g += `<rect data-hit="row" data-i="${i}" x="${f1(X)}" y="${f1(y)}" width="${f1(tot)}" height="${f1(rh)}" fill="transparent" aria-label="Round to ${lab[i]}"/>` + (i === V.on ? T(X + lw + (xe - X - lw) / 2, mid() + 9, 'Tap to round', { s: 25, c: OR }) : '');
       y += rh; });
     for (let k = 0; k <= its.length; k++) g += `<path d="M${f1(X)},${f1(base + k * rh)}H${f1(xe + ww)}" stroke="#c9c0b2" stroke-width="2"/>`;
@@ -236,12 +258,12 @@
     return { g, W, h: yb + 128 };
   }
   function draw1(V) {
-    return V.kind === 'one' ? picOne(V.it, V.st) : V.kind === 'table' ? picTable(V) : V.kind === 'ests' ? picEsts(V) : V.kind === 'try' ? picTry(V.it, V.st, V) : picRows(V);
+    return V.kind === 'one' ? picOne(V.it, V.st) : V.kind === 'table' ? picTable(V) : V.kind === 'ests' ? picEsts(V) : V.kind === 'lines' ? picLines(V) : V.kind === 'try' ? picTry(V.it, V.st, V) : picRows(V);
   }
-  const ariaOf = V => V.kind === 'one' || V.kind === 'try' ? `${V.it.raw}, rounding to the nearest ${RR.placeLabel(V.it.e, V.it.pre)}` : V.kind === 'table' ? `${V.items[0].raw} rounded to each place` : 'Rounding, one number at a time';
+  const ariaOf = V => V.kind === 'one' || V.kind === 'try' ? `${V.it.raw}, rounding to the nearest ${RR.placeLabel(V.it.e, V.it.pre)}` : V.kind === 'table' ? `${V.items[0].raw} rounded to each place` : V.kind === 'lines' ? 'Each number on a number line, going to its nearer end' : 'Rounding, one number at a time';
   // the shape that shows biggest, drawn in the middle of its room
   function render(V, rm) {
-    const room = rm.w > 40 && rm.h > 40, lays = room ? ['w', 'n', 's'] : ['w']; let p = null, best = -1;
+    const room = rm.w > 40 && rm.h > 40, lays = room && V.kind !== 'lines' ? ['w', 'n', 's'] : ['w']; let p = null, best = -1;
     // one number: steps 1 to 5 keep one shape (judged on the tallest of them), so nothing jumps between the steps
     const judge = V.kind === 'one' && V.st < 6 ? [2, 3, 5].map(st => Object.assign({}, V, { st })) : [V], pick = l => { LAY = l; DW = l === 'n' ? 520 : 772; };
     let at = 'w'; if (room) lays.forEach(l => { pick(l); const z = Math.min(...judge.map(v => { const q = draw1(v); return Math.min(rm.w / q.W, rm.h / (q.h + 8)); })) * (l === 's' ? 0.96 : 1); if (z > best + 0.005) { best = z; at = l; } });
@@ -307,6 +329,40 @@
       l.say = (rd.target != null ? `${say1(last)}. ${A(andList(hit))} ${hit.length > 1 ? 'round' : 'rounds'} to ${esc(rd.target)}.` : l.say) + TK.EQ.end('The neighbor on the right decides, every time.', '<b>5</b> or more, up. <b>4</b> or less, rest.'); }
     return out;
   }
+  /* ---------------- the Steps' Write it (Tim, 23 Dec: "for the rounding I also want it to use the rounding tool"): the same
+     pictures and rule, one move a step, the question before its answer. steps(rd) -> [{ text, V }]; " || " = the pause between
+     the question and the answer. cpa_types.js draws the V whose text is the step's; steps-write holds these words */
+  function written(rd) {
+    if (!rd) return null; const nm = (e, n) => RR.name(e, n || 2), out = [], check = t => { const w = rd.items.filter(x => !x.same); if (w.length) add(`Check on the number line. ${t}${w.some(x => x.half) ? ' Halfway goes up.' : ''}`, { kind: 'lines', of: rd.kind, items: rd.items }); }, add = (text, V) => out.push({ text, V }), val = it => `${it.up ? 'Up the score' : 'Let it rest'}`;
+    const look = it => `${it.nb} is ${it.up ? '5 or more' : '4 or less'}. ${val(it)}`;
+    if (rd.kind === 'one') {
+      const it = rd.items[0], V = st => ({ kind: 'one', it, st }), zs = Object.keys(it.rd).filter(e => +e < it.e).length, d = it.digit, drop = it.bot < 0 && it.full !== it.ansS;
+      add(it.pad ? `There are no ${nm(it.e)}. Write 0 there and circle it.` : `Circle the ${nm(it.e)} digit: ${d}.`, V(1));
+      add(`Underline its neighbor: ${it.nb}. The neighbor decides.`, V(2));
+      add(`Look at ${it.nb}. Is it 4 or less, or 5 or more? || ${look(it)}.`, V(3));
+      add(!it.up ? `The ${nm(it.e)} digit stays the same: ${d}.` : it.carry ? `9 ${nm(it.e)} and 1 more is how many? || 10 ${nm(it.e)}. That is 1 ${nm(it.e + 1, 1)}.` : `${d} ${nm(it.e, d)} and 1 more is how many? || ${d + 1} ${nm(it.e, d + 1)}.`, V(4));
+      add(`${zs > 1 ? 'Every digit' : 'The digit'} to the right of the ${nm(it.e)} becomes 0${!drop ? '.' : it.e > 0 ? '. We leave off the zeros after the decimal point.' : zs > 1 ? '. We leave them off.' : ', so we leave it off.'}`, V(5));
+      return { steps: out, start: V(0), end: V(6) };
+    }
+    if (rd.kind === 'table') { const n = rd.items.length, V = (on, half) => ({ kind: 'table', items: rd.items, on, half, steps: true });
+      rd.items.forEach((it, i) => { add(it.pad ? `Nearest ${RR.placeLabel(it.e, it.pre)}: there are no ${nm(it.e)}, so circle 0. Its neighbor is ${it.nb}.` : `Nearest ${RR.placeLabel(it.e, it.pre)}: circle the ${nm(it.e)} digit, ${it.digit}. Its neighbor is ${it.nb}.`, V(i + 1, true));
+        add(`${look(it)}. The ${Object.keys(it.rd).filter(e => +e < it.e).length > 1 ? 'digits to the right become' : 'digit to the right becomes'} 0: ${it.ansS}.`, V(i + 1)); });
+      check(`${rd.items[0].raw} goes to the nearer end each time.`);
+      return { steps: out, start: V(0), end: Object.assign(V(n), { end: true }) }; }
+    if (rd.kind === 'ests') return null;
+    const n = rd.items.length, V = (on, half) => ({ kind: rd.kind, items: rd.items, op: rd.op, ansS: rd.ansS, target: rd.target, on, half, rule: !rd.op, steps: true });
+    if (rd.target != null) { rd.items.forEach((it, i) => add(`${it.raw}: look at the digit next to the ${nm(it.e)}. Up the score, or let it rest? || ${look(it)}: ${it.ansS}.`, V(i + 1))); check('Each number goes to its nearer end.'); return { steps: out, start: V(0), end: Object.assign(V(n), { end: true }) }; }
+    rd.items.forEach((it, i) => { if (it.same) { add(`${it.raw} is easy to use. Keep it.`, V(i + 1)); return; }
+      add(it.pad ? `${it.raw}: there are no ${nm(it.e)}, so circle 0. Its neighbor is ${it.nb}.` : `${it.raw}: circle the ${nm(it.e)} digit, ${it.digit}. Its neighbor is ${it.nb}.`, V(i + 1, true)); add(`${look(it)}. ${it.raw} rounds to ${it.ansS}.`, V(i + 1)); });
+    check(rd.items.filter(x => !x.same).length > 1 ? 'Each number goes to its nearer end.' : 'The number goes to its nearer end.');
+    if (rd.op) add(`${rd.items.map(x => x.ansS).join(` ${rd.op} `)} = ${rd.ansS}.`, V(n + 1));
+    return { steps: out, start: V(0), end: Object.assign(V(rd.op ? n + 1 : n), { end: true }) };
+  }
+  // a picture of the Steps: the shape that suits the room, the kit's font with it (no tool panel around it)
+  // a reading written out by hand (steps-write "rnd" pictures): { kind, it: [[number, place]], target, op }
+  function make(r) { const it = r.it.map(([n, e]) => e == null ? RR.keep(n) : RR.item(n, e)); if (it.some(x => !x)) return null;
+    if (r.kind !== 'est') return { kind: r.kind, items: it, target: r.target }; return { kind: 'est', op: r.op, items: it, ansS: it[0].pre + RR.show(RR.calc(r.op, it.map(x => x.val))) }; }
+  const stepsPic = (V, rm) => render(V, rm || { w: 760, h: 440 }).svg.replace('<svg ', '<svg font-family="Lexend, Andika, sans-serif" ');
   const askOf = rd => { const it = rd.items && rd.items[0]; if (rd.kind === 'one') return `Round ${it.raw} to the nearest ${RR.placeLabel(it.e, it.pre)}`; if (rd.kind === 'table') return `Round ${it.raw} to each place`; if (rd.kind === 'ests') return 'Estimate each one';
     return rd.target != null ? `Which round to ${rd.target}?` : rd.items.every(x => x.e === it.e) ? `Round each to the nearest ${RR.placeLabel(it.e, it.pre)}` : 'Round each number'; };
 
@@ -473,4 +529,5 @@
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     rounding: ['⛰️ Rounding', c => TK.open('rounding', c)],
   });
+  window.AwsajRounding = Object.assign(window.AwsajRounding || {}, { read: el => readEl(el), make, written, pic: stepsPic });
 })();

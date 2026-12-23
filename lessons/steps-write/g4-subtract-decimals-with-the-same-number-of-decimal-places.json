@@ -63,16 +63,17 @@
  "warm-2": {
   "goal": "We find: 3.47 rounded to the nearest whole number.",
   "steps": [
-   "3.47 is between 3 and 4.",
-   "Mark halfway: 3.5.",
-   "3.47 is before halfway.",
-   "3.47 is nearer 3 than 4.",
+   "Circle the ones digit: 3.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The ones digit stays the same: 3.",
+   "Every digit to the right of the ones becomes 0. We leave them off.",
    "So 3.47 rounds to 3."
   ],
   "why": "3.47 is before halfway, 3.5, so it is nearer 3.",
   "say": [
-   "3.47 is between 3 and 4.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "3.47 rounds to 3."
   ],
   "answer": "3.47 rounds to 3."

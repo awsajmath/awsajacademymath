@@ -282,16 +282,17 @@
  "warm-2": {
   "goal": "We find: 3,748,215 rounded to the nearest million.",
   "steps": [
-   "3,748,215 is between 3,000,000 and 4,000,000.",
-   "Mark halfway: 3,500,000.",
-   "3,748,215 is after halfway.",
-   "3,748,215 is nearer 4,000,000 than 3,000,000.",
+   "Circle the millions digit: 3.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "3 millions and 1 more is how many? || 4 millions.",
+   "Every digit to the right of the millions becomes 0.",
    "So 3,748,215 rounds to 4,000,000."
   ],
   "why": "3,748,215 is after halfway, 3,500,000, so it is nearer 4,000,000.",
   "say": [
-   "3,748,215 is between 3,000,000 and 4,000,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "3,748,215 rounds to 4,000,000."
   ],
   "answer": "3,748,215 rounds to 4,000,000."
