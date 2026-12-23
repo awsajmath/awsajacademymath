@@ -288,7 +288,7 @@
   "pic": {
    "fp": "15nt2jj",
    "see": [
-    ["Look at the shape. Trace round it.", {"k": "own"}],
+    ["Look at the shape. Trace around it.", {"k": "own"}],
     ["Count the straight sides.", {"k": "own", "marks": [["line", 18, 18, 118, 18, "r"], ["line", 118, 18, 118, 68, "r"], ["line", 118, 68, 18, 68, "r"], ["line", 18, 68, 18, 18, "r"], ["t", 68, 43, "? sides", "b", 18]]}],
     ["There are 4 straight sides: 2 long and 2 short.", {"k": "own", "marks": [["line", 18, 18, 118, 18, "r"], ["line", 118, 18, 118, 68, "r"], ["line", 118, 68, 18, 68, "r"], ["line", 18, 68, 18, 18, "r"], ["t", 68, 43, "4 sides", "r", 18]]}],
     ["Now look at a circle. Does it have straight sides?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["sh", "circle", {"z": 120}]]}]],

@@ -156,7 +156,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: 2D shape, 3D shape and solid.",
                        point="A 2D shape is flat. A 3D shape is solid. Decide flat or solid first, then name it.",
-                       ell="Pre-teach 3 words. Gesture: flat hand on the table for 2D, two hands round a solid for 3D. Read “2D” as “two-D”.",
+                       ell="Pre-teach 3 words. Gesture: flat hand on the table for 2D, two hands around a solid for 3D. Read “2D” as “two-D”.",
                        student="“A ___ is a 2D shape. A ___ is a 3D shape.” Rehearse: choral, partner, on your own.",
                        tier2="Every student holds a flat tile and a solid. Try to pick up the flat one: it lies flat.")
 for p, g in zip(L["ido"], [
@@ -183,7 +183,7 @@ for p, g in zip(L["wedo"], [
         watch="Choosing the yellow cube (the only yellow). Response: “Look at flat or solid, not the color.”"),
     _gd(intro="In this problem we check what Esraa says.", steps=["Hold a cube.", "Is it flat or solid? Solid.", "So it is a cube, not a square.", "Circle No."],
         tools=[S3("cube"), SH("square")], point="A cube is a 3D shape; its faces are squares.", say="“Do you agree with Esraa?”", student="“No. It is a cube.”",
-        ell="Frame: “It is a ___ because it is ___.”", tier2="Press a cube face onto paper and draw round it: the drawing is a square.",
+        ell="Frame: “It is a ___ because it is ___.”", tier2="Press a cube face onto paper and draw around it: the drawing is a square.",
         watch="Agreeing with Esraa. Response: “The face is a square. The whole shape is a cube.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -254,7 +254,7 @@ add_support(L, {
           "“Cylinder: 2 circle faces. Sphere: round. Cone: a point.”", [SH3(["sphere", "cone", "cylinder"], show=["faces"])]),
         S(["Put out the 4 shapes (or real ones).", "Try to stand each one up.", "The triangle card is flat: it is the odd one out."], ["Write 2D or 3D under each.", "Circle the one that is different."],
           "“3 are solid. 1 is flat.”", [SH3(["cube", "cuboid", "square pyramid"]), SH2("triangle")]),
-        S(["Hold a cube.", "Press one face onto paper and draw round it: a square.", "The cube is solid: not a square."], ["Draw a cube.", "Shade 1 face: that face is a square."],
+        S(["Hold a cube.", "Press one face onto paper and draw around it: a square.", "The cube is solid: not a square."], ["Draw a cube.", "Shade 1 face: that face is a square."],
           "“It is a cube. Its faces are squares.”", [SH3("cube", show=["faces", "faces2d"]), SH2("square")]),
     ],
     "youdo": [

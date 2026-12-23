@@ -485,7 +485,7 @@
       out.eq = on => `Perimeter: ${EQA(R.per + ' ' + u, on)}`;
       const w = Math.round(R.info.lens[0]), h = Math.round(R.info.lens[1]);
       out.tr = R.rect ? { mode: 'rect', w: Math.max(w, h), h: Math.min(w, h), title: R.sq ? `Make a square: ${w} by ${w}` : `Make a rectangle: ${Math.max(w, h)} by ${Math.min(w, h)}`, yes: `${ex} = ${R.per} ${u}.`, lens: true }
-        : { mode: 'copy', pts: R.p, title: 'Stretch the band round the shape', yes: `${ex} = ${R.per} ${u}.`, lens: true };
+        : { mode: 'copy', pts: R.p, title: 'Stretch the band around the shape', yes: `${ex} = ${R.per} ${u}.`, lens: true };
       out.final = D;
     } else if (R.kind === 'sides') {
       const k = R.info.n, cw = R.cw, D0 = D0band(BAND.purple[0]);
@@ -507,7 +507,7 @@
       D = cp(D0, { ra: rng(k).filter(i => rightAt(R.p, i)), sum: [[pl(ra, 'right angle'), 'a']] });
       out.steps.push({ say: (ra ? `Square corners: ${seqW(ra)}. ${Aa(pl(ra, 'right angle'))}.` : `No square corners. ${Aa('0 right angles')}.`) + TK.EQ.end('A right angle is a square corner.', `Square corners. ${pl(ra, 'right angle')}.`), D });
       out.eq = on => `Right angles ${EQA(String(ra), on)}`;
-      out.tr = { mode: 'copy', pts: R.p, title: 'Stretch the band round the shape', yes: `${pl(ra, 'right angle')}.`, ra: true };
+      out.tr = { mode: 'copy', pts: R.p, title: 'Stretch the band around the shape', yes: `${pl(ra, 'right angle')}.`, ra: true };
       out.final = D;
     } else if (R.kind === 'name') {
       const I = R.info, k = I.n, NP = NAMEPLAN[R.name](I), D0 = D0band(BAND.purple[0]);
@@ -519,7 +519,7 @@
       D = cp(D, { sum: [[wd, 'a']] });
       out.steps.push({ say: `${Cap(NP.sum)}. It is ${aOf(wd)} ${Aa(wd)}.` + TK.EQ.end(NP.why, NP.echo), D });
       out.eq = on => `Shape: ${EQA(wd, on)}`;
-      out.tr = { mode: 'copy', pts: R.p, title: 'Stretch the band round the shape', yes: `It is ${aOf(wd)} ${wd}.`, lab: true };
+      out.tr = { mode: 'copy', pts: R.p, title: 'Stretch the band around the shape', yes: `It is ${aOf(wd)} ${wd}.`, lab: true };
       out.final = D;
     } else if (R.kind === 'draw') {
       const I = R.info, k = I.n, cw = R.cw, nm = R.name, D0 = { n: R.n, bands: [], aria: `Drawing ${aOf(nm)} ${nm} on a geoboard` };
@@ -566,7 +566,7 @@
     const k = R.info.n;
     if (nm && ['square', 'rectangle', 'triangle', 'pentagon', 'hexagon', 'octagon', 'quadrilateral', 'heptagon'].includes(nm)) return { mode: 'shape', k, name: nm, title: `Make ${aOf(nm)} ${nm}`, yes, lab: true };
     if (POLY[k] && !nm) return { mode: 'shape', k, name: null, title: `Make a shape with ${k} sides`, yes, lab: true };
-    return { mode: 'copy', pts: R.p, title: 'Stretch the band round the shape', yes, lab: true };
+    return { mode: 'copy', pts: R.p, title: 'Stretch the band around the shape', yes, lab: true };
   }
   /* ---------------- more kinds (22 Dec), in the same look: shapes that are named, picked, sorted by sides, checked, symmetry,
      parallel lines, plotted points; and every area / perimeter plan of tk/grid.js (AwsajPoly) drawn on this board with a band */
@@ -607,7 +607,7 @@
       return o;
     };
     const L = Ds.map(conv), fin = L[L.length - 1], p0 = L[0].bands[0].pts; if (L.some(d => d.bands.some(b => crosses(b.pts)))) return null;
-    return { kind: q.kind, R: { n, p: p0 }, n, steps: q.steps.map((s, i) => ({ say: s.say, D: L[i] })), eq: q.eq, final: fin, tr: { mode: 'copy', pts: p0, title: 'Stretch the band round the shape', yes: (last => last || 'You made the shape.')((q.steps[q.steps.length - 1].say.split('<span class="dm-why')[0].replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').trim())), lens: /perim/.test(q.kind), ar: /count|half|split/.test(q.kind) } };
+    return { kind: q.kind, R: { n, p: p0 }, n, steps: q.steps.map((s, i) => ({ say: s.say, D: L[i] })), eq: q.eq, final: fin, tr: { mode: 'copy', pts: p0, title: 'Stretch the band around the shape', yes: (last => last || 'You made the shape.')((q.steps[q.steps.length - 1].say.split('<span class="dm-why')[0].replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').trim())), lens: /perim/.test(q.kind), ar: /count|half|split/.test(q.kind) } };
   }
   function more(S0, P) {
     const ARR = window.AwsajArr; if (!ARR || !P) return null; const W = ARR.words(P), t = W.t.replace(/\s+/g, ' ').replace(/^(?:★\s*)+/, ''), at = norm(answerText(P) || W.at || ''), V = ARR.vals(P), bands = (S0.copy ? S0.model : S0.bands) || [], n0 = S0.n;
@@ -623,7 +623,7 @@
     const viaR = R => R ? build(R) : null, mkI = (b, o) => { const f = shapeInfo(b.pts); return Object.assign({ p: f.p, n: b.n, info: f, cw, sticks: /\bsticks?\b/i.test(t) }, o(f)); };
     const sidesR = (b, nm, ask) => viaR(mkI(b, f => ({ kind: 'sides', ask, name: nm || (POLY[f.n] && f.n !== 4 ? POLY[f.n] : ['square', 'rectangle'].includes(f.best) ? f.best : f.n === 4 ? 'quadrilateral' : null) })));
     const nameR = (b, nm) => NAMEPLAN[nm] && (nm === 'right' || shapeInfo(b.pts).names.has(nm)) ? viaR(mkI(b, () => ({ kind: 'name', name: nm, word: nm === 'right' ? 'right triangle' : nm === 'isosceles' ? 'isosceles triangle' : nm }))) : null;
-    const pick = (D0, b, i) => cp(D0, { bands: [{ pts: b.pts, c: col[i % 3] }], n: Math.max(b.n, D0.n || 0) }), copyTr = (b, yes) => ({ mode: 'copy', pts: shapeInfo(b.pts).p, title: 'Stretch the band round the shape', yes, lab: true });
+    const pick = (D0, b, i) => cp(D0, { bands: [{ pts: b.pts, c: col[i % 3] }], n: Math.max(b.n, D0.n || 0) }), copyTr = (b, yes) => ({ mode: 'copy', pts: shapeInfo(b.pts).p, title: 'Stretch the band around the shape', yes, lab: true });
     const done = (kind, steps, eq, b, yes, tr) => ({ kind, R: { n: steps[0].D.n, p: shapeInfo(b.pts).p }, n: steps[0].D.n, steps, eq, final: steps[steps.length - 1].D, tr: tr || copyTr(b, yes) });
     const yn = at.match(/^\W*(yes|no|true|false)\b/i), YN = yn ? yn[1][0].toUpperCase() + yn[1].slice(1).toLowerCase() : null, tf = /true|false/i.test(t), says = b => tf ? (b ? 'True' : 'False') : b ? 'Yes' : 'No', agrees = b => !YN || /^(yes|true)$/i.test(YN) === b;
     /* a line of symmetry: does each side match across the line? */
@@ -789,7 +789,7 @@
       if (w !== tr.w || h !== tr.h) { T.hint = `That is ${w} by ${h}. Make it ${tr.w} by ${tr.h}.`; return; }
       return yes();
     }
-    if (tr.mode === 'copy') { if (keyOf(I.p) === keyOf(corners(tr.pts))) return yes(); T.hint = 'Stretch the band round the dashed shape.'; return; }
+    if (tr.mode === 'copy') { if (keyOf(I.p) === keyOf(corners(tr.pts))) return yes(); T.hint = 'Stretch the band around the dashed shape.'; return; }
     if (tr.mode === 'shape') {
       if (I.n !== tr.k) { T.hint = `That shape has ${pl(I.n, 'side')}. ${tr.name ? `${Cap(aOf(tr.name))} ${tr.name} has` : 'Make one with'} ${tr.k}.`; return; }
       if (tr.name && !I.names.has(tr.name)) { T.hint = tr.name === 'square' ? 'Make all 4 sides the same, with square corners.' : tr.name === 'rectangle' ? 'Make 4 square corners.' : `Try again: ${aOf(tr.name)} ${tr.name}.`; return; }
@@ -802,7 +802,7 @@
     if (s.all || T.done) return ['Yes! ' + tr.yes, ''];
     if (tr.mode === 'hv') return ['Tap a peg, then another peg in a straight line.', ''];
     if (tr.mode === 'line') return [`Tap a peg. Then tap a peg ${tr.len} spaces ${tr.dir === 'h' ? 'across' : 'down'}.`, ''];
-    if (tr.mode === 'copy') return ['Tap pegs round the dashed shape.', 'Tap the first peg to close it.'];
+    if (tr.mode === 'copy') return ['Tap pegs around the dashed shape.', 'Tap the first peg to close it.'];
     return ['Tap pegs to stretch the band.', 'Tap the first peg to close it.'];
   }
   // the step card at the bottom of the picture: a hand (a tick when done), the words

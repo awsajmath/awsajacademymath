@@ -306,7 +306,7 @@ L["warm4_guides"] = [
                     "“How many groups of 7 make 63?”", [{"k": "array", "rows": 9, "cols": 7, "showTotal": True}])),
     gd(intro="In this box we change 2 hours into minutes.", steps=["1 hour is 60 minutes.", "2 hours: 60 + 60.", "Write 120."],
        point="1 hour is 60 minutes, so 2 hours is 2 groups of 60: 120 minutes.", ell="Frame: “2 hours is 120 minutes.”",
-       tier2="Turn the minute hand round the clock twice and count in 60s.", watch="Writing 20 or 200. Response: “How many minutes in 1 hour?”",
+       tier2="Turn the minute hand around the clock twice and count in 60s.", watch="Writing 20 or 200. Response: “How many minutes in 1 hour?”",
        tools=[{"k": "clock", "time": "8:00", "to": "10:00"}, {"k": "convert", "pair": "h-min", "rows": [1, 2]}],
        support=_sup(["Use a clock. Start at 8:00.", "Turn the minute hand all the way around: 60 minutes, 9:00.", "Turn it around again: 120 minutes, 10:00."],
                     ["Draw a bar of 2 hours: 2 parts of 60 minutes.", "60 + 60 = 120."],

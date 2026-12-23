@@ -208,8 +208,8 @@ done(L, warm=[
       "Writing 23 or 0.23. Response: “Where does the point go?”", [PV("2.3", ["O", "t"])],
       S(["Put 2 one counters and 3 tenth counters in an O t chart.", "Read: 2.3."], ["Draw the chart. Write 2 and 3.", "Put the point after the ones."], "“Ones, point, tenths.”", [PV("2.3", ["O", "t"])])),
     W("In this box we find the minutes in 1 hour.", ["The minute hand goes all the way around once.", "Count in 5s: 5, 10 … 60.", "60 minutes."],
-      "1 hour is 60 minutes.", "Frame: “1 hour is ___ minutes.”", "Count in 5s round a real clock.",
-      "Writing 100 or 12. Response: “Count the minutes round the clock in 5s.”", [CLK("3:00", "4:00")],
+      "1 hour is 60 minutes.", "Frame: “1 hour is ___ minutes.”", "Count in 5s around a real clock.",
+      "Writing 100 or 12. Response: “Count the minutes around the clock in 5s.”", [CLK("3:00", "4:00")],
       S(["Turn the minute hand of a real clock once around.", "Count in 5s on each number: 60."], ["Draw a clock face. Write 5, 10 … by each number.", "The last one is 60."], "“1 hour is 60 minutes.”", [CLK("3:00", "4:00")])),
     wsub(504, 238),
 ], sup={

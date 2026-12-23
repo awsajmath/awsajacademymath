@@ -113,7 +113,7 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (taller tower), box 2 is harder (1 more than 7). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 10 stars.</li><li>Find the full ten frame: 10.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child counts 10 and gets a different total each time, pause. Practice touch and count with 10 cubes in a line before arranging.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>in all</b> = all of them (sweep a big circle round the set)</li><li><b>arrangement</b> = the way we lay them out</li><li><b>the same</b> = not changed</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>in all</b> = all of them (sweep a big circle around the set)</li><li><b>arrangement</b> = the way we lay them out</li><li><b>the same</b> = not changed</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“I moved them. Is it still 10?”</li><li>“Show me a different way to make 10.”</li></ul>
 <h4>Resources</h4><p>10 pom-poms or counters per pair, two trays, ten frames, loose parts (shells, buttons, conkers), the book Ten Black Dots.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>5 here and 5 here: 10 in all.</li><li>Move the same 10 into a circle and recount: still 10.</li></ol>

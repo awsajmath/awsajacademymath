@@ -145,7 +145,7 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: in all, the same, full.",
                        point="4 and 5 can look different ways. Count to check: it is still the same number.",
-                       ell="Pre-teach 3 words: in all (arms round the group), the same (two hands level), full (pat every box).",
+                       ell="Pre-teach 3 words: in all (arms around the group), the same (two hands level), full (pat every box).",
                        student="“There are ___ in all. I can see ___ and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Make 4 with real shells, move them, count again.")
 for p, g in zip(L["ido"], [
@@ -235,7 +235,7 @@ _add26(L, {
            "“This numeral says 4: as many as 4 fingers.”", [{"k": "numcards", "from": 1, "to": 5}, FG(4)]),
     ],
     "ido": [
-        _S(["Put 4 shells in a line.", "Touch each one: 1, 2, 3, 4.", "Sweep over all: 4 in all."], ["Point to each shell in the picture.", "Draw a ring round all 4."],
+        _S(["Put 4 shells in a line.", "Touch each one: 1, 2, 3, 4.", "Sweep over all: 4 in all."], ["Point to each shell in the picture.", "Draw a ring around all 4."],
            "“The last number tells how many: 4.”", [OB("cube", 4, "orange"), TF5(4)]),
         _S(["Put 4 shells in a line.", "Move them into 2 rows of 2.", "Count again: still 4."], ["Point to 2 and 2.", "Count all: 4."],
            "“I moved them. I did not add or take away. Still 4.”", [{"k": "dotcards", "n": 4, "layout": "dice", "parts": [2, 2]}, TF5(4)]),

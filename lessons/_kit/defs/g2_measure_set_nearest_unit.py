@@ -241,7 +241,7 @@ def _set(items, u):
     one, many, ln = _U[u]
     ns = [round(v) for _, v in items]
     names = ", ".join(f"{k}: about {n}" for (k, _), n in zip(items, ns))
-    return S(["Measure one object at a time. One end on 0.", "Find the 2 marks round its end. Pick the closer one.", names + f" {many}."],
+    return S(["Measure one object at a time. One end on 0.", "Find the 2 marks around its end. Pick the closer one.", names + f" {many}."],
              ["Draw each end between 2 marks.", "Circle the closer mark for each one."], "“One object at a time. Which mark is closer?”",
              [RUL(round(items[0][1] * 4) / 4 if u == "in" else items[0][1], unit=u, length=ln), NL(0, max(ns) + 1, 1, marks=ns)])
 

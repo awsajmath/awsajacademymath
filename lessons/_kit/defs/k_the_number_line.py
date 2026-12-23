@@ -186,7 +186,7 @@ def _find(n):
 def _jumps(a, b):
     k = abs(b - a)
     return dict(concrete=["Lay a floor number line 0 to 10.", f"Stand on {a}. Jump to {b}.", f"Say 1 each time you land: {k} jumps."],
-                visual=[f"Ring {a} and {b}.", f"Draw a jump for each jump from {a} to {b}.", f"Count the hops: {k}."],
+                visual=[f"Ring {a} and {b}.", f"Draw a jump for each jump from {a} to {b}.", f"Count the jumps: {k}."],
                 say=f"“We count when we land, not where we start. {a} to {b} is {k} jumps.”", tools=[NL_T(0, 10, jumps=J(a, b))])
 
 

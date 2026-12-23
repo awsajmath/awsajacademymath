@@ -141,9 +141,9 @@ L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 4 · Step 3 · Measure le
 L["guide_url"] = "https://drive.google.com/file/d/1HizB1wVSdqk3Tf6uLB4DYlAs1gip8R49/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A centimeter (cm) is a standard unit of length; measure with a ruler by lining the start up with 0 and reading the end number: “The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.”</p>
-<div class="dnm"><b>Do not miss:</b> line the start up with 0, not with the edge of the ruler and not with 1. Read the number, do not count the gaps.</div>
+<div class="dnm"><b>Do not miss:</b> line the start up with 0, not with the edge of the ruler and not with 1. Read the number at the end.</div>
 <h4>Key model</h4><p>A ruler under the object, with dashed lines from both ends down to the ruler. A real 15 cm ruler on every table.</p>
-<h4>Avoid</h4><p>mm, half centimeters and meters. Counting the gaps between marks like cubes.</p>""",
+<h4>Avoid</h4><p>mm, half centimeters and meters. Measuring from a mark that is not 0.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add together (last week), number line to 20 (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Longer and shorter: circle the longer pencil.</li><li>Measure with cubes: the train is 6 cubes long.</li><li>Count on to 15: after 7 comes 8.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot say why big and small cubes give different counts, pause: this is why we need a standard unit, the centimeter. Run the instructional assistant pre-teach (measure in cubes, then explore 15 cm rulers).</div>""",
@@ -190,7 +190,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Measure: start on 0, read the end.", steps=["Partner A: is the start on 0?", "Partner B: read the end: 6.", "Write 6 cm."],
         say="“Is it lined up with 0?”", student="“The crayon is 6 cm long.”", ell="Partners say the stem together.",
-        tier2="Use a real crayon and ruler.", watch="Writing 5 (counting gaps from 1). Response: “Read the number at the end.”"),
+        tier2="Use a real crayon and ruler.", watch="Writing 5 (starting to count at 1, not 0). Response: “Read the number at the end.”"),
     _gd(point="Compare lengths in cm: the greater number is longer.", steps=["Measure A: 7 cm.", "Measure B: 10 cm.", "Which is greater?", "Circle B."],
         say="“Which number is greater?”", student="“B is longer because 10 is greater than 7.”", ell="Frame: “___ is longer because ___ is greater than ___.”",
         tier2="Lay 2 paper strips side by side.", watch="Circling A. Response: “Read both numbers. 7 or 10?”"),
@@ -204,7 +204,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="Measure a marker: start on 0.", steps=["Check the start: 0.", "Read the end: 4.", "Write 4 cm."], tell="“Check 0 first. Then read the end.”",
         ell="Say the stem to a partner.", tier2="Use a real marker and ruler.", watch="Writing 5. Response: “Follow the dashed line.”"),
-    _gd(point="Measure an eraser.", steps=["Check the start: 0.", "Read the end: 3.", "Write 3 cm."], tell="“Read the number, do not count the gaps.”",
+    _gd(point="Measure an eraser.", steps=["Check the start: 0.", "Read the end: 3.", "Write 3 cm."], tell="“Start at 0. Read the number at the end.”",
         ell="Frame: “It is 3 cm long.”", tier2="Put a finger on 0, then on the end.", watch="Writing 2. Response: “Read the number at the end.”"),
     _gd(point="Measure a longer ribbon.", steps=["Check the start: 0.", "Read the end: 9.", "Write 9 cm."], tell="“Follow the dashed line to the ruler.”",
         ell="Frame: “It is 9 cm long.”", tier2="Count on along the ruler if needed.", watch="Writing 10. Response: “Which number is under the end?”"),
@@ -224,7 +224,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Line up 0 and read the end.", reveals="11 cm. Students who write 12 or 10 need the routine again.", ell="Read the question aloud.",
-        tier2="Read aloud; let them touch 0 first.", watch="Counting gaps. Note it; do not correct during the exit ticket."),
+        tier2="Read aloud; let them touch 0 first.", watch="Counting the marks, not the jumps. Note it; do not correct during the exit ticket."),
     _gd(point="Measure and compare.", reveals="B: 8 cm is longer than 5 cm.", ell="Read “longer” with a gesture.",
         tier2="Read aloud; point to both ends.", watch="Circling A. Note it for tomorrow."),
 ]): p["guide"] = g

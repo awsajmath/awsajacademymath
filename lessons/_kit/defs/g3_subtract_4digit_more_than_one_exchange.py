@@ -297,7 +297,7 @@ L["warm4_guides"] = [
                      ideas="Round to check: 60 + 40 = 100, close.", tools=[{"k": "numberline", "from": 50, "to": 100, "step": 1, "labels": [50, 58, 88, 94, 100], "jumps": [[58, 88, "+30"], [88, 94, "+6"]]}])),
     _gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20 cm."], point="Perimeter is the distance all the way around, so we add the 4 sides.",
         ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and label each side.", watch="Writing 25 (area). Response: “Perimeter goes around the edge.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
-        support=dict(concrete=["Make a square with 4 straws of 5 cm.", "Lay them in a line: 20 cm."], visual=["Draw the square.", "Write 5 on each side.", "Count on in 5s round it."], say="“Walk around the edge: 5, 10, 15, 20.”", ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
+        support=dict(concrete=["Make a square with 4 straws of 5 cm.", "Lay them in a line: 20 cm."], visual=["Draw the square.", "Write 5 on each side.", "Count on in 5s around it."], say="“Walk around the edge: 5, 10, 15, 20.”", ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

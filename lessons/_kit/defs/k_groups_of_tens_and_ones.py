@@ -317,7 +317,7 @@ L["warm4_guides"] = [
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
         tier2="Trace each shape with a finger. Feel for corners.", watch="Circling the square. Response: “Does it have corners?”",
         tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=S(["Hold a square, a triangle and a circle block.", "Roll each one. Only the circle rolls."], ["Draw a circle.", "Run a finger round it: no corners."],
+        support=S(["Hold a square, a triangle and a circle block.", "Roll each one. Only the circle rolls."], ["Draw a circle.", "Run a finger around it: no corners."],
                   "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we find the bigger number.", steps=["Read 7 and 4.", "Find them on a number track.", "7 comes later: circle 7."],
         point="On a number track the bigger number comes later. 7 is more than 4.", ell="Frame: “7 is bigger than 4.”", tier2="Build towers of 7 and 4. Which is taller?",

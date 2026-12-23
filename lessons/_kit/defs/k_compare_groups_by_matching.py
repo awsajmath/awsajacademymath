@@ -1,7 +1,7 @@
 """Kindergarten · Compare groups by matching.
 Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 10 teaching slides, worksheet, answers and its Guide D
 teaching guide (Curriculum Hub). Match one to one: draw a line from each thing to one thing in the other group, then look
-for any left over. "Each bird can / can not have a worm." No exact difference and no &lt; &gt; yet. A group that is spread
+for any left over. "Each bird can / cannot have a worm." No exact difference and no &lt; &gt; yet. A group that is spread
 out is not more. Simplified for Kindergarten (SPED / ELL): at most 2 short lines per problem. Year build yb55.
 Support-block lesson in K W25 (no CCSS code on the site; K.CC.C.6 readiness)."""
 import svg
@@ -74,7 +74,7 @@ finish_warm(L, WARM4, "Give counters for box 1 and box 2, real cups for box 3 an
 L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 1 · Step 10 · Compare groups by matching"
 L["guide_url"] = "https://drive.google.com/file/d/11_XNKwj0p6kXy-Xlqt0JpYlTcjsN0cTc/view"
 L["guide"] = guide(
-    one="Match 1 to 1 to compare 2 groups: draw a line from each one to 1 in the other group and look for any left over: “Each ___ can / can not have a ___.”",
+    one="Match 1 to 1 to compare 2 groups: draw a line from each one to 1 in the other group and look for any left over: “Each ___ can / cannot have a ___.”",
     dnm="1 line, 1 each. A group that is spread out is not more. Read which group must get one each.",
     model="Real objects paired side by side (cups and lids), then lines on the picture.",
     avoid="How many more (later steps); &lt; and &gt;; “bigger group” for a spread-out row.",
@@ -85,7 +85,7 @@ L["guide"] = guide(
     words=["“Give each bird 1 worm.”", "“Draw 1 line from each one.”", "“Are any left over?”"],
     routine="Count it, match it with a line, look for left over, say it.",
     route=["Pair real cups and lids.", "Draw a line from each bird to 1 worm.", "Look for left over: enough or not enough.",
-           "Spread-out groups: match, do not judge by the look.", "Draw 1 for each.", "Say the stem: can / can not."],
+           "Spread-out groups: match, do not judge by the look.", "Draw 1 for each.", "Say the stem: can / cannot."],
     ido_watch=["<b>Draws 2 lines to one worm:</b> “1 line, 1 each.”",
                "<b>Says the long row is more:</b> “Match them. Is any left over?”"],
     talk="Partner A draws a line; partner B says “This bird can have a worm.” Swap.",
@@ -96,7 +96,7 @@ L["guide"] = guide(
     skip="Protect: draw lines and say Yes or No. Leave Joud's problem and drawing 1 for each until it is secure.",
     exits=["No: 2 bears have no apple.", "Yes: 1 cookie is left over."],
     show="Show 5 children and 5 hats spread far apart. “Is there a hat for each child? How do you know?” (Yes, match them: none left over.)",
-    stems="“Each ___ can have a ___.” “Each ___ can not have a ___.” “There are enough because ___.”",
+    stems="“Each ___ can have a ___.” “Each ___ cannot have a ___.” “There are enough because ___.”",
     support="Real objects (cups and lids, cubes), counters, pencil for lines.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: match, each, enough.",
@@ -121,12 +121,12 @@ attach(L, {
           "Put a cube on each bird and a cube on each worm.", "Counting the lines only. Response: “Is any bird left over?”",
           say="“Are there enough to match them all?”", tools=[OB(("apple", 5), ("ball", 5))]),
         N("In this problem 1 dog is left over.", "4 lines, 5 dogs: 1 dog has no bone, so not enough.", ["Follow each line.", "Find the dog with no line.", "Circle No."],
-          "Frame: “Each dog can not have a bone.”", "Point to the dog with no line.", "Circling Yes. Response: “Does this dog have a bone?”",
-          student="“Each dog can not have a bone.”", tools=[OB(("teddy", 5), ("cube", 4))]),
+          "Frame: “Each dog cannot have a bone.”", "Point to the dog with no line.", "Circling Yes. Response: “Does this dog have a bone?”",
+          student="“Each dog cannot have a bone.”", tools=[OB(("teddy", 5), ("cube", 4))]),
     ],
     "wedo": [
         N("In this problem we draw the lines.", "4 children, 3 apples: after 3 lines, 1 child is left over.", ["Draw 1 line from each child.", "Find the child with no apple.", "Circle No."],
-          "Frame: “Each child can not have an apple.”", "Give 4 cubes and 3 counters to pair.", "2 lines to 1 apple. Response: “1 line, 1 each.”",
+          "Frame: “Each child cannot have an apple.”", "Give 4 cubes and 3 counters to pair.", "2 lines to 1 apple. Response: “1 line, 1 each.”",
           tools=[OB(("teddy", 4), ("apple", 3))]),
         N("In this problem things are left over.", "Each cat gets a ball; 2 balls are left, and that is OK.", ["Draw 1 line from each cat.", "Every cat has a ball.", "Circle Yes."],
           "Frame: “Each cat can have a ball.”", "Pair real objects.", "Circling No because balls are left. Response: “Does each cat have one?”",
@@ -142,7 +142,7 @@ attach(L, {
         N("In this problem we match bears and cookies.", "3 and 3: all match.", ["Draw 1 line from each bear.", "Look for left over.", "Circle."],
           "Frame: “Each bear can have a cookie.”", "Use real objects.", "2 lines to 1 cookie. Response: “1 line each.”", tell="“Start at the bears.”", tools=[OB(("teddy", 3), ("cube", 3))]),
         N("In this problem 1 child is left over.", "5 children, 4 balls: not enough.", ["Draw 1 line from each child.", "Find the child with no ball.", "Circle No."],
-          "Frame: “Each child can not have a ball.”", "Pair cubes.", "Circling Yes. Response: “Look for a child with no line.”", tell="“Look for one left over.”",
+          "Frame: “Each child cannot have a ball.”", "Pair cubes.", "Circling Yes. Response: “Look for a child with no line.”", tell="“Look for one left over.”",
           tools=[OB(("teddy", 5), ("ball", 4))]),
         N("In this problem bones are left over.", "Each dog gets a bone; 2 bones are left.", ["Draw 1 line from each dog.", "Every dog has a bone.", "Circle Yes."],
           "Frame: “Each dog can have a bone.”", "Pair real objects.", "Circling No. Response: “Does each dog have one?”", tell="“Left over bones are OK.”",

@@ -253,7 +253,7 @@ SUP = {
               S(["Put a counter on each shape: squares, then triangles.", "Line them up: 5 and 3."], ["Cross off each shape as you count.", "Draw 5 circles, then 3 circles."],
                 "“1 shape, 1 circle.”", [PG(["square", "triangle"], [5, 3], "shapes"), CT(5)]),
               DRAWP(["pencil", "eraser", "ruler"], [4, 7, 6], "items", src="tally"),
-              S(["Show a pictogram card with its key covered.", "Ask: “How many does 1 triangle show?” We can not tell."], ["Point to where the key goes.", "Draw the key: 1 triangle = 1 child."],
+              S(["Show a pictogram card with its key covered.", "Ask: “How many does 1 triangle show?” We cannot tell."], ["Point to where the key goes.", "Draw the key: 1 triangle = 1 child."],
                 "“The key tells what 1 symbol shows.”", [PG(["rice", "fish", "salad"], [6, 3, 4], icon="triangle", hideKey=True)]),
               S(["Put 7 counters in a line for 7 children.", "Put 6 counters under them, 1 under each.", "1 child has no counter."], ["Draw 7 circles under Saad's 6.", "Ring the one Saad missed."],
                 "“7 children need 7 circles, 1 for each.”", [CT(7), PG(["football"], [7])]),

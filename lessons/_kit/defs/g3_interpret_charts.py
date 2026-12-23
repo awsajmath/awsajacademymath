@@ -265,7 +265,7 @@ L["warm4_guides"] = [
                     ideas="Do 1:00 p.m. = 13:00 first.", tools=[{"k": "numberline", "from": 0, "to": 24, "step": 1, "marks": [12, 15], "jumps": [[12, 15, "+3"]]}])),
     gd(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "Each side is 5 cm.", "5 + 5 + 5 + 5 = 20 cm."], point="Perimeter is the distance all the way around, so we add the 4 sides.",
        ell="Frame: “The perimeter is ___ cm.”", tier2="Draw the square and label every side 5 cm.", watch="Writing 25 (area). Response: “Perimeter goes around the edge: add the sides.”", tools=[{"k": "grid", "cols": 7, "rows": 7}],
-       support=dict(concrete=["Make a square with 4 straws, each 5 cm.", "Lay the straws in a line and measure: 20 cm."], visual=["Draw the square.", "Write 5 on every side.", "Count on in 5s round the square."], say="“Walk around the edge: 5, 10, 15, 20.”",
+       support=dict(concrete=["Make a square with 4 straws, each 5 cm.", "Lay the straws in a line and measure: 20 cm."], visual=["Draw the square.", "Write 5 on every side.", "Count on in 5s around the square."], say="“Walk around the edge: 5, 10, 15, 20.”",
                     ideas="Use 4 × 5 = 20.", tools=[{"k": "grid", "cols": 7, "rows": 7}])),
     gd(intro="In this box we add 346 and 278.", steps=["Ones: 6 + 8 = 14. Exchange 10 ones.", "Tens: 4 + 7 + 1 = 12. Exchange 10 tens.", "Hundreds: 3 + 2 + 1 = 6. Write 624."], point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.",
        ell="Frame: “346 + 278 = ___.”", tier2="Base 10 blocks on a place value mat.", watch="Writing 5114 (no exchange). Response: “14 ones: exchange 10 ones.”", tools=[{"k": "column", "op": "+", "a": 346, "b": 278}],

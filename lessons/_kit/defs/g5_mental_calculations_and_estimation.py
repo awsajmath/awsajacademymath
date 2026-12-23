@@ -353,7 +353,7 @@ L["warm4_guides"] = [
        "An hour is 60 minutes, so 3 hours is 3 groups of 60 minutes.", "Frame: “3 hours is ___ minutes.”", "A clock and a conversion table.",
        "Writing 300 (as if 100 minutes an hour) or 30. Response: “1 hour is 60 minutes, not 100.”",
        [{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}, {"k": "barmodel", "mode": "equal", "groups": 3, "each": 60, "total": "?", "answer": 180, "unit": "minutes"}],
-       (["Turn the minute hand round the clock 3 times.", "Count in 60s: 60, 120, 180."], ["Bar of 3 equal parts, each 60 minutes."], "“Each hour is 60 minutes.”")),
+       (["Turn the minute hand around the clock 3 times.", "Count in 60s: 60, 120, 180."], ["Bar of 3 equal parts, each 60 minutes."], "“Each hour is 60 minutes.”")),
     _W("In this box we add fifths.", ["Both are fifths.", "Add the numerators: 1 + 3 = 4.", "Write 4 fifths."],
        "Fifths are the same size, so we count them: 1 fifth and 3 fifths is 4 fifths.", "Frame: “1 fifth plus 3 fifths is ___ fifths.”", "Fraction strips in fifths.",
        "Writing 4 tenths (adding the denominators). Response: “Are the parts still fifths?”",

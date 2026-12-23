@@ -3,7 +3,7 @@
 of 10). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb64 / yb48 note and sheet helpers and adds big, plain place value pictures:
   pvc     a place value chart (M HTh TTh Th H T O), optional group row (Millions | Thousands | Ones), with grey
-          counters, digits, write-in boxes or empty cells; a red ring round one column; values under the columns
+          counters, digits, write-in boxes or empty cells; a red ring around one column; values under the columns
   gat     a Gattegno chart (rows of 1 to 9, 10 to 90, ...), cells ringed, an arrow between two cells
   nline   a number line with labeled ends (and marks), an arrow at a value, an empty box under a mark
   shift   a digit chart with two rows: a number and the number 10 / 100 / 1,000 times the size (or one-tenth),

@@ -337,7 +337,7 @@ L["warm4_guides"] = [
         tier2="Draw it on grid paper and count around the edge.", watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way around.”",
         tools=[{"k": "grid", "cols": 8, "rows": 6}],
         support=_sup(["Make the rectangle with 2 straws of 6 cm and 2 of 4 cm.", "Lay the straws end to end. Measure: 20 cm."],
-                     ["Draw a 6 by 4 rectangle on grid paper. Count the edges round it."], "“Perimeter: all the way around.”",
+                     ["Draw a 6 by 4 rectangle on grid paper. Count the edges around it."], "“Perimeter: all the way around.”",
                      [{"k": "grid", "cols": 8, "rows": 6}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}])),
     _gd(intro="In this box we find the time 25 minutes after 2:40.", steps=["2:40 + 20 minutes = 3:00.", "5 more minutes: 3:05.", "Write 3:05."],
         point="Count on to the next hour first: 20 minutes to 3:00, then 5 more.", ell="Frame: “25 minutes after 2:40 is 3:05.”",

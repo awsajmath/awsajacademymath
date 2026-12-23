@@ -135,7 +135,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: degrees, sector, pro
 attach(L, {
     "prereq": [
         N("In this problem we remember a full turn.", "A full turn is 4 right angles: 4 × 90° = 360°.", ["1 right angle = 90°.", "4 right angles = 360°."],
-          "Turn your arm all the way around. Frame: “A full turn is 360°.”", "Show 4 right-angle corners round a point.", "Writing 180°. Response: “That is a half turn.”",
+          "Turn your arm all the way around. Frame: “A full turn is 360°.”", "Show 4 right-angle corners around a point.", "Writing 180°. Response: “That is a half turn.”",
           tools=[PRO(90)]),
         N("In this problem we divide 360.", "36 × 10 = 360, so 360 ÷ 36 = 10.", ["Think: 36 × ? = 360.", "36 × 10 = 360."],
           "Frame: “360 ÷ 36 = ___.”", "Multiplication chart.", "Writing 100. Response: “36 × 100 is 3,600.”",
@@ -235,7 +235,7 @@ def DRAW(angles):
         run += a; marks.append(run)
     return _sup(["Cut a paper circle. Fold it in half and in quarters: 180° and 90° lines.",
                  "Put the protractor center on the center dot, 0 on the first line.", "Mark each angle from the last line: " + ", ".join(f"{a}°" for a in angles) + "."],
-                ["Running totals round the circle: " + ", ".join(f"{m}°" for m in marks) + ".", "The last line comes back to 0 (360°)."],
+                ["Running totals around the circle: " + ", ".join(f"{m}°" for m in marks) + ".", "The last line comes back to 0 (360°)."],
                 "“Each new sector starts where the last one ended.”", [PRO(a) for a in angles])
 
 
@@ -252,7 +252,7 @@ _cards("wedo", [
     _sup(["Fold a paper circle into 8 equal parts: each part is 45°.", "Color 4 parts for running, then 1 for swimming, 2 for cycling, 1 for rowing.", "Each sport starts where the last one ended."],
          ["Circle in 8 parts: running 4 parts (180°), swimming 1 (45°), cycling 2 (90°), rowing 1 (45°)."], "“1 part is 360 ÷ 8 = 45°. All the parts make 360°.”",
          [FR_T(8, 4), {"k": "barmodel", "mode": "partwhole", "whole": 40, "parts": [20, 5, 10, 5]}, PRO(180)]),
-    _sup(["Take 30 cubes in a ring round a circle: 360 ÷ 30 = 12° each.", "17 cubes for football: 17 × 12.", "10 × 12 = 120 and 7 × 12 = 84: 204°."],
+    _sup(["Take 30 cubes in a ring around a circle: 360 ÷ 30 = 12° each.", "17 cubes for football: 17 × 12.", "10 × 12 = 120 and 7 × 12 = 84: 204°."],
          ["Bar of 360 in 30 parts of 12. Shade 17 parts."], "“Each child is 12°, not 10°. The total is 30, not 36.”", [PRO(204), {"k": "column", "op": "x", "a": 17, "b": 12}]),
 ])
 _cards("youdo", [
@@ -263,7 +263,7 @@ _cards("youdo", [
     _sup(["Fold a paper circle into 8 equal parts.", "apple 1/4 = 2 parts, banana 1 part, orange 3 parts, pear 2 parts.", "Color the parts. 2 + 1 + 3 + 2 = 8."],
          ["Fraction bar of 8 colored the same way."], "“The pie chart has 8 equal parts. 1/4 is 2 of them.”", [FR_T(8, 2), FR_T(8, 3)]),
     PIE(36, [("football", 12), ("swimming", 9), ("running", 8), ("basketball", 7)]),
-    _sup(["60 people round the circle: 360 ÷ 60 = 6° each.", "15 people: 15 × 6 = 90°.", "90° is a quarter turn: 15 is a quarter of 60."],
+    _sup(["60 people around the circle: 360 ÷ 60 = 6° each.", "15 people: 15 × 6 = 90°.", "90° is a quarter turn: 15 is a quarter of 60."],
          ["Bar of 60 in 4 parts of 15."], "“15 out of 60 is a quarter. A quarter of 360° is 90°.”", [PRO(90), {"k": "multchart", "col": 6}]),
     DRAW([120, 90, 80, 70]),
     _sup(["60 people: each is 360 ÷ 60 = 6°.", "Chicken: 20 groups of 6° = 120°.", "Fish: how many 6s in 96? 16 people."],

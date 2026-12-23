@@ -35,7 +35,7 @@
   "goal": "We find: half of 16 = ?",
   "steps": [
    "Half means 2 equal parts.",
-   "Deal 16 into 2 parts, 1 to each, round and round.",
+   "Deal 16 into 2 parts, 1 to each, around and around.",
    "Count 1 part: 8.",
    "So half of 16 = 8."
   ],
@@ -108,7 +108,7 @@
   "goal": "We find: 12 ÷ 2 = ? (half of 12)",
   "steps": [
    "12 ÷ 2 means 12 shared into 2 equal groups.",
-   "Deal 1 to each group, round and round.",
+   "Deal 1 to each group, around and around.",
    "Count 1 group: 6.",
    "So 12 ÷ 2 = 6. Half of 12 is 6."
   ],
@@ -124,7 +124,7 @@
   "goal": "We find: share 12 cakes onto 4 plates. How many on each plate?",
   "steps": [
    "12 cakes. 4 plates.",
-   "Deal 1 cake to each plate, round and round.",
+   "Deal 1 cake to each plate, around and around.",
    "Stop when all 12 are dealt.",
    "Count 1 plate: 3.",
    "So each plate has 3 cakes. 12 ÷ 4 = 3."
@@ -174,7 +174,7 @@
   "goal": "We find: 24 apples go into 4 bags equally. How many in each bag?",
   "steps": [
    "24 apples. 4 bags.",
-   "Deal 1 apple to each bag, round and round.",
+   "Deal 1 apple to each bag, around and around.",
    "Stop when all 24 are dealt.",
    "Count 1 bag: 6.",
    "So there are 6 apples in each bag. 24 ÷ 4 = 6."
@@ -256,7 +256,7 @@
   "goal": "We find: share 8 dots onto 4 plates. How many on each plate?",
   "steps": [
    "8 dots. 4 plates.",
-   "Draw 1 dot on each plate, round and round.",
+   "Draw 1 dot on each plate, around and around.",
    "Stop when you have drawn 8.",
    "Count 1 plate: 2.",
    "So there are 2 dots on each plate. 8 ÷ 4 = 2."
@@ -274,7 +274,7 @@
   "steps": [
    "The whole bar is 28.",
    "It has 4 equal parts.",
-   "Deal 1 to each part, round and round.",
+   "Deal 1 to each part, around and around.",
    "Stop when all 28 are dealt. Count 1 part: 7.",
    "So each part is 7. 28 ÷ 4 = 7."
   ],
@@ -326,7 +326,7 @@
   "goal": "We find: 40 pencils go into 4 pots equally. How many in each pot?",
   "steps": [
    "40 pencils. 4 pots.",
-   "Deal 1 pencil to each pot, round and round.",
+   "Deal 1 pencil to each pot, around and around.",
    "Stop when all 40 are dealt.",
    "Count 1 pot: 10.",
    "So there are 10 pencils in each pot. 40 ÷ 4 = 10."
@@ -361,7 +361,7 @@
    "Sara has 20 stickers and buys 12 more. There are 4 equal rows.",
    "First find all the stickers: 20 + 12 = 32.",
    "4 equal rows: share 32 into 4.",
-   "Put 1 sticker in each row, round and round. Stop at 32.",
+   "Put 1 sticker in each row, around and around. Stop at 32.",
    "So 32 ÷ 4 = 8. There are 8 stickers in each row."
   ],
   "why": "4 rows of 8 make 32. 8 × 4 = 32.",

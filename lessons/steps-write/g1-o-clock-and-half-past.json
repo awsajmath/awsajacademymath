@@ -305,7 +305,7 @@
    "Go straight down from 12.",
    "So the number at the bottom is 6. Circle 6."
   ],
-  "why": "6 is halfway round the clock from 12.",
+  "why": "6 is halfway around the clock from 12.",
   "say": [
    "12 is at the top.",
    "6 is at the bottom."
@@ -339,7 +339,7 @@
    "fp": "1hsue7v",
    "make": [
     ["Set your clock to 7 o’clock.", {"k": "gk", "p": [["clk", 7, 0]]}],
-    ["Turn the long hand halfway round, to 6.", {"k": "gk", "p": [["clk", 7, 30, {"a": [0, 30]}]]}],
+    ["Turn the long hand halfway around, to 6.", {"k": "gk", "p": [["clk", 7, 30, {"a": [0, 30]}]]}],
     ["Look at the short hand. Is it still on 7?", {"k": "gk", "p": [["clk", 7, 30]]}],
     ["No. It is halfway from 7 to 8.", {"k": "gk", "p": [["clk", 7, 30, {"lab": "between 7 and 8"}]]}]
    ],
@@ -371,7 +371,7 @@
    "fp": "1hbnv1v",
    "make": [
     ["Set your clock to 11 o’clock.", {"k": "gk", "p": [["clk", 11, 0]]}],
-    ["Turn the long hand halfway round, to 6.", {"k": "gk", "p": [["clk", 11, 30, {"a": [0, 30]}]]}],
+    ["Turn the long hand halfway around, to 6.", {"k": "gk", "p": [["clk", 11, 30, {"a": [0, 30]}]]}],
     ["Look at the short hand. Is it still on 11?", {"k": "gk", "p": [["clk", 11, 30]]}],
     ["No. It is halfway from 11 to 12.", {"k": "gk", "p": [["clk", 11, 30, {"lab": "between 11 and 12"}]]}]
    ],
@@ -396,7 +396,7 @@
    "D: the long hand is on 12. No.",
    "So circle A and C."
   ],
-  "why": "At half past, the long hand is halfway round, on 6.",
+  "why": "At half past, the long hand is halfway around, on 6.",
   "say": [
    "Look at the long hand.",
    "On 6 is half past.",
@@ -407,7 +407,7 @@
    "fp": "z5imev",
    "make": [
     ["Set your clock to 3 o’clock.", {"k": "gk", "p": [["clk", 3, 0]]}],
-    ["Turn the long hand halfway round. Where will it stop?", {"k": "gk", "p": [["clk", 3, 0, {"a": [0, 30]}]]}],
+    ["Turn the long hand halfway around. Where will it stop?", {"k": "gk", "p": [["clk", 3, 0, {"a": [0, 30]}]]}],
     ["It stops on 6. This is half past 3.", {"k": "gk", "p": [["clk", 3, 30, {"a": [0, 30]}]]}],
     ["Now set 6 o’clock. Which hand is on 6?", {"k": "gk", "p": [["clk", 6, 0]]}],
     ["The short hand is on 6. It is not half past.", {"k": "gk", "p": [["clk", 6, 0, {"lab": "6 o’clock"}]]}]

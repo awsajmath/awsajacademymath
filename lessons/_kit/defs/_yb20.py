@@ -44,7 +44,7 @@ def fnl(d, hi=1, w=560, fs=26, labels="all", boxes=(), letters=None, arrow=None,
     boxes: tick numbers that get a stacked write-in box (box over a bar over box) under the line.
     letters: {tick: "A"} lettered points (dot on the line, letter above).
     arrow: a tick with a red arrow down onto the line.
-    hops: (from_tick, to_tick) pairs drawn as jumps above the line (back=True: arrowheads point left).
+    jumps: (from_tick, to_tick) pairs drawn as jumps above the line (back=True: arrowheads point left).
     hop_label: (n, d) written over each jump.
     half: an orange mark and "halfway" over the middle of 0 to 1.
     blank: only 0 and 1 (and the whole numbers) are drawn: students draw the ticks.

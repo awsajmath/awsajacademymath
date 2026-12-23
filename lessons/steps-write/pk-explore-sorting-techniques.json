@@ -271,16 +271,16 @@
   "goal": "We find: 2 ways to sort the animals.",
   "steps": [
    "Point to each animal. Can it fly?",
-   "These can fly. The others can not.",
+   "These can fly. The others cannot.",
    "Now look at color. Which ones are yellow?",
    "So another way is color: these are yellow."
   ],
   "why": "The same animals can be sorted in more than 1 way.",
   "say": [
-   "Can fly. Can not fly.",
+   "Can fly. Cannot fly.",
    "Yellow. Not yellow."
   ],
-  "answer": "One way is: can fly and can not fly. Another way is: yellow and not yellow.",
+  "answer": "One way is: can fly and cannot fly. Another way is: yellow and not yellow.",
   "pic": {
    "fp": "lt1esx",
    "first": true,

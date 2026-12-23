@@ -1,7 +1,7 @@
 """Kindergarten · Make arrays.
 Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 6 teaching slides, worksheet, TA pre-teach,
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: counter arrays with
-the rows or the columns looped, object arrays (apples, sweets, stars), and empty boxes to draw an array in."""
+the rows or the columns looped, object arrays (apples, candies, stars), and empty boxes to draw an array in."""
 import svg
 from lessons import SBOX, BOX, choices, _gd
 from defs.k_number_bonds_to_10 import wshapes

@@ -78,7 +78,7 @@ L = dict(
              notes="Hold a real triangle-based pyramid. Count the bottom edges (blue): 3. Then the edges going up to the top (green): 3. "
                    "3 + 3 = 6. ASK: 'Did we count the dashed edge?'"),
         dict(prompt="How many edges does a cylinder have?", svg=mh(solid("cylinder", 150, "teal"), 30),
-             work=frame(f'A cylinder has {BOX} curved edges.'), a="2 curved edges: one round the top, one round the bottom.",
+             work=frame(f'A cylinder has {BOX} curved edges.'), a="2 curved edges: one around the top, one around the bottom.",
              notes="Give each pair a tin. Run a finger around the top circle: 'A flat face meets the curved surface. That is an edge.' "
                    "Then the bottom: 2. ASK: 'Are the lines at the sides edges?' (No. Only the outline of the picture. No surfaces meet there.)"),
     ],
@@ -121,7 +121,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>Count faces: a cuboid has 6.</li><li>Name a 3D shape: cone.</li><li>Face or curved surface: the cylinder has a curved surface.</li></ul>
 <div class="dnm"><b>Gate:</b> an edge is where 2 surfaces meet, so counting faces must be secure. If not, run the instructional assistant pre-teach first: “How many faces does a cuboid have? How do you know?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>edge</b> = where 2 surfaces meet</li><li><b>face</b> = a flat surface</li><li><b>vertex</b> = a corner point</li></ul>
-<h4>Teacher words</h4><ul><li>“Run your finger along an edge. 2 surfaces meet here.”</li><li>“Start at the top and work down.”</li><li>“Put a sticker on each edge you count.”</li><li>“Turn the shape. Are there edges you can not see?”</li></ul>
+<h4>Teacher words</h4><ul><li>“Run your finger along an edge. 2 surfaces meet here.”</li><li>“Start at the top and work down.”</li><li>“Put a sticker on each edge you count.”</li><li>“Turn the shape. Are there edges you cannot see?”</li></ul>
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Recap faces: a cuboid has 6.</li><li>Define an edge: trace where 2 surfaces meet.</li><li>Count a cuboid top, bottom, sides: 12.</li><li>Sticker each edge of a pyramid: 8.</li><li>Then reason: dashed edges, curved edges, a sphere has 0.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A traces each edge, partner B puts on a sticker and counts aloud; swap.</p>
@@ -398,7 +398,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the cube that shows its edges.', at=2, correct_when='Points to B. The red lines are the edges. A shows the vertices. C shows faces.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges', 'vertices']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Luay did not count the 3 dashed edges at the back. A cube has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges']}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 after the steps: bottom 3 + sides 3 = 6. A triangle-based pyramid has 6 edges.', tool={'k': 'shapes3d', 'shapes': ['triangular pyramid'], 'show': ['edges']}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many edges on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 curved edges: one round the top, one round the bottom.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['edges']}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many edges on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 curved edges: one around the top, one around the bottom.', tool={'k': 'shapes3d', 'shapes': ['cylinder'], 'show': ['edges']}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show how many edges with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): A cube has 12 edges.', tool={'k': 'shapes3d', 'shapes': ['cube'], 'show': ['edges']}),

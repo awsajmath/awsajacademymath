@@ -320,7 +320,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we read a clock.", steps=["The short hand is just before 4.", "The long hand is on 9: 45 minutes.", "Write 3:45."],
         point="The hour hand has not reached 4, so it is 3 o'clock and 45 minutes.", ell="Frame: “It is ___ : ___.”", tier2="Give a clock to move.",
         watch="Writing 4:45 or 9:15. Response: “The short hand shows the hour. Has it reached 4?”", tools=[{"k": "clock", "time": "3:45"}],
-        support=Sp(["Set a clock to 3:00. Move the long hand round to 9.", "Count in 5s: 45."], ["Count the 5s from 12 to 9."], "“The long hand on 9 means 45 minutes past.”",
+        support=Sp(["Set a clock to 3:00. Move the long hand around to 9.", "Count in 5s: 45."], ["Count the 5s from 12 to 9."], "“The long hand on 9 means 45 minutes past.”",
                    "It is also quarter to 4.", [{"k": "clock", "time": "3:45"}])),
     _gd(intro="In this box we count money.", steps=["Count the notes: QR 10 + QR 5 = QR 15.", "Count the coins: 50 dh + 25 dh = 75 dh.", "Write QR 15 and 75 dh."],
         point="Count the riyals, then the dirhams. 100 dh make QR 1.", ell="Frame: “It is QR ___ and ___ dh.”", tier2="Give play notes and coins.",

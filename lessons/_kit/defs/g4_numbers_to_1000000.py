@@ -281,7 +281,7 @@ L["warm4_guides"] = [
                       say="“7 equal groups of 8 make 56.”", tools=[{"k": "barmodel", "mode": "share", "total": 56, "groups": 7, "each": "?", "answer": 8}])),
     _gd0(intro="In this box we remember 1 hour.", steps=["The long hand goes once around.", "Count the minutes in 5s: 12 fives.", "Write 60."],
          point="1 hour is the long hand going all the way around: 12 jumps of 5 minutes is 60 minutes.", ell="Frame: “1 hour = ___ minutes.”",
-         tier2="Count 5s round a clock with a finger.", watch="Writing 100 or 12. Response: “Count the minutes round the clock.”",
+         tier2="Count 5s around a clock with a finger.", watch="Writing 100 or 12. Response: “Count the minutes around the clock.”",
          tools=[{"k": "clock", "time": "3:00", "to": "4:00"}],
          support=dict(concrete=["Turn the long hand of a toy clock from 12 back to 12.", "Count in 5s each time it passes a number."],
                       visual=["Draw a clock. Write 5, 10, 15 ... 60 round the outside."], say="“Once around is 60 minutes.”",

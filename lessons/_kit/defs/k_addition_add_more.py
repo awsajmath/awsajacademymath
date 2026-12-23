@@ -186,7 +186,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we put 2 groups together.",
         steps=["Count the red: 4.", "Count on the yellow: 5, 6, 7.", "Write 7."],
         tools=[{"k": "tenframe", "count": 7}, {"k": "counters", "n": 4, "color": "red"}],
-        point="Add 2 groups together (last lesson): the whole is both colors.", say="“How many red? How many yellow? How many in all?”", ell="Point and say “red”, “yellow”, “in all” (sweep your hand round both). Frame: “There are ___ in all.”",
+        point="Add 2 groups together (last lesson): the whole is both colors.", say="“How many red? How many yellow? How many in all?”", ell="Point and say “red”, “yellow”, “in all” (sweep your hand around both). Frame: “There are ___ in all.”",
         tier2="Put real red and yellow counters on the frame and touch each one once.", watch="Saying only one part (4). Response: “That is the red part. Count the yellow too. How many in all?”",
         stuck="Revisit the last lesson: combine 2 groups on a ten frame."),
     _gd(intro="In this problem we find 1 more than 5.",

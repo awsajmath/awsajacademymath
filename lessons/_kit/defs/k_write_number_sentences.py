@@ -130,7 +130,7 @@ for p, g in zip(L["prereq"], [
         steps=["Count the red: 3.", "Keep counting the yellow: 4, 5.", "Write 5."],
         tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
         point="Count 2 groups in all: the last number we say is how many.", say="“How many red? How many yellow? How many in all?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
-        ell="Sweep both hands round both colors for “in all”. Frame: “There are ___ in all.”", tier2="Touch each counter once; give real counters to copy the row."),
+        ell="Sweep both hands around both colors for “in all”. Frame: “There are ___ in all.”", tier2="Touch each counter once; give real counters to copy the row."),
     _gd(intro="In this problem we show that 4 counters is equal to the number 4.",
         steps=["Count the counters: 1, 2, 3, 4.", "Say: “4 counters is equal to 4.”", "Write 4."],
         tools=[{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}],

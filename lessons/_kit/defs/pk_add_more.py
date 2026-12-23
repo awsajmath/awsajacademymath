@@ -113,7 +113,7 @@ L["guide"] = gdict(
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: touch each counter; stand real towers side by side; count along a track.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: more, now, in all.", point="When we add more, the group gets bigger.",
-                       ell="Pre-teach: more (put a counter in), now (point down: here, now), in all (sweep both hands round all of them).",
+                       ell="Pre-teach: more (put a counter in), now (point down: here, now), in all (sweep both hands around all of them).",
                        student="“First there were ___. Then ___ more. Now there are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Use real counters in two colors; never clear the first ones.")
 attach(L,

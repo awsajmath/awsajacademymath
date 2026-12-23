@@ -232,7 +232,7 @@ _cards("youdo", [TRI(6, 4), TRI(10, 3),
                       ["Draw the rectangle and shade half."], "“24 is the whole rectangle. The triangle is half: 12.”", [AR(4, 6)]),
                  _sup(["Make the rectangle: 2 × 24 = 48 squares.", "Put 12 squares in each row.", "Count the rows: 4."],
                       ["Bar of 48 in rows of 12: 4 rows."], "“12 × ___ = 48.”", [AR(4, 12), {"k": "multchart", "col": 12}]),
-                 _sup(["On a geoboard make the triangle: base 4, top 3 to the right.", "Put a band round the 7 by 6 rectangle. Then cut out the right triangle that is not ours.",
+                 _sup(["On a geoboard make the triangle: base 4, top 3 to the right.", "Put a band around the 7 by 6 rectangle. Then cut out the right triangle that is not ours.",
                        "Our triangle is half of a 4 by 6 rectangle: 12."],
                       ["Extend the base with a dashed line.", "Draw the 4 by 6 rectangle: half of 24 is 12."], "“The height is still at a right angle to the base line.”",
                       [AR(6, 4), GR(9, 7)])])

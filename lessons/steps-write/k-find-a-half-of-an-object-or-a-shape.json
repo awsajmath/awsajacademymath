@@ -59,7 +59,7 @@
    "Find the middle of each circle.",
    "Circle 1: draw a line up and down through the middle.",
    "Circle 2: draw a line across through the middle.",
-   "Circle 3: this line misses the middle. It is not a half.",
+   "Circle 3: draw a line on a slant through the middle.",
    "So draw 3 lines through the middle: up and down, across and on a slant."
   ],
   "why": "Every line through the middle of a circle makes 2 equal parts, so each one shows a half.",
@@ -82,8 +82,8 @@
     ["Look at the 3 circles. Point to the middle of each.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"]]}],
     ["Draw a line up and down. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"]]}],
     ["Draw a line across. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"]]}],
-    ["Look at circle 3. This line misses the middle. Not a half.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 205, 170, 205, 280, "k"]]}],
-    ["So draw a new line in circle 3. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["t", 170, 196, "?", "b", 30]]}]
+    ["Draw a line on a slant. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 124, 271, 216, 179, "r"]]}],
+    ["Now each circle shows a half in a different way.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 124, 271, 216, 179, "r"]]}]
    ],
    "w": [
     0,
@@ -96,7 +96,7 @@
     {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"]]},
     {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"]]},
     {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"]]},
-    {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 205, 170, 205, 280, "k"]]},
+    {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 124, 271, 216, 179, "r"]]},
     {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 124, 271, 216, 179, "r"]]}
    ]
   }
