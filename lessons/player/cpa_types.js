@@ -1048,6 +1048,326 @@
       `<path d="M215 168l18 18M233 168l-18 18" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>` + txt(225, 24, 'not the same size', { size: 17 });
     return svg(300, 200, s);
   }
+  /* the card's own picture, read as shapes with parts, so every step can point at its own parts:
+     fosRead gives [{lab, els, O (outline), parts: [{P: [polygons], on, c}], units}] with the points of the card; fosFit puts them where the step needs them */
+  const fosArea = P => { let a = 0; for (let i = 0; i < P.length; i++) { const p = P[i], q = P[(i + 1) % P.length]; a += p[0] * q[1] - q[0] * p[1]; } return Math.abs(a / 2); };
+  const fosMid = P => { let a = 0, x = 0, y = 0; for (let i = 0; i < P.length; i++) { const p = P[i], q = P[(i + 1) % P.length], z = p[0] * q[1] - q[0] * p[1]; a += z; x += (p[0] + q[0]) * z; y += (p[1] + q[1]) * z; } return Math.abs(a) < 1e-6 ? P[0].slice() : [x / (3 * a), y / (3 * a)]; };
+  const fosIn = (p, P) => { let r = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const a = P[i], b = P[j]; if ((a[1] > p[1]) !== (b[1] > p[1]) && p[0] < (b[0] - a[0]) * (p[1] - a[1]) / (b[1] - a[1]) + a[0]) r = !r; } return r; };
+  const fosBB = L => { const x = L.map(p => p[0]), y = L.map(p => p[1]), a = Math.min(...x), b = Math.min(...y); return { x: a, y: b, w: Math.max(...x) - a, h: Math.max(...y) - b }; };
+  const fosDS = (p, a, b) => { const dx = b[0] - a[0], dy = b[1] - a[1], l = dx * dx + dy * dy, t = l ? Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / l)) : 0; return Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy); };
+  const fosEdge = (p, P) => Math.min(...P.map((q, i) => fosDS(p, q, P[(i + 1) % P.length])));
+  const fosHalf = (P, a, b, s) => { const f = p => s * ((b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])), R = []; P.forEach((p, i) => { const q = P[(i + 1) % P.length], u = f(p), v = f(q); if (u >= 0) R.push(p); if ((u > 0 && v < 0) || (u < 0 && v > 0)) { const t = u / (u - v); R.push([p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])]); } }); return R; };
+  function fosCut(O, segs) {   // the outline cut by the lines: [[polygons of part 1], ...]
+    const A = fosArea(O), tol = Math.sqrt(A) * .012; let c = [O];
+    segs.forEach(([a, b]) => { if (Math.hypot(a[0] - b[0], a[1] - b[1]) < tol) return; c = [].concat(...c.map(P => [fosHalf(P, a, b, 1), fosHalf(P, a, b, -1)].filter(Q => Q.length > 2 && fosArea(Q) > A * .002))); });
+    const id = c.map((_, i) => i), root = i => id[i] === i ? i : root(id[i]);
+    c.forEach((P, i) => c.forEach((Q, j) => { if (j <= i || root(i) === root(j)) return;
+      if (P.some((p, z) => { const q = P[(z + 1) % P.length]; if (Math.hypot(p[0] - q[0], p[1] - q[1]) < tol * 2) return false; const m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; return fosEdge(m, Q) < tol * .5 && !segs.some(s => fosDS(m, s[0], s[1]) < tol); })) id[root(j)] = root(i); }));
+    return [...new Set(c.map((_, i) => root(i)))].map(r => c.filter((_, i) => root(i) === r));
+  }
+  const fosPart = (P, on) => { const big = P.slice().sort((a, b) => fosArea(b) - fosArea(a))[0], ar = P.map(fosArea), t = ar.reduce((a, b) => a + b, 0), m = P.map(fosMid), c = [0, 1].map(k => m.reduce((a, q, i) => a + q[k] * ar[i], 0) / t); return { P, on: !!on, a: t, c: P.some(Q => fosIn(c, Q)) ? c : fosMid(big) }; };
+  function fosPts(x) {   // the points of one svg element: {p: [...], open} or null
+    const N = k => +x.getAttribute(k) || 0, t = x.tagName.toLowerCase();
+    if (t === 'rect') { const a = N('x'), b = N('y'), w = N('width'), h = N('height'); return w && h ? { p: [[a, b], [a + w, b], [a + w, b + h], [a, b + h]], rx: N('rx') } : null; }
+    if (t === 'circle' || t === 'ellipse') { const rx = N('r') || N('rx'), ry = N('r') || N('ry'); return rx ? { round: true, p: Array.from({ length: 72 }, (_, i) => [N('cx') + rx * Math.sin(i * Math.PI / 36), N('cy') - ry * Math.cos(i * Math.PI / 36)]) } : null; }
+    if (t === 'line') return { p: [[N('x1'), N('y1')], [N('x2'), N('y2')]], open: true };
+    if (t === 'polygon' || t === 'polyline') { const v = (x.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number), p = []; for (let i = 0; i + 1 < v.length; i += 2) p.push([v[i], v[i + 1]]); return p.length > 1 ? { p, open: t === 'polyline' } : null; }
+    if (t !== 'path') return null;
+    const p = [], re = /([MLHVAQCZ])([^A-Za-z]*)/g, d = x.getAttribute('d') || ''; if (/[a-ln-ytsmlhvq]/.test(d.replace(/e-?\d/g, '')) || (d.match(/M/g) || []).length > 1) return null;
+    let m, c = [0, 0], open = true; while ((m = re.exec(d))) { const v = (m[2].match(/-?[\d.]+(?:e-?\d+)?/g) || []).map(Number), K = m[1];
+      if (K === 'Z') { open = false; continue; }
+      if (K === 'M' || K === 'L') for (let i = 0; i + 1 < v.length; i += 2) { c = [v[i], v[i + 1]]; p.push(c); }
+      else if (K === 'H') v.forEach(z => { c = [z, c[1]]; p.push(c); }); else if (K === 'V') v.forEach(z => { c = [c[0], z]; p.push(c); });
+      else { const n = K === 'A' ? 7 : K === 'Q' ? 4 : 6; for (let i = 0; i + n <= v.length; i += n) { const g = v.slice(i, i + n), e = document.createElementNS('http://www.w3.org/2000/svg', 'path'); e.setAttribute('d', `M${c.join(' ')}${K}${g.join(' ')}`); const T = e.getTotalLength(); for (let z = 1; z <= 24; z++) { const q = e.getPointAtLength(T * z / 24); p.push([q.x, q.y]); } c = g.slice(-2); p[p.length - 1] = c; } } }
+    return p.length > 1 ? { p, open } : null;
+  }
+  const fosLum = f => { const m = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(f || ''); if (!m) return /^white$/i.test(f) ? 1 : /^black$/i.test(f) ? 0 : null; const h = m[1].length === 3 ? m[1].replace(/./g, '$&$&') : m[1]; return (parseInt(h.slice(0, 2), 16) * .3 + parseInt(h.slice(2, 4), 16) * .59 + parseInt(h.slice(4), 16) * .11) / 255; };
+  function fosRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    let root = el; if (el.matches && el.matches('.ylist > li')) { const sec = el.closest('section'), lis = [...el.parentElement.children].filter(x => x.tagName.toLowerCase() === 'li'), tp = sec ? [...sec.querySelectorAll('template.ypop')][lis.indexOf(el)] : null; if (tp && tp.content) root = tp.content; }
+    const sv = [...root.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest('svg'))); if (sv.length !== 1) return null;
+    const place = x => { let f = p => p; for (let e = x; e && e !== sv[0]; e = e.parentElement) { const g = f; let h = p => p;
+      if (e.tagName.toLowerCase() === 'svg') { const vb = (e.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number), X = +e.getAttribute('x') || 0, Y = +e.getAttribute('y') || 0, w = +e.getAttribute('width'), hh = +e.getAttribute('height'); const k = vb.length === 4 && w && hh ? Math.min(w / vb[2], hh / vb[3]) : 1; h = p => vb.length === 4 ? [X + (w - vb[2] * k) / 2 + (p[0] - vb[0]) * k, Y + (hh - vb[3] * k) / 2 + (p[1] - vb[1]) * k] : [p[0] + X, p[1] + Y]; }
+      else { const tr = e.getAttribute('transform') || ''; if (tr) { const m = /^\s*translate\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)\s*(?:scale\(\s*([-\d.]+)\s*\))?\s*$/.exec(tr); if (!m) return null; const k = +m[3] || 1; h = p => [+m[1] + p[0] * k, (+m[2] || 0) + p[1] * k]; } }
+      f = p => h(g(p)); } return f; };
+    const A = (x, k) => x.getAttribute(k), none = f => !f || /^(none|transparent)$/i.test(f), texts = [], E = [];
+    for (const x of sv[0].querySelectorAll('text, rect, circle, ellipse, line, polygon, polyline, path, image, use')) { if (x.closest('defs, clipPath, marker, pattern')) continue; const tg = x.tagName.toLowerCase(); if (tg === 'image' || tg === 'use') return null; const f = place(x); if (!f) return null;
+      if (tg === 'text') { texts.push({ s: x.textContent.trim(), p: f([+A(x, 'x') || 0, (+A(x, 'y') || 0) - (+A(x, 'font-size') || 16) * .35]) }); continue; }
+      const g = fosPts(x); if (!g) { if (tg === 'path') return null; continue; } const fill = g.open && tg !== 'path' ? 'none' : A(x, 'fill') || 'black', st = A(x, 'stroke'); if (none(fill) && none(st) || /^white$/i.test(fill) && /^white$/i.test(st)) continue;
+      E.push({ p: g.p.map(f), open: g.open, round: g.round, rx: g.rx, fill: none(fill) ? 'none' : fill, st: none(st) ? '' : st, sw: +A(x, 'stroke-width') || 1, dash: A(x, 'stroke-dasharray') }); }
+    const bub = E.filter(e => !e.open && texts.some(t => t.s.length > 3 && fosIn([t.p[0] + 30, t.p[1]], e.p))).map(e => fosBB(e.p));
+    let els = E.filter(e => (e.open || !texts.some(t => fosIn(t.p, e.p))) && !bub.some(b => { const c = fosBB(e.p); return c.x > b.x - 9 && c.x + c.w < b.x + b.w + 9 && c.y > b.y - 9 && c.y < b.y + b.h + 9; }));   // the chip of a letter, a speech bubble: not a shape
+    const polys = els.filter(e => !e.open || (e.fill !== 'none' && e.p.length > 2)), big = Math.max(...polys.map(e => fosArea(e.p)), 0); if (!big) return null;
+    const G = []; polys.filter(e => fosArea(e.p) > big * .02).forEach(e => { const b = fosBB(e.p), hit = G.filter(g => g.some(z => { const q = z.b; return b.x < q.x + q.w + 1 && q.x < b.x + b.w + 1 && b.y < q.y + q.h + 1 && q.y < b.y + b.h + 1; })), n = [{ e, b }].concat(...hit); hit.forEach(g => G.splice(G.indexOf(g), 1)); G.push(n); });
+    const labs = texts.filter(t => /^[A-F]$/.test(t.s));
+    let S = G.map(g => { const P = g.map(z => z.e).sort((a, b) => els.indexOf(a) - els.indexOf(b)), bb = fosBB([].concat(...P.map(e => e.p))), own = els.filter(e => { const b = fosBB(e.p), x = b.x + b.w / 2, y = b.y + b.h / 2; return x > bb.x - 6 && x < bb.x + bb.w + 6 && y > bb.y - 24 && y < bb.y + bb.h + 6; });
+      let O = P.slice().sort((a, b) => fosArea(b.p) - fosArea(a.p))[0]; const ao = fosArea(O.p); let rest = P.filter(e => fosArea(e.p) < ao * .97 && !(e.fill !== 'none' && fosLum(e.fill) < .15));
+      const dark = e => e.st && fosLum(e.st) != null && fosLum(e.st) < .2, lines = own.filter(e => e.open && e.p.length === 2 && dark(e)).map(e => e.p), gray = own.some(e => e.open && e.p.length === 2 && fosLum(e.st) > .4), on = e => e && e.fill !== 'none' && fosLum(e.fill) != null && fosLum(e.fill) < .93;
+      const clash = L => L.some((a, i) => L.some((b, j) => i !== j && fosArea(a.p) <= fosArea(b.p) && fosIn(fosMid(a.p), b.p)));
+      let T = null; if (!rest.length ? P.length > 1 && !clash(P) : false) T = P; else if (rest.length) { const all = P.filter(e => e.fill !== 'none'); if (all.length > 1 && !clash(all) && !(O.fill === 'none')) T = all; else if (rest.length > 1 && !clash(rest) && rest.reduce((a, e) => a + fosArea(e.p), 0) > ao * .8) T = rest; }
+      let parts, units = null; if (T) { const tb = fosBB([].concat(...T.map(e => e.p))); parts = T.map(e => fosPart([e.p], on(e)));
+        if (gray) { units = parts; const sg = lines.filter(l => l), id = parts.map((_, i) => i), rt = i => id[i] === i ? i : rt(id[i]); parts.forEach((a, i) => parts.forEach((b, j) => { if (j <= i) return; a.P[0].forEach((p, z) => { const q = a.P[0][(z + 1) % a.P[0].length], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; if (fosEdge(m, b.P[0]) < 1 && !sg.some(s => fosDS(m, s[0], s[1]) < 1)) id[rt(j)] = rt(i); }); })); parts = [...new Set(id.map((_, i) => rt(i)))].map(r => fosPart([].concat(...units.filter((_, i) => rt(i) === r).map(u => u.P)), units[r].on)); }
+        if (O.fill === 'none' && fosBB(O.p).w > tb.w + 3) own.splice(own.indexOf(O), 1);   // the frame round the answer
+        if (O.fill !== 'none' && T.includes(O) || !fosBB(O.p) || Math.abs(fosBB(O.p).w - tb.w) > 3) O = null;
+        if (!O) { const q = T.length > 1 && T.every(e => e.p.length === 4 && !e.round) && Math.abs(T.reduce((a, e) => a + fosArea(e.p), 0) - tb.w * tb.h) < tb.w * tb.h * .02; O = q ? { p: [[tb.x, tb.y], [tb.x + tb.w, tb.y], [tb.x + tb.w, tb.y + tb.h], [tb.x, tb.y + tb.h]] } : null; } }
+      else { const seg = lines.slice(); rest.filter(e => on(e) || e.fill === 'none' && dark(e)).forEach(e => e.p.forEach((p, i) => { const q = e.p[(i + 1) % e.p.length], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], t = Math.sqrt(ao) * .012; if (Math.hypot(p[0] - q[0], p[1] - q[1]) > t * 2 && Math.min(fosEdge(p, O.p), fosEdge(q, O.p)) < t && fosEdge(m, O.p) > t) seg.push([p, q]); }));
+        parts = fosCut(O.p, seg).map(Q => { const pt = fosPart(Q); pt.on = rest.some(e => on(e) && fosIn(pt.c, e.p) && fosArea(e.p) > pt.a * .8); return pt; });
+        const c = fosMid(O.p), bo = fosBB(O.p), cen = parts.length > 2 && parts.every(p => Math.min(...[].concat(...p.P).map(q => Math.hypot(q[0] - c[0], q[1] - c[1]))) < bo.w * .06); const ang = p => { const a = Math.atan2(p.c[0] - c[0], c[1] - p.c[1]); return a < -1e-6 ? a + 2 * Math.PI : a; };
+        parts.sort((a, b) => cen && O.round ? ang(a) - ang(b) : Math.abs(a.c[1] - b.c[1]) > bo.h * .12 ? a.c[1] - b.c[1] : a.c[0] - b.c[0]); }
+      return { els: own, O: O ? O.p : null, parts, units, bb, segs: T ? [] : lines }; });
+    S.sort((a, b) => Math.abs(a.bb.y + a.bb.h / 2 - b.bb.y - b.bb.h / 2) > Math.min(a.bb.h, b.bb.h) * .6 ? a.bb.y - b.bb.y : a.bb.x - b.bb.x);
+    if (labs.length && labs.length === S.length) { const up = labs.every(l => S.some(s => l.p[1] < s.bb.y && Math.abs(l.p[0] - s.bb.x - s.bb.w / 2) < 12)); S.forEach(s => { s.lab = labs.slice().sort((a, b) => { const D = l => Math.abs(l.p[0] - s.bb.x - s.bb.w / 2) + Math.abs(l.p[1] - (up ? s.bb.y : s.bb.y + s.bb.h)) + ((l.p[1] < s.bb.y + s.bb.h / 2) === up ? 0 : 999); return D(a) - D(b); })[0].s; }); S.sort((a, b) => a.lab < b.lab ? -1 : 1); if (new Set(S.map(s => s.lab)).size !== S.length) return null; }
+    else if (labs.length) return null;
+    if (S.length > 1 && !labs.length && S.every(s => s.els.some(e => e.round) && s.parts.length === 1)) { const bb = fosBB([].concat(...S.map(s => [].concat(...s.els.map(e => e.p))))); S = [{ els: [].concat(...S.map(s => s.els)), O: null, parts: S.map(s => fosPart([s.els.filter(e => e.round).sort((a, b) => fosArea(a.p) - fosArea(b.p))[0].p], s.els.filter(e => e.round).length > 1)), units: null, bb, segs: [], things: true }]; }   // balls: each one is a part
+    return S.length > 4 || S.some(s => s.parts.length > 18) ? null : S;
+  }
+  // a shape moved and scaled into a box
+  function fosFit(s, x, y, w, h) {
+    const b = fosBB([].concat(...s.els.map(e => e.p))), k = Math.min(w / b.w, h / b.h), X = x + (w - b.w * k) / 2 - b.x * k, Y = y + (h - b.h * k) / 2 - b.y * k, f = p => [X + p[0] * k, Y + p[1] * k], pt = q => Object.assign({}, q, { P: q.P.map(P => P.map(f)), c: f(q.c), a: q.a * k * k });
+    return Object.assign({}, s, { k, f, els: s.els.map(e => Object.assign({}, e, { p: e.p.map(f), rx: (e.rx || 0) * k })), O: s.O && s.O.map(f), parts: s.parts.map(pt), units: s.units && s.units.map(pt), segs: s.segs.map(q => q.map(f)), bb: { x: X + b.x * k, y: Y + b.y * k, w: b.w * k, h: b.h * k } });
+  }
+  const fosN = v => Math.round(v * 10) / 10, fosD = (P, open) => 'M' + P.map(p => `${fosN(p[0])} ${fosN(p[1])}`).join('L') + (open ? '' : 'Z');
+  const fosPoly = (P, a) => `<path d="${P.map(p => fosD(p)).join('')}" ${a}/>`;
+  const fosRR = (e) => { const [a, b, c, d] = e.p, r = Math.min(e.rx, 40); return `M${fosN(a[0] + r)} ${fosN(a[1])}H${fosN(b[0] - r)}Q${fosN(b[0])} ${fosN(b[1])} ${fosN(b[0])} ${fosN(b[1] + r)}V${fosN(c[1] - r)}Q${fosN(c[0])} ${fosN(c[1])} ${fosN(c[0] - r)} ${fosN(c[1])}H${fosN(d[0] + r)}Q${fosN(d[0])} ${fosN(d[1])} ${fosN(d[0])} ${fosN(d[1] - r)}V${fosN(a[1] + r)}Q${fosN(a[0])} ${fosN(a[1])} ${fosN(a[0] + r)} ${fosN(a[1])}Z`; };
+  const fosEl = e => { const thin = e.open && fosLum(e.st) > .4; return `<path d="${e.rx ? fosRR(e) : fosD(e.p, e.open)}" fill="${e.fill}"${e.st ? ` stroke="${e.st}" stroke-width="${thin ? 1.6 : Math.max(3, Math.min(e.sw * 1.2, 9))}" stroke-linejoin="round" stroke-linecap="round"` : ''}${e.dash ? ' stroke-dasharray="11 8"' : ''}/>`; };
+  const fosRing = (x, y, r, col) => `<path d="M${fosN(x - r)} ${fosN(y)}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z" fill="#fff" stroke="${col || GOLD}" stroke-width="2.5"/>`;
+  const fosTick = (x, y, z, col) => `<path d="M${fosN(x - z)} ${fosN(y)}l${fosN(z * .7)} ${fosN(z * .8)}l${fosN(z * 1.3)} ${fosN(-z * 1.6)}" fill="none" stroke="${col || '#1B5E20'}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const fosCross = (x, y, z) => `<path d="M${fosN(x - z)} ${fosN(y - z)}L${fosN(x + z)} ${fosN(y + z)}M${fosN(x + z)} ${fosN(y - z)}L${fosN(x - z)} ${fosN(y + z)}" fill="none" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>`;
+  // the outline of a part that is made of several pieces: only the edges no other piece shares
+  const fosOut = P => P.length === 1 ? fosD(P[0]) : P.map((Q, i) => Q.map((a, z) => { const b = Q[(z + 1) % Q.length], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; return Math.hypot(a[0] - b[0], a[1] - b[1]) < .01 || P.some((R, j) => j !== i && fosEdge(m, R) < .8) ? '' : fosD([a, b], true); }).join('')).join('');
+  // the chord of the outline on a straight line through q: 'v' up and down, 'h' across
+  function fosChord(O, dir, q) { const far = 9999, a = dir === 'v' ? [q, -far] : [-far, q], c = dir === 'v' ? [q, far] : [far, q], cut = fosHalf(O, a, c, 1).filter(p => Math.abs(p[dir === 'v' ? 0 : 1] - q) < .01), z = dir === 'v' ? 1 : 0; if (cut.length < 2) return null; const v = cut.map(p => p[z]), lo = Math.min(...v), hi = Math.max(...v); return dir === 'v' ? [[q, lo], [q, hi]] : [[lo, q], [hi, q]]; }
+  // two parts laid one on the other: b turned (or flipped) the way that fits a best; {A, B, same}
+  function fosLay(p, q, O) {
+    const flat = z => [].concat(...z.P), A = z => flat(z).map(v => [v[0] - z.c[0], v[1] - z.c[1]]), a = p.P.map(P => P.map(v => [v[0] - p.c[0], v[1] - p.c[1]])), b0 = q.P.map(P => P.map(v => [v[0] - q.c[0], v[1] - q.c[1]])), size = Math.sqrt(p.a), same = Math.abs(p.a - q.a) < .05 * Math.max(p.a, q.a);
+    const turn = (P, d, f) => { const c = Math.cos(d), s = Math.sin(d); return P.map(v => { const x = f ? -v[0] : v[0]; return [x * c - v[1] * s, x * s + v[1] * c]; }); };
+    const err = (d, f) => { const L = [].concat(...b0.map(P => turn(P, d, f))); return L.reduce((t, v) => t + Math.min(...a.map(P => fosEdge(v, P))), 0) / L.length + [].concat(...a).reduce((t, v) => t + Math.min(...b0.map(P => fosEdge(v, turn(P, d, f)))), 0) / flat(p).length; };
+    let best = [err(0, 0), 0, 0]; if (same && best[0] > size * .03) for (const f of [0, 1]) for (let d = 0; d < 24; d++) { const e = err(d * Math.PI / 12, f); if (e < best[0] - size * .01) best = [e, d * Math.PI / 12, f]; }
+    const hub = !same && p.P.concat(q.P).some(P => P.length > 6) && [].concat(...p.P).find(v => [].concat(...q.P).some(u => Math.hypot(u[0] - v[0], u[1] - v[1]) < .5) && O && Math.hypot(v[0] - O[0], v[1] - O[1]) < size * .25);
+    if (hub) { const dir = z => Math.atan2(z.c[1] - hub[1], z.c[0] - hub[0]), t = dir(p) - dir(q), c = Math.cos(t), s = Math.sin(t); return { A: p.P.map(P => P.map(v => [v[0] - hub[0], v[1] - hub[1]])), B: q.P.map(P => P.map(v => { const x = v[0] - hub[0], y = v[1] - hub[1]; return [x * c - y * s, x * s + y * c]; })), same }; }   // slices of a circle: point on point
+    let B = b0.map(P => turn(P, best[1], best[2])); if (!same) { const u = fosBB([].concat(...a)), v = fosBB([].concat(...B)); B = B.map(P => P.map(z => [z[0] + u.x - v.x, z[1] + u.y + u.h - v.y - v.h])); }
+    return { A: a, B, same };
+  }
+  const FOS_ON = '#8fc3ea', FOS_NUM = '#6E4300';
+  /* one picture: M = {S: shapes, text}; o = {num: {shape: {part: text}}, chk: {shape: [parts]}, fill: {shape: [parts]}, bare: shapes drawn with no shading, lines: {shape: [[a, b] ...]}, fold, regions,
+     tour: [{s, p | u | all}], new: number of the last things that came in this step, facts: [...], pair: {...}, frac: {n, d}, ans, ver: {shape: {ok, cap}}, ring: [shapes], slots} */
+  function fosScene(M, o) {
+    const S = M.S, many = S.length > 1, W = 740, slots = o.slots || {}, side = slots.facts || slots.pair || slots.frac || slots.ans || slots.model; let s = '', H = 350; const pos = [];
+    const wide = !many && S[0].bb.w > 2.1 * S[0].bb.h;
+    if (many) { const n = S.length, cw = W / n, sh = slots.pair ? 150 : n > 2 ? 170 : 200; S.forEach((q, i) => pos.push(fosFit(q, i * cw + 16, 12, cw - 32, sh))); H = 12 + sh + (S[0].lab ? 42 : 8) + (slots.pair ? 100 : 0) + (slots.ver ? 86 : 0) + (slots.ans || slots.frac ? 84 : 0) + 8; }
+    else if (!side) pos.push(fosFit(S[0], 40, 10, 660, wide ? 240 : 330)), H = wide ? 260 : 350;
+    else if (wide) { pos.push(fosFit(S[0], 30, 10, 680, 165)); H = 350; } else pos.push(fosFit(S[0], 16, 10, slots.pair || slots.model ? 350 : 390, 330));
+    let over = '';
+    pos.forEach((q, i) => {
+      const L = (o.lines && o.lines[i] || []).map(l => l.map(q.f)), bare = o.bare, parts = o.parts && o.parts[i] ? o.parts[i].map(p => Object.assign({}, p, { P: p.P.map(P => P.map(q.f)), c: q.f(p.c), a: p.a * q.k * q.k })) : q.parts; q.now = parts;
+      q.els.forEach(e => { s += fosEl(bare && e.fill !== 'none' ? Object.assign({}, e, { fill: '#fff' }) : e); });
+      const f = (o.fill && o.fill[i]) || []; q.fo = '';
+      f.forEach((k, z) => { const t = parts[k]; if (!t) return; const g = fosPoly(t.P, `fill="${o.pale && o.pale[i] && o.pale[i].includes(k) ? '#CFE3F5' : FOS_ON}" stroke="none"`) + `<path d="${fosOut(t.P)}" fill="none" stroke="${INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`; q.fo += o.newFill != null && z >= o.newFill ? fdpAt(z - o.newFill, g) : g; });
+      s += q.fo; if (f.length) q.segs.forEach(l => { s += `<path d="${fosD(l, true)}" fill="none" stroke="${INK}" stroke-width="3.6"/>`; }); if (f.length && q.O && !M.things) s += fosPoly([q.O], `fill="none" stroke="${INK}" stroke-width="4" stroke-linejoin="round"`);
+      L.forEach(l => { s += `<path d="${fosD(l, true)}" fill="none" stroke="${o.ansLine ? BLUE : INK}" stroke-width="${o.ansLine ? 6 : 4.5}" stroke-linecap="round"${o.fold ? ' stroke-dasharray="11 9"' : ''}/>`; });
+      if (o.hot && o.hot[i]) o.hot[i].forEach(l => { const g = l.map(q.f); s += `<path d="${fosD(g, true)}" fill="none" stroke="${GOLD}" stroke-width="7" stroke-linecap="round"/>`; });
+    });
+    const spotOf = (q, p) => { const m = [].concat(...p.P), b = fosBB(m); return { r: Math.max(10, Math.min(21, Math.min(b.w, b.h) * .36, p.P.length === 1 ? fosEdge(p.c, p.P[0]) * .92 : 99)), b }; };
+    const tour = o.tour || [], seen = {}; tour.forEach((t, i) => { (Array.isArray(t) ? t : [t]).forEach(z => { const q = pos[z.s || 0]; let b; if (z.u != null) { b = fosBB([].concat(...z.u.map(k => [].concat(...q.units[k].P)))); z.u.forEach(k => { seen[`${z.s || 0}u${k}`] = i; }); } else if (z.p != null) { const p = q.now[z.p]; if (!p) return; b = fosBB([].concat(...p.P)); seen[`${z.s || 0}p${z.p}`] = i; } else b = z.box ? (B => ({ x: Math.min(B[0][0], B[1][0]) - 8, y: Math.min(B[0][1], B[1][1]) - 8, w: Math.abs(B[0][0] - B[1][0]) + 16, h: Math.abs(B[0][1] - B[1][1]) + 16 }))(z.box.map(q.f)) : q.bb; s += fdpG(i, b.x, b.y, b.w, b.h); }); });
+    const put = (i, key, g) => { over += seen[key] != null ? fdpAt(seen[key], g) : g; }; 
+    pos.forEach((q, i) => { const N = o.num && o.num[i], C = o.chk && o.chk[i];
+      if (o.un && o.un[i]) q.units.forEach((u, k) => { const r = spotOf(q, u); put(i, `${i}u${k}`, txt(u.c[0], u.c[1] + 1, k + 1, { size: Math.min(24, r.r * 1.3), fill: FOS_NUM })); });
+      if (N) Object.keys(N).forEach(k => { const p = q.now[k]; if (!p) return; const r = spotOf(q, p).r, y = p.c[1]; put(i, `${i}p${k}`, (o.plain ? '' : fosRing(p.c[0], y, r)) + txt(p.c[0], y + 1, N[k], { size: o.plain ? 36 : r * 1.25, fill: FOS_NUM })); });
+      if (C) C.forEach(k => { const p = q.now[k]; if (p) put(i, `${i}p${k}`, fosTick(p.c[0], p.c[1], Math.min(16, spotOf(q, p).r))); }); });
+    s += over;
+    if (many) { const cw = W / S.length; let y = (slots.pair ? 150 : S.length > 2 ? 170 : 200) + 12;
+      if (S[0].lab) { S.forEach((q, i) => { s += txt((i + .5) * cw, y + 24, q.lab, { size: 28, w: 800, fill: o.ring && o.ring.includes(i) ? BLUE : INK }); }); y += 42; }
+      if (slots.pair) { if (o.pair) S.forEach((q, i) => { const g = fosPair(pos[i].now, { lay: true }, (i + .5) * cw, y + 50, cw - 40, 88); s += g; }); y += 100; }
+      if (slots.ver) { S.forEach((q, i) => { const v = o.ver && o.ver[i]; if (!v) return; const x = (i + .5) * cw, cap = v.cap || []; s += (v.ok == null ? '' : v.ok ? fosTick(x, y + 14, 13, GREEN) : fosCross(x, y + 14, 11)); cap.forEach((c, z) => { s += txt(x, y + 45 + z * 25, c, { size: S.length > 3 ? 20 : 23, w: 600 }); }); }); y += 86; }
+      if (o.ring) o.ring.forEach(i => { const q = pos[i], z = 10; s += `<path d="M${fosN(q.bb.x - z)} ${fosN(q.bb.y - z)}H${fosN(q.bb.x + q.bb.w + z)}V${fosN(q.bb.y + q.bb.h + z)}H${fosN(q.bb.x - z)}Z" fill="none" stroke="${BLUE}" stroke-width="5" stroke-linejoin="round"/>`; });
+      if (o.ans) s += o.ans.d ? fdpFr(W / 2, y + 44, o.ans.n, o.ans.d, { size: 34, top: BLUE, bot: BLUE }) : txt(W / 2, y + 34, o.ans.t, { size: 32, fill: BLUE, w: 800 });
+      return svg(W, H, s); }
+    if (side) { const blocks = [], nf = slots.facts || 0, fz = t => t.length > 21 ? 23 : 28, A = o.ans && o.ans.t, fw = Math.max(slots.factW || 0, slots.ans ? slots.ans * 20 : 0) + 24;   // each block keeps its place from the first step to the last
+      const facts = (x, y, l) => (o.facts || []).slice(-nf).map((t, i) => { const m = /^(\d+ ÷ \d+ =) (\d+)$/.exec(t), Y = y + l / 2 + i * l; return m ? txt(x + 34, Y, m[1], { size: 28, w: 700, anchor: 'end' }) + txt(x + 44, Y, m[2], { size: 28, w: 700, anchor: 'start' }) : txt(x, Y, t, { size: fz(t), w: 700 }); }).join(''), ans = (x, y) => A ? txt(x, y, A, { size: Math.min(34, (wide ? 440 : 520) / A.length), fill: BLUE, w: 800 }) : '';
+      if (wide) { if (nf || slots.ans) blocks.push({ w: fw, d: x => facts(x, 262 - (nf * 36 + (slots.ans ? 48 : 0)) / 2, 36) + ans(x, 262 - (nf * 36 + 48) / 2 + nf * 36 + 26) }); }
+      else if (nf) blocks.push({ h: nf * 38, d: (x, y) => facts(x, y - nf * 19, 38) });
+      if (slots.model) blocks.push({ h: 185, w: 280, d: (x, y) => o.model ? fosModel(o.model, x, y + 7) : '' });
+      if (slots.pair) blocks.push({ h: 150, w: slots.frac ? 215 : 270, d: (x, y) => o.pair ? fosPair(pos[0].now, o.pair, x, y, wide && slots.frac ? 215 : 270, 105) : '' });
+      if (slots.frac) blocks.push({ h: 130, w: 250, d: (x, y) => o.frac ? fosFrame(o.frac, x, y, M.what) : '' });
+      if (!wide && slots.ans) blocks.push({ h: 56, d: (x, y) => ans(x, y + 1) });
+      if (wide) { const tw = blocks.reduce((a, b) => a + b.w, 0), gap = Math.max(0, Math.min(50, (730 - tw) / (blocks.length + 1))), k = Math.min(1, 730 / tw); let x = (W - tw * k - gap * (blocks.length - 1)) / 2; blocks.forEach(b => { s += b.d(x + b.w * k / 2, 262); x += b.w * k + gap; }); }
+      else { const th = blocks.reduce((a, b) => a + b.h, 0), gap = Math.max(0, Math.min(24, (340 - th) / (blocks.length + 1))), k = Math.min(1, 340 / th); let y = 175 - (th * k + gap * (blocks.length - 1)) / 2; blocks.forEach(b => { s += b.d(570, y + b.h * k / 2); y += b.h * k + gap; }); } }
+    return svg(W, H, s);
+  }
+  // two parts side by side (part 1, part 2, = or ≠) or laid one on the other
+  function fosPair(parts, o, x, y, w, h) {
+    const A = parts.slice().sort((a, b) => a.a - b.a), i = o.a != null ? o.a : parts.indexOf(A[0]), eq = A[A.length - 1].a - A[0].a < .06 * A[A.length - 1].a, j = o.b != null ? o.b : eq ? (i ? 0 : 1) : parts.indexOf(A[A.length - 1]); if (!parts[i] || !parts[j] || i === j) return '';
+    const bo = fosBB([].concat(...parts.map(z => [].concat(...z.P)))), g = fosLay(parts[i], parts[j], [bo.x + bo.w / 2, bo.y + bo.h / 2]), col = p => p.on ? FOS_ON : '#fff', st = `stroke="${INK}" stroke-width="3" stroke-linejoin="round"`, all = [].concat(...g.A, ...g.B), bb = fosBB(all), at = (P, k, X, Y) => P.map(Q => Q.map(v => [X + v[0] * k, Y + v[1] * k]));
+    const draw = (P, a) => P.length > 1 ? fosPoly(P, a.replace(/stroke="[^"]*"/, 'stroke="none"')) + `<path d="${fosOut(P)}" ${a.replace(/fill="[^"]*"/, 'fill="none"')} stroke-linecap="round"/>` : fosPoly(P, a);
+    if (o.lay) { const k = Math.min(1.3, w / bb.w, h / bb.h), X = x - (bb.x + bb.w / 2) * k, Y = y - (bb.y + bb.h / 2) * k; const [big, sm] = fosBB([].concat(...g.B)).w * fosBB([].concat(...g.B)).h >= fosBB([].concat(...g.A)).w * fosBB([].concat(...g.A)).h ? [g.B, g.A] : [g.A, g.B];
+      return draw(at(big, k, X, Y), `fill="#fff" ${st}`) + draw(at(sm, k, X, Y), `fill="#F3C64B" fill-opacity=".55" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 6" stroke-linejoin="round"`); }
+    const a = fosBB([].concat(...g.A)), b = fosBB([].concat(...g.B)), mx = w / 2 - 26, k = Math.min(1.2, mx / Math.max(a.w, b.w), h / Math.max(a.h, b.h)), one = (P, bx, cx, p) => draw(at(P, k, cx - (bx.x + bx.w / 2) * k, y - 10 + h / 2 - (bx.y + bx.h) * k), `fill="${col(p)}" ${st}`);
+    const wa = a.w * k, wb = b.w * k, tot = wa + wb + 56, xa = x - tot / 2 + wa / 2, xb = x + tot / 2 - wb / 2, lab = (cx, t) => txt(cx, y + h / 2 + 12, t, { size: 23, w: 600 });
+    const far = Math.max(0, 72 - Math.min(wa, wb)) / 2; 
+    return (o.show !== 2 ? one(g.A, a, xa - far, parts[i]) + lab(xa - far, `part ${i + 1}`) : '') + (o.show !== 1 ? one(g.B, b, xb + far, parts[j]) + lab(xb + far, `part ${j + 1}`) : '') + (o.sym ? txt(x + (wa - wb) / 2, y - 10 + h / 2 - Math.max(a.h, b.h) * k / 2, o.sym, { size: 38, w: 800, fill: o.sym === '=' ? GREEN : RED }) : '');
+  }
+  function fosFrame(f, x, y, what) {
+    const c = f.ans ? BLUE : INK, X = x - 72, one = (v, yy, lab) => (v == null || v === '' ? `<path d="M${X - 22} ${yy - 22}h44v44h-44Z" fill="#fff" stroke="${MUTE}" stroke-width="2.5" stroke-dasharray="6 5"/>` : txt(X, yy + 1, v, { size: 46, fill: c, w: 800 })) + txt(X + 42, yy + 1, lab, { size: 24, w: 600, anchor: 'start' });
+    return one(f.n, y - 34, f.top || (what || 'shaded') + ' parts') + `<path d="M${X - 30} ${y}H${X + 30}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/>` + one(f.d, y + 34, 'equal parts');
+  }
+  // what the words look like: "1 half": 2 equal parts, 1 shaded
+  function fosModel(m, x, y) { const w = 230, h = 90, d = m.d, X = x - w / 2, Y = y - 50; let s = ''; for (let k = 0; k < d; k++) s += `<path d="M${fosN(X + k * w / d)} ${Y}h${fosN(w / d)}v${h}h${fosN(-w / d)}Z" fill="${k < m.n ? '#F3C64B' : '#fff'}" stroke="${INK}" stroke-width="3"/>` + txt(X + (k + .5) * w / d, Y + h / 2 + 1, k + 1, { size: 24, fill: FOS_NUM }); return s + txt(x, Y - 22, m.t, { size: 25 }) + txt(x, Y + h + 24, `${d} equal parts, ${m.n} shaded`, { size: 22, w: 600 }); }
+  const FOS_W = { one: 1, two: 2, three: 3, four: 4, a: 1 };
+  /* the written steps acted out: what each step's words count, compare, write, draw or shade, kept to the end; the answer only on the last step, in blue */
+  function fosPlan(M, all) {
+    const S = M.S, many = S.length > 1, T = all.join(' '), out = [], st = { num: {}, chk: {}, fill: {}, facts: [], ver: {}, frac: null, pair: null, lines: {}, parts: {}, un: {} }, one0 = S[0];
+    const parts = i => st.parts[i] || S[i].parts, idx = i => parts(i).map((_, k) => k), split = !many && one0.parts.length === 1 && !M.things && !!one0.O;
+    const shadeAll = all.some(s => /^(?:So )?(?:Shade|Color|Stop)\b|\bshade \d+(?: parts)?\.$|: shade \d/.test(s)) && (M.kind === 'shade' || M.kind === 'whole' || split), onOf = i => idx(i).filter(k => (!shadeAll || M.kind === 'whole') && parts(i)[k].on || (st.fill[i] || []).includes(k));
+    const uneq = i => { const a = parts(i).map(p => p.a); return a.length > 1 && Math.max(...a) - Math.min(...a) > .06 * Math.max(...a); }, what = /colou?r/.test(T) && !/shad/.test(T) ? 'colored' : /circled/.test(T) ? 'circled' : 'shaded'; M.what = what;
+    const pick = all.some(s => /^\d+\/\d+: .*\b(?:Yes|No)\.$/.test(s)), useFrac = !pick && /numerator|denominator|on the bottom|on top\b|on the top|at the bottom|Write \d+ over|bottom number|top number/i.test(T) && !many && !/^(?:.*)circle (?:No|Yes)\b/.test(all[all.length - 1]);
+    const label = s => { let m = /\b([A-F])(?:'s|’s)?(?=[:.,?]|\s+(?:has|on|in|is|parts)\b|\s*$)/.exec(s.replace(/^(?:So )?A (?:third|fourth|half|fraction|quarter|thin)\b/, '')); if (m && S.some(q => q.lab === m[1])) return S.findIndex(q => q.lab === m[1]); if (!many) return -1; const L = s.toLowerCase(); m = /\bali's\b|\bthe first shape\b/.exec(L) ? 0 : /\bmona's\b|\bthe (?:second|next) shape\b/.exec(L) ? 1 : -1; return m; };
+    const grid = i => { const q = S[i].units || parts(i); if (q.length < 9) return null; const ys = [...new Set(q.map(u => Math.round(u.c[1])))], xs = [...new Set(q.map(u => Math.round(u.c[0])))]; return ys.length > 1 && xs.length > 1 && xs.length * ys.length === q.length ? ys.map(y => q.map((_, k) => k).filter(k => Math.round(q[k].c[1]) === y)) : null; };
+    const setNum = (i, L, f) => { st.num[i] = {}; L.forEach((k, z) => { st.num[i][k] = f ? f(z, k) : z + 1; }); st.chk[i] = []; }, tourP = (i, L) => L.map(k => ({ s: i, p: k }));
+    const fact = (key, t) => { const f = st.facts.find(z => z[0] === key); if (f) f[1] = t; else st.facts.push([key, t]); };
+    const shade = (i, to) => { const had = st.fill[i] || [], free = idx(i).filter(k => !had.includes(k) && !(M.kind === 'whole' && parts(i)[k].on)), add = free.slice(0, Math.max(0, to - had.length)); st.fill[i] = had.concat(add); st.newFill = had.length; return add; };
+    const chord = (d, f) => { const b = fosBB(one0.O); return fosChord(one0.O, d, d === 'v' ? b.x + b.w * f : b.y + b.h * f); };
+    const addLines = L => { st.lines[0] = (st.fold ? [] : st.lines[0] || []).concat(L.filter(Boolean)); st.fold = false; st.parts[0] = fosCut(one0.O, st.lines[0]).map(q => fosPart(q)).sort((a, b) => Math.abs(a.c[1] - b.c[1]) > fosBB(one0.O).h * .1 ? a.c[1] - b.c[1] : a.c[0] - b.c[0]); st.num = {}; };
+    const eqW = s => /\?\s*$/.test(s) ? null : /\bdifferent sizes?\b|\bbigger\? Yes|\bnot (?:the same|equal|match)|\bNo\b|is bigger|\bunequal\b|do not match|≠|is small\b/i.test(s) ? false : /same size|match|\bequal\b|\bYes\b|fits/i.test(s) ? true : null;
+    const pw = /part (\d) ≠ part (\d)/.exec(T); let cur = 0;
+    all.forEach((s, i) => {
+      const last = i === all.length - 1; st.tour = []; st.newFill = null; st.hot = null; st.ans = null; st.ring = null; st.ansLine = false; let hit = false; const next = all.slice(i + 1).join(' ');
+      const num = v => +v || FOS_W[String(v).toLowerCase()] || 0;
+      if (last) fosEnd();
+      else if (many) {
+        const l = label(s), eachS = /\beach (?:shape|square|circle|cake|bar)\b|\bthe other shapes\b|^Check the parts are all|^Look at the 2 parts/i.test(s) && l < 0;
+        if (l >= 0) cur = l; else if (/^\s*(?:Do the next|Count the parts in the next)/.test(s)) cur = 1;
+        const go = eachS ? S.map((_, z) => z).filter(z => !/the other/i.test(s) || z > 0) : l >= 0 || /^(?:Are|Is|It|No\b|Yes\b|Shade|Color|\d of|The numerator)/.test(s) ? [cur] : null;
+        if (shadeAll && go && !eachS) { const m = /shade (?:any )?(\d)/i.exec(s); if (/Count|count/.test(s)) { setNum(cur, idx(cur)); st.tour = tourP(cur, idx(cur)); } if (m && !/^The numerator/.test(s)) { st.num[cur] = {}; const a = shade(cur, +m[1]); st.tour = tourP(cur, a); a.forEach((k, z) => { st.num[cur][k] = z + 1; }); } hit = st.tour.length > 0; if (!hit) st.tour = [{ s: cur }]; }
+        else if (go) { go.forEach(z => { const sh = /shaded|colored/i.test(s) && !/shaded and white|look at the shaded part/i.test(s), cn = /\b(?:parts|squares|rhombuses|strips)\b/i.test(s);
+            if (sh && !/\d (?:equal )?parts|parts in [A-F]: \d/.test(s)) { st.num[z] = {}; st.chk[z] = []; const L = onOf(z); L.forEach((k, y) => { st.num[z][k] = y + 1; }); st.tour = st.tour.concat(tourP(z, L)); }
+            else if (cn || eachS) { setNum(z, idx(z)); st.tour = st.tour.concat(tourP(z, idx(z))); if (sh) st.chk[z] = []; }
+            else { st.tour.push({ s: z }); const h = /\bline\b|\bcut\b/i.test(s) && S[z].segs.length ? S[z].segs : null; if (h) st.hot = { [z]: h }; } });
+          if (!eachS || /the other/i.test(s)) go.forEach(z => { const v = vOf(s); if (v != null || capOf(s).length && !eachS) { const was = st.ver[z]; if (v != null || !was) st.ver[z] = { ok: v, cap: capOf(s, v, z).length ? capOf(s, v, z) : was ? was.cap : [] }; } }); }
+        else st.tour = S.map((_, z) => ({ s: z }));
+      } else single();
+      if (!last && !st.tour.length && !hit) st.tour = many ? S.map((_, z) => ({ s: z })) : [{ s: 0 }];
+      if (st.tour.length > 18) st.tour = [{ s: cur }];
+      out.push(Object.assign({}, st, { num: JSON.parse(JSON.stringify(st.num)), chk: JSON.parse(JSON.stringify(st.chk)), fill: JSON.parse(JSON.stringify(st.fill)), facts: st.facts.map(f => f[1]), ver: Object.assign({}, st.ver), frac: useFrac || st.frac ? Object.assign({ n: null, d: null }, st.frac) : null, pair: st.pair && Object.assign({}, st.pair), lines: Object.assign({}, st.lines), parts: Object.assign({}, st.parts), un: Object.assign({}, st.un) }));
+
+      function single() {
+        const P = idx(0), g = grid(0), n = P.length; let m;
+        if ((m = /^(\d+)\/(\d+): .*\b(Yes|No)\.$/.exec(s))) { fact(m[0].slice(0, 3), `${m[1]}/${m[2]}: ${m[3].toLowerCase()}`); st.tour = /white/.test(s) ? tourP(0, P.filter(k => !onOf(0).includes(k))) : /shaded/.test(s) ? tourP(0, onOf(0)) : tourP(0, P); return; }   // the choices, one by one
+        // draw or fold a line
+        if (split || S[0].units && one0.parts.length === 1) {
+          if (/^Fold\b/i.test(s) && !(st.lines[0] && !st.fold)) { st.lines[0] = [chord('v', .5)]; st.fold = true; st.tour = [{ s: 0, box: st.lines[0][0] }]; return; }
+          if (/^(?:Open it|The fold goes|Find the middle|Use a ruler\.? *$)/i.test(s)) { if (!st.lines[0]) { st.lines[0] = [chord('v', .5)]; st.fold = true; } st.tour = [{ s: 0, box: st.lines[0][0] }]; return; }
+          if (/^(?:The 2 sides match|Do the (?:arms|2 sides)|The 2 parts are the same)/i.test(s) && st.lines[0]) { const c = fosCut(one0.O, st.lines[0]).map(q => fosPart(q)).sort((a, b) => a.c[0] - b.c[0]); st.parts[0] = c; st.tour = tourP(0, [0, 1]); st.pair = { a: 0, b: 1, sym: '=' }; return; }
+          if ((m = /\bDraw (?:a|the|1|2|lines?)\b.*?(?:\bline|\bsquare|L shapes|every)/i.exec(s))) { const G = S[0].units, b = fosBB(one0.O);
+            if (G) { const xs = [...new Set(G.map(u => Math.round(u.c[0])))].length, cw = b.w / xs, ap = +(/(\d) columns/.exec(s) || [])[1];
+              if (ap) { const L = []; for (let z = ap; z < xs; z += ap) L.push(fosChord(one0.O, 'v', b.x + z * cw)); st.un = {}; addLines(L); st.tour = L.map(l => ({ s: 0, box: l })); return; }
+              const p = (c, r) => [b.x + c * cw, b.y + r * cw]; st.un = {}; if (/ by /.test(s)) { addLines([[p(2, 0), p(2, 2)]]); st.tour = [{ s: 0, box: [p(2, 0), p(2, 2)] }]; setNum(0, [0], () => 4); return; }
+              const L = [[p(3, 1), p(3, 2)], [p(3, 1), p(5, 1)], [p(5, 0), p(5, 1)]]; addLines(L); st.tour = L.map(l => ({ s: 0, box: l })); return; }
+            const L = /of each part/i.test(s) ? [chord('v', .25), chord('v', .75)] : /^Draw 2 lines/i.test(s) ? [chord('v', 1 / 3), chord('v', 2 / 3)] : /\bacross\b/i.test(s) && !/\bor\b/.test(s) ? [chord('h', .5)] : [chord('v', .5)];
+            addLines(L); st.tour = L.map(l => ({ s: 0, box: l })); return; }
+          if ((m = /(\d+) ÷ (\d+) = (\d+)/i.exec(s))) { fact('div', `${m[1]} ÷ ${m[2]} = ${m[3]}`); fact('div2', `${m[3]} squares in each`); st.tour = [{ s: 0 }]; return; }
+          if (/^Count each part/i.test(s)) { const v = [...s.matchAll(/\d+/g)].map(z => +z[0]); setNum(0, idx(0), z => v[z]); st.tour = tourP(0, idx(0)); return; }
+          if (/^Space the lines/i.test(s)) { st.tour = tourP(0, idx(0)); return; } }
+        if (/^Count the squares in each part/i.test(s)) { const v = [...s.matchAll(/\d+/g)].map(z => +z[0]); setNum(0, P, z => v[z]); st.tour = tourP(0, P); return; }
+        if (/^Count the squares/i.test(s) && S[0].units && !/shaded/.test(s)) { st.un[0] = true; st.tour = (g || S[0].units.map((_, k) => [k])).map(r => ({ s: 0, u: r })); return; }
+        // the fraction, written part by part
+        const D = (useFrac || /\d\/\d/.test(all[all.length - 1])) && (/(\d+) (?:on|at) the bottom|(\d+) as the denominator|(\d+) below|(\d+)[^.]*\. That is the (?:denominator|bottom number)|\bbottom number (\d+)|(\d+) is the denominator|over (\d+)|denominator(?: \(bottom number\))?(?: is|:)? (\d+)|\bWrite (\d+) parts/i.exec(s) || []).slice(1).find(Boolean), N = (useFrac || /\d\/\d/.test(all[all.length - 1])) && (/(\d+) on (?:the )?top\b|(\d+) at the top|(\d+) as the numerator|(\d+)[^.]*\. That is the (?:numerator|top number)|\btop number (\d+)|(\d+) is the numerator|Write (\d+) over|numerator(?: \(top number\))?(?: is|:)? (\d+)|\bWrite (\d+) (?:shaded|circled)/i.exec(s) || []).slice(1).find(Boolean);
+        if (useFrac && (D || N)) { st.frac = Object.assign({}, st.frac); if (D) st.frac.d = D; if (N) st.frac.n = N; }
+        // shade, one part at a time
+        if (shadeAll && ((m = /^(?:Shade|Color)\b(?: any| those| just| only)? (\d|the|one)/i.exec(s)) || (m = /: shade (\d+) parts?\.$/i.exec(s)) && !/\bShade\b/.test(next))) { const had = (st.fill[0] || []).length, k = num(m[1]), to = /more/.test(s) ? had + k : /those/.test(s) ? 99 : k, a = shade(0, to), all1 = st.fill[0]; if (a.length) { setNum(0, all1); st.tour = tourP(0, a); if (/one fourth/.test(s)) fact('sh', '1 fourth'); if (/two fourths, three/.test(s)) fact('sh', '3 fourths'); return; } }
+        if (/^Stop at/i.test(s)) { st.tour = tourP(0, onOf(0)); return; }
+        // the line on the card
+        if (/\bdashed line|slant line|^Look at the line/i.test(s) && one0.segs.length) { st.hot = { 0: one0.segs }; st.tour = [{ s: 0, box: one0.segs[0] }]; return; }
+        // how the parts compare
+        if ((m = /^Part (\d) is (\w+)/.exec(s))) { const a = +m[1] - 1, f = !st.pair; st.pair = pw ? { a: +pw[1] - 1, b: +pw[2] - 1, show: f ? 1 : 0 } : { a, b: a ? 0 : n - 1, show: 1 }; st.tour = tourP(0, [a]); return; }
+        if (useFrac && (D || N) && !/\b(?:Count|Touch)\b|part is shaded|are shaded/.test(s)) { const L = N && !D ? onOf(0) : D && !N ? P : []; st.tour = L.length ? [L.map(k => ({ s: 0, p: k }))] : [{ s: 0 }]; return; }
+        const cntS = /\b(?:Count|Touch|check on each)\b/i.test(s), white = /not shaded|white part|not colored/i.test(s), sh = /shaded|colored|circled/i.test(s);
+        if (cntS && (sh || white) && !/shaded and white/.test(s) || /^\d (?:part|half|third|fourth) is shaded/.test(s) || /^All \d parts are shaded/.test(s)) { const L = white ? P.filter(k => !onOf(0).includes(k)) : onOf(0), chk = /check on/i.test(s) || /^Move/.test(s); if (/Count all the equal parts: (\d+)\. Count the shaded/.test(s)) { setNum(0, P); st.tour = tourP(0, P).concat(tourP(0, L)); fact('n', `${n} equal parts`); fact('on', `${L.length} ${what}`); return; }
+          if (L.length) { setNum(0, L); if (chk) { st.num[0] = {}; st.chk[0] = L; } st.tour = tourP(0, L); if (/\d/.test(s) || chk) fact(white ? 'off' : 'on', `${L.length} ${white ? (/white/.test(s) ? 'white' : 'not ' + what) : what}`); return; } }
+        const same = /same size|\bnot the same\b|same length|different size|numbers are not the same|\bmatch\b|parts (?:of the \w+ )?are equal|they equal|not equal\.$|^Compare|^Line up|^Lay |^It fits|^Side by side|\bbigger\b|^Fold (?:it )?(?:in your|corner|on)|\bTurn (?:it|one|the)|same area|thin part and|^Look at the 2 parts/i.test(s), wh = /^Look at the (shaded|white|big|small|middle)\b/i.exec(s);
+        if (wh && n > 1) { const A = P.slice().sort((a, b) => parts(0)[a].a - parts(0)[b].a), w = wh[1].toLowerCase(); st.tour = tourP(0, w === 'shaded' ? onOf(0) : w === 'white' ? P.filter(k => !onOf(0).includes(k)) : [w === 'big' ? A[n - 1] : w === 'small' ? A[0] : fosMidOf(parts(0))]); if (w === 'big' || w === 'small' || w === 'shaded' || w === 'white') { const a = st.tour[0].p; st.pair = !st.pair ? { a, b: P.find(k => k !== a), show: 1 } : Object.assign({}, st.pair, { b: a, show: 0 }); } return; }
+        if (same && n > 1 && !/^(?:Halves|Fourths|Thirds|A |Parts that|Not equal|Unequal|2 parts)/.test(s)) { const e = eqW(s), A = P.slice().sort((a, b) => parts(0)[a].a - parts(0)[b].a), mid = /middle/.test(T) && n === 4 && /triangle/i.test(T) ? fosMidOf(parts(0)) : -1; st.num[0] = uneq(0) || !st.num[0] ? st.num[0] || {} : st.num[0];
+          if (!st.pair || st.pair.show) st.pair = uneq(0) ? { a: Math.min(A[0], A[n - 1]), b: Math.max(A[0], A[n - 1]) } : { a: 0, b: mid > 0 ? mid : 1 }; st.pair.show = 0; if (e != null) st.pair.sym = e ? '=' : '≠'; st.tour = /all|every/i.test(s) && e ? tourP(0, P) : tourP(0, [st.pair.a, st.pair.b]); if (/3 equal parts|4 equal parts/.test(s)) fact('n', `${n} equal parts`); return; }
+        // what a word needs
+        if ((m = /^(\d) parts are not (halves|thirds|fourths)/.exec(s))) { fact('need', `${m[1]} parts: not ${m[2]}`); st.tour = tourP(0, P); return; }
+        if ((m = /(\d+) equal parts (?:are|is) (\w+)\.$/.exec(s)) || (m = /\bcut into (\d) (thirds)\b/.exec(s))) { fact('n', `${m[1]} equal parts: ${m[2]}`); if (+m[1] === n) { setNum(0, P); st.tour = tourP(0, P); } else st.tour = [{ s: 0 }]; if (/2 equal parts are halves\. 4/.test(s)) { st.facts = st.facts.filter(f => f[0] !== 'n'); fact('h', '2 parts: halves'); fact('q', '4 parts: fourths'); } return; }
+        if ((m = /\b(\d|One|Any 1|1) of (?:the )?(\d)(?: equal)?(?: parts)?(?: is| are)? (?:is )?((?:one|two|three|a|1) \w+)/i.exec(s)) || (m = /^(?:One|1|A) (?:half|third|fourth) is 1 of (?:the )?(\d)()/i.exec(s))) { if (m[2]) fact('of', `${num(m[1]) || 1} of ${m[2]} = ${m[3].replace(/^a /, '1 ')}`); else fact('of', `1 of ${m[1]} = one ${/half|third|fourth/i.exec(s)[0].toLowerCase()}`); st.tour = onOf(0).length ? tourP(0, onOf(0)) : [{ s: 0 }]; return; }
+        if (/One half is 1 of 2 equal parts\. One quarter/.test(s)) { fact('of', '1 of 2 = one half'); st.tour = tourP(0, onOf(0)); return; }
+        if ((m = /(\d) (fourths|thirds|halves) make 1 whole/.exec(s))) { fact('w', `${m[1]} ${m[2]} = 1 whole`); st.tour = [{ s: 0 }]; return; }
+        if ((m = /\b(half|halves|thirds?|fourths?|fraction|quarters?)\b.*?\b(?:needs?|must be|are always|means?)\b ?(\d)?/i.exec(s))) { fact('need', `${m[1].toLowerCase().replace(/^half$/, 'halves').replace(/^(third|fourth|quarter|fraction)$/, '$1s')}: ${m[2] ? m[2] + ' ' : ''}equal parts`); st.tour = tourP(0, P); return; }
+        if (/are not (halves|fourths|a fourth|thirds)/.test(s)) { fact('need', `not equal: not ${/halves/.test(s) ? 'halves' : 'fourths'}`); st.tour = uneq(0) ? tourP(0, [st.pair ? st.pair.a : 0, st.pair ? st.pair.b : n - 1]) : tourP(0, P); return; }
+        // count every part
+        if (/\b(?:Count|Number|Touch|Look at each part|Dot each|Run a finger|How many)\b|^The (?:bread|circle|square|bar) is cut|^The parts are|(?:the bar|the shape) has (\d+) equal|equal parts:? \d|^Each (?:cube|ball)|^Check \d|^Check: (?:the )?\d/i.test(s) && !/^Read/.test(s)) {
+          if (/^Run a finger/i.test(s)) { st.tour = [{ s: 0 }]; return; }
+          const quiet = /^(?:Touch|Each)/i.test(s) && !/\d/.test(s.replace(/1 equal/, '')) && /\bCount\b/.test(next); if (!quiet) setNum(0, P); st.tour = g && !quiet ? g.map(r => r.map(k => ({ s: 0, p: k }))) : tourP(0, P); if (/\d/.test(s) && !quiet) { const nm = /They are (\w+)|Each part is 1 (fifth|eighth)/.exec(s); fact('n', nm ? `${n} equal parts: ${nm[1] || nm[2] + 's'}` : `${n} ${uneq(0) ? '' : 'equal '}${n === 1 ? 'part' : 'parts'}`); } return; }
+        if ((m = /^Each part is 1 of the (\d)/.exec(s))) { fact('of', `each part: 1 of ${m[1]}`); st.tour = tourP(0, P); return; }
+        if (D || N) { const L = N && !D ? onOf(0) : D && !N ? P : []; st.tour = L.length ? [L.map(k => ({ s: 0, p: k }))] : [{ s: 0 }]; return; }
+        if (/^Shaded parts do not need|^Move the shaded/i.test(s)) { st.tour = tourP(0, onOf(0)); return; }
+      }
+      function vOf(x) { return /\bbigger\? Yes/.test(x) ? false : /\?\s*$/.test(x) ? null : /\bNo\b|\bnot (?:the same|equal|fourths|halves|one|3\b)|\bDo not\b|\bis bigger\b|\bonly\b|That is halves|small,|shows one half, not/i.test(x) ? false : /\bYes\b|\bCircle [A-F]\b|same size|Fourths\.|One fourth\.|\bmatch(?:es)?\b|\d equal parts, \d+ shaded|\bequal parts\. |has 4\b/i.test(x) ? true : /^A: |^B: /.test(x) ? null : null; }
+      function capOf(x, v, z) { if (v === false && z != null && /shaded\? No/.test(x)) return [`${idx(z).length} ${uneq(z) ? '' : 'equal '}parts`]; const p = /(\d+) (equal )?(parts|squares|rhombuses|strips)(?! shaded)/.exec(x.replace(/equal parts in [A-F]: (\d)/, '$1 equal parts')), h = /(\d) (?:part |parts )?(?:is |are )?(?:shaded|colored)|(\d) of \d (?:equal parts )?(?:shaded|colored)/.exec(x), u = /not equal|not the same|bigger|\bsmall\b|middle\? No|same size\? No|equal\? No|not all/i.test(x) && v === false, c = []; if (u) c.push('not equal'); else if (/halves|a half\b|one half/i.test(x) && v === false) c.push('halves'); else if (p) c.push(`${p[1]} ${p[2] || v && p[3] === 'parts' ? 'equal ' : ''}${p[3]}`); else if (v && /same size|equal|match|middle/i.test(x)) c.push('equal parts'); if (h && !u) c.push(`${h[1] || h[2]} ${/colored/.test(x) ? 'colored' : 'shaded'}`); return c; }
+      function fosEnd() {
+        let m; const L = s; if (shadeAll) { const f = /(\d+) of (?:the |its )?\d+|(\d) more/.exec(L); S.forEach((_, z) => { if (M.kind === 'whole') shade(z, 99); else if (f && !(st.fill[z] || []).length) shade(z, +f[1]); }); st.newFill = null; }
+        if (split && !shadeAll) st.ansLine = true;
+        if (many) { const P = [], add = r => { let z; while ((z = r.exec(L))) { const k = S.findIndex(q => q.lab === z[1]); if (k >= 0 && !P.includes(k)) P.push(k); } };
+          add(/\b([A-F]):? (?:yes|circle\b|is equal|: yes|has \d+ equal|has 1|has 3)/g); if ((m = /\b[Cc]ircle (?:shape |the |cake )?([A-F](?: \(equal\))?(?:(?:, |,? and )[A-F]\b(?: \(equal\))?)*)/.exec(L)) && !P.length) (m[1].replace(/\(equal\)/g, '').match(/[A-F]/g)).forEach(c => { const k = S.findIndex(q => q.lab === c); if (k >= 0 && !P.includes(k)) P.push(k); });
+          if (!P.length) { if (/first shape/.test(L)) P.push(0); if (/second shape/.test(L)) P.push(1); if ((m = /^So (?:shape )?([A-F]) and ([A-F]) have/.exec(L))) [m[1], m[2]].forEach(c => P.push(S.findIndex(q => q.lab === c))); if ((m = /^So shape ([A-F])/.exec(L))) P.push(S.findIndex(q => q.lab === m[1])); }
+          if (P.length) st.ring = P; }
+        const fr = /(\d+)\/(\d+): circle/.exec(L) || /(\d+)\/(\d+)/.exec(L), yn = /\bcircle:? (Yes|No|True|False)\b(?:,? and (?:circle )?["“]?(not equal|equal)\b)?/i.exec(L) || /^So (yes|no)\b()/i.exec(L) || /answer is (No|Yes)\b()/.exec(L), eq2 = /\bCircle ["“]?(not equal|equal|unequal)\b/i.exec(L);
+        const cap = z => z[0].toUpperCase() + z.slice(1).toLowerCase(); if (yn) { const e = yn[2] || eq2 && eq2[1]; st.ans = { t: cap(yn[1]) + (e ? `, ${e}` : '') }; return; }
+        if (many && !fr) { if ((m = /: (\d) shapes/.exec(L))) st.ans = { t: `${m[1]} shapes` }; return; }
+        if (many) { if (!st.ring) st.ans = { n: fr[1], d: fr[2] }; return; }
+        if ((m = /\bcircle:? ([a-dA-D])\)?, ([^.]*)/.exec(L)) || (m = /\bcircle (?:the )?([a-dA-D])\b()/.exec(L))) { st.ans = { t: `${m[1]}${m[2] ? ': ' + m[2] : ''}` }; return; }
+        if (eq2 || (m = /parts are (not equal|unequal|equal)/.exec(L))) { st.ans = { t: (eq2 || m)[1] }; if (/There are (\d) equal/.test(L)) st.ans.t += `, ${/There are (\d)/.exec(L)[1]} parts`; return; }
+        if ((m = /^So (\d) of (?:the )?(\d) (?:equal )?(\w+) (?:is|are) colored\.$/.exec(L))) { st.ans = { t: `${m[1]} of ${m[2]} equal ${m[3]}` }; return; }
+        if ((m = /shade (\d) more/.exec(L))) { st.ans = { t: `${m[1]} more` }; return; }
+        if ((m = /So (\d+) (halves|thirds|fourths) are not shaded/.exec(L))) { st.ans = { t: `${m[1]} ${m[2]}` }; return; }
+        if ((m = /(\d+) out of (\d+)/.exec(L))) { st.ans = { t: `${m[1]} out of ${m[2]}` }; return; }
+        if (/equal parts make 1 whole, and/.test(L) || /has \d+ equal parts, and \d parts|there are \d+ equal parts, and \d/i.test(L) || /denominator is \d, and/.test(L)) { if ((m = /denominator is (\d+)/.exec(L))) { st.ans = { t: `denominator: ${m[1]}` }; if (fr) st.frac = { n: fr[1], d: fr[2], ans: true }; return; } m = /(\d+) equal parts/.exec(L); st.ans = { t: `${m[1]} equal parts` }; if (fr) st.frac = { n: fr[1], d: fr[2], ans: true }; else { const z = /and (\d) parts/.exec(L); if (z) st.ans.t = `${m[1]} parts, ${z[1]} shaded`; } return; }
+        if (fr) { st.frac = Object.assign({}, st.frac, { n: fr[1], d: fr[2], ans: true }); if (/= 1 whole/.test(L)) st.ans = { t: '= 1 whole' }; return; }
+        if (useFrac && st.frac) st.frac = Object.assign({}, st.frac, { ans: true });
+        if ((m = /\b(\d|one|two|three|a) (half|halves|thirds?|fourths?|quarters?|fifths|whole)\b/i.exec(L)) && !split) { st.ans = { t: `${m[1].toLowerCase()} ${m[2].toLowerCase()}`.replace(/^a /, '1 ') }; return; }
+        if ((m = /\b(halves|thirds|fourths)\b/.exec(L)) && !split) { st.ans = { t: m[1] }; return; }
+        if ((m = /\b(\d+) (equal parts|parts|equal strips)/.exec(L))) { st.ans = { t: `${m[1]} ${m[2]}` }; return; }
+        if ((m = /not right|does not/.exec(L))) st.ans = { t: 'No' };
+      }
+    });
+    const each = /each part is \d\/\d/.test(all[all.length - 1]); if (each) out.forEach(o => { if (o.frac) o.frac.top = 'part'; }); if (/\d is not shaded/.test(all[all.length - 1])) out.forEach(o => { if (o.frac) o.frac.top = 'not shaded'; });
+    out.forEach(o => { if (o.facts.some(f => /^\w+: \d equal parts$/.test(f))) o.facts = o.facts.filter(f => !/^\d equal parts$/.test(f) || !o.facts.some(z => z.endsWith(': ' + f))); });
+    const slots = { facts: Math.min(3, Math.max(...out.map(o => o.facts.length))), pair: out.some(o => o.pair), frac: !many && out.some(o => o.frac), ans: Math.max(0, ...out.map(o => o.ans && o.ans.t ? o.ans.t.length : o.ans && many ? 3 : 0)), ver: many && out.some(o => Object.keys(o.ver).length) };
+    if (slots.frac && slots.facts) { const keep = f => !/^\d+ (?:equal parts|parts|shaded|circled|colored|not shaded|white)$/.test(f); out.forEach(o => { o.facts = o.facts.filter(keep); }); slots.facts = Math.min(3, Math.max(...out.map(o => o.facts.length))); }
+    const end = out[out.length - 1].ans; if (end && end.t && !many) { out.forEach(o => { o.facts = o.facts.filter(f => f !== end.t); }); slots.facts = Math.min(3, Math.max(...out.map(o => o.facts.length))); }   // the answer is not said before the last step
+    slots.factW = Math.max(0, ...out.map(o => Math.max(0, ...o.facts.map(f => f.length * (f.length > 21 ? 13 : 16)))));
+    if (many) slots.facts = 0, slots.pair = false; out.forEach(o => { o.slots = slots; }); return out;
+  }
+  // the part in the middle (the upside down triangle)
+  const fosMidOf = P => { const bb = fosBB([].concat(...P.map(p => [].concat(...p.P)))), c = [bb.x + bb.w / 2, bb.y + bb.h / 2]; return P.map((p, k) => [Math.abs(p.c[0] - c[0]) + Math.abs(p.c[1] - c[1]) * .3, k]).sort((a, b) => a[0] - b[0])[0][1]; };
+  function fosWrite(M) { let key = '', P = null; return (said, now, o) => { const all = o.all.map(s => s.replace(/<[^>]*>/g, '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/').trim()), z = all.join('|'); if (z !== key) { key = z; P = fosPlan(M, all); } return fosScene(M, P[o.k]); }; }
+  const fosBar = d => [{ els: Array.from({ length: d }, (_, k) => ({ p: [[k * 90, 0], [k * 90 + 90, 0], [k * 90 + 90, 110], [k * 90, 110]], fill: '#fff', st: '#222', sw: 3 })), O: [[0, 0], [d * 90, 0], [d * 90, 110], [0, 110]], parts: Array.from({ length: d }, (_, k) => fosPart([[[k * 90, 0], [k * 90 + 90, 0], [k * 90 + 90, 110], [k * 90, 110]]])), units: null, segs: [], bb: { x: 0, y: 0, w: d * 90, h: 110 } }];
+  // the pictures of Make it and See it, on the same shapes: the words stay as they are, no picture says the answer
+  function fosStages(M, make, see, q) {
+    const S = M.S, many = S.length > 1, ix = i => S[i].parts.map((_, k) => k), on = i => ix(i).filter(k => S[i].parts[k].on), tour = L => [].concat(...L.map((k, i) => k.map(p => ({ s: i, p })))), all = S.map((_, i) => ix(i)), rows = L => ({ tour: tour(L) });
+    const nums = (hide) => { const o = {}; S.forEach((_, i) => { o[i] = {}; ix(i).forEach((k, z) => { o[i][k] = hide && z === ix(i).length - 1 ? '?' : z + 1; }); }); return o; }, off = i => ix(i).filter(k => !S[i].parts[k].on), sc = o => () => fosScene(M, o);
+    const { kind, d, n, tf, one } = q, split = S[0].parts.length === 1 && S[0].O && !M.things;
+    const cut = () => { const O = S[0].O, b = fosBB(O), sq = d === 4 && !/chocolate|\bbar\b|\bstrip\b/i.test(q.t), L = S[0].units ? null : sq ? [fosChord(O, 'v', b.x + b.w / 2), fosChord(O, 'h', b.y + b.h / 2)] : Array.from({ length: d - 1 }, (_, k) => fosChord(O, 'v', b.x + b.w * (k + 1) / d)); const l = (L || Array.from({ length: d - 1 }, (_, k) => fosChord(O, 'v', b.x + b.w * (k + 1) / d))).filter(Boolean); return { l, parts: fosCut(O, l).map(z => fosPart(z)).sort((a, c) => Math.abs(a.c[1] - c.c[1]) > b.h * .1 ? a.c[1] - c.c[1] : a.c[0] - c.c[0]) }; };
+    if (kind === 'check') {
+      const few = many ? S.some(z => z.parts.length < 2) : S[0].parts.length < 2; if (!few) make.forEach(x => { x.pic = sc({ pair: { lay: true }, slots: { pair: true }, tour: many ? S.map((_, i) => ({ s: i })) : ((A) => [{ s: 0, p: A[0] }, { s: 0, p: A[A.length - 1] }])(ix(0).slice().sort((a, b) => S[0].parts[a].a - S[0].parts[b].a || a - b).slice(0, S[0].parts.every(z => Math.abs(z.a - S[0].parts[0].a) < .06 * z.a) ? 2 : 99)) }); });
+      see.forEach(x => { x.pic = /looks? like this/.test(x.text) && tf ? (many ? () => fosTop(M, { n: tf[0], d: tf[1], t: fosNm(tf, one) }) : sc({ model: { n: tf[0], d: tf[1], t: fosNm(tf, one) }, slots: { model: true }, tour: [{ s: 0 }] })) : S[0].units && S[0].parts.length === 1 ? sc(Object.assign({ un: { 0: true }, tour: [{ s: 0 }] })) : sc(Object.assign({ num: nums() }, rows(all))); });
+      return; }
+    if (split && (kind === 'split' || kind === 'shade')) { const c = cut(); if (!c.l.length || c.parts.length !== d) return; const lt = c.l.map(l => ({ s: 0, box: l })), nm = {}; c.parts.forEach((_, k) => { nm[k] = k + 1; });
+      make.forEach(x => { x.pic = sc({ lines: { 0: c.l }, fold: true, tour: lt }); }); see.forEach(x => { x.pic = /^Draw a line/.test(x.text) ? sc({ lines: { 0: c.l }, parts: { 0: c.parts }, num: { 0: nm }, tour: c.parts.map((_, k) => ({ s: 0, p: k })) }) : sc({ lines: { 0: c.l }, parts: { 0: c.parts }, fill: { 0: c.parts.map((_, k) => k).slice(0, n || 1) }, newFill: 0, tour: c.parts.slice(0, n || 1).map((_, k) => ({ s: 0, p: k })) }); }); return; }
+    if (kind === 'shade') { const F = {}, T = {}; S.forEach((_, i) => { F[i] = ix(i).slice(0, n); T[i] = {}; F[i].forEach((k, z) => { T[i][k] = z + 1; }); }); const tr = tour(S.map((_, i) => F[i])); if (S.some(z => z.parts.length !== d)) return;
+      make.forEach(x => { x.pic = many ? sc({ fill: F, tour: tr }) : sc({ fill: F, newFill: 0, tour: tr }); }); see.forEach(x => { x.pic = many ? sc({ fill: F, num: T, tour: tr }) : sc({ fill: F, newFill: 0, num: T, tour: tr }); }); return; }
+    if (kind === 'whole') { const w = off(0); if (S[0].parts.length !== d) return; const T = {}; w.forEach((k, z) => { T[k] = z === w.length - 1 ? '?' : z + 1; });
+      make.forEach(x => { x.pic = sc({ bare: true, fill: { 0: ix(0) }, newFill: 0, tour: tour([ix(0)]) }); }); see.forEach(x => { x.pic = w.length ? sc({ fill: { 0: w }, pale: { 0: w }, newFill: 0, num: { 0: T }, tour: tour([w]) }) : sc({ tour: [{ s: 0 }] }); }); return; }
+    if (many) return;
+    // name the fraction, or count the parts: the last number stays a ?
+    const no = /not shaded|unshaded|not colou?red|\bwhite\b/i.test(q.t), L = no ? off(0) : on(0), named = kind === 'name';
+    make.forEach(x => { x.pic = sc(named && !M.things ? { bare: true, fill: { 0: on(0) }, newFill: 0, tour: tour([on(0)]) } : { tour: tour([ix(0)]) }); });
+    see.forEach(x => { x.pic = /Count the equal parts/.test(x.text) ? sc(Object.assign({ num: nums(true) }, rows(all))) : /^Top number/.test(x.text) ? sc({ chk: { 0: L }, frac: { n: '?', d: '?', top: no ? 'parts not shaded' : null }, slots: { frac: true }, tour: [L.map(k => ({ s: 0, p: k })), ix(0).map(k => ({ s: 0, p: k }))] }) : /go on top/.test(x.text) ? sc({ chk: { 0: L }, frac: { n: '?', d: '?', top: no ? 'parts not shaded' : null }, slots: { frac: true }, tour: tour([L]) }) : /check on each/.test(x.text) ? sc({ chk: { 0: L }, tour: tour([L]) }) : x.pic; });
+  }
+  const fosNm = (tf, one) => tf[0] === 1 ? `1 ${one[tf[1]] || FNAME(tf[1])}` : `${tf[0]} ${FNAME(tf[1])}`;
+  // the shapes of the card in a row, what the words look like under them
+  function fosTop(M, m) { const g = fosScene(M, { tour: M.S.map((_, i) => ({ s: i })) }), h = +(/viewBox="0 0 \d+ ([\d.]+)"/.exec(g) || [])[1] || 260; return svg(740, h + 170, g.replace(/^<svg[^>]*>|<\/svg>$/g, '') + fosModel(m, 370, h + 80)); }
   T.push({ id: 'fraction-of-shape', match(t, ctx) {
     ctx = ctx || {};
     const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-').replace(/^(pk|k|g\d)-/, ''), review = /^Fractions/.test(t);   // a "Fractions" warm-up in another unit is still a shape fraction
@@ -1127,8 +1447,11 @@
         else see.push({ text: `${chk} ${notSh ? 'Parts not shaded' : 'Shaded parts'} go on top, all the equal parts below.` }); }
       else if (notSh) see.push({ text: 'Put a check on each part that is NOT shaded. Count the checks.' });   // "How many thirds are not shaded?"
     }
-    if (ctx.mode === 'quick') return { type: 'fraction-of-shape', make: [], see: see.slice(-1) };
-    return { type: 'fraction-of-shape', make, see };
+    // every step on the card's own shapes
+    let M = null; try { const R = fosRead(ctx.el) || (/(\d) equal parts/.test(t) && kind === 'check' && !(ctx.el && ctx.el.querySelector && ctx.el.querySelector('svg')) ? fosBar(+/(\d) equal parts/.exec(t)[1]) : null); if (R) M = { S: R, kind, text: t, things: R[0].things, what: verb === 'Color' ? 'colored' : 'shaded' }; } catch (e) { M = null; }
+    if (M) fosStages(M, make, see, { kind, d, n, tf, verb, t, one });
+    const res = ctx.mode === 'quick' ? { type: 'fraction-of-shape', make: [], see: see.slice(-1) } : { type: 'fraction-of-shape', make, see };
+    return M ? cuMark(res, fosWrite(M)) : res;
   } });
   /* ---------------------------------------------------------------- add-sub-one-place: 1, 10, 100, 1,000 more or less; add or subtract 1s, 10s, 100s, 1,000s
      Make it: cubes (K, to 20), base ten (K-G1, and G2 when the card says base 10), else place value counters at any size:
