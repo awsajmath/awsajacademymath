@@ -283,7 +283,7 @@ const words = (t, v, m) => { const w = WORDS[t] ? WORDS[t](...v) : [m.w || m.q, 
 /* The parts of a problem, each with a short name for its button: null when there is only one.
    A list to sort or name (evenodd, solids, shapes) has one part for each thing in it. */
 const PART = { area: () => 'Area', perim: () => 'Perimeter', factors: n => `Factors of ${n}`, gcf: () => 'GCF' };
-const parts = x => { const L = x[0] === 'multi' ? x.slice(1) : /^(evenodd|solids|shapes)$/.test(x[0]) ? x.slice(1).map(v => [x[0], v]) : []; return L.length < 2 ? null : L.map((v, i) => ({ x: v, n: v[0] === 'evenodd' ? String(v[1]) : PART[v[0]] ? PART[v[0]](...v.slice(1)) : 'abcdefghij'[i] })); };
+const parts = x => { const L = x[0] === 'multi' ? x.slice(1) : /^(evenodd|solids|shapes)$/.test(x[0]) ? x.slice(1).map(v => [x[0], v]) : []; return L.length < 2 ? null : L.map((v, i) => ({ x: v, n: v[0] === 'evenodd' ? String(v[1]) : PART[v[0]] ? PART[v[0]](...v.slice(1)) : (i + 1) + (['st', 'nd', 'rd'][i] || 'th') })); };
 // which of the 32 files a sheet's numbers are in
 const shard = id => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7) % 32;
 if (typeof module !== 'undefined' && module.exports) module.exports = { T, F, S, N, shard, words, parts, askOf }; else root.AwsajMwTypes = { T, F, S, N, shard, words, parts, askOf };
