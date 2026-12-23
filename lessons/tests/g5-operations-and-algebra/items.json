@@ -829,38 +829,38 @@
        "id": "G5_OA_2-standard-post-8",
        "n": 8,
        "ccss": [
-        "5.OA.A.1",
-        "5.OA.A.2"
+        "5.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve 7 × n = 56. Use the bar model.",
-       "form_prompt": "Solve 7 × n = 56. Use the bar model. n = (a) ___ Check: 7 × (b) ___ = 56 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out. [(9 − 3) × 5] ÷ 3 Value of ( ): (a) ___ Value of [ ]: (b) ___ Answer: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8; 8",
+       "answer": "6; 30; 10",
        "accept": [
-        "8; 8",
-        "8, 8"
+        "6; 30; 10",
+        "6, 30, 10",
+        "( ) = 6; [ ] = 30; Answer 10"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 (check: 7 × 8 = 56)",
+       "paper_answer": "( ) = 6; [ ] = 30; Answer 10",
+       "answer_full": "( ) = 6; [ ] = 30; Answer 10",
        "points": 1,
-       "help": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Work from the inside out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work from the inside out.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "n = ___ Check: 7 × ___ = 56",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-standard-post-8.png",
        "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W31",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "LAD"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1674,41 +1674,45 @@
        "id": "G5_OA_2-priority-post-8",
        "n": 8,
        "ccss": [
-        "5.OA.A.1",
         "5.OA.A.2"
        ],
        "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve 7 × n = 56. Use the bar model.",
-       "form_prompt": "Solve 7 × n = 56. Use the bar model. n = (a) ___ Check: 7 × (b) ___ = 56 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "5.OA.A.2",
+       "prompt": "Find the input. Undo the last box first.",
+       "form_prompt": "Find the input. Undo the last box first. Input, then − 4, then × 5. The output is 50. The input is ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 8",
+       "answer": "14",
        "accept": [
-        "8; 8",
-        "8, 8"
+        "14",
+        "50 ÷ 5 = 10, 10 + 4 = 14"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 (check: 7 × 8 = 56)",
+       "paper_answer": "50 ÷ 5 = 10, 10 + 4 = 14",
+       "answer_full": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
        "points": 1,
-       "help": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve 7 × n = 56. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: 7 × blank = 56\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "n = ___ Check: 7 × ___ = 56",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-8.png",
        "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W31",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "G5_2_step_function_machines",
+        "title": "2-step function machines",
+        "url": "/lessons/g5-2-step-function-machines/",
+        "week": "W28",
+        "problem": "You Do 5",
+        "helper": "machine"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "40": "50",
+        "13": "14"
+       }
       }
      ]
     }

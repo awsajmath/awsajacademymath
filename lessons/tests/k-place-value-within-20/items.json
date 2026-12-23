@@ -432,36 +432,42 @@
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
-       "prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form_prompt": "Write in order, smallest first: 16, 18, 17. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "16; 17; 18",
-       "accept": [
-        "16; 17; 18",
-        "16, 17, 18"
+       "prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form_prompt": "8 is greater than my number. Circle the numbers it could be.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "9",
+        "7",
+        "8",
+        "2"
        ],
-       "paper_answer": "16, 17, 18",
-       "answer_full": "16, 17, 18",
+       "answer": "7; 2",
+       "accept": [
+        "7",
+        "2"
+       ],
+       "paper_answer": "7 and 2",
+       "answer_full": "7 and 2",
        "points": 1,
-       "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"8 is greater than my number. Circle the numbers it could be.\" Read the choices: \"9\", \"7\", \"8\", \"2\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"8 is greater than my number. Circle the numbers it could be.\" Read the choices: \"9\", \"7\", \"8\", \"2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "9 7 8 2",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-pre-5.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "cards"
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "week": "W04",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "K_CC_2-standard-pre-6",
@@ -713,39 +719,36 @@
        "id": "K_CC_2-standard-post-4",
        "n": 4,
        "ccss": [
-        "K.CC.C.7"
+        "K.CC.B.4"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.7",
-       "prompt": "Circle the smaller number.",
-       "form_prompt": "Circle the smaller number.",
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Color 1 more than 14 on the track.",
+       "form_prompt": "Color 1 more than 14 on the track. 1 more than 14 is ___ .",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "16",
-        "8"
-       ],
-       "answer": "8",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
        "accept": [
-        "8"
+        "15"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "Color 15",
+       "answer_full": "Color 15. 1 more than 14 is 15.",
        "points": 1,
-       "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color 1 more than 14 on the track.\" Point to the picture. Read the answer line: \"1 more than 14 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 1 more than 14 on the track.\" Point to the picture. Read the answer line: \"1 more than 14 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "16 8",
+       "answer_line": "1 more than 14 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-4.png",
        "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "week": "W07",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
         "problem": "You Do 5",
-        "helper": "nc"
+        "helper": "T"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -754,40 +757,44 @@
        "id": "K_CC_2-standard-post-5",
        "n": 5,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.7",
-       "prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form_prompt": "Write in order, greatest first: 9, 20, 19. Type the 3 answers in order, with a ; between them.",
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Order from greatest to smallest.",
+       "form_prompt": "Order from greatest to smallest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20; 19; 9",
+       "answer": "4; 3; 0",
        "accept": [
-        "20; 19; 9",
-        "20, 19, 9"
+        "4; 3; 0",
+        "4, 3, 0"
        ],
-       "paper_answer": "20, 19, 9",
-       "answer_full": "20, 19, 9",
+       "paper_answer": "4, 3, 0",
+       "answer_full": "4, 3, 0",
        "points": 1,
-       "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Order from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-standard-post-5.png",
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "cards"
+        "id": "K_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/k-order-objects-and-numbers/",
+        "week": "W04",
+        "problem": "You Do 7",
+        "helper": "sized"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4"
+       }
       },
       {
        "id": "K_CC_2-standard-post-6",
@@ -1311,40 +1318,44 @@
        "id": "K_CC_2-priority-pre-5",
        "n": 5,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.7",
-       "prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form_prompt": "Write in order, smallest first: 16, 18, 17. Type the 3 answers in order, with a ; between them.",
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Order from greatest to smallest.",
+       "form_prompt": "Order from greatest to smallest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16; 17; 18",
+       "answer": "5; 4; 0",
        "accept": [
-        "16; 17; 18",
-        "16, 17, 18"
+        "5; 4; 0",
+        "5, 4, 0"
        ],
-       "paper_answer": "16, 17, 18",
-       "answer_full": "16, 17, 18",
+       "paper_answer": "5, 4, 0",
+       "answer_full": "5, 4, 0",
        "points": 1,
-       "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Order from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from greatest to smallest.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-pre-5.png",
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "cards"
+        "id": "K_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/k-order-objects-and-numbers/",
+        "week": "W05",
+        "problem": "You Do 7",
+        "helper": "sized"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5"
+       }
       },
       {
        "id": "K_CC_2-priority-pre-6",
@@ -1595,81 +1606,87 @@
        "id": "K_CC_2-priority-post-4",
        "n": 4,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.7",
-       "prompt": "Circle the smaller number.",
-       "form_prompt": "Circle the smaller number.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "16",
-        "8"
-       ],
-       "answer": "8",
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 3; 8",
        "accept": [
-        "8"
+        "1; 3; 8",
+        "1, 3, 8"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "1, 3, 8",
+       "answer_full": "1, 3, 8",
        "points": 1,
-       "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "16 8",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-4.png",
        "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "week": "W07",
-        "problem": "You Do 5",
-        "helper": "nc"
+        "id": "K_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/k-order-objects-and-numbers/",
+        "week": "W05",
+        "problem": "You Do 6",
+        "helper": "CARDS"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "9": "8"
+       }
       },
       {
        "id": "K_CC_2-priority-post-5",
        "n": 5,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.7",
-       "prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form_prompt": "Write in order, greatest first: 9, 20, 19. Type the 3 answers in order, with a ; between them.",
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20; 19; 9",
+       "answer": "1; 2; 8",
        "accept": [
-        "20; 19; 9",
-        "20, 19, 9"
+        "1; 2; 8",
+        "1, 2, 8"
        ],
-       "paper_answer": "20, 19, 9",
-       "answer_full": "20, 19, 9",
+       "paper_answer": "1, 2, 8",
+       "answer_full": "1, 2, 8",
        "points": 1,
-       "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-priority-post-5.png",
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "cards"
+        "id": "K_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/k-order-objects-and-numbers/",
+        "week": "W05",
+        "problem": "You Do 6",
+        "helper": "CARDS"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "9": "8"
+       }
       },
       {
        "id": "K_CC_2-priority-post-6",
@@ -2110,40 +2127,42 @@
        "id": "K_CC_2-essential-pre-4",
        "n": 4,
        "ccss": [
+        "K.CC.C.6",
         "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.7",
-       "prompt": "Write in order, smallest first: 16, 18, 17.",
-       "form_prompt": "Write in order, smallest first: 16, 18, 17. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Circle the words.",
+       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "16; 17; 18",
+       "answer": "1",
        "accept": [
-        "16; 17; 18",
-        "16, 17, 18"
+        "1"
        ],
-       "paper_answer": "16, 17, 18",
-       "answer_full": "16, 17, 18",
+       "paper_answer": "1 is less than 3",
+       "answer_full": "1 is less than 3.",
        "points": 1,
-       "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-pre-4.png",
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "cards"
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "towers_sym"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       }
       },
       {
        "id": "K_CC_2-essential-pre-5",
@@ -2397,38 +2416,38 @@
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
-       "prompt": "Circle the smaller number.",
-       "form_prompt": "Circle the smaller number.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "16",
-        "8"
-       ],
-       "answer": "8",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "2 is less than 3",
+       "answer_full": "2 is less than 3.",
        "points": 1,
-       "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "16 8",
+       "answer_line": "2 is greater than less than 3.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-3.png",
        "source_lesson": {
-        "id": "K_Compare_numbers_to_20",
-        "title": "Compare numbers to 20",
-        "url": "/lessons/k-compare-numbers-to-20/",
-        "week": "W07",
-        "problem": "You Do 5",
-        "helper": "nc"
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "towers"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3"
+       }
       },
       {
        "id": "K_CC_2-essential-post-4",
@@ -2438,36 +2457,38 @@
        ],
        "review": false,
        "ccss_label": "K.CC.C.7",
-       "prompt": "Write in order, greatest first: 9, 20, 19.",
-       "form_prompt": "Write in order, greatest first: 9, 20, 19. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "20; 19; 9",
+       "answer": "1",
        "accept": [
-        "20; 19; 9",
-        "20, 19, 9"
+        "1"
        ],
-       "paper_answer": "20, 19, 9",
-       "answer_full": "20, 19, 9",
+       "paper_answer": "3 is less than 4",
+       "answer_full": "3 is less than 4.",
        "points": 1,
-       "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 is greater than less than 4.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-place-value-within-20/img/K_CC_2-essential-post-4.png",
        "source_lesson": {
-        "id": "K_Order_numbers_to_20",
-        "title": "Order numbers to 20",
-        "url": "/lessons/k-order-numbers-to-20/",
-        "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "cards"
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "towers"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4"
+       }
       },
       {
        "id": "K_CC_2-essential-post-5",

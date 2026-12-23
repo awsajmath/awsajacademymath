@@ -11,5 +11,20 @@ solved without looking at the key, then compared with the printed key, the teach
 - No page moved and every page count is the same, except the teacher notes of 28 keys (one page more or less).
 
 Open, for Tim:
-- Questions above the grade, or asked before they are taught: `ABOVE_GRADE.md`. Not changed.
+- Questions above the grade, or asked before they are taught: `ABOVE_GRADE.md`. Swapped, see below.
 - Some step checks repeat questions between Before, After A and After B, and miss key skills: see the Intervention pathway audit.
+
+## Questions swapped (23 December)
+
+Tim chose "Swap them all". 378 places in the grade assessments, weekly quizzes and step checks have a new question (181 table rows).
+- Table: `lessons/_kit/tests/test_swaps.json` (question, key, online version, picture, for each place). `lessons/_kit/swap_questions.py` puts them in;
+  `fix_test_keys.py` runs it after the corrections, so a rebuild keeps them and `--check` covers them.
+- A place is found by the words and picture of the OLD question. If a builder puts another question there, look at that place again.
+- Part 1 questions of a unit are shared by its 3 Before forms, so all 3 get the same new question.
+- WeasyPrint widens a box when a picture or answer line nearly fills it: leave 46 px beside a picture and 20 px beside a line.
+- In a weekly quiz a new question can come from an earlier lesson: the key says which one ("Taught in").
+- Two more wrong keys corrected (8,130,562 in 4 Grade 5 forms; the 10 degree angle in Grade 4 week 26).
+
+Grade 4 geometry step check (Before) asked one question twice: question 10 is now a new one (`NW-ANG`, 50 + 20 = 70). A place with `at` swaps only that printed number.
+
+Left as it was: 23 strand assessment places (they cover many grades).
