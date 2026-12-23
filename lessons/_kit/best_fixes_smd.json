@@ -5207,6 +5207,163 @@
    ],
    "pre": "ta-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;3:45&quot;}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem Joud says quarter past 9. We explain why Joud is wron"
+  },
+  {
+   "q": "smd-23dec-note pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "turns",
+      "start": "up",
+      "turn": "quarter",
+      "dir": "clockwise",
+      "around": [
+       "12",
+       "3",
+       "6",
+       "9"
+      ]
+     },
+     "new": {
+      "k": "paperfold",
+      "job": "fold",
+      "items": [
+       {
+        "s": "circle",
+        "n": 4,
+        "sh": [
+         0
+        ]
+       }
+      ],
+      "ask": "name",
+      "words": "*Yes*. 1 quarter is shaded.",
+      "lb": "1 quarter?",
+      "v": "Yes"
+     },
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": ";key&quot;: &quot;pre-0&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">Check 6</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check a quarter.</p><h4>Teaching point</h4><p>4 eq"
+  },
+  {
+   "q": "smd-23dec-note pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "clock",
+      "time": "12:15",
+      "task": {
+       "t": "turn",
+       "p": [
+        {
+         "q": 1,
+         "say": "The hand turns the way a clock goes: a [o:quarter turn]. Now it points to the right side."
+        }
+       ],
+       "ans": [
+        "3"
+       ],
+       "fin": "Read the number on the right side. It is [a:3].",
+       "why": "12 is at the top. 3 is a quarter of the way around.",
+       "echo": "The right side is *3*.",
+       "h": "The right side:",
+       "show": "3",
+       "who": "Find 12 at the top. The hand points"
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "clock",
+      "time": "12:15"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Number"
+      ],
+      "rows": [
+       "top",
+       "bottom",
+       "right"
+      ],
+      "data": [
+       [
+        "12"
+       ],
+       [
+        "6"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Side",
+      "work": {
+       "do": "table",
+       "head": [
+        "Side",
+        "Number"
+       ],
+       "rows": [
+        [
+         "top",
+         "12"
+        ],
+        [
+         "bottom",
+         "6"
+        ],
+        [
+         "right",
+         "3@2"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "The top number is {12}.",
+        "The bottom number is |6|.",
+        "Go around from 12: 1, 2, 3. The right side is [3]. // 3 is a quarter of the way around. // The right side is *3*."
+       ],
+       "eq": [
+        "The right side:",
+        "3"
+       ]
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "turns",
+      "start": "up",
+      "turn": "quarter",
+      "dir": "clockwise",
+      "around": [
+       "12",
+       "3",
+       "6",
+       "9"
+      ]
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": ";key&quot;: &quot;pre-1&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">Check 7</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 on the clock.</p><h4>Teaching point</h4><p>"
   }
  ],
  "g1-recognise-2d-and-3d-shapes": [
@@ -6965,6 +7122,32 @@
    ],
    "pre": "es&quot;]}]\"></div><h5>Teacher words</h5><p>“Count each side once: 5 sides.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
+  }
+ ],
+ "g2-add-and-subtract-capacity-and-volume": [
+  {
+   "q": "smd-23dec-note youdo-1",
+   "items": [
+    {
+     "old": {
+      "k": "jug",
+      "value": 450,
+      "max": 1000,
+      "step": 50,
+      "unit": "ml"
+     },
+     "new": {
+      "k": "jug",
+      "value": 450,
+      "max": 500,
+      "step": 50,
+      "unit": "ml"
+     },
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": ";key&quot;: &quot;youdo-0&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">2 · ★</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we subtract milliliters.</p><h4>Teaching point</h4><p"
   }
  ],
  "g2-add-two-numbers-across-a-100": [
@@ -9272,6 +9455,24 @@
    ],
    "pre": "uot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1, 2]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we count on hours and minutes.</p><h4>Teaching point<"
+  },
+  {
+   "q": "smd-23dec-note pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "convert",
+      "pair": "h-min",
+      "rows": [
+       1
+      ]
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": ";key&quot;: &quot;pre-0&quot;}\"></div></div><div class=\"gq\"><div class=\"gqh\">Check 6</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we say the minutes in 1 hour.</p><h4>Teaching point</"
   }
  ],
  "g2-hours-and-minutes-use-start-and-end-times": [
@@ -11112,6 +11313,99 @@
    ],
    "pre": " &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we check 2 sentences.</p><h4>Teaching point</h4><p>5 "
+  },
+  {
+   "q": "smd-23dec-note exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "ruler",
+      "unit": "cm",
+      "start": 0,
+      "end": 5,
+      "object": "stick",
+      "length": 10
+     },
+     "new": {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 5,
+      "object": "stick",
+      "job": {
+       "t": "sides",
+       "shape": "rect",
+       "s": [
+        5,
+        2,
+        5,
+        2
+       ],
+       "read": 1
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "shapes2d",
+      "shape": "rectangle",
+      "show": [
+       "sides"
+      ]
+     },
+     "new": {
+      "k": "walkedge",
+      "job": "rects",
+      "ask": "perimeter",
+      "unit": "cm",
+      "items": [
+       {
+        "w": 5,
+        "h": 2
+       }
+      ],
+      "words": "The perimeter is *14 cm*.",
+      "lb": "Perimeter:",
+      "v": "14 cm"
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "geoboard",
+      "size": 6,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         5,
+         0
+        ],
+        [
+         5,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      "show": [
+       "perimeter"
+      ]
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Exit 1</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read the rulers and add.</p><h4>Teaching point</h4"
   }
  ],
  "g2-metres-centimetres-and-millimetres": [
@@ -19607,6 +19901,52 @@
    ],
    "pre": "ot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we explain a change.</p><h4>Teaching point</h4><p>★★★"
+  },
+  {
+   "q": "smd-23dec-note youdo-0",
+   "items": [
+    {
+     "old": {
+      "k": "ruler",
+      "unit": "cm",
+      "length": 15,
+      "start": 0,
+      "end": 8,
+      "job": {
+       "xs": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+       ],
+       "ys": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        12,
+        14
+       ],
+       "step": 2,
+       "max": 16,
+       "xl": "day",
+       "yl": "height (cm)",
+       "u": "cm",
+       "ask": "read",
+       "at": 3,
+       "t": "graph"
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "quot;data&quot;: [[20, 25, 25, 30, 35, 30]], &quot;corner&quot;: &quot;time (o&#x27;clock)&quot;}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a value.</p><h4>Teaching point</h4><p>★ Up from 11 o'clock, then across: 30 °C.</p><h4>How to do it</h4><ol><li>Find 11 o'clock.</li><li>Up to the line.</l"
   }
  ],
  "g3-lines-of-symmetry": [
@@ -22116,6 +22456,139 @@
    ],
    "pre": "s 12 cm.”</p><h5>More ideas</h5><p>Try a staircase: 1, 2, 3 squares in rows.</p></details>",
    "post": ""
+  }
+ ],
+ "g3-plot-coordinates": [
+  {
+   "q": "smd-23dec-note pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "grid",
+      "cols": 4,
+      "rows": 4
+     },
+     "new": {
+      "k": "coordgrid",
+      "job": "grid",
+      "x1": 4,
+      "y1": 4,
+      "steps": [
+       [
+        "There are {2 axes}. They start at 0.",
+        [
+         "rg",
+         "r",
+         0,
+         0,
+         0.6,
+         0.6,
+         "y"
+        ]
+       ],
+       [
+        "This one goes |up the side|. It is the y-axis.",
+        [
+         "-",
+         "r"
+        ],
+        [
+         "go",
+         "b",
+         0,
+         0,
+         0,
+         4,
+         "o"
+        ]
+       ],
+       [
+        "The x-axis goes [across the bottom]. // x is across. y is up. // x goes *across*.",
+        [
+         "go",
+         "a",
+         0,
+         0,
+         4,
+         0,
+         "b"
+        ]
+       ]
+      ],
+      "eq": [
+       "The x-axis:",
+       "across the bottom"
+      ]
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "coordgrid",
+      "xmax": 4,
+      "ymax": 4
+     },
+     "new": {
+      "k": "datatable",
+      "corner": "Axis",
+      "cols": [
+       "It goes",
+       "Where"
+      ],
+      "rows": [
+       "y-axis",
+       "x-axis"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Axis",
+        "It goes",
+        "Where"
+       ],
+       "rows": [
+        [
+         "y-axis",
+         "up@1",
+         "up the side@1"
+        ],
+        [
+         "x-axis",
+         "across@2",
+         "the bottom@2"
+        ]
+       ],
+       "say": [
+        "There are {2 axes}: x and y.",
+        "The y-axis goes |up the side|.",
+        "The x-axis goes [across the bottom]. // x is across. y is up. // x goes *across*."
+       ],
+       "eq": [
+        "The x-axis:",
+        "across the bottom"
+       ],
+       "hl": [
+        -1,
+        0,
+        1
+       ]
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Check 5</div>",
+   "post": "<h4>Introduce</h4><p>We find the x-axis.</p><h4>Teaching point</h4><p>The x-axis is the nu"
   }
  ],
  "g3-polygons": [
@@ -26024,6 +26497,140 @@
    ],
    "pre": "v class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 6}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we find a volume.</p><h4>Teaching point</h4><p>Count "
+  },
+  {
+   "q": "smd-23dec-note youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "sorter",
+      "items": [
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18
+      ],
+      "groups": [
+       "between 12 and 18",
+       "not between"
+      ],
+      "answers": [
+       "not between",
+       "between 12 and 18",
+       "between 12 and 18",
+       "between 12 and 18",
+       "between 12 and 18",
+       "between 12 and 18",
+       "not between"
+      ]
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "More than 12",
+       "Less than 18"
+      ],
+      "rows": [
+       "12",
+       "13",
+       "15",
+       "17",
+       "18"
+      ],
+      "data": [
+       [
+        "no",
+        "yes"
+       ],
+       [
+        "yes",
+        "yes"
+       ],
+       [
+        "yes",
+        "yes"
+       ],
+       [
+        "yes",
+        "yes"
+       ],
+       [
+        "yes",
+        "no"
+       ]
+      ],
+      "corner": "Volume",
+      "work": {
+       "do": "table",
+       "head": [
+        "Volume (cm³)",
+        "More than 12?",
+        "Less than 18?"
+       ],
+       "rows": [
+        [
+         "12",
+         "no@1",
+         "yes@1"
+        ],
+        [
+         "13",
+         "yes@2",
+         "yes@2"
+        ],
+        [
+         "15",
+         "yes@2",
+         "yes@2"
+        ],
+        [
+         "17",
+         "yes@2",
+         "yes@2"
+        ],
+        [
+         "18",
+         "yes@1",
+         "no@1"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         4
+        ],
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         1,
+         2,
+         3
+        ]
+       ],
+       "say": [
+        "B is {12}. A is {18}. Tariq's volume is between them.",
+        "It cannot be 12. It cannot be 18. Those are |B and A|.",
+        "Try 13, 15 and 17. They are ~more than 12~ and ~less than 18~. So are 14 and 16.",
+        "It could be [13, 14, 15, 16 or 17 cm³]. // Between means not 12 and not 18. // *More* than 12, *less* than 18."
+       ],
+       "eq": [
+        "Tariq's shape:",
+        "13 to 17 cm³"
+       ]
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "layers: 8 × 2 = 16 cm³.”</p></details></div><div class=\"gq\"><div class=\"gqh\">5 · ★★★</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a volume between 2 volumes.</p><h4>Teaching p"
   }
  ],
  "g4-convert-between-metric-and-imperial-units": [
@@ -40881,6 +41488,116 @@
    "post": "<h4>Introduce</h4><p>In this problem we circle all the similar rectangles.</p><h4>Teaching"
   }
  ],
+ "g5-solve-1-step-equations": [
+  {
+   "q": "smd-23dec-note pre-0",
+   "items": [
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 4,
+      "each": 3,
+      "total": 12
+     },
+     "new": {
+      "k": "datatable",
+      "corner": "Choice",
+      "cols": [
+       "Try it: 4 × 3 = 12",
+       "Back to 4?"
+      ],
+      "rows": [
+       "+ 3",
+       "÷ 3",
+       "− 3"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Choice",
+        "Try it: 4 × 3 = 12",
+        "Back to 4?"
+       ],
+       "rows": [
+        [
+         "+ 3",
+         "12 + 3 = 15@1",
+         "no@1"
+        ],
+        [
+         "÷ 3",
+         "12 ÷ 3 = 4@3",
+         "yes@3"
+        ],
+        [
+         "− 3",
+         "12 − 3 = 9@2",
+         "no@2"
+        ]
+       ],
+       "say": [
+        "Start with 4. {× 3} makes 12. What takes us back to 4?",
+        "12 + 3 = |15|. Not 4.",
+        "12 − 3 = |9|. Not 4.",
+        "12 ÷ 3 = ~4~. We are back.",
+        "The answer is [÷ 3]. // Division undoes multiplication. // Times 3? *Divide by 3*."
+       ],
+       "eq": [
+        "What undoes × 3?",
+        "÷ 3"
+       ],
+       "hl": [
+        -1,
+        0,
+        2,
+        1,
+        1
+       ]
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "multchart",
+      "col": 3
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "functionmachine",
+      "input": "?",
+      "rules": [
+       "× 3"
+      ],
+      "output": 12,
+      "answer": 4
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Check 5</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find an inverse.</p><h4>Teaching point</h4><p>× 3 "
+  }
+ ],
  "g5-solve-ratio-problems-with-a-ratio-table": [
   {
    "q": "smd-23dec youdo-8",
@@ -41612,6 +42329,214 @@
    ],
    "pre": "s=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we translate a triangle.</p><h4>Teaching point</h4><p"
+  },
+  {
+   "q": "smd-23dec-note pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "shapes2d",
+      "shape": "right triangle"
+     },
+     "new": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 10,
+      "y1": 6,
+      "nums": false,
+      "steps": [
+       [
+        "Look at the shape. In a translation it moves in a {straight line}.",
+        [
+         "sh",
+         "t",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "y"
+        ]
+       ],
+       [
+        "It does |not turn|. It does |not flip|. It looks the same.",
+        [
+         "sh",
+         "s",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "w",
+         {
+          "dash": 1
+         }
+        ],
+        [
+         "sh",
+         "t",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "y",
+         {
+          "by": [
+           5,
+           1
+          ]
+         }
+        ],
+        [
+         "go",
+         "a",
+         3.4,
+         2.6,
+         5.8,
+         3.1,
+         "o"
+        ]
+       ],
+       [
+        "A translation is [a slide]. // A flip is a reflection. A turn is a rotation. // Translate means *slide*.",
+        [
+         "sh",
+         "t",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "b",
+         {
+          "by": [
+           5,
+           1
+          ]
+         }
+        ]
+       ]
+      ],
+      "eq": [
+       "A translation is",
+       "a slide"
+      ]
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "gridmap",
+      "size": 5,
+      "start": [
+       0,
+       0
+      ],
+      "mode": "arrows"
+     },
+     "new": {
+      "k": "datatable",
+      "corner": "Move",
+      "cols": [
+       "Its math name"
+      ],
+      "rows": [
+       "slide",
+       "flip",
+       "turn"
+      ],
+      "data": [
+       [
+        "?"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Move",
+        "Its math name"
+       ],
+       "rows": [
+        [
+         "slide",
+         "translation@3"
+        ],
+        [
+         "flip",
+         "reflection@1"
+        ],
+        [
+         "turn",
+         "rotation@2"
+        ]
+       ],
+       "say": [
+        "There are 3 moves: {slide}, {flip} and {turn}.",
+        "A flip is a |reflection|.",
+        "A turn is a |rotation|.",
+        "A translation is [a slide]. // The shape moves. It does not turn or flip. // Translate means *slide*."
+       ],
+       "eq": [
+        "A translation is",
+        "a slide"
+       ],
+       "hl": [
+        -1,
+        1,
+        2,
+        0
+       ]
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "ans count back, past 0.”</p></details></div><div class=\"gq\"><div class=\"gqh\">Check 7</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name a translation.</p><h4>Teaching point</h4><p>A"
   }
  ],
  "g5-use-scale-factors": [
@@ -41798,6 +42723,76 @@
    ],
    "pre": "ls=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 6}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we find all the enlargements.</p><h4>Teaching point</"
+  },
+  {
+   "q": "smd-23dec-note exit-0",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 4
+     },
+     "new": {
+      "k": "convert",
+      "from": "original cm",
+      "to": "new cm",
+      "factor": 4,
+      "rows": [
+       5,
+       3
+      ],
+      "job": {
+       "t": "scale",
+       "h": [
+        "original",
+        "new"
+       ],
+       "rows": [
+        [
+         5,
+         20,
+         "length"
+        ],
+        [
+         3,
+         12,
+         "width"
+        ]
+       ],
+       "by": "× 4",
+       "u": "cm"
+      }
+     },
+     "why": "no steps on this problem (slide note)"
+    },
+    {
+     "old": {
+      "k": "ratiotable",
+      "rows": [
+       "original cm",
+       "new cm"
+      ],
+      "pairs": [
+       [
+        5,
+        "?"
+       ],
+       [
+        3,
+        "?"
+       ]
+      ],
+      "answers": [
+       20,
+       12
+      ]
+     },
+     "new": null,
+     "why": "no steps on this problem (slide note)"
+    }
+   ],
+   "pre": "<div class=\"gq\"><div class=\"gqh\">Exit 1</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we enlarge a rectangle.</p><h4>Teaching point</h4><p>"
   }
  ],
  "g5-volume-counting-cubes": [
