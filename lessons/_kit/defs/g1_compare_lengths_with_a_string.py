@@ -149,7 +149,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will compare 2 things that can not move. We use a string to help."
-finish_warm(L, WARM4, "Give a ten frame for boxes 1 and 4, a ribbon and a pencil for box 2 and a hundred square for box 3.")
+finish_warm(L, WARM4, "Give a ten frame for boxes 1 and 4, a ribbon and a pencil for box 2 and a number line for box 3.")
 
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.MD.A.1"
 L["guide_url"] = ""
@@ -361,7 +361,7 @@ warm_guides(L, [
       S(["Put a ribbon and a pencil side by side.", "Line up 1 end.", "Look at the other end."], ["Draw 2 lines from the same start."], "“Same start. Which one goes farther?”", [UM([("ribbon", 8, "red"), ("pencil", 6, "yellow")])])),
     W("In this box we compare 36 and 63.", ["Look at the tens first.", "36 has 3 tens. 63 has 6 tens.", "Write <."], "Compare the tens first.",
       "Frame: “36 is less than 63.”", "Build both with rods and cubes.", "Writing > (6 ones is more than 3 ones). Response: “Which has more tens?”", [{"k": "compare", "a": 36, "b": 63, "towers": False}],
-      S(["Build 36 and 63 with rods and cubes.", "63 has 3 more rods."], ["Find 36 and 63 on a hundred square.", "36 comes first: it is less."], "“More tens means greater.”", [{"k": "hundred", "shade": [36, 63]}])),
+      S(["Build 36 and 63 with rods and cubes.", "63 has 3 more rods."], ["Mark 36 and 63 on a number line from 0 to 100.", "36 comes first: it is less."], "“More tens means greater.”", [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [36, 63]}])),
     W("In this box we take 3 away from 10.", ["Show 10 on a ten frame.", "Take 3 away.", "Count what is left: 7."], "Take away: the answer is less than 10.",
       "Frame: “10 − 3 = ___.”", "Use 10 real counters on a ten frame.", "Writing 13 (adding). Response: “Take away.”", [{"k": "tenframe", "count": 10}],
       S(["Put 10 counters on a ten frame.", "Take 3 off.", "Count: 7 left."], ["Draw 10 dots.", "Cross out 3. 7 left."], "“10 take away 3 is 7.”", [{"k": "tenframe", "count": 10}, NL(0, 10, [10, 7, "−3"])])),
@@ -388,7 +388,7 @@ BEST = {
     "warm": [
         [TENF(8, 5), NL(0, 20, [8, 10, "+2"], [10, 13, "+3"]), {"k": "partwhole", "whole": "?", "parts": [8, 5], "answer": 13}],
         [um([("ribbon", 8), ("pencil", 6)], dict(t="pick", i=0, word="longer", res="ribbon", say="So the * is longer than the pencil.", echo="Same start: the <b>ribbon</b> goes farther.")), RUL(("ribbon", 8), ("pencil", 6)), LIE(("ribbon", 8), ("pencil", 6))],
-        [{"k": "compare", "a": 36, "b": 63, "towers": False}, {"k": "bundles", "tens": 3, "ones": 6}, {"k": "hundred", "shade": [36, 63]}],
+        [{"k": "compare", "a": 36, "b": 63, "towers": False}, {"k": "bundles", "tens": 3, "ones": 6}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "marks": [36, 63]}],
         [{"k": "tenframe", "count": 10}, NL(0, 10, [10, 7, "−3"]), {"k": "partwhole", "whole": 10, "parts": [3, "?"], "answer": 7}],
     ],
     "prereq": [

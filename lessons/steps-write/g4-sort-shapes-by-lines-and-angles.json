@@ -135,9 +135,9 @@
        ]
       ],
       "crop": [
-       17.0,
+       -6.0,
        -302.0,
-       330.0,
+       353.0,
        512.0
       ]
      }
@@ -2774,7 +2774,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We draw: 4 sides, 2 right angles and only 1 pair of parallel sides.",
+  "goal": "We find how to draw a shape with 4 sides, 2 right angles and only 1 pair of parallel sides.",
   "steps": [
    "Draw 1 side straight up.",
    "Draw the top and the bottom from it. They make 2 right angles.",
@@ -3066,7 +3066,7 @@
      }
     ],
     [
-     "So join the 2 ends. Check: 4 sides, 2 right angles, 1 pair of parallel sides.",
+     "So the shape needs 1 more side. Where does it go?",
      {
       "k": "grid",
       "x": [
