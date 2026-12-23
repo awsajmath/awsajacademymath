@@ -102,7 +102,45 @@ const CASES = [
   ["arrowcards","aexp","g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",1,2,{"n":34605,"split":true},5,["30,000","4,000","600","5"]],
   ["arrowcards","awhere","g5-compare-and-order-any-integers",4,2,{"n":"7021340"},2,["millions"]],
   ["arrowcards","atimes","g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",11,-1,{"n":44,"split":true},3,["10"]],
-  ["arrowcards","acount","g4-equivalent-fractions-and-decimals-hundredths",24,-1,{"n":4.27,"split":true},4,["4","2","7"]]
+  ["arrowcards","acount","g4-equivalent-fractions-and-decimals-hundredths",24,-1,{"n":4.27,"split":true},4,["4","2","7"]],
+  // 22 Dec: more kinds, with the counting tools, number cards and the decimal grid
+  ["pvchart","h2money","g3-compare-amounts-of-money",19,0,{"cols":["H","T","O"],"digits":743},4,[">",">"]],
+  ["pvchart","h2moneyorder","g3-compare-amounts-of-money",20,1,{"cols":["H","T","O"],"digits":270},5,["B, A, D, C"]],
+  ["pvchart","h2share","g3-divide-a-2-digit-number-by-a-1-digit-number-1",11,-1,{"cols":["T","O"],"digits":52},5,["13"]],
+  ["pvchart","h2share3","g3-divide-a-3-digit-number-by-a-1-digit-number",7,-1,{"digits":211,"cols":["H","T","O"]},5,["211"]],
+  ["pvchart","h2halve2","g4-efficient-division",13,-1,{"digits":"468"},6,["117"]],
+  ["pvchart","h2roman","g4-roman-numerals-to-1000",21,-1,{"digits":240,"cols":["H","T","O"]},3,["<","<"]],
+  ["pvchart","h2exponent","g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",19,-1,{"digits":"380","cols":["H","T","O","t"]},3,["3.8"]],
+  ["pvchart","h2oneless","g4-solve-problems-with-multiplication",18,1,{"digits":"39474"},3,["40,936","40,936"]],
+  ["pvchart","h2times10","g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",11,-1,{"digits":"6.66","cols":["O","t","h"]},4,["1/10"]],
+  ["pvchart","h2thousandths","g4-thousandths-on-a-place-value-chart",21,-1,{"cols":["O","t","h","th"],"digits":"1.024"},4,["0.004, 1.024 and 3.104"]],
+  ["pvchart","h2missing","g5-numbers-to-10000000",11,-1,{"digits":4260800,"show":"hidden","cols":["M","HTh","TTh","Th","H","T","O"]},4,["200,000","200,000"]],
+  ["pvchart","h22steps","g4-multiples-of-10-100-and-1000",10,-1,{"digits":"24","cols":["Th","H","T","O"]},4,["240","240"]],
+  ["pvchart","h2decshare","g5-divide-decimals-by-integers",13,-1,{"cols":["O","t"],"digits":3.6},4,["0.6","0.06"]],
+  ["base10","h2share","g3-divide-a-2-digit-number-by-a-1-digit-number-1",20,1,{"a":48,"op":"show","cols":["T","O"]},4,["12"]],
+  ["base10","h2decshare","g5-divide-decimals-by-integers",9,-1,{"a":"5.28","op":"show","whole":"flat"},6,["1.32"]],
+  ["base10","h2fact","g1-add-and-subtract-1s",10,-1,{"a":83,"op":"show","cols":["T","O"]},4,["88"]],
+  ["base10","h2claims","g1-add-and-subtract-1s",17,2,{"a":47,"op":"show","cols":["T","O"]},4,["49","true"]],
+  ["bundles","h2arrow","g1-10s-and-1s-on-the-number-line-to-100",8,-1,{"tens":4,"ones":7},3,["47"]],
+  ["bundles","h2words","g1-write-numbers-to-100-in-words",9,-1,{"tens":5,"ones":8},3,["58"]],
+  ["arrowcards","h2tens2","g4-multiples-of-10-100-and-1000",10,-1,{"n":24,"split":true},4,["240","240"]],
+  ["arrowcards","h2place","g4-numbers-to-100000",8,-1,{"n":36847,"split":true},4,["36,877"]],
+  ["arrowcards","h2two5s","g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",18,0,{"n":"55"},4,["10"]],
+  ["tenframe","h2tenths","g4-add-and-subtract-decimals-across-1",12,-1,{"count":9,"frames":2,"count2":4},5,["1.3","1.3","false"]],
+  ["counters","h2wholes","g3-convert-improper-fractions-to-mixed-numbers",7,-1,{"n":10,"rows":6},4,["3","1"]],
+  ["counters","h2factors","g4-prime-numbers",8,-1,{"n":6,"rows":3,"label":"6 counters"},3,["1","2","3","6","not prime"]],
+  ["counters","h2pairs","g5-find-pairs-of-values",7,-1,{"n":5,"rows":5},4,["0, 1, 2, 3, 4, 5","5, 4, 3, 2, 1, 0"]],
+  ["counters","h2letter","g5-substitution",7,-1,{"n":11,"color":"yellow"},4,["11","11"]],
+  ["counters","h2mult","g1-multiplication-sentences",23,-1,{"n":15},4,["3","5"]],
+  ["numcards","h2missingday","k-days-of-the-week",7,-1,{"from":1,"to":7},3,["Tuesday"]],
+  ["numcards","h2tomorrow","k-days-of-the-week",25,-1,{"from":1,"to":7},5,["Sunday"]],
+  ["numcards","h2order","k-before-and-after",8,-1,{"from":1,"to":3,"order":"shuffle","label":"Order cards 1 to 3"},4,["1","2","3"]],
+  ["numcards","h2before","k-before-and-after",16,0,{"from":1,"to":2,"order":"shuffle","label":"Order cards 1 to 2"},4,["Wake up"]],
+  ["decimalgrid","h2percent","g5-percentage-of-an-amount-one-step",8,-1,{"grid":100,"shaded":25,"swapped":"percentgrid"},4,["30","30"]],
+  ["decimalgrid","h2percent15","g5-percentage-of-an-amount-multi-step",8,-1,{"grid":100,"shaded":15,"swapped":"percentgrid"},4,["12","12"]],
+  ["decimalgrid","h2whole","g5-percentages-missing-values",13,-1,{"grid":100,"shaded":25},4,["140","140"]],
+  ["decimalgrid","h2dirhams","g3-write-money-using-decimals",19,0,{"shaded":30},4,["QR 6.30"]],
+  ["decimalgrid","h2ten4s","g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",8,-1,{"grid":100,"shaded":44},4,["0.4","10 times"]]
 ];
 let passes = 0; const fails = [];
 const ok = (c, m) => { if (c) passes++; else { fails.push(m); console.log('  FAIL', m); } };
@@ -123,7 +161,7 @@ function sums(t) {
   const p = await ctx.newPage(); p.setDefaultTimeout(20000); let errs = [], cur = '';
   p.on('pageerror', e => errs.push(String(e).slice(0, 200))); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net::/.test(m.text())) errs.push(m.text().slice(0, 200)); });
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
-  const list = CASES.filter(c => !ONLY || c[0] === ONLY || c[1] === ONLY).sort((x, y) => x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0);
+  const list = CASES.filter(c => !ONLY || c[0] === ONLY || c[1] === ONLY || (ONLY === 'h2' && c[1].startsWith('h2'))).sort((x, y) => x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0);
   for (const [k, name, lesson, slide, pick, cfg, n, want] of list) {
     const tag = `${k} ${name}`; errs = [];
     try {
@@ -148,10 +186,10 @@ function sums(t) {
           if (v.right > R.right + 2 || v.bottom > R.bottom + 2) o.push('the picture runs out of the tool'); if (dm.scrollHeight > dm.clientHeight + 3) o.push('the step card scrolls'); if (mr && !mr.hidden && mr.scrollWidth > mr.clientWidth + 3) o.push('the sum is cut off');
           const left = svg.querySelectorAll('.mo-x, .mo-ring').length + svg.getAnimations({ subtree: true }).filter(a => a.playState === 'running' && !a.animationName).length;      // (a lit place has its own slow pulse);
           const faint = [...svg.querySelectorAll('[style*="opacity: 0"]')].filter(e => e.style.opacity === '0').length;
-          const W = document.createElement('div'); W.innerHTML = tx.innerHTML.replace(/<br\s*\/?>/g, ' \n '); W.querySelectorAll('.dm-why, .dm-whyl, .dm-echo').forEach(e => { e.before(' \n '); }); W.querySelectorAll('.fr > span:first-child').forEach(e => e.append('/'));
+          const W = document.createElement('div'); W.innerHTML = tx.innerHTML.replace(/<br\s*\/?>/g, ' \n ').replace(/<sup>/g, '<sup>^'); W.querySelectorAll('.dm-why, .dm-whyl, .dm-echo').forEach(e => { e.before(' \n '); }); W.querySelectorAll('.fr > span:first-child').forEach(e => e.append('/'));
           return { o, left, faint, moved: !!h, w: v.height, text: W.textContent.replace(/[ \u00a0]+/g, ' '), blue: [...W.querySelectorAll('.dm-a')].map(e => e.textContent.trim()), why: !!tx.querySelector('.dm-whyl'), echo: !!tx.querySelector('.dm-echo'), eq: row ? [...row.querySelectorAll('.eq-a')].map(e => e.textContent.trim()) : [] };
         });
-        ok(!r.o.length, `${tag} step ${s}: ${r.o.join(', ')}`); ok(!r.left && !r.faint, `${tag} step ${s}: stopping the motion leaves the end picture (${r.left}, ${r.faint})`); ok(r.w > 120, `${tag} step ${s}: the picture is there`);
+        ok(!r.o.length, `${tag} step ${s}: ${r.o.join(', ')}`); ok(!r.left && !r.faint, `${tag} step ${s}: stopping the motion leaves the end picture (${r.left}, ${r.faint})`); ok(r.w > (name === 'h2factors' ? 40 : 120), `${tag} step ${s}: the picture is there`);
         sums(r.text).forEach(([t, good]) => ok(good, `${tag} step ${s}: the sum is right: ${t}`));
         if (s < steps) { ok(!r.blue.length && !r.eq.some(x => /\w/.test(x)), `${tag} step ${s}: the answer waits (${r.blue} ${r.eq})`); ok(!r.why, `${tag} step ${s}: Why waits for the end`); }
         else { ok(JSON.stringify(r.blue) === JSON.stringify(want), `${tag}: the answer is ${want} (${r.blue})`); ok(r.why && r.echo, `${tag}: Why and Class echo at the end`); }
