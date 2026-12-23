@@ -44,7 +44,7 @@ const read = p => p.evaluate(async () => {
   const U = document.querySelector('#maUnits'), wait = () => new Promise(r => setTimeout(r, 0)), ids = [...U.querySelectorAll('.pc-rw.un [data-gp-unit]')].map(e => e.dataset.gpUnit), units = []; let text = '';
   for (const id of ids) { U.querySelector(`.pc-rw.un [data-gp-unit="${id}"]`).click(); await wait(); const L = document.querySelector('#maLessonList');
     const rows = [...L.querySelectorAll('[data-lesson-row]')].map(r => ({ u: r.dataset.lessonUnit || '', j: +r.dataset.lessonRow, wk: r.dataset.week, iso: r.dataset.date, title: r.querySelector('.pc-t b').textContent, none: !!r.querySelector('.ll-none'),
-      hrefs: [...r.querySelectorAll('.ll-lb a')].map(a => a.getAttribute('href')), hw: !!r.querySelector('[data-hw-lesson]'), h: r.getBoundingClientRect().height }));
+      hrefs: [...r.querySelectorAll('.ll-lb a')].map(a => a.getAttribute('href')), hw: !!r.querySelector('[data-hw-lesson]'), h: r.classList.contains('big') ? 0 : r.getBoundingClientRect().height, big: r.classList.contains('big'), now: r.classList.contains('now') }));
     const seq = [...L.querySelectorAll('[data-lesson-row], [data-unit-pre], [data-unit-stop], [data-strand-row], [data-block-stop]')].map(e => (e.dataset.unitPre ? 'pre' : e.dataset.unitStop ? 'post' : e.dataset.strandRow ? 'strand' : e.dataset.blockStop ? 'exam' : 'row'));
     units.push({ id, rows, seq }); text += L.innerText + '\n'; }
   return { units, rows: units.flatMap(u => u.rows), text, count: parseInt((U.querySelector(`[data-pace-count="${U.querySelector('[data-pace]').dataset.pace}"]`) || {}).textContent, 10), pace: U.querySelector('[data-pace]').dataset.pace, enrich: document.querySelector('#maLessonList').dataset.kind === 'enrich' };
@@ -84,6 +84,7 @@ async function desktop(b, g) {
       ok(!badL.length, `${L}: every lesson button links to a real file (${badL.slice(0, 3).join(', ')})`);
       ok(R.rows.every(r => r.none || (r.hrefs.some(h => /#slides$/.test(h)) && r.hrefs.some(h => /#print$/.test(h)) && r.hrefs.some(h => /group\.html$/.test(h)) && r.hw)), `${L}: rows keep Slides / Print / HW / Group`);
       ok(R.rows.every(r => r.h < 70), `${L}: one line for each lesson (tallest ${Math.max(...R.rows.map(r => r.h))})`);
+      ok(R.rows.every(r => r.big === r.now), `${L}: this week's lessons are big, the rest one line`);
       ok(!/\btests?\b/i.test(R.text), `${L}: says "assessment", never "test" (${(R.text.match(/.{20}\btests?\b.{20}/i) || [''])[0]})`);
       ok(!/\u2014/.test(R.text), `${L}: no em dash`);
       n += R.rows.length;
@@ -99,10 +100,10 @@ async function desktop(b, g) {
 // 1600 px: every button of a row is on the line; 1000 px: PDF and Slides, and More opens the rest
 async function oneLine(b) {
   for (const W of [1600, 1000]) { const { ctx, p } = await open(b, W, 900); await grade(p, 'G3');
-    const vis = () => p.evaluate(() => { const r = [...document.querySelectorAll('#maLessonList [data-lesson-row]')].find(x => x.querySelector('.ll-lb a')); return { b: [...r.querySelectorAll('.ll-gb > *')].filter(e => e.offsetParent && e.getBoundingClientRect().width).map(e => e.textContent.trim()).join('|'), h: Math.round(r.getBoundingClientRect().height), more: !!r.querySelector('[data-pc-more]').offsetParent }; });
+    const vis = () => p.evaluate(() => { const r = [...document.querySelectorAll('#maLessonList [data-lesson-row]:not(.big)')].find(x => x.querySelector('.ll-lb a')); return { b: [...r.querySelectorAll('.ll-gb > *')].filter(e => e.offsetParent && e.getBoundingClientRect().width).map(e => e.textContent.trim()).join('|'), h: Math.round(r.getBoundingClientRect().height), more: !!r.querySelector('[data-pc-more]').offsetParent }; });
     const v = await vis(); ok(W === 1600 ? /PDF\|Slides.*Print\|HW.*(Mastery|Extra).*Group\|More resources/.test(v.b) && !v.more : /^PDF\|Slides/.test(v.b) && !/Print/.test(v.b) && v.more, `${W}: the row's buttons ${JSON.stringify(v)}`);
     ok(!/Answer key/.test(v.b), `${W}: Mastery Practice in place of Answer key`);
-    if (W === 1000) { await p.click('#maLessonList [data-pc-more]'); await p.waitForTimeout(100); const o = await vis(); ok(/Print/.test(o.b) && /Group/.test(o.b), `${W}: More opens the other buttons ${o.b}`); }
+    if (W === 1000) { await p.click('#maLessonList [data-lesson-row]:not(.big) [data-pc-more]'); await p.waitForTimeout(100); const o = await vis(); ok(/Print/.test(o.b) && /Group/.test(o.b), `${W}: More opens the other buttons ${o.b}`); }
     await ctx.close(); }
 }
 

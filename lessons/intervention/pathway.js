@@ -350,11 +350,11 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const row = (st, id, r, nc, nf) => {
       const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title), nl = (st.builds_on || []).length + (st.needed_for || []).length;
       const codes = String(st.ccss || '').replace(/ \(readiness\)/g, '').split(/[,;]\s*/).filter(c => /^(K|\d)\.[A-Z]+\./.test(c)).map(c => `<button type="button" class="pc-cd" data-std="${esc(c)}" data-std-grade="${esc(r.grade)}" aria-haspopup="dialog" aria-expanded="false" title="Every lesson with ${esc(c)}">${esc(c)}</button>`).join('');
-      const t = `<div class="pc-t t" title="${esc(name)}"><b>${esc(name)}</b>` +
+      const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` +
         (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') + codes +
-        (nl ? `<button type="button" class="pc-lk" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + '</div>';
+        (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
       const k = l ? slugOf(l.path) : '';
-      return `<div class="pc-row pc-iv" data-lesson-row="${esc(id)}"><span class="pc-w">${num(nc || '', nf)}</span><span class="pc-d"></span>${t}<div class="pc-b ll-lb ll-lb3">${l ? btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id, supChips(k)) : `<span class="ll-none">Not built yet</span>`}</div>` +
+      return `<div class="pc-row pc-iv big" data-lesson-row="${esc(id)}"><span class="pc-w">${num(nc || '', nf)}</span><span class="pc-d"></span>${t}<div class="pc-b ll-lb ll-lb3">${l ? btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id, supChips(k)) : `<span class="ll-none">Not built yet</span>`}</div>` +
         (l ? '<button type="button" class="pc-more" data-pc-more="1" aria-expanded="false"><span>More</span><i aria-hidden="true">\u25be</i></button>' : '') + '</div>';
     };
     ctx.linksOf = id => { for (const r of s.rungs) { const st = r.steps.find(x => x.step === id); if (st) return { t: st.title, html: links('Builds on:', st.builds_on) + links('Needed for:', st.needed_for) }; } return null; };
@@ -581,7 +581,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       `<p>The Short path has the key lessons only. The Full path has every lesson. A weekly quiz on each review day can help you catch gaps early.</p></div>` +
       `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 8 strands in order through the 38 school weeks, each in its own weeks by its key lessons), or your own dates. It is saved on this device.</p></div>` +
       (A && A.WHEN ? `<div><h3>When to give the assessments</h3><p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p><p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></div>` : '') + `</div></section>`;
-    return poster + how + `<div class="pc pw-ladder">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${ruleLine()}</div>` + map;
+    return poster + how + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${ruleLine()}</div>` + map;
   }
 
   // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
@@ -604,12 +604,15 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     cells.forEach(x => { x.classList.toggle('on', x === c); x.setAttribute('aria-pressed', String(x === c)); });
     li.querySelectorAll('[data-u]').forEach(x => x.classList.toggle('u-off', !x.dataset.u.split(' ').includes(c.dataset.pwUnit)));
   }
+  // the lessons here are big (Tim, 23 Dec: big for what you teach now, one line for planning); a press on a lesson's name folds it to one line and back
+  document.addEventListener('keydown', e => { const b = (e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.pw-ladder [data-pc-big]'); if (b) { e.preventDefault(); b.click(); } });
+  function bigRow(x, on) { const b = x.querySelector('[data-pc-big]'); x.classList.toggle('big', on); if (b) { b.setAttribute('aria-expanded', String(on)); b.title = on ? 'Back to one line' : 'Show this lesson big'; } }
   // show a step (a "Builds on" link, a #step- address): its grade, its unit, and the Full path when it is only there
   function showStep(el, st) {
     const li = st && el.contains(st) ? st.closest('.pw-rung') : null; if (!li) return false;
     sgReveal(el, st);
     if (!st.classList.contains('crit') && el.dataset.view === 'crit') { const fb = el.querySelector('.pw-views [data-view=full]'); if (fb) fb.click(); }
-    li.dataset.unit = st.dataset.u.split(' ')[0]; setMode(el, li.dataset.grade); return true;
+    li.dataset.unit = st.dataset.u.split(' ')[0]; setMode(el, li.dataset.grade); bigRow(st.querySelector('.pc-iv'), true); return true;
   }
   // ---- dates: plain "YYYY-MM-DD" text. window.AWSAJ_TODAY pretends it is another day (tests), as in My Teaching.
   const pad2 = n => (n < 10 ? '0' : '') + n, ymd = d => d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
@@ -788,6 +791,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (v && el.contains(v) && v.closest('.pw-views')) { const f = v.dataset.view === 'full'; el.dataset.view = f ? 'full' : 'crit';
         el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f ? 'full' : 'crit'); setMode(el, el.dataset.grade); return; }
       const pu = e.target.closest('[data-pw-unit]'); if (pu && el.contains(pu)) { setUnit(pu.closest('.pw-rung'), pu.dataset.pwUnit, el.dataset.view); return; }
+      const bg = e.target.closest('[data-pc-big]'); if (bg && el.contains(bg)) { const w = bg.closest('.pc-row'); bigRow(w, !w.classList.contains('big')); return; }
       const mo = e.target.closest('[data-pc-more]'); if (mo && el.contains(mo)) { const on = mo.closest('.pc-row').classList.toggle('open'); mo.setAttribute('aria-expanded', String(on)); mo.firstChild.textContent = on ? 'Less' : 'More'; return; }
       const lk = e.target.closest('[data-pw-links]'); if (lk && el.contains(lk)) { e.preventDefault(); if (popBtn === lk) { closePop(); return; } const L = ctx.linksOf(lk.dataset.pwLinks); if (!L) return;
         openPop(lk, `<div class="pwl-ph"><div><small>Lesson links</small><b>${esc(L.t)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div><div class="pwl-pb pw-links">${L.html}</div>`, '', 'Links: ' + L.t);

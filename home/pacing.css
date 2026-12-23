@@ -170,3 +170,29 @@
 .pw-map .ll-map{border:0;margin:0;border-radius:0}
 .pc-nar .pc-row.pc-iv{grid-template-columns:34px minmax(0,1fr) auto auto}.pc-nar .pc-iv .pc-w{display:block}.pc-nar .pc-iv .pc-d{display:none}.pc-nar .pc-row:not(.open) .pc-lk,.pc-nar .pc-row:not(.open) .pwl-tag{display:none}
 @media (max-width:640px){.pc-nar .pc-row.pc-iv{grid-template-columns:28px minmax(0,1fr) auto auto}.pc-nar .pc-iv .ll-g-teach,.pc-nar .pc-iv .ll-none{grid-column:3!important}.pc-nar .pc-iv .pc-more{grid-column:4!important}.pc-nar .pc-iv.open .pc-t{grid-column:2!important}}
+/* shading behind the lessons in the domain's color (strand pages: the strand's), each lesson its own white card with that color on the side (Tim, 23 Dec) */
+.pc-in{--e:var(--sh,var(--c,#F6C96A));background:color-mix(in srgb,var(--e) 38%,#fff);padding:12px 14px 16px;display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
+.pc-in .pc-row:not(.pc-lh),.pc-in .pc-test{border:1.5px solid var(--pl2);border-left:8px solid var(--e);border-radius:12px;padding-left:10px;padding-right:10px}
+.pc-in .pc-test{border-left-color:var(--p3);box-shadow:none;background:color-mix(in srgb,var(--e) 9%,#fff)}.pc-in .pc-test.req{border-left-color:#B3261E}
+.pc-in .pc-row.now{box-shadow:none;background:#fff}
+.pc-in .pc-row.pc-lh{background:none;border:0;padding:0 11.5px 0 18px;min-height:20px;margin-bottom:-4px}
+.pc-in>.pc-note{border:0;background:none;padding:4px 10px}.pc-in>.pc-sec{border-radius:10px}
+.pw-ls .pc-uh{margin:-12px -14px 4px}.pw-ls .pw-step,.pw-ls .pw-stop{display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
+.pc-row .pc-b.ll-lb{grid-template-columns:216px 340px 318px}.pc-row.pc-iv .pc-b.ll-lb{grid-template-columns:216px 340px 344px}
+/* the big lesson (Tim, 23 Dec: both sizes, each where it fits best): the lessons taught this week, and any lesson whose name is tapped */
+.pc-t>b[role=button]{cursor:pointer;padding:12px 0}.pc-t>b[role=button]:hover{text-decoration:underline;text-underline-offset:3px}.pc-t>b[role=button]:focus-visible{outline:3px solid #1565C0;outline-offset:1px}
+.pc .pc-row.big{display:grid!important;grid-template-columns:auto auto minmax(0,1fr)!important;gap:2px 14px;padding:10px 16px 14px}
+.pc .pc-row.big.pc-iv{grid-template-columns:auto minmax(0,1fr)!important}.pc .pc-row.big.pc-iv .pc-d{display:none!important}.pc-in .pc-lh span{color:var(--pk)}
+.pc .pc-row.big .pc-w,.pc .pc-row.big .pc-d{display:block;grid-row:1;grid-column:auto;font-size:15.5px}
+.pc .pc-row.big .pc-t{grid-row:1;grid-column:auto!important;flex-wrap:wrap;white-space:normal}.pc .pc-row.big .pc-t>b{font-size:21px;font-weight:800;padding:8px 0;white-space:normal}
+.pc .pc-row.big .pc-b.ll-lb{grid-column:1/-1!important;grid-row:2;display:flex!important;flex-flow:row wrap;justify-content:flex-start;align-items:flex-start;gap:10px 22px;width:auto}
+.pc .pc-row.big .ll-g{display:block!important;grid-column:auto!important;flex:0 1 auto;width:auto;max-width:100%;margin:0!important}.pc .pc-row.big :is(.pc-lk,.pc-cd,.pwl-tag){display:inline-flex!important;align-items:center}
+.pc .pc-row.big .ll-gl{display:block;font:700 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--p3);margin:0 0 4px 2px}
+.pc .pc-row.big .ll-gb{display:flex;flex-wrap:wrap;gap:8px;border:0;border-radius:0;overflow:visible;background:none}
+.pc .pc-row.big .ll-gb>.ll-b,.pc .pc-row.big .ll-gb>.ll-mr{height:58px;min-height:58px;padding:0 15px;border:1.5px solid var(--pl2);border-radius:13px;font-size:17px}
+.pc .pc-row.big .ll-gb>.ll-b.ll-pdf,.pc .pc-row.big .ll-gb>.ll-b.pri{padding:0 22px;border-color:var(--pk)}
+.pc .pc-row.big .ll-sup{gap:5px;align-items:center}.pc .pc-row.big .ll-sup .ll-sc{width:38px;height:50px;border:1px solid rgba(0,0,0,.2);border-radius:10px;font-size:18px}
+.pc .pc-row.big .pc-more{display:none}
+.pc-bo{display:none}.pc .pc-row.big .pc-bo{display:block;flex:1 0 100%;font-size:15px;line-height:1.4;margin:-6px 0 4px}.pc-bo small{font-size:inherit}.pc-bo a{color:#0D55A5}.pc .pc-row.big .pc-lk.bo{display:none!important}
+.pc-in:not(:has(.pc-row:not(.big):not(.pc-lh))) .pc-lh{display:none}
+.pc .pc-row.big .pc-w,.pc .pc-row.big .pc-d{align-self:start;line-height:44px}

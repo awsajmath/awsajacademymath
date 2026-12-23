@@ -36,14 +36,15 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
         const r = await p.evaluate(async g => { const wait = () => new Promise(z => setTimeout(z, 0)), rung = document.querySelector(`.pw-rung[data-grade="${g}"]`), vis = e => !!e.offsetParent, seen = {}, out = { heads: [...document.querySelectorAll('.pw-rung')].filter(vis).length, rows: [], tall: 0 };
           const us = [...document.querySelectorAll('[data-pw-unit]')].filter(vis).map(e => e.dataset.pwUnit);
           for (const u of us.length ? us : [null]) { const c = u != null && [...document.querySelectorAll('[data-pw-unit]')].find(e => vis(e) && e.dataset.pwUnit === u); if (c) { c.click(); await wait(); }
-            [...rung.querySelectorAll('[data-step]')].filter(vis).forEach(e => { seen[e.id.replace(/^step-/, '')] = 1; const w = e.matches('.pc-row') ? e : e.querySelector('.pc-row') || e; out.tall = Math.max(out.tall, w.getBoundingClientRect().height); }); }
+            [...rung.querySelectorAll('[data-step]')].filter(vis).forEach(e => { seen[e.id.replace(/^step-/, '')] = 1; const w = e.matches('.pc-row') ? e : e.querySelector('.pc-row') || e; if (w.classList.contains('big')) (out.bigs = out.bigs || {})[e.id] = 1; else out.tall = Math.max(out.tall, w.getBoundingClientRect().height); }); }
           const all = [...document.querySelectorAll('[data-pw-unit]')].filter(vis).find(e => /^All lessons/.test(e.innerText.trim().replace(/^\S+\s+/, '')) || e.dataset.pwUnit === 'all'); if (all) { all.click(); await wait(); }
-          out.steps = Object.keys(seen).sort(); out.txt = rung.innerText;
+          out.steps = Object.keys(seen).sort(); out.big = Object.keys(out.bigs || {}).length; out.txt = rung.innerText;
           const list = [...rung.querySelectorAll('[data-step], [data-step-check]')].filter(vis); out.first = list.length ? list[0].dataset.stepCheck || '' : ''; out.last = list.length ? list[list.length - 1].dataset.stepCheck || '' : '';
           return out; }, R.grade);
         const want = R.steps.filter(z => view === 'full' || z.short).map(z => String(z.step)).sort();
         ok(r.heads === 1, `${G}: one grade on the page (${r.heads})`);
         ok(r.steps.join() === want.join(), `${G}: every lesson of the path is there (${r.steps.length} of ${want.length})`);
+        ok(r.big === want.length, `${G}: every lesson is big (${r.big} of ${want.length})`);
         ok(r.tall < 70, `${G}: one line for each lesson (tallest ${r.tall})`);
         text += r.txt + '\n'; nRow += r.steps.length; } }
     const chk = await p.evaluate(() => [...document.querySelectorAll('.pw-rung')].map(r => [r.dataset.grade, /Before/.test(r.textContent), /After/.test(r.textContent), !!r.querySelector('[data-after-b]')]));

@@ -35,8 +35,8 @@
   const h = React.createElement;
 
   // ---------- one lesson, one line
-  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, noCodes, onStd }) {
-    const sup = useMaSup(), [mr, setMr] = useMaMrOpen(), [spop, setSpop] = React.useState(null), [open, setOpen] = React.useState(false);
+  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, noCodes, onStd, big: bigNow }) {
+    const sup = useMaSup(), [mr, setMr] = useMaMrOpen(), [spop, setSpop] = React.useState(null), [open, setOpen] = React.useState(false), [bg, setBig] = React.useState(null), big = bg == null ? !!bigNow : bg;
     const sl = maSlugOf(cl), chain = (sup && sl && sup[sl]) || [], a = Object.assign({}, attrs || {}), cls = a.className || ''; delete a.className;
     const chips = chain.length ? h('span', { key: 'sup', className: 'll-sup', 'data-support-chain': sl }, h('small', null, 'Support'),
       chain.map(([g, s2, t]) => h('button', { key: s2, type: 'button', className: 'll-sc' + (spop && spop.s2 === s2 ? ' on' : ''), 'data-sup-grade': g, 'data-sup-lesson': s2, 'data-glance-pop': 1,
@@ -44,9 +44,9 @@
         onClick: e => { const at = e.currentTarget; setSpop(v => (v && v.s2 === s2 ? null : { at, g, s2, t: t || s2 })); } }, g === 'PK' ? 'P' : g.replace('G', '')))) : null;
     const more = maMrBtn(mr, () => setMr(!mr)), codes = noCodes ? [] : (st.c || []).filter(Boolean);
     return h(React.Fragment, null,
-      h('div', Object.assign({ className: 'pc-row' + (now ? ' now' : '') + (open ? ' open' : '') + (cls ? ' ' + cls : ''), 'data-pc-row': sl || '' }, a),
+      h('div', Object.assign({ className: 'pc-row' + (now ? ' now' : '') + (open ? ' open' : '') + (big ? ' big' : '') + (cls ? ' ' + cls : ''), 'data-pc-row': sl || '' }, a),
         h('span', { className: 'pc-w' }, wk || ''), h('span', { className: 'pc-d' }, date || ''),
-        h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', null, st.n),
+        h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n),
           st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null,
           codes.map(c => h('button', { key: c, type: 'button', className: 'pc-cd', 'data-std-all': c, title: 'Every lesson with ' + c, onClick: () => onStd && onStd(c) }, c))),
         h('div', { className: 'pc-b ll-lb ll-lb3' }, cl ? maRowGroups(cl, more, chips) : [h('span', { key: 'n', className: 'll-none' }, 'Not built yet'), h('span', { key: 'm', className: 'll-g ll-g-help' }, h('span', { className: 'll-gb' }, more, chips))]),
@@ -117,7 +117,7 @@
       window.__maShowLesson = f; return () => { if (window.__maShowLesson === f) window.__maShowLesson = null; }; });
 
     // ---------- the pieces the views share
-    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, onStd: setStd, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
+    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, big: tab === 'teach' && r.wk === wkNow, onStd: setStd, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
       attrs: { className: r.other ? 'o' : '', 'data-lesson-row': r.j, 'data-lesson-unit': r.other ? '' : r.id, 'data-other': r.other ? r.why || '' : undefined, 'data-week': r.wk, 'data-date': r.iso, 'data-block': r.c } }, o || {}));
     const quizF = (P, wk) => { const q = A && A.weeklyQuiz && x.asA ? A.weeklyQuiz(WQ, grade.id, P, maWn(wk)) : null; return q && q.paper ? ['PDF', q.paper, q.key] : null; };
     const unitF = (id, P, k) => { const ut = A ? A.unitTests(T, id, P)[0] : null, f = ut ? A.pick(ut.links) : {}; return f[k] ? [['PDF', f[k], f[k + 'Key']]] : []; };
