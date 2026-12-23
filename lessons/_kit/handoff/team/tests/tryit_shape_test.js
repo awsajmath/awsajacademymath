@@ -17,6 +17,7 @@ const S = process.env.ROWS ? JSON.parse(require('fs').readFileSync(process.env.R
   volume: [['g5-volume-of-a-cuboid', 'pre-0', 'box move'], ['g5-volume-of-a-cuboid', 'pre-2', 'box'], ['g5-volume-of-a-cuboid', 'ido-2', 'height'], ['g5-volume-of-a-cuboid', 'wedo-2', 'vs'], ['g5-volume-of-a-cuboid', 'youdo-4', 'any'], ['g5-volume-of-composite-solids', 'pre-0', 'box move']],
   shapepicture: [['pk-explain-shape-arrangements', 'ido-0', 'say it'], ['pk-explain-shape-arrangements', 'ido-1', 'copy move'], ['pk-copy-2-d-shape-pictures', 'pre-1', 'describe'], ['pk-copy-2-d-shape-pictures', 'ido-0', 'outline move'], ['pk-copy-2-d-shape-pictures', 'ido-1', 'outline move'], ['pk-copy-2-d-shape-pictures', 'wedo-3', 'spot'], ['pk-copy-2-d-shape-pictures', 'youdo-3', 'missing']],
   shapehunt: [['g1-recognise-2d-and-3d-shapes', 'youdo-1', 'find'], ['g1-lines-of-symmetry-on-shapes', 'pre-2', 'find move']],
+  ...require('./tryit_shape_rows.json'),      // top view and symmetry, every set-up on the site (23 Dec)
   areatiles: [['g3-compare-areas', 'pre-1', 'rows'], ['g3-compare-areas', 'ido-0', 'shapes'], ['g3-compare-areas', 'youdo-3', 'count'], ['g3-compare-areas', 'youdo-6', 'field']]
 };
 (async () => {

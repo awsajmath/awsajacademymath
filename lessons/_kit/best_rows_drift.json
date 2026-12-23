@@ -24628,6 +24628,89 @@ null
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the cylinder in the castle.&quot;, &quot;correct_when&q"
 }
 ],
+"pk-build-numbers-beyond-10-10-13": [
+{
+"from": [
+{
+"k": "patternmaker",
+"pattern": "AB",
+"items": "shapes",
+"things": [
+"red circle",
+"blue circle"
+],
+"len": 5
+},
+{
+"k": "cube",
+"colors": [
+"rbrbr"
+],
+"towers": [
+5
+],
+"work": {
+"do": "copy",
+"tower": "rbrbr",
+"row": 1,
+"next": 1
+}
+},
+{
+"k": "actionpattern",
+"pattern": "AB",
+"things": [
+"red circle",
+"blue circle"
+],
+"len": 5,
+"actions": [
+"red circle",
+"blue circle"
+]
+}
+],
+"to": [
+{
+"k": "patternmaker",
+"pattern": "AB",
+"items": "shapes",
+"things": [
+"red circle",
+"blue circle"
+],
+"len": 5
+},
+{
+"k": "cube",
+"colors": [
+"rbrbr"
+],
+"towers": [
+5
+],
+"work": {
+"do": "copy",
+"tower": "rbrbr",
+"row": 1,
+"next": 1
+}
+},
+{
+"k": "actionpattern",
+"pattern": "AB",
+"actions": [
+"clap",
+"stamp"
+],
+"repeats": 2,
+"blanks": 2
+}
+],
+"pre": "h5>Teacher words</h5><p>“Red, blue repeats. After red comes blue.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to what comes next.&quot;, &quot;choices&quot;: [&quot;lef"
+}
+],
 "pk-compare-capacity": [
 {
 "from": [

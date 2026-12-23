@@ -24274,6 +24274,9 @@
        "The whole circle =",
        "100%"
       ]
+     },
+     "ex": {
+      "say": "For example, cut the circle into 4 equal parts. Every part is in the whole circle."
      }
     },
     {
@@ -27463,7 +27466,8 @@
        "True or False?",
        "False"
       ]
-     }
+     },
+     "ex": 1
     },
     {
      "k": "datatable",
@@ -27537,7 +27541,8 @@
        "True or False?",
        "False"
       ]
-     }
+     },
+     "ex": 1
     }
    ]
   },
@@ -29342,7 +29347,13 @@
      "job": "angle",
      "deg": 110,
      "ask": "rest",
-     "also": "a and b are not equal: *False*. They add to *180°*."
+     "also": "a and b are not equal: *False*. They add to *180°*.",
+     "ex": {
+      "eq": [
+       "a = b?",
+       "False"
+      ]
+     }
     }
    ]
   },
