@@ -20,7 +20,7 @@
   // the model laid out for its room (Tim, 4 Dec: the picture fills the tool area): the circles keep their size and the
   // spread of the parts (sp) and the drop to them (dy) stretch to the room's shape; the facts go under the model or beside
   // it, whichever draws the whole picture bigger (kept on s._fit, not saved)
-  const M = 8, FFS = 44, SMALL = 20;
+  const M = 8, FFS = 44, SMALL = 20, CARDH = 104;
   function solved(s) { return W1.solvePW(s.whole, s.parts, s.st || {}); }
   if (!document.getElementById('tk-css-partwhole')) {
     const st = document.createElement('style'); st.id = 'tk-css-partwhole';
@@ -29,7 +29,10 @@
 .wyt .pw-pl { stroke: #B9C6D6; stroke-width: 3; }
 .wyt .pw-x { fill: none; stroke: #C62828; stroke-width: 4.5; stroke-linecap: round; pointer-events: none; }
 .wyt .pw-ten { fill: none; stroke: #C98A00; stroke-width: 5; pointer-events: none; }
-.wyt .pw-lab { font-size: 30px !important; }`;
+.wyt .pw-lab { font-size: 30px !important; }
+.wyt .pw-halo { fill: none; stroke: #1857b8; stroke-width: 5; stroke-dasharray: 12 9; pointer-events: none; }
+.wyt .pw-chip rect { fill: #FFE9A8; stroke: #C98A00; stroke-width: 3; } .wyt .pw-chip.on rect { stroke: #1857b8; stroke-width: 6; } .wyt .pw-chip { cursor: pointer; }
+.wyt .pw-minus circle { fill: #fff; stroke: #1857b8; stroke-width: 4; } .wyt .pw-minus path { stroke: #1857b8; stroke-width: 6; stroke-linecap: round; } .wyt .pw-minus { cursor: pointer; }`;
     document.head.appendChild(st);
   }
   const transient = (s, k, v) => Object.defineProperty(s, k, { value: v, writable: true, configurable: true, enumerable: false });
@@ -39,7 +42,7 @@
     // the words "whole" and "part" beside their circles (two parts), the counter tray between the parts (Try it)
     const lab = n === 2 ? (isMul(s) ? 96 : 74) : 0, sp0 = Math.max(2 * pr + 40, tray ? 2 * pr + 150 : 0), dy0 = wr + pr + 50;
     const sp = Math.max(sp0, f.sp || (n <= 2 ? 330 : n === 3 ? 250 : 190)), dy = Math.max(dy0, f.dy || 234);
-    const mw = Math.max(2 * wr + 2 * 84, (n - 1) * sp + 2 * pr + 2 * lab) + 2 * M, mh = 2 * wr + dy - wr + pr + 2 * M;
+    const mw = Math.max(2 * wr + 2 * 84, (n - 1) * sp + 2 * pr + 2 * lab) + 2 * M, mh = 2 * wr + dy - wr + pr + 2 * M + (s.dm && s.dm.mv && s.dm.mv.t === 'put' ? CARDH : 0);
     // the working beside (or under) the model (Show me with bigger numbers): the same box on every step
     const pn = s.dm && s.dm.pan, P = pn ? panBox(pn) : null;
     const nf = facts(s).length, beside = (nf > 0 || !!P) && !!f.beside, fc = nf > 4 ? 2 : 1, FW = nf ? Math.max(230, Math.max(...facts(s).map(x => x.length)) * FFS * 0.57 + 34) : 0;
@@ -84,7 +87,7 @@
   }
   const txt = (s, v) => typeof v === 'number' ? fmtU(v, s.unit) : String(v == null ? '' : v);
   function facts(s) {
-    if (!s.facts || s.parts.length !== 2) return [];
+    if (!s.facts || s.parts.length !== 2 || (s.dm && s.dm.mv)) return [];
     const S = solved(s), w = num(S.whole.v), a = num(S.parts[0].v), c = num(S.parts[1].v);
     if (![w, a, c].every(fin)) return [];
     const F = x => fmtU(x, s.unit);
@@ -232,7 +235,34 @@
   // the box beside the model: q the problem's line (its "?" filled at the end), L the lines; n lines on show
   const pan = (q, L, n, done) => ({ q, L, n, done: done || '' });
 
-  function demo(ctx, P) { let d = demo0(ctx, P); if (!d && ctx.start) { try { d = more(ctx, P); } catch (e) { d = null; } }
+  /* ---------------- Try it, one step at a time: the student's own moves on the model (s.dm.mv, only while the step waits)
+     put: the numbers and the ? on cards go into the circles (tap a card, then a circle, or drag it). join: a tap on a part
+     sends its counters to the whole. cross: each tap on the whole crosses out 1 counter. add: each tap on the empty part
+     puts 1 counter in. share: the whole's counters go into the parts, the last part takes the rest. A − takes 1 back. */
+  const cards = (nm, ask, w1) => ({ ask: ask || 'Put each card in its circle. The <b>whole</b> is at the top.', move: true, start: S => { S.dm = { mv: { t: 'put', c: [nm[1], nm[0]].concat(nm.slice(2)), at: {}, sel: null } }; },
+    check: S => { const m = S.dm.mv, n = Object.keys(m.at).length; return n < nm.length ? 'Fill every circle.' : m.c[m.at.w] === nm[0] || `The ${w1 || 'whole'} is all of it.`; } });
+  const mvStart = (mv, rev) => S => { (rev || []).forEach(k => { S.rev[k] = true; }); S.dm = { mv }; };
+  // the lines of working a step adds, each answer a box: "40 + 30 = [ ]"
+  const lineAsk = (L, a, b) => { const N = L.slice(a, b); if (!N.length || N.length > 4 || !N.every(x => /[=:]$/.test(x.l) && /^[\d,.]+( [a-z]+)?$/.test(x.r))) return null; const seen = {};
+    return { ask: N.map(x => esc(x.l) + ' ' + x.r.replace(/^[\d,.]+/, m => { const k = seen[m] = (seen[m] || 0) + 1; return `[[${'0'.repeat(k - 1)}${m}]]`; })).join('<br>'), hint: 'Work it out again.' }; };
+  const cw = ['orange', 'green', 'purple', 'yellow', 'orange', 'green'];
+  const mvOn = ctx => !!(ctx.tr && ctx.tr.move && !ctx.tr.done && ctx.s.dm && ctx.s.dm.mv);
+  function mvTap(ctx, k, chip) {
+    const s = ctx.s, m = s.dm.mv, V = vals(s).map(num), W = V[0], minus = /^-/.test(k || ''), c = k && k.replace('-', '');
+    return ctx.act(() => {
+      if (m.t === 'put') { if (chip != null) { const at = Object.keys(m.at).find(q => m.at[q] === chip); if (at) { delete m.at[at]; m.sel = chip; } else m.sel = m.sel === chip ? null : chip; return; }
+        if (m.at[c] != null && m.sel == null) { m.sel = m.at[c]; delete m.at[c]; return; } if (m.sel == null) return false; m.at[c] = m.sel; m.sel = null; return; }
+      if (m.t === 'join') { if (c === 'w') return m.in.length ? void m.in.pop() : false; const i = +c.slice(1); if (m.in.includes(i)) m.in.splice(m.in.indexOf(i), 1); else m.in.push(i); return; }
+      if (m.t === 'cross' || m.t === 'add') { if (m.t === 'cross' ? c !== 'w' : c !== 'w' && c !== m.k) return false; const n = m.n + (minus ? -1 : 1); if (n < 0 || n > (m.t === 'add' ? W - m.K : W)) return false; m.n = n; return; }
+      if (c === 'w' || m.into[c] == null) return false; const left = m.pool - sum(Object.values(m.into)); if (minus ? !m.into[c] : !left) return false;
+      m.into[c] += minus ? -1 : c === m.last ? left : 1;
+    });
+  }
+
+  function demo(ctx, P) { const d = demo1(ctx, P); if (!d) return d; const l = d.steps[d.steps.length - 1], tf = l.say.match(/sentence is <span class="dm-a">(true|false)</);
+    if (tf && l.try && l.try.ask && !/True\|False/.test(l.try.ask)) l.try.ask += `<br>The sentence is [[True|False:${tf[1] === 'true' ? 'True' : 'False'}]].`;
+    return d; }
+  function demo1(ctx, P) { let d = demo0(ctx, P); if (!d && ctx.start) { try { d = more(ctx, P); } catch (e) { d = null; } }
     const c = d && d.kind === 'whole' && claimed(P.text); if (c && d.ans.length === 1) { const l = d.steps[d.steps.length - 1], y = near(c.r, d.ans[0]); l.say = l.say.replace('<span class="dm-why', ` The sentence is ${SP('a', y ? 'true' : 'false')}.<span class="dm-why`); }
     return d; }
   // "900,000 + 4,000 + 6 = 904,600. Circle True or False.": three or more parts and the total the problem says
@@ -292,6 +322,7 @@
     return plan;
   }
   // fractions with one denominator (2/5 + 1/5; 1 = 5/8 + ?; 4/5 = 3/5 + ?): the same size parts are added or taken away
+  const ps0 = N => N.map((_, j) => j).slice(1);
   function fracDemo(S0, raw, P) {
     const rd = v => { const m = String(v).trim().match(/^(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)$/); if (m) return { w: +(m[1] || 0), n: +m[2], d: +m[3] }; return /^\d+$/.test(String(v).trim()) ? { w: +v, n: 0, d: 0 } : null; };
     const L0 = raw.map(v => isQ(v) ? null : rd(v)), un = raw.map((v, i) => isQ(v) ? i : -1).filter(i => i >= 0); if (un.length !== 1 || raw.some((v, i) => !isQ(v) && !L0[i])) return null;
@@ -307,8 +338,9 @@
     const s1 = i ? `The whole is ${SP('y', nm(0))}. ${kn.length === 1 ? 'One part is' : 'The parts we know are'} ${andL(pt)}.` : `The parts are ${andL(pt)}. Find the whole.`;
     const s2 = i ? `${big ? `${nm(0)} whole${L0[0].w === 1 ? '' : 's'} is ${fr(N[0])}. ` : ''}The parts are ${u(2)}. Take away ${K} ${u(K)}.` : `All the parts are ${u(2)}. Add how many: ${kn.map(j => N[j]).join(' + ')}.`;
     const end = E.end(`The parts are the same size, so we ${i ? 'subtract' : 'add'} the top numbers. The bottom number stays ${d}.`, i ? `${Bd(N[0])} ${u(N[0])} take away ${Bd(K)} is ${Bd(x)} ${u(x)}.` : `${kn.map(j => Bd(N[j])).join(' plus ')} is ${Bd(x)} ${u(x)}.`);
-    const steps = [{ say: s1, run: S => { S.dm = { pan: pan(q, L, 0) }; }, anim: play }, { say: s2, run: S => { S.dm = { pan: pan(q, L, L.length - 1) }; }, anim: play },
-      { say: `The ${i ? 'missing part' : 'whole'} is ${SP('a', A)}.` + end, run: S => { S.st = { answer: A }; S.rev[k] = true; S.dm = { ans: k, arrows: i ? [['w', k]] : kn.map(j => ['p' + (j - 1), 'w']), pan: pan(q, L, L.length, A) }; }, anim: play }];
+    const nmF = [i ? nm(0) : '?'].concat(ps0(N).map(j => j === i ? '?' : nm(j)));
+    const steps = [{ say: s1, try: cards(nmF), run: S => { S.dm = { pan: pan(q, L, 0) }; }, anim: play }, { say: s2, try: { ask: `${i ? 'Take away' : 'Add'} the parts: ${i ? N[0] + ' − ' + kn.map(j => N[j]).join(' − ') : kn.map(j => N[j]).join(' + ')} = [[${x}]] ${u(x)}.`, hint: 'Look at the top numbers.' }, run: S => { S.dm = { pan: pan(q, L, L.length - 1) }; }, anim: play },
+      { try: { ask: `The ${i ? 'missing part' : 'whole'} is <span class="pw-fb">[[${x}]]<b>/</b>[[${'0' + d}]]</span>`, hint: 'Look at the parts.' }, say: `The ${i ? 'missing part' : 'whole'} is ${SP('a', A)}.` + end, run: S => { S.st = { answer: A }; S.rev[k] = true; S.dm = { ans: k, arrows: i ? [['w', k]] : kn.map(j => ['p' + (j - 1), 'w']), pan: pan(q, L, L.length, A) }; }, anim: play }];
     const eq = dn => (i ? [E.g(nm(0))].concat(kn.map(j => E.g(nm(j)))).join(E.op('-')) : kn.map(j => E.g(nm(j))).join(E.op('+'))) + `<span class="eq-op">=</span>${E.a(A, dn)}`;
     return { eq, steps, kind: 'frac', ans: [x], hint: 'Tap a circle to hide it.' };
   }
@@ -346,9 +378,9 @@
     const { F, W, ps } = D, E = eachOf(D); if (!E) return null;
     const by = E.op === '×' ? 'times' : 'divided by', q = `${F(W)} ${E.op} ${E.k} =`, L = ps.map((p, i) => ({ l: `${F(p)} ${E.op} ${E.k} =`, r: F(E.r[i]), c: i })).concat({ l: `${E.r.map(F).join(' + ')} =`, r: F(E.R) });
     const steps = [
-      { say: `Split ${SP('y', F(W))} into easier parts: ${andL(ps.map((p, i) => SP(PC[i], F(p))))}.`, run: S => { S.dm = { pan: pan(q, L, 0), arrows: ps.map((_, i) => ['w', 'p' + i]) }; }, anim: play },
-      { say: `${E.op === '×' ? 'Multiply' : 'Divide'} each part by ${E.k}.`, run: S => { S.dm = { pan: pan(q, L, ps.length), from1: 1 }; }, anim: play },
-      { say: `Add the two answers. ${F(W)} ${E.op} ${E.k} = ${SP('a', F(E.R))}.`.replace('two', ps.length === 2 ? 'two' : String(ps.length)) + EQ().end(`The parts make ${F(W)}, so the answers add up too.`, `${Bd(F(W))} ${by} ${Bd(E.k)} is ${Bd(F(E.R))}.`), run: S => { S.dm = { pan: pan(q, L, L.length, F(E.R)) }; }, anim: play },
+      { try: false, say: `Split ${SP('y', F(W))} into easier parts: ${andL(ps.map((p, i) => SP(PC[i], F(p))))}.`, run: S => { S.dm = { pan: pan(q, L, 0), arrows: ps.map((_, i) => ['w', 'p' + i]) }; }, anim: play },
+      { try: lineAsk(L, 0, ps.length), say: `${E.op === '×' ? 'Multiply' : 'Divide'} each part by ${E.k}.`, run: S => { S.dm = { pan: pan(q, L, ps.length), from1: 1 }; }, anim: play },
+      { try: lineAsk(L, ps.length, L.length), say: `Add the two answers. ${F(W)} ${E.op} ${E.k} = ${SP('a', F(E.R))}.`.replace('two', ps.length === 2 ? 'two' : String(ps.length)) + EQ().end(`The parts make ${F(W)}, so the answers add up too.`, `${Bd(F(W))} ${by} ${Bd(E.k)} is ${Bd(F(E.R))}.`), run: S => { S.dm = { pan: pan(q, L, L.length, F(E.R)) }; }, anim: play },
     ];
     return { eq: d => `${EQ().g(F(W))}${EQ().op(E.op)}${EQ().g(E.k)}<span class="eq-op">=</span>${EQ().a(F(E.R), d)}`, steps, kind: 'each', ans: [E.R] };
   }
@@ -362,7 +394,8 @@
     const s1 = { say: `The ${n === 2 ? 'two ' : ''}parts are ${andL(pt)}.${which ? '' : ' Find the whole.'}` };
     const echo = which ? `${Bd(F(W))} is the whole. ${andL(ps.map(p => Bd(F(p))))} are the parts.` : dbl && asks ? `Double ${Bd(F(ps[0]))} is ${Bd(F(W))}.` : `${andL(ps.map(p => Bd(F(p))))} make ${Bd(F(W))}.`;
     const why = which ? 'The whole is all the parts together.' : dbl ? 'Both parts are the same. It is a double.' : `The whole is all of it: ${n === 2 ? 'both' : 'all the'} parts together.`;
-    let steps;
+    let steps; const nmW = [which ? F(W) : '?'].concat(ps.map(F)), sumT = { ask: `${plain} = [[${F(W)}]]`, hint: D.ctr ? 'Count again.' : 'Add again.' };
+    if (which) s1.try = cards(nmW, 'Which number is the <b>whole</b>? Put each card in a circle.'); else if (D.ctr) s1.try = false; else if (n <= 4) s1.try = cards(nmW);
     if (D.ctr) {
       let how, ten = 0;
       if (which) how = `Join them: ${plain} = ${F(W)}.`;
@@ -374,20 +407,20 @@
       else how = lo <= 5 ? `Start at ${F(hi)}. Count on: ${onList(hi, W)}.` : `Count them all.`;
       s1.run = S => { S.dm = { blank }; }; s1.anim = play;
       steps = [s1,
-        { say: `Put the parts together. Now it is one group.`, run: S => { S.rev.w = true; S.dm = { from: { w: 'parts' }, fade: all, qnum: { w: 1 }, arrows }; }, anim: play },
-        { say: `${how} The whole is ${SP('a', F(W))}.` + E.end(why, echo), run: S => { S.rev.w = true; S.dm = { ans: 'w', fade: all, ten, count: 'w' }; }, anim: play }];
+        { try: { ask: `Put the parts together. Tap ${n === 2 ? 'both parts' : 'each part'}.`, move: true, start: mvStart({ t: 'join', in: [] }, ['w']), check: S => ps.every((p, i) => !p || S.dm.mv.in.includes(i)) || 'One part is left.' }, say: `Put the parts together. Now it is one group.`, run: S => { S.rev.w = true; S.dm = { from: { w: 'parts' }, fade: all, qnum: { w: 1 }, arrows }; }, anim: play },
+        { try: sumT, say: `${how} The whole is ${SP('a', F(W))}.` + E.end(why, echo), run: S => { S.rev.w = true; S.dm = { ans: 'w', fade: all, ten, count: 'w' }; }, anim: play }];
     } else {
       const wk = which ? null : addWork(ps, F), q = `${plain} =`;
       if (wk) {
         const L = wk.L;
         steps = [Object.assign(s1, { run: S => { S.dm = { pan: pan(q, L, 0) }; }, anim: play }),
-          { say: wk.how, run: S => { S.dm = { pan: pan(q, L, L.length - 1) }; }, anim: play },
-          { say: `${L[L.length - 1].l} ${F(W)}. The whole is ${SP('a', F(W))}.` + E.end(why, echo), run: S => { S.rev.w = true; S.dm = { ans: 'w', arrows, pan: pan(q, L, L.length, F(W)) }; }, anim: play }];
+          { try: lineAsk(L, 0, L.length - 1), say: wk.how, run: S => { S.dm = { pan: pan(q, L, L.length - 1) }; }, anim: play },
+          { try: lineAsk(L, L.length - 1, L.length), say: `${L[L.length - 1].l} ${F(W)}. The whole is ${SP('a', F(W))}.` + E.end(why, echo), run: S => { S.rev.w = true; S.dm = { ans: 'w', arrows, pan: pan(q, L, L.length, F(W)) }; }, anim: play }];
       } else {
         const pv = !which && placeSay(ps);
         steps = [Object.assign(s1, { run: S => { S.dm = which ? { blank } : {}; }, anim: play }),
-          { say: `Put the parts together: ${pt.join(' + ')}.`, run: S => { S.dm = { nonum: { w: 1 }, expr: { w: plain }, from: { w: 'parts' }, arrows }; if (which) S.dm.qx = { w: 1 }; }, anim: play },
-          { say: `${pv ? pv + ' ' : ''}The whole is ${SP('a', F(W))}.` + E.end(why, echo), run: S => { S.rev.w = true; S.dm = { ans: 'w' }; }, anim: play }];
+          { try: false, say: `Put the parts together: ${pt.join(' + ')}.`, run: S => { S.dm = { nonum: { w: 1 }, expr: { w: plain }, from: { w: 'parts' }, arrows }; if (which) S.dm.qx = { w: 1 }; }, anim: play },
+          { try: sumT, say: `${pv ? pv + ' ' : ''}The whole is ${SP('a', F(W))}.` + E.end(why, echo), run: S => { S.rev.w = true; S.dm = { ans: 'w' }; }, anim: play }];
       }
     }
     let eq;
@@ -416,25 +449,27 @@
     const why = `The parts make the whole: ${ps.map(F).join(' + ')} = ${F(W)}.`, kT = kn.map(j => Bd(F(ps[j])));
     const echo = countOn ? `${kn[0] < i ? `${kT[0]} and ${Bd(F(x))}` : `${Bd(F(x))} and ${kT[0]}`} make ${Bd(F(W))}.` : kn.length === 1 ? `${Bd(F(W))} take away ${kT[0]} is ${Bd(F(x))}.` : `${andL(ps.map(p => Bd(F(p))))} make ${Bd(F(W))}.`;
     const last = `The ${ps.length === 2 ? 'other' : 'missing'} part is ${SP('a', F(x))}.` + E.end(why, echo), end = o => S => { S.rev[k] = true; S.dm = Object.assign({ ans: k }, o); };
-    let steps;
+    let steps; const nmP = [F(W)].concat(ps.map((p, j) => j === i ? '?' : F(p))), kS = kn.map(j => F(ps[j]));
     if (D.ctr) {
-      steps = [{ say: s1, run: S => { S.dm = { wn: 1 }; }, anim: play },
-        { say: x === 0 ? `Take the part away. There are no counters left.` : countOn ? `Start at ${F(K)}. Count on to ${F(W)}: ${onList(K, W)}.` : `Take ${kn.length === 1 ? 'the part' : 'the parts'} we know away: ${F(W)} − ${knT.join(' − ')}. What is left?`,
+      const cross = { ask: `Take ${knT.join(' and ')} away. Tap the whole to cross out.`, move: true, start: mvStart({ t: 'cross', n: 0 }), check: S => S.dm.mv.n === K || (S.dm.mv.n ? `You crossed out ${S.dm.mv.n}.` : 'Tap the whole.') };
+      const more1 = { ask: `Start at ${F(K)}. Tap the empty part until the whole is full.`, move: true, start: mvStart({ t: 'add', k, K, n: 0 }), check: S => S.dm.mv.n === x || (S.dm.mv.n ? `${F(K)} and ${S.dm.mv.n} make ${F(K + S.dm.mv.n)}.` : 'Tap the empty part.') };
+      steps = [{ try: false, say: s1, run: S => { S.dm = { wn: 1 }; }, anim: play },
+        { try: countOn ? more1 : K ? cross : false, say: x === 0 ? `Take the part away. There are no counters left.` : countOn ? `Start at ${F(K)}. Count on to ${F(W)}: ${onList(K, W)}.` : `Take ${kn.length === 1 ? 'the part' : 'the parts'} we know away: ${F(W)} − ${knT.join(' − ')}. What is left?`,
           run: S => { S.dm = countOn ? { wfade: kn, count: 'w', cfrom: i } : { wfade: kn, wcross: 1 }; }, anim: play },
-        { say: (x === 0 ? '' : countOn ? `We counted ${F(x)} more. ` : `Move what is left. Count: ${F(x)}. `) + last, run: end({ from: { [k]: 'w' }, wfade: kn, wcross: countOn ? 0 : 1, arrows: [['w', k]], count: k }), anim: play }];
+        { try: { ask: plus ? `How many ${countOn ? 'more' : 'are left'}? ${kn.length > 1 || kn[0] < i ? `${kS.join(' + ')} + [[${F(x)}]]` : `[[${F(x)}]] + ${kS[0]}`} = ${F(W)}` : `How many are left? ${F(W)} − ${kS.join(' − ')} = [[${F(x)}]]`, hint: 'Count again.' }, say: (x === 0 ? '' : countOn ? `We counted ${F(x)} more. ` : `Move what is left. Count: ${F(x)}. `) + last, run: end({ from: { [k]: 'w' }, wfade: kn, wcross: countOn ? 0 : 1, arrows: [['w', k]], count: k }), anim: play }];
     } else {
       const pre = kn.length > 1 ? addWork(kn.map(j => ps[j]).concat(0), F) || { L: [{ l: `${kn.map(j => F(ps[j])).join(' + ')} =`, r: F(K) }] } : null;
       const wk = subWork(W, K, F), q = `${F(W)} − ${kn.map(j => F(ps[j])).join(' − ')} =`, L = pre ? pre.L.concat({ l: `${F(W)} − ${F(K)} =`, r: F(x) }) : wk && wk.L;
       if (L) {
         const say2 = pre ? `Add the parts we know. They make ${F(K)}.` : wk.one ? `Think of ${wk.one}. Take the part away.` : wk.D.length === 2 ? `Take ${F(K)} away in 2 steps: first ${F(wk.D[0])}, then ${F(wk.D[1])}.` : `Take ${F(K)} away in steps: ${wk.D.map(F).join(', ')}.`;
         const m = L.length - 1;
-        steps = [{ say: s1, run: S => { S.dm = { pan: pan(q, L, 0) }; }, anim: play },
-          { say: say2, run: S => { S.dm = { pan: pan(q, L, m) }; }, anim: play },
-          { say: `${wk && wk.one && !pre ? '' : `${L[m].l} ${F(x)}. `}` + last, run: end({ arrows: [['w', k]], pan: pan(q, L, m + 1, F(x)) }), anim: play }];
+        steps = [{ try: ps.length <= 4 ? cards(nmP) : false, say: s1, run: S => { S.dm = { pan: pan(q, L, 0) }; }, anim: play },
+          { try: lineAsk(L, 0, m), say: say2, run: S => { S.dm = { pan: pan(q, L, m) }; }, anim: play },
+          { try: lineAsk(L, m, m + 1), say: `${wk && wk.one && !pre ? '' : `${L[m].l} ${F(x)}. `}` + last, run: end({ arrows: [['w', k]], pan: pan(q, L, m + 1, F(x)) }), anim: play }];
       } else {
-        steps = [{ say: s1, run: S => { S.dm = {}; }, anim: play },
-          { say: K === 0 ? 'Take the part away. 0 takes nothing.' : `Take the part away: ${F(W)} − ${knT[0]}.`, run: S => { S.dm = { expr: { [k]: `${F(W)} − ${F(K)}` }, arrows: [['w', k]] }; }, anim: play },
-          { say: `${F(W)} − ${F(K)} = ${F(x)}. ` + last, run: end({}), anim: play }];
+        steps = [{ try: cards(nmP), say: s1, run: S => { S.dm = {}; }, anim: play },
+          { try: false, say: K === 0 ? 'Take the part away. 0 takes nothing.' : `Take the part away: ${F(W)} − ${knT[0]}.`, run: S => { S.dm = { expr: { [k]: `${F(W)} − ${F(K)}` }, arrows: [['w', k]] }; }, anim: play },
+          { try: { ask: `${F(W)} − ${F(K)} = [[${F(x)}]]`, hint: 'Work it out again.' }, say: `${F(W)} − ${F(K)} = ${F(x)}. ` + last, run: end({}), anim: play }];
       }
     }
     const eq = exE || (done => `${E.g(F(W))}${kn.map(j => E.op('-') + E.g(F(ps[j]))).join('')}<span class="eq-op">=</span>${E.a(F(x), done)}`);
@@ -458,9 +493,13 @@
     if (D.ctr) {
       const ten = pv && W > 10;
       if (ten) kind = 'split-pv';
-      steps = [{ say: s1, run: S => { S.dm = { wn: 1, blank }; }, anim: play },
-        { say: ten ? 'Put 10 in one part. The rest go in the other part.' : `Move the counters. Every counter goes to a part.`, run: S => { rev(S); S.dm = { from, wfade: ps.map((_, j) => j), arrows, qnum: Object.fromEntries(unk.map(k => [k, 1])) }; }, anim: play },
-        { say: `Count each part. ${parts}` + end, run: S => { rev(S); S.dm = { ans: unk, wfade: ps.map((_, j) => j), count: unk }; }, anim: play }];
+      const lead = un.slice(0, -1), lst = un[un.length - 1], pool = sum(un.map(j => ps[j])), put = lead.filter(j => ps[j]).map(j => `Put ${SP(PC[j], F(ps[j]))} in the ${cw[j]} part.`).join(' ');
+      const share = { ask: `${put} Tap the ${cw[lst]} part for the rest.`, move: true, start: mvStart({ t: 'share', into: Object.fromEntries(unk.map(k => [k, 0])), last: 'p' + lst, pool }, unk),
+        check: S => { const t = S.dm.mv.into, b = lead.find(j => t['p' + j] !== ps[j]); return b != null ? `${t['p' + b]} ${t['p' + b] === 1 ? 'is' : 'are'} in the ${cw[b]} part.` : sum(Object.values(t)) === pool || 'Some counters are left.'; } };
+      const cntT = { ask: `Count. ${F(W)} = ${ps.map((p, j) => j === lst || (un.includes(j) && !ten && un.length === 2 && kn.length) ? `[[${F(p)}]]` : F(p)).join(' + ')}`, hint: `Count the ${cw[lst]} ones.` };
+      steps = [{ try: false, say: s1, run: S => { S.dm = { wn: 1, blank }; }, anim: play },
+        { try: share, say: ten ? 'Put 10 in one part. The rest go in the other part.' : `Move the counters. Every counter goes to a part.`, run: S => { rev(S); S.dm = { from, wfade: ps.map((_, j) => j), arrows, qnum: Object.fromEntries(unk.map(k => [k, 1])) }; }, anim: play },
+        { try: cntT, say: `Count each part. ${parts}` + end, run: S => { rev(S); S.dm = { ans: unk, wfade: ps.map((_, j) => j), count: unk }; }, anim: play }];
     } else {
       // two parts: tens and ones (53 = 50 + 3), hundreds and the rest (412 = 400 + 12)
       let L = null, how = '';
@@ -475,9 +514,12 @@
         else return null;
       }
       const q = n > 3 ? F(W) : `${F(W)} = ${ps.map((p, j) => un.includes(j) ? '?' : F(p)).join(' + ')}`, qd = n > 3 ? F(W) : `${F(W)} = ${ps.map(F).join(' + ')}`, half = kind === 'split-pv';
-      steps = [{ say: s1, run: S => { S.dm = { pan: Object.assign(pan(q, L, 0), { full: 1 }), blank }; }, anim: play },
-        { say: how, run: S => { S.dm = { pan: Object.assign(pan(q, L, half ? L.length : kn.length ? 1 : L.length), { full: 1, noR: half || !kn.length }), blank }; }, anim: play },
-        { say: parts + end, run: S => { rev(S); S.dm = { ans: unk, arrows, pan: Object.assign(pan(qd, L, L.length, 1), { full: 1 }) }; }, anim: play }];
+      const PD = 'millions,hundred thousands,ten thousands,thousands,hundreds,tens,ones,tenths,hundredths,thousandths'.split(',');
+      const digs = pv && un.length <= 5 ? { ask: `${F(W)} has ${andL(un.map((j, q) => `[[${'0'.repeat(q)}${pl[j][0]}]] ${pl[j][0] === 1 && !PD.includes(pl[j][1]) ? pl[j][1] : one(pl[j][0], pl[j][1]).replace(/^\d+ /, '')}`))}.`, hint: 'Look at each digit.' } : lineAsk(L, 0, half ? L.length : 1);
+      const vA = un.length <= 6 ? { ask: `${F(W)} = ${ps.map((p, j) => un.includes(j) ? `[[${'0'.repeat(ps.slice(0, j).filter(z => z === p).length)}${F(p)}]]` : F(p)).join(' + ')}`, hint: pv ? 'Look at each digit.' : 'The parts make the whole.' } : null;
+      steps = [{ try: false, say: s1, run: S => { S.dm = { pan: Object.assign(pan(q, L, 0), { full: 1 }), blank }; }, anim: play },
+        { try: digs, say: how, run: S => { S.dm = { pan: Object.assign(pan(q, L, half ? L.length : kn.length ? 1 : L.length), { full: 1, noR: half || !kn.length }), blank }; }, anim: play },
+        { try: vA, say: parts + end, run: S => { rev(S); S.dm = { ans: unk, arrows, pan: Object.assign(pan(qd, L, L.length, 1), { full: 1 }) }; }, anim: play }];
     }
     const eq = done => `${E.g(F(W))}<span class="eq-op">=</span>${ps.map((p, j) => un.includes(j) ? E.a(F(p), done) : E.g(F(p))).join(E.op('+'))}`;
     return { eq, steps, kind, ans: un.map(j => ps[j]) };
@@ -496,16 +538,17 @@
     const unk = KEYS(S0).filter(k => k === 'w' ? isQ(S0.whole) : isQ(S0.parts[+k.slice(1)])); if (unk.length > 1) return null;
     const show = (S, L) => { L.forEach(i => { S.rev['f' + i] = true; }); }, on = L => S => { unk.forEach(k => { S.rev[k] = true; }); show(S, L); };
     const names = mul ? `The total is ${SP('y', F(W))}. The two factors are ${SP('o', F(a))} and ${SP('g', F(b))}.` : `The whole is ${SP('y', F(W))}. The parts are ${SP('o', F(a))} and ${SP('g', F(b))}.`;
-    const steps = [];
+    const steps = [], nmA = [W, a, b].map((v, j) => unk.includes(KEYS(S0)[j]) ? '?' : F(v)), put = cards(nmA, mul ? 'Put each card in its circle. The <b>total</b> is at the top.' : null, mul ? 'total' : null);
+    const [o1, o2] = mul ? ['×', '÷'] : ['+', '−'], fx = (l, m) => { const q = {}; return { ask: l.map(z => z.replace(/\[(.*?)\]/g, (_, v) => { q[v] = (q[v] || 0) + 1; return `[[${'0'.repeat(q[v] - 1)}${v}]]`; })).join('<br>'), hint: 'Look at the numbers again.' }; };
     if (unk.length) {
       const k = unk[0], x = k === 'w' ? W : k === 'p0' ? a : b, o = k === 'p0' ? b : a, nm = k === 'w' ? (mul ? 'total' : 'whole') : mul ? 'other factor' : 'other part';
-      steps.push({ say: k === 'w' ? `The ${mul ? 'factors' : 'parts'} are ${SP('o', F(a))} and ${SP('g', F(b))}. Find the ${nm}.` : `The ${mul ? 'total' : 'whole'} is ${SP('y', F(W))}. One ${mul ? 'factor' : 'part'} is ${SP(k === 'p0' ? 'g' : 'o', F(o))}. Find the ${nm}.`, run: S => { S.dm = { hot: null }; }, anim: play });
-      steps.push({ say: `${k === 'w' ? (mul ? 'Multiply' : 'Join the parts') : mul ? 'Use the inverse. Divide' : 'Use the inverse. Take the part away'}: ${k === 'w' ? `${F(a)} ${mul ? '×' : '+'} ${F(b)}` : `${F(W)} ${mul ? '÷' : '−'} ${F(o)}`} = <b>${F(x)}</b>.`, run: S => { S.rev[k] = true; S.dm = { arrows: k === 'w' ? [['p0', 'w'], ['p1', 'w']] : [['w', k]] }; }, anim: play });
-      steps.push({ say: `Now write the ${k1} fact${A.length > 1 ? 's' : ''}. Then the ${k2} fact${B.length > 1 ? 's' : ''}.` + E.end(`${mul ? 'Dividing undoes multiplying' : 'Taking away undoes adding'}.`, `Same three numbers. ${mul ? 'Multiply and divide' : 'Add and take away'}.`), run: S => { on(idx)(S); S.dm = { hot: idx, fnew: idx }; }, anim: play });
+      steps.push({ try: put, say: k === 'w' ? `The ${mul ? 'factors' : 'parts'} are ${SP('o', F(a))} and ${SP('g', F(b))}. Find the ${nm}.` : `The ${mul ? 'total' : 'whole'} is ${SP('y', F(W))}. One ${mul ? 'factor' : 'part'} is ${SP(k === 'p0' ? 'g' : 'o', F(o))}. Find the ${nm}.`, run: S => { S.dm = { hot: null }; }, anim: play });
+      steps.push({ try: { ask: `Find the missing number. ${k === 'w' ? `${F(a)} ${o1} ${F(b)}` : `${F(W)} ${o2} ${F(o)}`} = [[${F(x)}]]`, hint: 'Work it out again.' }, say: `${k === 'w' ? (mul ? 'Multiply' : 'Join the parts') : mul ? 'Use the inverse. Divide' : 'Use the inverse. Take the part away'}: ${k === 'w' ? `${F(a)} ${mul ? '×' : '+'} ${F(b)}` : `${F(W)} ${mul ? '÷' : '−'} ${F(o)}`} = <b>${F(x)}</b>.`, run: S => { S.rev[k] = true; S.dm = { arrows: k === 'w' ? [['p0', 'w'], ['p1', 'w']] : [['w', k]] }; }, anim: play });
+      steps.push({ try: fx([`${F(b)} ${o1} [${F(a)}] = [${F(W)}]`, `${F(W)} ${o2} ${F(a)} = [${F(b)}]`]), say: `Now write the ${k1} fact${A.length > 1 ? 's' : ''}. Then the ${k2} fact${B.length > 1 ? 's' : ''}.` + E.end(`${mul ? 'Dividing undoes multiplying' : 'Taking away undoes adding'}.`, `Same three numbers. ${mul ? 'Multiply and divide' : 'Add and take away'}.`), run: S => { on(idx)(S); S.dm = { hot: idx, fnew: idx }; }, anim: play });
     } else {
-      steps.push({ say: names, run: S => { S.dm = {}; }, anim: play });
-      steps.push({ say: (mul ? 'Multiply the factors.' : 'Add the parts.') + (same ? ` They are the same, so there is no swap.` : ` Swap them. The ${mul ? 'total' : 'whole'} stays the same.`), run: S => { on(A)(S); S.dm = { fnew: A, arrows: mul ? null : [['p0', 'w'], ['p1', 'w']] }; }, anim: play });
-      steps.push({ say: (mul ? 'Now divide. Start with the total.' : 'Now subtract. Start with the whole.') + ` That makes ${FS.length} facts.` + E.end(`${mul ? 'Dividing undoes multiplying' : 'Taking away undoes adding'}.`, `Same three numbers. ${mul ? 'Multiply and divide' : 'Add and take away'}.`), run: S => { on(idx)(S); S.dm = { fnew: B, arrows: mul ? null : [['w', 'p0'], ['w', 'p1']] }; }, anim: play });
+      steps.push({ try: put, say: names, run: S => { S.dm = {}; }, anim: play });
+      steps.push({ try: fx([`${F(a)} ${o1} [${F(b)}] = ${F(W)}`].concat(same ? [] : [`${F(b)} ${o1} [${F(a)}] = ${F(W)}`])), say: (mul ? 'Multiply the factors.' : 'Add the parts.') + (same ? ` They are the same, so there is no swap.` : ` Swap them. The ${mul ? 'total' : 'whole'} stays the same.`), run: S => { on(A)(S); S.dm = { fnew: A, arrows: mul ? null : [['p0', 'w'], ['p1', 'w']] }; }, anim: play });
+      steps.push({ try: fx([`${F(W)} ${o2} ${F(a)} = [${F(b)}]`].concat(same ? [] : [`${F(W)} ${o2} [${F(b)}] = ${F(a)}`])), say: (mul ? 'Now divide. Start with the total.' : 'Now subtract. Start with the whole.') + ` That makes ${FS.length} facts.` + E.end(`${mul ? 'Dividing undoes multiplying' : 'Taking away undoes adding'}.`, `Same three numbers. ${mul ? 'Multiply and divide' : 'Add and take away'}.`), run: S => { on(idx)(S); S.dm = { fnew: B, arrows: mul ? null : [['w', 'p0'], ['w', 'p1']] }; }, anim: play });
     }
     const eq = d => `<span class="eq-w">Facts:</span>${[['p0', a], ['p1', b], ['w', W]].map(([k, v]) => unk.includes(k) ? E.a(F(v), d) : E.g(F(v))).join('')}`;
     return { eq, steps, kind: mul ? 'facts-mul' : unk.length ? 'facts-miss' : 'facts', ans: unk.length ? [unk[0] === 'w' ? W : unk[0] === 'p0' ? a : b] : V, hidden: true };
@@ -521,8 +564,13 @@
   // steps from lines of working. o: { q, done, L, fs, s: [the words of each step], n: [lines shown at each step], eq, ans, kind, arr }
   function panPlan(D, o) {
     const E = EQ(), k = o.s.length, unk = KEYS(D.S0).filter(x => x === 'w' ? isQ(D.S0.whole) : isQ(D.S0.parts[+x.slice(1)]));
-    return { eq: o.eq, kind: o.kind, ans: o.ans || [], hint: 'Tap a circle to change its number or hide it.', hidden: o.hidden, steps: o.s.map((say, i) => ({ say: say + (i === k - 1 ? E.end(o.why, o.echo) : ''), anim: play,
+    return { eq: o.eq, kind: o.kind, ans: o.ans || [], hint: 'Tap a circle to change its number or hide it.', hidden: o.hidden, steps: o.s.map((say, i) => ({ try: panTry(o, i, k), say: say + (i === k - 1 ? E.end(o.why, o.echo) : ''), anim: play,
       run: S => { if (o.all || i === k - 1) unk.forEach(x => { S.rev[x] = true; }); if (o.set) o.set(S, i); S.dm = { pan: Object.assign(pan(o.q, o.L, o.n[i], i === k - 1 ? o.done || ' ' : ''), { full: o.done ? 0 : 1, fs: o.fs || 0, dz: o.done || '' }), arrows: i === 0 && o.arr ? D.ps.map((_, j) => ['w', 'p' + j]) : null }; if (o.blank) S.dm.blank = o.blank(i); } })) };
+  }
+  // a step of a pan plan: read it when it only names the numbers; its new lines of working as boxes; else the words' own box
+  function panTry(o, i, k) {
+    const a = i ? o.n[i - 1] : 0, b = o.n[i]; if (!i && !b) return false; const as = [...o.s[i].matchAll(/dm-a">([^<]*)</g)].map(x => x[1]), N = o.L.slice(a, b).filter(x => !x.k), q = N.length ? lineAsk(N, 0, N.length) : null;
+    return q && (i < k - 1 || as.every(x => N.some(z => z.r === x))) ? q : null;
   }
   // 564 + 478 and 563 + 479: how the numbers changed, so how the answer changed (no need to work it out)
   function change(op, a, b, c, d, F) {
@@ -597,10 +645,10 @@
     /* "Count the beanbags outside": one of the two parts */
     if (D.ctr && n === 2 && (m = q.match(/^count the (\w+) (inside|outside)\b/i))) { const i = /inside/i.test(m[2]) ? 0 : 1, x = ps[i]; if (!new RegExp(`(?<!\\d)${x}(?!\\d)`).test(A)) return null; const o = { ['p' + (1 - i)]: 1 }, k = 'p' + i, c = PC[i];
       return { kind: 'count-part', ans: [x], hidden: false, hint: 'Drag counters into the parts. The whole counts them.', eq: d => `<span class="eq-op">${esc(cap(m[2]))}:</span>${E.a(F(x), d)}`, steps: [
-        { say: `Some ${esc(m[1])} are inside. Some are outside.`, run: S => { S.dm = { blank: { w: 1 }, qnum: { p0: 1, p1: 1 } }; }, anim: play }, { say: `Look ${esc(m[2])} only. Point to each one: ${onList(0, x)}.`, run: S => { S.dm = { blank: { w: 1 }, qnum: { p0: 1, p1: 1 }, fade: o, count: k }; }, anim: play },
-        { say: `There ${x === 1 ? 'is' : 'are'} ${SP('a', F(x))} ${esc(m[2])}.` + E.end('Count one part. Do not count the other part.', `${Bd(F(x))} ${esc(m[2])}.`), run: S => { S.dm = { blank: { w: 1 }, fade: o, ans: k }; }, anim: play }] }; }
+        { try: false, say: `Some ${esc(m[1])} are inside. Some are outside.`, run: S => { S.dm = { blank: { w: 1 }, qnum: { p0: 1, p1: 1 } }; }, anim: play }, { try: { ask: `Look ${esc(m[2])} only. How many ${esc(m[1])}? [[${F(x)}]]`, hint: 'Point to each one. Count again.' }, say: `Look ${esc(m[2])} only. Point to each one: ${onList(0, x)}.`, run: S => { S.dm = { blank: { w: 1 }, qnum: { p0: 1, p1: 1 }, fade: o, count: k }; }, anim: play },
+        { try: false, say: `There ${x === 1 ? 'is' : 'are'} ${SP('a', F(x))} ${esc(m[2])}.` + E.end('Count one part. Do not count the other part.', `${Bd(F(x))} ${esc(m[2])}.`), run: S => { S.dm = { blank: { w: 1 }, fade: o, ans: k }; }, anim: play }] }; }
     /* the other wing, the other side: a double */
-    if (D.ctr && n === 2 && ps[0] === ps[1] && /draw the same/i.test(q)) { const th = (q.match(/draw the same (\w+)/i) || [])[1] || 'dots', p = wholeDemo(D, false), side = /wing/i.test(q) ? 'wing' : 'side'; if (!p || (A && !new RegExp(`(?<!\\d)${ps[0]} ${th}`).test(A))) return null; p.steps[0].say = `One ${side} has ${SP('o', F(ps[0]))} ${th}.`; p.steps[1].say = `Draw ${SP('g', F(ps[0]))} ${th} on the other ${side}. Now both ${side}s are the same.`; const r0 = p.steps[0].run; p.steps[0].run = S => { r0(S); S.dm.blank = { w: 1, p1: 1 }; S.dm.fade = { p1: 1 }; }; p.eq = d => `${E.g(F(ps[0]))}${E.op('+')}${E.a(F(ps[0]), d)}${eqs}${E.g(F(W))}`; p.ans = [ps[0]]; return tail(p, `So we draw ${SP('a', F(ps[0]))} ${th}.`); }
+    if (D.ctr && n === 2 && ps[0] === ps[1] && /draw the same/i.test(q)) { const th = (q.match(/draw the same (\w+)/i) || [])[1] || 'dots', p = wholeDemo(D, false), side = /wing/i.test(q) ? 'wing' : 'side'; if (!p || (A && !new RegExp(`(?<!\\d)${ps[0]} ${th}`).test(A))) return null; p.steps[0].say = `One ${side} has ${SP('o', F(ps[0]))} ${th}.`; p.steps[1].say = `Draw ${SP('g', F(ps[0]))} ${th} on the other ${side}. Now both ${side}s are the same.`; p.steps[1].try = { ask: `The other ${side} is the same. How many ${th} do you draw? [[${F(ps[0])}]]`, hint: `Count the ${th} on the first ${side}.` }; const r0 = p.steps[0].run; p.steps[0].run = S => { r0(S); S.dm.blank = { w: 1, p1: 1 }; S.dm.fade = { p1: 1 }; }; p.eq = d => `${E.g(F(ps[0]))}${E.op('+')}${E.a(F(ps[0]), d)}${eqs}${E.g(F(W))}`; p.ans = [ps[0]]; return tail(p, `So we draw ${SP('a', F(ps[0]))} ${th}.`); }
     /* a fact used again: 3 + 5 = 8, so 83 + 5 = 88 */
     const SM = [...un.replace(/[−–]/g, '-').matchAll(/(?<!\d)(\d+) ([-+]) (\d+) = \[(\d+)\]/g)].map(x => ({ a: +x[1], op: x[2], b: +x[3], r: +x[4] })), T2 = x => `${x.a} ${x.op === '-' ? '−' : '+'} ${x.b}`, ok2 = x => (x.op === '+' ? x.a + x.b : x.a - x.b) === x.r;
     if (/use the fact/i.test(q) && n === 2 && SM.length && SM.every(x => ok2(x) && x.op === '+' && ((x.a % 10 === ps[0] && x.b === ps[1]) || (x.a % 10 === ps[1] && x.b === ps[0])) && W < 10)) { const L = [{ l: `${ps[0]} + ${ps[1]} =`, r: String(W), k: 1 }].concat(SM.map(x => ({ l: `${T2(x)} =`, r: String(x.r) }))), x = SM[0], t = x.a - x.a % 10;
@@ -762,10 +810,11 @@
       // the facts go under the model or beside it, whichever lets the whole picture show bigger in its room (tool_read):
       // the model is never shrunk to make room for the facts; text grows with A− / A+ (tz)
       const s0 = ctx.s;
-      transient(s0, '_tray', ctx.mode !== 'show' && ctrOn(s0) && s0.parts.length === 2 && !s0.facts);
+      transient(s0, '_tray', ctx.mode !== 'show' && !ctx.tr && ctrOn(s0) && s0.parts.length === 2 && !s0.facts);
       fitRoom(ctx);
-      const { s, v } = ctx, G = geo(s), S = solved(s), sel = ctx.sel || {}, tz = ctx.z || 1, FS = facts(s), nf = FS.length;
-      const { fc, beside, VW, VH, FW } = G, dm = s.dm || {}, ctr = ctrOn(s), n = G.n, mul = isMul(s);
+      const { s, v } = ctx, G = geo(s), S = solved(s), sel = ctx.sel || {}, tz = ctx.z || 1, FS = facts(s), nf = FS.length, mv = mvOn(ctx) ? s.dm.mv : null;
+      // which number is the whole: once the student has put the cards in, the whole stays on the picture
+      const { fc, beside, VW, VH, FW } = G, dm = ctx.tr && s.dm && ctx.dplan && ctx.dplan.kind === 'which' ? Object.assign({}, s.dm, { blank: null, qnum: null }) : s.dm || {}, ctr = ctrOn(s), n = G.n, mul = isMul(s);
       const ansK = [].concat(dm.ans || []);
       let g = '';
       const edge = (x1, y1, r1, x2, y2, r2) => { const d = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / d, uy = (y2 - y1) / d; return `<line class="pw-link" x1="${x1 + ux * r1}" y1="${y1 + uy * r1}" x2="${x2 - ux * r2}" y2="${y2 - uy * r2}"/>`; };
@@ -786,7 +835,23 @@
       // a number in a blue box (the answer, on the last step)
       const boxed = (bx, by, str, fs) => { const w = Math.max(fs * 1.3, String(str).length * fs * 0.62 + 22), h = fs * 1.35;
         return `<g data-fadein="1"><rect class="pw-abox" x="${bx - w / 2}" y="${by - h / 2}" width="${w}" height="${h}" rx="10"/>${W1.textSVG(bx, by + 1, str, fs, 'pw-atxt')}</g>`; };
+      const halo = (x, y, r) => `<circle class="pw-halo" cx="${x}" cy="${y}" r="${r - 8}"/>`;
+      const minus = (k, x, y, r, n) => n ? `<g class="pw-minus" data-c="-${k}" role="button"><circle cx="${x + r * 0.74}" cy="${y + r * 0.74}" r="30"/><path d="M${x + r * 0.74 - 13} ${y + r * 0.74}h26"/></g>` : '';
+      const mvCirc = (k, x, y, r, p) => {
+        const i = k === 'w' ? -1 : +k.slice(1), qk = this.isQk(JSON.parse(ctx.start || 'null') || s, k), kc = i < 0 ? 'w' : 'p c' + (i % 4), nv = num(p.v), t = txt(s, p.v);
+        if (mv.t === 'put') { const c = mv.at[k] != null ? mv.c[mv.at[k]] : null; return `<g class="pw-g" data-c="${k}"><circle class="pw-c ${c == null ? 'blank' : c === '?' ? 'q' : kc}" cx="${x}" cy="${y}" r="${r}"/>${c == null ? halo(x, y, r) : c === '?' ? W1.textSVG(x, y, '?', 52, 'qtxt') : W1.textSVG(x, y, c, W1.fitSize(c, r * 1.7, Math.min(r * 0.8, 46 * tz)), 't-ink')}</g>`; }
+        const D2 = []; let hot = false, ex = '', un = qk || (mv.t === 'join' && i < 0);      // the counters: [class, faded, crossed]
+        if (mv.t === 'join') { hot = i >= 0 && !mv.in.includes(i) && nv > 0; for (let j = 0; j < nv; j++) { if (i < 0) { const pi = comp[j][0]; D2.push(mv.in.includes(pi) ? ['c' + (pi % 4)] : null); } else D2.push(['c' + (i % 4), mv.in.includes(i)]); } }
+        else if (mv.t === 'cross') { hot = i < 0; for (let j = 0; j < (i < 0 || !qk ? nv : 0); j++) D2.push(i < 0 ? ['cn', j < mv.n, j < mv.n] : ['c' + (i % 4)]); if (i < 0) ex = minus(k, x, y, r, mv.n); }
+        else if (mv.t === 'add') { const me = k === mv.k, o = ctx.s.parts.length === 2 ? 1 - +mv.k.slice(1) : 0; hot = me; for (let j = 0; j < (me ? mv.n : nv); j++) D2.push(i >= 0 ? ['c' + (i % 4)] : j < mv.K ? ['c' + (o % 4)] : j < mv.K + mv.n ? ['c' + (+mv.k.slice(1) % 4)] : ['cn', true]); if (me) ex = minus(k, x, y, r, mv.n); }
+        else { const me = mv.into[k] != null, out = nv - mv.pool + sum(Object.values(mv.into)), left = mv.pool - sum(Object.values(mv.into)); un = me; hot = me && left > 0; for (let j = 0; j < (me ? mv.into[k] : nv); j++) D2.push(i < 0 ? ['cn', j < out] : ['c' + (i % 4)]); if (me) ex = minus(k, x, y, r, mv.into[k]); }
+        let o = `<g class="pw-g" data-c="${k}"><circle class="pw-c ${kc}" cx="${x}" cy="${y}" r="${r}"/>${hot ? halo(x, y, r) : ''}`;
+        D2.forEach((d, j) => { if (!d) return; const [dx, dy, rr] = dotXY(x, y, r, D2.length, j), q = rr * 0.95; o += `<circle class="pw-dot ${d[0]}${d[1] ? ' fade' : ''}" cx="${dx}" cy="${dy}" r="${rr}"/>${d[2] ? `<path class="pw-x" d="M${dx - q} ${dy - q} L${dx + q} ${dy + q} M${dx + q} ${dy - q} L${dx - q} ${dy + q}"/>` : ''}`; });
+        const fs = Math.min(46, 40 * tz);
+        return o + `<text x="${x}" y="${y - r * 0.6}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="${un ? 'qtxt' : 't-ink'}" pointer-events="none">${un ? '?' : esc(t)}</text></g>` + ex;
+      };
       const circ = (k, x, y, r, p) => {
+        if (mv) return mvCirc(k, x, y, r, p);
         const i = k === 'w' ? -1 : +k.slice(1), blank = !!(dm.blank && dm.blank[k]), hid = !blank && this.hidden(ctx, k), expr = dm.expr && dm.expr[k], isA = ansK.includes(k);
         const t = txt(s, p.v), c = s.col[k];
         const cls = blank ? 'blank' : hid ? 'q' : k === 'w' ? 'w' : 'p c' + (i % 4);
@@ -833,6 +898,10 @@
           [0, 1].map(i => `<circle class="pw-dot pw-src c${i}" data-src="${i}" cx="${tx + (i ? 26 : -26)}" cy="${ty}" r="18"/>`).join('') +
           `<text class="pw-lab" x="${tx}" y="${ty + 52}" text-anchor="middle" dominant-baseline="middle" style="fill:var(--muted)">drag in</text>`;
       }
+      if (mv && mv.t === 'put') {      // the cards: a number each, and the ?
+        const wd = mv.c.map(c => Math.max(84, String(c).length * 25 + 40)), tw = sum(wd) + 18 * (wd.length - 1); let x = G.cx - tw / 2; const y = G.py + G.pr + 22;
+        mv.c.forEach((c, i) => { if (!Object.values(mv.at).includes(i)) g += `<g class="pw-chip${mv.sel === i ? ' on' : ''}" data-chip="${i}"><rect x="${x}" y="${y}" width="${wd[i]}" height="76" rx="14"/>${W1.textSVG(x + wd[i] / 2, y + 39, c, 42, c === '?' ? 'qtxt' : 't-ink')}</g>`; x += wd[i] + 18; });
+      }
       if (G.P) g += panG(dm.pan, G);
       const ff = Math.min(52, FFS * tz);
       FS.forEach((f, i) => {
@@ -841,10 +910,10 @@
         g += `<g data-fact="${i}"><rect class="pw-fact${on ? '' : ' q'}" x="${x}" y="${y}" width="${w}" height="64" rx="14"/>` + `<g${on && dm.fnew && dm.fnew.includes(i) ? ` data-new="1" data-g="${/[+×]/.test(f) ? 0 : 1}"` : ''}>` + W1.textSVG(x + w / 2, y + 32, on ? f : '?', on ? W1.fitSize(f, w, ff) : 36 * Math.min(tz, 1.3), on ? 't-ink' : 'qtxt') + '</g></g>';
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${VW} ${VH}" xmlns="${NS}" role="img" aria-label="Part-whole model">${g}</svg>`;
-      ctx.minFs = Math.min(40, 30 * tz); size(ctx, VW, VH);
+      ctx.minFs = ctx.tr && !ctx.tr.done ? 18 : Math.min(40, 30 * tz); size(ctx, VW, VH);
     },
-    parts: '[data-c], [data-fact]',
-    partLabel: (ctx, el) => el.dataset.c ? NAME(el.dataset.c) : 'Fact ' + (+el.dataset.fact + 1),
+    parts: '[data-c], [data-fact], [data-chip]',
+    partLabel: (ctx, el) => el.dataset.chip ? 'Card ' + ctx.s.dm.mv.c[+el.dataset.chip] : /^-/.test(el.dataset.c || '') ? 'Take 1 back' : el.dataset.c ? NAME(el.dataset.c) : 'Fact ' + (+el.dataset.fact + 1),
     part: (ctx, el) => { const c = el.closest && el.closest('.wyt [data-c]'); return c ? c.dataset.c : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
@@ -859,6 +928,9 @@
     // "?" shows, or the circle is picked (its − / + under it)
     tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
+      const ch = el.closest && el.closest('[data-chip]');
+      if (mvOn(ctx)) { const c0 = el.closest && el.closest('[data-c]'); return ch ? mvTap(ctx, null, +ch.dataset.chip) : c0 ? mvTap(ctx, c0.dataset.c) : undefined; }
+      if (ctx.tr) return;
       const c = el.closest && el.closest('[data-c]'), f = el.closest && el.closest('[data-fact]');
       if (f) { const i = +f.dataset.fact, on = ctx.shown('f' + i); return ctx.act(() => { s.rev['f' + i] = !on; if (on) s.all = false; }); }
       if (!c) return;
@@ -870,15 +942,16 @@
     mount(ctx) {
       const out = p => { const G = geo(ctx.s); return p[0] < -10 || p[1] < -10 || p[0] > G.VW + 10 || p[1] > G.VH + 10; };
       W1.gestures(ctx, {
-        grab: el => { const d = el.closest && el.closest('[data-dot], [data-src]'); return d ? (d.dataset.src != null ? { src: +d.dataset.src } : { k: d.dataset.dot }) : null; },
+        grab: el => { if (ctx.tr) { const m = mvOn(ctx) && ctx.s.dm.mv.t === 'put' && el.closest && ctx.s.dm.mv, h = m && el.closest('[data-chip]'), q = m && !h && el.closest('[data-c]'); return h ? { card: +h.dataset.chip } : q && m.at[q.dataset.c] != null ? { card: m.at[q.dataset.c], was: q.dataset.c } : null; } const d = el.closest && el.closest('[data-dot], [data-src]'); return d ? (d.dataset.src != null ? { src: +d.dataset.src } : { k: d.dataset.dot }) : null; },
         over: (ref, p) => {
-          const t = def.circAt(ctx, p);
+          const t = def.circAt(ctx, p); if (ref.card != null) return { text: String(ctx.s.dm.mv.c[ref.card]), go: !!t };
           if (ref.src != null) return t && t !== 'w' ? { text: 'Add 1 here', go: true } : { text: t === 'w' ? 'Put it in a part' : '1 counter' };
           if (out(p)) return { text: 'Take it away', go: true };
           return t && t !== ref.k && t !== 'w' ? (def.canMove(ctx.s, t) ? { text: 'Move 1 here', go: true } : { text: 'Not here' }) : { text: '1 counter' };
         },
         drop: (ref, p) => {
           const t = def.circAt(ctx, p), s = ctx.s;
+          if (ref.card != null) { if (!t || !mvOn(ctx)) return ctx.draw(); return ctx.act(() => { const m = s.dm.mv, o = m.at[t]; if (ref.was) { delete m.at[ref.was]; if (o != null && t !== ref.was) m.at[ref.was] = o; } m.at[t] = ref.card; m.sel = null; }); }
           if (ref.src != null) { if (t && t !== 'w') { const r = ctx.act(() => addTo(s, t, 1)); if (r === false) ctx.toast('20 counters is the most'); return r; } return ctx.draw(); }
           if (out(p) && ref.k) return ctx.act(() => addTo(s, ref.k, -1));
           if (t && t !== ref.k && t !== 'w' && this.canMove(s, t)) return ctx.act(() => this.move1(s, t)); ctx.draw();
