@@ -3272,7 +3272,7 @@
       if (notes.length) groups.push({ items: notes }); if (coins.length) groups.push({ items: coins }); if (extra) groups.push({ items: extra.slice(2).map(v => ({ dh: +v })), line: true });
       const swap = !notes.length && /Count the tens\. 10\./.test(T) && coins.some(x => x.dh !== 10) && !extra;   // 25, 25, 25 and 10 dh counted as 8 tens and 5 ones: the same money in 10 dh and 1 dh coins
       if (swap) groups.splice(0, 1, { items: coins, line: true }, { items: Array.from({ length: Math.floor(cdh / 10) }, () => ({ dh: 10 })).concat(Array.from({ length: cdh % 10 }, () => ({ dh: 1 }))), line: true, lead: '=', cols: Math.floor(cdh / 10) });
-      const c = swap ? (z => ({ st: [0, z.st[0]], was: [0, z.was[0]], pairs: false, q: null }))(cmxCount(groups.slice(1), all, k)) : cmxCount(groups, all, k), G = groups.map((g, i) => { const n = swap && !i ? 0 : last ? g.items.length : c.st[i], tot = cmxTot(g.items, n); if (c.pairs && !last) tot.forEach((v, j) => { if (j % 2 === 0 && j < g.items.length - 1) tot[j] = null; }); if (c.q === i && n < g.items.length) tot[n] = '?'; return Object.assign({}, g, { tot }); });
+      const c = swap ? (z => ({ st: [0, z.st[0]], was: [0, z.was[0]], pairs: false, q: null }))(cmxCount(groups.slice(1), all, k)) : cmxCount(groups, all, k), G = groups.map((g, i) => { const n = swap && !i ? 0 : last ? g.items.length : c.st[i], tot = cmxTot(g.items, n); if (c.pairs) tot.forEach((v, j) => { if (j % 2 === 0 && j < g.items.length - 1) tot[j] = null; }); if (c.q === i && n < g.items.length) tot[n] = '?'; return Object.assign({}, g, { tot }); });
       let tour = []; groups.forEach((g, i) => { for (let j = c.was[i]; j < c.st[i]; j++) { if (c.pairs && j % 2 === 0 && j + 1 < c.st[i]) { tour.push([[i, j], [i, j + 1]]); j++; } else tour.push([i, j]); } });
       const every = i => groups[i].items.map((_, j) => [i, j]), kg = groups.findIndex(g => !g.items[0].note);
       if (!last && !tour.length) { if (c.q != null && c.q >= 0) tour = [[c.q, c.st[c.q]]]; else if (/^Each|^Say|\bJump \+\d+ for/.test(now)) tour = every(0); else if (/1 coin is left/.test(now)) tour = [[0, c.st[0]]]; else if (/^The coins make|keep them apart/.test(now) && kg >= 0) tour = [every(kg)]; else if (/^Mo has/.test(now)) tour = [every(0)]; }
@@ -6775,7 +6775,7 @@
   // the equal parts of the hundred square: [x, y, w, h] in cells, in the order they are shaded
   const fdpCells = d => Array.from({ length: d }, (_, q) => d === 2 ? [q * 5, 0, 5, 10] : d === 4 ? [(q % 2) * 5, Math.floor(q / 2) * 5, 5, 5] : d === 5 ? [q * 2, 0, 2, 10] : d === 20 ? [Math.floor(q / 2), (q % 2) * 5, 1, 5] : d === 25 ? [(q % 5) * 2, Math.floor(q / 5) * 2, 2, 2] : [Math.floor(q / 5), (q % 5) * 2, 1, 2]);
   // a step about the whole ("out of 100", "1 whole is 10 tenths") puts the gold box round all of the model
-  const fdpRing = (m, now, bar) => { if (/data-tour/.test(m.s) || !/out of 100?\b|\bwhole is\b|100 small squares|bottom number\.?$|bottom number is 100?\b/i.test(now)) return m; return Object.assign({}, m, { s: m.s + (bar ? fdpG(0, 20, 36, 560, 70) : fdpG(0, 20, 20, 240, 240)) }); };
+  const fdpRing = (m, now, bar) => { if (!bar && /^each tenth is a column/i.test(now) && !/data-tour/.test(m.s)) return Object.assign({}, m, { s: m.s + fdpG(0, 20, 20, 24, 240) }); if (!bar && /^each small square is\b/i.test(now) && !/data-tour/.test(m.s)) return Object.assign({}, m, { s: m.s + fdpG(0, 20, 20, 24, 24) }); if (/data-tour/.test(m.s) || !/out of 100?\b|\bwhole is\b|100 small squares|bottom number\.?$|bottom number is 100?\b/i.test(now)) return m; return Object.assign({}, m, { s: m.s + (bar ? fdpG(0, 20, 36, 560, 70) : fdpG(0, 20, 20, 240, 240)) }); };
   // the hundred square with its counts. o: parts, h2 (the other part, gold), lab (squares in each part), tour (parts, cols, ones, both, white, rest), cols / ones (counts already said), end: what the last count says
   function fdpCount(h, o) {
     o = o || {}; const c = 24, X = 20, Y = 20, S = 240, full = Math.floor(h / 10), ext = h % 10; let s = fdpIn(fdpSq(o.far ? 0 : h, { parts: o.parts, h2: o.h2, q: o.q, unit: o.unit, short: o.short })), n = 0; const wd = o.unit ? 530 : 280;
@@ -6824,6 +6824,7 @@
   function fdpChart(x, y, dig, o) {
     const cols = o.two ? ['ones', 'tenths'] : ['ones', 'tenths', 'hundredths'], w = o.two ? 100 : 98; let s = '';
     cols.forEach((c, i) => { const X = x + i * w; s += `<rect x="${X}" y="${y}" width="${w}" height="28" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(X + w / 2, y + 15, c, { size: 15, w: 600 }) + `<rect x="${X}" y="${y + 28}" width="${w}" height="52" fill="${o.lit === i ? '#FFF3D6' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + (dig[i] != null ? txt(X + w / 2, y + 56, dig[i], { size: 34, w: 800, fill: o.ans ? BLUE : INK }) : ''); });
+    if (o.box && o.lit >= 0 && o.lit < cols.length) s += fdpG(0, x + o.lit * w, y, w, 80);
     return s + `<circle cx="${x + w}" cy="${y + 68}" r="5.5" fill="${INK}"/>`;
   }
   // small hundred squares side by side: {v, two: a second line, ans: blue}; sg: the sign between two of them
@@ -6863,13 +6864,13 @@
       const cnt = /\bcount\b|\bfill \d+ columns?|\d+ columns?\b|: \d+, \d+/i.test(now), white = /\bwhite\b|count on|rows on the right|not shaded/i.test(now) && !/count on the (?:small|single|ones|other)/i.test(now);
       /* ---- 10 tenths, 100 hundredths: 1 whole */
       if (C.kind === 'unit') { const c2 = last || /\bcount\b/i.test(before), tour = cnt && !last;
-        return wrap(C.ten ? fdpTen(C.fill ? 10 : 0, { lab: C.fill ? '' : '1 tenth', tour: tour || (!c2 && /equal part|tenth/i.test(now)) ? 'all' : '', count: tour, end: tour ? '?' : null, run: false }) : fdpCount(C.fill ? 100 : 0, { tour: tour ? 'all' : '', all: last, end: tour ? '?' : null })); }
+        return wrap(C.ten || !/^each small square is\b/i.test(now) ? C.ten ? fdpTen(C.fill ? 10 : 0, { lab: C.fill ? '' : '1 tenth', tour: tour || (!c2 && /equal part|tenth/i.test(now)) ? 'all' : '', count: tour, end: tour ? '?' : null, run: false }) : fdpCount(C.fill ? 100 : 0, { tour: tour ? 'all' : '', all: last, end: tour ? '?' : null }) : fdpRing(fdpCount(C.fill ? 100 : 0, {}), now)); }
       /* ---- the missing part to 1 whole */
       if (C.kind === 'whole') {
         const E = C.eqs && C.eqs.length ? C.eqs : (() => { const a = vals(L).filter(v => !v.big).map(v => v.h), i = a.findIndex((h, k) => a[k + 1] != null && h + a[k + 1] === 100); const m = /(\d+)\D+?(?:not shaded|and|\+)\D*(\d+)/i.exec(L.replace(/0\./g, '')); return i >= 0 ? [[a[i]]] : m && +m[1] + +m[2] === 100 ? [[+m[1]]] : m && +m[1] + +m[2] === 10 ? [[+m[1] * 10]] : []; })();
         if (!E.length && C.card) E.push([C.card]); if (!E.length) return '';
         const named = main(now).map(v => v.h), sum = e => e.reduce((a, b) => a + b, 0), hit = e => named.some(h => e.includes(h) || sum(e) === h || 100 - sum(e) === h), nT = +((/count on from (\d+)\b/i.exec(now) || [])[1] || -1), e = E.find(z => sum(z) === nT || sum(z) === nT * 10) || E.find(hit) || E[0], hs = sum(e);
-        if (C.beads) { const tour = last ? '' : /\bcount\b/i.test(now) ? (/right|count on|to 100/i.test(now) ? 'rest' : 'left') : '', m = fdpBeads(hs, { tour, rows: C.row, run: last || /\bcount\b/i.test(before) }), W = h => C.row ? `${h / 10} tenths` : `${h} hundredths`, k = last || /\bcount\b/i.test(before);
+        if (C.beads) { const tour = last ? '' : /^each row of 10/i.test(now) ? 'left' : /\bcount\b/i.test(now) ? (/right|count on|to 100/i.test(now) ? 'rest' : 'left') : '', m = fdpBeads(hs, { tour, rows: C.row || (/^each row of 10/i.test(now) && !last), run: last || /\bcount\b/i.test(before) }), W = h => C.row ? `${h / 10} tenths` : `${h} hundredths`, k = last || /\bcount\b/i.test(before);
           return svg(600, 312, m.s + txt(130, 288, k ? W(hs) : '?', { size: 24, fill: last ? BLUE : k ? INK : '#6E4300' }) + txt(300, 288, '+', { size: 24 }) + txt(460, 288, last ? W(100 - hs) : '?', { size: 24, fill: last ? BLUE : '#6E4300' })); }
         const words = h => C.bar || C.frame ? `${h / 10} tenth${h === 10 ? '' : 's'}` : `${h} hundredth${h === 1 ? '' : 's'}`, one = (z, fin, tour) => { const h = sum(z);
           const first = z.length > 1 ? (C.bar || C.frame ? z[0] / 10 : z[0]) : 0; if (o.make && /counters/i.test(now)) return C.bar ? fdpTen(h / 10, { dots: true, n2: 10 - h / 10, first }) : C.frame ? fdpTen(h / 10, { frame: true, n2: 10 - h / 10 }) : fdpCount(h, { dots: true, h2: 100 - h, first });
@@ -6894,6 +6895,7 @@
           if (last && C.pairs.length > 1) return svg(420, C.pairs.length * 66 + 10, C.pairs.map((p, i) => { const y = 40 + i * 66, ok = p[0].h === p[1].h, D = (v, x) => /^(frac)$/.test(v.form) ? fdpFr(x, y, v.n, v.d, { size: 24 }) : txt(x, y, fdpSay(v), { size: 28 }); return D(p[0], 90) + txt(170, y, sg(p), { size: 34, fill: BLUE, w: 800 }) + D(p[1], 250) + txt(370, y, ok ? 'True' : 'False', { size: 24, fill: BLUE }); }).join(''));
           const N = main(now), sc = p => p.reduce((a, v) => a + (N.some(n => n.h === v.h && n.d === v.d) ? 2 : N.some(n => n.h === v.h) ? 1 : 0) + (now.includes(v.s) ? 1 : 0), 0), p = C.pairs.slice().sort((a, b) => sc(b) - sc(a))[0];
           { const q = p.find(v => fdpParts(v.d)), f = q && !last && /equal parts|denominator/i.test(now) && !/\bnot\b|copy|used/i.test(now); if (f) { const m = fdpCount(q.h, { parts: q.d, tour: 'parts', lab: new RegExp(`\\b${100 / q.d} `).test(before + now) || /× \d+ =/.test(now) }); return svg(280, 320, m.s + txt(140, 295, fdpSay(q), { size: 24 })); } }
+          { const f = !last && /hundredths fill (\d+) columns/i.exec(now); if (f) { const z = fdpMini(p.map(v => ({ v, two: cntOf(v) })), '', true); return z.replace(/<\/svg>\s*$/, p.map((v, i) => Array.from({ length: +f[1] }, (_, k) => fdpG(i * f[1] + k, 35 + i * 200 + k * 15, 14, 15, 150)).join('')).join('') + '</svg>'); } }
           return fdpMini(p.map(v => ({ v, two: cntOf(v), ans: last })), last || /\bTrue\b|\bFalse\b|\bnot\b/.test(now) ? sg(p) : '', true); }
         const N = vals(now).filter(v => !v.big && !/^1 (?:tenth|hundredth)$/.test(v.s)), ch = C.ch.filter(v => now.includes(v.s) || N.some(n => n.h === v.h && !v.big && n.h !== C.tgt.h && n.form === v.form)), good = C.ch.filter(v => !v.big && v.h === C.tgt.h);
         if (last) return fdpMini([{ v: C.tgt, two: cntOf(C.tgt), ans: true }].concat(good.slice(0, 3).map(v => ({ v, two: cntOf(v), ans: true }))), good.length === 1 ? '=' : '', true);
@@ -6905,7 +6907,7 @@
         const nowC = last ? [] : cAt(now), was = all.slice(0, o.k || 0).reduce((a, s) => a.concat(cAt(s)), []), dig = {}; was.concat(nowC).forEach(c => { dig[c] = ds[c]; }); if (last || /no ones|0 ones|write 0|0 in the ones/i.test(before + ' ' + now)) dig[0] = ds[0]; if (last) ds.forEach((d, i) => { if (d != null) dig[i] = d; });
         return fdpCtr(ds, { tour: nowC, dig, ans: last, lit: /place/i.test(now) ? (/hundredths/i.test(now) ? 2 : /tenths/i.test(now) ? 1 : 0) : -1 }); }
       /* ---- shade, write another way, read the card: the model and what we write */
-      const src = C.items, ends = main(L), multi = src.length > 1, V0 = src.length ? src : ends.length ? [Object.assign({}, ends[0], { read: true })] : C.card ? [{ h: C.card, n: C.bar ? C.card / 10 : C.card, d: C.bar ? 10 : 100, form: 'frac', read: true }] : []; if (!V0.length) return '';
+      const src = C.items, ends = main(L), multi = src.length > 1, sP = C.bar && +((/\b(\d) (?:shaded )?parts (?:are|shaded)|\b(\d) shaded parts/i.exec(txtAll) || []).slice(1).find(Boolean) || 0) * 10, V0 = src.length ? src : ends.length ? [Object.assign({}, ends.find(e => e.h === sP) || ends[0], { read: true })] : C.card ? [{ h: C.card, n: C.bar ? C.card / 10 : C.card, d: C.bar ? 10 : 100, form: 'frac', read: true }] : []; if (!V0.length) return '';
       const nm = main(now), grp = /(\d+) squares is \d+ groups/.exec(now), v = (grp && V0.find(z => z.h === +grp[1])) || V0.find(z => nm.some(n => n.h === z.h && n.d === z.d)) || V0.find(z => nm.some(n => n.h === z.h)) || V0.find(z => new RegExp(`\\b${z.h} (?:squares|hundredths)`).test(now)) || (() => { const p = main(o.see || before).reverse().find(n => V0.some(z => z.h === n.h)); return p && V0.find(z => z.h === p.h); })() || V0[0];
       const tg = z => { const seen = []; ends.forEach(n => { if (n.h === z.h && !(!z.read && n.n === z.n && n.d === z.d && n.form === z.form) && !seen.some(m => fdpSay(m) === fdpSay(n) || (m.form === 'dec' && n.form === 'dec'))) seen.push(n); }); return seen.length > 1 && !z.read ? seen.filter(n => !(n.form === 'frac' && n.n === z.n && n.d === z.d)) : seen; };
       if (C.bars2) { const at = v.h / 10, pw = 52, X = 20, below = /below/i.test(now) || !/above/i.test(now), W = 560, cnt2 = cnt && !last, seen = V0.filter(z => (before + ' ' + now).includes(z.s) || last); let s = '';
@@ -6922,13 +6924,13 @@
       const told = last || new RegExp(`\\b${h} (?:hundredths|squares|small squares|out of|parts)|\\b${h}%|\\b${h}/100`).test(now + (o.k ? ' ' + before : '')) || (!v.read && v.d === 100);
       const eq10 = /\b10 equal parts|\b10 spaces|each (?:equal )?part|each (?:box|space|counter)/i.test(now) && !/shaded|count/i.test(now);
       let m;
-      if (C.beads) m = fdpBeads(h, { tour: last || !cnt ? '' : 'left', rows: false, run: last || /\bcount\b/i.test(before), end: told ? null : '?' });
+      if (C.beads) m = fdpBeads(h, { tour: last || !(cnt || /^each row of 10/i.test(now)) ? '' : 'left', rows: /^each row of 10/i.test(now) && !(h % 10), run: last || /\bcount\b/i.test(before), end: told ? null : '?' });
       else if (bar) { const pt = v.d !== 10 ? fdpParts(v.d) : C.den && C.den !== 10 && h % (100 / C.den) === 0 ? C.den : 0, shadeNow = C.kind !== 'shade' || last || /\bshade|\bcolor/i.test(said), fold = pt && !/10 equal parts/i.test(now) && /equal parts?|half of|groups? of|\d tenths/i.test(now) && !last && !(cnt && /shaded/i.test(now));
-        m = fdpTen(shadeNow ? T10 : 0, { frame: C.frame, lab: C.pct && !C.frame ? '10%' : eq10 && !C.frame ? '1 tenth' : '', whole: C.pct ? '100%' : '', pct: C.pct && !/count the shaded/i.test(now), parts: pt, tour: last ? '' : fold ? 'parts' : eq10 ? 'all' : (cnt || /\bshade|\bcolor/i.test(now)) && shadeNow ? 'on' : '', run: last || /\bcount\b/i.test(before) && !C.pct, end: last || !v.read ? null : '?' }); }
+        m = fdpTen(shadeNow ? T10 : 0, { frame: C.frame, lab: C.pct && !C.frame ? '10%' : eq10 && !C.frame ? '1 tenth' : '', whole: C.pct ? '100%' : '', pct: C.pct && (/in 10s/i.test(now) || !/count the shaded/i.test(now)), parts: pt, tour: last ? '' : fold ? 'parts' : eq10 ? 'all' : (cnt || /\bshade|\bcolor/i.test(now)) && shadeNow ? 'on' : '', run: last || /\bcount\b/i.test(before) && !C.pct, end: last || !v.read ? null : '?' }); }
       else if (P && !(v.d === 100 && !/equal parts|fourth|1 part|groups? of/i.test(now + before))) { const each = 100 / P, sz = new RegExp(`\\b${each} (?:squares|hundredths)|× ${each}\\b|= ${each}\\b|\\b${each} (?:too|each|squares is 1 part)|groups? of ${each}`).test(before + ' ' + now), run = (v.d === 100 ? h > each : v.n > 1) && (/groups? of/i.test(now) || (cnt && /shaded/i.test(now))), f = /\bshade|\bcount/i.test(now) || C.kind !== 'shade' || last;
         m = fdpCount(f ? h : 0, { parts: P, lab: sz || run || (last && tg(v).some(z => z.d >= 10)), run: last && v.d !== 100, tour: last ? '' : run ? 'shaded' : v.n === 1 && cnt && P <= 5 ? 'inside' : /equal parts?|split|share|each part|denominator|how many squares/i.test(now) ? 'parts' : '', end: told ? null : '?' });
         if (v.d === 100 && last) m = fdpCount(h, { parts: P, lab: true }); }
-      else { const w1 = /in 1s\b|small squares|single squares|\bones\b|other squares|more squares|\d+ squares\b/i.test(now) , w10 = /in 10s\b|columns?\b|\btens\b|\b\d+ tenths\b/i.test(now), act = cnt || /\bshade\b|\d tenths? = \d+ hundredths|\d tenths? is \d+ (?:hundredths|columns)|fill \d+ columns/i.test(now), one1 = /1 column|the column\b/i.test(now) && T10 === 1 && !T1;
+      else { const w1 = /in 1s\b|small squares|single squares|\bones\b|other squares|more squares|\d+ squares\b/i.test(now) , w10 = /in 10s\b|columns?\b|\btens\b|\b\d+ tenths\b/i.test(now), act = cnt || /\bshade\b|\d tenths? = \d+ hundredths|\d tenths? is \d+ (?:hundredths|columns)|fill \d+ columns|\d+ hundredths fill/i.test(now), one1 = /1 column|the column\b/i.test(now) && T10 === 1 && !T1;
         const sh = C.kind === 'shade', b2 = before, c10 = /in 10s|columns?\b|\btens\b/i.test(b2), c1 = /in 1s|squares|\bones\b/i.test(b2) && c10, done = /\bshade|\bcount/i.test(b2), hh = !sh || last || (w1 && act) || /you shaded/i.test(now) ? h : w10 && act ? T10 * 10 : !done ? 0 : T1 && !/more|in 1s|small squares|then \d+ squares/i.test(b2) ? T10 * 10 : h;
         m = fdpCount(hh, { far: /other places/i.test(now) || (see && h <= 50 && /not in columns/i.test(now)), unit: o.unit, short: o.short, cols: last || c10 && /count|shade/i.test(b2), ones: last || c1 && /count|shade/i.test(b2), tens: v.d === 100 && !v.read && !T1 && tg(v).some(z => z.d === 10 && z.form !== 'dec') && !/in 10s/i.test(txtAll), tour: last || !act ? '' : one1 ? 'column' : w1 && w10 ? 'both' : w1 && T1 && (T10 || !w10) ? 'ones' : w10 && T10 ? 'cols' : 'both', end: told ? null : '?' }); }
       if (!last && !see && !C.beads && !C.frame) m = fdpRing(m, now, bar);
@@ -6945,16 +6947,17 @@
         if (/no tenths|0 holds|0 in the tenths/i.test(sd)) setD(1, 0);
         if (T1 && (new RegExp(`tenths?,? (?:and )?${T1} hundredths?|\\b${T1} in the hundredths|the ${T1} goes in`).test(sd) || (!T10 && !v.read && !/no tenths\.?$/i.test(now) && dg[1] === 0))) setD(2, T1); }
       const lit = last ? -1 : /ones place|no ones|0 ones/i.test(now) ? 0 : /second place|hundredths place/i.test(now) ? 2 : /first place|tenths place|no tenths/i.test(now) ? 1 : -1;
+      const litG = !/data-tour/.test(m.s) && /^read the digit|second place|first place/i.test(now);
       const lab = v.read ? '' : v.form === 'sq' || v.form === 'oo' ? `${v.n} out of ${v.d}` : fdpSay(v), stack = v.form === 'frac' || (up && v.form === 'word');
       if (up) { const f = frs.find(z => z.d === v.d * up) || { n: v.n * up, d: v.d * up }, b1 = new RegExp(`× ${up}\\b`).test(sd), b2 = /\btop\b/i.test(sd) || last;
         B.push({ w: 270, h: 128, d: (x, y) => { const A = x + 40, Z = x + 180, q = y + 64, arc = (yy, dir) => `<path d="M${A + 18} ${yy}Q${(A + Z) / 2} ${yy + 34 * dir} ${Z - 30} ${yy}" fill="none" stroke="${GOLD}" stroke-width="3"/><path d="M${Z - 30} ${yy}l-11 ${2 * -dir + 6 * dir}l5 ${-9 * -dir}z" fill="${GOLD}"/>` + txt((A + Z) / 2, yy + 30 * dir, `× ${up}`, { size: 18, fill: '#6E4300' });
           return fdpFr(A, q, v.n, v.d) + txt((A + Z) / 2 - 2, q, '=', { size: 30 }) + fdpFr(Z, q, last ? f.n : '?', f.d, { top: last ? BLUE : '#6E4300' }) + (b2 ? arc(y + 30, -1) : '') + (b1 ? arc(y + 100, 1) : ''); } }); }
       else if (lab && !(given && chart)) B.push(stack ? { w: 90, h: 82, d: (x, y) => fdpFr(x + 36, y + 40, v.n, v.d) } : { w: lab.length * 15 + 20, h: 44, d: (x, y) => txt(x, y + 22, lab, { size: 27, anchor: 'start' }) });
-      if (given && chart) B.push({ w: two ? 220 : 310, h: 96, d: (x, y) => fdpChart(x, y + 4, dg, { two, lit }) });
+      if (given && chart) B.push({ w: two ? 220 : 310, h: 96, d: (x, y) => fdpChart(x, y + 4, dg, { two, box: litG, lit }) });
       const eqs = B.length ? '= ' : '';
       if (!up) frs.slice(0, 2).forEach(f => B.push({ w: 100, h: 84, d: (x, y) => (eqs ? txt(x, y + 40, '=', { size: 28, anchor: 'start' }) : '') + fdpFr(x + (eqs ? 62 : 36), y + 40, last ? f.n : '?', f.d, { top: last ? BLUE : '#6E4300', bot: INK }) }));
       wd.slice(0, 1).forEach(z => { if (!(v.form === 'word' && z.d === v.d)) B.push({ w: 210, h: 44, d: (x, y) => txt(x, y + 22, `${eqs}${last ? z.n : '?'} ${z.n === 1 ? FDP_ONE[z.d] : FDP_MANY[z.d]}`, { size: 26, anchor: 'start', fill: last ? BLUE : '#6E4300' }) }); });
-      if (chart && !given) B.push({ w: two ? 220 : 310, h: 96, d: (x, y) => fdpChart(x, y + 4, dg, { two, lit, ans: last }) });
+      if (chart && !given) B.push({ w: two ? 220 : 310, h: 96, d: (x, y) => fdpChart(x, y + 4, dg, { two, box: litG, lit, ans: last }) });
       if (pc) B.push({ w: 110, h: 44, d: (x, y) => txt(x, y + 22, `${eqs}${last ? pc.n : '?'}%`, { size: 28, anchor: 'start', fill: last ? BLUE : '#6E4300' }) });
       if (!B.length) return svg(m.w, m.h, m.s);
       if (!sq) { const tw = B.reduce((a, b) => a + b.w, 0) + (B.length - 1) * 16, bh = Math.max(...B.map(b => b.h)), W = Math.max(600, tw + 20); let x = (W - tw) / 2; return svg(W, m.h + bh + 24, mid(m, W) + B.map(b => { const r = b.d(x, m.h + 16 + (bh - b.h) / 2); x += b.w + 16; return r; }).join('')); }
@@ -6962,11 +6965,21 @@
       return svg(m.w + 24 + mw + 10, H, m.s + B.map(b => { const r = b.d(m.w + 24, y); y += b.h + 8; return r; }).join(''));
     };
   }
+  // a See it step that only names parts of the picture: the gold box goes round those parts
+  function fdpLook(C, t) {
+    const n = C.kind === 'whole' && C.eqs && C.eqs[0] ? C.eqs[0].reduce((a, v) => a + (v && v.h != null ? v.h : +v || 0), 0) : 0;
+    if (n && (C.bar || C.frame) && /white parts?\b/.test(t) && !/count/i.test(t)) return [[20, 36, n / 10 * 56, 70], [20 + n / 10 * 56, 36, 560 - n / 10 * 56, 70]];
+    if (C.bars2) return /^The top bar/.test(t) ? [[20, 40, 520, 56], [20, 40, 52, 56]] : /^The bottom bar/.test(t) ? [[20, 150, 520, 56], [20, 150, 52, 56]] : null;
+    if (C.pairs && C.pairs.length === 1 && /^So the same shading/.test(t)) return [[35, 14, 150, 150], [235, 14, 150, 150]];
+    if (/^The squares in each part/.test(t) && C.items && C.items[0]) { const P = fdpParts(C.items[0].d); if (P) { const [a, b, w, l] = fdpCells(P)[0]; return [[20 + a * 24, 20 + b * 24, w * 24, l * 24]]; } }
+    return null;
+  }
   // every Make it and See it step gets a picture (its own, or the model with this step's count, or the one before), and Write it follows the written steps
   function fdpDone(C, r) {
     const W = fdpWrite(C), many = C.items && C.items.length > 1 && !C.bars2, row = () => fdpRow(C.items, v => ({ bar: C.barOf(v), parts: fdpParts(v.d) || (C.den && v.h % (100 / C.den) === 0 ? C.den : 0) })), fill = L => L.forEach((x, i) => { if (x.pic) { const was = x.pic; if (/^(convert|shade|read)$/.test(C.kind) && !/^Look/.test(x.text) && !C.bars2 && /\bcount\b|\bshade \d|\bcolor \d/i.test(x.text)) x.pic = () => { const w0 = was(), u = /1 column/.test(w0); return W(x.text, x.text, { see: L.slice(0, i).map(z => z.text).join(' '), unit: u ? (/= 10%/.test(w0) ? 'pct' : 'dec') : '', short: u && !/= 10/.test(w0) }) || w0; }; return; } const prev = i ? L[i - 1].pic : null, own = (/\bcount\b/i.test(x.text) || (C.kind === 'shade' && /\bshade|\bcolor/i.test(x.text) && !/^So/.test(x.text))) && !C.pairs && !C.tgt && !C.ctr;
       const at = L.slice(0, i).map(z => z.text).join(' '); x.pic = () => (own && W(x.text, x.text, { see: at })) || (many && !own ? row() : prev ? prev() : r.see.map(z => z.pic && z !== x && z.pic()).find(Boolean) || ''); });
-    fill(r.see); r.make.forEach((x, i) => { if (!x.pic) x.pic = i && r.make[i - 1].pic && !/\bcover|\bput counters|\bshade the same|\bpush\b|like the card/i.test(x.text) ? r.make[i - 1].pic : () => W(x.text, x.text, { make: true }) || r.see[0].pic(); });
+    fill(r.see); r.see.forEach(x => { const was = x.pic, g = was && fdpLook(C, x.text); if (g) x.pic = () => { const z = was(); return !z || /data-tour/.test(z) ? z : z.replace(/<\/svg>\s*$/, g.map((b, i) => fdpG(i, ...b)).join('') + '</svg>'); }; });
+    r.make.forEach((x, i) => { if (!x.pic) x.pic = i && r.make[i - 1].pic && !/\bcover|\bput counters|\bshade the same|\bpush\b|like the card/i.test(x.text) ? r.make[i - 1].pic : () => W(x.text, x.text, { make: true }) || r.see[0].pic(); });
     return cuMark(r, W);
   }
   T.push({ id: 'fraction-decimal-percent', match(t, ctx) {
@@ -7836,6 +7849,92 @@
     if (parts.some((p, i) => p != null && (p % 10 ** cols[i] || p === 0))) return null;
     return cols;
   }
+  /* the written steps that name 2 or 3 numbers, a square split in 10 strips, tens in rings, or squares, lines and dots to draw */
+  const pvgT = s => String(s || '').replace(/\u00a0/g, ' ').replace(/−/g, '-');
+  // rows of numbers, one for each line of the card: L [{lab(ans), d: {place: digit}, on, hot}]
+  function pvgRows(L, hi, last) {
+    const CW = 112, W0 = Math.max(...L.map(r => Math.max(r.lab.length, r.big.length))) * 13 + 30, W = W0 + (hi + 1) * CW + 20, H = 60 + L.length * 74; let s = '', n = 0;
+    for (let k = hi; k >= 0; k--) { const x = W0 + (hi - k) * CW; s += `<rect x="${x}" y="10" width="${CW}" height="36" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, 29, PV3_FULL[k], { size: 18, fill: PCOL[k] }); }
+    L.forEach((r, i) => { const y = 46 + i * 74; s += txt(W0 - 14, y + 38, r.lab, { size: 23, anchor: 'end', w: 700, fill: last ? BLUE : INK });
+      for (let k = hi; k >= 0; k--) { const x = W0 + (hi - k) * CW, v = r.d[k], c = txt(x + CW / 2, y + 40, v == null ? '' : v, { size: 38, w: 800, fill: r.ask != null && k === r.ask ? BLUE : INK });
+        s += `<rect x="${x}" y="${y}" width="${CW}" height="74" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+        if (v == null) { if (r.hot || !r.on) s += `<rect x="${x + CW / 2 - 24}" y="${y + 15}" width="48" height="44" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="6 4"/>`; }
+        else if (r.hot && !last && (r.ask == null || r.ask === k)) { s += fdpG(n, x + 3, y + 3, CW - 6, 68) + fdpAt(n, c); n++; } else s += c; } });
+    return svg(W, H, s);
+  }
+  function pvgRowsW(K) {
+    let it;
+    if (K.k === 'part') it = [`${K.N.s} = ${K.ex.map(x => x == null ? '?' : fmt(x)).join(' + ')}`].concat(K.more).map(e => { const N = pv3N(e.split(' = ')[0]), ps = e.split(' = ')[1].split(' + ').map(x => x === '?' ? null : +x.replace(/,/g, '')), cols = pv3Cols(N, ps), i = ps.indexOf(null); return { d: N.d, hi: N.hi, ask: cols[i], q: e, a: e.replace('?', fmt(N.d[cols[i]] * 10 ** cols[i])) }; });
+    else if (K.k === 'fromExp') it = K.items.map(x => { const N = pv3N(String(x.v)), e = x.ps.map(fmt).join(' + '); return { d: N.d, hi: N.hi, q: `? = ${e}`, a: `${fmt(x.v)} = ${e}`, key: e }; });
+    else it = K.items.map(x => ({ d: x.N.d, hi: x.N.hi, q: x.w.trim(), a: x.w.trim(), key: x.w.trim() }));
+    const hi = Math.max(...it.map(x => x.hi));
+    return (said, now, o) => { const all = o.all.map(pvgT), at = s => it.findIndex(x => s.toLowerCase().includes(pvgT(x.key || x.q).toLowerCase())); let cur = -1; const dig = it.map(() => false);
+      for (let k = 0; k <= o.k; k++) { const i = at(all[k]); if (i >= 0 && k < all.length - 1) cur = i; if (cur >= 0 && !(all[k].includes('in its column') )) dig[cur] = true; }
+      return pvgRows(it.map((x, i) => { const on = o.last || dig[i], d = {}; for (let q = hi; q >= 0; q--) if (on || (x.ask != null && q !== x.ask)) d[q] = x.d[q] == null ? (q > x.hi ? null : 0) : x.d[q]; return { lab: o.last ? x.a : x.q, big: x.a, d, on, hot: i === cur && !o.last, ask: x.ask }; }), hi, o.last); };
+  }
+  // n big squares, each in 10 strips; o: s size, count: the counts under them, tour, ring: a ring for each
+  function pvgBlocks(x0, y, n, a, o) {
+    const S = o.s, g = o.g; let s = '', c = o.c0 || 0;
+    for (let i = 0; i < n; i++) { const x = x0 + i * (S + g), w = S / 10; s += `<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="${PBG[a]}" stroke="${INK}" stroke-width="2.4"/>`;
+      for (let j = 1; j < 10; j++) s += `<line x1="${x + j * w}" x2="${x + j * w}" y1="${y}" y2="${y + S}" stroke="${PCOL[a - 1]}" stroke-width="${S > 80 ? 2 : 1.2}"/>`;
+      if (o.strips) { for (let j = 0; j < 10; j++) { const t = txt(x + (j + .5) * w, y + S + 18, j === 9 && o.q ? '?' : j + 1, { size: 17, fill: '#6E4300' }); s += o.tour ? fdpG(c, x + j * w, y, w, S) + fdpAt(c++, t) : t; } }
+      else { const v = o.lab ? o.lab(i) : '', t = v === '' ? '' : txt(x + S / 2, y + S + 18, v, { size: 18, fill: '#6E4300' }), r = o.ring ? `<rect x="${x - 4}" y="${y - 4}" width="${S + 8}" height="${S + 8}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3.4"/>` : ''; s += o.tour ? fdpG(c, x, y, S, S) + fdpAt(c++, t + r) : t + r; } }
+    return s;
+  }
+  function pvgUnitsW(K) {
+    const I = K.items.map(u => ({ n: u.up ? u.n / 10 : u.n, big: u.up ? u.b : u.a, V: u.V, up: u.up, tot: u.up ? u.n : u.n * 10 })), one = I.length === 1 && I[0].n === 1, nm = i => pv3Nm(I[i].big - 1, 2);
+    const keys = i => I[i].up ? [`${I[i].tot} ${nm(i)}`] : [fmt(I[i].V), `${I[i].n} ${pv3Nm(I[i].big, I[i].n)}`];
+    return (said, now, o) => { const all = o.all.map(pvgT), last = o.last; now = pvgT(now);
+      if (one) { const cnt = /\bcount\b|10th/i.test(now) && !last, s = pvgBlocks(150, 56, 1, I[0].big, { s: 230, g: 0, strips: cnt || last, tour: cnt, q: cnt }) + txt(265, 32, `1 ${pv3Nm(I[0].big, 1)}`, { size: 24, fill: PCOL[I[0].big] });
+        const u = pv3Nm(I[0].big - 1, 1), ex = !cnt && !last ? `<rect x="150" y="56" width="23" height="230" fill="none" stroke="${GOLD}" stroke-width="4"/>` + txt(136, 172, `1 ${u}`, { size: 20, anchor: 'end', fill: '#6E4300' }) + Array.from({ length: 10 }, (_, j) => fdpG(j, 150 + j * 23, 56, 23, 230)).join('') : '';
+        return svg(530, 366, s + ex + txt(265, 340, `1 ${pv3Nm(I[0].big, 1)} = ${last ? 10 : '?'} ${nm(0)}`, { size: 28, fill: last ? BLUE : INK })); }
+      let cur = -1; const st = I.map(() => 0), was = [];
+      for (let k = 0; k <= o.k && !last; k++) { const f = I.map((x, i) => i).filter(i => i > (k ? -1 : -1) && keys(i).some(z => new RegExp(`(?<![\\d,])${z}\\b`, 'i').test(all[k]))); if (f.length) cur = Math.max(...f.filter(i => i >= cur).concat(cur)); if (cur < 0) cur = 0; if (k === o.k) was.push(...st); if (/\bcount\b|\bring\b/i.test(all[k])) st[cur] = 2; else if (!st[cur]) st[cur] = 1; }
+      const nx = Math.max(...I.map(x => x.n)), S = nx <= 2 ? 118 : nx <= 5 ? 74 : 54, g = 12, rh = S + 44, W0 = nx * (S + g) + 24, W = W0 + 250;
+      return svg(W, I.length * rh + 14, I.map((x, i) => { const y = 14 + i * rh, on = last || st[i]; if (!on) return `<g opacity="0"><rect x="0" y="${y}" width="10" height="${S}"/></g>`;
+        const act = !last && i === cur && st[i] === 2 && was[i] !== 2, look = !last && i === cur && st[i] === 1, lab = j => last || st[i] === 2 ? (j === x.n - 1 && !last && (x.n > 1 || !new RegExp(`= ${x.tot} `).test(all.slice(0, o.k + 1).join(' '))) ? '?' : x.up ? j + 1 : (j + 1) * 10) : '', v = x.up ? `${last ? fmt(x.tot * 10 ** (x.big - 1)) : '?'} = ${x.tot} ${nm(i)}` : `${fmt(x.V)} = ${last || new RegExp(`= ${x.tot} ${nm(i)}`).test(all.slice(0, o.k + 1).join(' ')) ? x.tot : '?'} ${nm(i)}`;
+        return pvgBlocks(16, y, x.n, x.big, { s: S, g, lab, tour: act || look, ring: x.up }) + txt(W0 + 4, y + S / 2, v, { size: 23, anchor: 'start', fill: last ? BLUE : INK }); }).join('')); };
+  }
+  // 30 hundreds: rows of 10 counters, a ring for each row
+  function pvgUpW(K) {
+    const u = K.items[0], n = u.n, R = n / 10, a = u.a, D = 54, lab = fmt(10 ** a), many = pv3Nm(a, 2), num = u.num || K.num;
+    return (said, now, o) => { const all = o.all.map(pvgT), last = o.last; now = pvgT(now); const T = all.slice(0, o.k + 1).join(' '), isR = s => /\bring (?:each|a) group/i.test(s), isC = s => /count (?:in 10|the (?:hundred|ten)|10 )/i.test(s), ringAt = all.findIndex(isR), ring = ringAt >= 0 && o.k >= ringAt, step = isC(now) && !last, by = /in 10+s/i.test(all.join(' ')), ringNow = !last && o.k === ringAt, rc = /count the rings/i.test(now), rcs = /count the rings/i.test(T); let s = '', t = 0;
+      for (let r = 0; r < R; r++) { const y = 40 + r * (by || K.fromPic && R === 1 ? 84 : 66);
+        for (let i = 0; i < 10; i++) { const cx = 46 + i * D, m = r * 10 + i + 1, end = m === n, v = by ? (end && !last ? '?' : fmt(m * 10 ** a)) : end && !last && K.fromPic && !/\b10 \w+/.test(T) ? '?' : m, show = R === 1 && (by || K.fromPic), l = show ? txt(cx, y + 40, v, { size: v.length > 3 ? 15 : 18, fill: end && last && by ? BLUE : '#6E4300' }) : '';
+          s += `<circle cx="${cx}" cy="${y}" r="21" fill="${PCOL[a]}" stroke="${INK}" stroke-width="1.6"/>` + txt(cx, y + 1, lab, { size: lab.length > 2 ? 14 : 18, fill: '#fff' }) + (R === 1 && (step || /10th/.test(now) && end) ? fdpG(t, cx - 26, y - 26, 52, 52) + fdpAt(t++, l) : last || step || isC(T) && R === 1 || show && all.slice(0, o.k).some(isC) ? l : ''); }
+        const g = `<rect x="15" y="${y - 28}" width="${10 * D + 8}" height="56" rx="26" fill="none" stroke="${GOLD}" stroke-width="4"/>`, w = txt(10 * D + 46, y + 1, r === R - 1 && !last ? '?' : r + 1, { size: 26, fill: last ? BLUE : '#6E4300' });
+        if (ringNow) s += fdpG(r, 18, y - 26, 10 * D + 2, 52) + fdpAt(r, g); else if (ring) s += g;
+        if (rc && !last) s += fdpG(r, 18, y - 26, 10 * D + 2, 52) + fdpAt(r, w); else if (ring && (rcs || last)) s += w;
+        if (step && R > 1) { const c = txt(10 * D + 46, y + 1, r === R - 1 ? '?' : (r + 1) * 10, { size: 24, fill: '#6E4300' }); s += fdpG(r, 18, y - 26, 10 * D + 2, 52) + fdpAt(r, c); } }
+      const H = 40 + R * (by || K.fromPic && R === 1 ? 84 : 66), A = `${last || !K.fromPic || ring ? n : '?'} ${many} = ${num && !K.num ? (last ? fmt(u.V) : '?') : `${last ? R : '?'} ${pv3Nm(u.b, last ? R : 1)}${K.num ? ` = ${last ? fmt(u.V) : '?'}` : ''}`}`;
+      return svg(10 * D + 80, H + 26, s + txt(5 * D + 20, H + 4, A, { size: 28, fill: last ? BLUE : INK })); };
+  }
+  // 15 tens on the card: count them, ring 10, then count the rest
+  function pvg13W(n) {
+    return (said, now, o) => { const all = o.all.map(pvgT), w = 30, X = 20, last = o.last, ringAt = all.findIndex(s => /\bring\b/i.test(s)), ring = last || (ringAt >= 0 && o.k >= ringAt), cnt = /\bcount the (?:ten|tens)\b/i.test(now) && !/rings/i.test(now), left = /tens (?:left|not in)/i.test(now) && !last, ringNow = !last && o.k === ringAt; let s = '', t = 0;
+      for (let i = 0; i < n; i++) { const x = X + i * (w + 8) + (i >= 10 ? 26 : 0); s += `<rect x="${x}" y="54" width="${w}" height="150" fill="#F6D26B" stroke="${INK}" stroke-width="2"/>` + Array.from({ length: 9 }, (_, j) => `<line x1="${x}" x2="${x + w}" y1="${54 + (j + 1) * 15}" y2="${54 + (j + 1) * 15}" stroke="${INK}" stroke-width="1"/>`).join('');
+        const num = v => txt(x + w / 2, 222, v, { size: 18, fill: '#6E4300' });
+        if (cnt) { s += fdpG(t, x, 54, w, 150) + fdpAt(t, num(i === n - 1 ? '?' : i + 1)); t++; } else if (i >= 10 && (left || last)) { if (left) { s += fdpG(t + 1, x, 54, w, 150) + fdpAt(t + 1, num(i === n - 1 ? '?' : i - 9)); t++; } else s += num(i - 9); } else if (i < 10 && ringNow) { s += fdpG(t, x, 54, w, 150) + fdpAt(t, num(i + 1)); t++; } else if (i < 10 && ring) s += num(i + 1); }
+      const rw = 10 * (w + 8) + 6; if (ring) s += (ringNow ? `<g data-at="9">` : '<g>') + `<rect x="${X - 7}" y="44" width="${rw}" height="192" rx="16" fill="none" stroke="${GOLD}" stroke-width="5"/>${txt(X + rw / 2 - 7, 24, ringNow || !left ? '1 group of 100' : '1 group of 100', { size: 22, fill: '#6E4300' })}</g>`; if (left) s += fdpG(0, X - 7, 44, rw, 192);
+      const W = X * 2 + n * (w + 8) + 26; return svg(W, 290, s + txt(W / 2, 266, `${n} tens = ${last ? 1 : '?'} hundred and ${last ? n - 10 : '?'} tens`.replace(/^\d+/, last || !cnt && o.k > 0 || !/on the card/i.test(all[0]) ? n : '?'), { size: 24, fill: last ? BLUE : INK })); };
+  }
+  // squares for hundreds, lines for tens, dots for ones
+  function pvgDraw(N, tour) {
+    const CW = 200, X = 16, y0 = 48; let s = '';
+    for (let k = 2; k >= 0; k--) { const i = 2 - k, x = X + i * CW, n = N.d[k] || 0, hue = PCOL[k]; let p = '';
+      s += `<rect x="${x}" y="10" width="${CW}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, 30, PV3_FULL[k], { size: 19, fill: hue }) + `<rect x="${x}" y="${y0}" width="${CW}" height="180" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      for (let j = 0; j < n; j++) p += k === 2 ? `<rect x="${x + 16 + (j % 3) * 58}" y="${y0 + 10 + Math.floor(j / 3) * 56}" width="48" height="48" fill="none" stroke="${hue}" stroke-width="4"/>` : k === 1 ? `<line x1="${x + 24 + j * 19}" x2="${x + 24 + j * 19}" y1="${y0 + 24}" y2="${y0 + 156}" stroke="${hue}" stroke-width="5" stroke-linecap="round"/>` : `<circle cx="${x + 40 + (j % 3) * 60}" cy="${y0 + 34 + Math.floor(j / 3) * 56}" r="13" fill="${hue}"/>`;
+      s += (tour ? fdpG(i, x + 3, y0 + 3, CW - 6, 174) + fdpAt(i, p) : p) + txt(x + CW / 2, y0 + 206, n, { size: 32, w: 800 }); }
+    return svg(X * 2 + 3 * CW, y0 + 232, s);
+  }
+  function pvgW(K) {
+    if (K.k === 'part' && K.more && K.more.length || (K.k === 'fromExp' || K.k === 'w2n') && K.items && K.items.length > 1) return pvgRowsW(K);
+    if (K.k === 'units' && K.items && !K.fromPic && !K.num && !K.items[0].up && K.items[0].n > 0) return pvgUnitsW(K);
+    if (K.k === 'units' && K.items && K.items.length === 1 && K.items[0].up) return pvgUpW(K);
+    if (K.k === 'units13') return pvg13W(K.n);
+    if (K.k === 'draw' && K.blk && K.N.hi === 2) return (said, now, o) => { const all = o.all.map(pvgT), at = all.findIndex(s => /\bsquares?\b/i.test(s)); if (at < 0) return null; if (o.k < at && !o.last) return null; const e = /digit is 0|nothing in/i.test(now); const z = pvgDraw(K.N, o.k === at && !o.last); return e ? z.replace(/<\/svg>\s*$/, [2, 1, 0].filter(k => !K.N.d[k]).map((k, i) => fdpG(i, 19 + (2 - k) * 200, 51, 194, 174)).join('') + '</svg>') : z; };
+    return null;
+  }
   T.push({ id: 'place-value-3-4-digit', match(t, ctx) {
     ctx = ctx || {}; const card = ctx.card || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase().replace(/^G/, ''); if (!/^(K|[1-5])$/.test(G)) return null;
@@ -8050,7 +8149,9 @@
       }
     }
     if (!K) return null;
-    return pv3Steps(K, { quick, G, gn, tool, t });
+    const pvR = pv3Steps(K, { quick, G, gn, tool, t }), pvW = pvR && pvgW(K);
+    if (pvW) pvR.see.forEach(x => { if (!x.pic) return; const w0 = x.write; x.write = (said, now, o) => pvW(said, now, o) || (w0 ? w0(said, now, o) : x.pic()); x.always = 'all'; });
+    return pvR;
   } });
   // one place only, a whole number of the next place: "10 tens", "30 hundreds"
   function pv3One10(c) { const ks = Object.keys(c).filter(k => c[k]); return ks.length === 1 && c[ks[0]] >= 10 && c[ks[0]] % 10 === 0; }
@@ -16402,6 +16503,14 @@
     return svg(W, H, s);
   }
   const ADE_TAG = /^(Add|Addition|Add in columns|Add 2-digit numbers|Add with an exchange|Column addition)$/;
+  // two sums on one card: both in columns side by side, each step works in its own sum
+  function adePairW(E) {
+    const W = E.map(e => csWrite(e.v[0], e.v[1], '+')), sum = e => `${e.s} = ${fmt(e.v[0] + e.v[1])}`, still = z => z.replace(/ data-tour="\d+"/g, '').replace(/ data-at="\d+"/g, '');
+    return (said, now, z) => { const all = z.all.map(x => x.replace(/\u00a0/g, ' ')), L = all.length - 1, own = []; let c = 0; all.forEach((x, k) => { const i = E.findIndex(e => x.includes(e.s)); if (k && k < L && i >= 0) c = i; own[k] = k === 0 || k === L ? -1 : c; });
+      const P = E.map((e, i) => { const ks = all.map((x, k) => k).filter(k => own[k] === i), S = [`Write ${e.s.split(' + ').join(' over ')}, ones under ones.`].concat(ks.map(k => all[k]), `So ${sum(e)}.`), at = z.k === 0 ? 0 : z.k === L ? S.length - 1 : own[z.k] === i ? 1 + ks.indexOf(z.k) : ks.length && ks[0] < z.k ? S.length - 1 : 0, g = W[i](S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1 }) || adeChart(e.v, ndig(e.v[0] + e.v[1]), {}); return own[z.k] === i ? g : still(g); });
+      const V = P.map(g => { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(g); return m ? [+m[1], +m[2]] : [400, 300]; }), H = Math.max(...V.map(v => v[1])); let x = 0;
+      return svg(V[0][0] + V[1][0] + 30, H, P.map((g, i) => { const r = `<g transform="translate(${x} 0)">${g.replace(/^\s*<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '')}</g>`; x += V[i][0] + 30; return r; }).join('')); };
+  }
   T.push({ id: 'add-2-digit-exchange', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -16501,7 +16610,7 @@
       if (e2) make.push({ text: `Do ${e2.s} the same way.`, pic: () => { const n2 = ndig(e2.v[0] + e2.v[1]), q = Array.from({ length: n2 }, (_, k) => dgt(e2.v[0], n2)[k] + dgt(e2.v[1], n2)[k]); return pvPic(q, { blocks, ring: q.findIndex(z => z > 9) }); } });
     }
     const jumps = !lineW ? null : kind === 'line-ones' ? [10 - a % 10, b - (10 - a % 10)] : [Math.floor(b / 10) * 10, b % 10];
-    const W = jumps ? (said, now, z) => adeLineW(a, jumps, said, z.last) : many ? (said, now, z) => adeManyW(e.v, said, now, z.last) : (w0 => (said, now, z) => w0(said, now, z) || adeChart(e.v, nT, {}))(csWrite(a, b, '+'));
+    const W = e2 && !jumps && !many ? adePairW([e, e2]) : jumps ? (said, now, z) => adeLineW(a, jumps, said, z.last) : many ? (said, now, z) => adeManyW(e.v, said, now, z.last) : (w0 => (said, now, z) => w0(said, now, z) || adeChart(e.v, nT, {}))(csWrite(a, b, '+'));
     if (quick) {
       if (kind.startsWith('column')) { const order = Array.from({ length: Math.max(...e.v.map(ndig)) }, (_, k) => PLC[k]);
         return cuMark({ type: 'add-2-digit-exchange', kind, make: [], see: [{ text: `Write the numbers in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column.`, pic: pics({ ask: true }) }] }, W); }
