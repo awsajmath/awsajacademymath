@@ -391,8 +391,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 lines join the dots: 6 small triangles",
-       "answer_full": "3 lines join the dots: 6 small triangles",
+       "paper_answer": "3 lines, each from a corner to the dot across from it: 6 small triangles",
+       "answer_full": "3 lines, each from a corner to the dot across from it: 6 small triangles",
        "points": 1,
        "help": "Say: \"Draw 3 lines. Make 6 small triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 3 lines. Make 6 small triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
