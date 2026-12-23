@@ -175,8 +175,10 @@
   "goal": "We find: 254 − 125 = ? and 735 − 218.",
   "steps": [
    "Write each one in columns, ones under ones. Start with the ones.",
-   "254 − 125 = 129. Exchange 1 ten: 14 − 5 = 9 ones.",
-   "735 − 218 = 517. Exchange 1 ten: 15 − 8 = 7 ones.",
+   "254 − 125: exchange 1 ten for 10 ones. Ones: 14 − 5 = 9.",
+   "Tens: 4 − 2 = 2. Hundreds: 2 − 1 = 1. 254 − 125 = 129.",
+   "735 − 218: exchange 1 ten for 10 ones. Ones: 15 − 8 = 7.",
+   "Tens: 2 − 1 = 1. Hundreds: 7 − 2 = 5. 735 − 218 = 517.",
    "So 254 − 125 = 129 and 735 − 218 = 517."
   ],
   "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
