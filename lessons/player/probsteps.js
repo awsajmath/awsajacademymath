@@ -4462,7 +4462,7 @@
   const ASKN = '(?:QR |\\$)?(?:\\d+ \\d+[\\u2044/]\\d+|\\d+[\\u2044/]\\d+|(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)(?:%|\\u00b0)?', ASKU = '(?: (?!(?:is|are|and|so|make|makes)\\b)[a-zA-Z]+[\\u00b2\\u00b3]?){0,2}', ASKO = '(?:\\s?[+\\u2212\\u00d7\\u00f7]\\s?| - )';
   const ASKB = '(?<![\\d:.,\\u2044/])', ASKE = '(?!\\d|[:.,\\u2044/]\\d)', ASKEQ = new RegExp(`${ASKB}(${ASKN}${ASKU}(?:${ASKO}\\(?${ASKN}\\)?${ASKU})+)\\s*=\\s*(${ASKN}(?: r \\d+)?)${ASKE}(?!${ASKU}${ASKO})`, 'g');
   const ASKPH = new RegExp(`${ASKB}((?:half of|double) ${ASKN}${ASKU}|${ASKN} of ${ASKN}${ASKU}|${ASKN}${ASKU} (?:and|take away) ${ASKN}(?: more)?${ASKU}|${ASKN}${ASKU} (?:more|less) than ${ASKN}|${ASKN} groups of ${ASKN}(?: and ${ASKN} more)?)\\s+(?:is|are|make|makes|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO}| (?:and|or)\\b)`, 'gi');
-  const ASKFR = new RegExp(`${ASKB}(\\d+[\\u2044/]\\d+)\\s*=\\s*(${ASKN})${ASKE}(?!${ASKU}${ASKO})`, 'g'), ASKIS = new RegExp(`(\\b(?:is|are|has|have|gets?|costs?|equals)|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO})`, 'g');
+  const ASKFR = new RegExp(`${ASKB}(\\d+[\\u2044/]\\d+)\\s*=\\s*(${ASKN})${ASKE}(?!${ASKU}${ASKO})`, 'g'), ASKIS = new RegExp(`(\\b(?:is|are|has|have|gets?|costs?|equals|lands? on)|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO}| r \\d)`, 'g');
   function askOf(text, o) {
     if (window.AWSAJ_ASK_OFF) return null;   // checks that go one step a click
     o = o || {}; const t0 = String(text || ''), t = t0.replace(/\u00a0/g, ' '), from = o.from || 0;
@@ -4475,15 +4475,19 @@
       while ((m = re.exec(t))) { const r = val(m[2]), end = m.index + m[0].length, at = end - m[2].length, head = t.slice(0, at);
         if (end <= from) continue;
         if ((head.match(/\(/g) || []).length > (head.match(/\)/g) || []).length) continue;     // working in brackets
-        if (re === ASKIS ? !o.last || !A.includes(r) || P.includes(r) || was(r, said + ' ' + head, true) : o.last || re === ASKFR ? was(r, said) : (said + ' ' + head.slice(0, m.index)).includes(m[0].replace(/\u2044/g, '/'))) continue;   // worked out before; "So the total is 76": only an answer nobody has said yet
+        const pre = t.slice(0, m.index), told = o.last && re !== ASKIS && was(r, pre.replace(new RegExp(`${ASKN}${ASKU}(?:${ASKO}\\(?${ASKN}\\)?${ASKU})+\\s*=`, 'g'), '='), true);   // "So Ali plants 32 seeds. 8 x 4 = 32.": asked where it is first said
+        if (told && !was(r, said, true) && !P.includes(r) && end > from) { const f = new RegExp(`(?<![\\d.,/])${r.replace(/[.\/]/g, '\\$&')}(?!\\d|[.,/]\\d)`).exec(pre.replace(/\u2044/g, '/')), un = f && /^ (?!(?:r|more|times|of|in|for|with|on|and|or|out|is|are|as|to|by|than)\b)[a-z]+\b/i.exec(t.slice(f.index + r.length));
+          if (f && f.index >= from) { put({ text: t.slice(0, f.index) + '?' + (un ? un[0] : ''), res: r, more: vals(t.slice(f.index + r.length, m.index)).filter(x => x !== r), at: end }); break; } }
+        if (re === ASKIS ? !o.last || /[<>]/.test(t) || !A.includes(r) || P.includes(r) || was(r, said + ' ' + head, true) : re === ASKPH && P.includes(r) && !A.includes(r) || told ? true : o.last || re === ASKFR ? was(r, said) : (said + ' ' + head.slice(0, m.index)).includes(m[0].replace(/\u2044/g, '/'))) continue;   // worked out before; "So the total is 76": only an answer nobody has said yet
         if (re === ASKFR && (P.includes(r) || was(r, said + ' ' + head.slice(0, m.index), true))) continue;
         const ops = vals(m[1]), place = /\b(?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths):\s*$/i.test(t.slice(0, m.index));   // "Tens: 2 + 3 = 5": digits, not the problem's own numbers
         if (re === ASKEQ && !place && P.includes(r) && !ops.every(x => P.includes(x))) {   // "8 + 7 = 15" for "8 + ? = 15": the part is what is found
-          const z = ops.findIndex(x => A.includes(x) && !P.includes(x)); if (z < 0 || was(ops[z], said + ' ' + t.slice(0, m.index), true)) continue;
+          const z = ops.findIndex(x => A.includes(x) && !P.includes(x)); if (z >= 0 && was(ops[z], said + ' ' + t.slice(0, m.index), true)) continue;
+          if (z >= 0) {
           let q = 0; for (const y of t.slice(m.index, at).replace(/\u2044/g, '/').matchAll(NV)) if (q++ === z) { const i = m.index + y.index; put({ text: t.slice(0, i) + '?' + t.slice(i + y[0].length, end) + '.', res: ops[z], more: [], at: end }); break; }
-          break; }
-        if (re === ASKEQ && !place && o.known && P.includes(r)) continue;
-        const rest = t.slice(end), u = new RegExp('^' + ASKU + '(?=[.,;]|$)').exec(rest), sg = /[%\u00b0]$/.exec(m[2]);
+          break; } }
+        else if (re === ASKEQ && !place && o.known && P.includes(r)) continue;
+        const rest = t.slice(end), u = new RegExp('^' + ASKU + '(?=[.,;:]|$)').exec(rest) || (re === ASKIS && /^ (?!(?:r|more|times|of|in|for|with|on|and|or|out|is|are|as|to|by|than)\b)[a-z]+\b/i.exec(rest)), sg = /[%\u00b0]$/.exec(m[2]);
         put({ text: head + '?' + (sg ? sg[0] : '') + (u ? u[0] : ''), res: r.replace(/ r \d+$/, ''), more: vals((/ r (\d+)$/.exec(m[2]) || ['', ''])[1]).concat(vals(rest).filter(x => x !== r && !vals(head).includes(x))), at: end });
         break;
       } }
