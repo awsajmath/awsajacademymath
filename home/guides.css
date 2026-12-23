@@ -6,9 +6,9 @@
 .awg button,.awg-tour button,.awg-page button{font:inherit;color:inherit;cursor:pointer}
 .awg button:focus-visible,.awg-tour button:focus-visible,.awg-page button:focus-visible{outline:3px solid #1F4E8C;outline-offset:2px}
 /* the pop-up */
-.awg{position:fixed;inset:0;z-index:2147483000;background:rgba(26,22,20,.45);display:grid;place-items:center;padding:20px}
-.awg-p{width:min(1140px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--cream);border:3px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
-.awg-h{display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;padding:12px 12px 12px 16px}
+.awg{position:fixed;inset:0;z-index:2147483000;background:rgba(26,22,20,.45);display:grid;grid-template-rows:minmax(0,1fr);place-items:center;padding:20px}
+.awg-p{width:min(1140px,100%);max-height:100%;overflow:auto;background:var(--cream);border:3px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
+.awg-h{display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;padding:12px 12px 12px 16px}.awg-p>.awg-h{position:sticky;top:0;z-index:2}
 .awg-q{flex:none;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);font:800 19px/1 Archivo,Arial,sans-serif}
 .awg-t{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}.awg-t b{font:800 22px/1.1 Archivo,Arial,sans-serif}
 .awg-t span{font:600 12px/1.2 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
@@ -55,7 +55,7 @@
 .awg-chip.dm{background:#FADBD5}.awg-chip.qz{background:#DDE8D3}.awg-chip.un{background:#D5E1EF}
 .awg-small{font-size:14px;color:#3B322A}
 .awg-three{display:flex;border:2px solid var(--ink);border-radius:8px;overflow:hidden;align-self:flex-start}
-.awg-three span{display:flex;flex-direction:column;padding:6px 12px;font-weight:800;font-size:14px;color:#fff}.awg-three small{font:700 9.5px "JetBrains Mono",monospace;letter-spacing:.1em;opacity:.85}
+.awg-three span{display:flex;flex-direction:column;padding:6px 12px;font-weight:800;font-size:14px;color:#fff}.awg-three small{font:700 9.5px "JetBrains Mono",monospace;letter-spacing:.1em;opacity:.95}
 .awg-three .g{background:#2E7D32}.awg-three .k{background:var(--ink)}.awg-three .p{background:#6A4C93}
 .awg-seg{display:flex;gap:8px}.awg-seg span{flex:1;border:2px solid var(--ink);border-radius:8px;padding:10px 12px;font-weight:800;background:#fff;display:flex;flex-direction:column}
 .awg-seg span.on{background:var(--ink);color:#fff}.awg-seg small{font-weight:500;font-size:13px}

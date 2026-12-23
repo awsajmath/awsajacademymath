@@ -71,8 +71,10 @@
   function show(o) {
     const text = o.dataset.awtip; if (!text) return;
     const t = el(); fill(t, text, o); t.hidden = false; t.classList.remove('below');
-    const r = o.getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, cx = r.left + r.width / 2;
-    const left = Math.max(6, Math.min(innerWidth - w - 6, cx - w / 2));
+    // the website zooms its page (html 90%, A- / A+ on the body): our px are zoomed, the button's rect is not
+    const z = (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) * (parseFloat(getComputedStyle(document.body).zoom) || 1);
+    const q = o.getBoundingClientRect(), r = { left: q.left / z, top: q.top / z, bottom: q.bottom / z, width: q.width / z }, w = t.offsetWidth, h = t.offsetHeight, cx = r.left + r.width / 2;
+    const left = Math.max(6, Math.min(innerWidth / z - w - 6, cx - w / 2));
     let top = r.top - 10 - h;
     if (top < 6) { top = r.bottom + 10; t.classList.add('below'); }
     t.style.left = left + 'px'; t.style.top = top + 'px'; t.style.setProperty('--ax', Math.round(Math.max(12, Math.min(w - 12, cx - left))) + 'px');
