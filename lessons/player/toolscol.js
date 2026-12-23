@@ -64,7 +64,7 @@
   }
 
   // add columns of digits from the lowest place up; terms are functions p -> digit or null
-  function addCols(m, terms, rS, rC, pmin, pmax, col) {
+  function addCols(m, terms, rS, rC, pmin, pmax, col, plainTop) {
     let c = 0; const out = {};
     for (let p = pmin; p <= pmax; p++) {
       const ds = terms.map(t => t(p)).filter(d => d != null);
@@ -78,38 +78,36 @@
       if (nc) cap += ' Regroup ' + pl(nc, p + 1) + '.';
       const k = m.step(cap, { hc: [col(p)] });
       m.it(rS, col(p), s % 10, 'ans', k);
-      if (nc) m.it(rC, col(p + 1), nc, 'work', k);
+      if (nc && !(plainTop && p === pmax)) m.it(rC, col(p + 1), nc, 'work', k);      // plainTop: the last place's tens go straight into the answer
       out[p] = s % 10; c = nc;
     }
-    if (c) { const p = pmax + 1, k = m.step(nm(p) + ': the regrouped ' + c + '. Write ' + c + '.', { hc: [col(p)] }); m.it(rS, col(p), c, 'ans', k); out[p] = c; }
+    if (c) { const p = pmax + 1, k = m.step(nm(p) + ': the regrouped ' + c + '. Write ' + c + '.', { hc: [col(p)], out: true }); m.it(rS, col(p), c, 'ans', k); out[p] = c; }
     return out;
   }
 
-  /* ---------- addition ---------- */
+  /* ---------- addition (o.more: the third number and the ones after it, one row each) ---------- */
   function bAdd(A, B, o) {
-    const m = Model(), F = Math.max(A.frac.length, B.frac.length), I = Math.max(A.int.length, B.int.length);
+    const L = [A, B].concat(o.more || []), m = Model(), F = Math.max(...L.map(N => N.frac.length)), I = Math.max(...L.map(N => N.int.length));
     if (I > 7) throw uerr('Use numbers up to 7 digits before the decimal point.');
     if (F > 3) throw uerr('Use up to 3 decimal places.');
     const pmin = -F, pmax = I - 1;
-    let c = 0; for (let p = pmin; p <= pmax; p++) c = Math.floor(((dig(A, p) || 0) + (dig(B, p) || 0) + c) / 10);
+    let c = 0; for (let p = pmin; p <= pmax; p++) c = Math.floor((L.reduce((t, N) => t + (dig(N, p) || 0), 0) + c) / 10);
     const top = (c || o.manual) ? pmax + 1 : pmax, col = placeCols(m, top, pmin), last = m.ncol - 1, above = o.carry === 'above';
     m.row('head');
     const rCa = above ? m.row('small', { ed: [0, last] }) : -1;
-    const rA = m.row('big'), rB = m.row('big'), rS = m.row('big', { ed: [0, last], dir: 'L' });
+    const rN = L.map(() => m.row('big')), rB = rN[rN.length - 1], rS = m.row('big', { ed: [0, last], dir: 'L' });
     const rC = above ? rCa : m.row('small', { ed: [0, last] });
     m.lines.push({ r: rB, c0: 0, c1: last, s: 0 }, { r: above ? rS : rC, c0: 0, c1: last, s: 0 });
     m.step('Line up the numbers: ones under ones, tens under tens.' + (F ? ' Line up the decimal points.' : ''));
     m.it(rB, -1, '+', 'sign', 0);
-    for (let p = pmin; p <= pmax; p++) { if (dig(A, p) != null) m.it(rA, col(p), dig(A, p), 'given', 0); if (dig(B, p) != null) m.it(rB, col(p), dig(B, p), 'given', 0); }
-    if (F) [rA, rB, rS].forEach(r => m.dots.push({ r, c: col(0), s: 0 }));
+    for (let p = pmin; p <= pmax; p++) L.forEach((N, n) => { if (dig(N, p) != null) m.it(rN[n], col(p), dig(N, p), 'given', 0); });
+    if (F) rN.concat(rS).forEach(r => m.dots.push({ r, c: col(0), s: 0 }));
     const ph = [];
-    for (let p = pmin; p < 0; p++) [[A, rA], [B, rB]].forEach(([N, r]) => { if (dig(N, p) == null) ph.push([r, col(p)]); });
-    if (ph.length) { const k = m.step('Write 0 in the empty decimal places, so both numbers have the same number of decimal places.'); ph.forEach(([r, cc]) => m.it(r, cc, 0, 'ph', k)); }
-    const tA = p => dig(A, p) != null ? dig(A, p) : (p < 0 && p >= pmin ? 0 : null), tB = p => dig(B, p) != null ? dig(B, p) : (p < 0 && p >= pmin ? 0 : null);
-    addCols(m, [tA, tB], rS, rC, pmin, pmax, col);
-    const R = scaled(A, F) + scaled(B, F);
-    m.answer = fromScaled(R, F);
-    m.step('Answer: ' + show(A) + ' + ' + show(B) + ' = ' + m.answer + '.', { hr: rS });
+    for (let p = pmin; p < 0; p++) L.forEach((N, n) => { if (dig(N, p) == null) ph.push([rN[n], col(p)]); });
+    if (ph.length) { const k = m.step('Write 0 in the empty decimal places, so ' + (L.length > 2 ? 'all the' : 'both') + ' numbers have the same number of decimal places.'); ph.forEach(([r, cc]) => m.it(r, cc, 0, 'ph', k)); }
+    addCols(m, L.map(N => p => dig(N, p) != null ? dig(N, p) : (p < 0 && p >= pmin ? 0 : null)), rS, rC, pmin, pmax, col, L.length > 2 && !o.manual);
+    m.answer = fromScaled(L.reduce((t, N) => t + scaled(N, F), 0), F);
+    m.step('Answer: ' + L.map(show).join(' + ') + ' = ' + m.answer + '.', { hr: rS });
     return m;
   }
   function fromScaled(R, F) {
@@ -322,7 +320,7 @@
     const dx = op === 'x' && /\.\d/.test(String(st.a)) && !/\./.test(String(st.b)) ? parseDec(st.a) : null;      // 2.83 × 3: the digits are multiplied, then the point goes in
     const dq = op === '÷' && /\.\d/.test(String(st.a)) && !/\./.test(String(st.b)) ? parseDec(st.a) : null;      // 8.46 ÷ 2: each place in turn, the point straight up
     let DD = ''; if (dq) { const d = Number(parseDec(st.b, whole).int); DD = dq.int + dq.frac; while (d && Number(DD) % d && DD.length - dq.int.length < 3) DD += '0'; if (!d || d > 9 || Number(DD) % d) throw uerr('For ' + DIV + ' with a decimal, use a one-digit number that leaves no remainder.'); }
-    const A = dq ? { int: DD, frac: '' } : dx ? { int: dx.int + dx.frac, frac: '' } : parseDec(st.a, whole), B = parseDec(st.b, whole), o = { manual: st.mode === 'manual', layout: st.layout === 'short' ? 'short' : 'long', carry: st.carry }; if (dq) { o.pt = dq.int.length; o.layout = 'short'; }
+    const A = dq ? { int: DD, frac: '' } : dx ? { int: dx.int + dx.frac, frac: '' } : parseDec(st.a, whole), B = parseDec(st.b, whole), o = { manual: st.mode === 'manual', layout: st.layout === 'short' ? 'short' : 'long', carry: st.carry, more: op === '+' ? (st.more || []).map(v => parseDec(v)) : [] }; if (dq) { o.pt = dq.int.length; o.layout = 'short'; }
     const m = op === '+' ? bAdd(A, B, o) : op === '-' ? bSub(A, B, o) : op === 'x' ? bMul(A, B, o) : bDiv(A, B, o);
     if (dq) { const F = DD.length - dq.int.length, P = m.answer.replace(/,/g, '').padStart(F + 1, '0'), end = m.steps.pop(); m.answer = commas(P.slice(0, -F)) + '.' + P.slice(-F); m.dec = F; m.DD = DD; A.int = dq.int; A.frac = dq.frac;
       m.step('Answer: ' + show(A) + ' ' + DIV + ' ' + show(B) + ' = ' + m.answer + '.', { hr: end.hr }); }
@@ -330,7 +328,7 @@
       const k = m.step('Put the decimal point in the answer, under the decimal point above.', { hr: rP });
       m.dots.push({ r: 1, c, s: 0 }, { r: rP, c, s: k }); m.answer = commas(P.slice(0, -F)) + '.' + P.slice(-F); m.dec = F; A.int = dx.int; A.frac = dx.frac;
       m.step('Answer: ' + show(A) + ' ' + TIMES + ' ' + show(B) + ' = ' + m.answer + '.', { hr: end.hr }); }
-    m.op = op; m.A = A; m.B = B; m.title = show(A) + ' ' + SYM[op] + ' ' + show(B);
+    m.op = op; m.A = A; m.B = B; m.title = [A, B].concat(o.more).map(show).join(' ' + SYM[op] + ' ');
     // manual squares: every editable square, and the value each should hold
     m.exp = {}; m.slots = [];
     const has = {};
