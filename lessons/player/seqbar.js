@@ -319,11 +319,21 @@
     const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
     const read = async p => { if (!p) return null;
       const url = new URL(p.replace(/\/?$/, '/index.html'), SITE).href, r = await fetch(url); if (!r.ok) throw new Error('no page');
-      const t = await r.text(), d = new DOMParser().parseFromString(t, 'text/html'), c = d.querySelector('section[data-sec="Where we are"] .wwa-card.today'); if (!c) throw new Error('no card');
+      const t = await r.text(), d = new DOMParser().parseFromString(t, 'text/html'), c = d.querySelector('section[data-sec="Where we are"] .wwa-card.today'), o = OWN[p.replace(/^.*\/(?=[^/]+\/?$)|\/$/g, '')]; if (!c && o) return { pic: o[2], title: o[0], words: esc(o[1]), n: o[1].length, say: o[1] }; if (!c) throw new Error('no card');
       c.querySelectorAll('img[src]').forEach(i => i.setAttribute('src', new URL(i.getAttribute('src'), url).href));
       const full = (t.match(/STUDENTS: (?:Last lesson we learned to .*?\. )?This lesson we will explore how to (.*?)\.(?: This will help us understand how to |\\n)/) || [])[1];
       const b = c.querySelector('.wwa-txt b'), txt = document.createElement('textarea'); txt.innerHTML = full ? JSON.parse('"' + full + '"') : esc(b.textContent);
       return { pic: c.querySelector('.wwa-pic').innerHTML, title: c.querySelector('.wwa-ttl').textContent, words: b.innerHTML, n: b.textContent.length, say: txt.value }; };
+    // four lessons have no "Where we are" slide of their own, so their card is written here: title, "we" words, picture
+    const pic = s => `<svg viewBox="0 0 200 120" width="200" height="120" stroke="#222" stroke-width="3" font-family="inherit">${s}</svg>`;
+    const boxes = (n, x, y, w, h, f) => Array.from({ length: n }, (_, i) => `<rect x="${x + i * w}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`).join('');
+    const words = (x, y, s, n) => `<text x="${x}" y="${y}" font-size="${n || 24}" font-weight="700" text-anchor="middle" fill="#222" stroke="none">${s}</text>`;
+    const OWN = {
+      'k-equal-parts': ['Equal parts', 'check if the parts are the same size', pic(boxes(2, 40, 20, 60, 80, '#8fc1ea'))],
+      'g3-one-step-multiplication-and-division-word-problems': ['One-step multiplication and division word problems', 'draw a bar to solve a word problem', pic(boxes(4, 20, 38, 40, 44, '#8fc1ea') + [40, 80, 120, 160].map(x => words(x, 68, '3')).join(''))],
+      'g3-draw-scaled-picture-and-bar-graphs': ['Draw scaled picture and bar graphs', 'draw a picture graph and a bar graph with a key of 2, 5 or 10', pic('<path d="M30 10V105H180" fill="none"/><rect x="50" y="65" width="28" height="40" fill="#8fc1ea"/><rect x="95" y="25" width="28" height="80" fill="#f2b84b"/><rect x="140" y="45" width="28" height="60" fill="#8cc98f"/>')],
+      'g5-convert-customary-units-of-weight-and-capacity': ['Convert customary units of weight and capacity', 'convert pounds, ounces, gallons, quarts, pints and cups', pic('<rect x="8" y="35" width="184" height="50" rx="10" fill="#fff"/>' + words(100, 68, '1 lb = 16 oz'))]
+    };
     const [a, z] = await Promise.all([read(near(-1)), read(near(1))]);
     const size = (n, x, y) => (n > y ? ' xlong' : n > x ? ' long' : '');
     const card = (k, lab, frame, x) => { const pre = 'wwp' + k[0] + '-', ids = [...x.pic.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]).sort((p, q) => q.length - p.length);
