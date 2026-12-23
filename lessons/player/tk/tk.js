@@ -942,6 +942,14 @@
     return null;
   }
   const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
+  // a part in fractions ends in a fraction (or a whole number), not in "2.916667"
+  const planForm = (p, o) => { if (!/\//.test(o.x + o.a) || /\.\d/.test(o.x + o.a) || /÷/.test(o.x)) return true; let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { return true; } return !/\d\.\d/.test(planText({ steps: [], eq: () => e })); };
+  // is the answer the tool's own plan ends with ("13 − 9 = 4": the 4) in one of the parts?
+  const endsIn = (own, L) => {
+    let e = ''; try { e = own.eq ? own.eq(true) || '' : ''; } catch (x) { return true; }
+    const t = planText({ steps: [], eq: () => e }), i = t.lastIndexOf('='), v = i < 0 ? [] : numsIn(t.slice(i + 1));
+    return !v.length || L.some(o => o.n.concat(o.v).some(k => near(k, v[v.length - 1])));
+  };
   // every sum the plan says is true ("9 − 2 = 3" in a part about 8 − 5 means the tool read another part)
   const planTrue = p => [...planText(p).matchAll(new RegExp('(?<![\\d/.,\\w]|[+−×÷=(]\\s*)(' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]|[.,]\\d|\\s*[+−×÷r=])', 'g'))].every(m => { const a = partVal(m[1]), b = parseNum(m[2]); return !Number.isFinite(a) || !Number.isFinite(b) || Math.abs(a - b) < 0.01 * Math.max(1, Math.abs(a) / 100); });
   const planHas = (p, o) => { const t = planText(p), N = numsIn(t); return o.n.concat(o.v).every(v => N.some(k => near(k, v))) && (!o.sg || new RegExp('[' + o.sg + ']').test(t)); };
@@ -963,7 +971,7 @@
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
-    const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(^|\s)\d\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2) continue; const r = fitParts(ctx, own, R); if (r) return r; }
@@ -988,6 +996,10 @@
   const markFr = t => esc(t).replace(/(\d+|\?)\/(\d+)/g, '<span class="sfrac"><span class="fn">$1</span><span class="fd">$2</span></span>');
   function fitParts(ctx, own, L) {
     if (own && L.every(o => planHas(own, o))) return null;      // the tool's own plan has every part already
+    // the last sum of the lesson's own working ("12 + 5 = QR 17") has its answer in one of the parts: no problem ends half way
+    const E = [...String(probWork(probEl())).replace(/QR\s*/g, '').replace(/\s+/g, ' ').matchAll(new RegExp('(?:' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]|\\s*[+−×÷=])', 'g'))].map(m => parseNum(m[1])).pop();
+    if (E != null && Number.isFinite(E) && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
+    if (own && !endsIn(own, L)) return null;                 // the parts miss the answer the tool's own plan ends with: keep that plan
     const raw = ctx.loaded, nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });
     // the part the set-up was made for: its numbers are changed to each part's own
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
@@ -995,7 +1007,7 @@
       const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; o.el = e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) ? x : null; }, null);
+      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o) ? x : null; }, null);
       if (!r) return null;
       o.c = r.c;
     }

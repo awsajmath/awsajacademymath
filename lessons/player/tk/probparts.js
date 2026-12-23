@@ -21,7 +21,7 @@
     for (let i = 1; i < q.length; i += 2) { const [p, r] = F(q[i + 1]); if (q[i] === '×') { n *= p; d *= r; } else if (q[i] === '÷') { n *= r; d *= p; } else { const D = d * r / gcd(d, r); n = n * D / d + (q[i] === '+' ? 1 : -1) * p * D / r; d = D; } } return d === 1 ? String(n) : `${n}/${d}`; };
   // a missing part: 27 + ? = 30
   const miss = (a, t, fin) => ({ x: `${txt(a)} + ? = ${txt(t)}`, t: `${txt(a)} + ? = ${txt(t)}`, n: [a, t], v: [+(t - a).toFixed(6)], a: txt(+(t - a).toFixed(6)), lead: 'Find the missing part.', fin });
-  const uniq = L => L.filter((x, i) => L.indexOf(x) === i), few = L => L && L.length && L.length <= 8 && L.every(Boolean) ? L : null;
+  const uniq = L => L.filter((x, i) => L.indexOf(x) === i), few = L => L && L.length && L.length <= 8 && L.every(Boolean) ? L.filter((o, i) => L.findIndex(p => p.x === o.x) === i) : null;
   // the choices on the page: every sum with no answer after it
   const opts = Q => { const f = t => uniq(all(t, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(' + X + ')(?![\\d/]|[,.]\\d|\\s*[=+−×÷)])').map(m => m[1])); const a = f(Q.W), c = f(Q.X); return c.length > a.length ? c : a; };
   // is x's ones (or tens) part 10 or more (+), or too small (−)?
@@ -54,7 +54,8 @@
     Q => {
       if (!/\bTrue\b|\bYes\b|\bright\b|\bcorrect\b|mistake/i.test(Q.W)) return null;
       const L = all(Q.W, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(?:(' + N + ')\\s*=\\s*(' + X + ')|(' + X + ')\\s*=\\s*(' + N + '))(?![\\d/]|[,.]\\d|\\s*[+−×÷)=])').map(m => ({ x: m[2] || m[3], r: m[1] || m[4] }));
-      if (!L.length) return null; const claim = !/True/.test(Q.W);
+      if (!L.length) return null; const claim = !/True/.test(Q.W), k = Q.K.match(/^\W*(Yes|True|No|False)\b/i);
+      if (L.length === 1 && k && same(val(L[0].x), num(L[0].r)) !== /yes|true/i.test(k[1])) return null;      // "the volume is 10 + 2 + 3 = 15": a true sum, a wrong idea
       return L.map(o => { const v = val(o.x), ok = same(v, num(o.r)); return sum(o.x, `So ${o.x} = ${o.r} is ${b(ok ? (claim ? 'right' : 'true') : claim ? 'not right' : 'false')}.`); });
     },
     // "9² = 81 True False"
@@ -189,6 +190,7 @@
     Q => { if (Q.k !== 'column' || !/perimeter/i.test(Q.W)) return null; const m = Q.K.match(re('(' + N + '(?: \\+ ' + N + '){2,5})')); if (!m) return null; const n = m[1].split(' + '), h = nums(Q.W); if (!nums(m[1]).every(v => h.some(k => same(k, v)))) return null; return [sum(m[1], '', { set: [{ op: '+', nums: n, _x: 1 }] })]; },
     // the young ones: how many are in each picture ("Match each picture to its number. 11 13")
     Q => { if (!/^(pk|k)/.test(Q.g) || !CNT.includes(Q.k) || !/match|sort|same|how many|count|show|which|circle|say|find|color/i.test(Q.W) || /fourth|equal groups|half|pattern|domino|row with|is not|compare|which pictures|leave \d/i.test(Q.W)) return null;
+      if (/parts of|some ones|another way|double/i.test(Q.W)) return null;
       const W = uniq(nums(Q.W)).filter(v => v <= 20 && Number.isInteger(v)), K = uniq(nums(Q.K)).filter(v => v <= 20 && Number.isInteger(v)); let V = W.filter(v => !K.length || K.includes(v)); if (!V.length) V = K.length === 1 ? K : []; if (!V.length || V.length > 4) return null; return V.map(v => show(v, V.length > 1 ? `Match it to ${b(v)}.` : '')); },
     // a story worked out in the key: "5/6 − 1/4 = 10/12 − 3/12 = 7/12; 7/12 + 1/3 = 7/12 + 4/12 = 11/12"
     Q => { const S = Q.K.replace(/\([^)]*\)/g, ' ').split(/;/).map(t => t.match(re('^\\s*(' + X + ')\\s*=.*=\\s*(' + N + ')\\b(?!\\s*[+−×÷/])'))); if (!S.length || S.some(m => !m || !same(val(m[1]), num(m[2])))) return null; const have = nums(Q.W); for (const m of S) { if (!nums(m[1]).every(v => have.some(h => same(h, v)))) return null; have.push(num(m[2])); } return S.map(m => sum(m[1])); },
@@ -244,7 +246,7 @@
     // all the numbers greater (or less) than one number
     Q => { const m = Q.W.match(re('Circle all the numbers (greater|less) than (' + N + ')\\.? ([\\d, ]+)$')); if (!m) return null; const T = num(m[2]), up = m[1] === 'greater'; return nums(m[3]).map(v => ({ x: `${txt(v)} ${m[2]}`, t: `${txt(v)} ${m[2]}`, n: [v, T], v: [], sg: v < T ? '<' : v > T ? '>' : '=', a: `${txt(v)} ${v < T ? '<' : v > T ? '>' : '='} ${m[2]}`, lead: 'Write <, > or =.', fin: (up ? v > T : v < T) ? `${b('Yes.')} Circle ${txt(v)}.` : `${b('No.')} ${txt(v)} is not ${m[1]}.` })); },
     // "6 < _: 3 7 9 6", "8 is greater than my number: 9 7 8 2"
-    Q => { let m = Q.W.match(/make it true\.\s*(\d+) ([<>])\s+([\d ]+)$/), a, sg, V; if (m) { [a, sg, V] = [+m[1], m[2], nums(m[3])]; } else if ((m = Q.W.match(/^\W*(\d+) is (greater|less) than my number\..*?could be\.\s*([\d ]+)$/))) { [a, sg, V] = [+m[1], m[2] === 'greater' ? '>' : '<', nums(m[3])]; } else return null;
+    Q => { let m = /circle/i.test(Q.W) && Q.W.match(/make it true\.\s*(\d+) ([<>])\s+([\d ]+)$/), a, sg, V; if (m) { [a, sg, V] = [+m[1], m[2], nums(m[3])]; } else if ((m = Q.W.match(/^\W*(\d+) is (greater|less) than my number\..*?could be\.\s*([\d ]+)$/))) { [a, sg, V] = [+m[1], m[2] === 'greater' ? '>' : '<', nums(m[3])]; } else return null;
       return V.map(v => { const g = a < v ? '<' : a > v ? '>' : '='; return { x: `${a} ${v}`, t: `${a} ${v}`, n: [a, v], v: [], sg: g, a: `${a} ${g} ${v}`, lead: 'Write <, > or =.', fin: g === sg ? `${b('Yes.')} Circle ${v}.` : `${b('No.')} Not ${v}.` }; }); },
     // "Write 4/6 as a sum in two different ways."
     Q => { const m = Q.W.match(/write (\d+)\/(\d+) as a sum in two different ways/i); if (!m || m[1] < 4) return null; const [n, d] = [+m[1], m[2]]; return [sum(`1/${d} + ${n - 1}/${d}`, `One way: ${n}/${d} = ${b(`1/${d} + ${n - 1}/${d}`)}.`), sum(`1/${d} + 1/${d} + ${n - 2}/${d}`, `Another way: ${n}/${d} = ${b(`1/${d} + 1/${d} + ${n - 2}/${d}`)}.`)]; },
@@ -286,7 +288,7 @@
     Q => { if (Q.k !== 'numberline') return null; const A = +Q.c.from, Z = +Q.c.to, g = Z - A, p = Math.pow(10, Math.floor(Math.log10(g) + 1e-9)), mk = (v, m, fin) => v > A && v < Z ? [{ x: txt(v), t: `Where does ${txt(v)} go?`, n: [A, Z], v: [v], a: txt(v), lead: 'Look at the line.', fin, only: 1, set: [{ from: A, to: Z, step: g / p === 1 ? p / 10 : p, labels: 'ends', place: { v, m } }] }] : null;
       let m = Q.K.match(/The arrow is .*about (\d+)/); if (m) return mk(+m[1], 'arrow', `The arrow does not show ${(Q.W.match(/shows (\d+)/) || [])[1]}.`); m = Q.W.match(/puts ([\d,]+) here\. Is \w+ right/); if (m) return mk(num(m[1]), 'put'); m = Q.W.match(/what could \w+ number be|’s number is about/i); if (m) { const K = nums(Q.K.replace(/\(.*$/, '')); return K.length ? mk(K[Math.floor((K.length - 1) / 2)], 'arrow', K.length > 1 ? `Other numbers close to it are right too.` : '') : null; } return null; },
     // the key's own worked sums, when nothing else fits: "9 + 1 + 5 = 15", "120 ÷ 3 = 40", "48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28"
-    Q => { if (/missing digit|do not work it out|rounds to|pattern/i.test(Q.W)) return null; const L = uniq(all(Q.K, '(?<![\\d/.,])(?<![+−×÷(=]\\s?)(' + X + ')\\s*=\\s*(?:QR )?(' + N + ')(?![\\d/%]|\\s*[+−×÷r])').filter(m => same(val(m[1]), num(m[2])) && !/^0 \+/.test(m[1])).map(m => m[1])); return L.length && L.length < 5 ? L.map(x => sum(x)) : null; },
+    Q => { if (/missing digit|do not work it out|rounds to|pattern/i.test(Q.W) || /^\d+ \(.*\) and \d+ \(/.test(Q.K)) return null; const L = uniq(all(Q.K, '(?<![\\d/.,])(?<![+−×÷=]\\s?)(' + X + ')\\s*=\\s*(?:QR )?(' + N + ')(?![\\d/%]|\\s*[+−×÷r])').filter(m => same(val(m[1]), num(m[2])) && !/^0 \+/.test(m[1])).map(m => m[1])), z = Q.K.match(re('·\\s*(' + N + ')\\s*$')); if (z && !L.some(x => same(val(x), num(z[1])))) return null; return L.length && L.length < 5 ? L.map(x => sum(x)) : null; },
   ];
   window.AwsajProbParts = { rules: Q => { const out = []; RULES.forEach(r => { let L = null; try { L = few(r(Q)); } catch (e) { L = null; } if (L) out.push(L); }); return out; } };
 }());
