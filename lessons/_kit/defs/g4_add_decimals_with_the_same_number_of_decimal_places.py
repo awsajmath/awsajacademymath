@@ -273,7 +273,7 @@ _add_support(L, {
              "“5.50 and 5.5 are the same amount.”", [CA("2.25", "3.25"), CA("1.9", "3.6"), CA("4.45", "1.15"), CA("2.8", "2.8")]),
         _sup(["Cut 4 paper strips: 4.5, 9.3, 4.5 and 9.3 squares long.", "Lay them end to end round a rectangle.", "Add the 2 short, then the 2 long: 9 + 18.6 = 27.6."],
              ["Label all 4 sides of the rectangle.", "Bar model: 4 parts, 4.5, 9.3, 4.5, 9.3. Whole: 27.6."],
-             "“Perimeter is the distance all the way round: 4 sides.”",
+             "“Perimeter is the distance all the way around: 4 sides.”",
              [CA("9.3", "9.3"), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4.5, 9.3, 4.5, 9.3], "unit": "cm", "answer": 27.6}]),
         _sup(["Build 1.62 and 1.18 with counters.", "10 hundredths: swap for 1 tenth. 0 hundredths left.", "8 tenths: 2.80 is 2 ones and 8 tenths."],
              ["Hundred square: shade 80 hundredths: 8 full columns.", "8 columns = 8 tenths = 0.8."],

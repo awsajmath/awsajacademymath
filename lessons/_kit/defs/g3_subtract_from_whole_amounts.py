@@ -153,9 +153,9 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing with Hamad. Response: “Is the 3 three fifths or three wholes?”",
         reveals="Understands the whole number as wholes."),
     _gd(point="Missing fraction: count back from 2 to 1 5/8.", say="“Start at 2. How many eighths back?”",
-        ell="Teach “count back” with a hand hopping left. Students say each jump: “1 7/8, 1 6/8, 1 5/8.”",
+        ell="Teach “count back” with a hand jumping left. Students say each jump: “1 7/8, 1 6/8, 1 5/8.”",
         tier2="Tally each jump on the number line as you count back.",
-        watch="Counting up from 0. Response: “Start at 2 and hop back.”",
+        watch="Counting up from 0. Response: “Start at 2 and jump back.”",
         stuck="Use bars: 2 bars, cross out until 1 5/8 is left."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -313,7 +313,7 @@ done(L, warm=[
       "Equal rows show multiplication.", "Frame: “3 rows of 6 is ___.”", "Make 3 rows of 6 counters.",
       "Writing 9 (3 + 6). Response: “3 rows of 6. Count in 6s.”", [ARR(3, 6, showTotal=True)],
       S(["Make 3 rows of 6 counters.", "Count in 6s: 6, 12, 18."], ["Draw a 3 by 6 array.", "Write 6 by each row. Add."], "“3 rows of 6 is 18.”", [ARR(3, 6, showTotal=True)])),
-    W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go round: 5.", "5 sides."],
+    W("In this box we count the sides of a pentagon.", ["Put a finger on one side.", "Count each side as you go around: 5.", "5 sides."],
       "A pentagon has 5 straight sides.", "Frame: “A pentagon has ___ sides.”", "Make a pentagon with 5 straws.",
       "Counting a side twice. Response: “Put a dot on the side you start on.”", [SH("pentagon")],
       S(["Make a pentagon with 5 straws.", "Count the straws: 5."], ["Draw a pentagon. Tick each side.", "5 ticks."], "“Penta means 5.”", [SH("pentagon")])),

@@ -247,7 +247,7 @@ L["warm4_guides"] = [
          watch="Writing 90 or 360. Response: “Is a straight line a quarter turn or a half turn?”", tools=[{"k": "angle", "deg": 180}],
          support=SUP(["Lay 2 rulers end to end in a straight line.", "Measure the angle with a protractor: 180°."], ["Draw a straight line with a ray from the middle.", "Write 2 angles that make 180°."], "“A straight line is half a turn: 180°.”", [{"k": "protractor", "deg": 180, "split": 60, "protractor": True}])),
     _gd0(intro="In this box we find the perimeter of a square with 5 cm sides.", steps=["A square has 4 equal sides.", "5 + 5 + 5 + 5 = 20.", "Write 20."],
-         point="Perimeter is the distance all the way around; a square has 4 sides of 5 cm, so 4 × 5 = 20 cm.", ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger round the square.",
+         point="Perimeter is the distance all the way around; a square has 4 sides of 5 cm, so 4 × 5 = 20 cm.", ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger around the square.",
          watch="Writing 25 (area) or 10. Response: “Go all the way around: 4 sides.”", tools=[GRID_T(7, 7)],
          support=SUP(["Make the square with 4 straws of 5 cm.", "Lay the straws in a line: 20 cm."], ["Draw it on 1 cm grid paper.", "Count the edge lengths round: 20."], "“All the way around.”", [GRID_T(7, 7)])),
 ]

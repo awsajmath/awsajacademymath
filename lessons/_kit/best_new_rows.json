@@ -17210,7 +17210,7 @@
        ]
       ],
       [
-       "Picture B: the vertex is only |1 square| from the line. It is the wrong way round.",
+       "Picture B: the vertex is only |1 square| from the line. It is the wrong way around.",
        [
         "-",
         "b"
@@ -22482,7 +22482,7 @@
        "?"
       ],
       [
-       "all the way round",
+       "all the way around",
        "?"
       ]
      ],
@@ -22512,7 +22512,7 @@
        ],
        [
         "edge",
-        "all the way round",
+        "all the way around",
         "circumference@4"
        ]
       ],
@@ -22528,10 +22528,10 @@
        "The dot is in the middle. It is the |center|.",
        "The red line goes from the center to the edge. It is a ~radius~.",
        "The green line goes edge to edge through the center. It is a |diameter|.",
-       "The edge all the way round is the [circumference]. All 4 parts have a name now. // Each part has its own job. // Diameter goes *across*. Circumference goes *round*."
+       "The edge all the way around is the [circumference]. All 4 parts have a name now. // Each part has its own job. // Diameter goes *across*. Circumference goes *round*."
       ],
       "eq": [
-       "All the way round:",
+       "All the way around:",
        "circumference"
       ]
      }
@@ -28886,8 +28886,8 @@
      ],
      "fin": {
       "say": "Circle [B] and [D].",
-      "why": "A slide keeps the same size and the same way round.",
-      "echo": "Same size. / Same way round.",
+      "why": "A slide keeps the same size and the same way around.",
+      "echo": "Same size. / Same way around.",
       "eq": [
        "Translations of A:",
        "B and D"
@@ -28898,7 +28898,7 @@
      "k": "datatable",
      "cols": [
       "Same size as A?",
-      "Same way round?"
+      "Same way around?"
      ],
      "rows": [
       "B",
@@ -28925,7 +28925,7 @@
       "head": [
        "Shape",
        "Same size as A?",
-       "Same way round?"
+       "Same way around?"
       ],
       "rows": [
        [
@@ -28956,10 +28956,10 @@
       ],
       "say": [
        "Look at {A}. Its square corner is at the bottom left.",
-       "B: same size, same way round. |It is a slide.|",
+       "B: same size, same way around. |It is a slide.|",
        "C: its square corner is at the top. ~C is flipped.~",
-       "D: same size, same way round. |It is a slide.|",
-       "Circle [B] and [D]. // A translation is a slide. It does not flip or turn. // Same size. / *Same way round.*"
+       "D: same size, same way around. |It is a slide.|",
+       "Circle [B] and [D]. // A translation is a slide. It does not flip or turn. // Same size. / *Same way around.*"
       ],
       "eq": [
        "Translations of A:",

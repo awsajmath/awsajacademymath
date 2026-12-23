@@ -51,11 +51,11 @@ def col(*s, gap=12):
 def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=26):
     """A place value chart. cols: column keys ("Th", "H", "T", "O", "Tth", "Hth"). rows: list of dicts col -> digit
     (None = a dashed box to write in). The decimal point sits on the line after the ones column when a tenths column
-    follows. shift=(n, "left"|"right"): × or ÷ by 10, 100, 1,000 shown with the hops (Tim, 4 Dec; DESIGN_RULES 4,
-    variant 1b, as defs/_w07_g5.pv_shift): the leading digit of row 0 (ringed) hops one place at a time above the
-    chart, each hop labeled "× 10" or "÷ 10", the move named above ("÷ 100: 2 places right") and the caption under the
+    follows. shift=(n, "left"|"right"): × or ÷ by 10, 100, 1,000 shown with the jumps (Tim, 4 Dec; DESIGN_RULES 4,
+    variant 1b, as defs/_w07_g5.pv_shift): the leading digit of row 0 (ringed) jumps one place at a time above the
+    chart, each jump labeled "× 10" or "÷ 10", the move named above ("÷ 100: 2 places right") and the caption under the
     chart says every digit moves. Never straight arrows. labels: {row: text} on the right of a row (e.g. "× 10"); with
-    shift the label of row 1 is the move named above the hops. hl: {(row, col key): fill}."""
+    shift the label of row 1 is the move named above the jumps. hl: {(row, col key): fill}."""
     n = len(cols)
     hh = 46
     labels = dict(labels or {})
@@ -63,7 +63,7 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
     if shift and len(rows) >= 2:
         sh = _shift_hops(cols, rows, shift, labels.pop(1, None), cw)
     gap = 14 if sh else 0
-    top = sh["band"] if sh else 0                         # the hop band between the column heads and row 0
+    top = sh["band"] if sh else 0                         # the jump band between the column heads and row 0
     lw = (max(len(t) for t in labels.values()) * 15 + 30) if labels else 0
     W = max(n * cw + 8 + lw, sh["w"] if sh else 0)
     H = hh + top + len(rows) * rh + gap + 6 + (sh["cap_h"] if sh else 0)
@@ -72,7 +72,7 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
         x = 4 + j * cw
         b += (f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{COL[k][1]}" stroke="{INK}" stroke-width="2"/>'
               + T(x + cw / 2, 2 + hh / 2 + 9, NAME[k], head if len(k) < 3 else head * 0.85))
-        if sh and j:                                      # the columns carry on through the hop band
+        if sh and j:                                      # the columns carry on through the jump band
             b += f'<line x1="{x}" y1="{2 + hh}" x2="{x}" y2="{2 + hh + top}" stroke="#c9d3dc" stroke-width="1.5" stroke-dasharray="5 5"/>'
     ys = []
     for i, r in enumerate(rows):
@@ -100,7 +100,7 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
 
 
 def _shift_hops(cols, rows, shift, op, cw):
-    """The hops of pvd(shift=...): sizes and draw(y of row 0, row height, bottom of the chart). op: the move's own label
+    """The jumps of pvd(shift=...): sizes and draw(y of row 0, row height, bottom of the chart). op: the move's own label
     ("÷ 100"); "?" in it hides the move (hops labeled "?", the move not named)."""
     from defs._w07_g5 import hop, _halo, _tw, HOP_GAP
     k_, d = shift

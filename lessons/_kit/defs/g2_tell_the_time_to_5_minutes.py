@@ -127,13 +127,13 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: minute hand, past, t
 T = tool
 attach(L, {
     "prereq": [
-        N("In this problem we remember the minutes in 1 hour.", "60 minutes make 1 hour: the minute hand goes all the way round once.",
-          ["Turn the minute hand once round.", "Count in 5s: 60.", "1 hour = 60 minutes."], "Frame: “1 hour is 60 minutes.”",
-          "Count in 5s round a real clock.", "Writing 100. Response: “Time is not in 100s. Count round the clock.”", tools=[T(3, 0)]),
+        N("In this problem we remember the minutes in 1 hour.", "60 minutes make 1 hour: the minute hand goes all the way around once.",
+          ["Turn the minute hand once around.", "Count in 5s: 60.", "1 hour = 60 minutes."], "Frame: “1 hour is 60 minutes.”",
+          "Count in 5s round a real clock.", "Writing 100. Response: “Time is not in 100s. Count around the clock.”", tools=[T(3, 0)]),
         N("In this problem we use the 5 times-table.", "7 × 5 = 35: 7 jumps of 5.", ["Count in 5s 7 times.", "5, 10, 15, 20, 25, 30, 35."],
           "Frame: “7 fives are 35.”", "Use fingers for the 7 jumps.", "Writing 12 (adds). Response: “7 groups of 5.”",
           tools=[{"k": "numbertrack", "from": 0, "to": 40}]),
-        N("In this problem we remember quarter past.", "Quarter past: the minute hand has gone a quarter of the way round, to the 3.",
+        N("In this problem we remember quarter past.", "Quarter past: the minute hand has gone a quarter of the way around, to the 3.",
           ["Show quarter past 3 on a clock.", "Look at the long hand.", "It points to 3."], "Frame: “At quarter past, the minute hand points to 3.”",
           "Shade a quarter of a clock.", "Writing 15. Response: “Which number does the long hand point to?”",
           stuck="Gate: if counting in 5s is not secure, run the instructional assistant pre-teach first.", tools=[T(3, 15)]),
@@ -241,9 +241,9 @@ def _draw(h, m, digi=True):
 
 _add_support(L, {
     "prereq": [
-        _S(["Turn the minute hand on a clock once all the way round.", "Count in 5s at each number: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."], "“One turn of the minute hand is 60 minutes.”", [T(3, 0)]),
+        _S(["Turn the minute hand on a clock once all the way around.", "Count in 5s at each number: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."], "“One turn of the minute hand is 60 minutes.”", [T(3, 0)]),
         _S(["Make 7 towers of 5 cubes.", "Count in 5s: 35."], ["Number track 0 to 40: jump 5 seven times."], "“7 fives are 35.”", [{"k": "numbertrack", "from": 0, "to": 40}, {"k": "equalgroups", "groups": 7, "each": 5, "total": 35}]),
-        _S(["Fold a paper circle into 4 quarters.", "Turn the minute hand a quarter turn from 12: it stops on 3."], ["Draw a clock. Shade from 12 to 3."], "“Quarter past: a quarter of the way round.”", [T(3, 15)]),
+        _S(["Fold a paper circle into 4 quarters.", "Turn the minute hand a quarter turn from 12: it stops on 3."], ["Draw a clock. Shade from 12 to 3."], "“Quarter past: a quarter of the way around.”", [T(3, 15)]),
     ],
     "ido": [_read(2, 10), _read(4, 35)],
     "wedo": [_read(8, 50), _draw(10, 40), _read(3, 25),

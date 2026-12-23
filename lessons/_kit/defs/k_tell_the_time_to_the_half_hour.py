@@ -114,7 +114,7 @@ L["guide"] = guide(
     support="A geared demo clock, pupil clocks, a 1 to 12 number line.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: half past, halfway, hour hand.",
-                      point="When the long hand has gone half way round (to 6), the short hand has gone half way to the next number. So it is half past the number it has passed.",
+                      point="When the long hand has gone half way around (to 6), the short hand has gone half way to the next number. So it is half past the number it has passed.",
                       ell="Point to the middle of 2 fingers: “halfway.” Point the long hand to 6: “half past.” Students echo.",
                       student="“The hour hand is halfway between 1 and 2. The time is half past 1.” Rehearse: choral, partner, on your own.",
                       tier2="Use a geared clock. Turn the long hand from 12 to 6 and watch the short hand move halfway.")
@@ -130,7 +130,7 @@ attach(L, {
           stuck="Gate: if halfway is not secure, run the instructional assistant pre-teach number line first."),
     ],
     "ido": [
-        N("In this problem we read half past 1.", "The long hand has gone half way round, to 6. The short hand has gone half way from 1 to 2. It has passed 1, so it is half past 1.",
+        N("In this problem we read half past 1.", "The long hand has gone half way around, to 6. The short hand has gone half way from 1 to 2. It has passed 1, so it is half past 1.",
           ["Long hand: 6, half past.", "Short hand: between 1 and 2.", "It has passed 1.", "Write 1 and 2, then 1."],
           "Point to each hand as you name it. Frame: “The hour hand is halfway between 1 and 2. The time is half past 1.”", "Turn a geared clock from 1 o’clock to half past 1.",
           "Saying half past 2. Response: “Which number has it passed?”", say="“Where is the long hand? Where is the short hand?”",
@@ -169,9 +169,9 @@ attach(L, {
         N("In this problem we find half past 8.", "★★ Long hand on 6 and short hand between 8 and 9: C.", ["Long hand on 6: B and C.", "C: between 8 and 9.", "Circle C."],
           "Read the question aloud.", "Set half past 8 on a pupil clock.", "Circling A (8 o’clock). Response: “Where is the long hand?”",
           tell="“Check both hands.”", tools=[CLK(8, 30)]),
-        N("In this problem we say where the minute hand points at half past.", "★★ Half way round the clock is 6.", ["Think: half past.", "Circle 6."],
-          "Read the choices aloud.", "Turn a clock half way round.", "Circling 12. Response: “12 is o’clock.”",
-          tell="“Half way round the clock.”", tools=[CLK(12, 30)]),
+        N("In this problem we say where the minute hand points at half past.", "★★ Half way around the clock is 6.", ["Think: half past.", "Circle 6."],
+          "Read the choices aloud.", "Turn a clock half way around.", "Circling 12. Response: “12 is o’clock.”",
+          tell="“Half way around the clock.”", tools=[CLK(12, 30)]),
         N("In this problem Nouf draws half past 11.", "★★★ Nouf left the short hand on 11. At half past it must be halfway between 11 and 12: false.",
           ["Long hand: 6. Good.", "Short hand: on 11. Not halfway.", "Circle False."], "Frame: “It is false. The hour hand must be between 11 and 12.”",
           "Set half past 11 on a geared clock and compare.", "Circling True. Response: “Where is the short hand at half past?”",
@@ -194,13 +194,13 @@ attach(L, {
 def _hp(h, task="read"):
     """support: half past h on a geared clock and a 1 to 12 line."""
     n = h % 12 + 1
-    con = [f"Set a geared clock to {h} o’clock.", "Turn the long hand half way round, to 6.", f"Watch the short hand move to halfway between {h} and {n}."]
+    con = [f"Set a geared clock to {h} o’clock.", "Turn the long hand half way around, to 6.", f"Watch the short hand move to halfway between {h} and {n}."]
     if task == "draw":
         con.append("Copy the hands onto the paper clock.")
     vis = [f"Draw a 1 to 12 number line. Mark halfway between {h} and {n}.", f"The short hand has passed {h}, but not reached {n}.",
            ("Draw the long hand to 6 and the short hand in the middle of " + f"{h} and {n}." if task == "draw" else f"Say: half past {h}.")]
     return dict(concrete=con, visual=vis, say=f"“The long hand points to 6: half past. The short hand has passed {h}. It is half past {h}.”",
-                ideas="Fold a paper plate clock in half: the fold goes through 12 and 6. Half way round is 6.",
+                ideas="Fold a paper plate clock in half: the fold goes through 12 and 6. Half way around is 6.",
                 tools=[CLK(h, 30), {"k": "numberline", "from": 1, "to": 12, "labels": "all", "marks": [h + 0.5]}])
 
 
@@ -217,8 +217,8 @@ _SUP = {
              dict(_hp(1), say="“The short hand has passed 1, not 2. It is half past 1. Jassim is wrong.”")],
     "youdo": [_hp(4), _hp(10), dict(_hp(6), visual=["Is the long hand on 12 or on 6?", "On 6: half past.", "Circle half past 6."]), _hp(5, "draw"),
               dict(_hp(8), visual=["Look for the long hand on 6: B and C.", "C: short hand between 8 and 9.", "Circle C."]),
-              dict(concrete=["Turn the long hand of a clock from 12 half way round.", "Where does it stop? 6."], visual=["Draw a clock. Fold it in half from 12.", "The fold goes through 6."],
-                   say="“Half way round the clock is 6.”", tools=[CLK(12, 30)]),
+              dict(concrete=["Turn the long hand of a clock from 12 half way around.", "Where does it stop? 6."], visual=["Draw a clock. Fold it in half from 12.", "The fold goes through 6."],
+                   say="“Half way around the clock is 6.”", tools=[CLK(12, 30)]),
               dict(_hp(11), concrete=["Set a geared clock to half past 11.", "Compare with Nouf's clock: Nouf's short hand is on 11.", "At half past it must be between 11 and 12: False."],
                    say="“The long hand points to 6: half past. At half past 11, the short hand is halfway between 11 and 12. This short hand points right at 11, so it is false.”"),
               dict(concrete=["Set one clock to 7 o’clock and one to half past 7.", "Turn a clock from 7 o’clock: half past 7 comes after.", "Saad wakes up first."],
@@ -240,7 +240,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we name the turn.", steps=["The arrow starts up.", "It ends down.", "Up to down is a half turn."], point="A half turn faces the opposite way.",
        ell="Frame: “It is a half turn.”", tier2="Stand up and turn to face the back wall.", watch="Circling quarter turn. Response: “A quarter turn faces the side.”",
        tools=[{"k": "turns", "start": "up", "turn": "half", "end": True, "hide": True}],
-       support=dict(concrete=["Stand facing the board.", "Turn to face the back wall: a half turn."], visual=["Draw the arrow up, then down.", "Half way round: a half turn."],
+       support=dict(concrete=["Stand facing the board.", "Turn to face the back wall: a half turn."], visual=["Draw the arrow up, then down.", "Half way around: a half turn."],
                     say="“Up to down is a half turn.”", tools=[{"k": "turns", "start": "up", "turn": "half"}])),
     gd(intro="In this box we compare 9 and 4.", steps=["Read 9 and 4.", "Which comes later when we count?", "Circle 9."], point="9 comes after 4, so 9 is bigger.",
        ell="Frame: “9 is bigger than 4.”", tier2="Build towers of 9 and 4 cubes.", watch="Circling 4. Response: “Which tower is taller?”",
@@ -260,7 +260,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Telling time to the half hour i
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Half past: the geared clock at that time (the long hand half way round to 6, the short hand halfway between the
 # hours) first; the hours as a 1 to 12 number line with the halfway point marked (the short hand has passed 3 but not
-# reached 4) second; a circle cut in half with one half shaded (the long hand has gone half way round) third.
+# reached 4) second; a circle cut in half with one half shaded (the long hand has gone half way around) third.
 # Which is first: a time line from the o'clock to the half past (planned timeline).
 from lessons import set_best, set_support_tools  # noqa: E402
 CL = lambda h, m=30: {"k": "clock", "time": f"{h}:{m:02d}"}

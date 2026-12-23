@@ -21,7 +21,7 @@
   {"n": 19, "say": "Let's take 1 cube away.", "ask": "What is 1 less than 9?", "look_for": {"right": "8", "mistake": "Writes 10: adds 1 cube, not takes 1 away."}},
   {"n": 20, "say": "Let's take 1 cube away.", "ask": "What is 1 less than 3?", "look_for": {"right": "2", "mistake": "Writes 4: adds 1 cube, not takes 1 away."}},
   {"n": 21, "say": "Let's use a ten frame.", "ask": "What is 1 less than 4?", "look_for": {"right": "3", "mistake": "Writes 4: counts the crossed-out counter too."}},
-  {"n": 22, "say": "Let's use a number track.", "ask": "What is 1 less than 8?", "look_for": {"right": "7", "mistake": "Writes 9: hops forward on the track, not back."}},
+  {"n": 22, "say": "Let's use a number track.", "ask": "What is 1 less than 8?", "look_for": {"right": "7", "mistake": "Writes 9: jumps forward on the track, not back."}},
   {"n": 23, "say": "Let's choose 1 less.", "ask": "Which is 1 less than 10?", "look_for": {"right": "9", "mistake": "Circles 11: picks 1 more, not 1 less."}},
   {"n": 24, "say": "Let's fill in the table.", "ask": "What goes in the two 1 less boxes?", "look_for": {"right": "5; 1", "mistake": "Writes 7 and 3: fills in 1 more, not 1 less."}},
   {"n": 25, "say": "Let's check Fatima.", "ask": "Is Fatima right?", "look_for": {"right": "True", "mistake": "Circles False: thinks 0 is not a number."}},

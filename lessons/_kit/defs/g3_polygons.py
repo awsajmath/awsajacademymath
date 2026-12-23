@@ -217,7 +217,7 @@ _SUP = {
           "“A square has 4 equal sides. A rectangle has 2 long and 2 short.”", "Fold the square corner to corner: the sides match.", [SA("square", "rectangle")]),
     ],
     "ido": [
-        S(["Run a finger round each shape card: is there a gap? Is there a curve?", "Put the cards in 2 piles: polygon, not a polygon."], ["Tick each straight side. Ring any curve or gap."],
+        S(["Run a finger around each shape card: is there a gap? Is there a curve?", "Put the cards in 2 piles: polygon, not a polygon."], ["Tick each straight side. Ring any curve or gap."],
           "“A polygon is closed, with only straight sides.”", "Test 1 shape at a time.", [{"k": "shapes2d", "shapes": ["triangle", "circle", "hexagon", IRR("pentagon")], "show": ["sides"]}]),
         S([STRAW + " Make a square, then push it into a rhombus.", "The sides stay equal. The corners change."], ["Mark the equal sides with ticks.", "Color the 2 sharp angles and the 2 wide angles."],
           "“Regular needs equal sides AND equal angles. The rhombus angles are not equal.”", "Lay a paper corner on each angle to compare.", [SA("square", "rhombus")]),

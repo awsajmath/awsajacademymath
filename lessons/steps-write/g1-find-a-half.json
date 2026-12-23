@@ -407,7 +407,7 @@
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at 1 side. Mark it.",
-   "Go round the shape. Count each side 1 time.",
+   "Go around the shape. Count each side 1 time.",
    "So the shape has 6 sides."
   ],
   "why": "A side is 1 straight line of the shape. We count each side 1 time.",
@@ -421,7 +421,7 @@
    "fp": "36zl0v",
    "see": [
     ["Look at the shape. Put a finger on 1 side.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
-    ["Go round. Count each side: 1, 2, 3 ...", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
+    ["Go around. Count each side: 1, 2, 3 ...", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
     ["So go on to the end. Write how many sides.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30], ["t", 34, 76, "?", "b", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}]
    ],
    "write": [

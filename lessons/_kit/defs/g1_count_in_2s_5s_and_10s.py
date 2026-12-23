@@ -112,7 +112,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partners take turns: A says one number, B says the next. Swap for the next track.</p>
 <h4>Watch for</h4><ul><li><b>Says 15 when counting back in 2s from 18:</b> “Take away 2 from 16.”</li><li><b>Colors 15 then 25 but misses 20:</b> “Count in 5s aloud as you color.”</li></ul>
 <p>We Do 1 is partly worked: the towers are counted to 10. Students count the last tower and write 12.</p>
-<h4>If stuck</h4><p>Use the hundred square and hop with a finger.</p>""",
+<h4>If stuck</h4><p>Use the hundred square and jump with a finger.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a hundred square, counters and rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forward in 2s, 5s and 10s from 0. Leave counting back (★★) and the reasoning (★★★) until forward counts are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>75, 80. Shows: counts in 5s from a multiple of 5.</li><li>72, 62, 52. Shows: counts back in 10s from any number.</li></ul>
@@ -150,13 +150,13 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count in 2s from 4 to 20.", point="Count in 2s from 4.", say="“What do we add each time?”", student="“8, 10, 12, 14, 16, 18.”",
-        ell="Whisper the odd numbers, say the 2s loud.", tier2="Hop on a hundred square.",
+        ell="Whisper the odd numbers, say the 2s loud.", tier2="Jump on a hundred square.",
         watch="Writing 7. Response: “Add 2 to 6.”"),
     _gd(intro="In this problem we count in 5s from 5 to 45.", point="Count in 5s to 45.", say="“The ones go 5, 0, 5, 0.”", student="“15, 20, 25, 30, 35, 40.”",
         ell="Hold up a hand for each 5.", tier2="Use the hundred square.",
         watch="Writing 21. Response: “Add 5 to 20? Check the ones: 5 or 0.”"),
     _gd(intro="In this problem we count back in 2s from 18.", point="Count back in 2s.", say="“Take away 2 each time.”", student="“14, 12, 10, 8, 6, 4.”",
-        ell="Point down for “back”.", tier2="Hop back on a number line.",
+        ell="Point down for “back”.", tier2="Jump back on a number line.",
         watch="Writing 15. Response: “Is 15 in the 2s pattern?”"),
     _gd(intro="In this problem we color the 5s on a hundred square.", point="See the 5s pattern on a hundred square.", say="“Color as we count in 5s.”", student="“The 5s make two columns.”",
         ell="Frame: “I see ___.”", tier2="Count aloud with the teacher as you color.",
@@ -167,7 +167,7 @@ for p, g in zip(L["youdo"], [
         tell="“Add 2 each time.”", ell="Frame: “I count in 2s.”", tier2="Use real counters.",
         watch="Counting every counter in 1s. Response: “Say only the plate totals.”"),
     _gd(intro="In this problem we fill the gaps. We count in 2s.", point="Fill gaps counting in 2s.", steps="1. Read 0, 2. 2. Add 2: 4. 3. Add 2: 6. 4. Fill 10 before 12.",
-        tell="“Check: the next box must fit.”", ell="Say the count aloud.", tier2="Hop on a hundred square.",
+        tell="“Check: the next box must fit.”", ell="Say the count aloud.", tier2="Jump on a hundred square.",
         watch="Writing 3, 4. Response: “Add 2, not 1.”"),
     _gd(intro="In this problem we fill the gaps. We count in 5s.", point="Fill gaps counting in 5s.", steps="1. Read 20, 25. 2. Add 5: 30. 3. Add 5: 35. 4. After 40 comes 45.",
         tell="“The ones go 0, 5, 0, 5.”", ell="Hold up a hand for each 5.", tier2="Use the hundred square.",
@@ -176,7 +176,7 @@ for p, g in zip(L["youdo"], [
         tell="“The ones digit stays 0.”", ell="Choral: “fifty, sixty.”", tier2="Use rods.",
         watch="Writing 41. Response: “Add 10, not 1.”"),
     _gd(intro="In this problem we count back in 5s from 55.", point="★★ Count back in 5s.", steps="1. Read 55, 50. 2. Take away 5: 45. 3. Then 40. 4. After 35 comes 30.",
-        tell="“Back means smaller.”", ell="Point down for “back”.", tier2="Hop back on a hundred square.",
+        tell="“Back means smaller.”", ell="Point down for “back”.", tier2="Jump back on a hundred square.",
         watch="Writing 60. Response: “Back: take away 5.”"),
     _gd(intro="In this problem we find the number that does not belong.", point="★★ Spot the number that does not fit.", steps="1. Say the 2s: 2, 4, 6, 8. 2. 9 does not fit. 3. Say the 5s from 15. 4. 26 does not fit.",
         tell="“Say the count aloud and listen.”", ell="Frame: “___ does not belong.”", tier2="Check each on a hundred square.",
@@ -235,7 +235,7 @@ add_support(L, {
     "prereq": [
         S(["Make 4 plates of 5 counters.", "Touch each plate: 5, 10, 15, 20."], ["Draw 4 hands.", "Write 5, 10, 15, 20 under them."],
           "“Each hand is 5. Add 5 each time.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, NL(0, 20, 5, 0, 4)]),
-        S(["Put a counter on 86 on a 100 square.", "Move it 1 square: 87, 88, 89."], ["Draw a number track 86 to 89.", "Draw a hop between each box."],
+        S(["Put a counter on 86 on a 100 square.", "Move it 1 square: 87, 88, 89."], ["Draw a number track 86 to 89.", "Draw a jump between each box."],
           "“1 more each time: 88, 89.”", [{"k": "numbertrack", "from": 84, "to": 92, "hide": [88, 89], "marker": 86}]),
         S(["Put 2 counters on each of 3 plates.", "Count one plate: 2."], ["Draw 3 circles with 2 dots each.", "Ring one plate and count."],
           "“Each plate has 2 counters.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "counters"}]),
@@ -249,7 +249,7 @@ add_support(L, {
           "“Each rod is 10. The ones digit stays 0.”", [{"k": "bundles", "tens": 5, "ones": 0}, NL(0, 50, 10, 0, 5)]),
     ],
     "wedo": [
-        S(["Put a counter on 4 on a 100 square.", "Hop 2 squares each time.", "Stop at 20."], ["Draw a number line 4 to 20.", "Draw jumps of 2."],
+        S(["Put a counter on 4 on a 100 square.", "Jump 2 squares each time.", "Stop at 20."], ["Draw a number line 4 to 20.", "Draw jumps of 2."],
           "“Add 2 each time: 6, 8, 10 ... 20.”", [NL(0, 20, 2, 4, 8), H(2, window=[1, 20])]),
         S(["Make plates of 5 counters.", "Add a plate each time and count in 5s to 45."], ["Draw jumps of 5 on a number line.", "Write the numbers on top."],
           "“The ones digits go 5, 0, 5, 0.”", [NL(0, 45, 5, 5, 8), H(5, window=[1, 50])]),
@@ -261,7 +261,7 @@ add_support(L, {
     "youdo": [
         S(["Put 2 counters on each of 7 plates.", "Touch each plate: 2, 4, 6 ... 14."], ["Draw 7 pairs of dots.", "Write the count under each pair."],
           "“Each plate is 2 more. 14.”", [{"k": "equalgroups", "groups": 7, "each": 2, "total": 14}, NL(0, 14, 2, 0, 7)]),
-        S(["Put counters on 0, 2, 8 and 12 on a number track.", "Hop in 2s to find the gaps."], ["Draw jumps of 2 from 0 to 12.", "Write the missing numbers."],
+        S(["Put counters on 0, 2, 8 and 12 on a number track.", "Jump in 2s to find the gaps."], ["Draw jumps of 2 from 0 to 12.", "Write the missing numbers."],
           "“2 more than 2 is 4. 2 more than 8 is 10.”", [NL(0, 12, 2, 0, 6), {"k": "numbertrack", "from": 0, "to": 12, "hide": [4, 6, 10]}]),
         S(["Make plates of 5 counters to 45.", "Count in 5s from 20."], ["Draw jumps of 5 from 20 to 45.", "Write the missing numbers."],
           "“After 25 comes 30, then 35.”", [NL(20, 45, 5, 20, 5), H(5, window=[11, 50])]),
@@ -492,7 +492,7 @@ for _pr, _sv, _tr, _a, _st, _n, _at, _what in (
 _2 = "Reteach the prerequisite: count in 2s with pairs of cubes. Say only the totals: 2, 4, 6."
 _5 = "Reteach the prerequisite: count in 5s with hands. Hold up a hand for each 5: 5, 10, 15."
 _10 = "Reteach the prerequisite: count in 10s with rods: 10, 20, 30."
-_B = "Reteach the prerequisite: count back in 1s on a number track, then hop back in the same jumps."
+_B = "Reteach the prerequisite: count back in 1s on a number track, then jump back in the same jumps."
 fill_teacher(L, {
     "prereq": [(None, _5), (None, None), (None, "Reteach the prerequisite: equal groups. Put 2 counters on each plate and count one plate.")],
     "ido": [(None, _2), (None, _5), (None, _10)],

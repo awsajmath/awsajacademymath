@@ -187,7 +187,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we check if each statement is true.", point="★★ 1/2 = 0.5. 5/8 is less than 1, so not 1.6 (5 ÷ 8 = 0.625). 2/5 = 0.4.",
         steps="1. Write the fraction as a division. 2. Is the answer less than 1? 3. Divide to check. 4. Circle True or False.",
         tell="“A proper fraction is less than 1.”", ell="Teach True = right, False = not right.", tier2="Known-facts card: 1/2, 1/4, 1/5.",
-        watch="Calling 5/8 = 1.6 true. Response: “1.6 is 8 ÷ 5. Which way round?”", tools=[PV("5")]),
+        watch="Calling 5/8 = 1.6 true. Response: “1.6 is 8 ÷ 5. Which way around?”", tools=[PV("5")]),
     _gd(intro="In this problem we share 12 cakes between 5.", point="★★★ 12 ÷ 5 = 2 with 2 left; the 2 left shared into 5 is 2/5. 2 2/5 is between 2 and 3.",
         steps="1. 12 ÷ 5 = 2, 2 left. 2. Share the 2 left: 2/5 each. 3. Write 2 2/5. 4. Name the whole numbers either side.",
         tell="“Share the cakes that are left too.”", ell="Frame: “Each child gets ___ cakes.”", tier2="12 counters, 5 plates; cut 2 paper cakes.",

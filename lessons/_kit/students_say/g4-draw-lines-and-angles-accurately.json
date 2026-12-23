@@ -3,7 +3,7 @@
  "scripts": {
   "5b1f9146db": "8 sevens is / *double* 4 sevens. / 4 × 7 = 28. | 28 + 28 = [56]. / 8 × 7 = [56].",
   "0e739ddd59": "An *obtuse* angle / is greater than / a right angle. | The obtuse angle / is [B].",
-  "f6436f2956": "*Perimeter* is / all the way around. / A square has 4 equal sides. | 4 × 5 = [20]. / The perimeter is [20] cm.",
+  "d59ef1fd1e": "*Perimeter* is / all the way around. / A square has 4 equal sides. | 4 × 5 = [20]. / The perimeter is [20] cm.",
   "1cb0efb608": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange*. | 6 + 7 = [13]. / 5 + 8 + 1 = [14]. / 456 + 287 = [743].",
   "fba1bbce4b": "A *right angle* is 90°. / 100 is [greater] than 90. | 100° is [bigger] / than a right angle.",
   "236f02e326": "I read the scale / with *0 on the line*. | The angle is [50°].",
@@ -25,6 +25,6 @@
   "47963b5969": "I count from / the *0 on the line*. / 75 is [less] than 90. | I mark [75]. / 75° is [acute].",
   "bef1baef56": "*Obtuse* is greater than 90°. / 110 is [greater] than 90. | 110° is [obtuse].",
   "87b64dd5d9": "20° is *acute*. / The dot is at [160°]. | Omar is [not right]. / The dot must be [at 20°].",
-  "4356e4342e": "*Turning* the paper / does not change the angle. | Each angle is [55°]. / Each is [acute]."
+  "a1a858f275": "*Turning* the paper / does not change the angle. | Each angle is [55°]. / Each is [acute]."
  }
 }

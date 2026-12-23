@@ -161,7 +161,7 @@
         M = [[mt + ' minutes to ' + h, 'read the hour from the number before'], [mt + ' minutes past ' + nx, 'mixed up past and to'], [mins(12 - under) + ' to ' + nx, 'read the number of steps on the face as minutes']];
       } else if (kind === 'half') {
         ans = 'half past ' + h; frame = (v.it ? 'It is half past [].' : 'half past []'); boxAns = [String(h)];
-        steps = [{ text: 'The long red hand is on 6.', change: 'half past', say: 'Half way round: half past.' }, hourStep];
+        steps = [{ text: 'The long red hand is on 6.', change: 'half past', say: 'Half way around: half past.' }, hourStep];
         M = [['half past ' + nx, 'read the hour from the next number'], ['half past 6', 'read the minute hand as the hour'], [h + " o'clock", "mixed up o'clock and half past"]];
       } else if (kind === 'oclock' || kind === 'hour') {
         ans = h + " o'clock"; boxAns = [String(h)];
@@ -557,7 +557,7 @@
         if (h24) steps.push({ text: 'It is ' + part + ': add 12 to the hour.', change: h + ' + 12 = ' + H, say: 'After noon the hours go on: 13, 14, 15 ...' });
         steps.push({ text: 'Write the time.', change: txt, say: 'It is ' + txt + '.' });
         core.steps = steps;
-        var M = h24 ? h + ':' + two0(m) + ' = did not add 12' : (m / 5 || 12) + ':' + two0((h * 5) % 60) + ' = read the hands the wrong way round';
+        var M = h24 ? h + ':' + two0(m) + ' = did not add 12' : (m / 5 || 12) + ':' + two0((h * 5) % 60) + ' = read the hands the wrong way around';
         core.mistake = M + '.';
         return core;
       }

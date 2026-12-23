@@ -252,7 +252,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make 347 with blocks: 3 hundreds, 4 tens, 7 ones.", "Is 4 tens less than 5 tens? Yes: round down."], visual=["Draw a number line 300 to 400.", "Mark 350 in the middle.", "Mark 347."],
                      say="“Look at the tens digit. 4 is less than 5, so round down.”", ideas="Round 357 too: it rounds up.", tools=[{"k": "numberline", "from": 300, "to": 400, "step": 10, "marks": [347, 350]}])),
     _gd(intro="In this box we read the time.", steps=["The minute hand is on 3: 15 minutes.", "The hour hand is just past 7.", "Write 7:15."],
-        point="The minute hand on 3 is a quarter of the way round: 15 minutes past 7.", ell="Frame: “It is quarter past ___.”", tier2="A geared clock. Count in 5s to 3.",
+        point="The minute hand on 3 is a quarter of the way around: 15 minutes past 7.", ell="Frame: “It is quarter past ___.”", tier2="A geared clock. Count in 5s to 3.",
         watch="Writing 3:07. Response: “The short hand shows the hour.”", tools=[{"k": "clock", "time": "7:15"}],
         support=dict(concrete=["Use a real clock. Set it to 7:00.", "Move the minute hand to 3: count 5, 10, 15."], visual=["Draw a clock.", "Write 5, 10, 15 by 1, 2, 3."],
                      say="“The long hand shows the minutes. The short hand shows the hour.”", ideas="Show 7:30 too: half past 7.", tools=[{"k": "clock", "time": "7:15"}])),

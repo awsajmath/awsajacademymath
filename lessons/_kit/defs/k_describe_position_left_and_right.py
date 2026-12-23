@@ -156,7 +156,7 @@ attach(L, {
           say="“Which side is the triangle on: left or right?”", student="“The triangle is to the left of the circle.”", tools=[LR(5, [(1, "triangle"), (3, "circle")])]),
         N("In this problem we move the star 3 squares to the right.", "We count the squares we move into, not the start square.",
           ["Put a finger on the star.", "Move right →: 1, 2, 3.", "Draw the star."], "Frame: “The star moves 3 squares to the right.”",
-          "Hop a counter along a real track.", "Counting the start square (lands 1 short). Response: “The next square is 1.”",
+          "Jump a counter along a real track.", "Counting the start square (lands 1 short). Response: “The next square is 1.”",
           tools=[LR(6, [], (1, "star"))]),
     ],
     "wedo": [
@@ -168,7 +168,7 @@ attach(L, {
           "Put a circle tile there first.", "Drawing on the right. Response: “Show me your left hand.”", tools=[LR(5, [(3, "triangle")], (0, "circle"))]),
         N("In this problem we move the square 2 squares to the left.", "Count the squares we move into: 1, 2.",
           ["Finger on the square.", "Move left ←: 1, 2.", "Draw the square."], "Frame: “The square moves 2 squares to the left.”",
-          "Hop a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tools=[LR(6, [], (4, "square"))]),
+          "Jump a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tools=[LR(6, [], (4, "square"))]),
         N("In this problem we check a sentence.", "The triangle is on the right side of the circle, so it is true.",
           ["Find the circle.", "Where is the triangle? Right.", "Circle True."], "Frame: “True. The triangle is to the right.”",
           "Point with the right hand.", "Circling False. Response: “Point to the triangle. Which hand?”", tools=[LR(4, [(0, "circle"), (2, "triangle")])]),
@@ -185,17 +185,17 @@ attach(L, {
           "Put a square tile there first.", "Drawing on the left. Response: “Right is this way →.”", tell="“Right is this way →.”", tools=[LR(5, [(1, "star")], (0, "square"))]),
         N("In this problem we move the circle 4 squares to the right.", "Count the squares we move into: 1, 2, 3, 4.",
           ["Finger on the circle.", "Move right →: 1, 2, 3, 4.", "Draw the circle."], "Frame: “The circle moves 4 squares to the right.”",
-          "Hop a counter on a real track.", "Counting the start square. Response: “The next square is 1.”",
+          "Jump a counter on a real track.", "Counting the start square. Response: “The next square is 1.”",
           tell="“Do not count the square it starts in.”", tools=[LR(6, [], (0, "circle"))]),
         N("In this problem we move the triangle 3 squares to the left.", "Count the squares we move into: 1, 2, 3.",
           ["Finger on the triangle.", "Move left ←: 1, 2, 3.", "Draw the triangle."], "Frame: “The triangle moves 3 squares to the left.”",
-          "Hop a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tell="“Left is this way ←.”", tools=[LR(6, [], (5, "triangle"))]),
+          "Jump a counter on a real track.", "Moving right. Response: “Left is this way ←.”", tell="“Left is this way ←.”", tools=[LR(6, [], (5, "triangle"))]),
         N("In this problem we count how far the heart moves.", "From the heart to the dot is 3 squares to the right.",
-          ["Finger on the heart.", "Hop to the dot: 1, 2, 3.", "Write 3."], "Frame: “The heart moves 3 squares to the right.”",
-          "Hop a counter.", "Writing 4 (counts the start). Response: “The next square is 1.”", tell="“Count the hops.”", tools=[LR(6, [], (1, "heart"), goal=4)]),
+          ["Finger on the heart.", "Jump to the dot: 1, 2, 3.", "Write 3."], "Frame: “The heart moves 3 squares to the right.”",
+          "Jump a counter.", "Writing 4 (counts the start). Response: “The next square is 1.”", tell="“Count the jumps.”", tools=[LR(6, [], (1, "heart"), goal=4)]),
         N("In this problem we make 2 moves.", "3 to the right, then 1 back to the left: it stops 2 squares to the right of the start.",
           ["Move right →: 1, 2, 3.", "Move left ←: 1.", "Draw the star."], "Frame: “The star stops 2 squares to the right.”",
-          "Hop a counter: do one move at a time.", "Drawing after the first move only. Response: “Now move 1 to the left.”",
+          "Jump a counter: do one move at a time.", "Drawing after the first move only. Response: “Now move 1 to the left.”",
           tell="“Do the first move. Then do the second move.”", reveals="Two moves on a track. Skip if overloaded.", tools=[LR(6, [], (0, "star"))]),
         N("In this problem we find all the shapes to the right.", "The star and the triangle are on the right side of the heart.",
           ["Find the heart.", "Look to the right →.", "Circle the star and the triangle."], "Frame: “The star and the triangle are to the right.”",
@@ -243,8 +243,8 @@ WH = lambda a, b: [f"Lay shape tiles on a paper track: the {a} and the {b}, as i
 
 def MV(start, n, way):
     arrow = "→" if way == "right" else "←"
-    return ([f"Put a counter on the shape's square on a paper track.", f"Hop it {n} squares to the {way} {arrow}, saying 1, 2 ... {n}.", "Put the shape tile where it stops."],
-            [f"Draw {n} hops {arrow} from the shape, one hop over each square.", "Number the hops 1 to " + str(n) + ".", "Draw the shape in the last square."])
+    return ([f"Put a counter on the shape's square on a paper track.", f"Jump it {n} squares to the {way} {arrow}, saying 1, 2 ... {n}.", "Put the shape tile where it stops."],
+            [f"Draw {n} jumps {arrow} from the shape, one jump over each square.", "Number the jumps 1 to " + str(n) + ".", "Draw the shape in the last square."])
 
 
 add_support(L, {
@@ -275,12 +275,12 @@ add_support(L, {
         S(WH("square", "heart"), ["Draw an arrow from the heart to the square.", "It points →: right."], "“The square is to the right of the heart.”", [LR(4, [(1, "heart"), (3, "square")])]),
         S(["Put a star tile on a paper track.", "Point with the right hand: that side →.", "Put a square tile on that side."], ["Draw the arrow → from the star.", "Draw the square in a square that way."],
           "“Right is the side of our right hand.”", [LR(5, [(1, "star")], (0, "square"))]),
-        S(*MV(0, 4, "right"), "“4 hops to the right: the circle is in the 5th square.”", [LR(6, [], (0, "circle"), goal=4), NT(1, 6, 1)]),
-        S(*MV(5, 3, "left"), "“3 hops to the left: the triangle is in the 3rd square.”", [LR(6, [], (5, "triangle"), goal=2), NT(1, 6, 6)]),
-        S(["Put a counter on the heart's square.", "Hop it to the dot, counting each hop: 1, 2, 3.", "3 hops."], ["Draw a hop over each square from the heart to the dot.", "Count the hops: 3."],
-          "“We count the hops, not the start square.”", [LR(6, [], (1, "heart"), goal=4)]),
-        S(["Put a counter on the star's square.", "Hop 3 to the right →, then 1 to the left ←.", "Put the star tile where it stops: the 3rd square."],
-          ["Draw 3 hops → in one color.", "Draw 1 hop ← in another color.", "Draw the star where the last hop ends."],
+        S(*MV(0, 4, "right"), "“4 jumps to the right: the circle is in the 5th square.”", [LR(6, [], (0, "circle"), goal=4), NT(1, 6, 1)]),
+        S(*MV(5, 3, "left"), "“3 jumps to the left: the triangle is in the 3rd square.”", [LR(6, [], (5, "triangle"), goal=2), NT(1, 6, 6)]),
+        S(["Put a counter on the heart's square.", "Jump it to the dot, counting each hop: 1, 2, 3.", "3 jumps."], ["Draw a jump over each square from the heart to the dot.", "Count the hops: 3."],
+          "“We count the jumps, not the start square.”", [LR(6, [], (1, "heart"), goal=4)]),
+        S(["Put a counter on the star's square.", "Jump 3 to the right →, then 1 to the left ←.", "Put the star tile where it stops: the 3rd square."],
+          ["Draw 3 jumps → in one color.", "Draw 1 jump ← in another color.", "Draw the star where the last jump ends."],
           "“Do one move, then the next move.”", [LR(6, [], (0, "star"), goal=2)]),
         S(["Put a hand flat on the heart.", "Cover the left side with the other hand.", "The shapes you can see on the right: star and triangle."],
           ["Draw a line through the heart.", "Shade the right side →.", "Circle every shape in the shaded side."], "“To the right means the whole side, not only the next one.”",
@@ -289,7 +289,7 @@ add_support(L, {
     "exit": [
         S(WH("circle", "square") + ["(Reteach after the exit ticket.)"], ["Draw an arrow from the square to the circle: ←, left."],
           "“The circle is to the left of the square.”", [LR(4, [(0, "circle"), (1, "square")])], ptools=[LR(4, [(0, "circle"), (1, "square")])]),
-        S(MV(1, 2, "right")[0] + ["(Reteach after the exit ticket.)"], MV(1, 2, "right")[1], "“2 hops to the right: the 4th square.”",
+        S(MV(1, 2, "right")[0] + ["(Reteach after the exit ticket.)"], MV(1, 2, "right")[1], "“2 jumps to the right: the 4th square.”",
           [LR(6, [], (1, "triangle"), goal=3)], ptools=[LR(6, [], (1, "triangle"))]),
     ],
 })

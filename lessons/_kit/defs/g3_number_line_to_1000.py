@@ -131,7 +131,7 @@ for p, g in zip(L["ido"], [
     _gd(point="Find the whole, count the gaps, divide: 1,000 ÷ 10 = 100.", say="“The difference is 1,000. There are 10 intervals. 1,000 ÷ 10 = 100 each.”", student="Students echo the full stem.",
         ell="Point to each gap as the class counts aloud.",
         tier2="Lay 10 hundred flats along a floor line, one per gap.",
-        watch="Counting 11 marks and dividing by 11. Response: “Point to the gaps. How many hops from 0 to 1,000?”"),
+        watch="Counting 11 marks and dividing by 11. Response: “Point to the gaps. How many jumps from 0 to 1,000?”"),
     _gd(point="Read an arrow: find the step, then count on.", say="“Each interval is 100. Jump: 100, 200, 300.”",
         ell="Frame: “Each interval is ___. The arrow points to ___.” Partners say it after you.",
         tier2="Draw the jumps as arcs; count each arc.",
@@ -218,7 +218,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(point="Interval value and count on: 100 each, arrow at 800.",
         ell="Read both questions aloud once. Point to “each interval”.",
-        tier2="Allow a finger or pencil to hop; no adult prompting.",
+        tier2="Allow a finger or pencil to jump; no adult prompting.",
         watch="Writing 8 or 80 for the arrow. Note it for tomorrow.",
         reveals="Interval value + count on. Students who write 8 or 80 need the instructional assistant pre-teach tomorrow."),
     _gd(point="Midpoint of 800 and 900 is 850.",

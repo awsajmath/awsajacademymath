@@ -277,7 +277,7 @@ L["warm4_guides"] = [
          support=_sup(["Make 9 rows of 6 counters.", "Count 5 rows: 30. Then 4 rows: 24. 30 + 24 = 54."], ["Draw a 9 by 6 array. Split it after 5 rows."],
                       "“5 sixes and 4 sixes make 9 sixes.”", [{"k": "array", "rows": 9, "cols": 6, "split": 5, "showTotal": True}])),
     _gd0(intro="In this box we find the time from 3:15 to 3:45.", steps=["Start at 3:15.", "Count on in 5s or jump 30 minutes.", "Write 30."],
-         point="The minute hand moves from 3 to 9: half way round, so 30 minutes.", ell="Frame: “From 3:15 to 3:45 is 30 minutes.”",
+         point="The minute hand moves from 3 to 9: half way around, so 30 minutes.", ell="Frame: “From 3:15 to 3:45 is 30 minutes.”",
          tier2="Count the 5-minute jumps on a clock: 6 jumps.", watch="Writing 45 (read the end time). Response: “How long, not what time.”",
          tools=[{"k": "clock", "time": "3:15", "to": "3:45"}],
          support=_sup(["Set a clock to 3:15.", "Move the minute hand in 5-minute jumps to 3:45.", "Count the jumps: 6 fives = 30."],

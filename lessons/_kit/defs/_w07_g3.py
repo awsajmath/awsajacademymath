@@ -114,7 +114,7 @@ def dh(a, b, c, d, fs=40):
 # ---------------------------------------------------------------- shapes cut into parts
 def gshape(parts, s=44, shade=(), grid=True, write=False, fills=None):
     """A shape made of grid squares. parts = list of cell lists [(row, col), ...], one list per part.
-    Thick lines go round each part; thin gray lines show the grid squares inside a part (grid=True).
+    Thick lines go around each part; thin gray lines show the grid squares inside a part (grid=True).
     shade = indices of the parts to color (fills = one color per part, default one blue for all)."""
     owner = {}
     for i, cells in enumerate(parts):

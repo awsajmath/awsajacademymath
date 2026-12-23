@@ -19,13 +19,13 @@
  "pre-0": {
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
-   "The second hand goes round once in 1 minute.",
+   "The second hand goes around once in 1 minute.",
    "Count in 5s round the clock: 5, 10, 15 ... 60.",
    "So 1 minute = 60 seconds."
   ],
-  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
   "say": [
-   "The second hand goes round once.",
+   "The second hand goes around once.",
    "Count in 5s.",
    "1 minute is 60 seconds."
   ],

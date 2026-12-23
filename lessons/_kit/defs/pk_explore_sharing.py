@@ -230,8 +230,8 @@ _sup26(L, {
         _fair(3, 1, "apples", False),
         _S(["Deal 4 real cookies onto 2 plates: one for you, one for me.", "Count: 2 and 2."], ["Cross out a cookie, draw it on a plate.", "Cross out the next, draw it on the other plate. Again."],
            "“One at a time: 2 and 2. It is fair.”", EG(2, 2, "cookies")),
-        _S(["Deal 6 apples onto 3 plates: one for each plate, again.", "Count each plate: 2, 2, 2."], ["Cross out an apple, draw it on a plate.", "Go round the 3 plates until all 6 are drawn."],
-           "“Go round the plates one at a time: 2 on each.”", EG(3, 2, "apples")),
+        _S(["Deal 6 apples onto 3 plates: one for each plate, again.", "Count each plate: 2, 2, 2."], ["Cross out an apple, draw it on a plate.", "Go around the 3 plates until all 6 are drawn."],
+           "“Go around the plates one at a time: 2 on each.”", EG(3, 2, "apples")),
     ],
     "exit": [
         _S(["Put 5 strawberries on one plate and 2 on the other.", "Match them one to one: 3 have no match.", "Not fair. Then share 4 between 2 friends: 2 and 2."], ["Write 5 and 2 under the plates.", "Not the same: circle no."],

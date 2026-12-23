@@ -231,7 +231,7 @@ SUP = {
     ],
     "wedo": [
         _miss([87, 113, 91], 69, "y"),
-        _S(["Cut out a paper parallelogram. Cut it on the line from corner to corner.", "Turn one triangle round: it fits on the other.", "So opposite angles match: x = 80°."],
+        _S(["Cut out a paper parallelogram. Cut it on the line from corner to corner.", "Turn one triangle around: it fits on the other.", "So opposite angles match: x = 80°."],
            ["Draw the parallelogram. Color 80° and x the same color.", "Check: 80 + 100 + 80 + 100 = 360."], "“Opposite angles of a parallelogram are equal.”",
            [AN(80), {"k": "shapes2d", "shape": "parallelogram", "show": ["angles"]}]),
         _S(["Make 3 right angles with paper corners. Fit them round a dot.", "The gap left is a quarter turn: 90°.", "So the 4th angle is a right angle too."],

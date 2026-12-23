@@ -122,7 +122,7 @@ attach(L, {
         N("In this problem we read quarter past.", "The minute hand on 3 is quarter past.", ["Minute hand on 3.", "Hour: 9.", "Circle quarter past 9."],
           "Frame: “It is quarter past 9.”", "Use a teaching clock.", "Circling quarter to. Response: “Which side is the minute hand on?”", tools=[CL("9:15", False)]),
         N("In this problem we recall a fact.", "60 minutes in 1 hour.", ["Write 60."], "Frame: “1 hour is 60 minutes.”",
-          "Count round a clock in 5s.", "Writing 100. Response: “Count in 5s round the clock.”", tools=[CL("12:00", False)]),
+          "Count around a clock in 5s.", "Writing 100. Response: “Count in 5s round the clock.”", tools=[CL("12:00", False)]),
         N("In this problem we subtract from 60.", "60 − 5 = 55: we use this for “to” times.", ["Start at 60.", "Count back 5.", "Write 55."],
           "Frame: “60 take away 5 is 55.”", "Use a number line to 60.", "Writing 65. Response: “Count back.”", tools=[{"k": "numberline", "from": 50, "to": 60}]),
     ],
@@ -203,10 +203,10 @@ def _draw(t):
 
 sup(L, {
     "prereq": [
-        S(["Set a toy clock: long hand on 3, short hand just past 9.", "A quarter of the way round: quarter past 9."], ["Draw a clock. Shade the quarter from 12 to 3."],
+        S(["Set a toy clock: long hand on 3, short hand just past 9.", "A quarter of the way around: quarter past 9."], ["Draw a clock. Shade the quarter from 12 to 3."],
           "“Long hand on 3: quarter past.”", [CLK("9:15", digital=False, hands=True)]),
-        S(["Turn the long hand once round a clock.", "Count the minutes in 5s: 5, 10 ... 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
-          "“Once round is 60 minutes: 1 hour.”", [CLK("12:00", digital=False, hands=True), NL(0, 60, 5, marks=[60])]),
+        S(["Turn the long hand once around a clock.", "Count the minutes in 5s: 5, 10 ... 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
+          "“Once around is 60 minutes: 1 hour.”", [CLK("12:00", digital=False, hands=True), NL(0, 60, 5, marks=[60])]),
         S(["Put 60 cubes in 6 rods. Take away 5 cubes.", "55 are left."], ["Jump back 5 from 60 on a number line: 55."], "“60 take away 5 is 55.”",
           [NL(50, 60, marks=[55], jumps=[[60, 55, "−5"]])]),
     ],

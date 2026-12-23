@@ -240,7 +240,7 @@ done(L, warm=[
     W("In this box we count on in tenths.", ["Say: 6 tenths, 7 tenths.", "Count on 1 more tenth.", "8 tenths."],
       "Each count adds 1 more tenth.", "Frame: “After 7 tenths comes ___ tenths.”", "Count along a tenths strip with a finger.",
       "Writing 8/8 or 70. Response: “We count tenths. 1 more tenth.”", [FB(10, 8)],
-      S(["Fold a strip into 10 parts. Touch each part: 1 tenth … 6, 7, 8 tenths."], ["Draw a 0 to 1 line in tenths.", "Hop 6, 7, 8."], "“Count on 1 tenth each time.”", [FB(10, 8), {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "all"}])),
+      S(["Fold a strip into 10 parts. Touch each part: 1 tenth … 6, 7, 8 tenths."], ["Draw a 0 to 1 line in tenths.", "Jump 6, 7, 8."], "“Count on 1 tenth each time.”", [FB(10, 8), {"k": "numberline", "from": 0, "to": 1, "den": 10, "labels": "all"}])),
     wsub(452, 138),
     wdiv(36, 4),
 ], sup={

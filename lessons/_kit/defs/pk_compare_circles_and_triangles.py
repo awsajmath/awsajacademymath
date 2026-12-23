@@ -128,7 +128,7 @@ attach(L, {
             tools=S("circle", "triangle"), point="A triangle has 3 straight sides and 3 corners. That is how we know it is a triangle.", ell="Frame: “This shape is a triangle.”", tier2="Hold real tiles.",
             watch="Circling the circle. Response: “Run your finger round it. Does it have corners? A triangle has 3.”", say="“Which one is the triangle? How do you know?”"),
         _gd(intro="Look at the circles. Find the big one.", steps=["Look at both circles.", "Which is big?", "Circle it."],
-            tools=S("circle"), point="Big and small: put one circle on top of the other. The big one sticks out all round.", ell="Show big with wide arms, small with hands close.", tier2="Put real circles on top of each other.",
+            tools=S("circle"), point="Big and small: put one circle on top of the other. The big one sticks out all around.", ell="Show big with wide arms, small with hands close.", tier2="Put real circles on top of each other.",
             watch="Circling the small one. Response: “Put one on top. Which one sticks out? That is the big one.”",
             stuck="Gate: if a child cannot name a circle and a triangle, re-show last lesson's tiles first.", say="“Which circle is big? How do you know?”"),
     ],
@@ -213,10 +213,10 @@ SV = lambda *names, **k: {"k": "shapes2d", "shapes": list(names), "show": ["side
 PB = lambda *pieces: {"k": "patternblocks", "set": "blocks", "pieces": list(pieces)}
 _add26(L, {
     "prereq": [
-        (None, _S(["Put a circle tile and a triangle tile on the table.", "Run a finger round each edge.", "Count the corners: the triangle has 3."],
+        (None, _S(["Put a circle tile and a triangle tile on the table.", "Run a finger around each edge.", "Count the corners: the triangle has 3."],
                   ["Draw a dot on each corner.", "3 dots: circle that shape."], "“A triangle has 3 corners. A circle has none.”", [SV("circle", "triangle", hideNames=True)])),
-        (None, _S(["Put the small circle on top of the big circle.", "The big one sticks out all round."], ["Draw round both circles.", "Point to the bigger drawing."],
-                  "“The big circle sticks out all round.”", [{"k": "shapes2d", "shapes": ["circle", "circle"]}, {"k": "compare", "a": 2, "b": 1, "towers": False}])),
+        (None, _S(["Put the small circle on top of the big circle.", "The big one sticks out all around."], ["Draw round both circles.", "Point to the bigger drawing."],
+                  "“The big circle sticks out all around.”", [{"k": "shapes2d", "shapes": ["circle", "circle"]}, {"k": "compare", "a": 2, "b": 1, "towers": False}])),
     ],
     "ido": [
         (None, _S(["Tip 5 tiles on a tray: circles and triangles.", "Feel each edge: round or corners?", "Put round ones on one side, corner ones on the other."],

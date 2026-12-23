@@ -215,7 +215,7 @@ add_support(L, {
     ],
     "wedo": [
         _add("chair", [5, 2, 1]),
-        S(["Make a floor number line in 10s.", "Hop 10 at a time: 20, 30, 40, 50, 60."], ["Draw jumps of 10.", "Fill the gaps: 40 and 60."], "“10 more each time.”",
+        S(["Make a floor number line in 10s.", "Jump 10 at a time: 20, 30, 40, 50, 60."], ["Draw jumps of 10.", "Fill the gaps: 40 and 60."], "“10 more each time.”",
           [NL(0, 60, [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], step=10, labels="all"), HUND([20, 30, 40, 50, 60])]),
         _read(30),
         S(["Hold a 1 g paper clip and a 1 kg bag of rice.", "Which pulls your hand down? The 1 kg."], ["Draw a tiny clip and a big bag.", "Write 1 g and 1 kg."],
@@ -227,7 +227,7 @@ add_support(L, {
         S(["Hold a paper clip, a pencil and lift a big bag.", "Which is heavy? We use kg for heavy things."], ["Draw the 3 things.", "Circle the heavy one: the child."],
           "“Heavy things are measured in kilograms.”", [SCALE(20, 50, "kg", 10, 1)]),
         _read(17),
-        S(["Make a floor number line.", "Hop 2 at a time: 10, 12, 14, 16, 18."], ["Draw jumps of 2.", "Fill the gaps: 14 and 18."], "“2 more each time.”",
+        S(["Make a floor number line.", "Jump 2 at a time: 10, 12, 14, 16, 18."], ["Draw jumps of 2.", "Fill the gaps: 14 and 18."], "“2 more each time.”",
           [NL(10, 20, [10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"], [16, 18, "+2"], labels="all")]),
         _read(40, "“The pointer is on 40: 40 kg.”"),
         S(["Use weight cards: 5 kg, 2 kg, 2 kg, 1 kg, 1 kg.", "Make 9: 5 + 2 + 2.", "Make 9 another way: 5 + 2 + 1 + 1."], ["Draw a number line 0 to 9.", "Jump 5, then 2, then 2."],

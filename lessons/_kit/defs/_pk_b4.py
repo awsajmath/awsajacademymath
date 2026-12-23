@@ -295,7 +295,7 @@ def shoe(cx, cy, h, col):
 
 
 def pairs_row(n, kind="sock", s=80, gap=26, pgap=60, cols=None, loops=True):
-    """n things set out in pairs (2, 2, 2 ...) with a loop round each pair; an odd one sits alone."""
+    """n things set out in pairs (2, 2, 2 ...) with a loop around each pair; an odd one sits alone."""
     cols = cols or [RED, BLU, GRN, ORG, PUR]
     f = {"sock": sock, "shoe": shoe}.get(kind)
     body, x = "", 4

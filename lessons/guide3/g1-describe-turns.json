@@ -6,8 +6,8 @@
   {"n": 4, "say": "Today we describe a turn: how far it goes and which way.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say how a thing moves.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Which shape is cut in half?", "look_for": {"right": "A: A · B: left of · C: 3 o'clock", "mistake": "C: picks 6 o'clock: reads the 6 at the bottom, not the hour hand."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "Is the pencil left or right of the lollipop?", "look_for": {"right": "A: A · B: left of · C: 3 o'clock", "mistake": "B: mixes up left and right."}},
-  {"n": 7, "say": "Say how far it turns and which way.", "ask": "What is a turn all the way round?", "look_for": {"right": "A full turn.", "mistake": "Calls a full turn a half turn."}},
-  {"n": 8, "say": "Watch how far it goes round.", "ask": "Does it go all the way round?", "look_for": {"right": "full", "mistake": "Circles half because it moved a lot."}},
+  {"n": 7, "say": "Say how far it turns and which way.", "ask": "What is a turn all the way around?", "look_for": {"right": "A full turn.", "mistake": "Calls a full turn a half turn."}},
+  {"n": 8, "say": "Watch how far it goes around.", "ask": "Does it go all the way around?", "look_for": {"right": "full", "mistake": "Circles half because it moved a lot."}},
   {"n": 9, "say": "Say how far and which way.", "ask": "Did it turn the way clock hands go?", "look_for": {"right": "a quarter turn counterclockwise", "mistake": "Circles clockwise, mixing up the ways."}},
   {"n": 10, "say": "A half turn faces the opposite way.", "ask": "Which way does it face after a half turn?", "look_for": {"right": "the arrow points down", "mistake": "Draws the arrow pointing right, doing a quarter turn."}},
   {"n": 11, "say": "Say how far and which way.", "ask": "Is it a half turn or a quarter turn?", "look_for": {"right": "a half turn counterclockwise", "mistake": "Circles quarter turn: does not see the car now faces down."}},
@@ -23,5 +23,5 @@
   {"n": 21, "say": "Let's look where each half turn ends.", "ask": "Where do both half turns end?", "look_for": {"right": "True. Both half turns face the opposite way.", "mistake": "Says False because they go different ways."}},
   {"n": 22, "say": "A half turn faces the opposite way.", "ask": "Which way does the pencil point after?", "look_for": {"right": "the pencil points down", "mistake": "Draws the pencil pointing left, a quarter turn."}},
   {"n": 23, "say": "Use the clock to check.", "ask": "Which way do clock hands go?", "look_for": {"right": "C (down)", "mistake": "Circles the arrow pointing up, turning the wrong way."}},
-  {"n": 24, "say": "Go the other way round.", "ask": "How many quarter turns go the other way?", "look_for": {"right": "a three-quarter turn counterclockwise", "mistake": "Picks quarter turn counterclockwise: changes the way but not how far."}}
+  {"n": 24, "say": "Go the other way around.", "ask": "How many quarter turns go the other way?", "look_for": {"right": "a three-quarter turn counterclockwise", "mistake": "Picks quarter turn counterclockwise: changes the way but not how far."}}
  ]}

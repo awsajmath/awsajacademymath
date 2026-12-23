@@ -202,7 +202,7 @@ for p, g in zip(L["wedo"], [
         watch=f"Writing 4 {M} 7. Say: “7 is all of them. Start with 7.”"),
     _gd(point="A fact family has 8. Joud has 4, so there are 4 more: the whole-first facts.", say="“How many facts did Joud write? How many in a fact family?”",
         student="“There are 4 more: 9 = 1 + 8, 9 = 8 + 1, 8 = 9 − 1, 1 = 9 − 8.”", ell="Count the facts aloud together: 1, 2, 3, 4.",
-        tier2="Give a card for each fact; students lay out 8.", watch="Saying false because they only know 4. Say: “Can you write each one the other way round?”"),
+        tier2="Give a card for each fact; students lay out 8.", watch="Saying false because they only know 4. Say: “Can you write each one the other way around?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="2 add facts from one model: the parts swap, the whole stays.", steps="1. The whole is 3. 2. 2 + 1 = 3. 3. Swap the parts: 1 + 2 = 3.",
@@ -319,7 +319,7 @@ add_support(L, {
           "“The whole is 5. part + part = whole: 5 = 1 + 4.”", [PW(5, 4, 1), CT(5)]),
         S(["Put 4 red and 3 yellow counters in a row.", "Cover the red with your hand: 3 are left.", "Cover the yellow: 4 are left."],
           ["Draw 7 dots: 4 and 3.", "Cross out 4: 3 left. Cross out 3: 4 left."], "“7 take away 4 is 3. 7 take away 3 is 4.”", [PW(7, 4, 3), CT(7)]),
-        S(["Make 4 fact cards for Joud's facts.", "Turn each card the other way round: whole first.", "Now there are 8 cards."],
+        S(["Make 4 fact cards for Joud's facts.", "Turn each card the other way around: whole first.", "Now there are 8 cards."],
           ["Draw the model: 9, 1 and 8.", "Write each fact the other way: 9 = 1 + 8.", "Count all the facts: 8."], "“A fact family has 8 facts. Joud has 4, so there are 4 more.”",
           [FF(9, 1, 8), PW(9, 1, 8)]),
     ],
@@ -360,7 +360,7 @@ L["warm4_guides"] = [
         point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
         tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "hideNames": True}],
-        support=S(["Hold a triangle, a square and a circle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+        support=S(["Hold a triangle, a square and a circle block.", "Run a finger around each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
                   "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["sides"]}])),
     _gd(intro="In this box 3 more apples come.", steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."],
         point="Add more: start with 6 and count on the 3 that come.", ell="Frame: “6 and 3 more is 9.”", tier2="Show 6 fingers. Put up 3 more. Count on.",

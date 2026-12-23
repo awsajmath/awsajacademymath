@@ -232,9 +232,9 @@ add_support(L, {
     "prereq": [
         S(["Put 4 counters on the top row of a ten frame.", "Put 4 on the bottom row.", "Count all: 8."], ["Draw 4 dots and 4 dots under them.", "Count all: 8."],
           "“Double 4 is 4 and 4 again.”", [TFK(8), {"k": "fingers", "n": 8}]),
-        S(["Build a tower of 6 cubes.", "Add 1 cube.", "Count: 7."], ["Draw a number track 5 to 8.", "Ring 6, hop 1 step on: 7."], "“1 more is the next number.”",
+        S(["Build a tower of 6 cubes.", "Add 1 cube.", "Count: 7."], ["Draw a number track 5 to 8.", "Ring 6, jump 1 step on: 7."], "“1 more is the next number.”",
           [{"k": "numbertrack", "from": 1, "to": 10, "marker": 6, "hide": [7]}]),
-        S(["Build a tower of 9 cubes.", "Take 1 cube off.", "Count: 8."], ["Draw a number track 7 to 10.", "Ring 9, hop 1 step back: 8."], "“1 less is the number before.”",
+        S(["Build a tower of 9 cubes.", "Take 1 cube off.", "Count: 8."], ["Draw a number track 7 to 10.", "Ring 9, jump 1 step back: 8."], "“1 less is the number before.”",
           [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9, "hide": [8]}]),
     ],
     "ido": [ND(3, 4), ND(5, 6, "“Double 5 is 10, a full ten frame. 1 more is 11.”")],
@@ -285,7 +285,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Near doubles (5 + 6, 7 + 8) is 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # A near double is a double and 1 more: the two rows lined up (counters in rows, the page's picture) first; then the
 # two cube towers side by side (the extra cube sticks out: snap it off, double, put it back); then the number line:
-# a jump of the double and a hop of +1. Within 10 a two-colour domino; past 10 the double ten frame.
+# a jump of the double and a jump of +1. Within 10 a two-colour domino; past 10 the double ten frame.
 from lessons import set_best, set_support_tools  # noqa: E402
 RW = lambda a, b: {"k": "counters", "n": a + b, "rows": max(a, b)}
 TW = lambda a, b: {"k": "cube", "towers": [a, b]}

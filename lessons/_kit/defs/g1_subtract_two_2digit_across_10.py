@@ -311,7 +311,7 @@ add_support(L, {
         S(["Build Mo's 33 and Khadija's 19 with rods and cubes.", "Push them together: 52.", "Line them up: Mo has 14 more."], ["Draw 2 bars: 33 and 19.", "Whole: 52. Gap: 14."],
           "“Put together: add. Compare: find the gap, subtract.”", [BARCMP("Mo", 33, "Khadija", 19), COL("+", 33, 19), COL("-", 33, 19)]),
         SUB2(94, 37, say="“Difference: take 37 from 94. Exchange 1 ten: 14 − 7 = 7.”", extra=[BARCMP("94", 94, "37", 37)]),
-        S(["Use 3 number cards: 74, 28, 46.", "Put 28 and 46 together: 74.", "Swap them round. Take away each part."], ["Draw a bar of 74: 28 and 46.", "Read it 4 ways."],
+        S(["Use 3 number cards: 74, 28, 46.", "Put 28 and 46 together: 74.", "Swap them around. Take away each part."], ["Draw a bar of 74: 28 and 46.", "Read it 4 ways."],
           "“3 numbers, 4 facts.”", [BARPW(74, [28, 46]), {"k": "factfamily", "whole": 74, "parts": [28, 46]}]),
     ],
     "exit": [

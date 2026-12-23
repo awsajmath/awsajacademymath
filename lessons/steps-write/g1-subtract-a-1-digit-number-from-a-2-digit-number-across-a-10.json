@@ -5,10 +5,10 @@
    "Look at each shape.",
    "Run your finger along each side.",
    "Feel for a corner (vertex), where 2 sides meet.",
-   "The circle is curved all the way round. No corners.",
+   "The circle is curved all the way around. No corners.",
    "So circle the circle."
   ],
-  "why": "A circle is curved all the way round, so it has no corners.",
+  "why": "A circle is curved all the way around, so it has no corners.",
   "say": [
    "A circle is curved.",
    "It has no corners.",

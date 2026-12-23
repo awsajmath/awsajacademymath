@@ -315,11 +315,11 @@ add_support(L, {
         FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "pentagon", {"name": "triangle", "rotate": 180})]),
         S(["Lay sticks on the sides of the house shape.", "Count the sticks: 5.", "A triangle needs only 3 sticks."], ["Draw the house.", "Number its sides: 1 to 5."],
           "“It has 5 sides, so it is not a triangle. Reem is wrong.”", [sh("pentagon", "triangle")]),
-        S(["Press the end of a real can in play dough.", "Look at the print: round and flat."], ["Draw round the end of a can on paper.", "Name it: circle."],
+        S(["Press the end of a real can in play dough.", "Look at the print: round and flat."], ["Draw around the end of a can on paper.", "Name it: circle."],
           "“The flat end of the can is a circle.”", [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["faces2d"]}, sh("circle")]),
     ],
     "youdo": [
-        S(["Hold a paper circle.", "Run a finger round it: no corners, no straight sides."], ["Draw round a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
+        S(["Hold a paper circle.", "Run a finger round it: no corners, no straight sides."], ["Draw around a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
         S(["Lay 2 long and 2 short sticks on the shape.", "Count: 4 sides."], ["Draw the shape.", "Mark the 2 long sides and the 2 short sides."], "“4 sides, 2 long and 2 short: a rectangle.”", [sh("rectangle")]),
         FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "square", "right triangle", "circle")]),
         S(["Give cut-out shapes like the picture.", "Lay sticks on each one and count the sides.", "Put each one on its color in the key."], ["Draw the key: 4 shapes, 4 colors.", "Write the number of sides in each shape, then color."],
@@ -330,7 +330,7 @@ add_support(L, {
         dict(STICKS(3, "triangle", " It is long and on its side."), tools=[{"k": "shapes2d", "shapes": [{"name": "triangle", "regular": False, "rotate": 90}], "show": ["sides"]}]),
         S(["Hold a square card on its corner.", "Lay 4 equal sticks on it.", "Turn it back: still a square."], ["Draw the turned square.", "Mark each side the same."],
           "“Turning does not change the name. Laith is wrong.”", [{"k": "shapes2d", "shapes": [{"name": "square", "rotate": 45}], "show": ["sides"]}]),
-        S(["Press a face of a real cube in play dough.", "Count the sides of the print: 4, all the same."], ["Draw round a face of a cube.", "Write square."],
+        S(["Press a face of a real cube in play dough.", "Count the sides of the print: 4, all the same."], ["Draw around a face of a cube.", "Write square."],
           "“Each flat face of a cube is a square.”", [{"k": "shapes3d", "shapes": ["cube"], "show": ["faces2d"]}, sh("square")]),
     ],
     "exit": [

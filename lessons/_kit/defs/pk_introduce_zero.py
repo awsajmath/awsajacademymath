@@ -5,7 +5,7 @@ guidance, key questions, sentence stems, adult-led learning: Five Little Monkeys
 not zero pictures, a zero hunt, Zero is the Leaves on the Tree) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_a import frame, side, stack, caption, line_of, numcard, numcards, fiveframe, INK
-from defs._pk_b3 import V, opts, shape, dish, fishbowl, tree, fist, hoops_txt, arrow, dotcard
+from defs._pk_b3 import V, opts, shape, dish, fishbowl, tree, fist, sort_loose, arrow, dotcard
 
 L = dict(
     id="PK_Introduce_zero", warm_h=30, check_h=46,
@@ -46,7 +46,7 @@ L = dict(
              a="The empty plate is zero dates. The other plate has 3.",
              notes="Put 3 real dates (or counters) on a plate. Eat or take them one by one: '2, 1, 0. All gone.' "
                    "ASK: 'How many dates?' All say: 'There are zero dates.'"),
-        dict(prompt="Sort: zero or not zero.", svg=hoops_txt(("0", "not 0"), inside=((fiveframe(0, s=36), dish(0, W=110, H=70)), (dotcard(3, s=70), fishbowl(2, 80))), w=270, h=160),
+        dict(prompt="Sort: zero or not zero.", svg=sort_loose(("0", "not 0"), (fiveframe(0, s=28), dotcard(3, s=80), dish(0, W=126, H=80), fishbowl(2, 90))),
              a="0: the empty five frame and the empty plate. Not 0: the 3 dots and the 2 fish.",
              notes="Show picture cards. A child names one and puts it in a hoop. ASK: 'Is it zero? How do you know?' "
                    "Frame: 'I know it is zero because there are none.' / 'It is not zero because I can see ___.'"),

@@ -144,8 +144,8 @@ for p, g in zip(L["wedo"], [
         tier2="Cut a real strip into eighths.",
         watch="Writing 2 3/8 (taking 4 from 7). Response: “You need to take 7 eighths, not give 3 back.”"),
     _gd(point="Partition 5/6 into 2/6 and 3/6 to count back across 4.", say="“Jump back to 4 first.”", student="“I partitioned 5/6 into 2/6 and 3/6.”",
-        ell="Teach “jump back” with a hand hopping left. Frame: “I partitioned ___ into ___ and ___.”",
-        tier2="Draw each sixth as a small hop and count 5 hops out loud.",
+        ell="Teach “jump back” with a hand jumping left. Frame: “I partitioned ___ into ___ and ___.”",
+        tier2="Draw each sixth as a small jump and count 5 jumps out loud.",
         watch="One big jump that miscounts. Response: “Stop at 4. How many sixths are left to take?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

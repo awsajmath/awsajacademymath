@@ -100,7 +100,7 @@
   "steps": [
    "Draw 3 plates.",
    "Draw 1 counter on each plate.",
-   "Go round again until you have drawn 6.",
+   "Go around again until you have drawn 6.",
    "Count 1 plate: 2.",
    "So a third of 6 is 2."
   ],
@@ -429,11 +429,11 @@
  "warm-2": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 3 and 4. It has gone past 3.",
    "So the time is half past 3."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 3.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",

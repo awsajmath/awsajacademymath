@@ -374,7 +374,7 @@ L["warm4_guides"] = [
         point="Counting on, each number is 1 more: 17, then 18.", ell="Frame: “15, 16, 17, 18.”",
         tier2="Point along a number track as you say each number.", watch="Writing 81. Response: “1 ten first, then 8: 18.”",
         tools=[{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}],
-        support=S(["Show 1 ten rod and 7 cubes: 17.", "Add 1 cube: 18."], ["Draw the track 15, 16, 17, ___.", "Hop on 1 box: 18."],
+        support=S(["Show 1 ten rod and 7 cubes: 17.", "Add 1 cube: 18."], ["Draw the track 15, 16, 17, ___.", "Jump on 1 box: 18."],
                   "“1 more than 17 is 18.”", [{"k": "numbertrack", "from": 15, "to": 18, "hide": [18]}, {"k": "bundles", "tens": 1, "ones": 8}])),
     _gd(intro="In this box we compare 2 pencils.", steps=["Look at the ends: they line up.", "Look at the other ends.", "Circle the pencil that goes further: the top one."],
         point="When the ends line up, the longer pencil goes further.", ell="Frame: “The top pencil is longer.”",

@@ -239,7 +239,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find 1 less than 16.", steps=["Find 16.", "Step back 1.", "Write 15."], point="1 less is the number just before.",
         ell="Frame: “1 less than 16 is ___.”", tier2="Point along a number track.", watch="Writing 17. Response: “Less: step back.”",
         tools=[{"k": "numbertrack", "from": 10, "to": 20, "marker": 16, "hide": [15]}],
-        support=SC(["Build 16: a ten stick and 6 cubes.", "Take 1 cube off.", "Count: 15."], ["Draw a track 14 to 17.", "Ring 16, hop back 1: 15."], "“1 less than 16 is 15.”",
+        support=SC(["Build 16: a ten stick and 6 cubes.", "Take 1 cube off.", "Count: 15."], ["Draw a track 14 to 17.", "Ring 16, jump back 1: 15."], "“1 less than 16 is 15.”",
                    [{"k": "numbertrack", "from": 10, "to": 20, "marker": 16, "hide": [15]}])),
     _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."], point="A circle is round: no straight sides, no corners.",
         ell="Frame: “It is a circle.”", tier2="Trace each shape.", watch="Circling the square. Response: “Does it have corners?”",
@@ -253,9 +253,9 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Subtracting from a teen number 
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # 8 - 3 = 5, so 18 - 3 = 15: the double ten frame (a full ten and the ones; cover the ten, take from the ones) first;
-# the same number as 1 ten bundle and loose ones (take only loose ones away; the ten stays) second; the two hops back on
+# the same number as 1 ten bundle and loose ones (take only loose ones away; the ten stays) second; the two jumps back on
 # a 0 to 20 number line (8 back 3 to 5, and 18 back 3 to 15: the same jump, 10 further on) third. Within 10: the ten
-# frame, fingers and the hops back.
+# frame, fingers and the jumps back.
 from lessons import set_best, set_support_tools  # noqa: E402
 T2 = lambda ones: {"k": "tenframe", "count": 10, "count2": ones, "frames": 2}
 BU = lambda ones: {"k": "bundles", "tens": 1, "ones": ones}

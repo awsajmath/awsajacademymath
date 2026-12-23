@@ -381,7 +381,7 @@ def fields(ns, kind="sheep", s=54, w=190, h=112, per=2, gap=22, write=False):
 
 
 def loops(groups, kind="duck", s=58, gap=40, col=None, loop=True, write=False):
-    """things in groups, each group with a loop round it (groups = list of sizes)."""
+    """things in groups, each group with a loop around it (groups = list of sizes)."""
     parts = []
     for g in groups:
         inner = svg._svg(g * (s + 8) + 8, s + 12, "".join(pkpic(kind, 8 + s / 2 + i * (s + 8), 6 + s / 2, s, col) for i in range(g)))

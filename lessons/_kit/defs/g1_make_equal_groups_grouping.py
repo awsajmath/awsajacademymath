@@ -81,7 +81,7 @@ L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 7 · Make equal
 L["guide_url"] = gurl("G1", 5, 7)
 L["guide"] = guide(
     one="Grouping makes equal groups of a set size from a total and counts how many groups: “There are ___ altogether, in equal groups of ___. There are ___ groups.” We write total ÷ group size = groups.",
-    dnm="we know the SIZE of each group and count the GROUPS (sharing is the other way round). Circle a group, then the next, until none are left.",
+    dnm="we know the SIZE of each group and count the GROUPS (sharing is the other way around). Circle a group, then the next, until none are left.",
     model="Counters in rows, circled in groups; then a number line where each jump is 1 group.",
     avoid="Confusing grouping with sharing (dealing one at a time). Remainders.",
     strands=["addition (fluency)", "counting (last month)", "place value (last term)", "subtraction (last week)"],

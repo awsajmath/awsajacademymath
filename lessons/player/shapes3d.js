@@ -234,7 +234,7 @@
       if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices on each ${s.base} end: ${n} + ${n} = ${N} vertices.`;
     }
     if (s.kind === 'pyramid') {
-      if (what === 'edges') return `Each edge is where 2 faces meet; ${a} ${nm} has ${n} edges round the ${s.base} base and ${n} up to the top: ${n} + ${n} = ${N} edges.`;
+      if (what === 'edges') return `Each edge is where 2 faces meet; ${a} ${nm} has ${n} edges around the ${s.base} base and ${n} up to the top: ${n} + ${n} = ${N} edges.`;
       if (what === 'faces') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has 1 ${s.base} base and ${n} triangles: 1 + ${n} = ${N} faces.`;
       if (what === 'vertices') return `${a[0].toUpperCase() + a.slice(1)} ${nm} has ${n} vertices round the base and 1 at the top: ${n} + 1 = ${N} vertices.`;
     }
@@ -248,8 +248,8 @@
     }
     if (s.dim === 2) {
       if (s.round) return s.name === 'circle' ? `A circle has 1 curved side and no corners: there is nowhere 2 sides meet.` : `A semicircle has 1 curved side and 1 straight side; they meet at 2 corners.`;
-      if (what === 'sides') return `Each side is a straight line from one corner to the next; going round the ${nm} once we pass ${N} sides.`;
-      return `Each ${what === 'vertices' ? 'vertex' : 'corner'} is where 2 sides meet; going round the ${nm} once we pass ${N} ${what}.`;
+      if (what === 'sides') return `Each side is a straight line from one corner to the next; going around the ${nm} once we pass ${N} sides.`;
+      return `Each ${what === 'vertices' ? 'vertex' : 'corner'} is where 2 sides meet; going around the ${nm} once we pass ${N} ${what}.`;
     }
     return '';
   }

@@ -2719,7 +2719,7 @@
      "why": "pure turn question; a 5 by 5 map with no route adds nothing"
     }
    ],
-   "pre": "h5><p>“It turned a quarter turn of the way round. It went counterclockwise.”</p></details>",
+   "pre": "h5><p>“It turned a quarter turn of the way around. It went counterclockwise.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
@@ -4815,7 +4815,7 @@
      "why": "reading or drawing clock hands: the row already has the clock"
     }
    ],
-   "pre": "hand has gone half way round. The short hand has gone half way from 7 to 8.”</p></details>",
+   "pre": "hand has gone half way around. The short hand has gone half way from 7 to 8.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -4838,7 +4838,7 @@
      "why": "reading or drawing clock hands: the row already has the clock"
     }
    ],
-   "pre": "nd has gone half way round. The short hand has gone half way from 11 to 12.”</p></details>",
+   "pre": "nd has gone half way around. The short hand has gone half way from 11 to 12.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -4861,7 +4861,7 @@
      "why": "reading or drawing clock hands: the row already has the clock"
     }
    ],
-   "pre": "hand has gone half way round. The short hand has gone half way from 1 to 2.”</p></details>",
+   "pre": "hand has gone half way around. The short hand has gone half way from 1 to 2.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -4884,7 +4884,7 @@
      "why": "reading or drawing clock hands: the row already has the clock"
     }
    ],
-   "pre": "hand has gone half way round. The short hand has gone half way from 5 to 6.”</p></details>",
+   "pre": "hand has gone half way around. The short hand has gone half way from 5 to 6.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   },
   {
@@ -4907,7 +4907,7 @@
      "why": "reading or drawing clock hands: the row already has the clock"
     }
    ],
-   "pre": "and has gone half way round. The short hand has gone half way from 12 to 1.”</p></details>",
+   "pre": "and has gone half way around. The short hand has gone half way from 12 to 1.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
@@ -12926,7 +12926,7 @@
      "why": "read a clock; the clock is in the row"
     }
    ],
-   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way round is half past.”</p></details>",
+   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way around is half past.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
@@ -21828,7 +21828,7 @@
      "why": "needs the walk, with its steps"
     }
    ],
-   "pre": "her words</h5><p>“Perimeter is all the way round. Opposite sides are equal.”</p></details>",
+   "pre": "her words</h5><p>“Perimeter is all the way around. Opposite sides are equal.”</p></details>",
    "post": ""
   },
   {
@@ -21861,7 +21861,7 @@
      "why": "needs the walk, with its steps"
     }
    ],
-   "pre": "her words</h5><p>“Perimeter is all the way round. Opposite sides are equal.”</p></details>",
+   "pre": "her words</h5><p>“Perimeter is all the way around. Opposite sides are equal.”</p></details>",
    "post": ""
   },
   {
@@ -21927,7 +21927,7 @@
      "why": "needs the walk, with its steps"
     }
    ],
-   "pre": "her words</h5><p>“Perimeter is all the way round. Opposite sides are equal.”</p></details>",
+   "pre": "her words</h5><p>“Perimeter is all the way around. Opposite sides are equal.”</p></details>",
    "post": ""
   },
   {
@@ -32726,7 +32726,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": ";7&quot;]]}]\"></div><h5>Teacher words</h5><p>“We walk round each side once.”</p></details>",
+   "pre": ";7&quot;]]}]\"></div><h5>Teacher words</h5><p>“We walk around each side once.”</p></details>",
    "post": ""
   },
   {
@@ -35817,7 +35817,7 @@
        ],
        "say": [
         "Compare the 2 turns: {360°} and {300°}.",
-        "360° goes all the way round: |a full turn|.",
+        "360° goes all the way around: |a full turn|.",
         "300° stops 60° before the start. The turns are not the same: [False]. A 360° turn is a [full] turn. // 360 − 300 = 60. // A full turn is *360* degrees."
        ],
        "eq": [
@@ -40551,7 +40551,7 @@
      "why": "opened without steps on this problem"
     }
    ],
-   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“Hop to the next riyal, then to 10.”</p></details>",
+   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“Jump to the next riyal, then to 10.”</p></details>",
    "post": ""
   }
  ],
@@ -52584,7 +52584,7 @@
      "why": "the picture is a quarter turn"
     }
    ],
-   "pre": "acher words</h5><p>“A quarter turn is 1 of 4 turns to go all the way round.”</p></details>",
+   "pre": "acher words</h5><p>“A quarter turn is 1 of 4 turns to go all the way around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
@@ -54104,7 +54104,7 @@
       "kind_b": "counter",
       "spread": "even"
      },
-     "why": "A and B are the other way round (the answer is B)"
+     "why": "A and B are the other way around (the answer is B)"
     }
    ],
    "pre": "></div><h5>Teacher words</h5><p>“A full frame is 10. 1 empty space means 9.”</p></details>",
@@ -55055,7 +55055,7 @@
      "why": "this clock shows another time than the problem; the row has a second clock with the right time"
     }
    ],
-   "pre": "er plate clock in half: the fold goes through 12 and 6. Half way round is 6.</p></details>",
+   "pre": "er plate clock in half: the fold goes through 12 and 6. Half way around is 6.</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -55070,7 +55070,7 @@
      "why": "this clock shows another time than the problem; the row has a second clock with the right time"
     }
    ],
-   "pre": "er plate clock in half: the fold goes through 12 and 6. Half way round is 6.</p></details>",
+   "pre": "er plate clock in half: the fold goes through 12 and 6. Half way around is 6.</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
@@ -56567,7 +56567,7 @@
        "t": "almost",
        "a": "castle",
        "b": "cylinder purple",
-       "same": "curved all round",
+       "same": "curved all around",
        "diff": "the top",
        "sw": "curved",
        "d1": "bumpy",
@@ -57213,7 +57213,7 @@
      "why": "2D shapes cannot show this problem; matchline is in the row"
     }
    ],
-   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“The big circle sticks out all round.”</p></details>",
+   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“The big circle sticks out all around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -60198,7 +60198,7 @@
      "why": "2D shapes cannot show this problem; Sorter is in the row"
     }
    ],
-   "pre": "v><h5>Teacher words</h5><p>“Different colors, all round. Round is the rule.”</p></details>",
+   "pre": "v><h5>Teacher words</h5><p>“Different colors, all around. Round is the rule.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {

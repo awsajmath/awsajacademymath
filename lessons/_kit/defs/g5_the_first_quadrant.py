@@ -175,7 +175,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count across from 0.", tools=[{"k": "numberline", "from": 0, "to": 6, "marks": [4]}],
         point="Count across from 0 on the x-axis.", say="“Start at 0. Count the jumps across.”", ell="Teach “across” with a sweeping arm; students copy and say “across 4”.",
-        tier2="Put a finger on 0 and hop one jump at a time.", watch="Starting the count at 1 and saying 3. Response: “Start at 0. 0 is where we begin.”"),
+        tier2="Put a finger on 0 and jump one jump at a time.", watch="Starting the count at 1 and saying 3. Response: “Start at 0. 0 is where we begin.”"),
     _gd(intro="In this problem we find the axis that goes up.", tools=[CG()],
         point="Name the axes: x goes across, y goes up.", say="“Which axis goes up? Which goes across?”", ell="Cue: “x is a cross, so it goes across.” Arm across for x, arm up for y; students copy.",
         tier2="Label the axes on a big grid with sticky notes x and y.", watch="Choosing x for up. Response: “x is a cross: across. So up is y.”"),
@@ -303,7 +303,7 @@ def _PL(pts, extra=""):
               "“The first number is across.”", [CG([(x, y, n) for x, y, n in pts], True)])
 _SUP = {
     "prereq": [
-        _S(["Hop a counter along a number line from 0: 1, 2, 3, 4."], ["Count the jumps from 0 to the dot."], "“Start at 0.”", [{"k": "numberline", "from": 0, "to": 6, "marks": [4]}]),
+        _S(["Jump a counter along a number line from 0: 1, 2, 3, 4."], ["Count the jumps from 0 to the dot."], "“Start at 0.”", [{"k": "numberline", "from": 0, "to": 6, "marks": [4]}]),
         _S(["Hold one arm across: “x”. Hold one arm up: “y”."], ["On a grid, color the x-axis blue and the y-axis red."], "“x is a cross: across. y goes up.”", [CG()]),
         _S(["Write 5 and 7 on 2 cards in order. Point to the first one: 5."], ["Underline the first number in (5, 7)."], "“First number: across.”", [CG([(5, 7, "")])]),
     ],

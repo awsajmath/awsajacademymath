@@ -148,7 +148,7 @@ _NOTES = {
              stuck="Gate: if part and whole are shaky, run the instructional assistant pre-teach first.", tools=[BM(200, [150, 50])]),
         dict(intro="In this problem we find the inverse of add.", point="Subtract undoes add: 5 + 3 = 8, and 8 − 3 = 5.",
              steps=["Think: 5 + 3 = 8.", "What takes us back to 5?", "Circle subtract."], ell="Gesture: step forward (add), step back (subtract).",
-             tier2="Number line: hop on 3, hop back 3.", watch="Circling add. Response: “Does add take us back?”",
+             tier2="Number line: jump on 3, jump back 3.", watch="Circling add. Response: “Does add take us back?”",
              tools=[{"k": "numberline", "from": 0, "to": 10, "jumps": [[5, 8, "+ 3"], [8, 5, "− 3"]]}]),
         dict(intro="In this problem we decide if 5 + 3 = 3 + 5.", point="We can add in any order: both are 8. Subtraction is not like this.",
              steps=["5 + 3 = 8.", "3 + 5 = 8.", "Same: circle Yes."], ell="Frame: “5 + 3 is equal to 3 + 5.”",
@@ -246,7 +246,7 @@ _SUP = {
     "prereq": [
         S(["Make 150 with 1 hundred flat and 5 ten rods.", "Make 50 with 5 ten rods.", "Push them together and count: 200."], ["Draw the bar: 150 and 50 below.", "Write the total on top."],
           "“The parts join to make the whole.”", "Do 15 + 5 = 20 first.", [BM(200, [150, 50])]),
-        S(["Put 5 counters in a line. Add 3: 8.", "Take the 3 away again: 5."], ["Draw a number line.", "Hop on 3 from 5, then hop back 3."],
+        S(["Put 5 counters in a line. Add 3: 8.", "Take the 3 away again: 5."], ["Draw a number line.", "Jump on 3 from 5, then jump back 3."],
           "“Subtract undoes add. It takes us back.”", "Walk 3 steps forward, then 3 steps back.", [NLJ(0, 10, 1, [[5, 8, "+ 3"], [8, 5, "− 3"]])]),
         S(["Make a tower of 5 red and 3 blue cubes.", "Turn it around: 3 blue and 5 red.", "Count both: 8."], ["Draw 5 dots and 3 dots.", "Draw 3 dots and 5 dots.", "Count each: 8."],
           "“We can add in any order. The total stays the same.”", "Try 2 + 1 and 1 + 2 first.", [{"k": "counters", "n": 8, "rows": 8}]),

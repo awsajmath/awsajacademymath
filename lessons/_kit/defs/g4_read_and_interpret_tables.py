@@ -309,7 +309,7 @@ _warm(L, [
                     say="“8 rows of 7 is 56.”", tools=[{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
     gd(intro="In this box we find the perimeter of a rectangle.", point="Perimeter is the distance all the way around: 6 + 4 + 6 + 4 = 20 cm.",
        steps=["Write all 4 sides: 6, 4, 6, 4.", "Add them: 20 cm."], ell="Frame: “The perimeter is ___ cm.”",
-       tier2="Trace round a 6 by 4 rectangle on cm grid paper.", watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way around.”",
+       tier2="Trace around a 6 by 4 rectangle on cm grid paper.", watch="Writing 10 (2 sides) or 24 (area). Response: “Go all the way around.”",
        tools=[{"k": "grid", "cols": 8, "rows": 6}, {"k": "geoboard"}],
        support=dict(concrete=["Make a 6 by 4 rectangle with a string on a geoboard or cm grid.", "Measure the string: 20 cm."],
                     visual=["Draw the rectangle. Label all 4 sides.", "Add the 4 labels."], say="“Perimeter: we walk all the way around.”",

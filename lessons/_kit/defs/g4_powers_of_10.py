@@ -261,7 +261,7 @@ L["warm4_guides"] = [
          point="Perimeter is all the way around; 4 equal sides of 6 cm is 4 × 6.", ell="Frame: “The perimeter is ___ cm.”",
          tier2="Trace each side and say 6.", watch="Writing 36 (area). Response: “Around the outside, not inside.”",
          tools=[{"k": "grid", "cols": 6, "rows": 6}],
-         support=dict(concrete=["Make a 6 cm square on cm grid paper.", "Count the cm all round: 24."], visual=["Bar: 4 equal parts of 6."],
+         support=dict(concrete=["Make a 6 cm square on cm grid paper.", "Count the cm all around: 24."], visual=["Bar: 4 equal parts of 6."],
                       say="“4 sides of 6 cm make 24 cm.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": "?", "answer": 24, "unit": "cm"}])),
     _gd0(intro="In this box we count right angles in a square.", steps=["Check each corner with a paper corner.", "All 4 corners are square.", "Write 4."],
          point="A square has 4 square corners, so it has 4 right angles.", ell="Frame: “A square has ___ right angles.”",

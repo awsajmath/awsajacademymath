@@ -185,7 +185,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Set a clock to 3:00. Move the long hand half way round.",
+   "example": "Set a clock to 3:00. Move the long hand half way around.",
    "sources": [
     "Warm-up 3"
    ]

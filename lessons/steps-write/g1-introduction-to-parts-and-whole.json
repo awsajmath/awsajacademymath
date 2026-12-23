@@ -267,7 +267,7 @@
    "fp": "jk2lok",
    "see": [
     ["Look at the pizza. It is cut into slices.", {"k": "own"}],
-    ["Trace all the way round. This is the whole pizza.", {"k": "own", "marks": [["path", "M230 120A100 100 0 1 1 200.7 49.3L213.6 43.9A100 100 0 0 1 242.9 114.6Z", "r"]]}],
+    ["Trace all the way around. This is the whole pizza.", {"k": "own", "marks": [["path", "M230 120A100 100 0 1 1 200.7 49.3L213.6 43.9A100 100 0 0 1 242.9 114.6Z", "r"]]}],
     ["Trace 1 slice. Is it all of the pizza?", {"k": "own", "marks": [["path", "M130 120L130 20A100 100 0 0 1 200.7 49.3Z", "r"]]}],
     ["So is a slice a part or the whole? Circle.", [{"k": "own", "marks": [["path", "M130 120L130 20A100 100 0 0 1 200.7 49.3Z", "r"]], "h": 230}, {"k": "cards", "items": ["part", "whole"]}]]
    ]

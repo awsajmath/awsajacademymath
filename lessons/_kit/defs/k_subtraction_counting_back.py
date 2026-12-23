@@ -268,9 +268,9 @@ L["warm4_guides"] = [
 # Kindergarten calendar again (qa/OFFGRADE_27nov.md, "Restored and adapted").
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# Subtracting by counting back: the number line with the start ringed and one hop back for each one taken away (the
-# lesson's model; the start is not a hop) first; the number track counted back (the floor track: one step per box)
-# second; the take-away the hops stand for (a tower of cubes, or the rekenrek beads slid back) third.
+# Subtracting by counting back: the number line with the start ringed and one jump back for each one taken away (the
+# lesson's model; the start is not a jump) first; the number track counted back (the floor track: one step per box)
+# second; the take-away the jumps stand for (a tower of cubes, or the rekenrek beads slid back) third.
 from lessons import set_best, set_support_tools  # noqa: E402
 NB = lambda a, b, lo=None: {"k": "numberline", "from": lo if lo is not None else max(0, a - b - 3), "to": min(20, a + 1), "step": 1, "labels": "all", "marks": [a, {"at": a - b, "show": "?", "answer": a - b}], "jumps": [[a - i, a - i - 1, ""] for i in range(b)]}
 NC = lambda a, b: dict(NB(a, b), marks=[a, a - b])

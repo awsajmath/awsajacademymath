@@ -88,7 +88,7 @@
    "ask": "Which sign goes between 382,145 and 386,145?",
    "look_for": {
     "right": "<",
-    "mistake": "Writes >: turns the sign round."
+    "mistake": "Writes >: turns the sign around."
    }
   },
   {

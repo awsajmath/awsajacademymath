@@ -243,7 +243,7 @@ add_support(L, {
         S(["Put 6 counters in a row.", "Take 2 away. Count the rest: 4."], ["Draw 6 dots.", "Cross out 2. Count the rest: 4."], "“6 take away 2 leaves 4.”", [CNT(6), {"k": "numbertrack", "from": 6, "to": 0, "marker": 6}]),
         S(["Make a row of 3 cubes and a row of 5 under it.", "Match them. Row B has 2 with no partner."], ["Draw 3 dots over 5 dots.", "Join partners. Ring the longer row."], "“The row with extra ones has more.”",
           [CMP(3, "A", 5, "B")]),
-        S(["Hold 5 in your head. Put out 3 more cubes.", "Touch each one: 6, 7, 8."], ["Draw the track 5, 6, 7, ___.", "Hop on 1 box: 8."], "“Start at 5. Count on.”", [{"k": "numbertrack", "from": 5, "to": 10, "marker": 7, "hide": [8]}]),
+        S(["Hold 5 in your head. Put out 3 more cubes.", "Touch each one: 6, 7, 8."], ["Draw the track 5, 6, 7, ___.", "Jump on 1 box: 8."], "“Start at 5. Count on.”", [{"k": "numbertrack", "from": 5, "to": 10, "marker": 7, "hide": [8]}]),
     ],
     "ido": [
         D(3, 5, "Mo", "Fatima", "“3 apples have a partner. 2 do not. Fatima has 2 more.”"),
@@ -291,7 +291,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the number after 59.", steps=["Read 57, 58, 59.", "After 59 comes a new ten: 60.", "Write 60."],
         point="After 9 ones we make a new ten: 5 tens and 9, then 6 tens.", ell="Frame: “After 59 comes 60.”", tier2="Count on along a hundred square from 57.",
         watch="Writing 50 or 510. Response: “5 tens and 9 ones, 1 more makes 6 tens.”", tools=[{"k": "numbertrack", "from": 56, "to": 61, "hide": [60], "marker": 59}],
-        support=S(["Show 5 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 6 tens: 60."], ["Draw the track 57, 58, 59, ___.", "Hop on 1: 60."], "“1 more than 59 is 60.”",
+        support=S(["Show 5 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 6 tens: 60."], ["Draw the track 57, 58, 59, ___.", "Jump on 1: 60."], "“1 more than 59 is 60.”",
                   [{"k": "bundles", "tens": 5, "ones": 9}, {"k": "hundred", "window": [51, 70], "shade": [59]}])),
 ]
 

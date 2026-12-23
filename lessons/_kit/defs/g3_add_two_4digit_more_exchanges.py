@@ -209,10 +209,10 @@ from defs._g3gap import done, S, W, wdiv, wadd, addcol, PV, COL, FB, CLK  # noqa
 
 done(L, warm=[
     wdiv(42, 6),
-    W("In this box we name the minutes in 1 hour.", ["The minute hand goes all the way round once.", "Count in 5s on each number: 5, 10 … 60.", "1 hour = 60 minutes."],
+    W("In this box we name the minutes in 1 hour.", ["The minute hand goes all the way around once.", "Count in 5s on each number: 5, 10 … 60.", "1 hour = 60 minutes."],
       "1 hour is 60 minutes: one full turn of the minute hand.", "Frame: “1 hour is ___ minutes.”", "Count in 5s round a real clock with a finger.",
       "Writing 100 or 12. Response: “Count the minutes round the clock in 5s.”", [CLK("3:00", "4:00")],
-      S(["Turn the minute hand of a real clock once round.", "Count in 5s on each number: 60."], ["Draw a clock face. Write 5, 10, 15 … by each number.", "The last one is 60."],
+      S(["Turn the minute hand of a real clock once around.", "Count in 5s on each number: 60."], ["Draw a clock face. Write 5, 10, 15 … by each number.", "The last one is 60."],
         "“One full turn of the minute hand is 1 hour: 60 minutes.”", [CLK("3:00", "4:00")])),
     W("In this box we compare 2 ninths and 2 fifths.", ["Both have 2 parts.", "Fifths are bigger parts than ninths.", "2 fifths is greater."],
       "Same numerator: fewer equal parts in the whole means bigger parts.", "Frame: “2 fifths is greater than 2 ninths.”", "Fold 2 strips: one in 5 parts, one in 9 parts. Shade 2 of each.",

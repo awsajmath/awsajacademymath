@@ -92,7 +92,7 @@ L = dict(
         dict(prompt="Circle the word.", svg=lens([("A", 6), ("B", 4)], kind="cubes", fs=34, h=40),
              work=fr("A is ___ than B.") + choices(["longer", "shorter"]),
              a="A is longer than B. (B is shorter than A.)",
-             notes="Partner A says the first sentence, partner B says it the other way round. “A is longer than B. So B is shorter than A.”"),
+             notes="Partner A says the first sentence, partner B says it the other way around. “A is longer than B. So B is shorter than A.”"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the taller flower.", svg=tall([("A", "flower", 140), ("B", "flower", 230)]),
@@ -141,7 +141,7 @@ L["guide"] = guide(
     route=["Pen and pencil on one start line: the pen is longer, the pencil is shorter (say it both ways).", "Sara and Mo on one floor: Sara is taller.", "Things that are not lined up: line them up first."],
     ido_watch=["<b>Compares without lining up:</b> “Do they start at the same place? Line them up.”",
                "<b>Says bigger:</b> “Is it lying flat or standing up? Say longer or taller.”"],
-    talk="Partner A says one sentence (A is longer than B). Partner B says it the other way round (B is shorter than A).",
+    talk="Partner A says one sentence (A is longer than B). Partner B says it the other way around (B is shorter than A).",
     wedo_watch=["<b>Trusts the end that sticks out (Tamim):</b> move the ribbon to the start line and look again.",
                 "<b>Uses longer for height:</b> “It stands up. We say taller.”"],
     stuck="Use real objects: put both on the table edge (the start line) and slide a finger to the ends.",

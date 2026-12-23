@@ -255,7 +255,7 @@
    "fp": "1a3kdb1",
    "make": [
     ["Take 24 hundred counters. That is 2,400.", {"k": "arr", "r": 4, "c": 6, "c1": "b"}],
-    ["Make 6 groups. Give 1 counter to each group. Go round again.", {"k": "grp", "n": 6, "each": 1, "c": "b"}],
+    ["Make 6 groups. Give 1 counter to each group. Go around again.", {"k": "grp", "n": 6, "each": 1, "c": "b"}],
     ["Stop when all the counters are used. Count the hundreds in 1 group.", {"k": "grp", "n": 6, "each": 4, "c": "b", "ring": [0]}]
    ],
    "see": [
@@ -286,7 +286,7 @@
    "fp": "1fca239",
    "make": [
     ["Take 35 hundred counters. That is 3,500.", {"k": "arr", "r": 5, "c": 7, "c1": "b"}],
-    ["Make 7 groups. Give 1 counter to each group. Go round again.", {"k": "grp", "n": 7, "each": 1, "c": "b"}],
+    ["Make 7 groups. Give 1 counter to each group. Go around again.", {"k": "grp", "n": 7, "each": 1, "c": "b"}],
     ["Stop when all the counters are used. Count the hundreds in 1 group.", {"k": "grp", "n": 7, "each": 5, "c": "b", "ring": [0]}]
    ],
    "see": [
@@ -413,7 +413,7 @@
    "make": [
     ["Take 8 notes of QR 10. That is QR 80, or 8 tens.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
     ["Make 4 groups. Put 1 note in each group.", {"k": "grp", "n": 4, "as": "txt", "t": "QR 10"}],
-    ["Go round again until all 8 notes are used. Look at 1 group.", {"k": "grp", "n": 4, "as": "txt", "t": "10 + 10", "ring": [0]}]
+    ["Go around again until all 8 notes are used. Look at 1 group.", {"k": "grp", "n": 4, "as": "txt", "t": "10 + 10", "ring": [0]}]
    ],
    "see": [
     ["Start with the basic fact. Cut a bar of 8 into 4 equal parts: 8 ÷ 4 = 2.", {"k": "bar", "rows": [{"top": "8", "n": [4, 2, "2", "o"]}]}],

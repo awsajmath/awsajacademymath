@@ -227,9 +227,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find how many on day 4. The caterpillar eats 1 more each day.",
         steps=["Count each day: 1, 2, 3.", "Day 4 is 1 more than 3.", "Count forwards: 3 ... 4.", "Say: “1 more than 3 is 4.”"],
         tools=[{"k": "tenframe", "count": 3}, {"k": "numbertrack", "from": 1, "to": 5, "hide": [4], "marker": 3}],
-        point="The caterpillar eats 1 more each day, so each day is the next number: 1, 2, 3, then 4.", say="“The caterpillar ate 1 more. How many on Thursday? How do you know?”", student="“1 more than 3 is 4.”",
+        point="The caterpillar eats 1 more each day, so each day is the next number: 1, 2, 3, then 4.", say="“The caterpillar ate 1 more. How many on day 4? How do you know?”", student="“1 more than 3 is 4.”",
         ell="Say the days and show fingers: 1, 2, 3, 4.", tier2="Build each day with cubes.",
-        watch="Saying 3 for Thursday. Response: “Did the caterpillar eat 1 more? 3 and 1 more: 3 ... 4.”"),
+        watch="Saying 3 for day 4. Response: “Did the caterpillar eat 1 more? 3 and 1 more: 3 ... 4.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw 1 more date. There are 3.",

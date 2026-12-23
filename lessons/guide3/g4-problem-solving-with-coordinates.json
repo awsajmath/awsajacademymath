@@ -115,7 +115,7 @@
    "ask": "What are the coordinates of M?",
    "look_for": {
     "right": "M (2, 1)",
-    "mistake": "Writes (6, 4): takes x from (6, 1) and y from (2, 4), the wrong way round."
+    "mistake": "Writes (6, 4): takes x from (6, 1) and y from (2, 4), the wrong way around."
    }
   },
   {

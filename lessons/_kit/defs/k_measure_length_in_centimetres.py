@@ -337,7 +337,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with a ruler in centi
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # The cm ruler (the lesson's tool) first; then 1 cm cubes laid along the object (each cm is one unit, no gaps); then the
-# ruler as a number line: the length is the hop from the start to the end (so a start at 2 gives 4, not 6).
+# ruler as a number line: the length is the jump from the start to the end (so a start at 2 gives 4, not 6).
 from lessons import set_best, set_support_tools  # noqa: E402
 RU = lambda end, obj="ribbon", start=0: {"k": "ruler", "unit": "cm", "length": 15, "start": start, "end": end, "object": obj}
 UM = lambda n, name, mode="length": {"k": "unitmeasure", "mode": mode, "items": [{"name": name, "len": n}], "unit": "cubes", "units": True}

@@ -244,7 +244,7 @@ finish(L, {
              ell="Read each card aloud: “three equal groups of four.”", tier2="Give the cards and pictures cut out; match them side by side.",
              watch="Matching “3 groups of 4” to 4 groups of 3. Response: “How many groups in this picture? Is it 3?”", tools=[EG(3, 4)]),
         dict(intro="In this problem we share 6 coins into 3 groups.", point="Share coins into equal groups by dealing one at a time: 6 shared into 3 is 2 each.",
-             steps=["1. Draw one coin in each circle.", "2. Keep going round.", "3. Stop when all 6 are used.", "4. Count one circle."],
+             steps=["1. Draw one coin in each circle.", "2. Keep going around.", "3. Stop when all 6 are used.", "4. Count one circle."],
              tell="“Use all 6 coins. Every circle must have the same.”",
              ell="Pre-teach “coin” and “dirham” with a real coin. Frame: “Each group has ___ coins.”", tier2="Give 6 play coins and 3 cups. Deal, then draw.",
              watch="Putting 3 in the first circle and 3 in the second. Response: “All 3 circles need coins. Deal one at a time.”",

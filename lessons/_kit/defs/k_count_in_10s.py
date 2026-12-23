@@ -305,7 +305,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Roll a real circle shape.",
         watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=_S(["Give a square, triangle and circle block.", "Run a finger round each edge.", "The one with no corners is the circle."],
+        support=_S(["Give a square, triangle and circle block.", "Run a finger around each edge.", "The one with no corners is the circle."],
                    ["Put a dot on each corner.", "The shape with no dots is the circle."], "“A circle is round. No corners.”",
                    [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we count on from 36.", steps=["Read 36, 37, 38.", "Say the next number: 39.", "Write 39."],

@@ -154,15 +154,15 @@ def one(d, k, sn=None, sd=None, you=True, hi=1, **kw):
 
 
 def hop(d, step, n, ans, you=True, **kw):
-    st = [f"Each hop is {step}/{d}.", f"Hop 1: {step}/{d}.", f"Hop 2: {2 * step}/{d}. Hop 3: {3 * step}/{d}.", f"Write any past 1 as a mixed number: {ans}."]
+    st = [f"Each jump is {step}/{d}.", f"Jump 1: {step}/{d}.", f"Jump 2: {2 * step}/{d}. Jump 3: {3 * step}/{d}.", f"Write any past 1 as a mixed number: {ans}."]
     if you:
         st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
-    d_ = dict(intro=f"We count on in {step}/{d}.", point=f"Each hop adds {step}/{d}: {ans}. {d}/{d} = 1, so past 1 we write a mixed number.",
-              steps=st, ell=f"Frame: “{step}/{d}, {2 * step}/{d}, ___.” Count the hops aloud together.",
-              tier2=f"Count the small gaps in each hop: {step}.", watch=f"Writing {2 * step}/{2 * d} for hop 2. Response: “The parts stay {d}ths. Add the numerators.”",
+    d_ = dict(intro=f"We count on in {step}/{d}.", point=f"Each jump adds {step}/{d}: {ans}. {d}/{d} = 1, so past 1 we write a mixed number.",
+              steps=st, ell=f"Frame: “{step}/{d}, {2 * step}/{d}, ___.” Count the jumps aloud together.",
+              tier2=f"Count the small gaps in each hop: {step}.", watch=f"Writing {2 * step}/{2 * d} for jump 2. Response: “The parts stay {d}ths. Add the numerators.”",
               tools=[NLf(d, 2, [[0, step / d, f"+{step}/{d}"], [step / d, 2 * step / d, f"+{step}/{d}"], [2 * step / d, 3 * step / d, f"+{step}/{d}"]])])
     if you:
-        d_["tell"] = kw.pop("tell", "“Count the small gaps in each hop.”")
+        d_["tell"] = kw.pop("tell", "“Count the small gaps in each jump.”")
     d_.update(kw)
     return d_
 
@@ -246,7 +246,7 @@ def _one(d, k, sn=None, sd=None, hi=1):
 
 def _hop(d, step, ans):
     return _S([f"Lay {d}ths fraction pieces along a 0 to 2 line, {step} pieces at a time.", f"Say the total after each hop: {ans}.", f"{d} pieces make 1 whole."],
-              [f"Draw 3 hops of {step} small gaps each on the line.", "Write each landing point."], f"“Each hop adds {step} {d}ths.”",
+              [f"Draw 3 jumps of {step} small gaps each on the line.", "Write each landing point."], f"“Each jump adds {step} {d}ths.”",
               [NLf(d, 2, [[0, step / d, f"+{step}/{d}"], [step / d, 2 * step / d, f"+{step}/{d}"], [2 * step / d, 3 * step / d, f"+{step}/{d}"]]),
                {"k": "fractionbar", "den": d, "shaded": 3 * step, "bars": 2}])
 

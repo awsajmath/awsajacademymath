@@ -187,7 +187,7 @@ attach(L, {
         N("In this problem the shape has 5 parts.", "Every part is the same size, so there are 5 equal parts.",
           ["Check the parts are the same size.", "Count the parts: 1, 2, 3, 4, 5.", "Write 5."], "Frame: “There are 5 equal parts.”",
           "Put a counter on each part as you count.", "Counting a part twice. Response: “Put a counter on each part.”",
-          tell="“Start at the top part. Go round.”", tools=[{"k": "shapes2d", "shape": "pentagon"}]),
+          tell="“Start at the top part. Go around.”", tools=[{"k": "shapes2d", "shape": "pentagon"}]),
         N("In this problem we describe equal groups.", "3 plates with 2 on each: 3 equal groups of 2.",
           ["Count the plates: 3.", "Count each plate: 2, 2, 2.", "Write 3, then 2."], "Frame: “There are 3 equal groups. Each group has 2.”",
           "Copy the picture with plates and counters.", "Writing 6 for “each group has”. Response: “Count ONE plate.”",

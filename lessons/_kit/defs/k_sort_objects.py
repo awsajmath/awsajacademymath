@@ -344,7 +344,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
         watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"], "hideNames": True}],
-        support=S(["Hold a triangle, a square and a circle tile.", "Run a finger round each. Feel for corners."], ["Draw the 3 shapes.", "Dot the corners. The circle has none."],
+        support=S(["Hold a triangle, a square and a circle tile.", "Run a finger around each. Feel for corners."], ["Draw the 3 shapes.", "Dot the corners. The circle has none."],
                   "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we find the group with more.", steps=["Count each group: 2 and 5.", "5 is more than 2.", "Circle the 5 apples."],
         point="More means a bigger number of things: 5 is more than 2.", ell="Frame: “5 apples is more.”", tier2="Line up the apples one to one.",
@@ -354,7 +354,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count forwards from 6.", steps=["Say 6, 7.", "Say the next number: 8.", "Write 8."],
         point="Counting forwards, each number is 1 more.", ell="Frame: “6, 7, 8.”", tier2="Point along a number track.",
         watch="Writing 5. Response: “Forwards is 1 more.”", tools=[NT(5, 10, hide=[8], marker=7)],
-        support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Hop on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
+        support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Jump on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
 ]
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

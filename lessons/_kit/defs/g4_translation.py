@@ -237,15 +237,15 @@ def TV(move):
 
 _add_support(L, {
     "prereq": [
-        _sup(["Put a counter on A.", "Hop it along the line to B. Count each hop: 5."], ["Draw small arcs over each square from A to B. Count the arcs."],
+        _sup(["Put a counter on A.", "Jump it along the line to B. Count each hop: 5."], ["Draw small arcs over each square from A to B. Count the arcs."],
              "“We count the jumps, not the dots.”", [GM("5 right", (1, 2), 8, 4)]),
         _sup(["Stand up. Point left with your left hand (L shape).", "Point the same way as the arrow."], ["Draw the 4 arrows: left, right, up, down. Label each one."],
              "“The arrow head shows the way.”", [{"k": "turns", "start": "left", "hide": True}]),
-        _sup(["Put a counter on A.", "Hop it 3 squares down. Count: 1, 2, 3."], ["Draw 3 short arrows down from A. Mark the end."],
+        _sup(["Put a counter on A.", "Jump it 3 squares down. Count: 1, 2, 3."], ["Draw 3 short arrows down from A. Mark the end."],
              "“Down is toward you on the page.”", [GM("3 down", (3, 4), 6, 4)]),
     ],
     "ido": [
-        _sup(["Put a counter on A.", "Hop 4 squares right, then 2 squares up.", "Mark where it lands."], ["Draw an arrow 4 right, then an arrow 2 up."],
+        _sup(["Put a counter on A.", "Jump 4 squares right, then 2 squares up.", "Mark where it lands."], ["Draw an arrow 4 right, then an arrow 2 up."],
              "“Across first, then up or down.”", [GM("4 right, 2 up", (2, 2), 11, 7)]),
         _sup(TS("square", "3 squares right"), TV("3 right"), "“Every vertex moves 3 right. The square stays the same.”", [GM("3 right", (1, 6), 11, 7)]),
         _sup(["Put a counter on the top-left vertex of A.", "Slide it to the top-left vertex of B: count right, then down."], ["Draw the arrows from that vertex: 4 right, 2 down."],
@@ -260,7 +260,7 @@ _add_support(L, {
              "“A translation keeps the same size.”", [GM("3 right", (1, 6), 11, 7), {"k": "grid", "cols": 11, "rows": 7}]),
     ],
     "youdo": [
-        _sup(["Put a counter on A.", "Hop 3 right, then 1 down. Mark it."], ["Draw an arrow 3 right, then an arrow 1 down."], "“Across first, then down.”", [GM("3 right, 1 down", (2, 5), 11, 7)]),
+        _sup(["Put a counter on A.", "Jump 3 right, then 1 down. Mark it."], ["Draw an arrow 3 right, then an arrow 1 down."], "“Across first, then down.”", [GM("3 right, 1 down", (2, 5), 11, 7)]),
         _sup(TS("square", "4 squares left"), TV("4 left"), "“Every vertex moves 4 left.”", [GM("4 left", (6, 5), 11, 7)]),
         _sup(["Put a counter on one vertex of A.", "Slide it to the same vertex of B. Count: 5."], ["Draw an arrow from a vertex of A to the same vertex of B."],
              "“Count from the same vertex.”", [GM("5 right", (1, 6), 11, 7)]),
@@ -290,7 +290,7 @@ L["warm4_guides"] = [
                     "“5 eights and 2 eights.”", [{"k": "array", "rows": 7, "cols": 8, "split": 5, "showTotal": True}])),
     gd(intro="In this box we find the perimeter of a hexagon with sides of 4 cm.", steps=["A regular hexagon has 6 equal sides.", "6 × 4 cm = 24 cm.", "Write 24 cm."],
        point="Perimeter is the distance all the way around. 6 equal sides of 4 cm: 6 × 4 = 24 cm.", ell="Frame: “The perimeter is 24 cm.”",
-       tier2="Count round a hexagon card in 4s.", watch="Writing 10 (6 + 4). Response: “6 sides, each 4 cm.”",
+       tier2="Count around a hexagon card in 4s.", watch="Writing 10 (6 + 4). Response: “6 sides, each 4 cm.”",
        tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
        support=_sup(["Make a hexagon with 6 straws of 4 cm.", "Lay the straws end to end on a ruler: 24 cm."], ["Draw a hexagon. Write 4 cm on each side. Count in 4s: 24."],
                     "“Perimeter is all the way around.”", [{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 24}])),

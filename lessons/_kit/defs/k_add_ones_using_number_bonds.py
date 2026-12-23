@@ -263,7 +263,7 @@ L["warm4_guides"] = [
     WG("In this box we count on from 12.", ["Say 12.", "Say 13.", "Write 14 and 15."], "Count on: start at 12 and keep going, 1 more each time.",
        "Frame: “12, 13, 14, 15.”", "Point to each box on a number track.", "Starting again at 1. Response: “Start at 12. Keep going.”",
        [{"k": "numbertrack", "from": 10, "to": 16, "hide": [14, 15], "marker": 12}],
-       S(["Build 12 with a ten frame and 2.", "Add 1 counter at a time: 13, 14, 15."], ["Draw a number track 12 to 15.", "Hop 1 box each time."], "“Each box is 1 more.”", [TF2(12, 3)])),
+       S(["Build 12 with a ten frame and 2.", "Add 1 counter at a time: 13, 14, 15."], ["Draw a number track 12 to 15.", "Jump 1 box each time."], "“Each box is 1 more.”", [TF2(12, 3)])),
     WG("In this box we find a missing part.", ["The whole is 7.", "One part is 5.", "Count on from 5 to 7: 2."], "The 2 parts make the whole: 5 and 2 make 7.",
        "Frame: “5 and ___ make 7.”", "Put 7 counters on a part-whole mat.", "Writing 12. Response: “7 is the whole. The part is smaller.”",
        [PW(7, 5, "?")], S(["Put 7 counters in the whole.", "Move 5 to one part. Move the rest: 2."], ["Draw 7 dots. Ring 5.", "Count the others: 2."],

@@ -433,7 +433,7 @@
    "see": [
     ["Look at the shape. The red line is one side.", {"k": "own", "marks": [["line", 92, 26, 158, 74, "r"]], "crop": [0, 8, 184, 162]}],
     ["Put a dot on this side. Say 1.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26]], "crop": [0, 8, 184, 162]}],
-    ["Go round. Put one dot on each side. Count on.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["dot", 146.0, 113.0, "r"], ["t", 121.3, 105.0, "2", "r", 26], ["dot", 92.0, 152.0, "r"], ["t", 92.0, 126.0, "3", "r", 26], ["t", 62.7, 105.0, "?", "r", 17]], "crop": [0, 8, 184, 162]}],
+    ["Go around. Put one dot on each side. Count on.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["dot", 146.0, 113.0, "r"], ["t", 121.3, 105.0, "2", "r", 26], ["dot", 92.0, 152.0, "r"], ["t", 92.0, 126.0, "3", "r", 26], ["t", 62.7, 105.0, "?", "r", 17]], "crop": [0, 8, 184, 162]}],
     ["So keep going to the start. Write how many sides.", {"k": "own", "marks": [["dot", 125.0, 50.0, "r"], ["t", 109.8, 71.1, "1", "r", 26], ["dot", 146.0, 113.0, "r"], ["t", 121.3, 105.0, "2", "r", 26], ["dot", 92.0, 152.0, "r"], ["t", 92.0, 126.0, "3", "r", 26], ["t", 62.7, 105.0, "?", "r", 17]], "crop": [0, 8, 184, 162]}]
    ],
    "write": [
@@ -460,7 +460,7 @@
    "fp": "5593pn",
    "see": [
     ["Look at the shape. The red line is one side.", {"k": "own", "marks": [["line", 92, 26, 158, 136, "r"]], "crop": [0, 8, 184, 146]}],
-    ["Go round. Put a dot on each side. How many sides?", {"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["t", 92.0, 112.0, "?", "r", 17]], "crop": [0, 8, 184, 146]}],
+    ["Go around. Put a dot on each side. How many sides?", {"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["t", 92.0, 112.0, "?", "r", 17]], "crop": [0, 8, 184, 146]}],
     ["1, 2, 3. It has 3 sides. All the sides are straight.", {"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["dot", 92.0, 136.0, "r"], ["t", 92.0, 112.0, "2", "r", 26], ["dot", 59.0, 81.0, "r"], ["t", 80.0, 92.7, "3", "r", 26]], "crop": [0, 8, 184, 146]}],
     ["So find the name for 3 sides. Write the name.", [{"k": "own", "marks": [["dot", 125.0, 81.0, "r"], ["t", 104.0, 92.7, "1", "r", 26], ["dot", 92.0, 136.0, "r"], ["t", 92.0, 112.0, "2", "r", 26], ["dot", 59.0, 81.0, "r"], ["t", 80.0, 92.7, "3", "r", 26]], "crop": [0, 8, 184, 146], "h": 190}, {"k": "cards", "items": ["triangle", "square", "pentagon"]}]]
    ]
