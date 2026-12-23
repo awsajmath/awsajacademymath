@@ -21424,7 +21424,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const cfwTk = (f, c) => ({ w: f.w || '', n: String(f.n), d: String(f.d), col: c, dcol: c });
   const cfwWord = x => CF_W[x] || CF_W[x.replace(/s$/, '')] || 0;
   function cfwPic(C, S) {
-    const W = 660, NB = C.prs.reduce((a, p) => a + p.fs.length, 0), anyW = C.prs.some((p, j) => (S.full[j] ? p.fs : p.fd).some(f => f.w)), LW = anyW ? 100 : 72, RC = C.rc ? 112 : 24, BW = W - LW - RC, BH = NB > 3 ? 44 : 52, GAP = NB > 3 ? 20 : 24;
+    const W = 660, NB = C.prs.reduce((a, p) => a + p.fs.length, 0), anyW = C.prs.some((p, j) => (S.full[j] ? p.fs : p.fd).some(f => f.w)), LW = anyW ? 100 : 72, RC = C.rc ? 124 : 24, BW = W - LW - RC, BH = NB > 3 ? 44 : 52, GAP = NB > 3 ? 20 : 24;
     let o = '', top = '', y = 12, i9 = 0; const Y = {}, jobs = [], at = (b, h) => { top += b == null ? h : fdpAt(b, h); };
     if (C.kit && !anyW && C.prs[0].fd.every(f => f.n <= f.d)) { o += `<rect x="${LW}" y="${y}" width="${BW}" height="38" rx="4" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(LW + BW / 2, y + 20, '1 whole', { size: 20 }); y += 38 + 14; }
     C.prs.forEach((p, j) => { const fs = S.full[j] ? p.fs : p.fd, u = Math.max(1, ...fs.map(f => Math.ceil(cfV(f) - 1e-9))); if (j) { if (!S.b[j].every(b => b.hid)) o += `<line x1="20" x2="640" y1="${y - GAP / 2 + 2}" y2="${y - GAP / 2 + 2}" stroke="#D9D2C3" stroke-width="2" stroke-dasharray="8 6"/>`; y += 8; }
@@ -21453,7 +21453,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
           ps.forEach(c => { let h = ''; for (let e = 1; e < k; e++) h += `<line x1="${X(c + e).toFixed(1)}" x2="${X(c + e).toFixed(1)}" y1="${y}" y2="${y + BH}" stroke="${CFW_N}" stroke-width="${thin ? 1.4 : 2.2}" stroke-dasharray="6 4"/>`; const t = each ? nx() : t0; lines += t == null ? h : fdpAt(t, h); if (each) G(t, X(c), k * cw); }); } }
       else if (n9.split) { const t = nx(); G(t, LW, sh * cw); }
       o += lines;
-      const rx = LW + BW + 12;
+      const rx = LW + BW + 24;   // past the ring round the chosen bar
       if (b.conv) { const t = n9.conv ? nx() : null, h = txt(rx, y + BH / 2 + 1, '=', { size: 25, anchor: 'start' }) + txt(rx + 22, y + BH / 2 + 1, b.conv, { size: 25, anchor: 'start', fill: CFW_N, w: 800 }); at(t, h); if (t != null) G(t, LW, sh * cw); }
       else if (b.den) { const t = n9.den ? nx() : null; at(t, txt(rx, y + BH / 2 + 1, `${per} parts`, { size: 23, anchor: 'start', fill: CFW_N, w: 700 })); if (t != null) G(t, LW, u > 1 ? WW : BW); }
       if (b.wh) for (let w = 0; w < f.w; w++) { const t = n9.wh ? nx() : null; at(t, txt(LW + (w + .5) * WW, y + BH / 2 + 1, w + 1, { size: 30, w: 800, fill: '#1C2A3A' })); if (t != null) G(t, LW + w * WW, WW); }
@@ -21480,7 +21480,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const F = [...t.matchAll(/(?:(\d+) )?(\d+)\/(\d+)/g)].map(m => ({ w: +(m[1] || 0), n: +m[2], d: +m[3] })), hit = C.prs.map(p => F.some(f => p.fs.some(g => cfSame(f, g)) || p.fd.some(g => cfSame(f, g)))), js = C.prs.map((_, j) => j).filter(j => !hit.some(Boolean) || hit[j]), bs = js.flatMap(j => S.b[j]).filter(b => !b.hid), dOf = b => { for (let j = 0; j < S.b.length; j++) { const i = S.b[j].indexOf(b); if (i >= 0) return C.prs[j].fd[i]; } }, all2 = S.b.flat().filter(b => !b.hid);
       const by = f => { S.ord = C.prs.flatMap((p, j) => p.fs.map((g, i) => [j, i, f(p.fd[i], g)])).sort((a, b) => a[2] - b[2]); };
       if (!o.write && /^(?:So .*Then do the same|Do the same for|Compare \S+(?: \S+)? and )/.test(t) && C.prs[1] && S.b[1][0].hid) { S.b[1].forEach((b, i) => { b.hid = false; b.stage = 2; b.sub = C.prs[1].sub ? C.prs[1].sub[i] : 1; }); S.full[1] = false; mark(S.b[1], 'shade'); continue; }
-      if (draws.test(t)) { const sh = /Shade/.test(t); bs.forEach(b => { b.stage = sh ? 2 : /\bparts\b/.test(t) ? 1 : 0; }); mark(bs, sh ? 'shade' : 'box'); continue; }
+      if (draws.test(t)) { const sh = /Shade/.test(t) || !all.some(x => /Shade/.test(x)) && /\bparts\b/.test(t); bs.forEach(b => { b.stage = sh ? 2 : /\bparts\b/.test(t) ? 1 : 0; }); mark(bs, sh ? 'shade' : 'box'); continue; }
       if (/^Split/.test(t) && bs.every(b => b.stage < 1)) { bs.forEach(b => { b.stage = 1; }); mark(bs, 'box'); continue; }
       if (/^Shade/.test(t) && bs.some(b => b.stage < 2)) { bs.forEach(b => { b.stage = 2; }); mark(bs, 'shade'); continue; }
       let did = false; const cmp0 = CMP.test(t) && !/^Make the numerators/.test(t) || /Now both bars have/.test(t);
