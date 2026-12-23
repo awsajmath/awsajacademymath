@@ -2,7 +2,7 @@
    node lessons/_kit/handoff/team/tests/tryit_measure_test.js [port] ; ONLY=<tool,tool> ; SIZE=820x1180 for the upright tablet ;
    ROWS=file.json: other rows [lesson, problem, kind, tool] ; SHOT=dir: a picture of every stop. Needs a server at the repo root.
    Real problems, the real way in, real taps: every step wrong first ("Not yet", the hint does not say the answer), then right
-   ("Right!"), to the last step. In a move the place to touch is on top and big (48 px; a clock is touched in 12 slices, from its
+   ("Right!"), to the last step. In a move the place to touch is on top and big (48 px; 32 px in the ruler's low window on an upright iPad; a clock is touched in 12 slices, from its
    middle to past its rim), and Check does not pass before it is done.
    No page errors, the card is not cut off. S.cm (tk/scale.js, AwsajTry) says which taps finish a move. */
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright'), fs = require('fs');
@@ -84,7 +84,7 @@ const S = {
     ['g1-compare-volume-and-capacity', 'pre-1', 'compare tap'],
     ['g1-compare-volume-and-capacity', 'ido-1', 'compare tap'],
     ['g1-compare-volume-and-capacity', 'ido-2', 'pour to compare tap'],
-    ['g1-compare-volume-and-capacity', 'youdo-2', 'pour to compare tap'],
+    ['pk-compare-capacity-spring', 'youdo-0', 'pour to compare tap'],
     ['k-compare-volume', 'youdo-3', 'pour cups in tap'],
     ['k-full-and-empty', 'youdo-7', 'pour cups in tap'],
     ['k-compare-volume', 'youdo-5', 'order'],
@@ -169,7 +169,7 @@ const S = {
         await shot(t.move ? 'm' : 'q');
         if (t.move && t.cm && ['pick', 'step', 'bank'].includes(t.cm.t)) {
           moves++; await fill(t.slots, true); let z = await check(); if (z.done) { er(`step ${t.k + 1}: Check passed with no move`); break; } if (!z.msg) er(`step ${t.k + 1}: no hint`);
-          const m = t.cm, tap = async a => { const q = await place(String(a)); if (!q || !q[3]) { er(`step ${t.k + 1}: ${q ? 'the place to touch is covered' : 'no place to touch'} (${a})`); return false; } if (q[2] < (K === 'clock' && m.t === 'pick' ? 24 : 48)) er(`step ${t.k + 1}: a touch place of ${q[2]} px (${a})`); await p.mouse.click(q[0], q[1]); await p.waitForTimeout(40); return true; };
+          const m = t.cm, tap = async a => { const q = await place(String(a)); if (!q || !q[3]) { er(`step ${t.k + 1}: ${q ? 'the place to touch is covered' : 'no place to touch'} (${a})`); return false; } if (q[2] < (K === 'clock' && m.t === 'pick' ? 24 : K === 'ruler' && w < 900 ? 32 : 48)) er(`step ${t.k + 1}: a touch place of ${q[2]} px (${a})`); await p.mouse.click(q[0], q[1]); await p.waitForTimeout(40); return true; };
           let ok = true;
           if (m.t === 'step' && m.want < m.v) { for (let j = m.v; j > m.want - 1 && j > m.min && ok; j--) ok = await tap('-'); if (ok && m.min < m.want) { z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: one too many was taken`); await shot('w'); ok = await tap('+'); } }
           else if (m.t === 'step') { for (let j = m.v; j < m.want + 1 && j < m.max && ok; j++) ok = await tap('+'); if (ok && m.max > m.want) { z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: one too many was taken`); await shot('w'); ok = await tap('-'); } }

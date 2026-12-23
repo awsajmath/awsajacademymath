@@ -52,12 +52,19 @@
       c.taps(ctx, a => { if (a === '-') m.on.pop(); else m.on.push(+a); });
     } else {
       // the buttons stand beside the picture, or under it: where the picture stays bigger. At least 60 px high
-      const w = V.width, h = V.height, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, rw = rm.w > 0 ? rm.w : 420, rh = rm.h > 0 ? rm.h : 300, ks = Math.min((rw - 150) / w, rh / h), ku = Math.min(rw / w, (rh - 74) / h), side = ks > ku, k = Math.max(0.12, Math.max(ks, ku)), long = (t.plus || '+').length > 2;
-      const bw = side ? 66 / k : Math.min(150 / k, w * 0.45), bh = side ? 84 / k : 62 / k, W1 = side ? w + 2 * (bw + 8 / k) : w, H1 = side ? h : h + bh + 12 / k, X = side ? V.x - bw - 8 / k : V.x, y = side ? V.y + (h - bh) / 2 : V.y + h + 6 / k, fs = (long ? 24 : 50) / k, xl = side ? X + 3 / k : V.x + w * 0.03, xr = side ? X + W1 - bw - 3 / k : V.x + w * 0.97 - bw;
-      g = (m.v < m.max ? c.hit('+', xr, y, bw, bh, { t: esc(t.plus || '+'), fs, r: 14 / k, l: t.plusL || 'Put 1 more' }) : '') + (m.v > m.min ? c.hit('-', xl, y, bw, bh, { t: esc(t.minus || '−'), fs, r: 14 / k, back: 1, l: t.minusL || 'Take 1 away' }) : '');
-      g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
-      svg.setAttribute('viewBox', `${X} ${V.y} ${W1} ${H1}`); svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`); size(ctx, W1, H1);
-      c.taps(ctx, a => { if (a === '+') m.v++; else m.v--; });
+      const w = V.width, h = V.height, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, rw = rm.w > 0 ? rm.w : 420, rh = rm.h > 0 ? rm.h : 300, ks = Math.min((rw - 150) / w, rh / h), ku = Math.min(rw / w, (rh - 74) / h), long = (t.plus || '+').length > 2, vy = V.y, vx = V.x;
+      const put = (side, k, mh) => {
+        const bw = side ? 66 / k : Math.min(150 / k, w * 0.45), bh = side ? Math.min(84, mh || 84) / k : 62 / k, h0 = side ? Math.max(h, bh + 6 / k) : h, W1 = side ? w + 2 * (bw + 8 / k) : w, H1 = side ? h0 : h + bh + 12 / k, X = side ? vx - bw - 8 / k : vx, Y1 = vy - (h0 - h) / 2, y = side ? Y1 + (h0 - bh) / 2 : vy + h + 6 / k, fs = (long ? 24 : 50) / k, xl = side ? X + 3 / k : vx + w * 0.03, xr = side ? X + W1 - bw - 3 / k : vx + w * 0.97 - bw;
+        g = (m.v < m.max ? c.hit('+', xr, y, bw, bh, { t: esc(t.plus || '+'), fs, r: 14 / k, l: t.plusL || 'Put 1 more' }) : '') + (m.v > m.min ? c.hit('-', xl, y, bw, bh, { t: esc(t.minus || '−'), fs, r: 14 / k, back: 1, l: t.minusL || 'Take 1 away' }) : '');
+        g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
+        svg.querySelectorAll('[data-tryg]').forEach(e => e.remove()); svg.setAttribute('viewBox', `${X} ${Y1} ${W1} ${H1}`); svg.insertAdjacentHTML('beforeend', `<g data-tryg="1">${g}</g>`); size(ctx, W1, H1);
+        const M = svg.getScreenCTM(), a = M && M.a > 0 ? M.a : k; return { px: Math.min(bw, bh) * a, H: H1 * a }; };
+      // the card can leave less room than it looks: draw it again at the size it really has
+      const go = () => c.taps(ctx, a => { if (a === '+') m.v++; else m.v--; }), scl = () => { const M = svg.getScreenCTM(); return M ? M.a : 0; }; let tries = 0, zk = 0;
+      const again = () => { let z = null, a0 = scl(), r = svg.querySelector('[data-tryg] rect'); if (!r || !a0) return; z = { px: Math.min(+r.getAttribute('width'), +r.getAttribute('height')) * a0, H: svg.viewBox.baseVal.height * a0 }; for (let i = 0; i < 3 && z.px < 50; i++) { const H = z.H - 2, a = Math.min((rw - 150) / w, H / h), b = Math.min(rw / w, (H - 74) / h); z = put(a >= b, Math.max(0.05, a, b), H); zk = 1; } if (zk) go(); };
+      put(ks > ku, Math.max(0.05, ks, ku)); again(); go();
+      // the card grows (a hint, Show this step): fit the buttons again
+      if (ctx._tryRO) ctx._tryRO.disconnect(); if (window.ResizeObserver) { const ro = ctx._tryRO = new ResizeObserver(() => { if (!svg.isConnected) return ro.disconnect(); if (tries++ < 8) requestAnimationFrame(() => svg.isConnected && again()); }); ro.observe(svg); if (svg.parentElement) ro.observe(svg.parentElement); }
     }
     ctx._dmp = null; return true;
   }
