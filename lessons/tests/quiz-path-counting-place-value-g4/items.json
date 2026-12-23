@@ -39,6 +39,11 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "g3-thousands",
+       "id": "G3_Thousands",
+       "title": "Thousands"
+      },
+      {
        "slug": "g4-numbers-to-10000",
        "id": "G4_Numbers_to_10000",
        "title": "Numbers to 10,000"
@@ -47,11 +52,6 @@
        "slug": "g4-numbers-to-100000",
        "id": "G4_Numbers_to_100000",
        "title": "Numbers to 100,000"
-      },
-      {
-       "slug": "g4-numbers-to-1000000",
-       "id": "G4_Numbers_to_1000000",
-       "title": "Numbers to 1,000,000"
       }
      ],
      "gate": {
@@ -60,13 +60,13 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W01 3",
+        "where": "quiz-path-counting-place-value-g4 W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W01 4",
+        "where": "quiz-path-counting-place-value-g4 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -84,12 +84,113 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 6
+      "layout_warn": 7
      },
      "items": [
       {
        "id": "quiz-path-counting-place-value-g4-w01-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.A.2"
+       ],
+       "prompt": "Count back in 1,000s.",
+       "form_prompt": "Count back in 1,000s. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7,000; 6,000; 5,000",
+       "accept": [
+        "7,000; 6,000; 5,000",
+        "7000; 6000; 5000",
+        "7,000, 6,000, 5,000"
+       ],
+       "paper_answer": "7,000",
+       "answer_full": "7,000 · 6,000 · 5,000",
+       "points": 1,
+       "help": "Count back in 1,000s.",
+       "read_aloud": "Count back in 1,000s.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Thousands",
+        "title": "Thousands",
+        "url": "/lessons/g3-thousands/",
+        "slug": "g3-thousands",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.A.2"
+       ],
+       "prompt": "Each cube is 1,000. What number is shown?",
+       "form_prompt": "Each cube is 1,000. What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,000",
+       "accept": [
+        "3,000",
+        "3000"
+       ],
+       "paper_answer": "3,000",
+       "answer_full": "3,000",
+       "points": 1,
+       "help": "Each cube is 1,000. What number is shown? What number is missing in box?",
+       "read_aloud": "Each cube is 1,000. What number is shown? What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Thousands",
+        "title": "Thousands",
+        "url": "/lessons/g3-thousands/",
+        "slug": "g3-thousands",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "thousands"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w01-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -137,8 +238,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w01-2",
-       "n": 2,
+       "id": "quiz-path-counting-place-value-g4-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -192,8 +293,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w01-3",
-       "n": 3,
+       "id": "quiz-path-counting-place-value-g4-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -244,8 +345,8 @@
        "multi": true
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w01-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g4-w01-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -288,10 +389,89 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g4/w02.pdf",
+     "key": "quiz-path-counting-place-value-g4/w02-key.pdf",
+     "html": "quiz-path-counting-place-value-g4/w02.html",
+     "key_html": "quiz-path-counting-place-value-g4/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-numbers-to-1000000",
+       "id": "G4_Numbers_to_1000000",
+       "title": "Numbers to 1,000,000"
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w01-5",
-       "n": 5,
+       "slug": "g4-read-and-write-numbers-to-1000000",
+       "id": "G4_Read_and_write_numbers_to_1000000",
+       "title": "Read and write numbers to 1,000,000"
+      },
+      {
+       "slug": "g4-partition-numbers-to-1000000",
+       "id": "G4_Partition_numbers_to_1000000",
+       "title": "Partition numbers to 1,000,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g4-w02-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -318,15 +498,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w01.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-counting-place-value-g4/w02.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "slug": "g4-numbers-to-1000000",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "Exit ticket 2",
         "helper": "pvc"
        },
@@ -339,8 +519,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w01-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-g4-w02-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -367,15 +547,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w01.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-counting-place-value-g4/w02.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g4-numbers-to-1000000/",
         "slug": "g4-numbers-to-1000000",
-        "week": "Week 1",
+        "week": "Week 2",
         "problem": "You Do 1",
         "helper": "pvc"
        },
@@ -386,65 +566,10 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w02": {
-     "name": "Week 2 quiz",
-     "week": 2,
-     "unit_week": 2,
-     "block": null,
-     "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g4/w02.pdf",
-     "key": "quiz-path-counting-place-value-g4/w02-key.pdf",
-     "html": "quiz-path-counting-place-value-g4/w02.html",
-     "key_html": "quiz-path-counting-place-value-g4/w02-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g4-read-and-write-numbers-to-1000000",
-       "id": "G4_Read_and_write_numbers_to_1000000",
-       "title": "Read and write numbers to 1,000,000"
       },
       {
-       "slug": "g4-powers-of-10",
-       "id": "G4_Powers_of_10",
-       "title": "Powers of 10"
-      },
-      {
-       "slug": "g4-10-100-1000-10000-100000-more-or-less",
-       "id": "G4_10_100_1000_10000_100000_more_or_less",
-       "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 2,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W02 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W02 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 3
-     },
-     "items": [
-      {
-       "id": "quiz-path-counting-place-value-g4-w02-1",
-       "n": 1,
+       "id": "quiz-path-counting-place-value-g4-w02-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -496,8 +621,8 @@
        "multi": true
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w02-2",
-       "n": 2,
+       "id": "quiz-path-counting-place-value-g4-w02-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -541,7 +666,261 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w02-3",
+       "id": "quiz-path-counting-place-value-g4-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Partition 438,390.",
+       "form_prompt": "Partition 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "400,000; 30,000; 8,000; 300; 90",
+       "accept": [
+        "400,000; 30,000; 8,000; 300; 90",
+        "400000; 30000; 8000; 300; 90",
+        "400,000, 30,000, 8,000, 300, 90",
+        "400000, 30000, 8000, 300, 90",
+        "400,000 + 30,000 + 8,000 + 300 + 90",
+        "400000 + 30000 + 8000 + 300 + 90"
+       ],
+       "paper_answer": "400,000 + 30,000 + 8,000 + 300 + 90",
+       "answer_full": "400,000 + 30,000 + 8,000 + 300 + 90",
+       "points": 1,
+       "help": "Partition 438,390. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Partition 438,390. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "438,390 = ___ + ___ + ___ + ___ + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "slug": "g4-partition-numbers-to-1000000",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. 674,000 = 500,000 + ___ + 4,000",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "170,000",
+       "accept": [
+        "170,000"
+       ],
+       "paper_answer": "170,000",
+       "answer_full": "170,000",
+       "points": 1,
+       "help": "Complete the part-whole model.",
+       "read_aloud": "Complete the part-whole model.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "slug": "g4-partition-numbers-to-1000000",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g4/w03.pdf",
+     "key": "quiz-path-counting-place-value-g4/w03-key.pdf",
+     "html": "quiz-path-counting-place-value-g4/w03.html",
+     "key_html": "quiz-path-counting-place-value-g4/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+       "id": "G4_Place_value_10_times_and_one_tenth",
+       "title": "Place value: 10 times and one tenth of a digit's value"
+      },
+      {
+       "slug": "g4-powers-of-10",
+       "id": "G4_Powers_of_10",
+       "title": "Powers of 10"
+      },
+      {
+       "slug": "g4-10-100-1000-10000-100000-more-or-less",
+       "id": "G4_10_100_1000_10000_100000_more_or_less",
+       "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 2,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g4 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g4-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Complete the chain.",
+       "form_prompt": "Complete the chain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "300, 3,000",
+       "answer_full": "300, 3,000",
+       "points": 1,
+       "help": "Complete the chain.",
+       "read_aloud": "Complete the chain.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+        "week": "Week 3",
+        "problem": "You Do 10",
+        "helper": "chain"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it.",
+       "form_prompt": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "4,179",
+        "6,412",
+        "1,354"
+       ],
+       "answer": "6,412",
+       "accept": [
+        "6,412",
+        "6412"
+       ],
+       "paper_answer": "6,412",
+       "answer_full": "6,412 (its 4 is 400, 10 times 40)",
+       "points": 1,
+       "help": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it. Is it 4,179, 6,412 or 1,354?",
+       "read_aloud": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it. Is it 4,179, 6,412 or 1,354?",
+       "model_boxes": false,
+       "answer_line": "4,179 6,412 1,354",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+        "week": "Week 3",
+        "problem": "You Do 8",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w03-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -581,7 +960,7 @@
         "title": "Powers of 10",
         "url": "/lessons/g4-powers-of-10/",
         "slug": "g4-powers-of-10",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -600,7 +979,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w02-4",
+       "id": "quiz-path-counting-place-value-g4-w03-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -640,7 +1019,7 @@
         "title": "Powers of 10",
         "url": "/lessons/g4-powers-of-10/",
         "slug": "g4-powers-of-10",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -659,7 +1038,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w02-5",
+       "id": "quiz-path-counting-place-value-g4-w03-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -692,7 +1071,7 @@
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
         "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
         "slug": "g4-10-100-1000-10000-100000-more-or-less",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -711,7 +1090,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w02-6",
+       "id": "quiz-path-counting-place-value-g4-w03-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -740,7 +1119,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w02.html",
+        "html": "quiz-path-counting-place-value-g4/w03.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -748,7 +1127,7 @@
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
         "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
         "slug": "g4-10-100-1000-10000-100000-more-or-less",
-        "week": "Week 2",
+        "week": "Week 3",
         "problem": "You Do 4",
         "helper": "pvchart"
        },
@@ -766,16 +1145,16 @@
       }
      ]
     },
-    "w03": {
-     "name": "Week 3 quiz",
-     "week": 3,
-     "unit_week": 3,
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
      "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g4/w03.pdf",
-     "key": "quiz-path-counting-place-value-g4/w03-key.pdf",
-     "html": "quiz-path-counting-place-value-g4/w03.html",
-     "key_html": "quiz-path-counting-place-value-g4/w03-key.html",
+     "paper": "quiz-path-counting-place-value-g4/w04.pdf",
+     "key": "quiz-path-counting-place-value-g4/w04-key.pdf",
+     "html": "quiz-path-counting-place-value-g4/w04.html",
+     "key_html": "quiz-path-counting-place-value-g4/w04-key.html",
      "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
@@ -783,14 +1162,14 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-partition-numbers-to-1000000",
-       "id": "G4_Partition_numbers_to_1000000",
-       "title": "Partition numbers to 1,000,000"
-      },
-      {
        "slug": "g4-number-line-to-1000000",
        "id": "G4_Number_line_to_1000000",
        "title": "Number line to 1,000,000"
+      },
+      {
+       "slug": "g4-compare-and-order-numbers-to-100000",
+       "id": "G4_Compare_and_order_numbers_to_100000",
+       "title": "Compare and order numbers to 100,000"
       },
       {
        "slug": "g4-compare-and-order-numbers-to-1000000",
@@ -804,134 +1183,36 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W03 1",
+        "where": "quiz-path-counting-place-value-g4 W04 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W03 2",
+        "where": "quiz-path-counting-place-value-g4 W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W03 5",
+        "where": "quiz-path-counting-place-value-g4 W04 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W03 6",
+        "where": "quiz-path-counting-place-value-g4 W04 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-g4-w03-1",
+       "id": "quiz-path-counting-place-value-g4-w04-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.2"
-       ],
-       "prompt": "Partition 438,390.",
-       "form_prompt": "Partition 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "400,000; 30,000; 8,000; 300; 90",
-       "accept": [
-        "400,000; 30,000; 8,000; 300; 90",
-        "400000; 30000; 8000; 300; 90",
-        "400,000, 30,000, 8,000, 300, 90",
-        "400000, 30000, 8000, 300, 90",
-        "400,000 + 30,000 + 8,000 + 300 + 90",
-        "400000 + 30000 + 8000 + 300 + 90"
-       ],
-       "paper_answer": "400,000 + 30,000 + 8,000 + 300 + 90",
-       "answer_full": "400,000 + 30,000 + 8,000 + 300 + 90",
-       "points": 1,
-       "help": "Partition 438,390. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "Partition 438,390. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "438,390 = ___ + ___ + ___ + ___ + ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
-        "url": "/lessons/g4-partition-numbers-to-1000000/",
-        "slug": "g4-partition-numbers-to-1000000",
-        "week": "Week 3",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g4-w03-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.2"
-       ],
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. 674,000 = 500,000 + ___ + 4,000",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "170,000",
-       "accept": [
-        "170,000"
-       ],
-       "paper_answer": "170,000",
-       "answer_full": "170,000",
-       "points": 1,
-       "help": "Complete the part-whole model.",
-       "read_aloud": "Complete the part-whole model.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w03.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G4_Partition_numbers_to_1000000",
-        "title": "Partition numbers to 1,000,000",
-        "url": "/lessons/g4-partition-numbers-to-1000000/",
-        "slug": "g4-partition-numbers-to-1000000",
-        "week": "Week 3",
-        "problem": "You Do 6",
-        "helper": "pw"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g4-w03-3",
-       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -958,15 +1239,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w03.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-counting-place-value-g4/w04.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
         "slug": "g4-number-line-to-1000000",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 2",
         "helper": "nl"
        },
@@ -981,8 +1262,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w03-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g4-w04-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1009,15 +1290,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-counting-place-value-g4/w04.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
         "slug": "g4-number-line-to-1000000",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "You Do 2",
         "helper": "nl"
        },
@@ -1032,15 +1313,15 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w03-5",
-       "n": 5,
+       "id": "quiz-path-counting-place-value-g4-w04-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
         "4.NBT.A.2"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 365,008 ___ 356,008",
+       "form_prompt": "Write <, > or =. 418,532 ___ 418,352",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -1051,25 +1332,22 @@
        "paper_answer": ">",
        "answer_full": ">",
        "points": 1,
-       "help": "Write <, > or =. Which sign goes between 365,008 and 356,008: greater than, less than or equal to?",
-       "read_aloud": "Write <, > or =. Which sign goes between 365,008 and 356,008: greater than, less than or equal to?",
+       "help": "Write <, > or =. Which sign goes between 418,532 and 418,352: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 418,532 and 418,352: greater than, less than or equal to?",
        "model_boxes": false,
-       "answer_line": "365,008 ___ 356,008",
+       "answer_line": "418,532 ___ 418,352",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w03.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Compare_and_order_numbers_to_1000000",
-        "title": "Compare and order numbers to 1,000,000",
-        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
-        "slug": "g4-compare-and-order-numbers-to-1000000",
-        "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "pvt"
+        "id": "G4_Compare_and_order_numbers_to_100000",
+        "title": "Compare and order numbers to 100,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
+        "slug": "g4-compare-and-order-numbers-to-100000",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1080,8 +1358,57 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w03-6",
-       "n": 6,
+       "id": "quiz-path-counting-place-value-g4-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. 90,000 · 9,000 · 972 · 908 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "908; 972; 9,000; 90,000",
+       "accept": [
+        "908; 972; 9,000; 90,000",
+        "908, 972, 9,000, 90,000",
+        "908; 972; 9000; 90000",
+        "908, 972, 9000, 90000"
+       ],
+       "paper_answer": "908, 972, 9,000, 90,000",
+       "answer_full": "908, 972, 9,000, 90,000",
+       "points": 1,
+       "help": "Order from smallest to greatest. Is it 90,000, 9,000, 972 or 908?",
+       "read_aloud": "Order from smallest to greatest. Is it 90,000, 9,000, 972 or 908?",
+       "model_boxes": false,
+       "answer_line": "90,000 9,000 972 908 ___ , ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_100000",
+        "title": "Compare and order numbers to 100,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
+        "slug": "g4-compare-and-order-numbers-to-100000",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w04-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1113,8 +1440,54 @@
         "title": "Compare and order numbers to 1,000,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
         "slug": "g4-compare-and-order-numbers-to-1000000",
-        "week": "Week 3",
+        "week": "Week 4",
         "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 52,400 (a) ___ 52,040 8,999 (b) ___ 10,000 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": ">; <",
+       "accept": [
+        ">; <",
+        ">, <"
+       ],
+       "paper_answer": ">; <",
+       "answer_full": ">; <",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 52,400 and 52,040: greater than, less than or equal to? Which sign goes between 8,999 and 10,000: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 52,400 and 52,040: greater than, less than or equal to? Which sign goes between 8,999 and 10,000: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "52,400 ___ 52,040 8,999 ___ 10,000",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "slug": "g4-compare-and-order-numbers-to-1000000",
+        "week": "Week 4",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1127,20 +1500,20 @@
       }
      ]
     },
-    "w04": {
-     "name": "Week 4 quiz",
-     "week": 4,
-     "unit_week": 4,
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
      "block": null,
      "subtitle": "Counting and place value pathway · review day",
-     "paper": "quiz-path-counting-place-value-g4/w04.pdf",
-     "key": "quiz-path-counting-place-value-g4/w04-key.pdf",
-     "html": "quiz-path-counting-place-value-g4/w04.html",
-     "key_html": "quiz-path-counting-place-value-g4/w04-key.html",
-     "pages": 2,
+     "paper": "quiz-path-counting-place-value-g4/w05.pdf",
+     "key": "quiz-path-counting-place-value-g4/w05-key.pdf",
+     "html": "quiz-path-counting-place-value-g4/w05.html",
+     "key_html": "quiz-path-counting-place-value-g4/w05-key.html",
+     "pages": 3,
      "minutes": 12,
      "merged_weeks": [
-      5
+      6
      ],
      "sampled_out": [],
      "left_out": [],
@@ -1151,14 +1524,14 @@
        "title": "Round to the nearest 10, 100 or 1,000"
       },
       {
+       "slug": "g4-round-within-100000",
+       "id": "G4_Round_within_100000",
+       "title": "Round within 100,000"
+      },
+      {
        "slug": "g4-round-within-1000000",
        "id": "G4_Round_within_1000000",
        "title": "Round within 1,000,000"
-      },
-      {
-       "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-       "id": "G4_Place_value_10_times_and_one_tenth",
-       "title": "Place value: 10 times and one tenth of a digit's value"
       },
       {
        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
@@ -1168,57 +1541,45 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04",
+        "where": "quiz-path-counting-place-value-g4 W05",
         "rule": "count",
         "msg": "8 questions (pathway: 6)"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04 3",
+        "where": "quiz-path-counting-place-value-g4 W05 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04 4",
+        "where": "quiz-path-counting-place-value-g4 W05 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04 5",
+        "where": "quiz-path-counting-place-value-g4 W05 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-counting-place-value-g4 W04 8",
+        "where": "quiz-path-counting-place-value-g4 W05 8",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
-       "id": "quiz-path-counting-place-value-g4-w04-1",
+       "id": "quiz-path-counting-place-value-g4-w05-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -1245,7 +1606,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w04.html",
+        "html": "quiz-path-counting-place-value-g4/w05.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -1253,7 +1614,7 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "slug": "g4-round-to-the-nearest-10-100-or-1000",
-        "week": "Week 4",
+        "week": "Week 5",
         "problem": "You Do 1",
         "helper": "rline"
        },
@@ -1270,7 +1631,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w04-2",
+       "id": "quiz-path-counting-place-value-g4-w05-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -1304,7 +1665,7 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "slug": "g4-round-to-the-nearest-10-100-or-1000",
-        "week": "Week 4",
+        "week": "Week 5",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1321,8 +1682,116 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w04-3",
+       "id": "quiz-path-counting-place-value-g4-w05-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "prompt": "Round 36,830 to the nearest 10,000.",
+       "form_prompt": "Round 36,830 to the nearest 10,000. It is closer to (a) ___ . It rounds to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40,000; 40,000",
+       "accept": [
+        "40,000; 40,000",
+        "40000; 40000",
+        "40,000, 40,000"
+       ],
+       "paper_answer": "40,000",
+       "answer_full": "40,000; 40,000",
+       "points": 1,
+       "help": "Round 36,830 to the nearest 10,000.",
+       "read_aloud": "Round 36,830 to the nearest 10,000.",
+       "model_boxes": false,
+       "answer_line": "It is closer to ___ . It rounds to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Round_within_100000",
+        "title": "Round within 100,000",
+        "url": "/lessons/g4-round-within-100000/",
+        "slug": "g4-round-within-100000",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": "RL"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "46830": "36830",
+        "40000": "30000",
+        "50000": "40000"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "prompt": "Round 42,442 to the nearest 10,000.",
+       "form_prompt": "Round 42,442 to the nearest 10,000. It is closer to (a) ___ . It rounds to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40,000; 40,000",
+       "accept": [
+        "40,000; 40,000",
+        "40000; 40000",
+        "40,000, 40,000"
+       ],
+       "paper_answer": "40,000",
+       "answer_full": "40,000; 40,000",
+       "points": 1,
+       "help": "Round 42,442 to the nearest 10,000.",
+       "read_aloud": "Round 42,442 to the nearest 10,000.",
+       "model_boxes": false,
+       "answer_line": "It is closer to ___ . It rounds to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g4/w05.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Round_within_100000",
+        "title": "Round within 100,000",
+        "url": "/lessons/g4-round-within-100000/",
+        "slug": "g4-round-within-100000",
+        "week": "Week 5",
+        "problem": "You Do 1",
+        "helper": "RL"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "32442": "42442",
+        "30000": "40000",
+        "40000": "50000"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g4-w05-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1349,15 +1818,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w04.html",
-        "cell": "youdo-2"
+        "html": "quiz-path-counting-place-value-g4/w05.html",
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
         "slug": "g4-round-within-1000000",
-        "week": "Week 4",
+        "week": "Week 5",
         "problem": "You Do 1",
         "helper": "RL"
        },
@@ -1370,8 +1839,8 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w04-4",
-       "n": 4,
+       "id": "quiz-path-counting-place-value-g4-w05-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1404,7 +1873,7 @@
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
         "slug": "g4-round-within-1000000",
-        "week": "Week 4",
+        "week": "Week 5",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1417,108 +1886,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w04-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
-       "prompt": "Complete the chain.",
-       "form_prompt": "Complete the chain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "300, 3,000",
-       "answer_full": "300, 3,000",
-       "points": 1,
-       "help": "Complete the chain.",
-       "read_aloud": "Complete the chain.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G4_Place_value_10_times_and_one_tenth",
-        "title": "Place value: 10 times and one tenth of a digit's value",
-        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
-        "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-        "week": "Week 4",
-        "problem": "You Do 10",
-        "helper": "chain"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g4-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
-       "prompt": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it.",
-       "form_prompt": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "4,179",
-        "6,412",
-        "1,354"
-       ],
-       "answer": "6,412",
-       "accept": [
-        "6,412",
-        "6412"
-       ],
-       "paper_answer": "6,412",
-       "answer_full": "6,412 (its 4 is 400, 10 times 40)",
-       "points": 1,
-       "help": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it. Is it 4,179, 6,412 or 1,354?",
-       "read_aloud": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it. Is it 4,179, 6,412 or 1,354?",
-       "model_boxes": false,
-       "answer_line": "4,179 6,412 1,354",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g4/w04.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G4_Place_value_10_times_and_one_tenth",
-        "title": "Place value: 10 times and one tenth of a digit's value",
-        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
-        "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-        "week": "Week 4",
-        "problem": "You Do 8",
-        "helper": "pvchart"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g4-w04-7",
+       "id": "quiz-path-counting-place-value-g4-w05-7",
        "n": 7,
        "section": "week",
        "review_of": null,
@@ -1552,7 +1920,7 @@
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
         "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-        "week": "Week 4",
+        "week": "Week 5",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1565,7 +1933,7 @@
        }
       },
       {
-       "id": "quiz-path-counting-place-value-g4-w04-8",
+       "id": "quiz-path-counting-place-value-g4-w05-8",
        "n": 8,
        "section": "week",
        "review_of": null,
@@ -1599,7 +1967,7 @@
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
         "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-        "week": "Week 4",
+        "week": "Week 5",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1619,9 +1987,6 @@
  "strand": "counting-place-value",
  "strand_name": "Counting and Place Value",
  "lessons_per_week": 3,
- "skipped_optional": [
-  "g4-compare-and-order-numbers-to-100000",
-  "g4-round-within-100000"
- ],
+ "skipped_optional": [],
  "left_out": []
 }

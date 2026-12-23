@@ -491,7 +491,7 @@
 ],
 "grade": "G4",
 "key": "G1_Hours_in_a_day|You Do 7",
-"note": "Hours left in a day (24 \u2212 11 \u2212 6): time word problem, 4.MD.A.2. (QC 15 Dec, round 2)",
+"note": "Hours left in a day (24 − 11 − 6): time word problem, 4.MD.A.2. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g1hoursinaday|You Do 8": {
@@ -696,7 +696,7 @@
 ],
 "grade": "G2",
 "key": "G1_Missing_number_problems|Exit ticket 2",
-"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"note": "2-digit numbers with regrouping (56 − 9 = 50 − __, 53 − 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g1missingnumberproblems|You Do 3": {
@@ -705,7 +705,7 @@
 ],
 "grade": "G2",
 "key": "G1_Missing_number_problems|You Do 3",
-"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"note": "2-digit numbers with regrouping (56 − 9 = 50 − __, 53 − 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g1missingnumberproblems|You Do 4": {
@@ -714,7 +714,7 @@
 ],
 "grade": "G2",
 "key": "G1_Missing_number_problems|You Do 4",
-"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"note": "2-digit numbers with regrouping (56 − 9 = 50 − __, 53 − 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g1missingnumberproblems|You Do 5": {
@@ -723,7 +723,7 @@
 ],
 "grade": "G2",
 "key": "G1_Missing_number_problems|You Do 5",
-"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"note": "2-digit numbers with regrouping (56 − 9 = 50 − __, 53 − 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g1mixedadditionandsubtraction|Exit ticket 1": {
@@ -732,7 +732,7 @@
 ],
 "grade": "G2",
 "key": "G1_Mixed_addition_and_subtraction|Exit ticket 1",
-"note": "45 + 16 and 45 \u2212 16: 2-digit \u00b1 2-digit with regrouping is 2.NBT.B.5 (was unclear). (QC 15 Dec, round 2)",
+"note": "45 + 16 and 45 − 16: 2-digit ± 2-digit with regrouping is 2.NBT.B.5 (was unclear). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g1mixedadditionandsubtraction|Exit ticket 2": {
@@ -750,7 +750,7 @@
 ],
 "grade": "G2",
 "key": "g1-mixed-addition-and-subtraction|You Do 4",
-"note": "36 \u2212 13: 2-digit minus 2-digit subtraction is G2.",
+"note": "36 − 13: 2-digit minus 2-digit subtraction is G2.",
 "verdict": "off_grade"
 },
 "g1mixedadditionandsubtraction|You Do 5": {
@@ -759,7 +759,7 @@
 ],
 "grade": "G2",
 "key": "g1-mixed-addition-and-subtraction|You Do 5",
-"note": "92 \u2212 16: 2-digit subtraction with exchange is G2.",
+"note": "92 − 16: 2-digit subtraction with exchange is G2.",
 "verdict": "off_grade"
 },
 "g1numbersto20|You Do 4": {
@@ -2014,7 +2014,7 @@
 ],
 "grade": "G3",
 "key": "g2-the-3-times-table|Exit ticket 1",
-"note": "Writing \u00d7 and \u00f7 facts from 6 \u00d7 3 is G3.",
+"note": "Writing × and ÷ facts from 6 × 3 is G3.",
 "verdict": "off_grade"
 },
 "g2the3timestable|Exit ticket 2": {
@@ -2023,7 +2023,7 @@
 ],
 "grade": "G3",
 "key": "g2-the-3-times-table|Exit ticket 2",
-"note": "14 \u00d7 3 via distributive property; G2 is repeated addition",
+"note": "14 × 3 via distributive property; G2 is repeated addition",
 "verdict": "off_grade"
 },
 "g2the4timestable|Exit ticket 1": {
@@ -2033,7 +2033,7 @@
 ],
 "grade": "G3",
 "key": "g2-the-4-times-table|Exit ticket 1",
-"note": "Writing \u00d7 and \u00f7 facts from 4 \u00d7 7 is G3.",
+"note": "Writing × and ÷ facts from 4 × 7 is G3.",
 "verdict": "off_grade"
 },
 "g2turnsandangles|Exit ticket 1": {
@@ -2445,7 +2445,7 @@
 ],
 "grade": "G3",
 "key": "g3-7-times-table-and-division-facts|You Do 5",
-"note": "7 \u00d7 40 = 280 is multiplying by multiples of 10.",
+"note": "7 × 40 = 280 is multiplying by multiples of 10.",
 "verdict": "rechip"
 },
 "g3calculatewithmoneyusdollarscents|Exit ticket 1": {
@@ -2616,7 +2616,7 @@
 ],
 "grade": "G4",
 "key": "g3-divide-by-10|Exit ticket 1",
-"note": "470 \u00f7 10 is place-value division; 3.OA.C.7 is facts",
+"note": "470 ÷ 10 is place-value division; 3.OA.C.7 is facts",
 "verdict": "off_grade"
 },
 "g3equivalentfractionfamilies|You Do 6": {
@@ -3179,7 +3179,7 @@
 ],
 "grade": "G3",
 "key": "G4_Area_of_compound_shapes|You Do 2",
-"note": "Area by counting 1 cm\u00b2 squares.",
+"note": "Area by counting 1 cm² squares.",
 "verdict": "too_easy"
 },
 "g4areaofrectangles|You Do 1": {
@@ -3215,7 +3215,7 @@
 ],
 "grade": "G5",
 "key": "g4-convert-between-metric-and-imperial-units|Exit ticket 2",
-"note": "Cross-system conversion needs \u00d7 2.2 decimal multiplication.",
+"note": "Cross-system conversion needs × 2.2 decimal multiplication.",
 "verdict": "off_grade"
 },
 "g4convertbetweenmetricandimperialunits|You Do 1": {
@@ -3224,7 +3224,7 @@
 ],
 "grade": "G5",
 "key": "G4_Convert_between_metric_and_imperial_units|You Do 1",
-"note": "Cross-system conversion needs \u00d7 2.5 decimal multiplication.",
+"note": "Cross-system conversion needs × 2.5 decimal multiplication.",
 "verdict": "off_grade"
 },
 "g4convertbetweenmetricandimperialunits|You Do 4": {
@@ -3233,7 +3233,7 @@
 ],
 "grade": "G5",
 "key": "G4_Convert_between_metric_and_imperial_units|You Do 4",
-"note": "cm to inches needs \u00f7 2.5; cross-system not in 4.MD.A.1.",
+"note": "cm to inches needs ÷ 2.5; cross-system not in 4.MD.A.1.",
 "verdict": "off_grade"
 },
 "g4cubiccentimetres|Exit ticket 2": {
@@ -3256,7 +3256,7 @@
 ],
 "grade": "G4",
 "key": "G4_Decompose_a_fraction|You Do 5",
-"note": "Lesson codes print a doubled chip \"4.NF.B.3.b \u00b7 4.NF.B.3.B\": one code. (QC 15 Dec, round 2)",
+"note": "Lesson codes print a doubled chip \"4.NF.B.3.b · 4.NF.B.3.B\": one code. (QC 15 Dec, round 2)",
 "verdict": "rechip"
 },
 "g4decomposeafraction|You Do 6": {
@@ -3265,7 +3265,7 @@
 ],
 "grade": "G4",
 "key": "G4_Decompose_a_fraction|You Do 6",
-"note": "Lesson codes print a doubled chip \"4.NF.B.3.b \u00b7 4.NF.B.3.B\": one code. (QC 15 Dec, round 2)",
+"note": "Lesson codes print a doubled chip \"4.NF.B.3.b · 4.NF.B.3.B\": one code. (QC 15 Dec, round 2)",
 "verdict": "rechip"
 },
 "g4equivalenttoanonunitfraction|Exit ticket 1": {
@@ -3346,7 +3346,7 @@
 ],
 "grade": "G4",
 "key": "G4_Multiples_of_10_100_and_1000|Exit ticket 1",
-"note": "13 \u00d7 300 is multiplication, not factors and multiples.",
+"note": "13 × 300 is multiplication, not factors and multiples.",
 "verdict": "rechip"
 },
 "g4multiplesof10100and1000|Exit ticket 2": {
@@ -3364,7 +3364,7 @@
 ],
 "grade": "G4",
 "key": "g4-multiples-of-10-100-and-1000|You Do 4",
-"note": "6,000 \u00d7 8 and 300 \u00d7 90 are multiplication, not factors.",
+"note": "6,000 × 8 and 300 × 90 are multiplication, not factors.",
 "verdict": "rechip"
 },
 "g4multiplicativecomparisonwordproblems|You Do 1": {
@@ -3391,7 +3391,7 @@
 ],
 "grade": "G2",
 "key": "G4_Numbers_to_10000|Exit ticket 2",
-"note": "3,256 \u2212 100, circle the place that changes: a 100 less task (G2 level), not 4.NBT.A.2. (QC 15 Dec, round 2)",
+"note": "3,256 − 100, circle the place that changes: a 100 less task (G2 level), not 4.NBT.A.2. (QC 15 Dec, round 2)",
 "verdict": "too_easy"
 },
 "g4orderandcompareanydecimalswithupto3decimalplaces|You Do 2": {
@@ -3454,7 +3454,7 @@
 ],
 "grade": "G3",
 "key": "G4_Read_and_interpret_tables|You Do 3",
-"note": "Read table, one subtraction (30 \u2212 14).",
+"note": "Read table, one subtraction (30 − 14).",
 "verdict": "too_easy"
 },
 "g4readandinterprettables|You Do 4": {
@@ -3508,7 +3508,7 @@
 ],
 "grade": "G4",
 "key": "G4_Solve_problems_with_multiplication|You Do 1",
-"note": "Compensation 21 \u00d7 99 is a calculation strategy, not a word problem.",
+"note": "Compensation 21 × 99 is a calculation strategy, not a word problem.",
 "verdict": "rechip"
 },
 "g4solveproblemswithmultiplication|You Do 4": {
@@ -3517,7 +3517,7 @@
 ],
 "grade": "G5",
 "key": "g4-solve-problems-with-multiplication|You Do 4",
-"note": "31 \u00d7 999: 3-digit by 2-digit multiplication is G5.",
+"note": "31 × 999: 3-digit by 2-digit multiplication is G5.",
 "verdict": "off_grade"
 },
 "g4subtractfractions|Exit ticket 2": {
@@ -3526,7 +3526,7 @@
 ],
 "grade": "G5",
 "key": "g4-subtract-fractions|Exit ticket 2",
-"note": "3/5 \u2212 1/10 uses unlike denominators, G5.",
+"note": "3/5 − 1/10 uses unlike denominators, G5.",
 "verdict": "off_grade"
 },
 "g4subtractfractions|You Do 5": {
@@ -3535,7 +3535,7 @@
 ],
 "grade": "G5",
 "key": "g4-subtract-fractions|You Do 5",
-"note": "5/7 \u2212 4/21 needs unlike denominators, G5.",
+"note": "5/7 − 4/21 needs unlike denominators, G5.",
 "verdict": "off_grade"
 },
 "g4subtractfractions|You Do 7": {
@@ -3544,7 +3544,7 @@
 ],
 "grade": "G5",
 "key": "G4_Subtract_fractions|You Do 7",
-"note": "Unlike denominators (7/9 \u2212 2/3, 3/4 \u2212 ? = 5/12): 5.NF.A.1. (QC 15 Dec, round 2)",
+"note": "Unlike denominators (7/9 − 2/3, 3/4 − ? = 5/12): 5.NF.A.1. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g4subtractfractions|You Do 8": {
@@ -3553,7 +3553,7 @@
 ],
 "grade": "G5",
 "key": "G4_Subtract_fractions|You Do 8",
-"note": "Unlike denominators (7/9 \u2212 2/3, 3/4 \u2212 ? = 5/12): 5.NF.A.1. (QC 15 Dec, round 2)",
+"note": "Unlike denominators (7/9 − 2/3, 3/4 − ? = 5/12): 5.NF.A.1. (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g4subtractfromamixednumberbreakingthewhole|You Do 8": {
@@ -3641,7 +3641,7 @@
 ],
 "grade": "G4",
 "key": "g4-understand-and-use-degrees|You Do 2",
-"note": "Turn as fraction of 360\u00b0, no protractor measuring.",
+"note": "Turn as fraction of 360°, no protractor measuring.",
 "verdict": "rechip"
 },
 "g4understandandusedegrees|You Do 5": {
@@ -3909,7 +3909,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|Exit ticket 1",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 1": {
@@ -3918,7 +3918,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 1",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 2": {
@@ -3927,7 +3927,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 2",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 3": {
@@ -3936,7 +3936,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 3",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 5": {
@@ -3945,7 +3945,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 5",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 6": {
@@ -3954,7 +3954,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 6",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 7": {
@@ -3963,7 +3963,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 7",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideafractionbyaninteger|You Do 8": {
@@ -3972,7 +3972,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_a_fraction_by_an_integer|You Do 8",
-"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"note": "Non-unit fraction ÷ whole number (6/11 ÷ 3, 8/9 ÷ 2): 5.NF.B.7.a is a unit fraction ÷ a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5divideanyfractionbyaninteger|You Do 2": {
@@ -3981,7 +3981,7 @@
 ],
 "grade": "G6",
 "key": "G5_Divide_any_fraction_by_an_integer|You Do 2",
-"note": "Non-unit fraction \u00f7 whole (3/20); G5 is unit fractions only.",
+"note": "Non-unit fraction ÷ whole (3/20); G5 is unit fractions only.",
 "verdict": "off_grade"
 },
 "g5divideanyfractionbyaninteger|You Do 4": {
@@ -3990,7 +3990,7 @@
 ],
 "grade": "G6",
 "key": "g5-divide-any-fraction-by-an-integer|You Do 4",
-"note": "Non-unit fraction \u00f7 whole; 5.NF.B.7 is unit fractions only",
+"note": "Non-unit fraction ÷ whole; 5.NF.B.7 is unit fractions only",
 "verdict": "off_grade"
 },
 "g5dualbarcharts|Exit ticket 1": {
@@ -4422,7 +4422,7 @@
 ],
 "grade": "G6",
 "key": "G5_Mixed_questions_with_fractions|You Do 2",
-"note": "3/4 \u00f7 3 = 1/4: non-unit fraction \u00f7 whole number; 5.NF.B.7.a is unit fractions (was unclear; answer is right). (QC 15 Dec, round 2)",
+"note": "3/4 ÷ 3 = 1/4: non-unit fraction ÷ whole number; 5.NF.B.7.a is unit fractions (was unclear; answer is right). (QC 15 Dec, round 2)",
 "verdict": "off_grade"
 },
 "g5multiplyfractionsbyintegers|Exit ticket 1": {
@@ -4431,7 +4431,7 @@
 ],
 "grade": "G4",
 "key": "G5_Multiply_fractions_by_integers|Exit ticket 1",
-"note": "Whole number \u00d7 fraction (12/7) is G4.",
+"note": "Whole number × fraction (12/7) is G4.",
 "verdict": "too_easy"
 },
 "g5multiplyfractionsbyintegers|Exit ticket 2": {
@@ -4440,7 +4440,7 @@
 ],
 "grade": "G4",
 "key": "G5_Multiply_fractions_by_integers|Exit ticket 2",
-"note": "Fraction \u00d7 whole number product is G4.",
+"note": "Fraction × whole number product is G4.",
 "verdict": "too_easy"
 },
 "g5multiplyfractionsbyintegers|You Do 1": {
@@ -4458,7 +4458,7 @@
 ],
 "grade": "G4",
 "key": "g5-multiply-fractions-by-integers|You Do 3",
-"note": "Whole number \u00d7 fraction (8/9) is G4.",
+"note": "Whole number × fraction (8/9) is G4.",
 "verdict": "too_easy"
 },
 "g5multistepproblems|You Do 6": {
@@ -4701,7 +4701,7 @@
 ],
 "grade": "G4",
 "key": "G5_Reason_from_known_facts|Exit ticket 1",
-"note": "Scaling 8 \u00d7 9 by 10 is G3/G4 place-value reasoning.",
+"note": "Scaling 8 × 9 by 10 is G3/G4 place-value reasoning.",
 "verdict": "too_easy"
 },
 "g5reasonfromknownfacts|Exit ticket 2": {
@@ -4728,7 +4728,7 @@
 ],
 "grade": "G4",
 "key": "G5_Reason_from_known_facts|You Do 3",
-"note": "25 \u00d7 5 from 25 \u00d7 4: 2-digit by 1-digit is G4.",
+"note": "25 × 5 from 25 × 4: 2-digit by 1-digit is G4.",
 "verdict": "too_easy"
 },
 "g5reasonfromknownfacts|You Do 4": {
@@ -4746,7 +4746,7 @@
 ],
 "grade": "G4",
 "key": "g5-reason-from-known-facts|You Do 5",
-"note": "12 \u00d7 16 from 12 \u00d7 15: 2-digit by 2-digit is G4.",
+"note": "12 × 16 from 12 × 15: 2-digit by 2-digit is G4.",
 "verdict": "too_easy"
 },
 "g5reasoningtasks|Exit ticket 1": {
@@ -5739,6 +5739,13 @@
 "key": "PK_Talk_about_time|Exit ticket 1",
 "note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
 "verdict": "rechip"
+},
+"g3describepositionusingcoordinates|Exit ticket 1": {
+"ccss": [],
+"grade": "G3",
+"key": "G3_Describe_position_using_coordinates|Exit ticket 1",
+"note": "Grid and answer boxes are one wide picture: the grid prints too small to read (23 Dec).",
+"verdict": "exclude"
 }
 }
 }

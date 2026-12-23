@@ -1,0 +1,512 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "PK",
+ "slug": "quiz-path-fractions-decimals-percentages-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Fractions and decimals pathway · review day",
+     "paper": "quiz-path-fractions-decimals-percentages-pk/w01.pdf",
+     "key": "quiz-path-fractions-decimals-percentages-pk/w01-key.pdf",
+     "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+     "key_html": "quiz-path-fractions-decimals-percentages-pk/w01-key.html",
+     "pages": 2,
+     "minutes": 10,
+     "merged_weeks": [
+      2
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "pk-explore-sharing",
+       "id": "PK_Explore_sharing",
+       "title": "Explore sharing"
+      },
+      {
+       "slug": "pk-sharing",
+       "id": "PK_Sharing",
+       "title": "Sharing"
+      },
+      {
+       "slug": "pk-even-and-odd-sharing",
+       "id": "PK_Even_and_odd_sharing",
+       "title": "Even and odd sharing"
+      },
+      {
+       "slug": "pk-decompose-shapes",
+       "id": "PK_Decompose_shapes",
+       "title": "Decompose shapes"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 11,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01",
+        "rule": "count",
+        "msg": "7 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-pk W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no (5 and 2)",
+       "answer_full": "no (5 and 2)",
+       "points": 1,
+       "help": "Compare the plates. Circle yes if it is fair.",
+       "read_aloud": "Compare the plates. Circle yes if it is fair.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "slug": "pk-explore-sharing",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the plates that are fair.",
+       "form_prompt": "Circle the plates that are fair. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "the top plates",
+       "answer_full": "the top plates (3 and 3)",
+       "points": 1,
+       "help": "Circle the plates that are fair.",
+       "read_aloud": "Circle the plates that are fair.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "slug": "pk-explore-sharing",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them. How many cookies does each teddy get? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4 on each plate",
+        "4 cookies on each plate",
+        "4 each"
+       ],
+       "paper_answer": "4 on each plate",
+       "answer_full": "4 on each plate (8 in all)",
+       "points": 1,
+       "help": "Share 8 cookies between 2 teddies. Draw them.",
+       "read_aloud": "Share 8 cookies between 2 teddies. Draw them.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "slug": "pk-sharing",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form_prompt": "Share 4 cookies between 2 plates. Draw them. How many cookies are on each plate? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 each"
+       ],
+       "paper_answer": "2 cookies on each plate",
+       "answer_full": "2 cookies on each plate",
+       "points": 1,
+       "help": "Share 4 cookies between 2 plates. Draw them.",
+       "read_aloud": "Share 4 cookies between 2 plates. Draw them.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "slug": "pk-sharing",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Share the 4 counters. Draw 2 equal groups.",
+       "form_prompt": "Share the 4 counters. Draw 2 equal groups. How many counters are on each plate? Type the number.",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 counters",
+        "2 on each plate",
+        "2 counters on each plate",
+        "2 each",
+        "2 and 2"
+       ],
+       "paper_answer": "2 counters on each plate",
+       "answer_full": "2 counters on each plate (4 is even)",
+       "points": 1,
+       "help": "Share the 4 counters. Draw 2 equal groups.",
+       "read_aloud": "Share the 4 counters. Draw 2 equal groups.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Even_and_odd_sharing",
+        "title": "Even and odd sharing",
+        "url": "/lessons/pk-even-and-odd-sharing/",
+        "slug": "pk-even-and-odd-sharing",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+       "form_prompt": "Cut the rectangle on the line. Which shapes do you make? Type A, B or C.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "the 2 triangles",
+        "2 triangles",
+        "triangles",
+        "two triangles"
+       ],
+       "paper_answer": "B, the 2 triangles",
+       "answer_full": "B, the 2 triangles",
+       "points": 1,
+       "help": "Cut the rectangle on the line. Circle the shapes you make.",
+       "read_aloud": "Cut the rectangle on the line. Circle the shapes you make.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "slug": "pk-decompose-shapes",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-pk-w01-7",
+       "n": 7,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Cut on the line. Circle the shapes you make.",
+       "form_prompt": "Cut on the line. Circle the shapes you make. What shapes do you make? Type the name.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangles",
+       "accept": [
+        "rectangles",
+        "rectangle",
+        "the rectangles",
+        "2 rectangles",
+        "two rectangles",
+        "the 2 rectangles",
+        "the two rectangles"
+       ],
+       "paper_answer": "the 2 rectangles",
+       "answer_full": "the 2 rectangles",
+       "points": 1,
+       "help": "Cut on the line. Circle the shapes you make.",
+       "read_aloud": "Cut on the line. Circle the shapes you make.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-pk/w01.html",
+        "cell": "youdo-6"
+       },
+       "source_lesson": {
+        "id": "PK_Decompose_shapes",
+        "title": "Decompose shapes",
+        "url": "/lessons/pk-decompose-shapes/",
+        "slug": "pk-decompose-shapes",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "fractions-decimals-percentages",
+ "strand_name": "Fractions, Decimals and Percentages",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

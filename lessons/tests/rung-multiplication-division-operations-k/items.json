@@ -29,15 +29,6 @@
    "lessons_per_week": 2,
    "lessons": [
     {
-     "id": "PK_Grouping",
-     "title": "Grouping",
-     "week": "W00",
-     "codes": [
-      "K.OA.A.1"
-     ],
-     "tested": true
-    },
-    {
      "id": "K_Count_in_10s",
      "title": "Count in 10s",
      "week": "W00",
@@ -56,155 +47,198 @@
       "1.OA.C.6"
      ],
      "tested": true
+    },
+    {
+     "id": "K_Make_equal_groups_sharing",
+     "title": "Make equal groups - sharing",
+     "week": "W00",
+     "codes": [],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 24,
+    "warn": 30,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.K Step pre 1",
-      "rule": "alignment",
-      "msg": "PK_Grouping is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 2",
-      "rule": "alignment",
-      "msg": "PK_Grouping is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Grouping as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Count_in_10s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Make_doubles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Make_doubles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 1",
-      "rule": "alignment",
-      "msg": "PK_Grouping is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Grouping as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 2",
-      "rule": "alignment",
-      "msg": "PK_Grouping is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Make_doubles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Make_doubles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 1",
-      "rule": "alignment",
-      "msg": "PK_Grouping is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Grouping as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 2",
-      "rule": "alignment",
-      "msg": "PK_Grouping is a PK lesson, not K (placed on this rung by the pathway)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Grouping as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 4",
+      "where": "RUNG.multiplication-division-operations.K Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 5",
+      "where": "RUNG.multiplication-division-operations.K Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of K_Make_doubles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.K Step postb 6",
+      "where": "RUNG.multiplication-division-operations.K Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of K_Make_doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step pre 5",
+      "rule": "ccss",
+      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step pre 5",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Make_equal_groups_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step pre 6",
+      "rule": "ccss",
+      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step pre 6",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Make_equal_groups_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Count_in_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Make_doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Make_doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 5",
+      "rule": "ccss",
+      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 5",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Make_equal_groups_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 6",
+      "rule": "ccss",
+      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 6",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Make_equal_groups_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Make_doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Make_doubles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 5",
+      "rule": "ccss",
+      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 5",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Make_equal_groups_sharing as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 6",
+      "rule": "ccss",
+      "msg": "K.CC.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 6",
+      "rule": "ccss",
+      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.multiplication-division-operations.K Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Make_equal_groups_sharing as the lesson has it"
      }
     ]
    },
@@ -219,587 +253,6 @@
       {
        "id": "RUNG_multiplication-division-operations_K-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw 2 raisins on each cookie.",
-       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 raisins on each of the 3 cookies",
-       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
-       "points": 1,
-       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-1.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Count the groups of 2. Circle the number.",
-       "form_prompt": "Count the groups of 2. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-2.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "Fill the track. Count back in 10s.",
-       "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "30, 20",
-       "answer_full": "30, 20",
-       "points": 1,
-       "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-3.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-count-in-10s"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 20",
-       "accept": [
-        "2; 20",
-        "2, 20"
-       ],
-       "paper_answer": "20 in all",
-       "answer_full": "2 groups of 10. 20 in all.",
-       "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ in all.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-4.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "trays"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-count-in-10s"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw the same again in the box. Complete.",
-       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "Double 2 is 4",
-       "answer_full": "Double 2 is 4.",
-       "points": 1,
-       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Double 2 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-5.png",
-       "source_lesson": {
-        "id": "K_Make_doubles",
-        "title": "Make doubles",
-        "url": "/lessons/k-make-doubles/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "arrow_pair"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-make-doubles"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw the same on the empty ten frame. Complete.",
-       "form_prompt": "Draw the same on the empty ten frame. Complete. 5 + 5 = (a) ___ Double 5 is (b) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10; 10",
-       "accept": [
-        "10; 10",
-        "10, 10"
-       ],
-       "paper_answer": "5 + 5 = 10",
-       "answer_full": "5 + 5 = 10. Double 5 is 10.",
-       "points": 1,
-       "help": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "5 + 5 = ___ Double 5 is ___ .",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-6.png",
-       "source_lesson": {
-        "id": "K_Make_doubles",
-        "title": "Make doubles",
-        "url": "/lessons/k-make-doubles/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "TF2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-make-doubles"
-      }
-     ]
-    },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-multiplication-division-operations-k/rung-post.pdf",
-     "key": "rung-multiplication-division-operations-k/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Count the groups of 2. Circle the number.",
-       "form_prompt": "Count the groups of 2. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-1.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw 2 raisins on each cookie.",
-       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 raisins on each of the 3 cookies",
-       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
-       "points": 1,
-       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-2.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "How many counters?",
-       "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 20",
-       "accept": [
-        "2; 20",
-        "2, 20"
-       ],
-       "paper_answer": "20 in total",
-       "answer_full": "2 frames. 20 in total.",
-       "points": 1,
-       "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "I have ___ full ten frames. I have ___ in total.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-3.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "tfn"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-count-in-10s"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "Complete the number track.",
-       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "30, 40, 50",
-       "answer_full": "30, 40, 50",
-       "points": 1,
-       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-4.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "k-count-in-10s"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw the same again in the box. Complete.",
-       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "Double 2 is 4",
-       "answer_full": "Double 2 is 4.",
-       "points": 1,
-       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Double 2 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-5.png",
-       "source_lesson": {
-        "id": "K_Make_doubles",
-        "title": "Make doubles",
-        "url": "/lessons/k-make-doubles/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "arrow_pair"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-make-doubles"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Make the same again. Complete.",
-       "form_prompt": "Make the same again. Complete. Double 4 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "Double 4 is 8",
-       "answer_full": "Double 4 is 8.",
-       "points": 1,
-       "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 4 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 4 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Double 4 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-6.png",
-       "source_lesson": {
-        "id": "K_Make_doubles",
-        "title": "Make doubles",
-        "url": "/lessons/k-make-doubles/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "arrow_pair"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-make-doubles"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-multiplication-division-operations-k/rung-postb.pdf",
-     "key": "rung-multiplication-division-operations-k/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Count the groups of 3. Circle the number.",
-       "form_prompt": "Count the groups of 3. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-1.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Count the groups of 3. Circle the number.",
-       "form_prompt": "Count the groups of 3. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-2.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_K-rung-postb-3",
-       "n": 3,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -824,7 +277,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -835,52 +288,57 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-in-10s"
       },
       {
-       "id": "RUNG_multiplication-division-operations_K-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_K-rung-pre-2",
+       "n": 2,
        "ccss": [
         "K.CC.A.1"
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "Fill the track. Count back in 10s.",
-       "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough?",
+       "form_prompt": "Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough? Type Yes or No: (a) ___ Tariq has (b) ___ balloons. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Yes; 50",
        "accept": [
-        "1"
+        "Yes; 50",
+        "Yes;50",
+        "Yes, 50",
+        "yes; 50",
+        "yes;50",
+        "yes, 50"
        ],
-       "paper_answer": "30, 20",
-       "answer_full": "30, 20",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 10, 20, 30, 40, 50. Tariq has 50.",
        "points": 1,
-       "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough?\" Point to the picture. Read the answer line: \"Yes No Tariq has blank balloons.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough?\" Point to the picture. Read the answer line: \"Yes No Tariq has blank balloons.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No Tariq has ___ balloons.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "trk"
+        "problem": "You Do 7",
+        "helper": "packs10"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 1,
        "step": "k-count-in-10s"
       },
       {
-       "id": "RUNG_multiplication-division-operations_K-rung-postb-5",
-       "n": 5,
+       "id": "RUNG_multiplication-division-operations_K-rung-pre-3",
+       "n": 3,
        "ccss": [
         "K.OA.A.1"
        ],
@@ -904,7 +362,7 @@
        "answer_line": "Double 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -915,12 +373,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "k-make-doubles"
       },
       {
-       "id": "RUNG_multiplication-division-operations_K-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_multiplication-division-operations_K-rung-pre-4",
+       "n": 4,
        "ccss": [
         "K.OA.A.1"
        ],
@@ -944,7 +402,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-6.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
@@ -955,8 +413,599 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 3,
+       "skill": 2,
        "step": "k-make-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.OA.A.1",
+       "prompt": "10 counters are shared into 2 groups. How many in each group?",
+       "form_prompt": "10 counters are shared into 2 groups. How many in each group? ___ in each group",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"10 counters are shared into 2 groups. How many in each group?\" Point to the picture. Read the answer line: \"blank in each group\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"10 counters are shared into 2 groups. How many in each group?\" Point to the picture. Read the answer line: \"blank in each group\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ in each group",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-5.png",
+       "source_lesson": {
+        "id": "K_Make_equal_groups_sharing",
+        "title": "Make equal groups - sharing",
+        "url": "/lessons/k-make-equal-groups-sharing/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-make-equal-groups-sharing"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.OA.A.1",
+       "prompt": "Is it shared equally? Circle Yes or No.",
+       "form_prompt": "Is it shared equally? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Each plate has 2.",
+       "points": 1,
+       "help": "Say: \"Is it shared equally? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Is it shared equally? Circle Yes or No.\" Point to the picture. Read the choices: \"No\", \"Yes\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-pre-6.png",
+       "source_lesson": {
+        "id": "K_Make_equal_groups_sharing",
+        "title": "Make equal groups - sharing",
+        "url": "/lessons/k-make-equal-groups-sharing/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-make-equal-groups-sharing"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-multiplication-division-operations-k/rung-post.pdf",
+     "key": "rung-multiplication-division-operations-k/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Fill the track. Count back in 10s.",
+       "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "30, 20",
+       "answer_full": "30, 20",
+       "points": 1,
+       "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-1.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-count-in-10s"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "How many apples?",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 20",
+       "accept": [
+        "2; 20",
+        "2, 20"
+       ],
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
+       "points": 1,
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "trays"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-count-in-10s"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "Double 2 is 4",
+       "answer_full": "Double 2 is 4.",
+       "points": 1,
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Double 2 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-3.png",
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "arrow_pair"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-make-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same on the empty ten frame. Complete.",
+       "form_prompt": "Draw the same on the empty ten frame. Complete. 5 + 5 = (a) ___ Double 5 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 10",
+       "accept": [
+        "10; 10",
+        "10, 10"
+       ],
+       "paper_answer": "5 + 5 = 10",
+       "answer_full": "5 + 5 = 10. Double 5 is 10.",
+       "points": 1,
+       "help": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "5 + 5 = ___ Double 5 is ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-4.png",
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "TF2"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-make-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.OA.A.1",
+       "prompt": "Share 12 counters into 3 groups. Draw them.",
+       "form_prompt": "Share 12 counters into 3 groups. Draw them. 12 shared into 3 groups is ___ in each group.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Share 12 counters into 3 groups. Draw them.\" Point to the picture. Read the answer line: \"12 shared into 3 groups is blank in each group.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 12 counters into 3 groups. Draw them.\" Point to the picture. Read the answer line: \"12 shared into 3 groups is blank in each group.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "12 shared into 3 groups is ___ in each group.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Make_equal_groups_sharing",
+        "title": "Make equal groups - sharing",
+        "url": "/lessons/k-make-equal-groups-sharing/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "share_h"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-make-equal-groups-sharing"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.OA.A.1",
+       "prompt": "Share 15 counters into 5 groups.",
+       "form_prompt": "Share 15 counters into 5 groups. ___ in each group",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Share 15 counters into 5 groups.\" Point to the picture. Read the answer line: \"blank in each group\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 15 counters into 5 groups.\" Point to the picture. Read the answer line: \"blank in each group\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ in each group",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-post-6.png",
+       "source_lesson": {
+        "id": "K_Make_equal_groups_sharing",
+        "title": "Make equal groups - sharing",
+        "url": "/lessons/k-make-equal-groups-sharing/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "share_h"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-make-equal-groups-sharing"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-multiplication-division-operations-k/rung-postb.pdf",
+     "key": "rung-multiplication-division-operations-k/rung-postb-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "How many counters?",
+       "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 20",
+       "accept": [
+        "2; 20",
+        "2, 20"
+       ],
+       "paper_answer": "20 in total",
+       "answer_full": "2 frames. 20 in total.",
+       "points": 1,
+       "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "I have ___ full ten frames. I have ___ in total.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-1.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-count-in-10s"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "30, 40, 50",
+       "answer_full": "30, 40, 50",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-2.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-count-in-10s"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "Double 2 is 4",
+       "answer_full": "Double 2 is 4.",
+       "points": 1,
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Double 2 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-3.png",
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "arrow_pair"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-make-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Make the same again. Complete.",
+       "form_prompt": "Make the same again. Complete. Double 4 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "Double 4 is 8",
+       "answer_full": "Double 4 is 8.",
+       "points": 1,
+       "help": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 4 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Make the same again. Complete.\" Point to the picture. Read the answer line: \"Double 4 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Double 4 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-4.png",
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "arrow_pair"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "k-make-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.OA.A.1",
+       "prompt": "Share 4 cookies between 2 plates.",
+       "form_prompt": "Share 4 cookies between 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Share 4 cookies between 2 plates.\" Point to the picture. Read the answer line: \"blank on each plate\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 4 cookies between 2 plates.\" Point to the picture. Read the answer line: \"blank on each plate\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ on each plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-5.png",
+       "source_lesson": {
+        "id": "K_Make_equal_groups_sharing",
+        "title": "Make equal groups - sharing",
+        "url": "/lessons/k-make-equal-groups-sharing/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "share_h"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-make-equal-groups-sharing"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_K-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1 · K.OA.A.1",
+       "prompt": "Share 6 stars between 2 plates.",
+       "form_prompt": "Share 6 stars between 2 plates. ___ on each plate",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Share 6 stars between 2 plates.\" Point to the picture. Read the answer line: \"blank on each plate\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 6 stars between 2 plates.\" Point to the picture. Read the answer line: \"blank on each plate\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ on each plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-k/img/RUNG_multiplication-division-operations_K-rung-postb-6.png",
+       "source_lesson": {
+        "id": "K_Make_equal_groups_sharing",
+        "title": "Make equal groups - sharing",
+        "url": "/lessons/k-make-equal-groups-sharing/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "share_h"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-make-equal-groups-sharing"
       }
      ]
     }
@@ -974,16 +1023,6 @@
  "key_skills": [
   {
    "skill": 1,
-   "step": "pk-grouping",
-   "title": "Grouping",
-   "ccss": "K.OA.A.1",
-   "role": "earlier step",
-   "lessons": [
-    "PK_Grouping"
-   ]
-  },
-  {
-   "skill": 2,
    "step": "k-count-in-10s",
    "title": "Count in 10s",
    "ccss": "K.CC.A.1, 2.NBT.A.2",
@@ -993,13 +1032,23 @@
    ]
   },
   {
-   "skill": 3,
+   "skill": 2,
    "step": "k-make-doubles",
    "title": "Make doubles",
    "ccss": "K.OA.A.1, 1.OA.C.6",
    "role": "key skill",
    "lessons": [
     "K_Make_doubles"
+   ]
+  },
+  {
+   "skill": 3,
+   "step": "k-make-equal-groups-sharing",
+   "title": "Make equal groups - sharing",
+   "ccss": "",
+   "role": "core step",
+   "lessons": [
+    "K_Make_equal_groups_sharing"
    ]
   }
  ],

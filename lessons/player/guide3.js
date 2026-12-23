@@ -821,6 +821,8 @@
   }
   new MutationObserver(() => { if ((document.querySelector('#apSet .cols') && !document.querySelector('#apSet [data-g3sec]')) || (document.getElementById('dockMenu') && !document.querySelector('#dockMenu [data-g3sec]'))) injectSettings(); })
     .observe(document.body, { childList: true, subtree: true });
+  // seqbar.js: the Where we are lines follow the Intervention strand (n: the 1-based slide, f changes its entry)
+  window.awsajGuide3Line = (n, f) => { let t = 0; (function go() { if (!handDone && t++ < 100) return setTimeout(go, 100); if (HAND[n]) { f(HAND[n]); sched(); } })(); };
   let queued = false;
   function sched() { if (queued) return; queued = true; Promise.resolve().then(() => { queued = false; try { render(); } catch (e) { console.warn('guide3', e); } }); }
   // the guide moved (side, top, bottom) or the window changed: the best tools strip may have moved away from its heading

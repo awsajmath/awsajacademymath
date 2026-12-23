@@ -340,8 +340,8 @@
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
-       "form_prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
+       "prompt": "Faisal says 467 − 148 = 321. Circle the right answer.",
+       "form_prompt": "Faisal says 467 − 148 = 321. Circle the right answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -357,8 +357,8 @@
        "paper_answer": "319",
        "answer_full": "319",
        "points": 1,
-       "help": "Filip says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
-       "read_aloud": "Filip says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
+       "help": "Faisal says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
+       "read_aloud": "Faisal says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
        "model_boxes": false,
        "answer_line": "319 615 329 321",
        "scoring": "auto",

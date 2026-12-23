@@ -988,6 +988,10 @@ def _checked(P, orig, node, mapping):
 # a 24-hour time, an angle's class), a number in the key's working was not recomputed, or the picture keeps
 # numbers the helper draws on its own (jumps, bar parts, fraction parts, coins). These are used as the lesson has them.
 KEEP_AS_LESSON = {
+    ('K_Make_equal_groups_grouping', 'Exit ticket 2'): 'the words said 50, 40 or 60 counters, the picture still shows 30',
+    ('G5_Fraction_line_plots', 'You Do 7'): 'all 8 cups, but 6 Xs, on a line cut into fifths',
+    ('G2_Collect_and_represent_data', 'You Do 3'): 'the blue row ran out of the table',
+    ('G4_Round_to_check_answers', 'You Do 5'): 'always 6,811 + 1,2_5 with only the wrong total changed',
     ('G1_Describe_movement', 'You Do 2'): 'the star moved below the grid, off the squares (keyed 4 or 5, the grid shows 3)',
     ('G1_Describe_movement', 'You Do 6'): 'the counter moved below the grid, so the squares up could not be counted',
     ('G1_Interpret_pictograms_1_1', 'You Do 6'): 'the number sentence changed (4 − 1, 7 − 1) but the pictogram still shows 6 yellow and 1 green',

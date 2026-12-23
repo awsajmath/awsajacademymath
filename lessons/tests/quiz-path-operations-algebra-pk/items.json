@@ -1,0 +1,399 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "PK",
+ "slug": "quiz-path-operations-algebra-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Operations and algebra pathway · review day",
+     "paper": "quiz-path-operations-algebra-pk/w01.pdf",
+     "key": "quiz-path-operations-algebra-pk/w01-key.pdf",
+     "html": "quiz-path-operations-algebra-pk/w01.html",
+     "key_html": "quiz-path-operations-algebra-pk/w01-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "pk-add-more",
+       "id": "PK_Add_more",
+       "title": "Add more"
+      },
+      {
+       "slug": "pk-how-many-did-i-add",
+       "id": "PK_How_many_did_I_add",
+       "title": "How many did I add"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 11,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01",
+        "rule": "count",
+        "msg": "5 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-operations-algebra-pk W01 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-operations-algebra-pk-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven",
+        "7 in all"
+       ],
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+       "points": 1,
+       "help": "Start with 4. Add 3 more. Circle how many now.",
+       "read_aloud": "Start with 4. Add 3 more. Circle how many now.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-pk/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "slug": "pk-add-more",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-pk-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count all the counters. Circle how many.",
+       "form_prompt": "Count all the counters. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle)",
+       "points": 1,
+       "help": "Count all the counters. Circle how many.",
+       "read_aloud": "Count all the counters. Circle how many.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-pk/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "slug": "pk-add-more",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-pk-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "There are 4 apples. Draw 2 more.",
+       "form_prompt": "There are 4 apples. Draw 2 more. How many apples now? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "6 apples"
+       ],
+       "paper_answer": "2 apples drawn: now there are 6",
+       "answer_full": "2 apples drawn: now there are 6",
+       "points": 1,
+       "help": "There are 4 apples. Draw 2 more.",
+       "read_aloud": "There are 4 apples. Draw 2 more.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-pk/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "slug": "pk-add-more",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "plate"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-pk-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Count the yellow counters. Circle how many were added.",
+       "read_aloud": "Count the yellow counters. Circle how many were added.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-pk/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "slug": "pk-how-many-did-i-add",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-pk-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3 (in the middle)",
+       "points": 1,
+       "help": "Count the yellow counters. Circle how many were added.",
+       "read_aloud": "Count the yellow counters. Circle how many were added.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-pk/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "slug": "pk-how-many-did-i-add",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "a lesson problem with new numbers",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "operations-algebra",
+ "strand_name": "Operations and Algebra",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": [
+  {
+   "lesson": "pk-copy-and-continue-simple-patterns",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "pk-deepen-understanding",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "pk-patterns-and-relationships",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
+}
