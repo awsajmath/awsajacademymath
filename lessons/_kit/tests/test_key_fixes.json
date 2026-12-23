@@ -23330,6 +23330,18 @@
     "form": "as on paper"
    },
    "sig_now": "11949b4118b5"
+  },
+  {
+   "sig": "e63dbc7f7c3e",
+   "q": "Write the multiplications for the arrays.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w09 5",
+   "why": "The key put the digits of 10 in the wrong boxes.",
+   "fill": [
+    "10",
+    "10",
+    "20"
+   ],
+   "full": "2 × 5 = 10. 10 × 2 = 20."
   }
  ]
 }
