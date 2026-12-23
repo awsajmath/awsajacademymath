@@ -148,7 +148,7 @@
       const A = cln(S); try { x.run(S); } catch (e) { return; } const Z = cln(S), nz = s => places(s).filter(p => D(s, p)), out = s => nz(s).filter(p => s.out[p]), h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), w = HD.text(h.replace(/<br>/g, ' ')).replace(/\s+/g, ' ').trim(), lit = (Z.lit || []).filter(p => D(Z, p)); let m;
       if (/^Push the cards together/.test(w) && k && out(A).length > 1) L.push({ k, t: 'push', w: 4, Z: A, ps: out(A), ask: h.replace(/^Push the cards together\./, 'Push the cards together. Tap each card.').replace(/<span class="dm-a">([\d.,]+)<\/span>/, '[[$1]]') });
       else if (!k && (m = w.match(/^Show ([\d.,]+)(?=[: ])/)) && numStr(Z) === m[1] && nz(Z).length > 1 && nz(Z).length < 6 && !out(Z).length) L.push({ k, t: 'push', w: 2, Z: Object.assign(cln(Z), { flat: false, one: false, lit: [], win: [], hide: [], out: Object.fromEntries(nz(Z).map(p => [p, true])) }), ps: nz(Z), run: 1, ask: `Make <span class="dm-y">${m[1]}</span>.<br>Push the cards together. Tap each card.` });
-      else if (lit.length === 1 && Z.out[lit[0]] && !/dm-a"/.test(h) && nz(Z).length > 1 && (!k || !A.out[lit[0]]) && /\bplace\b/.test(w)) { const p = lit[0], dg = D(Z, p), dup = nz(Z).filter(q => D(Z, q) === dg).length > 1;
+      else if (lit.length === 1 && Z.out[lit[0]] && !/dm-a"/.test(h) && nz(Z).length > 1 && (!k || (!A.out[lit[0]] && D(A, lit[0]) === D(Z, lit[0]))) && /\bplace\b/.test(w)) { const p = lit[0], dg = D(Z, p), dup = nz(Z).filter(q => D(Z, q) === dg).length > 1;
         const B = cln(k ? A : Z); if (!k) { B.out = {}; B.lit = []; B.hide = []; B.win = []; } L.push({ k, t: 'pick', w: 3, Z: B, p, hide: (Z.hide || []).includes(p), one: Z.one, ask: /^Find the \d/.test(w) && !dup ? `Find the <span class="dm-o">${dg}</span>. Tap it.` : `Which digit is in the ${ONE[p]}s place? Tap it.` }); }
     });
     let pk = 0; L.sort((a, b) => b.w - a.w || a.k - b.k).filter(m => m.t !== 'pick' || (!d.steps.some(x => /^Find the/.test(HD.text(x.say))) ? pk++ < 1 : true)).slice(0, 2).forEach(m => { d.steps[m.k].try = cardTry(m); });
@@ -157,7 +157,7 @@
   }
   // "5 tens is 50." / "4 tens: that is 40." / "50 is 5 tens. Put 5 in the tens place.": the value (or how many) is a box
   function valueAsk(h) {
-    if (/dm-a"/.test(h) || /[+×÷=]/.test(TK.hand.text(h))) return null; const U = '(?:ones?|tens?|hundreds?|thousands?|ten thousands?|hundred thousands?|millions?|tenths?|hundredths?|thousandths?)', T = '(?:<[^>]+>)?', m = h.match(new RegExp(`^${T}[\\d.,]+${T} is ${T}(\\d)${T} (${U})\\. Put \\1`)); if (m) return h.replace(/ Put \d[\s\S]*$/, '').replace(new RegExp(` is (${T})(\\d)`), ' is $1[[$2]]');
+    if (/dm-a"/.test(h) || /[+×÷=]/.test(TK.hand.text(h))) return null; const U = '(?:ones?|tens?|hundreds?|thousands?|ten thousands?|hundred thousands?|millions?|tenths?|hundredths?|thousandths?)', T = '(?:<[^>]+>)?', m = h.match(new RegExp(`^${T}[\\d.,]+${T} is ${T}(\\d)${T} (${U})\\. Put ${T}\\1`)); if (m) return h.replace(/ Put (?:<[^>]+>)?\d[\s\S]*$/, '').replace(new RegExp(` is (${T})(\\d)`), ' is $1[[$2]]');
     let n = 0; const r = h.replace(new RegExp(`(\\d${T} ${U}${T}(?: is|: that is) ${T})([\\d,]*\\d(?:\\.\\d+)?)(?=${T}(?:\\.(?!\\d)|$))`, 'g'), (z, a, b) => { n++; return `${a}[[${b}]]`; }); return n ? r : null;
   }
   function cardTry(m) {

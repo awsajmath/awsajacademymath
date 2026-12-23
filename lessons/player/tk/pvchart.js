@@ -128,6 +128,8 @@
           (t.k === 'plus' || t.k === 'minus' ? `<path d="M${cx - a} ${cy}H${cx + a}${t.k === 'plus' ? `M${cx} ${cy - a}V${cy + a}` : ''}" style="${st}"/>` : ar ? `<path d="M${cx - ar * a * 1.6} ${cy}H${cx + ar * a * 1.6}M${cx + ar * a * 0.6} ${cy - a}L${cx + ar * a * 1.6} ${cy}L${cx + ar * a * 0.6} ${cy + a}" style="${st}"/>` : '') + '</g>';
       }).join('');
       svg.appendChild(g);
+      // the card under the picture settles after the picture is drawn: if the picture changed size, the touch places are drawn again (never under 50 px)
+      [40, 140, 350].forEach(t => setTimeout(() => { if (!g.isConnected || ctx._hand !== T) return; const q = svg.getScreenCTM(); if (q && Math.abs(q.a / k - 1) > 0.02) { g.remove(); HAND.show(ctx, T, drag); } }, t));
       if (ctx._handF != null) { const e = g.querySelector(`[data-hd="${ctx._handF}"]`); ctx._handF = null; if (e && e.focus) try { e.focus({ preventScroll: true }); } catch (x) { /* */ } }
     },
     // a white veil and an orange cross on a piece that is taken away
@@ -151,6 +153,8 @@
     // the words of a step that only tells, with what the student can count (or say) as a box
     ask(say) {
       let h = String(say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''); const u = '(ones?|tens?|hundreds?|thousands?|ten thousands?|hundred thousands?|millions?|tenths?|hundredths?|thousandths?)', t = HAND.text(h.replace(/<br>/g, ' '));
+      const PL = w => { const all = ['thousands', 'hundreds', 'tens', 'ones', 'tenths', 'hundredths'], i = all.indexOf(w); return i < 0 ? null : (i < 1 ? all.slice(0, 3) : i > 3 ? all.slice(3) : all.slice(1, 4)).join('|') + ':' + w; };
+      { const m = h.match(/in the <span class="dm-a">([a-z]+)<\/span> place/), L = m && PL(m[1]); if (L && h.split('dm-a"').length === 2) return h.replace(m[0], `in the [[${L}]] place`); }
       if (/dm-a"/.test(h) || /[+×÷=]|\d − \d/.test(t)) return null;
       const N = d => `(?:<(?:span|b)[^>]*>)?${d}(?:</(?:span|b)>)?`, box = (re, f) => { const m = h.match(re); return m ? h.slice(0, m.index) + f(m) + h.slice(m.index + m[0].length) : null; };
       let r; if ((r = t.match(/^(.*?)\b(Count[^:.]*): (\d[\d, …]*)\./)) && !/\d/.test(r[2])) {      // "Count the tens: 10, 20, 30."
@@ -158,8 +162,8 @@
       if (/^No [a-z ]+\.\s*Write 0\. /.test(t)) return h.replace('Write 0', 'Write [[0]]');
       if (/ is \d+\. \S|So we have/.test(t)) return null;
       // "The 5 is in the tens place. 5 tens." / "Find the 7. It is in the tens place."
-      if ((r = t.match(new RegExp(`(?:The \\d is|It is|^\\d) in the ${u} place`)))) { const all = ['thousands', 'hundreds', 'tens', 'ones', 'tenths', 'hundredths'], w = r[1], i = all.indexOf(w); if (i < 0) return null; const L = i < 1 ? all.slice(0, 3) : i > 3 ? all.slice(3) : all.slice(1, 4);
-        return h.replace(new RegExp(`(in the )${w}( place)`), `$1[[${L.join('|')}:${w}]]$2`).replace(new RegExp(`(\\.|<br>)\\s*(?:That is )?${N('\\d')} ${u}\\.?\\s*$`), '.').replace(/\.\.$/, '.'); }
+      if ((r = t.match(new RegExp(`(?:The \\d is|It is|^\\d) in the ${u} place`)))) { const w = r[1], L = PL(w); if (!L) return null;
+        return h.replace(new RegExp(`(in the )${w}( place)`), `$1[[${L}]]$2`).replace(new RegExp(`(\\.|<br>)\\s*(?:That is )?${N('\\d')} ${u}\\.?\\s*$`), '.').replace(/\.\.$/, '.'); }
       // "4 tens and 6 tens. 6 tens is more."
       if (new RegExp(`\\d+ ${u} is (more|less|the most|the least)`).test(t)) return h.replace(new RegExp(`${N('(\\d+)')} (${u} is (?:more|less|the most|the least))`), '[[$1]] $2');
       // "every digit moves 2 places to the left"
