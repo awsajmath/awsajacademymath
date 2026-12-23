@@ -1254,14 +1254,18 @@
   }
 
   // ----- show / hide -----
-  function fitText(host, span) {
+  function fitText(host, span, inside) {   // inside: words stay inside the box's lines, on more than one line where that is easier to read (Show answer)
     const h = host.clientHeight || 30;
     const around = parseFloat(host.ownerDocument.defaultView.getComputedStyle(host.parentNode).fontSize) || 0;   // the line's own type size
     let fs = Math.max(10, h * 0.78, Math.min(around * 0.8, h * 1.3)); span.style.fontSize = fs + 'px';
     // shrink a long answer to the box's width (measured on screen: the text's own width, not its box's)
     const r = span.ownerDocument.createRange(); r.selectNodeContents(span);
-    const W = host.getBoundingClientRect().width;
-    for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * 1.1) break; fs *= Math.max(0.5, W * 1.05 / tw); span.style.fontSize = fs + 'px'; }
+    const B = host.getBoundingClientRect(), W = B.width, words = inside && /[a-z]{2}/i.test(span.textContent), max = words ? 0.94 : 1.1, to = words ? 0.92 : 1.05;
+    for (let n = 0; n < 6 && W; n++) { const tw = r.getBoundingClientRect().width; if (tw <= W * max) break; fs *= Math.max(0.5, W * to / tw); span.style.fontSize = fs + 'px'; }
+    if (!words || !/\s/.test(span.textContent) || fs > h * 0.42) return;
+    span.style.whiteSpace = 'normal'; span.style.textAlign = 'center';
+    for (let q = h * 0.42; q > fs * 1.15; q *= 0.92) { span.style.fontSize = q + 'px'; const b = r.getBoundingClientRect(); if (b.width <= W * 0.94 && b.height <= B.height * 0.94) return; }
+    span.style.whiteSpace = ''; span.style.fontSize = fs + 'px';
   }
   function showSlot(slot, v, like) {            // like: the picture's own numbers set the size (Show answer)
     const d = slot.ownerDocument;
@@ -1305,7 +1309,7 @@
     slot.classList.add('mg-host');
     const s = d.createElement('span'); s.className = 'mg-a' + (slot.matches('.mg-blank') ? ' blank' : ''); s.textContent = v; slot.appendChild(s);
     if (like && !slot.matches('.mg-blank')) growTo(slot, s, v);
-    fitText(slot, s); slot._mg = s;
+    fitText(slot, s, like); slot._mg = s;
   }
   // a word or a long number in a small box of a sentence: the box gets wider while its answer shows, so the answer is easy to read
   function growTo(slot, s, v) {
@@ -1313,9 +1317,14 @@
     const h = slot.clientHeight || 30; s.style.fontSize = Math.max(10, h * 0.78, Math.min((parseFloat(getComputedStyle(slot.parentNode).fontSize) || 0) * 0.8, h * 1.3)) + 'px';
     const g = slot.ownerDocument.createRange(); g.selectNodeContents(s); const need = g.getBoundingClientRect().width * k * 1.08 + 14; if (need <= slot.offsetWidth) return;
     const old = slot.style.width, sec = slot.closest('section, .ypi') || slot.parentNode, line = slot.parentNode, S = sec.getBoundingClientRect(), top = line.getBoundingClientRect().height;
-    slot.style.width = need + 'px'; slot._mgw = old;
-    const e = slot.ownerDocument.createRange(); e.selectNodeContents(line); const b = e.getBoundingClientRect();
-    if (b.right > S.right - 4 || b.left < S.left + 4 || b.bottom > S.bottom - 2 || line.getBoundingClientRect().height > top * 1.05) { slot.style.width = old; slot._mgw = undefined; }   // no room: the answer gets smaller instead
+    const e = slot.ownerDocument.createRange(); slot._mgw = old;
+    for (const f of [1, 0.85, 0.7, 0.58, 0.47, 0.38]) {   // no room at full size: the widest box that fits, with smaller words
+      if (need * f <= slot.offsetWidth) break;
+      slot.style.width = need * f + 'px'; e.selectNodeContents(line); const b = e.getBoundingClientRect();
+      if (!(b.right > S.right - 4 || b.left < S.left + 4 || b.bottom > S.bottom - 2 || line.getBoundingClientRect().height > top * 1.05)) return;
+      slot.style.width = old;
+    }
+    slot._mgw = undefined;
   }
   function hideSlot(slot) {
     slot.removeAttribute('data-mg-on'); if (slot._mgw !== undefined) { slot.style.width = slot._mgw; slot._mgw = undefined; }
