@@ -228,17 +228,13 @@
   let P, A;
 
   /* ---------------------------------------------------------------- the top bar */
-  // Back names where it goes: the site's own note (awsajReturn.label, when the website saves one), else this lesson's place
-  // in the pathway the teacher follows (seqbar.js: "Grade 3 · Week 5", or the strand), else "the website"
+  // Back names where it goes (re-audit 23 Dec, S08 option A): "Back to the Tigers week", "Back to Grade 3", "Back to Home",
+  // "Back to Multiplication and Division" (aplus.js backTarget: awsajReturn.label when the website saves one, else the page
+  // the teacher came from)
   function backName() {
-    let r = null; try { r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); } catch (e) { }
-    let fresh = false; try { fresh = !!(r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5); } catch (e) { }
-    if (!fresh) return 'the website';
-    if (r.label) return String(r.label);
-    const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
-    if (w && w.kind === 'grade' && w.grade) return w.grade + (w.week ? ' · ' + w.week : '');
-    if (w && w.strand) return w.strand;
-    return 'the website';
+    const AP = window.AwsajAplus;
+    try { if (AP && AP.backTarget) return AP.backTarget().name; } catch (e) { }
+    return 'Home';
   }
   function kicker() {
     const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
@@ -251,6 +247,8 @@
   function words() {
     const b = $('#apBack .bl'), n = backName();
     if (b) { b.textContent = 'Back to ' + n; $('#apBack').title = 'Back to ' + n + ' (the page you opened this lesson from)'; }
+    // the title: one line, cut with "…" when it does not fit; the whole title in the hover tip (S08)
+    const t = $('#aphdr .ttl b'); if (t && !t.title && !t.dataset.awtip) t.title = 'Lesson title\n' + (L.title || t.textContent || '').trim();   // the site tip: gold "Lesson title", the whole title under it
     const k = $('#aphdr .ly-k'); if (k) k.textContent = kicker();
     unitWords();
   }

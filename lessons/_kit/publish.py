@@ -15,6 +15,8 @@ files, which the site does not publish): after a builder changes those files, ru
 home/calendar.js (the school calendar for the stand-alone strand pages) is made from index.html by
 lessons/_kit/build_calendar.js (Node + Playwright): --write runs it when the pacing calendar changed, and --check fails
 while home/calendar.js was made from another calendar.
+home/xp_index.json (the lessons with Extra Practice) is made from the lesson folders by lessons/_kit/build_xp_index.py:
+--write refreshes it and --check fails while it is stale.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
 import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
@@ -257,6 +259,8 @@ def write():
         r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_calendar.js')], cwd=ROOT)
         if r.returncode:
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
+    import build_xp_index
+    print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
 
 
 def check():
@@ -294,6 +298,10 @@ def check():
     ok &= r
     r = calendar_fresh()
     print(f"{CALENDAR}: {'up to date' if r else 'OUT OF DATE (the pacing calendar in index.html changed): run node lessons/_kit/build_calendar.js (or publish.py --write) and commit'}")
+    ok &= r
+    import build_xp_index
+    r = build_xp_index.fresh()
+    print(f"{build_xp_index.OUT}: {'up to date' if r else 'OUT OF DATE (lessons gained or lost Extra Practice): run publish.py --write (or lessons/_kit/build_xp_index.py) and commit'}")
     ok &= r
     return ok
 
