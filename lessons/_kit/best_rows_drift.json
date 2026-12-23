@@ -631,7 +631,10 @@
 "shapes": [
 "circle",
 "semicircle"
-]
+],
+"task": {
+"t": "cutcircle"
+}
 },
 {
 "k": "paperfold",
@@ -1240,6 +1243,139 @@
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the answers, then show each number with your cards.&quot;,"
 }
 ],
+"g1-find-a-half": [
+{
+"from": [
+{
+"k": "fractionbar",
+"den": 2,
+"shaded": 1
+},
+{
+"k": "partition",
+"shape": "rectangle",
+"parts": 2,
+"shade": 1
+},
+{
+"k": "paperfold",
+"shape": "strip",
+"parts": 2,
+"shade": 1
+}
+],
+"to": [
+{
+"k": "fractionbar",
+"den": 2,
+"shaded": 1
+},
+{
+"k": "partition",
+"shape": "rectangle",
+"parts": 2,
+"shade": 1
+},
+{
+"k": "paperfold",
+"job": "fold",
+"items": [
+{
+"s": "cols",
+"ws": [
+1,
+2
+],
+"sh": []
+}
+],
+"ask": "equal",
+"words": "*No*. The 2 parts are not equal.",
+"lb": "Equal parts?",
+"v": "No"
+}
+],
+"pre": ": 1}]\"></div><h5>Teacher words</h5><p>“Equal parts match exactly.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: are the p"
+}
+],
+"g1-find-the-whole": [
+{
+"from": [
+{
+"k": "unitmeasure",
+"mode": "height",
+"unit": "cubes",
+"items": [
+{
+"name": "tower 1",
+"len": 5,
+"color": "red"
+},
+{
+"name": "tower 2",
+"len": 8,
+"color": "blue"
+}
+]
+},
+{
+"k": "numrods",
+"rods": [
+5,
+8
+]
+},
+{
+"k": "cube",
+"towers": [
+5,
+8
+]
+}
+],
+"to": [
+{
+"k": "unitmeasure",
+"mode": "height",
+"unit": "cubes",
+"items": [
+{
+"name": "tower 1",
+"len": 5,
+"color": "red"
+},
+{
+"name": "tower 2",
+"len": 8,
+"color": "blue"
+}
+]
+},
+{
+"k": "cube",
+"towers": [
+5,
+8
+],
+"work": {
+"do": "tall",
+"names": [
+"1st tower",
+"2nd tower"
+],
+"h": [
+5,
+8
+],
+"ask": "taller"
+}
+}
+],
+"pre": "e&quot;}]}]\"></div><h5>Teacher words</h5><p>“Taller means higher.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the taller tower.&quot;, &quot;at&quot;: 2, &quot;corre"
+}
+],
 "g1-four-operations-with-mass": [
 {
 "from": null,
@@ -1424,34 +1560,6 @@
 {
 "from": [
 {
-"k": "gridmap",
-"cols": 4,
-"rows": 1,
-"items": [
-[
-0,
-0,
-"circle"
-],
-[
-1,
-0,
-"triangle"
-],
-[
-2,
-0,
-"square"
-],
-[
-3,
-0,
-"star"
-]
-],
-"char": "none"
-},
-{
 "k": "placescene",
 "scene": "table",
 "ask": "Circle the shape just to the left of the square.",
@@ -1465,37 +1573,24 @@
 "square",
 "star"
 ]
+},
+{
+"k": "position",
+"job": "row",
+"items": [
+"circle",
+"triangle",
+"square",
+"star"
+],
+"ask": "left",
+"of": "square",
+"next": true,
+"letters": true,
+"boxes": true
 }
 ],
 "to": [
-{
-"k": "gridmap",
-"cols": 4,
-"rows": 1,
-"items": [
-[
-0,
-0,
-"circle"
-],
-[
-1,
-0,
-"triangle"
-],
-[
-2,
-0,
-"square"
-],
-[
-3,
-0,
-"star"
-]
-],
-"char": "none"
-},
 {
 "k": "shapes2d",
 "shapes": [
@@ -1846,24 +1941,6 @@
 "obj": "ball"
 },
 {
-"k": "gridmap",
-"cols": 1,
-"rows": 2,
-"items": [
-[
-0,
-1,
-"cat"
-],
-[
-0,
-0,
-"dog"
-]
-],
-"char": "none"
-},
-{
 "k": "cube",
 "towers": [
 2
@@ -1895,24 +1972,6 @@
 "hide": true
 },
 {
-"k": "gridmap",
-"cols": 1,
-"rows": 2,
-"items": [
-[
-0,
-1,
-"cat"
-],
-[
-0,
-0,
-"dog"
-]
-],
-"char": "none"
-},
-{
 "k": "cube",
 "towers": [
 2
@@ -1931,6 +1990,96 @@
 ],
 "pre": "igher up is above. Lower down is below. The cat is above the dog.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the right word card.&"
+},
+{
+"from": [
+{
+"k": "position",
+"job": "stack",
+"clues": [
+"yellow",
+"red",
+"blue",
+"green"
+],
+"order": [
+3,
+0,
+1,
+2
+],
+"says": [
+"Clue 1: green is at the bottom.",
+"Clue 2: yellow is on top.",
+"Clue 3: red is below yellow. Go down 1.",
+"Clue 4: blue is between green and red."
+]
+},
+{
+"k": "cube",
+"colors": [
+"gbry"
+],
+"towers": [
+4
+],
+"work": {
+"do": "clues",
+"tower": "gbry",
+"order": [
+0,
+3,
+2,
+1
+]
+}
+}
+],
+"to": [
+{
+"k": "cube",
+"colors": [
+"gbry"
+],
+"towers": [
+4
+],
+"work": {
+"do": "clues",
+"tower": "gbry",
+"order": [
+0,
+3,
+2,
+1
+]
+}
+},
+{
+"k": "position",
+"job": "stack",
+"clues": [
+"yellow",
+"red",
+"blue",
+"green"
+],
+"order": [
+3,
+0,
+1,
+2
+],
+"says": [
+"Clue 1: green is at the bottom.",
+"Clue 2: yellow is on top.",
+"Clue 3: red is below yellow. Go down 1.",
+"Clue 4: blue is between green and red."
+]
+}
+],
+"pre": "he clues we know first. Blue fills the gap between green and red.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Follow the steps with a counter on the grid.&quot;, &quot;correc"
 }
 ],
 "g1-measure-in-grams": [
@@ -2104,6 +2253,562 @@
 ],
 "pre": "e half way round. The short hand has gone half way from 11 to 12.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;,"
+}
+],
+"g1-odd-and-even-numbers": [
+{
+"from": [
+{
+"k": "hundred",
+"end": 100,
+"multiples": 2,
+"window": [
+1,
+40
+]
+},
+{
+"k": "sorter",
+"items": [
+12,
+15,
+26,
+31,
+40
+],
+"groups": [
+"even",
+"odd"
+],
+"sort": "even"
+},
+{
+"k": "datatable",
+"corner": "Number",
+"cols": [
+"Ones",
+"Pairs",
+"Left"
+],
+"rows": [
+"12",
+"15",
+"26",
+"31",
+"40"
+],
+"data": [
+[
+2,
+1,
+0
+],
+[
+5,
+2,
+1
+],
+[
+6,
+3,
+0
+],
+[
+1,
+0,
+1
+],
+[
+0,
+0,
+0
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Number",
+"Ones",
+"Pairs",
+"Left"
+],
+"rows": [
+[
+"12",
+"2@1",
+"1@1",
+"0@1"
+],
+[
+"15",
+"5@2",
+"2@2",
+"1@2"
+],
+[
+"26",
+"6@1",
+"3@1",
+"0@1"
+],
+[
+"31",
+"1@2",
+"0@2",
+"1@2"
+],
+[
+"40",
+"0@1",
+"0@1",
+"0@1"
+]
+],
+"hl": [
+-1,
+[
+0,
+2
+],
+[
+1,
+3
+],
+-1
+],
+"say": [
+"Tens always make pairs. So look at the {ones}.",
+"2, 6 and 0 ones have |0 left over|. They are even.",
+"5 and 1 ones have ~1 left over~. 15 and 31 are odd.",
+"Circle [12, 26 and 40]. // 0 left over means even. // *12, 26 and 40* are even."
+],
+"eq": [
+"Even:",
+"12, 26, 40"
+]
+}
+}
+],
+"to": [
+{
+"k": "hundred",
+"end": 100,
+"multiples": 2,
+"window": [
+1,
+40
+]
+},
+{
+"k": "sorter",
+"items": [
+12,
+15,
+26,
+31,
+40
+],
+"groups": [
+"even",
+"odd"
+],
+"sort": "even"
+},
+{
+"k": "datatable",
+"corner": "Number",
+"cols": [
+"Ones",
+"Pairs",
+"Left"
+],
+"rows": [
+"12",
+"15",
+"26",
+"31",
+"40"
+],
+"data": [
+[
+2,
+1,
+0
+],
+[
+5,
+2,
+1
+],
+[
+6,
+3,
+0
+],
+[
+1,
+0,
+1
+],
+[
+0,
+0,
+0
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Number",
+"Ones",
+"Pairs",
+"Left"
+],
+"rows": [
+[
+"12",
+"2@1",
+"1@1",
+"0@1"
+],
+[
+"15",
+"5@2",
+"2@2",
+"1@2"
+],
+[
+"26",
+"6@1",
+"3@1",
+"0@1"
+],
+[
+"31",
+"1@2",
+"0@2",
+"1@2"
+],
+[
+"40",
+"0@1",
+"0@1",
+"0@1"
+]
+],
+"hl": [
+-1,
+[
+0,
+2
+],
+[
+1,
+3
+],
+-1
+],
+"say": [
+"Tens always make pairs. So look at the {ones}.",
+"2, 6 and 0 ones have |0 left over|. They are even.",
+"5 and 1 one have ~1 left over~. 15 and 31 are odd.",
+"Circle [12, 26 and 40]. // 0 left over means even. // *12, 26 and 40* are even."
+],
+"eq": [
+"Even:",
+"12, 26, 40"
+]
+}
+}
+],
+"pre": ";end&quot;: 100, &quot;multiples&quot;: 2, &quot;window&quot;: [1, 40]}]\"></div>",
+"post": "<h4>Introduce</h4><p>In this problem we find the even numbers.</p><h4>Teaching point</h4><p>★★ Ones digit rule.</p><h4>How to do it</h4><ol><li>Look at each one"
+}
+],
+"g1-quarter-past-and-quarter-to": [
+{
+"from": [
+{
+"k": "fractioncircles",
+"den": 4,
+"shaded": 1
+},
+{
+"k": "partition",
+"shape": "circle",
+"parts": 4,
+"shade": 1
+},
+{
+"k": "turns",
+"start": "up",
+"turn": "quarter",
+"dir": "clockwise",
+"around": [
+"12",
+"3",
+"6",
+"9"
+]
+}
+],
+"to": [
+{
+"k": "fractioncircles",
+"den": 4,
+"shaded": 1
+},
+{
+"k": "partition",
+"shape": "circle",
+"parts": 4,
+"shade": 1
+},
+{
+"k": "paperfold",
+"job": "fold",
+"items": [
+{
+"s": "circle",
+"n": 4,
+"sh": [
+0
+]
+}
+],
+"ask": "name",
+"words": "*Yes*. 1 quarter is shaded.",
+"lb": "1 quarter?",
+"v": "Yes"
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we check a quarter.</p><h4>Teaching point</h4><p>4 equal parts, 1 shaded: a quarter.</p><h4>How to do it</h4><ol><li>Count "
+},
+{
+"from": [
+{
+"k": "fractioncircles",
+"den": 4,
+"shaded": 1
+},
+{
+"k": "clock",
+"time": "12:15"
+},
+{
+"k": "turns",
+"start": "up",
+"turn": "quarter",
+"dir": "clockwise",
+"around": [
+"12",
+"3",
+"6",
+"9"
+]
+}
+],
+"to": [
+{
+"k": "clock",
+"time": "12:15",
+"task": {
+"t": "turn",
+"p": [
+{
+"q": 1,
+"say": "The hand turns the way a clock goes: a [o:quarter turn]. Now it points to the right side."
+}
+],
+"ans": [
+"3"
+],
+"fin": "Read the number on the right side. It is [a:3].",
+"why": "12 is at the top. 3 is a quarter of the way around.",
+"echo": "The right side is *3*.",
+"h": "The right side:",
+"show": "3",
+"who": "Find 12 at the top. The hand points"
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Number"
+],
+"rows": [
+"top",
+"bottom",
+"right"
+],
+"data": [
+[
+"12"
+],
+[
+"6"
+],
+[
+"?"
+]
+],
+"corner": "Side",
+"work": {
+"do": "table",
+"head": [
+"Side",
+"Number"
+],
+"rows": [
+[
+"top",
+"12"
+],
+[
+"bottom",
+"6"
+],
+[
+"right",
+"3@2"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"The top number is {12}.",
+"The bottom number is |6|.",
+"Go around from 12: 1, 2, 3. The right side is [3]. // 3 is a quarter of the way around. // The right side is *3*."
+],
+"eq": [
+"The right side:",
+"3"
+]
+}
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we find 3 on the clock.</p><h4>Teaching point</h4><p>3 is on the right side, a quarter of the way round.</p><h4>How to do i"
+}
+],
+"g1-recognise-2d-and-3d-shapes": [
+{
+"from": [
+{
+"k": "matchline",
+"a": 1,
+"b": 4,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "find",
+"one": "word 2D, 5 sides",
+"of": [
+"hexagon",
+"square pyramid",
+"pentagon",
+"square"
+],
+"i": 2,
+"names": [
+"A",
+"B",
+"C",
+"D"
+],
+"ask": "We need [2D] and [5 sides]. Check each one.",
+"no": [
+"6 sides",
+"it is 3D, not flat",
+"4 sides"
+],
+"yes": "Flat, and 5 sides",
+"fin": "Circle this one",
+"wh": "It is flat and it has 5 sides.",
+"echo": "Jaber's shape is a <b>pentagon</b>.",
+"eq": "Jaber's shape:",
+"res": "C"
+}
+},
+{
+"k": "shapes3d",
+"shapes": [
+"square pyramid"
+],
+"task": {
+"t": "pick",
+"items": [
+"hexagon purple",
+"pyramid purple",
+"pentagon purple",
+"square purple"
+],
+"by": "sides",
+"want": "5 sides"
+}
+}
+],
+"to": [
+{
+"k": "shapes3d",
+"shapes": [
+"square pyramid"
+],
+"task": {
+"t": "pick",
+"items": [
+"hexagon purple",
+"pyramid purple",
+"pentagon purple",
+"square purple"
+],
+"by": "sides",
+"want": "5 sides"
+}
+},
+{
+"k": "matchline",
+"a": 1,
+"b": 4,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "find",
+"one": "word 2D, 5 sides",
+"of": [
+"hexagon",
+"square pyramid",
+"pentagon",
+"square"
+],
+"i": 2,
+"names": [
+"A",
+"B",
+"C",
+"D"
+],
+"ask": "We need [2D] and [5 sides]. Check each one.",
+"no": [
+"6 sides",
+"it is 3D, not flat",
+"4 sides"
+],
+"yes": "Flat, and 5 sides",
+"fin": "Circle this one",
+"wh": "It is flat and it has 5 sides.",
+"echo": "Jaber's shape is a <b>pentagon</b>.",
+"eq": "Jaber's shape:",
+"res": "C"
+}
+}
+],
+"pre": ";]}]\"></div><h5>Teacher words</h5><p>“2D and 5 sides: a pentagon.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to Jaber&#x27;s shape.&quot;, &quot;at&quot;: 3, &quot;cor"
 }
 ],
 "g1-recognise-a-quarter": [
@@ -2434,6 +3139,354 @@
 ],
 "pre": "er words</h5><p>“Three quarters needs 4 EQUAL parts and 3 shaded.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to all the shapes that show three quarters.&quot;, &quot;c"
+}
+],
+"g1-shape-patterns-with-turns": [
+{
+"from": [
+{
+"k": "turns",
+"job": "spin",
+"sh": "arrow",
+"start": "up",
+"q": 2,
+"shown": 1,
+"next": 3,
+"own": true
+},
+{
+"k": "datatable",
+"cols": [
+"It points"
+],
+"rows": [
+"1st",
+"2nd",
+"3rd",
+"4th"
+],
+"data": [
+[
+"up"
+],
+[
+"down"
+],
+[
+"up"
+],
+[
+"?"
+]
+],
+"corner": "Shape",
+"work": {
+"do": "table",
+"head": [
+"Shape",
+"It points"
+],
+"rows": [
+[
+"1st",
+"up"
+],
+[
+"2nd",
+"down@1"
+],
+[
+"3rd",
+"up@2"
+],
+[
+"4th",
+"down@3"
+]
+],
+"hl": [
+0,
+1,
+2,
+3
+],
+"say": [
+"Draw your shape. It points {up}.",
+"Make a half turn. Now it points |down|.",
+"Make a half turn more. It points ~up~.",
+"Draw 4 shapes: [up, down, up, down]. // A half turn points the shape the other way. // *Up, down, up, down*."
+],
+"eq": [
+"The pattern:",
+"up, down, up, down"
+]
+}
+},
+{
+"k": "gridmap",
+"job": "spin",
+"sh": "arrow",
+"start": "up",
+"q": 2,
+"shown": 1,
+"next": 3,
+"own": true
+}
+],
+"to": [
+{
+"k": "turns",
+"job": "spin",
+"sh": "arrow",
+"start": "up",
+"q": 2,
+"shown": 1,
+"next": 3,
+"own": true
+},
+{
+"k": "datatable",
+"cols": [
+"It points"
+],
+"rows": [
+"1st",
+"2nd",
+"3rd",
+"4th"
+],
+"data": [
+[
+"up"
+],
+[
+"down"
+],
+[
+"up"
+],
+[
+"?"
+]
+],
+"corner": "Shape",
+"work": {
+"do": "table",
+"head": [
+"Shape",
+"It points"
+],
+"rows": [
+[
+"1st",
+"up"
+],
+[
+"2nd",
+"down@1"
+],
+[
+"3rd",
+"up@2"
+],
+[
+"4th",
+"down@3"
+]
+],
+"hl": [
+0,
+1,
+2,
+3
+],
+"say": [
+"Draw your shape. It points {up}.",
+"Make a half turn. Now it points |down|.",
+"Make a half turn more. It points ~up~.",
+"Draw 4 shapes: [up, down, up, down]. // A half turn points the shape the other way. // *Up, down, up, down*."
+],
+"eq": [
+"The pattern:",
+"up, down, up, down"
+]
+}
+}
+],
+"pre": ">“It is the same arrow each time. It makes a half turn each time.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the turn arrow to show 4 shapes.&quot;, &quot;correct_when&q"
+}
+],
+"g1-sort-3d-shapes": [
+{
+"from": [
+{
+"k": "sorter",
+"items": [
+"A",
+"B",
+"C",
+"D"
+],
+"groups": [
+"only flat faces",
+"curved surface"
+],
+"answers": [
+0,
+0,
+0,
+1
+],
+"work": {
+"do": "boxes",
+"items": [
+[
+"square pyramid",
+0,
+"Flat faces and a point"
+],
+[
+"square pyramid",
+0,
+"Flat faces and a point"
+],
+[
+"square pyramid",
+0,
+"Flat faces and a point"
+],
+[
+"cone",
+1,
+"It has a curved surface"
+]
+],
+"boxes": [
+"only flat faces",
+"curved surface"
+],
+"ask": "Which shape is [not like] the others?",
+"fin": "The odd one out is [D], the cone.",
+"why": "The 3 pyramids have only flat faces.",
+"echo": "The <b>cone</b> has a curved surface.",
+"eq": [
+"Odd one out:",
+"D"
+],
+"hot": 1,
+"names": [
+"A",
+"B",
+"C",
+"D"
+]
+}
+},
+{
+"k": "shapes3d",
+"shapes": [
+"square pyramid",
+"cone"
+],
+"task": {
+"t": "pick",
+"items": [
+"pyramid blue",
+"pyramid blue",
+"pyramid blue",
+"cone blue"
+],
+"by": "surface",
+"odd": 1
+}
+}
+],
+"to": [
+{
+"k": "shapes3d",
+"shapes": [
+"square pyramid",
+"cone"
+],
+"task": {
+"t": "pick",
+"items": [
+"pyramid blue",
+"pyramid blue",
+"pyramid blue",
+"cone blue"
+],
+"by": "surface",
+"odd": 1
+}
+},
+{
+"k": "sorter",
+"items": [
+"A",
+"B",
+"C",
+"D"
+],
+"groups": [
+"only flat faces",
+"curved surface"
+],
+"answers": [
+0,
+0,
+0,
+1
+],
+"work": {
+"do": "boxes",
+"items": [
+[
+"square pyramid",
+0,
+"Flat faces and a point"
+],
+[
+"square pyramid",
+0,
+"Flat faces and a point"
+],
+[
+"square pyramid",
+0,
+"Flat faces and a point"
+],
+[
+"cone",
+1,
+"It has a curved surface"
+]
+],
+"boxes": [
+"only flat faces",
+"curved surface"
+],
+"ask": "Which shape is [not like] the others?",
+"fin": "The odd one out is [D], the cone.",
+"why": "The 3 pyramids have only flat faces.",
+"echo": "The <b>cone</b> has a curved surface.",
+"eq": [
+"Odd one out:",
+"D"
+],
+"hot": 1,
+"names": [
+"A",
+"B",
+"C",
+"D"
+]
+}
+}
+],
+"pre": "p>“3 are pyramids with flat faces. The cone has a curved surface.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the odd one out.&quot;, &quot;at&quot;: 4, &quot;correc"
 }
 ],
 "g1-subtract-two-2-digit-numbers-across-a-10": [
@@ -3232,6 +4285,58 @@
 "post": "<h4>Introduce</h4><p>In this problem Lina gets money, then spends.</p><h4>Teaching point</h4><p>45, then 25: QR 25.</p><h4>How to do it</h4><ol><li>Read it two "
 }
 ],
+"g2-add-and-subtract-capacity-and-volume": [
+{
+"from": [
+{
+"k": "jug",
+"value": 450,
+"max": 1000,
+"step": 50,
+"unit": "ml"
+},
+{
+"k": "numberline",
+"from": 0,
+"to": 500,
+"step": 50,
+"jumps": [
+[
+450,
+300,
+"−150"
+]
+],
+"labels": "all"
+}
+],
+"to": [
+{
+"k": "jug",
+"value": 450,
+"max": 500,
+"step": 50,
+"unit": "ml"
+},
+{
+"k": "numberline",
+"from": 0,
+"to": 500,
+"step": 50,
+"jumps": [
+[
+450,
+300,
+"−150"
+]
+],
+"labels": "all"
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we subtract milliliters.</p><h4>Teaching point</h4><p>450 − 150 = 300 mL.</p><h4>How to do it</h4><ol><li>Subtract the hund"
+}
+],
 "g2-apply-number-bonds-within-10": [
 {
 "from": [
@@ -3497,6 +4602,516 @@
 "note": "<h4>Introduce</h4><p>In this problem we check Luay's idea.</p><h4>Teaching point</h4><p>1 kg is 1,000 g, so 1 kg is heavier than 900 g.</p><h4>How to do it</h4><ol><li>1 kg = 1,000 g.</li><li>Compare 900 and 1,000.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Frame: “False. 1 kg is heavier.”"
 }
 ],
+"g2-convert-pounds-and-pence-us-dollars-cents": [
+{
+"from": [
+{
+"k": "pvchart",
+"digits": 150,
+"cols": [
+"H",
+"T",
+"O"
+]
+},
+{
+"k": "base10",
+"a": 150,
+"op": "show"
+},
+{
+"k": "arrowcards",
+"n": 150,
+"split": true
+}
+],
+"to": [
+{
+"k": "convert",
+"pair": "qr-dh",
+"rows": [
+1,
+2
+],
+"job": {
+"t": "parts",
+"tot": 150,
+"whole": "150 dh",
+"p": [
+[
+100,
+"100 dh"
+],
+[
+50,
+"50 dh"
+]
+],
+"res": "QR 1 and 50 dh",
+"eq": "150 dh",
+"lab": "150 dh",
+"say": [
+"Here is [y|150 dh]. 100 dh is QR 1.",
+"Split it: 150 is [o|100] and [g|50].",
+"100 dh is QR 1. 50 dh stays. It is [a|QR 1 and 50 dh]. Circle [a|a) QR 1 and 50 dh]."
+],
+"why": "1 hundred makes QR 1.",
+"echo": "150 dh is <b>QR 1 and 50 dh</b>.",
+"need": "a) QR 1 and 50 dh"
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Dirhams",
+"Money"
+],
+"rows": [
+"hundreds",
+"left"
+],
+"data": [
+[
+"100",
+"QR 1"
+],
+[
+"50",
+"?"
+]
+],
+"corner": "Split",
+"work": {
+"do": "table",
+"head": [
+"Split",
+"Dirhams",
+"Money"
+],
+"rows": [
+[
+"hundreds",
+"100",
+"QR 1@1"
+],
+[
+"left",
+"50",
+"50 dh@2"
+]
+],
+"hl": [
+-1,
+0,
+1
+],
+"say": [
+"Split 150 dh: {100} and {50}.",
+"100 dh is |QR 1|.",
+"50 dh is less than 100 dh. It stays [50 dh]. The answer is [QR 1 and 50 dh]. Circle [a) QR 1 and 50 dh]. // 1 hundred makes QR 1. // 150 dh is *QR 1 and 50 dh*."
+],
+"eq": [
+"150 dh =",
+"QR 1 and 50 dh"
+]
+}
+}
+],
+"pre": "ds</h5><p>“Each 100 dh makes 1 riyal. What is left stays dirhams.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the one that is equal"
+},
+{
+"from": [
+{
+"k": "pvchart",
+"digits": 718,
+"cols": [
+"H",
+"T",
+"O"
+]
+},
+{
+"k": "base10",
+"a": 718,
+"op": "show"
+},
+{
+"k": "arrowcards",
+"n": 718,
+"split": true
+}
+],
+"to": [
+{
+"k": "coins",
+"bills": [
+5,
+1,
+1
+],
+"coins": [
+10,
+5,
+1,
+1,
+1
+]
+},
+{
+"k": "convert",
+"pair": "qr-dh",
+"rows": [
+1,
+2
+],
+"job": {
+"t": "parts",
+"tot": 718,
+"whole": "718 dh",
+"p": [
+[
+700,
+"700 dh"
+],
+[
+18,
+"18 dh"
+]
+],
+"res": "QR 7 and 18 dh",
+"eq": "718 dh",
+"lab": "718 dh",
+"say": [
+"Here is [y|718 dh]. 100 dh is QR 1.",
+"Split it: 718 is [o|700] and [g|18].",
+"700 dh is QR 7. 18 dh stays. It is [a|QR 7 and 18 dh]."
+],
+"why": "7 hundreds make QR 7.",
+"echo": "718 dh is <b>QR 7 and 18 dh</b>."
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Dirhams",
+"Money"
+],
+"rows": [
+"hundreds",
+"left"
+],
+"data": [
+[
+"700",
+"QR 7"
+],
+[
+"18",
+"?"
+]
+],
+"corner": "Split",
+"work": {
+"do": "table",
+"head": [
+"Split",
+"Dirhams",
+"Money"
+],
+"rows": [
+[
+"hundreds",
+"700",
+"QR 7@1"
+],
+[
+"left",
+"18",
+"18 dh@2"
+]
+],
+"hl": [
+-1,
+0,
+1
+],
+"say": [
+"Split 718 dh: {700} and {18}.",
+"100 dh is QR 1. 700 dh is |QR 7|.",
+"18 dh is less than 100 dh. It stays [18 dh]. The answer is [QR 7 and 18 dh]. // 7 hundreds make QR 7. // 718 dh is *QR 7 and 18 dh*."
+],
+"eq": [
+"718 dh =",
+"QR 7 and 18 dh"
+]
+}
+}
+],
+"pre": "ds</h5><p>“Each 100 dh makes 1 riyal. What is left stays dirhams.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right amount.&quo"
+},
+{
+"from": [
+{
+"k": "pvchart",
+"digits": 409,
+"cols": [
+"H",
+"T",
+"O"
+]
+},
+{
+"k": "base10",
+"a": 409,
+"op": "show"
+},
+{
+"k": "arrowcards",
+"n": 409,
+"split": true
+}
+],
+"to": [
+{
+"k": "coins",
+"bills": [
+1,
+1,
+1,
+1
+],
+"coins": [
+5,
+1,
+1,
+1,
+1
+]
+},
+{
+"k": "convert",
+"pair": "qr-dh",
+"rows": [
+1,
+2
+],
+"job": {
+"t": "parts",
+"tot": 409,
+"whole": "409 dh",
+"p": [
+[
+400,
+"400 dh"
+],
+[
+9,
+"9 dh"
+]
+],
+"res": "QR 4 and 9 dh",
+"eq": "409 dh",
+"lab": "409 dh",
+"say": [
+"Here is [y|409 dh]. 100 dh is QR 1.",
+"Split it: 409 is [o|400] and [g|9]. There are 0 tens.",
+"400 dh is QR 4. 9 dh stays. It is [a|QR 4 and 9 dh]."
+],
+"why": "4 hundreds make QR 4.",
+"echo": "409 dh is <b>QR 4 and 9 dh</b>."
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Dirhams",
+"Money"
+],
+"rows": [
+"hundreds",
+"left"
+],
+"data": [
+[
+"400",
+"QR 4"
+],
+[
+"9",
+"?"
+]
+],
+"corner": "Split",
+"work": {
+"do": "table",
+"head": [
+"Split",
+"Dirhams",
+"Money"
+],
+"rows": [
+[
+"hundreds",
+"400",
+"QR 4@1"
+],
+[
+"left",
+"9",
+"9 dh@2"
+]
+],
+"hl": [
+-1,
+0,
+1
+],
+"say": [
+"Split 409 dh: {400} and {9}.",
+"100 dh is QR 1. 400 dh is |QR 4|.",
+"9 dh is less than 100 dh. It stays [9 dh]. The answer is [QR 4 and 9 dh]. // 4 hundreds make QR 4. // 409 dh is *QR 4 and 9 dh*."
+],
+"eq": [
+"409 dh =",
+"QR 4 and 9 dh"
+]
+}
+}
+],
+"pre": "ds</h5><p>“Each 100 dh makes 1 riyal. What is left stays dirhams.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right amount.&quo"
+},
+{
+"from": [
+{
+"k": "pvchart",
+"digits": 645,
+"cols": [
+"H",
+"T",
+"O"
+]
+},
+{
+"k": "base10",
+"a": 645,
+"op": "show"
+},
+{
+"k": "arrowcards",
+"n": 645,
+"split": true
+}
+],
+"to": [
+{
+"k": "coins",
+"bills": [
+5,
+1
+],
+"coins": [
+25,
+10,
+10
+]
+},
+{
+"k": "convert",
+"pair": "qr-dh",
+"rows": [
+1,
+2
+],
+"job": {
+"t": "parts",
+"tot": 645,
+"whole": "645 dh",
+"p": [
+[
+600,
+"600 dh"
+],
+[
+45,
+"45 dh"
+]
+],
+"res": "QR 6 and 45 dh",
+"eq": "645 dh",
+"lab": "645 dh",
+"say": [
+"Here is [y|645 dh]. 100 dh is QR 1.",
+"Split it: 645 is [o|600] and [g|45].",
+"600 dh is QR 6. 45 dh stays. It is [a|QR 6 and 45 dh]."
+],
+"why": "6 hundreds make QR 6.",
+"echo": "645 dh is <b>QR 6 and 45 dh</b>."
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Dirhams",
+"Money"
+],
+"rows": [
+"hundreds",
+"left"
+],
+"data": [
+[
+"600",
+"QR 6"
+],
+[
+"45",
+"?"
+]
+],
+"corner": "Split",
+"work": {
+"do": "table",
+"head": [
+"Split",
+"Dirhams",
+"Money"
+],
+"rows": [
+[
+"hundreds",
+"600",
+"QR 6@1"
+],
+[
+"left",
+"45",
+"45 dh@2"
+]
+],
+"hl": [
+-1,
+0,
+1
+],
+"say": [
+"Split 645 dh: {600} and {45}.",
+"100 dh is QR 1. 600 dh is |QR 6|.",
+"45 dh is less than 100 dh. It stays [45 dh]. The answer is [QR 6 and 45 dh]. // 6 hundreds make QR 6. // 645 dh is *QR 6 and 45 dh*."
+],
+"eq": [
+"645 dh =",
+"QR 6 and 45 dh"
+]
+}
+}
+],
+"pre": "ds</h5><p>“Each 100 dh makes 1 riyal. What is left stays dirhams.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right amount.&quo"
+}
+],
 "g2-count-in-50s": [
 {
 "from": [
@@ -3620,6 +5235,142 @@
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we test Jaber's way.</p><h4>Teaching point</h4><p>70 and 8 are not multiples of 3, so they do not divide. 60 and 18 do: 20 + 6 = 26.</p><h4>How to do it</h4><ol><li>Is 70 a multiple of 3? No.</li><li>Use 60 and 18.</li><li>26. Circle False.</li></ol><h4>ELL acces"
+}
+],
+"g2-draw-bar-charts": [
+{
+"from": [
+{
+"k": "barchart",
+"cats": [
+"Red",
+"Blue"
+],
+"vals": [
+6,
+4
+],
+"step": 2,
+"max": 10
+},
+{
+"k": "tally",
+"cats": [
+"Red",
+"Blue"
+],
+"counts": [
+6,
+4
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Total"
+],
+"rows": [
+"Red",
+"Blue"
+],
+"data": [
+[
+6
+],
+[
+4
+]
+]
+}
+],
+"to": [
+{
+"cats": [
+"Red",
+"Blue"
+],
+"counts": [
+6,
+4
+],
+"k": "tally",
+"work": {
+"do": "twos",
+"rows": [
+[
+"10",
+10
+]
+],
+"by": 2,
+"unit": "none",
+"count": 1,
+"say": [
+"The scale goes up in {2s}. Make 10 tally marks.",
+"Ring the marks in |2s|. Count by 2s as you go.",
+"Each ring is the next line on the graph: [2, 4, 6, 8, 10]. // Each line is 2 more. // The scale is *2, 4, 6, 8, 10*."
+],
+"eq": [
+"The scale:",
+"2, 4, 6, 8, 10"
+]
+}
+},
+{
+"cats": [
+"Red",
+"Blue"
+],
+"vals": [
+6,
+4
+],
+"step": 2,
+"max": 10,
+"k": "barchart",
+"work": {
+"do": "bars",
+"bars": [
+[
+"Red",
+[
+[
+0,
+"r",
+0,
+""
+]
+]
+],
+[
+"Blue",
+[
+[
+0,
+"b",
+0,
+""
+]
+]
+]
+],
+"max": 10,
+"step": 2,
+"labels": 2,
+"say": [
+"The scale starts at 0. It goes up in {2s}. Each line is 2 more.",
+"Start at 0. Add 2 for each line: |2, 4| ...",
+"Keep adding 2: [2, 4, 6, 8, 10]. // The step is the same all the way up. // The scale is *2, 4, 6, 8, 10*."
+],
+"eq": [
+"The scale:",
+"2, 4, 6, 8, 10"
+]
+}
+}
+],
+"pre": "v><h5>Teacher words</h5><p>“A scale counts in equal steps from 0.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the missing numbers.&quot;, &quot;frame&quot;: &quot;The m"
 }
 ],
 "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
@@ -3956,6 +5707,47 @@
 ],
 "g2-hours-and-minutes-use-durations": [
 {
+"from": [
+{
+"k": "clock",
+"time": "3:00",
+"to": "4:00"
+},
+{
+"k": "countingstick",
+"step": 5,
+"ask": [
+12
+],
+"answer": 60
+},
+{
+"k": "convert",
+"pair": "h-min",
+"rows": [
+1
+]
+}
+],
+"to": [
+{
+"k": "clock",
+"time": "3:00",
+"to": "4:00"
+},
+{
+"k": "countingstick",
+"step": 5,
+"ask": [
+12
+],
+"answer": 60
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we say the minutes in 1 hour.</p><h4>Teaching point</h4><p>The minute hand goes around once: 60 minutes.</p><h4>How to do i"
+},
+{
 "from": null,
 "to": [
 {
@@ -4152,6 +5944,31 @@
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we check Amal.</p><h4>Teaching point</h4><p>24 tens ÷ 8 tens = 3, the same as 24 ÷ 8 = 3. Both numbers are tens, so the answer is 3, not 30.</p><h4>How to do it</h4><ol><li>24 ÷ 8 = 3.</li><li>240 is 24 tens. 80 is 8 tens.</li><li>How many 8 tens in 24 tens? 3.</"
+},
+{
+"from": null,
+"to": [
+{
+"k": "equalgroups",
+"groups": 4,
+"each": "?",
+"total": 120,
+"answer": 30
+},
+{
+"k": "pvchart",
+"digits": 120
+},
+{
+"k": "barmodel",
+"mode": "share",
+"total": 120,
+"groups": 4,
+"each": "?",
+"answer": 30
+}
+],
+"note": "<h4>Introduce</h4><p>In this problem we check a fact.</p><h4>Teaching point</h4><p>12 tens ÷ 4 = 3 tens = 30. False.</p><h4>How to do it</h4><ol><li>Use 12 ÷ 4 = 3.</li><li>120 is 12 tens, so the answer is 3 tens.</li></ol><h4>ELL access</h4><p>Read the question aloud.</p><h4>Tier 2-3 access</h4><p>"
 }
 ],
 "g2-make-3d-shapes": [
@@ -4747,6 +6564,201 @@
 "note": "<h4>Introduce</h4><p>In this problem Dana is wrong.</p><h4>Teaching point</h4><p>Scale A goes to 4 kg, scale B to 10 kg; A shows 3 kg, B shows 5 kg, so B is heavier.</p><h4>How to do it</h4><ol><li>Find each biggest number.</li><li>Read A and B.</li><li>Compare.</li></ol><h4>Tell students</h4><p>“Re"
 }
 ],
+"g2-measure-perimeter": [
+{
+"from": [
+{
+"k": "perimeter",
+"sides": [
+4,
+2,
+4,
+2
+],
+"units": "cm",
+"show": "perimeter",
+"walk": true
+},
+{
+"k": "barmodel",
+"mode": "partwhole",
+"whole": "?",
+"parts": [
+4,
+2,
+4,
+2
+],
+"answer": 12,
+"unit": "cm"
+},
+{
+"k": "ruler",
+"unit": "cm",
+"length": 15,
+"start": 0,
+"end": 4,
+"object": "stick",
+"job": {
+"t": "sides",
+"shape": "rect",
+"s": [
+4,
+2,
+4,
+2
+],
+"read": 1
+}
+}
+],
+"to": [
+{
+"k": "ruler",
+"unit": "cm",
+"length": 15,
+"start": 0,
+"end": 5,
+"object": "stick",
+"job": {
+"t": "sides",
+"shape": "rect",
+"s": [
+5,
+2,
+5,
+2
+],
+"read": 1
+}
+},
+{
+"k": "walkedge",
+"job": "rects",
+"ask": "perimeter",
+"unit": "cm",
+"items": [
+{
+"w": 5,
+"h": 2
+}
+],
+"words": "The perimeter is *14 cm*.",
+"lb": "Perimeter:",
+"v": "14 cm"
+}
+],
+"pre": "uot;: 4, &quot;object&quot;: &quot;stick&quot;, &quot;length&quot;: 10}]\"></div>",
+"post": "<h4>Introduce</h4><p>In this problem we read the rulers.</p><h4>Teaching point</h4><p>4 + 2 + 4 + 2 = 12 cm.</p><h4>How to do it</h4><p>1. Read the bottom: 4. 2"
+}
+],
+"g2-metres-centimetres-and-millimetres": [
+{
+"from": [
+{
+"k": "counters",
+"n": 17,
+"rows": 2
+},
+{
+"k": "hundred",
+"shade": [
+14,
+17,
+20
+]
+},
+{
+"k": "tenframe",
+"count": 17,
+"frames": 2
+}
+],
+"to": [
+{
+"k": "sorter",
+"items": [
+14,
+17,
+20
+],
+"groups": [
+"even",
+"odd"
+],
+"sort": "even"
+},
+{
+"k": "datatable",
+"cols": [
+"Pairs",
+"Left over"
+],
+"rows": [
+"14",
+"20",
+"17"
+],
+"data": [
+[
+"7",
+"0"
+],
+[
+"10",
+"0"
+],
+[
+"8",
+"?"
+]
+],
+"corner": "Number",
+"work": {
+"do": "table",
+"head": [
+"Number",
+"Pairs",
+"Left over"
+],
+"rows": [
+[
+"14",
+"7",
+"0"
+],
+[
+"20",
+"10",
+"0"
+],
+[
+"17",
+"8",
+"1@2"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"14 makes 7 pairs. {0} are left. 14 is even.",
+"20 makes 10 pairs. |0| are left. 20 is even.",
+"17 makes 8 pairs. [1] is left over. 17 is odd. Circle 17. // Odd numbers have 1 left over. // *17* is odd."
+],
+"eq": [
+"Left over in 17:",
+"1"
+]
+}
+}
+],
+"pre": "[14, 17, 20]}]\"></div><h5>Teacher words</h5><p>“1 left over: odd.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with you"
+}
+],
 "g2-multiples-of-10": [
 {
 "from": [
@@ -5325,98 +7337,62 @@ null
 "note": "<h4>Introduce</h4><p>In this problem we check what Ebtisam says.</p><h4>Teaching point</h4><p>Lines that do not touch yet can still be perpendicular: make them longer and check the corner.</p><h4>How to do it</h4><ol><li>Make the short line longer.</li><li>Where do they meet?</li><li>Check with a pa"
 }
 ],
-"g2-read-time-on-a-digital-clock": [
+"g2-right-angles": [
 {
 "from": [
 {
-"k": "clock",
-"time": "4:20",
-"digital": true,
-"hands": true
+"k": "angle",
+"deg": 90,
+"hideDeg": true
 },
 {
-"k": "numberline",
-"from": 0,
-"to": 60,
-"step": 5,
-"labels": "all",
-"marks": [
-20
+"k": "turns",
+"start": "up",
+"turn": "quarter",
+"dir": "clockwise"
+},
+{
+"k": "shapes2d",
+"shapes": [
+"square",
+"rectangle"
 ],
-"jumps": [
-[
-0,
-5,
-"+5"
-],
-[
-5,
-10,
-"+5"
-],
-[
-10,
-15,
-"+5"
-],
-[
-15,
-20,
-"+5"
-]
+"show": [
+"angles"
 ]
 }
 ],
 "to": [
 {
-"k": "clock",
-"time": "4:20",
-"digital": true,
-"hands": true
+"k": "angle",
+"deg": 90,
+"hideDeg": true
 },
 {
-"k": "numberline",
-"from": 0,
-"to": 60,
-"step": 5,
-"labels": "all",
-"marks": [
-20
+"k": "turns",
+"job": "facts",
+"list": [
+"turned"
 ],
-"jumps": [
-[
-0,
-5,
-"+5"
-],
-[
-5,
-10,
-"+5"
-],
-[
-10,
-15,
-"+5"
-],
-[
-15,
-20,
-"+5"
-]
-]
+"words": "*No*, Eman is not right. A quarter turn is a right angle, any way it points.",
+"lb": "Is Eman right?",
+"v": "No",
+"why": "Turning a corner does not change its size.",
+"echo": "A <b>turned</b> right angle is still a right angle."
 },
 {
-"k": "countingstick",
-"step": 5,
-"ask": [
-4
+"k": "shapes2d",
+"shapes": [
+"square",
+"rectangle"
 ],
-"answer": 20
+"show": [
+"angles"
+]
 }
 ],
-"pre": "t;]]}]\"></div><h5>Teacher words</h5><p>“Hour first, then minutes.”</p></details>",
-"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;,"
+"pre": "gle is a quarter turn. Turning the page does not change the turn.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Eman r"
 }
 ],
 "g2-solve-longer-by-problems-using-bar-models": [
@@ -6170,6 +8146,136 @@ null
 "note": "<h4>Introduce</h4><p>In this problem we explain why Ahmed's answer is not finished.</p><h4>Teaching point</h4><p>★★ Explain why: 13 tenths is more than 1 whole. 10 tenths make 1 whole, so 13 tenths = 1 and 3 tenths, and the answer is 6 and 3 tenths.</p><h4>How to do it</h4><p>1. Look at 13 tenths. 2"
 }
 ],
+"g3-build-a-line-plot-from-inch-measurements": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 2,
+"to": 3,
+"step": 1,
+"den": 4,
+"labels": "all",
+"marks": [
+"9/4",
+"11/4"
+]
+},
+{
+"k": "fractionbar",
+"den": 4,
+"shaded": 0,
+"labelParts": true
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+4
+],
+"compare": [
+"1/4",
+"3/4"
+]
+}
+],
+"to": [
+{
+"k": "unitmeasure",
+"mode": "length",
+"items": [
+{
+"name": "A",
+"len": 2.25,
+"color": "red"
+},
+{
+"name": "B",
+"len": 2.75,
+"color": "blue"
+}
+],
+"unit": "cubes",
+"units": true,
+"job": {
+"t": "part",
+"L": [
+[
+"first line",
+2.25
+],
+[
+"second line",
+2.75
+]
+],
+"den": 4,
+"u": "inch",
+"ask": "longer",
+"ok": 1
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Whole inches",
+"Fourths"
+],
+"rows": [
+"2 1/4 in",
+"2 3/4 in"
+],
+"data": [
+[
+"2",
+"1"
+],
+[
+"2",
+"?"
+]
+],
+"corner": "Length",
+"work": {
+"do": "table",
+"head": [
+"Length",
+"Whole inches",
+"Fourths"
+],
+"rows": [
+[
+"2 1/4 in",
+"2",
+"1"
+],
+[
+"2 3/4 in",
+"2@1",
+"3@2"
+]
+],
+"hl": [
+0,
+1,
+1
+],
+"say": [
+"2 1/4 has {2} whole inches and {1} fourth.",
+"2 3/4 has |2| whole inches too. The whole numbers are the same.",
+"Compare the fourths. 3 fourths is more than 1 fourth. Circle [2 3/4 in]. // Same whole number: compare the parts. // *3 fourths* is more than 1 fourth."
+],
+"eq": [
+"The longer length:",
+"2 3/4 in"
+]
+}
+}
+],
+"pre": "her words</h5><p>“Same wholes. 3 quarters is more than 1 quarter.”</p></details>",
+"post": ""
+}
+],
 "g3-compare-and-order-mixed-numbers": [
 {
 "from": null,
@@ -6361,29 +8467,145 @@ null
 "to": [
 {
 "k": "coordgrid",
-"xmax": 8,
-"ymax": 6,
-"points": [
+"job": "grid",
+"x1": 8,
+"y1": 6,
+"steps": [
 [
+"Plot the points. Saad joins them {in this order}: 1, 2, 3, 4.",
+[
+"pt",
+"a",
 1,
 1,
-"1"
+"1",
+"y",
+"d"
 ],
 [
+"pt",
+"b",
 4,
 4,
-"2"
+"2",
+"y"
 ],
 [
+"pt",
+"c",
 4,
 1,
-"3"
+"3",
+"y",
+"d"
 ],
 [
+"pt",
+"d",
 1,
 4,
-"4"
+"4",
+"y"
 ]
+],
+[
+"Join 1 to 2, 2 to 3, 3 to 4, 4 to 1. |2 lines cross|.",
+[
+"jn",
+"j",
+[
+[
+1,
+1
+],
+[
+4,
+4
+],
+[
+4,
+1
+],
+[
+1,
+4
+],
+[
+1,
+1
+]
+],
+"o"
+]
+],
+[
+"Now join the vertices ~around~ the shape. It has 4 equal sides: a square.",
+[
+"-",
+"j"
+],
+[
+"sh",
+"s",
+[
+[
+1,
+1
+],
+[
+4,
+1
+],
+[
+4,
+4
+],
+[
+1,
+4
+]
+],
+"g"
+]
+],
+[
+"Saad's order does not make a rectangle. Circle [False]. // The lines cross in the middle. // Go *around* the shape.",
+[
+"-",
+"s"
+],
+[
+"jn",
+"j",
+[
+[
+1,
+1
+],
+[
+4,
+4
+],
+[
+4,
+1
+],
+[
+1,
+4
+],
+[
+1,
+1
+]
+],
+"b"
+]
+]
+],
+"eq": [
+"Is it a rectangle?",
+"False"
 ]
 },
 {
@@ -6392,33 +8614,6 @@ null
 "show": [
 "sides",
 "vertices"
-]
-},
-{
-"k": "geoboard",
-"size": 5,
-"shapes": [
-[
-[
-1,
-3
-],
-[
-4,
-3
-],
-[
-4,
-0
-],
-[
-1,
-0
-]
-]
-],
-"show": [
-"sides"
 ]
 }
 ],
@@ -6429,9 +8624,16 @@ null
 "to": [
 {
 "k": "coordgrid",
-"xmax": 8,
-"ymax": 6,
-"points": [
+"job": "grid",
+"x1": 6,
+"y1": 5,
+"steps": [
+[
+"Eman says it is {not a square}. Check the sides and the angles.",
+[
+"sh",
+"s",
+[
 [
 1,
 2
@@ -6448,6 +8650,120 @@ null
 3,
 0
 ]
+],
+"y"
+]
+],
+[
+"Each side goes corner to corner in 2 squares. The |4 sides are equal|.",
+[
+"jn",
+"j",
+[
+[
+1,
+2
+],
+[
+3,
+4
+],
+[
+5,
+2
+],
+[
+3,
+0
+],
+[
+1,
+2
+]
+],
+"o"
+]
+],
+[
+"Check each vertex with the corner of a card. There are ~4 right angles~.",
+[
+"-",
+"j"
+],
+[
+"rg",
+"r1",
+1,
+2,
+0.7,
+0.7,
+"g"
+],
+[
+"rg",
+"r2",
+3,
+4,
+0.7,
+0.7,
+"g"
+],
+[
+"rg",
+"r3",
+5,
+2,
+0.7,
+0.7,
+"g"
+],
+[
+"rg",
+"r4",
+3,
+0,
+0.7,
+0.7,
+"g"
+]
+],
+[
+"4 equal [sides] and 4 right angles: it is a square. Circle [False]. // Turning a shape does not change it. // A turned square is *still a square*.",
+[
+"-",
+"r1",
+"r2",
+"r3",
+"r4"
+],
+[
+"sh",
+"s",
+[
+[
+1,
+2
+],
+[
+3,
+4
+],
+[
+5,
+2
+],
+[
+3,
+0
+]
+],
+"b"
+]
+]
+],
+"eq": [
+"“This is not a square.”",
+"False"
 ]
 },
 {
@@ -6457,34 +8773,6 @@ null
 "name": "square",
 "rotate": 45
 }
-],
-"show": [
-"sides",
-"angles"
-]
-},
-{
-"k": "geoboard",
-"size": 6,
-"shapes": [
-[
-[
-1,
-3
-],
-[
-3,
-1
-],
-[
-5,
-3
-],
-[
-3,
-5
-]
-]
 ],
 "show": [
 "sides",
@@ -10964,6 +13252,154 @@ null
 "post": ""
 }
 ],
+"g4-compare-volume": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 12,
+"to": 18,
+"step": 1,
+"labels": "all"
+},
+{
+"k": "sorter",
+"items": [
+12,
+13,
+14,
+15,
+16,
+17,
+18
+],
+"groups": [
+"between 12 and 18",
+"not between"
+],
+"answers": [
+"not between",
+"between 12 and 18",
+"between 12 and 18",
+"between 12 and 18",
+"between 12 and 18",
+"between 12 and 18",
+"not between"
+]
+}
+],
+"to": [
+{
+"k": "datatable",
+"cols": [
+"More than 12",
+"Less than 18"
+],
+"rows": [
+"12",
+"13",
+"15",
+"17",
+"18"
+],
+"data": [
+[
+"no",
+"yes"
+],
+[
+"yes",
+"yes"
+],
+[
+"yes",
+"yes"
+],
+[
+"yes",
+"yes"
+],
+[
+"yes",
+"no"
+]
+],
+"corner": "Volume",
+"work": {
+"do": "table",
+"head": [
+"Volume (cm³)",
+"More than 12?",
+"Less than 18?"
+],
+"rows": [
+[
+"12",
+"no@1",
+"yes@1"
+],
+[
+"13",
+"yes@2",
+"yes@2"
+],
+[
+"15",
+"yes@2",
+"yes@2"
+],
+[
+"17",
+"yes@2",
+"yes@2"
+],
+[
+"18",
+"yes@1",
+"no@1"
+]
+],
+"hl": [
+-1,
+[
+0,
+4
+],
+[
+1,
+2,
+3
+],
+[
+1,
+2,
+3
+]
+],
+"say": [
+"B is {12}. A is {18}. Tariq's volume is between them.",
+"It cannot be 12. It cannot be 18. Those are |B and A|.",
+"Try 13, 15 and 17. They are ~more than 12~ and ~less than 18~. So are 14 and 16.",
+"It could be [13, 14, 15, 16 or 17 cm³]. // Between means not 12 and not 18. // *More* than 12, *less* than 18."
+],
+"eq": [
+"Tariq's shape:",
+"13 to 17 cm³"
+]
+}
+},
+{
+"k": "numberline",
+"from": 12,
+"to": 18,
+"step": 1,
+"labels": "all"
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we find a volume between 2 volumes.</p><h4>Teaching point</h4><p>Tariq's volume is more than 12 and less than 18: 13, 14, 1"
+}
+],
 "g4-convert-improper-fractions-to-mixed-numbers": [
 {
 "from": [
@@ -13128,6 +15564,115 @@ null
 "post": ""
 }
 ],
+"g4-regular-and-irregular-polygons": [
+{
+"from": [
+{
+"k": "patternblocks",
+"set": "blocks",
+"pieces": [
+"square",
+"triangle"
+]
+},
+{
+"k": "angle",
+"deg": 150
+},
+{
+"k": "protractor",
+"deg": 150
+}
+],
+"to": [
+{
+"k": "datatable",
+"cols": [
+"How it is made",
+"Angle"
+],
+"rows": [
+"2 bottom",
+"2 side",
+"top"
+],
+"data": [
+[
+"the square",
+"90°"
+],
+[
+"square + triangle",
+"150°"
+],
+[
+"the triangle",
+"60°"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Corner",
+"How it is made",
+"Angle"
+],
+"rows": [
+[
+"2 bottom",
+"the square",
+"90°@1"
+],
+[
+"2 side",
+"square + triangle",
+"150°@2"
+],
+[
+"top",
+"the triangle",
+"60°@2"
+]
+],
+"hl": [
+-1,
+0,
+[
+1,
+2
+],
+-1
+],
+"say": [
+"All 5 sides are equal. A regular shape needs {equal angles} too.",
+"The 2 bottom corners are from the square: |90°|.",
+"The side corners are ~90° + 60° = 150°~. The top is ~60°~.",
+"It is [irregular]. // The sides are equal but the angles are not. // 90°, 150° and 60° are *not equal*."
+],
+"eq": [
+"The shape is",
+"irregular"
+]
+}
+},
+{
+"k": "shapes2d",
+"shapes": [
+{
+"name": "pentagon",
+"pts": "0 173,100 0,200 173,200 373,0 373"
+}
+],
+"show": [
+"sides",
+"angles"
+]
+}
+],
+"pre": "rds</h5><p>“Equal sides, but the angles are not equal: irregular.”</p></details>",
+"post": ""
+}
+],
 "g4-round-to-check-answers": [
 {
 "from": [
@@ -14154,6 +16699,123 @@ null
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we check what Luay says.</p><h4>Teaching point</h4><p>Luay used the slant side. The height must be at a right angle to the base: 9 × 5 = 45 cm².</p><h4>How to do it</h4><ol><li>Find the right-angle mark.</li><li>The height is 5 cm.</li><li>9 × 5 = 45.</li><li>Lua"
+}
+],
+"g5-classify-two-dimensional-figures-in-a-hierarchy": [
+{
+"from": [
+{
+"k": "shapes2d",
+"shapes": [
+"square",
+"rectangle",
+"trapezoid",
+"rhombus",
+"parallelogram"
+]
+},
+{
+"k": "geoboard",
+"size": 6,
+"shapes": [
+[
+[
+0,
+0
+],
+[
+3,
+0
+],
+[
+3,
+3
+],
+[
+0,
+3
+]
+]
+],
+"show": [
+"sides",
+"angles"
+]
+},
+{
+"k": "sorter",
+"items": [
+"triangle",
+"rectangle",
+"kite",
+"pentagon",
+"hexagon"
+],
+"groups": [
+"4 sides",
+"not 4 sides"
+]
+}
+],
+"to": [
+{
+"k": "shapes2d",
+"shapes": [
+"rhombus",
+"square"
+],
+"show": [
+"sides",
+"angles"
+]
+},
+{
+"k": "geoboard",
+"size": 6,
+"shapes": [
+[
+[
+0,
+0
+],
+[
+3,
+0
+],
+[
+3,
+3
+],
+[
+0,
+3
+]
+]
+],
+"show": [
+"sides",
+"angles"
+]
+},
+{
+"k": "venn",
+"type": "carroll",
+"rules": [
+"4 right angles",
+"4 equal sides"
+],
+"items": [
+"square",
+"rectangle",
+"rhombus",
+"parallelogram",
+"trapezoid",
+"kite"
+]
+}
+],
+"pre": "><h5>Teacher words</h5><p>“Different properties, different names.”</p></details>",
+"post": ""
 }
 ],
 "g5-decimal-and-fraction-equivalents": [
@@ -17878,6 +20540,106 @@ null
 "note": "<h4>Introduce</h4><p>In this problem we test Ebtisam's idea.</p><h4>Teaching point</h4><p>A is 3 by 2. B is 6 by 4 turned. 3 × 2 = 6 and 2 × 2 = 4: similar.</p><h4>How to do it</h4><ol><li>Match short with short: 2 and 4.</li><li>Long with long: 3 and 6.</li><li>Both × 2: circle False.</li></ol><h4>"
 }
 ],
+"g5-solve-1-step-equations": [
+{
+"from": [
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": 4,
+"each": 3,
+"total": 12
+},
+{
+"k": "multchart",
+"col": 3
+},
+{
+"k": "functionmachine",
+"input": "?",
+"rules": [
+"× 3"
+],
+"output": 12,
+"answer": 4
+}
+],
+"to": [
+{
+"k": "datatable",
+"corner": "Choice",
+"cols": [
+"Try it: 4 × 3 = 12",
+"Back to 4?"
+],
+"rows": [
+"+ 3",
+"÷ 3",
+"− 3"
+],
+"data": [
+[
+"?",
+"?"
+],
+[
+"?",
+"?"
+],
+[
+"?",
+"?"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Choice",
+"Try it: 4 × 3 = 12",
+"Back to 4?"
+],
+"rows": [
+[
+"+ 3",
+"12 + 3 = 15@1",
+"no@1"
+],
+[
+"÷ 3",
+"12 ÷ 3 = 4@3",
+"yes@3"
+],
+[
+"− 3",
+"12 − 3 = 9@2",
+"no@2"
+]
+],
+"say": [
+"Start with 4. {× 3} makes 12. What takes us back to 4?",
+"12 + 3 = |15|. Not 4.",
+"12 − 3 = |9|. Not 4.",
+"12 ÷ 3 = ~4~. We are back.",
+"The answer is [÷ 3]. // Division undoes multiplication. // Times 3? *Divide by 3*."
+],
+"eq": [
+"What undoes × 3?",
+"÷ 3"
+],
+"hl": [
+-1,
+0,
+2,
+1,
+1
+]
+}
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we find an inverse.</p><h4>Teaching point</h4><p>× 3 makes a number 3 times bigger; ÷ 3 undoes it.</p><h4>How to do it</h4>"
+}
+],
 "g5-solve-2-step-equations": [
 {
 "from": [
@@ -17974,6 +20736,70 @@ null
 ],
 "pre": "oups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 20}]\"></div>",
 "post": "<h4>Introduce</h4><p>In this box we find 1/4 of an amount.</p><h4>Teaching point</h4><p>To find 1 quarter, we divide by 4.</p><h4>How to do it</h4><ol><li>1/4 m"
+},
+{
+"from": null,
+"to": [
+{
+"k": "datatable",
+"corner": "The equation",
+"cols": [
+"Undo it",
+"We get"
+],
+"rows": [
+"+ 6",
+"× 2"
+],
+"data": [
+[
+"?",
+"?"
+],
+[
+"?",
+"?"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"The equation",
+"Undo it",
+"We get"
+],
+"rows": [
+[
+"+ 6",
+"− 6@1",
+"2x = 14@1"
+],
+[
+"× 2",
+"÷ 2@2",
+"x = 7@2"
+]
+],
+"say": [
+"2x + 6 = 20 means: {× 2}, then {+ 6}. Go back to find x.",
+"Undo + 6 first. Subtract 6: 20 − 6 = |14|. So 2x = 14.",
+"Undo × 2. Divide by 2: 14 ÷ 2 = ~7~. So x = 7.",
+"Check: 2 × 7 + 6 = 20. x is [7], not 4: [False]. // Ebtisam divided first. The last step is undone first. // Undo *the last one* first."
+],
+"eq": [
+"True or False?",
+"False"
+],
+"hl": [
+-1,
+0,
+1,
+1
+]
+}
+}
+],
+"note": "<h4>Introduce</h4><p>In this problem we check Ebtisam's working.</p><h4>Teaching point</h4><p>Ebtisam divided first. 6 was added last, so subtract 6 first: 2x = 14, x = 7. Check: 2 × 7 + 6 = 20.</p><h4>How to do it</h4><ol><li>Substitute 4: 2 × 4 + 6 = 14.</li><li>14 is not 20: False.</li><li>20 − 6"
 },
 {
 "from": [
@@ -18852,6 +21678,209 @@ null
 ],
 "g5-translations": [
 {
+"from": [
+{
+"k": "shapes2d",
+"shape": "right triangle"
+},
+{
+"k": "gridmap",
+"size": 5,
+"start": [
+0,
+0
+],
+"mode": "arrows"
+}
+],
+"to": [
+{
+"k": "gridmap",
+"job": "grid",
+"x1": 10,
+"y1": 6,
+"nums": false,
+"steps": [
+[
+"Look at the shape. In a translation it moves in a {straight line}.",
+[
+"sh",
+"t",
+[
+[
+1,
+2
+],
+[
+3,
+2
+],
+[
+1,
+4
+]
+],
+"y"
+]
+],
+[
+"It does |not turn|. It does |not flip|. It looks the same.",
+[
+"sh",
+"s",
+[
+[
+1,
+2
+],
+[
+3,
+2
+],
+[
+1,
+4
+]
+],
+"w",
+{
+"dash": 1
+}
+],
+[
+"sh",
+"t",
+[
+[
+1,
+2
+],
+[
+3,
+2
+],
+[
+1,
+4
+]
+],
+"y",
+{
+"by": [
+5,
+1
+]
+}
+],
+[
+"go",
+"a",
+3.4,
+2.6,
+5.8,
+3.1,
+"o"
+]
+],
+[
+"A translation is [a slide]. // A flip is a reflection. A turn is a rotation. // Translate means *slide*.",
+[
+"sh",
+"t",
+[
+[
+1,
+2
+],
+[
+3,
+2
+],
+[
+1,
+4
+]
+],
+"b",
+{
+"by": [
+5,
+1
+]
+}
+]
+]
+],
+"eq": [
+"A translation is",
+"a slide"
+]
+},
+{
+"k": "datatable",
+"corner": "Move",
+"cols": [
+"Its math name"
+],
+"rows": [
+"slide",
+"flip",
+"turn"
+],
+"data": [
+[
+"?"
+],
+[
+"?"
+],
+[
+"?"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Move",
+"Its math name"
+],
+"rows": [
+[
+"slide",
+"translation@3"
+],
+[
+"flip",
+"reflection@1"
+],
+[
+"turn",
+"rotation@2"
+]
+],
+"say": [
+"There are 3 moves: {slide}, {flip} and {turn}.",
+"A flip is a |reflection|.",
+"A turn is a |rotation|.",
+"A translation is [a slide]. // The shape moves. It does not turn or flip. // Translate means *slide*."
+],
+"eq": [
+"A translation is",
+"a slide"
+],
+"hl": [
+-1,
+1,
+2,
+0
+]
+}
+}
+],
+"pre": "",
+"post": "<h4>Introduce</h4><p>In this problem we name a translation.</p><h4>Teaching point</h4><p>A translation is a slide: the shape does not turn or flip.</p><h4>How t"
+},
+{
 "from": null,
 "to": [
 {
@@ -18956,6 +21985,98 @@ null
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we check what Saad says.</p><h4>Teaching point</h4><p>Saad counted the gap. Corresponding vertices (bottom-left to bottom-left) move 4 right and 4 up.</p><h4>How to do it</h4><ol><li>Pick the bottom-left of A.</li><li>Find the bottom-left of B.</li><li>Count righ"
+}
+],
+"g5-use-scale-factors": [
+{
+"from": [
+{
+"k": "ruletable",
+"rule": "× 3",
+"inputs": [
+7,
+2
+]
+},
+{
+"k": "multchart",
+"col": 3
+},
+{
+"k": "convert",
+"from": "original",
+"to": "new",
+"factor": 3,
+"rows": [
+7,
+2
+],
+"job": {
+"t": "scale",
+"h": [
+"original",
+"new"
+],
+"rows": [
+[
+7,
+21,
+"length"
+],
+[
+2,
+6,
+"width"
+]
+],
+"by": "× 3",
+"u": "cm"
+}
+}
+],
+"to": [
+{
+"k": "ruletable",
+"rule": "× 4",
+"inputs": [
+5,
+3
+]
+},
+{
+"k": "convert",
+"from": "original cm",
+"to": "new cm",
+"factor": 4,
+"rows": [
+5,
+3
+],
+"job": {
+"t": "scale",
+"h": [
+"original",
+"new"
+],
+"rows": [
+[
+5,
+20,
+"length"
+],
+[
+3,
+12,
+"width"
+]
+],
+"by": "× 4",
+"u": "cm"
+}
+}
+],
+"pre": "t;, &quot;rule&quot;: &quot;\\u00d7 3&quot;, &quot;inputs&quot;: [7, 2]}]\"></div>",
+"post": "<h4>Introduce</h4><p>In this problem we complete a ratio table.</p><h4>Teaching point</h4><p>★ 7 × 3 = 21 cm, 2 × 3 = 6 cm.</p><h4>How to do it</h4><p>1. Read t"
 }
 ],
 "g5-vertically-opposite-angles": [
@@ -19624,7 +22745,16 @@ null
 "cube",
 "cube",
 "cube"
-]
+],
+"task": {
+"t": "heavy",
+"a": "balloon",
+"b": "ball",
+"h": 1,
+"ask": "heavier",
+"claim": "The balloon is heavier. It is bigger.",
+"who": "Khawla"
+}
 },
 {
 "k": "cube",
@@ -19645,7 +22775,16 @@ null
 "cube",
 "cube",
 "cube"
-]
+],
+"task": {
+"t": "heavy",
+"a": "balloon",
+"b": "ball",
+"h": 1,
+"ask": "heavier",
+"claim": "The balloon is heavier. It is bigger.",
+"who": "Khawla"
+}
 },
 {
 "k": "compare",
@@ -19662,6 +22801,173 @@ null
 ],
 "pre": "><p>“Bigger is not heavier. The balloon is 1 cube. The ball is 4.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khawla"
+}
+],
+"k-describe-position-above-and-below": [
+{
+"from": [
+{
+"k": "position",
+"obj": "ball"
+},
+{
+"k": "gridmap",
+"cols": 1,
+"rows": 3,
+"mode": "arrows",
+"char": "none",
+"items": [
+[
+0,
+1,
+"balloon"
+],
+[
+0,
+0,
+"star"
+]
+]
+},
+{
+"k": "cube",
+"n": 3
+}
+],
+"to": [
+{
+"k": "gridmap",
+"job": "higher",
+"items": [
+[
+"l",
+5,
+"balloon"
+],
+[
+"r",
+2.5,
+"balloon"
+]
+]
+},
+{
+"k": "position",
+"job": "level",
+"items": [
+5,
+2.5
+]
+}
+],
+"pre": "words</h5><p>“Higher means further up. The red balloon is higher.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the higher balloon.&quot;, &quot;correct_when&quot;: &q"
+},
+{
+"from": [
+{
+"k": "objects",
+"kind": "cube",
+"n": 4
+},
+{
+"k": "position",
+"obj": "teddy"
+},
+{
+"k": "gridmap",
+"cols": 1,
+"rows": 3,
+"mode": "arrows",
+"char": "none",
+"items": [
+[
+0,
+1,
+"cube"
+],
+[
+0,
+0,
+"cube"
+]
+]
+}
+],
+"to": [
+{
+"k": "position",
+"job": "stack",
+"ask": "color",
+"n": 4,
+"top": "red",
+"bottom": "blue"
+}
+],
+"pre": "r words</h5><p>“The top is the highest. The bottom is the lowest.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the top cube, then the bottom cube.&quot;, &quot;correc"
+},
+{
+"from": [
+{
+"k": "gridmap",
+"size": 3,
+"items": [
+[
+1,
+1,
+"star"
+]
+],
+"char": "circle",
+"start": [
+0,
+0
+],
+"mode": "arrows"
+},
+{
+"k": "position",
+"obj": "teddy"
+},
+{
+"k": "cube",
+"n": 3
+}
+],
+"to": [
+{
+"k": "cube",
+"towers": [
+3
+],
+"work": {
+"do": "stack",
+"ref": "star",
+"put": [
+[
+"circle",
+"below"
+],
+[
+"heart",
+"above"
+]
+],
+"draw": 1
+}
+},
+{
+"k": "position",
+"job": "stack",
+"ask": "draw",
+"top": "heart",
+"mid": "star",
+"bottom": "circle"
+}
+],
+"pre": " words</h5><p>“Below the star is lower. Above the star is higher.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a toy to show a circle below the star and a heart above it.&"
 }
 ],
 "k-find-a-half-of-a-quantity": [
@@ -20241,6 +23547,72 @@ null
 ],
 "pre": "“The order changed, so it does not repeat. Fatima is not correct.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Fatima"
+},
+{
+"from": [
+{
+"k": "patternmaker",
+"pattern": "AB",
+"items": "shapes",
+"blanks": 2
+},
+{
+"k": "shapes2d",
+"shapes": [
+"triangle",
+"circle"
+]
+},
+{
+"k": "patternmaker",
+"pattern": "AB",
+"items": "colors",
+"blanks": 2
+}
+],
+"to": [
+{
+"k": "cube",
+"colors": [
+"grgr"
+],
+"towers": [
+4
+],
+"work": {
+"do": "seq",
+"row": [
+"triangle",
+"green circle",
+"triangle",
+"green circle"
+],
+"blanks": 2,
+"ask": "gap",
+"opts": "A"
+}
+},
+{
+"k": "shapes2d",
+"shapes": [
+"triangle",
+"circle"
+],
+"task": {
+"t": "row",
+"items": [
+"triangle yellow",
+"circle green",
+"triangle yellow",
+"circle green"
+],
+"unit": 2,
+"next": 2
+}
+}
+],
+"pre": "epeats, so we can say what comes next: a triangle, then a circle.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the answer.&quot;, &quot;at&quot;: 1, &quot;correct_whe"
 }
 ],
 "k-recognise-a-quarter-of-a-quantity": [
@@ -21146,41 +24518,46 @@ null
 {
 "from": [
 {
-"k": "shapehunt",
-"mode": "3d",
-"shapes": [
-"cylinder"
-],
-"objects": [
-"castle tower",
-"tin"
-],
-"overlay": true,
-"ask": "cylinder"
-},
-{
 "k": "shapes3d",
 "shapes": [
 "cylinder"
 ],
-"show": [
-"faces"
-],
 "task": {
 "t": "almost",
+"find": "the tall round part",
+"fw": "round part",
 "a": "castle",
 "b": "cylinder purple",
-"same": "curved all round",
-"diff": "the top",
-"sw": "curved",
+"same": "Both are round and tall",
+"diff": "The top",
+"sw": "round",
 "d1": "bumpy",
 "d2": "flat",
-"why": "The bumps on top stop it being a cylinder."
+"why": "The bumps on top are not part of the cylinder."
 }
 }
 ],
 "to": [
 {
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"task": {
+"t": "almost",
+"find": "the tall round part",
+"fw": "round part",
+"a": "castle",
+"b": "cylinder purple",
+"same": "Both are round and tall",
+"diff": "The top",
+"sw": "round",
+"d1": "bumpy",
+"d2": "flat",
+"why": "The bumps on top are not part of the cylinder."
+}
+},
+{
 "k": "shapehunt",
 "mode": "3d",
 "shapes": [
@@ -21188,45 +24565,10 @@ null
 ],
 "objects": [
 "castle tower",
-"tin"
+"dice"
 ],
 "overlay": true,
 "ask": "cylinder"
-},
-{
-"k": "sorter",
-"items": [
-"tin",
-"castle tower"
-],
-"groups": [
-"cylinder",
-"almost a cylinder"
-],
-"answers": [
-"cylinder",
-"almost a cylinder"
-]
-},
-{
-"k": "shapes3d",
-"shapes": [
-"cylinder"
-],
-"show": [
-"faces"
-],
-"task": {
-"t": "almost",
-"a": "castle",
-"b": "cylinder purple",
-"same": "curved all round",
-"diff": "the top",
-"sw": "curved",
-"d1": "bumpy",
-"d2": "flat",
-"why": "The bumps on top stop it being a cylinder."
-}
 }
 ],
 "pre": "rds</h5><p>“It is almost a cylinder. The bumps make it different.”</p></details>",
@@ -21234,6 +24576,130 @@ null
 }
 ],
 "pk-compare-capacity": [
+{
+"from": [
+{
+"k": "matchline",
+"a": 2,
+"b": 2,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "join",
+"left": [
+"bottle 90%",
+"bottle 0%"
+],
+"right": [
+"word empty",
+"word full"
+],
+"to": [
+1,
+0
+],
+"ask": "Look at the water in each bottle.",
+"why": [
+"The water is near the top. This bottle is full.",
+"There is no water. This bottle is empty."
+],
+"wh": "Full means no room for more. Empty means nothing inside.",
+"echo": "The first is <b>full</b>. The second is <b>empty</b>.",
+"eq": "full, then empty",
+"done": "The first is full. The second is empty"
+}
+},
+{
+"k": "jug",
+"scale": false,
+"jugs": [
+1,
+0
+],
+"task": {
+"t": "glass",
+"g": [
+1,
+0
+],
+"ask": "full",
+"pick": [
+0
+],
+"ans": [
+"first bottle is full",
+"second is empty"
+],
+"nl": 1,
+"th": "bottle",
+"show": "left. Empty: right",
+"tail": "The [a:right] bottle has no water. It is [a:empty]."
+}
+}
+],
+"to": [
+{
+"k": "jug",
+"scale": false,
+"jugs": [
+1,
+0
+],
+"task": {
+"t": "glass",
+"g": [
+1,
+0
+],
+"ask": "full",
+"pick": [
+0
+],
+"ans": [
+"first bottle is full",
+"second is empty"
+],
+"nl": 1,
+"th": "bottle",
+"show": "left. Empty: right",
+"tail": "The [a:right] bottle has no water. It is [a:empty]."
+}
+},
+{
+"k": "matchline",
+"a": 2,
+"b": 2,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "join",
+"left": [
+"bottle 90%",
+"bottle 0%"
+],
+"right": [
+"word empty",
+"word full"
+],
+"to": [
+1,
+0
+],
+"ask": "Look at the water in each bottle.",
+"why": [
+"The water is near the top. This bottle is full.",
+"There is no water. This bottle is empty."
+],
+"wh": "Full means no room for more. Empty means nothing inside.",
+"echo": "The first is <b>full</b>. The second is <b>empty</b>.",
+"eq": "full, then empty",
+"done": "The first is full. The second is empty"
+}
+}
+],
+"pre": "eacher words</h5><p>“Full is to the top. Empty is nothing inside.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the full bottle.&quot;, &quot;choices&quot;: [&quot;lef"
+},
 {
 "from": [
 {
@@ -21311,6 +24777,259 @@ null
 ],
 "pre": "r words</h5><p>“The big cup holds more. The small cup holds less.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say: \\u201cThe ___ holds more.\\u201d?&quot;, &quot;frame&quot;: &q"
+}
+],
+"pk-compare-mass": [
+{
+"from": [
+{
+"k": "matchline",
+"a": 2,
+"b": 2,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "join",
+"left": [
+"up feather",
+"down brick"
+],
+"right": [
+"word heavier",
+"word lighter"
+],
+"to": [
+1,
+0
+],
+"ask": "The feather is on the high side. We need something for the low side.",
+"why": [
+"The feather goes up. Up means lighter.",
+"A brick goes down. Down means heavier. This is one way."
+],
+"wh": "The low side has the heavier thing.",
+"echo": "A <b>brick</b> is heavy. It goes down.",
+"eq": "draw a brick",
+"done": "Draw a brick"
+}
+},
+{
+"k": "scale",
+"mode": "balance",
+"left": [
+"brick"
+],
+"right": [
+"feather"
+],
+"task": {
+"t": "heavy",
+"a": "brick",
+"b": "feather",
+"h": 0,
+"ask": "draw",
+"low": 1
+}
+}
+],
+"to": [
+{
+"k": "scale",
+"mode": "balance",
+"left": [
+"brick"
+],
+"right": [
+"feather"
+],
+"task": {
+"t": "heavy",
+"a": "brick",
+"b": "feather",
+"h": 0,
+"ask": "draw",
+"low": 1
+}
+},
+{
+"k": "matchline",
+"a": 2,
+"b": 2,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "join",
+"left": [
+"up feather",
+"down brick"
+],
+"right": [
+"word heavier",
+"word lighter"
+],
+"to": [
+1,
+0
+],
+"ask": "The feather is on the high side. We need something for the low side.",
+"why": [
+"The feather goes up. Up means lighter.",
+"A brick goes down. Down means heavier. This is one way."
+],
+"wh": "The low side has the heavier thing.",
+"echo": "A <b>brick</b> is heavy. It goes down.",
+"eq": "draw a brick",
+"done": "Draw a brick"
+}
+}
+],
+"pre": "“Heavy pulls its side down. Draw the heavy thing on the low side.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use real objects to show something heavy on the low side.&quot;,"
+}
+],
+"pk-compose-shapes": [
+{
+"from": [
+{
+"k": "matchline",
+"a": 1,
+"b": 3,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "find",
+"one": "triangle",
+"of": [
+"circle",
+"triangle",
+"rectangle"
+],
+"i": 1,
+"names": [
+"A",
+"B",
+"C"
+],
+"ask": "The space has [3 sides]. Find the shape with 3 sides.",
+"no": [
+"no straight sides",
+"4 sides"
+],
+"yes": "3 sides: it fits",
+"fin": "Circle this one",
+"wh": "The same sides and corners fit the space.",
+"echo": "The <b>triangle</b> fits.",
+"eq": "It fits:",
+"res": "B, the triangle"
+}
+},
+{
+"k": "patternblocks",
+"job": "fill",
+"set": "square2",
+"ask": "count",
+"also": "Circle *B*. The triangle fits the space."
+}
+],
+"to": [
+{
+"k": "patternblocks",
+"job": "fill",
+"set": "square2",
+"ask": "count",
+"also": "Circle *B*. The triangle fits the space."
+},
+{
+"k": "matchline",
+"a": 1,
+"b": 3,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "find",
+"one": "triangle",
+"of": [
+"circle",
+"triangle",
+"rectangle"
+],
+"i": 1,
+"names": [
+"A",
+"B",
+"C"
+],
+"ask": "The space has [3 sides]. Find the shape with 3 sides.",
+"no": [
+"no straight sides",
+"4 sides"
+],
+"yes": "3 sides: it fits",
+"fin": "Circle this one",
+"wh": "The same sides and corners fit the space.",
+"echo": "The <b>triangle</b> fits.",
+"eq": "It fits:",
+"res": "B, the triangle"
+}
+}
+],
+"pre": "5>Teacher words</h5><p>“The space has 3 sides. The triangle fits.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape that fits the space.&quot;, &quot;choices&quo"
+}
+],
+"pk-copy-2-d-shape-pictures": [
+{
+"from": [
+{
+"k": "shapepicture",
+"picture": "house",
+"mode": "missing",
+"diff": {
+"shape": "triangle",
+"kind": "missing"
+}
+},
+{
+"k": "shapes2d",
+"shapes": [
+"square",
+"triangle",
+"circle"
+]
+},
+{
+"k": "patternblocks",
+"pieces": [
+"square",
+"triangle"
+]
+}
+],
+"to": [
+{
+"k": "shapes2d",
+"shapes": [
+"square",
+"triangle",
+"circle"
+],
+"task": {
+"t": "pic",
+"pic": "house",
+"ask": "missing",
+"have": [
+0
+]
+}
+},
+{
+"k": "shapepicture",
+"picture": "house",
+"mode": "copy"
+}
+],
+"pre": "e square. I made a house using a square, a triangle and a circle.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Copy the house.&quot;, &quot;correct_when&quot;: &quot;Builds it"
 }
 ],
 "pk-create-own-maps-and-plans-from-story-situations": [
@@ -21709,38 +25428,6 @@ null
 ],
 "to": [
 {
-"k": "placescene",
-"scene": "park",
-"items": [
-[
-"house",
-"on",
-"path"
-],
-[
-"forest",
-"on",
-"path"
-],
-[
-"ducks",
-"on",
-"path"
-],
-[
-"wolf",
-"on",
-"path"
-]
-],
-"hide": true,
-"above": true,
-"path": [
-"house",
-"wolf"
-]
-},
-{
 "k": "gridmap",
 "job": "map",
 "cols": 5,
@@ -22051,6 +25738,216 @@ null
 {
 "from": [
 {
+"k": "gridmap",
+"cols": 9,
+"rows": 1,
+"items": [
+[
+0,
+0,
+"house"
+],
+[
+2,
+0,
+"cow"
+],
+[
+4,
+0,
+"ducks"
+],
+[
+6,
+0,
+"sheep"
+],
+[
+8,
+0,
+"school"
+]
+],
+"start": [
+0,
+0
+],
+"face": "right",
+"mode": "arrows",
+"route": "8 right",
+"showRoute": true
+},
+{
+"k": "placescene",
+"scene": "park",
+"items": [
+[
+"house",
+"on",
+"path"
+],
+[
+"cow",
+"on",
+"path"
+],
+[
+"ducks",
+"on",
+"path"
+],
+[
+"sheep",
+"on",
+"path"
+],
+[
+"school",
+"on",
+"path"
+]
+],
+"hide": true,
+"above": true,
+"path": [
+"house",
+"school"
+]
+},
+{
+"k": "topview",
+"items": [
+[
+0,
+0,
+"house"
+],
+[
+2,
+0,
+"cow"
+],
+[
+4,
+0,
+"ducks"
+],
+[
+6,
+0,
+"sheep"
+],
+[
+8,
+0,
+"school"
+]
+],
+"cols": 9,
+"rows": 1,
+"view": "both",
+"route": [
+[
+0,
+0
+],
+[
+1,
+0
+],
+[
+2,
+0
+],
+[
+3,
+0
+],
+[
+4,
+0
+],
+[
+5,
+0
+],
+[
+6,
+0
+],
+[
+7,
+0
+],
+[
+8,
+0
+]
+]
+}
+],
+"to": [
+{
+"k": "gridmap",
+"job": "map",
+"cols": 5,
+"rows": 3,
+"road": 1,
+"items": [
+[
+0,
+1,
+"house"
+],
+[
+1,
+1,
+"cow"
+],
+[
+2,
+1,
+"ducks"
+],
+[
+3,
+1,
+"sheep"
+],
+[
+4,
+1,
+"school"
+]
+],
+"path": [
+"house",
+"cow",
+"ducks",
+"sheep",
+"school"
+],
+"words": "The path goes from the house to the school. This is one story map."
+},
+{
+"k": "position",
+"job": "trip",
+"items": [
+"house",
+"cow",
+"ducks",
+"sheep",
+"school"
+],
+"words": "Our path goes from the house to *the school*. This is one story map."
+}
+],
+"pre": "irst, the cow. Next, the ducks. Then, the sheep. Finally, school.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show a story map with toys and a path.&quot;, &quot;correct_when"
+},
+{
+"from": [
+{
 "k": "placescene",
 "scene": "park",
 "items": [
@@ -22214,38 +26111,6 @@ null
 }
 ],
 "to": [
-{
-"k": "placescene",
-"scene": "park",
-"items": [
-[
-"grass",
-"on",
-"path"
-],
-[
-"river",
-"on",
-"path"
-],
-[
-"mud",
-"on",
-"path"
-],
-[
-"forest",
-"on",
-"path"
-]
-],
-"hide": true,
-"above": true,
-"path": [
-"grass",
-"forest"
-]
-},
 {
 "k": "gridmap",
 "job": "map",
@@ -22446,33 +26311,6 @@ null
 }
 ],
 "to": [
-{
-"k": "placescene",
-"scene": "park",
-"items": [
-[
-"house",
-"on",
-"path"
-],
-[
-"palms",
-"on",
-"path"
-],
-[
-"ducks",
-"on",
-"path"
-]
-],
-"hide": true,
-"above": true,
-"path": [
-"house",
-"ducks"
-]
-},
 {
 "k": "gridmap",
 "job": "map",
@@ -22678,43 +26516,6 @@ null
 }
 ],
 "to": [
-{
-"k": "placescene",
-"scene": "park",
-"items": [
-[
-"school",
-"on",
-"path"
-],
-[
-"palms",
-"on",
-"path"
-],
-[
-"ducks",
-"on",
-"path"
-],
-[
-"shop",
-"on",
-"path"
-],
-[
-"park",
-"on",
-"path"
-]
-],
-"hide": true,
-"above": true,
-"path": [
-"school",
-"park"
-]
-},
 {
 "k": "gridmap",
 "job": "map",
@@ -23060,23 +26861,33 @@ null
 "from": [
 {
 "k": "gridmap",
-"cols": 7,
+"job": "map",
+"ask": "find",
+"cols": 5,
 "rows": 3,
+"road": 1,
 "items": [
 [
 0,
 2,
 "house"
+],
+[
+2,
+0,
+"palms"
+],
+[
+4,
+2,
+"school"
 ]
 ],
-"start": [
-0,
-1
-],
-"face": "right",
-"mode": "arrows",
-"route": "6 right",
-"showRoute": true
+"find": "house",
+"near": "road",
+"words": "Sara starts at *the house*. It is at the start of the road.",
+"lb": "Sara starts at",
+"v": "the house"
 },
 {
 "k": "placescene",
@@ -23139,23 +26950,33 @@ null
 "to": [
 {
 "k": "gridmap",
-"cols": 7,
+"job": "map",
+"ask": "find",
+"cols": 5,
 "rows": 3,
+"road": 1,
 "items": [
 [
 0,
 2,
 "house"
+],
+[
+2,
+0,
+"palms"
+],
+[
+4,
+2,
+"school"
 ]
 ],
-"start": [
-0,
-1
-],
-"face": "right",
-"mode": "arrows",
-"route": "6 right",
-"showRoute": true
+"find": "house",
+"near": "road",
+"words": "Sara starts at *the house*. It is at the start of the road.",
+"lb": "Sara starts at",
+"v": "the house"
 },
 {
 "k": "topview",
@@ -23291,33 +27112,6 @@ null
 ],
 "to": [
 {
-"k": "placescene",
-"scene": "park",
-"items": [
-[
-"house",
-"on",
-"road"
-],
-[
-"palms",
-"on",
-"road"
-],
-[
-"school",
-"on",
-"road"
-]
-],
-"hide": true,
-"above": true,
-"path": [
-"house",
-"school"
-]
-},
-{
 "k": "gridmap",
 "job": "map",
 "ask": "put",
@@ -23365,6 +27159,72 @@ null
 ],
 "pre": "]\"></div><h5>Teacher words</h5><p>“The park is next to the trees.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the map to show the park next to the trees.&quo"
+}
+],
+"pk-create-simple-patterns": [
+{
+"from": [
+{
+"k": "patternmaker",
+"pattern": "AB",
+"items": "shapes",
+"blanks": 0,
+"repeats": 3
+},
+{
+"k": "patternblocks",
+"pieces": [
+"square",
+"triangle"
+]
+},
+{
+"k": "patternmaker",
+"pattern": "AB",
+"items": "colors",
+"blanks": 0,
+"repeats": 3
+}
+],
+"to": [
+{
+"k": "cube",
+"colors": [
+"rgrgrg"
+],
+"towers": [
+6
+],
+"work": {
+"do": "seq",
+"row": [
+"green circle",
+"triangle",
+"green circle",
+"triangle",
+"green circle",
+"triangle"
+],
+"ask": "own"
+}
+},
+{
+"k": "patternblocks",
+"job": "line",
+"items": [
+"circle",
+"square",
+"circle",
+"square",
+"circle",
+"square"
+],
+"unit": 2,
+"ask": "own"
+}
+],
+"pre": "</div><h5>Teacher words</h5><p>“2 easy pictures, again and again.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use cubes to show your own pattern.&quot;, &quot;correct_when&qu"
 }
 ],
 "pk-decompose-shapes": [
@@ -23687,27 +27547,11 @@ null
 "from": [
 {
 "k": "gridmap",
-"cols": 1,
-"rows": 3,
-"items": [
-[
-0,
-2,
-"bananas"
-],
-[
-0,
-1,
-"strawberries"
-],
-[
-0,
-0,
-"pears"
-]
-],
-"char": "none",
-"label": "Picture map"
+"job": "cell",
+"obj": "strawberries",
+"base": "bananas",
+"word": "under",
+"words": "Circle *the strawberries*. They are just under the bananas."
 },
 {
 "k": "position",
@@ -23734,33 +27578,11 @@ null
 "to": [
 {
 "k": "gridmap",
-"cols": 1,
-"rows": 3,
-"items": [
-[
-0,
-2,
-"bananas"
-],
-[
-0,
-1,
-"strawberries"
-],
-[
-0,
-0,
-"pears"
-]
-],
-"char": "none",
-"label": "Picture map"
-},
-{
-"k": "position",
-"obj": "apple",
-"hide": true,
-"spot": "under"
+"job": "cell",
+"obj": "strawberries",
+"base": "bananas",
+"word": "under",
+"words": "Circle *the strawberries*. They are just under the bananas."
 },
 {
 "k": "cube",
@@ -23781,6 +27603,212 @@ null
 ],
 "pre": "eacher words</h5><p>“Just under the bananas are the strawberries.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fruit just und"
+}
+],
+"pk-explore-mapping": [
+{
+"from": [
+{
+"k": "datatable",
+"cols": [
+"What we see"
+],
+"rows": [
+"school",
+"playground",
+"road"
+],
+"data": [
+[
+"a door"
+],
+[
+"a slide"
+],
+[
+"white lines"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Place",
+"What we see"
+],
+"rows": [
+[
+"school",
+"a door@1"
+],
+[
+"playground",
+"a slide@2"
+],
+[
+"road",
+"white lines@3"
+]
+],
+"hl": [
+-1,
+0,
+1,
+2,
+1
+],
+"say": [
+"We look for {the playground}. What can we see in each place?",
+"The school: we see |a door|.",
+"The playground: we see ~a slide~.",
+"The road: we see |white lines|.",
+"“I can see [the playground].” It is 1 place on the map. // Each picture on the map is a real place. // The *playground* has a slide."
+],
+"eq": [
+"I can see",
+"the playground"
+]
+}
+},
+{
+"k": "topview",
+"job": "map",
+"ask": "find",
+"cols": 4,
+"rows": 4,
+"road": 2,
+"items": [
+[
+0,
+3,
+"parking lot"
+],
+[
+2.6,
+3,
+"garden"
+],
+[
+0,
+1,
+"school"
+],
+[
+2.6,
+1,
+"playground"
+],
+[
+1.3,
+0,
+"soccer field"
+]
+],
+"find": "playground",
+"near": "school"
+}
+],
+"to": [
+{
+"k": "topview",
+"job": "map",
+"ask": "find",
+"cols": 4,
+"rows": 4,
+"road": 2,
+"items": [
+[
+0,
+3,
+"parking lot"
+],
+[
+2.6,
+3,
+"garden"
+],
+[
+0,
+1,
+"school"
+],
+[
+2.6,
+1,
+"playground"
+],
+[
+1.3,
+0,
+"soccer field"
+]
+],
+"find": "playground",
+"near": "school"
+},
+{
+"k": "datatable",
+"cols": [
+"What we see"
+],
+"rows": [
+"school",
+"playground",
+"road"
+],
+"data": [
+[
+"a door"
+],
+[
+"a slide"
+],
+[
+"white lines"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Place",
+"What we see"
+],
+"rows": [
+[
+"school",
+"a door@1"
+],
+[
+"playground",
+"a slide@2"
+],
+[
+"road",
+"white lines@3"
+]
+],
+"hl": [
+-1,
+0,
+1,
+2,
+1
+],
+"say": [
+"We look for {the playground}. What can we see in each place?",
+"The school: we see |a door|.",
+"The playground: we see ~a slide~.",
+"The road: we see |white lines|.",
+"“I can see [the playground].” It is 1 place on the map. // Each picture on the map is a real place. // The *playground* has a slide."
+],
+"eq": [
+"I can see",
+"the playground"
+]
+}
+}
+],
+"pre": "The map is the school from above. The slide shows the playground.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find things on the map.&quot;, &quot;frame&quot;: &quot;I can see "
 }
 ],
 "pk-give-instructions-to-build": [
@@ -24015,6 +28043,51 @@ null
 ],
 "pre": "ords</h5><p>“Under and next to are different. Say the right word.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;samediff&quot;, &quot;prompt&quot;: &quot;Show the same card or "
+}
+],
+"pk-identify-and-name-circles-and-triangles": [
+{
+"from": [
+{
+"k": "shapes2d",
+"shapes": [
+"circle"
+],
+"show": [
+"sides",
+"vertices"
+]
+},
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces2d"
+]
+}
+],
+"to": [
+{
+"k": "shapes2d",
+"shapes": [
+"circle"
+],
+"show": [
+"sides",
+"vertices"
+],
+"task": {
+"t": "trace",
+"items": [
+"circle"
+]
+}
+}
+],
+"pre": "]}]\"></div><h5>Teacher words</h5><p>“Round and round. No corners.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to show your answer.&quot;, &quot;correct_when&quot;: &quo"
 }
 ],
 "pk-manipulate-shapes": [
@@ -24257,6 +28330,663 @@ null
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to show your answer.&quot;, &quot;correct_when&quot;: &quo"
 }
 ],
+"pk-represent-maps-with-models": [
+{
+"from": [
+{
+"k": "datatable",
+"cols": [
+"What we see"
+],
+"rows": [
+"at the top",
+"at the bottom"
+],
+"data": [
+[
+"a tree, a cow"
+],
+[
+"ducks, sheep"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Where",
+"What we see"
+],
+"rows": [
+[
+"at the top",
+"a tree, a cow@1"
+],
+[
+"at the bottom",
+"ducks, sheep@2"
+]
+],
+"hl": [
+-1,
+0,
+1,
+1
+],
+"say": [
+"Look at the map from {the top} to {the bottom}.",
+"At the top we see |a tree| and |a cow|.",
+"At the bottom we see ~ducks~ in a pond and ~sheep~.",
+"I can see [a tree, a cow, ducks and sheep]. // A map shows what is there and where. // A *tree*, a *cow*, *ducks* and *sheep*."
+],
+"eq": [
+"On the map:",
+"tree, cow, ducks, sheep"
+]
+}
+},
+{
+"k": "topview",
+"job": "map",
+"ask": "find",
+"cols": 4,
+"rows": 3,
+"items": [
+[
+0,
+2,
+"tree"
+],
+[
+1.6,
+2,
+"cow"
+],
+[
+0.4,
+0,
+"ducks"
+],
+[
+2.4,
+0,
+"sheep"
+]
+],
+"find": "cow",
+"near": "tree",
+"words": "I can see *a tree, a cow, ducks and sheep*.",
+"lb": "On the map:",
+"v": "tree, cow, ducks, sheep"
+}
+],
+"to": [
+{
+"k": "topview",
+"job": "map",
+"ask": "find",
+"cols": 4,
+"rows": 3,
+"items": [
+[
+0,
+2,
+"tree"
+],
+[
+1.6,
+2,
+"cow"
+],
+[
+0.4,
+0,
+"ducks"
+],
+[
+2.4,
+0,
+"sheep"
+]
+],
+"find": "cow",
+"near": "tree",
+"words": "I can see *a tree, a cow, ducks and sheep*.",
+"lb": "On the map:",
+"v": "tree, cow, ducks, sheep"
+},
+{
+"k": "datatable",
+"cols": [
+"What we see"
+],
+"rows": [
+"at the top",
+"at the bottom"
+],
+"data": [
+[
+"a tree, a cow"
+],
+[
+"ducks, sheep"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Where",
+"What we see"
+],
+"rows": [
+[
+"at the top",
+"a tree, a cow@1"
+],
+[
+"at the bottom",
+"ducks, sheep@2"
+]
+],
+"hl": [
+-1,
+0,
+1,
+1
+],
+"say": [
+"Look at the map from {the top} to {the bottom}.",
+"At the top we see |a tree| and |a cow|.",
+"At the bottom we see ~ducks~ in a pond and ~sheep~.",
+"I can see [a tree, a cow, ducks and sheep]. // A map shows what is there and where. // A *tree*, a *cow*, *ducks* and *sheep*."
+],
+"eq": [
+"On the map:",
+"tree, cow, ducks, sheep"
+]
+}
+}
+],
+"pre": "5><p>“A map shows the things from above. Each picture is a thing.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to things on the farm map.&quot;, &quot;correct_when&quot;"
+},
+{
+"from": [
+{
+"k": "topview",
+"items": [
+[
+2,
+3,
+"park"
+],
+[
+6,
+3,
+"tree"
+],
+[
+4,
+1,
+"pond"
+]
+],
+"cols": 8,
+"rows": 5,
+"view": "both",
+"copy": true
+},
+{
+"k": "gridmap",
+"cols": 8,
+"rows": 5,
+"items": [
+[
+2,
+3,
+"park"
+],
+[
+6,
+3,
+"tree"
+],
+[
+4,
+1,
+"pond"
+]
+],
+"start": [
+0,
+0
+],
+"mode": "arrows"
+},
+{
+"k": "shapes3d",
+"shapes": [
+"cube",
+"cuboid",
+"cylinder"
+]
+}
+],
+"to": [
+{
+"k": "matchline",
+"a": 3,
+"b": 3,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "join",
+"left": [
+"word the pond",
+"word the tree",
+"word the swings"
+],
+"right": [
+"word toy swings",
+"word blue plate",
+"word toy tree"
+],
+"to": [
+1,
+2,
+0
+],
+"ask": "Choose a thing to show each place in the park. This is one way.",
+"why": [
+"A pond is blue water. A blue plate shows it.",
+"A toy tree shows the tree.",
+"Toy swings show the swings."
+],
+"wh": "A model shows real things with small things.",
+"echo": "The blue plate is the <b>pond</b>.",
+"eq": "pond, tree, swings"
+}
+}
+],
+"pre": "er words</h5><p>“Each block goes in the same place as on the map.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show a park model with blocks and toys.&quot;, &quot;correct_whe"
+}
+],
+"pk-rotate-shapes": [
+{
+"from": [
+{
+"k": "turns",
+"job": "find",
+"want": "hexagon",
+"items": [
+{
+"n": "square"
+},
+{
+"n": "hexagon"
+},
+{
+"n": "circle"
+}
+]
+},
+{
+"k": "patternblocks",
+"job": "find",
+"want": "hexagon",
+"items": [
+{
+"n": "square",
+"l": "A"
+},
+{
+"n": "hexagon",
+"l": "B"
+},
+{
+"n": "circle",
+"l": "C"
+}
+]
+}
+],
+"to": [
+{
+"k": "patternblocks",
+"job": "find",
+"want": "hexagon",
+"items": [
+{
+"n": "square",
+"l": "A"
+},
+{
+"n": "hexagon",
+"l": "B"
+},
+{
+"n": "circle",
+"l": "C"
+}
+]
+},
+{
+"k": "turns",
+"job": "find",
+"want": "hexagon",
+"items": [
+{
+"n": "square"
+},
+{
+"n": "hexagon"
+},
+{
+"n": "circle"
+}
+]
+}
+],
+"pre": "eacher words</h5><p>“Same shape, same number of sides: a hexagon.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the same shape.&quot;, &quot;choices&quot;: [&quot;left"
+},
+{
+"from": [
+{
+"k": "shapes2d",
+"shapes": [
+{
+"name": "triangle",
+"rotate": 90
+},
+"triangle"
+]
+},
+{
+"k": "patternblocks",
+"pieces": [
+"triangle"
+]
+},
+{
+"k": "turns",
+"turn": "quarter",
+"end": true
+}
+],
+"to": [
+{
+"k": "shapes2d",
+"shapes": [
+{
+"name": "triangle",
+"rotate": 90
+},
+"triangle"
+],
+"task": {
+"t": "turn",
+"a": "triangle right green",
+"opts": [
+"square orange",
+"triangle green",
+"circle yellow"
+],
+"abc": 1
+}
+},
+{
+"k": "patternblocks",
+"job": "find",
+"want": "triangle",
+"items": [
+{
+"n": "square",
+"l": "A"
+},
+{
+"n": "triangle",
+"l": "B",
+"r": 180
+},
+{
+"n": "circle",
+"l": "C"
+}
+]
+}
+],
+"pre": "\"></div><h5>Teacher words</h5><p>“It is a triangle. It is turned.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to my shape.&quot;, &quot;correct_when&quot;: &quot;Points"
+}
+],
+"pk-select-shapes-for-a-purpose": [
+{
+"from": [
+{
+"k": "shapes2d",
+"shapes": [
+"trapezoid",
+"triangle",
+"circle"
+]
+},
+{
+"k": "patternblocks",
+"pieces": [
+"trapezoid",
+"triangle"
+]
+},
+{
+"k": "tangram"
+}
+],
+"to": [
+{
+"k": "tangram",
+"task": {
+"t": "fit",
+"rest": [
+{
+"pts": [
+[
+312,
+18
+],
+[
+322,
+18
+],
+[
+322,
+150
+],
+[
+312,
+150
+]
+],
+"c": "brown"
+}
+],
+"space": [
+[
+[
+220,
+150
+],
+[
+420,
+150
+],
+[
+368,
+227
+],
+[
+272,
+227
+]
+],
+[
+[
+372,
+63.4
+],
+[
+422,
+150
+],
+[
+322,
+150
+]
+]
+],
+"pieces": [
+{
+"o": {
+"n": "trapezoid",
+"c": "red",
+"rot": 0,
+"ky": 0.6
+},
+"R": 100,
+"at": [
+130,
+285
+],
+"to": [
+320,
+188.5
+],
+"r0": 0,
+"rot": 180,
+"how": "turn",
+"say": "for the bottom"
+},
+{
+"o": "triangle yellow",
+"R": 50,
+"at": [
+455,
+285
+],
+"to": [
+372,
+106.7
+],
+"how": "slide",
+"say": "in for the sail"
+},
+{
+"o": "circle yellow",
+"R": 44,
+"at": [
+575,
+285
+]
+}
+],
+"abc": 1,
+"free": 1,
+"s0": "Look at the boat. It needs a bottom and a sail.",
+"res": "A and B",
+"why": "The circle does not fit the boat.",
+"echo": "I chose A and B <b>because</b> they fit."
+}
+},
+{
+"k": "patternblocks",
+"job": "place",
+"set": "boat",
+"also": "The circle does not fit the boat."
+}
+],
+"pre": "Teacher words</h5><p>“The sail has 3 sides, so I need a triangle.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shapes to build the boat.&quot;, &quot;choices&quot"
+}
+],
+"pk-shapes-in-the-environment": [
+{
+"from": [
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces2d"
+]
+},
+{
+"k": "patternblocks",
+"pieces": [
+"triangle"
+]
+},
+{
+"k": "shapes2d",
+"shapes": [
+"circle",
+"triangle"
+]
+}
+],
+"to": [
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces2d"
+],
+"task": {
+"t": "match",
+"left": [
+{
+"n": "jar lid",
+"solid": "cylinder",
+"c": "red",
+"rot": 0
+},
+{
+"n": "triangle block",
+"solid": "triprism",
+"c": "orange",
+"rot": 0
+}
+],
+"right": [
+"triangle brown",
+"circle brown"
+],
+"by": "face"
+}
+},
+{
+"k": "patternblocks",
+"job": "find",
+"want": "triangle",
+"items": [
+{
+"n": "triangle"
+},
+{
+"n": "circle"
+}
+],
+"say1": "Look at the 2 prints. We have a jar lid and a triangle block.",
+"verb": "The triangle block made",
+"also": "The round lid made *the circle*."
+}
+],
+"pre": "acher words</h5><p>“The lid is round, so it makes a circle print.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to show your answer.&quot;, &quot;correct_when&quot;: &quo"
+}
+],
 "pk-sharing": [
 {
 "from": [
@@ -24483,6 +29213,94 @@ null
 {
 "from": [
 {
+"k": "matchline",
+"a": 1,
+"b": 3,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "find",
+"one": "word giraffe",
+"of": [
+"word tree",
+"word giraffe",
+"word bird"
+],
+"i": 1,
+"names": [
+"tree",
+"giraffe",
+"bird"
+],
+"ask": "We look for [the giraffe]. It has a long neck.",
+"no": [
+"a tree has leaves",
+"a bird has wings"
+],
+"yes": "A long neck: giraffe",
+"fin": "Circle this one",
+"wh": "We say the name, then we point.",
+"echo": "This is the <b>giraffe</b>.",
+"eq": "Circle:",
+"res": "the giraffe"
+}
+},
+{
+"k": "topview",
+"job": "view",
+"a": "giraffe",
+"b": "tree",
+"ask": "find"
+}
+],
+"to": [
+{
+"k": "topview",
+"job": "view",
+"a": "giraffe",
+"b": "tree",
+"ask": "find"
+},
+{
+"k": "matchline",
+"a": 1,
+"b": 3,
+"kind_a": "counter",
+"kind_b": "counter",
+"work": {
+"do": "find",
+"one": "word giraffe",
+"of": [
+"word tree",
+"word giraffe",
+"word bird"
+],
+"i": 1,
+"names": [
+"tree",
+"giraffe",
+"bird"
+],
+"ask": "We look for [the giraffe]. It has a long neck.",
+"no": [
+"a tree has leaves",
+"a bird has wings"
+],
+"yes": "A long neck: giraffe",
+"fin": "Circle this one",
+"wh": "We say the name, then we point.",
+"echo": "This is the <b>giraffe</b>.",
+"eq": "Circle:",
+"res": "the giraffe"
+}
+}
+],
+"pre": "><h5>Teacher words</h5><p>“I can see a giraffe. I can see a tree.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the giraffe.&quot;, &quot;correct_when&quot;: &quot;Poi"
+},
+{
+"from": [
+{
 "k": "placescene",
 "scene": "table",
 "items": [
@@ -24539,6 +29357,46 @@ null
 ],
 "pre": "</div><h5>Teacher words</h5><p>“If I move, now I can see the cat.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point to the cat and tell me: can you see it?&quot;, &quot;frame&q"
+},
+{
+"from": [
+{
+"k": "turns",
+"job": "board",
+"a": "ball",
+"b": "box",
+"hidden": true,
+"words": "Circle *the picture on the right*. It is the back of the box. I can see the ball."
+},
+{
+"k": "topview",
+"job": "view",
+"a": "ball",
+"b": "box",
+"ask": "hidden",
+"words": "Circle the picture on the right. It is the back of the box. I can see the ball."
+}
+],
+"to": [
+{
+"k": "topview",
+"job": "view",
+"a": "ball",
+"b": "box",
+"ask": "hidden",
+"words": "Circle the picture on the right. It is the back of the box. I can see the ball."
+},
+{
+"k": "turns",
+"job": "board",
+"a": "ball",
+"b": "box",
+"hidden": true,
+"words": "Circle *the picture on the right*. It is the back of the box. I can see the ball."
+}
+],
+"pre": " box is in the way on one side. From the back I can see the ball.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the picture where you can see the ball.&quot;, &quot;ch"
 }
 ]
 }

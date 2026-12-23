@@ -3228,29 +3228,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec youdo-6",
-   "pre": "/div><h5>Teacher words</h5><p>“Each tin has 2 circle faces. 5 twos make 10.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q",
-   "add": [
-    {
-     "k": "shapes2d",
-     "shapes": [
-      "square",
-      "circle",
-      "triangle"
-     ],
-     "show": [
-      "sides"
-     ],
-     "task": {
-      "t": "each",
-      "solid": "cylinder orange",
-      "n": 5
-     }
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec pre-1",
    "pre": "quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“A hexagon has 6 sides.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
@@ -14429,23 +14406,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec wedo-1",
-   "pre": "t is the same house each time. It makes a quarter turn clockwise each time.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "gridmap",
-     "job": "spin",
-     "sh": "house",
-     "start": "up",
-     "q": 1,
-     "shown": 3,
-     "next": 1,
-     "also": "Circle *A*."
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec youdo-0",
    "pre": "{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div><h5>Teacher words</h5><p>“It is the same arrow each time. It makes a half turn each time.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the turn arrow to show the next shape.&quot;, &quot;correct_when&quot;: &quot;Builds it: an arrow po",
@@ -14459,23 +14419,6 @@
      "shown": 4,
      "next": 1,
      "also": "It points *up*."
-    }
-   ]
-  },
-  {
-   "q": "smd-back-22dec youdo-1",
-   "pre": "he same half circle each time. It makes a quarter turn clockwise each time.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "gridmap",
-     "job": "spin",
-     "sh": "semicircle",
-     "start": "up",
-     "q": 1,
-     "shown": 3,
-     "next": 1,
-     "also": "Circle *A*."
     }
    ]
   },
@@ -48474,18 +48417,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec wedo-2",
-   "pre": "t;pentagon&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we find a pattern.</p><h4>Teaching point</h4><p>A reg",
-   "add": [
-    {
-     "k": "symmetry",
-     "shape": "hexagon",
-     "line": "vertical"
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec youdo-0",
    "pre": "uot;: [&quot;isosceles triangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we draw a line.</p><h4>Teaching point</h4><p>The tria",
@@ -48907,53 +48838,6 @@
       "wh": "The heavier side goes down.",
       "echo": "The melon is <b>heavier</b>.",
       "eq": "melon, heavier"
-     }
-    },
-    {
-     "k": "sorter",
-     "items": [
-      "apple",
-      "melon"
-     ],
-     "groups": [
-      "heavier",
-      "lighter"
-     ],
-     "answers": [
-      1,
-      0
-     ],
-     "work": {
-      "do": "boxes",
-      "items": [
-       [
-        "apple",
-        1,
-        "The apple side goes up, so it is lighter"
-       ],
-       [
-        "melon",
-        0,
-        "The melon side goes down, so it is heavier"
-       ]
-      ],
-      "boxes": [
-       "heavier",
-       "lighter"
-      ],
-      "ask": "Look at the 2 sides of the scale. 1 side is [down]. 1 side is [up].",
-      "fin": "Circle [the melon]. It is heavier.",
-      "why": "The heavier side goes down.",
-      "echo": "The <b>melon</b> is heavier.",
-      "eq": [
-       "Heavier:",
-       "the melon"
-      ],
-      "hot": 0,
-      "names": [
-       "apple",
-       "melon"
-      ]
      }
     }
    ]
@@ -76613,59 +76497,6 @@
    ]
   }
  ],
- "g5-calculate-angles": [
-  {
-   "q": "smd-back-22dec youdo-6",
-   "pre": "/div><h5>Teacher words</h5><p>“Angles on a straight line meet at one point.”</p></details>",
-   "post": "",
-   "add": [
-    {
-     "k": "sorter",
-     "items": [
-      "1 point",
-      "2 points"
-     ],
-     "groups": [
-      "add to 180°",
-      "we do not know"
-     ],
-     "answers": [
-      0,
-      1
-     ],
-     "work": {
-      "do": "boxes",
-      "items": [
-       [
-        "word 1 point",
-        0,
-        "Side by side at 1 point: they make a straight line"
-       ],
-       [
-        "word 2 points",
-        1,
-        "b is at another point: we can't add them to 180°"
-       ]
-      ],
-      "boxes": [
-       "add to 180°",
-       "we do not know"
-      ],
-      "ask": "Angles add to 180° when they sit [side by side at 1 point] on a line. Check the 2 angles.",
-      "fin": "64° and b are not at the same point: [False].",
-      "why": "2 different points, so the rule does not work.",
-      "echo": "The angles must be at the <b>same point</b>.",
-      "eq": [
-       "b = 116°?",
-       "False"
-      ],
-      "hot": 1,
-      "ans": "False"
-     }
-    }
-   ]
-  }
- ],
  "g5-circles": [
   {
    "q": "smd-back-22dec warm-3",
@@ -102625,33 +102456,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec wedo-3",
-   "pre": "Teacher words</h5><p>“It is almost a cylinder. The bumps make it different.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "shapes3d",
-     "shapes": [
-      "cylinder"
-     ],
-     "show": [
-      "faces"
-     ],
-     "task": {
-      "t": "almost",
-      "a": "castle",
-      "b": "cylinder purple",
-      "same": "curved all round",
-      "diff": "the top",
-      "sw": "curved",
-      "d1": "bumpy",
-      "d2": "flat",
-      "why": "The bumps on top stop it being a cylinder."
-     }
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec warm-3",
    "pre": "ot;: 2}]\"></div><h5>Teacher words</h5><p>“Star, ball repeats. Next is star.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
@@ -104511,59 +104315,6 @@
   }
  ],
  "pk-compare-mass": [
-  {
-   "q": "smd-back-22dec wedo-3",
-   "pre": "5>Teacher words</h5><p>“We test, we do not guess. The small box is heavier.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "unitmeasure",
-     "mode": "height",
-     "items": [
-      {
-       "name": "big box",
-       "len": 7,
-       "color": "blue"
-      },
-      {
-       "name": "small box",
-       "len": 3,
-       "color": "red"
-      }
-     ],
-     "unit": "cubes",
-     "units": true,
-     "job": {
-      "t": "mass",
-      "res": "small box",
-      "also": "The big box is not heavy here."
-     }
-    },
-    {
-     "k": "scale",
-     "mode": "balance",
-     "left": [
-      "big box"
-     ],
-     "right": [
-      "small box"
-     ],
-     "task": {
-      "t": "heavy",
-      "a": "big box",
-      "b": "small box",
-      "h": 1,
-      "ask": "heavier",
-      "claim": "The big box is heavy.",
-      "who": "A friend",
-      "cl": "big box",
-      "ans": [
-       "small box is heavier"
-      ]
-     }
-    }
-   ]
-  },
   {
    "q": "smd-back-22dec youdo-2",
    "pre": "Teacher words</h5><p>“The key is small but its side is down. It is heavier.”</p></details>",
@@ -123635,37 +123386,6 @@
    "pre": "><h5>Teacher words</h5><p>“Each block goes in the same place as on the map.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: ",
    "add": [
-    {
-     "k": "gridmap",
-     "job": "same",
-     "cols": 4,
-     "rows": 3,
-     "map": [
-      [
-       0,
-       2,
-       "park"
-      ],
-      [
-       2.6,
-       2,
-       "tree"
-      ],
-      [
-       1.3,
-       0,
-       "pond"
-      ]
-     ],
-     "models": [],
-     "ask": "build",
-     "put": [
-      "park",
-      "tree",
-      "pond"
-     ],
-     "words": "The park, the tree and the pond are in the same places as on the map."
-    },
     {
      "k": "matchline",
      "a": 3,
