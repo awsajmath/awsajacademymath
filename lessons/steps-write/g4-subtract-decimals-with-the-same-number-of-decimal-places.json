@@ -334,7 +334,8 @@
    "Not enough here: I exchange.",
    "6.3 − 2.5 = 3.8."
   ],
-  "answer": "a) 3.8"
+  "answer": "a) 3.8",
+  "keep": [0, 2, 3, [{"k": "col", "op": "−", "rows": ["6.3", "2.5"], "ans": "3.8", "ex": {"0": "5", "-1": "13"}, "heads": true}, {"k": "gk", "p": [["opt", [["a) 3.8", "now"], ["b) 4.2", "dim"], ["c) 3.2", "dim"], ["d) 4.8", "dim"]]]]}]]
  },
  "youdo-7": {
   "goal": "We decide: is Jaber right that 6.4 − 2.7 = 4.3?",

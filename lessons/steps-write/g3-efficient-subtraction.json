@@ -187,7 +187,8 @@
    "Eman took 1 too many.",
    "Eman adds 1 back."
   ],
-  "answer": "Eman took away 1 too many, so Eman adds 1 back. The answer is 2,563."
+  "answer": "Eman took away 1 too many, so Eman adds 1 back. The answer is 2,563.",
+  "keep": [0, 0, 1, [{"k": "bar", "rows": [{"lab": "took", "parts": [[1999, "1,999", "r"], [700, "1 too many", "g"]], "top": "2,000"}, {"lab": "need", "parts": [[1999, "1,999", "b"]]}]}, {"k": "gk", "p": [["t", "the 1 part is drawn big", "m", 20], ["t", "Eman adds 1 back", "b", 30], ["eq", "2,562 + 1 = 2,563", 32]]}]]
  },
  "wedo-3": {
   "goal": "We decide: is 6,800 − 4,538 = 6,799 − 4,537?",
@@ -203,7 +204,8 @@
    "The gap is the same.",
    "It is True."
   ],
-  "answer": "True. Both numbers are 1 less, so the difference is the same."
+  "answer": "True. Both numbers are 1 less, so the difference is the same.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[6800, "6,800", "r"]]}, {"lab": "", "parts": [[4538, "4,538", "b"], [2262, "2,262", "g"]]}, {"lab": "", "parts": [[6799, "6,799", "r"]]}, {"lab": "", "parts": [[4537, "4,537", "b"], [2262, "2,262", "g"]]}]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 3,000 − 1,276?",
@@ -220,7 +222,8 @@
    "Same change, same gap.",
    "Circle 3 cards."
   ],
-  "answer": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 are equal to it."
+  "answer": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 are equal to it.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2,999 − 1,275", "now"], ["3,001 − 1,277", "now"], ["2,999 − 1,276", "dim"], ["3,010 − 1,286", "now"]], {"per": 2}], ["tbl", [["card", "first", "second"], ["2,999 − 1,275", "1 less", "1 less"], ["3,001 − 1,277", "1 more", "1 more"], ["2,999 − 1,276", "1 less", "same"], ["3,010 − 1,286", "10 more", "10 more"]]]]}]
  },
  "youdo-6": {
   "goal": "We find: how many lights are not blue.",
@@ -236,7 +239,8 @@
    "2,999 − 1,782 = 1,217.",
    "1,217 lights are not blue."
   ],
-  "answer": "2,999 − 1,782 = 1,217 lights are not blue."
+  "answer": "2,999 − 1,782 = 1,217 lights are not blue.",
+  "keep": [2, 2, 3, {"k": "gk", "p": [["bar", [["", [[1785, "1,785 blue", "b"], [1217, "1,217 not blue", "y"]]]], {"top": "3,002 lights"}], ["eq", "2,999 − 1,782 = {b:1,217}", 34]]}]
  },
  "ido-0": {
   "goal": "We find: 3,008 − 2,990.",

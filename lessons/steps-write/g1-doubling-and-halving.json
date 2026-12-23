@@ -212,7 +212,8 @@
    "Double 9 is 18."
   ],
   "answer": "9 + 9 = 18. Double 9 = 18.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 0], ["t", "double 9: 9 and 9 more", "n", 26]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9], ["eq", "9 + 9 = ?", 36]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9], ["eq", "9 + 9 = {b:18}", 36]]}]
  },
  "wedo-3": {
   "goal": "We find: double 2 and double 20.",

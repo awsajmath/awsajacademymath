@@ -276,7 +276,8 @@
    "2 × 60 = 120.",
    "2 hours is 120 minutes."
   ],
-  "answer": "2 hours is c) 120 minutes."
+  "answer": "2 hours is c) 120 minutes.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["2 hours", [[60, "60 min", "r"], [60, "60 min", "b"]]]], {"top": "120 minutes"}], ["opt", [["a) 20 minutes", "dim"], ["b) 100 minutes", "dim"], ["c) 120 minutes", "now"], ["d) 200 minutes", "dim"]], {"per": 2}]]}]
  },
  "youdo-7": {
   "goal": "We decide: why Mo is wrong.",

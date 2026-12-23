@@ -161,7 +161,8 @@
    "The parts stay sevenths.",
    "Each gets 3 sevenths."
   ],
-  "answer": "Each gets 3 sevenths (3/7)."
+  "answer": "Each gets 3 sevenths (3/7).",
+  "keep": [-1, -1, -1, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"]], "under": [[0, 2, "3/7"], [3, 5, "3/7"]]}]}, {"k": "gk", "p": [["eq", "6 ÷ 2 = 3", 34], ["eq", "1 share = {b:3/7}", 34]]}]]
  },
  "wedo-0": {
   "goal": "We find: 9/10 ÷ 3.",

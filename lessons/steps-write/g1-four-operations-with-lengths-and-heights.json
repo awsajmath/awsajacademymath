@@ -338,7 +338,8 @@
    "8 + 8 is 16.",
    "It is 16 cm now."
   ],
-  "answer": "The plant is 16 cm tall now."
+  "answer": "The plant is 16 cm tall now.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["bar", [["before", [[8, "8 cm", "r"]]], ["now", [[8, "8", "r"], [8, "8", "b"]]]], {"under": "16 cm"}], ["eq", "8 + 8 = {b:16}", 34]]}]
  },
  "youdo-2": {
   "goal": "We find: double 7 cm.",

@@ -175,7 +175,8 @@
    "9 + 7 = 10 + 6.",
    "8 + 6 = 10 + 4."
   ],
-  "answer": "9 + 7 is the same as 10 + 6. 8 + 6 is the same as 10 + 4."
+  "answer": "9 + 7 is the same as 10 + 6. 8 + 6 is the same as 10 + 4.",
+  "keep": [0, 2, 4, {"k": "gk", "p": [["row", ["t", "9 + 7"], ["nl", 7, 17, 1, {"w": 520, "j": [[9, 10, "+1", 0], [10, 16, "+6"]], "m": {"9": "r", "10": "y", "16": "b"}, "l": 1}]], ["row", ["t", "8 + 6"], ["nl", 7, 17, 1, {"w": 520, "j": [[8, 10, "+2", 0], [10, 14, "+4"]], "m": {"8": "r", "10": "y", "14": "b"}, "l": 1}]], ["eq", "9 + 7 = 10 + {b:6}     8 + 6 = 10 + {b:4}", 30]]}]
  },
  "wedo-2": {
   "goal": "We decide: true or false, for each one.",
@@ -193,7 +194,8 @@
    "9 + 3 = 10 + 2.",
    "That one is true."
   ],
-  "answer": "8 + 6 = 10 + 5 is false, and 9 + 3 = 10 + 2 is true."
+  "answer": "8 + 6 = 10 + 5 is false, and 9 + 3 = 10 + 2 is true.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["tf", 8, 6], ["row", ["eq", "8 + 6 = 10 + 5", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["tf", 9, 3], ["row", ["eq", "9 + 3 = 10 + 2", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}]]}]
  },
  "youdo-0": {
   "goal": "We find: 9 + 3 = ?",

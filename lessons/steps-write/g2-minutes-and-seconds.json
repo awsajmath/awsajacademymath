@@ -157,7 +157,8 @@
    "60 + 23 = 83.",
    "83 is greater than 81."
   ],
-  "answer": "1 minute and 23 seconds > 81 seconds."
+  "answer": "1 minute and 23 seconds > 81 seconds.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["1 min 23 s", [[60, "60", "r"], [23, "23", "r"]]], ["81 s", [[81, "81", "b"]]]], {}], ["eq", "60 + 23 = {b:83}", 30], ["row", ["opt", ["1 min 23 s"], {"z": 28}], ["eq", "{b:>}", 50], ["opt", ["81 s"], {"z": 28}], {"gap": 16}]]}]
  },
  "wedo-2": {
   "goal": "We decide: is 327 seconds 3 minutes and 27 seconds?",
@@ -174,7 +175,8 @@
    "3 minutes is 180, not 300.",
    "Huda is not right."
   ],
-  "answer": "False. 3 minutes = 180 seconds. 327 seconds is 5 minutes and 27 seconds."
+  "answer": "False. 3 minutes = 180 seconds. 327 seconds is 5 minutes and 27 seconds.",
+  "keep": [-1, 0, 1, 3, {"k": "gk", "p": [["nl", 0, 360, 60, {"j": [[0, 60, "+60", 0], [60, 120, "+60", 0], [120, 180, "+60", 0], [180, 240, "+60", 0], [240, 300, "+60", 0], [300, 327, "+27", 1]], "m": {"327": "b"}, "l": [0, 60, 120, 180, 240]}], ["t", "5 minutes and 27 seconds", "b"], ["eq", "60 + 60 + 60 = {b:180}", 30], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "wedo-3": {
   "goal": "We find: the race order, fastest first.",
@@ -255,7 +257,8 @@
    "60 + 60 + 10 = 130.",
    "The 137 second ride is longer."
   ],
-  "answer": "2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer."
+  "answer": "2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer.",
+  "keep": [2, 3, {"k": "gk", "p": [["bar", [["Ride 1", [[137, "137 seconds", "r"]]], ["Ride 2", [[60, "60", "b"], [60, "60", "b"], [10, "10", "b"]]]]], ["eq", "60 + 60 + 10 = {b:130}", 32], ["eq", "{r:137} > {b:130}", 32], ["t", "The 137 second ride is longer.", "b", 26]]}]
  },
  "exit-0": {
   "goal": "We find: 2 minutes and 17 seconds in seconds.",
@@ -372,7 +375,8 @@
    "60 + 34 = 94.",
    "89 is less than 94."
   ],
-  "answer": "89 seconds < 1 minute and 34 seconds."
+  "answer": "89 seconds < 1 minute and 34 seconds.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "89 s", "parts": [[89, "89", "r"]]}, {"lab": "1 min 34 s", "parts": [[94, "94", "b"]]}]}, {"k": "gk", "p": [["eq", "{r:89 s}  <  {b:1 min 34 s}", 38]]}]]
  },
  "youdo-7": {
   "goal": "We decide: is Omar right that the highest time wins?",

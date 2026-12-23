@@ -285,16 +285,31 @@
     let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[k] || {}).text || ''), { k, last: k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
     if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
-    const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
+    const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), last = k === st.data.plan.M - 1, qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
-    if (a && one && qs.length === 1 && k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); try { window.AwsajSteps._fitQ(qs[0]); } catch (e) { /* as it is */ } }
+    if (a && one && qs.length === 1 && last) putQ(qs[0], a[1]);
+  }
+  function putQ(q, v) { q.textContent = v; q.setAttribute('fill', '#1565C0'); q.setAttribute('font-weight', '800'); try { window.AwsajSteps._fitQ(q); } catch (e) { /* as it is */ } }
+  // a gold ? inside a number sentence of the picture ("40 + 6 = ?", "? − 12 = 8") gets its number when the last step says that sentence
+  function fillSum(q, said) {
+    const y = +q.getAttribute('y'), row = [...q.parentNode.children].filter(e => e.tagName === 'text' && Math.abs(+e.getAttribute('y') - y) < 6).map(e => e === q ? '?' : e.textContent.trim()).join('').replace(/\s+/g, '').replace(/-/g, '−');
+    if (row.length > 40 || !/=/.test(row) || row.split('?').length !== 2 || !/\d/.test(row)) return '';
+    const m = new RegExp('(?<![\\d.,/⁄×÷+−])' + row.split('?').map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('(\\d[\\d,]*(?:\\.\\d+)?)') + '(?!\\d|[.,]\\d|[/⁄×÷+−])').exec(txt(said).replace(/\s+/g, '').replace(/-/g, '−'));
+    if (!m) return ''; const v = m[1].replace(/,$/, ''); putQ(q, v); return v;
+  }
+  function fillLast(st) {   // on the last step, once the answer shows: every number sentence in the picture is finished, then a lone ? that is the same answer
+    const k = st.k, host = st.box.querySelector('.ps-parts'); if (!host || st.ask || k !== st.data.plan.M - 1) return;
+    const said = String((((st.data.src || {}).steps || [])[k] || {}).text || ''), Q = () => [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');
+    if (/\bfalse\b|\bnot (?:true|right|equal)\b/i.test(said)) return;   // a sum that is wrong is never finished
+    const done = Q().map(q => fillSum(q, said)).filter(Boolean), left = Q();
+    if (done.length === 1 && left.length === 1) putQ(left[0], done[0]);
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
-    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) keepPic(st); return; }
-    keepPic(st);
+    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) keepPic(st); fillLast(st); return; }
+    keepPic(st); fillLast(st);
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
     const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);

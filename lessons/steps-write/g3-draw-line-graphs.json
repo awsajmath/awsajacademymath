@@ -41,7 +41,8 @@
    "Share them into 2 groups.",
    "50 in each."
   ],
-  "answer": "100 ÷ 2 = 50."
+  "answer": "100 ÷ 2 = 50.",
+  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[1, "5 tens", "b"], [1, "5 tens", "b"]]]], {"top": "10 tens"}], ["eq", "100 ÷ 2 = {b:50}", 38]]}]
  },
  "warm-2": {
   "goal": "We find: 50 dh + 30 dh = ?",
@@ -235,7 +236,8 @@
    "0, 2, 4, 6, 8, 10.",
    "Ali missed 6."
   ],
-  "answer": "Ali missed 6. The jumps must all be 2."
+  "answer": "Ali missed 6. The jumps must all be 2.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 0, 10, 2, {"j": [[0, 2, "+2", 0], [2, 4, "+2", 0], [4, 6, "+2", 0], [6, 8, "+2", 0], [8, 10, "+2", 0]], "m": {"6": "b"}}], ["t", "Ali missed 6.", "b"]]}]
  },
  "youdo-5": {
   "goal": "We decide: True or False for each sentence.",

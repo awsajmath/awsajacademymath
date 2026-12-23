@@ -214,7 +214,8 @@
    "5 × 4 = 20.",
    "Ebtisam has 20 apples."
   ],
-  "answer": "5 × 4 = 20. Ebtisam has 20 apples."
+  "answer": "5 × 4 = 20. Ebtisam has 20 apples.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Rashid", "parts": [[4, "4", "r"]]}, {"lab": "Ebtisam", "parts": [[4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"]], "under": [[0, 4, "20 apples"]]}]}, {"k": "gk", "p": [["eq", "5 × 4 = {b:20}", 38]]}]]
  },
  "pre-0": {
   "goal": "We find: 2 groups of 5 = ?",

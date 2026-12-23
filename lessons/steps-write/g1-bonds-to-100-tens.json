@@ -374,7 +374,8 @@
    "Is it a bond to 10?",
    "2 + 7 is 9, not 10."
   ],
-  "answer": "True, false, true."
+  "answer": "True, false, true.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["eq", "40 + 60 = 100", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}], ["row", ["eq", "20 + 70 = 100", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["row", ["eq", "50 + 50 = 100", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}]]}]
  },
  "youdo-5": {
   "goal": "We find: 20 + ? = 100, 30 + ? = 100, 40 + ? = 100",
@@ -390,7 +391,8 @@
    "The other goes down 10.",
    "The whole stays 100."
   ],
-  "answer": "The missing numbers are 80, 70 and 60."
+  "answer": "The missing numbers are 80, 70 and 60.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["eq", "{r:10} + {b:90} = 100", 38], ["eq", "{r:20} + {b:80} = 100", 38], ["eq", "{r:30} + {b:70} = 100", 38], ["eq", "{r:40} + {b:60} = 100", 38]]}]
  },
  "youdo-6": {
   "goal": "We decide: is Hamad right that 6 + 40 = 100?",

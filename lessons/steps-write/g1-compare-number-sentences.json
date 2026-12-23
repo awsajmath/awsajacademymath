@@ -108,7 +108,8 @@
    "40 + 5 is 45.",
    "Both sides are the same."
   ],
-  "answer": "Yes. 40 + 5 = 45."
+  "answer": "Yes. 40 + 5 = 45.",
+  "keep": [0, -1, -1, {"k": "gk", "p": [["b10", 0, 4, 5], ["eq", "{r:40 + 5} = {b:45}", 40], ["opt", [["Yes", "now"], ["No", "dim"]]]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 14 − 5 the same as 14 + 5?",
@@ -172,7 +173,8 @@
    "12 + 6 is 18.",
    "17 is not 18."
   ],
-  "answer": "False. 12 + 6 = 18, and 17 is not 18."
+  "answer": "False. 12 + 6 = 18, and 17 is not 18.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "17", "parts": [[17, "17", "r"]]}, {"lab": "12 + 6", "parts": [[18, "18", "b"]]}]}, {"k": "gk", "p": [["eq", "{r:17} = {b:12 + 6}", 38], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "youdo-5": {
   "goal": "We find: <, > or = for 20 − 5 and 20 − 6.",
@@ -189,7 +191,8 @@
    "Take away less.",
    "More is left."
   ],
-  "answer": "20 − 5 > 20 − 6."
+  "answer": "20 − 5 > 20 − 6.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["opt", ["20 − 5"], {"z": 36}], ["eq", "{b:>}", 50], ["opt", ["20 − 6"], {"z": 36}], {"gap": 16}], ["eq", "{r:15} {b:>} {b:14}", 36]]}]
  },
  "youdo-6": {
   "goal": "We decide: is 16 the same as 10 + 5?",
@@ -204,7 +207,8 @@
    "10 + 5 is 15.",
    "16 is not 15."
   ],
-  "answer": "False. 10 + 5 = 15, not 16."
+  "answer": "False. 10 + 5 = 15, not 16.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["t", "16"], ["tf", 16, 0]], ["row", ["t", "15"], ["tf", 0, 15]], ["eq", "10 + 5 = {b:15}", 34], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We decide: is 20 − 7 the same as 8 + 5?",
@@ -236,7 +240,8 @@
    "38 − 12 is 26.",
    "50 is greater than 26."
   ],
-  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12."
+  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 20, 56, 1, {"j": [[38, 48, "+10", 0], [48, 50, "+2", 0], [38, 28, "−10", 0], [28, 26, "−2", 0]], "l": [20], "m": {"38": "r", "50": "b", "26": "b"}}], ["eq", "38 + 12 = {b:50}     38 − 12 = {b:26}", 32], ["eq", "{r:38 + 12}  >  {b:38 − 12}", 38]]}]
  },
  "youdo-9": {
   "goal": "We find: who has more stickers.",
