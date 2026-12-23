@@ -193,7 +193,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem cube and sphere repeat.", steps=["Name each solid.", "Say: cube, sphere, cube, sphere.", "Next is a cube.", "Circle cube."],
         tools=[S3("cube", "sphere"), PM("AB")], point="★ Continue an AB pattern of solids.", tell="“Point to each solid as you say it.”",
         ell="Name the 2 solids first: cube, sphere.", tier2="Build it with a real cube and sphere.", watch="Circling sphere. Response: “What was the last shape? What comes after it?”"),
-    _gd(intro="In this problem we find the repeating part.", steps=["Name each shape.", "Find where it starts again.", "Draw a loop round triangle, triangle, square."],
+    _gd(intro="In this problem we find the repeating part.", steps=["Name each shape.", "Find where it starts again.", "Draw a loop around triangle, triangle, square."],
         tools=[PM("AAB")], point="★ The repeating part is triangle, triangle, square.", tell="“Find where the pattern starts again.”",
         ell="Frame: “The repeating part is ___, ___, ___.”", tier2="Cover the shapes after the first square.",
         watch="Looping only triangle, square. Response: “Does the pattern start with 1 triangle or 2?”"),

@@ -335,7 +335,7 @@
    "fp": "1kkjs8c",
    "see": [
     ["Point to 12 at the top.", {"k": "own", "marks": [["ring", 83.0, 18.0, 34, 32]], "crop": [-10, -10, 220, 220]}],
-    ["Go round to the right side. It is a quarter of the way.", {"k": "own", "marks": [["ring", 83.0, 18.0, 34, 32], ["path", "M100.0 -1.0A101 101 0 0 1 201.0 100.0", "g"]], "crop": [-10, -10, 220, 220]}],
+    ["Go around to the right side. It is a quarter of the way.", {"k": "own", "marks": [["ring", 83.0, 18.0, 34, 32], ["path", "M100.0 -1.0A101 101 0 0 1 201.0 100.0", "g"]], "crop": [-10, -10, 220, 220]}],
     ["So circle the number on the right side.", {"k": "own", "marks": [["path", "M100.0 -1.0A101 101 0 0 1 201.0 100.0", "g"]], "crop": [-10, -10, 220, 220]}]
    ]
   }

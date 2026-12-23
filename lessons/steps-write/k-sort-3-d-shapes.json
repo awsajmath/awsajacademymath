@@ -37,7 +37,7 @@
    "1 is less than 5.",
    "So 51 is greater. Circle 51."
   ],
-  "why": "The first different column decides: 5 tens is more than 1 tens.",
+  "why": "The first different column decides: 5 tens is more than 1 ten.",
   "say": [
    "Start at the left.",
    "First different column: the tens.",
