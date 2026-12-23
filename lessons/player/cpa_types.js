@@ -14920,7 +14920,7 @@
       if (row.some(r => !texts.some(t => mlNear(t.x, r.x + r.w / 2, 1))) || reds.length !== 2) return null;
       const a = reds[0].x, b = reds[1].x, ins = row.filter(r => r.x >= a - 3 && r.x + r.w <= b + 4);
       if (!ins.length || !mlNear(ins[0].x, a, 3) || !mlNear(ins[ins.length - 1].x + ins[ins.length - 1].w, b, 4)) return null;
-      return { kind: 'units', unit: 'meter stick', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj: false, fill: mlFill(own, row[0].y) };
+      return { kind: 'units', unit: 'meter stick', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj: false, fill: mlFill(own, row[0].y), S0: S, ca: a, cb: b, cy: row[0].y };
     }
     // a ruler: one row of number labels, evenly spaced, going up in equal steps
     const labs = texts.map(t => { const m = /^(\d+)(?:\s*(cm|mm|m|in))?$/.exec(t.s); return m ? Object.assign({}, t, { v: +m[1], u: m[2] || '' }) : null; }).filter(Boolean);
@@ -14953,7 +14953,7 @@
       }
       if (reds.length !== 2 || reds.some(r => r.x < X0 - 1 || r.x > XN + 1 || r.lo < top - 4) || reds[1].x - reds[0].x < dmin) return null;
       const val = x => row[0].v + (x - X0) / dx * dv;
-      return { kind: 'ruler', labs: row.map(l => l.v), dv, per, unit, s: val(reds[0].x), e: val(reds[1].x), fill: mlFill(own, top) };
+      return { kind: 'ruler', labs: row.map(l => l.v), dv, per, unit, s: val(reds[0].x), e: val(reds[1].x), fill: mlFill(own, top), S0: S, ca: reds[0].x, cb: reds[1].x, cy: top };
     }
     // cubes or paper clips: one row of equal pieces, end to end, under the object
     if (labs.length) return null;
@@ -14979,7 +14979,7 @@
     if (isNaN(a + b) || !(b > a)) return null;
     const ins = row.filter(r => r.x >= a - 3 && r.x + r.w <= b + 4);
     if (!ins.length || !mlNear(ins[0].x, a, 3) || !mlNear(ins[ins.length - 1].x + ins[ins.length - 1].w, b, 4)) return null;   // the ends line up with the pieces
-    return { kind: 'units', unit: isClip ? 'paper clip' : 'cube', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj, fill: mlFill(own, ry) };
+    return { kind: 'units', unit: isClip ? 'paper clip' : 'cube', row, a, b, first: row.indexOf(ins[0]), n: ins.length, noObj, fill: mlFill(own, ry), S0: S, ca: a, cb: b, cy: ry };
   }
   // the object's color from its name ("the green line", "the red ribbon"); a line is drawn as a thick line
   const ML_COL = { red: '#d62828', blue: '#1f5fbf', green: '#2e9e4f', orange: '#f08c2e', purple: '#7b4bb7', pink: '#e86aa6', brown: '#9a6a3a', black: '#222', yellow: '#F6C945' };
@@ -15040,6 +15040,132 @@
     if (o.jumps) for (let i = 0; i < U.n; i++) { const xa = X(U.first + i), xb = xa + g; s += `<path d="M${xa + 3} 90Q${xa + g / 2} ${90 - Math.min(26, g * .5)} ${xb - 3} 90" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; }
     return svg(Math.round(X(N) + 24), Math.round(yU + hU + (stick ? 42 : cube ? 12 : 16)), s);
   }
+  // the object itself, cut out of the card's own picture (the real pencil, key, table): {h, x, y, w, ht} in the card's units; null when it cannot be read
+  function mlCut(R) {
+    if (R.cut !== undefined) return R.cut;
+    R.cut = null; if (!R.S0 || typeof document === 'undefined' || !document.body) return null;
+    const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:-9999px;top:0;width:900px;visibility:hidden';
+    try {
+      const S = R.S0.cloneNode(true); d.appendChild(S); document.body.appendChild(d);
+      const got = [...S.querySelectorAll('rect, line, polygon, polyline, path, circle, ellipse')].filter(e => !e.closest('defs')).filter(e => {
+        const b = e.getBBox(), g = k => e.getAttribute(k) || ''; if (e.tagName === 'line' && (g('stroke-dasharray') || mlNear(+g('x1'), +g('x2'), .3) && ML_RED.has(g('stroke').toLowerCase()))) return false;
+        return b.width + b.height > 0 && b.y + b.height <= R.cy + 1 && b.x >= R.ca - 4 && b.x + b.width <= R.cb + 4; });
+      const bs = got.map(e => e.getBBox()); if (!bs.length) return null;
+      const x = Math.min(...bs.map(b => b.x)), x2 = Math.max(...bs.map(b => b.x + b.width)), y = Math.min(...bs.map(b => b.y)), y2 = Math.max(...bs.map(b => b.y + b.height));
+      if (!mlNear(x, R.ca, 4) || !mlNear(x2, R.cb, 5)) return null;
+      const h = got.map(e => { ['class', 'id', 'style', 'data-tour'].forEach(k => e.removeAttribute(k)); return e.outerHTML; }).join(''); if (/url\(/.test(h)) return null;
+      return (R.cut = { h, x: R.ca, y, w: R.cb - R.ca, ht: Math.max(2, y2 - y) });
+    } catch (e) { return null; } finally { d.remove(); }
+  }
+  // the object from xa to xb, its lowest edge at y: the card's own drawing, else a bar in its color. objH: how tall it is
+  const mlObjH = (R, len, cap) => { const c = mlCut(R); return R.look && R.look.line ? 8 : c ? Math.min(cap || 84, c.ht * len / c.w) : 26; };
+  function mlObj2(R, xa, xb, y, cap) {
+    const c = mlCut(R), hh = mlObjH(R, xb - xa, cap); if (!c || R.look && R.look.line) return mlObj(xa, xb, y - hh / 2, R.look);
+    const kx = (xb - xa) / c.w, ky = hh / c.ht; return `<g transform="matrix(${kx.toFixed(4)} 0 0 ${ky.toFixed(4)} ${(xa - c.x * kx).toFixed(2)} ${(y - hh - c.y * ky).toFixed(2)})">${c.h}</g>`;
+  }
+  // text with fractions one over the other: "2 1/4 inches"; at x (middle, or start)
+  function mlTx(x, y, s, o) {
+    o = o || {}; const z = o.size || 22, P = String(s).split(/(\d+\/\d+)/).filter(Boolean), fw = z * .62, w1 = p => /^\d+\/\d+$/.test(p) ? fw + 4 : p.length * z * .6; let w = P.reduce((a, p) => a + w1(p), 0), X = o.anchor === 'start' ? x : x - w / 2, h = '';
+    if (P.length === 1 && !/\//.test(s)) return txt(x, y, s, Object.assign({}, o, { size: z }));
+    P.forEach(p => { const f = /^(\d+)\/(\d+)$/.exec(p), wd = w1(p); if (f) h += txt((X + wd / 2).toFixed(1), y - z * .42, f[1], { size: z * .74, fill: o.fill }) + `<line x1="${(X + 1).toFixed(1)}" x2="${(X + wd - 1).toFixed(1)}" y1="${y}" y2="${y}" stroke="${o.fill || INK}" stroke-width="2"/>` + txt((X + wd / 2).toFixed(1), y + z * .5, f[2], { size: z * .74, fill: o.fill });
+      else if (p.trim()) h += txt((X + wd / 2).toFixed(1), y, p.trim(), { size: z, fill: o.fill }); X += wd; });
+    return h;
+  }
+  const mlTxW = (s, z) => String(s).split(/(\d+\/\d+)/).reduce((a, p) => a + (/\//.test(p) ? z * .62 + 4 : p.length * z * .6), 0);
+  // the length line over the object: how long it is, a ? until the last step
+  function mlDim(xa, xb, y, s, ans, W, tour) {
+    const c = ans ? BLUE : '#6E4300', w = mlTxW(s, 23) + 16, inn = w < xb - xa - 44, tx = inn ? (xa + xb) / 2 : xb + 8 + w / 2 > W - 4 ? xa - 8 - w / 2 : xb + 8 + w / 2, ln = (a, b) => `<line x1="${a.toFixed(1)}" x2="${b.toFixed(1)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="2.4"/>`;
+    return `<line x1="${xa.toFixed(1)}" x2="${xa.toFixed(1)}" y1="${y - 9}" y2="${y + 9}" stroke="${c}" stroke-width="2.4"/><line x1="${xb.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${y - 9}" y2="${y + 9}" stroke="${c}" stroke-width="2.4"/>` + (inn ? ln(xa, tx - w / 2) + ln(tx + w / 2, xb) : ln(xa, xb)) + mlTx(tx, y + 1, s, { size: 23, fill: c }) + (tour == null ? '' : fdpG(tour, tx - w / 2, y - 13, w, 26));
+  }
+  const mlArc = (xa, xb, y, col) => { const w = xb - xa, hh = Math.min(26, w * .7 + 4); return `<path d="M${(xa + 1.5).toFixed(1)} ${y}Q${((xa + xb) / 2).toFixed(1)} ${(y - hh * 1.6).toFixed(1)} ${(xb - 1.5).toFixed(1)} ${y}" fill="none" stroke="${col || GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; };
+  // the ruler steps: what the words of one step ask for, added to the picture so far (z). L: the numbers of the problem
+  function mlSay(L, z, t, last) {
+    const n = Object.assign({}, z, { tour: [], nu: {} }), nu = n.nu, inch = L.unit === 'in';
+    if (last) { n.fin = true; if (L.near) n.rings = [L.s, L.best]; if (L.s && L.whole) n.eq = true; if (L.near && L.s) n.eq = true; if (L.read) { if (!n.rings.includes(L.e)) n.rings = n.rings.concat(L.e); } else if (L.whole && !L.near) { if (n.jump == null) n.jump = L.e; n.num = true; } if (L.near && L.s) { n.jump = L.best; n.num = true; } if (L.ew != null && !L.whole) { n.pan = 'end'; n.band = L.mmAll || L.cmm ? 2 : 0; if (inch && L.half) n.big = true; } if (L.mmAll && L.whole10) n.band = 1; return n; }
+    const ring = v => { if (!n.rings.includes(v)) n.rings = n.rings.concat(v); n.tour.push(v); };
+    if (/\b(?:starts? at|lined up with|end is at|finger on) \d|does not start at 0/i.test(t) && !/last labeled mark before the end\. Count/.test(t)) ring(L.s);
+    if (/labels go up in 10s/i.test(t)) { nu.tens = !/Between/.test(t); n.pan = 'one'; }
+    if (/Each (?:cm|inch) has|Each small step is|Each step is/i.test(t) && L.fine) n.pan = 'one';
+    if (/between (\d+) and (\d+)/.test(t) && L.near) { ring(L.a); ring(L.a + 1); }
+    if (/halfway mark(?!, or)|before or past the halfway/i.test(t) && L.near) n.half = true;
+    if (/Is (?:the end|it) before/i.test(t) && L.near) { if (!n.half) n.half = true; nu.ends = true; }
+    if (/(?:last (?:cm|labeled)|labeled) mark|last whole inch/i.test(t) && L.ew != null && !/right on a labeled/i.test(t) && !/after the last whole inch/.test(t)) ring(L.ew);
+    if (/^\d+ cm = \d+ mm|\. \d+ cm = \d+ mm/.test(t) && L.mmAll && L.ew && !/^Each/.test(t)) n.band = 1;
+    if (/Jump (?:along .*)?(?:1 \w+ at a time|10 mm for each)|Count the (?:whole inches|cm first)/i.test(t)) { n.jump = L.ew != null && !L.whole ? L.ew : L.near ? L.best : L.e; nu.jump = true; if (/count/i.test(t)) n.num = true; if (L.s) n.rings = n.rings.includes(L.s) ? n.rings : n.rings.concat(L.s); }
+    else if (/Count the jumps/i.test(t)) { if (n.jump == null) { n.jump = L.e; nu.jump = true; } else nu.num = true; n.num = true; }
+    if (/count (?:on )?(?:the |on the )?small|then the small steps|small mark after it/i.test(t) && L.ew != null && !L.whole) { n.pan = 'end'; if (L.mmAll) n.band = 2; }
+    if (/quarter steps are the same/i.test(t)) { n.pan = 'end'; n.big = true; }
+    if (/right on a|ends right/i.test(t)) { nu.end = true; if (/label/.test(t)) ring(L.e); }
+    if (/Take .*\baway|read the number at the other end/i.test(t)) { n.eq = true; if (!L.near) ring(L.e); }
+    if (/Look at the other end/i.test(t)) nu.end = true;
+    if (/^So\b/.test(t)) nu.ask = true;
+    return n;
+  }
+  const ML_0 = { rings: [], jump: null, num: false, pan: null, half: false, eq: false, band: 0, big: false, fin: false, tour: [], nu: {} };
+  // the picture: the object on its ruler, the length line over it, the jumps between them; under the ruler a piece of it, larger (small steps), or the subtraction
+  function mlDraw(R, L, z) {
+    const W = 640, X0 = 32, lo = R.labs[0], hi = R.labs[R.labs.length - 1], k = 544 / (hi - lo), X = v => X0 + (v - lo) * k, nu = z.nu, fin = z.fin, Q = '#6E4300', xs = X(L.s), xe = X(L.e);
+    const oh = mlObjH(R, xe - xs, 84), yB = 40 + oh, yr = yB + 58, fine = R.dv / R.per, inch = L.unit === 'in', uw = v => inch ? (v === '1' || v === '1/2' || v === '1/4' || v === '3/4' ? 'inch' : 'inches') : L.mm ? 'mm' : L.unit; let s = defs, tr = [];
+    const box = (x, y, w, h) => { tr.push([x, y, w, h]); };
+    s += mlDim(xs, xe, 16, fin ? (L.cmm ? `${L.ew} cm and ${L.r} mm` : `${L.near ? 'about ' : ''}${L.ans} ${uw(L.ans)}`) : `${L.near ? 'about ' : ''}? ${L.cmm ? 'cm and ? mm' : uw('?')}`, fin, W, nu.ask ? 0 : null); if (nu.ask) tr.push(null);
+    s += mlObj2(R, xs, xe, yB, 84);
+    s += `<path d="${mlBox(X0 - 16, yr, X(hi) + 18, yr + 58)}" fill="#fdf3c4" stroke="${INK}" stroke-width="2"/>`;
+    s += [xs, xe].map(x => `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${yB + 2}" y2="${yr}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
+    const n = Math.round((hi - lo) / fine); for (let i = 0; i <= n; i++) { const lab = i % R.per === 0, mid = !lab && R.per % 2 === 0 && i % (R.per / 2) === 0, x = X(lo + i * fine).toFixed(1); s += `<line x1="${x}" x2="${x}" y1="${yr}" y2="${yr + (lab ? 22 : mid ? 16 : 10)}" stroke="${INK}" stroke-width="${lab ? 2.4 : 1.3}"/>`; }
+    const tSet = z.tour; R.labs.forEach(v => { const x = X(v), rg = z.rings.includes(v), blue = fin && L.near && v === L.best; if (rg) s += `<circle cx="${x.toFixed(1)}" cy="${yr + 40}" r="${String(v).length > 1 ? 17 : 15}" fill="${blue ? '#E3EEFB' : '#FFE08A'}" stroke="${blue ? BLUE : GOLD}" stroke-width="3"/>`; s += txt(x.toFixed(1), yr + 41, String(v), { size: k * R.dv < 40 ? 17 : 20 }); });
+    s += txt(X(hi) + 24, yr + 41, L.unit === 'in' ? 'in' : L.unit, { size: 18, fill: '#555', anchor: 'start' });
+    tSet.forEach(v => box(X(v) - 17, yr + 23, 34, 34));
+    if (nu.tens) R.labs.forEach(v => box(X(v) - 17, yr + 23, 34, 34));
+    // jumps of 1 unit, numbered when the step counts them; the last number is the answer, so it waits
+    if (z.jump != null) { const N = Math.round((z.jump - L.s) / R.dv), y = yr - 3; let c = 0; for (let v = L.s; v < z.jump - 1e-6; v += R.dv) { const xa = X(v), xb = X(v + R.dv), hold = c + 1 === N && L.whole && !L.near && !L.mm; c++; s += mlArc(xa, xb, y);
+        if (z.num) { const val = L.mm && L.whole10 ? c * 10 : c, tx = txt(((xa + xb) / 2).toFixed(1), y - Math.min(26, (xb - xa) * .7 + 4) - 7, hold || L.mm && c === N && L.whole10 ? (fin ? String(val) : '?') : String(val), { size: xb - xa < 40 ? 16 : 19, fill: fin && c === N ? BLUE : Q }); if (nu.num) { s += fdpAt(tr.length, tx); box(xa + 3, y - 46, xb - xa - 6, 48); } else s += tx; } } }
+    // the part in mm: 40 mm for the whole cm, then the small marks
+    if (z.band && z.jump == null) { const xm = X(L.ew), bar = (a, b, f) => `<rect x="${a.toFixed(1)}" y="${yr - 32}" width="${(b - a).toFixed(1)}" height="22" fill="${f}" stroke="${GOLD}" stroke-width="2"/>`; s += bar(xs, xm, '#FFE08A') + txt(((xs + xm) / 2).toFixed(1), yr - 20, L.cmm ? `${L.ew} cm` : `${L.ew * 10} mm`, { size: 18 }); if (z.band > 1) s += bar(xm, xe, '#FFF8E1') + txt((xe + 7).toFixed(1), yr - 20, L.cmm && !fin ? '? mm' : `${L.r} mm`, { size: 18, anchor: 'start' }); }
+    if (z.half) { const x = X(L.a + .5); s += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${yr - 34}" y2="${yr + 64}" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="7 4"/>` + txt(x.toFixed(1), yr + 78, 'halfway', { size: 18, fill: Q }); }
+    if (nu.ends) { box(xe - 8, yB + 4, 16, yr - yB); box(X(L.a + .5) - 8, yr - 34, 16, 96); }
+    if (nu.end) box(xe - 9, yB, 18, 80);
+    const yE = yr + 58 + (L.near ? 46 : 30); if (z.eq) { const f = L.near && !fin ? `nearer number − ${L.s} = ` : `${L.near ? L.best : L.e} − ${L.s} = `, a = fin ? L.ans : '?', w = f.length * 14; s += txt(320, yE, f.trim(), { size: 26 }) + txt(320 + w / 2 + 16, yE, a, { size: 28, fill: fin ? BLUE : Q, w: 800 }); }
+    // one unit of the ruler, larger, with its small steps
+    if (z.pan) { const end = z.pan === 'end', pa = end ? L.ew : lo, pb = pa + R.dv, py = yr + 58 + 82, px0 = 90, pw = 460, PX = v => px0 + (v - pa) / R.dv * pw, m = L.steps, st = R.dv / m, ne = end ? L.q : m, y = py - 3;
+      s += `<path d="M${X(pa).toFixed(1)} ${yr + 58}L${px0 - 22} ${py}M${X(pb).toFixed(1)} ${yr + 58}L${px0 + pw + 22} ${py}" fill="none" stroke="${MUTE}" stroke-width="1.6" stroke-dasharray="3 4"/><path d="${mlBox(px0 - 22, py, px0 + pw + 22, py + 52, true, true)}" fill="#fdf3c4" stroke="${INK}" stroke-width="2"/>`;
+      for (let i = 0; i <= m; i++) { const x = PX(pa + i * st).toFixed(1); s += `<line x1="${x}" x2="${x}" y1="${py}" y2="${py + (i % m === 0 ? 20 : i === m / 2 ? 16 : 11)}" stroke="${INK}" stroke-width="${i % m === 0 ? 2.6 : 1.8}"/>`; }
+      s += txt(px0, py + 36, String(pa), { size: 21 }) + txt(px0 + pw, py + 36, String(pb), { size: 21 });
+      for (let i = 0; i < ne; i++) { const xa = PX(pa + i * st), xb = PX(pa + (i + 1) * st), mid = (xa + xb) / 2, w = xb - xa, ty = y - Math.min(26, w * .7 + 4) - 8, ends = end && i === ne - 1, hide = ends && (L.cmm || L.mm && !L.mmAll) && !fin, val = L.mm && !L.mmAll && end ? L.ew + i + 1 : i + 1;
+        s += mlArc(xa, xb, y) + (inch ? mlTx(mid, ty - 6, `1/${m}`, { size: 25, fill: Q }) : txt(mid.toFixed(1), ty, hide ? '?' : String(val), { size: 18, fill: ends && fin && !L.mmAll ? BLUE : Q })); }
+      if (end) s += `<line x1="${PX(L.e).toFixed(1)}" x2="${PX(L.e).toFixed(1)}" y1="${py - 56}" y2="${py + 11}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`;
+      if (z.big) s += `<path d="M${PX(pa)} ${py + 58}L${PX(pa)} ${py + 66}L${PX(pa + 2 * st)} ${py + 66}L${PX(pa + 2 * st)} ${py + 58}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + mlTx(PX(pa + st), py + 86, '1/2 inch', { size: 21, fill: Q });
+      else if (!end && L.mmAll) s += txt(320, py + 72, '1 cm = 10 mm', { size: 21, fill: Q }); 
+      else if (end && L.mmAll && fin && L.ew) s += txt(300, py + 74, `${L.ew * 10} + ${L.r} =`, { size: 26 }) + txt(300 + 88, py + 74, L.ans, { size: 28, fill: BLUE, w: 800 }); }
+    tr.forEach((b, i) => { if (b) s += fdpG(i, ...b); });
+    const H = L.fine ? yr + 58 + 82 + 52 + (L.half || L.mmAll ? 48 : 10) : L.near ? yr + 58 + (L.s ? 66 : 32) : yr + 58 + (L.s ? 52 : 6);
+    return svg(W, Math.round(H), s);
+  }
+  // the cubes, paper clips or meter sticks: the object, the row under it, a number for each piece as it is counted
+  function mlRow(U, z) {
+    const N = U.row.length, stick = U.unit === 'meter stick', cube = U.unit === 'cube', W = 640, g = Math.min(stick ? 220 : cube ? 92 : 150, 560 / N), x0 = (W - g * N) / 2, X = i => x0 + i * g, a = X(U.first), b = X(U.first + U.n), Q = '#6E4300', many = U.unit + 's', fin = z.fin;
+    const oh = U.noObj ? 0 : mlObjH(U, b - a, 110), yB = 40 + oh, y = yB + (U.noObj ? 8 : stick ? 52 : cube ? 22 : 58), h = cube ? g : stick ? 28 : g * .26, f0 = (U.row[U.first] || {}).f, fc = cube && /^#[0-9a-f]{3,6}$/.test(f0 || '') && f0 !== '#ececec' ? f0 : '#7cc16b'; let s = defs, tr = [];
+    s += mlDim(a, b, 16, fin ? `${U.n} ${stick ? 'm' : U.n === 1 ? U.unit : many}` : `? ${stick ? 'm' : many}`, fin, W, z.nu.ask ? 0 : null);
+    if (!U.noObj) s += mlObj2(U, a, b, yB, 110) + [a, b].map(x => `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${(yB + 2).toFixed(1)}" y2="${y.toFixed(1)}" stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"/>`).join('');
+    U.row.forEach((r, i) => { const inn = i >= U.first && i < U.first + U.n, rg = z.ring && i === U.first, x = X(i), c = i - U.first + 1;
+      if (cube) s += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${g.toFixed(1)}" height="${g.toFixed(1)}" fill="${inn ? fc : '#ececec'}" stroke="${INK}" stroke-width="1.8"/>`;
+      else if (stick) { const cs = i % 2 ? ['#2f6fd1', '#ffffff'] : ['#d62828', '#f2c300']; for (let j = 0; j < 10; j++) s += `<rect x="${(x + j * g / 10).toFixed(1)}" y="${y.toFixed(1)}" width="${(g / 10).toFixed(1)}" height="${h}" fill="${cs[j % 2]}"/>`; s += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${g.toFixed(1)}" height="${h}" fill="none" stroke="${INK}" stroke-width="2.6"/>` + txt((x + g / 2).toFixed(1), (y + h + 20).toFixed(1), '1 m', { size: 21 }); }
+      else s += `<rect x="${(x + 2).toFixed(1)}" y="${y.toFixed(1)}" width="${(g - 4).toFixed(1)}" height="${h.toFixed(1)}" rx="${(g * .13).toFixed(1)}" fill="none" stroke="#6b7480" stroke-width="3.5"/><rect x="${(x + 9).toFixed(1)}" y="${(y + g * .07).toFixed(1)}" width="${(g - 18).toFixed(1)}" height="${(g * .12).toFixed(1)}" rx="${(g * .06).toFixed(1)}" fill="none" stroke="#6b7480" stroke-width="2.5"/>`;
+      if (rg) s += `<rect x="${(x - 2).toFixed(1)}" y="${(y - 2).toFixed(1)}" width="${(g + 4).toFixed(1)}" height="${(h + 4).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+      if (z.over && i <= U.first) { const t = txt((x + g / 2).toFixed(1), (y + h + 22).toFixed(1), String(i + 1), { size: 20, fill: i === U.first ? Q : '#555' }); if (z.nu.over) { s += fdpAt(tr.length, t); tr.push([x + 2, y + 2, g - 4, h + 32]); } else s += t; }
+      if (z.num && inn) { const v = c === U.n && !fin ? '?' : String(c), t = txt((x + g / 2).toFixed(1), (cube ? y + g / 2 + 1 : y - 24).toFixed(1), v, { size: Math.min(30, g * .5), fill: fin && c === U.n ? BLUE : INK, w: 800 }), wrap = cube ? `<circle cx="${(x + g / 2).toFixed(1)}" cy="${(y + g / 2).toFixed(1)}" r="${Math.min(20, g * .36).toFixed(1)}" fill="#fff" class="ml-w"/>` : ''; if (z.nu.num) { s += fdpAt(tr.length, wrap + t); tr.push([x + 3, cube ? y + 3 : y - 42, g - 6, cube ? g - 6 : h + 46]); } else s += wrap + t; } });
+    if (z.nu.gaps) { tr.push([a + 2, y + 2, g - 4, h - 4]); tr.push([a, y - 2, b - a, h + 4]); }
+    tr.forEach((q, i) => { s += fdpG(i, ...q); });
+    return svg(W, Math.round(y + h + (stick ? 38 : z.pad ? 40 : 12)), s);
+  }
+  function mlSayU(U, z, t, last) {
+    const n = Object.assign({}, z, { nu: {} }); if (last) { n.fin = n.num = true; return n; }
+    if (/start at one end|does not start|Find the \w+ under the start/i.test(t) && !/^Put/.test(t)) { n.ring = true; if (/no gaps/.test(t)) n.nu.gaps = true; }
+    if (/starts over/i.test(t)) { n.ring = n.over = n.nu.over = true; }
+    if (/\bcount\b/i.test(t)) n.num = n.nu.num = true; if (/^So\b/.test(t)) n.nu.ask = true;
+    return n;
+  }
+  // every step's picture from the words up to it; the last written step shows the answer
+  const mlRun = (say, draw, L, z0) => (A, k, last) => { let z = z0; for (let i = 0; i <= k; i++) z = say(L, z, A[i], last && i === k); return draw(z); };
   T.push({ id: 'measure-length', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -15175,8 +15301,21 @@
       }
     }
     if (!see || see.some(x => /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
-    if (quick) return { type: 'measure-length', kind, make: [], see: qk };
-    return { type: 'measure-length', kind, make, see };
+    // every step draws itself from its words: Make it, See it and Write it share one picture (the object on its ruler, or on its row of pieces)
+    let run; const seeA = quick ? qk : see, mkA = quick ? [] : make;
+    if (kind === 'units') { const U = Object.assign({}, M, { look }), U0 = { ring: false, num: false, over: false, fin: false, nu: {}, pad: M.first > 0 }; run = mlRun(mlSayU, z => mlRow(U, z), U, U0); }
+    else {
+      const un = M.unit || (tU === 'inches' ? 'in' : tU) || (/inch/.test(near || '') || /inch/.test(String((window.LESSON || {}).id || '')) ? 'in' : 'cm'), R = Object.assign({}, M, { unit: un, look }), e = M.e, rnd = v => Math.round(v * 100) / 100;
+      const L = { s: Math.round(M.s), e: rnd(e), unit: un, near: kind === 'nearest', mm: kind === 'mm' || kind === 'mm-labels', mmAll: kind === 'mm', cmm: kind === 'cm-mm', fine: /^(mm|cm-mm|mm-labels|inch-fraction)$/.test(kind) };
+      if (kind === 'nearest') { L.a = Math.floor(e); L.best = e > L.a + .5 ? L.a + 1 : L.a; L.ans = String(L.best - L.s); }
+      else if (kind === 'zero' || kind === 'not-zero') { L.e = Math.round(e); L.whole = true; L.ans = String(L.e - L.s); }
+      else if (kind === 'mm-labels') { const k0 = Math.floor(e / 10 + 1e-6) * 10, r = Math.round(e - k0); L.steps = 10; if (r) { L.ew = k0; L.q = r; } else L.whole = L.read = true; L.e = k0 + r; L.ans = String(k0 + r); }
+      else if (kind === 'inch-fraction') { const h = near === 'half inch' || R.per === 2; L.steps = h ? 2 : 4; L.ew = Math.floor(e + 1e-6); L.q = Math.round((e - L.ew) * L.steps); L.half = !h && L.q === 2; L.ans = mlF(e - L.s); }
+      else { L.steps = 10; L.ew = Math.floor(e + 1e-6); L.r = L.q = Math.round((e - L.ew) * 10); L.whole10 = !L.r; if (!L.r) L.whole = true; L.ans = String(L.ew * 10 + L.r); }
+      run = mlRun(mlSay, z => mlDraw(R, L, z), L, ML_0);
+    }
+    [mkA, seeA].forEach(A => { const W = A.map(x => x.text); A.forEach((x, i) => { x.pic = () => run(W, i); }); });
+    return cuMark({ type: 'measure-length', kind, make: mkA, see: seeA }, (said, now, o) => run(o.all.map(t => t.replace(/^So the end is before halfway It/, 'So it')), o.k, o.last));
   } });
 
   /* ---------------------------------------------------------------- shapes-3d: faces, edges and vertices of a 3D shape (G1-G5)
