@@ -612,5 +612,14 @@
     head,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  // Try it: the student shows where the arrow stops (the words with the end taken out, then the 4 places round the dial)
+  window.AwsajTurnsDM.hand = (p, X) => {
+    { const q = p.steps[p.steps.length - 1], L = [...X.parts(q.say).querySelectorAll('.dm-a')].map(e => e.textContent.trim()).filter(t => /^(up|down|left|right)$/.test(t)); if (p.kind === 'points' && L.length) q.try = { ask: `Which way does the arrow point? [[up|right|down|left:${L[L.length - 1]}]]` }; }
+    if (p.kind === 'turn the hands' && X.D[1] && X.D[1].el) { const N = X.D[1].el.filter(e => /^n(3|6|9|12)$/.test(e.i) && e.t === 't'), m = X.text(p.steps[1].say).match(/^Turn the long hand (\d) quarters?/); if (m && N.length === 4) p.steps[1].try = X.move({ t: 'pick', one: true, round: 1, ask: `Turn the long hand ${m[1]} quarter${m[1] > 1 ? 's' : ''} from 12. Tap the number it points to.`, hint: 'Start at 12. 1 quarter goes to 3.', places: () => N.map(e => ({ x: e.x - 24, y: e.y - 24, w: 48, h: 48, ok: e.i === 'n' + m[1] * 3, l: e.i.slice(1) })) }); }
+    let n = 0; p.steps.forEach((st, i) => { const D = X.D[i] && X.D[i].turn || X.D[i]; if (!D || D.st == null || D.set == null || !D.q || D.q <= (D.from || 0) || D.end != null || n > 1) return;
+      const said = X.parts(st.say).innerHTML.replace(/: (?:<span class="dm-[a-z]+">)?1(?:<\/span>)?\./, '.').split(/(?<=\.) /).filter(x => !/^(Count |It (ends|points|faces)|[A-Z]\w+ faces|That is|Go back|(?:Counterc|C)lockwise is|Start from)/.test(x.replace(/<[^>]+>/g, ''))).join(' ').replace(/ Count the (quarters|right angles)[^.]*\.?/, ''), at = m4(D.st + (D.cw ? 1 : -1) * D.q); n++;
+      st.try = X.move({ t: 'pick', one: true, round: 1, ask: said + (D.noun === 'hand' ? ' Tap where it stops.' : ' Tap where it stops.'), hint: `Start at ${SETS[D.set][m4(D.st + (D.cw ? 1 : -1) * (D.from || 0))]}. Count each quarter.`, places: c => [0, 1, 2, 3].map(k => { const e = X.els(c.v.box, `[data-lb="${k}"]`)[0], r = e && X.boxOf(e); return r && X.grow(r, 6, { ok: k === at, l: SETS[D.set][k] }); }).filter(Boolean) }); });
+  };
+  if (window.AwsajTap) window.AwsajTap.wrap(def, window.AwsajTurnsDM.hand);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();

@@ -107,7 +107,7 @@
     Wk.slice(1).forEach((q, j) => { const i = j + 1, p = Wk[j], via = q[4], pt = [p, ...(via || []), q], dx = q[0] - p[0], dy = q[1] - p[1], F = fc(i - 1), w = dx > 0 ? 'right' : dx < 0 ? 'left' : dy > 0 ? 'up' : 'down', ref = N.find(z => dx ? z[0] === q[0] && z[1] !== q[1] : z[1] === q[1] && z[0] !== q[0]), stop = ref ? `Stop ${dx ? (ref[1] > q[1] ? 'below' : 'above') : 'level with'} ${y(PT(ref))}.` : `Count ${pl(Math.abs(dx || dy), 'square')}.`; seg.push(line('e' + i, pt.map((z, k) => `${k ? 'L' : 'M'}${f1(X(z[0]))} ${f1(Y(z[1]))}`).join(' '), col(i - 1), 8, { ms: 800 })); if (q[2] !== undefined) got.push(side(i));
       S.push({ say: q[3] || `Walk ${F(w)}. ${stop} ${dx ? `x is ${F(q[0])}. y is still ${q[1]}` : `y is ${F(q[1])}. x is still ${q[0]}`}.`, D: { el: [...base, ...un, ...seg.slice(), ...got.slice(), dt('v' + i, q, i % 2 ? 'o' : 'g'), walker(q, via)] } }); });
     const A2 = Wk.slice(1).filter(q => q[2] !== undefined && !q[5]), an2 = and(A2.map(q => `${q[2] ? q[2] + ' ' : ''}${PT(q)}`)), dn = c.done || P; S.push({ say: fin(c, K.mark(c.words || '') || `${A2.map(q => `${q[2] ? q[2] + ' is ' : ''}${a(PT(q))}`).join(', ')}.`, 'A side across keeps y the same. A side up keeps x the same.', c.echo || `Across: same <b>y</b>. Up: same <b>x</b>.`), D: { el: [...base, poly('dn', dn, { c: '#d6e6fb', s: BLUE, sw: 6, o: 0.75 }), ...A2.map((q, i) => dt('z' + i, q, 'k')), ...A2.map((q, i) => lab('y' + i, px, 60 + i * 52, `${q[2] ? q[2] + ' ' : ''}${PT(q)}`, 'a', 28))] } });
-    S.forEach(q => { q.D.H = 384; }); return { kind: 'walk to each corner', eq: eqA(c.lb || (A2.length > 1 ? 'The corners:' : 'The corner:'), c.v || an2), steps: S };
+    S.forEach(q => { q.D.H = 384; q.D.at = { u, x0, y0, M }; }); return { kind: 'walk to each corner', eq: eqA(c.lb || (A2.length > 1 ? 'The corners:' : 'The corner:'), c.v || an2), steps: S };
   };
 })();
 (function () {
@@ -373,6 +373,25 @@
     parse, plan, rectilinear,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  // the steps a finger can walk: each side, each row, the next corner
+  function handOf(p, X) {
+    const st = p.steps, far = L => L.every((a, i) => L.every((b, j) => i === j || Math.hypot(a.x - b.x, a.y - b.y) > 50)), last = st[st.length - 1];
+    if (p.kind === 'walk each edge') st.forEach((q, i) => { const D = X.D[i]; if (!/^Walk the edge\. Say every side/.test(X.text(q.say)) || !D || !D.el) return; const L = D.el.filter(e => /^m0_/.test(e.i) && e.tx != null); if (L.length < 3 || L.length > 10 || D.el.some(e => /^m1_/.test(e.i)) || !far(L)) return;
+      q.try = X.move({ t: 'each', round: 1, ask: 'Walk the edge. Tap each side one time. Say how long it is.', hint: 'Go all the way around. Some sides are not done.', places: () => L.map(e => ({ x: e.x - 1, y: e.y - 1, w: 2, h: 2, lb: e.tx, l: 'A side' })) }); });
+    // add the sides: the sum is the question, so the last step says it again to read
+    if (p.kind === 'walk each edge') st.forEach((q, i) => { const e = X.D[i] && X.D[i].el && X.D[i].el.find(z => z.i === 'p0'), m = e && String(e.tx).match(/^around: ([\d. +]+) = ([\d.]+)$/); if (!m || !/^Add all the sides\.$/.test(X.text(q.say)) || i !== st.length - 2) return; q.try = { ask: `Add all the sides: ${m[1]} = [[${m[2]}]].` }; last.try = false; });
+    if (p.kind === 'fill the rows') st.forEach((q, i) => { const D = X.D[i]; if (!/^Fill the inside row by row/.test(X.text(q.say)) || !D || !D.el) return; const L = D.el.filter(e => /^f0_/.test(e.i)); if (L.length < 2 || L.length > 6 || D.el.some(e => /^f1_/.test(e.i))) return;
+      q.try = X.move({ t: 'each', ask: 'Fill the inside row by row. Tap each row. Count the squares.', hint: 'Some rows are not full yet.', places: () => L.map(e => { const xs = e.p.map(v => v[0]), ys = e.p.map(v => v[1]), x = e.x + Math.min(...xs), y = e.y + Math.min(...ys), w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys); return { x, y, w, h, d: `M${x} ${y}h${w}v${h}h${-w}z`, near: 1, f: ['rgba(30,138,76,.3)', '#1e8a4c'], l: 'A row' }; }) }); });
+    { const m = X.text(last.say).match(/^The area is (\d+) squares: ([\d +]+)\./); if (m) last.try = { ask: `Add: ${m[2].trim()} = [[${m[1]}]] squares.` }; }
+    if (p.kind === 'walk to each corner') { let n = 0; st.forEach((q, i) => {
+      const D = X.D[i], t = X.text(q.say), at = D && D.at; if (!at || n > 1 || !i || i === st.length - 1) return; const xy = t.match(/\bx is (\d+)\. y is still (\d+)/), yx = t.match(/\by is (\d+)\. x is still (\d+)/), pt = t.match(/(?:It is at|It is|[A-Z] is) \((\d+), (\d+)\)/), a = xy ? [+xy[1], +xy[2]] : yx ? [+yx[2], +yx[1]] : pt ? [+pt[1], +pt[2]] : null; if (!a) return;
+      const both = /then/.test(t) && /(up|down)/.test(t) && /(right|left)/.test(t), d = Math.max(1, Math.ceil(84 / at.u)), W = both ? [[d, 0], [0, d], [0, -d], [-d, 0]] : /Walk (right|left)/.test(t) ? [[d, 0], [-d, 0], [2 * d, 0], [-2 * d, 0]] : [[0, d], [0, -d], [0, 2 * d], [0, -2 * d]];
+      const o = W.map(v => [a[0] + v[0], a[1] + v[1]]).filter(v => v.every(z => z >= 0 && z <= at.M)).slice(0, 2); if (o.length < 2) return;
+      const said = t.split(/(?<=\.) /).filter(z => !/^(x is|y is|It is|[A-Z] is|Count) /.test(z)).join(' '); if (!said || /\bx is|\by is/.test(said)) return; n++;
+      q.try = X.move({ t: 'pick', one: true, round: 1, ask: said + ' Tap the corner.', hint: 'Start at the corner again. Walk along the lines.', places: () => [a, ...o].sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(v => ({ x: at.x0 + v[0] * at.u - 1, y: at.y0 - v[1] * at.u - 1, w: 2, h: 2, ok: v[0] === a[0] && v[1] === a[1], l: 'A place on the grid' })) }); }); }
+    st.forEach((q, i) => { const m = X.text(q.say).match(/^All 4 sides make (\d+) (\w+)\. (\w+) added only 2 sides\. (\w+) is right/); if (m && i === st.length - 1) q.try = { ask: `All 4 sides make [[${m[1]}]] ${m[2]}. Who is right? [[${[m[3], m[4]].sort().join('|')}:${m[4]}]]` }; });
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
   const open = c => TK.open('walkedge', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { walkedge: ['📏 Walk the edge', open] });

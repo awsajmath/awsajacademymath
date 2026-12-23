@@ -685,5 +685,6 @@
     coach: [{ at: ctx => { const p = def.solC(ctx, 0); return p && { left: p[0] - 50, top: p[1] - 50, right: p[0] + 50, bottom: p[1] + 50, width: 100, height: 100 }; }, say: 'Drag the shape to turn it. Tap a face to mark it.', side: 'right' }, HELPBTN],
   };
   if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
+  if (window.AwsajTap) window.AwsajTap.wrap(def);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();

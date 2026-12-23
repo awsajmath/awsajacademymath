@@ -648,6 +648,7 @@
       HELPBTN],
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  if (window.AwsajTap) window.AwsajTap.wrap(def);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     paperfold: ['📄 Paper folding', c => TK.open('paperfold', c)],

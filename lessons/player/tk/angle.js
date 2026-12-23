@@ -664,5 +664,13 @@
     type,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  function handOf(p, X) {
+    const st = p.steps, n = st.length, last = st[n - 1], L = X.text(last.say);
+    // the middle is the question; an answer that says it again is only read
+    if (p.kind === 'estimate') st.forEach((q, i) => { const m = X.text(q.say).match(/^Think of the middle: halfway from (\d+)° to (\d+)° is (\d+)°\. (.*)$/); if (!m) return; const on = /on this line/.test(m[4]); q.try = { ask: `Think of the middle. Halfway from ${m[1]}° to ${m[2]}° is [[${m[3]}]]°.${on ? ' The arm is on this line.' : ''}` }; if (on && i === n - 2 && new RegExp(`about ${m[3]}°`).test(L)) last.try = false; });
+    // the letters in order: touch the angles
+    { const m = L.match(/^Write the (smallest|greatest) first: ([A-F](?:, [A-F])+)/); if (m && p.kind === 'order angles') { const O = m[2].split(', '); last.try = X.move({ t: 'order', round: 1, ask: `Tap the letters in order. Start with the ${m[1]} angle.`, hint: `Start with the ${m[1]} angle.`, places: c => { const T = X.els(c.v.box, 'svg text').filter(e => !e.closest('[data-tt]')); return O.map((l, k) => { const e = T.find(z => z.textContent.trim() === l), r = e && X.boxOf(e); return r && X.grow(r, 6, { ok: k, l }); }).filter(Boolean).sort((a, b) => a.y - b.y || a.x - b.x); } }); } }
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, (p, X) => { const T = window.AwsajTurnsDM; if (T && T.hand) T.hand(p, X); handOf(p, X); });      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();
