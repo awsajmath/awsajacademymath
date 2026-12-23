@@ -903,6 +903,7 @@
     readProb, planOf, gridGeo,
   };
   if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
+  if (window.AwsajTap) window.AwsajTap.wrap(def, null, c => !!(c.s && c.s.task), true);      // Try it by hand
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
     symmetry: ['🦋 Symmetry', c => TK.open('symmetry', c)],
