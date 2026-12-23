@@ -159,7 +159,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 1.5 m in cm?",
    "look_for": {
-    "right": "1: 4,000 m. 900 cm. · 2: 1.5 m = 150 cm. 1.5 m is greater.",
+    "right": "1: 4,000 m. 9 m. · 2: 1.5 m = 150 cm. 1.5 m is greater.",
     "mistake": "Says 15 cm is greater: compares 15 and 1.5 without changing the units."
    }
   },
