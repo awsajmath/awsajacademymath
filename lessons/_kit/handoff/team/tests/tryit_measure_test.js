@@ -40,12 +40,13 @@ const S = {
         t = await st(); await low();
         if (t.read || t.done) { if (t.read) await shot('r'); if (t.k === t.n - 1) { if (t.done) { await p.waitForTimeout(400); await shot('z'); } end = true; break; } await btn('[data-dm="tnext"]'); await p.waitForTimeout(t.read ? 300 : 450); continue; }
         await shot(t.move ? 'm' : 'q');
-        if (t.move && t.cm && ['pick', 'step'].includes(t.cm.t)) {
+        if (t.move && t.cm && ['pick', 'step', 'bank'].includes(t.cm.t)) {
           moves++; await fill(t.slots, true); let z = await check(); if (z.done) { er(`step ${t.k + 1}: Check passed with no move`); break; } if (!z.msg) er(`step ${t.k + 1}: no hint`);
           const m = t.cm, tap = async a => { const q = await place(String(a)); if (!q || !q[3]) { er(`step ${t.k + 1}: ${q ? 'the place to touch is covered' : 'no place to touch'} (${a})`); return false; } if (q[2] < (K === 'clock' && m.t === 'pick' ? 24 : 48)) er(`step ${t.k + 1}: a touch place of ${q[2]} px (${a})`); await p.mouse.click(q[0], q[1]); await p.waitForTimeout(40); return true; };
           let ok = true;
           if (m.t === 'step') { for (let j = m.v; j < m.want + 1 && j < m.max && ok; j++) ok = await tap('+'); if (ok && m.max > m.want) { z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: one too many was taken`); await shot('w'); ok = await tap('-'); } }
-          else { const all = await C(`c => [...c.root.querySelectorAll('svg [data-mv]')].map(e => e.dataset.a)`), no = all.find(a => !m.want.includes(a)); if (no != null) { ok = await tap(no); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: a wrong tap was taken`); await shot('w'); if (ok && !m.one) ok = await tap(no); }
+          else if (m.t === 'bank') { for (const v of m.sol) if (ok) ok = await tap(v); if (ok) ok = await tap(m.vals[0]); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: too much was taken`); await shot('w'); if (ok) ok = await tap('-'); }
+          else { const all = await C(`c => [...c.root.querySelectorAll('svg [data-mv]')].map(e => e.dataset.a)`), no = m.no != null ? m.no : all.find(a => !m.want.includes(a)); if (no != null) { ok = await tap(no); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: a wrong tap was taken`); await shot('w'); if (ok && !m.one) ok = await tap(no); }
             else if (m.seq) { for (const a of m.want.slice().reverse()) if (ok) ok = await tap(a); z = await check(); if (z.done || !/Not yet/.test(z.t)) er(`step ${t.k + 1}: the wrong order was taken`); await shot('w'); for (const a of m.want) if (ok) ok = await tap(a); } for (const a of m.want) if (ok) ok = await tap(a); }
           if (!ok) break; await shot('y'); z = await check(); if (!z.done) { er(`step ${t.k + 1}: not done after the right taps (${z.msg})`); break; } if (!/^Step \d+ of \d+\s*Right!/.test(z.t.trim())) er(`step ${t.k + 1}: no "Right!"`); await p.waitForTimeout(400); await shot('d'); continue;
         }

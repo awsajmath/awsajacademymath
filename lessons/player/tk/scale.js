@@ -5,18 +5,22 @@
      AwsajTry.pick({ ask, D, at, want, one, hint })    tap the right thing. D: the picture, or on => the picture for what is picked;
                                                        at: css of the things (data-try or an id names each one), or svg => [{ a, x, y, w, h, l }]
      AwsajTry.step({ ask, D: v => the picture, from, want, max, min, plus, minus, low, high })   + and − under the picture
+     AwsajTry.bank({ ask, D: on => the picture, vals, want, sol, face })   coins under the picture, tapped onto it, until they make want
    S.cm says where the student is: { t: 'pick', on, want } or { t: 'step', v, want, max }. */
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK || window.AwsajTry) return; const { size, esc } = TK.util, C = () => window.AwsajCount, cl = x => JSON.parse(JSON.stringify(x));
   const spec = ctx => { const st = ctx.dplan && ctx.tr && ctx.dplan.steps[ctx.tr.k]; return st && st.try && st.try.pic ? st.try : null; };
   const base = t => Object.assign({ move: true, hand: 1 }, t, { start: S => { S.cm = cl(t.cm); S.dm = t.pic(S.cm); } });
-  const pick = t => base(Object.assign({ cm: { t: 'pick', on: [], want: t.want.map(String), one: t.one || t.want.length === 1 ? 1 : 0, seq: t.seq ? 1 : 0 }, pic: m => cl(typeof t.D === 'function' ? t.D(m.on) : t.D), check: S => {
-    const m = S.cm; if (!m.on.length) return t.none || 'Tap one on the picture.'; const no = m.on.filter(a => !m.want.includes(a));
+  const pick = t => base(Object.assign({ cm: { t: 'pick', on: [], want: t.want.map(String), one: t.one || t.want.length === 1 && !t.many ? 1 : 0, no: t.no, seq: t.seq ? 1 : 0 }, pic: m => cl(typeof t.D === 'function' ? t.D(m.on) : t.D), check: S => {
+    const m = S.cm; if (!m.on.length) return t.none || 'Tap one on the picture.'; if (t.fit) return t.fit(m.on) || t.hint || 'Look again.'; const no = m.on.filter(a => !m.want.includes(a));
     if (m.seq) return m.on.length < m.want.length ? 'Tap all of them, in order.' : m.on.join() === m.want.join() || t.hint || 'Look again.';
     return no.length ? (typeof t.hint === 'function' ? t.hint(m.on) : t.hint) || 'Look again.' : m.on.length < m.want.length ? 'Good. Find more.' : true; } }, t, { hint: undefined }));
   const step = t => base(Object.assign({ cm: { t: 'step', v: t.from || 0, want: t.want, from: t.from || 0, max: t.max == null ? t.want + 2 : t.max, min: t.min == null ? t.from || 0 : t.min }, pic: m => cl(t.D(m.v)), check: S => {
     const m = S.cm; return m.v === m.want || (m.v === m.from ? t.none || 'Tap + to start.' : m.v < m.want ? t.low || 'Not enough yet.' : t.high || 'Too many. Tap −.'); } }, t));
+  // a row of things to add under the picture (coins): D: on => the picture, vals, sol = one way to do it, want = the sum
+  const bank = t => base(Object.assign({ cm: { t: 'bank', on: [], want: t.want, vals: t.vals, sol: t.sol, max: t.max || 12 }, pic: m => cl(t.D(m.on)), check: S => {
+    const m = S.cm, n = Math.round(m.on.reduce((a, b) => a + b, 0) * 100) / 100; return n === m.want || (!m.on.length ? t.none || 'Tap one to put it down.' : (t.tell ? t.tell(n) + ' ' : '') + (n < m.want ? 'You need more.' : 'That is too much. Tap − to take one back.')); } }, t));
   // the things to touch: where they are on the picture, at least 50 px each way on the screen
   function places(svg, t, m) {
     const V = svg.viewBox.baseVal, M = svg.getScreenCTM(), k = (M && M.a) || 1, min = 50 / k;
@@ -39,6 +43,13 @@
       if (g) g = g.replace(/(<rect data-on="1"[^>]*?) fill="[^"]*" stroke="[^"]*" stroke-width="5" stroke-dasharray="[^"]*"/g, '$1 fill="rgba(24,87,184,.08)" stroke="#1857b8" stroke-width="8"');
       svg.insertAdjacentHTML('beforeend', g);
       c.taps(ctx, a => { a = String(a); if (m.on.includes(a)) m.on = m.on.filter(x => x !== a); else m.on = m.one ? [a] : m.on.concat(a); });
+    } else if (m.t === 'bank') {
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, w = V.width, h = V.height, k = Math.max(0.12, Math.min((rm.w > 0 ? rm.w : 420) / w, ((rm.h > 0 ? rm.h : 300) - 78) / h)), n = m.vals.length + 1, gap = 8 / k, bw = Math.min((w - gap * (n + 1)) / n, 110 / k), bh = 64 / k, y = V.y + h + 6 / k, x0 = V.x + (w - n * bw - (n - 1) * gap) / 2;
+      if (m.on.length) g += c.hit('-', x0, y, bw, bh, { t: '−', fs: 46 / k, r: 12 / k, back: 1, l: 'Take one back' });
+      if (m.on.length < m.max) m.vals.forEach((v, i) => { const x = x0 + (i + 1) * (bw + gap); g += c.hit(String(v), x, y, bw, bh, { r: 12 / k, l: t.name ? t.name(v) : String(v) }) + `<g pointer-events="none">${t.face(ctx, v, x + bw / 2, y + bh / 2, bw - 12 / k, bh - 12 / k)}</g>`; });
+      g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
+      svg.setAttribute('viewBox', `${V.x} ${V.y} ${w} ${h + bh + 12 / k}`); svg.insertAdjacentHTML('beforeend', g); size(ctx, w, h + bh + 12 / k);
+      c.taps(ctx, a => { if (a === '-') m.on.pop(); else m.on.push(+a); });
     } else {
       // the buttons stand beside the picture, or under it: where the picture stays bigger. At least 60 px high
       const w = V.width, h = V.height, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, rw = rm.w > 0 ? rm.w : 420, rh = rm.h > 0 ? rm.h : 300, ks = Math.min((rw - 150) / w, rh / h), ku = Math.min(rw / w, (rh - 74) / h), side = ks > ku, k = Math.max(0.12, Math.max(ks, ku)), long = (t.plus || '+').length > 2;
@@ -73,7 +84,8 @@
   function words(p, i, o) {
     const c = C(), say = p.steps[i].say, last = i === p.steps.length - 1; if (!c || !say) return null; o = o || {}; let h = c.ends(say).trim(), ch = 0; const all = p.steps.map(x => x.say.replace(/<[^>]+>/g, ' ')).join(' ');
     // a count: "Count the spaces: 1, 2, 3 ... 17." asks for the last number
-    if (!o.keep && /count/i.test(h)) { const m = h.match(LIST); if (m) { const n = m[3], t = h.replace(LIST, ''), rest = t.slice(m.index); h = t; ch = 1; const re = new RegExp('(^|[^\\d.,>])' + n.replace(/,/g, ',') + '(?![\\d]|[.,:]\\d)'); if (!new RegExp('class="dm-a">' + n + '\\b').test(rest)) { if (/^[^A-Z]*(?:That is |[A-Z]?)[^A-Z]*$/.test(rest.split(/(?<=\.) (?=[A-Z])/).slice(0, 2).join(' ').replace(/^\W*That is/, '').replace(/\b(?:mL|L|QR)\b/g, '')) && re.test(rest)) h = t.slice(0, m.index) + rest.replace(re, `$1[[${n}]]`); else h = `${t.slice(0, m.index)}${/^[.]/.test(rest) ? '' : '.'}${rest.replace(/^\./, '.')} How many? [[${n}]]`; } h = h.replace(/count(?: on)?(<\/span>)?\s*\.\s+How many/i, 'Count$1. How many'); } }
+    const stop = h.match(/Stop at (\d[\d,]*)/); if (stop && h.match(LIST) && h.match(LIST)[3] === stop[1]) return false;      // the number is given: there is nothing to find
+    if (!o.keep && /count/i.test(h)) { const m = h.match(LIST); if (m) { const n = m[3], t = h.replace(LIST, ''), rest = t.slice(m.index); h = t; ch = 1; const re = new RegExp('(^|[^\\d.,>])' + n.replace(/,/g, ',') + '(?![\\d]|[.,:]\\d)'); if (!new RegExp('class="dm-a">[^<]*\\b' + n + '\\b').test(rest)) { if (/^[^A-Z]*(?:That is |[A-Z]?)[^A-Z]*$/.test(rest.split(/(?<=\.) (?=[A-Z])/).slice(0, 2).join(' ').replace(/^\W*That is/, '').replace(/\b(?:mL|L|QR)\b/g, '')) && re.test(rest)) h = t.slice(0, m.index) + rest.replace(re, `$1[[${n}]]`); else h = `${t.slice(0, m.index)}${/^[.]/.test(rest) ? '' : '.'}${rest.replace(/^\./, '.')} How many? [[${n}]]`; } h = h.replace(/count(?: on)?(<\/span>)?\s*\.\s+How many/i, 'Count$1. How many'); } }
     h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => { const u = w.trim(); if (NUM.test(u)) return ch ? `[[${u}]]` : z; const sg = u.match(/^(\S+) ([<>=]) (\S+)$/); if (sg) { ch = 1; return `${sg[1]} [[<|=|>:${sg[2]}]] ${sg[3]}`; } if (/^[<>=]$/.test(u)) { ch = 1; return `[[<|=|>:${u}]]`; } const q = opts(u, all, o.names); if (q) { ch = 1; return `[[${q}]]`; } return z; });
     if (!ch) return null; h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => /\d/.test(w) && !/\d:\d/.test(w) ? w.replace(/\d+(?:,\d{3})*(?:\.\d+)?/g, v => `[[${v}]]`) : (ch = -1, z)); if (ch < 0) return null;
     // the same number said in plain words is a box too
@@ -93,7 +105,7 @@
       x.try = t; if (t.move) { const an = x.anim; x.anim = c => c.tr && c.tr.move && c.tr.done ? null : an && an(c); } });
     return pl;
   }
-  window.AwsajTry = { on, pick, step, draw, words, opts, spec };
+  window.AwsajTry = { on, pick, step, bank, draw, words, opts, spec };
 })();
 /* Kit tool: scale (Weighing scale; key balance = the same tool as a balance). Set-up keys as before:
    { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide,
