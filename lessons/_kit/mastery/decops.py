@@ -299,7 +299,7 @@ class Sh(K):
         return o + [f'Check: {s.a} × {s.b} = [[{n(s.A)}]]']
     def say(s): return 'I start on the left. / I carry what is left to the next place. / The point stays in line.'
     def cv(s): return ([f'Build {n(s.A)} with place value counters.', f'Share each place between {s.b} groups. Start on the left.', 'Exchange what is left for 10 of the next place.'], [f'Draw a bar with {s.b} equal parts. The whole is {n(s.A)}.', 'Use short division.', f'Write {s.a} in each part.'])
-    def tools(s): return [dict(k='column', op='÷', a=n(s.A), b=s.b, layout='short'), dict(k='barmodel', mode='share', total=fl(s.A), groups=s.b, each='?', answer=fl(s.r))] + ([dict(k='pvchart', cols=[{1: 'T', 0: 'O', -1: 't', -2: 'h'}[x[0]] for x in s.st], digits=n(s.A))])
+    def tools(s): return [dict(k='column', op='÷', a=n(s.A), b=s.b, layout='short'), dict(k='barmodel', mode='share', total=fl(s.A), groups=s.b, each='?', answer=fl(s.r))] 
     def bus(s, k, y=30, lit=None):
         """the short division layout with k places done"""
         N = len(s.st); w = min(42, 150 / N); x0 = 66; at = lambda i: x0 + i * w + (10 if s.st[i][0] < 0 else 0); g = lambda i: at(i) + w * .56; o = ''; t0 = s.st[0]; end = at(N - 1) + w + 4; X = [i for i in range(N) if s.st[i][0] < 0]
@@ -335,7 +335,11 @@ class Tt(K):
     def cv(s):
         if s.i < 10: return (['Use a hundred square.', f'Color {s.i} columns. Shade {s.j} rows in a new color.', 'Count the squares with both colors.'], ['Draw a hundred square.', f'Mark {n(s.A)} across and {n(s.B)} down.', f'Count the squares inside: {s.k}.'])
         return ([f'Make {n(s.A)} with place value counters.', f'Find {n(s.B)} of it: {s.j} parts of 10.', f'Exchange: {s.k} hundredths.'], [f'Draw a box. Split {n(s.A)} into {s.i // 10} and 0.{s.i % 10}.', f'Multiply each part by {n(s.B)}.', 'Add the parts.'])
-    def tools(s): return ([dict(k='grid', cols=10, rows=10, shade=[[c, r] for c in range(s.i) for r in range(s.j)])] if False else []) + [dict(k='column', op='×', a=n(s.A), b=n(s.B), mode='steps'), dict(k='areamodel', a=n(s.A), b=n(s.B)), dict(k='areamodel', mode='fraction', a=f'{s.i}/10', b=f'{s.j}/10') if s.i < 10 else dict(k='pvchart', cols=['O', 't', 'h'], digits=n(s.A) if s.r < 10 else s.a)]
+    def tools(s):          # × j tenths = j groups of one tenth of the first number
+        t = [dict(k='barmodel', mode='equal', groups=s.j, each=fl(s.A / 10), total='?', answer=fl(s.r))]
+        if s.i < 30: t.insert(0, dict(k='areamodel', mode='fraction', a=f'{s.i}/10', b=f'{s.j}/10'))
+        if s.i < 10: return t + [dict(k='decimalgrid', shaded=s.k)]
+        return t + [dict(k='numberline', **{'from': 0}, to=int(s.r) + 1, step=.5, decimals=2, labels='ends', jumps=[[fl(s.A / 10 * q), fl(s.A / 10 * (q + 1)), n(s.A / 10)] for q in range(s.j)])]
     def sqr(s, x, y, z, j):
         q = z / 10; c = lambda a, b: ('#7CB45C' if j == 2 else B5) if a < s.i and b < s.j else (LB if a < s.i and j else '#fff') if not (b < s.j and j == 2) else LO
         if not j: c = lambda a, b: LB if a < s.i else '#fff'
@@ -384,7 +388,6 @@ class W(K):
         t = [dict(k='barmodel', **bar, answer=r), c]
         if s.o in '+-' and not pt(s.A) and not pt(s.B): t.append(dict(k='base10', a=A, b=B, op=s.o))
         elif s.o in '+-': hi = int(max(s.A, s.r)) + 1; t.append(dict(k='numberline', **{'from': 0}, to=hi, step=1 if hi > 2 else .1, decimals=max(pt(s.A), pt(s.B)), labels='ends', jumps=[[A, r, s.S + n(s.B)]]))
-        else: t.append(dict(k='pvchart', cols=['T', 'O', 't', 'h'][1 if s.A < 10 else 0:2 + max(1, pt(s.A))], digits=n(s.A)))
         return t
     def bar(s, y=54, q=True):
         if s.o == '+': return two_bar(s.A, s.B, s.r, y, 'w' if q else None)
