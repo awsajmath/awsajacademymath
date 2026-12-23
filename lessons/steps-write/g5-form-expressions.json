@@ -122,7 +122,8 @@
     ["3 more than 10 means go up 3. Make 3 jumps of 1.", {"k": "line", "lo": 6, "hi": 15, "step": 1, "pts": [[10, "start"]], "ask": [13], "jumps": [[10, 11, "1"], [11, 12, "1"], [12, 13, "1"]]}],
     ["So write the number where you land.", [{"k": "line", "lo": 6, "hi": 15, "step": 1, "pts": [[10, "start"]], "ask": [13], "jumps": [[10, 11, "1"], [11, 12, "1"], [12, 13, "1"]]}, {"k": "eq", "rows": ["10 + 3 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["13", "13"]
  },
  "pre-2": {
   "goal": "We find: the missing number in 4 + 4 + 4 = 3 × ?.",
@@ -144,7 +145,8 @@
     ["Count the rows: there are 3. All the rows are equal.", {"+": 1, "side": "3", "top": "how many?"}],
     ["So count the dots in one row. Write 3 groups of what?", [{"k": "arr", "r": 3, "c": 4, "side": "3", "top": "how many?"}, {"k": "eq", "rows": ["4 + 4 + 4 = 3 × ?"]}]]
    ]
-  }
+  },
+  "fill": ["=4", "4"]
  },
  "warm-3": {
   "goal": "We find: the other angle on the straight line.",
@@ -167,7 +169,8 @@
     ["Split it into 2 angles. One is 110°. The other is not known yet.", {"k": "angle", "parts": [[110, "110°"], [70, "?"]], "turn": 180}],
     ["So take 110 away from 180. Write how many degrees are left.", [{"k": "angle", "parts": [[110, "110°"], [70, "?"]], "turn": 180}, {"k": "bar", "rows": [{"parts": [[110, "110°", "o"], [70, "?", "g"]], "top": "180°"}]}]]
    ]
-  }
+  },
+  "fill": ["70°", "70°"]
  },
  "youdo-3": {
   "goal": "We find: an expression for each one.",
@@ -198,7 +201,8 @@
     ["n multiplied by 3: draw 3 equal parts of n.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"]], "lab": "n"}, {"parts": [[5, "n", "o"], [4, "4", "w"]], "lab": "4 more"}, {"parts": [[5, "n", "o"], [5, "n", "o"]], "lab": "double"}, {"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]], "lab": "times 3"}]}],
     ["So write each line the short way, with n and a number.", {"k": "eq", "rows": ["4 more than n = ?", "double n = ?", "n multiplied by 3 = ?"], "size": 32}]
    ]
-  }
+  },
+  "fill": ["n+4", "2n", "3n"]
  },
  "pre-0": {
   "goal": "We find: the number that comes out.",
@@ -223,7 +227,8 @@
     ["5 × 3 = 15. Write 15 after the × 3 box.", [{"k": "own", "marks": [["ring", 87, 19, 59, 62], ["t", 158, 14, "15", "r", 20]], "h": 140}, {"k": "bar", "rows": [{"parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "15"}]}]],
     ["So use the next box on 15: + 2. Write the output.", [{"k": "own", "marks": [["ring", 170, 19, 59, 62], ["t", 158, 14, "15", "r", 20], ["t", 284.4, 50, "?", "r", 30]], "h": 140}, {"k": "bar", "rows": [{"parts": [[15, "15"], [2, "2", "g"]], "top": "?"}]}]]
    ]
-  }
+  },
+  "fill": ["17", "17"]
  },
  "ido-0": {
   "goal": "We find: an expression for Reem's new height.",
@@ -289,7 +294,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["2x+3"]
  },
  "wedo-0": {
   "goal": "We find: an expression for all the frogs.",
@@ -354,7 +360,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["3x+3"]
  },
  "wedo-2": {
   "goal": "We decide: do × 2 and + 2 give the same output?",
@@ -387,7 +394,8 @@
     ["5 × 2 = 10 and 5 + 2 = 7. Compare the 2 outputs.", {"k": "own", "marks": [["fill", 14, 34, 46, 38, "w"], ["t", 37, 53, "5", "r", 30], ["fill", 14, 134, 46, 38, "w"], ["t", 37, 153, "5", "r", 30], ["t", 233.7, 53, "10", "r", 28], ["t", 233.7, 153, "7", "r", 28], ["ring", 198, 19, 72, 68], ["ring", 198, 119, 72, 68]]}],
     ["So put x back. Write each output with x. Then write: the same or not the same.", [{"k": "own", "marks": [["t", 233.7, 53, "?", "r", 28], ["t", 233.7, 153, "?", "r", 28]], "h": 250}, {"k": "cards", "items": ["the same", "not the same"]}]]
    ]
-  }
+  },
+  "fill": ["2x", "x+2"]
  },
  "youdo-0": {
   "goal": "We find: an expression for the cubes and ones.",
@@ -422,7 +430,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["3x+5"]
  },
  "youdo-1": {
   "goal": "We find: an expression for the cube and ones.",
@@ -452,7 +461,8 @@
     ["There are 3 ones.", [{"k": "own", "marks": [], "h": 170, "crop": [-4, -7, 153, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 0, "1 cube"], [1, 3, "3 ones"]]}]}]],
     ["So write the cube first. Then add the ones.", [{"k": "own", "marks": [], "h": 170, "crop": [-4, -7, 153, 64]}, {"k": "eq", "rows": ["cube + ones", "? + ?"]}]]
    ]
-  }
+  },
+  "fill": ["x", "3"]
  },
  "youdo-2": {
   "goal": "We find: an expression for all the stickers.",
@@ -512,7 +522,8 @@
     ["The next box is + 2. Put 2 ones after the 3 x's.", [{"k": "own", "marks": [["ring", 229, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 x's"], [3, 4, "+ 2"]]}]}]],
     ["So write the 3 x's the short way. Then add 2. This is the output.", {"k": "own", "marks": [["t", 380, 53, "?", "r", 32]]}]
    ]
-  }
+  },
+  "fill": ["3x+2"]
  },
  "youdo-5": {
   "goal": "We decide: is n + 3 the same as 3n?",
@@ -584,7 +595,8 @@
     5,
     6
    ]
-  }
+  },
+  "fill": ["a", "b", "2a+2b"]
  },
  "exit-0": {
   "goal": "We find: an expression for each one.",

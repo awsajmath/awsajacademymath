@@ -296,7 +296,8 @@
     ["Turn at each corner and count: 1, 2, 3. Keep going.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 162, 12, "r"], ["line", 162, 12, 162, 112, "r"], ["line", 162, 112, 262, 112, "r"], ["t", 87, 32, "1", "r"], ["t", 142, 68, "2", "r"], ["t", 212, 132, "3", "r"]], "crop": [-14, -14, 302, 252]}],
     ["So count each side until you are back at the red dot. Write the last number.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 162, 12, "r"], ["line", 162, 12, 162, 112, "r"], ["line", 162, 112, 262, 112, "r"], ["t", 87, 32, "1", "r"], ["t", 142, 68, "2", "r"], ["t", 212, 132, "3", "r"], ["t", 36, 112, "?", "r"]], "crop": [-14, -14, 302, 252]}]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "wedo-2": {
   "goal": "We decide: is the perimeter 16 cm?",
@@ -328,7 +329,8 @@
     ["Dana missed the bottom side: 2 cm. Add it to 16.", [{"k": "own", "marks": [["ring", 135, 378, 140, 48], ["line", 144.9, 68.7, 384.9, 68.7, "r"], ["line", 384.9, 68.7, 384.9, 188.7, "r"], ["line", 384.9, 188.7, 264.9, 188.7, "r"], ["line", 264.9, 188.7, 264.9, 368.7, "r"], ["line", 144.9, 368.7, 144.9, 68.7, "r"]], "h": 230}, {"k": "eq", "rows": ["16 + 2 = ?"]}]],
     ["So circle True or False. Write the perimeter.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "The perimeter is [?] cm.", 30]]}]]
    ]
-  }
+  },
+  "fill": ["18"]
  },
  "youdo-6": {
   "goal": "We find: the side that Saad missed, and the perimeter.",
@@ -362,7 +364,8 @@
     ["2 + 2 + 2 + 2 = 8. Add 10, 6 and 8. Compare with Saad's 21.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "All sides", "top": "?", "parts": [[10, "10", "o"], [6, "6", "p"], [8, "8", "g"]]}, {"lab": "Saad", "parts": [[21, "21", "w"], [3, "?", "w", "d"]]}]}]],
     ["So write the length of the side that Saad missed. Write the perimeter.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["Saad missed a side of ? cm.", "The perimeter is ? cm."], "size": 26}]]
    ]
-  }
+  },
+  "fill": ["3", "24"]
  },
  "youdo-2": {
   "goal": "We find: how many sides the shape has.",
@@ -392,7 +395,8 @@
     ["Turn at each corner and count: 1, 2, 3. Keep going.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 362, 12, "r"], ["line", 362, 12, 362, 112, "r"], ["line", 362, 112, 262, 112, "r"], ["t", 187, 34, "1", "r"], ["t", 340, 66, "2", "r"], ["t", 312, 90, "3", "r"]], "crop": [-14, -14, 402, 302]}],
     ["So count each side until you are back at the red dot. Write the last number.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 362, 12, "r"], ["line", 362, 12, 362, 112, "r"], ["line", 362, 112, 262, 112, "r"], ["t", 187, 34, "1", "r"], ["t", 340, 66, "2", "r"], ["t", 312, 90, "3", "r"], ["t", 36, 66, "?", "r"]], "crop": [-14, -14, 402, 302]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-4": {
   "goal": "We find: all the rectilinear shapes.",
@@ -460,7 +464,8 @@
     ["2 + 2 = 4. For B we add 10 + 4. Compare the 2 sums.", [{"k": "own"}, {"k": "eq", "rows": ["A: 8 + 8 = ?", "B: 10 + 4 = ?"]}]],
     ["So write the 2 perimeters. Circle the letter of the greater one.", [{"k": "own"}, {"k": "gk", "p": [["eq", "A: [?] cm     B: [?] cm", 30], ["opt", ["A", "B"]]]}]]
    ]
-  }
+  },
+  "fill": ["16", "14"]
  },
  "exit-1": {
   "goal": "We decide: do 5 of the sides make the perimeter?",

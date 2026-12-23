@@ -173,7 +173,8 @@
     ["There are no tens or hundreds in 5. Write 4 tens and 2 hundreds.", {"k": "own", "marks": [["t", 144, 201, "4", "b", 32], ["t", 80, 201, "2", "b", 32], ["t", 208, 201, "?", "r", 30]]}],
     ["So write the ones digit. Read the whole number.", {"k": "own", "marks": [["t", 144, 201, "4", "b", 32], ["t", 80, 201, "2", "b", 32], ["t", 208, 201, "?", "r", 30], ["ring", 180, 172, 56, 60]]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "wedo-3": {
   "goal": "We find: the missing numbers in 645 − ? = 641 and 143 + ? = 148.",
@@ -303,7 +304,8 @@
     ["There are no tens or hundreds in 6. Write 8 tens and 5 hundreds.", {"k": "own", "marks": [["t", 144, 201, "8", "b", 32], ["t", 80, 201, "5", "b", 32], ["t", 208, 201, "?", "r", 30]]}],
     ["So write the ones digit. Read the whole number.", {"k": "own", "marks": [["t", 144, 201, "8", "b", 32], ["t", 80, 201, "5", "b", 32], ["t", 208, 201, "?", "r", 30], ["ring", 180, 172, 56, 60]]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-4": {
   "goal": "We find: where we end if we start at 486 and count back 5.",

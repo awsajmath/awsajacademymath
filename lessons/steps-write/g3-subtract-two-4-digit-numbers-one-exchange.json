@@ -397,7 +397,8 @@
     ["Look at the hundreds. Is 3 enough to take away 1?", {"k": "own", "marks": [["ring", 44, 40, 50, 193], ["t", 177, 207, "1", "k", 42], ["t", 123, 207, "2", "k", 42]]}],
     ["So circle yes or no: do we need an exchange? Then write the last digit.", {"k": "own", "marks": [["t", 177, 207, "1", "k", 42], ["t", 123, 207, "2", "k", 42], ["t", 69, 207, "?", "k", 42], ["t", 270, 90, "yes", "k", 30], ["t", 270, 150, "no", "k", 30]], "crop": [0, 0, 330, 239]}]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "wedo-2": {
   "goal": "We decide: is 364 − 82 = 382 true or false?",
@@ -433,7 +434,8 @@
     ["Look at the hundreds. Then look at the 3 in Saad's 382. Is it the same?", {"k": "own", "marks": [["ring", 44, 40, 50, 193], ["x", 58, 86, 22, 22], ["x", 112, 86, 22, 22], ["t", 69, 60, "2", "r", 30], ["t", 123, 60, "16", "r", 30], ["t", 177, 207, "2", "k", 42], ["t", 275, 100, "Saad:", "k", 26], ["t", 275, 135, "382", "k", 34]], "crop": [0, 0, 330, 239]}],
     ["So circle True or False. Then write the right tens and hundreds.", {"k": "own", "marks": [["x", 58, 86, 22, 22], ["x", 112, 86, 22, 22], ["t", 69, 60, "2", "r", 30], ["t", 123, 60, "16", "r", 30], ["t", 177, 207, "2", "k", 42], ["t", 123, 207, "?", "k", 42], ["t", 69, 207, "?", "k", 42], ["t", 270, 70, "Saad: 382", "k", 24], ["t", 270, 120, "True", "k", 30], ["t", 270, 170, "False", "k", 30]], "crop": [0, 0, 330, 239]}]
    ]
-  }
+  },
+  "fill": ["8", "2"]
  },
  "youdo-7": {
   "goal": "We find: the missing digit.",
@@ -467,6 +469,7 @@
     ["Now the hundreds: ? − 3 = 5. Start at 5. Jump 3 to go back to the top digit.", [{"k": "own", "marks": [["x", 112, 57, 22, 22], ["x", 166, 57, 22, 22], ["t", 105, 45, "5", "r", 24], ["t", 161, 45, "12", "r", 24], ["ring", 44, 37, 50, 164]], "h": 190}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ask": [8], "jumps": [[5, 8, "+ 3"]], "hide": [9, 10]}]],
     ["So write the missing hundreds digit.", {"k": "own", "marks": [["t", 69, 63, "?", "k", 34], ["x", 112, 57, 22, 22], ["x", 166, 57, 22, 22], ["t", 105, 45, "5", "r", 24], ["t", 161, 45, "12", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["8"]
  }
 }

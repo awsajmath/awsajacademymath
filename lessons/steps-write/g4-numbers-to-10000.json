@@ -298,7 +298,8 @@
     ["Take that 1 away in its column. The digits in the other columns stay the same.", {"k": "pv", "cols": "Th H T O", "rows": [["", "1,256"], ["−", "100"], ["=", "1,?56"]]}],
     ["So write the new number. Circle the name of the place that changes.", [{"k": "pv", "cols": "Th H T O", "rows": [["", "1,256"], ["−", "100"], ["=", "1,?56"]]}, {"k": "cards", "items": ["thousands", "hundreds", "tens", "ones"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "ido-1": {
   "goal": "We find: 3,741 + 100 and 3,711 − 10.",
@@ -369,7 +370,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["3,050"]
  },
  "wedo-4": {
   "goal": "We decide: is 6,510 − 10 = 650?",
@@ -399,7 +401,8 @@
     ["Write Yousef's 650 under it. Look at the 6. Is it in the same column?", {"k": "pv", "cols": "Th H T O", "rows": [["", "6,510"], ["−", "10"], ["=", "6,5??"], ["Yousef", "650"]], "ring": [[2, "Th"], [3, "H"]]}],
     ["So write what goes in the empty places. Then circle True or False.", [{"k": "pv", "cols": "Th H T O", "rows": [["", "6,510"], ["−", "10"], ["=", "6,5??"], ["Yousef", "650"]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0"]
  },
  "youdo-3": {
   "goal": "We find: 4,382 + 1,000 and 4,382 + 10.",
@@ -429,7 +432,8 @@
     ["Now write 10 under 4,382. The 1 is in the tens. Only the tens get 1 more.", {"k": "pv", "cols": "Th H T O", "rows": [["", "4,382"], ["+", "10"], ["=", "4,3?2"]], "hl": ["T"]}],
     ["So write both new numbers.", {"k": "pv", "cols": "Th H T O", "rows": [["4,382", "4,382"], ["+ 1,000", "?,382"], ["+ 10", "4,3?2"]]}]
    ]
-  }
+  },
+  "fill": ["5", "9"]
  },
  "youdo-5": {
   "goal": "We decide: which numbers have a 2 in the hundreds place?",
@@ -498,7 +502,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["7,004", "7,004"]
  },
  "youdo-8": {
   "goal": "We find: how many books are left after 100 more come and 1,000 go.",
@@ -548,6 +553,7 @@
     ["In 350 the 3 is worth only 300. The numbers are not the same.", {"k": "tab", "head": ["Number", "The 3 is worth"], "rows": [["3,050", "3,000"], ["350", "300"]]}],
     ["So look at the first 0. Write the name of its place.", [{"k": "pv", "cols": "Th H T O", "rows": ["3,050"], "ring": [[0, "H"]]}, {"k": "eq", "rows": ["The 0 shows there are no ?."], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["100s"]
  }
 }

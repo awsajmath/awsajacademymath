@@ -242,7 +242,8 @@
     ["Find the arrow.", {"k": "own", "marks": [["fill", 236, 79, 32, 24, "w"], ["t", 252, 91, "?", "r", 22], ["ring", 234, 2, 36, 56]], "crop": [0, -24, 428, 132]}],
     ["So count in 10s. Stop at the arrow. Write the number.", {"k": "own", "marks": [["fill", 236, 79, 32, 24, "w"], ["t", 252, 91, "?", "r", 22], ["ring", 234, 2, 36, 56], ["path", "M24 46Q43.0 18 62 46", "r"], ["path", "M62 46Q81.0 18 100 46", "r"]], "crop": [0, -24, 428, 132]}]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "ido-0": {
   "goal": "We find: who has more marbles, Omar or Aisha.",
@@ -458,7 +459,8 @@
     ["Look at the tens first. Which has more bags?", {"k": "own", "marks": [["path", "M0 0H198V56H0Z", "b"], ["path", "M292 0H440V56H292Z", "b"]], "crop": [-6, -6, 550, 114]}],
     ["So write how many. Then write <, > or =.", [{"k": "own", "marks": [["path", "M0 0H198V56H0Z", "b"], ["path", "M292 0H440V56H292Z", "b"]], "crop": [-6, -6, 550, 114]}, {"k": "gk", "p": [["cmp", "?", "?", 34]]}]]
    ]
-  }
+  },
+  "fill": ["41", ">", "37"]
  },
  "wedo-4": {
   "goal": "We find: the base 10 drawings for 16 and 12.",
@@ -488,6 +490,12 @@
     ["Draw 1 line for the ten in 12.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"]]}],
     ["Draw 1 dot for each one. Start with 1 dot.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"], ["dot", 90, 60, "r"], ["dot", 400, 60, "r"]]}],
     ["So draw more dots. Stop at the right number of ones.", [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"], ["dot", 90, 60, "r"], ["dot", 400, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}]]
+   ],
+   "write": [
+    [{"k": "own"}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}],
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"]]},
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["line", 358, 32, 358, 132, "b"]]},
+    [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 130, 60, "r"], ["dot", 170, 60, "r"], ["dot", 90, 102, "r"], ["dot", 130, 102, "r"], ["dot", 170, 102, "r"], ["line", 358, 32, 358, 132, "b"], ["dot", 400, 60, "r"], ["dot", 440, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["16", "16"], ["12", "12"]]}]
    ]
   }
  },
@@ -518,6 +526,12 @@
     ["Draw 11: 1 line for the ten and 1 dot for the one.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"]]}],
     ["Start 21. Draw 1 dot for the one.", {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]}],
     ["So draw a line for each ten in 21.", [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}]]
+   ],
+   "write": [
+    [{"k": "own"}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}],
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"]]},
+    {"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["dot", 520, 60, "r"]]},
+    [{"k": "own", "marks": [["line", 48, 32, 48, 132, "b"], ["dot", 90, 60, "r"], ["line", 358, 32, 358, 132, "b"], ["line", 394, 32, 394, 132, "b"], ["dot", 436, 60, "r"]]}, {"k": "pv", "cols": "T O", "rows": [["11", "11"], ["21", "21"]]}]
    ]
   }
  },

@@ -363,7 +363,8 @@
     ["Show it with tens counters. 4 rows of 2 tens make 8 tens.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}],
     ["So write how much 8 tens are worth.", [{"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}, {"T": 2}]}, {"k": "eq", "rows": ["8 tens = ?"]}]]
    ]
-  }
+  },
+  "fill": ["80"]
  },
  "pre-1": {
   "goal": "We find: 96 − 80.",

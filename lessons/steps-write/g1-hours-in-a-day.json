@@ -123,6 +123,12 @@
     ["Think of 12 at night. Which word is about night?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 at night is [?].", 28], ["opt", ["noon", "midnight"], {}]]}]],
     ["Think of 12 in the day. We eat lunch. Which word?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 in the day is [?].", 28], ["opt", ["noon", "midnight"], {}]]}]],
     ["So write one word on each line.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 at night is [?].", 28], ["eq", "12 in the day is [?].", 28], ["opt", ["noon", "midnight"], {}]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 150}, {"k": "cards", "items": ["noon", "midnight"]}],
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 at night is [?].", 28], ["opt", ["noon", "midnight"], {}]]}],
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 in the day is [?].", 28], ["opt", ["noon", "midnight"], {}]]}],
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "12 at night is {b:midnight}.", 28], ["eq", "12 in the day is {b:noon}.", 28]]}]
    ]
   }
  },
@@ -485,6 +491,7 @@
     ["Point to each blue number. Count in 5s: 5, 10, 15.", {"k": "own", "marks": [["fill", 124, 8, 36, 26, "w"], ["t", 142, 21, "?", "b", 24], ["ring", 187, 24, 30, 28], ["ring", 231, 68, 30, 28], ["ring", 247, 128, 30, 28]], "crop": [-14, -14, 312, 312]}],
     ["So count in 5s to the top. Write the minutes.", {"k": "own", "marks": [["fill", 124, 8, 36, 26, "w"], ["t", 142, 21, "?", "b", 24], ["path", "M156 3A140 140 0 1 1 128 3", "r"]], "crop": [-14, -14, 312, 312]}]
    ]
-  }
+  },
+  "fill": ["60"]
  }
 }

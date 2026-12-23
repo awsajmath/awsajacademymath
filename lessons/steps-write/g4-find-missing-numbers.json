@@ -340,7 +340,8 @@
     ["Take the part 80 away from 120. Cross it out.", {"k": "bar", "rows": [{"parts": [[80, "80", "o", "x"], [40, "", "g"]], "top": "120"}]}],
     ["So write the part that is left.", {"k": "bar", "rows": [{"parts": [[80, "80", "o", "x"], [40, "?", "g"]], "top": "120"}]}]
    ]
-  }
+  },
+  "fill": ["40"]
  },
  "youdo-6": {
   "goal": "We decide: is 5,238 − 199 = 5,237 − 200 true?",
@@ -395,7 +396,8 @@
     ["Start at 30. Jump in tens to 50. How long are the jumps together?", [{"k": "own", "marks": [["ring", 155, 43, 156, 50]], "crop": [-6, -4, 328, 106], "h": 130}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[30, 40, "+ 10"], [40, 50, "+ 10"]], "lab": [0, 30, 50], "ask": []}]],
     ["So take the part away from the whole. Write the other part.", [{"k": "own", "marks": [], "crop": [-6, -4, 328, 106], "h": 130}, {"k": "eq", "rows": ["50 − 30 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["20", "20"]
  },
  "ido-0": {
   "goal": "We find: the 3 missing numbers.",
@@ -458,6 +460,7 @@
     ["Draw 2 bars with the same length. 46 is 1 less than 47. The other part must be longer.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [74, "74", "g"]]}, {"parts": [[46, "46", "o"], [75, "?", "w", "d"]]}]}],
     ["So is Nasser right? Circle Yes or No. Write the number that keeps the total.", [{"k": "bar", "rows": [{"parts": [[47, "47", "o"], [74, "74", "g"]]}, {"parts": [[46, "46", "o"], [75, "?", "w", "d"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["75"]
  }
 }

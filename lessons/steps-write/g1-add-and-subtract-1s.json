@@ -166,7 +166,8 @@
     ["Look at the tens: 4. No tens are added.", {"k": "own", "marks": [["ring", 50, 40, 62, 122]]}],
     ["So write the ones and the tens under the line.", {"k": "own", "marks": [["ring", 119, 170, 56, 54], ["ring", 53, 170, 56, 54]]}]
    ]
-  }
+  },
+  "box": ["4", "8"]
  },
  "wedo-3": {
   "goal": "We decide: is 23 + 1 = 33 true?",
@@ -227,7 +228,8 @@
     ["Look at the tens: 6. No tens are taken away.", {"k": "own", "marks": [["ring", 50, 40, 62, 122]]}],
     ["So write the ones and the tens under the line.", {"k": "own", "marks": [["ring", 119, 170, 56, 54], ["ring", 53, 170, 56, 54]]}]
    ]
-  }
+  },
+  "box": ["6", "5"]
  },
  "youdo-6": {
   "goal": "We decide: True or False for 3 number sentences.",
@@ -439,6 +441,7 @@
     ["Draw 48. Add 1 more.", [{"k": "own", "marks": [["ring", 84, 6, 74, 60]], "h": 120}, {"k": "gk", "p": [["b10", 0, 4, 8, {"lab": "48 and 1 more", "a": [0, 0, 1]}]]}]],
     ["So write the number between 48 and 50.", {"k": "own", "marks": [["ring", 162, 6, 74, 60]]}]
    ]
-  }
+  },
+  "box": ["49"]
  }
 }

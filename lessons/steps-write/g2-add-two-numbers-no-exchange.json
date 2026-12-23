@@ -283,6 +283,12 @@
     ["32 is 3 tens and 2 ones. Draw it.", [{"k": "own", "h": 170, "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}]]]}]],
     ["Write 32 again. The 3 goes under the tens. The 2 goes under the ones.", [{"k": "own", "h": 170, "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}, {"k": "pv", "cols": "H T O", "rows": ["425", "32"], "hl": ["T", "O"]}]],
     ["So add each column. Compare with Amal's 745. Circle Yes or No.", [{"k": "own", "h": 170, "marks": [["path", "M40,141 H202 V195 H40 Z", "y"], ["path", "M230,50 H300 V92 H230 Z", "n"], ["t", 265.0, 71.0, "Yes", "n", 24], ["path", "M230,108 H300 V150 H230 Z", "n"], ["t", 265.0, 129.0, "No", "n", 24]], "crop": [0, 0, 310, 199]}, {"k": "pv", "cols": "H T O", "rows": ["425", "32"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 170, "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 2, {"lab": "32"}]]]}],
+    {"k": "own", "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]},
+    [{"k": "own", "h": 170, "marks": [["path", "M40,87 H148 V141 H40 Z", "r"]]}, {"k": "pv", "cols": "H T O", "rows": ["425", "32"], "hl": ["T", "O"]}],
+    [{"k": "own", "marks": [["path", "M40,141 H202 V195 H40 Z", "y"]], "h": 150}, {"k": "col", "op": "+", "rows": ["425", "32"], "ans": "457", "heads": true}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -314,7 +320,8 @@
     ["Look at 121 and 420. Add them for the next brick.", [{"k": "own", "marks": [["path", "M114,144 H334 V214 H114 Z", "r"], ["arrow", 224, 142, 224, 126, "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32]], "h": 160}, {"k": "col", "op": "+", "rows": ["121", "420"], "ans": "?", "heads": true}]],
     ["So add the 2 middle bricks. Write their total in the top brick.", {"k": "own", "marks": [["path", "M59,74 H279 V144 H59 Z", "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}]
    ]
-  }
+  },
+  "fill": ["435", "541", "976"]
  },
  "youdo-4": {
   "goal": "We find: the 3 missing bricks.",
@@ -344,7 +351,8 @@
     ["Look at 203 and 42. Add them for the next brick.", [{"k": "own", "marks": [["path", "M114,144 H334 V214 H114 Z", "r"], ["arrow", 224, 142, 224, 126, "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32]], "h": 160}, {"k": "col", "op": "+", "rows": ["203", "42"], "ans": "?", "heads": true}]],
     ["So add the 2 middle bricks. Write their total in the top brick.", {"k": "own", "marks": [["path", "M59,74 H279 V144 H59 Z", "r"], ["t", 114, 109, "?", "r", 32], ["t", 224, 109, "?", "r", 32], ["t", 169, 39, "?", "r", 32]]}]
    ]
-  }
+  },
+  "fill": ["324", "245", "569"]
  },
  "wedo-3": {
   "goal": "We find: the missing digits.",
@@ -374,7 +382,8 @@
     ["Look at the hundreds: ? + 3 = 9.", [{"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "9", "parts": [[3, "3", "o"], [6, "?", "w"]]}]}]],
     ["So write the 3 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28]]}]
    ]
-  }
+  },
+  "fill": ["6", "3", "8"]
  },
  "youdo-6": {
   "goal": "We find: the missing digits.",
@@ -403,7 +412,8 @@
     ["Look at the hundreds: ? + 2 = 8.", [{"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "8", "parts": [[2, "2", "o"], [6, "?", "w"]]}]}]],
     ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]]}, {"k": "eq", "rows": ["? + ? = 819"]}]]
    ]
-  }
+  },
+  "fill": ["6", "4", "615", "204"]
  },
  "youdo-2": {
   "goal": "We find: 362 + 205.",
@@ -434,7 +444,8 @@
     ["6 + 0 = 6. Write 6.", {"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "6", "b", 32], ["t", 175, 168, "7", "b", 32]]}],
     ["So add the hundreds. Write the digit. Read the whole number.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "6", "b", 32], ["t", 175, 168, "7", "b", 32]]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-5": {
   "goal": "We find: 480 + 309.",
@@ -465,6 +476,7 @@
     ["8 + 0 = 8. Write 8.", {"k": "own", "marks": [["path", "M94,33 H148 V141 H94 Z", "r"], ["t", 121, 168, "8", "b", 32], ["t", 175, 168, "9", "b", 32]]}],
     ["So add the hundreds. Write the digit. Read the whole number.", {"k": "own", "marks": [["path", "M40,33 H94 V141 H40 Z", "r"], ["t", 67, 168, "?", "r", 28], ["t", 121, 168, "8", "b", 32], ["t", 175, 168, "9", "b", 32]]}]
    ]
-  }
+  },
+  "fill": ["7"]
  }
 }

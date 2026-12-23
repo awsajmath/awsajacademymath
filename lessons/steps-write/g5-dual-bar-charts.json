@@ -337,7 +337,8 @@
     ["Jump 2 more. Where do you land?", {"k": "line", "lo": 0, "hi": 10, "step": 2, "ask": [8], "jumps": [[4, 6, "+ 2"], [6, 8, "+ 2"]], "lab": [0, 2, 4, 6, 10]}],
     ["So add 2 to 6. Write the number.", [{"k": "line", "lo": 0, "hi": 10, "step": 2, "ask": [8], "jumps": [[4, 6, "+ 2"], [6, 8, "+ 2"]], "lab": [0, 2, 4, 6, 10]}, {"k": "eq", "rows": ["6 + 2 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["8", "8"]
  },
  "pre-2": {
   "goal": "We find: how many more 13 is than 8.",
@@ -359,7 +360,8 @@
     ["Match 8 with 8. They are the same.", {"k": "bar", "rows": [{"lab": "13", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "8", "n": [8, 1, "", "g"], "under": [[0, 7, "8 match"]]}]}],
     ["So count the squares with no partner. Write how many more.", [{"k": "bar", "rows": [{"lab": "13", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[8, 12, "?"]]}, {"lab": "8", "n": [8, 1, "", "g"]}]}, {"k": "eq", "rows": ["13 − 8 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["5", "5"]
  },
  "wedo-2": {
   "goal": "We decide: is each line on the museum scale worth 1?",
@@ -390,7 +392,8 @@
     ["If each line is worth 1, the scale looks like this. Is it the museum scale?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "vert": true, "jumps": [[0, 1, "+ 1"], [1, 2, "+ 1"], [2, 3, "+ 1"], [3, 4, "+ 1"], [4, 5, "+ 1"], [5, 6, "+ 1"], [6, 7, "+ 1"], [7, 8, "+ 1"], [8, 9, "+ 1"], [9, 10, "+ 1"]], "lab": 1}],
     ["So find half of 200. Circle True or False.", [{"k": "line", "lo": 0, "hi": 400, "step": 100, "ask": [100], "jumps": [[0, 200, "+ 200"]], "lab": [0, 200, 400]}, {"k": "eq", "rows": ["200 ÷ 2 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["100", "100"]
  },
  "ido-1": {
   "goal": "We find: the day when the most children had home lunch.",
@@ -479,7 +482,8 @@
     ["Read the swimming bars and the running bars. Write the numbers in the table.", [{"k": "own", "marks": [["ring", 324, 134, 92, 142], ["ring", 444, 147, 92, 129]], "h": 200}, {"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"], ["Swimming", "10", "6", "?"], ["Running", "6", "9", "?"]]}]],
     ["So find the last 2 differences. Circle the sport with a difference of 3.", [{"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"], ["Swimming", "10", "6", "?"], ["Running", "6", "9", "?"]]}, {"k": "cards", "items": ["a) Football", "b) Basketball", "c) Swimming", "d) Running"]}]]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "youdo-7": {
   "goal": "We decide: why is Mo wrong?",
@@ -509,6 +513,7 @@
     ["Mo says the orange bar is taller. Compare the tops of the 2 bars.", [{"k": "own", "marks": [["line", 70, 142.8, 368, 142.8, "r"], ["line", 70, 195.2, 408, 195.2, "r"]], "h": 230}, {"k": "cards", "items": ["Mo: Grade 5 > Grade 4"]}]],
     ["So write the 2 numbers. Write which grade has more.", [{"k": "own", "marks": [["ring", 324, 134, 92, 142]], "h": 230}, {"k": "tab", "head": ["Grade 4", "Grade 5", "Grade with more"], "rows": [["?", "?", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["10", "6", "4"]
  }
 }

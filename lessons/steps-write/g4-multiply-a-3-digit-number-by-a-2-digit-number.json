@@ -242,7 +242,8 @@
     ["40 is 4 tens. 12 × 4 tens is 48 tens. The digits move 1 place.", {"k": "pv", "cols": "H T O", "rows": [["12 × 4", "48"], ["12 × 40", "??0"]], "move": [0, 1]}],
     ["So write how much 48 tens is.", {"k": "eq", "rows": ["12 × 4 tens = 48 tens = ?"]}]
    ]
-  }
+  },
+  "fill": ["480"]
  },
  "warm-2": {
   "goal": "We find: what the angles on a straight line add to.",
@@ -265,7 +266,8 @@
     ["A square corner is 90°. Write 90° in each corner.", {"+": 1, "parts": [[90, "90°"], [90, "90°"]]}],
     ["So add the 2 corners. Write how many degrees are on a straight line.", [{"k": "angle", "parts": [[90, "90°"], [90, "90°"]], "turn": 180}, {"k": "eq", "rows": ["90° + 90° = ?"]}]]
    ]
-  }
+  },
+  "fill": ["180°"]
  },
  "wedo-1": {
   "goal": "We decide: is 516 × 42 = (516 × 2) + (516 × 40)?",
@@ -330,7 +332,8 @@
     ["Estimate: 100 × 20 = 2,000. See how far 396 is from 2,000.", {"k": "line", "lo": 0, "hi": 3000, "step": 500, "pts": [[396, "Badr: 396", "r"], [2000, "estimate", "g"]]}],
     ["So circle True or False. Then add the 2 parts.", [{"k": "area", "w": [132], "h": [1, 20], "cells": [["132"], ["2,640"]]}, {"k": "eq", "rows": ["132 + 2,640 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2,772"]
  },
  "youdo-3": {
   "goal": "We find: the best estimate for 181 × 24.",
@@ -460,7 +463,8 @@
     ["The school pays QR 1,000. Mark that part. The rest is for the parents.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[1000, "1,000", "o"], [2000, "", "w"]], "under": [[0, 0, "school"], [1, 1, "parents"]]}]}],
     ["So write how much the parents pay.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[1000, "1,000", "o"], [2000, "?", "w"]], "under": [[0, 0, "school"], [1, 1, "parents"]]}]}]
    ]
-  }
+  },
+  "fill": ["2,000"]
  },
  "youdo-7": {
   "goal": "We find: why we write a 0 in the tens row of 345 × 23.",
@@ -493,6 +497,7 @@
     ["Look at the ones place. It is empty. Without a digit there, we read 690 again.", {"+": 1, "hl": ["O"]}],
     ["So write the digit that fills the ones place. Say what it shows.", {"+": 1, "rows": ["690", "690?"]}]
    ]
-  }
+  },
+  "fill": ["0"]
  }
 }

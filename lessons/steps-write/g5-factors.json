@@ -126,7 +126,8 @@
     ["The jumps land on 12. Count the jumps. This is the number in 4 × ? = 12.", [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 4, "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]], "pts": [[12, "12", "b"]]}, {"k": "eq", "rows": ["4 × ? = 12"]}]],
     ["So circle Yes or No. Then finish the sentence.", {"k": "eq", "rows": ["? is a factor of ?", "because ? × ? = ?"]}]
    ]
-  }
+  },
+  "fill": ["4", "12", "4", "3", "12"]
  },
  "wedo-3": {
   "goal": "We decide: is Majid right that 2.5 is a factor of 15?",
@@ -222,6 +223,13 @@
     ["Jump in 10s. Where do 20, 30 and 40 come from?", {"k": "line", "lo": 0, "hi": 45, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]], "ring": [20, 30, 40]}],
     ["Now make 10 with full rows. The side numbers are the factors of 10.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1], [0, 1]], "grid": true, "t": "1 × 10"}, {"p": [[0, 0], [5, 0], [5, 2], [0, 2]], "grid": true, "t": "2 × 5"}]}],
     ["So write what 20, 30 and 40 really are. Then write the factors of 10.", {"k": "eq", "rows": ["20, 30, 40:  ? of 10", "factors of 10:  ?"]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "", "o"]]}, {"lab": "20", "parts": [[20, "", "n"]]}]},
+    {"k": "bar", "rows": [{"lab": "10", "parts": [[10, "", "o"]]}, {"lab": "20", "parts": [[20, "", "n"]]}]},
+    {"k": "line", "lo": 0, "hi": 45, "step": 5, "lab": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]], "ring": [20, 30, 40]},
+    {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1], [0, 1]], "grid": true, "t": "1 × 10"}, {"p": [[0, 0], [5, 0], [5, 2], [0, 2]], "grid": true, "t": "2 × 5"}]},
+    [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 1], [0, 1]], "grid": true, "t": "1 × 10"}, {"p": [[0, 0], [5, 0], [5, 2], [0, 2]], "grid": true, "t": "2 × 5"}]}, {"k": "gk", "p": [["eq", "20, 30, 40: {b:multiples} of 10", 32], ["eq", "factors of 10: {b:1, 2, 5, 10}", 32]]}]
    ]
   }
  },
@@ -347,7 +355,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["1", "11"]
  },
  "youdo-5": {
   "goal": "We decide: which has more factors, 64 or 48?",
@@ -381,7 +390,8 @@
     ["List the factors of 48 under them. The top row is 64. The other rows are 48.", [{"k": "cards", "items": ["1", "2", "4", "8", "?", "?", "64"], "w": 7}, {"k": "cards", "items": ["1", "2", "3", "4", "6", "?", "?", "?", "?", "48"], "w": 7}]],
     ["So count the factors in each list. Write the numbers. Circle the number with more.", {"k": "tab", "head": ["Number", "How many factors"], "rows": [["64", "?"], ["48", "?"]]}]
    ]
-  }
+  },
+  "fill": ["7", "10"]
  },
  "youdo-7": {
   "goal": "We find: Eman's number between 20 and 25 with only two factors.",
@@ -413,6 +423,14 @@
     ["Shade the numbers in the 2s: 22 and 24. They have 2 as a factor.", {"+": 1, "shade": [22, 24]}],
     ["Shade the number in the 3s that is left: 21 = 3 × 7. It has more factors.", {"+": 1, "shade": [21, 22, 24]}],
     ["So write the ringed number that is not shaded.", "="]
+   ],
+   "write": [
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22, 24]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": ["21-24"], "shade": [21, 22, 24]},
+    {"k": "sq100", "nums": true, "upto": 30, "ring": [23], "shade": [21, 22, 24]}
    ]
   }
  },

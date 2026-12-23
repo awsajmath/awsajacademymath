@@ -253,7 +253,8 @@
     ["Huda added 5 km for the second jump: 8 + 5 = 13. Is Huda's bar long enough?", {"k": "bar", "rows": [{"lab": "10 miles", "parts": [[8, "8 km", "g"], [8, "8 km", "g"]]}, {"lab": "Huda", "parts": [[8, "8 km", "g"], [5, "5 km", "p"]]}]}],
     ["So circle True or False. Then write the right number of km.", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["10 miles ≈ ? km"]}]]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "wedo-3": {
   "goal": "We decide: which road has the higher speed.",
@@ -284,7 +285,8 @@
     ["Road B is at 50. Make 6 jumps of 8 on the line. Do you pass 50?", [{"k": "own", "marks": [["path", "M194,-1 H351 V206 H194 Z", "y"]], "h": 150, "crop": [-4, -4, 360, 216]}, {"k": "line", "lo": 0, "hi": 60, "step": 2, "lab": 10, "jumps": [[0, 8, "8"], [8, 16, "8"]], "pts": [[50, "Road B", "b"]]}]],
     ["So write 8 × 6. Compare it with 50. Circle the higher speed.", [{"k": "own", "marks": [], "h": 150, "crop": [-4, -4, 360, 216]}, {"k": "cards", "items": [["? km", "Road A"], ["50 km", "Road B"]]}]]
    ]
-  }
+  },
+  "fill": ["48"]
  },
  "youdo-0": {
   "goal": "We find: 5 miles ≈ ? km.",
@@ -320,7 +322,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-6": {
   "goal": "We find: the total distance in km.",
@@ -351,7 +354,8 @@
     ["Now both days are in km. Draw day 1 and day 2 in one bar.", {"k": "bar", "rows": [{"top": "?", "parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "day 1"], [1, 1, "day 2"]]}]}],
     ["So add the 2 parts and write the total.", [{"k": "bar", "rows": [{"parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "day 1"], [1, 1, "day 2"]]}]}, {"k": "eq", "rows": ["24 + 32 = ? km"]}]]
    ]
-  }
+  },
+  "fill": ["56"]
  },
  "youdo-2": {
   "goal": "We decide: which sentence is true.",
@@ -411,7 +415,8 @@
     ["Draw 50 miles as 10 groups of 8 km. Draw 75 km under it.", {"k": "bar", "rows": [{"lab": "50 miles", "n": [10, 8, "8", "g"]}, {"lab": "75 km", "parts": [[75, "75 km", "p"]]}]}],
     ["So write 50 miles in km. Then circle the one that is farther.", [{"k": "eq", "rows": ["8 × 10 = ?", "50 miles ≈ ? km"]}, {"k": "cards", "items": ["50 miles", "75 km"]}]]
    ]
-  }
+  },
+  "fill": ["80", "80"]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",

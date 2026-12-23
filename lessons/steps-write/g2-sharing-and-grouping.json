@@ -363,7 +363,8 @@
     ["Now look inside 1 ring. Count the dots.", {"k": "own", "marks": [["ring", 2, 2, 96, 96]]}],
     ["So write how many groups. Then write how many in each group.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["? groups", "? in each group"]}]]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "pre-1": {
   "goal": "We decide: are the groups equal?",

@@ -108,7 +108,8 @@
     ["Start at 10. Count each mark to the arrow.", {"k": "own", "marks": [["path", "M24,42 Q48,18 72,42", "b"], ["path", "M76,42 Q100,18 124,42", "b"], ["path", "M128,42 Q152,18 176,42", "b"], ["path", "M180,42 Q204,18 228,42", "b"], ["fill", 212, 74, 36, 30, "w"], ["t", 230, 91, "?", "b", 26]], "crop": [0, 0, 564, 116]}],
     ["So write the number under the arrow.", {"k": "own", "marks": [["fill", 212, 74, 36, 30, "w"], ["t", 230, 91, "?", "b", 26]], "crop": [0, 0, 564, 116]}]
    ]
-  }
+  },
+  "fill": ["14"]
  },
  "pre-1": {
   "goal": "We find: the next number when we count in 5s.",
@@ -133,7 +134,8 @@
     ["Start at 15. Jump 5 more. Where do you land?", [{"k": "own", "crop": [0, -44, 264, 112], "marks": [["path", "M40,0 Q68,-24 96,-1 M87,-2 L96,-1 L94,-10", "g"], ["t", 68, -27, "5 more", "g", 18], ["path", "M104,0 Q132,-24 160,-1 M151,-2 L160,-1 L158,-10", "g"], ["t", 132, -27, "5 more", "g", 18], ["path", "M168,0 Q196,-24 224,-1 M215,-2 L224,-1 L222,-10", "g"], ["t", 196, -27, "5 more", "g", 18]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 5, 10, 15, 25], "ask": [20], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"]]}]],
     ["So write the next number in the box.", {"k": "own", "marks": [["t", 228, 34, "?", "b", 32]]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "ido-0": {
   "goal": "We find: what this note is.",
@@ -162,7 +164,8 @@
     ["Look at the word under it. This is Qatar money.", {"k": "own", "marks": [["ring", 62, 82, 104, 28]]}],
     ["So write the number in the sentence.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["t", "This is a QR ? note.", "k", 32]]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "ido-1": {
   "goal": "We find: how many QR 5 notes there are.",
@@ -193,7 +196,8 @@
     ["Count only the QR 5 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", -24, 200, "?", "b", 28]]}],
     ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 5 notes.", "k", 32]]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "ido-2": {
   "goal": "We find: which note is worth more.",
@@ -258,7 +262,8 @@
     ["Cross it out. Which is the smallest now?", [{"k": "own", "h": 170, "marks": [["x", 132, 4, 110, 60], ["x", 388, 4, 110, 60]]}, {"k": "gk", "p": [["trk", ["1", "5", "?", "?"], {}]]}]],
     ["So write the numbers that are left. The smallest goes next.", [{"k": "own", "h": 170, "marks": [["x", 132, 4, 110, 60], ["x", 388, 4, 110, 60]]}, {"k": "gk", "p": [["trk", ["1", "5", "?", "?"], {}]]}]]
    ]
-  }
+  },
+  "fill": ["10", "50"]
  },
  "wedo-1": {
   "goal": "We find: who has more money.",
@@ -319,7 +324,8 @@
     ["Jump 5 more. Where do you land?", [{"k": "own", "crop": [0, 0, 308, 154], "h": 170, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30], ["path", "M4,82 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 15], "jumps": [[0, 5, "QR 5"], [5, 10, "QR 5"]], "ask": [10]}]],
     ["So write the number of the 1 note.", [{"k": "own", "crop": [0, 0, 308, 154], "h": 200, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30]]}, {"k": "gk", "p": [["t", "2 QR 5 notes are the same as 1 QR ? note.", "k", 26]]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "wedo-3": {
   "goal": "We find: how many QR 10 notes there are.",
@@ -350,7 +356,8 @@
     ["Count only the QR 10 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", -24, 200, "?", "b", 28], ["t", 290, 200, "?", "b", 28]]}],
     ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 142, 4, 120, 64], ["x", 142, 86, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 10 notes.", "k", 32]]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-0": {
   "goal": "We find: the QR 50 note.",
@@ -439,7 +446,8 @@
     ["Look at the word under it. This is Qatar money.", {"k": "own", "marks": [["ring", 58, 74, 92, 26]]}],
     ["So write the number in the sentence.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["t", "This is a QR ? note.", "k", 32]]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-2": {
   "goal": "We find: how many QR 1 notes there are.",
@@ -470,7 +478,8 @@
     ["Count only the QR 1 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 154], "h": 300, "marks": [["x", 142, 4, 120, 64], ["t", -24, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", 290, 118, "?", "b", 28]]}],
     ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 154], "h": 230, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 1 notes.", "k", 32]]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-4": {
   "goal": "We find: which note is worth less.",
@@ -538,7 +547,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["5", "1"]
  },
  "youdo-6": {
   "goal": "We decide: is there a QR 30 note?",
@@ -634,7 +644,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["10", "50"]
  },
  "exit-0": {
   "goal": "We decide: which is worth more, A or B?",

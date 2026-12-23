@@ -106,7 +106,8 @@
     ["÷ 100 is ÷ 10 two times. How many places must the 5 move?", {"k": "pv", "cols": "Th H T O", "rows": [["Start", "5,000"], ["÷ 10", "500"], ["÷ 100", "????"]]}],
     ["So circle Yes or No for Rashid. Then write 5,000 ÷ 100.", [{"k": "pv", "cols": "Th H T O", "rows": [["Start", "5,000"], ["÷ 10", "500"], ["÷ 100", "????"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["0", "5", "", ""]
  },
  "youdo-0": {
   "goal": "We find: 260 ÷ 10.",
@@ -221,7 +222,8 @@
     ["Write 400 from the card under it. Look at the place of each 4.", {"k": "pv", "cols": "Th H T O", "rows": [["4,000", "4,000"], ["÷ 100", "4?"], ["card", "400"]], "move": [0, 1], "ring": [[1, "T"], [2, "H"]]}],
     ["So decide: is the 4 in the same place? Circle True or False.", {"+": 1}]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-6": {
   "goal": "We find: 8,000 ÷ 1,000.",
@@ -288,7 +290,8 @@
     ["Look at the ones. Which digit moves there from the tens?", {"+": 1, "ring": [[0, "T"]], "hl": ["O"]}],
     ["So write the new number. Tell what the digit in the ones does.", {"+": 1}]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "wedo-3": {
   "goal": "We find: the missing number.",

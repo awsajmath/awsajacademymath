@@ -294,7 +294,8 @@
     ["Cut the whole into 4 equal parts. Shade 1 part: 1 fourth. Count 5 rows of 5 squares.", {"k": "grid", "noax": true, "x": [0, 10], "y": [0, 10], "polys": [{"p": [[0, 5], [5, 5], [5, 10], [0, 10]], "c": "o"}, {"p": [[5, 5], [10, 5], [10, 10], [5, 10]], "c": "w"}, {"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "c": "w"}, {"p": [[5, 0], [10, 0], [10, 5], [5, 5]], "c": "w"}]}],
     ["So write how many hundredths are shaded, as a decimal.", [{"k": "grid", "noax": true, "x": [0, 10], "y": [0, 10], "polys": [{"p": [[0, 5], [5, 5], [5, 10], [0, 10]], "c": "o"}, {"p": [[5, 5], [10, 5], [10, 10], [5, 10]], "c": "w"}, {"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "c": "w"}, {"p": [[5, 0], [10, 0], [10, 5], [5, 5]], "c": "w"}]}, {"k": "eq", "rows": ["1/4 = 25 hundredths = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0.25"]
  },
  "wedo-3": {
   "goal": "We decide: is each sentence true or false?",
@@ -427,7 +428,8 @@
     4
    ]
   },
-  "note": "Many answers: any 2 of 9 by 1, 8 by 2, 7 by 3, 6 by 4, 5 by 5. The greatest of the student's own 2 ways is right for them; 5 by 5 is the greatest of all."
+  "note": "Many answers: any 2 of 9 by 1, 8 by 2, 7 by 3, 6 by 4, 5 by 5. The greatest of the student's own 2 ways is right for them; 5 by 5 is the greatest of all.",
+  "fill": ["21", "24", "25"]
  },
  "ido-1": {
   "goal": "We find: the area and the perimeter of the shape.",
@@ -460,7 +462,8 @@
     ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 414, 42, "r"], ["line", 414, 42, 414, 186, "r"], ["line", 414, 186, 222, 186, "r"], ["line", 222, 186, 222, 330, "r"], ["line", 222, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 532, 380]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 78, 186, 222, 186, "r"], ["t", 246.0, 114.0, "21", "n", 26], ["t", 150.0, 258.0, "9", "n", 26]], "crop": [-20, -4, 532, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[21, "21", "b"], [9, "9", "r"]], "top": "Area: ? square cm"}, {"parts": [[7, "7", "y"], [3, "3", "y"], [4, "4", "y"], [3, "3", "y"], [3, "3", "y"], [6, "6", "y"]], "top": "Perimeter: ? cm"}], "fit": true}]]
    ]
-  }
+  },
+  "fill": ["30", "26"]
  },
  "wedo-1": {
   "goal": "We find: the area and the perimeter of the shape.",
@@ -493,7 +496,8 @@
     ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 270, 42, "r"], ["line", 270, 42, 270, 186, "r"], ["line", 270, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 580, 380]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 270, 186, 270, 330, "r"], ["t", 174.0, 186.0, "24", "n", 26], ["t", 366.0, 258.0, "12", "n", 26]], "crop": [-20, -4, 580, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[24, "24", "b"], [12, "12", "r"]], "top": "Area: ? square cm"}, {"parts": [[4, "4", "y"], [3, "3", "y"], [4, "4", "y"], [3, "3", "y"], [8, "8", "y"], [6, "6", "y"]], "top": "Perimeter: ? cm"}], "fit": true}]]
    ]
-  }
+  },
+  "fill": ["36", "28"]
  },
  "youdo-3": {
   "goal": "We find: the area and the perimeter of the shape.",
@@ -526,7 +530,8 @@
     ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 52, 510, 52, "r"], ["line", 510, 52, 510, 196, "r"], ["line", 510, 196, 318, 196, "r"], ["line", 318, 196, 318, 340, "r"], ["line", 318, 340, 78, 340, "r"], ["line", 78, 340, 78, 52, "r"], ["dot", 78, 52, "g"]], "crop": [-20, -4, 628, 400]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 78, 196, 318, 196, "r"], ["t", 294.0, 124.0, "27", "n", 26], ["t", 198.0, 268.0, "15", "n", 26]], "crop": [-20, -4, 628, 400], "h": 170}, {"k": "bar", "rows": [{"parts": [[27, "27", "b"], [15, "15", "r"]], "top": "Area: ? square m"}, {"parts": [[9, "9", "y"], [3, "3", "y"], [4, "4", "y"], [3, "3", "y"], [5, "5", "y"], [6, "6", "y"]], "top": "Perimeter: ? m"}], "fit": true}]]
    ]
-  }
+  },
+  "fill": ["42", "30"]
  },
  "exit-1": {
   "goal": "We find: the area and the perimeter of the shape.",
@@ -559,6 +564,7 @@
     ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 318, 42, "r"], ["line", 318, 42, 318, 186, "r"], ["line", 318, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 580, 380]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 318, 186, 318, 330, "r"], ["t", 198.0, 186.0, "30", "n", 26], ["t", 390.0, 258.0, "9", "n", 26]], "crop": [-20, -4, 580, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[30, "30", "b"], [9, "9", "r"]], "top": "Area: ? square cm"}, {"parts": [[5, "5", "y"], [3, "3", "y"], [3, "3", "y"], [3, "3", "y"], [8, "8", "y"], [6, "6", "y"]], "top": "Perimeter: ? cm"}], "fit": true}]]
    ]
-  }
+  },
+  "fill": ["39", "28"]
  }
 }

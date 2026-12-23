@@ -98,7 +98,8 @@
     ["Find the 7. Read the name at the top of its column: Th, thousands.", {"+": 1, "ring": [[0, "Th"]], "hl": ["Th"]}],
     ["So write how much 7 thousands are worth.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["47,215"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = ?"]}]]
    ]
-  }
+  },
+  "fill": ["7,000"]
  },
  "youdo-5": {
   "goal": "We find: 6,254 − 2,138 = .",
@@ -168,7 +169,8 @@
     ["Change the unit to thousands. 8,000 is 8 thousands. 4,000 is 4 thousands.", {"k": "bar", "rows": [{"parts": [[8, "8,000", "o"], [4, "4,000", "g"]], "top": "12 thousands"}]}],
     ["So write each total as a number.", {"k": "tab", "head": ["add", "total", "number"], "rows": [["80 + 40", "12 tens", "?"], ["800 + 400", "12 hundreds", "?"], ["8,000 + 4,000", "12 thousands", "?"]]}]
    ]
-  }
+  },
+  "fill": ["120", "1,200", "12,000"]
  },
  "ido-1": {
   "goal": "We find: 502 + 305. We partition.",
@@ -198,7 +200,8 @@
     ["Add the ones. 2 + 5 = 7.", {"k": "tab", "head": ["number", "hundreds", "ones"], "rows": [["502", "500", "2"], ["305", "300", "5"], ["total", "800", "7"]], "first": true, "hc": [2]}],
     ["So put the 2 parts together. Write the total.", {"k": "tab", "head": ["hundreds", "ones", "all together"], "rows": [["800", "7", "?"]]}]
    ]
-  }
+  },
+  "fill": ["807"]
  },
  "pre-2": {
   "goal": "We find: the missing part of 8,030.",
@@ -250,7 +253,8 @@
     ["Change the unit to ten thousands. 70,000 is 7 ten thousands. Take away 3 ten thousands.", {"k": "bar", "rows": [{"parts": [[4, "4 ten thousands", "o"], [3, "− 30,000", "n"]], "top": "70,000"}]}],
     ["So write each answer as a number.", {"k": "tab", "head": ["subtract", "left", "number"], "rows": [["700 − 300", "4 hundreds", "?"], ["70,000 − 30,000", "4 ten thousands", "?"]]}]
    ]
-  }
+  },
+  "fill": ["400", "40,000"]
  },
  "wedo-1": {
   "goal": "We find: 9,070 − 3,060. We partition.",
@@ -280,7 +284,8 @@
     ["Subtract the tens: 70 − 60 = 10.", {"k": "tab", "head": ["number", "thousands", "tens"], "rows": [["9,070", "9,000", "70"], ["3,060", "3,000", "60"], ["left", "6,000", "10"]], "first": true, "hc": [2]}],
     ["So put the 2 parts together. Write what is left.", {"k": "tab", "head": ["thousands", "tens", "all together"], "rows": [["6,000", "10", "?"]]}]
    ]
-  }
+  },
+  "fill": ["6,010"]
  },
  "wedo-3": {
   "goal": "We decide: mental or column for each calculation.",
@@ -343,7 +348,8 @@
     ["Change the unit to thousands. 6,000 is 6 thousands. 3,000 is 3 thousands.", {"k": "bar", "rows": [{"parts": [[6, "6,000", "o"], [3, "3,000", "g"]], "top": "9 thousands"}]}],
     ["So write each total as a number.", {"k": "tab", "head": ["add", "total", "number"], "rows": [["600 + 300", "9 hundreds", "?"], ["6,000 + 3,000", "9 thousands", "?"]]}]
    ]
-  }
+  },
+  "fill": ["900", "9,000"]
  },
  "youdo-2": {
   "goal": "We find: 100 more and 100 less than 4,150.",
@@ -373,7 +379,8 @@
     ["Start at 4,150 again. Jump 100 back.", {"+": 1, "jumps": [[4150, 4250, "+ 100"], [4150, 4050, "− 100"]], "ask": [4050, 4250]}],
     ["So write the 2 answers. Only the hundreds digit changes.", {"k": "pv", "cols": "Th H T O", "rows": [["start", "4,150"], ["+ 100", "4,?50"], ["− 100", "4,?50"]], "hl": ["H"]}]
    ]
-  }
+  },
+  "fill": ["2", "0"]
  },
  "youdo-3": {
   "goal": "We find: 2,360 + 99.",
@@ -433,7 +440,8 @@
     ["Row 3. 8,240 − 100 = 8,140. That took 2 too many. Give 2 back. Is it the same as − 98?", {"k": "line", "lo": 8136, "hi": 8144, "step": 1, "lab": [8136, 8138, 8140, 8142, 8144], "pts": [[8140, "− 100"]], "jumps": [[8140, 8142, "2"]]}],
     ["So check each equation. Circle True or False.", {"k": "tab", "head": ["Equation", "True or False"], "rows": [["5,000 − 999 = 4,001", "?"], ["4,826 + 300 = 41,126", "?"], ["8,240 − 98 = 8,240 − 100 + 2", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-6": {
   "goal": "We find: how much money the school has now.",
@@ -466,7 +474,8 @@
     ["The school has QR 3,301. Then it gets QR 3,000 more. Draw it next to the money left.", {"k": "bar", "rows": [{"parts": [[3301, "3,301", "o"], [3000, "3,000", "g"]]}]}],
     ["So add the 2 parts. Write how much money the school has now.", {"k": "bar", "rows": [{"parts": [[3301, "3,301", "o"], [3000, "3,000", "g"]], "top": "?"}]}]
    ]
-  }
+  },
+  "fill": ["6,301"]
  },
  "youdo-7": {
   "goal": "We decide: is Luay right?",
@@ -498,7 +507,8 @@
     ["Which jump gives back the extra 1?", {"+": 1, "jumps": [[4241, 4240, "Luay", "b"], [4241, 4242, "?"]]}],
     ["So circle Yes or No. Finish the sentence to say why.", {"k": "eq", "rows": ["1,000 takes away 1 too many,", "then you must ? 1"]}]
    ]
-  }
+  },
+  "fill": ["add"]
  },
  "ido-2": {
   "goal": "We find: 4,368 + 99.",
@@ -530,7 +540,8 @@
     ["100 is 1 more than 99. We jumped 1 too far. Look at the small jump back.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28], ["ring", 482, 160, 66, 26]]}],
     ["So take away 1 from 4,468. Write the number where the small jump ends.", {"k": "own", "marks": [["t", 580, 214, "4,468", "r", 28], ["t", 450, 214, "?", "g", 30]]}]
    ]
-  }
+  },
+  "fill": ["4,467"]
  },
  "wedo-2": {
   "goal": "We find: 3,241 − 999.",
@@ -562,7 +573,8 @@
     ["1,000 is 1 more than 999. We took away 1 too many. Look at the small jump.", {"k": "own", "marks": [["t", 60, 214, "2,241", "r", 28], ["ring", 92, 160, 66, 26]]}],
     ["So give 1 back to 2,241. Write the number where the small jump ends.", {"k": "own", "marks": [["t", 60, 214, "2,241", "r", 28], ["t", 190, 214, "?", "g", 30]]}]
    ]
-  }
+  },
+  "fill": ["2,242"]
  },
  "exit-1": {
   "goal": "We find: 3,724 − 999.",

@@ -413,7 +413,8 @@
     ["Share the 6 parts that are left into 3 equal cups.", {"k": "bar", "rows": [{"top": "1 liter", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "cup 1"], [2, 3, "cup 2"], [4, 5, "cup 3"]]}]}],
     ["So write how many tenths of a liter are in 1 cup.", {"k": "bar", "rows": [{"top": "1 liter", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["2/10"]
  },
  "pre-2": {
   "goal": "We find: what fraction of the bar is shaded.",
@@ -436,6 +437,7 @@
     ["Count the shaded parts. This is the top number.", {"k": "own", "marks": [["path", "M10,10 H130 V50 H10 Z", "r"]]}],
     ["So write the fraction: shaded parts on top, all the parts below.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["?/?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "5"]
  }
 }

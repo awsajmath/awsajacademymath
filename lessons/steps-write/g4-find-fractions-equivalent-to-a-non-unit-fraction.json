@@ -385,6 +385,12 @@
     ["Look at the first fourth. It is as long as 3 small parts. Shade them.", {"k": "own", "marks": [["ring", 6, 6, 90, 46], ["fill", 6, 66, 30, 46, "o"], ["fill", 36, 66, 30, 46, "o"], ["fill", 66, 66, 30, 46, "o"]]}],
     ["Shade the 3 small parts under the second fourth too.", {"k": "own", "marks": [["ring", 96, 6, 90, 46], ["fill", 6, 66, 30, 46, "o"], ["fill", 36, 66, 30, 46, "o"], ["fill", 66, 66, 30, 46, "o"], ["fill", 96, 66, 30, 46, "g"], ["fill", 126, 66, 30, 46, "g"], ["fill", 156, 66, 30, 46, "g"]]}],
     ["So shade under the third fourth. Count the shaded parts and all the parts. Write the fraction.", {"k": "own", "marks": [["ring", 186, 6, 90, 46], ["fill", 6, 66, 30, 46, "o"], ["fill", 36, 66, 30, 46, "o"], ["fill", 66, 66, 30, 46, "o"], ["fill", 96, 66, 30, 46, "g"], ["fill", 126, 66, 30, 46, "g"], ["fill", 156, 66, 30, 46, "g"], ["t", 240, 156.5, "?", "r", 30], ["t", 240, 209, "?", "r", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["ring", 6, 6, 90, 46], ["fill", 6, 66, 30, 46, "o"], ["fill", 36, 66, 30, 46, "o"], ["fill", 66, 66, 30, 46, "o"]]},
+    {"k": "own", "marks": [["fill", 6, 66, 30, 46, "o"], ["fill", 36, 66, 30, 46, "o"], ["fill", 66, 66, 30, 46, "o"], ["fill", 96, 66, 30, 46, "g"], ["fill", 126, 66, 30, 46, "g"], ["fill", 156, 66, 30, 46, "g"], ["fill", 186, 66, 30, 46, "o"], ["fill", 216, 66, 30, 46, "o"], ["fill", 246, 66, 30, 46, "o"]]},
+    {"k": "own", "marks": [["fill", 6, 66, 30, 46, "o"], ["fill", 36, 66, 30, 46, "o"], ["fill", 66, 66, 30, 46, "o"], ["fill", 96, 66, 30, 46, "g"], ["fill", 126, 66, 30, 46, "g"], ["fill", 156, 66, 30, 46, "g"], ["fill", 186, 66, 30, 46, "o"], ["fill", 216, 66, 30, 46, "o"], ["fill", 246, 66, 30, 46, "o"], ["t", 240, 156.5, "9", "b", 30], ["t", 240, 209, "12", "b", 30]]}
    ]
   }
  },
@@ -449,6 +455,12 @@
     ["Draw the 2 fractions. Look at the ends of the color parts.", [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[8, 12, "8/12"], [10, 14, "10/14", "g"]]}]],
     ["Now divide the top and the bottom by 4: 8 ÷ 4 = 2 and 12 ÷ 4 = 3. Look at the ends.", [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[8, 12, "8/12"], [2, 3, "2/3", "p"]]}]],
     ["So decide: is Tamim right? Circle Yes or No. Say what we must do.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["8 + 2 = 10", "12 + 2 = 14"], "size": 30}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[8, 12, "8/12"], [2, 3, "2/3", "p"]]}],
+    [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[10, 14, "10/14", "g"], [5, 7, "5/7", "p"]]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "frac", "items": [[2, 3, "2/3", "p"], [5, 7, "5/7", "g"]]}, {"k": "eq", "rows": ["8/12 = 2/3", "10/14 = 5/7"], "size": 28}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
    ]
   }
  },
@@ -481,6 +493,12 @@
     ["Check the bottom: do × 5 too. Count 5 jumps of 7. Do you land on 30?", [{"k": "own", "marks": [["ring", 118, 186, 94, 52]], "h": 170}, {"k": "line", "lo": 0, "hi": 37, "step": 1, "jumps": [[0, 7, "+ 7"], [7, 14, "+ 7"], [14, 21, "+ 7"], [21, 28, "+ 7"], [28, 35, "+ 7"]], "lab": [0, 7, 14, 21, 30], "ask": [35], "ring": [30]}]],
     ["Compare the 2 bars. Do the color parts end at the same place?", [{"k": "own", "marks": [], "h": 150}, {"k": "frac", "items": [[2, 7, "2/7"], [10, 30, "10/30", "g"]]}]],
     ["So decide: is 2/7 = 10/30 correct? Circle Yes or No.", {"k": "own", "marks": [], "crop": [-4, -6, 440, 248]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 127, 3, 76, 46]], "h": 230}, {"k": "eq", "rows": ["2 × 5 = 10"], "size": 36}],
+    [{"k": "own", "marks": [["t", 182, 214, "5", "b", 32], ["ring", 118, 186, 94, 52]], "h": 170}, {"k": "line", "lo": 0, "hi": 37, "step": 1, "jumps": [[0, 7, "+ 7"], [7, 14, "+ 7"], [14, 21, "+ 7"], [21, 28, "+ 7"], [28, 35, "+ 7"]], "lab": [0, 7, 14, 21, 30, 35], "ring": [30]}],
+    [{"k": "own", "marks": [["t", 182, 214, "5", "b", 32]], "h": 170}, {"k": "line", "lo": 0, "hi": 37, "step": 1, "jumps": [[0, 7, "+ 7"], [7, 14, "+ 7"], [14, 21, "+ 7"], [21, 28, "+ 7"], [28, 35, "+ 7"]], "lab": [0, 7, 14, 21, 30, 35], "ring": [30]}],
+    [{"k": "own", "marks": [["t", 182, 214, "5", "b", 32], ["path", "M330 120H428V182H330Z", "b"]], "crop": [-4, -6, 440, 248], "h": 250}, {"k": "eq", "rows": ["7 × 5 = 35, not 30", "2/7 = 10/35"], "size": 30}]
    ]
   }
  }

@@ -367,7 +367,8 @@
     ["Put QR 6 on the line. Look at 10, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 6, "QR 6"]], "ring": [10]}]],
     ["So count on from 6 to 10. Write the other part.", [{"k": "own", "marks": [["ring", 224, 68, 140, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 6, "QR 6"], [6, 10, "?"]]}]]
    ]
-  }
+  },
+  "fill": ["QR 4", "4"]
  },
  "wedo-1": {
   "goal": "We decide: is Dhiyab right that the change is 75 dh?",
@@ -402,7 +403,8 @@
     ["Dhiyab says the change is 75 dh. Which part is 75 dh?", "="],
     ["So circle True or False. Then find the change.", [{"k": "bar", "rows": [{"lab": "pays", "parts": [[100, "QR 1 = 100 dh", "y"]]}, {"lab": "", "parts": [[75, "75 dh", "g"], [25, "?", "w", "d"]], "under": [[0, 0, "cost"], [1, 1, "change"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["25 dh"]
  },
  "youdo-0": {
   "goal": "We find: the missing part of QR 50.",
@@ -433,6 +435,7 @@
     ["Put QR 40 on the line. Look at 50, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"]], "ring": [50]}]],
     ["So count on from 40 to 50. Write the missing part.", [{"k": "own", "marks": [["ring", 296, 68, 68, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"], [40, 50, "?"]]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  }
 }

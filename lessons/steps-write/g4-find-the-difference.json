@@ -377,6 +377,13 @@
     ["c) 4 and 6. Both are more than 0. The difference is only 1 small jump.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[4], [6]], "jumps": [[4, 6, "2"]]}],
     ["d) −5 and 4. The jumps are 5 and 4. Add them.", {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-5], [4]], "jumps": [[-5, 0, "5"], [0, 4, "4"]]}],
     ["So add the 2 jumps in each row, or read the 1 jump. Circle the pair that makes 10.", {"k": "tab", "head": ["pair", "jumps"], "rows": [["−4 and 6", "4 + 6"], ["−4 and 10", "4 + 10"], ["4 and 6", "2"], ["−5 and 4", "5 + 4"]]}]
+   ],
+   "write": [
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [10]], "jumps": [[-4, 0, "4"], [0, 10, "10"]]},
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[4], [6]], "jumps": [[4, 6, "2"]]},
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-5], [4]], "jumps": [[-5, 0, "5"], [0, 4, "4"]]},
+    {"k": "line", "lo": -6, "hi": 12, "step": 1, "lab": 2, "pts": [[-4], [6]], "jumps": [[-4, 0, "4"], [0, 6, "6"]]},
+    {"k": "tab", "head": ["Pair", "Add the jumps"], "rows": [["a) −4 and 6", "4 + 6 = 10"], ["b) −4 and 10", "4 + 10 = 14"], ["c) 4 and 6", "2"], ["d) −5 and 4", "5 + 4 = 9"]], "hr": [0], "ring": [[0, 0]]}
    ]
   }
  },
@@ -408,7 +415,8 @@
     ["Jump from 0 to −47. That is 47.", {"k": "line", "lo": -60, "hi": 60, "step": 10, "lab": 20, "pts": [[54, "54"], [-47, "−47", "b"]], "jumps": [[54, 0, "54", "b"], [0, -47, "47", "b"]]}],
     ["So put the 2 jumps together. Find 54 + 47.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [54, "54", "g"]], "top": "?"}]}]
    ]
-  }
+  },
+  "fill": ["101"]
  },
  "pre-1": {
   "goal": "We find: how many jumps from 2 to 6.",
@@ -431,7 +439,8 @@
     ["Start at 2. Do not count 2. The jump from 2 to 3 is jump 1.", {"k": "own", "marks": [["ring", 104, 90, 36, 38], ["t", 144.0, 14, "1", "b", 24]], "crop": [0, -14, 420, 150]}],
     ["So count each jump until you land on 6. Write how many jumps.", {"k": "own", "marks": [["t", 144.0, 14, "1", "b", 24], ["t", 188.0, 14, "2", "b", 24], ["t", 232.0, 14, "?", "r", 24], ["t", 276.0, 14, "?", "r", 24]], "crop": [0, -14, 420, 150]}]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  },
  "wedo-2": {
   "goal": "We decide: is the difference between −3 and 1 equal to 5?",
@@ -461,6 +470,7 @@
     ["The difference is the number of jumps. −3 to −2 is jump 1. −2 to −1 is jump 2.", {"k": "own", "marks": [["path", "M156.4,78 Q187.0,22 217.6,78", "r"], ["path", "M217.6,78 Q248.2,22 278.8,78", "r"], ["t", 187.0, 26, "1", "b", 30], ["t", 248.2, 26, "2", "b", 30]]}],
     ["So count all the jumps from −3 to 1. Is the difference 5? Circle.", [{"k": "own", "marks": [["path", "M156.4,78 Q187.0,22 217.6,78", "r"], ["path", "M217.6,78 Q248.2,22 278.8,78", "r"], ["path", "M278.8,78 Q309.4,22 340.0,78", "r"], ["path", "M340.0,78 Q370.6,22 401.2,78", "r"], ["t", 187.0, 24, "1", "b", 30], ["t", 248.2, 24, "2", "b", 30], ["t", 309.4, 24, "?", "r", 30], ["t", 370.6, 24, "?", "r", 30]], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  }
 }

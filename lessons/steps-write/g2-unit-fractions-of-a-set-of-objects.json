@@ -89,6 +89,11 @@
     ["Now read the last row: fourth of 8. How many equal parts are fourths?", [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["fourths: ? equal parts"]}]],
     ["Fourths are 4 equal parts. Draw a bar for 8. Cut it into 4 equal parts.", [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "?"], "top": "8"}]}]],
     ["So share 8 into the 4 parts. Write what you divide by and the answer.", [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "?"], "top": "8"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4,76 H600 V144 H4 Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "?"], "top": "8"}]}],
+    [{"k": "own", "marks": [["path", "M4,148 H600 V216 H4 Z", "r"], ["t", 347, 182, "4", "b", 26], ["t", 522, 182, "2", "b", 26]], "h": 200}, {"k": "bar", "rows": [{"n": [4, 2, "2"], "top": "8"}]}]
    ]
   }
  },
@@ -428,6 +433,7 @@
     ["The bottom number counts all the equal parts. Touch each part and count.", [{"k": "own", "marks": [["t", 44, 39, "1", "n", 28], ["t", 124, 39, "?", "r", 28], ["t", 204, 39, "?", "r", 28]]}, {"k": "eq", "rows": ["1/?"]}]],
     ["So count all the equal parts. Write that number at the bottom of the fraction.", [{"k": "own"}, {"k": "eq", "rows": ["1/? is shaded"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  }
 }

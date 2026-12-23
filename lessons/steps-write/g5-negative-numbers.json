@@ -347,7 +347,8 @@
     ["Count 7 left for −7. It is further left, and further left is smaller.", {"+": 1, "pts": [[0, null], [3, null], [-2, null], [-4, null], [-7, null]], "jumps": [[0, -7, "7 left", "b"]]}],
     ["So read the dots from left to right. Write the numbers in that order.", [{"k": "line", "lo": -8, "hi": 4, "step": 1, "pts": [[0, null], [3, null], [-2, null], [-4, null], [-7, null]]}, {"k": "eq", "rows": ["_ , _ , _ , _ , _"]}]]
    ]
-  }
+  },
+  "box": ["−7", "−4", "−2", "0", "3"]
  },
  "youdo-2": {
   "goal": "We find: the warmest temperature.",
@@ -435,7 +436,8 @@
     ["At 12 pm it is 5 °C. 6 colder: jump 6 to the left.", {"k": "line", "lo": -6, "hi": 7, "step": 1, "pts": [[5, "12 pm"]], "jumps": [[5, -1, "− 6"]], "ask": [-1]}],
     ["So write the temperature where the last jump lands.", {"k": "tab", "head": ["6 am", "12 pm", "8 pm"], "rows": [["−4 °C", "5 °C", "?"]], "top": [[0, 1, "+ 9"], [1, 2, "− 6"]]}]
    ]
-  }
+  },
+  "fill": ["−1"]
  },
  "wedo-1": {
   "goal": "We find: the difference between the temperatures.",

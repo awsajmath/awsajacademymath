@@ -20,7 +20,8 @@
     ["Point to each part and count: 1, 2, 3. Go on to the end.", {"k": "own", "marks": [["t", 33, 32, "1", "n", 24], ["t", 80, 32, "2", "n", 24], ["t", 127, 32, "3", "n", 24]]}],
     ["So write how many parts in all. Then count only the shaded parts and write that number.", [{"k": "own"}, {"k": "eq", "rows": ["? equal parts", "? shaded"]}]]
    ]
-  }
+  },
+  "fill": ["6", "2"]
  },
  "warm-3": {
   "goal": "We find: the number for 5 hundreds, 2 tens, 4 ones.",
@@ -373,7 +374,8 @@
     ["Look at the bar for 3/5. The top number tells the shaded parts.", [{"k": "own", "marks": [["ring", 18, 14, 39, 42]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "3 shaded parts"]]}]}]],
     ["So count all the equal parts. This number is the denominator. Write it.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "? equal parts in all"]]}]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "wedo-3": {
   "goal": "We decide: is 2/5 equal to 2/4?",
@@ -433,6 +435,12 @@
     ["Compare with a real 2/4. Fourths are 4 equal parts. The shading is not the same.", {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[1, "", "o"], [1, "", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "2/4", "parts": [[1.5, "", "g"], [1.5, "", "g"], [1.5, "", "w"], [1.5, "", "w"]]}]}],
     ["Split the next third in 2 too. Every third must be split.", {"k": "own", "marks": [["line", 171, 6, 171, 62, "r"]]}],
     ["So choose the mistake. Then split the last third and write the number in the box.", [{"k": "own", "marks": [["line", 171, 6, 171, 62, "r"]], "h": 170}, {"k": "cards", "items": ["Mariam split only one part.", "Mariam shaded too much."], "w": 1}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 3, 3, 116, 62]]},
+    {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[1, "", "o"], [1, "", "o"], [2, "", "w"], [2, "", "w"]]}, {"lab": "2/4", "parts": [[1.5, "", "g"], [1.5, "", "g"], [1.5, "", "w"], [1.5, "", "w"]]}]},
+    {"k": "own", "marks": [["line", 171, 6, 171, 62, "r"], ["line", 281, 6, 281, 62, "r"]]},
+    [{"k": "own", "marks": [["line", 171, 6, 171, 62, "r"], ["line", 281, 6, 281, 62, "r"], ["t", 217, 104.5, "2", "b", 27]], "h": 170}, {"k": "cards", "items": ["Mariam split only one part.", "Mariam shaded too much."], "w": 1, "now": [0]}]
    ]
   }
  },
@@ -466,6 +474,7 @@
     ["Look at Amir's numbers of parts. The bottom bar has 9 parts. Is 9 here?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["3", "6", "12", "24"], {"j": "× 2"}]]}]],
     ["So circle Yes or No. Then count the shaded ninths and write the number in the box.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "box": ["3"]
  }
 }

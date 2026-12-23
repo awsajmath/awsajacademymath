@@ -64,7 +64,8 @@
     ["There are 3 rows. Each row has 8 squares.", [{"k": "own", "marks": [], "h": 120}, {"k": "arr", "r": 3, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "3 cm", "hc": [0]}]],
     ["So multiply 8 by 3. Write the area in square centimeters, cm².", {"k": "own", "marks": [["t", 259, 65, "?", "r", 44]]}]
    ]
-  }
+  },
+  "fill": ["24"]
  },
  "warm-2": {
   "goal": "We find: 5,204 − 1,368 = .",
@@ -424,7 +425,8 @@
     ["Draw 4/5 two times. Shade 1/4 of it for A. Shade 1/2 of it for B.", {"k": "bar", "rows": [{"lab": "A", "top": "4/5", "n": [4, 1, "1/4", "o"], "shade": 1}, {"lab": "B", "n": [2, 2, "1/2", "g"], "shade": 1}]}],
     ["So circle the product with the longer shaded part. Write the missing word.", [{"k": "bar", "rows": [{"lab": "A", "n": [4, 1, "1/4", "o"], "shade": 1}, {"lab": "B", "n": [2, 2, "1/2", "g"], "shade": 1}]}, {"k": "eq", "rows": ["1/2 is ? than 1/4"]}]]
    ]
-  }
+  },
+  "fill": ["more"]
  },
  "youdo-6": {
   "goal": "We decide: which product is greater, A or B?",
@@ -485,7 +487,8 @@
     ["So decide: does × always make a greater number? Circle. Write your example.", [{"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "n"]]}, {"lab": "8 × 1/2", "n": [2, 4, "1/2", "g"], "shade": 1}]}, {"k": "eq", "rows": ["8 × 1/2 = ?"]}]]
    ]
   },
-  "note": "Many examples are possible: any number × 1/2 is half of that number."
+  "note": "Many examples are possible: any number × 1/2 is half of that number.",
+  "fill": ["4"]
  },
  "ido-1": {
   "goal": "We decide: is 1/2 × 6 greater or less than 6?",
@@ -576,7 +579,8 @@
     ["Omar's bar is as long as 2 of these parts.", {"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["fill", 130, 8, 198, 60, "g"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "10 cm", "b", 24], ["t", 278, 38, "10 cm", "b", 24], ["t", 378, 38, "10 cm", "b", 24], ["path", "M128,96 H328 V160 H128 Z", "g"], ["t", 278, -16, "30 cm", "n", 24]], "crop": [0, -38, 440, 208]}],
     ["So circle taller or shorter. Then find 2 parts of 10 cm.", [{"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "10 cm", "b", 24], ["t", 278, 38, "10 cm", "b", 24], ["t", 378, 38, "10 cm", "b", 24], ["t", 278, -16, "30 cm", "n", 24]], "h": 210, "crop": [0, -38, 440, 208]}, {"k": "cards", "items": ["taller", "shorter", ["? cm", "Omar's plant"]]}]]
    ]
-  }
+  },
+  "fill": ["20", "20"]
  },
  "exit-0": {
   "goal": "We decide: >, < or = for 3/5 × 40 ○ 40.",

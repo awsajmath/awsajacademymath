@@ -133,7 +133,8 @@
     ["It is 10 more. From 50 to 60 is 10 more too.", {"k": "own", "marks": [["path", "M44 0Q77 -28 110 0", "r"], ["t", 77, -29, "+10", "r", 22], ["path", "M118 0Q151 -28 184 0", "r"], ["t", 151, -29, "+10", "r", 22]], "crop": [0, -46, 302, 114]}],
     ["So jump 10 more from 60. Write the number.", {"k": "own", "marks": [["path", "M44 0Q77 -28 110 0", "r"], ["t", 77, -29, "+10", "r", 22], ["path", "M118 0Q151 -28 184 0", "r"], ["t", 151, -29, "+10", "r", 22], ["path", "M192 0Q225 -28 258 0", "r"], ["t", 225, -29, "+10", "r", 22], ["t", 262, 33, "?", "b", 28]], "crop": [0, -46, 302, 114]}]
    ]
-  }
+  },
+  "fill": ["70"]
  },
  "pre-0": {
   "goal": "We find: which number is the whole.",
@@ -245,7 +246,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "pre-2": {
   "goal": "We decide: is a slice a part or the whole?",
@@ -301,6 +303,14 @@
     ["Look for the roof. Is it in the house?", [{"k": "own", "marks": [["path", "M36 112L140 25L244 112Z", "b"]], "h": 190}, {"k": "cards", "items": ["door", "window", "tree", "roof", "car"], "w": 5, "now": [3]}]],
     ["Look for a tree. Look for a car. Are they in the house?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["em", "🌳", "tree"], ["em", "🚗", "car"], {"gap": 60}]]}]],
     ["So circle all the parts of the house.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["door", "window", "tree", "roof", "car"], "w": 5}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M36 112L140 26L150 34V27H179V60L244 112H227V241H53V112Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M115 165H165V243H115Z", "b"]], "h": 190}, {"k": "cards", "items": ["door", "window", "tree", "roof", "car"], "w": 5, "now": [0]}],
+    [{"k": "own", "marks": [["path", "M69 127H113V167H69Z", "b"], ["path", "M169 127H213V167H169Z", "b"]], "h": 190}, {"k": "cards", "items": ["door", "window", "tree", "roof", "car"], "w": 5, "now": [1]}],
+    [{"k": "own", "marks": [["path", "M36 112L140 25L244 112Z", "b"]], "h": 190}, {"k": "cards", "items": ["door", "window", "tree", "roof", "car"], "w": 5, "now": [3]}],
+    [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["em", "🌳", "tree"], ["em", "🚗", "car"], {"gap": 60}]]}],
+    [{"k": "own", "h": 190, "marks": [["path", "M115 165H165V243H115Z", "b"], ["path", "M69 127H113V167H69Z", "b"], ["path", "M169 127H213V167H169Z", "b"], ["path", "M36 112L140 25L244 112Z", "b"]]}, {"k": "cards", "items": ["door​", "window​", "tree​", "roof​", "car​"], "w": 5, "now": [0, 1, 3]}]
    ]
   }
  },
@@ -335,6 +345,14 @@
     ["Look for the window. Is it in the house?", [{"k": "own", "marks": [["path", "M69 127H113V167H69Z", "b"], ["path", "M169 127H213V167H169Z", "b"]], "h": 190}, {"k": "cards", "items": ["roof", "door", "ball", "window"], "w": 4, "now": [3]}]],
     ["Look for a ball. Is it in the house?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["em", "⚽", "ball"], {"gap": 60}]]}]],
     ["So circle all the parts of the house.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["roof", "door", "ball", "window"], "w": 4}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M36 112L140 26L150 34V27H179V60L244 112H227V241H53V112Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M36 112L140 25L244 112Z", "b"]], "h": 190}, {"k": "cards", "items": ["roof", "door", "ball", "window"], "w": 4, "now": [0]}],
+    [{"k": "own", "marks": [["path", "M115 165H165V243H115Z", "b"]], "h": 190}, {"k": "cards", "items": ["roof", "door", "ball", "window"], "w": 4, "now": [1]}],
+    [{"k": "own", "marks": [["path", "M69 127H113V167H69Z", "b"], ["path", "M169 127H213V167H169Z", "b"]], "h": 190}, {"k": "cards", "items": ["roof", "door", "ball", "window"], "w": 4, "now": [3]}],
+    [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["em", "⚽", "ball"], {"gap": 60}]]}],
+    [{"k": "own", "h": 190, "marks": [["path", "M36 112L140 25L244 112Z", "b"], ["path", "M115 165H165V243H115Z", "b"], ["path", "M69 127H113V167H69Z", "b"], ["path", "M169 127H213V167H169Z", "b"]]}, {"k": "cards", "items": ["roof​", "door​", "ball​", "window​"], "w": 4, "now": [0, 1, 3]}]
    ]
   }
  },
@@ -401,6 +419,14 @@
     ["Look for the window. Is it in the car?", [{"k": "own", "marks": [["path", "M136 83H190V137H136Z", "b"]], "h": 190}, {"k": "cards", "items": ["wheel", "door", "house", "window"], "w": 4, "now": [3]}]],
     ["Look for a house. Is it in the car?", [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["em", "🏠", "house"], {"gap": 60}]]}]],
     ["So circle all the parts of the car.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["wheel", "door", "house", "window"], "w": 4}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M12 66H226V214H12Z", "r"]]},
+    [{"k": "own", "marks": [["path", "M68.7 158A27 27 0 1 1 68.60000000000001 158Z", "b"], ["path", "M174.756 158A27 27 0 1 1 174.656 158Z", "b"]], "h": 190}, {"k": "cards", "items": ["wheel", "door", "house", "window"], "w": 4, "now": [0]}],
+    [{"k": "own", "marks": [["path", "M136 83H190V171H136Z", "b"]], "h": 190}, {"k": "cards", "items": ["wheel", "door", "house", "window"], "w": 4, "now": [1]}],
+    [{"k": "own", "marks": [["path", "M136 83H190V137H136Z", "b"]], "h": 190}, {"k": "cards", "items": ["wheel", "door", "house", "window"], "w": 4, "now": [3]}],
+    [{"k": "own", "h": 190}, {"k": "gk", "p": [["row", ["em", "🏠", "house"], {"gap": 60}]]}],
+    [{"k": "own", "h": 190, "marks": [["path", "M68.7 158A27 27 0 1 1 68.60000000000001 158Z", "b"], ["path", "M174.756 158A27 27 0 1 1 174.656 158Z", "b"], ["path", "M136 83H190V171H136Z", "b"], ["path", "M136 83H190V137H136Z", "b"]]}, {"k": "cards", "items": ["wheel​", "door​", "house​", "window​"], "w": 4, "now": [0, 1, 3]}]
    ]
   }
  },

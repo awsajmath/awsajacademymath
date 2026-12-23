@@ -239,7 +239,8 @@
     ["The ones are empty now. Write 0 in the ones.", {"k": "own", "marks": [["t", 52, 272, "0", "r", 34]]}],
     ["So write the digit in the tenths box. How many tenths is it?", {"k": "own", "marks": [["t", 52, 272, "0", "r", 34], ["t", 148, 272, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-2": {
   "goal": "We decide: who is correct, Dana, Ahmed, both or neither.",

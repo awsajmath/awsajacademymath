@@ -90,6 +90,11 @@
     ["Mark 5,993 on a line. Find the nearest thousand.", {"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "pts": [[5993, "5,993"]]}],
     ["Mark 4,011 on a line. Find the nearest thousand.", {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "pts": [[4011, "4,011"]]}],
     ["So add the 2 nearest thousands. Write the estimate.", [{"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "ring": [6000], "pts": [[5993, "5,993"]]}, {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "ring": [4000], "pts": [[4011, "4,011"]]}]]
+   ],
+   "write": [
+    {"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "pts": [[5993, "5,993"]]},
+    {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "pts": [[4011, "4,011"]]},
+    [{"k": "line", "lo": 5000, "hi": 7000, "step": 100, "lab": 1000, "ring": [6000], "pts": [[5993, "5,993"]]}, {"k": "line", "lo": 3000, "hi": 5000, "step": 100, "lab": 1000, "ring": [4000], "pts": [[4011, "4,011"]]}, {"k": "gk", "p": [["eq", "6,000 + 4,000 = {b:10,000}", 34]]}]
    ]
   }
  },
@@ -113,7 +118,8 @@
     ["25 minutes is 20 minutes and 5 more. Count on 5 more minutes.", {"+": 1, "jumps": [[160, 180, "20 min"], [180, 185, "5"]], "ask": [185]}],
     ["So write the time 5 minutes after 3:00.", "="]
    ]
-  }
+  },
+  "fill": ["3:05"]
  },
  "wedo-0": {
   "goal": "We decide: is 5,485 + 4,410 = 9,895 correct?",
@@ -240,7 +246,8 @@
     ["Ones: 2 + 3 = 5. Tens: 7 + 6 = 13. Exchange 10 tens for 1 hundred.", {"k": "col", "op": "+", "rows": ["4,072", "763"], "ans": "__35", "heads": true, "carry": {"2": "1"}, "hi": [2]}],
     ["So finish the hundreds and thousands. Then check: whole − 763 must be 4,072.", {"k": "bar", "rows": [{"top": "?", "parts": [[4072, "4,072", "o"], [763, "763", "g", "x"]]}]}]
    ]
-  }
+  },
+  "fill": ["4,835"]
  },
  "youdo-4": {
   "goal": "We find: the addition that checks 8,711 − 1,053 = 7,658.",
@@ -322,6 +329,11 @@
     ["Look at the picture. The whole is 800. One part is 500.", {"k": "own", "marks": [["path", "M104,2 A42,42 0 1 0 104.1,2", "r"]]}],
     ["Draw a bar for 800. Mark the part 500. The gap is the missing part.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[800, "800", "n"]]}, {"lab": "Parts", "parts": [[500, "500", "b"], [300, "?", "w", "d"]]}]}]],
     ["So take 500 away from 800. Write the missing part in the empty circle.", [{"k": "own", "marks": [["path", "M164,102 A42,42 0 1 0 164.1,102", "r"]]}, {"k": "eq", "rows": ["800 − 500 = ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M104,2 A42,42 0 1 0 104.1,2", "r"]]},
+    [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[800, "800", "n"]]}, {"lab": "Parts", "parts": [[500, "500", "b"], [300, "?", "w", "d"]]}]}],
+    [{"k": "own", "marks": [["path", "M164,102 A42,42 0 1 0 164.1,102", "r"], ["t", 164, 144, "300", "b", 48]]}, {"k": "gk", "p": [["eq", "800 − 500 = {b:300}", 36]]}]
    ]
   }
  },
@@ -414,6 +426,11 @@
     ["Take away the blue part first. Write what is left.", [{"k": "own", "marks": [["x", 6, 64, 193.2, 56]], "h": 120}, {"k": "col", "op": "−", "rows": ["8,050", "2,777"], "ans": "?"}]],
     ["Now take away the orange part too. Start with the number you just found.", [{"k": "own", "marks": [["x", 6, 64, 193.2, 56], ["x", 199.2, 64, 221.8, 56]], "h": 120}, {"k": "eq", "rows": ["8,050 − 2,777 = ?", "? − 3,188 = ?"]}]],
     ["So write the 2 missing numbers. To check, add the 3 parts. They must make 8,050.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["2,777 + 3,188 + ? = 8,050"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["x", 6, 64, 193.2, 56]], "h": 120}, {"k": "col", "op": "−", "rows": ["8,050", "2,777"], "ans": "5,273"}],
+    [{"k": "own", "marks": [["x", 6, 64, 193.2, 56], ["x", 199.2, 64, 221.8, 56]], "h": 120}, {"k": "eq", "rows": ["8,050 − 2,777 = 5,273", "5,273 − 3,188 = ?"]}],
+    [{"k": "own", "marks": [["t", 494, 92, "2,085", "b", 28]], "h": 130}, {"k": "col", "op": "−", "rows": ["5,273", "3,188"], "ans": "2,085"}]
    ]
   }
  },
@@ -445,6 +462,12 @@
     ["Use the inverse. Take 1,903 away from 3,253. The part 2,350 must be left. Is it?", [{"k": "own", "marks": [["x", 227, 64, 179, 56]], "h": 150}, {"k": "col", "op": "−", "rows": ["3,253", "1,903"], "ans": "?"}]],
     ["Draw the bars with their true lengths. Tamim's whole is shorter than the 2 parts.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Tamim", "parts": [[3253, "3,253", "n"]]}, {"lab": "Parts", "parts": [[2350, "2,350", "b"], [1903, "1,903", "o"]]}]}]],
     ["So write what is left. Then add 2,350 and 1,903 again. Write the correct total.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3,253 − 1,903 = ?", "2,350 + 1,903 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["x", 227, 64, 179, 56]], "h": 150}, {"k": "col", "op": "−", "rows": ["3,253", "1,903"], "ans": "1,350"}],
+    [{"k": "own", "marks": [["ring", 66, 70, 100, 44]], "h": 150}, {"k": "gk", "p": [["eq", "3,253 − 1,903 = 1,350", 30], ["eq", "1,350 is not 2,350", 30]]}],
+    [{"k": "own", "marks": [], "h": 150}, {"k": "col", "op": "+", "rows": ["2,350", "1,903"], "ans": "_253"}],
+    [{"k": "own", "marks": [["fill", 8, 6, 396, 52, "w"], ["t", 206, 33, "4,253", "b", 40]]}, {"k": "gk", "p": [["eq", "3,253 − 1,903 = {b:1,350}", 32], ["eq", "2,350 + 1,903 = {b:4,253}", 32]]}]
    ]
   }
  },
@@ -474,6 +497,11 @@
     ["Dana's number is the whole. Dana takes away 1,210, and 1,210 is left.", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Dana", "parts": [[1210, "1,210", "b", "x"], [1210, "1,210", "o"]], "top": "?"}]}]],
     ["Undo the subtraction. Put the part back. Add the 2 parts.", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["1,210", "1,210"], "ans": "?"}]],
     ["So write Dana's number in the top circle. Check: subtract 1,210. Do you get 1,210?", [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]]}, {"k": "eq", "rows": ["? − 1,210 = 1,210"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Dana", "parts": [[1210, "1,210", "b", "x"], [1210, "1,210", "o"]], "top": "?"}]}],
+    [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"]], "h": 150}, {"k": "col", "op": "+", "rows": ["1,210", "1,210"], "ans": "?"}],
+    [{"k": "own", "marks": [["path", "M116,2 A48,48 0 1 0 116.1,2", "r"], ["t", 116, 50, "2,420", "b", 35]]}, {"k": "gk", "p": [["eq", "1,210 + 1,210 = {b:2,420}", 36]]}]
    ]
   }
  },
@@ -504,6 +532,11 @@
     ["Ahmed's number and 4,550 make 7,460. Ahmed's number is the missing part.", {"k": "own", "marks": [["path", "M6,64 H162 V120 H6 Z", "r"]]}],
     ["Undo the addition. Take 4,550 away from the whole.", [{"k": "own", "marks": [["x", 162, 64, 244, 56]], "h": 150}, {"k": "col", "op": "−", "rows": ["7,460", "4,550"], "ans": "?"}]],
     ["So write Ahmed's number in the empty box. Check: add 4,550. Do you get 7,460?", [{"k": "own", "marks": [["path", "M6,64 H162 V120 H6 Z", "r"]]}, {"k": "eq", "rows": ["? + 4,550 = 7,460"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M6,64 H162 V120 H6 Z", "r"]]},
+    [{"k": "own", "marks": [["x", 162, 64, 244, 56]], "h": 150}, {"k": "col", "op": "−", "rows": ["7,460", "4,550"], "ans": "?"}],
+    [{"k": "own", "marks": [["path", "M6,64 H162 V120 H6 Z", "r"], ["t", 84, 92, "2,910", "b", 38]]}, {"k": "gk", "p": [["eq", "7,460 − 4,550 = {b:2,910}", 36]]}]
    ]
   }
  },
@@ -563,6 +596,11 @@
     ["Start at the blue part, 2,500. Jump 500 to 3,000.", [{"k": "own", "marks": [["ring", 42, 68, 96, 48]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"]]}]],
     ["Jump from 3,000 to the whole, 6,000. How long is this jump?", [{"k": "own", "marks": [["ring", 150, 10, 112, 44]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"], [3000, 6000, "?"]]}]],
     ["So add the 2 jumps. Write the missing part in the empty box.", [{"k": "own", "marks": [["path", "M172.7,64 H406 V120 H172.7 Z", "r"]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"], [3000, 6000, "3,000"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M172.7,64 H406 V120 H172.7 Z", "r"]]},
+    [{"k": "own", "marks": [["ring", 42, 68, 96, 48]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"]]}],
+    [{"k": "own", "marks": [["path", "M172.7,64 H406 V120 H172.7 Z", "r"], ["t", 289.3, 92, "3,500", "b", 28]], "h": 150}, {"k": "line", "lo": 2500, "hi": 6000, "step": 500, "lab": [2500, 3000, 6000], "jumps": [[2500, 3000, "500"], [3000, 6000, "3,000"]]}, {"k": "gk", "p": [["eq", "6,000 − 2,500 = {b:3,500}", 34]]}]
    ]
   }
  },
@@ -592,6 +630,11 @@
     ["Join the 2 parts we know. Add them.", [{"k": "own", "marks": [["ring", 20, 70, 96, 44], ["ring", 334, 70, 96, 44]], "h": 120}, {"k": "col", "op": "+", "rows": ["1,250", "4,600"], "ans": "?"}]],
     ["The 2 parts make 5,850. Draw them as one strip. The gap is the missing part.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9000, "9,000", "n"]]}, {"lab": "Parts", "parts": [[5850, "5,850", "y"], [3150, "?", "o", "d"]]}]}]],
     ["So take 5,850 away from 9,000. Write the missing part in the empty box.", [{"k": "own", "marks": [["path", "M129.1,64 H276.8 V120 H129.1 Z", "r"]]}, {"k": "eq", "rows": ["9,000 − 5,850 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 20, 70, 96, 44], ["ring", 334, 70, 96, 44]], "h": 120}, {"k": "col", "op": "+", "rows": ["1,250", "4,600"], "ans": "5,850"}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[9000, "9,000", "n"]]}, {"lab": "Parts", "parts": [[5850, "5,850", "y"], [3150, "?", "o", "d"]]}]}],
+    [{"k": "own", "marks": [["path", "M129.1,64 H276.8 V120 H129.1 Z", "r"], ["t", 203, 92, "3,150", "b", 38]]}, {"k": "gk", "p": [["eq", "9,000 − 5,850 = {b:3,150}", 36]]}]
    ]
   }
  },

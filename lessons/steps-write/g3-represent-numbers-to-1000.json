@@ -305,7 +305,8 @@
     ["There are 6 small jars. That is 6 tens.", [{"k": "own", "marks": [["path", "M0 82 h298 v58 h-298 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["36?"], "hl": ["T"]}]],
     ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h168 v34 h-168 Z", "r"]], "crop": [-3, -3, 312, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["36?"], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "wedo-2": {
   "goal": "We find: how many candies there are.",
@@ -337,7 +338,8 @@
     ["There are 5 small jars. That is 5 tens.", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["65?"], "hl": ["T"]}]],
     ["So look for loose candies. Write a digit for the ones. Write the number.", [{"k": "own", "crop": [-3, -3, 444, 158], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["65?"], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-0": {
   "goal": "We find: how many candies there are.",
@@ -369,7 +371,8 @@
     ["There are 4 small jars. That is 4 tens.", [{"k": "own", "marks": [["path", "M0 82 h198 v58 h-198 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["24?"], "hl": ["T"]}]],
     ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h126 v34 h-126 Z", "r"]], "crop": [-3, -3, 212, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["24?"], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-1": {
   "goal": "We find: how many candies there are.",
@@ -401,7 +404,8 @@
     ["There are 5 small jars. That is 5 tens.", [{"k": "own", "marks": [["path", "M0 82 h248 v58 h-248 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["15?"], "hl": ["T"]}]],
     ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h84 v34 h-84 Z", "r"]], "crop": [-3, -3, 262, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["15?"], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "youdo-2": {
   "goal": "We find: how many candies there are.",
@@ -433,7 +437,8 @@
     ["There are 2 small jars. That is 2 tens.", [{"k": "own", "marks": [["path", "M0 82 h98 v58 h-98 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["32?"], "hl": ["T"]}]],
     ["So count the loose candies. Write the number.", [{"k": "own", "marks": [["path", "M4 147 h294 v34 h-294 Z", "r"]], "crop": [-3, -3, 318, 190], "h": 190}, {"k": "pv", "cols": "H T O", "rows": ["32?"], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "youdo-8": {
   "goal": "We decide: who is right, Mona (64), Amir (406) or Noor (460)?",
@@ -466,7 +471,8 @@
     ["Mona has no hundreds. 64 does not fit. Now look at the ones.", [{"k": "own", "crop": [-4, -4, 208, 142], "h": 140}, {"k": "pv", "cols": "H T O", "rows": [["Counters", "4?6"], ["Mona", "64"], ["Amir", "406"], ["Noor", "460"]], "hl": ["O"], "ring": [[1, "H"]]}]],
     ["So who has 4 hundreds and 6 ones? Circle the name.", [{"k": "own", "crop": [-4, -4, 208, 142], "h": 140}, {"k": "pv", "cols": "H T O", "rows": [["Counters", "4?6"], ["Mona", "64"], ["Amir", "406"], ["Noor", "460"]]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-9": {
   "goal": "We find: the counters Aisha still needs to make 452.",
@@ -498,7 +504,8 @@
     ["Look at the tens. Aisha has 5. 452 needs 5. Are any missing?", [{"k": "own", "marks": [["path", "M61 1 h88 v132 h-88 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "251"], ["Missing", "???"]], "hl": ["T"]}]],
     ["So look at the ones too. Write how many of each counter are missing.", [{"k": "own", "marks": [["path", "M165 1 h44 v132 h-44 Z", "r"]], "crop": [-4, -4, 224, 142], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "452"], ["Has", "251"], ["Missing", "???"]], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["1", "0", "2"]
  },
  "warm-0": {
   "goal": "We find: 48 + 35 = ?",
@@ -552,6 +559,11 @@
     ["There are 10 small cubes in one row.", {"k": "own", "marks": [["path", "M4 4 h60 v6 h-60 Z", "r"], ["t", 76, 7, "10", "r", 19]], "crop": [-2, -4, 92, 76]}],
     ["Count the rows in tens: 10, 20, 30. Keep going down.", {"k": "own", "marks": [["path", "M4 4 h60 v18 h-60 Z", "r"], ["t", 76, 7, "10", "r", 19], ["t", 76, 13, "20", "r", 19], ["t", 76, 19, "30", "r", 19], ["t", 76, 27, "?", "r", 6]], "crop": [-2, -4, 92, 76]}],
     ["So count all the rows in tens. Circle 10 or 100.", [{"k": "own", "marks": [["path", "M4 4 h60 v18 h-60 Z", "r"], ["t", 76, 7, "10", "r", 19], ["t", 76, 13, "20", "r", 19], ["t", 76, 19, "30", "r", 19], ["t", 76, 27, "?", "r", 6]], "crop": [-2, -4, 92, 76], "h": 310}, {"k": "cards", "items": ["10", "100"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4 4 h60 v6 h-60 Z", "r"], ["t", 76, 7, "10", "r", 23]], "crop": [-2, -4, 92, 76]},
+    {"k": "own", "marks": [["path", "M4 4 h60 v60 h-60 Z", "r"], ["t", 76, 7, "10", "r", 23], ["t", 76, 13, "20", "r", 23], ["t", 76, 19, "30", "r", 23], ["t", 76, 25, "40", "r", 23], ["t", 76, 31, "50", "r", 23], ["t", 76, 37, "60", "r", 23], ["t", 76, 43, "70", "r", 23], ["t", 76, 49, "80", "r", 23], ["t", 76, 55, "90", "r", 23], ["t", 76, 61, "?", "r", 6]], "crop": [-2, -4, 92, 76]},
+    [{"k": "own", "marks": [["path", "M4 4 h60 v60 h-60 Z", "r"], ["t", 76, 7, "10", "r", 23], ["t", 76, 13, "20", "r", 23], ["t", 76, 19, "30", "r", 23], ["t", 76, 25, "40", "r", 23], ["t", 76, 31, "50", "r", 23], ["t", 76, 37, "60", "r", 23], ["t", 76, 43, "70", "r", 23], ["t", 76, 49, "80", "r", 23], ["t", 76, 55, "90", "r", 23], ["t", 76, 61, "100", "b", 23]], "crop": [-2, -4, 92, 76], "h": 310}, {"k": "gk", "p": [["opt", ["10", ["100", "now"]]]]}]
    ]
   }
  },
@@ -577,6 +589,7 @@
     ["There are 3 tens. Count them: 10, 20, 30.", [{"k": "own", "marks": [["path", "M1 1 h34 v102 h-34 Z", "r"]], "h": 190, "crop": [-2, -2, 130, 108]}, {"k": "pv", "cols": "T O", "rows": ["3?"], "hl": ["T"]}]],
     ["So count on the red counters: 31, 32. Keep going. Write the number.", [{"k": "own", "marks": [["path", "M51 1 h68 v102 h-68 Z", "r"]], "h": 190, "crop": [-2, -2, 130, 108]}, {"k": "pv", "cols": "T O", "rows": ["3?"], "hl": ["O"]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  }
 }

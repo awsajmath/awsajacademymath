@@ -189,6 +189,11 @@
     ["Seventeen is more than 10 and less than 20. Seventeen thousand is in the yellow part.", {"+": 1, "shade": [[10000, 20000, "y"]]}],
     ["Write seventeen in the thousands. There is nothing in the ones part.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seventeen", "nothing"], ["17", "?"]]}],
     ["So fill the 3 places after the comma. Write seventeen thousand.", {"k": "eq", "rows": ["seventeen thousand = 17,[___]"]}]
+   ],
+   "write": [
+    {"k": "line", "lo": 0, "hi": 80000, "step": 10000, "pts": [[70000, "Dhiyab"]], "lab": 20000},
+    {"k": "eq", "rows": ["seventeen thousand = 17,[___]"]},
+    {"k": "eq", "rows": ["seventeen thousand = [17,000]"]}
    ]
   }
  },
@@ -399,7 +404,8 @@
     ["Look at the 6. In 904,600 it is 6 hundreds. In part 3 it is 6 ones.", {"+": 1, "ring": [[0, "H"], [3, "O"]]}],
     ["So decide if the 3 parts make 904,600. Circle True or False and write the sum.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["card", "904,600"], ["part 1", "900,000"], ["part 2", "4,000"], ["part 3", "6"]], "ring": [[0, "H"], [3, "O"]]}, {"k": "eq", "rows": ["900,000 + 4,000 + 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["904,006"]
  },
  "youdo-9": {
   "goal": "We find: how the comma helps you read 213,640.",
@@ -429,7 +435,8 @@
     ["Read each part like a 3-digit number. Say “thousand” at the comma.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["213,640"], "hl": ["HTh", "TTh", "Th"]}],
     ["So write the part before the comma. Explain how the comma helps.", {"k": "eq", "rows": ["? thousand, 640"]}]
    ]
-  }
+  },
+  "fill": ["213"]
  },
  "warm-1": {
   "goal": "We find: QR 20 − QR 7 = ?",
@@ -470,7 +477,8 @@
     ["Split 384 by place: 300, 80 and 4.", {"k": "tab", "head": ["H", "T", "O"], "rows": [["3 hundreds", "8 tens", "4 ones"], ["300", "80", "4"]]}],
     ["So say each part in words. Put a hyphen between the tens word and the ones word.", {"k": "tab", "head": ["H", "T", "O"], "rows": [["3 hundreds", "8 tens", "4 ones"], ["300", "80", "4"], ["?", "?", "?"]]}]
    ]
-  }
+  },
+  "fill": ["three hundred", "eighty", "four"]
  },
  "pre-1": {
   "goal": "We find: how much the first 2 in 214,254 is worth.",
@@ -501,7 +509,8 @@
     2
    ]
   },
-  "note": "214,254 has two 2s. The card asks for the first one (200,000). The other 2 is worth 200."
+  "note": "214,254 has two 2s. The card asks for the first one (200,000). The other 2 is worth 200.",
+  "fill": ["200,000"]
  },
  "warm-3": {
   "goal": "We find: the fraction that is 1 whole.",

@@ -163,7 +163,8 @@
     ["Start with the two 25 dh coins. 25 and 25 make 50.", [{"k": "own", "marks": [["path", "M2,1 H143 V69 H2 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 70, "step": 5, "lab": [0, 25, 50], "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"]]}]],
     ["So jump 10 more for the last coin. Write the number.", [{"k": "own", "marks": [["path", "M150,1 H214 V69 H150 Z", "r"]], "h": 140}, {"k": "line", "lo": 0, "hi": 70, "step": 5, "lab": [0, 25, 50], "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 60, "10 dh"]], "ask": [60]}]]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "pre-0": {
   "goal": "We find: the whole.",
@@ -186,7 +187,8 @@
     ["50 is 5 tens. 3 is 3 ones.", [{"k": "own", "marks": [["t", 69, 32, "?", "r", 26]], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 3, {"lab": "3"}]]]}]],
     ["So put 5 tens and 3 ones together. Write the whole.", [{"k": "own", "marks": [["t", 69, 32, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[50, "50", "b"], [3, "3", "g"]]}]}]]
    ]
-  }
+  },
+  "fill": ["53", "53"]
  },
  "ido-0": {
   "goal": "We find: the 4 facts for this bar.",
@@ -219,7 +221,8 @@
     ["Take one part away from 13. The other part stays. This is a − fact.", [{"k": "own", "marks": [["path", "M6.0,52.0 L44.7,66.6 M6.0,94.0 L44.7,79.4 M117.4,52.0 L78.7,66.6 M117.4,94.0 L78.7,79.4", "o"]], "h": 130}, {"k": "eq", "rows": ["whole − part = other part"]}]],
     ["So write 2 facts with + and 2 facts with −. The − facts start with the whole.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["_ + _ = _", "_ + _ = _", "_ − _ = _", "_ − _ = _"]}]]
    ]
-  }
+  },
+  "box": ["5", "8", "13", "8", "5", "13", "13", "5", "8", "13", "8", "5"]
  },
  "youdo-0": {
   "goal": "We find: the 4 facts for this bar.",
@@ -252,7 +255,8 @@
     ["Take one part away from 17. The other part stays. This is a − fact.", [{"k": "own", "marks": [["path", "M6.0,52.0 L66.4,68.4 M6.0,94.0 L66.4,77.6 M160.8,52.0 L100.4,68.4 M160.8,94.0 L100.4,77.6", "o"]], "h": 130}, {"k": "eq", "rows": ["whole − part = other part"]}]],
     ["So write 2 facts with + and 2 facts with −. The − facts start with the whole.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["_ + _ = _", "_ + _ = _", "_ − _ = _", "_ − _ = _"]}]]
    ]
-  }
+  },
+  "box": ["9", "8", "17", "8", "9", "17", "17", "9", "8", "17", "8", "9"]
  },
  "ido-1": {
   "goal": "We decide: is 39 + 43 = 82 correct?",
@@ -315,7 +319,8 @@
     ["Jump back 5 more. The end is the missing part.", [{"k": "own", "marks": [["path", "M188.0,52.0 L238.0,67.7 M188.0,94.0 L238.0,78.3 M322.0,52.0 L272.0,67.7 M322.0,94.0 L272.0,78.3", "o"]], "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 38, 58], "jumps": [[58, 38, "−20"], [38, 33, "−5"]], "ask": [33]}]],
     ["So write the missing part in both facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? + 25 = 58", "58 − 25 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["33", "33", "33"]
  },
  "wedo-1": {
   "goal": "We decide: is 75 + 35 = 100 correct?",
@@ -347,7 +352,8 @@
     ["Now jump from 80 to 100. How big is this jump?", [{"k": "own", "marks": [["fill", 236.6, 51, 107, 44, "w"], ["t", 290, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 70, "hi": 105, "step": 1, "lab": 5, "jumps": [[75, 80, "+5"], [80, 100, "?"]]}]],
     ["So put the two jumps together. Is it Talal's 35? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["nl", 70, 105, 1, {"j": [[75, 80, "+5", 0], [80, 100, "?", 0]], "l": 5}], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["+20"]
  },
  "youdo-4": {
   "goal": "We decide: is 56 − 23 = 33 correct?",
@@ -377,7 +383,8 @@
     ["Jump 3 more. The end is the whole.", [{"k": "own", "h": 130}, {"k": "line", "lo": 28, "hi": 60, "step": 1, "lab": [30, 33, 53, 60], "jumps": [[33, 53, "+20"], [53, 56, "+3"]], "pts": [[56, "?", "r"]]}]],
     ["So write the total. Is it 56, the start of 56 − 23? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "33 + 23 = [?]"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["56", "56"]
  },
  "youdo-2": {
   "goal": "We decide: is 85 − 32 = 63 correct?",
@@ -412,7 +419,8 @@
     ["85 − 30 = 55. Jump back 2 more. Where do you land?", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 50, "hi": 90, "step": 1, "lab": [55, 85], "jumps": [[85, 55, "−30"], [55, 53, "−2"]], "pts": [[53, "?", "r"]]}]],
     ["So circle Yes or No for Saad. Then write the right number in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 26]], "h": 170}, {"k": "gk", "p": [["eq", "Saad: 85 − 32 = 63"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["53"]
  },
  "youdo-3": {
   "goal": "We find: the 4 facts for 24, 51 and 75.",
@@ -445,7 +453,8 @@
     ["Take the part 24 away from 75. The other part stays.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "75", "parts": [[24, "24", "b", "x"], [51, "51", "g"]]}]}]],
     ["So write 2 facts with + and 2 facts with −.", [{"k": "bar", "rows": [{"top": "75", "parts": [[24, "24", "b"], [51, "51", "g"]]}]}, {"k": "eq", "rows": ["_ + _ = _", "_ + _ = _", "_ − _ = _", "_ − _ = _"]}]]
    ]
-  }
+  },
+  "box": ["24", "51", "75", "51", "24", "75", "75", "24", "51", "75", "51", "24"]
  },
  "exit-0": {
   "goal": "We find: 2 subtractions for the bar.",

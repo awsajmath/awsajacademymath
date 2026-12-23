@@ -160,7 +160,8 @@
     ["1 less is the number before. Jump back 1.", [{"k": "own", "h": 120, "marks": [["ring", 156, 46, 146, 50], ["ring", 6, 46, 146, 50]]}, {"k": "line", "lo": 5, "hi": 10, "step": 1, "ask": [7], "pts": [[8]], "jumps": [[8, 7, "1 less"]], "lab": 1}]],
     ["So write the number in the 1 less box.", {"k": "own", "marks": [["ring", 6, 46, 146, 50]]}]
    ]
-  }
+  },
+  "box": ["7"]
  },
  "wedo-4": {
   "goal": "We decide: is 1 less than 6 equal to 7?",
@@ -312,7 +313,8 @@
     ["Start at 2. Jump back 1.", [{"k": "own", "h": 150, "marks": [["ring", 156, 100, 146, 50]]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "ask": [1, 5], "pts": [[2]], "jumps": [[2, 1, "1 less"]], "lab": 1}]],
     ["So write both numbers in the 1 less boxes.", {"k": "own", "marks": [["ring", 6, 46, 146, 50], ["ring", 6, 100, 146, 50]]}]
    ]
-  }
+  },
+  "box": ["5", "1"]
  },
  "youdo-8": {
   "goal": "We decide: is 1 less than 1 equal to 0?",
@@ -370,7 +372,8 @@
     ["Start at 7. Jump back 1. Jump back 1 again.", {"k": "own", "crop": [0, -50, 452, 128], "marks": [["fill", 303, 7, 68, 62, "w"], ["t", 337.0, 38.0, "?", "b", 26], ["fill", 377, 7, 68, 62, "w"], ["t", 411.0, 38.0, "?", "b", 26], ["ring", 229, 6, 68, 64], ["path", "M267.0 0 Q300.0 -40 333.0 0 M322.0 -5 L333.0 0 L332.0 -12", "r"], ["t", 300.0, -34, "1 less", "r", 22], ["path", "M341.0 0 Q374.0 -40 407.0 0 M396.0 -5 L407.0 0 L406.0 -12", "r"], ["t", 374.0, -34, "1 less", "r", 22]]}],
     ["So write the 3 missing numbers.", {"k": "own", "marks": [["ring", 154, 6, 70, 64], ["ring", 302, 6, 70, 64], ["ring", 376, 6, 70, 64]]}]
    ]
-  }
+  },
+  "box": ["8", "6", "5"]
  },
  "youdo-7": {
   "goal": "We find: the number that is 1 less than 3.",
@@ -420,6 +423,11 @@
     ["Point to 4 on the track.", {"k": "own", "marks": [["ring", 154, 6, 70, 64]]}],
     ["1 more means add 1. Put 1 more with the 4.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 and 1 more"]]}],
     ["So step to the next box. Write the number.", {"k": "own", "marks": [["arrow", 206, 38, 250, 38, "r"], ["ring", 228, 6, 70, 64]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 154, 6, 70, 64]]},
+    {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 and 1 more"]]},
+    {"k": "own", "marks": [["arrow", 206, 38, 238, 38, "r"], ["ring", 228, 6, 70, 64], ["t", 263, 40, "5", "b", 58]]}
    ]
   }
  },
@@ -465,6 +473,7 @@
     ["Make 4 cubes. Take 1 off. Count what is left.", {"k": "bar", "rows": [{"lab": "5", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "4", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "?", "parts": [[1, "", "b"], [2, "?", "w", "d"], [1, "", "b", "x"]]}]}],
     ["So write the number between 4 and 2.", {"k": "own", "marks": [["ring", 130, 6, 58, 56]]}]
    ]
-  }
+  },
+  "box": ["3"]
  }
 }

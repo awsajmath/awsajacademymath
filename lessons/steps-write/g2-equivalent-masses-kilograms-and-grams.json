@@ -216,7 +216,8 @@
     ["Look at the last weight. It is 100 g. Will it fill the gap?", [{"k": "own", "marks": [["ring", 482, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [200, "200 g", "r"], [100, "?", "e"]]]]], ["eq", "900 + 100 = [?]", 32]]}]],
     ["So add 100 to 900. Write the total. Is it the same as 1 kg? Circle Yes or No.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [200, "200 g", "r"], [200, "200 g", "r"], [100, "?", "e"]]]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["100"]
  },
  "wedo-3": {
   "goal": "We decide: is 1,000 kg = 1 g true?",
@@ -264,7 +265,8 @@
     ["400 + 100 = 500. The 3 weights are 500 g.", [{"k": "own", "marks": [["ring", 362, 2, 136, 133]], "h": 140}, {"k": "bar", "rows": [{"lab": "1 kg", "parts": [[1000, "1,000 g", "b"]]}, {"lab": "weights", "parts": [[200, "200 g", "o"], [200, "200 g", "o"], [100, "100 g", "o"], [500, "?", "w", "d"]], "under": [[0, 2, "500 g"]]}]}]],
     ["So count on from 500 g to 1,000 g. Write how many more grams.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "u": " g", "lab": [0, 500, 1000], "jumps": [[0, 500, "weights"], [500, 1000, "?"]]}]]
    ]
-  }
+  },
+  "fill": ["500"]
  },
  "youdo-6": {
   "goal": "We find: how many more grams make 1 kg.",
@@ -295,7 +297,8 @@
     ["Jump from 800 g to 1,000 g. It is 200 g.", [{"k": "own", "marks": [["ring", 116, 64, 36, 34]], "h": 170}, {"k": "line", "lo": 700, "hi": 1000, "step": 50, "lab": [750, 800, 1000], "jumps": [[750, 800, "50 g"], [800, 1000, "200 g"]]}]],
     ["So add the 2 jumps. Write how many more grams.", [{"k": "own", "marks": [["ring", 25, 144, 27, 20]], "h": 170}, {"k": "line", "lo": 700, "hi": 1000, "step": 50, "lab": [750, 800, 1000], "jumps": [[750, 800, "50 g"], [800, 1000, "200 g"], [750, 1000, "?", "b"]]}]]
    ]
-  }
+  },
+  "fill": ["250"]
  },
  "youdo-1": {
   "goal": "We decide: do the weights make 1 kg?",
@@ -324,7 +327,8 @@
     ["1 kg is 1,000 g. The first weight is 500 g. There is a gap.", [{"k": "own", "marks": [["ring", 2, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [500, "?", "e"]]]]]]}]],
     ["So add the other 500 g. Is it the same as 1 kg? Circle Yes or No.", [{"k": "own", "marks": [["ring", 182, 2, 136, 133]], "h": 140}, {"k": "gk", "p": [["bar", [["1 kg", [[1000, "1,000 g", "b"]]], ["weights", [[500, "500 g", "r"], [500, "?", "e"]]]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["500 g"]
  },
  "youdo-4": {
   "goal": "We decide: which make 1 kg?",
@@ -443,6 +447,7 @@
     ["Jump from 700 to 800, then to 900. Each jump is 100 more.", {"k": "own", "marks": [["path", "M48,0 Q92.0,-48 136,0", "g"], ["path", "M125.0,-9 L136,0 L138.0,-13", "g"], ["t", 92.0, -37, "+100", "g", 20], ["path", "M136,0 Q180.0,-48 224,0", "g"], ["path", "M213.0,-9 L224,0 L226.0,-13", "g"], ["t", 180.0, -37, "+100", "g", 20]], "crop": [0, -58, 360, 126]}],
     ["So jump 100 more from 900. Write the number.", {"k": "own", "marks": [["path", "M48,0 Q92.0,-48 136,0", "g"], ["path", "M125.0,-9 L136,0 L138.0,-13", "g"], ["t", 92.0, -37, "+100", "g", 20], ["path", "M136,0 Q180.0,-48 224,0", "g"], ["path", "M213.0,-9 L224,0 L226.0,-13", "g"], ["t", 180.0, -37, "+100", "g", 20], ["path", "M224,0 Q268.0,-48 312,0", "g"], ["path", "M301.0,-9 L312,0 L314.0,-13", "g"], ["t", 268.0, -37, "+100", "g", 20], ["t", 312, 34, "?", "r", 28]], "crop": [0, -58, 360, 126]}]
    ]
-  }
+  },
+  "fill": ["1,000"]
  }
 }

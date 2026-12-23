@@ -310,6 +310,12 @@
     ["Put the corner of the checker on the corner of the angle.", {"k": "own", "marks": [["path", "M65.0,136.8 L123.0,136.8 L123.0,78.8 L65.0,78.8 Z", "p"]]}],
     ["Turn the checker until 1 side is on a line. Look at the other line.", {"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]}],
     ["So write Yes or No. Is this a right angle?", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M65.0,136.8 L123.0,136.8 L123.0,78.8 L65.0,78.8 Z", "p"]]},
+    {"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]},
+    {"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]},
+    [{"k": "own", "marks": [["path", "M65.0,136.8 L119.5,116.9 L99.7,62.4 L45.2,82.3 Z", "p"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
    ]
   }
  },

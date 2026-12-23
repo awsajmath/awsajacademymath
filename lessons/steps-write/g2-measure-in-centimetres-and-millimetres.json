@@ -462,6 +462,7 @@
     ["4 and 1 make 5. Jump back 1 mm more.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"], [50, 49, "− 1"]], "pts": [[49, "?", "r"]]}]],
     ["So write how many mm. Then write it as cm and mm. 10 mm = 1 cm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"], [50, 49, "− 1"]], "pts": [[49, "?", "r"]]}]]
    ]
-  }
+  },
+  "fill": ["49"]
  }
 }

@@ -118,7 +118,8 @@
     ["Point to the shaded part. How many parts are shaded?", {"k": "own", "marks": [["path", "M4 4H54V74H4Z", "r"]], "crop": [-4, -4, 216, 86]}],
     ["So say how many parts are shaded, out of all the parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["?/?"]}]]
    ]
-  }
+  },
+  "fill": ["1", "4"]
  },
  "warm-3": {
   "goal": "We find: the number the arrow is on.",
@@ -163,7 +164,8 @@
     ["Point to the shaded part. How many parts are shaded?", {"k": "own", "marks": [["path", "M4 4H59V74H4Z", "r"]], "crop": [-4, -4, 236, 86]}],
     ["So write the shaded parts on top. Write all the parts below.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["?/?"]}]]
    ]
-  }
+  },
+  "fill": ["1", "4"]
  },
  "pre-1": {
   "goal": "We find: how many equal parts the circle has.",
@@ -186,7 +188,8 @@
     ["Touch 1 part. Count it: 1.", {"k": "own", "marks": [["t", 78, 41, "1", "r", 38]]}],
     ["So touch and count the other parts. Write how many.", {"k": "own", "marks": [["t", 78, 41, "1", "r", 38], ["t", 54, 80, "?", "n", 38], ["t", 30, 41, "?", "n", 38]]}]
    ]
-  }
+  },
+  "fill": ["2", "3"]
  },
  "pre-2": {
   "goal": "We decide: are the shaded parts 1 whole?",
@@ -241,7 +244,8 @@
     ["Look at bar 2. It has 1 more blue part.", {"k": "own", "marks": [["path", "M86 64H140V124H86Z", "r"], ["t", 31, 157, "1/4", "r", 32], ["t", 113, 157, "?/4", "n", 32]], "crop": [-4, -6, 330, 184]}],
     ["So count the blue parts in each bar. Write the top numbers.", {"k": "own", "marks": [["t", 31, 157, "1/4", "r", 32], ["t", 113, 157, "?/4", "n", 32], ["t", 195, 157, "?/4", "n", 32], ["t", 282, 157, "?/4", "n", 32]], "crop": [-4, -6, 330, 184]}]
    ]
-  }
+  },
+  "fill": ["2", "3", "4"]
  },
  "wedo-0": {
   "goal": "We find: the fraction we color.",
@@ -270,7 +274,8 @@
     ["Color 1 more part.", [{"k": "own", "marks": [["path", "M60 60L60 4A56 56 0 0 1 108.5 88Z", "r"], ["path", "M60 60L108.5 88A56 56 0 0 1 11.5 88Z", "r"]], "h": 150}, {"k": "frac", "items": [[2, 3]], "as": "circle"}]],
     ["So count the colored parts. Write the number on top.", [{"k": "own", "marks": [["path", "M60 60L60 4A56 56 0 0 1 108.5 88Z", "r"], ["path", "M60 60L108.5 88A56 56 0 0 1 11.5 88Z", "r"]], "h": 150}, {"k": "frac", "items": [[2, 3, "?/3"]], "as": "circle"}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "wedo-2": {
   "goal": "We find: how many halves and how many whole apples.",
@@ -300,6 +305,12 @@
     ["Touch each half. Count: 1, 2, and go on.", {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30]], "crop": [-2, -8, 298, 104]}],
     ["2 halves make 1 whole apple. Draw a ring around 2 halves.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 298, 104]}],
     ["So count all the halves. Then ring 2 each time and count the whole apples.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26], ["t", 137, 82, "?", "n", 32]], "crop": [-2, -8, 298, 104]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30], ["t", 116, 84, "3", "r", 30], ["t", 163, 84, "4", "r", 30], ["t", 210, 84, "5", "r", 30], ["t", 257, 84, "6", "r", 30]], "crop": [-2, -8, 298, 104]},
+    {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 298, 104]},
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"]], "crop": [-2, -8, 298, 104]}, {"k": "gk", "p": [["eq", "6 halves = [?] whole apples", 32]]}],
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["t", 44, 84, "1", "b", 30], ["t", 138, 84, "2", "b", 30], ["t", 232, 84, "3", "b", 30]], "crop": [-2, -8, 298, 104]}, {"k": "gk", "p": [["eq", "6 halves = {b:3} whole apples", 32]]}]
    ]
   }
  },
@@ -362,7 +373,8 @@
     ["Look at bar 2. Count the blue parts.", {"k": "own", "marks": [["path", "M86 77.3H140V114.0H86Z", "r"], ["t", 31, 147, "0/3", "r", 32], ["t", 113, 147, "?/3", "n", 32]], "crop": [-4, -6, 330, 176]}],
     ["So count the blue parts in each bar. Write the top numbers.", {"k": "own", "marks": [["t", 31, 147, "0/3", "r", 32], ["t", 113, 147, "?/3", "n", 32], ["t", 195, 147, "?/3", "n", 32], ["t", 282, 147, "?/3", "n", 32]], "crop": [-4, -6, 330, 176]}]
    ]
-  }
+  },
+  "fill": ["1", "2", "3"]
  },
  "youdo-1": {
   "goal": "We find: the fraction we color.",
@@ -391,7 +403,8 @@
     ["Color 1 more part. Now 3 parts are colored.", {"k": "own", "marks": [["fill", 4, 4, 165, 70, "o"]]}],
     ["So write the fraction. Write the colored parts on top.", [{"k": "own", "marks": [["fill", 4, 4, 165, 70, "o"]], "h": 150}, {"k": "eq", "rows": ["?/4"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-6": {
   "goal": "We find: how many halves and how many whole apples.",
@@ -421,6 +434,12 @@
     ["Touch each half. Count: 1, 2, and go on.", {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30]], "crop": [-2, -8, 392, 104]}],
     ["2 halves make 1 whole apple. Draw a ring around 2 halves.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 392, 104]}],
     ["So count all the halves. Then ring 2 each time and count the whole apples.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26], ["t", 137, 82, "?", "n", 32]], "crop": [-2, -8, 392, 104]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30], ["t", 116, 84, "3", "r", 30], ["t", 163, 84, "4", "r", 30], ["t", 210, 84, "5", "r", 30], ["t", 257, 84, "6", "r", 30], ["t", 304, 84, "7", "r", 30], ["t", 351, 84, "8", "r", 30]], "crop": [-2, -8, 392, 104]},
+    {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 392, 104]},
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["path", "M283 -4h87v69h-87Z", "r"]], "crop": [-2, -8, 392, 104]}, {"k": "gk", "p": [["eq", "8 halves = [?] whole apples", 32]]}],
+    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["path", "M283 -4h87v69h-87Z", "r"], ["t", 44, 84, "1", "b", 30], ["t", 138, 84, "2", "b", 30], ["t", 232, 84, "3", "b", 30], ["t", 326, 84, "4", "b", 30]], "crop": [-2, -8, 392, 104]}, {"k": "gk", "p": [["eq", "8 halves = {b:4} whole apples", 32]]}]
    ]
   }
  },
@@ -546,7 +565,8 @@
     ["Touch 1 part. It is 1 half.", {"k": "own", "marks": [["t", 76, 52, "1", "r", 38]]}],
     ["So count all the halves. Write how many make 1 whole.", {"k": "own", "marks": [["t", 76, 52, "1", "r", 38], ["t", 28, 52, "?", "n", 38]]}]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "exit-0": {
   "goal": "We find: the fraction for each bar.",

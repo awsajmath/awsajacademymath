@@ -397,7 +397,8 @@
     ["3 + 6 = 9. 9 children chose Run.", [{"k": "own", "marks": [["path", "M3,111 H387 V163 H3 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "Run", "top": "9", "parts": [[3, "3", "g"], [6, "6", "g"]]}]}]],
     ["So compare the 2 rows. Write how many more children chose Swim than Run.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Swim", "parts": [[8, "8", "b"], [7, "7", "b"]]}, {"lab": "Run", "parts": [[9, "9", "g"], [6, "? more", "w", "d"]]}]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-7": {
   "goal": "We decide: is the Girls total 9?",

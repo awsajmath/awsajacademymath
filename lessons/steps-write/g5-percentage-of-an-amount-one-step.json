@@ -75,7 +75,8 @@
     ["3 hundreds become 3 tens. The 8 tens move too. What do 8 tens become?", [{"k": "own", "marks": [["path", "M10,90 H98 V242 H10 Z", "r"]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["380", "3?"], "move": [0, 1]}]],
     ["So write both digits in their new places. That is 10% of QR 380.", [{"k": "own", "marks": [["path", "M10,90 H98 V242 H10 Z", "r"]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["380", "3?"], "move": [0, 1]}]]
    ]
-  }
+  },
+  "fill": ["38", "8"]
  },
  "wedo-1": {
   "goal": "We find: 1% of 4,000.",
@@ -104,7 +105,8 @@
     ["Do ÷ 100 in 2 steps. First ÷ 10: each digit moves 1 place right. That is 10%.", {"k": "pv", "cols": "Th H T O", "rows": ["4,000", "400"], "move": [0, 1]}],
     ["So do ÷ 10 one more time. Write 1% of 4,000.", {"k": "pv", "cols": "Th H T O", "rows": [["100%", "4,000"], ["10%", "400"], ["1%", "??"]]}]
    ]
-  }
+  },
+  "fill": ["0", "4"]
  },
  "wedo-2": {
   "goal": "We decide: does Saad find 50% by dividing by 50?",
@@ -241,7 +243,8 @@
     ["Draw a bar for 500. Color half of it.", {"k": "bar", "rows": [{"n": [2, 1500, "", "o"], "lab": "3,000", "shade": 1}, {"n": [2, 750, "", "o"], "lab": "1,500", "shade": 1}, {"n": [2, 250, "", "o"], "lab": "500", "shade": 1}]}],
     ["So write how much each colored half is.", {"k": "bar", "rows": [{"n": [2, 1500, "", "o"], "lab": "3,000", "shade": 1, "under": [[0, 0, "?"]]}, {"n": [2, 750, "", "o"], "lab": "1,500", "shade": 1, "under": [[0, 0, "?"]]}, {"n": [2, 250, "", "o"], "lab": "500", "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["1,500", "750", "250"]
  },
  "youdo-6": {
   "goal": "We find: how many books are left.",
@@ -274,7 +277,8 @@
     ["Monday: 10% is 1 more part. Cross it out.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"]], "top": "2,560 books", "under": [[0, 4, "50% = 1,280"], [5, 5, "10%"]]}]}],
     ["So write how many books are in the parts that are left.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "", "w"], [256, "", "w"], [256, "", "w"], [256, "", "w"]], "top": "2,560 books", "under": [[0, 5, "labeled"], [6, 9, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["1,024"]
  },
  "exit-0": {
   "goal": "We find: 25% and 10% of 240.",
@@ -403,7 +407,8 @@
     ["7.5 is half of a 10% part. It is only 5%.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "under": [[0, 1, "20%"]], "shade": 2}, {"n": [20, 7.5, "", "g"], "lab": "÷ 20", "under": [[0, 0, "5%"]], "shade": 1}]}],
     ["So write how much 2 parts of 15 are. Then write why it is not 150 ÷ 20.", {"k": "bar", "rows": [{"n": [10, 15, "15", "o"], "lab": "150", "under": [[0, 1, "20% = ?"]], "shade": 2}, {"n": [20, 7.5, "", "g"], "lab": "÷ 20", "under": [[0, 0, "5%"]], "shade": 1}]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "warm-1": {
   "goal": "We find: 4 L = ? mL.",
@@ -499,7 +504,8 @@
     ["1 fourth is 1 of 4 equal parts. Cut the bar into 4 equal parts. Color 1 part.", {"k": "bar", "rows": [{"n": [4, 5, "", "o"], "top": "20", "under": [[0, 0, "1/4"]], "shade": 1}]}],
     ["So share 20 into 4 equal parts. Write how much is in 1 part.", {"k": "bar", "rows": [{"parts": [[5, "?", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "top": "20", "under": [[0, 0, "1/4"]]}]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "pre-2": {
   "goal": "We find: 10% as a fraction.",
@@ -521,6 +527,7 @@
     ["10% is 10 of the 100 squares. Color 10 squares. They fill a column.", {"k": "sq100", "n": 10, "names": ["10% = 10/100"]}],
     ["So write the fraction. Put the colored columns on top. Put all the columns below.", [{"k": "sq100", "n": 10}, {"k": "eq", "rows": ["10% = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["1", "10"]
  }
 }

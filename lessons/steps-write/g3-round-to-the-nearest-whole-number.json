@@ -114,7 +114,8 @@
     ["7.4 is before halfway. Which end is nearer?", {"k": "own", "marks": [["line", 340, 18, 340, 57, "p"], ["dot", 278.8, 40, "r"], ["t", 340, 4, "halfway", "p", 26], ["arrow", 250, 12, 60, 12, "r"], ["arrow", 430, 12, 620, 12, "r"], ["t", 160, -4, "?", "r", 22], ["t", 520, -4, "?", "r", 22]], "crop": [-3, -34, 686, 142]}],
     ["So write the 2 whole numbers. Then write what 7.4 rounds to.", {"k": "own", "marks": [["dot", 278.8, 40, "r"], ["t", 34, 81, "?", "r", 26], ["t", 646, 81, "?", "r", 26]], "crop": [-3, -2, 686, 110]}]
    ]
-  }
+  },
+  "fill": ["7", "8"]
  },
  "wedo-2": {
   "goal": "We decide: is Nasser right that 8.2 rounds to 7?",

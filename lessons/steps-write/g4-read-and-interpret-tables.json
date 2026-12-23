@@ -330,7 +330,8 @@
     ["18 + 23 = 41.", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "20", "r", 30], ["t", 646, 200, "41", "r", 30], ["t", 646, 256, "14", "r", 30], ["path", "M4.0,172.0 L559.6,172.0 L559.6,228.0 L4.0,228.0 Z", "r"]], "crop": [0, 0, 740, 288]}],
     ["So add the Swimming row. Circle the sport with the greatest total.", {"k": "own", "marks": [["path", "M559.6,4 L732,4 L732,284 L559.6,284", "n"], ["t", 646, 33, "Total", "n", 30], ["path", "M559.6,60 L732,60", "n"], ["path", "M559.6,116 L732,116", "n"], ["path", "M559.6,172 L732,172", "n"], ["path", "M559.6,228 L732,228", "n"], ["t", 646, 88, "20", "r", 30], ["t", 646, 144, "?", "r", 30], ["t", 646, 200, "41", "r", 30], ["t", 646, 256, "14", "r", 30], ["path", "M4.0,116.0 L559.6,116.0 L559.6,172.0 L4.0,172.0 Z", "r"]], "crop": [0, 0, 740, 288]}]
    ]
-  }
+  },
+  "fill": ["46"]
  },
  "wedo-2": {
   "goal": "We decide: did Omar win the race?",
@@ -361,6 +362,12 @@
     ["Put on Amir, 9 seconds, and Dana, 11 seconds. Do they stop before Omar or after?", [{"k": "own", "marks": [["path", "M4.0,58.0 L461.6,58.0 L461.6,166.0 L4.0,166.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}]],
     ["All children start at 0. The winner stops first. Now find Rami's time on the line.", [{"k": "own", "marks": [["path", "M4.0,166.0 L461.6,166.0 L461.6,220.0 L4.0,220.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}]],
     ["So find who stops first. Circle True or False. Write the winner.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["True", "False", "The winner is ..."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 158.0, 8.0, 299.6, 46.0]]},
+    [{"k": "own", "marks": [["path", "M4.0,220.0 L461.6,220.0 L461.6,274.0 L4.0,274.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[12, "Omar", "r"]], "u": ""}],
+    [{"k": "own", "marks": [["path", "M4.0,166.0 L461.6,166.0 L461.6,220.0 L4.0,220.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[9, "Amir", "b"], [11, "Dana", "b"], [12, "Omar", "r"]], "u": ""}],
+    [{"k": "own", "marks": [["path", "M4,166H461.6V220H4Z", "b"]], "h": 170}, {"k": "cards", "items": ["True", "False"], "w": 2}, {"k": "cards", "items": ["The winner is Rami"]}]
    ]
   }
  },
@@ -423,7 +430,8 @@
     ["6 + 6 + 3 = 15. The food costs QR 15.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "QR 15"]]}]}]],
     ["So take the food away from QR 20. Write the change.", [{"k": "own", "marks": [["path", "M4.0,60.0 L333.6,60.0 L333.6,116.0 L4.0,116.0 Z", "r"], ["path", "M4.0,116.0 L333.6,116.0 L333.6,172.0 L4.0,172.0 Z", "r"]], "h": 165}, {"k": "bar", "rows": [{"lab": "", "top": "QR 20", "parts": [[6, "QR 6", "o"], [6, "QR 6", "o"], [3, "QR 3", "g"], [5, "?", "w"]], "under": [[0, 2, "QR 15"]]}]}]]
    ]
-  }
+  },
+  "fill": ["QR 5"]
  },
  "youdo-1": {
   "goal": "We find: the day with the most books.",
@@ -515,6 +523,7 @@
     ["4 does not fit. 6 and 7 fit. 8 and 9 fit too. The table does not say which one.", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "pts": [[5, "", "b"], [6, "", "b"], [7, "", "b"], [8, "", "b"], [9, "", "b"]]}]],
     ["So finish the sentence with 1 word. Say why Tamim is wrong.", [{"k": "own", "marks": [["path", "M4.0,292.0 L393.6,292.0 L393.6,340.0 L4.0,340.0 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["“5 or more” means 5 birds or ? birds."], "size": 28}]]
    ]
-  }
+  },
+  "fill": ["more"]
  }
 }

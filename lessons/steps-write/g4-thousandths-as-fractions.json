@@ -107,7 +107,8 @@
     ["Draw 7/1000 under it: 7 thin parts. Compare.", {"k": "bar", "rows": [{"lab": "1/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "7/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
     ["So circle the greater fraction. Count the thin parts in 1/100 and write the number.", [{"k": "bar", "rows": [{"lab": "1/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "7/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "eq", "rows": ["1/100 = ?/1000"]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "pre-1": {
   "goal": "We find: which is greater, 3/10 or 3/100.",
@@ -151,7 +152,8 @@
     ["Shade 1 column for 1/10. Each small square is 1/100.", {"k": "sq100", "n": [10], "names": ["1 tenth"]}],
     ["So count the small squares in the column. Write how many hundredths.", [{"k": "sq100", "n": [10], "names": ["1 tenth"]}, {"k": "eq", "rows": ["1/10 = ?/100"]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "wedo-2": {
   "goal": "We decide: do we agree with Saad?",
@@ -180,7 +182,8 @@
     ["Count the thin parts in each bar. Which bar is longer?", {"k": "bar", "rows": [{"lab": "1/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 9, "?"]]}, {"lab": "9/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}],
     ["So do you agree with Saad? Circle a word. Then complete the fraction.", [{"k": "bar", "rows": [{"lab": "1/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "9/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "eq", "rows": ["1/100 = ?/1000"]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "wedo-3": {
   "goal": "We find: the missing thousandths.",
@@ -215,7 +218,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["15", "15"]
  },
  "youdo-3": {
   "goal": "We find: the tenths, hundredths and thousandths in 685/1000.",
@@ -254,7 +258,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["6", "8", "5"]
  },
  "youdo-4": {
   "goal": "We find: how many thousandths.",
@@ -285,7 +290,8 @@
     ["Draw the whole as 1,000 thousandths. Cut it into 10 tenths. Color 3 tenths.", {"k": "bar", "rows": [{"top": "1,000 thousandths", "n": [10, 100, "100", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}],
     ["So write how many thousandths are in 1/100 and in 3/10.", {"k": "eq", "rows": ["1/100 = ?/1000", "3/10 = ?/1000"]}]
    ]
-  }
+  },
+  "fill": ["10", "300"]
  },
  "youdo-5": {
   "goal": "We find: the fraction greater than 1/100.",
@@ -342,6 +348,11 @@
     ["Count the colored thousandths in hundreds: 100, 200, 300, 400. Compare with 400/1000.", {"k": "bar", "rows": [{"top": "1,000 thousandths", "n": [10, 100, "100", "o"], "shade": 4, "under": [[0, 3, "4/10"]]}]}],
     ["Now draw 7/1000. Under it, draw 1/100 cut into 10 thousandths. Compare.", {"k": "bar", "rows": [{"lab": "7/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "1/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
     ["So check each sentence. Circle True or False.", {"k": "eq", "rows": ["4/10 = 400/1000", "7/1000 > 1/100"]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "1,000 thousandths", "n": [10, 100, "100", "o"], "shade": 4, "under": [[0, 3, "4/10"]]}]},
+    {"k": "bar", "rows": [{"lab": "7/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "1/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]},
+    {"k": "tab", "head": ["Sentence", "We found", "True or False"], "rows": [["4/10 = 400/1000", "4/10 = 400/1000", "True"], ["7/1000 > 1/100", "7/1000 < 10/1000", "False"]], "hc": [2]}
    ]
   }
  },
@@ -373,7 +384,8 @@
     ["We need only 2 hundredths. Exchange 1 hundredth for 10 thousandths.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "10/1000", "g"], [6, "6/1000", "g"]]}]}],
     ["So add the green thousandths. Write the number on top of the fraction.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "10/1000", "g"], [6, "6/1000", "g"]], "under": [[0, 1, "2/100"], [2, 3, "? thousandths"]]}]}]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "ido-0": {
   "goal": "We find: the fraction of the grid that is shaded.",
@@ -405,7 +417,8 @@
     ["10 × 100 = 1,000. The whole has 1,000 parts. Write 1,000 under the line.", [{"k": "own", "marks": [["path", "M4,4 h300 v300 h-300 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 280}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]],
     ["So count the blue thin parts. Write this number on top.", [{"k": "own", "marks": [], "crop": [-4, -2, 58, 42], "h": 230}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "ido-1": {
   "goal": "We find: the fraction of the grid that is shaded.",
@@ -532,6 +545,12 @@
     ["There are 3 columns. 3 × 100 = 300 thin parts.", {"k": "own", "marks": [["path", "M4,4 h90 v300 h-90 Z", "r"], ["t", 49, 154, "300", "r", 36]], "crop": [-6, -6, 320, 320]}],
     ["Now look at the blue box. How many thin parts are in 1 box?", [{"k": "own", "marks": [["t", 49, 154, "300", "r", 36], ["path", "M94,4 h30 v30 h-30 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 270}, {"k": "own", "marks": [["path", "M94,4 h30 v30 h-30 Z", "r"]], "crop": [86, -2, 64, 42], "h": 130}]],
     ["So add the box to 300. Write the total over 1,000.", [{"k": "own", "marks": [["t", 49, 154, "300", "r", 36], ["path", "M94,4 h30 v30 h-30 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 280}, {"k": "eq", "rows": ["300 + ?"], "size": 34}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M4,4 h90 v300 h-90 Z", "r"], ["t", 49, 154, "?", "r", 40]], "crop": [-6, -6, 320, 320]},
+    {"k": "own", "marks": [["path", "M4,4 h90 v300 h-90 Z", "r"], ["t", 49, 154, "300", "r", 36]], "crop": [-6, -6, 320, 320]},
+    [{"k": "own", "marks": [["t", 49, 154, "300", "r", 36], ["path", "M94,4 h30 v30 h-30 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 270}, {"k": "own", "marks": [["path", "M94,4 h30 v30 h-30 Z", "r"]], "crop": [86, -2, 64, 42], "h": 130}],
+    [{"k": "own", "marks": [["t", 49, 154, "300", "r", 36], ["path", "M94,4 h30 v30 h-30 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 250}, {"k": "gk", "p": [["eq", "300 + 10 = 310", 36], ["eq", "{b:310/1000}", 36]]}]
    ]
   }
  },
@@ -564,7 +583,8 @@
     ["43 thousandths are left. Look at the hundredths. Each counter is 10 thousandths.", [{"k": "own", "marks": [["path", "M155,3 h148 v151 h-148 Z", "r"]], "crop": [-4, -4, 466, 166], "h": 170}, {"k": "bar", "rows": [{"top": "143/1000", "parts": [[100, "1/10", "r"], [10, "10", "p"], [33, "", "w", "d"]]}]}]],
     ["So count the hundredths and the thousandths. Write each number on top.", [{"k": "own", "marks": [], "crop": [-4, -4, 466, 166], "h": 170}, {"k": "eq", "rows": ["143/1000 = 1/10 + ?/100 + ?/1000"], "size": 34}]]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "wedo-1": {
   "goal": "We find: the fraction, and its tenths, hundredths and thousandths.",
@@ -597,7 +617,8 @@
     ["We write 0. It holds the place of the hundredths.", [{"k": "own", "marks": [["path", "M155,3 h148 v151 h-148 Z", "r"]], "crop": [-4, -4, 466, 166], "h": 170}, {"k": "eq", "rows": ["2/10 + 0/100"], "size": 34}]],
     ["So count the thousandths. Write them over 1,000. Then write the whole fraction.", [{"k": "own", "marks": [["path", "M305,3 h148 v151 h-148 Z", "r"]], "crop": [-4, -4, 466, 166], "h": 170}, {"k": "eq", "rows": ["2/10 + 0/100 + ?/1000", "200/1000 + 0/1000 + ?/1000 = ?/1000"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["6", "6", "206"]
  },
  "youdo-2": {
   "goal": "We find: the fraction, and its tenths, hundredths and thousandths.",
@@ -630,7 +651,8 @@
     ["5 hundredths. 5 × 10 = 50 thousandths. Write 5 over 100.", [{"k": "own", "marks": [["path", "M155,3 h148 v151 h-148 Z", "r"]], "crop": [-4, -4, 466, 166], "h": 170}, {"k": "eq", "rows": ["5/100 = 50/1000"], "size": 34}]],
     ["So count the thousandths. Write them over 1,000. Then write the whole fraction.", [{"k": "own", "marks": [["path", "M305,3 h148 v151 h-148 Z", "r"]], "crop": [-4, -4, 466, 166], "h": 170}, {"k": "eq", "rows": ["3/10 + 5/100 + ?/1000", "300/1000 + 50/1000 + ?/1000 = ?/1000"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["2", "2", "352"]
  },
  "exit-0": {
   "goal": "We find: the parts of 243/1000.",

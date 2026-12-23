@@ -413,6 +413,12 @@
     ["Draw 8 and 2 in one row. It is full.", [{"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92], "h": 120}, {"k": "gk", "p": [["cu", [[8, "b"], [2, "y"]], {"per": 10}]]}]],
     ["Jump 4 more on a number line from 10.", [{"k": "own", "marks": [["ring", 0, 0, 154, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "ask": [14]}]],
     ["So write the 3 numbers. Then write the total.", [{"k": "own", "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "eq", "rows": ["_ + _ + _ = ?"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 0, 0, 154, 41], ["ring", 186, 0, 192, 78], ["ring", 410, 0, 78, 41]], "crop": [-6, -6, 500, 92]},
+    {"k": "own", "marks": [["ring", 186, 0, 301, 78]], "crop": [-6, -6, 500, 92]},
+    [{"k": "own", "marks": [["ring", 0, 0, 154, 41]], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "ask": [14]}],
+    [{"k": "own", "marks": [], "h": 120, "crop": [-6, -6, 500, 92]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[0, 8, "8"], [8, 10, "2"], [10, 14, "4"]], "lab": [0, 8, 10], "pts": [[14, "14", "b"]]}, {"k": "gk", "p": [["eq", "4 + 8 + 2 = {b:14}", 34]]}]
    ]
   }
  },
@@ -445,6 +451,12 @@
     ["Draw a bar for 15. Draw 9 and 1 under it.", [{"k": "own", "marks": [["ring", 1, 1, 164, 76]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "?", "w", "d"]]}]}]],
     ["Try the 4. Is the bar long enough?", [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 266, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [4, "4", "p"]]}]}]],
     ["So find the card that fits. Write the number sentence.", [{"k": "own", "marks": [["ring", 178, 2, 74, 74], ["ring", 266, 2, 74, 74]], "h": 150}, {"k": "eq", "rows": ["9 + 1 + ? = 15"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 1, 1, 164, 76]]},
+    [{"k": "own", "marks": [["ring", 1, 1, 164, 76]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "?", "w", "d"]]}]}],
+    [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 266, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [4, "4", "p"]]}]}],
+    [{"k": "own", "marks": [["ring", 1, 1, 164, 76], ["ring", 178, 2, 74, 74]], "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[15, "15", "w"]]}, {"lab": "", "parts": [[9, "9"], [1, "1", "g"], [5, "5", "b"]]}]}, {"k": "gk", "p": [["eq", "9 + 1 + {b:5} = 15", 34]]}]
    ]
   },
   "note": "The 3 numbers can be in any order. 9, 1 and 5 are the only 3 cards that make 15."

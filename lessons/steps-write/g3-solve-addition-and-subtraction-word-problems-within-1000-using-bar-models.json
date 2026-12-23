@@ -447,6 +447,13 @@
     ["412 is nearer to 400. Now round 297. Is it nearer to 200 or 300?", [{"k": "own", "marks": [["path", "M196 54 h134 v62 h-134 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 250, 300], "half": 250, "pts": [[297, "297", "r"]]}]],
     ["297 is nearer to 300. Now add the 2 round numbers. 400 + 300 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[400, "about 400", "b"], [300, "about 300", "o"]], "top": "about ?"}]}]],
     ["So write about how much it is. Is 609 near it? Circle your answer.", [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M10 54 h186 v62 h-186 Z", "r"]], "h": 150}, {"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": [400, 450, 500], "half": 450, "pts": [[412, "412", "r"]]}],
+    [{"k": "own", "marks": [["path", "M196 54 h134 v62 h-134 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 250, 300], "half": 250, "pts": [[297, "297", "r"]]}],
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[400, "about 400", "b"], [300, "about 300", "o"]], "top": "about ?"}]}],
+    [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}],
+    [{"k": "line", "lo": 400, "hi": 800, "step": 100, "pts": [[609, "Omar: 609", "r"], [709, "real: 709", "b"]], "ring": [700]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]
    ]
   }
  },
@@ -481,6 +488,13 @@
     ["703 is nearer to 700. Now round 348. Is it nearer to 340 or 350?", [{"k": "own", "marks": [["path", "M10 54 h158 v62 h-158 Z", "r"]], "h": 150}, {"k": "line", "lo": 340, "hi": 350, "step": 1, "lab": [340, 345, 350], "half": 345, "pts": [[348, "348", "r"]]}]],
     ["348 is nearer to 350. Now subtract the round numbers. 700 − 350 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[350, "about 350", "b"], [350, "about ?", "w"]], "top": "about 700"}]}]],
     ["So write about how much it is. Is 455 near it? Circle your answer.", [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 134, 6, 72, 28]], "h": 150}, {"k": "line", "lo": 700, "hi": 710, "step": 1, "lab": [700, 705, 710], "half": 705, "pts": [[703, "703", "r"]]}],
+    [{"k": "own", "marks": [["path", "M10 54 h158 v62 h-158 Z", "r"]], "h": 150}, {"k": "line", "lo": 340, "hi": 350, "step": 1, "lab": [340, 345, 350], "half": 345, "pts": [[348, "348", "r"]]}],
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[350, "about 350", "b"], [350, "about ?", "w"]], "top": "about 700"}]}],
+    [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}],
+    [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"], [355, "real: 355", "b"]], "ring": [350]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]
    ]
   }
  }

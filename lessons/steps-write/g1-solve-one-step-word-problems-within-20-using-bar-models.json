@@ -434,6 +434,7 @@
     ["The other part is shorter. Fewer than 18 cookies are left.", [{"k": "own", "marks": [["ring", 153, 50, 153, 48]], "crop": [-6, -6, 320, 112], "h": 170}, {"k": "eq", "rows": ["? < 18"]}]],
     ["So is Rania's number sentence right? Circle True or False. Then write your own.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "18 + 9 = 27", 34], ["opt", ["True", "False"]]]}]]
    ]
-  }
+  },
+  "fill": ["9"]
  }
 }

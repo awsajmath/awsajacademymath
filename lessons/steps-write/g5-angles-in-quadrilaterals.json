@@ -32,7 +32,8 @@
     ["Take 172 away: 360 − 172 = 188. This is left for the 2 angles x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "188°"]]}]}]],
     ["So share 188 into 2 equal parts. Write x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x = ?", "g"], [94, "x = ?", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "188 ÷ 2"]]}]}]]
    ]
-  }
+  },
+  "fill": ["94°", "94°"]
  },
  "warm-0": {
   "goal": "We find: 12 × 8 = ?",
@@ -329,7 +330,8 @@
     ["Look at the angle next to 40°. They make a straight line: 180 − 40 = 140.", {"k": "angle", "parts": [[40, "40°", "o"], [140, "140°", "g"], [40, "?", "o"], [140, "", "w"]]}],
     ["So look at 140° and the ? angle. They make a straight line too. Write the ? angle.", {"k": "angle", "parts": [[40, "", "w"], [140, "140°", "g"], [40, "?", "o"], [140, "", "w"]]}]
    ]
-  }
+  },
+  "fill": ["40°"]
  },
  "warm-3": {
   "goal": "We find: 3/4 of 20.",
@@ -351,7 +353,8 @@
     ["Share 20 into the 4 parts: 20 ÷ 4 = 5 in each part.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "w"]}]}],
     ["So shade 3 parts and count them all. Write how many.", {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "5", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["15"]
  },
  "wedo-3": {
   "goal": "We find: the set that can be the angles of a quadrilateral.",
@@ -458,7 +461,8 @@
     ["The other 2 angles make 180° too.", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 90, "90°"], "top": "4 × 90° = ?", "under": [[0, 1, "180°"], [2, 3, "180°"]]}]}]],
     ["So add the 2 parts. Write the sum.", [{"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 180, "180°"], "top": "4 × 90° = ?"}]}]]
    ]
-  }
+  },
+  "fill": ["360°"]
  },
  "ido-1": {
   "goal": "We find: the sum of the angles in the quadrilateral.",
@@ -490,7 +494,8 @@
     ["The 2 triangles fill the 4 corners of the quadrilateral. Draw a bar with 2 parts of 180°.", [{"k": "own", "marks": [["path", "M22,346.8 L363,346.8 L479.2,145.4 Z", "o"], ["t", 288.1, 283.7, "180°", "n", 34], ["path", "M22,346.8 L479.2,145.4 L140.2,22 Z", "g"], ["t", 203.8, 161.4, "180°", "n", 34]]}, {"k": "bar", "rows": [{"n": [2, 180, "180°"], "top": "?"}]}]],
     ["So work out 2 × 180°. Write the sum.", [{"k": "own", "marks": [["path", "M22,346.8 L363,346.8 L479.2,145.4 Z", "o"], ["path", "M22,346.8 L479.2,145.4 L140.2,22 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"n": [2, 180, "180°"], "top": "2 × 180° = ?"}]}]]
    ]
-  }
+  },
+  "fill": ["360°"]
  },
  "wedo-2": {
   "goal": "We decide: are there exactly 3 right angles?",
@@ -522,7 +527,8 @@
     ["Now find the 4th angle. Take 270 away from 360. Is it a right angle too?", [{"k": "own", "marks": [["path", "M22,239 H42 V219 H22 Z", "o"], ["path", "M363,239 H343 V219 H363 Z", "g"], ["path", "M363,22 H343 V42 H363 Z", "b"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "top": "360° (quadrilateral)", "under": [[0, 2, "270°"]]}]}]],
     ["So count all the right angles. Is it true that there are exactly 3? Circle True or False.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["90°"]
  },
  "youdo-7": {
   "goal": "We decide: do 4 equal sides always make 90° angles?",

@@ -340,7 +340,8 @@
     ["Now there are 36 ones. 36 ÷ 4 = ?", {"k": "own", "marks": [["path", "M261,34 H323 V158 H261 Z", "r"], ["t", 274, 112, "3", "r", 22], ["t", 100, 64, "2", "b", 34], ["t", 164, 64, "0", "b", 34], ["t", 228, 64, "0", "b", 34], ["t", 292, 64, "?", "r", 34]]}],
     ["So write the last digit. Compare it with 209. Circle True or False.", [{"k": "own", "marks": [["t", 274, 112, "3", "r", 22], ["t", 100, 64, "2", "b", 34], ["t", 164, 64, "0", "b", 34], ["t", 228, 64, "0", "b", 34], ["t", 292, 64, "?", "r", 34]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "warm-1": {
   "goal": "We find: 4,562,318 rounded to the nearest million.",
@@ -406,6 +407,12 @@
     ["757 is 1 more than 756. The remainder is 1 more too: r 1.", {"k": "line", "lo": 755, "hi": 761, "step": 1, "lab": [756, 757, 758, 759, 760], "pts": [[756, "r 0", "g"], [757, "r 1", "o"]]}],
     ["760 is the next number with remainder 0. It is 4 more than 756.", {"k": "line", "lo": 755, "hi": 761, "step": 1, "lab": [756, 757, 758, 759, 760], "pts": [[756, "r 0", "g"], [757, "r 1", "o"], [760, "r 0", "g"]]}],
     ["So count on from 757. Circle the division with remainder 2.", [{"k": "line", "lo": 755, "hi": 761, "step": 1, "lab": [756, 757, 758, 759, 760], "pts": [[756, "r 0", "g"], [757, "r 1", "o"], [760, "r 0", "g"]]}, {"k": "cards", "items": ["a) 756 ÷ 4", "b) 757 ÷ 4", "c) 758 ÷ 4", "d) 759 ÷ 4"], "w": 2}]]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "756", "n": [4, 189, "189"]}]},
+    {"k": "line", "lo": 755, "hi": 761, "step": 1, "lab": [756, 757, 758, 759, 760], "pts": [[756, "r 0", "g"], [757, "r 1", "o"]]},
+    {"k": "line", "lo": 755, "hi": 761, "step": 1, "lab": [756, 757, 758, 759, 760], "pts": [[756, "r 0", "g"], [757, "r 1", "o"]]},
+    [{"k": "line", "lo": 755, "hi": 761, "step": 1, "lab": [756, 757, 758, 759, 760], "pts": [[756, "r 0", "g"], [757, "r 1", "o"], [758, "r 2", "b"], [759, "r 3", "o"], [760, "r 0", "g"]]}, {"k": "cards", "items": ["a) 756 ÷ 4", "b) 757 ÷ 4", "c) 758 ÷ 4", "d) 759 ÷ 4"], "w": 2}]
    ]
   }
  },
@@ -437,6 +444,7 @@
     ["One more jump lands on 264. That is past 263. No more groups fit.", {"k": "line", "lo": 257, "hi": 265, "step": 1, "pts": [[263, "263", "r"]], "jumps": [[258, 261, "3"], [261, 264, "3"]]}],
     ["So count the groups: 86 and 1 more. Write what is left from 261 to 263.", [{"k": "line", "lo": 257, "hi": 265, "step": 1, "pts": [[263, "263", "r"]], "jumps": [[258, 261, "1 more group"], [261, 263, "?"]]}, {"k": "eq", "rows": ["263 ÷ 3 = ? r ?"]}]]
    ]
-  }
+  },
+  "fill": ["r 2", "87", "2"]
  }
 }

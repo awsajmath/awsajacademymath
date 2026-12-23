@@ -192,7 +192,8 @@
     ["A vertex is where 2 sides meet. Look at this one.", {"k": "own", "marks": [["path", "M33.8 50.7L53.0 18.0L72.2 50.7", "b"], ["path", "M47.0 18.0A6 6 0 1 1 59.0 18.0A6 6 0 1 1 47.0 18.0Z", "r"]], "crop": [-14, -14, 134, 124]}],
     ["So touch each vertex one time. Count. Write how many.", [{"k": "own", "marks": [["path", "M47.0 18.0A6 6 0 1 1 59.0 18.0A6 6 0 1 1 47.0 18.0Z", "r"], ["t", 66, 4, "1", "r", 28]], "crop": [-14, -14, 134, 124], "h": 290}, {"k": "eq", "rows": ["? vertices"], "size": 34}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "ido-2": {
   "goal": "We find: how many vertices a sphere and a cylinder have.",
@@ -222,6 +223,12 @@
     ["Look at A, the sphere. Look for a corner point.", {"k": "own", "marks": [["ring", 26, 52, 166, 166]]}],
     ["Look at B, the cylinder. The edges are curved. Look for a corner point.", {"k": "own", "marks": [["path", "M273 68.4A54 18.4 0 1 1 381 68.4A54 18.4 0 1 1 273 68.4Z", "r"], ["path", "M273 191.4A54 18.4 0 1 1 381 191.4A54 18.4 0 1 1 273 191.4Z", "r"]]}],
     ["So write how many vertices under each shape.", {"k": "own", "marks": [["path", "M63 232H155V296H63Z", "n"], ["path", "M281 232H373V296H281Z", "n"]]}]
+   ],
+   "write": [
+    [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}],
+    {"k": "own", "marks": [["ring", 26, 52, 166, 166]]},
+    {"k": "own", "marks": [["path", "M273 68.4A54 18.4 0 1 1 381 68.4A54 18.4 0 1 1 273 68.4Z", "r"], ["path", "M273 191.4A54 18.4 0 1 1 381 191.4A54 18.4 0 1 1 273 191.4Z", "r"]]},
+    {"k": "own", "marks": [["t", 109, 264, "0", "b", 36], ["t", 327, 264, "0", "b", 36]]}
    ]
   }
  },
@@ -254,7 +261,8 @@
     ["Is this a vertex too? Does it have a dot?", {"k": "own", "marks": [["ring", 56, 100, 38, 38]], "crop": [-26, -20, 238, 232]}],
     ["So circle Yes or No. Then write how many vertices.", [{"k": "own", "marks": [["ring", 56, 100, 38, 38]], "crop": [-26, -20, 238, 232], "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[] vertices", 34]]}]]
    ]
-  }
+  },
+  "box": ["8"]
  },
  "wedo-1": {
   "goal": "We find: how many vertices a cone has.",
@@ -322,7 +330,8 @@
     4,
     4
    ]
-  }
+  },
+  "fill": ["8", "5", "6"]
  },
  "wedo-3": {
   "goal": "We decide: is Esraa right that a cuboid has 8 vertices?",
@@ -353,7 +362,8 @@
     ["Look at a cube. Its top and bottom have vertices too.", [{"k": "own", "crop": [-28, -22, 268, 198], "h": 190}, {"k": "gk", "p": [["row", ["sol", "cube", "cube"]]]}]],
     ["So add the top and the bottom. Circle Yes or No.", [{"k": "own", "marks": [["path", "M16 45L57.2 16L196 43.6L154.8 72.7Z", "b"], ["path", "M16 113.6L154.8 141.3L196 112.2L57.2 84.6Z", "r"]], "crop": [-28, -22, 268, 198], "h": 200}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "4 + [] = [] vertices", 34]]}]]
    ]
-  }
+  },
+  "box": ["4", "8"]
  },
  "youdo-3": {
   "goal": "We find: the order of the shapes, fewest vertices first.",
@@ -384,7 +394,8 @@
     ["C has 3 vertices at each end. D: count the top, then the bottom.", {"k": "own", "marks": [["path", "M450.5 105.1L420 149.2L481 174.8Z", "b"], ["dot", 450.5, 105.1, "r"], ["dot", 420, 149.2, "r"], ["dot", 481, 174.8, "r"], ["t", 437.5, 97.3, "1", "r", 24], ["t", 409.6, 159.6, "2", "r", 24], ["t", 490.1, 186.5, "3", "r", 24], ["dot", 690.7, 50, "r"], ["t", 705.0, 50, "1", "r", 24]], "crop": [386, -2, 376, 198]}],
     ["So write each number. Put the letters in order, fewest first.", [{"k": "own", "h": 165}, {"k": "gk", "p": [["row", ["t", "fewest"], ["trk", ["", "", "", ""]], ["t", "most"]]]}]]
    ]
-  }
+  },
+  "box": ["D", "C", "A", "B"]
  },
  "youdo-6": {
   "goal": "We decide: is Dana right that it has 11 vertices?",
@@ -415,7 +426,8 @@
     ["Match them: each top vertex has 1 bottom vertex under it.", {"k": "own", "marks": [["line", 16, 32.2, 16, 147, "r"], ["line", 29.8, 54.7, 29.8, 169.6, "r"], ["dot", 16, 32.2, "r"], ["dot", 29.8, 54.7, "r"], ["dot", 16, 147, "r"], ["dot", 29.8, 169.6, "r"]], "crop": [-26, -18, 196, 226]}],
     ["So add the top and the bottom. Circle Yes or No.", [{"k": "own", "marks": [["path", "M16 32.2L57.1 16L112.1 22.4L125.9 45L84.8 61.1L29.8 54.7Z", "b"], ["path", "M16 147L29.8 169.6L84.8 176L125.9 159.8L112.1 137.3L57.1 130.9Z", "b"]], "crop": [-26, -18, 196, 226], "h": 220}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "6 + [] = [] vertices", 34]]}]]
    ]
-  }
+  },
+  "box": ["6", "12"]
  },
  "youdo-1": {
   "goal": "We find: how many vertices each shape has.",
@@ -444,6 +456,11 @@
     ["A: now count the bottom vertices. 1 is at the back.", {"k": "own", "marks": [["path", "M74 200L125.8 210L158.2 194L106.4 184Z", "b"], ["dot", 74, 200, "r"], ["dot", 125.8, 210, "r"], ["t", 58, 200, "5", "r", 24], ["t", 144, 218, "6", "r", 24]]}],
     ["B: trace the edges. They are curved. Look for a corner point.", {"k": "own", "marks": [["path", "M294 68.4A54 18.4 0 1 1 402 68.4A54 18.4 0 1 1 294 68.4Z", "r"], ["path", "M294 191.4A54 18.4 0 1 1 402 191.4A54 18.4 0 1 1 294 191.4Z", "r"]]}],
     ["So write how many vertices in each box.", {"k": "own", "marks": [["path", "M70 232H162V296H70Z", "n"], ["path", "M302 232H394V296H302Z", "n"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M74 76L106.4 60L158.2 70L125.8 86Z", "b"], ["dot", 74, 76, "r"], ["dot", 106.4, 60, "r"], ["dot", 158.2, 70, "r"], ["dot", 125.8, 86, "r"], ["t", 58, 76, "1", "r", 24], ["t", 120.8, 50.4, "2", "r", 24], ["t", 174.2, 70, "3", "r", 24], ["t", 143.4, 94.0, "4", "r", 24], ["dot", 74, 200, "r"], ["dot", 125.8, 210, "r"], ["t", 58, 200, "5", "r", 24], ["t", 144, 218, "6", "r", 24]]},
+    {"k": "own", "marks": [["path", "M294 68.4A54 18.4 0 1 1 402 68.4A54 18.4 0 1 1 294 68.4Z", "r"], ["path", "M294 191.4A54 18.4 0 1 1 402 191.4A54 18.4 0 1 1 294 191.4Z", "r"]]},
+    {"k": "own", "marks": [["t", 116, 264, "8", "b", 36], ["t", 348, 264, "0", "b", 36]]}
    ]
   }
  },
@@ -512,6 +529,12 @@
     ["Sphere: look all over it. Look for a corner point.", {"k": "own", "marks": [["ring", 214, 8, 136, 136]], "crop": [-6, -10, 388, 212]}],
     ["More means a bigger number. Fewer means a smaller number.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}]],
     ["So choose the word. Complete the sentence.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["opt", ["more", "fewer"]], ["eq", "A cube has [] vertices than a sphere.", 28]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M36.5 42.4L80.6 16L151.1 32.5L107.0 58.9Z", "b"], ["dot", 36.5, 42.4, "r"], ["dot", 80.6, 16, "r"], ["dot", 151.1, 32.5, "r"], ["dot", 107.0, 58.9, "r"], ["t", 23.5, 42.4, "1", "r", 24], ["t", 92.3, 8.2, "2", "r", 24], ["t", 164.1, 32.5, "3", "r", 24], ["t", 121.3, 65.4, "4", "r", 24]], "crop": [-6, -10, 388, 212]},
+    {"k": "own", "marks": [["ring", 214, 8, 136, 136]], "crop": [-6, -10, 388, 212]},
+    [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}],
+    [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["opt", [["more", "now"], "fewer"]], ["eq", "A cube has {b:more} vertices than a sphere.", 28]]}]
    ]
   }
  },
@@ -543,6 +566,12 @@
     ["Cone: look at the top. Is it a corner point?", {"k": "own", "marks": [["ring", 262, -3, 40, 40]], "crop": [-6, -10, 388, 212]}],
     ["More means a bigger number. Fewer means a smaller number.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}]],
     ["So choose the word. Complete the sentence.", [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["opt", ["more", "fewer"]], ["eq", "A sphere has [] vertices than a cone.", 28]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 26, 8, 136, 136]], "crop": [-6, -10, 388, 212]},
+    {"k": "own", "marks": [["ring", 262, -3, 40, 40]], "crop": [-6, -10, 388, 212]},
+    [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}],
+    [{"k": "own", "h": 200, "crop": [-6, -10, 388, 212]}, {"k": "gk", "p": [["opt", ["more", ["fewer", "now"]]], ["eq", "A sphere has {b:fewer} vertices than a cone.", 28]]}]
    ]
   }
  },
@@ -574,6 +603,12 @@
     ["Cube: count the top vertices. Then count the bottom.", {"k": "own", "marks": [["path", "M221.5 50.4L265.6 24L336.1 40.5L292.0 66.9Z", "b"], ["dot", 221.5, 50.4, "r"], ["dot", 265.6, 24, "r"], ["dot", 336.1, 40.5, "r"], ["dot", 292.0, 66.9, "r"], ["t", 208.5, 50.4, "1", "r", 24], ["t", 277.3, 16.2, "2", "r", 24], ["t", 349.1, 40.5, "3", "r", 24], ["t", 306.3, 73.4, "4", "r", 24]], "crop": [-6, -10, 384, 220]}],
     ["More means a bigger number. Fewer means a smaller number.", [{"k": "own", "h": 200, "crop": [-6, -10, 384, 220]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}]],
     ["So choose the word. Complete the sentence.", [{"k": "own", "h": 200, "crop": [-6, -10, 384, 220]}, {"k": "gk", "p": [["opt", ["more", "fewer"]], ["eq", "A cylinder has [] vertices than a cube.", 28]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M50.0 30.7A43.2 14.7 0 1 1 136.4 30.7A43.2 14.7 0 1 1 50.0 30.7Z", "r"], ["path", "M50.0 129.1A43.2 14.7 0 1 1 136.4 129.1A43.2 14.7 0 1 1 50.0 129.1Z", "r"]], "crop": [-6, -10, 384, 220]},
+    {"k": "own", "marks": [["path", "M221.5 50.4L265.6 24L336.1 40.5L292.0 66.9Z", "b"], ["dot", 221.5, 50.4, "r"], ["dot", 265.6, 24, "r"], ["dot", 336.1, 40.5, "r"], ["dot", 292.0, 66.9, "r"], ["t", 208.5, 50.4, "1", "r", 24], ["t", 277.3, 16.2, "2", "r", 24], ["t", 349.1, 40.5, "3", "r", 24], ["t", 306.3, 73.4, "4", "r", 24]], "crop": [-6, -10, 384, 220]},
+    [{"k": "own", "h": 200, "crop": [-6, -10, 384, 220]}, {"k": "gk", "p": [["col", ["cu", [[5, "b"]], {"lab": "more"}], ["cu", [[2, "r"]], {"lab": "fewer"}]]]}],
+    [{"k": "own", "h": 200, "crop": [-6, -10, 384, 220]}, {"k": "gk", "p": [["opt", ["more", ["fewer", "now"]]], ["eq", "A cylinder has {b:fewer} vertices than a cube.", 28]]}]
    ]
   }
  },
@@ -606,6 +641,7 @@
     ["C: count the top, then the bottom. D: count both ends.", {"k": "own", "marks": [["dot", 484.4, 50, "r"], ["dot", 417, 149.2, "r"], ["t", 498.7, 50, "1", "r", 24], ["t", 406.6, 159.6, "2", "r", 24], ["path", "M627.3 102.6L598 144.9L656.6 169.5Z", "b"], ["dot", 627.3, 102.6, "r"], ["dot", 598, 144.9, "r"], ["dot", 656.6, 169.5, "r"], ["t", 613.0, 96.1, "1", "r", 24], ["t", 587.6, 155.3, "2", "r", 24], ["t", 665.7, 181.2, "3", "r", 24]], "crop": [376, -2, 376, 194]}],
     ["So write the 4 numbers. Circle the shapes with fewer than 5.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["?", "?", "?", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["1", "8", "4", "6"]
  }
 }

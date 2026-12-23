@@ -394,7 +394,8 @@
     ["Jassim's 50 comes from 180 − 130. But 180° is only a straight line, half a turn.", [{"k": "own", "h": 165, "marks": [["ring", 203, 111, 134, 52]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"lab": "Full turn", "top": "360", "parts": [[130, "130", "o"], [230, "x", "w"]]}, {"lab": "Jassim", "parts": [[130, "130", "o"], [50, "50", "g"]], "under": [[0, 1, "180"]]}]}]],
     ["So decide: is x 50°? Circle True or False. Then work out 360 − 130.", [{"k": "own", "h": 165, "marks": [["ring", 62, 212, 48, 44]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"top": "360", "parts": [[130, "130", "o"], [230, "?", "w"]]}]}]]
    ]
-  }
+  },
+  "fill": ["230"]
  },
  "youdo-2": {
   "goal": "We find: angle c.",
@@ -425,7 +426,8 @@
     ["90 + 90 + 90 = 270. The 3 known angles make 270.", [{"k": "own", "h": 165, "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 199, 83, 104, 50], ["ring", 199, 228, 104, 50], ["ring", 55, 228, 104, 50]], "crop": [38, 62, 282, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[90, "90", "o"], [90, "90", "b"], [90, "90", "g"], [90, "c", "w"]], "under": [[0, 2, "270"]]}]}]],
     ["So take 270 away from 360. Write angle c.", [{"k": "own", "h": 165, "marks": [["fill", 124, 124, 51.5, 51.5, "w"], ["ring", 82, 92, 48, 48]], "crop": [38, 62, 282, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[270, "270", "o"], [90, "?", "w"]]}]}]]
    ]
-  }
+  },
+  "fill": ["90"]
  },
  "youdo-7": {
   "goal": "We find: angle c.",
@@ -454,6 +456,12 @@
     ["Draw a bar for the full turn, 360. The parts are 220 and the rest.", [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}]],
     ["The 2 angles c share the rest. They are equal. Cut the rest into 2 equal parts.", [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "rest"]]}]}]],
     ["So take 220 away from 360 to find the rest. Then divide the rest by 2. Write c.", [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "?"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}],
+    [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}],
+    [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "140"]]}]}],
+    [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "70°", "g"], [70, "70°", "p"]], "under": [[1, 2, "140"]]}]}, {"k": "gk", "p": [["eq", "c = 140 ÷ 2 = {b:70°}", 34]]}]
    ]
   }
  }

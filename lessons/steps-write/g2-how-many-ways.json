@@ -391,7 +391,8 @@
     ["Use the same 3 scarves in the same order for the blue hat.", {"k": "own", "marks": [["ring", 146, 50, 136, 128], ["path", "M286,114 H308 V246 H292", "r"], ["arrow", 308, 246, 288, 246, "r"], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]], "crop": [0, 0, 316, 316]}],
     ["So write 1 scarf in each empty box. Then count all the rows.", {"k": "own", "marks": [["ring", 1, 181, 286, 132], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]]}]
    ]
-  }
+  },
+  "fill": ["green", "yellow", "purple"]
  },
  "exit-1": {
   "goal": "We decide: is Ali correct? Then we find how many ways.",

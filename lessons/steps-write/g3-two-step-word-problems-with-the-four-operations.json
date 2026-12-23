@@ -233,7 +233,8 @@
     ["There are 2 equal parts. Write 2 at the bottom.", [{"k": "own", "marks": [["path", "M6 6 h200 v64 h-200 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/2"]}]],
     ["So count only the blue parts. Write this number at the top.", [{"k": "own", "marks": [["path", "M6 6 h100 v64 h-100 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/2"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "pre-2": {
   "goal": "We find: the missing part of the bar.",
@@ -256,6 +257,11 @@
     ["Take away the 12 from the whole. First take away 10. 20 − 10 = ?", [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[20, 10, "− 10"]], "ask": [10]}]],
     ["20 − 10 = 10. We need to take away 2 more.", [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 10, 20], "jumps": [[20, 10, "− 10"]]}]],
     ["So take away 2 more. Write the number for the ? part.", [{"k": "own", "marks": [["path", "M112 54 h68 v56 h-68 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 10, 20], "jumps": [[20, 10, "− 10"], [10, 8, "− 2"]], "ask": [8]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[20, 10, "− 10"]], "ask": [10]}],
+    [{"k": "own", "marks": [["fill", 114, 56, 64, 52, "w"], ["fill", 114, 56, 64, 52, "o"], ["fill", 114, 56, 64, 52, "o"], ["t", 146, 81, "8", "b", 36]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 8, 10, 20], "jumps": [[20, 10, "− 10"], [10, 8, "− 2"]], "pts": [[8, "", "b"]]}]
    ]
   }
  },
@@ -289,6 +295,12 @@
     ["Each car has 3. How many students are in 2 cars?", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ask": [6]}]],
     ["2 cars have 6 students. Go on until you get to 21.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]]}]],
     ["So count the jumps of 3 from 0 to 21. Write how many cars.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 9, 21], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "?"}]}],
+    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "21"}]}],
+    [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ask": [6]}],
+    [{"k": "bar", "rows": [{"top": "21 students", "n": [7, 3, "3", "o"], "under": [[0, 6, "7 cars"]]}]}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 9, 12, 15, 18, 21], "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"]]}]
    ]
   }
  },
@@ -322,6 +334,12 @@
     ["Each team has 4. How many children are in 2 teams?", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]], "ask": [8]}]],
     ["2 teams have 8 children. Go on until you get to 28.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]]}]],
     ["So count the jumps of 4 from 0 to 28. Write how many teams.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 28], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "?"}]}],
+    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "28"}]}],
+    [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]], "ask": [8]}],
+    [{"k": "bar", "rows": [{"top": "28 children", "n": [7, 4, "4", "o"], "under": [[0, 6, "7 teams"]]}]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"], [24, 28, "7"]]}]
    ]
   }
  },
@@ -356,7 +374,8 @@
     ["3 × 6 = 18. The packs have 18 stickers.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]],
     ["So circle the bar that matches. Then add the 5 more. Write n.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]]
    ]
-  }
+  },
+  "fill": ["23"]
  },
  "exit-0": {
   "goal": "We find: how many dates are left.",

@@ -371,7 +371,8 @@
     ["Each jump is 1 more. Jump from 6.", {"k": "own", "crop": [-40, -42, 368, 162], "marks": [["t", 264, 69, "?", "b", 30], ["path", "M28 12 Q64.0 -28 100 12 M89 7 L100 12 L99 0", "r"], ["t", 64.0, -22, "1 more", "r", 18], ["path", "M108 12 Q144.0 -28 180 12 M169 7 L180 12 L179 0", "r"], ["t", 144.0, -22, "1 more", "r", 18], ["path", "M188 12 Q224.0 -28 260 12 M249 7 L260 12 L259 0", "r"], ["t", 224.0, -22, "1 more", "r", 18]]}],
     ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 224, 42, 80, 55]]}]
    ]
-  }
+  },
+  "box": ["7"]
  },
  "wedo-3": {
   "goal": "We decide: who finds 5 + 4 the right way?",

@@ -237,7 +237,8 @@
     ["QR 70 is left. That is the same as the first 70. How many more pizzas is that?", {"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}],
     ["So write how many 35s are in 140.", [{"k": "bar", "rows": [{"top": "QR 140", "parts": [[35, "35", "o"], [35, "35", "o"], [70, "70", "w"]], "under": [[0, 1, "2 pizzas"], [2, 2, "?"]]}]}, {"k": "eq", "rows": ["140 ÷ 35 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "4"]
  },
  "ido-2": {
   "goal": "We find: 2 different boxes with a volume of 24 cm³.",
@@ -292,7 +293,8 @@
     ["Cut the rest into parts of 6 too. All the parts are equal.", {"k": "bar", "rows": [{"top": "24", "n": [4, 6, "6", "o"], "shade": 1}]}],
     ["So count the equal parts. Write the shaded part as a fraction.", {"k": "bar", "rows": [{"top": "24", "n": [4, 6, "6", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["1/4"]
  },
  "warm-1": {
   "goal": "We find: 1 fourth of 60.",
@@ -315,7 +317,8 @@
     ["Cut it in half. Each half is 30.", {"k": "bar", "rows": [{"top": "60", "n": [2, 30, "30", "o"]}]}],
     ["So cut each half in half. Now there are 4 equal parts. Write how much 1 part is.", {"k": "bar", "rows": [{"top": "60", "n": [4, 15, ["?", "", "", ""], "o"], "shade": 1, "under": [[0, 0, "1/4"]]}]}]
    ]
-  }
+  },
+  "fill": ["15"]
  },
  "wedo-2": {
   "goal": "We decide: did most students choose swimming?",
@@ -405,7 +408,8 @@
     ["Keep cutting parts of 3 until the bar is full.", {"k": "bar", "rows": [{"top": "24 m²", "n": [8, 3, "3", "o"]}]}],
     ["So count the parts. Write how many packets.", {"k": "bar", "rows": [{"top": "24 m²", "n": [8, 3, "3", "o"], "under": [[0, 7, "? packets"]]}]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-5": {
   "goal": "We decide: is there enough money, and how much is left?",
@@ -468,7 +472,8 @@
     ["The jump after that is 1 more again: + 6.", {"+": 1, "rows": [["cm", "2", "5", "9", "14", "?"]], "top": [[1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"], [4, 5, "+ 6"]]}],
     ["So add 6 to week 4. Write the height in week 5.", [{"k": "tab", "first": true, "head": ["week", "1", "2", "3", "4", "5"], "rows": [["cm", "2", "5", "9", "14", "?"]], "top": [[1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"], [4, 5, "+ 6"]]}, {"k": "eq", "rows": ["14 + 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["20", "20"]
  },
  "youdo-7": {
   "goal": "We find: the bed of 24 m² with the shortest fence.",
@@ -499,7 +504,8 @@
     ["Draw the other beds. 3 × 8 needs 22 m. Add the sides of 4 × 6.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "sides": ["8 m", "3 m", "", ""], "grid": true, "c": "p", "t": "fence 22 m"}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["6 m", "4 m", "", ""], "grid": true, "c": "y", "t": "fence ? m"}]}],
     ["So find the last fence. Then write the sides of the bed with the shortest fence.", {"k": "tab", "head": ["bed", "fence around it"], "rows": [["1 m × 24 m", "50 m"], ["2 m × 12 m", "28 m"], ["3 m × 8 m", "22 m"], ["4 m × 6 m", "?"]]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "wedo-0": {
   "goal": "We find: the fraction of the 24 students who chose football.",
@@ -529,7 +535,8 @@
     ["Football is 12. Cut the bar of 24 into equal parts of 12.", [{"k": "own", "marks": [["path", "M6,62 H422 V120 H6 Z", "y"]], "h": 130, "crop": [0, 0, 428, 122]}, {"k": "bar", "rows": [{"top": "24 students", "n": [2, 12, "12", "o"], "shade": 1}]}]],
     ["So write 1 for the football part on top. Write the number of equal parts under it.", [{"k": "own", "marks": [["path", "M6,62 H422 V120 H6 Z", "y"]], "h": 130, "crop": [0, 0, 428, 122]}, {"k": "bar", "rows": [{"top": "24 students", "n": [2, 12, "12", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}]]
    ]
-  }
+  },
+  "fill": ["1/2"]
  },
  "wedo-1": {
   "goal": "We find: the fraction of the 24 students who chose basketball.",
@@ -559,7 +566,8 @@
     ["Basketball is 6. Cut the bar of 24 into equal parts of 6.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1}]}]],
     ["So write 1 for the basketball part on top. Write the number of equal parts under it.", [{"k": "own", "marks": [["path", "M6,120 H422 V178 H6 Z", "y"]], "h": 160, "crop": [0, 0, 428, 180]}, {"k": "bar", "rows": [{"top": "24 students", "n": [4, 6, "6", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]]
    ]
-  }
+  },
+  "fill": ["1/4"]
  },
  "wedo-3": {
   "goal": "We find: how much taller the tallest seedling is than the shortest.",
@@ -590,7 +598,8 @@
     ["Go from the shortest to the tallest. How many fourths do you jump?", {"k": "own", "marks": [["fill", 0, 20, 540, 16, "w"], ["line", 160, 112, 160, 48, "g"], ["line", 490, 82, 490, 48, "r"], ["arrow", 160, 48, 484, 48], ["t", 380, 50, "?", "r", 26]], "crop": [0, 28, 540, 192]}],
     ["So count the jumps of 1/4 inch. Circle a, b or c.", [{"k": "own", "marks": [["fill", 0, 20, 540, 16, "w"], ["line", 160, 112, 160, 48, "g"], ["line", 490, 82, 490, 48, "r"], ["arrow", 160, 48, 484, 48], ["t", 380, 50, "?", "r", 26]], "h": 190, "crop": [0, 28, 540, 192]}, {"k": "cards", "items": ["a) 1/4 inch", "b) 3/4 inch", "c) 1 1/4 inches"]}]]
    ]
-  }
+  },
+  "fill": ["3/4"]
  },
  "exit-1": {
   "goal": "We find: the fraction that chose red.",

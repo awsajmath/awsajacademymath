@@ -334,3 +334,14 @@ wins over `keep`. cpa.js `keepList` reads it. It works on exit tickets too, whic
   (-1: the type's own picture). For problems where the type shows one still picture beside several different steps. `keep` numbers then point at the new ones.
 - grid `cir`: [[x, y, radius, color]] dots in rows (used by the compare-small `keep` pictures).
 - Pre-K: a PK problem with `keep` in steps-write shows those pictures (cpa.js `pre`); other PK problems have no stages, as before.
+
+## The last step's picture is finished (23 Dec)
+
+On the last written step the words give the answer, so the picture must show it too (cpa.js, `fillLast`). In this order:
+
+- `ringPick`: "So circle No." rings that choice in blue, when it stands once in a box of its own beside another choice. "Circle A, B and C" rings all of them or none.
+- `<q>.box`: what goes in each empty white answer box of the picture, in drawing order (`null`: stays empty).
+- `<q>.fill`: what goes in each "?" of the picture, in order (`null`: stays, `"=(3, 2)"`: replaces the whole text).
+- No `fill`: the player only finishes a whole number sentence that the last step says, or that can be worked out ("4 × 6 = ?").
+
+A `write` picture for the last step (`pic.write`, or `keep` for other types) should hold the numbers themselves; then drop `fill` and `box`. When a last picture changes, its lists no longer fit: a list of the wrong length is ignored. `window.AWSAJ_FILL_OFF = true` switches all of this off for checks.

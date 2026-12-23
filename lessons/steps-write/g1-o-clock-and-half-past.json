@@ -452,6 +452,7 @@
     ["No. It is not at 1 yet.", {"k": "own", "marks": [["ring", 116.0, 26.8, 34, 32]]}],
     ["So write the number the short hand has passed. Write it two times.", [{"k": "own", "h": 220}, {"k": "eq", "rows": ["half past ?", "passed ?"], "size": 28}]]
    ]
-  }
+  },
+  "fill": ["12", "12"]
  }
 }
