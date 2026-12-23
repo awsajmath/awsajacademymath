@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Solve problems with money (US: dollars & cents)",
+  "subtitle": "Solve problems with money (riyals and dirhams)",
   "grade": "G3",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Find the difference between QR 3 and 70 dh and QR 8 and 45 dh.\"",
    "ccss": "2.MD.C.8, 4.MD.A.2",
    "source_lesson": {
-    "title": "Solve problems with money (US: dollars & cents)",
+    "title": "Solve problems with money (riyals and dirhams)",
     "url": "lessons/g3-solve-problems-with-money-us-dollars-cents/",
     "problem": "Exit 1"
    },
@@ -49,7 +49,7 @@
    "read_aloud": "Say: \"Rosie buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?\"",
    "ccss": "2.MD.C.8, 4.MD.A.2",
    "source_lesson": {
-    "title": "Solve problems with money (US: dollars & cents)",
+    "title": "Solve problems with money (riyals and dirhams)",
     "url": "lessons/g3-solve-problems-with-money-us-dollars-cents/",
     "problem": "Exit 2"
    },

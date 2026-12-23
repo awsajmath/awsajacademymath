@@ -1,4 +1,4 @@
-"""Grade 3 · Pounds, tens, ones and pence (site title "Riyals, tens, ones and dirhams"; the WRM step is "Write money
+"""Grade 3 · Riyals, tens, ones and dirhams (site title "Riyals, tens, ones and dirhams"; the WRM step is "Write money
 using decimals").
 Sources: WRM Y4 Summer Block 2 (Money) Step 1 teaching slides, worksheet, answers, true or false, TA pre-teach and
 its Guide D teaching guide (Curriculum Hub). Money is Qatari, not UK or US (Tim, 24 Nov): plain QR notes and plain
@@ -165,7 +165,7 @@ L = dict(
     id="G3_Pounds_tens_ones_and_pence", warm_h=30, check_h=46,
     tools=["coins", "pvchart", "column", "numberline"],
     grade="Grade 3",
-    title="Pounds, tens, ones and pence (US: dollars & cents)",
+    title="Riyals, tens, ones and dirhams",
     ican="I can write an amount of money in riyals and dirhams.",
     ccss="2.MD.C.8",
     wrm="WRM Year 4 · Summer Block 2 · Step 1",
