@@ -15269,7 +15269,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (circ) see[see.length - 1] = { text: `So find ${un} in the list. Circle it.` };
     // the picture of every step
     if (!D) D = kind === 'line' ? maLineD(ownVals()) : kind === 'triangle' ? eqTri ? maTriEq() : maTri(know, name) : kind === 'quadrilateral' ? maQuad(know, name) : null;
-    const kv = iso ? iso.top === 'unknown' ? [iso.b, iso.b] : [iso.top] : know, run = D ? maRun({ D, kind, know: kv, tot, nU: iso ? iso.top === 'unknown' ? 1 : 2 : nU, name, poly, rect, s0: s0Card, baseI, vals: isoV || ownVals() }) : null;
+    const kv = iso ? iso.top === 'unknown' ? [iso.b, iso.b] : [iso.top] : know, run = D ? maqRun({ D, kind, know: kv, tot, nU: iso ? iso.top === 'unknown' ? 1 : 2 : nU, name, poly, rect, s0: s0Card, baseI, vals: isoV || ownVals() }) : null;
     return maDress(quick ? { type: 'missing-angles', kind, make: [], see: [see[0]] } : { type: 'missing-angles', kind, make, see }, run);
   } });
   // a triangle drawn from its angles (the words alone): 2 known angles at the bottom, the unknown at the top
@@ -32010,23 +32010,80 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return svg(W, 220, s);
   }
   // a triangle drawn from its base (b cm) and 2 angles; st: base, p1 (protractor on the left end), l1, p2, l2 (the 2 long lines), top, done, ask
-  function maaTriPic(b, a1, a2, st) {
-    const C = 37, R = 196, B = b * C, X0 = R + 22, T1 = Math.tan(a1 * Math.PI / 180), T2 = Math.tan(a2 * Math.PI / 180), h = B * Math.sin(a1 * Math.PI / 180) * Math.sin(a2 * Math.PI / 180) / Math.sin((a1 + a2) * Math.PI / 180), xa = h / T1;
+  function maaTriPic(b, a1, a2, st, got) {
+    const C = 46 * 8 / Math.max(b, 8), R = 184, B = b * C, X0 = R + 22, T1 = Math.tan(a1 * Math.PI / 180), T2 = Math.tan(a2 * Math.PI / 180), h = B * Math.sin(a1 * Math.PI / 180) * Math.sin(a2 * Math.PI / 180) / Math.sin((a1 + a2) * Math.PI / 180), xa = h / T1;
     const up = Math.max(h + 34, R + 34), Y = up + 8, A = [X0, Y], D = [X0 + B, Y], TP = [X0 + xa, Y - h], ex = (p, k) => [TP[0] + (TP[0] - p[0]) * k, TP[1] + (TP[1] - p[1]) * k], k1 = 26 / Math.hypot(xa, h), k2 = 26 / Math.hypot(B - xa, h), lx = T => Math.max(46, 14 + 28 / Math.abs(T));
     let s = defs, over = '';
-    if (st === 'p1') { const q = maaProt(A, R, 0, 1, { on: true, zero: true, arc: a1 - 3, mark: a1 }); s += q.under; over = q.over; }
-    if (st === 'p2') { const q = maaProt(D, R, 180, -1, { on: true, zero: true, arc: a2 - 3, mark: a2 }); s += q.under; over = q.over; }
+    if (/^p1/.test(st)) { const q = maaProt(A, R, 0, 1, { on: true, zero: true, arc: a1 - 3, mark: a1 }); s += q.under; over = q.over; }
+    if (/^p2/.test(st)) { const q = maaProt(D, R, 180, -1, { on: true, zero: true, arc: a2 - 3, mark: a2 }); s += q.under; over = q.over; }
     if (st === 'base') s += maaRuler(X0, Y, b, C, b);
     if (st === 'done' || st === 'ask') s += `<polygon points="${[A, D, TP].map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="#EAF3FC" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`;
-    else { s += maaLn(A, D); if (st !== 'base' && st !== 'p1') s += maaLn(A, ex(A, k1)); if (st === 'l2' || st === 'top') s += maaLn(D, ex(D, k2)); }
-    if (!/^(base|p1|p2)$/.test(st)) s += txt(+(X0 + lx(T1)).toFixed(1), Y - 15, a1 + '°', { size: 19, fill: INK });
-    if (/^(l2|top|done|ask)$/.test(st)) s += txt(+(X0 + B - lx(T2)).toFixed(1), Y - 15, a2 + '°', { size: 19, fill: INK });
-    if (st !== 'base') s += txt(X0 + B / 2, Y + 24, `${b} cm`, { size: 20, w: 700 });
+    else { s += maaLn(A, D); if (st !== 'base' && st !== 'p1') s += maaLn(A, ex(A, k1)); if (st === 'l2' || st === 'top' || st === 'p2l') s += maaLn(D, ex(D, k2)); }
+    if (!/^(base|p1|p2)$/.test(st)) s += txt(+(X0 + lx(T1)).toFixed(1), Y - 15, a1 + '°', { size: 26, fill: got < 0 ? BLUE : INK });
+    if (/^(l2|top|done|ask)$/.test(st)) s += txt(+(X0 + B - lx(T2)).toFixed(1), Y - 15, a2 + '°', { size: 26, fill: got < 0 ? BLUE : INK });
+    if (st !== 'base') s += txt(X0 + B / 2, Y + 24, `${b} cm`, { size: 26, w: 700 });
     s += over + [A, D].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${RED}"/>`).join('');
     if (st === 'top') s += `<circle cx="${TP[0].toFixed(1)}" cy="${TP[1].toFixed(1)}" r="15" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
-    if (st === 'ask') s += txt(+TP[0].toFixed(1), +(TP[1] + 44).toFixed(1), '?', { size: 30, fill: '#6E4300' });
+    if (got > 0) s += txt(+TP[0].toFixed(1), +(TP[1] + 48).toFixed(1), got + '°', { size: 32, w: 800, fill: BLUE });
+    if (got) s += txt(+TP[0].toFixed(1), +(TP[1] + 48).toFixed(1), got + '°', { size: 32, w: 800, fill: BLUE });
+    if (st === 'ask') s += txt(+TP[0].toFixed(1), +(TP[1] + 46).toFixed(1), '?', { size: 36, fill: '#6E4300' });
     return svg(Math.round(X0 + B + R + 22), Math.round(Y + 56), s);
   }
+  // ---- the measure angle steps (23 Dec): 1 angle in 1 view for every step; the protractor goes on, the 10s are counted along the scale, the angle is written last
+  const maqTx = (p, s, z, c, a) => txt((+p[0]).toFixed(1), (+p[1]).toFixed(1), s, { size: z, w: 800, fill: c || (s === '?' ? GK_ASK : INK), anchor: a || 'middle' }).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" ');
+  const maqAdd = (s, more, dh) => { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(s); return svg(+m[1], +m[2] + (dh || 0), s.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '') + more); };
+  // the places in maaPic's view
+  function maqView(v) {
+    const R = 230, C = 46, L1 = v.cm ? v.cm * C : R + 40, L2 = v.cm2 ? v.cm2 * C : R + 40, P = (t, r) => { const a = (v.base + v.dir * t) * Math.PI / 180; return [r * Math.cos(a), -r * Math.sin(a)]; }, pts = [P(0, L1), P(v.th, Math.max(L2, R + 28)), P(v.th, R + 82)]; for (let t = 0; t <= 180; t += 15) pts.push(P(t, R + 20)); if (v.cm) pts.push([0, 52]);
+    const V = [+(16 - Math.min(...pts.map(p => p[0]))).toFixed(1), +(14 - Math.min(...pts.map(p => p[1]))).toFixed(1)], at = (t, r) => { const p = P(t, r); return [p[0] + V[0], p[1] + V[1]]; }, u = P(90, 9); return { V, R, L1, L2, at, num: t => { const p = at(t, v.dir > 0 ? R - 56 : R - 29); return [p[0] + u[0], p[1] + u[1]]; } }; }
+  const maqBx = (p, r) => [p[0] - r, p[1] - r, 2 * r, 2 * r];
+  // the 10s counted from 0 to the arm (or to the mark)
+  const maqCount = (G, X, th) => { let s = ''; for (let t = 0; t <= th - (th % 10 ? 0 : 0) && t <= th; t += 10) if (t < th) s += G(maqBx(X.num(t), 17)); return s; };
+  const maqSect = (X, v, col, r) => { const a = X.at(0, r), b = X.at(v.th, r); return `<path d="M${X.V.join(' ')}L${a.map(n => n.toFixed(1)).join(' ')}A${r} ${r} 0 0 ${v.dir > 0 ? 0 : 1} ${b.map(n => n.toFixed(1)).join(' ')}Z" fill="#F7B267" fill-opacity=".75" stroke="${col || GOLD}" stroke-width="4"/>`; };
+  function maqRun(D) {
+    const { v, draw: dw, est, ways } = D, X = maqView(v), th = v.th, acute = th < 90;
+    const say = (z, t, last, L, st) => { const m = Object.assign({ arm: !dw, dot: !dw || D.dot0 }, z, { tour: [], chk: '', ruler: false, paper: false, w: '' }), T = x => m.tour.push(x);
+      if (last) { m.fin = true; m.arm = m.dot = true; m.mk = false; m.prot = !dw && !est; m.on = m.prot; m.zero = m.arc = false; if (ways) m.w = 'fin'; const e = /about (\d+° to \d+°)/.exec(t); m.est = e ? e[1] : ''; return m; }
+      if (ways) { if (/^Use a ruler\. Draw \d|^Draw \d lines/.test(t)) { m.w = /dot/.test(t) ? 'line' : 'bare'; return m; } if (/^Mark a dot at one end of each/.test(t)) { m.w = 'line'; return m; } if (/on each line/.test(t)) { m.w = /^Join/.test(t) ? 'both' : 'mark'; return m; } if (/^Join each/.test(t)) { m.w = 'join'; return m; } if (/^So write/.test(t)) { m.w = 'ask'; return m; } m.dot = true; }
+      if (/^Fold/.test(t)) { m.paper = 1; return m; } if (/^Hold (it|a square)/.test(t)) { m.short = est; m.chk = 'q'; T('chk'); return m; } if (/^About how much/.test(t)) { m.short = est; m.chk = 'about'; return m; } if (/arms longer/.test(t)) { m.short = false; T('long'); return m; } m.short = false;
+      if (/^Draw the angle/.test(t)) { T('arms'); return m; } if (/^Check/.test(t)) { m.chk = dw && th === 90 ? 'eq' : 'w'; m.prot = m.mk = false; m.arm = m.dot = m.line = true; T('chk'); return m; }
+      if (dw && /Draw (a|the)( straight)? line|Draw a line/.test(t)) { m.line = true; m.ruler = !!v.cm; T('ln'); } if (/[Mm]ark a (red )?dot|red dot is the vertex/.test(t)) { m.line = m.dot = true; T('dot'); }
+      if (/middle/.test(t)) { m.prot = m.line = m.dot = true; m.mk = false; m.arm = !dw; T('mid'); } if (/0 line/.test(t)) { m.prot = true; T('base'); } if (/[Ff]ind the 0|Which 0/.test(t)) { m.zero = true; T('zero'); } if (/^The protractor has 2 scales|[Uu]se the (blue )?(scale|one)|Use the blue/.test(t)) { m.zero = m.on = true; T('zero'); }
+      if (/[Cc]ount (up )?(in 10s|around|from)/.test(t)) { m.zero = m.on = m.arc = true; T('cnt'); } if (dw && /Mark(?: it| \d)|Make a (small )?mark/.test(t) && !/dot/.test(t.replace(/.*Count/, ''))) { m.mk = true; T('mk'); } if (/Count 5 more/.test(t)) { m.on = m.arc = m.zero = true; T('five'); m.ask = true; } else if (/^Read the number|^So write|^Find the 0 .*Count/.test(t)) m.ask = true;
+      if (/^So write/.test(t)) { T('ask'); if (dw) { m.prot = m.mk = false; m.arm = true; } else { m.prot = m.on = m.zero = m.arc = true; } } if (/protractor away/.test(t)) { m.prot = false; m.mk = true; } if (/Join|Draw from the dot/.test(t)) { m.prot = false; m.arm = true; m.mk = true; T('arm'); } return m; };
+    const draw = (z, L, j, last, st) => { const G = gkTour(), tr = x => z.tour.includes(x); if (z.w) return maqWays2(ways, th, z.w); let late = '', pre = '';
+      const line = z.line || !dw || z.fin, o = { prot: z.prot, on: z.on, zero: z.zero && z.prot, mid: tr('mid') && z.prot, arc: z.arc && z.prot ? Math.max(6, z.mk ? th - 3 : th - 12) : 0, mark: z.mk ? th : 0, arm: z.arm && !z.short && !z.paper, line: line && !z.short && !z.paper, ruler: z.ruler, noDot: !z.dot || z.paper, hide: dw || z.fin ? null : th }, chk = z.chk || z.paper;
+      let s = maaPic(v, o); const lab = th < 40 ? 150 : 98;
+      if (z.short) pre += maaLn(X.V, X.at(0, 150)) + maaLn(X.V, X.at(th, 150)); if (tr('long')) [0, th].forEach(a => { late += maaLn(X.at(a, 150), X.at(a, a ? X.L2 : X.L1), GOLD, 7); });
+      if (tr('arms')) [0, th].forEach(a => { late += maaLn(X.V, X.at(a, a ? X.L2 : X.L1), GOLD, 7); }); if (tr('base')) late += maaLn(X.V, X.at(0, X.L1), GOLD, 7); if (tr('dot')) late += G(maqBx(X.V, 18)); if (tr('mid')) late += G(maqBx(X.V, 21)); if (tr('zero') && !tr('cnt')) late += G(maqBx(X.num(0), 20)); if (tr('ln')) { if (v.cm) { const a = v.base === 180 ? [X.V[0] - X.L1, X.V[1]] : X.V, b = [a[0] + X.L1, a[1]]; late += G([a[0] - 14, a[1] + 20, 28, 28]) + G([b[0] - 14, b[1] + 20, 28, 28]); } }
+      if (tr('cnt')) { late += maqCount(G, X, th); if (z.mk) late += G(maqBx(X.num(th - th % 10), 17)) + (th % 10 ? G(maqBx(X.at(th, X.R - 8), 17)) : ''); } if (tr('five')) late += G(maqBx(X.num(th - 5), 17)) + G(maqBx(X.at(th, X.R - 8), 17)); if (tr('mk')) late += G(maqBx(X.at(th, X.R + 11), 21)); if (tr('arm')) late += maaLn(X.V, X.at(th, X.L2), GOLD, 7);
+      if (chk) { const k = 92, q = [X.V, X.at(0, k), null, X.at(90, k)]; q[2] = [q[1][0] + q[3][0] - X.V[0], q[1][1] + q[3][1] - X.V[1]]; const sq = `<polygon points="${q.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="#FFF6DA" fill-opacity="${z.paper ? 1 : .55}" stroke="${GOLD}" stroke-width="4"/>`, e = X.at(90, 218); if (z.paper) pre += sq + maqTx([(q[0][0] + q[2][0]) / 2, (q[0][1] + q[2][1]) / 2], '90°', 34); else { pre += sq; late += `<line x1="${X.V[0]}" y1="${X.V[1]}" x2="${e[0].toFixed(1)}" y2="${e[1].toFixed(1)}" stroke="${GOLD}" stroke-width="5" stroke-dasharray="11 8"/>` + (z.chk === 'eq' ? '' : maqTx(X.at(Math.abs(th - 90) < 15 ? (acute ? 99 : 81) : 90, 238), '90°', 30, '#6E4300')); const w = { q: ['smaller', 'or bigger?'], about: ['about', 'how much?'], w: [acute ? 'smaller:' : 'bigger:', acute ? 'less than 90°' : 'more than 90°'], eq: ['right', 'angle'] }[z.chk], p = X.at(acute || th === 90 ? 135 : 46, acute || th === 90 ? 165 : 212); w.forEach((x, i) => { late += maqTx([p[0], p[1] + i * 36 - 14], x, 29); }); } }
+      if (z.chk === 'w' || z.chk === 'about') pre += maqSect(X, v, null, 60); if (z.ask && z.prot && !z.fin) { const p = X.at(th, X.R + 60); late += maqTx(p, '?', 42) + (tr('ask') ? G(maqBx(p, 26)) : ''); }
+      if (dw && tr('ask')) { pre += maqSect(X, v, null, 60); const p = X.at(th / 2, lab); late += maqTx(p, '?', 42) + G(maqBx(p, 27)); }
+      if (z.fin) { pre += maqSect(X, v, BLUE, 60); late += maqTx(X.at(th / 2, lab + 6), th + '°', 40, BLUE); if (!dw && !est) { const n = X.num(th - th % 10); if (!(th % 10)) late += `<circle cx="${n[0].toFixed(1)}" cy="${n[1].toFixed(1)}" r="19" fill="none" stroke="${BLUE}" stroke-width="4.5"/>`; } if (z.est) { const p = X.at((th + 180) / 2, 170); late += maqTx([p[0], p[1] - 18], 'estimate:', 28) + maqTx([p[0], p[1] + 18], z.est, 28); }
+        if (v.cm) { const a = X.at(0, X.L1 / 2); late += maqTx([a[0], a[1] + 32], `${v.cm} cm`, 30); if (v.cm2) { const p = X.at(th + 14, X.L2 * .72 + 34); late += maqTx(p, `${v.cm2} cm`, 30); } } }
+      const i = s.indexOf('</defs>') + 7; if (z.prot) return maqAdd(s, pre + late); return maqAdd(s.slice(0, i) + pre + s.slice(i), late); };
+    return { say, draw }; }
+  // the same angle on lines that point different ways
+  function maqWays2(n, d, st) {
+    const G = gkTour(), W = 760, g = W / n, dirs = [0, 125, 235, 60]; let s = defs, late = '', H = 290;
+    for (let i = 0; i < n; i++) { const L = Math.min(190, g * .64), b = dirs[i], u = (t, r) => { const a = (b + t) * Math.PI / 180; return [r * Math.cos(a), -r * Math.sin(a)]; }, R = L * .52, q = [[0, 0], u(0, L), u(d, L)].concat([0, 30, 60, 90, 120, 150, 180].map(t => u(t, R + 3))), bx = [0, 1].map(k => [Math.min(...q.map(p => p[k])), Math.max(...q.map(p => p[k]))]), V = [g * i + g / 2 - (bx[0][0] + bx[0][1]) / 2, H / 2 - (bx[1][0] + bx[1][1]) / 2], at = (t, r) => { const p = u(t, r); return [p[0] + V[0], p[1] + V[1]]; }, dot = st !== 'bare';
+      if (/mark|both/.test(st)) { const a = at(0, R), e = at(180, R); s += `<path d="M${a.map(x => x.toFixed(1)).join(' ')}A${R} ${R} 0 0 0 ${e.map(x => x.toFixed(1)).join(' ')}Z" fill="#EAF3FC" stroke="${INK}" stroke-width="2.4"/>`; for (let t = 0; t <= 180; t += 10) s += maaLn(at(t, R), at(t, R - 9), INK, 1.8); }
+      if (/fin|ask/.test(st)) { const a = at(0, 44), e = at(d, 44); s += `<path d="M${V.map(x => x.toFixed(1)).join(' ')}L${a.map(x => x.toFixed(1)).join(' ')}A44 44 0 0 0 ${e.map(x => x.toFixed(1)).join(' ')}Z" fill="#F7B267" fill-opacity=".75" stroke="${st === 'fin' ? BLUE : GOLD}" stroke-width="4"/>`; }
+      s += maaLn(V, at(0, L)); if (/join|both|fin|ask/.test(st)) s += maaLn(V, at(d, L)); if (/mark|both|join/.test(st)) { const p = at(d, R + 8); late += (st === 'join' ? '' : G(maqBx(p, 22))) + maaLn(at(d, R - 4), at(d, R + 20), RED, 6); if (st !== 'mark') late += G(maqBx(at(d, L * .8), 20)); } if (st === 'ask' || st === 'fin') { const p = at(d / 2, 84); late += maqTx(p, st === 'fin' ? d + '°' : '?', 34, st === 'fin' ? BLUE : null) + (st === 'ask' ? G(maqBx(p, 24)) : ''); }
+      if (dot) late += `<circle cx="${V[0].toFixed(1)}" cy="${V[1].toFixed(1)}" r="8" fill="${RED}"/>`; if (st === 'line') late += G(maqBx(V, 19)); if (st === 'bare') late += G([Math.min(V[0], at(0, L)[0]) - 8, Math.min(V[1], at(0, L)[1]) - 8, Math.abs(V[0] - at(0, L)[0]) + 16, Math.abs(V[1] - at(0, L)[1]) + 16]); }
+    return svg(W, H, s + late); }
+  // the triangle from its base and 2 angles
+  function maqTriRun(D) {
+    const { b, a1, a2, ask } = D, th = 180 - a1 - a2, tv = { base: 180 + a1, dir: 1, th }, C = 46 * 8 / Math.max(b, 8), R = 184, B = b * C, X0 = R + 22, rd = Math.PI / 180, h = B * Math.sin(a1 * rd) * Math.sin(a2 * rd) / Math.sin((a1 + a2) * rd), xa = h / Math.tan(a1 * rd), Y = Math.max(h + 34, R + 34) + 8, TP = [X0 + xa, Y - h], eqH = ask ? 40 : 0, num = (right, t) => { const a = t * rd, r = right ? R - 29 : R - 56, V = right ? [X0 + B, Y] : [X0, Y]; return [V[0] + (right ? -1 : 1) * r * Math.cos(a), V[1] - r * Math.sin(a) - 9]; }, rim = (right, t, r) => { const V = right ? [X0 + B, Y] : [X0, Y]; return [V[0] + (right ? -1 : 1) * r * Math.cos(t * rd), V[1] - r * Math.sin(t * rd)]; };
+    const say = (z, t, last) => { const m = Object.assign({ n: 0 }, z, { tour: '' }); if (last) { m.st = 'done'; m.fin = true; return m; } if (/[Dd]raw the base/.test(t)) { m.st = 'base'; m.tour = 'base'; return m; }
+      if (/top corner\. (Measure|Count)|Measure the angle there/.test(t)) { m.st = 'meas'; return m; } if (/left end/.test(t)) { m.st = /long line/.test(t) ? 'p1l' : 'p1'; m.tour = 'c1'; m.n = 1; return m; } if (/right end/.test(t)) { m.st = /long line/.test(t) ? 'p2l' : 'p2'; m.tour = 'c2'; m.n = 2; return m; }
+      if (/^Draw a long line/.test(t)) { m.st = m.n === 2 ? 'l2' : 'l1'; m.tour = m.st; return m; } if (/cross/.test(t)) { m.st = 'top'; m.tour = 'top'; return m; } if (/^Erase/.test(t)) { m.st = 'done'; m.tour = 'er'; return m; } if (/^Check/.test(t)) { m.st = 'ask'; m.eq = true; m.tour = 'sum'; return m; } if (/^So check/.test(t)) { m.st = 'done'; m.tour = 'lab'; return m; } if (/^So write/.test(t)) { m.st = 'ask'; m.tour = 'ask'; } return m; };
+    const draw = (z) => { const G = gkTour(); let late = ''; if (z.st === 'meas') { const X = maqView(tv), s = maaPic(tv, { prot: true, on: true, zero: true, arm: true, noDot: true, hide: th, arc: Math.max(6, th - 12) }); late = G(maqBx(X.V, 21)) + maqCount(G, X, th) + (th % 10 ? G(maqBx(X.at(th, X.R - 8), 17)) : ''); return maqAdd(s, late + maqTx(X.at(th, X.R + 60), '?', 42)); }
+      const s = maaTriPic(b, a1, a2, z.st, z.fin ? (ask ? th : -1) : 0); if (/^c/.test(z.tour)) { const r = z.tour === 'c2', a = r ? a2 : a1; for (let t = 0; t <= a; t += 10) late += G(maqBx(num(r, t), 15)); if (a % 10) late += G(maqBx(rim(r, a, R - 8), 15)); late += G(maqBx(rim(r, a, R + 11), 19)); }
+      if (z.tour === 'base') late += G([X0 - 14, Y + 20, 28, 28]) + G([X0 + B - 14, Y + 20, 28, 28]); if (/^l[12]$/.test(z.tour)) { const p = z.tour === 'l1' ? [X0, Y] : [X0 + B, Y], k = 26 / Math.hypot(TP[0] - p[0], h); late += maaLn(p, [TP[0] + (TP[0] - p[0]) * k, TP[1] - h * k], GOLD, 7); } if (z.tour === 'top' || z.tour === 'er') late += G(maqBx([TP[0], TP[1] - (z.tour === 'er' ? 8 : 0)], 24)); if (/sum|lab/.test(z.tour)) { late += G(maqBx([X0 + 52, Y - 17], 24)) + G(maqBx([X0 + B - 50, Y - 17], 24)) + (z.tour === 'lab' ? G([X0 + B / 2 - 42, Y + 6, 84, 34]) : ''); }
+      if (z.tour === 'ask' || z.tour === 'sum') late += G(maqBx([TP[0], TP[1] + 46], 22)); if (ask && (z.eq || z.fin)) late += gkEqs([{ l: `180 − ${a1} − ${a2}`, r: z.fin ? String(th) : '?', tour: !z.fin }], X0 + B / 2 - 220, Y + 66, 440, 32, z.fin).s; return maqAdd(s, late, eqH); };
+    return { say, draw }; }
   T.push({ id: 'measure-angles', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
@@ -32036,9 +32093,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // "Draw a 50° angle. Mark 50 on the scale that starts at 0 on the line. 50° is smaller than 90°. The angle is acute / obtuse"
     const pick = /^Draw an? (\d{1,3})° angle\. Mark \1 on the scale that starts at 0 on the line\. \1° is (?:smaller|bigger) than 90°\. The angle is acute ?obtuse\.?$/.exec(w);
     if (!pick && /\b(True|False|Circle|circle|Explain|choose|Choose|says?|wrong|mistake|Which(?! 0)|about|acute|obtuse|reflex|Yes|No)\b/.test(w)) return null;
-    const ret = (kind, make, see) => {
+    const ret = (kind, make, see, RUN) => {
       if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
-      return quick ? { type: 'measure-angles', kind, make: [], see: [see[0]] } : { type: 'measure-angles', kind, make, see }; };
+      return gkDress(quick ? { type: 'measure-angles', kind, make: [], see: [see[0]] } : { type: 'measure-angles', kind, make, see }, RUN); };
     const sideW = (base, dir) => base === 0 ? 'the 0 on the right' : base === 180 ? 'the 0 on the left' : 'the 0 on that arm';
     let m;
     // ---- measure an angle
@@ -32059,10 +32116,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (est) { const cor = S({ corner: true });
         make.unshift({ text: 'Fold a sheet of paper twice to make a square corner: 90°.', pic: S({ arm: false, line: false, corner: true }) }, { text: 'Hold it next to the angle. Estimate the angle.', pic: cor });
         see = [{ text: 'Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?', pic: cor }, { text: 'About how much? Write your estimate.', pic: cor }].concat(see, [{ text: 'So write the angle you measured.', pic: ask }]);
-        return ret('estimate-measure', make, see); }
+        return ret('estimate-measure', make, see, maqRun({ v, est: true })); }
       see.push({ text: 'So write the angle.', pic: ask });
       if (quick) see = [{ text: `Find ${R.prot ? zw : 'the 0 on one arm'}. Count up in 10s from it to the other arm.${near ? ` It is ${acute ? 'smaller' : 'bigger'} than a square corner: ${acute ? 'less' : 'more'} than 90.` : ''}`, pic: ask }];
-      return ret('measure', make, see);
+      return ret('measure', make, see, maqRun({ v }));
     }
     // ---- draw an angle
     // the protractor steps at the vertex, for Make it and See it; o = {side: where the vertex is on the line, cm, cm2, dot: its name}
@@ -32070,7 +32127,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const right = o.side === 'right', v = { base: right ? 180 : 0, dir: right ? -1 : 1, th: d, cm: o.cm, cm2: o.cm2 }, S = q => () => maaPic(v, q), zw = sideW(v.base), dot = o.dot, count = d % 10 ? `${d - 5}, then 5 more to ${d}` : d;
       const line = S({}), mid = S({ prot: true, mid: true }), zero = S({ prot: true, zero: true }), on = S({ prot: true, on: true, zero: true }), mark = S({ prot: true, on: true, zero: true, arc: d - 3, mark: d }), bare = S({ mark: d }), join = S({ arm: true, mark: d }), done = S({ arm: true, ask: 'in' });
       const j = o.cm2 ? `Draw from ${dot} toward the mark with a ruler. Stop at ${o.cm2} cm.` : `Join ${dot} to the mark with a ruler.`;
-      return { line, done, S,
+      return { line, done, S, v,
         make: [{ text: `Put the middle of the protractor on ${dot}.`, pic: mid }, { text: `Lay the 0 line along your line. Find ${zw}.`, pic: zero }, { text: `Count around that scale from 0 to ${count}. Make a mark.`, pic: mark }, { text: j, pic: join }],
         see: [{ text: `Put the middle of the protractor on ${dot}.`, pic: mid }, { text: `Lay its 0 line along the line. Find ${zw}.`, pic: zero }, { text: 'Use the blue scale: it starts at that 0.', pic: on },
           { text: `Count up in 10s to ${count}. Make a small mark there.`, pic: mark }, { text: 'Take the protractor away.', pic: bare }, { text: j, pic: join },
@@ -32089,8 +32146,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const side = L.side || 'left', given = !!L.side && !pick, K = drawKit(d, { side, dot: given ? 'the red dot' : 'the dot' });
       const make = [{ text: 'Use a ruler. Draw a straight line.', pic: K.S({ noDot: true }) }, { text: given ? `Mark a red dot at the ${side} end: the vertex.` : `Mark a dot at the ${side} end: the vertex.`, pic: K.line }].concat(K.make);
       const see = (given ? [{ text: 'The red dot is the vertex.', pic: K.line }] : [{ text: `Draw a straight line with a ruler. Mark a dot at the ${side} end: the vertex.`, pic: K.line }]).concat(K.see, [{ text: `So write ${d}° on the angle.${pick ? ' Circle acute or obtuse.' : ''}`, pic: pick ? K.S({ arm: true, corner: true, ask: 'in' }) : K.done }]);
-      if (quick) return ret('draw', [], [K.qk]);
-      return ret('draw', make, see);
+      const RW = maqRun({ v: K.v, draw: true });
+      if (quick) return ret('draw', [], [K.qk], RW);
+      return ret('draw', make, see, RW);
     }
     if ((m = /^(?:1\. )?Draw a line (\d{1,2}) cm long\. (?:2\. )?(?:At the (left|right) end, draw an? (\d{1,3})° angle|Draw an angle of (\d{1,3})° at one end)\.(?: (?:3\. )?Make the new line (\d{1,2}) cm long\.)?$/.exec(w))) {
       const L0 = +m[1], side = m[2] || 'left', d = +(m[3] || m[4]), len = m[5] ? +m[5] : 0;
@@ -32100,8 +32158,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const K = drawKit(d, { side, cm: L0, cm2: len, dot: 'the dot' }), rl = K.S({ ruler: true, noDot: true }), rd = K.S({ ruler: true });
       const make = [{ text: `Use a ruler. Draw a line from 0 to ${L0} cm.`, pic: rl }, { text: `Mark a dot at the ${side} end: the vertex.`, pic: rd }].concat(K.make);
       const see = [{ text: `Put the 0 of the ruler at the start. Draw a line to ${L0} cm.`, pic: rl }, { text: `Mark a dot at the ${side} end: the vertex.`, pic: rd }].concat(K.see, [{ text: `So write ${d}° on the angle.`, pic: K.done }]);
-      if (quick) return ret('draw-line', [], [see[0]]);
-      return ret('draw-line', make, see);
+      const RW = maqRun({ v: K.v, draw: true });
+      if (quick) return ret('draw-line', [], [see[0]], RW);
+      return ret('draw-line', make, see, RW);
     }
     if ((m = /^Draw ([2-4]) angles of (\d{1,3})°\. Turn each one a different way\.$/.exec(w))) {
       const n = +m[1], d = +m[2]; if (!(d >= 5 && d < 180)) return null;
@@ -32109,7 +32168,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const K = drawKit(d, { side: 'left', dot: 'the dot' }), W = st => () => maaWays(n, d, st);
       const pre = [{ text: `Use a ruler. Draw ${n} lines. Point each one a different way.`, pic: W('bare') }, { text: 'Mark a dot at one end of each line: the vertex.', pic: W('line') }], rest = [{ text: 'Do the same on each line. Turn the protractor with the line.', pic: W('mark') }, { text: 'Join each dot to its mark with a ruler.', pic: W('join') }];
       const s1 = K.see[0], onOne = { text: 'Take 1 line. Put the middle of the protractor on its dot.', pic: s1.pic };
-      return ret('draw', pre.concat([onOne], K.make.slice(1, 3), rest), pre.concat([onOne], K.see.slice(1, 4), rest, [{ text: K.see[6].text, pic: W('join') }, { text: `So write ${d}° on each angle.`, pic: W('join') }]));
+      return ret('draw', pre.concat([onOne], K.make.slice(1, 3), rest), pre.concat([onOne], K.see.slice(1, 4), rest, [{ text: K.see[6].text, pic: W('join') }, { text: `So write ${d}° on each angle.`, pic: W('join') }]), maqRun({ v: K.v, draw: true, ways: n }));
     }
     // ---- draw a triangle from its base and 2 angles
     let tri = null;
@@ -32136,7 +32195,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (tri.ask) { make.push({ text: 'Put the protractor on the top corner. Measure the angle.', pic: top });
         see.push({ text: `Put the protractor on the top corner. Count up from the 0 on one side to the other side.${th % 10 ? ' Then count the small marks.' : ''}`, pic: top }, { text: `Check: the 3 angles of a triangle add to 180°. Work out 180 − ${a1} − ${a2}.`, pic: Q('ask') }, { text: `So write the ${nm}.`, pic: Q('ask') }); }
       else { make.push({ text: 'Erase the extra lines above the top corner.', pic: Q('done') }); see.push({ text: 'Erase the extra lines above the top corner.', pic: Q('done') }, { text: `So check your triangle: write ${a1}°, ${a2}° and ${b} cm on it.`, pic: Q('done') }); }
-      return ret('triangle', make, see);
+      return ret('triangle', make, see, maqTriRun({ b, a1, a2, ask: !!tri.ask }));
     }
     return null;
   } });
