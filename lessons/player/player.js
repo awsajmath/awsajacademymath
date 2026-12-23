@@ -526,10 +526,11 @@
   window.addEventListener('resize', fit); fit();
 
   function secOf(i) { return (slides[i] && slides[i].dataset.sec) || ''; }
-  // answer slides: answers appear one at a time (next / → / click on a question); going back shows them all
+  // answer slides: every answer starts hidden, also when the class comes back to the slide (Tim 23 Dec). They appear one at
+  // a time (next / → / click on a question), or all together with Show answer (magic.js, answer.steps)
   const STEP_SEL = '.aval, .ylist.ans .a';
   function steps() { return [...slides[cur].querySelectorAll(STEP_SEL)]; }
-  function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) h.classList.remove('stephide'); return !!h; }
+  function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) { h.classList.remove('stephide'); syncAns(); } return !!h; }
   // picking a problem: slides with several problems (warm-up, check, You Do, exit) glow yellow on the picked one,
   // and its Guide D note glows too. ↑ / ↓ (or the ▲ ▼ buttons) step through problems with any tool on, pen included.
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
@@ -578,7 +579,7 @@
     if (!probs().length) return d > 0 ? $('next').click() : $('prev').click();
     stepProblem(d);
     // answer slides: moving onto a problem shows its answer
-    const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) a.classList.remove('stephide');
+    const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) { a.classList.remove('stephide'); syncAns(); }
   }
   /* the Short lesson (short.js, Tim 12 Dec): a slide left out of the short path is stepped over by Next, Back and the
      arrows (a jump from Contents still opens it); the count reads "4 / 9" */
@@ -601,9 +602,8 @@
   }
   function show(i) {
     closePop(true);
-    const back = i < cur;
     cur = Math.max(0, Math.min(slides.length - 1, i));
-    steps().forEach(x => x.classList.toggle('stephide', !back));
+    steps().forEach(x => x.classList.add('stephide'));
     slides.forEach((s, k) => s.classList.toggle('on', k === cur));
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = countText();
@@ -1227,7 +1227,7 @@
   function closePop(quiet) {
     if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
-    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); }
+    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) { st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); syncAns(); } }
     popRev = null;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
@@ -1662,7 +1662,7 @@
   // click a question on an answer slide to show just its answer
   slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
     const box = a.closest('.acell, .ccell, li') || a;
-    box.addEventListener('click', () => { if (tool === 'point') a.classList.remove('stephide'); });
+    box.addEventListener('click', () => { if (tool === 'point') { a.classList.remove('stephide'); syncAns(); } });
   }));
   // a picture view closes on a tap outside it (on the slide area around it)
   window.addEventListener('pointerdown', e => {        // window, capture: before A+'s camera takes the tap
@@ -3392,7 +3392,7 @@
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
-    answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
+    answer: { has: ansHas, shown: ansShown, toggle: ansToggle, steps, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
