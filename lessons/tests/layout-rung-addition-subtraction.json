@@ -5,13 +5,14 @@
    "test": true,
    "fail": 0,
    "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
+   "n_crit": 1,
+   "n_crit_all": 1,
    "roles": [
+    "core step",
     "key skill"
    ],
    "items": 6,
-   "warn": 18,
+   "warn": 12,
    "dropped": {},
    "not_used": []
   },
@@ -19,15 +20,14 @@
    "rung": "RUNG.addition-subtraction.K",
    "test": true,
    "fail": 0,
-   "skills": 3,
-   "n_crit": 2,
-   "n_crit_all": 2,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
    "roles": [
-    "key skill",
-    "prerequisite"
+    "key skill"
    ],
-   "items": 6,
-   "warn": 18,
+   "items": 10,
+   "warn": 12,
    "dropped": {},
    "not_used": []
   },
@@ -37,33 +37,27 @@
    "fail": 0,
    "skills": 6,
    "n_crit": 6,
-   "n_crit_all": 14,
+   "n_crit_all": 6,
    "roles": [
     "key skill"
    ],
    "items": 12,
-   "warn": 24,
+   "warn": 30,
    "dropped": {},
-   "not_used": [
-    {
-     "step": "g1-bonds-to-100-tens",
-     "role": "key skill",
-     "why": "only one problem makes an item"
-    }
-   ]
+   "not_used": []
   },
   {
    "rung": "RUNG.addition-subtraction.G2",
    "test": true,
    "fail": 0,
-   "skills": 6,
-   "n_crit": 6,
-   "n_crit_all": 22,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
    "roles": [
     "key skill"
    ],
-   "items": 12,
-   "warn": 18,
+   "items": 10,
+   "warn": 12,
    "dropped": {},
    "not_used": []
   },
@@ -86,14 +80,14 @@
    "rung": "RUNG.addition-subtraction.G4",
    "test": true,
    "fail": 0,
-   "skills": 7,
-   "n_crit": 7,
-   "n_crit_all": 8,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
    "roles": [
     "key skill"
    ],
-   "items": 14,
-   "warn": 27,
+   "items": 8,
+   "warn": 21,
    "dropped": {},
    "not_used": []
   }
@@ -102,92 +96,92 @@
   "RUNG.addition-subtraction.PK rung-pre": {
    "pages": 3,
    "fail": [],
-   "warn": 3
+   "warn": 1
   },
   "RUNG.addition-subtraction.PK rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.addition-subtraction.PK rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.addition-subtraction.K rung-pre": {
    "pages": 3,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.addition-subtraction.K rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.addition-subtraction.K rung-postb": {
-   "pages": 3,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.addition-subtraction.G1 rung-pre": {
-   "pages": 6,
    "fail": [],
    "warn": 3
   },
-  "RUNG.addition-subtraction.G1 rung-post": {
-   "pages": 6,
+  "RUNG.addition-subtraction.PK rung-postb": {
+   "pages": 3,
    "fail": [],
-   "warn": 6
+   "warn": 3
   },
-  "RUNG.addition-subtraction.G1 rung-postb": {
-   "pages": 6,
-   "fail": [],
-   "warn": 10
-  },
-  "RUNG.addition-subtraction.G2 rung-pre": {
-   "pages": 4,
-   "fail": [],
-   "warn": 4
-  },
-  "RUNG.addition-subtraction.G2 rung-post": {
-   "pages": 6,
-   "fail": [],
-   "warn": 5
-  },
-  "RUNG.addition-subtraction.G2 rung-postb": {
+  "RUNG.addition-subtraction.K rung-pre": {
    "pages": 5,
    "fail": [],
    "warn": 3
   },
+  "RUNG.addition-subtraction.K rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.K rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G1 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 8
+  },
+  "RUNG.addition-subtraction.G1 rung-post": {
+   "pages": 6,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.G1 rung-postb": {
+   "pages": 6,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G2 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.G2 rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.G2 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
   "RUNG.addition-subtraction.G3 rung-pre": {
-   "pages": 3,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.addition-subtraction.G3 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 1
-  },
-  "RUNG.addition-subtraction.G3 rung-postb": {
    "pages": 3,
    "fail": [],
    "warn": 5
   },
-  "RUNG.addition-subtraction.G4 rung-pre": {
-   "pages": 4,
+  "RUNG.addition-subtraction.G3 rung-post": {
+   "pages": 2,
    "fail": [],
-   "warn": 7
+   "warn": 0
+  },
+  "RUNG.addition-subtraction.G3 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.addition-subtraction.G4 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
   },
   "RUNG.addition-subtraction.G4 rung-post": {
-   "pages": 4,
+   "pages": 2,
    "fail": [],
-   "warn": 7
+   "warn": 2
   },
   "RUNG.addition-subtraction.G4 rung-postb": {
-   "pages": 4,
+   "pages": 2,
    "fail": [],
-   "warn": 7
+   "warn": 4
   }
  }
 }

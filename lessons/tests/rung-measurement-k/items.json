@@ -69,115 +69,109 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Compare_mass as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.K Step pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Compare_mass as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Compare_mass as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Compare_mass as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Compare_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Compare_mass as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Compare_mass as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Compare_mass as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Compare_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.K Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Compare_capacity as the lesson has it"
      }
     ]
    },
@@ -186,7 +180,7 @@
      "name": "Before",
      "paper": "rung-measurement-k/rung-pre.pdf",
      "key": "rung-measurement-k/rung-pre-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -291,22 +285,26 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
-       "form_prompt": "Circle all the words for the butterfly. Look at the elephant next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle the longer ribbon.",
+       "form_prompt": "Circle the longer ribbon.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "light, small, short",
-       "answer_full": "light, small, short",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "short long heavy light large small",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-3.png",
@@ -315,8 +313,8 @@
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "Name"
+        "problem": "You Do 3",
+        "helper": "lens"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -332,25 +330,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "The crayon is ___ than the pencil. Circle the word.",
-       "form_prompt": "The crayon is ___ than the pencil. Circle the word.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "shorter",
-        "longer"
-       ],
-       "answer": "shorter",
+       "prompt": "Circle all the words for the elephant. Look at the butterfly next to it.",
+       "form_prompt": "Circle all the words for the elephant. Look at the butterfly next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "shorter"
+        "1"
        ],
-       "paper_answer": "shorter",
-       "answer_full": "shorter",
+       "paper_answer": "heavy, large, long",
+       "answer_full": "heavy, large, long",
        "points": 1,
-       "help": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the elephant. Look at the butterfly next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the elephant. Look at the butterfly next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "shorter longer",
+       "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-4.png",
@@ -359,10 +354,10 @@
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "lens"
+        "problem": "You Do 4",
+        "helper": "Name"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
        "step": "k-compare-lengths-and-heights"
@@ -375,25 +370,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "The ball is ___ than the book. Circle the word.",
-       "form_prompt": "The ball is ___ than the book. Circle the word.",
+       "prompt": "How much heavier is the melon?",
+       "form_prompt": "How much heavier is the melon? 7 − 2 = ___ cubes",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "heavier",
-        "lighter"
-       ],
-       "answer": "lighter",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "lighter"
+        "5"
        ],
-       "paper_answer": "lighter",
-       "answer_full": "lighter",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How much heavier is the melon?\" Point to the picture. Read the answer line: \"7 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How much heavier is the melon?\" Point to the picture. Read the answer line: \"7 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "heavier lighter",
+       "answer_line": "7 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-5.png",
@@ -402,7 +394,7 @@
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "scales_ab"
        },
        "how": "as in the lesson, no number to change",
@@ -418,25 +410,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "pear",
-        "apple"
-       ],
-       "answer": "apple",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "apple"
+        "5"
        ],
-       "paper_answer": "the apple",
-       "answer_full": "the apple",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"pear\", \"apple\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"pear\", \"apple\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "pear apple",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-6.png",
@@ -445,11 +434,13 @@
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "scales_ab"
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
+       },
        "skill": 3,
        "step": "k-compare-mass"
       },
@@ -461,36 +452,32 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Circle the container with the greater capacity.",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 7 cups ___ 2 cups",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
        "accept": [
-        "A",
-        "a"
+        ">"
        ],
-       "paper_answer": "A",
-       "answer_full": "A",
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
-       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"7 cups blank 2 cups\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"7 cups blank 2 cups\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "7 cups ___ 2 cups",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "holds_row"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -505,26 +492,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Circle the container with the greater capacity.",
+       "prompt": "Count the cups. Write <, > or =.",
+       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 6",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
        "accept": [
-        "B",
-        "b"
+        "<"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "<",
+       "answer_full": "<",
        "points": 1,
-       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 6\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 6\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "3 ___ 6",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-pre-8.png",
@@ -533,7 +516,7 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
@@ -547,7 +530,7 @@
      "name": "After · Form A",
      "paper": "rung-measurement-k/rung-post.pdf",
      "key": "rung-measurement-k/rung-post-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 8,
      "items": [
       {
@@ -652,26 +635,22 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the taller flower.",
-       "form_prompt": "Circle the taller flower.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
+       "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
+       "form_prompt": "Circle all the words for the butterfly. Look at the elephant next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "B",
-        "b"
+        "1"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "light, small, short",
+       "answer_full": "light, small, short",
        "points": 1,
-       "help": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "short long heavy light large small",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-3.png",
@@ -680,8 +659,8 @@
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "tall"
+        "problem": "Exit ticket 1",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -697,26 +676,25 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the shorter tree.",
-       "form_prompt": "Circle the shorter tree.",
+       "prompt": "The crayon is ___ than the pencil. Circle the word.",
+       "form_prompt": "The crayon is ___ than the pencil. Circle the word.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "A",
-        "B"
+        "shorter",
+        "longer"
        ],
-       "answer": "B",
+       "answer": "shorter",
        "accept": [
-        "B",
-        "b"
+        "shorter"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "shorter",
+       "answer_full": "shorter",
        "points": 1,
-       "help": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The crayon is ___ than the pencil. Circle the word.\" Point to the picture. Read the choices: \"shorter\", \"longer\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A B",
+       "answer_line": "shorter longer",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-4.png",
@@ -725,10 +703,10 @@
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "tall"
+        "problem": "Exit ticket 2",
+        "helper": "lens"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 2,
        "step": "k-compare-lengths-and-heights"
@@ -741,51 +719,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the lighter one.",
-       "form_prompt": "Circle the lighter one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "crayon",
-        "book"
-       ],
-       "answer": "crayon",
-       "accept": [
-        "crayon"
-       ],
-       "paper_answer": "the crayon",
-       "answer_full": "the crayon",
-       "points": 1,
-       "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"crayon\", \"book\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"crayon\", \"book\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "crayon book",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
-       "source_lesson": {
-        "id": "K_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/k-compare-mass/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "scales_ab"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "k-compare-mass"
-      },
-      {
-       "id": "RUNG_measurement_K-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "The can is ___ than the bottle. Circle the word.",
-       "form_prompt": "The can is ___ than the bottle. Circle the word.",
+       "prompt": "The ball is ___ than the book. Circle the word.",
+       "form_prompt": "The ball is ___ than the book. Circle the word.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -799,10 +734,53 @@
        "paper_answer": "lighter",
        "answer_full": "lighter",
        "points": 1,
-       "help": "Say: \"The can is ___ than the bottle. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The can is ___ than the bottle. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "heavier lighter",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-5.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "scales_ab"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "k-compare-mass"
+      },
+      {
+       "id": "RUNG_measurement_K-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "pear",
+        "apple"
+       ],
+       "answer": "apple",
+       "accept": [
+        "apple"
+       ],
+       "paper_answer": "the apple",
+       "answer_full": "the apple",
+       "points": 1,
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"pear\", \"apple\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"pear\", \"apple\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "pear apple",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-post-6.png",
@@ -811,10 +789,10 @@
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": "scales_ab"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 3,
        "step": "k-compare-mass"
@@ -855,7 +833,7 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
@@ -871,8 +849,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the container with the smaller capacity.",
-       "form_prompt": "Circle the container with the smaller capacity.",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -887,8 +865,8 @@
        "paper_answer": "B",
        "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "A B",
        "scoring": "auto",
@@ -899,7 +877,7 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
@@ -913,7 +891,7 @@
      "name": "After · Form B",
      "paper": "rung-measurement-k/rung-postb.pdf",
      "key": "rung-measurement-k/rung-postb-key.pdf",
-     "pages": 4,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -1017,8 +995,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the longer ribbon.",
-       "form_prompt": "Circle the longer ribbon.",
+       "prompt": "Circle the taller flower.",
+       "form_prompt": "Circle the taller flower.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1033,8 +1011,8 @@
        "paper_answer": "B",
        "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller flower.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "A B",
        "scoring": "auto",
@@ -1045,8 +1023,8 @@
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "lens"
+        "problem": "You Do 1",
+        "helper": "tall"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1062,22 +1040,26 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle all the words for the elephant. Look at the butterfly next to it.",
-       "form_prompt": "Circle all the words for the elephant. Look at the butterfly next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle the shorter tree.",
+       "form_prompt": "Circle the shorter tree.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": "heavy, large, long",
-       "answer_full": "heavy, large, long",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Circle all the words for the elephant. Look at the butterfly next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle all the words for the elephant. Look at the butterfly next to it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shorter tree.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "short long heavy light large small",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-4.png",
@@ -1086,8 +1068,8 @@
         "title": "Compare lengths and heights",
         "url": "/lessons/k-compare-lengths-and-heights/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "Name"
+        "problem": "You Do 2",
+        "helper": "tall"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1102,22 +1084,25 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "How much heavier is the melon?",
-       "form_prompt": "How much heavier is the melon? 7 − 2 = ___ cubes",
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
+       "kind": "choice",
+       "choices": [
+        "crayon",
+        "book"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "answer": "crayon",
+       "accept": [
+        "crayon"
+       ],
+       "paper_answer": "the crayon",
+       "answer_full": "the crayon",
        "points": 1,
-       "help": "Say: \"How much heavier is the melon?\" Point to the picture. Read the answer line: \"7 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How much heavier is the melon?\" Point to the picture. Read the answer line: \"7 − 2 = blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"crayon\", \"book\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"crayon\", \"book\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "7 − 2 = ___ cubes",
+       "answer_line": "crayon book",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-5.png",
@@ -1126,10 +1111,10 @@
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "scales_ab"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 3,
        "step": "k-compare-mass"
@@ -1142,8 +1127,8 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "The ball is ___ than the book. Circle the word.",
-       "form_prompt": "The ball is ___ than the book. Circle the word.",
+       "prompt": "The can is ___ than the bottle. Circle the word.",
+       "form_prompt": "The can is ___ than the bottle. Circle the word.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1157,8 +1142,8 @@
        "paper_answer": "lighter",
        "answer_full": "lighter",
        "points": 1,
-       "help": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The ball is ___ than the book. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The can is ___ than the bottle. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The can is ___ than the bottle. Circle the word.\" Point to the picture. Read the choices: \"heavier\", \"lighter\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "heavier lighter",
        "scoring": "auto",
@@ -1169,7 +1154,7 @@
         "title": "Compare mass",
         "url": "/lessons/k-compare-mass/",
         "week": "W00",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": "scales_ab"
        },
        "how": "as in the lesson, no number to change",
@@ -1185,37 +1170,38 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the jug that holds more.",
-       "form_prompt": "Circle the jug that holds more.",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "A: 7 cups",
-        "B: 2 cups"
+        "A",
+        "B"
        ],
-       "answer": "A: 7 cups",
+       "answer": "A",
        "accept": [
-        "A: 7 cups"
+        "A",
+        "a"
        ],
-       "paper_answer": "A: 7 cups",
-       "answer_full": "A: 7 cups. 7 is more than 2.",
+       "paper_answer": "A",
+       "answer_full": "A",
        "points": 1,
-       "help": "Say: \"Circle the jug that holds more.\" Read the choices: \"A: 7 cups\", \"B: 2 cups\".",
-       "read_aloud": "Say: \"Circle the jug that holds more.\" Read the choices: \"A: 7 cups\", \"B: 2 cups\".",
+       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A B",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-7.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "holds_row"
        },
-       "how": "a lesson problem with new numbers",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
        "step": "k-compare-capacity"
@@ -1228,14 +1214,13 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the container with the greatest capacity.",
-       "form_prompt": "Circle the container with the greatest capacity.",
+       "prompt": "Circle the container with the smaller capacity.",
+       "form_prompt": "Circle the container with the smaller capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "A",
-        "B",
-        "C"
+        "B"
        ],
        "answer": "B",
        "accept": [
@@ -1245,10 +1230,10 @@
        "paper_answer": "B",
        "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Circle the container with the greatest capacity.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the container with the greatest capacity.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the container with the smaller capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-k/img/RUNG_measurement_K-rung-postb-8.png",
@@ -1257,7 +1242,7 @@
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "week": "W00",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",

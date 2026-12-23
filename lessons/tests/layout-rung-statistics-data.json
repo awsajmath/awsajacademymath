@@ -1,6 +1,37 @@
 {
  "gate": [
   {
+   "rung": "RUNG.statistics-data.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 1,
+   "n_crit": 0,
+   "n_crit_all": 0,
+   "roles": [
+    "core step"
+   ],
+   "items": 2,
+   "warn": 6,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.K",
+   "test": true,
+   "fail": 0,
+   "skills": 2,
+   "n_crit": 1,
+   "n_crit_all": 1,
+   "roles": [
+    "earlier step",
+    "key skill"
+   ],
+   "items": 4,
+   "warn": 12,
+   "dropped": {},
+   "not_used": []
+  },
+  {
    "rung": "RUNG.statistics-data.G1",
    "test": true,
    "fail": 0,
@@ -20,13 +51,14 @@
    "test": true,
    "fail": 0,
    "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
    "roles": [
+    "core step",
     "key skill"
    ],
    "items": 6,
-   "warn": 18,
+   "warn": 12,
    "dropped": {},
    "not_used": []
   },
@@ -34,14 +66,14 @@
    "rung": "RUNG.statistics-data.G3",
    "test": true,
    "fail": 0,
-   "skills": 3,
-   "n_crit": 3,
-   "n_crit_all": 3,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
    "roles": [
     "key skill"
    ],
-   "items": 6,
-   "warn": 15,
+   "items": 8,
+   "warn": 34,
    "dropped": {},
    "not_used": []
   },
@@ -56,7 +88,7 @@
     "key skill"
    ],
    "items": 6,
-   "warn": 18,
+   "warn": 28,
    "dropped": {},
    "not_used": []
   },
@@ -65,89 +97,118 @@
    "test": true,
    "fail": 0,
    "skills": 3,
-   "n_crit": 1,
-   "n_crit_all": 1,
+   "n_crit": 2,
+   "n_crit_all": 2,
    "roles": [
     "core step",
-    "key skill",
-    "step on this rung"
+    "key skill"
    ],
    "items": 6,
-   "warn": 21,
+   "warn": 30,
    "dropped": {},
    "not_used": []
   }
  ],
  "layout": {
+  "RUNG.statistics-data.PK rung-pre": {
+   "pages": 1,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.PK rung-post": {
+   "pages": 1,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.PK rung-postb": {
+   "pages": 1,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.K rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.K rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.K rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
   "RUNG.statistics-data.G1 rung-pre": {
    "pages": 2,
    "fail": [],
-   "warn": 1
+   "warn": 0
   },
   "RUNG.statistics-data.G1 rung-post": {
    "pages": 2,
    "fail": [],
-   "warn": 4
+   "warn": 1
   },
   "RUNG.statistics-data.G1 rung-postb": {
    "pages": 2,
    "fail": [],
-   "warn": 0
+   "warn": 4
   },
   "RUNG.statistics-data.G2 rung-pre": {
-   "pages": 3,
+   "pages": 2,
    "fail": [],
-   "warn": 3
+   "warn": 0
   },
   "RUNG.statistics-data.G2 rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G2 rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G3 rung-pre": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G3 rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G3 rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G4 rung-pre": {
    "pages": 3,
    "fail": [],
    "warn": 1
   },
-  "RUNG.statistics-data.G4 rung-post": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G4 rung-postb": {
-   "pages": 2,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.statistics-data.G5 rung-pre": {
+  "RUNG.statistics-data.G2 rung-postb": {
    "pages": 2,
    "fail": [],
    "warn": 0
   },
-  "RUNG.statistics-data.G5 rung-post": {
+  "RUNG.statistics-data.G3 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.statistics-data.G3 rung-post": {
    "pages": 2,
    "fail": [],
-   "warn": 4
+   "warn": 0
+  },
+  "RUNG.statistics-data.G3 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.statistics-data.G4 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.G4 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.statistics-data.G4 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.statistics-data.G5 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.statistics-data.G5 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
   },
   "RUNG.statistics-data.G5 rung-postb": {
    "pages": 2,

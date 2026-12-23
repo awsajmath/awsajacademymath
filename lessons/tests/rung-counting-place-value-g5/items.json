@@ -60,7 +60,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
@@ -78,13 +78,19 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+      "msg": "no number to change: You Do 10 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G5 Step pre 4",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -102,19 +108,13 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step post 4",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+      "msg": "no number to change: You Do 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -131,32 +131,14 @@
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step postb 3",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb 4",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+      "msg": "no number to change: You Do 4 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.G5 Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.G5 Step postb",
-      "rule": "coverage",
-      "msg": "5.NBT.A.1: the other form tests it; this form tests the same lessons"
+      "msg": "no number to change: You Do 9 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      }
     ]
    },
@@ -262,32 +244,32 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1",
-       "prompt": "Write 2,615,307 in words.",
-       "form_prompt": "Write 2,615,307 in words.",
+       "prompt": "Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”.",
+       "form_prompt": "Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”. 505 is one ___ part.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "two million, six hundred fifteen thousand, three hundred seven",
+       "answer": "thousands",
        "accept": [
-        "two million, six hundred fifteen thousand, three hundred seven"
+        "thousands"
        ],
-       "paper_answer": "two million, six hundred fifteen thousand, three hundred seven",
-       "answer_full": "two million, six hundred fifteen thousand, three hundred seven",
+       "paper_answer": "thousands",
+       "answer_full": "thousands. The three digits between the commas make one number: five hundred five thousand.",
        "points": 1,
-       "help": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”.\" Read the answer line: \"505 is one blank part.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”.\" Read the answer line: \"505 is one blank part.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "505 is one ___ part.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "pwl"
+        "problem": "You Do 10",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -298,38 +280,37 @@
        "id": "RUNG_counting-place-value_G5-rung-pre-4",
        "n": 4,
        "ccss": [
-        "5.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
-       "form_prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
+       "prompt": "Write 3,704,215 in expanded form.",
+       "form_prompt": "Write 3,704,215 in expanded form.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2,083,012; 500,000",
+       "answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
        "accept": [
-        "2,083,012; 500,000",
-        "2083012; 500000",
-        "2,083,012, 500,000"
+        "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+        "3000000 + 700000 + 4000 + 200 + 10 + 5"
        ],
-       "paper_answer": "500,000",
-       "answer_full": "2,083,012; 500,000",
+       "paper_answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "answer_full": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
        "points": 1,
-       "help": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Digits: ___ Half a million: ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-pre-4.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "Subscript"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -529,33 +510,32 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.1",
-       "prompt": "Write in digits.",
-       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
+       "prompt": "Write 2,615,307 in words.",
+       "form_prompt": "Write 2,615,307 in words.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4,200,060",
+       "answer": "two million, six hundred fifteen thousand, three hundred seven",
        "accept": [
-        "4,200,060",
-        "4200060"
+        "two million, six hundred fifteen thousand, three hundred seven"
        ],
-       "paper_answer": "4,200,060",
-       "answer_full": "4,200,060",
+       "paper_answer": "two million, six hundred fifteen thousand, three hundred seven",
+       "answer_full": "two million, six hundred fifteen thousand, three hundred seven",
        "points": 1,
-       "help": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "four million, two hundred thousand, sixty ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pwl"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -566,37 +546,38 @@
        "id": "RUNG_counting-place-value_G5-rung-post-4",
        "n": 4,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Write 3,704,215 in expanded form.",
-       "form_prompt": "Write 3,704,215 in expanded form.",
-       "form": "as on paper",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
+       "form_prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "answer": "2,083,012; 500,000",
        "accept": [
-        "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
-        "3000000 + 700000 + 4000 + 200 + 10 + 5"
+        "2,083,012; 500,000",
+        "2083012; 500000",
+        "2,083,012, 500,000"
        ],
-       "paper_answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
-       "answer_full": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "paper_answer": "500,000",
+       "answer_full": "2,083,012; 500,000",
        "points": 1,
-       "help": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Read the answer line: \"Digits: blank Half a million: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Digits: ___ Half a million: ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-post-4.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "Subscript"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -792,35 +773,36 @@
        "id": "RUNG_counting-place-value_G5-rung-postb-3",
        "n": 3,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Write 4,505,604 in words.",
-       "form_prompt": "Write 4,505,604 in words.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write in digits.",
+       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "four million, five hundred five thousand, six hundred four",
+       "answer": "4,200,060",
        "accept": [
-        "four million, five hundred five thousand, six hundred four"
+        "4,200,060",
+        "4200060"
        ],
-       "paper_answer": "four million, five hundred five thousand, six hundred four",
-       "answer_full": "four million, five hundred five thousand, six hundred four",
+       "paper_answer": "4,200,060",
+       "answer_full": "4,200,060",
        "points": 1,
-       "help": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "four million, two hundred thousand, sixty ___",
        "scoring": "auto",
        "picture": false,
-       "image": null,
+       "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-3.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -832,34 +814,28 @@
        "id": "RUNG_counting-place-value_G5-rung-postb-4",
        "n": 4,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Which is six million, thirteen thousand, thirty? Circle.",
-       "form_prompt": "Which is six million, thirteen thousand, thirty? Circle.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.",
+       "form_prompt": "Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number. True False ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 6,130,030",
-        "b) 6,013,030",
-        "c) 6,013,300",
-        "d) 6,300,013"
-       ],
-       "answer": "b) 6,013,030",
+       "kind": "text",
+       "choices": [],
+       "answer": "False: 1,070,012",
        "accept": [
-        "b) 6,013,030",
-        "b) 6013030",
-        "b",
-        "6,013,030"
+        "False: 1,070,012",
+        "False: 1070012",
+        "false: 1,070,012"
        ],
-       "paper_answer": "b) 6,013,030",
-       "answer_full": "b) 6,013,030",
+       "paper_answer": "False: 1,070,012",
+       "answer_full": "False: 1,070,012. Seventy thousand is 070 in the thousands part.",
        "points": 1,
-       "help": "Say: \"Which is six million, thirteen thousand, thirty? Circle.\" Read the choices: \"a) 6,130,030\", \"b) 6,013,030\", \"c) 6,013,300\", \"d) 6,300,013\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which is six million, thirteen thousand, thirty? Circle.\" Read the choices: \"a) 6,130,030\", \"b) 6,013,030\", \"c) 6,013,300\", \"d) 6,300,013\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.\" Read the answer line: \"True False blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.\" Read the answer line: \"True False blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 6,130,030 b) 6,013,030 c) 6,013,300 d) 6,300,013",
+       "answer_line": "True False ___",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-counting-place-value-g5/img/RUNG_counting-place-value_G5-rung-postb-4.png",
@@ -868,7 +844,7 @@
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
         "week": "W00",
-        "problem": "You Do 6",
+        "problem": "You Do 9",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

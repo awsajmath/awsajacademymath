@@ -39,15 +39,6 @@
      "tested": true
     },
     {
-     "id": "PK_Composition_of_1_5",
-     "title": "Composition of 1 - 5",
-     "week": "W00",
-     "codes": [
-      "K.OA.A.3"
-     ],
-     "tested": true
-    },
-    {
      "id": "PK_Compare_numbers_to_10",
      "title": "Compare numbers to 10",
      "week": "W00",
@@ -70,115 +61,79 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Find_4_and_5 as the lesson has it"
+      "msg": "no number to change: You Do 7 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Find_4_and_5 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step pre 3",
+      "where": "RUNG.counting-place-value.PK Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_1_5 as the lesson has it"
+      "msg": "no number to change: You Do 6 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_1_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step pre 7",
+      "where": "RUNG.counting-place-value.PK Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Find_4_and_5 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of PK_Find_4_and_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Composition_of_1_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Composition_of_1_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Find_4_and_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step postb 2",
-      "rule": "numbers",
       "msg": "no number to change: You Do 4 of PK_Find_4_and_5 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step postb 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Composition_of_1_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step postb 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Composition_of_1_5 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step postb 7",
+      "where": "RUNG.counting-place-value.PK Step post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.PK Step postb 8",
+      "where": "RUNG.counting-place-value.PK Step post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of PK_Find_4_and_5 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of PK_Find_4_and_5 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.PK Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
      }
     ]
    },
@@ -187,11 +142,271 @@
      "name": "Before",
      "paper": "rung-counting-place-value-pk/rung-pre.pdf",
      "key": "rung-counting-place-value-pk/rung-pre-key.pdf",
-     "pages": 4,
-     "minutes": 10,
+     "pages": 3,
+     "minutes": 7,
      "items": [
       {
        "id": "RUNG_counting-place-value_PK-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
+       "prompt": "Draw the same number of dots as the dice.",
+       "form_prompt": "Draw the same number of dots as the dice. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 dots",
+       "answer_full": "4 dots",
+       "points": 1,
+       "help": "Say: \"Draw the same number of dots as the dice.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same number of dots as the dice.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-find-4-and-5"
+      },
+      {
+       "id": "RUNG_counting-place-value_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-find-4-and-5"
+      },
+      {
+       "id": "RUNG_counting-place-value_PK-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 8 is more than 5",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "9": "8"
+       },
+       "skill": 2,
+       "step": "pk-compare-numbers-to-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6 · K.CC.C.7",
+       "prompt": "Circle the ten frame with fewer.",
+       "form_prompt": "Circle the ten frame with fewer. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom ten frame",
+       "answer_full": "the bottom ten frame (9)",
+       "points": 1,
+       "help": "Say: \"Circle the ten frame with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frame with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9"
+       },
+       "skill": 2,
+       "step": "pk-compare-numbers-to-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_PK-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.NBT.A.1",
+       "prompt": "Draw counters to show 18.",
+       "form_prompt": "Draw counters to show 18. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "10 counters in the first frame and 8 in the second",
+       "answer_full": "10 counters in the first frame and 8 in the second",
+       "points": 1,
+       "help": "Say: \"Draw counters to show 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw counters to show 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-build-numbers-beyond-10-14-20"
+      },
+      {
+       "id": "RUNG_counting-place-value_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5 · K.NBT.A.1",
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "points": 1,
+       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-build-numbers-beyond-10-14-20"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-counting-place-value-pk/rung-post.pdf",
+     "key": "rung-counting-place-value-pk/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_counting-place-value_PK-rung-post-1",
        "n": 1,
        "ccss": [
         "K.CC.B.4",
@@ -217,7 +432,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Find_4_and_5",
         "title": "Find 4 and 5",
@@ -232,7 +447,7 @@
        "step": "pk-find-4-and-5"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-pre-2",
+       "id": "RUNG_counting-place-value_PK-rung-post-2",
        "n": 2,
        "ccss": [
         "K.CC.B.4",
@@ -258,7 +473,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Find_4_and_5",
         "title": "Find 4 and 5",
@@ -273,90 +488,8 @@
        "step": "pk-find-4-and-5"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-pre-3",
+       "id": "RUNG_counting-place-value_PK-rung-post-3",
        "n": 3,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4",
-        "four",
-        "4 beanbags"
-       ],
-       "paper_answer": "4. “1 is a part and 4 is a part",
-       "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
-       "points": 1,
-       "help": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-3.png",
-       "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-composition-of-1-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Count the beanbags outside. Circle the number.",
-       "form_prompt": "Count the beanbags outside. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1",
-       "points": 1,
-       "help": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-4.png",
-       "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-composition-of-1-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-pre-5",
-       "n": 5,
        "ccss": [
         "K.CC.C.6",
         "K.CC.C.7"
@@ -373,7 +506,7 @@
         "1"
        ],
        "paper_answer": "the balls",
-       "answer_full": "the balls (top row): 8 is more than 5",
+       "answer_full": "the balls (top row): 7 is more than 4",
        "points": 1,
        "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -381,7 +514,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -392,15 +525,15 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "6": "5",
-        "9": "8"
+        "6": "4",
+        "9": "7"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "pk-compare-numbers-to-10"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_PK-rung-post-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.6",
         "K.CC.C.7"
@@ -417,7 +550,7 @@
         "bottom"
        ],
        "paper_answer": "the bottom ten frame",
-       "answer_full": "the bottom ten frame (9)",
+       "answer_full": "the bottom ten frame (8)",
        "points": 1,
        "help": "Say: \"Circle the ten frame with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the ten frame with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -425,7 +558,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -436,14 +569,14 @@
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "9"
+        "7": "8"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "pk-compare-numbers-to-10"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_counting-place-value_PK-rung-post-5",
+       "n": 5,
        "ccss": [
         "K.CC.B.5",
         "K.NBT.A.1"
@@ -468,7 +601,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -479,12 +612,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "pk-build-numbers-beyond-10-14-20"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_counting-place-value_PK-rung-post-6",
+       "n": 6,
        "ccss": [
         "K.CC.B.5",
         "K.NBT.A.1"
@@ -509,7 +642,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
@@ -520,20 +653,20 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "pk-build-numbers-beyond-10-14-20"
       }
      ]
     },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-counting-place-value-pk/rung-post.pdf",
-     "key": "rung-counting-place-value-pk/rung-post-key.pdf",
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-counting-place-value-pk/rung-postb.pdf",
+     "key": "rung-counting-place-value-pk/rung-postb-key.pdf",
      "pages": 2,
-     "minutes": 10,
+     "minutes": 7,
      "items": [
       {
-       "id": "RUNG_counting-place-value_PK-rung-post-1",
+       "id": "RUNG_counting-place-value_PK-rung-postb-1",
        "n": 1,
        "ccss": [
         "K.CC.B.4",
@@ -559,7 +692,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-1.png",
        "source_lesson": {
         "id": "PK_Find_4_and_5",
         "title": "Find 4 and 5",
@@ -574,7 +707,7 @@
        "step": "pk-find-4-and-5"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-post-2",
+       "id": "RUNG_counting-place-value_PK-rung-postb-2",
        "n": 2,
        "ccss": [
         "K.CC.B.4",
@@ -600,7 +733,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-2.png",
        "source_lesson": {
         "id": "PK_Find_4_and_5",
         "title": "Find 4 and 5",
@@ -615,430 +748,8 @@
        "step": "pk-find-4-and-5"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Count all the beanbags. Circle the number.",
-       "form_prompt": "Count all the beanbags. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-3.png",
-       "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-composition-of-1-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "The whole is 4. Color 2 parts.",
-       "form_prompt": "The whole is 4. Color 2 parts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "any 2 parts of 4 in 2 colors, e.g",
-       "answer_full": "any 2 parts of 4 in 2 colors, e.g. 1 and 3 or 2 and 2",
-       "points": 1,
-       "help": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-4.png",
-       "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "train"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-composition-of-1-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.CC.C.7",
-       "prompt": "Circle the group with more.",
-       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the balls",
-       "answer_full": "the balls (top row): 7 is more than 4",
-       "points": 1,
-       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-5.png",
-       "source_lesson": {
-        "id": "PK_Compare_numbers_to_10",
-        "title": "Compare numbers to 10",
-        "url": "/lessons/pk-compare-numbers-to-10/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "9": "7"
-       },
-       "skill": 3,
-       "step": "pk-compare-numbers-to-10"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.C.6 · K.CC.C.7",
-       "prompt": "Circle the ten frame with fewer.",
-       "form_prompt": "Circle the ten frame with fewer. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "bottom",
-       "accept": [
-        "bottom"
-       ],
-       "paper_answer": "the bottom ten frame",
-       "answer_full": "the bottom ten frame (8)",
-       "points": 1,
-       "help": "Say: \"Circle the ten frame with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the ten frame with fewer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-6.png",
-       "source_lesson": {
-        "id": "PK_Compare_numbers_to_10",
-        "title": "Compare numbers to 10",
-        "url": "/lessons/pk-compare-numbers-to-10/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "_w"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8"
-       },
-       "skill": 3,
-       "step": "pk-compare-numbers-to-10"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "K.CC.B.5",
-        "K.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.5 · K.NBT.A.1",
-       "prompt": "Color 10 cubes yellow. Color 9 cubes blue.",
-       "form_prompt": "Color 10 cubes yellow. Color 9 cubes blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the first row of 10 yellow and 9 blue: 19",
-       "answer_full": "the first row of 10 yellow and 9 blue: 19",
-       "points": 1,
-       "help": "Say: \"Color 10 cubes yellow. Color 9 cubes blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 10 cubes yellow. Color 9 cubes blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-7.png",
-       "source_lesson": {
-        "id": "PK_Build_numbers_beyond_10_14_20",
-        "title": "Build numbers beyond 10 (14-20)",
-        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "pk-build-numbers-beyond-10-14-20"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "K.CC.B.5",
-        "K.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.5 · K.NBT.A.1",
-       "prompt": "Match each picture to its number.",
-       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10 and 9 to 19; 10 and 4 to 14",
-       "answer_full": "10 and 9 to 19; 10 and 4 to 14",
-       "points": 1,
-       "help": "Say: \"Match each picture to its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Match each picture to its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-post-8.png",
-       "source_lesson": {
-        "id": "PK_Build_numbers_beyond_10_14_20",
-        "title": "Build numbers beyond 10 (14-20)",
-        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
-        "week": "W00",
-        "problem": "You Do 5",
-        "helper": "match"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "pk-build-numbers-beyond-10-14-20"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-counting-place-value-pk/rung-postb.pdf",
-     "key": "rung-counting-place-value-pk/rung-postb-key.pdf",
-     "pages": 4,
-     "minutes": 10,
-     "items": [
-      {
-       "id": "RUNG_counting-place-value_PK-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "Count the cookies out loud. How many?",
-       "form_prompt": "Count the cookies out loud. How many?",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5 (touches each cookie once and says “5 in all”)",
-       "points": 1,
-       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-1.png",
-       "source_lesson": {
-        "id": "PK_Find_4_and_5",
-        "title": "Find 4 and 5",
-        "url": "/lessons/pk-find-4-and-5/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "line_of"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-find-4-and-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.4",
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4 · K.CC.B.5",
-       "prompt": "How many ducks? Circle the number.",
-       "form_prompt": "How many ducks? Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-2.png",
-       "source_lesson": {
-        "id": "PK_Find_4_and_5",
-        "title": "Find 4 and 5",
-        "url": "/lessons/pk-find-4-and-5/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-find-4-and-5"
-      },
-      {
        "id": "RUNG_counting-place-value_PK-rung-postb-3",
        "n": 3,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "5 beanbags. 1 is inside. How many are outside? Circle the number.",
-       "form_prompt": "5 beanbags. 1 is inside. How many are outside? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4",
-        "four",
-        "4 beanbags"
-       ],
-       "paper_answer": "4. “1 is a part and 4 is a part",
-       "answer_full": "4. “1 is a part and 4 is a part. The whole is 5.”",
-       "points": 1,
-       "help": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"5 beanbags. 1 is inside. How many are outside? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-3.png",
-       "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-composition-of-1-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.3",
-       "prompt": "Count the beanbags outside. Circle the number.",
-       "form_prompt": "Count the beanbags outside. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1",
-       "points": 1,
-       "help": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the beanbags outside. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-4.png",
-       "source_lesson": {
-        "id": "PK_Composition_of_1_5",
-        "title": "Composition of 1 - 5",
-        "url": "/lessons/pk-composition-of-1-5/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-composition-of-1-5"
-      },
-      {
-       "id": "RUNG_counting-place-value_PK-rung-postb-5",
-       "n": 5,
        "ccss": [
         "K.CC.C.6",
         "K.CC.C.7"
@@ -1063,7 +774,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-3.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1077,12 +788,12 @@
         "6": "4",
         "9": "8"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "pk-compare-numbers-to-10"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-postb-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_PK-rung-postb-4",
+       "n": 4,
        "ccss": [
         "K.CC.C.6",
         "K.CC.C.7"
@@ -1107,7 +818,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-4.png",
        "source_lesson": {
         "id": "PK_Compare_numbers_to_10",
         "title": "Compare numbers to 10",
@@ -1120,20 +831,20 @@
        "numbers_changed": {
         "7": "6"
        },
-       "skill": 3,
+       "skill": 2,
        "step": "pk-compare-numbers-to-10"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-postb-7",
-       "n": 7,
+       "id": "RUNG_counting-place-value_PK-rung-postb-5",
+       "n": 5,
        "ccss": [
         "K.CC.B.5",
         "K.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "K.CC.B.5 · K.NBT.A.1",
-       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
-       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color 10 cubes yellow. Color 9 cubes blue.",
+       "form_prompt": "Color 10 cubes yellow. Color 9 cubes blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1141,68 +852,68 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
-       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "paper_answer": "the first row of 10 yellow and 9 blue: 19",
+       "answer_full": "the first row of 10 yellow and 9 blue: 19",
        "points": 1,
-       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color 10 cubes yellow. Color 9 cubes blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 10 cubes yellow. Color 9 cubes blue.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-7.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-5.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
         "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "pk-build-numbers-beyond-10-14-20"
       },
       {
-       "id": "RUNG_counting-place-value_PK-rung-postb-8",
-       "n": 8,
+       "id": "RUNG_counting-place-value_PK-rung-postb-6",
+       "n": 6,
        "ccss": [
         "K.CC.B.5",
         "K.NBT.A.1"
        ],
        "review": false,
        "ccss_label": "K.CC.B.5 · K.NBT.A.1",
-       "prompt": "Count the cubes. Circle the number.",
-       "form_prompt": "Count the cubes. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Match each picture to its number.",
+       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "15",
+       "answer": "1",
        "accept": [
-        "15"
+        "1"
        ],
-       "paper_answer": "15",
-       "answer_full": "15",
+       "paper_answer": "10 and 9 to 19; 10 and 4 to 14",
+       "answer_full": "10 and 9 to 19; 10 and 4 to 14",
        "points": 1,
-       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Match each picture to its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each picture to its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-pk/img/RUNG_counting-place-value_PK-rung-postb-6.png",
        "source_lesson": {
         "id": "PK_Build_numbers_beyond_10_14_20",
         "title": "Build numbers beyond 10 (14-20)",
         "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 3,
        "step": "pk-build-numbers-beyond-10-14-20"
       }
      ]
@@ -1231,16 +942,6 @@
   },
   {
    "skill": 2,
-   "step": "pk-composition-of-1-5",
-   "title": "Composition of 1 - 5",
-   "ccss": "K.OA.A.3",
-   "role": "key skill",
-   "lessons": [
-    "PK_Composition_of_1_5"
-   ]
-  },
-  {
-   "skill": 3,
    "step": "pk-compare-numbers-to-10",
    "title": "Compare numbers to 10",
    "ccss": "K.CC.C.6, K.CC.C.7",
@@ -1250,7 +951,7 @@
    ]
   },
   {
-   "skill": 4,
+   "skill": 3,
    "step": "pk-build-numbers-beyond-10-14-20",
    "title": "Build numbers beyond 10 (14-20)",
    "ccss": "K.CC.B.5, K.NBT.A.1",
