@@ -107,7 +107,8 @@
    "5 is more than 2.",
    "Write the sign >."
   ],
-  "answer": "QR 5 and 67 dh > QR 2 and 67 dh."
+  "answer": "QR 5 and 67 dh > QR 2 and 67 dh.",
+  "keep": [1, {"k": "gk", "p": [["col", ["mon", ["n1", "n1", "n1", "n1", "n1"]], ["mon", ["n1", "n1"]]]]}, 2, 3]
  },
  "pre-2": {
   "goal": "We find: the riyal note.",
@@ -121,7 +122,8 @@
    "QR 5 is a note.",
    "5 dh is a coin."
   ],
-  "answer": "The riyal note is QR 5."
+  "answer": "The riyal note is QR 5.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "riyals"}], ["mon", ["c5"], {"lab": "dirhams"}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "paper note"}], ["mon", ["c5"], {"lab": "coin"}], {"gap": 40}]]}, {"k": "cards", "items": [["QR 5", "paper note"], ["5 dh", "coin"]]}]
  },
  "wedo-1": {
   "goal": "We find: <, > or = for the two amounts.",
@@ -188,7 +190,8 @@
    "QR 1 is 100 dh.",
    "Circle 60 dh and QR 1."
   ],
-  "answer": "60 dh and QR 1 are more than 50 dh."
+  "answer": "60 dh and QR 1 are more than 50 dh.",
+  "keep": [0, 1, 2, 3, {"k": "cards", "items": [["25 dh", "less"], ["60 dh", "more"], ["QR 1", "100 dh: more"], ["45 dh", "less"]], "w": 4}]
  },
  "youdo-2": {
   "goal": "We find: <, > or = for 35 dh and 53 dh.",
@@ -220,7 +223,8 @@
    "Then look at the dirhams.",
    "d) is the greatest."
   ],
-  "answer": "d) QR 5 and 20 dh is the greatest amount."
+  "answer": "d) QR 5 and 20 dh is the greatest amount.",
+  "keep": [{"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[1, 1], [2, 1], [3, 1], [4, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[2, 1], [4, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[2, 2], [4, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[4, 2]]}]]}, 3]
  },
  "youdo-6": {
   "goal": "We find: who has more, and how much more?",

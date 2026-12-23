@@ -171,7 +171,8 @@
    "7 is less than 70.",
    "Write < in the box."
   ],
-  "answer": "QR 4 and 7 dh < QR 4 and 70 dh."
+  "answer": "QR 4 and 7 dh < QR 4 and 70 dh.",
+  "keep": [1, 2, {"k": "gk", "p": [["bar", [["7 dh", [[7, "", "r"]]], ["70 dh", [[70, "70 dh", "b"]]]], {}], ["eq", "7 < 70", 36]]}, {"k": "gk", "p": [["bar", [["7 dh", [[7, "", "r"]]], ["70 dh", [[70, "70 dh", "b"]]]], {}], ["eq", "QR 4 and 7 dh  {b:<}  QR 4 and 70 dh", 30]]}]
  },
  "youdo-5": {
   "goal": "We find: is QR 3 and 8 dh > QR 3 and 80 dh true?",
@@ -213,7 +214,7 @@
    "Look at the riyals: 4, 46, 6 and 45.",
    "46 and 45 have 4 tens. 4 and 6 have no tens.",
    "Compare the ones: 6 is more than 5. 46 > 45.",
-   "So b) QR 46 and 50 dh is the greatest."
+   "So circle b) QR 46 and 50 dh. It is the greatest."
   ],
   "why": "More riyals is more money. 60 dh is less than 1 riyal.",
   "say": [
@@ -221,7 +222,8 @@
    "46 is more than 45.",
    "QR 46 and 50 dh is greatest."
   ],
-  "answer": "b) QR 46 and 50 dh is the greatest."
+  "answer": "b) QR 46 and 50 dh is the greatest.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pv", ["QR tens", "QR ones", "dh tens", "dh ones"], [["4", "6", "5", "0"], ["4", "5", "6", "0"]], {"names": ["b", "d"], "hl": 1}], ["eq", "QR 46 > QR 45", 30], ["opt", ["a) QR 4 and 65 dh", ["b) QR 46 and 50 dh", "now"], "c) QR 6 and 45 dh", "d) QR 45 and 60 dh"], {"per": 2}]]}]
  },
  "youdo-6": {
   "goal": "We find: who has more money, Noor or Omar?",
@@ -231,7 +233,7 @@
    "Omar: QR 3 = 300 dh. 10 coins of 25 dh = 250 dh.",
    "300 + 250 = 550 dh.",
    "600 is more than 550.",
-   "So Noor has more: 600 dh and 550 dh."
+   "So circle Noor. Noor has 600 dh and Omar has 550 dh."
   ],
   "why": "We change both to dirhams, then compare. 600 > 550.",
   "say": [
@@ -239,7 +241,8 @@
    "Omar has 550 dh.",
    "Noor has more."
   ],
-  "answer": "Noor has 600 dh and Omar has 550 dh. Noor has more."
+  "answer": "Noor has 600 dh and Omar has 550 dh. Noor has more.",
+  "keep": [{"k": "gk", "p": [["mon", ["n5", "c50", "c50"], {"lab": "Noor"}], ["eq", "500 dh + 100 dh = [?]", 32]]}, {"k": "gk", "p": [["mon", ["n5", "c50", "c50"], {"lab": "Noor"}], ["eq", "500 dh + 100 dh = {b:600 dh}", 32]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c25", "c25", "c25", "c25", "c25", "c25", "c25", "c25", "c25", "c25"], {"lab": "Omar", "per": 7}], ["eq", "300 dh + 250 dh = [?]", 32]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c25", "c25", "c25", "c25", "c25", "c25", "c25", "c25", "c25", "c25"], {"lab": "Omar", "per": 7}], ["eq", "300 dh + 250 dh = {b:550 dh}", 32]]}, {"k": "gk", "p": [["bar", [["Noor", [[600, "600 dh", "r"]]], ["Omar", [[550, "550 dh", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Noor", [[600, "600 dh", "r"]]], ["Omar", [[550, "550 dh", "b"]]]], {}], ["eq", "{b:600 dh} > {b:550 dh}", 32], ["opt", ["Noor", "Omar"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: all the amounts Sara could have.",
@@ -248,7 +251,7 @@
    "Sara has more than 55 dh and less than 73 dh.",
    "50 is less than 55. No. 80 is more than 73. No.",
    "60 and 70 are between 55 and 73. Yes.",
-   "So Sara could have QR 6 and 60 dh or QR 6 and 70 dh."
+   "So circle QR 6 and 60 dh and QR 6 and 70 dh."
   ],
   "why": "Only 60 dh and 70 dh are between 55 dh and 73 dh.",
   "say": [
@@ -256,7 +259,8 @@
    "60 fits. 70 fits.",
    "50 and 80 do not fit."
   ],
-  "answer": "Sara could have QR 6 and 60 dh or QR 6 and 70 dh."
+  "answer": "Sara could have QR 6 and 60 dh or QR 6 and 70 dh.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["t", "Hamad: 55 dh", "r", 24], ["t", "Ali: 73 dh", "b", 24], {"gap": 40}], ["nl", 50, 80, 1, {"j": [], "m": {"55": "r", "73": "b", "50": "k", "80": "k"}, "l": 10}], ["eq", "50 < 55      80 > 73", 30]]}, {"k": "gk", "p": [["row", ["t", "Hamad: 55 dh", "r", 24], ["t", "Ali: 73 dh", "b", 24], {"gap": 40}], ["nl", 50, 80, 1, {"j": [], "m": {"55": "r", "73": "b", "60": "g", "70": "g"}, "l": 10}], ["eq", "55 < 60 < 73      55 < 70 < 73", 28]]}, {"k": "gk", "p": [["row", ["t", "Hamad: 55 dh", "r", 24], ["t", "Ali: 73 dh", "b", 24], {"gap": 40}], ["nl", 50, 80, 1, {"j": [], "m": {"55": "r", "73": "b", "60": "g", "70": "g"}, "l": 10}], ["opt", ["QR 6 and 50 dh", ["QR 6 and 60 dh", "now"], ["QR 6 and 70 dh", "now"], "QR 6 and 80 dh"], {"per": 2}]]}]
  },
  "ido-1": {
   "goal": "We decide: <, > or = for box A and box B.",
@@ -426,7 +430,8 @@
     5
    ]
   },
-  "fill": ["55"]
+  "fill": ["55"],
+  "mid": {"1": ["10"], "3": ["55"]}
  },
  "youdo-4": {
   "goal": "We find: the order from greatest to smallest.",

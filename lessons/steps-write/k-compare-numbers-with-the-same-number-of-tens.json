@@ -308,7 +308,8 @@
    "2 ones is less.",
    "72 < 75."
   ],
-  "answer": "72 < 75 (7 tens 5 ones)."
+  "answer": "72 < 75 (7 tens 5 ones).",
+  "keep": [{"k": "gk", "p": [["b10", 0, 7, 5, {"a": [0, 0, 0], "lab": "7 tens 5 ones: 75"}]]}, 1, 2, {"k": "gk", "p": [["row", ["b10", 0, 7, 2, {"a": [0, 0, 0], "lab": "72"}], ["b10", 0, 7, 5, {"a": [0, 0, 0], "lab": "7 tens 5 ones: 75"}], {"gap": 50}], ["eq", "72 {b:<} 7 tens 5 ones", 38]]}]
  },
  "youdo-5": {
   "goal": "We decide: is Majid right that 38 > 39?",

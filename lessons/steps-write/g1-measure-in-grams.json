@@ -284,7 +284,8 @@
    "Cubes can be different sizes.",
    "A gram is always the same."
   ],
-  "answer": "Cubes can be different sizes. A gram is always the same."
+  "answer": "Cubes can be different sizes. A gram is always the same.",
+  "keep": [0, {"k": "gk", "p": [["row", ["em", "🧸", null, 70], ["eq", "=", 38], ["sh", "square", {"c": "r", "z": 70, "lab": null}], ["sh", "square", {"c": "r", "z": 70, "lab": null}], ["sh", "square", {"c": "r", "z": 70, "lab": null}], ["t", "3 cubes", "k", 30], {"gap": 14}], ["row", ["em", "🧸", null, 70], ["eq", "=", 38], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["sh", "square", {"c": "b", "z": 32, "lab": null}], ["t", "7 cubes", "k", 30], {"gap": 10}]]}, 1, {"k": "gk", "p": [["row", ["sh", "square", {"c": "r", "z": 80, "lab": null}], ["sh", "square", {"c": "b", "z": 36, "lab": null}], ["t", "different sizes", "b", 30], {"gap": 30}], ["row", ["grp", 3, 1, {"t": "1 g", "k": "box", "c": ["g"]}], ["t", "always the same", "b", 30], {"gap": 30}]]}]
  },
  "ido-0": {
   "goal": "We find: the mass of the pencil.",

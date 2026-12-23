@@ -401,7 +401,8 @@
     ["So divide 948 by 4. Split 948 into 800, 120 and 28 and add the 3 parts.", {"k": "area", "w": [200, 30, 7], "h": [4], "cells": [["800", "120", "28"]], "wl": ["?", "?", "?"]}]
    ]
   },
-  "fill": ["200", "30", "7"]
+  "fill": ["200", "30", "7"],
+  "mid": {"3": [null, null, "7"]}
  },
  "warm-3": {
   "goal": "We find: the total of the 4 coins.",

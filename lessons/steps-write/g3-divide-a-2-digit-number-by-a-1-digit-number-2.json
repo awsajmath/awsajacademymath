@@ -342,7 +342,7 @@
    "5 left: 4 of them make another group.",
    "4 left: they make another group.",
    "3 left: not enough for another group.",
-   "So the greatest remainder is 3."
+   "So circle 3. The greatest remainder is 3."
   ],
   "why": "The remainder is always less than the number we divide by.",
   "say": [
@@ -350,7 +350,8 @@
    "4 makes another group.",
    "The greatest is 3."
   ],
-  "answer": "The greatest remainder is 3."
+  "answer": "The greatest remainder is 3.",
+  "keep": [{"k": "gk", "p": [["row", ["grp", 1, 4, {"lab": "1 more group"}], ["cu", [[1, "b"]]], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["grp", 1, 4, {"lab": "1 more group"}], ["t", "0 left", "k", 24], {"gap": 40}]]}, {"k": "gk", "p": [["cu", [[3, "b"], [1, "e"]]], ["t", "3 left: no group of 4", "k", 24]]}, {"k": "gk", "p": [["opt", ["3", "4", "5"], {}], ["cu", [[3, "b"], [1, "e"]]], ["t", "3 left: no group of 4", "k", 24]]}]
  },
  "youdo-5": {
   "goal": "We find: 50 ÷ 6.",
@@ -366,7 +367,8 @@
    "2 are left.",
    "50 ÷ 6 = 8 r 2."
   ],
-  "answer": "50 ÷ 6 = 8 r 2. Circle a)."
+  "answer": "50 ÷ 6 = 8 r 2. Circle a).",
+  "keep": [{"k": "gk", "p": [["row", ["arr", 8, 6], ["eq", "6 × 8 = 48", 34], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["arr", 8, 6], ["col", ["cu", [[2, "b"]]], ["t", "2 left", "k", 24], ["eq", "50 − 48 = {b:2}", 34]], {"gap": 40}]]}, {"k": "gk", "p": [["cu", [[2, "b"], [4, "e"]], {"per": 6}], ["t", "2 is less than 6", "k", 24]]}, {"k": "gk", "p": [["row", ["arr", 8, 6], ["col", ["cu", [[2, "b"]]], ["t", "2 left", "k", 24], ["eq", "50 ÷ 6 = {b:8 r 2}", 34]], {"gap": 40}], ["opt", ["a) 8 r 2", "b) 7 r 8", "c) 8 r 1", "d) 9"], {}]]}]
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",

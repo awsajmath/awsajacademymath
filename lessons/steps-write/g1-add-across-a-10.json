@@ -75,7 +75,8 @@
    "That is 2.",
    "8 and 2 make 10."
   ],
-  "answer": "The bond to 10 for 8 is 2."
+  "answer": "The bond to 10 for 8 is 2.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0], ["eq", "8 + [?] = 10", 38]]}, {"k": "gk", "p": [["tf", 8, 2], ["eq", "8 + [?] = 10", 38]]}, {"k": "gk", "p": [["tf", 8, 2], ["eq", "8 + {b:2} = 10", 38]]}]
  },
  "pre-2": {
   "goal": "We find: 10 + 3 = ?",

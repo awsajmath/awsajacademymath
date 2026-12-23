@@ -297,7 +297,7 @@
    "Altogether means the whole.",
    "We know the 2 parts. The ? is the whole.",
    "Put the parts together.",
-   "So we add."
+   "So circle add. We add to find how many altogether."
   ],
   "why": "We put the parts together to find the whole.",
   "say": [
@@ -305,7 +305,8 @@
    "Put the parts together.",
    "We add."
   ],
-  "answer": "We add to find how many altogether."
+  "answer": "We add to find how many altogether.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[5, "", "r"], [4, "", "b"]]]], {"top": "altogether: the whole"}]]}, {"k": "gk", "p": [["bar", [["", [[5, "part", "r"], [4, "part", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[5, "part", "r"], [4, "part", "b"]]]], {"top": "?"}], ["eq", "part and part make the whole", 30]]}, {"k": "gk", "p": [["bar", [["", [[5, "part", "r"], [4, "part", "b"]]]], {"top": "the whole"}], ["eq", "part {b:+} part = whole", 34], ["opt", ["add", "subtract"], {}]]}]
  },
  "wedo-2": {
   "goal": "We find: how many more dirhams Laith needs.",

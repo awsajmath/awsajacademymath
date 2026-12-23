@@ -237,7 +237,7 @@
   function clean(el) {
     const c = el.cloneNode(true), A = [], J = [], tx = document.createTextNode.bind(document);
     c.querySelectorAll('.wansv, .answer, .a.stephide, li > .a, .aval').forEach(x => { A.push(x.textContent.replace(/^\s*(Answer:?|=)\s*/i, '').trim()); x.remove(); });
-    c.querySelectorAll('.bar, .st').forEach(x => x.remove());
+    c.querySelectorAll('.bar, .st, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     c.querySelectorAll('.yw, .opt').forEach(x => x.before(tx(' ')));
     c.querySelectorAll('.jbox, .dstrip').forEach(j => { J.push(j.getAttribute('data-an') || ''); j.replaceWith(tx(' □ ')); });
     return { q: TK.textOf(c, false, true), at: A.join(' | '), ans: J };

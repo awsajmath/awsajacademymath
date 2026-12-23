@@ -331,7 +331,8 @@
    "13 is 1 more than 12.",
    "12 is 1 less than 13."
   ],
-  "answer": "13 is 1 more than 12, and 12 is 1 less than 13."
+  "answer": "13 is 1 more than 12, and 12 is 1 less than 13.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 9, 15, 1, {"j": [[12, 13, "1 more"]], "m": {"12": "b", "13": "b"}, "l": 1}], ["eq", "13 is 1 more than {b:12}.", 32], ["eq", "12 is 1 less than {b:13}.", 32]]}]
  },
  "youdo-9": {
   "goal": "We find: two numbers to complete the sentence.",

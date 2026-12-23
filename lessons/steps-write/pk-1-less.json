@@ -1,0 +1,513 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. Count.",
+   "So 4 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 fingers."
+  ],
+  "answer": "There are 4 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -26, 137, 172]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 21, 14, "1", "k", 30], ["t", 40, -1, "2", "k", 30], ["t", 62, -7, "3", "k", 30], ["t", 86, 1, "?", "k", 30]]},
+    {"k": "own", "crop": [-14, -26, 137, 172], "marks": [["t", 21, 14, "1", "k", 30], ["t", 40, -1, "2", "k", 30], ["t", 62, -7, "3", "k", 30], ["t", 86, 1, "4", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the empty bucket.",
+  "steps": [
+   "Look at the 2 buckets.",
+   "Look inside. Which has no water?",
+   "So the bucket on the right is empty. Circle it."
+  ],
+  "why": "Empty means nothing is inside.",
+  "say": [
+   "Empty means nothing inside.",
+   "This bucket is empty."
+  ],
+  "answer": "The bucket on the right is empty.",
+  "pic": {
+   "fp": "1g7pcz9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 234, 114]},
+    {"k": "own", "crop": [-8, -6, 234, 114], "marks": [["oval", 11, 42, 58, 40], ["oval", 145, 42, 58, 40]]},
+    {"k": "own", "crop": [-8, -6, 234, 114], "marks": [["ring", 133, -3, 82, 104, "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which is under?",
+   "So the ball on the right is under. Circle it."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "The ball is under the table."
+  ],
+  "answer": "The ball is under the table in the picture on the right.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 440, 164]},
+    {"k": "own", "crop": [-6, -6, 440, 164], "marks": [["oval", 78, 31, 46, 46], ["oval", 304, 87, 46, 46]]},
+    {"k": "own", "crop": [-6, -6, 440, 164], "marks": [["path", "M238 -2h178a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-178a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the one that is the same.",
+  "steps": [
+   "Look at the top. It is a teddy.",
+   "Which one below is the same?",
+   "So the teddy is the same. Circle it."
+  ],
+  "why": "The same means it looks just like it.",
+  "say": [
+   "Look at the shape.",
+   "This one is the same."
+  ],
+  "answer": "The teddy (B) is the same.",
+  "pic": {
+   "fp": "zsw7bq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 506, 268], "marks": [["ring", 185, -2, 128, 128]]},
+    {"k": "own", "crop": [-4, -6, 506, 268], "marks": [["path", "M59 147h81a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-81a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M232 147h81a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-81a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"], ["path", "M405 147h81a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-81a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 506, 268], "marks": [["path", "M232 147h81a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-81a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the number after 5, 4, 3 when we count back.",
+  "steps": [
+   "Point and say: 5, 4, 3.",
+   "Step back 1 more. What is next?",
+   "So the next number is 2."
+  ],
+  "why": "When we count back, each number is 1 less.",
+  "say": [
+   "5, 4, 3, 2.",
+   "2 is next."
+  ],
+  "answer": "The next number is 2.",
+  "pic": {
+   "fp": "1bm57gc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -46, 352, 136]},
+    {"k": "own", "crop": [-6, -46, 352, 136], "marks": [["path", "M36 -2Q80.0 -52 124 -2M122.8 -8.9L124 -2L117.3 -4.1", "o"], ["path", "M124 -2Q168.0 -52 212 -2M210.8 -8.9L212 -2L205.3 -4.1", "o"], ["path", "M212 -2Q257.0 -52 302 2M301.0 -4.9L302 2L295.4 -0.2", "o"]]},
+    {"k": "own", "crop": [-6, -46, 352, 136], "marks": [["path", "M36 -2Q80.0 -52 124 -2M122.8 -8.9L124 -2L117.3 -4.1", "o"], ["path", "M124 -2Q168.0 -52 212 -2M210.8 -8.9L212 -2L205.3 -4.1", "o"], ["path", "M212 -2Q257.0 -52 302 2M301.0 -4.9L302 2L295.4 -0.2", "o"], ["fill", 273, 13, 58, 58, "w"], ["t", 302, 46, "2", "b", 84]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the group with fewer buns.",
+  "steps": [
+   "Count the buns on the left.",
+   "There are 5. Now count the right.",
+   "So 4 is fewer than 5. Circle the 4 buns."
+  ],
+  "why": "Fewer means not as many.",
+  "say": [
+   "5 buns and 4 buns.",
+   "4 is fewer than 5."
+  ],
+  "answer": "The group on the right has fewer buns. It has 4.",
+  "pic": {
+   "fp": "qw3rc5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 398, 158], "marks": [["t", 41, 69, "1", "k", 22], ["t", 105, 69, "2", "k", 22], ["t", 169, 69, "3", "k", 22], ["t", 41, 132, "4", "k", 22], ["t", 105, 132, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -6, 398, 158], "marks": [["t", 41, 69, "1", "k", 22], ["t", 105, 69, "2", "k", 22], ["t", 169, 69, "3", "k", 22], ["t", 41, 132, "4", "k", 22], ["t", 105, 132, "5", "k", 22], ["t", 281, 69, "1", "k", 22], ["t", 345, 69, "2", "k", 22], ["t", 281, 132, "3", "k", 22], ["t", 345, 132, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -6, 398, 158], "marks": [["t", 41, 69, "1", "k", 22], ["t", 105, 69, "2", "k", 22], ["t", 169, 69, "3", "k", 22], ["t", 41, 132, "4", "k", 22], ["t", 105, 132, "5", "k", 22], ["t", 281, 69, "1", "k", 22], ["t", 345, 69, "2", "k", 22], ["t", 281, 132, "3", "k", 22], ["t", 345, 132, "4", "b", 30], ["path", "M252 -2h118a14 14 0 0 1 14 14v122a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-122a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "There were 5 buns. 1 is taken away.",
+   "Count the buns left. How many?",
+   "So 4 buns are left."
+  ],
+  "why": "1 is taken away, and that makes 1 less.",
+  "say": [
+   "5 buns. 1 is taken away.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "4 buns are left. 1 less than 5 is 4.",
+  "pic": {
+   "fp": "o17uep",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["oval", 584, 60, 112, 96]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "k", 30], ["t", 389, 184, "4", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "There were 4 buns. 1 is taken away.",
+   "Count the buns left. How many?",
+   "So 3 buns are left."
+  ],
+  "why": "1 is taken away, and that makes 1 less.",
+  "say": [
+   "4 buns. 1 is taken away.",
+   "1 less than 4 is 3."
+  ],
+  "answer": "3 buns are left. 1 less than 4 is 3.",
+  "pic": {
+   "fp": "1pf5gjb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["oval", 584, 60, 112, 96]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "k", 30], ["t", 279, 184, "3", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "There were 3 buns. 1 is taken away.",
+   "Count the buns left. How many?",
+   "So 2 buns are left."
+  ],
+  "why": "1 is taken away, and that makes 1 less.",
+  "say": [
+   "3 buns. 1 is taken away.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "2 buns are left. 1 less than 3 is 2.",
+  "pic": {
+   "fp": "rrz0oy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["oval", 584, 60, 112, 96]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 59, 184, "1", "k", 30], ["t", 169, 184, "2", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many apples are left.",
+  "steps": [
+   "There were 5 apples. 1 is taken away.",
+   "Count the apples left. How many?",
+   "So 4 apples are left."
+  ],
+  "why": "1 is taken away, and that makes 1 less.",
+  "say": [
+   "5 apples. 1 is taken away.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "4 apples are left. 1 less than 5 is 4.",
+  "pic": {
+   "fp": "38syde",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 703, 226], "marks": [["oval", 584, 62, 112, 100]]},
+    {"k": "own", "crop": [-4, -4, 703, 226], "marks": [["ring", 360, 163, 58, 54]]},
+    {"k": "own", "crop": [-4, -4, 703, 226], "marks": [["fill", 360, 163, 58, 54, "w"], ["t", 389, 190, "4", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the number that is 1 less than 3.",
+  "steps": [
+   "Put your finger on 3.",
+   "Step back 1. What number is it?",
+   "So 2 is 1 less than 3."
+  ],
+  "why": "When we count back 1, we get 1 less.",
+  "say": [
+   "Start on 3.",
+   "Step back 1.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "2 is 1 less than 3.",
+  "pic": {
+   "fp": "1c44hy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 628, 228], "marks": [["ring", 368, 73, 76, 74]]},
+    {"k": "own", "crop": [-4, -4, 628, 228], "marks": [["ring", 368, 73, 76, 74], ["path", "M406 62Q364.0 0 322 62M332.0 57.5L322 62L322.5 51.0", "o"], ["fill", 284, 72, 76, 76, "w"], ["t", 322, 110, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 628, 228], "marks": [["path", "M406 62Q364.0 0 322 62M332.0 57.5L322 62L322.5 51.0", "o"], ["ring", 284, 73, 76, 74, "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes are in the bag now.",
+  "steps": [
+   "4 cubes were in. 1 comes out.",
+   "Cross out 1. How many are left?",
+   "So 3 cubes are in the bag."
+  ],
+  "why": "1 cube comes out, and that makes 1 less.",
+  "say": [
+   "4 cubes. 1 comes out.",
+   "1 less than 4 is 3."
+  ],
+  "answer": "3 cubes are left in the bag.",
+  "pic": {
+   "fp": "1ydfwca",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 222, 112, 56, 56]]},
+    [{"k": "own", "h": 170}, {"k": "own", "crop": [0, 3000, 624, 122], "marks": [["paint", "M132 3010h60v60h-60Z", "b"], ["paint", "M232 3010h60v60h-60Z", "b"], ["paint", "M332 3010h60v60h-60Z", "b"], ["paint", "M432 3010h60v60h-60Z", "b"], ["x", 428, 3006, 68, 68], ["t", 162, 3098, "1", "k", 30], ["t", 262, 3098, "2", "k", 30], ["t", 362, 3098, "?", "k", 30]]}],
+    {"k": "own", "marks": [["paint", "M44 72h40v40h-40Z", "b"], ["paint", "M112 72h40v40h-40Z", "b"], ["paint", "M78 126h40v40h-40Z", "b"], ["t", 64, 92, "1", "k", 34], ["t", 132, 92, "2", "k", 34], ["t", 98, 146, "3", "b", 40]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "There was 1 bun. It is taken away.",
+   "Look in the boxes. How many buns?",
+   "So 0 buns are left."
+  ],
+  "why": "0 means none are left.",
+  "say": [
+   "1 bun. Take 1 away.",
+   "1 less than 1 is 0."
+  ],
+  "answer": "0 buns are left. 1 less than 1 is 0.",
+  "pic": {
+   "fp": "slo4p6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["oval", 584, 60, 112, 96]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["ring", -1, 39, 561, 120], ["t", 279, 184, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 703, 214], "marks": [["t", 279, 184, "0", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many fish are left.",
+  "steps": [
+   "There were 5 fish. 1 swims away.",
+   "Count the fish left. How many?",
+   "So 4 fish are left. Circle 4."
+  ],
+  "why": "1 swims away, and that makes 1 less.",
+  "say": [
+   "5 fish. 1 swims away.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "4 fish are left. 1 less than 5 is 4.",
+  "pic": {
+   "fp": "8t5f01",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 483, 250], "marks": [["oval", 406, 62, 62, 48]]},
+    {"k": "own", "crop": [-4, -4, 483, 250], "marks": [["t", 39, 131, "1", "k", 26], ["t", 109, 131, "2", "k", 26], ["t", 179, 131, "3", "k", 26], ["t", 249, 131, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 483, 250], "marks": [["t", 39, 131, "1", "k", 26], ["t", 109, 131, "2", "k", 26], ["t", 179, 131, "3", "k", 26], ["t", 249, 131, "4", "b", 34], ["ring", 194, 146, 84, 92, "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many cars are left.",
+  "steps": [
+   "There were 4 cars. 1 drives away.",
+   "Count the cars left. How many?",
+   "So 3 cars are left. Circle 3."
+  ],
+  "why": "1 drives away, and that makes 1 less.",
+  "say": [
+   "4 cars. 1 drives away.",
+   "1 less than 4 is 3."
+  ],
+  "answer": "3 cars are left. 1 less than 4 is 3.",
+  "pic": {
+   "fp": "oy3qfs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 509, 254], "marks": [["oval", 417, 58, 86, 66]]},
+    {"k": "own", "crop": [-4, -4, 509, 254], "marks": [["t", 50, 137, "1", "k", 26], ["t", 142, 137, "2", "k", 26], ["t", 234, 137, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 509, 254], "marks": [["t", 50, 137, "1", "k", 26], ["t", 142, 137, "2", "k", 26], ["t", 234, 137, "3", "b", 34], ["ring", 209, 151, 84, 92, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many apples are left.",
+  "steps": [
+   "There were 3 apples. 1 is taken away.",
+   "Count the apples left. How many?",
+   "So 2 apples are left. Circle 2."
+  ],
+  "why": "1 is taken away, and that makes 1 less.",
+  "say": [
+   "3 apples. 1 is taken away.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "2 apples are left. 1 less than 3 is 2.",
+  "pic": {
+   "fp": "1ua9ut2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 483, 250], "marks": [["oval", 413, 52, 56, 64]]},
+    {"k": "own", "crop": [-4, -4, 483, 250], "marks": [["t", 39, 131, "1", "k", 26], ["t", 109, 131, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 483, 250], "marks": [["t", 39, 131, "1", "k", 26], ["t", 109, 131, "2", "b", 34], ["ring", 194, 146, 84, 92, "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many balloons are left when we cross out 1.",
+  "steps": [
+   "Here are 3 balloons. Pick 1.",
+   "Cross it out. How many are left?",
+   "So 2 balloons are left."
+  ],
+  "why": "We cross out 1, and that makes 1 less.",
+  "say": [
+   "3 balloons. Cross out 1.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "1 balloon is crossed out. 2 balloons are left.",
+  "pic": {
+   "fp": "krzqm8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 440, 176], "marks": [["ring", 322, 4, 88, 126]]},
+    {"k": "own", "crop": [-4, -4, 440, 176], "marks": [["x", 334, 16, 64, 76], ["t", 66, 150, "1", "k", 30], ["t", 216, 150, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 440, 176], "marks": [["x", 334, 16, 64, 76], ["t", 66, 150, "1", "k", 30], ["t", 216, 150, "2", "b", 38]]}
+   ]
+  },
+  "note": "The student may cross out any 1 of the 3 balloons."
+ },
+ "youdo-4": {
+  "goal": "We find: the group with 1 less.",
+  "steps": [
+   "This group has 5 frogs. What is 1 less?",
+   "1 less than 5 is 4. Draw a line.",
+   "This group has 3 frogs. What is 1 less?",
+   "So 5 goes with 4. 3 goes with 2."
+  ],
+  "why": "1 less is the number before when we count.",
+  "say": [
+   "1 less than 5 is 4.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "5 frogs go with 4 frogs. 3 frogs go with 2 frogs.",
+  "pic": {
+   "fp": "1i1z9l9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 524, 374], "marks": [["ring", -3, -3, 246, 174], ["t", 48, 62, "1", "k", 24], ["t", 120, 62, "2", "k", 24], ["t", 192, 62, "3", "k", 24], ["t", 48, 134, "4", "k", 24], ["t", 120, 134, "5", "k", 24]]},
+    {"k": "own", "crop": [-8, -6, 524, 374], "marks": [["t", 48, 62, "1", "k", 24], ["t", 120, 62, "2", "k", 24], ["t", 192, 62, "3", "k", 24], ["t", 48, 134, "4", "k", 24], ["t", 120, 134, "5", "k", 24], ["t", 388, 257, "1", "k", 24], ["t", 460, 257, "2", "k", 24], ["t", 388, 329, "3", "k", 24], ["t", 460, 329, "4", "k", 24], ["line", 259, 83, 320, 277, "b"]]},
+    {"k": "own", "crop": [-8, -6, 524, 374], "marks": [["ring", -3, 227, 246, 104], ["line", 259, 83, 320, 277, "b"], ["t", 48, 293, "1", "k", 24], ["t", 120, 293, "2", "k", 24], ["t", 192, 293, "3", "k", 24]]},
+    {"k": "own", "crop": [-8, -6, 524, 374], "marks": [["line", 259, 83, 320, 277, "b"], ["line", 259, 277, 320, 83, "b"], ["t", 48, 62, "1", "k", 24], ["t", 120, 62, "2", "k", 24], ["t", 192, 62, "3", "k", 24], ["t", 48, 134, "4", "k", 24], ["t", 120, 134, "5", "k", 24], ["t", 48, 293, "1", "k", 24], ["t", 120, 293, "2", "k", 24], ["t", 192, 293, "3", "k", 24], ["t", 388, 257, "1", "k", 24], ["t", 460, 257, "2", "k", 24], ["t", 388, 329, "3", "k", 24], ["t", 460, 329, "4", "k", 24], ["t", 388, 100, "1", "k", 24], ["t", 460, 100, "2", "k", 24]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how to draw 1 less dot.",
+  "steps": [
+   "Here are 3 dots.",
+   "Draw 1 less. How many dots?",
+   "So draw 2 dots. 2 is 1 less than 3."
+  ],
+  "why": "1 less than 3 is the number before 3.",
+  "say": [
+   "3 dots. Now 1 less.",
+   "1 less than 3 is 2."
+  ],
+  "answer": "2 dots are drawn. 1 less than 3 is 2.",
+  "pic": {
+   "fp": "flfnjp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 266, 314], "marks": [["t", 43, 72, "1", "k", 17], ["t", 129, 72, "2", "k", 17], ["t", 215, 72, "3", "k", 17]]},
+    {"k": "own", "crop": [-4, -4, 266, 314], "marks": [["t", 127, 207, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 266, 314], "marks": [["paint", "M66.5 195a17.5 17.5 0 1 0 35.0 0a17.5 17.5 0 1 0 -35.0 0Z", "b"], ["paint", "M152.5 195a17.5 17.5 0 1 0 35.0 0a17.5 17.5 0 1 0 -35.0 0Z", "b"], ["t", 84, 232, "1", "k", 30], ["t", 170, 232, "2", "b", 38]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many fingers are up now.",
+  "steps": [
+   "Show 5 fingers.",
+   "Fold 1 finger down.",
+   "Count the fingers up. How many now?",
+   "So 4 fingers are up. Circle 4."
+  ],
+  "why": "1 finger goes down, and that makes 1 less.",
+  "say": [
+   "5 fingers. 1 goes down.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "4 fingers are up. 1 less than 5 is 4.",
+  "pic": {
+   "fp": "kucw1g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -26, 268, 292]},
+    {"k": "own", "crop": [-6, -26, 268, 292], "marks": [["x", 152, 58, 28, 30]]},
+    {"k": "own", "crop": [-6, -26, 268, 292], "marks": [["x", 152, 58, 28, 30], ["t", 80, 18, "1", "k", 26], ["t", 102, 4, "2", "k", 26], ["t", 129, -4, "3", "k", 26], ["t", 170, 4, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -26, 268, 292], "marks": [["x", 152, 58, 28, 30], ["t", 80, 18, "1", "k", 26], ["t", 102, 4, "2", "k", 26], ["t", 129, -4, "3", "k", 26], ["t", 159, 8, "4", "b", 34], ["ring", 90, 172, 76, 86, "b"]]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the number before 3.",
+  "steps": [
+   "Find 3. Put your finger on it.",
+   "Step back 1. What number is it?",
+   "So 2 is before 3. Circle 2."
+  ],
+  "why": "The number before is 1 less.",
+  "say": [
+   "1, 2, 3.",
+   "2 is before 3."
+  ],
+  "answer": "The number before 3 is 2.",
+  "pic": {
+   "fp": "emt3tm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -46, 380, 136], "marks": [["ring", 153, 9, 62, 62]]},
+    {"k": "own", "crop": [-6, -46, 380, 136], "marks": [["path", "M180 -2Q148.0 -46 116 -2M123.4 -5.1L116 -2L116.6 -10.0", "o"], ["fill", 80, 8, 64, 64, "w"], ["t", 112, 40, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -46, 380, 136], "marks": [["path", "M180 -2Q148.0 -46 116 -2M123.4 -5.1L116 -2L116.6 -10.0", "o"], ["path", "M95 9h34a14 14 0 0 1 14 14v34a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-34a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

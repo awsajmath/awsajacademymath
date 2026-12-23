@@ -71,12 +71,12 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   const stepA = await nf(p, 'return r.querySelectorAll(".steps .n.now").length ? [...r.querySelectorAll(".steps .n")].findIndex(x => x.classList.contains("now")) : -1');
   await p.click('#flSw [data-sw=lesson]'); await p.waitForTimeout(3500);
   ok(await p.evaluate(() => window.AwsajNF.isAway()), 'Lesson: the round is put away');
-  ok(await nf(p, 'return !!r.querySelector(".paused")'), 'the round paused');
+  ok(await nf(p, 'return !!r.querySelector(".adj")'), 'the round paused');
   const stepB = await nf(p, 'return [...r.querySelectorAll(".steps .n")].findIndex(x => x.classList.contains("now"))');
   ok(stepA >= 0 && stepB === stepA, 'the round did not move on while away (' + stepA + ' -> ' + stepB + ')');
   ok(await slideI(p) === s2, 'the slide is where it was');
   await p.click('#flSw [data-sw=nf]'); await p.waitForTimeout(400);
-  ok(await nf(p, 'return !r.querySelector(".paused") && r.querySelector(".nf").classList.contains("full")'), 'flip back: the round goes on');
+  ok(await nf(p, 'return !r.querySelector(".adj") && r.querySelector(".nf").classList.contains("full")'), 'flip back: the round goes on');
   // to the end card
   await p.waitForFunction(() => { const r = document.getElementById('nfRoot').shadowRoot; return r.querySelector('[data-act=done]'); }, null, { timeout: 60000 }).catch(() => {});
   await p.waitForTimeout(400);

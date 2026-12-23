@@ -1,0 +1,428 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the fingers that are up.",
+   "Touch each finger. How many?",
+   "So 4 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 fingers."
+  ],
+  "answer": "There are 4 fingers.",
+  "pic": {
+   "fp": "19n2h3b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -22, 144, 186]},
+    {"k": "own", "crop": [-12, -22, 144, 186], "marks": [["t", 22, 18, "1", "k", 30], ["t", 43, 3, "2", "k", 30], ["t", 69, -4, "3", "k", 30], ["t", 98, 5, "?", "k", 30]]},
+    {"k": "own", "crop": [-12, -22, 144, 186], "marks": [["t", 22, 18, "1", "k", 30], ["t", 43, 3, "2", "k", 30], ["t", 69, -4, "3", "k", 30], ["t", 98, 5, "4", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the lighter one.",
+  "steps": [
+   "Look at the feather and the teddy.",
+   "Look at the 2 sides. Which is up?",
+   "So the feather is lighter. Circle it."
+  ],
+  "why": "The lighter one goes up.",
+  "say": [
+   "The feather side is up.",
+   "The feather is lighter."
+  ],
+  "answer": "The feather is lighter than the teddy.",
+  "pic": {
+   "fp": "12pkgrz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 372, 196]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["oval", 0, 106, 150, 28], ["oval", 212, 150, 152, 28]]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["path", "M34 27h78a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many counters there are with 1 more.",
+  "steps": [
+   "Here are 3 counters. Count them.",
+   "Put in 1 more. How many now?",
+   "So there are 4. Circle 4."
+  ],
+  "why": "1 more is the next number.",
+  "say": [
+   "3 counters. 1 more.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "There are 4 counters. 1 more than 3 is 4.",
+  "pic": {
+   "fp": "hik5zc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 260, 214], "marks": [["t", 28, 64, "1", "k", 24], ["t", 76, 64, "2", "k", 24], ["t", 124, 64, "3", "k", 24]]},
+    {"k": "own", "crop": [-6, -4, 260, 214], "marks": [["fill", 104, 74, 40, 40, "w"], ["paint", "M157.4 28a14.6 14.6 0 1 0 29.2 0a14.6 14.6 0 1 0 -29.2 0Z", "g", 1], ["path", "M124 94Q196 100 189 55M183 62L189 55L195 61", "o"], ["t", 28, 64, "1", "k", 24], ["t", 76, 64, "2", "k", 24], ["t", 124, 64, "3", "k", 24], ["t", 172, 64, "?", "k", 24]]},
+    {"k": "own", "crop": [-6, -4, 260, 214], "marks": [["fill", 104, 74, 40, 40, "w"], ["paint", "M157.4 28a14.6 14.6 0 1 0 29.2 0a14.6 14.6 0 1 0 -29.2 0Z", "g", 1], ["t", 28, 64, "1", "k", 24], ["t", 76, 64, "2", "k", 24], ["t", 124, 64, "3", "k", 24], ["t", 172, 64, "4", "b", 32], ["path", "M106 130h36a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Say it: apple, banana, apple.",
+   "Apple, banana comes again. What is next?",
+   "So a banana is next. Circle it."
+  ],
+  "why": "Apple, banana comes again and again.",
+  "say": [
+   "Apple, banana.",
+   "Apple, banana.",
+   "Banana is next."
+  ],
+  "answer": "The banana comes next.",
+  "pic": {
+   "fp": "w67byt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -10, 270, 176]},
+    {"k": "own", "crop": [-8, -10, 270, 176], "marks": [["path", "M15 -4h96a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -10, 270, 176], "marks": [["fill", 203, 12, 40, 38, "w"], ["paint", "M201.0 47.4C201.0 46.2 202.0 45.3 203.1 45.3L204.7 45.3C205.8 45.3 206.7 46.2 206.7 47.4C206.7 48.5 205.8 49.5 204.7 49.5L203.1 49.5C202.0 49.5 201.0 48.5 201.0 47.4Z", "o"], ["paint", "M228.9 34.1L243.8 34.1C244.8 34.1 245.4 32.8 244.6 32.0L241.2 28.4C238.5 25.6 234.2 25.6 231.5 28.4L228.1 32.0C227.3 32.8 227.9 34.1 228.9 34.1Z", "y", 1], ["paint", "M205.4 34.1L220.2 34.1C221.3 34.1 221.8 32.8 221.1 32.0L217.7 28.4C215.0 25.6 210.6 25.6 208.0 28.4L204.5 32.0C203.8 32.8 204.3 34.1 205.4 34.1Z", "y", 1], ["paint", "M224.1 9.1C231.8 8.0 236.6 27.8 233.1 35.7C229.6 43.7 222.1 45.5 214.2 48.6C213.3 49.0 212.4 49.1 211.5 49.1C208.5 49.1 206.8 51.6 205.7 48.5C204.2 44.6 206.2 40.1 210.0 38.6C214.2 36.9 216.5 33.8 218.2 29.5C219.9 25.1 220.0 23.3 220.0 18.5C220.0 14.7 219.7 9.7 224.1 9.1Z", "w"], ["paint", "M233.1 35.7L218.3 28.9C216.6 32.9 213.5 35.9 209.6 37.4C205.1 39.2 202.0 44.0 204.5 49.0C209.5 58.9 233.1 48.9 233.1 35.7Z", "y", 1], ["paint", "M234.4 47.4L218.4 28.9L232.5 28.9C235.8 29.1 238.5 31.9 238.5 35.4L238.5 47.2C238.5 49.3 236.6 50.0 234.4 47.4Z", "y"], ["path", "M149 73h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many stones are in the jug.",
+  "steps": [
+   "Look at the stones in the jug.",
+   "Touch each stone. How many?",
+   "So there are 4 stones. Circle 4."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4.",
+   "4 stones fill the jug."
+  ],
+  "answer": "There are 4 stones. They fill the jug.",
+  "pic": {
+   "fp": "1uix3ul",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 8, 452, 124], "marks": [["path", "M23 14h106a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, 8, 452, 124], "marks": [["t", 46, 46, "1", "k", 34], ["t", 105, 46, "2", "k", 34], ["t", 46, 88, "3", "k", 34], ["t", 105, 88, "?", "k", 26]]},
+    {"k": "own", "crop": [-4, 8, 452, 124], "marks": [["t", 46, 46, "1", "k", 34], ["t", 105, 46, "2", "k", 34], ["t", 46, 88, "3", "k", 34], ["t", 105, 88, "4", "b", 42], ["path", "M304 23h44a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many cups there are.",
+  "steps": [
+   "Look at the cups.",
+   "Touch each cup. How many?",
+   "So there are 3 cups."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 cups."
+  ],
+  "answer": "There are 3 cups.",
+  "pic": {
+   "fp": "19eza59",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 348, 94]},
+    {"k": "own", "crop": [-6, -4, 348, 94], "marks": [["t", 48, 43, "1", "k", 44], ["t", 168, 43, "2", "k", 44], ["t", 288, 43, "?", "k", 36]]},
+    {"k": "own", "crop": [-6, -4, 348, 94], "marks": [["t", 48, 43, "1", "k", 44], ["t", 168, 43, "2", "k", 44], ["t", 288, 43, "3", "b", 52]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the glass that holds the most.",
+  "steps": [
+   "Guess. Which glass holds the most?",
+   "Fill them with cups. Which takes the most?",
+   "So the big glass holds the most."
+  ],
+  "why": "We use the same cup each time and count.",
+  "say": [
+   "2 cups, 2 cups, 3 cups.",
+   "3 is the most."
+  ],
+  "answer": "The big glass on the right holds the most.",
+  "pic": {
+   "fp": "17cheae",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, 8, 466, 254]},
+    {"k": "own", "crop": [-8, 8, 466, 254], "marks": [["paint", "M15.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M57.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M161.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M203.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M307.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M349.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M391.0 215.0h36l-5 34h-26Z", "b"], ["t", 33, 232, "1", "k", 26], ["t", 75, 232, "2", "k", 26], ["t", 179, 232, "1", "k", 26], ["t", 221, 232, "2", "k", 26], ["t", 325, 232, "1", "k", 26], ["t", 367, 232, "2", "k", 26], ["t", 409, 232, "?", "k", 22]]},
+    {"k": "own", "crop": [-8, 8, 466, 254], "marks": [["paint", "M15.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M57.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M161.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M203.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M307.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M349.0 215.0h36l-5 34h-26Z", "b"], ["paint", "M391.0 215.0h36l-5 34h-26Z", "b"], ["t", 33, 232, "1", "k", 26], ["t", 75, 232, "2", "k", 26], ["t", 179, 232, "1", "k", 26], ["t", 221, 232, "2", "k", 26], ["t", 325, 232, "1", "k", 26], ["t", 367, 232, "2", "k", 26], ["t", 409, 232, "3", "b", 34], ["path", "M305 14h127a14 14 0 0 1 14 14v164a14 14 0 0 1 -14 14h-127a14 14 0 0 1 -14 -14v-164a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Check it with real water. Use the same cup each time."
+ },
+ "ido-1": {
+  "goal": "We find: how many cups fill the small glass.",
+  "steps": [
+   "Look at the small glass. It is empty.",
+   "Pour in 1 cup. Is it full?",
+   "Pour in 1 more. How many cups?",
+   "So 2 cups fill the small glass."
+  ],
+  "why": "Each time we pour, we say 1 number.",
+  "say": [
+   "Pour 1. Pour 2.",
+   "It is full.",
+   "2 cups."
+  ],
+  "answer": "The small glass holds 2 cups.",
+  "pic": {
+   "fp": "ijtu45",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -26, 352, 190], "marks": [["path", "M226 10.5h94.60000000000002a14 14 0 0 1 14 14v119.5a14 14 0 0 1 -14 14h-94.60000000000002a14 14 0 0 1 -14 -14v-119.5a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -26, 352, 190], "marks": [["paint", "M228.958 85.75L317.642 85.75L311 149L235.6 149Z", "b"], ["paint", "M4 53.2L66.4 53.2L57.2 104.8L13.2 104.8Z", "w"], ["path", "M35.2 49.0Q154.25 -6.5 273.3 15.5M268.1 10.8L273.3 15.5L266.8 18.0", "o"], ["t", 35.2, 79.0, "1", "k", 40]]},
+    {"k": "own", "crop": [-6, -26, 352, 190], "marks": [["paint", "M222.315 22.5L324.285 22.5L311 149L235.6 149Z", "b"], ["paint", "M4 53.2L66.4 53.2L57.2 104.8L13.2 104.8Z", "w"], ["paint", "M88.4 53.2L150.8 53.2L141.6 104.8L97.6 104.8Z", "w"], ["path", "M119.6 49.0Q196.45 -6.5 273.3 15.5M268.6 10.3L273.3 15.5L266.6 17.4", "o"], ["t", 35.2, 79.0, "1", "k", 40], ["t", 119.6, 79.0, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -26, 352, 190], "marks": [["paint", "M222.315 22.5L324.285 22.5L311 149L235.6 149Z", "b"], ["paint", "M4 53.2L66.4 53.2L57.2 104.8L13.2 104.8Z", "w"], ["paint", "M88.4 53.2L150.8 53.2L141.6 104.8L97.6 104.8Z", "w"], ["t", 35.2, 79.0, "1", "k", 40], ["t", 119.6, 79.0, "2", "b", 48]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many cups fill the tall glass.",
+  "steps": [
+   "Look at the tall glass. It is empty.",
+   "Pour in 1 cup. Is it full?",
+   "Pour in 1 more. How many cups?",
+   "So 2 cups fill the tall glass."
+  ],
+  "why": "Each time we pour, we say 1 number.",
+  "say": [
+   "Pour 1. Pour 2.",
+   "It is full.",
+   "2 cups."
+  ],
+  "answer": "The tall glass holds 2 cups. The small glass holds 2 cups too.",
+  "pic": {
+   "fp": "140a9xt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -26, 290, 222], "marks": [["path", "M226 9.5h33.60000000000002a14 14 0 0 1 14 14v154.5a14 14 0 0 1 -14 14h-33.60000000000002a14 14 0 0 1 -14 -14v-154.5a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -26, 290, 222], "marks": [["paint", "M222 102.25L263.6 102.25L263.6 183L222 183Z", "b"], ["paint", "M4 70.2L66.4 70.2L57.2 121.8L13.2 121.8Z", "w"], ["path", "M35.2 66.0Q139.0 -7.5 242.8 14.5M237.7 9.7L242.8 14.5L236.2 16.8", "o"], ["t", 35.2, 96.0, "1", "k", 40]]},
+    {"k": "own", "crop": [-6, -26, 290, 222], "marks": [["paint", "M222 21.5L263.6 21.5L263.6 183L222 183Z", "b"], ["paint", "M4 70.2L66.4 70.2L57.2 121.8L13.2 121.8Z", "w"], ["paint", "M88.4 70.2L150.8 70.2L141.6 121.8L97.6 121.8Z", "w"], ["path", "M119.6 66.0Q181.2 -7.5 242.8 14.5M238.4 9.0L242.8 14.5L235.9 15.9", "o"], ["t", 35.2, 96.0, "1", "k", 40], ["t", 119.6, 96.0, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -26, 290, 222], "marks": [["paint", "M222 21.5L263.6 21.5L263.6 183L222 183Z", "b"], ["paint", "M4 70.2L66.4 70.2L57.2 121.8L13.2 121.8Z", "w"], ["paint", "M88.4 70.2L150.8 70.2L141.6 121.8L97.6 121.8Z", "w"], ["t", 35.2, 96.0, "1", "k", 40], ["t", 119.6, 96.0, "2", "b", 48]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many cups fill the big glass.",
+  "steps": [
+   "Look at the big glass. It is empty.",
+   "Pour in 1 cup. Is it full?",
+   "Pour in 2 more. How many cups?",
+   "So 3 cups fill the big glass."
+  ],
+  "why": "Each time we pour, we say 1 number.",
+  "say": [
+   "Pour 1, 2, 3.",
+   "It is full.",
+   "3 cups."
+  ],
+  "answer": "The big glass holds 3 cups.",
+  "pic": {
+   "fp": "o4hwh3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -22, 472, 232], "marks": [["path", "M310.4 14.399999999999999h130.60000000000002a14 14 0 0 1 14 14v163.6a14 14 0 0 1 -14 14h-130.60000000000002a14 14 0 0 1 -14 -14v-163.6a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -22, 472, 232], "marks": [["paint", "M318.638 140.133L432.762 140.133L426.8 197L324.6 197Z", "b"], ["paint", "M4 77.2L66.4 77.2L57.2 128.8L13.2 128.8Z", "w"], ["path", "M35.2 73.0Q205.45 -2.6000000000000014 375.7 19.4M370.3 15.0L375.7 19.4L369.3 22.3", "o"], ["t", 35.2, 103.0, "1", "k", 40]]},
+    {"k": "own", "crop": [-6, -22, 472, 232], "marks": [["paint", "M306.715 26.4L444.685 26.4L426.8 197L324.6 197Z", "b"], ["paint", "M4 77.2L66.4 77.2L57.2 128.8L13.2 128.8Z", "w"], ["paint", "M88.4 77.2L150.8 77.2L141.6 128.8L97.6 128.8Z", "w"], ["paint", "M172.8 77.2L235.2 77.2L226 128.8L182 128.8Z", "w"], ["path", "M119.6 73.0Q247.64999999999998 -2.6000000000000014 375.7 19.4M370.4 14.8L375.7 19.4L369.2 22.0", "o"], ["path", "M204.0 73.0Q289.85 -2.6000000000000014 375.7 19.4M370.8 14.4L375.7 19.4L369.0 21.5", "o"], ["t", 35.2, 103.0, "1", "k", 40], ["t", 119.6, 103.0, "2", "k", 40], ["t", 204.0, 103.0, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, -22, 472, 232], "marks": [["paint", "M306.715 26.4L444.685 26.4L426.8 197L324.6 197Z", "b"], ["paint", "M4 77.2L66.4 77.2L57.2 128.8L13.2 128.8Z", "w"], ["paint", "M88.4 77.2L150.8 77.2L141.6 128.8L97.6 128.8Z", "w"], ["paint", "M172.8 77.2L235.2 77.2L226 128.8L182 128.8Z", "w"], ["t", 35.2, 103.0, "1", "k", 40], ["t", 119.6, 103.0, "2", "k", 40], ["t", 204.0, 103.0, "3", "b", 48]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the one that holds the most.",
+  "steps": [
+   "Look at the 3 glasses.",
+   "Count the cups. Which has the most?",
+   "So the big glass holds the most."
+  ],
+  "why": "The one with the most cups holds the most.",
+  "say": [
+   "2 cups, 2 cups, 3 cups.",
+   "3 is the most."
+  ],
+  "answer": "The big glass holds the most. It holds 3 cups.",
+  "pic": {
+   "fp": "1jb442h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 4, 466, 364]},
+    {"k": "own", "crop": [-6, 4, 466, 364], "marks": [["t", 56.0, 294.2, "1", "k", 26], ["t", 56.0, 345.0, "2", "k", 26], ["t", 202.0, 294.2, "1", "k", 26], ["t", 202.0, 345.0, "2", "k", 26], ["t", 370.5, 243.4, "1", "k", 26], ["t", 370.5, 294.2, "2", "k", 26], ["t", 370.5, 345.0, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, 4, 466, 364], "marks": [["t", 56.0, 294.2, "1", "k", 26], ["t", 56.0, 345.0, "2", "k", 26], ["t", 202.0, 294.2, "1", "k", 26], ["t", 202.0, 345.0, "2", "k", 26], ["t", 370.5, 243.4, "1", "k", 26], ["t", 370.5, 294.2, "2", "k", 26], ["t", 370.5, 345.0, "3", "b", 34], ["path", "M305 13h131a14 14 0 0 1 14 14v172a14 14 0 0 1 -14 14h-131a14 14 0 0 1 -14 -14v-172a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the one that holds the most.",
+  "steps": [
+   "Look at the mug, bowl and glass.",
+   "Count the cups. Which has the most?",
+   "So the bowl holds the most. Circle it."
+  ],
+  "why": "The one with the most cups holds the most.",
+  "say": [
+   "1 cup, 4 cups, 2 cups.",
+   "4 is the most."
+  ],
+  "answer": "The bowl holds the most. It holds 4 cups.",
+  "pic": {
+   "fp": "1yzs36e",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -2, 484, 318]},
+    {"k": "own", "crop": [-8, -2, 484, 318], "marks": [["t", 50.4, 290.8, "1", "k", 26], ["t", 257.3, 138.4, "1", "k", 26], ["t", 257.3, 189.2, "2", "k", 26], ["t", 257.3, 240.0, "3", "k", 26], ["t", 257.3, 290.8, "?", "k", 20], ["t", 439.4, 240.0, "1", "k", 26], ["t", 439.4, 290.8, "2", "k", 26]]},
+    {"k": "own", "crop": [-8, -2, 484, 318], "marks": [["t", 50.4, 290.8, "1", "k", 26], ["t", 257.3, 138.4, "1", "k", 26], ["t", 257.3, 189.2, "2", "k", 26], ["t", 257.3, 240.0, "3", "k", 26], ["t", 257.3, 290.8, "4", "b", 34], ["t", 439.4, 240.0, "1", "k", 26], ["t", 439.4, 290.8, "2", "k", 26], ["path", "M161 6h188a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-188a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the one that holds the most.",
+  "steps": [
+   "Look at the glass, jug and bottle.",
+   "Count the cups. Which has the most?",
+   "So the jug holds the most. Circle it."
+  ],
+  "why": "The one with the most cups holds the most.",
+  "say": [
+   "2 cups, 4 cups, 3 cups.",
+   "4 is the most."
+  ],
+  "answer": "The jug holds the most. It holds 4 cups.",
+  "pic": {
+   "fp": "zs0fxf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 0, 478, 366]},
+    {"k": "own", "crop": [-6, 0, 478, 366], "marks": [["t", 51.5, 291.0, "1", "k", 26], ["t", 51.5, 341.8, "2", "k", 26], ["t", 250.0, 189.4, "1", "k", 26], ["t", 250.0, 240.2, "2", "k", 26], ["t", 250.0, 291.0, "3", "k", 26], ["t", 250.0, 341.8, "?", "k", 20], ["t", 431.0, 240.2, "1", "k", 26], ["t", 431.0, 291.0, "2", "k", 26], ["t", 431.0, 341.8, "3", "k", 26]]},
+    {"k": "own", "crop": [-6, 0, 478, 366], "marks": [["t", 51.5, 291.0, "1", "k", 26], ["t", 51.5, 341.8, "2", "k", 26], ["t", 250.0, 189.4, "1", "k", 26], ["t", 250.0, 240.2, "2", "k", 26], ["t", 250.0, 291.0, "3", "k", 26], ["t", 250.0, 341.8, "4", "b", 34], ["t", 431.0, 240.2, "1", "k", 26], ["t", 431.0, 291.0, "2", "k", 26], ["t", 431.0, 341.8, "3", "k", 26], ["path", "M186 7h128a14 14 0 0 1 14 14v130a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-130a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the one that holds more.",
+  "steps": [
+   "One is tall. One is wide.",
+   "Count the cups. Which has more?",
+   "So the wide tub holds more. Circle it."
+  ],
+  "why": "Tall does not always hold more. We count the cups.",
+  "say": [
+   "The tall glass holds 2 cups.",
+   "The wide tub holds 3 cups.",
+   "3 is more than 2."
+  ],
+  "answer": "The wide tub holds more. It holds 3 cups.",
+  "pic": {
+   "fp": "1i35ko7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 8, 306, 296]},
+    {"k": "own", "crop": [-6, 8, 306, 296], "marks": [["t", 30.0, 229.4, "1", "k", 26], ["t", 30.0, 280.2, "2", "k", 26], ["t", 217.0, 178.6, "1", "k", 26], ["t", 217.0, 229.4, "2", "k", 26], ["t", 217.0, 280.2, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, 8, 306, 296], "marks": [["t", 30.0, 229.4, "1", "k", 26], ["t", 30.0, 280.2, "2", "k", 26], ["t", 217.0, 178.6, "1", "k", 26], ["t", 217.0, 229.4, "2", "k", 26], ["t", 217.0, 280.2, "3", "b", 34], ["path", "M153 44h130a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the order from the least to the most.",
+  "steps": [
+   "Count the cups under each one.",
+   "The mug has the least. What is next?",
+   "Then the bottle. What is last?",
+   "So the order is mug, bottle, bucket."
+  ],
+  "why": "Fewer cups means it holds less.",
+  "say": [
+   "1 cup, 2 cups, 4 cups.",
+   "Mug, bottle, bucket."
+  ],
+  "answer": "The order is mug (1 cup), bottle (2 cups), bucket (4 cups).",
+  "pic": {
+   "fp": "wwhrbe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 18, 446, 350], "marks": [["t", 60.5, 190.6, "1", "k", 26], ["t", 60.5, 241.4, "2", "k", 26], ["t", 60.5, 292.2, "3", "k", 26], ["t", 60.5, 343.0, "?", "k", 20], ["t", 243.0, 343.0, "1", "k", 26], ["t", 399.0, 292.2, "1", "k", 26], ["t", 399.0, 343.0, "2", "k", 26]]},
+    [{"k": "own", "crop": [-6, 18, 446, 350], "h": 190}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["path", "M148 3088q30 0 28 24q-2 24 -28 24", "k"], ["paint", "M76 3078h72v72h-72Z", "b"], ["paint", "M94 3161h36l-5 34h-26Z", "b"], ["t", 112.0, 3178, "1", "b", 28], ["t", 312, 3110, "?", "k", 40], ["t", 512, 3110, "?", "k", 40]]}],
+    [{"k": "own", "crop": [-6, 18, 446, 350], "h": 190}, {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["path", "M148 3088q30 0 28 24q-2 24 -28 24", "k"], ["paint", "M76 3078h72v72h-72Z", "b"], ["paint", "M94 3161h36l-5 34h-26Z", "b"], ["t", 112.0, 3178, "1", "b", 28], ["paint", "M300 3030h24v24q13 8 13 24v72h-50v-72q0 -16 13 -24Z", "b"], ["paint", "M273 3161h36l-5 34h-26Z", "b"], ["paint", "M315 3161h36l-5 34h-26Z", "b"], ["t", 291.0, 3178, "1", "k", 22], ["t", 333.0, 3178, "2", "b", 28], ["t", 512, 3110, "?", "k", 40]]}],
+    {"k": "own", "crop": [0, 3000, 624, 200], "marks": [["path", "M148 3088q30 0 28 24q-2 24 -28 24", "k"], ["paint", "M76 3078h72v72h-72Z", "b"], ["paint", "M94 3161h36l-5 34h-26Z", "b"], ["t", 112.0, 3178, "1", "b", 28], ["paint", "M300 3030h24v24q13 8 13 24v72h-50v-72q0 -16 13 -24Z", "b"], ["paint", "M273 3161h36l-5 34h-26Z", "b"], ["paint", "M315 3161h36l-5 34h-26Z", "b"], ["t", 291.0, 3178, "1", "k", 22], ["t", 333.0, 3178, "2", "b", 28], ["path", "M469 3058Q512 3010 555 3058", "k"], ["paint", "M465 3058h94l-13 92h-68Z", "b"], ["paint", "M431 3161h36l-5 34h-26Z", "b"], ["paint", "M473 3161h36l-5 34h-26Z", "b"], ["paint", "M515 3161h36l-5 34h-26Z", "b"], ["paint", "M557 3161h36l-5 34h-26Z", "b"], ["t", 449.0, 3178, "1", "k", 22], ["t", 491.0, 3178, "2", "k", 22], ["t", 533.0, 3178, "3", "k", 22], ["t", 575.0, 3178, "4", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the one that holds more.",
+  "steps": [
+   "Look at the mug and the bucket.",
+   "Fill the mug with water.",
+   "Pour it in the bucket. Is there room?",
+   "So the bucket holds more. Circle it."
+  ],
+  "why": "The mug of water fits in, and there is still room.",
+  "say": [
+   "Pour it in.",
+   "There is still room.",
+   "The bucket holds more."
+  ],
+  "answer": "The bucket holds more than the mug.",
+  "pic": {
+   "fp": "kkv8f8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -10, 460, 262]},
+    {"k": "own", "crop": [-8, -10, 460, 262], "marks": [["paint", "M20 121L123 121L123 224.5L20 224.5Z", "b"]]},
+    {"k": "own", "crop": [-8, -10, 460, 262], "marks": [["paint", "M283.985 172L400.938 172L394 225L291 225Z", "b"], ["path", "M72 112Q206.0 0 340 150M338.6 142.1L340 150L332.3 147.7", "o"]]},
+    {"k": "own", "crop": [-8, -10, 460, 262], "marks": [["paint", "M283.985 172L400.938 172L394 225L291 225Z", "b"], ["path", "M255 -4h178a14 14 0 0 1 14 14v224a14 14 0 0 1 -14 14h-178a14 14 0 0 1 -14 -14v-224a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many cups fill the bowl.",
+  "steps": [
+   "Look at the cups under the bowl.",
+   "Touch each cup. How many?",
+   "So 3 cups fill the bowl. Circle 3."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 cups fill the bowl."
+  ],
+  "answer": "3 cups fill the bowl.",
+  "pic": {
+   "fp": "1xy9l8x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 4, 480, 270], "marks": [["path", "M76 104h42a14 14 0 0 1 14 14v140a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-140a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, 4, 480, 270], "marks": [["t", 97.0, 132.2, "1", "k", 32], ["t", 97.0, 188.6, "2", "k", 32], ["t", 97.0, 245.0, "?", "k", 26]]},
+    {"k": "own", "crop": [-6, 4, 480, 270], "marks": [["t", 97.0, 132.2, "1", "k", 32], ["t", 97.0, 188.6, "2", "k", 32], ["t", 97.0, 245.0, "3", "b", 40], ["path", "M328 92.6h44a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

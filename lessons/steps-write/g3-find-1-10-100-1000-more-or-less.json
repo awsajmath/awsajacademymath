@@ -129,7 +129,8 @@
    "3,562 − 1,000 = 2,562.",
    "Wafa is not right."
   ],
-  "answer": "No. 3,562 is 1,000 more than 2,562."
+  "answer": "No. 3,562 is 1,000 more than 2,562.",
+  "keep": [0, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["3", "5", "6", "2"], ["1", "0", "0", "0"], ["?", "5", "6", "2"]], {"names": ["3,562", "− 1,000", "="], "hl": 0}]]}, 2, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["3", "5", "6", "2"], ["1", "0", "0", "0"], ["2", "5", "6", "2"]], {"names": ["3,562", "− 1,000", "="]}], ["eq", "{b:2,562} + 1,000 = 3,562", 30], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-0": {
   "goal": "We find: the number shown, and 100 more.",
@@ -444,6 +445,7 @@
    "Count in tens to 100.",
    "10 tens is 1 hundred."
   ],
-  "answer": "Ten tens make one hundred."
+  "answer": "Ten tens make one hundred.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 tens"}], ["eq", "=", 50], ["b10", 1, 0, 0, {"lab": "1 hundred"}], {"gap": 40}], ["eq", "10 tens = {b:1 hundred} = 100", 32]]}]
  }
 }

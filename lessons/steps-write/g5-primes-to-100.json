@@ -642,6 +642,7 @@
     ["Take out the 9s. Every 9 divides by 3. Only 5 + 1 is left to test.", {"k": "bar", "rows": [{"top": "51", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [6, "5 + 1", "g"]]}]}],
     ["So add the digits. Is the sum in the 3 times table? Write yes or no.", [{"k": "bar", "rows": [{"top": "51", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [6, "5 + 1", "g"]]}]}, {"k": "eq", "rows": ["5 + 1 = ?"]}]]
    ]
-  }
+  },
+  "mid": {"2": ["6"]}
  }
 }

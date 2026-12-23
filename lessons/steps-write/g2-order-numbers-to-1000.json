@@ -351,7 +351,8 @@
    "Badr is not right."
   ],
   "answer": "No. 84 has no hundreds. 435 is the greatest.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "3", "5"], ["3", "4", "8"], ["", "8", "4"]], {"hl": 0, "names": ["greatest", "", "smallest"]}], ["opt", ["Yes", "No"], {}]]}]
  },
  "wedo-4": {
   "goal": "We find: the list in ascending order.",
@@ -418,7 +419,8 @@
    "Greatest first."
   ],
   "answer": "Most to least: 520, 250, 205 riyals.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [1, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "2", "0"], ["2", "5", "0"], ["2", "0", "5"]], {"names": ["most", "", "least"]}], ["eq", "{b:520},  {b:250},  {b:205}", 32]]}]
  },
  "youdo-6": {
   "goal": "We find: the missing digit in 325, 3?5, 345.",
@@ -434,7 +436,8 @@
    "Tens between 2 and 4.",
    "The digit is 3."
   ],
-  "answer": "The missing digit is 3: 325, 335, 345."
+  "answer": "The missing digit is 3: 325, 335, 345.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "2", "5"], ["3", "?", "5"], ["3", "4", "5"]], {"hl": 0}]]}, 0, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "2", "5"], ["3", "3", "5"], ["3", "4", "5"]], {"hl": 1}], ["eq", "325,  {b:335},  345", 38]]}]
  },
  "exit-1": {
   "goal": "We find: the prices in order from most to least.",
@@ -451,7 +454,8 @@
    "Greatest first."
   ],
   "answer": "Most to least: 279, 199, 195, 179 riyals.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "7", "9"], ["1", "9", "9"], ["1", "9", "5"], ["1", "7", "9"]], {"names": ["most", "", "", "least"]}], ["eq", "{b:279},  {b:199},  {b:195},  {b:179}", 30]]}]
  },
  "warm-3": {
   "goal": "We find: 45 + 30 = ?",

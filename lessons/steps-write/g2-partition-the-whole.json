@@ -465,7 +465,7 @@
    "1/5: not the same. Not 1.",
    "8/8: top and bottom are the same. Equal to 1.",
    "3/4: not the same. Not 1.",
-   "So 5/5 and 8/8 are equal to 1."
+   "So circle 5/5 and 8/8. They are equal to 1."
   ],
   "why": "When the top and bottom numbers are the same, we have every part: 1 whole.",
   "say": [
@@ -473,7 +473,8 @@
    "5 fifths is 1.",
    "8 eighths is 1."
   ],
-  "answer": "5/5 and 8/8 are equal to 1."
+  "answer": "5/5 and 8/8 are equal to 1.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["fr", [[5, 5, "5/5"], [1, 5, "1/5"], [8, 8, "8/8"], [3, 4, "3/4"]]], ["opt", [["5/5", "now"], "1/5", ["8/8", "now"], "3/4"], {}]]}]
  },
  "youdo-5": {
   "goal": "We find: 1 = 1/6 + 2/6 + ?",
@@ -523,7 +524,7 @@
    "Juice is 7 twenty-eighths."
   ],
   "answer": "7/28 of the class drink juice.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[28, "the whole class", "b"]]]], {"top": "28 children = 28/28"}]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "12 + 9 = [21]", 34]]}, {"k": "gk", "p": [["bar", [["", [[21, "milk and water 21", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "28 − 21 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "juice 7", "y"]]]], {"top": "28 children"}], ["eq", "juice = [7/28]", 34]]}],
+  "keep": [{"k": "gk", "p": [["bar", [["", [[28, "the whole class", "b"]]]], {"top": "28 children = 28/28"}]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "12 + 9 = [21]", 34]]}, {"k": "gk", "p": [["bar", [["", [[21, "milk and water 21", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "28 − 21 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "juice 7", "y"]]]], {"top": "28 children"}], ["eq", "juice = {b:7/28}", 40]]}],
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["bar", [["", [[21, "milk and water: 12 + 9", "g"], [7, "?", "e"]]]], {"top": "28 children"}], ["eq", "28 − [ ] = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[12, "milk 12", "o"], [9, "water 9", "g"], [7, "juice ?", "e"]]]], {"top": "28 children"}], ["eq", "juice = [?] out of 28", 34]]}]
  },
  "youdo-7": {

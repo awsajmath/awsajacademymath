@@ -496,16 +496,18 @@
  "warm-1": {
   "goal": "We find: 46 + 27 = ?",
   "steps": [
-   "Add the tens: 40 + 20 = 60.",
-   "Add the ones: 6 + 7 = 13.",
-   "Put them together: 60 + 13 = 73.",
+   "Write 46 and 27 in columns.",
+   "Add the ones: 6 + 7 = 13. Write 3. Exchange 10 ones for 1 ten.",
+   "Add the tens: 4 + 2 + 1.",
    "So 46 + 27 = 73."
   ],
-  "why": "Add tens to tens and ones to ones.",
+  "why": "10 ones make 1 ten. We add the new ten too.",
   "say": [
-   "Add the tens.",
+   "Add the ones first.",
+   "Exchange 10 ones for 1 ten.",
    "46 + 27 = 73."
   ],
-  "answer": "46 + 27 = 73."
+  "answer": "46 + 27 = 73.",
+  "keep": [-1, -1, -1, -1, -1]
  }
 }

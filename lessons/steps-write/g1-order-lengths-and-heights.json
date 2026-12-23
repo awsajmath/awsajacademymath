@@ -328,7 +328,8 @@
    "The units must be the same.",
    "1 m is 100 cm."
   ],
-  "answer": "1 m is 100 cm, and 9 cm is less than 100 cm, so 1 m is longer."
+  "answer": "1 m is 100 cm, and 9 cm is less than 100 cm, so 1 m is longer.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["9 cm", [[9, "", "r"]]], ["1 m", [[100, "100 cm", "b"]]]], {}], ["eq", "9 cm < 100 cm", 38], ["eq", "{b:1 m} is longer.", 32]]}]
  },
  "pre-0": {
   "goal": "We find: how long the line is.",

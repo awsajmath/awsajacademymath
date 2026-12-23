@@ -371,7 +371,8 @@
    "8 − 3 = 5.",
    "8 + 5 = 13."
   ],
-  "answer": "The oranges are 5 kg. The total is 13 kg."
+  "answer": "The oranges are 5 kg. The total is 13 kg.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["apples", [[8, "8 kg", "r"]]], ["oranges", [[5, "5 kg", "b"], [3, "3 less", "k"]]]], {}], ["eq", "8 − 3 = {b:5}", 32]]}, {"k": "gk", "p": [["bar", [["", [[8, "apples 8 kg", "r"], [5, "oranges 5 kg", "b"]]]], {"top": "?"}], ["eq", "8 + 5 = [?]", 32]]}, {"k": "gk", "p": [["bar", [["", [[8, "apples 8 kg", "r"], [5, "oranges 5 kg", "b"]]]], {"top": "13 kg"}], ["eq", "8 + 5 = {b:13} kg", 32]]}]
  },
  "youdo-7": {
   "goal": "We decide: does 1 more 5 kg bag make it balance?",
@@ -387,7 +388,8 @@
    "4 bags of 5 is 20.",
    "Both sides are the same."
   ],
-  "answer": "True. 12 kg + 8 kg = 20 kg and 4 bags of 5 kg = 20 kg."
+  "answer": "True. 12 kg + 8 kg = 20 kg and 4 bags of 5 kg = 20 kg.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[12, "12 kg", "b"], [8, "8 kg", "g"]]]], {"top": "20 kg"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"t": "5 kg", "k": "box", "c": ["r", "r", "r", "b"], "lab": ["", "", "", "1 more"]}]]}, {"k": "gk", "p": [["nl", 0, 22, 1, {"j": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"]], "m": {"20": "b"}, "l": 5}]]}, {"k": "gk", "p": [["bal", "4 bags: 20 kg", "12 + 8 = 20 kg", 0], ["opt", ["True", "False"], {}]]}]
  },
  "wedo-2": {
   "goal": "We find: the mass of 1 part of the cube.",

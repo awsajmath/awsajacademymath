@@ -100,7 +100,7 @@
   "steps": [
    "A, B and C are pyramids. Their faces are all flat.",
    "D is a cone. It has a curved surface.",
-   "So D, the cone, is the odd one out."
+   "So circle D. The cone is the odd one out."
   ],
   "why": "Only the cone has a curved surface.",
   "say": [
@@ -108,7 +108,8 @@
    "The cone has a curved surface.",
    "D is the odd one out."
   ],
-  "answer": "D, the cone, is the odd one out."
+  "answer": "D, the cone, is the odd one out.",
+  "keep": [0, {"k": "gk", "p": [["sol", "cone", "D: a cone"]]}, {"k": "gk", "p": [["row", ["col", ["sol", "pyramid"], ["opt", ["A"], {}]], ["col", ["sol", "pyramid"], ["opt", ["B"], {}]], ["col", ["sol", "pyramid"], ["opt", ["C"], {}]], ["col", ["sol", "cone"], ["opt", ["D"], {}]], {"gap": 30}]]}]
  },
  "youdo-3": {
   "goal": "We find: the rule for the set.",

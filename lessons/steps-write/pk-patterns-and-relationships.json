@@ -1,0 +1,423 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each one. Count. How many?",
+   "So there are 6 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M21.6 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 69a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 69a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 32], ["t", 105.4, 32.6, "2", "k", 32], ["t", 32.6, 69, "3", "k", 32], ["t", 105.4, 69, "4", "k", 32], ["t", 32.6, 105.4, "5", "k", 32], ["t", 105.4, 105.4, "?", "k", 32]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M21.6 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 32.6a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 69a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 69a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M21.6 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M94.4 105.4a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 32], ["t", 105.4, 32.6, "2", "k", 32], ["t", 32.6, 69, "3", "k", 32], ["t", 105.4, 69, "4", "k", 32], ["t", 32.6, 105.4, "5", "k", 32], ["t", 105.4, 105.4, "6", "b", 40]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the lighter one.",
+  "steps": [
+   "Look at the feather and the bricks.",
+   "Look at each side. Which is up?",
+   "So the feather is lighter. Circle it."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "This side is up.",
+   "The feather is lighter."
+  ],
+  "answer": "The feather is lighter.",
+  "pic": {
+   "fp": "12pkgrz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 379, 222]},
+    {"k": "own", "crop": [-8, -8, 379, 222], "marks": [["oval", -2, 103, 152, 32], ["oval", 217, 146, 144, 34]]},
+    {"k": "own", "crop": [-8, -8, 379, 222], "marks": [["path", "M11 26h124a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-124a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the tree next to the house.",
+  "steps": [
+   "Find the house. Point to it.",
+   "Look at the 2 trees. Which is close?",
+   "So this tree is next to the house."
+  ],
+  "why": "Next to means right beside.",
+  "say": [
+   "Next to means beside.",
+   "This tree is next to it."
+  ],
+  "answer": "The tree at the top is next to the house.",
+  "pic": {
+   "fp": "1ytfj4g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 368, 268], "marks": [["path", "M56 54h79a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-79a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 368, 268], "marks": [["path", "M56 54h79a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-79a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "y"], ["oval", 148.7, 58, 76, 96], ["oval", 249.5, 138, 76, 96]]},
+    {"k": "own", "crop": [-4, -4, 368, 268], "marks": [["path", "M166 58h42a14 14 0 0 1 14 14v67a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-67a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many ducks.",
+  "steps": [
+   "Look at the ducks.",
+   "Touch each duck. Count. How many?",
+   "So there are 9 ducks. Circle 9."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5,",
+   "6, 7, 8, 9.",
+   "9 ducks."
+  ],
+  "answer": "There are 9 ducks.",
+  "pic": {
+   "fp": "1lzwxjd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 766, 200]},
+    {"k": "own", "crop": [-8, -8, 766, 200], "marks": [["t", 32, 79, "1", "k", 26], ["t", 116, 79, "2", "k", 26], ["t", 200, 79, "3", "k", 26], ["t", 284, 79, "4", "k", 26], ["t", 368, 79, "5", "k", 26], ["t", 452, 79, "6", "k", 26], ["t", 536, 79, "7", "k", 26], ["t", 620, 79, "8", "k", 26], ["t", 704, 88, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 766, 200], "marks": [["t", 32, 79, "1", "k", 26], ["t", 116, 79, "2", "k", 26], ["t", 200, 79, "3", "k", 26], ["t", 284, 79, "4", "k", 26], ["t", 368, 79, "5", "k", 26], ["t", 452, 79, "6", "k", 26], ["t", 536, 79, "7", "k", 26], ["t", 620, 79, "8", "k", 26], ["t", 704, 79, "9", "b", 34], ["path", "M350 100h50a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the longer rod.",
+  "steps": [
+   "Look at the 2 rods.",
+   "They start together. Which goes farther?",
+   "So the yellow rod is longer. Circle it."
+  ],
+  "why": "The rods start at the same line. The longer one goes farther.",
+  "say": [
+   "They start together.",
+   "The yellow one goes farther."
+  ],
+  "answer": "The yellow rod is longer.",
+  "pic": {
+   "fp": "1ftp46i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -8, 262, 167]},
+    {"k": "own", "crop": [-12, -8, 262, 167], "marks": [["oval", 219, -1, 24, 52], ["oval", 130, 100, 24, 52]]},
+    {"k": "own", "crop": [-12, -8, 262, 167], "marks": [["path", "M10 -4h218a14 14 0 0 1 14 14v29a14 14 0 0 1 -14 14h-218a14 14 0 0 1 -14 -14v-29a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the 2 rods that are the same length.",
+  "steps": [
+   "Look at the 3 rods.",
+   "Look at the ends. Which 2 match?",
+   "So the 2 purple rods match. Circle them."
+  ],
+  "why": "Same length means both ends match.",
+  "say": [
+   "They start together.",
+   "The ends match.",
+   "They are the same length."
+  ],
+  "answer": "The 2 purple rods are the same length.",
+  "pic": {
+   "fp": "rwbzhx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -8, 216, 180]},
+    {"k": "own", "crop": [-12, -8, 216, 180], "marks": [["oval", 176, -1, 22, 52], ["oval", 85, 56, 22, 52], ["oval", 176, 114, 22, 52]]},
+    {"k": "own", "crop": [-12, -8, 216, 180], "marks": [["line", 188, -6, 188, 170, "g"], ["path", "M10 -3h172a14 14 0 0 1 14 14v27a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-27a14 14 0 0 1 14 -14Z", "b"], ["path", "M10 112h172a14 14 0 0 1 14 14v27a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-27a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many small rods match 1 purple rod.",
+  "steps": [
+   "Look at the purple rod.",
+   "The ends match. Count the small rods.",
+   "So 4 small rods match 1 purple rod."
+  ],
+  "why": "The rods start together and the ends match.",
+  "say": [
+   "1, 2, 3, 4.",
+   "4 small rods.",
+   "They match 1 purple rod."
+  ],
+  "answer": "4 small rods measure the same as 1 purple rod.",
+  "pic": {
+   "fp": "x4wmx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["path", "M11 -4h304a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-304a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["line", 324, -5, 324, 173, "g"], ["t", 44.0, 128, "1", "k", 34], ["t", 124.0, 128, "2", "k", 34], ["t", 204.0, 128, "3", "k", 34], ["t", 284.0, 128, "?", "k", 34]]},
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["line", 324, -5, 324, 173, "g"], ["t", 44.0, 128, "1", "k", 34], ["t", 124.0, 128, "2", "k", 34], ["t", 204.0, 128, "3", "k", 34], ["t", 284.0, 128, "4", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many small rods match 1 green rod.",
+  "steps": [
+   "Look at the green rod.",
+   "The ends match. Count the small rods.",
+   "So 6 small rods match 1 green rod."
+  ],
+  "why": "The rods start together and the ends match.",
+  "say": [
+   "1, 2, 3, 4, 5, 6.",
+   "6 small rods.",
+   "They match 1 green rod."
+  ],
+  "answer": "6 small rods measure the same as 1 green rod.",
+  "pic": {
+   "fp": "19i540g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 412, 158], "marks": [["path", "M11 -4h368a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-368a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 412, 158], "marks": [["line", 388, -5, 388, 144, "g"], ["t", 36.0, 106, "1", "k", 34], ["t", 100.0, 106, "2", "k", 34], ["t", 164.0, 106, "3", "k", 34], ["t", 228.0, 106, "4", "k", 34], ["t", 292.0, 106, "5", "k", 34], ["t", 356.0, 106, "?", "k", 34]]},
+    {"k": "own", "crop": [-10, -10, 412, 158], "marks": [["line", 388, -5, 388, 144, "g"], ["t", 36.0, 106, "1", "k", 34], ["t", 100.0, 106, "2", "k", 34], ["t", 164.0, 106, "3", "k", 34], ["t", 228.0, 106, "4", "k", 34], ["t", 292.0, 106, "5", "k", 34], ["t", 356.0, 106, "6", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many red rods match 1 green rod.",
+  "steps": [
+   "Look at the green rod.",
+   "The ends match. Count the red rods.",
+   "So 3 red rods match 1 green rod."
+  ],
+  "why": "The rods start together and the ends match.",
+  "say": [
+   "1, 2, 3.",
+   "3 red rods.",
+   "They match 1 green rod."
+  ],
+  "answer": "3 red rods measure the same as 1 green rod.",
+  "pic": {
+   "fp": "1kc2co8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 412, 158], "marks": [["path", "M11 -4h368a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-368a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 412, 158], "marks": [["line", 388, -5, 388, 144, "g"], ["t", 68.0, 106, "1", "k", 34], ["t", 196.0, 106, "2", "k", 34], ["t", 324.0, 106, "?", "k", 34]]},
+    {"k": "own", "crop": [-10, -10, 412, 158], "marks": [["line", 388, -5, 388, 144, "g"], ["t", 68.0, 106, "1", "k", 34], ["t", 196.0, 106, "2", "k", 34], ["t", 324.0, 106, "3", "b", 42]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many red rods match 1 brown rod.",
+  "steps": [
+   "Look at the brown rod.",
+   "The ends match. Count the red rods.",
+   "So 4 red rods match 1 brown rod."
+  ],
+  "why": "The rods start together and the ends match.",
+  "say": [
+   "1, 2, 3, 4.",
+   "4 red rods.",
+   "They match 1 brown rod."
+  ],
+  "answer": "4 red rods measure the same as 1 brown rod.",
+  "pic": {
+   "fp": "1q9pgp6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 476, 144], "marks": [["path", "M11 -4h432a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-432a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 476, 144], "marks": [["line", 452, -5, 452, 129, "g"], ["t", 60.0, 96, "1", "k", 34], ["t", 172.0, 96, "2", "k", 34], ["t", 284.0, 96, "3", "k", 34], ["t", 396.0, 96, "?", "k", 34]]},
+    {"k": "own", "crop": [-10, -10, 476, 144], "marks": [["line", 452, -5, 452, 129, "g"], ["t", 60.0, 96, "1", "k", 34], ["t", 172.0, 96, "2", "k", 34], ["t", 284.0, 96, "3", "k", 34], ["t", 396.0, 96, "4", "b", 42]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how long the purple rod is.",
+  "steps": [
+   "Look at the purple rod.",
+   "Count the red rods. How many?",
+   "2 red rods. Do the ends match?",
+   "So the purple rod is double the red."
+  ],
+  "why": "Double means 2 the same.",
+  "say": [
+   "2 red rods match 1 purple.",
+   "Purple is double red."
+  ],
+  "answer": "The purple rod is double the length of the red rod.",
+  "pic": {
+   "fp": "1ga7hxk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["path", "M11 -4h304a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-304a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["t", 84, 128, "1", "k", 36], ["t", 244, 128, "?", "k", 36]]},
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["line", 324, -5, 324, 173, "g"], ["oval", 309, -2, 26, 84], ["oval", 309, 86, 26, 84], ["t", 84, 128, "1", "k", 36], ["t", 244, 128, "2", "k", 36]]},
+    {"k": "own", "crop": [-10, -10, 348, 186], "marks": [["line", 324, -5, 324, 173, "g"], ["t", 84, 128, "1", "k", 36], ["t", 244, 128, "2", "b", 44]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the longer rod.",
+  "steps": [
+   "Look at the starts. Are they the same?",
+   "No. Move the green rod back.",
+   "Now look at the ends. Which goes farther?",
+   "So the yellow rod is longer. Circle it."
+  ],
+  "why": "It is fair when the rods start at the same place.",
+  "say": [
+   "It was not fair.",
+   "Now they start together.",
+   "The yellow rod is longer."
+  ],
+  "answer": "It was not fair. When the rods start together, the yellow rod is longer.",
+  "pic": {
+   "fp": "hkge2y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -8, 420, 152], "marks": [["oval", -7, -1, 22, 68], ["oval", 185, 72, 22, 68]]},
+    {"k": "own", "crop": [-14, -8, 420, 152], "marks": [["fill", 190, 72, 204, 69, "w"], ["path", "M196 77.6H388V135.2H196Z", "n"], ["line", 4, -4, 4, 142, "b"], ["paint", "M4 77.6h192v57.6h-192Z", "g"], ["arrow", 290, 106, 205, 106]]},
+    {"k": "own", "crop": [-14, -8, 420, 152], "marks": [["fill", 190, 72, 204, 69, "w"], ["line", 4, -4, 4, 142, "b"], ["paint", "M4 77.6h192v57.6h-192Z", "g"], ["oval", 313, -1, 22, 68], ["oval", 185, 72, 22, 68]]},
+    {"k": "own", "crop": [-14, -8, 420, 152], "marks": [["fill", 190, 72, 204, 69, "w"], ["line", 4, -4, 4, 142, "b"], ["paint", "M4 77.6h192v57.6h-192Z", "g"], ["path", "M9 -4h310a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-310a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the missing rod in the stairs.",
+  "steps": [
+   "Look at the stairs. One is missing.",
+   "Count the steps. What is missing?",
+   "So the light green rod fits. It is 3."
+  ],
+  "why": "Each step is 1 longer.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "Each step is 1 longer.",
+   "The light green rod fits."
+  ],
+  "answer": "The light green rod is missing. It is 3 long.",
+  "pic": {
+   "fp": "1ayr4l3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -6, 308, 312], "marks": [["path", "M11 118h154a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-10, -6, 308, 312], "marks": [["t", 32, 29.2, "1", "k", 34], ["t", 60, 89.6, "2", "k", 34], ["t", 88, 150.0, "?", "k", 34], ["t", 116, 210.39999999999998, "4", "k", 34], ["t", 144, 270.8, "5", "k", 34]]},
+    {"k": "own", "crop": [-10, -6, 308, 312], "marks": [["paint", "M4 124.8h168v50.4h-168Z", "g"], ["t", 32, 29.2, "1", "k", 34], ["t", 60, 89.6, "2", "k", 34], ["t", 88, 150.0, "3", "b", 34], ["t", 116, 210.39999999999998, "4", "k", 34], ["t", 144, 270.8, "5", "k", 34], ["path", "M10 117h156a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-156a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many small rods match the long rod.",
+  "steps": [
+   "Look at the green rod.",
+   "The ends match. Count the small rods.",
+   "So 3 small rods match. Circle 3."
+  ],
+  "why": "The rods start together and the ends match.",
+  "say": [
+   "1, 2, 3.",
+   "3 small rods match."
+  ],
+  "answer": "3 small rods measure the same as the long rod.",
+  "pic": {
+   "fp": "1urq13t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-60, -8, 380, 284], "marks": [["path", "M17 -4h227a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-227a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-60, -8, 380, 284], "marks": [["line", 250, -4, 250, 172, "g"], ["t", 50, 128, "1", "k", 34], ["t", 130, 128, "2", "k", 34], ["t", 210, 128, "?", "k", 34]]},
+    {"k": "own", "crop": [-60, -8, 380, 284], "marks": [["line", 250, -4, 250, 172, "g"], ["t", 50, 128, "1", "k", 34], ["t", 130, 128, "2", "k", 34], ["t", 210, 128, "3", "b", 42], ["path", "M105 183h50a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the small rods that match the long rod.",
+  "steps": [
+   "Look at the long rod.",
+   "Look at the ends. Which row matches?",
+   "So the 4 small rods match. Circle them."
+  ],
+  "why": "The rods match when both ends are the same.",
+  "say": [
+   "3 rods are too short.",
+   "4 rods match."
+  ],
+  "answer": "The bottom row matches. It has 4 small rods.",
+  "pic": {
+   "fp": "1ln9rpp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-40, -8, 374, 274], "marks": [["path", "M11 -4h266a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-266a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-40, -8, 374, 274], "marks": [["line", 284, -5, 284, 262, "g"], ["oval", 202, 90, 24, 76], ["oval", 272, 183, 24, 76]]},
+    {"k": "own", "crop": [-40, -8, 374, 274], "marks": [["line", 284, -5, 284, 262, "g"], ["t", 39, 221, "1", "k", 32], ["t", 109, 221, "2", "k", 32], ["t", 179, 221, "3", "k", 32], ["t", 249, 221, "4", "k", 32], ["path", "M10 182h268a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-268a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the rod that is double the red rod.",
+  "steps": [
+   "Look at the red rod.",
+   "Put 2 red rods together. Which matches?",
+   "So the purple rod is double. Circle it."
+  ],
+  "why": "Double means 2 the same. 2 red rods match the purple rod.",
+  "say": [
+   "1 red, 2 reds.",
+   "2 reds match the purple rod."
+  ],
+  "answer": "The purple rod is double the red rod.",
+  "pic": {
+   "fp": "owquqz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-40, -8, 374, 304], "marks": [["path", "M11 -4h98a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-40, -8, 374, 304], "marks": [["paint", "M116 4h112v50.4h-112Z", "r"], ["t", 60, 29, "1", "k", 34], ["t", 172, 29, "2", "k", 34], ["line", 228, -4, 228, 292, "g"]]},
+    {"k": "own", "crop": [-40, -8, 374, 304], "marks": [["paint", "M116 4h112v50.4h-112Z", "r"], ["t", 60, 29, "1", "k", 34], ["t", 172, 29, "2", "k", 34], ["line", 228, -4, 228, 292, "g"], ["path", "M10 149h212a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-212a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many red rods match the long rod.",
+  "steps": [
+   "Look. 1 red rod is too short.",
+   "Draw 1 more. Do the ends match?",
+   "So 3 red rods match the long rod."
+  ],
+  "why": "We stop when the ends match.",
+  "say": [
+   "Draw 1 more. Draw 1 more.",
+   "3 red rods match."
+  ],
+  "answer": "Draw 2 more red rods. 3 red rods measure the same as the long rod.",
+  "pic": {
+   "fp": "reshss",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -8, 292, 130]},
+    {"k": "own", "crop": [-10, -8, 292, 130], "marks": [["paint", "M92 67.6h88v39.6h-88Z", "r", 1], ["oval", 260, -2, 16, 52], ["oval", 172, 61, 16, 52], ["t", 48, 87, "1", "k", 36], ["t", 136, 87, "2", "k", 36]]},
+    {"k": "own", "crop": [-10, -8, 292, 130], "marks": [["paint", "M92 67.6h88v39.6h-88Z", "r", 1], ["paint", "M180 67.6h88v39.6h-88Z", "r", 1], ["line", 268, -5, 268, 116, "g"], ["t", 48, 87, "1", "k", 36], ["t", 136, 87, "2", "k", 36], ["t", 224, 87, "3", "b", 44]]}
+   ]
+  }
+ }
+}

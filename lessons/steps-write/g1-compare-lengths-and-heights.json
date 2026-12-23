@@ -276,7 +276,8 @@
    "Less length is shorter."
   ],
   "answer": "A is shorter than B.",
-  "note": "The card text shows only \"Circle the word.\"; the lengths (6 cm and 11 cm) and the sentence are in the picture, taken from the guide. The answer \"shorter\" is from the key."
+  "note": "The card text shows only \"Circle the word.\"; the lengths (6 cm and 11 cm) and the sentence are in the picture, taken from the guide. The answer \"shorter\" is from the key.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["A", [[6, "6 cm", "o"]]], ["B", [[11, "11 cm", "g"]]]]], ["eq", "6 cm < 11 cm", 32]]}, 2]
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the two lengths.",
@@ -309,7 +310,8 @@
    "A meter is longer than a centimeter.",
    "8 m is longer than 10 cm."
   ],
-  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm."
+  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["1 m", [[100, "100 cm", "g"]]], ["10 cm", [[10, "", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[8, "8 m", "g"]]], ["1 m", [[1, "1 m", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[800, "8 m", "g"]]], ["10 cm", [[10, "", "r"]]]]], ["eq", "A meter is {b:longer} than a centimeter.", 26], ["eq", "8 m is {b:longer} than 10 cm.", 26]]}]
  },
  "warm-2": {
   "goal": "We find: < or > for 41 and 19.",
@@ -355,6 +357,7 @@
    "Which number is more?",
    "9 is greater than 6."
   ],
-  "answer": "9 > 6."
+  "answer": "9 > 6.",
+  "keep": [{"k": "gk", "p": [["trk", ["6", "7", "8", "9"], {"j": "+1"}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [], "m": {"6": "b", "9": "r"}, "l": 1}]]}, {"k": "gk", "p": [["col", ["cu", [[9, "r"]]], ["cu", [[6, "b"]]]], ["cmp", "9", "6"]]}]
  }
 }

@@ -2,18 +2,425 @@
  "warm-3": {
   "goal": "We find: the triangle.",
   "steps": [
-   "Look at each shape.",
-   "Touch and count the corners of each shape.",
-   "Find the shape with 3 corners.",
-   "So the triangle is in the middle. Circle it."
+   "Look at the 3 shapes.",
+   "Count the corners. Which has 3?",
+   "So this is the triangle. Circle it."
   ],
-  "why": "The middle shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 sides and 3 corners.",
   "say": [
-   "A triangle has 3 corners.",
    "1, 2, 3 corners.",
-   "The triangle is",
-   "in the middle."
+   "3 corners make a triangle."
   ],
-  "answer": "The triangle is in the middle."
+  "answer": "The triangle is in the middle. It has 3 corners.",
+  "pic": {
+   "fp": "s4kp8g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 450, 142]},
+    {"k": "own", "crop": [-6, -6, 450, 142], "marks": [["dot", 219, 22, "r"], ["dot", 171, 108, "r"], ["dot", 267, 108, "r"], ["dot", 325, 17, "r"], ["dot", 421, 17, "r"], ["dot", 421, 113, "r"], ["dot", 325, 113, "r"]]},
+    {"k": "own", "crop": [-6, -6, 450, 142], "marks": [["dot", 219, 22, "r"], ["dot", 171, 108, "r"], ["dot", 267, 108, "r"], ["t", 219, 50, "1", "k", 26], ["t", 191, 94, "2", "k", 26], ["t", 247, 94, "3", "k", 26], ["path", "M165 2h108a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many fish there are.",
+  "steps": [
+   "Look at the fish.",
+   "Touch each fish. Count. How many?",
+   "So there are 4 fish."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 fish."
+  ],
+  "answer": "There are 4 fish.",
+  "pic": {
+   "fp": "i75wiv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 6, 322, 84]},
+    {"k": "own", "crop": [0, 6, 322, 84], "marks": [["t", 41, 72, "1", "k", 30], ["t", 123, 72, "2", "k", 30], ["t", 205, 72, "3", "k", 30], ["t", 287, 72, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 6, 322, 84], "marks": [["t", 41, 72, "1", "k", 30], ["t", 123, 72, "2", "k", 30], ["t", 205, 72, "3", "k", 30], ["t", 287, 72, "4", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the plate with 0.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Look on each plate. Which has none?",
+   "So this plate has 0. Circle it."
+  ],
+  "why": "0 means none. Nothing is there.",
+  "say": [
+   "Nothing is on this plate.",
+   "0 means none."
+  ],
+  "answer": "The plate on the right has 0.",
+  "pic": {
+   "fp": "8033l1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 374, 132]},
+    {"k": "own", "crop": [-8, -8, 374, 132], "marks": [["oval", 22, 18, 114, 78], ["oval", 219, 18, 114, 78]]},
+    {"k": "own", "crop": [-8, -8, 374, 132], "marks": [["oval", 195, -3, 164, 120, "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each sky. Which is dark?",
+   "So this is night. Circle it."
+  ],
+  "why": "At night the sky is dark and we go to bed.",
+  "say": [
+   "The sky is dark.",
+   "The moon is out.",
+   "It is night."
+  ],
+  "answer": "The picture with the bed (B) is the night picture.",
+  "pic": {
+   "fp": "1kd466d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 470, 152]},
+    {"k": "own", "crop": [-4, -8, 470, 152], "marks": [["oval", 158, 11, 44, 44], ["oval", 401, 14, 42, 42]]},
+    {"k": "own", "crop": [-4, -8, 470, 152], "marks": [["path", "M312 -3h135a14 14 0 0 1 14 14v115a14 14 0 0 1 -14 14h-135a14 14 0 0 1 -14 -14v-115a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the heavy one.",
+  "steps": [
+   "Look at the feather and the brick.",
+   "Think. Which is hard to lift?",
+   "So the brick is heavy. Circle it."
+  ],
+  "why": "Heavy means hard to lift.",
+  "say": [
+   "The brick is hard to lift.",
+   "The feather is easy to lift."
+  ],
+  "answer": "The brick (B) is heavy. The feather is light.",
+  "pic": {
+   "fp": "12k45nz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 436, 150]},
+    {"k": "own", "crop": [-4, -8, 436, 150], "marks": [["arrow", 176, 116, 176, 30], ["arrow", 408, 116, 408, 30]]},
+    {"k": "own", "crop": [-4, -8, 436, 150], "marks": [["path", "M299 -3h112a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-112a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the big ball.",
+  "steps": [
+   "Look at the 2 balls.",
+   "Look how wide. Which is bigger?",
+   "So this ball is big. Circle it."
+  ],
+  "why": "Big takes up more space than small.",
+  "say": [
+   "Look at the 2 balls.",
+   "This ball is wider.",
+   "It is big."
+  ],
+  "answer": "The ball on the right (B) is big.",
+  "pic": {
+   "fp": "1qz3gyy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 412, 170]},
+    {"k": "own", "crop": [-4, -8, 412, 170], "marks": [["line", 69, 111, 117, 111, "o"], ["line", 271, 137, 367, 137, "o"]]},
+    {"k": "own", "crop": [-4, -8, 412, 170], "marks": [["path", "M253 -3h132a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-132a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: which object is heavier.",
+  "steps": [
+   "Look at the apple and the strawberry.",
+   "Look at the scale. Which side is down?",
+   "So the apple is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The apple side is down.",
+   "The apple is heavier."
+  ],
+  "answer": "The apple is heavier than the strawberry.",
+  "pic": {
+   "fp": "cp3yvw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264]},
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["oval", 0, 203, 178, 27], ["oval", 218, 155, 178, 27]]},
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["path", "M52 100h73a14 14 0 0 1 14 14v87a14 14 0 0 1 -14 14h-73a14 14 0 0 1 -14 -14v-87a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "Look at the brick and the feather.",
+   "Look at the scale. Which side is up?",
+   "So the feather is lighter. Circle it."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "Look at the scale.",
+   "The feather side is up.",
+   "The feather is lighter."
+  ],
+  "answer": "The feather is lighter than the brick.",
+  "pic": {
+   "fp": "1w4p0sf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264]},
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["oval", 0, 203, 178, 27], ["oval", 218, 155, 178, 27]]},
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["path", "M268 63h74a14 14 0 0 1 14 14v74a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-74a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the brick and the ball.",
+   "Look at the scale. Which side is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The brick side is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier than the ball.",
+  "pic": {
+   "fp": "j1mvk9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264]},
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["oval", 0, 203, 178, 27], ["oval", 218, 155, 178, 27]]},
+    {"k": "own", "crop": [-4.7, 0, 405.5, 264], "marks": [["path", "M45 128h87a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the button and the teddy.",
+   "Look at the scale. Which side is down?",
+   "So the teddy is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The teddy side is down.",
+   "The teddy is heavier."
+  ],
+  "answer": "The teddy is heavier than the button.",
+  "pic": {
+   "fp": "cp3yvw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.6, 0, 369.2, 244]},
+    {"k": "own", "crop": [-4.6, 0, 369.2, 244], "marks": [["oval", 0, 145, 162, 27], ["oval", 198, 189, 162, 27]]},
+    {"k": "own", "crop": [-4.6, 0, 369.2, 244], "marks": [["path", "M250 97h58a14 14 0 0 1 14 14v83a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-83a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "Look at the blocks and the pencil.",
+   "Look at the scale. Which side is up?",
+   "So the pencil is lighter. Circle it."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "Look at the scale.",
+   "The pencil side is up.",
+   "The pencil is lighter."
+  ],
+  "answer": "The pencil is lighter than the blocks.",
+  "pic": {
+   "fp": "1w4p0sf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.6, 0, 369.3, 249]},
+    {"k": "own", "crop": [-4.6, 0, 369.3, 249], "marks": [["oval", 0, 194, 162, 27], ["oval", 198, 150, 162, 27]]},
+    {"k": "own", "crop": [-4.6, 0, 369.3, 249], "marks": [["path", "M274 53h10a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-10a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the bucket and the feather.",
+   "Look at the scale. Which side is down?",
+   "So the bucket is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The bucket side is down.",
+   "The bucket is heavier."
+  ],
+  "answer": "The bucket is heavier than the feather.",
+  "pic": {
+   "fp": "j1mvk9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224]},
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 175, 148, 27], ["oval", 176, 135, 148, 27]]},
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M48 97h53a14 14 0 0 1 14 14v63a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-63a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look at the shell and the feather.",
+   "Look at the scale. Which side is down?",
+   "So the shell is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Look at the scale.",
+   "The shell side is down.",
+   "The shell is heavier."
+  ],
+  "answer": "The shell is heavier than the feather.",
+  "pic": {
+   "fp": "j1mvk9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224]},
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 175, 148, 27], ["oval", 176, 135, 148, 27]]},
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M40 105h67a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-67a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: which one is lighter.",
+  "steps": [
+   "Look at the teddy and the brick.",
+   "Look at the scale. Which side is up?",
+   "So the teddy is lighter. Circle it."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "Look at the scale.",
+   "The teddy side is up.",
+   "The teddy is lighter."
+  ],
+  "answer": "The teddy is lighter than the brick.",
+  "pic": {
+   "fp": "3g3vht",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224]},
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["oval", 0, 135, 148, 27], ["oval", 176, 175, 148, 27]]},
+    {"k": "own", "crop": [-4.5, 0, 332.9, 224], "marks": [["path", "M49 53h49a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-49a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: which one is heavier.",
+  "steps": [
+   "Look. A big feather and a small shell.",
+   "Put both on the scale. Which goes down?",
+   "So the small shell is heavier. Circle it."
+  ],
+  "why": "The shell is small, but its side goes down. Big is not always heavy.",
+  "say": [
+   "The shell side goes down.",
+   "The small shell is heavier.",
+   "Big is not always heavy."
+  ],
+  "answer": "The small shell is heavier than the big feather.",
+  "pic": {
+   "fp": "1tp8h5b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 10, 296, 190]},
+    {"k": "own", "crop": [0, 3000, 624, 310], "marks": [["paint", "M298 3190L278 3300L346 3300L326 3190Z", "n"], ["path", "M312 3190L142 3156L142 3174", "k"], ["paint", "M32 3174L252 3174Q142 3200 32 3174Z", "n"], ["path", "M312 3190L482 3224L482 3242", "k"], ["paint", "M372 3242L592 3242Q482 3268 372 3242Z", "n"], ["paint", "M303 3190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "k"], ["paint", "M80 3168Q95.36 3065.6 208 3040Q182.4 3152.64 80 3168Z", "b"], ["path", "M71.04 3176.96L191.36 3056.64", "k"], ["paint", "M482 3236L444 3205.9Q482 3162.2 520 3205.9Z", "o"], ["path", "M482 3234L461.1 3196.4M482 3234L482 3188.8M482 3234L502.9 3196.4", "o"], ["paint", "M470.6 3230h22.8v12h-22.8Z", "o"]]},
+    {"k": "own", "crop": [0, 3000, 624, 310], "marks": [["paint", "M298 3190L278 3300L346 3300L326 3190Z", "n"], ["path", "M312 3190L142 3156L142 3174", "k"], ["paint", "M32 3174L252 3174Q142 3200 32 3174Z", "n"], ["path", "M312 3190L482 3224L482 3242", "k"], ["paint", "M372 3242L592 3242Q482 3268 372 3242Z", "n"], ["paint", "M303 3190a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "k"], ["paint", "M80 3168Q95.36 3065.6 208 3040Q182.4 3152.64 80 3168Z", "b"], ["path", "M71.04 3176.96L191.36 3056.64", "k"], ["paint", "M482 3236L444 3205.9Q482 3162.2 520 3205.9Z", "o"], ["path", "M482 3234L461.1 3196.4M482 3234L482 3188.8M482 3234L502.9 3196.4", "o"], ["paint", "M470.6 3230h22.8v12h-22.8Z", "o"], ["path", "M448 3172h68a14 14 0 0 1 14 14v50a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-50a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Let the student guess first, then test real things on the scale."
+ },
+ "wedo-3": {
+  "goal": "We find: which side is heavier.",
+  "steps": [
+   "Put 2 apples here and 1 apple there.",
+   "Look at the scale. Which side is down?",
+   "So 2 apples are heavier. Circle that side."
+  ],
+  "why": "2 apples pull down more than 1 apple.",
+  "say": [
+   "2 apples and 1 apple.",
+   "This side goes down.",
+   "2 apples are heavier."
+  ],
+  "answer": "The side with 2 apples is heavier than the side with 1 apple.",
+  "pic": {
+   "fp": "pxj2kn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, 44, 340, 180], "marks": [["t", 33, 146, "1", "k", 34], ["t", 114, 146, "2", "k", 34], ["t", 250.5, 106, "1", "k", 34]]},
+    {"k": "own", "crop": [-14, 44, 340, 180], "marks": [["oval", 0, 175, 148, 27], ["oval", 176, 135, 148, 27]]},
+    {"k": "own", "crop": [-14, 44, 340, 180], "marks": [["path", "M5 90h138a14 14 0 0 1 14 14v71a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-71a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: something heavier than the feather.",
+  "steps": [
+   "Look at the feather. It is light.",
+   "Think. What is hard to lift?",
+   "So here is 1 way: a heavy brick."
+  ],
+  "why": "Heavier means harder to lift.",
+  "say": [
+   "A feather is light.",
+   "A brick is hard to lift.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier than the feather.",
+  "pic": {
+   "fp": "1aabfoa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 316, 306], "marks": [["oval", 106, 2, 88, 88]]},
+    {"k": "own", "crop": [-4, -2, 316, 306], "marks": [["t", 154, 203, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -2, 316, 306], "marks": [["paint", "M64 158h180v90h-180Z", "r", 1], ["path", "M64 203.0L244 203.0M154.0 158L154.0 203.0M109.0 203.0L109.0 248M199.0 203.0L199.0 248", "k"]]}
+   ]
+  },
+  "note": "Any heavier thing is right, such as a book, a bag or a brick."
  }
 }
