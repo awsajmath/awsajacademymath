@@ -184,6 +184,13 @@
     ["Trace the side of B. Is it flat or curved?", {"k": "own", "marks": [["t", 914, 130, "A", "b", 30], ["path", "M223.5 65.3V167.8A45.0 15.3 0 0 0 313.5 167.8V65.3A45.0 15.3 0 0 1 223.5 65.3Z", "r"]]}],
     ["The side of B is curved. Write B in curved surface.", {"k": "own", "marks": [["t", 914, 130, "A", "b", 30], ["path", "M223.5 65.3V167.8A45.0 15.3 0 0 0 313.5 167.8V65.3A45.0 15.3 0 0 1 223.5 65.3Z", "r"], ["t", 640, 130, "B", "b", 30]]}],
     ["So look at C, D and E the same way. Write each letter.", {"k": "own", "marks": [["t", 914, 130, "A", "b", 30], ["t", 640, 130, "B", "b", 30], ["ring", 362, 0, 172, 204], ["ring", 4, 212, 170, 186], ["ring", 196, 212, 146, 192]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 6, 2, 168, 192], ["ring", 6, 206, 168, 192]]},
+    {"k": "own", "marks": [["ring", 185, 2, 168, 192], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "D", "b", 30]]},
+    {"k": "own", "marks": [["ring", 364, 2, 168, 192], ["t", 638, 130, "B", "b", 30], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "D", "b", 30]]},
+    {"k": "own", "marks": [["ring", 185, 206, 168, 192], ["t", 638, 130, "B", "b", 30], ["t", 700, 130, "C", "b", 30], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "D", "b", 30]]},
+    {"k": "own", "marks": [["t", 638, 130, "B", "b", 30], ["t", 700, 130, "C", "b", 30], ["t", 762, 130, "E", "b", 30], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "D", "b", 30]]}
    ]
   }
  },
@@ -217,6 +224,12 @@
     ["The side of A is curved.", {"k": "own", "marks": [["path", "M34 61V134.8A32.4 11 0 0 0 98.8 134.8V61A32.4 11 0 0 1 34 61Z", "r"], ["t", 66, 162, "curved", "r", 19]]}],
     ["Look at B, C and D. Do they have a curved surface too?", {"k": "own", "marks": [["t", 66, 162, "curved", "r", 19], ["ring", 152, 2, 95, 162], ["ring", 278, 2, 109, 162], ["ring", 411, 2, 109, 162]]}],
     ["So 3 shapes are the same and 1 is different. Circle it and write its name.", {"k": "own", "marks": [["t", 66, 162, "curved", "r", 19]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 66.5, 173, "curved", "r", 23], ["t", 332.5, 173, "curved", "r", 23], ["t", 465.5, 173, "curved", "r", 23]], "crop": [0, -4, 532, 192]},
+    {"k": "own", "marks": [["t", 66.5, 173, "curved", "r", 23], ["t", 199.5, 173, "flat", "b", 23], ["t", 332.5, 173, "curved", "r", 23], ["t", 465.5, 173, "curved", "r", 23]], "crop": [0, -4, 532, 192]},
+    {"k": "own", "marks": [["t", 66.5, 173, "curved", "r", 23], ["t", 199.5, 173, "flat", "b", 23], ["t", 332.5, 173, "curved", "r", 23], ["t", 465.5, 173, "curved", "r", 23], ["ring", 160, 4, 79, 154]], "crop": [0, -4, 532, 192]},
+    {"k": "own", "marks": [["t", 66.5, 173, "curved", "r", 23], ["t", 199.5, 173, "flat", "b", 23], ["t", 332.5, 173, "curved", "r", 23], ["t", 465.5, 173, "curved", "r", 23], ["path", "M176 4H223A16 16 0 0 1 239 20V142A16 16 0 0 1 223 158H176A16 16 0 0 1 160 142V20A16 16 0 0 1 176 4Z", "b"]], "crop": [0, -4, 532, 192]}
    ]
   }
  },
@@ -252,6 +265,13 @@
     ["Trace B. Is it curved?", {"k": "own", "marks": [["t", 914, 130, "A", "b", 30], ["path", "M206.0 112.5A62.5 62.5 0 1 1 331.0 112.5A62.5 62.5 0 1 1 206.0 112.5Z", "r"]]}],
     ["B is round all over. Write B in rolls.", {"k": "own", "marks": [["t", 914, 130, "A", "b", 30], ["path", "M206.0 112.5A62.5 62.5 0 1 1 331.0 112.5A62.5 62.5 0 1 1 206.0 112.5Z", "r"], ["t", 640, 130, "B", "b", 30]]}],
     ["So look for a curved surface on C, D, E and F. Write each letter.", {"k": "own", "marks": [["t", 914, 130, "A", "b", 30], ["t", 640, 130, "B", "b", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["ring", 6, 2, 168, 192], ["ring", 364, 2, 168, 192], ["ring", 185, 206, 168, 192]]},
+    {"k": "own", "marks": [["ring", 185, 2, 168, 192], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "C", "b", 30], ["t", 1036, 130, "E", "b", 30]]},
+    {"k": "own", "marks": [["ring", 6, 206, 168, 192], ["ring", 364, 206, 168, 192], ["t", 638, 130, "B", "b", 30], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "C", "b", 30], ["t", 1036, 130, "E", "b", 30]]},
+    {"k": "own", "marks": [["t", 638, 130, "B", "b", 30], ["t", 700, 130, "D", "b", 30], ["t", 762, 130, "F", "b", 30], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "C", "b", 30], ["t", 1036, 130, "E", "b", 30]]}
    ]
   }
  },
@@ -262,7 +282,7 @@
    "The cube has 8 vertices. It fits.",
    "The triangular prism has 6 vertices. It fits.",
    "The square-based pyramid has 5 vertices. 5 is fewer than 6.",
-   "So No. The square-based pyramid is in the wrong group."
+   "So circle No. The square-based pyramid is in the wrong group."
   ],
   "why": "5 vertices go in the group fewer than 6 vertices.",
   "say": [
@@ -287,6 +307,13 @@
     ["They have 0 vertices. 0 is fewer than 6. They are in the right group.", {"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["t", 417, 86, "8", "r", 28]]}],
     ["Now count the vertices of the last 2 shapes.", {"k": "own", "marks": [["ring", 459, 106, 87, 84], ["ring", 546, 106, 87, 84], ["t", 503, 86, "?", "o", 24], ["t", 589, 86, "?", "o", 24]], "crop": [340, 0, 326, 244]}],
     ["So are they all in the right group? Circle Yes or No. Write the name.", [{"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["t", 417, 86, "8", "r", 28]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["ring", 74, 102, 92, 92], ["ring", 172, 100, 68, 94]]},
+    {"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["t", 417, 86, "8", "r", 28], ["ring", 373, 102, 88, 92]]},
+    {"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["t", 417, 86, "8", "r", 28], ["t", 589, 86, "6", "r", 28], ["ring", 546, 106, 87, 84]]},
+    {"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["t", 417, 86, "8", "r", 28], ["t", 503, 86, "5", "r", 28], ["t", 589, 86, "6", "r", 28], ["ring", 459, 106, 87, 84]]},
+    [{"k": "own", "marks": [["t", 120, 86, "0", "r", 28], ["t", 206, 86, "0", "r", 28], ["t", 417, 86, "8", "r", 28], ["t", 503, 86, "5", "r", 28], ["t", 589, 86, "6", "r", 28], ["path", "M477 104H528A16 16 0 0 1 544 120V176A16 16 0 0 1 528 192H477A16 16 0 0 1 461 176V120A16 16 0 0 1 477 104Z", "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -322,6 +349,13 @@
     ["Look at B. It has 4 triangle faces and 1 square face at the bottom. How many faces?", [{"k": "own", "marks": [["path", "M295 174.8L206 164.9L268.5 63Z", "r"], ["path", "M331 150.3L295 174.8L268.5 63Z", "r"], ["t", 917, 130, "A", "b", 30]], "h": 200}, {"k": "eq", "rows": ["4 + 1 = ?"]}]],
     ["B has 5 faces. 5 is fewer than 6. Write B in that group.", {"k": "own", "marks": [["path", "M295 174.8L206 164.9L268.5 63Z", "r"], ["path", "M331 150.3L295 174.8L268.5 63Z", "r"], ["t", 917, 130, "A", "b", 30], ["t", 648, 130, "B", "b", 30]]}],
     ["So count the faces of C, D and E. Write each letter.", {"k": "own", "marks": [["t", 917, 130, "A", "b", 30], ["t", 648, 130, "B", "b", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 6, 2, 168, 192], ["ring", 364, 2, 168, 192]]},
+    {"k": "own", "marks": [["ring", 185, 2, 168, 192], ["t", 917, 130, "A", "b", 30], ["t", 979, 130, "C", "b", 30]]},
+    {"k": "own", "marks": [["ring", 6, 206, 168, 192], ["t", 646, 130, "B", "b", 30], ["t", 917, 130, "A", "b", 30], ["t", 979, 130, "C", "b", 30]]},
+    {"k": "own", "marks": [["ring", 185, 206, 168, 192], ["t", 646, 130, "B", "b", 30], ["t", 708, 130, "D", "b", 30], ["t", 917, 130, "A", "b", 30], ["t", 979, 130, "C", "b", 30]]},
+    {"k": "own", "marks": [["t", 646, 130, "B", "b", 30], ["t", 708, 130, "D", "b", 30], ["t", 770, 130, "E", "b", 30], ["t", 917, 130, "A", "b", 30], ["t", 979, 130, "C", "b", 30]]}
    ]
   }
  },
@@ -355,6 +389,12 @@
     ["All the faces of A are flat. A does not fit.", {"k": "own", "marks": [["path", "M417 129.6L360 123.2L400 58Z", "b"], ["path", "M440 113.9L417 129.6L400 58Z", "b"], ["t", 400, 152, "flat", "b", 22]]}],
     ["Look at B and C. Is one of them curved?", {"k": "own", "marks": [["t", 400, 152, "flat", "b", 22], ["ring", 484, 40, 130, 110], ["ring", 638, 40, 116, 114]]}],
     ["So tick the shape with a curved surface.", {"k": "own", "marks": [["t", 400, 152, "flat", "b", 22]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M76.0 146.3A32.7 32.7 0 1 1 141.4 146.3A32.7 32.7 0 1 1 76.0 146.3Z", "r"], ["path", "M165.3 120.9V171.4A22.2 7.6 0 0 0 209.6 171.4V120.9A22.2 7.6 0 0 1 165.3 120.9Z", "r"]]},
+    {"k": "own", "marks": [["t", 400, 158, "flat", "b", 24]]},
+    {"k": "own", "marks": [["t", 400, 158, "flat", "b", 24], ["t", 696, 158, "flat", "b", 24]]},
+    {"k": "own", "marks": [["t", 400, 158, "flat", "b", 24], ["t", 548, 158, "curved", "r", 24], ["t", 696, 158, "flat", "b", 24], ["path", "M526 200L543 219L574 180", "g"]]}
    ]
   }
  },
@@ -390,6 +430,13 @@
     ["Now trace the faces of A. Is there a triangle?", {"k": "own", "marks": [["path", "M30 157.8L103.4 175L103.4 94.7L30 77.5Z", "b"], ["path", "M149.3 147.5L149.3 67.2L103.4 94.7L103.4 175Z", "b"], ["path", "M75.9 50L149.3 67.2L103.4 94.7L30 77.5Z", "b"], ["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21], ["t", 640, 130, "B", "b", 30]]}],
     ["No triangle. Write A in no triangle.", {"k": "own", "marks": [["path", "M30 157.8L103.4 175L103.4 94.7L30 77.5Z", "b"], ["path", "M149.3 147.5L149.3 67.2L103.4 94.7L103.4 175Z", "b"], ["path", "M75.9 50L149.3 67.2L103.4 94.7L30 77.5Z", "b"], ["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21], ["t", 640, 130, "B", "b", 30], ["t", 914, 130, "A", "b", 30]]}],
     ["So look for a triangle face on C, D, E and F. Write each letter.", {"k": "own", "marks": [["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21], ["t", 640, 130, "B", "b", 30], ["t", 914, 130, "A", "b", 30]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": [["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21]]},
+    {"k": "own", "marks": [["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21], ["ring", 185, 2, 168, 192], ["ring", 6, 206, 168, 192], ["ring", 185, 206, 168, 192]]},
+    {"k": "own", "marks": [["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21], ["ring", 6, 2, 168, 192], ["ring", 364, 2, 168, 192], ["ring", 364, 206, 168, 192], ["t", 638, 130, "B", "b", 30], ["t", 700, 130, "D", "b", 30], ["t", 762, 130, "E", "b", 30]]},
+    {"k": "own", "marks": [["fill", 575, 4, 250, 48, "w"], ["path", "M575 4H825V52H575Z", "n"], ["t", 700, 29, "triangle", "b", 21], ["fill", 849, 4, 250, 48, "w"], ["path", "M849 4H1099V52H849Z", "n"], ["t", 974, 29, "no triangle", "b", 21], ["t", 638, 130, "B", "b", 30], ["t", 700, 130, "D", "b", 30], ["t", 762, 130, "E", "b", 30], ["t", 912, 130, "A", "b", 30], ["t", 974, 130, "C", "b", 30], ["t", 1036, 130, "F", "b", 30]]}
    ]
   }
  },
@@ -422,6 +469,12 @@
     ["The faces of A are flat.", {"k": "own", "marks": [["path", "M36.5 136.2L95.3 150L95.3 85.8L36.5 72Z", "b"], ["path", "M132.0 128L132.0 63.8L95.3 85.8L95.3 150Z", "b"], ["path", "M73.2 50L132.0 63.8L95.3 85.8L36.5 72Z", "b"], ["t", 84, 176, "flat faces", "b", 20]], "crop": [-4, -10, 512, 202]}],
     ["Look at B and C. Do they have flat faces too?", {"k": "own", "marks": [["t", 84, 176, "flat faces", "b", 20], ["ring", 184, -5, 136, 174], ["ring", 350, -5, 140, 174]], "crop": [-4, -10, 512, 202]}],
     ["So 2 shapes are the same. Circle the one that is different.", {"k": "own", "marks": [["t", 84, 176, "flat faces", "b", 20]], "crop": [-4, -10, 512, 202]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 84, 178, "flat faces", "b", 23]], "crop": [-4, -10, 512, 206]},
+    {"k": "own", "marks": [["t", 84, 178, "flat faces", "b", 23], ["t", 252, 178, "flat faces", "b", 23]], "crop": [-4, -10, 512, 206]},
+    {"k": "own", "marks": [["t", 84, 178, "flat faces", "b", 23], ["t", 252, 178, "flat faces", "b", 23], ["t", 420, 178, "curved", "r", 23]], "crop": [-4, -10, 512, 206]},
+    {"k": "own", "marks": [["t", 84, 178, "flat faces", "b", 23], ["t", 252, 178, "flat faces", "b", 23], ["t", 420, 178, "curved", "r", 23]], "crop": [-4, -10, 512, 206]}
    ]
   }
  },
@@ -457,6 +510,13 @@
     ["Trace the side of A. Is it flat or curved?", {"k": "own", "marks": [["t", 219, 176, "flat", "b", 20], ["path", "M40.5 61V134.8A32.4 11 0 0 0 105.3 134.8V61A32.4 11 0 0 1 40.5 61Z", "r"]], "crop": [0, -6, 584, 196]}],
     ["Trace C and D. Look for a curved surface.", {"k": "own", "marks": [["t", 219, 176, "flat", "b", 20], ["path", "M364.8 57L327 133.5A37.8 12.1 0 0 0 402.6 133.5Z", "r"], ["path", "M530.1 145.5L466 138.4L511 65Z", "r"], ["path", "M556 127.9L530.1 145.5L511 65Z", "r"]], "crop": [0, -6, 584, 196]}],
     ["So circle each shape with a curved surface.", {"k": "own", "marks": [["t", 219, 176, "flat", "b", 20]], "crop": [0, -6, 584, 196]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 219, 178, "flat", "b", 25]], "crop": [0, -6, 584, 200]},
+    {"k": "own", "marks": [["t", 219, 178, "flat", "b", 25], ["t", 511, 178, "flat", "b", 25]], "crop": [0, -6, 584, 200]},
+    {"k": "own", "marks": [["t", 73, 178, "curved", "r", 25], ["t", 219, 178, "flat", "b", 25], ["t", 511, 178, "flat", "b", 25]], "crop": [0, -6, 584, 200]},
+    {"k": "own", "marks": [["t", 73, 178, "curved", "r", 25], ["t", 219, 178, "flat", "b", 25], ["t", 365, 178, "curved", "r", 25], ["t", 511, 178, "flat", "b", 25]], "crop": [0, -6, 584, 200]},
+    {"k": "own", "marks": [["t", 73, 178, "curved", "r", 25], ["t", 219, 178, "flat", "b", 25], ["t", 365, 178, "curved", "r", 25], ["t", 511, 178, "flat", "b", 25]], "crop": [0, -6, 584, 200]}
    ]
   }
  },
@@ -466,7 +526,7 @@
    "The ball has a curved surface. It rolls.",
    "The cylinder has a curved surface. The cube has only flat faces.",
    "The pyramid and the cuboid have flat faces. They do not roll.",
-   "So No. The cube does not roll. It is in the wrong group."
+   "So circle No. The cube does not roll. It is in the wrong group."
   ],
   "why": "A shape needs a curved surface to roll.",
   "say": [
@@ -497,6 +557,12 @@
     3,
     4,
     5
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 66, 82, "rolls", "r", 20], ["ring", 26, 102, 78, 82]]},
+    {"k": "own", "marks": [["t", 66, 82, "rolls", "r", 20], ["t", 143, 82, "rolls", "r", 20], ["t", 221, 82, "flat", "b", 20], ["ring", 111, 101, 62, 84], ["ring", 181, 101, 80, 84]]},
+    {"k": "own", "marks": [["t", 66, 82, "rolls", "r", 20], ["t", 143, 82, "rolls", "r", 20], ["t", 221, 82, "flat", "b", 20], ["t", 404, 82, "flat", "b", 20], ["t", 482, 82, "flat", "b", 20], ["ring", 361, 104, 82, 78], ["ring", 442, 108, 80, 70]]},
+    [{"k": "own", "marks": [["t", 66, 82, "rolls", "r", 20], ["t", 143, 82, "rolls", "r", 20], ["t", 221, 82, "flat", "b", 20], ["t", 404, 82, "flat", "b", 20], ["t", 482, 82, "flat", "b", 20], ["path", "M198 103H244A16 16 0 0 1 260 119V168A16 16 0 0 1 244 184H198A16 16 0 0 1 182 168V119A16 16 0 0 1 198 103Z", "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -530,6 +596,13 @@
     ["The front has 3 vertices.", {"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32]], "crop": [-60, 0, 302, 161]}],
     ["Look at the back triangle. It has the same number. How many in all?", [{"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32], ["path", "M166 99.6L129.4 16L92.8 68.9Z", "b"]], "crop": [-60, 0, 302, 161], "h": 270}, {"k": "eq", "rows": ["3 + 3 = ?"]}]],
     ["So count all the vertices. Circle the group.", [{"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"]], "crop": [-60, 0, 302, 161], "h": 230}, {"k": "cards", "items": ["fewer than 6 vertices", "6 or more vertices"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32]], "crop": [-60, 0, 302, 161]},
+    {"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32], ["path", "M166 99.6L129.4 16L92.8 68.9Z", "b"], ["dot", 166, 99.6, "b"], ["dot", 129.4, 16, "b"], ["dot", 92.8, 68.9, "b"], ["t", 196, 60, "3", "b", 32]], "crop": [-60, 0, 302, 161]},
+    [{"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32], ["path", "M166 99.6L129.4 16L92.8 68.9Z", "b"], ["dot", 166, 99.6, "b"], ["dot", 129.4, 16, "b"], ["dot", 92.8, 68.9, "b"], ["t", 196, 60, "3", "b", 32]], "crop": [-60, 0, 302, 161], "h": 270}, {"k": "eq", "rows": ["3 + 3 = 6"]}],
+    [{"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32], ["path", "M166 99.6L129.4 16L92.8 68.9Z", "b"], ["dot", 166, 99.6, "b"], ["dot", 129.4, 16, "b"], ["dot", 92.8, 68.9, "b"], ["t", 196, 60, "3", "b", 32]], "crop": [-60, 0, 302, 161], "h": 230}, {"k": "cards", "items": ["fewer than 6 vertices", "6 or more vertices"]}],
+    [{"k": "own", "marks": [["path", "M16 114.7L89.2 145.4L52.6 61.8Z", "r"], ["dot", 16, 114.7, "r"], ["dot", 89.2, 145.4, "r"], ["dot", 52.6, 61.8, "r"], ["t", -20, 120, "3", "r", 32], ["path", "M166 99.6L129.4 16L92.8 68.9Z", "b"], ["dot", 166, 99.6, "b"], ["dot", 129.4, 16, "b"], ["dot", 92.8, 68.9, "b"], ["t", 196, 60, "3", "b", 32]], "crop": [-60, 0, 302, 161], "h": 230}, {"k": "cards", "items": ["fewer than 6 vertices", "6 or more vertices"]}]
    ]
   }
  },
@@ -565,7 +638,8 @@
     ["4 are at the top of each shape. 4 more are at the bottom. How many in all?", [{"k": "own", "marks": [["dot", 103.9, 16, "r"], ["dot", 168.5, 31.1, "r"], ["dot", 128.1, 55.3, "r"], ["dot", 63.5, 40.2, "r"], ["dot", 318.2, 49, "r"], ["dot", 403, 65.9, "r"], ["dot", 377.8, 83.6, "r"], ["dot", 293, 66.8, "r"]], "h": 220}, {"k": "eq", "rows": ["4 + 4 = ?"]}]],
     ["So write the number of faces and the number of vertices.", [{"k": "own", "h": 200}, {"k": "eq", "rows": ["? faces", "? vertices"]}]]
    ]
-  }
+  },
+  "fill": ["6", "8"]
  },
  "exit-1": {
   "goal": "We find: the shape that rolls.",
@@ -596,6 +670,12 @@
     ["A has only flat faces. It slides.", {"k": "own", "marks": [["path", "M34 149.7L118.8 166.6L118.8 124.6L34 107.8Z", "b"], ["path", "M144 148.8L144 106.9L118.8 124.6L118.8 166.6Z", "b"], ["path", "M59.2 90L144 106.9L118.8 124.6L34 107.8Z", "b"], ["t", 89, 200, "flat", "b", 20]], "crop": [0, -6, 534, 220]}],
     ["Look at B and C. Is there a curved surface?", {"k": "own", "marks": [["t", 89, 200, "flat", "b", 20], ["ring", 212, 41, 110, 147], ["ring", 380, 56, 130, 130]], "crop": [0, -6, 534, 220]}],
     ["So circle the shape that can roll.", {"k": "own", "marks": [["t", 89, 200, "flat", "b", 20]], "crop": [0, -6, 534, 220]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [], "crop": [0, -6, 534, 226]},
+    {"k": "own", "marks": [["t", 89, 203, "flat", "b", 25]], "crop": [0, -6, 534, 226]},
+    {"k": "own", "marks": [["t", 89, 203, "flat", "b", 25], ["t", 445, 203, "flat", "b", 25]], "crop": [0, -6, 534, 226]},
+    {"k": "own", "marks": [["t", 89, 203, "flat", "b", 25], ["t", 267, 203, "curved", "r", 25], ["t", 445, 203, "flat", "b", 25]], "crop": [0, -6, 534, 226]}
    ]
   }
  },

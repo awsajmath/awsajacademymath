@@ -156,7 +156,8 @@
     ["Draw 35 and 86. Cross out 1 ten in each.", [{"k": "own", "marks": [["ring", 200, 74, 64, 38], ["ring", 298, 74, 64, 38]], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {"lab": "35 dh", "x": [0, 1, 0]}], ["b10", 0, 8, 6, {"lab": "86 dh", "x": [0, 1, 0]}], {"gap": 50}]]}]],
     ["So write the 4 new prices. Each has 1 ten less.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["Old price", "15 dh", "22 dh", "35 dh", "86 dh"], "rows": [["10 dh less", "?", "?", "?", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": ["5", "12", "25", "76"]
  },
  "youdo-0": {
   "goal": "We find: 10 less and 10 more for each number in the table.",
@@ -189,7 +190,8 @@
     ["Do the same for 61. Go up 1 row and down 1 row.", [{"k": "own", "marks": [["ring", 124, 94, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 242, 94, 114, 46]], "h": 150}, {"k": "gk", "p": [["hs", 51, 80, {"m": {"61": "r", "51": "?", "71": "?"}, "a": [[61, 51], [61, 71]]}]]}]],
     ["So write the 4 numbers in the table.", {"k": "own", "marks": [["ring", 6, 44, 114, 46], ["ring", 242, 44, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 242, 94, 114, 46]]}]
    ]
-  }
+  },
+  "box": ["14", "34", "51", "71"]
  },
  "youdo-3": {
   "goal": "We find: the answers to the two column sums.",
@@ -223,7 +225,8 @@
     ["Now look at the tens: 7 tens take away 1 ten.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["t", 359, 196, "2", "b", 40], ["path", "M274 6h54v219h-54z", "o"]]}],
     ["So write the tens digits under the lines.", {"k": "own", "marks": [["t", 135, 196, "5", "b", 40], ["t", 359, 196, "2", "b", 40], ["t", 77, 196, "?", "b", 40], ["t", 301, 196, "?", "b", 40]]}]
    ]
-  }
+  },
+  "fill": ["2", "6"]
  },
  "youdo-6": {
   "goal": "We find: how much Khadija and Joud have.",
@@ -322,7 +325,8 @@
     ["Look at the ones digits in 16, 36 and 56.", {"k": "own", "marks": [["ring", 29.5, 17, 17, 27], ["ring", 29.5, 121, 17, 27], ["ring", 29.5, 225, 17, 27]]}],
     ["So write the 2 numbers. Then write the ones digit.", {"k": "own", "marks": [["ring", 6, 58, 48, 48], ["ring", 6, 162, 48, 48]]}]
    ]
-  }
+  },
+  "box": ["26", "46"]
  },
  "youdo-7": {
   "goal": "We decide: is 10 more than 36 equal to 40?",
@@ -388,7 +392,8 @@
     ["Row 2: go left from 90. Each box is 10 less.", [{"k": "own", "marks": [["ring", 6, 94, 350, 46]], "h": 150}, {"k": "open", "stops": ["?", "?", "90"], "jumps": [[2, 1, "−10"], [1, 0, "−10"]]}]],
     ["So write the missing numbers in the table.", {"k": "own", "marks": [["ring", 124, 44, 114, 46], ["ring", 242, 44, 114, 46], ["ring", 6, 94, 114, 46], ["ring", 124, 94, 114, 46]]}]
    ]
-  }
+  },
+  "box": ["48", "58", "70", "80"]
  },
  "warm-0": {
   "goal": "We find: 12 − 5 = ?",

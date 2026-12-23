@@ -416,6 +416,7 @@
     ["Blue is also multiplied by 2: 3 × 2 = ? Laith did 3 + 2 = 5.", {"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× 2", "b", 24]], "crop": [220, -32, 492, 262]}],
     ["So circle True or False. Then write the missing number.", [{"k": "own", "marks": [["arrow", 523, 4, 641, 4, "r"], ["t", 586, -14, "× 2", "b", 24], ["arrow", 523, 192, 641, 192, "r"], ["t", 586, 212, "× 2", "b", 24]], "crop": [220, -32, 492, 262], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  }
 }

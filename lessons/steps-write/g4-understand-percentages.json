@@ -232,7 +232,8 @@
     ["Mark 15 empty seats. The rest of the bar is the full seats.", {"k": "bar", "rows": [{"parts": [[15, "15", "w"], [85, "?"]], "top": "100 seats", "under": [[0, 0, "empty"], [1, 1, "full"]]}]}],
     ["So take 15 from 100. Jump back 10, then 5. Write how many seats are full.", {"k": "line", "lo": 70, "hi": 100, "step": 5, "lab": [70, 80, 90, 100], "jumps": [[100, 90, "− 10"], [90, 85, "− 5"]], "ask": [85]}]
    ]
-  }
+  },
+  "fill": ["85"]
  },
  "exit-0": {
   "goal": "We find: the percent shaded when 24 squares are shaded.",
@@ -329,7 +330,8 @@
     ["Now look at 3%. It is only 3 small squares. Compare it with 3 tenths.", {"k": "sq100", "n": [30, 3], "names": ["3 tenths", "3%"]}],
     ["So circle True or False for each sentence.", {"k": "tab", "head": ["", "True or false?"], "rows": [["100% is the whole", "?"], ["50% is half", "?"], ["3 tenths is 3%", "?"]]}]
    ]
-  }
+  },
+  "fill": [null, "✓", "✓", "✗"]
  },
  "youdo-5": {
   "goal": "We decide: which pictures show 25%?",
@@ -392,7 +394,8 @@
     ["Look at 1 part. It is 10%. Hamad says 7 parts are 7%. Can this be?", {"k": "own", "marks": [["t", 33.2, 33, "10%", "r", 17], ["ring", 3, 3, 60, 60], ["path", "M10,68 V80 H510 V68", "r"], ["t", 260, 94, "100%", "r", 22]], "crop": [0, -6, 520, 110]}],
     ["So count the blue parts in 10s. Circle Yes or No, and say why.", [{"k": "own", "marks": [["t", 33.2, 33, "10%", "r", 17], ["t", 83.6, 33, "20%", "r", 17], ["t", 134.0, 33, "30%", "r", 17], ["t", 184.4, 33, "?", "r", 17], ["t", 234.8, 33, "?", "r", 17], ["t", 285.2, 33, "?", "r", 17], ["t", 335.6, 33, "?", "r", 17]], "crop": [0, 0, 520, 66]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["40%", "50%", "60%", "70%"]
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",

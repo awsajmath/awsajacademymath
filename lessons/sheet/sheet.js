@@ -163,7 +163,7 @@
       window.print();
     }
     if (from) fetch(PLAYER + 'res/' + from + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
-      const ws = (d && d.ws) || {}, all = [['c', 'THIS SKILL'], ['p', 'SKILLS BEFORE THIS ONE']].filter(([k]) => (ws[k] || []).length), c = all.reduce((a, [k]) => a + ws[k].length, 0);
+      const ws = (d && d.ws) || {}, all = [['c', 'THIS SKILL'], ['r', 'RELATED SKILLS'], ['p', 'SKILLS BEFORE THIS ONE']].filter(([k]) => (ws[k] || []).length), c = all.reduce((a, [k]) => a + ws[k].length, 0);
       if (c < 2) return;
       const b = document.createElement('button'); b.type = 'button'; b.className = 'b all'; b.textContent = `All ${c} sheets ▾`; b.setAttribute('aria-expanded', 'false'); bar.append(b);
       list.innerHTML = all.map(([k, t]) => `<small>${t}</small>` + ws[k].map(s => { const i = (/\/d\/([^/]+)/.exec(s.u) || [])[1] || '';

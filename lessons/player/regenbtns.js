@@ -399,7 +399,8 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       const d = document.createElement('div'); d.className = 'rgw-p'; d.dataset.code = c.p.code; d.dataset.type = c.p.type;
       if (c.j != null) d.dataset.ladderLevel = String(c.j + 1);
       const lvl = !key && c.Ld && c.j != null ? `<div class="rgw-lv">${esc(levelWords(c.Ld, c.j))}${levelLabel(c.Ld, c.j) ? ' · ' + esc(levelLabel(c.Ld, c.j)) : ''}</div>` : '';
-      d.innerHTML = lvl + cardHTML(c.p, key) + (key ? '' : `<div class="rgw-key">${esc(c.p.answer)}</div>`);
+      // the answers slide holds the problem twice: without its answer until Next or Show answer (Tim 23 Dec), then with it
+      d.innerHTML = lvl + (key ? cardHTML(c.p, false) : '') + cardHTML(c.p, key) + (key ? '' : `<div class="rgw-key">${esc(c.p.answer)}</div>`);
       box.appendChild(d);
       fitBox(box, d);
     };
@@ -421,10 +422,10 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   // the card fills what the box has left (its number, buttons and level line keep their room)
   function fitBox(box, d) {
     const go = () => {
-      const wrap = d.querySelector('.rgw-cw'); if (!wrap || !box.clientHeight) return;
+      const wraps = [...d.querySelectorAll('.rgw-cw')]; if (!wraps.length || !box.clientHeight) return;
       const cs = getComputedStyle(box), padL = parseFloat(cs.paddingLeft) || 0, padR = parseFloat(cs.paddingRight) || 0;
-      let used = 0; [...d.children].forEach(k => { if (k !== wrap && getComputedStyle(k).display !== 'none') used += k.offsetHeight + 6; });
-      scaleCard(wrap, box.clientWidth - padL - padR - 8, box.clientHeight - 44 - used);
+      let used = 0; [...d.children].forEach(k => { if (!wraps.includes(k) && getComputedStyle(k).display !== 'none') used += k.offsetHeight + 6; });
+      wraps.forEach(w => scaleCard(w, box.clientWidth - padL - padR - 8, box.clientHeight - 44 - used));
     };
     go(); requestAnimationFrame(go); setTimeout(go, 300);
   }

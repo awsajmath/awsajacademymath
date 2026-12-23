@@ -415,7 +415,8 @@
     ["Less than 35: find 35. Go left.", {"k": "own", "marks": [["ring", 128.4, 42, 40, 30], ["arrow", 148.4, -12, 600, -12, "b"], ["ring", 300, 42, 40, 30], ["arrow", 320, -40, 40, -40, "r"]], "crop": [0, -60, 640, 140]}],
     ["So write the numbers after 32 and before 35.", [{"k": "own", "marks": [["ring", 128.4, 42, 40, 30], ["arrow", 148.4, -12, 600, -12, "b"], ["ring", 300, 42, 40, 30], ["arrow", 320, -40, 40, -40, "r"]], "crop": [0, -60, 640, 140]}, {"k": "eq", "rows": ["I could be _ or _"]}]]
    ]
-  }
+  },
+  "box": ["33", "34"]
  },
  "youdo-9": {
   "goal": "We decide: is 2 tens and 13 ones less than 3 tens?",

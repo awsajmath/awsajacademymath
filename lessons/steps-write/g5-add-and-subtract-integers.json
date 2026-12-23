@@ -289,7 +289,8 @@
     ["Keep going left: Th thousands, TTh ten thousands, HTh hundred thousands.", {"k": "tab", "head": ["", "HTh", "TTh", "Th", "H", "T", "O"], "rows": [["3", "4", "6", "0", "8", "2", "1"]], "hc": [1, 2, 3]}],
     ["So write the letter for the next column. The 3 is there.", {"k": "tab", "head": ["?", "HTh", "TTh", "Th", "H", "T", "O"], "rows": [["3", "4", "6", "0", "8", "2", "1"]], "hc": [0], "ring": [[0, 0]]}]
    ]
-  }
+  },
+  "fill": ["M"]
  },
  "wedo-3": {
   "goal": "We find: 834,501 − 299,999.",
@@ -320,7 +321,8 @@
     ["So write the number 1 more than 534,501. Circle it.", [{"k": "open", "stops": ["534,501", "?", "834,501"], "at": [0, 3.2, 10], "jumps": [[2, 0, "− 300,000"], [0, 1, "+ 1", "b"]]}, {"k": "cards", "items": ["a) 534,502", "b) 534,500", "c) 535,502"]}]]
    ]
   },
-  "note": "The number lines are sketches: the jump of 1 is drawn bigger than it is."
+  "note": "The number lines are sketches: the jump of 1 is drawn bigger than it is.",
+  "fill": ["534,502"]
  },
  "youdo-5": {
   "goal": "We find: how much money the school has left.",
@@ -350,7 +352,8 @@
     ["Draw the QR 15,000 it spends under the bar. The other part is what is left.", {"k": "bar", "rows": [{"parts": [[12450, "12,450"], [9875, "9,875", "g"]], "top": "QR 22,325"}, {"parts": [[15000, "15,000 spent", "n"], [7325, "?", "y"]]}]}],
     ["So take 15,000 away from 22,325. Write how much is left.", [{"k": "bar", "rows": [{"parts": [[12450, "12,450"], [9875, "9,875", "g"]], "top": "QR 22,325"}, {"parts": [[15000, "15,000 spent", "n"], [7325, "?", "y"]]}]}, {"k": "col", "op": "−", "rows": ["22,325", "15,000"], "ans": "?"}]]
    ]
-  }
+  },
+  "fill": ["7,325", "7,325"]
  },
  "youdo-6": {
   "goal": "We decide: is 38,621 + 41,507 = 70,128?",
@@ -382,7 +385,8 @@
     ["Thousands: 8 + 1 + 1 = 10. Write 0. Exchange 10 thousands for 1 ten thousand.", {"k": "col", "op": "+", "rows": ["38,621", "41,507"], "heads": true, "ans": "_0,128", "carry": {"3": "1", "4": "1"}, "hi": [3]}],
     ["So circle True or False. Then add the ten thousands. Do not forget the exchanged 1.", {"k": "col", "op": "+", "rows": ["38,621", "41,507"], "heads": true, "ans": "?0,128", "carry": {"3": "1", "4": "1"}, "hi": [4]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-7": {
   "goal": "We find: 72,000 + 9,999, the quick way.",
@@ -413,7 +417,8 @@
     ["So write the number 1 less than 82,000.", [{"k": "open", "stops": ["72,000", "?", "82,000"], "at": [0, 7.3, 10], "jumps": [[0, 2, "+ 10,000"], [2, 1, "− 1", "b"]]}, {"k": "eq", "rows": ["72,000 + 9,999 = ?"]}]]
    ]
   },
-  "note": "The number lines are sketches: the jump of 1 is drawn bigger than it is."
+  "note": "The number lines are sketches: the jump of 1 is drawn bigger than it is.",
+  "fill": ["81,999", "81,999"]
  },
  "ido-0": {
   "goal": "We find: 40,367 + 23,412.",
@@ -444,7 +449,8 @@
     ["Add the thousands: 0 and 3. Add the ten thousands: 4 and 2.", {"k": "own", "marks": [["ring", 155, 70, 78, 126], ["ring", 75, 70, 78, 126], ["t", 114, 236, "?", "r", 34], ["t", 194, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 354, 236, "?", "r", 34], ["t", 434, 236, "?", "r", 34]]}],
     ["So write one digit under each column. Then read the number.", {"k": "own", "marks": [["t", 114, 236, "?", "r", 34], ["t", 194, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 354, 236, "?", "r", 34], ["t", 434, 236, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["6", "3", "7", "7", "9"]
  },
  "ido-1": {
   "goal": "We find: 34,608 + 29,087.",
@@ -482,7 +488,8 @@
     ["4 + 9 = 13. Write 3. Exchange 10 thousands for 1 ten thousand.", {"k": "own", "marks": [["ring", 155, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 194, 236, "3", "b", 34], ["t", 139, 97, "1", "r", 24]]}],
     ["So add the ten thousands: 3 + 2 and the small 1. Write the answer. Compare it with 64,000.", {"k": "own", "marks": [["ring", 75, 70, 78, 126], ["t", 434, 236, "5", "b", 34], ["t", 379, 97, "1", "r", 24], ["t", 354, 236, "?", "r", 34], ["t", 274, 236, "?", "r", 34], ["t", 194, 236, "3", "b", 34], ["t", 139, 97, "1", "r", 24], ["t", 114, 236, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["9", "6", "6"]
  },
  "wedo-0": {
   "goal": "We decide: did Rashid line up the numbers in the right columns?",
@@ -513,7 +520,8 @@
     ["Add the ones, the tens and the hundreds. The other digits stay the same.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,321", "421", "438,???"], "hl": ["H", "T", "O"]}],
     ["So circle True or False. Then write the correct sum.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,321", "421", "438,???"]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["2", "4", "7"]
  },
  "exit-1": {
   "goal": "We find: 625,300 − 199,999 in a quick way.",

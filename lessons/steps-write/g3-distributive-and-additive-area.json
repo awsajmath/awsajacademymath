@@ -418,6 +418,7 @@
     ["So multiply to find A and to find B. Then add the 2 areas.", [{"k": "own", "marks": [["line", 70, 142, 134, 142, "r"], ["fill", 70, 46, 160, 96, "b"], ["fill", 70, 142, 64, 64, "o"], ["t", 150, 94, "A", "n", 28], ["t", 102, 174, "B", "n", 28]], "h": 260}, {"k": "eq", "rows": ["A + B = ?"]}]]
    ]
   },
-  "note": "Another split is right too: 5 × 2 = 10 and 3 × 3 = 9. The total is still 19."
+  "note": "Another split is right too: 5 × 2 = 10 and 3 × 3 = 9. The total is still 19.",
+  "fill": ["19"]
  }
 }

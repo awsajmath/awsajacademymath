@@ -412,6 +412,7 @@
     ["Write 3 ones. Exchange 10 ones for 1 ten. Write a small 1 in the tens.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20]]}],
     ["So add the tens: 4, 3 and the small 1. Write the total in cm.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20], ["t", 135, 175, "?", "r", 28]]}]
    ]
-  }
+  },
+  "fill": ["8"]
  }
 }

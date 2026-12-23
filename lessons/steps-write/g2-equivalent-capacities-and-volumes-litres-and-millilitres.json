@@ -181,7 +181,8 @@
     ["Jump from 400 mL to 1,000 mL. It is 600 mL.", [{"k": "own", "marks": [["ring", 134, 28, 196, 44]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"], [400, 1000, "600"]]}]],
     ["So add the 2 jumps. Write how many more mL.", [{"k": "own", "marks": [["path", "M340,397.1 L352,397.1 L352,50 L340,50", "r"]], "h": 170}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "50"], [400, 1000, "600"], [350, 1000, "?", "b"]]}]]
    ]
-  }
+  },
+  "fill": ["650"]
  },
  "wedo-2": {
   "goal": "We decide: which make 1 L?",
@@ -317,7 +318,8 @@
     ["Jump from 500 mL to 1,000 mL. It is 500 mL.", [{"k": "own", "marks": [["ring", 134, 28, 196, 44]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"], [500, 1000, "500"]]}]],
     ["So add the 2 jumps. Write how many more mL.", [{"k": "own", "marks": [["path", "M340,343.7 L352,343.7 L352,50 L340,50", "r"]], "h": 170}, {"k": "line", "lo": 400, "hi": 1000, "step": 50, "lab": [450, 500, 1000], "jumps": [[450, 500, "50"], [500, 1000, "500"], [450, 1000, "?", "b"]]}]]
    ]
-  }
+  },
+  "fill": ["550"]
  },
  "youdo-5": {
   "goal": "We decide: which make 1 L?",

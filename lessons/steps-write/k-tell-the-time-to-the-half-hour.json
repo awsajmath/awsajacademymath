@@ -398,7 +398,8 @@
     ["The hand moves around this way. Which number has it passed?", {"k": "own", "crop": [-2, -14, 214, 248], "marks": [["path", "M123.5,30.6 h21 v21 h-21 Z", "g"], ["path", "M148.4,55.5 h21 v21 h-21 Z", "g"], ["arrow", 153.0, 8.2, 194.4, 51.9, "g"]]}],
     ["So write the number it has passed. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "half past [?]", 36], ["opt", ["True", "False"]]]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "youdo-6": {
   "goal": "We decide: is Nouf’s clock right for half past 11?",

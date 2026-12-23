@@ -354,7 +354,8 @@
     ["Look at Nouf's IC. The rule: I goes only before V and X. Is IC allowed?", {"k": "rom", "key": true, "s": "IC"}],
     ["So circle True or False. Write the symbols for 90, for 9, then for 99.", [{"k": "eq", "rows": ["90 = ?", "9 = ?", "99 = ?"], "size": 32}, {"k": "rom", "key": true}]]
    ]
-  }
+  },
+  "fill": ["XC", "IX", "XCIX"]
  },
  "youdo-3": {
   "goal": "We find: 444 in Roman numerals.",
@@ -415,6 +416,12 @@
     ["LXX: each X is smaller than L and comes after it. Add them.", {"k": "rom", "key": true, "grp": [["L", "50"], ["X", "+ 10"], ["X", "+ 10"]]}],
     ["MC: C is smaller than M and comes after it. Do we add 100 or take it away?", {"k": "rom", "key": true, "grp": [["M", "1,000"], ["C", "100"]]}],
     ["So work out each value. Circle True or False.", {"k": "cards", "items": ["CDL = 450", "LXX = 70", "MC = 900"], "w": 3}]
+   ],
+   "write": [
+    {"k": "rom", "key": true, "grp": [["CD", "500 − 100"], ["L", "+ 50"]]},
+    {"k": "rom", "key": true, "grp": [["L", "50"], ["X", "+ 10"], ["X", "+ 10"]]},
+    {"k": "rom", "key": true, "grp": [["M", "1,000"], ["C", "100"]]},
+    {"k": "tab", "head": ["sentence", "value", "True or False"], "rows": [["CDL = 450", "450", "True"], ["LXX = 70", "70", "True"], ["MC = 900", "1,100", "False"]], "ring": [[0, 2], [1, 2], [2, 2]]}
    ]
   }
  },
@@ -447,7 +454,8 @@
     ["Draw a bar for the book. Noor reads one part. The other part is left.", {"k": "bar", "rows": [{"lab": "pages", "top": "CDLXV", "parts": [[150, "CL read", "g"], [315, "? left", "o"]]}]}],
     ["So write both numbers. Take the read pages away from all the pages.", [{"k": "bar", "rows": [{"lab": "pages", "top": "CDLXV", "parts": [[150, "CL read", "g"], [315, "? left", "o"]]}]}, {"k": "eq", "rows": ["CDLXV − CL = ? − ? = ?"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["315", "465", "150", "315"]
  },
  "youdo-7": {
   "goal": "We find: why 40 is XL, not XXXX.",
@@ -477,6 +485,7 @@
     ["In XL, the smaller symbol X is before L. That means take X away from L.", {"k": "rom", "grp": [["X", "10"], ["L", "50"]]}],
     ["So write the missing numbers. Then explain the rule.", {"k": "eq", "rows": ["50 − ? = 40", "XL = ?"]}]
    ]
-  }
+  },
+  "fill": ["10", "40"]
  }
 }

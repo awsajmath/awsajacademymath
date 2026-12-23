@@ -239,7 +239,8 @@
     ["0.5 × 1,000: the 5 moves 3 places left. It lands in the hundreds.", {"k": "pv", "cols": "H T O . t h", "rows": ["0.5", "500"], "move": [0, 1]}],
     ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Chart shows", "True or False"], "rows": [["3.4 × 100 = 340", "340", "?"], ["9 ÷ 100 = 0.9", "0.09", "?"], ["0.5 × 1,000 = 500", "500", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "warm-2": {
   "goal": "We find: 456 + 375 = .",
@@ -333,7 +334,8 @@
     ["Draw a smaller angle and a bigger angle. The bigger one is obtuse.", {"k": "angle", "angles": [{"parts": [[40, "", "g"]], "t": "?"}, {"parts": [[90, "90°"]], "t": "right"}, {"parts": [[130, "", "p"]], "t": "obtuse"}]}],
     ["So circle the name of the smaller angle.", [{"k": "angle", "angles": [{"parts": [[40, "", "g"]], "t": "?"}, {"parts": [[90, "90°"]], "t": "right"}, {"parts": [[130, "", "p"]], "t": "obtuse"}]}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
    ]
-  }
+  },
+  "fill": ["acute"]
  },
  "youdo-3": {
   "goal": "We find: the missing number.",
@@ -363,7 +365,8 @@
     ["÷ 100: each digit of 380 moves 2 places right.", {"k": "pv", "cols": "H T O . t h", "rows": ["380", "?.?"], "move": [0, 1]}],
     ["So circle the start number. Check: is it 380 after × 100?", [{"k": "mach", "in": "?", "ops": ["× 100"], "out": "380", "back": ["÷ 100"]}, {"k": "cards", "items": ["a) 38", "b) 3.8", "c) 0.38", "d) 3,800"]}]]
    ]
-  }
+  },
+  "fill": ["3.8"]
  },
  "ido-1": {
   "goal": "We find: Rashid's start number.",
@@ -395,6 +398,12 @@
     ["× 10: every digit moves 1 place left. Where does the 4 go?", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", ""], "ring": [[0, "O"]]}]],
     ["The 4 ones become 4 tens.", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "4?.?"], "hl": ["T"]}]],
     ["So move the 3 and the 2 the same way. Write the start number.", [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "4?.?"], "hl": ["O", "t"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 190, 36, 110, 88]]},
+    {"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190]},
+    [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24]], "crop": [0, 0, 304, 190], "h": 150}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", ""], "ring": [[0, "O"]]}],
+    [{"k": "own", "marks": [["arrow", 245, 150, 54, 150, "r"], ["t", 149, 172, "× 10", "r", 24], ["t", 54, 80, "43.2", "b", 32]], "crop": [0, 0, 304, 190], "h": 170}, {"k": "pv", "cols": "T O . t h", "rows": ["4.32", "43.2"]}]
    ]
   }
  },
@@ -428,6 +437,12 @@
     ["Do the 7 and the 5 move the same way?", {"k": "own", "marks": [["arrow", 203, 176, 230, 204, "r"], ["arrow", 258, 176, 284, 204, "r"]]}],
     ["Yes, they do. × 10 makes a number greater. ÷ 10 makes it smaller. Look at 27.5 and 2.75.", [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "pts": [[27.5, "27.5", "o"], [2.75, "2.75", "b"]]}]],
     ["So circle multiplied or divided. Write how many places, and left or right.", [{"k": "own", "marks": [["arrow", 150, 176, 176, 204, "r"]], "h": 170}, {"k": "cards", "items": ["multiplied", "divided", "left", "right"], "w": 2}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 164, 192, 50, 42], ["arrow", 150, 176, 176, 204, "r"]]},
+    {"k": "own", "marks": [["arrow", 203, 176, 230, 204, "r"], ["arrow", 258, 176, 284, 204, "r"]]},
+    [{"k": "own", "marks": [], "h": 170}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "pts": [[27.5, "27.5", "o"], [2.75, "2.75", "b"]]}],
+    [{"k": "own", "h": 230, "crop": [60, 0, 314, 240], "marks": [["fill", 110, 54, 51, 27, "w"], ["t", 138, 68, "÷ 10", "b", 28], ["fill", 154, 90, 18, 19, "w"], ["t", 163, 101, "1", "b", 24], ["arrow", 150, 176, 176, 204, "r"]]}, {"k": "cards", "items": ["multiplied", "divided"]}, {"k": "gk", "p": [["eq", "1 place to the {b:right}", 30]]}]
    ]
   }
  },
@@ -463,6 +478,7 @@
     ["÷ 1,000 undoes it. Every digit moves 3 places right.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24]], "crop": [0, 0, 554, 196]}],
     ["So find 3,720 ÷ 1,000. Write my number in the first box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24], ["t", 54, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}]
    ]
-  }
+  },
+  "fill": ["3.72"]
  }
 }

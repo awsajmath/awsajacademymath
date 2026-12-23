@@ -81,6 +81,11 @@
     ["Draw a bar for 5. One part is 4. How big is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "5", "parts": [[4, "4", "r"], [1, "?", "w"]]}]}]],
     ["Start at 4. Count on to 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[4, 5, "?", 1]], "m": {"4": "r", "5": "b"}}]]}]],
     ["So how many more make 5? Write it.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["4 + ? = 5"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[4, 5, "?", 1]], "m": {"4": "r", "5": "b"}}]]}],
+    [{"k": "own", "h": 170, "marks": [["t", 112, 112, "1", "b", 36]]}, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[4, 5, "1", 1]], "m": {"4": "r", "5": "b"}}]]}, {"k": "gk", "p": [["eq", "4 + {b:1} = 5", 34]]}]
    ]
   }
  },
@@ -144,7 +149,8 @@
     ["Start at 18 on the number line. Jump back 8. Where do you land?", [{"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34]], "h": 150}, {"k": "line", "lo": 8, "hi": 20, "step": 1, "lab": [8, 18, 20], "jumps": [[18, 10, "−8"]], "ask": [10], "pts": [[18, "", "r"]]}]],
     ["So write the answer. What do you notice about it?", [{"k": "own", "marks": [["fill", 2, 2, 174, 72, "w"], ["path", "M5 5H173V71H5Z", "n"], ["t", 89, 38, "?", "o", 34]], "h": 200}, {"k": "eq", "rows": ["18 − 8 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "ido-1": {
   "goal": "We find: 14 − 6 = ?",
@@ -354,7 +360,8 @@
     ["Now 16 − 9. 9 is 6 and 3. Jump back 6 to 10. Then jump 3 more.", [{"k": "own", "marks": [["path", "M392 2H543V150H392Z", "o"]], "crop": [-4, -6, 550, 248], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[16, 10, "−6"], [10, 7, "−3"]], "ask": [7]}]],
     ["So write each answer under its line.", {"k": "own", "marks": [["t", 100, 198, "?", "o", 30], ["t", 294, 198, "?", "o", 30], ["t", 488, 198, "?", "o", 30]]}]
    ]
-  }
+  },
+  "fill": ["6", "7", "7"]
  },
  "youdo-5": {
   "goal": "We find: how many birds fly away.",

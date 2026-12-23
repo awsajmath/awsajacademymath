@@ -351,7 +351,8 @@
     ["Ali cuts off 5 feet. Jump back 5 from 21.", {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": 3, "jumps": [[21, 16, "− 5"]], "pts": [[16, "?", "g"]]}],
     ["So write how many feet are left.", {"k": "bar", "rows": [{"top": "21 feet", "parts": [[16, "?", "w"], [5, "", "o", "x"]], "under": [[1, 1, "5 feet"]]}]}]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "youdo-8": {
   "goal": "We find: how many laps make 1 mile.",
@@ -451,6 +452,7 @@
     ["The line cuts the 90° into 2 parts. One part is 60°. The other part is ?", [{"k": "own", "marks": [["ring", 78.5, 105, 44, 28], ["ring", 30.1, 59, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [30, "?", "w"]], "top": "90°"}]}]],
     ["So take 60° away from 90° to find the missing angle.", [{"k": "own", "marks": [["ring", 30.1, 59, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "eq", "rows": ["90° − 60° = ?"]}]]
    ]
-  }
+  },
+  "fill": ["30", "30"]
  }
 }

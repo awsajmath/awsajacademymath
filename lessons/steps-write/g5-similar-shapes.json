@@ -178,7 +178,8 @@
     ["Put the 4 corners together. They make a full turn: 360°.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [100, "100°", "p"], [80, "?", "w"]], "turn": 360}],
     ["So add 90, 90 and 100. Take that away from 360. Write the 4th angle.", {"k": "bar", "rows": [{"top": "360°", "parts": [[90, "90°", "o"], [90, "90°", "g"], [100, "100°", "p"], [80, "?", "w"]]}]}]
    ]
-  }
+  },
+  "fill": ["80°"]
  },
  "wedo-3": {
   "goal": "We find: the triangle similar to A.",
@@ -306,7 +307,8 @@
     ["Now compare the 2 sides. Is it the same × for both?", [{"k": "own", "marks": [], "h": 160, "crop": [-14, 0, 587, 252]}, {"k": "eq", "rows": [["3 × 2 = 6", "length"], ["2 × ? = 4", "width"]]}]],
     ["So circle similar or not similar. Write the scale factor.", [{"k": "own", "marks": [], "h": 160, "crop": [-14, 0, 587, 252]}, {"k": "cards", "items": ["similar", "not similar", "scale factor: ?"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "ido-1": {
   "goal": "We find: x, the slant side of B.",
@@ -337,7 +339,8 @@
     ["3 × 2 = 6. It works. Now match 5 cm with x.", [{"k": "own", "marks": [["ring", 171, 57, 124, 50], ["ring", 592, 40, 56, 46]], "h": 160}, {"k": "eq", "rows": ["4 × 2 = 8", "3 × 2 = 6", "5 × 2 = x"], "size": 28}]],
     ["So multiply 5 cm by the scale factor. Write x.", [{"k": "own", "marks": [["ring", 171, 57, 124, 50], ["ring", 592, 40, 56, 46]], "h": 160}, {"k": "bar", "rows": [{"parts": [[5, "5 cm"]], "lab": "A"}, {"parts": [[5, "5 cm", "g"], [5, "5 cm", "g"]], "lab": "B", "top": "x = ? cm"}]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "wedo-0": {
   "goal": "We decide: which rectangle is similar to A?",
@@ -463,7 +466,8 @@
     ["Match the widths, 1 cm and 2 cm. How many 1s make 2?", [{"k": "own", "marks": [["ring", -6.0, 81.2, 108, 49], ["ring", 280.0, 64.2, 108, 49]], "h": 150, "crop": [-14, 0, 689, 184]}, {"k": "bar", "rows": [{"parts": [[1, "1 cm"]], "lab": "A"}, {"parts": [[1, "1 cm", "g"], [1, "?", "w"]], "lab": "B", "top": "2 cm"}]}]],
     ["So find the same number for both boxes. Write the scale factor.", [{"k": "own", "marks": [], "h": 150, "crop": [-14, 0, 689, 184]}, {"k": "eq", "rows": [["4 × ? = 8", "length"], ["1 × ? = 2", "width"]]}]]
    ]
-  }
+  },
+  "fill": ["2", "2"]
  },
  "youdo-1": {
   "goal": "We decide: are A and B similar?",
@@ -557,6 +561,13 @@
     ["y matches 8 cm. Half of 8 cm is y.", [{"k": "own", "marks": [["ring", 171, 165, 124, 50], ["ring", 562, 172, 56, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[8, "8 cm"]], "lab": "A"}, {"parts": [[4, "y = ?", "g"]], "lab": "B"}]}]],
     ["z matches 10 cm. Half of 10 cm is z.", [{"k": "own", "marks": [["ring", 202, 13, 144, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[10, "10 cm"]], "lab": "A"}, {"parts": [[5, "z = ?", "g"]], "lab": "B"}]}]],
     ["So divide 8 and 10 by the same number. Write y and z.", [{"k": "own", "marks": [["ring", 562, 172, 56, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "eq", "rows": ["8 ÷ 2 = y", "10 ÷ 2 = z"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 3, 68, 124, 50], ["ring", 404, 101, 124, 50]], "h": 160}, {"k": "eq", "rows": ["6 ÷ ? = 3"]}],
+    [{"k": "own", "marks": [["ring", 171, 165, 124, 50], ["ring", 562, 172, 56, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[8, "8 cm"]], "lab": "A"}, {"parts": [[4, "y = ?", "g"]], "lab": "B"}]}],
+    [{"k": "own", "marks": [["ring", 202, 13, 144, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "bar", "rows": [{"parts": [[10, "10 cm"]], "lab": "A"}, {"parts": [[5, "z = ?", "g"]], "lab": "B"}]}],
+    [{"k": "own", "marks": [["ring", 562, 172, 56, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "eq", "rows": ["8 ÷ 2 = y", "10 ÷ 2 = z"]}],
+    [{"k": "own", "marks": [["fill", 566, 176, 48, 42, "w"], ["t", 590, 197, "4 cm", "b", 30], ["fill", 589, 74, 48, 42, "w"], ["t", 617, 95, "5 cm", "b", 30]], "h": 230, "crop": [0, 0, 680, 290]}, {"k": "gk", "p": [["eq", "y = 8 ÷ 2 = {b:4} cm", 32], ["eq", "z = 10 ÷ 2 = {b:5} cm", 32]]}]
    ]
   }
  },

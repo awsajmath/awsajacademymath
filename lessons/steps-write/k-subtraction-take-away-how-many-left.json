@@ -360,7 +360,8 @@
     ["10 ones. That makes 1 new ten.", [{"k": "own", "h": 100, "marks": [["t", 184.0, 39.0, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1]}], ["t", "10 ones = 1 ten", "k", 30]]}]],
     ["So write the number between 39 and 41.", {"k": "own", "crop": [0, -44, 296, 124], "marks": [["path", "M43.0,0 Q76.0,-28 108.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 76.0, -28, "1 more", "g", 16], ["path", "M115.0,0 Q148.0,-28 180.0,-2 l-11,-1 m11,1 l-2,-11", "g"], ["t", 148.0, -28, "1 more", "g", 16], ["t", 184.0, 39.0, "?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["40"]
  },
  "youdo-7": {
   "goal": "We decide: Is Tariq right?",
@@ -391,7 +392,8 @@
     ["Tariq starts with 3. Is 3 the whole?", [{"k": "own", "crop": [-6, -6, 226, 84], "h": 165, "marks": [["path", "M1,1 H167 V38 H103 V71 H1 Z", "b"], ["t", 184, 36.0, "8", "b", 30]]}, {"k": "gk", "p": [["eq", "{r:3} − 8 = 5", 44]]}]],
     ["So circle Yes or No. Write it with the whole first.", [{"k": "own", "crop": [-6, -6, 226, 84], "h": 140}, {"k": "gk", "p": [["eq", "3 − 8 = 5", 38], ["eq", "[ ] − [ ] = [ ]", 38], ["opt", ["Yes", "No"]]]}]]
    ]
-  }
+  },
+  "box": ["8", "3", "5"]
  },
  "exit-1": {
   "goal": "We decide: Rashid writes 3 − 7 = 4. True or False?",
@@ -422,6 +424,7 @@
     ["Rashid starts with 3. Is 3 the whole?", [{"k": "own", "crop": [-6, -6, 296, 106], "h": 165, "marks": [["path", "M2,2 H230 V47 H92 V92 H2 Z", "b"], ["t", 254, 47.0, "7", "b", 30]]}, {"k": "gk", "p": [["eq", "{r:3} − 7 = 4", 44]]}]],
     ["So circle True or False. Write it with the whole first.", [{"k": "own", "crop": [-6, -6, 296, 106], "h": 140}, {"k": "gk", "p": [["eq", "3 − 7 = 4", 38], ["eq", "[ ] − [ ] = [ ]", 38], ["opt", ["True", "False"]]]}]]
    ]
-  }
+  },
+  "box": ["7", "3", "4"]
  }
 }

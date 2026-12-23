@@ -337,7 +337,8 @@
     ["65 − 20 = 45. We need to take away 20 more.", [{"k": "own", "marks": [["ring", 329.8, 8, 138.2, 42]], "h": 150}, {"k": "open", "stops": ["0", "45", "65"], "at": [0, 45, 65], "jumps": [[2, 1, "−20"]]}]],
     ["So jump back 20 more. Write how many dirhams Laith needs.", [{"k": "own", "marks": [["ring", 329.8, 8, 138.2, 42]], "h": 150}, {"k": "open", "stops": ["0", "?", "45", "65"], "at": [0, 25, 45, 65], "jumps": [[3, 2, "−20"], [2, 1, "−20"]]}]]
    ]
-  }
+  },
+  "fill": ["25", "25"]
  },
  "youdo-3": {
   "goal": "We decide: which number sentences match, and how many cars came.",
@@ -373,7 +374,8 @@
     ["The first jump is 2. There is more to go, to 60.", [{"k": "own", "marks": [["ring", 196, 53, 106, 40]], "h": 140}, {"k": "open", "stops": ["30", "38", "40", "60"], "at": [30, 38, 40, 60], "jumps": [[1, 2, "+2"]]}]],
     ["So jump from 40 to 60. Add the jumps. Circle the sentences that match.", [{"k": "open", "stops": ["30", "38", "40", "60"], "at": [30, 38, 40, 60], "jumps": [[1, 2, "+2"], [2, 3, "?"]]}, {"k": "cards", "items": ["38 + ? = 60", "60 − 38 = ?", "38 + 60 = ?", "60 + 38 = ?"], "w": 2}]]
    ]
-  }
+  },
+  "fill": ["+20", null, null, null, null]
  },
  "youdo-6": {
   "goal": "We find: how many dirhams Rania had at first.",
@@ -407,7 +409,8 @@
     ["48 + 20 = 68. We need to add 6 more.", [{"k": "own", "marks": [["t", 154, 27, "?", "r", 30], ["t", 79, 73, "26", "n", 28], ["t", 229, 73, "48", "n", 28]], "h": 150}, {"k": "open", "stops": ["40", "48", "68", "80"], "at": [40, 48, 68, 80], "jumps": [[1, 2, "+20"]]}]],
     ["So add 6 more. Write how much Rania had at first.", [{"k": "own", "marks": [["t", 154, 27, "?", "r", 30], ["t", 79, 73, "26", "n", 28], ["t", 229, 73, "48", "n", 28]], "h": 150}, {"k": "open", "stops": ["40", "48", "68", "?"], "at": [40, 48, 68, 74], "jumps": [[1, 2, "+20"], [2, 3, "+6"]]}]]
    ]
-  }
+  },
+  "fill": ["74", "74"]
  },
  "youdo-1": {
   "goal": "We decide: does 56 − 31 = ? match the story?",
@@ -440,6 +443,13 @@
     ["Now find ?. Take away 30 first. 56 − 30 = ?", [{"k": "own", "marks": [["ring", 173, 53, 128, 40]], "h": 150}, {"k": "open", "stops": ["?", "56"], "at": [26, 56], "jumps": [[1, 0, "−30"]]}]],
     ["56 − 30 = 26. We need to take away 1 more.", [{"k": "own", "marks": [["ring", 173, 53, 128, 40]], "h": 150}, {"k": "open", "stops": ["26", "56"], "at": [26, 56], "jumps": [[1, 0, "−30"]]}]],
     ["So take away 1 more. Write the number. Circle True or False.", [{"k": "open", "stops": ["26", "56"], "at": [26, 56], "jumps": [[1, 0, "−30"]]}, {"k": "gk", "p": [["opt", ["56 − 31 = ?", "True", "False"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 173, 53, 128, 40]]},
+    [{"k": "own", "marks": [["ring", 173, 53, 128, 40]], "h": 150}, {"k": "gk", "p": [["opt", ["56 − 31 = ?", "True", "False"]]]}],
+    [{"k": "own", "marks": [["ring", 173, 53, 128, 40]], "h": 150}, {"k": "open", "stops": ["26", "56"], "at": [26, 56], "jumps": [[1, 0, "−30"]]}],
+    [{"k": "own", "marks": [["ring", 173, 53, 128, 40]], "h": 150}, {"k": "open", "stops": ["?", "26", "56"], "at": [14, 26, 56], "jumps": [[2, 1, "−30"], [1, 0, "−1"]]}],
+    [{"k": "own", "marks": [["fill", 175, 55, 124, 36, "w"], ["t", 237, 73, "25", "b", 36]], "h": 130}, {"k": "open", "stops": ["25", "26", "56"], "at": [14, 26, 56], "jumps": [[2, 1, "−30"], [1, 0, "−1"]]}, {"k": "gk", "p": [["opt", ["56 − 31 = 25", ["True", "now"], "False"]]]}]
    ]
   }
  },
@@ -477,7 +487,8 @@
     ["72 − 30 = 42. We need to take away 5 more.", [{"k": "own", "marks": [["ring", 153, 53, 148, 40]], "h": 150}, {"k": "open", "stops": ["42", "72"], "at": [42, 72], "jumps": [[1, 0, "−30"]]}]],
     ["So take away 5 more. Write how many are left. Circle the sentence.", [{"k": "open", "stops": ["?", "42", "72"], "at": [37, 42, 72], "jumps": [[2, 1, "−30"], [1, 0, "−5"]]}, {"k": "cards", "items": ["72 + 35 = ?", "72 − 35 = ?", "35 − 72 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["37", null, null, null]
  },
  "youdo-5": {
   "goal": "We find: how much longer the red ribbon is.",
@@ -510,7 +521,8 @@
     ["45 − 20 = 25. We need to take away 8 more.", [{"k": "own", "marks": [["ring", 332.4, 8, 135.6, 42]], "h": 150}, {"k": "open", "stops": ["10", "25", "45", "50"], "at": [10, 25, 45, 50], "jumps": [[2, 1, "−20"]]}]],
     ["So take away 8 more. Write how many cm longer the red ribbon is.", [{"k": "own", "marks": [["ring", 332.4, 8, 135.6, 42]], "h": 150}, {"k": "open", "stops": ["10", "?", "25", "45", "50"], "at": [10, 17, 25, 45, 50], "jumps": [[3, 2, "−20"], [2, 1, "−8"]]}]]
    ]
-  }
+  },
+  "fill": ["17", "17"]
  },
  "youdo-7": {
   "goal": "We find: how many books Tariq has.",
@@ -544,6 +556,7 @@
     ["44 + 10 = 54. We need to add 9 more.", [{"k": "own", "marks": [["ring", 255, 78, 54, 36]], "h": 150}, {"k": "open", "stops": ["40", "44", "54", "70"], "at": [40, 44, 54, 70], "jumps": [[1, 2, "+10"]]}]],
     ["So add 9 more. Write the number of books. Say why you add.", [{"k": "own", "marks": [["ring", 255, 78, 54, 36]], "h": 150}, {"k": "open", "stops": ["40", "44", "54", "?", "70"], "at": [40, 44, 54, 63, 70], "jumps": [[1, 2, "+10"], [2, 3, "+9"]]}]]
    ]
-  }
+  },
+  "fill": ["63", "63"]
  }
 }

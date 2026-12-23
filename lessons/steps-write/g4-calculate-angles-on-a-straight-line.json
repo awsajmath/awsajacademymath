@@ -383,7 +383,8 @@
     ["Find 1 part first: 180 ÷ 4. Put that number in every part.", {"k": "bar", "rows": [{"top": "180°", "parts": [[1, "?", "o"], [1, "?", "g"], [1, "?", "g"], [1, "?", "g"]], "under": [[0, 0, "small"], [1, 3, "big"]]}]}],
     ["So write the small angle, 1 part, and the big angle, 3 parts.", {"k": "angle", "parts": [[45, "?", "o"], [135, "?", "g"]]}]
    ]
-  }
+  },
+  "fill": ["45°", "135°"]
  },
  "wedo-2": {
   "goal": "We decide: is it true that a = 260°?",
@@ -413,7 +414,8 @@
     ["Ebtisam used 360. That is a full turn, all the way round a point.", [{"k": "own", "h": 165, "marks": [["ring", 106, 104, 116, 52]]}, {"k": "bar", "rows": [{"lab": "Line", "parts": [[180, "180", "y"]]}, {"lab": "Ebtisam", "parts": [[100, "100", "o"], [260, "260", "g"]], "under": [[0, 1, "360"]]}]}]],
     ["So decide: can a be 260°? Circle True or False. Then find the missing part of 180.", [{"k": "own", "h": 165, "marks": [["ring", 276, 142, 44, 42]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[100, "100", "o"], [80, "?", "w"]]}]}]]
    ]
-  }
+  },
+  "fill": ["80"]
  },
  "youdo-7": {
   "goal": "We find: the angle Mo forgot, and angle a.",
@@ -444,6 +446,7 @@
     ["Draw a bar for the line, 180. The parts are 30, a and the square corner.", [{"k": "own", "h": 165, "marks": [["ring", 68, 151, 88, 50], ["ring", 157, 106, 44, 42], ["ring", 222, 172, 48, 46]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[30, "30", "o"], [60, "a", "w"], [90, "square corner", "y"]]}]}]],
     ["So write the angle Mo forgot. Take both known angles away from 180.", [{"k": "own", "h": 165, "marks": [["ring", 222, 172, 48, 46]]}, {"k": "bar", "rows": [{"top": "180", "parts": [[30, "30", "o"], [60, "a = ?", "w"], [90, "? degrees", "y"]]}]}]]
    ]
-  }
+  },
+  "fill": ["60", "90"]
  }
 }

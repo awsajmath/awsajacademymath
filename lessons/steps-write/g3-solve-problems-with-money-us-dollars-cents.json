@@ -428,6 +428,7 @@
     ["We add. Count the riyals: 2 + 3 = ?", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}]],
     ["So write the riyals. Then look at the coins. Are there more dirhams? Write the price.", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "eq", "rows": ["QR 2 and 40 dh + QR 3", "= QR ? and ? dh"]}]]
    ]
-  }
+  },
+  "fill": ["QR 5.40", "5", "40"]
  }
 }

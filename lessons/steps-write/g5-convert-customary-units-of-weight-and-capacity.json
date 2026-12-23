@@ -334,7 +334,8 @@
     ["Cut each quart into 2 pints. Each quart has 2 pints under it.", {"k": "bar", "rows": [{"lab": "gallons", "n": [2, 8, "1 gallon", "o"]}, {"lab": "quarts", "n": [8, 2, "1", "g"]}, {"lab": "pints", "n": [16, 1, "", "p"]}]}],
     ["So write how many pints are in 8 quarts.", {"k": "bar", "rows": [{"lab": "gallons", "n": [2, 8, "1 gallon", "o"]}, {"lab": "quarts", "n": [8, 2, "1", "g"]}, {"lab": "pints", "n": [16, 1, "", "p"], "under": [[0, 15, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "youdo-8": {
   "goal": "We find: 2 pounds 4 ounces in ounces.",
@@ -363,7 +364,8 @@
     ["1 pound is 16 ounces. Write 16 in each pound: 2 × 16 = 32 ounces.", {"k": "bar", "rows": [{"parts": [[16, "16", "o"], [16, "16", "o"], [4, "4", "g"]], "under": [[0, 1, "32"]]}]}],
     ["So add the 4 ounces. Write how many ounces in all.", {"k": "bar", "rows": [{"top": "?", "parts": [[16, "16", "o"], [16, "16", "o"], [4, "4", "g"]], "under": [[0, 1, "32"], [2, 2, "4"]]}]}]
    ]
-  }
+  },
+  "fill": ["36"]
  },
  "warm-3": {
   "goal": "We find: 48 ÷ 4 = ?",

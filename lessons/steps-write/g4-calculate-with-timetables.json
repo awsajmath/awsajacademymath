@@ -211,7 +211,8 @@
     ["13:00 is 1 hour after noon: 1 pm. 14:00 is 2 pm.", {"+": 1, "bot": ["12-hour", "noon", "1 pm", "2 pm", "", "", ""], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 1"]]}],
     ["So count on to 17:00. Circle the time that matches.", {"+": 1, "bot": ["12-hour", "noon", "1 pm", "2 pm", "", "", "?"], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 1"], [2, 3, "+ 1"], [3, 4, "+ 1"], [4, 5, "+ 1"]]}]
    ]
-  }
+  },
+  "fill": ["5 pm"]
  },
  "wedo-3": {
   "goal": "We decide: is 08:40 to 09:20 80 minutes?",
@@ -242,7 +243,8 @@
     ["Jump from 09:00 to 09:20: 20 more minutes.", {"+": 1, "jumps": [[0, 1, "+ 20 min"], [1, 2, "+ 20 min"]]}],
     ["So add the 2 jumps. Is it 80 minutes? Circle True or False.", [{"k": "open", "stops": ["08:40", "09:00", "09:20"], "at": [0, 20, 40], "jumps": [[0, 1, "+ 20 min"], [1, 2, "+ 20 min"]]}, {"k": "eq", "rows": ["20 + 20 = ? minutes"]}]]
    ]
-  }
+  },
+  "fill": ["40"]
  },
  "youdo-4": {
   "goal": "We find: the train that does not stop at the Airport.",
@@ -305,7 +307,8 @@
     ["The last jump passes 09:00. Jump 20 to 09:00, then 5 more.", {"k": "open", "stops": ["?", "09:00", "?"], "at": [0, 20, 25], "jumps": [[0, 1, "+ 20"], [1, 2, "+ 5"]]}],
     ["So write the 3 times on the time line.", {"k": "open", "stops": ["07:50", "?", "?", "?"], "jumps": [[0, 1, "+ 25"], [1, 2, "+ 25"], [2, 3, "+ 25"]]}]
    ]
-  }
+  },
+  "fill": ["08:15", "08:40", "09:05"]
  },
  "ido-0": {
   "goal": "We find: the duration from 09:54 to 11:12.",
@@ -338,7 +341,8 @@
     ["Jump to 11:12. This is 12 min.", {"k": "own", "marks": [["path", "M394,38 H516 V82 H394 Z", "g"]]}],
     ["So add the minutes together. Write the hour and the minutes.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["6 min + 1 h + 12 min = ? h ? min"], "size": 26}]]
    ]
-  }
+  },
+  "fill": ["1", "18"]
  },
  "ido-2": {
   "goal": "We find: how long Bus B takes from School to the Park.",
@@ -368,7 +372,8 @@
     ["Jump to 08:37. This is 7 minutes.", {"k": "own", "marks": [["fill", 49, 40, 462, 62.5, "w"], ["fill", 488, 100, 20, 9, "w"], ["line", 220.37037037037038, 104, 220.37037037037038, 128, "n"], ["t", 220.37037037037038, 157, "08:20", "n", 26], ["line", 390.74074074074076, 104, 390.74074074074076, 128, "n"], ["t", 390.74074074074076, 157, "08:30", "n", 26], ["path", "M52.0,102 Q135.2,54 218.4,102", "g"], ["t", 135.1851851851852, 58, "10 min", "g", 24], ["path", "M222.4,102 Q305.6,54 388.7,102", "g"], ["t", 305.55555555555554, 58, "10 min", "g", 24], ["path", "M392.7,102 Q450.4,54 508.0,102", "g"], ["t", 450.3703703703704, 58, "7 min", "g", 24]], "crop": [-8, 30, 576, 160]}],
     ["So add all the jumps. Write the minutes.", [{"k": "own", "marks": [["fill", 49, 40, 462, 62.5, "w"], ["fill", 488, 100, 20, 9, "w"], ["line", 220.37037037037038, 104, 220.37037037037038, 128, "n"], ["t", 220.37037037037038, 157, "08:20", "n", 26], ["line", 390.74074074074076, 104, 390.74074074074076, 128, "n"], ["t", 390.74074074074076, 157, "08:30", "n", 26], ["path", "M52.0,102 Q135.2,54 218.4,102", "g"], ["t", 135.1851851851852, 58, "10 min", "g", 24], ["path", "M222.4,102 Q305.6,54 388.7,102", "g"], ["t", 305.55555555555554, 58, "10 min", "g", 24], ["path", "M392.7,102 Q450.4,54 508.0,102", "g"], ["t", 450.3703703703704, 58, "7 min", "g", 24]], "crop": [-8, 30, 576, 160]}, {"k": "eq", "rows": ["10 min + 10 min + 7 min = ? min"], "size": 26}]]
    ]
-  }
+  },
+  "fill": ["27 min", "27"]
  },
  "wedo-1": {
   "goal": "We decide: why is the Souq box for Bus C gray?",
@@ -490,7 +495,8 @@
     ["Jump to 10:35. This is 35 min.", [{"k": "own", "h": 170, "marks": [["ring", 199, 243, 112, 44]], "crop": [-8, -2, 605, 308]}, {"k": "open", "stops": ["09:50", "10:00", "10:35"], "at": [0, 10, 45], "jumps": [[0, 1, "10 min"], [1, 2, "35 min"]]}]],
     ["So add the 2 jumps. Write the minutes.", [{"k": "own", "h": 170, "marks": [["ring", 199, 69, 112, 44], ["ring", 199, 243, 112, 44]], "crop": [-8, -2, 605, 308]}, {"k": "open", "stops": ["09:50", "10:00", "10:35"], "at": [0, 10, 45], "jumps": [[0, 1, "10 min"], [1, 2, "35 min"], [0, 2, "? min", "b"]]}]]
    ]
-  }
+  },
+  "fill": ["45"]
  },
  "youdo-1": {
   "goal": "We find: the time Train 2 gets to the Museum.",
@@ -553,7 +559,8 @@
     ["Sara needs a train before 11:10. The latest one is the nearest to 11:10.", [{"k": "own", "h": 120, "marks": [["fill", -6, 176, 600, 60.5, "w"], ["t", 255, 210, "Train 1", "b", 26], ["t", 387, 210, "Train 2", "b", 26], ["t", 519, 210, "Train 3", "b", 26], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, 186, 605, 110]}, {"k": "line", "lo": 630, "hi": 705, "step": 5, "fmt": "t", "lab": [635, 650, 665, 693], "pts": [[635, "T1", "o"], [665, "T2", "o"], [670, "11:10", "r"], [693, "T3, 11:33", "n"]], "shade": [[630, 670, "y"]]}]],
     ["So write the train. Find when it leaves Al Wakra. Jump to 11:00, then to the end.", [{"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}, {"k": "open", "stops": ["?", "11:00", "?"], "at": [0, 40, 55], "jumps": [[0, 1, "? min"], [1, 2, "? min"]]}]]
    ]
-  }
+  },
+  "fill": ["10:20", "11:05", "40", "5"]
  },
  "exit-1": {
   "goal": "We find: the time of the next bus at the Souq.",

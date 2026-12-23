@@ -51,7 +51,8 @@
     ["Count the rings, not the dots. 1 group, 2 groups.", {"k": "own", "marks": [["t", -16, 28, "1", "b", 26], ["t", 200, 28, "2", "b", 26]], "crop": [-34, -4, 252, 128]}],
     ["So count the other rings too. Write how many groups.", {"k": "own", "marks": [["t", -16, 28, "1", "b", 26], ["t", 200, 28, "2", "b", 26], ["t", -16, 92, "?", "r", 26], ["t", 200, 92, "?", "r", 26]], "crop": [-34, -4, 252, 128]}]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  },
  "warm-3": {
   "goal": "We find: 65 + 27 = ?",

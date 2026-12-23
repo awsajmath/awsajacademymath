@@ -293,7 +293,8 @@
     ["Shade the numbers that round to 6. Stop at the last mark before 6.5.", {"+": 1, "shade": [[5.5, 6.45]]}],
     ["So write the first and the last mark in the shaded part.", {"+": 1, "pts": [[5.5, "?"], [6.4, "?"]]}]
    ]
-  }
+  },
+  "fill": ["5.5", "6.4"]
  },
  "youdo-7": {
   "goal": "We decide: is Reem right that 9.5 rounds to 9?",
@@ -551,7 +552,8 @@
     ["Count the tens on a number line: 4 tens, 8 tens, 12 tens.", {"k": "line", "lo": 0, "hi": 140, "step": 10, "lab": [0, 40, 80], "jumps": [[0, 40, "4 tens"], [40, 80, "4 tens"], [80, 120, "4 tens"]], "ask": [120]}],
     ["So write 12 tens as a number.", {"k": "eq", "rows": ["40 × 3 = 12 tens = ?"]}]
    ]
-  }
+  },
+  "fill": ["120"]
  },
  "warm-2": {
   "goal": "We decide: how 0.45 and 0.5 compare.",
@@ -598,6 +600,11 @@
     ["The space is cut into 10 equal jumps. How much is 1 jump?", {"k": "own", "marks": [["path", "M34.0,46 Q58.6,22 83.2,46", "r"], ["t", 58.6, 16, "?", "r", 16]]}],
     ["1 jump is 1 tenth, 0.1. The first mark is 4.1.", {"k": "own", "marks": [["path", "M34.0,46 Q58.6,22 83.2,46", "r"], ["t", 58.6, 14, "0.1", "r", 16], ["t", 83.2, 100, "4.1", "b", 18]]}],
     ["So count on from 4.1 to the arrow. Write the number.", {"k": "own", "marks": [["t", 83.2, 100, "4.1", "b", 18], ["t", 181.6, 103, "?", "r", 18]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M34,46 Q58.6,22 83.2,46", "r"], ["t", 58.6, 14, "0.1", "r", 22]]},
+    {"k": "own", "marks": [["path", "M34,46 Q58.6,22 83.2,46 M83.2,46 Q107.80000000000001,22 132.4,46 M132.4,46 Q157.0,22 181.6,46", "r"], ["t", 181.6, 102, "?", "r", 22]]},
+    {"k": "own", "marks": [["path", "M34,46 Q58.6,22 83.2,46 M83.2,46 Q107.80000000000001,22 132.4,46 M132.4,46 Q157.0,22 181.6,46", "r"], ["t", 83.2, 102, "4.1", "n", 22], ["t", 132.4, 102, "4.2", "n", 22], ["t", 181.6, 102, "4.3", "b", 26]]}
    ]
   }
  }

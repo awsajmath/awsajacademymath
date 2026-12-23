@@ -116,7 +116,8 @@
     ["Start at 5. Count on 2.", [{"k": "own", "h": 130, "marks": [["ring", 90, 2, 80, 50]]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 1, 2, 3, 4, 5], "pts": [[5, "QR 5"]], "jumps": [[5, 6, "+1"], [6, 7, "+1"]], "ask": [7]}]],
     ["So write how much money in all.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5"], [2, "QR 2"]], "top": "QR ?"}]}]]
    ]
-  }
+  },
+  "fill": ["7"]
  },
  "wedo-0": {
   "goal": "We find: QR 10 + QR 5 = ?",
@@ -340,7 +341,8 @@
     ["Look at the gap. Count on from 22 to 30.", [{"k": "own", "h": 165}, {"k": "bar", "rows": [{"lab": "Sara", "parts": [[30, "30 dh"]]}, {"lab": "Omar", "parts": [[22, "22 dh", "g"], [8, "?", "w", "d"]]}]}]],
     ["So write who has more. Write how much more.", "="]
    ]
-  }
+  },
+  "fill": ["8 dh"]
  },
  "wedo-3": {
   "goal": "We find: 2 things Noor can buy with QR 9.",
@@ -404,7 +406,8 @@
     ["Look at the gap. Count on from 13 to 15.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[15, "QR 15"]]}, {"lab": "Lina", "parts": [[13, "QR 13", "g"], [2, "?", "w", "d"]]}]}]],
     ["So write who has more. Write how much more.", "="]
    ]
-  }
+  },
+  "fill": ["QR 2"]
  },
  "youdo-5": {
   "goal": "We decide: is 25 dh + 25 dh = 50 dh true?",
@@ -440,7 +443,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["=50 dh ✓"]
  },
  "youdo-7": {
   "goal": "We find: 3 things Noor could buy with QR 10.",

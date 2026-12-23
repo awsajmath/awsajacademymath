@@ -133,7 +133,8 @@
     ["Make 3 jumps of 10. Say the number at the end of each jump.", {"k": "line", "lo": 40, "hi": 80, "step": 5, "hide": [75], "pts": [[45]], "jumps": [[45, 55, "+ 10"], [55, 65, "+ 10"], [65, 75, "+ 10"]], "ask": [75]}],
     ["So write the number where the last jump lands.", [{"k": "line", "lo": 40, "hi": 80, "step": 5, "hide": [75], "pts": [[45]], "jumps": [[45, 55, "+ 10"], [55, 65, "+ 10"], [65, 75, "+ 10"]], "ask": [75]}, {"k": "eq", "rows": ["45 + 30 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["75", "75"]
  },
  "warm-1": {
   "goal": "We find: the next number when we count back in 100s.",
@@ -155,7 +156,8 @@
     ["Jump back 100 again from 200.", {"k": "line", "lo": 0, "hi": 500, "step": 100, "hide": [100], "pts": [[300]], "jumps": [[300, 200, "− 100"], [200, 100, "− 100"]], "ask": [100]}],
     ["So write the number where the last jump lands.", [{"k": "line", "lo": 0, "hi": 500, "step": 100, "hide": [100], "pts": [[300]], "jumps": [[300, 200, "− 100"], [200, 100, "− 100"]], "ask": [100]}, {"k": "eq", "rows": ["300, 200, ?"]}]]
    ]
-  }
+  },
+  "fill": ["100", "100"]
  },
  "wedo-0": {
   "goal": "We decide: how 651 − 286 and 651 − 283 compare.",
@@ -452,6 +454,13 @@
     ["6,618 − 3,257: start with 1,000 more. Take away the same. Look at the part left.", {"k": "bar", "rows": [{"parts": [[2361, "left", "o"], [3257, "− 3,257", "n"]], "lab": "5,618"}, {"parts": [[3361, "left", "g"], [3257, "− 3,257", "n"]], "lab": "6,618"}]}],
     ["5,619 − 3,257: the start has 1 more. The same is taken away. Is a little more left, or a little less?", {"k": "pv", "cols": "Th H T O", "rows": ["5,618", "5,619"], "hl": ["O"]}],
     ["So circle every card with more left than 5,618 − 3,257.", {"k": "cards", "items": ["5,618 − 4,257", "5,618 − 1,257", "5,619 − 3,257", "6,618 − 3,257"], "w": 2}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"parts": [[2361, "left", "o"], [3257, "− 3,257", "n"]], "lab": "5,618"}, {"parts": [[1361, "left", "g"], [4257, "− 4,257", "n"]], "lab": "5,618"}]},
+    {"k": "bar", "rows": [{"parts": [[2361, "left", "o"], [3257, "− 3,257", "n"]], "lab": "5,618"}, {"parts": [[4361, "left", "g"], [1257, "− 1,257", "n"]], "lab": "5,618"}]},
+    {"k": "pv", "cols": "Th H T O", "rows": ["5,618", "5,619"], "hl": ["O"]},
+    {"k": "bar", "rows": [{"parts": [[2361, "left", "o"], [3257, "− 3,257", "n"]], "lab": "5,618"}, {"parts": [[3361, "left", "g"], [3257, "− 3,257", "n"]], "lab": "6,618"}]},
+    {"k": "cards", "items": ["5,618 − 4,257", "5,618 − 1,257", "5,619 − 3,257", "6,618 − 3,257"], "w": 2}
    ]
   }
  },
@@ -483,7 +492,8 @@
     ["The second number is the same. Only the first number is 100 more.", {"k": "tab", "head": ["first", "second", "total"], "rows": [["16,853", "23,671", "40,524"], ["16,953", "23,671", "?"]], "top": [], "side": [[0, 1, "+ 100"]]}],
     ["So jump 100 more from 40,524. Write the new total.", {"k": "line", "lo": 40324, "hi": 40724, "step": 100, "lab": [40524], "ask": [40624], "pts": [[40524]], "jumps": [[40524, 40624, "+ 100"]]}]
    ]
-  }
+  },
+  "fill": ["40,624"]
  },
  "youdo-7": {
   "goal": "We decide: is 2,168 − 437 greater than 2,168 − 435?",
@@ -571,6 +581,12 @@
     ["Look at the crossed parts. We take away 410 or 510. Which is more?", {"k": "own", "marks": [["path", "M348.8,6 H594 V68 H348.8 Z", "r"], ["path", "M288.9,86 H594 V148 H288.9 Z", "r"]]}],
     ["Now look at the green parts. They are what is left.", {"k": "own", "marks": [["path", "M6,6 H348.8 V68 H6 Z", "r"], ["path", "M6,86 H288.9 V148 H6 Z", "r"]]}],
     ["So find the longer green part. Circle that calculation.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["983 − 410", "983 − 510"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M6,6 H594 V68 H6 Z", "r"], ["path", "M6,86 H594 V148 H6 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M348.8,6 H594 V68 H348.8 Z", "r"], ["path", "M288.9,86 H594 V148 H288.9 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M348.8,6 H594 V68 H348.8 Z", "r"], ["path", "M288.9,86 H594 V148 H288.9 Z", "r"]]},
+    [{"k": "own", "marks": [["fill", 135, 14, 85, 46, "w"], ["t", 177.4, 37, "573", "b", 34], ["fill", 105, 94, 85, 46, "w"], ["t", 147.5, 117, "473", "b", 34]]}, {"k": "cards", "items": ["983 − 410", "983 − 510"]}]
    ]
   }
  },

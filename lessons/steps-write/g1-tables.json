@@ -309,7 +309,8 @@
     ["Now the birds. Point to each one and count.", {"k": "own", "marks": [["ring", 5, 5, 62, 62], ["ring", 145, 5, 62, 62], ["ring", 285, 75, 62, 62], ["t", 267, 246, "2", "b", 26], ["t", 267, 298, "?", "b", 26], ["t", 267, 350, "?", "b", 26]]}],
     ["So write the number of sheep and the number of birds.", {"k": "own", "marks": [["t", 267, 246, "2", "b", 26], ["t", 267, 298, "?", "b", 26], ["t", 267, 350, "?", "b", 26]]}]
    ]
-  }
+  },
+  "fill": ["6", "3"]
  },
  "wedo-3": {
   "goal": "We find: how many of each shape.",
@@ -342,7 +343,8 @@
     ["Now the circles. Point to each one and count.", {"k": "own", "marks": [["ring", 4, 4, 50, 50], ["ring", 60, 4, 50, 50], ["ring", 172, 4, 50, 50], ["ring", 284, 4, 50, 50], ["ring", 396, 4, 50, 50], ["ring", 172, 60, 50, 50], ["t", 267, 322, "?", "b", 26]]}],
     ["So write each number in its row.", {"k": "own", "marks": [["t", 267, 218, "?", "b", 26], ["t", 267, 270, "?", "b", 26], ["t", 267, 322, "?", "b", 26]]}]
    ]
-  }
+  },
+  "fill": ["7", "5", "6"]
  },
  "youdo-2": {
   "goal": "We find: how many stars and how many circles.",
@@ -372,7 +374,8 @@
     ["Now the circles. Point to each one and count.", {"k": "own", "marks": [["ring", 3, 3, 52, 52], ["ring", 59, 3, 52, 52], ["ring", 283, 3, 52, 52], ["ring", 395, 3, 52, 52], ["ring", 451, 3, 52, 52], ["ring", 507, 3, 52, 52], ["t", 267, 214, "?", "b", 26]]}],
     ["So write each number in its row.", {"k": "own", "marks": [["t", 267, 162, "?", "b", 26], ["t", 267, 214, "?", "b", 26]]}]
    ]
-  }
+  },
+  "fill": ["4", "6"]
  },
  "wedo-1": {
   "goal": "We find: the most popular sport.",
@@ -524,6 +527,7 @@
     ["“How many more” is the gap between the bars. Look at the gap.", [{"k": "own", "marks": [["path", "M5 109H349V155H5Z", "o"], ["path", "M5 161H349V207H5Z", "o"]], "h": 150}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "o"]]}, {"lab": "banana", "parts": [[4, "4", "y"], [5, "?", "w", "d"]]}]}]],
     ["So circle Yes or No. Then write how big the gap is.", [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "o"]]}, {"lab": "banana", "parts": [[4, "4", "y"], [5, "?", "w", "d"]]}]}, {"k": "cards", "items": ["Yes", "No", "9 − 4 = ?"], "w": 3}]]
    ]
-  }
+  },
+  "fill": ["5", "5"]
  }
 }

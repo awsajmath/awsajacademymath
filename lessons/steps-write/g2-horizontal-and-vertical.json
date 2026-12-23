@@ -523,6 +523,12 @@
     ["Find the middle of the top and the bottom. Put 2 blue dots.", {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]}],
     ["Straight across is horizontal. Straight up and down is vertical.", [{"k": "own", "h": 150, "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 1], [0, 1]], "c": "r", "t": "horizontal"}, {"p": [[0, 0], [1.2, 0], [1.2, 4], [0, 4]], "c": "b", "t": "vertical"}]}]],
     ["So join the red dots, then join the blue dots. Write a name for each line.", {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]},
+    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"], ["line", 10, 70, 190, 70, "r"]]},
+    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"], ["line", 10, 70, 190, 70, "r"], ["line", 100, 10, 100, 130, "b"]]},
+    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"], ["line", 10, 70, 190, 70, "r"], ["line", 100, 10, 100, 130, "b"], ["t", 54, 51, "Line 1", "r", 30], ["t", 54, 63.5, "horizontal", "r", 30], ["t", 145, 26, "Line 2", "b", 30], ["t", 145, 37.5, "vertical", "b", 30]]}
    ]
   },
   "note": "The order can change: Line 1 can be vertical and Line 2 horizontal."

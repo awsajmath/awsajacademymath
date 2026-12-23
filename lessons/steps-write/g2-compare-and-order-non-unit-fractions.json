@@ -124,7 +124,8 @@
     ["Shade 2 parts of the fifths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"], ["fill", 63.5, 108.5, 92.0, 44, "g"]], "crop": [0, 0, 300, 170]}],
     ["So look where the shading ends. Which shading is longer? Write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 153.3, 44, "o"], ["fill", 63.5, 108.5, 92.0, 44, "g"], ["line", 216.8, 12, 216.8, 162, "r"], ["line", 155.5, 99, 155.5, 162, "r"], ["t", 150, 243, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": [">"]
  },
  "wedo-2": {
   "goal": "We decide: is it true that 5/8 is greater than 5/6?",
@@ -243,7 +244,8 @@
     ["Shade 3 parts of the eighths bar.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"], ["fill", 63.5, 108.5, 86.2, 44, "g"]], "crop": [0, 0, 300, 170]}],
     ["So look where the shading ends. Which shading is longer? Write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "o"], ["fill", 63.5, 108.5, 86.2, 44, "g"], ["line", 236.0, 12, 236.0, 162, "r"], ["line", 149.8, 99, 149.8, 162, "r"], ["t", 150, 243, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": [">"]
  },
  "youdo-4": {
   "goal": "We decide: < or > for each pair with the same numerator.",
@@ -325,7 +327,8 @@
     ["Look where the shading ends on each bar. Which shading is longer?", {"k": "own", "marks": [["line", 313.5, 12, 313.5, 164, "r"], ["line", 230.2, 99, 230.2, 164, "r"]], "crop": [0, 0, 370, 176]}],
     ["So write the greater fraction. Then write why. Use the size of the parts.", [{"k": "own", "crop": [0, 0, 370, 176]}, {"k": "eq", "rows": ["? is greater because ..."]}]]
    ]
-  }
+  },
+  "fill": ["5/6"]
  },
  "warm-0": {
   "goal": "We find: 8 + 5 = ?",

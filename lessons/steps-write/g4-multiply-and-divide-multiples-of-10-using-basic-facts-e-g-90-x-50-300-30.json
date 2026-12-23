@@ -171,7 +171,8 @@
     ["45 squares of 100 is 45 hundreds. For × 100, digits move 2 places left.", {"k": "pv", "cols": "Th H T O", "rows": ["45", "????"], "move": [0, 1]}],
     ["So write 45 hundreds as a number.", [{"k": "pv", "cols": "Th H T O", "rows": ["45", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["90 × 50 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "5", "4", "4,500"]
  },
  "ido-2": {
   "goal": "We find: 300 ÷ 30.",
@@ -232,7 +233,8 @@
     ["One square is 100. There are 7 rows of 8 squares: 7 × 8 = 56 squares.", [{"k": "arr", "r": 7, "c": 8, "as": "sq", "side": "70", "top": "80"}, {"k": "eq", "rows": ["1 square = 100"]}]],
     ["So write 56 hundreds as a number. The digits move 2 places left.", [{"k": "pv", "cols": "Th H T O", "rows": ["56", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["70 × 80 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "6", "5", "5,600"]
  },
  "wedo-3": {
   "goal": "We find: 2,400 ÷ 6.",
@@ -262,7 +264,8 @@
     ["Each part gets 4 hundreds.", {"k": "bar", "rows": [{"top": "24 hundreds", "n": [6, 4, "4 H", "o"]}]}],
     ["So write 4 hundreds as a number. That is 2,400 ÷ 6.", {"k": "bar", "rows": [{"top": "2,400", "n": [6, 4, "", "w"], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["400"]
  },
  "youdo-5": {
   "goal": "We find: 3,500 ÷ 7.",
@@ -292,7 +295,8 @@
     ["Each part gets 5 hundreds.", {"k": "bar", "rows": [{"top": "35 hundreds", "n": [7, 5, "5 H", "o"]}]}],
     ["So write 5 hundreds as a number. That is 3,500 ÷ 7.", {"k": "bar", "rows": [{"top": "3,500", "n": [7, 5, "", "w"], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["500"]
  },
  "wedo-4": {
   "goal": "We decide: is 50 × 40 = 200?",
@@ -324,7 +328,8 @@
     ["Now shade all 5 rows of 4 squares. That is 20 squares of 100.", {"+": 1, "on": 20}],
     ["So circle Yes or No. Then write 20 hundreds as a number.", [{"k": "pv", "cols": "Th H T O", "rows": ["20", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["50 × 40 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "0", "2", "2,000"]
  },
  "youdo-1": {
   "goal": "We find: 60 × 4.",
@@ -354,7 +359,8 @@
     ["24 tens is 24 × 10. Every digit moves 1 place left.", {"k": "pv", "cols": "H T O", "rows": ["24", "???"], "move": [0, 1]}],
     ["So write 24 tens as a number.", [{"k": "pv", "cols": "H T O", "rows": ["24", "???"], "move": [0, 1]}, {"k": "eq", "rows": ["60 × 4 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "4", "2", "240"]
  },
  "youdo-2": {
   "goal": "We find: 4 × 70.",
@@ -384,7 +390,8 @@
     ["Make 4 jumps of 70. Count: 7 tens, 14 tens, 21 tens, 28 tens.", {"k": "line", "lo": 0, "hi": 280, "step": 70, "ask": [280], "jumps": [[0, 70, "7 tens"], [70, 140, "7 tens"], [140, 210, "7 tens"], [210, 280, "7 tens"]]}],
     ["So write 28 tens as a number. It is where the last jump lands.", [{"k": "line", "lo": 0, "hi": 280, "step": 70, "ask": [280], "jumps": [[0, 70, "7 tens"], [70, 140, "7 tens"], [140, 210, "7 tens"], [210, 280, "7 tens"]]}, {"k": "eq", "rows": ["28 tens = ?"]}]]
    ]
-  }
+  },
+  "fill": ["280", "280"]
  },
  "youdo-3": {
   "goal": "We find: 80 ÷ 4.",
@@ -414,7 +421,8 @@
     ["Each part gets 2 tens.", {"k": "bar", "rows": [{"top": "8 tens", "n": [4, 2, "2 tens", "o"]}]}],
     ["So write 2 tens as a number. That is 80 ÷ 4.", {"k": "bar", "rows": [{"top": "80", "n": [4, 2, "", "w"], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "youdo-4": {
   "goal": "We find: 40 × 30.",
@@ -444,7 +452,8 @@
     ["Fill all 4 rows. There are 4 × 3 = 12 parts of 100.", {"+": 1, "cells": [["100", "100", "100"], ["100", "100", "100"], ["100", "100", "100"], ["100", "100", "100"]]}],
     ["So write 12 hundreds as a number. The digits move 2 places left.", [{"k": "pv", "cols": "Th H T O", "rows": ["12", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["40 × 30 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "2", "1", "1,200"]
  },
  "youdo-6": {
   "goal": "We find: 50 × 60.",
@@ -475,7 +484,8 @@
     ["The fact 5 × 6 = 30 has a 0 already. Now move 30 two places left.", {"k": "pv", "cols": "Th H T O", "rows": ["30", "????"], "move": [0, 1]}],
     ["So write 30 hundreds as a number. Fill the 2 empty places.", [{"k": "pv", "cols": "Th H T O", "rows": ["30", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["50 × 60 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "0", "3", "3,000"]
  },
  "youdo-7": {
   "goal": "We find: 4,800 ÷ 80.",
@@ -538,7 +548,8 @@
     ["Count the squares of 100. 3 rows of 4 is 12 hundreds.", {"+": 1, "hr": [0]}],
     ["So write 12 hundreds as a number. That is all the pens.", [{"k": "pv", "cols": "Th H T O", "rows": ["12", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["30 × 40 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "2", "1", "1,200"]
  },
  "ido-0": {
   "goal": "We find: 3 × 40.",
@@ -571,7 +582,8 @@
     ["10 tens make 1 hundred. How many tens are outside the line?", {"k": "own", "marks": [["path", "M4,4 L292,4 L316,4 L448,4 L448,70 L316,70 L294,70 L294,136 L4,136 Z", "r"], ["t", 150, 70, "100", "r", 30]]}],
     ["So write 12 tens as a number.", [{"k": "own", "marks": [["path", "M4,4 L292,4 L316,4 L448,4 L448,70 L316,70 L294,70 L294,136 L4,136 Z", "r"], ["t", 150, 70, "100", "r", 30]]}, {"k": "eq", "rows": ["12 tens = ?", "3 × 40 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["120", "120"]
  },
  "wedo-0": {
   "goal": "We find: 3 × 50.",
@@ -638,7 +650,8 @@
     ["2 rings make 200. How many tens are outside the rings?", {"k": "own", "marks": [["path", "M3,3 L276,3 L276,117 L130,117 L130,181 L3,181 Z", "r"], ["path", "M151,121 L299,121 L299,3 L573,3 L573,61 L425,61 L425,181 L151,181 Z", "g"]]}],
     ["So write 24 tens as a number.", [{"k": "own", "marks": [["path", "M3,3 L276,3 L276,117 L130,117 L130,181 L3,181 Z", "r"], ["path", "M151,121 L299,121 L299,3 L573,3 L573,61 L425,61 L425,181 L151,181 Z", "g"]]}, {"k": "eq", "rows": ["24 tens = ?", "4 × 60 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["240", "240"]
  },
  "youdo-0": {
   "goal": "We find: 3 × 20.",
@@ -670,7 +683,8 @@
     ["We land on 40. One group is left.", [{"k": "own", "marks": [["ring", 166, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 20, 40, 80], "jumps": [[0, 20, "2 tens"], [20, 40, "2 tens"]]}]],
     ["So jump 2 more tens. Write 3 × 20.", [{"k": "own", "marks": [["ring", 330, 2, 144, 84]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "lab": [0, 20, 40, 80], "jumps": [[0, 20, "2 tens"], [20, 40, "2 tens"], [40, 60, "2 tens"]], "ask": [60]}]]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "exit-0": {
   "goal": "We find: 70 × 60.",

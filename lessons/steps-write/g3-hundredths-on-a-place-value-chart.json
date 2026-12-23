@@ -429,6 +429,7 @@
     ["Look at the 2 cards that are left. Put the greater digit in the tenths.", {"k": "own", "marks": [["path", "M104 90H204V208H104Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
     ["So put the last card in the hundredths. Write your number.", {"k": "own", "marks": [["path", "M204 90H304V208H204Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40], ["t", 254, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}]
    ]
-  }
+  },
+  "fill": ["6", "3", "0"]
  }
 }

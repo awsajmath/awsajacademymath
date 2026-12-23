@@ -65,7 +65,8 @@
     ["Start at 0. Each mark is 10 more. Count: 10, 20.", {"k": "own", "marks": [["fill", 273, 78, 34, 26, "w"], ["t", 290, 91, "?", "r", 24], ["path", "M24 48Q43.0 20 62 48", "r"], ["path", "M62 48Q81.0 20 100 48", "r"]]}],
     ["So count in 10s to the arrow. Write the number.", {"k": "own", "marks": [["fill", 273, 78, 34, 26, "w"], ["t", 290, 91, "?", "r", 24], ["ring", 270, 76, 40, 28]]}]
    ]
-  }
+  },
+  "fill": ["70"]
  },
  "pre-0": {
   "goal": "We find: how many more make 5.",
@@ -88,7 +89,8 @@
     ["There are 5 boxes. Point to the empty boxes.", {"k": "own", "marks": [["ring", 172, 4, 112, 56]]}],
     ["So write how many more counters make 5.", [{"k": "own"}, {"k": "eq", "rows": ["3 and ? make 5"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "pre-1": {
   "goal": "We find: how many counters, 4 red and 2 yellow.",
@@ -111,7 +113,8 @@
     ["Start at 4. Count on the yellow counters.", {"k": "own", "marks": [["ring", 188, 4, 46, 46], ["ring", 4, 50, 46, 46]]}],
     ["So write how many counters altogether.", [{"k": "own"}, {"k": "eq", "rows": ["4 and 2 make ?"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "pre-2": {
   "goal": "We find: the number for 1 full ten frame and 2.",
@@ -276,7 +279,8 @@
     3,
     4
    ]
-  }
+  },
+  "box": ["10", "7"]
  },
  "youdo-0": {
   "goal": "We find: 6 + ? = 10",
@@ -474,6 +478,7 @@
     3,
     4
    ]
-  }
+  },
+  "box": ["10", "4"]
  }
 }

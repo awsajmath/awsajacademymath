@@ -135,7 +135,8 @@
     ["The bonds are 2 + 2, 1 + 3 and 0 + 4.", {"k": "own"}],
     ["So count all the bonds. Write how many.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] bonds to 4", 44]]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "ido-1": {
   "goal": "We find: the next bond after 5 + 0, 4 + 1.",
@@ -200,7 +201,8 @@
     ["Row 3: count the red. Count the yellow.", {"k": "own", "crop": [-4, -2, 418, 120], "marks": [["path", "M1,77 h200 v34 h-200 Z", "b"], ["t", 242, 94, "?", "r", 30], ["t", 312, 94, "?", "r", 30]]}],
     ["So write the last 2 bonds in the boxes.", {"k": "own", "crop": [-4, -2, 418, 120], "marks": [["t", 242, 58, "?", "r", 30], ["t", 312, 58, "?", "r", 30], ["t", 382, 58, "?", "r", 30], ["t", 242, 94, "?", "r", 30], ["t", 312, 94, "?", "r", 30], ["t", 382, 94, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["1", "7", "8", "0", "8", "8"]
  },
  "wedo-1": {
   "goal": "We find: the missing bond to 7.",
@@ -232,7 +234,8 @@
     ["They go up 1 each time.", [{"k": "own", "h": 170, "marks": [["path", "M75,16 h26 v36 h-26 Z", "g"], ["path", "M187,16 h26 v36 h-26 Z", "g"], ["path", "M299,16 h26 v36 h-26 Z", "g"]]}, {"k": "gk", "p": [["trk", ["0", "1", "2", "?"], {"j": "1 more"}]]}]],
     ["So write the bond that goes in the gap.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 7", 44]]}]]
    ]
-  }
+  },
+  "fill": ["4 + 3", "4", "3"]
  },
  "wedo-2": {
   "goal": "We decide: Khadija found 2 + 1 and 1 + 2 for 3. Has Khadija found them all?",
@@ -268,6 +271,13 @@
     ["They are 2 + 1 and 1 + 2. Khadija has them.", [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:2} = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0, 1]}]],
     ["Color all 3 yellow. Look for this bond too.", [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}]],
     ["So has Khadija found them all? Circle Yes or No.", [{"k": "cards", "items": ["2 + 1", "1 + 2"]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
+   ],
+   "write": [
+    [{"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}],
+    [{"k": "gk", "p": [["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0]}],
+    [{"k": "gk", "p": [["col", ["row", ["cu", [[2, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:2} + {o:1} = 3", 36]], ["row", ["cu", [[1, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:2} = 3", 36]]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"], "now": [0, 1]}],
+    [{"k": "gk", "p": [["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:3} = 3", 36]]]}, {"k": "cards", "items": ["2 + 1", "1 + 2"]}],
+    [{"k": "cards", "items": ["2 + 1", "1 + 2"]}, {"k": "gk", "p": [["t", "missing:", "k", 26], ["col", ["row", ["cu", [[3, "r"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:0} = 3", 36]], ["row", ["cu", [[3, "y"]], {"per": 11, "d": 34}], ["eq", "{r:0} + {o:3} = 3", 36]]], ["opt", ["Yes", ["No", "now"]]]]}]
    ]
   }
  },
@@ -330,7 +340,8 @@
     ["Row 3: count the red. Count the yellow.", {"k": "own", "marks": [["path", "M1,105 h88 v48 h-88 Z", "b"], ["t", 134, 129, "?", "r", 30], ["t", 204, 129, "?", "r", 30]]}],
     ["So write the 2 bonds in the boxes.", {"k": "own", "marks": [["t", 134, 79, "?", "r", 30], ["t", 204, 79, "?", "r", 30], ["t", 274, 79, "?", "r", 30], ["t", 134, 129, "?", "r", 30], ["t", 204, 129, "?", "r", 30], ["t", 274, 129, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["1", "1", "2", "0", "2", "2"]
  },
  "youdo-2": {
   "goal": "We find: the missing bond to 9.",
@@ -362,7 +373,8 @@
     ["They go up 1 each time.", [{"k": "own", "h": 170, "marks": [["path", "M299,16 h26 v36 h-26 Z", "g"], ["path", "M411,16 h26 v36 h-26 Z", "g"], ["path", "M75,74 h26 v36 h-26 Z", "g"]]}, {"k": "gk", "p": [["trk", ["2", "3", "4", "?"], {"j": "1 more"}]]}]],
     ["So write the bond that goes in the gap.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "[?] + [?] = 9", 44]]}]]
    ]
-  }
+  },
+  "fill": ["4 + 5", "4", "5"]
  },
  "youdo-3": {
   "goal": "We find: the last 2 bonds to 6.",
@@ -394,7 +406,8 @@
     ["Row 3: count the red. Count the yellow.", {"k": "own", "crop": [-4, -2, 394, 132], "marks": [["path", "M1,86 h176 v37 h-176 Z", "b"], ["t", 218, 104, "?", "r", 30], ["t", 288, 104, "?", "r", 30]]}],
     ["So write the last 2 bonds in the boxes.", {"k": "own", "crop": [-4, -2, 394, 132], "marks": [["t", 218, 64, "?", "r", 30], ["t", 288, 64, "?", "r", 30], ["t", 358, 64, "?", "r", 30], ["t", 218, 104, "?", "r", 30], ["t", 288, 104, "?", "r", 30], ["t", 358, 104, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["1", "5", "6", "0", "6", "6"]
  },
  "youdo-4": {
   "goal": "We find: the missing bond to 5 in Eman’s list.",
@@ -430,7 +443,8 @@
     ["1 more yellow. Count. Look for it in Eman’s bonds.", [{"k": "gk", "p": [["col", ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1}", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2}", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]]]]}, {"k": "cards", "items": ["3 + 2", "4 + 1", "0 + 5", "1 + 4", "5 + 0"], "w": 5, "now": [0, 1, 4]}]],
     ["So write the bond that Eman does not have.", [{"k": "gk", "p": [["col", ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "{r:3} + {o:2}", 36]], ["row", ["cu", [[2, "r"], [3, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?]", 36]], ["row", ["cu", [[1, "r"], [4, "y"]], {"per": 11, "d": 34}], ["eq", "{r:1} + {o:4}", 36]]]]}, {"k": "gk", "p": [["eq", "[?] + [?] = 5", 44]]}]]
    ]
-  }
+  },
+  "fill": ["2", "3", "2", "3"]
  },
  "exit-0": {
   "goal": "We find: the last 2 bonds to 5.",

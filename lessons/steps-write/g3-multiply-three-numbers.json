@@ -315,7 +315,8 @@
     ["The note is QR 1. Now the coins: 25 dh and 10 dh. 25 + 10 = ?", [{"k": "own", "marks": [["path", "M108 2H245V68H108Z", "o"]], "h": 130}, {"k": "line", "lo": 0, "hi": 40, "step": 5, "lab": [0, 25], "jumps": [[0, 25, "25 dh"], [25, 35, "10 dh"]], "ask": [35]}]],
     ["So write the riyals first. Then write the dirhams in all.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["QR _ and _ dh"]}]]
    ]
-  }
+  },
+  "box": ["1", "35"]
  },
  "pre-2": {
   "goal": "We find: the missing factor in 4 × ? = 24.",
@@ -338,6 +339,11 @@
     ["Draw a bar for 24. Cut it into 4 equal parts. What is in 1 part?", [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "bar", "rows": [{"top": "24", "n": [4, 6, "?", "o"]}]}]],
     ["1 in each part makes 4. 2 in each part makes 8. We count in 4s.", [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "24"], "at": [0, 4, 8, 24], "jumps": [[0, 1, "1"], [1, 2, "2"]]}]],
     ["So keep jumping to 24. Count the jumps. Write that number in the box.", [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "24"], "at": [0, 4, 8, 24], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "? more jumps"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]]},
+    [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24"], "at": [0, 4, 8, 12, 16, 20, 24], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}],
+    [{"k": "own", "marks": [["path", "M76 4H137V54H76Z", "o"], ["t", 106.8, 29, "6", "b", 42]], "h": 110}, {"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24"], "at": [0, 4, 8, 12, 16, 20, 24], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]
    ]
   }
  },
@@ -445,6 +451,7 @@
     ["So write 3 numbers in each row of boxes. Check that each row makes 30.", {"k": "own", "marks": [["t", 37, 30, "?", "o", 30], ["t", 155.4, 30, "?", "o", 30], ["t", 273.8, 30, "?", "o", 30], ["t", 37, 106, "?", "o", 30], ["t", 155.4, 106, "?", "o", 30], ["t", 273.8, 106, "?", "o", 30]]}]
    ]
   },
-  "note": "Other ways: 1 × 5 × 6, 1 × 2 × 15, 1 × 1 × 30. The order can change."
+  "note": "Other ways: 1 × 5 × 6, 1 × 2 × 15, 1 × 1 × 30. The order can change.",
+  "fill": ["5", "2", "3", "1", "3", "10"]
  }
 }

@@ -254,7 +254,8 @@
     ["Split it into 2 angles. One is 130°. The other is not known yet.", {"k": "angle", "parts": [[130, "130°"], [50, "?"]], "turn": 180}],
     ["So take 130 away from 180. Write how many degrees are left.", [{"k": "angle", "parts": [[130, "130°"], [50, "?"]], "turn": 180}, {"k": "bar", "rows": [{"parts": [[130, "130°", "o"], [50, "?", "g"]], "top": "180°"}]}]]
    ]
-  }
+  },
+  "fill": ["50°", "50°"]
  },
  "pre-2": {
   "goal": "We find: the area of a 6 cm by 4 cm rectangle.",
@@ -338,7 +339,8 @@
     ["Put l = 8 into Saad's formula: s = 8 × 8 = 64. That is 64 spiders for 8 legs.", {"k": "tab", "head": ["", "legs (l)", "spiders (s)"], "rows": [["true", "8", "1"], ["Saad", "8", "64"]], "first": true}],
     ["So circle True or False. Then write the legs with s: how many s?", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["l = ? s"]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "wedo-3": {
   "goal": "We find: a formula for the cost, c.",
@@ -368,7 +370,8 @@
     ["Look at the table. What do we always do to d to get the cost?", {"k": "tab", "head": ["days (d)", "for the days", "card", "cost (c)"], "rows": [["1", "2 × 1", "+ 5", "7"], ["2", "2 × 2", "+ 5", "9"], ["3", "2 × 3", "+ 5", "11"]]}],
     ["So write the same steps for any number of days, d.", {"k": "eq", "rows": ["c = ?"]}]
    ]
-  }
+  },
+  "fill": ["2d+5"]
  },
  "youdo-12": {
   "goal": "We find: a formula for c, then find c when v = 8.",
@@ -398,6 +401,12 @@
     ["Look at the table. What do we always do to v to get the cost?", {"k": "tab", "head": ["visits (v)", "for the visits", "join", "cost (c)"], "rows": [["1", "3 × 1", "+ 10", "13"], ["2", "3 × 2", "+ 10", "16"], ["3", "3 × 3", "+ 10", "19"]]}],
     ["Now v = 8. Draw 10 one time and 8 parts of 3.", {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}],
     ["So write the formula with v. Then find c for 8 visits.", [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]}, {"k": "eq", "rows": ["c = ?", "v = 8:  c = ?"], "size": 32}]]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"]], "lab": "1 visit"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"]], "lab": "2 visits"}, {"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "lab": "3 visits"}]},
+    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "8 visits"]]}]},
+    {"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = ?", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]},
+    [{"k": "bar", "rows": [{"parts": [[10, "10", "g"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"], [3, "3", "o"]], "top": "c = 34", "under": [[0, 0, "join"], [1, 8, "3 × 8 = 24"]]}]}, {"k": "gk", "p": [["eq", "c = {b:3v + 10}", 32], ["eq", "v = 8:  c = {b:34}", 32]]}]
    ]
   }
  },
@@ -428,7 +437,8 @@
     ["Make a table. The wheels are always the same number of times the bicycles.", {"k": "tab", "head": ["bicycles (b)", "wheels (w)"], "rows": [["1", "2 × 1 = 2"], ["2", "2 × 2 = 4"], ["3", "2 × 3 = 6"]]}],
     ["So write the same step for any number of bicycles, b.", {"k": "eq", "rows": ["w = ?"]}]
    ]
-  }
+  },
+  "fill": ["2b"]
  },
  "youdo-3": {
   "goal": "We find: a formula for the legs, l.",
@@ -457,7 +467,8 @@
     ["Make a table. The legs are always the same number of times the ants.", {"k": "tab", "head": ["ants (a)", "legs (l)"], "rows": [["1", "6 × 1 = 6"], ["2", "6 × 2 = 12"], ["3", "6 × 3 = 18"]]}],
     ["So write the same step for any number of ants, a.", {"k": "eq", "rows": ["l = ?"]}]
    ]
-  }
+  },
+  "fill": ["6a"]
  },
  "youdo-6": {
   "goal": "We decide: is c = 16 right when h = 4?",
@@ -486,7 +497,8 @@
     ["Now add 3 one time. Compare the 2 bars. Are they the same length?", {"k": "bar", "rows": [{"lab": "9h + 3", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [3, "3", "w"]]}, {"parts": [[9, "9", "o"], [4, "4", "g"], [3, "3", "w"]], "lab": "Majid"}]}],
     ["So circle True or False. Then add the top bar to find c.", {"k": "bar", "rows": [{"lab": "9h + 3", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [3, "3", "w"]], "top": "c = ?"}, {"parts": [[9, "9", "o"], [4, "4", "g"], [3, "3", "w"]], "lab": "Majid"}]}]
    ]
-  }
+  },
+  "fill": ["39"]
  },
  "youdo-7": {
   "goal": "We decide: which formulae are right for a square with side t?",
@@ -543,7 +555,8 @@
     ["Go across from squares to circles. What do we multiply by each time?", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["1 × ? = 2", "2 × ? = 4", "3 × ? = 6"]}]],
     ["So write one rule that works for all 3 rows.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["squares × ? = circles"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "ido-0": {
   "goal": "We find: a formula for c.",
@@ -576,7 +589,8 @@
     ["Check the other rows. Does it work for 1 and for 2?", [{"k": "own", "marks": [["ring", 6, 72, 256, 56], ["ring", 6, 136, 256, 56]], "h": 200}, {"k": "eq", "rows": ["1 × 2 = 2", "2 × 2 = 4"]}]],
     ["So write the same thing with the letter s in place of the number.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["c = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2s"]
  },
  "youdo-2": {
   "goal": "We find: c for each s in the table.",
@@ -609,7 +623,8 @@
     ["Row 3: s is 25. Make 2 groups of 25. 2 × 25 = ?", [{"k": "own", "marks": [["ring", 6, 200, 256, 56], ["t", 199, 100, "8", "r", 32], ["t", 199, 164, "?", "r", 32], ["t", 199, 228, "?", "r", 32]], "h": 220}, {"k": "bar", "rows": [{"parts": [[25, "25"], [25, "25"]], "top": "?"}]}]],
     ["So multiply 10 and 25 by 2. Write c in the 2 empty boxes.", {"k": "own", "marks": [["t", 199, 100, "8", "r", 32], ["t", 199, 164, "?", "r", 32], ["t", 199, 228, "?", "r", 32]]}]
    ]
-  }
+  },
+  "fill": ["20", "50"]
  },
  "exit-0": {
   "goal": "We find: a formula for the cost, c.",

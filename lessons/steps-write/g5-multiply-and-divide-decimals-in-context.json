@@ -150,7 +150,8 @@
     ["8 jumps of 0.7. 56 tenths is 5 ones and 6 tenths.", {"k": "line", "lo": 0, "hi": 6.3, "step": 0.7, "jumps": [[0.0, 0.7], [0.7, 1.4], [1.4, 2.1], [2.1, 2.8], [2.8, 3.5], [3.5, 4.2], [4.2, 4.9], [4.9, 5.6]], "ring": [5.6]}],
     ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Picture shows", "True or False"], "rows": [["0.12 × 9 = 1.08", "1.08", "?"], ["9.6 ÷ 4 = 2.4", "2.4", "?"], ["0.7 × 8 = 0.56", "5.6", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✓", "✗"]
  },
  "warm-2": {
   "goal": "We find: 3,456 × 3.",
@@ -306,7 +307,8 @@
     ["Draw 5 equal parts of 0.3. The whole is not known.", {"k": "bar", "rows": [{"n": [5, 0.3, "0.3"], "top": "?"}]}],
     ["So write the sign. We know each part. We put 5 equal parts together.", [{"k": "bar", "rows": [{"n": [5, 0.3, "0.3"], "top": "?"}]}, {"k": "eq", "rows": ["5 ? 0.3 = total"]}]]
    ]
-  }
+  },
+  "fill": ["total", "×"]
  },
  "warm-1": {
   "goal": "We find: the prime numbers.",
@@ -331,7 +333,8 @@
     ["Try 17 dots and 23 dots in rows of 2, 3 and 4. The last row is never full.", [{"k": "arr", "r": 5, "c": 4, "on": 17}, {"k": "arr", "r": 6, "c": 4, "on": 23, "c1": "b"}]],
     ["So circle the numbers that make only 1 row. They are prime.", {"k": "cards", "items": [["15", "3 rows of 5"], ["17", "?"], ["21", "3 rows of 7"], ["23", "?"]]}]
    ]
-  }
+  },
+  "fill": ["prime", "prime"]
  },
  "youdo-5": {
   "goal": "We find: the price of one can.",
@@ -400,7 +403,8 @@
     ["Take 1 part from each bar. The gap is the profit.", {"k": "bar", "rows": [{"lab": "Price", "parts": [[0.64, "QR 0.64", "g"]]}, {"lab": "Cost", "parts": [[0.29, "QR 0.29", "o"], [0.35, "?", "w", "d"]]}]}],
     ["So take the cost of 1 away from the price of 1.", [{"k": "bar", "rows": [{"lab": "Price", "parts": [[0.64, "QR 0.64", "g"]]}, {"lab": "Cost", "parts": [[0.29, "QR 0.29", "o"], [0.35, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["0.64 − 0.29 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0.35", "0.35"]
  },
  "ido-2": {
   "goal": "We find: how much more the box costs than the bar.",
@@ -434,7 +438,8 @@
     ["The red parts are the extra parts of the box. How many are there?", {"k": "own", "marks": [["t", 120, 33, "1.51", "k", 24], ["t", 200, 33, "1.51", "k", 24], ["t", 280, 33, "1.51", "k", 24], ["t", 360, 33, "1.51", "k", 24], ["t", 120, 101, "1.51", "k", 24], ["path", "M160,8 H400 V58 H160 Z", "r"]]}],
     ["So multiply 1 part by the number of red parts. Write how much more the box costs.", [{"k": "own", "marks": [["t", 120, 33, "1.51", "k", 24], ["t", 200, 33, "1.51", "k", 24], ["t", 280, 33, "1.51", "k", 24], ["t", 360, 33, "1.51", "k", 24], ["t", 120, 101, "1.51", "k", 24], ["path", "M160,8 H400 V58 H160 Z", "r"]], "h": 200}, {"k": "eq", "rows": ["1.51 × ? = ?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "4.53"]
  },
  "youdo-3": {
   "goal": "We decide: which calculation finds the cost of 1 can?",
@@ -500,6 +505,7 @@
     ["2 ones go in each part. Now the tenths: 6 tenths ÷ 2 = ?", [{"k": "own", "marks": [["t", 141, 31, "2 + ?", "k", 30], ["t", 251, 31, "2 + ?", "k", 30]], "h": 170}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 6}]}]],
     ["So put the 2 ones and the tenths together. Write how far Jassim jumped.", [{"k": "own", "marks": [["t", 141, 31, "2 + ?", "k", 30], ["t", 251, 31, "2 + ?", "k", 30]], "h": 170}, {"k": "eq", "rows": ["4.6 ÷ 2 = 2.?"]}]]
    ]
-  }
+  },
+  "fill": ["2.3", "0.3", "0.3", "3"]
  }
 }

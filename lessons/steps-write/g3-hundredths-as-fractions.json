@@ -71,7 +71,8 @@
     ["Now look at the yellow squares. Each small square is 1/100. Count them.", {"k": "own", "marks": [["path", "M64 4H84V44H64Z", "r"], ["t", 262, 80, "?/10", "b", 28], ["t", 262, 140, "?/100", "r", 28]], "crop": [-4, -4, 320, 216]}],
     ["So write how many tenths. Then write how many hundredths.", {"k": "own", "marks": [["t", 262, 64, "32/100 =", "n", 26], ["t", 262, 124, "?/10 + ?/100", "r", 24]], "crop": [-4, -4, 320, 216]}]
    ]
-  }
+  },
+  "fill": ["3", "2"]
  },
  "wedo-0": {
   "goal": "We find: the fractions on the left and the right of the Rekenrek.",
@@ -274,7 +275,8 @@
     ["Now look at the yellow squares. Each small square is 1/100. Count them.", {"k": "own", "marks": [["path", "M84 4H100V116H84Z", "r"], ["t", 222, 58, "?/10", "b", 26], ["t", 222, 116, "?/100", "r", 26]], "crop": [-4, -4, 280, 176]}],
     ["So write how many tenths. Then write how many hundredths.", {"k": "own", "marks": [["t", 222, 50, "57/100 =", "n", 24], ["t", 222, 108, "?/10 + ?/100", "r", 22]], "crop": [-4, -4, 280, 176]}]
    ]
-  }
+  },
+  "fill": ["5", "7"]
  },
  "youdo-5": {
   "goal": "We decide: is each one true or false?",

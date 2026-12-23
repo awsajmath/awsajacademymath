@@ -336,7 +336,8 @@
     ["89 is 8 tens and 9 ones. Put 1 more one.", [{"k": "own", "crop": [0, -42, 256, 110], "h": 140, "marks": [["path", "M38,0 Q66.0,-26 93,-2 M85,-2.5 L93,-1.5 L91.5,-10", "g"], ["t", 66.0, -26, "1 more", "g", 20], ["path", "M100,0 Q128.0,-26 155,-2 M147,-2.5 L155,-1.5 L153.5,-10", "g"], ["t", 128.0, -26, "1 more", "g", 20], ["path", "M162,0 Q190.0,-26 217,-2 M209,-2.5 L217,-1.5 L215.5,-10", "g"], ["t", 190.0, -26, "1 more", "g", 20], ["t", 221, 33, "?", "b", 30]]}, {"k": "gk", "p": [["b10", 0, 8, 9, {"a": [0, 0, 1]}]]}]],
     ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
    ]
-  }
+  },
+  "box": ["90"]
  },
  "wedo-2": {
   "goal": "We decide: is 6 + 7 = 12 true or false?",
@@ -369,7 +370,8 @@
     ["Start at 12. Count on 1. Is it the same as Joud says?", [{"k": "own", "crop": [-10, -10, 426, 180], "h": 200, "marks": [["path", "M4.0,4.0 h332.0 v118.0 h-332.0 Z", "b"], ["t", 170.0, 138, "12", "b", 30], ["t", 366, 138, "?", "b", 30]]}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30]]}]],
     ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "Joud: 6 + 7 = 12", "k", 30], ["opt", ["True", "False"]], ["eq", "6 + 7 = [?]", 40]]}]]
    ]
-  }
+  },
+  "fill": ["13"]
  },
  "youdo-7": {
   "goal": "We decide: is 15 double 7 and 1 more?",
@@ -431,6 +433,7 @@
     ["Start at 8. Count on 1. Do you get 10?", [{"k": "own", "crop": [-10, -10, 286, 172], "h": 200, "marks": [["path", "M4.0,4.0 h198.0 v110.0 h-198.0 Z", "b"], ["t", 103.0, 130, "8", "b", 30], ["t", 228, 130, "?", "b", 30]]}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30]]}]],
     ["So circle True or False. Write the number.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["t", "10 is double 4 and 1 more.", "k", 30], ["opt", ["True", "False"]], ["eq", "4 + 4 = [?]", 40]]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  }
 }

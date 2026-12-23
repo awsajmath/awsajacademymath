@@ -268,7 +268,8 @@
     ["Now look at B. Count the plates. Then count 1 plate.", {"k": "own", "marks": [["t", 240, 246, "3 groups", "b", 38], ["t", 240, 314.4, "5 in each", "b", 38], ["t", 846, 246, "? groups", "r", 38], ["t", 846, 314.4, "? in each", "r", 38]], "crop": [0, 0, 1162, 352]}],
     ["So find the picture that shows 5 groups of 3. Circle A or B.", [{"k": "own", "marks": [["t", 240, 246, "3 groups", "b", 38], ["t", 240, 314.4, "5 in each", "b", 38], ["t", 846, 246, "? groups", "r", 38], ["t", 846, 314.4, "? in each", "r", 38]], "crop": [0, 0, 1162, 352]}, {"k": "cards", "items": ["A", "B"]}]]
    ]
-  }
+  },
+  "fill": ["5", "3"]
  },
  "ido-2": {
   "goal": "We find: how many equal groups of 3 there are.",
@@ -298,6 +299,12 @@
     ["Touch 3 counters. Draw a ring around them. This is 1 group.", {"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"]], "crop": [-4, -6, 718, 84]}],
     ["Touch the next 3 counters. Draw a ring.", {"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"], ["path", "M195 8H337V64H195Z", "r"]], "crop": [-4, -6, 718, 84]}],
     ["So ring the other counters. Count your rings. Write how many groups.", [{"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"], ["path", "M195 8H337V64H195Z", "r"]], "crop": [-4, -6, 718, 84]}, {"k": "eq", "rows": ["There are ? equal groups of 3."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"]], "crop": [-4, -6, 718, 84]},
+    {"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"], ["path", "M195 8H337V64H195Z", "r"]], "crop": [-4, -6, 718, 84]},
+    {"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"], ["path", "M195 8H337V64H195Z", "r"], ["path", "M373 8H515V64H373Z", "r"], ["path", "M551 8H693V64H551Z", "r"], ["t", 88.0, 96, "1", "b", 36], ["t", 266.0, 96, "2", "b", 36], ["t", 444.0, 96, "3", "b", 36], ["t", 622.0, 96, "?", "b", 36]], "crop": [-4, -6, 718, 130]},
+    [{"k": "own", "marks": [["path", "M17 8H159V64H17Z", "r"], ["path", "M195 8H337V64H195Z", "r"], ["path", "M373 8H515V64H373Z", "r"], ["path", "M551 8H693V64H551Z", "r"], ["t", 88.0, 96, "1", "b", 36], ["t", 266.0, 96, "2", "b", 36], ["t", 444.0, 96, "3", "b", 36], ["t", 622.0, 96, "4", "b", 36]], "crop": [-4, -6, 718, 130]}, {"k": "gk", "p": [["eq", "There are {b:4} equal groups of 3.", 30]]}]
    ]
   }
  },
@@ -329,6 +336,12 @@
     ["Touch 2 counters. Draw a ring around them. This is 1 group.", {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"]], "crop": [-4, -6, 484, 74]}],
     ["Touch the next 2 counters. Draw a ring.", {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}],
     ["So ring the other counters. Count your rings. Write how many groups.", [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]}, {"k": "eq", "rows": ["There are ? equal groups of 2."]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"]], "crop": [-4, -6, 484, 74]},
+    {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"]], "crop": [-4, -6, 484, 74]},
+    {"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"], ["path", "M194 6H282V56H194Z", "r"], ["path", "M286 6H374V56H286Z", "r"], ["path", "M378 6H466V56H378Z", "r"], ["t", 54.0, 80, "1", "b", 26], ["t", 146.0, 80, "2", "b", 26], ["t", 238.0, 80, "3", "b", 26], ["t", 330.0, 80, "4", "b", 26], ["t", 422.0, 80, "?", "b", 26]], "crop": [-4, -6, 484, 106]},
+    [{"k": "own", "marks": [["path", "M10 6H98V56H10Z", "r"], ["path", "M102 6H190V56H102Z", "r"], ["path", "M194 6H282V56H194Z", "r"], ["path", "M286 6H374V56H286Z", "r"], ["path", "M378 6H466V56H378Z", "r"], ["t", 54.0, 80, "1", "b", 26], ["t", 146.0, 80, "2", "b", 26], ["t", 238.0, 80, "3", "b", 26], ["t", 330.0, 80, "4", "b", 26], ["t", 422.0, 80, "5", "b", 26]], "crop": [-4, -6, 484, 106]}, {"k": "gk", "p": [["eq", "There are {b:5} equal groups of 2.", 30]]}]
    ]
   }
  },
@@ -361,6 +374,12 @@
     ["Draw 2 counters on the first plate.", {"k": "own", "marks": [["dot", 52, 76, "r"], ["dot", 100, 76, "r"], ["t", 76, 172, "2", "b", 30]], "crop": [0, 0, 626, 202]}],
     ["Draw 2 counters on the next plate. The groups must be equal.", {"k": "own", "marks": [["dot", 52, 76, "r"], ["dot", 100, 76, "r"], ["dot", 210, 76, "r"], ["dot", 258, 76, "r"], ["t", 76, 172, "2", "b", 30], ["t", 234, 172, "2", "b", 30]], "crop": [0, 0, 626, 202]}],
     ["So draw counters on the other plates. Check: is each plate the same?", {"k": "own", "marks": [["dot", 52, 76, "r"], ["dot", 100, 76, "r"], ["dot", 210, 76, "r"], ["dot", 258, 76, "r"], ["t", 76, 172, "2", "b", 30], ["t", 234, 172, "2", "b", 30], ["t", 392, 172, "?", "r", 30], ["t", 550, 172, "?", "r", 30]], "crop": [0, 0, 626, 202]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 313.0, 172, "4 groups", "b", 30]], "crop": [0, 0, 626, 202]},
+    {"k": "own", "marks": [["dot", 52, 76, "r"], ["dot", 100, 76, "r"], ["t", 76, 172, "2", "b", 30]], "crop": [0, 0, 626, 202]},
+    {"k": "own", "marks": [["dot", 52, 76, "r"], ["dot", 100, 76, "r"], ["dot", 210, 76, "r"], ["dot", 258, 76, "r"], ["t", 76, 172, "2", "b", 30], ["t", 234, 172, "2", "b", 30]], "crop": [0, 0, 626, 202]},
+    {"k": "own", "marks": [["dot", 52, 76, "r"], ["dot", 100, 76, "r"], ["dot", 210, 76, "r"], ["dot", 258, 76, "r"], ["dot", 368, 76, "r"], ["dot", 416, 76, "r"], ["dot", 526, 76, "r"], ["dot", 574, 76, "r"], ["t", 76, 172, "2", "b", 30], ["t", 234, 172, "2", "b", 30], ["t", 392, 172, "2", "b", 30], ["t", 550, 172, "2", "b", 30]], "crop": [0, 0, 626, 202]}
    ]
   }
  },
@@ -393,6 +412,12 @@
     ["Draw 4 counters on the first plate.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 98, 54, "r"], ["dot", 54, 98, "r"], ["dot", 98, 98, "r"], ["t", 76, 172, "4", "b", 30]], "crop": [0, 0, 468, 190]}],
     ["Draw 4 counters on the next plate. The groups must be equal.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 98, 54, "r"], ["dot", 54, 98, "r"], ["dot", 98, 98, "r"], ["dot", 212, 54, "r"], ["dot", 256, 54, "r"], ["dot", 212, 98, "r"], ["dot", 256, 98, "r"], ["t", 76, 172, "4", "b", 30], ["t", 234, 172, "4", "b", 30]], "crop": [0, 0, 468, 190]}],
     ["So draw counters on the last plate. Check: is each plate the same?", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 98, 54, "r"], ["dot", 54, 98, "r"], ["dot", 98, 98, "r"], ["dot", 212, 54, "r"], ["dot", 256, 54, "r"], ["dot", 212, 98, "r"], ["dot", 256, 98, "r"], ["t", 76, 172, "4", "b", 30], ["t", 234, 172, "4", "b", 30], ["t", 392, 172, "?", "r", 30]], "crop": [0, 0, 468, 190]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 234.0, 172, "3 groups", "b", 30]], "crop": [0, 0, 468, 190]},
+    {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 98, 54, "r"], ["dot", 54, 98, "r"], ["dot", 98, 98, "r"], ["t", 76, 172, "4", "b", 30]], "crop": [0, 0, 468, 190]},
+    {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 98, 54, "r"], ["dot", 54, 98, "r"], ["dot", 98, 98, "r"], ["dot", 212, 54, "r"], ["dot", 256, 54, "r"], ["dot", 212, 98, "r"], ["dot", 256, 98, "r"], ["t", 76, 172, "4", "b", 30], ["t", 234, 172, "4", "b", 30], ["t", 392, 172, "?", "r", 30]], "crop": [0, 0, 468, 190]},
+    {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 98, 54, "r"], ["dot", 54, 98, "r"], ["dot", 98, 98, "r"], ["t", 76, 172, "4", "b", 30], ["dot", 212, 54, "r"], ["dot", 256, 54, "r"], ["dot", 212, 98, "r"], ["dot", 256, 98, "r"], ["t", 234, 172, "4", "b", 30], ["dot", 370, 54, "r"], ["dot", 414, 54, "r"], ["dot", 370, 98, "r"], ["dot", 414, 98, "r"], ["t", 392, 172, "4", "b", 30]], "crop": [0, 0, 468, 190]}
    ]
   }
  },
@@ -423,6 +448,12 @@
     ["There are 2 plates. That is 2 groups.", {"k": "own", "marks": [["t", 155.0, 172, "2 groups", "b", 30]], "crop": [0, 0, 310, 190]}],
     ["Draw 6 counters on the first plate.", {"k": "own", "marks": [["dot", 44, 56, "r"], ["dot", 76, 56, "r"], ["dot", 108, 56, "r"], ["dot", 44, 96, "r"], ["dot", 76, 96, "r"], ["dot", 108, 96, "r"], ["t", 76, 172, "6", "b", 30]], "crop": [0, 0, 310, 190]}],
     ["So draw counters on the other plate. Check: is each plate the same?", {"k": "own", "marks": [["dot", 44, 56, "r"], ["dot", 76, 56, "r"], ["dot", 108, 56, "r"], ["dot", 44, 96, "r"], ["dot", 76, 96, "r"], ["dot", 108, 96, "r"], ["t", 76, 172, "6", "b", 30], ["t", 234, 172, "?", "r", 30]], "crop": [0, 0, 310, 190]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 155.0, 172, "2 groups", "b", 30]], "crop": [0, 0, 310, 190]},
+    {"k": "own", "marks": [["dot", 44, 56, "r"], ["dot", 76, 56, "r"], ["dot", 108, 56, "r"], ["dot", 44, 96, "r"], ["dot", 76, 96, "r"], ["dot", 108, 96, "r"], ["t", 76, 172, "6", "b", 30]], "crop": [0, 0, 310, 190]},
+    {"k": "own", "marks": [["dot", 44, 56, "r"], ["dot", 76, 56, "r"], ["dot", 108, 56, "r"], ["dot", 44, 96, "r"], ["dot", 76, 96, "r"], ["dot", 108, 96, "r"], ["t", 76, 172, "6", "b", 30], ["t", 234, 172, "?", "r", 30]], "crop": [0, 0, 310, 190]},
+    {"k": "own", "marks": [["dot", 44, 56, "r"], ["dot", 76, 56, "r"], ["dot", 108, 56, "r"], ["dot", 44, 96, "r"], ["dot", 76, 96, "r"], ["dot", 108, 96, "r"], ["t", 76, 172, "6", "b", 30], ["dot", 202, 56, "r"], ["dot", 234, 56, "r"], ["dot", 266, 56, "r"], ["dot", 202, 96, "r"], ["dot", 234, 96, "r"], ["dot", 266, 96, "r"], ["t", 234, 172, "6", "b", 30]], "crop": [0, 0, 310, 190]}
    ]
   }
  },
@@ -489,7 +520,8 @@
     ["B has 3 groups. Each group has 4.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "3 groups", "b", 34], ["t", 618, 255.2, "4 in each", "b", 34]], "crop": [0, 0, 1100, 290]}],
     ["So count C the same way. Circle all that show 4 groups of 3.", {"k": "own", "marks": [["t", 213, 194, "4 groups", "b", 34], ["t", 213, 255.2, "3 in each", "b", 34], ["t", 618, 194, "3 groups", "b", 34], ["t", 618, 255.2, "4 in each", "b", 34], ["t", 943, 194, "? groups", "r", 34], ["t", 943, 255.2, "? in each", "r", 34]], "crop": [0, 0, 1100, 290]}]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "youdo-5": {
   "goal": "We find: how to make the groups equal.",
@@ -521,7 +553,8 @@
     ["Move 1 counter from the plate of 4 to the plate of 2.", {"k": "own", "marks": [["x", 62, 62, 26, 26], ["arrow", 92, 75, 158, 82, "r"], ["t", 58, 134, "4", "b", 26], ["t", 180, 134, "2", "b", 26], ["t", 302, 134, "3", "b", 26]], "crop": [0, -4, 360, 156]}],
     ["So count each plate again. Write how many groups and how many in each.", [{"k": "own", "marks": [["x", 62, 62, 26, 26], ["arrow", 92, 75, 158, 82, "r"], ["t", 58, 134, "?", "r", 26], ["t", 180, 134, "?", "r", 26], ["t", 302, 134, "?", "r", 26]], "crop": [0, -4, 360, 156]}, {"k": "eq", "rows": ["There are ? equal groups of ?."]}]]
    ]
-  }
+  },
+  "fill": ["3", "3", "3", "3", "3"]
  },
  "youdo-7": {
   "goal": "We find: why Mo is wrong.",
@@ -553,6 +586,7 @@
     ["B has 5 groups.", {"k": "own", "marks": [["t", 190, 190, "3 groups", "b", 36], ["t", 658, 190, "5 groups", "b", 36]], "crop": [0, 0, 914, 218]}],
     ["So count the counters on 1 plate in A, then in B. Write the numbers. Are the groups the same?", {"k": "own", "marks": [["t", 190, 190, "3 groups of ?", "r", 36], ["t", 658, 190, "5 groups of ?", "r", 36]], "crop": [0, 0, 914, 218]}]
    ]
-  }
+  },
+  "fill": ["5", "3"]
  }
 }

@@ -57,7 +57,8 @@
     ["Draw a bar for the 10 squares. Cut it into 2 equal parts, 1 for each triangle.", {"k": "bar", "rows": [{"top": "10 square cm", "parts": [[5, "", "o"], [5, "", "g"]]}]}],
     ["So write how much is in 1 part.", {"k": "bar", "rows": [{"top": "10 square cm", "parts": [[5, "", "o"], [5, "", "g"]], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "pre-0": {
   "goal": "We find: the area of the rectangle.",
@@ -167,7 +168,8 @@
     1,
     2
    ]
-  }
+  },
+  "fill": ["15", "15"]
  },
  "warm-2": {
   "goal": "We find: 3,748 + 2,563.",
@@ -247,6 +249,13 @@
     ["c) Draw the 12 by 2 rectangle: 12 × 2 = 24. The triangle is half: 12.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 2], "polys": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "g", "dash": true}, {"p": [[0, 0], [12, 0], [0, 2]], "c": "o", "t": "c)"}]}],
     ["d) Draw the 4 by 3 rectangle: 4 × 3 = 12. The triangle is half: 6.", {"k": "grid", "noax": true, "x": [0, 4], "y": [0, 3], "polys": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "c": "g", "dash": true}, {"p": [[0, 0], [4, 0], [0, 3]], "c": "o", "t": "d)"}]}],
     ["So circle every triangle that has an area of 12 square cm.", {"k": "tab", "first": true, "head": ["", "Rectangle", "Triangle (half)"], "rows": [["a)", "24", "12"], ["b)", "24", "12"], ["c)", "24", "12"], ["d)", "12", "6"]]}]
+   ],
+   "write": [
+    {"k": "grid", "noax": true, "x": [0, 6], "y": [0, 4], "polys": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "g", "dash": true}, {"p": [[0, 0], [6, 0], [0, 4]], "c": "o", "t": "a)"}]},
+    {"k": "grid", "noax": true, "x": [0, 8], "y": [0, 3], "polys": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "c": "g", "dash": true}, {"p": [[0, 0], [8, 0], [0, 3]], "c": "o", "t": "b)"}]},
+    {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 2], "polys": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "g", "dash": true}, {"p": [[0, 0], [12, 0], [0, 2]], "c": "o", "t": "c)"}]},
+    {"k": "grid", "noax": true, "x": [0, 4], "y": [0, 3], "polys": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "c": "g", "dash": true}, {"p": [[0, 0], [4, 0], [0, 3]], "c": "o", "t": "d)"}]},
+    {"k": "tab", "first": true, "head": ["", "Rectangle", "Triangle (half)", "Area is 12?"], "rows": [["a)", "24", "12", "Yes"], ["b)", "24", "12", "Yes"], ["c)", "24", "12", "Yes"], ["d)", "12", "6", "No"]], "ring": [[0, 0], [1, 0], [2, 0]]}
    ]
   }
  },
@@ -280,7 +289,8 @@
     ["The base grows by 1 cm. The rectangle grows by 6. The triangle grows by half of 6.", {"k": "tab", "first": true, "head": ["Base", "1 cm", "2 cm", "3 cm"], "rows": [["Rectangle", "6", "12", "18"], ["Triangle", "?", "?", "?"]], "top": [[1, 2, "+ 1 cm"], [2, 3, "+ 1 cm"]]}],
     ["So write the 3 areas. Then write how much the area grows each time.", {"k": "tab", "first": true, "head": ["Base", "1 cm", "2 cm", "3 cm"], "rows": [["Rectangle", "6", "12", "18"], ["Triangle", "?", "?", "?"]]}]
    ]
-  }
+  },
+  "fill": ["3", "6", "9"]
  },
  "youdo-7": {
   "goal": "We find: the height of the triangle.",
@@ -310,7 +320,8 @@
     ["How many rows of 8 make 40? Count in 8s: 8, 16, 24, 32, 40.", {"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"]]}],
     ["So count the rows of 8. That is the height in cm.", [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8", "side": "?"}, {"k": "eq", "rows": ["8 × ? = 40"]}]]
    ]
-  }
+  },
+  "fill": ["5", "5"]
  },
  "ido-0": {
   "goal": "We find: the area of the rectangle and of the triangle.",
@@ -339,7 +350,8 @@
     ["The slanted line cuts the rectangle into 2 equal triangles. Point to each one.", {"k": "own", "marks": [["path", "M42,180 L258,180 L42,36 Z", "r"], ["path", "M258,180 L258,36 L42,36 Z", "b"], ["t", 106.8, 136.8, "half", "r", 24], ["t", 193.2, 79.2, "half", "b", 24]]}],
     ["So find half of the rectangle. Write both areas.", [{"k": "own", "marks": [["path", "M42,180 L258,180 L42,36 Z", "r"], ["path", "M258,180 L258,36 L42,36 Z", "b"], ["t", 106.8, 136.8, "half", "r", 24], ["t", 193.2, 79.2, "half", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"top": "rectangle: 6 × 4", "n": [2, 12.0, "?", "o"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]]
    ]
-  }
+  },
+  "fill": ["12", "12"]
  },
  "ido-1": {
   "goal": "We find: the area of the triangle.",
@@ -371,7 +383,8 @@
     ["The slanted side cuts the rectangle into 2 equal triangles. Each one is half of 48.", [{"k": "own", "marks": [["path", "M94.5,222 L334.5,222 L334.5,42 L94.5,42 Z", "b"], ["path", "M94.5,222 L334.5,222 L94.5,42 Z", "r"]]}, {"k": "bar", "rows": [{"top": "48", "n": [2, 24.0, "?", "o"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]],
     ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["8 × 6 ÷ 2 = ? square cm"]}]]
    ]
-  }
+  },
+  "fill": ["24"]
  },
  "wedo-0": {
   "goal": "We find: the area of the rectangle and of the triangle.",
@@ -400,7 +413,8 @@
     ["The slanted line cuts the rectangle into 2 equal triangles. Point to each one.", {"k": "own", "marks": [["path", "M42,180 L258,180 L42,72 Z", "r"], ["path", "M258,180 L258,72 L42,72 Z", "b"], ["t", 106.8, 147.6, "half", "r", 24], ["t", 193.2, 104.4, "half", "b", 24]]}],
     ["So find half of the rectangle. Write both areas.", [{"k": "own", "marks": [["path", "M42,180 L258,180 L42,72 Z", "r"], ["path", "M258,180 L258,72 L42,72 Z", "b"], ["t", 106.8, 147.6, "half", "r", 24], ["t", 193.2, 104.4, "half", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"top": "rectangle: 6 × 3", "n": [2, 9.0, "?", "g"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]]
    ]
-  }
+  },
+  "fill": ["9", "9"]
  },
  "wedo-1": {
   "goal": "We find: the area of the triangle.",
@@ -432,7 +446,8 @@
     ["The slanted side cuts the rectangle into 2 equal triangles. Each one is half of 60.", [{"k": "own", "marks": [["path", "M94.5,162 L382.5,162 L382.5,42 L94.5,42 Z", "b"], ["path", "M94.5,162 L382.5,162 L94.5,42 Z", "r"]]}, {"k": "bar", "rows": [{"top": "60", "n": [2, 30.0, "?", "g"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]],
     ["So find half of the rectangle. Write the area in square mm.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["12 × 5 ÷ 2 = ? square mm"]}]]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "youdo-0": {
   "goal": "We find: the area of the rectangle and of the triangle.",
@@ -461,7 +476,8 @@
     ["The slanted line cuts the rectangle into 2 equal triangles. Point to each one.", {"k": "own", "marks": [["path", "M42,144 L186,144 L42,72 Z", "r"], ["path", "M186,144 L186,72 L42,72 Z", "b"], ["t", 85.19999999999999, 122.4, "half", "r", 24], ["t", 142.8, 93.6, "half", "b", 24]]}],
     ["So find half of the rectangle. Write both areas.", [{"k": "own", "marks": [["path", "M42,144 L186,144 L42,72 Z", "r"], ["path", "M186,144 L186,72 L42,72 Z", "b"], ["t", 85.19999999999999, 122.4, "half", "r", 24], ["t", 142.8, 93.6, "half", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"top": "rectangle: 4 × 2", "n": [2, 4.0, "?", "r"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]]
    ]
-  }
+  },
+  "fill": ["4", "4"]
  },
  "youdo-3": {
   "goal": "We find: the area of the triangle.",
@@ -491,7 +507,8 @@
     ["The slanted side cuts the rectangle into 2 equal triangles. Each one is half of 54.", [{"k": "own", "marks": [["path", "M78,198 L312,198 L312,42 L78,42 Z", "b"], ["path", "M78,198 L312,198 L78,42 Z", "r"]], "crop": [-14, 0, 404, 240]}, {"k": "bar", "rows": [{"top": "54", "n": [2, 27.0, "?", "b"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]],
     ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [], "crop": [-14, 0, 404, 240]}, {"k": "eq", "rows": ["9 × 6 ÷ 2 = ? square cm"]}]]
    ]
-  }
+  },
+  "fill": ["27"]
  },
  "youdo-1": {
   "goal": "We find: the area of the triangle.",
@@ -521,7 +538,8 @@
     ["The slanted side cuts the rectangle into 2 equal triangles. Each one is half of 24.", [{"k": "own", "marks": [["path", "M78,178 L282,178 L282,42 L78,42 Z", "b"], ["path", "M78,178 L282,178 L78,42 Z", "r"]], "crop": [-14, 0, 374, 220]}, {"k": "bar", "rows": [{"top": "24", "n": [2, 12.0, "?", "y"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]],
     ["So find half of the rectangle. Write the area in square cm.", [{"k": "own", "marks": [], "crop": [-14, 0, 374, 220]}, {"k": "eq", "rows": ["6 × 4 ÷ 2 = ? square cm"]}]]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "youdo-4": {
   "goal": "We find: the area of the triangle.",
@@ -551,7 +569,8 @@
     ["The slanted side cuts the rectangle into 2 equal triangles. Each one is half of 28.", [{"k": "own", "marks": [["path", "M61.5,162 L271.5,162 L271.5,42 L61.5,42 Z", "b"], ["path", "M61.5,162 L271.5,162 L61.5,42 Z", "r"]], "crop": [-14, 0, 347, 204]}, {"k": "bar", "rows": [{"top": "28", "n": [2, 14.0, "?", "p"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]],
     ["So find half of the rectangle. Write the area in square m.", [{"k": "own", "marks": [], "crop": [-14, 0, 347, 204]}, {"k": "eq", "rows": ["7 × 4 ÷ 2 = ? square m"]}]]
    ]
-  }
+  },
+  "fill": ["14"]
  },
  "exit-0": {
   "goal": "We find: the area of the triangle.",

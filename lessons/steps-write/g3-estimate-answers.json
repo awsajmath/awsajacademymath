@@ -64,7 +64,8 @@
     ["Draw a bar for the QR 900. Put the 2 estimates under it.", [{"k": "own", "marks": [["ring", 6, 92, 48, 28], ["ring", 306, 225, 48, 28]], "h": 170}, {"k": "bar", "rows": [{"lab": "Rashid", "parts": [[900, "QR 900", "p"]]}, {"lab": "cost", "parts": [[400, "QR 400", "o"], [300, "QR 300", "g"]], "under": [[0, 1, "?"]]}]}]],
     ["So add the 2 estimates. Compare with QR 900. Write Yes or No.", [{"k": "bar", "rows": [{"lab": "Rashid", "parts": [[900, "QR 900", "p"]]}, {"lab": "cost", "parts": [[400, "QR 400", "o"], [300, "QR 300", "g"]], "under": [[0, 1, "?"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["700"]
  },
  "ido-1": {
   "goal": "We find: an estimate of 5,867 − 2,134.",

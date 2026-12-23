@@ -321,7 +321,8 @@
     ["Shade 0.35 of a hundred square: 3 full columns and 5 more squares.", {"k": "sq100", "n": 35, "names": ["0.35"]}],
     ["So count the shaded squares out of 100. Write the fraction.", [{"k": "sq100", "n": 35, "names": ["0.35"]}, {"k": "eq", "rows": ["0.35 = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["35", "100"]
  },
  "pre-1": {
   "goal": "We find: the way the arrow points.",
@@ -439,7 +440,8 @@
     ["Look at the first shape and the last shape only. Find the same vertex on both.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"]]}],
     ["So count from A to the end shape: how many squares right or left, and how many up or down?", [{"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"], ["line", 94, 94, 174, 94, "r"], ["line", 174, 94, 174, 174, "r"], ["t", 134, 78, "?", "r", 26], ["t", 196, 134, "?", "r", 26]], "h": 290}, {"k": "cards", "items": ["left or right?", "up or down?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "2", "=right", "=down"]
  },
  "youdo-7": {
   "goal": "We find: the translation from B back to A.",
@@ -470,6 +472,7 @@
     ["Then go to the vertex. Is it up or down, and how many squares?", {"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["line", 54, 134, 54, 54, "r"], ["dot", 54, 54, "r"], ["t", 114, 152, "?", "r", 26], ["t", 34, 94, "?", "r", 26]]}],
     ["So write the 2 numbers. Circle left or right, and up or down.", [{"k": "own", "marks": [["dot", 174, 134, "r"], ["line", 174, 134, 54, 134, "r"], ["line", 54, 134, 54, 54, "r"], ["dot", 54, 54, "r"], ["t", 114, 152, "?", "r", 26], ["t", 34, 94, "?", "r", 26]], "h": 270}, {"k": "cards", "items": ["left", "right", "up", "down"]}]]
    ]
-  }
+  },
+  "fill": ["3", "2"]
  }
 }

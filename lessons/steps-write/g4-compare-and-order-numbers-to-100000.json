@@ -426,7 +426,8 @@
     ["The bottom number must be left of 6,473. It must be in the yellow part.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": [6000, 7000], "shade": [[6000, 6473, "y"]], "pts": [[6473, "6,473"]]}],
     ["So write a digit for the hundreds that is less than 4.", {"k": "pv", "cols": "Th H T O", "rows": ["6,473", "6,?73"], "hl": ["H"]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "pre-2": {
   "goal": "We find: the value of the 5 in 45,302.",
@@ -450,7 +451,8 @@
     ["Find the 5. Read the name at the top of its column: Th, thousands.", {"+": 1, "hl": ["Th"], "ring": [[0, "Th"]]}],
     ["So write how much 5 thousands are worth.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["45,302"], "hl": ["Th"], "ring": [[0, "Th"]]}, {"k": "eq", "rows": ["5 thousands = ?"]}]]
    ]
-  }
+  },
+  "fill": ["5,000"]
  },
  "warm-2": {
   "goal": "We find: 700 − 250 = .",

@@ -151,7 +151,8 @@
     ["Now the bottom number is 100: hundredths. Hundredths go 2 places after the point.", [{"k": "eq", "rows": ["146/200 = ?/100"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"], "hl": ["t", "h"]}]],
     ["So write the fraction out of 100. Then write the decimal.", {"k": "eq", "rows": ["146/200 = ?/100 = ?"]}]
    ]
-  }
+  },
+  "fill": ["73", "0.73"]
  },
  "wedo-2": {
   "goal": "We find: 1/8 with denominator 1,000, then as a decimal.",
@@ -183,7 +184,8 @@
     ["Thousandths go 3 places after the point.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}],
     ["So write 1 part out of 1,000. Then write the decimal.", {"k": "eq", "rows": ["8 × ? = 1,000", "1/8 = ? thousandths = ?"]}]
    ]
-  }
+  },
+  "fill": ["125", "125", "0.125"]
  },
  "wedo-3": {
   "goal": "We decide: is Talal right that 3/100 = 0.3?",
@@ -279,7 +281,8 @@
     ["Thousandths go 3 places after the point.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}],
     ["So write the 3 parts out of 1,000. Then write the decimal.", {"k": "eq", "rows": ["3 × 125 = ?", "3/8 = ? thousandths = ?"]}]
    ]
-  }
+  },
+  "fill": ["375", "375", "0.375"]
  },
  "exit-0": {
   "goal": "We find: 17/20 as a decimal.",

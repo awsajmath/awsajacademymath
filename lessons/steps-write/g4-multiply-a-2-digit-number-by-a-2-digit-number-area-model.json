@@ -380,7 +380,8 @@
     ["The other 2 parts: 20 × 7 = 140 and 3 × 50 = 150.", {"k": "area", "w": [50, 7], "h": [20, 3], "cells": [["1,000", "140"], ["150", "21"]], "hi": [[0, 1], [1, 0]]}],
     ["So decide: did Eman use the whole area? Circle True or False. Add the 4 parts.", [{"k": "area", "w": [50, 7], "h": [20, 3], "cells": [["1,000", "140"], ["150", "21"]]}, {"k": "eq", "rows": ["1,000 + 140 + 150 + 21 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["1,311"]
  },
  "youdo-2": {
   "goal": "We find: the part that is 20 × 4.",
@@ -440,7 +441,8 @@
     ["Drinks: draw 12 × 18. Add the parts: 100 + 80 + 20 + 16 = 216.", {"k": "area", "w": [10, 8], "h": [10, 2], "cells": [["100", "80"], ["20", "16"]]}],
     ["So put the 2 costs together. Write how much the class pays.", {"k": "bar", "rows": [{"top": "?", "parts": [[360, "tickets: 360", "o"], [216, "drinks: 216", "g"]]}]}]
    ]
-  }
+  },
+  "fill": ["576"]
  },
  "youdo-6": {
   "goal": "We find: the missing number in 23 × ? = 506.",
@@ -472,7 +474,8 @@
     ["Now look at the 6 part. What times 3 is 6?", [{"k": "own", "marks": [["ring", 266, 182, 146, 84], ["t", 59, 136, "20", "b", 34], ["t", 59, 224, "?", "b", 34]]}, {"k": "eq", "rows": ["? × 3 = 6"]}]],
     ["So write the second box. Add the 2 boxes. This is the missing number.", [{"k": "own", "marks": [["t", 59, 136, "20", "b", 34], ["t", 59, 224, "?", "b", 34]]}, {"k": "eq", "rows": ["20 + ? = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "2", "22"]
  },
  "exit-1": {
   "goal": "We decide: what is missing in Fatima's work.",

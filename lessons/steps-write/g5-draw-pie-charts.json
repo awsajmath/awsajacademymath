@@ -247,7 +247,8 @@
     ["The 5 dots are 1 row. Count the equal rows.", {"k": "arr", "r": 4, "c": 5, "on": 5, "hr": [0], "side": "? rows", "as": "dot"}],
     ["So write 5/20. Then write 1 row out of all the rows.", [{"k": "arr", "r": 4, "c": 5, "on": 5, "hr": [0], "side": "? rows", "as": "dot"}, {"k": "eq", "rows": ["5/20 = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["4", "1", "4"]
  },
  "warm-0": {
   "goal": "We find: 9 × 40.",
@@ -269,7 +270,8 @@
     ["Draw 9 rows. 9 × 4 = 36 squares. That is 36 tens.", {"k": "arr", "r": 9, "c": 4, "top": "4 tens", "as": "sq", "side": "9 rows"}],
     ["So write 36 tens as a number.", [{"k": "arr", "r": 9, "c": 4, "top": "4 tens", "as": "sq", "side": "9 rows"}, {"k": "eq", "rows": ["9 × 40 = 36 tens", "36 tens = ?"]}]]
    ]
-  }
+  },
+  "fill": ["360"]
  },
  "wedo-1": {
   "goal": "We decide: is the football sector 170°?",
@@ -300,7 +302,8 @@
     ["Draw Bilal's 170° under it. Is it the same length?", {"k": "bar", "rows": [{"lab": "17 children", "n": [30, 12, "", "o"], "shade": 17, "under": [[0, 9, "120°"], [10, 16, "84°"]]}, {"lab": "Bilal", "parts": [[170, "170°", "p"], [190, "", "w"]]}]}],
     ["So add the 2 parts. Compare with 170°. Circle True or False.", [{"k": "bar", "rows": [{"lab": "17 children", "n": [30, 12, "", "o"], "shade": 17, "under": [[0, 9, "120°"], [10, 16, "84°"]]}]}, {"k": "eq", "rows": ["120 + 84 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["204"]
  },
  "youdo-1": {
   "goal": "We find: the degrees in a full turn, a half and a fourth.",
@@ -331,7 +334,8 @@
     ["Draw a fourth. It has 1 right angle. How many degrees is a right angle?", [{"k": "angle", "parts": [[90, "", "o"]], "turn": 360}, {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]],
     ["So multiply each number of right angles by 90. Write the degrees.", {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]
    ]
-  }
+  },
+  "fill": ["360", "180", "90"]
  },
  "youdo-4": {
   "goal": "We find: the angle of the fish sector.",
@@ -394,7 +398,8 @@
     ["Fish: 96°. We know the degrees. How many 6s are in 96? 60 is 10 sixes. Then 36 more.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true, "hr": [3]}, {"k": "bar", "rows": [{"top": "96°", "parts": [[60, "60° = 10 people", "o"], [36, "36° = ? people", "g"]]}]}]],
     ["So multiply for chicken and divide for fish. Write both answers.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true}, {"k": "eq", "rows": ["20 × 6 = ?", "96 ÷ 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["120", "16", "120", "16"]
  },
  "youdo-7": {
   "goal": "We find: why Omar's pie chart is wrong.",
@@ -456,6 +461,7 @@
     ["Make the fractions simple. Cut the 40 children into 8 groups of 5. Count groups for each fruit.", [{"k": "own", "marks": [["t", 386, 94, "?/40", "r", 22], ["t", 386, 214, "?/40", "r", 22], ["t", 386, 274, "?/40", "r", 22]], "crop": [0, 60, 473, 248], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "apple", "r"], [5, "banana", "y"], [15, "orange", "o"], [10, "pear", "g"]], "top": "40 children"}, {"parts": [[5, "5", "r"], [5, "5", "r"], [5, "5", "y"], [5, "5", "o"], [5, "5", "o"], [5, "5", "o"], [5, "5", "g"], [5, "5", "g"]], "lab": ""}]}]],
     ["So write the 3 fractions in the table. Make each one simple.", {"k": "own", "marks": [["t", 386, 94, "?/40", "r", 22], ["t", 386, 214, "?/40", "r", 22], ["t", 386, 274, "?/40", "r", 22]]}]
    ]
-  }
+  },
+  "fill": ["10", "15", "10"]
  }
 }

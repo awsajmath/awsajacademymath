@@ -95,6 +95,13 @@
     ["Draw a bar for 412. Mark the part 300. Find the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "412", "parts": [[300, "300", "b"], [112, "?", "w"]]}]}]],
     ["Take away 300. It has 0 tens and 0 ones. The tens and ones stay the same.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["T", "O"]}]],
     ["So take 3 hundreds from 4 hundreds. Write the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["H"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]},
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "412", "parts": [[300, "300", "b"], [112, "?", "w"]]}]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["H"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "?12"], "hl": ["T", "O"]}],
+    [{"k": "own", "marks": [["t", 160, 170, "112", "b", 32]], "h": 170, "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["412", "300", "112"]}]
    ]
   }
  },
@@ -144,7 +151,8 @@
     ["Start at 721. Jump forward 200.", [{"k": "own", "h": 150}, {"k": "line", "lo": 600, "hi": 1000, "step": 50, "lab": [600, 700, 800, 900, 1000], "pts": [[721, "721", "b"]], "jumps": [[721, 921, "+200"]]}]],
     ["So add 2 hundreds to 721. Write the start number.", [{"k": "own", "h": 150, "marks": [["ring", 6, 40, 98, 150]]}, {"k": "pv", "cols": "H T O", "rows": ["721", "200", "?21"], "hl": ["H"]}]]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "youdo-0": {
   "goal": "We find: how many stickers Omar has.",
@@ -192,6 +200,13 @@
     ["Draw a bar for 872. Mark the part 572. Find the other part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "bar", "rows": [{"top": "872", "parts": [[572, "572", "b"], [300, "?", "w"]]}]}]],
     ["Compare the tens and ones. They match: 7 tens and 2 ones.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["T", "O"]}]],
     ["So look at the hundreds: 8 and 5. Find how many more. Write the part.", [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]},
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["T", "O"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}],
+    [{"k": "own", "h": 150, "marks": [["ring", 108, 118, 104, 104]], "crop": [0, 0, 216, 226]}, {"k": "pv", "cols": "H T O", "rows": ["872", "572"], "hl": ["H"]}],
+    {"k": "own", "marks": [["ring", 108, 118, 104, 104], ["t", 160, 170, "300", "b", 38]], "crop": [0, 0, 216, 226]}
    ]
   }
  },

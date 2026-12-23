@@ -257,7 +257,8 @@
     ["Start at the left. Go right. Stop at each dot.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 110]}],
     ["So write the numbers in this order.", [{"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 110]}, {"k": "eq", "rows": ["? , ? , ?"]}]]
    ]
-  }
+  },
+  "fill": ["58", "64", "68"]
  },
  "wedo-0": {
   "goal": "We find: who has the fewest balloons.",
@@ -477,7 +478,8 @@
     ["Start at the left. Go right. Stop at each dot.", {"k": "own", "marks": [["ring", 415.4, 45, 38, 30], ["ring", 129.4, 45, 38, 30], ["ring", 587.0, 45, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 113]}],
     ["So write the numbers in this order.", [{"k": "own", "marks": [["ring", 415.4, 45, 38, 30], ["ring", 129.4, 45, 38, 30], ["ring", 587.0, 45, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 113]}, {"k": "eq", "rows": ["? , ? , ?"]}]]
    ]
-  }
+  },
+  "fill": ["22", "27", "30"]
  },
  "youdo-6": {
   "goal": "We find: the smallest number and the greatest number.",
@@ -562,7 +564,8 @@
     ["Compare the tens. The fewest tens is the smallest number.", [{"k": "own", "h": 130, "crop": [-6, -6, 402, 150]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["9", "4"], ["4", "9"], ["?", "?"]], {"names": ["1st", "2nd", "3rd"], "hl": 0}]]}]],
     ["So write your 3 numbers from smallest to greatest.", [{"k": "own", "h": 150, "crop": [-6, -6, 402, 150]}, {"k": "eq", "rows": ["? , ? , ?"]}]]
    ]
-  }
+  },
+  "fill": ["24", "49", "92"]
  },
  "warm-0": {
   "goal": "We find: 6 + 4 + 3.",

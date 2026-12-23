@@ -186,7 +186,8 @@
     ["Juan used 18 out of 100. But the 18 is out of 50. Draw both.", {"k": "sq100", "n": [18, 36], "names": ["18 squares", "18 pairs"]}],
     ["So circle the name that matches 18 pairs. Explain why.", {"k": "eq", "rows": ["18/50 = ?/100 = ? %"]}]
    ]
-  }
+  },
+  "fill": ["36", "36"]
  },
  "exit-0": {
   "goal": "We find: 7 tenths as a percentage.",
@@ -297,7 +298,8 @@
     ["Put car and bus together: 40% + 37% = 77%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 1, "77%"], [2, 2, "walk"]]}]}],
     ["So take 77% away from 100%. Write the percent who walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[77, "77%", "n"], [23, "?", "w"]], "under": [[0, 0, "car and bus"], [1, 1, "walk"]]}]}]
    ]
-  }
+  },
+  "fill": ["23"]
  },
  "exit-1": {
   "goal": "We find: 3 fifths as a percentage, and the × number.",
@@ -384,7 +386,8 @@
     ["5 × ? = 100 means 5 equal parts make 100. Cut the bar into 5 equal parts.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "", "w"]}]}],
     ["So work out 100 ÷ 5. Write how much is in 1 part.", {"k": "bar", "rows": [{"top": "100", "n": [5, 20, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "pre-2": {
   "goal": "We find: how many eighths are the same as 3 fourths.",
@@ -406,6 +409,7 @@
     ["Cut every fourth into 2 equal parts. Now the whole has 8 parts: eighths.", {"k": "frac", "items": [[3, 4, "3/4", "o", 2]]}],
     ["So count the shaded eighths. Write that number.", {"k": "frac", "items": [[3, 4, "3/4"], [6, 8, "?/8"]]}]
    ]
-  }
+  },
+  "fill": ["6"]
  }
 }

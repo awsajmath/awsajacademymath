@@ -79,7 +79,8 @@
     ["Look at the 2 names. Count the sides of each.", [{"k": "own", "crop": [-14, -12, 214, 190], "h": 150, "marks": [["line", 18, 18, 168, 18, "r"], ["line", 168, 18, 93, 147.9, "r"], ["line", 93, 147.9, 18, 18, "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [100, 0], [50, 87]], "t": "triangle", "c": "w"}, {"p": [[0, 0], [87, 0], [87, 87], [0, 87]], "t": "square", "c": "w"}]}]],
     ["So write how many sides. Circle the name.", [{"k": "own", "crop": [-34, -20, 254, 206], "h": 230, "marks": [["t", 93.0, -6.0, "1", "k", 30], ["t", 151.21264092440475, 95.07379915441825, "2", "k", 30], ["t", 22.787359075595234, 95.07379915441825, "?", "k", 30]]}, {"k": "cards", "items": ["triangle", "square"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "ido-1": {
   "goal": "We find: which shapes are squares.",
@@ -403,7 +404,8 @@
     ["Look at the 2 names. Count the sides of each.", [{"k": "own", "crop": [-10, -12, 206, 136], "h": 150, "marks": [["line", 18, 87.2, 168, 52.6, "r"], ["line", 168, 52.6, 29.5, 18, "r"], ["line", 29.5, 18, 18, 87.2, "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [100, 0], [50, 87]], "t": "triangle", "c": "w"}, {"p": [[0, 0], [130, 0], [130, 70], [0, 70]], "t": "rectangle", "c": "w"}]}]],
     ["So write how many sides. Circle the name.", [{"k": "own", "crop": [-24, -14, 230, 140], "h": 230, "marks": [["t", 107.66465851185565, 81.98088534548108, "1", "k", 30], ["t", 114.70423278108942, 24.981935435033755, "2", "k", 30], ["t", -4.25, 52.6, "?", "k", 30]]}, {"k": "cards", "items": ["triangle", "rectangle"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-7": {
   "goal": "We decide: is Laith right that the turned shape is not a square?",
@@ -436,7 +438,8 @@
     ["Turn it. Did the sides or corners change?", {"k": "shape", "shapes": [{"p": [[83, -18], [148, -83], [83, -148], [18, -83]], "c": "y", "ticks": [1, 1, 1, 1], "t": "turned"}, {"p": [[0, 0], [91.9, 0], [91.9, 91.9], [0, 91.9]], "c": "y", "ticks": [1, 1, 1, 1], "t": "flat"}]}],
     ["So circle True or False. Write how many sides.", [{"k": "own", "crop": [-12, -12, 190, 190], "h": 230, "marks": [["t", 129.64213562373095, 36.35786437626905, "1", "k", 30], ["t", 129.64213562373095, 129.64213562373095, "2", "k", 30], ["t", 36.35786437626905, 129.64213562373095, "3", "k", 30], ["t", 27.35786437626905, 30.35786437626905, "?", "k", 30]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-8": {
   "goal": "We find: the flat shape on the cube.",

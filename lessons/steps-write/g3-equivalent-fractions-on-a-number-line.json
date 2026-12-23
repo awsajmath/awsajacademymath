@@ -328,7 +328,8 @@
     ["Start at 0. Jump to 1/5. Jump 1 more fifth. How many fifths is it now?", {"k": "own", "marks": [["path", "M30,4 Q52.0,-28 74,4", "o"], ["path", "M74,4 Q96.0,-28 118,4", "r"], ["ring", 89, 39, 58, 68]], "crop": [0, -34, 280, 152]}],
     ["So count the fifths from 0 to each empty box. Write the 2 fractions.", {"k": "own", "marks": [["ring", 89, 39, 58, 68], ["ring", 177, 39, 58, 68]], "crop": [0, -34, 280, 152]}]
    ]
-  }
+  },
+  "box": ["2/5", "4/5"]
  },
  "ido-2": {
   "goal": "We find: the divisions between whole numbers, and 1 3/4 in these divisions.",
@@ -425,7 +426,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["same"]
  },
  "exit-1": {
   "goal": "We decide: is 3 1/3 equivalent to 6 2/6?",
