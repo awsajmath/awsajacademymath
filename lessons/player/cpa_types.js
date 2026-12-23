@@ -11324,7 +11324,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       }
       /* ---- 1 tenth = ? hundredths: the hundred square; 3.1 = ? tenths: bars of 10 */
       if (K.k === 'units' && K.dir === 'down') {
-        const c = K.c, sq = /hundred square/i.test(all.join(' ')), T = c[-1] || 0, H = c[-2] || 0, foot = () => { const m = /^(?:there are )(\d+) (.+)$/.exec(L); return m ? dpvLine([last ? [m[1], 'b'] : [dpvQ, 'q'], [' ' + m[2].replace(/\.$/, ''), '']], L, 28) : dpvMask(L1, 1, last, null, 28); };
+        const c = K.c, sq = /hundred square/i.test(all.join(' ')), T = c[-1] || 0, H = c[-2] || 0, foot = () => { const m = /^(?:there are )(\d+) (.+)$/.exec(L); return m ? dpvLine([last ? [m[1], 'b'] : [dpvQ, 'q'], [' ' + m[2].replace(/\.$/, ''), '']], L, 28) : dpvMask(L1, Math.max(1, (L1.slice(0, Math.max(0, L1.indexOf('='))).match(/\d[\d.]*\d|\d/g) || []).length), last, null, 28); };   // every number before the = is given
         if (sq) { const one = T === 1 && !H, shaded = one || last || /\bshade\b/i.test(up.join(' ')), counted = /count the columns in 10s/i.test(prev) && /count on/i.test(t);
           const tour = last ? '' : one ? (/count/i.test(t) ? 'one' : /each small square/i.test(t) ? 'cell' : 'col') : /^Shade/.test(t) ? 'shade' : /count on/i.test(t) ? 'ones' : /count/i.test(t) ? 'cols' : '';
           return dpvStack([dpvSquare(T, H, { blank: !shaded, gold: one, tour, run: last ? (one ? 'one' : 'all') : counted ? 'cols' : '', end: last ? null : dpvQ }), foot()], { gap: 4 }); }
@@ -11433,7 +11433,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const sent = /^(there (?:is|are) .+?)\. (?:the|The) number is ([\d.]+)/i.exec(L);
       if (sent && K.k === 'pic') { const wr = last || /in the sentences/i.test(up.join(' ')), sh = {}; (sent[1].match(/\d/g) || []).forEach((x, i) => { if (wr) sh[i] = true; }); foots.push(dpvMask(sent[1].charAt(0).toUpperCase() + sent[1].slice(1), 0, last, sh, 26)); }
       if (pl) foots.push(pl);
-      else { const m = /\b(the (?:number|decimal) is )(\d[\d.]*\d|\d)/i.exec(L), e = /^(.+?)( = | is )(\d[\d.]*\d|\d)\.$/.exec(L); if (m) foots.push(dpvLine([[m[1].charAt(0).toUpperCase() + m[1].slice(1), ''], last ? [m[2], 'b'] : [dpvQ, 'q']], m[1] + m[2], 30)); else if (e && K.k !== 'draw') foots.push(dpvLine([[e[1] + e[2], ''], last ? [e[3], 'b'] : [dpvQ, 'q']], L, 28)); }
+      else { const m = /\b(the (?:number|decimal) is )(\d[\d.]*\d|\d)/i.exec(L), e = /^(.+?)( = | is )(\d[\d.]*\d|\d)\.$/.exec(L.replace(/^write [^:=]*: (?=.*=)/i, '')); if (!m && e && K.k !== 'draw' && /^\d+\/\d+(?: \+ \d+\/\d+)+$/.test(e[1])) foots.push({ w: 600, h: 92, s: aswLine(e[1].split(' + ').flatMap((q, i) => (i ? [{ k: 'o', s: '+' }] : []).concat({ k: 'f', w: '', n: q.split('/')[0], d: q.split('/')[1] })).concat({ k: 'o', s: '=' }, last ? { k: 'n', n: e[3], col: BLUE } : { k: 'n', n: '?', q: '?' }), 44, { cx: 300, size: 32, max: 580 }) }); else if (m) foots.push(dpvLine([[m[1].charAt(0).toUpperCase() + m[1].slice(1), ''], last ? [m[2], 'b'] : [dpvQ, 'q']], m[1] + m[2], 30)); else if (e && K.k !== 'draw') foots.push(dpvLine([[e[1] + e[2], ''], last ? [e[3], 'b'] : [dpvQ, 'q']], L, 28)); }
       void quick; return dpvStack([board(0), ...foots], { gap: 6 });
     };
   }
