@@ -2517,6 +2517,7 @@
       else if (t === 'path') b = coPathBox(e.getAttribute('d'));
       else { const v = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number).filter(z => !isNaN(z)); if (v.length >= 4) { const xs = v.filter((_, k) => k % 2 === 0), ys = v.filter((_, k) => k % 2); b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; } }
       if (b && b.every(z => isFinite(z))) {   // into the outer svg's frame: nested svgs and translate / scale groups
+        let M = [1, 0, 1, 0];
         for (let q = e.parentElement; q && q !== S; q = q.parentElement) {
           const tg = q.tagName.toLowerCase(); let ox = 0, oy = 0, sx = 1, sy = 1;
           if (tg === 'svg') { const v = String(q.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number), qw = parseFloat(q.getAttribute('width')), qh = parseFloat(q.getAttribute('height'));
@@ -2524,9 +2525,9 @@
             if (v.length === 4 && qw && qh) { sx = qw / v[2]; sy = qh / v[3]; ox -= v[0] * sx; oy -= v[1] * sy; } }
           else { const tr = String(q.getAttribute('transform') || ''), m1 = /translate\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr), m2 = /scale\(\s*([-\d.]+)[\s,]*([-\d.]*)\s*\)/.exec(tr);
             if (m2) { sx = +m2[1]; sy = m2[2] ? +m2[2] : sx; } if (m1) { ox = +m1[1]; oy = +(m1[2] || 0); } }
-          b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy];
+          b = [b[0] * sx + ox, b[1] * sy + oy, b[2] * sx + ox, b[3] * sy + oy]; M = [M[0] * sx, M[1] * sx + ox, M[2] * sy, M[3] * sy + oy];
         }
-        els.push({ t, fill, b, w: b[2] - b[0], h: b[3] - b[1], e });
+        els.push({ t, fill, b, w: b[2] - b[0], h: b[3] - b[1], e, M });
       }
     });
     if (!els.length) return null;
@@ -2564,7 +2565,7 @@
         const b = [Math.min(...L.map(e => e.b[0])), Math.min(...L.map(e => e.b[1])), Math.max(...L.map(e => e.b[2])), Math.max(...L.map(e => e.b[3]))];
         const area = {}; L.forEach(e => { if (!coPlain(e.fill)) area[e.fill] = (area[e.fill] || 0) + e.w * e.h; });
         const top = Object.entries(area).sort((p, q) => q[1] - p[1])[0];
-        return { b, x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, w: b[2] - b[0], h: b[3] - b[1], fill: top ? top[0] : '#fff', n: L.length };
+        return { b, x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, w: b[2] - b[0], h: b[3] - b[1], fill: top ? top[0] : '#fff', n: L.length, ps: L };
       });
     };
     let objs = cluster(parts);
@@ -2592,45 +2593,140 @@
     const kinds = []; objs.sort((p, q) => Math.abs(p.y - q.y) > Math.min(p.h, q.h) / 2 ? p.y - q.y : p.x - q.x).forEach(o => { let k = kinds.find(z => z.sig === sig(o)); if (!k) kinds.push(k = { sig: sig(o), fill: o.fill, objs: [] }); k.objs.push(o); });
     return { kind: trays.length ? 'tray' : 'set', objs, kinds, texts, icons };
   }
+  // circles as ellipses: motion.js lets circles in one at a time; these are all there at once, so the count starts right away
+  const coFlat = s => s.replace(/<circle\b([^>]*?)\sr="([\d.]+)"/g, '<ellipse$1 rx="$2" ry="$2"');
   // dots in rows of 5 (ten frame cells, no frame): cols x rows from n; each dot {c, tick, ring, ghost, num}
+  // o.tour [[i], [i, j, k] ...]: the gold box goes round these dots in turn, and their ticks and numbers come with it
   function coDots(list, o) {
-    o = o || {}; const n = list.length, frames = Math.max(1, Math.ceil(n / 10)), fw = 5 * C + 22, W = Math.max(o.w || 0, frames * fw + 20);
-    let s = ''; const y0 = 14, x0 = (W - frames * fw + 22) / 2;
+    o = o || {}; const n = list.length, frames = Math.max(1, Math.ceil(n / 10)), fw = 5 * C + 22, W = Math.max(o.w || 0, frames * fw + 20), tour = o.tour || [];
+    let s = ''; const y0 = 14, x0 = (W - frames * fw + 22) / 2, at = i => cellC(x0 + Math.floor(i / 10) * fw, y0, i % 10);
     for (let f = 0; f < frames; f++) s += frame(x0 + f * fw, y0, i => { const d = list[f * 10 + i]; return d ? { c: d.ghost ? '#fff' : d.c, ring: d.ring, gone: false, ghost: d.ghost } : null; });
-    list.forEach((d, i) => { const f = Math.floor(i / 10), [cx, cy] = cellC(x0 + f * fw, y0, i % 10);
-      if (d.tick) s += `<path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
-      if (d.num != null) s += `<circle cx="${cx}" cy="${cy}" r="12" fill="#fff" stroke="${GOLD}" stroke-width="2"/>` + txt(cx, cy + 1, d.num, { size: 17, fill: '#6E4300' }); });
+    list.forEach((d, i) => { const [cx, cy] = at(i), j = tour.findIndex(g => g.includes(i)); let z = '';
+      if (d.tick) z += `<path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M${cx - 9} ${cy + 1}l6 7 12 -14" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+      if (d.num != null) z += `<circle cx="${cx}" cy="${cy}" r="13.5" fill="#fff" stroke="${GOLD}" stroke-width="2"/>` + txt(cx, cy + 1, d.num, { size: 18, fill: '#6E4300' });
+      s += z && j >= 0 ? fdpAt(j, coFlat(z)) : z; }); if (o.flat) s = coFlat(s);
+    tour.forEach((g, j) => { const p = g.map(at), a = Math.min(...p.map(q => q[0])), b = Math.min(...p.map(q => q[1])); s += fdpG(j, a - 17, b - 17, Math.max(...p.map(q => q[0])) - a + 34, Math.max(...p.map(q => q[1])) - b + 34); });
     let h = y0 + 2 * C + 12;
     let VW = W;
     if (o.ans != null) { const lw = String(o.ans).length * 12.5, tw = lw + 12 + 56; VW = Math.max(W, tw + 20); const lx = (VW - tw) / 2;
+      if (VW > W) s = `<g transform="translate(${(VW - W) / 2} 0)">${s}</g>`;
       s += txt(lx + lw, h + 26, o.ans, { size: 22, w: 600, anchor: 'end' }) + `<rect x="${lx + lw + 12}" y="${h + 4}" width="56" height="44" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; h += 56; }
-    if (VW > W) s = `<g transform="translate(${(VW - W) / 2} 0)">` + s.replace(/(<text[^>]*>[^<]*<\/text><rect[^>]*\/>)$/, '') + '</g>' + (s.match(/(<text[^>]*>[^<]*<\/text><rect[^>]*\/>)$/) || [''])[0];
     return svgV(VW, 0, h + 6, s);
   }
-  // counters where the card's objects are (same layout, scaled): each {x, y, c, ghost}
-  function coLoose(objs, cols) {
-    const x0 = Math.min(...objs.map(o => o.x)), x1 = Math.max(...objs.map(o => o.x)), y0 = Math.min(...objs.map(o => o.y)), y1 = Math.max(...objs.map(o => o.y));
-    const mind = Math.min(...objs.map((o, i) => Math.min(...objs.filter((_, j) => j !== i).map(q => Math.hypot(q.x - o.x, q.y - o.y))))) || 60;
-    const k = Math.min(48 / mind, 480 / Math.max(1, x1 - x0), 200 / Math.max(1, y1 - y0)), r = Math.max(9, Math.min(18, mind * k * .38));
-    const W = (x1 - x0) * k + 2 * r + 24, H = (y1 - y0) * k + 2 * r + 20; let s = '';
-    objs.forEach((o, i) => { const cx = 12 + r + (o.x - x0) * k, cy = 10 + r + (o.y - y0) * k, c = cols[i];
-      s += c ? `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${c}" stroke="${INK}" stroke-width="1.6"/>` : `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${MUTE}" stroke-width="2" stroke-dasharray="4 3"/>`; });
-    return svgV(Math.max(W, 120), 0, H, s);
+  // one of the card's own objects, drawn with its middle at (x, y), k times as large (its circles as ellipses: they are pictures, not counters)
+  function coObj(q, x, y, k, op) {
+    const s = q.ps.map(p => { const h = p.e.outerHTML.replace(/\sxmlns="[^"]*"/, '').replace(/<circle\b([^>]*?)\sr="([^"]*)"/, '<ellipse$1 rx="$2" ry="$2"').replace(/<\/circle>/, '</ellipse>'); return p.M && p.M.join() !== '1,0,1,0' ? `<g transform="translate(${p.M[1]} ${p.M[3]}) scale(${p.M[0]} ${p.M[2]})">${h}</g>` : h; }).join('');
+    return `<g transform="translate(${(x - q.x * k).toFixed(2)} ${(y - q.y * k).toFixed(2)}) scale(${k.toFixed(4)})"${op ? ` opacity="${op}"` : ''}>${s}</g>`;
   }
-  // sorting hoops: each group's dots in a ring of its color, with a box under each hoop when asked
+  // where the card's objects go: the same places, moved apart so that a number fits under each one
+  function coSpread(objs, under) {
+    const med = objs.map(q => Math.max(q.w, q.h)).sort((a, b) => a - b)[objs.length >> 1], k = 50 / med, P = objs.map(q => ({ x: q.x * k, y: q.y * k, w: q.w * k, h: q.h * k })); let sx = .6, sy = .6;   // closer too, when the card has them far apart: larger on the screen
+    const pair = f => P.forEach((a, i) => P.forEach((b, j) => { if (j > i) f(a, b, Math.abs(a.x - b.x), Math.abs(a.y - b.y)); }));
+    pair((a, b, dx, dy) => { if (dy < (a.h + b.h) * .4 && dx > 1) sx = Math.max(sx, ((Math.max(a.w, 24) + Math.max(b.w, 24)) / 2 + 12) / dx); });
+    pair((a, b, dx, dy) => { if (dy >= (a.h + b.h) * .4 && dx * sx < (a.w + b.w) / 2 + 6) sy = Math.max(sy, ((a.h + b.h) / 2 + under + 6) / dy); });
+    P.forEach(p => { p.x *= sx; p.y *= sy; }); const x0 = Math.min(...P.map(p => p.x - p.w / 2)) - 14, y0 = Math.min(...P.map(p => p.y - p.h / 2)) - 14; P.forEach(p => { p.x -= x0; p.y -= y0; });
+    return { P, k, W: Math.max(...P.map(p => p.x + p.w / 2)) + 14, H: Math.max(...P.map(p => p.y + p.h / 2)) + 14 };
+  }
+  // the order to count them in: row by row, each from the left (objects a little up or down are still in the same row)
+  function coOrder(objs) {
+    const h = objs.map(q => q.h).sort((a, b) => a - b)[objs.length >> 1], L = objs.map((_, i) => i).sort((a, b) => objs[a].y - objs[b].y), R = [];
+    L.forEach((i, j) => { if (j && objs[i].y - objs[L[j - 1]].y <= .5 * h) R[R.length - 1].push(i); else R.push([i]); });
+    if (R.some(r => objs[r[r.length - 1]].y - objs[r[0]].y > 1.6 * h)) return objs.map((_, i) => i);
+    return R.flatMap(r => r.sort((a, b) => objs[a].x - objs[b].x));
+  }
+  // a counter put on each of the card's objects (cols[i] null: this one is left)
+  function coPut(objs, cols) {
+    const L = coSpread(objs, 4); let s = '';
+    objs.forEach((q, i) => { s += coObj(q, L.P[i].x, L.P[i].y, L.k, '0.3'); }); objs.forEach((q, i) => { if (cols[i]) s += `<circle cx="${L.P[i].x}" cy="${L.P[i].y}" r="17" fill="${cols[i]}" stroke="${INK}" stroke-width="1.8"/>`; });
+    return svg(L.W, L.H, s);
+  }
+  // sorting hoops: each group's dots in a ring of its color, with a box under each hoop when asked;
+  // o.nums: 1, 2, 3 ... on the counters of each hoop, one after another
   function coHoops(groups, o) {
     o = o || {}; const HW = groups.length > 2 ? 200 : 250, gap = 24, W = groups.length * HW + (groups.length - 1) * gap + 20, cols = groups.map((g, k) => g.col || [RED, BLUE, '#2E7D32'][k % 3]);
-    let s = '';
+    let s = '', T = 0;
     groups.forEach((g, k) => { const x0 = 10 + k * (HW + gap), cx = x0 + HW / 2, n = g.n, per = Math.min(5, Math.max(3, Math.ceil(Math.sqrt(n * 1.6)))), rows = Math.ceil(n / per), r = 15, sp = 38;
       const on = o.now == null || o.now === k, col = cols[k];
       s += `<ellipse cx="${cx}" cy="96" rx="${HW / 2 - 6}" ry="70" fill="${on ? '#FAFBFC' : '#F5F6F8'}" stroke="${on ? col : MUTE}" stroke-width="${o.now === k ? 4 : 2.4}"/>`;
       if (g.label) s += txt(cx, 14, g.label, { size: 19, w: 600, fill: on ? INK : '#5F6B7A' });
       for (let i = 0; i < n; i++) { const rw = Math.floor(i / per), inRow = Math.min(per, n - rw * per), dx = cx + (i % per - (inRow - 1) / 2) * sp, dy = 96 + (rw - (rows - 1) / 2) * sp;
         s += `<circle cx="${dx}" cy="${dy}" r="${r}" fill="${on ? col : '#C9D0DA'}" stroke="${INK}" stroke-width="1.6"/>`;
-        if (o.tick && o.now === k) s += `<path d="M${dx - 7} ${dy + 1}l5 5 9 -11" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`; }
+        if (o.tick && o.now === k || o.nums) { s += fdpG(T, dx - 12, dy - 12, 24, 24) + fdpAt(T, o.nums ? coFlat(`<circle cx="${dx}" cy="${dy}" r="11.5" fill="#fff" stroke="${GOLD}" stroke-width="1.8"/>`) + txt(dx, dy + 1, i + 1, { size: 16, fill: '#6E4300' }) : `<path d="M${dx - 7} ${dy + 1}l5 5 9 -11" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`); T++; } }
       if (o.boxes) s += `<rect x="${cx - 26}" y="176" width="52" height="42" rx="6" fill="#fff" stroke="${o.now === k ? GOLD : INK}" stroke-width="${o.now === k ? 3.4 : 2.4}"/>`;
     });
-    return svgV(W, -8, o.boxes ? 236 : 182, s);
+    return svgV(W, -8, o.boxes ? 236 : 182, o.tick ? coFlat(s) : s);
+  }
+  // the card's own objects sorted into hoops. nums [[..] per hoop]: the numbers under them; o.neu [[k, i]]: these come now, one by one;
+  // o.first k: the box goes round hoop k first; o.ans [per hoop], o.total: the answers, in blue, when they are said
+  function coSorted(gs, o) {
+    o = o || {}; const sz = 44, cell = 62, rh = 80, per = gs.length > 2 ? 3 : 4, HW = per * cell + 44, rowsN = Math.max(...gs.map(g => Math.ceil(g.n / per))), HH = rowsN * rh + 34, y0 = 40, W = gs.length * (HW + 16) + 4, NC = '#6E4300', neu = o.neu || [];
+    const med = gs.flatMap(g => g.objs.map(q => Math.max(q.w, q.h))).sort((a, b) => a - b), k0 = sz / med[med.length >> 1], sh = o.first != null ? 1 : 0; let s = '';
+    const ans = (x, y, v) => `<rect x="${x}" y="${y}" width="60" height="46" rx="8" fill="#fff" stroke="${v == null ? MUTE : BLUE}" stroke-width="${v == null ? 2.4 : 3.4}"/>` + (v == null ? '' : txt(x + 30, y + 25, v, { size: 30, w: 800, fill: BLUE }));
+    gs.forEach((g, k) => { const x = 10 + k * (HW + 16), cx = x + HW / 2; s += `<rect x="${x}" y="${y0}" width="${HW}" height="${HH}" rx="${Math.min(70, HH / 2)}" fill="#FAFBFC" stroke="${g.col || INK}" stroke-width="3"/>`; if (g.name) s += txt(cx, 20, g.name, { size: 24, w: 600 }); if (o.first === k) s += fdpG(0, x + 6, y0 + 6, HW - 12, HH - 12);
+      const rows = Math.ceil(g.n / per); g.objs.forEach((q, i) => { const r = Math.floor(i / per), inR = Math.min(per, g.n - r * per), px = cx + (i % per - (inR - 1) / 2) * cell, py = y0 + HH / 2 + (r - (rows - 1) / 2) * rh - 10, v = o.nums && o.nums[k] && o.nums[k][i], j = neu.findIndex(z => z[0] === k && z[1] === i), dr = coObj(q, px, py, Math.min(k0, 52 / Math.max(q.w, q.h)));
+        s += o.enter ? fdpAt(gs.slice(0, k).reduce((a, z) => a + z.n, 0) + i, dr) : dr; if (o.enter) s += fdpG(gs.slice(0, k).reduce((a, z) => a + z.n, 0) + i, px - 24, py - 24, 48, 48);
+        if (v != null) { const z = txt(px, py + 38, v, { size: 24, w: 800, fill: NC }); s += j >= 0 ? fdpG(j + sh, px - 25, py - 25, 50, 76) + fdpAt(j + sh, z) : z; } });
+      if (o.boxes) s += ans(cx - 30, y0 + HH + 10, o.ans ? o.ans[k] : null); });
+    let H = y0 + HH + (o.boxes ? 64 : 12); if (o.tot) { s += txt(W / 2 - 8, H + 26, 'total', { size: 24, w: 600, anchor: 'end' }) + ans(W / 2 + 4, H + 2, o.total); H += 56; }
+    return svg(W, H, s);
+  }
+  // Write it for one set: the card's own objects (or its ten frames), a number under each one as it is said.
+  // C: { objs, on [i], lab } or { frames [[color or null]], on(c), lab }
+  const CO_C = C;   // a ten frame cell
+  function coWrite(C) {
+    const NC = '#6E4300', fr = C.frames, cells = fr ? fr.flatMap((f, a) => f.map((c, i) => ({ c, i: a * 10 + i }))) : null, on = fr ? cells.filter(z => z.c && C.on(z.c)).map(z => z.i) : C.on, n = on.length;
+    // the numbers a sentence says: "1, 2, 3", "1 to 8", "Say 3.", "12."
+    const said = t => { t = t.replace(/\b(?:1|one) number\b/gi, '').replace(/\brows? of \d+|\b\d+ (?:tens?|ones?|rows?|more|spaces?)\b/gi, '').replace(/\bon \d+:/i, ':'); let m = /(\d+) (?:to|and) (\d+)(?= are counted|\.|$)/i.exec(t); if (m) return Array.from({ length: m[2] - m[1] + 1 }, (_, i) => +m[1] + i);
+      const o = []; m = /(?::|\bonce:)\s*(\d+(?:, \d+)*)/.exec(t); if (m) return m[1].split(', ').map(Number); m = /\bSay (\d+)\b/.exec(t); if (m) return [+m[1]]; t.split(/(?<=\.)\s+/).forEach(z => { const q = /^(\d+)\.?$/.exec(z.trim()); if (q) o.push(+q[1]); }); return o; };
+    return (saidAll, now, o0) => {
+      const o = Object.assign({ all: [now], k: 0, last: false }, o0), num = {}, above = {}, st = { grp: 0, veil: false, cross: false, dig: null }; let tour = [], neu = {};
+      const add = (i, v, m) => { (m || num)[i] = v; const j = tour.length; tour.push([i]); neu[(m ? 'a' : '') + i] = j; }, rowsOf = L => { const g = []; L.forEach(i => { const y = fr ? Math.floor((i % 10) / 5) + (i >= 10 ? 2 : 0) : C.pos.P[i].y, z = g.find(q => Math.abs(q.y - y) < (fr ? .5 : 25)); if (z) z.L.push(i); else g.push({ y, L: [i] }); }); return g.map(q => q.L); };
+      o.all.slice(0, o.k + 1).forEach(t => { t = t.replace(/\u00a0/g, ' ').trim(); tour = []; neu = {}; const got = Object.keys(num).length;
+        if (/^So\b/.test(t)) return;
+        if (fr && /\bfull\b/i.test(t) && /\btop row\b/i.test(t) || fr && /^Count the tens|\bfull frame\b|\bframe is full\b/i.test(t)) { const g = /top row/i.test(t) ? 5 : 10; tour.push(on.slice(0, g)); if (!got) { st.grp = g; neu.g = 0; } if (/bottom row is empty/i.test(t)) tour.push([5, 6, 7, 8, 9]); return; }
+        if (/from the right/i.test(t)) { said(t).forEach(v => { if (v <= n) add(on[n - v], v, above); }); return; }
+        if (/^Both ways/i.test(t)) { tour.push([on[n - 1]], [on[0]]); return; }
+        if (/\bCross off\b/i.test(t)) { st.cross = true; on.forEach((i, j) => add(i, j + 1)); return; }
+        if (/has a cross/i.test(t)) { on.forEach(i => tour.push([i])); return; }
+        if (/^Write the 1 first/i.test(t)) { st.dig = [1, n - 10]; return; }
+        if (/\bSkip the\b/i.test(t)) st.veil = true;
+        if (/\bspaces? (?:is|are) empty/i.test(t) && fr) { cells.filter(z => !z.c).forEach(z => tour.push([z.i])); return; }
+        const L = said(t).filter(v => v <= n), st0 = /\bStart at (\d+)\b/i.exec(t);
+        if (st0 && +st0[1] <= n) { if (+st0[1] === st.grp) tour.push(on.slice(0, st.grp)); else tour.push([on[+st0[1] - 1]]); }
+        if (L.length) { L.forEach(v => add(on[v - 1], v)); return; }
+        if (st0) return;
+        if (/\bnumber for each\b/i.test(t)) { on.forEach((i, j) => add(i, j + 1)); return; }
+        const lm = /last number (?:you|we) say is\b/i.test(t); if (lm) { if (num[on[n - 1]] == null) add(on[n - 1], n); else tour.push([on[n - 1]]); return; }
+        if (/\brow by row\b|\brows of\b/i.test(t)) { rowsOf(on).forEach(q => tour.push(q)); return; }
+        if (/^Start at the\b/i.test(t)) { tour.push([on[0]]); return; }
+        if (/\b(?:Touch each|Find the)\b/i.test(t)) on.forEach(i => tour.push([i])); });
+      if (o.last) { tour = []; neu = {}; on.forEach((i, j) => { if (j >= st.grp) num[i] = j + 1; }); }
+      const wrap = (key, z) => neu[key] != null ? fdpAt(neu[key], z) : z; let s = '', W, H, bx;
+      if (fr) { const fw = 5 * CO_C + 26, xl = 54, y0 = 42, at = i => cellC(xl + Math.floor(i / 10) * fw, y0, i % 10); W = xl + fr.length * fw + (fr.length > 1 ? 0 : 28); H = y0 + 2 * CO_C + 16; bx = i => { const [x, y] = at(i); return [x - 17, y - 17, 34, 34]; };
+        fr.forEach((f, a) => { s += frame(xl + a * fw, y0, i => f[i] ? { c: C.on(f[i]) || !st.veil ? f[i] : '#DDE2E9' } : null); });
+        s = coFlat(s); on.forEach(i => { if (num[i] != null) { const [x, y] = at(i); s += wrap(i, `<ellipse cx="${x}" cy="${y}" rx="14.5" ry="14.5" fill="#fff" stroke="${GOLD}" stroke-width="2"/>` + txt(x, y + 1, num[i], { size: 20, fill: NC })); } });
+        if (st.grp) s += wrap('g', st.grp === 5 ? txt(28, y0 + CO_C / 2 + 1, 5, { size: 32, w: 800, fill: NC }) : txt(xl + 2.5 * CO_C, 20, 10, { size: 32, w: 800, fill: NC })); }
+      else { const L = C.pos, up = /from the right/i.test(o.all.join(' ')) ? 34 : 0, p = L.P; W = Math.max(L.W, 200); const dx = (W - L.W) / 2; H = L.H + up + 24; bx = i => [p[i].x + dx - p[i].w / 2, p[i].y + up - p[i].h / 2, p[i].w, p[i].h];
+        C.objs.forEach((q, i) => { s += coObj(q, p[i].x + dx, p[i].y + up, L.k); if (st.veil && !on.includes(i)) { const b = bx(i); s += `<rect x="${b[0] - 3}" y="${b[1] - 3}" width="${b[2] + 6}" height="${b[3] + 6}" fill="#fff" opacity="0.72"/>`; } });
+        on.forEach(i => { const b = bx(i), x = b[0] + b[2] / 2; if (st.cross) s += wrap(i, [['#fff', 6.5], [INK, 3.5]].map(([c, sw]) => `<path d="M${b[0] + 6} ${b[1] + 6}L${b[0] + b[2] - 6} ${b[1] + b[3] - 6}M${b[0] + b[2] - 6} ${b[1] + 6}L${b[0] + 6} ${b[1] + b[3] - 6}" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round"/>`).join(''));
+          if (num[i] != null) s += wrap(i, txt(x, b[1] + b[3] + 18, num[i], { size: 26, w: 800, fill: NC })); if (above[i] != null) s += wrap('a' + i, txt(x, b[1] - 16, above[i], { size: 26, w: 800, fill: BLUE })); }); }
+      tour.forEach((g, j) => { const B = g.map(bx), a = Math.min(...B.map(q => q[0])), b = Math.min(...B.map(q => q[1])); s += fdpG(j, a, b, Math.max(...B.map(q => q[0] + q[2])) - a, Math.max(...B.map(q => q[1] + q[3])) - b); });
+      // the box to write in: empty until the last step
+      const lw = C.lab.length * 14 + 6, bw = 76, tw = lw + 12 + bw, W2 = Math.max(W, tw + 20), lx = (W2 - tw) / 2, xb = lx + lw + 12;
+      if (W2 > W) s = `<g transform="translate(${(W2 - W) / 2} 0)">${s}</g>`;
+      s += txt(lx + lw, H + 28, C.lab, { size: 25, w: 600, anchor: 'end' }) + `<rect x="${xb}" y="${H + 2}" width="${bw}" height="52" rx="8" fill="#fff" stroke="${o.last ? BLUE : MUTE}" stroke-width="${o.last ? 3.6 : 2.6}"/>`;
+      if (o.last) s += txt(xb + bw / 2, H + 30, n, { size: 34, w: 800, fill: BLUE }); else if (st.dig) st.dig.forEach((d, j) => { const x = xb + bw / 2 + (j ? 11 : -11), z = txt(x, H + 30, d, { size: 34, w: 800, fill: NC }); s += fdpG(j, x - 9, H + 10, 18, 36) + fdpAt(j, z); });
+      return svg(W2, H + 60, s); };
+  }
+  // Write it for sorted groups: each hoop counted from 1, then all of them, the count going on from the first hoop
+  function coSortW(gs, tot) {
+    const list = t => { const m = /:\s*(\d+(?:, \d+)*)/.exec(t); return m ? m[1].split(', ').map(Number) : null; };
+    return (said, now, o0) => { const o = Object.assign({ all: [now], k: 0, last: false }, o0), nums = gs.map(() => null); let neu = [], first = null, j = -1;
+      const G = gs.map((g, k) => Object.assign({}, g, { name: (/^\W*Count the ([a-z ]+):/i.exec(o.all[k] || '') || [])[1] || g.label }));
+      o.all.slice(0, o.k + 1).forEach(t => { const L = list(t); neu = []; first = null; if (!L || /^\W*So\b/.test(t)) return;
+        if (/\bcount all\b/i.test(t)) { first = 0; nums[0] = gs[0].objs.map((_, i) => i + 1); let v = 0; for (let k = 1; k < gs.length; k++) { nums[k] = gs[k].objs.map((_, i) => { neu.push([k, i]); return L[v++]; }); } }
+        else { j++; if (gs[j] && gs[j].n === L.length) { nums[j] = L.slice(); neu = L.map((_, i) => [j, i]); } } });
+      return coSorted(G, { nums, neu: o.last ? [] : neu, first: o.last ? null : first, boxes: true, tot, ans: o.last ? gs.map(g => g.n) : null, total: o.last ? gs.reduce((a, g) => a + g.n, 0) : null }); };
   }
   T.push({ id: 'count-objects', match(t, ctx) {
     ctx = ctx || {};
@@ -2647,7 +2743,8 @@
     if (!plainCount && /money|coin|note|time|clock|minute|tally|pictogram|chart|graph|table|data|measure|length|mass|capacity|fraction|shape|3d|2d|divide|multipl|ratio|recipe|proportion|word-problem|equal|odd|even|count-in|partition|represent-numbers|thousand|hundred|place-value|tens|square|cube|array/.test(lid)) return null;
     const rd = coRead(ctx.el); if (!rd) return null;
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
-    const out = (make, see, qk) => ({ type: 'count-objects', make: quick ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: /^(PK|K|G?[123])$/.test(G) });
+    const out = (make, see, qk, W) => cuMark({ type: 'count-objects', make: quick ? [] : make, see: quick ? [qk || see[see.length - 1]] : see, full: /^(PK|K|G?[123])$/.test(G) }, W);
+    const each = L => L.map((d, i) => d.c !== '#C9D0DA' ? [i] : null).filter(Boolean), num = (L, k) => { let v = 0; return L.map(d => { if (d.c === '#C9D0DA') return d; v++; return v > (k || 0) ? Object.assign({}, d, { num: v }) : d; }); }, upto = (a, b) => Array.from({ length: b - a }, (_, i) => a + i);
     // the noun: "Count the crayons" -> crayons; "How many counters?" -> counters
     const nm = /count (?:all )?(?:only )?(?:the )?(?:(red|blue|yellow|green|orange|purple|pink|brown|black|white) )?([a-z]+)/i.exec(t) || /how many (?:(red|blue|yellow|green|orange|purple|pink|brown|black|white) )?([a-z]+)/i.exec(t);
     const only = nm && nm[1] ? nm[1].toLowerCase() : '';
@@ -2659,28 +2756,29 @@
     if (rd.kind === 'frame') {
       if (rd.loose > 2 || rd.frames.length > 2) return null;
       const isN = c => !only || coColor(c) === only;
+      if (/^(objects|ten)$/.test(noun)) noun = 'counters';
       const cnt = rd.frames.map(f => f.filter(c => c && isN(c)).length), tot = cnt.reduce((a, b) => a + b, 0);
       if (!tot || GRP.test(t)) return null;
       const list = []; rd.frames.forEach(f => f.forEach(c => { if (c) list.push({ c: isN(c) ? c : '#C9D0DA' }); }));
       const raw = []; rd.frames.forEach(f => f.forEach(c => { if (c) raw.push({ c }); }));
       const full = rd.frames.length === 2 && rd.frames[0].every(c => c) && !only;
-      const lab = `${only ? only + ' ' : ''}${noun}:`;
-      const tk = Math.min(only ? 2 : 3, tot - 1), tickFirst = arr => { let k = 0; return arr.map(d => Object.assign({}, d, { tick: isN(d.c) && k++ < tk })); };   // real counters keep their colors; never tick them all
+      const lab = `${only ? only + ' ' : ''}${noun}:`, m10 = /\b(10 and \d+ more is)\b/i.exec(t), LAB = m10 ? m10[1] : lab;
+      const pick = arr => arr.map((d, i) => isN(d.c) ? [i] : null).filter(Boolean), numR = arr => { let v = 0; return arr.map(d => isN(d.c) ? Object.assign({}, d, { num: ++v }) : d); }, ten = upto(0, 10), on10 = upto(10, list.length).map(i => [i]);   // real counters keep their colors
       const make = [{ text: `Put counters on a ten frame, the same as the card.`, pic: () => coDots(raw) },
-        { text: only ? `Touch only the ${only} counters, 1 at a time. ${say}` : `Touch each counter, 1 at a time. ${say}`, pic: () => coDots(tickFirst(raw)) }];
-      if (full) make[1] = { text: 'Point to the full frame and say 10. Then touch each counter on the second frame and count on.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10, tick: i >= 10 && i < 10 + Math.min(2, tot - 11) }))) };
+        { text: only ? `Touch only the ${only} counters, 1 at a time. ${say}` : `Touch each counter, 1 at a time. ${say}`, pic: () => coDots(numR(raw), { tour: pick(raw) }) }];
+      if (full) make[1] = { text: 'Point to the full frame and say 10. Then touch each counter on the second frame and count on.', pic: () => coDots(num(list, 10).map((d, i) => Object.assign({}, d, { ring: i < 10 })), { tour: [ten].concat(on10) }) };
       const top = rd.frames[0].slice(0, 5).every(c => c && isN(c));
       const see = []; let qk = null;
-      if (full) { see.push({ text: 'The first frame is full. A full frame is 10.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10 }))) },
-        { text: 'Count on from 10 along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 10 })), { ans: lab }) });
-        qk = { text: 'The first frame is full: 10. Count on along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10, tick: i >= 10 })), { ans: lab }) }; }
-      else if (top && !only && cnt[0] > 5 && rd.frames.length === 1) { see.push({ text: 'The top row is full: 5.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5 }))) },
-        { text: 'Count on from 5 along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 5 })), { ans: lab }) });
-        qk = { text: 'The top row is full: 5. Count on along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5, tick: i >= 5 })), { ans: lab }) }; }
+      if (full) { see.push({ text: 'The first frame is full. A full frame is 10.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10 })), { flat: true, tour: [ten] }) },
+        { text: 'Count on from 10 along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 10 })), { flat: true, ans: lab, tour: on10 }) });
+        qk = { text: 'The first frame is full: 10. Count on along the second frame. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10, tick: i >= 10 })), { flat: true, ans: lab, tour: [ten].concat(on10) }) }; }
+      else if (top && !only && cnt[0] > 5 && rd.frames.length === 1) { see.push({ text: 'The top row is full: 5.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5 })), { flat: true, tour: [upto(0, 5)] }) },
+        { text: 'Count on from 5 along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= 5 })), { flat: true, ans: lab, tour: upto(5, tot).map(i => [i]) }) });
+        qk = { text: 'The top row is full: 5. Count on along the bottom row. Write how many in the box.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 5, tick: i >= 5 })), { flat: true, ans: lab, tour: [upto(0, 5)].concat(upto(5, tot).map(i => [i])) }) }; }
       else { const tw = `Tick each ${only ? only + ' ' : ''}counter as you count it.`, ticked = list.map(d => Object.assign({}, d, { tick: d.c !== '#C9D0DA' }));
-        see.push({ text: tw, pic: () => coDots(ticked) }, { text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { ans: lab }) });
-        qk = { text: `${tw} Write how many in the box.`, pic: () => coDots(ticked, { ans: lab }) }; }
-      return out(make, see, qk);
+        see.push({ text: tw, pic: () => coDots(ticked, { flat: true, tour: each(ticked) }) }, { text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { flat: true, ans: lab, tour: each(ticked).slice(-1) }) });
+        qk = { text: `${tw} Write how many in the box.`, pic: () => coDots(ticked, { flat: true, ans: lab, tour: each(ticked) }) }; }
+      return out(make, see, qk, coWrite({ frames: rd.frames, on: isN, lab: LAB }));
     }
     // ---- sorted groups: count each group, then the total
     if (rd.kind === 'hoops' || (GRP.test(t) && rd.kinds && rd.kinds.length >= 2 && rd.kinds.length <= 3)) {
@@ -2692,7 +2790,7 @@
         rd.icons.forEach(ic => { let best = null, bs = 1e9; left.forEach(k => { const o = k.objs[0], sc = (coColor(k.fill) === coColor(ic.fill) ? 0 : 10) + Math.abs(asp(o) - asp(ic)) + Math.abs(o.n - ic.n) * .5; if (sc < bs) { bs = sc; best = k; } }); ord.push(best); left.splice(left.indexOf(best), 1); });
         kinds = ord;
       }
-      const gs = rd.kind === 'hoops' ? rd.groups.map(g => ({ label: g.label, n: g.objs.length, cn: dom(g.objs) })) : kinds.map(k => ({ label: '', n: k.objs.length, cn: coColor(k.fill) }));
+      const gs = rd.kind === 'hoops' ? rd.groups.map(g => ({ label: g.label, n: g.objs.length, cn: dom(g.objs), objs: g.objs })) : kinds.map(k => ({ label: '', n: k.objs.length, cn: coColor(k.fill), objs: k.objs }));
       if (gs.length > 3 || gs.some(g => g.n > 10) || gs.reduce((a, g) => a + g.n, 0) > 20) return null;
       const CWORD = /^(red|blue|yellow|green|orange|purple|pink|brown|black|gray)$/;
       if (gs.every(g => !g.label && CWORD.test(g.cn)) && new Set(gs.map(g => g.cn)).size === gs.length) gs.forEach(g => { g.label = g.cn; });   // kinds of different colors: name them by color
@@ -2706,15 +2804,15 @@
       const cols = gs.map(g => g.col), all = []; gs.forEach((g, k) => { for (let i = 0; i < g.n; i++) all.push({ c: cols[k] }); });
       const tot = /total|in all/i.test(t), rest = gs.slice(1).map((g, k) => name(g, k + 1)).join(' and ');
       const make = rd.kind === 'hoops' ? [{ text: 'Make the hoops. Put a counter on each one.', pic: () => coHoops(gs) }]
-        : [{ text: 'Sort them. Put each kind in its own hoop.' }, { text: 'Use a counter for each one.', pic: () => coHoops(gs) }];
-      make.push({ text: `Count the counters in each hoop, 1 at a time. Start at 1 for each hoop.` });
-      if (tot) make.push({ text: 'Put all the counters on ten frames. Count them all.', pic: () => coDots(all) });
+        : [{ text: 'Sort them. Put each kind in its own hoop.', pic: () => coSorted(gs.map(g => Object.assign({}, g, { col: INK })), { enter: true }) }, { text: 'Use a counter for each one.', pic: () => coHoops(gs) }];
+      make.push({ text: `Count the counters in each hoop, 1 at a time. Start at 1 for each hoop.`, pic: () => coHoops(gs, { nums: true }) });
+      if (tot) make.push({ text: 'Put all the counters on ten frames. Count them all.', pic: () => coDots(num(all)) });
       const see = gs.map((g, k) => ({ text: `Count ${name(g, k)}. Tick each dot as you count. Write the number in the box.`, pic: () => coHoops(gs, { now: k, tick: true, boxes: true }) }));
-      let qk = null;
-      if (tot) { see.push({ text: `Count ${name(gs[0], 0)}. Keep counting ${rest}.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n }))) },
-        { text: 'The last number is the total. Write it in the box.', pic: () => coDots(all.map(d => Object.assign({}, d, { tick: true })), { ans: 'Total:' }) });
-        qk = { text: `Count ${name(gs[0], 0)}. Keep counting ${rest}. Write the total in the box.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n })), { ans: 'Total:' }) }; }
-      return out(make, see, qk);
+      let qk = null; const go = upto(0, gs[0].n).map(i => [i]).concat(upto(gs[0].n, all.length).map(i => [i]));
+      if (tot) { see.push({ text: `Count ${name(gs[0], 0)}. Keep counting ${rest}.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n })), { flat: true, tour: go }) },
+        { text: 'The last number is the total. Write it in the box.', pic: () => coDots(all.map(d => Object.assign({}, d, { tick: true })), { flat: true, ans: 'Total:', tour: [[all.length - 1]] }) });
+        qk = { text: `Count ${name(gs[0], 0)}. Keep counting ${rest}. Write the total in the box.`, pic: () => coDots(all.map((d, i) => Object.assign({}, d, { ring: i < gs[0].n, tick: i >= gs[0].n })), { flat: true, ans: 'Total:', tour: go }) }; }
+      return out(make, see, qk, coSortW(gs, tot));
     }
     if (GRP.test(t)) return null;
     // ---- one set (or only one color of it)
@@ -2725,24 +2823,24 @@
     const isOn = o => !only || coColor(o.fill) === only || (only === 'yellow' && coColor(o.fill) === 'orange');
     const n = objs.filter(isOn).length; if (!n) return null;
     const list = objs.map(o => ({ c: isOn(o) ? (coPlain(o.fill) ? '#F1C40F' : o.fill) : '#C9D0DA' })), on = list.filter(d => d.c !== '#C9D0DA');
-    const lab = `${only ? only + ' ' : ''}${noun}:`;
+    const lab = `${only ? only + ' ' : ''}${noun}:`, m10 = /\b(10 and \d+ more is)\b/i.exec(t), LAB = m10 ? m10[1] : lab;
     const pre = /(?:^|\. )(\d+) (to|and) (\d+) are counted/i.exec(t), done = pre ? +pre[3] : 0;
     if (done >= n && done) return null;
     const right = /from the right/i.test(t);
-    const make = [{ text: only ? `Put a counter on each ${only} ${sing}. Leave the others.` : `Put a counter on each ${sing}.`, pic: () => coLoose(objs, list.map(d => d.c === '#C9D0DA' ? null : d.c)) },
+    const make = [{ text: only ? `Put a counter on each ${only} ${sing}. Leave the others.` : `Put a counter on each ${sing}.`, pic: () => coPut(objs, list.map(d => d.c === '#C9D0DA' ? null : d.c)) },
       { text: 'Move the counters onto a ten frame, 1 at a time.', pic: () => coDots(on) },
-      { text: `${say} The last number is how many ${only ? only + ' ' : ''}${noun}.`, pic: () => coDots(on.map((d, i) => Object.assign({}, d, { num: i < Math.min(3, n - 2) ? i + 1 : null }))) }];
-    if (right) make.push({ text: 'Count them again from the other end.' });
+      { text: `${say} The last number is how many ${only ? only + ' ' : ''}${noun}.`, pic: () => coDots(num(on), { tour: each(on) }) }];
+    if (right) make.push({ text: 'Count them again from the other end.', pic: () => coDots(on.map((d, i) => Object.assign({}, d, { num: n - i })), { tour: each(on).reverse() }) });
     const ticked = list.map(d => Object.assign({}, d, { tick: d.c !== '#C9D0DA' })), tw = `Tick each ${only ? only + ' ' : ''}dot as you count.`;
     const dotW = sing === 'dot' ? 'Put the dots in rows of 5.' : `Draw a dot for each ${sing}.`;   // "Count the dots": no "a dot for each dot"
     const see = [{ text: only ? `${dotW} Color the ${only} ones.` : sing === 'dot' ? dotW : `${dotW} Put them in rows of 5.`, pic: () => coDots(list) }];
     if (done) { let k = 0; const first = list.map(d => Object.assign({}, d, { tick: d.c !== '#C9D0DA' && k++ < done }));
-      see.push({ text: `${pre[1]} ${pre[2].toLowerCase()} ${done} are counted. Start at ${done}. Count on${done + 2 < n ? `: ${done + 1}, ${done + 2} ...` : '.'}`, pic: () => coDots(first) }); }
-    if (n > 10 && !only) see.push({ text: 'The first frame is full: 10. Count on from 10.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { ring: i < 10 }))) });
-    see.push({ text: tw, pic: () => coDots(ticked) });
-    if (right) { const m = Math.min(3, n - 1); see.push({ text: 'Now count from the other end. It is the same number.', pic: () => coDots(list.map((d, i) => Object.assign({}, d, { tick: i >= list.length - m }))) }); }
-    see.push({ text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { ans: lab }) });
-    return out(make, see, { text: `${sing === 'dot' ? '' : `A dot for each ${sing}. `}${tw} Write how many in the box.`, pic: () => coDots(ticked, { ans: lab }) });
+      see.push({ text: `${pre[1]} ${pre[2].toLowerCase()} ${done} are counted. Start at ${done}. Count on${done + 2 < n ? `: ${done + 1}, ${done + 2} ...` : '.'}`, pic: () => coDots(num(first).map((d, i) => d.num > done && d.num <= done + 2 && done + 2 < n ? d : Object.assign({}, d, { num: null })), { tour: [each(first).slice(0, done).map(q => q[0])].filter(() => !only).concat(done + 2 < n ? each(first).slice(done, done + 2) : []) }) }); }
+    if (n > 10 && !only) see.push({ text: 'The first frame is full: 10. Count on from 10.', pic: () => coDots(num(list, 10).map((d, i) => Object.assign({}, d, { ring: i < 10 })), { tour: [upto(0, 10)].concat(upto(10, n).map(i => [i])) }) });
+    see.push({ text: tw, pic: () => coDots(ticked, { tour: each(ticked) }) });
+    if (right) see.push({ text: 'Now count from the other end. It is the same number.', pic: () => coDots(ticked, { tour: each(ticked).reverse() }) });
+    see.push({ text: 'The last number is how many. Write it in the box.', pic: () => coDots(ticked, { ans: lab, tour: each(ticked).slice(-1) }) });
+    return out(make, see, { text: `${sing === 'dot' ? '' : `A dot for each ${sing}. `}${tw} Write how many in the box.`, pic: () => coDots(ticked, { flat: true, ans: lab, tour: each(ticked) }) }, coWrite({ objs, pos: coSpread(objs, 26), on: coOrder(objs).filter(i => isOn(objs[i])), lab }));
   } });
 
   /* ---------------------------------------------------------------- factors-multiples-primes: factors, factor pairs, multiples, common factors and multiples, primes, square and cube numbers (G2-G5)
