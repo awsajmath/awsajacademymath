@@ -107,7 +107,8 @@
       tip: () => ansOn() ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' },
     // Key (Tim, 23 Dec): the answer key, in the PDF view only (the lesson rows have Mastery Practice where Answer key was).
     // It opens over the lesson: the student sheet with its answers, or the Extra Practice or Mastery key when that part is open
-    { id: 'key', label: 'Key', svg: KEYSVG, run: openKey, avail: () => mode() === 'sheet' && !!(window.LESSON || {}).sheet, gone: true, title: 'Answer key: the answers in red, to look at or print', cls: 'key' }
+    // An MW4K sheet or an uploaded PDF has no sheet.html of its own, so no Key here (the sheet's own bar links its key).
+    { id: 'key', label: 'Key', svg: KEYSVG, run: openKey, avail: () => mode() === 'sheet' && /^sheet\.html/.test((window.LESSON || {}).sheetHtml || ''), gone: true, title: 'Answer key: the answers in red, to look at or print', cls: 'key' }
     // Tools is not on the bottom bar (Tim, 5 Dec, night): the tools stay in More, the guide's best tools and the lesson menu
   ];
   // a lesson Warm-up slide (warmans.js): its boxes' answers
