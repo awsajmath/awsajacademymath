@@ -155,3 +155,18 @@
 @media (max-width:640px){#maUnits.ll.pcp{padding:12px 10px 30px!important}.pc-nar .pc-rw{grid-template-columns:1fr}.pc-rl{display:flex;align-items:center;gap:8px;padding:6px 12px;text-align:left}.pc-rl i{width:28px;height:28px;font-size:16px;margin:0}
   .pc-nar .pc-row{grid-template-columns:minmax(0,1fr) auto auto}.pc-nar .pc-d{display:none}.pc-nar .pc-row .ll-g-teach,.pc-nar .pc-row .ll-none{grid-column:2}.pc-nar .pc-more{grid-column:3;min-width:0;padding:0 8px}.pc-nar .pc-row.open .pc-t{grid-column:1}
   .pc-nar .pc-test{grid-template-columns:100px minmax(0,1fr)}.pc-nar .pc-test .pc-f{grid-column:1/-1}.pc-nar .ab3{justify-content:flex-start}.pc-nar .pc-qs{grid-template-columns:1fr}.pc-pr{flex-wrap:wrap}.pc-pr .gp-pace{flex-direction:row}.pc-pr .gp-pace button{min-width:0;flex-direction:column;border-top:0}.pc-sc{grid-template-columns:1fr}.pc-pr>.big{font-size:60px}.pc-dlg header{flex-wrap:wrap}}
+/* ---- the strand pages (lessons/intervention/pathway.js): the strand assessment first, then Grade, Unit, Lessons */
+.pw-start{margin-bottom:20px}.pw-start .pc-test{min-height:68px;border-bottom:0}.pw-start .pc-tt b{font-size:19px}.pw-start .pc-tt small.nt{display:block;margin:2px 0 0;color:var(--p2)}
+.pw-rung{display:none}.pw-rung.cur{display:block}.pw-rung>.pc-rw{border-top:2.5px solid var(--pk)}.pw-rung .pc-one,.pw-rung{--pt:color-mix(in srgb,var(--c) 24%,#fff)}
+.pw-rung .u-off{display:none!important}.pwl[data-view="crit"] .pw-rung .pc-cell.nocrit{display:none}
+.pw-rung .un .pc-cell .n{font-size:17px}
+.pc .pc-row.pc-iv{grid-template-columns:42px 0 minmax(0,1fr) auto auto}
+.pc-lk{flex:none;min-height:32px;border:1px solid var(--pl2);border-radius:7px;background:#FBF7EF;color:var(--p2);font-weight:600;font-size:12.5px;padding:0 9px;cursor:pointer}.pc-lk:hover{border-color:var(--pk)}
+.pc-t .pwl-tag{flex:none}.pw-links{display:grid;gap:10px;padding-top:10px}.pw-links small{font-size:15px;line-height:1.5}.pw-links a{color:#0D55A5}
+.pw-step:target .pc-row{background:#FFF1C9}
+.pw-stop{border-top:0}.pw-rung .as-more{margin:0;padding:10px 18px}
+.pw-map{margin-top:22px;border:2.5px solid var(--ink,#1A1614);border-radius:14px;background:var(--paper,#fff);overflow:hidden}
+.pw-map>summary{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;min-height:56px;padding:6px 18px;cursor:pointer;list-style:none}.pw-map>summary::-webkit-details-marker{display:none}.pw-map>summary b{font-size:19px}.pw-map>summary span{font-size:15px;color:var(--ink-2)}.pw-map>summary i{margin-left:auto;font-style:normal;font-size:20px}.pw-map[open]>summary i{transform:rotate(180deg)}
+.pw-map .ll-map{border:0;margin:0;border-radius:0}
+.pc-nar .pc-row.pc-iv{grid-template-columns:34px minmax(0,1fr) auto auto}.pc-nar .pc-iv .pc-w{display:block}.pc-nar .pc-iv .pc-d{display:none}.pc-nar .pc-row:not(.open) .pc-lk,.pc-nar .pc-row:not(.open) .pwl-tag{display:none}
+@media (max-width:640px){.pc-nar .pc-row.pc-iv{grid-template-columns:28px minmax(0,1fr) auto auto}.pc-nar .pc-iv .ll-g-teach,.pc-nar .pc-iv .ll-none{grid-column:3!important}.pc-nar .pc-iv .pc-more{grid-column:4!important}.pc-nar .pc-iv.open .pc-t{grid-column:2!important}}

@@ -261,6 +261,8 @@ def write():
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
     import build_xp_index
     print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
+    import build_mastery_index
+    print(f'wrote {build_mastery_index.OUT}' if build_mastery_index.write() else f'{build_mastery_index.OUT} already up to date')
 
 
 def check():
@@ -302,6 +304,10 @@ def check():
     import build_xp_index
     r = build_xp_index.fresh()
     print(f"{build_xp_index.OUT}: {'up to date' if r else 'OUT OF DATE (lessons gained or lost Extra Practice): run publish.py --write (or lessons/_kit/build_xp_index.py) and commit'}")
+    ok &= r
+    import build_mastery_index
+    r = build_mastery_index.fresh()
+    print(f"{build_mastery_index.OUT}: {'up to date' if r else 'OUT OF DATE (lessons gained or lost Mastery Practice): run publish.py --write (or lessons/_kit/build_mastery_index.py) and commit'}")
     ok &= r
     return ok
 
