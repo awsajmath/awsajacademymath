@@ -16873,7 +16873,7 @@
     const make = [{ text: `Make ${A} with ${tool}: ${partsOf(e.a)}.${add ? '' : ` Do not make ${B}.`}`, pic: () => pvPic(da.slice(), { blocks }) }];
     const bc = colsUp.filter(k => db[k] > 0), cnt = da.slice();
     bc.forEach((k, i) => {
-      if (i >= 2 && bc.length > 3) { if (i === 2) make.push({ text: `Do the ${andL(bc.slice(2).map(j => PLC[j]))} the same way.` }); return; }
+      if (i >= 2 && bc.length > 3) { if (i === 2) { const ks = bc.slice(2), c = cnt.slice(), adds = {}; ks.forEach(j => { c[j] += add ? db[j] : -db[j]; adds[j] = db[j]; }); make.push({ text: `Do the ${andL(ks.map(j => PLC[j]))} the same way.`, pic: () => pvPic(c, add ? { blocks, adds } : { blocks }) }); } return; }
       const m = db[k]; if (add) cnt[k] += m; const c = cnt.slice(); if (!add) cnt[k] -= m;
       const act = add ? `put ${m} more ${noun(k, m)} in the ${PLC[k]}` : `take away ${m} ${noun(k, m)} from the ${PLC[k]}`;
       make.push({ text: !i ? `${add ? 'Add' : 'Take away'} ${B}. Start with the ${PLC[k]}: ${act}.` : `Then ${act}.`, pic: () => pvPic(c, add ? { blocks, add: { k, m } } : { blocks, gone: { k, m } }) });
