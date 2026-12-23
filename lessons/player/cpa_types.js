@@ -10707,30 +10707,196 @@
   }
   const ttNext = h => h % 12 + 1;
   const ttRom = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
-  // the clock drawn big: o.hands ('both' | 'none'), o.roman, o.shade [from, to] minutes, o.quarters (dashed lines 12-6, 3-9),
-  // o.ring {dir: 1 past | -1 back, n: 5s shown, ask: the last is a ? box, all: every 5 round the face}, o.ones {from, n, back} small marks in gold, o.arc [a, b]
-  function ttClock(h, m, o) {
-    o = o || {}; const far = !!(o.onesAsk && o.ring), C0 = far ? 230 : 200, cx = C0, cy = C0, R = 136, P = (mn, r) => [cx + r * Math.sin(mn / 60 * 2 * Math.PI), cy - r * Math.cos(mn / 60 * 2 * Math.PI)];
-    let s = defs;
-    if (o.shade) { const [a, b] = o.shade, [ax, ay] = P(a, R), [bx, by] = P(b, R); s += `<path d="M${cx} ${cy}L${ax} ${ay}A${R} ${R} 0 ${b - a > 30 ? 1 : 0} 1 ${bx} ${by}Z" fill="#FFE08A" opacity=".75"/>`; }
-    s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${o.shade ? 'none' : '#fff'}" stroke="${INK}" stroke-width="5"/>`;
-    if (o.quarters) s += `<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="10 8"/>`;
-    for (let i = 0; i < 60; i++) { const gold = o.ones && (o.ones.back ? ((o.ones.from - i + 60) % 60 > 0 && (o.ones.from - i + 60) % 60 <= o.ones.n) : ((i - o.ones.from + 60) % 60 > 0 && (i - o.ones.from + 60) % 60 <= o.ones.n));
-      const [ax, ay] = P(i, R - 3), [bx, by] = P(i, R - (i % 5 ? (gold ? 24 : 10) : 20)); s += `<line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="${gold ? GOLD : INK}" stroke-width="${i % 5 ? (gold ? 6 : 1.6) : 3.4}" stroke-linecap="round"/>`; }
-    for (let k = 1; k <= 12; k++) { const [x, y] = P(k * 5, R - 40); s += txt(x, y + 1, o.roman ? ttRom[k] : k, { size: o.roman ? (k === 8 || k === 12 ? 18 : 22) : 28 }); }
-    if (o.arc) { const [a, b] = o.arc, r = R + 10, [ax, ay] = P(a, r), [bx, by] = P(b, r); const big = ((b - a + 60) % 60) > 30;
-      s += `<path d="M${ax} ${ay}A${r} ${r} 0 ${big ? 1 : 0} ${o.arc[2] ? 0 : 1} ${bx} ${by}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; }
-    if (o.ring) { const g = o.ring, n = g.all ? (g.dir < 0 ? 6 : 12) : g.n;   // back from 12: only 5 to 30, the "to" side
-      for (let k = 1; k <= n; k++) { const mn = g.dir < 0 ? 60 - k * 5 : k * 5, [x, y] = P(mn, R + 38), last = g.ask && k === n;
-        if (last) s += `<rect x="${x - 22}" y="${y - 18}" width="44" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(x, y + 1, '?', { size: 22 });
-        else s += `<rect x="${x - 21}" y="${y - 15}" width="42" height="30" rx="7" fill="#FFF3CC" stroke="${GOLD}" stroke-width="1.6"/>` + txt(x, y + 1, k * 5, { size: 18, fill: '#6E4300' }); } }
-    if (o.onesAsk) { const [x, y] = P(o.onesAsk, far ? R + 74 : R + 38);   // one ring further out than the 5s, so the box never covers a label
-      s += `<rect x="${x - 22}" y="${y - 18}" width="44" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(x, y + 1, '?', { size: 22 }); }
-    if (o.hands !== 'none') { const hm = ((h % 12) + m / 60) * 5, [hx, hy] = P(hm, R * .44), [mx, my] = P(m, R - 60), d = Math.abs(hm - m) % 60;
-      const HB = `<line x1="${cx}" y1="${cy}" x2="${hx}" y2="${hy}" stroke="${BLUE}" stroke-width="14" stroke-linecap="round"/>`, HR = `<line x1="${cx}" y1="${cy}" x2="${mx}" y2="${my}" stroke="${RED}" stroke-width="7" stroke-linecap="round"/>`;
-      s += Math.min(d, 60 - d) < 3 ? HR + HB : HB + HR; }   // hands close together: the short blue hand on top
-    s += `<circle cx="${cx}" cy="${cy}" r="9" fill="${INK}"/>`;
-    return svg(2 * C0, 2 * C0, s);
+  /* One picture for every step of a tell-time problem (23 Dec): the same clock at the same place, and a panel beside it. ttScene reads the words of
+     the steps so far (the steps of one stage) and draws what they say: the counts 5, 10, 15 ... at the rim, the half or quarter colored, the part
+     between the two hour numbers, the hour ringed, the choices marked yes or no. The hands turn when the words turn them (a CSS turn that runs only
+     while tk/motion.js plays: svg:has(.mo-x)). C: h, m, make0 (hands at 12 to start), hands (false: they are the answer), roman, opts, main, given, dig, eq */
+  const TT_CSS = '<style>@keyframes ttTo{to{transform:rotate(var(--a))}}@keyframes ttFrom{from{transform:rotate(var(--a))}to{transform:rotate(0deg)}}svg:has(.mo-x) .ttGo{animation:ttFrom var(--d) linear var(--s) both}svg:has(.mo-x) .ttBack{animation:ttTo var(--e) ease-in-out var(--s) both,ttFrom var(--d) linear calc(var(--s) + var(--e)) forwards}</style>';
+  const TT_PH = /(?:([a-d])\)\s*)?((?:half past|quarter past|quarter to) (?:1[0-2]|[1-9])|\d{1,2} minutes (?:past|to) (?:\d{1,2}(?=[a-d]\)|\s*[?.]|\s*$| or)|1[0-2]|[1-9])|(?:1[0-2]|[1-9]) o['’]clock|(?:1[0-2]|[1-9]):[0-5]\d)/gi;
+  const ttKey = s => String(s).toLowerCase().replace(/’/g, "'").replace(/^[a-d]\)\s*/, '').replace(/\s+/g, ' ').trim();
+  function ttOpts(t) { const o = []; for (const m of String(t).matchAll(TT_PH)) { const s = m[2].replace(/'/g, '’').toLowerCase(); if (!o.some(x => ttKey(x.s) === ttKey(s))) o.push({ s, l: m[1] || '' }); } return o; }
+  // the time in the last sentence: "7:30", "9:15 p.m.", "20 minutes past 10"
+  function ttAns(s) { const d = [...s.matchAll(/\b\d{1,2}:\d\d(?: [ap]\.m\.?)?/g)].map(m => m[0].replace(/([ap])\.m\.?$/, '$1.m.')), w = [...s.matchAll(/\b(?:(?:half|quarter) (?:past|to) \d{1,2}|\d{1,2} minutes (?:past|to) \d{1,2}|\d{1,2} o['’]clock)/gi)].map(m => m[0].toLowerCase()); return { d: d.pop() || '', w: w.pop() || '' }; }
+  const ttLines = s => { const m = /^(\S+ minutes) (.+)$/.exec(s) || (/^(?:half|quarter)/.test(s) && /^(\S+ \S+) (.+)$/.exec(s)); return m ? [m[1], m[2]] : [s]; };
+  // where labels stand at the rim in these steps, so that the clock is as large as they allow
+  const ttPts = (C, texts, last) => ttScene(Object.assign({}, C, { dry: true }), texts, texts.length - 1, last);
+  function ttScene(C, texts, k, last) {
+    const h = C.h, m = C.m, far = !!C.far, R = 150, LR = R + 34, XY = (C.pts || []).map(([mn, r]) => [r * Math.sin(mn / 30 * Math.PI), r * Math.cos(mn / 30 * Math.PI)]), ex = (i, g, p) => Math.ceil(Math.max(R + 18, ...XY.map(q => g * q[i] + p))), cx = ex(0, -1, 25), cy = ex(1, 1, 22), H = cy + ex(1, -1, 22), CW = cx + ex(0, 1, 25);
+    const P = (mn, r) => [cx + r * Math.sin(mn / 30 * Math.PI), cy - r * Math.cos(mn / 30 * Math.PI)], f1 = v => v.toFixed(1);
+    const NR = '(?:[IVX]+ \\()?(\\d{1,2})\\)?', rx = s => new RegExp(s.replace(/#/g, NR).replace(/LH/g, '(?:long|minute) hand').replace(/SH/g, '(?:short|hour) hand'), 'i');
+    const lab = new Map(), under = [], num = new Map(), ones = [], extra = []; let T = [], cur = false, nl = 0;
+    let L = C.hands || C.make0 ? (C.make0 ? 0 : m) : C.lOnly != null ? C.lOnly : null, Hh = C.hands ? h * 5 + m / 12 : C.make0 ? 0 : null, tL = null, tH = null, dash = false;
+    const main = (C.main || []).map(x => Object.assign({}, x)), opts = (C.opts || []).map(x => Object.assign({}, x)); let eq = C.eq ? [] : null, dt = null;
+    const tour = (...b) => cur ? T.push(b) - 1 : null;
+    const nb = q => { const [x, y] = P(((q % 12) || 12) * 5, R - 38); return [x - 22, y - 19, 44, 38]; };
+    const tip = (mn, r, w) => { const [x, y] = P(mn, r); return [Math.min(x, cx) - w, Math.min(y, cy) - w, Math.abs(x - cx) + 2 * w, Math.abs(y - cy) + 2 * w]; };
+    const Lbox = () => L == null ? nb(12) : tip(L, 96, 8), Hbox = () => Hh == null ? nb(12) : tip(Hh, 58, 12);
+    const rimBox = (mn, r) => { const [x, y] = P(mn, r || LR); return [x - 22, y - 16, 44, 32]; };
+    const put = (mn, t, r) => { const at = tour(rimBox(mn, r)); lab.set(mn + '|' + (r || LR), { mn, t, r: r || LR, at }); return at; };
+    const shade = (a, b) => { under.length = 0; under.push([a, b]); };
+    const between = a => { extra.w = a; };
+    const mark = (q, at) => num.set((q % 12) || 12, at);
+    const hourOf = q => ((q % 12) || 12);
+    const turn = (dL, dH, back, i0, n) => { if (!cur) return; if (dL != null) tL = { a: dL, back, i0: i0 || 0, n }; if (dH != null) tH = { a: dH, back, i0: i0 || 0, n }; };
+    for (let i = 0; i <= k; i++) { cur = i === k; const x = String(texts[i] || '').replace(/\u00a0/g, ' ').replace(/^(?:Subtract|Answer)(?=\S)/, ''), fin = last && cur; let q; const t0 = T.length;
+      const ask = /☐/.test(x);
+      if (C.stage === 'make') {
+        // ---- the geared clock is turned
+        const five = /in 5s/.test(x), back = /back to 12.*?(?:again|on again)/i.test(x);
+        if (/^Read the digital/.test(x)) { tour('D0'); tour('D1'); }
+        else if (/^Take a|^Set a geared clock(?! to \d+:)/i.test(x)) { if (cur && !C.make0) { tour(Lbox()); tour(Hbox()); } }
+        else if (/^Set a geared clock to \d+:/.test(x)) { const n = m / 5; for (let j = 1; j <= n; j++) put(j * 5, j * 5); turn(-m * 6, -m / 2, false, 0, n); }
+        else if (back) { tour(nb(12)); const cnt = /count/i.test(x);
+          if (cnt && m % 5 === 0 || cnt && m > 5) { const n = Math.floor(m / 5); for (let j = 1; j <= n; j++) put(j * 5, j === n && m % 5 === 0 ? '?' : j * 5); }
+          if (cnt && m % 5) { const b = m - m % 5; for (let j = b + 1; j <= m; j++) { const at = tour(rimBox(j, far ? LR + 40 : LR)); ones.push([j, at]); } lab.set('q', { mn: m, t: '?', r: LR + 40, at: cur ? T.length - 1 : null }); }
+          if (!cnt) { tour(nb(m / 5)); if (/short hand|hour hand/.test(x)) tour(Hbox()); if (m === 30 || m === 15) shade(0, m); }
+          turn(-m * 6, -m / 2, true); }
+        else if (/(?:on )?to 12\b/i.test(x) && !/^Turn .* from 12/i.test(x) && !C.make0) { const up = !(/short way/.test(x) && m < 30), n = (up ? 60 - m : m) / 5, cnt = /count/i.test(x);
+          if (cnt && Number.isInteger(n)) for (let j = 1; j <= n; j++) put(up ? (m + j * 5) % 60 : m - j * 5, j === n ? '?' : j * 5);
+          else if (cnt) { for (let j = m + 1; j < 60; j++) ones.push([j, null]); if (cur) { tour(Lbox()); tour(nb(12)); } lab.set('q', { mn: 0, t: '?', r: LR, at: cur ? T.length - 1 : null }); }
+          else { if (up && m === 45) shade(45, 60); else if (!up && m === 15) shade(0, 15); tour(nb(12)); tour(Hbox()); }
+          L = 0; Hh = up ? (h + 1) * 5 : h * 5; if (up) turn((m - 60) * 6, (m - 60) / 2); else turn(m * 6, m / 2); }
+        else if (/^Put a finger/.test(x)) { tour(Hbox()); mark(h, tour(nb(h))); }
+        else if (/^O.clock: where/.test(x)) { if (cur) { tour(Lbox()); } }
+        else { let e = null; const bk = /back from 12/i.test(x);
+          if (/from 12 in 5s|back from 12 in 5s/i.test(x)) { const S = [...x.matchAll(/\d+/g)].map(z => +z[0]).slice(2).filter(z => z % 5 === 0), sm = (/(\d) small mark/.exec(x) || [])[1]; S.forEach(v => put(bk ? 60 - v : v, v)); e = S[S.length - 1] || 0; if (sm) { for (let j = 1; j <= +sm; j++) ones.push([e + j, put(e + (+sm + 1) / 2 + (j - (+sm + 1) / 2) * 2.15, e + j, LR + 40)]); e += +sm; } if (bk) e = 60 - e; }
+          else if (/half way round/i.test(x)) { e = 30; shade(0, 30); tour(nb(12)); tour(nb(6)); }
+          else if (/three quarters/i.test(x)) { e = 45; shade(45, 60); tour(nb(12)); tour(nb(3)); tour(nb(6)); tour(nb(9)); }
+          else if (/quarter of the way/i.test(x)) { e = 15; shade(0, 15); tour(nb(12)); tour(nb(3)); }
+          else if (/all the way round/i.test(x)) { e = 60; [12, 3, 6, 9, 12].forEach(z => tour(nb(z))); }
+          if (e != null) { L = e % 60; Hh = bk ? 60 - (60 - e) / 12 : e / 12; turn(bk ? (60 - e) * 6 : -e * 6, bk ? (60 - e) / 2 : -e / 2); } }
+        continue; }
+      // ---- See it and Write it
+      // the panel's digital clock, and what it says
+      if (/^Read the digital clock|number before the :/i.test(x)) { dt = [tour('D0'), tour('D1')]; if (/hour: \d/.test(x)) { mark(h, tour(nb(h))); put(m, m); } }
+      if ((q = /^(\d{1,2}):(\d\d) is (.+?)\./.exec(x))) { const at = cur ? [tour('D1'), tour('E')] : []; if (eq) eq.push([q[3], cur ? at[1] : null]); }
+      if (/^Read the choices/.test(x)) opts.forEach((o, j) => tour('O' + j));
+      // the side
+      if (/^Is the .*right.*left/i.test(x)) { dash = true; tour([cx + 4, cy - R, R - 4, 2 * R]); tour([cx - R, cy - R, R - 4, 2 * R]); if ((q = /It is on the (left|right)/.exec(x))) shade(q[1] === 'left' ? 30 : 0, q[1] === 'left' ? 60 : 30); }
+      else if (/on the left: the|side is the left/i.test(x)) { shade(30, 60); if (rx('LH points to #').test(x)) tour(nb(rx('LH points to #').exec(x)[1])); tour([cx - R - 4, cy - R - 4, R + 4, 2 * R + 8]); }
+      else if (/on the right: the/i.test(x)) { shade(0, 30); if (rx('LH points to #').test(x)) tour(nb(rx('LH points to #').exec(x)[1])); tour([cx, cy - R - 4, R + 4, 2 * R + 8]); }
+      // the long hand and the part of the way round
+      const yn = /^(?:([a-d])\) ?)?(.+?): (yes|no)\b(.*)$/i.exec(x);
+      if (yn) { const key = ttKey(yn[2]); let o = opts.find(z => ttKey(z.s) === key); if (!o) { o = { s: yn[2], l: yn[1] || '' }; opts.push(o); }
+        const w = yn[4]; let e;
+        if ((e = rx('between # and #').exec(w))) tour(nb(+e[1]), nb(+e[2])); else if ((e = rx('SH (?:points to|has gone past|is going to) #').exec(w))) tour(nb(+e[1])); else if ((e = rx('LH (?:is not on|points to|is near) #').exec(w)) || (e = rx('has not gone past #').exec(w))) tour(nb(+e[1])); else if (/not on the right|LH is on|long hand is on|minute hand is on/i.test(w)) tour(Lbox());
+        else if (C.where && /^\d+$/.test(key)) tour(nb(+key));
+        o.v = yn[3].toLowerCase(); o.at = tour('O' + opts.indexOf(o)); continue; }
+      if (fin && /draw both hands/i.test(x)) { L = m; Hh = h * 5 + m / 12; extra.w = null;
+        const bx = m % 5 ? rimBox(m, far ? LR + 40 : LR) : nb(m / 5); tour(bx); if (m) tour(nb(h), nb(hourOf(h + 1))); else tour(nb(h)); const deg = Hh * 6 % 360; turn(-(m || 60) * 6, null, false, 0, 1); turn(null, -(deg || 360), false, 1, 1); continue; }
+      if (fin && C.where) { const pn = rx('LH points to #').exec(x), bt = rx('SH is between # and #').exec(x), n1 = pn ? +pn[1] : null;
+        if (n1) { L = (n1 % 12) * 5; mark(n1, tour(nb(n1))); turn(-(L || 60) * 6, null, false, 0, 1); main[0] = Object.assign({}, main[0], { ans: [String(n1)], at: cur ? T.length - 1 : null }); }
+        if (bt) { Hh = h * 5 + m / 12; tour(nb(+bt[1]), nb(+bt[2])); turn(null, -((Hh * 6) % 360), false, 1, 1); main[1] = Object.assign({}, main[1], { ans: [`${bt[1]} and ${bt[2]}`], at: T.length - 1 }); }
+        if ((q = /circle (\d+)/i.exec(x))) { const o = opts.find(z => z.s === q[1]); L = (+q[1] % 12) * 5; tour(nb(+q[1])); turn(-(L || 60) * 6, null, false, 0, 1); if (o) { o.on = true; o.at2 = tour('O' + opts.indexOf(o)); } }
+        if ((q = /So (\d+) is (\d+) minutes past/.exec(x))) { const at = put(+q[1] * 5, q[2]); main[0] = Object.assign({}, main[0], { ans: [q[2]], at }); }
+        continue; }
+      if (fin && C.to60) { const v = /= (\d+)/.exec(x); if (v) { if (eq) eq.push([x.replace(/^So /, '').replace(/,.*$/, ''), tour('E')]); main[0] = Object.assign({}, main[0], { ans: [v[1]], at: tour('M0') }); } continue; }
+      if (C.to60) { if (/LH is at|hand is at/i.test(x)) { put(m, m); put(0, 60); extra.arc = [m, 60, cur]; if (/☐/.test(x)) { /* asked */ } }
+        if ((q = /(\d+) to get to (\d+), then (\d+) more/.exec(x))) { tour(rimBox(m), rimBox(+q[2])); extra.j = [[m, +q[2], q[1], cur ? T.length - 1 : null]]; put(+q[2], +q[2]); tour(rimBox(0)); extra.j.push([+q[2], 60, q[3], cur ? T.length - 1 : null]); }
+        if (/60 − \d+ = ☐/.test(x)) { if (eq) eq.push([/60 − \d+ = /.exec(x)[0] + '?', tour('E')]); } continue; }
+      if ((q = rx('LH points to #').exec(x)) && !under.length && !/draw both/i.test(x)) { tour(nb(+q[1])); }
+      if (/draw both hands/i.test(x)) { tour(m % 5 ? rimBox(m, LR + 40) : nb(m / 5)); if (m) tour(nb(h), nb(hourOf(h + 1))); else tour(nb(h)); between(m ? h : null); continue; }
+      if (/half way round/i.test(x)) { if (!under.length) shade(0, 30); if (!/LH points|hand points/.test(x)) tour([cx, cy - R - 4, R + 4, 2 * R + 8]); }
+      else if (/half past the minute hand/i.test(x)) shade(0, 30);
+      else if (/quarter of the way (?:to go|before)/i.test(x)) { shade(45, 60); if (!/hand points/.test(x)) tour([cx - R - 4, cy - R - 4, R + 4, R + 4]); }
+      else if (/quarter of the way round/i.test(x)) { shade(0, 15); if (!/hand points/.test(x)) tour([cx, cy - R - 4, R + 4, R + 4]); }
+      else if (/all the way round/i.test(x) && !/^Count|Count in/.test(x)) { extra.ring = true; if (cur) nl += 2; tour(nb(12)); }
+      if (/4 quarters/.test(x)) extra.quarters = true;
+      if (/Each number on the clock is 5/.test(x)) for (let j = 1; j <= Math.max(3, Math.min(12, C.upto || 3)); j++) tour(nb(j));
+      // the counts at the rim
+      const cb = /count back|back in 5s/i.test(x) || /count .*short way/i.test(x) && m > 30, S5 = /Count (?:back )?in 5s[^:]*(?::| to \d+)/i.exec(x);
+      if (S5) { let list = []; const seg = x.slice(S5.index).replace(/^Count (?:back )?in 5s/i, '');
+        const all = /:\s*((?:(?:\d+|☐)(?:, )?)+)/.exec(seg), up = /^ from 12(?: to)? to (\d+)|^ from 12 to (\d+)/.exec(seg);
+        if (/1 is 5/.test(seg)) list = [...seg.matchAll(/\d+ is (\d+)/g)].map(z => z[1]);
+        else if (all && all[1].trim()) list = all[1].split(',').map(z => z.trim().replace('☐', '?')).filter(Boolean);
+        else if (up) for (let v = 5; v <= +(up[1] || up[2]); v += 5) list.push(String(v));
+        if (/1 more 5/.test(seg)) list.push(String(list.length * 5 + 5));
+        list.forEach((v, j) => put(cb ? 60 - (j + 1) * 5 : (j + 1) * 5, v));
+        const b = list.length * 5; let o1 = (/in 1s[^:]*:\s*([\d, ☐]+)/.exec(seg) || [])[1], sm = (/(?:count on|then) (\d) small mark/i.exec(seg) || [])[1];
+        const z = o1 ? o1.replace(/☐/, '?').split(',').map(v => v.trim()).filter(Boolean) : sm ? Array.from({ length: +sm }, (_, j) => String(b + j + 1)) : [];
+        ttOnes(z, b, cb); }
+      else if ((q = /small marks[^:]*in 1s:\s*([\d, ☐]+)/i.exec(x))) ttOnes(q[1].replace(/☐/, '?').split(',').map(v => v.trim()).filter(Boolean), 0, cb);
+      function ttOnes(z, b, bk) { if (!z.length) return; const n = z[0] === '?' ? (bk ? (60 - m) : m) - b : z.length, sg = bk ? -1 : 1, base = bk ? 60 - b : b;
+        if (z[0] === '?') { for (let j = 1; j <= n; j++) ones.push([(base + sg * j + 60) % 60, cur ? T.length : null]); put((base + sg * n + 60) % 60, '?', LR + 40); return; }
+        z.forEach((v, j) => { const mn = (base + sg * (j + 1) + 60) % 60, pos = base + sg * ((n + 1) / 2 + (j + 1 - (n + 1) / 2) * 2.15), at = put((pos + 60) % 60, v, LR + 40); ones.push([mn, at]); }); }
+      if (!S5 && /(?:Half past|Quarter past) is (\d+) minutes/i.test(x) && !lab.size) { const v = +/is (\d+) minutes/i.exec(x)[1]; put(v, v); }
+      if ((q = /(60 − \d+ = )(\d+|☐)/.exec(x))) { const v = q[2].replace('☐', '?'); if (eq) eq.push([q[1] + v, tour('E')]); put(m, v); }
+      if ((q = /so the hour is (\d+)|: the hour is (\d+)/i.exec(x))) { const v = +(q[1] || q[2]); if (m) between(v); mark(v, tour(nb(v))); }
+      // the hour
+      const now = x.replace(/^So .*/, '');
+      if (fin) { /* below */ }
+      else if ((q = rx('SH is (?:halfway )?between # and #').exec(now))) { const a = +q[1], b = +q[2]; between(a); tour(nb(a)); tour(nb(b)); if (/gone past/.test(now)) mark(a, tour(nb(a))); }
+      else if ((q = rx('gone past #\\. It is going to #').exec(now))) { between(+q[1]); tour(nb(+q[1])); mark(+q[2], tour(nb(+q[2]))); }
+      else if ((q = rx('is nearly at #, but not there yet\\. It has gone past #').exec(now))) { between(+q[2]); tour(nb(+q[1])); mark(+q[2], tour(nb(+q[2]))); }
+      else if ((q = rx('SH is nearly at #').exec(now))) { between(h); if (/hour it is going to/.test(now)) mark(+q[1], tour(nb(+q[1]))); else tour(nb(h), nb(hourOf(h + 1))); }
+      else if ((q = rx('has just gone past #').exec(now))) { between(+q[1]); mark(+q[1], tour(nb(+q[1]))); }
+      else if ((q = rx('SH points to #').exec(now))) mark(+q[1], tour(nb(+q[1])));
+      else if (/hand points to the hour/i.test(now)) mark(h, tour(nb(h)));
+      else if (/hand (?:is halfway |is )?between 2 numbers|not there yet|has not reached|gone past the hour|half way to the next number|nearly at a number|going to the next number|gone past a number|Past: which number/i.test(now)) { if (h != null) { between(h); tour(nb(h), nb(hourOf(h + 1))); } }
+      else if (/Look at the (?:short|hour) hand/i.test(now)) tour(Hbox());
+      if (/Which number does (?:it|the minute hand) point to/i.test(x) && C.where) { if (opts.length) opts.forEach((o, j) => tour('O' + j)); else tour('M0'); }
+      if (/Which 2 numbers is it between/i.test(x) && main[1]) tour('M1');
+      // the panel: the sentence with its empty boxes, the choices, the time
+      if ((q = /Say the time: ([^.]*☐[^.]*)\./.exec(x)) && !opts.length) { main[0] = Object.assign({}, main[0], { frame: ttLines(q[1]) }); tour('M0'); }
+      if (/write the hour, then|now write it/i.test(x) && !opts.length) { const z = main[1] ? 1 : 0; main[z] = Object.assign({}, main[z], { frame: ['☐:☐☐'] }); main[z].at2 = [tour('H' + z), tour('N' + z)]; }
+      if ((q = /so write ([ap])\.m\./.exec(x)) && main[0]) { main[0] = Object.assign({}, main[0], { half: q[1] + '.m.', ha: tour('P0') }); }
+      if (/^(?:Circle|Find the words)|Circle that time/.test(x) || /^Say the time that/.test(x)) opts.forEach((o, j) => tour('O' + j));
+      if (fin) { const mb = m % 5 ? rimBox(m, LR + 40) : lab.size && !cb ? rimBox(m) : nb(m / 5); const a = ttAns(x), y = opts.find(o => /^So circle|^So the time/.test(x) && (ttKey(o.s) === ttKey(a.d) || ttKey(o.s) === ttKey(a.w)));
+        if (C.hands) { tour(mb); tour(nb([...num.keys()][0] || h)); }
+        if (y) { y.on = true; y.at2 = tour('O' + opts.indexOf(y)); }
+        else if (C.pt && (q = /So circle (quarter \w+) and write (\d+)/.exec(x))) { const o = opts.find(z => ttKey(z.s) === q[1]); if (o) o.on = true; main[0] = { ans: ttLines(`${q[1]} ${q[2]}`), at: tour('M0') }; }
+        else if (main.length) { const w = main.length > 1 ? [a.w, a.d] : [a.d || a.w]; w.forEach((v, j) => { if (v) main[j] = { cap: main[j].cap, ans: ttLines(v.replace(/ [ap]\.m\.$/, '')), half: (/[ap]\.m\.$/.exec(v) || [''])[0], at: tour('M' + j) }; }); } }
+      void t0; }
+    if (C.dry) return [...lab.values()].map(l => [l.mn, l.r]).concat((extra.j || []).map(([a, b]) => [(a + b) / 2, LR + 40]));
+    // ---- draw
+    const G = T.length ? Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) : 0, dl = .55 + (nl ? (Math.min(350, 2400 / nl) * nl + 250) / 1000 : 0);
+    const at = (i, s) => i == null || i < 0 ? s : fdpAt(i, s);
+    let s = defs + TT_CSS + `<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R}" fill="#fff" stroke="none"/>`;
+    const sector = (a, b, r, f) => { const [ax, ay] = P(a, r), [bx, by] = P(b, r); return `<path d="M${cx} ${cy}L${f1(ax)} ${f1(ay)}A${r} ${r} 0 ${(b - a + 60) % 60 > 30 ? 1 : 0} 1 ${f1(bx)} ${f1(by)}Z" fill="${f}"/>`; };
+    under.forEach(([a, b]) => { s += sector(a, b, R, '#FFE9AD'); });
+    if (extra.w != null) s += sector(extra.w * 5, extra.w * 5 + 5, 88, '#B9D5F7');
+    if (dash) s += `<path d="M${cx} ${cy - R}V${cy + R}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="10 8"/>`;
+    if (extra.quarters) s += `<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="10 8"/>`;
+    s += `<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R}" fill="none" stroke="${INK}" stroke-width="5"/>`;
+    const tick = (i, w, len, c) => { const [ax, ay] = P(i, R - 3), [bx, by] = P(i, R - 3 - len), a = i / 30 * Math.PI, ux = Math.cos(a) * w / 2, uy = Math.sin(a) * w / 2; return `<path d="M${f1(ax - ux)} ${f1(ay - uy)}L${f1(ax + ux)} ${f1(ay + uy)}L${f1(bx + ux)} ${f1(by + uy)}L${f1(bx - ux)} ${f1(by - uy)}Z" fill="${c}"/>`; };
+    for (let i = 0; i < 60; i++) s += tick(i, i % 5 ? 1.8 : 3.6, i % 5 ? 9 : 15, INK);
+    ones.forEach(([i, a]) => { s += at(a, tick(i, 6, 20, GOLD)); });
+    for (const [q, a] of num) { const [x, y] = P(q * 5, R - 38); s += at(a, `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="21" ry="19" fill="#E3EEFC" stroke="${BLUE}" stroke-width="3"/>`); }
+    for (let q = 1; q <= 12; q++) { const [x, y] = P(q * 5, R - 38); s += txt(f1(x), f1(y + 1), C.roman ? ttRom[q] : q, { size: C.roman ? (q === 8 || q === 12 ? 18 : 22) : 28 }); }
+    if (extra.ring) { const r = R + 10; s += `<path d="M${cx} ${cy - r}A${r} ${r} 0 0 1 ${cx} ${cy + r}" fill="none" stroke="${GOLD}" stroke-width="5"/><path d="M${cx} ${cy + r}A${r} ${r} 0 0 1 ${cx - 12} ${cy - r + 1}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; }
+    if (extra.arc) { const [a, b, c] = extra.arc, r = R + 9, [ax, ay] = P(a, r), [bx, by] = P(b - .8, r); s += `<path d="M${f1(ax)} ${f1(ay)}A${r} ${r} 0 ${b - a > 30 ? 1 : 0} 1 ${f1(bx)} ${f1(by)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; void c; }
+    (extra.j || []).forEach(([a, b, t, i]) => { const [x, y] = P((a + b) / 2, LR + 40); s += at(i, `<rect x="${f1(x - 24)}" y="${f1(y - 17)}" width="48" height="34" rx="6" fill="#E3EEFC" stroke="${BLUE}" stroke-width="2"/>` + txt(f1(x), f1(y + 1), '+' + t, { size: 21, fill: BLUE })); });
+    lab.forEach(l => { const [x, y] = P(l.mn, l.r), a = l.t === '?'; s += at(l.at, (a ? `<rect x="${f1(x - 20)}" y="${f1(y - 16)}" width="40" height="32" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : `<rect x="${f1(x - 19)}" y="${f1(y - 14)}" width="38" height="28" rx="6" fill="#FFF3CC" stroke="${GOLD}" stroke-width="1.6"/>`) + txt(f1(x), f1(y + 1), l.t, { size: 20, fill: a ? INK : '#6E4300' })); });
+    const hand = (mn, len, w, col, tr) => { const a = mn / 30 * Math.PI, X = (r, u) => `${f1(cx + r * Math.sin(a) + u * Math.cos(a))} ${f1(cy - r * Math.cos(a) + u * Math.sin(a))}`, e = `<path d="M${X(0, -w / 2)}L${X(len, -w / 2)}A${w / 2} ${w / 2} 0 0 1 ${X(len, w / 2)}L${X(0, w / 2)}Z" fill="${col}"/>`;
+      if (!tr || !G) return e; const n = tr.n || T.length - tr.i0, one = G / 1000;
+      return tr.back ? `<g class="ttBack" style="transform-origin:${cx}px ${cy}px;--a:${tr.a}deg;--s:${dl}s;--e:${(one * .9).toFixed(2)}s;--d:${(one * (n - 1)).toFixed(2)}s">${e}</g>` : `<g class="ttGo" style="transform-origin:${cx}px ${cy}px;--a:${tr.a}deg;--s:${(dl + one * tr.i0).toFixed(2)}s;--d:${(one * n - .05).toFixed(2)}s">${e}</g>`; };
+    if (L != null || Hh != null) { const d = L != null && Hh != null ? Math.abs(Hh - L) % 60 : 30, a = L != null ? hand(L, 96, 7, RED, tL) : '', b = Hh != null ? hand(Hh, 56, 14, BLUE, tH) : ''; s += Math.min(d, 60 - d) < 3 ? a + b : b + a; }
+    s += `<ellipse cx="${cx}" cy="${cy}" rx="9" ry="9" fill="${INK}"/>`;
+    // the panel
+    const PX = CW + 10, wide = Math.max(0, ...opts.map(o => (o.l ? 3 : 0) + o.s.length)), PW = opts.length && wide > 13 ? 280 : 220, mid = PX + PW / 2, rows = [], reg = {};
+    const tw = (t, z) => t.length * z * .6;
+    if (C.dig) rows.push([106, y => { const [a, b] = C.dig.split(':'), z = 54, wa = tw(a, z), wb = tw(b, z), x0 = mid - (wa + wb + 22) / 2; reg.D0 = [x0 - 4, y + 20, wa + 8, 62]; reg.D1 = [x0 + wa + 18, y + 20, wb + 8, 62];
+      return `<rect x="${mid - 106}" y="${y}" width="212" height="102" rx="16" fill="#3b4a5a" stroke="${INK}" stroke-width="3"/><rect x="${mid - 94}" y="${y + 12}" width="188" height="78" rx="8" fill="#eef7e8"/>` + txt(f1(x0 + wa / 2), y + 53, a, { size: z }) + txt(f1(x0 + wa + 11), y + 49, ':', { size: z }) + txt(f1(x0 + wa + 22 + wb / 2), y + 53, b, { size: z }); }]);
+    if (C.given) { rows.push([32, y => txt(mid, y + 14, 'Show', { size: 22, w: 600, fill: '#5F6B7A' })]); const ln = ttLines(C.given), z = Math.min(40, 200 / (.56 * Math.max(...ln.map(v => v.length)))); ln.forEach(v => rows.push([z * 1.25, y => txt(mid, f1(y + z * .6), v, { size: f1(z) })])); }
+    const showMain = () => main.forEach((b, j) => { if (b.cap) rows.push([30, y => txt(mid, y + 14, b.cap, { size: 20, w: 600, fill: '#5F6B7A' })]);
+      const ln = b.ans || b.frame || ['?'], z = b.ans || b.frame ? Math.min(ln.length > 1 ? 38 : 48, (PW - 34) / (.58 * Math.max(...ln.map(v => v.replace(/☐/g, 'mm').length)))) : 44, hh = Math.max(74, ln.length * z * 1.3 + 22) + (b.half ? 38 : 0), bw = b.ans || b.frame ? PW - 10 : 110;
+      rows.push([hh + 10, y => { reg['M' + j] = [mid - bw / 2, y, bw, hh]; let q = `<rect x="${mid - bw / 2}" y="${f1(y)}" width="${bw}" height="${f1(hh)}" rx="10" fill="#fff" stroke="${b.ans ? BLUE : INK}" stroke-width="${b.ans ? 4 : 2.6}"/>`;
+        ln.forEach((v, r) => { const yy = y + 12 + z * .65 + r * z * 1.3 + (hh - (b.half ? 38 : 0) - 24 - ln.length * z * 1.3) / 2;
+          if (!v.includes('☐')) { q += txt(mid, f1(yy + 1), v, { size: f1(z), fill: b.ans ? BLUE : INK, w: b.ans ? 800 : 700 }); return; }
+          const bits = v.split(/(☐|:)/).filter(Boolean), bz = z * .95, W = bits.map(u => u === '☐' ? bz + 6 : tw(u.trim(), z) + (u === ':' ? 0 : /^ | $/.test(u) ? z * .3 : 0)); let xx = mid - W.reduce((a, c) => a + c, 0) / 2, nbx = 0;
+          bits.forEach((u, c) => { if (u === '☐') { q += `<rect x="${f1(xx + 3)}" y="${f1(yy - bz * .6)}" width="${f1(bz)}" height="${f1(bz * 1.2)}" rx="5" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; const bb = [xx + 1, yy - bz * .65, bz + 4, bz * 1.3]; if (!nbx) reg['H' + j] = bb; else reg['N' + j] = reg['N' + j] ? [reg['N' + j][0], bb[1], bb[0] + bb[2] - reg['N' + j][0], bb[3]] : bb; nbx++; }
+            else q += txt(f1(xx + W[c] / 2 + (/ $/.test(u) ? -z * .1 : /^ /.test(u) ? z * .1 : 0)), f1(yy), u.trim(), { size: f1(z) }); xx += W[c]; }); });
+        if (b.half) { reg['P' + j] = [mid - 40, y + hh - 44, 80, 36]; q += (b.ha != null ? at(b.ha, txt(mid, f1(y + hh - 25), b.half, { size: 28, fill: b.ans ? BLUE : INK })) : txt(mid, f1(y + hh - 25), b.half, { size: 28, fill: b.ans ? BLUE : INK })); }
+        return b.ans ? at(b.at, q) : q; }]); }); if (!C.pt) showMain();
+    if (eq) eq.forEach(([t, i], j) => { rows.push([44, y => { const z = Math.min(26, (PW - 8) / (.56 * t.length)); reg.E = [PX + 4, y + 2, PW - 8, 38]; return (j === eq.length - 1 ? at(i, txt(mid, y + 22, t, { size: f1(z) })) : txt(mid, y + 22, t, { size: f1(z) })); }]); });
+    if (eq && !eq.length && C.eq > 1) rows.push([44, () => '']);
+    opts.forEach((o, j) => rows.push([56, y => { const t = (o.l ? o.l + ') ' : '') + o.s, z = Math.min(26, (PW - 62) / (.56 * t.length)); reg['O' + j] = [PX, y, PW, 48];
+      const mk = o.v ? at(o.at, o.v === 'yes' ? `<path d="M${PX + PW - 34} ${y + 25}l7 8l14 -17" fill="none" stroke="#2E7D32" stroke-width="5" stroke-dasharray="90" stroke-linecap="round"/>` : `<path d="M${PX + PW - 32} ${y + 16}l16 16m0 -16l-16 16" fill="none" stroke="${RED}" stroke-width="5" stroke-dasharray="90" stroke-linecap="round"/>`) : '';
+      return `<rect x="${PX + 2}" y="${y + 2}" width="${PW - 4}" height="44" rx="10" fill="#fff" stroke="#8893A0" stroke-width="2"/>` + (o.on ? at(o.at2, `<rect x="${PX + 2}" y="${y + 2}" width="${PW - 4}" height="44" rx="10" fill="#E3EEFC" stroke="${BLUE}" stroke-width="5"/>`) : '') + txt(PX + 16, y + 25, t, { size: f1(z), anchor: 'start', fill: o.on ? BLUE : INK }) + mk; }])); if (C.pt) showMain();
+    let y = (H - rows.reduce((a, r) => a + r[0], 0)) / 2; rows.forEach(r => { s += r[1](Math.round(y)); y += r[0]; });
+    T.forEach((bs, i) => bs.forEach(b => { const z = typeof b === 'string' ? reg[b] : b; if (z) s += fdpG(i, ...z.map(v => +(+v).toFixed(1))); }));
+    const W = rows.length ? PX + PW + 8 : CW;
+    return svg(W, H, s).replace('<svg ', '<svg style="max-height:calc(var(--psf, 28px) * 14)" ');
   }
   // a digital clock showing s (or empty boxes: h ':' mm)
   function ttDigital(s) {
@@ -10750,28 +10916,33 @@
     if (R.clocks.some(q => !q.ok)) return null;   // a hand off its mark, or the picture and its label do not agree
     const roman = R.clocks.some(q => q.roman);
     const named = /hour hand|minute hand/i.test(t), LH = named ? 'minute hand' : 'long hand', SH = named ? 'hour hand' : 'short hand';
-    const out = (kind, make, see, qk, key) => ({ type: 'tell-time', kind, key, make: quick ? [] : make, see: quick ? [qk || see[0]] : see });
-    const CL = (h, m, o) => () => qfBig(ttClock(h, m, Object.assign({ roman }, o || {})));
-    const EMPTY = o => () => qfBig(ttClock(12, 0, Object.assign({ roman, hands: 'none' }, o || {})));
+    // every step draws ttScene from its own words; C says what the problem gives (ttScene)
+    const out = (kind, make, see, qk, key, C) => { const mk = quick ? [] : make, sl = quick ? [qk || see[0]] : see, W = x => x.map(q => q.text);
+      C = Object.assign({ roman, main: [], opts: [], far: !!(C.m % 5) }, C); const mC = Object.assign({}, C, { stage: 'make', make0: C.start, eq: 0, main: [], opts: [] }); C.pts = (mk.length ? ttPts(mC, W(mk)) : []).concat(ttPts(C, W(sl))); mC.pts = C.pts;
+      mk.forEach((x, i) => { x.pic = i === 0 && C.first ? C.first : () => ttScene(mC, W(mk), i); });
+      sl.forEach((x, i) => { x.pic = () => ttScene(C, W(sl), i); x.always = 'all';
+        x.write = (said, now, o) => { const yn = o.all.map(z => /^(?:([a-d])\) ?)?(.+?): (?:yes|no)\b/i.exec(z)).filter(Boolean), miss = yn.some(z => !C.opts.some(p => ttKey(p.s) === ttKey(z[2])));
+          return ttScene(Object.assign({}, C, { pts: C.pts.concat(ttPts(C, o.all, true)), opts: yn.length && miss ? yn.map(z => ({ s: z[2], l: z[1] || '' })) : C.opts, main: yn.length ? [] : C.main }), o.all, o.k, o.last); }; });
+      return { type: 'tell-time', kind, key, make: mk, see: sl }; };
     const pad = m => String(m).padStart(2, '0'), rn = n => roman ? `${ttRom[n]} (${n})` : `${n}`;
     const fives = n => { const a = []; for (let k = 1; k < n; k++) a.push(k * 5); a.push('☐'); return a.join(', '); };
     // ---- the minute steps for a time h:m read in style st ('oc' | 'half' | 'qp' | 'qt' | 'past' | 'to' | 'dig')
-    function minuteSee(h, m, st, pic) {
-      if (st === 'dig' && m === 0) return { text: `The ${LH} points to ${rn(12)}. That is o’clock: 0 minutes.`, pic: pic({}) };
-      if (st === 'oc') return { text: `The ${LH} points to ${rn(12)}. That is o’clock.`, pic: pic({}) };
-      if (st === 'half') return { text: `The ${LH} points to ${rn(6)}. It has gone half way round: half past.`, pic: pic({ shade: [0, 30] }) };
-      if (st === 'qp') return { text: `The ${LH} points to 3. It has gone a quarter of the way round: quarter past.`, pic: pic({ shade: [0, 15] }) };
-      if (st === 'qt') return { text: `The ${LH} points to 9. It has a quarter of the way to go to 12: quarter to.`, pic: pic({ shade: [45, 60] }) };
+    function minuteSee(h, m, st) {
+      if (st === 'dig' && m === 0) return { text: `The ${LH} points to ${rn(12)}. That is o’clock: 0 minutes.` };
+      if (st === 'oc') return { text: `The ${LH} points to ${rn(12)}. That is o’clock.` };
+      if (st === 'half') return { text: `The ${LH} points to ${rn(6)}. It has gone half way round: half past.` };
+      if (st === 'qp') return { text: `The ${LH} points to 3. It has gone a quarter of the way round: quarter past.` };
+      if (st === 'qt') return { text: `The ${LH} points to 9. It has a quarter of the way to go to 12: quarter to.` };
       if (st === 'to') { const b = 60 - m, k = Math.floor(b / 5), r = b % 5;
-        if (!r) return { text: `The ${LH} is on the left: the “to” side. Count back in 5s from 12 to it: ${fives(k)}.`, pic: pic({ ring: { dir: -1, n: k, ask: true }, shade: [30, 60] }) };
-        if (!k) return { text: `The ${LH} is just before 12. Count back the small marks from 12 in 1s: ☐.`, pic: pic({ ones: { from: 0, n: r, back: true }, onesAsk: 60 - r }) };
-        return { text: `Count back in 5s from 12: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}. Then keep going back in 1s, one small mark at a time: ☐.`, pic: pic({ ring: { dir: -1, n: k }, ones: { from: 60 - k * 5, n: r, back: true }, onesAsk: 60 - b }) }; }
+        if (!r) return { text: `The ${LH} is on the left: the “to” side. Count back in 5s from 12 to it: ${fives(k)}.` };
+        if (!k) return { text: `The ${LH} is just before 12. Count back the small marks from 12 in 1s: ☐.` };
+        return { text: `Count back in 5s from 12: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}. Then keep going back in 1s, one small mark at a time: ☐.` }; }
       const k = Math.floor(m / 5), r = m % 5;   // past, dig: count on from 12
-      if (!r) return { text: `Count in 5s from 12 to the ${LH}: ${fives(k)}.`, pic: pic({ ring: { dir: 1, n: k, ask: true } }) };
-      if (!k) return { text: `The ${LH} is just past 12. Count the small marks from 12 in 1s: ☐.`, pic: pic({ ones: { from: 0, n: r }, onesAsk: m }) };
-      return { text: `Count in 5s from 12: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}. Then count on the small marks in 1s: ☐.`, pic: pic({ ring: { dir: 1, n: k }, ones: { from: k * 5, n: r }, onesAsk: m }) };
+      if (!r) return { text: `Count in 5s from 12 to the ${LH}: ${fives(k)}.` };
+      if (!k) return { text: `The ${LH} is just past 12. Count the small marks from 12 in 1s: ☐.` };
+      return { text: `Count in 5s from 12: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}. Then count on the small marks in 1s: ☐.` };
     }
-    function hourSee(h, m, st, pic) {
+    function hourSee(h, m, st) {
       if (m === 0) return { text: `Look at the ${SH}. Which number does it point to? That is the hour.` };
       if (m === 30 && /hour hand is between and/i.test(t)) return { text: `The ${SH} is halfway between 2 numbers. Which 2 numbers? Which one has it gone past? That is the hour.` };
       if (m === 30 && (st === 'half' || gn <= 1)) return { text: `The ${SH} is halfway between 2 numbers. Which number has it gone past? That is the hour.` };
@@ -10824,18 +10995,18 @@
         else if (/minutes to/i.test(ch) && m > 30) sty = 'to'; else if (/minutes past/i.test(ch)) sty = 'past';
         else sty = gn <= 1 ? (m <= 30 ? 'past' : 'to') : 'dig'; }
       if (sty === 'past' && m > 30 || sty === 'to' && m <= 30) return null;
-      const P = o => CL(h, m, o), mk = [], see = [];
+      const mk = [], see = [], RC = { h, m, hands: true, opts: st === 'choice' ? ttOpts(t) : st === 'circlept' ? [{ s: 'quarter past' }, { s: 'quarter to' }] : [], main: st === 'choice' || st === 'circlept' ? [] : st === 'half+dig' ? [{ cap: 'The time' }, {}] : [{ cap: 'The time' }], pt: st === 'circlept' };
       if (st === 'pastto' || st === 'circlept') {   // the child picks past or to: the side is asked first, never told
         const side = m < 30 ? 1 : -1, k = (side > 0 ? m : 60 - m) / 5;
-        mk.push({ text: `Set a geared clock to look like the card’s clock.`, pic: P({}) }, { text: `Turn the ${LH} to 12 the short way. ${st === 'pastto' ? 'Count in 5s.' : `Watch the ${SH} move too.`}` });
-        see.push({ text: `Is the ${LH} on the right, the “past” side, or on the left, the “to” side?`, pic: P({}) });
-        if (st === 'pastto') see.push({ text: `Count in 5s from 12 to the ${LH}, the short way: ${fives(k)}.`, pic: P({ ring: { dir: side, n: k, ask: true } }) });
+        mk.push({ text: `Set a geared clock to look like the card’s clock.` }, { text: `Turn the ${LH} to 12 the short way. ${st === 'pastto' ? 'Count in 5s.' : `Watch the ${SH} move too.`}` });
+        see.push({ text: `Is the ${LH} on the right, the “past” side, or on the left, the “to” side?` });
+        if (st === 'pastto') see.push({ text: `Count in 5s from 12 to the ${LH}, the short way: ${fives(k)}.` });
         see.push({ text: `Past: which number has the ${SH} gone past? To: which number is it going to?` });
         see.push({ text: st === 'pastto' ? 'Say the time: ☐ minutes past or to ☐.' : 'Circle quarter past or quarter to. Write the hour: ☐.' });
-        return out(st === 'pastto' ? 'read' : 'read-choice', mk, see, { text: `${see[0].text} ${see[1].text}`, pic: P({}) }, `${h}:${pad(m)}`);
+        return out(st === 'pastto' ? 'read' : 'read-choice', mk, see, { text: `${see[0].text} ${see[1].text}` }, `${h}:${pad(m)}`, RC);
       }
-      if (fromWords) mk.push({ text: `Set a geared clock: the ${LH} on ${fromWords.lm}, the ${SH} ${fromWords.sm[1]} ${fromWords.sm[2]}${fromWords.sm[3] ? ` and ${fromWords.sm[3]}` : ''}.`, pic: P({}) });
-      else mk.push({ text: `Set a geared clock to look like the card’s clock.`, pic: P({}) });
+      if (fromWords) mk.push({ text: `Set a geared clock: the ${LH} on ${fromWords.lm}, the ${SH} ${fromWords.sm[1]} ${fromWords.sm[2]}${fromWords.sm[3] ? ` and ${fromWords.sm[3]}` : ''}.` });
+      else mk.push({ text: `Set a geared clock to look like the card’s clock.` });
       if (sty === 'oc' || m === 0) mk.push({ text: `Put a finger on the ${SH}. Follow it to the number.` });
       else if (sty === 'half') mk.push({ text: `Turn the ${LH} back to 12. Now turn it slowly to 6 again: half way round. Watch the ${SH} move too.` });
       else if (sty === 'qp') mk.push({ text: `Turn the ${LH} back to 12. Now turn it to 3 again: a quarter of the way round. Watch the ${SH} move too.` });
@@ -10843,7 +11014,7 @@
       else if (sty === 'to') mk.push({ text: `Turn the ${LH} on to 12. ${!((60 - m) % 5) ? 'Count as it goes: in 5s past each number.' : 60 - m < 5 ? 'Count the small marks in 1s.' : 'Count every small mark it passes.'}` });
       else if (m < 5) mk.push({ text: `Turn the ${LH} back to 12. Turn it slowly on again to where it was. Count the small marks in 1s.` });
       else mk.push({ text: `Turn the ${LH} back to 12. Turn it slowly on again to where it was. Count as it goes${m % 5 ? ': in 5s past each number, then in 1s past the small marks' : ': in 5s past each number'}.` });
-      see.push(minuteSee(h, m, sty, P), hourSee(h, m, sty, P));
+      see.push(minuteSee(h, m, sty), hourSee(h, m, sty));
       let last;
       if (st === 'pastto') last = `Is the ${LH} on the right, the “past” side, or on the left, the “to” side? Say the time: ☐ minutes past or to ☐.`;
       else if (st === 'choice') last = /Circle/i.test(t) ? 'Circle the time that matches.' : 'Say the time that matches.';
@@ -10853,8 +11024,8 @@
       else last = sayLast[sty === 'dig' || st === 'dig' ? 'dig' : sty];
       if (st === 'dig' && sty !== 'dig') last = sayLast.dig;
       see.push({ text: last });
-      const ms = see[0], qk = { text: `${ms.text} ${see[1].text}`, pic: ms.pic || P({}) };
-      return out(fromWords ? 'hands-words' : st === 'choice' ? 'read-choice' : 'read', mk, see, qk, `${h}:${pad(m)}`);
+      const ms = see[0], qk = { text: `${ms.text} ${see[1].text}` };
+      return out(fromWords ? 'hands-words' : st === 'choice' ? 'read-choice' : 'read', mk, see, qk, `${h}:${pad(m)}`, RC);
     }
     // ---- 2. draw the hands: "Draw the hands. Show 20 minutes past 3." / "Show the time." (the card's digital clock) on the card's empty clock
     if (/^draw the hands\b/i.test(t) && an.length === 0 && blank.length <= 1) {
@@ -10864,38 +11035,38 @@
       if (!w || /[ap]\.m\./i.test(t) && w.say !== 'dig') return null;
       const { h, m } = w; let sty = w.say;
       if (sty === 'dig') { if (m === 0) sty = 'oc'; else if (m === 30 && gn <= 1) sty = 'half'; }
-      const ph = w.say === 'dig' ? w.raw.replace(/\s*[ap]\.?m\.?/i, '') : w.raw, mk = [], see = [], E = EMPTY;
-      if (w.fromDig) mk.push({ text: `Read the digital clock: ${w.raw}. The hour is before the :. The minutes are after it.`, pic: () => ttDigital(w.raw) });
-      mk.push({ text: `Take a geared clock. You will show ${ph}.`, pic: E({}) });
+      const ph = w.say === 'dig' ? w.raw.replace(/\s*[ap]\.?m\.?/i, '') : w.raw, mk = [], see = [];
+      if (w.fromDig) mk.push({ text: `Read the digital clock: ${w.raw}. The hour is before the :. The minutes are after it.` });
+      mk.push({ text: `Take a geared clock. You will show ${ph}.` });
       let hourT;
       let minT;
       if (sty === 'oc') { mk.push({ text: `O’clock: where does the ${LH} go? Turn it there. Then turn the ${SH} to the hour.` });
-        see.push({ text: `O’clock: the ${LH} has gone all the way round, back to the top. Where is that?`, pic: E({}) }); minT = `the ${LH} points to 12`; hourT = `the ${SH} points to ${h}`; }
+        see.push({ text: `O’clock: the ${LH} has gone all the way round, back to the top. Where is that?` }); minT = `the ${LH} points to 12`; hourT = `the ${SH} points to ${h}`; }
       else if (sty === 'half') { mk.push({ text: `Half past: turn the ${LH} half way round from 12. The ${SH} moves half way to the next number.` });
-        see.push({ text: `${w.say === 'dig' ? `${ph} is half past ${h}. ` : ''}Half past: the ${LH} goes half way round from 12. Where does it stop?`, pic: E({ shade: [0, 30] }) }); minT = `the ${LH} points to ${rn(6)}`; hourT = `the ${SH} is halfway between ${rn(h)} and ${rn(ttNext(h))}`; }
+        see.push({ text: `${w.say === 'dig' ? `${ph} is half past ${h}. ` : ''}Half past: the ${LH} goes half way round from 12. Where does it stop?` }); minT = `the ${LH} points to ${rn(6)}`; hourT = `the ${SH} is halfway between ${rn(h)} and ${rn(ttNext(h))}`; }
       else if (sty === 'qp') { mk.push({ text: `Quarter past: turn the ${LH} a quarter of the way round from 12.` });
-        see.push({ text: `Quarter past: the ${LH} goes a quarter of the way round from 12. Where does it stop?`, pic: E({ shade: [0, 15] }) }); minT = `the ${LH} points to 3`; hourT = `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
+        see.push({ text: `Quarter past: the ${LH} goes a quarter of the way round from 12. Where does it stop?` }); minT = `the ${LH} points to 3`; hourT = `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
       else if (sty === 'qt') { mk.push({ text: `Quarter to: turn the ${LH} three quarters of the way round. A quarter is left to go to 12.` });
-        see.push({ text: `Quarter to: the ${LH} is a quarter of the way before 12. Where is that?`, pic: E({ shade: [45, 60] }) }); minT = `the ${LH} points to 9`; hourT = `the ${SH} is nearly at ${w.to}`; }
+        see.push({ text: `Quarter to: the ${LH} is a quarter of the way before 12. Where is that?` }); minT = `the ${LH} points to 9`; hourT = `the ${SH} is nearly at ${w.to}`; }
       else if (sty === 'to') { const b = 60 - m; if (b % 5) return null;
         mk.push({ text: `Turn the ${LH} back from 12 in 5s: ${Array.from({ length: b / 5 }, (_, i) => (i + 1) * 5).join(', ')}.` });
-        see.push({ text: `The “to” side is the left side. Count back in 5s from 12 to ${b}. Stop at that number.`, pic: E({ ring: { dir: -1, all: true }, shade: [30, 60] }) }); minT = `the ${LH} points to ${(12 - b / 5) || 12}`; hourT = `the ${SH} is nearly at ${w.to}`; }
+        see.push({ text: `The “to” side is the left side. Count back in 5s from 12 to ${b}. Stop at that number.` }); minT = `the ${LH} points to ${(12 - b / 5) || 12}`; hourT = `the ${SH} is nearly at ${w.to}`; }
       else { const k = Math.floor(m / 5), r = m % 5;   // past or digital
         mk.push({ text: `Turn the ${LH} from 12 in 5s: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}${r ? `. Then ${r} small ${r === 1 ? 'mark' : 'marks'} more` : ''}.` });
-        see.push({ text: `${w.say === 'dig' ? `${ph} is ${m} minutes past ${h}. ` : ''}Count in 5s from 12 to ${k * 5}.${r ? ` Then count on ${r} small ${r === 1 ? 'mark' : 'marks'}.` : ''} Stop there.`, pic: E({ ring: { dir: 1, all: true } }) });
+        see.push({ text: `${w.say === 'dig' ? `${ph} is ${m} minutes past ${h}. ` : ''}Count in 5s from 12 to ${k * 5}.${r ? ` Then count on ${r} small ${r === 1 ? 'mark' : 'marks'}.` : ''} Stop there.` });
         minT = r ? `the ${LH} points ${r} small ${r === 1 ? 'mark' : 'marks'} past ${k || 12}` : `the ${LH} points to ${k || 12}`;
         hourT = m <= 10 ? `the ${SH} has just gone past ${h}` : m === 30 ? `the ${SH} is halfway between ${h} and ${ttNext(h)}` : `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
       see.push({ text: `${ph[0].toUpperCase() + ph.slice(1)}: ${minT}, and ${hourT}. Draw both hands: the ${LH} long and thin, the ${SH} short and thick.` });
-      const qk = { text: see[see.length - 1].text, pic: E({}) };
-      return out('draw', mk, see, qk, `${h}:${pad(m)}`);
+      const qk = { text: see[see.length - 1].text };
+      return out('draw', mk, see, qk, `${h}:${pad(m)}`, { h, m, start: true, dig: w.fromDig ? w.raw : '', given: w.fromDig ? '' : ph, eq: w.say === 'dig' && m ? 1 : 0 });
     }
     // ---- 3. where the hands point at a time: "At quarter to 5, the minute hand points to . The hour hand is between and ."
     //         "Quarter past 3. The minute hand points to ." "At half past, where does the minute hand point? Circle." "The minute hand points to 3: how many minutes past?"
     if (an.length <= 1 && !R.dig.length) {
       let m; t = t.replace(/^Complete the sentences?\.\s*/i, '');
       if ((m = /^The minute hand points to (\d{1,2}): how many minutes past\??$/i.exec(t))) { const k = +m[1]; if (k < 1 || k > 11) return null;
-        const see = [{ text: `Count in 5s from 12 to ${k}: ${fives(k)}.`, pic: EMPTY({ ring: { dir: 1, n: k, ask: true } }) }];
-        return out('where', [{ text: `Take a geared clock. Turn the minute hand from 12 to ${k}. Count in 5s as it passes each number.`, pic: EMPTY({}) }], see.concat([{ text: 'How many minutes past is that?' }]), see[0], `${k * 5}`); }
+        const see = [{ text: `Count in 5s from 12 to ${k}: ${fives(k)}.` }];
+        return out('where', [{ text: `Take a geared clock. Turn the minute hand from 12 to ${k}. Count in 5s as it passes each number.` }], see.concat([{ text: 'How many minutes past is that?' }]), see[0], `${k * 5}`, { h: null, m: k * 5, where: true, start: true, lOnly: k * 5, upto: k, main: [{ cap: 'Minutes past' }] }); }
       const wh = /(?:^At ([^,?]+?),?\s*(?:where|the minute hand)|^(Quarter past \d+|Quarter to \d+|Half past \d+)\. The minute hand)/i.exec(t);
       if (wh && /minute hand/i.test(t)) {
         const ph = (wh[1] || wh[2]).trim(); let w = ttWords(ph);
@@ -10905,12 +11076,12 @@
         const hourQ = /hour hand is between/i.test(t); if (hourQ && w.h == null) return null;
         const say = { oc: 'o’clock', half: 'half past', qp: 'quarter past', qt: 'quarter to' }[w.say];
         const rule = { oc: 'At o’clock the minute hand has gone all the way round, back to the top.', half: 'At half past the minute hand has gone half way round from 12.', qp: 'At quarter past the minute hand has gone a quarter of the way round from 12.', qt: 'At quarter to the minute hand has a quarter of the way to go to 12.' }[w.say];
-        const mk = [{ text: `Take a geared clock. Start at 12 o’clock.`, pic: EMPTY({}) }, { text: `Turn the minute hand ${w.say === 'oc' ? 'all the way round' : w.say === 'half' ? 'half way round' : w.say === 'qp' ? 'a quarter of the way round' : 'three quarters of the way round'}.${w.say === 'qt' ? ' A quarter is left to 12.' : ''}` }];
+        const mk = [{ text: `Take a geared clock. Start at 12 o’clock.` }, { text: `Turn the minute hand ${w.say === 'oc' ? 'all the way round' : w.say === 'half' ? 'half way round' : w.say === 'qp' ? 'a quarter of the way round' : 'three quarters of the way round'}.${w.say === 'qt' ? ' A quarter is left to 12.' : ''}` }];
         const qtr = gn >= 2 || /quarter/i.test((window.LESSON || {}).title || '') || w.say === 'qp' || w.say === 'qt';   // K, and G1 outside the quarter lessons: no quarters
-        const see = [qtr ? { text: `Split the clock into 4 quarters. ${rule}`, pic: EMPTY({ quarters: w.say !== 'oc' }) } : { text: rule, pic: EMPTY(w.say === 'half' ? { shade: [0, 30] } : {}) }];
+        const see = [qtr ? { text: `Split the clock into 4 quarters. ${rule}` } : { text: rule }];
         see.push({ text: /Circle/i.test(t) ? 'Which number does it point to? Circle it.' : 'Which number does the minute hand point to?' });
         if (hourQ) see.push({ text: `${say[0].toUpperCase() + say.slice(1)} ${w.to || w.h}: ${w.say === 'qt' ? `it is not ${w.to} o’clock yet. The hour hand is nearly at ${w.to}` : `the hour hand has gone past ${w.h}`}. Which 2 numbers is it between?` });
-        return out('where', mk, see, { text: `${rule} Which number does it point to?`, pic: see[0].pic }, `${w.m}`);
+        return out('where', mk, see, { text: `${rule} Which number does it point to?` }, `${w.m}`, { h: w.h, m: w.m, where: true, start: true, opts: /Circle/i.test(t) ? ((/([\d\s]+)$/.exec(t) || ['', ''])[1].match(/1[0-2]|[1-9]/g) || []).map(s => ({ s })) : [], main: /Circle/i.test(t) ? [] : [{ cap: 'Minute hand on' }].concat(hourQ ? [{ cap: 'Hour hand between' }] : []) });
       }
     }
     // ---- 4. words to digital: "Write quarter to 9 in digits." "Half past 7 is 7: " "Write the digital time for quarter past 9 in the evening."
@@ -10922,28 +11093,28 @@
       if (w && ['half', 'qp', 'qt', 'past', 'to', 'oc'].includes(w.say)) {
         const { h, m: mm } = w, k = mm / 5;
         if (mm % 5) return null;
-        const mk = [{ text: `Set a geared clock to ${w.raw}.`, pic: CL(h, mm, {}) }, { text: `Turn the ${LH} back to 12. Turn it on again to where it was. Count in 5s.` }];
+        const mk = [{ text: `Set a geared clock to ${w.raw}.` }, { text: `Turn the ${LH} back to 12. Turn it on again to where it was. Count in 5s.` }];
         const see = [];
-        if (w.say === 'qt' || w.say === 'to') see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)} is before ${w.to} o’clock. The ${SH} has not reached ${w.to} yet. Which number has it gone past? That is the hour.`, pic: CL(h, mm, {}) });
-        else see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)}: the hour is ${h}.`, pic: CL(h, mm, {}) });
-        if (mm && (w.say === 'qt' || w.say === 'to')) see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)}: 60 − ${60 - mm} = ☐. These are the minutes past.`, pic: CL(h, mm, { ring: { dir: 1, n: k, ask: true } }) });
-        else if (mm) see.push({ text: `Count in 5s from 12 all the way to the ${LH}: ${fives(k)}. These are the minutes past.`, pic: CL(h, mm, { ring: { dir: 1, n: k, ask: true } }) });
+        if (w.say === 'qt' || w.say === 'to') see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)} is before ${w.to} o’clock. The ${SH} has not reached ${w.to} yet. Which number has it gone past? That is the hour.` });
+        else see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)}: the hour is ${h}.` });
+        if (mm && (w.say === 'qt' || w.say === 'to')) see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)}: 60 − ${60 - mm} = ☐. These are the minutes past.` });
+        else if (mm) see.push({ text: `Count in 5s from 12 all the way to the ${LH}: ${fives(k)}. These are the minutes past.` });
         see.push({ text: pick ? 'Write the hour, then :, then the minutes. Circle that time.' : 'Write the hour, then :, then the minutes.' });
-        const qk = { text: `${see[0].text} ${see[1] ? see[1].text : ''}`.trim(), pic: see[see.length > 1 ? 1 : 0].pic };
-        return out(pick ? 'w2d-choice' : kind, mk, see, qk, `${h}:${pad(mm)}`);
+        const qk = { text: `${see[0].text} ${see[1] ? see[1].text : ''}`.trim() };
+        return out(pick ? 'w2d-choice' : kind, mk, see, qk, `${h}:${pad(mm)}`, { h, m: mm, hands: true, opts: pick ? ttOpts(t.replace(/^.*?for .+?\.\s/i, '')) : [], main: pick ? [] : [{ cap: w.raw[0].toUpperCase() + w.raw.slice(1) }], eq: w.to ? 1 : 0 });
       }
       if ((m = /^(?:Find the minutes to\.\s*)?(\d{1,2}) minutes past (\d{1,2}) is minutes to (\d{1,2})\b/i.exec(t)) && +m[1] > 30 && +m[1] < 60 && +m[3] === ttNext(+m[2])) {
         const a = +m[1], h = +m[2];
-        const mk = [{ text: `Set a geared clock to ${a} minutes past ${h}.`, pic: CL(h, a, {}) }, { text: `Turn the ${LH} on to 12. Count the small marks it passes.` }];
-        const see = [{ text: `1 hour is 60 minutes. The ${LH} is at ${a}. Count on to 60, the 12.`, pic: CL(h, a, { arc: [a, 60] }) }, { text: `60 − ${a} = ☐. That many minutes to ${m[3]}.` }];
-        return out('past2to', mk, see, see[0], `${60 - a}`);
+        const mk = [{ text: `Set a geared clock to ${a} minutes past ${h}.` }, { text: `Turn the ${LH} on to 12. Count the small marks it passes.` }];
+        const see = [{ text: `1 hour is 60 minutes. The ${LH} is at ${a}. Count on to 60, the 12.` }, { text: `60 − ${a} = ☐. That many minutes to ${m[3]}.` }];
+        return out('past2to', mk, see, see[0], `${60 - a}`, { h, m: a, hands: true, to60: true, main: [{ cap: `Minutes to ${m[3]}` }], eq: 1 });
       }
     }
     // ---- 5. the digital clock in words: "Circle the time the digital clock shows. a) 15 minutes past 9 ..."
     if (R.dig.length === 1 && !R.clocks.length && /^Circle the time the digital clock shows/i.test(t)) {
-      const d = R.dig[0], mk = [{ text: `Read the digital clock: ${d.s}.`, pic: () => ttDigital(d.s) }, { text: `Set a geared clock to ${d.s}. Count in 5s as the ${LH} turns from 12.` }];
-      const see = [{ text: `The number before the : is the hour. The number after it is the minutes past.`, pic: () => ttDigital(d.s) }, { text: 'Find the words that say the same. Circle them.' }];
-      return out('d2w-choice', mk, see, see[0], `${d.h}:${pad(d.m)}`);
+      const d = R.dig[0], mk = [{ text: `Read the digital clock: ${d.s}.` }, { text: `Set a geared clock to ${d.s}. Count in 5s as the ${LH} turns from 12.` }];
+      const see = [{ text: `The number before the : is the hour. The number after it is the minutes past.` }, { text: 'Find the words that say the same. Circle them.' }];
+      return out('d2w-choice', mk, see, see[0], `${d.h}:${pad(d.m)}`, { h: d.h, m: d.m, hands: true, dig: d.s, opts: ttOpts(t), first: () => ttDigital(d.s) });
     }
     return null;
   } });
@@ -11628,7 +11799,7 @@
   function coDraw(G, o) {
     o = o || {}; const [x0, x1] = G.xr, [y0, y1] = G.yr, cols = x1 - x0, rows = y1 - y0;
     if (cols < 1 || rows < 1 || cols > 22 || rows > 22) return '';
-    const s = Math.max(20, Math.min(44, Math.floor(Math.min(460 / cols, 380 / rows)))), L = G.lab ? 46 : 16, T = 28, W = L + cols * s + 40, H = T + rows * s + (G.lab ? 42 : 16);
+    const s = o.s || Math.max(20, Math.min(44, Math.floor(Math.min(460 / cols, 380 / rows)))), L = o.L || (G.lab ? 46 : 16), T = o.T || 28, W = o.W || L + cols * s + 40, H = o.H || T + rows * s + (G.lab ? 42 : 16);
     const px = x => L + (x - x0) * s, py = y => T + (y1 - y) * s;
     let b = '', labs = '';
     for (let x = x0; x <= x1; x++) b += `<line x1="${px(x)}" y1="${T}" x2="${px(x)}" y2="${py(y0)}" stroke="#C9D3DE" stroke-width="1.4"/>`;
@@ -11638,28 +11809,29 @@
     if (G.lab) { const ax = x0 <= 0 && x1 >= 0 ? 0 : x0, ay = y0 <= 0 && y1 >= 0 ? 0 : y0, quad = x0 < 0 || y0 < 0;
       b += `<line x1="${L}" y1="${py(ay)}" x2="${px(x1) + 18}" y2="${py(ay)}" stroke="${BLUE}" stroke-width="3.2"/><path d="M${px(x1) + 26} ${py(ay)}l-11 -6v12z" fill="${BLUE}"/>` + txt(px(x1) + 34, py(ay) - 14, 'x', { size: 20, fill: BLUE });
       b += `<line x1="${px(ax)}" y1="${py(y0)}" x2="${px(ax)}" y2="${T - 14}" stroke="${RED}" stroke-width="3.2"/><path d="M${px(ax)} ${T - 22}l-6 11h12z" fill="${RED}"/>` + txt(px(ax) + 16, T - 16, 'y', { size: 20, fill: RED });
-      const fs = s < 28 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
+      const fs = s < 33 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
       const c0 = (o.counters || []).some(p => p[0] === 0 && p[1] === 0);   // a counter on 0: the 0 moves down and left, clear of it
       for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0), py(ay) + (x === 0 && c0 ? 24 : 18), coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
       for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8, py(y) + 1, coF(y), { size: fs, fill: RED, anchor: 'end' }));
-      if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : 16), '0', { size: fs - 2 })); }
+      if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : s < 33 ? 13 : 16), '0', { size: fs - 2 })); }
     if (o.mirror) b += o.mirror.dir === 'v' ? `<line x1="${px(o.mirror.at)}" y1="${T - 6}" x2="${px(o.mirror.at)}" y2="${py(y0) + 6}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`
       : `<line x1="${L - 6}" y1="${py(o.mirror.at)}" x2="${px(x1) + 6}" y2="${py(o.mirror.at)}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`;
     (o.shapes || []).forEach(S => { b += `<polygon points="${S.v.map(p => `${px(p[0])},${py(p[1])}`).join(' ')}" fill="${S.fill || '#9ECBE8'}" fill-opacity=".8" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>`;
       if (S.n) { const cx = S.v.reduce((t, p) => t + p[0], 0) / S.v.length, cy = S.v.reduce((t, p) => t + p[1], 0) / S.v.length; b += txt(px(cx), py(cy) + 1, S.n, { size: 20 }); }
       if (o.dots) S.v.forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="5.5" fill="${INK}"/>`; }); });
+    b += o.under || '';
     (o.arrows || []).forEach(A => { const ax = px(A.a[0]), ay = py(A.a[1]); let bx = px(A.b[0]), by = py(A.b[1]); const d = Math.hypot(bx - ax, by - ay); if (d < 1) return;
       const ux = (bx - ax) / d, uy = (by - ay) / d;
       if ((o.pts || []).some(p => p.x === A.b[0] && p.y === A.b[1])) { bx -= ux * 10; by -= uy * 10; }   // stop short of a point
       const ex = bx - ux * 12, ey = by - uy * 12;
       b += `<line x1="${ax}" y1="${ay}" x2="${ex}" y2="${ey}" stroke="${A.c}" stroke-width="5" stroke-linecap="round"/><path d="M${bx} ${by}L${ex - uy * 9} ${ey + ux * 9}L${ex + uy * 9} ${ey - ux * 9}z" fill="${A.c}"/>`; });
     (o.counters || []).forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="${Math.min(15, s * .36)}" fill="${RED}" stroke="#7A1010" stroke-width="2"/>`; });
-    b += labs;
+    b += (o.over || '') + labs;
     (o.pts || []).forEach(p => { b += coMk(px(p.x), py(p.y), p.mk, p.c);
       const lx = p.x < 0 ? -10 : 10, ly = p.y < 0 ? 26 : -11;   // left of the y-axis and below the x-axis the label sits outward, clear of the axis numbers
       if (p.n) b += `<text x="${px(p.x) + lx}" y="${py(p.y) + ly}"${p.x < 0 ? ' text-anchor="end"' : ''} font-family="Lexend,Andika,sans-serif" font-size="20" font-weight="700" fill="${p.c || CO_DOT}" stroke="#fff" stroke-width="4" paint-order="stroke">${p.n}</text>`; });
     (o.ring || []).forEach(p => { b += `<circle cx="${px(p[0])}" cy="${py(p[1])}" r="14" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
-    return svg(W, H, b);
+    return svg(W, H, b + (o.top || ''));
   }
   // a marker as the card draws it: a dot, a cross, or a small triangle, square, hexagon or star in its own color
   function coMk(x, y, mk, c) {
@@ -11687,6 +11859,237 @@
     const r = neg ? Math.max(4, ...xs.map(Math.abs), ...ys.map(Math.abs)) + 1 : 0, G = neg ? { lab: true, xr: [-r, r], yr: [-r, r] } : { lab: true, xr: [0, Math.max(6, ...xs) + 1], yr: [0, Math.max(6, ...ys) + 1] };
     return G.xr[1] - G.xr[0] > 16 || G.yr[1] - G.yr[0] > 16 ? null : G; };
   const coIn = (G, p) => p[0] >= G.xr[0] && p[0] <= G.xr[1] && p[1] >= G.yr[0] && p[1] <= G.yr[1];
+  /* One picture for every step of a coordinates problem (23 Dec): the same grid at the same place and the coordinates beside it. A step's act draws only
+     what its words do: the way across (gold) and up or down (green) with every square counted, a point marked, a coordinate written. coSay turns the
+     words of a written step into the same acts. Counters, moved shapes and flipped shapes slide while tk/motion.js plays (svg:has(.mo-x)).
+     C: G, kind, P, start, B, m, shape, mir, img, rows, caps */
+  const CO_CSS = '<style>@keyframes coSlide{from{transform:translate(var(--x),var(--y))}to{transform:translate(0px,0px)}}@keyframes coFlip{from{transform:var(--f)}to{transform:none}}svg:has(.mo-x) .coGo{animation:coSlide var(--d) linear var(--s) both}svg:has(.mo-x) .coFl{animation:coFlip var(--d) ease-in-out var(--s) both}</style>';
+  const CO_MK = `<defs>${[['coAx', GOLD], ['coAy', CO_GREEN]].map(([id, c]) => `<marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker>`).join('')}</defs>`;
+  function coScene(C, run, k) {
+    const G = C.G, [x0, x1] = G.xr, [y0, y1] = G.yr, st = { arrows: [], counts: [], cross: [], dots: [], rings: [], ghosts: [], poly: null, line: null, track: null, counters: [], eqs: [], rows: C.rows.map(r => Object.assign({}, r)), vd: false, p: null }; let T = [], cur = false;
+    const S = { st, C,
+      tour: (...b) => cur ? T.push(b) - 1 : null,
+      at: (x, y) => S.tour(['L', x, y]),
+      clear: () => { st.arrows = []; st.counts = []; st.track = null; },
+      // the axis numbers passed one by one (the count of the way across from 0)
+      axis: (ax, v) => { for (let i = 1; i <= Math.abs(v); i++) S.tour([ax === 'x' ? 'AX' : 'AY', i * Math.sign(v)]); },
+      has: (a, b) => st.arrows.some(z => z.a.join() === a.join() && z.b.join() === b.join()),
+      arrow: (a, b, o) => { o = o || {}; const h = a[1] === b[1], n = Math.abs(h ? b[0] - a[0] : b[1] - a[1]); if (!n) return; if (!S.has(a, b)) st.arrows.push({ a, b, h }); if (o.axis) S.axis('x', b[0]); else if (o.n) S.count(a, b, o.ask); },
+      // 1, 2, 3 ... beside the squares of an arrow
+      count: (a, b, ask) => { const h = a[1] === b[1], d = Math.sign(h ? b[0] - a[0] : b[1] - a[1]), n = Math.abs(h ? b[0] - a[0] : b[1] - a[1]); if (!cur) return;
+        for (let i = 1; i <= n; i++) { const c = h ? [a[0] + d * (i - .5), a[1]] : [a[0], a[1] + d * (i - .5)]; st.counts.push({ c, h, a, t: ask && i === n ? '?' : String(i), at: S.tour(['C', { c, h, a }]) }); } },
+      cross: (p, o) => { const e = st.cross.find(z => z.x === p.x && z.y === p.y), at = S.at(p.x, p.y); if (e) { if (o && o.n) { e.n = o.n; e.blue = !!o.blue; e.at2 = at; } return; } st.cross.push(Object.assign({ x: p.x, y: p.y, at }, o)); },
+      ring: (x, y) => { if (!st.rings.some(r => r.x === x && r.y === y)) st.rings.push({ x, y, at: S.at(x, y) }); else S.at(x, y); },
+      nw: (x, y, o) => { const e = st.dots.find(z => z.x === x && z.y === y); if (e) { Object.assign(e, o); S.at(x, y); return; } st.dots.push(Object.assign({ x, y, at: S.at(x, y) }, o)); },
+      row: (i, ax, o) => { const r = st.rows[i]; if (!r) return; (ax === 'x' || ax === 'y' ? [ax] : ['x', 'y']).forEach(z => { if (!r['f' + z]) { r['f' + z] = true; r['a' + z] = S.tour(['R', i, z]); } }); if (o && o.blue) r.blue = true; },
+      done: i => { const r = st.rows[i]; if (!r) return; r.fx = r.fy = r.blue = r.f = true; r.ax = r.ay = null; r.ab = S.tour(['R', i]); },
+      say: (i, t) => { const r = st.rows[i]; if (!r || r.f) return; r.f = true; r.t = t; r.ab = S.tour(['R', i]); },
+      vert: go => { if (C.shape && (go || !st.vd)) st.vd = C.shape.A.v.map(p => go ? S.at(...p) : null); },
+      eq: t => { if (!st.eqs.some(z => z.t === t)) { st.eqs.push({ t, at: null }); st.eqs[st.eqs.length - 1].at = S.tour(['E', st.eqs.length - 1]); } } };
+    for (let i = 0; i <= k; i++) { cur = i === k; st.counts = []; st.counters.forEach(c => { c.from = null; }); run(S, i, cur); }
+    // ---- draw
+    const cols = x1 - x0, rowsN = y1 - y0, s = Math.max(20, Math.min(56, Math.floor(Math.min(470 / cols, 400 / rowsN)))), L = G.lab ? 46 : 24, TT = 34, PW = st.rows.length || C.eqs ? (C.wide || 206) : 0, W0 = L + cols * s + 44, H = TT + rowsN * s + (G.lab ? 44 : 20), W = W0 + PW;
+    const px = x => L + (x - x0) * s, py = y => TT + (y1 - y) * s, f1 = v => (+v).toFixed(1), at = (i, q) => i == null || i < 0 ? q : fdpAt(i, q), ax = x0 <= 0 && x1 >= 0 ? 0 : x0, ay = y0 <= 0 && y1 >= 0 ? 0 : y0, reg = {};
+    const dl = .55, gap = T.length ? Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) / 1000 : 0;
+    const go = (g, dx, dy, up, d) => { const a = Math.abs(dx) / (Math.abs(dx) + Math.abs(dy) || 1), w = (x, y, st, du, q) => `<g class="coGo" style="--x:${x * s}px;--y:${-y * s}px;--s:${st.toFixed(2)}s;--d:${Math.max(.01, du).toFixed(2)}s">${q}</g>`; return w(dx, 0, dl + (up ? d * (1 - a) : 0), d * a, w(0, dy, dl + (up ? 0 : d * a), d * (1 - a), g)); };
+    let u = CO_MK + CO_CSS, o = '';
+    if (st.track) u += st.track.row != null ? `<line x1="${L}" y1="${py(st.track.row)}" x2="${px(x1)}" y2="${py(st.track.row)}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 6" opacity=".75"/>` : `<line x1="${px(st.track.col)}" y1="${TT}" x2="${px(st.track.col)}" y2="${py(y0)}" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 6" opacity=".75"/>`;
+    st.arrows.forEach(z => { const d = Math.sign(z.h ? z.b[0] - z.a[0] : z.b[1] - z.a[1]), e = st.cross.concat(st.dots, C.pts).some(p => p.x === z.b[0] && p.y === z.b[1]) ? 10 : 1, X = px(z.b[0]) - (z.h ? d * e : 0), Y = py(z.b[1]) + (z.h ? 0 : d * e);
+      o += `<line x1="${px(z.a[0])}" y1="${py(z.a[1])}" x2="${X}" y2="${Y}" stroke="${z.h ? GOLD : CO_GREEN}" stroke-width="5.5" marker-end="url(#${z.h ? 'coAx' : 'coAy'})"/>`; });
+    if (st.line) o += `<path d="M${st.line.map(p => `${px(p[0])} ${py(p[1])}`).join('L')}" fill="none" stroke="${BLUE}" stroke-width="4"/>`;
+    const moved = st.poly; if (moved) { const g = `<polygon points="${moved.v.map(p => `${px(p[0])},${py(p[1])}`).join(' ')}" fill="#CFE2FA" fill-opacity=".85" stroke="${BLUE}" stroke-width="4" stroke-linejoin="round"/>`, n = Math.max(1, T.length), D = (n * gap - .1).toFixed(2);
+      o += moved.flip ? `<g class="coFl" style="transform-origin:${moved.flip.dir === 'v' ? `${px(moved.flip.at)}px 0px;--f:scaleX(-1)` : `0px ${py(moved.flip.at)}px;--f:scaleY(-1)`};--s:${dl}s;--d:${D}s">${g}</g>` : go(g, -moved.d[0], -moved.d[1], moved.upFirst, +D); }
+    const halo = q => q.replace('<text ', '<text stroke="#fff" stroke-width="5" paint-order="stroke" ');
+    let top = '';
+    st.rings.forEach(r => { top += at(r.at, `<ellipse cx="${px(r.x)}" cy="${py(r.y)}" rx="15" ry="15" fill="none" stroke="${GOLD}" stroke-width="4"/>`); });
+    st.cross.forEach(p => { const X = px(p.x), Y = py(p.y), c = p.blue ? BLUE : INK; top += at(p.at, `<path d="M${X - 9} ${Y - 9}l18 18M${X + 9} ${Y - 9}l-18 18" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-dasharray="60" fill="none"/>`); if (p.n) top += at(p.at2 != null ? p.at2 : p.at, halo(txt(X + (p.x < 0 || C.lx ? -20 : 20), Y - 16, p.n, { size: 24, fill: c }))); });
+    st.dots.forEach(p => { const X = px(p.x), Y = py(p.y); top += at(p.at, `<ellipse cx="${X}" cy="${Y}" rx="${p.blue ? 9 : 8}" ry="${p.blue ? 9 : 8}" fill="${p.blue ? BLUE : '#fff'}" stroke="${BLUE}" stroke-width="3.5"/>` + (p.n ? halo(txt(X + (p.x < 0 ? -20 : 20), Y - 17, p.n, { size: 22, fill: BLUE })) : '')); });
+    // the counts of an arrow go on the side of it that has no letter and no axis number
+    const cz = s < 33 ? 17 : 20, ob = C.pts.map(p => [px(p.x), py(p.y), 8, 8]), mv = C.kind === 'move' ? 4 : 0, cat = (c, q) => [px(c.c[0]) + (c.h ? 0 : (17 + mv) * q), py(c.c[1]) - (c.h ? (16 + mv) * q : 0)], sd = {};
+    C.pts.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -17 : 17), py(p.y) + (p.y < 0 ? 19 : -18), 9, 12]); }); st.cross.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -20 : 20), py(p.y) - 16, 10, 13]); });
+    C.shapes.forEach(z => { if (z.n) ob.push([px(z.v.reduce((t, p) => t + p[0], 0) / z.v.length), py(z.v.reduce((t, p) => t + p[1], 0) / z.v.length), 9, 10]); });
+    if (G.lab) { for (let x = x0; x <= x1; x++) if (x) ob.push([px(x), py(ay) + 18, Math.max(9, s / 2 - 5), 7]); for (let y = y0; y <= y1; y++) if (y) ob.push([px(ax) - 16, py(y), 8, s / 2]); }
+    const ck = c => c.a.join() + c.h; st.counts.forEach(c => { if (sd[ck(c)]) return; const g = st.counts.filter(z => ck(z) === ck(c));
+      const bad = q => g.reduce((t, z) => { const [X, Y] = cat(z, q); return t + ob.filter(o => Math.abs(o[0] - X) < o[2] + 6 && Math.abs(o[1] - Y) < o[3] + cz * .4).length + (X > px(x1) + 30 || X < 8 || Y < 10 ? 2 : 0); }, 0); sd[ck(c)] = bad(1) <= bad(-1) ? 1 : -1; g.forEach(z => ob.push([...cat(z, sd[ck(c)]), 6, 9])); });
+    if (st.vd && C.shape) C.shape.A.v.forEach((p, i) => { top += at(st.vd[i], `<ellipse cx="${px(p[0])}" cy="${py(p[1])}" rx="7" ry="7" fill="${INK}"/>`); });
+    st.ghosts.forEach(p => { top += `<ellipse cx="${px(p.x)}" cy="${py(p.y)}" rx="10" ry="10" fill="none" stroke="#5F6B7A" stroke-width="3" stroke-dasharray="4 3"/>` + halo(txt(px(p.x) + (p.x > x1 - 2 ? -40 : 40), py(p.y) - 18, p.t, { size: 19, fill: '#5F6B7A' })); });
+    st.counts.forEach(c => { const [X, Y] = cat(c, sd[ck(c)]); top += at(c.at, halo(txt(X, Y + 1, C.kind === 'move' && +c.t > 0 && +c.t < 21 ? String.fromCharCode(0x245F + +c.t) : c.t, { size: C.kind === 'move' ? cz + 3 : cz, fill: c.h ? '#8A5A00' : CO_GREEN }))); });
+    st.counters.forEach(c => { const r = Math.min(16, s * .36), g = `<ellipse cx="${px(c.x)}" cy="${py(c.y)}" rx="${f1(r)}" ry="${f1(r)}" fill="${RED}" stroke="#7A1010" stroke-width="2"/>`, n = Math.max(1, T.length);
+      if (!c.from) { top += g; return; } const dx = c.from[0] - c.x, dy = c.from[1] - c.y; top += go(g, dx, dy, c.up, n * gap - .1); });
+    // the panel: coordinates, moves, sums
+    if (PW) { const X0 = W0 + 6, nw = Math.max(0, ...st.rows.map(r => (r.nm || '').length)), nx = nw ? Math.min(96, nw * 13 + 16) : 0, q = []; const M = X0 + (PW - 12) / 2;
+      st.rows.forEach((r, i) => { if (r.cap) q.push([32, y => txt(M, y + 16, r.cap, { size: 20, w: 600, fill: '#5F6B7A' })]);
+        q.push([C.rows.length > 4 ? 46 : 54, y => { const c = r.blue ? BLUE : INK, bh = 42; let z = '';
+          if (r.txt) { reg['R' + i] = [X0, y, PW - 12, bh]; const t = r.f ? r.t : r.txt, sz = Math.min(26, (PW - 26) / (t.length * .58)); z = `<rect x="${X0}" y="${y}" width="${PW - 12}" height="${bh}" rx="8" fill="#fff" stroke="${r.blue ? BLUE : '#8893A0'}" stroke-width="${r.blue ? 4 : 2}"/>` + txt(M, y + 22, t, { size: f1(sz), fill: c }); return r.blue || r.f ? at(r.ab, z) : z; }
+          const x = X0 + nx, w = PW - 12 - nx, a = x + w * .3, b = x + w * .72; reg['R' + i] = [X0, y - 2, PW - 12, bh + 4]; reg['R' + i + 'x'] = [a - w * .2, y + 2, w * .4, bh - 4]; reg['R' + i + 'y'] = [b - w * .2, y + 2, w * .4, bh - 4];
+          const cell = (cx, v, f, tt) => f ? at(tt, txt(f1(cx), y + 22, v, { size: 28, fill: c })) : `<rect x="${f1(cx - 19)}" y="${y + 4}" width="38" height="34" rx="5" fill="#fff" stroke="#8893A0" stroke-width="2.4"/>` + txt(f1(cx), y + 22, '?', { size: 22, fill: '#5F6B7A' });
+          z = (r.nm ? txt(X0 + nx / 2 - 4, y + 22, r.nm, { size: Math.min(25, 84 / (r.nm.length * .58)), fill: c }) : '') + txt(f1(x + 5), y + 21, '(', { size: 32, fill: c }) + txt(f1(x + w * .51), y + 26, ',', { size: 28, fill: c }) + txt(f1(x + w - 5), y + 21, ')', { size: 32, fill: c }) + cell(a, coF(r.x), r.fx, r.ax) + cell(b, coF(r.y), r.fy, r.ay);
+          if (r.blue) z = `<rect x="${X0 - 2}" y="${y - 2}" width="${PW - 8}" height="${bh + 4}" rx="8" fill="#fff" stroke="${BLUE}" stroke-width="3.5"/>` + z;
+          return r.blue ? at(r.ab, z) : z; }]); });
+      st.eqs.forEach((e, i) => q.push([38, y => { reg['E' + i] = [X0, y, PW - 12, 34]; return at(e.at, txt(M, y + 18, e.t, { size: f1(Math.min(25, (PW - 14) / (e.t.length * .57))) })); }]));
+      const hh = q.reduce((a, r) => a + r[0], 0), need = C.ph ? Math.max(C.ph, hh) : hh; let y = Math.max(2, (H - need) / 2); q.forEach(r => { top += r[1](Math.round(y)); y += r[0]; }); }
+    T.forEach((bs, i) => bs.forEach(b => { let z = null; const t = b[0];
+      if (t === 'L') z = [px(b[1]) - 17, py(b[2]) - 17, 34, 34]; else if (t === 'AX') z = [px(b[1]) - 14, py(ay) + 5, 28, 26]; else if (t === 'AY') z = [px(ax) - 34, py(b[1]) - 13, 28, 26];
+      else if (t === 'C') { const [X, Y] = cat(b[1], sd[ck(b[1])]); z = [X - 12, Y - 13, 24, 26]; } else if (t === 'R') z = reg['R' + b[1] + (b[2] || '')]; else if (t === 'E') z = reg['E' + b[1]];
+      else if (t === 'B') z = [Math.min(px(b[1]), px(b[3])) - 14, Math.min(py(b[2]), py(b[4])) - 14, Math.abs(px(b[3]) - px(b[1])) + 28, Math.abs(py(b[4]) - py(b[2])) + 28];
+      if (z) top += fdpG(i, ...z.map(v => +f1(v))); }));
+    return coDraw(G, { s, L, T: TT, W, H, pts: C.pts, shapes: C.shapes, mirror: C.mir, under: u, over: o, top });
+  }
+  // two number lines for a move with big numbers: x, then y (no grid holds them)
+  function coBig(C, run, k) {
+    let cur = false; const sh = [{}, {}], T = []; let fin = null; const S = { big: true, C, line: i => { if (!sh[i].on) { sh[i].on = true; } }, ans: i => { sh[i].on = true; sh[i].v = true; }, st: {}, fin: () => { fin = true; }, tour: b => cur ? T.push(b) - 1 : null };
+    for (let i = 0; i <= k; i++) { cur = i === k; run(S, i, cur); }
+    const W = 620; let b = defs; const reg = [];
+    [['x', C.start.x, C.d[0], GOLD], ['y', C.start.y, C.d[1], CO_GREEN]].forEach(([l, v, d, c], i) => { const y = 96 + i * 150, e = v + d, lo = Math.min(v, e), hi = Math.max(v, e), pd = Math.max(1, Math.round((hi - lo) / 5)), X = n => 70 + (n - lo + pd) / (hi - lo + 2 * pd) * 510, a = X(v), z = X(e); reg[i] = [z - 34, y + 14, 68, 42]; reg[i + 2] = [a - 34, y + 14, 68, 42];
+      b += txt(26, y, l, { size: 30, fill: c }) + `<line x1="54" y1="${y}" x2="600" y2="${y}" stroke="${INK}" stroke-width="3"/><line x1="${a}" y1="${y - 10}" x2="${a}" y2="${y + 10}" stroke="${INK}" stroke-width="3"/>` + txt(a, y + 34, coF(v), { size: 28 });
+      if (d && sh[i].on) { b += `<path d="M${a} ${y - 6}Q${(a + z) / 2} ${y - 90} ${z} ${y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((a + z) / 2, y - 66, `${d > 0 ? '+' : '−'}${Math.abs(d)}`, { size: 26 });
+        b += `<line x1="${z}" y1="${y - 10}" x2="${z}" y2="${y + 10}" stroke="${INK}" stroke-width="3"/>` + (sh[i].v ? txt(z, y + 34, coF(e), { size: 28, fill: fin ? BLUE : INK }) : `<rect x="${z - 22}" y="${y + 16}" width="44" height="36" rx="5" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(z, y + 35, '?', { size: 24 })); } });
+    if (fin) b += `<rect x="200" y="308" width="220" height="56" rx="10" fill="#fff" stroke="${BLUE}" stroke-width="4"/>` + txt(310, 337, coP(C.start.x + C.d[0], C.start.y + C.d[1]), { size: 32, fill: BLUE });
+    T.forEach((q, i) => { b += fdpG(i, ...reg[q]); });
+    return svg(W, 372, b);
+  }
+  // the act of a written step, from its words
+  function coSay(S, C, x, fin) {
+    x = x.replace(/\u00a0/g, ' ').replace(/^(?:Subtract|Answer|Add)[:.]?\s*(?=[A-Z(−\d])/, ''); const st = S.st, has = v => new RegExp(`(?<![\\d−])${coF(v)}(?!\\d)`).test(x), pr = [...x.matchAll(/\((−?\d+), (−?\d+)\)/g)].map(z => [coNum(z[1]), coNum(z[2])]), O = [0, 0];
+    const K = C.kind;
+    if (fin) st.rings = [];
+    if (S.big) { const e = /(\d+) ([+−]) (\d+) = (\d+)/.exec(x); if (fin) { S.ans(0); S.ans(1); S.fin(); S.tour(0); S.tour(1); } else if (e) S.ans(/x-coord|left|right/i.test(x) ? 0 : 1); else { S.tour(2); S.tour(3); } return; }
+    const goX = p => S.arrow(O, [p.x, 0], { axis: true }), goY = p => S.arrow([p.x, 0], [p.x, p.y], { n: true });
+    if (K === 'read') {
+      const P = C.P, R = p => P.indexOf(p);
+      if (fin) { S.clear(); P.forEach((p, i) => { S.at(p.x, p.y); S.done(i); }); return; }
+      if (/each time/i.test(x)) { S.at(0, 0); S.tour(['B', 0, 0, C.G.xr[1], 0]); S.tour(['B', 0, 0, 0, C.G.yr[1]]); if (/middle of the shape/.test(x)) P.forEach(p => S.at(p.x, p.y)); return; }
+      let q = /have the same ([xy])|same ([xy])/i.exec(x);
+      if (q) { S.clear(); for (const z of x.matchAll(/([A-Z]) and ([A-Z]) have the same ([xy])/g)) { const a = P.find(p => p.n === z[1]), b = P.find(p => p.n === z[2]); if (a && b) S.tour(['B', a.x, a.y, b.x, b.y]); } return; }
+      if (/^0 is a number/.test(x)) { S.tour(['R', 0, st.p && st.p.x === 0 ? 'x' : 'y']); return; }
+      let fresh = false; x.split(/(?<=\.)\s+(?=[A-Z][a-z]*: )/).forEach(g => { const nums = [...g.matchAll(/(?<![\d−])−?\d+/g)].map(z => coNum(z[0])), hs = v => new RegExp(`(?<![\\d−])${coF(v)}(?!\\d)`).test(g);
+        let p = P.find(z => z.n && new RegExp(`(?:^|\\s)${z.n}(?=[:.,\\s]|$)`).test(g) && !(z.n === 'A' && /^A (?!is)[a-z]/.test(g))) || P.find(z => z.k && z.k !== 'vertex' && new RegExp(`\\b${z.k}\\b`, 'i').test(g)) || (P.length === 1 ? P[0] : null);
+        if (!p) p = P.find(z => nums.slice(-2).join() === [Math.abs(z.x), Math.abs(z.y)].join()) || st.p || P[0];
+        if (st.p !== p) { if (!fresh) { S.clear(); st.rings = []; } fresh = true; st.p = p; if (p.k) S.ring(p.x, p.y); }
+        if (/^Start at 0\.$/.test(g)) { S.at(0, 0); return; }
+        const neg = /^[A-Z]: start/.test(g), X = /across|\bleft\b|(?<!top )\bright\b(?! (?:under|above))|x-coordinate|x is/i.test(g) && !/^Then go (?:up|down)/.test(g), Y = /\b(?:up|down)\b|y-coordinate/i.test(g);
+        if (X) { if (p.x && !S.has(O, [p.x, 0])) goX(p); else if (p.x) S.tour(['AX', p.x]); else S.at(0, 0); if (hs(p.x) || !p.x || neg) S.row(R(p), 'x'); }
+        if (Y) { if (p.x && !S.has(O, [p.x, 0]) && !X) S.arrow(O, [p.x, 0]); if (p.y && !S.has([p.x, 0], [p.x, p.y])) goY(p); if (hs(p.y) || !p.y || neg) S.row(R(p), 'y'); } });
+      return; }
+    if (K === 'plot') {
+      const P = C.P, own = (a, b) => P.find(p => p.x === a && p.y === b);
+      if (/^Join/.test(x)) { S.clear(); P.forEach(p => S.cross(p)); st.line = P.map(p => [p.x, p.y]); return; }
+      if (fin) { S.clear(); const l = /mark ([A-Z]) (?:with|on)/.exec(x), jn = !!st.line; P.forEach(p => S.cross(p, jn && !p.n ? { blue: true } : { n: p.n || (l && P.length === 1 ? l[1] : ''), blue: true })); const nx = /Next is \((−?\d+), (−?\d+)\)/.exec(x); if (nx) { const e = [coNum(nx[1]), coNum(nx[2])]; if (coIn(C.G, e)) S.nw(e[0], e[1], { blue: true, n: '' }); } P.forEach((p, i) => S.tour(['R', i])); return; }
+      if (/^Do the same/.test(x)) { S.clear(); pr.forEach(a => { const p = own(...a); if (p) S.cross(p); }); return; }
+      let fresh = false; const ix = [...x.matchAll(/(?:[A-Z] )?\(−?\d+, −?\d+\):/g)].map(z => z.index), sg = ix.length ? ix.map((a, i) => x.slice(a, ix[i + 1])) : [x];
+      sg.forEach(g => { const c = /\((−?\d+), (−?\d+)\)/.exec(g), p = (c && own(coNum(c[1]), coNum(c[2]))) || st.p || P[0]; if (st.p !== p) { if (!fresh) S.clear(); fresh = true; st.p = p; S.tour(['R', P.indexOf(p)]); } const b = c ? g.slice(g.indexOf(')') + 1) : g;
+        if (/\d+ (?:across|left|right)\b/.test(b) && p.x && !S.has(O, [p.x, 0])) goX(p); else if (!p.x && /x-coordinate is 0|x is 0|0 across/.test(b)) S.at(0, 0); else if (!p.y && /y-coordinate is 0|0 up/.test(b)) S.at(p.x, 0);
+        if (p.y && /\d+ (?:up|down)\b/.test(b) && !S.has([p.x, 0], [p.x, p.y])) goY(p);
+        if (/Mark a cross/.test(b)) S.cross(p); });
+      return; }
+    const a = C.start ? [C.start.x, C.start.y] : null, clean = x.replace(/There is no move[^.]*\.?|Any squares[^?]*\? No\.?/gi, '');
+    if (K === 'move' || K === 'mark') {
+      const d = C.d, mid = C.upFirst ? [a[0], a[1] + d[1]] : [a[0] + d[0], a[1]], e = [a[0] + d[0], a[1] + d[1]], NR = st.rows.length - 1;
+      if (fin) { st.counts = []; S.nw(e[0], e[1], { blue: true }); S.done(NR); return; }
+      if (/^(?:Find|Start)/.test(x)) { S.at(...a); if (NR > 0) S.row(0); }
+      const eq = /(−?\d+) ([+−]) (−?\d+) = (−?\d+)/.exec(x), hz = /\b(?:right|left)\b/i.test(clean) && !/does not change/.test(clean.replace(/[^.]*changes[^.]*\./, '')) || /x-coordinate:/.test(clean), vt = /\b(?:up|down)\b/i.test(clean.replace(/\d+ up\b(?=\.)/, '')) || /y-coordinate:/.test(clean);
+      const act = /change|count|= /i.test(x) && !/does not change/.test(x), H = () => { if (d[0] && !S.has(C.upFirst ? mid : a, C.upFirst ? e : mid)) S.arrow(C.upFirst ? mid : a, C.upFirst ? e : mid, { n: true }); }, V = () => { if (d[1] && !S.has(C.upFirst ? a : mid, C.upFirst ? mid : e)) S.arrow(C.upFirst ? a : mid, C.upFirst ? mid : e, { n: true }); };
+      if (act && !/^Find/.test(x)) { if (/^Count the jumps/.test(x)) S.count(a, d[0] ? mid : e); else { if (hz && d[0]) H(); if (vt && d[1]) V(); if (!hz && !vt && eq) { if (d[0]) H(); else V(); } } }
+      if (eq) { const X = hz && d[0] ? true : vt && d[1] ? false : !!d[0]; S.eq(`${X ? 'x' : 'y'}: ${eq[0]}`); S.row(NR, X ? 'x' : 'y'); }
+      const q = /\b([xy])(?:-coordinate)? stays (−?\d+)/.exec(x), q2 = /The (−?\d+) stays the same/.exec(x);
+      if (q) { S.eq(`${q[1]} stays ${q[2]}`); S.row(NR, q[1]); } else if (q2) { const X = !d[0]; S.eq(`${X ? 'x' : 'y'} stays ${q2[1]}`); S.row(NR, X ? 'x' : 'y'); }
+      return; }
+    if (K === 'describe') {
+      const b = [C.B.x, C.B.y], c = [b[0], a[1]], dx = b[0] - a[0], dy = b[1] - a[1], w1 = v => `${Math.abs(v)} square${Math.abs(v) === 1 ? '' : 's'}`, hi = 0, vi = dx ? 1 : 0;
+      if (fin) { st.counts = []; if (dx) { S.arrow(a, c); S.say(hi, `${w1(dx)} ${dx > 0 ? 'right' : 'left'}`); } if (dy) { S.arrow(dx ? c : a, b); S.say(vi, `${w1(dy)} ${dy > 0 ? 'up' : 'down'}`); } st.rows.forEach((r, i) => { r.blue = true; r.ab = S.tour(['R', i]); }); return; }
+      if (/^Pick/.test(x)) { S.ring(...a); S.ring(...b); return; }
+      if (/Any squares right or left|^Start at [A-Z]\. Do not count/.test(x)) { S.at(...a); if (!/until/.test(x)) return; }
+      if (pr.length === 2) { S.at(...a); S.at(...b); return; }
+      let hz = dx && /\b(?:right|left)\b(?! (?:under|above))/.test(clean), vt = dy && /\b(?:up|down)\b/.test(clean); if (!hz && !vt && /jump|until|reach/i.test(x)) { if (st.last === 'v' || !dx) vt = true; else hz = true; }
+      if (hz && vt && /^Then/.test(x)) hz = false;
+      const one = (f, t, v, i, w) => { const seen = S.has(f, t); if (!seen) S.arrow(f, t); if (has(Math.abs(v))) { S.count(f, t); S.say(i, `${w1(v)} ${w}`); } else if (!seen) S.at(...t); };
+      if (/^Start at/.test(x)) S.at(...a);
+      if (hz) { st.last = 'h'; one(a, c, dx, hi, dx > 0 ? 'right' : 'left'); }
+      if (vt) { st.last = 'v'; one(dx ? c : a, b, dy, vi, dy > 0 ? 'up' : 'down'); }
+      return; }
+    const V = C.shape ? C.shape.A.v : [], N = C.nv || [];
+    const rowsFin = () => { if (st.rows.length) st.rows.forEach((r, i) => S.done(i)); };
+    if (K === 'shape' || K === 'shape-co') {
+      const d = C.d, lo = C.lo, up = C.upFirst, m1 = p => up ? [p[0], p[1] + d[1]] : [p[0] + d[0], p[1]], e = p => [p[0] + d[0], p[1] + d[1]];
+      if (fin) { st.counts = []; st.arrows = []; S.vert(); st.poly = { v: N, d, upFirst: up }; V.forEach((p, i) => S.at(...N[i])); rowsFin(); return; }
+      if (/^Put a dot|^Each vertex/.test(x)) { S.vert(true); return; }
+      const part = (p, h, n) => { const f = h === !up ? p : m1(p), t = h === !up ? m1(p) : e(p); if (f.join() !== t.join()) S.arrow(f, t, { n }); };
+      if (/^Move one/.test(x)) { S.ring(...lo); part(lo, !up, true); part(lo, up, true); S.nw(...e(lo)); return; }
+      if (/^Do the same/.test(x)) { V.forEach(p => { part(p, !up); part(p, up); S.nw(...e(p)); }); return; }
+      const z = /each ([xy])-coordinate/i.exec(x); if (!z) return; const X = z[1] === 'x';
+      if (/stays the same/.test(x)) { S.eq(`each ${z[1]} stays the same`); return; }
+      V.forEach(p => part(p, X, p === lo)); 
+      const L = [...x.matchAll(/(−?\d+ [+−] \d+)(?=\.|$)/g)].map(q => q[1]); const n2 = L.slice(0, 2).join('').length > 12 ? 1 : 2; for (let i = 0; i < L.length; i += n2) S.eq(`${z[1]}: ${L.slice(i, i + n2).join(',  ')}`);
+      return; }
+    const M = C.mir, foot = p => M.dir === 'v' ? [M.at, p[1]] : [p[0], M.at], im = p => M.dir === 'v' ? [2 * M.at - p[0], p[1]] : [p[0], 2 * M.at - p[1]];
+    if (K === 'reflect') {
+      const e = im(a), NR = st.rows.length - 1;
+      if (fin) { st.counts = []; S.nw(e[0], e[1], { blue: true, n: C.tail || '' }); S.done(NR); return; }
+      if (/^Count the squares from/.test(x)) { S.at(...a); if (pr.length) S.row(0); S.arrow(a, foot(a), { n: true }); return; }
+      if (/^Count \d/.test(x)) { S.arrow(foot(a), e, { n: true }); return; }
+      const q = /\b([xy]) stays (−?\d+)/.exec(x); if (q) { S.eq(`${q[1]} stays ${q[2]}`); S.row(NR, q[1]); if (/changes sign/.test(x)) S.eq(`${q[1] === 'x' ? 'y' : 'x'} changes sign`); }
+      return; }
+    if (K === 'reflect-shape') {
+      S.vert();
+      if (fin) { st.counts = []; st.arrows = []; st.poly = { v: N, flip: M }; N.forEach(p => S.at(...p)); rowsFin(); return; }
+      if (/on the line/.test(x)) { V.filter(p => foot(p).join() === p.join()).forEach(p => S.nw(...p)); return; }
+      if (/^Each new vertex/.test(x)) { st.arrows = []; V.forEach(p => { const e = im(p); S.tour(['B', p[0], p[1], e[0], e[1]]); }); return; }
+      S.clear(); pr.forEach((p, i) => { S.at(...p); S.arrow(p, foot(p), { n: !i }); S.arrow(foot(p), im(p), { n: !i }); }); pr.forEach(p => S.nw(...im(p))); }
+  }
+  // the act of a Make it or See it step: what the words do, and no coordinate that the child writes (the last count is a ? then)
+  function coLook(S, C, stage, i, x) {
+    const st = S.st, K = C.kind, mk = stage === 'make', O = [0, 0], a = C.start && [C.start.x, C.start.y], fr = p => ({ x: p[0], y: p[1] });
+    const rows = () => { if (st.rows.length) st.rows.forEach((r, j) => { if (!r.f && !(r.fx && r.fy)) S.tour(['R', j]); }); };
+    if (S.big) { if (mk) { if (!i) { S.tour(2); S.tour(3); } else { S.line(0); S.line(1); } } else if (!i) { S.tour(2); S.tour(3); } else if (i === C.n - 1) { S.line(0); S.line(1); S.tour(0); S.tour(1); } else { if (/x-coordinate/.test(x)) S.line(0); if (/y-coordinate/.test(x)) S.line(1); } return; }
+    if (K === 'read' || K === 'plot') {
+      const ask = K === 'read', P = C.P, f = P.find(p => p.x && p.y), f0 = f || P[0], X = (p, n) => S.arrow(O, [p.x, 0], { axis: n }), Y = (p, n) => S.arrow([p.x, 0], [p.x, p.y], { n, ask });
+      if (mk) { if (!i) { X(f0, true); Y(f0, true); st.counters = [{ x: f0.x, y: f0.y, from: O }]; return; } X(f0); Y(f0); if (f0.x) S.tour(['B', 0, 0, f0.x, 0]); if (f0.y) S.tour(['B', f0.x, 0, f0.x, f0.y]);
+        const g = /not the same point as \((−?\d+), (−?\d+)\)/.exec(x); if (g) { const e = [coNum(g[1]), coNum(g[2])]; if (coIn(C.G, e)) st.ghosts.push({ x: e[0], y: e[1], t: coP(...e) }); } return; }
+      const on = p => { S.clear(); st.p = p; if (K === 'plot') S.tour(['R', P.indexOf(p)]); if (p.x) X(p, true); if (p.y) Y(p, true); };
+      if (/is on the y-axis|the x-coordinate is 0\./.test(x)) { on(P.find(p => !p.x)); return; }
+      if (/is on the x-axis|The y-coordinate is 0\./.test(x)) { on(P.find(p => !p.y)); return; }
+      if (/[Ss]tart at 0/.test(x)) { if (f0.k) S.ring(f0.x, f0.y); if (C.quick) on(f0); else { if (K === 'plot') S.tour(['R', P.indexOf(f0)]); X(f0, true); } st.p = f0; return; }
+      if (/^(?:Then|From there)/.test(x)) { if (/dashed/.test(x)) st.track = { col: f0.x }; Y(f0, true); if (/Do the same/.test(x)) P.filter(p => p !== f0 && p.x && p.y).forEach(p => K === 'plot' ? S.tour(['R', P.indexOf(p)]) : S.at(p.x, p.y)); return; }
+      if (/^Mark/.test(x)) { if (st.p) S.cross(st.p, { n: st.p.n }); P.forEach((p, j) => { if (p !== st.p) S.tour(['R', j]); }); return; }
+      rows(); return; }
+    const d = C.d, up = C.upFirst, hv = (p, one) => { const q = up ? [p[0], p[1] + d[1]] : [p[0] + d[0], p[1]], e = [p[0] + d[0], p[1] + d[1]]; return [[p, q], [q, e]].filter(z => z[0].join() !== z[1].join()); };
+    if (K === 'move' || K === 'mark') {
+      const L = hv(a), e = [a[0] + d[0], a[1] + d[1]];
+      if (mk) { L.forEach(z => S.arrow(z[0], z[1], { n: true })); st.counters = [{ x: e[0], y: e[1], from: i ? null : a, up }]; if (i) S.at(...e); return; }
+      if (K === 'mark') { if (/^Start/.test(x)) { S.ring(...a); st.track = d[0] && !up ? { row: a[1] } : { col: a[0] }; S.arrow(L[0][0], L[0][1], { n: true }); } else if (/^From there/.test(x)) S.arrow(L[1][0], L[1][1], { n: true }); else S.at(...e); return; }
+      if (/^(?:Find|Start)/.test(x)) { S.ring(...a); if (!C.quick) return; }
+      if (/^There is no move right/.test(x)) { S.eq('x stays the same'); return; } if (/^There is no move up/.test(x)) { S.eq('y stays the same'); return; }
+      [['x', d[0]], ['y', d[1]]].forEach(([c, v]) => { if (v && new RegExp(`${c}-coordinate`).test(x) && !/^Find/.test(x)) { const h = c === 'x', z = L.find(q => (q[0][1] === q[1][1]) === h); S.arrow(z[0], z[1], { n: true }); const m = new RegExp(`${c}-coordinate: (−?\\d+ [+−] \\d+)`).exec(x); S.eq(m ? `${c}: ${m[1]} = ?` : `${c}: ${v > 0 ? 'add' : 'take away'} ${Math.abs(v)}`); } });
+      if (/^(?:Write|Mark)/.test(x)) { if (/^Mark/.test(x)) S.at(...e); rows(); }
+      return; }
+    if (K === 'describe') {
+      const b = [C.B.x, C.B.y], c = [b[0], a[1]], hs = c.join() !== a.join(), vs = c.join() !== b.join(), H = n => { if (hs) S.arrow(a, c, { n, ask: true }); }, V = n => { if (vs) S.arrow(c, b, { n, ask: true }); };
+      if (mk) { H(true); V(true); st.counters = [{ x: b[0], y: b[1], from: i ? null : a }]; if (i) rows(); return; }
+      if (/^Pick/.test(x)) { S.ring(...a); S.ring(...b); return; }
+      if (/^Write/.test(x)) { rows(); return; }
+      if (/does not change/.test(x)) { S.at(...a); return; }
+      if (/^(?:Then|Up)/.test(x) || !hs) { if (!hs) S.ring(...a); V(true); } else { S.ring(...a); H(true); }
+      return; }
+    const v = C.shape ? C.shape.A.v : [], lo = C.lo;
+    if (K === 'shape' || K === 'shape-co') {
+      const e = p => [p[0] + d[0], p[1] + d[1]];
+      if (mk) { if (i) hv(lo).forEach(z => S.arrow(z[0], z[1], { n: true })); st.counters = v.map(p => i ? { x: e(p)[0], y: e(p)[1], from: p, up } : fr(p)); if (!i) v.forEach(p => S.at(...p)); return; }
+      if (/^(?:Put a dot|The vertices)/.test(x)) { S.vert(true); return; }
+      S.vert();
+      if (/^Move one/.test(x)) { const tr = hv(lo); S.ring(...lo); st.track = !up && d[0] ? { row: lo[1] } : { col: lo[0] }; tr.forEach(z => S.arrow(z[0], z[1], { n: true })); S.nw(...e(lo)); return; }
+      if (/^Do the same/.test(x)) { v.forEach(p => { if (p !== lo) S.at(...p); hv(p).forEach(z => S.arrow(z[0], z[1])); }); return; }
+      if (/^Join/.test(x)) { v.forEach((p, j) => { const q = e(p), r = e(v[(j + 1) % v.length]); S.tour(['B', q[0], q[1], r[0], r[1]]); }); return; }
+      const z = /each ([xy])-coordinate/.exec(x); if (z) { if (/stays the same/.test(x)) S.eq(`each ${z[1]} stays the same`); else { const h = z[1] === 'x', q = h ? d[0] : d[1]; v.forEach(p => { const g = hv(p).find(w => (w[0][1] === w[1][1]) === h); S.arrow(g[0], g[1], { n: p === lo }); }); S.eq(`each ${z[1]}: ${q > 0 ? 'add' : 'take away'} ${Math.abs(q)}`); } return; }
+      rows(); return; }
+    const M = C.mir, foot = p => M.dir === 'v' ? [M.at, p[1]] : [p[0], M.at], im = p => M.dir === 'v' ? [2 * M.at - p[0], p[1]] : [p[0], 2 * M.at - p[1]], pts = K === 'reflect' ? [a] : v, p0 = K === 'reflect' ? a : C.p0, A = (p, n) => { S.arrow(p, foot(p), { n }); S.arrow(foot(p), im(p), { n }); };
+    if (K === 'reflect-shape') S.vert();
+    if (mk) { st.counters = pts.map(fr); if (!i) { const y = C.G; pts.forEach(p => S.at(...p)); S.tour(M.dir === 'v' ? ['B', M.at, y.yr[0], M.at, y.yr[1]] : ['B', y.xr[0], M.at, y.xr[1], M.at]); } else { pts.forEach(p => A(p, p === p0)); pts.forEach(p => { const e = im(p); if (e.join() !== p.join()) st.counters.push(fr(e)); }); } return; }
+    if (/^Count the squares from/.test(x)) { if (K !== 'reflect') S.ring(...p0); S.arrow(p0, foot(p0), { n: true }); return; }
+    if (/^Count the same/.test(x)) { S.arrow(foot(p0), im(p0), { n: true }); if (K !== 'reflect') S.nw(...im(p0)); return; }
+    if (/^Do the same/.test(x)) { v.forEach(p => { if (p !== p0) S.at(...p); A(p); }); return; }
+    if (/^Join/.test(x)) { v.forEach((p, j) => { const q = im(p), r = im(v[(j + 1) % v.length]); S.tour(['B', q[0], q[1], r[0], r[1]]); }); return; }
+    if (K === 'reflect') S.at(...im(a)); rows();
+  }
   const CO_SH = { triangle: 3, rectangle: 4, square: 4 };
   T.push({ id: 'coordinates', match(t, ctx) {
     ctx = ctx || {};
@@ -11917,8 +12320,22 @@
       qk = see[0];
     } else return null;
     if (see.some(s => /undefined|NaN/.test(s.text) || /^So\b/.test(s.text)) || make.some(s => /undefined|NaN/.test(s.text))) return null;
-    if (quick) return { type: 'coordinates', kind, make: [], see: [qk || see[0]] };
-    return { type: 'coordinates', kind, make, see };
+    const mk = quick ? [] : make, sl = quick ? [qk || see[0]] : see, big = !G && given && kind === 'move';
+    if (G || big) {   // every step draws the same grid from its own words (coScene, coBig)
+      const h = m && Array.isArray(m[0]) && m.find(z => D[z[1]]), d = h ? [m.reduce((s, z) => s + D[z[1]][0] * z[0], 0), m.reduce((s, z) => s + D[z[1]][1] * z[0], 0)] : [0, 0], A = shape && shape.A.v, two = kind === 'describe', XY = (p, nm, on, cap) => ({ x: p[0], y: p[1], nm, fx: on, fy: on, cap });
+      const flip = p => mir.dir === 'v' ? [2 * mir.at - p[0], p[1]] : [p[0], 2 * mir.at - p[1]], nv = !A || two ? [] : mir ? A.map(flip) : A.map(p => [p[0] + d[0], p[1] + d[1]]), off = p => mir.dir === 'v' ? Math.abs(p[0] - mir.at) : Math.abs(p[1] - mir.at);
+      const C = { kind, G, P, start, B, d, shape, mir: mir || null, tail, nv, quick, n: sl.length, upFirst: !!(h && D[m[0][1]][1] && m[1]), eqs: kind === 'move' || kind === 'mark' && given || kind === 'shape' && !!G.lab || kind === 'shape-co' || kind === 'reflect',
+        lo: A && A.slice().sort((p, q) => p[1] - q[1] || p[0] - q[0])[0], p0: A && mir && A.filter(off).sort((p, q) => off(p) - off(q))[0],
+        pts: kind === 'plot' || vshape ? [] : given && start ? [start, two ? B : null].filter(Boolean).map(p => ({ x: p.x, y: p.y, n: p.n || '', mk: p.mk })) : ptsAll, shapes: vshape ? [vshape] : A ? (two ? [shape.A, Object.assign({ fill: '#F6C38B' }, shape.B)] : [shape.A]) : [] };
+      C.lx = tail === 'join' && P.length > 1 && P[1].y > P[0].y;   // letters on the left of a line that goes up
+      C.rows = kind === 'read' ? P.map(p => XY([p.x, p.y], p.n || '', false, p.k && p.k !== 'vertex' ? cap(p.k) : '')) : kind === 'plot' ? P.map(p => XY([p.x, p.y], p.n, true))
+        : kind === 'move' || kind === 'mark' && given ? [XY([start.x, start.y], start.n || '', given, 'Start'), XY([start.x + d[0], start.y + d[1]], '', false, 'New point')] : kind === 'reflect' ? [XY([start.x, start.y], start.n, false, 'Point'), XY(flip([start.x, start.y]), tail, false, 'Image')]
+        : two ? [start.x !== B.x, start.y !== B.y].filter(Boolean).map(() => ({ txt: '? squares' })) : A && tail === 'write' ? nv.map((p, i) => XY(p, '', false, i ? '' : 'New vertices')) : [];
+      const draw = big ? coBig : coScene, look = (st, X) => (S, i) => coLook(S, C, st, i, X[i].text);
+      mk.forEach((x, i) => { x.pic = () => draw(C, look('make', mk), i); });
+      sl.forEach((x, i) => { x.pic = () => draw(C, look('see', sl), i); x.always = 'all'; x.write = (said, now, o) => draw(C, (S, j) => coSay(S, C, String(o.all[j]), j === o.k && !!o.last), o.k); });
+    }
+    return { type: 'coordinates', kind, make: mk, see: sl };
   } });
 
   /* ---------------------------------------------------------------- add-sub-fractions: add and subtract fractions (G2-G5)
