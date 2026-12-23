@@ -37,7 +37,7 @@
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
-[data-mg-red] .mg-a{color:#c62828}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+[data-mg-red] .mg-a{color:#c62828}section[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -957,18 +957,19 @@
     const k = key20(t); return k ? textIdx.get(k) || '' : '';
   }
   const sameText = (a, b) => { a = key20(a); b = key20(b); if (!a || !b) return true; const n = Math.min(a.length, b.length, 16); return a.slice(0, n) === b.slice(0, n); };
+  const plain = a => String(a || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');   // a warm-up answer is kept as HTML
   function sheetAns(prob) {
     const q = prob.getAttribute('data-q') || '', m = q.match(/^([a-z]+)-(\d+)$/), toc = (window.AwsajNav && window.AwsajNav.toc) || [];
     if (m && m[1] === 'hw') return String(((L.guideProblems || {})[q] || {}).pans || '');   // Homework (homework.js): the paper's own answer
     const words = prompt(prob);
-    if (m && m[1] === 'warm' && Array.isArray(L.warm4) && L.warm4[+m[2]]) return String(L.warm4[+m[2]].a || '');
+    if (m && m[1] === 'warm' && Array.isArray(L.warm4) && L.warm4[+m[2]]) return plain(L.warm4[+m[2]].a);
     let it = null;
     toc.forEach(pt => pt.items.forEach(x => { if (!it && x.key && x.key === q) it = x; }));
     if (!it && !m) {                         // older sheets: one data-q for the whole part ("warm"): the n-th box
       const same = [...prob.ownerDocument.querySelectorAll(`[data-q="${q}"]`)], n = same.indexOf(prob);
       const items = []; toc.forEach(pt => pt.items.forEach(x => { if (x.key === q) items.push(x); }));
       it = items[n] || null;
-      if (q === 'warm' && Array.isArray(L.warm4) && L.warm4[n]) return String(L.warm4[n].a || '');
+      if (q === 'warm' && Array.isArray(L.warm4) && L.warm4[n]) return plain(L.warm4[n].a);
     }
     if (it && it.slide != null) {
       const a = it.pick != null ? cellAns(it.slide, it.pick) : clean(textOf(slides[it.slide] && slides[it.slide].querySelector('.answer')));
@@ -1161,6 +1162,50 @@
     });
   }
   const cache = new WeakMap();
+  // the words or numbers just left and right of an answer space, on its own line (in a sentence or in a drawing)
+  function sides(s) {
+    if (!(s instanceof SVGElement) && !(s.closest && s.closest('svg'))) { const a = around(s); return [a.before, a.after]; }
+    const sv = s.closest('svg'), r = s.getBoundingClientRect(), near = { l: null, r: null };
+    if (!sv || !r.width) return ['', ''];
+    sv.querySelectorAll('text').forEach(x => { if (x.dataset.mg || !x.textContent.trim()) return; const q = x.getBoundingClientRect(), y = q.top + q.height / 2;
+      if (y < r.top - r.height * .3 || y > r.bottom + r.height * .3) return;
+      if (q.right <= r.left + 2) { if (!near.l || q.right > near.l.e) near.l = { e: q.right, t: x.textContent }; }
+      else if (q.left >= r.right - 2) { if (!near.r || q.left < near.r.e) near.r = { e: q.left, t: x.textContent }; } });
+    return [near.l ? near.l.t : '', near.r ? near.r.t : ''];
+  }
+  // "405 [ ] 450", answer "405 < 450": each space between two values takes the sign only, never a number (null: not a compare problem)
+  const asksSign = prob => /<\s*(,|or)\s*>|>\s*(,|or)\s*<|<\s*(,|or)?\s*=|=\s*,\s*[<>]/.test(prompt(prob));
+  // the sign's circle in a picture whose other spaces are marked ("1/2 = [ ]/8", then "1/2 ( ) 3/8"): svgCells reads the marked ones only
+  const signRings = prob => [...prob.querySelectorAll('svg[data-write] circle:not([data-cell])')].filter(c => c.closest('svg').querySelector('[data-cell="1"]') && !c.dataset.mg && !inDefs(c) && !c.closest('.answer') &&
+    WHITE.test(c.getAttribute('fill') || '') && c.hasAttribute('stroke') && +c.getAttribute('r') >= 12 && sides(c).every(x => /\d/.test(x)));
+  function signsFor(prob, ans, slots) {
+    if (!slots.length) return null;
+    const ask = asksSign(prob), main = flat(noParen(ans || '')), sg = main.match(/[<>=]/g) || [];
+    if (ask && slots.length === 1 && !sg.length && /^(=?\s*\((both|the same)\b|\.\s)/i.test(flat(ans || ''))) return ['='];   // the answer line's "= (both are 6)": its = is not kept
+    const lead = ask && slots.length === 1 && /^([<>=])\s*:/.exec(main); if (lead) return [lead[1]];      // ">: 7 hundreds > 5 hundreds"
+    const sq = x => flat(x).replace(/\s+/g, '').toLowerCase(), parts = main.split(/[<>=]/).map(sq);
+    if (sg.length === slots.length && slots.every((s, i) => {
+      const [a, b] = sides(s).map(sq); if (/[<>=]$/.test(a) || /^[<>=]/.test(b)) return false;
+      if (ask && slots.length === 1) return true;
+      return a && b && parts[i] && parts[i + 1] && (a.endsWith(parts[i]) || parts[i].endsWith(a)) && (b.startsWith(parts[i + 1]) || parts[i + 1].startsWith(b));
+    })) return sg;
+    // one circle for the sign, and spaces for the working ("2/3 = [ ]/6", then "5/6 ( ) 2/3"): the answer's last comparison is the circle's
+    if (!ask) return null;
+    const mid = s => { const [a, b] = sides(s).map(sq); return !!a && /\d/.test(b) && !/[<>=]$/.test(a) && !/^[<>=]/.test(b); };   // between two values
+    const cl = main.split(/\s*(?:,(?!\d)|;|·|\.(?!\d)|\bso\b|\bbecause\b)\s*/).filter(Boolean), at = cl.map(c => (c.match(/[<>=]/g) || []).length === 1).lastIndexOf(true);
+    const one = cl.filter(c => (c.match(/[<>=]/g) || []).length === 1);
+    if (slots.length > 1 && one.length === slots.length && slots.every(mid)) return one.map(c => c.match(/[<>=]/)[0]);      // "19 < 90 · 80 > 9", printed as "8 tens ( ) 9 ones"
+    let ring = slots.length === 1 ? slots.filter(s => { const [a, b] = sides(s).map(sq); return !/[<>=]$/.test(a) && !/^[<>=]/.test(b); }) : slots.filter(s => /^(circle|ellipse)$/i.test(s.tagName)); if (!ring.length) ring = slots.filter(mid);
+    if (at < 0 || ring.length !== 1) return null;
+    const rest = cl.filter((c, i) => i !== at).join(' ; '), fr = x => (x.match(/\d+\s*\/\s*\d+/g) || []).map(sq), said = fr(cl[at]), free = [...new Set(fr(rest))].filter(x => !said.includes(x)), n = nums(rest);
+    return slots.map(s => {
+      if (s === ring[0]) return cl[at].match(/[<>=]/)[0];
+      const sv = s.closest && s.closest('svg'), r = s.getBoundingClientRect();
+      const low = sv && [...sv.querySelectorAll('text')].find(x => { if (x.dataset.mg) return false; const q = x.getBoundingClientRect(), y = q.top + q.height / 2; return Math.abs(q.left + q.width / 2 - r.left - r.width / 2) < r.width / 2 && y > r.bottom && y - r.bottom < r.height * 1.5; });
+      if (low) { const k = free.findIndex(x => x.endsWith('/' + low.textContent.trim())); return k < 0 ? '' : free.splice(k, 1)[0].split('/')[0]; }
+      return slots.length === 2 && n.length ? n[0] : '';      // no clear value: the space stays empty, never a guess
+    });
+  }
   function solve(prob, ans, sheet) {
     if (cache.has(prob)) return cache.get(prob);
     const S = slotsOf(prob, sheet), vals = new Map();
@@ -1170,6 +1215,9 @@
     // a space in a stacked fraction takes the answer's fraction with the same printed part ("2/4 = [ ]/8")
     S.boxes.forEach(b => { if (!vals.has(b) && b.closest('.sfrac')) { const v = byFraction(b, ans || ''); vals.set(b, v || ''); } });
     const own = b => S.boxes.includes(b) && !pre(b);
+    if (asksSign(prob)) { const c = signRings(prob).filter(x => !S.cells.includes(x)); if (c.length === 1) S.cells.push(c[0]); }
+    const open = S.more.length ? [] : [...S.cells, ...S.boxes].filter(b => !vals.has(b)), signs = signsFor(prob, ans, open);
+    if (signs) open.forEach((b, i) => vals.set(b, signs[i]));
     const tryMap = (list, a) => {
       const v = assign(list.length, a, seen); if (!v) return false;
       const free = list.filter(s => !vals.has(s)), put = w => list.forEach((s, i) => { if (free.includes(s)) vals.set(s, w[i]); }), bx = free.filter(own);
@@ -1529,16 +1577,17 @@
       right.forEach(c => c.classList.add('mg-pick')); return true;
     }
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
-    let v = all.map(s => R.vals.get(s) || '');
-    const sign = all.length === 1 && /<[^<>]*>|compare/i.test(prompt(p)) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
+    let v = all.map(s => R.vals.get(s) || ''), unit = false;
+    const sign = all.length === 1 && (/^[<>=]$/.test(v[0]) || /<[^<>]*>|compare/i.test(prompt(p))) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
     if (sign) { if (sign.length !== 1) return false; v = [sign[0]]; }
     else {
       if (v.some(x => !x) || /[<>]/.test(main)) return false;
       const rest = all.length === 1 && main.startsWith(v[0]) ? main.slice(v[0].length).trim() : null;
+      if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
-      if (!(rest === '' || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+      if (!(rest === '' || v[0] === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
-    all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i]); s.setAttribute('data-mg-rev', '1'); });
+    all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
   function revealIn(S) {
@@ -1554,13 +1603,16 @@
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }
         else ringed = ringWords(R.choices, R.right).length > 0;
       }
-      if (!slots.length && !ringed) {        // no box to write in: the answer under the problem
+      // boxes with one place for each digit hold their answer already (it shows now): no line too, when they hold all of it
+      const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
+      if (!slots.length && !ringed && !(kd && kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
         const d = p.ownerDocument, note = d.createElement('div');
         note.className = 'mg-note'; note.dataset.mg = 'note'; note.textContent = 'Answer: ' + a;
         (p.matches('section') ? (p.querySelector('.u, .frame, .say, p') || p).parentNode : p).appendChild(note);
       }
       n++;
     });
+    if (S.kind === 'slide') S.root.setAttribute('data-mg-red', '1');      // red, as every other answer on a slide (Tim, 23 Dec)
     S.root.setAttribute('data-mg-rev', '1');
     return n;
   }
