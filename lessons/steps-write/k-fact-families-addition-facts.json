@@ -459,7 +459,15 @@
    "7 = 1 + 6."
   ],
   "answer": "7 = 6 + 1 and 7 = 1 + 6.",
-  "keep": [{"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = [?] + [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "6"]], ["eq", "7 = {b:1} + {r:6}", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38], ["eq", "7 = {b:1} + {r:6}", 38]]}]
+  "keep": [{"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = [?] + [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "6"]], ["eq", "7 = {b:1} + {r:6}", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38], ["eq", "7 = {b:1} + {r:6}", 38]]}],
+  "pic": {"fp": "15kgsdj", "make": [
+    ["Put 6 red counters and 1 yellow counter in a line.", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count them all. The whole is 7.", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11, "lab": "7"}]]}],
+    ["Turn the line around. Is the whole still 7?", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11, "lab": "7"}], ["cu", [[1, "y"], [6, "r"]], {"per": 11, "lab": "?"}]]}]], "see": [
+    ["Look at the whole: 7. Look at the parts: 6 and 1.", {"k": "gk", "p": [["pw", "7", ["6", "1"]]]}],
+    ["Put the whole first. Then the parts.", {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "whole = part + part", 34]]}],
+    ["Turn the parts around. What is the whole now?", {"k": "gk", "p": [["row", ["pw", "7", ["6", "1"]], ["pw", "?", ["1", "6"]], {"gap": 40}]]}],
+    ["So write 2 facts. Put the whole, 7, first each time.", {"k": "gk", "p": [["row", ["pw", "7", ["6", "1"]], ["pw", "7", ["1", "6"]], {"gap": 40}], ["eq", "[] = [] + []", 38], ["eq", "[] = [] + []", 38]]}]]}
  },
  "exit-1": {
   "goal": "We decide: is 3 = 5 + 2 right?",

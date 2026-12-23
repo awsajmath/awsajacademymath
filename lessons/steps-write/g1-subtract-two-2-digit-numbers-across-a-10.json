@@ -383,5 +383,32 @@
    ]
   },
   "fill": ["31", "31"]
+ },
+ "exit-0": {
+  "goal": "We find: 43 − 25 = ?",
+  "steps": [
+   "Look at the ones: 3 is less than 5. We need to exchange.",
+   "Exchange 1 ten for 10 ones. Now 43 is 3 tens and 13 ones.",
+   "Ones: 13 − 5 = 8.",
+   "Tens: 3 − 2 = 1.",
+   "So circle Yes. 1 ten and 8 ones: 43 − 25 = 18."
+  ],
+  "why": "3 ones are not enough to take 5 ones, so we open 1 ten. It is still 43.",
+  "say": [
+   "3 ones are not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "43 − 25 = 18."
+  ],
+  "answer": "Yes, exchange. 43 − 25 = 18.",
+  "pic": {"fp": "1d27dbr", "make": [
+    ["Build 43: 4 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}]]}],
+    ["We must take away 5 ones. Are 3 cubes enough?", [{"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "43"}]]}, {"k": "eq", "rows": ["3 ones − 5 ones"]}]],
+    ["Exchange 1 rod for 10 cubes. It is still 43.", {"k": "gk", "p": [["b10", 0, 3, 13, {"lab": "43"}]]}],
+    ["Take away 5 cubes. Take away 2 rods. How many are left?", [{"k": "gk", "p": [["b10", 0, 3, 13, {"x": [0, 2, 5]}]]}, {"k": "eq", "rows": ["43 − 25 = ?"]}]]], "see": [
+    ["This is 43. We take away 25.", {"k": "own"}],
+    ["Look at the ones. Can we take 5 ones from 3 ones?", [{"k": "own", "marks": [["ring", 170, 33, 88, 30]]}, {"k": "eq", "rows": ["3 ones − 5 ones"]}]],
+    ["Exchange 1 ten for 10 ones. Now there are 13 ones.", [{"k": "own", "marks": [["path", "M68 92L102 110M102 92L68 110", "k"], ["paint", "M254 37L276 37L276 59L254 59Z", "r", 1], ["paint", "M280 37L302 37L302 59L280 59Z", "r", 1], ["paint", "M176 63L198 63L198 85L176 85Z", "r", 1], ["paint", "M202 63L224 63L224 85L202 85Z", "r", 1], ["paint", "M228 63L250 63L250 85L228 85Z", "r", 1], ["paint", "M254 63L276 63L276 85L254 85Z", "r", 1], ["paint", "M280 63L302 63L302 85L280 85Z", "r", 1], ["paint", "M176 89L198 89L198 111L176 111Z", "r", 1], ["paint", "M202 89L224 89L224 111L202 111Z", "r", 1], ["paint", "M228 89L250 89L250 111L228 111Z", "r", 1]]}, {"k": "eq", "rows": ["43 = 3 tens and 13 ones"]}]],
+    ["Cross out 5 ones. Then cross out 2 tens. What is left?", [{"k": "own", "marks": [["fill", 12, 91, 146, 20, "w"], ["paint", "M254 37L276 37L276 59L254 59Z", "r", 1], ["paint", "M280 37L302 37L302 59L280 59Z", "r", 1], ["paint", "M176 63L198 63L198 85L176 85Z", "r", 1], ["paint", "M202 63L224 63L224 85L202 85Z", "r", 1], ["paint", "M228 63L250 63L250 85L228 85Z", "r", 1], ["paint", "M254 63L276 63L276 85L254 85Z", "r", 1], ["paint", "M280 63L302 63L302 85L280 85Z", "r", 1], ["paint", "M176 89L198 89L198 111L176 111Z", "r", 1], ["paint", "M202 89L224 89L224 111L202 111Z", "r", 1], ["paint", "M228 89L250 89L250 111L228 111Z", "r", 1], ["path", "M256 65L274 83M274 65L256 83", "k"], ["path", "M282 65L300 83M300 65L282 83", "k"], ["path", "M178 91L196 109M196 91L178 109", "k"], ["path", "M204 91L222 109M222 91L204 109", "k"], ["path", "M230 91L248 109M248 91L230 109", "k"], ["path", "M68 35L102 53M102 35L68 53", "k"], ["path", "M68 54L102 72M102 54L68 72", "k"]]}, {"k": "eq", "rows": ["43 − 25 = ?"]}]],
+    ["So circle Yes or No. Then write how many are left.", [{"k": "own", "marks": [["fill", 12, 91, 146, 20, "w"], ["paint", "M254 37L276 37L276 59L254 59Z", "r", 1], ["paint", "M280 37L302 37L302 59L280 59Z", "r", 1], ["paint", "M176 63L198 63L198 85L176 85Z", "r", 1], ["paint", "M202 63L224 63L224 85L202 85Z", "r", 1], ["paint", "M228 63L250 63L250 85L228 85Z", "r", 1], ["paint", "M254 63L276 63L276 85L254 85Z", "r", 1], ["paint", "M280 63L302 63L302 85L280 85Z", "r", 1], ["paint", "M176 89L198 89L198 111L176 111Z", "r", 1], ["paint", "M202 89L224 89L224 111L202 111Z", "r", 1], ["paint", "M228 89L250 89L250 111L228 111Z", "r", 1], ["path", "M256 65L274 83M274 65L256 83", "k"], ["path", "M282 65L300 83M300 65L282 83", "k"], ["path", "M178 91L196 109M196 91L178 109", "k"], ["path", "M204 91L222 109M222 91L204 109", "k"], ["path", "M230 91L248 109M248 91L230 109", "k"], ["path", "M68 35L102 53M102 35L68 53", "k"], ["path", "M68 54L102 72M102 54L68 72", "k"]], "h": 200}, {"k": "gk", "p": [["row", ["t", "Exchange?", "k", 26], ["opt", ["Yes", "No"]]], ["eq", "43 − 25 = [?]", 36]]}]]]}
  }
 }

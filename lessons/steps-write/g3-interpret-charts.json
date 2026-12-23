@@ -478,6 +478,14 @@
    "It is false."
   ],
   "answer": "False. 1 circle stands for 2 children.",
-  "keep": [{"k": "own", "marks": [["ring", 176, 172, 280, 70]]}, [{"k": "own", "marks": [["ring", 176, 172, 280, 70]], "h": 250}, {"k": "gk", "p": [["row", ["t", "Eman: 1 circle = 4", "r", 28], ["t", "key: 1 circle = 2", "b", 28], {"gap": 40}]]}], [{"k": "own", "marks": [["ring", 176, 172, 280, 70]], "h": 250}, {"k": "gk", "p": [["eq", "2 is not 4", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
+  "keep": [{"k": "own", "marks": [["ring", 176, 172, 280, 70]]}, [{"k": "own", "marks": [["ring", 176, 172, 280, 70]], "h": 250}, {"k": "gk", "p": [["row", ["t", "Eman: 1 circle = 4", "r", 28], ["t", "key: 1 circle = 2", "b", 28], {"gap": 40}]]}], [{"k": "own", "marks": [["ring", 176, 172, 280, 70]], "h": 250}, {"k": "gk", "p": [["eq", "2 is not 4", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]],
+  "pic": {"fp": "1y7bo7i", "make": [
+    ["Take 1 paper circle. The key says 2 children. Put 2 counters on it.", {"k": "grp", "n": 2, "each": [2, 0], "names": ["key", "Eman"], "done": 1}],
+    ["Eman says 4 children. Put 4 counters on her circle.", {"k": "grp", "n": 2, "each": [2, 4], "names": ["key", "Eman"]}],
+    ["Look at the 2 circles. Do they have the same number?", {"k": "grp", "n": 2, "each": [2, 4], "names": ["key", "Eman"], "ring": [0, 1]}]], "see": [
+    ["Look at the picture graph. Each circle stands for some children.", {"k": "own"}],
+    ["Find the key. How many children is 1 circle?", [{"k": "own", "marks": [["ring", 176, 172, 292, 70]], "h": 250}, {"k": "eq", "rows": ["1 circle = ? children"]}]],
+    ["The key says 1 circle = 2 children. Eman says 4.", [{"k": "own", "marks": [["ring", 176, 172, 292, 70]], "h": 250}, {"k": "cards", "items": [["2", "the key"], ["4", "Eman"]]}]],
+    ["So does Eman's number match the key? Circle True or False.", [{"k": "own", "marks": [["ring", 176, 172, 292, 70]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

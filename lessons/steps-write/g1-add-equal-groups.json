@@ -49,7 +49,16 @@
   ],
   "answer": "5 + 5 + 5 = 15",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "crop": [0, 0, 289, 122]}, [{"k": "own", "crop": [0, 0, 289, 122]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = [?]", 38]]}], {"k": "own", "marks": [["t", 45.5, 108, "5", "b", 24], ["t", 144.5, 108, "10", "b", 24], ["t", 243.5, 108, "?", "b", 24]], "crop": [0, 0, 289, 122]}, [{"k": "own", "marks": [["t", 45.5, 108, "5", "b", 24], ["t", 144.5, 108, "10", "b", 24], ["t", 243.5, 108, "15", "b", 24]], "crop": [0, 0, 289, 122]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = {b:15}", 38]]}]]
+  "keep": [{"k": "own", "crop": [0, 0, 289, 122]}, [{"k": "own", "crop": [0, 0, 289, 122]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = [?]", 38]]}], {"k": "own", "marks": [["t", 45.5, 108, "5", "b", 24], ["t", 144.5, 108, "10", "b", 24], ["t", 243.5, 108, "?", "b", 24]], "crop": [0, 0, 289, 122]}, [{"k": "own", "marks": [["t", 45.5, 108, "5", "b", 24], ["t", 144.5, 108, "10", "b", 24], ["t", 243.5, 108, "15", "b", 24]], "crop": [0, 0, 289, 122]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = {b:15}", 38]]}]],
+  "pic": {"fp": "tjb30o", "first": true, "make": [
+    ["Put out 3 plates.", {"k": "grp", "n": 3, "each": 5, "done": 0}],
+    ["Put 5 counters on each plate.", {"+": 1, "done": 3}],
+    ["Count in 5s. Put a number card under each plate.", {"+": 1, "names": ["5", "10", "?"]}]], "see": [
+    ["Look at the plates. How many equal groups are there?", {"k": "own", "crop": [0, 0, 289, 126]}],
+    ["There are 3 equal groups. How many are in 1 group?", {"k": "own", "marks": [["ring", 1, 1, 89, 89], ["t", 45.5, 109, "?", "b", 36]], "crop": [0, 0, 289, 126]}],
+    ["There are 5 in each group. Write one 5 for each group.", [{"k": "own", "marks": [["t", 45.5, 109, "5", "b", 36], ["t", 144.5, 109, "5", "b", 36], ["t", 243.5, 109, "5", "b", 36]], "crop": [0, 0, 289, 126]}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]],
+    ["Count in 5s. What comes after 10?", [{"k": "own", "marks": [["t", 45.5, 109, "5", "b", 36], ["t", 144.5, 109, "10", "b", 36], ["t", 243.5, 109, "?", "b", 36]], "crop": [0, 0, 289, 126]}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]],
+    ["So write the addition. Then write the total.", [{"k": "own", "crop": [0, 0, 289, 126]}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]]}
  },
  "ido-0": {
   "goal": "We find: how many groups of 6, and how many cakes in all.",

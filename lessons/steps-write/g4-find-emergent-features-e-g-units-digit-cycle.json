@@ -675,6 +675,15 @@
    "They alternate."
   ],
   "answer": "They alternate: E, O, E, O, E.",
-  "keep": [{"k": "tab", "head": ["2", "?", "?", "?", "?"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, [{"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, {"k": "gk", "p": [["opt", [["Alternate", "now"], "All odd", "All even"], {"per": 3}]]}]]
+  "keep": [{"k": "tab", "head": ["2", "?", "?", "?", "?"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["", "", "", "", ""]]}, {"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, [{"k": "tab", "head": ["2", "5", "8", "11", "14"], "rows": [["E", "O", "E", "O", "E"]]}, {"k": "gk", "p": [["opt", [["Alternate", "now"], "All odd", "All even"], {"per": 3}]]}]],
+  "pic": {"fp": "10fboap", "make": [
+    ["Make 2, 5 and 8 with counters, in pairs. Is 1 left over?", {"k": "gk", "p": [["row", ["cu", [[2, "b"]], {"per": 2, "lab": "2"}], ["cu", [[5, "b"]], {"per": 2, "lab": "5"}], ["cu", [[8, "b"]], {"per": 2, "lab": "8"}], {"gap": 70}]]}],
+    ["Only 5 has 1 left over. 5 is odd. 2 and 8 are even.", {"k": "gk", "p": [["row", ["cu", [[2, "b"]], {"per": 2, "lab": "2: even"}], ["cu", [[4, "b"], [1, "r"]], {"per": 2, "lab": "5: odd"}], ["cu", [[8, "b"]], {"per": 2, "lab": "8: even"}], {"gap": 70}]]}],
+    ["Make 8 + 3 and 11 + 3. Is 1 counter left over?", {"k": "gk", "p": [["row", ["cu", [[11, "b"]], {"per": 2, "lab": "8 + 3 = 11"}], ["cu", [[14, "b"]], {"per": 2, "lab": "11 + 3 = 14"}], {"gap": 110}]]}]], "see": [
+    ["Look at the numbers: 2, 5, 8. The rule is + 3.", {"k": "own"}],
+    ["Jump + 3 from 8, two times. Where do you land?", [{"k": "own", "marks": [["t", 332, 84, "?", "o", 34], ["t", 406, 84, "?", "o", 34]], "h": 190}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 2, 5, 8], "jumps": [[2, 5, "+ 3"], [5, 8, "+ 3"], [8, 11, "+ 3"], [11, 14, "+ 3"]], "ask": [11, 14]}]],
+    ["We land on 11 and 14. Write them. Is 2 odd or even?", [{"k": "own", "marks": [["t", 332, 84, "11", "b", 34], ["t", 406, 84, "14", "b", 34], ["t", 110, 158, "?", "o", 34]], "h": 190}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 2, 5, 8, 11, 14], "jumps": [[2, 5, "+ 3"], [5, 8, "+ 3"], [8, 11, "+ 3"], [11, 14, "+ 3"]]}]],
+    ["2 is even: write E. Is 5 odd or even?", [{"k": "own", "marks": [["t", 332, 84, "11", "b", 34], ["t", 406, 84, "14", "b", 34], ["t", 110, 158, "E", "b", 34], ["t", 184, 158, "?", "o", 34]], "h": 190}, {"k": "gk", "p": [["row", ["cu", [[2, "b"]], {"per": 2, "lab": "2"}], ["cu", [[4, "b"], [1, "r"]], {"per": 2, "lab": "5"}], {"gap": 70}]]}]],
+    ["So write O or E under every number. Then circle what you notice.", {"k": "own", "marks": [["t", 332, 84, "11", "b", 34], ["t", 406, 84, "14", "b", 34], ["t", 110, 158, "E", "b", 34], ["t", 184, 158, "O", "b", 34], ["t", 258, 158, "?", "o", 34], ["t", 332, 158, "?", "o", 34], ["t", 406, 158, "?", "o", 34]]}]]}
  }
 }

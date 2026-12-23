@@ -99,6 +99,7 @@
   "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
  },
  "youdo-0": {
+  "fill": ["4", "3"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the plates: 4.",
@@ -113,9 +114,19 @@
    "4 equal groups of 3."
   ],
   "answer": "There are 4 equal groups of 3.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "exk0", "first": true, "make": [
+    ["Put out 1 plate for each circle in the picture.", {"k": "grp", "n": 4, "each": 3, "done": 0}],
+    ["Put 3 counters on each plate.", {"+": 1, "done": 4}],
+    ["Count the plates. Is it the same number on every plate?", {"+": 1, "names": ["1", "2", "3", "?"]}]], "see": [
+    ["Look at the picture. Are the groups equal?", {"k": "grp", "n": 4, "each": 3, "c": "o"}],
+    ["Count the groups. How many groups are there?", {"k": "grp", "n": 4, "each": 3, "c": "o", "names": ["1", "2", "3", "?"]}],
+    ["Look in 1 group. How many are there?", {"k": "grp", "n": 4, "each": 3, "c": "o", "ring": [0], "names": ["?", "", "", ""]}],
+    ["Check the other groups. Do they have the same number?", {"k": "grp", "n": 4, "each": 3, "c": "o", "ring": [1, 2, 3]}],
+    ["So write how many groups. Then write how many in each.", [{"k": "grp", "n": 4, "each": 3, "c": "o"}, {"k": "eq", "rows": ["? equal groups of ?"]}]]]}
  },
  "youdo-1": {
+  "fill": ["4", "5"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the bags: 4.",
@@ -130,7 +141,16 @@
    "4 equal groups of 5."
   ],
   "answer": "There are 4 equal groups of 5.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "exk0", "first": true, "make": [
+    ["Put out 1 cup for each bag in the picture.", {"k": "grp", "n": 4, "each": 5, "done": 0, "c": "b"}],
+    ["Put 5 counters in each cup.", {"+": 1, "done": 4}],
+    ["Count the cups. Is it the same number in every cup?", {"+": 1, "names": ["1", "2", "3", "?"]}]], "see": [
+    ["Look at the picture. Are the groups equal?", {"k": "grp", "n": 4, "each": 5, "c": "r"}],
+    ["Count the groups. How many groups are there?", {"k": "grp", "n": 4, "each": 5, "c": "r", "names": ["1", "2", "3", "?"]}],
+    ["Look in 1 group. How many are there?", {"k": "grp", "n": 4, "each": 5, "c": "r", "ring": [0], "names": ["?", "", "", ""]}],
+    ["Check the other groups. Do they have the same number?", {"k": "grp", "n": 4, "each": 5, "c": "r", "ring": [1, 2, 3]}],
+    ["So write how many groups. Then write how many in each.", [{"k": "grp", "n": 4, "each": 5, "c": "r"}, {"k": "eq", "rows": ["? equal groups of ?"]}]]]}
  },
  "warm-1": {
   "goal": "We find: 57 + 36 = .",

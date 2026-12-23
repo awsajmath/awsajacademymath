@@ -303,7 +303,15 @@
   ],
   "answer": "2 gallons = 8 quarts and 3 gallons = 12 quarts.",
   "note": "The Exit key is empty and the table is only in the picture; the rows (2 and 3 gallons) are taken from the guide's answers 8 and 12.",
-  "keep": [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", ""], ["3", ""]], "ring": [[0, 1]]}, [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "?"], ["3", ""]], "side": [[0, 1, "+ 4"]]}, {"k": "gk", "p": [["eq", "2 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "?"]], "side": [[1, 2, "+ 4"]]}, {"k": "gk", "p": [["eq", "3 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "12"]], "ring": [[1, 1], [2, 1]]}, {"k": "gk", "p": [["eq", "{b:8} quarts, {b:12} quarts", 34]]}]]
+  "keep": [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", ""], ["3", ""]], "ring": [[0, 1]]}, [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "?"], ["3", ""]], "side": [[0, 1, "+ 4"]]}, {"k": "gk", "p": [["eq", "2 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "?"]], "side": [[1, 2, "+ 4"]]}, {"k": "gk", "p": [["eq", "3 × 4 = [?]", 34]]}], [{"k": "tab", "head": ["gallons", "quarts"], "rows": [["1", "4"], ["2", "8"], ["3", "12"]], "ring": [[1, 1], [2, 1]]}, {"k": "gk", "p": [["eq", "{b:8} quarts, {b:12} quarts", 34]]}]],
+  "pic": {"fp": "1tylnj", "make": [
+    ["Each cube is 1 quart. Put 4 cubes in a cup. This is 1 gallon.", [{"k": "grp", "n": 1, "each": 4, "names": ["1 gallon"], "as": "cube"}, {"k": "eq", "rows": ["1 gallon = 4 quarts"]}]],
+    ["Make 1 more gallon. How many quarts are in 2 gallons?", [{"k": "grp", "n": 2, "each": 4, "names": ["1 gallon", "1 gallon"], "as": "cube"}, {"k": "eq", "rows": ["2 gallons = ? quarts"]}]],
+    ["Make 1 more gallon. How many quarts are in 3 gallons?", [{"k": "grp", "n": 3, "each": 4, "names": ["1 gallon", "1 gallon", "1 gallon"], "as": "cube"}, {"k": "eq", "rows": ["3 gallons = ? quarts"]}]]], "see": [
+    ["Read row 1 of the table: 1 gallon is 4 quarts.", {"k": "own", "marks": [["path", "M4 56h336v48h-336Z", "r"]]}],
+    ["Each gallon adds 4 quarts. How many quarts are in 2 gallons?", [{"k": "own", "marks": [["path", "M4 108h336v48h-336Z", "r"], ["t", 257, 132, "?", "r", 34]], "h": 190}, {"k": "dline", "top": ["gallons", 0, 1, 2, 3], "bot": ["quarts", 0, 4, "?", ""], "jumps": [[0, 1, "+ 4", "b"], [1, 2, "+ 4", "b"]]}, {"k": "eq", "rows": ["2 × 4 = ?"]}]],
+    ["Add 4 more. How many quarts are in 3 gallons?", [{"k": "own", "marks": [["path", "M4 160h336v48h-336Z", "r"], ["t", 257, 132, "?", "r", 34], ["t", 257, 184, "?", "r", 34]], "h": 190}, {"k": "dline", "top": ["gallons", 0, 1, 2, 3], "bot": ["quarts", 0, 4, "?", "?"], "jumps": [[0, 1, "+ 4", "b"], [1, 2, "+ 4", "b"], [2, 3, "+ 4", "b"]]}, {"k": "eq", "rows": ["3 × 4 = ?"]}]],
+    ["So write the quarts for 2 gallons and for 3 gallons.", {"k": "own", "marks": [["t", 257, 132, "?", "r", 40], ["t", 257, 184, "?", "r", 40]]}]]}
  },
  "youdo-5": {
   "goal": "We decide: which amount is greater.",

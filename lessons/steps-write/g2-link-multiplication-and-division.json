@@ -393,6 +393,15 @@
    "Now say it in tens."
   ],
   "answer": "80 ÷ 2 = 40 and 80 ÷ 4 = 20.",
-  "keep": [[{"k": "grp", "n": 2, "each": 4}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "8 ÷ 4 = 2"]}], [{"k": "grp", "n": 2, "each": 0, "as": "txt", "t": "4 tens"}, {"k": "eq", "rows": ["8 tens ÷ 2 = 4 tens"]}], [{"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "2 tens"}, {"k": "eq", "rows": ["8 tens ÷ 4 = 2 tens"]}], [{"k": "bar", "rows": [{"n": [2, 40, "40", "r"], "top": "80"}, {"n": [4, 20, "20", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = 40", "80 ÷ 4 = 20"]}]]
+  "keep": [[{"k": "grp", "n": 2, "each": 4}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "8 ÷ 4 = 2"]}], [{"k": "grp", "n": 2, "each": 0, "as": "txt", "t": "4 tens"}, {"k": "eq", "rows": ["8 tens ÷ 2 = 4 tens"]}], [{"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "2 tens"}, {"k": "eq", "rows": ["8 tens ÷ 4 = 2 tens"]}], [{"k": "bar", "rows": [{"n": [2, 40, "40", "r"], "top": "80"}, {"n": [4, 20, "20", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = 40", "80 ÷ 4 = 20"]}]],
+  "pic": {"fp": "mab0g6", "make": [
+    ["Put 8 cubes in 2 equal groups: 4 in each group.", [{"k": "grp", "n": 2, "each": 4, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]],
+    ["Change each cube to a ten rod. How many in each group?", [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "?"}], ["b10", 0, 4, 0, {"lab": "?"}], {"gap": 90}]]}, {"k": "eq", "rows": ["80 ÷ 2 = ?"]}]],
+    ["Now put 8 cubes in 4 equal groups: 2 in each group.", [{"k": "grp", "n": 4, "each": 2, "as": "cube"}, {"k": "eq", "rows": ["8 ÷ 4 = 2"]}]],
+    ["Change each cube to a ten rod. How many in each group?", [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 2, 0, {"lab": "?"}], {"gap": 70}]]}, {"k": "eq", "rows": ["80 ÷ 4 = ?"]}]]], "see": [
+    ["We know 8 ÷ 2 = 4. Now draw 80. It is 8 tens.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]],
+    ["Cut 80 into 2 equal parts. How many tens in each part?", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "? tens", "r"]}]}, {"k": "eq", "rows": ["8 tens ÷ 2 = ? tens"]}]],
+    ["Now cut 80 into 4 equal parts. How many tens in each?", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "? tens", "b"]}]}, {"k": "eq", "rows": ["8 tens ÷ 4 = ? tens"]}]],
+    ["So change the tens to numbers. Write the 2 answers.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "2 tens", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = ?", "80 ÷ 4 = ?"]}]]]}
  }
 }

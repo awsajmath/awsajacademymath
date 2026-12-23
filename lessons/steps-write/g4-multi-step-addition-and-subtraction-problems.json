@@ -677,6 +677,16 @@
    "2,600 − 900 = 1,700."
   ],
   "answer": "Other number = 2,600. Difference = 1,700.",
-  "keep": [{"k": "story", "nums": ["total 3,500", "one number 900"], "q": "What is the difference between the numbers?"}, {"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "?", "g"]], "top": "3,500"}]}, [{"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "2,600", "g"]], "top": "3,500"}]}, {"k": "eq", "rows": ["3,500 − 900 = 2,600"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "1,700", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = 1,700"]}]]
+  "keep": [{"k": "story", "nums": ["total 3,500", "one number 900"], "q": "What is the difference between the numbers?"}, {"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "?", "g"]], "top": "3,500"}]}, [{"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "2,600", "g"]], "top": "3,500"}]}, {"k": "eq", "rows": ["3,500 − 900 = 2,600"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "1,700", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = 1,700"]}]],
+  "pic": {"fp": "94k2i8", "make": [
+    ["Cut a strip for the total, 3,500.", {"k": "bar", "rows": [{"parts": [[3500, "3,500", "y"]]}]}],
+    ["One number is 900. Mark 900 on the strip. How long is the rest?", {"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "?", "g"]], "top": "3,500"}]}],
+    ["3,500 − 900 = 2,600. Cut the strip. Now you have the 2 numbers.", {"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]], "lab": "other number"}, {"parts": [[900, "900", "o"]], "lab": "one number"}]}],
+    ["Put the strips one under the other. How long is the gap?", {"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]], "lab": "other number"}, {"parts": [[900, "900", "o"], [1700, "?", "w", "d"]], "lab": "one number"}]}]], "see": [
+    ["Read the problem two times. Circle 3,500 and 900.", {"k": "story", "nums": ["total 3,500", "one number 900"], "q": "What is the difference between the numbers?"}],
+    ["Draw a bar for the total. One part is 900. What is the other part?", [{"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "?", "g"]], "top": "3,500"}]}, {"k": "eq", "rows": ["3,500 − 900 = ?"]}]],
+    ["The other number is 2,600. Is this the difference?", [{"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "2,600", "g"]], "top": "3,500"}]}, {"k": "eq", "rows": ["3,500 − 900 = 2,600"]}]],
+    ["No, not yet. Draw the 2 numbers. The difference is the extra part.", {"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "?", "w", "d"]]}]}],
+    ["So subtract 900 from 2,600. Write both answers.", [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = ?"]}]]]}
  }
 }

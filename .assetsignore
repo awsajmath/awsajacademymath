@@ -24,6 +24,7 @@ lessons/player/xpsheet_preview.html
 lessons/tests/pilot.html
 lessons/tests/quiz-*/*.html
 lessons/tests/quiz-*/items.json
+lessons/tests/help/
 lessons/tests/*/*-key.html
 lessons/*/cards.html
 pd/jan3/img/_cap_example.js.txt

@@ -520,6 +520,16 @@
    "33 tables. 5 empty seats."
   ],
   "answer": "259 ÷ 8 = 32 r 3. Tables: 33. Empty seats: 5.",
-  "keep": [{"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}, {"k": "eq", "rows": ["32 × 8 = 256", "259 − 256 = 3", "259 ÷ 8 = 32 r 3"]}, [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 3 people", "32 tables + 1 table = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 8 seats, 3 people", "8 − 3 = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["259 ÷ 8 = 32 r 3", "32 + 1 = 33 tables", "8 − 3 = 5 empty seats"]}]]
+  "keep": [{"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}, {"k": "eq", "rows": ["32 × 8 = 256", "259 − 256 = 3", "259 ÷ 8 = 32 r 3"]}, [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 3 people", "32 tables + 1 table = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 8 seats, 3 people", "8 − 3 = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["259 ÷ 8 = 32 r 3", "32 + 1 = 33 tables", "8 − 3 = 5 empty seats"]}]],
+  "pic": {"fp": "g13gv8", "make": [
+    ["10 tables seat 80 people. How many 80s can you make from 259?", {"k": "bar", "rows": [{"parts": [[80, "80", "o"], [80, "80", "o"], [80, "80", "o"], [19, "?", "y"]], "top": "259 people"}]}],
+    ["3 blocks of 80 is 30 tables. 19 people are left. Fill tables of 8.", {"k": "grp", "n": 3, "each": 8, "done": 0, "left": 19, "names": ["8 seats", "8 seats", "8 seats"]}],
+    ["2 more tables are full. That is 32 full tables. 3 people are left.", {"k": "grp", "n": 3, "each": 8, "done": 2, "left": 3, "names": ["full", "full", "1 more table"]}],
+    ["Put the 3 people at 1 more table. How many seats are empty?", {"k": "arr", "r": 1, "c": 8, "on": 3, "as": "dot", "top": "8 seats"}]], "see": [
+    ["Read the problem two times. Circle 259 and 8.", {"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}],
+    ["Draw a bar of 259. 30 tables seat 240 people. How many are left?", [{"k": "bar", "rows": [{"parts": [[240, "30 tables: 240 people", "o"], [19, "?", "y"]], "top": "259 people"}]}, {"k": "eq", "rows": ["30 × 8 = 240", "259 − 240 = ?"]}]],
+    ["19 are left. 2 more tables seat 16. How many are left now?", [{"k": "bar", "rows": [{"parts": [[8, "8", "g"], [8, "8", "g"], [3, "?", "y"]], "top": "19 people"}]}, {"k": "eq", "rows": ["30 + 2 = 32 full tables", "19 − 16 = ?"]}]],
+    ["3 people are left. They need a table too. Draw it: 8 seats, 3 people.", [{"k": "arr", "r": 1, "c": 8, "on": 3, "as": "dot", "top": "the last table"}, {"k": "eq", "rows": ["32 full tables", "3 people left"]}]],
+    ["So count this table too. Then count its empty seats. Write all the answers.", [{"k": "arr", "r": 1, "c": 8, "on": 3, "as": "dot", "top": "the last table"}, {"k": "eq", "rows": ["259 ÷ 8 = ? r ?", "32 + 1 = ? tables", "8 − 3 = ? empty seats"]}]]]}
  }
 }

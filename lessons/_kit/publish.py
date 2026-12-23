@@ -49,7 +49,10 @@ EXCLUDE = [
     '*.py', '*_test.js', 'lessons/HANDOFF.md', 'lessons/player/PROBSTEPS.md', 'lessons/tests/FORM_REPHRASED.md',
     'tracker/DEPLOY.md', 'tracker/test', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
     # weekly quizzes (Tim, 13 Dec): the site serves one PDF per week, student and key; HTML sources and items.json stay in git
+    # (since 23 Dec one packed file per quiz folder has both, lessons/bundles/quiz-*.z, so the quizzes open on the board)
     'lessons/tests/quiz-*/*.html', 'lessons/tests/quiz-*/items.json',
+    # the steps and tools of assessment questions (build_assess_help.py): served packed, lessons/bundles/help-*.z
+    'lessons/tests/help',
     # size (Tim, 14 Dec: GitHub Pages 1 GB): nothing on the site opens these; they stay in git (Forms and tests read them there)
     #  - assessment key HTML: Key slides rebuild from the student HTML twin and write the answers in red (lessons/paper/paper.js)
     #  - lesson answer-card HTML: the player opens cards.pdf (L.cards)
@@ -108,6 +111,16 @@ def bundle_files():
                 continue
             if GRADE_RE.match(slug):
                 out.setdefault(slug + '.z', {})[key] = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
+    # the assessments: the help of each folder's questions, and each weekly quiz folder's question list and pages (Tim, 23 Dec)
+    for f in subprocess.run(['git', 'ls-files', 'lessons/tests'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n'):
+        m = re.match(r'^lessons/tests/(?:help/([^/]+)\.json|(quiz-[^/]+)/(items\.json|[^/]+\.html))$', f)
+        if not m or f.endswith('-key.html') or not os.path.isfile(os.path.join(ROOT, f)):
+            continue
+        with open(os.path.join(ROOT, f), encoding='utf-8') as h:
+            if m[1]:
+                out['help-' + m[1] + '.z'] = {'help': json.load(h)}
+            else:
+                out.setdefault(m[2] + '.z', {})[m[3]] = json.load(h) if f.endswith('.json') else h.read()
     # the homework's quick facts come from its grade's fluency ladder (0.5 MB). A lesson shows its homework as its last part
     # (lessons/player/homework.js), so its own level of the ladder goes in its file: no lesson downloads the whole ladder.
     # The level is chosen as in lessons/paper/paper.js applyFluency

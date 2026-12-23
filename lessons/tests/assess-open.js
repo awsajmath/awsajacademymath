@@ -32,10 +32,10 @@
   const ROWS = '.al-row,.ll-tr,.ll-ls,[data-mt-row],.mt-up,.mt-pop,.as-step,.as-spanel,.hm-test,[data-strand-assessment],li,tr';
   const rowOf = el => (el.closest('.ab3') || el).parentElement.closest(ROWS) || el.closest('.ab3') || el;
   const clean = t => String(t || '').replace(/\s+/g, ' ').trim();
-  // the assessment's name, read from its row (the title, without the name chip and its tip)
+  // the assessment's name, read from its row (the title, without the name chip and its tip, and without the Required or Suggested tag)
   function nameOf(el, row) {
     const c = row.cloneNode(true);
-    c.querySelectorAll('.an-chip,.an-tip,.ab3,.as-btns,.ll-lb,button,a,svg,small,.al-rs,.al-wk').forEach(x => x.remove());
+    c.querySelectorAll('.an-chip,.an-tip,.ab3,.as-btns,.ll-lb,button,a,svg,small,.al-rs,.al-wk,.aw-tagw,.aw-rq').forEach(x => x.remove());
     const t = c.querySelector('.al-rt,h3,h4,b,strong,.mt-an,.as-what');
     let n = clean((t || c).textContent).slice(0, 90);
     const f = el.closest('.ab3') && el.closest('.ab3').querySelector('.ab3-f[aria-pressed="true"]');
