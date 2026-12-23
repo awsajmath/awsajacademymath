@@ -228,6 +228,24 @@
       const lst = A[A.length - 1]; if (L.length === 1 && A.length > 1 && !(near(lst, L[0].a) || near(lst, L[0].x) || near(lst, L[0].w) || near(lst, L[0].r) || near(A[0], L[0].a) || near(lst, L[0].v))) return null;
       return setC(L, {}); }
   }
+  /* Try it: the first step with jumps on one line is the student's: a tap on the line = the next jump. Then the other line. */
+  function jumpOf(rows, i) {
+    const V = rows[i].V, P = i ? rows[i - 1].V : null; if (!P || i === rows.length - 1) return undefined;
+    const nw = V.J.slice(P.J.length), n = nw.length; if (n < 2 || n > 10 || nw.some((j, k) => j.sd !== nw[0].sd || k && j.a !== nw[k - 1].b) || P.J.some((j, k) => j.a !== V.J[k].a || j.b !== V.J[k].b || j.sd !== V.J[k].sd)) return undefined;
+    if (rows.slice(0, i).some((r, k) => jumpOf(rows, k))) return undefined;
+    const say = rows[i].say.replace(/<span class="dm-\w+">([^<]*)<\/span>/g, '$1'); if (/\bThat is\b/.test(say) || !/^Jump|^Then jump|^Now jump/.test(say)) return undefined;
+    return { move: true, ask: `${say.replace(/^(Jump [^.]*? at a time)\.$/, (m, a) => `${a}. Go to ${nfmt(nw[0].sd ? nw[n - 1].b * V.B.to / V.T.to : nw[n - 1].b)}.`)} Tap the ${nw[0].sd ? 'bottom' : 'top'} line.`, start: S => { S.T = { m: 'jump', n: 0, to: n, J: nw, J0: P.J, sd: nw[0].sd, P: V.P }; },
+      check: S => S.T.n === n ? true : S.T.n ? `You made ${S.T.n} jump${S.T.n === 1 ? '' : 's'}. You are not there yet.` : `Tap the ${nw[0].sd ? 'bottom' : 'top'} line to jump.` };
+  }
+  // a middle step whose numbers were all said before has nothing to work out: read it
+  const again = (rows, i) => { const nm = h => h.replace(/<[^>]+>/g, ' ').match(/\d[\d,.]*\d|\d/g) || [], b = nm(rows.slice(0, i).map(r => r.say).join(' ')); return i > 0 && i < rows.length - 1 && nm(rows[i].say).every(x => b.includes(x)); };
+  function drawJump(ctx) {
+    const s = ctx.s, T = s.T, p0 = s.pl; s.pl = Object.assign({}, p0, { J: T.J0.concat(T.J.slice(0, T.n)) }); const T1 = s.T; try { drawPl(ctx, 1); } finally { s.pl = p0; s.T = T1; }
+    const svg = ctx.svg(), H = ctx._g.H, r = ctx.room(), k = Math.max(W / Math.max(60, r.w), H / Math.max(60, r.h)), L = s.top, X = t => 170 + (t - L.a) / (L.b - L.a) * 780, y = T.sd ? ctx._g.BY : ctx._g.TY, H2 = Math.max(H, H - 78 + 60 * k); let g = '';
+    if (T.n < T.to) { const j = T.J[T.n], x1 = X(j.a), x2 = X(j.b), y0 = T.sd ? y + 10 : y - 88; g += `<g data-hand="jump" role="button" tabindex="0" aria-label="Make 1 jump" style="cursor:pointer;outline:none;touch-action:manipulation"><rect x="150" y="${y - Math.max(90, 24 * k)}" width="820" height="${Math.max(180, 48 * k)}" fill="transparent"/><rect x="${Math.min(x1, x2) + 3}" y="${y0}" width="${Math.abs(x2 - x1) - 6}" height="78" rx="12" fill="rgba(24,87,184,.12)" stroke="#1857b8" stroke-width="5" stroke-dasharray="11 8"/></g>`; }
+    if (T.n) g += window.AwsajArr.backBtn(30 * k, H2 - 30 * k, k);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H2}`); size(ctx, W, H2); svg.setAttribute('data-try', 'jump'); svg.insertAdjacentHTML('beforeend', g); window.AwsajArr.touch(ctx, h => ctx.act(() => { const t = ctx.s.T; if (h === 'jump') t.n++; else t.n--; }));
+  }
   function demo(ctx) {
     const D = ctx.loaded && ctx.loaded._p; if (!D) return null; const y = t => `<span class="dm-y">${esc(t)}</span>`, o_ = t => `<span class="dm-o">${esc(t)}</span>`, g_ = t => `<span class="dm-g">${esc(t)}</span>`, a_ = t => `<span class="dm-a">${esc(t)}</span>`, b_ = t => `<b>${esc(t)}</b>`, N = nfmt;
     const rows = [], add = (say, V) => rows.push({ say, V }), end = (say, why, echo, V) => rows.push({ say: say + TK.EQ.end(why, echo), V }); let eq = null, hint = '';
@@ -304,7 +322,7 @@
       else { add(`Look at ${y(q24)}. The hour is ${g_(hh)}.`, V([])); add(c.night ? `${hh} is after 12. So it is p.m.` : `${hh} is before 12. So it is a.m.`, V([Object.assign({}, jb, { lab: '' })])); add(c.night ? `Take away 12 hours: ${c.h24} − 12.` : 'The hour is the same before noon.', V([Object.assign({}, jb, { lab: '' }), Object.assign({}, jt, { lab: '' })])); end(c.night ? `${c.h24} − 12 = ${a_(String(c.h12))}. The minutes stay the same: ${a_(q12)}.` : `The time is ${a_(q12)}.`, c.night ? '12 noon is the start of p.m. time.' : 'Before noon, the hours are the same.', c.night ? `After 12, take away 12. ${b_(q12)}.` : `Before noon is a.m. ${b_(q12)}.`, V([jb, jt], 1)); eq = EQ2(q24, q12); }
       if (c.tf) { const z = rows[rows.length - 1], i = z.say.indexOf('<span class="dm-why'), t = ` It is ${a_(c.tf)}.`; z.say = i > 0 ? z.say.slice(0, i) + t + z.say.slice(i) : z.say + t; } hint = 'Tap the hour. What is on the other line?';
     } else return null;
-    const steps = rows.map((r, i) => ({ say: r.say.replace(/(\d) (mm|cm|m|km|g|kg|L|mL|dh|t)(?![a-zA-Z])/g, '$1&nbsp;$2').replace(/([ap]\.m\.<\/(?:span|b)>)\./g, '$1'), run: S => { const V = r.V; S.pl = { P: V.P, J: V.J, any: rows.some(x => x.V.J.some(j => !j.sd)) ? 1 : 0, anyb: rows.some(x => x.V.J.some(j => j.sd)) ? 1 : 0, pad: V.B.pad || 0 }; S.top = line(V.T); S.bot = line(V.B); S.pairs = []; S.jumps = []; S.rule = null; S.hideL = [false, false]; },
+    const steps = rows.map((r, i) => ({ say: r.say.replace(/(\d) (mm|cm|m|km|g|kg|L|mL|dh|t)(?![a-zA-Z])/g, '$1&nbsp;$2').replace(/([ap]\.m\.<\/(?:span|b)>)\./g, '$1'), try: r.try !== undefined ? r.try : jumpOf(rows, i) || (again(rows, i) ? false : undefined), run: S => { const V = r.V; S.pl = { P: V.P, J: V.J, any: rows.some(x => x.V.J.some(j => !j.sd)) ? 1 : 0, anyb: rows.some(x => x.V.J.some(j => j.sd)) ? 1 : 0, pad: V.B.pad || 0 }; S.top = line(V.T); S.bot = line(V.B); S.pairs = []; S.jumps = []; S.rule = null; S.hideL = [false, false]; },
       anim: c => { const M = window.AwsajMotion, svg = c.svg(), V = r.V, was = i ? rows[i - 1].V : { J: [], P: [] }; if (!M || !svg) return null; const q = M.seq(svg), bx = c.v.box, key = j => `${j.sd}|${j.a}|${j.b}`, same = i && JSON.stringify([was.T, was.B]) === JSON.stringify([V.T, V.B]), old = new Set(same ? was.J.map(key) : []), nu = V.J.map((j, k) => k).filter(k => !old.has(key(V.J[k])));
         const pk = p => `${p.t}|${p.b}|${p.one || 0}`, oldP = new Set(same ? was.P.map(pk) : []), nP = V.P.map((p, k) => k).filter(k => !oldP.has(pk(V.P[k]))).map(k => bx.querySelector(`[data-pl="${k}"]`)).filter(Boolean); if (nP.length && i) q.appear(nP, { gap: 160 });
         [0, 1].forEach(sd => { const E = nu.filter(k => V.J[k].sd === sd).map(k => bx.querySelector(`[data-pj="${k}"]`)).filter(Boolean); if (E.length) q.hop(E.map(e => e.querySelector('path')), { fill: sd ? GR : OR, r: 13, show: E.map(e => [...e.querySelectorAll('polygon, text')]) }); });
@@ -315,7 +333,8 @@
   const cash = (v, lab) => /^QR/.test(lab) && !isI(v) ? v.toFixed(2) : nfmt(v);
   const near6 = (a, b) => Math.abs(a - b) < 1e-6;
   // the picture of a Show me step: the numbers between the two lines, the jumps outside them (big and close together)
-  function drawPl(ctx) {
+  function drawPl(ctx, own) {
+    if (!own && ctx.s.T && ctx.tr && ctx.tr.move && !ctx.tr.done && window.AwsajArr) return drawJump(ctx);
     const { s, v } = ctx, p = s.pl, rm = ctx.room ? ctx.room() : null, up = p.any ? 112 : 40, dn = p.anyb ? 112 : 40, want = rm && rm.w > 60 && rm.h > 60 ? W * rm.h / rm.w - up - dn : 0, G2 = clamp(want, 176, 260), TY = up, BY = TY + G2, H = BY + dn, LS = [s.top, s.bot], LY = [TY, BY], SH = ctx._shows = [], xa = 170, xb = 950; ctx._g = { TY, BY, H };
     const X = (L, t) => xa + (t - L.a) / (L.b - L.a) * (xb - xa), dir = [1, -1], f2 = (sd, t) => sd && p.pad && typeof t === 'number' ? String(t).padStart(2, '0')   : typeof t === 'number' ? cash(t, LS[sd].lab || '') : t; let g = '';
     const T = (x, y, t, fs, c, cls) => `<text x="${x.toFixed(1)}" y="${y}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="${c}"${cls ? ` class="${cls}"` : ''}>${esc(String(t))}</text>`, wd = (t, fs) => String(t).length * fs * 0.56;

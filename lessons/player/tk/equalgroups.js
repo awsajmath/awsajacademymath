@@ -312,10 +312,11 @@
       const mf = mfOf(P);
       if (mf && !(share && !R && mf.k === D && mf.r === N0 && D <= LIM && Q <= LIM)) return null;
       if (ans.length && !ans.some(x => Math.abs(x - Q) < 1e-9)) return null;
-      const steps = [{ say: share ? `${SP('y', N0)} to share. ${SP('y', D)} plates.` : `${SP('y', N0)}${w}. Make groups of ${SP('y', D)}.`, run: reset }];
-      steps.push({ say: share ? `Share. Put ${SP('o', 1)} on each plate.<br>Keep going until you cannot share.` : `Make a group of ${SP('o', D)}.<br>Keep going until you cannot.`, run: X => { reset(X); one(X); } });
-      if (Q > 1) steps.push({ say: share ? `Keep sharing: ${SP('o', 1)} more on each plate.` : `Keep making groups of ${SP('o', D)}.`, run: X => { reset(X); all(X); } });
-      if (R) steps.push({ say: share ? `${SP('g', R)} left. ${R} is less than ${D}.<br>We cannot share again.` : `${SP('g', R)} left. ${R} is less than ${D}.<br>Not enough for a group.`, run: X => { reset(X); all(X); } });
+      const TY = (window.AwsajArr || {}).try || {}, PD = { look: 'plates', dc: '#e63946', nm: share ? 'plate' : 'group', R: share ? D : Q, C: share ? Q : D, head: share ? null : { t: `${D} in each group`, k: 'y' } }, no = () => false;
+      const steps = [{ try: false, say: share ? `${SP('y', N0)} to share. ${SP('y', D)} plates.` : `${SP('y', N0)}${w}. Make groups of ${SP('y', D)}.`, run: reset }];
+      steps.push({ say: share ? `Share. Put ${SP('o', 1)} on each plate.<br>Keep going until you cannot share.` : `Make a group of ${SP('o', D)}.<br>Keep going until you cannot.`, run: X => { reset(X); one(X); }, try: (share ? TY.deal && TY.deal(PD, `Put ${SP('o', 1)} on each plate.`, N0, { once: true }) : Q === 1 && TY.rows ? null : false) || no });
+      if (Q > 1) steps.push({ say: share ? `Keep sharing: ${SP('o', 1)} more on each plate.` : `Keep making groups of ${SP('o', D)}.`, run: X => { reset(X); all(X); }, try: (share ? TY.deal && TY.deal(PD, R ? `Keep sharing until you can't fill every plate.` : `Keep sharing until all ${SP('y', N0)} are used.`, N0, { from: 1 }) : TY.rows && TY.rows(PD, `Keep making groups of ${SP('y', D)}. Tap + to add a group.`, { from: 1, of: N0 })) || no });
+      if (R) steps.push({ say: share ? `${SP('g', R)} left. ${R} is less than ${D}.<br>We cannot share again.` : `${SP('g', R)} left. ${R} is less than ${D}.<br>Not enough for a group.`, run: X => { reset(X); all(X); }, try: { ask: `[[${R}]] left. That is less than ${D}.<br>${share ? 'We cannot share again.' : 'Not enough for a group.'}`, hint: 'Count what is left over.' } });
       const tail = R ? `<br>${SP('a', R)} left over.` : '', B = TK.EQ.b;
       const fin2 = X => { reset(X); all(X); X.dmHide = !share; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); };
       if (mf) {
@@ -344,12 +345,12 @@
       const rep = (k, x, s) => k <= 6 ? `${Array(k).fill(x).join(' + ')} = ${s}` : `${k} × ${x} = ${s}`;
       const steps = [
         { say: unit ? `${Nm} means ${SP('o', d)} equal groups.` : `For ${nm}, make ${SP('o', d)} equal groups.`, run: h.reset },
-        { say: `Share ${SP('y', fmt(N))}. Put ${SP('o', 1)} on each plate.<br>Keep going.`, run: X => { h.reset(X); h.all(X); } },
+        { say: `Share ${SP('y', fmt(N))}. Put ${SP('o', 1)} on each plate.<br>Keep going.`, run: X => { h.reset(X); h.all(X); }, try: (window.AwsajArr && window.AwsajArr.try.deal({ look: 'plates', dc: '#e63946', nm: 'plate', R: d, C: q }, `Share all ${SP('y', fmt(N))} equally.`, N)) || (() => false) },
       ];
       if (unit) steps.push({ say: `${SP('a', q)} on each plate.<br>${Nm} of ${fmt(N)} is ${SP('a', q)}.${E.end(`${rep(d, q, fmt(N))}.`, `${Nm} of ${fmt(N)} is ${B(q)}.`)}`,
         run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       else {
-        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
+        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, try: { ask: `Count 1 plate. There are [[${q}]] on each plate.<br>1/${d} of ${fmt(N)} is [[${q}]].` }, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
         steps.push({ say: `${SP('y', f.n)} plates: ${rep(f.n, q, SP('a', A))}.<br>${Nm} of ${fmt(N)} is ${SP('a', A)}.${E.end(`1/${d} of ${fmt(N)} is ${q}, so ${nm} is ${f.n} × ${q} = ${A}.`, `${Nm} of ${fmt(N)} is ${B(A)}.`)}`,
           run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmOut = f.n; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       }

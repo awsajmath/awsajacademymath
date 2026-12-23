@@ -110,6 +110,28 @@
     if (/greater|more|bigger|most|less|smaller|fewer/i.test(W) && wn.length === 2 && wn.every(it) && wn[0] !== wn[1] && A.length === 1 && !yn && !/how many|than/i.test(W)) { const up = /greater|more|bigger|most/i.test(W), v = up ? Math.max(...wn) : Math.min(...wn); if (first === v) return mk('big', wn, { a: Math.min(...wn), b: Math.max(...wn), up, w: v }); }
     return null;
   }
+  /* Try it: the student hops the marker: a tap on the square to land on (each hop its own arrow, with its size). The wrong square
+     is allowed: Check says what the hop was. The last step is a box on the card (tk.js). */
+  function hopOf(rows, i) {
+    const V = rows[i].V, P = i ? rows[i - 1].V : null; if (!P || !V.J || i === rows.length - 1) return undefined;
+    const pj = P.J || [], nw = V.J.slice(pj.length), n = nw.length; if (!n || n > 9 || pj.some((h, k) => h[0] !== V.J[k][0] || h[1] !== V.J[k][1])) return undefined;
+    const st = nw[0][0], d = nw[0][1] - st; if (nw.some((h, k) => h[1] - h[0] !== d || k && h[0] !== nw[k - 1][1])) return undefined;
+    const to = nw.map(h => h[1]), sz = Math.abs(d), on = d > 0 ? 'on' : 'back', all = pj.length + n, w = k => `${k} hop${k === 1 ? '' : 's'}`;
+    const ask = sz === 1 ? pj.length ? `Now hop ${on} until you have ${w(all)}. Tap each square.` : n === 1 ? `${/That is/.test(rows[i].say) ? `Hop ${on} 1.` : rows[i].say} Tap the square.` : `Hop ${on} 1 at a time. Make ${w(n)}. Tap each square.` : pj.length ? `Hop ${on} ${sz} each time. Make ${w(all)} in all. Tap the squares.` : `Hop ${on} ${sz}. Tap the square.`;
+    return { move: true, ask, start: S => { S.J = pj.slice(); S.col = Object.assign({}, P.col || V.col); S.blue = []; S.rev = {}; (P.w || []).forEach(v => { S.rev['q' + v] = true; }); S.T = { m: 'hop', st, to, d, h: [], n0: pj.length, c: nw[0][3], t: nw[0][2] }; S.m0 = S.mk = st; },
+      check: S => { const T = S.T, h = T.h; if (!h.length) return 'Tap a square to hop.'; const b = h.findIndex((v, k) => v - (k ? h[k - 1] : st) !== d); if (b >= 0) { const g = h[b] - (b ? h[b - 1] : st); return g * d < 0 ? `That hop goes ${g > 0 ? 'on' : 'back'}. Hop ${on}.` : `One hop is ${Math.abs(g)}. Make each hop ${sz}.`; } return h.length === n ? true : `You made ${w(h.length + T.n0)}.`; } };
+  }
+  function drawHop(ctx, def) {
+    const s = ctx.s, T = s.T, c = T.c || O, at = T.h.length ? T.h[T.h.length - 1] : T.st, J0 = s.J; let p = T.st;
+    s.J = J0.concat(T.h.map((v, k) => { const l = Math.abs(v - p) > 1 || /^[+−]/.test(T.t || '') ? (v > p ? '+' : '−') + Math.abs(v - p) : T.t ? String(T.n0 + k + 1) : '', q = [p, v, l, c]; p = v; return q; }));
+    def.fit(ctx); const G = geo(s); const T1 = s.T, m1 = s.mk; s.T = null; s.mk = null; try { def.draw(ctx); } finally { s.T = T1; s.J = J0; s.mk = m1; }
+    const svg = ctx.svg(), H2 = G.H + 58; svg.setAttribute('viewBox', `0 0 ${G.W} ${H2}`); size(ctx, G.W, H2); const k = Math.max(G.W / Math.max(60, ctx.room().w), H2 / Math.max(60, ctx.room().h)); let g = '';
+    for (let i = 0; i < G.n; i++) { const x = val(s, i); if (x === at) continue; const [bx, by] = G.at(x), ah = (x - at) * T.d > 0, far = Math.abs(x - at) > Math.max(3, 2 * Math.abs(T.d)); g += `<g data-hand="v${x}" role="button" tabindex="0" aria-label="Hop to square ${i + 1}" style="cursor:pointer;outline:none;touch-action:manipulation"><rect x="${bx}" y="${by - (S < 48 * k ? (48 * k - S) / 2 : 0)}" width="${G.SW}" height="${Math.max(S, 48 * k)}" fill="transparent"/>${ah && !far ? `<rect x="${bx + 6}" y="${by + 6}" width="${G.SW - 12}" height="${S - 12}" rx="10" fill="none" stroke="#1857b8" stroke-width="4" stroke-dasharray="9 6"/>` : ''}</g>`; }
+    const [mx, my] = G.at(at), cx = mx + G.SW / 2, cy = my + S - 1; g += `<g class="nt-mk" pointer-events="none"><path d="M${cx} ${cy} l-13 20 h26 z"/><circle cx="${cx}" cy="${cy + 30}" r="12"/></g>`;
+    if (T.h.length) g += window.AwsajArr.backBtn(G.at(at)[0] < G.W * 0.5 ? G.W - 30 * k : 30 * k, H2 - 30 * k, k);
+    svg.setAttribute('data-try', 'hop'); svg.insertAdjacentHTML('beforeend', g);
+    window.AwsajArr.touch(ctx, id => ctx.act(() => { const t = ctx.s.T; if (id === 'back') t.h.pop(); else t.h.push(+id.slice(1)); }));
+  }
   const UNIT = n => `${n} hop${n === 1 ? '' : 's'}`;
   function demo(ctx) {
     const T = ctx.loaded && ctx.loaded._p, esc = TK.util.esc; if (!T) return null; const S0 = JSON.parse(ctx.start), y = x => `<span class="dm-y">${esc(fmt(x))}</span>`, a_ = x => `<span class="dm-a">${esc(typeof x === 'number' ? fmt(x) : x)}</span>`, o = x => `<span class="dm-o">${esc(typeof x === 'number' ? fmt(x) : x)}</span>`, b = x => `<b>${esc(typeof x === 'number' ? fmt(x) : x)}</b>`;
@@ -156,8 +178,8 @@
     } else if (T.kind === 'big') {
       const col = { [T.a]: Y, [T.b]: Y }, J = ones(T.a, T.b); add(`Find ${y(T.a)} and ${y(T.b)}.`, { col }); add(`Count on from ${fmt(T.a)} to ${fmt(T.b)}. Numbers get greater.`, { J, col }); fin(`${a_(T.w)} is ${T.up ? 'greater' : 'less'}.`, `${fmt(T.b)} comes after ${fmt(T.a)} when we count.`, `${b(T.w)} is ${T.up ? 'greater' : 'less'} than ${fmt(T.up ? T.a : T.b)}.`, { J, col: Object.assign({}, col, { [T.w]: B }) }); hint = 'Find both numbers. Which comes later?';
     } else return null;
-    void S0;
-    const steps = rows.map((r, i) => ({ say: r.say, run: S => { const V = r.V; S.J = V.J || []; S.col = Object.assign({}, V.col); S.mk = V.mk == null ? null : V.mk; S.m0 = S.mk; S.rev = {}; (V.w || []).forEach(v => { S.rev['q' + v] = true; }); S.blue = i === rows.length - 1 ? Object.keys(S.col).filter(k => S.col[k] === B).map(Number) : []; },
+    void S0; let mvs = 0;
+    const steps = rows.map((r, i) => ({ say: r.say, try: r.try !== undefined ? r.try : (t => { if (t && t.move) { if (mvs >= 2) return undefined; mvs++; } return t; })(hopOf(rows, i)), run: S => { const V = r.V; S.J = V.J || []; S.col = Object.assign({}, V.col); S.mk = V.mk == null ? null : V.mk; S.m0 = S.mk; S.rev = {}; (V.w || []).forEach(v => { S.rev['q' + v] = true; }); S.blue = i === rows.length - 1 ? Object.keys(S.col).filter(k => S.col[k] === B).map(Number) : []; },
       anim: c => { const M = window.AwsajMotion, svg = c.svg(), V = r.V, was = i ? rows[i - 1].V : {}; if (!M || !svg) return null; const q = M.seq(svg), J = V.J || [], j0 = (was.J || []).length, bx = c.v.box, el = v => bx.querySelector(`[data-v="${v}"]`), newC = Object.keys(V.col || {}).filter(v => (was.col || {})[v] !== V.col[v]).map(el).filter(Boolean);
         if (V.lb) q.appear([...bx.querySelectorAll('.nt-j text')], { gap: 420 }); else if (J.length > j0) { const E = J.map((_, k) => bx.querySelector(`.nt-j[data-j="${k}"]`)).slice(j0).filter(Boolean); if (E.length) q.hop(E.map(e => e.querySelector('.nt-arc')), { fill: O, r: 12, show: E.map(e => [...e.querySelectorAll('.nt-jh, text')]) }); }
         // a number that was a "?" fades in; a number already on show keeps showing while the hops run (only its color is new)
@@ -242,6 +264,7 @@
         // more rows when the squares come out about as big (within 3%) or bigger: the track then fills its room
         [10, Math.ceil(n / 2), 5].filter(p => p < n && p < p0).forEach(p => { if (k(p) >= k(best) * 0.97) best = p; });
       }
+      if (ctx.tr && n <= 12 && rm.w >= 48 * (n + 0.3)) best = p0;      // Try it: one row, so the hops are not cut and the track does not change shape
       // then the squares widen into the spare width (the track as tall as before, its cells wider)
       let sw = S;
       if (rm.w > 0 && rm.h > 0) { const G = geo(s, best, S), kk = Math.min(rm.w / G.W, rm.h / G.H); sw = clamp(((rm.w / kk) - 2 * X0) / Math.max(best, 5), S, S * 1.25); }
@@ -249,6 +272,7 @@
       Object.defineProperty(s, '_sw', { value: Math.floor(sw), writable: true, configurable: true, enumerable: false });
     },
     draw(ctx) {
+      if (ctx.s.T && ctx.tr && ctx.tr.move && !ctx.tr.done && window.AwsajArr) return drawHop(ctx, this);
       this.fit(ctx);
       const { s, v } = ctx, G = geo(s), sel = ctx.sel || {};
       let g = '';

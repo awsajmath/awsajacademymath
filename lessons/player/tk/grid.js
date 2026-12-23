@@ -421,7 +421,7 @@
     if (s.curve || !ok(A)) return null;
     /* 8 whole squares and half squares */
     if (HF && HF.H.length && !HF.O.length && (/half|count/i.test(t) || !(n === 3 || n === 4)) && HF.F.length + HF.H.length < 60) {
-      const F = HF.F.length, H = HF.H.length, hv = H / 2; return mk('half', eqS('area', sq)(fm(A)), [...(F ? [{ say: `Count the whole squares: ${spn('o', F)}.`, D: D(pic(s, { gr: true, all: 'o', num: F })), mv: [['pop', 'nu', { gap: Math.min(260, 3000 / F) }]] }] : []), { say: `Count the half squares: ${spn('g', H)}.<br>2 halves make 1 whole, so ${H} halves make ${bb(fm(hv))}.`, D: D(pic(s, { gr: true, all: F ? 'o' : null, half: true })), mv: [['pop', 'hf', { gap: 380 }]] },
+      const F = HF.F.length, H = HF.H.length, hv = H / 2; return mk('half', eqS('area', sq)(fm(A)), [...(F ? [{ say: `Count the whole squares: ${spn('o', F)}.`, try: { ask: `Count the whole squares: [[${F}]].` }, D: D(pic(s, { gr: true, all: 'o', num: F })), mv: [['pop', 'nu', { gap: Math.min(260, 3000 / F) }]] }] : []), { say: `Count the half squares: ${spn('g', H)}.<br>2 halves make 1 whole, so ${H} halves make ${bb(fm(hv))}.`, try: Number.isInteger(hv) ? { ask: `Count the half squares: [[${H}]].<br>2 halves make 1 whole. All the halves make [[${hv}]] whole ${hv === 1 ? 'square' : 'squares'}.`, hint: 'Count 1 part square at a time. 2 halves make 1 whole.' } : undefined, D: D(pic(s, { gr: true, all: F ? 'o' : null, half: true })), mv: [['pop', 'hf', { gap: 380 }]] },
         { say: `${F ? `${F} + ${fm(hv)} = ` : ''}${spn('a', fm(A))}.<br>The area is ${spn('a', fm(A))} ${sq}.${cl()}` + E.end('2 half squares cover the same as 1 square.', '2 halves make 1 whole square.'), D: D(pic(s, { gr: true, all: F ? 'o' : null, half: true, cap: { t: `${fm(A)} ${sq}`, k: 'a' } })), mv: [['in', 'cap']] }]);
     }
     /* 9 a triangle is half of a rectangle; a parallelogram makes a rectangle */
@@ -434,7 +434,7 @@
     if (n === 4 && !s.ax) {
       const tp = s.v.filter(p => near(p[1], s.v[0][1])).sort((a, b) => a[0] - b[0]), bt = s.v.filter(p => !near(p[1], s.v[0][1])).sort((a, b) => a[0] - b[0]); if (tp.length !== 2 || bt.length !== 2 || !near(bt[0][1], bt[1][1]) || !near(tp[1][0] - tp[0][0], bt[1][0] - bt[0][0])) return null; const bs = rnd(tp[1][0] - tp[0][0]), hg = rnd(bt[0][1] - tp[0][1]), dx = tp[0][0] - bt[0][0]; if (!dx || Math.abs(dx) > bs) return null;
       const el = s.v.map((p, i) => near(p[1], s.v[(i + 1) % 4][1]) && !near(p[1], s.v[0][1]) ? { t: fm(bs), k: 'o' } : null), xk = dx > 0 ? tp[0][0] : tp[1][0], tri = dx > 0 ? [bt[0], tp[0], [xk, bt[0][1]]] : [bt[1], tp[1], [xk, bt[0][1]]], mv = tri.map(p => [p[0] + (dx > 0 ? bs : -bs), p[1]]), xr = dx > 0 ? xk : xk - bs, R = [[xr, tp[0][1]], [xr + bs, tp[0][1]], [xr + bs, bt[0][1]], [xr, bt[0][1]]], hh = [xk, tp[0][1], xk, bt[0][1], fm(hg)];
-      return mk('para', eqS('area', sq)(fm(A)), [{ say: `The base is ${spn('o', fm(bs))}. The height is ${spn('g', fm(hg))}. The height goes straight up.`, D: D(pic(s, { gr: s.grid || undefined, el, hh })), mv: [['in', 'el'], ['draw', 'hh'], ['in', 'hl']] }, { say: 'Cut off the triangle at the end.', D: D(pic(s, { gr: s.grid || undefined, el, part: [{ v: tri, k: 'g' }] })), mv: [['in', 'pa']] }, { say: 'Move it to the other end. Now it is a rectangle.', D: D({ v: R, gr: s.grid || undefined, el: [null, { t: fm(hg), k: 'g' }, { t: fm(bs), k: 'o' }, null], part: [{ v: mv, k: 'g' }], mv: tri, box: R.concat([]) }), mv: [['slide', 'pa', { dx: dx > 0 ? -bs : bs, w: Math.abs(dx) }]] },
+      return mk('para', eqS('area', sq)(fm(A)), [{ say: `The base is ${spn('o', fm(bs))}. The height is ${spn('g', fm(hg))}. The height goes straight up.`, D: D(pic(s, { gr: s.grid || undefined, el, hh })), mv: [['in', 'el'], ['draw', 'hh'], ['in', 'hl']] }, { say: 'Cut off the triangle at the end.', D: D(pic(s, { gr: s.grid || undefined, el, part: [{ v: tri, k: 'g' }] })), mv: [['in', 'pa']] }, { say: 'Move it to the other end. Now it is a rectangle.', D: D({ v: R, gr: s.grid || undefined, el: [null, { t: fm(hg), k: 'g' }, { t: fm(bs), k: 'o' }, null], part: [{ v: mv, k: 'g' }], mv: tri, box: R.concat([]) }), try: ARR.try.slide(D({ v: R, gr: s.grid || undefined, el: [null, null, { t: fm(bs), k: 'o' }, null], part: [{ v: mv, k: 'g' }], mv: tri, box: R.concat([]) }), 'Drag the triangle to the other end. Make a rectangle.', dx > 0 ? -bs : bs, Math.abs(dx)), mv: [['slide', 'pa', { dx: dx > 0 ? -bs : bs, w: Math.abs(dx) }]] },
         { say: `The area is the same: base × height.<br>${fm(bs)} × ${fm(hg)} = ${spn('a', fm(A))} ${sq}.${cl()}` + E.end('The cut part moved. Nothing was added.', 'Parallelogram: base times height.'), D: D({ v: R, gr: s.grid || undefined, el: [null, { t: fm(hg), k: 'g' }, { t: fm(bs), k: 'o' }, null], cap: { t: `${fm(A)} ${sq}`, k: 'a' } }), mv: [['in', 'cap']] }]);
     }
     /* 10 a missing side of a rectangle from its area */
@@ -1306,13 +1306,13 @@
       const SP = (c, x) => `<span class="dm-${c}">${x}</span>`, col = r => r % 2 ? 'g' : 'o', st = [], each = rw ? (nm ? ' ' + nm : '') : ' squares';
       st.push({ say: rw ? `There ${R > 1 ? 'are' : 'is'} ${SP('y', R)} row${R > 1 ? 's' : ''}.<br>Each row has ${SP('y', C)}${each}.`
         : u ? `The rectangle is ${SP('y', side(C))} long and ${SP('y', side(R))} wide.<br>Each small square is 1 square ${u}.`
-        : `The rectangle is ${SP('y', C)} squares long and ${SP('y', R)} squares wide.`, run: S => { S.dm = 1; S.on = {}; S.col = {}; S.lit = 0; S.rev.a = false; S.ball = nm === 'dots' || nm === 'counters' ? 1 : 0; } });
-      const row = r => ({ say: r === 0 ? `Count the first row: ${SP('o', C)}${each}.` : `${r * C}, then ${SP(col(r), C)} more: ${(r + 1) * C}.`, run: S => { S.lit = r + 1; }, hi: `[data-r="${r}"]` });
+        : `The rectangle is ${SP('y', C)} squares long and ${SP('y', R)} squares wide.`, run: S => { S.dm = 1; S.on = {}; S.col = {}; S.lit = 0; S.rev.a = false; S.ball = nm === 'dots' || nm === 'counters' ? 1 : 0; }, try: R <= 10 && window.AwsajArr && window.AwsajArr.try.rows({ look: nm === 'dots' || nm === 'counters' ? 'dots' : 'tiles', R, C, rl: { t: rw ? `${R} rows` : side(R), k: 'y' }, cl: { t: rw ? `${C} in each row` : side(C), k: 'y' } }, rw ? `Make ${SP('y', `${R} rows`)} of ${SP('y', C)}. Tap + to add a row.` : `The rectangle is ${SP('y', side(C))} long and ${SP('y', side(R))} wide.<br>Build it. Tap + to add a row of ${C} squares.`) || false });
+      const row = r => ({ try: r === 0 ? false : { ask: `${r * C}, then ${SP(col(r), C)} more: [[${(r + 1) * C}]].`, hint: `Start at ${r * C}. Count ${C} more.` }, say: r === 0 ? `Count the first row: ${SP('o', C)}${each}.` : `${r * C}, then ${SP(col(r), C)} more: ${(r + 1) * C}.`, run: S => { S.lit = r + 1; }, hi: `[data-r="${r}"]` });
       if (R <= 5) for (let r = 0; r < R - 1; r++) st.push(row(r));
       else {
         st.push(row(0), row(1));
         const on = []; for (let r = 1; r < R; r++) on.push(r * C);
-        st.push({ say: `Every row has ${C}. Count on in ${C}s:<br>${on.join(', ')}.`, run: S => { S.lit = R - 1; } });
+        st.push({ say: `Every row has ${C}. Count on in ${C}s:<br>${on.join(', ')}.`, run: S => { S.lit = R - 1; }, try: { ask: `Every row has ${C}. Count on in ${C}s:<br>${on.map((x, i) => i >= on.length - 2 ? `[[${x}]]` : x).join(', ')}.`, hint: `Each row is ${C} more.` } });
       }
       const rows = `${R} row${R > 1 ? 's' : ''} of ${C}`;
       st.push({ say: (rw ? (R > 1 ? `${R} × ${C} = ${SP('a', A)}.<br>` : '') + `${rows} is ${SP('a', A)}.`
@@ -1400,7 +1400,7 @@
     note(ctx) { if ((ctx.s.dm || ctx.s.D) && ctx.mode === 'show') return ''; const s = ctx.s, n = N(s); return n && ctx.shown('a') ? `<span class="w2-big">${n} of ${s.C * s.R} squares shaded</span>` : ''; },
     summary: ctx => { const s = ctx.s; return { cols: s.C, rows: s.R, shaded: N(s), style: s.style, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      if (ctx.s.D && window.AwsajArr && window.AwsajArr.draw(ctx, 'The shape')) return;
+      if ((ctx.s.D || ctx.tr) && window.AwsajArr && window.AwsajArr.draw(ctx, 'The shape')) return;
       if (ctx.s.dm && !(ctx.mode === 'show' && ctx.dplan)) { ctx.s.dm = 0; ctx.s.lit = 0; if (ctx.s.sh) { ctx.s.sh = null; } }      // Try it: the plain grid
       if (ctx.s.dm === 2) return this.drawPm(ctx);
       if (ctx.s.dm === 3) return this.drawSh(ctx);

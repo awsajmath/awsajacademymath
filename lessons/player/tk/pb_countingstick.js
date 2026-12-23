@@ -148,10 +148,34 @@
     if (!hp && Element.prototype.animate) gs.forEach((x, k) => { try { an.push(x.el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 300, delay: k * 120, fill: 'backwards' })); } catch (e) { /* */ } });
     return { ms: Math.max((hp && hp.ms) || 0, 540, hp ? 0 : gs.length * 120 + 300), stop: () => { if (hp) hp.stop(); an.forEach(a => { try { a.finish(); } catch (e) { /* */ } }); } };
   }
-  const frameSteps = list => list.map((x, i) => {
+  /* Try it: the student jumps on the stick (a tap = the next jump, its number shows as it lands; a "?" stays a "?"). After the
+     first move, a step of 1 jump asks for the number on the card, as the last step does (tk.js). */
+  function handOf(list, i, moves) {
+    const D = list[i].D, P = i ? list[i - 1].D : null; if (!P || i === list.length - 1) return undefined;
+    const nh = D.H.slice(P.H.length), n = nh.length; if (!n || n > 6 || D.H.length <= P.H.length || P.H.some((h, k) => h.a !== D.H[k].a || h.b !== D.H[k].b)) return undefined;
+    const sv = PB.htmlNum(stepText(D)), back = nh[0].b < nh[0].a, bx = k => PB.htmlNum(valText(D, k)).replace(/(^|>)(−?[\d,.]+)(?=<|$)/g, '$1[[$2]]'), q = nh.map(h => h.b).filter(b => P.L[b] === 'q' || n === 1 && P.L[b] !== 'on' && P.L[b] !== 'b').filter(b => n === 1 || new RegExp(`(?<![\\d,.])${valText(D, b).replace(/[.]/g, '\\.')}(?![\\d]|,\\d)`).test(list[i].say.replace(/<[^>]+>/g, ' ')));
+    const w = back ? ' back' : '', more = P.H.length && !P.H.some(h => h.t), ask = `Make ${n} ${more ? 'more ' : ''}jump${n === 1 ? '' : 's'}${w} of ${sv}. Tap the stick.`;
+    const hint = q => q.length ? `Start at ${PB.htmlNum(valText(D, back ? q[0] + 1 : q[0] - 1))}. ${back ? 'Take away' : 'Add'} ${sv}.` : undefined;
+    const dir = back ? -1 : 1, st = nh[0].a, end = back ? 0 : D.N, max = Math.min(Math.abs(end - st), n + 1);
+    if (moves >= 2 || n === 1 && moves) return n > 1 ? undefined : { ask: `Jump${w} ${sv}${more ? ' more' : ''}. You land on ${bx(nh[0].b)}.`, hint: hint(q) };
+    return { move: true, ask, start: S => { S.dm = JSON.parse(JSON.stringify(P)); S.T = { m: 'jump', n: 0, to: n, max, st, dir, c: nh[0].c, ts: nh.map(h => h.t), L: D.L, H0: P.H.length }; }, 
+      check: S => S.T.n === n ? true : S.T.n ? `You made ${S.T.n} jump${S.T.n === 1 ? '' : 's'}.` : 'Tap the stick to jump.' };
+  }
+  function drawHand(ctx, rm) {
+    const s = ctx.s, T = s.T, D = JSON.parse(JSON.stringify(s.dm)), Hd = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.45)), 300, 900);
+    for (let k = 1; k <= T.n; k++) { const b = T.st + T.dir * k; D.H.push({ a: b - T.dir, b, c: T.c, t: T.ts[k - 1] || '' }); if (!D.L[b] || D.L[b] === 'on') D.L[b] = 'on'; }
+    const out = renderDemo(D, Hd), G = dmLay(D, Hd), k = Math.max(out.W / Math.max(60, rm.w), out.H / Math.max(60, rm.h)), at = T.st + T.dir * T.n, can = T.n < T.max, x = G.x0 + G.sp * Math.min(at, at + T.dir), y = G.sy + G.dy;
+    const hy = Math.min(48 * k, 140), top = Math.min(y, y + G.sh / 2 - hy / 2), hh = Math.max(G.sh, hy);
+    let g = can ? `<g data-hand="jump" role="button" tabindex="0" aria-label="Make 1 jump" style="cursor:pointer;outline:none;touch-action:manipulation"><rect x="${G.x0 - 10}" y="${top - 10}" width="${G.x1 - G.x0 + 20}" height="${hh + 20}" fill="transparent"/><rect x="${x + 1}" y="${y - 3}" width="${G.sp - 2}" height="${G.sh + 6}" rx="8" fill="rgba(255,255,255,.55)" stroke="#1857b8" stroke-width="6" stroke-dasharray="13 8"/></g>` : '';
+    if (T.n) g += window.AwsajArr.backBtn(T.dir < 0 ? 30 * k : DW - 30 * k, 30 * k, k);
+    ctx.v.box.innerHTML = out.svg.replace('<svg ', '<svg data-try="jump" ').replace(/<\/svg>$/, g + '</svg>'); ctx._dmSvg = null; ctx.minFs = out.fs; size(ctx, out.W, out.H);
+    window.AwsajArr.touch(ctx, h => { if (ctx.hop && ctx.hop.stop) ctx.hop.stop(); ctx.act(() => { const t = ctx.s.T; if (h === 'jump') t.n++; else t.n--; }); const el = h === 'jump' && [...ctx.svg().querySelectorAll('.cs-hop')].pop(); if (el && !RMQ()) ctx.hop = hopIt(ctx, ctx.svg(), [{ el }], true); });
+  }
+  const frameSteps = list => { let mv = 0; return list.map((x, i) => {
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null;
-    return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: prev ? ctx => morph(ctx, prev, x.D) : null };
-  });
+    const tr = x.try !== undefined ? x.try : handOf(list, i, mv); if (tr && tr.move) mv++;
+    return { say: x.say, try: tr, run: S => { S.dm = JSON.parse(j); }, anim: prev ? ctx => morph(ctx, prev, x.D) : null };
+  }); };
 
   /* ---------------- the plans */
   const cl = o => JSON.parse(JSON.stringify(o));
@@ -662,6 +686,7 @@
       const s = ctx.s, rm = ctx.room();
       // a tap in Show me leaves the steps: Try it goes on from the plan's stick (below)
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
+      if (s.dm && s.T && ctx.tr && ctx.tr.move && !ctx.tr.done && window.AwsajArr) return drawHand(ctx, rm);
       if (s.dm) {
         const Hd = clamp(Math.round(DW * (rm.w > 40 && rm.h > 40 ? rm.h / rm.w : 0.45)), 300, 900), out = renderDemo(s.dm, Hd);
         // the same picture is not drawn again (a hop in flight keeps going)
