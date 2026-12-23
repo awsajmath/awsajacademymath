@@ -30,6 +30,22 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const icon = n => { const I = window.AwsajIcons; return I && I.has && I.has(n) ? I.svg(n, { cls: 'lu' }) : ''; };
 
+  /* an assessment question with help on (lessons/paper/paper.js, L.paper.asks): the problem as its lesson shows it. Its lesson slide
+     is kept off the screen, and the types (cpa_types.js) and the Steps read the problem there, as they do in the lesson:
+     AwsajAsk(q) = {el, tpl, slug, q, id, grade, title}, or null when the question has none. */
+  const ASKS = {};
+  window.AwsajAsk = q => {
+    if (q in ASKS) return ASKS[q];
+    const a = L.paper && L.paper.asks && L.paper.asks[q]; if (!a || !a.html || !document.body) return a ? null : (ASKS[q] = null);
+    const h = document.createElement('div'); h.className = 'ask-src'; h.setAttribute('aria-hidden', 'true'); h.inert = true;
+    h.style.cssText = 'position:fixed;left:-20000px;top:0;width:1600px;height:900px;visibility:hidden;pointer-events:none'; h.innerHTML = a.html;
+    const sec = h.firstElementChild; if (!sec) return (ASKS[q] = null);
+    sec.style.display = 'block'; document.body.appendChild(h);
+    const L0 = a.at ? [...sec.querySelectorAll(a.at)] : [], el = a.at ? L0[a.i] : sec, tpl = el && el.tagName === 'LI' ? [...sec.querySelectorAll('template.ypop')][a.i] || null : null;
+    return (ASKS[q] = el ? Object.assign({}, a, { el, tpl }) : null);
+  };
+  let ASK = null;   // the ask of the problem whose steps are being made
+
   /* ---------------------------------------------------------------- colors: one per role (PROBSTEPS.md) */
   const C = {
     given: '#1565C0',          // the numbers given in the problem (grid blue x): + underline
@@ -2990,6 +3006,7 @@
   }
   // the problem's numbers as boxes: the ones the step uses lit, the answer box filled on the last step
   function drawChips(p, st) {
+    if (p.fig) return p.fig[st.final ? 1 : 0].replace('<svg', '<svg class="ps-svg ps-chips" role="img"');
     const n = p.list.length + 1, cw = Math.min(200, 940 / n), H = 150; let s = svgOpen(H, 'ps-chips', 'numbers');
     p.list.forEach((x, i) => { const cx = 500 - n * cw / 2 + cw * i + cw / 2, now = st.now.includes(i) || st.lit.some(y => near(y, x)), done = st.done.includes(i);
       s += `<rect x="${cx - cw / 2 + 8}" y="30" width="${cw - 16}" height="86" rx="14" fill="${now ? C.nowFill : '#fff'}" stroke="${now ? C.now : done ? C.done : C.given}" stroke-width="${now ? 6 : 3}"/>` + T(cx, 90, fmt(x), ` text-anchor="middle" font-size="${Math.min(44, cw / (String(x).length * 0.62 + 0.5))}"` + roleTxt(now ? 'now' : 'given')); });
@@ -3127,13 +3144,13 @@
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
     // Mastery Practice (mastery.js): each problem's slide carries its key
-    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) at[q] = { el: s, kind: 'slide' }; });
+    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) { at[q] = { el: s, kind: 'slide' }; const g = window.AwsajMastery && window.AwsajMastery.sign && window.AwsajMastery.sign(q); if (g) at[q].ans = g; } });
     // Homework (homework.js): one question per slide, with the paper's own steps
     secs.forEach(s => { const q = s.dataset.sec === 'Homework' && s.dataset.q; if (q && GP[q]) at[q] = { el: s, kind: 'slide', ans: GP[q].pans || '' }; });
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
+  const SKIP = '.bar, .badge, .pp-n, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
   // raw: as main reads it (what decides the steps, the picture and their sources stays the same); else as shown: its
   // fractions as 1⁄4, its decimals whole
   function textOf(el, raw) {
@@ -3365,7 +3382,7 @@
     return '';
   }
   function cardPicHTML(it) {
-    const pic = it.el && it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .wvis svg, .ymini svg, .vis svg, .pvis img, .cvis img, .evis img, .wvis img, :scope > svg, :scope > img');
+    const from = it.ask ? it.ask.el : it.el, pic = from && from.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .wvis svg, .ymini svg, .vis svg, .pvis img, .cvis img, .evis img, .wvis img, :scope > svg, :scope > img');
     if (!pic || pic.closest('.pm, button')) return '';
     const c = pic.cloneNode(true); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
     c.classList.add('ps-ownpic'); c.removeAttribute('width'); c.removeAttribute('height');
@@ -3469,8 +3486,8 @@
   const HW = { hop: 'jump', hops: 'jumps', hopped: 'jumped', hopping: 'jumping' };
   const house = t => String(t).replace(/\b([Hh])(op|ops|opped|opping)\b/g, (m, h, r) => { const w = HW['h' + r]; return h === 'H' ? w[0].toUpperCase() + w.slice(1) : w; })
     .replace(/\b([Ll])ots of\b/g, (m, l) => (l === 'L' ? 'Groups' : 'groups') + ' of')
-    .replace(/\b(\d+) over (\d+)\b/g, (m, n, d) => fracLesson() ? `${n}/${d}` : m);   // a fraction lesson's "1 over 4" is written 1/4 (stacked)
-  const fracLesson = () => { const L = window.LESSON || {}; return /fraction|half|halves|third|quarter|fourth|tenth|hundredth|equal parts|whole/i.test(String(L.title || '') + ' ' + String(L.slug || location.pathname)); };
+    .replace(/(?<![\d,])(\d+) over (\d+)\b(?!,\d)/g, (m, n, d) => fracLesson() ? `${n}/${d}` : m);   // a fraction lesson's "1 over 4" is written 1/4 (stacked)
+  const fracLesson = () => { const L = window.LESSON || {}; return /fraction|half|halves|third|quarter|fourth|tenth|hundredth|equal parts|whole/i.test(ASK ? ASK.title + ' ' + ASK.slug : String(L.title || '') + ' ' + String(L.slug || location.pathname)); };
   // fractions in the notes stacked (numerator over denominator), the numbers keep their colours
   const stackFr = h => String(h).replace(/((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)[\/\u2044]((?:<(?:b|span)[^>]*>)?\d+(?:<\/(?:b|span)>)?)(?![\d/\u2044])/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
     .replace(/((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)\s*\u2044\s*((?:<(?:b|span)[^>]*>)?(?:\d+|□|\?)(?:<\/(?:b|span)>)?)/g, (m, n, d) => `<span class="ps-fr"><span class="ps-fn">${n}</span><span class="ps-fd">${d}</span></span>`)
@@ -3582,23 +3599,28 @@
   // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
   // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
   const WRITE = {};
-  function writeOf(q) { const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+  function writeOf(q) { if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
     if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
     if (it.data) return it.data;
+    // the problem types load beside the page (cpa.js): a problem worked out before them would keep plain words in place of its own steps
+    for (let t = 0; !window.AwsajCPA && t < 60 && document.querySelector('script[src*="player/cpa.js"]'); t++) await new Promise(ok => setTimeout(ok, 50));
+    if (window.AwsajTypesReady && !window.AwsajCPATypes) await window.AwsajTypesReady;
+    if (it.data) return it.data;
     try { it.el.awsajQ = it.q; } catch (e) { }   // the type gaps-g4-g5 finds the problem's own pictures by it
-    const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
+    const ask = it.ask, from = ask ? ask.el : it.el, tpl = ask ? ask.tpl : it.tpl;   // an assessment question is read as its lesson shows it
+    const tnode = tpl ? (() => { const d = document.createElement('div'); d.appendChild(tpl.content.cloneNode(true)); return d; })() : from;
     // the steps, their source and the picture come from the problem as main reads it (text, ans); what the Steps show then
     // reads it again with its fractions and decimals as on the slide (shownText, shownAns; Tim, 10 Dec)
     const text = textOf(tnode, true), shownText = it.text = textOf(tnode);
     it.boxes = boxesOf(tnode);
-    const ansNode = it.ansEl || (it.ans ? null : it.el.querySelector('.answer'));
-    const ans = it.ans || (ansNode || {}).textContent || '', shownAns = ansNode ? textFr(ansNode) : ans;
+    const ansNode = it.ansEl || (ask && from.querySelector('.answer')) || (it.ans ? null : it.el.querySelector('.answer'));
+    const ans = (ask && ansNode ? ansNode.textContent : it.ans) || (ansNode || {}).textContent || '', shownAns = ansNode ? textFr(ansNode) : ans;
     // the sources in turn (engine, paper, guide, the problem itself); one whose steps do not fit the card (another problem's
     // numbers, an answer that is not the card's) is skipped; when none fits the problem has no Steps and is listed to fix
     // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
-    const card = { el: it.el, tpl: it.tpl, ans };
+    const card = { el: from, tpl, ans };
     const cands = [
       async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => { const p = String(t).split(/\s*\|\|\s*/); return p.length > 1 ? { text: p.join(' '), split: p[0] } : { text: t }; }), type: it.m ? it.m.type : '', write: w } : null; },
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
@@ -3637,7 +3659,7 @@
       const tf = (ansT.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase()), tfL = (lt.match(/\b(true|false|yes|no)\b/gi) || []).map(w => w.toLowerCase());
       const dg = t => String(t).replace(/^\s*(for example|e\.g\.)\s*/i, '').replace(/\D/g, ''), sameD = dg(ansT).length > 1 && dg(lt).includes(dg(ansT));   // fractions read two ways (8⁄14 and 814)
       if ((!an.every(x => ln.some(y => near(x, y))) && !sameD) || (signs.length && !an.length && !signs.every(g => (lastS.text + lastS.change).includes(g))) || (tf.length && tf.join(' ') !== tfL.slice(-tf.length).join(' '))) lastS.change = lastS.change ? lastS.change + ' · ' + ansT : ansT; }
-    if (!src.example) cardExtras(src, it.el);
+    if (!src.example) cardExtras(src, from);
     if (!src.example) src.keys = it.boxes.map(b => b.an).filter(Boolean);
     // M16: a money or decimal + / − goes in columns even where the lesson's own steps were kept in words
     if (!src.example) src.decText = shownText;   // the problem as shown: its decimals whole (the main reading can drop the digits after a slide point)
@@ -3660,7 +3682,7 @@
     // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
     if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
     SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
-    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
+    SKIPN = skipOf(src); ASK = ask || null; let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; ASK = null; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
     if (!pvw && src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
     // a two-part story whose steps draw one bar: the bar is the picture, not part 1 worked out in columns from the first step
@@ -3678,7 +3700,7 @@
       const own = cardPicHTML(it);   // only when the card has its own picture to show instead (never a blank side)
       // a number line only where the lesson's method is one (quality check round 3, 11 Dec: 20 of 40 runs drew a line for a
       // bar, column, part-whole, fraction or shape method): counting on or back, jumps, make 10, 1 more or less
-      const allT = src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt, slug = String((window.LESSON || {}).slug || location.pathname);
+      const allT = src.steps.map(x => x.text + ' ' + (x.change || '')).join(' ') + ' ' + src.prompt, slug = it.ask ? it.ask.slug : String((window.LESSON || {}).slug || location.pathname);
       const lineWay = /number ?line|\bjump|\bhop|count(?:s|ing)? (?:on|back|up|in \d|by \d)|skip[- ]count|make (?:a )?(?:10|ten)\b|next (?:10|ten|hundred|100)|bridg|\b\d+ (?:more|less) than\b|\b(?:more|less) than \d/i.test(allT)
         || /number-line|counting|count-|1-more|1-less|more-and-less|more-or-less|across-a?-?10|making-10|make-10|add-10s|subtract-10s/.test(slug)
         // equal jumps for repeated addition (4 + 4 + 4) unless the steps work with groups
@@ -3750,11 +3772,14 @@
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD && !pvw) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = gp ? null : factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
+    // a Mastery Practice problem with its own picture (the percent bar, the hundred square): in place of number boxes or bare words;
+    // fg[2]: the last step is a column subtraction, so the column stays
+    { const fg = !src.example && window.AwsajMastery && window.AwsajMastery.fig && window.AwsajMastery.fig(it.q); if (fg && it.data && !(fg[2] && modelVis(it.data.model) === 'column')) { model = { kind: 'chips', list: [], ans: ansCore(src.answer), fig: fg }; it.data = { src, model, plan: plan(model, src.steps), it }; delete S.words[it.q]; } }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) askKnow(L, src.why.replace(/^Why\? /, '')); } catch (e) { }
-    try { src.goal = model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
+    try { src.goal = msGoal(it, src) || (model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src)); const L = src.steps[src.steps.length - 1], so = msSo(it, src, L) || soOf(it.data);
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
       else if (so && L) {
@@ -3764,7 +3789,7 @@
         // "Count back 1: 2. So 1 less than 3 is 2." / "46. So 40 + 6 = 46.": the bare answer before the So sentence goes (round 3)
         if (!bare && L.text) { const t0 = L.text; L.text = L.text.replace(/:\s*([\d,.]+(?:\s*[⁄\/]\s*\d+)?)\s*\.?\s*$/, (m, v) => has(v) ? '.' : m).replace(/(^|[.!?]\s+)([\d,.]+)\.\s*$/, (m, pre, v) => has(v) ? pre : m).trim();
           if (!L.text) L.text = ''; else if (L.text !== t0 && !/[.!?]$/.test(L.text)) L.text += '.'; }
-        L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
+        L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '').replace(/[\w%²³]$/, '$&.') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
     // L5: the written goal and Why win; the last step already holds its So line
     if (src.write) { if (src.write.goal) src.goal = src.write.goal; if (src.write.why) { src.why = 'Why? ' + src.write.why; const L = src.steps[src.steps.length - 1]; if (L) { askKnow(L, src.write.why); L.text = src.write.steps[src.write.steps.length - 1]; L.so = L.text; L.change = ''; } } }
@@ -4010,6 +4035,27 @@
     if (imp) return 'We ' + lowF(imp).replace(/□/g, '?').replace(/[.]$/, '') + '.';
     return box ? 'We find the missing number' + ((box.match(/□/g) || []).length > 1 ? 's.' : '.') : '';
   }
+  // a Mastery Practice task of one sentence is its own goal: "We write 10.186 in expanded form.", "We find 10 times 5,000."
+  function msGoal(it, src) {
+    if (!/^mastery/.test(it.q) || src.example) return '';
+    const P = (src.prompt || '').trim(), low = t => t.charAt(0).toLowerCase() + t.slice(1); let m;
+    if ((m = /^(Write the next 2 numbers|Find the missing number): /.exec(P))) return `We ${low(m[1])}.`;
+    if ((m = /^(What is|Write|Round) (?!<)([^?!:]+?)[.?]?$/.exec(P)) && !/[.] [A-Z]/.test(m[2])) return `We ${m[1] === 'What is' ? 'find' : low(m[1])} ${m[2]}.`;
+    // "How many parts does Ali walk?" is "find how many parts Ali walks", "How many cups can it fill?" "how many cups it can fill"
+    if ((m = /(?:^|[.] )How (many|much|far|long)( [a-z ]+?)? (does|do|did|can) (it|they|[A-Z][a-z]+|each [a-z]+|the [a-z]+) ([a-z]+)([^?.]*)\?$/.exec(P))) {
+      const v = m[5], w = m[3] === 'does' ? (v === 'have' ? 'has' : v.replace(/([^aeiou])y$/, '$1ie').replace(/(s|sh|ch|x|o)$/, '$1e') + 's') : v;
+      if (m[3] !== 'did' && !/^(do|does|is|are)$/.test(v)) return `We find how ${m[1]}${m[2] || ''} ${m[4]} ${m[3] === 'can' ? 'can ' : ''}${w}${m[6]}.`;
+    }
+    if ((m = /(?:^|[.] )How (long|far|heavy|tall) is ((?:it|[A-Z][a-z]+|each [a-z]+|the [a-z]+))( [a-z ]+)?\?$/.exec(P))) return `We find how ${m[1]} ${m[2]} is${m[3] || ''}.`;
+    if ((m = /(?:^|[.] )How (many [a-z ]+?|much [a-z ]+?) (are|is) there( [^?.]*)?\?$/.exec(P))) return `We find how ${m[1]} there ${m[2]}${m[3] || ''}.`;
+    return '';
+  }
+  // a Mastery Practice word problem ends in one plain sentence that always reads right: "So the answer is 4 3/8 km."
+  function msSo(it, src, L) {
+    if (/^Write: [^=]+$/.test(L && L.text || '') && L.text.includes(ansCore(src.answer))) return '';
+    if (!/^mastery/.test(it.q) || src.example || !L || !/\?\s*$/.test(src.prompt || '') || /^Answer:|(^|[.!?]\s+)So\b/.test(L.text || '') || YESNO.test(qParts(src.prompt).q || '')) return '';
+    const a = ansCore(src.answer); return /\d/.test(a) ? `So the answer is ${a}.` : '';
+  }
   function soOf(data) {
     const cs = chSplit(data.src); if (!cs) return soOf0(data);
     const so = soOf0(Object.assign({}, data, { src: noChoices(data.src, cs) })), r = cs.right >= 0 ? cs.ch[cs.right] : '';
@@ -4187,6 +4233,8 @@
     if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
     qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
+    // a box after a whole sentence ("Multiply 24 × 15."): room before it, and wide enough to look like a place for the answer
+    qline.querySelectorAll('.ps-abox').forEach(b => { const t = b.previousSibling; if (t && t.nodeType === 3 && /[.!?]\s*$/.test(t.data) && b.querySelectorAll(':scope>.jd').length === 1) b.classList.add('ps-after'); });
     st.boxes = [...qline.querySelectorAll('.ps-abox')].map(b => ({ el: b, empty: b.innerHTML }));
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
@@ -4816,11 +4864,19 @@
     if (P0.length) [...host.querySelectorAll('svg text')].forEach(t => { const x = t.textContent.trim(); if (!(was[x] > 0)) return; const p = textAt(host, t), j = P0.findIndex((q, i) => !used[i] && before[i] === x && q[0] === p[0] && Math.abs(q[1] - p[1]) < .015 && Math.abs(q[2] - p[2]) < .015); if (j >= 0) { used[j] = 1; was[x]--; stay.add(t); } });
     const fresh = [...host.querySelectorAll('svg text')].filter(t => { if (stay.has(t)) return false; const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
     if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : ask.res === '1' && mine.length > 2 ? [] : mine).forEach(t => { n0++; put(t, ask.res, '?', /=/.test(t.textContent)); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
+    // a number written one digit in each column (120 in a multiplication grid): its digits show as ? too
+    // (or the number a later sum of the same step finds: 25, then 25 + 1 = 26)
+    [String(ask.res || '')].concat(ask.res != null ? (ask.more || []).map(String) : []).map(x => x.replace(/,/g, '')).forEach(dg => { if (n0 || !/^\d{2,7}$/.test(dg)) return; const D = [...host.querySelectorAll('svg text')].filter(t => !stay.has(t) && /^\d$/.test(t.textContent.trim())).map(t => { const b = t.getBoundingClientRect(); return { t, v: t.closest('svg'), c: t.textContent.trim(), x: b.x + b.width / 2, y: b.y + b.height / 2, h: b.height }; });
+      const runs = D.map(d => { const r = [d]; let gap = 0; if (d.c !== dg[0]) return null; for (let i = 1; i < dg.length; i++) { const a = r[i - 1], z = D.filter(q => q.v === a.v && q.x > a.x + a.h * .3 && Math.abs(q.y - a.y) < a.h * .25).sort((p, q) => p.x - q.x)[0]; if (!z || z.c !== dg[i] || (gap && Math.abs(z.x - a.x - gap) > gap * .25)) return null; gap = z.x - a.x; r.push(z); }
+        return D.some(q => q.v === d.v && Math.abs(q.y - d.y) < d.h * .25 && ((q.x < d.x && d.x - q.x < gap * 1.3) || (q.x > r[r.length - 1].x && q.x - r[r.length - 1].x < gap * 1.3))) ? null : r; }).filter(Boolean);
+      const run = runs.sort((a, b) => b[0].y - a[0].y)[0]; if (run) { run.forEach(d => { d.t.textContent = '?'; }); n0 += run.length; } });
     const fr = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(ask.res || '');   // a stacked fraction: 3 over 5 shows as ? over 5 (a whole number before it waits)
     if (fr && !n0) { const all = [...host.querySelectorAll('svg text')], c = t => { const b = t.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2, h: b.height, l: b.x, r: b.right }; }, is = (t, s) => t.textContent.trim() === s;
       const top = fresh.filter(t => is(t, fr[2]) && all.some(z => { if (z === t || !is(z, fr[3])) return false; const a = c(t), b = c(z); return Math.abs(a.x - b.x) < a.h * .4 && b.y - a.y > a.h * .6 && b.y - a.y < a.h * 2.2; })).pop();
       if (top) { const a = c(top), w = fr[1] && fresh.find(t => is(t, fr[1]) && Math.abs(c(t).y - a.y) < a.h * 1.6 && a.l - c(t).r > -4 && a.l - c(t).r < a.h); top.textContent = '?'; if (w) w.textContent = ''; n0++; } }
-    fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
+    // the digits of the problem's own numbers stay (509 + 416: its 5 and 1 are not the 1 and 5 of 9 + 6 = 15): only the digits written on top of them wait
+    const src = S.open && S.open.data ? String(S.open.data.src.prompt || '') : '', own = {}; if ((ask.more || []).length) { const N0 = [...new Set(nums(src).map(String))].join(' '), kept = [...host.querySelectorAll('svg text')].filter(t => !fresh.includes(t)).map(t => t.textContent.trim()); ask.more.forEach(d => { own[d] = N0.split(d).length - 1 - kept.filter(x => x === String(d)).length; }); fresh.sort((a, b) => a.getBoundingClientRect().y - b.getBoundingClientRect().y); }
+    fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null && own[n]-- > 0) return; if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
   }
   // an answer that takes the place of a ? stays inside its box: the letters get smaller (360 ran over a box drawn for one digit)
   function fitQ(t) { try { const v = t.closest('svg'), b = t.getBBox(), mx = b.x + b.width / 2, my = b.y + b.height / 2; if (t.getAttribute('transform') || !b.width) return;
@@ -4891,8 +4947,8 @@
     const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
-      const last = i === M - 1 && !(ask && i === k), tx = ask && i === k ? ask.text : s.text;
-      const so = last ? soLine(data, s.text) : '';
+      const last = i === M - 1 && !(ask && i === k); let tx = ask && i === k ? ask.text : s.text;
+      const so = last ? soLine(data, s.text) : ''; if (so && /[\w%]$/.test(tx || '')) tx += '.';      // "7 × 5% = 35%. So the percent walked is 35%."
       return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(tx, last)}${so ? ` <span class="ps-l ps-so">${stackFr(noteHTML(so, st.given, ansNums, true, true))}</span>` : ''}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${!(ask && i === k) && s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-decide button').forEach(b => { b.onclick = e => { e.stopPropagation(); (st.choice = st.choice || {})[k] = b.dataset.v; show(st, k); }; });
@@ -5384,11 +5440,12 @@
       const q = key.replace(/^prereq-/, 'pre-');
       const m = (R2.list || []).find(x => x.q === q && x.cl);
       const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', ansEl: pl.ansEl || null, tpl: pl.tpl || null, m: m || null, guide: guideSteps(q, false, pl), paper: ownPaper(q) };
+      it.ask = window.AwsajAsk(q);
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = async () => {
       // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
-      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && w.pic && (w.steps || []).length); }
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || L.paper) && (w.steps || []).length); }
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;

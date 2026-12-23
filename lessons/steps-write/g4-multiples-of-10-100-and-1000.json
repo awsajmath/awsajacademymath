@@ -613,19 +613,28 @@
  "exit-0": {
   "goal": "We find: 13 × 300 in 2 steps.",
   "steps": [
-   "300 is 3 × 100.",
-   "Step 1: 13 × 3 = 39.",
-   "Step 2: 39 × 100.",
-   "So 39 × 100 = 3,900, and 13 × 300 = 3,900."
+   "300 is 100 × 3.",
+   "Step 1: 13 × 100 = 1,300.",
+   "Step 2: 1,300 × 3.",
+   "So 1,300 × 3 = 3,900, and 13 × 300 = 3,900."
   ],
-  "why": "× 300 is the same as × 3, then × 100.",
+  "why": "× 300 is the same as × 100, then × 3.",
   "say": [
-   "300 is 3 × 100.",
-   "13 × 3 = 39.",
-   "39 × 100 = 3,900."
+   "300 is 100 × 3.",
+   "13 × 100 = 1,300.",
+   "1,300 × 3 = 3,900."
   ],
-  "answer": "13 × 3 = 39. 39 × 100 = 3,900.",
-  "keep": [{"k": "eq", "rows": ["300 = 3 × 100"]}, [{"k": "mach", "in": "13", "ops": ["× 3", "× 100"], "mid": ["39"], "out": "?"}, {"k": "eq", "rows": ["13 × 3 = 39"]}], [{"k": "mach", "in": "13", "ops": ["× 3", "× 100"], "mid": ["39"], "out": "?"}, {"k": "eq", "rows": ["39 × 100 = ?"]}], [{"k": "mach", "in": "13", "ops": ["× 3", "× 100"], "mid": ["39"], "out": "3,900"}, {"k": "eq", "rows": ["13 × 300 = 3,900"]}]]
+  "answer": "13 × 100 = 1,300. 1,300 × 3 = 3,900.",
+  "keep": [{"k": "eq", "rows": ["300 = 100 × 3"]}, [{"k": "mach", "in": "13", "ops": ["× 100", "× 3"], "mid": ["1,300"], "out": "?"}, {"k": "eq", "rows": ["13 × 100 = 1,300"]}], [{"k": "mach", "in": "13", "ops": ["× 100", "× 3"], "mid": ["1,300"], "out": "?"}, {"k": "eq", "rows": ["1,300 × 3 = ?"]}], [{"k": "mach", "in": "13", "ops": ["× 100", "× 3"], "mid": ["1,300"], "out": "3,900"}, {"k": "eq", "rows": ["13 × 300 = 3,900"]}]],
+  "pic": {"fp": "zp3a4c", "make": [
+    ["Make 13 with counters. Now × 100. Which columns do the counters go to?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}]}],
+    ["Each counter moves 2 columns left. 13 × 100 = 1,300.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3}]}],
+    ["Now × 3. Make 3 groups of 1,300. How many thousands? How many hundreds?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3}, {"Th": 1, "H": 3}, {"Th": 1, "H": 3}]}]], "see": [
+    ["Look at the 2 arrows. 300 is 100 × 3: first × 100, then × 3.", {"k": "own", "marks": [["ring", 66, 3, 98, 36], ["ring", 226, 3, 66, 36]]}],
+    ["Step 1: 13 × 100. Every digit moves 2 places left. What number is it?", [{"k": "own", "marks": [["t", 187, 70, "?", "o", 30]], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["13", "????"]}]],
+    ["13 × 100 = 1,300. Write it in the first box.", [{"k": "own", "marks": [["t", 187, 70, "1,300", "b", 28]], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": ["13", "1,300"]}]],
+    ["Step 2: × 3. Draw 3 bars of 1,300. How much is 3 × 1,300?", [{"k": "own", "marks": [["t", 187, 70, "1,300", "b", 28], ["t", 331, 70, "?", "o", 30]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1300, "1,300", "o"], [1300, "1,300", "o"], [1300, "1,300", "o"]], "top": "?"}]}]],
+    ["So add 3 thousands and 9 hundreds. Write it in the last box.", [{"k": "own", "marks": [["t", 187, 70, "1,300", "b", 28], ["t", 331, 70, "?", "o", 30]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [300, "300", "o"], [300, "300", "o"], [300, "300", "o"]], "under": [[0, 2, "3 thousands"], [3, 5, "9 hundreds"]]}]}]]]}
  },
  "exit-1": {
   "goal": "We find: 4,200 ÷ 70 in 2 steps.",

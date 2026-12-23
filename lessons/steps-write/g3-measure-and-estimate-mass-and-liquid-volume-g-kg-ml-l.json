@@ -434,6 +434,14 @@
    "A melon is about 2 kg."
   ],
   "answer": "2 kg",
-  "keep": [{"k": "own"}, [{"k": "own", "h": 200}, {"k": "cards", "items": [["2 g", "about 2 paper clips"], ["2 kg", "about 2 big water bottles"]], "w": 2}], [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["2 g", ["2 kg", "now"]], {"per": 4}]]}]]
+  "keep": [{"k": "own"}, [{"k": "own", "h": 200}, {"k": "cards", "items": [["2 g", "about 2 paper clips"], ["2 kg", "about 2 big water bottles"]], "w": 2}], [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["2 g", ["2 kg", "now"]], {"per": 4}]]}]],
+  "pic": {"fp": "1gpwse7", "make": [
+    ["Hold 2 paper clips. They are about 2 g. Are they light or heavy?", {"k": "gk", "p": [["row", ["em", "📎", "1 g"], ["em", "📎", "1 g"], {"gap": 10}]]}],
+    ["Hold 2 big bottles of water. They are about 2 kg.", {"k": "jug", "jugs": [{"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "about 1 kg"}, {"max": 1, "step": 1, "lev": 1, "unit": "L", "t": "about 1 kg"}]}],
+    ["Now lift a melon. Does it feel like the clips or the bottles?", [{"k": "own", "h": 190}, {"k": "cards", "items": [["2 paper clips", "about 2 g"], ["2 big bottles", "about 2 kg"]]}]]], "see": [
+    ["Look at the melon. How heavy is it to lift?", {"k": "own", "h": 300}],
+    ["2 g is about 2 paper clips. Is a melon as light as that?", [{"k": "own", "h": 190}, {"k": "cards", "items": [["2 kg", " "], ["2 g", "2 paper clips"]], "now": [1]}]],
+    ["2 kg is about 2 big bottles of water. Is a melon like that?", [{"k": "own", "h": 190}, {"k": "cards", "items": [["2 kg", "2 big bottles"], ["2 g", "2 paper clips"]], "now": [0]}]],
+    ["So circle the mass that fits a melon.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["2 kg", "2 g"]}]]]}
  }
 }

@@ -570,6 +570,15 @@
    "I circle True."
   ],
   "answer": "True. With the same denominator, the greater numerator is the greater fraction.",
-  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 4, "z": 34}]]}, {"k": "frac", "items": [[3, 5, "3/5", "b"], [2, 5, "2/5", "g"]]}, [{"k": "frac", "items": [[3, 5, "3/5", "b"], [2, 5, "2/5", "g"]]}, {"k": "gk", "p": [["eq", "3 parts > 2 parts", 32]]}], [{"k": "frac", "items": [[3, 5, "3/5", "b"], [2, 5, "2/5", "g"]]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4, "z": 34}]]}]]
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 4, "z": 34}]]}, {"k": "frac", "items": [[3, 5, "3/5", "b"], [2, 5, "2/5", "g"]]}, [{"k": "frac", "items": [[3, 5, "3/5", "b"], [2, 5, "2/5", "g"]]}, {"k": "gk", "p": [["eq", "3 parts > 2 parts", 32]]}], [{"k": "frac", "items": [[3, 5, "3/5", "b"], [2, 5, "2/5", "g"]]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4, "z": 34}]]}]],
+  "pic": {"fp": "1e4cx9r", "make": [
+    ["Take 2 strips of the same length. Fold each one into 5 equal parts.", {"k": "frac", "items": [[0, 5, "strip 1"], [0, 5, "strip 2", "g"]]}],
+    ["Color 3 parts on strip 1. Color 2 parts on strip 2.", {"k": "frac", "items": [[3, 5, "3/5"], [2, 5, "2/5", "g"]]}],
+    ["Put them one under the other. Which color is longer?", [{"k": "frac", "items": [[3, 5, "3/5"], [2, 5, "2/5", "g"]]}, {"k": "eq", "rows": ["3/5 ? 2/5"]}]]], "see": [
+    ["Test the sentence. Take 3/5 and 2/5: the same denominator.", {"k": "eq", "rows": [["3/5 and 2/5", "denominators: 5 and 5"]]}],
+    ["Draw both. The parts are the same size. Which is greater?", [{"k": "frac", "items": [[3, 5, "3/5"], [2, 5, "2/5", "g"]]}, {"k": "eq", "rows": ["3/5 ? 2/5"]}]],
+    ["3 parts is more than 2 parts. 3/5 > 2/5. Test 5/8 and 7/8 too.", [{"k": "eq", "rows": ["3/5 > 2/5"]}, {"k": "frac", "items": [[5, 8, "5/8"], [7, 8, "7/8", "g"]]}]],
+    ["7 parts is more than 5 parts. 7/8 > 5/8. Look at the numerators.", [{"k": "eq", "rows": ["3/5 > 2/5", "7/8 > 5/8"]}, {"k": "frac", "items": [[5, 8, "5/8"], [7, 8, "7/8", "g"]]}]],
+    ["So is the greater numerator the greater fraction? Circle True or False.", [{"k": "eq", "rows": ["3/5 > 2/5", "7/8 > 5/8"]}, {"k": "gk", "p": [["opt", ["False", "True"], {"per": 2}]]}]]]}
  }
 }

@@ -427,6 +427,14 @@
    "6 hundreds + 4 hundreds = 10 hundreds."
   ],
   "answer": "60 + 40 = 100. 600 + 400 = 1,000.",
-  "keep": [[{"k": "gk", "p": [["tf", 6, 4]]}, {"k": "eq", "rows": ["6 + 4 = 10"]}], [{"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}, {"k": "eq", "rows": ["6 tens + 4 tens = 10 tens"]}], [{"k": "gk", "p": [["b10", 6, 0, 0]]}, {"k": "gk", "p": [["b10", 4, 0, 0]]}, {"k": "gk", "p": [["t", "600 and 400", "k", 30]]}, {"k": "eq", "rows": ["6 hundreds + 4 hundreds = 10 hundreds"], "size": 26}], [{"k": "gk", "p": [["t", "10 tens = 100     10 hundreds = 1,000", "k", 26]]}, {"k": "gk", "p": [["eq", "60 + 40 = {b:100}", 36]]}, {"k": "gk", "p": [["eq", "600 + 400 = {b:1,000}", 36]]}]]
+  "keep": [[{"k": "gk", "p": [["tf", 6, 4]]}, {"k": "eq", "rows": ["6 + 4 = 10"]}], [{"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 4, 0, {"lab": "40"}]]]}, {"k": "eq", "rows": ["6 tens + 4 tens = 10 tens"]}], [{"k": "gk", "p": [["b10", 6, 0, 0]]}, {"k": "gk", "p": [["b10", 4, 0, 0]]}, {"k": "gk", "p": [["t", "600 and 400", "k", 30]]}, {"k": "eq", "rows": ["6 hundreds + 4 hundreds = 10 hundreds"], "size": 26}], [{"k": "gk", "p": [["t", "10 tens = 100     10 hundreds = 1,000", "k", 26]]}, {"k": "gk", "p": [["eq", "60 + 40 = {b:100}", 36]]}, {"k": "gk", "p": [["eq", "600 + 400 = {b:1,000}", 36]]}]],
+  "pic": {"fp": "18uj47k", "make": [
+    ["Put 6 ones and 4 more ones. That is 10 ones.", [{"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 4]}]]}, {"k": "eq", "rows": ["6 + 4 = 10"]}]],
+    ["Put 6 rods and 4 more rods. How many tens?", [{"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 4, 0]}]]}, {"k": "eq", "rows": ["6 tens + 4 tens = ? tens"]}]],
+    ["Put 6 hundreds and 4 more hundreds. How many hundreds?", [{"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "6 hundreds"}], ["b10", 0, 0, 0, {"a": [4, 0, 0], "lab": "4 hundreds"}]]}, {"k": "eq", "rows": ["6 hundreds + 4 hundreds = ? hundreds"]}]]], "see": [
+    ["We know 6 + 4 = 10. Jump 6, then jump 4.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 6, "+6"], [6, 10, "+4"]]}],
+    ["Now each jump is in tens. Where do you land?", [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 6, "+6"], [6, 10, "+4"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 10, "jumps": [[0, 60, "+60"], [60, 100, "+40"]], "ask": [100]}]],
+    ["Now each jump is in hundreds. Where do you land?", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 10, "jumps": [[0, 60, "+60"], [60, 100, "+40"]], "ask": [100]}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 200, 400, 600, 800], "jumps": [[0, 600, "+600"], [600, 1000, "+400"]], "ask": [1000]}]],
+    ["So use 6 + 4 = 10. Write the 2 answers.", {"k": "eq", "rows": ["6 + 4 = 10", "60 + 40 = ?", "600 + 400 = ?"]}]]}
  }
 }

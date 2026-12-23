@@ -10,7 +10,10 @@
     [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
-    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
+    [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
+    [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]
   ];
   // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
   var TINF_OK = 0;
@@ -293,7 +296,7 @@
     var p = decodeURIComponent(u.pathname);
     for (var i = 0; i < RULES.length; i++) {
       var m = RULES[i][0].exec(p);
-      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + (RULES[i][2] || '') + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
     }
     return null;
   }
@@ -311,7 +314,8 @@
       var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
       if (t) return load(t.bundle).then(function (d) {
         if (d && Object.prototype.hasOwnProperty.call(d, t.key))
-          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+          return typeof d[t.key] === 'string' ? new Response(d[t.key], { status: 200, headers: { 'Content-Type': 'text/html' } })
+            : new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
         return real.apply(self, args);
       });
     } catch (e) { }
@@ -375,6 +379,8 @@
   async function getJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error('not found: ' + u.replace(ROOT, '')); return r.json(); }
 
   // every form in a file: [{id, name, version, paper, key, items:[{...item, section}]}]
+  // a domain assessment's list says domain-pre.pdf; its files are pre.pdf and post.pdf
+  const domPdf = p => String(p || '').replace(/(^|\/)domain-(pre|post)(-key)?\.pdf$/, '$1$2$3.pdf');
   function forms(d) {
     const out = [];
     if (d.format === 'awsaj-paper/1' || (d.paper && typeof d.paper === 'object' && !d.forms && (d.items || d.sections))) {
@@ -385,7 +391,10 @@
     }
     if (d.versions) Object.keys(d.versions).forEach(v => { const V = d.versions[v] || {};
       Object.keys(V.forms || {}).forEach(f => { const F = V.forms[f];
-        out.push({ id: v + '/' + f, name: F.name, version: V.name, paper: F.paper, key: F.key, minutes: F.minutes, items: (F.items || []).map(x => Object.assign({}, x)) }); }); });
+        // a unit's Before form opens with Part 1 (the key skills at earlier grades), as its paper does; Part 2 numbers on from it
+        const p1 = f === 'pre' && d.part1 && Array.isArray(d.part1.items) ? d.part1.items : [];
+        out.push({ id: v + '/' + f, name: F.name, version: V.name, paper: domPdf(F.paper), key: domPdf(F.key), minutes: F.minutes,
+          items: p1.map(x => Object.assign({}, x, { _sec: 'Part 1' })).concat((F.items || []).map((x, i) => Object.assign({}, x, p1.length ? { _sec: 'Part 2', n: p1.length + i + 1 } : {}))) }); }); });
     if (d.forms && !d.versions) Object.keys(d.forms).forEach(f => { const F = d.forms[f] || {}, items = [], secs = F.sections || [{ items: F.items || [] }];
       secs.forEach(s => (s.items || []).forEach(it => items.push(Object.assign({}, it, { _sec: secs.length > 1 ? s.title || '' : '' }))));
       const paper = F.paper || (d.paper && typeof d.paper === 'object' ? d.paper[f] : '') || '';
@@ -1015,9 +1024,53 @@
     const ans = ch[ai] != null && !isSvg(ch[ai]) ? plain(ch[ai]) : plain(it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer == null ? '' : it.answer);
     return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, ch.length ? { pix: ai } : {}, st ? { psteps: st } : {});
   }
+  /* ---------------------------------------------------------------- 1c. help on an assessment (Tim, 23 Dec: "all assessments should be able
+     to use tools, show me, and step by step animations for all problems"), &help=1. lessons/tests/help/<folder>.json names
+     the lesson problem each question comes from: {"<question id>": {l: "<lesson>", q: "youdo-3"}}. That problem's guide note
+     (Best tools, Make it, See it), its written steps (steps-write) and the problem as its lesson shows it are read from
+     the lesson itself, so a corrected lesson corrects the assessment too. A question with other numbers than its lesson has
+     its own card, write and ask in the file. Built by lessons/_kit/build_assess_help.py. */
+  const helpOf = {};
+  function lessonHelp(slug) {
+    return helpOf[slug] || (helpOf[slug] = Promise.all([
+      fetch(site('lessons/' + slug + '/')).then(r => r.ok ? r.text() : ''),
+      fetch(site('lessons/steps-write/' + slug + '.json')).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    ]).then(([html, write]) => ({ L: window.awsajLessonOf(html) || {}, doc: new DOMParser().parseFromString(html, 'text/html'), write })).catch(() => null));
+  }
+  // a You Do or Exit problem on its lesson's slides (as places() in player/probsteps.js finds it)
+  function lessonProblem(X, key) {
+    const secs = [...X.doc.querySelectorAll('#stage > section')], GP = X.L.guideProblems || {}, lab = (GP[key] || {}).label || '', part = key.split('-')[0];
+    const bar = s => { const b = s.querySelector(':scope > .bar'); return b ? b.textContent.trim() : ''; };
+    const at = re => { const m = re.exec(lab); return m ? +m[1] - 1 : -1; }, count = re => Object.keys(GP).filter(k => re[0].test(k) && re[1].test(GP[k].label || '')).length;
+    let list = [], i = -1, n = 0, at0 = '';
+    if (/^Extra Practice \d/.test(lab)) { i = at(/^Extra Practice (\d+)/); n = count([/./, /^Extra Practice \d+/]); list = secs.filter(s => s.dataset.sec === 'You Do' && /^Extra Practice/.test(bar(s))); }
+    else if (part === 'youdo') {
+      i = at(/^You Do (\d+)/); n = count([/^youdo-/, /^You Do \d+/]);
+      const yl = secs.find(s => s.dataset.sec === 'You Do' && s.querySelector('.ylist') && !s.querySelector('.ylist.ans'));
+      list = yl ? [...yl.querySelectorAll('.ylist > li')] : []; at0 = '.ylist > li';
+      if (list.length !== n) { list = secs.filter(s => s.dataset.sec === 'You Do' && s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s))); at0 = ''; }
+    } else if (part === 'exit') { i = at(/^Exit (\d+)/); n = count([/^exit-/, /^Exit \d+/]); const e = secs.find(s => s.dataset.sec === 'Exit'); at0 = '.egrid > .ecell'; list = e ? [...e.querySelectorAll(at0)] : []; }
+    else if (part === 'pre') { const c = secs.find(s => s.dataset.sec === 'Check' && s.querySelector('.ccell') && !s.querySelector('.aval')), ks = Object.keys(GP).filter(k => /^pre-/.test(k)).map(k => +k.slice(4)).sort((a, b) => a - b);
+      at0 = '.cgrid > .ccell'; list = c ? [...c.querySelectorAll(at0)] : []; n = ks.length; i = ks.indexOf(+key.slice(4)); }
+    const e = list.length === n ? list[i] : null;
+    return e ? { html: e.closest('section').outerHTML, at: at0, i } : { html: '' };   // its slide, and where the problem is on it
+  }
+  async function helpFor(src, F) {
+    let H; try { H = await getJSON(site(src.replace(/^\/+/, '').replace(/([^/]+)\/items\.json$/, 'help/$1.json'))); } catch (e) { return null; }
+    const out = {};
+    await Promise.all(F.items.map(async it => {
+      const h = H[it.id]; if (!h) return;
+      const X = h.l ? await lessonHelp(h.l) : null, g = X && (X.L.guideProblems || {})[h.q];
+      const card = h.card || (g && g.html) || ''; if (!card) return;
+      const at = X && !h.ask ? lessonProblem(X, h.q) : { html: h.ask || '' };
+      out[it.id] = { card, write: h.write || (h.ask ? null : X && X.write[h.q]) || null,
+        ask: { id: h.id || (X && X.L.id) || '', grade: h.grade || (X && X.L.grade) || '', title: h.title || (X && X.L.title) || '', slug: h.l || '', q: h.q || '', own: h.ask ? 1 : 0, html: at.html, at: at.at || '', i: at.i || 0 } };
+    }));
+    return out;
+  }
   const paperFile = src => { const m = /(?:^|\/)lessons\/papers\/([^/]+)\/([^/]+)\.json$/.exec(src || ''); return m ? m[1] + '/' + m[2] : ''; };
   // embed (lessons/player/homework.js): only the questions, as slides of the lesson itself: {pfx: their keys' prefix, name}
-  function build(d, F, isKey, srcPath, cells, nav, flu, embed) {
+  function build(d, F, isKey, srcPath, cells, nav, flu, embed, help, ask) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
     curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
@@ -1026,8 +1079,8 @@
     // an optional extra page (section "extra": true; Tim, 6 Dec): its questions come last, counted on their own
     const xtra = F.items.map(it => !!it._extra), nMain = xtra.filter(x => !x).length, nX = items.length - nMain;
     const label = (o, i) => embed ? embed.name + ' ' + o.n : (xtra[i] ? 'Extra page · ' : '') + (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
-    const stage = [], notes = [], GS = [], GI = [], GP = {};
-    const grade = A.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '');
+    const stage = [], notes = [], GS = [], GI = [], GP = {}, WR = {}, AS = {};
+    const grade = A.grade || (d.grades && (d.grades.length === 1 || help) ? d.grades[d.grades.length - 1] : '');   // a strand assessment covers many grades: with help on, the page's is the highest (each question's pictures use its own: L.paper.asks)
     // title slide
     stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
       `<div class="ican">${esc(nMain + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : '') + (nX ? ` · extra page (optional): ${nX} more` : ''))}</div>` +
@@ -1045,13 +1098,18 @@
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="${embed ? embed.name : 'Question'}" data-q="${k}" data-id="${esc(o.id)}"${embed ? ` data-part="${esc(o.sec || '')}"` : ''} class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${embed ? embed.color : c}"><span>${esc(embed ? embed.name : lab)}</span><small>${esc(embed ? lessonOf(A).title : xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
+      stage.push(`<section data-sec="${embed ? embed.name : 'Question'}" data-q="${k}" data-id="${esc(o.id)}"${embed ? ` data-part="${esc(o.sec || '')}"` : ''} class="pp-q${isKey ? ' pp-haskey' : ''}${ask && help && help[o.id] ? ' pp-wait' : ''}"><div class="bar" style="background:${embed ? embed.color : c}"><span>${esc(embed ? embed.name : lab)}</span><small>${esc(embed ? lessonOf(A).title : xtra[i] ? `${A.title} · extra page (optional) · ${i - nMain + 1} of ${nX}` : `${A.title} · ${i + 1} of ${nMain}`)}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         // in the lesson: its number as on the lesson's own slides (.badge, which every reader of a slide's words leaves out)
         `${embed ? `<b class="badge pb">${esc(o.n)}</b>` : ''}<div class="pp-body">${embed ? vis.replace(/<span class="pp-n">[^<]*<\/span>/, '') : vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i], !!embed)}</div></section>`);
       if (embed) o.known = paperProb(F.items[i], {}).pans;     // the lesson's guide names the answer to look for
       if (embed && F.items[i].fluency) o.fact = true;       // a quick fact's note names its skill ("Add 2; subtract 2"): the teacher reads the question
-      const g = guideFor(o, T, isKey, lab);
-      GS.push(g); GI.push(''); GP[k] = isKey || /warm|home|exit/i.test(A.kind || '') ? paperProb(F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
+      // the question's own teaching card (Best tools, Make it, See it, Write it), when help is on (lessons/tests/help/)
+      const H = help && help[o.id];
+      const g = H ? `<div class="gq"><div class="gqh">${esc(lab)}</div>${H.card}</div>` : guideFor(o, T, isKey, lab);
+      if (H && H.write) WR[k] = H.write;
+      if (H && H.ask) AS[k] = H.ask;
+      // opened with &help=ask (every assessment, Tim 23 Dec): the test's own note shows until the question's Show me is pressed
+      GS.push(H && ask ? guideFor(o, T, isKey, lab) : g); GI.push(''); GP[k] = isKey || H || /warm|home|exit/i.test(A.kind || '') ? paperProb(H ? Object.assign({}, F.items[i], { steps: null, solution: null }) : F.items[i], { label: lab, sec: 'Question', html: g, intro: words0(o) }) : { label: lab, sec: 'Question', html: g, intro: words0(o) };      // an assessment's student view: no steps, no answers in the page
       notes.push(esc(o.read_aloud || words0(o)));
     });
     if (embed) return { stage: stage.slice(1), notes: notes.slice(1), guides: GS.slice(1), problems: GP, guide: launch, print: printUrl(srcPath, F, false), printKey: printUrl(srcPath, F, true) };
@@ -1060,7 +1118,7 @@
       wrm: A.sub, ccss: '', enrichment: false, tools: ['counters', 'numberline', 'hundred'], notes,
       guide: { Title: launch }, guideSlides: GS, guideIntros: GI, guideProblems: GP,
       guideSrc: (isKey ? 'Key' : 'Student view') + ' · ' + esc(A.title),
-      parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey, file: paperFile(srcPath) },
+      parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey, file: paperFile(srcPath), help: help ? 1 : 0, write: WR, asks: AS },
       studentIntro: ''
     };
     if (nav) L.partsNav = nav;
@@ -1625,6 +1683,32 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     window.AwsajPaper.step = (k, S) => go(S || document.querySelector('#stage section.on'), k);
   }
 
+  /* Show me on each question (Tim, 23 Dec: "it can show on each problem like the show me button"). A question waits (pp-wait):
+     the slide is the clean test, no steps, no tools, the test's own note in the Guide. Its Show me button (in the slide's
+     bar) opens its animated steps; from then on its Make it / See it / Write it / Know it buttons and its Best tools stay.
+     &q=<question id or number>&show=1 (the Paper view's buttons, lessons/tests/view.js) opens that question the same way. */
+  const PLAY = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg>';
+  function showMe(L) {
+    const all = [...document.querySelectorAll('#stage > section')], P = () => (window.AwsajPlayer || {}).nav;
+    function open(S) {
+      const i = all.indexOf(S), g = (L.guideProblems || {})[S.dataset.q]; if (i < 0 || !g) return;
+      S.classList.remove('pp-wait'); S.classList.add('pp-shown'); if (g.html) L.guideSlides[i] = g.html;
+      const b = S.querySelector('.pp-show'); if (b) { b.disabled = true; b.lastChild.data = 'Opening…'; }   // the first one can wait for the steps' files
+      if (P()) P().go(i);
+      let t = 0; (function steps() { const A = window.AwsajSteps; if (A && A.ready !== false && A._item && A._item(S.dataset.q)) { Promise.resolve(A.open(S.dataset.q)).catch(() => {}).then(() => { if (b) b.remove(); }); return; } if (t++ < 100) setTimeout(steps, 100); })();
+    }
+    all.filter(S => S.classList.contains('pp-wait')).forEach(S => {
+      const bar = S.querySelector(':scope > .bar'); if (!bar) return;
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'pp-show'; b.innerHTML = PLAY + 'Show me';
+      b.title = 'Show me: the steps for this question, one at a time, with its tools'; b.setAttribute('aria-label', 'Show me how to do this question');
+      b.addEventListener('click', e => { e.stopPropagation(); open(S); });
+      bar.insertBefore(b, bar.querySelector(':scope > small'));
+    });
+    const q = Q.get('q'), at = q && all.find(S => S.dataset.id === q || S.dataset.q === 'q-' + q);
+    if (at) { let t = 0; (function wait() { if (!(P() && window.AwsajSteps) && t++ < 200) return setTimeout(wait, 50); if (Q.get('show') === '1') open(at); else P().go(all.indexOf(at)); })(); }
+    Object.assign(window.AwsajPaper, { showMe: q => { const S = all.find(x => x.dataset.id === q || x.dataset.q === q); if (S) open(S); } });
+  }
+
   // once the player is loaded: the questions' Answer buttons and the size of the charts' labels
   function afterPlayer() {
     // Answer in the question's corner button (lessons/player/probmenu.js): a question with its own answer on the slide
@@ -1657,6 +1741,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const L = window.LESSON || {};
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
     if (L.paper && L.paper.key) keyView();
+    if (L.paper && L.paper.help) showMe(L);
     afterPlayer();
     return;
   }
@@ -1696,7 +1781,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
     let flu = null;
     if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
-    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu);
+    const ask = Q.get('help') === 'ask', help = (ask || Q.get('help') === '1') && !F.generic ? await helpFor(src, F) : null;
+    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu, null, help, ask);
     document.open(); document.write(html); document.close();
   })();
 })();

@@ -489,6 +489,16 @@
    "They are the same."
   ],
   "answer": "3/5 of 10 = 6. 10 × 3/5 = 6. They are the same.",
-  "keep": [[{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 0, "top": "10"}], "h": 210}, {"k": "eq", "rows": ["10 ÷ 5 = 2"]}], [{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 3, "top": "10", "under": [[0, 2, "3/5 of 10"]]}], "h": 210}, {"k": "eq", "rows": ["2 × 3 = ?"]}], [{"k": "cards", "items": ["3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5"], "w": 5, "h": 210}, {"k": "eq", "rows": ["10 × 3/5 = 30/5"]}], {"k": "eq", "rows": ["30/5 = 30 ÷ 5", "30 ÷ 5 = ?"]}, [{"k": "eq", "rows": ["3/5 of 10 = 6", "10 × 3/5 = 6"], "h": 210}, {"k": "gk", "p": [["opt", [["same", "now"], "different"], {"per": 2}]]}]]
+  "keep": [[{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 0, "top": "10"}], "h": 210}, {"k": "eq", "rows": ["10 ÷ 5 = 2"]}], [{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 3, "top": "10", "under": [[0, 2, "3/5 of 10"]]}], "h": 210}, {"k": "eq", "rows": ["2 × 3 = ?"]}], [{"k": "cards", "items": ["3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5", "3/5"], "w": 5, "h": 210}, {"k": "eq", "rows": ["10 × 3/5 = 30/5"]}], {"k": "eq", "rows": ["30/5 = 30 ÷ 5", "30 ÷ 5 = ?"]}, [{"k": "eq", "rows": ["3/5 of 10 = 6", "10 × 3/5 = 6"], "h": 210}, {"k": "gk", "p": [["opt", [["same", "now"], "different"], {"per": 2}]]}]],
+  "pic": {"fp": "1vrpmom", "make": [
+    ["Take 10 counters. Share them into 5 equal groups. How many in each?", {"k": "grp", "n": 5, "each": 2, "done": 0, "left": 10}],
+    ["2 in each group. 3/5 is 3 groups. How many counters is that?", {"k": "grp", "n": 5, "each": 2, "ring": [0, 1, 2]}],
+    ["Now 10 × 3/5. Make 10 strips. Color 3 fifths on each one.", {"k": "frac", "items": [[3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""], [3, 5, ""]]}],
+    ["Cut off the 30 colored fifths. Put 5 in each row. How many wholes?", [{"k": "arr", "r": 6, "c": 5, "as": "sq", "top": "5 fifths = 1 whole"}, {"k": "eq", "rows": ["30 ÷ 5 = ?"]}]]], "see": [
+    ["3/5 of 10: draw a bar of 10 in 5 equal parts. How much is 1 part?", [{"k": "bar", "rows": [{"n": [5, 2, "?", "o"], "shade": 0, "top": "10"}]}, {"k": "eq", "rows": ["10 ÷ 5 = ?"]}]],
+    ["1 part is 2. Shade 3 parts. How much is 3/5 of 10?", [{"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "shade": 3, "top": "10", "under": [[0, 2, "3/5 of 10 = ?"]]}]}, {"k": "eq", "rows": ["3 × 2 = ?"]}]],
+    ["10 × 3/5: jump 3/5 ten times. How many fifths is that?", [{"k": "line", "lo": 0, "hi": 7, "step": 0.2, "lab": [0, 1, 2], "jumps": [[0.0, 0.6, "3/5"], [0.6, 1.2, "3/5"], [1.2, 1.8, "3/5"], [1.8, 2.4, "3/5"], [2.4, 3.0, "3/5"], [3.0, 3.6, "3/5"], [3.6, 4.2, "3/5"], [4.2, 4.8, "3/5"], [4.8, 5.4, "3/5"], [5.4, 6.0, "3/5"]]}, {"k": "eq", "rows": ["10 × 3/5 = ?/5"]}]],
+    ["It is 30 fifths. 5 fifths make 1 whole. Where do you land?", [{"k": "line", "lo": 0, "hi": 7, "step": 0.2, "lab": [0, 1, 2, 3], "jumps": [[0.0, 0.6, "3/5"], [0.6, 1.2, "3/5"], [1.2, 1.8, "3/5"], [1.8, 2.4, "3/5"], [2.4, 3.0, "3/5"], [3.0, 3.6, "3/5"], [3.6, 4.2, "3/5"], [4.2, 4.8, "3/5"], [4.8, 5.4, "3/5"], [5.4, 6.0, "3/5"]], "ask": [6]}, {"k": "eq", "rows": ["30 ÷ 5 = ?"]}]],
+    ["So write both answers. Are they the same or different? Circle.", [{"k": "eq", "rows": ["3/5 of 10 = ?", "10 × 3/5 = ?"]}, {"k": "gk", "p": [["opt", ["same", "different"], {"per": 2}]]}]]]}
  }
 }
