@@ -145,7 +145,8 @@
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "right": [0, 1, 2, 3]}]}, [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["7 + 4 + 7 = 18"]}], [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["18 + 4 = 22"]}]]
  },
  "exit-1": {
   "goal": "We find: the length of 1 side.",

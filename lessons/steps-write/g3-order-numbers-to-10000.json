@@ -355,7 +355,8 @@
    "Check each pair."
   ],
   "answer": "Many answers, for example 3,525 < 3,760 < 3,858.",
-  "note": "The guide says the last hundreds digit can be 7 or more, but 3,758 is less than 3,760, so it must be 8 or 9."
+  "note": "The guide says the last hundreds digit can be 7 or more, but 3,758 is less than 3,760, so it must be 8 or 9.",
+  "keep": [0, {"k": "pv", "cols": "Th H T O", "rows": [["first", "3,525"], ["middle", "3,76?"], ["last", "3,?58"]], "hl": ["H"], "ring": [[0, "H"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["first", "3,525"], ["middle", "3,760"], ["last", "3,?58"]], "ring": [[1, "O"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["first", "3,525"], ["middle", "3,760"], ["last", "3,858"]], "hl": ["H"], "ring": [[2, "H"]]}, {"k": "eq", "rows": ["3,525 < 3,760 < 3,858"]}]
  },
  "youdo-4": {
   "goal": "We decide: are 3,099, 3,190, 3,109 in order from smallest to greatest?",

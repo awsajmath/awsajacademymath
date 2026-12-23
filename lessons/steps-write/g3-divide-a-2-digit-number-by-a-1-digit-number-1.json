@@ -357,10 +357,10 @@
  "youdo-7": {
   "goal": "We find: the easier partition, and 78 ÷ 6.",
   "steps": [
-   "70 and 8 are not in the 6 times table.",
-   "60 and 18 are both in the 6 times table.",
-   "60 ÷ 6 = 10. 18 ÷ 6 = 3.",
-   "10 + 3 = 13.",
+   "Check 70 and 8. Count in 6s. You do not land on 70.",
+   "Check 60 and 18. Count in 6s. You land on 18 and on 60.",
+   "Divide each part by 6: 60 ÷ 6 = 10 and 18 ÷ 6 = 3.",
+   "Add the 2 answers: 10 + 3.",
    "So circle 60 and 18. 78 ÷ 6 = 13."
   ],
   "why": "Both parts share into 6 with nothing left. Check: 13 × 6 = 78.",
@@ -369,7 +369,8 @@
    "10 + 3 = 13.",
    "78 ÷ 6 = 13."
   ],
-  "answer": "60 and 18 is easier. 78 ÷ 6 = 13."
+  "answer": "60 and 18 is easier. 78 ÷ 6 = 13.",
+  "keep": [0, 1, {"k": "gk", "p": [["pw", "78", ["60", "18"]], ["eq", "60 ÷ 6 = [10]", 34], ["eq", "18 ÷ 6 = [3]", 34]]}, {"k": "gk", "p": [["eq", "{r:10} + {b:3} = [?]", 44]]}, {"k": "gk", "p": [["opt", ["70 and 8", ["60 and 18", "now"]]], ["eq", "78 ÷ 6 = [13]", 40]]}]
  },
  "wedo-1": {
   "goal": "We decide: can we do 52 ÷ 4?",

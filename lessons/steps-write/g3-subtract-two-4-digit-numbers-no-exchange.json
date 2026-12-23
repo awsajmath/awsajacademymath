@@ -78,7 +78,10 @@
    "8,850 − 4,810 = 4,040.",
    "Ali walks 4,040 more steps."
   ],
-  "answer": "8,850 − 4,810 = 4,040 more steps."
+  "answer": "8,850 − 4,810 = 4,040 more steps.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "4,040", "g"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, {"k": "eq", "rows": ["8,850 − 4,810 = 4,040"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more steps Ali walks than Huda.", "k", 26]}, {"k": "story", "nums": ["8,850", "4,810"], "q": "Find how many more steps Ali walks than Huda."}, {"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "?", "o", "d"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "?", "o", "d"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, {"k": "eq", "rows": ["8,850 − 4,810 = ?"]}], {"k": "col", "op": "−", "rows": ["8,850", "4,810"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Ali", "top": "8,850", "parts": [[4810, "", "b"], [4040, "?", "o", "d"]]}, {"lab": "Huda", "parts": [[4810, "4,810", "r"]]}]}, {"k": "eq", "rows": ["8,850 − 4,810 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [8, 8, 5, 0], {}], ["pvc", [1000, 100, 10, 1], [4, 8, 1, 0], {}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 8, 1, 0], {"a": [4, 0, 4, 0]}]]}, [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [4, 8, 1, 0], {"a": [4, 0, 4, 0]}]]}, {"k": "eq", "rows": ["4,810 + ? = 8,850"]}]]
  },
  "youdo-5": {
   "goal": "We find: how many pencils are not blue.",
@@ -96,7 +99,9 @@
    "3,749 − 1,642 = 2,107.",
    "2,107 pencils are not blue."
   ],
-  "answer": "3,749 − 1,642 = 2,107 pencils."
+  "answer": "3,749 − 1,642 = 2,107 pencils.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "2,107", "g"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = 2,107"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pencils are not blue.", "k", 26]}, {"k": "story", "nums": ["3,749", "1,642"], "q": "Find how many pencils are not blue."}, {"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = ?"]}], {"k": "col", "op": "−", "rows": ["3,749", "1,642"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: how many points Huda and Ali score altogether.",
@@ -114,7 +119,9 @@
    "Step 2: 1,353 + 1,123 = 2,476.",
    "They score 2,476 points altogether."
   ],
-  "answer": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points."
+  "answer": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = 1,123"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 + 1,123 = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "2,476"}]]}, {"k": "eq", "rows": ["1,353 + 1,123 = 2,476"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many points Huda and Ali score altogether.", "k", 26]}, {"k": "story", "nums": ["1,353", "230"], "q": "Find how many points Huda and Ali score altogether."}, {"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "col", "op": "−", "rows": ["1,353", "230"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = ?", "1,353 + _ = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: 5,624 − 2,301 = .",
@@ -329,7 +336,9 @@
    "3,658 − 3,443 = 215.",
    "215 tickets are for away fans."
   ],
-  "answer": "215 tickets."
+  "answer": "215 tickets.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "215", "g"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = 215"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many tickets are for away fans.", "k", 26]}, {"k": "story", "nums": ["3,658", "3,443"], "q": "Find how many tickets are for away fans."}, {"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = ?"]}], {"k": "col", "op": "−", "rows": ["3,658", "3,443"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[3443, "3,443", "r"], [402.38, "?", "o", "d"]], "top": "3,658"}]}, {"k": "eq", "rows": ["3,658 − 3,443 = ?"]}]]
  },
  "pre-1": {
   "goal": "We find: the hundreds in 4,562.",
@@ -378,7 +387,8 @@
    "Is it 2,000?",
    "Circle the ones that are."
   ],
-  "answer": "5,400 − 3,400 and 8,275 − 6,275 are equal to 2,000."
+  "answer": "5,400 − 3,400 and 8,275 − 6,275 are equal to 2,000.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["top", "5,400"], ["take away", "3,400"], ["left", "2,000"]], "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["top", "6,500"], ["take away", "4,000"], ["left", "2,500"]], "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["top", "8,275"], ["take away", "6,275"], ["left", "2,000"]]}, {"k": "line", "lo": 7000, "hi": 10000, "step": 500, "lab": [7500, 9000], "pts": [[7500, "", "r"], [9000, "", "b"]], "ask": [], "jumps": [[7500, 9000, "1,500"]]}, {"k": "cards", "items": ["5,400 − 3,400", "6,500 − 4,000", "8,275 − 6,275", "9,000 − 7,500"], "now": [0, 2], "dim": [1, 3], "w": 2}]
  },
  "wedo-1": {
   "goal": "We decide: is Khadija correct?",

@@ -29,7 +29,9 @@
    "I count the hidden ones too.",
    "6 faces, 12 edges, 8 vertices."
   ],
-  "answer": "6 faces, 12 edges, 8 vertices."
+  "answer": "6 faces, 12 edges, 8 vertices.",
+  "seePics": [-1, -1, -1, -1, {"k": "eq", "rows": [["2 + 4 = ?", "faces"]]}, -1, {"k": "eq", "rows": [["4 + 4 + 4 = ?", "edges"]]}, -1, {"k": "eq", "rows": [["4 + 4 = ?", "vertices"]]}, {"k": "eq", "rows": ["faces: ?", "edges: ?", "vertices: ?"]}],
+  "makePics": [-1, {"k": "own", "marks": [["path", "M14.0,49.2 L14.0,152.0", "o"], ["path", "M14.0,49.2 L108.0,71.2", "o"], ["path", "M108.0,71.2 L108.0,174.0", "o"], ["path", "M108.0,71.2 L166.7,36.0", "o"], ["path", "M166.7,36.0 L166.7,138.8", "o"], ["path", "M166.7,36.0 L72.7,14.0", "o"], ["path", "M72.7,14.0 L14.0,49.2", "o"], ["path", "M14.0,152.0 L108.0,174.0", "o"], ["path", "M108.0,174.0 L166.7,138.8", "o"], ["path", "M166.7,138.8 L72.7,116.8", "o"], ["path", "M72.7,116.8 L14.0,152.0", "o"], ["path", "M72.7,14.0 L72.7,116.8", "o"], ["dot", 14, 49.2, "r"], ["dot", 108, 71.2, "r"], ["dot", 166.7, 36, "r"], ["dot", 72.7, 14, "r"], ["dot", 14, 152, "r"], ["dot", 108, 174, "r"], ["dot", 166.7, 138.8, "r"], ["dot", 72.7, 116.8, "r"], ["t", -18.0, 100.6, "edge", "o", 24], ["t", 196.7, 26, "vertex", "r", 24]], "crop": [-55.0, -14.0, 291.0, 210.0]}, {"k": "own", "marks": [["path", "M14.0,49.2 L14.0,152.0", "o"], ["path", "M14.0,49.2 L108.0,71.2", "o"], ["path", "M108.0,71.2 L108.0,174.0", "o"], ["path", "M108.0,71.2 L166.7,36.0", "o"], ["path", "M166.7,36.0 L166.7,138.8", "o"], ["path", "M166.7,36.0 L72.7,14.0", "o"], ["path", "M72.7,14.0 L14.0,49.2", "o"], ["path", "M14.0,152.0 L108.0,174.0", "o"], ["path", "M108.0,174.0 L166.7,138.8", "o"], ["path", "M166.7,138.8 L72.7,116.8", "o"], ["path", "M72.7,116.8 L14.0,152.0", "o"], ["path", "M72.7,14.0 L72.7,116.8", "o"], ["dot", 14, 49.2, "r"], ["dot", 108, 71.2, "r"], ["dot", 166.7, 36, "r"], ["dot", 72.7, 14, "r"], ["dot", 14, 152, "r"], ["dot", 108, 174, "r"], ["dot", 166.7, 138.8, "r"], ["dot", 72.7, 116.8, "r"], ["t", 14.0, 100.6, "1", "k", 24], ["t", 61.0, 60.2, "2", "k", 24], ["t", 108.0, 122.6, "3", "k", 24], ["t", 137.3, 53.6, "4", "k", 24], ["t", 90.5, 209.3, "1, 2, 3, 4 ... count them all", "k", 26]], "crop": [-55.0, -14.0, 291.0, 236.5]}, {"k": "own", "marks": [["dot", 90, 43, "r"], ["dot", 61, 111, "r"], ["dot", 137, 105, "r"], ["t", 90.5, 209.3, "Turn it: more faces at the back", "k", 26]], "crop": [-60.4, -14.0, 301.8, 236.5]}]
  },
  "ido-1": {
   "goal": "We find: how many faces the rectangular prism has.",
@@ -97,7 +99,10 @@
    "I count the hidden ones too.",
    "5 faces, 8 edges, 5 vertices."
   ],
-  "answer": "5 faces, 8 edges, 5 vertices."
+  "answer": "5 faces, 8 edges, 5 vertices.",
+  "keep": [0, 2, 4, 6, {"k": "eq", "rows": [["1 + 4 = ?", "faces"], ["4 + 4 = ?", "edges"], ["4 + 1 = ?", "vertices"]]}, {"k": "eq", "rows": [["1 + 4 = 5", "faces"], ["4 + 4 = 8", "edges"], ["4 + 1 = 5", "vertices"]]}],
+  "seePics": [-1, -1, -1, {"k": "eq", "rows": [["1 + 4 = ?", "faces"]]}, -1, {"k": "eq", "rows": [["4 + 4 = ?", "edges"]]}, -1, {"k": "eq", "rows": [["4 + 1 = ?", "vertices"]]}, {"k": "eq", "rows": ["faces: ?", "edges: ?", "vertices: ?"]}],
+  "makePics": [-1, {"k": "own", "marks": [["path", "M14.0,125.5 L115.4,158.3", "o"], ["path", "M94.0,14.0 L14.0,125.5", "o"], ["path", "M94.0,14.0 L115.4,158.3", "o"], ["path", "M115.4,158.3 L174.0,101.5", "o"], ["path", "M94.0,14.0 L174.0,101.5", "o"], ["path", "M174.0,101.5 L72.6,68.8", "o"], ["path", "M72.6,68.8 L14.0,125.5", "o"], ["path", "M94.0,14.0 L72.6,68.8", "o"], ["dot", 94, 14, "r"], ["dot", 14, 125.5, "r"], ["dot", 115.4, 158.3, "r"], ["dot", 174, 101.5, "r"], ["dot", 72.6, 68.8, "r"], ["t", 22.0, 69.8, "edge", "o", 24], ["t", 182, 115.5, "vertex", "r", 24]], "crop": [-55.0, -14.0, 298.0, 194.0]}, {"k": "own", "marks": [["path", "M14.0,125.5 L115.4,158.3", "o"], ["path", "M94.0,14.0 L14.0,125.5", "o"], ["path", "M94.0,14.0 L115.4,158.3", "o"], ["path", "M115.4,158.3 L174.0,101.5", "o"], ["path", "M94.0,14.0 L174.0,101.5", "o"], ["path", "M174.0,101.5 L72.6,68.8", "o"], ["path", "M72.6,68.8 L14.0,125.5", "o"], ["path", "M94.0,14.0 L72.6,68.8", "o"], ["dot", 94, 14, "r"], ["dot", 14, 125.5, "r"], ["dot", 115.4, 158.3, "r"], ["dot", 174, 101.5, "r"], ["dot", 72.6, 68.8, "r"], ["t", 64.7, 141.9, "1", "k", 24], ["t", 54.0, 69.8, "2", "k", 24], ["t", 104.7, 86.2, "3", "k", 24], ["t", 144.7, 129.9, "4", "k", 24], ["t", 94.0, 192.3, "1, 2, 3, 4 ... count them all", "k", 26]], "crop": [-55.0, -14.0, 298.0, 218.5]}, {"k": "own", "marks": [["dot", 74, 100, "r"], ["dot", 128, 92, "r"], ["t", 94.0, 192.3, "Turn it: more faces at the back", "k", 26]], "crop": [-55.0, -14.0, 298.0, 218.5]}]
  },
  "youdo-3": {
   "goal": "We find: how many faces, edges and vertices the triangular prism has.",
@@ -114,7 +119,10 @@
    "I count the hidden ones too.",
    "5 faces, 9 edges, 6 vertices."
   ],
-  "answer": "5 faces, 9 edges, 6 vertices."
+  "answer": "5 faces, 9 edges, 6 vertices.",
+  "keep": [0, 2, 4, 6, {"k": "eq", "rows": [["2 + 3 = ?", "faces"], ["3 + 3 + 3 = ?", "edges"], ["3 + 3 = ?", "vertices"]]}, {"k": "eq", "rows": [["2 + 3 = 5", "faces"], ["3 + 3 + 3 = 9", "edges"], ["3 + 3 = 6", "vertices"]]}],
+  "seePics": [-1, -1, -1, {"k": "eq", "rows": [["2 + 3 = ?", "faces"]]}, -1, {"k": "eq", "rows": [["3 + 3 + 3 = ?", "edges"]]}, -1, {"k": "eq", "rows": [["3 + 3 = ?", "vertices"]]}, {"k": "eq", "rows": ["faces: ?", "edges: ?", "vertices: ?"]}],
+  "makePics": [-1, {"k": "own", "marks": [["path", "M14.0,119.3 L53.0,62.8", "o"], ["path", "M14.0,119.3 L92.1,152.0", "o"], ["path", "M53.0,62.8 L92.1,152.0", "o"], ["path", "M53.0,62.8 L135.0,14.0", "o"], ["path", "M92.1,152.0 L174.0,103.2", "o"], ["path", "M135.0,14.0 L174.0,103.2", "o"], ["path", "M14.0,119.3 L95.9,70.5", "o"], ["path", "M95.9,70.5 L174.0,103.2", "o"], ["path", "M95.9,70.5 L135.0,14.0", "o"], ["dot", 14, 119.3, "r"], ["dot", 92.1, 152, "r"], ["dot", 53, 62.8, "r"], ["dot", 95.9, 70.5, "r"], ["dot", 174, 103.2, "r"], ["dot", 135, 14, "r"], ["t", 1.5, 91.0, "edge", "o", 24], ["t", 169, 14, "vertex", "r", 24]], "crop": [-55.0, -14.0, 298.0, 188.0]}, {"k": "own", "marks": [["path", "M14.0,119.3 L53.0,62.8", "o"], ["path", "M14.0,119.3 L92.1,152.0", "o"], ["path", "M53.0,62.8 L92.1,152.0", "o"], ["path", "M53.0,62.8 L135.0,14.0", "o"], ["path", "M92.1,152.0 L174.0,103.2", "o"], ["path", "M135.0,14.0 L174.0,103.2", "o"], ["path", "M14.0,119.3 L95.9,70.5", "o"], ["path", "M95.9,70.5 L174.0,103.2", "o"], ["path", "M95.9,70.5 L135.0,14.0", "o"], ["dot", 14, 119.3, "r"], ["dot", 92.1, 152, "r"], ["dot", 53, 62.8, "r"], ["dot", 95.9, 70.5, "r"], ["dot", 174, 103.2, "r"], ["dot", 135, 14, "r"], ["t", 33.5, 91.0, "1", "k", 24], ["t", 53.0, 135.7, "2", "k", 24], ["t", 72.5, 107.4, "3", "k", 24], ["t", 94.0, 38.4, "4", "k", 24], ["t", 94.0, 185.9, "1, 2, 3, 4 ... count them all", "k", 26]], "crop": [-55.0, -14.0, 298.0, 211.7]}, {"k": "own", "marks": [["dot", 53, 116, "r"], ["dot", 113, 83, "r"], ["t", 94.0, 185.9, "Turn it: more faces at the back", "k", 26]], "crop": [-55.0, -14.0, 298.0, 211.7]}]
  },
  "exit-0": {
   "goal": "We find: how many faces, edges and vertices the rectangular prism has.",
@@ -139,8 +147,8 @@
   "steps": [
    "A cylinder has 2 circle faces. It does not fit.",
    "A pyramid has triangle faces. It does not fit.",
-   "A cube has 6 square faces, 12 edges and 8 vertices.",
-   "So circle a) cube."
+   "Check the last shape. Look at its square faces, its edges and its vertices.",
+   "So circle a) cube. It has 6 square faces, 12 edges and 8 vertices."
   ],
   "why": "Only the cube has all square faces.",
   "say": [
@@ -148,7 +156,9 @@
    "12 edges, 8 vertices.",
    "It is a cube."
   ],
-  "answer": "The shape is a) cube."
+  "answer": "The shape is a) cube.",
+  "keep": [-1, {"k": "gk", "p": [["row", ["sol", "cylinder", "c) cylinder"], ["sh", "circle", {"z": 80}], ["sh", "circle", {"z": 80}]]]}, {"k": "gk", "p": [["row", ["sol", "pyramid", "b) pyramid"], ["sh", "triangle", {"z": 80}]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "a) cube"], ["sh", "square", {"z": 80}]], ["opt", ["6 faces", "12 edges", "8 vertices"]]]}, {"k": "gk", "p": [["sol", "cube", "a) cube"], ["opt", [["a) cube", "now"], "b) pyramid", "c) cylinder"]]]}],
+  "seePics": [{"k": "gk", "p": [["opt", [["all faces are squares", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["6 faces", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["12 edges and 8 vertices", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", ["all faces are squares", "6 faces", "12 edges, 8 vertices"], {"per": 2}], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, -1]
  },
  "warm-1": {
   "goal": "We find: the next number after 12.",

@@ -64,7 +64,8 @@
    "Each jump is 1 more 4.",
    "Stop at 20."
   ],
-  "answer": "The first 5 multiples of 4 are 4, 8, 12, 16 and 20."
+  "answer": "The first 5 multiples of 4 are 4, 8, 12, 16 and 20.",
+  "keep": [{"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0], "jumps": []}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4], "jumps": [[0, 4, "+4"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 4, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]]}]
  },
  "ido-0": {
   "goal": "We find: the common multiples of 4 and 10 on the hundred square.",
@@ -275,18 +276,21 @@
  "youdo-3": {
   "goal": "We find: the first three common multiples of 2 and 7.",
   "steps": [
-   "Count in 7s: 7, 14, 21, 28, 35, 42.",
-   "Multiples of 2 are even.",
-   "Ring the even numbers in the 7s.",
+   "Write the multiples of 7 in a row: 7, 14, 21, 28, 35, 42.",
+   "Under them, write the multiples of 2: 2, 4, 6 ... 42.",
+   "Ring each number in both rows.",
    "So the first 3 common multiples are 14, 28 and 42."
   ],
-  "why": "14, 28 and 42 are in the 7s and are even. 7, 21 and 35 are odd.",
+  "why": "14, 28 and 42 are in the 7s and in the 2s. 7, 21 and 35 are not in the 2s.",
   "say": [
-   "I count in 7s.",
-   "Multiples of 2 are even.",
+   "First I count in 7s.",
+   "Then I count in 2s.",
    "14, 28 and 42."
   ],
-  "answer": "The first three common multiples of 2 and 7 are 14, 28 and 42."
+  "answer": "The first three common multiples of 2 and 7 are 14, 28 and 42.",
+  "keep": [0, 1, 2, {"k": "tab", "rows": [["7s", "7", "14", "21", "28", "35", "42", ""], ["2s", "2", "4", "6", "8", "10", "12", "14"], ["", "16", "18", "20", "22", "24", "26", "28"], ["", "30", "32", "34", "36", "38", "40", "42"]], "first": true, "ring": [[0, 2], [0, 4], [0, 6], [1, 7], [2, 7], [3, 7]]}],
+  "seePics": [{"k": "tab", "rows": [["7s", "7", "14", "21", "28", "35", "42", ""], ["2s", "", "", "", "", "", "", ""], ["", "", "", "", "", "", "", ""], ["", "", "", "", "", "", "", ""]], "first": true}, {"k": "tab", "rows": [["7s", "7", "14", "21", "28", "35", "42", ""], ["2s", "2", "4", "6", "8", "10", "12", "14"], ["", "16", "18", "20", "22", "24", "26", "28"], ["", "30", "32", "34", "36", "38", "40", "42"]], "first": true}, {"k": "tab", "rows": [["7s", "7", "14", "21", "28", "35", "42", ""], ["2s", "2", "4", "6", "8", "10", "12", "14"], ["", "16", "18", "20", "22", "24", "26", "28"], ["", "30", "32", "34", "36", "38", "40", "42"]], "first": true, "ring": [[0, 2], [1, 7]]}],
+  "makePics": [-1, {"k": "bar", "rows": [{"lab": "7s", "parts": [[7, "7", "r"], [7, "7", "r"]]}, {"lab": "2s", "parts": [[2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"]]}]}, {"k": "bar", "rows": [{"lab": "7s", "parts": [[7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"]]}, {"lab": "2s", "parts": [[2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"]]}]}]
  },
  "youdo-6": {
   "goal": "We find: when Noor and Ali next swim on the same day.",

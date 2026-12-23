@@ -211,7 +211,7 @@
   "goal": "We find: how many hours are in 1 day.",
   "steps": [
    "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours: 12 + 12 = 24.",
+   "Each time round is 12 hours. Add 12 + 12.",
    "So there are 24 hours in 1 day."
   ],
   "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
@@ -220,7 +220,8 @@
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
-  "answer": "There are 24 hours in 1 day."
+  "answer": "There are 24 hours in 1 day.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
  },
  "youdo-3": {
   "goal": "We find: 12 + 12.",
@@ -428,7 +429,8 @@
    "Double 2 is 4.",
    "Add the two doubles."
   ],
-  "answer": "12 + 12 = 24."
+  "answer": "12 + 12 = 24.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[12, "12", "r"]]], ["", [[12, "12", "r"]]]], {"right": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [2, "2", "b"]]], ["", [[10, "10", "r"], [2, "2", "b"]]]], {"right": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [2, "2", "b"]]], ["", [[10, "10", "r"], [2, "2", "b"]]]]], ["eq", "{r:10} + {r:10} = [20]", 34], ["eq", "{b:2} + {b:2} = [4]", 34]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [4, "4", "b"]]]], {"top": "?"}], ["eq", "{r:20} + {b:4} = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [4, "4", "b"]]]], {"top": "24"}], ["eq", "12 + 12 = [24]", 38]]}]
  },
  "warm-3": {
   "goal": "We find: 24 − 10 = ?",

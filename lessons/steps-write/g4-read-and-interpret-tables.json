@@ -114,7 +114,9 @@
    "Read where they meet.",
    "37 people on Thursday."
   ],
-  "answer": "37 people swim on Thursday."
+  "answer": "37 people swim on Thursday.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 7.0, 257.0, 104.0, 44.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 7.0, 257.0, 104.0, 44.0], ["ring", 117.0, 7.0, 169.6, 44.0], ["arrow", 88.0, 295.0, 136.0, 295.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 308.0, 167.6, 42.0, "w"], ["t", 201.8, 329.0, "? ", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 7.0, 257.0, 104.0, 44.0], ["ring", 117.0, 7.0, 169.6, 44.0], ["arrow", 88.0, 295.0, 136.0, 295.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}, {"k": "own", "h": 320, "marks": [["fill", 118.0, 258.0, 167.6, 42.0, "w"], ["t", 201.8, 279.0, "?", "r", 26], ["ring", 117.0, 257.0, 169.6, 44.0]]}]
  },
  "ido-1": {
   "goal": "We find: how many people swim on Friday.",
@@ -132,7 +134,9 @@
    "103 − 41 = 62.",
    "62 people on Friday."
   ],
-  "answer": "103 − 41 = 62. 62 people swim on Friday."
+  "answer": "103 − 41 = 62. 62 people swim on Friday.",
+  "keep": [-1, {"k": "story", "nums": ["103"], "q": "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday."}, [{"k": "own", "h": 250, "marks": [["ring", 6.0, 306.0, 281.6, 96.0]]}, {"k": "eq", "rows": ["Fri + Sat = 103"]}], {"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}], [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: 62", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = 62"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["103"], "q": "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday."}, [{"k": "own", "h": 250, "marks": [["ring", 6.0, 306.0, 281.6, 96.0]]}, {"k": "eq", "rows": ["Fri + Sat = 103"]}], {"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}], [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}]]
  },
  "pre-0": {
   "goal": "We find: how many children chose banana.",
@@ -184,7 +188,9 @@
    "145 − 94 = 51.",
    "51 lunches on Thursday."
   ],
-  "answer": "23 + 18 + 26 + 27 = 94. 145 − 94 = 51. 51 lunches on Thursday."
+  "answer": "23 + 18 + 26 + 27 = 94. 145 − 94 = 51. 51 lunches on Thursday.",
+  "keep": [-1, {"k": "story", "nums": ["145"], "q": "The canteen sold 145 lunches from Sunday to Thursday. Find the lunches on Thursday."}, {"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["23 + 18 + 26 + 27 = 94"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = ?"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: 51", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = 51"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["145"], "q": "The canteen sold 145 lunches from Sunday to Thursday. Find the lunches on Thursday."}, [{"k": "own", "h": 250, "marks": [["path", "M6.0 58.0L272.0 58.0L272.0 314.0L6.0 314.0z", "o"]]}, {"k": "eq", "rows": ["Sun to Thu = 145"]}], {"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "?"]]}]}, {"k": "eq", "rows": ["23 + 18 + 26 + 27 = ?"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = ?"]}], [{"k": "bar", "rows": [{"top": "145", "parts": [[23, "23", "b"], [18, "18", "g"], [26, "26", "y"], [27, "27", "p"], [51, "Thu: ?", "w", "d"]], "under": [[0, 3, "94"]]}]}, {"k": "eq", "rows": ["145 − 94 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many books on Tuesday.",
@@ -199,7 +205,9 @@
    "Then read across.",
    "17 books on Tuesday."
   ],
-  "answer": "There are 17 books on Tuesday."
+  "answer": "There are 17 books on Tuesday.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 7.0, 163.0, 224.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 7.0, 163.0, 224.0, 46.0], ["ring", 237.0, 7.0, 124.0, 46.0], ["arrow", 208.0, 203.0, 256.0, 203.0], ["ring", 237.0, 163.0, 124.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 237.0, 163.0, 124.0, 46.0]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 7.0, 163.0, 224.0, 46.0], ["ring", 237.0, 7.0, 124.0, 46.0], ["arrow", 208.0, 203.0, 256.0, 203.0]]}, {"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 237.0, 163.0, 124.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 238.0, 164.0, 122.0, 44.0, "w"], ["t", 299.0, 186.0, "?", "r", 26], ["ring", 237.0, 163.0, 124.0, 46.0]]}]
  },
  "youdo-2": {
   "goal": "We find: how many more books on Thursday than on Sunday.",
@@ -217,7 +225,9 @@
    "30 − 14 = 16.",
    "16 more books on Thursday."
   ],
-  "answer": "30 − 14 = 16. There are 16 more books on Thursday."
+  "answer": "30 − 14 = 16. There are 16 more books on Thursday.",
+  "keep": [{"k": "own", "h": 320, "marks": [["ring", 7.0, 267.0, 224.0, 46.0], ["ring", 7.0, 59.0, 224.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 7.0, 267.0, 224.0, 46.0], ["ring", 7.0, 59.0, 224.0, 46.0], ["ring", 237.0, 267.0, 124.0, 46.0], ["ring", 237.0, 59.0, 124.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "16", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = 16"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 7.0, 267.0, 224.0, 46.0], ["ring", 7.0, 59.0, 224.0, 46.0], ["ring", 237.0, 267.0, 124.0, 46.0], ["ring", 237.0, 59.0, 124.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Thursday", "parts": [[30, "30", "r"]]}, {"lab": "Sunday", "parts": [[14, "14", "b"], [16, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["30 − 14 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many children are in class 4B.",
@@ -284,7 +294,9 @@
    "11 − 3 = 8.",
    "8 more Grade 4 children."
   ],
-  "answer": "11 − 3 = 8. 8 more Grade 4 children chose Running."
+  "answer": "11 − 3 = 8. 8 more Grade 4 children chose Running.",
+  "keep": [{"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0]]}, {"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 7.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0], ["ring", 221.0, 267.0, 169.6, 48.0]]}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "8", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = 8"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0]]}, {"k": "own", "h": 320, "marks": [["ring", 450.0, 267.0, 208.0, 48.0], ["ring", 7.0, 267.0, 208.0, 48.0], ["ring", 664.0, 267.0, 169.6, 48.0], ["ring", 221.0, 267.0, 169.6, 48.0]]}, {"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Grade 4", "parts": [[11, "11", "r"]]}, {"lab": "Grade 2", "parts": [[3, "3", "b"], [8, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["11 − 3 = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: the most popular sport in both grades.",

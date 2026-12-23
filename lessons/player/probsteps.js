@@ -3645,7 +3645,7 @@
     // a problem with its own checked pictures (type gaps-g4-g5, words + pictures in steps-write) shows its own written steps, word for
     // word: no general model and no steps scripted from one (a cube's faces became "Find 3 on the number line")
     let gp = false;
-    try { if (src.from === 'write' && src.write && (src.write.pic || src.write.keep) && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
+    try { if (src.from === 'write' && src.write && (src.write.pic || src.write.keep || src.write.seePics || src.write.makePics) && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
     try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); gp = !!cp && cp.type === 'gaps-g4-g5' && src.steps.length === src.write.steps.length; } catch (e) { }
     let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew

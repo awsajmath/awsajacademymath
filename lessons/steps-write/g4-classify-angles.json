@@ -94,7 +94,9 @@
    "Then compare with 180°.",
    "89 is acute. 91 is obtuse."
   ],
-  "answer": "Acute: 12° and 89°. Obtuse: 91°. Reflex: 199°."
+  "answer": "Acute: 12° and 89°. Obtuse: 91°. Reflex: 199°.",
+  "keep": [0, {"k": "angle", "angles": [{"parts": [[12, "12°"]], "t": "acute"}, {"parts": [[90, "90°"]], "t": "right angle"}]}, {"k": "angle", "angles": [{"parts": [[91, "91°"]], "t": "obtuse"}, {"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[199, "199°"]], "t": "reflex"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[89, "89°"]], "t": "acute"}, {"parts": [[90, "90°"]], "t": "right angle"}]}, {"k": "angle", "angles": [{"parts": [[12, ""]], "t": "12° acute"}, {"parts": [[91, ""]], "t": "91° obtuse"}, {"parts": [[199, ""]], "t": "199° reflex"}, {"parts": [[89, ""]], "t": "89° acute"}]}],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[12, ""]], "t": "12°"}, {"parts": [[91, ""]], "t": "91°"}, {"parts": [[199, ""]], "t": "199°"}, {"parts": [[89, ""]], "t": "89°"}]}, {"k": "angle", "angles": [{"parts": [[12, ""]], "t": "12°: ?"}, {"parts": [[91, ""]], "t": "91°: ?"}, {"parts": [[199, ""]], "t": "199°: ?"}, {"parts": [[89, ""]], "t": "89°: ?"}]}]
  },
  "warm-3": {
   "goal": "We find: 756 − 389 = .",
@@ -163,7 +165,10 @@
    "It is between them.",
    "It is obtuse."
   ],
-  "answer": "The angle is obtuse."
+  "answer": "The angle is obtuse.",
+  "keep": [{"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, 2, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 154.2, "bigger than the corner, smaller than the line", "b", 24]], "crop": [-47.8, -6.0, 342.7, 173.4]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 152.8, "obtuse", "b", 30]], "crop": [-30.0, -6.0, 307.0, 170.6]}],
+  "seePics": [-1, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, -1, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 154.2, "bigger than the corner? bigger than the line?", "r", 24]], "crop": [-47.8, -6.0, 342.7, 173.4]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M39.0,116.4 L130.6,83.0", "o"], ["t", 123.5, 152.8, "What is its name?", "r", 30]], "crop": [-30.0, -6.0, 307.0, 170.6]}],
+  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "right": [0], "c": "y", "t": "folded paper: a square corner"}]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}, {"k": "own", "marks": [["path", "M130.6,83.0 L175.7,66.6 L159.3,21.5 L114.2,37.9 Z", "o"], ["path", "M130.6,83.0 L85.5,99.4 L69.1,54.3 L114.2,37.9 Z", "g"], ["path", "M39.0,116.4 L130.6,83.0", "o"]], "crop": [-30.0, -6.0, 307.0, 147.0]}]
  },
  "ido-2": {
   "goal": "We decide: the name of the angle.",
@@ -197,7 +202,9 @@
    "Then compare with 180°.",
    "Name each angle."
   ],
-  "answer": "45° acute, 120° obtuse, 300° reflex."
+  "answer": "45° acute, 120° obtuse, 300° reflex.",
+  "keep": [0, {"k": "angle", "angles": [{"parts": [[45, "45°"]], "t": "acute"}, {"parts": [[90, "90°"]], "t": "right angle"}]}, {"k": "angle", "angles": [{"parts": [[120, "120°"]], "t": "obtuse"}, {"parts": [[90, "90°"]], "t": "right angle"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[300, "300°"]], "t": "reflex"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45° acute"}, {"parts": [[120, ""]], "t": "120° obtuse"}, {"parts": [[300, ""]], "t": "300° reflex"}]}],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°"}, {"parts": [[120, ""]], "t": "120°"}, {"parts": [[300, ""]], "t": "300°"}]}, {"k": "angle", "angles": [{"parts": [[45, ""]], "t": "45°: ?"}, {"parts": [[120, ""]], "t": "120°: ?"}, {"parts": [[300, ""]], "t": "300°: ?"}]}]
  },
  "youdo-5": {
   "goal": "We decide: which angle is obtuse.",
@@ -214,7 +221,9 @@
    "190 is too big.",
    "105° is obtuse."
   ],
-  "answer": "105°."
+  "answer": "105°.",
+  "keep": [-1, 0, {"k": "angle", "angles": [{"parts": [[85, ""]], "t": "85°: less"}, {"parts": [[90, ""]], "t": "90°: right angle"}]}, {"k": "angle", "angles": [{"parts": [[190, "190°"]], "t": "reflex"}, {"parts": [[180, "180°"]], "t": "straight line"}]}, [{"k": "angle", "angles": [{"parts": [[105, "105°"]], "t": "obtuse"}]}]],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[85, ""]], "t": "85°"}, {"parts": [[90, ""]], "t": "90°"}, {"parts": [[105, ""]], "t": "105°"}, {"parts": [[190, ""]], "t": "190°"}]}, [{"k": "angle", "angles": [{"parts": [[85, ""]], "t": "85°"}, {"parts": [[90, ""]], "t": "90°"}, {"parts": [[105, ""]], "t": "105°"}, {"parts": [[190, ""]], "t": "190°"}]}, {"k": "eq", "rows": ["obtuse: ?"]}]]
  },
  "youdo-7": {
   "goal": "We decide: is Reem's angle acute or obtuse?",

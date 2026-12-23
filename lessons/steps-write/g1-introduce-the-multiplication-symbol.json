@@ -140,9 +140,9 @@
   "steps": [
    "There are four 3s in the addition.",
    "That is 4 equal groups of 3.",
-   "Make 1 jump of 3 for each 3: 3, 6, 9, 12.",
-   "3 + 3 + 3 + 3 = 12.",
-   "So there are 4 equal groups of 3, and 4 × 3 = 12."
+   "Make 1 jump of 3 for each 3.",
+   "Count the jumps in 3s: 3, 6, 9. Then 3 more.",
+   "So 3 + 3 + 3 + 3 = 12. There are 4 equal groups of 3, and 4 × 3 = 12."
   ],
   "why": "Each 3 is 1 group, so 4 groups of 3 is 4 × 3.",
   "say": [
@@ -151,15 +151,17 @@
    "3, 6, 9, 12.",
    "4 × 3 = 12."
   ],
-  "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12. 4 × 3 = 12."
+  "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12. 4 × 3 = 12.",
+  "keep": [-1, {"k": "grp", "n": 4, "each": 3, "as": "dot", "c": "b", "ring": [0, 1, 2, 3], "names": ["1", "2", "3", "4"]}, 0, 1, [{"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]], "ring": [12]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 = 12", "4 × 3 = 12"], "size": 32}]]
  },
  "ido-1": {
   "goal": "We find: the total, and the multiplication.",
   "steps": [
-   "There are five 4s in the addition: 5 groups of 4.",
-   "Make 1 jump of 4 for each 4: 4, 8, 12, 16, 20.",
-   "4 + 4 + 4 + 4 + 4 = 20.",
-   "So the total is 20, and 5 × 4 = 20."
+   "There are five 4s in the addition.",
+   "That is 5 equal groups of 4.",
+   "Make 1 jump of 4 for each 4.",
+   "Count the jumps in 4s: 4, 8, 12, 16. Then 4 more.",
+   "So 4 + 4 + 4 + 4 + 4 = 20, and 5 × 4 = 20."
   ],
   "why": "Each 4 is 1 group, so 5 groups of 4 is 5 × 4.",
   "say": [
@@ -167,7 +169,8 @@
    "4, 8, 12, 16, 20.",
    "5 × 4 = 20."
   ],
-  "answer": "4 + 4 + 4 + 4 + 4 = 20. 5 × 4 = 20."
+  "answer": "4 + 4 + 4 + 4 + 4 = 20. 5 × 4 = 20.",
+  "keep": [-1, {"k": "grp", "n": 5, "each": 4, "as": "dot", "c": "r", "ring": [0, 1, 2, 3, 4], "names": ["1", "2", "3", "4", "5"]}, 0, 1, [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 4, "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]], "ring": [20]}, {"k": "eq", "rows": ["4 + 4 + 4 + 4 + 4 = 20", "5 × 4 = 20"], "size": 32}]]
  },
  "pre-1": {
   "goal": "We find: how many groups, and how many in each group.",
@@ -205,9 +208,9 @@
   "steps": [
    "Count the groups: 2.",
    "Count in 1 group: 3.",
-   "Count in 3s: 3, 6.",
-   "2 groups of 3: 2 × 3 = 6.",
-   "One 3 for each group: 3 + 3 = 6.",
+   "Count in 3s: 3. Then 3 more.",
+   "Write the multiplication: 2 groups of 3 is 2 × 3.",
+   "Write the addition, one 3 for each group: 3 + 3.",
    "So 2 groups of 3, 2 × 3 = 6, 3 + 3 = 6."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -217,16 +220,18 @@
    "2 × 3 = 6."
   ],
   "answer": "There are 2 equal groups of 3. 2 × 3 = 6. 3 + 3 = 6.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "ring": [0], "names": ["3", ""]}, 1, [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", " "]}, {"k": "eq", "rows": ["2 × 3 = ?"]}], [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", "3"]}, {"k": "eq", "rows": ["3 + 3"]}], [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", "6"]}, {"k": "eq", "rows": ["2 groups of 3", "2 × 3 = 6", "3 + 3 = 6"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", " "]}, {"k": "eq", "rows": ["3, ?"]}], [{"k": "grp", "n": 2, "each": 3, "as": "dot", "c": "g", "names": ["3", " "]}, {"k": "eq", "rows": ["2 groups of 3", "2 × 3 = ?", "3 + 3 = ?"], "size": 30}]]
  },
  "wedo-1": {
   "goal": "We find: the groups sentence and the multiplication and the addition.",
   "steps": [
    "Count the groups: 3.",
    "Count in 1 group: 6.",
-   "Count in 6s: 6, 12, 18.",
-   "3 groups of 6: 3 × 6 = 18.",
-   "One 6 for each group: 6 + 6 + 6 = 18.",
+   "Count in 6s: 6, 12. Then 6 more.",
+   "Write the multiplication: 3 groups of 6 is 3 × 6.",
+   "Write the addition, one 6 for each group: 6 + 6 + 6.",
    "So 3 groups of 6, 3 × 6 = 18, 6 + 6 + 6 = 18."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -236,15 +241,17 @@
    "3 × 6 = 18."
   ],
   "answer": "There are 3 equal groups of 6. 3 × 6 = 18. 6 + 6 + 6 = 18.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "ring": [0], "names": ["6", "", ""]}, 1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["3 × 6 = ?"]}], [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "6", "6"]}, {"k": "eq", "rows": ["6 + 6 + 6"]}], [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "12", "18"]}, {"k": "eq", "rows": ["3 groups of 6", "3 × 6 = 18", "6 + 6 + 6 = 18"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["6, 12, ?"]}], [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "r", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["3 groups of 6", "3 × 6 = ?", "6 + 6 + 6 = ?"], "size": 30}]]
  },
  "youdo-0": {
   "goal": "We find: the groups sentence and the multiplication.",
   "steps": [
    "Count the groups: 4.",
    "Count in 1 group: 5.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "4 groups of 5: 4 × 5 = 20.",
+   "Count in 5s: 5, 10, 15. Then 5 more.",
+   "Write the multiplication: 4 groups of 5 is 4 × 5.",
    "So there are 4 equal groups of 5, and 4 × 5 = 20."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -254,14 +261,16 @@
    "4 × 5 = 20."
   ],
   "answer": "There are 4 equal groups of 5. 4 × 5 = 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "ring": [0], "names": ["5", "", "", ""]}, 1, [{"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["4 × 5 = ?"]}], [{"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "names": ["5", "10", "15", "20"]}, {"k": "eq", "rows": ["4 groups of 5", "4 × 5 = 20"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["5, 10, 15, ?"]}], [{"k": "grp", "n": 4, "each": 5, "as": "dot", "c": "b", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["4 groups of 5", "4 × 5 = ?"], "size": 32}]]
  },
  "youdo-1": {
   "goal": "We find: the addition and the multiplication.",
   "steps": [
    "Count the groups: 2.",
    "Count in 1 group: 4.",
-   "One 4 for each group: 4 + 4 = 8.",
+   "Write the addition, one 4 for each group: 4 + 4.",
    "So 4 + 4 = 8, and 2 × 4 = 8."
   ],
   "why": "2 groups of 4 is 4 + 4, and that is 2 × 4.",
@@ -271,7 +280,9 @@
    "2 × 4 = 8."
   ],
   "answer": "4 + 4 = 8. 2 × 4 = 8.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "ring": [0], "names": ["4", ""]}, [{"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "names": ["4", "4"]}, {"k": "eq", "rows": ["4 + 4"]}], [{"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "names": ["4", "8"]}, {"k": "eq", "rows": ["2 × 4 = 8", "4 + 4 = 8"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "names": ["4", " "]}, {"k": "eq", "rows": ["4, ?"]}], [{"k": "grp", "n": 2, "each": 4, "as": "dot", "c": "g", "names": ["4", " "]}, {"k": "eq", "rows": ["2 × 4 = ?", "4 + 4 = ?"], "size": 30}]]
  },
  "youdo-4": {
   "goal": "We find: the missing number in 3 × ? = 12.",
@@ -295,8 +306,8 @@
   "steps": [
    "Each group has 4. There are 8 in all.",
    "Count up in 4s to 8: 4, 8.",
-   "That is 2 jumps, so 2 groups of 4.",
-   "So 2 × 4 = 8. The missing number is 2."
+   "Count the jumps. 1 jump is 1 group of 4.",
+   "So there are 2 jumps. 2 × 4 = 8. The missing number is 2."
   ],
   "why": "Each jump of 4 is 1 group, so the jumps tell how many groups.",
   "say": [
@@ -304,14 +315,15 @@
    "Count in 4s: 4, 8.",
    "2 × 4 = 8."
   ],
-  "answer": "2 × 4 = 8. The missing number is 2."
+  "answer": "2 × 4 = 8. The missing number is 2.",
+  "keep": [{"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 8], "jumps": [[0, 4, "+4"]], "ring": [8]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "+4"], [4, 8, "+4"]], "ring": [8]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "1"], [4, 8, "?"]], "ring": [8]}, [{"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "1"], [4, 8, "2"]], "ring": [8]}, {"k": "eq", "rows": ["2 × 4 = 8"]}]],
+  "seePics": [{"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "+4"], [4, 8, "+4"]], "ring": [8]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": [0, 4, 8], "jumps": [[0, 4, "1"], [4, 8, "?"]], "ring": [8]}]
  },
  "warm-1": {
   "goal": "We find: the number between 46 and 48.",
   "steps": [
    "Between means after 46 and before 48.",
-   "Start at 46. Count on 1: 47.",
-   "The next number is 48.",
+   "Start at 46. Count on 1. The number after it is 48.",
    "So 47 is between 46 and 48."
   ],
   "why": "We count 46, 47, 48.",
@@ -319,7 +331,8 @@
    "46, 47, 48.",
    "47 is in the middle."
   ],
-  "answer": "The number between 46 and 48 is 47."
+  "answer": "The number between 46 and 48 is 47.",
+  "keep": [-1, 0, {"k": "line", "lo": 45, "hi": 49, "step": 1, "ask": [47]}, {"k": "gk", "p": [["hs", 41, 50, {"m": {"46": "r", "47": "g", "48": "b"}}], ["opt", [["45", "dim"], ["47", "now"], ["49", "dim"]]]]}]
  },
  "youdo-6": {
   "goal": "We find: the × sentence for 2 groups of 5.",

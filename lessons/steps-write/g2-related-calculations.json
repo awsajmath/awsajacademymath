@@ -258,9 +258,9 @@
  "youdo-7": {
   "goal": "We find: 200 − 4 × 30 = ?",
   "steps": [
-   "1 box costs 30 riyals. 4 boxes: 4 × 3 tens = 12 tens.",
-   "12 tens is 120 riyals.",
-   "Change: 200 − 120 = 80.",
+   "1 box costs 30 riyals. Find the cost of 4 boxes.",
+   "30 is 3 tens. 4 × 3 tens = 12 tens. That is 120 riyals.",
+   "Find the change. Take the cost from 200: 200 − 120.",
    "So Mr. Ali gets 80 riyals change."
   ],
   "why": "First find the cost. Then take it away from 200.",
@@ -269,7 +269,8 @@
    "200 − 120 = 80.",
    "80 riyals change."
   ],
-  "answer": "Mr. Ali gets 80 riyals change."
+  "answer": "Mr. Ali gets 80 riyals change.",
+  "keep": [2, {"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [30, "30", "r"], [30, "30", "r"], [30, "30", "r"]]]], {"top": "120 riyals"}], ["eq", "4 × 3 tens = 12 tens", 34]]}, {"k": "gk", "p": [["bar", [["", [[120, "cost 120", "r"], [80, "?", "e"]]]], {"top": "200"}], ["eq", "200 − 120 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[120, "cost 120", "r"], [80, "80", "y"]]]], {"top": "200"}], ["eq", "200 − 120 = [80]", 34]]}]
  },
  "ido-1": {
   "goal": "We find: 3 × 2 tens and 3 × 20.",

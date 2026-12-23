@@ -106,7 +106,8 @@
    "Then count on to 100.",
    "Lina needs 68 dh."
   ],
-  "answer": "68 dh"
+  "answer": "68 dh",
+  "keep": [{"k": "open", "stops": ["32 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["32 dh", "40 dh", "100 dh"], "jumps": [[0, 1, "8 dh"]]}, {"k": "open", "stops": ["32 dh", "40 dh", "100 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "60 dh"]]}, {"k": "open", "stops": ["32 dh", "40 dh", "100 dh"], "jumps": [[0, 1, "8 dh"], [1, 2, "60 dh"], [0, 2, "68 dh", "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: how many 25 dh coins make QR 1.",
@@ -137,7 +138,8 @@
    "70 and 30 make 100.",
    "30 dh more."
   ],
-  "answer": "30 dh"
+  "answer": "30 dh",
+  "keep": [{"k": "line", "lo": 70, "hi": 100, "step": 10, "lab": "ends", "u": " dh"}, {"k": "line", "lo": 70, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "jumps": [[70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 70, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "jumps": [[70, 80, "10"], [80, 90, "10"], [90, 100, "10"], [70, 100, "30 dh", "b"]]}]
  },
  "wedo-2": {
   "goal": "We find: 56 dh + ? = 100 dh",
@@ -153,7 +155,8 @@
    "Then count on to 100.",
    "44 dh more."
   ],
-  "answer": "44 dh"
+  "answer": "44 dh",
+  "keep": [{"k": "open", "stops": ["56 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["56 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "4 dh"]]}, {"k": "open", "stops": ["56 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "4 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["56 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "4 dh"], [1, 2, "40 dh"], [0, 2, "44 dh", "b"]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 50 dh + 25 dh + 25 dh equal to QR 1?",
@@ -223,10 +226,9 @@
  "youdo-3": {
   "goal": "We find: how much more makes QR 1.",
   "steps": [
-   "Start at 45 dh.",
-   "Jump 5 to the next ten: 50.",
-   "Jump in tens from 50 to 100: 50.",
-   "Add the jumps: 5 + 50 = 55.",
+   "Start at 45 dh. Jump 5 to the next ten: 50.",
+   "Jump 50 more to 100.",
+   "Put the 2 jumps together: 5 + 50.",
    "So 45 dh + 55 dh = 100 dh."
   ],
   "why": "45 + 55 = 100, and 100 dh is QR 1.",
@@ -237,7 +239,8 @@
    "55 dh more."
   ],
   "answer": "45 dh + 55 dh = 100 dh.",
-  "note": "The coins are only in the picture; the guide counts on from 45 dh (to 50: 5, to 100: 50)."
+  "note": "The coins are only in the picture; the guide counts on from 45 dh (to 50: 5, to 100: 50).",
+  "keep": [{"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 100], "jumps": [[45, 50, "5"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 5, "lab": [45, 50, 100], "jumps": [[45, 50, "5"], [50, 100, "50"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[45, "45 dh", "r"], [5, "5", "y"], [50, "50", "b"]], "top": "100 dh"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[45, "45 dh", "r"], [55, "55 dh", "b"]], "top": "100 dh"}]}]
  },
  "exit-0": {
   "goal": "We find: how many 10 dh coins make QR 1.",
@@ -254,7 +257,8 @@
    "It is 10 coins."
   ],
   "answer": "10 coins of 10 dh make QR 1.",
-  "note": "Exit answer key is empty; 10 coins is worked out (count in 10s to 100)."
+  "note": "Exit answer key is empty; 10 coins is worked out (count in 10s to 100).",
+  "keep": [{"k": "eq", "rows": ["QR 1 = 100 dh"]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "money", "items": ["10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh", "10 dh"]}]
  },
  "exit-1": {
   "goal": "We find: 58 dh + ? = 100 dh",
@@ -271,7 +275,8 @@
    "Bilal needs 42 dh."
   ],
   "answer": "42 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "open", "stops": ["58 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["58 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "2 dh"]]}, {"k": "open", "stops": ["58 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "2 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["58 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "2 dh"], [1, 2, "40 dh"], [0, 2, "42 dh", "b"]]}]
  },
  "youdo-2": {
   "goal": "We find: how many dh the coins make.",
@@ -337,7 +342,8 @@
    "Then count on to 100.",
    "Sami needs 36 dh."
   ],
-  "answer": "36 dh"
+  "answer": "36 dh",
+  "keep": [{"k": "open", "stops": ["64 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"]]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "30 dh"], [0, 2, "36 dh", "b"]]}]
  },
  "youdo-6": {
   "goal": "We find: 3 coins that make QR 1.",

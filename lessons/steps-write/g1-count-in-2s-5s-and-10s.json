@@ -358,8 +358,8 @@
  "youdo-9": {
   "goal": "We decide: Mariam counts in 5s from 0. Does Mariam say 32?",
   "steps": [
-   "Count in 5s from 0: 5, 10, 15, 20, 25, 30, 35.",
-   "30, then 35. 32 is not said.",
+   "Count in 5s from 0: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "30, then 35. No jump lands on 32.",
    "The 5s end in 5 or 0. 32 ends in 2.",
    "So circle No. Mariam does not say 32."
   ],
@@ -370,7 +370,8 @@
    "32 ends in 2.",
    "I circle No."
   ],
-  "answer": "No. Mariam does not say 32, because 32 ends in 2."
+  "answer": "No. Mariam does not say 32, because 32 ends in 2.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", [["5", ""], ["10", ""], ["15", ""], ["20", ""], ["25", ""], ["30", ""], ["35", ""], ["40", ""]], {"per": 8}], ["opt", [["32", ""]]], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "warm-1": {
   "goal": "We find: the shape with 6 sides.",

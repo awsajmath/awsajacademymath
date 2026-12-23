@@ -96,7 +96,9 @@
    "268 + 245 = 513.",
    "There are 513 children."
   ],
-  "answer": "268 + 245 = 513 children."
+  "answer": "268 + 245 = 513 children.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children there are.", "k", 26]}, {"k": "story", "nums": ["268", "245"], "q": "Find how many children there are."}, {"k": "bar", "rows": [{"parts": [[268, "268", "r"], [245, "245", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[268, "268", "r"], [245, "245", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["268 + 245 = ?"]}], {"k": "col", "op": "+", "rows": ["268", "245"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[268, "268", "r"], [245, "245", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["268 + 245 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 2, 6, 8, {}], ["b10", 0, 0, 0, {"a": [2, 4, 5]}]]}, {"k": "gk", "p": [["b10", 2, 6, 8, {"a": [2, 4, 5]}]]}, [{"k": "gk", "p": [["b10", 2, 6, 8, {"a": [2, 4, 5]}]]}, {"k": "eq", "rows": ["268 + 245 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: how many bottles are left.",
@@ -114,7 +116,9 @@
    "520 − 185 = 335.",
    "335 bottles are left."
   ],
-  "answer": "520 − 185 = 335. 335 bottles are left."
+  "answer": "520 − 185 = 335. 335 bottles are left.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many bottles are left.", "k", 26]}, {"k": "story", "nums": ["520", "185"], "q": "Find how many bottles are left."}, {"k": "bar", "rows": [{"parts": [[185, "185", "r"], [335, "?", "o", "d"]], "top": "520"}]}, [{"k": "bar", "rows": [{"parts": [[185, "185", "r"], [335, "?", "o", "d"]], "top": "520"}]}, {"k": "eq", "rows": ["520 − 185 = ?"]}], {"k": "col", "op": "−", "rows": ["520", "185"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[185, "185", "r"], [335, "?", "o", "d"]], "top": "520"}]}, {"k": "eq", "rows": ["520 − 185 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 5, 2, 0, {}]]}, {"k": "gk", "p": [["b10", 4, 11, 10, {"x": [1, 8, 5]}]]}, [{"k": "gk", "p": [["b10", 4, 11, 10, {"x": [1, 8, 5]}]]}, {"k": "eq", "rows": ["520 − 185 = ?"]}]]
  },
  "ido-2": {
   "goal": "We find: how many more pages Amal reads than Sara.",
@@ -132,7 +136,9 @@
    "450 − 280 = 170.",
    "Amal reads 170 more pages."
   ],
-  "answer": "450 − 280 = 170. Amal reads 170 more pages."
+  "answer": "450 − 280 = 170. Amal reads 170 more pages.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more pages Amal reads than Sara.", "k", 26]}, {"k": "story", "nums": ["450", "280"], "q": "Find how many more pages Amal reads than Sara."}, {"k": "bar", "rows": [{"lab": "Amal", "top": "450", "parts": [[280, "", "b"], [170, "?", "o", "d"]]}, {"lab": "Sara", "parts": [[280, "280", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Amal", "top": "450", "parts": [[280, "", "b"], [170, "?", "o", "d"]]}, {"lab": "Sara", "parts": [[280, "280", "r"]]}]}, {"k": "eq", "rows": ["450 − 280 = ?"]}], {"k": "col", "op": "−", "rows": ["450", "280"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Amal", "top": "450", "parts": [[280, "", "b"], [170, "?", "o", "d"]]}, {"lab": "Sara", "parts": [[280, "280", "r"]]}]}, {"k": "eq", "rows": ["450 − 280 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 4, 5, 0, {}], ["b10", 2, 8, 0, {}]]}, {"k": "gk", "p": [["b10", 2, 8, 0, {"a": [1, 7, 0]}]]}, [{"k": "gk", "p": [["b10", 2, 8, 0, {"a": [1, 7, 0]}]]}, {"k": "eq", "rows": ["280 + ? = 450"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many books the library has now.",
@@ -150,7 +156,9 @@
    "376 + 158 = 534.",
    "The library has 534 books now."
   ],
-  "answer": "376 + 158 = 534. The library has 534 books."
+  "answer": "376 + 158 = 534. The library has 534 books.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the library has now.", "k", 26]}, {"k": "story", "nums": ["376", "158"], "q": "Find how many books the library has now."}, {"k": "bar", "rows": [{"parts": [[376, "376", "r"], [158, "158", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[376, "376", "r"], [158, "158", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["376 + 158 = ?"]}], {"k": "col", "op": "+", "rows": ["376", "158"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[376, "376", "r"], [158, "158", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["376 + 158 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 7, 6, {}]]}, {"k": "gk", "p": [["b10", 3, 7, 6, {"a": [1, 5, 8]}]]}, [{"k": "gk", "p": [["b10", 3, 7, 6, {"a": [1, 5, 8]}]]}, {"k": "eq", "rows": ["376 + 158 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: how many chickens are white.",
@@ -168,7 +176,9 @@
    "800 − 345 = 455.",
    "455 chickens are white."
   ],
-  "answer": "800 − 345 = 455. 455 chickens are white."
+  "answer": "800 − 345 = 455. 455 chickens are white.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "455", "w"]], "top": "800"}]}, {"k": "eq", "rows": ["800 − 345 = 455"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many chickens are white.", "k", 26]}, {"k": "story", "nums": ["800", "345"], "q": "Find how many chickens are white."}, {"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "?", "o", "d"]], "top": "800"}]}, [{"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "?", "o", "d"]], "top": "800"}]}, {"k": "eq", "rows": ["800 − 345 = ?"]}], {"k": "col", "op": "−", "rows": ["800", "345"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[345, "345", "r"], [455, "?", "o", "d"]], "top": "800"}]}, {"k": "eq", "rows": ["800 − 345 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many cars there are.",
@@ -186,7 +196,9 @@
    "135 + 242 = 377.",
    "There are 377 cars."
   ],
-  "answer": "135 + 242 = 377. There are 377 cars."
+  "answer": "135 + 242 = 377. There are 377 cars.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "377"}]}, {"k": "eq", "rows": ["135 + 242 = 377"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are.", "k", 26]}, {"k": "story", "nums": ["135", "242"], "q": "Find how many cars there are."}, {"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["135 + 242 = ?"]}], {"k": "col", "op": "+", "rows": ["135", "242"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[135, "135", "r"], [242, "242", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["135 + 242 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: how many seats are empty.",
@@ -204,7 +216,9 @@
    "690 − 250 = 440.",
    "440 seats are empty."
   ],
-  "answer": "690 − 250 = 440. 440 seats are empty."
+  "answer": "690 − 250 = 440. 440 seats are empty.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "440", "g"]], "top": "690"}]}, {"k": "eq", "rows": ["690 − 250 = 440"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["690", "250"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "?", "o", "d"]], "top": "690"}]}, [{"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "?", "o", "d"]], "top": "690"}]}, {"k": "eq", "rows": ["690 − 250 = ?"]}], {"k": "col", "op": "−", "rows": ["690", "250"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[250, "250", "r"], [440, "?", "o", "d"]], "top": "690"}]}, {"k": "eq", "rows": ["690 − 250 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: how many more stickers Huda has than Noor.",
@@ -222,7 +236,9 @@
    "560 − 340 = 220.",
    "Huda has 220 more stickers."
   ],
-  "answer": "560 − 340 = 220. Huda has 220 more."
+  "answer": "560 − 340 = 220. Huda has 220 more.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "220", "g"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, {"k": "eq", "rows": ["560 − 340 = 220"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more stickers Huda has than Noor.", "k", 26]}, {"k": "story", "nums": ["560", "340"], "q": "Find how many more stickers Huda has than Noor."}, {"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "?", "o", "d"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "?", "o", "d"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, {"k": "eq", "rows": ["560 − 340 = ?"]}], {"k": "col", "op": "−", "rows": ["560", "340"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Huda", "top": "560", "parts": [[340, "", "b"], [220, "?", "o", "d"]]}, {"lab": "Noor", "parts": [[340, "340", "r"]]}]}, {"k": "eq", "rows": ["560 − 340 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: how many seats are empty.",
@@ -240,7 +256,9 @@
    "304 − 178 = 126.",
    "126 seats are empty."
   ],
-  "answer": "304 − 178 = 126. 126 seats are empty."
+  "answer": "304 − 178 = 126. 126 seats are empty.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "126", "g"]], "top": "304"}]}, {"k": "eq", "rows": ["304 − 178 = 126"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["304", "178"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "?", "o", "d"]], "top": "304"}]}, [{"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "?", "o", "d"]], "top": "304"}]}, {"k": "eq", "rows": ["304 − 178 = ?"]}], {"k": "col", "op": "−", "rows": ["304", "178"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[178, "178", "r"], [126, "?", "o", "d"]], "top": "304"}]}, {"k": "eq", "rows": ["304 − 178 = ?"]}]]
  },
  "youdo-5": {
   "goal": "We find: how many marbles Khalid has.",
@@ -258,7 +276,9 @@
    "386 + 147 = 533.",
    "Khalid has 533 marbles."
   ],
-  "answer": "386 + 147 = 533. Khalid has 533 marbles."
+  "answer": "386 + 147 = 533. Khalid has 533 marbles.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "533"]]}]}, {"k": "eq", "rows": ["386 + 147 = 533"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khalid has.", "k", 26]}, {"k": "story", "nums": ["386", "147"], "q": "Find how many marbles Khalid has."}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["386 + 147 = ?"]}], {"k": "col", "op": "+", "rows": ["386", "147"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[386, "386", "r"]]}, {"lab": "Khalid", "parts": [[386, "386", "r"], [147, "147", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["386 + 147 = ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: how many pens are left.",
@@ -276,7 +296,9 @@
    "Step 2: 450 − 263 = 187.",
    "187 pens are left."
   ],
-  "answer": "128 + 135 = 263. 450 − 263 = 187 pens."
+  "answer": "128 + 135 = 263. 450 − 263 = 187 pens.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = 263"]}], [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − 263 = ?"]}], [{"k": "bar", "rows": [{"parts": [[263, "263", "y"], [187, "187", "g"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − 263 = 187"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many pens are left.", "k", 26]}, {"k": "story", "nums": ["450", "128", "135"], "q": "Find how many pens are left."}, {"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "col", "op": "+", "rows": ["128", "135"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = ?"]}], [{"k": "bar", "rows": [{"parts": [[263, "Step 1", "y"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["450 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[128, "128", "r"], [135, "135", "b"], [187, "?", "o", "d"]], "top": "450"}]}, {"k": "eq", "rows": ["128 + 135 = ?", "450 − _ = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: the difference between 625 cm and 390 cm.",
@@ -362,7 +384,8 @@
    "600 − 200 = 400.",
    "400 − 50 = 350."
   ],
-  "answer": "250 less than 600 is 350."
+  "answer": "250 less than 600 is 350.",
+  "keep": [{"k": "gk", "p": [["pw", "250", ["200", "50"]]]}, 0, {"k": "gk", "p": [["nl", 300, 600, 50, {"j": [[600, 400, "−200", 0], [400, 350, "−50", 1]], "l": [300, 500], "m": {"600": "r", "400": "k", "350": "b"}}], ["eq", "400 − 50 = {b:350}"]]}]
  },
  "pre-2": {
   "goal": "We find: the whole.",

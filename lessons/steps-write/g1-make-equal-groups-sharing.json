@@ -301,9 +301,9 @@
  "youdo-7": {
   "goal": "We find: how many cookies on each plate.",
   "steps": [
-   "Step 1: 10 + 10 = 20 cookies.",
-   "Step 2: Share 20 onto 4 plates.",
-   "5 on each plate: 5 + 5 + 5 + 5 = 20.",
+   "Sara has 10 cookies. Mona has 10. There are 4 plates.",
+   "Put them together: 10 + 10 = 20 cookies.",
+   "Share 20 into 4 equal parts. 1 part is 1 plate.",
    "So there are 5 cookies on each plate."
   ],
   "why": "20 shared into 4 equal parts is 5 in each part.",
@@ -312,7 +312,8 @@
    "Share 20 onto 4 plates.",
    "20 ÷ 4 = 5."
   ],
-  "answer": "There are 5 cookies on each plate."
+  "answer": "There are 5 cookies on each plate.",
+  "keep": [0, {"k": "bar", "rows": [{"lab": "", "parts": [[10, "10", "r"], [10, "10", "b"]], "top": "20 cookies"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[5, "?", "e", "d"], [5, "?", "e", "d"], [5, "?", "e", "d"], [5, "?", "e", "d"]], "top": "20 cookies"}]}, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": "5"}]]}]
  },
  "warm-1": {
   "goal": "We find: the next 2 numbers.",

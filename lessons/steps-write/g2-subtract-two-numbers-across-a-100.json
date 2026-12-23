@@ -59,7 +59,8 @@
    "3 tens.",
    "30 dh."
   ],
-  "answer": "30 dh"
+  "answer": "30 dh",
+  "keep": [{"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "5 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "take away 2 tens"}]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10"], {"x": [3, 4], "lab": "5 tens − 2 tens = 3 tens"}]]}]
  },
  "youdo-3": {
   "goal": "We find: how many books are left.",
@@ -77,7 +78,8 @@
    "723 − 157 = 566.",
    "566 books are left."
   ],
-  "answer": "723 − 157 = 566 books."
+  "answer": "723 − 157 = 566 books.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books are left.", "k", 26]}, {"k": "story", "nums": ["723", "157"], "q": "Find how many books are left."}, {"k": "bar", "rows": [{"parts": [[157, "157", "r"], [566, "?", "o", "d"]], "top": "723"}]}, [{"k": "bar", "rows": [{"parts": [[157, "157", "r"], [566, "?", "o", "d"]], "top": "723"}]}, {"k": "eq", "rows": ["723 − 157 = ?"]}], {"k": "col", "op": "−", "rows": ["723", "157"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[157, "157", "r"], [566, "?", "o", "d"]], "top": "723"}]}, {"k": "eq", "rows": ["723 − 157 = ?"]}]]
  },
  "youdo-7": {
   "goal": "We find: how many dates are left.",
@@ -95,7 +97,9 @@
    "Step 2: 685 − 245 = 440.",
    "440 dates are left."
   ],
-  "answer": "852 − 167 = 685. 685 − 245 = 440 dates left."
+  "answer": "852 − 167 = 685. 685 − 245 = 440 dates left.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852", "under": [[1, 2, "685"]]}]}, {"k": "eq", "rows": ["852 − 167 = 685"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852", "under": [[1, 2, "685"]]}]}, {"k": "eq", "rows": ["685 − 245 = ?"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "440", "g"]], "top": "852", "under": [[1, 2, "685"]]}]}, {"k": "eq", "rows": ["685 − 245 = 440"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many dates are left.", "k", 26]}, {"k": "story", "nums": ["852", "167", "245"], "q": "Find how many dates are left."}, {"k": "bar", "rows": [{"parts": [[167, "167", "r"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852"}]}, {"k": "col", "op": "−", "rows": ["852", "167"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[167, "167", "r"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852"}]}, {"k": "eq", "rows": ["852 − 167 = ?"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 245 = ?"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852"}]}, {"k": "eq", "rows": ["852 − 167 = ?", "_ − 245 = ?"]}]]
  },
  "warm-3": {
   "goal": "We find: how many faces a cube has.",
@@ -282,7 +286,8 @@
    "528 − 163 = 365.",
    "Ali has 365 stickers."
   ],
-  "answer": "Ali has 365 stickers."
+  "answer": "Ali has 365 stickers.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many stickers Ali has.", "k", 26]}, {"k": "story", "nums": ["528", "163"], "q": "Find how many stickers Ali has."}, {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[528, "528", "r"]]}, {"lab": "Ali", "parts": [[365, "?", "o", "d"], [163, "163", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[528, "528", "r"]]}, {"lab": "Ali", "parts": [[365, "?", "o", "d"], [163, "163", "o", "x"]]}]}, {"k": "eq", "rows": ["528 − 163 = ?"]}], {"k": "col", "op": "−", "rows": ["528", "163"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[528, "528", "r"]]}, {"lab": "Ali", "parts": [[365, "?", "o", "d"], [163, "163", "o", "x"]]}]}, {"k": "eq", "rows": ["528 − 163 = ?"]}]]
  },
  "exit-1": {
   "goal": "We find: how many exchanges, and 621 − 245.",

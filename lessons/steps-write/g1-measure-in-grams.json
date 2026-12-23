@@ -221,7 +221,8 @@
    "Ones first, then tens.",
    "36 + 22 = 58."
   ],
-  "answer": "36 + 22 = 58."
+  "answer": "36 + 22 = 58.",
+  "keep": [{"k": "col", "op": "+", "rows": ["36", "22"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["36", "22"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["36", "22"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["36", "22"], "ans": "58", "heads": true}]
  },
  "youdo-5": {
   "goal": "We find: the mass, then circle it in the list.",

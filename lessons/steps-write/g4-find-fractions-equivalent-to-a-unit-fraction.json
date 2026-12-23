@@ -37,8 +37,8 @@
   "steps": [
    "Split the top bar into 4 equal parts. Shade 1.",
    "Split each part of the bottom bar into 2: 8 parts.",
-   "Count the parts up to the gold line: 2 eighths.",
-   "So 1/4 = 2/8."
+   "Count the parts on the bottom bar, up to the gold line.",
+   "So it is 2 eighths: 1/4 = 2/8."
   ],
   "why": "The shaded length stays the same; the parts are smaller and there are more of them.",
   "say": [
@@ -46,7 +46,8 @@
    "8 parts, 2 shaded.",
    "1 fourth = 2 eighths."
   ],
-  "answer": "1/4 = 2/8."
+  "answer": "1/4 = 2/8.",
+  "keep": [0, 1, 1, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "2/8", "b"]]}]
  },
  "ido-1": {
   "goal": "We find: 1/3 = ?/6.",

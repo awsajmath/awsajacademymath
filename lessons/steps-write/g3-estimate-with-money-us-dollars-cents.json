@@ -282,7 +282,8 @@
    "3 + 5 = 8.",
    "About QR 8."
   ],
-  "answer": "The total is about QR 8."
+  "answer": "The total is about QR 8.",
+  "keep": [0, 1, {"k": "bar", "rows": [{"parts": [[3, "QR 3", "r"], [5, "QR 5", "b"]], "top": "about QR 8"}]}]
  },
  "youdo-4": {
   "goal": "We decide: does QR 6 and 50 dh round to QR 6?",
@@ -347,7 +348,8 @@
    "20 − 9 = 11.",
    "About QR 11 change."
   ],
-  "answer": "Huda gets about QR 11 change."
+  "answer": "Huda gets about QR 11 change.",
+  "keep": [2, {"k": "bar", "rows": [{"parts": [[9, "bag: QR 9", "r"], [11, "change: ?", "y", "d"]], "top": "QR 20"}]}, {"k": "bar", "rows": [{"parts": [[9, "bag: QR 9", "r"], [11, "change: QR 11", "g"]], "top": "QR 20"}]}]
  },
  "ido-2": {
   "goal": "We find: about how much the 2 things cost in all.",

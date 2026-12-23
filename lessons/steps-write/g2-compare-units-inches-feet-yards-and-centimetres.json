@@ -101,7 +101,8 @@
    "It is 4 cm long."
   ],
   "answer": "The crayon is 4 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
  },
  "pre-1": {
   "goal": "We find: how long the pencil is.",
@@ -117,7 +118,8 @@
    "It is 5 inches long."
   ],
   "answer": "The pencil is 5 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"]]}]]
  },
  "warm-3": {
   "goal": "We find: 46 + 27 = ?",
@@ -162,7 +164,9 @@
    "A centimeter is smaller.",
    "Smaller unit, bigger number."
   ],
-  "answer": "Centimeters give the bigger number."
+  "answer": "Centimeters give the bigger number.",
+  "keep": [-1, {"k": "gk", "p": [["bar", [["inches", [[15, "the same pencil", "y"]]], ["centimeters", [[15, "the same pencil", "y"]]]]]]}, 0, 2, {"k": "gk", "p": [["bar", [["pencil", [[15, "", "y"]]], ["inches", [[2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"], [2.5, "", "r"]]], ["cm", [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]]]], ["opt", ["inches", ["centimeters", "now"]]]]}],
+  "seePics": [-1, -1, -1, {"k": "gk", "p": [["bar", [["pencil", [[15, "", "y"]]], ["6 inches", [[2.5, "1", "r"], [2.5, "2", "r"], [2.5, "3", "r"], [2.5, "4", "r"], [2.5, "5", "r"], [2.5, "6", "r"]]], ["15 cm", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"], [1, "7", "b"], [1, "8", "b"], [1, "9", "b"], [1, "10", "b"], [1, "11", "b"], [1, "12", "b"], [1, "13", "b"], [1, "14", "b"], [1, "15", "b"]]]]]]}, -1]
  },
  "ido-2": {
   "goal": "We find: the units in order, shortest first.",
@@ -211,7 +215,8 @@
    "2 yards is 6 feet.",
    "Smaller unit, bigger number."
   ],
-  "answer": "The number is bigger: 2 yards = 6 feet."
+  "answer": "The number is bigger: 2 yards = 6 feet.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["1 yard", [[3, "1 yard", "r"]]], ["feet", [[1, "1 foot", "b"], [1, "1 foot", "b"], [1, "1 foot", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["eq", "3 + 3 = 6", 34]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["opt", [["bigger", "now"], "smaller"]]]}]
  },
  "youdo-7": {
   "goal": "We find: which is longer, 3 feet or 1 yard.",

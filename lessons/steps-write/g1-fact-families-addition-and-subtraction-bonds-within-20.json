@@ -199,8 +199,8 @@
   "goal": "We find: 14 + ? = 20, using 4 + 6 = 10.",
   "steps": [
    "4 + 6 = 10.",
-   "14 is 10 more than 4.",
-   "Then the whole is 10 more than 10: 20.",
+   "Put 10 more with the 4: 14. The whole is 20.",
+   "Look at the blue part and the ? part. They are the same size.",
    "So 14 + 6 = 20."
   ],
   "why": "4 and 6 make 10, so 14 and 6 make 20.",
@@ -209,7 +209,8 @@
    "So 14 and 6 make 20.",
    "14 + 6 = 20."
   ],
-  "answer": "The missing number is 6."
+  "answer": "The missing number is 6.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[14, "14", "r"], [6, "6", "b"]]]], {"top": "20"}], ["eq", "14 + [6] = 20"]]}]
  },
  "wedo-2": {
   "goal": "We find: the fact family for 12, 7 and 5.",
@@ -391,9 +392,8 @@
   "goal": "We find: 13 + 7 = ? and 20 − 7 = ?, using 3 + 7 = 10.",
   "steps": [
    "3 + 7 = 10.",
-   "13 is 10 more than 3.",
-   "The whole is 10 more than 10: 20. 13 + 7 = 20.",
-   "Start with the whole. 20 take away 7 is 13.",
+   "Put 10 more with the 3: 13. The whole is 10 more, too.",
+   "Now 20 − 7. Start with the whole. Take away the 7 part.",
    "So 13 + 7 = 20 and 20 − 7 = 13."
   ],
   "why": "3 and 7 make 10, and 13 and 7 make 20.",
@@ -402,7 +402,8 @@
    "13 and 7 make 20.",
    "20 − 7 = 13."
   ],
-  "answer": "The answers are 20 and 13."
+  "answer": "The answers are 20 and 13.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [7, "7", "b"]]]], {"top": "20"}], ["eq", "13 + 7 = [20]"], ["eq", "20 − 7 = [13]"]]}]
  },
  "youdo-6": {
   "goal": "We find: an add fact from 3 of the cards.",

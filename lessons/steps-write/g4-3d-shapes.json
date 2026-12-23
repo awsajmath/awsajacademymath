@@ -129,7 +129,8 @@
    "No faces meet.",
    "0 edges and 0 vertices."
   ],
-  "answer": "Edges: 0. Vertices: 0."
+  "answer": "Edges: 0. Vertices: 0.",
+  "seePics": [-1, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, {"k": "own", "marks": [["t", 69.0, 146.7, "vertices: ?", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: ?", "vertices: ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: how many faces, edges and vertices the triangular pyramid has.",
@@ -181,7 +182,10 @@
    "2 + 4 = 6.",
    "I circle b) 6."
   ],
-  "answer": "b) 6"
+  "answer": "b) 6",
+  "keep": [0, 2, 3, {"k": "eq", "rows": ["2 + 4 = ?"]}, [{"k": "gk", "p": [["opt", ["a) 4", ["b) 6", "now"], "c) 8"], {"per": 3}]]}, {"k": "eq", "rows": ["2 + 4 = 6"]}]],
+  "seePics": [-1, -1, -1, -1, {"k": "eq", "rows": ["2 + 4 = ?"]}, {"k": "gk", "p": [["opt", ["a) 4", "b) 6", "c) 8"], {"per": 3}]]}],
+  "makePics": [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "gk", "p": [["grid", 4, 3, {"p": [[[[1, 0], [2, 0], [2, 1], [4, 1], [4, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]], "b"]], "d": [[1.5, 1.5, "g"], [1.5, 0.5, "g"], [2.5, 1.5, "g"]]}], ["t", "the cube, opened out flat", "k", 22]]}, {"k": "gk", "p": [["grid", 4, 3, {"p": [[[[1, 0], [2, 0], [2, 1], [4, 1], [4, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]], "b"]], "d": [[1.5, 1.5, "g"], [1.5, 0.5, "g"], [2.5, 1.5, "g"], [1.5, 2.5, "g"], [0.5, 1.5, "g"]]}], ["t", "a green dot is a sticker", "k", 22]]}]
  },
  "warm-1": {
   "goal": "We decide: is 130° acute or obtuse?",

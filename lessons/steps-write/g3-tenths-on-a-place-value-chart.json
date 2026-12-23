@@ -263,7 +263,8 @@
    "10 tenths make 1.",
    "3.6 is 3 ones, 6 tenths."
   ],
-  "answer": "True. False (10 tenths = 1). False (3.6 = 3 ones and 6 tenths)."
+  "answer": "True. False (10 tenths = 1). False (3.6 = 3 ones and 6 tenths).",
+  "keep": [[{"k": "pv", "cols": "O . t", "rows": ["4.5"]}, {"k": "eq", "rows": ["4 ones and 5 tenths = 4.5"]}], [{"k": "gk", "p": [["row", ["pvc", [1, 0.1], [0, 10], {}], ["pvc", [1, 0.1], [1, 0], {}], {"gap": 40}]]}, {"k": "eq", "rows": ["10 tenths = 1"]}], [{"k": "pv", "cols": "O . t", "rows": ["3.6"]}, {"k": "eq", "rows": ["3.6 = 3 ones and 6 tenths"]}], {"k": "tab", "rows": [["4 ones and 5 tenths = 4.5", "True"], ["10 tenths = 0.10", "False"], ["3.6 = 6 ones and 3 tenths", "False"]], "hc": [1]}]
  },
  "youdo-7": {
   "goal": "We find: every way that shows 2.4.",

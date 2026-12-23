@@ -141,7 +141,7 @@
   "steps": [
    "6,432 is between 6,000 and 7,000.",
    "Mark halfway: 6,500. 6,432 is before halfway.",
-   "6,432 is nearer 6,000.",
+   "5,000 is not next to 6,432 on the line.",
    "So circle No. 6,432 rounds to 6,000."
   ],
   "why": "5,000 is not one of the two thousands next to 6,432; it is nearer 6,000.",
@@ -150,7 +150,8 @@
    "It is before halfway.",
    "It rounds to 6,000."
   ],
-  "answer": "No. 6,432 rounds to 6,000."
+  "answer": "No. 6,432 rounds to 6,000.",
+  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["nl", 6000, 7000, 100, {"l": [7000], "m": {"6000": "b", "6432": "r"}, "j": [[6432, 6000, "", 1]]}]]}]
  },
  "youdo-0": {
   "goal": "We find: 2,700 rounded to the nearest 1,000.",
@@ -200,7 +201,8 @@
    "5 hundreds or more rounds up.",
    "Circle 5, 6, 7, 8, 9."
   ],
-  "answer": "The digit can be 5, 6, 7, 8 or 9."
+  "answer": "The digit can be 5, 6, 7, 8 or 9.",
+  "keep": [{"k": "line", "lo": 3000, "hi": 4000, "step": 100, "lab": "ends"}, 0, {"k": "line", "lo": 3400, "hi": 4000, "step": 100, "lab": [3500, 4000], "shade": [[3500, 4000, "g"]], "pts": [[3548, "3,548", "r"], [3648, "3,648", "r"], [3748, "", "r"], [3848, "", "r"], [3948, "", "r"]]}, {"k": "cards", "items": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "now": [5, 6, 7, 8, 9], "dim": [0, 1, 2, 3, 4], "w": 10}]
  },
  "exit-0": {
   "goal": "We find: 5,300 rounded to the nearest 1,000.",
@@ -376,7 +378,8 @@
    "4 thousands is 4,000.",
    "5 thousands is 5,000."
   ],
-  "answer": "4,823 is between 4,000 and 5,000."
+  "answer": "4,823 is between 4,000 and 5,000.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 4000, 5000, 100, {"l": [], "m": {"4000": "b", "4823": "r", "5000": "b"}}]]}]
  },
  "warm-1": {
   "goal": "We find: QR 2 = ? dirhams",

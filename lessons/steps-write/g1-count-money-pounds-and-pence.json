@@ -362,7 +362,9 @@
    "Add the dirhams.",
    "QR 6 and 50 dh."
   ],
-  "answer": "QR 6 and 50 dh"
+  "answer": "QR 6 and 50 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[520, "QR 5 and 20 dh", "r"], [130, "", "y", "d"]]}]}, 0, 1, 2, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[20, "20 dh", "r"], [30, "30 dh", "b"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}],
+  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[20, "20 dh", "r"], [30, "30 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[20, "20 dh", "r"], [30, "30 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}]
  },
  "exit-1": {
   "goal": "We find: the missing note.",

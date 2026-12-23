@@ -141,7 +141,9 @@
    "6 − 2 = 4.",
    "4 balloons are not red."
   ],
-  "answer": "4 balloons are not red."
+  "answer": "4 balloons are not red.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "g"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons are not red.", "k", 26]}, {"k": "story", "nums": ["6", "2"], "q": "Find how many balloons are not red."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "?", "o", "d"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: 8 − 5. We start with the whole.",
@@ -240,7 +242,9 @@
    "6 − 4 = 2.",
    "2 shirts are not blue."
   ],
-  "answer": "2 shirts are not blue."
+  "answer": "2 shirts are not blue.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "2", "g"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shirts are not blue.", "k", 26]}, {"k": "story", "nums": ["6", "4"], "q": "Find how many shirts are not blue."}, {"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "?", "o", "d"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "b"], [2, "?", "o", "d"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many children do not have hats.",

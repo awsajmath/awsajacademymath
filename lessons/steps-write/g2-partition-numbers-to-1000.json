@@ -328,9 +328,10 @@
  "youdo-6": {
   "goal": "We decide: is 538 = 500 + 3 + 8 true or false?",
   "steps": [
-   "538 is 5 hundreds, 3 tens, 8 ones.",
-   "The 3 is in the tens: it is worth 30, not 3.",
-   "So circle False: 538 = 500 + 30 + 8."
+   "538 is 5 hundreds, 3 tens and 8 ones.",
+   "The 3 is in the tens column. How much is 3 tens worth?",
+   "The card says 500 + 3 + 8. That has 3 ones, not 3 tens.",
+   "So circle False. 538 = 500 + 30 + 8."
   ],
   "why": "Each digit is worth its place.",
   "say": [
@@ -338,7 +339,8 @@
    "It is worth 30.",
    "Circle False."
   ],
-  "answer": "False · 538 = 500 + 30 + 8"
+  "answer": "False · 538 = 500 + 30 + 8",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["b10", 5, 3, 8], ["eq", "538 = [500] + [30] + [8]", 34], ["opt", ["True", ["False", "now"]]]]}]
  },
  "warm-3": {
   "goal": "We find: 46 − 20 = ?",

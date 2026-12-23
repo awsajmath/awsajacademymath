@@ -132,7 +132,8 @@
    "It is 4 inches long."
   ],
   "answer": "The pencil is 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 5, "unit": "in", "obj": [0, 4, "pencil"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
  },
  "wedo-0": {
   "goal": "We find: the length of the marker to the nearest inch.",
@@ -260,7 +261,9 @@
    "It is about 4 inches."
   ],
   "answer": "The pencil is about 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}, {"k": "eq", "rows": ["before or past?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2, 6]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"]]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
+  "seePics": [-1, -1, -1, [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}, {"k": "eq", "rows": ["before or past?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2, 6]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "?"]]}, {"k": "eq", "rows": ["about ? inches"]}]]
  },
  "warm-3": {
   "goal": "We find: 52 − 28.",

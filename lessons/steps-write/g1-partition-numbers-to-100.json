@@ -89,8 +89,8 @@
  "pre-1": {
   "goal": "We find: how many tens are in 67.",
   "steps": [
-   "Say 67.",
-   "The first digit is the tens digit: 6.",
+   "Write 67 in a place value chart.",
+   "Look at the tens column.",
    "So 67 has 6 tens."
   ],
   "why": "The tens digit tells how many tens. 67 is 60 and 7.",
@@ -98,7 +98,8 @@
    "The tens digit tells the tens.",
    "67 has 6 tens."
   ],
-  "answer": "There are 6 tens in 67."
+  "answer": "There are 6 tens in 67.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 6, 7], ["t", "6 tens and 7 ones"]]}]
  },
  "pre-2": {
   "goal": "We find: the other part when the whole is 17 and one part is 5.",

@@ -497,7 +497,8 @@
    "3/5 is less than 4/5."
   ],
   "answer": "3/5 < 4/5 (3/5 is less than 4/5).",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "frac", "items": [[0, 5, "3/5"], [0, 5, "4/5", "g"]]}, {"k": "frac", "items": [[3, 5, "3/5"], [4, 5, "4/5", "g"]]}, {"k": "frac", "items": [[3, 5, "3/5"], [4, 5, "4/5", "g"]]}, {"k": "frac", "items": [[3, 5, "3/5"], [4, 5, "4/5", "g"]]}, [{"k": "frac", "items": [[3, 5, "3/5"], [4, 5, "4/5", "g"]]}, {"k": "eq", "rows": ["3/5 < 4/5"]}]]
  },
  "warm-1": {
   "goal": "We find: the missing angle.",

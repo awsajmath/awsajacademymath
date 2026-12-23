@@ -55,7 +55,7 @@
    "Each box has 6. There are 3 boxes.",
    "There are 3 equal groups of 6.",
    "Write one 6 for each box: 6 + 6 + 6.",
-   "Count in 6s: 6, 12, 18.",
+   "Count in 6s: 6, 12. Then 6 more.",
    "So 3 equal groups of 6. 6 + 6 + 6 = 18."
   ],
   "why": "Each 6 is one box, so counting in 6s adds all the boxes.",
@@ -65,14 +65,16 @@
    "6 + 6 + 6 = 18."
   ],
   "answer": "3 equal groups of 6 · 6 + 6 + 6 = 18",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "ring": [0, 1, 2], "names": ["6", "6", "6"]}, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "6", "6"]}, {"k": "eq", "rows": ["6 + 6 + 6"]}], 1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "12", "18"]}, {"k": "eq", "rows": ["3 groups of 6", "6 + 6 + 6 = 18"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["6, 12, ?"]}], [{"k": "grp", "n": 3, "each": 6, "as": "dot", "c": "o", "names": ["6", "12", " "]}, {"k": "eq", "rows": ["6 + 6 + 6 = ?"]}]]
  },
  "wedo-0": {
   "goal": "We find: the addition for the towers of 5.",
   "steps": [
    "Each tower has 5. There are 4 towers.",
    "Write one 5 for each tower: 5 + 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15, 20.",
+   "Count in 5s: 5, 10, 15. Then 5 more.",
    "So 5 + 5 + 5 + 5 = 20."
   ],
   "why": "Each 5 is one tower, so counting in 5s adds all the towers.",
@@ -82,14 +84,16 @@
    "Count in 5s: 5, 10, 15, 20."
   ],
   "answer": "5 + 5 + 5 + 5 = 20",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "5", "5", "5"]}, {"k": "eq", "rows": ["5 + 5 + 5 + 5"]}], 1, [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "10", "15", "20"]}, {"k": "eq", "rows": ["5 + 5 + 5 + 5 = 20"], "size": 36}]],
+  "seePics": [-1, [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["5, 10, 15, ?"]}], [{"k": "grp", "n": 4, "each": 5, "as": "cube", "c": "r", "names": ["5", "10", "15", " "]}, {"k": "eq", "rows": ["5 + 5 + 5 + 5 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: the addition for the fingers.",
   "steps": [
    "There are 3 hands. Each hand has 5 fingers.",
    "Write one 5 for each hand: 5 + 5 + 5.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s: 5, 10. Then 5 more.",
    "So 5 + 5 + 5 = 15."
   ],
   "why": "Each 5 is one hand, so counting in 5s adds all the hands.",
@@ -99,7 +103,9 @@
    "Count in 5s: 5, 10, 15."
   ],
   "answer": "5 + 5 + 5 = 15",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "ring": [0], "names": ["1", "2", "3"]}, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "5", "5"]}, {"k": "eq", "rows": ["5 + 5 + 5"]}], 1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "10", "15"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"], "size": 36}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5, 10, ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "o", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]
  },
  "wedo-2": {
   "goal": "We find: how many dirhams Majid has.",
@@ -123,7 +129,7 @@
   "steps": [
    "There are 4 equal groups. Each group has 2.",
    "Write one 2 for each group: 2 + 2 + 2 + 2.",
-   "Count in 2s: 2, 4, 6, 8.",
+   "Count in 2s: 2, 4, 6. Then 2 more.",
    "So 4 equal groups of 2. 2 + 2 + 2 + 2 = 8."
   ],
   "why": "Each 2 is one group, so counting in 2s adds all the groups.",
@@ -133,14 +139,16 @@
    "Count in 2s: 2, 4, 6, 8."
   ],
   "answer": "4 equal groups of 2 · 2 + 2 + 2 + 2 = 8",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "2", "2", "2"]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2"]}], 1, [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "4", "6", "8"]}, {"k": "eq", "rows": ["4 groups of 2", "2 + 2 + 2 + 2 = 8"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "4", "6", " "]}, {"k": "eq", "rows": ["2, 4, 6, ?"]}], [{"k": "grp", "n": 4, "each": 2, "as": "dot", "c": "g", "names": ["2", "4", "6", " "]}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: the addition for the groups in the picture.",
   "steps": [
    "There are 2 equal groups. Each group has 6.",
    "Write one 6 for each group: 6 + 6.",
-   "Count in 6s: 6, 12.",
+   "Count in 6s: 6. Then 6 more.",
    "So 6 + 6 = 12."
   ],
   "why": "Each 6 is one group, so counting in 6s adds all the groups.",
@@ -150,7 +158,9 @@
    "Count in 6s: 6, 12."
   ],
   "answer": "6 + 6 = 12",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "ring": [0], "names": ["1", "2"]}, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", "6"]}, {"k": "eq", "rows": ["6 + 6"]}], 1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", "12"]}, {"k": "eq", "rows": ["6 + 6 = 12"], "size": 36}]],
+  "seePics": [-1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", " "]}, {"k": "eq", "rows": ["6, ?"]}], [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "r", "names": ["6", " "]}, {"k": "eq", "rows": ["6 + 6 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: 10 + 10 + 10 = .",

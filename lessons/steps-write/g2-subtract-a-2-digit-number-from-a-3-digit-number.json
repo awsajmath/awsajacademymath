@@ -62,7 +62,9 @@
    "180 − 72 = 108.",
    "Layla has 108 more stickers."
   ],
-  "answer": "180 − 72 = 108. Layla has 108 more stickers."
+  "answer": "180 − 72 = 108. Layla has 108 more stickers.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Layla", "top": "180", "parts": [[72, "", "b"], [108, "108", "g"]]}, {"lab": "Saad", "parts": [[72, "72", "r"]]}]}, {"k": "eq", "rows": ["180 − 72 = 108"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more stickers Layla has than Saad.", "k", 26]}, {"k": "story", "nums": ["180", "72"], "q": "Find how many more stickers Layla has than Saad."}, {"k": "bar", "rows": [{"lab": "Layla", "top": "180", "parts": [[72, "", "b"], [108, "?", "o", "d"]]}, {"lab": "Saad", "parts": [[72, "72", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Layla", "top": "180", "parts": [[72, "", "b"], [108, "?", "o", "d"]]}, {"lab": "Saad", "parts": [[72, "72", "r"]]}]}, {"k": "eq", "rows": ["180 − 72 = ?"]}], {"k": "col", "op": "−", "rows": ["180", "72"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Layla", "top": "180", "parts": [[72, "", "b"], [108, "?", "o", "d"]]}, {"lab": "Saad", "parts": [[72, "72", "r"]]}]}, {"k": "eq", "rows": ["180 − 72 = ?"]}]]
  },
  "youdo-4": {
   "goal": "We find: how many chairs are not in the hall.",
@@ -80,7 +82,9 @@
    "300 − 47 = 253.",
    "253 chairs are not in the hall."
   ],
-  "answer": "300 − 47 = 253. 253 chairs are not in the hall."
+  "answer": "300 − 47 = 253. 253 chairs are not in the hall.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "253", "g"]], "top": "300"}]}, {"k": "eq", "rows": ["300 − 47 = 253"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many chairs are not in the hall.", "k", 26]}, {"k": "story", "nums": ["300", "47"], "q": "Find how many chairs are not in the hall."}, {"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "?", "o", "d"]], "top": "300"}]}, [{"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "?", "o", "d"]], "top": "300"}]}, {"k": "eq", "rows": ["300 − 47 = ?"]}], {"k": "col", "op": "−", "rows": ["300", "47"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "?", "o", "d"]], "top": "300"}]}, {"k": "eq", "rows": ["300 − 47 = ?"]}]]
  },
  "warm-3": {
   "goal": "We find: 45 + 32 = .",

@@ -99,7 +99,8 @@
    "Then jump the rest.",
    "8.9 + 0.4 = 9.3."
   ],
-  "answer": "8.9 + 0.4 = 9.3."
+  "answer": "8.9 + 0.4 = 9.3.",
+  "keep": [{"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9], "pts": [[8.9, null, "r"]]}, {"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9, 9], "pts": [[8.9, null, "r"]], "jumps": [[8.9, 9, "+ 0.1"]]}, {"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9, 9], "pts": [[8.9, null, "r"]], "jumps": [[8.9, 9, "+ 0.1"], [9, 9.3, "+ 0.3"]], "ask": [9.3]}, {"k": "line", "lo": 8.7, "hi": 9.5, "step": 0.1, "lab": [8.9, 9, 9.3], "pts": [[8.9, null, "r"]], "jumps": [[8.9, 9, "+ 0.1"], [9, 9.3, "+ 0.3"]], "ring": [9.3]}]
  },
  "exit-0": {
   "goal": "We find: the rule and the next term.",

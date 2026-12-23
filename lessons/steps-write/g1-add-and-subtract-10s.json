@@ -224,7 +224,8 @@
    "57 − 20 = 37."
   ],
   "answer": "24 + 20 = 44 and 57 − 20 = 37.",
-  "note": "Exit answer key is empty; 44 and 37 are from the guide."
+  "note": "Exit answer key is empty; 44 and 37 are from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 4, {"a": [0, 2, 0]}]]}, {"k": "gk", "p": [["b10", 0, 2, 4, {"a": [0, 2, 0]}]]}, {"k": "gk", "p": [["b10", 0, 5, 7, {"x": [0, 2, 0]}]]}, {"k": "gk", "p": [["b10", 0, 5, 7, {"x": [0, 2, 0]}]]}, {"k": "eq", "rows": ["24 + 20 = 44", "57 − 20 = 37"]}]
  },
  "youdo-1": {
   "goal": "We find: how many marbles Khadija has now.",

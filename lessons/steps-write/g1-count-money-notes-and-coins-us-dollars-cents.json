@@ -376,7 +376,8 @@
    "Tens: 6.",
    "They have QR 63."
   ],
-  "answer": "They have QR 63 in all."
+  "answer": "They have QR 63 in all.",
+  "keep": [{"k": "col", "op": "+", "rows": ["36", "27"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "?3", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "?3", "heads": true, "hi": [1], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "63", "heads": true, "carry": {"1": "1"}}]
  },
  "youdo-7": {
   "goal": "We find: how much money Huda has now.",

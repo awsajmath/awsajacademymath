@@ -75,7 +75,8 @@
    "It is 4 inches long."
   ],
   "answer": "The crayon is 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
  },
  "ido-0": {
   "goal": "We find: how long the pencil is in inches.",
@@ -92,7 +93,8 @@
    "It is 5 inches long."
   ],
   "answer": "The pencil is 5 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"]]}]]
  },
  "wedo-0": {
   "goal": "We find: how long the crayon is in inches.",
@@ -109,7 +111,8 @@
    "It is 3 inches long."
   ],
   "answer": "The crayon is 3 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"]]}]]
  },
  "wedo-1": {
   "goal": "We find: how long the key is in inches.",
@@ -126,7 +129,8 @@
    "It is 2 inches long."
   ],
   "answer": "The key is 2 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "key"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"]]}]]
  },
  "wedo-3": {
   "goal": "We find: how long the ribbon is in inches.",
@@ -143,7 +147,8 @@
    "It is 4 inches long."
   ],
   "answer": "The ribbon is 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [1]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[1, 2, "1"], [2, 3, "2"], [3, 4, "3"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [1, 5]}, {"k": "eq", "rows": ["5 − 1 = ?"]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [1, 5, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[1, 2, "1"], [2, 3, "2"], [3, 4, "3"], [4, 5, "4"]]}, {"k": "eq", "rows": ["5 − 1 = 4"]}]]
  },
  "youdo-0": {
   "goal": "We find: how long the eraser is in inches.",
@@ -160,7 +165,8 @@
    "It is 2 inches long."
   ],
   "answer": "The eraser is 2 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 2, "eraser"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"]]}]]
  },
  "youdo-1": {
   "goal": "We find: how long the ribbon is in inches.",
@@ -177,7 +183,8 @@
    "It is 6 inches long."
   ],
   "answer": "The ribbon is 6 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 6, "ribbon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "youdo-3": {
   "goal": "We find: how long the spoon is in inches.",
@@ -194,7 +201,8 @@
    "It is 3 inches long."
   ],
   "answer": "The spoon is 3 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [2]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [2, 5]}, {"k": "eq", "rows": ["5 − 2 = ?"]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"]]}, {"k": "eq", "rows": ["5 − 2 = 3"]}]]
  },
  "warm-1": {
   "goal": "We find: the even number.",

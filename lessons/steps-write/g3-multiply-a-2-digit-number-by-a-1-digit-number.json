@@ -355,7 +355,8 @@
    "136 − 20 = 116.",
    "Reem has 116 flowers."
   ],
-  "answer": "Reem has 116 flowers now."
+  "answer": "Reem has 116 flowers now.",
+  "keep": [{"k": "bar", "rows": [{"n": [8, 17, "17", "r"], "top": "8 × 17"}]}, {"k": "gk", "p": [["tbl", [["×", "10", "7"], ["8", "80", "56"]]], ["eq", "80 + 56 = {r:136}"]]}, {"k": "bar", "rows": [{"parts": [[20, "20", "b"], [116, "?", "y", "d"]], "top": "136"}]}, {"k": "bar", "rows": [{"parts": [[20, "20", "b"], [116, "116", "g"]], "top": "136"}]}]
  },
  "youdo-7": {
   "goal": "We decide: true or false, for each one.",

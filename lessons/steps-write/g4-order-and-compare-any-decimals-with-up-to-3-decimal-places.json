@@ -114,7 +114,8 @@
    "Find the first different column."
   ],
   "answer": "2.7 > 2.55 and 46.30 = 46.3.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [[{"k": "pv", "cols": "T O . t h", "rows": ["2.7", "2.55"]}, {"k": "pv", "cols": "T O . t h", "rows": ["46.30", "46.3"]}], {"k": "pv", "cols": "T O . t h", "rows": ["2.70", "2.55"], "hl": ["t"]}, {"k": "pv", "cols": "T O . t h", "rows": ["46.30", "46.30"]}, {"k": "eq", "rows": ["2.7 > 2.55", "46.30 = 46.3"], "size": 48}]
  },
  "exit-1": {
   "goal": "We find: 0.45, 0.654, 0.546 and 0.405 in order, smallest first.",

@@ -126,7 +126,7 @@
   "steps": [
    "7 and 3 more make 10.",
    "10 and 3 more make 13.",
-   "3 + 3 = 6. The missing part is 6.",
+   "Add the 2 jumps: 3 + 3.",
    "So 6 + 7 = 13 and 13 − 7 = 6."
   ],
   "why": "Both use the same 3 numbers: 6, 7 and 13.",
@@ -135,7 +135,8 @@
    "13 − 7 = 6.",
    "The same 3 numbers."
   ],
-  "answer": "6 + 7 = 13 and 13 − 7 = 6."
+  "answer": "6 + 7 = 13 and 13 − 7 = 6.",
+  "keep": [1, 2, {"k": "gk", "p": [["nl", 6, 14, 1, {"j": [[7, 10, "+3", 1], [10, 13, "+3", 1]], "m": {"7": "r", "13": "b"}, "l": 1}], ["eq", "3 + 3 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "y"], [7, "7", "r"]]]], {"top": "13"}], ["eq", "[6] + {r:7} = 13", 34], ["eq", "13 − {r:7} = [6]", 34]]}]
  },
  "wedo-1": {
   "goal": "We find: 1 + 8 = ? and ? + 10 = 90",
@@ -159,7 +160,7 @@
   "steps": [
    "30 is 3 tens. 10 is 1 ten.",
    "3 tens + 1 ten = 4 tens.",
-   "4 tens is 40. 400 is 4 hundreds.",
+   "Mo’s 400 is 4 hundreds. That is not 4 tens.",
    "So circle No. 30 + 10 = 40."
   ],
   "why": "We count tens. 4 tens is 40, not 400.",
@@ -168,7 +169,8 @@
    "4 tens is 40.",
    "30 + 10 = 40."
   ],
-  "answer": "No. 30 + 10 = 40."
+  "answer": "No. 30 + 10 = 40.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 1, 0]}], ["eq", "{r:3 tens} + {b:1 ten} = 4 tens", 34]]}, 2, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 1, 0]}], ["eq", "{r:30} + {b:10} = [40]", 34], ["opt", ["Yes", ["No", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: 4 + 2 = ? and 40 + 20 = ?",
@@ -200,7 +202,8 @@
    "5 tens − 3 tens = 2 tens.",
    "50 − 30 = 20."
   ],
-  "answer": "50 − 30 = 20."
+  "answer": "50 − 30 = 20.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0]}], ["eq", "5 tens − 3 tens = [2] tens", 34]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"x": [0, 3, 0]}], ["eq", "50 − 30 = [20]", 34]]}]
  },
  "youdo-3": {
   "goal": "We find: ? + 8 = 15, 15 − 8, ? + 9 = 12, 12 − 9",
@@ -232,14 +235,15 @@
    "4 tens + 5 tens = 9 tens.",
    "40 + 50 = 90."
   ],
-  "answer": "a) 40 + 50 = 90."
+  "answer": "a) 40 + 50 = 90.",
+  "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [5, "b"]], {"per": 11}], ["eq", "{r:4} + {b:5} = 9", 34]]}, 0, {"k": "gk", "p": [["row", ["col", ["b10", 0, 4, 5], ["t", "40 + 5 = 45"]], ["col", ["b10", 0, 5, 4], ["t", "4 + 50 = 54"]]]]}, {"k": "gk", "p": [["opt", [["a) 40 + 50 = 90", "now"], "b) 40 + 5 = 90", "c) 4 + 50 = 90"], {"per": 1}]]}]
  },
  "youdo-5": {
   "goal": "We find: how many dates Sara has now.",
   "steps": [
    "3 tens + 5 tens = 8 tens. 30 + 50 = 80.",
    "Sara eats 10, which is 1 ten.",
-   "8 tens − 1 ten = 7 tens. 80 − 10 = 70.",
+   "Take 1 ten away: 80 − 10.",
    "So Sara has 70 dates now."
   ],
   "why": "First more dates come. Then some are eaten.",
@@ -248,7 +252,8 @@
    "80 − 10 = 70.",
    "Sara has 70 dates."
   ],
-  "answer": "Sara has 70 dates now."
+  "answer": "Sara has 70 dates now.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [50, "50", "b"]]]], {"top": "80"}]]}, {"k": "gk", "p": [["bar", [["", [[70, "?", "y"], [10, "10", "g"]]]], {"top": "80"}]]}, {"k": "gk", "p": [["bar", [["", [[70, "?", "y"], [10, "10", "g"]]]], {"top": "80"}], ["eq", "80 − 10 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[70, "70", "y"], [10, "10", "g"]]]], {"top": "80"}], ["eq", "80 − 10 = [70]", 34]]}]
  },
  "youdo-6": {
   "goal": "We decide: is each tens fact true?",

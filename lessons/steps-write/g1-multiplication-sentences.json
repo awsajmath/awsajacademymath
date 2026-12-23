@@ -146,7 +146,7 @@
   "steps": [
    "Count the groups: 5.",
    "Count in 1 group: 3.",
-   "Count in 3s: 3, 6, 9, 12, 15.",
+   "Count in 3s: 3, 6, 9, 12. Then 3 more.",
    "So 5 groups of 3 = 15, and 5 × 3 = 15."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -156,7 +156,9 @@
    "5 × 3 = 15."
   ],
   "answer": "5 groups of 3 = 15. 5 × 3 = 15.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "ring": [0], "names": ["3", "", "", "", ""]}, 1, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", "15"]}, {"k": "eq", "rows": ["5 groups of 3", "5 × 3 = 15"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["3, 6, 9, 12, ?"]}], [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["5 groups of 3", "5 × 3 = ?"], "size": 32}]]
  },
  "ido-1": {
   "goal": "We find: the groups sentence and the multiplication.",
@@ -164,7 +166,7 @@
    "A pair is 2 shoes, so each pair is 1 group.",
    "Count the pairs: 6.",
    "Count in 1 group: 2.",
-   "Count in 2s: 2, 4, 6, 8, 10, 12.",
+   "Count in 2s: 2, 4, 6, 8, 10. Then 2 more.",
    "So 6 groups of 2 = 12, and 6 × 2 = 12."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -174,7 +176,9 @@
    "6 × 2 = 12."
   ],
   "answer": "6 groups of 2 = 12. 6 × 2 = 12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, -1, {"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "ring": [0], "names": ["2", "", "", "", "", ""]}, 1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", "12"]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = 12"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["2, 4, 6, 8, 10, ?"]}], [{"k": "grp", "n": 6, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10", " "]}, {"k": "eq", "rows": ["6 groups of 2", "6 × 2 = ?"], "size": 32}]]
  },
  "wedo-0": {
   "goal": "We find: the groups sentence and the multiplication.",
@@ -182,7 +186,7 @@
    "Each box is 1 group.",
    "Count the boxes: 2.",
    "Count in 1 group: 6.",
-   "Count in 6s: 6, 12.",
+   "Count in 6s: 6. Then 6 more.",
    "So 2 groups of 6 = 12, and 2 × 6 = 12."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -192,7 +196,9 @@
    "2 × 6 = 12."
   ],
   "answer": "2 groups of 6 = 12. 2 × 6 = 12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, -1, {"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "o", "ring": [0], "names": ["6", ""]}, 1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "o", "names": ["6", "12"]}, {"k": "eq", "rows": ["2 groups of 6", "2 × 6 = 12"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "o", "names": ["6", " "]}, {"k": "eq", "rows": ["6, ?"]}], [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "o", "names": ["6", " "]}, {"k": "eq", "rows": ["2 groups of 6", "2 × 6 = ?"], "size": 32}]]
  },
  "wedo-3": {
   "goal": "We find: the multiplication for the groups.",
@@ -216,7 +222,7 @@
   "steps": [
    "Count the groups: 4.",
    "Count in 1 group: 3.",
-   "Count in 3s: 3, 6, 9, 12.",
+   "Count in 3s: 3, 6, 9. Then 3 more.",
    "So 4 groups of 3: 4 × 3 = 12."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -226,14 +232,16 @@
    "4 × 3 = 12."
   ],
   "answer": "4 × 3 = 12.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 4, "each": 3, "as": "dot", "c": "g", "ring": [0], "names": ["3", "", "", ""]}, 1, [{"k": "grp", "n": 4, "each": 3, "as": "dot", "c": "g", "names": ["3", "6", "9", "12"]}, {"k": "eq", "rows": ["4 groups of 3", "4 × 3 = 12"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 4, "each": 3, "as": "dot", "c": "g", "names": ["3", "6", "9", " "]}, {"k": "eq", "rows": ["3, 6, 9, ?"]}], [{"k": "grp", "n": 4, "each": 3, "as": "dot", "c": "g", "names": ["3", "6", "9", " "]}, {"k": "eq", "rows": ["4 × 3 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: the multiplication for the groups.",
   "steps": [
    "Count the groups: 6.",
    "Count in 1 group: 5.",
-   "Count in 5s: 5, 10, 15, 20, 25, 30.",
+   "Count in 5s: 5, 10, 15, 20, 25. Then 5 more.",
    "So 6 groups of 5: 6 × 5 = 30."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -243,7 +251,9 @@
    "6 × 5 = 30."
   ],
   "answer": "6 × 5 = 30.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 6, "each": 5, "as": "dot", "c": "r", "ring": [0], "names": ["5", "", "", "", "", ""]}, 1, [{"k": "grp", "n": 6, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", "15", "20", "25", "30"]}, {"k": "eq", "rows": ["6 groups of 5", "6 × 5 = 30"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 6, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", "15", "20", "25", " "]}, {"k": "eq", "rows": ["5, 10, 15, 20, 25, ?"]}], [{"k": "grp", "n": 6, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", "15", "20", "25", " "]}, {"k": "eq", "rows": ["6 × 5 = ?"]}]]
  },
  "youdo-3": {
   "goal": "We find: the multiplication for the groups.",
@@ -251,7 +261,7 @@
    "A pair is 2 shoes, so each pair is 1 group.",
    "Count the pairs: 5.",
    "Count in 1 group: 2.",
-   "Count in 2s: 2, 4, 6, 8, 10.",
+   "Count in 2s: 2, 4, 6, 8. Then 2 more.",
    "So 5 groups of 2: 5 × 2 = 10."
   ],
   "why": "The first number is the groups, the second is how many in each.",
@@ -261,7 +271,9 @@
    "5 × 2 = 10."
   ],
   "answer": "5 × 2 = 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, -1, {"k": "grp", "n": 5, "each": 2, "as": "dot", "c": "b", "ring": [0], "names": ["2", "", "", "", ""]}, 1, [{"k": "grp", "n": 5, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", "10"]}, {"k": "eq", "rows": ["5 groups of 2", "5 × 2 = 10"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 5, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", " "]}, {"k": "eq", "rows": ["2, 4, 6, 8, ?"]}], [{"k": "grp", "n": 5, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", " "]}, {"k": "eq", "rows": ["5 × 2 = ?"]}]]
  },
  "pre-2": {
   "goal": "We find: how many groups, and how many in each group.",

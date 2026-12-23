@@ -180,7 +180,10 @@
    "Write 0 in the ones.",
    "7,200 ÷ 10 = 720."
   ],
-  "answer": "One-tenth the size of 7,200 is 720."
+  "answer": "One-tenth the size of 7,200 is 720.",
+  "keep": [{"k": "eq", "rows": [["7,200 ÷ 10 = ?", "one-tenth the size"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72_"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72?"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "720"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72?"]], "hl": ["O"]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {"H": 1, "T": 1}], "gone": {"Th": 1, "H": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {"H": 7, "T": 2}], "gone": {"Th": 7, "H": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 7, "T": 2}], "rows": ["???"]}]
  },
  "youdo-5": {
   "goal": "We find: 100 times the size of 35.",

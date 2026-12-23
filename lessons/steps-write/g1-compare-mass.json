@@ -417,7 +417,8 @@
    "3 dots have no partner.",
    "7 is bigger."
   ],
-  "answer": "7 is bigger than 4. Circle 7."
+  "answer": "7 is bigger than 4. Circle 7.",
+  "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[7, "r"]], {"per": 10}], ["t", "7", "r", 30]], ["row", ["cu", [[4, "b"]], {"per": 10}], ["t", "4", "b", 30]]]]}, 0, 0, {"k": "cards", "items": ["7", "4"], "now": [0]}]
  },
  "pre-2": {
   "goal": "We find: the word that means harder to lift.",

@@ -73,7 +73,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 11 × 6 = ?",
@@ -551,5 +552,22 @@
     ["So find half of the rectangle. Write the area in square m.", [{"k": "own", "marks": [], "crop": [-14, 0, 347, 204]}, {"k": "eq", "rows": ["7 × 4 ÷ 2 = ? square m"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 10 cm. The height is 6 cm.",
+   "Draw the rectangle around it: 10 × 6 = 60.",
+   "The triangle is half of the rectangle: 60 ÷ 2.",
+   "So 10 × 6 ÷ 2 = 30. The area is 30 square cm."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "10 × 6 is the rectangle.",
+   "Half of it is the triangle.",
+   "The area is 30 square cm."
+  ],
+  "answer": "10 × 6 ÷ 2 = 30. Area = 30 square cm.",
+  "keep": [{"k": "own"}, [{"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 6], [0, 6]], "sides": ["10 cm", "6 cm", "", ""], "cut": [[0, 6, 10, 0]], "c": "o"}]}, {"k": "eq", "rows": ["10 × 6 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["60 ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 × 6 ÷ 2 = 30"]}]]
  }
 }

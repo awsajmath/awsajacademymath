@@ -59,12 +59,13 @@
    "Ones first, then tens.",
    "31 + 26 = 57."
   ],
-  "answer": "31 + 26 = 57."
+  "answer": "31 + 26 = 57.",
+  "keep": [{"k": "col", "op": "+", "rows": ["31", "26"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["31", "26"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["31", "26"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["31", "26"], "ans": "57", "heads": true}]
  },
  "wedo-1": {
   "goal": "We find: 45 + 23 and 45 − 23.",
   "steps": [
-   "Write each pair in columns, ones under ones.",
+   "Write 45 + 23 in columns, ones under ones.",
    "45 + 23: ones 5 + 3 = 8, tens 4 + 2 = 6.",
    "45 − 23: ones 5 − 3 = 2, tens 4 − 2 = 2.",
    "So 45 + 23 = 68 and 45 − 23 = 22."
@@ -76,12 +77,13 @@
    "45 + 23 = 68.",
    "45 − 23 = 22."
   ],
-  "answer": "45 + 23 = 68 and 45 − 23 = 22."
+  "answer": "45 + 23 = 68 and 45 − 23 = 22.",
+  "keep": [{"k": "col", "op": "+", "rows": ["45", "23"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["45", "23"], "ans": "?8", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "−", "rows": ["45", "23"], "ans": "?2", "heads": true, "hi": [0, 1]}, {"k": "eq", "rows": ["45 + 23 = 68", "45 − 23 = 22"]}]
  },
  "youdo-1": {
   "goal": "We find: 36 + 21 and 36 − 21.",
   "steps": [
-   "Write each pair in columns, ones under ones.",
+   "Write 36 + 21 in columns, ones under ones.",
    "36 + 21: ones 6 + 1 = 7, tens 3 + 2 = 5.",
    "36 − 21: ones 6 − 1 = 5, tens 3 − 2 = 1.",
    "So 36 + 21 = 57 and 36 − 21 = 15."
@@ -93,7 +95,8 @@
    "36 + 21 = 57.",
    "36 − 21 = 15."
   ],
-  "answer": "36 + 21 = 57 and 36 − 21 = 15."
+  "answer": "36 + 21 = 57 and 36 − 21 = 15.",
+  "keep": [{"k": "col", "op": "+", "rows": ["36", "21"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["36", "21"], "ans": "?7", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "−", "rows": ["36", "21"], "ans": "?5", "heads": true, "hi": [0, 1]}, {"k": "eq", "rows": ["36 + 21 = 57", "36 − 21 = 15"]}]
  },
  "ido-1": {
   "goal": "We find: the difference between 72 and 46.",
@@ -128,7 +131,8 @@
    "58 + 5 = 63.",
    "61 − 6 = 55."
   ],
-  "answer": "58 + 5 = 63. 61 − 6 = 55."
+  "answer": "58 + 5 = 63. 61 − 6 = 55.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["col", ["row", ["t", "58 + 5", "k", 28], ["nl", 54, 64, 1, {"j": [[58, 60, "+2", 0], [60, 63, "+3", 1]], "m": {"58": "r", "60": "k", "63": "b"}, "w": 500}]], ["row", ["t", "61 − 6", "k", 28], ["nl", 54, 64, 1, {"j": [[61, 60, "−1", 0], [60, 55, "−5", 1]], "m": {"61": "r", "60": "k", "55": "b"}, "w": 500}]]]]}]
  },
  "wedo-0": {
   "goal": "We find: 37 + 6 and 44 − 7.",
@@ -145,7 +149,8 @@
    "37 + 6 = 43.",
    "44 − 7 = 37."
   ],
-  "answer": "37 + 6 = 43. 44 − 7 = 37."
+  "answer": "37 + 6 = 43. 44 − 7 = 37.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["col", ["row", ["t", "37 + 6", "k", 28], ["nl", 36, 45, 1, {"j": [[37, 40, "+3", 0], [40, 43, "+3", 1]], "m": {"37": "r", "40": "k", "43": "b"}, "w": 500}]], ["row", ["t", "44 − 7", "k", 28], ["nl", 36, 45, 1, {"j": [[44, 40, "−4", 0], [40, 37, "−3", 1]], "m": {"44": "r", "40": "k", "37": "b"}, "w": 500}]]]]}]
  },
  "wedo-3": {
   "goal": "We find: how many goals Omar scored.",
@@ -163,7 +168,9 @@
    "The whole is missing.",
    "23 + 14 = 37."
   ],
-  "answer": "23 + 14 = 37"
+  "answer": "23 + 14 = 37",
+  "keep": [0, 1, 2, 5, 4, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "37"]]}]}, {"k": "eq", "rows": ["23 + 14 = 37"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many goals Omar scored.", "k", 26]}, {"k": "story", "nums": ["23", "14"], "q": "Find how many goals Omar scored."}, {"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 _ 14"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["23", "14"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Mariam", "parts": [[23, "23", "r"]]}, {"lab": "Omar", "parts": [[23, "23", "r"], [14, "14", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["23 _ 14 = ?"]}]]
  },
  "youdo-5": {
   "goal": "We find: how many counters are green.",
@@ -181,7 +188,9 @@
    "A part is missing.",
    "34 − 17 = 17."
   ],
-  "answer": "34 − 17 = 17 green"
+  "answer": "34 − 17 = 17 green",
+  "keep": [0, 1, 2, 5, 4, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [17, "17", "g"]], "top": "34"}]}, {"k": "eq", "rows": ["34 − 17 = 17"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many counters are green.", "k", 26]}, {"k": "story", "nums": ["34", "17"], "q": "Find how many counters are green."}, {"k": "bar", "rows": [{"parts": [[17, "17", "b"], [17, "?", "o", "d"]], "top": "34"}]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [17, "?", "o", "d"]], "top": "34"}]}, {"k": "eq", "rows": ["34 _ 17"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["34", "17"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [17, "?", "o", "d"]], "top": "34"}]}, {"k": "eq", "rows": ["34 _ 17 = ?"]}]]
  },
  "warm-3": {
   "goal": "We find: 10 more than 46.",

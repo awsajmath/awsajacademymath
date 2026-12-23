@@ -110,7 +110,8 @@
    "1 slice of each pizza.",
    "Each child gets 3/4."
   ],
-  "answer": "Each child gets 3/4 of a pizza."
+  "answer": "Each child gets 3/4 of a pizza.",
+  "keep": [0, 1, 3, 4, 5, [{"k": "bar", "rows": [{"parts": [[1, "1/4", "g"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "g"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "g"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}]}, {"k": "eq", "rows": ["3 ÷ 4 = 3/4"]}]]
  },
  "ido-1": {
   "goal": "We find: 1 ÷ 2 as a decimal.",
@@ -127,7 +128,8 @@
    "I exchange 1 one for 10 tenths.",
    "1/2 = 0.5."
   ],
-  "answer": "1/2 = 1 ÷ 2 = 0.5."
+  "answer": "1/2 = 1 ÷ 2 = 0.5.",
+  "keep": [0, 2, 3, 4, -1]
  },
  "ido-2": {
   "goal": "We find: 3 ÷ 4 as a decimal.",
@@ -146,7 +148,8 @@
    "Then I keep dividing.",
    "3/4 = 0.75."
   ],
-  "answer": "3/4 = 3 ÷ 4 = 0.75."
+  "answer": "3/4 = 3 ÷ 4 = 0.75.",
+  "keep": [0, 2, 3, 4, 5, -1]
  },
  "wedo-1": {
   "goal": "We find: 4/5 as a decimal.",
@@ -276,7 +279,8 @@
    "1/8 = 0.125."
   ],
   "answer": "1/8 = 1 ÷ 8 = 0.125.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["1/8 = 1 ÷ 8"]}, {"k": "tab", "rows": [["answer", "", ".", "", "", ""], ["8 )", "1", ".", "0", "0", "0"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "tab", "rows": [["answer", "0", ".", "1", "", ""], ["8 )", "1", ".", "10", "0", "0"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "tab", "rows": [["answer", "0", ".", "1", "2", ""], ["8 )", "1", ".", "10", "20", "0"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "tab", "rows": [["answer", "0", ".", "1", "2", "?"], ["8 )", "1", ".", "10", "20", "40"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, [{"k": "tab", "rows": [["answer", "0", ".", "1", "2", "5"], ["8 )", "1", ".", "10", "20", "40"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "eq", "rows": ["1/8 = 0.125"]}]]
  },
  "pre-2": {
   "goal": "We find: 3/4 as a decimal.",

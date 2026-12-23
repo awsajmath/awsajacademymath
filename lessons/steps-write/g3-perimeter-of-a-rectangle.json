@@ -89,7 +89,8 @@
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm.",
-  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (22 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M120.4,57.9 L339.1,57.9 L339.1,182.9 L120.4,182.9", "r"], ["dot", 120.4, 57.9, "r"], ["t", 229.75, 120.4, "7 + 4 + 7 = 18", "b", 24]]}, {"k": "own", "marks": [["path", "M120.4,57.9 L339.1,57.9 L339.1,182.9 L120.4,182.9 L120.4,57.9", "r"], ["dot", 120.4, 57.9, "r"], ["t", 229.75, 120.4, "18 + 4 = 22", "b", 24]]}]
  },
  "youdo-2": {
   "goal": "We find: the perimeter of the rectangle.",

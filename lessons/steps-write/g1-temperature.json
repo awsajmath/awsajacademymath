@@ -91,7 +91,8 @@
    "The temperature is 12 °C."
   ],
   "answer": "1 mark = 2 °C. The temperature is 12 °C.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "ring": [10, 20]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "jumps": [[0, 2, "?"], [2, 4, "?"], [4, 6, "?"], [6, 8, "?"], [8, 10, "?"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "jumps": [[10, 12, "?"]]}, {"k": "line", "lo": 0, "hi": 20, "step": 2, "lab": 10, "u": " °C", "jumps": [[10, 12, "+2"]], "pts": [[12, "12 °C"]]}]
  },
  "ido-0": {
   "goal": "We find: what 1 mark is worth, then the temperature.",
@@ -240,9 +241,9 @@
  "youdo-5": {
   "goal": "We find: the coldest temperature.",
   "steps": [
-   "The coldest is the smallest number.",
-   "25 has 2 tens. 31 has 3 tens. 9 has no tens.",
-   "9 is the smallest.",
+   "Draw a number line from 0 to 40. Mark 25.",
+   "Mark 9 and 31.",
+   "Colder is a smaller number. Look for the mark nearest to 0.",
    "So circle b) 9 °C."
   ],
   "why": "Colder is lower on the thermometer.",
@@ -251,7 +252,8 @@
    "9 is the smallest.",
    "9 °C is the coldest."
   ],
-  "answer": "b) 9 °C is the coldest."
+  "answer": "b) 9 °C is the coldest.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 25 °C", "b) 9 °C", "c) 31 °C"]]]}, 0, 1, {"k": "gk", "p": [["nl", 0, 40, 1, {"m": {"9": "b", "25": "r", "31": "g"}, "l": [0, 20, 40]}], ["opt", ["a) 25 °C", "b) 9 °C", "c) 31 °C"]]]}, {"k": "gk", "p": [["nl", 0, 40, 1, {"m": {"9": "b", "25": "r", "31": "g"}, "l": [0, 20, 40]}], ["opt", ["a) 25 °C", ["b) 9 °C", "now"], "c) 31 °C"]]]}]
  },
  "youdo-6": {
   "goal": "We find: how much warmer Doha is than London.",

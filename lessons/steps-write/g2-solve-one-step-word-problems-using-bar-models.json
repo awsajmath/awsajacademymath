@@ -92,7 +92,9 @@
    "61 − 25 = 36.",
    "There were 36 apples at first."
   ],
-  "answer": "? + 25 = 61, so ? = 36. There were 36 apples at first."
+  "answer": "? + 25 = 61, so ? = 36. There were 36 apples at first.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[36, "36", "g"], [25, "25", "r"]], "top": "61"}]}, {"k": "eq", "rows": ["61 − 25 = 36"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples there were at first.", "k", 26]}, {"k": "story", "nums": ["25", "61"], "q": "Find how many apples there were at first."}, {"k": "bar", "rows": [{"parts": [[36, "?", "o", "d"], [25, "25", "r"]], "top": "61"}]}, [{"k": "bar", "rows": [{"parts": [[36, "?", "o", "d"], [25, "25", "r"]], "top": "61"}]}, {"k": "eq", "rows": ["61 − 25 = ?"]}], {"k": "col", "op": "−", "rows": ["61", "25"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[36, "?", "o", "d"], [25, "25", "r"]], "top": "61"}]}, {"k": "eq", "rows": ["61 − 25 = ?"]}]]
  },
  "ido-0": {
   "goal": "We find: how many apples there are altogether.",
@@ -110,7 +112,10 @@
    "24 + 15 = 39.",
    "There are 39 apples altogether."
   ],
-  "answer": "24 + 15 = 39. There are 39 apples."
+  "answer": "24 + 15 = 39. There are 39 apples.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[24, "24", "r"], [15, "15", "g"]], "top": "39"}]}, {"k": "eq", "rows": ["24 + 15 = 39"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples there are altogether.", "k", 26]}, {"k": "story", "nums": ["24", "15"], "q": "Find how many apples there are altogether."}, {"k": "bar", "rows": [{"parts": [[24, "24", "r"], [15, "15", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[24, "24", "r"], [15, "15", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["24 + 15 = ?"]}], {"k": "col", "op": "+", "rows": ["24", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[24, "24", "r"], [15, "15", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["24 + 15 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 0, 2, 4, {}], ["b10", 0, 0, 0, {"a": [0, 1, 5]}]]}, {"k": "gk", "p": [["b10", 0, 2, 4, {"a": [0, 1, 5]}]]}, [{"k": "gk", "p": [["b10", 0, 2, 4, {"a": [0, 1, 5]}]]}, {"k": "eq", "rows": ["24 + 15 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: how many balloons are left.",
@@ -128,7 +133,10 @@
    "48 − 23 = 25.",
    "25 balloons are left."
   ],
-  "answer": "48 − 23 = 25. 25 balloons are left."
+  "answer": "48 − 23 = 25. 25 balloons are left.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "25", "g"]], "top": "48"}]}, {"k": "eq", "rows": ["48 − 23 = 25"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balloons are left.", "k", 26]}, {"k": "story", "nums": ["48", "23"], "q": "Find how many balloons are left."}, {"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "?", "o", "d"]], "top": "48"}]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "?", "o", "d"]], "top": "48"}]}, {"k": "eq", "rows": ["48 − 23 = ?"]}], {"k": "col", "op": "−", "rows": ["48", "23"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [25, "?", "o", "d"]], "top": "48"}]}, {"k": "eq", "rows": ["48 − 23 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 0, 4, 8, {}]]}, {"k": "gk", "p": [["b10", 0, 4, 8, {"x": [0, 2, 3]}]]}, [{"k": "gk", "p": [["b10", 0, 4, 8, {"x": [0, 2, 3]}]]}, {"k": "eq", "rows": ["48 − 23 = ?"]}]]
  },
  "ido-2": {
   "goal": "We find: how many more stickers Asma has than Saad.",
@@ -146,7 +154,9 @@
    "52 − 36 = 16.",
    "Asma has 16 more stickers."
   ],
-  "answer": "52 − 36 = 16. Asma has 16 more stickers."
+  "answer": "52 − 36 = 16. Asma has 16 more stickers.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many more stickers Asma has than Saad.", "k", 26]}, {"k": "story", "nums": ["36", "52"], "q": "Find how many more stickers Asma has than Saad."}, {"k": "bar", "rows": [{"lab": "Asma", "top": "52", "parts": [[36, "", "b"], [16, "?", "o", "d"]]}, {"lab": "Saad", "parts": [[36, "36", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "Asma", "top": "52", "parts": [[36, "", "b"], [16, "?", "o", "d"]]}, {"lab": "Saad", "parts": [[36, "36", "r"]]}]}, {"k": "eq", "rows": ["52 − 36 = ?"]}], {"k": "col", "op": "−", "rows": ["52", "36"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"lab": "Asma", "top": "52", "parts": [[36, "", "b"], [16, "?", "o", "d"]]}, {"lab": "Saad", "parts": [[36, "36", "r"]]}]}, {"k": "eq", "rows": ["52 − 36 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 0, 5, 2, {}], ["b10", 0, 3, 6, {}]]}, {"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 1, 6]}]]}, [{"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 1, 6]}]]}, {"k": "eq", "rows": ["36 + ? = 52"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many children are on the bus now.",
@@ -164,7 +174,9 @@
    "27 + 18 = 45.",
    "45 children are on the bus now."
   ],
-  "answer": "27 + 18 = 45. 45 children are on the bus."
+  "answer": "27 + 18 = 45. 45 children are on the bus.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are on the bus now.", "k", 26]}, {"k": "story", "nums": ["27", "18"], "q": "Find how many children are on the bus now."}, {"k": "bar", "rows": [{"parts": [[27, "27", "r"], [18, "18", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [18, "18", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["27 + 18 = ?"]}], {"k": "col", "op": "+", "rows": ["27", "18"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [18, "18", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["27 + 18 = ?"]}]],
+  "makePics": [{"k": "gk", "p": [["b10", 0, 2, 7, {}]]}, {"k": "gk", "p": [["b10", 0, 2, 7, {"a": [0, 1, 8]}]]}, [{"k": "gk", "p": [["b10", 0, 2, 7, {"a": [0, 1, 8]}]]}, {"k": "eq", "rows": ["27 + 18 = ?"]}]]
  },
  "wedo-3": {
   "goal": "We find: how many birds were in the tree at first.",
@@ -182,7 +194,9 @@
    "12 + 25 = 37.",
    "There were 37 birds at first."
   ],
-  "answer": "? − 12 = 25, so ? = 37. There were 37 birds at first."
+  "answer": "? − 12 = 25, so ? = 37. There were 37 birds at first.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[12, "12", "r"], [25, "25", "b"]], "top": "37"}]}, {"k": "eq", "rows": ["12 + 25 = 37"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds were in the tree at first.", "k", 26]}, {"k": "story", "nums": ["12", "25"], "q": "Find how many birds were in the tree at first."}, {"k": "bar", "rows": [{"parts": [[12, "12", "r"], [25, "25", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "r"], [25, "25", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["12 + 25 = ?"]}], {"k": "col", "op": "+", "rows": ["12", "25"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "r"], [25, "25", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["12 + 25 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many animals there are altogether.",
@@ -200,7 +214,9 @@
    "34 + 25 = 59.",
    "There are 59 animals altogether."
   ],
-  "answer": "34 + 25 = 59. There are 59 animals."
+  "answer": "34 + 25 = 59. There are 59 animals.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[34, "34", "r"], [25, "25", "b"]], "top": "59"}]}, {"k": "eq", "rows": ["34 + 25 = 59"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many animals there are altogether.", "k", 26]}, {"k": "story", "nums": ["34", "25"], "q": "Find how many animals there are altogether."}, {"k": "bar", "rows": [{"parts": [[34, "34", "r"], [25, "25", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[34, "34", "r"], [25, "25", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["34 + 25 = ?"]}], {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[34, "34", "r"], [25, "25", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["34 + 25 = ?"]}]]
  },
  "wedo-1": {
   "goal": "We find: how many cards Joud got.",
@@ -218,7 +234,9 @@
    "47 − 30 = 17.",
    "Joud got 17 cards."
   ],
-  "answer": "30 + ? = 47. ? = 17."
+  "answer": "30 + ? = 47. ? = 17.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[30, "30", "r"], [17, "17", "g"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 30 = 17"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cards Joud got.", "k", 26]}, {"k": "story", "nums": ["30", "47"], "q": "Find how many cards Joud got."}, {"k": "bar", "rows": [{"parts": [[30, "30", "r"], [17, "?", "o", "d"]], "top": "47"}]}, [{"k": "bar", "rows": [{"parts": [[30, "30", "r"], [17, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 30 = ?"]}], {"k": "col", "op": "−", "rows": ["47", "30"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[30, "30", "r"], [17, "?", "o", "d"]], "top": "47"}]}, {"k": "eq", "rows": ["47 − 30 = ?"]}]]
  },
  "exit-0": {
   "goal": "We find: how many fish are left.",
@@ -236,7 +254,8 @@
    "63 − 28 = 35."
   ],
   "answer": "63 − 28 = ?. ? = 35 fish.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["63 fish", "28 sold"], "q": "How many fish are left?"}, {"k": "story", "nums": ["63 fish", "28 sold"], "q": "How many fish are left?"}, {"k": "bar", "rows": [{"parts": [[63, "63", "y"]]}, {"parts": [[28, "28", "r"], [35, "?", "b"]]}]}, [{"k": "bar", "rows": [{"parts": [[63, "63", "y"]]}, {"parts": [[28, "28", "r"], [35, "?", "b"]]}], "h": 130}, {"k": "eq", "rows": ["63 − 28 = ?"], "h": 60}], {"k": "col", "op": "−", "rows": ["63", "28"], "ans": "?", "ex": {"1": "5", "0": "13"}, "heads": true}, [{"k": "bar", "rows": [{"parts": [[63, "63", "y"]]}, {"parts": [[28, "28", "r"], [35, "35", "b"]]}], "h": 130}, {"k": "eq", "rows": ["63 − 28 = 35"], "h": 60}]]
  },
  "youdo-2": {
   "goal": "We find: how many children are in the class.",
@@ -253,7 +272,9 @@
    "The whole is missing.",
    "23 + 14 = 37."
   ],
-  "answer": "Bar: ? on top, 23 and 14 below. 23 + 14 = ?. ? = 37."
+  "answer": "Bar: ? on top, 23 and 14 below. 23 + 14 = ?. ? = 37.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [14, "14", "b"]], "top": "37"}]}, {"k": "eq", "rows": ["23 + 14 = 37"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are in the class.", "k", 26]}, {"k": "story", "nums": ["23", "14"], "q": "Find how many children are in the class."}, {"k": "bar", "rows": [{"parts": [[23, "23", "r"], [14, "14", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [14, "14", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["23 + 14 = ?"]}], {"k": "col", "op": "+", "rows": ["23", "14"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [14, "14", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["23 + 14 = ?"]}]]
  },
  "pre-2": {
   "goal": "We find: 35 + ? = 55",

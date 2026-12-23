@@ -261,7 +261,8 @@
    "Start at 5 tenths.",
    "Count on two times."
   ],
-  "answer": "The next 2 fractions are 6/10 and 7/10."
+  "answer": "The next 2 fractions are 6/10 and 7/10.",
+  "keep": [0, 1, 1, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 1.0], "fmt": "f10", "jumps": [[0.3, 0.4], [0.4, 0.5], [0.5, 0.6], [0.6, 0.7]], "ring": [0.6, 0.7]}]
  },
  "pre-0": {
   "goal": "We find: how many fourths make 1 whole.",
