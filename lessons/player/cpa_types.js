@@ -25439,7 +25439,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     V.forEach((vx, i) => { const v = o.v[i], e = i === 0 ? BLUE : i === n ? RED : INK, nil = v == null, A = ans.includes(i);
       if (i === 0 || i === n) s += txt(vx + bw / 2, 20, i ? o.outLab || 'Out' : o.inLab || 'In', { size: 21, fill: e });
       s += `<rect x="${vx}" y="${y}" width="${bw}" height="${H}" rx="6" fill="${nil ? '#FFF8E1' : A ? '#fff' : i === 0 ? '#E8F0FB' : i === n ? '#FDECEC' : '#fff'}" stroke="${nil ? GOLD : A ? BLUE : e}" stroke-width="${A ? 4 : 3}" ${nil ? 'stroke-dasharray="7 4"' : ''}/>`;
-      if (!(o.blank && nil)) s += txt(vx + bw / 2, y + H / 2 + 1, nil ? '?' : v, { size: nil ? 30 : 29, w: 800, fill: nil ? GOLD : A ? BLUE : INK });
+      if (!(o.blank && nil)) s += txt(vx + bw / 2, y + H / 2 + 1, nil ? '?' : i === 0 && !A && /^\d+$/.test(String(v)) ? `<tspan font-size="0">.</tspan>${v}` : v, { size: nil ? 30 : 29, w: 800, fill: nil ? GOLD : A ? BLUE : INK });
       if (o.tour != null && [].concat(o.tour).includes(i)) s += fdpG([].concat(o.tour).indexOf(i), vx, y, bw, H); });
     let h = y + H + 12;
     if (o.undo) { const yb = y + H + 40; rules.forEach((r, i) => { const L = o.undo[i]; if (L == null) return; const a = V[i + 1] + bw / 2, b = V[i] + bw / 2, on = o.now === i, w = String(L).length * 14 + 26, m = (a + b) / 2;
@@ -25471,8 +25471,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // counting on or back from a to b on a number line: tens first when the gap is big; the count itself is not said
   function fmrHops(a, b, unit, dp) { const up = b > a, U = unit || 1, k = Math.round(Math.abs(b - a) / U), J = []; let v = a; if (!unit && k > 12) { let t = k; [10, 5, 1].forEach(z => { while (t >= z) { J.push(z); t -= z; } }); } else for (let i = 0; i < k; i++) J.push(U);
     const f = x => dp ? mrR(x).toFixed(dp) : fmt(mrR(x)), P = [a]; J.forEach(z => { v = mrR(v + (up ? z : -z)); P.push(v); }); const n = J.length, W = Math.max(400, Math.min(620, n * 62 + 90)), lo = Math.min(a, b), hi = Math.max(a, b), X = x => 40 + (x - lo) / (hi - lo) * (W - 80), y = 86, sp = (W - 80) / k, many = f(b).length * 13 > (W - 80) / n; let s = defs + `<line x1="14" x2="${W - 14}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3"/>`;
-    P.forEach((q, i) => { const e = i === 0 || i === n; s += `<line x1="${X(q)}" x2="${X(q)}" y1="${y - (e ? 13 : 8)}" y2="${y + (e ? 13 : 8)}" stroke="${INK}" stroke-width="${e ? 3.2 : 2}"/>`; if (e || !many) s += txt(X(q), y + 32, f(q), { size: e ? 25 : 18, w: e ? 800 : 500, fill: i === 0 ? BLUE : i === n ? RED : '#5F6B7A' }); });
-    void sp; J.forEach((z, i) => { const p = X(P[i]), q = X(P[i + 1]), m = (p + q) / 2, h = Math.min(46, 24 + Math.abs(q - p) * .3); s += `<path d="M${p} ${y - 5}Q${m} ${y - 5 - h * 1.7} ${q} ${y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; const lab = `${up ? '+' : '−'}${dp ? z.toFixed(dp) : z}`; if (Math.abs(q - p) > lab.length * 9) s += txt(m, y - h * .85 - 20, lab, { size: Math.min(18, Math.abs(q - p) / lab.length * 1.5), w: 700, fill: '#6E4300' }); });
+    P.forEach((q, i) => { const e = i === 0 || i === n; s += `<line x1="${X(q)}" x2="${X(q)}" y1="${y - (e ? 13 : 8)}" y2="${y + (e ? 13 : 8)}" stroke="${INK}" stroke-width="${e ? 3.2 : 2}"/>`; if (e || !many) s += txt(X(q), y + 32, f(q), { size: e ? 28 : Math.min(25, 18 * (W - 80) / n / (f(b).length * 13)), w: e ? 800 : 600, fill: i === 0 ? BLUE : i === n ? RED : '#5F6B7A' }); });
+    void sp; J.forEach((z, i) => { const p = X(P[i]), q = X(P[i + 1]), m = (p + q) / 2, h = Math.min(46, 24 + Math.abs(q - p) * .3); s += `<path d="M${p} ${y - 5}Q${m} ${y - 5 - h * 1.7} ${q} ${y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`; const lab = `${up ? '+' : '−'}${dp ? z.toFixed(dp) : z}`; if (Math.abs(q - p) > lab.length * 9) s += txt(m, y - h * .85 - 20, lab, { size: Math.min(25, Math.abs(q - p) / lab.length * 1.5), w: 800, fill: '#6E4300' }); });
     return svg(W, 136, s); }
 
   // the row of boxes of a number pattern. o.lab {i: label of jump i}, o.now [jumps in gold], o.fill {i: value}, o.blue, o.blueLab, o.tour [boxes], o.first, o.under: drawings below
@@ -25523,7 +25523,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if ((m = /Check add (\d+) on (\d+) and (\d+)/.exec(now))) return C.of({ arr: [{ i: pr(m[2], m[3]), lab: `+ ${m[1]}`, bad: true, now: true }], cap: [[`${m[2]} + ${m[1]} is not ${m[3]}`, RED]] });
     if ((m = /Try add (\d+)/.exec(now))) return C.of({ arr: [{ i: f0, lab: `+ ${m[1]}`, now: true }], cap: [`${tv[f0]} + ${m[1]} = ${bv[f0]}`] });
     if ((m = /Try ([×÷])/.exec(now))) { const f1 = full[1], d = bv[f0] - tv[f0], cap = []; if (/does not fit/.test(now) && tv[f1] + d !== bv[f1]) cap.push([`${tv[f0]} ${d < 0 ? '−' : '+'} ${Math.abs(d)} = ${bv[f0]}`, INK], [`${tv[f1]} ${d < 0 ? '−' : '+'} ${Math.abs(d)} is not ${bv[f1]}`, RED]); return C.of({ arr: [{ i: f0, lab: `${m[1]} ?`, now: true }], cap }); }
-    if ((m = /count (?:on|back) from (\d+) to (\d+)/.exec(now))) return hcxStack([C.of({ arr: Q([f0], true) }), fmrHops(+m[1], +m[2])], 6);
+    if ((m = /count (?:on|back) from (\d+) to (\d+)/.exec(now))) return hcxStack([C.of({ arr: Q([f0], true), rule: undefined, room: false }), fmrHops(+m[1], +m[2])], 6);
     if (/^Check (?:a pair we know|it)/.test(now) && (m = /(\d+) [+−×÷] \d+ = (\d+)/.exec(now))) return C.of(Object.assign({ arr: C.fwd([pr(m[1], m[2])], true), cap: [m[0]] }, keep));
     if (/other pairs?\b/.test(now)) return C.of({ arr: Q([f0]).concat(Q(full.slice(1), true)) });
     if (/same rule on/.test(now)) return C.of({ arr: Q(full).concat(Q(mo, true)) });
