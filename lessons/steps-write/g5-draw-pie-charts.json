@@ -335,7 +335,8 @@
     ["So multiply each number of right angles by 90. Write the degrees.", {"k": "tab", "head": ["Part of the circle", "Right angles", "Degrees"], "rows": [["full turn", "4", "?"], ["half", "2", "?"], ["a fourth", "1", "?"]]}]
    ]
   },
-  "fill": ["360", "180", "90"]
+  "fill": ["360", "180", "90"],
+  "mid": {"3": [null, null, "90"]}
  },
  "youdo-4": {
   "goal": "We find: the angle of the fish sector.",

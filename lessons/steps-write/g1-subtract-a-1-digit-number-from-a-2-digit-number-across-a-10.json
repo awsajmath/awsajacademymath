@@ -116,7 +116,8 @@
     ["So write 1 ten and the ones that are left.", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["23 − 7 = ?"]}]]
    ]
   },
-  "fill": ["6", "16"]
+  "fill": ["6", "16"],
+  "mid": {"4": ["6", null]}
  },
  "youdo-4": {
   "goal": "We decide: is Amna correct that 34 − 7 = 33?",

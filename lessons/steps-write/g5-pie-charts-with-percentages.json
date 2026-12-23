@@ -478,6 +478,7 @@
     ["So find C. Then check each number: is it more than 50? Circle those snacks.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "first": true, "rows": [["Snack", "A", "B", "C", "D"], ["Percent", "30%", "20%", "35%", "15%"], ["Children", "60", "40", "?", "30"]], "hc": []}]]
    ]
   },
-  "fill": ["70"]
+  "fill": ["70"],
+  "mid": {"3": [null, "40"]}
  }
 }

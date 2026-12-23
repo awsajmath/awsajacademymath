@@ -426,7 +426,8 @@
     5
    ]
   },
-  "fill": ["55"]
+  "fill": ["55"],
+  "mid": {"1": ["10"], "3": ["55"]}
  },
  "youdo-4": {
   "goal": "We find: the order from greatest to smallest.",

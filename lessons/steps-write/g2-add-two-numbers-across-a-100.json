@@ -475,7 +475,8 @@
     3
    ]
   },
-  "fill": ["6", "5", "7"]
+  "fill": ["6", "5", "7"],
+  "mid": {"3": ["7", "7", "7"]}
  },
  "wedo-4": {
   "goal": "We decide: is Majid correct?",
@@ -510,7 +511,8 @@
     ["So write the hundreds. Compare with Majid's 318. Circle Yes or No.", [{"k": "own", "marks": [["t", 366, 168, "?", "r", 28], ["t", 420, 168, "1", "b", 32], ["t", 474, 168, "8", "b", 32], ["t", 366, 208, "1", "r", 22]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "fill": ["4"]
+  "fill": ["4"],
+  "mid": {"3": ["4"]}
  },
  "youdo-0": {
   "goal": "We find: 281 + 436.",

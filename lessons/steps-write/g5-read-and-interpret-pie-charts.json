@@ -361,7 +361,8 @@
     ["3 × 12 = 36. Look at the 2 football parts, 24 and 36. Which is more?", [{"k": "own", "marks": [["path", "M128,179 V59 A120,120 0 0 1 212.9,263.9 Z", "r"], ["path", "M420,179 V59 A120,120 0 0 1 504.9,263.9 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}]],
     ["So decide: did more children choose football at School A? Circle True or False.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"]}
  },
  "exit-1": {
   "goal": "We find: the school where more children chose football.",
@@ -396,7 +397,8 @@
     ["So work out 3 × 7. Write both numbers. Circle the school with more.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 10, "10", "b"], "shade": 3, "top": "80 children", "under": [[0, 2, "football: 30"]]}, {"lab": "School B", "n": [8, 7, "7", "b"], "shade": 3, "top": "56 children", "under": [[0, 2, "football: ?"]]}]}, {"k": "cards", "items": ["School A", "School B"]}]]
    ]
   },
-  "fill": ["21"]
+  "fill": ["21"],
+  "mid": {"2": ["10", "10", "10", "10", "10", "10", "10", "10"]}
  },
  "youdo-0": {
   "goal": "We find: the fruit that the most children chose.",
@@ -487,7 +489,8 @@
     ["So write both numbers. Are they the same? Circle Yes or No. Say why.", [{"k": "bar", "rows": [{"lab": "School A", "n": [4, 10, "10", "y"], "shade": 1, "top": "40 children", "under": [[0, 0, "bus"]]}, {"lab": "School B", "n": [4, 20, "?", "y"], "shade": 1, "top": "80 children", "under": [[0, 0, "bus"]]}]}, {"k": "cards", "items": ["Yes", "No, because ..."]}]]
    ]
   },
-  "fill": ["20", "20", "20", "20"]
+  "fill": ["20", "20", "20", "20"],
+  "mid": {"3": ["20", "20", "20", "20"]}
  },
  "youdo-4": {
   "goal": "We decide: which sentences are true?",

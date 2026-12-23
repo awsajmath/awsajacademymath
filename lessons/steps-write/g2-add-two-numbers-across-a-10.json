@@ -486,7 +486,8 @@
     ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}, {"k": "eq", "rows": ["? + ? = 672"]}]]
    ]
   },
-  "fill": ["3", "6", "436", "236"]
+  "fill": ["3", "6", "436", "236"],
+  "mid": {"3": ["6", "6", null, null]}
  },
  "youdo-3": {
   "goal": "We decide: which additions need an exchange?",

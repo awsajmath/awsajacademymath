@@ -431,7 +431,8 @@
     ["So share 1,160 into 2 for the boys. Add 40 for the girls. Circle True or False.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "eq", "rows": ["Boys: 1,160 ÷ 2 = ?", "Girls: ? + 40 = ?", "True or False"], "size": 28}]]
    ]
   },
-  "fill": ["580", "580", "580", "580", "620"]
+  "fill": ["580", "580", "580", "580", "620"],
+  "mid": {"4": ["580", "580", null, null]}
  },
  "youdo-0": {
   "goal": "We find: how many pages are left.",
@@ -500,7 +501,8 @@
     ["So compare 795 and 735. Write the family with more, and how much more.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["A left: 795", "B left: 735", "Family ? has QR ? more"]}]]
    ]
   },
-  "fill": ["A", "60"]
+  "fill": ["A", "60"],
+  "mid": {"2": ["795"]}
  },
  "youdo-6": {
   "goal": "We find: how many stickers each person has.",
@@ -633,7 +635,8 @@
     ["So share 5,284 into 2 equal bars. Then add 1,200 to one. Write the 2 numbers.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["5,284 ÷ 2 = ?", "? + 1,200 = ?"]}]]
    ]
   },
-  "fill": ["2,642", "2,642", "2,642", "2,642", "3,842"]
+  "fill": ["2,642", "2,642", "2,642", "2,642", "3,842"],
+  "mid": {"3": ["2,642", "2,642", "2,642", "2,642", null]}
  },
  "exit-0": {
   "goal": "We find: the laps on Monday and Tuesday together.",

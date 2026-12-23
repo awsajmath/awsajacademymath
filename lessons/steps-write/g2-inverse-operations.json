@@ -288,7 +288,8 @@
     ["39 is 30 and 9. Jump back 9 more. The end is the other part.", [{"k": "own", "marks": [["fill", 166.5, 51, 177, 44, "w"], ["t", 255, 73, "?", "r", 26]], "h": 130}, {"k": "line", "lo": 35, "hi": 85, "step": 1, "lab": [52, 82], "jumps": [[82, 52, "−30"], [52, 43, "−9"]], "ask": [43]}]],
     ["So write 82 − 39. Is it the other part, 43? Circle Yes or No.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "82 − 39 = [?]"], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
-  }
+  },
+  "mid": {"3": ["43"]}
  },
  "wedo-0": {
   "goal": "We find: the missing part.",

@@ -324,7 +324,8 @@
     ["So write the number under B and C. Circle each picture that shows 4,000.", {"k": "own", "marks": [["t", 50, 186, "400", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}]
    ]
   },
-  "fill": ["4,000", "4,000"]
+  "fill": ["4,000", "4,000"],
+  "mid": {"3": ["4,000", "4,000"]}
  },
  "youdo-0": {
   "goal": "We find: the number the cubes show.",

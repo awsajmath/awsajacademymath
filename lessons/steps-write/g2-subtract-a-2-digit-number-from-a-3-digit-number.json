@@ -407,7 +407,8 @@
     ["So take 3 tens from 12 tens. Is Lulwa right? Circle Yes or No. Finish the subtraction.", [{"k": "own", "marks": [["path", "M224,84 h74 v40 h-74 Z", "n"], ["t", 261, 104, "Yes", "n", 22], ["path", "M314,84 h74 v40 h-74 Z", "n"], ["t", 351, 104, "No", "n", 22]], "crop": [0, -4, 400, 215], "h": 170}, {"k": "col", "op": "−", "rows": ["526", "31"], "ans": "??5", "heads": true, "ex": {"1": "12", "2": "4"}}]]
    ]
   },
-  "fill": ["9", "4"]
+  "fill": ["9", "4"],
+  "mid": {"5": ["9", null]}
  },
  "youdo-7": {
   "goal": "We find: the 2 missing digits.",
