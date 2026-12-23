@@ -28729,7 +28729,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         walk(e, dx + A(e, 'x'), dy + A(e, 'y')); continue; }
       const tf = e.getAttribute('transform') || '';
       if (tg === 'text') { const rot = /rotate/.test(tf); if (tf && !rot) { bad = true; return; }
-        const s = e.textContent.replace(/\s+/g, ' ').trim(); if (s) texts.push({ s, x: A(e, 'x') + dx, y: A(e, 'y') + dy, rot, an: low(e, 'text-anchor') || 'start' }); continue; }
+        const s = e.textContent.replace(/\s+/g, ' ').trim(); if (s) texts.push({ s, x: A(e, 'x') + dx, y: A(e, 'y') + dy, rot, fz: A(e, 'font-size') || 22, an: low(e, 'text-anchor') || 'start' }); continue; }
       if (tf) { bad = true; return; }
       if (tg === 'g') { walk(e, dx, dy); continue; }
       if (tg === 'rect') { if (low(e, 'opacity') === '0' || low(e, 'fill') === 'none' && low(e, 'stroke') === 'none') continue;
@@ -28755,9 +28755,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       for (const c of cells.filter(r => Math.abs(r.x - L0.x) < 1).sort((a, b) => a.y - b.y)) {
         const c2 = cells.find(r => Math.abs(r.x - R0.x) < 1 && Math.abs(r.y - c.y) < 1); if (!c2) return null;
         const a = texts.filter(t => inR(t, c)), b = texts.filter(t => inR(t, c2)); if (a.length !== 1 || b.length !== 1 || !isNum(b[0].s)) return null;
-        used.add(a[0]); used.add(b[0]); rows.push({ lab: a[0].s, v: num(b[0].s) }); }
+        used.add(a[0]); used.add(b[0]); rows.push({ lab: a[0].s, v: num(b[0].s), r: c, r2: c2 }); }
       if (rows.length < 2) return null;
-      table = { head: hd.map(h => h[0].s), rows };
+      table = { head: hd.map(h => h[0].s), rows, r: { x: L0.x, y: L0.y } };
       cells.forEach(r => { r.tab = true; }); head.forEach(r => { r.tab = true; });
     }
     const T = texts.filter(t => !used.has(t));
@@ -28769,7 +28769,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const V = dir === 'v';
     // each number sits on a line of the scale (a little below its line when the bars go up)
     const sc = ns.map(t => { const ln = lines.filter(l => V ? Math.abs(l.y1 - l.y2) < .5 && t.y - l.y1 > 3 && t.y - l.y1 < 16 && Math.max(l.x1, l.x2) > t.x : Math.abs(l.x1 - l.x2) < .5 && Math.abs(l.x1 - t.x) < 1 && Math.max(l.y1, l.y2) < t.y);
-      if (!ln.length) return null; return { v: num(t.s), p: V ? ln[0].y1 : ln[0].x1, t }; });
+      if (!ln.length) return null; ln.sort((a, b) => Math.abs(b.x2 - b.x1) + Math.abs(b.y2 - b.y1) - Math.abs(a.x2 - a.x1) - Math.abs(a.y2 - a.y1)); return { v: num(t.s), p: V ? ln[0].y1 : ln[0].x1, t, ax: V ? Math.min(ln[0].x1, ln[0].x2) : Math.max(ln[0].y1, ln[0].y2) }; });
     if (sc.some(x => !x)) return null;
     sc.sort((a, b) => a.v - b.v);
     if (sc[0].v !== 0) return null;
@@ -28782,7 +28782,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const others = T.filter(t => !ns.includes(t));
     const legend = [];
     for (const r of rects.filter(r => !r.tab)) { const lt = others.filter(t => t.an === 'start' && t.x > r.x + r.w && t.x - (r.x + r.w) < 16 && t.y > r.y && t.y - (r.y + r.h) < 6);
-      if (lt.length === 1 && r.w < 40 && r.h < 30) { legend.push({ r, name: lt[0].s, col: r.f }); r.leg = true; lt[0].leg = true; } }
+      if (lt.length === 1 && r.w < 40 && r.h < 30) { legend.push({ r, name: lt[0].s, col: r.f, t: lt[0] }); r.leg = true; lt[0].leg = true; } }
     if (legend.length === 1 || legend.length > 3 || new Set(legend.map(l => l.col)).size !== legend.length) return null;
     // the bars: they stand on 0
     const bars = [];
@@ -28792,7 +28792,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const raw = V ? (r.h) / -pp : r.w / pp; if (!(raw > 0) || raw > top + .01) return null;
       let q = raw / (d / 2), k = Math.round(q), v = k * d / 2, qtr = false; if (Math.abs(q - k) > .06) { q = raw / (d / 4); k = Math.round(q); if (d % 4 || Math.abs(q - k) > .06) return null; v = k * d / 4; qtr = true; }   // on a line, halfway, or 1 fourth of the way
       if (v !== Math.round(v)) return null;
-      bars.push({ v, qtr, half: !qtr && k % 2 === 1, col: r.f, c: V ? r.x + r.w / 2 : r.y + r.h / 2, size: V ? r.w : r.h }); }
+      bars.push({ v, qtr, half: !qtr && k % 2 === 1, col: r.f, c: V ? r.x + r.w / 2 : r.y + r.h / 2, size: V ? r.w : r.h, r }); }
     // the names along the bottom (or down the left), the unit on the side, a title at the top
     const names = others.filter(t => !t.leg && !t.rot && (V ? t.y > base + 8 && t.y < base + 60 && t.an === 'middle' : t.x < base && t.an === 'end'));
     const rest = others.filter(t => !t.leg && !names.includes(t));
@@ -28806,7 +28806,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     names.sort((a, b) => V ? a.x - b.x : a.y - b.y);
     const cpos = n => V ? n.x : n.y - 8;
     const gap = names.length > 1 ? Math.min(...names.slice(1).map((n, i) => Math.abs(cpos(n) - cpos(names[i])))) : 1e4;
-    const cats = names.map(n => ({ lab: n.s, p: cpos(n), bars: [] }));
+    const cats = names.map(n => ({ lab: n.s, p: cpos(n), t: n, bars: [] }));
     for (const b of bars) { const c = cats.filter(c => Math.abs(c.p - b.c) < gap / 2); if (c.length !== 1) return null; c[0].bars.push(b); }
     if (legend.length) {
       legend.sort((a, b) => a.r.x - b.r.x || a.r.y - b.r.y);
@@ -28814,7 +28814,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (new Set(c.bars.map(b => b.si)).size !== c.bars.length) return null;
         c.bars.sort((a, b) => a.si - b.si); }
     } else { for (const c of cats) { if (c.bars.length > 1) return null; c.bars.forEach(b => { if (Math.abs(b.c - c.p) > 3) bad = true; b.si = 0; }); } if (bad) return null; }
-    return { dir, d, top, labels: sc.map(x => x.v), series: legend.length ? legend.map(l => ({ name: l.name, col: l.col })) : null, cats: cats.map(c => ({ lab: c.lab, bars: c.bars.map(b => ({ v: b.v, half: b.half, qtr: b.qtr, col: b.col, si: b.si })) })), table, unit, title };
+    // where everything is on the card, for the steps that draw on the card's own chart (g: the chart, and its table when it stands beside it)
+    const nest = [...tops[0].children].filter(e => e.tagName.toLowerCase() === 'svg').map(e => ({ x: A(e, 'x'), y: A(e, 'y'), w: A(e, 'width'), h: A(e, 'height'), html: `<g transform="translate(${A(e, 'x')} ${A(e, 'y')})">${ptOwn(e)}</g>` })), inP = (p, x, y) => x >= p.x && x <= p.x + p.w && y >= p.y && y <= p.y + p.h;
+    const vb0 = ptVB(tops[0]), whole = { x: vb0[0], y: vb0[1], w: vb0[2], h: vb0[3], html: ptOwn(tops[0]) }, chP = nest.find(p => inP(p, ns[0].x, ns[0].y - 2)), tabP = table && nest.find(p => p !== chP && inP(p, table.r.x + 4, table.r.y + 4)), g = { ch: tabP && chP ? chP : whole, tab: tabP && chP ? tabP : null, base, pp, ax: sc[0].ax, bw: bars.length ? bars[0].size : Math.min(gap, 110) * .6 / Math.max(1, legend.length) };
+    return { g, lt: sc.map(x => ({ v: x.v, t: x.t })), dir, d, top, labels: sc.map(x => x.v), series: legend.length ? legend.map(l => ({ name: l.name, col: l.col, r: l.r, t: l.t })) : null, cats: cats.map(c => ({ lab: c.lab, p: c.p, t: c.t, bars: c.bars.map(b => ({ v: b.v, half: b.half, qtr: b.qtr, col: b.col, si: b.si, r: b.r, c: b.c })) })), table, unit, title };
   }
   const bcBar = (C, ci, si) => C.cats[ci].bars.find(b => b.si === (si || 0));
   // a cube color for a name: a color name gives its own color ("Green" is green), else the next tower color
@@ -28913,6 +28916,182 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const bcU = (vs, mx) => { mx = mx || 15; const top = Math.max(...vs);
     if (top <= mx) return 1;
     return [10, 5, 50, 25, 100, 250, 500, 1000, 2].find(u => vs.every(v => v % u === 0) && top / u <= mx) || (top <= 20 ? 1 : 0); };
+  // ---- shared by the graph and shape types below (23 Dec): the number sentences said so far, the card's own drawing, small marks
+  const GK_ASK = '#6E4300', gkN = v => +String(v).replace(/,/g, '');
+  const gkDefs = defs + `<defs><marker id="gkAr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${RED}"/></marker></defs>`;
+  // the number sentences in the words, in order: [{l: '8 + 6', r: '14' | '?'}]; the same left side said again fills in its answer
+  function gkRows(L) {
+    const R = [], num = String.raw`\d[\d,]*(?:\.\d+)?(?:\/\d+)?`, re = new RegExp(`(${num}(?: [−+×÷-] ${num})+)(?: = (${num}))?`, 'g');
+    L.forEach((t, i) => { let m; const s = aswFlat(t).replace(/(\d),(?=\s|$)/g, '$1 ,'); re.lastIndex = 0; while ((m = re.exec(s))) { const l = m[1].replace(/ - /g, ' − '), h = R.find(r => r.l === l); if (h) { if (m[2]) { h.r = m[2]; h.i = i; } } else R.push({ l, r: m[2] || '?', i }); } });
+    return R; }
+  const gkW = (s, z) => { let w = 0; for (const c of String(s)) w += c === ' ' ? .29 : /[−+×÷=]/.test(c) ? .68 : /[.,\/]/.test(c) ? .32 : /[A-Za-z]/.test(c) ? .59 : .64; return w * z; };
+  // rows of number sentences under (or beside) a picture, side by side while they fit in w; the answer is its own text; blue: the last one
+  function gkEqs(R, x, y, w, z, blue, right) {
+    let s = '', cx = x, cy = y, W = R.map(r => gkW(r.l + ' = ' + (r.r === '?' ? '00' : r.r), z)); const lines = [[]]; let u = 0;
+    R.forEach((r, i) => { if (u && u + W[i] > w) { lines.push([]); u = 0; } lines[lines.length - 1].push(i); u += W[i] + 34; });
+    lines.forEach(li => { const tw = li.reduce((a, i) => a + W[i] + 34, -34); cx = right ? x : x + Math.max(0, (w - tw) / 2); li.forEach(i => { const r = R[i], lw = gkW(r.l + ' = ', z); s += txt(cx.toFixed(1), cy, r.no ? r.l : r.l + ' =', { size: z, anchor: 'start' }) + (r.no ? '' : txt((cx + lw).toFixed(1), cy, r.r, { size: z, w: 800, anchor: 'start', fill: r.r === '?' ? GK_ASK : blue && i === R.length - 1 ? BLUE : INK })) + (r.tour ? fdpG(0, cx + lw - 8, cy - z * .75, z * .64 + 16, z * 1.5) : ''); cx += W[i] + 34; }); cy += z * 1.7; });
+    return { s, h: lines.length * z * 1.7 }; }
+  const gkLines = (R, w, z) => { let n = 1, u = 0; R.forEach(r => { const q = gkW(r.l + ' = ' + (r.r === '?' ? '00' : r.r), z); if (u && u + q > w) { n++; u = 0; } u += q + 34; }); return n; };
+  // the number sentences go under the picture (w wide, h high) or to its right, whichever lets the picture be bigger. RA: all of them, RR: the ones so far
+  function gkPut(RA, RR, w, h, z, blue) {
+    if (!RA.length) return { s: '', w, h }; const nl = gkLines(RA, w - 16, z), sw = Math.max(...RA.map(r => gkW(r.l + ' = ' + (r.r === '?' ? '00' : r.r), z))) + 34, wide = Math.max(w, sw - 10), f = (a, b) => Math.min(785 / a, 450 / b), h1 = h + 14 + gkLines(RA, wide - 16, z) * z * 1.7;
+    if (f(w + sw, h) > f(wide, h1) * 1.04) { const L = RA.length * z * 1.9, y0 = Math.max(z, h / 2 - L / 2 + z * .8); return { s: RR.map((r, i) => gkEqs([r], w + 18, y0 + i * z * 1.9, sw, z, blue && i === RR.length - 1, true).s).join(''), w: w + sw, h: Math.max(h, y0 + L - z) }; }
+    void nl; return { s: RR.length ? gkEqs(RR, 8 + (wide - w) / 2 * 0, h + 26, wide - 16, z, blue).s : '', w: wide, h: h1, dx: (wide - w) / 2 }; }
+  const gkBox = (x, y, v, col, z) => { z = z || 24; const w = Math.max(38, String(v).length * z * .62 + 16); return `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - z * .75).toFixed(1)}" width="${w.toFixed(1)}" height="${(z * 1.5).toFixed(1)}" rx="6" fill="#fff" stroke="${col || GK_ASK}" stroke-width="2.6"/>` + txt(x.toFixed(1), (y + 1).toFixed(1), v, { size: z, w: 800, fill: v === '?' ? GK_ASK : col || INK }); };
+  const gkRing = (b, m, col, w, dash) => `<rect x="${(b[0] - m).toFixed(1)}" y="${(b[1] - m).toFixed(1)}" width="${(b[2] + 2 * m).toFixed(1)}" height="${(b[3] + 2 * m).toFixed(1)}" rx="8" fill="none" stroke="${col || GOLD}" stroke-width="${w || 4}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
+  const gkXtra = b => `<rect x="${b[0].toFixed(1)}" y="${b[1].toFixed(1)}" width="${b[2].toFixed(1)}" height="${b[3].toFixed(1)}" fill="#fff" fill-opacity=".6" stroke="${GK_ASK}" stroke-width="3.4"/>`;
+  const gkSq = (x, y, c, col) => `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${c.toFixed(1)}" height="${c.toFixed(1)}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`;
+  // one box round after the other: G(box, what comes with it)
+  const gkTour = () => { let i = 0; const f = (b, at) => fdpG(i, b[0], b[1], b[2], b[3]) + (at ? fdpAt(i, at) : '') + (i++, ''); return f; };
+  // ---- the bar chart steps: the card's own chart stays; the words' work comes on it (D: kind read | more | total | draw)
+  function bcRun(C, D) {
+    const V = C.dir === 'v', g = C.g, k = 300 / g.ch.h, top0 = 8, nS = C.series ? C.series.length : 1, ks = D.ks || [];
+    const barR = key => { const [ci, si] = key.split(':').map(Number), b = bcBar(C, ci, si); return b && b.r; }, bv = key => { const [ci, si] = key.split(':').map(Number), b = bcBar(C, ci, si); return b ? b.v : 0; }, bcl = key => { const [ci, si] = key.split(':').map(Number), b = bcBar(C, ci, si); return b ? b.col : BC_TOW[0]; };
+    const kz = ks.filter(q => barR(q)), hiB = V && kz.some(q => (barR(q).y - g.ch.y) * k < 44), top = top0 + (hiB ? 36 : 0), tt = C.g.tab, kt = tt ? Math.min(k * .8, 250 / tt.h) : 0;
+    const mine = (z, W) => z.stage === 'make';
+    const u = D.u || 1, c0 = Math.abs(g.pp) * u * k, bwid = V ? g.bw * k : g.bw * k, c = c0;
+    const say = (z, t, last, W) => { const n = Object.assign({}, z, { tour: [] }); t = aswFlat(t); const T = x => { if (!n.tour.includes(x)) n.tour.push(x); };
+      if (last) { n.fin = true; n.look = n.look || D.kind !== 'draw'; if (D.kind === 'draw') { n.fnd = n.go = n.drawn = D.want.map((_, i) => i); } else { n.ring = ks; n.val = true; } return n; }
+      if (/\bkey\b/i.test(t)) { n.key = true; T('key'); }
+      if (D.kind === 'draw') {
+        const nm = D.want.map((x, i) => i).filter(i => new RegExp(`(^|[^a-z0-9])${D.want[i].lab.toLowerCase()}([^a-z0-9]|$)`).test(t.toLowerCase())), hv = D.want.map((x, i) => i).filter(i => new RegExp(`(^|[^\\d,])${fmt(D.want[i].v)}(?![\\d,]*\\d)`).test(t.replace(/goes up in \d+s/, '').replace(/between .*?( and \d[\d,]*)/g, ''))), all = D.want.map((_, i) => i);
+        if (/^Build a/.test(t)) n.bld = true;
+        if (/^Stand /.test(t)) { n.std = [0]; }
+        if (/^Do the same/.test(t)) n.std = all;
+        if (/along the/.test(t)) { n.slot = all; }
+        if (/^Read the (table|numbers)/.test(t)) { n.slot = all; n.tab = true; if (tt) T('tab'); }
+        if (/scale goes up|counts in/.test(t)) T('scale');
+        const add = (a, L) => [...new Set((a || []).concat(L))];
+        if (/not a number on the scale/.test(t) && !/halfway/.test(t)) { n.miss = hv; T('scale'); }
+        else if (/find each number|each number on the scale/i.test(t)) n.fnd = all; else if (/\bfind \d|halfway between|is between|(is|are) on the scale/i.test(t)) n.fnd = add(n.fnd, hv);
+        if (/^Go (across|up) from each|from each number/.test(t)) { n.fnd = all; n.go = all; } else if (/Go (across|up) (to|from)/.test(t)) n.go = add(n.go, nm.length ? nm : all);
+        if (n.fnd && n.fnd.length) n.slot = all;
+        if (/^So draw/.test(t)) n.dash = true;
+        return n; }
+      if (/^(?:Build|Make) /.test(t)) { n.ring = ks; n.cub = true; }
+      if (/next to each other|Put all the cubes|Put the towers/.test(t)) n.pan = true;
+      if (/^Count the cubes/.test(t)) T('cubes'); else if (n.pan) T('pan');
+      if (/^(?:Find|Look at) (?!how|the extra|the gap)(?:the|every|both|all|each)\b.*\bbars?\b/.test(t) || /\bbars?\. The scale/.test(t)) { if (!n.ring) n.ring = ks; }
+      if (/scale goes up|counts in/.test(t)) T('scale');
+      if (/Look (across|down)/.test(t)) { n.ring = ks; n.look = true; }
+      if (/\bis \d[\d,]*(?:,| and|\.) .*\bis \d/.test(t) && !/^Halfway/.test(t)) { n.ring = ks; n.look = true; n.val = true; }
+      if (/halfway between|^Halfway is \d/.test(t)) n.half = Math.max(n.half || 0, 1); if (/Halfway is \d+ more than/.test(t)) n.half = 2;
+      if (/small steps/.test(t)) n.half = Math.max(n.half || 0, 1);
+      if (/Write the 2 numbers|Write the bigger/.test(t)) { n.val = true; n.eq = 'l'; }
+      if (/^\W*Subtract|^Subtract\.?/.test(t) || /\bSubtract the smaller/.test(t)) { n.val = true; n.eq = 1; }
+      if (/taller|shorter|extra part|gap between|has more/.test(t)) n.ext = true;
+      if (/^So write|^Read the number there/.test(t)) T('ask'); if (/^Line up/.test(t)) T('bars');
+      return n; };
+    const draw = (z, W, j, last, st) => {
+      const mk = st === 'make', RR = mk || D.kind === 'draw' ? [] : gkRows(W.slice(0, j + 1)), RA = mk || D.kind === 'draw' ? [] : gkRows(W), zE = 27;
+      const main = () => { const a = D.big, b = D.sm; return `${fmt(a)} − ${fmt(b)}`; };
+      if (!mk && D.kind === 'more') { const l = main(); if (z.eq && !RR.some(r => r.l === l) && !last) RR.push(D.multi ? { l: `? − ?`, r: '?' } : { l, r: '?', no: z.eq === 'l' }); }
+      if (last && RR.length) { const e = RR[RR.length - 1]; if (e.r === '?') e.r = fmt(D.ans); }
+      const eqs = !mk && D.kind !== 'draw' && (RA.length || D.kind !== 'read');
+      const cw = g.ch.w * k, showT = tt && !mk && D.kind === 'draw', TW = showT ? tt.w * kt + 24 : 0, X = v => 6 + TW + (v - g.ch.x) * k, Y = v => top + (v - g.ch.y) * k, vp = v => V ? Y(g.base + g.pp * v) : X(g.base + g.pp * v), CH = top + 300;
+      let s = '', late = ''; const G = gkTour();
+      if (showT) s += `<g transform="translate(6 ${top}) scale(${kt.toFixed(4)}) translate(${-tt.x} ${-tt.y})">${tt.html}</g>`;
+      const tb = r => [6 + (r.x - tt.x) * kt, top + (r.y - tt.y) * kt, r.w * kt, r.h * kt];
+      s += `<g transform="translate(${(6 + TW).toFixed(1)} ${top}) scale(${k.toFixed(4)}) translate(${-g.ch.x} ${-g.ch.y})">${g.ch.html}</g>`;
+      const tB = t => { const w = t.s.length * t.fz * .6 * k, h = t.fz * k, x = X(t.x), y = Y(t.y) - h * .36; return [t.an === 'end' ? x - w : t.an === 'middle' ? x - w / 2 : x, y - h / 2 - 3, w, h + 6]; };
+      const barB = q => { const r = barR(q); return [X(r.x), Y(r.y), r.w * k, r.h * k]; }, seen = q => q && q.length;
+      const ax = V ? X(g.ax) : Y(g.ax), cx = q => { const b = barB(q); return V ? b[0] + b[2] / 2 : b[1] + b[3] / 2; };
+      const legB = i => { const l = C.series[i], b = tB(l.t); return [X(l.r.x) - 5, Math.min(b[1], Y(l.r.y)) - 4, b[0] + b[2] - X(l.r.x) + 12, Math.max(b[3], l.r.h * k) + 10]; }, sis = C.series ? [...new Set(D.kind === 'draw' ? [D.si] : ks.map(q => +q.split(':')[1]))] : [];
+      if (z.key) sis.forEach(i => { s += gkRing(legB(i), 0); if (z.tour.includes('key')) s += G(legB(i)); });
+      if (seen(z.ring)) kz.forEach(q => { const b = barB(q); s += gkRing(b, 3, GOLD, 4.5); }); const rcs = seen(z.ring) ? [...new Set(kz.map(q => +q.split(':')[0]))] : [];
+      rcs.forEach(ci => { s += gkRing(tB(C.cats[ci].t), 3, GOLD, 3.4); });
+      // cubes on the bars, then side by side or all together in the panel
+      let PW = 0; const NC = q => Math.round(bv(q) / u), square = (q, i) => { const b = barB(q), w = Math.min(c, V ? b[2] : b[3]), m = cx(q); return V ? [m - w / 2, vp((i + 1) * u) + (c - w) / 2, w] : [vp(i * u) + (c - w) / 2, m - w / 2, w]; }, cs = kz.length ? square(kz[0], 0)[2] : c;
+      if (mk && D.kind !== 'draw' && D.kind !== 'read') { const px = 6 + cw + 30 + (D.kind === 'more' ? Math.max(0, (Math.max(...D.nm.map(l => l.length)) * 10 - cs) / 2 - 10) : 0), per = cs > 20 ? 5 : 10, sides = D.kind === 'more' ? [D.A, D.B] : null;
+        PW = sides ? (D.multi && V ? 2 * (cs * Math.max(D.A.length, D.B.length)) + 90 : V ? 2 * cs + 90 : 0) : per * (cs + 4) + 84;
+        const PH = V || !sides ? 0 : 0; 
+        if (!z.pan) kz.forEach(q => { for (let i = 0; i < NC(q); i++) { const a = square(q, i); s += gkSq(a[0], a[1], a[2], bcl(q)); } });
+        else if (sides) { const base = V ? vp(0) : Y(g.ch.y + g.ch.h) + 0, n0 = Math.min(...sides.map(K => K.reduce((a, q) => a + NC(q), 0)));
+          sides.forEach((K, si) => { let i = 0; const x0 = px + si * (Math.max(cs + 48, ...D.nm.map(l => l.length * 10 + 12))), tot = K.reduce((a, q) => a + NC(q), 0), hh = Math.min(cs, (CH - 60) / Math.max(...sides.map(L => L.reduce((a, q) => a + NC(q), 0)))); void base;
+            K.forEach(q => { for (let e = 0; e < NC(q); e++, i++) { const y = vp(0) - (i + 1) * hh; s += gkSq(x0, V ? y : CH - 40 - (i + 1) * hh, hh, bcl(q)); if (i >= n0) { const yy = V ? y : CH - 40 - (i + 1) * hh, b = [x0 - 1, yy, hh + 2, hh]; late += G(b, txt((x0 + hh + 18).toFixed(1), (yy + hh / 2 + 1).toFixed(1), i === tot - 1 ? '?' : fmt((i - n0 + 1) * u), { size: Math.min(22, hh * .95), w: 800, fill: i === tot - 1 ? GK_ASK : INK })); } } });
+            s += txt((x0 + hh / 2).toFixed(1), ((V ? vp(0) : CH - 40) + 20).toFixed(1), D.nm[si], { size: 18 }); });
+          PW = Math.max(PW, 2 * Math.max(cs + 48, ...D.nm.map(l => l.length * 10 + 12)) + 70); }
+        else { let i = 0; const cq = cs + 3.6; const tot = kz.reduce((a, q) => a + NC(q), 0), y0 = top + 20; kz.forEach(q => { for (let e = 0; e < NC(q); e++, i++) s += gkSq(px + (i % per) * cq, y0 + Math.floor(i / per) * (cq + 3), cq, bcl(q)); });
+          for (let r = 0; r * per < tot; r++) { const m = Math.min(per, tot - r * per), y = y0 + r * (cq + 3), l = (r + 1) * per >= tot; late += G([px - 2, y - 1, m * cq + 4, cq + 2], txt((px + m * cq + 12).toFixed(1), (y + cq / 2 + 1).toFixed(1), l ? '?' : fmt((r + 1) * per * u), { size: Math.min(24, Math.max(18, cq * .9)), w: 800, anchor: 'start', fill: l ? GK_ASK : INK })); } } }
+      if (mk && D.kind === 'read' && z.cub) { const q = kz[0], n = NC(q); for (let i = 0; i < n; i++) { const a = square(q, i); s += gkSq(a[0], a[1], a[2], '#fff'); if (z.tour.includes('cubes')) { const v = i === n - 1 ? '?' : fmt((i + 1) * u), b = barB(q), f = Math.min(22, c * .92), o = { size: f, w: 800, fill: v === '?' ? GK_ASK : INK }; late += G([a[0] - 1, a[1] - 1, a[2] + 2, a[2] + 2], V ? txt((b[0] + b[2] + 6).toFixed(1), (a[1] + a[2] / 2 + 1).toFixed(1), v, Object.assign(o, { anchor: 'start' })).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="4" ') : txt((a[0] + a[2] / 2).toFixed(1), (b[1] + b[3] / 2 + 1).toFixed(1), v, o)); } } }
+      if (z.tour.includes('bars')) kz.forEach(q => { const b = barB(q); late += G([b[0] - 2, b[1] - 2, b[2] + 4, b[3] + 4]); });
+      // the scale
+      const lb = v => C.lt.find(l => l.v === v), sg = V ? Math.abs(vp(C.d) - vp(0)) : 999, lbB = v => { const b = tB(lb(v).t), h = Math.min(b[3], sg - 5); return [b[0], b[1] + (b[3] - h) / 2, b[2], h]; };
+      if (z.tour.includes('scale')) C.lt.forEach(l => { late += G(lbB(l.v)); });
+      const tick = v => V ? `<path d="M${(ax - 12).toFixed(1)} ${vp(v).toFixed(1)}H${(ax + 12).toFixed(1)}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round" fill="none"/>` : `<path d="M${vp(v).toFixed(1)} ${(ax - 12).toFixed(1)}V${(ax + 12).toFixed(1)}" stroke="${GOLD}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+      const lo = v => Math.floor(v / C.d) * C.d, onS = v => v % C.d === 0;
+      const plus = v => { const a = vp(lo(v)), b = vp(v), m = `+${fmt(v - lo(v))}`; return V ? `<path d="M${(ax + 6).toFixed(1)} ${a.toFixed(1)}Q${(ax + 26).toFixed(1)} ${((a + b) / 2).toFixed(1)} ${(ax + 6).toFixed(1)} ${b.toFixed(1)}" fill="none" stroke="${RED}" stroke-width="3.4" marker-end="url(#gkAr)"/>` + gkBox(ax + 44, (a + b) / 2 + 9, m, RED, 19) : `<path d="M${a.toFixed(1)} ${(ax - 6).toFixed(1)}Q${((a + b) / 2).toFixed(1)} ${(ax - 26).toFixed(1)} ${b.toFixed(1)} ${(ax - 6).toFixed(1)}" fill="none" stroke="${RED}" stroke-width="3.4" marker-end="url(#gkAr)"/>` + gkBox((a + b) / 2, ax - 42, m, RED, 19); };
+      if (D.kind !== 'draw') {
+        if (z.look && !mk) kz.forEach(q => { const b = barB(q); late += V ? `<path d="M${(b[0] + 2).toFixed(1)} ${b[1].toFixed(1)}H${(ax + 2).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` : `<path d="M${(b[0] + b[2]).toFixed(1)} ${(b[1] + b[3]).toFixed(1)}V${(ax - 2).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; });
+        if (z.half && kz.length === 1) { const v = bv(kz[0]); if (!onS(v)) { [lo(v), lo(v) + C.d].forEach(w => { late += gkRing(lbB(w), 2, GOLD, 3.4); }); if (z.half > 1) late += plus(v); } }
+        if (z.look && !mk) kz.forEach((q, i) => { const b = barB(q), v = z.val && (D.kind !== 'read' || z.fin) ? fmt(bv(q)) : '?', w = Math.max(38, v.length * 24 * .62 + 16), si = +q.split(':')[1], sh = nS > 1 && kz.length > 1 && kz.some(o => o !== q && o.split(':')[0] === q.split(':')[0]) ? (si - (nS - 1) / 2) * Math.max(0, w + 4 - b[2]) : 0, col = z.fin && D.kind === 'read' ? BLUE : INK, x = V ? b[0] + b[2] / 2 + sh : b[0] + b[2] + 14 + w / 2, y = V ? b[1] - 25 : b[1] + b[3] / 2, h = gkBox(x, y, v, v === '?' ? null : col, 24);
+          late += z.tour.includes('ask') && D.kind === 'read' ? h + G([x - w / 2 - 2, y - 20, w + 4, 40]) : h; });
+        if (z.ext && D.kind === 'more' && !D.multi && !mk) { const [a, b] = D.va > D.vb ? [D.A[0], D.B[0]] : [D.B[0], D.A[0]], A = barB(a), B = barB(b), e = V ? B[1] : B[0] + B[2]; late += V ? gkXtra([A[0], A[1], A[2], e - A[1]]) + `<path d="M${Math.min(A[0], B[0]).toFixed(1)} ${e.toFixed(1)}H${Math.max(A[0] + A[2], B[0] + B[2]).toFixed(1)}" fill="none" stroke="${GK_ASK}" stroke-width="3.4"/>` : gkXtra([e, A[1], A[0] + A[2] - e, A[3]]) + `<path d="M${e.toFixed(1)} ${Math.min(A[1], B[1]).toFixed(1)}V${Math.max(A[1] + A[3], B[1] + B[3]).toFixed(1)}" fill="none" stroke="${GK_ASK}" stroke-width="3.4"/>`;
+          const hh = V ? e - A[1] : A[0] + A[2] - e, f = Math.max(13, Math.min(22, hh * .56)); late += gkBox(V ? A[0] + A[2] / 2 : (e + A[0] + A[2]) / 2, V ? (e + A[1]) / 2 : A[1] + A[3] / 2, z.fin ? fmt(D.ans) : '?', z.fin ? BLUE : null, f); }
+      } else {
+        const bs = i => { const x = D.want[i], q = x.q, a = vp(0), b = vp(x.v), w = g.bw * k, m = V ? X(x.c) : Y(x.c); void q; return V ? [m - w / 2, b, w, a - b] : [a, m - w / 2, b - a, w]; }, ST = z.std || [], tw = i => D.want[i], cc = Math.min(c, bwid), n = i => Math.round(D.want[i].v / u), nw = D.want.length;
+        if (seen(z.slot)) z.slot.forEach(i => { s += gkRing(tB(C.cats[tw(i).ci].t), 3, GOLD, 3.4); });
+        if (mk) {   // the towers stand on their names; one goes next to the scale, then each one shows where its bar stops
+          D.want.forEach((x, i) => { const on = ST.includes(i), b = bs(i), by = ST.length === 1 && on && nw > 1 || nw === 1 && on, m = V ? (by ? ax + 5 + cc / 2 : b[0] + b[2] / 2) : (by ? Y(g.ax) - 5 - cc / 2 : b[1] + b[3] / 2); for (let e = 0; e < n(i); e++) s += V ? gkSq(m - cc / 2, vp((e + 1) * u) + (c - cc) / 2, cc, x.col) : gkSq(vp(e * u) + (c - cc) / 2, m - cc / 2, cc, x.col);
+            if (on) late += V ? `<path d="M${(m + cc / 2).toFixed(1)} ${vp(x.v).toFixed(1)}H${(ax - 4).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` : `<path d="M${vp(x.v).toFixed(1)} ${(m - cc / 2).toFixed(1)}V${(ax + 4).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; }); }
+        else {
+          if (z.tour.includes('tab')) D.want.forEach(x => { if (x.row) late += G([tb(x.row.r)[0], tb(x.row.r)[1], tb(x.row.r)[2] + tb(x.row.r2)[2], tb(x.row.r)[3]]); });
+          (z.fnd || []).forEach(i => { const v = tw(i).v; if (onS(v)) late += gkRing(lbB(v), 2, GOLD, 3.4); else late += gkRing(lbB(lo(v)), 2, GOLD, 3.4) + gkRing(lbB(lo(v) + C.d), 2, GOLD, 3.4) + tick(v) + (z.fin ? '' : V ? txt((ax + 18).toFixed(1), (vp(v) + 1).toFixed(1), fmt(v), { size: 21, w: 800, anchor: 'start', fill: RED }) : txt(vp(v).toFixed(1), (ax - 24).toFixed(1), fmt(v), { size: 21, w: 800, fill: RED })); });
+          if (!z.fin) (z.go || []).forEach(i => { const b = bs(i), v = tw(i).v, o = onS(v) ? 2 : 48; late += V ? `<path d="M${(ax + o).toFixed(1)} ${vp(v).toFixed(1)}H${(b[0] + b[2] / 2).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><path d="M${b[0].toFixed(1)} ${vp(v).toFixed(1)}H${(b[0] + b[2]).toFixed(1)}" fill="none" stroke="${INK}" stroke-width="4"/>` : `<path d="M${vp(v).toFixed(1)} ${(ax - o).toFixed(1)}V${(b[1] + b[3] / 2).toFixed(1)}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><path d="M${vp(v).toFixed(1)} ${b[1].toFixed(1)}V${(b[1] + b[3]).toFixed(1)}" fill="none" stroke="${INK}" stroke-width="4"/>`; });
+          if (z.dash && !z.fin) D.want.forEach((x, i) => { const b = bs(i); s += `<path d="${V ? `M${b[0].toFixed(1)} ${(b[1] + b[3]).toFixed(1)}V${b[1].toFixed(1)}H${(b[0] + b[2]).toFixed(1)}V${(b[1] + b[3]).toFixed(1)}` : `M${b[0].toFixed(1)} ${b[1].toFixed(1)}H${(b[0] + b[2]).toFixed(1)}V${(b[1] + b[3]).toFixed(1)}H${b[0].toFixed(1)}`}" fill="none" stroke="${INK}" stroke-width="3.4"/>`; });
+          if (z.fin) D.want.forEach((x, i) => { const b = bs(i), w = Math.max(38, fmt(x.v).length * 15 + 16); s += `<rect x="${b[0].toFixed(1)}" y="${b[1].toFixed(1)}" width="${b[2].toFixed(1)}" height="${b[3].toFixed(1)}" fill="${x.col}" stroke="${INK}" stroke-width="2.6"/>`; late += V ? gkBox(b[0] + b[2] / 2, Math.max(20, b[1] - 24), fmt(x.v), BLUE, 23) : gkBox(b[0] + b[2] + 12 + w / 2, b[1] + b[3] / 2, fmt(x.v), BLUE, 23); }); } }
+      const VW = Math.max(6 + TW + cw + PW + 8, 6 + cw + (V ? 0 : (D.kind === 'read' || D.kind === 'more' ? Math.max(0, ...kz.map(q => barB(q)[0] + barB(q)[2] + 70 - 6 - cw)) : 0)) + 8); let VH = CH + 6;
+      if (RR.length && z.tour.includes('ask')) RR[RR.length - 1].tour = true;
+      if (eqs) { const all = RA.length ? RA : [{ l: main(), r: fmt(D.ans) }], pt = gkPut(st === 'see' && D.multi ? all.concat({ l: '? − ?', r: '?' }) : all, RR, VW, CH + 2, zE, z.fin); return svg(Math.ceil(pt.w), Math.ceil(pt.h), gkDefs + s + late + pt.s); }
+      return svg(Math.ceil(VW), Math.ceil(VH), gkDefs + s + late); };
+    return { say, draw }; }
+  // make, see and write all go through the same scene: every step adds what its words say
+  function gkDress(r, R) {
+    if (!r || !R) return r; const go = (st, W, k, last) => { let z = { stage: st, tour: [] }; W = W.map(aswFlat); for (let i = 0; i <= k; i++) z = R.say(z, W[i], !!last && i === k, W, st); return R.draw(z, W, k, !!last, st); };
+    ['make', 'see'].forEach(st => { const W = r[st].map(x => x.text); r[st].forEach((x, i) => { x.pic = () => go(st, W, i); }); });
+    return cuMark(r, (said, now, o) => go('write', o.all, o.k, o.last)); }
+  // ---- the mean: cube towers; the cubes themselves move when the towers are made level. D: {kind mean | total | missing, vs, u, labs, n, mu, unit}
+  function bcRunMean(D) {
+    const u = D.u, n = D.n, mu = D.mu / u, vs = D.vs ? D.vs.map(v => v / u) : null, mx = Math.max(mu, ...(vs || []), D.kind === 'missing' ? D.rest / u : 0), c = Math.min(34, 216 / mx), labs = D.labs, lw = Math.max(c + 34, ...(labs || []).map(l => l.length * 13.5 + 22)), W0 = Math.max(330, n * lw + 30), base = 18 + mx * c, X = i => (W0 - n * lw) / 2 + i * lw + (lw - c) / 2, tot = n * mu, per = 10;
+    const lev = () => { const own = vs.map(v => Math.min(v, mu)), out = own.map((o, i) => Array(o).fill(i)); let q = vs.flatMap((v, i) => Array(Math.max(0, v - mu)).fill(i)); out.forEach(t => { while (t.length < mu) t.push(q.shift()); }); return out; };
+    const say = (z, t, last, W, st) => { const m = Object.assign({}, z, { tour: '' });
+      if (last) { m.fin = true; m.lev = D.kind === 'mean'; m.kn = D.kind === 'missing'; return m; }
+      if (/^Circle/.test(t)) { m.circ = true; m.tour = labs ? 'lab' : 'tw'; } if (/^So write/.test(t)) m.tour = 'ask';
+      if (/^Add (?:all|the)|^Add \d/.test(t)) m.sum = true;
+      if (/^Move cubes/.test(t)) m.mv = true; if (/same height\. Count|^Stop when/.test(t)) { m.lev = true; m.mv = false; m.cnt = true; }
+      if (/There are \d+ [a-z]+\.?/.test(t)) m.tour = 'tw';
+      if (/Divide the total|÷|Share the total/.test(t)) { m.div = true; }
+      if (/^Put all the cubes/.test(t)) m.pool = true;
+      if (/groups of|towers of \d+\. Mult|total is the same/.test(t)) m.tour = 'tw'; if (/Multiply|total of \d+ ×/.test(t)) m.mul = true;
+      if (/^The mean is/.test(t)) m.tour = 'tw';
+      if (/^Take all the cubes|Add the (?:numbers|games) (?:you|we) know/.test(t)) { m.kn = true; m.pool = false; }
+      if (/left over/.test(t)) { m.left = true; }
+      if (/Take that (?:sum )?away/.test(t)) m.sub = true;
+      return m; };
+    const draw = (z, W, j, last, st) => {
+      const mk = st === 'make', RR = mk ? [] : gkRows(W.slice(0, j + 1)); let s = '', late = ''; const G = gkTour(), col = i => BC_TOW[i % BC_TOW.length], sq = (x, y, k) => { s += gkSq(x, y, c, k); };
+      if (!mk) { const sm = st === 'see'; if (sm && z.div && D.kind === 'mean' && !RR.some(r => / ÷ /.test(r.l))) RR.push({ l: `? ÷ ${n}`, r: '?' }); if (sm && z.sub && !RR.some(r => / − /.test(r.l))) RR.push({ l: '? − ?', r: '?' }); if (last && RR.length && RR[RR.length - 1].r === '?') RR[RR.length - 1].r = fmt(D.ans); }
+      const lab = (i, v, blue) => txt((X(i) + c / 2).toFixed(1), base + 24, st === 'see' ? v + '\u200b' : v, { size: 24, w: v === '?' || blue ? 800 : 700, fill: v === '?' ? GK_ASK : blue ? BLUE : INK });
+      if (z.pool) { const cc = Math.min(c, 30); let q = 0; for (let i = 0; i < n; i++) for (let e = 0; e < mu; e++, q++) { s += gkSq(20 + (q % per) * (c + 1), 18 + Math.floor(q / per) * (c + 5), c, col(i)); } void cc; for (let r = 0; r * per < tot; r++) { const m = Math.min(per, tot - r * per), y = 18 + r * (c + 5), l = (r + 1) * per >= tot; late += G([18, y - 2, m * (c + 1) + 3, c + 4], txt((30 + m * (c + 1)).toFixed(1), (y + c / 2 + 1).toFixed(1), l ? '?' : fmt((r + 1) * per * u), { size: 24, w: 800, anchor: 'start', fill: l ? GK_ASK : INK })); } }
+      else { const T = D.kind === 'mean' ? (z.lev ? lev() : vs.map((v, i) => Array(v).fill(i))) : z.kn ? D.known.map(v => Array(v / u).fill(0)).concat([z.fin || z.left || mk ? Array(D.rest / u).fill(0) : []]) : Array(n).fill(0).map((_, i) => Array(mu).fill(D.kind === 'missing' ? 0 : i));
+        const pile = mk && z.kn && !z.left && D.kind === 'missing';
+        T.forEach((t, i) => { const lastT = D.kind === 'missing' && z.kn && i === n - 1; if (lastT && !z.fin && !(z.left && mk) && !pile) { s += `<rect x="${(X(i) - 4).toFixed(1)}" y="${(base - mu * c).toFixed(1)}" width="${(c + 8).toFixed(1)}" height="${(mu * c).toFixed(1)}" rx="4" fill="#FFF8E1" stroke="${GK_ASK}" stroke-width="3" stroke-dasharray="8 5"/>` + txt((X(i) + c / 2).toFixed(1), (base - mu * c / 2).toFixed(1), '?', { size: 30, w: 800, fill: GK_ASK }); }
+          else if (pile && lastT) t.forEach((k, e) => sq(X(i) - c / 2 - 2 + (e % 2) * (c + 3), base - (Math.floor(e / 2) + 1) * (c + 2), col(k)));
+          else t.forEach((k, e) => sq(X(i), base - (e + 1) * c, col(k)));
+          const L = D.kind === 'mean' ? (z.lev ? (z.fin ? D.muLab : z.cnt ? '?' : labs[i]) : labs[i]) : z.kn ? (lastT ? (z.fin ? fmt(D.rest) : '?') : fmt(D.known[i])) : fmt(D.mu); s += lab(i, L, z.fin && (z.lev || lastT)); });
+        s += `<line x1="10" x2="${W0 - 10}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
+        const tB = i => [X(i) - 5, base - Math.max(1, T[i].length) * c - 5, c + 10, Math.max(1, T[i].length) * c + 8], lB = i => [X(i) + c / 2 - Math.max(20, (labs ? labs[i].length : 2) * 7), base + 8, Math.max(40, (labs ? labs[i].length : 2) * 14), 32];
+        if (z.circ && labs && !z.sum && !z.fin) labs.forEach((l, i) => { s += gkRing(lB(i), 0, GOLD, 3.4); });
+        if (z.tour === 'lab' && labs) labs.forEach((l, i) => { late += G(lB(i)); });
+        if (z.tour === 'tw' && !z.fin) T.forEach((t, i) => { if (t.length) late += G(tB(i)); });
+        if (z.mv) { const up = vs.map((v, i) => [i, v - mu]).filter(q => q[1] > 0); up.forEach(([i, d]) => { s += gkRing([X(i), base - vs[i] * c, c, d * c], 3, GOLD, 4); }); }
+        if (z.cnt || z.left) { const i = z.left ? n - 1 : 0, t = T[i]; t.forEach((k, e) => { const v = e === t.length - 1 ? '?' : fmt((e + 1) * u); late += G([X(i) - 2, base - (e + 1) * c - 1, c + 4, c + 2], txt((z.left ? X(i) + c + 6 : X(i) + c + 6).toFixed(1), (base - (e + .5) * c + 1).toFixed(1), v, { size: Math.min(22, c * .8), w: 800, anchor: 'start', fill: v === '?' ? GK_ASK : INK })); }); } }
+      let H = Math.max(base + 42, z.pool ? 30 + Math.ceil(tot / per) * (c + 5) : 0, 18 + mx * c + 42), WW = Math.max(W0, D.kind === 'total' && mk ? 40 + per * (c + 1) + 50 : 0);
+      if (u > 1) { s += txt(WW / 2, H + 10, `1 cube = ${D.unit === 'QR' ? `QR ${fmt(u)}` : `${fmt(u)}${D.unit ? ' ' + D.unit : ''}`}`, { size: 20, w: 600, fill: '#5F6B7A' }); H += 26; }
+      if (z.tour === 'ask' && RR.length) RR[RR.length - 1].tour = true;
+      if (!mk) { const RA = gkRows(W).concat(st === 'see' && D.kind !== 'total' ? [{ l: '? ÷ 0', r: '?' }] : []), pt = gkPut(RA, RR, WW, H, 28, z.fin); return svg(Math.ceil(pt.w), Math.ceil(pt.h), defs + (pt.dx ? `<g transform="translate(${pt.dx.toFixed(1)} 0)">${s + late}</g>` : s + late) + pt.s); }
+      return svg(Math.ceil(WW), Math.ceil(H), defs + s + late); };
+    return { say, draw }; }
   T.push({ id: 'bar-chart', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -28920,7 +29099,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/^(?:The mean|Statistics|Data|Charts?|Bar charts?)(?=[A-Z])/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|Explain|Which|which|choose|Choose|Yes|No|wrong|mistake|correct|right\?|best|key|missing|Complete|Order|order|estimate|Estimate|picture graph|pictogram|tally|line graph|pie)\b|\bsays?\b|\b1\.|[a-d]\)/.test(w)) return null;
-    const ret = (kind, make, see, qk) => quick ? { type: 'bar-chart', kind, make: [], see: gdFill([].concat(qk || see[0])) } : { type: 'bar-chart', kind, make: gdFill(make), see: gdFill(see) };
+    const ret = (kind, make, see, qk, D) => { const r = quick ? { type: 'bar-chart', kind, make: [], see: gdFill([].concat(qk || see[0])) } : { type: 'bar-chart', kind, make: gdFill(make), see: gdFill(see) }; return D ? gkDress(r, D) : r; };
     const DONE = { text: 'So write the number.' }, read2 = L => [{ text: 'Read the story two times.' }, { text: `Circle ${cmdList(L)}.` }];
     const blanks = /=/.test(w);
     /* ---- the mean */
@@ -28942,7 +29121,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = (things ? read2(vs.map(lab)).map(x => Object.assign(x, { pic: T0 })) : []).concat([{ text: `Add all the numbers to find the total: ${sumT}.`, pic: () => bcTowers(vs, Object.assign({ plus: true }, tw)) },
         { text: `There are ${n} ${W}. Share the total equally into ${n} towers. Divide the total by ${n}.`, pic: () => bcTowers(vs, Object.assign({}, tw, { q: true, labs: null })) },
         { text: `So write the mean${unit ? ` in ${unit}` : ''}.` }]);
-      return ret(kind, make, see, [{ text: `Add ${sumT}.`, pic: see[things ? 2 : 0].pic }, { text: `There are ${n} numbers. Divide the total by ${n}.`, pic: see[things ? 3 : 1].pic }]);
+      return ret(kind, make, see, [{ text: `Add ${sumT}.`, pic: see[things ? 2 : 0].pic }, { text: `There are ${n} numbers. Divide the total by ${n}.`, pic: see[things ? 3 : 1].pic }], bcRunMean({ kind: 'mean', vs, u, labs: vs.map(lab), n, mu, muLab: lab(mu), ans: mu, unit }));
     };
     let m = /^(?:Level the towers\. )?(?:Find the mean of|The mean of) ([\d, and]+?)(?:\.| =)(?: (?:Total =|Mean =|÷ \d =|The mean is\.?)\s*)*$/.exec(w);
     if (m) { const L = listOf(m[1]); if (!L || L.unit) return null;
@@ -28957,7 +29136,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const T1 = () => bcTowers(Array(n).fill(mu), { u }), i10 = Array(n).fill(0).map((_, i) => ({ n: mu / u, col: BC_TOW[i % 6] }));
       return ret('mean-total', [{ text: `Build ${n} cube towers, all the same height: ${u === 1 ? `${mu} cubes` : `${mu} in cubes of ${u}`} in each.`, pic: T1 }, { text: 'Put all the cubes together and count them.', pic: () => bcRows([{ parts: i10 }], { wrap: true, u }) }],
         [{ text: `The mean is ${mu}. Make the ${n} numbers level: each one is ${mu}.`, pic: T1 }, { text: `The total is the same as ${n} towers of ${mu}. Multiply: ${n} × ${mu}.` }, DONE],
-        { text: `Make the ${n} numbers level: each one is ${mu}. The total is ${n} groups of ${mu}.`, pic: T1 }); }
+        { text: `Make the ${n} numbers level: each one is ${mu}. The total is ${n} groups of ${mu}.`, pic: T1 }, bcRunMean({ kind: 'total', u, n, mu, ans: n * mu })); }
     m = /^The mean of (\d+) numbers is (\d+)\. (?:Two|2) of the numbers are (\d+) and (\d+)\. Find the third number\.$/.exec(w);
     let mm = null;
     if (m) mm = { n: +m[1], mu: +m[2], known: [+m[3], +m[4]], what: 'the third number' };
@@ -28969,7 +29148,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `The mean is ${mu} for ${n} ${game ? 'games' : 'numbers'}. All ${n} ${game ? 'games' : 'numbers'} make a total of ${n} × ${mu}.`, pic: T1 },
         { text: `Add the numbers you know: ${known.join(' + ')}.`, pic: K1 }, { text: `Take that sum away from the total. What is left is ${mm.what}.` }, { text: `So write ${mm.what}.` }];
       return ret('mean-missing', [{ text: `Build ${n} cube towers of ${mu}: the mean makes them level.`, pic: T1 }, { text: `Take all the cubes. Make towers of ${cmdList(known.map(String))}.`, pic: K1 }, { text: 'Use the cubes left over to make the last tower. Count its cubes.' }],
-        game ? read2([String(mu), `${n} games`, ...known.map(String)]).map(x => Object.assign(x, { pic: T1 })).concat(see) : see, { text: `The total is ${n} × ${mu}. Take away ${known.join(' + ')}.`, pic: T1 }); }
+        game ? read2([String(mu), `${n} games`, ...known.map(String)]).map(x => Object.assign(x, { pic: T1 })).concat(see) : see, { text: `The total is ${n} × ${mu}. Take away ${known.join(' + ')}.`, pic: T1 }, bcRunMean({ kind: 'missing', u, n, mu, known, rest, ans: rest })); }
     if (/\bmean\b|\baverage\b/.test(w)) return null;
     /* ---- the card's bar chart */
     const C = bcRead(ctx.el); if (!C) return null;
@@ -29012,6 +29191,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const L = x => C.cats[x.ci].lab, sn = series ? `${series[si].name} ` : '', V = C.dir === 'v', lo = x => Math.floor(x.v / C.d) * C.d;
       const x0v = x => `${x.v / u} cube${x.v / u === 1 ? '' : 's'}`, each = u === 1 ? '' : ` Each cube is ${fmt(u)}.`, col = x => series ? series[si].col : bcCol(L(x), x.ci), one = want.length === 1;
       const ts = want.some(x => x.tab) ? want.map(x => C.table.rows.findIndex(r => r.lab.toLowerCase() === L(x).toLowerCase())) : [], S0 = want.map(x => x.ci), key = series ? { keyRing: [si] } : {};
+      const oth = series ? C.cats.flatMap(c => c.bars.map(b => ({ d: b.c - c.p, si: b.si }))) : [], bw0 = C.g.bw, cOf = x => { const c = C.cats[x.ci], b = c.bars.find(b => b.si !== si); return !series ? c.p : b ? b.c + (si - b.si) * bw0 * (oth.length && Math.abs(oth[0].d) > bw0 * .5 ? Math.abs(oth[0].d) * 2 / bw0 : 1) : c.p + (si - (series.length - 1) / 2) * bw0; };
+      const DR = bcRun(C, { kind: 'draw', u, si, want: want.map(x => ({ ci: x.ci, si, v: x.v, q: `${x.ci}:${si}`, lab: L(x), col: col(x), c: cOf(x), row: x.tab ? C.table.rows.find(r => r.lab.toLowerCase() === L(x).toLowerCase()) : null })) });
       const mk = [{ text: one ? `Build a tower of ${x0v(want[0])} for ${L(want[0])}.${each}` : `Build a cube tower for each ${sn}bar: ${cmdList(want.map(x => `${x0v(x)} for ${L(x)}`))}.${each}`, pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L), cols: want.map(col) }) },
         { text: `Stand ${one ? 'the tower' : `the ${L(want[0])} tower`} next to the scale. The top of the tower shows where the bar stops.`, pic: () => bcChart(C, Object.assign({ stand: { v: want[0].v, col: col(want[0]) }, u, slot: [want[0].ci] }, key)) }];
       if (!one) mk.push({ text: 'Do the same with each tower.', pic: () => bcTowers(want.map(x => x.v), { u, labs: want.map(L), cols: want.map(col) }) });
@@ -29021,12 +29202,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const see = [s1, H ? { text: `${fmt(x.v)} is not a number on the scale. It is halfway between ${fmt(lo(x))} and ${fmt(lo(x) + C.d)}.`, pic: () => bcChart(C, { slot: S0, sRing: [lo(x), lo(x) + C.d], sTick: [x.v] }) } : { text: `Find ${fmt(x.v)} on the scale.`, pic: () => bcChart(C, { slot: S0, sRing: [x.v] }) },
           { text: `Go ${V ? 'across' : 'up'} to the place for the ${lab} bar. The ${V ? 'top' : 'end'} of the bar goes here.`, pic: () => bcChart(C, { slot: S0, sRing: H ? [lo(x), lo(x) + C.d] : [x.v], sTick: H ? [x.v] : [], go: [{ ci: x.ci, v: x.v }] }) },
           { text: `So draw the ${lab} bar${blankS ? ' and write where it stops' : ''}.` }];
-        return ret('draw', mk, see, { text: `${dS} Find ${fmt(x.v)} on the scale for the ${lab} bar.`, pic: see[1].pic }); }
+        return ret('draw', mk, see, { text: `${dS} Find ${fmt(x.v)} on the scale for the ${lab} bar.`, pic: see[1].pic }, DR); }
       const anyHalf = want.some(half), sR = [...new Set(want.filter(x => !half(x)).map(x => x.v))], sT = want.filter(half).map(x => x.v);
       const s1 = { text: `${ts.length ? 'Read the table' : 'Read the numbers'}: ${cmdList(want.map(x => `${L(x)} ${fmt(x.v)}`))}. ${dS}`, pic: () => bcChart(C, Object.assign({ slot: S0, tab: ts }, key)) };
       const go = () => bcChart(C, Object.assign({ slot: S0, tab: ts, sRing: sR, sTick: sT, go: want.map(x => ({ ci: x.ci, si, v: x.v })) }, key));
       return ret('draw', mk, k0.concat([s1, { text: `Find each number on the scale.${anyHalf ? ` ${cmdList(want.filter(half).map(x => `${fmt(x.v)} is halfway between ${fmt(lo(x))} and ${fmt(lo(x) + C.d)}`))}.` : ''}`, pic: () => bcChart(C, Object.assign({ slot: S0, tab: ts, sRing: sR, sTick: sT }, key)) },
-        { text: `Go ${V ? 'across' : 'up'} from each number to the place for its bar. The ${V ? 'top' : 'end'} of the bar goes there.`, pic: go }, { text: `So draw each ${sn}bar${blankS ? ' and write where the bars stop' : ''}.` }]), s1);
+        { text: `Go ${V ? 'across' : 'up'} from each number to the place for its bar. The ${V ? 'top' : 'end'} of the bar goes there.`, pic: go }, { text: `So draw each ${sn}bar${blankS ? ' and write where the bars stop' : ''}.` }]), s1, DR);
     }
     /* ---- reading bars: one question sentence, unit words after it */
     const qi = S2.findIndex(s => /^(Find|How many|Read)\b/.test(s)); if (qi !== 0) return null;
@@ -29104,7 +29285,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else { const sideName = K => cmdList([...new Set(K.map(k => lab(+k.split(':')[0])))]), sideTxt = K => K.length > 1 ? K.map(k => fmt(bVal(k))).join(' + ') : fmt(bVal(K[0]));
         see = [s1, { text: `${look(2)}: ${cmdList(readTxt(ks))}.`, pic: rv },
           { text: `Add the bars on each side. ${Cap(sideName(A))}: ${sideTxt(A)}. ${Cap(sideName(B))}: ${sideTxt(B)}.` }, { text: 'Subtract the smaller total from the bigger total.' }, DONE]; }
-      return ret(multi ? 'more-total' : 'more', make, key.concat(see), { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${look(2)}. Then subtract.`, pic: rd });
+      return ret(multi ? 'more-total' : 'more', make, key.concat(see), { text: `Find ${multi ? findTxt(ks) : `the ${bName(ks[0])} and the ${bName(ks[1])}`}. ${look(2)}. Then subtract.`, pic: rd }, bcRun(C, { kind: 'more', u: towers(ks), ks, A, B, va, vb, big: Math.max(va, vb), sm: Math.min(va, vb), ans: Math.abs(va - vb), multi, nm: [side(A), side(B)] }));
     }
     if (allW || (hits.length >= 2 && /\band\b/.test(ql))) {
       let ks;
@@ -29120,7 +29301,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const val = {}; kz.forEach(k => { val[k] = fmt(bVal(k)); });
       if (blanks) return null;
       return ret('total', make, keyStep([...new Set(ks.map(k => +k.split(':')[1]))]).concat([s1, { text: `${look(2)}: ${cmdList(readTxt(kz))}.${sideNote(kz)}`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz, val }, kr)) },
-        { text: `Add: ${vs.map(fmt).join(' + ')}.` }, DONE]), { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${look(2)}. Then add.`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz }, kr)) });
+        { text: `Add: ${vs.map(fmt).join(' + ')}.` }, DONE]), { text: `${all ? 'Look at every bar.' : `Find ${findTxt(ks)}.`} ${look(2)}. Then add.`, pic: () => bcChart(C, Object.assign({ ring: rg, read: kz }, kr)) }, bcRun(C, { kind: 'total', u: towers(kz), ks, ans: vs.reduce((a, b) => a + b, 0) }));
     }
     // one bar
     let k = null;
@@ -29145,7 +29326,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const end = C.dir === 'v' ? 'top' : 'end';
     const s2 = { text: `${look(1)}. ${b.half ? `The ${end} is halfway between 2 numbers. Halfway is ${fmt(C.d / 2)} more than the number ${C.dir === 'v' ? 'below' : 'before'}.` : `The ${end} is right on a number. Read it.`}`, pic: () => bcChart(C, Object.assign({ ring: [k], read: [k] }, kr)) };
     return ret('read', [{ text: `${MK[0]} the ${BN}. Each cube is ${fmt(u)}.`, pic: () => bcChart(C, { cubes: [k], u, ring: [k] }) }, { text: u === 1 ? 'Count the cubes.' : `Count the cubes in ${fmt(u)}s.`, pic: () => V0 ? bcTowers([b.v], { u, labs: [kLab(k)], cols: [b.col] }) : bcRows([{ lab: kLab(k), parts: [{ n: b.v / u, col: b.col }] }], { u }) }],
-      keyStep([ks0]).concat([s1, s2, { text: so }]), { text: `Find the ${BN}. ${look(1)}. ${dS}${b.half ? ` The ${end} is halfway between 2 numbers.` : ''}`, pic: s2.pic });
+      keyStep([ks0]).concat([s1, s2, { text: so }]), { text: `Find the ${BN}. ${look(1)}. ${dS}${b.half ? ` The ${end} is halfway between 2 numbers.` : ''}`, pic: s2.pic }, bcRun(C, { kind: 'read', u, ks: [k], ans: b.v }));
   } });
 
   /* ---------------------------------------------------------------- line-graph: read line graphs (G3, G4, G5)
