@@ -129,7 +129,7 @@
     const bl = x.match(/find the bonds to (\d+)\. start at (\d+) \+ 0/i);
     if (bl && !ten && +bl[1] === w && +bl[2] === w && a === w && !b && w > 3) {
       const at = k => AT((p, i) => i < w - k ? 1 : 2); [0, 1, 2, 3].forEach(k => S.push(st0({ say: k === 0 ? `Start with ${sO(w)} and ${sG(0)}. The whole is ${sY(w)}.` : k < 3 ? `Move ${bd(1)}: ${sO(w - k)} and ${sG(k)}. Still ${w}.` : `Move ${bd(1)} again: ${sO(w - 3)} and ${sA(3)}. The missing numbers are ${sA(1)}, ${sA(2)}, ${sA(3)}.` + Q.end('One part goes down 1. The other part goes up 1. The whole stays the same.', `One part ${bd('down')}, the other part ${bd('up')}.`), loc: at(k), box: { w, a: w - k, b: k }, ans: k === 3 ? ['b'] : [] })));
-      return done(d => [1, 2, 3].map(k => G(w - k) + pl + A(k, d)).join('<span class="eq-w">&nbsp;</span>'));
+      return done(d => '<span class="eq-w">Missing:</span>' + [1, 2, 3].map(k => A(k, d)).join(' '));
     }
     const mt = x.match(/(\d+) \+ (\d+) (?:=|is the same as) 10 \+/);
     if (mt && !ten && +mt[1] === a && +mt[2] === b && w > 10 && a < 10) {

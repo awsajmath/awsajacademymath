@@ -68,8 +68,8 @@
       const partOf = (ri, i, r, p, o) => { const ch = r.c[i] || 'w', f = COLS[ch] || COLS.w;
         return `<g data-id="p${ri}_${i}" data-on="${ch}"><path d="${p.path}" fill="${f[0]}" stroke="${o.thin ? 'none' : TC.k}" stroke-width="${o.sw}" stroke-linejoin="round"/>${ch === 'x' ? cross(p, o.bar) : ''}</g>`; };
       const ptxt = (ri, i, r, p, w, h, fs0) => { const t = r.pt && r.pt[i]; if (t == null || t === '') return ''; const lt = r.pt.reduce((a, b) => (b && width(b, 20) > width(a, 20) ? b : a), t), fs = fitF(r.uq ? t : lt, w * (/^\d+$/.test(lt) ? 0.74 : 0.86), Math.min(fs0, hasF(t) ? h * 0.36 : h * 0.62), 9); return fs < 13 ? '' : rich(p.c[0], p.c[1], t, fs, r.pc || 'k', 'middle', `t${ri}_${i}`); };
-      if (D.turns) { const m = D.turns.length, F2 = F * 1.05, lw = Math.max(...D.turns.flatMap(t => [t.lab[1], t.lab[3]]).map(t => width(t || '', F2))), R0 = Math.min((HH - 2 * F2 * 1.5 - 44) / 2, (W / m - 2 * lw - (lw ? 84 : 60)) / 2, 260);
-        D.turns.forEach((t, i) => { g += turnPic(t, i, W * (i + 0.5) / m, pad + HH / 2, R0, F2); }); }
+      if (D.turns) { const m = D.turns.length, sm = HH < 260 || W / m < 260, F2 = sm ? clamp(HH * 0.13, 15, F * 1.05) : F * 1.05, lw = Math.max(...D.turns.flatMap(t => [t.lab[1], t.lab[3]]).map(t => width(t || '', F2))), R0 = sm ? Math.max(24, Math.min((HH - 2 * F2 * 1.15 - 28) / 2, (W / m - 2 * lw - 44) / 2)) : Math.min((HH - 2 * F2 * 1.5 - 44) / 2, (W / m - 2 * lw - (lw ? 84 : 60)) / 2, 260);      // a small room: smaller words and arrows, so the circle stays big
+        D.turns.forEach((t, i) => { g += turnPic(t, i, W * (i + 0.5) / m, pad + HH / 2, R0, F2, sm); }); }
       else if (rep === 'bar') {
         const Ls = R.map(r => r.lab).concat(L0.labs).filter(Boolean), Rs = R.map(r => r.val).concat(L0.vals).filter(Boolean), lf = F * 1.05;
         const lw = Ls.length ? clamp(Math.max(...Ls.map(s => width(s, lf))) + 30, 70, W * 0.26) : pad, rw = Math.max(Rs.length ? clamp(Math.max(...Rs.map(s => width(s, lf))) + 30, 70, W * 0.3) : 0, D.rr ? W * D.rr : pad);
@@ -175,16 +175,16 @@
     /* a turn on a circle cut into 4 quarters (22 Dec): the start arrow, the quarters it turns through (numbered), the curved
        arrow round the outside, and at the end the arrow after the turn. T: { st (0 up, 1 right, 2 down, 3 left), q, cw, fin,
        lab: the 4 words round the circle, st2: a second turn from the same start }; two circles: D.turns */
-    function turnPic(T, ti, cx, cy, R, F) {
+    function turnPic(T, ti, cx, cy, R, F, sm) {
       let g = ''; const P = (h, r) => [cx + r * Math.sin(h * Math.PI / 2), cy - r * Math.cos(h * Math.PI / 2)], dir = T.cw ? 1 : -1, f = T.c || 'o', arc = (h0, h1, r) => { const a = P(h0, r), b = P(h1, r), big = Math.abs(h1 - h0) > 2 ? 1 : 0; return `${big && Math.abs(h1 - h0) > 3.9 ? `A${f1(r)} ${f1(r)} 0 0 ${h1 > h0 ? 1 : 0} ${P((h0 + h1) / 2, r).map(f1).join(' ')}` : ''}A${f1(r)} ${f1(r)} 0 ${big && Math.abs(h1 - h0) <= 3.9 ? 1 : 0} ${h1 > h0 ? 1 : 0} ${b.map(f1).join(' ')}`; };
       for (let i = 0; i < 4; i++) { const h0 = T.st + dir * i, on = i < T.q; g += `<g data-id="p${ti}_${i}" data-on="${on ? f : 'w'}"><path d="M${f1(cx)} ${f1(cy)}L${P(h0, R).map(f1).join(' ')}${arc(h0, h0 + dir, R)}Z" fill="${COLS[on ? f : 'w'][0]}" stroke="${TC.k}" stroke-width="3" stroke-linejoin="round"/></g>`; }
       g += `<circle data-id="e${ti}_0" cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(R)}" fill="none" stroke="${TC.k}" stroke-width="5"/>`;
-      const arrow = (h, col, id, dash) => { const u = [Math.sin(h * Math.PI / 2), -Math.cos(h * Math.PI / 2)], v = [-u[1], u[0]], L = R * 0.9, hd = clamp(R * 0.2, 16, 40), b = [cx + u[0] * (L - hd), cy + u[1] * (L - hd)], sw = clamp(R * 0.075, 7, 15); return `<g data-id="${id}"><path d="M${f1(cx)} ${f1(cy)}L${b.map(f1).join(' ')}" stroke="${col}" stroke-width="${f1(sw)}" stroke-linecap="round" fill="none"${dash ? ` stroke-dasharray="${f1(sw * 0.9)} ${f1(sw * 1.5)}"` : ''}/><path d="M${f1(cx + u[0] * L)} ${f1(cy + u[1] * L)}L${f1(b[0] + v[0] * hd * 0.72)} ${f1(b[1] + v[1] * hd * 0.72)}L${f1(b[0] - v[0] * hd * 0.72)} ${f1(b[1] - v[1] * hd * 0.72)}Z" fill="${dash ? '#fff' : col}" stroke="${col}" stroke-width="${dash ? 4 : 1}" stroke-linejoin="round"/></g>`; };
-      if (T.q) { const h1 = T.st + dir * (T.q - 0.09), r = R + 13, b = P(h1, r), t = (h1 * 90 + (T.cw ? 90 : -90)) * Math.PI / 180, u = [Math.sin(t), -Math.cos(t)], v = [-u[1], u[0]], hd = 15;
-        g += `<path data-id="c${ti}_turnn" d="M${P(T.st + dir * 0.03, r).map(f1).join(' ')}${arc(T.st + dir * 0.03, h1, r)}" fill="none" stroke="${TC[f]}" stroke-width="7" stroke-linecap="round"/><path data-id="bo${ti}" d="M${f1(b[0] + u[0] * hd)} ${f1(b[1] + u[1] * hd)}L${f1(b[0] + v[0] * hd)} ${f1(b[1] + v[1] * hd)}L${f1(b[0] - v[0] * hd)} ${f1(b[1] - v[1] * hd)}Z" fill="${TC[f]}" stroke="${TC[f]}" stroke-width="3" stroke-linejoin="round"/>`;
+      const arrow = (h, col, id, dash) => { const u = [Math.sin(h * Math.PI / 2), -Math.cos(h * Math.PI / 2)], v = [-u[1], u[0]], L = R * 0.9, hd = clamp(R * (sm ? 0.26 : 0.2), sm ? 9 : 16, 40), b = [cx + u[0] * (L - hd), cy + u[1] * (L - hd)], sw = clamp(R * 0.075, sm ? 4 : 7, 15); return `<g data-id="${id}"><path d="M${f1(cx)} ${f1(cy)}L${b.map(f1).join(' ')}" stroke="${col}" stroke-width="${f1(sw)}" stroke-linecap="round" fill="none"${dash ? ` stroke-dasharray="${f1(sw * 0.9)} ${f1(sw * 1.5)}"` : ''}/><path d="M${f1(cx + u[0] * L)} ${f1(cy + u[1] * L)}L${f1(b[0] + v[0] * hd * 0.72)} ${f1(b[1] + v[1] * hd * 0.72)}L${f1(b[0] - v[0] * hd * 0.72)} ${f1(b[1] - v[1] * hd * 0.72)}Z" fill="${dash ? '#fff' : col}" stroke="${col}" stroke-width="${dash ? (sm ? 2.5 : 4) : 1}" stroke-linejoin="round"/></g>`; };
+      if (T.q) { const h1 = T.st + dir * (T.q - 0.09), r = R + (sm ? 8 : 13), b = P(h1, r), t = (h1 * 90 + (T.cw ? 90 : -90)) * Math.PI / 180, u = [Math.sin(t), -Math.cos(t)], v = [-u[1], u[0]], hd = sm ? 8 : 15;
+        g += `<path data-id="c${ti}_turnn" d="M${P(T.st + dir * 0.03, r).map(f1).join(' ')}${arc(T.st + dir * 0.03, h1, r)}" fill="none" stroke="${TC[f]}" stroke-width="${sm ? 4 : 7}" stroke-linecap="round"/><path data-id="bo${ti}" d="M${f1(b[0] + u[0] * hd)} ${f1(b[1] + u[1] * hd)}L${f1(b[0] + v[0] * hd)} ${f1(b[1] + v[1] * hd)}L${f1(b[0] - v[0] * hd)} ${f1(b[1] - v[1] * hd)}Z" fill="${TC[f]}" stroke="${TC[f]}" stroke-width="3" stroke-linejoin="round"/>`;
         for (let i = 0; i < T.q; i++) { const c = P(T.st + dir * (i + 0.5), R * 0.62); g += txt(c[0], c[1], String(i + 1), Math.min(F * 1.3, R * 0.3), 'k', 'middle', `t${ti}_${i}`); } }
-      g += arrow(T.st, T.q ? '#5B5148' : TC.k, `d${ti}`, !!T.q) + (T.fin ? arrow(T.st + dir * T.q, TC.a, `v${ti}`) : '') + `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(clamp(R * 0.06, 7, 12))}" fill="${TC.k}"/>`;
-      const at = !T.lab[0] ? -1 : (((T.st + dir * T.q) % 4) + 4) % 4; (T.lab || []).forEach((t, h) => { if (!t) return; const p = P(h, R + 32), hit = T.fin && h === at; g += txt(p[0], p[1] + (h === 0 ? -F * 0.35 : h === 2 ? F * 0.4 : 0), t, F, hit ? 'a' : h === (T.st % 4) || at < 0 ? 'k' : 'm', h === 1 ? 'start' : h === 3 ? 'end' : 'middle', `${hit ? 'v' : 'l'}${ti}${h + 1}`); });
+      g += arrow(T.st, T.q ? '#5B5148' : TC.k, `d${ti}`, !!T.q) + (T.fin ? arrow(T.st + dir * T.q, TC.a, `v${ti}`) : '') + `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(clamp(R * 0.06, sm ? 4 : 7, 12))}" fill="${TC.k}"/>`;
+      const at = !T.lab[0] ? -1 : (((T.st + dir * T.q) % 4) + 4) % 4; (T.lab || []).forEach((t, h) => { if (!t) return; const p = P(h, R + (sm ? 18 : 32)), hit = T.fin && h === at; g += txt(p[0], p[1] + (h === 0 ? -F * 0.35 : h === 2 ? F * 0.4 : 0), t, F, hit ? 'a' : h === (T.st % 4) || at < 0 ? 'k' : 'm', h === 1 ? 'start' : h === 3 ? 'end' : 'middle', `${hit ? 'v' : 'l'}${ti}${h + 1}`); });
       return g;
     }
     // one whole of a tenths, hundredths or thousandths grid: tenths are the columns
@@ -1105,9 +1105,9 @@
       let s3;
       if (o.next) { s3 = `It makes a ${o.ask === 'next' ? Bo(full) : AnF} each time. Do it again: the next one points ${An(nm(end1 + dir * o.q * (o.next - 1)))}.`; }
       else if (o.ask === 'face') { s3 = `${o.q === 1 ? '1 quarter turn' : `${o.q} quarter turns: a ${tn}`}. Now ${sub.replace(/^The /, 'the ')} ${o.verb || 'points'} ${An(nm(end1))}.${big ? ' It is back at the start.' : ''}`; }
-      else s3 = `${o.q === 1 ? '1 quarter turn' : o.q + ' quarter turns'}: this is a ${AnF}.${o.tail ? ' ' + o.tail : ''}`;
+      else s3 = `${o.q === 1 ? 'This' : o.q + ' quarter turns: this'} is a ${AnF}.${o.tail ? ' ' + o.tail : ''}`;
       const D3 = o.next ? D(Object.assign(t(o.q, { fin: 1 }), { st: o.st + dir * o.q * (o.next - 1) })) : D(t(o.q, { fin: 1 }));
-      return { kind: 'turn', ans: null, st: [{ say: s1, D: D(t(0)) }, { say: s2, D: D(t(o.q)) }, { say: s3 + end(big ? 'A full turn goes all the way around, back to the start.' : o.q === 2 ? 'A half turn goes halfway around. It ends on the opposite side.' : o.q === 1 ? 'A quarter turn is 1 of the 4 equal parts of a full turn.' : 'A three-quarter turn is 3 of the 4 equal parts of a full turn.', echo), D: D3 }],
+      return { kind: 'turn', ans: null, st: [{ say: s1, D: D(t(0)) }, { say: s2, D: D(t(o.q)) }, { say: s3 + end(big ? 'A full turn goes all the way around, back to the start.' : o.q === 2 ? 'A half turn goes halfway around. It ends on the opposite side.' : o.q === 1 ? 'A quarter turn is 1 of 4 equal parts.' : 'A three-quarter turn is 3 of 4 equal parts.', echo), D: D3 }],
         eq: f => o.next ? EQt('Next one:') + EQa(nm(end1 + dir * o.q * (o.next - 1)), f) : o.ask === 'face' ? EQg(full) + EQo('=') + EQa(nm(end1), f) : f ? EQa(full, f) : EQt('The turn:') + EQa(full, f), tr: null };
     }
     // the same end place by turning the other way: a quarter turn clockwise = a three-quarter turn counterclockwise
@@ -1253,7 +1253,7 @@
       return { kind: 'clock', ans: null, st: [
         { say: `The hour hand is past ${Bo(h)}. The minute hand starts at ${Bo(12)}.`, D: D(0) },
         { say: `It goes to ${Bo(lab[q])}: ${pl(q, 'quarter turn')}. Each quarter turn is 15 minutes.`, D: D(q) },
-        { say: `Count by 15: ${O([15, 30, 45].slice(0, q).join(', '))}. The time is ${An(t)}.` + end('4 quarter turns are 60 minutes, so 1 quarter turn is 15 minutes.', `Minute hand at ${Bo(lab[q])}: ${Bo(m + ' minutes')}.`), D: D(q, { fin: 1 }) }],
+        { say: `Count by 15: ${O([15, 30, 45].slice(0, q).join(', '))}. The time is ${An(t)}.` + end('1 quarter turn is 15 minutes.', `Minute hand at ${Bo(lab[q])}: ${Bo(m + ' minutes')}.`), D: D(q, { fin: 1 }) }],
         eq: f => EQt('The time:') + EQa(t, f), tr: null };
     }
     // the other fraction kinds, from the words, the print and the lesson's answer
