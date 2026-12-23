@@ -38,7 +38,7 @@ async function lesson(b, l) {
       }
       return out;
     }, x);
-    const has = s => new RegExp('(^|[^\\d.,/])' + tidy(x.a).replace(/[.+\/]/g, '\\$&') + '(?:\\.0+)?(?![\\d/]|[.,]\\d)').test(tidy(String(s)).replace(/ ?\/ ?/g, '/'));
+    const has = s => new RegExp('(^|[^\\d.,/])' + tidy(x.a).replace(/[.+\/()\[\]{}]/g, '\\$&') + '(?:\\.0+)?(?![\\d/]|[.,]\\d)').test(tidy(String(s)).replace(/ ?\/ ?/g, '/'));
     r.o.length ? no(t, r.o.join(' | ')) : yes(); has(r.ans) ? yes() : no(t, 'Show answer: ' + r.ans);
     if (process.env.SEE) console.log(t, JSON.stringify(r.end || r.st).slice(0, 300), r.tools.map(z => z[0] + ': ' + (z[2] || [z[1]]).join(' → ')).join('\n      '));
     if (!r.st) no(t, 'Steps did not open'); else has(r.words) ? yes() : no(t, 'Steps end without the answer: ' + String(r.words).slice(0, 200));
