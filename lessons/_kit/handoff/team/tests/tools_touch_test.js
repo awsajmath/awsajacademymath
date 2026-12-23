@@ -2152,7 +2152,8 @@ async function chartDemo(b) {
     ['7 × 9 =', '64', M({ hit: [7, 9] }), null],
     ['Is 24 a multiple of 6?', 'No', M(), null],
     ['Find the area.', '24 cm²', M(), null],
-    ['Is 96 a multiple of 4?', 'Yes', M(), null],
+    ['Is 96 a multiple of 4?', 'Yes', M(), { kind: 'part', n: 4, last: '20 + 4 = 24. So 96 = 24 × 4. Yes.', eq: ['Yes'], blue: [] }],
+    ['Is 97 a multiple of 4?', 'Yes', M(), null],
     ['Count in 5s: 5, 10, 15,', '20', H({}), { kind: 'seq', n: 2, last: '15 and 5 more is 20.', eq: [], blue: [20] }],
     ['Fill in the missing numbers. 605436', '48, 42, 30', H({ multiples: 6 }), { kind: 'seq', n: 4, last: '36 and 6 less is 30.', eq: [], blue: [30, 42, 48] }],
     ['Start at 71. Subtract 4 each time.', '67, 63, 59', H({}), { kind: 'seq', n: 4, last: '63 and 4 less is 59.', eq: [], blue: [59, 63, 67] }],
@@ -2172,6 +2173,58 @@ async function chartDemo(b) {
     ['Is 38 odd or even?', 'odd', H({}), null],
     ['Count the dots in the ten frame.', '', H({}), null],
     ['Circle the bigger number. 3663', '36', H({}), null],
+    // tk/chartplan2.js: the kinds added for the rest of the chart problems (22 Dec)
+    ['True or False? Circle. 9 × 3 = 3 × 9 True False 9 × 4 = 35 True False', 'True; False (36)', M({ col: 9 }), { kind: 'claims', n: 2, last: 'Row 9 and column 4 meet at 36. It is not 35, so 9 × 4 = 35 is False.', eq: [], blue: [36] }],
+    ['Is it true or false? Every even number is divisible by 4.', 'False. 6 is even, but 6 ÷ 4 = 1 r 2.', M(), { kind: 'subset', n: 2, last: 'Now the 4s column. 2 is not there, so it is False.', eq: [], blue: [2] }],
+    ['Divide. 18 ÷ 6 = 72 ÷ 9 =', '', M({ col: 6 }), { kind: 'facts', n: 2, last: 'Read down the 9s column to 72. It is row 8. 72 ÷ 9 = 8.', eq: ['3', '8'], blue: [8] }],
+    ['Is 7,425 divisible by 3, 9 and 5?', 'Yes, yes, yes', M(), { kind: 'rule', n: 4, last: 'The ones digit is 5. Divisible by 5? Yes.', eq: [], blue: [] }],
+    ['Find the common factors of 20 and 32.', '1, 2, 4', M(), { kind: 'comfac', n: 3, last: 'Common factors of 20 and 32: 1 2 4.', eq: ['1, 2, 4'], blue: [4] }],
+    ['Find the common multiples of 4 and 10 to 100.', '20, 40, 60, 80 and 100', M(), { kind: 'common', n: 4, last: 'Common multiples of 4 and 10: 20 40 60 80 100.', eq: ['20, 40, 60, 80, 100'], blue: [20, 40, 60, 80, 100] }],
+    ['Compare. Circle <, > or =. 7 × 5 ? 5 × 8 <>=', '< (7 fives is less than 8 fives)', M({ col: 5 }), { kind: 'compare', n: 3, last: '35 is less than 40. So 7 × 5 < 5 × 8.', eq: ['<'], blue: [] }],
+    ['Complete. ? = 7 × 10', '70', M(), { kind: 'turned', n: 2, last: 'Row 7 and column 10 meet at 70. So 70 = 7 × 10.', eq: ['70'], blue: [70] }],
+    ['For every 1 teacher there are 5 students. There are 3 teachers. How many students?', '15', M(), { kind: 'ratio', n: 3, last: 'Column 3, row 5: 15. So 3 teachers go with 15 students.', eq: ['15'], blue: [15] }],
+    ['Find the rule. Write the missing output. In1234Out102030Rule:', '', M({ col: 10 }), { kind: 'table', n: 3, last: 'Every pair fits. The rule is multiply by 10.', eq: ['multiply by 10'], blue: [10, 20, 30, 40] }],
+    ['Look at the 10 column. Write the last digit of every product.Every product ends in .0', '', M({ col: 10 }), { kind: 'pattern', n: 3, last: 'Every number ends in 0.', eq: [], blue: [] }],
+    ['Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. × = ÷ =', '', M({ col: 4 }), { kind: 'family', n: 3, last: 'row 4: 28 ÷ 7 = 4. In the 4s column it is row 7: 28 ÷ 4 = 7.', eq: ['28'], blue: [4, 7] }],
+    ['248 ÷ 2 =', '124', M(), { kind: 'part', n: 5, last: 'Add the parts: 100 + 20 + 4 = 124. So 248 ÷ 2 = 124.', eq: ['124'], blue: [] }],
+    ['16 × 10 =', '160', M(), { kind: 'split', n: 4, last: 'Add: 100 + 60 = 160. So 16 × 10 = 160.', eq: ['160'], blue: [] }],
+    ['Find 3/5 of 40.', '24', M(), { kind: 'fraction', n: 3, last: 'arts of 8. Row 3 and column 8 meet at 24. So 3/5 of 40 = 24.', eq: ['24'], blue: [24] }],
+    ['Find all the factors of 7 and of 8. Prime or composite?', '7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).', M(), { kind: 'factors', n: 2, last: 'Look for 8: 1 × 8 2 × 4. 8 has 4 factors: 1, 2, 4, 8. Not prime.', eq: [], blue: [8, 8] }],
+    ['Circle the common factor of 14 and 21.', '5', M(), null],
+    ['Find 3/5 of 40.', '25', M(), null],
+    ['Compare. Circle <, > or =. 7 × 5 ? 5 × 8 <>=', '>', M({ col: 5 }), null],
+    ['Count in 3s from 0. Do you say these numbers? 9: Yes No 11: Yes No', '9: Yes · 11: No', H({ multiples: 3, window: [1, 30], hide: [] }), { kind: 'claims', n: 2, last: '11 is in the 3s count? Count in 3s: 3, 6, 9, 12. We jump over 11. No.', eq: [], blue: [] }],
+    ['Every multiple of 10 is a multiple of 5. True or False', 'True', H(), { kind: 'subset', n: 2, last: 'Are they all in the 5s? Yes. True.', eq: [], blue: [] }],
+    ['Is 7,425 divisible by 3, 9 and 5?', 'Yes, yes, yes', H(), { kind: 'rule', n: 4, last: 'The ones digit is 5. Divisible by 5? Yes.', eq: [], blue: [] }],
+    ['Fill in the 120 chart. 969799106108110116117119', '98, 100 · 107, 109 · 118, 120', H({ end: 120, window: [91, 120], hide: [98, 100, 107, 109, 118, 120] }), { kind: 'fill', n: 4, last: 'After 117 comes 118. After 119 comes 120.', eq: [], blue: [98, 100, 107, 109, 118, 120] }],
+    ['There are 5 bags. Each bag has 10 balloons. How many balloons in all? Count in 10s.', '50', H(), { kind: 'groups', n: 3, last: '5 bags of 10 are 50. So 5 × 10 = 50.', eq: ['50'], blue: [50] }],
+    ['Saad starts at 6 and counts in 10s. Will Saad say 26? 616 Yes No', 'Yes. 6, 16, 26, 36, 46: the ones digit stays 6.', H({ shade: [6, 16, 26, 36, 46], window: [1, 50] }), { kind: 'say', n: 3, last: 'The count lands on 26. Yes.', eq: ['Yes'], blue: [26] }],
+    ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '30 is wrong. It should be 31.', H({ shade: [22, 25, 28], window: [21, 40] }), { kind: 'wrong', n: 2, last: '30 is not in the count. After 28 comes 31.', eq: ['30'], blue: [30] }],
+    ['Use the cards. Find two pairs that make 100. One card is left over. 3745635564 + = 100 + = 100', '37 + 63 = 100 · 45 + 55 = 100 (64 is left)', H({ window: [31, 100] }), { kind: 'make100', n: 2, last: 'Start at 45. Down 5 rows is 50. On 5 more is 100. So 45 + 55 = 100.', eq: ['37 + 63', '45 + 55'], blue: [100] }],
+    ['Start at 71. Amal counts on from 71. Circle the numbers Amal says. 60 76 80 99', '76, 80, 99', H(), { kind: 'ahead', n: 3, last: 'They say: 76 80 99.', eq: [], blue: [76, 80, 99] }],
+    ['Write the numbers from smallest to greatest. 84, 14, 48', '14, 48, 84', H(), { kind: 'order', n: 3, last: 'Read down the chart: 14 48 84.', eq: ['14, 48, 84'], blue: [14, 48, 84] }],
+    ['Sort the numbers into the Venn diagram. Multiples of 2 and multiples of 9. 4, 9, 14, 18, 27, 36, 40, 45', 'both: 18, 36', H(), { kind: 'venn', n: 4, last: 'Both: 18 36. Only 2s: 4, 14, 40. Only 9s: 9, 27, 45.', eq: [], blue: [18, 36] }],
+    ['Count the money. 50 dh, 25 dh, 10 dh, 5 dh. How much?', '90', H(), { kind: 'money', n: 4, last: 'One 5 dh from 85: 90. We land on 90 dh.', eq: ['90'], blue: [90] }],
+    ['Count back in 10s. Complete the track. 40200', '50, 30, 10', H({ hide: [10, 30, 50] }), { kind: 'seq', n: 4, last: '20 and 10 less is 10.', eq: [], blue: [10, 30, 50] }],
+    ['59 is to the left of the midpoint. Is this correct?', 'No', H(), { kind: 'bigger', n: 3, last: 'On a line, more is to the right. No.', eq: ['No'], blue: [59] }],
+    ['Circle the number that is less. a) 74b) 79c) 77', 'a) 74', H(), { kind: 'order', n: 3, last: 'Read along the row: 74 77 79.', eq: ['74, 77, 79'], blue: [74, 77, 79] }],
+    ['Circle the multiples of 10. How do you know? 7055300806 I know is a multiple of 10 because', '70 and 300. They end in 0.', H({ multiples: 10 }), { kind: 'multiples', n: 3, last: 'Multiples of 10: 70. 300 is past the chart. The ones digit is 0, so it fits.', eq: [], blue: [70] }],
+    ['Estimate where 45 goes on the number line.', '45', H(), null],
+    ['Which pairs have only one common factor? Circle them. 9 and 106 and 87 and 114 and 12', '9 and 10, 7 and 11', M({ col: 3 }), { kind: 'comfac', n: 3, last: 'Common factors of 9 and 10: 1. 9 and 10 share only 1. So do 7 and 11.', eq: ['1'], blue: [1] }],
+    ['Tick the boxes. Number÷ 3?÷ 4?÷ 12?3693', '36: all three. 93: ÷ 3', M({ col: 12 }), { kind: 'is', n: 3, last: '36 is in the column. Yes, 36 is a multiple of 12. 36 is in the 3s, the 4s and the 12s. 93 is only in the 3s.', eq: ['Yes'], blue: [36] }],
+    ['2/5 = 20', '8/20', M({ col: 4 }), { kind: 'mul', n: 3, last: 'Both parts × 4: 2/5 = 8/20.', eq: ['20'], blue: [20] }],
+    ['Two prime numbers add to 30. Find 2 pairs. + = 30 + = 30', '7 + 23, 11 + 19, 13 + 17 (any two).', H({ window: [1, 30] }), { kind: 'primes', n: 4, last: 'Pairs that make 30: 7 + 23 11 + 19 13 + 17.', eq: [], blue: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29] }],
+    ['Every multiple of 5 is a multiple of 10. True or False', 'True', H(), null],
+    // the same problems as the slides give their words now, with spaces between the cards
+    ['Rami counts in 3s. Which number is wrong? 22 25 28 30 34 37 It should be .', '30 is wrong. It should be 31.', H({ shade: [22, 25, 28], window: [21, 40] }), { kind: 'wrong', n: 2, last: '30 is not in the count. After 28 comes 31.', eq: ['30'], blue: [30] }],
+    ['Circle the prime number. 9 15 17 21', '', H({ shade: [9, 15, 17, 21] }), { kind: 'primes', n: 3, last: 'The prime number in the problem is 17.', eq: [], blue: [17] }],
+    ['★★ Write the answers under the line. TO1510+ TO7210−', '25 · 62', H({ shade: [15] }), { kind: 'add', n: 3, last: 'So 15 + 10 = 25. The same way, 72 − 10 = 62: 1 row up.', eq: ['25'], blue: [25] }],
+    ['★★ Circle the number that does not belong. Count in 2s: 2 4 6 9 10 Count in 5s: 15 20 26 30 35', '9 · 26', H({ multiples: 2, window: [1, 10] }), { kind: 'multiples', n: 3, last: '9 does not belong in the 2s. In the 5s, it is 26.', eq: [], blue: [2, 4, 6, 10] }],
+    ['★★★ Find the missing numbers. 48453933', 'Rule: subtract 3. 42 and 36', H({ shade: [48, 45, 42, 39, 36, 33], window: [1, 50] }), { kind: 'seq', n: 3, last: '39 and 3 less is 36.', eq: [], blue: [36, 42] }],
+    ['Count the cubes in 3s. Keep counting.', '18, 21', H({ window: [1, 30], multiples: 3, hide: [18, 21] }), { kind: 'seq', n: 3, last: '18 and 3 more is 21.', eq: [], blue: [18, 21] }],
+    ['★★ Circle all the facts that equal 96. a) 8 × 12 b) 12 × 8 c) 9 × 12 d) 10 × 12', 'a) 8 × 12 and b) 12 × 8', M({ hit: [8, 12] }), { kind: 'mul', n: 3, last: '12 × 8 is 96 too.', eq: ['96'], blue: [96] }],
+    ['Here is an array: 4 groups of 3. Write 4 facts. 4 columns of 3 × = × = ÷ = ÷ =', '4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3', M({ col: 3, hit: [4, 3] }), { kind: 'mul', n: 3, last: 'So 4 × 3 = 12.', eq: ['12'], blue: [12] }],
+    ['Rami counts in 3s. Which number is wrong? 222528303437 It should be .', '31 is wrong.', H({ shade: [22, 25, 28], window: [21, 40] }), null],
   ].filter(c => KEYS.includes(c[2].k));
   for (const [text, answer, cfg, want] of CASES) {
     const r = await p.evaluate(([text, answer, cfg]) => {
@@ -2226,6 +2279,75 @@ async function chartDemo(b) {
   }
 }
 
+// ------------------------------------------------- 23: the zoom number line in blocks (whole numbers, decimals, rounding)
+async function zoomDemo(b) {
+  if (!KEYS.includes('zoomline')) return;
+  console.log('23. Zoom number line: count the tens, open the next ten, count the ones; decimals; rounding; each step moves; no plan when the answer does not fit');
+  const Z = o => Object.assign({ k: 'zoomline' }, o), T = n => Z({ n, from: 0, to: 100, levels: 2, answer: n });
+  // [the problem's words, its answer, the set-up, { kind, steps, last step has, blue answer(s) in the picture }], null = no plan
+  const CASES = [
+    ['Write the number the arrow points to. It is between □ and □. It is □.', 'Between 40 and 50. It is 47.', T(47), { kind: 'tens', n: 4, last: 'The arrow is on 47.', blue: ['47'] }],
+    ['Write the numbers the arrows point to. The arrows show □ and □.', '72 and 78', T(72), { kind: 'tens', n: 4, last: 'The next arrow is on 78.', blue: ['72', '78'] }],
+    ['0 to 100 in 10s. Write the number the arrow points to.', '70', T(70), { kind: 'tens', n: 3, last: 'The arrow is on 70.', blue: ['70'] }],
+    ['Asma says the arrow is on 58. Find the mistake. The arrow is on □.', 'Asma counted in 10s. Each interval is 1, so the arrow is on 31.', Z({ n: 31, from: 28, to: 38, levels: 1 }), { kind: 'tens', n: 3, last: 'The arrow is on 31, not 58.', blue: ['31'] }],
+    ['Estimate the number the arrow points to. It is between □ and □. It is about □.', 'Between 50 and 60. About 58 (57, 58 or 59).', T(58), { kind: 'tens', n: 4, last: 'The arrow is about 58. 57 and 59 are close too.', blue: ['58'] }],
+    ['Amir says: “The arrow is on 28.” Noor says: “The arrow is on 22.” Who is right? Circle the name.', 'Amir. The arrow is past halfway, closer to 30.', T(28), { kind: 'tens', n: 4, last: 'Amir is right.', blue: ['28'] }],
+    ['Draw arrows to show sixty-one and sixty-eight.', '61: 1 mark after 60. 68: 2 marks before 70.', T(61), { kind: 'tens', n: 4, last: 'Draw an arrow at 68.', blue: ['61', '68'] }],
+    ['Draw arrows to estimate 43, 97 and sixty-one.', '43: just past 40. 97: close to 100. 61: just past 60.', T(43), { kind: 'tens', n: 4, last: '61 is just past 60.', blue: ['61'] }],
+    ['Salma spills paint on the number line. The paint covers a number. What can the number be? It could be □ or □.', 'Any 2 numbers between 40 and 60, e.g. 45 and 52.', T(45), { kind: 'tens', n: 3, last: 'Any number between 40 and 60', blue: ['45', '52'] }],
+    ['4 ones, 2 tenths, 3 hundredths. Write the number. □', '4.23', Z({ n: 4.23, from: 4, to: 5 }), { kind: 'place', n: 5, last: '4 + 0.2 + 0.03 = 4.23.', blue: ['4.23'] }],
+    ['Round 384 to the nearest 100. 384 rounds to □.', '400', Z({ n: 384, from: 300, to: 400, showHalf: true, round: '100' }), { kind: 'round', n: 4, last: '384 is after halfway. Round up to 400.', blue: [] }],
+    ['Round 650 to the nearest 100.', '700', Z({ n: 650, round: '100' }), { kind: 'round', n: 4, last: '650 is halfway. Round up to 700.', blue: [] }],
+    ['Round 6.51 to the nearest tenth.', '6.5', Z({ n: 6.51, round: '0.1' }), { kind: 'round', n: 4, last: 'Round down to 6.5.', blue: [] }],
+    ['Round 4,682 to the nearest thousand.', '5,000', Z({ n: 4500, round: '1000' }), { kind: 'round', n: 4, last: '4,682 is after halfway. Round up to 5,000.', blue: [] }],
+    ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '6,000 − 2,000 = 4,000', Z({ n: 5867, round: '1000' }), { kind: 'est', n: 5, last: '6,000 − 2,000 = 4,000. So 5,867 − 2,134 is about 4,000.', blue: [] }],
+    ['Round 4,996 to the nearest 100 and 2,006 to the nearest 1,000. 4,996 → □ 2,006 → □', '5,000 ; 2,000', Z({ n: 4996, round: '100' }), { kind: 'est', n: 4, last: '2,006 is before halfway. Round down to 2,000.', blue: [] }],
+    ['Round 7.349. nearest whole number: □ nearest tenth: □ nearest hundredth: □', '7 ; 7.3 ; 7.35', Z({ n: 7.349, round: '1' }), { kind: 'many', n: 4, last: 'Round up to 7.35.', blue: [] }],
+    ['Round each number to the nearest 10. 34 → □ 145 → □ 898 → □', '30 ; 150 ; 900', Z({ n: 145, round: '10' }), { kind: 'many', n: 4, last: '898 is after halfway (895). Round up to 900.', blue: [] }],
+    ['Is 599 closer to 500 or 600?', '600', Z({ n: 599, round: '100' }), { kind: 'round', n: 4, last: 'It is closer to 600.', blue: [] }],
+    ['What number is halfway between 400 and 500?', '450', Z({ n: 450, from: 400, to: 500, round: '100' }), { kind: 'half', n: 3, last: 'Halfway between 400 and 500 is 450.', blue: ['450'] }],
+    ['4,823 is between 4,000 and □ .', '5,000', Z({ n: 4823, from: 4000, to: 5000 }), { kind: 'betw', n: 3, last: '4,823 is past 4,000. It is before 5,000.', blue: [] }],
+    ['Circle the numbers that round to 380. 389 379 371 381 375 385', '379, 381, 375', Z({ n: 371, from: 370, to: 390, round: '10' }), { kind: 'zone', n: 4, last: 'Halfway rounds up: 375 rounds to 380, and 385 rounds to 390.', blue: ['375', '379', '381'] }],
+    ['What is the smallest and the greatest whole number that rounds to 400? smallest □ greatest □', '350 and 449', Z({ n: 350, from: 300, to: 500, round: '100' }), { kind: 'zone', n: 3, last: 'The smallest is 350. The greatest is 449.', blue: ['350', '449'] }],
+    ['Find the greatest whole number that rounds to 70,000 (nearest 10,000).', '74,999', Z({ n: 75000, round: '10000' }), { kind: 'zone', n: 3, last: 'The greatest is 74,999.', blue: ['74,999'] }],
+    ['Circle all the numbers greater than 2.5. 2.48 2.6 2.05 3.1 2.52', '2.6, 3.1, 2.52', Z({ n: 2.5, from: 2, to: 3 }), { kind: 'zone', n: 3, last: '2.6, 3.1, 2.52 are more than 2.5.', blue: ['2.52', '2.6', '3.1'] }],
+    ['Draw an arrow to estimate 7,300. 7,300 is closer to □ than □ .', 'Just left of 7,500. 7,300 is closer to 7,500 than 5,000.', Z({ n: 7300, from: 0, to: 10000 }), { kind: 'about', n: 4, last: '7,300 is closer to 7,500 than 5,000.', blue: null }],
+    ['Estimate 5,867 − 2,134. Round to the nearest 1,000. □ − □ = □', '3,000', Z({ n: 5867, round: '1000' }), null],
+    ['Circle the numbers that round to 380. 389 379 371 381 375 385', '379, 381', Z({ n: 371, from: 370, to: 390, round: '10' }), null],
+    ['Round 384 to the nearest 100. 384 rounds to □.', '300', Z({ n: 384, round: '100' }), null],
+    ['Write the number the arrow points to.', '147', T(47), null],
+  ];
+  const { ctx, p } = await open(b); await tool(p, 'zoomline');
+  for (const [words, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(async ([words, ans, cfg]) => {
+      const TK = window.AwsajTK, NL = window.AwsajNL, keep = NL.problem, d = TK.defs.zoomline, c = TK.live().find(x => x.def === d), sl = ms => new Promise(r => setTimeout(r, ms));
+      NL.problem = () => ({ words, ans, A: NL.numsOf(ans), key: '', el: document.createElement('div') }); let q; try { q = d.fromProb(Object.assign({}, cfg), {}); } finally { NL.problem = keep; }
+      if (!q) return { plan: null };
+      const S = d.init(q, c); S.col = {}; S.ink = []; S.rev = S.rev || {}; S.all = false; Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S); c.start = JSON.stringify(c.s); c.loaded = q; c.stp = null; c.mode = 'try'; c.dplan = d.demo(c, {}); if (!c.dplan) return { plan: null };
+      c.draw(); c.v.mrow.querySelector('[data-mode="show"]').click(); const el = document.createElement('div'), txt = h => { el.innerHTML = h.replace(/<br>/g, ' '); return el.textContent.replace(/\s+/g, ' ').trim(); }, out = [], early = [];
+      const blue = () => [...c.v.box.querySelectorAll('.pl-ans text')].map(x => x.textContent);
+      for (let i = 0; i < c.dplan.steps.length; i++) { if (i) c.v.dm.querySelector('[data-dm="next"]').click(); let run = 0; for (let j = 0; j < 5; j++) { await sl(40); const v = c.svg(); run = Math.max(run, v.getAnimations({ subtree: true }).filter(a => a.playState === 'running').length + v.querySelectorAll('.mo-x').length); } out.push(run); if (i === 0) early.push(...blue()); }
+      const svg = c.svg(), vb = svg.viewBox.baseVal, off = [...svg.querySelectorAll('text')].filter(t => { const g = t.getBBox(); return g.x < -2 || g.y < -2 || g.x + g.width > vb.width + 2 || g.y + g.height > vb.height + 2; }).map(t => t.textContent);
+      el.innerHTML = c.dplan.steps[c.dplan.steps.length - 1].say; const e = el.querySelector('.dm-echo');
+      return { plan: 1, kind: c.dplan.kind, n: out.length, still: out.map((x, i) => x ? 0 : i + 1).filter((x, i) => x && i), last: txt(c.dplan.steps[c.dplan.steps.length - 1].say), blue: blue(), early, off, echo: e ? e.textContent.replace(/^\s*Class echo\s*/, '').trim() : '' };
+    }, [words, ans, cfg]);
+    const tag = `zoomline "${words.slice(0, 40)}" ("${ans.slice(0, 20)}")`;
+    if (!want) { ok(!r.plan, `${tag}: no Show me plan (${r.kind})`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.kind === want.kind && r.n === want.n, `${tag}: ${want.kind}, ${want.n} steps (${r.kind}, ${r.n})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last), `${tag}: the last step says "${want.last}" with Why ("${r.last}")`);
+    ok(r.echo && r.echo.split(/[.!?:,]/).every(ch => ch.trim().split(/\s+/).filter(Boolean).length <= 7), `${tag}: the Class echo is at most 7 words a chunk ("${r.echo}")`);
+    if (want.blue) ok(JSON.stringify(r.blue) === JSON.stringify(want.blue) && !r.early.length, `${tag}: blue only at the end: ${want.blue} (${r.early} -> ${r.blue})`);
+    ok(!r.still.length, `${tag}: every step moves (${r.still})`); ok(!r.off.length, `${tag}: nothing outside the picture (${r.off})`);
+  }
+  // Try it: a block opens, the arrow moves by the numbers
+  const t = await p.evaluate(() => { const TK = window.AwsajTK, d = TK.defs.zoomline, c = TK.live().find(x => x.def === d), S = d.init({ n: 47, from: 0, to: 100, levels: 1 }, c); Object.keys(c.s).forEach(x => delete c.s[x]); Object.assign(c.s, S, { col: {}, ink: [], rev: S.rev }); c.dplan = null; c.mode = 'try'; c.stp = null; c.draw();
+    d.tap(c, c.svg().querySelector('[data-iv="0_4"]')); const a = c.s.lines.length; d.tap(c, c.svg().querySelector('[data-tick="1_3"]')); const n = c.s.n; d.tap(c, c.svg().querySelector('[data-iv="0_4"]')); return { a, n, z: c.s.lines.length }; });
+  ok(t.a === 2 && t.n === 43 && t.z === 1, `zoomline Try it: tap 40 to 50 opens it, tap 43 moves the arrow, tap again closes (${JSON.stringify(t)})`);
+  ok(!p.errs.length, `zoomline: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 async function shots(b) {
   if (!SHOTS) return;
   // one tool's shots; a crashed page (a long run) is tried once more
@@ -2248,7 +2370,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await roundingDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await barBuilderDemo(b); await compareDemo(b); await mixedFracDemo(b); await timelineDemo(b); await topviewDemo(b); await thermometerDemo(b); await symmetryDemo(b); await tangramDemo(b); await picturegraphDemo(b); await geoboardDemo(b); await chartDemo(b); await roundingDemo(b); await zoomDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
