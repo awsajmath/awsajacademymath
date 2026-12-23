@@ -67,7 +67,7 @@ L = dict(
         dict(stars=3, prompt="The library has 2,560 books to label. On Sunday, they label 50%. On Monday, they label 10%. Find how many books are left.",
              work=frs("50% of 2,560 = {B}", "10% of 2,560 = {B}", "Left: {B} books"), a="1,280; 256; 1,024 books", multistep=True),
         dict(stars=3, prompt="Explain why 20% of 150 is not 150 ÷ 20.", work=frs("10% of 150 = {B}", "20% of 150 = {B}") + fr("because") + lines(1),
-             a="15; 30. 20% is 2 lots of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.", multistep=True),
+             a="15; 30. 20% is 2 groups of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Find 25% and 10% of 240.", work=fr("25% of 240 = {B}&nbsp;&nbsp;&nbsp; 10% of 240 = {B}"), a="60; 24"),

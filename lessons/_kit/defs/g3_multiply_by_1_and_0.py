@@ -116,7 +116,7 @@ L = dict(
         dict(stars=2, prompt="Find b. Do not work it out.", work=big("37 × b = 0") + fr("b = {B}") + big("25 × b = 25") + fr("b = {B}"),
              a="b = 0; b = 1"),
         dict(stars=2, prompt="Eman says 1 × 8 = 9. Circle True or False. Explain.", work=TF + fr("1 × 8 = {B}"),
-             a="False. 1 lot of 8 = 8. Eman added."),
+             a="False. 1 group of 8 = 8. Eman added."),
         dict(stars=3, prompt="Find b. Do not work it out.", work=big("(3 × 6) × 8") + big("= b × (6 × 8)") + fr("b = {B}"),
              a="b = 3 (the same 3 factors, grouped in a different way)"),
         dict(stars=3, prompt="Multiply all the cards. What is the product? Explain how you know.", svg=cards([3, 4, 0, 9, 1, 2]),
