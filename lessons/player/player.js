@@ -3243,6 +3243,11 @@
     const nv = window.AwsajNav, toc = (nv && nv.toc) || [];
     const part = toc.find(pt => pt.slides.includes(cur));
     const it = part && (part.items.find(x => x.slide === cur && x.pick != null && x.pick === k) || (k < 0 || part.items.every(x => x.pick == null) ? part.items.find(x => x.slide === cur) : null));
+    if (!it && part) {      // You Do: each problem has its own slide, before the answers slide that the contents name
+      const last = part.items.find(x => x.pick != null), on = last ? part.items.filter(x => x.slide === last.slide) : [], own = last ? part.slides.filter(n => n < last.slide) : [];
+      const y = own.length === on.length ? on[own.indexOf(cur)] : null;
+      if (y) return { key: y.key || '', label: y.label, text: clip(y.text || ((GP[y.key] || {}).intro) || '') };
+    }
     if (!it && k >= 0) { const el = probs()[k]; return { key: '', label: secOf(cur) + ' ' + (k + 1), text: clip(el ? el.textContent : '') }; }
     if (!it) return null;
     return { key: it.key || '', label: it.label, text: clip(it.text || ((GP[it.key] || {}).intro) || '') };
