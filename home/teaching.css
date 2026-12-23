@@ -289,3 +289,11 @@ button.mt-mb{cursor:pointer}button.mt-mb:hover,button.mt-mb[aria-expanded="true"
 .mt-achip .aw-rqx{flex-basis:100%;order:9;margin-left:0}
 .mt-sl .aw-where{color:#BDB3A5;font-size:12px}.mt-sl .aw-rq.req{background:#fff;color:#1A1614;border-color:#fff}.mt-sl .aw-rq.sug{color:#D9CFBF;border-color:#8E857A}
 .mt-coming .aw-rule{font-size:12.5px;margin:4px 0 8px}
+/* S02 A (23 Dec): the next suggested assessment, a small line under the required one (Home group cards + My Teaching) */
+.aw-sugl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;padding:6px 8px;border:1.5px dashed #C9BFAE;border-radius:8px;background:#FBF7EF;font-size:13.5px;line-height:1.3;color:#3A332D}
+.aw-sugl .aw-sugt{flex:1 1 0;min-width:150px}
+.aw-sugl>a,.aw-sugl>button{flex:none;white-space:nowrap}
+.aw-sugl .aw-sugt b{font-weight:700}
+.aw-sugl .aw-sugp.ll-b{min-height:32px;padding:0 10px;font-size:13px;border-radius:8px}
+.aw-sugl .aw-skip{min-height:32px}
+.aw-sugl .aw-sugd{white-space:nowrap}
