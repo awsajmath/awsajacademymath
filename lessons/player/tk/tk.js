@@ -593,7 +593,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      (ctx.dplan && !ctx.def.ownTry ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
+      (ctx.dplan && !ownTry(ctx.def) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
   function gear(ctx, on) {
@@ -1053,7 +1053,10 @@
      def.ownTry = true: the tool has its own Try it with its own checks. More > "Use the tool freely" is the open tool. */
   const NUMT = /−?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?::\d\d)?/g;
   const nval = t => { t = String(t).replace(/[−–]/g, '-').replace(/,/g, '').trim(); return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? parseFloat(t) : t; };
-  const guided = ctx => !!(ctx.dplan && !ctx.def.ownTry && !ctx.free && !LS.get(K_PREF + 'free', 0));
+  // tools whose own Try it is already hands-on (drag, sort, fold, trace) and says right or not yet
+  const OWN_TRY = ['sequencecards', 'sorter', 'sortcircles', 'symmetry', 'tangram', 'topview', 'thermometer', 'placescene', 'rodtrain', 'timeline', 'numeralwrite', 'picturegraph'];
+  const ownTry = def => !!def.ownTry || OWN_TRY.includes(def.key);
+  const guided = ctx => !!(ctx.dplan && !ownTry(ctx.def) && !ctx.free && !LS.get(K_PREF + 'free', 0));
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
     [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
   // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it
@@ -1112,7 +1115,7 @@
     t.slots.forEach(s => { s.bad = !s.say && nval(s.v) !== nval(s.a); });
     const b = t.slots.findIndex(s => s.bad);
     if (b >= 0) { t.tries++; const s = t.slots[b], x = nval(s.v), y = nval(s.a); return no(t.hint || (s.opts ? 'Look at the picture again.' : typeof x === 'number' && typeof y === 'number' && !s.own ? `${esc(s.v)} is too ${x > y ? 'big' : 'small'}. ${t.tries > 1 ? 'Count again on the picture.' : 'Look at the picture.'}` : 'Look at the orange box.'), b); }
-    tryDone(ctx);
+    tryDone(ctx, !t.move && t.slots.length && t.slots.every(s => s.say));
   }
   function tryKey(ctx, v) {
     const t = ctx.tr; if (!t || t.done || !t.slots.length) return; const s = t.slots[t.at] || t.slots[0]; if (s.opts || s.say) return;
@@ -1128,7 +1131,7 @@
     const key = (v, h, l) => `<button type="button" data-dm="tkey" data-v="${v}" aria-label="${l || v}">${h || v}</button>`;
     const pad = !cur || cur.say ? '' : cur.opts ? `<div class="tr-pad tr-pick" role="group" aria-label="Pick one">${cur.opts.map(o => `<button type="button" data-dm="topt" data-v="${esc(o)}" aria-pressed="${cur.v === o}">${esc(o)}</button>`).join('')}</div>`
       : `<div class="tr-pad" role="group" aria-label="Number keys">${'1234567890'.split('').map(d => key(d)).join('')}${/\./.test(A) ? key('.', '.', 'point') : ''}${/:/.test(A) ? key(':', ':', 'colon') : ''}${/−/.test(A) ? key('−', '−', 'below zero') : ''}${key('del', '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7z"/><path d="m12 9.5 5 5m0-5-5 5"/></svg>', 'Delete')}</div>`;
-    const head = t.done && t.ok ? '<b class="tr-ok">Right!</b> ' : t.msg ? (t.bad ? `<span class="tr-msg"><b>Not yet.</b> ${t.msg}</span>` : `<span class="tr-msg">${t.msg}</span>`) : '';
+    const head = t.done && t.ok ? '<b class="tr-ok">Right!</b> ' : ask && !t.msg && t.slots.length && t.slots.every(s => s.say) ? '<span class="tr-msg">Say your answer. Then Check.</span>' : t.msg ? (t.bad ? `<span class="tr-msg"><b>Not yet.</b> ${t.msg}</span>` : `<span class="tr-msg">${t.msg}</span>`) : '';
     return `<div class="dm-card tr-card${ask && t.bad ? ' bad' : ''}${t.done || (t.read && last) ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${t.done && t.ok ? icon('check') : t.k + 1}</span><span class="dm-t"><span class="tr-of">Step ${t.k + 1} of ${n}</span>${head}${words}</span></div>` + pad +
       `<div class="dm-nav"><button type="button" class="dm-back" data-dm="tback" aria-label="Back a step"${t.k < 1 ? ' disabled' : ''}>${icon('back')}</button>` +
       (ask ? `<button type="button" class="dm-next tr-check" data-dm="tcheck">${icon('check')}<span>Check</span></button>` : last ? `<button type="button" class="dm-next" data-dm="tagain">${icon('reset')}<span>Again</span></button>` : `<button type="button" class="dm-next" data-dm="tnext">${icon('fwd')}<span>Next step</span></button>`) + '</div>' +
@@ -1137,7 +1140,7 @@
   function tryClick(ctx, t, b) {
     const r = ctx.tr; if (!r) return false;
     if (t === 'tcheck') tryCheck(ctx); else if (t === 'tkey') tryKey(ctx, b.dataset.v); else if (t === 'tshow') tryDone(ctx, true);
-    else if (t === 'tslot') { r.at = +b.dataset.i; if (r.slots[r.at].say) tryDone(ctx); else paintDemo(ctx); }
+    else if (t === 'tslot') { r.at = +b.dataset.i; if (r.slots[r.at].say) tryDone(ctx, true); else paintDemo(ctx); }
     else if (t === 'topt') { const s = r.slots[r.at]; s.v = b.dataset.v; s.bad = false; r.msg = ''; r.bad = false; const e = r.slots.findIndex(x => x.v === '' && !x.say); if (e >= 0) r.at = e; paintDemo(ctx); }
     else if (t === 'tnext') startTry(ctx, r.k + 1); else if (t === 'tback') startTry(ctx, r.k - 1); else if (t === 'tagain') startTry(ctx, 0); else return false;
     try { ctx.v.dm.focus({ preventScroll: true }); } catch (e) { /* */ } return true;
