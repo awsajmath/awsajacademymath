@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give + and = cards: the student only places the numbers. Use 2 + 1 first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and a part-whole mat on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: read a part-whole model, say the stem, write part + part = whole. Leave the whole-first sentence and the true or false ★★★ until the basic sentence is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li><li>9 = ___ + 2: 7. Shows: knows 9 is the whole and reads = as “is equal to”.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 4: 3 + 4 = 7 (or 4 + 3 = 7). Shows: records part + part = whole.</li></ul>
 <h4>Show call</h4><p>Show 3 + 5 = 8 with counters: “True or false? How do you know?” (True: 3 and 5 are the parts, 8 is the whole.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ plus ___ is equal to ___.” “___ is equal to ___ plus ___.”</p><h4>Support</h4><p>Double-sided counters, a part-whole mat and + / = cards on the tables.</p>""",

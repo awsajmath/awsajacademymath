@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writes + for ×:</b> “× means groups of. Point to the groups.”</li><li><b>Swaps the numbers:</b> “How many groups? That number first.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and paper plates on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: picture, repeated addition, × sentence. Leave the drawing and “total 16” (★★★) until one × sentence is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 plates of 4: 4 + 4 + 4 = 12 and 3 × 4 = 12. Shows: groups to + to ×.</li><li>2 + 2 + 2 + 2 + 2 = 5 × 2. Shows: repeated addition to ×.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 plates of 4: 4 + 4 + 4 = 12 and 3 × 4 = 12. Shows: groups to + to ×.</li></ul>
 <h4>Show call</h4><p>Show 3 plates of 5 and 5 plates of 3. “True or false: both show 15?” (True: 3 × 5 and 5 × 3.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ groups of ___ is ___ + ___ + ___. It is ___ × ___.”</p><h4>Support</h4><p>Counters and paper plates.</p>""",

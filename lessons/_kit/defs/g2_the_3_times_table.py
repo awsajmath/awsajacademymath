@@ -119,7 +119,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is 7 × 3 21 or 24?” Then count in 3s to check.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the 3s track and counters visible.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 3s, groups of 3 to the × fact, and the linked ÷ fact. Leave the ★★★ stickers and 12 × 3 problems until the core facts are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18 and 18 ÷ 3 = 6. Shows: links groups of 3 to × and ÷.</li><li>14 × 3 = 36 + 6 = 42. Shows: derives a fact from a known fact.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 groups of 3: 6 × 3 = 18 and 18 ÷ 3 = 6. Shows: links groups of 3 to × and ÷.</li></ul>
 <h4>Show call</h4><p>Show 19 × 3. “Use a fact you know to work it out.” Share two ways: 10 × 3 + 9 × 3 = 30 + 27, or 20 × 3 − 3 = 60 − 3. Both give 57.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ groups of 3 = ___ × 3 = ___.” “___ × 3 = ___, so ___ ÷ 3 = ___.”</p><h4>Support</h4><p>Counters and a 3s track on the tables.</p>""",

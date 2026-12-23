@@ -117,7 +117,7 @@ function serve() {
         pills.push({ t: r.name && !/^(PK4|Kindergarten|Grade \d)$/.test(r.name) && r.name !== r.grade ? r.name : '', k: 'rung', g: r.grade, i: i + 1, n: s.rungs.length });
         items.push({ k: 'pre', p: pi, g: r.grade, h: f.pre || '' });
         r.steps.forEach(st => {
-          const crit = st.critical ? 1 : st.connection ? 2 : 0;
+          const crit = !st.short ? 0 : st.critical ? 1 : 2;      // on the Short path (2: not a power standard)
           (st.lessons.length ? st.lessons : [null]).forEach(id => {
             const l = id && by[id], many = st.lessons.length > 1;
             const it = { k: 'l', p: pi, g: r.grade, l: lessonIx(l ? l.path : '', many && l ? US(l.title) : st.title, st.ccss) };

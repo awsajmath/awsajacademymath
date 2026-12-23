@@ -189,7 +189,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “&lt;, &gt; or =?” first, then “How do you know without calculating?” Or give both totals (20 and 20) and ask students to name the structure.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and cubes on the tables to build arrays.</p>
 <h4>Skip if overloaded</h4><p>Protect: commutativity (a × b = b × a) and same-factor comparison. Leave the division problems and the ★★★ missing numbers until multiplication comparison is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 5 = 5 × 4. Shows: uses commutativity to reason.</li><li>20 ÷ 4 &gt; 20 ÷ 5. Shows: reasons about division shares (same whole, fewer parts, bigger share).</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 × 5 = 5 × 4. Shows: uses commutativity to reason.</li></ul>
 <h4>Show call</h4><p>Display 8 × 3 ◯ 3 × 8. “Which sign? Can you decide without calculating? Why?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ groups of ___.” “The factors are the same the other way round, so they are equal.” “7 groups of 2 is more than 6 groups of 2.” “Same whole, more parts, so each part is smaller.”</p><h4>Support</h4><p>Counters or cubes to build and turn arrays.</p>""",

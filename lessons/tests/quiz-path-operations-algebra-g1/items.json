@@ -1,0 +1,381 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G1",
+ "slug": "quiz-path-operations-algebra-g1",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Operations and algebra pathway · review day",
+     "paper": "quiz-path-operations-algebra-g1/w01.pdf",
+     "key": "quiz-path-operations-algebra-g1/w01-key.pdf",
+     "html": "quiz-path-operations-algebra-g1/w01.html",
+     "key_html": "quiz-path-operations-algebra-g1/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-missing-number-problems",
+       "id": "K_Missing_number_problems",
+       "title": "Missing number problems"
+      },
+      {
+       "slug": "g1-compare-number-sentences",
+       "id": "G1_Compare_number_sentences",
+       "title": "Compare number sentences"
+      },
+      {
+       "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+       "id": "G1_Word_problems_within_20_bar_models",
+       "title": "Solve one-step word problems within 20 using bar models"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 0,
+      "findings": [],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-operations-algebra-g1-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 7",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4. 3 + 4 = 7",
+       "points": 1,
+       "help": "Use the number line. Find the missing number. What number is missing in 3 plus box equals 7?",
+       "read_aloud": "Use the number line. Find the missing number. What number is missing in 3 plus box equals 7?",
+       "model_boxes": false,
+       "answer_line": "3 + ___ = 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g1/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "slug": "k-missing-number-problems",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "nl10"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3",
+        "9": "7",
+        "7": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g1-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. ___ − 3 = 4",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7. 7 − 3 = 4",
+       "points": 1,
+       "help": "Use the number line. Find the missing number. What number is missing in box minus 3 equals 4?",
+       "read_aloud": "Use the number line. Find the missing number. What number is missing in box minus 3 equals 4?",
+       "model_boxes": false,
+       "answer_line": "___ − 3 = 4",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g1/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "slug": "k-missing-number-problems",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "nl10"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g1-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 20 + 3 ___ 19 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "20 + 3 = 19 + 4",
+       "answer_full": "20 + 3 = 19 + 4 (23 = 23)",
+       "points": 1,
+       "help": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "model_boxes": false,
+       "answer_line": "20 + 3 ___ 19 + 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "29": "19",
+        "34": "23",
+        "30": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g1-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 10 − 3 ___ 10 − 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "10 − 3 > 10 − 4",
+       "answer_full": "10 − 3 > 10 − 4",
+       "points": 1,
+       "help": "Write <, > or =. What number is missing in 10 minus 3 box 10 minus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 10 minus 3 box 10 minus 4?",
+       "model_boxes": false,
+       "answer_line": "10 − 3 ___ 10 − 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "20": "10"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g1-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
+       "form_prompt": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "4 + 8 = 12 cubes",
+       "answer_full": "4 + 8 = 12 cubes",
+       "points": 1,
+       "help": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
+       "read_aloud": "Rami has 4 red cubes and 8 blue cubes. Find how many cubes in all.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g1/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "9": "8",
+        "14": "12"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-operations-algebra-g1-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "form_prompt": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "whole ?, parts 6 and 9",
+       "answer_full": "whole ?, parts 6 and 9 · 6 + 9 = 15 cars",
+       "points": 1,
+       "help": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "read_aloud": "Write the numbers in the bar model. There are 6 red cars and 9 blue cars. Find how many cars in all.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-operations-algebra-g1/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "6",
+        "8": "9"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "operations-algebra",
+ "strand_name": "Operations and Algebra",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 5.63 to the nearest tenth?",
+   "say": "3.3 is between 3 and 4.",
+   "ask": "Is 3.3 closer to 3 or to 4?",
    "look_for": {
     "right": "3",
-    "mistake": "Writes 0.8 for 4: drops the 9 instead of rounding up."
+    "mistake": "Writes 4: always rounds up."
    }
   },
   {

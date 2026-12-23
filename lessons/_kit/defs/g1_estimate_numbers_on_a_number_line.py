@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Give the two 10s; ask only “before or past halfway?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept any estimate in a small range. Keep a long 0 to 100 line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: between two 10s, halfway, closer to. Leave Rami and Omar and the paint until placing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>65: halfway between 60 and 70. Shows: places using halfway.</li><li>The arrow is about 42. Shows: estimates a value; accept 41 to 43.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>65: halfway between 60 and 70. Shows: places using halfway.</li></ul>
 <h4>Show call</h4><p>Show an arrow halfway between 70 and 80 on a 0 to 100 line. “Saad says it shows 85. True or false? How do you know?” (False, about 75.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is between ___ and ___. It is closer to ___.” “It is about ___.”</p><h4>Support</h4><p>A long 0 to 100 line and a 100 square on the tables.</p>""",

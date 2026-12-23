@@ -273,7 +273,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Doubling or adding 2?” · “Halving or taking 2?” Then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: double = × 2 and half = ÷ 2 with a ten frame, and the inverse link. Leave double 20 / half of 60 and the ★★★ missing numbers until the concrete model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 8 = 16: 8 + 8 and 8 × 2. Shows: doubling as + same and × 2.</li><li>Half of 10 = 5: 10 ÷ 2 = 5. Shows: halving as ÷ 2 into 2 equal parts.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 8 = 16: 8 + 8 and 8 × 2. Shows: doubling as + same and × 2.</li></ul>
 <h4>Show call</h4><p>Show “Double ? = 18”. “How can halving help you find the missing number?” Draw out double and halve as inverses.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___. It is ___ × 2.” “Half of ___ is ___. It is ___ ÷ 2.” “Halving undoes doubling.”</p><h4>Support</h4><p>Keep ten frames, counters and cubes on the tables.</p>""",

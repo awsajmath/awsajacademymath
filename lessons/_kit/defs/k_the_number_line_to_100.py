@@ -115,7 +115,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Places 21 near 50:</b> “Is 21 more or less than 50? Which half?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and a bead string on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: complete 1s lines, including one across a ten. Leave the estimating (★★★) until counting on is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The middle of 70 to 80 is 75. Shows: reads a mark.</li><li>39 is before the middle (left of 50). Shows: estimates with the midpoint.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The middle of 70 to 80 is 75. Shows: reads a mark.</li></ul>
 <h4>Show call</h4><p>“Where does 47 go on 0 to 100? How do you know?” (Just left of 50: it is a little less than 50.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The first number is ___. The last number is ___. It goes up in ___.” “___ is left / right of 50.”</p><h4>Support</h4><p>A 0 to 100 line, a bead string and a hundred square on the tables.</p>""",

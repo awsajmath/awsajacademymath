@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Wobbly sides (Nouf):</b> “Are the sides straight? Use a ruler or the grid.”</li><li><b>Paint hides the shape:</b> “It has at least 4 sides, so it can not be a triangle.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ drawing within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw a square, rectangle, triangle and hexagon accurately. Leave the ★★★ octagon and the instructions problem until basic drawing is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a shape with 5 straight sides: a pentagon. Shows: draws and names by counting sides.</li><li>Two identical rectangles: true. Shows: the same shape can be drawn more than once.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a shape with 5 straight sides: a pentagon. Shows: draws and names by counting sides.</li></ul>
 <h4>Show call</h4><p>Draw a rectangle with a gap at one vertex, so two sides do not join. “Is this a rectangle? Why not?” (No. The sides do not join. Join back to the start.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“I have drawn a ___ because it has ___ sides and ___ vertices.”</p><h4>Support</h4><p>Rulers, geoboards and elastic bands, shape tiles to trace.</p>""",

@@ -510,7 +510,7 @@ ${main}${tw}</body></html>`;
   }
   // the parts of one shaped note: { stu, point, steps, say, student, watch, ell, tier2, other: [{label, html}], tools }
   function parts(host) {
-    const P = { stu: [], point: [], steps: [], say: [], student: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
+    const P = { stu: [], point: [], steps: [], say: [], student: [], tell: [], watch: [], ell: [], tier2: [], other: [], tools: null, support: null, best: null };
     const inner = gbl => { const c = gbl.cloneNode(true); const s = c.querySelector('.gsub'); const sub = s ? s.textContent.replace(/:\s*$/, '').trim() : '';
       if (s) s.remove(); let h = c.innerHTML.trim(); const m = h.match(/^<p>([\s\S]*)<\/p>$/); if (m && !/<p>/.test(m[1])) h = m[1].trim(); return { sub, h }; };
     const stepsOf = h => { const box = document.createElement('div'); box.innerHTML = h;
@@ -535,7 +535,7 @@ ${main}${tw}</body></html>`;
         if (kind === 'stu') P.stu.push(h);
         else if (kind === 'pt') P.point.push(sub ? `<b>${esc(sub)}:</b> ${h}` : h);
         else if (kind === 'do') { if (sub) P.other.push({ label: sub, html: h }); else P.steps.push(...stepsOf(h)); }
-        else if (kind === 'say') { if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
+        else if (kind === 'say') { if (/^tell students/i.test(sub)) P.tell.push(h); else if (/students/i.test(sub)) P.student.push(h); else P.say.push(h); }
         else if (kind === 'watch') P.watch.push(h);
         else if (kind === 'acc') { if (/tier|sped/i.test(sub)) P.tier2.push(/sped/i.test(sub) ? `<b>SPED:</b> ${h}` : h); else P.ell.push(h); }
         else P.other.push({ label: sub || label, html: h });
@@ -543,7 +543,7 @@ ${main}${tw}</body></html>`;
     });
     return P;
   }
-  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
+  const hasParts = P => P.stu.length + P.steps.length + P.say.length + P.student.length + P.tell.length + P.watch.length + P.ell.length + P.tier2.length + P.point.length > 0;
   const unq = h => h.replace(/<b class="kw">“([\s\S]*?)”<\/b>/g, '“$1”');   // the Say line is bold already
   const watchHtml = h => h.replace(/\s*Response:\s*/i, '<br><b class="rs">Say:</b> ');
 
@@ -565,6 +565,8 @@ ${main}${tw}</body></html>`;
     let h = '';
     if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     P.say.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-say">${unq(s)}</span></div>`; });
+    // Tell students = the teacher's words to the class (final audit, 23 Dec: "Use a ruler." was shown as what students say)
+    P.tell.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-st tws-tell">Tell students: <b>${unq(s)}</b></span></div>`; });
     P.student.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-stic">🙋</span><span class="tws-st">Students say: <b>${unq(s)}</b></span></div>`; });
     const fold = P.steps.length > STEPS_SHOWN + 1;
     P.steps.forEach((s, i) => {
@@ -759,7 +761,7 @@ ${main}${tw}</body></html>`;
     if (P.point.length) h += `<h5 class="pt">The Essential Point</h5><p>${P.point.join(' ')}</p>`;
     if (P.steps.length) h += `<h5 class="do">Do</h5>${li(P.steps)}`;
     twOther(P).forEach(o => { h += (o.nw ? '<div class="tw-nowrite">' : '') + `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>` + (o.nw ? '</div>' : ''); });
-    if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
+    if (P.say.length || P.tell.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.concat(P.tell).map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length || P.tell.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
     if (P.watch.length) h += `<h5 class="watch">Watch for</h5><p>${P.watch.map(watchHtml).join('<br>')}</p>`;
     const acc = twAcc(P); if (acc.length) h += `<h5 class="ell">Additional supports: ELL access / Tier 2-3 access</h5><p>${acc.join('<br>')}</p>`;
     const bt = twOn('toolnotes') && bestText(P); if (bt) h += `<div class="tl bt tw-toolnotes"><b>Best tools:</b> ${bt}</div>`;
@@ -775,7 +777,7 @@ ${main}${tw}</body></html>`;
     if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
     const tn = twOn('toolnotes');
     const c2 = li(P.steps) + twOther(P).map(o => `<p${o.nw ? ' class="tw-nowrite"' : ''}><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (tn && bestText(P) ? `<p class="tl bt tw-toolnotes"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (tn && toolsText(P) ? `<p class="tl tw-toolnotes"><b>Tools:</b> ${toolsText(P)}</p>` : '');
-    const c3 = P.say.map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
+    const c3 = P.say.concat(P.tell).map(s => `<b>${unq(s)}</b>`).join('<br>') + (P.student.length ? `<br>Students: ${P.student.map(unq).join(' ')}` : '');
     const c4 = P.watch.map(watchHtml).join('<br>');
     const c5 = twAcc(P).join('<br>');
     const s = supportHtml(P);

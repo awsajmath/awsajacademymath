@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 18/4 as a mixed number?",
+   "say": "3 groups of 2 sevenths.",
+   "ask": "How many sevenths in all?",
    "look_for": {
     "right": "6/7",
-    "mistake": "Writing 4 2/4 and not simplifying."
+    "mistake": "Writes 6/21: multiplies the denominator too."
    }
   },
   {

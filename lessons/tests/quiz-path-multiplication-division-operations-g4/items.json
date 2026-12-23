@@ -49,14 +49,14 @@
        "title": "Divide by 10, 100 and 1,000"
       },
       {
-       "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-       "id": "G4_Multiply_up_to_4digit_by_1digit",
-       "title": "Multiply up to a 4-digit number by a 1-digit number"
+       "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+       "id": "G3_Multiply_2digit_by_1digit",
+       "title": "Multiply a 2-digit number by a 1-digit number"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
@@ -66,25 +66,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g4 W01 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -301,21 +289,20 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Multiply. Use the column method.",
-       "form_prompt": "Multiply. Use the column method.",
+       "prompt": "Find 3 × 27. Complete the column method.",
+       "form_prompt": "Find 3 × 27. Complete the column method. 3 × 27 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,580",
+       "answer": "81",
        "accept": [
-        "8,580",
-        "8580"
+        "81"
        ],
-       "paper_answer": "8,580",
-       "answer_full": "8,580",
+       "paper_answer": "21, 60, 81",
+       "answer_full": "21, 60, 81",
        "points": 1,
-       "help": "Multiply. Use the column method.",
-       "read_aloud": "Multiply. Use the column method.",
+       "help": "Find 3 × 27. Complete the column method.",
+       "read_aloud": "Find 3 × 27. Complete the column method.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -326,16 +313,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G4_Multiply_up_to_4digit_by_1digit",
-        "title": "Multiply up to a 4-digit number by a 1-digit number",
-        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
-        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": "shortmult"
+        "problem": "You Do 2",
+        "helper": "EXP"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -350,21 +337,20 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
+       "prompt": "Find 45 × 9 in columns.",
+       "form_prompt": "Find 45 × 9 in columns.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9,378",
+       "answer": "405",
        "accept": [
-        "9,378",
-        "9378"
+        "405"
        ],
-       "paper_answer": "9,378",
-       "answer_full": "9,378",
+       "paper_answer": "405",
+       "answer_full": "405 (45 ones = 4 tens 5 ones; 36 + 4 = 40 tens)",
        "points": 1,
-       "help": "Multiply.",
-       "read_aloud": "Multiply.",
+       "help": "Find 45 × 9 in columns.",
+       "read_aloud": "Find 45 × 9 in columns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -375,16 +361,16 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G4_Multiply_up_to_4digit_by_1digit",
-        "title": "Multiply up to a 4-digit number by a 1-digit number",
-        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
-        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "shortmult"
+        "problem": "You Do 5",
+        "helper": "SHORT"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -410,19 +396,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
-       "id": "G4_Multiply_2digit_by_2digit_area_model",
-       "title": "Multiply a 2-digit number by a 2-digit number (area model)"
+       "slug": "g3-efficient-multiplication",
+       "id": "G3_Efficient_multiplication",
+       "title": "Efficient multiplication"
       },
       {
-       "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
-       "id": "G4_Multiply_2digit_by_2digit",
-       "title": "Multiply a 2-digit number by a 2-digit number"
+       "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+       "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+       "title": "Multiply a 3-digit number by a 1-digit number"
       },
       {
-       "slug": "g4-divide-with-an-area-model",
-       "id": "G4_Divide_with_an_area_model",
-       "title": "Divide with an area model"
+       "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+       "id": "G4_Multiply_up_to_4digit_by_1digit",
+       "title": "Multiply up to a 4-digit number by a 1-digit number"
       }
      ],
      "gate": {
@@ -488,24 +474,27 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.5"
+        "3.OA.B.5"
        ],
-       "prompt": "Find 13 × 24. Complete the area model.",
-       "form_prompt": "Find 13 × 24. Complete the area model. Total: ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Work out 18 × 4. Partition 18 into 10 and 8.",
+       "form_prompt": "Work out 18 × 4. Partition 18 into 10 and 8. 10 × 4 = (a) ___ 8 × 4 = (b) ___ (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "312",
+       "answer": "40; 32; 40; 32; 72",
        "accept": [
-        "312"
+        "40; 32; 40; 32; 72",
+        "40; 32; 32; 40; 72",
+        "40, 32, 40, 32, 72",
+        "40, 32, 32, 40, 72"
        ],
-       "paper_answer": "200 + 60 + 40 + 12 = 312",
-       "answer_full": "200 + 60 + 40 + 12 = 312",
+       "paper_answer": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
+       "answer_full": "10 × 4 = 40, 8 × 4 = 32. 40 + 32 = 72",
        "points": 1,
-       "help": "Find 13 × 24. Complete the area model.",
-       "read_aloud": "Find 13 × 24. Complete the area model.",
+       "help": "Work out 18 × 4. Partition 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Work out 18 × 4. Partition 18 into 10 and 8. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Total: ___",
+       "answer_line": "10 × 4 = ___ 8 × 4 = ___ ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -514,13 +503,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit_area_model",
-        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "id": "G3_Efficient_multiplication",
+        "title": "Efficient multiplication",
+        "url": "/lessons/g3-efficient-multiplication/",
+        "slug": "g3-efficient-multiplication",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "agrid"
+        "problem": "You Do 1",
+        "helper": "arr"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -536,42 +525,40 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.5"
+        "3.OA.B.5"
        ],
-       "prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
-       "form_prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 30 × 6 and 4 × 20",
-        "b) Nothing",
-        "c) 34 + 26"
-       ],
-       "answer": "a) 30 × 6 and 4 × 20",
+       "prompt": "Work out 7 × 9. Use 7 × 10.",
+       "form_prompt": "Work out 7 × 9. Use 7 × 10. 7 × 10 = (a) ___ (b) ___ − 7 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 70; 63",
        "accept": [
-        "a) 30 × 6 and 4 × 20",
-        "a",
-        "30 × 6 and 4 × 20"
+        "70; 70; 63",
+        "70, 70, 63"
        ],
-       "paper_answer": "a) 30 × 6 and 4 × 20",
-       "answer_full": "a) 30 × 6 and 4 × 20",
+       "paper_answer": "70 − 7 = 63",
+       "answer_full": "70 − 7 = 63",
        "points": 1,
-       "help": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
-       "read_aloud": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "help": "Work out 7 × 9. Use 7 × 10. What is 7 times 10? What numbers are missing in the number sentence?",
+       "read_aloud": "Work out 7 × 9. Use 7 × 10. What is 7 times 10? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "a) 30 × 6 and 4 × 20 b) Nothing c) 34 + 26",
+       "answer_line": "7 × 10 = ___ ___ − 7 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w02.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit_area_model",
-        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "id": "G3_Efficient_multiplication",
+        "title": "Efficient multiplication",
+        "url": "/lessons/g3-efficient-multiplication/",
+        "slug": "g3-efficient-multiplication",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "arr"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -589,35 +576,37 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Use the facts.",
-       "form_prompt": "Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Work out 312 × 3 with place value counters.",
+       "form_prompt": "Work out 312 × 3 with place value counters. 312 × 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "56; 560; 69; 690",
+       "answer": "936",
        "accept": [
-        "56; 560; 69; 690",
-        "56, 560, 69, 690"
+        "936"
        ],
-       "paper_answer": "56",
-       "answer_full": "56 · 560 · 69 · 690",
+       "paper_answer": "936",
+       "answer_full": "936",
        "points": 1,
-       "help": "Use the facts. What is 8 times 7? What is 8 times 70?",
-       "read_aloud": "Use the facts. What is 8 times 7? What is 8 times 70?",
+       "help": "Work out 312 × 3 with place value counters. What is 312 times 3?",
+       "read_aloud": "Work out 312 × 3 with place value counters. What is 312 times 3?",
        "model_boxes": false,
-       "answer_line": "8 × 7 = ___ 8 × 70 = ___ 23 × 3 = ___ 23 × 30 = ___",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "312 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w02.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit",
-        "title": "Multiply a 2-digit number by a 2-digit number",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
-        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+        "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+        "title": "Multiply a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
         "week": "Week 2",
         "problem": "You Do 1",
-        "helper": ""
+        "helper": "pv_rows"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -635,41 +624,38 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Multiply. 24 × 12",
-       "form_prompt": "Multiply. 24 × 12 = ___",
-       "form": "as on paper",
+       "prompt": "Estimate 198 × 3. Then work it out.",
+       "form_prompt": "Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "288",
+       "answer": "600; 594",
        "accept": [
-        "288",
-        "48 + 240 = 288"
+        "600; 594",
+        "600, 594"
        ],
-       "paper_answer": "48 + 240 = 288",
-       "answer_full": "48 + 240 = 288",
+       "paper_answer": "594",
+       "answer_full": "Estimate 600. 198 × 3 = 594.",
        "points": 1,
-       "help": "Multiply. 24 × 12.",
-       "read_aloud": "Multiply. 24 × 12.",
+       "help": "Estimate 198 × 3. Then work it out. What is 198 times 3?",
+       "read_aloud": "Estimate 198 × 3. Then work it out. What is 198 times 3?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Estimate: 200 × 3 = ___ 198 × 3 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w02.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit",
-        "title": "Multiply a 2-digit number by a 2-digit number",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
-        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+        "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+        "title": "Multiply a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
         "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "M"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -682,24 +668,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.6"
+        "4.NBT.B.5"
        ],
-       "prompt": "Find 72 ÷ 3. Use the area model.",
-       "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
+       "prompt": "Multiply. Use the column method.",
+       "form_prompt": "Multiply. Use the column method.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "8,580",
        "accept": [
-        "24"
+        "8,580",
+        "8580"
        ],
-       "paper_answer": "24",
-       "answer_full": "24 (20 + 4)",
+       "paper_answer": "8,580",
+       "answer_full": "8,580",
        "points": 1,
-       "help": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
-       "read_aloud": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
+       "help": "Multiply. Use the column method.",
+       "read_aloud": "Multiply. Use the column method.",
        "model_boxes": false,
-       "answer_line": "72 ÷ 3 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -708,13 +695,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G4_Divide_with_an_area_model",
-        "title": "Divide with an area model",
-        "url": "/lessons/g4-divide-with-an-area-model/",
-        "slug": "g4-divide-with-an-area-model",
+        "id": "G4_Multiply_up_to_4digit_by_1digit",
+        "title": "Multiply up to a 4-digit number by a 1-digit number",
+        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
         "week": "Week 2",
         "problem": "Exit ticket 1",
-        "helper": ""
+        "helper": "shortmult"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -730,24 +717,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NBT.B.6"
+        "4.NBT.B.5"
        ],
-       "prompt": "Find 345 ÷ 5. Use the area model.",
-       "form_prompt": "Find 345 ÷ 5. Use the area model. 345 ÷ 5 = ___",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "69",
+       "answer": "9,378",
        "accept": [
-        "69"
+        "9,378",
+        "9378"
        ],
-       "paper_answer": "69",
-       "answer_full": "69 (60 + 9)",
+       "paper_answer": "9,378",
+       "answer_full": "9,378",
        "points": 1,
-       "help": "Find 345 ÷ 5. Use the area model. What is 345 divided by 5?",
-       "read_aloud": "Find 345 ÷ 5. Use the area model. What is 345 divided by 5?",
+       "help": "Multiply.",
+       "read_aloud": "Multiply.",
        "model_boxes": false,
-       "answer_line": "345 ÷ 5 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -756,13 +744,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G4_Divide_with_an_area_model",
-        "title": "Divide with an area model",
-        "url": "/lessons/g4-divide-with-an-area-model/",
-        "slug": "g4-divide-with-an-area-model",
+        "id": "G4_Multiply_up_to_4digit_by_1digit",
+        "title": "Multiply up to a 4-digit number by a 1-digit number",
+        "url": "/lessons/g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/",
+        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "shortmult"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -791,19 +779,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-short-division",
-       "id": "G4_Short_division",
-       "title": "Short division"
+       "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+       "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+       "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
       },
       {
-       "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-       "id": "G4_Divide_4digit_by_1digit",
-       "title": "Divide a 4-digit number by a 1-digit number"
+       "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+       "id": "G4_Multiply_2digit_by_2digit_area_model",
+       "title": "Multiply a 2-digit number by a 2-digit number (area model)"
       },
       {
-       "slug": "g4-divide-with-remainders",
-       "id": "G4_Divide_with_remainders",
-       "title": "Divide with remainders"
+       "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+       "id": "G4_Multiply_2digit_by_2digit",
+       "title": "Multiply a 2-digit number by a 2-digit number"
       }
      ],
      "gate": {
@@ -848,12 +836,1212 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
        "id": "quiz-path-multiplication-division-operations-g4-w03-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 80 ÷ 4.",
+       "form_prompt": "Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 2; 20",
+       "accept": [
+        "2; 2; 20",
+        "2, 2, 20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "2; 2 tens; 20",
+       "points": 1,
+       "help": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
+       "read_aloud": "Find 80 ÷ 4. What is 8 divided by 4? What is 80 divided by 4?",
+       "model_boxes": false,
+       "answer_line": "8 ÷ 4 = ___ 8 tens ÷ 4 = ___ tens 80 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 60 × 4.",
+       "form_prompt": "Find 60 × 4. 6 × 4 = (a) ___ 6 tens × 4 = (b) ___ tens 60 × 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 24; 240",
+       "accept": [
+        "24; 24; 240",
+        "24, 24, 240"
+       ],
+       "paper_answer": "240",
+       "answer_full": "24; 24 tens; 240",
+       "points": 1,
+       "help": "Find 60 × 4. What is 6 times 4? What is 60 times 4?",
+       "read_aloud": "Find 60 × 4. What is 6 times 4? What is 60 times 4?",
+       "model_boxes": false,
+       "answer_line": "6 × 4 = ___ 6 tens × 4 = ___ tens 60 × 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 13 × 24. Complete the area model.",
+       "form_prompt": "Find 13 × 24. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "312",
+       "accept": [
+        "312"
+       ],
+       "paper_answer": "200 + 60 + 40 + 12 = 312",
+       "answer_full": "200 + 60 + 40 + 12 = 312",
+       "points": 1,
+       "help": "Find 13 × 24. Complete the area model.",
+       "read_aloud": "Find 13 × 24. Complete the area model.",
+       "model_boxes": false,
+       "answer_line": "Total: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit_area_model",
+        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "agrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "form_prompt": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 30 × 6 and 4 × 20",
+        "b) Nothing",
+        "c) 34 + 26"
+       ],
+       "answer": "a) 30 × 6 and 4 × 20",
+       "accept": [
+        "a) 30 × 6 and 4 × 20",
+        "a",
+        "30 × 6 and 4 × 20"
+       ],
+       "paper_answer": "a) 30 × 6 and 4 × 20",
+       "answer_full": "a) 30 × 6 and 4 × 20",
+       "points": 1,
+       "help": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "read_aloud": "Fatima finds 34 × 26 with only 30 × 20 and 4 × 6. Circle what is missing.",
+       "model_boxes": false,
+       "answer_line": "a) 30 × 6 and 4 × 20 b) Nothing c) 34 + 26",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit_area_model",
+        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Use the facts.",
+       "form_prompt": "Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "56; 560; 69; 690",
+       "accept": [
+        "56; 560; 69; 690",
+        "56, 560, 69, 690"
+       ],
+       "paper_answer": "56",
+       "answer_full": "56 · 560 · 69 · 690",
+       "points": 1,
+       "help": "Use the facts. What is 8 times 7? What is 8 times 70?",
+       "read_aloud": "Use the facts. What is 8 times 7? What is 8 times 70?",
+       "model_boxes": false,
+       "answer_line": "8 × 7 = ___ 8 × 70 = ___ 23 × 3 = ___ 23 × 30 = ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit",
+        "title": "Multiply a 2-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Multiply. 24 × 12",
+       "form_prompt": "Multiply. 24 × 12 = ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "288",
+       "accept": [
+        "288",
+        "48 + 240 = 288"
+       ],
+       "paper_answer": "48 + 240 = 288",
+       "answer_full": "48 + 240 = 288",
+       "points": 1,
+       "help": "Multiply. 24 × 12.",
+       "read_aloud": "Multiply. 24 × 12.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit",
+        "title": "Multiply a 2-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g4/w04.pdf",
+     "key": "quiz-path-multiplication-division-operations-g4/w04-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g4/w04.html",
+     "key_html": "quiz-path-multiplication-division-operations-g4/w04-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-scaling",
+       "id": "G2_Scaling",
+       "title": "Scaling"
+      },
+      {
+       "slug": "g4-multiplicative-comparison-times-as-many",
+       "id": "G4_Multiplicative_comparison_times_as_many",
+       "title": "Multiplicative comparison: times as many"
+      },
+      {
+       "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+       "id": "G4_Multiplicative_comparison_word_problems",
+       "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.1"
+       ],
+       "prompt": "Rashid has 6 bananas. Huda has 7 times as many. Find how many Huda has.",
+       "form_prompt": "Rashid has 6 bananas. Huda has 7 times as many. Find how many Huda has. ___ bananas",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "7 × 6 = 42 bananas",
+       "answer_full": "7 × 6 = 42 bananas",
+       "points": 1,
+       "help": "Rashid has 6 bananas. Huda has 7 times as many. Find how many Huda has. How many bananas?",
+       "read_aloud": "Rashid has 6 bananas. Huda has 7 times as many. Find how many Huda has. How many bananas?",
+       "model_boxes": false,
+       "answer_line": "___ bananas",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Scaling",
+        "title": "Scaling",
+        "url": "/lessons/g2-scaling/",
+        "slug": "g2-scaling",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": "cmp_bars"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "6",
+        "6": "7",
+        "30": "42"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.1"
+       ],
+       "prompt": "Saad has 5 cards. Laith has 4 times as many. Find how many Laith has.",
+       "form_prompt": "Saad has 5 cards. Laith has 4 times as many. Find how many Laith has. 4 × 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 cards",
+       "answer_full": "20 cards",
+       "points": 1,
+       "help": "Saad has 5 cards. Laith has 4 times as many. Find how many Laith has. What is 4 times 5?",
+       "read_aloud": "Saad has 5 cards. Laith has 4 times as many. Find how many Laith has. What is 4 times 5?",
+       "model_boxes": false,
+       "answer_line": "4 × 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Scaling",
+        "title": "Scaling",
+        "url": "/lessons/g2-scaling/",
+        "slug": "g2-scaling",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": "cmp_bars"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.1"
+       ],
+       "prompt": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
+       "form_prompt": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 7; 21",
+       "accept": [
+        "3; 7; 21",
+        "3, 7, 21"
+       ],
+       "paper_answer": "21 stickers",
+       "answer_full": "Maha: shade 1 box (7). Luay: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
+       "points": 1,
+       "help": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
+       "read_aloud": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
+       "model_boxes": false,
+       "answer_line": "l = ___ × ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w04.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Multiplicative_comparison_times_as_many",
+        "title": "Multiplicative comparison: times as many",
+        "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
+        "slug": "g4-multiplicative-comparison-times-as-many",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": "cmp_bars"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.1"
+       ],
+       "prompt": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
+       "form_prompt": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh? d = (a) ___ × (b) ___ d = (c) ___ pounds Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 9; 36",
+       "accept": [
+        "4; 9; 36",
+        "4, 9, 36",
+        "9; 4; 36",
+        "9, 4, 36"
+       ],
+       "paper_answer": "d = 4 × 9 = 36 pounds",
+       "answer_full": "d = 4 × 9 = 36 pounds.",
+       "points": 1,
+       "help": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
+       "read_aloud": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
+       "model_boxes": false,
+       "answer_line": "d = ___ × ___ d = ___ pounds",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiplicative_comparison_times_as_many",
+        "title": "Multiplicative comparison: times as many",
+        "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
+        "slug": "g4-multiplicative-comparison-times-as-many",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.2"
+       ],
+       "prompt": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
+       "form_prompt": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet? 90 = 9 × h h = (a) ___ ÷ (b) ___ = (c) ___ The helmet costs QR (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "90; 9; 10; 10",
+       "accept": [
+        "90; 9; 10; 10",
+        "90, 9, 10, 10"
+       ],
+       "paper_answer": "h = 90 ÷ 9 = 10",
+       "answer_full": "h = 90 ÷ 9 = 10. The helmet costs QR 10.",
+       "points": 1,
+       "help": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
+       "read_aloud": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
+       "model_boxes": false,
+       "answer_line": "90 = 9 × h h = ___ ÷ ___ = ___ The helmet costs QR ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiplicative_comparison_word_problems",
+        "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+        "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
+        "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.A.2"
+       ],
+       "prompt": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.",
+       "form_prompt": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? (a) ___ = n × (b) ___ n = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 6; 7",
+       "accept": [
+        "42; 6; 7",
+        "42;6;7",
+        "42, 6, 7"
+       ],
+       "paper_answer": "42 = n × 6. n = 42 ÷ 6 = 7",
+       "answer_full": "42 = n × 6. n = 42 ÷ 6 = 7. 7 times as many.",
+       "points": 1,
+       "help": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.",
+       "read_aloud": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.",
+       "model_boxes": false,
+       "answer_line": "___ = n × ___ n = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiplicative_comparison_word_problems",
+        "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+        "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
+        "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g4/w05.pdf",
+     "key": "quiz-path-multiplication-division-operations-g4/w05-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g4/w05.html",
+     "key_html": "quiz-path-multiplication-division-operations-g4/w05-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+       "id": "G3_Divide_2digit_by_1digit_1",
+       "title": "Divide a 2-digit number by a 1-digit number (1)"
+      },
+      {
+       "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+       "id": "G2_Divide_2digit_by_1digit_with_remainders",
+       "title": "Divide a 2-digit number by a 1-digit number - with remainders"
+      },
+      {
+       "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+       "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
+       "title": "Divide a 3-digit number by a 1-digit number"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W05 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W05 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W05 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W05 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W05 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Complete. Find 86 ÷ 2.",
+       "form_prompt": "Complete. Find 86 ÷ 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "40 + 3 = 43",
+       "answer_full": "40 + 3 = 43",
+       "points": 1,
+       "help": "Complete. Find 86 ÷ 2.",
+       "read_aloud": "Complete. Find 86 ÷ 2.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w05.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+        "week": "Week 5",
+        "problem": "You Do 1",
+        "helper": "pwd"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Read one row. Find 48 ÷ 4.",
+       "form_prompt": "Read one row. Find 48 ÷ 4. 48 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Read one row. Find 48 ÷ 4. What is 48 divided by 4?",
+       "read_aloud": "Read one row. Find 48 ÷ 4. What is 48 divided by 4?",
+       "model_boxes": false,
+       "answer_line": "48 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w05.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Divide_2digit_by_1digit_1",
+        "title": "Divide a 2-digit number by a 1-digit number (1)",
+        "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+        "week": "Week 5",
+        "problem": "You Do 2",
+        "helper": "share"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Count the jumps of 3. Complete.",
+       "form_prompt": "Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2",
+       "accept": [
+        "6; 2",
+        "6, 2"
+       ],
+       "paper_answer": "6 r 2",
+       "answer_full": "6 r 2",
+       "points": 1,
+       "help": "Count the jumps of 3. Complete.",
+       "read_aloud": "Count the jumps of 3. Complete.",
+       "model_boxes": false,
+       "answer_line": "20 ÷ 3 = ___ r ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Divide_2digit_by_1digit_with_remainders",
+        "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+        "url": "/lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+        "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+        "week": "Week 5",
+        "problem": "You Do 3",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Find 26 ÷ 4.",
+       "form_prompt": "Find 26 ÷ 4. 26 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2",
+       "accept": [
+        "6; 2",
+        "6, 2"
+       ],
+       "paper_answer": "6 r 2",
+       "answer_full": "6 r 2",
+       "points": 1,
+       "help": "Find 26 ÷ 4.",
+       "read_aloud": "Find 26 ÷ 4.",
+       "model_boxes": false,
+       "answer_line": "26 ÷ 4 = ___ r ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Divide_2digit_by_1digit_with_remainders",
+        "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+        "url": "/lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+        "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w05-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Find 486 ÷ 2.",
+       "form_prompt": "Find 486 ÷ 2. 486 ÷ 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "243",
+       "accept": [
+        "243"
+       ],
+       "paper_answer": "400 + 80 + 6: 200 + 40 + 3 = 243",
+       "answer_full": "400 + 80 + 6: 200 + 40 + 3 = 243",
+       "points": 1,
+       "help": "Find 486 ÷ 2. What is 486 divided by 2?",
+       "read_aloud": "Find 486 ÷ 2. What is 486 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "486 ÷ 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w05.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
+        "title": "Divide a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-divide-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+        "week": "Week 5",
+        "problem": "You Do 1",
+        "helper": "pwb"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w05-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Find 636 ÷ 6. Partition.",
+       "form_prompt": "Find 636 ÷ 6. Partition. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "100; 6; 106",
+       "accept": [
+        "100; 6; 106",
+        "100, 6, 106"
+       ],
+       "paper_answer": "106",
+       "answer_full": "100; 6; 106",
+       "points": 1,
+       "help": "Find 636 ÷ 6. Partition. What numbers are missing in the number sentence?",
+       "read_aloud": "Find 636 ÷ 6. Partition. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "600 ÷ 6 = ___ 36 ÷ 6 = ___ 636 ÷ 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
+        "title": "Divide a 3-digit number by a 1-digit number",
+        "url": "/lessons/g3-divide-a-3-digit-number-by-a-1-digit-number/",
+        "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w06": {
+     "name": "Week 6 quiz",
+     "week": 6,
+     "unit_week": 6,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g4/w06.pdf",
+     "key": "quiz-path-multiplication-division-operations-g4/w06-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g4/w06.html",
+     "key_html": "quiz-path-multiplication-division-operations-g4/w06-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-divide-with-an-area-model",
+       "id": "G4_Divide_with_an_area_model",
+       "title": "Divide with an area model"
+      },
+      {
+       "slug": "g4-short-division",
+       "id": "G4_Short_division",
+       "title": "Short division"
+      },
+      {
+       "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+       "id": "G4_Divide_4digit_by_1digit",
+       "title": "Divide a 4-digit number by a 1-digit number"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W06 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w06-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Find 72 ÷ 3. Use the area model.",
+       "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24 (20 + 4)",
+       "points": 1,
+       "help": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
+       "read_aloud": "Find 72 ÷ 3. Use the area model. What is 72 divided by 3?",
+       "model_boxes": false,
+       "answer_line": "72 ÷ 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w06.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Divide_with_an_area_model",
+        "title": "Divide with an area model",
+        "url": "/lessons/g4-divide-with-an-area-model/",
+        "slug": "g4-divide-with-an-area-model",
+        "week": "Week 6",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w06-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Find 345 ÷ 5. Use the area model.",
+       "form_prompt": "Find 345 ÷ 5. Use the area model. 345 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "69",
+       "accept": [
+        "69"
+       ],
+       "paper_answer": "69",
+       "answer_full": "69 (60 + 9)",
+       "points": 1,
+       "help": "Find 345 ÷ 5. Use the area model. What is 345 divided by 5?",
+       "read_aloud": "Find 345 ÷ 5. Use the area model. What is 345 divided by 5?",
+       "model_boxes": false,
+       "answer_line": "345 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w06.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Divide_with_an_area_model",
+        "title": "Divide with an area model",
+        "url": "/lessons/g4-divide-with-an-area-model/",
+        "slug": "g4-divide-with-an-area-model",
+        "week": "Week 6",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w06-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -879,15 +2067,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
-        "cell": "youdo-0"
+        "html": "quiz-path-multiplication-division-operations-g4/w06.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
         "url": "/lessons/g4-short-division/",
         "slug": "g4-short-division",
-        "week": "Week 3",
+        "week": "Week 6",
         "problem": "You Do 3",
         "helper": "bus"
        },
@@ -900,8 +2088,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w03-2",
-       "n": 2,
+       "id": "quiz-path-multiplication-division-operations-g4-w06-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -927,15 +2115,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
-        "cell": "youdo-1"
+        "html": "quiz-path-multiplication-division-operations-g4/w06.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
         "url": "/lessons/g4-short-division/",
         "slug": "g4-short-division",
-        "week": "Week 3",
+        "week": "Week 6",
         "problem": "You Do 4",
         "helper": "bus"
        },
@@ -948,8 +2136,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w03-3",
-       "n": 3,
+       "id": "quiz-path-multiplication-division-operations-g4-w06-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -982,7 +2170,7 @@
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
         "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-        "week": "Week 3",
+        "week": "Week 6",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -995,8 +2183,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w03-4",
-       "n": 4,
+       "id": "quiz-path-multiplication-division-operations-g4-w06-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1023,15 +2211,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-multiplication-division-operations-g4/w06.html",
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
         "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-        "week": "Week 3",
+        "week": "Week 6",
         "problem": "You Do 2",
         "helper": "bus"
        },
@@ -1042,10 +2230,90 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w07": {
+     "name": "Week 7 quiz",
+     "week": 7,
+     "unit_week": 7,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g4/w07.pdf",
+     "key": "quiz-path-multiplication-division-operations-g4/w07-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g4/w07.html",
+     "key_html": "quiz-path-multiplication-division-operations-g4/w07-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-divide-with-remainders",
+       "id": "G4_Divide_with_remainders",
+       "title": "Divide with remainders"
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w03-5",
-       "n": 5,
+       "slug": "g4-factors",
+       "id": "G4_Factors",
+       "title": "Factors"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W07 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w07-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1072,15 +2340,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-multiplication-division-operations-g4/w07.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "slug": "g4-divide-with-remainders",
-        "week": "Week 3",
+        "week": "Week 7",
         "problem": "You Do 2",
         "helper": "B"
        },
@@ -1093,8 +2361,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w03-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-g4-w07-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1121,15 +2389,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w03.html",
-        "cell": "youdo-5"
+        "html": "quiz-path-multiplication-division-operations-g4/w07.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
         "slug": "g4-divide-with-remainders",
-        "week": "Week 3",
+        "week": "Week 7",
         "problem": "You Do 3",
         "helper": "B"
        },
@@ -1140,90 +2408,58 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w04": {
-     "name": "Week 4 quiz",
-     "week": 4,
-     "unit_week": 4,
-     "block": null,
-     "subtitle": "Multiplication and division pathway · review day",
-     "paper": "quiz-path-multiplication-division-operations-g4/w04.pdf",
-     "key": "quiz-path-multiplication-division-operations-g4/w04-key.pdf",
-     "html": "quiz-path-multiplication-division-operations-g4/w04.html",
-     "key_html": "quiz-path-multiplication-division-operations-g4/w04-key.html",
-     "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g4-factors",
-       "id": "G4_Factors",
-       "title": "Factors"
       },
       {
-       "slug": "g4-prime-numbers",
-       "id": "G4_Prime_numbers",
-       "title": "Prime numbers"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+       "id": "quiz-path-multiplication-division-operations-g4-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Divide. 7,415 ÷ 8",
+       "form_prompt": "Divide. 7,415 ÷ 8",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "926 r 7",
+       "accept": [
+        "926 r 7"
+       ],
+       "paper_answer": "926 r 7",
+       "answer_full": "7 ÷ 8 = 0 r 7, 74 ÷ 8 = 9 r 2, 21 ÷ 8 = 2 r 5, 55 ÷ 8 = 6 r 7. 7,415 ÷ 8 = 926 r 7",
+       "points": 1,
+       "help": "Divide. 7,415 ÷ 8.",
+       "read_aloud": "Divide. 7,415 ÷ 8.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g4/w07.html",
+        "cell": "youdo-2"
        },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+       "source_lesson": {
+        "id": "G4_Divide_with_remainders",
+        "title": "Divide with remainders",
+        "url": "/lessons/g4-divide-with-remainders/",
+        "slug": "g4-divide-with-remainders",
+        "week": "Week 7",
+        "problem": "You Do 4",
+        "helper": "B"
        },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W04 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
        }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 4
-     },
-     "items": [
+      },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w04-1",
-       "n": 1,
+       "id": "quiz-path-multiplication-division-operations-g4-w07-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1261,7 +2497,7 @@
         "title": "Factors",
         "url": "/lessons/g4-factors/",
         "slug": "g4-factors",
-        "week": "Week 4",
+        "week": "Week 7",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -1274,8 +2510,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w04-2",
-       "n": 2,
+       "id": "quiz-path-multiplication-division-operations-g4-w07-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1317,7 +2553,7 @@
         "title": "Factors",
         "url": "/lessons/g4-factors/",
         "slug": "g4-factors",
-        "week": "Week 4",
+        "week": "Week 7",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1331,8 +2567,8 @@
        "multi": true
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w04-3",
-       "n": 3,
+       "id": "quiz-path-multiplication-division-operations-g4-w07-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1370,7 +2606,7 @@
         "title": "Factors",
         "url": "/lessons/g4-factors/",
         "slug": "g4-factors",
-        "week": "Week 4",
+        "week": "Week 7",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1381,10 +2617,77 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      }
+     ]
+    },
+    "w08": {
+     "name": "Week 8 quiz",
+     "week": 8,
+     "unit_week": 8,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g4/w08.pdf",
+     "key": "quiz-path-multiplication-division-operations-g4/w08-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g4/w08.html",
+     "key_html": "quiz-path-multiplication-division-operations-g4/w08-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-prime-numbers",
+       "id": "G4_Prime_numbers",
+       "title": "Prime numbers"
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w04-4",
-       "n": 4,
+       "slug": "g4-solve-problems-with-multiplication",
+       "id": "G4_Solve_problems_with_multiplication",
+       "title": "Solve problems with multiplication"
+      },
+      {
+       "slug": "g4-solve-problems-with-multiplication-and-division",
+       "id": "G4_Solve_problems_mult_and_div",
+       "title": "Solve problems with multiplication and division"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W08 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W08 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W08 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w08-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1410,15 +2713,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w04.html",
-        "cell": "youdo-3"
+        "html": "quiz-path-multiplication-division-operations-g4/w08.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
         "slug": "g4-prime-numbers",
-        "week": "Week 4",
+        "week": "Week 8",
         "problem": "You Do 6",
         "helper": "grid100"
        },
@@ -1431,8 +2734,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w04-5",
-       "n": 5,
+       "id": "quiz-path-multiplication-division-operations-g4-w08-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1466,7 +2769,7 @@
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
         "slug": "g4-prime-numbers",
-        "week": "Week 4",
+        "week": "Week 8",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1479,340 +2782,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Circle the only even prime number.",
-       "form_prompt": "Circle the only even prime number.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2",
-        "10",
-        "4"
-       ],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2 (factors 1 and 2)",
-       "points": 1,
-       "help": "Circle the only even prime number. Is it 2, 10 or 4?",
-       "read_aloud": "Circle the only even prime number. Is it 2, 10 or 4?",
-       "model_boxes": false,
-       "answer_line": "2 10 4",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Prime_numbers",
-        "title": "Prime numbers",
-        "url": "/lessons/g4-prime-numbers/",
-        "slug": "g4-prime-numbers",
-        "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w05": {
-     "name": "Week 5 quiz",
-     "week": 5,
-     "unit_week": 5,
-     "block": null,
-     "subtitle": "Multiplication and division pathway · review day",
-     "paper": "quiz-path-multiplication-division-operations-g4/w05.pdf",
-     "key": "quiz-path-multiplication-division-operations-g4/w05-key.pdf",
-     "html": "quiz-path-multiplication-division-operations-g4/w05.html",
-     "key_html": "quiz-path-multiplication-division-operations-g4/w05-key.html",
-     "pages": 3,
-     "minutes": 12,
-     "merged_weeks": [
-      6
-     ],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g4-multiplicative-comparison-times-as-many",
-       "id": "G4_Multiplicative_comparison_times_as_many",
-       "title": "Multiplicative comparison: times as many"
-      },
-      {
-       "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-       "id": "G4_Multiplicative_comparison_word_problems",
-       "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)"
-      },
-      {
-       "slug": "g4-solve-problems-with-multiplication",
-       "id": "G4_Solve_problems_with_multiplication",
-       "title": "Solve problems with multiplication"
-      },
-      {
-       "slug": "g4-solve-problems-with-multiplication-and-division",
-       "id": "G4_Solve_problems_mult_and_div",
-       "title": "Solve problems with multiplication and division"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05",
-        "rule": "count",
-        "msg": "8 questions (pathway: 6)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g4 W05 8",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 5
-     },
-     "items": [
-      {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.A.1"
-       ],
-       "prompt": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
-       "form_prompt": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 7; 21",
-       "accept": [
-        "3; 7; 21",
-        "3, 7, 21",
-        "7; 3; 21",
-        "7, 3, 21"
-       ],
-       "paper_answer": "21 stickers",
-       "answer_full": "Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
-       "points": 1,
-       "help": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
-       "read_aloud": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
-       "model_boxes": false,
-       "answer_line": "l = ___ × ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w05.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Multiplicative_comparison_times_as_many",
-        "title": "Multiplicative comparison: times as many",
-        "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "slug": "g4-multiplicative-comparison-times-as-many",
-        "week": "Week 5",
-        "problem": "You Do 6",
-        "helper": "cmp_bars"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.A.1"
-       ],
-       "prompt": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
-       "form_prompt": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh? d = (a) ___ × (b) ___ d = (c) ___ pounds Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 9; 36",
-       "accept": [
-        "4; 9; 36",
-        "4, 9, 36",
-        "9; 4; 36",
-        "9, 4, 36"
-       ],
-       "paper_answer": "d = 4 × 9 = 36 pounds",
-       "answer_full": "d = 4 × 9 = 36 pounds.",
-       "points": 1,
-       "help": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
-       "read_aloud": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
-       "model_boxes": false,
-       "answer_line": "d = ___ × ___ d = ___ pounds",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Multiplicative_comparison_times_as_many",
-        "title": "Multiplicative comparison: times as many",
-        "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "slug": "g4-multiplicative-comparison-times-as-many",
-        "week": "Week 5",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-3",
+       "id": "quiz-path-multiplication-division-operations-g4-w08-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.A.2"
-       ],
-       "prompt": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
-       "form_prompt": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet? 90 = 9 × h h = (a) ___ ÷ (b) ___ = (c) ___ The helmet costs QR (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "90; 9; 10; 10",
-       "accept": [
-        "90; 9; 10; 10",
-        "90, 9, 10, 10"
-       ],
-       "paper_answer": "h = 90 ÷ 9 = 10",
-       "answer_full": "h = 90 ÷ 9 = 10. The helmet costs QR 10.",
-       "points": 1,
-       "help": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
-       "read_aloud": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?",
-       "model_boxes": false,
-       "answer_line": "90 = 9 × h h = ___ ÷ ___ = ___ The helmet costs QR ___",
-       "scoring": "teacher",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Multiplicative_comparison_word_problems",
-        "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-        "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-        "week": "Week 5",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.A.2"
-       ],
-       "prompt": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n.",
-       "form_prompt": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n. (a) ___ = n × (b) ___ n = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "42; 6; 7",
-       "accept": [
-        "42; 6; 7",
-        "42, 6, 7"
-       ],
-       "paper_answer": "42 = n × 6. n = 42 ÷ 6 = 7",
-       "answer_full": "42 = n × 6. n = 42 ÷ 6 = 7. 7 times as many.",
-       "points": 1,
-       "help": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n.",
-       "read_aloud": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n.",
-       "model_boxes": false,
-       "answer_line": "___ = n × ___ n = ___",
-       "scoring": "teacher",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Multiplicative_comparison_word_problems",
-        "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-        "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-        "week": "Week 5",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-5",
-       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1840,15 +2811,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w05.html",
-        "cell": "youdo-4"
+        "html": "quiz-path-multiplication-division-operations-g4/w08.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g4-solve-problems-with-multiplication/",
         "slug": "g4-solve-problems-with-multiplication",
-        "week": "Week 5",
+        "week": "Week 8",
         "problem": "You Do 1",
         "helper": "adjust_bar"
        },
@@ -1865,8 +2836,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-6",
-       "n": 6,
+       "id": "quiz-path-multiplication-division-operations-g4-w08-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1900,7 +2871,7 @@
         "title": "Solve problems with multiplication",
         "url": "/lessons/g4-solve-problems-with-multiplication/",
         "slug": "g4-solve-problems-with-multiplication",
-        "week": "Week 5",
+        "week": "Week 8",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1917,8 +2888,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-7",
-       "n": 7,
+       "id": "quiz-path-multiplication-division-operations-g4-w08-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1963,7 +2934,7 @@
         "title": "Solve problems with multiplication and division",
         "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
         "slug": "g4-solve-problems-with-multiplication-and-division",
-        "week": "Week 5",
+        "week": "Week 8",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1976,8 +2947,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g4-w05-8",
-       "n": 8,
+       "id": "quiz-path-multiplication-division-operations-g4-w08-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2022,7 +2993,7 @@
         "title": "Solve problems with multiplication and division",
         "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
         "slug": "g4-solve-problems-with-multiplication-and-division",
-        "week": "Week 5",
+        "week": "Week 8",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2043,10 +3014,8 @@
  "strand_name": "Multiplication and Division",
  "lessons_per_week": 3,
  "skipped_optional": [
-  "g4-efficient-division",
-  "g4-common-multiples",
-  "g4-common-factors",
-  "g4-multiples-of-10-100-and-1000"
+  "g4-multiples-of-10-100-and-1000",
+  "g4-efficient-division"
  ],
  "left_out": [
   {

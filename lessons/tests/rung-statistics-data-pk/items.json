@@ -1,0 +1,376 @@
+{
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
+ "unit": "RUNG.statistics-data.PK",
+ "name": "Statistics and Data",
+ "grade": "PK",
+ "strand": "Statistics and Data",
+ "slug": "rung-statistics-data-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Pathway step check",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "PK_Sort_objects_to_a_type",
+     "title": "Sort objects to a type",
+     "week": "W00",
+     "codes": [
+      "K.MD.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.PK Step pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of PK_Sort_objects_to_a_type as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.PK Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Sort_objects_to_a_type as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.PK Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Sort_objects_to_a_type as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.PK Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Sort_objects_to_a_type as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.PK Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Sort_objects_to_a_type as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.PK Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of PK_Sort_objects_to_a_type as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Before",
+     "paper": "rung-statistics-data-pk/rung-pre.pdf",
+     "key": "rung-statistics-data-pk/rung-pre-key.pdf",
+     "pages": 1,
+     "minutes": 2,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_PK-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Draw 1 more that belongs.",
+       "form_prompt": "Draw 1 more that belongs. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any fruit drawn in the hoop",
+       "answer_full": "any fruit drawn in the hoop",
+       "points": 1,
+       "help": "Say: \"Draw 1 more that belongs.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 more that belongs.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-pk/img/RUNG_statistics-data_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sort-objects-to-a-type"
+      },
+      {
+       "id": "RUNG_statistics-data_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Circle the cars.",
+       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 cars",
+       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "points": 1,
+       "help": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-pk/img/RUNG_statistics-data_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sort-objects-to-a-type"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-statistics-data-pk/rung-post.pdf",
+     "key": "rung-statistics-data-pk/rung-post-key.pdf",
+     "pages": 1,
+     "minutes": 2,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_PK-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Circle the cars.",
+       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 cars",
+       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "points": 1,
+       "help": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-pk/img/RUNG_statistics-data_PK-rung-post-1.png",
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sort-objects-to-a-type"
+      },
+      {
+       "id": "RUNG_statistics-data_PK-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Circle all the acorns.",
+       "form_prompt": "Circle all the acorns. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 acorns",
+       "answer_full": "the 3 acorns",
+       "points": 1,
+       "help": "Say: \"Circle all the acorns.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the acorns.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-pk/img/RUNG_statistics-data_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sort-objects-to-a-type"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-statistics-data-pk/rung-postb.pdf",
+     "key": "rung-statistics-data-pk/rung-postb-key.pdf",
+     "pages": 1,
+     "minutes": 2,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_PK-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Circle all the star buttons.",
+       "form_prompt": "Circle all the star buttons. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 star buttons",
+       "answer_full": "the 3 star buttons",
+       "points": 1,
+       "help": "Say: \"Circle all the star buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the star buttons.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-pk/img/RUNG_statistics-data_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "mixed"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sort-objects-to-a-type"
+      },
+      {
+       "id": "RUNG_statistics-data_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Match each one to its hoop. Draw a line.",
+       "form_prompt": "Match each one to its hoop. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "leaves to the leaf hoop, stones to the stone hoop",
+       "answer_full": "leaves to the leaf hoop, stones to the stone hoop",
+       "points": 1,
+       "help": "Say: \"Match each one to its hoop. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each one to its hoop. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-pk/img/RUNG_statistics-data_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Sort_objects_to_a_type",
+        "title": "Sort objects to a type",
+        "url": "/lessons/pk-sort-objects-to-a-type/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sort-objects-to-a-type"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "statistics-data",
+ "rung": "PK",
+ "part": "Statistics and Data",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
+  {
+   "skill": 1,
+   "step": "pk-sort-objects-to-a-type",
+   "title": "Sort objects to a type",
+   "ccss": "K.MD.B.3",
+   "role": "core step",
+   "lessons": [
+    "PK_Sort_objects_to_a_type"
+   ]
+  }
+ ],
+ "not_used": [],
+ "dropped": {}
+}

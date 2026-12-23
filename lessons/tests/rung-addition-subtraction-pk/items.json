@@ -29,28 +29,27 @@
    "lessons_per_week": 2,
    "lessons": [
     {
+     "id": "PK_Composition",
+     "title": "Composition",
+     "week": "W00",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Combine_2_groups",
+     "title": "Combine 2 groups",
+     "week": "W00",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "PK_Add_more",
      "title": "Add more",
-     "week": "W00",
-     "codes": [
-      "K.OA.A.1",
-      "K.OA.A.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "PK_How_many_did_I_add",
-     "title": "How many did I add",
-     "week": "W00",
-     "codes": [
-      "K.OA.A.1",
-      "K.OA.A.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "PK_How_many_did_I_take_away",
-     "title": "How many did I take away",
      "week": "W00",
      "codes": [
       "K.OA.A.1",
@@ -61,115 +60,79 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 18,
+    "warn": 12,
     "findings": [
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.PK Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.PK Step pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
-     },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.PK Step pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+      "msg": "no number to change: You Do 6 of PK_Combine_2_groups as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Add_more as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Composition as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Add_more as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Composition as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Combine_2_groups as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Combine_2_groups as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.PK Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.PK Step postb 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.addition-subtraction.PK Step postb 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Composition as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Add_more as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.addition-subtraction.PK Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_How_many_did_I_take_away as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Add_more as the lesson has it"
      }
     ]
    },
@@ -184,6 +147,219 @@
       {
        "id": "RUNG_addition-subtraction_PK-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Draw the other part. Make 4.",
+       "form_prompt": "Draw the other part. Make 4. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 dates drawn",
+       "answer_full": "3 dates drawn (1 and 3 make 4)",
+       "points": 1,
+       "help": "Say: \"Draw the other part. Make 4.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the other part. Make 4.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Composition",
+        "title": "Composition",
+        "url": "/lessons/pk-composition/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "dish"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3"
+       },
+       "skill": 1,
+       "step": "pk-composition"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Color 1 red. Color 2 yellow.",
+       "form_prompt": "Color 1 red. Color 2 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 red and 2 yellow; the whole is 3",
+       "answer_full": "1 red and 2 yellow; the whole is 3",
+       "points": 1,
+       "help": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 1 red. Color 2 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Composition",
+        "title": "Composition",
+        "url": "/lessons/pk-composition/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "_rings"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3"
+       },
+       "skill": 1,
+       "step": "pk-composition"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count the flowers. Circle how many in all.",
+       "form_prompt": "Count the flowers. Circle how many in all.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (3 and 5)",
+       "points": 1,
+       "help": "Say: \"Count the flowers. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the flowers. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-combine-2-groups"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "3 here and 1 here. Circle how many in all.",
+       "form_prompt": "3 here and 1 here. Circle how many in all.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"3 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4",
+        "6": "5"
+       },
+       "skill": 2,
+       "step": "pk-combine-2-groups"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Draw 4 more counters. Circle how many now.",
+       "form_prompt": "Draw 4 more counters. Circle how many now. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4 counters drawn; 9",
+       "answer_full": "4 counters drawn; 9",
+       "points": 1,
+       "help": "Say: \"Draw 4 more counters. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 4 more counters. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-add-more"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-pre-6",
+       "n": 6,
        "ccss": [
         "K.OA.A.1",
         "K.OA.A.2"
@@ -210,7 +386,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -221,12 +397,226 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-add-more"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-addition-subtraction-pk/rung-post.pdf",
+     "key": "rung-addition-subtraction-pk/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Show 2 parts of 5. Color some red. Color the rest yellow.",
+       "form_prompt": "Show 2 parts of 5. Color some red. Color the rest yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any 2 parts, for example 3 red and 2 yellow: “The whole is 5",
+       "answer_full": "any 2 parts, for example 3 red and 2 yellow: “The whole is 5. 3 is a part and 2 is a part.”",
+       "points": 1,
+       "help": "Say: \"Show 2 parts of 5. Color some red. Color the rest yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show 2 parts of 5. Color some red. Color the rest yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-1.png",
+       "source_lesson": {
+        "id": "PK_Composition",
+        "title": "Composition",
+        "url": "/lessons/pk-composition/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_rings"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "skill": 1,
+       "step": "pk-composition"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Count the whole. Circle the number.",
+       "form_prompt": "Count the whole. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the whole. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the whole. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Composition",
+        "title": "Composition",
+        "url": "/lessons/pk-composition/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-composition"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "2 here and 5 here. Circle how many in all.",
+       "form_prompt": "2 here and 5 here. How many in all? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "“2 and 5 make 7.” “There are 7 in all.”",
+       "answer_full": "“2 and 5 make 7.” “There are 7 in all.”",
+       "points": 1,
+       "help": "Say: \"2 here and 5 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 5 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-combine-2-groups"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Count each group. Circle how many in all.",
+       "form_prompt": "Count each group. Circle how many in all.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count each group. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-4.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-combine-2-groups"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven",
+        "7 in all"
+       ],
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+       "points": 1,
+       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-5.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
        "step": "pk-add-more"
       },
       {
-       "id": "RUNG_addition-subtraction_PK-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_addition-subtraction_PK-rung-post-6",
+       "n": 6,
        "ccss": [
         "K.OA.A.1",
         "K.OA.A.2"
@@ -251,7 +641,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-6.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -262,11 +652,103 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 3,
        "step": "pk-add-more"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-addition-subtraction-pk/rung-postb.pdf",
+     "key": "rung-addition-subtraction-pk/rung-postb-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Draw a loop round each part.",
+       "form_prompt": "Draw a loop round each part. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "a loop round each group of 2",
+       "answer_full": "a loop round each group of 2",
+       "points": 1,
+       "help": "Say: \"Draw a loop round each part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a loop round each part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Composition",
+        "title": "Composition",
+        "url": "/lessons/pk-composition/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "two_groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-composition"
       },
       {
-       "id": "RUNG_addition-subtraction_PK-rung-pre-3",
+       "id": "RUNG_addition-subtraction_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Color 1 red. Color 3 yellow.",
+       "form_prompt": "Color 1 red. Color 3 yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 red and 3 yellow; the whole is 4",
+       "answer_full": "1 red and 3 yellow; the whole is 4",
+       "points": 1,
+       "help": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 1 red. Color 3 yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Composition",
+        "title": "Composition",
+        "url": "/lessons/pk-composition/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "_rings"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "5": "4"
+       },
+       "skill": 1,
+       "step": "pk-composition"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-postb-3",
        "n": 3,
        "ccss": [
         "K.OA.A.1",
@@ -274,49 +756,8 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
-       "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-3.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-how-many-did-i-add"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "prompt": "2 here and 1 here. Circle how many in all.",
+       "form_prompt": "2 here and 1 here. Circle how many in all.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -325,124 +766,82 @@
         "3"
        ],
        "paper_answer": "3",
-       "answer_full": "3 (in the middle)",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"2 here and 1 here. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-3.png",
        "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "5": "3",
+        "6": "4"
+       },
        "skill": 2,
-       "step": "pk-how-many-did-i-add"
+       "step": "pk-combine-2-groups"
       },
       {
-       "id": "RUNG_addition-subtraction_PK-rung-pre-5",
+       "id": "RUNG_addition-subtraction_PK-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1 · K.OA.A.2",
+       "prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "form_prompt": "4 fish here. Draw 1 fish in the box. How many in all? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5 fish"
+       ],
+       "paper_answer": "1 fish drawn in the box: 5 in all",
+       "answer_full": "1 fish drawn in the box: 5 in all",
+       "points": 1,
+       "help": "Say: \"4 fish here. Draw 1 fish in the box. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"4 fish here. Draw 1 fish in the box. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-4.png",
+       "source_lesson": {
+        "id": "PK_Combine_2_groups",
+        "title": "Combine 2 groups",
+        "url": "/lessons/pk-combine-2-groups/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "6": "5",
+        "7": "6"
+       },
+       "skill": 2,
+       "step": "pk-combine-2-groups"
+      },
+      {
+       "id": "RUNG_addition-subtraction_PK-rung-postb-5",
        "n": 5,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3",
-        "three",
-        "3 were taken away"
-       ],
-       "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away",
-       "points": 1,
-       "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-5.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-how-many-did-i-take-away"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the empty circles. Circle how many were taken away.",
-       "form_prompt": "Count the empty circles. Circle how many were taken away.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
-       "points": 1,
-       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-pre-6.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-how-many-did-i-take-away"
-      }
-     ]
-    },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-addition-subtraction-pk/rung-post.pdf",
-     "key": "rung-addition-subtraction-pk/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-post-1",
-       "n": 1,
        "ccss": [
         "K.OA.A.1",
         "K.OA.A.2"
@@ -469,7 +868,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-5.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -480,12 +879,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 3,
        "step": "pk-add-more"
       },
       {
-       "id": "RUNG_addition-subtraction_PK-rung-post-2",
-       "n": 2,
+       "id": "RUNG_addition-subtraction_PK-rung-postb-6",
+       "n": 6,
        "ccss": [
         "K.OA.A.1",
         "K.OA.A.2"
@@ -510,7 +909,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-6.png",
        "source_lesson": {
         "id": "PK_Add_more",
         "title": "Add more",
@@ -521,431 +920,8 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 3,
        "step": "pk-add-more"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
-       "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-3.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-how-many-did-i-add"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3 (on the left)",
-       "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-4.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-how-many-did-i-add"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the empty circles. Circle how many were taken away.",
-       "form_prompt": "Count the empty circles. Circle how many were taken away.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3 (on the right)",
-       "points": 1,
-       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-5.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-how-many-did-i-take-away"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3",
-        "three",
-        "3 were taken away"
-       ],
-       "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away",
-       "points": 1,
-       "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-post-6.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-how-many-did-i-take-away"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-addition-subtraction-pk/rung-postb.pdf",
-     "key": "rung-addition-subtraction-pk/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Start with 4. Add 3 more. Circle how many now.",
-       "form_prompt": "Start with 4. Add 3 more. How many now? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7",
-        "seven",
-        "7 in all"
-       ],
-       "paper_answer": "7: “First there were 4",
-       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
-       "points": 1,
-       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-1.png",
-       "source_lesson": {
-        "id": "PK_Add_more",
-        "title": "Add more",
-        "url": "/lessons/pk-add-more/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-add-more"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count all the counters. Circle how many.",
-       "form_prompt": "Count all the counters. Circle how many.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8 (in the middle)",
-       "points": 1,
-       "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-2.png",
-       "source_lesson": {
-        "id": "PK_Add_more",
-        "title": "Add more",
-        "url": "/lessons/pk-add-more/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-add-more"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2 (in the middle)",
-       "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-3.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-how-many-did-i-add"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the yellow counters. Circle how many were added.",
-       "form_prompt": "Count the yellow counters. Circle how many were added.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1 (on the right)",
-       "points": 1,
-       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-4.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_add",
-        "title": "How many did I add",
-        "url": "/lessons/pk-how-many-did-i-add/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-how-many-did-i-add"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-postb-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the empty circles. Circle how many were taken away.",
-       "form_prompt": "Count the empty circles. Circle how many were taken away.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2 (on the left)",
-       "points": 1,
-       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-5.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-how-many-did-i-take-away"
-      },
-      {
-       "id": "RUNG_addition-subtraction_PK-rung-postb-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1",
-        "K.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1 · K.OA.A.2",
-       "prompt": "Count the empty circles. Circle how many were taken away.",
-       "form_prompt": "Count the empty circles. Circle how many were taken away.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1 (on the left)",
-       "points": 1,
-       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-addition-subtraction-pk/img/RUNG_addition-subtraction_PK-rung-postb-6.png",
-       "source_lesson": {
-        "id": "PK_How_many_did_I_take_away",
-        "title": "How many did I take away",
-        "url": "/lessons/pk-how-many-did-i-take-away/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-how-many-did-i-take-away"
       }
      ]
     }
@@ -963,32 +939,32 @@
  "key_skills": [
   {
    "skill": 1,
+   "step": "pk-composition",
+   "title": "Composition",
+   "ccss": "K.OA.A.3",
+   "role": "core step",
+   "lessons": [
+    "PK_Composition"
+   ]
+  },
+  {
+   "skill": 2,
+   "step": "pk-combine-2-groups",
+   "title": "Combine 2 groups",
+   "ccss": "K.OA.A.1, K.OA.A.2",
+   "role": "core step",
+   "lessons": [
+    "PK_Combine_2_groups"
+   ]
+  },
+  {
+   "skill": 3,
    "step": "pk-add-more",
    "title": "Add more",
    "ccss": "K.OA.A.1, K.OA.A.2",
    "role": "key skill",
    "lessons": [
     "PK_Add_more"
-   ]
-  },
-  {
-   "skill": 2,
-   "step": "pk-how-many-did-i-add",
-   "title": "How many did I add",
-   "ccss": "K.OA.A.1, K.OA.A.2",
-   "role": "key skill",
-   "lessons": [
-    "PK_How_many_did_I_add"
-   ]
-  },
-  {
-   "skill": 3,
-   "step": "pk-how-many-did-i-take-away",
-   "title": "How many did I take away",
-   "ccss": "K.OA.A.1, K.OA.A.2",
-   "role": "key skill",
-   "lessons": [
-    "PK_How_many_did_I_take_away"
    ]
   }
  ],
