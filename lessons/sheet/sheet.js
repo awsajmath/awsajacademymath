@@ -118,7 +118,7 @@
     }, true);
     // steps for each problem (steps.js, home/mw4k_steps.json: a sample of sheets; the numbers of page 1 for every other sheet: types.js, home/mw4k_p1); a problem's tools then open with its numbers
     let best = [], stepsOn = false;
-    const add = f => { const s = document.createElement('script'); s.src = HERE + f; s.async = false; document.head.append(s); return s; }; add('types.js');
+    const add = f => { const s = document.createElement('script'); s.src = HERE + f; s.async = false; document.head.append(s); return s; }; add('types.js'); add('ownsteps.js');
     const st = add('steps.js');
     st.onload = async () => { while (!(A().activate && pages().length && document.getElementById('guide'))) await new Promise(r => setTimeout(r, 100));
       stepsOn = opened = true; stepsOn = await window.AwsajSheetSteps(id, new URL('../../home/mw4k_steps.json', HERE), { page: at, best: () => best });
