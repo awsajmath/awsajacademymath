@@ -370,7 +370,7 @@ def g_divide(grade, level, sup, rng, title):
                   steps=[(f'Make groups of {d}.', f'{n} ÷ {d}'), (f'Count in {d}s to {n}.', ', '.join(str(d * i) for i in range(1, q + 1))), (f'{q} {box}.', q)],
                   calc=dict(v='div', a=n, b=d))
     name = rng.choice(NAMES)
-    return mk('divide', grade, level, f'{name} shares {n} stickers equally with {d} friends. How many does each friend get?', dig(q),
+    return mk('divide', grade, level, f'{name} shares {n} stickers equally between {d} friends. How many does each friend get?', dig(q),
               mistakes=f'{d}: wrote the number of friends. {q + 1}: a slip in the {d}s count.', say=f'Share {n} into {d} equal groups.',
               stuck=f'Deal {n} counters onto {d} plates, one at a time (sharing).',
               steps=[(f'Share {n} into {d} equal groups.', f'{n} ÷ {d}'), (f'Think {d} × ? = {n}.', f'{d} × {q} = {n}'), (f'Each friend gets {q}.', q)],

@@ -10,6 +10,7 @@ papers are not made again from scratch (that would change every question), so th
              piece of a word, or holds only the first number of a list (checkcard.settle, one_box, several)
   pictures   a bar or number line torn by the fraction answer box (slots.fix_slot), labels that run into each other or
              are cut off, an answer box in the wrong column of a place value chart
+  words      "shares 27 stickers equally with 3 friends" (4 people?): between 3 friends
   one page   a bar chart drawn lower where the paper ran one line on to a second page (ONE_PAGE)
   steps      "change the tens digit" when 2 digits change; "to the arrow" on a jug, which has no arrow; fractions made
              simpler than the ones on the page; the faces and edges you can see on a triangular prism; and the like
@@ -216,8 +217,14 @@ def one_page(f, it):
     if pic and it.get('answer') == '3': it['svg'], it['pic_mm'] = pic
 
 
+def words(it):
+    """"shares 27 stickers equally with 3 friends" can mean 4 people; the answer shares between the 3 friends."""
+    for k in ('prompt', 'read_aloud'):
+        if it.get(k): it[k] = re.sub(r'(shares \d+ stickers equally) with (\d+ friends\. How many does each friend get)', r'\1 between \2', it[k])
+
+
 def fix(it):
-    boxes(it); picture(it); steps(it)
+    words(it); boxes(it); picture(it); steps(it)
 
 
 def main(check=False):
