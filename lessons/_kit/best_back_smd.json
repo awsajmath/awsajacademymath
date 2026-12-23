@@ -86684,6 +86684,49 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-23dec pre-1",
+   "pre": "&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we recall rectangles.</p><h4>Teaching point</h4><p>Op",
+   "add": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       1,
+       "A"
+      ],
+      [
+       6,
+       1,
+       "B"
+      ],
+      [
+       6,
+       4,
+       "C"
+      ],
+      [
+       1,
+       4,
+       "D"
+      ]
+     ],
+     "ask": "plot",
+     "shape": "rectangle",
+     "fin": {
+      "say": "A to B and D to C are both 5. B to C and A to D are both 3. Opposite sides are [equal].",
+      "why": "Opposite sides are across from each other.",
+      "echo": "Opposite sides / are equal.",
+      "eq": [
+       "Opposite sides are",
+       "equal"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g5-solve-problems-with-division": [

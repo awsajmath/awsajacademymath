@@ -37363,6 +37363,300 @@
    "post": ""
   }
  ],
+ "g5-draw-pie-charts": [
+  {
+   "q": "smd-23dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "The part",
+       "The rest"
+      ],
+      "vals": [
+       5,
+       15
+      ],
+      "ask": [
+       "frac",
+       0
+      ]
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Total"
+      ],
+      "rows": [
+       "1 group",
+       "2 groups",
+       "3 groups",
+       "4 groups"
+      ],
+      "data": [
+       [
+        "5"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Groups of 5",
+      "work": {
+       "do": "table",
+       "head": [
+        "Groups of 5",
+        "Total"
+       ],
+       "rows": [
+        [
+         "1 group",
+         "5"
+        ],
+        [
+         "2 groups",
+         "10@1"
+        ],
+        [
+         "3 groups",
+         "15@1"
+        ],
+        [
+         "4 groups",
+         "20@1"
+        ]
+       ],
+       "hl": [
+        0,
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       "say": [
+        "1 group is {5}. How many groups of 5 make 20?",
+        "Count by 5s: |5, 10, 15, 20|. That is 4 groups.",
+        "5 is 1 of 4 equal groups. 5 out of 20 = [1/4]. // 5 over 20 is the same as 1 over 4. // 4 groups of 5 make 20. / *1 fourth*."
+       ],
+       "eq": [
+        "5 out of 20 =",
+        "1/4"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       4
+      ],
+      "shade": {
+       "4": 1
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write a fraction.</p><h4>Teaching point</h4><p>5 o"
+  },
+  {
+   "q": "smd-23dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 4
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "running",
+       "swimming",
+       "cycling",
+       "rowing"
+      ],
+      "vals": [
+       "1/2",
+       "1/8",
+       "1/4",
+       "1/8"
+      ],
+      "u": "f",
+      "total": 40,
+      "ask": [
+       "each",
+       8,
+       "deg"
+      ]
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 8,
+      "shaded": 4
+     },
+     "new": {
+      "k": "turns",
+      "job": "pie",
+      "parts": [
+       [
+        "running",
+        180
+       ],
+       [
+        "swimming",
+        45
+       ],
+       [
+        "cycling",
+        90
+       ],
+       [
+        "rowing",
+        45
+       ]
+      ]
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       8
+      ],
+      "shade": {
+       "8": 4
+      }
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts of 8",
+       "Angle"
+      ],
+      "rows": [
+       "running 1/2",
+       "swimming 1/8",
+       "cycling 1/4",
+       "rowing 1/8"
+      ],
+      "data": [
+       [
+        "4",
+        "?"
+       ],
+       [
+        "1",
+        "?"
+       ],
+       [
+        "2",
+        "?"
+       ],
+       [
+        "1",
+        "?"
+       ]
+      ],
+      "corner": "Sport",
+      "work": {
+       "do": "table",
+       "head": [
+        "Sport",
+        "Parts of 8",
+        "Angle"
+       ],
+       "rows": [
+        [
+         "running 1/2",
+         "4",
+         "180°@1"
+        ],
+        [
+         "swimming 1/8",
+         "1",
+         "45°@2"
+        ],
+        [
+         "cycling 1/4",
+         "2",
+         "90°@2"
+        ],
+        [
+         "rowing 1/8",
+         "1",
+         "45°@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        [
+         1,
+         2,
+         3
+        ],
+        [
+         0,
+         1,
+         2,
+         3
+        ]
+       ],
+       "say": [
+        "The circle is 360°. It has 8 equal parts. 360 ÷ 8 = 45, so 1 part is {45°}.",
+        "Running is half: 4 parts. 4 × 45 = |180°|.",
+        "Swimming and rowing are 1 part: ~45°~. Cycling is 2 parts: ~90°~.",
+        "Running [180°], swimming [45°], cycling [90°], rowing [45°]. // 180 + 45 + 90 + 45 = 360. The circle is full. // 1 part is *45 degrees*. / Count the parts."
+       ],
+       "eq": [
+        "1 part =",
+        "45°"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use a circle in 8 parts.</p><h4>Teaching point</h4"
+  }
+ ],
  "g5-draw-shapes-accurately": [
   {
    "q": "smd-22dec exit-0",
@@ -40062,6 +40356,139 @@
    "post": ""
   }
  ],
+ "g5-pie-charts-with-percentages": [
+  {
+   "q": "smd-23dec warm-3",
+   "items": [
+    {
+     "old": {
+      "k": "datatable",
+      "cols": [
+       "Answer"
+      ],
+      "rows": [
+       "more than 90°?",
+       "less than 180°?"
+      ],
+      "data": [
+       [
+        "yes"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Check 120°",
+      "work": {
+       "do": "table",
+       "head": [
+        "Check 120°",
+        "Answer"
+       ],
+       "rows": [
+        [
+         "more than 90°?",
+         "yes@1"
+        ],
+        [
+         "less than 180°?",
+         "yes@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        -1
+       ],
+       "say": [
+        "The angle is {120°}. Compare it with 90° and 180°.",
+        "120 is more than 90: |yes|.",
+        "120 is less than 180: ~yes~.",
+        "It is between 90° and 180°. Circle [obtuse]. // Obtuse is between a right angle and a straight line. // 120 degrees is *obtuse*."
+       ],
+       "eq": [
+        "The type:",
+        "obtuse"
+       ]
+      }
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Size",
+       "120°?"
+      ],
+      "rows": [
+       "acute",
+       "right",
+       "obtuse"
+      ],
+      "data": [
+       [
+        "less than 90°",
+        "?"
+       ],
+       [
+        "90°",
+        "?"
+       ],
+       [
+        "between 90° and 180°",
+        "?"
+       ]
+      ],
+      "corner": "Kind of angle",
+      "work": {
+       "do": "table",
+       "head": [
+        "Kind of angle",
+        "Size",
+        "120°?"
+       ],
+       "rows": [
+        [
+         "acute",
+         "less than 90°",
+         "no@1"
+        ],
+        [
+         "right",
+         "90°",
+         "no@1"
+        ],
+        [
+         "obtuse",
+         "between 90° and 180°",
+         "yes@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         1
+        ],
+        2
+       ],
+       "say": [
+        "The angle is {120°}. Look at the size of each kind.",
+        "120 is |more than 90|. So it is not acute and not right.",
+        "120 is less than 180 too. The angle is [obtuse]. // Obtuse is between a right angle and a straight line. // More than 90, / less than 180: *obtuse*."
+       ],
+       "eq": [
+        "120° is",
+        "obtuse"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "ss=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 120}]\"></div>",
+   "post": "<h4>Introduce</h4><p>We classify an angle.</p><h4>Teaching point</h4><p>Obtuse is between "
+  }
+ ],
  "g5-powers-of-10": [
   {
    "q": "smd-22dec warm-3",
@@ -40212,6 +40639,1019 @@
    "post": ""
   }
  ],
+ "g5-read-and-interpret-pie-charts": [
+  {
+   "q": "smd-23dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 3
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "blue",
+       "white"
+      ],
+      "fills": [
+       "blue",
+       "white"
+      ],
+      "vals": [
+       "3/8",
+       "5/8"
+      ],
+      "u": "",
+      "ask": [
+       "than",
+       0,
+       "1/2"
+      ],
+      "fin": {
+       "say": "Blue is 3 parts. 3 is less than 4. The blue part is [less] than half.",
+       "why": "Half of 8 parts is 4 parts.",
+       "echo": "Half is 4 parts. / 3 is less than 4.",
+       "eq": [
+        "Blue is",
+        "less than half"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 8,
+      "shaded": 3
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts of 8"
+      ],
+      "rows": [
+       "Half",
+       "Blue"
+      ],
+      "data": [
+       [
+        "?"
+       ],
+       [
+        "3"
+       ]
+      ],
+      "corner": "Part of the circle",
+      "work": {
+       "do": "table",
+       "head": [
+        "Part of the circle",
+        "Parts of 8"
+       ],
+       "rows": [
+        [
+         "Half",
+         "4@1"
+        ],
+        [
+         "Blue",
+         "3"
+        ]
+       ],
+       "hl": [
+        1,
+        0,
+        [
+         0,
+         1
+        ]
+       ],
+       "say": [
+        "The circle has 8 equal parts. Blue is {3 parts}.",
+        "Half of 8 parts is |4 parts|.",
+        "3 is less than 4. The blue part is [less] than half. // Half of 8 parts is 4 parts. // 3 parts, not 4: / *less* than half."
+       ],
+       "eq": [
+        "Blue is",
+        "less than half"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       8
+      ],
+      "shade": {
+       "8": 3
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare with a half.</p><h4>Teaching point</h4><p>"
+  },
+  {
+   "q": "smd-23dec wedo-0",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 6,
+      "shaded": 1
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "palm",
+       "ghaf",
+       "sidra"
+      ],
+      "fills": [
+       "yellow",
+       "green",
+       "blue"
+      ],
+      "vals": [
+       "1/6",
+       "1/2",
+       "1/3"
+      ],
+      "u": "",
+      "unit": "trees",
+      "ask": [
+       "whole",
+       0,
+       5
+      ]
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 6,
+      "shaded": 1
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts",
+       "Trees"
+      ],
+      "rows": [
+       "palm",
+       "ghaf",
+       "sidra",
+       "Altogether"
+      ],
+      "data": [
+       [
+        "1",
+        "5"
+       ],
+       [
+        "3",
+        "?"
+       ],
+       [
+        "2",
+        "?"
+       ],
+       [
+        "6",
+        "?"
+       ]
+      ],
+      "corner": "Tree",
+      "work": {
+       "do": "table",
+       "head": [
+        "Tree",
+        "Parts",
+        "Trees"
+       ],
+       "rows": [
+        [
+         "palm",
+         "1",
+         "5"
+        ],
+        [
+         "ghaf",
+         "3",
+         "15@1"
+        ],
+        [
+         "sidra",
+         "2",
+         "10@2"
+        ],
+        [
+         "Altogether",
+         "6",
+         "30@3"
+        ]
+       ],
+       "hl": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "say": [
+        "Palm is 1 part of 6. It is {5} trees. So every part is 5 trees.",
+        "Ghaf is 3 parts: 3 × 5 = |15|.",
+        "Sidra is 2 parts: 2 × 5 = ~10~.",
+        "Altogether there are 6 parts: 6 × 5 = [30] trees. // 5 + 15 + 10 = 30. // 1 part is 5. / 6 parts are *30*."
+       ],
+       "eq": [
+        "6 × 5 =",
+        "30 trees"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       6
+      ],
+      "shade": {
+       "6": 1
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the total from 1 sector.</p><h4>Teaching poin"
+  },
+  {
+   "q": "smd-23dec youdo-0",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 4
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "banana",
+       "grapes",
+       "apple",
+       "orange"
+      ],
+      "fills": [
+       "yellow",
+       "purple",
+       "green",
+       "orange"
+      ],
+      "vals": [
+       "1/2",
+       "1/4",
+       "1/8",
+       "1/8"
+      ],
+      "u": "",
+      "ask": [
+       "most"
+      ],
+      "fin": {
+       "say": "The biggest slice is banana. Circle [a) banana].",
+       "why": "The biggest slice shows the most children.",
+       "echo": "Biggest slice, / most children.",
+       "eq": [
+        "The most:",
+        "a) banana"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 8,
+      "shaded": 4
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts of 8"
+      ],
+      "rows": [
+       "banana",
+       "grapes",
+       "apple",
+       "orange"
+      ],
+      "data": [
+       [
+        "4"
+       ],
+       [
+        "2"
+       ],
+       [
+        "1"
+       ],
+       [
+        "1"
+       ]
+      ],
+      "corner": "Fruit",
+      "work": {
+       "do": "table",
+       "head": [
+        "Fruit",
+        "Parts of 8"
+       ],
+       "rows": [
+        [
+         "banana",
+         "4"
+        ],
+        [
+         "grapes",
+         "2"
+        ],
+        [
+         "apple",
+         "1"
+        ],
+        [
+         "orange",
+         "1"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        0
+       ],
+       "say": [
+        "Count the {equal parts} for each fruit.",
+        "Banana has |4 parts|. That is half of the circle.",
+        "4 is the most parts. Circle [a) banana]. // More parts means more children. // Biggest part, / *most* children."
+       ],
+       "eq": [
+        "The most:",
+        "a) banana"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       8
+      ],
+      "shade": {
+       "8": 4
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the most popular.</p><h4>Teaching point</h4><"
+  },
+  {
+   "q": "smd-23dec youdo-2",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "banana",
+       "grapes",
+       "apple",
+       "orange"
+      ],
+      "fills": [
+       "yellow",
+       "purple",
+       "green",
+       "orange"
+      ],
+      "vals": [
+       "1/2",
+       "1/4",
+       "1/8",
+       "1/8"
+      ],
+      "u": "",
+      "ask": [
+       "than",
+       2,
+       "1/4"
+      ],
+      "fin": {
+       "say": "Apple is 1 part. 1 is less than 2. Circle [less than a fourth].",
+       "why": "A fourth of 8 parts is 2 parts.",
+       "echo": "1 fourth is 2 parts. / 1 is less than 2.",
+       "eq": [
+        "Apple is",
+        "less than a fourth"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 1
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Parts of 8"
+      ],
+      "rows": [
+       "1/4",
+       "apple"
+      ],
+      "data": [
+       [
+        "?"
+       ],
+       [
+        "1"
+       ]
+      ],
+      "corner": "Part of the circle",
+      "work": {
+       "do": "table",
+       "head": [
+        "Part of the circle",
+        "Parts of 8"
+       ],
+       "rows": [
+        [
+         "1/4",
+         "2@1"
+        ],
+        [
+         "apple",
+         "1"
+        ]
+       ],
+       "hl": [
+        1,
+        0,
+        [
+         0,
+         1
+        ]
+       ],
+       "say": [
+        "The circle has 8 equal parts. Apple is {1 part}.",
+        "A fourth of 8 parts is |2 parts|.",
+        "1 is less than 2. Circle [less than a fourth]. // 8 ÷ 4 = 2, so a fourth is 2 parts. // 1 part, not 2: / *less* than a fourth."
+       ],
+       "eq": [
+        "Apple is",
+        "less than a fourth"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       4
+      ],
+      "shade": {
+       "4": 1
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare with a fourth.</p><h4>Teaching point</h4><"
+  },
+  {
+   "q": "smd-23dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "fractionbar",
+      "den": 8,
+      "shaded": 4
+     },
+     "new": {
+      "k": "piegraph",
+      "cats": [
+       "walk",
+       "bus",
+       "car",
+       "bike"
+      ],
+      "fills": [
+       "blue",
+       "orange",
+       "green",
+       "yellow"
+      ],
+      "vals": [
+       "1/2",
+       "1/4",
+       "1/8",
+       "1/8"
+      ],
+      "u": "",
+      "total": 40,
+      "ask": [
+       "each",
+       8,
+       "n"
+      ],
+      "fin": {
+       "say": "20 walk and 10 come by bus. Car and bike are the same. Half walk. Circle [a)], [b)] and [d)].",
+       "why": "c) is not true: 5 come by car and 5 come by bike.",
+       "echo": "Find 1 part first. / Check every sentence.",
+       "eq": [
+        "Circle",
+        "a), b) and d)"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractioncircles",
+      "den": 8,
+      "shaded": 4
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Check",
+       "True?"
+      ],
+      "rows": [
+       "a) 20 walk",
+       "b) 10 by bus",
+       "c) more by car than bike",
+       "d) half walk"
+      ],
+      "data": [
+       [
+        "4 × 5 = 20",
+        "?"
+       ],
+       [
+        "2 × 5 = 10",
+        "?"
+       ],
+       [
+        "5 and 5",
+        "?"
+       ],
+       [
+        "4 parts of 8",
+        "?"
+       ]
+      ],
+      "corner": "Sentence",
+      "work": {
+       "do": "table",
+       "head": [
+        "Sentence",
+        "Check",
+        "True?"
+       ],
+       "rows": [
+        [
+         "a) 20 walk",
+         "4 × 5 = 20",
+         "yes@1"
+        ],
+        [
+         "b) 10 by bus",
+         "2 × 5 = 10",
+         "yes@1"
+        ],
+        [
+         "c) more by car than bike",
+         "5 and 5",
+         "no@2"
+        ],
+        [
+         "d) half walk",
+         "4 parts of 8",
+         "yes@3"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         1
+        ],
+        2,
+        3
+       ],
+       "say": [
+        "1 part is 40 ÷ 8 = {5} children. Check each sentence.",
+        "Walk is 4 parts: 20. Bus is 2 parts: 10. |a) and b) are true.|",
+        "Car is 5 and bike is 5. They are the same. ~c) is not true.~",
+        "Walk is 4 of 8 parts. That is half. Circle [a)], [b)] and [d)]. // More than 1 sentence can be true. // 1 part first. / *Check every* sentence."
+       ],
+       "eq": [
+        "Circle",
+        "a), b) and d)"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       8
+      ],
+      "shade": {
+       "8": 4
+      }
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check each sentence.</p><h4>Teaching point</h4><p>"
+  }
+ ],
+ "g5-read-and-plot-points-in-four-quadrants": [
+  {
+   "q": "smd-23dec pre-1",
+   "items": [
+    {
+     "old": {
+      "k": "coordgrid",
+      "job": "grid",
+      "x1": 5,
+      "y1": 5,
+      "steps": [
+       [
+        "Find point {A}. Start at 0.",
+        [
+         "pt",
+         "p",
+         4,
+         2,
+         "A",
+         "y"
+        ]
+       ],
+       [
+        "Go across: |4|.",
+        [
+         "go",
+         "a",
+         0,
+         0,
+         4,
+         0,
+         "o",
+         "4"
+        ]
+       ],
+       [
+        "Go up: ~2~.",
+        [
+         "go",
+         "b",
+         4,
+         0,
+         4,
+         2,
+         "g",
+         "2"
+        ]
+       ],
+       [
+        "A is [(4, 2)]. // The first number is across. The second is up. // *Across* first. Then *up*.",
+        [
+         "pt",
+         "p",
+         4,
+         2,
+         "A (4, 2)",
+         "b"
+        ]
+       ]
+      ],
+      "eq": [
+       "A =",
+       "(4, 2)"
+      ]
+     },
+     "new": {
+      "k": "shapes2d",
+      "shapes": [
+       "square"
+      ],
+      "task": {
+       "t": "coord",
+       "x": 4,
+       "y": 2,
+       "xmax": 5,
+       "ymax": 5,
+       "lt": "A"
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "datatable",
+      "corner": "Number",
+      "cols": [
+       "It tells",
+       "A"
+      ],
+      "rows": [
+       "first (x)",
+       "second (y)"
+      ],
+      "data": [
+       [
+        "across",
+        "?"
+       ],
+       [
+        "up",
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Number",
+        "It tells",
+        "A"
+       ],
+       "rows": [
+        [
+         "first (x)",
+         "across",
+         "4@1"
+        ],
+        [
+         "second (y)",
+         "up",
+         "2@2"
+        ]
+       ],
+       "say": [
+        "Point A has {2 numbers}. Start at 0.",
+        "The first number tells how far across: |4|.",
+        "The second number tells how far up: ~2~.",
+        "A is [(4, 2)]. // x is across. y is up. // *Across* first. Then *up*."
+       ],
+       "eq": [
+        "A =",
+        "(4, 2)"
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        -1
+       ]
+      }
+     },
+     "new": {
+      "k": "quadgrid",
+      "pts": [
+       [
+        4,
+        2,
+        "A"
+       ]
+      ],
+      "ask": "read"
+     },
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": ";xmax&quot;: 6, &quot;ymax&quot;: 6, &quot;points&quot;: [[4, 2, &quot;A&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read coordinates.</p><h4>Teaching point</h4><p>Acr"
+  },
+  {
+   "q": "smd-23dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -3,
+       3
+      ],
+      "label": "x: across -3, 3"
+     },
+     "new": {
+      "k": "quadgrid",
+      "pts": [
+       [
+        -3,
+        2,
+        "A"
+       ],
+       [
+        3,
+        2,
+        "B"
+       ],
+       [
+        3,
+        -2,
+        "C"
+       ],
+       [
+        -3,
+        -2,
+        "D"
+       ]
+      ],
+      "ask": "plot",
+      "shape": "rectangle"
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -2,
+       2
+      ],
+      "label": "y: up or down -2, 2"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Squares"
+      ],
+      "rows": [
+       "A to B",
+       "B to C",
+       "C to D",
+       "D to A"
+      ],
+      "data": [
+       [
+        "?"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Side",
+      "work": {
+       "do": "table",
+       "head": [
+        "Side",
+        "Squares"
+       ],
+       "rows": [
+        [
+         "A to B",
+         "6@1"
+        ],
+        [
+         "B to C",
+         "4@2"
+        ],
+        [
+         "C to D",
+         "6@1"
+        ],
+        [
+         "D to A",
+         "4@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         0,
+         1,
+         2,
+         3
+        ]
+       ],
+       "say": [
+        "Plot {A, B, C and D}. Join them in order. Count each side.",
+        "A to B and C to D go across: 3 + 3 = |6|.",
+        "B to C and D to A go up and down: 2 + 2 = ~4~.",
+        "Opposite sides are equal, and there are 4 right angles. It is a [rectangle]. // The sides are 6 and 4, so it is not a square. // 4 right angles. / It is a *rectangle*."
+       ],
+       "eq": [
+        "The shape is a",
+        "rectangle"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "geoboard",
+      "size": 7,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         6,
+         0
+        ],
+        [
+         6,
+         4
+        ],
+        [
+         0,
+         4
+        ]
+       ]
+      ],
+      "show": [
+       "sides",
+       "angles"
+      ]
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": ", &quot;marks&quot;: [-2, 2], &quot;label&quot;: &quot;y: up or down -2, 2&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we plot a shape.</p><h4>Teaching point</h4><p>The 4 p"
+  }
+ ],
  "g5-reasoning-tasks": [
   {
    "q": "smd-22dec warm-1",
@@ -40303,6 +41743,536 @@
    ],
    "pre": "quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;, &quot;?&quot;, &quot;?&quot;]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we check Mo's claim.</p><h4>Teaching point</h4><p>4 w"
+  }
+ ],
+ "g5-reflections": [
+  {
+   "q": "smd-23dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -2,
+       2
+      ],
+      "label": "x flips: −2, 2"
+     },
+     "new": {
+      "k": "quadgrid",
+      "do": [
+       {
+        "pts": [
+         [
+          2,
+          3,
+          ""
+         ]
+        ],
+        "mv": "flip",
+        "line": "y-axis"
+       },
+       {
+        "pts": [
+         [
+          2,
+          3,
+          ""
+         ]
+        ],
+        "mv": "flip",
+        "line": "x-axis"
+       }
+      ],
+      "first": "Start at {(2, 3)}. Try 1 mirror, then the other mirror.",
+      "fin": {
+       "say": "Circle [(−2, 3)] and [(2, −3)].",
+       "why": "1 reflection in an axis changes the sign of only 1 number.",
+       "echo": "1 mirror: / only 1 sign changes.",
+       "eq": [
+        "Circle",
+        "(−2, 3) and (2, −3)"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -3,
+       3
+      ],
+      "label": "y flips: −3, 3"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "What changed?",
+       "Circle it?"
+      ],
+      "rows": [
+       "(−2, 3)",
+       "(2, −3)",
+       "(−2, −3)",
+       "(3, 2)"
+      ],
+      "data": [
+       [
+        "x changed sign",
+        "?"
+       ],
+       [
+        "y changed sign",
+        "?"
+       ],
+       [
+        "both changed sign",
+        "?"
+       ],
+       [
+        "changed places",
+        "?"
+       ]
+      ],
+      "corner": "Choice",
+      "work": {
+       "do": "table",
+       "head": [
+        "Choice",
+        "What changed?",
+        "Circle it?"
+       ],
+       "rows": [
+        [
+         "(−2, 3)",
+         "x changed sign",
+         "yes@1"
+        ],
+        [
+         "(2, −3)",
+         "y changed sign",
+         "yes@2"
+        ],
+        [
+         "(−2, −3)",
+         "both changed sign",
+         "no@3"
+        ],
+        [
+         "(3, 2)",
+         "changed places",
+         "no@3"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        [
+         2,
+         3
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "say": [
+        "Start at {(2, 3)}. 1 mirror changes only 1 sign.",
+        "(−2, 3): x changed sign. That is the |y-axis|. Yes.",
+        "(2, −3): y changed sign. That is the ~x-axis~. Yes.",
+        "(−2, −3) changed 2 signs. (3, 2) changed places. No.",
+        "Circle [(−2, 3)] and [(2, −3)]. // 1 reflection in an axis changes the sign of only 1 number. // 1 mirror: / *only 1* sign changes."
+       ],
+       "eq": [
+        "Circle",
+        "(−2, 3) and (2, −3)"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "grid",
+      "cols": 12,
+      "rows": 12
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": ", &quot;marks&quot;: [-3, 3], &quot;label&quot;: &quot;y flips: \\u22123, 3&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the reflections.</p><h4>Teaching point<"
+  },
+  {
+   "q": "smd-23dec youdo-6",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -6,
+       -5,
+       5,
+       6
+      ],
+      "label": "x flips: −6, −5, 5, 6"
+     },
+     "new": {
+      "k": "quadgrid",
+      "do": [
+       {
+        "pts": [
+         [
+          5,
+          2,
+          ""
+         ]
+        ],
+        "mv": "flip",
+        "line": "y-axis",
+        "say": "{(5, 2)} in the y-axis: x changes sign. It goes to |(−5, 2)|. The first one is True."
+       },
+       {
+        "pts": [
+         [
+          -1,
+          -4,
+          ""
+         ]
+        ],
+        "mv": "flip",
+        "line": "x-axis",
+        "say": "{(−1, −4)} in the x-axis: y changes sign. It goes to |(−1, 4)|. The second one is True."
+       },
+       {
+        "pts": [
+         [
+          -6,
+          1,
+          ""
+         ]
+        ],
+        "mv": "flip",
+        "line": "y-axis",
+        "say": "{(−6, 1)} in the y-axis: x changes sign. It goes to |(6, 1)|, not (−6, −1). The last one is False."
+       }
+      ],
+      "fin": {
+       "say": "The answers are [True], [True], [False].",
+       "why": "The y-axis changes x. The x-axis changes y.",
+       "echo": "y-axis: x changes. / x-axis: y changes.",
+       "eq": [
+        "The 3 answers:",
+        "True, True, False"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -4,
+       4
+      ],
+      "label": "y flips: −4, 4"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "It goes to",
+       "Slide says",
+       "True?"
+      ],
+      "rows": [
+       "(5, 2), y-axis",
+       "(−1, −4), x-axis",
+       "(−6, 1), y-axis"
+      ],
+      "data": [
+       [
+        "?",
+        "(−5, 2)",
+        "?"
+       ],
+       [
+        "?",
+        "(−1, 4)",
+        "?"
+       ],
+       [
+        "?",
+        "(−6, −1)",
+        "?"
+       ]
+      ],
+      "corner": "Point and mirror",
+      "work": {
+       "do": "table",
+       "head": [
+        "Point and mirror",
+        "It goes to",
+        "Slide says",
+        "True?"
+       ],
+       "rows": [
+        [
+         "(5, 2), y-axis",
+         "(−5, 2)@1",
+         "(−5, 2)",
+         "True@1"
+        ],
+        [
+         "(−1, −4), x-axis",
+         "(−1, 4)@2",
+         "(−1, 4)",
+         "True@2"
+        ],
+        [
+         "(−6, 1), y-axis",
+         "(6, 1)@3",
+         "(−6, −1)",
+         "False@3"
+        ]
+       ],
+       "hl": [
+        -1,
+        0,
+        1,
+        2
+       ],
+       "say": [
+        "The {y-axis} changes x. The {x-axis} changes y. Work out each one.",
+        "(5, 2): x changes sign. It goes to |(−5, 2)|. True.",
+        "(−1, −4): y changes sign. It goes to ~(−1, 4)~. True.",
+        "(−6, 1) goes to (6, 1), not (−6, −1). The answers are [True, True, False]. // Each mirror changes only 1 sign. // y-axis: *x* changes. / x-axis: *y* changes."
+       ],
+       "eq": [
+        "The 3 answers:",
+        "True, True, False"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "grid",
+      "cols": 12,
+      "rows": 12
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": ", &quot;marks&quot;: [-4, 4], &quot;label&quot;: &quot;y flips: \\u22124, 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 3 reflections.</p><h4>Teaching point</h4><p>"
+  },
+  {
+   "q": "smd-23dec youdo-7",
+   "items": [
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -4,
+       -1,
+       1,
+       4
+      ],
+      "label": "x flips: −4, −1, 1, 4"
+     },
+     "new": {
+      "k": "quadgrid",
+      "do": [
+       {
+        "pts": [
+         [
+          1,
+          2,
+          ""
+         ],
+         [
+          4,
+          2,
+          ""
+         ],
+         [
+          4,
+          5,
+          ""
+         ],
+         [
+          1,
+          5,
+          ""
+         ]
+        ],
+        "mv": "flip",
+        "line": "y-axis",
+        "say": "Step 1. Reflect in the {y-axis}: x changes sign. (1, 2) goes to |(−1, 2)|."
+       },
+       {
+        "mv": "flip",
+        "line": "x-axis",
+        "say": "Step 2. Reflect the new shape in the {x-axis}: y changes sign. (−1, 2) goes to |(−1, −2)|."
+       }
+      ],
+      "first": "The rectangle starts at {(1, 2)}, {(4, 2)}, {(4, 5)} and {(1, 5)}. There are 2 steps.",
+      "fin": {
+       "say": "The last vertices are [(−1, −2)], [(−4, −2)], [(−4, −5)] and [(−1, −5)].",
+       "why": "First x changes sign. Then y changes sign.",
+       "echo": "1 mirror at a time. / Both signs change.",
+       "eq": [
+        "(1, 2) ends at",
+        "(−1, −2)"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "numberline",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       -5,
+       -2,
+       2,
+       5
+      ],
+      "label": "y flips: −5, −2, 2, 5"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "In the y-axis",
+       "Then the x-axis"
+      ],
+      "rows": [
+       "(1, 2)",
+       "(4, 2)",
+       "(4, 5)",
+       "(1, 5)"
+      ],
+      "data": [
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      "corner": "Start",
+      "work": {
+       "do": "table",
+       "head": [
+        "Start",
+        "In the y-axis",
+        "Then the x-axis"
+       ],
+       "rows": [
+        [
+         "(1, 2)",
+         "(−1, 2)@1",
+         "(−1, −2)@2"
+        ],
+        [
+         "(4, 2)",
+         "(−4, 2)@1",
+         "(−4, −2)@2"
+        ],
+        [
+         "(4, 5)",
+         "(−4, 5)@1",
+         "(−4, −5)@2"
+        ],
+        [
+         "(1, 5)",
+         "(−1, 5)@1",
+         "(−1, −5)@2"
+        ]
+       ],
+       "hl": [
+        -1,
+        [
+         0,
+         1,
+         2,
+         3
+        ],
+        0,
+        [
+         0,
+         1,
+         2,
+         3
+        ]
+       ],
+       "say": [
+        "Write the {4 vertices}. There are 2 steps.",
+        "The y-axis: |x changes sign|. y stays the same.",
+        "Then the x-axis: ~y changes sign~. (−1, 2) goes to (−1, −2).",
+        "The last vertices are [(−1, −2)], [(−4, −2)], [(−4, −5)] and [(−1, −5)]. // First x changes sign. Then y changes sign. // 1 mirror at a time. / *Both signs* change."
+       ],
+       "eq": [
+        "(1, 2) ends at",
+        "(−1, −2)"
+       ]
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "grid",
+      "cols": 12,
+      "rows": 12
+     },
+     "new": null,
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": ": [-5, -2, 2, 5], &quot;label&quot;: &quot;y flips: \\u22125, \\u22122, 2, 5&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect twice.</p><h4>Teaching point</h4><p>★★★ y-"
   }
  ],
  "g5-round-any-integer": [
@@ -42536,6 +44506,235 @@
     }
    ],
    "pre": "ans count back, past 0.”</p></details></div><div class=\"gq\"><div class=\"gqh\">Check 7</div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name a translation.</p><h4>Teaching point</h4><p>A"
+  },
+  {
+   "q": "smd-23dec pre-2",
+   "items": [
+    {
+     "old": {
+      "k": "gridmap",
+      "job": "grid",
+      "x1": 10,
+      "y1": 6,
+      "nums": false,
+      "steps": [
+       [
+        "Look at the shape. In a translation it moves in a {straight line}.",
+        [
+         "sh",
+         "t",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "y"
+        ]
+       ],
+       [
+        "It does |not turn|. It does |not flip|. It looks the same.",
+        [
+         "sh",
+         "s",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "w",
+         {
+          "dash": 1
+         }
+        ],
+        [
+         "sh",
+         "t",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "y",
+         {
+          "by": [
+           5,
+           1
+          ]
+         }
+        ],
+        [
+         "go",
+         "a",
+         3.4,
+         2.6,
+         5.8,
+         3.1,
+         "o"
+        ]
+       ],
+       [
+        "A translation is [a slide]. // A flip is a reflection. A turn is a rotation. // Translate means *slide*.",
+        [
+         "sh",
+         "t",
+         [
+          [
+           1,
+           2
+          ],
+          [
+           3,
+           2
+          ],
+          [
+           1,
+           4
+          ]
+         ],
+         "b",
+         {
+          "by": [
+           5,
+           1
+          ]
+         }
+        ]
+       ]
+      ],
+      "eq": [
+       "A translation is",
+       "a slide"
+      ]
+     },
+     "new": {
+      "k": "shapes2d",
+      "shapes": [
+       "right triangle"
+      ],
+      "task": {
+       "t": "moves"
+      }
+     },
+     "why": "no steps on this problem"
+    },
+    {
+     "old": {
+      "k": "datatable",
+      "corner": "Move",
+      "cols": [
+       "Its math name"
+      ],
+      "rows": [
+       "slide",
+       "flip",
+       "turn"
+      ],
+      "data": [
+       [
+        "?"
+       ],
+       [
+        "?"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "work": {
+       "do": "table",
+       "head": [
+        "Move",
+        "Its math name"
+       ],
+       "rows": [
+        [
+         "slide",
+         "translation@3"
+        ],
+        [
+         "flip",
+         "reflection@1"
+        ],
+        [
+         "turn",
+         "rotation@2"
+        ]
+       ],
+       "say": [
+        "There are 3 moves: {slide}, {flip} and {turn}.",
+        "A flip is a |reflection|.",
+        "A turn is a |rotation|.",
+        "A translation is [a slide]. // The shape moves. It does not turn or flip. // Translate means *slide*."
+       ],
+       "eq": [
+        "A translation is",
+        "a slide"
+       ],
+       "hl": [
+        -1,
+        1,
+        2,
+        0
+       ]
+      }
+     },
+     "new": {
+      "k": "quadgrid",
+      "pts": [
+       [
+        1,
+        1,
+        ""
+       ],
+       [
+        1,
+        4,
+        ""
+       ],
+       [
+        3,
+        1,
+        ""
+       ]
+      ],
+      "mv": "slide",
+      "dx": 4,
+      "dy": 0,
+      "ask": "name",
+      "plain": true
+     },
+     "why": "no steps on this problem"
+    }
+   ],
+   "pre": "",
    "post": "<h4>Introduce</h4><p>In this problem we name a translation.</p><h4>Teaching point</h4><p>A"
   }
  ],

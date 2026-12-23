@@ -24305,6 +24305,109 @@
      }
     }
    ]
+  },
+  {
+   "q": "pre-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 100}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name the whole.</p><h4>Teaching point</h4><p>The w",
+   "row": [
+    {
+     "k": "piegraph",
+     "cats": [
+      "Part 1",
+      "Part 2",
+      "Part 3",
+      "Part 4"
+     ],
+     "vals": [
+      25,
+      25,
+      25,
+      25
+     ],
+     "u": "%",
+     "ask": [
+      "total"
+     ],
+     "fin": {
+      "say": "25% + 25% + 25% + 25% = 100%. The whole circle is [100]%.",
+      "why": "Percent means out of 100. The whole is 100 out of 100.",
+      "echo": "The whole circle / is 100 percent.",
+      "eq": [
+       "The whole circle =",
+       "100%"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Percent"
+     ],
+     "rows": [
+      "1 of 4 parts",
+      "2 of 4 parts",
+      "3 of 4 parts",
+      "All 4 parts"
+     ],
+     "data": [
+      [
+       "25%"
+      ],
+      [
+       "50%"
+      ],
+      [
+       "75%"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Part of the circle",
+     "work": {
+      "do": "table",
+      "head": [
+       "Part of the circle",
+       "Percent"
+      ],
+      "rows": [
+       [
+        "1 of 4 parts",
+        "25%"
+       ],
+       [
+        "2 of 4 parts",
+        "50%"
+       ],
+       [
+        "3 of 4 parts",
+        "75%"
+       ],
+       [
+        "All 4 parts",
+        "100%@3"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "say": [
+       "Cut the circle into 4 equal parts. 1 part is {25%}.",
+       "2 parts are half: |50%|.",
+       "3 parts are ~75%~.",
+       "All 4 parts are the whole circle: [100]%. // Percent means out of 100. // The *whole circle* / is 100 percent."
+      ],
+      "eq": [
+       "The whole circle =",
+       "100%"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g5-ratio-and-fractions": [
@@ -24476,6 +24579,2334 @@
        0,
        1,
        -1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;label&quot;: &quot;x: across 2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-6], &quot;label&quot;: &quot;y: up or down -6&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name a quadrant.</p><h4>Teaching point</h4><p>4th.",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       2,
+       -6,
+       ""
+      ]
+     ],
+     "ask": "quad",
+     "fin": {
+      "say": "Right and down is the 4th quadrant. Circle [d) 4th].",
+      "eq": [
+       "Circle",
+       "d) 4th"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y",
+      "(2, −6)?"
+     ],
+     "rows": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+     ],
+     "data": [
+      [
+       "+",
+       "+",
+       "?"
+      ],
+      [
+       "−",
+       "+",
+       "?"
+      ],
+      [
+       "−",
+       "−",
+       "?"
+      ],
+      [
+       "+",
+       "−",
+       "?"
+      ]
+     ],
+     "corner": "Quadrant",
+     "work": {
+      "do": "table",
+      "head": [
+       "Quadrant",
+       "x",
+       "y",
+       "(2, −6)?"
+      ],
+      "rows": [
+       [
+        "1st",
+        "+",
+        "+",
+        "no@2"
+       ],
+       [
+        "2nd",
+        "−",
+        "+",
+        "no@1"
+       ],
+       [
+        "3rd",
+        "−",
+        "−",
+        "no@1"
+       ],
+       [
+        "4th",
+        "+",
+        "−",
+        "yes@3"
+       ]
+      ],
+      "hl": [
+       -1,
+       [
+        1,
+        2
+       ],
+       [
+        0
+       ],
+       3
+      ],
+      "say": [
+       "Look at the signs of {(2, −6)}. x is positive. y is negative.",
+       "x is positive, so go |right|. It is not the 2nd or the 3rd.",
+       "y is negative, so go ~down~. It is not the 1st.",
+       "Right and down is the 4th quadrant. Circle [d) 4th]. // The signs tell the quadrant. // Right and down: / the *4th* quadrant."
+      ],
+      "eq": [
+       "Circle",
+       "d) 4th"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 2], &quot;label&quot;: &quot;x: across -3, 2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, -1], &quot;label&quot;: &quot;y: up or down -4, -1&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we plot points.</p><h4>Teaching point</h4><p>P: right",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       2,
+       -4,
+       "P"
+      ],
+      [
+       -3,
+       -1,
+       "Q"
+      ]
+     ],
+     "ask": "plot"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Across",
+      "Up or down"
+     ],
+     "rows": [
+      "P (2, −4)",
+      "Q (−3, −1)"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Point",
+     "work": {
+      "do": "table",
+      "head": [
+       "Point",
+       "Across",
+       "Up or down"
+      ],
+      "rows": [
+       [
+        "P (2, −4)",
+        "2 right@1",
+        "4 down@1"
+       ],
+       [
+        "Q (−3, −1)",
+        "3 left@2",
+        "1 down@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The first number is {across}. The second number is {up or down}.",
+       "P (2, −4): |2 right, then 4 down|.",
+       "Q (−3, −1): ~3 left, then 1 down~.",
+       "Plot P: [2 right, 4 down]. Q: [3 left, 1 down]. // Left and down are negative. // *Across first*. / Then up or down."
+      ],
+      "eq": [
+       "Always go",
+       "across first"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3], &quot;label&quot;: &quot;x: across 3&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2], &quot;label&quot;: &quot;y: up or down -2&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Dalal.</p><h4>Teaching point</h4><p>E is rig",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       3,
+       -2,
+       "E"
+      ]
+     ],
+     "ask": "read",
+     "fin": {
+      "say": "E is at (3, −2). Dalal is not right: [False].",
+      "eq": [
+       "True or False?",
+       "False"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x (across)",
+      "y (up or down)"
+     ],
+     "rows": [
+      "E",
+      "Dalal says"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "−2",
+       "3"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "x (across)",
+       "y (up or down)"
+      ],
+      "rows": [
+       [
+        "E",
+        "3@1",
+        "−2@2"
+       ],
+       [
+        "Dalal says",
+        "−2",
+        "3"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       0,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "Start at {0}. Go across first. Then go up or down.",
+       "E is 3 right. The first number is |3|.",
+       "E is 2 down. The second number is ~−2~.",
+       "E is at (3, −2). Dalal is not right: [False]. // x comes first. Dalal read y first. // *Across first*. / Then up or down."
+      ],
+      "eq": [
+       "True or False?",
+       "False"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4], &quot;label&quot;: &quot;x: across -4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;label&quot;: &quot;y: up or down 5&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the signs tell the quadrant.</p><h4>Teaching point</h",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -4,
+       5,
+       ""
+      ]
+     ],
+     "ask": "quad",
+     "fin": {
+      "say": "Left and up is the 2nd quadrant. Circle [b) 2nd].",
+      "eq": [
+       "Circle",
+       "b) 2nd"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y",
+      "(−4, 5)?"
+     ],
+     "rows": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+     ],
+     "data": [
+      [
+       "+",
+       "+",
+       "?"
+      ],
+      [
+       "−",
+       "+",
+       "?"
+      ],
+      [
+       "−",
+       "−",
+       "?"
+      ],
+      [
+       "+",
+       "−",
+       "?"
+      ]
+     ],
+     "corner": "Quadrant",
+     "work": {
+      "do": "table",
+      "head": [
+       "Quadrant",
+       "x",
+       "y",
+       "(−4, 5)?"
+      ],
+      "rows": [
+       [
+        "1st",
+        "+",
+        "+",
+        "no@1"
+       ],
+       [
+        "2nd",
+        "−",
+        "+",
+        "yes@3"
+       ],
+       [
+        "3rd",
+        "−",
+        "−",
+        "no@2"
+       ],
+       [
+        "4th",
+        "+",
+        "−",
+        "no@1"
+       ]
+      ],
+      "hl": [
+       -1,
+       [
+        0,
+        3
+       ],
+       [
+        2
+       ],
+       1
+      ],
+      "say": [
+       "Look at the signs of {(−4, 5)}. x is negative. y is positive.",
+       "x is negative, so go |left|. It is not the 1st or the 4th.",
+       "y is positive, so go ~up~. It is not the 3rd.",
+       "Left and up is the 2nd quadrant. Circle [b) 2nd]. // The signs tell the quadrant. // Left and up: / the *2nd* quadrant."
+      ],
+      "eq": [
+       "Circle",
+       "b) 2nd"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3], &quot;label&quot;: &quot;x: across -3&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2], &quot;label&quot;: &quot;y: up or down -2&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name a quadrant.</p><h4>Teaching point</h4><p>Both",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -3,
+       -2,
+       ""
+      ]
+     ],
+     "ask": "quad",
+     "fin": {
+      "say": "Left and down is the 3rd quadrant. Circle [c) 3rd].",
+      "eq": [
+       "Circle",
+       "c) 3rd"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y",
+      "(−3, −2)?"
+     ],
+     "rows": [
+      "1st",
+      "2nd",
+      "3rd",
+      "4th"
+     ],
+     "data": [
+      [
+       "+",
+       "+",
+       "?"
+      ],
+      [
+       "−",
+       "+",
+       "?"
+      ],
+      [
+       "−",
+       "−",
+       "?"
+      ],
+      [
+       "+",
+       "−",
+       "?"
+      ]
+     ],
+     "corner": "Quadrant",
+     "work": {
+      "do": "table",
+      "head": [
+       "Quadrant",
+       "x",
+       "y",
+       "(−3, −2)?"
+      ],
+      "rows": [
+       [
+        "1st",
+        "+",
+        "+",
+        "no@1"
+       ],
+       [
+        "2nd",
+        "−",
+        "+",
+        "no@2"
+       ],
+       [
+        "3rd",
+        "−",
+        "−",
+        "yes@3"
+       ],
+       [
+        "4th",
+        "+",
+        "−",
+        "no@1"
+       ]
+      ],
+      "hl": [
+       -1,
+       [
+        0,
+        3
+       ],
+       [
+        1
+       ],
+       2
+      ],
+      "say": [
+       "Look at the signs of {(−3, −2)}. x is negative. y is negative.",
+       "x is negative, so go |left|. It is not the 1st or the 4th.",
+       "y is negative, so go ~down~. It is not the 2nd.",
+       "Left and down is the 3rd quadrant. Circle [c) 3rd]. // The signs tell the quadrant. // Left and down: / the *3rd* quadrant."
+      ],
+      "eq": [
+       "Circle",
+       "c) 3rd"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 0], &quot;label&quot;: &quot;x: across -4, 0&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 3], &quot;label&quot;: &quot;y: up or down -4, 3&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we plot points.</p><h4>Teaching point</h4><p>J: left ",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -4,
+       -4,
+       "J"
+      ],
+      [
+       0,
+       3,
+       "K"
+      ]
+     ],
+     "ask": "plot"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Across",
+      "Up or down"
+     ],
+     "rows": [
+      "J (−4, −4)",
+      "K (0, 3)"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Point",
+     "work": {
+      "do": "table",
+      "head": [
+       "Point",
+       "Across",
+       "Up or down"
+      ],
+      "rows": [
+       [
+        "J (−4, −4)",
+        "4 left@1",
+        "4 down@1"
+       ],
+       [
+        "K (0, 3)",
+        "stay at 0@2",
+        "3 up@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The first number is {across}. The second number is {up or down}.",
+       "J (−4, −4): |4 left, then 4 down|.",
+       "K (0, 3): ~stay at 0, then 3 up~.",
+       "Plot J: [4 left, 4 down]. K: [stay at 0, 3 up]. // If the first number is 0, do not go left or right. // *Across first*. / Then up or down."
+      ],
+      "eq": [
+       "Always go",
+       "across first"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3, 5], &quot;label&quot;: &quot;x: across 3, 5&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, -1], &quot;label&quot;: &quot;y: up or down -2, -1&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all in the 4th quadrant.</p><h4>Teaching po",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       3,
+       -2,
+       ""
+      ],
+      [
+       -3,
+       2,
+       ""
+      ],
+      [
+       5,
+       -1,
+       ""
+      ],
+      [
+       -1,
+       -1,
+       ""
+      ]
+     ],
+     "ask": "which",
+     "in": 4
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y",
+      "4th quadrant?"
+     ],
+     "rows": [
+      "(3, −2)",
+      "(−3, 2)",
+      "(5, −1)",
+      "(−1, −1)"
+     ],
+     "data": [
+      [
+       "+",
+       "−",
+       "?"
+      ],
+      [
+       "−",
+       "+",
+       "?"
+      ],
+      [
+       "+",
+       "−",
+       "?"
+      ],
+      [
+       "−",
+       "−",
+       "?"
+      ]
+     ],
+     "corner": "Point",
+     "work": {
+      "do": "table",
+      "head": [
+       "Point",
+       "x",
+       "y",
+       "4th quadrant?"
+      ],
+      "rows": [
+       [
+        "(3, −2)",
+        "+",
+        "−",
+        "yes@1"
+       ],
+       [
+        "(−3, 2)",
+        "−",
+        "+",
+        "no@2"
+       ],
+       [
+        "(5, −1)",
+        "+",
+        "−",
+        "yes@1"
+       ],
+       [
+        "(−1, −1)",
+        "−",
+        "−",
+        "no@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "say": [
+       "The 4th quadrant is right and down: {x is +} and {y is −}.",
+       "(3, −2) and (5, −1) are |+ then −|. Yes.",
+       "(−3, 2) and (−1, −1) have x negative. That is left. ~No.~",
+       "Circle [(3, −2)] and [(5, −1)]. // The 4th quadrant has x positive and y negative. // 4th quadrant: / *right and down*."
+      ],
+      "eq": [
+       "Circle",
+       "(3, −2) and (5, −1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2], &quot;label&quot;: &quot;x: across -2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4], &quot;label&quot;: &quot;y: up or down 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem Mo is wrong.</p><h4>Teaching point</h4><p>Mo read y f",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -2,
+       4,
+       "R"
+      ]
+     ],
+     "ask": "read",
+     "fin": {
+      "say": "x comes [first]. R is at [(−2, 4)].",
+      "eq": [
+       "R is at",
+       "(−2, 4)"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x (across)",
+      "y (up or down)"
+     ],
+     "rows": [
+      "R",
+      "Mo says"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "4",
+       "−2"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "x (across)",
+       "y (up or down)"
+      ],
+      "rows": [
+       [
+        "R",
+        "−2@1",
+        "4@2"
+       ],
+       [
+        "Mo says",
+        "4",
+        "−2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       0,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "Start at {0}. Go across first. Then go up or down.",
+       "R is 2 left. The first number is |−2|.",
+       "R is 4 up. The second number is ~4~.",
+       "x comes [first]. R is at [(−2, 4)]. // x comes first. Mo read y first. // *Across first*. / Then up or down."
+      ],
+      "eq": [
+       "R is at",
+       "(−2, 4)"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "g5-reflections": [
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, -1, 1, 4], &quot;label&quot;: &quot;y flips across 0: \\u22124, \\u22121, 1, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect in the x-axis.</p><h4>Teaching point</h4><",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       1,
+       ""
+      ],
+      [
+       3,
+       1,
+       ""
+      ],
+      [
+       1,
+       4,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(1, 1)",
+      "(3, 1)",
+      "(1, 4)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(1, 1)",
+        "(1, −1)@1"
+       ],
+       [
+        "(3, 1)",
+        "(3, −1)@2"
+       ],
+       [
+        "(1, 4)",
+        "(1, −4)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "say": [
+       "The mirror is the {x-axis}. y changes sign. x stays the same.",
+       "(1, 1): y is 1, so the new y is −1. It goes to |(1, −1)|.",
+       "Do the same for every vertex. (3, 1) goes to ~(3, −1)~.",
+       "The new vertices are [(1, −1)], [(3, −1)] and [(1, −4)]. // In the x-axis, only y changes sign. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "(1, 1) goes to",
+       "(1, −1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 3], &quot;label&quot;: &quot;x flips across 0: \\u22123, 3&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a point in the y-axis.</p><h4>Teaching point</h4><p>(3, 2).</p><h4>How to do it</h4><ol><li>x changes sign.</li></ol><h4>ELL access</h4><p>Students say:",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -3,
+       2,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Start",
+      "New point"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       "−3",
+       "?"
+      ],
+      [
+       "2",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "Start",
+       "New point"
+      ],
+      "rows": [
+       [
+        "x",
+        "−3",
+        "3@1"
+       ],
+       [
+        "y",
+        "2",
+        "2@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The mirror is the y-axis. The point is at {(−3, 2)}.",
+       "In the y-axis, x changes sign: −3 goes to |3|.",
+       "y stays the same: ~2~.",
+       "The new point is [(3, 2)]. // The point is the same distance from the mirror, on the other side. // *x* changes sign. / *y* stays the same."
+      ],
+      "eq": [
+       "New point =",
+       "(3, 2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 3], &quot;label&quot;: &quot;x flips across 0: \\u22123, 3&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a point in the y-axis.</p><h4>Teaching point</h4><p>A is 3 squares right of the mirror, so B is 3 squares left at the same height: (−3, 2).</p><h4>How t",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       3,
+       2,
+       "A",
+       "B"
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Start",
+      "New point"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       "3",
+       "?"
+      ],
+      [
+       "2",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "Start",
+       "New point"
+      ],
+      "rows": [
+       [
+        "x",
+        "3",
+        "−3@1"
+       ],
+       [
+        "y",
+        "2",
+        "2@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The mirror is the y-axis. A is at {(3, 2)}.",
+       "In the y-axis, x changes sign: 3 goes to |−3|.",
+       "y stays the same: ~2~.",
+       "B is at [(−3, 2)]. // The point is the same distance from the mirror, on the other side. // *x* changes sign. / *y* stays the same."
+      ],
+      "eq": [
+       "B is at",
+       "(−3, 2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, -3, -1, 1, 3, 4], &quot;label&quot;: &quot;x flips across 0: \\u22124, \\u22123, \\u22121, 1, 3, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a triangle in the y-axis.</p><h4>Teaching ",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       1,
+       ""
+      ],
+      [
+       4,
+       1,
+       ""
+      ],
+      [
+       3,
+       4,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(1, 1)",
+      "(4, 1)",
+      "(3, 4)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(1, 1)",
+        "(−1, 1)@1"
+       ],
+       [
+        "(4, 1)",
+        "(−4, 1)@2"
+       ],
+       [
+        "(3, 4)",
+        "(−3, 4)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "say": [
+       "The mirror is the {y-axis}. x changes sign. y stays the same.",
+       "(1, 1): x is 1, so the new x is −1. It goes to |(−1, 1)|.",
+       "Do the same for every vertex. (4, 1) goes to ~(−4, 1)~.",
+       "The new vertices are [(−1, 1)], [(−4, 1)] and [(−3, 4)]. // In the y-axis, only x changes sign. // *x* changes sign. / *y* stays the same."
+      ],
+      "eq": [
+       "(1, 1) goes to",
+       "(−1, 1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, -1, 1, 3], &quot;label&quot;: &quot;y flips across 0: \\u22123, \\u22121, 1, 3&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect in the x-axis.</p><h4>Teaching point</h4><",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -4,
+       1,
+       ""
+      ],
+      [
+       -1,
+       1,
+       ""
+      ],
+      [
+       -1,
+       3,
+       ""
+      ],
+      [
+       -4,
+       3,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(−4, 1)",
+      "(−1, 1)",
+      "(−1, 3)",
+      "(−4, 3)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(−4, 1)",
+        "(−4, −1)@1"
+       ],
+       [
+        "(−1, 1)",
+        "(−1, −1)@2"
+       ],
+       [
+        "(−1, 3)",
+        "(−1, −3)@2"
+       ],
+       [
+        "(−4, 3)",
+        "(−4, −3)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        0,
+        1,
+        2,
+        3
+       ]
+      ],
+      "say": [
+       "The mirror is the {x-axis}. y changes sign. x stays the same.",
+       "(−4, 1): y is 1, so the new y is −1. It goes to |(−4, −1)|.",
+       "Do the same for every vertex. (−1, 1) goes to ~(−1, −1)~.",
+       "The new vertices are [(−4, −1)], [(−1, −1)], [(−1, −3)] and [(−4, −3)]. // In the x-axis, only y changes sign. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "(−4, 1) goes to",
+       "(−4, −1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare on a number line.</p><h4>Teaching point</h",
+   "row": [
+    {
+     "k": "datatable",
+     "cols": [
+      "−3",
+      "2"
+     ],
+     "rows": [
+      "Side of 0"
+     ],
+     "data": [
+      [
+       "left",
+       "right"
+      ]
+     ],
+     "corner": "Number",
+     "work": {
+      "do": "scale",
+      "from": -6,
+      "to": 6,
+      "step": 1,
+      "labels": 0,
+      "marks": [
+       [
+        0,
+        "0",
+        0,
+        "y"
+       ],
+       [
+        2,
+        "2",
+        1,
+        "o"
+       ],
+       [
+        -3,
+        "−3",
+        2,
+        "a"
+       ]
+      ],
+      "say": [
+       "Find {0} on the number line.",
+       "2 is on the |right| of 0.",
+       "−3 is on the left of 0. So [−3] is further left. Circle −3. // Negative numbers are on the left of 0. // *Negative* numbers are / left of 0."
+      ],
+      "eq": [
+       "Further left:",
+       "−3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2], &quot;label&quot;: &quot;x across: \\u22122&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [1], &quot;label&quot;: &quot;y up or down: 1&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read coordinates.</p><h4>Teaching point</h4><p>Acr",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -2,
+       1,
+       "B"
+      ]
+     ],
+     "ask": "read"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Move",
+      "Number"
+     ],
+     "rows": [
+      "Across (x)",
+      "Up or down (y)"
+     ],
+     "data": [
+      [
+       "2 left",
+       "?"
+      ],
+      [
+       "1 up",
+       "?"
+      ]
+     ],
+     "corner": "B",
+     "work": {
+      "do": "table",
+      "head": [
+       "B",
+       "Move",
+       "Number"
+      ],
+      "rows": [
+       [
+        "Across (x)",
+        "2 left",
+        "−2@1"
+       ],
+       [
+        "Up or down (y)",
+        "1 up",
+        "1@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "Start at {0}. Go across first. Then go up or down.",
+       "2 left: the first number is |−2|.",
+       "1 up: the second number is ~1~.",
+       "B is at [(−2, 1)]. // Left of 0 is negative. // *Across first*. / Then up or down."
+      ],
+      "eq": [
+       "B is at",
+       "(−2, 1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 4], &quot;label&quot;: &quot;y flips across 0: \\u22124, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect C in the x-axis.</p><h4>Teaching point</h4",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -2,
+       4,
+       "C"
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Start",
+      "New point"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       "−2",
+       "?"
+      ],
+      [
+       "4",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "Start",
+       "New point"
+      ],
+      "rows": [
+       [
+        "x",
+        "−2",
+        "−2@2"
+       ],
+       [
+        "y",
+        "4",
+        "−4@1"
+       ]
+      ],
+      "hl": [
+       -1,
+       1,
+       0,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The mirror is the x-axis. C is at {(−2, 4)}.",
+       "In the x-axis, y changes sign: 4 goes to |−4|.",
+       "x stays the same: ~−2~.",
+       "The new point is [(−2, −4)]. // The point is the same distance from the mirror, on the other side. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "New point =",
+       "(−2, −4)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, -2, 2, 4], &quot;label&quot;: &quot;y flips across 0: \\u22124, \\u22122, 2, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a shape in the x-axis.</p><h4>Teaching poi",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -3,
+       2,
+       ""
+      ],
+      [
+       1,
+       2,
+       ""
+      ],
+      [
+       0,
+       4,
+       ""
+      ],
+      [
+       -2,
+       4,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(−3, 2)",
+      "(1, 2)",
+      "(0, 4)",
+      "(−2, 4)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(−3, 2)",
+        "(−3, −2)@1"
+       ],
+       [
+        "(1, 2)",
+        "(1, −2)@2"
+       ],
+       [
+        "(0, 4)",
+        "(0, −4)@2"
+       ],
+       [
+        "(−2, 4)",
+        "(−2, −4)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        0,
+        1,
+        2,
+        3
+       ]
+      ],
+      "say": [
+       "The mirror is the {x-axis}. y changes sign. x stays the same.",
+       "(−3, 2): y is 2, so the new y is −2. It goes to |(−3, −2)|.",
+       "Do the same for every vertex. (1, 2) goes to ~(1, −2)~.",
+       "The new vertices are [(−3, −2)], [(1, −2)], [(0, −4)] and [(−2, −4)]. // In the x-axis, only y changes sign. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "(−3, 2) goes to",
+       "(−3, −2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 4], &quot;label&quot;: &quot;x flips across 0: \\u22124, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check what Rania says.</p><h4>Teaching point</h4><",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       4,
+       -1,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "fin": {
+      "say": "It goes to (−4, −1), not (−4, 1). [No], Rania is not right.",
+      "echo": "x changes sign. / y stays the same.",
+      "eq": [
+       "Is Rania right?",
+       "No"
+      ]
+     },
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "Start",
+      "In the y-axis",
+      "Rania says"
+     ],
+     "data": [
+      [
+       "4",
+       "−1"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "−4",
+       "1"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "Start",
+        "4",
+        "−1"
+       ],
+       [
+        "In the y-axis",
+        "−4@1",
+        "−1@2"
+       ],
+       [
+        "Rania says",
+        "−4",
+        "1"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       1,
+       [
+        1,
+        2
+       ]
+      ],
+      "say": [
+       "Start at {(4, −1)}. The mirror is the y-axis.",
+       "x changes sign: 4 goes to |−4|.",
+       "y stays the same: ~−1~.",
+       "It goes to (−4, −1). Rania changed y too. [No], Rania is not right. // In the y-axis, only x changes sign. // *Only x* changes sign."
+      ],
+      "eq": [
+       "Is Rania right?",
+       "No"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5, -2, 2, 5], &quot;label&quot;: &quot;x flips across 0: \\u22125, \\u22122, 2, 5&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect from coordinates only.</p><h4>Teaching poi",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       2,
+       1,
+       ""
+      ],
+      [
+       5,
+       1,
+       ""
+      ],
+      [
+       5,
+       4,
+       ""
+      ],
+      [
+       2,
+       4,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(2, 1)",
+      "(5, 1)",
+      "(5, 4)",
+      "(2, 4)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(2, 1)",
+        "(−2, 1)@1"
+       ],
+       [
+        "(5, 1)",
+        "(−5, 1)@2"
+       ],
+       [
+        "(5, 4)",
+        "(−5, 4)@2"
+       ],
+       [
+        "(2, 4)",
+        "(−2, 4)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        0,
+        1,
+        2,
+        3
+       ]
+      ],
+      "say": [
+       "The mirror is the {y-axis}. x changes sign. y stays the same.",
+       "(2, 1): x is 2, so the new x is −2. It goes to |(−2, 1)|.",
+       "Do the same for every vertex. (5, 1) goes to ~(−5, 1)~.",
+       "The new vertices are [(−2, 1)], [(−5, 1)], [(−5, 4)] and [(−2, 4)]. // In the y-axis, only x changes sign. // *x* changes sign. / *y* stays the same."
+      ],
+      "eq": [
+       "(2, 1) goes to",
+       "(−2, 1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 4], &quot;label&quot;: &quot;x flips across 0: \\u22124, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect D in the y-axis.</p><h4>Teaching point</h4",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       4,
+       3,
+       "D"
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Start",
+      "New point"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       "4",
+       "?"
+      ],
+      [
+       "3",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "Start",
+       "New point"
+      ],
+      "rows": [
+       [
+        "x",
+        "4",
+        "−4@1"
+       ],
+       [
+        "y",
+        "3",
+        "3@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The mirror is the y-axis. D is at {(4, 3)}.",
+       "In the y-axis, x changes sign: 4 goes to |−4|.",
+       "y stays the same: ~3~.",
+       "The new point is [(−4, 3)]. // The point is the same distance from the mirror, on the other side. // *x* changes sign. / *y* stays the same."
+      ],
+      "eq": [
+       "New point =",
+       "(−4, 3)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5, 5], &quot;label&quot;: &quot;y flips across 0: \\u22125, 5&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect E in the x-axis.</p><h4>Teaching point</h4",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       2,
+       5,
+       "E"
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Start",
+      "New point"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       "2",
+       "?"
+      ],
+      [
+       "5",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "Start",
+       "New point"
+      ],
+      "rows": [
+       [
+        "x",
+        "2",
+        "2@2"
+       ],
+       [
+        "y",
+        "5",
+        "−5@1"
+       ]
+      ],
+      "hl": [
+       -1,
+       1,
+       0,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The mirror is the x-axis. E is at {(2, 5)}.",
+       "In the x-axis, y changes sign: 5 goes to |−5|.",
+       "x stays the same: ~2~.",
+       "The new point is [(2, −5)]. // The point is the same distance from the mirror, on the other side. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "New point =",
+       "(2, −5)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, -1, 1, 4], &quot;label&quot;: &quot;x flips across 0: \\u22124, \\u22121, 1, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw a reflection.</p><h4>Teaching point</h4><p>★ ",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       2,
+       ""
+      ],
+      [
+       4,
+       2,
+       ""
+      ],
+      [
+       1,
+       5,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "y-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(1, 2)",
+      "(4, 2)",
+      "(1, 5)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(1, 2)",
+        "(−1, 2)@1"
+       ],
+       [
+        "(4, 2)",
+        "(−4, 2)@2"
+       ],
+       [
+        "(1, 5)",
+        "(−1, 5)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "say": [
+       "The mirror is the {y-axis}. x changes sign. y stays the same.",
+       "(1, 2): x is 1, so the new x is −1. It goes to |(−1, 2)|.",
+       "Do the same for every vertex. (4, 2) goes to ~(−4, 2)~.",
+       "The new vertices are [(−1, 2)], [(−4, 2)] and [(−1, 5)]. // In the y-axis, only x changes sign. // *x* changes sign. / *y* stays the same."
+      ],
+      "eq": [
+       "(1, 2) goes to",
+       "(−1, 2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5, 5], &quot;label&quot;: &quot;y flips across 0: \\u22125, 5&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the reflection.</p><h4>Teaching point</h4><",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -3,
+       5,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math",
+     "fin": {
+      "say": "The new point is (−3, −5). Circle [b) (−3, −5)].",
+      "eq": [
+       "Circle",
+       "b) (−3, −5)"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Start",
+      "New point"
+     ],
+     "rows": [
+      "x",
+      "y"
+     ],
+     "data": [
+      [
+       "−3",
+       "?"
+      ],
+      [
+       "5",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "Start",
+       "New point"
+      ],
+      "rows": [
+       [
+        "x",
+        "−3",
+        "−3@2"
+       ],
+       [
+        "y",
+        "5",
+        "−5@1"
+       ]
+      ],
+      "hl": [
+       -1,
+       1,
+       0,
+       [
+        0,
+        1
+       ]
+      ],
+      "say": [
+       "The mirror is the x-axis. The point is at {(−3, 5)}.",
+       "In the x-axis, y changes sign: 5 goes to |−5|.",
+       "x stays the same: ~−3~.",
+       "The new point is (−3, −5). Circle [b) (−3, −5)]. // The point is the same distance from the mirror, on the other side. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "Circle",
+       "b) (−3, −5)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, -3, -1, 1, 3, 4], &quot;label&quot;: &quot;y flips across 0: \\u22124, \\u22123, \\u22121, 1, 3, 4&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw a reflection.</p><h4>Teaching point</h4><p>★★",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       1,
+       ""
+      ],
+      [
+       2,
+       1,
+       ""
+      ],
+      [
+       2,
+       3,
+       ""
+      ],
+      [
+       4,
+       3,
+       ""
+      ],
+      [
+       4,
+       4,
+       ""
+      ],
+      [
+       1,
+       4,
+       ""
+      ]
+     ],
+     "mv": "flip",
+     "line": "x-axis",
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "New vertex"
+     ],
+     "rows": [
+      "(1, 1)",
+      "(2, 1)",
+      "(2, 3)",
+      "(4, 3)",
+      "(4, 4)",
+      "(1, 4)"
+     ],
+     "data": [
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "New vertex"
+      ],
+      "rows": [
+       [
+        "(1, 1)",
+        "(1, −1)@1"
+       ],
+       [
+        "(2, 1)",
+        "(2, −1)@2"
+       ],
+       [
+        "(2, 3)",
+        "(2, −3)@2"
+       ],
+       [
+        "(4, 3)",
+        "(4, −3)@2"
+       ],
+       [
+        "(4, 4)",
+        "(4, −4)@2"
+       ],
+       [
+        "(1, 4)",
+        "(1, −4)@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      ],
+      "say": [
+       "The mirror is the {x-axis}. y changes sign. x stays the same.",
+       "(1, 1): y is 1, so the new y is −1. It goes to |(1, −1)|.",
+       "Do the same for every vertex. (2, 1) goes to ~(2, −1)~.",
+       "The new vertices are [(1, −1)], [(2, −1)], [(2, −3)], [(4, −3)], [(4, −4)] and [(1, −4)]. // In the x-axis, only y changes sign. // *y* changes sign. / *x* stays the same."
+      ],
+      "eq": [
+       "(1, 1) goes to",
+       "(1, −1)"
       ]
      }
     }
@@ -24819,6 +27250,1033 @@
      }
     }
    ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 5], &quot;label&quot;: &quot;x: \\u22124, 5&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 6], &quot;label&quot;: &quot;y: \\u22123, 6&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a vertex.</p><h4>Teaching point</h4><p>(−4, −",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -4,
+       6,
+       "A"
+      ],
+      [
+       5,
+       6,
+       "B"
+      ],
+      [
+       5,
+       -3,
+       "C"
+      ]
+     ],
+     "ask": "corner"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "data": [
+      [
+       "−4",
+       "6"
+      ],
+      [
+       "5",
+       "6"
+      ],
+      [
+       "5",
+       "−3"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Vertex",
+     "work": {
+      "do": "table",
+      "head": [
+       "Vertex",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "A",
+        "−4",
+        "6"
+       ],
+       [
+        "B",
+        "5",
+        "6"
+       ],
+       [
+        "C",
+        "5",
+        "−3"
+       ],
+       [
+        "D",
+        "−4@1",
+        "−3@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       3
+      ],
+      "say": [
+       "Write A {(−4, 6)}, B {(5, 6)} and C {(5, −3)}.",
+       "D is straight below A. It has the same x as A: |−4|.",
+       "D is level with C. It has the same y as C: ~−3~.",
+       "D is at [(−4, −3)]. // x comes from A. y comes from C. // *x* from A. / *y* from C."
+      ],
+      "eq": [
+       "D =",
+       "(−4, −3)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 4], &quot;label&quot;: &quot;x: \\u22123, 4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 4], &quot;label&quot;: &quot;y: \\u22122, 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a rectangle vertex.</p><h4>Teaching point</h4",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -3,
+       4,
+       "A"
+      ],
+      [
+       4,
+       4,
+       "B"
+      ],
+      [
+       4,
+       -2,
+       "C"
+      ]
+     ],
+     "ask": "corner"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "data": [
+      [
+       "−3",
+       "4"
+      ],
+      [
+       "4",
+       "4"
+      ],
+      [
+       "4",
+       "−2"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Vertex",
+     "work": {
+      "do": "table",
+      "head": [
+       "Vertex",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "A",
+        "−3",
+        "4"
+       ],
+       [
+        "B",
+        "4",
+        "4"
+       ],
+       [
+        "C",
+        "4",
+        "−2"
+       ],
+       [
+        "D",
+        "−3@1",
+        "−2@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       3
+      ],
+      "say": [
+       "Write A {(−3, 4)}, B {(4, 4)} and C {(4, −2)}.",
+       "D is straight below A. It has the same x as A: |−3|.",
+       "D is level with C. It has the same y as C: ~−2~.",
+       "D is at [(−3, −2)]. // x comes from A. y comes from C. // *x* from A. / *y* from C."
+      ],
+      "eq": [
+       "D =",
+       "(−3, −2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 0, 4], &quot;label&quot;: &quot;x: \\u22122, 0, 4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3], &quot;label&quot;: &quot;y: 3&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Dalal.</p><h4>Teaching point</h4><p>Along a ",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -2,
+       3,
+       ""
+      ],
+      [
+       0,
+       3,
+       ""
+      ],
+      [
+       4,
+       3,
+       ""
+      ]
+     ],
+     "ask": "which",
+     "on": [
+      [
+       -2,
+       3
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "fin": {
+      "say": "x changes. y stays the same. Dalal is not right: [False].",
+      "why": "A horizontal line goes across, so only x changes.",
+      "echo": "Horizontal line: / y stays the same.",
+      "eq": [
+       "True or False?",
+       "False"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "1st",
+      "2nd",
+      "3rd"
+     ],
+     "data": [
+      [
+       "−2",
+       "3"
+      ],
+      [
+       "0",
+       "3"
+      ],
+      [
+       "4",
+       "3"
+      ]
+     ],
+     "corner": "Point on the line",
+     "work": {
+      "do": "table",
+      "head": [
+       "Point on the line",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "1st",
+        "−2",
+        "3"
+       ],
+       [
+        "2nd",
+        "0",
+        "3"
+       ],
+       [
+        "3rd",
+        "4",
+        "3"
+       ]
+      ],
+      "hl": [
+       -1,
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "say": [
+       "Draw a horizontal line. It goes across. Read {3 points} on it.",
+       "x is −2, then 0, then 4. |x changes.|",
+       "y is 3 every time. y stays the same, not x. Dalal is not right: [False]. // A horizontal line goes across, so only x changes. // Horizontal line: / *y* stays the same."
+      ],
+      "eq": [
+       "True or False?",
+       "False"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5, &quot;step&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a side length.</p><h4>Teaching point</h4><p>From −1 to 3 is 1 + 3 = 4 units.</p><h4>How to do it</h4><ol><li>−1 to 0: 1.</li><li>0 to 3: 3.</li><li>4 units",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -1,
+       1,
+       "A"
+      ],
+      [
+       3,
+       1,
+       "B"
+      ]
+     ],
+     "ask": "length"
+    },
+    {
+     "k": "numberline",
+     "from": -5,
+     "to": 5,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       -1,
+       0,
+       "1"
+      ],
+      [
+       0,
+       3,
+       "3"
+      ]
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 1], &quot;label&quot;: &quot;x: \\u22124, 1&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 2], &quot;label&quot;: &quot;y: \\u22123, 2&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a vertex.</p><h4>Teaching point</h4><p>D belo",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -4,
+       2,
+       "A"
+      ],
+      [
+       1,
+       2,
+       "B"
+      ],
+      [
+       1,
+       -3,
+       "C"
+      ]
+     ],
+     "ask": "corner"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "data": [
+      [
+       "−4",
+       "2"
+      ],
+      [
+       "1",
+       "2"
+      ],
+      [
+       "1",
+       "−3"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Vertex",
+     "work": {
+      "do": "table",
+      "head": [
+       "Vertex",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "A",
+        "−4",
+        "2"
+       ],
+       [
+        "B",
+        "1",
+        "2"
+       ],
+       [
+        "C",
+        "1",
+        "−3"
+       ],
+       [
+        "D",
+        "−4@1",
+        "−3@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       3
+      ],
+      "say": [
+       "Write A {(−4, 2)}, B {(1, 2)} and C {(1, −3)}.",
+       "D is straight below A. It has the same x as A: |−4|.",
+       "D is level with C. It has the same y as C: ~−3~.",
+       "D is at [(−4, −3)]. // x comes from A. y comes from C. // *x* from A. / *y* from C."
+      ],
+      "eq": [
+       "D =",
+       "(−4, −3)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -7, &quot;to&quot;: 9, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-6, 8], &quot;label&quot;: &quot;x: \\u22126, 8&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -7, &quot;to&quot;: 9, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 5], &quot;label&quot;: &quot;y: \\u22122, 5&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem there is no grid.</p><h4>Teaching point</h4><p>D is b",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -6,
+       5,
+       "A"
+      ],
+      [
+       8,
+       5,
+       "B"
+      ],
+      [
+       8,
+       -2,
+       "C"
+      ]
+     ],
+     "ask": "corner"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "data": [
+      [
+       "−6",
+       "5"
+      ],
+      [
+       "8",
+       "5"
+      ],
+      [
+       "8",
+       "−2"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Vertex",
+     "work": {
+      "do": "table",
+      "head": [
+       "Vertex",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "A",
+        "−6",
+        "5"
+       ],
+       [
+        "B",
+        "8",
+        "5"
+       ],
+       [
+        "C",
+        "8",
+        "−2"
+       ],
+       [
+        "D",
+        "−6@1",
+        "−2@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       3
+      ],
+      "say": [
+       "Write A {(−6, 5)}, B {(8, 5)} and C {(8, −2)}.",
+       "D is straight below A. It has the same x as A: |−6|.",
+       "D is level with C. It has the same y as C: ~−2~.",
+       "D is at [(−6, −2)]. // x comes from A. y comes from C. // *x* from A. / *y* from C."
+      ],
+      "eq": [
+       "D =",
+       "(−6, −2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 0], &quot;label&quot;: &quot;x: \\u22122, 0&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4], &quot;label&quot;: &quot;y: 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all points on a line.</p><h4>Teaching point",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       0,
+       4,
+       ""
+      ],
+      [
+       4,
+       0,
+       ""
+      ],
+      [
+       -2,
+       4,
+       ""
+      ],
+      [
+       4,
+       -3,
+       ""
+      ]
+     ],
+     "ask": "which",
+     "on": [
+      [
+       -3,
+       4
+      ],
+      [
+       5,
+       4
+      ]
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "y",
+      "On the line?"
+     ],
+     "rows": [
+      "(0, 4)",
+      "(4, 0)",
+      "(−2, 4)",
+      "(4, −3)"
+     ],
+     "data": [
+      [
+       "4",
+       "?"
+      ],
+      [
+       "0",
+       "?"
+      ],
+      [
+       "4",
+       "?"
+      ],
+      [
+       "−3",
+       "?"
+      ]
+     ],
+     "corner": "Point",
+     "work": {
+      "do": "table",
+      "head": [
+       "Point",
+       "y",
+       "On the line?"
+      ],
+      "rows": [
+       [
+        "(0, 4)",
+        "4",
+        "yes@1"
+       ],
+       [
+        "(4, 0)",
+        "0",
+        "no@2"
+       ],
+       [
+        "(−2, 4)",
+        "4",
+        "yes@1"
+       ],
+       [
+        "(4, −3)",
+        "−3",
+        "no@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "say": [
+       "(−3, 4) and (5, 4) both have y = {4}. The line goes across, so y is always 4.",
+       "(0, 4) and (−2, 4) have |y = 4|. They are on the line.",
+       "(4, 0) has y = 0. (4, −3) has y = −3. ~They are not on the line.~",
+       "Circle [(0, 4)] and [(−2, 4)]. // y is the second number. // Horizontal line: / *y* stays the same."
+      ],
+      "eq": [
+       "Circle",
+       "(0, 4) and (−2, 4)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5, &quot;step&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a side length.</p><h4>Teaching point</h4><p>From −2 to 3: 2 + 3 = 5.</p><h4>How to do it</h4><ol><li>−2 to 0: 2.</li><li>0 to 3: 3.</li><li>5.</li></ol><h4",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -2,
+       -1,
+       "A"
+      ],
+      [
+       3,
+       -1,
+       "B"
+      ]
+     ],
+     "ask": "length"
+    },
+    {
+     "k": "numberline",
+     "from": -5,
+     "to": 5,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       -2,
+       0,
+       "2"
+      ],
+      [
+       0,
+       3,
+       "3"
+      ]
+     ],
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 3], &quot;label&quot;: &quot;x: \\u22122, 3&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4], &quot;label&quot;: &quot;y: 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 square vertices.</p><h4>Teaching point</h4>",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -2,
+       -1,
+       "A"
+      ],
+      [
+       3,
+       -1,
+       "B"
+      ]
+     ],
+     "ask": "square"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "A",
+      "B",
+      "C, above B",
+      "D, above A"
+     ],
+     "data": [
+      [
+       "−2",
+       "−1"
+      ],
+      [
+       "3",
+       "−1"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Vertex",
+     "work": {
+      "do": "table",
+      "head": [
+       "Vertex",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "A",
+        "−2",
+        "−1"
+       ],
+       [
+        "B",
+        "3",
+        "−1"
+       ],
+       [
+        "C, above B",
+        "3@1",
+        "4@1"
+       ],
+       [
+        "D, above A",
+        "−2@2",
+        "4@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1
+       ],
+       2,
+       3,
+       [
+        2,
+        3
+       ]
+      ],
+      "say": [
+       "Find the side. −2 to 0 is 2. 0 to 3 is 3. 2 + 3 = {5}.",
+       "Go up 5 from B: −1 + 5 = 4. x stays 3: |(3, 4)|.",
+       "Go up 5 from A: −1 + 5 = 4. x stays −2: ~(−2, 4)~.",
+       "The other 2 vertices are [(3, 4)] and [(−2, 4)]. // A square has 4 equal sides, so we go up 5. // Find the *side* first. / Then go up 5."
+      ],
+      "eq": [
+       "The other 2 =",
+       "(3, 4), (−2, 4)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5, 2], &quot;label&quot;: &quot;x: \\u22125, 2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-1], &quot;label&quot;: &quot;y: \\u22121&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem Mo is wrong.</p><h4>Teaching point</h4><p>D is below ",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -5,
+       3,
+       "A"
+      ],
+      [
+       2,
+       3,
+       "B"
+      ],
+      [
+       2,
+       -1,
+       "C"
+      ]
+     ],
+     "ask": "corner",
+     "fin": {
+      "say": "D has the x of [A]. D is [(−5, −1)]. Mo mixed up the 2 numbers."
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "data": [
+      [
+       "−5",
+       "3"
+      ],
+      [
+       "2",
+       "3"
+      ],
+      [
+       "2",
+       "−1"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Vertex",
+     "work": {
+      "do": "table",
+      "head": [
+       "Vertex",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "A",
+        "−5",
+        "3"
+       ],
+       [
+        "B",
+        "2",
+        "3"
+       ],
+       [
+        "C",
+        "2",
+        "−1"
+       ],
+       [
+        "D",
+        "−5@1",
+        "−1@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        3
+       ],
+       3
+      ],
+      "say": [
+       "Write A {(−5, 3)}, B {(2, 3)} and C {(2, −1)}.",
+       "D is straight below A. It has the same x as A: |−5|.",
+       "D is level with C. It has the same y as C: ~−1~.",
+       "D has the x of [A]. D is [(−5, −1)]. Mo mixed up the 2 numbers. // x comes from A. y comes from C. // *x* from A. / *y* from C."
+      ],
+      "eq": [
+       "D =",
+       "(−5, −1)"
+      ]
+     }
+    }
+   ]
   }
  ],
  "g5-square-and-cube-numbers": [
@@ -25083,6 +28541,805 @@
        1,
        2,
        0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -3, &quot;to&quot;: 4, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we link the move to coordinates.</p><h4>Teaching poin",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       2,
+       3,
+       ""
+      ]
+     ],
+     "mv": "slide",
+     "dx": 4,
+     "dy": -5,
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "Start",
+      "Move",
+      "New point"
+     ],
+     "data": [
+      [
+       "2",
+       "3"
+      ],
+      [
+       "+ 4",
+       "− 5"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "Start",
+        "2",
+        "3"
+       ],
+       [
+        "Move",
+        "+ 4",
+        "− 5"
+       ],
+       [
+        "New point",
+        "6@1",
+        "−2@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1
+       ],
+       2,
+       2,
+       2
+      ],
+      "say": [
+       "Start at {(2, 3)}. 4 right changes x. 5 down changes y.",
+       "x: 2 + 4 = |6|.",
+       "y: 3 − 5 = ~−2~. Count past 0.",
+       "The new point is [(6, −2)]. // Left and right change x. Up and down change y. // *Left and right*: x. / *Up and down*: y."
+      ],
+      "eq": [
+       "New point =",
+       "(6, −2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "pre-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -3, &quot;to&quot;: 3, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count past 0.</p><h4>Teaching point</h4><p>Left on",
+   "row": [
+    {
+     "k": "numberline",
+     "from": -3,
+     "to": 3,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       1,
+       0,
+       "1"
+      ],
+      [
+       0,
+       -1,
+       "1"
+      ]
+     ],
+     "answer": -1
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Number"
+     ],
+     "rows": [
+      "Start",
+      "1 left",
+      "2 left"
+     ],
+     "data": [
+      [
+       "1"
+      ],
+      [
+       "?"
+      ],
+      [
+       "?"
+      ]
+     ],
+     "corner": "Move",
+     "work": {
+      "do": "table",
+      "head": [
+       "Move",
+       "Number"
+      ],
+      "rows": [
+       [
+        "Start",
+        "1"
+       ],
+       [
+        "1 left",
+        "0@1"
+       ],
+       [
+        "2 left",
+        "−1@2"
+       ]
+      ],
+      "hl": [
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Start at {1}. Left on the line is counting back.",
+       "1 left of 1 is |0|.",
+       "2 left of 1 is [−1]. // Left of 0, the numbers are negative. // 1, 0, *negative 1*."
+      ],
+      "eq": [
+       "2 left of 1 is",
+       "−1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we translate a rectangle.</p><h4>Teaching point</h4><",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       -4,
+       ""
+      ],
+      [
+       4,
+       -4,
+       ""
+      ],
+      [
+       4,
+       -2,
+       ""
+      ],
+      [
+       1,
+       -2,
+       ""
+      ]
+     ],
+     "mv": "slide",
+     "dx": -3,
+     "dy": 2,
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x − 3",
+      "y + 2"
+     ],
+     "rows": [
+      "(1, −4)",
+      "(4, −4)",
+      "(4, −2)",
+      "(1, −2)"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "x − 3",
+       "y + 2"
+      ],
+      "rows": [
+       [
+        "(1, −4)",
+        "−2@1",
+        "−2@1"
+       ],
+       [
+        "(4, −4)",
+        "1@2",
+        "−2@2"
+       ],
+       [
+        "(4, −2)",
+        "1@2",
+        "0@2"
+       ],
+       [
+        "(1, −2)",
+        "−2@2",
+        "0@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        0,
+        1,
+        2,
+        3
+       ]
+      ],
+      "say": [
+       "Every vertex goes {3 left} and {2 up}. So x − 3 and y + 2.",
+       "(1, −4): 1 − 3 = −2 and −4 + 2 = −2. It goes to |(−2, −2)|.",
+       "Do the same for every vertex. (4, −4) goes to ~(1, −2)~.",
+       "The new vertices are [(−2, −2)], [(1, −2)], [(1, 0)] and [(−2, 0)]. // Every vertex moves the same way. // *Every vertex* moves / the same way."
+      ],
+      "eq": [
+       "(1, −4) goes to",
+       "(−2, −2)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find translations.</p><h4>Teaching point</h4><p>B ",
+   "row": [
+    {
+     "k": "quadgrid",
+     "first": "Translate means slide: no turn, no flip. Start with shape {A}. Can it slide onto B, C or D?",
+     "given": true,
+     "do": [
+      {
+       "pts": [
+        [
+         -4,
+         5,
+         ""
+        ],
+        [
+         -4,
+         2,
+         ""
+        ],
+        [
+         -2,
+         2,
+         ""
+        ]
+       ],
+       "mv": "slide",
+       "dx": 5,
+       "dy": 0,
+       "to": "B",
+       "ok": 1,
+       "say": "Slide A 5 squares right. It fits |B|.",
+       "from": "A",
+       "try": {
+        "ask": "Slide A 5 squares right. Does it fit B? [[Yes|No:Yes]]"
+       }
+      },
+      {
+       "pts": [
+        [
+         -4,
+         5,
+         ""
+        ],
+        [
+         -4,
+         2,
+         ""
+        ],
+        [
+         -2,
+         2,
+         ""
+        ]
+       ],
+       "mv": "slide",
+       "dx": 6,
+       "dy": -6,
+       "to": "D",
+       "ok": 1,
+       "say": "Slide A 6 right and 6 down. It fits ~D~.",
+       "from": "A",
+       "try": {
+        "ask": "Slide A 6 squares right and 6 squares down. Does it fit D? [[Yes|No:Yes]]"
+       }
+      },
+      {
+       "pts": [
+        [
+         -4,
+         5,
+         ""
+        ],
+        [
+         -4,
+         2,
+         ""
+        ],
+        [
+         -2,
+         2,
+         ""
+        ]
+       ],
+       "mv": "flip",
+       "line": "x-axis",
+       "to": "C",
+       "say": "A points up. C points down. C is A flipped, so it is not a slide.",
+       "from": "A",
+       "try": {
+        "ask": "C points down. How does A get to C? [[slide|flip:flip]]"
+       }
+      }
+     ],
+     "fin": {
+      "say": "Circle [B] and [D].",
+      "why": "A slide keeps the same size and the same way round.",
+      "echo": "Same size. / Same way round.",
+      "eq": [
+       "Translations of A:",
+       "B and D"
+      ]
+     }
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Same size as A?",
+      "Same way round?"
+     ],
+     "rows": [
+      "B",
+      "C",
+      "D"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Shape",
+     "work": {
+      "do": "table",
+      "head": [
+       "Shape",
+       "Same size as A?",
+       "Same way round?"
+      ],
+      "rows": [
+       [
+        "B",
+        "yes@1",
+        "yes@1"
+       ],
+       [
+        "C",
+        "yes@2",
+        "no: flipped@2"
+       ],
+       [
+        "D",
+        "yes@3",
+        "yes@3"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       2,
+       [
+        0,
+        2
+       ]
+      ],
+      "say": [
+       "Look at {A}. Its square corner is at the bottom left.",
+       "B: same size, same way round. |It is a slide.|",
+       "C: its square corner is at the top. ~C is flipped.~",
+       "D: same size, same way round. |It is a slide.|",
+       "Circle [B] and [D]. // A translation is a slide. It does not flip or turn. // Same size. / *Same way round.*"
+      ],
+      "eq": [
+       "Translations of A:",
+       "B and D"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the new point.</p><h4>Teaching point</h4><p",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -1,
+       2,
+       ""
+      ]
+     ],
+     "mv": "slide",
+     "dx": 4,
+     "dy": -3,
+     "fin": {
+      "say": "The new point is (3, −1). Circle [a) (3, −1)].",
+      "eq": [
+       "Circle",
+       "a) (3, −1)"
+      ]
+     },
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x",
+      "y"
+     ],
+     "rows": [
+      "Start",
+      "Move",
+      "New point"
+     ],
+     "data": [
+      [
+       "−1",
+       "2"
+      ],
+      [
+       "+ 4",
+       "− 3"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "",
+     "work": {
+      "do": "table",
+      "head": [
+       "",
+       "x",
+       "y"
+      ],
+      "rows": [
+       [
+        "Start",
+        "−1",
+        "2"
+       ],
+       [
+        "Move",
+        "+ 4",
+        "− 3"
+       ],
+       [
+        "New point",
+        "3@1",
+        "−1@2"
+       ]
+      ],
+      "hl": [
+       [
+        0,
+        1
+       ],
+       2,
+       2,
+       2
+      ],
+      "say": [
+       "Start at {(−1, 2)}. 4 right changes x. 3 down changes y.",
+       "x: −1 + 4 = |3|.",
+       "y: 2 − 3 = ~−1~. Count past 0.",
+       "The new point is (3, −1). Circle [a) (3, −1)]. // Left and right change x. Up and down change y. // *Left and right*: x. / *Up and down*: y."
+      ],
+      "eq": [
+       "Circle",
+       "a) (3, −1)"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 3 sentences.</p><h4>Teaching point</h4><p>★★",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       2,
+       1,
+       ""
+      ]
+     ],
+     "mv": "slide",
+     "dx": -3,
+     "dy": 0,
+     "fin": {
+      "say": "A translation does not turn: [False]. (−1, 1): [True]. Up and down change y, not x: [False].",
+      "eq": [
+       "The 3 answers:",
+       "False, True, False"
+      ]
+     },
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Check",
+      "True?"
+     ],
+     "rows": [
+      "It turns a shape",
+      "(2, 1), 3 left: (−1, 1)",
+      "Up and down change x"
+     ],
+     "data": [
+      [
+       "it slides",
+       "?"
+      ],
+      [
+       "2 − 3 = −1",
+       "?"
+      ],
+      [
+       "they change y",
+       "?"
+      ]
+     ],
+     "corner": "Sentence",
+     "work": {
+      "do": "table",
+      "head": [
+       "Sentence",
+       "Check",
+       "True?"
+      ],
+      "rows": [
+       [
+        "It turns a shape",
+        "it slides",
+        "False@1"
+       ],
+       [
+        "(2, 1), 3 left: (−1, 1)",
+        "2 − 3 = −1",
+        "True@2"
+       ],
+       [
+        "Up and down change x",
+        "they change y",
+        "False@3"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       1,
+       2
+      ],
+      "say": [
+       "Check {1 sentence} at a time.",
+       "A translation slides. It does not turn. The first one is |False|.",
+       "3 left: 2 − 3 = −1, and y stays 1. The second one is ~True~.",
+       "Up and down change y, not x. The last one is False. The answers are [False, True, False]. // Left and right change x. Up and down change y. // Slide, *no turn*. / Up and down: *y*."
+      ],
+      "eq": [
+       "The 3 answers:",
+       "False, True, False"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we translate from coordinates.</p><h4>Teaching point<",
+   "row": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       -5,
+       5,
+       ""
+      ],
+      [
+       -5,
+       1,
+       ""
+      ],
+      [
+       -1,
+       2,
+       ""
+      ],
+      [
+       -1,
+       4,
+       ""
+      ]
+     ],
+     "mv": "slide",
+     "dx": 3,
+     "dy": -4,
+     "wd": "math"
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "x + 3",
+      "y − 4"
+     ],
+     "rows": [
+      "(−5, 5)",
+      "(−5, 1)",
+      "(−1, 2)",
+      "(−1, 4)"
+     ],
+     "data": [
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "?",
+       "?"
+      ]
+     ],
+     "corner": "Start",
+     "work": {
+      "do": "table",
+      "head": [
+       "Start",
+       "x + 3",
+       "y − 4"
+      ],
+      "rows": [
+       [
+        "(−5, 5)",
+        "−2@1",
+        "1@1"
+       ],
+       [
+        "(−5, 1)",
+        "−2@2",
+        "−3@2"
+       ],
+       [
+        "(−1, 2)",
+        "2@2",
+        "−2@2"
+       ],
+       [
+        "(−1, 4)",
+        "2@2",
+        "0@2"
+       ]
+      ],
+      "hl": [
+       -1,
+       0,
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        0,
+        1,
+        2,
+        3
+       ]
+      ],
+      "say": [
+       "Every vertex goes {3 right} and {4 down}. So x + 3 and y − 4.",
+       "(−5, 5): −5 + 3 = −2 and 5 − 4 = 1. It goes to |(−2, 1)|.",
+       "Do the same for every vertex. (−5, 1) goes to ~(−2, −3)~.",
+       "The new vertices are [(−2, 1)], [(−2, −3)], [(2, −2)] and [(2, 0)]. // Every vertex moves the same way. // *Every vertex* moves / the same way."
+      ],
+      "eq": [
+       "(−5, 5) goes to",
+       "(−2, 1)"
       ]
      }
     }
