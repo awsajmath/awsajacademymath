@@ -945,7 +945,7 @@
   // the plan shows the part's own sum ("8 + 5", or the same numbers the other way round), not another sum with the same answer
   const planShows = (p, o) => {
     if (/[/?]/.test(o.x) || !new RegExp('^' + PX + '$').test(o.x)) return true;
-    const t = planText(p), key = x => (x.match(/[+−×÷]/g) || []).sort().join('') + numsIn(x).sort((a, b) => a - b).join('|'), tight = x => x.replace(/[\s,]/g, '');
+    const t = planText(p).replace(/ (?:shared by|shared between) /g, ' ÷ ').replace(/ groups? of /g, ' × '), key = x => (x.match(/[+−×÷]/g) || []).sort().join('') + numsIn(x).sort((a, b) => a - b).join('|'), tight = x => x.replace(/[\s,]/g, '');
     return tight(t).includes(tight(o.x)) || (t.match(new RegExp(PX, 'g')) || []).some(m => key(m) === key(o.x));
   };
   // a part in fractions ends in a fraction (or a whole number), not in "2.916667"
