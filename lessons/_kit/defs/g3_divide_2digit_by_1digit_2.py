@@ -86,7 +86,7 @@ L["guide"] = guide(
     one="A 2-digit number does not always divide equally: share the tens, exchange a leftover ten for 10 ones, share the ones, and what is left is the remainder: “___ ÷ ___ = ___ remainder ___.”",
     dnm="The remainder is always less than the divisor. A leftover TEN is exchanged, never left as the remainder.",
     model="Cubes in equal groups (16 ÷ 5), then place value counters in a Tens | Ones chart with a Left over box; part-whole into friendly multiples.",
-    avoid="Short division (bus stop). A remainder as big as, or bigger than, the divisor. Dividing each digit without exchanging.",
+    avoid="Short division. A remainder as big as, or bigger than, the divisor. Dividing each digit without exchanging.",
     rotate="multiply facts (fluency), improper fractions (last month), adding 4-digit numbers (last term), time (last term)",
     checks=["72 ÷ 3 = 24 (no remainder).", "1 ten = 10 ones.", "73 = 60 + 13."],
     gate="if sharing tens then exchanging the spare ten is not secure, stay on the chart: 72 ÷ 3 first, then 73 ÷ 3 so only the leftover changes.",

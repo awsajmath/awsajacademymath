@@ -169,7 +169,7 @@ for p, g in zip(L["wedo"], [
         say="“Draw a 4 cm side 3 times as long. Is it 7 cm?”", student="“Wafa is not right because we multiply, not add.”",
         ell="Frame: “Wafa is not right because ___.”", tier2="Cube towers: 4 cubes, 3 times as tall.", watch="Agreeing with Wafa. Response: “3 times as long means × 3.”",
         tools=[{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?"}]),
-    _gd(intro="In this problem we use scale factor 1 1/2.", point="× 1 1/2 is 1 whole lot plus a half lot: 12 + 6 = 18 cm. Still bigger.",
+    _gd(intro="In this problem we use scale factor 1 1/2.", point="× 1 1/2 is 1 whole group plus half a group: 12 + 6 = 18 cm. Still bigger.",
         say="“12 × 1 is 12. Half of 12 is 6. Add them.”", ell="Frame: “12 and half of 12 is ___.”", tier2="A 12-part bar and half of it again.",
         watch="Writing 13 1/2 (adding). Response: “× 1 1/2 means 1 and a half lots of 12.”",
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 6]}]),

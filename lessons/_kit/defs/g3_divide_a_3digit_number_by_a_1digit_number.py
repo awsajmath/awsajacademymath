@@ -80,7 +80,7 @@ L["guide"] = guide(
     one="Divide a 3-digit number by partitioning it into hundreds, tens and ones that the divisor divides, dividing each part and adding: “___ ÷ ___ = ___ + ___ + ___ = ___.”",
     dnm="every part must be a multiple of the divisor (576 ÷ 4: use 400 + 160 + 16, not 500 + 70 + 6). A 0 digit stays a 0: 636 ÷ 6 = 106.",
     model="A big part-whole model: the whole on top, the parts the divisor divides below, the answer for each part under it.",
-    avoid="The formal short division (bus stop) method; “add a zero”; dropping the 0 in 106.",
+    avoid="The formal short division method; “add a zero”; dropping the 0 in 106.",
     strands=["multiply (fluency)", "compare numbers (last week)", "shape (last month)", "time (last term)"],
     checks=["80 ÷ 4 = 20 from 8 ÷ 4 = 2.", "600 ÷ 3 = 200 from 6 ÷ 3 = 2.", "844 = 800 + 40 + 4."],
     gate="if 80 ÷ 4 = 20 is not secure (8 tens ÷ 4 = 2 tens), stay with 2-digit division first (instructional assistant pre-teach: 84 ÷ 3 = 28).",
