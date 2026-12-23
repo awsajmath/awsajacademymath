@@ -879,6 +879,14 @@
     const pt = String(P.text).replace(/(\d)\s*(cm|mm|km|m|in|ft|yd)(?=\d)/g, '$1 $2 '), an = TK.numsIn(at), okA = v => !at || !an.length || an.some(x => near(x, v)), yn = (at.match(/^\W*(yes|no|true|false|agree|disagree)\b/i) || [])[1], look = o.look || 'dots';
     const mk = (kind, eq, L) => L.length < 2 || L.some(x => /NaN|undefined|Infinity/.test(x.say)) ? null : { kind, eq: typeof eq === 'function' ? eq : d => `<b>${eq[0]}</b> ${E.a(eq[1], d)}`, steps: ARR.steps(L) }, end = (a, b) => E.end(a, b);
     let m;
+    /* 0 the whole from some of its equal parts: 2/7 of a number is 20, so 1 part is 20 ÷ 2 and the whole is 7 parts */
+    if ((m = t.match(/(?<![\d/])([2-9])\/(\d+) of (?:a number|my number|the \w+|\[[^\]]*\]) (?:is|=) (\d+)/i)) && o.look === 'plates' && (t.match(/\d\/\d+ of/g) || []).length === 1) {
+      const a = +m[1], d = +m[2], v = +m[3], e = v / a, T = d * e; if (a < d && d <= 10 && Number.isInteger(e) && e <= 20 && okA(T)) { const D = x => Object.assign({ look: 'plates', R: d, C: e, trk: 1 }, x), no = /^(?:no|false|disagree)$/i.test(yn || '') ? yn[0].toUpperCase() + yn.slice(1).toLowerCase() : '';
+        return mk('whole', ['The whole =', String(T)], [{ say: `The whole has ${O(d)} equal parts.<br>${O(a)} parts are ${Y(v)}.`, D: D({ show: 0, cap: { t: `${a} parts = ${v}`, k: 'y' } }), mv: [['pop', 'trk', { gap: 160 }], ['in', 'cap']] },
+          { say: `Share ${Y(v)} into ${O(a)} parts.<br>1 part: ${v} ÷ ${a} = ${B(e)}.`, D: D({ show: a, cap: { t: `${v} ÷ ${a} = ${e}`, k: 'n' } }), mv: [['rows'], ['in', 'cap']] },
+          { say: `Every part has the same: ${B(e)}.<br>Fill all ${O(d)} parts.`, D: D({ col: 'row' }), mv: [['rows', '', { from: a }]] },
+          { say: `${d} parts of ${e}: ${d} × ${e} = ${A(T)}. The whole is ${A(T)}.${no ? `<br>The answer is ${A(no)}.` : ''}` + end(`${a} parts make ${v}. All ${d} parts make the whole.`, `First ${B(e)}, then ${B(T)}.`), D: D({ col: 'row', head: { t: `${d} × ${e} = ${T}`, k: 'a' } }), mv: [['count'], ['in', 'head']] }]); }
+    }
     /* 1 every choice, every True / False line: work each one out */
     const CK = (I, x) => {      // I: [{ n: name, l: the words, r: what it makes, ok }]
       if (I.length < 2 || I.length > 8 || (!x.tf && !I.some(i => i.ok))) return null; const n = I.length, hit = I.filter(i => i.ok).map(i => i.n);
