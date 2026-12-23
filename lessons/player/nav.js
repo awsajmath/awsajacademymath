@@ -32,7 +32,7 @@
   // a page that is not a lesson (the paper player, lessons/paper/) names its own parts; ONE: parts with one problem per slide
   const PARTS = L.parts || [['Warm-up', 'Warm-up', 'warm'], ['Where we are', 'Where we are', 'where'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
     ['We Do', 'We Do', 'wedo'], ['You Do', 'You Do', 'youdo'], ['Exit', 'Exit ticket', 'exit']];
-  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E' };
+  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E', HW: '#1E6B2E' };
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
   const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
@@ -42,6 +42,8 @@
   const colorOf = (name, idx) => { const s = slides[idx]; const b = s && s.querySelector('.bar'); return (b && b.style.background) || COLORS[name] || '#455'; };
   const smapOf = q => SMAP.find(m => m.q === q) || null;
 
+  // Homework (homework.js): its slides, the lesson's last part
+  const isHwSlide = i => !!(slides[i] && slides[i].dataset.sec === 'Homework');
   function build() {
     const toc = [];
     PARTS.forEach(([sec, title, pfx]) => {
@@ -86,6 +88,12 @@
       const items = ms.map(i => { const d = slides[i].dataset, key = d.msq || d.msc;
         return { label: d.msc ? 'Anchor chart ' + key.slice(7) : (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
       toc.push({ sec: 'MP', title: 'Mastery Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
+    }
+    const hs = slides.map((s, i) => i).filter(isHwSlide);
+    if (hs.length) {
+      const items = hs.map(i => { const key = slides[i].dataset.q;
+        return { label: (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: cleanText(slides[i].querySelector('.pp-pr')) }; });
+      toc.push({ sec: 'HW', title: 'Homework', pfx: 'hw', color: COLORS.HW, slide: hs[0], slides: hs, items, get sheet() { return items[0].sheet; }, hw: true });
     }
     return toc;
   }
@@ -133,7 +141,7 @@
         `<span class="dot"></span>${esc(p.title)}${p.xp && v === 'sheet' ? ' <small>(opens the Extra Practice PDF)</small>' : ''}${here ? ' <small class="you">◀ you are here</small>' : ''}</button>`;
       if (p.items.length) html += '<div class="ntis">' + p.items.map((it, ii) => {
         const ok = v === 'slides' ? it.slide != null : (p.xp ? !!extraUrl : !!it.sheet);
-        const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice) /, '');
+        const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice|Homework) /, '');
         return `<button class="nti${h.item === it ? ' here' : ''}" data-p="${pi}" data-i="${ii}" ${ok ? '' : 'disabled'} title="${esc(it.label + (it.text ? ': ' + it.text : ''))}">${esc(lab)}</button>`;
       }).join('') + '</div>';
       html += '</div>';
@@ -266,6 +274,9 @@
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
       // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
       if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
+      // Homework (homework.js): the paper opens in a new tab, to print there
+      const HW = window.AwsajHomework, hw = HW && HW.print;
+      if (hw) h += `<a class="pm-build" style="text-decoration:none" href="${esc(hw)}" target="_blank" rel="noopener">${LU('house')}<span><b>Homework</b><small>The homework paper, to send home</small></span>${LU('external-link', 'lu-s')}</a>`;
       const mps = MP() ? MP().forLesson(L) : [];
       h += row('cards', 'hand', 'Cards and manipulatives', [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
         () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
@@ -286,6 +297,7 @@
     // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
     if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
     if (L.masteryHtml) h += `<div class="pp-more">For the teacher: ${open(L.masteryHtml + '&key', 'Mastery Practice answer key')}</div>`;
+    { const HW = window.AwsajHomework; if (HW && HW.print) h += `<div class="pp-more">Homework: ${HW.support ? open(HW.support, 'Support level') + ' · ' : ''}${open(HW.printKey, 'Answer key')}</div>`; }
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
@@ -815,7 +827,7 @@ ${main}${tw}</body></html>`;
   function teacherParts(which, layout, opt) {
     which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards'; opt = opt || {};
     twCur = opt.tw && typeof opt.tw === 'object' ? opt.tw : null;     // the print panel's switches (default: everything on)
-    const parts_ = TOC.filter(p => !p.ms && (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
+    const parts_ = TOC.filter(p => !p.ms && !p.hw && (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
     const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL access / Tier 2-3 access</th></tr></thead>';

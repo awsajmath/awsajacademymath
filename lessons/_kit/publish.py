@@ -108,6 +108,26 @@ def bundle_files():
                 continue
             if GRADE_RE.match(slug):
                 out.setdefault(slug + '.z', {})[key] = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
+    # the homework's quick facts come from its grade's fluency ladder (0.5 MB). A lesson shows its homework as its last part
+    # (lessons/player/homework.js), so its own level of the ladder goes in its file: no lesson downloads the whole ladder.
+    # The level is chosen as in lessons/paper/paper.js applyFluency
+    ladders = {}
+    for k, v in out.items():
+        p = (v.get('papers/homework-core') or {}).get('paper') or {}
+        g = str(p.get('grade') or '').upper()
+        if g not in ladders:
+            f = os.path.join(ROOT, 'lessons/papers/fluency', g + '.json')
+            ladders[g] = json.load(open(f, encoding='utf-8')) if g and os.path.isfile(f) else None
+        lad, slug = ladders[g], k[:-2]
+        if not lad or not lad.get('levels') or (p.get('fluency') or {}).get('ladder'):
+            continue
+        own = int((p.get('fluency') or {}).get('level') or (lad.get('lessons') or {}).get(slug) or -(-int(p.get('fluency_week') or 0) // 2))
+        if not own:
+            continue
+        n = len(lad['levels'])
+        own = max(1, min(n, own))
+        v['papers/fluency-row'] = {'grade': lad.get('grade') or g, 'max': n, 'level': own, 'swap': bool(lad.get('skill_info')),
+                                   'row': lad['levels'][own - 1]}
     # stored deflated (Tim, 14 Dec: GitHub Pages' 1 GB limit): "AWZ1", the JSON's byte length (4 bytes, little-endian),
     # then raw deflate; lessons/player/databundles.js reads it
     res = {}
