@@ -213,10 +213,10 @@ def angle(deg, rot=0, R=150, mark=True, arc=True, label=None, fs=34, dot=True, c
     return svgw(Wd, Hd, b)
 
 
-def angles_row(specs, R=110, gap=30, fs=40, letters=True, h=None, cols=None):
+def angles_row(specs, R=110, gap=30, fs=40, letters=True, h=None, cols=None, mark=True):
     """several angles in a grid (2 per row when there are 3 or more), a big letter under each.
-    specs: [(deg, rot), ...] or degrees."""
-    pics = [angle(*(s if isinstance(s, tuple) else (s, 0)), R=R) for s in specs]
+    specs: [(deg, rot), ...] or degrees. mark=False: no square on a right angle (the student finds it)."""
+    pics = [angle(*(s if isinstance(s, tuple) else (s, 0)), R=R, mark=mark, arc=mark) for s in specs]
     cols = cols or (2 if len(pics) >= 3 else len(pics))
     cw = max(_wh(p)[0] for p in pics)
     ch = h or max(_wh(p)[1] for p in pics)

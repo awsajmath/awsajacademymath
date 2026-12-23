@@ -14,7 +14,7 @@ CLUBS_B = ttable(HB, [["Football", 14, 6, 20], ["Art", 5, 11, 16], ["Total", "b"
 LUNCH = ttable(["", "Rice", "Pasta", "Total"], [["Class 4A", 15, 9, 24], ["Class 4B", "a", 12, 25], ["Total", "b", 21, 49]], cw=[150, 100, 110, 100])
 TRIP = ttable(["", "Bus", "Car", "Total"], [["Boys", 18, 7, 25], ["Girls", 13, 12, 25], ["Total", 31, 19, 50]], cw=[110, 100, 100, 100])
 TRIP_GAP = ttable(["", "Bus", "Car", "Total"], [["Boys", 18, None, 25], ["Girls", None, 12, 25], ["Total", 31, None, 50]], cw=[110, 100, 100, 100])
-FRUIT = ttable(["", "Apple", "Banana", "Total"], [["Grade 3", 22, 18, 40], ["Grade 4", 16, 29, 45], ["Total", 38, 47, 85]], cw=[140, 110, 130, 100])
+FRUIT = ttable(["", "Apple", "Banana", "Total"], [["Grade 3", 22, 18, 40], ["Grade 4", 16, 29, 45], ["Total", 38, 47, 85]], cw=[130, 105, 145, 100])
 SWIM = ttable(["", "Can swim", "Cannot swim", "Total"], [["Boys", 21, "a", 30], ["Girls", "b", 6, 30], ["Total", 45, 15, 60]], cw=[110, 150, 180, 100])
 GAMES = ttable(["", "Chess", "Puzzles", "Total"], [["Boys", None, None, 20], ["Girls", None, 8, None], ["Total", 19, None, 40]], cw=[105, 105, 120, 95])
 SPORT = ttable(["", "Running", "Swimming", "Total"], [["Boys", 13, 7, 20], ["Girls", 9, "a", 22], ["Total", 22, "b", 42]], cw=[110, 150, 160, 100])
