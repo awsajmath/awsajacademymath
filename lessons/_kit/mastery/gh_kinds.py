@@ -143,7 +143,7 @@ class Right(K):
     def true(s): t = s.k.stmt(s.k.a); return t[0].upper() + t[1:]
     def how(s): return [f'Solve: {s.k.stmt("[[" + str(s.k.a) + "]]")}', f'Same answer? [[{s.a}]]', f'Is {s.who} right? [[{s.a}]]']
     def full(s): return f'Yes. {s.true()}.' if s.ok else f'No. {s.true()}. {s.who} {s.why}.'
-    def tools(s): return s.k.tools()
+    def tools(s): return s.k.tools() if getattr(s.k, 'form', '') != 'sh' else [dict(k='equalgroups', groups=s.k.g, each=s.k.e, total=s.k.n), dict(k='array', rows=s.k.g, cols=s.k.e)]
     def sum(s): x = s.k.sum(); return [x[0] if x else s.k.text() + ' ?', x[1] if x else str(s.k.a), f'{s.a}. {s.true()}.']
     def say(s): return ('I solve it myself. / Then I compare.', f'{s.true().replace(str(s.k.a), "[" + str(s.k.a) + "]") if s.true().count(str(s.k.a)) == 1 else s.true()}. / {s.who} is [{"right" if s.ok else "not right"}].')
     def cv(s): return s.k.cv()
@@ -234,7 +234,7 @@ class Seq(K):
     def tools(s):
         lo, hi = min(s.L), max(s.L); H = [(s.L[i - 1], s.L[i]) for i in s.gap]
         if s.u == 1 and not lo and not s.up: x, y = s.far(); return [nl(0, 10, (x, y)), tf(x, 0, x - y)]
-        if s.u == 1: a, b = span(lo, hi); t = [tr(max(1, a), b, s.L[0], *s.G) if s.up else tr(b, max(1, a), s.L[0], *s.G)] if lo else []; t.append(nl(a, b, *H)); return t + ([dict(k='numcards', **{'from': lo}, to=hi)] if s.up else [])
+        if s.u == 1: a, b = span(lo, hi); t = [tr(max(1, a), b, s.L[0], *s.G) if s.up else tr(b, max(1, a), s.L[0], *s.G)] if lo else []; t.append(nl(a, b, *H)); return t + ([dict(k='numcards', **{'from': lo}, to=hi)] if s.up and (lo, s.gap[0]) != (1, 2) else [])
         t = [nl(max(0, lo - s.u), hi + s.u, *H, step=s.u)] ; x, y = s.far(); return ([dict(k='countingstick', start=lo, step=s.u)] + t) if s.up else [nl(max(0, lo - s.u), hi + s.u, (x, y), step=s.u), tf(x, 0, x - y) if x < 21 else dict(k='base10', a=x, b=x - y, op=M)]
     def far(s): return s.L[s.gap[0] - 1], s.L[s.gap[-1]]            # from the number before the first blank to the last blank
     def sum(s): x, y = s.far(); return None if s.up or s.u == 1 and min(s.L) else [f'{x} {M} {x - y} = ?', f'{y}', f'{seqt(s.G)}.']
@@ -795,7 +795,7 @@ class Word(K):
     def how(s):
         if s.form == 'g': return [f'{W[s.n].capitalize()} is [[{s.n}]]', f'{W[s.m].capitalize()} is [[{s.m}]]', f'Write: [[{s.a}]]']
         return ['Read the word.', f'Say it. Show it on your fingers: [[{s.n}]]', f'Write the number: [[{s.n}]]'] if s.form == 'n' else ['Say the number.', f'First letter: [[{W[s.n][0]}]]', f'Write the word: [[{W[s.n]}]]']
-    def tools(s): return [cu(s.n, s.m), tf(s.n, s.m)] if s.form == 'g' else [ct(s.n), dict(k='fingers', n=s.n), dict(k='dotcards', n=s.n)]
+    def tools(s): return [dict(k='compare', a=s.n, b=s.m), cu(s.n, s.m), nl(0, 10)] if s.form == 'g' else [ct(s.n), dict(k='fingers', n=s.n), dict(k='dotcards', n=s.n)]
     def sum(s): return [f'Which is greater: {s.n} or {s.m}?', f'{s.a}', f'{W[s.a].capitalize()} is greater: {s.a}.'] if s.form == 'g' else [s.text(), f'{s.a}', f'{s.n} is {W[s.n]}.']
     def say(s): return ('I read the words first.', f'[{s.a}] is greater.') if s.form == 'g' else ('I read the word. / I say the number.' if s.form == 'n' else 'I say the number. / I write the letters.', f'{W[s.n].capitalize()} is [{s.n}].' if s.form == 'n' else f'{s.n} is [{W[s.n]}].')
     def cv(s): return (['Say the word.', 'Show it with counters.', 'Find the number card.'], ['Say the word.', 'Draw the dots.', 'Write it.'])
@@ -821,7 +821,7 @@ class Place(K):
         if s.form == 'who': return [f'Start at {s.L[0]}. {s.L[0]} is 1st.', f'Point and say: [[{s.to()}]]', f'The {nth(s.k)} letter is [[{s.a}]]']
         if s.form == 'pos': return [f'Start at {s.L[0]}. {s.L[0]} is 1st.', f'Point and say: [[{s.to()}]]', f'{s.L[s.k - 1]} is [[{s.a}]]']
         return [f'Count {"1 child" if s.k == 2 else str(s.k - 1) + " children"} in front.', f'{s.name} is next: {s.k - 1} + 1 = [[{s.k}]]', f'{s.name} is [[{s.a}]]']
-    def tools(s): return [dict(k='objects', kind='cube', n=len(s.L) or 6), dict(k='numcards', **{'from': 1}, to=max(5, len(s.L), s.k))]
+    def tools(s): return [tr(1, 10, s.k - 1, s.k), nl(0, 10, (s.k - 1, s.k))]
     def sum(s): return [f'{s.k - 1} + 1 = ?', f'{s.k}', {'who': f'The {nth(s.k)} letter is {s.a}.', 'pos': f'{s.L[s.k - 1:s.k]} is {s.a}.', 'line': f'{s.name} is {s.a}.'}[s.form]]
     def say(s): return ('I start at the front. / The front is 1st.', {'who': f'The {nth(s.k)} letter is [{s.a}].', 'pos': f'{s.L[s.k - 1:s.k]} is [{s.a}].', 'line': f'{s.name} is [{s.a}].'}[s.form])
     def cv(s): return (['Put cubes in a line.', 'Touch the front one. Say 1st.', 'Go on: 2nd, 3rd ...'], ['Draw a line of dots.', 'Write 1st under the first one.', 'Write the next places.'])
