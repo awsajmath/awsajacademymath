@@ -220,7 +220,7 @@
     return { html, title };
   }
   // the notes as one row per heading, so they read in a short strip: the student-facing line first ("In this problem
-  // we ..."), then Point, Do, Say, Watch for, ELL / Tier 2 (the same order and colors as the guide panel), tools last
+  // we ..."), then The Essential Point, Do, Say, Watch for, ELL / Tier 2 (the same order and colors as the guide panel), tools last
   const KINDS = [['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i], ['pt', /^(teaching points?|this shows|key idea|big idea)/i],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i], ['say', /^(teacher words|say|students say|tell students|say it)/i],
     ['watch', /^(watch for|misconceptions?)/i], ['acc', /^(ell|tier 2|sped)/i]];
@@ -237,7 +237,7 @@
         row = document.createElement('div'); row.className = 'dsr';
         const t = n.textContent, k = kindOf(t); row.dataset.k = k; row.classList.add('k-' + k);
         if (k === 'watch') row.classList.add('cw'); else if (k === 'acc') row.classList.add('ca');
-        const b = document.createElement('b'); b.className = 'dsl'; b.textContent = k === 'stu' ? 'For the class' : t; row.appendChild(b); out.appendChild(row); return;
+        const b = document.createElement('b'); b.className = 'dsl'; b.textContent = k === 'stu' ? 'For the class' : /^teaching points?$/i.test(t.trim()) ? 'The Essential Point' : t; row.appendChild(b); out.appendChild(row); return;
       }
       if (n.nodeType === 1 && n.classList.contains('gtools')) { n.dataset.k = 'tools'; out.appendChild(n); row = null; return; }
       if (n.nodeType === 1 && n.classList.contains('gbest')) { n.dataset.k = 'best'; out.appendChild(n); row = null; return; }   // best tools: first
