@@ -4844,7 +4844,9 @@
     if (fr && !n0) { const all = [...host.querySelectorAll('svg text')], c = t => { const b = t.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2, h: b.height, l: b.x, r: b.right }; }, is = (t, s) => t.textContent.trim() === s;
       const top = fresh.filter(t => is(t, fr[2]) && all.some(z => { if (z === t || !is(z, fr[3])) return false; const a = c(t), b = c(z); return Math.abs(a.x - b.x) < a.h * .4 && b.y - a.y > a.h * .6 && b.y - a.y < a.h * 2.2; })).pop();
       if (top) { const a = c(top), w = fr[1] && fresh.find(t => is(t, fr[1]) && Math.abs(c(t).y - a.y) < a.h * 1.6 && a.l - c(t).r > -4 && a.l - c(t).r < a.h); top.textContent = '?'; if (w) w.textContent = ''; n0++; } }
-    fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
+    // the digits of the problem's own numbers stay (509 + 416: its 5 and 1 are not the 1 and 5 of 9 + 6 = 15): only the digits written on top of them wait
+    const src = S.open && S.open.data ? String(S.open.data.src.prompt || '') : '', own = {}; if ((ask.more || []).length) { ask.more.forEach(d => { own[d] = src.split(d).length - 1; }); fresh.sort((a, b) => a.getBoundingClientRect().y - b.getBoundingClientRect().y); }
+    fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null && own[n]-- > 0) return; if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
   }
   // an answer that takes the place of a ? stays inside its box: the letters get smaller (360 ran over a box drawn for one digit)
   function fitQ(t) { try { const v = t.closest('svg'), b = t.getBBox(), mx = b.x + b.width / 2, my = b.y + b.height / 2; if (t.getAttribute('transform') || !b.width) return;
