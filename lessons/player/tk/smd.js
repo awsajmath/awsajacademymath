@@ -77,7 +77,7 @@
     const wrap = html => { const len = strip(html).length, k = len > 17 ? Math.max(0.55, 17 / len) : 1; return k < 1 ? `<span class="sm-eq" style="font-size:${k.toFixed(2)}em">${html}</span>` : html; };
     return {
       kind: plan.kind, hint: plan.hint, eq: done => { const h = plan.eq ? plan.eq(done) : ''; return h ? wrap(h) : ''; },
-      steps: L.map(x => ({ say: x.say, run: S => { shot(); if (x.run) x.run(S); }, anim: c => {
+      steps: L.map(x => ({ say: x.say, try: x.try, run: S => { shot(); if (x.run) x.run(S); }, anim: c => {
         const M = window.AwsajMotion, box = c.v.box, svg = c.svg && c.svg(); if (!M || !svg) return null;
         return keep(c, () => { const svg = c.svg(); if (!svg) return null; try {
           if (x.mo) { const q = M.seq(svg), r = x.mo(q, svg, c); return (r && r.play ? r : q).play(); }
