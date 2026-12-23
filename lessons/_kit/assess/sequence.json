@@ -7089,6 +7089,14 @@
 "review": false
 },
 {
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
+],
+"review": false
+},
+{
 "event": "Unit post-assessment \u00b7 Length and Height"
 },
 {
@@ -7119,6 +7127,14 @@
 "ccss": [
 "1.MD.A.1",
 "2.MD.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
 ],
 "review": false
 },
@@ -7159,6 +7175,14 @@
 "ccss": [
 "1.MD.A.1",
 "2.MD.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
 ],
 "review": false
 }
@@ -17079,6 +17103,14 @@
 "review": false
 },
 {
+"slug": "g4-sort-shapes-by-lines-and-angles",
+"name": "Sort shapes by lines and angles",
+"ccss": [
+"4.G.A.2"
+],
+"review": false
+},
+{
 "slug": "g4-classify-angles",
 "name": "Classify angles",
 "ccss": [
@@ -17119,6 +17151,14 @@
 "ccss": [
 "4.G.A.2",
 "5.G.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-sort-shapes-by-lines-and-angles",
+"name": "Sort shapes by lines and angles",
+"ccss": [
+"4.G.A.2"
 ],
 "review": false
 },
@@ -17173,6 +17213,14 @@
 "ccss": [
 "4.G.A.2",
 "5.G.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-sort-shapes-by-lines-and-angles",
+"name": "Sort shapes by lines and angles",
+"ccss": [
+"4.G.A.2"
 ],
 "review": false
 }
@@ -26031,6 +26079,14 @@
 "ccss": "1.MD.A.1"
 },
 {
+"slug": "g1-compare-lengths-with-a-string",
+"title": "Compare lengths with a string",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "1.MD.A.1"
+},
+{
 "slug": "g1-compare-mass",
 "title": "Compare mass",
 "kind": "core",
@@ -27685,6 +27741,14 @@
 "critical": false,
 "short": true,
 "ccss": "4.G.A.2, 5.G.B.3"
+},
+{
+"slug": "g4-sort-shapes-by-lines-and-angles",
+"title": "Sort shapes by lines and angles",
+"kind": "core",
+"critical": false,
+"short": true,
+"ccss": "4.G.A.2"
 },
 {
 "slug": "g4-3d-shapes",
