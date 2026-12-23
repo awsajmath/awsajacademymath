@@ -130,6 +130,13 @@
     const nl = all('lit').filter(e => was(+e.dataset.lit).c !== D.cells[+e.dataset.lit].c), long = nl.length > 14; if (nl.length) (D.count || nl.length < 8 ? q.appear(nl, { gap: long ? 60 : D.count ? 380 : 120 }) : q.appear(nl, { gap: 50 }));
     const nt = all('ct').filter(e => { const i = +e.dataset.ct, p = was(i); return !p || p.q || p.t !== D.cells[i].t; }), ns = all('cs').filter(e => was(+e.dataset.cs).s !== D.cells[+e.dataset.cs].s); if (nt.length) q.appear(nt, { gap: 200 }); if (ns.length) q.appear(ns, { gap: 250 });
     const sd = all('side').filter(e => !(P.side && P.side[+e.dataset.side])); if (sd.length) q.appear(sd); if (D.foot && !P.foot) q.fade(all('foot'), { ms: 500 }); return q; };
+  /* Try it: tap the day or the month that the words lead to, on the picture before it lights up. The other steps keep their boxes */
+  function tryOf(p, Y) {
+    const S = p.steps, mon = x => x.D && x.D.cells.some(c => /^(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/.test(c.t)); let used = 0;
+    return S.map((x, i) => { const B = x.D, A = i && S[i - 1].D; if (!A || !B || used || A.cells.length !== B.cells.length || A.cols !== B.cols || B.cells.length > 12) return undefined; const W = B.cells.map((c, k) => c.c === 'a' && A.cells[k].c !== 'a' ? k : -1).filter(k => k >= 0), n = W.length, m = mon(x), one = m ? 'month' : 'day'; if (!n || n > 5 || n === B.cells.length || A.cells.some(c => c.q || c.t === '') || !W.every(k => A.cells[k].t === B.cells[k].t)) return undefined;
+      const ask = { after: `Which ${one} is it? Tap it.`, before: `Which ${one} is it? Tap it.`, find: `Which ${one} is next? Tap it.`, first: `Which ${one} is it? Tap it.`, between: `Which ${one}s are between them? Tap them.`, weekend: 'Which days are the weekend? Tap them.' }[p.kind] || (p.kind === 'school' && n === 5 && !/Count/.test(x.say) ? 'Which days are the school days? Tap them.' : ''); if (!ask) return undefined; used = 1;
+      const D = { ...A, foot: null }, G = geoD(D); return Y.pick({ ask: `${p.kind === 'first' ? 'Start at number 1. ' : ''}${ask}`, at: () => D.cells.map((c, k) => { const [X, y] = G.at(k); return { a: String(k), x: X + 2, y: y + 2, w: G.w - 4, h: G.h - 4, l: String(c.t) }; }), many: n > 1 ? 1 : 0, want: W, D, hint: 'Look at the order again.' }); });
+  }
 /*DM*/
   const def = {
     key: 'calendar', title: 'Calendar', icon: '📅', place: 'tab', kit: 'Table', headH: 0, winId: 'p-calendar',
@@ -199,10 +206,11 @@
       out.push({ say: `From ${a} to ${z}: ${daysTxt(z - a)}`, hi: [d0(a), d0(z)], run: S => { S.upto = null; S.rev.n = true; } });
       return out;
     },
-    demo(ctx, P) { if (!SM || !dq()) return null; const s = JSON.parse(ctx.start); return dq().demo(ctx, planOf(dq().info(P), s.first == null ? ctx.s : s), moveDm); },
+    demo(ctx, P) { if (!SM || !dq()) return null; const s = JSON.parse(ctx.start); const p = planOf(dq().info(P), s.first == null ? ctx.s : s), Y = window.AwsajTry; const q = p && { kind: p.kind, steps: p.L.slice() }, pl = dq().demo(ctx, p, moveDm); return pl && Y ? Y.on(ctx, pl, q, tryOf(q, Y)) : pl; },
     go(s, k) { const t = new Date(s.y, s.m + k, 1); s.m = t.getMonth(); s.y = t.getFullYear(); s.first = t.getDay(); s.len = mLen(s.m, s.y); s.pick = []; s.hl = {}; s.ans = null; s.col = {}; s.title = null; },
     summary: ctx => { const s = ctx.s; return { view: s.view, month: MONTHS[s.m], first: s.first, len: s.len, ws: s.ws, pick: s.pick.slice(), between: between(s), hl: Object.keys(s.hl).map(Number), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx;
       let g = '', W, H;

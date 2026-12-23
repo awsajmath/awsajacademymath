@@ -251,7 +251,7 @@
     st.push({ say: ansS + SM.end(askEnd ? `${sum && D < 60 ? sum + ' = ' + D + ' minutes. ' : ''}We counted on from the start time.` : 'We counted on from the start to the end.', askEnd ? dot(`${nT === 'time' ? 'Now it is' : 'It ends at'} <b>${ansT}</b>`) : `It lasts <b>${tot}</b>.`),
       D: { ...last.D, dig: askEnd ? ansT : short(end), note: askEnd ? '' : tot, ans: 1, digA: askEnd } });
     const e0 = `${TK.EQ.g(S(t))}`;
-    return { kind: 'span', eq: d => jd ? `${EQ(`${I.claim ? I.claim.who + ' is right?' : said}`)}${TK.EQ.a(jd, d)}` : askEnd ? `${e0}${TK.EQ.op('+')}${TK.EQ.g(minsTxt(D))}${TK.EQ.op('=')}${TK.EQ.a(ansT, d)}` : `${e0}<span class="eq-op">to</span>${TK.EQ.g(S(end))}${TK.EQ.op('=')}${TK.EQ.a(tot, d)}`, steps: st };
+    return { kind: 'span', end: askEnd, eq: d => jd ? `${EQ(`${I.claim ? I.claim.who + ' is right?' : said}`)}${TK.EQ.a(jd, d)}` : askEnd ? `${e0}${TK.EQ.op('+')}${TK.EQ.g(minsTxt(D))}${TK.EQ.op('=')}${TK.EQ.a(ansT, d)}` : `${e0}<span class="eq-op">to</span>${TK.EQ.g(S(end))}${TK.EQ.op('=')}${TK.EQ.a(tot, d)}`, steps: st };
   }
   // two durations compared: each one a sweep on the same clock
   function twoSpans(L, I) {
@@ -520,8 +520,53 @@
     const S0 = JSON.parse(ctx.start); let p = null; try { const I = SM.info(P); I.low = I.low.replace(/1?2?3456789101112/g, ' ').replace(/(?:12)?(?:51015|510152025303540455055|5101520)\d*/g, ' ').replace(/(\d|\.)([a-f]\) )/g, '$1 $2').replace(/hourminute/g, ' ').replace(/(from \d+:\d\d to \d+:\d\d is minutes\.) .*/, '$1'); p = planOf(S0, I); } catch (e) { p = null; }
     // the labels round the rim need room: every step of the plan then keeps the same clock size
     if (p) { const out = p.steps.some(({ D }) => D.five || D.ring || D.nesw || (D.sw || []).some(x => x.d && (D.sw.length > 1 || x.b - x.a >= 40))); const ft = p.steps.some(({ D }) => D.dig || D.note || D.want); p.steps.forEach(x => { x.D.out = out; x.D.ft = ft; }); }
-    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x) })) });
+    if (p) p.steps = p.steps.filter(Boolean);
+    const pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x) })) }), Y = window.AwsajTry;
+    return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y)) : pl;
   }
+  /* Try it: the student turns the long hand (tap a number, the hand goes there), puts the short hand on the hour, counts the
+     5s round the rim (+), and reads the clock. A hand that ends between two numbers keeps its question */
+  const F0 = { out: false, ft: false, want: undefined }, face = { r: 196, cx: 280, cy: 206 };      // the student's clock: as big as it can be
+  const numAt = () => Array.from({ length: 12 }, (_, i) => { const { r, cx, cy } = face, q = d => [cx + Math.sin(d * Math.PI / 180) * r * 1.3, cy - Math.cos(d * Math.PI / 180) * r * 1.3].map(v => v.toFixed(1)).join(' '), n = (i + 1) * 30, a = n * Math.PI / 180, w = r * 0.41;
+    return { a: i + 1, path: `M${cx} ${cy}L${q(n - 15)}A${r * 1.3} ${r * 1.3} 0 0 1 ${q(n + 15)}Z`, x: cx + Math.sin(a) * r * 0.79 - w / 2, y: cy - Math.cos(a) * r * 0.79 - w / 2, w, h: w, l: 'Number ' + (i + 1) }; });
+  const halo = () => `<circle cx="${face.cx}" cy="${face.cy}" r="${face.r + 3}" fill="none" stroke="#1857b8" stroke-width="7" stroke-dasharray="16 11" pointer-events="none"/>`;
+  function tryOf(p, Y) {
+    const T = [], S = p.steps, bare = x => x.replace(/<[^>]+>/g, ''), n12 = m => (m % 60) / 5 || 12, five = m => m % 5 === 0;
+    // the long hand from one time to the next: v = the number that was tapped
+    const turn = (i, ask, o) => { const x = S[i], f = x.turn.from, to = x.turn.to, B = x.D, back = to < f, L = B.sw || [], z = L[L.length - 1], pre = L.slice(0, -1);
+      return Y.pick(Object.assign({ ask, halo, want: [n12(B.mm)], at: numAt, none: 'Tap the clock. The long hand goes there.', D: v => { const k = v.length ? (+v[0] % 12) * 5 : null, d = k == null ? 0 : back ? -(((f - k) % 60 + 60) % 60) : ((k - f) % 60 + 60) % 60, t = f + d, a = (f % 60) * 6;
+        return { ...B, ...F0, hh: /h/.test(B.on) ? t : B.hh, mm: ((t % 60) + 60) % 60, sw: d ? pre.concat([back ? { a: a + d * 6, b: a, c: z ? z.c : 'o' } : { a, b: a + d * 6, c: z ? z.c : 'o' }]) : pre, dig: undefined, note: undefined, digA: 0, ans: 0, five: null, lit: 0 }; } }, o)); };
+    const can = x => x.turn && x.turn.from != null && !x.turn.q && x.turn.i == null && /m/.test(x.D.on) && five(x.turn.from) && five(x.D.mm) && Math.abs(x.turn.to - x.turn.from) < 60 && x.turn.to !== x.turn.from;
+    if (p.kind === 'read' && S.length === 3) {
+      const h = h12(S[0].D.hh), m = S[0].D.mm, w = bare(S[0].say), to = /So we say|going to|nearly at/.test(w), nx = oh(h + 1), s1 = bare(S[1].say);
+      T[0] = { ask: !m ? `Look at the short hand. It points to [[${h}]].` : to ? `Look at the short hand. It is going to [[${nx}]].` : `Look at the short hand. It is past [[${h}]].`, hint: 'Look at the short, thick hand.' };
+      if (m === 30) T[1] = { ask: 'The long hand points to [[6]]. So we say [[half past|o\'clock:half past]].', hint: 'Look at the long, thin hand.' };
+      else if (m === 15) T[1] = { ask: 'The long hand points to [[3]]. So we say [[quarter past|half past|quarter to:quarter past]].', hint: 'Look at the long, thin hand.' };
+      else if (m === 45 && /quarter to/.test(s1)) T[1] = { ask: 'The long hand points to [[9]]. So we say [[quarter past|half past|quarter to:quarter to]].', hint: 'Look at the long, thin hand.' };
+      else if (!m) T[1] = { ask: "The long hand points to [[12]]. So we say [[o'clock|half past:o'clock]].", hint: 'Look at the long, thin hand.' };
+      else { const n = to ? 60 - m : m; T[1] = { ask: `${to ? 'Count back from 12 to the long hand' : 'Count from 12 to the long hand'}. Each number is 5 minutes. How many minutes? [[${n}]]`, hint: `Start at 12${to ? ' and go back' : ''}. Count 5 for each number${n % 5 ? ', then 1 for each small mark' : ''}.` }; }
+      T[2] = timeAsk(S[2].say, h, m);
+    } else if (p.kind === 'hands' && S.length > 2) {
+      const D = S[S.length - 1].D, m = D.mm, h = h12(D.hh), i = S.findIndex(x => x.turn && x.turn.from != null);
+      if (i > 0 && m && five(m)) T[i] = turn(i, `${bare(S[0].say).split(/(?<=\.) (?=[A-Z])/)[0]} Turn the long hand. Tap the clock.`, { hint: 'Count 5 minutes for each number.' });
+      // the short hand: its hour, then it stands the right way past it
+      const j = S.length - 1; if (S[j].turn && S[j].turn.h0) { 
+        T[j] = Y.pick({ ask: `Now the short hand. What is the hour? Tap the clock.`, halo, want: [h], at: numAt, none: 'Tap the hour. The short hand goes there.', hint: m > 30 ? 'It is not the next hour yet.' : 'Read the hour again.', D: v => ({ ...D, ...F0, on: v.length ? 'hm' : 'm', hh: v.length ? (+v[0] % 12) * 60 + m : 0, ans: 0, five: null }) }); }
+    } else {
+      S.forEach((x, i) => {
+        if (can(x) && /^(span|back|hour|order|timetable|compare|two)/.test(p.kind)) { const d = Math.abs(x.turn.to - x.turn.from), back = x.turn.to < x.turn.from, given = p.end || back || p.kind === 'timetable', nx = S[i + 1] && S[i + 1].D.five;
+          T[i] = turn(i, p.kind === 'order' ? `${bare(x.say).replace(/^.*?(?=Next is)/, '')} Turn the long hand. Tap the clock.` : `Turn the long hand ${back ? 'back ' : ''}${given ? d + ' minutes' : `to ${n12(x.D.mm)}`}. Tap the clock.${given || nx ? '' : ` How many minutes is that? [[${d}]]`}`, { hint: given ? 'Count 5 minutes for each number.' : 'Look for the number.' }); }
+        else if (p.kind === 'day' && i === 1) T[i] = { ask: 'The short hand goes round 1 time, from 12 to 12. How many hours is that? [[12]]', hint: 'Count the numbers on the clock.' };
+        else if (x.D.five && !x.turn && i < S.length - 1 && x.D.five[0] === 0 && five(x.D.five[1]) && x.D.five[1] >= 15) { const n = x.D.five[1] / 5; T[i] = Y.step({ ask: 'Count in 5s round the clock. Tap + for each number.', want: n, max: 12, low: n === 12 ? 'Count all the way round.' : 'Count on to the long hand.', plusL: 'The next number', D: v => ({ ...x.D, five: [0, v * 5] }) }); }
+      });
+    }
+    return T;
+  }
+  const timeAsk = (say, h, m) => { const z = window.AwsajCount.ends(say), M = z.match(/<span class="dm-a">([^<]*)<\/span>/); if (!M) return null; const w = M[1].trim(), nx = oh(h + 1); let q = '';
+    if (/^\d+:\d\d$/.test(w)) return null; const u = w.match(/^(\d+:\d\d) ([ap]\.m\.)$/); if (u) q = `[[${u[1]}]] [[a.m.|p.m.:${u[2]}]]`;
+    else if (w === `half past ${h}`) q = `half past [[${h}]]`; else if (w === `quarter past ${h}`) q = `quarter past [[${h}]]`; else if (w === `quarter to ${nx}`) q = `quarter to [[${nx}]]`; else if (w === `${h} o'clock`) q = `[[${h}]] o'clock`;
+    else { const k = w.match(/^(\d+) minutes? (past|to) (\d+)$/); if (k) q = `[[${k[1]}]] minutes [[past|to:${k[2]}]] [[${k[3]}]]`; }
+    return q && !/class="dm-a"/.test(z.replace(M[0], '')) ? { ask: z.replace(M[0], q) } : null; };
   const def = {
     demo,
     key: 'clock', title: 'Clock', icon: '🕒', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-clock', fluid: 'both',
@@ -629,6 +674,7 @@
       return g + '</g>';
     },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, G = lay(ctx); ctx._stk = !!G.stk;
       let g = G.C.map((c, i) => this.face(ctx, i)).join('');

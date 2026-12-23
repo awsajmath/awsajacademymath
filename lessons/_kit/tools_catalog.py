@@ -281,7 +281,13 @@ T('gridmap', 'Grid map moves', T2, 'A character on a grid moved by forwards/turn
 T('coordgrid', 'Coordinate grid', T2, 'A first-quadrant grid with axes; points with letters; plot mode.',
   'coordinates, plotting points, translation', '5.G.A.1-2', '4-5', 'xmax, ymax, points [[x, y, "A"]], plot', {'xmax': 10, 'ymax': 10, 'points': [[3, 7, 'A']], 'plot': True},
   variant_of='gridmap')
+T('quadgrid', 'Grid: slide, flip, turn', 'tk/quadgrid.js', 'A coordinate grid with 1, 2 or 4 quadrants: name or plot points, side lengths, a slide, a flip in a mirror line, a turn, a missing corner.',
+  'coordinates in four quadrants, translations, reflections, rotations, side lengths on a grid', '5.G.A.1-2 (and enrichment: 6.NS.C.8, 8.G.A.3)', '4-5',
+  'pts [[x, y, "A"]], ask ("length"|"name"|"quad"|"plot"|"read"|"corner"|"square"|"which"), mv ("slide" dx, dy | "flip" line | "turn" deg, dir, about), do, fin, plain, wd', {'pts': [[-4, 1, 'A'], [4, 1, 'B']], 'ask': 'length'})
 # --- data
+T('piegraph', 'Pie graph', 'tk/piegraph.js', 'A pie graph with labeled parts: read, compare, find an amount from a fraction or percent of the total, draw it from a table.',
+  'pie graphs with numbers, fractions and percents', 'enrichment', '5',
+  'cats, vals, u ("n"|"%"|"f"|""), total, unit, from, ask ["most"|"least"|"total"] | ["frac"|"pct"|"val"|"not"|"whose"|"deg", i] | ["cmp"|"diff", i, j] | ["times", i, k], fin, fills', {'cats': ['Red', 'Blue', 'Green'], 'vals': [50, 30, 20], 'u': '%', 'total': 40, 'ask': ['val', 1]})
 T('tally', 'Tally chart', T2, 'Kind / Tally / Total rows; gates of 5; count in 5s.', 'collecting and counting data', '1.MD.C.4, 2.MD.D.10', 'K-3',
   'cats, counts (or n), hide, table', {'cats': ['red', 'blue', 'green'], 'counts': [7, 4, 9]})
 T('pictogram', 'Picture graph', T2, 'Rows of pictures with a key (each = n); part pictures cut.', 'picture graphs, keys, comparing', '2.MD.D.10, 3.MD.B.3', '1-3',
@@ -641,7 +647,7 @@ PLACE = {
              'unitmeasure', 'convert', 'tally', 'datatable', 'doublenumberline', 'sorter', 'functionmachine', 'paperfold',
              'countmat', 'zoomline', 'shapes2d'],
     'split': ['rounding', 'base10', 'bundles', 'pvchart', 'areatiles', 'areamodel', 'array', 'hundred', 'multchart', 'decimalgrid', 'column', 'grid',
-              'coordgrid', 'gridmap', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
+              'coordgrid', 'gridmap', 'quadgrid', 'patternblocks', 'tangram', 'volume', 'shapes3d', 'equalgroups', 'partmat', 'sharemat', 'geoboard', 'partition',
               'calendar', 'jug', 'scale', 'thermometer', 'symmetry', 'picturegraph'],     # squarer drawings with small text in a tab (tool audit D15)
     'overlay': ['ruler', 'protractor', 'angle'],
 }
