@@ -1987,31 +1987,6 @@
     return { a, b, s: `${m[i + 3] ? m[i + 3] + ' ' : ''}${w}`.replace(/^(a|an) /i, 'a ') };
   }
   const fsNm = f => f.pct ? `${f.pct}%` : f.a === 1 ? `1 ${FS_NAME[f.b][0]}` : `${f.a} ${FS_NAME[f.b][1]}`;
-  // b plates (2 rows past 5) or cups (o.cup); o.n counters on each plate, o.pile counters still to share (rows of 6, 10 past 36), o.ring the first k plates ringed, o.lab text on each plate
-  function fsPlates(b, o) {
-    o = o || {}; const per = Math.min(b, 5), rows = Math.ceil(b / 5), pw = 112, ph = o.cup ? 96 : 70, gx = 126, pr = o.pile > 36 ? 10 : 6, pileW = o.pile ? Math.min(o.pile, pr) * 26 + 30 : 0;
-    const W = Math.max(260, pileW + 20 + per * gx + 24), y0 = 20; let s = '';
-    if (o.pile) { for (let i = 0; i < o.pile; i++) s += `<circle cx="${24 + (i % pr) * 26}" cy="${y0 + 14 + Math.floor(i / pr) * 26}" r="11" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`; }
-    const H = Math.max(y0 + rows * (ph + 26) + 10, o.pile ? y0 + 34 + Math.ceil(o.pile / pr) * 26 : 0);
-    for (let k = 0; k < b; k++) { const cx = pileW + 20 + (k % 5) * gx + pw / 2, cy = y0 + Math.floor(k / 5) * (ph + 26) + ph / 2, rg = o.ring && k < o.ring;
-      if (o.cup) s += `<path d="M${cx - 50} ${cy - ph / 2}H${cx + 50}L${cx + 40} ${cy + ph / 2}H${cx - 40}Z" fill="#FFF8E1" stroke="${rg ? GOLD : '#B08900'}" stroke-width="${rg ? 5 : 2.6}"/>`;
-      else s += `<ellipse cx="${cx}" cy="${cy}" rx="${pw / 2}" ry="${ph / 2}" fill="#F3F5F8" stroke="${rg ? GOLD : '#9AA4B2'}" stroke-width="${rg ? 5 : 2.5}"/><ellipse cx="${cx}" cy="${cy}" rx="${pw / 2 - 12}" ry="${ph / 2 - 10}" fill="none" stroke="#C9D1DB" stroke-width="1.5"/>`;
-      const n = o.n || 0; for (let i = 0; i < n; i++) s += `<circle cx="${cx - (Math.min(n, 4) - 1) * 12 + (i % 4) * 24}" cy="${cy - (Math.ceil(n / 4) - 1) * 11 + Math.floor(i / 4) * 22}" r="10" fill="${RED}" stroke="${INK}" stroke-width="1.4"/>`;
-      const lb = typeof o.lab === 'function' ? o.lab(k) : o.lab; if (lb) s += txt(cx, cy + 1, lb, { size: 24, fill: lb === '?' ? '#5F6B7A' : INK }); }
-    return qfBig(svg(W, H, s));
-  }
-  // K-G1 See it: N dots shared into b drawn circles (equal groups); o.deal: the first round dealt (1 dot in each circle, a line from each); o.ring the first k circles
-  function fsDots(N, b, o) {
-    o = o || {}; const pr = Math.min(N, 10), W = Math.max(40 + pr * 34, 40 + b * 130), cw = 116, gx = (W - 40) / b; let s = '';
-    for (let i = 0; i < N; i++) { const x = 37 + (i % pr) * 34, y = 30 + Math.floor(i / pr) * 34, dealt = o.deal && i < b;
-      s += `<circle cx="${x}" cy="${y}" r="12" fill="${dealt ? '#fff' : RED}" stroke="${dealt ? MUTE : INK}" stroke-width="1.6" ${dealt ? 'stroke-dasharray="3 3"' : ''}/>`; }
-    const cy = 60 + Math.ceil(N / pr) * 34 + 60;
-    for (let k = 0; k < b; k++) { const cx = 20 + gx * (k + .5), rg = o.ring && k < o.ring;
-      s += `<ellipse cx="${cx}" cy="${cy}" rx="${cw / 2}" ry="50" fill="#fff" stroke="${rg ? GOLD : INK}" stroke-width="${rg ? 5 : 2.6}"/>`;
-      if (o.deal) { const fx = 37 + (k % pr) * 34, fy = 30 + Math.floor(k / pr) * 34; s += `<path d="M${fx} ${fy + 12}L${cx} ${cy - 12}" stroke="${GOLD}" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="${cx}" cy="${cy}" r="12" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; }
-      if (o.lab) s += txt(cx, cy + 1, o.lab, { size: 26, fill: '#5F6B7A' }); }
-    return qfBig(svg(W, cy + 66, s));
-  }
   // a bar in b equal parts: o.shade the first k parts, o.top the label over the whole, o.over the label over the shaded parts, o.under(k) under each part, o.in(k) in each part
   function fsBar(b, o) {
     o = o || {}; const W = 640, x0 = 20, x1 = W - 20, pw = (x1 - x0) / b, top = o.over ? 96 : 60; let s = '';
@@ -2024,6 +1999,152 @@
       const it = o.in ? o.in(k) : ''; if (it) s += txt(x + pw / 2, by + 33, it, { size: pw < 60 ? 16 : 22, fill: it === '?' ? '#5F6B7A' : INK });
       const u = o.under ? o.under(k) : ''; if (u) s += txt(x + pw / 2, by + 92, u, { size: pw < 60 ? 13 : 18, w: 600, fill: '#5F6B7A' }); }
     return svg(W, by + (o.under ? 120 : 80), s);
+  }
+  /* The pictures of fraction-of-set. fsTray: counters waiting at the top and b plates, circles or cups under them. fsRow: the same counters as an array
+     (each row, or each side of a line, is 1 part). fsB: a bar in equal parts with the counters or the number in each part.
+     fsWr tells them step by step: what each written step says, and nothing before it is said; the answer is blue on the last step. */
+  const FS_PV = { 1: '#e04a3a', 10: '#f2b705', 100: '#3f9b3a', 1000: '#2f6fd1', 10000: '#7d5ba6' }, FS_ONES = n => Array.from({ length: n }, () => ({ v: 0 }));
+  const fsPV = (N, b10) => { const o = []; String(N).split('').forEach((d, i, a) => { const v = Math.pow(10, a.length - 1 - i); for (let k = 0; k < +d; k++) o.push({ v, b10 }); }); return o; };   // 342: 3 hundreds, 4 tens, 2 ones
+  function fsItem(it, x, y) {
+    if (it.gone) return it.b10 ? '' : `<ellipse cx="${x}" cy="${y}" rx="13" ry="13" fill="none" stroke="#D3DAE3" stroke-width="1.6" stroke-dasharray="4 4"/>`;
+    if (it.b10 && it.v === 10) return `<path d="M${x - 6} ${y - 30}H${x + 6}V${y + 30}H${x - 6}Z" fill="#F2A65A" stroke="${INK}" stroke-width="1.4"/><path d="${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `M${x - 6} ${y - 30 + i * 6}h12`).join('')}" fill="none" stroke="${INK}" stroke-width=".8" stroke-dasharray="99"/>`;
+    if (it.b10) return `<rect x="${x - 7}" y="${y - 7}" width="14" height="14" fill="#F2A65A" stroke="${INK}" stroke-width="1.4"/>`;
+    return `<circle cx="${x}" cy="${y}" r="13" fill="${it.w ? '#fff' : it.v ? FS_PV[it.v] : RED}" stroke="${INK}" stroke-width="1.5"/>` + (it.v ? txt(x, y + 1, it.v, { size: [0, 15, 13, 11, 8.5, 7.5][String(it.v).length], fill: it.v === 10 ? '#222' : '#fff', w: 800 }) : '');
+  }
+  // items in rows of `cols`, each kind on its own rows: [{it, x, y}] round (0, 0), and the size
+  function fsLay(items, cols, py) {
+    const rows = []; let last = null; items.forEach(it => { const c = it.b10 && it.v === 10 ? 30 : it.b10 ? 10 : cols, r = rows[rows.length - 1]; if (!r || r.length >= c || last !== it.v) rows.push([it]); else r.push(it); last = it.v; });
+    const cw = it => it.b10 ? (it.v === 10 ? 17 : 19) : 31, ch = it => it.b10 ? (it.v === 10 ? 66 : 19) : py || 30, w = Math.max(28, ...rows.map(r => r.length * cw(r[0]))), h = rows.reduce((t, r) => t + ch(r[0]), 0), P = []; let y = -h / 2;
+    rows.forEach(r => { const c = cw(r[0]), H = ch(r[0]), full = Math.max(...rows.filter(z => z[0].v === r[0].v).map(z => z.length)) * c; r.forEach((it, i) => P.push({ it, x: Math.round((-full / 2 + c * (i + .5)) * 10) / 10, y: Math.round((y + (H - (py ? 14 : 0)) / 2) * 10) / 10 })); y += H; });
+    return { P, w, h };
+  }
+  // the words of the answer: "3/4 of 12 = ?", "a fourth of 8 = 2", centered at (x, y)
+  function fsEq(f, N, v, x, y) {
+    const col = v == null ? '#5F6B7A' : BLUE, tail = ` of ${fmt(N)} = ${v == null ? '?' : fmt(v)}`, z = 27, frac = /\//.test(f.s) ? f.s.split('/') : null, wt = tail.length * z * .53, wf = frac ? Math.max(...frac.map(s => s.length)) * z * .62 : f.s.length * z * .55 + (/%/.test(f.s) ? 11 : 0), x0 = x - (wt + wf) / 2; let s = '';
+    if (frac) s += txt(x0 + wf / 2, y - 15, frac[0], { size: 25, fill: INK }) + `<path d="M${x0 - 2} ${y}H${x0 + wf + 2}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="200"/>` + txt(x0 + wf / 2, y + 17, frac[1], { size: 25, fill: INK }); else s += txt(x0 + wf / 2, y, f.s, { size: z, fill: INK });
+    return s + txt(x0 + wf + 8, y, `of ${fmt(N)} =`, { size: z, fill: INK, anchor: 'start' }) + txt(x0 + wf + 8 + `of ${fmt(N)} =`.length * z * .55 + 10, y, v == null ? '?' : fmt(v), { size: 30, fill: col, anchor: 'start', w: 800 });
+  }
+  // a tour of gold boxes: T(box, what comes in with it)
+  const fsTour = () => { const L = []; const T = (b, at) => { L.push(fdpG(L.length, b.x, b.y, b.w, b.h) + (at ? fdpAt(L.length, at) : '')); }; T.out = () => L.join(''); return T; };
+  // o: full(k) what plate k holds in the end (keeps the size the same), on(k) what it holds now, pile (now; gone: an empty place), ph the room for the pile,
+  // ring how many plates have the gold ring, rc its color, lab(k) under plate k, py more room between rows for the numbers, cup, foot(cx, y) under it all, tour(place) 
+  function fsTray(b, o) {
+    const full = Array.from({ length: b }, (_, k) => o.full ? o.full(k) : []), kinds = full[0].reduce((m, it) => (m[it.v] = (m[it.v] || 0) + 1, m), {}), mx = Math.max(1, ...Object.values(kinds)), cols = Math.min(5, Math.ceil(Math.sqrt(mx * 1.3))), Z = full.map(q => fsLay(q, cols, o.py));
+    const rx = Math.max(48, ...Z.map(z => o.cup ? z.w / 2 + 14 : z.w * .71 + 4)), ry = Math.max(34, ...Z.map(z => o.cup ? z.h / 2 + 10 : z.h * .71 + 2)), gap = 16, W = b > 6 ? Math.max(640, Math.min(1000, Math.ceil(Math.ceil(b / 2) * (2 * rx + gap) + 10))) : 640, fit = Math.max(1, Math.min(5, Math.floor((W - 10) / (2 * rx + gap)))), pr = Math.ceil(b / Math.ceil(b / fit)), rows = Math.ceil(b / pr), lh = o.lab ? 32 : 0, pw = Math.min(2 * rx + 44, (W - 10) / pr);
+    const pl = o.pile ? fsLay(o.pile, o.pile.length > 40 ? 20 : 10, o.py) : null, ph = Math.max(o.ph || 0, pl ? pl.h : 0), top = ph ? ph + 26 : 12; let s = ''; const at = k => { const r = Math.floor(k / pr), n = r === rows - 1 ? b - r * pr : pr; return { x: Math.round(W / 2 + (k % pr - (n - 1) / 2) * pw), y: Math.round(top + ry + r * (2 * ry + 16 + lh)) }; }, H = top + rows * (2 * ry + 16 + lh);
+    for (let k = 0; k < b; k++) { const c = at(k), g = k < (o.ring || 0), col = g ? o.rc || GOLD : '#8A94A3', sw = g ? 6 : 2.6;
+      s += o.cup ? `<path d="M${c.x - rx} ${c.y - ry}H${c.x + rx}L${c.x + rx - 9} ${c.y + ry}H${c.x - rx + 9}Z" fill="#FFF8E1" stroke="${g ? col : '#B08900'}" stroke-width="${sw}"/>` : `<ellipse cx="${c.x}" cy="${c.y}" rx="${Math.round(rx)}" ry="${Math.round(ry)}" fill="#F6F8FA" stroke="${col}" stroke-width="${sw}"/>`;
+      const l = o.lab && o.lab(k); if (l != null && l !== '') s += txt(c.x, c.y + ry + 19, l, { size: 24, fill: o.lc || '#6E4300', w: 800 }); }
+    const px = [], gx = Z.map(() => []); if (pl) pl.P.forEach(q => { const x = W / 2 + q.x, y = 12 + ph / 2 + q.y; s += fsItem(q.it, x, y); px.push([x, y]); });
+    const on = Z.map((z, k) => { const c = at(k), n = o.on ? o.on(k) : 0, need = {}; (Array.isArray(n) ? n : full[k].slice(0, n)).forEach(it => { need[it.v] = (need[it.v] || 0) + 1; }); return z.P.filter(q => need[q.it.v]-- > 0).map(q => ({ it: q.it, x: Math.round(c.x + q.x), y: Math.round(c.y + q.y) })); });
+    for (let i = 0; i < Math.max(0, ...on.map(q => q.length)); i++) on.forEach((q, k) => { if (q[i]) { s += fsItem(q[i].it, q[i].x, q[i].y); gx[k].push([q[i].x, q[i].y]); } });
+    if (o.tour) s += o.tour({ pile: px, on: gx, at, rx, ry }); let h = H; if (o.foot) { s += o.foot(W / 2, H + 24); h += 56; }
+    return svg(W, Math.round(h), s);
+  }
+  // the counters as an array: parts are rows (o.side: the 2 sides of a line)
+  function fsRow(b, each, o) {
+    const W = 640, c = o.side ? (each % 3 === 0 && each < 13 && each / 3 < 6 ? 3 : Math.ceil(each / 2)) : each, r = o.side ? Math.ceil(each / c) : 1, px = 46, py = o.py || 46, tw = o.side ? 2 * c * px + 40 : c * px, x0 = W / 2 - tw / 2, y0 = 26, P = [];
+    for (let k = 0; k < b; k++) { P.push([]); for (let i = 0; i < each; i++) P[k].push(o.side ? [x0 + (k ? c * px + 40 : 0) + (i % c + .5) * px, y0 + Math.floor(i / c) * py + 14] : [x0 + (i + .5) * px, y0 + k * (py + 10) + 14]); }
+    const bx = k => { const q = P[k], x = q[0][0] - 24, y = Math.min(...q.map(p => p[1])) - 21; return { x, y, w: Math.max(...q.map(p => p[0])) + 24 - x, h: Math.max(...q.map(p => p[1])) + (o.py ? 36 : 21) - y }; }, H = y0 + (o.side ? r * py + 34 : b * (py + 10)) + 4; let s = '';
+    for (let k = 0; k < b; k++) { const g = bx(k); if (k < (o.ring || 0)) s += `<rect x="${g.x}" y="${g.y}" width="${g.w}" height="${g.h}" rx="16" fill="none" stroke="${o.rc || GOLD}" stroke-width="5"/>`; const l = o.lab && o.lab(k); if (l != null && l !== '') s += o.side ? txt(g.x + g.w / 2, g.y + g.h + 18, l, { size: 25, fill: '#6E4300', w: 800 }) : txt(g.x + g.w + 26, g.y + g.h / 2, l, { size: 25, fill: '#6E4300', w: 800 }); }
+    P.forEach((q, k) => q.forEach((p, i) => { s += `<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="${o.white && o.white(k * each + i) ? '#fff' : RED}" stroke="${INK}" stroke-width="1.8"/>`; }));
+    if (o.side && o.line) s += `<line x1="${W / 2}" y1="6" x2="${W / 2}" y2="${H - 34}" stroke="${BLUE}" stroke-width="5"/>`; if (o.tour) s += o.tour({ on: P, bx }); return svg(W, H + 50, s + (o.foot ? o.foot(W / 2, H + 20) : ''));
+  }
+  // M: {b, a, N, each, cnt: counters in the parts, pile: they wait at the top first, pct, whole, run: room for a count under the parts}
+  // s: {nb parts drawn (1: not split yet), fill: how many parts have what they hold, val: how many show the number, v that number, vc its color, shade, over, top, tc, lab(k), pct, piece, eq}
+  function fsB(M, s, tour) {
+    const W = 640, x0 = 20, nb = s.nb || 1, pw = 600 / nb, items = n => M.items ? M.items(n) : FS_ONES(M.N / n), lay = n => fsLay(items(n), Math.max(1, Math.min(5, Math.floor((600 / n - 12) / 31))), M.py), Lb = lay(M.b), bh = M.cnt ? Math.max(64, Lb.h + 14, M.halve ? lay(2).h + 14 : 0) : 70;
+    const pl = M.pile ? fsLay(s.pile || (M.items ? fsPV(M.N, M.b10) : FS_ONES(M.N)).map(q => Object.assign({}, q, { gone: s.fill > 0 })), 10, M.py) : null, y1 = pl ? pl.h + 20 : 6, ty = y1 + 14, by = ty + 38; let h = ''; const cx = k => x0 + pw * (k + .5), P = [], at = k => ({ x: x0 + pw * k, y: by, w: pw, h: bh });
+    if (pl) pl.P.forEach(q => { const p = [W / 2 + q.x, 10 + pl.h / 2 + q.y]; h += fsItem(q.it, p[0], p[1]); P.push(p); });
+    const n = s.piece || nb, wd = s.piece ? 600 / M.b * s.piece : 600, pp = s.piece ? 600 / M.b : pw;
+    if (!s.piece) h += `<path d="M${x0} ${by - 6}V${by - 16}H${x0 + 600}V${by - 6}" fill="none" stroke="${INK}" stroke-width="2.5" stroke-dasharray="900"/>` + txt(W / 2, ty, s.top, { size: 28, fill: s.tc || INK, w: 800 }); void wd;
+    for (let k = 0; k < n; k++) h += `<rect x="${x0 + k * pp}" y="${by}" width="${pp}" height="${bh}" fill="${k < (s.shade || 0) ? '#FFE9A8' : '#fff'}" stroke="${INK}" stroke-width="3"/>`;
+    const on = []; if (M.cnt && s.fill) { const nc = nb === 1 ? M.b : nb, L = lay(nc); for (let k = 0; k < nc; k++) on.push((k < s.fill ? L.P : []).filter(q => !s.kinds || s.kinds.includes(q.it.v)).map(q => ({ it: q.it, x: Math.round(x0 + 600 / nc * (k + .5) + q.x), y: Math.round(by + bh / 2 + q.y) }))); for (let i = 0; i < L.P.length; i++) on.forEach(q => { if (q[i]) h += fsItem(q[i].it, q[i].x, q[i].y); }); }
+    let y = by + bh; const yv = y + 21, vz = pw < 70 ? 20 : 28; const V = k => { const X = x0 + pp * (k + .5); return M.cnt ? txt(X, yv, fmt(s.v), { size: 26, fill: s.vc || INK, w: 800 }) : txt(X, by + bh / 2 + 1, fmt(s.v), { size: String(fmt(s.v)).length > 4 ? 20 : vz, fill: s.vc || INK, w: 800 }); };
+    for (let k = 0; k < (s.val || 0); k++) if (!(s.valNow && k >= s.valNow[0])) h += V(k);
+    if (M.cnt) y += 40; const yr = y; if (M.pct) { if (s.pct && nb > 1) for (let k = 0; k < nb; k++) h += txt(cx(k), y + 18, M.pct + '%', { size: pw < 70 ? 18 : 22, fill: '#5F6B7A', w: 700 }); y += 34; }
+    const yl = M.pct ? y : yr; if (M.run) { if (s.lab) for (let k = 0; k < nb; k++) { const l = s.lab(k); if (l != null && l !== '') h += txt(cx(k), yl + 18, l, { size: vz - 2, fill: '#6E4300', w: 800 }); } y = yl + 36; }
+    if (M.over) { if (s.over) { const e = x0 + 600 / M.b * M.a; h += `<path d="M${x0 + 2} ${y + 4}V${y + 14}H${e - 2}V${y + 4}" fill="none" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="900"/>` + txt((x0 + e) / 2, y + 32, s.over, { size: 25, fill: '#6E4300', w: 800 }); } y += 48; }
+    if (s.valNow) for (let k = s.valNow[0]; k < s.val; k++) tour(at(k), V(k)); if (s.see) s.see({ at, on, yl, cx, pile: P });
+    h += tour.out(); if (!M.whole) { h += fsEq(M.f, M.N, s.ans ? M.each * M.a : null, W / 2, y + (M.cnt || M.run ? 28 : 42)); y += M.cnt || M.run ? 58 : 72; }
+    return svg(W, Math.round(y + 6), h);
+  }
+  const fsNo = (p, i) => txt(p[0], p[1] + 23, i, { size: 15, fill: '#6E4300', w: 800 }), fsAt = p => ({ x: p[0] - 16, y: p[1] - 16, w: 32, h: 32 });   // a counter's number, under it
+  // M0: {N, b, a, each, f, whole, low}; the words of all the steps choose the picture
+  function fsWr(M0) {
+    const { N, b, a, each, f, whole, low } = M0, tot = a * each;
+    return (said, now, o) => {
+      const all = (o.all || []).map(s => String(s).replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim()), K = o.k || 0, A = all.join(' | '), n = all.length, T = fsTour(), has = r => r.test(A), last = K === n - 1;
+      const run = x => { const m = /(\d+(?:,\d{3})*(?:, \d+(?:,\d{3})*)+)/.exec(x); return m ? m[1].split(', ').map(v => +v.replace(/,/g, '')) : null; };
+      if (has(/\bplates?\b|\bgroups?\b|\bcircles?\b.*\bdots\b|\bdots\b|\brows?\b|\barray\b|\bline splits\b|\b[Cc]olor \d/) && !has(/Draw a bar|\bbar\b/)) return parts();
+      return bar();
+      // plates, circles, rows, the 2 sides of a line, counters to color
+      function parts() {
+        const color = has(/\b[Cc]olor \d/), side = has(/line splits/), row = color || side || has(/\brows?\b/), halve = has(/^Halve|\| Halve/), numb = halve || has(/\bCount\b/) ? 45 : 0, deal = has(/\b(?:Share|Put 1|Draw 1|Deal|Go again|Go round)\b/), noPile = whole || has(/Draw \d plates/);
+        const s = { on: deal || whole ? 0 : each, ring: 0, lab: null, plates: true, c: 0, w: 0, line: false, nb: halve ? 2 : b }, la = k => (k < (s.lk == null ? s.nb : s.lk) ? s.lab : '');
+        all.slice(0, K + 1).forEach((x, j) => { const cu = j === K, fin = j === n - 1, nx = all[j + 1] || '', rn = run(x); s.tour = null; s.rn = null; const per = halve ? N / s.nb : each; void per;
+          const num = L => { L.forEach((p, i) => T(fsAt(p), fsNo(p, i + 1))); };
+          if (fin) { s.ring = a; s.rc = BLUE; s.on = N / s.nb; if (whole) s.ring = 0; if (color) { s.c = tot; s.ring = 0; if (cu) s.tour = q => { num([].concat(...q.on).filter((p, i) => i % 2 === 0)); return T.out(); }; } return; }
+          if (color) { const m = /Color (\d+)( more)?/.exec(x); if (m) { s.c = m[2] ? s.c + +m[1] : +m[1]; s.w = s.c; } if (/Keep going/.test(x)) s.c = s.w = each; if (/^Count/.test(x) && cu) s.tour = q => { num([].concat(...q.on)); return T.out(); }; if (/^Check/.test(x) && cu) s.tour = q => { [0, 1].forEach(z => { let i = 0; [].concat(...q.on).forEach((p, y) => { if ((y % 2) === z) { i++; T(fsAt(p), fsNo(p, i)); } }); }); return T.out(); }; return; }
+          if (halve) { if (/^Halve again/.test(x)) { s.nb = 4; s.on = each; s.ring = 0; s.lab = null; } else if (/^Halve/.test(x)) { s.nb = 2; s.on = N / 2; } else if (/^Half of/.test(x)) { s.lab = N / s.nb; s.lk = 1; s.ring = 1; if (cu) s.tour = q => { num(q.on[0]); return T.out(); }; } return; }
+          if (/^Draw \d+ plates/.test(x)) return;
+          if (/line splits/.test(x)) { s.line = true; return; }
+          // dealing
+          const again = /^(?:Keep going|Go |Put 1|Draw 1|Stop|Share the dots)/, dl = /\b(?:Share|shared|Put \d|Draw 1|Deal|Go again|Go round|Keep going|Stop when|Each group has)\b/.test(x) && !/^Count/.test(x);
+          if (dl && s.on < each) { const one = again.test(nx) && !/^Put 1.*(?:Keep going|again)/.test(x); s.on = one ? (/^Share \d+ into/.test(x) ? 0 : Math.max(s.on, 1)) : each; if (one && !s.on && cu) s.tour = q => { for (let k = 0; k < b; k++) { const c = q.at(k); T({ x: c.x - q.rx, y: c.y - q.ry, w: 2 * q.rx, h: 2 * q.ry }); } return T.out(); }; if (!/Each group has|: \d+ in each/.test(x)) return; }
+          const box = (q, k) => q.bx ? q.bx(k) : { x: q.at(k).x - q.rx, y: q.at(k).y - q.ry, w: 2 * q.rx, h: 2 * q.ry }, under = (q, k, t) => q.bx ? (side ? txt(box(q, k).x + box(q, k).w / 2, box(q, k).y + box(q, k).h + 18, t, { size: 25, fill: '#6E4300', w: 800 }) : txt(box(q, k).x + box(q, k).w + 26, box(q, k).y + box(q, k).h / 2, t, { size: 25, fill: '#6E4300', w: 800 })) : txt(q.at(k).x, q.at(k).y + q.ry + 19, t, { size: 24, fill: '#6E4300', w: 800 });
+          const totals = L => { s.lab = null; s.run = L; if (cu) s.tour = q => { L.forEach((v, k) => T(box(q, k), under(q, k, v))); return T.out(); }; }, show = (ks) => { if (cu) s.tour = q => { ks.forEach(k => T(box(q, k), under(q, k, each))); return T.out(); }; };
+          if (/^Count (?:the (?:candies|counters|cookies|cubes)\b(?! on (?:1|one))|them all: \d+\.?$|all (?:the|of the) )/.test(x)) { if (cu) s.tour = q => { num(s.on < each && q.pile ? q.pile : [].concat(...q.on)); return T.out(); }; return; }
+          if (/^Count each plate/.test(x)) { show(Array.from({ length: b }, (_, k) => k)); s.lab = each; s.lk = b; return; }
+          if (/^Count the (?:plates|groups|rows|equal parts)/.test(x)) { if (cu) s.tour = q => { for (let k = 0; k < b; k++) T(box(q, k), under(q, k, k + 1)); return T.out(); }; return; }
+          if (rn && !/^Check/.test(x)) { if (!whole) s.ring = a; totals(rn); return; }
+          if (/other (?:plate|side|row)|right side/.test(x)) { if (cu) s.tour = q => { num(q.on[1]); return T.out(); }; s.lab = each; s.lk = 2; s.labNow = cu; return; }
+          if (/^Count (?:1|one|the left|the dots|the ringed|the cubes on)|ringed (?:plate|row)|\bCount 1 /.test(x)) { s.ring = 1; const two = /other group has/.test(x); if (cu) s.tour = q => { num(q.on[0]); if (two) num(q.on[1]); return T.out(); }; s.lab = each; s.lk = two ? 2 : 1; return; }
+          if (/\b(?:groups|rows)\b/.test(x) && /(?:is|take) \d+ (?:groups|rows)/.test(x) && !whole) { s.ring = a; s.lab = each; s.lk = a; show(Array.from({ length: a }, (_, k) => k)); return; }
+          if (/^Check|^Both sides/.test(x) && /\band\b|same/.test(x)) { s.lab = each; s.lk = 2; show([0, 1]); return; }
+          if (/^ADD|^Check/.test(x)) { show(Array.from({ length: a }, (_, k) => k)); s.lab = each; s.lk = Math.max(a, s.lk || 0); return; }
+          if (/Each group has|: \d+ in each|equal rows of/.test(x)) { if (s.on === each && all.slice(0, j).some(z => /Share/.test(z)) || row) show(Array.from({ length: b }, (_, k) => k)); s.lab = each; s.lk = b; return; }
+          if (/(?:1 plate|1 row|[Oo]ne fourth of \d+|A fourth) is\b/.test(x)) { s.ring = 1; if (/\d\.$/.test(x) && !whole) { s.lab = each; s.lk = Math.max(1, s.lk || 0); } if (cu) s.tour = q => { T(box(q, 0)); return T.out(); }; return; }
+          if (cu) s.tour = q => { for (let k = 0; k < b; k++) T(box(q, k)); return T.out(); }; });
+        const lab = k => { if (last && color) return ''; if (last) return whole ? (s.run ? s.run[k] : each) : k < a ? each : ''; if (s.tour && s.run && !s.lab) return ''; if (s.run) return s.run[k]; return s.lab && !(s.tour && /^(?:ADD|Check \d|Both|Count each|Share|Each|The array|Three)/.test(all[K])) ? la(k) : ''; };
+        const foot = (x, y) => whole ? txt(x, y, last ? `${fmt(N)} in all` : '? in all', { size: 30, fill: last ? BLUE : '#5F6B7A', w: 800 }) : fsEq(f, N, last ? tot : null, x, y);
+        if (row) return fsRow(b, each, { side, line: s.line, py: numb && !(b > 4) ? 50 : 46, ring: s.ring, rc: s.rc, lab, foot, tour: s.tour, white: color ? i => !(i % 2 === 0 && i < 2 * s.c) : null });
+        const used = s.on * s.nb, pile = noPile ? null : FS_ONES(N).map((q, i) => Object.assign({}, q, { gone: i < used }));
+        return fsTray(s.nb, { full: () => FS_ONES(N / s.nb), on: () => s.on, pile: deal ? pile : null, py: numb, ring: s.ring, rc: s.rc, lab, foot, tour: s.tour });
+      }
+      function bar() {
+        const pv = has(/tens into/), b10 = pv && has(/ones into/) && low, tr = has(/\bTry\b/), halve = has(/^Halve|\| Halve/), cnt = pv || low && !f.pct && N <= 40 && each <= 10 && !tr && !(whole && P0() > 6), share = has(/Share|Deal|÷|FIND 1 PART/) && !has(/^The bar is|^The whole bar is \d+\. \| Count/);
+        function P0() { return a * each; }
+        const M = { b, a, N, each, f, whole, cnt, halve, b10, pile: cnt && !whole && (share || halve), pct: f.pct ? f.pct / a : 0, over: whole && a > 1, run: tr || has(/\d, \d+(?:, \d+)*\.|Count the equal parts|too many/), py: cnt && has(/Count 1 part/) ? 45 : 0, items: pv ? k => fsPV(N / k, b10) : null };
+        const s = { nb: 1, fill: cnt && !whole && !M.pile ? b : 0, val: 0, v: each, shade: 0, top: whole ? '?' : fmt(N) }, fillAll = (cu, to) => { if (cu && to > s.val) s.valNow = [s.val]; s.val = Math.max(s.val, to); };
+        const tour = (cu, k) => { if (cu) s.see = q => { for (let i = 0; i < k; i++) T(q.at(i)); }; };
+        if (pv) s.kinds = [];
+        all.slice(0, K + 1).forEach((x, j) => { const cu = j === K, fin = j === n - 1, rn = run(x); s.valNow = null; s.see = null; s.lab = null; s.vc = null; if (s.trial) { s.val = 0; s.trial = false; s.v = each; } s.piece = 0;
+          const totals = L => { s.lab = k => (L[k] == null || cu ? '' : fmt(L[k])); if (cu) s.see = q => { L.forEach((v, k) => T(q.at(k), txt(q.cx(k), q.yl + 18, fmt(v), { size: 600 / b < 70 ? 18 : 26, fill: '#6E4300', w: 800 }))); }; };
+          if (fin) { s.nb = b; s.ans = true; s.shade = whole ? s.shade : a; if (whole) { s.val = b; s.top = fmt(N); s.tc = BLUE; if (cnt) s.fill = b; } else { s.val = Math.max(s.val, a); if (cnt) { s.fill = b; s.kinds = null; } } return; }
+          if (halve) { if (/^Halve again/.test(x)) { s.nb = 4; s.fill = 4; s.v = each; s.val = 4; } else if (/^Halve/.test(x)) { s.nb = 2; s.fill = 2; s.v = N / 2; s.val = 2; } else { s.shade = 1; tour(cu, 1); } return; }
+          if (/That is 1 part|is \d+ parts\.$/.test(x) && whole && s.nb === 1) { s.piece = a; s.shade = a; if (a === 1) s.val = 1; else { s.val = 0; s.over = fmt(tot); } if (a > 1) s.see = q => { T({ x: 20, y: q.at(0).y, w: 600 / b * a, h: q.at(0).h }); }; return; }
+          if (/too many/.test(x)) { const v = +(/× (\d+)/.exec(x) || [])[1] || 10; s.nb = b; s.trial = true; s.v = v; s.val = b; s.vc = '#5F6B7A'; if (cu) totals(Array.from({ length: b }, (_, k) => v * (k + 1))); return; }
+          if (/^Try/.test(x)) { const m = /Try (\d+)/.exec(x), v = +m[1]; s.nb = b; s.trial = true; s.v = v; s.val = b; s.vc = '#5F6B7A'; totals(rn || Array.from({ length: b }, (_, k) => v * (k + 1))); return; }
+          const w0 = s.nb; if (/equal parts/.test(x)) s.nb = b; if (/Each part is \d+%/.test(x)) s.pct = true;
+          if (/^Count the equal parts/.test(x)) { totals(Array.from({ length: b }, (_, k) => k + 1)); return; }
+          if (whole && /Draw a bar|1 part is|parts are/.test(x) && !/÷/.test(x)) { s.shade = a; if (/\d parts are/.test(x)) s.over = fmt(tot); else if (a === 1) { s.val = Math.max(s.val, 1); if (cnt) s.fill = Math.max(s.fill, 1); } if (/Draw a bar|equal parts/.test(x)) return; }
+          if (/^Draw a bar|^The (?:whole )?bar|^The whole is/.test(x)) { if (cu && w0 === b) tour(cu, b); if (/^The whole bar is [\d,]+\.$/.test(x) && cu && !M.pile) s.see = q => T({ x: 20, y: q.at(0).y, w: 600, h: q.at(0).h }); return; }
+          if (/tens into|ones into/.test(x)) { s.nb = b; s.fill = b; s.kinds = s.kinds.concat(/tens into/.test(x) ? 10 : 1); return; }
+          if (rn && !/are equal/.test(x)) { totals(rn); if (whole) fillAll(false, b); return; }
+          if (/^Count 1 part/.test(x)) { s.nb = b; s.shade = 1; if (cnt) { s.fill = b; if (cu) s.see = q => { if (q.on[0]) q.on[0].forEach((p, i) => T(fsAt([p.x, p.y]), fsNo([p.x, p.y], i + 1))); }; } s.val = Math.max(s.val, 1); return; }
+          if (/^Check \d+ and/.test(x)) { fillAll(cu, b); if (cu) { s.valNow = [0]; } return; }
+          if (/^(?:Deal|Share [\d,]+ into)/.test(x)) { s.nb = b; if (cnt) s.fill = b; if (/in each part/.test(x)) { if (cnt) s.val = b; else fillAll(cu, b); } else if (!cnt) tour(cu, b); return; }
+          if (/^Share \d+ into the/.test(x)) { s.nb = b; if (cnt) s.fill = b; return; }
+          if (/÷/.test(x) && /=/.test(x)) { if (whole && a > 1) s.over = fmt(tot); s.nb = b; s.shade = whole ? a : 1; if (cnt && !whole) s.fill = b; if (whole) { fillAll(cu, a); } else fillAll(cu, 1); return; }
+          if (/tens? and \d+ ones? is/.test(x)) { s.shade = 1; fillAll(cu, 1); return; }
+          if (/BOTH PARTS|ALL \d|All \d|other part is|Write \d|Each part is [\d,]+\.|Each part is \d+\. Write|So one part/.test(x)) { const w1 = s.val; fillAll(cu, b); if (cnt) s.fill = b; if (cu && w1 >= b) s.valNow = [0]; return; }
+          if (/\d equal parts\.$/.test(x) && !/ADD|MULTIPLY/.test(x)) { if (/\bis \d+ of/.test(x)) s.shade = a; else tour(cu, b); return; }
+          if (/\bparts\b|ADD|MULTIPLY/.test(x)) { s.shade = a; const w1 = s.val; fillAll(cu, a); if (cu) s.valNow = [w1 >= a ? 0 : Math.min(w1, a)]; return; }
+          tour(cu, s.nb); });
+        return fsB(M, s, T);
+      }
+    };
   }
   T.push({ id: 'fraction-of-set', match(t, ctx) {
     ctx = ctx || {}; const quick = ctx.mode === 'quick', G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), low = /^(K|G?1)$/.test(G), cap = x => x.charAt(0).toUpperCase() + x.slice(1);
@@ -2038,31 +2159,34 @@
     if (fr.some(g => g.a !== f0.a && g.a !== 1)) return null;
     const num = s => +String(s).replace(/,/g, ''), N_ = '(\\d{1,3}(?:,\\d{3})+|\\d+)', f = f0, fs = fsNm(f), fp = f.pct ? `${f.pct}%` : f.a === 1 && !/\//.test(f.s) ? f.s : `${f.a}/${f.b}`;
     const nums = [...t.replace(/\bbase 10\b/gi, ' ').replace(new RegExp(FS_F, 'gi'), ' ').matchAll(/\d{1,3}(?:,\d{3})+|\d+/g)].map(x => num(x[0])).filter(v => v > 0);
-    const out = (make, see) => ({ type: 'fraction-of-set', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const out = (make, see, w) => { const r = { type: 'fraction-of-set', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see }; return w ? cuMark(r, fsWr(Object.assign({ b: f.b, a: f.a, f, low: /^(K|PK|G?[12])$/.test(G) }, w))) : r; };
     const partW = f.pct ? k => `${f.pct / f.a}%` : low ? () => '' : () => `1/${f.b}`;
     const cardTx = [ctx.card && ctx.card.tp, ...((ctx.card && ctx.card.make) || []), ...((ctx.card && ctx.card.see) || [])].join(' ');
     const dots = G === 'K' || (low && !/\bbar\b/i.test(t + ' ' + cardTx));   // K, and G1 unless the card uses a bar: dots shared into circles
     const pl = f.pct ? ['cup', 'cups'] : ['plate', 'plates'];
     function fsWhole(P) {
       if (P % f.a) return null;
-      const make = [], see = [], big = P > 30 || f.b > 10 || !!f.pct;
-      if (f.a === 1) make.push({ text: big ? `Get ${f.b} ${pl[1]}. Make ${fmt(P)} in 1 ${pl[0]} with place value counters: that is ${fs}.` : `Get ${f.b} plates. Put ${P} ${P === 1 ? 'counter' : 'counters'} on 1 plate: that is ${fs}.`, pic: () => fsPlates(f.b, { cup: !!f.pct, ring: 1, lab: k => k ? '?' : fmt(P) }) });
-      else make.push({ text: big ? `Get ${f.b} ${pl[1]}. Share ${fmt(P)} into ${f.a} of them with place value counters: that is ${fs}.` : `Get ${f.b} plates. Share ${P} counters onto ${f.a} plates: that is ${fs}.`, pic: () => fsPlates(f.b, { cup: !!f.pct, ring: f.a, lab: k => k < f.a ? '' : '?' }) });
-      const ot = f.b - f.a; make.push({ text: `Each ${pl[0]} holds the same. Fill the other ${ot === 1 ? pl[0] : `${ot} ${pl[1]}`} the same way.` }, { text: 'Count all of them. That is the whole.' });
+      const make = [], see = [], big = P > 30 || f.b > 10 || !!f.pct, pe = P / f.a, hold = () => big ? fsPV(pe) : FS_ONES(pe), tray = (k, o) => () => fsTray(f.b, Object.assign({ cup: !!f.pct, full: hold, on: i => i < k ? hold() : [], ring: f.a, lab: () => '' }, o));
+      if (f.a === 1) make.push({ text: big ? `Get ${f.b} ${pl[1]}. Make ${fmt(P)} in 1 ${pl[0]} with place value counters: that is ${fs}.` : `Get ${f.b} plates. Put ${P} ${P === 1 ? 'counter' : 'counters'} on 1 plate: that is ${fs}.`, pic: tray(1, { lab: k => k ? '' : fmt(P) }) });
+      else make.push({ text: big ? `Get ${f.b} ${pl[1]}. Share ${fmt(P)} into ${f.a} of them with place value counters: that is ${fs}.` : `Get ${f.b} plates. Share ${P} counters onto ${f.a} plates: that is ${fs}.`, pic: tray(f.a) });
+      const ot = f.b - f.a; make.push({ text: `Each ${pl[0]} holds the same. Fill the other ${ot === 1 ? pl[0] : `${ot} ${pl[1]}`} the same way.`, pic: tray(f.b) }, { text: 'Count all of them. That is the whole.', pic: tray(f.b, { ring: 0, foot: (x, y) => txt(x, y, 'whole = ?', { size: 28, fill: '#5F6B7A', w: 800 }), tour: q => { const T = fsTour(); for (let i = 0; i < f.b; i++) { const c = q.at(i); T({ x: c.x - q.rx, y: c.y - q.ry, w: 2 * q.rx, h: 2 * q.ry }); } return T.out(); } }) });
       see.push({ text: `Draw a bar in ${f.b} equal parts. ${f.a === 1 ? '1 part' : `${f.a} parts`} ${f.a === 1 ? 'is' : 'are'} ${fmt(P)}.`, pic: () => fsBar(f.b, { shade: f.a, over: f.a === 1 ? '' : fmt(P), top: 'whole = ?', under: partW, in: k => f.a === 1 && k === 0 ? fmt(P) : '' }) });
-      see.push({ text: f.a === 1 ? `Each part is ${fmt(P)}. How much ${f.b === 2 ? 'are both parts' : `are all ${f.b} parts`}?` : `Find 1 part: ${fmt(P)} ÷ ${f.a}. Then find all ${f.b} parts.` });
-      return out(make, see);
+      see.push({ text: f.a === 1 ? `Each part is ${fmt(P)}. How much ${f.b === 2 ? 'are both parts' : `are all ${f.b} parts`}?` : `Find 1 part: ${fmt(P)} ÷ ${f.a}. Then find all ${f.b} parts.`, pic: () => fsBar(f.b, { shade: f.a === 1 ? f.b : f.a, over: f.a === 1 ? '' : fmt(P), top: 'whole = ?', under: partW, in: k => f.a === 1 ? fmt(P) : k < f.a ? '?' : '' }) });
+      return out(make, see, { N: P / f.a * f.b, each: P / f.a, whole: true });
     }
     // share N into b groups with place value counters, the biggest place first: one step per place, and an exchange step only
     // when a place does not share equally (8 tens into 4: no exchange; 3 hundreds into 5: exchange 3 hundreds for 30 tens)
     function fsShare(N, b, into, b10) {
       const PL = b10 ? [['cube', 'cubes'], ['ten rod', 'ten rods']] : [['one', 'ones'], ['ten', 'tens'], ['hundred', 'hundreds'], ['thousand', 'thousands'], ['ten thousand', 'ten thousands'], ['hundred thousand', 'hundred thousands']];
       const ds = String(N).split('').map(Number), st = []; let carry = 0;
+      const each = N / b, cup = !!f.pct, coins = (n, v) => Array.from({ length: n }, () => ({ v, b10 })), low0 = i => ds.slice(i + 1).flatMap((d, q) => coins(d, Math.pow(10, ds.length - 2 - i - q))), done = new Set(), S = [];
+      const snap = pile => { const on = fsPV(each, b10).filter(it => done.has(it.v)); S.push(pile); return () => fsTray(b, { cup, full: () => fsPV(each, b10), on: () => on, pile, ph: Math.max(...S.map(q => fsLay(q, 10).h)), lab: k => cup ? `${f.pct / f.a}%` : '' }); };
+      st.push({ text: b10 ? `Make ${fmt(N)} with ten rods and cubes. Get ${b} plates.` : cup ? `Make ${fmt(N)} with place value counters.` : `Make ${fmt(N)} with place value counters. Get ${b} plates.`, pic: snap(fsPV(N, b10)) });
       ds.forEach((d, i) => { const pi = ds.length - 1 - i, v = d + carry * 10, nm = PL[pi] || PL[PL.length - 1], lo = PL[pi - 1];
         if (!v) { carry = 0; return; }
-        if (v >= b) st.push({ text: `Share the ${v} ${v === 1 ? nm[0] : nm[1]} into the ${into}, 1 at a time.` });
-        const r = v % b; carry = r;
-        if (r && lo) st.push({ text: v < b ? `${v} ${v === 1 ? nm[0] : nm[1]} cannot be shared equally into ${b}. Exchange ${v === 1 ? `1 ${nm[0]}` : `${v} ${nm[1]}`} for ${v * 10} ${lo[1]}.` : `${r} ${r === 1 ? nm[0] : nm[1]} ${r === 1 ? 'is' : 'are'} left. Exchange ${r === 1 ? 'it' : 'them'} for ${r * 10} ${lo[1]}.` });
+        const r = v % b, V = Math.pow(10, pi); carry = r;
+        if (v >= b) { done.add(V); st.push({ text: `Share the ${v} ${v === 1 ? nm[0] : nm[1]} into the ${into}, 1 at a time.`, pic: snap(coins(v, V).map((c, k) => Object.assign(c, { gone: k < v - r })).concat(low0(i))) }); }
+        if (r && lo) st.push({ text: v < b ? `${v} ${v === 1 ? nm[0] : nm[1]} cannot be shared equally into ${b}. Exchange ${v === 1 ? `1 ${nm[0]}` : `${v} ${nm[1]}`} for ${v * 10} ${lo[1]}.` : `${r} ${r === 1 ? nm[0] : nm[1]} ${r === 1 ? 'is' : 'are'} left. Exchange ${r === 1 ? 'it' : 'them'} for ${r * 10} ${lo[1]}.`, pic: snap(coins(r * 10 + (ds[i + 1] || 0), V / 10).concat(low0(i + 1))) });
       });
       return st;
     }
@@ -2086,44 +2210,43 @@
     const each = N / f.b, small = !f.pct && (N <= 40 || N / f.b <= 10), unit = f.a === 1, NN = fmt(N);
     const g3 = !/^(K|G?[12])$/.test(G), addW = g3 ? `${f.a} × 1 part` : `add ${f.a} parts`;
     const halve2 = f.b === 4 && unit && /find-a-quarter/.test(lid) && /halve,? then halve|halve (it )?(again|twice)|half again/i.test(t + ' ' + cardTx);   // "Halve, then halve again"
-    const make = [];
+    const make = [], tq = (b, o) => () => fsTray(b, Object.assign({ full: () => FS_ONES(N / b), on: () => N / b, pile: FS_ONES(N).map(q => Object.assign(q, { gone: true })), lab: () => '' }, o)), all0 = { on: () => 0, pile: FS_ONES(N) }, qm = { ring: f.a, lab: k => k < f.a ? '?' : '' };
     if (halve2 && small) {
-      make.push({ text: `Take ${N} counters. Share them onto 2 plates, 1 at a time.`, pic: () => fsPlates(2, { pile: N }) });
-      make.push({ text: `Now share the counters on each plate onto 2 small plates.` });
-      make.push({ text: `Count the counters on 1 small plate. That is a fourth.` });
+      make.push({ text: `Take ${N} counters. Share them onto 2 plates, 1 at a time.`, pic: tq(2) });
+      make.push({ text: `Now share the counters on each plate onto 2 small plates.`, pic: tq(4) });
+      make.push({ text: `Count the counters on 1 small plate. That is a fourth.`, pic: tq(4, qm) });
     } else if (small) {
-      make.push({ text: `Take ${N} counters. Get ${f.b} plates: 1 plate for each ${FS_NAME[f.b][0]}.`, pic: () => fsPlates(f.b, { pile: N }) });
-      make.push({ text: `Share the counters onto the plates, 1 at a time, until none are left.`, pic: () => fsPlates(f.b, { n: 1, pile: N - f.b }) });
-      make.push({ text: unit ? `Count the counters on 1 plate.` : `Ring ${f.a} plates. Count the counters on them.`, pic: unit ? null : () => fsPlates(f.b, { ring: f.a, lab: k => k < f.a ? '?' : '' }) });
+      make.push({ text: `Take ${N} counters. Get ${f.b} plates: 1 plate for each ${FS_NAME[f.b][0]}.`, pic: tq(f.b, all0) });
+      make.push({ text: `Share the counters onto the plates, 1 at a time, until none are left.`, pic: tq(f.b) });
+      make.push({ text: unit ? `Count the counters on 1 plate.` : `Ring ${f.a} plates. Count the counters on them.`, pic: tq(f.b, qm) });
     } else if (f.pct) {
-      make.push({ text: `Get ${f.b} cups: each cup is ${f.pct / f.a}%.`, pic: () => fsPlates(f.b, { cup: true, lab: `${f.pct / f.a}%` }) });
-      make.push({ text: `Make ${NN} with place value counters.` });
+      make.push({ text: `Get ${f.b} cups: each cup is ${f.pct / f.a}%.`, pic: () => fsTray(f.b, { cup: true, full: () => fsPV(each), lab: () => `${f.pct / f.a}%` }) });
       make.push(...fsShare(N, f.b, `${f.b} cups`));
-      make.push({ text: unit ? `Count what is in 1 cup.` : `Ring ${f.a} cups. Count what is in them.`, pic: unit ? null : () => fsPlates(f.b, { cup: true, ring: f.a, lab: k => k < f.a ? '?' : '' }) });
+      make.push({ text: unit ? `Count what is in 1 cup.` : `Ring ${f.a} cups. Count what is in them.`, pic: () => fsTray(f.b, { cup: true, full: () => fsPV(each), on: () => fsPV(each), ring: f.a, lab: () => `${f.pct / f.a}%`, foot: (x, y) => fsEq(f, N, null, x, y) }) });
     } else {
       const b10 = /base 10/i.test(t) && N < 100;   // the card says base 10: ten rods and cubes
-      make.push({ text: b10 ? `Make ${NN} with ten rods and cubes. Get ${f.b} plates.` : `Make ${NN} with place value counters. Get ${f.b} plates.`, pic: () => fsPlates(f.b, {}) });
       make.push(...fsShare(N, f.b, `${f.b} plates`, b10));
-      make.push({ text: unit ? `Count what is on 1 plate.` : `Ring ${f.a} plates. Count what is on them.`, pic: unit ? null : () => fsPlates(f.b, { ring: f.a, lab: k => k < f.a ? '?' : '' }) });
+      make.push({ text: unit ? `Count what is on 1 plate.` : `Ring ${f.a} plates. Count what is on them.`, pic: () => fsTray(f.b, { full: () => fsPV(each, b10), on: () => fsPV(each, b10), ring: f.a, lab: k => k < f.a ? '?' : '' }) });
     }
     const see = [];
     if (dots && N <= 40 && !halve2) {   // K-G1: dots shared into drawn circles (the cards' equal groups)
-      see.push({ text: `Draw ${N} dots. Draw ${f.b} circles.`, pic: () => fsDots(N, f.b, {}) });
-      see.push({ text: unit ? `Share the dots into the circles, 1 at a time. Count the dots in 1 circle.` : `Share the dots into the circles, 1 at a time. Ring ${f.a} circles. Count their dots.`, pic: () => fsDots(N, f.b, { deal: true, ring: unit ? 0 : f.a }) });
+      see.push({ text: `Draw ${N} dots. Draw ${f.b} circles.`, pic: tq(f.b, all0) });
+      see.push({ text: unit ? `Share the dots into the circles, 1 at a time. Count the dots in 1 circle.` : `Share the dots into the circles, 1 at a time. Ring ${f.a} circles. Count their dots.`, pic: tq(f.b, qm) });
     } else if (halve2) {
       see.push({ text: `Draw a bar for ${NN}. Draw a line in the middle: 2 halves.`, pic: () => fsBar(2, { top: NN }) });
       see.push({ text: `Draw a line in each half. How many in 1 small part?`, pic: () => fsBar(4, { top: NN, shade: 1, in: k => k ? '' : '?' }) });
     } else {
-      see.push({ text: `Draw a bar for ${NN}. Split it into ${f.b} equal parts.`, pic: () => fsBar(f.b, { top: NN, under: partW }) });
+      const cn = /^(K|G?[12])$/.test(G) && !f.pct && N <= 40 && each <= 10, cb = s => () => fsB({ b: f.b, a: f.a, N, each, f, cnt: true, pile: true }, Object.assign({ nb: f.b, top: NN }, s), fsTour()), pb = (s, p) => cn ? cb(s) : p;
+      see.push({ text: `Draw a bar for ${NN}. Split it into ${f.b} equal parts.`, pic: pb({}, () => fsBar(f.b, { top: NN, under: partW })) });
       const dv = low ? `Share ${NN} into ${f.b} equal parts. How many in 1 part?` : `Find ${NN} ÷ ${f.b}.`;
-      if (unit) see.push({ text: `${cap(fp)} is 1 part. ${dv}`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: 1, in: k => k ? '' : '?' }) });
-      else see.push({ text: `${low ? `Find 1 part: share ${NN} into ${f.b} equal parts.` : `Find 1 part: ${NN} ÷ ${f.b}.`} ${cap(fp)} is ${f.a} parts: ${addW}.`, pic: () => fsBar(f.b, { top: NN, under: partW, shade: f.a, over: '?', in: k => k ? '' : '?' }) });
+      if (unit) see.push({ text: `${cap(fp)} is 1 part. ${dv}`, pic: pb({ fill: f.b, shade: 1 }, () => fsBar(f.b, { top: NN, under: partW, shade: 1, in: k => k ? '' : '?' })) });
+      else see.push({ text: `${low ? `Find 1 part: share ${NN} into ${f.b} equal parts.` : `Find 1 part: ${NN} ÷ ${f.b}.`} ${cap(fp)} is ${f.a} parts: ${addW}.`, pic: pb({ fill: f.b, shade: f.a }, () => fsBar(f.b, { top: NN, under: partW, shade: f.a, over: '?', in: k => k ? '' : '?' })) });
     }
     if (quick) { const k2 = /^(K|G?[12])$/.test(G);
       const qt = k2 ? (unit ? `Share ${NN} into ${f.b} equal parts. How many in 1 part?` : `Share ${NN} into ${f.b} equal parts. How many in ${f.a} parts?`)
         : `Draw a bar for ${NN} in ${f.b} equal parts. ${cap(fp)} is ${unit ? '1 part' : `${f.a} parts`}. Find ${NN} ÷ ${f.b}${unit ? '' : ' first'}.`;
-      return out([], [{ text: qt, pic: see[1].pic }]); }
-    return out(make, see);
+      return out([], [{ text: qt, pic: see[1].pic }], { N, each }); }
+    return out(make, see, { N, each });
   } });
   /* ---------------------------------------------------------------- count-money: count and make amounts of money (K-G5)
      Qatari riyals: notes QR 1, 5, 10, 50, 100, 200, 500; coins 1, 5, 10, 25, 50 dh (100 dh = QR 1). The words say
