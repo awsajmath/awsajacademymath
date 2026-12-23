@@ -272,8 +272,6 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .ctl{border:2px solid #5A5048;background:#36302B;color:#F6EEDC}
 :host([data-look=dark]) .nf .ctl small{color:#D2C7B4}
 :host([data-look=dark]) .nf .ctl.now{border-color:#A39887;color:#1A1614}
-:host([data-look=dark]) .nf .ctl.todo{color:#D2C7B4}
-:host([data-look=dark]) .nf .ctl.cr b{color:#D2C7B4}
 :host([data-look=dark]) .nf .ctl.cr.on b{color:#FF8A80}
 :host([data-look=dark]) .nf .ctl.cr.now{background:#3A2F14}
 :host([data-look=dark]) .nf .cbig{color:#8FB8F0}
