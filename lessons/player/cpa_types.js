@@ -15227,6 +15227,9 @@
     s += txt(x0 - 26, r1 + 124, '−', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
     return svg(W, H, s);
   }
+  // Write it in columns: the column drawing of the Steps (probsteps.js drawColumn), planned from the written steps, so each sum lights its own
+  // column and writes its own digit; the card's own empty column steps aside
+  const csWrite = (a, b, op) => { const p = { a, b, op, r: op === '+' ? a + b : op === '-' ? a - b : a * b }; return (said, now, z) => { const S = window.AwsajSteps; return (S && S._col && S._col(p, z.all, z.k)) || ''; }; };
   T.push({ id: 'column-subtract', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
@@ -15290,7 +15293,8 @@
       else { const cc = cnt.slice(); make.push({ text: `${first}Take away ${pw(k, c.m)}.`, pic: () => pvPic(cc, { gone: { k, m: c.m } }) }); }
       cnt[k] -= c.m; });
     const rest = busy.filter(c => !detail.includes(c));
-    if (rest.length) make.push({ text: `Do the ${andL(rest.map(c => PLC[c.k]))} the same way.${rest.some(c => c.chain.length) ? ' Exchange first when there are not enough.' : ''}` });
+    if (rest.length) { rest.forEach(c => { c.chain.forEach(g => { cnt[g] -= 1; cnt[g - 1] += 10; }); cnt[c.k] -= c.m; });   // the counters left when every column is done
+      make.push({ text: `Do the ${andL(rest.map(c => PLC[c.k]))} the same way.${rest.some(c => c.chain.length) ? ' Exchange first when there are not enough.' : ''}`, pic: () => pvPic(cnt.slice()) }); }
     // See it
     const exSay = c => { const k = c.k, x = exW(c), af = c.after, ks = [...c.chain, k];
       const lead = `${cap(PLC[k])}: ${c.top} is less than ${c.m}${x.none.length ? `, and there are no ${orL(x.none)}` : ''}.`;
@@ -15306,9 +15310,9 @@
     see.push({ text: `So take away in each column: ${andL(fin)}. Write the answer in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) });
     if (quick) { const c0 = exs[0], x = exW(c0);
       const s0 = `In the ${PLC[c0.k]}, ${c0.top} is less than ${c0.m}${x.none.length ? ` and there are no ${orL(x.none)}` : ''}, so ${x.links.join(', then ')}.`;
-      return { type: 'column-subtract', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) }] };
+      return cuMark({ type: 'column-subtract', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) }] }, csWrite(e.a, e.b, '-'));
     }
-    return { type: 'column-subtract', kind, make, see };
+    return cuMark({ type: 'column-subtract', kind, make, see }, csWrite(e.a, e.b, '-'));
   } });
 
   /* ---------------------------------------------------------------- add-2-digit-exchange: add within 1,000 with an exchange across 10 or 100 (G1-G5)
@@ -15365,6 +15369,34 @@
       v = b; });
     s += `<line x1="${X(a)}" x2="${X(a)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(X(a), Y + 38, fmt(a), RED, 22);
     return svg(W, 244, s);
+  }
+  // Write it on the number line: a jump and where it lands come with the step that says them ("536 + 4 = 540.")
+  function adeLineW(a, hops, said, last) {
+    const S = said.replace(/[\u00a0\u202f]/g, ' '), tot = hops[0] + hops[1], ends = [a + hops[0], a + tot], W = 620, x0 = 70, x1 = W - 90, X = v => x0 + (v - a) / tot * (x1 - x0), Y = 160, bw = v => Math.max(44, fmt(v).length * 20 + 20), gap = X(ends[1]) - X(ends[0]), push = Math.max(0, (bw(ends[1]) + 8 - gap) / 2), num = (v, st) => box(X(v) + (v === ends[1] ? push : v === ends[0] ? -push : 0), Y + 38, fmt(v), st, 22);
+    const did = i => new RegExp(`(?<!\\d)${i ? ends[0] : a} \\+ ${hops[i]} = ${ends[i]}(?!\\d)`).test(S), named = new RegExp(`(?<!\\d)${ends[0]}(?!\\d)`).test(S);
+    let s = defs + `<path d="M${x0 - 44} ${Y}H${x1 + 44}M${x0 - 44} ${Y}l10 -8M${x0 - 44} ${Y}l10 8M${x1 + 44} ${Y}l-10 -8M${x1 + 44} ${Y}l-10 8" fill="none" stroke="${INK}" stroke-width="3"/><line x1="${X(a)}" x2="${X(a)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + num(a, RED);
+    if (named) s += `<line x1="${X(ends[0])}" x2="${X(ends[0])}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>` + num(ends[0], INK);
+    if (new RegExp(`(?<!\\d)${tot} is ${hops[0]} and ${hops[1]}(?!\\d)`).test(S)) s += txt(W / 2, 16, `${tot} = ${hops[0]} + ${hops[1]}`, { size: 22, w: 800, fill: INK });   // "9 is 7 and 2, so 2 is left."
+    hops.forEach((h, i) => { if (!(did(i) || last)) return; const xa = X(i ? ends[0] : a), xb = X(ends[i]), mx = (xa + xb) / 2, ht = 30 + Math.min(60, (xb - xa) * .35), lab = `+${h}`, lw = lab.length * 11 + 18;
+      s += `<path d="M${xa} ${Y - 6}Q${mx} ${Y - 6 - ht * 2} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/><rect x="${mx - lw / 2}" y="${Y - 6 - ht - 28}" width="${lw}" height="26" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 6 - ht - 15, lab, { size: 17, fill: '#6E4300' });
+      if (i) s += `<line x1="${xb}" x2="${xb}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.4"/>` + num(ends[1], last ? BLUE : INK); });
+    return svg(W, 232, s);
+  }
+  // Write it for 3 or 4 numbers: the 10 in the ones ringed, the ones and the tens on their own rows, then the total
+  function adeManyW(vs, said, now, last) {
+    const cw = 74, x0 = 64, rh = 48, hd = 12, r0 = 58, ln = r0 + vs.length * rh + 4, W = x0 + 2 * cw + 100, N = now.replace(/[\u00a0\u202f]/g, ' '), S = said.replace(/[\u00a0\u202f]/g, ' '), oS = vs.reduce((p, v) => p + v % 10, 0), tS = vs.reduce((p, v) => p + v - v % 10, 0);
+    const hasO = last || new RegExp(`\\+ \\d+ = ${oS}(?!\\d)`).test(S), hasT = last || new RegExp(`(?:=|tens =) ${tS}(?!\\d)`).test(S), m = /(\d) (?:and|\+) (\d) (?:make|=) 10\b/.exec(N), hi = last ? -1 : /\btens\b/i.test(N) ? 1 : /\bones\b/i.test(N) && /\d \+|\band \d/.test(N) ? 0 : -1;
+    const cx = k => x0 + (1 - k) * cw + cw / 2, y2 = i => ln + 10 + i * rh, H = y2(2) + 66; let s = '';
+    [1, 0].forEach(k => { const x = cx(k) - cw / 2; s += `<rect x="${x}" y="${hd}" width="${cw}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(cx(k), hd + 20, PHD[k], { size: 22, fill: PCOL[k] }) + `<rect x="${x}" y="${hd + 38}" width="${cw}" height="${ln - hd - 42}" fill="${hi === k ? '#FFF3C4' : '#fff'}" stroke="${hi === k ? GOLD : INK}" stroke-width="${hi === k ? 4 : 2}"/>`; });
+    const ring = new Set(); if (m && hi === 0) [+m[1], +m[2]].forEach(q => { const i = vs.findIndex((v, j) => v % 10 === q && !ring.has(j)); if (i >= 0) ring.add(i); });
+    vs.forEach((v, i) => { const y = r0 + i * rh + 22; s += txt(cx(1), y, Math.floor(v / 10), { size: 34, w: 800, fill: ADE_COL[i] }) + txt(cx(0), y, v % 10, { size: 34, w: 800, fill: ADE_COL[i] }); if (ring.has(i)) s += `<circle cx="${cx(0)}" cy="${y - 1}" r="20" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`; });
+    s += txt(x0 - 26, r0 + (vs.length - 1) * rh + 22, '+', { size: 36, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + 2 * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
+    const num = (v, y, c) => txt(String(v).split('').map((q, i, d) => cx(d.length - 1 - i)).join(' '), y, v, { size: 34, w: 800, fill: c });   // one text, a digit in each column: the ? of a question replaces the whole number
+    if (hasO) s += num(oS, y2(0) + 22, INK) + txt(x0 + 2 * cw + 14, y2(0) + 22, 'ones', { size: 20, w: 600, anchor: 'start', fill: MUTE });
+    if (hasT) s += num(tS, y2(1) + 22, INK) + txt(x0 + 2 * cw + 14, y2(1) + 22, 'tens', { size: 20, w: 600, anchor: 'start', fill: MUTE });
+    s += `<line x1="${x0 - 46}" x2="${x0 + 2 * cw}" y1="${y2(2)}" y2="${y2(2)}" stroke="${INK}" stroke-width="4"/>`;
+    if (last) s += num(oS + tS, y2(2) + 34, BLUE) + `<rect x="${x0 + 4}" y="${y2(2) + 8}" width="${2 * cw - 8}" height="50" rx="8" fill="none" stroke="${BLUE}" stroke-width="3.5"/>`;
+    return svg(W, H, s);
   }
   const ADE_TAG = /^(Add|Addition|Add in columns|Add 2-digit numbers|Add with an exchange|Column addition)$/;
   T.push({ id: 'add-2-digit-exchange', match(t, ctx) {
@@ -15426,7 +15458,7 @@
       make.push({ text: `There are 10 or more ${PC[k]}. Ring 10 ${PC[k]}. Exchange them for 1 ${P1[k + 1]}.`, pic: () => pvPic(c, { blocks, ring: k }) });
       cnt[k] -= 10; cnt[k + 1] += 1;
     }
-    make.push({ text: `Count what is in each column.` });
+    make.push({ text: `Count what is in each column.`, pic: () => pvPic(cnt.slice(), { blocks, boxes: true }) });
     // See it
     const pics = o => () => adeChart(e.v, nT, o);
     const exAt = k => cin.slice(1, k + 1).map((c, i) => c ? i + 1 : -1).filter(i => i >= 0);   // exchanged 1s written after doing columns 0..k-1
@@ -15463,15 +15495,17 @@
       for (let k = 0; k < nd - 1; k++) { const kk = k; see.push({ text: colW(kk), pic: pics({ hi: [kk], ex: exAt(kk + 1) }) }); }
       const lw = colW(nd - 1);
       see.push({ text: `So ${lw[0].toLowerCase()}${lw.slice(1)} Write the answer in each column.${then}`, pic: pics({ hi: [nd - 1], ex: exAt(nd - 1), ask: true }) });
-      if (e2) make.push({ text: `Do ${e2.s} the same way.` });
+      if (e2) make.push({ text: `Do ${e2.s} the same way.`, pic: () => { const n2 = ndig(e2.v[0] + e2.v[1]), q = Array.from({ length: n2 }, (_, k) => dgt(e2.v[0], n2)[k] + dgt(e2.v[1], n2)[k]); return pvPic(q, { blocks, ring: q.findIndex(z => z > 9) }); } });
     }
+    const jumps = !lineW ? null : kind === 'line-ones' ? [10 - a % 10, b - (10 - a % 10)] : [Math.floor(b / 10) * 10, b % 10];
+    const W = jumps ? (said, now, z) => adeLineW(a, jumps, said, z.last) : many ? (said, now, z) => adeManyW(e.v, said, now, z.last) : (w0 => (said, now, z) => w0(said, now, z) || adeChart(e.v, nT, {}))(csWrite(a, b, '+'));
     if (quick) {
       if (kind.startsWith('column')) { const order = Array.from({ length: Math.max(...e.v.map(ndig)) }, (_, k) => PLC[k]);
-        return { type: 'add-2-digit-exchange', kind, make: [], see: [{ text: `Write the numbers in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column.`, pic: pics({ ask: true }) }] }; }
+        return cuMark({ type: 'add-2-digit-exchange', kind, make: [], see: [{ text: `Write the numbers in columns, ones under ones. Add the ${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}. When a column makes 10 or more, exchange 10 for 1 in the next column.`, pic: pics({ ask: true }) }] }, W); }
       const ls = see[see.length - 1], lt = ls.text.replace(/^So (.)/, (m, c) => c.toUpperCase());
-      return { type: 'add-2-digit-exchange', kind, make: [], see: [{ text: lt, pic: ls.pic }] };
+      return cuMark({ type: 'add-2-digit-exchange', kind, make: [], see: [{ text: lt, pic: ls.pic }] }, W);
     }
-    return { type: 'add-2-digit-exchange', kind, make, see };
+    return cuMark({ type: 'add-2-digit-exchange', kind, make, see }, W);
   } });
 
   /* ---------------------------------------------------------------- multiply-by-1-digit: a 2- to 4-digit number times 2 to 9 (G2-G5)
@@ -15494,6 +15528,50 @@
   const mbCoin = (x, y, k, r) => { const lab = P10_V(k), fs = lab.length <= 1 ? 11 : lab.length <= 2 ? 10 : lab.length <= 3 ? 8 : 6.5;
     return `<circle cx="${x}" cy="${y}" r="${r}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.1"/>` + txt(x, y + 1, lab, { size: fs, fill: '#fff' }); };
   // n rows of A on a place value mat: counters (or o.blocks: ten rods and cubes), up to 5 in a line; o.ring: a column in gold
+  // the rows pushed together (Make it): each place is still in its rows, or in one pile (every full 10 ringed), or done (what is left after the
+  // exchange); o.at: the place being worked on; o.piled: its pile is not exchanged yet; o.count: a box to fill under every place
+  function mbPool(A, n, o) {
+    const d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), v = [], up = [0]; for (let k = 0; k <= hi; k++) { v[k] = (+d[k] || 0) * n + up[k]; up[k + 1] = Math.floor(v[k] / 10); }
+    const top = up[hi + 1] ? hi + 1 : hi, cols = []; for (let k = top; k >= 0; k--) cols.push(k); v[hi + 1] = up[hi + 1];
+    const r = 10, g = 22, CW = 5 * g + 14, LW = fmt(A).length * 13 + 24, head = 32, Y0 = 12, lines = Math.max(1, ...Object.values(d).map(q => Math.ceil((+q || 0) / 5))), RH = o.blocks ? 64 : lines * g + 12;
+    const state = k => k > hi ? (o.at > hi || (o.at === hi && !o.piled) ? 'done' : 'none') : k < o.at || (k === o.at && !o.piled) ? 'done' : k === o.at ? 'pile' : 'rows', cnt = k => state(k) === 'pile' ? v[k] : k > hi ? v[k] : v[k] % 10;
+    const rod = k => o.blocks && k === 1, tenH = k => rod(k) ? 58 : 2 * g + 8, needH = k => state(k) === 'rows' ? n * RH + (up[k] && k === o.at + (o.piled ? 0 : 1) ? (rod(k) ? 58 : g * Math.ceil(up[k] / 5) + 8) : 0) : Math.ceil(cnt(k) / 10) * tenH(k) + 8;
+    const BH = Math.max(cols.some(k => state(k) === 'rows') ? n * RH : 96, ...cols.filter(k => state(k) !== 'none').map(needH)), W = LW + cols.length * CW + 12, H = Y0 + head + BH + (o.count ? 62 : 14); let s = '';
+    const one = (k, x, y, gold) => rod(k) ? `<rect x="${x}" y="${y}" width="9" height="50" fill="${gold ? '#FFE08A' : '#F2C300'}" stroke="${gold ? GOLD : INK}" stroke-width="${gold ? 2.4 : 1.2}"/>` + Array.from({ length: 9 }, (_, q) => `<line x1="${x}" x2="${x + 9}" y1="${y + (q + 1) * 5}" y2="${y + (q + 1) * 5}" stroke="${INK}" stroke-width=".6"/>`).join('')
+      : o.blocks ? `<rect x="${x + 2}" y="${y + 2}" width="16" height="16" fill="#F2C300" stroke="${INK}" stroke-width="1.2"/>` : mbCoin(x + r, y + r, k, r) + (gold ? `<circle cx="${x + r}" cy="${y + r}" r="${r}" fill="none" stroke="${GOLD}" stroke-width="3"/>` : '');
+    cols.forEach((k, i) => { const x = LW + i * CW, st = state(k), on = k === o.at;
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + head / 2 + 1, o.blocks && k < 2 ? (k ? 'Tens' : 'Ones') : P10_HD[k], { size: 17, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${Y0 + head}" width="${CW}" height="${BH}" fill="${on && o.piled ? '#FFF8DC' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
+      if (o.count) s += `<rect x="${x + CW / 2 - 24}" y="${Y0 + head + BH + 8}" width="48" height="42" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      if (st === 'none') return; const y0 = Y0 + head;
+      if (st === 'rows') { const m = +d[k] || 0;
+        for (let row = 0; row < n; row++) { const y = y0 + row * RH; if (row) s += `<line x1="${x}" x2="${x + CW}" y1="${y}" y2="${y}" stroke="${MUTE}" stroke-width="1.4" stroke-dasharray="5 4"/>`;
+          for (let j = 0; j < m; j++) s += rod(k) ? one(k, x + 8 + j * 11, y + 6) : one(k, x + 7 + (j % 5) * g, y + 6 + Math.floor(j / 5) * g); }
+        if (k === o.at + 1 && !o.piled) for (let j = 0; j < up[k]; j++) s += rod(k) ? one(k, x + 8 + j * 11, y0 + n * RH + 4, true) : one(k, x + 7 + (j % 5) * g, y0 + n * RH + 4 + Math.floor(j / 5) * g, true);
+        return; }
+      const c = cnt(k), gold = k === o.at + 1 && k > hi;
+      for (let j = 0; j < c; j++) { const t = Math.floor(j / 10), q = j % 10, y = y0 + 6 + t * tenH(k); s += rod(k) ? one(k, x + 8 + q * 11, y, gold) : one(k, x + 7 + (q % 5) * g, y + Math.floor(q / 5) * g, gold); }
+      if (st === 'pile') for (let t = 0; t < Math.floor(c / 10); t++) s += `<rect x="${x + 4}" y="${y0 + 3 + t * tenH(k)}" width="${CW - 8}" height="${tenH(k) - 3}" rx="9" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 5"/>`; });
+    if (cols.some(k => state(k) === 'rows')) for (let row = 0; row < n; row++) s += txt(LW - 10, Y0 + head + row * RH + RH / 2 + 1, fmt(A), { size: 18, anchor: 'end', fill: RED });
+    return svg(W, H, s);
+  }
+  // Write it on the grid: each product in its box on the step that works it out, then the total under it
+  function mbGridW(A, n, said, last) {
+    const P = mbParts(A), X0 = 70, Y0 = 50, H = 110, ws = P.map(p => Math.max(130, fmt(p.v).length * 15 + 80)), W = X0 + ws.reduce((a, b) => a + b, 0) + 20, S = said.replace(/[\u00a0\u202f]/g, ' ').replace(/(\d),(?=\d{3})/g, '$1');
+    const has = (x, y, v) => new RegExp(`(?<![\\d.,])(?:${x} × ${y}|${y} × ${x}) = ${v}(?!\\d)`).test(S), r = A * n, tot = last || new RegExp(`\\+ \\d+ = ${r}(?!\\d)`).test(S); let s = txt(X0 - 32, Y0 + H / 2, n, { size: 34, w: 800, fill: BLUE }), x = X0;
+    P.forEach((p, i) => { const w = ws[i], on = last || has(p.v, n, p.v * n);
+      s += txt(x + w / 2, Y0 - 22, fmt(p.v), { size: 26, w: 800, fill: RED }) + `<rect x="${x}" y="${Y0}" width="${w}" height="${H}" fill="${on ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>` + txt(x + w / 2, Y0 + 28, `${fmt(p.v)} × ${n}`, { size: 18, w: 600, fill: MUTE });
+      if (on) s += txt(x + w / 2, Y0 + 72, fmt(p.v * n), { size: 32, w: 800, fill: INK }); x += w; });
+    const L = P.map(p => fmt(p.v * n)).join(' + ');
+    if (tot) s += txt(W / 2 + 20, Y0 + H + 34, L + ' =', { size: 24, w: 700, anchor: 'end', fill: INK }) + txt(W / 2 + 30, Y0 + H + 34, fmt(r), { size: last ? 30 : 26, w: 800, anchor: 'start', fill: last ? BLUE : INK });
+    return svg(W, Y0 + H + 58, s);
+  }
+  // the story's sum on its own, before the grid or the columns are written
+  const mbSum = (A, n, whole) => whole ? svg(330, 218, txt(38, 105, n, { size: 34, w: 800, fill: BLUE }) + txt(190, 28, fmt(A), { size: 26, w: 800, fill: RED }) + `<rect x="70" y="50" width="240" height="110" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(190, 78, `${fmt(A)} × ${n}`, { size: 18, w: 600, fill: MUTE }))
+    : svg(330, 130, txt(165, 66, `${fmt(A)} × ${n}`, { size: 38, w: 800, fill: INK }));
+  const mbWrite = (A, n, grid) => { const col = csWrite(A, n, '*'); return (said, now, z) => {
+    if (!z.k && !z.last && /^(Partition|Write)\b/.test(z.all[1] || '') && !/\b(Partition|Write|under)\b/i.test(z.all[0])) return mbSum(A, n, grid); const all = z.all.join(' ').replace(/[\u00a0\u202f]/g, ' ').replace(/(\d),(?=\d{3})/g, '$1');
+    const ok = mbParts(A).every(p => new RegExp(`(?<![\\d.,])(?:${p.v} × ${n}|${n} × ${p.v}) = ${p.v * n}(?!\\d)`).test(all)); return grid && ok ? mbGridW(A, n, said, z.last) : col(said, now, z) || (grid ? mbGrid(A, n, {}) : mbCols(A, n, {})); }; };
   function mbRows(A, n, o) {
     o = o || {}; const d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), cols = []; for (let k = hi; k >= 0; k--) cols.push(k);
     const r = 10, g = 22, CW = 5 * g + 14, LW = fmt(A).length * 13 + 24, head = 32, Y0 = 12;
@@ -15544,16 +15622,17 @@
     if (o.rows) {
       P.forEach((p, i) => { const on = (o.hi || []).includes(i);
         if (on) s += `<rect x="${x0 - 6}" y="${y - 4}" width="${nc * cw + 124}" height="56" rx="8" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3"/>`;
-        for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 10, y + 2, cw - 20, 44);
+        for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 10, y + 2, cw - 20, 44) + (o.hi || o.ask ? (q => q ? txt(xc(k) + cw / 2, y + 25, q, { size: 30, w: 800, fill: INK }) : '')(String(p.v * n).split('').reverse()[k]) : '');
         s += txt(x0 + nc * cw + 12, y + 25, `${fmt(p.v)} × ${n}`, { size: 18, w: 700, anchor: 'start', fill: INK }); y += 58; });
       s += txt(x0 - 26, y + 22, '+', { size: 34, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + nc * cw}" y1="${y + 50}" y2="${y + 50}" stroke="${INK}" stroke-width="4"/>`; y += 60;
       for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 8, y, cw - 16, 50, o.ask);
       y += 60;
     } else {
-      for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 8, y, cw - 16, 50, o.ask);
+      for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 8, y, cw - 16, 50, o.ask && !(o.ones && !k));
       y += 58; for (let k = nc - 1; k >= 1; k--) s += `<rect x="${xc(k) + cw / 2 - 12}" y="${y}" width="24" height="24" rx="4" fill="#fff" stroke="${MUTE}" stroke-width="1.6" stroke-dasharray="4 3"/>`;
       y += 34;
     }
+    if (o.ones && !o.rows) { const v = +s0[nd - 1] * n; s += txt(xc(0) + cw / 2, ln + 36, v % 10, { size: 34, w: 800, fill: INK }); if (v > 9) s += txt(xc(1) + cw / 2, ln + 81, Math.floor(v / 10), { size: 18, w: 800, fill: '#6E4300' }); }
     if (o.ring != null) s += `<rect x="${xc(o.ring) + 3}" y="${hd - 6}" width="${cw - 6}" height="${y - hd}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
     return svg(W, y + 6, s);
   }
@@ -15651,29 +15730,33 @@
     // Make it
     const make = [{ text: `Make ${As} with ${tool}: ${partsW}.`, pic: () => mbRows(A, 1, { blocks }) },
       { text: `Make ${n} rows of ${As}, all the same. That is ${As} × ${n}.`, pic: () => mbRows(A, n, { blocks }) },
-      { text: +D[0] === 0 ? `Start with the ones. There are no ones.` : `Push the ones together and count them. ${exch[0] ? `There are 10 or more: exchange each 10 ${blocks ? 'cubes for 1 ten rod' : 'ones for 1 ten'}. Put ${blocks ? 'it' : 'the ten'} in the tens.` : 'There are fewer than 10 ones: no exchange.'}`, pic: () => mbRows(A, n, { blocks, ring: 0 }) },
-      { text: `Do the same in the ${cmdList(placesUp)}. Exchange when there are 10 or more. Count what is in each place.${then}` }];
+      { text: +D[0] === 0 ? `Start with the ones. There are no ones.` : `Push the ones together and count them. ${exch[0] ? `There are 10 or more: exchange each 10 ${blocks ? 'cubes for 1 ten rod' : 'ones for 1 ten'}. Put ${blocks ? 'it' : 'the ten'} in the tens.` : 'There are fewer than 10 ones: no exchange.'}`, pic: () => mbRows(A, n, { blocks, ring: 0 }) }];
+    if (+D[0]) { const m = make[2], z = m.text.indexOf(' exchange each');   // the pile first, then its exchange, a place at a time
+      m.pic = () => mbPool(A, n, { blocks, at: 0, piled: true });
+      if (z > 0 && exch[0]) { make.push({ text: `E${m.text.slice(z + 2)}`, pic: () => mbPool(A, n, { blocks, at: 0 }) }); m.text = `${m.text.slice(0, z - 1)}.`; } }
+    placesUp.forEach((pl, i) => { const k = i + 1; make.push({ text: `Do the same in the ${pl}. ${exch[k] ? `There are 10 or more: exchange${i ? '' : ` each 10 for 1 ${P10_W[k + 1][0]}`}.` : 'There are fewer than 10: no exchange.'}`, pic: () => mbPool(A, n, { blocks, at: k, piled: true }) }); });
+    make.push({ text: `Count what is in each place.${then}`, pic: () => mbPool(A, n, { blocks, at: hiK + 1, count: true }) });
     // See it
     let see;
     const sumP = P.map(p => fmt(p.v)).join(' + ');
     if (kind.endsWith('grid')) {
       see = [{ text: `${story}Partition ${As}: ${sumP}. Draw a grid: ${n} at the side, the parts on top.`, pic: () => mbGrid(A, n, {}) },
         { text: `So multiply each part by ${n}: ${cmdList(P.map(p => `${fmt(p.v)} × ${n}`))}. Add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, ask: true }) }];
-      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Partition ${As}: ${sumP}. Multiply each part by ${n}. Add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, ask: true }) }] };
+      if (quick) return cuMark({ type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Partition ${As}: ${sumP}. Multiply each part by ${n}. Add the parts.${then}`, pic: () => mbGrid(A, n, { ex: true, ask: true }) }] }, mbWrite(A, n, kind.endsWith('grid')));
     } else if (kind.endsWith('columns')) {
       const up = P.slice().reverse();
       see = [{ text: `${story}Write ${As} with ${n} under the ones. Line up the digits.`, pic: () => mbCols(A, n, { rows: true }) },
         { text: `Multiply each part by ${n}, from the ones: ${cmdList(up.map(p => `${fmt(p.v)} × ${n}`))}. Write each answer on its own row.`, pic: () => mbCols(A, n, { rows: true, hi: up.map((_, i) => i) }) },
         { text: `So add the rows. Write the answer.${then}`, pic: () => mbCols(A, n, { rows: true, ask: true }) }];
-      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply each part by ${n}, from the ones. Add the rows.${then}`, pic: () => mbCols(A, n, { rows: true, ask: true }) }] };
+      if (quick) return cuMark({ type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply each part by ${n}, from the ones. Add the rows.${then}`, pic: () => mbCols(A, n, { rows: true, ask: true }) }] }, mbWrite(A, n, kind.endsWith('grid')));
     } else {
       const o0 = +D[0], s1 = o0 === 0 ? `Start with the ones: 0 × ${n}. Write what you get in the ones.` : `Start with the ones: ${o0} × ${n}. ${exch[0] ? 'It is 10 or more: write the ones digit. Exchange the tens: write them small under the tens column.' : 'It is less than 10: write it in the ones.'}`;
       see = [{ text: `${story}Write ${As} with ${n} under the ones. Line up the digits.`, pic: () => mbCols(A, n, {}) },
-        { text: s1, pic: () => mbCols(A, n, { ring: 0 }) },
-        { text: placesUp.length === 1 ? `So multiply the tens. Add any exchanged ten. Write the answer.${then}` : `So multiply the ${cmdList(placesUp)}, one at a time. Add any exchanged digit each time. Write the answer.${then}`, pic: () => mbCols(A, n, { ask: true }) }];
-      if (quick) return { type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply the ones, then the ${cmdList(placesUp)}. Exchange when you get 10 or more.${then}`, pic: () => mbCols(A, n, { ask: true }) }] };
+        { text: s1, pic: () => mbCols(A, n, { ring: 0, ones: true }) },
+        { text: placesUp.length === 1 ? `So multiply the tens. Add any exchanged ten. Write the answer.${then}` : `So multiply the ${cmdList(placesUp)}, one at a time. Add any exchanged digit each time. Write the answer.${then}`, pic: () => mbCols(A, n, { ask: true, ones: true }) }];
+      if (quick) return cuMark({ type: 'multiply-by-1-digit', kind, make: [], see: [{ text: `Write ${As} with ${n} under the ones. Multiply the ones, then the ${cmdList(placesUp)}. Exchange when you get 10 or more.${then}`, pic: () => mbCols(A, n, { ask: true }) }] }, mbWrite(A, n, kind.endsWith('grid')));
     }
-    return { type: 'multiply-by-1-digit', kind, make, see };
+    return cuMark({ type: 'multiply-by-1-digit', kind, make, see }, mbWrite(A, n, kind.endsWith('grid')));
   } });
 
   /* ---------------------------------------------------------------- subtract-2-digit-exchange: subtract within 1,000 with an exchange (G1-G5)
