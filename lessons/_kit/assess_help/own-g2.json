@@ -51118,6 +51118,316 @@
 "why": "The long hand shows 15 minutes, and the short hand has gone past 7."
 }
 },
+"7dd5967a0593": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve two-step word problems identifying both operations</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 310.0 180.0\" width=\"310.0\" height=\"180.0\"><text x=\"4\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\">Step 1</text><g transform=\"translate(82,0) scale(1) translate(-0,-0)\"><rect x=\"4.0\" y=\"4\" width=\"220.0\" height=\"38\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"114.0\" y=\"31.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"4.0\" y=\"42\" width=\"132.0\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"70.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">21</text><rect x=\"136.0\" y=\"42\" width=\"88.0\" height=\"38\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"180.0\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">14</text></g><text x=\"4\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\">Step 2</text><g transform=\"translate(82,96) scale(1) translate(-0,-0)\"><rect x=\"4.0\" y=\"4\" width=\"220.0\" height=\"38\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"></rect><rect x=\"4.0\" y=\"42\" width=\"62.9\" height=\"38\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"35.4\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">10</text><rect x=\"66.9\" y=\"42\" width=\"157.1\" height=\"38\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"145.4\" y=\"69.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></g></svg></div><div class=\"frame\">Step 1:21 + 14 = <span class=\"jbox\" data-an=\"35\"><span class=\"jd\"><span class=\"kd ans\">35</span></span></span><br>Step 2:<span class=\"jbox\" data-an=\"35\"><span class=\"jd\"><span class=\"kd ans\">35</span></span></span> − 10 = <span class=\"jbox\" data-an=\"25\"><span class=\"jd\"><span class=\"kd ans\">25</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 35 · 25</div></section>",
+"card": "<h4>Teaching point</h4><p>The boys and girls together make the whole in the gym. Then 10 leave, so take 10 from that whole.</p><h4>How to do it</h4><ol><li>Step 1: 21 + 14 = 35.</li><li>Step 2: 35 − 10 = 25.</li><li>Why? 35 is the whole in both bars.</li></ol><h4>ELL access</h4><p>Students say: “Boys and girls / make the *whole*. / Then 10 leave. | 21 + 14 = [35]. / [35] − 10 = [25]. / [25] children are left.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 21 for the boys and 14 for the girls.</li><li>Count them all.</li><li>Take away 10 for the children who leave.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Add the parts in the Step 1 bar.</li><li>Write the whole on top of both bars.</li><li>Take away 10 in the Step 2 bar.</li><li>Write what is left in the ? box.</li></ol><h5>Teacher words</h5><p>“First I add. Then I subtract, starting from 35.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [21, 14], &quot;answer&quot;: 35}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 21, &quot;b&quot;: 14, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[21, 35, &quot;+14&quot;], [35, 25, &quot;−10&quot;]]}]\"></div>",
+"l": "g2-solve-two-step-word-problems-identifying-both-operations",
+"q": "youdo-0",
+"write": {
+"answer": "21 + 14 = 35. 35 − 10 = 25 children are left.",
+"goal": "We find: how many children are left in the gym.",
+"keep": [
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Step 1",
+"parts": [
+[
+21,
+"21",
+"b"
+],
+[
+14,
+"14",
+"g"
+]
+],
+"top": "?"
+}
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Step 1",
+"parts": [
+[
+21,
+"21",
+"b"
+],
+[
+14,
+"14",
+"g"
+]
+],
+"top": "?"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"21 + 14 = ?"
+]
+}
+],
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Step 2",
+"parts": [
+[
+10,
+"10",
+"r"
+],
+[
+25,
+"?",
+"y"
+]
+],
+"top": "35"
+}
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Step 2",
+"parts": [
+[
+10,
+"10",
+"r"
+],
+[
+25,
+"?",
+"y"
+]
+],
+"top": "35"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"35 − 10 = ?"
+]
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"lab": "Step 2",
+"parts": [
+[
+10,
+"10",
+"r"
+],
+[
+25,
+"25",
+"y"
+]
+],
+"top": "35"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"21 + 14 = 35",
+"35 − 10 = 25"
+]
+}
+]
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Build 21 for the boys and 14 for the girls.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"b10",
+0,
+2,
+1,
+{
+"lab": "boys"
+}
+],
+[
+"b10",
+0,
+1,
+4,
+{
+"lab": "girls"
+}
+]
+]
+]
+}
+],
+[
+"Push them together. How many children are in the gym?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+1,
+{
+"a": [
+0,
+1,
+4
+],
+"lab": "?"
+}
+]
+]
+}
+],
+[
+"There are 35. Then 10 leave. Take away 1 rod. How many are left?",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+3,
+5,
+{
+"x": [
+0,
+1,
+0
+]
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Step 1 has 2 parts: 21 boys and 14 girls.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+88,
+44,
+216,
+34
+]
+]
+}
+],
+[
+"The top is the whole. Do we add or subtract to find it?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+88,
+6,
+216,
+34
+]
+]
+}
+],
+[
+"We add. The whole is 35. Step 2 starts from 35. Then 10 leave.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+196,
+119,
+"35",
+"b",
+26
+],
+[
+"ring",
+88,
+140,
+60,
+34
+]
+]
+}
+],
+[
+"Now a part is missing. What is left?",
+{
+"k": "own",
+"marks": [
+[
+"t",
+196,
+119,
+"35",
+"b",
+26
+],
+[
+"ring",
+151,
+140,
+153,
+34
+]
+]
+}
+]
+]
+},
+"say": [
+"Step 1: 21 + 14 = 35.",
+"Step 2: 35 − 10 = 25.",
+"25 children are left."
+],
+"steps": [
+"The parts are 21 boys and 14 girls. The whole is missing: add.",
+"Step 1: 21 + 14 = 35.",
+"35 children are in the gym. 10 leave: subtract.",
+"Step 2: 35 − 10 = 25.",
+"So 35 children were in the gym. 25 children are left."
+],
+"why": "Step 1 finds how many children are in the gym. Step 2 takes away the 10 who leave."
+}
+},
 "7e29b0e4906a": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Number line to 100</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★★ What numbers are the arrows pointing to?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 400 142\" width=\"400\" height=\"142\"><line x1=\"18.0\" y1=\"88\" x2=\"382.0\" y2=\"88\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"34.0\" y1=\"75\" x2=\"34.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"67.2\" y1=\"75\" x2=\"67.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"100.4\" y1=\"75\" x2=\"100.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"133.6\" y1=\"75\" x2=\"133.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"166.8\" y1=\"75\" x2=\"166.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"200.0\" y1=\"75\" x2=\"200.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"233.2\" y1=\"75\" x2=\"233.2\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"266.4\" y1=\"75\" x2=\"266.4\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"299.6\" y1=\"75\" x2=\"299.6\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"332.8\" y1=\"75\" x2=\"332.8\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><line x1=\"366.0\" y1=\"75\" x2=\"366.0\" y2=\"101\" stroke=\"#222\" stroke-width=\"2.8\"></line><text x=\"34.0\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"366.0\" y=\"129.1\" font-family=\"Andika, sans-serif\" font-size=\"22\" fill=\"#222\" text-anchor=\"middle\">100</text><line x1=\"100.4\" y1=\"12\" x2=\"100.4\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"></line><polygon points=\"92.4,66 108.4,66 100.4,80\" fill=\"#e07b00\"></polygon><line x1=\"233.2\" y1=\"12\" x2=\"233.2\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"></line><polygon points=\"225.2,66 241.2,66 233.2,80\" fill=\"#e07b00\"></polygon><line x1=\"332.8\" y1=\"12\" x2=\"332.8\" y2=\"72\" stroke=\"#e07b00\" stroke-width=\"3.2\"></line><polygon points=\"324.8,66 340.8,66 332.8,80\" fill=\"#e07b00\"></polygon></svg></div><div class=\"frame\">The arrows point to <span class=\"jbox\" data-an=\"20\"><span class=\"jd\"><span class=\"kd ans\">20</span></span></span>, <span class=\"jbox\" data-an=\"60\"><span class=\"jd\"><span class=\"kd ans\">60</span></span></span> and <span class=\"jbox\" data-an=\"90\"><span class=\"jd\"><span class=\"kd ans\">90</span></span></span>.<br>Each interval is worth <span class=\"jbox\" data-an=\"10\"><span class=\"jd\"><span class=\"kd ans\">10</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 20 · 60 · 90 (each interval is worth 10)</div></section>",
 "card": "<h4>Teaching point</h4><p>Read arrows on marks: each interval is worth 10.</p><h4>How to do it</h4><ol><li>1. Find what each interval is worth. 2. Jump from 0 to the arrow. 3. Write the number.</li></ol><h4>ELL access</h4><p>Students say: “Each *interval* is worth 10. | [20], [60], [90].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a printed 0 to 100 strip cut into 10 equal parts.</li><li>Share 10 ten rods onto the 10 parts.</li><li>Count what is on one part.</li><li>Count up from 0 by that much to each arrow.</li></ol><h5>Visual</h5><ol><li>Point to 0 and 100 on the slide line.</li><li>Draw a jump over each interval.</li><li>Work out what each jump is worth.</li><li>Count up from 0 to each arrow.</li></ol><h5>Teacher words</h5><p>“10 equal intervals share 100. Each interval is worth 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 100], &quot;marks&quot;: [20, 60, 90]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;ask&quot;: [2, 6, 9]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 100, &quot;groups&quot;: 10, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 10}]\"></div>",

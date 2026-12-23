@@ -22164,6 +22164,195 @@
 "why": "85 groups with 1 in each group make 85. This is the identity property."
 }
 },
+"5e3047867607": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Fractions on a number line</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ How many equal intervals from 0 to 1? What is each interval?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 388 131\" width=\"388\" height=\"131\"><rect x=\"0\" y=\"0\" width=\"78\" height=\"78\" fill=\"white\" stroke=\"white\" stroke-width=\"0\"></rect><line x1=\"22\" y1=\"34\" x2=\"366\" y2=\"34\" stroke=\"#222\" stroke-width=\"3.2\"></line><line x1=\"34.0\" y1=\"17\" x2=\"34.0\" y2=\"51\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"34.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"114.0\" y1=\"22\" x2=\"114.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"194.0\" y1=\"22\" x2=\"194.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"274.0\" y1=\"22\" x2=\"274.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"354.0\" y1=\"17\" x2=\"354.0\" y2=\"51\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"354.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text></svg><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 344 88\" width=\"344\" height=\"88\"><text x=\"143.0\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Each interval is</text><line x1=\"290.0\" y1=\"43.0\" x2=\"336.0\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"></line><rect x=\"294.25\" y=\"6.5\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"></rect><rect x=\"294.25\" y=\"48.0\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"></rect></svg></div><div class=\"frame\">There are <span class=\"jbox\" data-an=\"\"><span class=\"jd\"><span class=\"kd ans\"></span></span></span> equal intervals.</div><div class=\"answer\" hidden=\"\">Answer: 4 equal intervals. Each interval is 1/4.</div></section>",
+"card": "<h4>Teaching point</h4><p>4 equal intervals: each interval is 1/4.</p><h4>How to do it</h4><ol><li>Find 0 and 1.</li><li>Jump the intervals. Count: 4.</li><li>Write 4.</li><li>Each interval is 1 fourth. Write 1/4.</li></ol><h4>ELL access</h4><p>Students say: “I count / the *intervals* / from 0 to 1. | There are [4] equal intervals. / Each interval is [1 fourth].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Lay a paper strip along the line from 0 to 1.</li><li>Mark each line on the strip.</li><li>Jump a counter along each part from 0 to 1.</li><li>Count the jumps.</li></ol><h5>Visual</h5><ol><li>Point to the line from 0 to 1.</li><li>Touch each interval and count.</li><li>Write the fraction for 1 interval.</li></ol><h5>Teacher words</h5><p>“4 jumps from 0 to 1: fourths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 4, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0.0, 0.25, &quot;1&quot;], [0.25, 0.5, &quot;2&quot;], [0.5, 0.75, &quot;3&quot;], [0.75, 1.0, &quot;4&quot;]]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;&quot;, &quot;cols&quot;: [&quot;Answer&quot;], &quot;rows&quot;: [&quot;intervals&quot;, &quot;each one&quot;], &quot;data&quot;: [[&quot;?&quot;], [&quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Question&quot;, &quot;Answer&quot;], &quot;rows&quot;: [[&quot;How many equal intervals?&quot;, &quot;4@1&quot;], [&quot;What is each interval?&quot;, &quot;1/4@2&quot;]], &quot;hl&quot;: [0, 0, 1], &quot;say&quot;: [&quot;Look at the line from {0 to 1}. Count the intervals, not the marks.&quot;, &quot;There are |4| equal intervals.&quot;, &quot;They make 1 whole. Each interval is [1/4]. // 1 whole is split into 4 equal parts. // Each interval is *1 fourth*.&quot;], &quot;eq&quot;: [&quot;Each interval is&quot;, &quot;1/4&quot;]}}]\"></div>",
+"l": "g3-fractions-on-a-number-line",
+"q": "youdo-0",
+"write": {
+"answer": "There are 4 equal intervals. Each interval is 1/4.",
+"goal": "We find: how many equal intervals, and what each one is.",
+"pic": {
+"first": true,
+"make": [
+[
+"Cut a paper strip as long as the line from 0 to 1.",
+{
+"items": [
+[
+0,
+1,
+"0 to 1"
+]
+],
+"k": "frac"
+}
+],
+[
+"Mark each line on the strip. How many equal parts are there?",
+{
+"items": [
+[
+0,
+4,
+"0 to 1"
+]
+],
+"k": "frac"
+}
+],
+[
+"Color 1 part. What fraction of the strip is it?",
+{
+"items": [
+[
+1,
+4,
+"?"
+]
+],
+"k": "frac"
+}
+]
+],
+"see": [
+[
+"Find 0 and 1. Look at the spaces between the marks.",
+{
+"crop": [
+0,
+-34,
+388,
+140
+],
+"k": "own",
+"marks": [
+[
+"ring",
+16,
+60,
+36,
+38
+],
+[
+"ring",
+336,
+60,
+36,
+38
+]
+]
+}
+],
+[
+"Jump from mark to mark, from 0 to 1. Count the jumps.",
+{
+"crop": [
+0,
+-34,
+388,
+140
+],
+"k": "own",
+"marks": [
+[
+"path",
+"M34.0,14 Q74.0,-22 114.0,14",
+"o"
+],
+[
+"t",
+74.0,
+-16,
+"1",
+"r",
+20
+],
+[
+"path",
+"M114.0,14 Q154.0,-22 194.0,14",
+"o"
+],
+[
+"t",
+154.0,
+-16,
+"2",
+"r",
+20
+],
+[
+"path",
+"M194.0,14 Q234.0,-22 274.0,14",
+"o"
+],
+[
+"t",
+234.0,
+-16,
+"3",
+"r",
+20
+],
+[
+"path",
+"M274.0,14 Q314.0,-22 354.0,14",
+"o"
+],
+[
+"t",
+314.0,
+-16,
+"?",
+"r",
+20
+]
+]
+}
+],
+[
+"All the jumps are the same size. They make 1 whole. What fraction is 1 jump?",
+{
+"crop": [
+0,
+-34,
+388,
+140
+],
+"k": "own",
+"marks": [
+[
+"path",
+"M34.0,14 Q74.0,-22 114.0,14",
+"o"
+],
+[
+"t",
+74.0,
+-16,
+"?",
+"r",
+20
+]
+]
+}
+]
+]
+},
+"say": [
+"I count the intervals.",
+"There are 4 equal intervals.",
+"Each interval is 1/4."
+],
+"steps": [
+"Find 0 and 1 on the line.",
+"Count the intervals, not the marks: 1, 2, 3, 4.",
+"4 equal intervals make 1 whole. || Each one is 1 of 4 equal parts.",
+"So there are 4 equal intervals. Each interval is 1/4."
+],
+"why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth."
+}
+},
 "5e5fc0d77a10": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Fractions on a number line</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ How many equal intervals from 0 to 1? What is each interval?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 388 131\" width=\"388\" height=\"131\"><rect x=\"0\" y=\"0\" width=\"78\" height=\"78\" fill=\"white\" stroke=\"white\" stroke-width=\"0\"></rect><line x1=\"22\" y1=\"34\" x2=\"366\" y2=\"34\" stroke=\"#222\" stroke-width=\"3.2\"></line><line x1=\"34.0\" y1=\"17\" x2=\"34.0\" y2=\"51\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"34.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"114.0\" y1=\"22\" x2=\"114.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"194.0\" y1=\"22\" x2=\"194.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"274.0\" y1=\"22\" x2=\"274.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.4\"></line><line x1=\"354.0\" y1=\"17\" x2=\"354.0\" y2=\"51\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"354.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text></svg><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 344 88\" width=\"344\" height=\"88\"><text x=\"143.0\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Each interval is</text><line x1=\"290.0\" y1=\"43.0\" x2=\"336.0\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"></line><rect x=\"294.25\" y=\"6.5\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"></rect><rect x=\"294.25\" y=\"48.0\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"></rect></svg></div><div class=\"frame\">There are <span class=\"jbox\" data-an=\"\"><span class=\"jd\"><span class=\"kd ans\"></span></span></span> equal intervals.</div><div class=\"answer\" hidden=\"\">Answer: 4 equal intervals. Each interval is 1/4.</div></section>",
 "card": "<h4>Teaching point</h4><p>4 equal intervals: each interval is 1/4.</p><h4>How to do it</h4><ol><li>Find 0 and 1.</li><li>Jump the intervals. Count: 4.</li><li>Write 4.</li><li>Each interval is 1 fourth. Write 1/4.</li></ol><h4>ELL access</h4><p>Students say: “I count / the *intervals* / from 0 to 1. | There are [4] equal intervals. / Each interval is [1 fourth].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Lay a paper strip along the line from 0 to 1.</li><li>Mark each line on the strip.</li><li>Jump a counter along each part from 0 to 1.</li><li>Count the jumps.</li></ol><h5>Visual</h5><ol><li>Point to the line from 0 to 1.</li><li>Touch each interval and count.</li><li>Write the fraction for 1 interval.</li></ol><h5>Teacher words</h5><p>“4 jumps from 0 to 1: fourths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 4, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0.0, 0.25, &quot;1&quot;], [0.25, 0.5, &quot;2&quot;], [0.5, 0.75, &quot;3&quot;], [0.75, 1.0, &quot;4&quot;]]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;&quot;, &quot;cols&quot;: [&quot;Answer&quot;], &quot;rows&quot;: [&quot;intervals&quot;, &quot;each one&quot;], &quot;data&quot;: [[&quot;?&quot;], [&quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Question&quot;, &quot;Answer&quot;], &quot;rows&quot;: [[&quot;How many equal intervals?&quot;, &quot;4@1&quot;], [&quot;What is each interval?&quot;, &quot;1/4@2&quot;]], &quot;hl&quot;: [0, 0, 1], &quot;say&quot;: [&quot;Look at the line from {0 to 1}. Count the intervals, not the marks.&quot;, &quot;There are |4| equal intervals.&quot;, &quot;They make 1 whole. Each interval is [1/4]. // 1 whole is split into 4 equal parts. // Each interval is *1 fourth*.&quot;], &quot;eq&quot;: [&quot;Each interval is&quot;, &quot;1/4&quot;]}}]\"></div>",
