@@ -983,6 +983,8 @@
   }
   const WHITE = /^(white|#fff|#ffffff)$/i;
   function svgCells(svg) {                   // write-in cells of a picture students write on (number tracks, part-whole)
+    // several pictures joined into one (render_html.py join_svgs): each one keeps its own cells
+    if (svg.hasAttribute('data-pics')) return [...svg.children].flatMap(c => c.tagName.toLowerCase() === 'svg' ? svgCells(c) : []);
     const marked = !!svg.querySelector('[data-cell="1"]');
     if (!marked && !svg.hasAttribute('data-write')) return [];
     const cells = [...svg.querySelectorAll('rect, circle')].filter(c => {
@@ -1059,6 +1061,7 @@
     if (!sheet) wrapBlanks(prob);
     const boxes = [...prob.querySelectorAll(sheet ? '.box, .calcA .cq' : '.sbox, .mg-blank, .box')].filter(b => !b.parentNode.closest('.box, .sbox, .answer, template'));
     const cells = []; prob.querySelectorAll('svg').forEach(s => { if (s.parentElement.closest('svg')) return; cells.push(...svgCells(s)); });
+    prob.querySelectorAll('aw-more').forEach(m => { if (m.shadowRoot && !m.closest('.answer')) m.shadowRoot.querySelectorAll('svg').forEach(s => { if (!s.parentElement || !s.parentElement.closest('svg')) cells.push(...svgCells(s)); }); });
     return { boxes, cells };
   }
   // ----- tokens: numbers (as render_sheet2.annotate_answers), fractions as two numbers, or a short word answer -----
