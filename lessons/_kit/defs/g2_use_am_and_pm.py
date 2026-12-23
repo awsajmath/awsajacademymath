@@ -32,7 +32,7 @@ L = dict(
         dict(q=wq("Write the time.", clock(3, 10, r=96), "{B}"), a="3:10", slide="What time does the clock show?"),
         dict(q=wq("Write the hours in 1 day.", None, "{B} hours"), a="24", slide="How many hours are in 1 day?"),
         dict(q=wq("Circle the morning job.", None, None) + choices(["eat breakfast", "go to bed"]), a="eat breakfast",
-             slide="Which one do you do in the morning?"),
+             slide="Circle the morning job: eat breakfast or go to bed."),
     ],
     intro=dict(
         vocab=[("a.m.", "before 12 noon (the morning)"), ("p.m.", "after 12 noon (the afternoon and evening)"),
@@ -68,7 +68,7 @@ L = dict(
         dict(stars=3, prompt="Order the times. Start with the earliest.", svg=None,
              work=choices(["10:04 p.m.", "7:15 a.m.", "12:10 p.m."]) + fr("{B}, {B}, {B}"), a="7:15 a.m., 12:10 p.m., 10:04 p.m."),
         dict(stars=3, prompt="Mo says: “3:00 a.m. is in the afternoon.” Explain why Mo is wrong.", svg=None,
-             work=fr("a.m. is {B} noon.") + fr("It is in the {B}."), a="before; night (when it is dark)"),
+             work=fr("a.m. is {B} noon.") + fr("It is in the {B}."), a="before; night (morning is right too)"),
     ],
     exit=[
         dict(wide=True, prompt="You eat breakfast at 8:00. Circle a.m. or p.m.", svg=None, work=big("8:00") + AP, a="a.m."),
@@ -359,7 +359,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the earliest time.', correct_when='Points to a) 12:13 a.m.', tool={'k': 'clock', 'time': '12:13'}),
         dict(mode='tap', card='word', prompt='Point to the clock that shows the time.', choices=['9:20 a.m.', '9:25 a.m.', '9:30 a.m.'], answer='9:25 a.m.', correct_when='Points to or taps 9:25 a.m.: 9:25 a.m.', tool={'k': 'clock', 'time': '9:25'}),
         dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___.', correct_when='Says it (or points while the adult says it): 7:15 a.m., 12:10 p.m., 10:04 p.m.', tool={'k': 'clock', 'time': '7:15'}),
-        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): before; night (when it is dark)', tool={'k': 'clock', 'time': '3:00'}),
+        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): before; night (morning is right too)', tool={'k': 'clock', 'time': '3:00'}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to a.m. or p.m.', correct_when='Points to a.m.', tool={'k': 'clock', 'time': '8:00'}),

@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's count: 9, 10, 11.", "ask": "What comes after 11?", "look_for": {"right": "12. 12 comes after 11.", "mistake": "Says 13: skips 12 when counting on."}},
   {"n": 11, "say": "Let's count: 11, 12.", "ask": "Which number comes next?", "look_for": {"right": "13. 13 is the next number.", "mistake": "Says 14: skips 13."}},
   {"n": 12, "say": "10 and 1, 10 and 2, 10 and 3.", "ask": "What do you notice?", "look_for": {"right": "11, 12, 13: 10 and 1 more each time.", "mistake": "Counts the full frame each time."}},
-  {"n": 13, "say": "Roll the dot cube and count on to 13.", "ask": "Where do you land?", "look_for": {"right": "From 10, roll 2: 11, 12. Land on 12.", "mistake": "Lands on 11: counts 10, the square it is on."}},
+  {"n": 13, "say": "Roll the dot cube and count on to 13.", "ask": "Where do you land?", "look_for": {"right": "From 10, roll 3: 11, 12, 13. Land on 13.", "mistake": "Lands on 11: counts 10, the square it is on."}},
   {"n": 14, "say": "Eman counts: 10, 11, 13.", "ask": "What did Eman miss?", "look_for": {"right": "12 is missing: 10, 11, 12, 13.", "mistake": "Says 14 is missing: looks after 13, not between."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "12", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "13", "mistake": "Guesses without looking at the picture."}},

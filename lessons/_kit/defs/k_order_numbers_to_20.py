@@ -56,7 +56,7 @@ L = dict(
              work=SL, a="0, 15, 19",
              notes="Partners write the number under each word first. ASK: 'Zero is nothing at all. Is it the smallest?' Yes. Then 15, then 19."),
         dict(prompt="Do all the numbers have a ten? Write them in order, smallest first.", svg=nc(named([("8", 8), ("17", 17), ("14", 14)], cell=22)),
-             work=SL, a="8, 14, 17",
+             work=SL, a="No, 8 has no ten. 8, 14, 17",
              notes="ASK: 'Which number has no ten?' 8: it is the smallest. 'Now 17 and 14: both have a ten. Compare the ones.' 14, then 17."),
         dict(prompt="Fatima writes numbers from greatest to smallest. What could the missing number be?", svg=cards([17, None, 13]),
              work=big("{B}"), a="14, 15 or 16 (any one)",

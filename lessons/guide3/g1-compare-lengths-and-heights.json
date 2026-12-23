@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Is 41 greater than 19?", "look_for": {"right": "1: 13 · 2: 6 cm · 3: > · 4: 5", "mistake": "Box 2: reads the ruler from 1, not 0, and says 7 cm."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "How long is the pencil?", "look_for": {"right": "1: 13 · 2: 6 cm · 3: > · 4: 5", "mistake": "Box 3: writes < because 9 is bigger than 4."}},
   {"n": 4, "say": "Look at our path: today we measure 2 things.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure length and height with cubes.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know about measuring.", "ask": "Where does the crayon start?", "look_for": {"right": "A: 5 cm · B: > · C: B", "mistake": "A: says 6 cm: counts the 0 mark as 1."}},
+  {"n": 5, "say": "Show me what you already know about measuring.", "ask": "How long is the crayon?", "look_for": {"right": "A: 5 cm · B: > · C: B", "mistake": "A: says 6 cm: counts the 0 mark as 1."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "Which is taller?", "look_for": {"right": "A: 5 cm · B: > · C: B", "mistake": "B: writes <, pointing the sign the wrong way."}},
   {"n": 7, "say": "Measure both in the same unit, then compare the numbers.", "ask": "Which is longer, A or B?", "look_for": {"right": "B. B is 10 cm and A is 7 cm.", "mistake": "Says A: reads where the red bar ends as 10."}},
   {"n": 8, "say": "Start each object at 0 on the ruler.", "ask": "Which is shorter, 7 cm or 10 cm?", "look_for": {"right": "<", "mistake": "Writes >: points the open side at the smaller number."}},

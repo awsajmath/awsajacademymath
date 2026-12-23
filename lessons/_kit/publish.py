@@ -58,9 +58,9 @@ EXCLUDE = [
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here
 INCLUDE = []          # runtime paths that start with "_" (Jekyll would skip them)
 
-# False while GitHub Pages publishes the main branch as it is. Set True once Settings > Pages > Source is "GitHub Actions":
+# True since 23 Dec: Settings > Pages > Source is "GitHub Actions" (set False if it goes back to "Deploy from a branch");
 # then --check measures the packed copy that .github/workflows/pages.yml sends (handoff/SITE_SIZE_OPTION3.md).
-PAGES_PACKED = False
+PAGES_PACKED = True
 
 LIMITS = {
     'cloudflare': {'files': 19000, 'file_bytes': 25 * 1024 * 1024},

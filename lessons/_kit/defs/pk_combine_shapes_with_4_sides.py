@@ -24,7 +24,7 @@ L = dict(
     warm_domains=["Position", "Mass"],
     prereq=[
         dict(q=f'Circle the square.{V(opts(shape("rect", 90), shape("square", 90), shape("circle", 90)))}', a="the square (in the middle)", slide="Circle the square."),
-        dict(q=f'Circle the rectangle.{V(opts(shape("tri", 90), shape("square", 90), shape("rect", 90)))}', a="the rectangle (on the right)", slide="Circle the rectangle."),
+        dict(q=f'Circle the rectangle.{V(opts(shape("tri", 90), shape("circle", 72), shape("rect", 90)))}', a="the rectangle (on the right)", slide="Circle the rectangle."),
     ],
     intro=dict(
         vocab=[("join", "push shapes together"), ("fold", "bend paper so the edges meet"), ("make", "build a new shape")],
@@ -122,7 +122,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="We find the rectangle.", steps=["Count the sides of each shape.", "Find 2 long sides and 2 short sides.", "Circle the rectangle."],
         tools=[{"k": "shapes2d", "shape": "rectangle"}],
         point="A rectangle has 4 sides: 2 long and 2 short. The long sides make it look stretched.", say="“Which one is the rectangle? How do you know?”", ell="Gesture long and short with your hands.",
-        tier2="Give a rectangle tile to match.", watch="Circling the square. Response: “Find the long sides. A square has no long sides.”",
+        tier2="Give a rectangle tile to match.", watch="Circling the triangle. Response: “Count the sides. A triangle has 3. A rectangle has 4.”",
         stuck="Gate: if a child cannot name both shapes, go back to Step 1 tiles: trace, count, name."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Shapes can join to make new shapes. A fold shows shapes inside.",
@@ -239,8 +239,8 @@ _add26(L, {
     "prereq": [
         (None, None, _S(["Hold a rectangle, a square and a circle.", "Run a finger along each side. Find 4 sides, all the same."], ["Number the 4 sides of the square.", "Point to each corner."],
                         "“4 sides, all the same: a square.”", [SH("rectangle", "square", "circle", show=["sides"])])),
-        (None, None, _S(["Hold a triangle, a square and a rectangle.", "Find 4 sides: 2 long, 2 short."], ["Trace the long sides in red, the short sides in blue."],
-                        "“2 long sides and 2 short sides: a rectangle.”", [SH("triangle", "square", "rectangle", show=["sides"])])),
+        (None, None, _S(["Hold a triangle, a circle and a rectangle.", "Find 4 sides: 2 long, 2 short."], ["Trace the long sides in red, the short sides in blue."],
+                        "“2 long sides and 2 short sides: a rectangle.”", [SH("triangle", "circle", "rectangle", show=["sides"])])),
     ],
     "ido": [(None, None, JOIN_RR), (None, None, FOLD_SR)],
     "wedo": [
@@ -304,7 +304,7 @@ set_best(L, {
     ],
     "prereq": [
         [b.S2("rectangle", "square", "circle", show=["sides"], hide=True), b.GB([[[0, 0], [2, 0], [2, 2], [0, 2]]], show=["sides"]), b.PB(["square"])],
-        [b.S2("triangle", "square", "rectangle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"]), b.HUNT(["door", "book", "window"], ["rectangle"], mode="2d")],
+        [b.S2("triangle", "circle", "rectangle", show=["sides"], hide=True), b.GB([[[0, 0], [4, 0], [4, 2], [0, 2]]], show=["sides"]), b.HUNT(["door", "book", "window"], ["rectangle"], mode="2d")],
     ],
     "ido": [
         [b.PF("square", folds=["half"]), _SQ2("rectangle", "rectangle", "square"), b.GB([[[0, 0], [1, 0], [1, 2], [0, 2]], [[1, 0], [2, 0], [2, 2], [1, 2]]], show=["sides"])],
@@ -330,7 +330,7 @@ set_support_tools(L, {
     "warm": [(b.CN(5, color="red"), b.DC(5, "dice")), (b.CM(4, "duck", "line"), b.NC(3, 5)),
              (b.PS("table", [["ball", "on", "table"], ["ball", "under", "table"]], ask="under"), b.POS("ball")),
              (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"]))],
-    "prereq": [(b.PB(["square"]), b.S2("rectangle", "square", "circle", show=["sides"])), (b.PB(["square"]), b.S2("triangle", "square", "rectangle", show=["sides"]))],
+    "prereq": [(b.PB(["square"]), b.S2("rectangle", "square", "circle", show=["sides"])), (b.PB(["square"]), b.S2("triangle", "circle", "rectangle", show=["sides"]))],
     "ido": [(b.PF("square", folds=["half"]), _SQ2("rectangle", "rectangle", "square")), (b.PF("square", folds=["half"]), _SQ2("square", "rectangle"))],
     "wedo": [(b.PB(["square", "square"], outline="rectangle"), _SQ2("square", "square", "rectangle")), (b.PF("strip", folds=["half"]), _SQ2("rectangle", "square")),
              (b.PF("square", folds=["half", "half"]), {"k": "grid", "cols": 2, "rows": 2}), (b.PB(["square", "square"], outline="square", big=True), {"k": "grid", "cols": 2, "rows": 2})],
@@ -353,7 +353,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the square.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the square (in the middle)', tool={'k': 'shapes2d', 'shapes': ['rectangle', 'square', 'circle'], 'show': ['sides'], 'hideNames': True}),
-        dict(mode='point', prompt='Point to the rectangle.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the rectangle (on the right)', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square', 'rectangle'], 'show': ['sides'], 'hideNames': True}),
+        dict(mode='point', prompt='Point to the rectangle.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the rectangle (on the right)', tool={'k': 'shapes2d', 'shapes': ['triangle', 'circle', 'rectangle'], 'show': ['sides'], 'hideNames': True}),
     ],
     "ido": [
         dict(mode='say', prompt='What shape do they make?', frame='The shapes make a ___.', correct_when='Says it (or points while the adult says it): a square. “The shapes make a square.”', tool={'k': 'paperfold', 'shape': 'square', 'folds': ['half']}),

@@ -14,6 +14,7 @@ from defs._yb14_a import prow, pgrid, mat, clusters, hoops, hoops_count, boxes, 
 
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
 STEM = "I sorted by ___."
+BRN_, GRY_ = "#c98b4a", "#9a9a9a"        # dogs and cats: mixed colors in each hoop, so the rule can only be the kind
 R_, Y_, B_, G_ = ("cube", RED), ("cube", YEL), ("cube", BLU), ("cube", GRN)
 
 
@@ -112,7 +113,7 @@ L = dict(
              svg=stack(prow([("tri", SKY), ("circle", SKY), ("tri", SKY), ("circle", SKY), ("circle", SKY)], s=44, gap=12),
                        boxes([("tri", SKY), ("circle", SKY)], w=160, h=110, gap=18, s=38), gap=16),
              a="2 triangles, 3 circles"),
-        dict(stars=2, prompt="Circle the rule.", svg=stack(hoops([[("dog", None)] * 3, [("cat", None)] * 3], w=200, h=140, s=46),
+        dict(stars=2, prompt="Circle the rule.", svg=stack(hoops([[("dog", BRN_), ("dog", GRY_), ("dog", YEL)], [("cat", YEL), ("cat", BRN_), ("cat", GRY_)]], w=200, h=140, s=46),
                                                              rules(["color", "kind"]), gap=22),
              a="kind (dogs and cats)"),
         dict(stars=2, prompt="Circle another way to sort.", svg=stack(hoops([[("circle", RED), ("circle", BLU), ("circle", RED)], [("square", BLU), ("square", RED), ("square", BLU)]],
@@ -240,7 +241,7 @@ for p, g in zip(L["youdo"], [
         point="★★ Sort by shape: triangles and circles.", tell="“Draw each shape in the box with the same shape.”", ell="Frame: “It is a triangle. It goes here.”",
         tier2="Cross off each shape when it is drawn.", watch="Drawing every shape in 1 box. Response: “Is a circle the same as a triangle?”"),
     _gd(intro="In this problem we find the rule for the animals.", steps=["Say the names: dogs, cats.", "Each hoop has 1 kind.", "Circle kind."],
-        tools=[OB(("cube", 3, "brown"), ("cube", 3, "orange"))],
+        tools=[{"k": "sorter", "items": ["dog", "dog", "dog", "cat", "cat", "cat"], "groups": ["dogs", "cats"]}],
         point="★★ Kind is a rule: dogs and cats.", tell="“What is the same in this hoop?”", ell="Frame: “They are sorted by kind.”",
         tier2="Forced choice: “Color or kind?”", watch="Circling color. Response: “What animal is in this hoop?”"),
     _gd(intro="In this problem we find another way to sort the shapes.", steps=["Now: circles and squares.", "Look at the colors: red and blue.", "Circle color."],
@@ -317,7 +318,7 @@ add_support(L, {
         S(["Use cut-out triangles and circles.", "Put each one on the box with the same shape."], ["Draw 2 triangles and 3 circles in their boxes.", "Cross off each one when drawn."], "“Triangles together, circles together.”",
           [SH("triangle", "circle", "triangle", "circle", "circle")]),
         S(["Put toy dogs and cats (or picture cards) in 2 hoops.", "Name each animal. Each hoop has 1 kind."], ["Draw the hoops.", "Write D on each dog and C on each cat."], "“The rule is kind: dogs and cats.”",
-          [OB(("cube", 3, "brown"), ("cube", 3, "orange"))]),
+          [{"k": "sorter", "items": ["dog", "dog", "dog", "cat", "cat", "cat"], "groups": ["dogs", "cats"]}]),
         S(["Put red and blue circles and squares in 2 hoops: circles, squares.", "Move them: red here, blue here."], ["Draw 2 new rings: red and blue.", "Draw each shape in the ring of its color."],
           "“The same shapes, sorted a new way: by color.”", [SH("circle", "circle", "circle", "square", "square", "square")]),
         S(["Copy the 2 hoops with shape tiles.", "Check each hoop: all red, all blue."], ["Draw the hoops.", "Color each shape. Is each hoop 1 color?"], "“Shapes are mixed, colors match: sorted by color. True.”",
@@ -396,7 +397,7 @@ set_best(L, {
         [OB(("ball", 3, "red"), ("ball", 4, "blue")), SO(["red", "red", "blue", "red"], ["red", "not red"])],
         [BALLS, SO(["big red", "big blue", "big yellow", "small yellow", "small red", "small blue"], ["big", "small"]), CAR(["big", "red"], ["big red", "big blue", "big yellow", "small yellow", "small red", "small blue"])],
         [SO(["triangle", "circle", "triangle", "circle", "circle"], ["triangles", "circles"]), S2("triangle", "circle", "triangle", "circle", "circle")],
-        [OB(("cube", 3, "brown"), ("cube", 3, "orange")), SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"])],
+        [SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"])],
         [S2("circle", "circle", "circle", "square", "square", "square"), SO(["red circle", "blue circle", "red circle", "blue square", "red square", "blue square"], ["red", "blue"]),
          CAR(["circle", "red"], ["red circle", "blue circle", "red circle", "blue square", "red square", "blue square"])],
         [SO(["red triangle", "red square", "red triangle", "blue square", "blue triangle", "blue square"], ["red", "blue"]), S2("triangle", "square", "triangle", "square", "triangle", "square")],
@@ -427,7 +428,7 @@ set_support_tools(L, {
     "youdo": [(OB(("apple", 3, "red"), ("cube", 4, "green")), OB(("apple", 3, "red"), ("cube", 4, "green"))), (OB(("ball", 3, "red"), ("ball", 4, "blue")), SO(["red", "red", "blue", "red"], ["red", "not red"])),
               (BALLS, SO(["big red", "big blue", "big yellow", "small yellow", "small red", "small blue"], ["big", "small"])),
               ({"k": "patternblocks", "pieces": ["triangle"]}, S2("triangle", "circle", "triangle", "circle", "circle")),
-              (OB(("cube", 3, "brown"), ("cube", 3, "orange")), SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"])),
+              (SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"]), SO(["dog", "dog", "dog", "cat", "cat", "cat"], ["dogs", "cats"])),
               (SO(["red circle", "blue circle", "red circle", "blue square", "red square", "blue square"], ["red", "blue"]), S2("circle", "circle", "circle", "square", "square", "square")),
               (SO(["red triangle", "red square", "red triangle", "blue square", "blue triangle", "blue square"], ["red", "blue"]), S2("triangle", "square", "triangle", "square", "triangle", "square")),
               (OB(("leaf", 4, "green"), ("leaf", 3, "orange")), {"k": "countmat", "n": 7, "kind": "leaf", "layout": "scatter"})],
@@ -466,7 +467,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one in the wrong group.', correct_when='Points to the blue ball in the red hoop', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 3, 'color': 'red'}, {'kind': 'ball', 'n': 4, 'color': 'blue'}]}),
         dict(mode='point', prompt='Point to the rule.', correct_when='Points to size (big balls and small balls)', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}, {'kind': 'ball', 'n': 1, 'color': 'yellow'}, {'kind': 'ball', 'n': 1, 'color': 'yellow', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'blue', 'size': 'small'}]}),
         dict(mode='build', prompt='Use the sorting hoops to show each shape in its group.', correct_when='Builds it: 2 triangles, 3 circles', tool={'k': 'sorter', 'items': ['triangle', 'circle', 'triangle', 'circle', 'circle'], 'groups': ['triangles', 'circles']}),
-        dict(mode='point', prompt='Point to the rule.', correct_when='Points to kind (dogs and cats)', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 3, 'color': 'brown'}, {'kind': 'cube', 'n': 3, 'color': 'orange'}]}),
+        dict(mode='point', prompt='Point to the rule.', correct_when='Points to kind (dogs and cats)', tool={'k': 'sorter', 'items': ['dog', 'dog', 'dog', 'cat', 'cat', 'cat'], 'groups': ['dogs', 'cats']}),
         dict(mode='point', prompt='Point to another way to sort.', correct_when='Points to color (red shapes and blue shapes)', tool={'k': 'shapes2d', 'shapes': ['circle', 'circle', 'circle', 'square', 'square', 'square']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True (red shapes, blue shapes)', tool={'k': 'sorter', 'items': ['red triangle', 'red square', 'red triangle', 'blue square', 'blue triangle', 'blue square'], 'groups': ['red', 'blue']}),
         dict(mode='say', prompt='Count out loud.', frame='green 4, orange ___', correct_when='Says it (or points while the adult says it): green 4, orange 3', tool={'k': 'objects', 'items': [{'kind': 'leaf', 'n': 4, 'color': 'green'}, {'kind': 'leaf', 'n': 3, 'color': 'orange'}]}),

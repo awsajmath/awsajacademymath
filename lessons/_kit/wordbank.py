@@ -559,7 +559,10 @@ BANK = [
     E("unit square", "Measurement", "G5", "A square with sides of 1 unit.", ["It has ___ unit squares."], "مربع الوحدة", "murabba' al-wahda", "check"),
     E("composite solid", "Measurement", "G5", "A solid made of 2 or more rectangular prisms.", ["The volume is ___ + ___ = ___."], "مجسم مركب", "mujassam murakkab", "check"),
     # Time
-    E("day", "Time", "PK", "It is light; the sun is up.", ["In the day I ___."], "النهار", "an-nahar", "check"),
+    E("day", "Time", "PK", "It is light; the sun is up.", ["In the day I ___."], "النهار", "an-nahar", "check",
+      sense="light", default=True),
+    E("day (24 hours)", "Time", "G1", "24 hours: the day and the night.", ["There are 24 hours in 1 day."], "اليوم", "al-yawm", "check",
+      word="day", sense="24 hours", cue=r"24 hours"),
     E("night", "Time", "PK", "It is dark; the moon is up.", ["At night I ___."], "الليل", "al-layl", "check"),
     E("yesterday", "Time", "PK", "The day before today.", ["Yesterday I ___."], "أمس", "ams", "check"),
     E("tomorrow", "Time", "PK", "The day after today.", ["Tomorrow I will ___."], "غدًا", "ghadan", "check"),

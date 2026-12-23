@@ -45,6 +45,131 @@
 "marker": 28
 },
 {
+"k": "zoomline",
+"n": 31,
+"from": 28,
+"to": 38,
+"levels": 1,
+"answer": 31
+}
+],
+"pre": "words</h5><p>“Asma counted in 10s. Each interval here is worth 1.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&q"
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 78,
+"to": 88,
+"step": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 80,
+"show": "?"
+},
+{
+"at": 83,
+"show": "?"
+},
+{
+"at": 87,
+"show": "?"
+}
+]
+},
+{
+"k": "numbertrack",
+"from": 78,
+"to": 88,
+"marker": 78
+},
+{
+"k": "hundred",
+"end": 100,
+"window": [
+71,
+90
+],
+"shade": [
+80,
+83,
+87
+],
+"hide": [
+80,
+83,
+87
+]
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 60,
+"to": 70,
+"step": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 61,
+"show": "?"
+},
+{
+"at": 68,
+"show": "?"
+}
+]
+},
+{
+"k": "numbertrack",
+"from": 60,
+"to": 70,
+"marker": 60
+},
+{
+"k": "zoomline",
+"n": 61,
+"from": 0,
+"to": 100,
+"levels": 2,
+"answer": 61
+}
+],
+"pre": "<p>“The number lives on the mark. Count the jumps from the start.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put counters on the number line to show eighty, eighty-three and"
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 24,
+"to": 34,
+"step": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 25,
+"show": "?"
+},
+{
+"at": 29,
+"show": "?"
+},
+{
+"at": 30,
+"show": "?"
+}
+]
+},
+{
+"k": "numbertrack",
+"from": 24,
+"to": 34,
+"marker": 24
+},
+{
 "k": "hundred",
 "end": 100,
 "window": [
@@ -52,15 +177,56 @@
 40
 ],
 "shade": [
-31
+25,
+29,
+30
 ],
 "hide": [
-31
+25,
+29,
+30
 ]
 }
 ],
-"pre": "words</h5><p>“Asma counted in 10s. Each interval here is worth 1.”</p></details>",
-"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&q"
+"to": [
+{
+"k": "numberline",
+"from": 24,
+"to": 34,
+"step": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 25,
+"show": "?"
+},
+{
+"at": 29,
+"show": "?"
+},
+{
+"at": 30,
+"show": "?"
+}
+]
+},
+{
+"k": "numbertrack",
+"from": 24,
+"to": 34,
+"marker": 24
+},
+{
+"k": "zoomline",
+"n": 25,
+"from": 24,
+"to": 34,
+"levels": 1,
+"answer": 25
+}
+],
+"pre": "<p>“The number lives on the mark. Count the jumps from the start.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put counters on the number line to show 25, 29 and 30.&quot;, &q"
 },
 {
 "from": [
@@ -107,22 +273,84 @@
 "marker": 15
 },
 {
-"k": "hundred",
-"end": 100,
-"window": [
-11,
-30
-],
-"shade": [
-18
-],
-"hide": [
-18
-]
+"k": "zoomline",
+"n": 18,
+"from": 15,
+"to": 25,
+"levels": 1,
+"answer": 18
 }
 ],
 "pre": "er words</h5><p>“The end is 25. Each interval is worth 1, not 10.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dhiyab"
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 55,
+"to": 65,
+"step": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 59,
+"show": "?"
+}
+]
+},
+{
+"k": "numbertrack",
+"from": 55,
+"to": 65,
+"marker": 55
+},
+{
+"k": "hundred",
+"end": 100,
+"window": [
+51,
+70
+],
+"shade": [
+59
+],
+"hide": [
+59
+]
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 55,
+"to": 65,
+"step": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 59,
+"show": "?"
+}
+]
+},
+{
+"k": "numbertrack",
+"from": 55,
+"to": 65,
+"marker": 55
+},
+{
+"k": "zoomline",
+"n": 59,
+"from": 55,
+"to": 65,
+"levels": 1,
+"answer": 59
+}
+],
+"pre": "<p>“The number lives on the mark. Count the jumps from the start.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter on the number line to show fifty-nine.&quot;, &quo"
 }
 ],
 "g1-choose-notes-and-coins": [
@@ -872,7 +1100,144 @@
 "ones": 0
 }
 ],
-"note": "<h4>Introduce</h4><p>In this problem we judge Fatima's key.</p><h4>Teaching point</h4><p>★★ 40 circles is too many; key 10 needs only 4.</p><h4>How to do it</h4><ol><li>Circle No.</li><li>Count in 10s to 40: 4.</li><li>Write 10.</li></ol><h4>Tell students</h4><p>“A good key makes few symbols.”</p><h"
+"note": "<h4>Introduce</h4><p>In this problem we judge Fatima's key.</p><h4>Teaching point</h4><p>★★ 40 circles is too many; key 10 needs only 4. Key 5 is good too: 8 circles.</p><h4>How to do it</h4><ol><li>Circle No.</li><li>Count in 10s to 40: 4.</li><li>Write 10.</li></ol><h4>Tell students</h4><p>“A good"
+}
+],
+"g1-estimate-numbers-on-a-number-line": [
+{
+"from": [
+{
+"k": "estimateline",
+"from": 0,
+"to": 100,
+"half": true,
+"ticks": "none",
+"n": 36
+},
+{
+"k": "numberline",
+"from": 0,
+"to": 100,
+"step": 10,
+"labels": [
+0,
+50,
+100
+],
+"marks": [
+36,
+63,
+84
+]
+},
+{
+"k": "hundred",
+"end": 100,
+"shade": [
+36,
+63,
+84
+]
+}
+],
+"to": [
+{
+"k": "estimateline",
+"from": 0,
+"to": 100,
+"half": true,
+"ticks": "none",
+"n": 36
+},
+{
+"k": "numberline",
+"from": 0,
+"to": 100,
+"step": 10,
+"labels": [
+0,
+50,
+100
+],
+"marks": [
+36,
+63,
+84
+]
+},
+{
+"k": "zoomline",
+"n": 36,
+"from": 0,
+"to": 100,
+"levels": 2,
+"answer": 36
+}
+],
+"pre": " words</h5><p>“36 and 63 have the same digits but different tens.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;match&quot;, &quot;prompt&quot;: &quot;Match each number to its letter on the number line.&quot;, &quot"
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 100,
+"step": 10,
+"labels": "all",
+"marks": [
+40,
+60
+]
+},
+{
+"k": "estimateline",
+"from": 0,
+"to": 100,
+"half": true,
+"ticks": "none",
+"n": 40
+},
+{
+"k": "hundred",
+"end": 100,
+"shade": [
+40,
+60
+]
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 100,
+"step": 10,
+"labels": "all",
+"marks": [
+40,
+60
+]
+},
+{
+"k": "estimateline",
+"from": 0,
+"to": 100,
+"half": true,
+"ticks": "none",
+"n": 40
+},
+{
+"k": "zoomline",
+"n": 45,
+"from": 0,
+"to": 100,
+"levels": 2,
+"answer": 45
+}
+],
+"pre": " words</h5><p>“The paint covers 40 to 60. Any number there works.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the answers, then show each number with your cards.&quot;,"
 }
 ],
 "g1-four-operations-with-mass": [
@@ -1055,6 +1420,109 @@
 ],
 "pre": "v><h5>Teacher words</h5><p>“Under means lower than the table top.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the right word card.&"
+},
+{
+"from": [
+{
+"k": "gridmap",
+"cols": 4,
+"rows": 1,
+"items": [
+[
+0,
+0,
+"circle"
+],
+[
+1,
+0,
+"triangle"
+],
+[
+2,
+0,
+"square"
+],
+[
+3,
+0,
+"star"
+]
+],
+"char": "none"
+},
+{
+"k": "placescene",
+"scene": "table",
+"ask": "Circle the shape just to the left of the square.",
+"hide": true
+},
+{
+"k": "shapes2d",
+"shapes": [
+"circle",
+"triangle",
+"square",
+"star"
+]
+}
+],
+"to": [
+{
+"k": "gridmap",
+"cols": 4,
+"rows": 1,
+"items": [
+[
+0,
+0,
+"circle"
+],
+[
+1,
+0,
+"triangle"
+],
+[
+2,
+0,
+"square"
+],
+[
+3,
+0,
+"star"
+]
+],
+"char": "none"
+},
+{
+"k": "shapes2d",
+"shapes": [
+"circle",
+"triangle",
+"square",
+"star"
+]
+},
+{
+"k": "position",
+"job": "row",
+"items": [
+"circle",
+"triangle",
+"square",
+"star"
+],
+"ask": "left",
+"of": "square",
+"next": true,
+"letters": true,
+"boxes": true
+}
+],
+"pre": "ht are from our hands. The triangle is to the left of the square.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape just to the left of the square.&quot;, &quot;"
 },
 {
 "from": [
@@ -3924,6 +4392,108 @@
 "from": null,
 "to": [
 {
+"k": "clock",
+"time": "9:20"
+},
+{
+"k": "countingstick",
+"step": 5,
+"ask": [
+4
+],
+"answer": 20
+},
+{
+"k": "timeline",
+"start": "9:00",
+"end": "10:00",
+"ticks": 5,
+"jumps": [
+"9:20"
+],
+"task": {
+"t": "line",
+"a": 0,
+"b": 60,
+"tick": 5,
+"pts": [
+[
+0,
+"9 o'clock",
+""
+],
+[
+60,
+"10 o'clock",
+""
+],
+[
+20,
+"9:20",
+"",
+"g"
+]
+],
+"hops": [
+[
+0,
+5,
+"5",
+"o"
+],
+[
+5,
+10,
+"10",
+"o"
+],
+[
+10,
+15,
+"15",
+"o"
+],
+[
+15,
+20,
+"20",
+"o"
+]
+],
+"steps": [
+{
+"say": "This line is 1 hour. It goes from [y:9 o'clock] to [y:10 o'clock]. Each mark is 5 minutes.",
+"p": 2,
+"j": 0
+},
+{
+"say": "The long hand is on [g:4]. Count in 5s: [o:5, 10, 15, 20].",
+"p": 2,
+"j": 4
+},
+{
+"say": "The hour is still 9. It is [a:9:20].",
+"p": 3,
+"j": 4,
+"on": 2,
+"why": "The short hand is past 9. The long hand tells the minutes.",
+"echo": "*20* minutes *past* 9."
+}
+],
+"ans": [
+"9:20"
+],
+"h": "The time:",
+"show": "9:20"
+}
+}
+],
+"note": "<h4>Introduce</h4><p>In this box we read the time.</p><h4>Teaching point</h4><p>The short hand has not reached 10 yet, so the hour is 9.</p><h4>How to do it</h4><ol><li>The short hand is past 9: the hour is 9.</li><li>The long hand is on 4: 20 minutes.</li><li>Write 9:20.</li></ol><h4>ELL access</h4"
+},
+{
+"from": null,
+"to": [
+{
 "k": "convert",
 "pair": "l-ml",
 "rows": [
@@ -4175,6 +4745,212 @@
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem Dana is wrong.</p><h4>Teaching point</h4><p>Scale A goes to 4 kg, scale B to 10 kg; A shows 3 kg, B shows 5 kg, so B is heavier.</p><h4>How to do it</h4><ol><li>Find each biggest number.</li><li>Read A and B.</li><li>Compare.</li></ol><h4>Tell students</h4><p>“Re"
+}
+],
+"g2-multiples-of-10": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 90,
+"to": 150,
+"step": 10,
+"labels": "all"
+},
+{
+"k": "hundred",
+"multiples": 10
+},
+{
+"k": "countingstick",
+"step": 10,
+"from": 90
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 90,
+"to": 150,
+"step": 10,
+"labels": "all"
+},
+{
+"k": "datatable",
+"cols": [
+"Number"
+],
+"rows": [
+"start",
+"+ 10",
+"+ 10 ",
+"+ 10  ",
+"+ 10   "
+],
+"data": [
+[
+"90"
+],
+[
+"100"
+],
+[
+"110"
+],
+[
+"120"
+],
+[
+"?"
+]
+],
+"corner": "Jump of 10",
+"work": {
+"do": "table",
+"head": [
+"Jump of 10",
+"Number"
+],
+"rows": [
+[
+"start",
+"90"
+],
+[
+"+ 10",
+"100"
+],
+[
+"+ 10 ",
+"110"
+],
+[
+"+ 10  ",
+"120"
+],
+[
+"+ 10   ",
+"130@1"
+]
+],
+"hl": [
+0,
+2,
+4
+],
+"say": [
+"Start at {90}. Each mark is 10 more.",
+"90 + 10 = 100. 100 + 10 = |110|.",
+"110 + 10 = 120. 120 + 10 = [130]. // 1 more ten each time. // 100, 110, 120, *130*."
+],
+"eq": [
+"120 + 10 =",
+"130"
+]
+}
+},
+{
+"k": "countingstick",
+"step": 10,
+"from": 90
+}
+],
+"pre": ";: 10}]\"></div><h5>Teacher words</h5><p>“Each jump is 1 more ten.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with nu"
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 300,
+"to": 400,
+"step": 10,
+"labels": "all"
+},
+{
+"k": "hundred",
+"multiples": 10
+},
+{
+"k": "countingstick",
+"step": 10,
+"from": 300
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 300,
+"to": 400,
+"step": 10,
+"labels": "all"
+},
+{
+"k": "datatable",
+"cols": [
+"Number"
+],
+"rows": [
+"320 + 10",
+"340 + 10",
+"360 + 10"
+],
+"data": [
+[
+"330"
+],
+[
+"350"
+],
+[
+"?"
+]
+],
+"corner": "Count on in 10s",
+"work": {
+"do": "table",
+"head": [
+"Count on in 10s",
+"Number"
+],
+"rows": [
+[
+"320 + 10",
+"330"
+],
+[
+"340 + 10",
+"350"
+],
+[
+"360 + 10",
+"370@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"Each mark is 10 more. After 320 comes {330}.",
+"After 340 comes |350|.",
+"After 360 comes [370]. // 1 more ten each time. // 330, 350, *370*."
+],
+"eq": [
+"360 + 10 =",
+"370"
+]
+}
+},
+{
+"k": "countingstick",
+"step": 10,
+"from": 300
+}
+],
+"pre": ";: 10}]\"></div><h5>Teacher words</h5><p>“Each jump is 1 more ten.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with nu"
 }
 ],
 "g2-multiples-of-5-and-10": [
@@ -6216,6 +6992,105 @@ null
 "post": ""
 }
 ],
+"g3-halves-and-quarters-as-decimals": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.25,
+"labels": "all"
+},
+{
+"k": "zoomline",
+"n": 0.25,
+"from": 0,
+"to": 1,
+"levels": 2
+},
+{
+"k": "decimalgrid",
+"grid": 100,
+"shaded": 25
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.25,
+"labels": "all"
+},
+{
+"k": "datatable",
+"cols": [
+"Decimal"
+],
+"rows": [
+"B, halfway",
+"A, half of 0.5",
+"C, halfway from 0.5 to 1"
+],
+"data": [
+[
+"0.5"
+],
+[
+"0.25"
+],
+[
+"?"
+]
+],
+"corner": "Arrow",
+"work": {
+"do": "table",
+"head": [
+"Arrow",
+"Decimal"
+],
+"rows": [
+[
+"B, halfway",
+"0.5"
+],
+[
+"A, half of 0.5",
+"0.25"
+],
+[
+"C, halfway from 0.5 to 1",
+"0.75@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"B is halfway from 0 to 1. B = {0.5}.",
+"A is halfway from 0 to 0.5. A = |0.25|.",
+"C is halfway from 0.5 to 1. C = [0.75]. // 0.5 + 0.25 = 0.75. // C is *0.75*."
+],
+"eq": [
+"C =",
+"0.75"
+]
+}
+},
+{
+"k": "decimalgrid",
+"grid": 100,
+"shaded": 25
+}
+],
+"pre": "/div><h5>Teacher words</h5><p>“Quarters of 1 are 0.25, 0.5, 0.75.”</p></details>",
+"post": ""
+}
+],
 "g3-informal-written-methods-for-multiplication": [
 {
 "from": null,
@@ -7019,6 +7894,127 @@ null
 "post": ""
 }
 ],
+"g3-order-decimals": [
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"O",
+"t",
+"h"
+],
+"digits": "4.08"
+},
+{
+"k": "numberline",
+"from": 4,
+"to": 5,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 4.08,
+"show": "?",
+"answer": "4.08"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 4.08,
+"from": 4,
+"to": 5,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"O",
+"t",
+"h"
+],
+"digits": "4.08"
+},
+{
+"k": "numberline",
+"from": 4,
+"to": 5,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 4.08,
+"show": "?",
+"answer": "4.08"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Tenths in order"
+],
+"rows": [
+"a",
+"c",
+"b"
+],
+"data": [
+[
+"2, 1, 0"
+],
+[
+"1, 0, 2"
+],
+[
+"?"
+]
+],
+"corner": "List",
+"work": {
+"do": "table",
+"head": [
+"List",
+"Tenths in order"
+],
+"rows": [
+[
+"a",
+"2, 1, 0"
+],
+[
+"c",
+"1, 0, 2"
+],
+[
+"b",
+"0, 1, 2@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"All have 4 ones. List a has tenths {2, 1, 0}. It goes down.",
+"List c has tenths |1, 0, 2|. It goes down, then up.",
+"List b has tenths [0, 1, 2]. It goes up. Circle b. // Ascending is least to greatest. // Circle *b*."
+],
+"eq": [
+"List b tenths:",
+"0, 1, 2"
+]
+}
+}
+],
+"pre": "h5><p>“Compare from the left. Ones, then tenths, then hundredths.”</p></details>",
+"post": ""
+}
+],
 "g3-partition-numbers-to-10000": [
 {
 "from": null,
@@ -7642,6 +8638,323 @@ null
 "note": "<h4>Introduce</h4><p>In this problem we check Esraa: 1 and 1 quarter − 3 quarters.</p><h4>Teaching point</h4><p>Not enough parts: break a whole.</p><h4>How to do it</h4><ol><li>Only 1 quarter. We need 3.</li><li>Break 1 whole into 4 quarters: 5 quarters.</li><li>Cross out 3: 2 quarters left.</li><li"
 }
 ],
+"g3-tenths-on-a-number-line": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.2
+},
+{
+"k": "zoomline",
+"n": 0.2,
+"from": 0,
+"to": 1,
+"levels": 1
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 2
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.2
+},
+{
+"k": "datatable",
+"cols": [
+"Tenths"
+],
+"rows": [
+"0 to 1",
+"equal intervals",
+"each interval"
+],
+"data": [
+[
+"10"
+],
+[
+"5"
+],
+[
+"?"
+]
+],
+"corner": "Look at",
+"work": {
+"do": "table",
+"head": [
+"Look at",
+"Tenths"
+],
+"rows": [
+[
+"0 to 1",
+"10"
+],
+[
+"equal intervals",
+"5"
+],
+[
+"each interval",
+"2@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"From 0 to 1 is {10 tenths}.",
+"There are |5 equal intervals|.",
+"10 ÷ 5 = 2. Each interval is [2] tenths. That is 0.2. Circle b. // Share the tenths equally. // Each interval is *0.2*."
+],
+"eq": [
+"10 ÷ 5 =",
+"2"
+]
+}
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 2
+}
+],
+"pre": "<h5>Teacher words</h5><p>“Find what each interval is worth first.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1.5,
+"step": 0.3
+},
+{
+"k": "zoomline",
+"n": 0.3,
+"from": 0,
+"to": 1,
+"levels": 1
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 3
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1.5,
+"step": 0.3
+},
+{
+"k": "datatable",
+"cols": [
+"Number"
+],
+"rows": [
+"0 to 1.5 is 5 jumps",
+"1 jump",
+"2 jumps",
+"3 jumps"
+],
+"data": [
+[
+"15 tenths"
+],
+[
+"0.3"
+],
+[
+"0.6"
+],
+[
+"?"
+]
+],
+"corner": "Jump",
+"work": {
+"do": "table",
+"head": [
+"Jump",
+"Number"
+],
+"rows": [
+[
+"0 to 1.5 is 5 jumps",
+"15 tenths"
+],
+[
+"1 jump",
+"0.3"
+],
+[
+"2 jumps",
+"0.6"
+],
+[
+"3 jumps",
+"0.9@1"
+]
+],
+"hl": [
+0,
+1,
+3
+],
+"say": [
+"0 to 1.5 is {15 tenths}. There are 5 jumps.",
+"15 ÷ 5 = 3. Each jump is 3 tenths, or |0.3|.",
+"Count on: 0.3, 0.6, 0.9. The arrow is at [0.9]. // Find 1 interval first. // 3 jumps make *0.9*."
+],
+"eq": [
+"3 jumps of 0.3 =",
+"0.9"
+]
+}
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 3
+}
+],
+"pre": "<h5>Teacher words</h5><p>“Find what each interval is worth first.”</p></details>",
+"post": ""
+}
+],
+"g3-tenths-on-a-place-value-chart": [
+{
+"from": [
+{
+"k": "pvchart",
+"digits": "5.3",
+"cols": [
+"O",
+"t"
+]
+},
+{
+"k": "numberline",
+"from": 5,
+"to": 6,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 5.3,
+"show": "?",
+"answer": "5.3"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 5.3,
+"from": 5,
+"to": 6,
+"levels": 1
+}
+],
+"to": [
+{
+"k": "pvchart",
+"digits": "5.3",
+"cols": [
+"O",
+"t"
+]
+},
+{
+"k": "numberline",
+"from": 5,
+"to": 6,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 5.3,
+"show": "?",
+"answer": "5.3"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Ones",
+"Tenths"
+],
+"rows": [
+"5.3",
+"3.5"
+],
+"data": [
+[
+"5",
+"3"
+],
+[
+"3",
+"?"
+]
+],
+"corner": "Number",
+"work": {
+"do": "table",
+"head": [
+"Number",
+"Ones",
+"Tenths"
+],
+"rows": [
+[
+"5.3",
+"5",
+"3"
+],
+[
+"3.5",
+"3",
+"5@1"
+]
+],
+"hl": [
+0,
+0,
+1
+],
+"say": [
+"5.3 has {5 ones} and 3 tenths.",
+"3.5 has |3 ones|.",
+"3.5 has [5] tenths. The digits are in different places. Joud is not right. // The place gives the value. // 5.3 is *greater* than 3.5."
+],
+"eq": [
+"Tenths in 3.5:",
+"5"
+]
+}
+}
+],
+"pre": "}]}]\"></div><h5>Teacher words</h5><p>“The column tells the value.”</p></details>",
+"post": ""
+}
+],
 "g3-understand-angles-as-turns": [
 {
 "from": null,
@@ -7691,6 +9004,246 @@ null
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we explain why Reem is right.</p><h4>Teaching point</h4><p>3 quarters clockwise and 1 quarter counterclockwise both end pointing left: together they make a full turn.</p><h4>How to do it</h4><ol><li>Try 3 quarters clockwise: left.</li><li>Try 1 quarter counterclo"
+}
+],
+"g3-write-money-using-decimals": [
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "8.60"
+},
+{
+"k": "numberline",
+"from": 8,
+"to": 9,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 8.6,
+"show": "?",
+"answer": "8.60"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 8.6,
+"from": 8,
+"to": 9,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "8.60"
+},
+{
+"k": "numberline",
+"from": 8,
+"to": 9,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 8.6,
+"show": "?",
+"answer": "8.60"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Riyals",
+"Dirhams"
+],
+"rows": [
+"QR 8 and 60 dh",
+"QR 8 and 6 dh"
+],
+"data": [
+[
+"8",
+"60"
+],
+[
+"8",
+"?"
+]
+],
+"corner": "Amount",
+"work": {
+"do": "table",
+"head": [
+"Amount",
+"Riyals",
+"Dirhams"
+],
+"rows": [
+[
+"QR 8 and 60 dh",
+"8",
+"60"
+],
+[
+"QR 8 and 6 dh",
+"8",
+"06@1"
+]
+],
+"hl": [
+0,
+0,
+1
+],
+"say": [
+"Write the riyals first: {8}.",
+"60 dh fills 2 places. Write |QR 8.60|.",
+"6 dh needs a 0 in front: [06]. Write QR 8.06. // 6 dh is 6 hundredths of a riyal. // 6 dh is *06*."
+],
+"eq": [
+"6 dh in 2 places:",
+"06"
+]
+}
+}
+],
+"pre": "0&quot;}]\"></div><h5>Teacher words</h5><p>“Dirhams take 2 places.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "12.09"
+},
+{
+"k": "numberline",
+"from": 12,
+"to": 13,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 12.09,
+"show": "?",
+"answer": "12.09"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 12.09,
+"from": 12,
+"to": 13,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "12.09"
+},
+{
+"k": "numberline",
+"from": 12,
+"to": 13,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 12.09,
+"show": "?",
+"answer": "12.09"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Riyals",
+"Dirhams"
+],
+"rows": [
+"QR 4 and 38 dh",
+"QR 12 and 9 dh"
+],
+"data": [
+[
+"4",
+"38"
+],
+[
+"12",
+"?"
+]
+],
+"corner": "Amount",
+"work": {
+"do": "table",
+"head": [
+"Amount",
+"Riyals",
+"Dirhams"
+],
+"rows": [
+[
+"QR 4 and 38 dh",
+"4",
+"38"
+],
+[
+"QR 12 and 9 dh",
+"12",
+"09@1"
+]
+],
+"hl": [
+0,
+0,
+1
+],
+"say": [
+"Write the riyals first. Then the point. {4}.",
+"38 dh fills 2 places. Write |QR 4.38|.",
+"9 dh needs a 0 in front: [09]. Write QR 12.09. // 9 dh is 9 hundredths of a riyal. // 9 dh is *09*."
+],
+"eq": [
+"9 dh in 2 places:",
+"09"
+]
+}
+}
+],
+"pre": "9&quot;}]\"></div><h5>Teacher words</h5><p>“Dirhams take 2 places.”</p></details>",
+"post": ""
 }
 ],
 "g3-years-months-weeks-and-days": [
@@ -8232,6 +9785,307 @@ null
 {
 "k": "fractionlines",
 "dens": [
+5,
+10
+],
+"marks": [
+"7/5",
+"13/10"
+],
+"to": 2
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+5,
+10
+],
+"line": "7/5"
+},
+{
+"k": "ratiotable",
+"rows": [
+"fifths",
+"tenths"
+],
+"pairs": [
+[
+1,
+2
+],
+[
+7,
+"?"
+]
+],
+"answers": [
+14
+]
+}
+],
+"to": [
+{
+"k": "fractionlines",
+"dens": [
+5,
+10
+],
+"marks": [
+"7/5",
+"13/10"
+],
+"to": 2
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+5,
+10
+],
+"line": "7/5"
+},
+{
+"k": "convert",
+"from": "fifths",
+"to": "tenths",
+"factor": 2,
+"rows": [
+1,
+2,
+3
+],
+"job": {
+"t": "frac",
+"L": [
+[
+7,
+5
+],
+[
+13,
+10
+]
+],
+"ask": "cmp"
+}
+}
+],
+"pre": "</h5><p>“Each fifth is 2 tenths, so 7/5 = 14/10, more than 13/10.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "fractionlines",
+"dens": [
+4,
+12
+],
+"marks": [
+"2 3/4",
+"2 7/12"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+4,
+12
+],
+"line": "2 3/4"
+},
+{
+"k": "ratiotable",
+"rows": [
+"quarters",
+"twelfths"
+],
+"pairs": [
+[
+1,
+3
+],
+[
+3,
+"?"
+]
+],
+"answers": [
+9
+]
+}
+],
+"to": [
+{
+"k": "fractionlines",
+"dens": [
+4,
+12
+],
+"marks": [
+"2 3/4",
+"2 7/12"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+4,
+12
+],
+"line": "2 3/4"
+},
+{
+"k": "convert",
+"from": "fourths",
+"to": "twelfths",
+"factor": 3,
+"rows": [
+1,
+2,
+3
+],
+"job": {
+"t": "frac",
+"L": [
+[
+2,
+3,
+4
+],
+[
+2,
+7,
+12
+]
+],
+"ask": "cmp"
+}
+}
+],
+"pre": "/h5><p>“The wholes are the same, so compare 3/4 = 9/12 with 7/12.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "fractionlines",
+"dens": [
+5,
+8
+],
+"marks": [
+"12/5",
+"12/8"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+5,
+8
+],
+"line": "12/5"
+}
+],
+"to": [
+{
+"k": "fractionlines",
+"dens": [
+5,
+8
+],
+"marks": [
+"12/5",
+"12/8"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+5,
+8
+],
+"line": "12/5"
+},
+{
+"k": "datatable",
+"corner": "Fraction",
+"cols": [
+"Wholes",
+"Left over"
+],
+"rows": [
+"12/5",
+"12/8"
+],
+"data": [
+[
+2,
+"2/5"
+],
+[
+1,
+"4/8"
+]
+],
+"work": {
+"do": "table",
+"head": [
+"Fraction",
+"Wholes",
+"Left over"
+],
+"rows": [
+[
+"12/5",
+"2@1",
+"2/5@1"
+],
+[
+"12/8",
+"1@2",
+"4/8@2"
+]
+],
+"hl": [
+-1,
+0,
+1,
+-1
+],
+"say": [
+"Sara says {12/8 = 12/5}. Make wholes to check.",
+"5 fifths make 1 whole. 12 fifths is |2 wholes| and 2/5.",
+"8 eighths make 1 whole. 12 eighths is ~1 whole~ and 4/8.",
+"2 wholes is more than 1 whole. So 12/5 > 12/8. Is Sara right? [No]. // Fifths are bigger parts than eighths. // *12/5* is greater than *12/8*."
+],
+"eq": [
+"Is Sara right?",
+"No"
+],
+"ans": "no"
+}
+}
+],
+"pre": "rts each, but fifths are bigger than eighths, so 12/5 is greater.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "fractionlines",
+"dens": [
 3,
 6
 ],
@@ -8524,6 +10378,192 @@ null
 }
 ],
 "pre": ">“7 parts each, but quarters are bigger than eighths: 7/4 = 14/8.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "fractionlines",
+"dens": [
+2,
+4
+],
+"marks": [
+"5/2",
+"9/4"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+2,
+4
+],
+"line": "5/2"
+},
+{
+"k": "ratiotable",
+"rows": [
+"halves",
+"quarters"
+],
+"pairs": [
+[
+1,
+2
+],
+[
+5,
+"?"
+]
+],
+"answers": [
+10
+]
+}
+],
+"to": [
+{
+"k": "fractionlines",
+"dens": [
+2,
+4
+],
+"marks": [
+"5/2",
+"9/4"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+2,
+4
+],
+"line": "5/2"
+},
+{
+"k": "convert",
+"from": "halves",
+"to": "fourths",
+"factor": 2,
+"rows": [
+1,
+2,
+3
+],
+"job": {
+"t": "frac",
+"L": [
+[
+5,
+2
+],
+[
+9,
+4
+]
+],
+"ask": "cmp"
+}
+}
+],
+"pre": "ds</h5><p>“Each half is 2 quarters, so 5/2 = 10/4, more than 9/4.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "fractionlines",
+"dens": [
+7
+],
+"marks": [
+"2 3/7"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+7
+],
+"line": "2 3/7"
+},
+{
+"k": "ratiotable",
+"rows": [
+"sevenths",
+"fourteenths"
+],
+"pairs": [
+[
+1,
+2
+],
+[
+3,
+"?"
+]
+],
+"answers": [
+6
+]
+}
+],
+"to": [
+{
+"k": "fractionlines",
+"dens": [
+7
+],
+"marks": [
+"2 3/7"
+],
+"to": 3
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+7
+],
+"line": "2 3/7"
+},
+{
+"k": "convert",
+"from": "sevenths",
+"to": "fourteenths",
+"factor": 2,
+"rows": [
+1,
+2,
+3
+],
+"job": {
+"t": "frac",
+"L": [
+[
+2,
+3,
+7
+],
+[
+2,
+9,
+14
+]
+],
+"ask": "cmp"
+}
+}
+],
+"pre": "/h5><p>“The wholes are the same, so compare 3/7 = 6/14 with 9/14.”</p></details>",
 "post": ""
 }
 ],
@@ -8924,6 +10964,61 @@ null
 "post": ""
 }
 ],
+"g4-convert-improper-fractions-to-mixed-numbers": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 8,
+"step": 1,
+"labels": "all",
+"marks": [
+7.333
+]
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": 7,
+"each": 3,
+"total": 22
+},
+{
+"k": "countingstick",
+"step": 3
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 8,
+"step": 1,
+"labels": "all",
+"marks": [
+7.333
+]
+},
+{
+"k": "barmodel",
+"mode": "group",
+"total": 22,
+"each": 3,
+"groups": "?",
+"fits": "22 ÷ 3 =",
+"gets": 7,
+"then": "7 wholes, and 1 third is left."
+},
+{
+"k": "countingstick",
+"step": 3
+}
+],
+"pre": "thirds make 1 whole, so 22/3 = 7 1/3. The parts are still thirds.”</p></details>",
+"post": ""
+}
+],
 "g4-count-through-zero-in-multiples": [
 {
 "from": null,
@@ -9071,6 +11166,53 @@ null
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we check what Bilal says.</p><h4>Teaching point</h4><p>The bottom layer is 3 by 2 = 6 and the top layer is 2 by 2 = 4: 10. 2 bottom cubes at the back are under the top layer, so Bilal's 8 is too small.</p><h4>How to do it</h4><ol><li>Count the top layer: 4.</li><"
+}
+],
+"g4-decimals-up-to-2-decimal-places": [
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"O",
+"t",
+"h"
+],
+"digits": "7.02"
+},
+{
+"k": "zoomline",
+"n": "7.02",
+"from": 7,
+"to": 8,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"O",
+"t",
+"h"
+],
+"digits": "7.02"
+},
+{
+"k": "zoomline",
+"n": "7.02",
+"from": 7,
+"to": 8,
+"levels": 2
+},
+{
+"k": "arrowcards",
+"n": 7.02,
+"split": true
+}
+],
+"pre": "iv><h5>Teacher words</h5><p>“7.2 has 2 tenths. Asma had 0 tenths.”</p></details>",
+"post": ""
 }
 ],
 "g4-draw-lines-and-angles-accurately": [
@@ -9275,11 +11417,62 @@ null
 "labels": "all"
 },
 {
-"k": "zoomline",
-"n": "0.8",
-"from": 0,
-"to": 2,
-"levels": 1
+"k": "datatable",
+"cols": [
+"Tenths"
+],
+"rows": [
+"0.8",
+"0.9",
+"next: 1"
+],
+"data": [
+[
+"8"
+],
+[
+"9"
+],
+[
+"?"
+]
+],
+"corner": "Count",
+"work": {
+"do": "table",
+"head": [
+"Count",
+"Tenths"
+],
+"rows": [
+[
+"0.8",
+"8"
+],
+[
+"0.9",
+"9"
+],
+[
+"next: 1",
+"10@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"0.8 is {8 tenths}.",
+"0.9 is |9 tenths|.",
+"1 more makes [10] tenths. That is 1. Laith is not right. // 0.10 is only 1 tenth. // After 0.9 comes *1*."
+],
+"eq": [
+"9 tenths + 1 tenth =",
+"10"
+]
+}
 }
 ],
 "to": [
@@ -9291,11 +11484,62 @@ null
 "labels": "all"
 },
 {
-"k": "zoomline",
-"n": "0.8",
-"from": 0,
-"to": 2,
-"levels": 1
+"k": "datatable",
+"cols": [
+"Tenths"
+],
+"rows": [
+"0.8",
+"0.9",
+"next: 1"
+],
+"data": [
+[
+"8"
+],
+[
+"9"
+],
+[
+"?"
+]
+],
+"corner": "Count",
+"work": {
+"do": "table",
+"head": [
+"Count",
+"Tenths"
+],
+"rows": [
+[
+"0.8",
+"8"
+],
+[
+"0.9",
+"9"
+],
+[
+"next: 1",
+"10@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"0.8 is {8 tenths}.",
+"0.9 is |9 tenths|.",
+"1 more makes [10] tenths. That is 1. Laith is not right. // 0.10 is only 1 tenth. // After 0.9 comes *1*."
+],
+"eq": [
+"9 tenths + 1 tenth =",
+"10"
+]
+}
 },
 {
 "k": "countingstick",
@@ -10148,8 +12392,9 @@ null
 {
 "from": [
 {
-"k": "multchart",
-"col": 3
+"k": "countingstick",
+"step": 10,
+"start": 0
 },
 {
 "k": "hundred",
@@ -10241,8 +12486,9 @@ null
 ],
 "to": [
 {
-"k": "multchart",
-"col": 3
+"k": "countingstick",
+"step": 10,
+"start": 0
 },
 {
 "k": "datatable",
@@ -12089,6 +14335,992 @@ null
 }
 ],
 "pre": "h5>Teacher words</h5><p>“20 minutes and 15 minutes is 35 minutes.”</p></details>",
+"post": ""
+}
+],
+"g5-divide-a-fraction-by-an-integer": [
+{
+"from": [
+{
+"k": "fractionbar",
+"den": 16,
+"shaded": 8
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+4,
+16
+],
+"shade": {
+"16": 8,
+"4": 2
+}
+}
+],
+"to": [
+{
+"k": "fractionbar",
+"den": 16,
+"shaded": 8
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+4,
+16
+],
+"shade": {
+"16": 8,
+"4": 2
+}
+},
+{
+"k": "equalgroups",
+"groups": 4,
+"each": "?",
+"total": 8,
+"item": "sixteenths",
+"answer": 2
+}
+],
+"pre": "/h5><p>“The parts did not change size. They are still sixteenths.”</p></details>",
+"post": ""
+}
+],
+"g5-divide-by-a-2-digit-number-with-an-area-model": [
+{
+"from": [
+{
+"k": "areamodel",
+"a": 23,
+"b": 40,
+"split": "place"
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": 23,
+"each": 40,
+"total": "?",
+"answer": 920
+}
+],
+"to": [
+{
+"k": "areamodel",
+"a": 23,
+"b": 40,
+"split": "place"
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": 23,
+"each": 40,
+"total": "?",
+"answer": 920
+}
+],
+"pre": "></ol><h5>Teacher words</h5><p>“Multiply by 4, then make it tens.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1035,
+"b": 23,
+"a": "?",
+"answer": 45
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1035,
+"b": 23,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1035,
+"b": 23,
+"a": "?",
+"answer": 45
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 23,
+"total": 1035,
+"answer": 45
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1035,
+"b": 23,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“23 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 378,
+"b": 14,
+"a": "?",
+"answer": 27
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 378,
+"b": 14,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 378,
+"b": 14,
+"a": "?",
+"answer": 27
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 14,
+"total": 378,
+"answer": 27
+},
+{
+"k": "column",
+"op": "÷",
+"a": 378,
+"b": 14,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“14 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 2592,
+"b": 24,
+"a": "?",
+"answer": 108
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 2592,
+"b": 24,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 2592,
+"b": 24,
+"a": "?",
+"answer": 108
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 24,
+"total": 2592,
+"answer": 108
+},
+{
+"k": "column",
+"op": "÷",
+"a": 2592,
+"b": 24,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“24 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 672,
+"b": 16,
+"a": "?",
+"answer": 42
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 672,
+"b": 16,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 672,
+"b": 16,
+"a": "?",
+"answer": 42
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 16,
+"total": 672,
+"answer": 42
+},
+{
+"k": "column",
+"op": "÷",
+"a": 672,
+"b": 16,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“16 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 525,
+"b": 21,
+"a": "?",
+"answer": 25
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 525,
+"b": 21,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 525,
+"b": 21,
+"a": "?",
+"answer": 25
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 21,
+"total": 525,
+"answer": 25
+},
+{
+"k": "column",
+"op": "÷",
+"a": 525,
+"b": 21,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“21 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1786,
+"b": 38,
+"a": "?",
+"answer": 47
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1786,
+"b": 38,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1786,
+"b": 38,
+"a": "?",
+"answer": 47
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 38,
+"total": 1786,
+"answer": 47
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1786,
+"b": 38,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“38 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 3600,
+"b": 15,
+"a": "?",
+"answer": 240
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 3600,
+"b": 15,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 3600,
+"b": 15,
+"a": "?",
+"answer": 240
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 15,
+"total": 3600,
+"answer": 240
+},
+{
+"k": "column",
+"op": "÷",
+"a": 3600,
+"b": 15,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“15 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 360,
+"b": 15,
+"a": "?",
+"answer": 24
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 360,
+"b": 15,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 360,
+"b": 15,
+"a": "?",
+"answer": 24
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 15,
+"total": 360,
+"answer": 24
+},
+{
+"k": "column",
+"op": "÷",
+"a": 360,
+"b": 15,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“15 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 468,
+"b": 13,
+"a": "?",
+"answer": 36
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 468,
+"b": 13,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 468,
+"b": 13,
+"a": "?",
+"answer": 36
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 13,
+"total": 468,
+"answer": 36
+},
+{
+"k": "column",
+"op": "÷",
+"a": 468,
+"b": 13,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“13 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 704,
+"b": 22,
+"a": "?",
+"answer": 32
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 704,
+"b": 22,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 704,
+"b": 22,
+"a": "?",
+"answer": 32
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 22,
+"total": 704,
+"answer": 32
+},
+{
+"k": "column",
+"op": "÷",
+"a": 704,
+"b": 22,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“22 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 3348,
+"b": 27,
+"a": "?",
+"answer": 124
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 3348,
+"b": 27,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 3348,
+"b": 27,
+"a": "?",
+"answer": 124
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 27,
+"total": 3348,
+"answer": 124
+},
+{
+"k": "column",
+"op": "÷",
+"a": 3348,
+"b": 27,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“27 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1296,
+"b": 54,
+"a": "?",
+"answer": 24
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1296,
+"b": 54,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1296,
+"b": 54,
+"a": "?",
+"answer": 24
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 54,
+"total": 1296,
+"answer": 24
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1296,
+"b": 54,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“54 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 2385,
+"b": 45,
+"a": "?",
+"answer": 53
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 2385,
+"b": 45,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 2385,
+"b": 45,
+"a": "?",
+"answer": 53
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 45,
+"total": 2385,
+"answer": 53
+},
+{
+"k": "column",
+"op": "÷",
+"a": 2385,
+"b": 45,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“45 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1000,
+"b": 24,
+"a": "?",
+"answer": "41 r 16"
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1000,
+"b": 24,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1000,
+"b": 24,
+"a": "?",
+"answer": "41 r 16"
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1000,
+"b": 24,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“24 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1152,
+"b": 32,
+"a": "?",
+"answer": 36
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1152,
+"b": 32,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1152,
+"b": 32,
+"a": "?",
+"answer": 36
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 32,
+"total": 1152,
+"answer": 36
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1152,
+"b": 32,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“32 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 4350,
+"b": 25,
+"a": "?",
+"answer": 174
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 4350,
+"b": 25,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 4350,
+"b": 25,
+"a": "?",
+"answer": 174
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 25,
+"total": 4350,
+"answer": 174
+},
+{
+"k": "column",
+"op": "÷",
+"a": 4350,
+"b": 25,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“25 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1656,
+"b": 36,
+"a": "?",
+"answer": 46
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1656,
+"b": 36,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 1656,
+"b": 36,
+"a": "?",
+"answer": 46
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 36,
+"total": 1656,
+"answer": 46
+},
+{
+"k": "column",
+"op": "÷",
+"a": 1656,
+"b": 36,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“36 times what fits? Take it away. Add the parts on top.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 896,
+"b": 28,
+"a": "?",
+"answer": 32
+},
+{
+"k": "multchart",
+"col": 10
+},
+{
+"k": "column",
+"op": "÷",
+"a": 896,
+"b": 28,
+"layout": "long"
+}
+],
+"to": [
+{
+"k": "areamodel",
+"mode": "divide",
+"area": 896,
+"b": 28,
+"a": "?",
+"answer": 32
+},
+{
+"k": "barmodel",
+"mode": "equal",
+"groups": "?",
+"each": 28,
+"total": 896,
+"answer": 32
+},
+{
+"k": "column",
+"op": "÷",
+"a": 896,
+"b": 28,
+"layout": "long"
+}
+],
+"pre": "s</h5><p>“28 times what fits? Take it away. Add the parts on top.”</p></details>",
 "post": ""
 }
 ],
@@ -15986,6 +19218,290 @@ null
 "post": "<h4>Introduce</h4><p>In this problem b is 2 times a.</p><h4>Teaching point</h4><p>a and b are on a line: 180°, in 3 equal parts (1 for a, 2 for b): 60. a = 60°,"
 }
 ],
+"g5-volume-counting-cubes": [
+{
+"from": [
+{
+"k": "volume",
+"l": 3,
+"w": 2,
+"h": 3,
+"stack": [
+[
+3,
+2,
+1
+],
+[
+3,
+2,
+1
+]
+],
+"unit": "cm³",
+"layers": true
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 3,
+"showTotal": true
+},
+{
+"k": "multchart",
+"col": 3,
+"hit": [
+2,
+3
+]
+}
+],
+"to": [
+{
+"k": "volume",
+"l": 3,
+"w": 2,
+"h": 3,
+"stack": [
+[
+3,
+2,
+1
+],
+[
+3,
+2,
+1
+]
+],
+"unit": "cm³",
+"layers": true
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 3,
+"showTotal": true
+}
+],
+"pre": ">“6 + 4 + 2 = 12. The bottom cubes are hidden but they are there.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "volume",
+"l": 3,
+"w": 2,
+"h": 2,
+"unit": "cm³",
+"layers": true,
+"vs": [
+{
+"l": 3,
+"w": 2,
+"h": 2
+},
+{
+"l": 4,
+"w": 1,
+"h": 2
+},
+{
+"l": 3,
+"w": 2,
+"h": 1
+}
+]
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 3,
+"showTotal": true
+}
+],
+"to": [
+{
+"k": "volume",
+"l": 3,
+"w": 2,
+"h": 2,
+"unit": "cm³",
+"layers": true,
+"vs": [
+{
+"l": 3,
+"w": 2,
+"h": 2
+},
+{
+"l": 4,
+"w": 1,
+"h": 2
+},
+{
+"l": 3,
+"w": 2,
+"h": 1
+}
+]
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 3,
+"showTotal": true
+},
+{
+"k": "multchart",
+"col": 3,
+"hit": [
+2,
+3
+]
+}
+],
+"pre": "<h5>Teacher words</h5><p>“Count the cubes, not how tall it looks.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "volume",
+"l": 4,
+"w": 2,
+"h": 3,
+"stack": [
+[
+3,
+2,
+1,
+1
+],
+[
+2,
+2,
+1,
+1
+]
+],
+"unit": "cm³",
+"layers": true
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 4,
+"showTotal": true
+},
+{
+"k": "multchart",
+"col": 4,
+"hit": [
+2,
+4
+]
+}
+],
+"to": [
+{
+"k": "volume",
+"l": 4,
+"w": 2,
+"h": 3,
+"stack": [
+[
+3,
+2,
+1,
+1
+],
+[
+2,
+2,
+1,
+1
+]
+],
+"unit": "cm³",
+"layers": true
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 4,
+"showTotal": true
+}
+],
+"pre": "5>Teacher words</h5><p>“8 + 4 + 1 = 13. Count from the bottom up.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "volume",
+"l": 2,
+"w": 2,
+"h": 2,
+"stack": [
+[
+2,
+1
+],
+[
+2,
+2
+]
+],
+"unit": "cm³",
+"layers": true
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 2,
+"showTotal": true
+},
+{
+"k": "multchart",
+"col": 2,
+"hit": [
+2,
+2
+]
+}
+],
+"to": [
+{
+"k": "volume",
+"l": 2,
+"w": 2,
+"h": 2,
+"stack": [
+[
+2,
+1
+],
+[
+2,
+2
+]
+],
+"unit": "cm³",
+"layers": true
+},
+{
+"k": "array",
+"rows": 2,
+"cols": 2,
+"showTotal": true
+}
+],
+"pre": "><h5>Teacher words</h5><p>“4 + 2 + 1 = 7. The hidden cube counts.”</p></details>",
+"post": ""
+}
+],
 "k-compare-capacity": [
 {
 "from": [
@@ -16516,6 +20032,65 @@ null
 ],
 "pre": "words</h5><p>“A quarter needs 4 equal parts. B has 4 equal parts.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape that shows a quarter.&quot;, &quot;at&quot;: "
+}
+],
+"k-hours-minutes-and-seconds": [
+{
+"from": [
+{
+"k": "sorter",
+"items": [
+"jump 1 time"
+],
+"answers": [
+0
+],
+"groups": [
+"seconds",
+"minutes",
+"hours"
+]
+},
+{
+"k": "timer",
+"label": "Timer",
+"minutes": 1
+}
+],
+"to": [
+{
+"k": "sorter",
+"items": [
+"jump 1 time"
+],
+"answers": [
+0
+],
+"groups": [
+"seconds",
+"minutes",
+"hours"
+]
+},
+{
+"k": "timer",
+"label": "Timer",
+"minutes": 1
+},
+{
+"k": "clock",
+"time": "8:00",
+"to": "9:00",
+"task": {
+"t": "unit",
+"u": "seconds",
+"what": "Jump 1 time",
+"why": "A jump takes about 1 second."
+}
+}
+],
+"pre": "acher words</h5><p>“Jump is very short. We measure it in seconds.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the seconds card, the"
 }
 ],
 "k-measure-mass": [
@@ -17706,6 +21281,97 @@ null
 ],
 "pre": "s</h5><p>“Rashid started with 3. The whole, 7, goes first. False.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it tru"
+}
+],
+"pk-3-d-shapes-in-the-environment": [
+{
+"from": [
+{
+"k": "shapehunt",
+"mode": "3d",
+"shapes": [
+"cylinder"
+],
+"objects": [
+"castle tower",
+"tin"
+],
+"overlay": true,
+"ask": "cylinder"
+},
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces"
+],
+"task": {
+"t": "almost",
+"a": "castle",
+"b": "cylinder purple",
+"same": "curved all round",
+"diff": "the top",
+"sw": "curved",
+"d1": "bumpy",
+"d2": "flat",
+"why": "The bumps on top stop it being a cylinder."
+}
+}
+],
+"to": [
+{
+"k": "shapehunt",
+"mode": "3d",
+"shapes": [
+"cylinder"
+],
+"objects": [
+"castle tower",
+"tin"
+],
+"overlay": true,
+"ask": "cylinder"
+},
+{
+"k": "sorter",
+"items": [
+"tin",
+"castle tower"
+],
+"groups": [
+"cylinder",
+"almost a cylinder"
+],
+"answers": [
+"cylinder",
+"almost a cylinder"
+]
+},
+{
+"k": "shapes3d",
+"shapes": [
+"cylinder"
+],
+"show": [
+"faces"
+],
+"task": {
+"t": "almost",
+"a": "castle",
+"b": "cylinder purple",
+"same": "curved all round",
+"diff": "the top",
+"sw": "curved",
+"d1": "bumpy",
+"d2": "flat",
+"why": "The bumps on top stop it being a cylinder."
+}
+}
+],
+"pre": "rds</h5><p>“It is almost a cylinder. The bumps make it different.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the cylinder in the castle.&quot;, &quot;correct_when&q"
 }
 ],
 "pk-compare-capacity": [
@@ -20255,7 +23921,241 @@ null
 }
 ],
 "pre": "eacher words</h5><p>“Just under the bananas are the strawberries.”</p></details>",
-"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fruit under th"
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fruit just und"
+}
+],
+"pk-give-instructions-to-build": [
+{
+"from": [
+{
+"k": "topview",
+"items": [
+[
+0,
+1,
+"fence"
+],
+[
+1,
+1,
+"hay"
+],
+[
+3,
+2,
+"tree"
+],
+[
+3,
+1,
+"cow"
+],
+[
+0,
+1,
+"sheep"
+],
+[
+1,
+1,
+"hen"
+],
+[
+2,
+0,
+"dog"
+]
+],
+"cols": 4,
+"rows": 3,
+"view": "side",
+"copy": true,
+"words": true
+},
+{
+"k": "placescene",
+"scene": "park",
+"items": [
+[
+"cow",
+"next to",
+"tree"
+]
+],
+"ask": "next to",
+"hide": true
+},
+{
+"k": "gridmap",
+"job": "same",
+"cols": 4,
+"rows": 3,
+"map": [
+[
+0.5,
+2,
+"tree"
+],
+[
+0.5,
+0.8,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+],
+"models": [
+[
+[
+0.5,
+2,
+"tree"
+],
+[
+1.6,
+1.4,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+]
+],
+"ask": "fix",
+"check": [
+"tree",
+"hay",
+"cow"
+],
+"two": [
+"what we said",
+"the farm"
+],
+"say1": "This is what we said. Look at the farm. Compare them.",
+"words": "*Different*. The cow is next to the hay, not under the tree. Move the cow."
+}
+],
+"to": [
+{
+"k": "topview",
+"items": [
+[
+0,
+1,
+"fence"
+],
+[
+1,
+1,
+"hay"
+],
+[
+3,
+2,
+"tree"
+],
+[
+3,
+1,
+"cow"
+],
+[
+0,
+1,
+"sheep"
+],
+[
+1,
+1,
+"hen"
+],
+[
+2,
+0,
+"dog"
+]
+],
+"cols": 4,
+"rows": 3,
+"view": "side",
+"copy": true,
+"words": true
+},
+{
+"k": "placescene",
+"scene": "park",
+"items": [
+[
+"cow",
+"next to",
+"hay"
+]
+],
+"ask": "next to",
+"hide": true
+},
+{
+"k": "gridmap",
+"job": "same",
+"cols": 4,
+"rows": 3,
+"map": [
+[
+0.5,
+2,
+"tree"
+],
+[
+0.5,
+0.8,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+],
+"models": [
+[
+[
+0.5,
+2,
+"tree"
+],
+[
+1.6,
+1.4,
+"cow"
+],
+[
+2.5,
+1.4,
+"hay"
+]
+]
+],
+"ask": "fix",
+"check": [
+"tree",
+"hay",
+"cow"
+],
+"two": [
+"what we said",
+"the farm"
+],
+"say1": "This is what we said. Look at the farm. Compare them.",
+"words": "*Different*. The cow is next to the hay, not under the tree. Move the cow."
+}
+],
+"pre": "ords</h5><p>“Under and next to are different. Say the right word.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;samediff&quot;, &quot;prompt&quot;: &quot;Show the same card or "
 }
 ],
 "pk-manipulate-shapes": [
@@ -20496,6 +24396,149 @@ null
 ],
 "pre": "</h5><p>“The space has 3 sides. The triangle fits when I turn it.”</p></details>",
 "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to show your answer.&quot;, &quot;correct_when&quot;: &quo"
+}
+],
+"pk-sharing": [
+{
+"from": [
+{
+"k": "unitmeasure",
+"mode": "height",
+"items": [
+{
+"name": "orange",
+"len": 5,
+"color": "orange"
+},
+{
+"name": "purple",
+"len": 2,
+"color": "purple"
+},
+{
+"name": "blue",
+"len": 6,
+"color": "blue"
+}
+]
+},
+{
+"k": "cube",
+"towers": [
+5,
+2,
+6
+]
+}
+],
+"to": [
+{
+"k": "unitmeasure",
+"mode": "height",
+"items": [
+{
+"name": "orange",
+"len": 5,
+"color": "orange"
+},
+{
+"name": "purple",
+"len": 2,
+"color": "purple"
+},
+{
+"name": "blue",
+"len": 6,
+"color": "blue"
+}
+]
+},
+{
+"k": "cube",
+"towers": [
+5,
+2,
+6
+]
+},
+{
+"k": "barchart",
+"cats": [
+"orange",
+"purple",
+"blue"
+],
+"vals": [
+5,
+2,
+6
+],
+"step": 1,
+"max": 7,
+"work": {
+"do": "bars",
+"bars": [
+[
+"orange",
+[
+[
+5,
+"o",
+0,
+"5"
+]
+]
+],
+[
+"purple",
+[
+[
+2,
+"p",
+0,
+"2"
+]
+]
+],
+[
+"blue",
+[
+[
+6,
+"b",
+0,
+"6"
+]
+]
+]
+],
+"max": 7,
+"say": [
+"All 3 stand on the same line. We look for the {shortest}.",
+"Look at the tops. Draw a line at the |lowest top|.",
+"The lowest top is purple. [The purple tower] is the shortest. // Shortest means the lowest top. // The purple tower is the *shortest*."
+],
+"eq": [
+"The shortest:",
+"the purple tower"
+],
+"noaxis": true,
+"lines": [
+[
+2,
+"",
+1
+]
+],
+"ring": [
+1,
+2
+]
+}
+}
+],
+"pre": "p>“Bottoms together. This one stops first, so it is the shortest.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shortest tower.&quot;, &quot;choices&quot;: [&quot;"
 }
 ],
 "pk-visualise-from-different-positions": [

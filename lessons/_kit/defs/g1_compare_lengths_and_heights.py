@@ -29,7 +29,7 @@ L = dict(
     ccss="1.MD.A.1, 2.MD.A.4",
     wrm="WRM Year 2 · Spring Block 3 · Step 3",
     prereq=[
-        dict(q=wq("How long is the crayon?", ruler_cm("crayon", 5, n=7), "{B} cm"), a="5 cm", slide="Where does the crayon start? Where does it end?"),
+        dict(q=wq("How long is the crayon?", ruler_cm("crayon", 5, n=7), "{B} cm"), a="5 cm", slide="How long is the crayon? ___ cm"),
         dict(q=wq("Write &lt;, &gt; or =.", None, "9 {B} 6"), a=">", slide="9 ___ 6"),
         dict(q=wq("Circle the taller one.", heights([("bottle", 30, None), ("plant", 45, None)], H=150, w=70)) + choices(["A", "B"]), a="B",
              slide="Which is taller?"),
