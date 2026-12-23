@@ -1607,7 +1607,7 @@
     return { kind: 'b10', vis: own ? 'b10pic' : 'b10', N, dig, top, own: !!own, ownP: own || null, pic: own ? pic : null, pieces, counters, views, script, ans: fmt(N) };
   }
   // one base-ten piece in style A (3D faces): k 0 a flat (a slab, seen from above), 1 a rod (standing), 2 a cube
-  function b10Piece(k, x, y, lab, role) {
+  function b10Piece(k, x, y, lab, role, big) {   // big: the size of the total under a rod or a cube
     const [f, t, sd, ln] = B10C[k], o = ' stroke="#222" stroke-width="2" stroke-linejoin="round"';
     let s = '';
     if (k === 0) {        // a flat: top face with the 10 x 10 grid, front and side faces; (x, y) is the front-left bottom corner
@@ -1627,14 +1627,14 @@
       s += `<path d="M${x + RW},${y0} l${DX},${-DY} v${RH} l${-DX},${DY} z" fill="${sd}"${o}/>`;
       s += `<rect x="${x}" y="${y0}" width="${RW}" height="${RH}" fill="${f}"${o}/>`;
       let g = ''; for (let i = 1; i < 10; i++) g += `M${x},${y0 + RH * i / 10} h${RW} `; s += `<path d="${g}" stroke="${ln}" stroke-width="1.4"/>`;
-      if (lab != null) s += tag(x + RW / 2 + 6, y + 40, lab, role, 24);
+      if (lab != null) s += tag(x + RW / 2 + 6, y + 44, lab, role === 'done' ? 'given' : role, big || 24);
       return s;
     }
     const CW = 40, DX = 10, DY = 9, y0 = y - CW;   // a cube
     s += `<path d="M${x},${y0} l${DX},${-DY} h${CW} l${-DX},${DY} z" fill="${t}"${o}/>`;
     s += `<path d="M${x + CW},${y0} l${DX},${-DY} v${CW} l${-DX},${DY} z" fill="${sd}"${o}/>`;
     s += `<rect x="${x}" y="${y0}" width="${CW}" height="${CW}" fill="${f}"${o}/>`;
-    if (lab != null) s += tag(x + CW / 2 + 4, y + 38, lab, role, 24);
+    if (lab != null) s += tag(x + CW / 2 + 4, y + 42, lab, role === 'done' ? 'given' : role, big || 24);
     return s;
   }
   // a place value counter (100, 10, 1) in the slides' colours
@@ -1667,10 +1667,10 @@
           for (let q = 0; q < v.shown[0]; q++) g += b10Piece(0, x, base - q * 44, fmt(runOf[0][q]), roleOf(0, q));
           LH = Math.max(LH, base + 50); x += 240 + 80 + 120;
         } else if (j === 1) {          // rods side by side
-          for (let q = 0; q < v.shown[1]; q++) g += b10Piece(1, x + q * 52, base, (q === v.shown[1] - 1 || roleOf(1, q) !== 'done') ? fmt(runOf[1][q]) : null, roleOf(1, q));
+          for (let q = 0; q < v.shown[1]; q++) g += b10Piece(1, x + q * 52, base, (q === v.shown[1] - 1 || roleOf(1, q) !== 'done') ? fmt(runOf[1][q]) : null, roleOf(1, q), v.nowP === 1 && v.nowSet.length > 1 ? 24 : 34);
           LH = Math.max(LH, base + 60); x += Math.max(1, dig[1]) * 52 + 50;
         } else {                       // cubes in rows of 5
-          for (let q = 0; q < v.shown[2]; q++) g += b10Piece(2, x + (q % 5) * 64, base - Math.floor(q / 5) * 100, (q === v.shown[2] - 1 || roleOf(2, q) !== 'done') ? fmt(runOf[2][q]) : null, roleOf(2, q));
+          for (let q = 0; q < v.shown[2]; q++) g += b10Piece(2, x + (q % 5) * 64, base - (Math.ceil(dig[2] / 5) - 1 - Math.floor(q / 5)) * 100, (q === v.shown[2] - 1 || roleOf(2, q) !== 'done') ? fmt(runOf[2][q]) : null, roleOf(2, q), v.nowP === 2 && v.nowSet.length > 1 ? 24 : 34);   // the rows go down, so the last total stands under them
           LH = Math.max(LH, base + 60); x += Math.min(5, dig[2]) * 64 + 30;
         }
         parts.push(g);
@@ -1683,10 +1683,15 @@
       const [x0, y0, W, H0] = p.pic.vb, U = Math.max(W, H0) / 100, m = U * 4, O = p.pic.objs;
       let g = p.pic.inner;
       const pad = U * 1.4;
+      const inOne = [0, 1, 2].map(j => (p.pieces[j] || []).some((a, i) => p.pieces[j].some((b, z) => { if (z <= i) return false; const A = p.ownP[a].box, B = p.ownP[b].box, t = 2 * pad + U; return A.x < B.x + B.w + t && B.x < A.x + A.w + t && A.y < B.y + B.h + t && B.y < A.y + A.h + t; })));
+      for (let j = p.top; j < 3; j++) if (inOne[j] && v.shown[j]) {   // one ring round all of them
+        const B = p.pieces[j].slice(0, v.shown[j]).map(oi => p.ownP[oi].box), x1 = Math.min(...B.map(b => b.x)), y1 = Math.min(...B.map(b => b.y)), x2 = Math.max(...B.map(b => b.x + b.w)), y2 = Math.max(...B.map(b => b.y + b.h)), role = roleOf(j, v.shown[j] - 1);
+        g += `<rect class="ps-ring" x="${(x1 - pad).toFixed(1)}" y="${(y1 - pad).toFixed(1)}" width="${(x2 - x1 + 2 * pad).toFixed(1)}" height="${(y2 - y1 + 2 * pad).toFixed(1)}" rx="${(pad * 1.5).toFixed(1)}" fill="none" stroke="${role === 'now' ? C.now : role === 'res' ? C.res : C.given}" stroke-width="${(role === 'done' ? U * 0.5 : U * 1).toFixed(1)}"/>`;
+      }
       for (let j = p.top; j < 3; j++) p.pieces[j].forEach((oi, q) => {
         if (q >= v.shown[j]) return; const o = p.ownP[oi].box, role = roleOf(j, q);
         const col = role === 'now' ? C.now : role === 'res' ? C.res : C.given;
-        g += `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${(role === 'done' ? U * 0.5 : U * 1).toFixed(1)}"/>`;
+        if (!inOne[j]) g += `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${(role === 'done' ? U * 0.5 : U * 1).toFixed(1)}"/>`;
         // the running total under it, only where it is not printed on another piece (the total beside the chart always shows it)
         const ly = o.y + o.h + pad, lw = fmt(runOf[j][q]).length * U * 1.3, onOther = p.ownP.some((z, zi) => zi !== oi && z.box && z.box.x < o.x + o.w / 2 + lw && z.box.x + z.box.w > o.x + o.w / 2 - lw && z.box.y < ly + U * 5 && z.box.y + z.box.h > ly);
         // thin pieces side by side (rods): only the last count of the step is printed, the counts before it would lie on it

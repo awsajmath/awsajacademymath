@@ -727,7 +727,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 7 kinds of page, with answer keys</small></span></button>
       <button class="big w" data-act="markopen">${I('check')}<span><b>Mark a sheet with the class</b><small>Type the sheet’s code · answers on the board</small></span></button>
       ${recQuick()}
-      ${GID && cache[GID].v && !HOME ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
+      ${GID && cache[GID].v && !HOME ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · ${/^(PK|K)$/.test(GID) ? 12 : 40} facts on paper</small></span></button>` : ''}</div>
       <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
   }
 
