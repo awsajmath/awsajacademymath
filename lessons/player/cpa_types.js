@@ -18526,6 +18526,274 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     s += txt(cx + R + 30, cy + 62, 'clockwise', { size: 20, fill: '#6E4300', anchor: 'start' }) + txt(cx - R - 30, cy + 62, 'counter-', { size: 20, fill: BLUE, anchor: 'end' }) + txt(cx - R - 30, cy + 86, 'clockwise', { size: 20, fill: BLUE, anchor: 'end' });
     return svg(400, 260, s);
   }
+  /* the step pictures: the card's own picture (cells, things, arrows) in one frame, and what each step says on top of it.
+     Turns: a circle in 4 quarters (or the compass, or the clock) beside it. The answer is a ? until the last step, then blue. */
+  const PD_BR = '#6E4300', pdF = z => (+z).toFixed(1), pdDW = '(up|down|left|right|N|E|S|W)', pdIx = s => s.length === 1 ? 'NESW'.indexOf(s) : PD_UD.indexOf(s.toLowerCase());
+  // the svg of the problem: on the card, or (the You Do list) in the pop-up card with the same words
+  function pdCard(el) {
+    if (!el || !el.querySelectorAll) return null; const pick = r => [...r.querySelectorAll('svg')].find(x => !/\blu\b/.test(x.getAttribute('class') || '') && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips, .pm')) && !(x.parentElement && x.parentElement.closest('svg')));
+    const own = pick(el); if (own) return own;
+    const nm = s => String(s || '').replace(/[^A-Za-z0-9.?]+/g, ' ').trim(), w = nm((el.querySelector('.prompt') || el).textContent), sec = (el.closest && el.closest('section')) || el.ownerDocument, tp = [...sec.querySelectorAll('template')].map(x => x.content).find(c => { const p = c && c.querySelector('.prompt'), z = p && nm(p.textContent); return z && z.replace(/^\d+ /, '') && w.replace(/^\d+ /, '').startsWith(z.replace(/^\d+ /, '')); });
+    return tp ? pick(tp) : null;
+  }
+  // the box around one drawn element [x0, y0, x1, y1]; null when it is not known
+  function pdBox(e) {
+    const A = k => parseFloat(e.getAttribute(k)), tg = e.tagName.toLowerCase(), P = L => { const xs = L.filter((_, i) => !(i % 2)), ys = L.filter((_, i) => i % 2); return L.length > 1 ? [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)] : null; }, N = s => (String(s || '').match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
+    if (tg === 'svg') return [A('x') + A('width') * .08, A('y') + A('height') * .08, A('x') + A('width') * .92, A('y') + A('height') * .92];
+    if (tg === 'rect') return [A('x') || 0, A('y') || 0, (A('x') || 0) + A('width'), (A('y') || 0) + A('height')];
+    if (tg === 'circle') return [A('cx') - A('r'), A('cy') - A('r'), A('cx') + A('r'), A('cy') + A('r')];
+    if (tg === 'ellipse') return [A('cx') - A('rx'), A('cy') - A('ry'), A('cx') + A('rx'), A('cy') + A('ry')];
+    if (tg === 'polygon' || tg === 'polyline') return P(N(e.getAttribute('points')));
+    if (tg === 'line') return P([A('x1'), A('y1'), A('x2'), A('y2')]);
+    if (tg === 'path') { const d = e.getAttribute('d') || ''; return /[a-z]/.test(d.replace(/e-?\d/g, '')) ? null : P(N(d.replace(/A[^A-Z]*/g, q => { const n = N(q); return ` ${n.slice(-2).join(' ')} `; }))); }
+    if (tg === 'g') { const t = /translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(e.getAttribute('transform') || ''), b = pdJoin([...e.children].filter(x => x.tagName !== 'text').map(pdBox).filter(Boolean)); if (!b) return null; const o = t ? [+t[1], +t[2]] : [0, 0]; if (/scale\(-1/.test(e.getAttribute('transform') || '')) return [o[0] - b[2], b[1] + o[1], o[0] - b[0], b[3] + o[1]]; return [b[0] + o[0], b[1] + o[1], b[2] + o[0], b[3] + o[1]]; }
+    return null;
+  }
+  const pdJoin = L => L.length ? [Math.min(...L.map(b => b[0])), Math.min(...L.map(b => b[1])), Math.max(...L.map(b => b[2])), Math.max(...L.map(b => b[3]))] : null;
+  // the card read as cells and things: {vb, inner, grid: {x, y, c, n, m} | null, obs: [{b, name, lab, html}]}
+  function pdRead(S) {
+    const vb = (S.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number); if (vb.length !== 4 || vb.some(isNaN)) return null;
+    const K = [...S.children], cells = [], el = [], tx = [], fl = e => String(e.getAttribute('fill') || '').toLowerCase();
+    K.forEach(e => { const tg = e.tagName.toLowerCase(), b = pdBox(e); if (tg === 'text') { tx.push({ x: +e.getAttribute('x'), y: +e.getAttribute('y'), s: e.textContent.trim() }); return; } if (!b || tg === 'line' || fl(e) === 'none' && tg !== 'path' || fl(e) === '#f6e7cf' || tg === 'polyline') return;
+      const w = b[2] - b[0], h = b[3] - b[1]; if (tg === 'rect' && fl(e) === 'white' && w > 50) { cells.push(b); return; } if (tg === 'path' && fl(e) === 'none' && w > 60 && h < 8 || /#666|#555|#e07a1f/.test(fl(e)) || tg === 'g' && /#e07a1f/.test(e.innerHTML) && !/circle/.test(e.innerHTML)) return; el.push({ e, b, f: fl(e), tg }); });
+    let grid = null; if (cells.length > 1) { const c = cells[0][2] - cells[0][0]; grid = { x: Math.min(...cells.map(b => b[0])), y: Math.min(...cells.map(b => b[1])), c, n: new Set(cells.map(b => pdF(b[0]))).size, m: new Set(cells.map(b => pdF(b[1]))).size }; }
+    const at = b => grid ? [Math.floor(((b[0] + b[2]) / 2 - grid.x) / grid.c), Math.floor(((b[1] + b[3]) / 2 - grid.y) / grid.c)] : null, G = [], cube = z => z.tg === 'rect' && z.b[2] - z.b[0] > 55 && z.f !== '#b07a3a';
+    el.forEach(z => { const k = at(z.b), wood = z.f === '#b07a3a', hit = G.filter(g => grid ? g.at[0] === k[0] && g.at[1] === k[1] : g.wood || wood ? g.wood === wood : !cube(z) && !cube(g.L[0]) && g.L.some(y => y.b[0] < z.b[2] + .6 && z.b[0] < y.b[2] + .6 && y.b[1] < z.b[3] + .6 && z.b[1] < y.b[3] + .6)); const g = hit[0] || { L: [], at: k, wood }; if (!hit.length) G.push(g); hit.slice(1).forEach(h => { g.L.push(...h.L); G.splice(G.indexOf(h), 1); }); g.L.push(z); });
+    const COL = { '#d62828': 'red', '#2f6fd1': 'blue', '#3f9b3a': 'green', '#f2c300': 'yellow' };
+    const obs = G.map(g => { const b0 = pdJoin(g.L.map(z => z.b)), hr = g.L.length === 1 && g.L[0].tg === 'path' && g.L[0].f === '#d62828', mw = (b0[0] + b0[2]) / 2, b = hr ? [mw - (mw - b0[0]) * .6, b0[1], mw + (mw - b0[0]) * .6, b0[3]] : b0, z = g.L[0], one = g.L.length === 1, np = (String(z.e.getAttribute('points') || '').match(/-?[\d.]+/g) || []).length / 2, r = (b[2] - b[0]) / 2, cl = COL[z.f];
+      const name = g.wood ? 'table' : one && z.tg === 'circle' ? (z.f === '#222' ? 'dot' : z.f === '#d62828' ? 'counter' : 'circle') : one && z.tg === 'rect' ? 'square' : one && np === 10 ? 'star' : one && np === 3 ? 'triangle' : one && z.f === '#d62828' ? 'heart' : g.L.some(y => y.f === '#7a4a2a') ? 'tree' : one && z.tg === 'svg' && /M8 66|#3f6fb5|#f6b26b|#e04b3c/.test(z.e.innerHTML) ? (/M8 66/.test(z.e.innerHTML) ? 'car' : /#3f6fb5/.test(z.e.innerHTML) ? 'book' : /#f6b26b/.test(z.e.innerHTML) ? 'cup' : 'apple') : g.L.length === 2 && z.tg === 'circle' && g.L[1].tg === 'path' ? 'ball' : g.L.some(y => y.f === '#cfe8fb' || y.tg === 'g' && /#cfe8fb/.test(y.e.innerHTML)) ? 'vehicle' : '';
+      const lb = grid ? null : tx.map(t => ({ t, d: Math.abs(t.x - (b[0] + b[2]) / 2) })).filter(q => q.d < 40 && q.t.y > b[3] - 4).sort((p, q) => p.d - q.d)[0];
+      return { b, at: g.at, name, cube: cube(z) && cl ? `${cl} cube` : '', lab: lb ? lb.t.s : '', html: g.L.map(y => y.e.outerHTML).join('') }; });
+    return { vb, inner: S.innerHTML, grid, obs, cells };
+  }
+  const pdArr = (x1, y1, x2, y2, col) => col ? `<path d="M${pdF(x1)} ${pdF(y1)}L${pdF(x2)} ${pdF(y2)}" fill="none" stroke="${col}" stroke-width="5" marker-end="url(#pdAhM)"/>` : `<path d="M${pdF(x1)} ${pdF(y1)}L${pdF(x2)} ${pdF(y2)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`;
+  const pdDefs = defs + `<defs><marker id="pdAhM" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5F6B7A"/></marker></defs>`;
+  const pdRing = (b, col, w) => `<rect x="${pdF(b[0])}" y="${pdF(b[1])}" width="${pdF(b[2] - b[0])}" height="${pdF(b[3] - b[1])}" rx="12" fill="none" stroke="${col}" stroke-width="${w || 5}"/>`;
+  // words and one answer box in a line: 'The star is', ['left'], 'of the tree'; an array is the box (null: ?)
+  function pdLine(cx, y, segs, sz, mx) {
+    const wd = s => String(s).length * sz * .54, bw = z => Math.max(74, wd(z[0] || z[1] || '?') + 34), W = segs.reduce((a, z) => a + (Array.isArray(z) ? bw(z) : wd(z)), 0) + 14 * (segs.length - 1); if (W > (mx || 780)) return pdLine(cx, y, segs, sz - 2, mx); let x = cx - W / 2, s = '';
+    segs.forEach(z => { if (Array.isArray(z)) { const w = bw(z); s += `<rect x="${pdF(x)}" y="${pdF(y - sz * .82)}" width="${pdF(w)}" height="${pdF(sz * 1.64)}" rx="10" fill="#fff" stroke="${z[0] ? BLUE : GOLD}" stroke-width="${z[0] ? 4 : 3}"/>` + txt(pdF(x + w / 2), y + 1, z[0] || '?', { size: sz, w: 800, fill: z[0] ? BLUE : PD_BR }); x += w + 14; } else { s += txt(pdF(x + wd(z) / 2), y + 1, z, { size: sz }); x += wd(z) + 14; } });
+    return s;
+  }
+  // ---- places and moves
+  function pdPlace(q, s) {
+    const C = q.card, tbl = C.obs.find(o => o.name === 'table' && q.kind !== 'moves'), [vx, vy, vw, vh] = tbl ? [C.vb[0], tbl.b[1] - 12, C.vb[2], C.vb[1] + C.vb[3] - tbl.b[1] + 12] : C.vb, wide = vw / vh > 1.8 || q.hz || !!tbl, top = wide ? 74 : 20, k = wide ? Math.min(740 / vw, 172 / vh, 2.1) : Math.min(410 / vw, (C.grid && C.grid.m > 1 ? 322 : 300) / vh), ox = wide ? 400 - vw * k / 2 : 225 - vw * k / 2, oy = wide ? top : (340 - vh * k) / 2;
+    const X = x => ox + (x - vx) * k, Y = y => oy + (y - vy) * k, B = (b, p) => [X(b[0]) - p, Y(b[1]) - p, X(b[2]) + p, Y(b[3]) + p], G = C.grid, cel = a => { const x = G.x + a[0] * G.c, y = G.y + a[1] * G.c; return [x, y, x + G.c, y + G.c]; }, obB = o => G ? B(cel(o.at), -4) : B(o.b, o.name === 'table' ? 4 : 7);
+    let g = pdDefs + `<g transform="translate(${pdF(ox - vx * k)} ${pdF(oy - vy * k)}) scale(${k.toFixed(3)})">${C.inner}</g>`;
+    const bot = oy + vh * k, col = 620, low = Math.max(300, bot + 34), gy = G ? Y(G.y) : 0, cc = a => { const b = cel(a); return [X((b[0] + b[2]) / 2), Y((b[1] + b[3]) / 2)]; }, D = { left: [-1, 0], right: [1, 0], up: [0, -1], down: [0, 1] };
+    // the way each word goes from the given thing
+    if (s.dirs && s.dirs.length && q.Y) { const b = B(q.Y.b, 0), mx = (b[0] + b[2]) / 2, my = (b[1] + b[3]) / 2, tb = q.Y.name === 'table'; s.dirs.forEach(d => {
+      const rim = ox + vw * k, big = !wide && (G || C.cells.length === 1 || /#f6e7cf/.test(C.inner)); if (big && (d === 'left' || d === 'right')) { const x = rim + (d === 'left' ? 150 : 40), z = d === 'left' ? -1 : 1; g += pdArr(x, my, x + z * 110, my) + txt(pdF(x + z * 50), pdF(my - 26), d, { size: 28, fill: PD_BR }); }
+      else if (d === 'left' || d === 'right') { const z = d === 'left' ? -1 : 1, y = wide ? oy - 20 : b[1] - 22, L = Math.min(150, d === 'left' ? mx - 24 : 776 - mx); g += pdArr(mx + z * 14, y, mx + z * Math.max(60, L), y) + txt(pdF(mx + z * (Math.max(60, L) / 2 + 12)), pdF(y - 24), d, { size: 28, fill: PD_BR }); }
+      else if (d === 'on' || d === 'above' && tb) g += pdArr(b[2] + 34, b[1] - 2, b[2] + 34, b[1] - 62) + txt(pdF(b[2] + 54), pdF(b[1] - 34), d, { size: 28, fill: PD_BR, anchor: 'start' });
+      else if (tb) { if (d !== 'behind') g += pdArr(b[2] + 34, b[1] + 16, b[2] + 34, b[1] + 82) + txt(pdF(b[2] + 54), pdF(b[1] + 50), d, { size: 28, fill: PD_BR, anchor: 'start' }); }
+      else if (d !== 'behind') { const x = big ? rim + 24 : b[2] + 34, z = d === 'above' ? -1 : 1; g += pdArr(x, my + z * 12, x, Math.max(10, Math.min(332, my + z * 92))) + txt(pdF(x + 18), pdF(my + z * 54), d, { size: 28, fill: PD_BR, anchor: 'start' }); }
+      if (d === 'behind' && q.X) { const w = 92 / Math.max(q.Y.b[2] - q.Y.b[0], q.Y.b[3] - q.Y.b[1]), px = wide ? 96 : 640, py = wide ? 190 : 94, yb = q.Y.b, xb = q.X.b, put = (o, x, y) => `<g transform="translate(${pdF(x - (o.b[0] + o.b[2]) / 2 * w)} ${pdF(y - (o.b[1] + o.b[3]) / 2 * w)}) scale(${w.toFixed(3)})">${o.html}</g>`;
+        g += put(q.X, px + 14, py - (yb[3] - yb[1]) * w / 2 - (xb[3] - xb[1]) * w * .12) + put(q.Y, px, py) + txt(px, pdF(py + (yb[3] - yb[1]) * w / 2 + 24), 'behind', { size: 24, fill: PD_BR }); } }); }
+    if (s.both) { const [a, b] = [q.L, q.Rr].map(o => B(o.b, 0)), m = B(q.X.b, 0), y = oy - 20, x = (m[0] + m[2]) / 2; if (a && b) g += pdArr(x - 14, y, (a[0] + a[2]) / 2, y) + pdArr(x + 14, y, (b[0] + b[2]) / 2, y) + txt(pdF(x), pdF(y - 24), 'between', { size: 28, fill: PD_BR }); }
+    // the way it faces: forward and backward
+    if (s.face) { const v = D[s.face], bk = PD_OPP[s.face]; if (wide) { const p = [Math.max(s.back || q.back0 ? 230 : 30, Math.min(s.back || q.back0 ? 570 : 770, cc(q.th.at)[0]))], y = bot + 18, z = v[0]; g += pdArr(p[0] + z * 16, y, p[0] + z * 120, y) + txt(pdF(p[0] + z * 134), y, 'forward', { size: 24, fill: PD_BR, anchor: z > 0 ? 'start' : 'end' }) + (s.back ? pdArr(p[0] - z * 16, y, p[0] - z * 70, y, '#5F6B7A') + txt(pdF(p[0] - z * 84), y, 'backward', { size: 24, fill: '#5F6B7A', anchor: z > 0 ? 'end' : 'start' }) : ''); }
+      else { const x = col, y = v[0] ? 74 : 96, o = q.th, w = 56 / (o.b[2] - o.b[0]); g += `<g transform="translate(${pdF(x - (o.b[0] + o.b[2]) / 2 * w)} ${pdF(y - (o.b[1] + o.b[3]) / 2 * w)}) scale(${w.toFixed(3)})">${o.html}</g>` + pdArr(x + v[0] * 36, y + v[1] * 36, x + v[0] * 84, y + v[1] * 78) + (v[0] ? txt(x + v[0] * 80, y - 34, 'forward', { size: 24, fill: PD_BR }) : txt(x + 24, y + v[1] * 58, 'forward', { size: 24, fill: PD_BR, anchor: 'start' }));
+        if (s.back) g += pdArr(x - v[0] * 36, y - v[1] * 36, x - v[0] * 84, y - v[1] * 78, '#5F6B7A') + (v[0] ? txt(x - v[0] * 80, y - 34, 'backward', { size: 24, fill: '#5F6B7A' }) : txt(x + 24, y - v[1] * 58, 'backward', { size: 24, fill: '#5F6B7A', anchor: 'start' })); } }
+    if (s.st0 && q.th && G) { const b = B(cel(q.th.at), 0); g += wide ? txt(pdF((b[0] + b[2]) / 2 - (s.d0 === 'right' ? 32 : s.d0 === 'left' ? -32 : 0)), pdF(b[1] - 20), 'start', { size: 22, w: 700, fill: PD_BR }) : (z => `<rect x="${pdF((b[0] + b[2]) / 2 - 26)}" y="${pdF(z - 11)}" width="52" height="21" fill="#fff"/>` + txt(pdF((b[0] + b[2]) / 2), pdF(z), 'start', { size: 20, w: 700, fill: PD_BR }))((s.legs[0] || [])[1] === 'down' ? b[1] - 13 : b[3] + 14); }
+    if (s.path) { const a = cc(q.th.at), v = D[s.path]; g += wide ? '' : pdArr(a[0] + v[0] * 26, a[1] + v[1] * 26, a[0] + v[0] * 84, a[1] + v[1] * 84) + ''; }
+    // the hops, one a square
+    let p = q.th && q.th.at.slice(); (s.legs || []).forEach((L, i) => { const v = D[L[1]]; for (let j = 1; j <= L[0]; j++) { const a = cc(p), n = [p[0] + v[0], p[1] + v[1]], b = cc(n), h = G.c * k / 2, dn = wide && i > 0;
+      if (v[0]) { const y = dn ? Y(G.y + G.c) + 6 : wide ? gy - 4 : a[1] - h * .5, z = dn ? 1 : -1, pk = wide ? 46 : 36; g += `<path d="M${pdF(a[0] + v[0] * 5)} ${pdF(y)}Q${pdF((a[0] + b[0]) / 2)} ${pdF(y + z * pk)} ${pdF(b[0] - v[0] * 5)} ${pdF(y)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + (wide ? '' : `<rect x="${pdF((a[0] + b[0]) / 2 - 10)}" y="${pdF(y - 48)}" width="20" height="24" rx="5" fill="#fff"/>`) + txt(pdF((a[0] + b[0]) / 2), pdF(y + z * (wide ? 42 : 36)), j, { size: 27, w: 800, fill: PD_BR }); }
+      else { const x = a[0] + h * .5; g += `<path d="M${pdF(x)} ${pdF(a[1] + v[1] * 5)}Q${pdF(x + 36)} ${pdF((a[1] + b[1]) / 2)} ${pdF(x)} ${pdF(b[1] - v[1] * 5)}" fill="none" stroke="${GOLD}" stroke-width="4.5" marker-end="url(#cpaAh)"/>` + `<rect x="${pdF(x + 24)}" y="${pdF((a[1] + b[1]) / 2 - 12)}" width="20" height="24" rx="5" fill="#fff"/>` + txt(pdF(x + 34), pdF((a[1] + b[1]) / 2 + 1), j, { size: 25, w: 800, fill: PD_BR }); }
+      p = n; } });
+    // the place for the drawing
+    (s.space || []).forEach(z => { const d = { above: 'up', below: 'down', under: 'down' }[z.d] || z.d, v = D[d], b = G ? B(cel([q.Y.at[0] + v[0], q.Y.at[1] + v[1]]), -5) : (() => { const o = B(q.Y.b, 0), w = o[2] - o[0], h = Math.min(o[3] - o[1], 90), cx = (o[0] + o[2]) / 2, y = v[1] > 0 ? o[3] + 14 : o[1] - 14 - h; return [cx - h / 2 - 8, y, cx + h / 2 + 8, y + h]; })();
+      if (!s.done) g += `<rect x="${pdF(b[0])}" y="${pdF(b[1])}" width="${pdF(b[2] - b[0])}" height="${pdF(b[3] - b[1])}" rx="8" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 6"/>`; else g += pdShape(z.w, (b[0] + b[2]) / 2, (b[1] + b[3]) / 2, Math.min(b[2] - b[0], b[3] - b[1]) * .36); });
+    if (s.end && p) { const c = cc(p); if (q.draw === 'dot') g += `<ellipse cx="${pdF(c[0])}" cy="${pdF(c[1])}" rx="12" ry="12" fill="${BLUE}"/>`; else { const o = q.th; g += `<g transform="translate(${pdF(ox - vx * k + (p[0] - o.at[0]) * G.c * k)} ${pdF(oy - vy * k + (p[1] - o.at[1]) * G.c * k)}) scale(${k.toFixed(3)})">${o.html}</g>` + pdRing(B(cel(p), -4), BLUE); } }
+    // rings: gold while looking, blue for the answer
+    const ring = (o, c) => o ? pdRing(obB(o), c) : ''; (s.blue || []).forEach(o => { g += ring(o, BLUE); }); (s.gold || []).filter(o => !(s.blue || []).includes(o)).forEach(o => { g += ring(o, GOLD); }); (s.tour || []).forEach((o, i) => { if (o) { const b = obB(o); g += fdpG(i, pdF(b[0]), pdF(b[1]), pdF(b[2] - b[0]), pdF(b[3] - b[1])); } });
+    if (s.tip && q.Y) { const b = B(q.Y.b, 0), y = s.tip === 'up' ? b[1] : b[3]; g += pdRing([b[0] - 6, y - 26 + (s.tip === 'up' ? 20 : -20), b[2] + 6, y + 26 + (s.tip === 'up' ? 20 : -20)], GOLD); }
+    if (s.updn) g += pdArr(540, 150, 540, 60) + txt(566, 100, 'up', { size: 30, fill: PD_BR, anchor: 'start' }) + pdArr(540, 190, 540, 280) + txt(566, 240, 'down', { size: 30, fill: PD_BR, anchor: 'start' });
+    // the answer line: under a wide picture, beside a tall one
+    const A = q.line(s); s.beh = /behind/.test(q.t); if (A) { if (wide) g += pdLine(400, Math.max(bot + (s.face || q.face0 ? 62 : 44), 296), A, 28); else { const L = q.stack ? A : [A], y0 = q.kind === 'moves' ? 236 : L.length > 2 ? (s.beh ? 204 : 120) : 170; L.forEach((z, i) => { g += pdLine(q.kind === 'moves' || q.kind === 'point' ? (q.kind === 'point' ? 690 : col) : 640, y0 + i * 56, Array.isArray(z) ? z : [z], 28, q.kind === 'point' ? 200 : 320); }); } }
+    return svg(800, wide ? Math.max(bot + (s.face || q.face0 ? 92 : 74), 328) : 340, g);
+  }
+  // a shape to draw, in blue lines
+  function pdShape(w, x, y, r) {
+    const at = `fill="#DCE9FA" stroke="${BLUE}" stroke-width="4" stroke-linejoin="round"`, P = (n, f) => Array.from({ length: n }, (_, i) => { const [t, z] = f(i); return `${pdF(x + z * Math.sin(t))},${pdF(y - z * Math.cos(t))}`; }).join(' ');
+    if (w === 'circle') return `<ellipse cx="${pdF(x)}" cy="${pdF(y)}" rx="${pdF(r)}" ry="${pdF(r)}" ${at}/>`; if (w === 'square') return `<rect x="${pdF(x - r)}" y="${pdF(y - r)}" width="${pdF(2 * r)}" height="${pdF(2 * r)}" ${at}/>`;
+    if (w === 'star') return `<polygon points="${P(10, i => [i * Math.PI / 5, i % 2 ? r * .5 : r * 1.12])}" ${at}/>`; if (w === 'triangle') return `<polygon points="${pdF(x)},${pdF(y - r)} ${pdF(x + r)},${pdF(y + r * .8)} ${pdF(x - r)},${pdF(y + r * .8)}" ${at}/>`;
+    return `<path d="M${pdF(x)} ${pdF(y + r)}C${pdF(x - r * 1.7)} ${pdF(y - r * .2)} ${pdF(x - r * .7)} ${pdF(y - r * 1.4)} ${pdF(x)} ${pdF(y - r * .55)}C${pdF(x + r * .7)} ${pdF(y - r * 1.4)} ${pdF(x + r * 1.7)} ${pdF(y - r * .2)} ${pdF(x)} ${pdF(y + r)}Z" ${at}/>`;
+  }
+  // the words of a place or move problem -> what stays the same (q) and what each step adds
+  function pdPlaceQ(C, t, S) {
+    const A = S.join(' '), Z = S[S.length - 1] || '', q = { card: C, t }, ob = C.obs, low = s => s.toLowerCase(), by = n => { n = low(n); return ob.find(o => o.name === n || o.cube === n || low(o.lab) === n) || (/^(car|bus|token)$/.test(n) ? ob.find(o => o.name === 'vehicle') : null) || (n === 'counter' && ob.find(o => o.name !== 'star')) || null; };
+    const vert = /above|below|\bon\b|under|behind/i; let m;
+    if (/Does the arrow point up or down/.test(t)) { q.kind = 'point'; q.Y = ob[0]; q.line = s => [[s.word]]; return q.Y ? q : null; }
+    if ((m = /(?:The|Is the) ([a-z]+(?: cube)?) (?:is )?(?:to the )?(?:left|right|on|above|below)?.*?\b(?:the) ([a-z]+(?: cube)?)[.?]/.exec((/So (?:circle \w+: )?(the .*?\.)/.exec(Z) || ['', ''])[1].replace(/^the/, 'The')) || (/Look at the ([a-z ]+?)\./.exec(A) && null)) && /\b(left|right|above|below|under|on|behind)\b/.test(Z) && !/Draw|draw|Move|moves/.test(t + Z) && !/between/.test(Z) || (/^(?:Is |The |Circle the word|Look at the)/.test(t) && /\b(above|below|left|right|under)\b/.test(t) && !/moves|Draw/.test(t) && !m)) {
+      q.kind = 'rel'; const w = (/\b(left|right|above|below|under|on|behind)\b(?! hand)/.exec(Z.replace(/^So circle \w+: /, 'So ')) || [])[1]; let x = m && m[1], y = m && m[2]; if (!m) { const r = /[Tt]he ([a-z]+(?: cube)?) is (?:to )?the (?:of the )?([a-z]+(?: cube)?)\./.exec(t) || /[Tt]he ([a-z]+) is (?:\w+ \w+) the ([a-z]+)\./.exec(t) || /the ([a-z]+) .*? the ([a-z]+)\?/.exec(t); if (r) { x = r[1]; y = r[2]; } }
+      if (!x || !y) return null; q.X = by(x); q.Y = by(y); if ((!q.X || !q.Y) && ob.length === 2) { if (q.X) q.Y = ob.find(o => o !== q.X); else if (q.Y) q.X = ob.find(o => o !== q.Y); else if (w) { const s = ob.slice().sort((a, b) => vert.test(w) ? a.b[1] - b.b[1] : a.b[0] - b.b[0]), f = /above|on|left/.test(w); q.X = s[f ? 0 : 1]; q.Y = s[f ? 1 : 0]; } }
+      if (!q.X || !q.Y || q.X === q.Y) return null; const hz = !/above|below|under|\bon\b|behind/.test(t); q.word = w; q.hz = hz; const vw = hz || C.vb[2] / C.vb[3] > 1.8 || q.Y.name === 'table', a = `The ${x} is`, b = `the ${y}.`;
+      q.stack = !vw; q.line = s => { const bx = [s.word], L = hz ? [a + (/to the/.test(Z + (/Is the/.test(t) ? '' : t)) ? ' to the' : ''), bx, 'of ' + b] : [a, bx, b]; return vw ? L : L.map(z => [z]); }; return q; }
+    if ((m = /Circle 2 words\. The ([a-z]+) is between/.exec(t)) || (m = /between the ([a-z]+) and the ([a-z]+)/.exec(t))) { q.kind = 'btw'; const L = ob.slice().sort((a, b) => a.b[0] - b.b[0]); if (L.length !== 3) return null; q.X = L[1]; q.L = L[0]; q.Rr = L[2]; q.two = /2 words/.test(t); q.line = q.two ? s => [`The ${m[1]} is between the`, [s.word && L[0].lab], 'and the', [s.word && L[2].lab]] : s => [`between the ${m[1]} and the ${m[2]}:`, [s.word && L[1].lab]]; return q; }
+    if ((m = /Find the shape\. It is to the right of the (\w+)\. It is to the left of the (\w+)/.exec(t))) { q.kind = 'two'; q.Y = by(m[1]); q.X = by(m[2]); if (!q.Y || !q.X) return null; q.right = ob.filter(o => o.b[0] > q.Y.b[2]); q.left = ob.filter(o => o.b[2] < q.X.b[0]); q.ans = q.right.filter(o => q.left.includes(o)); q.line = s => ['The shape is', [s.word && q.ans[0].lab]]; return q; }
+    if ((m = /Circle (all )?the \w+ (?:just )?to the (left|right) of the ([a-z]+)/.exec(t))) { q.kind = 'find'; q.Y = by(m[3]); if (!q.Y) return null; const L = ob.filter(o => m[2] === 'left' ? o.b[2] <= q.Y.b[0] + 1 : o.b[0] >= q.Y.b[2] - 1).sort((a, b) => m[2] === 'left' ? b.b[0] - a.b[0] : a.b[0] - b.b[0]); q.ans = m[1] ? L : L.slice(0, 1); if (!L.length) return null; q.dir = m[2]; const an = Z.replace(/^So circle (the )?/, '').replace(/\.$/, ''); q.line = s => [`${m[2]} of the ${m[3]}:`, [s.word && an]]; return q; }
+    if ((m = [...t.matchAll(/Draw an? (\w+) (?:(above|below|under)|to the (left|right) of) the (\w+)/g)]).length) { q.kind = 'draw'; q.Y = by(m[0][4]); if (!q.Y) return null; q.items = m.map(z => ({ w: z[1], d: z[2] || z[3] })); q.line = () => null; return q; }
+    if (/\b(counter|token|car|bus|star|square|circle|triangle|heart)\b/.test(t) && C.grid && /[Mm]ove/.test(t)) {
+      m = /(?:[Tt]he|Move the) (counter|token|car|bus|star|square|circle|triangle|heart)/.exec(t); q.kind = 'moves'; q.th = by(m[1]) || ob.find(o => !/dot|star/.test(o.name)); if (!q.th) return null; q.to = ob.find(o => o !== q.th && (o.name === 'dot' || o.name === 'star')); q.lr = /← left/.test(C.inner); q.face0 = /faces|Forward/.test(A); q.back0 = /other way|Backward/.test(A); q.fc = (/faces (left|right|up|down)/.exec(t) || [])[1] || (q.th.name === 'vehicle' ? (/scale\(-1/.test(q.th.html) ? 'left' : 'right') : null); const pl = (/<polyline points="([^"]+)"/.exec(C.inner) || ['', ''])[1].split(/[ ,]+/).map(Number), nP = pl.length; if (nP > 3) q.way = Math.abs(pl[nP - 2] - pl[0]) > 5 ? (pl[nP - 2] > pl[0] ? 'right' : 'left') : pl[nP - 1] > pl[1] ? 'down' : 'up';
+      q.draw = /Draw a dot|draw a dot/.test(t + Z) ? 'dot' : /Draw (it|where)/.test(t) ? 'it' : ''; const T = q.to && [q.to.at[0] - q.th.at[0], q.to.at[1] - q.th.at[1]], fw = /forwards backwards|forwardsbackwards/.test(t), nn = /\bsquares?\b|How many/.test(t) && !q.draw && !/moves 1 square down|moves to the right/.test(t);
+      const lg = [...(A.matchAll(/(\d) squares? (left|right|up|down)/g))]; q.goal = T; let f;
+      if (q.draw) q.line = () => null;
+      else if (/Complete the moves/.test(t) && (f = /So write (\d) squares? (\w+), then (\d) squares? (\w+)/.exec(Z) || /squares (\w+) squares (\w+)()()/.exec(t))) { const [d1, d2] = f[3] ? [f[2], f[4]] : [f[1], f[2]]; q.stack = true; q.line = s => [[[s.word && f[1]], `squares ${d1}`], [[s.word && f[3]], `squares ${d2}`]]; }
+      else { const nz = (/(\d) squares?/.exec(Z) || (/(\d)/.exec(Z)) || [])[1], dz = (/\b(left|right|up|down)\b/.exec(Z.replace(/^So write \d and /, '')) || [])[1], wz = (/(forward|backward)/.exec(Z) || [])[1], askD = /Circle the direction/.test(t), gv = (/moves (\d) square/.exec(t) || [])[1], hd = (/squares (?:does it move to the )?(left|right|down|up)\b/.exec(t) || [])[1], fwd = /move forwards\?|moves forwards to/.test(t);
+        q.line = s => nn && fw ? [[s.word && wz + 's'], [s.word && nz], 'squares'] : fw ? (L => q.stack ? L.map(z => [z]) : L)(['It moves' + (gv ? ` ${gv} square` : ''), [s.word && wz + 's']]) : askD && nn ? [[s.word && nz], 'squares', [s.word && dz]] : askD ? [q.to ? 'It moves' : '', [s.word && dz]].filter(Boolean) : [[s.word && nz], 'squares' + (hd ? ' ' + (/^(left|right)$/.test(hd) ? hd : hd) : fwd ? ' forward' : '')]; }
+      if (fw && !nn && C.vb[2] < C.vb[3]) q.stack = true; if (!C.grid || q.th.at == null) return null; return q; }
+    return null;
+  }
+  function pdPlaceS(q, S, see) {
+    const out = [], nL = S.length - 1, ob = q.card.obs; let st = { dirs: [], gold: [], legs: [], space: [] };
+    S.forEach((x, k) => { const n = Object.assign({}, st, { tour: null, dirs: st.dirs.slice(), gold: st.gold.slice(), legs: st.legs.slice(), space: st.space.slice() }), last = k === nL && !see, add = o => { if (o && !n.gold.includes(o)) n.gold.push(o); }; let m;
+      const words = (/^(Left|Right|Above|Below|On|Under|Behind)\b/.test(x) || /(Left|Right|Above|Below|On|Under|Behind) (is|means)/.test(x)) ? [...x.matchAll(/\b(Left|Right|Above|Below|On|Under|Behind) (?:is|means)/g)].map(z => z[1].toLowerCase()) : [];
+      if (q.kind === 'point') { if (/^Look at the tip/.test(x)) n.tip = /at the top/.test(S.join(' ')) ? 'up' : /at the bottom/.test(S.join(' ')) ? 'down' : null; if (/Up is/.test(x)) n.updn = true; if (/^The tip is/.test(x)) n.gold = [], n.tour = [q.Y]; if (last) { n.word = (/points (up|down)/.exec(x) || [])[1]; } out.push(st = n); return; }
+      if (q.kind !== 'moves') {
+        if (/finger|^Find the/.test(x)) { if (q.kind === 'btw' && !q.two) { add(q.L); add(q.Rr); } else add(q.kind === 'btw' ? q.X : q.Y); } if (/look at the/i.test(x) && q.kind === 'rel') { if (/^(Find|Put)/.test(x)) add(q.X); else if (n.gold.includes(q.X)) n.tour = [q.Y, q.X]; else add(q.X); }
+        if (words.length) { words.forEach(w => { if (!n.dirs.includes(w)) n.dirs.push(w); }); } if (/L is for left/.test(x)) n.dirs.push('left'); if (/Between means/.test(x)) n.both = true;
+        if (q.kind === 'rel' && /^The .* is (on the|low|high)/.test(x) && !last) { n.gold.includes(q.X) ? n.tour = [q.Y, q.X] : add(q.X); }
+        if (q.kind === 'btw' && q.two) { if (/Look left/.test(x)) add(q.L); if (/Look right/.test(x)) add(q.Rr); } if (q.kind === 'btw' && !q.two && /Look at/.test(x) && !see) n.tour = [q.X];
+        if (q.kind === 'btw' && see && /Look at the thing on each side|Touch the toy on each side/.test(x)) n.tour = [q.L, q.Rr];
+        if (q.kind === 'find' && /Look at (the|every)/.test(x) && !/^Put/.test(x)) q.ans.forEach(o => see ? 0 : add(o)); if (q.kind === 'two') { if (/find the/.test(x)) { add(q.X); n.tour = q.left; } else if (/Shapes to its right/.test(x)) n.tour = q.right; else if (/Only/.test(x)) q.ans.forEach(add); }
+        if (q.kind === 'draw') { q.items.forEach(z => { if (n.space.includes(z)) return; const wd = { above: /Go up|goes in the square over|1 box up|Above means/, below: /Go down|under the star|Below means|1 box down/, left: /that side|1 box left|Left is/, right: /that side|1 box right|Right is/ }[z.d]; if (last || see && new RegExp(`counter for the ${z.w}`).test(x) || /Find the (next|space)|Go (up|down)|goes in|Move 1 box/.test(x) && wd.test(x)) n.space.push(z); }); if (last) n.done = true; }
+        if (last) { n.word = q.word || 1; if (q.kind === 'rel') { n.blue = [q.X]; } else if (q.kind === 'btw') n.blue = q.two ? [q.L, q.Rr] : [q.X]; else if (q.ans) n.blue = q.ans; }
+      } else {
+        const D = q.goal, dirW = (/(?:Move|move|Jump|jump|moves?) (?:it )?(?:\d squares? )?(?:to the )?(left|right|up|down)\b/.exec(x) || [])[1], L = (/: ((?:\d(?:, )?)+)\./.exec(x) || [])[1], nm = L ? L.split(', ').length : 0;
+        if ((m = /(?:faces|Forward is(?: the way it faces:)?|Forwards? is) (left|right|up|down)/.exec(x))) n.face = m[1]; if (/Backward is/.test(x)) n.back = true; if (/^Put your finger|^Find the/.test(x) && !n.gold.includes(q.th)) add(q.th); if (/[Ff]ind the (dot|star)/.test(x)) add(q.to); if (/(The (dot|star) is|^Is the star)/.test(x)) { add(q.th); if (n.gold.includes(q.to)) n.tour = [q.th, q.to]; else add(q.to); if (n.face && /other way/.test(x)) n.back = true; if (!/^Is/.test(x) && (m = /\b(left|right|up)\b/.exec(x))) n.path = m[1]; }
+        if (see && q.fc && /Forwards is the way|Step forwards/.test(x)) { n.face = q.fc; n.back = true; }
+        if (/Do not count/.test(x)) n.st0 = true; if (/not the way it faces|the other way/.test(x)) n.back = true;
+        if (see && !n.legs.length && !/^Put a /.test(x) && /\b([Jj]ump|[Mm]ove)\b/.test(x)) { const v = (/squares (left|right|up|down) first/.exec(x) || /squares (left|right|up|down) squares/.exec(q.t) || [])[1] || dirW || (/\((left|right|up|down) on the page\)/.exec(x) || [])[1] || (D && (D[0] ? (D[0] > 0 ? 'right' : 'left') : D[1] < 0 ? 'up' : 'down')) || q.way || (/forwards/.test(x) ? q.fc : q.fc && PD_OPP[q.fc]); if (v) n.legs.push([1, v]); }
+        if (nm && !see) { const dr = dirW || (D && (n.legs.length ? (D[1] ? (D[1] < 0 ? 'up' : 'down') : '') : D[0] ? (D[0] > 0 ? 'right' : 'left') : D[1] < 0 ? 'up' : 'down')) || q.way; if (dr) { n.legs.push([nm, dr]); n.path = null; } }
+        else if (!last && !see && (m = /^It moves (?:(\d) squares? )?(left|right|up|down)/.exec(x))) n.legs.push([+m[1] || 1, m[2]]); else if (/1 square at a time/.test(x) && !n.legs.length && !n.gold.includes(q.th) ) add(q.th); else if (/1 square at a time/.test(x) && !n.legs.length) n.tour = q.to ? [q.th, q.to] : [q.th];
+        if (last) { n.word = 1; n.end = !!q.draw; if (q.to) n.blue = q.draw ? [] : []; }
+      }
+      if (st.word === n.word && JSON.stringify(Object.assign({}, n, { gold: n.gold.length, tour: 0 })) === JSON.stringify(Object.assign({}, st, { gold: st.gold.length, tour: 0 })) && !n.tour) n.tour = n.gold.length ? n.gold.slice() : [q.Y || q.th];
+      out.push(st = n); });
+    const d0 = (st.legs[0] || [])[1] || q.way; out.forEach(n => { n.d0 = d0; });
+    return out;
+  }
+  // ---- turns: the circle in 4 quarters, a gold curve and a number for each quarter turn
+  function pdTurn(q, s) {
+    const solo = q.mode === 'solo' || q.mode === 'own', cx = solo ? 250 : q.mode === 'pick' ? 200 : 420, cy = 172, R = solo ? 124 : 108, U = 'NESW', rd = a => a * Math.PI / 180, P = (a, r) => [cx + r * Math.sin(rd(a)), cy - r * Math.cos(rd(a))], pt = p => `${pdF(p[0])} ${pdF(p[1])}`, col = solo ? 610 : q.mode === 'pick' ? 590 : 672;
+    let g = pdDefs;
+    if (q.mode === 'own') { const [vx, vy, vw, vh] = q.card.vb, k = 300 / Math.max(vw, vh); g += `<g transform="translate(${pdF(250 - vw * k / 2 - vx * k)} ${pdF(172 - vh * k / 2 - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}</g>` + (s.tour || []).map((z, i) => fdpG(i, z === 'w' ? 485 : 110, z === 'w' ? 236 : 30, z === 'w' ? 250 : 280, z === 'w' ? 64 : 284)).join(''); }
+    if (q.mode === 'card') { const [vx, vy, vw, vh] = q.card.vb, nl = q.st === 3 || q.en === 3 && !q.after, k = Math.min((nl ? 222 : 270) / vw, 230 / vh, 1.25), ox = (nl ? 116 : 140) - vw * k / 2, oy = 160 - vh * k / 2; g += `<g transform="translate(${pdF(ox - vx * k)} ${pdF(oy - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}${s.word && q.put ? q.put : ''}</g>`; }
+    if (q.mode === 'pick') { const [vx, vy, vw, vh] = q.card.vb, k = Math.min(380 / vw, 1), oy = 212; g += `<g transform="translate(${pdF(590 - vw * k / 2 - vx * k)} ${pdF(oy - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}</g>`; if (s.word && q.pick != null) { const w = vw * k / 4; g += `<rect x="${pdF(590 - vw * k / 2 + w * q.pick + 4)}" y="${oy - 6}" width="${pdF(w - 8)}" height="${pdF(vh * k + 12)}" rx="14" fill="none" stroke="${BLUE}" stroke-width="5"/>`; } }
+    if (q.mode !== 'own') {
+    g += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${q.clock ? INK : '#9aa3ad'}" stroke-width="${q.clock ? 4 : 3}"/><path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="7 5"/>`;
+    if (q.clock) for (let i = 1; i <= 12; i++) { const p = P(i * 30, R - 20); g += (i % 3 ? '' : `<rect x="${pdF(p[0] - 13)}" y="${pdF(p[1] - 12)}" width="26" height="24" fill="#fff"/>`) + txt(pdF(p[0]), pdF(p[1] + 1), i, { size: 22, w: i % 3 ? 500 : 800 }); }
+    if (q.let_) [0, 1, 2, 3].forEach(i => { const p = P(i * 90, R + 24); g += txt(pdF(p[0]), pdF(p[1] + 1), U[i], { size: 28, w: 800, fill: s.word && q.after && i === q.en ? BLUE : INK }); if (s.word && q.after && i === q.en) g += `<rect x="${pdF(p[0] - 21)}" y="${pdF(p[1] - 21)}" width="42" height="42" rx="10" fill="none" stroke="${BLUE}" stroke-width="4"/>`; });
+    if (q.D) { const n = q.q * 90 - 12, a0 = q.st * 90, a1 = a0 + q.sg * n, r = R - 11, mid = a0 + q.sg * n / 2, e = P(a0 + q.sg * (n + 10), r), f1 = P(a1, r + 9), f2 = P(a1, r - 9); g += `<path d="M${pt(P(a0, r))}A${r} ${r} 0 0 ${q.sg > 0 ? 1 : 0} ${pt(P(mid, r))}A${r} ${r} 0 0 ${q.sg > 0 ? 1 : 0} ${pt(P(a1, r))}" fill="none" stroke="#2f6fd1" stroke-width="5"/><polygon points="${[e, f1, f2].map(p => p.map(pdF).join(',')).join(' ')}" fill="#2f6fd1"/>`; }
+    const arw = (d, f, k) => { const t = d * 90, L = q.clock ? R - 46 : R * .8, b = L - 28, sx = Math.cos(rd(t)), sy = Math.sin(rd(t)), z = (p, w) => `${pdF(p[0] + sx * w)},${pdF(p[1] + sy * w)}`, o = [cx, cy], B = P(t, b); return `<polygon points="${z(o, -7)} ${z(B, -7)} ${z(B, -15)} ${P(t, L).map(pdF).join(',')} ${z(B, 15)} ${z(B, 7)} ${z(o, 7)}" fill="${f}" stroke="${k}" stroke-width="2.4"/>`; };
+    const hand = (d, f) => { const p = P(d * 90, R - 38); return `<line x1="${cx}" y1="${cy}" x2="${pdF(p[0])}" y2="${pdF(p[1])}" stroke="${f}" stroke-width="7" stroke-linecap="round"/>`; }, same = q.en === q.st;
+    g += q.clock ? hand(q.st, '#8a929b') : arw(q.st, '#d9dde2', '#8a929b'); if (!q.after && !same) g += q.clock ? hand(q.en, RED) : arw(q.en, RED, INK); if (!q.after && same) g += arw(q.en, RED, INK);
+    const tag = (d, w, c) => { const p = P(d * 90, R + (d % 2 ? 12 : 18)); const an = d === 1 ? 'start' : d === 3 ? 'end' : 'middle', u = s.dw && d < 4 ? PD_UD[d] : ''; return u && d % 2 ? txt(pdF(p[0]), pdF(p[1] - 13), w + ':', { size: 22, fill: c, anchor: an }) + txt(pdF(p[0]), pdF(p[1] + 13), u, { size: 22, fill: c, anchor: an }) : txt(pdF(p[0]), pdF(p[1]), u ? `${w}: ${u}` : w, { size: 22, fill: c, anchor: an }); };
+    if (!q.let_ && !q.clock && s.tags) g += same && !q.after ? tag(q.st, 'start, end', INK) : tag(q.st, 'start', '#5F6B7A') + (q.after ? '' : tag(q.en, 'end', RED));
+    if (s.pencil != null) { const t = s.pencil * 90; g += `<g transform="translate(${cx} ${cy}) rotate(${t})"><path d="M-8 6H8V${pdF(-R * .5)}H-8Z" fill="#f2c300" stroke="${INK}" stroke-width="2"/><path d="M-8 6H8V16H-8Z" fill="#f4a3b8" stroke="${INK}" stroke-width="2"/><path d="M-8 ${pdF(-R * .5)}H8L0 ${pdF(-R * .76)}Z" fill="#f2d2a2" stroke="${INK}" stroke-width="2"/></g>`; }
+    for (let i = 0; i < (s.n || 0); i++) { const r = R * (q.clock ? .5 : .62), a0 = (q.st + q.sg * i) * 90 + q.sg * 9, a1 = (q.st + q.sg * (i + 1)) * 90 - q.sg * 13, m = P((q.st + q.sg * (i + .5)) * 90, R * (q.clock ? .28 : .4)); g += `<path d="M${pt(P(a0, r))}A${pdF(r)} ${pdF(r)} 0 0 ${q.sg > 0 ? 1 : 0} ${pt(P(a1, r))}" fill="none" stroke="${GOLD}" stroke-width="6" marker-end="url(#cpaAh)"/>` + txt(pdF(m[0]), pdF(m[1]), i + 1, { size: 26, w: 800, fill: PD_BR }); }
+    if (s.word && q.after) g += arw(q.en, BLUE, BLUE);
+    g += `<circle cx="${cx}" cy="${cy}" r="3.5" fill="${INK}"/>`; if (s.hands) g += txt(pdF(cx + R * .5), pdF(cy + R + 20), 'right hand', { size: 22, fill: PD_BR });
+    (s.tour || []).forEach((z, i) => { if (z === 's' || z === 'e') { const d = z === 's' ? q.st : q.en, p = P(d * 90, q.let_ ? R + 24 : q.clock ? R - 20 : R * .55), w = q.let_ || q.clock ? 20 : 34; g += fdpG(i, pdF(p[0] - w), pdF(p[1] - w), 2 * w, 2 * w); } else if (z >= 0) { const m = P(z * 90 + 45, R * .56), w = R * .4; g += fdpG(i, pdF(m[0] - w), pdF(m[1] - w), pdF(2 * w), pdF(2 * w)); } else if (z === 'w' && !q.mk) g += fdpG(i, col - 110, solo ? 236 : 206, 220, 96); });
+    }
+    // the way clock hands go, and the other way
+    const mini = (x, w) => { const y = 74, r = 40, u = (a, z) => [x + z * Math.sin(rd(a)), y - z * Math.cos(rd(a))], f = w > 0 ? 1 : 0; return `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/>` + [[12, 0], [3, 90], [6, 180], [9, 270]].map(([n, a]) => txt(pdF(u(a, r - 12)[0]), pdF(u(a, r - 12)[1] + 1), n, { size: 15 })).join('') + `<path d="M${x} ${y}V${y - 20}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><path d="M${pt(u(w * 12, r + 12))}A${r + 12} ${r + 12} 0 0 ${f} ${pt(u(w * 105, r + 12))}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(x, y + 70, w > 0 ? 'clockwise' : 'counterclockwise', { size: 21, fill: PD_BR }); };
+    const W = s.way || []; if (W.length > 1) g += mini(col - 110, 1) + mini(col + 85, -1); else if (W.length) g += mini(col, W[0]);
+    if (s.def && q.mode !== 'pick') g += txt(col, solo ? 192 : q.ans.length > 1 ? 322 : 296, s.def, { size: solo ? (s.def.length > 26 ? 21 : 24) : 20, fill: PD_BR });
+    if (q.mode !== 'pick' && !q.mk) { const a = q.ans, y = solo ? 238 : 214; g += `<rect x="${col - 125}" y="${y}" width="250" height="${a.length > 1 ? 88 : 60}" rx="12" fill="#fff" stroke="${s.word ? BLUE : GOLD}" stroke-width="${s.word ? 4 : 3}"/>` + (s.word ? a.map((z, i) => txt(col, y + (a.length > 1 ? 26 : 31) + i * 37, z, { size: Math.min(29, Math.floor(225 / (z.length * .52))), w: 800, fill: BLUE })).join('') : txt(col, y + (a.length > 1 ? 45 : 31), '?', { size: 32, w: 800, fill: PD_BR })); }
+    return svg(800, 340, g);
+  }
+  const pdQn = { 1: 'quarter', 2: 'half', 3: 'three-quarter', 4: 'full' };
+  function pdTurnQ(C, t, S, D) {
+    const A = S.join(' '), Z = S[S.length - 1] || '', q = { card: C, t }, all = `${t} ${A}`; let m, st = null, en = null, n = 0, sg = /counterclockwise|other way from clock|Clock hands go the other way|against the clock/i.test(Z + ' ' + S.slice(0, -1).filter(x => !/Clockwise is.*Counterclockwise is/.test(x)).join(' ') + (/a\) |clockwise ?counterclockwise|turn counterclockwise ?quarter/.test(t) ? '' : t)) ? -1 : 1;
+    if (D) { st = D.start; en = D.end; n = Math.abs(D.q); sg = Math.sign(D.q); q.D = true; }
+    else if ((m = /minute hand (?:turns from|starts at) 12 (?:to|and stops at) (\d+)/.exec(all))) { st = 0; n = m[1] / 3; sg = 1; q.clock = true; }
+    else { const cd = !C ? [] : /Before|>N</.test(C.inner) ? [...C.inner.matchAll(/rotate\((\d+)\)/g)].map(z => z[1] / 90 % 4) : /<svg/.test(C.inner) && /Start/.test(C.inner) ? [...C.inner.matchAll(/<polygon points="([^"]+)"/g)].map(z => { const p = z[1].split(/[ ,]+/).map(Number), x = p[6] - 58, y = p[7] - 58; return Math.abs(x) > Math.abs(y) ? (x > 0 ? 1 : 3) : y > 0 ? 2 : 0; }) : [];
+      const DW = '\\b(up|down|left|right|N|E|S|W)\\b'; const f = r => { const z = new RegExp(r).exec(all); return z ? pdIx(z[1]) : null; }; if ((m = new RegExp(`from ${DW} to ${DW}`).exec(all))) { st = pdIx(m[1]); en = pdIx(m[2]); } const a = [`start(?:s|ed)?(?: of the turn)?(?: facing)?:? ${DW}`, `(?:faces|points|facing) ${DW}`, `(?:Up|Down|Left|Right) to down()`].reduce((z, r) => z == null ? f(r) : z, null); if (st == null) st = cd.length ? cd[0] : a >= 0 ? a : null; if (en == null && cd.length > 1) en = cd[1]; if (st == null && /Up to down/.test(A)) st = 0; if (st == null && /all the way round/.test(A)) st = 0;  if (st == null && C && /Circle the way/.test(t)) return Object.assign(q, { mode: 'own', st: 0, q: 1, sg, en: 1, ans: [sg > 0 ? 'clockwise' : 'counterclockwise'] }); if (st == null) return null;
+      const e = f(`end:? ${DW}`); if (en == null && e != null) en = e; const nm = /(three-quarter|quarter|half|full) turn/.exec(/(?:does|makes|after|turns) an? /.test(t) ? t : Z) || (/turns? (left|right)\b/.test(t) ? ['', 'quarter'] : null) || /(three-quarter|quarter|half|full)/.exec(Z); n = nm ? { quarter: 1, half: 2, 'three-quarter': 3, full: 4 }[nm[1]] : en != null ? ((en - st) * sg + 4) % 4 || 4 : 0; if (/turns left/.test(t)) sg = -1; }
+    if (!n || !(n > 0)) return null; q.st = st; q.q = n; q.sg = sg; q.en = ((st + sg * n) % 4 + 4) % 4; q.let_ = /\b[NESW]\b/.test(all) && !/Circle [A-D]\b/.test(Z); q.after = /Draw (the|an?) |faces now|Circle the (arrow|token) after|Circle the arrow after/.test(t); q.pc = /encil/.test(A);
+    const T = C && !D && !q.clock && !(C.inner.match(/>[NESW]</g) || []).length; q.mode = !C || !T ? 'solo' : />A</.test(C.inner) ? 'pick' : 'card'; if (q.mode === 'card' && /^\s*<circle/.test(C.inner) && !/Before/.test(C.inner)) q.mode = 'solo';
+    const nmT = `${pdQn[n]} turn`, wy = sg > 0 ? 'clockwise' : 'counterclockwise', L = q.let_ ? 'NESW'[q.en] : PD_UD[q.en], onlyDir = /Circle the (direction|way)|turn clockwise or counterclockwise/.test(t);
+    q.ans = /same turn/.test(t) ? ['turn right'] : q.after ? [q.let_ ? `faces ${L}` : `points ${L}`] : onlyDir ? [wy] : /clockwise/.test(Z) ? [nmT, wy] : [nmT]; if (q.mode === 'pick') { q.pick = 'ABCD'.indexOf((/ircle ([A-D])\b/.exec(Z) || [])[1]); if (q.pick < 0) q.pick = null; }
+    if (q.mode === 'card') q.card = C = pdParts(C);
+    if (q.after && q.mode === 'card') q.put = pdTurned(C, n * sg * 90);
+    return q;
+  }
+  // only the Before and the After part of a card with 3 parts, so that they stay large
+  function pdParts(C) {
+    const d = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); d.innerHTML = C.inner; const G = ['Before', 'After'].map(w => [...d.querySelectorAll('g')].find(g => [...g.children].some(x => x.tagName === 'text' && x.textContent.trim() === w)));
+    return G[0] && G[1] ? Object.assign({}, C, { vb: [0, 0, 300, 184], inner: G.map((g, i) => `<g transform="translate(${i * 152},0)">${g.innerHTML}</g>`).join('') }) : C;
+  }
+  // the thing in the first box again, turned, in the empty box
+  function pdTurned(C, a) {
+    const d = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); d.innerHTML = C.inner; const e = d.querySelector('rect[stroke-dasharray]'); let m = /translate\(([-\d.]+),([-\d.]+)\) rotate\((\d+)\)/;
+    if (e) { const g = [...d.querySelectorAll('g')].find(x => m.test(x.getAttribute('transform') || '') && x.querySelector('polygon, rect, path')), z = g && m.exec(g.getAttribute('transform')), o = /translate\(([-\d.]+)[, ]+([-\d.]+)\)/.exec((e.parentElement.closest('g') || e).getAttribute('transform') || '') || [0, 0, 0]; if (!z) return ''; const x = +o[1] + +e.getAttribute('x') + e.getAttribute('width') / 2, y = +o[2] + +e.getAttribute('y') + e.getAttribute('height') / 2; return `<g transform="translate(${pdF(x)},${pdF(y)}) rotate(${+z[3] + a})">${g.innerHTML}</g>`; }
+    const v = [...d.children].filter(x => x.tagName.toLowerCase() === 'svg'), p = v[0] && v[0].querySelector('polygon'); if (v.length < 2 || !p) return ''; return `<g transform="translate(${v[1].getAttribute('x')} ${v[1].getAttribute('y')}) rotate(${a} 58 58)">${p.outerHTML}</g>`;
+  }
+  function pdTurnS(q, S, see) {
+    const out = [], nL = S.length - 1; let st = { way: [], tags: true, n: 0 };
+    S.forEach((x, k) => { const n = Object.assign({}, st, { tour: null, way: st.way.slice() }), last = k === nL && !see, w = v => { if (!n.way.includes(v)) n.way.push(v); };
+      if (last) { n.word = 1; if (!n.n && !q.D) n.n = q.q; if (q.after) n.pencil = null; out.push(st = n); return; }
+      if (/\bClockwise (is|,)|way clock hands go|Clock hands always turn clockwise|turn clockwise\. Now|quarter turn clockwise, |right turn is a quarter turn clockwise/i.test(x) && !/other way from/.test(x)) w(1); if (/Counterclockwise is|other way from clock hands|Clock hands go the other way|against the clock/i.test(x)) w(-1);
+      if (/\b(start|end|points|Up to|starts?)\b/i.test(x) && /\b(up|down|left|right)\b/i.test(x) && !/turns to|clockwise/.test(x)) n.dw = true;
+      if (/Lay your pencil|^Put a pencil/.test(x)) n.pencil = q.st;
+      const cnt = !/^A (half|full|three-quarter) turn is (?!.*(?:Turn|Move))/.test(x) && (/\bCount\b|1, 2|Follow the blue|quarters? (?:it|the hand) turns|one quarter|^Turn |^Make a |, one at a time|1 quarter\b|\d to [NESW]|quarter turns?: |^Turn (the|your)|Turn \d|Make a quarter turn|Move \d|is 1 quarter|That is \d|[A-Z][a-z]+ to (up|down|left|right) (is|goes)|turns to|[NESW] to [NESW]\./.test(x)); let c = 0;
+      if (cnt) { const L = (/\b(1(?:, \d)+)\b/.exec(x) || [])[1]; c = see ? 1 : L ? L.split(', ').length : /12 to 3 is 1 quarter/.test(x) ? 1 : q.q; n.n = Math.max(n.n, Math.min(c, q.q)); if (n.pencil != null && n.n && !see) n.pencil = q.after && n.n < q.q ? q.st : (q.st + q.sg * n.n + 8) % 4; }
+      const df = /(\d) quarters? (?:turns? )?(?:is|make) (?:a |half)(.*? turn|of the circle)|A (half|full|three-quarter) turn is (\d) quarter turns/.exec(x); if (df) { const v = df[1] || df[4]; n.def = `${v} quarter${v > 1 ? 's' : ''} = ${pdQn[v]} turn`; }
+      if (/dashed lines|has 4 quarters|4 quarters\./.test(x) && !n.def) n.tour = [0, 1, 2, 3]; else if (/right hand/.test(x)) n.hands = true;
+      else if (/start/i.test(x) && /\bend/i.test(x)) n.tour = q.after ? ['s'] : ['s', 'e']; else if (/^(The|Find|Start|[A-Z][a-z]+) .*(start|gray arrow)/.test(x)) n.tour = q.clock && !q.after ? ['s', 'e'] : ['s']; else if (/other way|halfway|ends where/.test(x) && n.n === st.n && !(n.way.length > st.way.length)) n.tour = ['s', 'e'];
+      if (see && /^So /.test(x)) n.tour = ['w'];
+      if (!n.tour && JSON.stringify(n) === JSON.stringify(Object.assign({}, st, { tour: null }))) n.tour = /size|which|Which|way/.test(x) ? ['w'] : ['s'].concat(q.after ? [] : ['e']);
+      out.push(st = n); });
+    return out;
+  }
+  // ---- a row of shapes that turn: a curve from one shape to the next with the name of the turn
+  function pdRow(q, s) {
+    const [vx, vy, vw, vh] = q.card.vb, k = Math.min(770 / vw, 1.62), ox = 400 - vw * k / 2, oy = q.ans ? 66 : 84, X = i => ox + (q.c[i].x - vx) * k, h = q.w * k / 2, top = oy + (q.y0 - vy) * k, bot = top + q.w * k; let g = pdDefs + `<g transform="translate(${pdF(ox - vx * k)} ${pdF(oy - vy * k)}) scale(${k.toFixed(3)})">${q.card.inner}${(s.put || []).map(i => q.put[i] || '').join('')}</g>`;
+    (s.dir || []).forEach((d, i) => { if (d) g += txt(pdF(X(i)), pdF(bot + 20), d, { size: 26, fill: PD_BR }); });
+    (s.arc || []).forEach(([a, b, w]) => { const x0 = X(a) + 10, x1 = X(b) - 10, y = top - 4, far = b - a > 1; if (far && a % 2) { const v = bot + 36; g += `<path d="M${pdF(x0)} ${pdF(v)}Q${pdF((x0 + x1) / 2)} ${pdF(v + 60)} ${pdF(x1)} ${pdF(v)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(pdF((x0 + x1) / 2), pdF(v + 50), w, { size: 22, fill: PD_BR }); return; } g += `<path d="M${pdF(x0)} ${pdF(y)}Q${pdF((x0 + x1) / 2)} ${pdF(y - (far ? 74 : 44))} ${pdF(x1)} ${pdF(y)}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>` + txt(pdF((x0 + x1) / 2), pdF(y - (far ? 54 : 40)), w, { size: k * 118 < 150 ? 20 : 24, fill: PD_BR }); });
+    (s.tour || []).forEach((i, j) => { g += fdpG(j, pdF(X(i) - h), pdF(top), pdF(2 * h), pdF(2 * h)); }); (s.gold || []).forEach(i => { g += pdRing([X(i) - h, top, X(i) + h, bot], GOLD); });
+    if (s.word) q.empty.forEach(i => { g += pdRing([X(i) - h, top, X(i) + h, bot], BLUE, 6); });
+    if (q.ans) g += pdLine(400, 302, ['Each time:', [s.word && q.ans]], 28); return svg(800, 340, g);
+  }
+  function pdRowQ(C, t, S) {
+    const c = C.cells.concat([]), d = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); d.innerHTML = C.inner; const R = [...d.children].filter(x => x.tagName === 'rect' && +x.getAttribute('width') > 60), G = [...d.children].filter(x => x.tagName === 'g' && /rotate/.test(x.getAttribute('transform') || '')); if (R.length < 3 || G.length < 2) return null;
+    const w = +R[0].getAttribute('width'), q = { card: C, t, w, y0: +R[0].getAttribute('y'), c: R.map(r => ({ x: +r.getAttribute('x') + w / 2 })) }, Z = S[S.length - 1] || '', A = S.join(' '), z = /(?:^|[^\d]) (three-quarter|quarter|half) turn/.exec(A) || /(half|quarter)/.exec(Z); if (!z) return null; q.empty = R.map((r, i) => i).filter(i => i >= G.length); q.n = IA_Q[z[1]]; q.sg = /counterclockwise/.test(A) ? -1 : 1; q.nm = `${z[1]} turn`; q.step = /triangle, arrow, triangle/.test(A) ? 2 : 1; q.put = {};
+    G.forEach((e, i) => { q.c[i].g = e; }); q.empty.forEach(i => { const e = q.c[i - q.step].g, m = /translate\(([-\d.]+),([-\d.]+)\) rotate\((-?\d+)\)/.exec(e.getAttribute('transform')); if (!m) return; const g = e.cloneNode(true); g.setAttribute('transform', `translate(${q.c[i].x},${m[2]}) rotate(${+m[3] + q.sg * q.n * 90})`); q.c[i].g = g; q.put[i] = g.outerHTML; });
+    q.ans = /Complete the sentence|Circle the turn/.test(t) ? q.nm + (/clockwise/.test(Z + (/turn clockwise/.test(t) ? '' : A)) && !/turn clockwise/.test(t) ? (q.sg < 0 ? ' counterclockwise' : ' clockwise') : '') : ''; return q;
+  }
+  function pdRowS(q, S, see) {
+    const out = [], nL = S.length - 1, N = q.c.length - q.empty.length; let st = { arc: [], dir: [], put: [], gold: [] };
+    S.forEach((x, k) => { const n = Object.assign({}, st, { tour: null, arc: st.arc.slice(), dir: st.dir.slice(), put: st.put.slice(), gold: [] }), last = k === nL && !see, arc = (a, w) => { const b = a + q.step; if (a < 0 || b >= q.c.length) return; const i = n.arc.findIndex(z => z[0] === a); if (i < 0) n.arc.push([a, b, w || q.nm]); }; let m;
+      if (last) { n.word = 1; n.put = q.empty.slice(); q.empty.forEach(i => arc(i - q.step)); out.push(st = n); return; }
+      if (see) { n.tour = k ? (/shape 2 to shape 3/.test(x) ? [1, 2] : /matches shape 2/.test(x) ? [0, 1] : [N - 1]) : /Lay it on shape 1/.test(x) ? [0] : [0, 1]; out.push(st = n); return; }
+      const nums = [...x.matchAll(/(?:Arrow|arrow|Triangle|triangle|Flag|House|house|flag|shape) (\d)/g)].map(z => z[1] - 1), D = [...x.matchAll(/\b(up|down|left|right)\b/gi)].map(z => z[1].toLowerCase());
+      if (/^(Turn|Next|The last)|1 more quarter/.test(x)) { const e = /1 more/.test(x) && q.step < 2 ? 1 : /^Next arrow/.test(x) ? 1 : 0; arc(q.empty[e] - q.step); }
+      else if (/^The shapes go/.test(x)) n.tour = [0, 1, 2, 3]; else if (/^Each triangle/.test(x)) arc(0); else if (/^Each arrow is a quarter turn clockwise: up/.test(x)) { arc(1); n.dir[1] = 'up'; n.dir[3] = 'right'; }
+      else if (/^(The arrows go|The flags point)/.test(x)) { D.forEach((d, i) => { n.dir[i] = d; }); }
+      else if (/^Each (arrow|flag)/.test(x)) { for (let i = 0; i < N - 1; i++) arc(i); }
+      else if (/ to /.test(x) && nums.length === 2 || /^Check/.test(x)) { if (nums.length === 2 && !/^Put/.test(x)) { arc(nums[0]); if (D.length) { n.dir[nums[0]] = D[0]; n.dir[nums[1]] = D[1]; } } else if (/^Check/.test(x)) { for (let i = 1; i < N - 1; i++) arc(i); if (D.length > 1) { n.dir[2] = D[1]; n.dir[3] = D[3] || D[2]; } } else n.tour = nums; }
+      else if (nums.length && D.length >= nums.length && /points/.test(x)) { nums.forEach((i, j) => { n.dir[i] = D[j]; }); n.gold = nums; } else if (nums.length === 2) n.tour = nums;
+      else if (/quarter turn|half turn|upside down/.test(x) || nums.length) { if (n.arc.length) n.tour = [0, 1]; else arc(0, /2 quarter turns/.test(x) && !/a half turn/.test(x) ? '2 quarter turns' : ''); if (/half turn/.test(x) && n.arc[0]) n.arc[0] = [n.arc[0][0], n.arc[0][1], q.nm]; } else n.tour = [0, 1];
+      if (!n.tour && !n.gold.length && JSON.stringify([n.arc, n.dir]) === JSON.stringify([st.arc, st.dir])) n.tour = [0, 1];
+      out.push(st = n); });
+    return out;
+  }
+  // one picture for each step from the card and the words; false: this card is not read, the old pictures stay
+  function pdOn(r, el, t) {
+    const S0 = pdCard(el), C = S0 && pdRead(S0), D = iaTurnRead(el); t = String(t).replace(/\u00a0/g, ' ').replace(/\s+/g, ' ');
+    const plan = (L, see) => { const S = L.map(x => String(x).replace(/<[^>]+>/g, '').replace(/\u00a0/g, ' ')); let q, d;
+      if (C && (r.kind === 'pattern' || (C.inner.match(/rotate\(/g) || []).length > 2 && C.cells.length > 2)) { q = pdRowQ(C, t, S); d = q && pdRowS(q, S, see); return d && (k => pdRow(q, d[k])); }
+      if (/^(turn|after|turn-word)$/.test(r.kind)) { q = pdTurnQ(C, t, S, D); d = q && pdTurnS(q, S, see); return d && (k => pdTurn(q, d[k])); }
+      q = C && pdPlaceQ(C, t, S); d = q && pdPlaceS(q, S, see); return d && (k => pdPlace(q, d[k])); };
+    let key = '', F = null; const write = (said, now, o) => { const k = o.all.join('|'); if (k !== key) { key = k; try { F = plan(o.all, false); } catch (e) { F = null; console.warn('cpa position', e); } } return F ? F(o.k) : ''; };
+    let G = null; try { G = plan(r.see.map(x => x.text), true); } catch (e) { G = null; } if (G) r.see.forEach((x, i) => { x.pic = () => G(i); });
+    const mk = r.make.length ? (() => { try { const S = r.make.map(x => x.text); let q, d; if (C && (r.kind === 'pattern' || (C.inner.match(/rotate\(/g) || []).length > 2 && C.cells.length > 2)) { q = pdRowQ(C, t, r.see.map(x => x.text)); if (!q) return null; q.ans = ''; d = pdRowS(q, S, true); return k => pdRow(q, d[k]); } if (/^(turn|after|turn-word)$/.test(r.kind)) { q = pdTurnQ(C, t, r.see.map(x => x.text), D); if (!q || q.mode === 'own') return null; q.mk = true; if (q.mode === 'card') q.mode = 'solo'; d = pdTurnS(q, S, true); return k => pdTurn(q, d[k]); } q = C && pdPlaceQ(C, t, r.see.map(x => x.text)); if (!q) return null; q.line = () => null; d = pdPlaceS(q, S, true); return k => pdPlace(q, d[k]); } catch (e) { return null; } })() : null; if (mk) r.make.forEach((x, i) => { if (!x.pic) x.pic = () => mk(i); });
+    if (!r.see.some(x => x.pic) && C) r.see[0].pic = () => svg(Math.max(C.vb[2], 300), C.vb[3], `<g transform="translate(${pdF((Math.max(C.vb[2], 300) - C.vb[2]) / 2 - C.vb[0])} ${pdF(-C.vb[1])})">${C.inner}</g>`);
+    return cuMark(r, write);
+  }
   T.push({ id: 'position-direction', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -18538,7 +18806,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (/^Which\b|\bWhich (way|arrow|shape|turn|angle|square)\b/.test(w)) return null;
     const ret = (kind, make, see) => {
       if (!see.length || see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
-      return quick ? { type: 'position-direction', kind, make: [], see: [see[0]] } : { type: 'position-direction', kind, make, see }; };
+      return pdOn(quick ? { type: 'position-direction', kind, make: [], see: [see[0]] } : { type: 'position-direction', kind, make, see }, ctx.el, w); };
     const Up = s => s[0].toUpperCase() + s.slice(1);
     const N = '([a-z]+(?: [a-z]+)?)';
     let m;
