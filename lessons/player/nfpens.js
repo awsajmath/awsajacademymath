@@ -180,12 +180,12 @@
       const on = root.classList.contains('full') && root.style.display !== 'none', k = on ? o.key() : '';
       const s = k ? size() : null;
       if (k !== key) { if (k && key && k.split('/')[0] !== key.split('/')[0]) pages = new Map(); if (!k) pages = new Map(); key = k || null; act = cur = null; if (!k) tool = 'point'; }
-      // a pause covers the problem, so its ink waits too
-      rail.hidden = !s; cv.hidden = !s || !!root.querySelector('.paused'); if (!s) { if (root.classList.contains('nfmg')) root.classList.remove('nfmg'); return; }
+      rail.hidden = !s; cv.hidden = !s; if (!s) { if (root.classList.contains('nfmg')) root.classList.remove('nfmg'); return; }
       const T = root.querySelector('.top'), top = T ? T.getBoundingClientRect().bottom : s.top;
       rail.style.top = top + 'px';
       box = { left: 72, top: s.top, width: s.right - 72, height: s.height, right: s.right, bottom: s.bottom };
       Object.assign(cv.style, { left: box.left + 'px', top: box.top + 'px', width: box.width + 'px', height: box.height + 'px' });
+      const adj = root.querySelector('.adj'); cv.style.clipPath = adj ? `inset(0 0 ${Math.max(0, s.bottom - adj.getBoundingClientRect().top)}px 0)` : '';     // no ink on the settings of a paused round
       const r = Math.min(2, window.devicePixelRatio || 1), W = Math.round(box.width * r), H = Math.round(box.height * r); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
       paint(); draw(); paintRail();
     }

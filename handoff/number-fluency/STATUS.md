@@ -18,3 +18,9 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - Checks: node lessons/_kit/check_nfprint.js (pictures, stacked, division, numbering, no grade on paper). Fit sweep: every grade x level x page x options, no cell spills (script was /tmp/nf2/sweep.js, scratch).
 - Pictures: /mnt/project-files/number-fluency/print-built/.
 - Not built (catalog, later): homework half page, ladder 20, eight-up, four-box cards/work, chains, step practice, level map, progress chart (no student data), answer-only templates beyond the recording paper.
+
+## Change a round while it runs (23 Dec, Tim)
+- A tap on the page (Pointer), the seconds, the time bar or the "7 seconds" words pauses and opens the settings (adjHTML): seconds, Easier / Harder, problems. New seconds give the problem its whole new time.
+- Easier / Harder (lvStep, stepPick) also stand beside the seconds while the round runs. A level goes one step on the ladder and over to the next grade at its end; one skill goes to its neighbor in the same strand. Problems already done keep their marks.
+- Each problem and each big answer card has its own pen page (penKey). After a round the answers open one by one on the big screen (SET.reveal 'big'; SET.oneBy moves old saved settings once).
+- Test: node lessons/_kit/handoff/team/tests/nf_midround_test.js PORT
