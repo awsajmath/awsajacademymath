@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Test every kind of parallelogram. Look at the sides.",
+   "say": "Look at the sides of every kind of parallelogram.",
    "ask": "Are all parallelograms rhombuses?",
    "look_for": {
     "right": "False: a parallelogram does not always have 4 equal sides.",
