@@ -273,6 +273,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], {"gap": 16}], ["eq", "next: {b:rectangle}", 32]]}]
  },
  "youdo-3": {
+  "fill": ["sphere"],
   "goal": "We find: the missing shape.",
   "steps": [
    "The cylinder comes 2 times. The pattern starts again there.",

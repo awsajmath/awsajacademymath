@@ -127,7 +127,7 @@ function common(it, L, tag, msg) {
     // with ⚙ New tools (beta) on (the default), counters open as a kit mat window whose title bar has its own 💬
     const kit = await p.evaluate(() => !!(window.AwsajTK && window.AwsajTK.beta && window.AwsajTK.beta()));
     if (kit) {
-      const w = await p.evaluate(() => { const b = [...document.querySelectorAll('.panel .ph .pfb, .panel .wyfb')].find(x => x.getBoundingClientRect().width > 0); return { fb: !!b }; });
+      const w = await p.evaluate(() => { const b = [...document.querySelectorAll('.panel .ph .pfb, .panel .wyfb, .wy [data-dm="fb"]')].find(x => x.getBoundingClientRect().width > 0); return { fb: !!b }; });
       ok(w.fb, `${slug}: counters (kit window) has a visible 💬 ${JSON.stringify(w)}`);
       // the old on-slide pieces (⚙ New tools (beta) off) keep their own 💬 ✕ chip: test them too
       await p.evaluate(() => { document.querySelectorAll('.panel').forEach(x => x.remove()); window.AwsajTK.setBeta(false); window.AwsajPlayer.TOOLS.counters[1]({ k: 'counters', n: 6, rows: 3 }); });

@@ -607,7 +607,17 @@
    "A ray has 1 of each."
   ],
   "answer": "C",
-  "keep": [{"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 2, 158, 36, 44], ["line", 90, 180, 290, 180, "b"]]}]
+  "keep": [{"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}, {"k": "own", "marks": [["x", 2, 10, 36, 44], ["x", 2, 84, 36, 44], ["ring", 2, 158, 36, 44], ["line", 90, 180, 290, 180, "b"]]}],
+  "pic": {"fp": "kq6x0b", "make": [
+    ["Make A: a straw, 2 dots and a paper arrow at each end.", {"k": "own", "marks": [["fill", 0, 76, 328, 62, "w"], ["fill", 0, 150, 328, 62, "w"]]}],
+    ["Make B: a straw with a dot at each end. No arrows.", {"k": "own", "marks": [["fill", 0, 150, 328, 62, "w"]]}],
+    ["Make C: a straw, 2 dots and 1 paper arrow.", {"k": "own"}],
+    ["A ray starts at a point and goes on 1 way. Which one is it?", {"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36], ["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36], ["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36]]}]], "see": [
+    ["Look at A, B and C. Look at the 2 ends of each one.", {"k": "own"}],
+    ["An arrow goes on and on. A dot at the end stops. Look at A.", {"k": "own", "marks": [["ring", 54, 14, 52, 36], ["ring", 246, 14, 52, 36], ["t", 435, 32, "?", "o", 34]], "crop": [0, 0, 555, 212]}],
+    ["A has 2 arrows: it is a line. Now look at B.", {"k": "own", "marks": [["ring", 74, 88, 32, 36], ["ring", 254, 88, 32, 36], ["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "?", "o", 34]], "crop": [0, 0, 555, 212]}],
+    ["B has 2 endpoints: it is a line segment. Now look at C.", {"k": "own", "marks": [["ring", 74, 162, 32, 36], ["ring", 262, 162, 36, 36], ["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "2 endpoints: segment", "b", 24], ["t", 435, 180, "?", "o", 34]], "crop": [0, 0, 555, 212]}],
+    ["So circle the ray. It has 1 endpoint and 1 arrow.", {"k": "own", "marks": [["t", 435, 32, "2 arrows: line", "b", 26], ["t", 435, 106, "2 endpoints: segment", "b", 24], ["t", 435, 180, "?", "o", 34]], "crop": [0, 0, 555, 212]}]]}
  },
  "exit-1": {
   "goal": "We decide: how to draw line segment RS.",
@@ -624,6 +634,14 @@
    "I stop at R and S."
   ],
   "answer": "A straight line from R to S, no arrows.",
-  "keep": [{"k": "own", "crop": [0, 0, 328, 175], "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"], ["line", 68, 126, 260, 78, "b"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["line", 68, 126, 260, 78, "b"], ["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}]
+  "keep": [{"k": "own", "crop": [0, 0, 328, 175], "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["path", "M40 133L290 70.5L297 98.5L47 161Z", "g"], ["line", 68, 126, 260, 78, "b"]]}, {"k": "own", "crop": [0, 0, 328, 175], "marks": [["line", 68, 126, 260, 78, "b"], ["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]]}],
+  "pic": {"fp": "1vfh8ez", "make": [
+    ["Put a sticky dot on R and a sticky dot on S.", {"k": "own", "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]], "crop": [0, 0, 328, 175]}],
+    ["Hold a string at R. Pull it straight to S.", {"k": "own", "marks": [["line", 68, 126, 164, 102, "o"], ["dot", 68, 126, "g"], ["arrow", 164, 102, 236, 84, "g"]], "crop": [0, 0, 328, 175]}],
+    ["A line segment has 2 endpoints. Where do you cut the string?", {"k": "own", "marks": [["line", 68, 126, 212, 90, "o"], ["dot", 68, 126, "g"], ["ring", 242, 60, 36, 36], ["t", 262, 38, "?", "o", 30]], "crop": [0, 0, 328, 175]}]], "see": [
+    ["Find R and S on the dots.", {"k": "own", "crop": [0, 0, 328, 175]}],
+    ["R and S are the 2 endpoints. The line segment stops here.", {"k": "own", "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]], "crop": [0, 0, 328, 175]}],
+    ["Put your ruler on R and S. The edge touches both dots.", {"k": "own", "marks": [["path", "M44.8 135L286 74.7L292 99L51 159.3Z", "g"]], "crop": [0, 0, 328, 175]}],
+    ["So start at R. Draw a straight line. Where do you stop?", {"k": "own", "marks": [["path", "M44.8 135L286 74.7L292 99L51 159.3Z", "g"], ["line", 68, 126, 164, 102, "b"], ["ring", 242, 60, 36, 36]], "crop": [0, 0, 328, 175]}]]}
  }
 }

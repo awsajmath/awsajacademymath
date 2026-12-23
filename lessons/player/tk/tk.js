@@ -681,6 +681,8 @@
   function probEl() {
     if (PART) return PART.el;      // one part of a problem with several parts (partsOf)
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
+    // an assessment question with help on (lessons/paper/paper.js): the problem as its lesson shows it, words, picture and answer, as the Steps read it
+    if (window.AwsajAsk && ((window.LESSON || {}).paper || {}).asks) { const on = document.querySelector('#stage section.on[data-q]'), a = on && window.AwsajAsk(on.dataset.q); if (a && a.el) return a.el; }
     const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
     // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
     // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
@@ -713,7 +715,7 @@
     if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
     // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
     // (nor are the steps and the work block of a Mastery Practice problem: mastery.js)
-    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
+    c.querySelectorAll('style, script, .badge, .pp-n, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     // the slide's color bar (I Do, the lesson's title) is not the problem's words
     [...c.children].forEach(x => { if (x.classList.contains('bar')) x.remove(); });
     if (!keepAns) c.querySelectorAll('.answer, .a.stephide, .ylist .a, li > .q ~ .a, .wansv').forEach(x => x.remove());
@@ -975,11 +977,22 @@
     } catch (e) { return null; } finally { Object.assign(ctx, keep); }
   }
   // the parts this tool can work through, each with its own set-up, or null
+  const planSays = (p, a) => new RegExp('(?<![\\d/.,]|\\d )' + a.replace(/\./g, '\\.') + '(?![\\d/]|[.,]\\d)').test(planText(p).replace(/\s+/g, ' '));
+  function storyEnd(ctx, p) {
+    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
+    const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
+    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+  }
   function partsOf(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
+    // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
+    // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
+    const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
+    if (ms && !(own && planSays(own, ms.a))) { const r = fitParts(ctx, null, [{ x: ms.t.replace(/ =$/, ''), t: ms.t, n: numsIn(ms.t), v: numsIn(ms.a), a: ms.a, lead: 'Work out.', fin: ms.fin }]); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
     const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[?!:”]\s*|(?<!\d)\.\s*|\.\s+)[1-9]\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -1064,9 +1077,11 @@
     }
     // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
-    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
-    if (ctx.dplan && ctx.part && ctx.part.fin) {
-      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
+    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
+    // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
+    if (fin) {
+      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
     }
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {

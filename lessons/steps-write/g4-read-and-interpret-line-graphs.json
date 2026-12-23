@@ -519,7 +519,15 @@
    "100 − 95 = 5."
   ],
   "answer": "100 − 95 = 5.",
-  "keep": [{"k": "tab", "head": ["minute", "heart rate"], "rows": [["8", "100"], ["9", "95"]]}, {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]]}, [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "?"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}], [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "− 5"]]}, {"k": "eq", "rows": ["100 − 95 = 5"]}]]
+  "keep": [{"k": "tab", "head": ["minute", "heart rate"], "rows": [["8", "100"], ["9", "95"]]}, {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]]}, [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "?"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}], [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "", "r"], [95, "", "b"]], "jumps": [[100, 95, "− 5"]]}, {"k": "eq", "rows": ["100 − 95 = 5"]}]],
+  "pic": {"fp": "1ug812j", "make": [
+    ["Each cube is 5 beats. Make 100 for minute 8: 20 cubes.", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}]}],
+    ["Make 95 for minute 9: 19 cubes.", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}, {"n": [19, 5, "5", "g"], "lab": "minute 9", "top": "95"}]}],
+    ["Line up the 2 rows. How much longer is minute 8?", {"k": "bar", "rows": [{"n": [20, 5, "5", "o"], "lab": "minute 8", "top": "100"}, {"parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "", "w", "d"]], "lab": "minute 9", "under": [[19, 19, "?"]]}]}]], "see": [
+    ["Read the 2 heart rates.", {"k": "tab", "rows": [["8", "100"], ["9", "95"]], "head": ["minute", "heart rate"]}],
+    ["Mark 100 on a number line. Where is 95?", {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 100], "pts": [[100, "minute 8", "r"]], "ask": [95]}],
+    ["95 is less than 100, so the heart rate falls. Jump back.", {"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]], "jumps": [[100, 95, "?", "b"]]}],
+    ["So subtract. Write how much it falls.", [{"k": "line", "lo": 90, "hi": 102, "step": 1, "lab": [90, 95, 100], "pts": [[100, "minute 8", "r"], [95, "minute 9", "b"]], "jumps": [[100, 95, "?", "b"]]}, {"k": "eq", "rows": ["100 − 95 = ?"]}]]]}
  },
  "exit-1": {
   "goal": "We decide: can we read the exact heart rate at 2 and a half minutes?",

@@ -60,6 +60,7 @@
   "answer": "10 and 3 more is 13."
  },
  "exit-0": {
+  "fill": ["3"],
   "goal": "We decide: does the car move forward or backward.",
   "steps": [
    "Put your finger on the car at the start.",

@@ -113,7 +113,13 @@
    "10 or more: I exchange.",
    "2.4 × 3 = 7.2."
   ],
-  "answer": "2.4 × 3 = 7.2."
+  "answer": "2.4 × 3 = 7.2.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_.2", "nopoint": true, "hi": [-1], "carry": {"0": "1"}},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "nopoint": true, "hi": [0], "carry": {"0": "1"}},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}},
+   [{"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}}, {"k": "eq", "rows": ["2.4 × 3 = 7.2"]}]]
  },
  "wedo-0": {
   "goal": "We find: 0.6 × 7 and 0.06 × 7. We know 7 × 6 = 42.",
@@ -167,7 +173,14 @@
    "0 holds the tenths place.",
    "4.01 × 6 = 24.06."
   ],
-  "answer": "4.01 × 6 = 24.06."
+  "answer": "4.01 × 6 = 24.06.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__._6", "nopoint": true, "hi": [-2]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__.06", "nopoint": true, "hi": [-1]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06", "nopoint": true, "hi": [0, 1]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06"},
+   [{"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06"}, {"k": "eq", "rows": ["4.01 × 6 = 24.06"]}]]
  },
  "youdo-0": {
   "goal": "We find: 0.7 × 2 with the counters.",
@@ -200,7 +213,13 @@
    "Then I multiply the ones.",
    "3.2 × 3 = 9.6."
   ],
-  "answer": "3.2 × 3 = 9.6."
+  "answer": "3.2 × 3 = 9.6.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "_.6", "nopoint": true, "hi": [-1]},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6", "nopoint": true, "hi": [0]},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"},
+   [{"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"}, {"k": "eq", "rows": ["3.2 × 3 = 9.6"]}]]
  },
  "youdo-2": {
   "goal": "We decide: true or false for each one.",
@@ -250,7 +269,14 @@
    "0 tenths plus 5 tenths is 5.",
    "2.09 × 6 = 12.54."
   ],
-  "answer": "2.09 × 6 = 12.54."
+  "answer": "2.09 × 6 = 12.54.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__._4", "nopoint": true, "hi": [-2], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__.54", "nopoint": true, "hi": [-1], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "nopoint": true, "hi": [0, 1], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "carry": {"-1": "5"}},
+   [{"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "carry": {"-1": "5"}}, {"k": "eq", "rows": ["2.09 × 6 = 12.54"]}]]
  },
  "youdo-5": {
   "goal": "We find: 5.2 × 4. We circle the answer.",
@@ -391,7 +417,14 @@
    "10 or more: I exchange.",
    "2.83 × 3 = 8.49."
   ],
-  "answer": "2.83 × 3 = 8.49."
+  "answer": "2.83 × 3 = 8.49.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_._9", "nopoint": true, "hi": [-2]},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_.49", "nopoint": true, "hi": [-1], "carry": {"0": "2"}},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "nopoint": true, "hi": [0], "carry": {"0": "2"}},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "carry": {"0": "2"}},
+   [{"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "carry": {"0": "2"}}, {"k": "eq", "rows": ["2.83 × 3 = 8.49"]}]]
  },
  "wedo-3": {
   "goal": "We find: 21.3 × 4 and 2.13 × 4, using 213 × 4 = 852.",
@@ -426,7 +459,14 @@
    "I add each exchanged digit.",
    "4.86 × 4 = 19.44."
   ],
-  "answer": "4.86 × 4 = 19.44."
+  "answer": "4.86 × 4 = 19.44.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__._4", "nopoint": true, "hi": [-2], "carry": {"-1": "2"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__.44", "nopoint": true, "hi": [-1], "carry": {"-1": "2", "0": "3"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "nopoint": true, "hi": [0, 1], "carry": {"-1": "2", "0": "3"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "carry": {"-1": "2", "0": "3"}},
+   [{"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "carry": {"-1": "2", "0": "3"}}, {"k": "eq", "rows": ["4.86 × 4 = 19.44"]}]]
  },
  "warm-3": {
   "goal": "We find: how many minutes are in 2 hours.",

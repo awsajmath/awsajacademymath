@@ -311,7 +311,17 @@
   ],
   "answer": "No. 17 has 2 factors: 1 and 17.",
   "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [[{"k": "gk", "p": [["eq", "1 × 17 = 17", 34]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}], [{"k": "arr", "r": 1, "c": 17, "as": "dot", "top": "1 row of 17"}, {"k": "gk", "p": [["eq", "1 × 17 = 17", 34]]}], [{"k": "arr", "r": 1, "c": 17, "as": "dot"}, {"k": "gk", "p": [["eq", "factors: {b:1} and {b:17}", 34]]}], [{"k": "gk", "p": [["eq", "17 has 2 factors: 1 and 17", 34]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+  "keep": [[{"k": "gk", "p": [["eq", "1 × 17 = 17", 34]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}], [{"k": "arr", "r": 1, "c": 17, "as": "dot", "top": "1 row of 17"}, {"k": "gk", "p": [["eq", "1 × 17 = 17", 34]]}], [{"k": "arr", "r": 1, "c": 17, "as": "dot"}, {"k": "gk", "p": [["eq", "factors: {b:1} and {b:17}", 34]]}], [{"k": "gk", "p": [["eq", "17 has 2 factors: 1 and 17", 34]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]],
+  "pic": {"fp": "o259tl", "make": [
+    ["Put 17 counters in 1 row. Does 1 equal row work?", {"k": "arr", "r": 1, "c": 17, "as": "dot"}],
+    ["Yes, 1 row works. Now try 2 rows. Are the rows equal?", {"k": "arr", "r": 2, "c": 9, "on": 17, "as": "dot"}],
+    ["No, 1 place is empty. Try 3 rows, then 4 rows. Are they equal?", [{"k": "arr", "r": 3, "c": 6, "on": 17, "as": "dot"}, {"k": "arr", "r": 4, "c": 5, "on": 17, "as": "dot"}]],
+    ["No. Only 1 row works. Which 2 numbers make 17?", [{"k": "arr", "r": 1, "c": 17, "side": "?", "top": "?", "as": "dot"}, {"k": "eq", "rows": ["? × ? = 17"]}]]], "see": [
+    ["Read what Amal says. We look for factors of 17.", {"k": "gk", "p": [["t", "Amal: “17 has no factors.”", "b", 34]]}],
+    ["Factors multiply to make 17. Draw 17 dots in 1 row.", [{"k": "arr", "r": 1, "c": 17, "side": "?", "top": "?", "as": "dot"}, {"k": "eq", "rows": ["? × ? = 17"]}]],
+    ["1 row of 17: 1 × 17 = 17. Which numbers are the factors?", [{"k": "arr", "r": 1, "c": 17, "side": "1", "top": "17", "as": "dot"}, {"k": "eq", "rows": ["1 × 17 = 17", "factors: ? and ?"]}]],
+    ["1 and 17 are factors of 17. Now read Amal's words again.", [{"k": "eq", "rows": ["1 × 17 = 17", "factors: 1 and 17"]}, {"k": "gk", "p": [["t", "Amal: “17 has no factors.”", "b", 34]]}]],
+    ["So circle Yes or No: is Amal right?", [{"k": "eq", "rows": ["1 × 17 = 17", "factors: 1 and 17"]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]]}
  },
  "youdo-4": {
   "goal": "We decide: is 7 a factor of 56?",

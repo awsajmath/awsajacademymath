@@ -48,7 +48,17 @@
   ],
   "answer": "1 half more makes 1 whole.",
   "note": "The answer key is empty; the answer 1 half is from the guide.",
-  "keep": [{"k": "bar", "rows": [{"n": [2, 1, "1/2", "b"], "shade": 1}]}, {"k": "bar", "rows": [{"n": [2, 1, ["shaded", ""], "b"], "shade": 1}]}, {"k": "bar", "rows": [{"n": [2, 1, ["shaded", "not shaded"], "b"], "shade": 1}]}, [{"k": "bar", "rows": [{"parts": [[1, "1 half", "b"], [1, "1 half more", "g"]], "top": "1 whole"}], "h": 200}, {"k": "gk", "p": [["opt", [["1 half", "now"], "1 third", "2 halves"], {"per": 3}]]}]]
+  "keep": [{"k": "bar", "rows": [{"n": [2, 1, "1/2", "b"], "shade": 1}]}, {"k": "bar", "rows": [{"n": [2, 1, ["shaded", ""], "b"], "shade": 1}]}, {"k": "bar", "rows": [{"n": [2, 1, ["shaded", "not shaded"], "b"], "shade": 1}]}, [{"k": "bar", "rows": [{"parts": [[1, "1 half", "b"], [1, "1 half more", "g"]], "top": "1 whole"}], "h": 200}, {"k": "gk", "p": [["opt", [["1 half", "now"], "1 third", "2 halves"], {"per": 3}]]}]],
+  "pic": {"fp": "r9qmtc", "make": [
+    ["Take a paper strip. This is 1 whole.", {"k": "bar", "rows": [{"parts": [[2, "1 whole", "w"]]}]}],
+    ["Fold it into 2 equal parts. Open it. What is each part called?", {"k": "bar", "rows": [{"parts": [[2, "1 whole", "w"]]}, {"parts": [[1, "?", "w"], [1, "?", "w"]]}]}],
+    ["2 equal parts are halves. Color 1 half.", {"k": "bar", "rows": [{"parts": [[2, "1 whole", "w"]]}, {"parts": [[1, "1 half", "b"], [1, "", "w"]]}]}],
+    ["Look at the white part. How much more makes 1 whole?", {"k": "bar", "rows": [{"parts": [[2, "1 whole", "w"]]}, {"parts": [[1, "1 half", "b"], [1, "?", "w"]]}]}]], "see": [
+    ["Look at the bar. The whole bar is 1 whole.", {"k": "own"}],
+    ["Count the equal parts. What are 2 equal parts called?", {"k": "own", "marks": [["t", 75, 66, "1", "n", 44], ["t", 205, 66, "2", "n", 44]]}],
+    ["2 equal parts are halves. 1 half is shaded.", {"k": "own", "marks": [["t", 75, 66, "1 half", "n", 40], ["ring", 13, 13, 124, 106]]}],
+    ["The white part makes the bar 1 whole. How big is it?", {"k": "own", "marks": [["t", 75, 66, "1 half", "n", 40], ["ring", 143, 13, 124, 106], ["t", 205, 66, "?", "r", 50]]}],
+    ["So circle the name of the white part.", [{"k": "own", "marks": [["t", 75, 66, "1 half", "n", 40], ["t", 205, 66, "?", "r", 50]], "h": 200}, {"k": "cards", "items": ["2 halves", "1 third", "1 half"]}]]]}
  },
  "ido-0": {
   "goal": "We find: how many thirds make 1 whole.",

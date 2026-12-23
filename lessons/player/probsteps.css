@@ -336,6 +336,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-q .ps-abox .ps-fr{font-size:.74em;margin:.08em .1em}
 .ps-layer .ps-q .ps-abox.ps-fill-now{box-shadow:none;border-color:var(--res)}
 .ps-layer .ps-q .ps-abox.ps-filled{border-color:var(--res)}
+.ps-layer .ps-q .ps-abox.ps-after{margin-left:.45em}.ps-layer .ps-q .ps-abox.ps-after>.jd{min-width:1.7em}
 /* many steps (6+): one tidy column of short rows, like a checklist (Tim 11 Dec: the two-column cards wrapped and spilled) */
 .ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)){display:flex;flex-direction:column;gap:.18em;align-self:center}
 .ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)) > .ps-note{font-size:calc(var(--psf) * .66);padding:.12em .5em;border-width:2px;border-radius:.4em;line-height:1.25}

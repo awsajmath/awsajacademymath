@@ -477,6 +477,16 @@
    "8:00 a.m."
   ],
   "answer": "8:00 a.m.",
-  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]]
+  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]],
+  "pic": {"fp": "19tx2gf", "make": [
+    ["Set a clock to 8:00.", {"k": "gk", "p": [["clk", 8, 0, {"lab": "8:00"}]]}],
+    ["Take a day strip. Fold it in the middle. The fold is noon.", {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}}]]}],
+    ["8:00 comes 2 times in 1 day. Put a counter on each 8:00.", {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00", "20": "8:00"}, "m": {"8": "r", "20": "r"}}]]}],
+    ["Which 8:00 is breakfast? Is it before noon or after noon?", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "?", "20": "?"}, "m": {"8": "?", "20": "?"}}]]}]]], "see": [
+    ["Look at the clock. You eat breakfast at 8:00.", {"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}],
+    ["Draw 1 day: midnight, noon, midnight.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}}]]}]],
+    ["a.m. is before noon. p.m. is after noon.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
+    ["Breakfast is in the morning. Put a dot at 8:00 in the morning.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
+    ["So is the dot before noon or after noon? Circle a.m. or p.m.", [{"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}, {"k": "cards", "items": ["a.m.", "p.m."]}]]]}
  }
 }
