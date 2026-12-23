@@ -10,7 +10,7 @@ const P=+process.argv[2]||8982,ML='g2-add-two-numbers-across-a-10/index.html?lay
 const S={slides:[L,p=>p.evaluate(()=>AwsajPlayer.show(1))],pdf:[L,p=>p.click('[data-lv=pdf]')],both:[L,async p=>{await p.evaluate(()=>AwsajPlayer.show(1));await p.click('[data-lv=both]');await wait(2500)}],
 extra:[L,p=>idx(p,'^Extra Practice')],mastery:[ML,p=>idx(p,'^Mastery Practice')],
 masterypdf:[ML,async p=>{await idx(p,'^Mastery Practice');await p.click('[data-lv=pdf]')}],
-homework:[L,async p=>{await p.locator('text=Homework').first().click();await wait(3500);await p.waitForFunction(()=>window.AwsajMagic&&window.AwsajAplus&&AwsajAplus.openTool);await p.evaluate(()=>AwsajPlayer.show(2))}],hwpdf:[L,async p=>{await S.homework[1](p);await p.click('[data-lv=pdf]')}],
+homework:[L,async p=>{await p.locator('.pb-name:visible',{hasText:'Homework'}).first().click()}],hwpdf:[L,async p=>{await S.homework[1](p);await p.click('[data-lv=pdf]')}],
 mw4k:['sheet/?id=1j9QUP2M-pDlCAD0o13ApNgjsl1f2nFu1&t=Addition+02+Adding+Numbers+Sums+up+to+5&g=K&layout=aplus&bar=simple',async()=>{}],
 paper:['paper/?pdf='+('lessons/tests/g3-area/standard-pre.pdf')+'&layout=aplus&bar=simple',p=>p.evaluate(()=>AwsajPlayer.show(1))],paperpdf:['paper/?pdf='+('lessons/tests/g3-area/standard-pre.pdf')+'&layout=aplus&bar=simple',p=>p.click('[data-lv=pdf]')]};
 let fails=0;
