@@ -273,10 +273,10 @@
     ["Row 3: put down the rods. Count in 10s.", {"k": "gk", "p": [["b10", 0, 5, 0, {}]]}]
    ],
    "see": [
-    ["Point to 1 rod. It is 1 ten.", {"k": "own", "marks": [["ring", 9, 45, 96, 15]]}],
-    ["Row 1 shows 20. Count the rods. How many tens?", {"k": "own", "marks": [["ring", 7, 44, 197, 18], ["ring", 332, 48, 48, 40]]}],
-    ["Row 2 shows 3 tens. Count in 10s.", {"k": "own", "marks": [["ring", 7, 96, 197, 30], ["ring", 217, 100, 64, 40]]}],
-    ["Row 3: count the rods. Then count in 10s.", {"k": "own", "marks": [["ring", 7, 148, 197, 43], ["ring", 217, 152, 64, 40], ["ring", 332, 152, 48, 40]]}],
+    ["Point to 1 rod. It is 1 ten.", {"k": "own", "marks": [["ring", 9, 45, 89, 15]]}],
+    ["Row 1 shows 20. Count the rods. How many tens?", {"k": "own", "marks": [["ring", 7, 44, 184, 18], ["ring", 332, 48, 48, 40]]}],
+    ["Row 2 shows 3 tens. Count in 10s.", {"k": "own", "marks": [["ring", 7, 96, 184, 30], ["ring", 217, 100, 64, 40]]}],
+    ["Row 3: count the rods. Then count in 10s.", {"k": "own", "marks": [["ring", 7, 148, 184, 43], ["ring", 217, 152, 64, 40], ["ring", 332, 152, 48, 40]]}],
     ["So write the 4 missing numbers.", {"k": "own", "marks": [["ring", 332, 48, 48, 40], ["ring", 217, 100, 64, 40], ["ring", 217, 152, 64, 40], ["ring", 332, 152, 48, 40]]}]
    ]
   }

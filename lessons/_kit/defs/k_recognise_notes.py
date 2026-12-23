@@ -82,7 +82,7 @@ L = dict(
              notes="Touch each QR 10 note once. Count: 1, 2, 3, 4."),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the QR 50 note.", svg=notes([5, 50, 10], w=130, h=70, per=2), a="the QR 50 note (in the middle)"),
+        dict(stars=1, prompt="Circle the QR 50 note.", svg=notes([5, 50, 10], w=130, h=70, per=2), a="the QR 50 note"),
         dict(stars=1, prompt="What is this note?", svg=notes([5], w=200, h=106), work=fr("This is a QR {B} note."), a="5"),
         dict(stars=1, prompt="Count the QR 1 notes.", svg=notes([1, 5, 1, 1], w=120, h=64, per=2), work=fr("There are {B} QR 1 notes."), a="3"),
         dict(stars=2, prompt="Which note is worth more? Circle.", svg=labeled([sized([(10, 200)]), sized([(50, 120)])], gap=60),
@@ -407,7 +407,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): There are 4 QR 10 notes.', tool={'k': 'coins', 'bills': [10, 5, 10, 1, 10, 10], 'grade': 'K'}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the QR 50 note.', at='middle', correct_when='Points to the QR 50 note (in the middle)', tool={'k': 'coins', 'bills': [5, 50, 10], 'grade': 'K'}),
+        dict(mode='point', prompt='Point to the QR 50 note.', correct_when='Points to the QR 50 note', tool={'k': 'coins', 'bills': [5, 50, 10], 'grade': 'K'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'coins', 'bills': [5], 'grade': 'K'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'coins', 'bills': [1, 5, 1, 1], 'grade': 'K'}),
         dict(mode='point', prompt='Point to the note that is worth more.', at=2, correct_when='Points to B (50 is greater than 10)', tool={'k': 'coins', 'bills': [10, 50], 'grade': 'K'}),

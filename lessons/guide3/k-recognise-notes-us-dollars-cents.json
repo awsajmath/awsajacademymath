@@ -16,7 +16,7 @@
   {"n": 14, "say": "Let's count the QR 10 notes.", "ask": "How many QR 10 notes are there?", "look_for": {"right": "There are 4 QR 10 notes.", "mistake": "Writes 6 (all notes)."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the QR 50 note", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which note is worth more?", "look_for": {"right": "B (50 is greater than 10)", "mistake": "Guesses without looking at the picture."}},
-  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the QR 50 note (in the middle) · 2: B (50 is greater than 10)", "mistake": "1: circles QR 5: reads only the first digit."}},
+  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the QR 50 note · 2: B (50 is greater than 10)", "mistake": "1: circles QR 5: reads only the first digit."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "Which is worth more?", "look_for": {"right": "A. 10 riyals is more than 3 riyals.", "mistake": "Circles B: counts notes, not riyals."}},
   {"n": 19, "say": "Let's count the QR 10 notes.", "ask": "How many QR 10 notes are there?", "look_for": {"right": "There are 4 QR 10 notes.", "mistake": "Writes 6 (all notes)."}},
   {"n": 20, "say": "Let's name a note.", "ask": "What is this note?", "look_for": {"right": "5", "mistake": "Writes 1: counts the note, does not read it."}},
