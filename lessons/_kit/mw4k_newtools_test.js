@@ -1,6 +1,6 @@
 /* node lessons/_kit/mw4k_newtools_test.js [port] : the 3 tools made for the MW4K sheets (US coins and bills, Grid: slide, flip, turn,
    Pie graph). Without a port: every set-up of every sheet problem is worked out again in a second way and compared.
-   With a port (python3 -m http.server <port> in the repo): also opens each tool in a browser, plays Show me to the end and taps it. */
+   With a port (python3 -m http.server <port> in the repo): also opens each tool in a browser, plays Show me to the end and works Try it with real taps. */
 const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../..'), { T } = require('../sheet/types.js'), pie = require('../player/tk/piegraph.js');
 let n = 0, bad = 0; const fail = (...m) => { bad++; console.log('FAIL', ...m); };
 global.window = { AwsajTK: { util: { esc: x => x }, define() {}, EQ: {} }, AwsajSM: { a: x => x } };
@@ -29,10 +29,19 @@ const port = process.argv[2]; if (!port) process.exit(bad ? 1 : 0);
     const say = await p.evaluate(() => ([...document.querySelectorAll('.dm-card, [class*="dm-say"]')].find(x => x.offsetWidth) || { innerText: '' }).innerText); if (!k || !say.includes(want)) fail('Show me', JSON.stringify(t), 'steps', k + 1, 'wanted', want, 'got', say.slice(0, 90).replace(/\n/g, ' '));
     const w = await p.locator(svg).last().innerHTML(); if (/NaN|undefined|Infinity/.test(w)) fail('picture', JSON.stringify(t)); await shut();
   }
-  // Try it: taps change the picture
-  for (const [t, sel, add] of [[C[0][0], '[data-pt="0"]', '^\\+ 10¢'], [C[7][0], '[data-pt="2,2"]', '^Flip ↔'], [C[15][0], '[data-pt="1"]', null]]) {
-    await p.evaluate(t => window.AwsajAplus.openTool(t), t); await p.waitForTimeout(350); await btn('^Try it$'); await p.waitForTimeout(300); const pic = () => p.locator(svg).last().innerHTML(), a = await pic();
-    await p.locator(svg).last().locator(sel).click({ force: true, timeout: 4000 }).catch(e => fail('tap', t.k, e.message.slice(0, 80))); await p.waitForTimeout(150); const d = await pic(); if (a === d) fail(t.k, 'a tap does nothing'); if (add) { if (!await btn(add)) fail(t.k, 'no button', add); await p.waitForTimeout(150); if (await pic() === d) fail(t.k, 'the button does nothing'); } await shut();
+  // Try it, one step at a time: a wrong tap says "Not yet" and not the answer; the right taps say "Right!"; then the tool goes on to the end
+  const live = f => p.evaluate(`(()=>{const c=AwsajTK.live().filter(x=>x.root.isConnected).pop();return (${f})(c)})()`), hit = async v => { const q = await live(`c=>{const r=c.root.querySelector('svg [data-pt="${v}"]').getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]}`); await p.mouse.click(q[0], q[1]); await p.waitForTimeout(40); }, press = q => live(`c=>{const x=c.root.querySelector('${q}');if(x)x.click()}`), card = () => live(`c=>c.root.querySelector('.tr-card').innerText.replace(/\\s+/g,' ')`);
+  const TRY = [[{ k: 'uscoins', make: 5815 }, 1, ['a5000', 'a1000'], ['p1', 'a500', 'a100', 'a100', 'a100']], [{ k: 'uscoins', change: [1000, 650] }, 1, ['a25'], ['a25']], [{ k: 'quadgrid', pts: [[3, -4, 'A']] }, 1, ['-4,3'], ['3,-4']], [{ k: 'quadgrid', pts, mv: 'flip', line: 'y-axis' }, 1, ['4,1'], ['5,1']], [{ k: 'quadgrid', pts, mv: 'slide', dx: 4, dy: -6 }, 1, ['-1,-4'], ['-1,-5']],
+    [{ k: 'piegraph', cats: ['Red', 'Blue', 'Green'], vals: [10, 20, 10], ask: ['most'] }, 1, ['0'], ['0', '1']], [{ k: 'piegraph', cats: ['Red', 'Blue', 'Green'], vals: [10, 20, 10], ask: ['same'] }, 1, ['0'], ['2']]];
+  for (const [t, at, wrong, right] of TRY) {
+    const id = JSON.stringify(t); await p.evaluate(t => window.AwsajAplus.openTool(t), t); await p.waitForTimeout(350); await press('[data-mode="try"]'); await p.waitForTimeout(150);
+    const n = await live('c=>c.tr?c.stp.list.length:0'); if (!n) { fail('no Try it', id); await shut(); continue; }
+    for (let k = 0; k < n; k++) {
+      if (k === at) { if (!await live('c=>c.tr.move')) fail('no hands-on step', id); for (const v of wrong) await hit(v); await press('[data-dm="tcheck"]'); if (!/Not yet/.test(await card())) fail('a wrong tap is taken as right', id); for (const v of right) await hit(v); await press('[data-dm="tcheck"]'); if (!/Right!/.test(await card())) fail('the right taps are not taken', id, await card()); }
+      else if (!await live('c=>!!c.tr.read')) { if (await live('c=>c.tr.move')) await press('[data-dm="tcheck"]'), await press('[data-dm="tcheck"]'), await press('[data-dm="tshow"]'); else { await live('c=>c.tr.slots.forEach(s=>{s.v=s.a})'); await press('[data-dm="tcheck"]'); } if (!await live('c=>c.tr.done')) fail('a step does not end', id, k + 1); }
+      if (k < n - 1) await press('[data-dm="tnext"]'); await p.waitForTimeout(40);
+    }
+    await shut();
   }
-  console.log(`browser: ${C.length} Show me, 3 Try it, ${bad} wrong in all`); await b.close(); process.exit(bad ? 1 : 0);
+  console.log(`browser: ${C.length} Show me, ${TRY.length} Try it, ${bad} wrong in all`); await b.close(); process.exit(bad ? 1 : 0);
 })();

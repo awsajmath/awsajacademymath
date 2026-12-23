@@ -57,18 +57,23 @@
     while (g.length > 4) { let k = 0, best = 1e9; for (let i = 0; i + 1 < g.length; i++) { const n = g[i + 1].to - g[i].from; if (n < best || (n === best && i)) { best = n; k = i; } } g[k].v = g[k].v.concat(g[k + 1].v); g[k].to = g[k + 1].to; g.splice(k + 1, 1); }
     return g;
   }
+  const bx = t => esc(t).replace(/[\d,]+(\.\d+)?/, m => `[[${m}]]`);   // Try it: the number as a box, its $ or ¢ stays
+  // Try it: put in money until it makes the amount (any coins or bills that make it are right)
+  const build = (ask, want, kinds, at, f) => ({ move: true, ask, start: S => { S.tp = []; S.tk = kinds.filter(k => k <= want).slice(0, 5); S.ta = at; }, check: S => { const t = sum(S.tp); return t === want || (!t ? 'Tap the money to add it.' : `You are at ${f(at + t)}. ${t > want ? 'That is too much. Tap one to take it away.' : 'Add more.'}`); } });
+  const COIN = [50, 25, 10, 5, 1], BILL = [10000, 5000, 2000, 1000, 500, 100];
+  const bills = d => { const L = BILL.filter(k => k <= d); return L.length > 5 ? L.filter(k => k !== 5000) : L; };
   function plan(s) {
     const L = s.items, go = o => S => Object.assign(S, o);
     if (s.mode === 'one') { const v = L[0], n = nm(v, 1); return { kind: 'one', eq: d => `<span class="eq-op">This ${v >= 100 ? 'bill' : 'coin'} =</span>${SM.box(M(v), d)}`, hint: v >= 100 ? 'Read the number.' : 'Look at the size and the color.', steps: [
       { say: v >= 100 ? 'Look at the number on the bill.' : `Look at the coin. ${LOOK[v]}`, run: go({ sh: 1 }) },
-      { say: v >= 100 ? `The number says ${B(String(v / 100))}. It is a ${B(n)}.` : `It is a ${B(n)}.`, run: go({ sh: 2 }) },
+      { say: v >= 100 ? `The number says ${B(String(v / 100))}. It is a ${B(n)}.` : `It is a ${B(n)}.`, run: go({ sh: 2 }), try: v >= 100 ? undefined : { ask: `This coin is a [[penny|nickel|dime|quarter${v === 50 ? '|half dollar' : ''}:${n}]].`, hint: 'Look at the size and the color.' } },
       { say: `A ${esc(n)} is worth ${A(M(v))}.` + SM.end(v >= 100 ? 'The number on a bill tells its value.' : 'A small coin can be worth more than a big one. Learn each value.', v >= 100 ? `The bill is ${M(v)}.` : `A ${n} is ${v} cent${v === 1 ? '' : 's'}.`), run: go({ sh: 3, n: 1 }) }] }; }
     if (s.mode === 'count') {
       const t = sum(L), r = runs(L, 0), G = groups(L), few = L.length <= 6, c = L.some(v => v >= 100) && L.some(v => v < 100);
       const steps = [{ say: G.length === 1 ? `These are all ${B(nm(L[0], 2))}. Each one is ${B(M(L[0]))}.` : 'Put the money in order. The most goes first.', run: go({ n: 0, from: 0, sh: 1 }), mo: come }];
       G.forEach((g, i) => { const seen = r.slice(g.from, g.to), last = i === G.length - 1, many = g.v.map(v => nm(v, L.filter(x => x === v).length)), sh = seen.map(x => M(x)), list = sh.length > 8 ? sh.slice(0, 3).concat('…', sh.slice(-2)) : sh;
         const head = `${i ? 'Count on' : 'Count'} the ${esc(join(many))}: `;
-        steps.push({ say: last ? head + (list.length > 1 ? list.slice(0, -1).map(esc).join(', ') + ', ' : '') + A(M(t)) + '.' + SM.end(G.length > 1 ? 'Start with the most money. Then count on.' : `Every ${nm(L[0], 1)} is ${M(L[0])}, so count by ${M(L[0])}.`, `${G.length > 1 ? 'The most goes first. / ' : ''}Count on. / It is ${M(t)}.`) : head + list.map(B).join(', ') + '.', run: go({ n: g.to, from: g.from, sh: last ? 2 : 1 }), mo: ring(g.from, g.to) }); });
+        steps.push({ say: last ? head + (list.length > 1 ? list.slice(0, -1).map(esc).join(', ') + ', ' : '') + A(M(t)) + '.' + SM.end(G.length > 1 ? 'Start with the most money. Then count on.' : `Every ${nm(L[0], 1)} is ${M(L[0])}, so count by ${M(L[0])}.`, `${G.length > 1 ? 'The most goes first. / ' : ''}Count on. / It is ${M(t)}.`) : head + list.map(B).join(', ') + '.', run: go({ n: g.to, from: g.from, sh: last ? 2 : 1 }), mo: ring(g.from, g.to), try: { ask: `${head}${list.slice(0, -1).map(esc).concat(bx(M(r[g.to - 1]))).join(', ')}.` } }); });
       if (steps.length > 6) return null;
       return { kind: 'count', eq: d => few && !c ? L.map(v => SM.y(M(v))).join('<span class="eq-op">+</span>') + `<span class="eq-op">=</span>${SM.box(M(t), d)}` : `<span class="eq-op">All the money =</span>${SM.box(M(t), d)}`, hint: 'What is worth the most?', steps };
     }
@@ -76,8 +81,8 @@
       const d = Math.floor(s.a / 100) * 100, e = s.a % 100, k = L.filter(v => v >= 100).length, line = (X, t) => X.length > 1 ? `${X.map(v => M(v)).join(' + ')} = ${t}` : t;
       return { kind: 'make', eq: () => `<span class="eq-op"><span style="color:${GR}">$${big(d / 100)}</span>.<span style="color:${OR}">${String(e).padStart(2, '0')}</span></span>`, hint: 'Which bill is the biggest that fits?', steps: [
         { say: `Read ${B(M(s.a, true))}. Dollars are left of the dot. Cents are right of it.`, run: go({ n: 0, from: 0, sh: 0 }) },
-        d && { say: `Bills make the dollars. ${esc(line(L.slice(0, k), M(d)))}.`, run: go({ n: k, from: 0, sh: 1 }), mo: come },
-        e && { say: `Coins make the cents. ${esc(line(L.slice(k), M(e)))}.`, run: go({ n: L.length, from: k, sh: 1 }), mo: come },
+        d && { say: `Bills make the dollars. ${esc(line(L.slice(0, k), M(d)))}.`, run: go({ n: k, from: 0, sh: 1 }), mo: come, try: build(`Put in bills to make ${B(M(d))}.`, d, bills(d), 0, v => M(v)) },
+        e && { say: `Coins make the cents. ${esc(line(L.slice(k), M(e)))}.`, run: go({ n: L.length, from: k, sh: 1 }), mo: come, try: build(`Put in coins to make ${B(M(e))}.`, e, COIN, 0, v => M(v)) },
         { say: `Say it: <b style="color:${BLUE}">${words(s.a)}</b>.` + SM.end(e && d ? 'Bills are for the dollars. Coins are for the cents.' : e ? 'Less than 1 dollar: use only coins.' : 'No cents, so use only bills.', words(s.a).split(' and ').join(' / and ') + '.'), run: go({ n: L.length, from: 0, sh: 2 }) }] };
     }
     if (s.mode === 'cmp') {
@@ -85,24 +90,24 @@
       const end = `${esc(f(s.a))} ${A(sg)} ${esc(f(s.b))}.` + SM.end(same && s.a !== s.b ? 'The dollars are the same, so the cents decide.' : same ? 'The dollars and the cents are the same.' : 'More dollars is more money. The cents do not change it.', sg === '=' ? 'They are the same.' : `${f(s.a)} is ${sg === '>' ? 'more' : 'less'} / than ${f(s.b)}.`);
       return { kind: 'cmp', eq: d => `${SM.y(f(s.a))}${SM.box(sg, d)}${SM.y(f(s.b))}`, hint: 'Compare the dollars first.', steps: [
         { say: 'Show both amounts with bills and coins.', run: go({ sh: 1 }), mo: come },
-        { say: `Dollars first: ${B('$' + D[0])} and ${B('$' + D[1])}. ${same ? 'They are the same.' : `$${Math.max(...D)} is more.`}`, run: go({ sh: 2 }) },
-        same && { say: `Now the cents: ${B(C[0] + '¢')} and ${B(C[1] + '¢')}. ${C[0] === C[1] ? 'They are the same.' : `${Math.max(...C)}¢ is more.`}`, run: go({ sh: 3 }) },
+        { say: `Dollars first: ${B('$' + D[0])} and ${B('$' + D[1])}. ${same ? 'They are the same.' : `$${Math.max(...D)} is more.`}`, run: go({ sh: 2 }), try: { ask: `Dollars first: ${B('$' + D[0])} and ${B('$' + D[1])}. [[The same|Not the same:${same ? 'The same' : 'Not the same'}]]` } },
+        same && { say: `Now the cents: ${B(C[0] + '¢')} and ${B(C[1] + '¢')}. ${C[0] === C[1] ? 'They are the same.' : `${Math.max(...C)}¢ is more.`}`, run: go({ sh: 3 }), try: C[0] === C[1] ? undefined : { ask: `Now the cents. Which is more? [[${C[0]}¢|${C[1]}¢:${Math.max(...C)}¢]]` } },
         { say: end, run: go({ sh: 4 }) }] };
     }
     if (s.mode === 'add') {
       const D = [s.a, s.b].map(v => Math.floor(v / 100)), C = [s.a % 100, s.b % 100], d = D[0] + D[1], c = C[0] + C[1], t = s.a + s.b, f = v => M(v, cents(s));
       return { kind: 'add', eq: x => `${SM.y(f(s.a))}<span class="eq-op">+</span>${SM.y(f(s.b))}<span class="eq-op">=</span>${SM.box(f(t), x)}`, hint: 'Add the dollars first.', steps: [
         { say: 'Show both amounts with bills and coins.', run: go({ sh: 1 }), mo: come },
-        { say: `Add the dollars: $${big(D[0])} + $${big(D[1])} = ${B('$' + big(d))}.`, run: go({ sh: 2 }) },
-        !!c && { say: `Add the cents: ${C[0]}¢ + ${C[1]}¢ = ${B(c + '¢')}.${c >= 100 ? ` 100¢ is $1, so ${c}¢ = ${B(M(c, true))}.` : ''}`, run: go({ sh: 3 }) },
+        { say: `Add the dollars: $${big(D[0])} + $${big(D[1])} = ${B('$' + big(d))}.`, run: go({ sh: 2 }), try: { ask: `Add the dollars: $${big(D[0])} + $${big(D[1])} = $[[${big(d)}]].` } },
+        !!c && { say: `Add the cents: ${C[0]}¢ + ${C[1]}¢ = ${B(c + '¢')}.${c >= 100 ? ` 100¢ is $1, so ${c}¢ = ${B(M(c, true))}.` : ''}`, run: go({ sh: 3 }), try: { ask: `Add the cents: ${C[0]}¢ + ${C[1]}¢ = [[${c}]]¢.` } },
         { say: `${c ? `$${big(d)} + ${M(c, c >= 100)} = ` : 'The total is '}${A(f(t))}.` + SM.end(c >= 100 ? '100 cents make 1 dollar.' : 'Dollars go with dollars. Cents go with cents.', `Add the dollars. / Add the cents. / It is ${f(t)}.`), run: go({ sh: 4 }) }].filter(Boolean) };
     }
     if (s.mode === 'change') {
       const t = s.a - s.b, cs = s.a % 100 || s.b % 100, f = v => s.a < 100 ? v + '¢' : M(v, cs), k = L.filter((v, i) => v < 100).length, r = runs(L, s.b), n = L.length, coin = sum(L.slice(0, k)), bill = sum(L.slice(k));
       return { kind: 'change', eq: x => `${SM.y(f(s.a))}<span class="eq-op">−</span>${SM.y(f(s.b))}<span class="eq-op">=</span>${SM.box(f(t), x)}`, hint: `Start at ${f(s.b)}. Count up.`, steps: [
         { say: `Start at ${B(f(s.b))}. Count up to ${B(f(s.a))}.`, run: go({ n: 0, from: 0, sh: 1 }) },
-        !!k && { say: `${bill ? 'Coins first, to the next dollar' : 'Add coins'}: ${esc(r.slice(0, k).map(f).join(', '))}. That is ${B(M(coin))}.`, run: go({ n: k, from: 0, sh: 1 }), mo: ring(0, k) },
-        !!bill && { say: `${k ? 'Now bills' : 'Add bills'}: ${esc(r.slice(k).map(f).join(', '))}. That is ${B(M(bill))}.`, run: go({ n, from: k, sh: 1 }), mo: ring(k, n) },
+        !!k && { say: `${bill ? 'Coins first, to the next dollar' : 'Add coins'}: ${esc(r.slice(0, k).map(f).join(', '))}. That is ${B(M(coin))}.`, run: go({ n: k, from: 0, sh: 1 }), mo: ring(0, k), try: build(`Start at ${B(f(s.b))}. Add coins to get to ${B(f(s.b + coin))}.`, coin, COIN, s.b, f) },
+        !!bill && { say: `${k ? 'Now bills' : 'Add bills'}: ${esc(r.slice(k).map(f).join(', '))}. That is ${B(M(bill))}.`, run: go({ n, from: k, sh: 1 }), mo: ring(k, n), try: build(`You are at ${B(f(s.b + coin))}. Add bills to get to ${B(f(s.a))}.`, bill, bills(bill), s.b + coin, f) },
         { say: `${coin && bill ? `${M(bill)} + ${M(coin)} = ` : 'The money we added is '}${A(f(t))}.` + SM.end(`${f(s.b)} and ${f(t)} make ${f(s.a)}.`, `Start at the small amount. / Count up. / It is ${f(t)}.`), run: go({ n, from: n, sh: 2 }) }].filter(Boolean) };
     }
     return null;
@@ -137,8 +142,13 @@
     G.forEach(([v, n], i) => { const kk = k * z, w = (v >= 100 ? 84 : 62) * kk, dim = on === 'd' ? v < 100 : on === 'c' ? v >= 100 : false; g += `<g class="us-new" ${dim ? 'opacity=".28"' : ''}>` + money(v, x + w / 2, y, kk * (v >= 100 ? 0.7 : 0.72)) + (n > 1 ? T(x + w + 20 * z, y, '×' + n, 25 * z, INK) : '') + '</g>'; x += ws[i] * z; });
     return g || T(x0 + 40, y, '0', 28, INK);
   }
+  // Try it: the money put in so far, and the coins or bills to pick from (tap one to add it, tap it again above to take it away)
+  function tray(s) {
+    const L = s.tp, f = v => s.a < 100 ? v + '¢' : M(v, s.mode === 'change' && cents(s)), r = L.length ? line(L, { n: L.length, from: L.length }, 0, { at: s.ta, f, noNames: true }) : { g: T(W / 2, 60, 'Tap the money to add it', 26, GREY), h: 116 }, y = r.h + 66, w = Math.min(136, (W - 16) / s.tk.length), x0 = (W - w * s.tk.length) / 2;
+    return { g: r.g.replace(/data-pt="/g, 'data-pt="p') + s.tk.map((v, i) => `<g data-pt="a${v}" style="cursor:pointer"><rect x="${x0 + i * w + 5}" y="${y - 54}" width="${w - 10}" height="108" rx="14" fill="#f3f8fe" stroke="${BLUE}" stroke-width="3" stroke-dasharray="9 6"/>${money(v, x0 + (i + .5) * w, y, v >= 100 ? Math.min(1, (w - 26) / BW) : Math.min(1, (w - 22) / (2 * R[v])))}</g>`).join(''), H: y + 60 };
+  }
   function pic(s) {
-    const m = s.mode; let g = '', H = 260;
+    const m = s.mode; let g = '', H = 260; if (s.tp) return tray(s);
     if (m === 'one') { const v = s.items[0], sh = s.all ? 3 : s.sh; g = money(v, W / 2 - (W < 700 ? 40 : 0), 120, 1.7, '', v < 100 && sh < 3 ? '?' : ''); if (sh >= 2) g += `<g class="us-new">${T(W / 2, 250, 'A ' + nm(v, 1), 32, INK)}</g>`; if (sh >= 3) g += plate(W - 80, 120, 130, M(v)); return { g, H: 280 }; }
     if (m === 'count' || m === 'free') {
       const L = s.items; if (!L.length) return { g: T(W / 2, 110, 'Add coins and bills', 28, GREY), H: 220 };
@@ -184,9 +194,11 @@
     draw(ctx) { let best = 0, w0 = 760; const h = ctx.v.host, a = h.clientWidth || 760, b = h.clientHeight || 400; [760, 660, 560, 470].forEach(w => { W = w; const k = Math.min(a / w, b / pic(ctx.s).H); const kk = k * (w === ctx._usW ? 1.3 : 1); if (kk > best * 1.04) { best = kk; w0 = w; } }); W = ctx._usW = w0; const p = pic(ctx.s); ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${Math.round(p.H)}" xmlns="${NS}" role="img" aria-label="US coins and bills">${p.g}</svg>`; size(ctx, W, Math.round(p.H)); },
     mount(ctx) { if (window.AwsajW1 && window.AwsajW1.gestures) window.AwsajW1.gestures(ctx, { noRing: () => true }); },
     parts: '[data-pt]',
-    partLabel: (ctx, el) => { const v = ctx.s.items[+el.dataset.pt]; return v ? nm(v, 1) : ''; },
+    partLabel: (ctx, el) => { const q = el.dataset.pt, t = ctx.s.tp, v = t ? (q[0] === 'a' ? +q.slice(1) : t[+q.slice(1)]) : ctx.s.items[+q]; return v ? (t ? (q[0] === 'a' ? 'Add a ' : 'Take away a ') : '') + nm(v, 1) : ''; },
     tap(ctx, el) {
-      TK.closePops(); const s = ctx.s, e = el.closest && el.closest('[data-pt]'); if (!e || s.all || !['free', 'count', 'one'].includes(s.mode)) return;
+      TK.closePops(); const s = ctx.s, e = el.closest && el.closest('[data-pt]'); if (e && s.tp) { const q = e.dataset.pt; if (q[0] === 'a' && s.tp.length >= 14) return ctx.toast('That is a lot of money. Take some away first.');
+        return ctx.act(() => { if (q[0] === 'a') s.tp = s.tp.concat(+q.slice(1)); else s.tp = s.tp.filter((v, i) => i !== +q.slice(1)); }); }
+      if (!e || s.all || !['free', 'count', 'one'].includes(s.mode)) return;
       return ctx.act(() => { s.items = s.items.filter((v, i) => i !== +e.dataset.pt); s.mode = 'free'; });
     },
     summary: ctx => { const s = ctx.s; return { mode: s.mode, items: s.items, a: s.a, b: s.b, n: s.n }; },

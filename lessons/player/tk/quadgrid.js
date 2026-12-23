@@ -54,21 +54,23 @@
   const fresh = (q, svg) => { const d = [...svg.querySelectorAll('.qg-d')], n = [...svg.querySelectorAll('.qg-n')]; if (d.length) q.draw(d, { gap: 420 }); if (n.length) q.appear(n, { gap: Math.min(320, 1800 / n.length) }); };
   function plan(s) {
     const p0 = s.pts[0], I = img(s), i0 = I[0], many = s.pts.length > 1;
+    // Try it: the student taps the points (S.tp); a wrong one is read back, never the right one
+    const tapIt = (ask, want, hint) => ({ move: true, ask, start: S => { S.tp = []; S.tn = want.length; }, check: S => { const bad = S.tp.find(p => !want.some(q => q[0] === p[0] && q[1] === p[1])); return bad ? `${s.plain ? 'One point is not in the right place.' : `You put a point at ${P(bad)}.`} ${hint}` : S.tp.length === want.length || (S.tp.length ? `Put ${want.length - S.tp.length} more.` : 'Tap the grid.'); } });
     if (!s.mv && s.ask === 'length' && many) {
       const seg = q => { const d = q[0] === p0[0] ? 1 : 0, a = p0[d], b = q[d], n = Math.abs(a - b), over = a * b < 0; return { q, d, n, over, a: Math.abs(a), b: Math.abs(b) }; }, L = s.pts.slice(1, 3).map(seg); if (L.some(e => !e.n)) return null;
       const steps = [{ say: `Plot ${s.pts.slice(0, 3).map(p => B(P(p))).join(' and ')}. Join them with a straight line.`, run: go({ sh: 1 }), mo: fresh }];
-      L.forEach((e, i) => { const last = i === L.length - 1 && L.length === 1; steps.push({ say: (e.over ? `Count the squares to 0: ${B(String(e.a))}. Then count on from 0: ${B(String(e.b))}.` : `Count the squares between ${esc(P(p0))} and ${esc(P(e.q))}.`), run: go({ sh: 2, len: i + 1 }), mo: fresh });
-        const end = `${e.over ? `${e.a} + ${e.b} = ` : 'It is '}${last ? A(e.n + ' units') : B(e.n + ' units')}.`; if (last) steps.push({ say: end + SM.end(e.over ? 'The line crosses 0, so add the two parts.' : 'Both points are on the same side of 0.', `Count the squares. / The line is ${e.n} units.`), run: go({ sh: 3, len: 1 }) }); else steps[steps.length - 1].say += ' ' + end; });
-      if (L.length === 2) { const k = L[0].n < L[1].n ? L[0] : L[1]; steps.push({ say: `The shorter one is ${A(k.n + ' units')}, to ${esc(P(k.q))}.` + SM.end('Fewer squares is closer.', `Count both lines. / ${k.n} is closer.`), run: go({ sh: 3, len: 2 }) }); }
+      L.forEach((e, i) => { const last = i === L.length - 1 && L.length === 1; steps.push({ say: (e.over ? `Count the squares to 0: ${B(String(e.a))}. Then count on from 0: ${B(String(e.b))}.` : `Count the squares between ${esc(P(p0))} and ${esc(P(e.q))}.`), run: go({ sh: 2, len: i + 1 }), mo: fresh, try: { ask: e.over ? `Count the squares from ${esc(P(p0))} to 0: [[${e.a}]]. Then from 0 to ${esc(P(e.q))}: [[${e.b}]].` : `Count the squares between ${esc(P(p0))} and ${esc(P(e.q))}: [[${e.n}]].`, hint: 'Count the squares, not the lines.' } });
+        const end = `${e.over ? `${e.a} + ${e.b} = ` : 'It is '}${last ? A(e.n + ' units') : B(e.n + ' units')}.`; if (last) steps.push({ say: end + SM.end(e.over ? 'The line crosses 0, so add the two parts.' : 'Both points are on the same side of 0.', `Count the squares. / The line is ${e.n} units.`), run: go({ sh: 3, len: 1 }), try: e.over ? undefined : false }); else steps[steps.length - 1].say += ' ' + end; });
+      if (L.length === 2) { const k = L[0].n < L[1].n ? L[0] : L[1]; steps.push({ say: `The shorter one is ${A(k.n + ' units')}, to ${esc(P(k.q))}.` + SM.end('Fewer squares is closer.', `Count both lines. / ${k.n} is closer.`), run: go({ sh: 3, len: 2 }), try: { ask: `Which point is closer? [[${esc(P(L[0].q))}|${esc(P(L[1].q))}:${esc(P(k.q))}]]` } }); }
       return { kind: 'length', eq: d => L.length === 1 ? `<span class="eq-op">Length =</span>${SM.box(L[0].n + ' units', d)}` : '', hint: 'Count the squares, not the lines.', steps };
     }
     if (!s.mv) {
       const [x, y] = p0, q = quad(p0), rest = s.pts.slice(1), on = /axis|origin/.test(q);
       const steps = [
         { say: `Start at (0, 0). First number ${B(n1(x))}: ${x ? `go ${esc(go2(x, 0)[0].replace(/ squares?/, ''))}` : 'do not go left or right'}.`, run: go({ sh: 1, len: 0 }), mo: fresh },
-        { say: `Second number ${B(n1(y))}: ${y ? `go ${esc(go2(0, y)[0].replace(/ squares?/, ''))}` : 'do not go up or down'}. Put point ${esc(p0[2])}.`, run: go({ sh: 2, len: 0 }), mo: fresh },
-        many && { say: `Do the same for ${esc(rest.map(p => p[2]).join(', '))}. Across first, then up or down.`, run: go({ sh: 3, len: 0 }), mo: fresh },
-        { say: `${B(p0[2] + ' ' + P(p0))} is ${on ? 'on' : 'in'} ${A(q)}.` + SM.end(on ? 'One number is 0, so the point is on a line, not in a quadrant.' : `${x > 0 ? 'Right' : 'Left'} and ${y > 0 ? 'up' : 'down'} is ${q}.`, 'Across first. / Then up or down.'), run: go({ sh: 4, len: 0 }) }];
+        { say: `Second number ${B(n1(y))}: ${y ? `go ${esc(go2(0, y)[0].replace(/ squares?/, ''))}` : 'do not go up or down'}. Put point ${esc(p0[2])}.`, run: go({ sh: 2, len: 0 }), mo: fresh, try: tapIt(`Now the second number: ${B(n1(y))}. Tap the place for ${B(p0[2] + ' ' + P(p0))}.`, [p0], 'Across first, then up or down.') },
+        many && { say: `Do the same for ${esc(rest.map(p => p[2]).join(', '))}. Across first, then up or down.`, run: go({ sh: 3, len: 0 }), mo: fresh, try: rest.length > 4 ? undefined : tapIt(`Tap the place for ${esc(rest.map(p => p[2] + ' ' + P(p)).join(', '))}.`, rest, 'Across first, then up or down.') },
+        { say: `${B(p0[2] + ' ' + P(p0))} is ${on ? 'on' : 'in'} ${A(q)}.` + SM.end(on ? 'One number is 0, so the point is on a line, not in a quadrant.' : `${x > 0 ? 'Right' : 'Left'} and ${y > 0 ? 'up' : 'down'} is ${q}.`, 'Across first. / Then up or down.'), run: go({ sh: 4, len: 0 }), try: q === 'the origin' ? false : { ask: `Where is ${B(p0[2] + ' ' + P(p0))}? [[Quadrant I|Quadrant II|Quadrant III|Quadrant IV${on ? '|the x-axis|the y-axis' : ''}:${q}]]`, hint: 'Look at the signs: right or left, up or down.' } }];
       return { kind: 'plot', eq: () => `<span class="eq-op">${s.pts.length > 4 ? 'Plot the points' : s.pts.map(p => esc(p[2] + ' ' + P(p))).join(' &nbsp; ')}</span>`, hint: 'The first number goes left or right.', steps };
     }
     const w = s.mv, end = { slide: ['Every corner moves the same way.', 'Every corner slides / the same way.'], flip: ['Each corner stays the same distance from the line.', 'Same distance. / Other side of the line.'], turn: ['It goes around one point. The size stays the same.', 'The shape turns. / Same size.'] }[w], L = lineOf(s.line);
@@ -77,7 +79,7 @@
       return { kind: 'name', eq: d => `<span class="eq-op">The move =</span>${SM.box(w, d)}`, hint: 'Does it face the same way?', steps: [
         { say: 'Blue is the start. Orange is after the move. What changed?', run: go({ sh: 0 }) },
         { say: see + (s.plain ? '' : ` ${B(p0[2])} was ${esc(P(p0))}. Now it is ${B(P(i0))}.`), run: go({ sh: 2 }), mo: fresh },
-        { say: `It is a ${A(w)}${s.plain ? (w === 'flip' ? `, ${lineOf(s.line).y != null ? 'up and down' : 'left to right'}` : '') : `: ${esc(rule(s))}`}.` + SM.end(...end), run: go({ sh: 4 }) }] };
+        { say: `It is a ${A(w)}${s.plain ? (w === 'flip' ? `, ${lineOf(s.line).y != null ? 'up and down' : 'left to right'}` : '') : `: ${esc(rule(s))}`}.` + SM.end(...end), run: go({ sh: 4 }), try: { ask: `The move is a [[slide|flip|turn:${w}]].`, hint: 'Does it face the same way?' } }] };
     }
     const c0 = s.plain ? 'this corner' : `corner ${p0[2]} ${P(p0)}`, to = s.plain ? '' : ` It lands on ${B(P(i0))}.`, tail = s.plain ? `The ${w} is done.` : many ? `${esc(i0[2])} is ${A(P(i0))}.` : `It lands on ${A(P(i0))}.`;
     let st;
@@ -87,8 +89,10 @@
         { say: L.d ? `For the line y = x, swap the two numbers. ${esc(p0[2] + ' ' + P(p0))} goes to ${B(P(i0))}.` : v ? `${esc(c0[0].toUpperCase() + c0.slice(1))} is ${B(sq(v))} from the line. Go ${B(sq(v))} past it${s.plain ? '' : `: ${B(P(i0))}`}.` : `Start at ${esc(c0)}. It is on the line, so it stays.`, run: go({ sh: 2 }), mo: fresh }]; }
     else st = [{ say: `The shape goes around the ${B('red point')}. The point stays still.`, run: go({ sh: 1 }), mo: fresh },
       { say: s.plain ? `Turn this corner. It stays the same distance from the red point.` : `${esc(c0[0].toUpperCase() + c0.slice(1))} goes to ${B(P(i0))}.${s.about[0] || s.about[1] ? '' : s.deg === 180 ? ' Both numbers change sign.' : ` Swap the numbers. The new ${(s.deg === 90) === (s.dir === 'cw') ? 'second' : 'first'} number changes sign.`}`, run: go({ sh: 2 }), mo: fresh }];
-    if (many) st.push({ say: 'Do the same for every corner.', run: go({ sh: 3 }), mo: fresh });
-    st.push({ say: (many ? 'Join the corners. ' : '') + tail + SM.end(...end), run: go({ sh: 4 }), mo: many ? fresh : null });
+    st[1].try = tapIt(w === 'slide' ? `Start at ${esc(c0)}. Go ${B(go2(s.dx, s.dy).join(', then '))}. Tap where it lands.` : w === 'flip' ? `Flip ${esc(c0)} over ${s.plain ? 'the red line' : esc(L.name)}. Tap where it lands.` : `Turn ${esc(c0)} ${s.deg === 180 ? 'halfway' : s.dir === 'cw' ? 'a quarter turn clockwise' : 'a quarter turn counterclockwise'} around the red point. Tap where it lands.`,
+      [i0], w === 'slide' ? 'Count each square again.' : w === 'flip' ? (L.d ? 'Swap the two numbers.' : 'Count the squares to the line. Go the same number past it.') : 'It stays the same distance from the red point.');
+    if (many) st.push({ say: 'Do the same for every corner.', run: go({ sh: 3 }), mo: fresh, try: I.length > 5 ? undefined : tapIt(s.plain ? 'Now the other corners. Tap where each one lands.' : `Now ${esc(s.pts.slice(1).map(p => p[2]).join(', '))}. Tap where each one lands.`, I.slice(1), 'Move one corner at a time.') });
+    st.push({ say: (many ? 'Join the corners. ' : '') + tail + SM.end(...end), run: go({ sh: 4 }), mo: many ? fresh : null, try: false });
     return { kind: w, eq: () => `<span class="eq-op">${esc(rule(s)[0].toUpperCase() + rule(s).slice(1))}</span>`, hint: w === 'flip' ? 'Count the squares to the line.' : 'Move one corner first.', steps: st };
   }
 
@@ -138,7 +142,8 @@
       if (sh === 4) { const on = !p[0] || !p[1]; g += on ? T(X(N / 2), Y(-N) - 22, 'On ' + quad(p), 28, BLUE, halo) : T(X(Math.sign(p[0]) * N / 2), Y(Math.sign(p[1]) * N) + (p[1] > 0 ? 24 : -24), quad(p), 30, BLUE, halo.replace('#fff', '#fff4cf')); } list = L.length > 1 ? L.map(q => [q, null]) : [];
     }
     if (side && list.length) { const n = Math.min(12, list.length), h = Math.min(44, (h0 - 40) / n), f = Math.min(24, h * .62), two = list.some(e => e[1]); list.slice(0, n).forEach(([a, b], i) => { const y = Math.max(34, (h0 - (n - 1) * h) / 2 - (s.mv ? 0 : 60)) + i * h; g += T(two ? x1 + 62 : x1 + 120, y, `${a[2]} ${P(a)}`, two ? Math.min(20, f) : f, BLUE) + (b ? T(x1 + 136, y, '→', 22, GREY) + T(x1 + 206, y, P(b), Math.min(20, f), OR) : ''); }); }
-    if (tryIt && !s.mv && !s.plain) for (let x = -N; x <= N; x++) for (let y = -N; y <= N; y++) g += `<circle data-pt="${x},${y}" cx="${X(x)}" cy="${Y(y)}" r="${u / 2}" fill="#fff" fill-opacity="0"/>`;
+    if (s.tp) g += s.tp.map(p => `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${Math.max(9, u * .3).toFixed(1)}" fill="${OR}" stroke="#fff" stroke-width="3" pointer-events="none"/>`).join('');
+    if (s.tp || tryIt && !s.mv && !s.plain) for (let x = F[0]; x <= F[1]; x++) for (let y = F[2]; y <= F[3]; y++) g += `<circle data-pt="${x},${y}" cx="${X(x)}" cy="${Y(y)}" r="${u / 2}" fill="#fff" fill-opacity="0"/>`;
     return { g, w: s.plain ? gw + 28 : list.length ? x1 + 256 : gw + 50, h: Math.max(h0, 150) };
   }
 
@@ -167,6 +172,7 @@
     partLabel: (ctx, el) => P(el.dataset.pt.split(',').map(Number)),
     tap(ctx, el) {
       TK.closePops(); const s = ctx.s, e = el.closest && el.closest('[data-pt]'); if (!e || s.all) return; const [x, y] = e.dataset.pt.split(',').map(Number);
+      if (s.tp) return ctx.act(() => { const i = s.tp.findIndex(p => p[0] === x && p[1] === y); if (i >= 0) s.tp.splice(i, 1); else { if (s.tp.length >= s.tn) s.tp.shift(); s.tp.push([x, y]); } });   // one more tap moves the point
       return ctx.act(() => { if (!s.free) { s.free = true; s.pts = []; s.ask = ''; } s.im = null; const i = s.pts.findIndex(p => p[0] === x && p[1] === y); if (i >= 0) s.pts.splice(i, 1); else if (s.pts.length < 12) s.pts.push([x, y, '']); s.pts.forEach((p, j) => { p[2] = 'ABCDEFGHIJKL'[j]; }); });
     },
     summary: ctx => { const s = ctx.s; return { pts: s.pts, mv: s.mv, im: s.im, image: s.mv ? img(s) : null }; },
