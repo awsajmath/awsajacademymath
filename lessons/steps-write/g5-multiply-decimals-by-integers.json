@@ -231,7 +231,8 @@
     ["2 jumps of 1.5. 30 tenths is 3 ones.", {"k": "line", "lo": 0, "hi": 4, "step": 0.5, "jumps": [[0.0, 1.5], [1.5, 3.0]], "ring": [3]}],
     ["So look at each row. Same number: True. Different number: False.", {"k": "tab", "head": ["Card says", "Line shows", "True or False"], "rows": [["0.08 × 3 = 0.24", "0.24", "?"], ["0.6 × 7 = 42", "4.2", "?"], ["1.5 × 2 = 3", "3", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-4": {
   "goal": "We find: 2.09 × 6 with the column method.",
@@ -312,6 +313,14 @@
     ["4 × 4 = 16. The answer is in the yellow part. Is 1,360 in the yellow part?", [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}]],
     ["Amir knows 34 × 4 = 136. 3.4 is 10 times smaller than 34. Do we do 136 × 10 or 136 ÷ 10?", [{"k": "cards", "items": ["136 × 10", "136 ÷ 10"]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["34 × 4", "136"]]}]],
     ["So use the calculation that lands in the yellow part. Write the number. Circle Yes or No.", [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}, {"k": "cards", "items": ["136 × 10", "136 ÷ 10", "Yes", "No"], "w": 2}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"]], "pts": [[12, "12", "r"]]}],
+    [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [], "h": 100}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "cards", "items": ["136 × 10", "136 ÷ 10"]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["34 × 4", "136"]]}],
+    [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 12, 16, 20], "shade": [[12, 16, "y"]], "pts": [[12, "12", "r"], [13.6, "13.6", "b"], [16, "16", "r"]]}, {"k": "eq", "rows": ["136 ÷ 10 = 13.6", "3.4 × 4 = 13.6"]}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -439,7 +448,8 @@
     ["Draw 2 hours. Each hour is 60 minutes.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}],
     ["So add the 2 parts. Write how many minutes.", [{"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["120", "120"]
  },
  "youdo-7": {
   "goal": "We find: the total mass.",
@@ -470,6 +480,7 @@
     ["Find the 4 jars. 12 + 0.8 + 0.2 = 13 kg.", {"k": "area", "w": [3, 0.9, 0.5], "h": [4], "wl": ["3", "0.2", "0.05"], "cells": [["12", "0.8", "0.20"]]}],
     ["So add the rice to the jars. Write the total mass.", [{"k": "bar", "rows": [{"parts": [[13, "13", "o"], [2.5, "2.5", "g"]], "top": "?", "under": [[0, 0, "4 jars"], [1, 1, "rice"]]}]}, {"k": "eq", "rows": ["13 + 2.5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["15.5", "15.5"]
  }
 }

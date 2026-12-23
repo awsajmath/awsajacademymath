@@ -371,6 +371,11 @@
     ["Go up. Stop at the last cube. This is the top.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 228, 120, 36, "r"], ["path", "M30,4 h64 v64 h-64 Z", "r"], ["t", -10, 36, "top", "r", 30]]}],
     ["Go down. Stop at the last cube. This is the bottom.", {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 36, 120, 228, "b"], ["path", "M30,196 h64 v64 h-64 Z", "b"], ["t", -26, 228, "bottom", "b", 30]]}],
     ["So color the top cube and the bottom cube.", [{"k": "own", "crop": [-90, -6, 304, 276], "h": 230}, {"k": "cards", "items": ["top: red", "bottom: blue"]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 228, 120, 36, "r"], ["path", "M30,4 h64 v64 h-64 Z", "r"], ["t", -10, 36, "top", "r", 30]]},
+    {"k": "own", "crop": [-90, -6, 304, 276], "marks": [["arrow", 120, 36, 120, 228, "b"], ["path", "M30,196 h64 v64 h-64 Z", "b"], ["t", -26, 228, "bottom", "b", 30]]},
+    {"k": "own", "marks": [["fill", 31, 5, 62, 62, "r"], ["fill", 31, 5, 62, 62, "r"], ["fill", 31, 5, 62, 62, "r"], ["fill", 31, 5, 62, 62, "r"], ["fill", 31, 197, 62, 62, "b"], ["fill", 31, 197, 62, 62, "b"], ["fill", 31, 197, 62, 62, "b"], ["fill", 31, 197, 62, 62, "b"], ["path", "M30,4 h64 v64 h-64 Z", "r"], ["path", "M30,196 h64 v64 h-64 Z", "b"], ["t", -10, 36, "top", "r", 30], ["t", -26, 228, "bottom", "b", 30]], "crop": [-90, -6, 304, 276]}
    ]
   }
  },

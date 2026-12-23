@@ -366,7 +366,8 @@
     1,
     2
    ]
-  }
+  },
+  "fill": ["750"]
  },
  "wedo-3": {
   "goal": "We decide: is each perimeter right?",
@@ -430,6 +431,7 @@
     ["So choose 2 different ways to make 9. Draw each rectangle and label the sides.", {"k": "shape", "shapes": [{"p": [[0, 0], [5.2, 0], [5.2, 3], [0, 3]], "sides": ["? cm", "? cm", "", ""]}, {"p": [[0, 0], [5.2, 0], [5.2, 3], [0, 3]], "sides": ["? cm", "? cm", "", ""], "c": "g"}]}]
    ]
   },
-  "note": "Many answers. Whole numbers: 8 by 1, 7 by 2, 6 by 3, 5 by 4. The last See it picture is a sketch, not to scale."
+  "note": "Many answers. Whole numbers: 8 by 1, 7 by 2, 6 by 3, 5 by 4. The last See it picture is a sketch, not to scale.",
+  "fill": ["6", "3", "5", "4"]
  }
 }

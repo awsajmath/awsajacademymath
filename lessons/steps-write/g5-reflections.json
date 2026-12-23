@@ -302,6 +302,12 @@
     ["Go 3 squares past the mirror. The new point is there.", {"+": 1, "arrows": [[-3, 2, 0, 2, "3"], [0, 2, 3, 2, "3"]], "pts": [[-3, 2, ""], [3, 2, "?"]]}],
     ["Look at the height. Both points are 2 up. Look at the side. Left is now right.", {"+": 1, "arrows": [[0, 0, 0, 2, "2"], [-3, 2, 3, 2]], "pts": [[-3, 2, "(−3, 2)"], [3, 2, "?"]]}],
     ["So write x and y of the new point. Tell which number changed its sign.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, ""]], "arrows": [[-3, 2, 0, 2, "3"]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, ""], [3, 2, "?"]], "arrows": [[-3, 2, 0, 2, "3"], [0, 2, 3, 2, "3"]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, "(−3, 2)"], [3, 2, "?"]], "arrows": [[0, 0, 0, 2, "2"], [-3, 2, 3, 2]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[-3, 2, "(−3, 2)"], [3, 2, "(3, 2)", "b"]], "arrows": [[0, 0, 0, 2, "2"], [-3, 2, 3, 2]]}
    ]
   }
  },
@@ -324,6 +330,11 @@
     ["Draw a number line with 0 in the middle. Negative numbers are left of 0.", {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [0]}],
     ["Mark both numbers. −3 is 3 jumps left of 0. 2 is 2 jumps right of 0.", {"+": 1, "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]}],
     ["So circle the number that is nearer the left end of the line.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [0], "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]},
+    {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [0], "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]},
+    {"k": "line", "lo": -5, "hi": 5, "step": 1, "ring": [-3], "jumps": [[0, -3, "3 left"], [0, 2, "2 right"]], "pts": [[-3, null], [2, null, "g"]]}
    ]
   }
  },
@@ -348,7 +359,8 @@
     ["Jump back 1 at a time: −1, −2, −3 ...", {"+": 1, "jumps": [[0, -1, "1"], [-1, -2, "2"], [-2, -3, "3"]]}],
     ["So make the 4th jump. Write the number where you land.", {"+": 1, "jumps": [[0, -1, "1"], [-1, -2, "2"], [-2, -3, "3"], [-3, -4, "4"]], "ask": [-4]}]
    ]
-  }
+  },
+  "fill": ["−4"]
  },
  "wedo-2": {
   "goal": "We decide: is Rania right?",
@@ -378,6 +390,13 @@
     ["Go straight across: 4 squares to the mirror and 4 past it.", {"+": 1, "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]], "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]]}],
     ["Now mark Rania's point, (−4, 1). Go 4 left and 1 up.", {"+": 1, "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"], [-4, 1, "Rania", "p"]]}],
     ["So check: is Rania's point at the ? box? Circle Yes or No. Tell why.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"], [-4, 1, "Rania", "p"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "?"], [-4, 1, "Rania", "p"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]},
+    {"k": "grid", "x": [-5, 5], "y": [-4, 4], "mirror": "x=0", "pts": [[4, -1, "(4, −1)"], [-4, -1, "(−4, −1)", "b"], [-4, 1, "Rania", "p"]], "arrows": [[4, -1, 0, -1], [0, -1, -4, -1]]}
    ]
   }
  },
@@ -409,7 +428,8 @@
     ["Look at x. Both points are 3 left of the y-axis. Only the height is new.", {"+": 1, "arrows": [[0, 5, -3, 5, "3"], [0, -5, -3, -5, "3"]], "pts": [[-3, 5, ""], [-3, -5, "?"]]}],
     ["So read x, then y, at the ? box. Circle that point.", {"+": 1, "arrows": [[-3, 5, -3, -5]], "pts": [[-3, 5, "(−3, 5)"], [-3, -5, "?"]]}]
    ]
-  }
+  },
+  "fill": ["(−3, −5)"]
  },
  "youdo-5": {
   "goal": "We find: the points (2, 3) can move to.",
@@ -441,6 +461,13 @@
     ["Mirror 2 is the x-axis. Go straight down, the same number of squares.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "y=0", "arrows": [[2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [2, -3, "?"]]}],
     ["See both arrows on one grid. Only 1 number changes its sign each time.", {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"], [2, -3, "?"]]}],
     ["So circle every point that is at a ? box.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "x=0", "arrows": [[2, 3, -2, 3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "mirror": "y=0", "arrows": [[2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [2, -3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"], [2, -3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "?"], [2, -3, "?"]]},
+    {"k": "grid", "x": [-4, 4], "y": [-4, 4], "arrows": [[2, 3, -2, 3], [2, 3, 2, -3]], "pts": [[2, 3, "(2, 3)"], [-2, 3, "(−2, 3)", "b"], [2, -3, "(2, −3)", "b"]]}
    ]
   }
  },
@@ -497,6 +524,7 @@
     ["Then go 1 up. Numbers above 0 are positive.", {"k": "own", "marks": [["arrow", 162, 162, 74, 162, "r"], ["arrow", 74, 162, 74, 122, "g"]], "crop": [14, 4, 304, 304]}],
     ["So write the across number first, then the up number.", [{"k": "own", "marks": [["arrow", 162, 162, 74, 162, "r"], ["arrow", 74, 162, 74, 122, "g"]], "crop": [14, 4, 304, 304], "h": 260}, {"k": "eq", "rows": ["B is at ( ? , ? )"]}]]
    ]
-  }
+  },
+  "fill": ["−2", "1"]
  }
 }

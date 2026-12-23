@@ -22,7 +22,8 @@
     ["Try 23 dots in 2 rows and in 3 rows. A row is not full.", [{"k": "arr", "r": 2, "c": 12, "on": 23}, {"k": "arr", "r": 3, "c": 8, "on": 23}]],
     ["So circle the number that makes only 1 full row. It is prime.", {"k": "cards", "items": [["21", "3 rows of 7"], ["23", "?"], ["27", "3 rows of 9"]]}]
    ]
-  }
+  },
+  "fill": ["1 row of 23"]
  },
  "pre-2": {
   "goal": "We find: 4 m = ? cm.",
@@ -133,6 +134,11 @@
     ["Read the story two times. Circle 6 eggs in each box and 4 boxes.", {"k": "story", "nums": ["6 eggs in each box", "4 boxes"], "q": "How many eggs?"}],
     ["Draw 4 boxes. Put 6 eggs in each box. The groups are equal.", {"k": "grp", "n": 4, "each": 6, "names": "box", "c": "o"}],
     ["So choose the sign for 4 equal groups of 6. Then find how many eggs.", [{"k": "grp", "n": 4, "each": 6, "names": "box", "c": "o"}, {"k": "eq", "rows": ["4 _ 6 = ?"]}]]
+   ],
+   "write": [
+    {"k": "story", "nums": ["6 eggs in each box", "4 boxes"], "q": "How many eggs?"},
+    {"k": "grp", "n": 4, "each": 6, "names": "box", "c": "o"},
+    [{"k": "grp", "n": 4, "each": 6, "names": "box", "c": "o"}, {"k": "eq", "rows": ["4 [×] 6 = [24] eggs"]}]
    ]
   }
  },
@@ -194,7 +200,8 @@
     ["Put the 2 parts in one bar. We need the whole bar.", {"k": "bar", "rows": [{"top": "?", "parts": [[12, "apples: 12", "o"], [5, "bananas: 5", "y"]]}]}],
     ["So add the 2 costs. Write how much Saad pays.", [{"k": "bar", "rows": [{"top": "?", "parts": [[12, "apples: 12", "o"], [5, "bananas: 5", "y"]]}]}, {"k": "eq", "rows": ["12 + 5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["17", "17"]
  },
  "youdo-3": {
   "goal": "We find: how many marbles each person gets.",
@@ -225,7 +232,8 @@
     ["Draw the 369 marbles again. Cut the bar into 9 equal parts.", {"k": "bar", "rows": [{"top": "369", "n": [9, 41, "", "o"]}]}],
     ["So share 369 into 9 parts. Write how many each person gets.", [{"k": "bar", "rows": [{"top": "369", "n": [9, 41, ["?", "", "", "", "", "", "", "", ""], "o"]}]}, {"k": "eq", "rows": ["369 ÷ 9 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["41", "41"]
  },
  "youdo-8": {
   "goal": "We find: how many more stickers Book B holds.",
@@ -258,7 +266,8 @@
     ["Compare the 2 bars. The part that is missing in A is how many more B holds.", {"k": "bar", "rows": [{"lab": "A", "parts": [[360, "360", "o"], [792, "?", "w", "d"]]}, {"lab": "B", "parts": [[1152, "1,152", "g"]]}]}],
     ["So subtract to find the missing part.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[360, "360", "o"], [792, "?", "w", "d"]]}, {"lab": "B", "parts": [[1152, "1,152", "g"]]}]}, {"k": "eq", "rows": ["1,152 − 360 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["792", "792"]
  },
  "youdo-9": {
   "goal": "We find: which packs are cheaper, and how much cheaper.",
@@ -291,7 +300,8 @@
     ["Find each cost: 45 × 4 = 180 and 30 × 5 = 150.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", "30"], ["cost", "QR 180", "QR 150"]]}],
     ["So circle the cheaper packs. Subtract to find how much cheaper.", {"k": "bar", "rows": [{"lab": "packs of 6", "parts": [[180, "QR 180", "o"]]}, {"lab": "packs of 9", "parts": [[150, "QR 150", "g"], [30, "?", "w", "d"]]}]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "warm-3": {
   "goal": "We find: the missing angle.",
@@ -313,6 +323,11 @@
     ["Look at the square corner. It shows a right angle. The whole angle is 90°.", {"k": "own", "marks": [["ring", 13, 143, 30, 30]], "crop": [-20, 0, 220, 180]}],
     ["A line cuts the 90° into 2 parts. One part is 34°. The other part is ?", [{"k": "own", "marks": [["ring", 50, 72, 28, 30]], "h": 170}, {"k": "bar", "rows": [{"parts": [[34, "34°", "o"], [56, "?", "g"]], "top": "90°"}]}]],
     ["So take 34° away from 90°. Write the missing angle.", [{"k": "own", "marks": [["ring", 50, 72, 28, 30]], "h": 170}, {"k": "bar", "rows": [{"parts": [[34, "34°", "o", "x"], [56, "?", "g"]], "top": "90°"}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 13, 143, 30, 30]], "crop": [-20, 0, 220, 180]},
+    [{"k": "own", "marks": [["ring", 50, 72, 28, 30]], "h": 170}, {"k": "bar", "rows": [{"parts": [[34, "34°", "o"], [56, "?", "g"]], "top": "90°"}]}],
+    [{"k": "own", "marks": [["fill", 50, 70, 28, 34, "w"], ["t", 68, 86, "56°", "b", 38]], "h": 250}, {"k": "bar", "rows": [{"parts": [[34, "34°", "o", "x"], [56, "56°", "g"]], "top": "90°"}]}, {"k": "gk", "p": [["eq", "90 − 34 = {b:56}", 32]]}]
    ]
   }
  },
@@ -346,7 +361,8 @@
     ["600 ÷ 24 = 25. Now we know the boxes of each fruit.", [{"k": "own", "marks": [["t", 116.8, 53, "300 ÷ 25 = 12", "b", 20], ["t", 333.3, 53, "600 ÷ 24 = 25", "b", 20]], "crop": [0, 18, 412, 68], "h": 100}, {"k": "bar", "rows": [{"lab": "apples", "parts": [[300, "300 kg: 12 boxes", "r"]]}, {"lab": "oranges", "parts": [[600, "600 kg: 25 boxes", "o"]]}]}]],
     ["So put the boxes together. Write how many boxes altogether.", [{"k": "own", "marks": [["fill", 250, 100, 130, 17, "w"], ["fill", 250, 100, 130, 17, "w"], ["t", 116.8, 147, "12 + 25 = ?", "r", 20], ["t", 333.3, 147, "?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[12, "12 boxes", "r"], [25, "25 boxes", "o"]], "top": "? boxes"}]}]]
    ]
-  }
+  },
+  "fill": ["37", "37", "37"]
  },
  "ido-1": {
   "goal": "We find: how many seats are spare.",
@@ -380,7 +396,8 @@
     ["330 + 136 = 466. 431 people sit down. The other seats are spare.", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = 466", "b", 20], ["t", 333.3, 147, "466 − 431 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[431, "431 people", "b"], [35, "?", "w", "d"]], "top": "466 seats"}]}]],
     ["So take 431 from 466. Write how many seats are spare.", [{"k": "own", "marks": [["t", 116.8, 147, "330 + 136 = 466", "b", 20], ["t", 333.3, 147, "466 − 431 = ?", "r", 20]], "crop": [0, 112, 412, 68], "h": 100}, {"k": "bar", "rows": [{"parts": [[431, "431 people", "b", "x"], [35, "?", "w", "d"]], "top": "466 seats"}]}]]
    ]
-  }
+  },
+  "fill": ["35", "35"]
  },
  "wedo-0": {
   "goal": "We find: how many tiles make a strip 4 m long.",
@@ -411,6 +428,12 @@
     ["40 ÷ 5 = 8. 1 tile is 8 cm. Step 2: 4 m is how many cm? 4 × 100 = ?", [{"k": "own", "marks": [["t", 116.8, 165, "40 ÷ 5 = 8 cm", "b", 20], ["t", 333.3, 165, "4 m = ? cm", "r", 20]], "crop": [0, 130, 412, 68], "h": 100}, {"k": "bar", "rows": [{"n": [4, 100, "100 cm", "w"], "top": "4 m = ? cm"}]}]],
     ["4 × 100 = 400. The strip is 400 cm. 1 tile covers 8 cm of it.", [{"k": "own", "marks": [["fill", 92, 80, 76, 25, "w"], ["t", 130, 91, "8 cm", "b", 20]], "crop": [36, 0, 346, 106], "h": 150}, {"k": "bar", "rows": [{"parts": [[8, "", "o"], [392, "? tiles", "w", "d"]], "top": "400 cm", "under": [[0, 0, "8 cm"]]}]}]],
     ["So divide 400 by 8. Write how many tiles.", [{"k": "own", "marks": [["fill", 92, 80, 76, 25, "w"], ["t", 130, 91, "8 cm", "b", 20]], "crop": [36, 0, 346, 106], "h": 150}, {"k": "own", "marks": [["t", 116.8, 259, "400 ÷ 8 = ?", "r", 20], ["t", 333.3, 259, "?", "r", 20]], "crop": [0, 224, 412, 68], "h": 100}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 96, 78, 68, 27]], "crop": [36, 0, 346, 106], "h": 150}, {"k": "own", "marks": [["t", 116.8, 165, "40 ÷ 5 = ?", "r", 20]], "crop": [0, 130, 412, 68], "h": 100}],
+    [{"k": "own", "marks": [["fill", 92, 80, 76, 25, "w"], ["t", 130, 91, "8 cm", "b", 20]], "crop": [36, 0, 346, 106], "h": 150}, {"k": "bar", "rows": [{"parts": [[8, "", "o"], [392, "? tiles", "w", "d"]], "top": "400 cm", "under": [[0, 0, "8 cm"]]}]}],
+    [{"k": "own", "marks": [["fill", 92, 80, 76, 25, "w"], ["t", 130, 91, "8 cm", "b", 20]], "crop": [36, 0, 346, 106], "h": 150}, {"k": "own", "marks": [["t", 116.8, 259, "400 ÷ 8 = ?", "r", 20], ["t", 333.3, 259, "?", "r", 20]], "crop": [0, 224, 412, 68], "h": 100}],
+    [{"k": "own", "marks": [["fill", 92, 76, 76, 29, "w"], ["t", 130, 91, "8 cm", "b", 20]], "crop": [36, 0, 346, 106], "h": 150}, {"k": "own", "crop": [0, 196, 412, 119], "marks": [["t", 116.8, 259, "400 ÷ 8 = 50", "b", 20], ["t", 333.3, 259, "50", "b", 34]], "h": 175}]
    ]
   }
  },
@@ -444,7 +467,8 @@
     ["13 × 4 = 52. The car goes 52 miles in 1 hour. Draw 3 hours.", [{"k": "own", "marks": [["t", 158.8, 31.6, "13 × 4 = 52", "b", 22]], "crop": [0, 0, 278, 62], "h": 95}, {"k": "bar", "rows": [{"n": [3, 52, "52", "o"], "top": "? miles", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"], [2, 2, "1 hour"]]}]}]],
     ["So multiply 52 by 3. Write how far the car goes in 3 hours.", [{"k": "own", "marks": [["t", 158.8, 31.6, "13 × 4 = 52", "b", 22], ["t", 158.8, 101.19999999999999, "52 × 3 = ?", "r", 22]], "crop": [0, 0, 278, 132], "h": 150}, {"k": "bar", "rows": [{"n": [3, 52, "52", "o"], "top": "? miles", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"], [2, 2, "1 hour"]]}]}]]
    ]
-  }
+  },
+  "fill": ["156", "156"]
  },
  "youdo-5": {
   "goal": "We decide: is QR 20 enough money?",
@@ -508,7 +532,8 @@
     ["3 + 4 = 7. They save QR 7 every week. Draw 13 weeks.", [{"k": "own", "marks": [["t", 158.8, 31.6, "3 + 4 = 7", "b", 22]], "crop": [0, 0, 278, 62], "h": 95}, {"k": "bar", "rows": [{"n": [13, 7, "7", "o"], "top": "QR ?", "under": [[0, 12, "13 weeks"]]}]}]],
     ["So multiply 7 by 13. Write how much they save altogether.", [{"k": "own", "marks": [["t", 158.8, 31.6, "3 + 4 = 7", "b", 22], ["t", 158.8, 101.19999999999999, "7 × 13 = ?", "r", 22]], "crop": [0, 0, 278, 132], "h": 150}, {"k": "bar", "rows": [{"n": [13, 7, "7", "o"], "top": "QR ?", "under": [[0, 12, "13 weeks"]]}]}]]
    ]
-  }
+  },
+  "fill": ["91", "91"]
  },
  "youdo-7": {
   "goal": "We find: how many weeks until they have enough.",
@@ -542,7 +567,8 @@
     ["280 ÷ 7 = 40. Now the last part. 63 ÷ 7 = ?", [{"k": "own", "marks": [["t", 158.8, 31.6, "3 + 4 = 7", "b", 22], ["t", 158.8, 101.19999999999999, "343 ÷ 7 = ?", "r", 22]], "crop": [0, 0, 278, 132], "h": 150}, {"k": "bar", "rows": [{"parts": [[280, "280", "o"], [63, "63", "g"]], "top": "QR 343", "under": [[0, 0, "40 weeks"], [1, 1, "? weeks"]]}]}]],
     ["So put the 2 groups of weeks together. Write how many weeks.", [{"k": "own", "marks": [["t", 158.8, 31.6, "3 + 4 = 7", "b", 22], ["t", 158.8, 101.19999999999999, "343 ÷ 7 = ?", "r", 22]], "crop": [0, 0, 278, 132], "h": 150}, {"k": "bar", "rows": [{"parts": [[280, "280", "o"], [63, "63", "g"]], "top": "QR 343", "under": [[0, 0, "40 weeks"], [1, 1, "? weeks"]]}]}]]
    ]
-  }
+  },
+  "fill": ["49", "9"]
  },
  "exit-0": {
   "goal": "We find: how many candies are left.",

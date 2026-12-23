@@ -162,7 +162,8 @@
     ["× 1,000: the 7 moves 3 places left, to the thousands.", {"k": "pv", "cols": "Th H T O", "rows": ["7", "7___"], "move": [0, 1]}],
     ["So fill the empty places with 0. Write the 3 answers.", {"k": "pv", "cols": "Th H T O", "rows": [["7 × 10", "7?"], ["7 × 100", "7??"], ["7 × 1,000", "7???"]]}]
    ]
-  }
+  },
+  "fill": ["0", "0", "0", "0", "0", "0"]
  },
  "youdo-2": {
   "goal": "We find: 62 × 100.",
@@ -369,7 +370,8 @@
     ["15 × 100: every digit moves 2 places left.", {"k": "pv", "cols": "Th H T O", "rows": ["15", "????"], "move": [0, 1]}],
     ["So write the height of the tree in cm.", [{"k": "pv", "cols": "Th H T O", "rows": ["15", "????"], "move": [0, 1]}, {"k": "eq", "rows": ["15 × 100 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "5", "1", "1,500"]
  },
  "pre-1": {
   "goal": "We find: 1 ten = ? ones.",

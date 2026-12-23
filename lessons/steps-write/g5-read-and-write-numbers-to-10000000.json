@@ -43,7 +43,8 @@
     ["5, 0, 5 is one number: five hundred five. Say its label one time, at the end.", {"k": "bar", "rows": [{"parts": [[1, "five hundred five", "y"], [1, "?", "w"]], "under": [[0, 0, "number"], [1, 1, "label"]]}]}],
     ["So write the name of the part. Explain why 505 is read as one number.", {"k": "tab", "head": ["millions", "?", "ones"], "rows": [["1", "505", "000"]], "hc": [1]}]
    ]
-  }
+  },
+  "fill": ["thousands"]
  },
  "warm-3": {
   "goal": "We find: the greater number, 0.45 or 0.5.",
@@ -206,6 +207,12 @@
     ["Now look at the 3 columns in the middle. Which digits are there?", [{"k": "own", "marks": [["t", 331.9, 185, "?", "r", 40]], "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["4,326,509"], "hl": ["HTh", "TTh", "Th"]}]],
     ["The digits are 3, 2, 6. They are thousands. Zeros fill the last 3 places.", [{"k": "own", "marks": [["t", 331.9, 185, "?", "r", 40]], "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["4,326,509", "??6,000"], "hl": ["HTh", "TTh", "Th"]}]],
     ["So write the middle part. Then write the words for each part in order.", [{"k": "own", "marks": [["t", 331.9, 185, "?", "r", 40]], "h": 150}, {"k": "cards", "items": [["4,000,000", "... million"], ["?", "... thousand"], ["509", "..."]], "now": []}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["t", 331.9, 185, "?", "r", 40]], "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["4,326,509"], "hl": ["M", "H", "T", "O"]}],
+    [{"k": "own", "marks": [["t", 331.9, 185, "?", "r", 40]], "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["4,326,509", "??6,000"], "hl": ["HTh", "TTh", "Th"]}],
+    [{"k": "own", "marks": [["t", 331.9, 185, "326,000", "b", 30]], "h": 230}, {"k": "tab", "rows": [["4,000,000", "four million"], ["326,000", "three hundred twenty-six thousand"], ["509", "five hundred nine"]], "hr": [1]}]
    ]
   }
  },
@@ -252,6 +259,12 @@
     ["1 million is 10 hundred thousands. Half of 10 is 5. Each half is 5 hundred thousands.", {"k": "bar", "rows": [{"top": "1,000,000", "n": [2, 500000, "half a million", "o"]}, {"n": [10, 100000, "100,000", "g"]}]}],
     ["Three and a half million is 3 full millions and half a million more.", {"k": "bar", "rows": [{"parts": [[1000000, "1 million", "g"], [1000000, "1 million", "g"], [1000000, "1 million", "g"], [500000, "half", "o"]], "under": [[0, 2, "3,000,000"], [3, 3, "?"]]}]}],
     ["So write half a million. Then add it to 3,000,000.", {"k": "eq", "rows": ["half of 1,000,000 = ?", "3,000,000 + ? = ?"]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "1,000,000", "n": [2, 500000, "half a million", "o"]}]},
+    {"k": "bar", "rows": [{"top": "1,000,000", "n": [2, 500000, "half a million", "o"]}, {"n": [10, 100000, "100,000", "g"]}]},
+    {"k": "eq", "rows": ["half of 1,000,000 = ?", "3,000,000 + ? = ?"]},
+    [{"k": "bar", "rows": [{"top": "3,500,000", "parts": [[2, "1 million", "g"], [2, "1 million", "g"], [2, "1 million", "g"], [1, "half", "o"]], "under": [[0, 2, "3,000,000"], [3, 3, "500,000"]]}]}, {"k": "eq", "rows": ["half of 1,000,000 = [500,000]", "3,000,000 + 500,000 = [3,500,000]"], "size": 30}]
    ]
   }
  },
@@ -487,7 +500,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["070", "012"]
  },
  "pre-1": {
   "goal": "We find: where the commas go in 4326509.",
@@ -528,7 +542,8 @@
     ["Split 326 by place: 300, 20 and 6.", {"k": "tab", "head": ["H", "T", "O"], "rows": [["3 hundreds", "2 tens", "6 ones"], ["300", "20", "6"]]}],
     ["So say each part in words. Put a hyphen between the tens word and the ones word.", {"k": "tab", "head": ["H", "T", "O"], "rows": [["3 hundreds", "2 tens", "6 ones"], ["300", "20", "6"], ["?", "?", "?"]]}]
    ]
-  }
+  },
+  "fill": ["three hundred", "twenty", "six"]
  },
  "warm-1": {
   "goal": "We find: the factors of 12 in the list.",

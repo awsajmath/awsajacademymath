@@ -43,7 +43,8 @@
     ["Look at the apples with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 292], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "30", "b", 30], ["t", 428, 137, "?", "b", 30], ["path", "M8,196 h30 v72 h-30 Z", "r"]]}],
     ["So write the tens, the ones and how many in all.", [{"k": "own", "crop": [-66, -8, 528, 292]}, {"k": "gk", "p": [["eq", "[?] tens and [?] ones", 34], ["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["4", "2", "42"]
  },
  "ido-1": {
   "goal": "We find: how many frogs in all.",
@@ -75,7 +76,8 @@
     ["Count the circles in tens. Count on the ones.", {"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"], ["t", 128, -26, "10", "b", 34], ["t", 398, -30, "?", "b", 34], ["t", 568, 76, "+1", "b", 22], ["t", 618, 76, "+1", "b", 22], ["t", 668, 76, "+1", "b", 22]]}],
     ["So write how many frogs in all.", [{"k": "own", "crop": [-6, -60, 808, 172], "marks": [["path", "M4,6 h248 v100 h-248 Z", "r"], ["path", "M274,6 h248 v100 h-248 Z", "r"]]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["23"]
  },
  "wedo-0": {
   "goal": "We find: 2 tens and 6 ones, how many in all?",
@@ -123,7 +125,8 @@
     ["Start at the last ten. Count on the ones.", {"k": "own", "crop": [-6, -34, 416.4, 181.6], "marks": [["t", 44.5, -16, "10", "b", 26], ["t", 154.9, -16, "20", "b", 26], ["t", 265.3, -16, "?", "b", 26], ["path", "M330.2,1 h77.2 v137.6 h-77.2 Z", "r"], ["t", 368.8, -16, "+1 each", "b", 18]]}],
     ["So write how many pencils in all.", [{"k": "own", "crop": [-6, -34, 416.4, 181.6]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["34"]
  },
  "wedo-2": {
   "goal": "We find: how many balls in all.",
@@ -153,7 +156,8 @@
     ["Look for a ball with no circle. It is 1 one.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["t", 118, -18, "10", "b", 28], ["path", "M256,4 h224 v90 h-224 Z", "r"], ["t", 368, -18, "20", "b", 28]]}, {"k": "own", "crop": [484, -46, 576, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["t", 618, -20, "30", "b", 28], ["path", "M756,4 h224 v90 h-224 Z", "r"], ["t", 868, -20, "?", "b", 28], ["path", "M1006,6 h40 v40 h-40 Z", "b"]]}]],
     ["So write how many balls in all.", [{"k": "own", "crop": [-16, -46, 576, 156], "marks": [["fill", 500, -4, 70, 110, "w"], ["path", "M6,4 h224 v90 h-224 Z", "r"], ["path", "M256,4 h224 v90 h-224 Z", "r"]]}, {"k": "own", "crop": [484, -10, 576, 156], "marks": [["path", "M506,4 h224 v90 h-224 Z", "r"], ["path", "M756,4 h224 v90 h-224 Z", "r"], ["t", 764, 122, "? in all", "b", 30]]}]]
    ]
-  }
+  },
+  "fill": ["41"]
  },
  "wedo-3": {
   "goal": "We decide: who has more pencils?",
@@ -217,7 +221,8 @@
     ["Count all the candies. Start at 10.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "+ 9", "b", 28], ["t", 116, 137, "+ 4", "b", 28]]}],
     ["So circle True or False. Write how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["23"]
  },
  "youdo-0": {
   "goal": "We find: how many tens, how many ones, and how many in all.",
@@ -248,7 +253,8 @@
     ["Look at the balls with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30], ["path", "M208,102 h74 v72 h-74 Z", "r"]]}],
     ["So write the tens, the ones and how many in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] tens and [?] ones", 34], ["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["3", "3", "33"]
  },
  "exit-0": {
   "goal": "We find: how many tens, how many ones, and how many in all?",
@@ -295,7 +301,8 @@
     ["Look at the stars with no loop. They are ones.", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["path", "M8,102 h104 v72 h-104 Z", "r"]]}],
     ["So write how many groups of ten.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] tens", 34]]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "youdo-2": {
   "goal": "We find: how many apples in all.",
@@ -325,7 +332,8 @@
     ["Look for ones. Are any apples outside the loops?", {"k": "own", "crop": [-66, -8, 528, 196], "marks": [["t", -32, 41, "10", "b", 30], ["t", 428, 41, "20", "b", 30], ["t", -32, 137, "?", "b", 30], ["path", "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"], ["path", "M20,98 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z", "r"]]}],
     ["So write how many apples in all.", [{"k": "own", "crop": [-66, -8, 528, 196]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "youdo-3": {
   "goal": "We find: how many pencils in all.",
@@ -357,7 +365,8 @@
     ["Start at the last ten. Count on the ones.", {"k": "own", "crop": [-6, -34, 466.8, 169.8], "marks": [["t", 41.0, -16, "10", "b", 26], ["t", 142.2, -16, "20", "b", 26], ["t", 243.4, -16, "30", "b", 26], ["t", 344.6, -16, "?", "b", 26], ["path", "M403.8,1 h54 v125.80000000000001 h-54 Z", "r"], ["t", 430.8, -16, "+1 each", "b", 18]]}],
     ["So write how many pencils in all.", [{"k": "own", "crop": [-6, -34, 466.8, 169.8]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["43"]
  },
  "youdo-4": {
   "goal": "We find: how many frogs in all.",
@@ -387,7 +396,8 @@
     ["Look at the frogs with no circle. They are ones.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["t", 462, 23, "10", "b", 26], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["t", 462, 65, "20", "b", 26], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 462, 107, "?", "b", 26], ["path", "M3,129 h82 v40 h-82 Z", "b"]]}],
     ["So write how many frogs in all.", {"k": "own", "crop": [-8, -6, 508, 186], "marks": [["path", "M3,3 h430 v40 h-430 Z", "r"], ["path", "M3,45 h430 v40 h-430 Z", "r"], ["path", "M3,87 h430 v40 h-430 Z", "r"], ["t", 150, 150, "? in all", "b", 26]]}]
    ]
-  }
+  },
+  "fill": ["32"]
  },
  "youdo-5": {
   "goal": "We decide: which number shows the tens and the ones?",
@@ -451,7 +461,8 @@
     ["Start at the last ten. Count on each cube.", {"k": "own", "crop": [-70, -36, 300, 272], "marks": [["t", 15, -14, "10", "b", 24], ["t", 51, -14, "20", "b", 24], ["t", 87, -14, "?", "b", 24], ["t", 170, 213, "+1", "b", 18], ["t", 170, 187, "+1", "b", 18], ["t", 170, 161, "+1", "b", 18], ["t", 170, 135, "+1", "b", 18], ["t", 170, 109, "+1", "b", 18]]}],
     ["So write how many cubes in all.", [{"k": "own", "crop": [-70, -6, 300, 240]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["35"]
  },
  "youdo-7": {
   "goal": "We find: how many counters in all.",
@@ -483,7 +494,8 @@
     ["Count on the ones in the last frame.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28], ["t", 219, 117, "+1", "w", 17], ["t", 253, 117, "+1", "w", 17], ["t", 287, 117, "+1", "w", 17], ["t", 321, 117, "+1", "w", 17], ["t", 355, 117, "+1", "w", 17], ["t", 219, 151, "+1", "w", 17]]}],
     ["So write how many counters in all.", [{"k": "own", "crop": [-62, -8, 500, 188]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["36"]
  },
  "youdo-8": {
   "goal": "We decide: which number is 4 groups of ten and 5 more?",
@@ -531,7 +543,8 @@
     ["Count all the counters. Start at 8.", {"k": "own", "crop": [-4, -4, 676, 140], "marks": [["t", 104, 112, "8", "b", 30], ["t", 334, 112, "+ 9", "b", 30], ["t", 564, 112, "+ 4", "b", 30]]}],
     ["So circle True or False. Write how many in all.", [{"k": "own", "crop": [-4, -4, 676, 96]}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] in all", 34]]}]]
    ]
-  }
+  },
+  "fill": ["21"]
  },
  "warm-1": {
   "goal": "We find: which shape is the triangle.",

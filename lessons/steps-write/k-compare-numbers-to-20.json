@@ -310,7 +310,8 @@
     ["Jump to the arrow. Each jump is 1 more.", {"k": "own", "marks": [["ring", 4, 74, 36, 30], ["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}],
     ["So count on from 10. Write the number.", {"k": "own", "marks": [["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["path", "M150,46 Q169,14 188,46", "b"], ["path", "M192,46 Q211,14 230,46", "b"], ["path", "M234,46 Q253,14 272,46", "b"], ["fill", 258, 74, 32, 30, "w"], ["t", 274, 88, "?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "pre-1": {
   "goal": "We find: the tower with more cubes.",
@@ -444,6 +445,12 @@
     ["Jar B has fewer than jar C. Point to 17.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]}],
     ["Find 12 and 17 on the line. B is between.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]], "jumps": [[12, 17, "B ?"]]}]],
     ["So choose 1 number between. Write it.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]},
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[12, "A", "r"], [17, "C", "r"]], "jumps": [[12, 17, "B ?"]]}],
+    [{"k": "own", "marks": [["fill", 152, 61, 64, 42, "w"], ["t", 184, 82, "14", "b", 34]], "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "ring": [13, 14, 15, 16], "pts": [[12, "A", "r"], [14, "B", "b"], [17, "C", "r"]]}]
    ]
   },
   "note": "Any one of 13, 14, 15 and 16 is right."
@@ -596,6 +603,12 @@
     ["Now look here. 14 has this ten too.", {"k": "own", "marks": [["path", "M150,50 h114 v48 h-114 Z", "b"]]}],
     ["Find 8 and 14 on the line. Which is further along?", [{"k": "own", "h": 160}, {"k": "line", "lo": 5, "hi": 15, "step": 1, "pts": [[8, "8", "r"], [14, "14", "b"]]}]],
     ["So circle Yes or No. Then circle greater or less.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "14 is [?] than 8", 34], ["opt", ["greater", "less"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M150,50 h114 v48 h-114 Z", "b"], ["path", "M150,106 h114 v48 h-114 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M6,50 h114 v48 h-114 Z", "b"]]},
+    {"k": "own", "marks": [["path", "M6,50 h114 v48 h-114 Z", "b"], ["path", "M150,106 h114 v48 h-114 Z", "b"]]},
+    [{"k": "own", "marks": [], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]], ["eq", "14 is {b:greater} than 8", 36], ["opt", [["greater", "now"], "less"]]]}]
    ]
   }
  }

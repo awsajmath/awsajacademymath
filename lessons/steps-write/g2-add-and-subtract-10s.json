@@ -230,7 +230,8 @@
     ["Take away 40. It is 4 tens and 0 ones. Look at the tens.", [{"k": "own", "h": 170, "marks": [["ring", 109, 40, 100, 190]]}, {"k": "pv", "cols": "H T O", "rows": ["463", "40"], "hl": ["T"]}]],
     ["So take 4 tens from 6 tens. The hundreds and ones stay. Write the answer.", [{"k": "own", "h": 170, "marks": [["ring", 109, 40, 100, 190]]}, {"k": "pv", "cols": "H T O", "rows": ["463", "40", "4?3"], "hl": ["T"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers in ? − 40 = 255 and 487 − ? = 417.",

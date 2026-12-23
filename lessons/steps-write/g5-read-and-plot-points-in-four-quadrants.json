@@ -231,7 +231,8 @@
     ["Jump back 3 to get to 0. 5 is 3 and 2. There are 2 more to go.", {"+": 1, "jumps": [[3, 0, "−3"]]}],
     ["So jump back 2 more, past 0. Write the number where you land.", {"+": 1, "jumps": [[3, 0, "−3"], [0, -2, "−2"]], "ask": [-2]}]
    ]
-  }
+  },
+  "fill": ["−2"]
  },
  "warm-1": {
   "goal": "We find: how far the bike goes in 3 hours.",
@@ -252,6 +253,11 @@
     ["Read the story two times. Circle 4 km and 3 hours.", {"k": "story", "nums": ["4 km each hour", "3 hours"], "q": "How far does the bike go?"}],
     ["Each hour the bike goes 4 km. Draw 1 jump of 4 for each hour.", {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": [0, 4, 8], "u": " km", "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"], [8, 12, "hour 3"]], "ask": [12]}],
     ["So find 3 jumps of 4. Write how many km.", {"+": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": [0, 4, 8], "u": " km", "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"], [8, 12, "hour 3"]], "ask": [12]},
+    {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": [0, 4, 8], "u": " km", "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"], [8, 12, "hour 3"]], "ask": [12]},
+    [{"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": [0, 4, 8, 12], "u": " km", "jumps": [[0, 4, "hour 1"], [4, 8, "hour 2"], [8, 12, "hour 3"]], "pts": [[12, "12 km", "b"]]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 32]]}]
    ]
   }
  },
@@ -276,7 +282,8 @@
     ["Put the 3 corners together. They make a straight line: 180°.", {"k": "angle", "parts": [[50, "50°", "o"], [60, "60°", "g"], [70, "?", "w"]], "turn": 180}],
     ["So add 50 and 60. Take that away from 180. Write the 3rd angle.", {"k": "bar", "rows": [{"top": "180°", "parts": [[50, "50°", "o"], [60, "60°", "g"], [70, "?", "w"]]}]}]
    ]
-  }
+  },
+  "fill": ["70°"]
  },
  "wedo-3": {
   "goal": "We find: the quadrant of the point (−4, 5).",
@@ -389,6 +396,11 @@
     ["Look at the red arrow. Now find 0. Is the arrow to the left or to the right of 0?", {"k": "own", "marks": [["fill", 128, 72, 36, 34, "w"], ["t", 146, 88, "?", "r", 19], ["ring", 249, 66, 34, 36]], "crop": [0, -10, 532, 120]}],
     ["The arrow is to the left of 0. Numbers to the left of 0 are negative: −1, −2 ...", {"k": "own", "marks": [["fill", 128, 72, 36, 34, "w"], ["t", 146, 88, "?", "r", 19], ["fill", 16, 40, 250, 20, "y"]], "crop": [0, -10, 532, 120]}],
     ["So keep jumping from 0 to the arrow. Count the jumps. Write the number with a − sign.", {"k": "own", "marks": [["fill", 128, 72, 36, 34, "w"], ["t", 146, 88, "?", "r", 19], ["path", "M266,46 Q246,16 226,46", "o"]], "crop": [0, -10, 532, 120]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 128, 72, 36, 34, "w"], ["t", 146, 88, "?", "r", 19], ["ring", 249, 66, 34, 36]], "crop": [0, -10, 532, 120]},
+    {"k": "own", "marks": [["fill", 128, 72, 36, 34, "w"], ["t", 146, 88, "?", "r", 19], ["path", "M266,46 Q246,16 226,46", "o"]], "crop": [0, -10, 532, 120]},
+    {"k": "own", "crop": [0, -16, 532, 126], "marks": [["fill", 128, 72, 36, 34, "w"], ["t", 146, 88, "−3", "b", 24], ["path", "M266,46 Q246,16 226,46", "o"], ["path", "M226,46 Q206,16 186,46", "o"], ["path", "M186,46 Q166,16 146,46", "o"], ["t", 246, 14, "1", "o", 20], ["t", 206, 14, "2", "o", 20], ["t", 166, 14, "3", "o", 20]]}
    ]
   }
  },
@@ -489,7 +501,8 @@
     ["4 steps up. Now plot Mo's point (4, −2): 4 right, then 2 down. Is it at R?", {"k": "own", "marks": [["arrow", 308, 308, 212, 308, "r"], ["t", 260, 284.0, "2", "r", 30], ["arrow", 212, 308, 212, 116, "r"], ["t", 188.0, 212, "4", "r", 30], ["arrow", 308, 308, 500, 308, "g"], ["arrow", 500, 308, 500, 404, "g"], ["dot", 500, 404, "g"], ["t", 500, 447.2, "Mo", "g", 30]], "crop": [40, 30, 560, 560]}],
     ["So write which number comes first. Then write the numbers for R, across and up.", [{"k": "own", "marks": [["arrow", 308, 308, 212, 308, "r"], ["t", 260, 284.0, "2", "r", 30], ["arrow", 212, 308, 212, 116, "r"], ["t", 188.0, 212, "4", "r", 30], ["dot", 500, 404, "g"], ["t", 500, 462, "Mo", "g", 30]], "crop": [40, 30, 560, 560], "h": 270}, {"k": "eq", "rows": ["x comes ?", "R is at ( ? , ? )"]}]]
    ]
-  }
+  },
+  "fill": ["first", "−2", "4"]
  },
  "exit-1": {
   "goal": "We find: the quadrant of the point (2, −6).",

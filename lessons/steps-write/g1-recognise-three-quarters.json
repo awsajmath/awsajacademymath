@@ -238,7 +238,8 @@
     ["Now point to the red cubes only. Count them.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "?", "w", 34], ["t", 204, 44, "?", "w", 34]]}],
     ["So write how many are red.", [{"k": "own"}, {"k": "eq", "rows": ["? of the 4 cubes are red"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-0": {
   "goal": "We find: how many fourths are shaded.",

@@ -78,7 +78,8 @@
     ["Look at the blue part. Each blue part is 1 group of 1/5. How many are blue?", {"k": "own", "marks": [["t", 140, 144, "5 equal parts", "b", 30], ["t", 36, 66, "1/5", "n", 34], ["t", 88, 66, "?", "n", 34]], "crop": [0, 0, 280, 164]}],
     ["So write the blue parts over all the parts. Write how many groups of 1/5.", {"k": "own", "marks": [["t", 140, 144, "5 equal parts", "b", 30], ["t", 36, 66, "1/5", "n", 34], ["t", 88, 66, "?", "n", 34]], "crop": [0, 0, 280, 164]}]
    ]
-  }
+  },
+  "fill": ["1/5"]
  },
  "ido-2": {
   "goal": "We find: the non-unit fractions.",
@@ -216,7 +217,8 @@
     ["Each part is 1 fourth.", {"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 40]]}],
     ["So count the groups of 1/4 in the blue part. Write the number.", {"k": "own", "marks": [["t", 42.5, 66, "1/4", "n", 40], ["t", 107.5, 66, "?", "n", 40], ["t", 172.5, 66, "?", "n", 40]]}]
    ]
-  }
+  },
+  "fill": ["1/4", "1/4"]
  },
  "wedo-3": {
   "goal": "We find: the non-unit fraction in each pair.",
@@ -409,7 +411,8 @@
     ["Now look at the blue parts. How many are shaded in each circle?", {"k": "own", "marks": [["ring", 6, 6, 120, 120], ["ring", 188, 6, 120, 120], ["t", 66, 202, "6", "b", 36], ["t", 248, 202, "4", "b", 36], ["t", 66, 160, "?", "b", 36], ["t", 248, 160, "?", "b", 36]], "crop": [-10, -4, 334, 234]}],
     ["So write the shaded parts on top. Then compare the top numbers and the bottom numbers.", {"k": "own", "marks": [["ring", 43, 140, 46, 40], ["ring", 225, 140, 46, 40], ["t", 66, 202, "6", "b", 36], ["t", 248, 202, "4", "b", 36]], "crop": [-10, -4, 334, 234]}]
    ]
-  }
+  },
+  "box": ["3", "3"]
  },
  "warm-3": {
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",

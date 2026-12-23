@@ -275,7 +275,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["31"]
  },
  "wedo-3": {
   "goal": "We decide: is Talal right about the parts of 32?",
@@ -306,7 +307,8 @@
     ["Look at 32. Count the rods in 10s. Then count the cubes.", [{"k": "own", "crop": [-4, -4, 184, 208], "h": 170, "marks": [["ring", 88, 58, 84, 84]]}, {"k": "gk", "p": [["b10", 0, 3, 2]]}]],
     ["So circle True or False. Then write the 2 parts.", [{"k": "gk", "p": [["pw", "32", ["?", "?"]]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["30", "2"]
  },
  "youdo-4": {
   "goal": "We find: the missing part.",
@@ -337,7 +339,8 @@
     ["How far is it from 20 to 23?", [{"k": "own", "h": 150, "marks": [["t", 194, 161.5, "?", "r", 34], ["ring", 141, 108, 106, 106]]}, {"k": "line", "lo": 0, "hi": 25, "step": 1, "lab": [0, 10, 20, 23], "jumps": [[0, 20, "20"], [20, 23, "?"]]}]],
     ["So write the missing part in the empty circle.", {"k": "own", "marks": [["t", 194, 161.5, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-5": {
   "goal": "We decide: which are the parts of 36?",
@@ -407,7 +410,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["34"]
  },
  "warm-2": {
   "goal": "We decide: is it a quarter turn or a half turn.",
@@ -447,7 +451,8 @@
     ["Add 1 more cube. How many tens can you make now?", [{"k": "own", "h": 120, "marks": [["ring", 134, 6, 60, 56]]}, {"k": "gk", "p": [["b10", 0, 1, 9, {"a": [0, 0, 1]}]]}]],
     ["So write the number that comes after 19.", {"k": "own", "marks": [["t", 228, 34, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "pre-1": {
   "goal": "We find: the other part of 10.",
@@ -471,6 +476,7 @@
     ["Look at the empty squares. How many more make 10?", [{"k": "own", "h": 150, "marks": [["ring", 108, 84, 80, 80], ["t", 148.4, 123.7, "?", "r", 34]]}, {"k": "gk", "p": [["tf", 6, 0, {"e": 1}]]}]],
     ["So write the other part.", {"k": "own", "marks": [["t", 148.4, 123.7, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  }
 }

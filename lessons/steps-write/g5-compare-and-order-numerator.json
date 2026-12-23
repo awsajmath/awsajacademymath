@@ -515,6 +515,12 @@
     ["Cut each fifth into 3 parts: 1/5 = 3/15. Now both have 3 colored parts.", [{"k": "own", "marks": [["path", "M52,4 H98 V120 H52 Z", "r"], ["path", "M240,4 H286 V120 H240 Z", "r"]], "h": 130}, {"k": "frac", "items": [[3, 8, "3/8"], [1, 5, "3/15", "g", 3]]}]],
     ["Both have 3 parts. Look at the size: is 1 eighth or 1 fifteenth bigger?", [{"k": "own", "marks": [["path", "M52,4 H98 V120 H52 Z", "r"], ["path", "M240,4 H286 V120 H240 Z", "r"]], "h": 130}, {"k": "frac", "items": [[1, 8, "1/8"], [1, 15, "1/15", "g"]]}]],
     ["So write <, > or = in the circle.", [{"k": "own", "marks": [["ring", 117, 28, 67, 67]]}, {"k": "cards", "items": ["<", ">", "="]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M52,4 H98 V120 H52 Z", "r"], ["path", "M240,4 H286 V120 H240 Z", "r"]], "h": 130}, {"k": "frac", "items": [[3, 8, "3/8"], [1, 5, "1/5", "g"]]}],
+    [{"k": "own", "marks": [["path", "M52,4 H98 V120 H52 Z", "r"], ["path", "M240,4 H286 V120 H240 Z", "r"]], "h": 130}, {"k": "frac", "items": [[3, 8, "3/8"], [1, 5, "3/15", "g", 3]]}],
+    [{"k": "own", "marks": [["path", "M52,4 H98 V120 H52 Z", "r"], ["path", "M240,4 H286 V120 H240 Z", "r"]], "h": 130}, {"k": "frac", "items": [[1, 8, "1/8"], [1, 15, "1/15", "g"]]}],
+    [{"k": "own", "marks": [["t", 150.5, 61.5, ">", "b", 52]], "h": 170}, {"k": "frac", "items": [[3, 8, "3/8"], [3, 15, "3/15", "g"]]}]
    ]
   }
  },
@@ -547,6 +553,12 @@
     ["Maryam: cut each fifth into 2 parts. 3/5 = 6/10. Write 10 in the box.", [{"k": "own", "marks": [["t", 160.4, 75, "10", "b", 28]], "crop": [0, 0, 222, 106], "h": 130}, {"k": "frac", "items": [[3, 5, "6/10", "o", 2], [6, 11, "6/11"]]}]],
     ["Both have 6 parts now. Look at the size: is 1 tenth or 1 eleventh bigger?", [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "frac", "items": [[1, 10, "1/10"], [1, 11, "1/11"]]}]],
     ["So write <, > or = in the circle. Then circle Maryam or Khalid.", [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "cards", "items": ["Maryam", "Khalid"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["t", 160.4, 75, "10", "b", 28]], "crop": [0, 0, 222, 106], "h": 130}, {"k": "frac", "items": [[3, 5, "6/10", "o", 2], [6, 11, "6/11"]]}],
+    [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "frac", "items": [[6, 10, "6/10"], [6, 11, "6/11"]]}],
+    [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "frac", "items": [[1, 10, "1/10"], [1, 11, "1/11"]]}],
+    [{"k": "own", "marks": [["t", 110, 171, ">", "b", 42]], "crop": [0, 112, 222, 119], "h": 130}, {"k": "cards", "items": ["Maryam", "Khalid"]}]
    ]
   }
  }

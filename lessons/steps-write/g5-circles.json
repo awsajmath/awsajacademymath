@@ -96,7 +96,8 @@
     ["Draw a bar for 8 cm. Cut it into 2 equal parts.", [{"k": "own", "marks": [["line", 88, 218, 218, 218, "r"], ["line", 218, 218, 348, 218, "b"]], "h": 165, "crop": [70, 70, 296, 296]}, {"k": "bar", "rows": [{"top": "diameter 8 cm", "parts": [[4, "?", "o"], [4, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
     ["So find half of 8 cm. Write the radius.", [{"k": "own", "marks": [], "h": 165, "crop": [70, 70, 296, 296]}, {"k": "eq", "rows": ["8 cm ÷ 2 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "wedo-0": {
   "goal": "We find: all the circles that show a radius.",
@@ -163,7 +164,9 @@
     ["The radius is 16 km. The diameter is 2 of these, end to end. Multiply by 2.", [{"k": "own", "marks": [], "crop": [0, 187, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[16.0, "16 km", "o"], [16.0, "16 km", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
     ["So work out the last row the same way. Is 14 mm the radius or the diameter? Fill the 4 boxes.", [{"k": "own", "marks": [], "crop": [0, 249, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter 14 mm", "parts": [[7.0, "?", "o"], [7.0, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]]
    ]
-  }
+  },
+  "fill": ["7 mm", "7 mm"],
+  "box": ["16 cm", "4.2 m", "32 km", "7 mm"]
  },
  "wedo-2": {
   "goal": "We decide: is Majid right that the diameter is 6 cm? We find the diameter.",
@@ -195,7 +198,8 @@
     ["Draw what Majid said under the 2 radii. Is a diameter shorter than 1 radius?", {"k": "bar", "rows": [{"lab": "diameter", "parts": [[12, "12 cm", "o"], [12, "12 cm", "g"]]}, {"lab": "Majid", "parts": [[6, "6 cm", "r"]]}]}],
     ["So circle True or False. Then write the length of the 2 radii together.", {"k": "bar", "rows": [{"lab": "diameter", "parts": [[12, "12 cm", "o"], [12, "12 cm", "g"]], "top": "?"}, {"lab": "Majid", "parts": [[6, "6 cm", "r"]]}]}]
    ]
-  }
+  },
+  "fill": ["24"]
  },
  "youdo-0": {
   "goal": "We find: the diameter when the radius is 4 cm.",
@@ -229,7 +233,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-1": {
   "goal": "We find: the radius when the diameter is 12 m.",
@@ -258,7 +263,8 @@
     ["Draw a bar for 12 m. Cut it into 2 equal parts.", [{"k": "own", "marks": [["line", 104.1, 148, 208, 208, "r"], ["line", 208, 208, 311.9, 268, "b"]], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "bar", "rows": [{"top": "diameter 12 m", "parts": [[6, "?", "o"], [6, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
     ["So find half of 12 m. Write the radius.", [{"k": "own", "marks": [], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "eq", "rows": ["12 m ÷ 2 = ? m"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-2": {
   "goal": "We find: the circle that shows a diameter.",
@@ -325,7 +331,9 @@
     ["The diameter is 12.6 cm. Cut it into 2 equal parts. Each part is a radius. Divide by 2.", [{"k": "own", "marks": [], "crop": [0, 187, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter 12.6 cm", "parts": [[6.3, "?", "o"], [6.3, "?", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
     ["So work out the last row the same way. Is 4 cm the radius or the diameter? Fill the 4 boxes.", [{"k": "own", "marks": [], "crop": [0, 249, 322, 68], "h": 110}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[4.0, "4 cm", "o"], [4.0, "4 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]]
    ]
-  }
+  },
+  "fill": ["8 cm"],
+  "box": ["7 km", "4.5 mm", "6.3 cm", "8 cm"]
  },
  "youdo-4": {
   "goal": "We find: the diameter of a circle with a radius of 15 cm.",
@@ -355,7 +363,8 @@
     ["Draw the 2 radii as a bar. The diameter is longer than 1 radius.", {"k": "bar", "rows": [{"lab": "radius", "parts": [[15, "15 cm", "o"]]}, {"lab": "diameter", "parts": [[15, "15 cm", "o"], [15, "15 cm", "g"]]}]}],
     ["So find 2 × 15. Circle the answer that matches.", [{"k": "bar", "rows": [{"lab": "diameter", "top": "?", "parts": [[15, "15 cm", "o"], [15, "15 cm", "g"]]}]}, {"k": "cards", "items": [["7.5 cm", "a)"], ["15 cm", "b)"], ["30 cm", "c)"], ["45 cm", "d)"]]}]]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "youdo-5": {
   "goal": "We decide: is each sentence True or False?",
@@ -486,7 +495,8 @@
     ["Share 6 tens: 3 tens in each half. 1 ten is left. Exchange it for 10 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 14}], "add": {"O": 10}}],
     ["So share the 14 ones into 2 halves. Write how much is in 1 half.", {"k": "bar", "rows": [{"top": "74", "parts": [[37, "3 tens and ? ones", "o"], [37, "3 tens and ? ones", "g"]], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["7", "7", "37"]
  },
  "pre-0": {
   "goal": "We find: 154 × 2.",

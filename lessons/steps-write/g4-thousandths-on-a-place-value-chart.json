@@ -297,6 +297,12 @@
     ["Write 0.4 and 0.004. Look at the 4 in each number. Is it in the same column?", {"k": "pv", "cols": "O . t h th", "ring": [[0, "t"], [1, "th"]], "rows": ["0.4", "0.004"]}],
     ["1 tenth is 100 thousandths. Count 4 tenths: 100, 200, 300, 400 thousandths.", {"k": "bar", "rows": [{"top": "0.4", "n": [4, 100, "100", "o"], "under": [[0, 3, "thousandths"]]}]}],
     ["So circle True or False for each one. Say where the 4 is.", {"k": "eq", "rows": ["0.4 = 0.400", "0.4 = 0.004"]}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h th", "hl": ["t"], "ring": [[0, "t"], [1, "t"]], "rows": ["0.4", "0.400"]},
+    {"k": "pv", "cols": "O . t h th", "hl": ["t"], "ring": [[0, "t"], [1, "t"]], "rows": ["0.4", "0.400"]},
+    {"k": "pv", "cols": "O . t h th", "ring": [[0, "t"], [1, "th"]], "rows": ["0.4", "0.004"]},
+    {"k": "tab", "head": ["Sentence", "We found", "True or False"], "rows": [["0.4 = 0.400", "4 tenths in both", "True"], ["0.4 = 0.004", "4 tenths, 4 thousandths", "False"]], "hc": [2]}
    ]
   }
  },
@@ -345,7 +351,8 @@
     ["Cut the bar into thousandths. 0.01 is 1 hundredth. It is the same as 10 thousandths.", {"k": "bar", "rows": [{"top": "0.016", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "10 thousandths"]]}]}],
     ["So write the missing part. Then count all the thousandths and write how many.", {"k": "bar", "rows": [{"top": "?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 9, "0.01"], [10, 15, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["0.016", "0.006"]
  },
  "youdo-4": {
   "goal": "We find: the numbers with 4 thousandths.",
@@ -409,7 +416,8 @@
     ["Now write 45 thousandths. The last digit, 5, goes in the thousandths. Where does the 4 go?", [{"k": "own", "marks": [], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["?.??5"], "hl": ["th"]}]],
     ["So circle Yes or No. Then fill the other columns and write the number.", [{"k": "pv", "cols": "O . t h th", "rows": [["You", "?.??5"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "4"]
  },
  "youdo-6": {
   "goal": "We find: the greatest number and the smallest number with the cards 0, 4, 7 and 2.",
@@ -440,6 +448,7 @@
     ["0 is the smallest digit. It goes in the ones.", [{"k": "own", "marks": [["ring", -1, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "0.???"]], "hl": ["O"]}]],
     ["So fill the places. Greatest: big digits first. Smallest: small digits first.", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "0.???"]]}]]
    ]
-  }
+  },
+  "fill": ["4", "2", "0", "2", "4", "7"]
  }
 }

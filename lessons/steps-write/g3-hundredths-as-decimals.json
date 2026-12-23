@@ -169,7 +169,8 @@
     ["Now look at the orange squares. Each small square is 1 hundredth. Count them.", {"k": "own", "marks": [["path", "M84 4H104V164H84Z", "r"], ["t", 262, 80, "0.4", "r", 22], ["t", 262, 130, "? hundredths", "r", 20]], "crop": [-4, -4, 320, 216]}],
     ["So write how many hundredths go with 0.4.", {"k": "own", "marks": [["t", 262, 80, "0.4 and", "r", 22], ["t", 262, 130, "? hundredths", "r", 20]], "crop": [-4, -4, 320, 216]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-0": {
   "goal": "We find: the shaded part as a decimal.",

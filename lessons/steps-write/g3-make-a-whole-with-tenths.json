@@ -144,6 +144,13 @@
     ["Way 1: start with 4 tenths. How many more tenths make 9 tenths?", [{"k": "own", "marks": [["fill", 18, 113, 48, 48, "w"], ["t", 42, 137, "0.4", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "0.4", "g"], [1, "0.1", "o"], [5, "?", "n"]], "top": "1 whole"}]}]],
     ["Way 2: start with a different number, 2 tenths. How many more tenths make 9 tenths?", [{"k": "own", "marks": [["fill", 18, 113, 48, 48, "w"], ["t", 42, 137, "0.2", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "", "parts": [[2, "0.2", "g"], [1, "0.1", "o"], [7, "?", "n"]], "top": "1 whole"}]}]],
     ["So write the 2 missing parts for each way.", {"k": "own"}]
+   ],
+   "write": [
+    [{"k": "own", "h": 150}, {"k": "frac", "items": [[1, 10, "0.1", "o"]]}],
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.1", "o"], [9, "9 tenths", "n"]], "top": "1 whole"}]}],
+    [{"k": "own", "marks": [["fill", 18, 113, 48, 48, "w"], ["t", 42, 137, "0.4", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "0.4", "g"], [1, "0.1", "o"], [5, "?", "n"]], "top": "1 whole"}]}],
+    [{"k": "own", "marks": [["fill", 18, 113, 48, 48, "w"], ["t", 42, 137, "0.2", "r", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "", "parts": [[2, "0.2", "g"], [1, "0.1", "o"], [7, "?", "n"]], "top": "1 whole"}]}],
+    [{"k": "bar", "rows": [{"lab": "", "parts": [[4, "0.4", "g"], [1, "0.1", "o"], [5, "0.5", "b"]], "top": "1 whole"}]}, {"k": "gk", "p": [["eq", "{g:0.4} + 0.1 + {b:0.5} = 1", 34]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[2, "0.2", "g"], [1, "0.1", "o"], [7, "0.7", "b"]], "top": "1 whole"}]}, {"k": "gk", "p": [["eq", "{g:0.2} + 0.1 + {b:0.7} = 1", 34]]}]
    ]
   }
  },

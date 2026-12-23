@@ -329,7 +329,8 @@
     ["Exchange 10 ones for 1 ten. The small 1 is the new ten.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["ring", 108, 192, 26, 26]]}],
     ["So add the tens and the new ten. Then write the hundreds.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 26], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": ["9", "1"]
  },
  "wedo-0": {
   "goal": "We decide: is 341 + 52 = 861 right?",
@@ -360,7 +361,8 @@
     ["Write 52 in the right place: 5 under T, 2 under O.", [{"k": "own", "h": 170, "marks": [["ring", 44, 91, 100, 46]]}, {"k": "col", "op": "+", "rows": ["341", "52"], "ans": "?", "heads": true}]],
     ["So circle Yes or No. Then add the columns and write the right total.", [{"k": "col", "op": "+", "rows": ["341", "52"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["393"]
  },
  "wedo-2": {
   "goal": "We find: 754 + 66, and how many exchanges.",
@@ -391,6 +393,12 @@
     ["4 + 6 = 10. Write 0. Exchange 10 ones for 1 ten.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["ring", 150, 35, 50, 104]]}],
     ["Tens: add 5, 6 and the new 1. Do they make 10 or more?", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26], ["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20]]}],
     ["So finish the tens and the hundreds. Write how many times you exchanged.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 26], ["ring", 150, 35, 50, 104]]},
+    {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 26], ["t", 121, 168, "2", "b", 26], ["t", 67, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]},
+    {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 26], ["t", 121, 168, "2", "b", 26], ["t", 67, 208, "1", "r", 26], ["ring", 42, 35, 50, 104], ["ring", 54, 195, 26, 26], ["t", 67, 168, "?", "r", 26]]},
+    {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 26], ["t", 121, 168, "2", "b", 26], ["t", 67, 208, "1", "r", 26], ["t", 67, 168, "8", "b", 26]]}
    ]
   }
  },
@@ -425,7 +433,8 @@
     ["Exchange the other 10 tens for 1 hundred. Write a small 1 under H.", {"k": "own", "marks": [["t", 175, 168, "7", "b", 26], ["t", 121, 168, "1", "b", 26], ["t", 67, 208, "1", "r", 20]]}],
     ["So add the hundreds and the new hundred. Write the total.", {"k": "own", "marks": [["ring", 42, 35, 50, 50], ["ring", 54, 195, 26, 26], ["t", 175, 168, "7", "b", 26], ["t", 121, 168, "1", "b", 26], ["t", 67, 208, "1", "r", 20], ["t", 67, 168, "?", "r", 26]]}]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-6": {
   "goal": "We find: a number that needs exactly 1 exchange.",
@@ -499,6 +508,7 @@
     4,
     4
    ]
-  }
+  },
+  "fill": ["7", "4"]
  }
 }

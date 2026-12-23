@@ -413,7 +413,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["4/24"]
  },
  "wedo-3": {
   "goal": "We decide: is 3/5 + 1/15 = 4/20 right?",
@@ -444,6 +445,7 @@
     ["Make groups of 5 fifteenths. How many of the 3 groups are colored?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 4, "5/15"], [5, 9, "5/15"], [10, 14, "5/15"]]}]}],
     ["So write the sum. Make it simple. Circle Yes or No.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "box": ["10", "2", "3"]
  }
 }

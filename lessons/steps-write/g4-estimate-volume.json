@@ -356,7 +356,8 @@
     ["Draw the bucket. It holds 3 jugs. Each jug is 1,000 cm³.", {"k": "bar", "rows": [{"lab": "bucket", "top": "?", "n": [3, 1000, "1,000", "g"]}]}],
     ["So find 3 × 1,000. Write it with cm³.", {"+": 1}]
    ]
-  }
+  },
+  "fill": ["3,000"]
  },
  "ido-2": {
   "goal": "We decide: which solid we can fill exactly with cubes.",
@@ -477,7 +478,8 @@
     ["Look between the cubes and the round edge. What do you see there?", [{"k": "own", "marks": [], "crop": [-20, -4, 200, 176], "h": 130}, {"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"], ["arrow", 0, 24, 20, 42, "r"], ["t", -12, 14, "?", "k", 25], ["arrow", 160, 24, 140, 42, "r"], ["t", 172, 14, "?", "k", 25]], "crop": [-60, -6, 280, 182], "h": 250}]],
     ["So write what the cubes leave. Then write if 40 cm³ is exact or an estimate.", [{"k": "own", "marks": [["fill", -60, -10, 300, 200, "w"], ["path", "M8,85 A72,72 0 1 0 152,85 A72,72 0 1 0 8,85 Z", "n"], ["fill", 31.2, 36.2, 31.6, 31.6, "b"], ["fill", 64.2, 36.2, 31.6, 31.6, "b"], ["fill", 97.2, 36.2, 31.6, 31.6, "b"], ["fill", 14.7, 69.2, 31.6, 31.6, "b"], ["fill", 47.7, 69.2, 31.6, 31.6, "b"], ["fill", 80.7, 69.2, 31.6, 31.6, "b"], ["fill", 113.7, 69.2, 31.6, 31.6, "b"], ["fill", 31.2, 102.2, 31.6, 31.6, "b"], ["fill", 64.2, 102.2, 31.6, 31.6, "b"], ["fill", 97.2, 102.2, 31.6, 31.6, "b"]], "crop": [-60, -6, 280, 182], "h": 230}, {"k": "eq", "rows": ["The cubes leave ? .", "The volume is ? 40 cm³."], "size": 28}]]
    ]
-  }
+  },
+  "fill": ["gaps", "about"]
  },
  "youdo-2": {
   "goal": "We decide: which solid we can only estimate with cubes.",

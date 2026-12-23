@@ -148,7 +148,8 @@
     ["The boxes bar is shorter. 84 − 80 = 4. There are 4 tiles with no box.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[80, "80", "b"], [4, "4", "y"]]}, {"lab": "8 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [4, "", "w", "d"]], "under": [[0, 7, "80 tiles"]]}]}],
     ["So decide: is 8 boxes enough? How many boxes does Amir need?", {"k": "eq", "rows": ["8 boxes = 80 tiles", "84 tiles need ? boxes"]}]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "youdo-0": {
   "goal": "We find: 230,000 rounded to the nearest 100,000.",
@@ -348,7 +349,8 @@
     ["Look closely. 849,999 is 1 before halfway.", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}],
     ["So check each sentence. Does the number round to the nearer end?", {"k": "cards", "items": [["96,000", "to 100,000?"], ["849,999", "to 900,000?"]]}]
    ]
-  }
+  },
+  "fill": [" ✓", " ✗"]
  },
  "youdo-8": {
   "goal": "We find: the smallest and greatest whole numbers that round to 600,000.",
@@ -378,6 +380,12 @@
     ["Jump 50,000 from 600,000. This is 650,000. It rounds up to 700,000: it is out.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]}],
     ["Look closely at 650,000. What whole number is 1 before it?", {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]}],
     ["So write the smallest and the greatest number.", [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999]}]]
+   ],
+   "write": [
+    {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[500000, 550000, "50,000"]], "lab": [500000, 600000, 700000]},
+    {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]},
+    {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]},
+    [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000], "pts": [[550000, "550,000", "b"]]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "pts": [[649999, "649,999", "b"]]}]
    ]
   }
  },
@@ -505,6 +513,7 @@
     ["Each jump is 100,000 more. Make the same jump again.", {"k": "line", "lo": 200000, "hi": 600000, "step": 100000, "ask": [500000], "jumps": [[300000, 400000, "100,000"], [400000, 500000, "100,000"]], "lab": [200000, 300000, 400000]}],
     ["So write the number that is 100,000 more than 400,000.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,000", "400,000", "?00,000"], "hl": ["HTh"]}]
    ]
-  }
+  },
+  "fill": ["5"]
  }
 }

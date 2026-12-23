@@ -333,7 +333,8 @@
     ["5 is half of 10. Cut the bar into 2 equal parts. 1 part is 14 × 5.", {"k": "bar", "rows": [{"top": "14 × 10 = 140", "n": [2, 70, "?", "g"], "shade": 1, "under": [[0, 0, "14 × 5"]]}]}],
     ["So add for Omar. Find half of 140 for Ebtisam. Check: are the answers the same?", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[50, "50"], [20, "20"]], "under": [[0, 1, "?"]]}, {"lab": "Ebtisam", "n": [2, 70, "?", "g"], "shade": 1}]}]
    ]
-  }
+  },
+  "fill": ["70", "70", "70"]
  },
  "youdo-3": {
   "goal": "We decide: who has fewer steps for 15 × 6?",

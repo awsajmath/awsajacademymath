@@ -108,7 +108,8 @@
     ["Draw Rashid's 5 under it. Is it as long as the shaded part?", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}, {"n": [2, 10, ["?", ""], "g"], "lab": "1/2", "shade": 1}, {"lab": "Rashid", "parts": [[5, "5", "p"]]}]}],
     ["So circle Yes or No. Then write half of 20.", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}, {"n": [2, 10, ["?", ""], "g"], "lab": "1/2", "shade": 1}]}]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "wedo-3": {
   "goal": "We decide: true or false for each one.",
@@ -217,7 +218,8 @@
     ["Noor spends 2 parts. Cross them out.", {"k": "bar", "rows": [{"top": "QR 60", "parts": [[20, "20", "o", "x"], [20, "20", "o", "x"], [20, "", "w"]], "under": [[0, 1, "spent"]]}]}],
     ["So write how much is in the part that is left.", {"k": "bar", "rows": [{"top": "QR 60", "parts": [[20, "20", "o", "x"], [20, "20", "o", "x"], [20, "", "w"]], "under": [[0, 1, "spent"], [2, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "exit-0": {
   "goal": "We find: 2/5 of 15.",
@@ -281,7 +283,8 @@
     ["2/7 is 2 parts. Shade 2 parts.", {"k": "bar", "rows": [{"n": [7, 3, "3", "o"], "top": "21", "under": [[0, 1, "2/7"]], "shade": 2}]}],
     ["So add the 2 shaded parts. Circle that number.", [{"k": "bar", "rows": [{"n": [7, 3, "3", "o"], "top": "21", "under": [[0, 1, "?"]], "shade": 2}]}, {"k": "cards", "items": ["a) 3", "b) 6", "c) 7", "d) 14"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-5": {
   "goal": "We find: 5/6 of 42.",
@@ -360,7 +363,8 @@
     ["Draw 5 under it. Is it as long as the 3 shaded parts?", {"k": "bar", "rows": [{"n": [5, 3, "3", "o"], "top": "15", "under": [[0, 2, "?"]], "shade": 3}, {"parts": [[5, "5", "g"]]}]}],
     ["So circle True or False. Then write how much 3 parts make.", {"k": "bar", "rows": [{"n": [5, 3, "3", "o"], "top": "15", "under": [[0, 2, "?"]], "shade": 3}]}]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -476,6 +480,7 @@
     ["Shade 3 parts. 3 is the numerator: the parts we have.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "under": [[0, 2, "3 = numerator"]], "shade": 3}]}],
     ["So count all the equal parts in the whole bar. That number is the denominator.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "under": [[0, 4, "?"]], "shade": 3}]}]
    ]
-  }
+  },
+  "fill": ["5"]
  }
 }

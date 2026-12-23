@@ -329,7 +329,8 @@
     ["4 tens + 2 tens = 6 tens. That is 60.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 5, {"lab": "5"}]]]}]],
     ["So put the 5 ones with the 60. Write the whole.", [{"k": "own", "marks": [["ring", 90, 8, 48, 32]], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 5, {"lab": "5"}]], ["eq", "60 + 5 = [?]", 32]]}]]
    ]
-  }
+  },
+  "fill": ["65", "65"]
  },
  "ido-1": {
   "goal": "We find: how many dirhams are left.",
@@ -363,7 +364,8 @@
     ["50 − 30 = 20. We need to take away 5 more.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "20", "50"], "at": [0, 20, 50], "jumps": [[2, 1, "−30"]]}]],
     ["So take away 5 more. Write how many dirhams are left.", [{"k": "own", "h": 130, "crop": [0, 98, 330, 90]}, {"k": "open", "stops": ["0", "?", "20", "50"], "at": [0, 15, 20, 50], "jumps": [[3, 2, "−30"], [2, 1, "−5"]]}]]
    ]
-  }
+  },
+  "fill": ["35", "15", "15"]
  },
  "youdo-3": {
   "goal": "We decide: is Sara right that 51 people are on the train?",
@@ -397,7 +399,8 @@
     ["37 + 10 = 47. We need to add 4 more.", {"k": "open", "stops": ["30", "37", "47", "70"], "at": [30, 37, 47, 70], "jumps": [[1, 2, "+10"]]}],
     ["So add 4 more. Compare your number with 51. Circle True or False.", [{"k": "open", "stops": ["30", "37", "47", "?", "70"], "at": [30, 37, 47, 51, 70], "jumps": [[1, 2, "+10"], [2, 3, "+4"]]}, {"k": "cards", "items": [["51", "Sara's number"], "True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["51"]
  },
  "youdo-5": {
   "goal": "We find: how many birds were there at first.",
@@ -433,6 +436,7 @@
     ["61 − 10 = 51. We need to take away 6 more.", [{"k": "own", "marks": [["path", "M2,68 H258 V128 H2 Z", "o"]], "h": 130}, {"k": "open", "stops": ["41", "51", "61"], "at": [41, 51, 61], "jumps": [[2, 1, "−10"]]}]],
     ["So take away 6 more. Write how many birds at first. Say how you know.", [{"k": "own", "marks": [["path", "M2,68 H258 V128 H2 Z", "o"]], "h": 130}, {"k": "open", "stops": ["41", "?", "51", "61"], "at": [41, 45, 51, 61], "jumps": [[3, 2, "−10"], [2, 1, "−6"]]}]]
    ]
-  }
+  },
+  "fill": ["45"]
  }
 }

@@ -336,7 +336,8 @@
     ["6 − 2 = 4. Maha wrote 6 ones.", [{"k": "own", "marks": [["ring", 155, 148, 40, 40]], "h": 170}, {"k": "col", "op": "−", "rows": ["476", "52"], "ans": "__4", "heads": true, "hi": [0]}]],
     ["So is Maha right? Circle Yes or No. Then finish the subtraction.", [{"k": "own", "marks": [["path", "M224,84 h66 v40 h-66 Z", "n"], ["t", 257, 104, "Yes", "n", 24], ["path", "M302,84 h66 v40 h-66 Z", "n"], ["t", 335, 104, "No", "n", 24]], "crop": [0, -4, 380, 207], "h": 170}, {"k": "col", "op": "−", "rows": ["476", "52"], "ans": "??4", "heads": true}]]
    ]
-  }
+  },
+  "fill": ["2", "4"]
  },
  "wedo-2": {
   "goal": "We find: the 2 missing digits.",
@@ -368,7 +369,8 @@
     ["7 − 4 = 3. Yes, the hundreds are right.", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "7 − 4 = 3", "n", 34]], "crop": [0, -4, 380, 207]}],
     ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26]], "h": 180}, {"k": "eq", "rows": ["325 + 43? = 7?8"]}]]
    ]
-  }
+  },
+  "fill": ["5", "3", "3", "5"]
  },
  "youdo-0": {
   "goal": "We find: 764 − 231.",
@@ -401,7 +403,8 @@
     ["6 − 3 = 3. Write 3 in the tens.", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "3", "b", 30], ["t", 121, 198, "3", "b", 30], ["t", 292, 93, "6 − 3 = 3", "n", 34]], "crop": [0, -4, 380, 237]}],
     ["So take 2 hundreds from 7 hundreds. Write the answer.", {"k": "own", "marks": [["path", "M42,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "3", "b", 30], ["t", 121, 198, "3", "b", 30], ["t", 67, 198, "?", "r", 26], ["t", 292, 93, "7 − 2 = ?", "n", 34]], "crop": [0, -4, 380, 237]}]
    ]
-  }
+  },
+  "fill": ["5", "5"]
  },
  "youdo-2": {
   "goal": "We find: 975 − 605.",
@@ -434,7 +437,8 @@
     ["7 − 0 = 7. No tens to take. The 7 stays.", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "0", "b", 30], ["t", 121, 198, "7", "b", 30], ["t", 292, 93, "7 − 0 = 7", "n", 34]], "crop": [0, -4, 380, 237]}],
     ["So take 6 hundreds from 9 hundreds. Write the answer.", {"k": "own", "marks": [["path", "M42,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "0", "b", 30], ["t", 121, 198, "7", "b", 30], ["t", 67, 198, "?", "r", 26], ["t", 292, 93, "9 − 6 = ?", "n", 34]], "crop": [0, -4, 380, 237]}]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "youdo-6": {
   "goal": "We find: the 2 missing digits, and check with addition.",
@@ -466,6 +470,7 @@
     ["Write the 2 missing digits. Now check: add the answer and the bottom number.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26], ["path", "M42,142 h158 v52 h-158 Z", "o"], ["path", "M42,88 h158 v52 h-158 Z", "r"]], "crop": [0, -4, 380, 207]}],
     ["So fill in the addition. It must give the top number.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26]], "h": 180}, {"k": "eq", "rows": ["543 + 32? = 8?7"]}]]
    ]
-  }
+  },
+  "fill": ["6", "4", "4", "6"]
  }
 }

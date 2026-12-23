@@ -235,7 +235,8 @@
     ["50 + 25 = 75. The first 2 coins make 75 dh.", [{"k": "own", "marks": [["path", "M2 0H146V70H2Z", "r"]], "h": 130, "crop": [-4, -4, 228, 78]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"]]}]],
     ["So add the last coin, 10 dh, to 75 dh. Write the total.", [{"k": "own", "marks": [["ring", 155, 4, 62, 62]], "h": 130, "crop": [-4, -4, 228, 78]}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "jumps": [[0, 50, "50 dh"], [50, 75, "25 dh"], [75, 85, "10 dh"]], "ask": [85]}]]
    ]
-  }
+  },
+  "fill": ["85"]
  },
  "pre-0": {
   "goal": "We find: the missing part of 24.",
@@ -259,6 +260,12 @@
     ["Draw 24 with rods and cubes. A rod is 1 ten. A cube is 1 one.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "24"}]]}]],
     ["The 4 ones are this part: 4. The rods are the other part. 2 tens = ?", [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}]]]}, {"k": "gk", "p": [["pw", "24", ["?", "4"]]]}]],
     ["So write the number for 2 tens in the box.", [{"k": "own", "h": 100, "marks": [["path", "M97.2 4H167.2V54H97.2Z", "r"]], "crop": [-6, -4, 262, 66]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "2 tens"}]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 90}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "24"}]]}],
+    [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}]]]}, {"k": "gk", "p": [["pw", "24", ["?", "4"]]]}],
+    [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}]]]}, {"k": "gk", "p": [["pw", "24", ["?", "4"]]]}],
+    [{"k": "own", "h": 100, "marks": [["path", "M97.2 4H167.2V54H97.2Z", "r"], ["t", 132, 30, "20", "b", 32]], "crop": [-6, -4, 262, 66]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "2 tens"}]]}]
    ]
   }
  },
@@ -285,6 +292,12 @@
     ["Draw 3 groups of 2 tens. How many tens are there?", [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}]], ["t", "? tens", "r", 28]]}]],
     ["There are 6 tens. 2 tens × 3 = 6 tens.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}]], ["t", "6 tens", "r", 28]]}]],
     ["So write the number for 6 tens in the box.", [{"k": "own", "h": 100, "marks": [["path", "M170 4H240V54H170Z", "r"]], "crop": [-6, -4, 256, 66]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}]], ["t", "6 tens", "r", 28]]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 90}, {"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}],
+    [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}]], ["t", "6 tens", "r", 28]]}],
+    [{"k": "own", "h": 90}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}], ["b10", 0, 2, 0, {"lab": "20"}]], ["t", "6 tens", "r", 28]]}],
+    [{"k": "own", "h": 100, "marks": [["path", "M170 4H240V54H170Z", "r"], ["t", 205, 30, "60", "b", 32]], "crop": [-6, -4, 256, 66]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}], ["b10", 0, 2, 0, {}]], ["t", "6 tens", "r", 28]]}]
    ]
   }
  },
@@ -310,7 +323,8 @@
     ["60 + 10 = 70. We land on 70.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"]]}]],
     ["So jump the 2 ones from 70. Write the number where you land.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"], [70, 72, "+ 2"]], "ask": [72]}]]
    ]
-  }
+  },
+  "box": ["72"]
  },
  "ido-1": {
   "goal": "We find: 42 × 3.",
@@ -344,7 +358,8 @@
     ["2 × 3 = 6. The small jump is 6.", {"k": "own", "marks": [["path", "M428 -6H512V134H428Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 468.9, 14, "= 6", "r", 24]], "crop": [0, -22, 560, 212]}],
     ["So add 120 and 6. Write the number where the last jump lands.", {"k": "own", "marks": [["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 468.9, 14, "+ 6", "r", 24]], "crop": [0, -22, 560, 212]}]
    ]
-  }
+  },
+  "fill": ["126", "126"]
  },
  "wedo-1": {
   "goal": "We find: 34 × 6.",
@@ -378,7 +393,8 @@
     ["4 × 6 = 24. The small jump is 24.", {"k": "own", "marks": [["path", "M420 -6H514V134H420Z", "r"], ["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 466, 14, "= 24", "r", 24]], "crop": [0, -22, 560, 212]}],
     ["So add 180 and 24. Write the number where the last jump lands.", {"k": "own", "marks": [["fill", 484.0, 138, 64, 36, "w"], ["t", 516, 158, "?", "r", 30], ["t", 466, 14, "+ 24", "r", 24]], "crop": [0, -22, 560, 212]}]
    ]
-  }
+  },
+  "fill": ["204", "204"]
  },
  "wedo-2": {
   "goal": "We decide: is Amna's work for 34 × 7 correct?",
@@ -412,7 +428,8 @@
     ["140 + 70 = 210. Now the 3 tens are done.", {"k": "line", "lo": 0, "hi": 240, "step": 70, "lab": [0, 70, 140, 210], "jumps": [[0, 70, "10 × 7"], [70, 140, "10 × 7"], [140, 210, "10 × 7"]]}],
     ["So add 4 × 7 to 210. Write the answer. Then circle Yes or No for Amna.", [{"k": "line", "lo": 0, "hi": 240, "step": 70, "lab": [0, 70, 140, 210], "jumps": [[0, 70, "10 × 7"], [70, 140, "10 × 7"], [140, 210, "10 × 7"], [210, 238, "4 × 7"]], "pts": [[238, "?"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["238"]
  },
  "wedo-3": {
   "goal": "We find: 27 × 6 with Saad's method.",
@@ -447,7 +464,8 @@
     ["7 × 6 = 42. Write 42 in the ones part.", [{"k": "own", "h": 130}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["120", "42"]]}]],
     ["So write the 2 parts in the boxes. Add them. Write the total.", [{"k": "own", "h": 170}, {"k": "area", "w": [20, 7], "h": [6], "cells": [["120", "42"]]}]]
    ]
-  }
+  },
+  "box": ["120", "42", "162"]
  },
  "youdo-3": {
   "goal": "We find: 32 × 5 on the number line.",
@@ -482,7 +500,8 @@
     ["2 × 5 = 10. The small jump is 10.", {"k": "own", "marks": [["path", "M425 -6H512V134H425Z", "r"], ["t", 169.6, 158, "50", "b", 28], ["t", 468.3, 14, "= 10", "r", 24]], "crop": [0, -22, 560, 212]}],
     ["So add 10 to the number after the 3 big jumps. Write it in the last box.", {"k": "own", "marks": [["t", 169.6, 158, "50", "b", 28], ["t", 295.1, 158, "?", "r", 28], ["t", 420.7, 158, "?", "r", 28], ["t", 516, 158, "?", "r", 28], ["t", 468.3, 14, "+ 10", "r", 24]], "crop": [0, -22, 560, 212]}]
    ]
-  }
+  },
+  "fill": ["100", "150", "160"]
  },
  "youdo-7": {
   "goal": "We decide: is Omar's work for 35 × 4 correct?",

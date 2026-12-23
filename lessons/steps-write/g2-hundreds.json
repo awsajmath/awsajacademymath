@@ -465,7 +465,8 @@
     ["Start at 500. Make 2 jumps of 100.", [{"k": "own", "h": 150, "marks": [["path", "M1,83 H175 V149 H1 Z", "r"]]}, {"k": "line", "lo": 0, "hi": 800, "step": 100, "jumps": [[500, 600, "100"], [600, 700, "100"]], "ask": [700]}]],
     ["So write how many counters Aisha has now.", "="]
    ]
-  }
+  },
+  "fill": ["700"]
  },
  "youdo-8": {
   "goal": "We find: how many more bags Amir needs.",

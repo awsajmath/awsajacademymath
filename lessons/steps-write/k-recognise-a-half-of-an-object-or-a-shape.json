@@ -388,7 +388,8 @@
     ["Touch the other part. What comes next?", {"k": "own", "crop": [2, 36, 174, 106], "marks": [["t", 51, 89, "1", "b", 44], ["t", 127, 89, "?", "k", 30], ["path", "M89,49.3 L164,49.3 L164,128.7 L89,128.7 Z", "b"]]}],
     ["So write how many parts.", {"k": "own", "crop": [2, 36, 174, 106], "marks": [["t", 51, 89, "1", "b", 44], ["t", 127, 89, "?", "k", 30]]}]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "pre-1": {
   "goal": "We decide: are the 2 parts the same size?",

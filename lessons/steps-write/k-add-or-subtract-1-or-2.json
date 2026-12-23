@@ -375,7 +375,8 @@
     ["39 is 3 tens and 9 ones. Add 1 more.", {"k": "gk", "p": [["b10", 0, 3, 9, {"a": [0, 0, 1], "lab": "?"}]]}],
     ["So say the number after 39. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
    ]
-  }
+  },
+  "box": ["40"]
  },
  "pre-1": {
   "goal": "We find: the next number when we count backwards.",
@@ -399,7 +400,8 @@
     ["Start at 8. Jump back 1 each time.", {"k": "own", "crop": [0, -50, 256, 116], "marks": [["fill", 196.0, 8.0, 50, 50, "w"], ["t", 221, 33, "?", "b", 26], ["path", "M39 0 Q66.0 -40 93 0 M82 -5 L93 0 L92 -12", "r"], ["t", 66.0, -34, "1 less", "r", 16], ["path", "M101 0 Q128.0 -40 155 0 M144 -5 L155 0 L154 -12", "r"], ["t", 128.0, -34, "1 less", "r", 16], ["path", "M163 0 Q190.0 -40 217 0 M206 -5 L217 0 L216 -12", "r"], ["t", 190.0, -34, "1 less", "r", 16]]}],
     ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 190, 4, 62, 58]]}]
    ]
-  }
+  },
+  "box": ["5"]
  },
  "pre-2": {
   "goal": "We find: the row with fewer counters.",

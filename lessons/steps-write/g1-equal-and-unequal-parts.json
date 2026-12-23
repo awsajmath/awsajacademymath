@@ -62,7 +62,8 @@
     ["Look at the other plates. Do they have the same number?", {"k": "own", "marks": [["path", "M163 132H499", "o"]], "crop": [-6, -6, 540, 150]}],
     ["So write how many groups and how many in each group.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? groups", "? in each"]}]]
    ]
-  }
+  },
+  "fill": ["4", "3"]
  },
  "ido-1": {
   "goal": "We decide: are the parts of the square equal, and how many parts are there?",
@@ -107,6 +108,12 @@
     ["Color the first part. Is the second part the same size?", {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["arrow", 42, 59, 72, 59, "r"]]}],
     ["Slide the first part onto the last part. Does it cover all of it?", {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 49, 108, "o"], ["t", 180, 59, "?", "o", 24]]}],
     ["So circle equal or unequal.", [{"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 49, 108, "o"]], "h": 200}, {"k": "cards", "items": ["equal", "unequal"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["arrow", 42, 59, 72, 59, "r"]]},
+    {"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 49, 108, "o"], ["t", 180, 59, "?", "o", 24]]},
+    [{"k": "own", "marks": [["fill", 5, 5, 48, 108, "o"], ["fill", 105, 5, 98, 108, "g"]], "h": 200}, {"k": "cards", "items": ["equal", "unequal"]}]
    ]
   }
  },
@@ -183,7 +190,8 @@
     ["Count the parts, not the lines. Start here: 1.", {"k": "own", "marks": [["path", "M62 62L62.0 7.0A55 55 0 0 1 109.6 89.5Z", "r"], ["t", 86, 48, "1", "b", 22]]}],
     ["So count all the parts. Write how many.", {"k": "own", "marks": [["t", 86, 48, "1", "b", 22], ["t", 62, 94, "?", "o", 20], ["t", 37, 46, "?", "o", 20]]}]
    ]
-  }
+  },
+  "fill": ["2", "3"]
  },
  "wedo-3": {
   "goal": "We find: 1 line that splits the rectangle into 2 equal parts.",
@@ -270,6 +278,11 @@
     ["Trace 1 part. Are the other parts the same size?", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"]]}],
     ["Start at the red part: 1. Go round: 2, 3.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18]]}],
     ["So count until you are back at the red part. Write how many.", {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18], ["t", 34.199999999999996, 76.33333333333333, "?", "o", 20]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.66666666666667, 38.93333333333333, "1", "b", 18], ["t", 97.8, 76.33333333333333, "2", "b", 18], ["t", 66.0, 99.46666666666665, "3", "b", 18], ["t", 34.199999999999996, 76.33333333333333, "?", "o", 20]]},
+    {"k": "own", "marks": [["path", "M66 4L125 46.8L66 66Z", "r"], ["t", 85.7, 38.9, "1", "b", 32], ["t", 97.8, 76.3, "2", "b", 32], ["t", 66, 99.5, "3", "b", 32], ["t", 34.2, 76.3, "4", "b", 32], ["t", 46.3, 38.9, "5", "b", 32]]}
    ]
   }
  },
@@ -302,7 +315,8 @@
     ["Look at the other plates. Do they have the same number?", {"k": "own", "marks": [["path", "M94 132H250", "o"]], "crop": [-6, -6, 268, 150]}],
     ["So write how many groups and how many in each group.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["? groups", "? in each"]}]]
    ]
-  }
+  },
+  "fill": ["3", "2"]
  },
  "youdo-4": {
   "goal": "We find: the shape with equal parts.",
@@ -362,6 +376,12 @@
     ["Find the middle. A line here makes 2 equal parts.", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]}],
     ["Do not draw the line in the middle. Move away from it.", {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"], ["arrow", 66, 59, 100, 59, "b"], ["arrow", 52, 59, 18, 59, "b"]]}],
     ["So draw your line. Check: is 1 part bigger than the other?", {"k": "own"}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"]]},
+    {"k": "own", "marks": [["line", 59, 6, 59, 112, "r"], ["arrow", 66, 59, 100, 59, "b"], ["arrow", 52, 59, 18, 59, "b"]]},
+    {"k": "own", "marks": [["line", 84, 6, 84, 112, "b"]]},
+    {"k": "own", "marks": [["fill", 6, 6, 78, 106, "b"], ["fill", 84, 6, 28, 106, "o"], ["line", 84, 6, 84, 112, "b"]]}
    ]
   }
  },
@@ -393,7 +413,8 @@
     ["Equal means the same number. The places do not matter.", {"k": "own", "marks": [["t", 63, 142, "4", "b", 26], ["t", 265, 142, "?", "o", 24]], "crop": [-4, -4, 382, 166]}],
     ["So circle Yes or No. Write how many in each group.", [{"k": "own", "marks": [["t", 63, 142, "4", "b", 26], ["t", 265, 142, "?", "o", 24]], "crop": [-4, -4, 382, 166], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[?] in each", 34]]}]]
    ]
-  }
+  },
+  "fill": ["4", "4"]
  },
  "warm-0": {
   "goal": "We find: 9 + 4 = ?",
@@ -459,7 +480,8 @@
     ["Start at 0. Count in 10s: 10, 20, 30.", {"k": "own", "marks": [["path", "M24 48Q43 22 62 48", "r"], ["path", "M62 48Q81 22 100 48", "r"], ["path", "M100 48Q119 22 138 48", "r"], ["fill", 158, 80, 36, 24, "w"], ["t", 176, 92, "?", "o", 24]]}],
     ["So count 10 more to the arrow. Write the number.", {"k": "own", "marks": [["path", "M24 48Q43 22 62 48", "r"], ["path", "M62 48Q81 22 100 48", "r"], ["path", "M100 48Q119 22 138 48", "r"], ["path", "M138 48Q157 22 176 48", "b"], ["fill", 158, 80, 36, 24, "w"], ["t", 176, 92, "?", "o", 24]]}]
    ]
-  }
+  },
+  "fill": ["40"]
  },
  "pre-0": {
   "goal": "We decide: are the groups equal?",
@@ -482,7 +504,8 @@
     ["Count the candies on the other plates. Is it the same number?", {"k": "own", "marks": [["t", 57, 132, "3", "b", 24], ["t", 179, 132, "?", "o", 24], ["t", 301, 132, "?", "o", 24]], "crop": [-6, -6, 370, 154]}],
     ["So circle yes or no.", [{"k": "own", "marks": [["t", 57, 132, "3", "b", 24], ["t", 179, 132, "?", "o", 24], ["t", 301, 132, "?", "o", 24]], "crop": [-6, -6, 370, 154], "h": 200}, {"k": "cards", "items": ["yes", "no"]}]]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "pre-1": {
   "goal": "We find: how many candies are on each plate.",
@@ -504,7 +527,8 @@
     ["Count the second plate. Is it the same number?", {"k": "own", "marks": [["path", "M121 57A58 56 0 0 0 237 57A58 56 0 0 0 121 57Z", "o"]], "crop": [-6, -6, 252, 126]}],
     ["So write how many candies are on each plate.", {"k": "own", "marks": [["t", 57, 134, "?", "o", 24], ["t", 179, 134, "?", "o", 24]], "crop": [-6, -6, 252, 160]}]
    ]
-  }
+  },
+  "fill": ["4", "4"]
  },
  "pre-2": {
   "goal": "We find: which 2 towers are equal.",
@@ -525,6 +549,11 @@
     ["Look at the 3 towers. Count the cubes in the first tower: 3.", {"k": "own", "marks": [["t", 23, 81, "3", "n", 18], ["t", 23, 111, "2", "n", 18], ["t", 23, 141, "1", "n", 18], ["t", 23, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]}],
     ["Count the cubes in the other towers.", {"k": "own", "marks": [["t", 23, 178, "3", "b", 24], ["t", 103, 178, "?", "o", 24], ["t", 183, 178, "?", "o", 24]], "crop": [-10, -6, 226, 206]}],
     ["So circle the 2 towers with the same number of cubes.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 23, 81, "3", "n", 18], ["t", 23, 111, "2", "n", 18], ["t", 23, 141, "1", "n", 18], ["t", 23, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]},
+    {"k": "own", "marks": [["t", 23, 178, "3", "b", 24], ["t", 103, 178, "5", "b", 24], ["t", 183, 178, "?", "o", 24]], "crop": [-10, -6, 226, 206]},
+    {"k": "own", "marks": [["ring", 1, 60, 44, 102], ["ring", 161, 60, 44, 102], ["t", 23, 178, "3", "b", 24], ["t", 103, 178, "5", "b", 24], ["t", 183, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]}
    ]
   }
  }

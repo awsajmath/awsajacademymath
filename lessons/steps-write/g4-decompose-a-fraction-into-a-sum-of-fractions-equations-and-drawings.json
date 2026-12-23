@@ -205,7 +205,8 @@
     ["Color 2 boxes. 2 is one part.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "top": "5", "under": [[0, 1, "2"]], "shade": 2}]}],
     ["So count the boxes that are not colored. Write that number.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "top": "5", "under": [[0, 1, "2"], [2, 4, "?"]], "shade": 2}]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "pre-1": {
   "goal": "We find: how many fifths make 1 whole.",
@@ -226,6 +227,11 @@
     ["Read it: 1 whole is how many fifths? Look at the empty box.", {"k": "own", "marks": [["ring", 74, 1, 39, 36]], "crop": [0, -4, 122, 86]}],
     ["Draw 1 whole bar. Cut it into 5 equal parts. Each part is 1 fifth.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5", "w"]}]}]],
     ["So color all the parts to make the whole. Write how many fifths you color.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5", "o"], "shade": 2, "under": [[0, 4, "? fifths"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5", "w"]}]}],
+    [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5", "o"], "shade": 2, "under": [[0, 4, "? fifths"]]}]}],
+    [{"k": "own", "marks": [["t", 93.2, 19.2, "5", "b", 30]], "h": 140}, {"k": "bar", "rows": [{"top": "1 whole", "n": [5, 1, "1/5", "o"], "under": [[0, 4, "5 fifths"]]}]}]
    ]
   }
  },
@@ -257,7 +263,8 @@
     ["Count the steps in the orange jump, from 2/6 to 5/6. Each step is 1 sixth.", {"k": "own", "marks": [["fill", 313, 25, 60, 71, "w"], ["t", 343, 62, "?", "o", 34], ["path", "M208,120 L478,120 L478,162 L208,162 Z", "y"]], "crop": [0, 0, 598, 250]}],
     ["So write the blue jump plus the orange jump. Check that they make 5/6.", [{"k": "own", "marks": [["fill", 313, 25, 60, 71, "w"], ["t", 343, 62, "?", "o", 34]], "crop": [0, 0, 598, 250], "h": 170}, {"k": "eq", "rows": ["5/6 = 2/6 + ?/6"]}]]
    ]
-  }
+  },
+  "fill": ["3/6", "3"]
  },
  "wedo-1": {
   "goal": "We find: the 2 colored parts that make 4/5.",
@@ -287,7 +294,8 @@
     ["Count the orange parts. This number goes in the orange box.", {"k": "own", "marks": [["path", "M90,6 L342,6 L342,62 L90,62 Z", "y"], ["ring", 303, 84, 56, 48]]}],
     ["So write the 2 numbers in the boxes. Check that together they make 4 fifths.", {"k": "own", "marks": [["ring", 179, 84, 56, 48], ["ring", 303, 84, 56, 48]]}]
    ]
-  }
+  },
+  "box": ["1", "3"]
  },
  "wedo-2": {
   "goal": "We find: the missing jump in 7/10 = 3/10 + ?/10 + 2/10.",
@@ -316,6 +324,12 @@
     ["Each small step is 1 tenth. Count the blue jump: 3 steps. It is 3/10.", {"k": "own", "marks": [["t", 55.0, 180, "1", "b", 28], ["t", 109.0, 180, "2", "b", 28], ["t", 163.0, 180, "3", "b", 28], ["ring", 79, 25, 60, 73]]}],
     ["Count the steps in the orange jump, from the end of blue to the start of green.", {"k": "own", "marks": [["fill", 190, 132, 108, 32, "o"], ["t", 244, 182, "? steps", "n", 22]]}],
     ["So write the missing number over 10. Check: 3 + ? + 2 must make 7.", [{"k": "own", "marks": [], "h": 190}, {"k": "bar", "rows": [{"top": "7 tenths", "parts": [[3, "3", "b"], [2, "?", "o"], [2, "2", "g"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 214, 26, 60, 82]]},
+    {"k": "own", "marks": [["fill", 28, 132, 162, 32, "b"], ["fill", 298, 132, 108, 32, "g"], ["t", 55, 182, "1", "b", 28], ["t", 109, 182, "2", "b", 28], ["t", 163, 182, "3", "b", 28], ["t", 325, 182, "4", "b", 28], ["t", 379, 182, "5", "b", 28]]},
+    [{"k": "own", "marks": [], "h": 190}, {"k": "bar", "rows": [{"top": "7 tenths", "parts": [[3, "3", "b"], [2, "?", "o"], [2, "2", "g"]]}]}],
+    [{"k": "own", "marks": [["t", 244, 47.5, "2", "b", 22], ["t", 244, 89, "10", "b", 20], ["t", 354, 285, "2", "b", 30]], "h": 270}, {"k": "bar", "rows": [{"top": "7 tenths", "parts": [[3, "3", "b"], [2, "2", "o"], [2, "2", "g"]]}]}]
    ]
   }
  },
@@ -346,7 +360,8 @@
     ["Count the equal parts in the blue bar. Each part is 1 fourth.", {"k": "own", "marks": [["path", "M6,6 L206,6 L206,52 L6,52 Z", "y"], ["t", 31, 29, "1/4", "n", 30], ["t", 81, 29, "1/4", "n", 30], ["t", 131, 29, "1/4", "n", 30], ["t", 181, 29, "1/4", "n", 30]]}],
     ["So write how many fourths make the blue whole. Put it in the blue box.", {"k": "own", "marks": [["path", "M6,6 L206,6 L206,52 L6,52 Z", "y"], ["ring", 197, 72, 56, 48]]}]
    ]
-  }
+  },
+  "box": ["4"]
  },
  "youdo-0": {
   "goal": "We find: the 2 colored parts that make 5/8.",
@@ -376,7 +391,8 @@
     ["Count the orange parts. This number goes in the orange box.", {"k": "own", "marks": [["path", "M111,6 L268.5,6 L268.5,62 L111,62 Z", "y"], ["ring", 303, 84, 56, 48]]}],
     ["So write the 2 numbers in the boxes. Check that together they make 5 eighths.", {"k": "own", "marks": [["ring", 179, 84, 56, 48], ["ring", 303, 84, 56, 48]]}]
    ]
-  }
+  },
+  "box": ["2", "3"]
  },
  "youdo-1": {
   "goal": "We find: the 3 colored parts that make 6/7.",
@@ -407,7 +423,8 @@
     ["Count the green parts. This number goes in the green box.", {"k": "own", "marks": [["path", "M186,6 L366,6 L366,62 L186,62 Z", "y"], ["ring", 357, 83, 51, 44]]}],
     ["So write the 3 numbers. Check that together they make 6 sevenths.", {"k": "own", "marks": [["ring", 123, 83, 51, 44], ["ring", 240, 83, 51, 44], ["ring", 357, 83, 51, 44]]}]
    ]
-  }
+  },
+  "box": ["1", "2", "3"]
  },
  "youdo-2": {
   "goal": "We find: a sum for 6/10 from the 2 jumps.",
@@ -436,6 +453,12 @@
     ["Count the steps in the blue jump: 1, 2, 3, 4. The blue jump is 4/10.", {"k": "own", "marks": [["t", 55.0, 182, "1", "b", 22], ["t", 109.0, 182, "2", "b", 22], ["t", 163.0, 182, "3", "b", 22], ["t", 217.0, 182, "4", "b", 22], ["t", 136, 52, "4/10", "b", 36]]}],
     ["Count the steps in the orange jump. It starts at the end of the blue jump.", {"k": "own", "marks": [["t", 136, 52, "4/10", "b", 36], ["fill", 244, 132, 108, 32, "o"], ["t", 298, 184, "? steps", "n", 24]]}],
     ["So write the 2 fractions in the boxes. Check that they make 6 tenths.", [{"k": "own", "marks": [["t", 136, 48, "4/10", "b", 22]], "h": 190}, {"k": "bar", "rows": [{"top": "6 tenths", "parts": [[4, "4", "b"], [2, "?", "o"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["fill", 406, 132, 54, 32, "y"], ["t", 433, 190, "1/10", "n", 30]]},
+    {"k": "own", "marks": [["t", 55.0, 182, "1", "b", 22], ["t", 109.0, 182, "2", "b", 22], ["t", 163.0, 182, "3", "b", 22], ["t", 217.0, 182, "4", "b", 22], ["t", 136, 52, "4/10", "b", 36]]},
+    {"k": "own", "marks": [["t", 136, 52, "4/10", "b", 36], ["fill", 244, 132, 108, 32, "o"], ["t", 298, 184, "2 steps", "b", 24]]},
+    [{"k": "own", "marks": [["t", 136, 46, "4/10", "b", 32], ["t", 298, 58, "2/10", "b", 36], ["t", 298.8, 283.5, "4", "b", 26], ["t", 298.8, 333.4, "10", "b", 26], ["t", 405.3, 283.5, "2", "b", 26], ["t", 405.3, 333.4, "10", "b", 26]], "h": 270}, {"k": "bar", "rows": [{"top": "6 tenths", "parts": [[4, "4", "b"], [2, "2", "o"]]}]}]
    ]
   }
  },
@@ -468,7 +491,8 @@
     ["Draw a bar for 9 twelfths. We know 4 twelfths. What part is missing?", [{"k": "own", "marks": [["ring", 163, 131, 53, 45]], "crop": [0, 125, 379, 109], "h": 140}, {"k": "bar", "rows": [{"top": "9 twelfths", "parts": [[5, "?", "w", "d"], [4, "4", "g"]]}]}]],
     ["So write the top numbers. Check: the first sum makes 7, the second sum makes 9.", {"k": "own", "marks": [["ring", 214, 6, 53, 45], ["ring", 163, 131, 53, 45]]}]
    ]
-  }
+  },
+  "box": ["2", "5"]
  },
  "youdo-7": {
   "goal": "We find: Hamad's mistake and the right sum.",
@@ -500,7 +524,8 @@
     ["So write what Hamad did wrong. Then write 4/10 as a sum of tenths.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["4/10 = ?/10 + ?/10"]}]]
    ]
   },
-  "note": "2/10 + 2/10 is right too. Any 2 numbers of tenths that make 4 tenths are right."
+  "note": "2/10 + 2/10 is right too. Any 2 numbers of tenths that make 4 tenths are right.",
+  "fill": ["1", "3"]
  },
  "exit-1": {
   "goal": "We find: 1 2/5 as a sum of fifths.",
@@ -529,6 +554,7 @@
     ["Count the equal parts in the blue bar. Each part is 1 fifth.", {"k": "own", "marks": [["path", "M6,6 L206,6 L206,52 L6,52 Z", "y"], ["t", 26, 29, "1/5", "n", 30], ["t", 66, 29, "1/5", "n", 30], ["t", 106, 29, "1/5", "n", 30], ["t", 146, 29, "1/5", "n", 30], ["t", 186, 29, "1/5", "n", 30]]}],
     ["So write how many fifths make the blue whole. Put the number in the empty box.", {"k": "own", "marks": [["path", "M6,6 L206,6 L206,52 L6,52 Z", "y"], ["ring", 204, 74, 56, 48]]}]
    ]
-  }
+  },
+  "box": ["5"]
  }
 }

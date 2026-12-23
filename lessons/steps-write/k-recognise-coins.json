@@ -139,7 +139,8 @@
     ["Look at the next 3 coins. Find the number 10.", [{"k": "own", "crop": [-6, -8, 380.0, 86.0], "h": 130, "marks": [["path", "M142.0,-3 H366.0 V71 H142.0 Z", "b"]]}, {"k": "cards", "items": ["10"]}]],
     ["So circle the 10 dh coin. Then say the sentence.", [{"k": "own", "crop": [-6, -8, 380.0, 86.0], "h": 130}, {"k": "gk", "p": [["t", "This is a ? dirham coin.", "k", 30]]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "ido-1": {
   "goal": "We find: how many coins and how many notes.",
@@ -171,7 +172,8 @@
     ["Count on to the last note. How many notes?", {"k": "own", "crop": [-6, -8, 446, 116], "marks": [["path", "M2,4 h100 v62 h-100 Z", "b"], ["path", "M112,4 h100 v62 h-100 Z", "b"], ["t", 52, 88, "1", "b", 26], ["t", 162, 88, "?", "b", 26]]}],
     ["So write how many coins and how many notes.", [{"k": "own", "h": 130, "crop": [-6, -8, 446, 86]}, {"k": "gk", "p": [["eq", "[?] coins   [?] notes", 40]]}]]
    ]
-  }
+  },
+  "fill": ["3", "2"]
  },
  "wedo-0": {
   "goal": "We find: the 25 dh coin.",
@@ -266,7 +268,8 @@
     ["No. It gets no tick. Check the other 3 coins the same way.", {"k": "own", "crop": [-6, -8, 364.0, 120.0], "marks": [["path", "M148.0,-3 H350.0 V71 H148.0 Z", "b"], ["path", "M24.0,86 l7,8 l13,-17", "g"], ["t", 179.0, 91, "?", "b", 24], ["t", 249.0, 91, "?", "b", 24], ["t", 319.0, 91, "?", "b", 24]]}],
     ["So finish the ticks. Count them. Write how many.", [{"k": "own", "crop": [-6, -8, 364.0, 120.0], "h": 170, "marks": [["path", "M24.0,86 l7,8 l13,-17", "g"], ["t", 179.0, 91, "?", "b", 24], ["t", 249.0, 91, "?", "b", 24], ["t", 319.0, 91, "?", "b", 24]]}, {"k": "gk", "p": [["eq", "[?] coins", 40]]}]]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓", "3"]
  },
  "youdo-1": {
   "goal": "We find: how many 10 dh coins.",
@@ -299,7 +302,8 @@
     ["No. It gets no tick. Check the other 4 coins the same way.", {"k": "own", "crop": [-6, -8, 452.0, 120.0], "marks": [["path", "M144.0,-3 H438.0 V71 H144.0 Z", "b"], ["path", "M25.0,86 l7,8 l13,-17", "g"], ["t", 176.0, 91, "?", "b", 24], ["t", 254.0, 91, "?", "b", 24], ["t", 332.0, 91, "?", "b", 24], ["t", 406.0, 91, "?", "b", 24]]}],
     ["So finish the ticks. Count them. Write how many.", [{"k": "own", "crop": [-6, -8, 452.0, 120.0], "h": 170, "marks": [["path", "M25.0,86 l7,8 l13,-17", "g"], ["t", 176.0, 91, "?", "b", 24], ["t", 254.0, 91, "?", "b", 24], ["t", 332.0, 91, "?", "b", 24], ["t", 406.0, 91, "?", "b", 24]]}, {"k": "gk", "p": [["eq", "[?] coins", 40]]}]]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓", "✓", "4"]
  },
  "exit-1": {
   "goal": "We find: how many 25 dh coins.",
@@ -332,7 +336,8 @@
     ["No. It gets no tick. Now check the last coin.", {"k": "own", "crop": [-6, -8, 230.0, 120.0], "marks": [["path", "M148.0,-3 H216.0 V71 H148.0 Z", "b"], ["path", "M27.0,86 l7,8 l13,-17", "g"], ["t", 182.0, 91, "?", "b", 24]]}],
     ["So finish the ticks. Count them. Write how many.", [{"k": "own", "crop": [-6, -8, 230.0, 120.0], "h": 170, "marks": [["path", "M27.0,86 l7,8 l13,-17", "g"], ["t", 182.0, 91, "?", "b", 24]]}, {"k": "gk", "p": [["eq", "[?] coins", 40]]}]]
    ]
-  }
+  },
+  "fill": ["✓", "2"]
  },
  "youdo-2": {
   "goal": "We find: all the 50 dh coins.",

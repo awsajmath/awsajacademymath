@@ -326,7 +326,8 @@
     ["24 is 2 tens and 4 ones.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "2 tens, 4 ones"}]]}]],
     ["So write the tens as a number in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 48, 162, "?", "b", 20], ["t", 176, 162, "?", "b", 20]], "h": 300}]
    ]
-  }
+  },
+  "fill": ["20", "4"]
  },
  "ido-0": {
   "goal": "We find: how many pupils are in 3 classes of 30.",
@@ -357,6 +358,7 @@
     ["3 × 3 = 9. There are 9 tens.", [{"k": "own", "marks": [["ring", 37, 37, 148, 40], ["ring", 37, 81, 148, 40], ["ring", 37, 125, 148, 40]], "crop": [-3, -3, 470, 176], "h": 190}, {"k": "eq", "rows": ["3 × 3 tens = 9 tens"]}]],
     ["So write 9 tens as a number. This is how many pupils there are.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["9 tens = ?", "3 × 30 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["90", "90"]
  }
 }

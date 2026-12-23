@@ -121,6 +121,12 @@
     ["Draw a jump over each gap. There are 5 equal gaps. The mark is after 1 of them.", {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]}],
     ["Cut each gap in 2 (purple marks). Now 0 to 1 has 10 equal parts. Each part is 1 tenth.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}],
     ["So write the fraction over the mark. Count the tenths and write the decimal under it.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "?/5"], ["t", 168, 148, "?"], ["path", "M44,88 Q75,66 106,88", "p"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}, {"k": "eq", "rows": ["1/5 = ?/10"]}],
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "1/5", "b", 19], ["t", 168, 148, "0.2", "b", 26], ["path", "M44,88 Q75,66 106,88", "r"], ["path", "M106,88 Q137,66 168,88", "r"]]}, {"k": "eq", "rows": ["1/5 = 2/10 = 0.2"]}]
    ]
   }
  },
@@ -171,7 +177,8 @@
     ["Put the 3 decimals in a chart. How many hundredths are in each one? 2 tenths is 20 hundredths.", {"k": "pv", "cols": "O . t h", "rows": ["0.2", "0.25", "0.5"], "hl": ["t", "h"]}],
     ["So write the decimal with the same number of hundredths for each fraction.", {"k": "eq", "rows": ["1/2 = 50 hundredths = ?", "1/4 = 25 hundredths = ?", "1/5 = 20 hundredths = ?"]}]
    ]
-  }
+  },
+  "fill": ["0.5", "0.25", "0.2"]
  },
  "youdo-0": {
   "goal": "We find: 2/5 = ?/10 = ?.",
@@ -217,7 +224,8 @@
     ["Go on: add 0.25 again to get to the next mark.", {"k": "own", "marks": [["path", "M199,104 Q276.5,140 354,104", "p"], ["t", 276.5, 140, "+ 0.25", "p", 19], ["path", "M354,104 Q431.5,140 509,104", "p"], ["t", 431.5, 140, "+ 0.25", "p", 19]]}],
     ["So write the missing fraction and the 2 missing decimals.", {"k": "own", "marks": [["t", 354, 43, "?/4"], ["t", 354, 148, "?"], ["t", 509, 148, "?"]]}]
    ]
-  }
+  },
+  "fill": ["2", "0.5", "0.75"]
  },
  "youdo-3": {
   "goal": "We find: 9/20 = ?/100 = ?.",
@@ -263,6 +271,12 @@
     ["Write 2.50 and 2.5 in a chart. Compare each column.", {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"]}],
     ["Look at the hundredths. 0 hundredths and an empty place: does the amount change?", {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"], "hl": ["h"]}],
     ["So circle True or False for each one.", {"k": "cards", "items": ["1/5 = 0.5", "2.50 = 2.5"]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"n": [5, 20, "20", "o"], "top": "100", "lab": "1/5", "shade": 1}, {"lab": "0.5", "parts": [[50, "50", "g"]]}]},
+    {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"]},
+    {"k": "pv", "cols": "O . t h", "rows": ["2.50", "2.5"], "hl": ["h"]},
+    {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1/5 = 0.5", "False"], ["2.50 = 2.5", "True"]]}
    ]
   }
  },
@@ -375,6 +389,12 @@
     ["Draw a jump over each gap. There are 5 equal gaps. The mark is after 1 of them.", {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]}],
     ["Cut each gap in 2 (purple marks). Now 0 to 1 has 10 equal parts. Each part is 1 tenth.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}],
     ["So write how many fifths over the mark. Count the tenths and write the decimal under it.", {"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "?/5"], ["t", 168, 148, "?"], ["path", "M44,88 Q75,66 106,88", "p"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    {"k": "own", "marks": [["path", "M44.0,88 Q106.0,56 168.0,88", "r"], ["path", "M168.0,88 Q230.0,56 292.0,88", "r"], ["path", "M292.0,88 Q354.0,56 416.0,88", "r"], ["path", "M416.0,88 Q478.0,56 540.0,88", "r"], ["path", "M540.0,88 Q602.0,56 664.0,88", "r"]]},
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"]]}, {"k": "eq", "rows": ["1/5 = ?/10"]}],
+    [{"k": "own", "marks": [["line", 106, 82, 106, 109, "p"], ["line", 230, 82, 230, 109, "p"], ["line", 354, 82, 354, 109, "p"], ["line", 478, 82, 478, 109, "p"], ["line", 602, 82, 602, 109, "p"], ["t", 168, 43, "1/5", "b", 19], ["t", 168, 148, "0.2", "b", 26], ["path", "M44,88 Q75,66 106,88", "r"], ["path", "M106,88 Q137,66 168,88", "r"]]}, {"k": "eq", "rows": ["1/5 = 2/10 = 0.2"]}]
    ]
   }
  },
@@ -464,6 +484,7 @@
     ["Draw a jump over each gap. Count: 1, 2 and go on.", {"k": "own", "marks": [["path", "M44.0,88 Q121.5,44 199.0,88", "r"], ["path", "M199.0,88 Q276.5,44 354.0,88", "r"], ["t", 121, 48, "1"], ["t", 276, 48, "2"]]}],
     ["So count all the gaps, not the marks. Write the number.", {"k": "own", "marks": [["path", "M44.0,88 Q121.5,44 199.0,88", "r"], ["path", "M199.0,88 Q276.5,44 354.0,88", "r"], ["path", "M354.0,88 Q431.5,44 509.0,88", "r"], ["path", "M509.0,88 Q586.5,44 664.0,88", "r"], ["t", 121, 48, "1"], ["t", 276, 48, "2"], ["t", 431, 40, "?"], ["t", 586, 40, "?"]]}]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  }
 }

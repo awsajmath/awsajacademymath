@@ -405,7 +405,8 @@
     ["Look at 615. Dalal wrote 6 tens and 15 ones side by side. But 15 ones is 1 ten and 5 ones.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["tbl", [["Tens", "Ones"], ["6", "15"]], {"hl": [[1, 1]]}], ["b10", 0, 1, 5, {"lab": "15 ones = 1 ten and 5 ones"}]]}]],
     ["So add 60 and 15. Is it 615? Circle Yes or No. Write the right answer.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "60 + 15 = [?]", 40], ["opt", [["Yes"], ["No"]], {"per": 2}]]}]]
    ]
-  }
+  },
+  "fill": ["75"]
  },
  "youdo-7": {
   "goal": "We find: the answer to our own multiplication with the cards 1, 2 and 5.",
@@ -439,6 +440,13 @@
     ["Now the tens: 10 × 5 = ?", [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "10"]], "hi": [[0, 0]]}]],
     ["10 × 5 = 50.", [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 0]]}]],
     ["So add the two parts. Then make your own multiplication with the cards and work it out.", [{"k": "own", "h": 110}, {"k": "eq", "rows": ["50 + 10 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["", "?"]], "hi": [[0, 1]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["", "10"]], "hi": [[0, 1]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 0]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "gk", "p": [["eq", "50 + 10 = [?]", 34]]}],
+    [{"k": "own", "h": 110}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "gk", "p": [["eq", "50 + 10 = {b:60}", 34], ["eq", "12 × 5 = {b:60}", 34]]}]
    ]
   },
   "note": "Many answers. All of them: 12 × 5 = 60, 15 × 2 = 30, 21 × 5 = 105, 25 × 1 = 25, 51 × 2 = 102, 52 × 1 = 52."

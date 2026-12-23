@@ -111,7 +111,8 @@
     ["For 100 less and 100 more, only the hundreds digit changes.", [{"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 517, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["100 less", "3,?67"], ["Number", "3,567"], ["100 more", "3,?67"]], "hl": ["H"]}]],
     ["So write 1 number in each empty box.", {"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 133, 45, 122, 50], ["ring", 389, 45, 122, 50], ["ring", 517, 45, 122, 50]]}]
    ]
-  }
+  },
+  "box": ["3,467", "3,557", "3,577", "3,667"]
  },
  "wedo-3": {
   "goal": "We decide: 3,562 is 1,000 more than what number? Is Wafa correct?",
@@ -157,7 +158,8 @@
     ["100 more is 1 more counter in the hundreds. The other digits stay the same.", [{"k": "own", "marks": [["path", "M110,2 h108 v144 h-108 Z", "r"]], "crop": [-3, -3, 442, 154], "h": 170}, {"k": "gk", "p": [["pvc", [100], [1]]]}]],
     ["So write the number on the chart. Then write the number that is 100 more.", [{"k": "own", "crop": [-3, -3, 442, 154]}, {"k": "eq", "rows": ["The number is ?", "100 more is ?"]}]]
    ]
-  }
+  },
+  "fill": ["2,436", "2,536"]
  },
  "youdo-1": {
   "goal": "We find: the number shown, and 10 less.",
@@ -186,7 +188,8 @@
     ["10 less is 1 counter less in the tens. The other digits stay the same.", {"k": "own", "marks": [["path", "M218,2 h108 v144 h-108 Z", "r"], ["x", 276, 81, 28, 28]], "crop": [-3, -3, 442, 154]}],
     ["So write the number on the chart. Then write the number that is 10 less.", [{"k": "own", "crop": [-3, -3, 442, 154]}, {"k": "eq", "rows": ["The number is ?", "10 less is ?"]}]]
    ]
-  }
+  },
+  "fill": ["3,251", "3,241"]
  },
  "youdo-2": {
   "goal": "We find: 1,000 more and 1,000 less than 4,523.",
@@ -325,7 +328,8 @@
     ["100 more: 9 hundreds and 1 hundred make 1 thousand. 2 digits change.", [{"k": "own", "marks": [["ring", 517, 45, 122, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": [["Number", "2,906"], ["100 more", "?,?06"]], "hl": ["Th", "H"]}]],
     ["So write 1 number in each empty box.", {"k": "own", "marks": [["ring", 5, 45, 122, 50], ["ring", 133, 45, 122, 50], ["ring", 389, 45, 122, 50], ["ring", 517, 45, 122, 50]]}]
    ]
-  }
+  },
+  "box": ["2,806", "2,896", "2,916", "3,006"]
  },
  "youdo-7": {
   "goal": "We decide: which numbers Dana could make with 1 more counter on 1,314.",

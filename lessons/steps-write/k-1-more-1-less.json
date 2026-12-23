@@ -254,7 +254,8 @@
     ["1 more is the next number. Jump on 1.", [{"k": "own", "h": 140, "marks": [["ring", 246, 46, 116, 50]]}, {"k": "line", "lo": 42, "hi": 48, "step": 1, "ask": [44, 46], "pts": [[45]], "jumps": [[45, 46, "1 more"]], "lab": 1}]],
     ["So write 1 less and 1 more in the table.", {"k": "own", "marks": [["ring", 6, 46, 116, 50], ["ring", 246, 46, 116, 50]]}]
    ]
-  }
+  },
+  "box": ["44", "46"]
  },
  "youdo-6": {
   "goal": "We find: 1 less and 1 more than the number shown.",
@@ -285,7 +286,8 @@
     ["1 more: draw 1 more cube.", {"k": "own", "crop": [134, 42, 130, 136], "marks": [["fill", 212, 93, 11, 11, "b"], ["path", "M212 93 H223 V104 H212 Z", "b"], ["ring", 207, 88, 21, 21]]}],
     ["So draw 1 less and 1 more. Write the numbers.", {"k": "own", "marks": [["ring", 31, 181, 76, 44], ["ring", 291, 181, 76, 44]]}]
    ]
-  }
+  },
+  "box": ["37", "39"]
  },
  "youdo-8": {
   "goal": "We find: the missing numbers.",
@@ -315,7 +317,8 @@
     ["27 is 1 less than the next number. Go on 1.", {"k": "own", "crop": [0, -50, 358, 106], "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 257, 6, 44, 42], ["path", "M283.0 0 Q304.0 -40 325.0 0 M314.0 -5 L325.0 0 L324.0 -12", "r"], ["t", 304.0, -34, "on 1", "r", 18]]}],
     ["So write the 2 missing numbers.", {"k": "gk", "p": [["eq", "1 more than [?] is 24", 38], ["eq", "1 less than [?] is 27", 38]]}]
    ]
-  }
+  },
+  "fill": ["23", "28"]
  },
  "exit-1": {
   "goal": "We find: 1 more than 34, and which digit changed.",

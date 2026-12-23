@@ -262,7 +262,8 @@
     ["Jump 10 each time. Make 2 more jumps.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+10", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+10", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+10", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+10", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}],
     ["So write the 2 missing numbers.", {"k": "own", "marks": [["path", "M40 0Q68 -28 96 0", "r"], ["t", 68, -28, "+10", "r", 22], ["path", "M104 0Q132 -28 160 0", "r"], ["t", 132, -28, "+10", "r", 22], ["path", "M168 0Q196 -28 224 0", "r"], ["t", 196, -28, "+10", "r", 22], ["path", "M232 0Q260 -28 288 0", "r"], ["t", 260, -28, "+10", "r", 22], ["t", 228, 34, "?", "b", 30], ["t", 292, 34, "?", "b", 30]], "crop": [0, -44, 328, 114]}]
    ]
-  }
+  },
+  "fill": ["70", "80"]
  },
  "ido-0": {
   "goal": "We find: which amount is greater, A or B.",
@@ -292,6 +293,12 @@
     ["Count set B. Say 25, then count on 25.", {"k": "own", "marks": [["ring", 347, -5, 214, 155]], "crop": [-8, -8, 577, 162]}],
     ["Draw a bar for each set. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 577, 162]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "?"]]}, {"lab": "B", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "?"]]}]}]],
     ["So write the 2 totals. Circle the greater one.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", -2, -2, 302, 152]], "crop": [-8, -8, 577, 162]},
+    {"k": "own", "marks": [["ring", 347, -5, 214, 155]], "crop": [-8, -8, 577, 162]},
+    [{"k": "own", "h": 140, "crop": [-8, -8, 577, 162]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "25 dh"]]}, {"lab": "B", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "50 dh"]]}]}],
+    [{"k": "own", "h": 140, "crop": [-8, -8, 577, 162], "marks": [["path", "M347 -5h214v155h-214Z", "b"]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "25 dh"]]}, {"lab": "B", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "50 dh"]]}]}, {"k": "gk", "p": [["eq", "{b:50} > 25", 34]]}]
    ]
   }
  },
@@ -323,7 +330,8 @@
     ["Draw 2 bars: 6 and 10. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]],
     ["So write the sign: <, > or =.", [{"k": "own", "h": 140, "marks": [["t", 320, 121, "?", "r", 32]], "crop": [-8, -8, 566, 152]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[6, "QR 6"]]}, {"lab": "B", "parts": [[10, "QR 10", "g"]]}]}]]
    ]
-  }
+  },
+  "fill": ["<"]
  },
  "wedo-0": {
   "goal": "We decide: which sign goes between A and B?",
@@ -354,7 +362,8 @@
     ["Draw a bar for each set. Compare the ends.", [{"k": "own", "h": 170, "crop": [-10, -10, 608, 238]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "?"]]}, {"lab": "B", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]], "under": [[0, 3, "?"]]}]}]],
     ["So write the sign: <, > or =.", [{"k": "own", "h": 170, "marks": [["t", 296, 196, "?", "r", 32]], "crop": [-10, -10, 608, 238]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [10, "10", "g"], [5, "5", "y"]], "under": [[0, 2, "?"]]}, {"lab": "B", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]], "under": [[0, 3, "?"]]}]}]]
    ]
-  }
+  },
+  "fill": ["=", "40", "40"]
  },
  "youdo-0": {
   "goal": "We find: which amount is greater, A or B.",
@@ -383,6 +392,12 @@
     ["Count set B in 5s.", {"k": "own", "marks": [["ring", 250, -5, 196, 155]], "crop": [-8, -8, 462, 160]}],
     ["Draw a bar for each set. Which bar is longer?", [{"k": "own", "h": 140, "crop": [-8, -8, 462, 160]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"]], "under": [[0, 1, "?"]]}, {"lab": "B", "parts": [[5, "5", "y"], [5, "5", "y"]], "under": [[0, 1, "?"]]}]}]],
     ["So circle the set with the longer bar.", "="]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", -2, -5, 204, 155]], "crop": [-8, -8, 462, 160]},
+    {"k": "own", "marks": [["ring", 250, -5, 196, 155]], "crop": [-8, -8, 462, 160]},
+    [{"k": "own", "h": 140, "crop": [-8, -8, 462, 160]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"]], "under": [[0, 1, "20 dh"]]}, {"lab": "B", "parts": [[5, "5", "y"], [5, "5", "y"]], "under": [[0, 1, "10 dh"]]}]}],
+    [{"k": "own", "h": 140, "crop": [-8, -8, 462, 160], "marks": [["path", "M-2 -5h204v155h-204Z", "b"]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"]], "under": [[0, 1, "20 dh"]]}, {"lab": "B", "parts": [[5, "5", "y"], [5, "5", "y"]], "under": [[0, 1, "10 dh"]]}]}, {"k": "gk", "p": [["eq", "{b:20} > 10", 34]]}]
    ]
   }
  },
@@ -445,7 +460,8 @@
     ["Draw a bar for each set. Compare the ends.", [{"k": "own", "h": 145, "crop": [-8, -8, 392, 168]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "?"]]}, {"lab": "B", "parts": [[50, "50", "b"]]}]}]],
     ["So write the sign: <, > or =.", [{"k": "own", "h": 145, "marks": [["t", 215, 136, "?", "r", 32]], "crop": [-8, -8, 392, 168]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[25, "25", "o"], [25, "25", "o"]], "under": [[0, 1, "?"]]}, {"lab": "B", "parts": [[50, "50", "b"]]}]}]]
    ]
-  }
+  },
+  "fill": ["=", "50"]
  },
  "youdo-7": {
   "goal": "We decide: does A have more money because it has more coins?",

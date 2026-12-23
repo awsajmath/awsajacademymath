@@ -305,7 +305,8 @@
     ["Now cross out 815. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 347, 64, 93, 44]]}, {"k": "eq", "rows": ["3,562 − ? = ?"]}]],
     ["So write 2 addition facts and 2 subtraction facts for this bar.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?", "? + ? = ?", "? − ? = ?", "? − ? = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2,747", "815", "3,562", "815", "2,747", "3,562", "3,562", "2,747", "815", "3,562", "815", "2,747"]
  },
  "wedo-3": {
   "goal": "We find: the 4 facts for the bar.",
@@ -336,7 +337,8 @@
     ["Now cross out 2,403. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 216, 64, 224, 44]]}, {"k": "eq", "rows": ["4,563 − ? = ?"]}]],
     ["So write 2 addition facts and 2 subtraction facts for this bar.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?", "? + ? = ?", "? − ? = ?", "? − ? = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2,160", "2,403", "4,563", "2,403", "2,160", "4,563", "4,563", "2,160", "2,403", "4,563", "2,403", "2,160"]
  },
  "ido-1": {
   "goal": "We decide: is 1,319 + 4,484 = 5,803 correct?",
@@ -369,7 +371,8 @@
     ["Write 5,803 − 4,484 in columns. Exchange first to get 13 ones and 9 tens.", [{"k": "own", "h": 130, "marks": [["x", 98, 64, 262, 44]]}, {"k": "col", "op": "−", "rows": ["5,803", "4,484"], "ans": "?", "heads": true, "ex": {"0": "13", "1": "9", "2": "7"}}]],
     ["So take away in each column. Is the answer the same as the other part?", [{"k": "col", "op": "−", "rows": ["5,803", "4,484"], "ans": "?", "heads": true, "ex": {"0": "13", "1": "9", "2": "7"}}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
    ]
-  }
+  },
+  "fill": ["1,319"]
  },
  "wedo-2": {
   "goal": "We decide: is doing the same addition again a good check?",
@@ -401,7 +404,8 @@
     ["Write 325 again. Put the 5 under the ones.", [{"k": "own", "h": 170, "marks": [["ring", 43, 94, 160, 50]]}, {"k": "pv", "cols": "Th H T O", "rows": ["5,671", "325"], "hl": ["O"]}]],
     ["So add each column. Write the sum. Is Talal's check good? Circle Yes or No.", [{"k": "col", "op": "+", "rows": ["5,671", "325"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["5,996"]
  },
  "youdo-0": {
   "goal": "We decide: is 371 + 465 = 836 correct?",
@@ -432,7 +436,8 @@
     ["Write 836 − 465 in columns. Exchange 1 hundred. Now there are 13 tens.", [{"k": "own", "h": 130, "marks": [["x", 168, 64, 192, 44]]}, {"k": "col", "op": "−", "rows": ["836", "465"], "ans": "?", "heads": true, "ex": {"1": "13", "2": "7"}}]],
     ["So take away in each column. Is the answer the same as the other part?", [{"k": "col", "op": "−", "rows": ["836", "465"], "ans": "?", "heads": true, "ex": {"1": "13", "2": "7"}}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
    ]
-  }
+  },
+  "fill": ["371"]
  },
  "youdo-1": {
   "goal": "We decide: is 567 − 152 = 415 correct?",
@@ -462,7 +467,8 @@
     ["The 2 parts must make the whole. If we get 567, the subtraction is correct.", [{"k": "own", "marks": [["path", "M6 6H362V54H6Z", "r"]]}, {"k": "eq", "rows": ["415 + 152 = ?"]}]],
     ["So add the 2 parts in columns. Is the answer the same as the whole?", [{"k": "col", "op": "+", "rows": ["415", "152"], "ans": "?", "heads": true}, {"k": "cards", "items": ["Correct", "Not correct"]}]]
    ]
-  }
+  },
+  "fill": ["567"]
  },
  "exit-0": {
   "goal": "We find: a subtraction that checks 3,215 + 1,432 = 4,647.",

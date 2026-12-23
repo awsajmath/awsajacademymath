@@ -295,7 +295,8 @@
     ["Fill the frame with 1. Draw 4 more.", [{"k": "own", "marks": [["ring", 122, 41, 62, 62], ["ring", 122, 111, 62, 62]], "h": 150}, {"k": "gk", "p": [["tf", 9, 1], ["cu", [[4, "b"]], {"per": 11}]]}]],
     ["So write the ten in T. Write the ones in O.", {"k": "own", "marks": [["ring", 53, 182, 60, 60], ["ring", 123, 182, 60, 60]]}]
    ]
-  }
+  },
+  "box": ["1", "4"]
  },
  "youdo-5": {
   "goal": "We find: which ones make 13?",

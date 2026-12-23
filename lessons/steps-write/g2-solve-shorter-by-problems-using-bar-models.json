@@ -101,7 +101,8 @@
     ["1 gap is 100. Write 100, then 200 under the marks.", {"k": "own", "marks": [["path", "M18,31 Q35.0,3 52,31", "g"], ["t", 35, 4, "100", "g", 18], ["t", 52, 67, "100", "n", 19], ["t", 86, 67, "200", "n", 19]], "crop": [0, -16, 402, 100]}],
     ["So keep counting in 100s until you reach the arrow. Write that number.", {"k": "own", "marks": [["t", 52, 67, "100", "n", 19], ["t", 86, 67, "200", "n", 19], ["path", "M222,52 V76", "r"], ["t", 222, 92, "?", "r", 20]], "crop": [0, 0, 402, 110]}]
    ]
-  }
+  },
+  "fill": ["600"]
  },
  "pre-2": {
   "goal": "We find: the gap between bar A and bar B.",
@@ -125,6 +126,11 @@
     ["Start at 6. Jump 1. Where are you now?", [{"k": "own", "marks": [["ring", 146, 8, 60, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 10], "jumps": [[6, 7, "+1"]], "ask": [7]}]],
     ["We are at 7. We are not at 10 yet.", [{"k": "own", "marks": [["ring", 146, 8, 60, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 10], "jumps": [[6, 7, "+1"]]}]],
     ["So keep jumping to 10. Count all the jumps. Write the gap.", [{"k": "own", "marks": [["ring", 146, 8, 60, 32]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 10], "jumps": [[6, 7, "+1"]], "ring": [10]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 146, 8, 60, 32]]},
+    [{"k": "own", "h": 150, "marks": [["ring", 146, 8, 60, 32], ["fill", 160, 12, 32, 24, "w"], ["t", 176, 24, "4", "b", 32]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 6, 7, 8, 9, 10], "jumps": [[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "ring": [10]}, {"k": "gk", "p": [["eq", "10 − 6 = {b:4}", 30]]}]
    ]
   }
  },
@@ -157,7 +163,8 @@
     ["18 − 8 = 10. We need to take away 3 more.", [{"k": "own", "marks": [["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["0", "10", "18", "20"], "at": [0, 10, 18, 20], "jumps": [[2, 1, "−8"]]}]],
     ["So take away 3 more. Write how much shorter the crayon is.", [{"k": "own", "marks": [["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["0", "?", "10", "18", "20"], "at": [0, 7, 10, 18, 20], "jumps": [[3, 2, "−8"], [2, 1, "−3"]]}]]
    ]
-  }
+  },
+  "fill": ["7", "7"]
  },
  "wedo-0": {
   "goal": "We find: how much shorter Hamad's ribbon is.",
@@ -190,7 +197,8 @@
     ["43 − 20 = 23. We need to take away 7 more.", [{"k": "own", "marks": [["ring", 258, 10, 83, 46]], "h": 150}, {"k": "open", "stops": ["10", "23", "43", "50"], "at": [10, 23, 43, 50], "jumps": [[2, 1, "−20"]]}]],
     ["So take away 7 more. Write how much shorter Hamad's ribbon is.", [{"k": "own", "marks": [["ring", 258, 10, 83, 46]], "h": 150}, {"k": "open", "stops": ["10", "?", "23", "43", "50"], "at": [10, 16, 23, 43, 50], "jumps": [[3, 2, "−20"], [2, 1, "−7"]]}]]
    ]
-  }
+  },
+  "fill": ["16", "16"]
  },
  "youdo-3": {
   "goal": "We find: how much shorter Sara's rope is.",
@@ -223,7 +231,8 @@
     ["83 − 40 = 43. We need to take away 6 more.", [{"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]], "h": 150}, {"k": "open", "stops": ["30", "43", "83", "90"], "at": [30, 43, 83, 90], "jumps": [[2, 1, "−40"]]}]],
     ["So take away 6 more. Write how much shorter Sara's rope is.", [{"k": "own", "marks": [["ring", 239.6, 10, 101.4, 46]], "h": 150}, {"k": "open", "stops": ["30", "?", "43", "83", "90"], "at": [30, 37, 43, 83, 90], "jumps": [[3, 2, "−40"], [2, 1, "−6"]]}]]
    ]
-  }
+  },
+  "fill": ["37", "37"]
  },
  "youdo-0": {
   "goal": "We find: how much shorter the eraser is.",
@@ -256,7 +265,8 @@
     ["12 − 2 = 10. We need to take away 3 more.", [{"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]], "h": 150}, {"k": "open", "stops": ["0", "10", "12"], "at": [0, 10, 12], "jumps": [[2, 1, "−2"]]}]],
     ["So take away 3 more. Write how much shorter the eraser is.", [{"k": "own", "marks": [["ring", 205.2, 10, 135.8, 46]], "h": 150}, {"k": "open", "stops": ["0", "?", "10", "12"], "at": [0, 7, 10, 12], "jumps": [[3, 2, "−2"], [2, 1, "−3"]]}]]
    ]
-  }
+  },
+  "fill": ["7", "7"]
  },
  "youdo-2": {
   "goal": "We find: how much shorter the blue ribbon is.",
@@ -289,7 +299,8 @@
     ["70 is 7 tens. 40 is 4 tens.", [{"k": "own", "marks": [["ring", 243.9, 10, 97, 46]], "h": 150}, {"k": "gk", "p": [["col", ["b10", 0, 7, 0, {"lab": "7 tens"}], ["b10", 0, 4, 0, {"lab": "4 tens"}]]]}]],
     ["So take 4 tens from 7 tens. Write how much shorter the blue ribbon is.", [{"k": "own", "marks": [["ring", 243.9, 10, 97, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "7 tens − 4 tens = ? tens"}]]}]]
    ]
-  }
+  },
+  "fill": ["30", "3"]
  },
  "ido-1": {
   "goal": "We find: the length of the string.",
@@ -321,7 +332,8 @@
     ["40 − 10 = 30. We need to take away 2 more.", [{"k": "own", "marks": [["ring", 157.5, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "40"], "at": [30, 40], "jumps": [[1, 0, "−10"]]}]],
     ["So take away 2 more. Write the length of the string.", [{"k": "own", "marks": [["ring", 157.5, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["?", "30", "40"], "at": [28, 30, 40], "jumps": [[2, 1, "−10"], [1, 0, "−2"]]}]]
    ]
-  }
+  },
+  "fill": ["28", "28"]
  },
  "wedo-2": {
   "goal": "We find: the length of the straw.",
@@ -354,7 +366,8 @@
     ["35 − 10 = 25. We need to take away 4 more.", [{"k": "own", "marks": [["ring", 145, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["10", "25", "35", "40"], "at": [10, 25, 35, 40], "jumps": [[2, 1, "−10"]]}]],
     ["So take away 4 more. Write the length of the straw.", [{"k": "own", "marks": [["ring", 145, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["10", "?", "25", "35", "40"], "at": [10, 21, 25, 35, 40], "jumps": [[3, 2, "−10"], [2, 1, "−4"]]}]]
    ]
-  }
+  },
+  "fill": ["21", "21"]
  },
  "youdo-4": {
   "goal": "We find: the length of the bench.",
@@ -387,7 +400,8 @@
     ["64 − 20 = 44. We need to take away 5 more.", [{"k": "own", "marks": [["ring", 146.2, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "44", "64", "70"], "at": [30, 44, 64, 70], "jumps": [[2, 1, "−20"]]}]],
     ["So take away 5 more. Write the length of the bench.", [{"k": "own", "marks": [["ring", 146.2, 14, 52, 38]], "h": 150}, {"k": "open", "stops": ["30", "?", "44", "64", "70"], "at": [30, 39, 44, 64, 70], "jumps": [[3, 2, "−20"], [2, 1, "−5"]]}]]
    ]
-  }
+  },
+  "fill": ["39", "39"]
  },
  "youdo-6": {
   "goal": "We find: the length of the blue ribbon.",
@@ -420,7 +434,8 @@
     ["52 + 10 = 62. We need to add 6 more.", [{"k": "own", "marks": [["ring", 195, 90, 52, 38]], "h": 150}, {"k": "open", "stops": ["40", "52", "62", "80"], "at": [40, 52, 62, 80], "jumps": [[1, 2, "+10"]]}]],
     ["So add 6 more. Write the length of the blue ribbon.", [{"k": "own", "marks": [["ring", 195, 90, 52, 38]], "h": 150}, {"k": "open", "stops": ["40", "52", "62", "?", "80"], "at": [40, 52, 62, 68, 80], "jumps": [[1, 2, "+10"], [2, 3, "+6"]]}]]
    ]
-  }
+  },
+  "fill": ["68", "68"]
  },
  "wedo-3": {
   "goal": "We find: how much shorter the strip is.",
@@ -453,7 +468,8 @@
     ["90 − 50 = 40. We need to take away 5 more.", [{"k": "own", "marks": [["t", 172.4, 33, "55", "n", 30], ["t", 221, 109, "90", "n", 30], ["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["40", "90"], "at": [40, 90], "jumps": [[1, 0, "−50"]]}]],
     ["So take away 5 more. Write how much shorter the strip is.", [{"k": "own", "marks": [["t", 172.4, 33, "55", "n", 30], ["t", 221, 109, "90", "n", 30], ["ring", 253.8, 10, 87.2, 46]], "h": 150}, {"k": "open", "stops": ["?", "40", "90"], "at": [35, 40, 90], "jumps": [[2, 1, "−50"], [1, 0, "−5"]]}]]
    ]
-  }
+  },
+  "fill": ["35", "35"]
  },
  "youdo-5": {
   "goal": "We find: how much shorter the card is.",
@@ -486,7 +502,8 @@
     ["75 − 30 = 45. We need to take away 8 more.", [{"k": "own", "marks": [["t", 159.35, 33, "38", "n", 30], ["t", 221, 109, "75", "n", 30], ["ring", 227.7, 10, 113.3, 46]], "h": 150}, {"k": "open", "stops": ["30", "45", "75", "80"], "at": [30, 45, 75, 80], "jumps": [[2, 1, "−30"]]}]],
     ["So take away 8 more. Write how much shorter the card is.", [{"k": "own", "marks": [["t", 159.35, 33, "38", "n", 30], ["t", 221, 109, "75", "n", 30], ["ring", 227.7, 10, 113.3, 46]], "h": 150}, {"k": "open", "stops": ["30", "?", "45", "75", "80"], "at": [30, 37, 45, 75, 80], "jumps": [[3, 2, "−30"], [2, 1, "−8"]]}]]
    ]
-  }
+  },
+  "fill": ["37", "37"]
  },
  "youdo-7": {
   "goal": "We find: how much shorter the crayon is than the pencil.",
@@ -518,7 +535,8 @@
     ["19 is 1 ten and 9 ones.", [{"k": "own", "marks": [["t", 155.2, 33, "9", "n", 30], ["t", 221, 109, "19", "n", 30], ["ring", 219.4, 10, 121.6, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 1, 9, {"lab": "1 ten and 9 ones"}]]}]],
     ["So take away 9 ones. Write how much shorter the crayon is.", [{"k": "own", "marks": [["t", 155.2, 33, "9", "n", 30], ["t", 221, 109, "19", "n", 30], ["ring", 219.4, 10, 121.6, 46]], "h": 150}, {"k": "gk", "p": [["b10", 0, 1, 9, {"lab": "19 − 9 = ?"}]]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "ido-2": {
   "goal": "We find: how much shorter the crayon is.",
@@ -549,7 +567,8 @@
     ["The gap is 8 − 3. Start at the end of the crayon, at 3.", {"k": "own", "marks": [["dot", 164, 83, "r"], ["path", "M167,40 H361 V84 H167 Z", "o"]]}],
     ["So count the inches from 3 to 8. Write how much shorter the crayon is.", {"k": "own", "marks": [["path", "M164,83 Q184.0,67 204,83", "g"], ["path", "M167,40 H361 V84 H167 Z", "o"], ["dot", 164, 83, "r"], ["t", 284.0, 60.0, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "wedo-1": {
   "goal": "We find: how much shorter the eraser is.",
@@ -581,7 +600,8 @@
     ["The gap is 7 − 3. Start at the end of the eraser, at 3.", {"k": "own", "marks": [["dot", 164, 83, "r"], ["path", "M167,46 H321 V84 H167 Z", "o"]]}],
     ["So count the inches from 3 to 7. Write how much shorter the eraser is.", {"k": "own", "marks": [["path", "M164,83 Q184.0,67 204,83", "g"], ["path", "M167,46 H321 V84 H167 Z", "o"], ["dot", 164, 83, "r"], ["t", 264.0, 63.0, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "youdo-1": {
   "goal": "We find: how much shorter the crayon is.",
@@ -613,7 +633,8 @@
     ["The gap is 6 − 4. Start at the end of the crayon, at 4.", {"k": "own", "marks": [["dot", 204, 83, "r"], ["path", "M207,46 H281 V84 H207 Z", "o"]]}],
     ["So count the inches from 4 to 6. Write how much shorter the crayon is.", {"k": "own", "marks": [["path", "M207,46 H281 V84 H207 Z", "o"], ["dot", 204, 83, "r"], ["t", 244.0, 63.0, "?", "r", 24]]}]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "exit-0": {
   "goal": "We find: how much shorter the black rope is.",

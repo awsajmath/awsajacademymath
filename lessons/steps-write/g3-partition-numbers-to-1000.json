@@ -375,7 +375,8 @@
     ["The 4 is 4 hundreds, the 3 is 3 tens, the 5 is 5 ones.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 3, "O": 5}]}]],
     ["So circle Yes or No. Then write the value of each digit.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["435 = ? + ? + ?"]}]]
    ]
-  }
+  },
+  "fill": ["400", "30", "5"]
  },
  "youdo-8": {
   "goal": "We find: a number greater than 500 from the 3 cards, and its parts.",
@@ -463,7 +464,8 @@
     ["Read the coin. How many dirhams is it?", {"k": "own", "marks": [["ring", 109, 2, 66, 66]], "crop": [-4, -2, 186, 76]}],
     ["So write the riyals first. Then write the dirhams.", [{"k": "own"}, {"k": "eq", "rows": ["Total = QR ? and ? dh"]}]]
    ]
-  }
+  },
+  "fill": ["1", "25"]
  },
  "pre-0": {
   "goal": "We find: the missing part of 47.",
@@ -487,6 +489,7 @@
     ["40 is 4 tens. Write 47 and 40 in a chart. Look at the ones column.", [{"k": "own", "h": 120, "crop": [-4, -8, 276, 76]}, {"k": "pv", "cols": "T O", "rows": ["47", "40"], "hl": ["O"]}]],
     ["So write how many ones 40 needs to make 47.", [{"k": "own", "h": 120, "crop": [-4, -8, 276, 76]}, {"k": "bar", "rows": [{"top": "47", "parts": [[40, "40", "o"], [7, "?", "w"]]}]}]]
    ]
-  }
+  },
+  "fill": ["7"]
  }
 }

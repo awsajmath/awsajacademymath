@@ -171,7 +171,8 @@
     ["210 is between 200 and 300. Which hundred is nearer? Jump back 10 to 200.", {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 300], "pts": [[210, "210"]], "jumps": [[210, 200, "10", "b"]], "half": 250, "ring": [200]}],
     ["So start at 800. Jump back 200. Write the estimate.", {"k": "line", "lo": 0, "hi": 900, "step": 100, "ask": [600], "pts": [[800]], "jumps": [[800, 600, "− 200"]]}]
    ]
-  }
+  },
+  "fill": ["600"]
  },
  "pre-2": {
   "goal": "We find: 40 + 13.",
@@ -224,7 +225,8 @@
     ["So circle the strategy. Write where you land.", [{"k": "cards", "items": ["Partition", "Round and adjust"]}, {"k": "line", "lo": 36, "hi": 62, "step": 1, "lab": [38], "pts": [[38]], "ask": [59], "jumps": [[38, 58, "+ 20"], [58, 59, "+ 1"]]}]]
    ]
   },
-  "note": "Partition works too: 30 + 20 = 50, 8 + 1 = 9."
+  "note": "Partition works too: 30 + 20 = 50, 8 + 1 = 9.",
+  "fill": ["59"]
  },
  "wedo-1": {
   "goal": "We find: 3,001 − 2,999 in our heads.",
@@ -253,7 +255,8 @@
     ["Jump from 3,000 to 3,001. That is 1 more.", {"+": 1, "jumps": [[2999, 3000, "1"], [3000, 3001, "1"]]}],
     ["So add the jumps. Write the difference.", {"+": 1, "jumps": [[2999, 3000, "1"], [3000, 3001, "1"], [2999, 3001, "?", "b"]]}]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "wedo-3": {
   "goal": "We find: 15 × 14. We double and halve.",
@@ -283,7 +286,8 @@
     ["Put the 2 parts side by side. 15 + 15 = 30. The rectangle is 30 long.", {"k": "shape", "shapes": [{"p": [[0, 0], [30, 0], [30, 7], [0, 7]], "sides": ["15 + 15", "", "", "7"], "c": "o", "cut": [[15, 0, 15, 7]]}]}],
     ["So find 30 × 7. Think: 3 × 7, then 10 times bigger.", {"k": "shape", "shapes": [{"p": [[0, 0], [30, 0], [30, 7], [0, 7]], "sides": ["30", "", "", "7"], "c": "o", "in": "?"}]}]
    ]
-  }
+  },
+  "fill": ["210"]
  },
  "youdo-0": {
   "goal": "We find: 25 + 48. We partition.",
@@ -313,7 +317,8 @@
     ["Put the ones together: 5 + 8 = 13.", {"k": "bar", "rows": [{"parts": [[20, "20", "o"], [40, "40", "o"], [5, "5", "g"], [8, "8", "g"]], "under": [[0, 1, "60"], [2, 3, "13"]]}]}],
     ["So add 60 and 13. Write the total.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [13, "13", "g"]], "top": "?"}]}]
    ]
-  }
+  },
+  "fill": ["73"]
  },
  "youdo-1": {
   "goal": "We find: QR 49 + QR 79. We round and adjust.",
@@ -343,7 +348,8 @@
     ["Add the easy prices: 50 + 80 = 130. This is QR 2 too much.", {"k": "bar", "rows": [{"parts": [[50, "50", "o"], [80, "80", "g"]], "top": "130"}]}],
     ["So go back 2 from 130. Write the total price.", {"k": "line", "lo": 124, "hi": 132, "step": 1, "lab": [125, 130], "ask": [128], "pts": [[130]], "jumps": [[130, 128, "− 2"]]}]
    ]
-  }
+  },
+  "fill": ["128"]
  },
  "youdo-2": {
   "goal": "We decide: is each strategy correct?",
@@ -373,7 +379,8 @@
     ["34 − 29. Add 1 to both numbers: 35 and 30. Compare the 2 gaps.", {"k": "line", "lo": 28, "hi": 36, "step": 1, "pts": [[29], [34], [30, null, "b"], [35, null, "b"]], "jumps": [[29, 34, "5"], [30, 35, "5", "b"]]}],
     ["So circle True or False for each strategy.", {"k": "tab", "head": ["Strategy", "True or False"], "rows": [["99 × 5 = 500 − 5", "?"], ["39 + 13 = 40 + 13 + 1", "?"], ["34 − 29 = 35 − 30", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-7": {
   "goal": "We decide: is 29 × 59 more or less than 1,800?",
@@ -403,7 +410,8 @@
     ["Draw 29 × 59 inside it. The red lines are 1 in from the edge. Does it fill all of the 1,800?", {"k": "shape", "shapes": [{"p": [[0, 0], [60, 0], [60, 30], [0, 30]], "sides": ["60", "", "", "30"], "c": "o", "cut": [[59, 0, 59, 30], [0, 29, 60, 29]], "in": "29 × 59"}]}],
     ["So circle more or less. Say why.", {"k": "eq", "rows": ["29 × 59   ?   1,800"]}]
    ]
-  }
+  },
+  "fill": ["<"]
  },
  "ido-0": {
   "goal": "We find: 39 + 13, in 2 ways.",
@@ -436,7 +444,8 @@
     ["40 + 13 = 53. But 40 is 1 more than 39.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"]], "pts": [[39, "39", "o"]]}]],
     ["So jump back 1 from 53. Write the answer. Both ways give the same number.", [{"k": "own", "marks": [["ring", 8, 92, 372, 70]], "h": 150}, {"k": "line", "lo": 36, "hi": 56, "step": 1, "lab": [36, 40, 53], "jumps": [[40, 53, "+ 13"], [53, 52, "− 1"]], "pts": [[52, "?", "r"]]}]]
    ]
-  }
+  },
+  "fill": ["52"]
  },
  "ido-1": {
   "goal": "We find: 34 − 29.",
@@ -467,7 +476,8 @@
     ["34 + 1 = 35 and 29 + 1 = 30. The 2 dots move 1 step. The jump stays the same.", [{"k": "eq", "rows": ["34 + 1 = 35", "29 + 1 = 30"]}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]],
     ["So write 35 − 30. It is the same as 34 − 29.", [{"k": "own", "marks": [["ring", 127, 50, 102, 34]], "h": 110}, {"k": "line", "lo": 20, "hi": 40, "step": 10, "jumps": [[30, 35, "?"]], "pts": [[30, "30", "b"], [35, "35", "r"]]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "ido-2": {
   "goal": "We find: 36 × 5.",
@@ -498,7 +508,8 @@
     ["5 × 2 = 10. Now it is 18 × 10. No part is lost.", [{"k": "own", "marks": [["ring", 112, 50, 106, 34]], "h": 110}, {"k": "area", "w": [18], "h": [10], "cells": [["18 × 10"]]}]],
     ["So find 18 × 10. Each digit moves 1 place to the left. Write the answer.", [{"k": "own", "marks": [["ring", 112, 50, 106, 34]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["18", "???"], "move": [0, 1]}]]
    ]
-  }
+  },
+  "fill": ["0", "8", "1"]
  },
  "youdo-4": {
   "goal": "We decide: which is the best estimate of 720 − 290?",
@@ -564,7 +575,8 @@
     ["Yes. It stays 45,000. Now we have 4 round prices.", [{"k": "own", "marks": [], "h": 165}, {"k": "cards", "items": [["QR 3,000", "Bike"], ["QR 20,000", "Boat"], ["QR 25,000", "Car"], ["QR 45,000", "Truck"]], "w": 2}]],
     ["So add the 4 round prices. Write the total.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "QR ?", "parts": [[3000, "", "o"], [20000, "20,000", "g"], [25000, "25,000", "b"], [45000, "45,000", "p"]], "under": [[0, 0, "3,000"]]}]}]]
    ]
-  }
+  },
+  "fill": ["93,000"]
  },
  "exit-0": {
   "goal": "We find: 57 + 35 in our head.",

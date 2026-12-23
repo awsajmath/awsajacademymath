@@ -358,7 +358,8 @@
     ["Put the 3 planks end to end. The total is A + B + C.", {"k": "bar", "rows": [{"top": "total: ?", "parts": [[0.56, "A 0.56 m", "p"], [1.12, "B 1.12 m", "o"], [0.975, "C ?", "g"]]}]}],
     ["So write the length of C. Then add the 3 lengths and write the total.", {"k": "eq", "rows": ["C = 1.12 − 0.145 = ?", "0.56 + 1.12 + C = ?"]}]
    ]
-  }
+  },
+  "fill": ["0.975", "2.655"]
  },
  "youdo-5": {
   "goal": "We decide: is 11.84 − 5.3 = 11.31 correct?",
@@ -392,6 +393,7 @@
     ["12 − 5 = 7. Is Nouf's 11.31 near 7?", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[7, "7", "g"], [11.31, "11.31", "o"]]}],
     ["So subtract each column. Write the answer. Circle Yes or No.", [{"k": "col", "op": "−", "rows": ["11.84", "5.30"], "ans": "?"}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["6.54"]
  }
 }

@@ -384,7 +384,8 @@
     ["So write how many meters the tree went down. Then write your reason.", [{"k": "own", "marks": [["arrow", 254.32, 60.71800000000002, 312.88, 155.002, "r"]], "h": 210}, {"k": "bar", "rows": [{"lab": "year 3", "parts": [[13, "13 m", "g"]]}, {"lab": "year 4", "parts": [[7, "7 m", "o"], [6, "?", "w", "d"]]}]}]]
    ]
   },
-  "note": "Other good reasons are correct, for example: a person cut the top."
+  "note": "Other good reasons are correct, for example: a person cut the top.",
+  "fill": ["6 m"]
  },
  "youdo-2": {
   "goal": "We find: the hottest time.",
@@ -445,7 +446,8 @@
     ["Sentence 3: 7 m in year 4. Find year 4. Go up, then across. Read the height.", [{"k": "own", "marks": [["ring", 374.88, 248, 36, 34], ["arrow", 392.88, 236, 392.88, 145.99, "o"], ["arrow", 383.88, 136.99, 118.2, 136.99, "o"]]}, {"k": "cards", "items": [["In year 4 the tree is 7 m.", "True or False?"]]}]],
     ["So circle True or False for each sentence.", [{"k": "own", "h": 230}, {"k": "cards", "items": [["13 m in year 3", "True or False?"], ["always taller", "True or False?"], ["7 m in year 4", "True or False?"]], "w": 3}]]
    ]
-  }
+  },
+  "fill": [": True", ": False", ": True"]
  },
  "youdo-5": {
   "goal": "We find: all the times when it was 25 °C.",

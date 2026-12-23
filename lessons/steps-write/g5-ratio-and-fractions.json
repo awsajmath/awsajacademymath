@@ -232,7 +232,8 @@
     ["Draw 1/2 on a bar of the same length. Compare the red parts.", {"k": "bar", "rows": [{"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}]}],
     ["So circle True or False. Write how many parts are in the whole to explain.", [{"k": "bar", "rows": [{"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}]}, {"k": "eq", "rows": ["first part = [1/?]"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-2": {
   "goal": "We decide: is Laith right?",
@@ -262,7 +263,8 @@
     ["Count all the parts in the 1 : 2 bar. The 2 is only the blue parts, not the whole.", {"k": "bar", "rows": [{"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}, {"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "whole: ? parts"]]}]}],
     ["So compare the red parts. Circle True or False.", {"k": "bar", "rows": [{"lab": "1/2", "parts": [[1.5, "", "r"], [1.5, "", "w"]]}, {"lab": "1 : 2", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"]], "under": [[0, 2, "whole: ? parts"]]}]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "youdo-5": {
   "goal": "We find: all the true sentences for 3 : 5.",
@@ -323,6 +325,12 @@
     ["Draw 1 : 2 : 3. The last part is green. Draw 3/5 under it. Compare the lengths.", {"k": "bar", "rows": [{"lab": "1 : 2 : 3", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "3/5", "parts": [[1.2, "", "w"], [1.2, "", "w"], [1.2, "", "y"], [1.2, "", "y"], [1.2, "", "y"]]}]}],
     ["Count all the parts in 1 : 2 : 3. They all belong to the whole.", {"k": "bar", "rows": [{"top": "whole: 1 + 2 + 3 parts", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "under": [[0, 0, "1"], [1, 2, "2"], [3, 5, "3"]]}]}],
     ["So circle True or False for each sentence.", {"k": "eq", "rows": ["2 : 3    first part 2/5", "1 : 1    each part 1/2", "1 : 2 : 3    last part 3/5"], "size": 30}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"lab": "2 : 3", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "2/5", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]},
+    {"k": "bar", "rows": [{"lab": "1 : 1", "parts": [[1, "", "r"], [1, "", "b"]]}, {"lab": "1/2", "parts": [[1, "", "y"], [1, "", "w"]]}]},
+    {"k": "bar", "rows": [{"lab": "1 : 2 : 3", "parts": [[1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "3/5", "parts": [[1.2, "", "w"], [1.2, "", "w"], [1.2, "", "y"], [1.2, "", "y"], [1.2, "", "y"]]}]},
+    {"k": "tab", "head": ["ratio", "card says", "we found", "answer"], "rows": [["2 : 3", "first: 2/5", "2/5", "True"], ["1 : 1", "each: 1/2", "1/2", "True"], ["1 : 2 : 3", "last: 3/5", "3/6", "False"]]}
    ]
   }
  },
@@ -355,7 +363,8 @@
     ["The whole bar is 400 ml. Share 400 into equal parts: 400 ÷ 4.", {"k": "bar", "rows": [{"parts": [[1, "?", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "400 ml", "under": [[0, 0, "juice"], [1, 3, "water"]]}]}],
     ["So write the fraction that is juice. Then write how many ml are in the juice part.", [{"k": "bar", "rows": [{"parts": [[1, "?", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "400 ml", "under": [[0, 0, "juice"], [1, 3, "water"]]}]}, {"k": "eq", "rows": ["juice = [1/?] of the drink"]}]]
    ]
-  }
+  },
+  "fill": ["100", "100", "100", "100", "4"]
  },
  "pre-0": {
   "goal": "We find: the fraction that is shaded.",
@@ -378,7 +387,8 @@
     ["There are 4 equal parts. Write 4 under the line. Now look at the blue parts.", [{"k": "own", "marks": [["path", "M6,6 H198 V70 H6 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["shaded = ?/4"]}]],
     ["So count the blue parts. Write that number over 4. Circle the fraction.", [{"k": "own", "marks": [["path", "M6,6 H198 V70 H6 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["shaded = ?/4"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "pre-1": {
   "goal": "We find: the ratio of red to blue.",
@@ -401,7 +411,8 @@
     ["2 circles are red. Write 2 first. Now look at the blue row.", [{"k": "own", "marks": [["path", "M2,60 H270 V112 H2 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["red : blue = 2 : ?"]}]],
     ["So count the blue circles. Write that number after the 2.", [{"k": "own", "marks": [["path", "M2,60 H270 V112 H2 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["red : blue = 2 : ?"]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "ido-1": {
   "goal": "We decide: is blue 1/2 of the bar?",
@@ -432,7 +443,8 @@
     ["Now look at the blue part. How many of the 3 parts are blue?", {"k": "own", "marks": [["fill", 120, 2, 170, 30, "w"], ["t", 201, 18, "the whole = 3 parts", "n", 24], ["path", "M6,46 H136 V176 H6 Z", "r"]]}],
     ["So choose yes or no. Then write the fraction that is blue.", [{"k": "own", "marks": [["fill", 120, 2, 170, 30, "w"], ["t", 201, 18, "the whole = 3 parts", "n", 24], ["path", "M6,46 H136 V176 H6 Z", "r"]], "h": 160}, {"k": "cards", "items": ["Yes", "No", "blue = ?/3"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "wedo-0": {
   "goal": "We find: the fraction that is green.",
@@ -463,7 +475,8 @@
     ["2 circles are green. Color 2 parts green. The other 3 parts are purple.", [{"k": "own", "marks": [["path", "M3,3 H133 V65 H3 Z", "r"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "g"], [1, " ", "g"], [1, " ", "p"], [1, " ", "p"], [1, " ", "p"]], "top": "the whole: 5"}]}]],
     ["So write the green parts over all the parts.", [{"k": "own", "marks": [["path", "M3,3 H133 V65 H3 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["green = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "5"]
  },
  "wedo-3": {
   "goal": "We find: the ratio of blue to white.",
@@ -525,7 +538,8 @@
     ["1 + 3 = 4. The whole is 4 parts. Which part is red?", [{"k": "own", "marks": [["path", "M2,2 H70 V70 H2 Z", "n"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "r"], [1, " ", "y"], [1, " ", "y"], [1, " ", "y"]], "top": "4 parts"}]}]],
     ["So write the ratio. Then write the red part over the whole.", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["red : yellow = ? : ?", "red = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["1", "3", "1", "4"]
  },
  "youdo-1": {
   "goal": "We find: the fraction that is blue.",
@@ -554,6 +568,7 @@
     ["3 + 2 = 5. The whole is 5 parts. How many of them are blue?", [{"k": "own", "marks": [["path", "M130,6 H310 V66 H130 Z", "r"]], "h": 160}, {"k": "bar", "rows": [{"parts": [[1, " ", "b"], [1, " ", "b"], [1, " ", "b"], [1, " ", "o"], [1, " ", "o"]], "top": "5 parts", "under": [[0, 2, "blue"]]}]}]],
     ["So write the blue parts over all the parts.", [{"k": "own", "marks": [["path", "M130,6 H310 V66 H130 Z", "r"]], "h": 160}, {"k": "eq", "rows": ["blue = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "5"]
  }
 }

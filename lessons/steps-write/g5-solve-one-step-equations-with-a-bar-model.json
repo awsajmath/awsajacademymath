@@ -389,7 +389,8 @@
     ["Now go back from 12 to 3. What do you do with the 4 groups?", [{"k": "mach", "in": "3", "ops": ["× 4"], "out": "12", "back": ["?"]}, {"k": "grp", "n": 4, "each": 3}]],
     ["So try each card on 12. Circle the one that takes you back to 3.", [{"k": "mach", "in": "3", "ops": ["× 4"], "out": "12", "back": ["?"]}, {"k": "cards", "items": ["÷ 4", "− 4", "+ 4"]}]]
    ]
-  }
+  },
+  "fill": ["÷ 4"]
  },
  "youdo-8": {
   "goal": "We decide: is Luay right that n = 16?",
@@ -419,6 +420,12 @@
     ["16 + 6 = 22. The whole must be 10. Look at the 2 bars. Do they match?", [{"k": "own", "marks": [["fill", 12, 110, 244, 80, "w"], ["fill", 12, 110, 244, 80, "o"], ["t", 134, 150, "16", "r", 44]], "h": 140}, {"k": "bar", "rows": [{"lab": "Luay", "parts": [[16, "16", "r"], [6, "6", "b"]], "top": "22"}, {"lab": "whole", "parts": [[10, "10", "n"]]}]}]],
     ["Now find n. Take the part 6 away from the whole. 10 − 6 = ?", [{"k": "own", "marks": [["x", 258, 108, 372, 84]], "h": 150}, {"k": "eq", "rows": ["n = 10 − 6 = ?"]}]],
     ["So circle True or False. Then write n, and check: n + 6 = 10.", [{"k": "own", "marks": [["ring", 12, 110, 244, 80]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["fill", 12, 110, 244, 80, "w"], ["fill", 12, 110, 244, 80, "o"], ["t", 134, 150, "16", "r", 44]], "h": 140}, {"k": "bar", "rows": [{"lab": "Luay", "parts": [[16, "16", "r"], [6, "6", "b"]], "top": "?"}, {"lab": "whole", "parts": [[10, "10", "n"]]}]}],
+    [{"k": "own", "marks": [["fill", 12, 110, 244, 80, "w"], ["fill", 12, 110, 244, 80, "o"], ["t", 134, 150, "16", "r", 44]], "h": 140}, {"k": "bar", "rows": [{"lab": "Luay", "parts": [[16, "16", "r"], [6, "6", "b"]], "top": "22"}, {"lab": "whole", "parts": [[10, "10", "n"]]}]}],
+    [{"k": "own", "marks": [["x", 258, 108, 372, 84]], "h": 150}, {"k": "eq", "rows": ["n = 10 − 6 = ?"]}],
+    [{"k": "own", "marks": [["fill", 16, 114, 236, 72, "w"], ["fill", 16, 114, 236, 72, "o"], ["t", 134, 150, "4", "b", 44]], "h": 170}, {"k": "gk", "p": [["eq", "10 − 6 = {b:4}    {b:4} + 6 = 10", 32]]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  }

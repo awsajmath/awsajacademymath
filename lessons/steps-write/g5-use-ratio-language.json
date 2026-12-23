@@ -182,7 +182,8 @@
     ["Tear off the 3 corners. Put them side by side. They fit on a straight line.", {"k": "angle", "parts": [[60, "a", "o"], [70, "c", "g"], [50, "b", "p"]], "turn": 180}],
     ["So write how many degrees a straight line is.", [{"k": "angle", "parts": [[60, "a", "o"], [70, "c", "g"], [50, "b", "p"]], "turn": 180}, {"k": "eq", "rows": ["a + b + c = ?"]}]]
    ]
-  }
+  },
+  "fill": ["180"]
  },
  "youdo-5": {
   "goal": "We decide: are there 2 purple for every 1 green?",
@@ -213,7 +214,8 @@
     ["Look at 1 part of each bar. Compare it with what Dhiyab says.", {"k": "bar", "rows": [{"lab": "purple", "parts": [[2, "2", "p"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "green", "parts": [[1, "1", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
     ["So circle True or False.", {"k": "tab", "head": ["", "True or false?"], "rows": [["For every 1 green, there are 2 purple.", "?"]]}]
    ]
-  }
+  },
+  "fill": [null, "True"]
  },
  "youdo-7": {
   "goal": "We find: the simplest “for every” sentence.",
@@ -243,7 +245,8 @@
     ["Cut each bar into 6 equal parts: 18 ÷ 6 and 12 ÷ 6.", {"k": "bar", "rows": [{"lab": "boys", "parts": [[3, "?", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"]], "top": "18"}, {"lab": "girls", "parts": [[2, "?", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"]], "top": "12"}]}],
     ["So write how many boys and girls are in 1 part.", {"k": "eq", "rows": ["For every ? boys, there are ? girls."]}]
    ]
-  }
+  },
+  "fill": ["3", "2"]
  },
  "pre-1": {
   "goal": "We find: how many groups of 3.",
@@ -266,7 +269,8 @@
     ["Touch each ring. Count the groups, not the dots: 1, 2 ...", {"k": "own", "marks": [["path", "M204,6 h124 q16,0 16,16 v28 q0,16 -16,16 h-124 q-16,0 -16,-16 v-28 q0,-16 16,-16 z", "r"], ["t", 84, 75, "1", "r", 30], ["t", 266, 75, "2", "r", 30]], "crop": [-4, -4, 358, 184]}],
     ["So write how many groups of 3 there are.", {"k": "own", "marks": [["t", 84, 75, "1", "r", 30], ["t", 266, 75, "2", "r", 30], ["t", 84, 164, "?", "r", 30], ["t", 266, 164, "?", "r", 30]], "crop": [-4, -4, 358, 184]}]
    ]
-  }
+  },
+  "fill": ["3", "4"]
  },
  "ido-1": {
   "goal": "We find: how many orange there are for every 1 blue.",
@@ -298,7 +302,8 @@
     ["Look at the next ring. Count blue, then orange. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M180,6 h100 q16,0 16,16 v100 q0,16 -16,16 h-100 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-90, -4, 482, 306]}],
     ["So complete the sentence. Write blue first, then orange.", [{"k": "own", "marks": [["path", "M22,6 h100 q16,0 16,16 v100 q0,16 -16,16 h-100 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-90, -4, 482, 306], "h": 250}, {"k": "eq", "rows": ["every ? blue : ? orange"]}]]
    ]
-  }
+  },
+  "fill": ["1", "2"]
  },
  "wedo-0": {
   "goal": "We find: how many blue there are for every 2 red.",
@@ -330,7 +335,8 @@
     ["Look at the next ring. Count red, then blue. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M204,6 h124 q16,0 16,16 v76 q0,16 -16,16 h-124 q-16,0 -16,-16 v-76 q0,-16 16,-16 z", "r"]], "crop": [-4, -6, 540, 132]}],
     ["So complete the sentence. Write red first, then blue.", [{"k": "own", "marks": [["path", "M22,6 h124 q16,0 16,16 v76 q0,16 -16,16 h-124 q-16,0 -16,-16 v-76 q0,-16 16,-16 z", "r"]], "crop": [-4, -6, 540, 132], "h": 250}, {"k": "eq", "rows": ["every ? red : ? blue"]}]]
    ]
-  }
+  },
+  "fill": ["2", "3"]
  },
  "youdo-0": {
   "goal": "We find: how many yellow there are for every 1 red.",
@@ -362,7 +368,8 @@
     ["Look at the next ring. Count red, then yellow. Is it the same as the first ring?", {"k": "own", "marks": [["path", "M240,6 h160 q16,0 16,16 v100 q0,16 -16,16 h-160 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-4, -4, 648, 154]}],
     ["So complete the sentence. Write red first, then yellow.", [{"k": "own", "marks": [["path", "M22,6 h160 q16,0 16,16 v100 q0,16 -16,16 h-160 q-16,0 -16,-16 v-100 q0,-16 16,-16 z", "r"]], "crop": [-4, -4, 648, 154], "h": 250}, {"k": "eq", "rows": ["every ? red : ? yellow"]}]]
    ]
-  }
+  },
+  "fill": ["1", "3"]
  },
  "wedo-1": {
   "goal": "We find: how many birds go with 2 horses and 3 horses.",
@@ -395,7 +402,8 @@
     ["Do the same each time: 1 more horse, 4 more birds.", {"k": "own", "marks": [["path", "M275.4,8 Q335.95,-30 396.5,8", "o"], ["t", 335.95, -28, "+ 1", "r", 22], ["path", "M275.4,206 Q335.95,240 396.5,206", "o"], ["t", 335.95, 246, "+ 4", "r", 22], ["path", "M396.5,8 Q457.1,-30 517.7,8", "o"], ["t", 457.1, -28, "+ 1", "r", 22], ["path", "M396.5,206 Q457.1,240 517.7,206", "o"], ["t", 457.1, 246, "+ 4", "r", 22]], "crop": [0, -44, 560, 312]}],
     ["So write the missing numbers of birds, one box at a time.", {"k": "own", "marks": [["t", 396.5, 179, "?", "r", 28], ["t", 517.7, 179, "?", "r", 28]], "crop": [0, -44, 560, 312]}]
    ]
-  }
+  },
+  "fill": ["8", "12"]
  },
  "youdo-4": {
   "goal": "We find: how many green go with 2, 3 and 4 red.",
@@ -430,7 +438,8 @@
     ["Do the same each time: 1 more red, 3 more green.", {"k": "own", "marks": [["path", "M230.8,8 Q278.65,-30 326.5,8", "o"], ["t", 278.65, -28, "+ 1", "r", 22], ["path", "M230.8,206 Q278.65,240 326.5,206", "o"], ["t", 278.65, 246, "+ 3", "r", 22], ["path", "M326.5,8 Q374.3,-30 422.1,8", "o"], ["t", 374.3, -28, "+ 1", "r", 22], ["path", "M326.5,206 Q374.3,240 422.1,206", "o"], ["t", 374.3, 246, "+ 3", "r", 22], ["path", "M422.1,8 Q469.90000000000003,-30 517.7,8", "o"], ["t", 469.90000000000003, -28, "+ 1", "r", 22], ["path", "M422.1,206 Q469.90000000000003,240 517.7,206", "o"], ["t", 469.90000000000003, 246, "+ 3", "r", 22]], "crop": [0, -44, 560, 312]}],
     ["So write the missing numbers of green, one box at a time.", {"k": "own", "marks": [["t", 326.5, 179, "?", "r", 28], ["t", 422.1, 179, "?", "r", 28], ["t", 517.7, 179, "?", "r", 28]], "crop": [0, -44, 560, 312]}]
    ]
-  }
+  },
+  "fill": ["6", "9", "12"]
  },
  "wedo-2": {
   "goal": "We find: how many blue there are for every 1 red.",
@@ -463,7 +472,8 @@
     ["3 blue are left. Share them the same way. How many blue does each red have?", {"k": "own", "marks": [["line", 28, 52, 28, 64, "g"], ["line", 82, 52, 82, 64, "g"], ["line", 136, 52, 136, 64, "g"], ["path", "M166,62 H322 V110 H166 Z", "o"]], "crop": [-4, -6, 390, 126]}],
     ["So write the ratio sentence. Write red first, then blue.", [{"k": "own", "marks": [["line", 28, 52, 28, 64, "g"], ["line", 82, 52, 82, 64, "g"], ["line", 136, 52, 136, 64, "g"]], "crop": [-4, -6, 390, 126], "h": 170}, {"k": "eq", "rows": ["every ? red : ? blue"]}]]
    ]
-  }
+  },
+  "fill": ["1", "2"]
  },
  "wedo-3": {
   "goal": "We decide: which sentence matches the picture?",
@@ -526,7 +536,8 @@
     ["Sentence 2 says green first. Which row do you count first now?", [{"k": "own", "marks": [["path", "M3,65 H115 V119 H3 Z", "r"], ["t", 318, 30, "?", "b", 28], ["t", 144, 92, "?", "g", 28]], "crop": [-4, -6, 360, 136], "h": 220}, {"k": "eq", "rows": ["every ? green : ? blue"]}]],
     ["So write both sentences. Each number must match its color.", [{"k": "own", "marks": [["t", 318, 30, "?", "b", 28], ["t", 144, 92, "?", "g", 28]], "crop": [-4, -6, 360, 136], "h": 200}, {"k": "eq", "rows": ["every ? blue : ? green", "every ? green : ? blue"]}]]
    ]
-  }
+  },
+  "fill": ["5", "2", "5", "2", "2", "5"]
  },
  "youdo-3": {
   "goal": "We find: the ratio of purple to green in the smallest equal groups.",
@@ -557,6 +568,12 @@
     ["There are 5 groups. Share the 10 purple. First 1 purple for each group.", {"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["t", 330, 76, "5 groups", "r", 26]], "crop": [-4, -6, 470, 112]}],
     ["Purple bears are left. Share them the same way. 10 ÷ 5 = ?", [{"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["path", "M233,3 H459 V45 H233 Z", "r"]], "crop": [-4, -6, 470, 112], "h": 150}, {"k": "eq", "rows": ["10 ÷ 5 = ?"]}]],
     ["So look at 1 group. Write how many purple, then how many green.", [{"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["path", "M233,3 H459 V45 H233 Z", "r"]], "crop": [-4, -6, 470, 112], "h": 150}, {"k": "eq", "rows": ["every ? purple : ? green"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [], "crop": [-4, -6, 470, 112]},
+    {"k": "own", "marks": [["ring", 3, 53, 42, 42], ["ring", 49, 53, 42, 42], ["ring", 95, 53, 42, 42], ["ring", 141, 53, 42, 42], ["ring", 187, 53, 42, 42], ["t", 330, 76, "? groups", "r", 26]], "crop": [-4, -6, 470, 112]},
+    {"k": "own", "marks": [["line", 24, 43, 24, 55, "o"], ["line", 70, 43, 70, 55, "o"], ["line", 116, 43, 116, 55, "o"], ["line", 162, 43, 162, 55, "o"], ["line", 208, 43, 208, 55, "o"], ["t", 330, 76, "5 groups", "r", 26]], "crop": [-4, -6, 470, 112]},
+    {"k": "gk", "p": [["row", ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]], ["col", ["cu", [[2, "p"]], {"per": 2}], ["cu", [[1, "g"]], {"per": 2}]]], ["eq", "{p:10} ÷ 5 = {b:2}", 30], ["eq", "every {b:2} purple : {b:1} green", 32]]}
    ]
   }
  },
@@ -589,6 +606,7 @@
     ["Yes. Ring the last star and circles. Now look in 1 ring. Is every ring the same?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["So complete the sentence. Write the stars first, then the circles.", [{"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140], "h": 200}, {"k": "eq", "rows": ["every ? star : ? circles"]}]]
    ]
-  }
+  },
+  "fill": ["1", "2"]
  }
 }

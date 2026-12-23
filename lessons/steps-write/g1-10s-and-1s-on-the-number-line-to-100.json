@@ -154,7 +154,8 @@
     ["Jump 1 each time from the start to the arrow.", {"k": "own", "marks": [["path", "M34.0 72Q65.6 32 97.2 72", "r"], ["t", 65.6, 40, "+1", "r", 17], ["path", "M97.2 72Q128.8 32 160.4 72", "r"], ["t", 128.8, 40, "+1", "r", 17], ["path", "M160.4 72Q192.0 32 223.6 72", "r"], ["t", 192.0, 40, "+1", "r", 17]]}],
     ["So say Asma's mistake. Write the number at the arrow.", {"k": "own", "marks": [["path", "M34.0 72Q65.6 32 97.2 72", "r"], ["t", 65.6, 40, "+1", "r", 17], ["path", "M97.2 72Q128.8 32 160.4 72", "r"], ["t", 128.8, 40, "+1", "r", 17], ["path", "M160.4 72Q192.0 32 223.6 72", "r"], ["t", 192.0, 40, "+1", "r", 17], ["t", 223.6, 118, "?", "r", 28]]}]
    ]
-  }
+  },
+  "fill": ["31"]
  },
  "wedo-3": {
   "goal": "We find: the missing numbers.",
@@ -359,7 +360,8 @@
     ["Jump 1 each time from the start to the arrow.", {"k": "own", "marks": [["path", "M34.0 72Q65.6 32 97.2 72", "r"], ["t", 65.6, 40, "+1", "r", 17], ["path", "M97.2 72Q128.8 32 160.4 72", "r"], ["t", 128.8, 40, "+1", "r", 17], ["path", "M160.4 72Q192.0 32 223.6 72", "r"], ["t", 192.0, 40, "+1", "r", 17]]}],
     ["So circle Yes or No. Write the number at the arrow.", [{"k": "own", "marks": [["path", "M34.0 72Q65.6 32 97.2 72", "r"], ["t", 65.6, 40, "+1", "r", 17], ["path", "M97.2 72Q128.8 32 160.4 72", "r"], ["t", 128.8, 40, "+1", "r", 17], ["path", "M160.4 72Q192.0 32 223.6 72", "r"], ["t", 192.0, 40, "+1", "r", 17], ["t", 223.6, 118, "?", "r", 28]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["18"]
  },
  "youdo-9": {
   "goal": "We decide: where 80, 83 and 87 go on the number line.",
@@ -447,6 +449,7 @@
     ["Draw 59. Add 1 more. Now 10 ones make a new ten.", [{"k": "own", "marks": [["ring", 105, 5, 48, 46]], "h": 120}, {"k": "gk", "p": [["b10", 0, 5, 9, {"lab": "59 and 1 more", "a": [0, 0, 1]}]]}]],
     ["So write the number that comes after 59.", {"k": "own", "marks": [["ring", 155, 5, 48, 46]]}]
    ]
-  }
+  },
+  "box": ["60"]
  }
 }

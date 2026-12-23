@@ -317,7 +317,8 @@
     ["Now jump from 40 to 100. Count in tens. This is 60.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "open", "stops": ["34", "40", "100"], "at": [34, 40, 100], "jumps": [[0, 1, "+6"], [1, 2, "+60"]]}]],
     ["So add the 2 jumps. Write the other part in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "eq", "rows": ["6 + 60 = ?", "34 + ? = 100"]}]]
    ]
-  }
+  },
+  "fill": ["66", "66", "66"]
  },
  "youdo-1": {
   "goal": "We find: the number that goes with 28 to make 100.",
@@ -347,7 +348,8 @@
     ["The red dot is 28. Now jump from 30 to 100. This is 7 tens, 70.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "line", "lo": 20, "hi": 100, "step": 10, "jumps": [[28, 30, "+2"], [30, 100, "+70"]], "pts": [[28, "", "r"]]}]],
     ["So add the 2 jumps. Write the other part in the empty circle.", [{"k": "own", "marks": [["t", 118, 119, "?", "r", 32]], "h": 165}, {"k": "eq", "rows": ["2 + 70 = ?", "28 + ? = 100"]}]]
    ]
-  }
+  },
+  "fill": ["72", "72", "72"]
  },
  "wedo-2": {
   "goal": "We find: the number that goes with 19 to make 100.",
@@ -377,7 +379,8 @@
     ["Count in tens from 20 to 100. Each jump is 10.", [{"k": "own", "marks": [["t", 67, 42, "1", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "line", "lo": 20, "hi": 100, "step": 10, "jumps": [[20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}]],
     ["So write the big jump. Then add the 2 jumps to find the complement.", [{"k": "own", "marks": [["t", 67, 42, "1", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "eq", "rows": ["19 + ? = 100"]}]]
    ]
-  }
+  },
+  "fill": ["80", "81"]
  },
  "youdo-3": {
   "goal": "We find: the number that goes with 58 to make 100.",
@@ -407,7 +410,8 @@
     ["Count in tens from 60 to 100. Each jump is 10.", [{"k": "own", "marks": [["t", 94, 131, "60", "b", 26], ["t", 67, 42, "2", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "line", "lo": 60, "hi": 100, "step": 10, "jumps": [[60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"], [90, 100, "+10"]]}]],
     ["So write the big jump. Then add the 2 jumps to find the complement.", [{"k": "own", "marks": [["t", 94, 131, "60", "b", 26], ["t", 67, 42, "2", "b", 24], ["t", 337, 24, "?", "r", 22]]}, {"k": "eq", "rows": ["58 + ? = 100"]}]]
    ]
-  }
+  },
+  "fill": ["40", "42"]
  },
  "wedo-3": {
   "goal": "We find: how many more dirhams Noor needs to have 100.",
@@ -468,7 +472,8 @@
     ["Now jump from 50 to 100. This is 5 tens, 50.", [{"k": "own", "h": 130}, {"k": "open", "stops": ["41", "50", "100"], "at": [41, 50, 100], "jumps": [[0, 1, "+9"], [1, 2, "+50"]]}]],
     ["So add the 2 jumps. Write the other part.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["9 + 50 = ?", "41 + ? = 100"]}]]
    ]
-  }
+  },
+  "fill": ["59", "59", "59"]
  },
  "youdo-6": {
   "goal": "We find: the pairs that do not make 100.",

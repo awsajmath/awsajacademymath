@@ -318,7 +318,8 @@
     ["Jump 1 to 4. Keep jumping to 7. Count the jumps.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[3, "", "r"], [7, "", "b"]], "jumps": [[3, 4, "1"]]}]],
     ["So write the other part.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 26]], "h": 170}, {"k": "eq", "rows": ["3 + ? = 7"]}]]
    ]
-  }
+  },
+  "fill": ["4", "4"]
  },
  "youdo-3": {
   "goal": "We decide: is Amna right that the missing number is 20?",
