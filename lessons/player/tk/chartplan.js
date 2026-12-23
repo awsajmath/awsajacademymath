@@ -25,7 +25,7 @@
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
 
   /* ---------------- reading the problem */
-  const clean = t => String(t || '').replace(/[’‘]/g, "'").replace(/[□_]+/g, ' ? ').replace(/−|–/g, '-').replace(/-{2,}/g, ' ; ').replace(/\s+/g, ' ').trim();
+  const clean = t => String(t || '').replace(/[’‘]/g, "'").replace(/[□_]+/g, ' ? ').replace(/−|–/g, '-').replace(/-{2,}/g, ' ; ').replace(/([a-z)])\.(?=\d)/gi, '$1. ').replace(/\s+/g, ' ').trim();
   function answerText(P) {
     if (typeof P.answer === 'string') return clean(P.answer);
     try { const el = TK.probEl(), a = el && el.querySelector('.answer'); return a ? clean(a.textContent).replace(/^Answer:\s*/i, '') : ''; } catch (e) { return ''; }
@@ -39,6 +39,7 @@
       // "10 × 4 = 10 × 8 =": two sums side by side, their boxes are not in the text. The number after = belongs to the next sum
       if (/^\s*[+×÷*-]/.test(end) && m[3] != null && m[4] != null) { out.push({ a: v(m[1]), op: m[2], b: v(m[3]), r: null }); re.lastIndex -= m[4].length; continue; }
       if (m[3] == null && /^\s*[+×÷*-]\s*\d+\s*=/.test(end)) { out.push({ a: v(m[1]), op: m[2], b: null, r: v(m[4]) }); re.lastIndex -= (m[4] || '').length; continue; }
+      if (m[3] == null && m[4] != null && /^\s*[×÷]\s*(?:=|\?|$)/.test(end)) { re.lastIndex -= m[4].length; continue; }
       if (/^\s*[+×÷*/-]\s*[\d?]/.test(end) || /^\.\d/.test(end) || /[+×÷*/-]\s*$/.test(before) || /(?<![a-z]\s*)=\s*$/i.test(before)) continue;
       const hasEq = m[0].includes('='); if (m[3] == null && !(hasEq && v(m[4]) != null)) continue;
       const s = { a: v(m[1]), op: m[2], b: v(m[3]), r: v(m[4]) }, n = [s.a, s.b, s.r].filter(x => x == null).length;
@@ -248,8 +249,8 @@
     const on = pr.filter(p => p[1] <= N), off = pr.filter(p => p[1] > N); if (!on.length || on.length > 4) return null;
     const one = k => { const mk = {}; on.slice(0, k).forEach(([a, b]) => { mk[`${a}_${b}`] = 'a'; }); return mk; }, segs = k => on.slice(0, k).reduce((o, [a, b]) => o.concat([{ c: b, to: a }, { r: a, to: b }]), []);
     const steps = [];
-    if (off.length) steps.push({ say: `Start with 1: ${off.map(([a, b]) => A(`${a} × ${b}`)).join(' ')}. ${off.some(p => p[0] > 1) ? 'These are' : 'It is'} past the edge of the chart.`, run: TS(() => { }) });
-    else steps.push({ say: `Look for ${Y(n)} on the chart.`, run: TS(() => { }), anim: null });
+    if (off.length) steps.push({ say: `Start with 1: ${off.map(([a, b]) => A(`${a} × ${b}`)).join(' ')}. ${off.some(p => p[0] > 1) ? 'These are' : 'It is'} past the edge of the chart.`, run: TS(() => { }), anim: ctx => readRows([off[off.length - 1][0]], N)(ctx) });
+    else steps.push({ say: `Look for ${Y(n)} on the chart.`, run: TS(() => { }), anim: find([1, 0], [0, 1]) });
     on.forEach(([a, b], i) => steps.push({ say: `Row ${a} and column ${b} meet at ${n}: ${A(`${a} × ${b}`)}.`, run: TS(S => { S.seg = segs(i + 1).slice(-2); S.mk = one(i + 1); }), anim: land([a, b]) }));
     const last = steps[steps.length - 1];
     last.say += `<br>${pr.length === 1 ? 'The pair is' : 'All the pairs:'} ${pr.map(([a, b]) => A(`${a} × ${b}`)).join(' ')}.` + E.end(`Each pair multiplies to ${n}.`, `${E.b(pr[pr.length - 1][0])} times ${E.b(pr[pr.length - 1][1])} is ${E.b(n)}.`);
@@ -286,13 +287,18 @@
     q.hop(P.filter(Boolean), { speed: Math.min(1, MS / (n * 1620)), r: 9, fill: '#e07a1f', show: P.map((_, i) => [hd[i], ch[i]].filter(Boolean)) });
   });
   const chipsIn = (vals, ring) => ctx => mo(ctx, (q, get, all) => { const els = vals.map(v => ctx.svg().querySelector(`[data-chip="${v}"]`)).filter(Boolean), gap = gapOf(els.length + 1, ring ? 600 : 420); q.appear(els, { gap }); });
-  function hundred(S0, P0) {
+  // a gold ring round squares with no chip on them yet (the numbers to look at)
+  const cellsIn = vals => ctx => mo(ctx, (q, get, all) => { const els = vals.map(v => ctx.svg().querySelector(`[data-v="${v}"] rect`)).filter(Boolean); q.ring(els, { gap: gapOf(els.length, 600), pad: 2, sw: 5 }); });
+  function ctxH(S0, P0) {
     const P = prob(P0), t = P.t, lo = S0.start, hi = S0.start + S0.rows * 10 - 1, on = v => isI(v) && v >= lo && v <= hi, rowOf = v => Math.floor((v - lo) / 10);
     const base = S => { S.jumps = []; S.sh = {}; S.mult = 0; };
     // the rows the step needs, big, and one row more on each side
     const crop = vals => S => { const a = Math.max(0, rowOf(Math.min(...vals)) - 1), b = Math.min(S0.rows - 1, rowOf(Math.max(...vals)) + 1); S.r0 = a; S.r1 = b; };
     const jump = (S, a, b) => { S.jumps.push([a, b]); S.col['j' + (S.jumps.length - 1)] = '#c2410c'; };
-    const X = { P, t, on, lo, hi, rowOf, base, crop, jump, S0 };
+    return { P, t, on, lo, hi, rowOf, base, crop, jump, S0 };
+  }
+  function hundred(S0, P0) {
+    const X = ctxH(S0, P0), { P, t } = X;
     if (/common multiples?/i.test(t)) return commonH(X);
     if (/\bprimes?\b/i.test(t)) return primes(X);
     const isM = /\bis (\d+) (?:a multiple of|divisible by) (\d+)|\bis (\d+) in the (\d+)(?:s| times[- ]table)/i.exec(t); if (isM) return isMult(X, +(isM[1] || isM[3]), +(isM[2] || isM[4]));
@@ -369,7 +375,7 @@
     if (m && P.at && !new RegExp('^\\W*' + w, 'i').test(P.at)) return null;
     const ds = ev ? '0, 2, 4, 6 or 8' : '1, 3, 5, 7 or 9', one = sorted(uniq(L.map(v => v % 10))), fit = crop(L), cols = Array.from({ length: S0.rows * 10 }, (_, i) => X.lo + i).filter(v => (v % 2 === 0) === ev && !L.includes(v)), shown = cols.filter(v => rowOf(v) <= rowOf(Math.max(...L)) + 1 && rowOf(v) >= rowOf(Math.min(...L)) - 1);
     return { kind: 'oddeven', eq: done => m ? `${E.g(L[0])}<span class="eq-op">is</span>${E.a(w, done)}` : `<span class="eq-op">${ev ? 'Even' : 'Odd'} numbers</span>`, steps: [
-      { say: m ? `Find ${Y(L[0])}. Look at the ones digit: ${Y(one[0])}.` : `Look at the ones digit of each number.`, run: S => { base(S); S.hid = []; fit(S); if (m) S.sh[L[0]] = C.y; }, anim: m ? chipsIn(L) : null },
+      { say: m ? `Find ${Y(L[0])}. Look at the ones digit: ${Y(one[0])}.` : `Look at the ones digit of each number.`, run: S => { base(S); S.hid = []; fit(S); if (m) S.sh[L[0]] = C.y; }, anim: m ? chipsIn(L) : cellsIn(L) },
       { say: `${ev ? 'Even' : 'Odd'} numbers end in ${ds}. They fill these columns.`, run: S => { shown.forEach(v => { S.sh[v] = C.m; }); }, anim: chipsIn(shown) },
       { say: (m ? `${L[0]} is ${A(w)}.` : `${ev ? 'Even' : 'Odd'}: ${sorted(L).map(A).join(' ')}.`) + E.end(ev ? 'Even numbers make pairs with none left over.' : 'Odd numbers make pairs with 1 left over.', `${E.b(L[0])} ends in ${E.b(L[0] % 10)}. It is ${w}.`), run: S => { L.forEach(v => { S.sh[v] = C.a; }); }, anim: chipsIn(sorted(L)) }] };
   }
@@ -453,18 +459,30 @@
     return null;
   }
   function seqH(X) {
-    const { t, on, base, crop, jump } = X; if (/true or false|how many|is (?:right|correct)\b|mistake|\bwill\b/i.test(t)) return null;
-    const Q = countOf(X); if (!Q || Q.L.length > 10 || ![...Q.L, ...Q.from].every(on)) return null;
+    const { t } = X; if (/true or false|how many|is (?:right|correct)\b|mistake|\bwill\b/i.test(t)) return null;
+    const Q = countOf(X); return Q ? seqPlan(X, Q) : null;
+  }
+  // the steps of a count: d each time, the numbers to find L, each from the number before it. 0 is just before the chart
+  function seqPlan(X, Q) {
+    const { on, base, crop, jump } = X, zero = v => v === 0 && !on(0);
+    if (!Q.L.length || Q.L.length > 12 || ![...Q.L, ...Q.from].every(v => on(v) || zero(v)) || !Q.L.some(on)) return null;
     const back = Q.d < 0, seen = new Set(Q.from.filter(v => !Q.L.includes(v)));
-    const { d, L, from } = Q, k = Math.abs(d), fit = crop(L.concat(from)), groups = []; const size = Math.ceil(L.length / 4);
+    const { d, L, from } = Q, k = Math.abs(d), fit = crop(L.concat(from, Q.given || []).filter(on)), groups = []; const size = Math.ceil(L.length / 4);
     for (let i = 0; i < L.length; i += size) groups.push([i, L.slice(i, i + size)]);
     const mw = d > 0 ? 'more' : 'less', ext = k === 10 ? ` Go 1 row ${d > 0 ? 'down' : 'up'}.` : k === 1 ? ` Go 1 square ${d > 0 ? 'on' : 'back'}.` : '';
-    const steps = [{ say: `Count ${back ? 'back ' : ''}in ${k}s. Start at ${Y(from[0])}. Each number is ${O(k)} ${mw}.${ext}`, run: S => { base(S); fit(S); S.sh[from[0]] = C.y; S.hid = uniq((S.hid || []).filter(v => seen.has(v) ? false : true).concat(L)); L.forEach(v => { S.rev['q' + v] = false; }); }, anim: chipsIn([from[0]]) }];
+    const steps = [{ say: Q.given ? `${Q.given.map(v => Y(v)).join(' ')}: each number is ${O(k)} ${mw}.${ext}` : `Count ${back ? 'back ' : ''}in ${k}s. Start at ${Y(from[0])}${zero(from[0]) ? ', just before the chart' : ''}. Each number is ${O(k)} ${mw}.${ext}`, run: S => { base(S); fit(S); (Q.given || [from[0]]).filter(on).forEach(v => { S.sh[v] = C.y; }); S.hid = uniq((S.hid || []).filter(v => seen.has(v) ? false : true).concat(L.filter(on))); L.forEach(v => { S.rev['q' + v] = false; }); }, anim: Q.given || !zero(from[0]) ? chipsIn(Q.given || [from[0]]) : cellsIn([X.lo]) }];
     groups.forEach(([i0, g], gi) => { const last = gi === groups.length - 1;
-      steps.push({ say: g.map((v, i) => `${from[i0 + i]} and ${k} ${mw} is ${A(v)}.`).join('<br>') + (last ? E.end(`Every jump is the same: ${k} ${mw}.`, `${E.b(k)} ${mw} than ${E.b(from[from.length - 1])} is ${E.b(L[L.length - 1])}.`) : ''),
-        run: S => { g.forEach((v, i) => { const f = from[i0 + i]; if (!S.sh[f]) S.sh[f] = C.y; jump(S, f, v); S.sh[v] = C.a; S.rev['q' + v] = true; }); }, anim: hopsH(g.map((_, i) => i0 + i), g) }); });
+      steps.push({ say: g.map((v, i) => `${from[i0 + i]} and ${k} ${mw} is ${A(v)}.`).join('<br>') + (last && Q.note ? '<br>' + Q.note : '') + (last ? E.end(`Every jump is the same: ${k} ${mw}.`, `${E.b(k)} ${mw} than ${E.b(from[from.length - 1])} is ${E.b(L[L.length - 1])}.`) : ''),
+        run: S => { g.forEach((v, i) => { const f = from[i0 + i]; if (on(f) && !S.sh[f]) S.sh[f] = C.y; if (on(f) && on(v)) jump(S, f, v); if (on(v)) { S.sh[v] = C.a; S.rev['q' + v] = true; } }); },
+        anim: L.concat(from).every(on) ? hopsH(g.map((_, i) => i0 + i), g) : chipsIn(g.filter(on)) }); });
     return { kind: 'seq', eq: done => `<span class="eq-op">Count ${back ? 'back ' : ''}in</span>${E.g(k + 's')}`, steps };
   }
 
-  window.AwsajChart = { times, hundred, sums, asked, prob };
+  // the kinds added on 22 Dec live in tk/chartplan2.js: it is asked when no plan here fits the problem. K: what it builds with
+  // 7 × 5 ? 5 × 8 <>=: one side worked out is not the answer, so only the compare plan (chartplan2.js) may answer it
+  const twoSides = P => /\d+ × \d+ \?? ?\d+ × \d+ ?[<>=]{2,3}\s*$/.test(clean(P.text || ''));
+  const K = { ctxH, E, Y, O, PU, A, EQL, MS, isI, uniq, sorted, list, read, mults, isPrime, gcd, clean, has, prob, sums, asked, calc, mo, count, cellR, readCol, readRows, find, land, TS, clearT, C, hopsH, chipsIn, fact, chain, pairs, inCol, moreLess, addSub, isMult, place, bigger, seqPlan, wordNum, two };
+  const API = window.AwsajChart = { K, more: {}, sums, asked, prob,
+    times: (S0, P) => (API.more.timesFirst ? API.more.timesFirst(S0, P) : null) || (twoSides(P) ? null : times(S0, P)) || (API.more.times ? API.more.times(S0, P) : null),
+    hundred: (S0, P) => hundred(S0, P) || (API.more.hundred ? API.more.hundred(S0, P) : null) };
 })();
