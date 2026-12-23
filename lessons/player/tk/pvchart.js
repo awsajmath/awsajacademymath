@@ -101,6 +101,165 @@
   const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, EQOP = '<span class="eq-op">=</span>';
   const near = (a, b) => Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a));
   const plural = p => INFO(p)[5] + 's', nmN = (p, n) => n === 1 ? INFO(p)[5] : plural(p);
+  // the choice keys keep room for a long word ("hundreds") in a narrow side panel (the frame's keys may shrink to 0)
+  if (!document.getElementById('hd-room')) { const e = document.createElement('style'); e.id = 'hd-room'; e.textContent = '.wyt .tr-pad.tr-pick button { min-width: max-content; padding: 0 8px; }'; document.head.appendChild(e); }
+  /* ================================================================ Try it with the hands (23 Dec): the moves the place
+     value tools share. The student adds pieces (tap a dashed box with +; tap a piece to take it off), exchanges 10 for 1
+     (tap the 10), breaks 1 into 10 (tap the 1), takes pieces away (tap them; tap again to put one back) or slides digits.
+     s.tm holds the move while it is open; in it only its own touch places work (the tool's taps and drags are off).
+       HAND.counts(steps, S0, A, o) gives each step that adds, exchanges, breaks or takes away a step.try, worked out from the
+         picture before and after it. At most 2 moves a problem; the other steps keep their box (HAND.ask)
+         A: { keys(S) (null: no pieces in this picture), n(S, key), set(S, key, n), row(key), p(key) (the place), key(row, p) }
+         o: { ones: 'counters', given: the number to make in step 1 (as said to the class) or null, two: the picture has 2 rows }
+       HAND.paint(ctx, A2): the touch places on the picture; A2: { plus(key), piece(key, i) } -> [x, y, w, h]
+       HAND.ask(say): the step's words with the number to count as a box, for a step that only tells */
+  const HAND = TK.hand = {
+    MAX: 14,
+    on: ctx => !!(ctx.tr && ctx.tr.move && !ctx.tr.done && ctx.s.tm),
+    // targets: { b: [x, y, w, h], k: 'plus' | 'ring' | 'hit' | 'left' | 'right', l: label, f: what a tap does }; drag: { down, move, up } (points in drawing units)
+    show(ctx, T, drag) {
+      const box = ctx.v.box, svg = box.querySelector('svg'); if (!svg) return; HAND.wire(ctx); ctx._hand = T; ctx._handDrag = drag || null;
+      const m = svg.getScreenCTM(), k = m ? m.a : 1, min = 50 / (k || 1), g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'hd-layer');
+      g.innerHTML = T.map((t, i) => {
+        let [x, y, w, h] = t.b; if (w < min) { x -= (min - w) / 2; w = min; } if (h < min && t.k !== 'hit') { y -= (min - h) / 2; h = min; }
+        const r = Math.min(16 / k, w / 4, h / 4), cx = x + w / 2, cy = y + h / 2, a = Math.min(w, h, 60 / k) * 0.27, st = `fill:none;stroke:var(--dm-blue,#1857b8);stroke-width:${5 / k};stroke-linecap:round;stroke-linejoin:round`;
+        const ar = t.k === 'left' ? -1 : t.k === 'right' ? 1 : 0;
+        return `<g data-hd="${i}" ${t.k === 'hit' ? '' : 'tabindex="0" role="button"'} aria-label="${esc(t.l || '')}" style="cursor:pointer;outline-offset:3px"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" style="${t.k === 'hit' ? 'fill:transparent;stroke:none' : `fill:rgba(24,87,184,${t.k === 'ring' ? 0 : 0.13});stroke:var(--dm-blue,#1857b8);stroke-width:${3 / k};stroke-dasharray:${9 / k} ${6 / k}`}"/>` +
+          (t.k === 'plus' || t.k === 'minus' ? `<path d="M${cx - a} ${cy}H${cx + a}${t.k === 'plus' ? `M${cx} ${cy - a}V${cy + a}` : ''}" style="${st}"/>` : ar ? `<path d="M${cx - ar * a * 1.6} ${cy}H${cx + ar * a * 1.6}M${cx + ar * a * 0.6} ${cy - a}L${cx + ar * a * 1.6} ${cy}L${cx + ar * a * 0.6} ${cy + a}" style="${st}"/>` : '') + '</g>';
+      }).join('');
+      svg.appendChild(g);
+      // the card under the picture settles after the picture is drawn: if the picture changed size, the touch places are drawn again (never under 50 px)
+      [40, 140, 350].forEach(t => setTimeout(() => { if (!g.isConnected || ctx._hand !== T) return; const q = svg.getScreenCTM(); if (q && Math.abs(q.a / k - 1) > 0.02) { g.remove(); HAND.show(ctx, T, drag); } }, t));
+      if (ctx._handF != null) { const e = g.querySelector(`[data-hd="${ctx._handF}"]`); ctx._handF = null; if (e && e.focus) try { e.focus({ preventScroll: true }); } catch (x) { /* */ } }
+    },
+    // a white veil and an orange cross on a piece that is taken away
+    gone: (b, k) => `<g pointer-events="none"><rect x="${b[0] - 2}" y="${b[1] - 2}" width="${b[2] + 4}" height="${b[3] + 4}" style="fill:var(--win,#fff);opacity:.68"/><path d="M${b[0]} ${b[1]}L${b[0] + b[2]} ${b[1] + b[3]}M${b[0] + b[2]} ${b[1]}L${b[0]} ${b[1] + b[3]}" style="stroke:#d2600f;stroke-width:${3.5 / (k || 1)};stroke-linecap:round"/></g>`,
+    wire(ctx) {
+      const box = ctx.v.box; if (box._hand) return; box._hand = true;
+      const on = () => HAND.on(ctx), pt0 = e => { const s = ctx.svg(), m = s && s.getScreenCTM(); if (!m) return [0, 0]; const q = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()); return [q.x, q.y]; };
+      const run = el => { const t = ctx._hand && ctx._hand[+el.dataset.hd]; if (t && t.f) ctx.act(t.f); };
+      let live = null;
+      ['pointerdown', 'pointermove', 'pointerup', 'pointercancel', 'click', 'dblclick', 'keydown'].forEach(n => box.addEventListener(n, e => {
+        if (!on()) return;
+        if (n === 'keydown') { if (e.key !== 'Enter' && e.key !== ' ') return; const el = e.target.closest && e.target.closest('[data-hd]'); if (!el) return; e.preventDefault(); e.stopImmediatePropagation(); ctx._handF = el.dataset.hd; return run(el); }
+        e.stopImmediatePropagation(); const D = ctx._handDrag;
+        if (n === 'pointerdown') { if (D && D.down(pt0(e), e) !== false) { live = e.pointerId; e.preventDefault(); try { box.setPointerCapture(e.pointerId); } catch (x) { /* */ } } return; }
+        if (n === 'pointermove') { if (live === e.pointerId && D) D.move(pt0(e), e); return; }
+        if (n === 'pointerup' || n === 'pointercancel') { if (live === e.pointerId) { live = null; box._handUp = performance.now(); if (D) D.up(pt0(e), e); } return; }
+        if (n === 'click') { if (box._handUp && performance.now() - box._handUp < 60) return; const el = e.target.closest && e.target.closest('[data-hd]'); if (el) run(el); }
+      }, true));
+    },
+    text: h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; },
+    // the words of a step that only tells, with what the student can count (or say) as a box
+    ask(say) {
+      let h = String(say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''); const u = '(ones?|tens?|hundreds?|thousands?|ten thousands?|hundred thousands?|millions?|tenths?|hundredths?|thousandths?)', t = HAND.text(h.replace(/<br>/g, ' '));
+      const PL = w => { const all = ['thousands', 'hundreds', 'tens', 'ones', 'tenths', 'hundredths'], i = all.indexOf(w); return i < 0 ? null : (i < 1 ? all.slice(0, 3) : i > 3 ? all.slice(3) : all.slice(1, 4)).join('|') + ':' + w; };
+      { const m = h.match(/in the <span class="dm-a">([a-z]+)<\/span> place/), L = m && PL(m[1]); if (L && h.split('dm-a"').length === 2) return h.replace(m[0], `in the [[${L}]] place`); }
+      if (/dm-a"/.test(h) || /[+×÷=]|\d − \d/.test(t)) return null;
+      const N = d => `(?:<(?:span|b)[^>]*>)?${d}(?:</(?:span|b)>)?`, box = (re, f) => { const m = h.match(re); return m ? h.slice(0, m.index) + f(m) + h.slice(m.index + m[0].length) : null; };
+      let r; if ((r = t.match(/^(.*?)\b(Count[^:.]*): (\d[\d, …]*)\./)) && !/\d/.test(r[2])) {      // "Count the tens: 10, 20, 30."
+        const L = r[3].split(/, | … /).map(x => x.trim()).filter(Boolean), z = L.pop(); return `${esc(r[1])}${esc(r[2])}: ${L.length > (L[0] === '1' ? 2 : 3) ? L.slice(0, 2).join(', ') + ' … ' : L.length ? L.join(', ') + (r[3].includes('…') ? ' … ' : ', ') : ''}[[${z}]].`; }
+      if (/^No [a-z ]+\.\s*Write 0\. /.test(t)) return h.replace('Write 0', 'Write [[0]]');
+      if (/ is \d+\. \S|So we have/.test(t)) return null;
+      // "The 5 is in the tens place. 5 tens." / "Find the 7. It is in the tens place."
+      if ((r = t.match(new RegExp(`(?:The \\d is|It is|^\\d) in the ${u} place`)))) { const w = r[1], L = PL(w); if (!L) return null;
+        return h.replace(new RegExp(`(in the )${w}( place)`), `$1[[${L}]]$2`).replace(new RegExp(`(\\.|<br>)\\s*(?:That is )?${N('\\d')} ${u}\\.?\\s*$`), '.').replace(/\.\.$/, '.'); }
+      // "4 tens and 6 tens. 6 tens is more."
+      if (new RegExp(`\\d+ ${u} is (more|less|the most|the least)`).test(t)) return h.replace(new RegExp(`${N('(\\d+)')} (${u} is (?:more|less|the most|the least))`), '[[$1]] $2');
+      // "every digit moves 2 places to the left"
+      if ((r = t.match(/digit moves (\d) places? to the (left|right)/))) return h.replace(new RegExp(`to the ${r[2]}`), `to the [[left|right:${r[2]}]]`);
+      // "Count the tens: 4 tens is 40." / "4 tens. Write 4 in the tens place." / "5 tens. We say: fifty."
+      if ((r = t.match(new RegExp(`(?:^|: |\\. |^Forty.*)(\\d+) ${u}(?: is \\d| ?:? ?that is|\\.|$)`))) && !/^(Make|Put|Take|Only|No |Exchange|Look|We )/.test(t)) {
+        const n = r[1]; h = h.replace(new RegExp(`(\\s*:\\s*that is|\\s+is)\\s+${N('[\\d,.]+?')}\\.?\\s*$`), '.').replace(/(<br>|\s)*That is \d[^.]*\.\s*$/, '');
+        return h.replace(new RegExp(`(?<![\\d,.\\[]|dm-)${N(n)}(?![\\d,\\]]|\\.\\d)`, 'g'), `[[${n}]]`);
+      }
+      if ((r = t.match(new RegExp(`(?:Write|Put) (\\d) in the ${u} place`)))) return h.replace(new RegExp(`(Write |Put )${N(r[1])}( in the)`), `$1[[${r[1]}]]$2`);
+      return null;
+    },
+    // "76 in words is seventy-six": pick the words (the digits the other way round and a near number are the other two)
+    wordAsk(say) {
+      const h = String(say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), m = h.match(/(\d+) in words is <span class="dm-a">([a-z -]+)<\/span>/i); if (!m) return null; const n = +m[1]; if (n < 11 || n > 99) return null; const b = +String(n).split('').reverse().join(''), L = [n]; [b, n < 20 ? (n - 10) * 10 : n - 1, n + 1, n - 1].forEach(x => { if (L.length < 3 && x > 9 && x < 100 && !L.includes(x)) L.push(x); });
+      const W = x => wordsOfN(x).toLowerCase(); return h.slice(0, m.index) + `${n} in words is [[${L.sort((x, y) => x - y).map(W).join('|')}:${W(n)}]]` + h.slice(m.index + m[0].length); },
+    nm: (p, n) => nmN(p, n),
+    counts(steps, S0, A, o) {
+      o = o || {}; const A0 = o.A0 || A, cl = x => JSON.parse(JSON.stringify(x)), st = [cl(S0)], M = [];
+      steps.forEach((x, k) => { const S = cl(st[k]); try { x.run && x.run(S); } catch (e) { /* */ } st.push(S); });
+      const w = (S, rows) => (A.keys(S) || []).filter(k => rows == null || A.row(k) === rows).reduce((t, k) => t + A.n(S, k) * Math.pow(10, A.p(k)), 0);
+      const cut = say => { const h = String(say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), m = h.match(/^([\s\S]*?(?:<br>)?)((?:Make|Put in|Take away|Add|Show|Put)\b[\s\S]*?)(?=:|\.(?!\d)|$)/); return m && !/\. (?!<)/.test(m[1]) ? m[1] + m[2] + '.' : null; };
+      steps.forEach((x, k) => {
+        const S1 = st[k + 1], S = st[k], K1 = (k ? A : A0).keys(S1); if (!K1) return;
+        if (!k) {          // the first step: the student builds the number (the picture opens with it there)
+          const n = r => K1.filter(q => A0.row(q) === r).reduce((t, q) => t + A0.n(S1, q), 0), a = n(0), b = o.two ? n(1) : 0; let ed = null, ask = null;
+          if (o.two === 'cmp') { const m = String(x.say).match(/^Make ((?:<[^>]+>|[^<.]|\.\d)*?) and ((?:<[^>]+>|[^<.]|\.\d)*)\.(?=<br>|$)/); if (m && a + b <= HAND.MAX) { ed = K1; ask = m[0]; } else if (m && b < 13) { ed = K1.filter(q => A0.row(q) === 1); ask = `Here is ${m[1]}. Put in ${m[2]}.`; } }
+          else if (o.two === '+') { const m = String(x.say).match(/Make ([\s\S]*?):[\s\S]*?<br>Make ([\s\S]*?):/); if (!m) return; const pre = String(x.say).slice(0, m.index); if (a + b <= HAND.MAX) { ed = K1; ask = `${pre}Make ${m[1]} and ${m[2]}.`; } else if (b < 13) { ed = K1.filter(q => A0.row(q) === 1); ask = `${pre}Here is ${m[1]}. Put in ${m[2]}.`; } }
+          else if (a && a <= HAND.MAX && o.two !== 'cmp') { ed = K1.filter(q => A0.row(q) === 0); ask = o.given ? `Make ${o.given}.` : o.given === null ? null : cut(x.say); }
+          if (ed && ed.length && ask) M.push({ k, w: 1, t: 'add', to: Object.fromEntries(ed.map(q => [q, A0.n(S1, q)])), base: Object.fromEntries(ed.map(q => [q, 0])), ask }); return;
+        }
+        const K0 = A.keys(S); if (!K0 || K0.join() !== K1.join()) return; const d = {}; K1.forEach(q => { const v = A.n(S1, q) - A.n(S, q); if (v) d[q] = v; });
+        const D = Object.keys(d), D0 = D.filter(q => A.row(q) === 0); if (!D0.length) return; const one = D.length === D0.length, sum = D0.reduce((t, q) => t + d[q], 0);
+        if (one && near(w(S), w(S1))) {
+          const t = sum < 0 ? 'x' : 'brk', br = {}; let L = D0.filter(q => d[q] < 0).sort((p, q) => A.p(p) - A.p(q));
+          if (t === 'brk') {      // how many to break in each place, and in which order: the smallest place that has one
+            let up = 0; K1.filter(q => A.row(q) === 0).sort((p, q) => A.p(q) - A.p(p)).forEach(q => { up = 10 * up - (d[q] || 0); if (up > 0) br[q] = up; else up = 0; });
+            const c = {}, r = Object.assign({}, br); K1.forEach(q => { c[q] = A.n(S, q); }); L = []; for (let i = 0; i < 9; i++) { const q = Object.keys(r).filter(z => r[z] && c[z]).sort((p, z) => A.p(p) - A.p(z))[0]; if (!q) break; r[q]--; c[q]--; c[A.key(0, A.p(q) - 1)] += 10; if (!L.includes(q)) L.push(q); } }
+          if (!L.length) return; const nm = q => nmN(A.p(q), t === 'x' ? 10 : 1);
+          M.push({ k, w: 4, t, br, to: Object.fromEntries(D0.map(q => [q, A.n(S1, q)])), base: {}, ask: String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, '').replace(/^We have \d+ \w+\.<br>/, '').replace(/: \d+ tens? and (?:<b>)?\d+(?:<\/b>)? ones\./, '.').replace(/ Now (?:there are )?\d+ [\s\S]*$/, '').replace(/ Count them: \d+\./, '') + (L.length < 2 ? ` Tap ${t === 'x' ? 'them' : 'it'}.` : `<br>Tap ${t === 'x' ? 'the 10' : '1'} ${L.map(nm).join(t === 'x' ? '. Then tap the 10 ' : '. Then tap 1 ')}.`) });
+        } else if (one && D0.every(q => d[q] > 0) && sum <= HAND.MAX) { const a = cut(x.say); if (a) M.push({ k, w: 3, t: 'add', to: Object.fromEntries(K1.filter(q => A.row(q) === 0).map(q => [q, A.n(S1, q)])), base: Object.fromEntries(K1.filter(q => A.row(q) === 0).map(q => [q, A.n(S, q)])), ask: a }); }
+        else if (D.every(q => d[q] < 0) && -sum <= HAND.MAX) {
+          const a = cut(x.say); if (!a) return; const m = D0.length === 1 && HAND.text(x.say).match(/(\d+) − (\d+) = (\d+)/);
+          M.push({ k, w: 2, t: 'take', to: Object.fromEntries(D0.map(q => [q, -d[q]])), base: {}, ask: `${a} Tap ${D0.length === 1 ? (sum === -1 ? 'it' : 'them') : 'the ' + (o.ones || 'counters')}.` + (m ? `<br>${m[1]} − ${m[2]} = [[${m[3]}]]` : '') });
+        }
+      });
+      const keep = M.slice().sort((a, b) => b.w - a.w || a.k - b.k).slice(0, 2);
+      keep.forEach(m => { if (!m.k) m.run = steps[0].run; steps[m.k].try = HAND.move(m, m.k ? A : A0, o); });
+      steps.forEach((x, k) => { if (!('try' in x)) { const a = HAND.wordAsk(x.say) || HAND.ask(x.say); if (a && a.includes('[[')) x.try = { ask: a }; } });
+      return steps;
+    },
+    // the next 1 to break: the smallest place that still needs it and has one
+    next: (S, A) => Object.keys(S.tm.br || {}).filter(z => S.tm.br[z] > 0 && A.n(S, z)).sort((x, y) => A.p(x) - A.p(y))[0],
+    move(m, A, o) {
+      const E = Object.keys(m.to), sm = v => nmN(v, 2);
+      return { move: true, ask: m.ask + (m.t === 'add' ? '<br>Tap +.' : ''),
+        start: S => { if (m.run) m.run(S); S.lit = []; S.tm = { t: m.t, to: m.to, base: m.base, br: Object.assign({}, m.br), out: {}, fit: {} }; if (m.t === 'add') E.forEach(q => { S.tm.fit[q] = Math.max(m.to[q], 1); A.set(S, q, m.base[q]); }); },
+        check: S => {
+          const at = q => m.t === 'take' ? (S.tm.out[q] || []).length : A.n(S, q), bad = E.filter(q => at(q) !== m.to[q]).sort((x, y) => A.p(y) - A.p(x)); if (!bad.length) return true;
+          if (m.t === 'x') { const q = bad.slice().reverse().find(z => A.n(S, z) >= 10) || bad[bad.length - 1]; return `Tap the 10 ${sm(A.p(q))} in the blue line.`; }
+          if (m.t === 'brk') { const q = HAND.next(S, A); return q ? `Tap the ${nmN(A.p(q), 1)} in the blue line.` : 'Look at the picture.'; }
+          const v = q => at(q) - (m.base[q] || 0), n = E.reduce((t, q) => t + v(q), 0);
+          if (!n) return m.t === 'take' ? `Tap the ${o.ones || 'counters'} to take away.` : `Tap + to put in ${o.ones || 'counters'}.`;
+          const q = bad[0]; return v(q) ? `You ${m.t === 'take' ? 'took away' : 'put in'} ${v(q)} ${nmN(A.p(q), v(q))}. Look at the ${sm(A.p(q))} again.` : `No ${sm(A.p(q))} yet. Look at the ${sm(A.p(q))} again.`;
+        } };
+    },
+    paint(ctx, A, A2) {
+      if (!HAND.on(ctx)) return; const s = ctx.s, m = s.tm, T = [], E = Object.keys(m.to), svg = ctx.svg(), c = svg.getScreenCTM(), k = c ? c.a : 1; let g = '';
+      const uni = L => { const x = Math.min(...L.map(b => b[0])), y = Math.min(...L.map(b => b[1])); return [x - 6 / k, y - 6 / k, Math.max(...L.map(b => b[0] + b[2])) - x + 12 / k, Math.max(...L.map(b => b[1] + b[3])) - y + 12 / k]; }, bx = (q, i, n) => { const L = []; for (let j = i; j < n; j++) L.push(A2.piece(q, j)); return L; };
+      if (m.t === 'add') E.forEach(q => {
+        const n = A.n(s, q); T.push({ q, b: A2.plus(q), k: 'plus', l: `Add 1 ${nmN(A.p(q), 1)}`, f: () => { if (A.n(s, q) - m.base[q] >= HAND.MAX) return false; A.set(s, q, A.n(s, q) + 1); } });
+        for (let i = m.base[q]; i < n; i++) T.push({ q, b: A2.piece(q, i), k: 'hit', l: 'Take it off', f: () => A.set(s, q, A.n(s, q) - 1) });
+      });
+      if (m.t === 'x') A.keys(s).filter(q => A.row(q) === 0 && A.n(s, q) >= 10 && A.keys(s).includes(A.key(0, A.p(q) + 1))).forEach(q => { const n = A.n(s, q); T.push({ b: uni(bx(q, n - 10, n)), k: 'ring', l: `Exchange 10 ${nmN(A.p(q), 10)}`, f: () => { const u = A.key(0, A.p(q) + 1); A.set(s, q, n - 10); A.set(s, u, A.n(s, u) + 1); } }); });
+      if (m.t === 'brk') { const q = HAND.next(s, A); if (q) { const n = A.n(s, q); T.push({ b: uni(bx(q, n - 1, n)), k: 'ring', l: `Break 1 ${nmN(A.p(q), 1)} into 10`, f: () => { const u = A.key(0, A.p(q) - 1); A.set(s, q, n - 1); A.set(s, u, A.n(s, u) + 10); m.br[q]--; } }); } }
+      if (m.t === 'take') E.forEach(q => {
+        const n = A.n(s, q), out = m.out[q] = m.out[q] || []; let nx = n - 1; while (nx >= 0 && out.includes(nx)) nx--;
+        if (n) T.push({ q, b: uni(bx(q, 0, n)), k: 'ring', l: `Take away 1 ${nmN(A.p(q), 1)}`, f: () => { if (nx < 0) return false; out.push(nx); } });
+        const thin = A2.piece(q, 0)[2] * k < 34; if (thin && out.length && A2.back) T.push({ q, b: A2.back(q), k: 'left', l: 'Put 1 back', f: () => { out.pop(); } });
+        for (let i = 0; i < n; i++) { const b = A2.piece(q, i), off = out.includes(i); if (off) g += A2.gone ? A2.gone(b, k) : HAND.gone(b, k); if (thin) { if (!off) T.push({ q, b, k: 'hit', l: 'Take it away', f: () => { out.push(nx); } }); continue; } T.push({ q, b, k: 'hit', l: off ? 'Put it back' : 'Take it away', f: () => { if (off) out.splice(out.indexOf(i), 1); else out.push(i); } }); }
+      });
+      if (g) { const l = document.createElementNS(NS, 'g'); l.innerHTML = g; svg.appendChild(l); }
+      HAND.show(ctx, T);
+    },
+  };
+  // the number the class is given to make (as the problem says it), or null when the number is the answer
+  function givenOf(P, v) {
+    const t = probWords(P || {}), low = t.toLowerCase(), W = wordsOfN(v), n = numTxt(v), d = mkRow(v); if (!d) return null;
+    if (W && v > 9 && new RegExp(`(?<![a-z-])${W.toLowerCase()}(?![a-z-])`).test(low.replace(/ and /g, ' '))) return SP('y', W.toLowerCase());
+    const L = Object.keys(d.d).map(Number).filter(p => d.d[p]).sort((a, b) => b - a), said = L.map(p => `${d.d[p]} ${nmN(p, d.d[p])}`);
+    if (L.length > 1 && said.every(x => low.includes(x))) return andList(said.map(x => SP('y', x)));
+    if ((P.ans || []).some(x => near(x, v)) || !new RegExp(`(?<![\\d.,])${n.replace(/[.,]/g, m => m === ',' ? ',?' : '\\.')}(?![\\d]|[.,]\\d)`).test(t)) return null;
+    return SP('y', n);
+  }
+  // the chart's counters for the moves
+  const CA = { keys: S => S.mode === 'counters' && !S.pm ? S.cols.map(p => '0:' + p) : null, n: (S, k) => (S.n && S.n[+k.slice(2)]) || 0, set: (S, k, v) => { S.n[+k.slice(2)] = v; }, row: () => 0, p: k => +k.slice(2), key: (r, p) => r + ':' + p };
   const andList = L => L.length <= 1 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1];
   const P10 = { 10: 1, 100: 2, 1000: 3 }, KTXT = { 1: '10', 2: '100', 3: '1,000' };
   // a row of digit cards: { d: { place: digit } } (only the places the number has), gap: places drawn empty (dashed)
@@ -456,11 +615,20 @@
     const steps = [
       { say: `Put ${SP('y', ta)} in the chart.`, run: S => put(S) },
       { say: `${q.miss ? `Undo ${sym(q.op)} ${K}: ${fwd === '*' ? 'times' : 'divide by'} ${K}.<br>` : `${opW}: `}${q.miss ? 'Every' : 'every'} digit moves ${q.k} ${pl} to the ${side}.`,
-        run: S => { S.rows = [{ d: at2, gap: zs.slice() }]; S.slide = -sh; }, anim: ctx => slideAnim(ctx) },
+        run: S => { S.rows = [{ d: at2, gap: zs.slice() }]; S.slide = -sh; }, anim: ctx => slideAnim(ctx),
+        // Try it: the student slides the digits (tap an arrow: 1 place)
+        try: { move: true, ask: `${q.miss ? `Undo ${sym(q.op)} ${K}: ${fwd === '*' ? 'times' : 'divide by'} ${K}.` : `${opW}.`}<br>Slide the digits. Tap an arrow.`, start: S => { S.tagRow = true; S.tm = { t: 'slide', sh: 0, want: sh, d: Object.assign({}, A.d) }; },
+          check: S => { const n = S.tm.sh; return n === sh ? true : !n ? 'Tap an arrow to slide the digits.' : n * sh < 0 ? `${fwd === '*' ? 'Times makes the number bigger' : 'Divide makes the number smaller'}. Slide the other way.` : `You moved ${Math.abs(n)} place${Math.abs(n) === 1 ? '' : 's'}. Count the zeros in ${K}.`; } } },
       { say: `${zTxt}<br>${line}` + E.end('Each place is 10 times the place on its right.', echo),
         run: S => { S.rows = [{ d: at3 }]; S.slide = 0; S.blue = zs.length ? zs.map(p => '0_' + p) : Object.keys(at3).map(p => '0_' + p); } }];
     const eq = q.miss ? done => `${E.a(tb, done)}${E.op(q.op)}${E.g(K)}${EQOP}${E.g(ta)}` : done => `${E.g(ta)}${E.op(q.op)}${E.g(K)}${EQOP}${E.a(tb, done)}`;
     return { eq, steps };
+  }
+  // Try it: the digits, and an arrow to each side under them; a tap moves every digit 1 place
+  function slideHand(ctx, G) {
+    const s = ctx.s, m = s.tm, y = G.by + 8 + G.RH + 2, w = Math.min(230, G.W * 0.3), at = sh => { const o = {}; let ok = true; Object.keys(m.d).map(Number).forEach(p => { if (sh && !p && !m.d[0] && Object.keys(m.d).length > 1 && Math.max(...Object.keys(m.d).map(Number)) === 0) return; if (s.cols.includes(p + sh)) o[p + sh] = m.d[p]; else if (m.d[p]) ok = false; }); return ok && Object.keys(o).length ? o : null; };
+    const go = k => () => { const o = at(m.sh + k); if (!o) return false; m.sh += k; s.rows = [{ d: o }]; s.slide = -k; ctx._anim = () => { slideAnim(ctx); }; };
+    HAND.show(ctx, [{ b: [G.W / 2 - w - 12, y, w, 62], k: 'left', l: 'Move the digits 1 place left', f: go(1) }, { b: [G.W / 2 + 12, y, w, 62], k: 'right', l: 'Move the digits 1 place right', f: go(-1) }]);
   }
   // the digits slide from where they were (s.slide places; a CSS move, so nothing to undo)
   function slideAnim(ctx) {
@@ -1027,7 +1195,7 @@
         }
       } };
     });
-    return { eq: K.eq ? K.eq : () => '', steps };
+    return { eq: K.eq ? K.eq : () => '', steps, v: K.v };
   }
   /* what moved in a step (tk/motion.js, on the end picture): counters come in one at a time; 10 exchanged slide over from
      the next column; cards that changed drop in; the lit digit is ringed */
@@ -1149,7 +1317,7 @@
     if (steps.length < 2 || steps.length > 6) return null;
     const g = x => F ? `<span class="eq-g">${fr(x)}</span>` : E.g(x), eqM = M && (done => `${M[0] == null ? E.a(Rt, done) : E.g(tx(M[0]))}${E.op(M[1])}${M[2] == null ? E.a(Rt, done) : E.g(tx(M[2]))}${EQOP}${E.g(tx(M[3]))}`);
     const eqU = U != null && (done => `${E.g(Math.round(a / Math.pow(10, U)))}<span class="eq-w">${plural(U)}</span>${E.op(ex.op)}${E.g(Math.round(b / Math.pow(10, U)))}<span class="eq-w">${plural(U)}</span>${EQOP}${E.a(String(H), done)}<span class="eq-w">${plural(U)}</span>`);
-    return { eq: eqM || eqU || (done => `${g(At)}${E.op(ex.op)}${g(Bt)}${EQOP}${F && done ? `<span class="eq-a">${fr(Rt)}</span>` : E.a(Rt, done)}`), steps };
+    return { eq: eqM || eqU || (done => `${g(At)}${E.op(ex.op)}${g(Bt)}${EQOP}${F && done ? `<span class="eq-a">${fr(Rt)}</span>` : E.a(Rt, done)}`), steps, pm: 1 };
   }
   /* ---- equal groups with place value (22 Dec): a ÷ b shared the biggest place first (what is left is exchanged, 1 for 10),
      and a × b as b equal rows put together (10 exchanged for 1). One picture for three tools, each with its own pieces:
@@ -1503,6 +1671,7 @@
     demo(ctx, P) {
       if (/missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
       const pl = this.plan(ctx, P || {}); if (!pl) return null;
+      HAND.counts(pl.steps, JSON.parse(ctx.start), CA, { ones: 'counters', given: pl.pm ? undefined : givenOf(P, pl.v == null ? milli(JSON.parse(ctx.start)) / 1000 : nv(pl.v)) });
       return Object.assign(pl, { eq: fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.anim || stepAnim(i) })) });
     },
     plan(ctx, P) {
@@ -1555,7 +1724,7 @@
       s.cols = cols; cols.forEach(p => { if (s.n[p] == null) s.n[p] = 0; }); Object.keys(s.n).forEach(p => { if (!cols.includes(+p)) delete s.n[p]; });
     },
     answer(ctx, on) { void on; },
-    readAgain, cfgNums, groupsFor, shareOf, sharePlan, shareDraw, fitRow, canRead, placeRead, placeMore, sumIn, sumWords, cmpTwo, cmpNums, pickNums, probWords, asksNumber, numTxt, nmN, dAt, topDown, nv,
+    readAgain, cfgNums, givenOf, groupsFor, shareOf, sharePlan, shareDraw, fitRow, canRead, placeRead, placeMore, sumIn, sumWords, cmpTwo, cmpNums, pickNums, probWords, asksNumber, numTxt, nmN, dAt, topDown, nv,
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx; if (s.pm && shareDraw(ctx)) { v.head.innerHTML = ''; v.head.dataset.cols = ''; return; }
@@ -1590,7 +1759,7 @@
         } else {
           g += counters(p);
           const on = shown('d' + p), dc = s.col.d[p], cx = x + G.cw / 2;
-          g += `<g class="pv-dig${on ? '' : ' q'}" data-dg="${p}"><rect x="${cx - 40}" y="${G.dy}" width="80" height="76" rx="12" class="${on ? 'pv-card' : 'qbox'}"${dc ? ` style="stroke:${dc};stroke-width:5"` : ''}/>` +
+          if (!HAND.on(ctx) || (on && s.tm.t !== 'add')) g += `<g class="pv-dig${on ? '' : ' q'}" data-dg="${p}"><rect x="${cx - 40}" y="${G.dy}" width="80" height="76" rx="12" class="${on ? 'pv-card' : 'qbox'}"${dc ? ` style="stroke:${dc};stroke-width:5"` : ''}/>` +
             `<text x="${cx}" y="${G.dy + 40}" font-size="${c > 9 ? 40 : 50}" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="${on ? 't-ink' : 'qtxt'}"${on && dc ? ` style="fill:${dc}"` : ''}>${on ? c : '?'}</text></g>`;
         }
       });
@@ -1599,12 +1768,16 @@
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Place value chart">${g}</svg>`;
       size(ctx, G.W, G.H);
       this.heads(ctx, G); ctx._inDraw = false;
+      if (HAND.on(ctx)) {
+        if (s.tm.t === 'slide') slideHand(ctx, G);
+        else HAND.paint(ctx, CA, { plus: k => [G.X(+k.slice(2)) + 12, G.dy, G.cw - 24, 74], piece: (k, i) => { const [x, y] = G.at(+k.slice(2), i); return [x - G.r, y - G.r, 2 * G.r, 2 * G.r]; } });
+      }
     },
     // − / + on each heading, beside its letter (the heading band lies over the chart's heading boxes, so it takes no
     // height of its own); hidden when a column is too small for them (the bar then has the column's stepper)
     heads(ctx, G) {
       const { v, s } = ctx; G = G || geo(s);
-      const k = (v.pic.clientWidth || 800) / G.W, steps = s.mode !== 'rows' && !(ctx.dplan && ctx.mode === 'show') && stepsFit(G, k, s), key = s.cols.join(',') + ':' + steps + ':' + G.W + 'x' + G.H;
+      const k = (v.pic.clientWidth || 800) / G.W, steps = s.mode !== 'rows' && !HAND.on(ctx) && !(ctx.dplan && ctx.mode === 'show') && stepsFit(G, k, s), key = s.cols.join(',') + ':' + steps + ':' + G.W + 'x' + G.H;
       if (ctx._heads !== steps) { const was = ctx._heads; ctx._heads = steps; if (was != null && !ctx._inDraw) setTimeout(() => { if (ctx.root.isConnected) ctx.draw(); }, 0); }
       if (v.head.dataset.cols === key) return; v.head.dataset.cols = key;
       v.head.innerHTML = steps ? s.cols.map(p => {

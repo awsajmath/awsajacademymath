@@ -137,7 +137,41 @@
     const S0 = JSON.parse(ctx.start); let pl = plan(S0, P || {}); if (!pl && !S0.note && S0.target == null) { const K = PV().placeMore(P, numStr(S0)); pl = K && !PV().placeRead(P, numStr(S0)) ? cardPlan(K.kind === 'places' ? Object.assign({}, K, { kind: 'parts' }) : K) : null; } if (!pl) return null;
     // no card ever comes out of the stack: the stack is the whole picture (big, in the middle), with no empty room under it
     try { const T = JSON.parse(ctx.start), seen = pl.steps.map(x => { x.run(T); return places(T).some(p => (D(T, p) && T.out[p]) || (!D(T, p) && slotLit(T) && T.lit.includes(p))) || T.one; }); if (!seen.some(Boolean)) pl.steps.forEach(x => { const f = x.run; x.run = S => { f(S); S.flat = true; }; }); } catch (e) { /* the usual picture */ }
-    return { eq: PV().fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveCards(i) })) };
+    return cardHands({ eq: PV().fitRow(ctx, pl.eq), steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveCards(i) })) }, S0);
+  }
+  /* Try it, one step at a time: tap the digit's card in the stack (it comes out), push the cards together (tap each card); the
+     values and the places are boxes. At most 2 moves a problem. */
+  const cln = x => JSON.parse(JSON.stringify(x));
+  function cardHands(d, S0) {
+    const HD = TK.hand; if (!d || !HD) return d; const L = []; let S = cln(S0);
+    d.steps.forEach((x, k) => {
+      const A = cln(S); try { x.run(S); } catch (e) { return; } const Z = cln(S), nz = s => places(s).filter(p => D(s, p)), out = s => nz(s).filter(p => s.out[p]), h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), w = HD.text(h.replace(/<br>/g, ' ')).replace(/\s+/g, ' ').trim(), lit = (Z.lit || []).filter(p => D(Z, p)); let m;
+      if (/^Push the cards together/.test(w) && k && out(A).length > 1) L.push({ k, t: 'push', w: 4, Z: A, ps: out(A), ask: h.replace(/^Push the cards together\./, 'Push the cards together. Tap each card.').replace(/<span class="dm-a">([\d.,]+)<\/span>/, '[[$1]]') });
+      else if (!k && (m = w.match(/^Show ([\d.,]+)(?=[: ])/)) && numStr(Z) === m[1] && nz(Z).length > 1 && nz(Z).length < 6 && !out(Z).length) L.push({ k, t: 'push', w: 2, Z: Object.assign(cln(Z), { flat: false, one: false, lit: [], win: [], hide: [], out: Object.fromEntries(nz(Z).map(p => [p, true])) }), ps: nz(Z), run: 1, ask: `Make <span class="dm-y">${m[1]}</span>.<br>Push the cards together. Tap each card.` });
+      else if (lit.length === 1 && Z.out[lit[0]] && !/dm-a"/.test(h) && nz(Z).length > 1 && (!k || (!A.out[lit[0]] && D(A, lit[0]) === D(Z, lit[0]))) && /\bplace\b/.test(w)) { const p = lit[0], dg = D(Z, p), dup = nz(Z).filter(q => D(Z, q) === dg).length > 1;
+        const B = cln(k ? A : Z); if (!k) { B.out = {}; B.lit = []; B.hide = []; B.win = []; } L.push({ k, t: 'pick', w: 3, Z: B, p, hide: (Z.hide || []).includes(p), one: Z.one, ask: /^Find the \d/.test(w) && !dup ? `Find the <span class="dm-o">${dg}</span>. Tap it.` : `Which digit is in the ${ONE[p]}s place? Tap it.` }); }
+    });
+    let pk = 0; L.sort((a, b) => b.w - a.w || a.k - b.k).filter(m => m.t !== 'pick' || (!d.steps.some(x => /^Find the/.test(HD.text(x.say))) ? pk++ < 1 : true)).slice(0, 2).forEach(m => { d.steps[m.k].try = cardTry(m); });
+    d.steps.forEach((x, k) => { if ('try' in x) return; const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), a = HD.wordAsk(x.say) || valueAsk(h) || HD.ask(x.say); if (a && a.includes('[[')) x.try = { ask: a, open: k ? null : S => { x.run(S); S.hide = [...new Set([...(S.hide || []), ...(S.lit || [])])].filter(p => D(S, p)); } }; });
+    return d;
+  }
+  // "5 tens is 50." / "4 tens: that is 40." / "50 is 5 tens. Put 5 in the tens place.": the value (or how many) is a box
+  function valueAsk(h) {
+    if (/dm-a"/.test(h) || /[+×÷=]/.test(TK.hand.text(h))) return null; const U = '(?:ones?|tens?|hundreds?|thousands?|ten thousands?|hundred thousands?|millions?|tenths?|hundredths?|thousandths?)', T = '(?:<[^>]+>)?', m = h.match(new RegExp(`^${T}[\\d.,]+${T} is ${T}(\\d)${T} (${U})\\. Put ${T}\\1`)); if (m) return h.replace(/ Put (?:<[^>]+>)?\d[\s\S]*$/, '').replace(new RegExp(` is (${T})(\\d)`), ' is $1[[$2]]');
+    let n = 0; const r = h.replace(new RegExp(`(\\d${T} ${U}${T}(?: is|: that is) ${T})([\\d,]*\\d(?:\\.\\d+)?)(?=${T}(?:\\.(?!\\d)|$))`, 'g'), (z, a, b) => { n++; return `${a}[[${b}]]`; }); return n ? r : null;
+  }
+  function cardTry(m) {
+    return { move: true, m, ask: m.ask, start: S => { Object.assign(S, cln(m.Z)); S.rev = {}; S.tm = { t: 'cards', at: null }; },
+      next: c => c._hand.findIndex(x => x.q === (m.t === 'pick' ? m.p : x.q) && x.f),
+      check: S => { if (m.t === 'pick') return S.tm.at === m.p ? true : S.tm.at == null ? 'Tap a digit. Its card comes out.' : `That is the ${D(S, S.tm.at)} in the ${ONE[S.tm.at]}s place. Look again.`;
+        return m.ps.every(p => !S.out[p]) ? true : m.ps.every(p => S.out[p]) ? 'Tap a card. It goes into the stack.' : 'Some cards are still apart.'; } };
+  }
+  function cardPaint(ctx, g) {
+    const HD = TK.hand; if (!HD || !HD.on(ctx)) return; const t = ctx.dplan.steps[ctx.tr.k].try, m = t && t.m; if (!m) return; const { s, G, sx, A } = g, T = [];
+    if (m.t === 'push') A.cards.forEach(c => { if (D(s, c.p) && s.out[c.p]) T.push({ q: c.p, b: [c.x - 7, c.y - 7, c.w + 14, CH + 14], k: 'ring', l: 'Push this card in', f: () => { s.out[c.p] = false; } }); });
+    else places(s).forEach(p => { if (!D(s, p)) return; const at = s.tm.at === p; if (at) { const c = A.cards.find(z => z.p === p); if (c) T.push({ q: p, b: [c.x - 7, c.y - 7, c.w + 14, CH + 14], k: 'hit', l: 'Put it back', f: () => { s.tm.at = null; s.out[p] = false; s.hide = []; s.lit = []; s.one = false; } }); return; } if (s.out[p]) return;
+      T.push({ q: p, b: [sx + G.X[p] - CW / 2 + 2, STY - 6, CW - 4, CH + 12], k: 'ring', l: `The ${D(s, p)}`, f: () => { places(s).forEach(z => { s.out[z] = false; }); s.tm.at = p; s.out[p] = true; s.lit = [p]; s.hide = m.hide ? [p] : []; s.one = true; s.flat = false; } }); });
+    HD.show(ctx, T);
   }
   function plan(S0, P) {
     if (S0.note || S0.target != null) return null;
@@ -322,6 +356,7 @@
       return { s, G, W, sx, A: L.A, exB, exW, bot: L.bottom, k };
     },
     draw(ctx) {
+      { const r = ctx.tr, y = r && !r.done && !r.k && ctx.dplan && ctx.dplan.steps[0].try; if (y && y.open && !ctx.s.plain) y.open(ctx.s); }      // Try it: step 1 opens on its own picture, its card still a "?"
       const { s, G, W, sx, A, exB, exW, bot, k } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
       const LF = clamp(16 * Math.max(1, ctx.z || 1) / (k || 0.8), 22, 36);   // the part labels' size: 16 px on screen (at least 14)
       let y = A.bottom + 4;
@@ -361,7 +396,7 @@
       if (s.words) { const w = wordsOf(s), wS = W1.fitSize(w, W - 120, 36); g += W2.qbox(W / 2, y + 40, Math.min(W - 60, Math.max(140, w.length * wS * 0.6 + 40)), 64, 'w', ctx.shown('w'), w, wS); y += 90; }
       const H = y + 10;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Arrow cards">${g}</svg>`;
-      size(ctx, W, H);
+      size(ctx, W, H); cardPaint(ctx, { s, G, sx, A });
     },
     parts: '[data-card], [data-slot], .w2-q',
     partLabel: (ctx, el) => { if (el.dataset.q) return el.dataset.q === 'x' ? 'Expanded form' : 'Words'; const p = +(el.dataset.card || el.dataset.slot); const d = D(ctx.s, p); return d ? (askHid(ctx, p) ? `The ${ONE[p]}s card` : `Card ${valStr(p, d)}`) : `Empty ${ONE[p]}s place`; },

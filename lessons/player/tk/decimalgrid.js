@@ -185,6 +185,90 @@
   }
 
 
+  /* Try it, one step at a time: the student shades the grid. The cells to shade come from the picture before and after a step (the
+     shared fraction steps draw s.dm.rows, gridMore draws s.c). Touch the grid: it shades up to that place; + and - for 1 part.
+     Crossing out (take away) goes the same way from the end. At most 2 a problem. */
+  const cl = x => JSON.parse(JSON.stringify(x));
+  function shadeHands(d, S0, P) {
+    const HD = TK.hand; if (!d || !HD) return d; const L = [], ans = ((P && P.ans) || []).slice(), txt = String(P && P.text || ''); let S = cl(S0); S.rev = S.rev || {}; S.col = S.col || {};
+    d.steps.forEach(x => { const e = document.createElement('div'); e.innerHTML = x.say; e.querySelectorAll('.dm-a').forEach(a => { if (!a.closest('.dm-whyl, .dm-echo')) (a.textContent.match(/^\d+(\.\d+)?/) || []).slice(0, 1).forEach(v => ans.push(+v)); }); });
+    d.steps.forEach((x, k) => {
+      const A = cl(S); try { x.run && x.run(S); } catch (e) { return; } const Z = cl(S), h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), w = HD.text(h.replace(/<br>/g, ' ')).replace(/\s+/g, ' ').trim(); if ('try' in x) return;
+      const R = Z.dm && Array.isArray(Z.dm.rows) ? rowRuns(A, Z, k) : Z.dgm ? cellRuns(Z) : null; let ask = null;
+      if (R && R.length && R.length < 3 && !/dm-a"/.test(h) && !/^Count\b/.test(w)) {
+        if (Z.dgm) { let m; if ((m = w.match(/^(\d+)% is (?:1 of the \d+ parts|3 of these parts|\d+ columns)/)) && R[0].n === +m[1]) ask = `${/columns/.test(w) ? '1 column is 10%.<br>' : ''}Shade <span class="dm-g">${m[1]}%</span>.`; else if ((m = w.match(/^(?:Shade )?(\d+) (?:dh|dirhams)\b/)) && R[0].n === +m[1]) ask = `${k && /1 small square is 1/.test(d.steps[k - 1].say) ? '' : '1 small square is 1 dirham.<br>'}Shade <span class="dm-g">${m[1]}</span> dirhams.`; }
+        else if (/\b(Show|Shade|shade|Add|Fill|cross out)\b/.test(w)) {
+          const shown = (w.match(/^Show (?:QR )?(\d+(?:\.\d+)?)/) || [])[1], news = v => !new RegExp(`(?<![\\d.])${String(v).replace('.', '\\.')}(?![\\d]|\\.\\d)`).test(txt);
+          ask = h.replace(/ That is [\s\S]*$/, '').trim();
+          if (/^Show/.test(w) && R.some(r => r.n > 1 && ans.some(a => Math.abs(a - r.n) < 1e-9) && news(r.n))) { ask = shown && news(shown) ? null : shown ? ask.replace(/\s*:[\s\S]*$/, '.') : null; }
+          else if (shown && ans.some(a => Math.abs(a - +shown) < 1e-9) && news(shown)) ask = null;
+          if (!ask && shown && news(shown) && !k) x._say = `How much is shaded? [[${shown}]]`;
+        }
+      }
+      if (ask) L.push({ k, R, Z, ask: ask + (R.length > 1 ? ' Tap the grids.' : ' Tap the grid.'), w: /Add|Fill|cross/.test(w) ? 3 : 2, dgm: !!Z.dgm, x: /cross out/.test(w) });
+    });
+    L.slice().sort((a, b) => b.w - a.w || a.k - b.k).slice(0, 2).forEach(m => { d.steps[m.k].try = shadeTry(m); });
+    d.steps.forEach(x => { if ('try' in x) return; const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), t = HD.text(h); if (x._say) { x.try = { ask: x._say }; return; } const a = boxes(h) || (/dm-a"/.test(h) || /^(Show|Fill|Add|Shade)\b| is 0\./.test(t) ? null : HD.ask(x.say)); if (a && a.includes('[[')) x.try = { ask: a, open: x === d.steps[0] && /^1 whole is cut into/.test(t) ? x.run : null }; else if (/^(Show|Fill|Add|Shade)\b/.test(t) && !/dm-a"/.test(h)) x.try = false; });
+    return d;
+  }
+  // questions for the steps that say what to count: the count is a box
+  function boxes(h) {
+    const sp = '(?:<[^>]+>)?', ab = z => { const d = document.createElement('div'); d.innerHTML = z; let ok = true; const go = n => [...n.childNodes].forEach(c => { if (c.nodeType === 3) c.textContent = c.textContent.replace(/\d+(?:\.\d+)?/g, '[[$&]]'); else go(c); });
+      d.querySelectorAll('.dm-a').forEach(a => { const w = a.textContent.trim(); a.className = ''; if (/^(true|false)$/i.test(w)) a.textContent = `[[True|False:${w[0].toUpperCase() + w.slice(1).toLowerCase()}]]`; else if (/^(yes|no)$/i.test(w)) a.textContent = `[[Yes|No:${w[0].toUpperCase() + w.slice(1).toLowerCase()}]]`; else if (/\d/.test(w)) go(a); else ok = false; }); return ok ? d.innerHTML : null; }; let m;
+    if (/^Count the green parts:/.test(h) && (m = h.match(new RegExp(`^Count the green parts: ${sp}(\\d+) ([a-z]+)${'(?:</[^>]+>)?'}`)))) return ab(h.replace(m[0], `Count the green parts: [[${m[1]}]] ${m[2]}`));
+    if ((m = h.match(/^Count all the [a-z]+: [\d +]+ = (\d+)\./))) { const r = ab(h.slice(m[0].length)); return r == null ? null : m[0].replace(/= (\d+)\.$/, '= [[$1]].') + r; }
+    if ((m = h.match(/Each part is 1 (tenth|hundredth|thousandth)(?=[.:])/)) && !/dm-a/.test(h)) return h.replace(m[0], `Each part is 1 [[tenth|hundredth|thousandth:${m[1]}]]`).replace(/(\]\]): [\d.]+%\./, '$1.');
+    if ((m = h.match(/^The rest is (<[^>]+>)?(\d+) ([a-z]+)(<\/[^>]+>)?\./))) { const r = ab(h.slice(m[0].length)); return r == null ? null : `The rest is [[${m[2]}]] ${m[3]}.` + r; }
+    if (/^Each full/.test(h) && !/dm-a/.test(h) && (m = h.match(/There (?:is|are)\s*(?:<[^>]+>)?(\d+)/))) { const i = h.indexOf('There '); return h.slice(0, i) + h.slice(i).replace(new RegExp(`(?<![\\d.])${m[1]}(?![\\d.])`, 'g'), `[[${m[1]}]]`); }
+    if ((m = h.match(/The (smallest|greatest|biggest) is (<[^>]+>)?(\d+(?:\.\d+)?)(<\/[^>]+>)?\.$/))) return h.slice(0, m.index) + `The ${m[1]} is [[${m[3]}]].`;
+    if ((m = h.match(new RegExp(`^Count the equal parts from 0 to 1: ${sp}10`)))) return 'Count the equal parts from 0 to 1: [[10]].';
+    return null;
+  }
+  // the parts a step shades: one run in a row; r.a: where it starts, r.n: how many, r.c: the color, r.x: crossed out from the end
+  function rowRuns(A, Z, k) {
+    const a = !k || !A.dm || !Array.isArray(A.dm.rows) ? [] : A.dm.rows, out = [];
+    for (let ri = 0; ri < Z.dm.rows.length; ri++) {
+      const z = Z.dm.rows[ri]; let b = a[ri] && a[ri].d === z.d && a[ri].c.length === z.c.length ? a[ri].c : 'w'.repeat(z.c.length); const ch = []; for (let i = 0; i < z.c.length; i++) if (z.c[i] !== b[i]) ch.push(i);
+      if (!ch.length) continue; if (z.c[ch[0]] !== 'x' && ch[0] && b.slice(0, ch[0]) === z.c[ch[0]].repeat(ch[0])) { for (let i = ch[0] - 1; i >= 0; i--) ch.unshift(i); b = 'w'.repeat(z.c.length); }      // the 1 part of the step before is the same shading
+      const c = z.c[ch[0]], a0 = ch[0], n = ch.length; if (!/^(1|2|4|5|8|10|100|1000)$/.test(z.d) || z.uq || ch[n - 1] - a0 !== n - 1 || ch.some(i => z.c[i] !== c || (c === 'x' ? !/[a-v]/.test(b[i]) : b[i] !== 'w')) || (c === 'x' ? /[^w]/.test(z.c.slice(a0 + n)) : /w/.test(z.c.slice(0, a0)))) return null;
+      const by = z.d === 1000 ? (n % 100 || a0 % 100 ? 10 : 100) : z.d === 100 && n % 10 === 0 && a0 % 10 === 0 ? 10 : 1; if (z.d === 1000 && (n % 10 || a0 % 10)) return null;
+      out.push({ ri, a: a0, n, c, d: z.d, by, x: c === 'x', from: b, max: c === 'x' ? a0 + n : z.c.length });
+    }
+    return out;
+  }
+  function cellRuns(Z) {
+    const c = Z.c, on = []; for (let i = 0; i < c.length; i++) if (c[i] !== '0') on.push(i); if (!on.length || Z.n !== 100) return null; const v = c[on[0]], col = Z.col[on[0]] || null; if (on.some(i => c[i] !== v)) return null;
+    const q = !on.includes(5) && on.includes(10), ord = q ? Array.from({ length: 100 }, (_, j) => { const u = Math.floor(j / 25), k = j % 25; return ((u >> 1) * 5 + Math.floor(k / 5)) * 10 + (u & 1) * 5 + k % 5; }) : Array.from({ length: 100 }, (_, j) => j);
+    if (ord.slice(0, on.length).some(i => c[i] === '0')) return null; return [{ ri: 0, a: 0, n: on.length, c: v, col, d: 100, by: q ? 25 : on.length % 10 ? 1 : 10, max: 100, ord }];
+  }
+  function shadeTry(m) {
+    const paint = S => m.R.forEach(r => { const v = S.tm.on[r.ri]; if (m.dgm) { const a = new Array(100).fill('0'); S.col = {}; for (let j = 0; j < v; j++) { a[r.ord[j]] = r.c; if (r.col) S.col[r.ord[j]] = r.col; } S.c = a.join(''); return; }
+      const f = r.from.split(''); for (let j = 0; j < v; j++) f[r.x ? r.max - 1 - j : r.a + j] = r.c; S.dm.rows[r.ri].c = f.join(''); });
+    const words1 = (r, v) => /%<\/span>/.test(m.ask) ? `${v}%` : r.by === 25 ? `${v / 25} part${v === 25 ? '' : 's'}` : r.d === 100 && v > 9 ? `${Math.floor(v / 10)} full column${v < 20 ? '' : 's'}${v % 10 ? ` and ${v % 10} more` : ''}` : UNIT[r.d] ? words(v, r.d) : `${v} part${v === 1 ? '' : 's'}`;
+    return { move: true, m, ask: m.x ? m.ask.replace(/ Tap the grid\.$/, ' Tap them.') : m.ask, paint,
+      start: S => { const B = S.dm; Object.assign(S, cl(m.Z)); S.rev = {}; S.gl = []; S.tm = { t: 'shade', on: {} }; m.R.forEach(r => { S.tm.on[r.ri] = 0; });
+        if (S.dm) S.dm.rows.forEach((r, i) => { const b = B && B.rows && B.rows[i]; ['val', 'over', 'under', 'pt', 'ring', 'end'].forEach(q => { if (!b || !b[q]) delete r[q]; }); if (r.lab && !(b && b.lab) && !/^\d+(\.\d+)?%?$/.test(r.lab)) delete r.lab; }); if (S.dm) delete S.dm.note; paint(S); },
+      check: S => { const r = m.R.find(q => S.tm.on[q.ri] !== q.n); if (!r) return true; const v = S.tm.on[r.ri]; if (!v) return m.x ? 'Tap the shaded parts to cross them out.' : m.R.length > 1 ? 'One grid is still empty.' : 'Tap the grid to shade it.';
+        if (r.a && r.a + r.n === r.d && v < r.n) return 'Some parts are still empty.'; return `You ${m.x ? 'crossed out' : 'shaded'} ${words1(r, v)}. Count again.`; } };
+  }
+  function shadeDraw(ctx) {
+    const HD = TK.hand; if (!HD || !HD.on(ctx)) return; const s = ctx.s, t = ctx.dplan.steps[ctx.tr.k].try; if (!t || !t.m) return; const svg = ctx.svg(), M = svg.getScreenCTM(), k = M ? M.a : 1, vb = svg.viewBox.baseVal, T = [], C = {};
+    t.m.R.forEach(r => { const B = [], q = i => svg.querySelector(t.m.dgm ? `[data-u="${r.ord[i]}"]` : `[data-id="p${r.ri}_${i}"]`); for (let i = 0; i < r.max; i++) { const e = q(i); if (e) { const b = e.getBBox(); B.push([b.x, b.y, b.width, b.height, i]); } } C[r.ri] = B; if (!B.length) return;
+      const x0 = Math.min(...B.map(b => b[0])), y0 = Math.min(...B.map(b => b[1])), x1 = Math.max(...B.map(b => b[0] + b[2])), y1 = Math.max(...B.map(b => b[1] + b[3])); T.push({ q: r.ri, b: [x0 - 7 / k, y0 - 7 / k, x1 - x0 + 14 / k, y1 - y0 + 14 / k], k: 'ring', l: 'The grid', f: null });
+      r._set = v => { v = clamp(v, 0, r.x ? r.max : r.max - r.a); if (v === s.tm.on[r.ri]) return false; s.tm.at = r.ri; s.tm.on[r.ri] = v; t.paint(s); }; });
+    // + and -: 1 part more or less, in the row touched last; beside the picture, or under it
+    { const L = t.m.R, r = L.find(z => z.ri === s.tm.at) || L[0], E = [...svg.querySelectorAll(t.m.dgm ? '.g-edge' : '[data-id^="e"]')].map(e => e.getBBox()), z = 54 / k, g = 16 / k; if (E.length) {
+      const x0 = Math.min(...E.map(b => b.x)), y0 = Math.min(...E.map(b => b.y)), x1 = Math.max(...E.map(b => b.x + b.width)), y1 = Math.max(...E.map(b => b.y + b.height)), rt = vb.x + vb.width - x1 >= z + g, lf = x0 - vb.x >= z + g, un = vb.y + vb.height - y1 >= z + g / 2, ab = y0 - vb.y >= z + g / 2, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+      const P2 = rt || lf ? [[rt ? x1 + g : x0 - g - z, cy - z - 6 / k], [rt ? x1 + g : x0 - g - z, cy + 6 / k]] : un || ab ? [[cx + 6 / k, un ? y1 + g / 2 : y0 - g / 2 - z], [cx - z - 6 / k, un ? y1 + g / 2 : y0 - g / 2 - z]] : null;
+      if (P2) T.push({ q: r.ri, up: 1, b: [...P2[0], z, z], k: 'plus', l: r.by > 1 ? 'Shade 1 more column' : 'Shade 1 more part', f: () => r._set(s.tm.on[r.ri] + r.by) }, { q: r.ri, b: [...P2[1], z, z], k: 'minus', l: 'Shade 1 less', f: () => r._set(s.tm.on[r.ri] - r.by) }); } }
+    const hit = (p, ri) => { let best = null, d = 1e9; t.m.R.forEach(r => { if (ri != null && r.ri !== ri) return; (C[r.ri] || []).forEach(b => { const dx = Math.max(b[0] - p[0], 0, p[0] - b[0] - b[2]), dy = Math.max(b[1] - p[1], 0, p[1] - b[1] - b[3]), e = dx * dx + dy * dy; if (e < d) { d = e; best = [r, b[4], Math.sqrt(e) * k]; } }); }); return best; };
+    const val = (r, i) => Math.ceil((r.x ? r.max - i : i - r.a + 1) / r.by) * r.by, go = (r, v) => { if (v === s.tm.on[r.ri] || v < 0) return; ctx.act(() => { r._set(v); }); }; let D = ctx._shD;
+    HD.show(ctx, T, {
+      down: (p, e) => { const h = e.target.closest && e.target.closest('[data-hd]'); if (h && ctx._hand[+h.dataset.hd] && ctx._hand[+h.dataset.hd].f) return false; const b = hit(p); if (!b || b[2] > 30) return false; const v = val(b[0], b[1]); D = ctx._shD = { ri: b[0].ri }; go(b[0], v === s.tm.on[b[0].ri] ? v - b[0].by : v); },
+      move: p => { const G = ctx._shD; if (!G) return; const b = hit(p, G.ri); if (!b) return; if (G.at == null) { G.at = b[1]; return; } if (b[1] === G.at) return; G.at = b[1]; go(b[0], Math.max(0, val(b[0], b[1]))); },
+      up: () => { ctx._shD = null; } });
+  }
+
   const def = {
     key: 'decimalgrid', fluid: 'both', title: 'Decimal grid', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-decimalgrid',
     winW: (ctx, AW) => Math.min(ctx.s.G > 1 ? 1000 : 760, AW * 0.55),
@@ -216,7 +300,8 @@
     col0: () => ({}),
     // Show me: the shared fraction steps (TK.FracShow, tk/fracplan.js). The amount shown stays a "?" when it is the answer;
     // a set-up that shows none of the problem's numbers opens with the problem's first one
-    demo(ctx, P) { if (P && /\d% (?:of|= QR|(?:and|or) \d+% of)/.test(P.text || '')) { try { const g = gridMore(ctx, P); if (g) return g; } catch (e) { /* the shared steps below */ } }
+    demo(ctx, P) { const d = this.demo0(ctx, P); return d && ctx.start ? shadeHands(d, JSON.parse(ctx.start), P) : d; },
+    demo0(ctx, P) { if (P && /\d% (?:of|= QR|(?:and|or) \d+% of)/.test(P.text || '')) { try { const g = gridMore(ctx, P); if (g) return g; } catch (e) { /* the shared steps below */ } }
       const d = TK.FracShow ? TK.FracShow.demo(ctx) : null; if (d && d.steps && d.steps.length) return d; try { return gridMore(ctx, P); } catch (e) { return d; } },
     fromProb(cfg) {
       const X = TK.FracShow; if (!X) return null; const c0 = X.src(cfg), p = X.now(cfg, X.keyOf(cfg, 'decimalgrid')); if (!p) return null;
@@ -284,7 +369,8 @@
     },
     summary: ctx => { const s = ctx.s; return { grid: s.n, wholes: s.G, shaded: count(s, 1), shaded2: count(s, 2), decimal: dec(count(s), s.n), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      if (TK.FracShow && TK.FracShow.draw(ctx)) return;
+      { const r = ctx.tr, y = r && !r.done && !r.k && ctx.dplan && ctx.dplan.steps[0].try; if (y && y.open && !ctx.s.dm) y.open(ctx.s); }      // Try it opens on the empty grid of step 1, not on the shaded one
+      if (TK.FracShow && TK.FracShow.draw(ctx)) { shadeDraw(ctx); return; }
       fitRoom(ctx); ctx._ra = ctx.s._a;
       const { s, v } = ctx, L = layout(s), a = cells(s), n = s.n;
       let g = '';
@@ -305,7 +391,7 @@
       }
       if (s.gl && s.gl.length && ctx.mode === 'show') s.gl.forEach(l => { const w = (l.x1 - l.x0) * L.S / 10, up = l.x1 - l.x0 < 2 && String(l.t).length > 1, f = up ? Math.min(w * 0.72, L.SY * 0.8 / String(l.t).length / 0.6) : Math.min(l.x1 - l.x0 < 2 ? 70 : 150, w * 0.86 / Math.max(1, String(l.t).length * 0.6)), X = l.x0 * L.S / 10 + w / 2, Y = L.SY * (l.y || 0.5); g += `<text class="dg-gl" x="${X}" y="${Y}"${up ? ` transform="rotate(-90 ${X} ${Y})"` : ''} font-size="${f}" font-weight="800" fill="${GC[l.c]}" stroke="#fff" stroke-width="${f / 7}" paint-order="stroke" stroke-linejoin="round" text-anchor="middle" dominant-baseline="central" pointer-events="none">${esc(String(l.t))}</text>`; });
       v.box.innerHTML = `<svg viewBox="${-MX} ${-MT} ${L.W + 2 * MX} ${L.H + MT + MX}" xmlns="${NS}" role="img" aria-label="Decimal grid">${g}</svg>`;
-      size(ctx, L.W + 2 * MX, L.H + MT + MX);
+      size(ctx, L.W + 2 * MX, L.H + MT + MX); shadeDraw(ctx);
       this.remember(ctx);
     },
     parts: '[data-u]', partLabel: (ctx, el) => `${UNIT[ctx.s.n][0].toUpperCase() + UNIT[ctx.s.n].slice(1)} ${+el.dataset.u % ctx.s.n + 1}${ctx.s.G > 1 ? ' of whole ' + (Math.floor(+el.dataset.u / ctx.s.n) + 1) : ''}`,

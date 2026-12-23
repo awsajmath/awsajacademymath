@@ -45,6 +45,10 @@
   const exps = s => { const o = []; for (let e = s.hi; e >= s.lo; e--) o.push(e); return o; };
   const cell = (s, r, e) => (s.r[r] && s.r[r][e]) || [];
   const N = (s, r, e) => cell(s, r, e).length;
+  // the moves in Try it (TK.hand in pvchart.js): a column's blocks as counts
+  const BA = { keys: S => S.pm || S.hv ? null : (S.bU != null || S.op !== 'show' ? [0, 1] : [0]).flatMap(r => exps(S).map(e => r + ':' + e)), n: (S, k) => N(S, +k[0], +k.slice(2)), row: k => +k[0], p: k => +k.slice(2), key: (r, e) => r + ':' + e,
+    set: (S, k, v) => { const r = +k[0], e = +k.slice(2), c = (S.r[r][e] || []).slice(0, v); while (c.length < v) c.push(S.nid++); S.r[r][e] = c; } };
+  const hand = ctx => TK.hand && TK.hand.on(ctx), NF = (s, r, e) => Math.max(N(s, r, e), (s.tm && s.tm.fit && s.tm.fit[r + ':' + e]) || 0);
   const rowU = (s, r) => exps(s).reduce((a, e) => a + N(s, r, e) * Math.pow(10, e - s.lo), 0);       // in units of 10^lo
   const unitsOf = (s, D) => D ? Object.keys(D.d).reduce((a, e) => a + D.d[e] * Math.pow(10, +e - s.lo), 0) : 0;
   function fmtU(s, u) {
@@ -194,10 +198,10 @@
     const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [], bx = {}, F = s._fit || {};
     FC = F.fc || 2; TC = F.tc || 1; TS = F.ts || 1; HEAD = 52 * TS; DIG = 66 * TS; CW = 50 * TS;
     GUT = R > 1 ? 64 * TS : 12;
-    const nAt = e => Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1);
+    const nAt = e => Math.max(NF(s, 0, e), R > 1 ? NF(s, 1, e) : 0, 1);
     // a decimal place keeps its full name (no short name): room for it at 0.8 of the heading size
     E.forEach(e => { cw[e] = Math.max(120, blockWH(si(s, e), nAt(e))[0] + 4, 84 * TS + 24, e < 0 ? PL[e][0].length * 26 * TS * 0.8 * 0.6 + 14 : 0); });
-    for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 * TS : 0));
+    for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), NF(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 * TS : 0));
     const colW0 = s.colm && two(s) && s.op !== 'show' && F.wc !== false ? (E.length + 1) * CW + 40 * TS : 0;
     let matW = GUT + E.reduce((a, e) => a + cw[e], 0), matH = HEAD + rh.reduce((a, h) => a + h, 0) + (R - 1) * PAD;
     let W = matW + (colW0 ? colW0 + 40 : 0) + 16, H = matH + 16;
@@ -210,7 +214,7 @@
     return { E, R, cw, x, bx, rh, ry, matW, matH, colX: matW + 40, colW: colW0, W, H };
   }
   // the most flats (big cubes) any row of a column holds, and the ways to lay them out in rows
-  const most = (s, k) => Math.max(1, ...exps(s).filter(e => si(s, e) === k).map(e => Math.max(N(s, 0, e), two(s) ? N(s, 1, e) : 0)));
+  const most = (s, k) => Math.max(1, ...exps(s).filter(e => si(s, e) === k).map(e => Math.max(NF(s, 0, e), two(s) ? NF(s, 1, e) : 0)));
   const ways = n => { const o = []; for (let c = 1; c <= Math.min(n, 5); c++) if (c === n || Math.ceil(n / c) < Math.ceil(n / (c - 1 || 1)) || c === 1) o.push(c); return o; };
   // choose the written column, the rows of flats and big cubes, and the text scale for this room (called by draw)
   function fitRoom(ctx) {
@@ -309,14 +313,14 @@
     for (let r = 0; r < G.R; r++) {
       const y = G.ry[r], h = G.rh[r];
       G.E.forEach(e => {
-        const n = N(s, r, e), k = si(s, e), ten = n >= 10 && e < 3 - s.off && s.op !== '-', hi = lit === e || (s.lit || []).includes(e) || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
+        const n = N(s, r, e), k = si(s, e), hd = hand(ctx), ten = !hd && n >= 10 && e < 3 - s.off && s.op !== '-', hi = lit === e || (s.lit || []).includes(e) || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
         g += `<rect class="b10-cell c${clamp(k, 0, 3)}${ten ? ' ten' : ''}${hi ? ' hi' : ''}" data-cell="${r}:${e}" x="${G.x[e] + 4}" y="${y}" width="${G.cw[e] - 8}" height="${h}" rx="14"/>`;
         cell(s, r, e).forEach((id, i) => { g += blockSVG(s, k, blockAt(k, i, G.bx[e], y + 4), id, (fresh.has(id) ? ' new' : '') + (selIds.has(id) ? ' sel' : '')); });
         if (ten) {
           const z = TS, bx = G.x[e] + G.cw[e] / 2, by = y + h - DIG - 40 * z;
           g += `<g class="b10-xch" data-xch="${r}:${e}"><rect x="${bx - 100 * z}" y="${by - 30 * z}" width="${200 * z}" height="${62 * z}" rx="${31 * z}"/>` + T(bx, by - 9 * z, '10 or more', 17 * z, 'b10-xt') + T(bx, by + 14 * z, 'Exchange ▸', 21 * z, 'b10-xt') + '</g>';
         }
-        g += W2.qbox(G.x[e] + G.cw[e] / 2, y + h - DIG / 2 - 4, 84 * TS, 58 * TS, `d${r}_${e}`, ctx.shown(`d${r}_${e}`), String(n), 34 * TS, 'b10-dig');
+        if (!hd || (ctx.shown(`d${r}_${e}`) && !(s.tm.t === 'add' && s.tm.to[r + ':' + e] != null))) g += W2.qbox(G.x[e] + G.cw[e] / 2, y + h - DIG / 2 - 4, 84 * TS, 58 * TS, `d${r}_${e}`, ctx.shown(`d${r}_${e}`), String(n), 34 * TS, 'b10-dig');
       });
       if (r === 1) g += T(GUT / 2 + 2, y + G.rh[r] / 2, s.op === '+' ? '+' : s.op === '-' ? '−' : '', 52 * TS, 't-ink');
       if (G.R > 1 && r === 0) g += `<path class="b10-sep" d="M${GUT} ${y + h + PAD / 2}H${G.matW - 8}"/>`;
@@ -384,6 +388,7 @@
   function demo(ctx, P) {
     if (!ctx.start || !PV() || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
     const pl = plan(ctx, P || {}); if (!pl) return null;
+    { const S0 = JSON.parse(ctx.start), sum = pl.sum; TK.hand.counts(pl.steps, S0, BA, { ones: 'blocks', two: pl.cmp ? 'cmp' : sum, given: sum || pl.cmp ? undefined : PV().givenOf(P || {}, pl.v == null ? valOf(S0, S0.aU) : +String(pl.v).replace(/,/g, '')) }); }
     return Object.assign(pl, { eq: pl.eq ? PV().fitRow(ctx, pl.eq) : null, steps: pl.steps.map((st, i) => Object.assign(st, { anim: st.pmAnim || moveBlocks(i) })) });
   }
   function plan(ctx, P) {
@@ -411,7 +416,7 @@
       const L = [A, B], cn = PV().cmpNums(P.text, A), pt = PV().probWords(P);
       // the set-up has both numbers: they are in the words, and the words ask which is more
       const c = ((cn && cn.length === 2 && cn.some(x => near(x, B))) || (/[<>]|\b(greater|greatest|compare|smaller|less|more|bigger|heavier)\b/i.test(pt) && !/\d\s*[+−×÷-]\s*\d|how (much|many)/.test(pt) && inText(A) && txt.includes(String(B)))) && PV().cmpTwo(L, P); if (!c) { const K = PV().placeMore(P, A); return K ? placeDemo(S0, K) : null; }
-      return { eq: c.eq, steps: c.steps.map((st, i) => { const X = {}; c.steps.slice(0, i + 1).forEach(x => x.run(X)); const lit = [].concat(X.lit == null ? [] : X.lit);
+      return { eq: c.eq, cmp: 1, steps: c.steps.map((st, i) => { const X = {}; c.steps.slice(0, i + 1).forEach(x => x.run(X)); const lit = [].concat(X.lit == null ? [] : X.lit);
         return { say: i ? st.say : `Make ${SP('y', PV().numTxt(A))} and ${SP('y', PV().numTxt(B))}.<br>${st.say}`, run: S => { S.lit = lit; exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); }, hi: lit.flatMap(p => [`[data-cell="0:${p}"]`, `[data-cell="1:${p}"]`]) }; }) };
     }
     const K = PV().placeRead(P, A); if (K) { const p = placeDemo(S0, K); if (p) return p; }
@@ -428,7 +433,7 @@
     const hi = Math.max(S0.off === off ? S0.hi : 0, ...D.map(d => d.hi), ...lits), lo = Math.min(-dp, S0.off === off ? S0.lo : 0, ...lits);
     if (hi > 3 - off || lo < -off || hi - lo > 3 || (off && !S0.off && hi > 1)) return null;
     let now = K.v;
-    return { eq: K.eq, steps: K.steps.map((d, i) => {
+    return { eq: K.eq, v: K.v, steps: K.steps.map((d, i) => {
       const was = now, v = now = d.v || now, d0 = digitsOf(was).d, w = digitsOf(v), last = i === K.steps.length - 1, lit = d.lit || [];
       const all = Object.keys(w.d).map(Number).filter(e => e <= w.hi);
       return { say: d.say, hi: lit.map(e => `[data-cell="0:${e}"]`), run: S => {
@@ -535,7 +540,7 @@
     // each row's digits are written under its blocks; the last place worked out stays ? until the answer step
     const lastE = steps.length - 2;
     steps.forEach((st, i) => { const r0 = st.run; st.run = S => { r0(S); exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); if (i === lastE && st.e != null) S.rev['d0_' + st.e] = false; }; });
-    return { eq, steps };
+    return { eq, steps, sum: S0.op };
   }
   // one number: count each place (what number is shown?), or put its blocks in (make 34: how many tens and ones?)
   function oneDemo(S0, A, ans, txt, inText, sp, P) {
@@ -689,6 +694,7 @@
        s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
       fitRoom(ctx);
       const R = render(ctx); v.box.innerHTML = R.svg; size(ctx, R.G.W, R.G.H); s.fresh = [];
+      if (hand(ctx)) { const G = R.G; TK.hand.paint(ctx, BA, { plus: k => { const r = +k[0], e = +k.slice(2); return [G.x[e] + 12, G.ry[r] + G.rh[r] - DIG + 2, G.cw[e] - 24, DIG - 10]; }, piece: (k, i) => blockAt(si(s, +k.slice(2)), i, G.bx[+k.slice(2)], G.ry[+k[0]] + 4) }); }
       let wb = ctx.root.querySelector(':scope > .b10-wside');
       if (ctx.root.classList.contains('wy-side') && s.colm && two(s) && s.op !== 'show' && !(s.hv && s.half)) {
         if (!wb) {
