@@ -6,6 +6,7 @@ The lesson's player (lessons/player/mastery.js) makes the slides from it, lesson
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import LESSONS
+import column
 from draw import T, keep, plain
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
@@ -38,6 +39,7 @@ def page(h):
 
 def main():
     stale = []
+    LESSONS.update(column.lessons())
     for slug, l in LESSONS.items():
         d = os.path.join(ROOT, 'lessons', slug)
         js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'
@@ -49,6 +51,11 @@ def main():
                 stale.append(f'{slug}/{f}')
                 if '--check' not in sys.argv:
                     open(p, 'w', encoding='utf-8', newline='').write(new)
+    # the lessons that have Mastery Practice, for the lesson rows (home page, pacing guide, pathways)
+    p, new = os.path.join(ROOT, 'lessons', 'mastery', 'list.json'), json.dumps(sorted(LESSONS), indent=0) + '\n'
+    if not os.path.isfile(p) or open(p, encoding='utf-8').read() != new:
+        stale.append('mastery/list.json')
+        if '--check' not in sys.argv: open(p, 'w', encoding='utf-8').write(new)
     print('\n'.join(stale) or 'up to date')
     sys.exit(1 if stale and '--check' in sys.argv else 0)
 

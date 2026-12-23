@@ -5,7 +5,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
 const PORT = process.argv[2] || 8123, ONLY = process.argv[3], DIR = path.join(__dirname, '../../../..');
 const SL = fs.readdirSync(DIR).filter(d => fs.existsSync(path.join(DIR, d, 'mastery.js')) && /^(pk|k|g\d)-/.test(d) && (!ONLY || d.startsWith(ONLY)));
 let ok = 0, bad = 0; const no = (t, m) => { bad++; console.log('  ✗', t, m); }, yes = () => { ok++; };
-const core = s => String(s).replace(/^No\. .*= ([\d,]+)\..*$|^Yes\. .*= ([\d,]+)\.$/, '$1$2').replace(/^QR /, '').split(' ')[0];
+const core = s => String(s).replace(/^No\. .*= ([\d,]+(?:\.\d+)?)\..*$|^Yes\. .*= ([\d,]+(?:\.\d+)?)\.$/, '$1$2').replace(/^QR /, '').split(' ')[0];
 async function lesson(b, l) {
   const w = {}; new Function('window', fs.readFileSync(path.join(DIR, l, 'mastery.js'), 'utf8'))(w);
   const M = w.MASTERY, P = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).map((p, i) => ({ q: 'mastery-' + (i + 1), a: core(p.atext), t: p.text, tools: p.tools }));
