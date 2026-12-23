@@ -41,6 +41,8 @@
   const TENS = { twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 }, ONES = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9 };
   const wordNum = t => t.replace(re('\\b(' + Object.keys(TENS).join('|') + ')(?:-(' + Object.keys(ONES).join('|') + '))?\\b', 'g'), (m, x, y) => TENS[x] + (ONES[y] || 0));
 
+  // a rule whose parts are read by the counting tools from the part's own words only (counters.js slideEl), never from the whole slide
+  const pw = f => Q => { const L = f(Q); if (L) L.forEach(o => { if (o) o.pw = 1; }); return L; };
   const RULES = [
     // "Look at the ones. Circle the additions that need an exchange." / "Circle all that cross a 10."
     Q => {
@@ -311,7 +313,7 @@
       m = W.match(/^(?:\W*)(\d+) is greater than my number\. Circle the numbers it could be\. ([\d ]+)$/); if (m) return cmp(+m[1], nums(m[2]), '>');
       return null; },
     // 41 problems no tool had steps for (Tim, 23 Dec: "keep going on everything"): numbers inside the picture, points on a line, percents
-    Q => { const W = Q.W, X = Q.X, K = Q.K, k = Q.k, c = Q.c; let m;
+    pw(Q => { const W = Q.W, X = Q.X, K = Q.K, k = Q.k, c = Q.c; let m;
       // a point on a line of equal parts
       const read = (f, d, fin, from = 0, to = 1) => { const v = num(f); return { x: f, t: 'Which fraction is at the point?', n: [], v: [v], a: f, lead: 'Read the point.', fin, only: 1, whole: 1, set: [{ from, to, den: d, labels: 'ends', marks: [{ at: f, show: '?', answer: f }] }] }; };
       // one point, two names: count the spaces on each line (g5: "Write the point two ways": line A in sixths, line B in thirds)
@@ -366,7 +368,7 @@
       m = W.match(/^(\d) tens\. Count in 10s\.$/); if (m) return [{ x: `${m[1]} tens`, t: 'How many?', n: [], v: [m[1] * 10], a: String(m[1] * 10), lead: 'Count the tens.', fin: '' }];
       m = /^Match each double/.test(W) && all(K, 'Double (\\d+) → (\\d+ \\+ \\d+)'); if (m && m.length > 1) return m.map(x => sum(x[2], `${x[2]} is Double ${b(x[1])}.`, { set: [{ n: 2 * x[1], layout: 'domino', parts: [+x[1], +x[1]] }] }));
       if (/remainder of 1 when you divide by 5/.test(W)) return [sum('1 × 5', `Then 1 more is 6. Numbers that end in ${b(6)} have 1 left: ${b('4,326')}.`), sum('2 × 5', `Then 1 more is 11. Numbers that end in ${b(1)} have 1 left: ${b('6,781')} and ${b('3,551')}.`)];
-      return null; },
+      return null; }),
   ];
   window.AwsajProbParts = { rules: Q => { const out = []; RULES.forEach(r => { let L = null; try { L = few(r(Q)); } catch (e) { L = null; } if (L) out.push(L); }); return out; } };
 }());

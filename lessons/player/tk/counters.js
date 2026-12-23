@@ -224,7 +224,7 @@
      holds each answer box with its answer. A P that is not the problem on screen (a test, an old caller) is read from P. */
   const PROB = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   function slideEl() {
-    const pe = TK.probEl(); if (pe && !pe.isConnected) return null;      // one part of a problem (tk.js partsOf): its own words, not the whole slide's
+    const pe = TK.probEl(); if (pe && pe.dataset && pe.dataset.pw) return null;      // one part of a problem that is read by its own words (probparts.js pw)
     try {
       const cp = window.AwsajPlayer && window.AwsajPlayer.currentProblem && window.AwsajPlayer.currentProblem(); if (!cp || !cp.key) return null;
       const nv = window.AwsajNav, toc = (nv && (typeof nv.toc === 'function' ? nv.toc() : nv.toc)) || [];

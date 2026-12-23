@@ -1017,7 +1017,7 @@
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
     // (the number line's stops are made for one part: 65, 70, 100. Another part starts without them)
     for (const o of L) {
-      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; o.el = e;
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
       const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
