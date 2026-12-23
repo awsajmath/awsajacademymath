@@ -30,7 +30,7 @@ const CASES = [
       const card = () => C("c=>{const t=c.root.querySelector('.tr-card');return t?t.innerText.replace(/\\s+/g,' '):''}");
       await tap('[data-mode="try"]'); await p.waitForTimeout(400);
       for (let i = 0; i < 14; i++) {
-        const t = await C("c=>c.tr?{k:c.tr.k,read:!!c.tr.read,done:!!c.tr.done,move:c.tr.move,slots:c.tr.slots.map(s=>({a:s.a,opts:s.opts,say:s.say})),n:c.stp.list.length,T:c.s.T||null,D:c.s.T&&c.s.D?{R:c.s.D.R,C:c.s.D.C}:null,once:!!(c.dplan.steps[c.tr.k].try||{}).once}:null");
+        const t = await C("c=>c.tr?{k:c.tr.k,read:!!c.tr.read,done:!!c.tr.done,move:c.tr.move,slots:c.tr.slots.map(s=>({a:s.a,opts:s.opts,say:s.say})),n:c.stp.list.length,T:typeof c.s.T==='object'&&c.s.T||(c.s.T0?{m:c.s.T0,N:c.s.T,G:c.s.G,E:c.s.E,mode:c.s.mode}:null),D:c.s.D?{R:c.s.D.R,C:c.s.D.C}:null,once:!!(c.dplan.steps[c.tr.k].try||{}).once}:null");
         if (!t) throw Error('no Try it'); await shot(); if (process.env.ONE) console.log(JSON.stringify(t).slice(0, 300), '|', await card());
         if (t.read) { if (t.k === t.n - 1) break; await tap('[data-dm="tnext"]'); await p.waitForTimeout(SHOT ? 1300 : 250); continue; }
         const chk = () => tap('[data-dm="tcheck"]').then(() => p.waitForTimeout(60));
@@ -47,7 +47,7 @@ const CASES = [
         else if (T && T.m === 'color') { await chk(); await notYet('color'); const to = await C('c=>c.dplan.steps[c.tr.k].try.to'); for (let k = 0; k < to; k++) small(await tap(`[data-hand="on${k}"]`)); }
         else if (T && T.m === 'cut') { await chk(); await notYet('cut'); const g = await C("c=>{const m=c.svg().getScreenCTM(),T=c.s.T,to=c.dplan.steps[c.tr.k].try.to,k=T.geo[0]+T.geo[1]*to;const h=c.svg().querySelector('g[data-hand=\"cut\"] circle').getBoundingClientRect(),x=h.x+h.width/2,y=h.y+h.height/2;return T.ax==='r'?[x,y,x,m.d*k+m.f]:[x,y,m.a*k+m.e,y]}"); await p.mouse.move(g[0], g[1]); await p.mouse.down(); await p.mouse.move((g[0] + g[2]) / 2, (g[1] + g[3]) / 2, { steps: 3 }); await p.mouse.move(g[2], g[3], { steps: 3 }); await p.mouse.up(); await p.waitForTimeout(250); }
         else if (T && T.m === 'slide') { await chk(); await notYet('slide'); const q = await at('[data-hand="slide"]'), d = await C('c=>c.s.T.px*c.svg().getScreenCTM().a'); small(q); await p.mouse.move(q[0], q[1]); await p.mouse.down(); await p.mouse.move(q[0] - d / 2, q[1], { steps: 4 }); await p.mouse.move(q[0] - d, q[1], { steps: 4 }); await p.mouse.up(); await p.waitForTimeout(250); }
-        else if (T && /^(jump|hop)$/.test(T.m)) await JUMP(t, { tap, chk, notYet, at, small });
+        else if (T && /^(jump|hop|plate|pile)$/.test(T.m)) await JUMP(t, { C, tap, chk, notYet, at, small });
         else if (t.move && !(T && T.m === 'look')) throw Error('no way to do this move');
         if (SHOT && t.move) await shot(); await chk(); await p.waitForTimeout(SHOT ? 2600 : 300); const c = await card(); if (!t.slots.some(s => s.say) && !/Right!/.test(c)) throw Error(`step ${t.k + 1}: the right one is not "Right!": ${c}`);
         const fit = await C("c=>{const r=c.root.querySelector('.dm-nav').getBoundingClientRect();return r.bottom<=innerHeight+1&&r.right<=innerWidth+1}"); if (!fit) throw Error('the card is cut off');
@@ -64,6 +64,9 @@ const CASES = [
 // the counting stick and the two lines (tap: the next jump) and the number track (tap the square to land on)
 async function JUMP(t, U) {
   const T = t.T, { tap, chk, notYet, small } = U;
+  // share and group: tap each plate, or the box
+  if (T.m === 'plate') { small(await tap('rect[data-plate="0"][fill="transparent"]')); await chk(); await notYet('share'); for (let k = 1; k < T.G; k++) await tap(`[data-plate="${k}"]`); return; }
+  if (T.m === 'pile') { const box = '.w2-lab'; small(await U.at('[data-pile]')); await chk(); await notYet('group'); for (let k = 0; k < 60; k++) { const n = await U.C('c=>c.s.it.filter(x=>x.loc<0).length'); if (T.mode === 'group' ? n < T.E : !n || n < T.G && n === T.N % T.G) break; await tap(box); } return; }
   if (T.m === 'jump') { small(await tap('[data-hand="jump"]')); if (T.to > 1) { await chk(); await notYet('count of jumps'); for (let k = 1; k < T.to; k++) await tap('[data-hand="jump"]'); } else if (T.max > 1) { await tap('[data-hand="jump"]'); await chk(); await notYet('count of jumps'); await tap('[data-hand="back"]'); } }
   else { await chk(); await notYet('hop'); const w = T.to[0] + (T.to[0] - T.st), z = await U.at(`[data-hand="v${w}"]`); if (z && !T.to.includes(w)) { await tap(`[data-hand="v${w}"]`); await chk(); await notYet('hop'); await tap('[data-hand="back"]'); } for (const v of T.to) small(await tap(`[data-hand="v${v}"]`)); }
 }

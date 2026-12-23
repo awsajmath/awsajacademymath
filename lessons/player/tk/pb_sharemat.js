@@ -61,15 +61,17 @@
   function nameOf(cfg) { const k = String(cfg.item || cfg.kind || 'counter').toLowerCase().replace(/^red cubes$/, 'red cube').replace(/^ten rods$|^ten$/, 'ten').replace(/^flat$|^hundreds$/, 'hundred').replace(/^thousands$/, 'thousand').replace(/^sweets?$/, 'counter'), one = ONE[k] || (/s$/.test(k) ? k.slice(0, -1) : k); return [one, MANY[one] || one + 's']; }
   const pick = at => { const m = String(at || '').trim().match(/^(yes|no|true|false)\b/i); return m ? m[1].toLowerCase() : null; };
   function demoSM(ctx, P) { const p = demoSM0(ctx, P); return p || !window.AwsajArr || !ctx.start || def.redirect(ctx.cfg || {}, P) ? p : window.AwsajArr.more(P, { look: 'plates', G: JSON.parse(ctx.start).G }); }
+  // Try it: the student's own taps on the tool's plates or its box (tap below); S.T.m: what has the blue dashes
+  const HAND = (m, ask, check, k) => ({ move: true, ask, start: S => { S.T0 = m; S.Tk = k; }, check });
   function demoSM0(ctx, P) {
     if (!ctx.start || def.redirect(ctx.cfg || {}, P)) return null; const cfg = ctx.cfg || {}, S0 = JSON.parse(ctx.start), ARR = window.AwsajArr, W = ARR ? ARR.words(P || {}) : { t: '', at: '' }, t = W.t, E = TK.EQ, V = ARR ? ARR.vals(P || {}) : [];
     const [one, many] = nameOf(cfg), nm = n => `${n} ${n === 1 ? one : many}`, PL = PLN[S0.plate], pl = n => `${n} ${S0.mode === 'share' || S0.mode === 'fair' ? (S0.plate === 'hoop' ? (n === 1 ? 'group' : 'groups') : n === 1 ? PL[0] : PL[1]) : n === 1 ? 'group' : 'groups'}`, p1 = S0.plate === 'hoop' ? 'group' : PL[0];
-    const go = (a, eq, kind) => ({ kind, eq, steps: a.map((x, i) => ({ say: x.say, run: x.run || (() => {}), anim: c => def.moves(c, i, x.mv) })) }), T = S0.T, G = S0.G, U = { ten: 10, hundred: 100, thousand: 1000 }[one] || 0;
+    const go = (a, eq, kind) => ({ kind, eq, steps: a.map((x, i) => ({ say: x.say, run: x.run || (() => {}), try: x.try, anim: c => def.moves(c, i, x.mv) })) }), T = S0.T, G = S0.G, U = { ten: 10, hundred: 100, thousand: 1000 }[one] || 0;
     if (S0.mode === 'fair') {
       const c = counts(S0), same = c.every(x => x === c[0]); if (!S0.it.length || c.some(x => !x || x > 12) || /sets of|shows? (?:fourths|thirds|halves)|draw 1 more|\bodd\b|output/i.test(t)) return null;
       const say = pick(W.at), tf = /true[\s|]*false/i.test(t), verd = tf ? (same ? 'True' : 'False') : same ? 'Yes' : 'No'; if (say && say !== verd.toLowerCase()) return null;
       const F = c.filter((x, i) => c.indexOf(x) === i), odd = F.length === 2 ? F.map(v => [v, c.filter(x => x === v).length]).sort((a, b) => a[1] - b[1])[0] : null, wd = /halves|half/i.test(t) ? 'halves' : /fourth/i.test(t) ? 'fourths' : /fair/i.test(t) ? 'fair' : 'equal', who = /not (?:equal|the same)/i.test(t) && !/yes\W*no|\bis \w+ right/i.test(t), un = /circle equal or unequal/i.test(t), hue = i => c[i] === (odd ? odd[0] : Math.max(...c)) ? '#FFD8B5' : '#CDEFDB';
-      const L = [{ say: `Count each ${p1}.`, mv: 'count' }, same ? { say: `${c.join(', ')}.<br>Every ${p1} has ${bb(c[0])}.` } : { say: `${c.join(', ')}.<br>${c.length === 2 ? `${bb(c[0])} and ${bb(c[1])} are not the same.` : odd && odd[1] === 1 ? `One ${p1} has ${sp('o', odd[0])}. The others have ${sp('g', F.find(x => x !== odd[0]))}.` : 'They are not all the same.'}`, run: S => { c.forEach((_, i) => { S.col['g' + i] = hue(i); }); }, mv: 'light' }];
+      const L = [{ say: `Count each ${p1}.`, mv: 'count' }, same ? { say: `${c.join(', ')}.<br>Every ${p1} has ${bb(c[0])}.`, try: { ask: `${c.join(', ')}.<br>Is every ${p1} the same? [[Yes|No:Yes]]` } } : { say: `${c.join(', ')}.<br>${c.length === 2 ? `${bb(c[0])} and ${bb(c[1])} are not the same.` : odd && odd[1] === 1 ? `One ${p1} has ${sp('o', odd[0])}. The others have ${sp('g', F.find(x => x !== odd[0]))}.` : 'They are not all the same.'}`, try: { ask: `${c.join(', ')}.<br>Is every ${p1} the same? [[Yes|No:${same ? 'Yes' : 'No'}]]` }, run: S => { c.forEach((_, i) => { S.col['g' + i] = hue(i); }); }, mv: 'light' }];
       const res = same ? (wd === 'equal' ? 'equal' : wd) : un ? 'unequal' : `not ${wd}`;
       const fix = !same && c.length === 2 && (c[0] + c[1]) % 2 === 0 && /equal is/i.test(t);
       L.push({ say: `${who && odd ? `The ${p1} with ${sp('a', odd[0])} is not the same.` : `${un ? '' : `${sp('a', verd)}. `}The groups are ${un ? sp('a', res) : res}.`}` + (fix ? `<br>Equal is ${sp('a', T / 2)} in each group.` : '') + E.end(same ? `Every ${p1} has the same number.` : wd === 'halves' ? 'Halves are 2 equal groups.' : wd === 'fourths' ? 'Fourths are 4 equal groups.' : 'The numbers are not all the same.', wd === 'halves' ? `Halves are ${bb(2)} equal groups.` : wd === 'fourths' ? `Fourths are ${bb(4)} equal groups.` : wd === 'fair' ? 'Fair means the same for everyone.' : 'Equal groups have the same number.'), run: fix ? S => { while (def.evenOne(S)); S.col = {}; } : undefined, mv: 'light' });
@@ -79,13 +81,13 @@
     if (S0.pairs) {
       if (!/odd|even|partner|pair/i.test(t) && !/odd|even|partner/i.test(W.at) || /count in 2s/i.test(t) || T < 2 || G !== 2) return null;
       const k = Math.floor(T / 2), o = T % 2, r = o ? 'odd' : 'even', many1 = many;
-      return go([{ say: `${sp('y', nm(T))}.<br>Put them in pairs.`, mv: 'in' }, { say: `Make 1 pair. Each one has a partner.`, run: S => { def.round(S); } }, ...(k > 1 ? [{ say: `Make more pairs: ${k > 6 ? `2, 4, 6 … ${2 * k}` : Array.from({ length: k }, (_, i) => 2 * i + 2).join(', ')}.<br>${bb(k)} pairs.${o ? '' : ' None left over.'}`, run: S => { while (def.dealOne(S)); } }] : []),
+      return go([{ say: `${sp('y', nm(T))}.<br>Put them in pairs.`, mv: 'in' }, { say: `Make 1 pair. Each one has a partner.`, run: S => { def.round(S); } }, ...(k > 1 ? [{ say: `Make more pairs: ${k > 6 ? `2, 4, 6 … ${2 * k}` : Array.from({ length: k }, (_, i) => 2 * i + 2).join(', ')}.<br>${bb(k)} pairs.${o ? '' : ' None left over.'}`, try: HAND('pile', 'Make more pairs. Tap the box: 1 goes in at a time.', S => pileN(S) < (T % 2 ? 2 : 1) && counts(S).every(n => n === k || o && n === k + 1) ? true : `${pileN(S)} left in the box. Make more pairs.`), run: S => { while (def.dealOne(S)); } }] : []),
         { say: `${o ? `1 ${one} has no partner.` : `Every ${one} has a partner.`}<br>${T} is ${sp('a', r)}.` + E.end(o ? 'An odd number has 1 left over.' : 'An even number has none left over.', o ? `${bb(T)} is odd: ${bb(1)} left over.` : `${bb(T)} is even: none left over.`), mv: o ? 'pile' : 'light' }], d => small(`${E.g(T)}<b>is</b>${E.a(r, d)}`), 'pairs');
     }
     if (S0.mode === 'group') {
       const e = S0.E, n = Math.floor(T / e), l = T % e; if (e < 1 || n < 1 || /empty seats|round up/i.test(t) || V.length && !V.some(x => x === n || x === T)) return null;
       const half = one === 'half', ask = d => /÷/.test(t) || +TK.util.grade().replace(/\D/g, '') >= 2 ? `${E.g(T)}${E.op('/')}${E.g(e)}<span class="eq-op">=</span>${E.a(l ? `${n} r ${l}` : n, d)}` : small(`${E.g(T)}<b>in groups of</b>${E.g(e)}${E.a(n, d)}`);
-      return go([{ say: `${sp('y', nm(T))}.<br>${half ? 'Every 2 halves make 1 whole.' : `Make groups of ${sp('y', e)}.`}`, mv: 'in' }, { say: `Take ${bb(e)}. That is ${half ? '1 whole' : '1 group'}.`, run: S => { def.makeGroup(S); } }, ...(n > 1 ? [{ say: `Keep making groups of ${e}: ${n > 6 ? `${e}, ${2 * e}, ${3 * e} … ${n * e}` : Array.from({ length: n }, (_, i) => (i + 1) * e).join(', ')}.<br>${l ? `${bb(l)} left. Not enough for a group.` : 'None left.'}`, run: S => { while (def.makeGroup(S)); } }] : []),
+      return go([{ say: `${sp('y', nm(T))}.<br>${half ? 'Every 2 halves make 1 whole.' : `Make groups of ${sp('y', e)}.`}`, mv: 'in' }, { say: `Take ${bb(e)}. That is ${half ? '1 whole' : '1 group'}.`, run: S => { def.makeGroup(S); } }, ...(n > 1 ? [{ say: `Keep making groups of ${e}: ${n > 6 ? `${e}, ${2 * e}, ${3 * e} … ${n * e}` : Array.from({ length: n }, (_, i) => (i + 1) * e).join(', ')}.<br>${l ? `${bb(l)} left. Not enough for a group.` : 'None left.'}`, try: HAND('pile', `Keep making groups of ${e}. Tap the box.`, S => S.hoops && counts(S).every(x => x === e) && pileN(S) < e ? true : counts(S).some(x => x !== e) ? `Put ${e} in each group.` : `${pileN(S)} left. Make more groups of ${e}.`), run: S => { while (def.makeGroup(S)); } }] : []),
         { say: `Count the groups: ${sp('a', half ? `${n} wholes` : `${n} ${n === 1 ? 'group' : 'groups'}`)}${l ? `, ${sp('a', `${l} left over`)}` : ''}.` + E.end(`${n} × ${e}${l ? ` + ${l}` : ''} = ${T}`, `${n === 1 ? `${bb(1)} group` : `${bb(n)} groups`} of ${bb(e)} ${n === 1 ? 'makes' : 'make'} ${bb(n * e)}.`), run: S => { S.rev.n = true; S.rev.r = true; }, mv: 'plates' }], ask, 'group');
     }
     if (S0.mode === 'share') {
@@ -93,8 +95,9 @@
       const big = U && new RegExp('(?<![\\d,])' + String((T * U).toLocaleString('en-US')).replace(/,/g, ',?') + '(?![\\d,])').test(t.replace(/(\d),(?=\d{3})/g, '$1,')), ask = d => big ? small(`${E.g((T * U).toLocaleString('en-US'))}${E.op('/')}${E.g(G)}<span class="eq-op">=</span>${E.a((e * U).toLocaleString('en-US'), d)}`) : /÷/.test(t) || +TK.util.grade().replace(/\D/g, '') >= 2 ? `${E.g(T)}${E.op('/')}${E.g(G)}<span class="eq-op">=</span>${E.a(l ? `${e} r ${l}` : e, d)}` : small(`${E.g(T)}<b>shared by</b>${E.g(G)}${E.a(e, d)}`);
       if (U && !big && V.length && !V.includes(e)) return null;
       const L = [{ say: `${big ? `${(T * U).toLocaleString('en-US')} is ` : ''}${sp('y', nm(T))}. ${sp('y', pl(G))}.<br>Share ${T === 1 ? 'it' : 'them'} equally.`, run: S => { if (U) S.it.forEach(x => { S.col['o' + x.id] = { 10: '#F2C230', 100: '#2E9E4F', 1000: '#2F6FD0' }[U]; }); }, mv: 'in' }];
-      if (e > 1) L.push({ say: `Put ${bb(1)} ${one} ${p1 === 'child' ? 'with' : p1 === 'plate' ? 'on' : 'in'} each ${p1}.`, run: S => { def.round(S); } });
-      if (e > 2) L.push({ say: `Again: 1 more for each ${p1}.`, run: S => { def.round(S); } });
+      const on1 = p1 === 'child' ? 'with' : p1 === 'plate' ? 'on' : 'in', EACH = k => S => { const c = counts(S); return c.every(x => x === k) ? true : c.every(x => x === k - 1) ? `Tap each ${p1}.` : `Has every ${p1} got ${k}?`; };
+      if (e > 1) L.push({ say: `Put ${bb(1)} ${one} ${on1} each ${p1}.`, try: G <= 10 ? HAND('plate', `Put 1 ${one} ${on1} each ${p1}. Tap each ${p1}.`, EACH(1), 1) : undefined, run: S => { def.round(S); } });
+      if (e > 2) L.push({ say: `Again: 1 more for each ${p1}.`, try: G <= 10 ? HAND('plate', `Again: 1 more for each ${p1}. Tap each ${p1}.`, EACH(2), 2) : undefined, run: S => { def.round(S); } });
       L.push({ say: `${e > 1 ? 'Go on until you cannot share any more.' : `Put 1 ${one} ${p1 === 'child' ? 'with' : p1 === 'plate' ? 'on' : 'in'} each ${p1}.`}<br>Each ${p1} has ${sp('a', nm(e))}${l ? `, ${sp('a', `${l} left over`)}` : ''}.${big ? ` ${nm(e)} = ${sp('a', (e * U).toLocaleString('en-US'))}.` : ''}` + E.end(`Every ${p1} has the same number.`, `${bb(T)} shared by ${bb(G)} is ${bb(e)} each.`), run: S => { while (def.dealOne(S)); S.rev.e = true; S.rev.r = true; } });
       return go(L, ask, 'share');
     }
@@ -296,7 +299,7 @@
     summary: ctx => { const s = ctx.s; return { mode: s.mode, total: s.mode === 'build' ? onPlates(s) : s.T, pile: s.mode === 'build' ? null : pileN(s), plates: counts(s), G: s.G, E: s.E, hoops: s.hoops, plate: s.plate, kind: s.kind, pairs: s.pairs, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       if ((ctx.s.D || ctx.tr) && window.AwsajArr && window.AwsajArr.draw(ctx, 'Equal groups on plates')) return;
-      const s = ctx.s, rm = ctx.room(), plan = !!(ctx.mode === 'show' && ctx.dplan && ctx.stp && ctx.stp.demo); let best = null;
+      const s = ctx.s, rm = ctx.room(), plan = !!((ctx.mode === 'show' || ctx.tr && ctx.tr.move) && ctx.dplan && ctx.stp && ctx.stp.demo); let best = null;
       Object.defineProperty(s, '_pl', { value: plan, writable: true, configurable: true, enumerable: false });
       const setW = w => Object.defineProperty(s, '_w', { value: w, writable: true, configurable: true, enumerable: false });
       const setC = c => Object.defineProperty(s, '_cols', { value: c, writable: true, configurable: true, enumerable: false });
@@ -321,6 +324,7 @@
       }
       s.it.forEach(x => { const q = pos[x.id]; if (!q) return; g += `<g class="pb-it${ids.has(x.id) ? ' sel' : ''}" data-it="${x.id}"><rect class="w2-hit" x="${q.x - q.z / 2 - 3}" y="${q.y - q.z / 2 - 3}" width="${q.z + 6}" height="${q.z + 6}" rx="8"/>${PB.item(s.kind, q.x, q.y, q.z, s.col['o' + x.id])}</g>`; });
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${Gm.H}" xmlns="${NS}" role="img" aria-label="Share and group: ${s.T} on ${nC(s)} ${esc(P[1])}">${g}</svg>`;
+      if (s.T0 && ctx.tr && ctx.tr.move && !ctx.tr.done) { ctx.svg().setAttribute('data-try', s.T0); if (s.T0 === 'plate') ctx.svg().insertAdjacentHTML('beforeend', Gm.cells.slice(0, nC(s)).map((q, i) => `<rect data-plate="${i}" x="${q.x - 6}" y="${q.y - 14}" width="${q.w + 12}" height="${q.h + 60}" fill="transparent" style="cursor:pointer"/>`).join('')); const v = s.T0 === 'pile' ? (pileN(s) ? '.pb-pile' : '') : pileN(s) ? '.pb-plate' : ''; if (v) ctx.v.box.querySelectorAll(v).forEach(e => { e.style.stroke = '#1857b8'; e.style.strokeWidth = 6; e.style.strokeDasharray = '13 9'; }); }
       size(ctx, W, Gm.H);
     },
     parts: '[data-it], [data-plate], [data-pile]',
@@ -333,6 +337,11 @@
     tap(ctx, el) {
       TK.closePops();
       const s = ctx.s, c = k => el.closest && el.closest(k), n = pileN(s);
+      // Try it, "tap each plate": a tap on a plate (or on what is on it) puts 1 there; a plate that has enough gives 1 back
+      if (s.T0 === 'plate' && ctx.tr && ctx.tr.move) {
+        const o = c('[data-it]') && s.it.find(x => x.id === +c('[data-it]').dataset.it), p = c('[data-plate]') ? +c('[data-plate]').dataset.plate : o ? o.loc : -1; if (p < 0) return;
+        const on = at(s, p); ctx.sel = null; return ctx.act(() => on.length >= s.Tk ? this.moveTo(s, [on[on.length - 1].id], -1) : n ? this.moveTo(s, [at(s, -1).pop().id], p) : false);
+      }
       if (c('[data-it]')) {
         const i = +c('[data-it]').dataset.it, x = s.it.find(o => o.id === i); if (!x) return;
         ctx.sel = null;

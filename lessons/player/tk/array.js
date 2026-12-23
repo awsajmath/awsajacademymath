@@ -407,7 +407,7 @@
   ARR.kit = { HUE, chip, chipW };
   // draw the step's picture in a tool's box; true when it did (the tool's own drawing is for Try it)
   ARR.draw = (ctx, label) => {
-    if (ctx.tr && ctx.s.T) return ARR.hand(ctx, label);
+    if (ctx.tr && ctx.s.T && ctx.s.T.m) return ARR.hand(ctx, label);
     const D = ctx.s.D || (ctx.tr && ctx.dplan && ctx.dplan.steps.D0); if (!D || ctx.mode !== 'show') return false;
     const rm = ctx.room(), S = ARR.scene(D, rm.w, rm.h - 4);
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${e1(S.W)} ${e1(S.H)}" xmlns="${NS}" role="img" aria-label="${esc(label || 'Show me picture')}" data-scene="1">${S.svg}</svg>`;
