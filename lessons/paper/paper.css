@@ -121,7 +121,7 @@
 
 /* homework inside the lesson (player/homework.js; Tim, 23 Dec: "the same style as the rest of the lesson"): no box around the
    question, its number at the slide's top left and its words in the middle, as on the lesson's own slides */
-section[data-sec="Homework"] .pp-body{left:110px;right:110px;top:126px;bottom:14px}
+section[data-sec="Homework"] .pp-body{left:110px;right:110px;top:max(126px,var(--st-top,0px));bottom:max(14px,var(--st-bot,0px))}
 section[data-sec="Homework"] .pp-card{border:0;border-radius:0;padding:0;max-width:none;justify-content:center;gap:24px}
 section[data-sec="Homework"] .pp-ch{justify-content:center;text-align:center}
 section[data-sec="Homework"] .pp-card.pp-side .pp-ch{justify-content:flex-start;text-align:left}

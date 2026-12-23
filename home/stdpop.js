@@ -128,8 +128,9 @@
   }
   // the Standards page counts (home/std_counts.json, lessons/_kit/build_ws_extra.js): {code: [lessons, IXL, MW4K]}
   let N = null, NP = null;
+  const data = () => D;   // the index once load() is done (home/pacing.js: every lesson with a standard)
   const counts = () => NP || (NP = fetch(ROOT + 'home/std_counts.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(d => (N = d)));
   const count = c => (N && N[eeKey(c)]) || null;
-  window.AwsajStd = { load, chips, fill, ixl, loadX, gradeOf, close, counts, count };
+  window.AwsajStd = { load, data, chips, fill, ixl, loadX, gradeOf, close, counts, count };
   load();
 })();
