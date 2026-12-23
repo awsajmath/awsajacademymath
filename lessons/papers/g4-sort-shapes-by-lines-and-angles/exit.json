@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Sort shapes by lines and angles",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Sort_shapes_by_lines_and_angles-exit-1",
+   "n": 1,
+   "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+   "kind": "text",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture.",
+   "ccss": "4.G.A.2",
+   "source_lesson": {
+    "title": "Sort shapes by lines and angles",
+    "url": "lessons/g4-sort-shapes-by-lines-and-angles/",
+    "problem": "Exit 1"
+   },
+   "answer": "B",
+   "answer_full": "B",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 559.0 155.0\" width=\"559.0\" height=\"155.0\"><g transform=\"translate(4.0,10.0)\"><polygon points=\"8.0,8.0 148.0,8.0 148.0,93.0 8.0,93.0\" fill=\"#d5e1ef\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"82.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(204.0,10.0)\"><polygon points=\"43.0,8.0 163.0,8.0 128.0,93.0 8.0,93.0\" fill=\"#d5e1ef\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"289.5\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text><g transform=\"translate(419.0,0.0)\"><polygon points=\"8.0,8.0 128.0,103.0 8.0,103.0\" fill=\"#d5e1ef\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"487.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">C</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we need 2 things.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Sort_shapes_by_lines_and_angles-exit-2",
+   "n": 2,
+   "prompt": "Which one is a right triangle? Write the letter.",
+   "kind": "text",
+   "answer_line": "___",
+   "read_aloud": "Say: \"Which one is a right triangle? Write the letter.\" Point to the picture.",
+   "ccss": "4.G.A.2",
+   "source_lesson": {
+    "title": "Sort shapes by lines and angles",
+    "url": "lessons/g4-sort-shapes-by-lines-and-angles/",
+    "problem": "Exit 2"
+   },
+   "answer": "C",
+   "answer_full": "C",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 532.0 194.0\" width=\"532.0\" height=\"194.0\"><g transform=\"translate(4.0,34.0)\"><polygon points=\"58.0,8.0 128.0,108.0 8.0,108.0\" fill=\"#d5e1ef\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"72.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><g transform=\"translate(184.0,44.0)\"><polygon points=\"8.0,8.0 68.0,98.0 178.0,98.0\" fill=\"#d5e1ef\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"277.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text><g transform=\"translate(414.0,0.0)\"><polygon points=\"53.9,8.0 106.3,142.4 8.0,73.5\" fill=\"#d5e1ef\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"/></g><text x=\"471.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">C</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find a right triangle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  }
+ ]
+}
