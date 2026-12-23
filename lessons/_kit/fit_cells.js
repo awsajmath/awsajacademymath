@@ -59,7 +59,7 @@ function fitPage() {
       const A = [...c.querySelectorAll('p.ans, p.choices')].filter(p => !p.closest('.lch')), f0 = A.map(px), inner = A.map(p => [...p.querySelectorAll('.u.nu[style*="font-size"]')].map(u => [u, px(u)]));
       const V = [...c.querySelectorAll('.vis svg[data-wp]')], s0 = V.map(s => { const r = s.getBoundingClientRect(); return [r.width, r.height]; });
       const line = k => A.forEach((p, i) => { p.style.fontSize = (f0[i] * k / mm).toFixed(2) + 'mm'; });
-      const pic = k => V.forEach((s, i) => { s.style.width = (s0[i][0] * k).toFixed(1) + 'px'; s.style.height = (s0[i][1] * k).toFixed(1) + 'px'; s.style.minHeight = '0'; });
+      const pic = k => V.forEach((s, i) => { s.style.width = (s0[i][0] * k).toFixed(1) + 'px'; s.style.height = (s0[i][1] * k).toFixed(1) + 'px'; s.style.minHeight = '0'; if (k < 1) s.closest('.vis').style.setProperty('min-height', '0', 'important'); else s.closest('.vis').style.removeProperty('min-height'); });
       let best = null;
       for (const kp of [1, .94, .88, .82, .76, .7, .64, .58, .52]) { for (const kl of [1, .95, .9, .85, .8, .75, .7, .65]) {
         const cost = (1 - kp) * 1.1 + (1 - kl); if (best && cost >= best.cost) continue;
@@ -69,6 +69,7 @@ function fitPage() {
       line(best.kl); pic(best.kp);
       if (best.kl < 1) A.forEach(p => note(p.matches('p.ans') ? 'p.ans' : 'p.choices', p, `;font-size:${p.style.fontSize}`));
       if (best.kp < 1) V.forEach(s => note('svg', s, `;width:${s.style.width};height:${s.style.height};min-height:0`));
+      if (best.kp < 1) new Set(V.map(s => s.closest('.vis'))).forEach(v => note('.vis', v, ';min-height:0 !important'));
     }
   }));
   document.querySelectorAll('.pg').forEach((pg, pi) => pg.querySelectorAll('.card .word').forEach(w => {
@@ -87,7 +88,7 @@ function cellSpan(h, q) {
   while ((t = re.exec(h))) { d += t[0] === '</div>' ? -1 : 1; if (!d) return [m.index, re.lastIndex]; }
   return null;
 }
-const OPEN = { '.lch': /<div\b[^>]*class="lch\b[^>]*>/g, 'p.ans': /<p\b[^>]*class="[^"]*\bans\b[^>]*>/g, 'p.choices': /<p\b[^>]*class="[^"]*\bchoices\b[^>]*>/g, svg: /<svg\b[^>]*data-wp[^>]*>/g };
+const OPEN = { '.lch': /<div\b[^>]*class="lch\b[^>]*>/g, 'p.ans': /<p\b[^>]*class="[^"]*\bans\b[^>]*>/g, 'p.choices': /<p\b[^>]*class="[^"]*\bchoices\b[^>]*>/g, svg: /<svg\b[^>]*data-wp[^>]*>/g, '.vis': /<div\b[^>]*class="vis"[^>]*>/g };
 function addStyle(tag, s) { const o = tag.replace(/\sstyle="([^"]*)"/, (m, a) => ` style="${a.replace(/;\s*$/, '')}${s}"`); return o !== tag ? o : tag.replace(/>$/, ` style="${s.slice(1)}">`); }
 function apply(h, edits) {
   for (const e of edits.filter(e => e.q)) {
