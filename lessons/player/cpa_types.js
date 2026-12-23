@@ -3272,6 +3272,117 @@
     const top = (o.arrows || []).some(a => a.box) ? Y - 124 : (o.arrows || []).some(a => a.letter) ? 0 : under ? 14 : o.hl ? Y - 66 : (o.half != null || o.counts) ? Y - 60 : Y - 32;
     return svgV(W, top, bot + 14 - top, s);
   }
+  /* one number line for every step of a problem (number-line-position): the same place and size all the way, so only the step's change moves.
+     C: lo, hi, st, given, box (empty boxes), arrows [{v, letter}], place (numbers to draw arrows for), all (every number that is written at some time), rows (what needs room).
+     S: seen (numbers written), blue, hops [{a, b, t}], counts, gap, iv, cap, seg [{a, b, t}], half, halfT, mk (a counter), ans (what each arrow shows), put (arrows drawn), tour (numbers in the order said), fresh */
+  function nlpDraw(C, S) {
+    const W = 640, { lo, hi, st, given } = C, box = C.box || [], ars = C.arrows || [], n = st ? Math.round((hi - lo) / st) : 1, w0 = (v, f) => fmt(v).length * f * .6;
+    const cand = [...new Set(given.concat(box, C.all || []))].filter(v => v >= lo && v <= hi).sort((a, b) => a - b), bw = v => Math.max(40, fmt(v).length * 13 + 8);
+    const x0 = Math.max(46, w0(lo, 22) / 2 + 10), x1 = W - Math.max(46, w0(hi, 22) / 2 + 10), sp = (x1 - x0) / n, X = v => x0 + (v - lo) / (hi - lo) * (x1 - x0);
+    let fs = 23; cand.forEach((v, i) => { if (i) fs = Math.min(fs, (X(v) - X(cand[i - 1]) - 7) / ((fmt(v).length + fmt(cand[i - 1]).length) * .3)); }); if (fs < 17) fs = 20;
+    const rw = new Map(); cand.forEach((v, i) => { rw.set(v, i && !rw.get(cand[i - 1]) && X(v) - X(cand[i - 1]) < (w0(v, fs) + w0(cand[i - 1], fs)) / 2 + (box.includes(v) || box.includes(cand[i - 1]) ? 2 : 5) ? 1 : 0); });
+    const two = [...rw.values()].some(Boolean), up = ars.length || (C.place || []).length ? 128 : 58, Y = up, R = C.rows || {}, seen = S.seen || new Set(), blue = S.blue || new Set(), tour = S.tour || [], fresh = S.fresh || [];
+    let y = Y + (two ? 86 : 58), s = defs; const yH = R.half ? y + 16 : 0; if (R.half) y += 36; const yG = R.gap ? y + 4 : 0; if (R.gap) y += 44; const yC = R.cap ? y + 18 : 0; if (R.cap) y += 38;
+    (S.seg || []).forEach(g => { s += `<rect x="${Math.min(X(g.a), X(g.b))}" y="${Y - 8}" width="${Math.abs(X(g.b) - X(g.a))}" height="16" fill="#FFD54A" stroke="none"/>`; if (g.t != null && !(ars.length && Math.abs(X(g.b) - X(g.a)) < 90)) s += txt((X(g.a) + X(g.b)) / 2, Y - 26, g.t, { size: 20, fill: '#6E4300', w: 800 }); });
+    s += `<line x1="${x0 - 20}" x2="${x1 + 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let i = 0; i <= n; i++) { const e = i === 0 || i === n, x = X(lo + i * (st || hi - lo)); s += `<line x1="${x}" x2="${x}" y1="${Y - (e ? 15 : 10)}" y2="${Y + (e ? 15 : 10)}" stroke="${INK}" stroke-width="${e ? 3 : 2.2}"/>`; }
+    if (S.counts) for (let i = 0; i < n; i++) s += fdpG(i, x0 + i * sp + 1, Y - 38, sp - 2, 46) + fdpAt(i, txt(x0 + (i + .5) * sp, Y - 24, i + 1, { size: 19, fill: '#6E4300', w: 800 }));
+    if (S.gaps) for (let i = 0; i < Math.min(n, 3); i++) s += fdpG(i, x0 + i * sp + 1, Y - 14, sp - 2, 28);
+    if (S.half != null) { const x = X(S.half); s += `<line x1="${x}" x2="${x}" y1="${(S.seg || []).some(g => g.t != null && Math.abs(X(g.b) - X(g.a)) < 90) ? Y - 14 : Y - 30}" y2="${yH && !(given.includes(S.half) || seen.has(S.half) || box.includes(S.half)) ? yH - 14 : Y + 18}" stroke="${SEE}" stroke-width="3" stroke-dasharray="6 4"/>`; const b = S.halfB; if (yH) s += `<g>` + txt(x, yH, 'halfway' , { size: 19, fill: SEE, w: 700 }) + `</g>`; if (yH && S.halfT != null) s += txt(x + (x + 50 + S.halfT.length * 14 > 636 ? -48 : 50), yH, S.halfT, { size: 23, w: 800, anchor: x + 50 + S.halfT.length * 14 > 636 ? 'end' : 'start', fill: b ? BLUE : S.halfT === '?' ? GOLD : INK }); }
+    cand.forEach(v => { const isB = box.includes(v), on = given.includes(v) || seen.has(v), ly = Y + 37 + (rw.get(v) ? 28 : 0), wb = isB ? Math.min(bw(v), Math.max(30, ...[Math.min(...cand.filter(c => c !== v && rw.get(c) === rw.get(v)).map(c => { const d = Math.abs(X(c) - X(v)); return box.includes(c) ? d - 5 : 2 * (d - w0(c, fs) / 2 - 4); }), 999)])) : w0(v, fs) + 8, a = tour.indexOf(v), nw = a >= 0 && fresh.includes(v);
+      if (isB) s += `<rect x="${X(v) - wb / 2}" y="${ly - 18}" width="${wb}" height="35" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.2"/>`;
+      if (on) { const z = txt(X(v), ly, fmt(v), { size: isB ? Math.min(fs, (wb - 4) / (fmt(v).length * .6)) : fs, w: blue.has(v) || isB ? 800 : 700, fill: blue.has(v) ? BLUE : INK }); s += nw ? fdpAt(a, z) : z; } else if (S.q === v) s += txt(X(v), ly, '?', { size: 24, w: 800, fill: GOLD });
+      if (a >= 0) s += fdpG(a, X(v) - wb / 2 - 2, ly - 20, wb + 4, 39); });
+    (S.hops || []).forEach(h => { const a = X(h.a), b = X(h.b), d = b > a ? -3 : 3, ht = Math.min(34, 20 + Math.abs(b - a) * .12); s += `<path d="M${a} ${Y - 5}Q${(a + b) / 2} ${Y - ht * 1.55} ${b + d} ${Y - 7}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; if (h.t != null) s += txt((a + b) / 2, Y - ht - 11, h.t, { size: Math.abs(b - a) < 34 ? 17 : 20, fill: '#6E4300', w: 800 }); });
+    ars.forEach((q, i) => { const x = X(q.v), t = (S.ans || [])[i], w = Math.max(56, (C.aw || 2) * 14 + 16); s += `<line x1="${x}" x2="${x}" y1="${Y - 82}" y2="${Y - 16}" stroke="${RED}" stroke-width="4"/><polygon points="${x - 9},${Y - 21} ${x + 9},${Y - 21} ${x},${Y - 5}" fill="${RED}"/><rect x="${x - w / 2}" y="${Y - 120}" width="${w}" height="38" rx="7" fill="#fff" stroke="${RED}" stroke-width="2.4"/>` + txt(x, Y - 100, t || '?', { size: 23, w: 800, fill: t ? (S.last ? BLUE : INK) : GOLD }); if (q.letter) s += txt(x - w / 2 - 15, Y - 100, q.letter, { size: 22, fill: RED }); if ((S.ta || []).includes(i)) s += fdpG(0, x - w / 2 - 3, Y - 123, w + 6, 120); });
+    const pt = S.put || []; pt.forEach((v, i) => { const x = X(v), lift = pt.some((u, j) => j < i && Math.abs(X(u) - x) < fmt(v).length * 14 + 6) ? 26 : 0; s += `<line x1="${x}" x2="${x}" y1="${Y - 74 - lift}" y2="${Y - 16}" stroke="${S.last ? BLUE : RED}" stroke-width="4"/><polygon points="${x - 9},${Y - 21} ${x + 9},${Y - 21} ${x},${Y - 5}" fill="${S.last ? BLUE : RED}"/>` + txt(x, Y - 88 - lift, fmt(v), { size: 23, w: 800, fill: S.last ? BLUE : INK }); });
+    if (S.mk != null) s += `<circle cx="${X(S.mk)}" cy="${Y - 15}" r="12" fill="#F2B705" stroke="${INK}" stroke-width="2.4"/>`;
+    if (yG && S.gap != null) s += `<path d="M${X(lo)} ${yG - 8}V${yG}H${X(hi)}V${yG - 8}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt((X(lo) + X(hi)) / 2, yG + 20, S.gap, { size: 22, fill: '#6E4300', w: 800 });
+    if (yC && S.iv != null) s += txt(30, yC, S.iv, { size: 22, w: 700, anchor: 'start', fill: S.ivB ? BLUE : '#6E4300' });
+    if (yC && S.cap != null) s += txt(610, yC, S.cap, { size: 22, w: 700, anchor: 'end', fill: S.capB ? BLUE : '#6E4300' });
+    return svg(W, y + 6, s);
+  }
+  /* what the written steps have said so far, step by step, as a picture state */
+  const nlpNums = s => (String(s).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+/g) || []).map(Number);
+  function nlpRun(C, all, k) {
+    const NUMS = nlpNums, num = z => +String(z).replace(/,/g, ''), D = '(\\d{1,3}(?:,\\d{3})+|\\d+)', rx = (p, f) => new RegExp(p.replace(/#/g, D), f || 'i'), { lo, hi, st } = C, n = st ? Math.round((hi - lo) / st) : 1, ars = C.arrows || [], M = all.length - 1;
+    const S = { seen: new Set(), blue: new Set(), hops: [], seg: [], ans: ars.map(() => null), put: [], tour: [], fresh: [] }; let end = null, start = null, base = [lo, hi], ai = 0, W0 = null;
+    const inn = v => v >= lo && v <= hi, tk = v => inn(v) && (!st || Math.abs((v - lo) / st - Math.round((v - lo) / st)) < 1e-6), dt = st || hi - lo;
+    const hop = (a, b, t) => { if (a !== b && inn(a) && inn(b)) S.hops.push({ a, b, t }); }, run = (a, b) => { S.counts = false; const m = Math.round(Math.abs(b - a) / dt), d = b > a ? dt : -dt; S.hops = S.hops.filter(h => !(h.r === a)); for (let i = 0; i < m; i++) { hop(a + d * i, a + d * (i + 1), i + 1); if (S.hops.length) S.hops[S.hops.length - 1].r = a; } end = b; };
+    const tell = (v, w) => { if (!inn(v)) return; if (!S.seen.has(v) && !C.given.includes(v)) { S.seen.add(v); S.fresh.push(v); } if (w !== 0 && !S.tour.includes(v)) S.tour.push(v); };
+    for (let j = 0; j <= k; j++) {
+      const z0 = all[j], last = j === M; S.tour = []; S.fresh = []; S.ta = []; S.gaps = false; S.last = last;
+      const pre = /^(First|Second|Third) arrow: |^The (first|second|third) arrow |^([A-E]) is /.exec(z0); if (pre) ai = pre[3] ? Math.max(0, ars.findIndex(q => q.letter === pre[3])) : ['first', 'second', 'third'].indexOf((pre[1] || pre[2]).toLowerCase());
+      const z = z0.replace(/^(First|Second|Third) arrow: /, ''); let m;
+      if (last) break;
+      if (pre) S.ta = [ai];
+      if (/^(?:The line (?:starts|goes|ends)|Read the ends)/.test(z)) { [lo, hi].forEach(v => { if (new RegExp(`\\b${fmt(v)}(?![,\\d])`).test(z)) S.tour.push(v); }); }
+      if (/There are [\d,]+ (?:intervals|jumps)|^Count the intervals: \d|in \d+ intervals|[Tt]ouch each gap|^Count the spaces/.test(z) || ((m = rx('^Count in #s from # to #: # jumps').exec(z)) && num(m[2]) === lo && num(m[3]) === hi)) S.counts = true;
+      if (/^Count the gaps|^Touch each space/.test(z)) S.gaps = true;
+      if (m = rx('finger on #').exec(z)) { S.mk = num(m[1]); start = end = S.mk; }
+      if (m = rx('Jump to the next mark, #').exec(z)) { hop(lo, num(m[1]), 1); tell(num(m[1])); S.mk = null; }
+      if (m = rx('Keep jumping and counting to #').exec(z)) { S.hops = []; run(lo, num(m[1])); }
+      if ((m = rx('(?:^|From )# to # is #').exec(z)) || (m = rx('difference is # [−-] # = #').exec(z))) S.gap = m[3]; if (m = rx('intervals share #').exec(z)) S.gap = m[1]; if (m = rx('^# jumps of # make #').exec(z)) { S.gap = m[3]; S.iv = `+${m[2]} each time`; }
+      if (m = rx('Each (?:interval|jump|step|mark) is (?:worth )?#').exec(z)) S.iv = `${/less/.test(z) ? '−' : '+'}${m[1]} each time`; else if ((m = rx('go(?:es)? up (?:in |by )?#').exec(z)) || (m = rx('each mark is # (?:more|less)').exec(z))) S.iv = `${/less/.test(z) ? '−' : '+'}${m[1]} each time`; else if ((m = rx('^# ÷ # = #\\.').exec(z)) && num(m[2]) === n) S.iv = `+${m[3]} each time`;
+      if (/each mark is \d+ (?:more|less)/i.test(z) && !S.tour.length && !/starts/.test(z)) { const a = /less/.test(z) ? Math.min(...C.given) : lo; if (/less/.test(z) && S.hops.length) S.iv = '−1 each time'; }
+      // the numbers of a count, one jump each
+      const from = (rx('(?:from|Start at) #').exec(z) || [])[1]; if (from != null) { start = end = num(from); if (/^Start at/.test(z)) { S.tour.push(start); if (!C.given.includes(start)) S.mk = start; } }
+      if ((m = /(?:count|jump|going|jumping)[^:.]*: ((?:\d[\d,]*\d|\d)(?:, (?:\d[\d,]*\d|\d))*)(?=,? ?\.|$|,? and on)/i.exec(z)) || (m = /The jumps go ([\d, ]+)/.exec(z))) {
+        const L = m[1].split(/, /).map(num).filter(inn); if (!/^Count the/.test(z)) { S.counts = false; S.mk = null; if (end == null) end = lo; const e0 = end; if (from == null && L.length > 1 && L[1] > L[0] && L[0] < end) end = L[0] - dt; L.forEach(v => { if (v !== end && tk(v)) { if (!S.hops.some(h => h.a === end && h.b === v)) hop(end, v); tell(v); end = v; } else if (v === end) S.tour.push(v); }); if (e0 > end && L[1] > L[0]) end = e0; } }
+      if (m = rx('(?:^|: )#, then #').exec(z)) { S.mk = null; hop(num(m[1]), num(m[2])); tell(num(m[2])); }
+      if (m = rx('Check: # \\+ # = #').exec(z)) { hop(num(m[1]), num(m[3])); tell(num(m[3])); if (end === num(m[1])) end = num(m[3]); }
+      if ((m = rx('next mark is # more(?: than #)?').exec(z)) && (m[2] || S.mk != null)) { const a = m[2] ? num(m[2]) : S.mk; S.mk = null; hop(a, a + dt, '+' + m[1]); end = a; }
+      if (/arrow is on the next mark/.test(z)) run(start, start + dt);
+      if (m = rx('Count on #(?= jumps?)').exec(z)) run(start == null ? lo : start, (start == null ? lo : start) + num(m[1]) * dt);
+      if (m = rx('from # to #: # intervals?').exec(z)) { run(num(m[1]), num(m[2])); tell(num(m[2])); S.tour = []; }
+      if (m = /^Stop at the arrow: (\d+) jumps?/.exec(z)) { run(start == null ? lo : start, (start == null ? lo : start) + num(m[1]) * dt); S.ta = [0]; }
+      if (m = rx('# (?:intervals?|marks?|jumps?(?: of \\d+)?) after #(?: is #)?').exec(z)) { const a = num(m[2]), b = a + num(m[1]) * dt; run(a, b); if (m[3] && !ars.length) tell(b); }
+      if (m = rx('on the #(?:st|nd|rd|th) mark after #').exec(z)) run(num(m[2]), num(m[2]) + num(m[1]) * dt);
+      if (m = rx('# intervals of # is #').exec(z)) { const h = S.hops; if (h.length) S.seg = [{ a: h[0].a, b: h[h.length - 1].b }]; S.cap = `${m[1]} × ${m[2]} = ${m[3]}`; }
+      if (/are done/.test(z)) NUMS(z).forEach(v => tell(v)); if (m = rx('^# is on the first mark').exec(z)) tell(num(m[1]));
+      // between, halfway, near
+      const sub = (rx('^#(?= is)').exec(z) || [])[1], V = sub != null ? num(sub) : ars.length ? ars[ai].v : null;
+      if (sub != null && (C.place || []).includes(V)) { S.hops = []; S.counts = false; S.seg = []; if (j && !/^(?:[\d,]+ is|The midpoint|Halfway)/.test(all[j - 1])) S.half = null; if (!/more than|less than|from/.test(z) || W0 !== V) { S.half = C.rows.keep ? S.half : null; S.halfT = C.rows.keep ? S.halfT : null; } W0 = V; }
+      if ((m = rx('between # and #').exec(z)) && !/the tens/.test(z)) { const a = num(m[1]), b = num(m[2]); base = [a, b]; S.counts = false; S.hops = []; S.seg = [{ a, b }]; tell(a); tell(b); if (pre || sub != null) { S.half = null; S.halfT = null; }
+        if (/halfway between/.test(z)) { S.half = (a + b) / 2; S.halfT = null; } }
+      if (m = rx('the tens # and #').exec(z)) { tell(num(m[1])); tell(num(m[2])); }
+      const mid = (base[0] + base[1]) / 2, stl = /# ?/;
+      if (/right on halfway/.test(z)) { S.half = mid; S.halfT = '?'; S.ta = [ai]; }
+      if (m = rx('(?:Halfway|midpoint) is (?:# ÷ # = )?#').exec(z)) { const v = num(m[3]); S.half = v; S.halfT = fmt(v); S.counts = false; if (st && tk(v) || C.given.includes(v)) { tell(v); S.halfT = null; } if (v !== mid) base = [lo, hi]; } else if (m = rx('halfway, #').exec(z)) { S.half = num(m[1]); S.halfT = m[1]; } else if (/(?:Halfway|midpoint) is half of/.test(z)) { S.half = mid; S.halfT = '?'; }
+      if (m = rx('fourth marks are # and #').exec(z)) { tell(num(m[1])); tell(num(m[2])); } if (m = /The marks are ([\d, and]+)/.exec(z)) NUMS(m[1]).forEach(v => tell(v));
+      if (m = rx('^Half of # jumps is # jumps?').exec(z)) { S.counts = false; S.seg = [{ a: lo, b: lo + num(m[2]) * dt }]; S.cap = `half of ${m[1]} = ${m[2]}`; }
+      else if (m = rx('^Half of # is (?:# ÷ # = )?#').exec(z)) { const h = num(m[4]); S.cap = `half of ${m[1]} = ${m[4]}`; S.counts = false; S.seg = [{ a: base[0], b: base[0] + h, t: '+' + m[4] }]; if (S.half == null || C.mid) { S.half = base[0] + h; S.halfT = '?'; } }
+      if ((m = rx('# \\+ # = #').exec(z)) && !/Check/.test(z)) { const a = num(m[1]), b = num(m[3]); if (inn(a) && inn(b)) { S.hops = S.hops.filter(h => h.a !== a); S.seg = [{ a, b, t: '+' + m[2] }]; if (S.half === b) { S.halfT = m[3]; if (st && tk(b)) { S.halfT = null; tell(b); } } } }
+      if (/halfway|closer|close to|right of the|left of the/.test(z) && S.half != null && !/right on|halfway between/.test(z)) { const h = S.half; if (/before halfway|left of/.test(z)) S.seg = [{ a: base[0], b: h }]; else if (/after halfway|past halfway|right of/.test(z)) S.seg = [{ a: h, b: base[1] }]; else if ((m = rx('(?:closer|close) to #').exec(z))) { const c = num(m[1]), o = c === base[0] ? h : c === base[1] ? h : null; if (o != null && !/between/.test(z)) S.seg = [{ a: Math.min(o, c), b: Math.max(o, c) }]; } }
+      else if (/before halfway|after halfway|just past halfway/.test(z) && /between/.test(z)) { S.half = mid; S.halfT = S.halfT || null; S.seg = [/before/.test(z) ? { a: base[0], b: mid } : { a: mid, b: base[1] }]; }
+      if (sub != null && (m = rx('^# is (?:only )?(more|less) than #').exec(z))) { const c = num(m[3]); S.seg = [m[2] === 'more' ? { a: c, b: hi } : { a: lo, b: c }]; if (c === (lo + hi) / 2) { S.half = c; } S.tour.push(c); }
+      const ds = []; for (const q of z.matchAll(rx('is (?:only )?# (more|less) than #', 'gi'))) ds.push([num(q[3]), q[1]]); for (const q of z.matchAll(rx('is # from #', 'gi'))) ds.push([num(q[2]), q[1]]);
+      if (sub != null && ds.length) { S.seg = ds.map(q => ({ a: Math.min(V, q[0]), b: Math.max(V, q[0]), t: q[1] })); ds.forEach(q => tell(q[0])); }
+      if (sub != null && (m = rx('^# is half of #').exec(z))) S.seg = [{ a: lo, b: V }, { a: V, b: num(m[2]) }];
+      if (m = rx('(?:near|close to|closer to|just past|just before|little more than|little after|little before|nearly at) #').exec(z)) { const c = num(m[1]); tell(c); S.tour = [c]; }
+      if (sub != null && (C.place || []).includes(V) && (m = rx('is just before #').exec(z))) S.seg = [{ a: V, b: num(m[1]) }];
+      // the number an arrow shows
+      if (ars.length && !/^The arrow is (?:between|before|after)|nearly|little|just past/.test(z)) { const ab = rx('about #').exec(z), q = NUMS(z.replace(/^.*?\bfrom [\d,]+:/, ' ')).filter(v => !(pre && /between/.test(z) && base.includes(v))), t = (hi - lo) * .013;
+        ars.forEach((a, i) => { if (pre && i !== ai) return; const c = ab ? num(ab[1]) : q.filter(v => Math.abs(v - a.v) <= t).sort((p, r) => Math.abs(p - a.v) - Math.abs(r - a.v))[0]; if (c != null && (ab || pre || S.fresh.includes(c) || /points to/.test(z)) && !/ (?:is|to) .* (?:is|jumps)$/.test('')) { if (!S.ans[i]) S.ans[i] = fmt(c); } }); }
+      if (C.ask && ars.length) ars.forEach((a, i) => { if (S.ans[i]) S.seen.delete(num(S.ans[i])); });
+    }
+    if (S.last) { const z = all[M], w = z.replace(/[Ee]ach (?:interval|mark) is (?:worth )?[\d,]*\d(?: ÷ \d+ = [\d,]*\d)?/g, ' '), q = NUMS(w); S.mk = null; S.counts = !!C.askN && !S.hops.length; if ((C.place || []).length > 1 || ars.length > 1) { S.half = null; S.halfT = null; S.seg = []; } if ((C.place || []).length) { S.seg = S.seg.map(g => ({ a: g.a, b: g.b })); if (S.halfT === '?') S.halfT = null; }
+      (C.box || []).forEach(v => { S.seen.add(v); if (!C.given.includes(v)) S.blue.add(v); });
+      ars.forEach((a, i) => { const c = q.slice().sort((p, r) => Math.abs(p - a.v) - Math.abs(r - a.v))[0]; if (c != null && Math.abs(c - a.v) < (hi - lo) * .06) S.ans[i] = fmt(c); });
+      if (C.askN) { const m = rx('# intervals').exec(z); if (m) { S.cap = `${m[1]} intervals`; S.capB = true; } }
+      if (/[Ee]ach interval|each worth|goes up in/.test(z) && C.askI) { const m = rx('(?:[Ee]ach (?:interval|mark) is (?:worth )?(?:# ÷ # = )?|each worth ()()|goes up in ()())#').exec(z); if (m) { S.iv = `+${m[m.length - 1]} each time`; S.ivB = true; } }
+      if (C.mid) { S.half = (lo + hi) / 2; S.halfT = fmt(S.half); S.halfB = true; if (st && tk(S.half)) { S.seen.add(S.half); S.blue.add(S.half); S.halfT = null; } if (q.includes(S.half) && !(C.box || []).length && C.given.indexOf(S.half) < 0 && !S.seg.length) S.seg = []; }
+      if ((C.place || []).length) S.put = C.place.slice(); if (ars.length && S.halfT === '?') { const a = S.ans[0]; S.halfT = a && Math.abs(NUMS(a)[0] - S.half) < 1e-6 ? a : null; }
+    } else { const op = (C.box || []).filter(v => !C.given.includes(v) && !S.seen.has(v)); S.q = op.length ? op[op.length - 1] : null; if (C.mid && S.halfT === '?' && op.length) S.halfT = null; if (C.mid && (C.box || []).includes(S.half)) S.halfT = null; }
+    if (C.mid && (C.box || []).includes(S.half)) S.halfT = null;
+    return S;
+  }
+  function nlpWrite(C) {
+    const flat = z => String(z || '').replace(/\u00a0/g, ' ').replace(/^\s*Answer\s*/, '').trim();
+    return (said, now, o) => { o = o || {}; const all = (o.all || []).map(flat), A = all.join(' '); if (!all.length) return '';
+      if (!C.done) { C.done = 1; C.rows = { half: /halfway|midpoint|Half of/i.test(A), gap: /difference is|share \d|\d to [\d,]+ is|make \d/.test(A), cap: /each |go up|Half of|÷|intervals/i.test(A), keep: /^The (?:line goes|midpoint)/.test(all[0]) }; const s = new Set(); for (let i = 0; i < all.length; i++) nlpRun(C, all, i).seen.forEach(v => s.add(v)); if (C.mid && C.st) s.add((C.lo + C.hi) / 2); C.all = [...s]; C.aw = Math.max(2, ...(C.arrows || []).map(a => fmt(Math.round(a.v / (C.st || 1)) * (C.st || 1)).length)); }
+      return nlpDraw(C, nlpRun(C, all, o.k || 0)); };
+  }
   T.push({ id: 'number-line-position', match(t, ctx) {
     ctx = ctx || {};
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
@@ -3285,20 +3396,22 @@
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), K = G === 'K', g13 = /^(K|G?[123])$/.test(G), quick = ctx.mode === 'quick', low = /^(K|G?1)$/.test(G), g02 = /^(K|G?[12])$/.test(G);
     const cardT = [(ctx.card || {}).tp || ''].concat((ctx.card || {}).make || [], (ctx.card || {}).see || []).join(' ');
     const IV = low && !/interval/i.test(t + ' ' + cardT) ? 'jump' : 'interval', IVs = IV + 's';   // K and G1: "jumps"
-    const out = (make, see, qk) => ({ type: 'number-line-position', make: quick ? [] : make, see: quick ? (qk ? [qk] : see.slice(0, 1)) : see, full: g13 });
+    const P = { given: [], box: [], arrows: [], place: [] }, out = (make, see, qk) => { const r = { type: 'number-line-position', make: quick ? [] : make, see: quick ? (qk ? [qk] : see.slice(0, 1)) : see, full: g13 }; if (P.lo == null) return r; P.mr = {}; r.make.concat(r.see).forEach(x => { if (x.pic) try { x.pic(); } catch (e) { } }); return cuMark(r, nlpWrite(P)); };
+    const nd = (o, S) => { P.mr = P.mr || {}; if (S.half != null) P.mr.half = 1; if (S.gap != null) P.mr.gap = 1; (o.all || []).forEach(v => { P.ma = (P.ma || new Set()).add(v); }); const C = Object.assign({}, P, { rows: P.mr }, o, { all: [...(P.ma || [])] }); return nlpDraw(C, Object.assign({}, S, { seen: new Set(S.seen || []) })); };
+    const hopsTo = (a, z, d, num) => { const h = [], u = z > a ? d : -d; for (let v = a, i = 1; u > 0 ? v < z - d * .01 : v > z + d * .01; v += u, i++) h.push({ a: v, b: v + u, t: num ? i : null }); return h; };
     const tn = nlWords(t), F = v => fmt(v);
     const halfBlank = /halfway is\s*(?:\.|$)|midpoint is\s*(?:\.|$)/i.test(t);
     // ---- halfway or the midpoint between two numbers in the words: "What is halfway between 2,000 and 3,000?", "Find the midpoint of 800 and 900."
     let m = /(?:halfway|midpoint|half way)(?: point)? (?:between|of) (\d{1,3}(?:,\d{3})+|\d+) and (\d{1,3}(?:,\d{3})+|\d+)/i.exec(tn);
     const nl = nlRead(ctx.el);
     const halfSteps = (a, b, st) => {   // the halfway steps for a to b (st: the marks to draw, or 0)
-      const mid = (a + b) / 2, nh = st ? Math.round((b - a) / st) : 0, cnt = low && nh >= 2 && nh % 2 === 0;
-      const make = [{ text: `Write ${F(a)} and ${F(b)} at the ends of a paper strip.`, pic: () => nlDraw(a, b, 0, { show: [a, b] }) },
-        { text: `Fold it in half, so the ends meet. Put a counter on the fold.`, pic: () => nlDraw(a, b, 0, { show: [a, b], half: mid, box: [] }) }];
-      const see = cnt ? [{ text: `Look at the ends: ${F(a)} and ${F(b)}.`, pic: () => nlDraw(a, b, st, { show: [a, b] }) },
-          { text: `Count the marks from each end, 1 at a time. Where do they meet? Write that number in the box.`, pic: () => nlDraw(a, b, st, { show: [a, b], box: [mid] }) }]
-        : [{ text: `Draw a number line from ${F(a)} to ${F(b)}. The gap is ${F(b - a)}.`, pic: () => nlDraw(a, b, 0, { show: [a, b], hl: [a, b], hlLab: F(b - a) }) },
-          { text: `What is half of ${F(b - a)}? Count on that much from ${F(a)}. Halfway is ?`, pic: () => nlDraw(a, b, 0, { show: [a, b], half: mid, box: [mid] }) }];
+      const mid = (a + b) / 2; Object.assign(P, { lo: a, hi: b, st: st || 0, given: nl && nl.lo === a && nl.hi === b ? nl.lab.map(q => q.v).filter(v => v !== mid) : [a, b], box: nl && nl.lo === a && nl.hi === b && nl.boxes.length ? [mid] : [], arrows: [], mid: true }); const nh = st ? Math.round((b - a) / st) : 0, cnt = low && nh >= 2 && nh % 2 === 0;
+      const make = [{ text: `Write ${F(a)} and ${F(b)} at the ends of a paper strip.`, pic: () => nd({ st: 0, box: [] }, {}) },
+        { text: `Fold it in half, so the ends meet. Put a counter on the fold.`, pic: () => nd({ st: 0, box: [] }, { half: mid, mk: mid }) }];
+      const see = cnt ? [{ text: `Look at the ends: ${F(a)} and ${F(b)}.`, pic: () => nd({}, { tour: [a, b] }) },
+          { text: `Count the marks from each end, 1 at a time. Where do they meet? Write that number in the box.`, pic: () => nd({ box: [] }, { half: mid, halfT: '?', hops: hopsTo(a, mid, st, true).concat(hopsTo(b, mid, st, true)) }) }]
+        : [{ text: `Draw a number line from ${F(a)} to ${F(b)}. The gap is ${F(b - a)}.`, pic: () => nd({ st: 0, box: [] }, { gap: F(b - a) }) },
+          { text: `What is half of ${F(b - a)}? Count on that much from ${F(a)}. Halfway is ?`, pic: () => nd({ st: 0, box: [] }, { gap: F(b - a), half: mid, halfT: '?', seg: [{ a, b: mid }] }) }];
       const qk = { text: cnt ? `Count the marks from each end of ${F(a)} to ${F(b)}. Where do they meet?` : `${F(a)} to ${F(b)}: the gap is ${F(b - a)}. What is half of ${F(b - a)}? Count on that much from ${F(a)}.`, pic: see[1].pic };
       return { make, see, qk };
     };
@@ -3315,30 +3428,33 @@
     const kLo = given.includes(lo), kHi = given.includes(hi), first = Math.min(...given);
     const tool = K ? 'floor number line' : g13 ? (n === 10 ? 'counting stick' : 'paper strip number line') : 'paper strip number line';
     const endsTxt = kLo && kHi;
-    const mk0 = n === 1 ? { text: `Write ${F(lo)} and ${F(hi)} at the ends of a paper strip. Fold it in half to find halfway.`, pic: () => nlDraw(lo, hi, 0, { show: ends, half: (lo + hi) / 2 }) }
-      : K ? { text: endsTxt ? `Make a floor number line: ${F(lo)} at the start, ${F(hi)} at the end, ${n} equal jumps.` : `Make a floor number line with ${n + 1} marks. Put down cards for the numbers you can see.`, pic: () => nlDraw(lo, hi, step, { show: given }) }
-      : tool === 'counting stick' ? { text: endsTxt ? `Hold a counting stick. Call one end ${F(lo)} and the other end ${F(hi)}. It has 10 equal parts.` : `Hold a counting stick. It has 10 equal parts. Name the marks you can see on the card.`, pic: () => nlDraw(lo, hi, step, { show: given }) }
-      : { text: endsTxt ? `Write ${F(lo)} and ${F(hi)} at the ends of a paper strip. Mark ${n} equal parts.` : `Mark ${n} equal parts on a paper strip. Write the numbers you can see.`, pic: () => nlDraw(lo, hi, step, { show: given }) };
+    const near5 = v => { const s0 = step ? nl.snap(v) : v; if (step && Math.abs(s0 - v) <= step * .02) return s0; const m = (step ? step : hi - lo) / 20, q = Math.round((v - lo) / m) * m + lo; return Math.abs(q - v) < m * .12 ? q : v; };
+    Object.assign(P, { lo, hi, st: step || 0, given: given.slice().sort((a, b) => a - b), box: boxV.slice().sort((a, b) => a - b), arrows: nl.arrows.map(a => ({ v: near5(nl.val(a.x)), letter: a.letter })).sort((a, b) => a.v - b.v), place: [] });
+    const mk0 = n === 1 ? { text: `Write ${F(lo)} and ${F(hi)} at the ends of a paper strip. Fold it in half to find halfway.`, pic: () => nd({}, { half: (lo + hi) / 2 }) }
+      : K ? { text: endsTxt ? `Make a floor number line: ${F(lo)} at the start, ${F(hi)} at the end, ${n} equal jumps.` : `Make a floor number line with ${n + 1} marks. Put down cards for the numbers you can see.`, pic: () => nd({}, {}) }
+      : tool === 'counting stick' ? { text: endsTxt ? `Hold a counting stick. Call one end ${F(lo)} and the other end ${F(hi)}. It has 10 equal parts.` : `Hold a counting stick. It has 10 equal parts. Name the marks you can see on the card.`, pic: () => nd({}, {}) }
+      : { text: endsTxt ? `Write ${F(lo)} and ${F(hi)} at the ends of a paper strip. Mark ${n} equal parts.` : `Mark ${n} equal parts on a paper strip. Write the numbers you can see.`, pic: () => nd({}, {}) };
     const askInt = /each (?:interval|mark) is(?! worth\s*\d)(?: worth)?(?!\s*\d)|goes up in(?!\s*\d)|go up in\?|counts up in s|value of each interval|what is each interval worth|÷\s*=\s*each/i.test(t);   // the interval is asked: never say it
     const giveInt = /each (?:interval|mark) is (?:worth )?\d/i.test(t);
     const askCount = /there are\s*intervals|how many intervals|count the intervals/i.test(t);   // the number of intervals is asked: never say it
     const intSay = IV === 'jump' ? (K ? `How big is each jump?` : `How big is each jump?`) : `Find the value of 1 interval.`;
-    const countStep = step && endsTxt && n > 1 ? { text: askCount ? `Count the ${IVs} from ${F(lo)} to ${F(hi)}. Touch each one as you count.` : `Count the ${IVs} from ${F(lo)} to ${F(hi)}: ${n}.${low || askInt || giveInt ? '' : ` Each interval is ${F(hi - lo)} ÷ ${n}.`}`, pic: () => nlDraw(lo, hi, step, { show: given, counts: !askCount }) } : null;
-    const intStep = step && endsTxt ? { text: IV === 'jump' ? `How big is each jump? ${n} equal jumps make ${F(hi - lo)}.` : `Find the value of 1 interval: ${F(hi - lo)} ÷ ${askCount ? 'the number of intervals' : n}.`, pic: () => nlDraw(lo, hi, step, { show: given, hl: [lo, hi], hlLab: F(hi - lo) }) } : null;
+    const countStep = step && endsTxt && n > 1 ? { text: askCount ? `Count the ${IVs} from ${F(lo)} to ${F(hi)}. Touch each one as you count.` : `Count the ${IVs} from ${F(lo)} to ${F(hi)}: ${n}.${low || askInt || giveInt ? '' : ` Each interval is ${F(hi - lo)} ÷ ${n}.`}`, pic: () => nd({}, askCount ? { gaps: true } : { counts: true }) } : null;
+    const intStep = step && endsTxt ? { text: IV === 'jump' ? `How big is each jump? ${n} equal jumps make ${F(hi - lo)}.` : `Find the value of 1 interval: ${F(hi - lo)} ÷ ${askCount ? 'the number of intervals' : n}.`, pic: () => nd({}, { gap: F(hi - lo) }) } : null;
     const askB = /between\s*(?:and\b|_|\.|$)|is between and|closer to\s*than/i.test(t);   // "It is between and ": the 2 marks are asked
     const inS = askInt ? `1 ${IV} at a time` : step === 1 && K ? '1 at a time' : `in ${F(step)}s`;
     const from = v => given.filter(g => g < v).reduce((a, g) => Math.max(a, g), lo);   // the nearest number the card prints before v
     const letterAsk = /\b(?:find|write) ([A-E])\b/i.exec(t);
     const fillW = /fill in|fill the gaps|hidden|complete|missing numbers?|label the marks|write the numbers? on/i;
     const placeW = /draw (an )?arrows?|where .* (goes|go|belongs?)|show where/i;
+    P.askI = askInt; P.askN = askCount && !askInt;
     const askStep = (askInt || askCount) && !giveInt && !nl.arrows.length && !(boxV.length && fillW.test(t)) && !placeW.test(t) && step;
     // ---- what is each interval worth / how many intervals (no arrows and no boxes)
     if (askStep) {
       if (!endsTxt) return null;
-      const make = [mk0, { text: IV === 'jump' ? `Count the equal jumps. Share ${F(hi - lo)} into that many jumps.` : `Count the equal parts. Share ${F(hi - lo)} into that many parts.` }];
-      const see = [{ text: askCount ? `Count the ${IVs} from ${F(lo)} to ${F(hi)}. Touch each one as you count.` : `Count the ${IVs}. Then find ${F(hi - lo)} ÷ the number of ${IVs}.`, pic: () => nlDraw(lo, hi, step, { show: given, counts: !askCount }) }];
-      if (!askCount) see.unshift({ text: `Look at the ends: ${F(lo)} and ${F(hi)}. The gap is ${F(hi - lo)}.`, pic: () => nlDraw(lo, hi, step, { show: given, hl: [lo, hi], hlLab: F(hi - lo) }) });
-      if (askCount && askInt) see.push({ text: `Find ${F(hi - lo)} ÷ the number of ${IVs}. That is 1 ${IV}.` });
+      const make = [mk0, { text: IV === 'jump' ? `Count the equal jumps. Share ${F(hi - lo)} into that many jumps.` : `Count the equal parts. Share ${F(hi - lo)} into that many parts.`, pic: () => nd({}, { counts: true, gap: F(hi - lo) }) }];
+      const see = [{ text: askCount ? `Count the ${IVs} from ${F(lo)} to ${F(hi)}. Touch each one as you count.` : `Count the ${IVs}. Then find ${F(hi - lo)} ÷ the number of ${IVs}.`, pic: () => nd({}, askCount ? { gaps: true } : { counts: true }) }];
+      if (!askCount) see.unshift({ text: `Look at the ends: ${F(lo)} and ${F(hi)}. The gap is ${F(hi - lo)}.`, pic: () => nd({}, { gap: F(hi - lo) }) });
+      if (askCount && askInt) see.push({ text: `Find ${F(hi - lo)} ÷ the number of ${IVs}. That is 1 ${IV}.`, pic: () => nd({}, { gap: F(hi - lo) }) });
       return out(make, see, see[see.length > 1 && !askCount ? 1 : 0]);
     }
     // ---- the arrows: read (exact) or estimate
@@ -3346,7 +3462,7 @@
       (/arrow/i.test(t) && /points?|pointing|number at|numbers at|at the arrow|values? of|show\b|estimate the (number|value)|what is \w+['’]s number/i.test(t)) || letterAsk || /values? of [A-E]\b/i.test(t) || /^write the number\.?$/i.test(t) || (fillW.test(t) && !boxV.length));
     if (arrowAsk) {
       let av = nl.arrows.map(a => ({ v: nl.val(a.x), letter: a.letter })).sort((a, b) => a.v - b.v);
-      if (letterAsk) { av = av.filter(a => a.letter === letterAsk[1].toUpperCase()); if (av.length !== 1) return null; }
+      if (letterAsk) { av = av.filter(a => a.letter === letterAsk[1].toUpperCase()); if (av.length !== 1) return null; P.arrows = P.arrows.filter(a => a.letter === av[0].letter); }
       const estW = /estimate|about|≈/i.test(t), sp = step || hi - lo;
       // each arrow: on a mark (exact), very close to a mark (estimate: which mark), halfway between 2 marks, or between 2 marks
       const A2 = av.map(a => { const sv = step ? nl.snap(a.v) : (Math.abs(a.v - lo) < Math.abs(a.v - hi) ? lo : hi), off = Math.abs(a.v - sv) / sp;
@@ -3360,23 +3476,23 @@
       const unl = step ? vals0(lo, hi, step).filter(v => !given.includes(v) && !under.includes(v)) : [];
       const make = [mk0];
       A2.forEach((x, i) => { if (i > 0 && quick) return;
-        make.push({ text: `Put a counter where ${name(x)} points.`, pic: () => nlDraw(lo, hi, step, { show: given, marks: [x.show] }) });
+        make.push({ text: `Put a counter where ${name(x)} points.`, pic: () => nd({}, { mk: x.v, ta: [i] }) });
         if (i === 0) make.push({ text: x.kind === 'on' ? (askInt ? `${intSay} Then start at ${F(from(x.sv))}. Count on 1 ${IV} at a time to the counter.` : K ? `Start at ${F(from(x.sv))}. Step on each mark to the counter. Count your steps.` : `Start at ${F(from(x.sv))}. Touch each mark and count on ${inS} to the counter.`)
-          : x.kind === 'near' ? `Which mark is the counter next to?` : x.kind === 'half' ? `Which 2 marks is the counter between? Is it halfway between them?` : `Which 2 marks is the counter between? Is it nearer the start or the end of that part?` }); });
+          : x.kind === 'near' ? `Which mark is the counter next to?` : x.kind === 'half' ? `Which 2 marks is the counter between? Is it halfway between them?` : `Which 2 marks is the counter between? Is it nearer the start or the end of that part?`, pic: x.kind === 'on' ? () => nd({}, { mk: x.v, hops: hopsTo(from(x.sv), x.sv, step, true) }) : x.kind === 'near' ? () => nd({}, { mk: x.v, seg: [{ a: Math.min(x.v, x.sv), b: Math.max(x.v, x.sv) }] }) : () => nd({}, { mk: x.v, seg: [{ a: x.a, b: x.b }], half: x.mid }) }); });
       const see = [];
       if (countStep && !askB && !K && n > 2) see.push(countStep);
       if (askInt && intStep) see.push(intStep);
-      if (!askInt && !askB && n > 2 && unl.length && A2.some(x => x.kind !== 'on')) see.push({ text: IV === 'jump' ? `Write the number at each mark: count on ${inS} from ${F(lo)}.` : `Write the value of each mark: count on in ${F(step)}s from ${F(lo)}.`, pic: () => nlDraw(lo, hi, step, { gray: true, show: given, box: under, arrows }) });
-      A2.forEach(x => { const N = name(x), pic = () => nlDraw(lo, hi, step, { show: given, box: under, arrows });
+      if (!askInt && !askB && n > 2 && unl.length && A2.some(x => x.kind !== 'on')) see.push({ text: IV === 'jump' ? `Write the number at each mark: count on ${inS} from ${F(lo)}.` : `Write the value of each mark: count on in ${F(step)}s from ${F(lo)}.`, pic: () => { const vs = vals0(lo, hi, step).filter(v => !under.includes(v)), nw = vs.filter(v => !given.includes(v)); return nd({ all: vs }, { seen: vs, tour: nw, fresh: nw }); } });
+      A2.forEach((x, xi) => { const N = name(x), prev = A2.slice(0, xi).filter(q => q.kind === 'on' && !given.includes(q.sv)), pic = () => nd({}, x.kind === 'on' && !given.includes(x.sv) ? { hops: prev.reduce((h, q) => h.concat(from(q.sv) === from(x.sv) ? [] : hopsTo(from(q.sv), q.sv, step, true)), []).concat(hopsTo(from(x.sv), x.sv, step, true)), ta: [xi] } : { ta: [xi] });
         if (x.kind === 'on' && given.includes(x.sv)) see.push({ text: `${Cap(N)} points to a mark with a number. Read it. Write it in the box.`, pic });
         else if (x.kind === 'on') see.push({ text: av.length > 1 || x.letter ? `${Cap(N)}: start at ${F(from(x.sv))}. Count on ${inS} to its mark. Write the number in the box.` : `Start at ${F(from(x.sv))}. Count on ${inS} to the arrow. Write the number in the box.`, pic });
-        else if (x.kind === 'near') see.push({ text: `${Cap(N)} is very close to a mark. Which mark? Write it in the box.`, pic });
-        else if (askB || askInt) see.push({ text: x.kind === 'half' ? `Which 2 marks is ${N} between? It is halfway between them. What number is halfway?` : `Which 2 marks is ${N} between? Is it before or after halfway between them? Estimate the number.`, pic: () => nlDraw(lo, hi, step, { show: given, box: under, arrows }) });
-        else if (x.kind === 'half') see.push({ text: `${Cap(N)} is halfway between ${F(x.a)} and ${F(x.b)}. What number is halfway?`, pic: () => nlDraw(lo, hi, step, { show: given.concat([x.a, x.b]).filter(v => !under.includes(v)), box: under, arrows }) });
-        else if (n === 2) { const h2 = (lo + hi) / 2; see.push({ text: `The middle mark is halfway${given.includes(h2) ? '' : `: ${F(h2)}`}. Is ${N} before or after halfway? Is it near an end or near halfway? Estimate the number.`, pic: () => nlDraw(lo, hi, step, { show: given, half: h2, box: under, arrows }) }); }
+        else if (x.kind === 'near') see.push({ text: `${Cap(N)} is very close to a mark. Which mark? ${Math.abs(x.v - x.sv) > (hi - lo) * .005 ? `Is the arrow just before or just after it? Estimate the number.` : 'Write it in the box.'}`, pic });
+        else if (askB || askInt) see.push({ text: x.kind === 'half' ? `Which 2 marks is ${N} between? It is halfway between them. What number is halfway?` : `Which 2 marks is ${N} between? Is it before or after halfway between them? Estimate the number.`, pic: () => nd({}, { seg: [{ a: x.a, b: x.b }], half: x.mid, ta: [xi] }) });
+        else if (x.kind === 'half') see.push({ text: `${Cap(N)} is halfway between ${F(x.a)} and ${F(x.b)}. What number is halfway?`, pic: () => nd({ all: [x.a, x.b] }, { seen: [x.a, x.b], seg: [{ a: x.a, b: x.b }], half: x.mid, ta: [xi] }) });
+        else if (n === 2) { const h2 = (lo + hi) / 2; see.push({ text: `The middle mark is halfway${given.includes(h2) ? '' : `: ${F(h2)}`}. Is ${N} before or after halfway? Is it near an end or near halfway? Estimate the number.`, pic: () => nd({ all: [h2] }, { seen: [h2], half: h2, seg: [x.v < h2 ? { a: lo, b: h2 } : { a: h2, b: hi }], ta: [xi] }) }); }
         else { const nh = Math.round((x.b - x.a) / sp), mInt = Number.isInteger(x.mid) && !(g02 && !Number.isInteger(x.mid));
-          see.push({ text: mInt ? `${Cap(N)} is between ${F(x.a)} and ${F(x.b)}. Halfway is ${F(x.mid)}. Is it before or after halfway? Estimate the number.` : `${Cap(N)} is between ${F(x.a)} and ${F(x.b)}. Is it nearer ${F(x.a)} or ${F(x.b)}? Estimate the number.`, pic: () => nlDraw(lo, hi, step, { show: given.concat([x.a, x.b]).filter(v => !under.includes(v)), half: mInt && nh === 1 ? x.mid : null, box: under, arrows }) }); } });
-      const x0 = A2[0], qk = { text: x0.kind === 'on' ? (askInt ? `${intSay} Then count on from ${F(from(x0.sv))} to the arrow.` : `Count on ${inS} from ${F(from(x0.sv))} to the arrow.`) : x0.kind === 'near' ? `The arrow is very close to a mark. Which mark?` : x0.kind === 'half' ? `The arrow is halfway between 2 marks. What number is halfway?` : `Which 2 marks is the arrow between? Is it before or after halfway? Estimate.`, pic: () => nlDraw(lo, hi, step, { show: given, box: under, arrows }) };
+          see.push({ text: mInt ? `${Cap(N)} is between ${F(x.a)} and ${F(x.b)}. Halfway is ${F(x.mid)}. Is it before or after halfway? Estimate the number.` : `${Cap(N)} is between ${F(x.a)} and ${F(x.b)}. Is it nearer ${F(x.a)} or ${F(x.b)}? Estimate the number.`, pic: () => nd({ all: [x.a, x.b] }, { seen: [x.a, x.b], seg: [{ a: x.a, b: x.b }], half: mInt && nh === 1 ? x.mid : null, halfT: mInt && nh === 1 ? F(x.mid) : null, ta: [xi] }) }); } });
+      const x0 = A2[0], qk = { text: x0.kind === 'on' ? (askInt ? `${intSay} Then count on from ${F(from(x0.sv))} to the arrow.` : `Count on ${inS} from ${F(from(x0.sv))} to the arrow.`) : x0.kind === 'near' ? `The arrow is very close to a mark. Which mark?` : x0.kind === 'half' ? `The arrow is halfway between 2 marks. What number is halfway?` : `Which 2 marks is the arrow between? Is it before or after halfway? Estimate.`, pic: () => nd({}, x0.kind === 'on' ? { hops: hopsTo(from(x0.sv), x0.sv, step, true), ta: [0] } : x0.kind === 'near' ? { ta: [0] } : { seg: [{ a: x0.a, b: x0.b }], half: x0.mid, ta: [0] }) };
       return out(make, see, qk);
     }
     // ---- fill in the missing numbers in the card's own boxes / label the marks
@@ -3385,17 +3501,17 @@
       const miss = boxV.filter(v => !filled.includes(v)).sort((a, b) => a - b); if (!miss.length) return null;
       const known = given, f0 = Math.min(...known), before = miss.filter(v => v < f0), after = miss.filter(v => v > f0);
       const make = [mk0];
-      if (after.length) make.push({ text: K ? `Start at ${F(f0)}. Step on each mark and say the numbers.` : `Start at ${F(f0)}. Touch each mark and count on ${inS}. Say each number.` });
-      if (before.length) make.push({ text: after.length ? (K ? `Go back to ${F(f0)}. Step back and say the numbers.` : `Go back to ${F(f0)}. Count back ${inS} to the start.`) : (K ? `Start at ${F(f0)}. Step back and say the numbers.` : `Start at ${F(f0)}. Count back ${inS} to the start.`) });
+      if (after.length) make.push({ text: K ? `Start at ${F(f0)}. Step on each mark and say the numbers.` : `Start at ${F(f0)}. Touch each mark and count on ${inS}. Say each number.`, pic: () => nd({}, { hops: hopsTo(f0, Math.max(...after), step) }) });
+      if (before.length) make.push({ text: after.length ? (K ? `Go back to ${F(f0)}. Step back and say the numbers.` : `Go back to ${F(f0)}. Count back ${inS} to the start.`) : (K ? `Start at ${F(f0)}. Step back and say the numbers.` : `Start at ${F(f0)}. Count back ${inS} to the start.`), pic: () => nd({}, { hops: hopsTo(f0, Math.min(...before), step) }) });
       const see = [];
       if (countStep && !K) see.push(countStep);
       if (askInt && intStep) see.push(intStep);
       const say = askInt ? `Count on from ${F(f0)}, 1 ${IV} at a time.` : step === 1 ? `Each mark is 1 more. Count on from ${F(f0)}.` : `Each ${IV} is ${F(step)}. Count on from ${F(f0)} in ${F(step)}s.`;
-      if (after.length) see.push({ text: `${say} Write the number in each box.`, pic: () => nlDraw(lo, hi, step, { show: known, box: miss }) });
-      if (before.length) see.push({ text: `${after.length ? 'Now go back to' : 'Start at'} ${F(f0)}. Count back ${step === 1 ? '1 at a time' : askInt ? `1 ${IV} at a time` : `in ${F(step)}s`} for the ${before.length > 1 ? 'boxes' : 'box'} before it.`, pic: after.length ? null : () => nlDraw(lo, hi, step, { show: known, box: miss }) });
+      if (after.length) see.push({ text: `${say} Write the number in each box.`, pic: () => nd({}, { hops: hopsTo(f0, Math.max(...after), step) }) });
+      if (before.length) see.push({ text: `${after.length ? 'Now go back to' : 'Start at'} ${F(f0)}. Count back ${step === 1 ? '1 at a time' : askInt ? `1 ${IV} at a time` : `in ${F(step)}s`} for the ${before.length > 1 ? 'boxes' : 'box'} before it.`, pic: () => nd({}, { hops: hopsTo(f0, Math.min(...before), step) }) });
       const nx = /the number (after|before) (\d{1,3}(?:,\d{3})+|\d+) is/i.exec(t);
-      if (nx) see.push({ text: `The number ${nx[1]} ${nx[2]}: find ${nx[2]}. Go 1 mark ${nx[1] === 'after' ? 'on' : 'back'}.` });
-      const qk = { text: `${say} Write the number in each box.`, pic: () => nlDraw(lo, hi, step, { show: known, box: miss }) };
+      if (nx) see.push({ text: `The number ${nx[1]} ${nx[2]}: find ${nx[2]}. Go 1 mark ${nx[1] === 'after' ? 'on' : 'back'}.`, pic: () => { const q = +nx[2].replace(/,/g, ''), w = nx[1] === 'after' ? q + step : q - step; return nd({}, { tour: [q], hops: [{ a: q, b: w }] }); } });
+      const qk = { text: `${say} Write the number in each box.`, pic: () => nd({}, { hops: after.length ? hopsTo(f0, Math.max(...after), step) : hopsTo(f0, Math.min(...before), step) }) };
       return out(make, see, qk);
     }
     // ---- halfway or the midpoint on the card's line: "Write the number halfway", "What is the midpoint of the number line?"
@@ -3403,7 +3519,7 @@
       if (/what is the end point/i.test(t) || (hi - lo) % 2) return null;
       const h = halfSteps(lo, hi, step && n % 2 === 0 ? step : (hi - lo <= 20 ? 1 : 0));
       const more = /draw an arrow to (?:about )?(\d{1,3}(?:,\d{3})+|\d+)/i.exec(tn);
-      if (more) h.see.push({ text: `Then draw an arrow to about ${more[1]}. Is it before or after halfway?` });
+      if (more) { const q = +more[1].replace(/,/g, ''); P.place = [q]; h.see.push({ text: `Then draw an arrow to about ${more[1]}. Is it before or after halfway?`, pic: () => nd({}, { half: (lo + hi) / 2, seg: [q < (lo + hi) / 2 ? { a: lo, b: (lo + hi) / 2 } : { a: (lo + hi) / 2, b: hi }] }) }); }
       return out(h.make, h.see, h.qk);
     }
     // ---- place numbers: "Draw an arrow to 600", "Draw arrows to show 25, 29 and 30", "Estimate where 45 goes"
@@ -3419,18 +3535,19 @@
       const midI = Number.isInteger(mid) && !(g02 && !Number.isInteger(mid));
       const hideMid = halfBlank, hideAB = askB;
       const near = est && (v - a <= (b - a) * .15 || b - v <= (b - a) * .15);
+      P.place = ns.slice(); const hsp = { hops: hopsTo(from(v), v, step || hi - lo, true) }, m2 = (lo + hi) / 2, half2 = { half: m2, seg: [v < m2 ? { a: lo, b: m2 } : { a: m2, b: hi }] }, bet = { seen: hideAB ? [] : [a, b], seg: [{ a, b }] }, ab = { all: hideAB ? [] : [a, b] };
       const make = [mk0];
-      if (two && est) make.push({ text: `Find the middle mark. It is halfway. Is ${F(v)} before or after halfway?` }, { text: `Put a counter there, ${v < (lo + hi) / 2 ? 'between the start and halfway' : 'between halfway and the end'}.` });
-      else { make.push({ text: est ? (hideAB ? `Find the 2 marks ${F(v)} is between. Is it nearer the first or the second?` : `Find the 2 marks ${F(v)} is between: ${F(a)} and ${F(b)}. Is ${F(v)} nearer ${F(a)} or ${F(b)}?`) : K ? `Start at ${F(from(v))}. Step on each mark to ${F(v)}.` : `Start at ${F(from(v))}. Count on ${inS} to ${F(v)}.` }, { text: `Put a counter there.` }); }
+      if (two && est) make.push({ text: `Find the middle mark. It is halfway. Is ${F(v)} before or after halfway?`, pic: () => nd({}, { half: m2 }) }, { text: `Put a counter there, ${v < (lo + hi) / 2 ? 'between the start and halfway' : 'between halfway and the end'}.`, pic: () => nd({}, Object.assign({ mk: v }, half2)) });
+      else { make.push({ text: est ? (hideAB ? `Find the 2 marks ${F(v)} is between. Is it nearer the first or the second?` : `Find the 2 marks ${F(v)} is between: ${F(a)} and ${F(b)}. Is ${F(v)} nearer ${F(a)} or ${F(b)}?`) : K ? `Start at ${F(from(v))}. Step on each mark to ${F(v)}.` : `Start at ${F(from(v))}. Count on ${inS} to ${F(v)}.`, pic: () => est ? nd(ab, bet) : nd({}, hsp) }, { text: `Put a counter there.`, pic: () => est ? nd(ab, Object.assign({ mk: v }, bet)) : nd({}, Object.assign({ mk: v }, hsp)) }); }
       const see = [];
       if (countStep && !(two && est)) see.push(countStep);
       if (askInt && intStep) see.push(intStep);
-      if (hideMid) see.push({ text: low ? `What number is halfway? Count on from ${F(lo)} and back from ${F(hi)}, 1 at a time, until you meet. Write it in the box.` : `What number is halfway? The gap is ${F(hi - lo)}. Find half of it. Count on that much from ${F(lo)}.`, pic: () => nlDraw(lo, hi, step, { show: given.filter(q => q !== (lo + hi) / 2), box: [(lo + hi) / 2] }) });
+      if (hideMid) see.push({ text: low ? `What number is halfway? Count on from ${F(lo)} and back from ${F(hi)}, 1 at a time, until you meet. Write it in the box.` : `What number is halfway? The gap is ${F(hi - lo)}. Find half of it. Count on that much from ${F(lo)}.`, pic: () => nd({}, { half: (lo + hi) / 2, halfT: '?' }) });
       const more = ns.length > 1 ? ` Do the same for ${ns.slice(1).map(F).join(' and ')}.` : '';
-      if (two && est) see.push({ text: `${hideMid ? 'The box is halfway.' : given.includes((lo + hi) / 2) ? `Halfway is ${F((lo + hi) / 2)}.` : 'The middle mark is halfway.'} Is ${F(v)} before or after halfway? Draw the arrow there.${more}`, pic: () => nlDraw(lo, hi, step, { show: given.filter(q => !(hideMid && q === (lo + hi) / 2)), box: hideMid ? [(lo + hi) / 2] : [], half: hideMid ? null : (lo + hi) / 2 }) });
+      if (two && est) see.push({ text: `${hideMid ? 'The box is halfway.' : given.includes((lo + hi) / 2) ? `Halfway is ${F((lo + hi) / 2)}.` : 'The middle mark is halfway.'} Is ${F(v)} before or after halfway? Draw the arrow there.${more}`, pic: () => nd({}, Object.assign({ put: ns }, half2)) });
       else see.push({ text: est ? (hideAB || askInt ? `${askInt ? 'Find the value of each mark. ' : ''}Which 2 marks is ${F(v)} between? ${v === mid ? 'Find halfway between them.' : 'Is it before or after halfway between them?'}` : v === mid ? `${F(v)} is between ${F(a)} and ${F(b)}. Find halfway between them.` : near ? `${F(v)} is between ${F(a)} and ${F(b)}. It is very close to ${F(v - a < b - v ? a : b)}.` : midI ? `${F(v)} is between ${F(a)} and ${F(b)}. Halfway is ${F(mid)}. Is ${F(v)} before or after halfway?` : `${F(v)} is between ${F(a)} and ${F(b)}. Is it nearer ${F(a)} or ${F(b)}?`) : `Count on ${inS} from ${F(from(v))} to ${F(v)}. Find its mark.`,
-        pic: () => nlDraw(lo, hi, step, { show: given.concat(est && !hideAB && !askInt ? [a, b] : []), half: est && !hideAB && !askInt && !near && v !== mid && midI ? mid : null }) });
-      if (!(two && est)) see.push({ text: `Draw ${ns.length > 1 ? 'an arrow' : 'the arrow'} to ${est ? 'about where ' + F(v) + ' goes' : F(v)}.${more}` });
+        pic: () => est ? nd(ab, Object.assign({ half: !near && midI ? mid : null, halfT: !hideAB && !askInt && !near && v !== mid && midI ? F(mid) : null }, askInt ? { seg: [{ a, b }] } : bet)) : nd({}, hsp) });
+      if (!(two && est)) see.push({ text: `Draw ${ns.length > 1 ? 'an arrow' : 'the arrow'} to ${est ? 'about where ' + F(v) + ' goes' : F(v)}.${more}`, pic: () => est ? nd(ab, Object.assign({ put: ns }, askInt ? {} : bet)) : nd({}, Object.assign({ put: ns }, hsp)) });
       return out(make, see);
     }
     return null;
