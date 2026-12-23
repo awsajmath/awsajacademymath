@@ -20127,16 +20127,97 @@
     cols.forEach(k => { const x = xk(k), v = o.cells ? o.cells[k] : null, g = GS.find(([, ks]) => ks.includes(k))[0], gray = o.gray && o.gray.includes(k);
       s += `<rect x="${x}" y="${yH}" width="${CW}" height="34" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, yH + 18, P10_HD[k], { size: 18, fill: P10_COL[k] });
       s += `<rect ${pvCol(k, o.cnt && !o.cnt[k])} x="${x}" y="${yB}" width="${CW}" height="${rh}" fill="${gray ? '#EEF1F5' : o.shade === g ? '#FFF6D6' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
-      if (v === '') s += `<rect x="${x + CW / 2 - 22}" y="${yB + 9}" width="44" height="52" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>`;
+      if (v === '') s += `<rect x="${x + CW / 2 - 22}" y="${yB + 9}" width="44" height="52" rx="6" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>` + (o.ask ? txt(x + CW / 2, yB + 36, '?', { size: 30, w: 800, fill: GOLD }) : '');
       else if (v != null) s += txt(x + CW / 2, yB + rh / 2 + 2, v, { size: 38, w: 800, fill: gray ? '#5F6B7A' : INK });
       if (o.cnt) for (let j = 0; j < (o.cnt[k] || 0); j++) s += `<circle data-n="${PV_W[k]}" cx="${x + CW / 2 + (j % 2 ? 1 : -1) * (cr + 2.5)}" cy="${yB + 8 + cr + Math.floor(j / 2) * cg}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.4"/>`;
       if (o.over && o.over[k]) s += txt(x + CW / 2, yG - 18, o.over[k], { size: Math.max(11, Math.min(17, Math.floor((CW - 4) / (String(o.over[k]).length * 0.6)))), w: 700, fill: SEE });
       if (o.digs && o.digs[k] != null) s += txt(x + CW / 2, yB + rh + 42, String(o.digs[k]), { size: 38, w: 800, fill: o.now && o.now.includes(k) ? '#6E4300' : INK });
-      if ((o.under && o.under.includes(k)) || (o.digs && o.digs[k] == null)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${yB + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; } });
+      if ((o.under && o.under.includes(k)) || (o.digs && o.digs[k] == null)) { const bw = Math.min(CW - 8, 84); s += `<rect x="${x + CW / 2 - bw / 2}" y="${yB + rh + 18}" width="${bw}" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>` + (o.ask ? txt(x + CW / 2, yB + rh + 43, '?', { size: 30, w: 800, fill: GOLD }) : ''); } });
     if (grp) GS.slice(1).forEach(([, ks]) => { const x = xk(ks[0]); s += `<line x1="${x}" x2="${x}" y1="${yG}" y2="${yB + rh}" stroke="${INK}" stroke-width="6"/>`; });   // where a comma goes
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${yH - 8}" width="${CW - 6}" height="${34 + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
     if (o.ringR) s += `<rect x="${xk(o.ringR[0]) + 3}" y="${yH - 8}" width="${(o.ringR[0] - o.ringR[1] + 1) * CW - 6}" height="${34 + rh + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
     return svg(W, H, s);
+  }
+  // ---- Write it: the chart in comma groups, filled only as far as the written steps have come (cuMark)
+  // K: {kind, n: the number, cnt: counters over the digits, giv: {place: given part}, over: {place: part}, words: {group: words}, items: [[digit, number], ...]}
+  const PVW_K = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 };
+  function pvwWrite(K) {
+    const N = String(K.n), d = p10Dig(N), hi = Math.max(...Object.keys(d).map(Number)), G = Math.floor(hi / 3), gP = g => [2, 1, 0].map(i => g * 3 + i).filter(k => k <= hi), gS = g => gP(g).map(k => d[k]).join(''), hide = /^(?:read|digits|standard|chart)$/.test(K.kind), val = k => fmt(d[k] * 10 ** k), nz = Object.keys(d).map(Number).filter(k => d[k]).sort((a, b) => b - a), GN = ['one', 'thousand', 'million'];
+    const PW = '(million|hundred thousand|ten thousand|thousand|hundred|ten|one)';
+    // what one step says: on (its places), dig (digits it writes), val (values), wd (words of a group), say, comma, ring
+    const read = (t, all, i, S) => { const L = t.toLowerCase(), r = { on: [], dig: [], val: [], none: [], ask: [], say: [] }, add = (o, k) => { if (k <= hi && !o.includes(k)) o.push(k); }; let m;
+      if (K.kind === 'commas') { if (/\bcount 3\b/.test(L)) { r.grp = S.grp; gP(r.grp).forEach(k => add(r.on, k)); S.grp++; } else if ((m = /left in the (millions|thousands) group/.exec(L))) { r.grp = m[1][0] === 'm' ? 2 : 1; gP(r.grp).forEach(k => add(r.on, k)); } return r; }
+      if (K.kind === 'words') { if ((m = /^(\d{1,3}) is ([a-z −]+?)(?:: say (?:million|thousand))?\.$/.exec(t))) for (let g = G; g >= 0; g--) if (gS(g) === m[1] && !S.wd[g]) { S.wd[g] = m[2].replace(/−/g, '-') + (g ? ' ' + GN[g] : ''); gP(g).forEach(k => add(r.on, k)); break; } }
+      if (hide) {
+        for (const g of [2, 1, 0]) { const w = ['ones', 'thousands', 'millions'][g];
+          if (g <= G && new RegExp(`\\b${w} (?:group|part)\\b`).test(L)) { gP(g).forEach(k => add(r.on, k)); if (/: *\d|\bwrite \d|, \d/.test(L) && !/^read\b/.test(L)) gP(g).forEach(k => add(r.dig, k)); } }
+        if (K.kind === 'digits' && !r.on.length && /: |needs 3 digits/.test(L)) { const g = /million/.test(L) ? 2 : /thousand/.test(L) ? 1 : 0; if (/ is a teen: /.test(L)) { const h = S.last || 0; add(r.on, h * 3 + 1); add(r.on, h * 3); } else { S.last = g; gP(g).forEach(k => { add(r.on, k); add(r.dig, k); }); } }
+        else if (K.kind === 'digits' && r.on.length) S.last = /thousands group/.test(L) ? 1 : /millions group/.test(L) ? 2 : 0;
+        if (K.kind !== 'digits' && !r.dig.length) { const ct = /^count each place\b/.test(L);
+          for (const z of L.matchAll(new RegExp(`\\b${PW}s?: (?:\\d|none)`, 'g'))) { const k = PVW_K[z[1]]; add(r.on, k); add(r.dig, k); }
+          for (const z of L.matchAll(new RegExp(`\\b(\\d|no) ${PW}s?\\b`, 'g'))) { const k = PVW_K[z[2]]; if (d[k] === (z[1] === 'no' ? 0 : +z[1])) { add(r.on, k); if (!ct) add(r.dig, k); } }
+          if (ct && !r.on.length) for (let k = hi; k >= 0; k--) add(r.on, k);
+          if (/^write the digits\b|^put each part in its place: \d,/.test(L)) for (let k = hi; k >= 0; k--) add(r.dig, k); }
+        if (/\bcomma\b/.test(L) && !/^use /.test(L)) r.comma = true;
+        if ((m = /\bsay (million|thousand)\b/.exec(L))) { r.say.push(GN.indexOf(m[1])); if (!r.on.length) gP(GN.indexOf(m[1])).forEach(k => add(r.on, k)); }
+        return r; }
+      for (const z of L.matchAll(new RegExp(`\\b\\d ${PW}s? is \\d`, 'g'))) { const k = PVW_K[z[1]]; add(r.on, k); add(r.val, k); }
+      for (const z of L.matchAll(new RegExp(`\\b${PW}s?: (\\d[\\d,]*)`, 'g'))) { const k = PVW_K[z[1]]; add(r.on, k); if (d[k]) add(r.val, k); else add(r.none, k); }
+      if ((m = /\bthe (.*?) digits? (?:is|are) 0\b/.exec(L))) for (const z of m[1].matchAll(new RegExp(`\\b${PW}s`, 'g'))) { add(r.on, PVW_K[z[1]]); add(r.none, PVW_K[z[1]]); }
+      if ((m = new RegExp(`\\bin the ${PW}s place\\b`).exec(L))) { add(r.on, PVW_K[m[1]]); add(r.ask, PVW_K[m[1]]); r.ring = PVW_K[m[1]]; }
+      return r; };
+    return (said, now, z) => { const all = z.all.map(asdSp), last = z.last, S = { wd: {}, grp: 0 };
+      if (K.items && K.items.length > 1) return pvwRows(K, all, z.k, last);
+      const st = { dig: new Set(), val: new Set(), none: new Set(), ask: new Set(), say: new Set(), grp: new Set(), comma: !hide && K.kind !== 'commas' }; let cur = null, ring = null;
+      all.slice(0, z.k + 1).forEach((t, i) => { cur = i === all.length - 1 ? { on: [] } : read(t, all, i, S); ['dig', 'val', 'none', 'ask', 'say'].forEach(q => (cur[q] || []).forEach(k => st[q].add(k))); if (cur.grp != null) st.grp.add(cur.grp); if (cur.comma) st.comma = true; if (cur.ring != null) ring = cur.ring; });
+      const on = last ? [] : cur.on, end = asdSp(all[all.length - 1]);
+      // ---- the drawing
+      const gap = 24, CW = Math.min(100, Math.floor((652 - G * gap) / (hi + 1))), W = 14 * 2 + (hi + 1) * CW + G * gap, xk = k => 14 + (hi - k) * CW + (G - Math.floor(k / 3)) * gap, gx = g => xk(gP(g)[0]), gw = g => gP(g).length * CW, GC = ['#FBE3E3', '#DCE9FA', '#EADDF7'], GT = ['Ones', 'Thousands', 'Millions'];
+      const wrap = (s, n) => { const o = ['']; s.split(' ').forEach(w => { const c = o[o.length - 1]; if (c && (c + ' ' + w).length > n) o.push(w); else o[o.length - 1] = c ? c + ' ' + w : w; }); return o; };
+      let y = 10, s = ''; const big = K.kind !== 'commas', late = [];
+      if (K.over) { Object.keys(K.over).forEach(k => { const t = K.over[k], lit = on.includes(+k); s += txt(xk(+k) + CW / 2, y + 18, t, { size: Math.min(26, (CW - 10) / (t.length * .6)), w: 800, fill: lit ? '#6E4300' : PRP_ }); }); y += 40; }
+      if (K.words) { let h = 0; const w = {}; for (let g = G; g >= 0; g--) { w[g] = wrap(K.words[GT[g]] || '', Math.floor(gw(g) / 12.5)); h = Math.max(h, w[g].length); }
+        for (let g = G; g >= 0; g--) w[g].forEach((t, i) => { s += txt(gx(g) + gw(g) / 2, y + 16 + (h - w[g].length + i) * 27, t, { size: 23, w: 700, fill: PRP_ }); }); y += h * 27 + 8; }
+      for (let g = G; g >= 0; g--) if (big || last || st.grp.has(g)) s += `<rect x="${gx(g)}" y="${y}" width="${gw(g)}" height="34" fill="${GC[g]}" stroke="${INK}" stroke-width="2"/>` + txt(gx(g) + gw(g) / 2, y + 18, GT[g], { size: gw(g) < 110 ? 20 : 23 }); y += 34;
+      const ch = K.cnt ? 98 : 0, yC = y + 34, yD = yC + ch, yE = yD + 66;
+      for (let k = hi; k >= 0; k--) { const x = xk(k), lit = on.includes(k);
+        s += `<rect x="${x}" y="${y}" width="${CW}" height="34" fill="${lit ? '#FFE08A' : '#F1F4F8'}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, y + 18, P10_HD[k], { size: 22, fill: P10_COL[k] });
+        if (K.cnt) { s += `<rect x="${x}" y="${yC}" width="${CW}" height="${ch}" fill="${lit ? '#FFF3C4' : '#fff'}" stroke="${INK}" stroke-width="2"/>`; if (d[k]) s += `<path d="${Array.from({ length: d[k] }, (_, j) => `M${x + CW / 2 + (j % 3 - 1) * 27 - 11.5} ${yC + 20 + Math.floor(j / 3) * 29}a11.5 11.5 0 1 0 23 0a11.5 11.5 0 1 0 -23 0Z`).join('')}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.4"/>`; }
+        s += `<rect x="${x}" y="${yD}" width="${CW}" height="66" fill="${lit ? '#FFF3C4' : '#fff'}" stroke="${lit ? GOLD : INK}" stroke-width="${lit ? 4 : 2}"/>`; }
+      for (let k = hi; k >= 0; k--) if (!hide || last || st.dig.has(k)) { const gv = K.giv && K.giv[k]; s += txt(xk(k) + CW / 2, yD + 35, d[k], { size: 44, w: 800, fill: last && K.kind === 'chart' ? BLUE : gv && !on.includes(k) ? '#5F6B7A' : INK }); }
+      if (K.cnt && !last && /^Count\b/.test(all[z.k])) on.forEach((k, i) => { late.push(fdpG(i, xk(k) + 2, yC + 2, CW - 4, ch - 4)); });
+      for (let g = G; g > 0; g--) { const c = xk(g * 3) + CW + gap / 2; if (K.kind === 'commas' ? st.grp.has(g - 1) || last : (st.comma || last) && K.kind !== 'chart') s += txt(c, yD + 42, ',', { size: 56, w: 800, fill: last && K.kind === 'commas' ? BLUE : K.kind === 'commas' || hide ? '#B3261E' : INK }); }
+      if (ring != null && !last) s += `<rect x="${xk(ring) + 5}" y="${yD + 5}" width="${CW - 10}" height="56" rx="26" fill="none" stroke="#B3261E" stroke-width="4"/>`;
+      y = yE + 12;
+      const eqL = (t, yy) => txt(W / 2, yy, t, { size: Math.min(30, (W - 16) / (t.length * .54)), w: 800, fill: BLUE });
+      const inBox = (t, yy, a) => { const w = Math.max(90, String(t).length * 20 + 30); return `<rect x="${W / 2 - w / 2}" y="${yy}" width="${w}" height="50" rx="8" fill="${a ? '#E3EEFB' : '#fff'}" stroke="${a ? BLUE : INK}" stroke-width="${a ? 3.5 : 2.4}"/>` + txt(W / 2, yy + 27, t, { size: 34, w: 800, fill: a ? BLUE : GOLD }); };
+      const wrds = (w, g, a) => wrap(w, Math.max(8, Math.floor(gw(g) / 12.6))).forEach((t, i) => { s += txt(gx(g) + gw(g) / 2, y + 16 + i * 30, t, { size: Math.min(25, (gw(g) + 14) / (t.length * .54)), w: 700, fill: a ? BLUE : INK }); });
+      if (K.kind === 'words') { for (let g = G; g >= 0; g--) if (S.wd[g]) wrds(S.wd[g], g, last); y += 3 * 30 + 4;
+        if (K.giv || K.un != null) { const k = K.un; if (last) s += eqL(`${N} = ${nz.map(val).join(' + ')}`, y + 20); y += 44; } return svg(W, y, s); }
+      if (hide) { [...st.say].forEach(g => { s += txt(gx(g) + gw(g) / 2, y + 16, GN[g], { size: 27, w: 800, fill: '#6E4300' }); }); if (all.some(t => /\bsay (?:million|thousand)/i.test(t))) y += 38;
+        if (K.kind !== 'chart') { s += inBox(last ? N : '?', y, last); y += 58; }
+        if (K.kind === 'read' && K.wordy) { const m = /\d: (.+?)\.?$/.exec(end); if (last && m) m[1].replace(/−/g, '-').split(', ').forEach((t, i, a) => { s += txt(W / 2, y + 18 + i * 32, t + (i < a.length - 1 ? ',' : ''), { size: 27, w: 700, fill: BLUE }); }); y += (G + 1) * 32 + 4; }
+        return svg(W, y + 2, s + late.join('')); }
+      if (K.kind === 'commas') { s += inBox(last ? fmt(+N) : '?', y, last); return svg(W, y + 58, s); }
+      // values under their places
+      const two = hi > 5, vz = two ? 25 : Math.min(26, ...nz.map(k => (CW - 6) / (val(k).length * .58))), gi = Math.max(0, all.findIndex(t => /given parts/.test(t))), one = K.kind === 'value';
+      if (one) { const k = +Object.keys(d).find(q => String(d[q]) === K.items[0][0]), t = last ? val(k) : '?', w = Math.max(70, t.length * 19 + 24), cx = Math.max(w / 2 + 4, Math.min(W - w / 2 - 4, xk(k) + CW / 2));
+        if (st.ask.size || last) s += `<path d="M${xk(k) + CW / 2} ${yE + 4}V${yE + 24}" fill="none" stroke="${GOLD}" stroke-width="3.5"/><rect x="${cx - w / 2}" y="${yE + 26}" width="${w}" height="50" rx="8" fill="${last ? '#E3EEFB' : '#fff'}" stroke="${last ? BLUE : GOLD}" stroke-width="3.5"/>` + txt(cx, yE + 53, t, { size: 34, w: 800, fill: last ? BLUE : GOLD });
+        return svg(W, yE + 82, s); }
+      for (let k = hi; k >= 0; k--) { const dy = two && k % 2 ? 32 : 0, cx = Math.max(k === 6 ? 62 : 0, xk(k) + CW / 2), gv = K.giv && K.giv[k]; const y0 = y; y += dy; if (gv && z.k < gi) { y = y0; continue; } if (dy && (gv || st.val.has(k) || (last && d[k]) || st.ask.has(k) || st.none.has(k))) s += `<path d="M${xk(k) + CW / 2} ${yE + 3}V${y}" stroke="${MUTE}" stroke-width="2"/>`; if (gv) s += txt(cx, y + 16, gv, { size: vz, w: 700, fill: '#5F6B7A' }); else if (st.val.has(k) || (last && d[k])) s += txt(cx, y + 16, val(k), { size: vz, w: 800, fill: last ? BLUE : on.includes(k) ? '#6E4300' : INK }); else if (st.ask.has(k)) s += txt(cx, y + 16, '?', { size: 30, w: 800, fill: GOLD }); else if (st.none.has(k)) s += txt(cx, y + 16, 'no part', { size: 19, w: 600, fill: '#5F6B7A' }); y = y0; }
+      y += two ? 76 : 44; if (last) s += eqL(`${N} = ${nz.map(val).join(' + ')}`, y + 14);
+      return svg(W, y + 36, s); };
+  }
+  const PRP_ = '#5B2C83';
+  // the same digit in several numbers: a row each, what it is worth beside it
+  function pvwRows(K, all, k, last) {
+    const R = K.items, hi = Math.max(...R.map(z => Math.max(...Object.keys(p10Dig(z[1])).map(Number)))), CW = 66, x0 = 14, xk = q => x0 + (hi - q) * CW, xv = x0 + (hi + 1) * CW + 16, W = xv + 170; let s = `<rect x="${xv}" y="10" width="154" height="40" fill="#E4E9F0" stroke="${INK}" stroke-width="2"/>` + txt(xv + 77, 31, `the ${R[0][0]} is worth`, { size: 20 });
+    for (let q = hi; q >= 0; q--) s += `<rect x="${xk(q)}" y="10" width="${CW}" height="40" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(xk(q) + CW / 2, 31, P10_HD[q], { size: 22, fill: P10_COL[q] });
+    R.forEach(([dg, x], i) => { const d = p10Dig(x), y = 50 + i * 64, p = +Object.keys(d).find(q => String(d[q]) === dg), on = !last && i === k, done = last || i <= k;
+      for (let q = hi; q >= 0; q--) s += `<rect x="${xk(q)}" y="${y}" width="${CW}" height="64" fill="${on && q === p ? '#FFF3C4' : '#fff'}" stroke="${INK}" stroke-width="2"/>` + (d[q] != null ? txt(xk(q) + CW / 2, y + 34, d[q], { size: 38, w: 800 }) : '');
+      s += `<rect x="${xv}" y="${y}" width="154" height="64" fill="${last ? '#E3EEFB' : '#fff'}" stroke="${last ? BLUE : INK}" stroke-width="${last ? 3 : 2}"/>`;
+      if (done) s += `<rect x="${xk(p) + 5}" y="${y + 6}" width="${CW - 10}" height="52" rx="25" fill="none" stroke="#B3261E" stroke-width="4"/>`; if (done) s += txt(xv + 77, y + 34, fmt(d[p] * 10 ** p), { size: 31, w: 800, fill: last ? BLUE : INK }); });
+    return svg(W, 60 + R.length * 64, s);
   }
   T.push({ id: 'place-value-large', match(t, ctx) {
     ctx = ctx || {};
@@ -20333,9 +20414,19 @@
         { text: `Under each digit${parts.length ? ' with no part given' : ''}, write what it is worth.${z.length ? ' A 0 is worth nothing: leave it out.' : ''}`, pic: () => pvlChart(hi, { cells: d, under: un, gray: giv }) },
         { text: `So write the missing part${un.length > 1 ? 's' : ''} in the part-whole model.` }];
     }
-    if (quick) { const w = see[see.length - 1] || {}; return { type: 'place-value-large', kind, make: [], see: [Object.assign({}, qk || see[0], w.always ? { write: w.write, always: true } : {})] }; }
+    const kOf0 = (D, x) => +Object.keys(D).find(q => String(D[q]) === x);
+    const kOf = g => { const q = dig(g); return +Object.keys(q).find(k => q[k]); }, obj = L => { const o = {}; L.forEach(g => { o[kOf(g)] = g; }); return o; };
+    const num0 = kind === 'read' ? fmt(Object.keys(c).reduce((v, k) => v + c[k] * 10 ** k, 0)) : kind === 'standard' ? fmt(parts.reduce((v, g) => v + cmdV(g), 0)) : kind === 'value' ? items[0][1] : n;
+    const Wp = pvwWrite({ kind, n: num0, cnt: kind === 'read' && !fromW && ctx.el && pvlRead(ctx.el) ? c : null, wordy: extra === 'words', items: kind === 'value' ? items : null, over: kind === 'standard' ? obj(parts) : null, words: kind === 'digits' ? WD.parts : null,
+      giv: kind === 'parts' ? obj(parts) : kind === 'expanded' && slots ? obj(slots.filter(Boolean)) : null, un: kind === 'words' && extra === 'expanded' ? 1 : null });
+    if (quick) return cuMark({ type: 'place-value-large', kind, make: [], see: [Object.assign({}, qk || see[0])] }, Wp);
+    // the last See it step asks: a ? where the answer goes
+    const zl = see[see.length - 1]; if (!zl.pic && kind !== 'read' || kind === 'read' && see.length > 1) { const D = dig(num0), H = hiOf(num0), E = {}; for (let k = H; k >= 0; k--) E[k] = ''; const gv = (kind === 'parts' || (kind === 'words' && parts) ? parts : slots ? slots.filter(Boolean) : []).map(kOf), un = Object.keys(D).map(Number).filter(k => D[k] && !gv.includes(k));
+      const o = kind === 'commas' ? { cells: D } : kind === 'words' ? extra === 'expanded' ? { cells: D, under: un, gray: gv, ask: true } : { cells: D } : kind === 'expanded' || kind === 'parts' ? { cells: D, under: un, gray: gv, ask: true } : kind === 'value' ? items.length > 1 ? null : { cells: D, ring: kOf0(D, items[0][0]), under: [kOf0(D, items[0][0])], ask: true }
+        : { cells: E, ask: true, over: kind === 'standard' ? obj(parts) : null, words: kind === 'digits' ? Object.fromEntries(grpOf(n, H).map(([g]) => [g, WD.parts[g] || '(no words)'])) : null };
+      if (o) zl.pic = () => pvlChart(H, o); }
     pvKeep(make); pvKeep(see);
-    return { type: 'place-value-large', kind, make, see };
+    return cuMark(dcwOwn(kind === 'value' ? ctx.el : null, { type: 'place-value-large', kind, make, see }), Wp);
   } });
 
   /* ---------------------------------------------------------------- doubles-halves: doubles, near doubles, halves, odd and even (K-G5)
