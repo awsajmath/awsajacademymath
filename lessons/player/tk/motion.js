@@ -273,6 +273,8 @@
     }); } catch (e) {   // a move that fails must never leave a half-drawn picture: show the finished one
       console.warn('motion: shown still', e); anims.forEach(a => { try { a.cancel(); } catch (x) { /* */ } }); extra.forEach(x => x.remove()); anims.length = extra.length = 0; end = 0; Object.keys(kinds).forEach(k => delete kinds[k]); }
 
+    // a long step (24 squares, then 4 jumps) goes a little faster: nobody waits much more than 10 seconds
+    if (end > 10000) { const r = Math.min(1.8, end / 10000); try { anims.forEach(x => { x.playbackRate = r; }); end /= r; } catch (e) { /* its own speed */ } }
     let over = false;
     const stop = () => { if (over) return; over = true; clearTimeout(tm); anims.forEach(a => { try { a.cancel(); } catch (e) { /* */ } }); extra.forEach(x => x.remove()); if (host._mo === ctl) host._mo = null; };
     const tm = setTimeout(stop, end + 60), ctl = { ms: Math.round(end), kinds, stop, anims };
