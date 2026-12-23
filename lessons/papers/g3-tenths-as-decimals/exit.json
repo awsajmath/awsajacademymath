@@ -31,8 +31,8 @@
     "url": "lessons/g3-tenths-as-decimals/",
     "problem": "Exit 1"
    },
-   "answer": "7 tenths and 0.7",
-   "answer_full": "7 tenths and 0.7",
+   "answer": "7/10 and 0.7",
+   "answer_full": "7/10 and 0.7",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 67 98\" width=\"67\" height=\"98\"><line x1=\"8.0\" y1=\"48.2\" x2=\"58.8\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.149999999999999\" y=\"7.5\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"12.149999999999999\" y=\"53.2\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
    "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
    "boxes": 1,

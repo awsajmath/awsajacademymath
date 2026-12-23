@@ -34,7 +34,7 @@ L = dict(
              slide="What time does the clock show?", strand="Time", when="last term"),
     ],
     prereq=[
-        dict(q=f'Count the tens.<div class="vis">{tens_rods(5, s=12)}</div>{big(BOX)}', a="50", slide="5 tens = ___"),
+        dict(q=f'Count in 10s.<div class="vis">{tens_rods(5, s=12)}</div>{big("5 tens = " + BOX)}', a="50", slide="5 tens = ___"),
         dict(q=f'Count in 10s.<div class="vis">{track(["40", "50", None], fs=30, ch=84, minw=84)}</div>', a="60", slide="Count in 10s: 40, 50, ___", calc=False),
         dict(q=f'What is the 4 worth in 142? Circle.{choices(["4", "40", "400"])}', a="40", slide="What is the 4 worth in 142?"),
     ],

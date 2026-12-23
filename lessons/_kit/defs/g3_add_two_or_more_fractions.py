@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="Add three fractions: 4/8 + 1/8 + 2/8.", svg=pic(cbar(8, [4, 1, 2]), E((4, 8), "+", (1, 8), "+", (2, 8), "=", (None, None))), work="", a="7/8",
              notes="SAY: 'Three fractions, all eighths. Add all the numerators: 4 + 1 + 2 = 7. 7 eighths.' Point to the three colors on one bar. ASK: 'Did the denominator change?' (No.)"),
         dict(wide=True, prompt="Add 3/5 + 3/5 + 2/5. Is the answer more than 1?", svg=pic(cbar(5, [3, 3, 2], w=380, h=50), E((3, 5), "+", (3, 5), "+", (2, 5), "=", (None, 5), "=", M(None, None, None))),
-             work="", a="8/5 = 1 3/5",
+             work="", a="8/5 = 1 3/5. Yes, it is more than 1.",
              notes="THINK ALOUD: '3 + 3 + 2 = 8. 8 fifths.' The first bar fills: 'That is 5 fifths, 1 whole.' 3 fifths spill onto the next bar. SAY: '8/5 is the same as 1 and 3/5.' Write both."),
     ],
     wedo=[

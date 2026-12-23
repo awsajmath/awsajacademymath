@@ -96,7 +96,7 @@
    "say": "50% is half and 25% is a fourth.",
    "ask": "How many chose apple and banana?",
    "look_for": {
-    "right": "20; 10 (orange is also 10)",
+    "right": "20; 10; 10",
     "mistake": "Writes 50 and 25: gives the percents, not the number of children."
    }
   },

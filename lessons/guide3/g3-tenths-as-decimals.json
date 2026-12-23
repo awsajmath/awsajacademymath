@@ -19,7 +19,7 @@
   {"n": 17, "say": "In this problem we read counters 2 ways.", "ask": "What do you do first?", "look_for": {"right": "0.7, 7 tenths", "mistake": "Writes 7 tens."}},
   {"n": 18, "say": "In this problem we fill in a number line.", "ask": "What do you do first?", "look_for": {"right": "0.4 and 0.9", "mistake": "Writes 4 and 9."}},
   {"n": 19, "say": "Let's check your answers.", "ask": "How many tenths is 0.7?", "look_for": {"right": "1: 0.5 · 2: 0.2 and 9/10 · 3: 0.7, 7 tenths · 4: 0.4 and 0.9", "mistake": "Counts the 0 mark as the first tenth on the number line."}},
-  {"n": 20, "say": "In this problem we write 7 tenths 2 ways.", "ask": "What do you do first?", "look_for": {"right": "7 tenths and 0.7", "mistake": "7 over 1 or 0.07. Note it for tomorrow. This shows Converts tenths both ways."}},
+  {"n": 20, "say": "In this problem we write 7 tenths 2 ways.", "ask": "What do you do first?", "look_for": {"right": "7/10 and 0.7", "mistake": "7 over 1 or 0.07. Note it for tomorrow. This shows Converts tenths both ways."}},
   {"n": 21, "say": "Rashid says 10 tenths = 0.10.", "ask": "What do 10 tenths make?", "look_for": {"right": "False: 10 tenths = 1 whole = 1.", "mistake": "Says true: writes 10 after the decimal point."}},
   {"n": 22, "say": "Let's count the tenth marks from 0.", "ask": "Which mark is 0.7?", "look_for": {"right": "Arrows at the 7th and 2nd marks after 0.", "mistake": "Counts the 0 mark as the first tenth."}},
   {"n": 23, "say": "Count the jumps from 0 to the arrow.", "ask": "How many tenths is it?", "look_for": {"right": "0.6", "mistake": "Writes 6: forgets the jumps are tenths."}},

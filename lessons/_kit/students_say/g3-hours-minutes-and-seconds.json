@@ -14,7 +14,7 @@
   "8b7cb45e75": "I *jump* to 12:00 first. / Then I add the rest. | 11:49 + 11 = 12:00. / 52 − 11 = [41]. / 12:00 + [41] = [12:41].",
   "3dc2bf8a14": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 hours = [240] minutes.",
   "4a19bc26d2": "I change both / to *one unit*. / 3 hours = 180 minutes. | 200 is greater than 180. / [200 minutes] is longer.",
-  "7f765c8750": "I *jump* to 12:00 first. / Then I add the rest. | 11 + 41 = 52. / It is [12:41]. / Long hand just past [8].",
+  "1c9ea8cab8": "I *jump* to 12:00 first. / Then I add the rest. | 11 + 41 = 52. / It is [12:41]. / Long hand just past [8].",
   "19e247a5ad": "Time is *not* / in 10s. | 1 minute = [60] seconds, / not 100. / It is [false].",
   "f2244662a5": "1 minute is 60 seconds. / Big to small: / I *multiply*. | 60 × 2 = [120]. / 2 minutes = [120] seconds.",
   "fe9c363773": "Small to big: / I *divide* by 60. | 300 ÷ 60 = [5]. / 300 seconds = [5] minutes.",

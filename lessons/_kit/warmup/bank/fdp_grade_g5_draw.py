@@ -41,7 +41,8 @@ def mixlab(x, y, v, fs=28, fill=INK):
 def pv_chart(cols, digits, hl=None, cw=86, fs=40, hfs=26, extra_row=None):
     """A place value chart: the column heads (cols: place exponents, e.g. [1, 0, -1, -2]) and one row of digits
     (digits: {exp: digit}); hl: the exponent of a highlighted digit. The decimal point sits on the line between
-    O and Tth. extra_row: {exp: '?'} a second row with a '?' box (where the digit moves to)."""
+    O and Tth. extra_row: {exp: '?'} a second row with a '?' box (where the digit moves to). The '?' is a sign, not the
+    answer box: the answer 50 does not go in the tens column."""
     pad, hh, rh = 8, 46, 74
     rows = 2 if extra_row else 1
     W = pad * 2 + cw * len(cols)
@@ -57,7 +58,7 @@ def pv_chart(cols, digits, hl=None, cw=86, fs=40, hfs=26, extra_row=None):
             if r == 0 and e in digits:
                 b += T(x + cw / 2, y + rh / 2 + fs * .35, str(digits[e]), fs, extra=f' data-pv="{e}:{digits[e]}"')
             if r == 1 and e in extra_row:
-                b += D.qbox(x + cw / 2, y + 10, 46, rh - 20)
+                b += T(x + cw / 2, y + rh / 2 + fs * .35, '?', fs, fill=D.BLUE)
     if 0 in cols and -1 in cols:
         xp = pad + (cols.index(0) + 1) * cw
         for r in range(rows):

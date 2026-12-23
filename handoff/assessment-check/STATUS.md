@@ -25,4 +25,6 @@ Tim chose "Swap them all". 378 places in the grade assessments, weekly quizzes a
 - In a weekly quiz a new question can come from an earlier lesson: the key says which one ("Taught in").
 - Two more wrong keys corrected (8,130,562 in 4 Grade 5 forms; the 10 degree angle in Grade 4 week 26).
 
-Left as it was: 23 strand assessment places (they cover many grades), and 1 question asked twice in the Grade 4 geometry step check (Before, 9 and 10).
+Grade 4 geometry step check (Before) asked one question twice: question 10 is now a new one (`NW-ANG`, 50 + 20 = 70). A place with `at` swaps only that printed number.
+
+Left as it was: 23 strand assessment places (they cover many grades).

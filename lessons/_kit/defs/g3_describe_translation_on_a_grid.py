@@ -14,8 +14,12 @@ GM = lambda pts: [{"k": "coordgrid", "xmax": 8, "ymax": 6, "points": [list(p) fo
 OR = "#e07b00"
 
 
-def g(pts=(), shapes=(), xmax=8, ymax=6, write=False):
-    return cg(xmax, ymax, 44, pts=pts, shapes=shapes, write=write)
+def g(pts=(), shapes=(), xmax=8, ymax=6, write=False, names=()):
+    """names: (x, y, letter, color), the name of a shape in the middle of a square inside it."""
+    s = cg(xmax, ymax, 44, pts=pts, shapes=shapes, write=write)
+    t = "".join(f'<text x="{52.8 + 44 * x:.1f}" y="{302.4 - 44 * y + 9.5:.1f}" font-family="Andika, sans-serif" font-size="28" '
+                f'font-weight="700" fill="{c}" text-anchor="middle">{n}</text>' for x, y, n, c in names)
+    return s[:s.rindex("</svg>")] + t + "</svg>" if t else s
 
 
 TA = [(1, 1), (3, 1), (1, 3)]
@@ -56,7 +60,7 @@ L = dict(
              notes="Put a finger on A. Count the jumps across to B: 1, 2, 3. It went right. No up or down."),
         dict(prompt="Describe the translation from B to C.", svg=g([(4, 4, "B"), (1, 2, "C")]), work=TWO, a="3 squares left and 2 squares down",
              notes="Across first: from 4 to 1 is 3 squares left. Then 4 to 2 is 2 squares down. Say both."),
-        dict(prompt="Describe the translation of triangle A to triangle B. Use the same corner.", svg=g(shapes=[(TA, BLU), (TB, OR)], pts=[(1, 1, "", BLU), (5, 3, "", OR)]),
+        dict(prompt="Describe the translation of triangle A to triangle B. Use the same corner.", svg=g(shapes=[(TA, BLU), (TB, OR)], pts=[(1, 1, "", BLU), (5, 3, "", OR)], names=[(1.5, 1.5, "A", BLU), (5.5, 3.5, "B", OR)]),
              work=TWO, a="4 squares right and 2 squares up",
              notes="Pick one corner of A: the dot at (1, 1). Find the same corner of B: (5, 3). Count across 4 right, then 2 up."),
     ],
@@ -73,7 +77,7 @@ L = dict(
         dict(stars=1, prompt="Describe the translation from C to D.", svg=g([(5, 5, "C"), (5, 2, "D")]), work=ONE(UD), a="3 squares down"),
         dict(stars=1, prompt="Describe the translation from E to F.", svg=g([(1, 1, "E"), (3, 4, "F")]), work=TWO, a="2 squares right and 3 squares up"),
         dict(stars=2, prompt="Describe the translation from G to H.", svg=g([(6, 5, "G"), (2, 3, "H")]), work=TWO, a="4 squares left and 2 squares down"),
-        dict(stars=2, prompt="Describe the translation of rectangle A to rectangle B.", svg=g(shapes=[(RA, BLU), (RB, OR)]), work=TWO,
+        dict(stars=2, prompt="Describe the translation of rectangle A to rectangle B.", svg=g(shapes=[(RA, BLU), (RB, OR)], names=[(5.5, 4.5, "A", BLU), (1.5, 1.5, "B", OR)]), work=TWO,
              a="4 squares left and 3 squares down"),
         dict(stars=2, prompt="Circle all the true sentences.", svg=g([(1, 2, "A"), (4, 2, "B"), (4, 5, "C")]),
              work=choices(["A to B: 3 right", "B to C: 3 up", "A to C: 3 right and 3 up", "C to A: 3 right and 3 down"]),

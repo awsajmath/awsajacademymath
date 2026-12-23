@@ -266,7 +266,7 @@ def fix_dir(d, table, write=True, log=print):
             m = re.match(r'\{\n( +)', s)
             open(jf, 'w', encoding='utf-8').write(json.dumps(J, ensure_ascii=False, indent=len(m.group(1)) if m else None,
                                                              separators=None if m or '": ' in s[:200] else (',', ':')) + ('\n' if s.endswith('\n') else ''))
-    if swapped and write: SWAPPED.setdefault(d, set()).update(swapped)
+    if swapped and write: SWAPPED.setdefault(os.path.abspath(d), set()).update(swapped)
     return changed
 
 

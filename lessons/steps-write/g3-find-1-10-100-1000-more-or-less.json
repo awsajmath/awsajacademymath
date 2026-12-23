@@ -350,18 +350,18 @@
   "answer": "4 × 7 = 28."
  },
  "pre-0": {
-  "goal": "We find: the hundreds in 3,615.",
+  "goal": "We find: the hundreds digit of 3,615.",
   "steps": [
    "Write 3,615 in a place value chart.",
    "Read each column: 3 thousands, 6 hundreds, 1 ten, 5 ones.",
-   "So 3,615 has 6 hundreds."
+   "So the hundreds digit of 3,615 is 6."
   ],
   "why": "The place of a digit tells its value.",
   "say": [
    "Find the hundreds column.",
-   "3,615 has 6 hundreds."
+   "The hundreds digit is 6."
   ],
-  "answer": "3,615 has 6 hundreds."
+  "answer": "The hundreds digit is 6."
  },
  "pre-2": {
   "goal": "We decide: do ten tens make one ten or one hundred?",

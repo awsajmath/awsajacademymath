@@ -3417,7 +3417,7 @@
     "Amir did not finish.",
     "32 ÷ 6 = 5 r 2.",
     "5 and 2 sixths.",
-    "Amir is not right."
+    "Amir is not finished."
    ],
    "from": "Students say"
   },
@@ -8086,7 +8086,7 @@
   "wedo-3": {
    "intro": "In this problem we share a cake fraction.",
    "steps": [
-    "Shared equally with 4: divide 3 fifths by 4.",
+    "Shared equally between 4: divide 3 fifths by 4.",
     "3 does not share into 4, so split every fifth into 4: 3 fifths = 12 twentieths.",
     "12 twentieths ÷ 4 = 3 twentieths.",
     "Each child gets 3 twentieths of the cake."
