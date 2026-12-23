@@ -6346,6 +6346,43 @@
 "numbers_changed": {}
 }
 },
+"NW-ANG": {
+"student": "<div data-q=\"youdo-9\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.MD.C.7</span><span class=\"num\">10</span><span class=\"prompt\">Find the whole angle.</span></div><div class=\"vis\"><svg data-wp=\"10\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"20 -8 290 268\" width=\"290\" height=\"268\" style=\"max-height:none !important;max-width:none !important;width:270px;height:249.5px;margin-left:auto !important;margin-right:auto !important\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 94.0,175.7 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"/><text x=\"152.4\" y=\"202.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >50°</text><path d=\"M40,240 L94.0,175.7 A84.0,84.0 0 0 0 68.7,161.1 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"/><text x=\"166.2\" y=\"35.8\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >20°</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"/><line x1=\"40\" y1=\"240\" x2=\"168.6\" y2=\"86.8\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M168.6,86.8 L164.1,104.2 L152.1,94.2 Z\" fill=\"#222\"/><line x1=\"40\" y1=\"240\" x2=\"108.4\" y2=\"52.1\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M108.4,52.1 L110.2,70.0 L95.5,64.6 Z\" fill=\"#222\"/><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 108.4,52.1\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"231.7\" y=\"120.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\" >?</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"/></svg></div><p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u wd ns\"><span class=\"nw\">50 + 20</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"70\" data-nd=\"2\" style=\"height:12.00mm;width:24.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p></div>",
+"key": "<div data-q=\"youdo-9\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.MD.C.7</span><span class=\"num\">10</span><span class=\"prompt\">Find the whole angle.</span></div><div class=\"vis\"><svg data-wp=\"10\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"20 -8 290 268\" width=\"290\" height=\"268\" style=\"max-height:none !important;max-width:none !important;width:230px;height:212.6px;margin-left:auto !important;margin-right:auto !important\"><path d=\"M40,240 L124.0,240.0 A84.0,84.0 0 0 0 94.0,175.7 Z\" fill=\"#8fc3ea\" stroke=\"none\" opacity=\"0.9\"/><text x=\"152.4\" y=\"202.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >50°</text><path d=\"M40,240 L94.0,175.7 A84.0,84.0 0 0 0 68.7,161.1 Z\" fill=\"#f6b26b\" stroke=\"none\" opacity=\"0.9\"/><text x=\"166.2\" y=\"35.8\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >20°</text><line x1=\"40\" y1=\"240\" x2=\"240.0\" y2=\"240.0\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M240.0,240.0 L223.8,247.8 L223.8,232.2 Z\" fill=\"#222\"/><line x1=\"40\" y1=\"240\" x2=\"168.6\" y2=\"86.8\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M168.6,86.8 L164.1,104.2 L152.1,94.2 Z\" fill=\"#222\"/><line x1=\"40\" y1=\"240\" x2=\"108.4\" y2=\"52.1\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M108.4,52.1 L110.2,70.0 L95.5,64.6 Z\" fill=\"#222\"/><path d=\"M240.0,240.0 A200.0,200.0 0 0 0 108.4,52.1\" fill=\"none\" stroke=\"#2a5db0\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><text x=\"231.7\" y=\"120.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\" >?</text><circle cx=\"40\" cy=\"240\" r=\"5\" fill=\"#222\"/></svg></div><p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u wd ns\"><span class=\"nw\">50 + 20</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"70\" data-nd=\"2\" style=\"height:12.00mm;width:24.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">7</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span></span></span></p></div>",
+"item": {
+"ccss": [
+"4.MD.C.7"
+],
+"prompt": "Find the whole angle.",
+"form_prompt": "Find the whole angle. 50 + 20 = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "70",
+"accept": [
+"70"
+],
+"paper_answer": "70°",
+"answer_full": "70°",
+"help": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"50 + 20 = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"50 + 20 = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "50 + 20 = ___",
+"scoring": "auto",
+"picture": true,
+"source_lesson": {
+"id": "G4_Angles_are_additive",
+"title": "Angles are additive: find an unknown angle in a decomposed angle",
+"url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+"week": "W00",
+"problem": "You Do 1",
+"helper": "A",
+"slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
+},
+"how": "a lesson problem with new numbers",
+"numbers_changed": {}
+}
+},
 "NW-C1": {
 "student": "<div data-q=\"youdo-5\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.MD.A.2</span><span class=\"num\">6</span><span class=\"prompt\">Circle the jug that holds more.</span></div><p class=\"choices\"><span class=\"ch\">A: 7 cups</span><span class=\"ch\">B: 2 cups</span></p></div>",
 "key": "<div data-q=\"youdo-5\" class=\"cell youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.MD.A.2</span><span class=\"num\">6</span><span class=\"prompt\">Circle the jug that holds more.</span></div><p class=\"choices\"><span class=\"ch kc\" style=\";outline:0;border:3px solid #c62828;border-radius:50%;color:#c62828\">A: 7 cups</span><span class=\"ch\">B: 2 cups</span></p></div>",
@@ -15297,6 +15334,25 @@
 "P"
 ],
 "old": "02-033"
+},
+{
+"dir": "rung-geometry-g4",
+"form": "rung-pre",
+"n": "10",
+"at": "10",
+"was": "ac6c1acd29ed",
+"q": "NW-ANG",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"week": "W00",
+"pacings": [],
+"old": "asked twice in this form (9 and 10)"
 }
 ]
 }

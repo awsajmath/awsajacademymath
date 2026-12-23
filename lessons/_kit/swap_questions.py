@@ -4,7 +4,7 @@
 tests/test_swaps.json holds
   questions  id -> the new question: its student cell, its key cell, its online item
   places     one entry per question swapped: folder, form, was (the old question by its words and picture, fix_test_keys.sig),
-             q (the new question), fit / kfit (size of the picture and of the answer line on the student page / key), week, pacings
+             q (the new question), at (only the question with this printed number, when a form asks the old one twice), fit / kfit (size of the picture and of the answer line on the student page / key), week, pacings
 fix_test_keys.fix_dir calls swap_form for each form, after its own corrections, so a rebuilt assessment gets the same swaps.
 Safe to run again: a place whose old question is gone is left alone. Number, id, section and skill of the question stay."""
 import html as H, json, os, re
@@ -161,7 +161,7 @@ def swap_form(g, h, its, places, slug, tg):
     cg, ch = cells(g), cells(h)
     for n in range(len(cg) - 1, -1, -1):
         (a, z), (ka, kz) = cg[n], ch[n]; c = g[a:z]; p = places.get(sig(c))
-        if not p or n >= len(its): continue
+        if not p or n >= len(its) or str(p.get('at') or number(c)) != str(number(c)): continue
         num = number(c); old = item(its[n], p, slug); gr = grade(its[n].get('grade') or tg)
         g = g[:a] + cell(c, p['Q']['student'], p['fit'], gr, p.get('gap')) + g[z:]
         h = h[:ka] + cell(h[ka:kz], p['Q']['key'], p['kfit'], gr, p.get('kgap')) + h[kz:]
