@@ -350,7 +350,7 @@
       if (unit) steps.push({ say: `${SP('a', q)} on each plate.<br>${Nm} of ${fmt(N)} is ${SP('a', q)}.${E.end(`${rep(d, q, fmt(N))}.`, `${Nm} of ${fmt(N)} is ${B(q)}.`)}`,
         run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       else {
-        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
+        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, try: { ask: `Count 1 plate. There are [[${q}]] on each plate.<br>1/${d} of ${fmt(N)} is [[${q}]].` }, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
         steps.push({ say: `${SP('y', f.n)} plates: ${rep(f.n, q, SP('a', A))}.<br>${Nm} of ${fmt(N)} is ${SP('a', A)}.${E.end(`1/${d} of ${fmt(N)} is ${q}, so ${nm} is ${f.n} × ${q} = ${A}.`, `${Nm} of ${fmt(N)} is ${B(A)}.`)}`,
           run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmOut = f.n; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
       }
