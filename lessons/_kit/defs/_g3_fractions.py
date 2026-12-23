@@ -133,7 +133,8 @@ def diffbar(d, a, b, w=380, h=50, gap=40):
              f'<polygon points="{x1:.1f},{yb} {x1+10:.1f},{yb-6} {x1+10:.1f},{yb+6}" fill="#1f6fb2"/>'
              f'<polygon points="{x2:.1f},{yb} {x2-10:.1f},{yb-6} {x2-10:.1f},{yb+6}" fill="#1f6fb2"/>'
              f'<line x1="{x2:.1f}" y1="8" x2="{x2:.1f}" y2="{8 + 2*h + gap}" stroke="#1f6fb2" stroke-width="1.6" stroke-dasharray="5 4"/>'
-             f'<text x="{(x1+x2)/2:.1f}" y="{yb-8}" font-family="{F}" font-size="22" font-weight="700" text-anchor="middle" fill="#1f6fb2">?</text>')
+             f'<rect x="{(x1+x2)/2-10:.1f}" y="{yb-10}" width="20" height="20" fill="white"/>'     # the ? sits in the arrow, clear of both bars
+             f'<text x="{(x1+x2)/2:.1f}" y="{yb+8}" font-family="{F}" font-size="22" font-weight="700" text-anchor="middle" fill="#1f6fb2">?</text>')
     return svg._svg(round(w + 2 * x0), round(16 + 2 * h + gap), body)
 
 
