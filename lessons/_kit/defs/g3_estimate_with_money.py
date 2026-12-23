@@ -1,4 +1,4 @@
-"""Grade 3 · Estimate with money (US: dollars & cents) (3.NBT.A.1, 4.MD.A.2), taught in Qatari money (QR 4 and 85 dh), no decimal point in Grade 3 (Tim, 27 Nov).
+"""Grade 3 · Estimate with money (riyals and dirhams) (3.NBT.A.1, 4.MD.A.2), taught in Qatari money (QR 4 and 85 dh), no decimal point in Grade 3 (Tim, 27 Nov).
 Sources: WRM Y4 Summer Block 2 (Money) Step 4 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Round an amount to the nearest riyal or the nearest 10 dirhams on a number line
 with the halfway point marked, then use rounded amounts to estimate totals and change. Pictures redrawn: rounding number
@@ -21,7 +21,7 @@ L = dict(
     id="G3_Estimate_with_money", warm_h=30, check_h=46,
     tools=["numberline", "coins", "barmodel"],
     grade="Grade 3",
-    title="Estimate with money (US: dollars & cents)",
+    title="Estimate with money (riyals and dirhams)",
     ican="I can round amounts of money and estimate totals.",
     ccss="3.NBT.A.1, 4.MD.A.2",
     wrm="WRM Year 4 · Summer Block 2 · Step 4",

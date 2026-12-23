@@ -2247,7 +2247,7 @@
       {
        "slug": "g3-calculate-with-money-us-dollars-cents",
        "id": "G3_Calculate_with_money",
-       "title": "Calculate with money (US: dollars & cents)"
+       "title": "Calculate with money (riyals and dirhams)"
       },
       {
        "slug": "g2-tell-the-time-to-the-minute",
@@ -2315,7 +2315,7 @@
        },
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "slug": "g3-calculate-with-money-us-dollars-cents",
         "week": "Week 7",
@@ -2361,7 +2361,7 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G3_Calculate_with_money",
-        "title": "Calculate with money (US: dollars & cents)",
+        "title": "Calculate with money (riyals and dirhams)",
         "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
         "slug": "g3-calculate-with-money-us-dollars-cents",
         "week": "Week 7",

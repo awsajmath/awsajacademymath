@@ -3300,7 +3300,7 @@
   {
    "id": "G3_Calculate_with_money",
    "grade": "G3",
-   "title": "Calculate with money (US: dollars & cents)",
+   "title": "Calculate with money (riyals and dirhams)",
    "path": "lessons/g3-calculate-with-money-us-dollars-cents/",
    "sheet": "lessons/g3-calculate-with-money-us-dollars-cents/sheet.pdf",
    "extra": "lessons/g3-calculate-with-money-us-dollars-cents/extra.pdf",
@@ -3435,7 +3435,7 @@
   {
    "id": "G3_Convert_between_pounds_and_pence",
    "grade": "G3",
-   "title": "Convert between pounds and pence",
+   "title": "Convert between riyals and dirhams",
    "path": "lessons/g3-convert-between-pounds-and-pence/",
    "sheet": "lessons/g3-convert-between-pounds-and-pence/sheet.pdf",
    "extra": "lessons/g3-convert-between-pounds-and-pence/extra.pdf",
@@ -3776,7 +3776,7 @@
   {
    "id": "G3_Estimate_with_money",
    "grade": "G3",
-   "title": "Estimate with money (US: dollars & cents)",
+   "title": "Estimate with money (riyals and dirhams)",
    "path": "lessons/g3-estimate-with-money-us-dollars-cents/",
    "sheet": "lessons/g3-estimate-with-money-us-dollars-cents/sheet.pdf",
    "extra": "lessons/g3-estimate-with-money-us-dollars-cents/extra.pdf",
@@ -4373,7 +4373,7 @@
   {
    "id": "G3_Pounds_tens_ones_and_pence",
    "grade": "G3",
-   "title": "Pounds, tens, ones and pence (US: dollars & cents)",
+   "title": "Riyals, tens, ones and dirhams",
    "path": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/",
    "sheet": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/sheet.pdf",
    "extra": "lessons/g3-pounds-tens-ones-and-pence-us-dollars-cents/extra.pdf",
@@ -4517,7 +4517,7 @@
   {
    "id": "G3_Solve_problems_with_money",
    "grade": "G3",
-   "title": "Solve problems with money (US: dollars & cents)",
+   "title": "Solve problems with money (riyals and dirhams)",
    "path": "lessons/g3-solve-problems-with-money-us-dollars-cents/",
    "sheet": "lessons/g3-solve-problems-with-money-us-dollars-cents/sheet.pdf",
    "extra": "lessons/g3-solve-problems-with-money-us-dollars-cents/extra.pdf",
