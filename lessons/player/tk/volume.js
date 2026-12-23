@@ -461,5 +461,6 @@
       HELPBTN],
     geo,
   };
+  if (window.AwsajTap) window.AwsajTap.wrap(def);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();

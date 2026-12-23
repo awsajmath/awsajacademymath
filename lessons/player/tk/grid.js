@@ -1554,5 +1554,6 @@
       HELPBTN],
     geo,
   };
+  if (window.AwsajTap) window.AwsajTap.wrap(def, null, c => c.key === 'areatiles');      // Try it: answers in words are choices (tk/shapes2d.js)
   TK.define(def);
 })();

@@ -12,6 +12,233 @@
    (change the picked shape), Regular | Not regular (triangle, pentagon, hexagon, octagon), Show the angles, Mark equal
    sides, Line them up again, Clear the marks. Show steps: each shape's sides and corners (and lines of symmetry).
    Recolor a shape, a side or a corner with the magic pen. */
+/* ---------------- Try it by hand for the shape tools (Tim, 23 Dec: one step at a time). window.AwsajTap, used by 2D shapes, 3D shapes,
+   Angle, Turns, Walk the edge, Volume, Paper folding, Pattern blocks, Shape hunt and Shape picture (all load after this file).
+     wrap(def, own)   gives each Show me step its task (step.try): a MOVE where a hand does the work, else better boxes and choices.
+                      own(p, X) may set p.steps[i].try itself first. X: { D: [each step's picture], I (the problem), kind, ... }
+     A move is a set of touch places over the step's picture (nothing in the tool's own state):
+       each    touch every one once: it gets its number (sides, corners, equal parts, squares ...)
+       pick    touch the ones that fit (the shapes the next picture rings, or moves to a group)
+       order   touch them in order
+       fill    touch parts to color them: n of them, any ones
+     The places come from the pictures themselves: next(sel) and now(sel) give the boxes of the drawn parts. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK, SM = window.AwsajSM; if (!TK || !SM || window.AwsajTap) return;
+  const { esc, NS } = TK.util, BL = '#1857b8', OR = '#c2600f', f1 = v => (+v).toFixed(1);
+  const on = ctx => !!(ctx.tr && ctx.tr.move && !ctx.tr.done && ctx.tr.tap);
+  const els = (box, q) => { try { return [...box.querySelectorAll(q)]; } catch (e) { return []; } };
+  // a drawn part's box in the picture's own units
+  function boxOf(el) {
+    const svg = el.ownerSVGElement; let top = svg; while (top && top.ownerSVGElement) top = top.ownerSVGElement; const m = top && top.getScreenCTM(), r = el.getBoundingClientRect(); if (!m || !m.a || (!r.width && !r.height)) return null;
+    return { x: (r.left - m.e) / m.a, y: (r.top - m.f) / m.d, w: r.width / m.a, h: r.height / m.d };
+  }
+  // the picture after k steps, drawn for a moment: f(box) reads it, then the picture on screen is drawn again
+  function pic(ctx, k, f) {
+    const keep = ctx.s, m = ctx.mode, tr = ctx.tr, st = ctx.stp; if (!st) return null; let out = null;
+    try { ctx.mode = 'show'; ctx.tr = null; ctx.s = JSON.parse(st.base); ctx.s.rev = ctx.s.rev || {}; ctx.s.col = ctx.s.col || {}; ctx.s.ink = ctx.s.ink || []; for (let i = 0; i < k; i++) if (st.list[i].run) st.list[i].run(ctx.s); first(ctx, () => ctx.def._tapDraw.call(ctx.def, ctx)); out = f(ctx.v.box); } catch (e) { console.warn('try it picture', e); }
+    ctx.s = keep; ctx.mode = m; ctx.tr = tr; return out;
+  }
+  // before step 1 the picture has only what the problem gives: its marks, labels and rings come in with the step
+  const BARE = ['cs', 'cv', 'rt', 'eq', 'par', 'hi', 'ang', 'sym', 'symn', 'tag', 'ring', 'dim', 'num', 'fc', 'ec', 'vc', 'no', 'ans'];
+  const bare = D => { if (!D || !D.sh && !D.poly) return D; const E = JSON.parse(JSON.stringify(D)); (E.sh || []).forEach(z => BARE.forEach(k => { delete z[k]; })); (E.poly || []).forEach(z => { if (/^\d+$/.test(z.lb)) delete z.lb; }); if (E.txt) E.txt = E.txt.filter(z => !/^\d+$/.test(z.t) || z.bare); delete E.note; delete E.ans; return E; };
+  const first = (ctx, f) => { const s = ctx.s, B = ctx.dplan && ctx.dplan._bare; if (s.dm !== undefined || !B) return f(); const m = ctx.mode; ctx.mode = 'show'; s.dm = B; try { return f(); } finally { delete s.dm; ctx.mode = m; } };
+  const nums = box => els(box, 'svg text').filter(t => /^\d{1,2}$/.test(t.textContent.trim()) && !t.closest('[data-tt]'));
+
+  function paint(ctx) {
+    const box = ctx.v.box, svg = box.querySelector('svg'), t = ctx.tr.tap; if (!svg) return;
+    if (!t.P) { const m = svg.getScreenCTM(); if (!m || !m.a || !svg.getBoundingClientRect().width) return; const P = t.places(ctx, t); ctx.def._tapPaint(ctx); if (!P || !P.length) return; t.P = P; return paint(ctx); }
+    const m = svg.getScreenCTM(), z = m && m.a ? 52 / m.a : 60, g = document.createElementNS(NS, 'g'); g.setAttribute('data-tt', '1'); t.z = z; let h = '';
+    t.P.forEach((p, i) => {
+      const k = t.on.indexOf(i), w = Math.max(z, p.w), hh = Math.max(z, p.h), cx = p.x + p.w / 2, cy = p.y + p.h / 2, r = t.round ? Math.min(w, hh) / 2 : Math.min(18, w / 3, hh / 3), W = t.round ? Math.min(w, hh) : w, H = t.round ? W : hh; let s = '';
+      const rect = a => p.d ? `<path d="${p.d}" ${a}/>` : `<rect x="${f1(cx - W / 2)}" y="${f1(cy - H / 2)}" width="${f1(W)}" height="${f1(H)}" rx="${f1(r)}" ${a}/>`, dash = `stroke="${BL}" stroke-width="${f1(z * 0.07)}" stroke-dasharray="${f1(z * 0.17)} ${f1(z * 0.12)}"`;
+      if (k < 0) s = rect(`fill="rgba(24,87,184,.1)" ${dash}`);
+      else if (t.t === 'pick') s = rect(`fill="rgba(24,87,184,.08)" stroke="${BL}" stroke-width="${f1(z * 0.12)}"`);
+      else if (t.t === 'fill') s = rect(`fill="rgba(242,140,40,.62)" stroke="${OR}" stroke-width="${f1(z * 0.08)}"`);
+      else { const rr = z * 0.46; s = (p.show || '') + `<circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(rr)}" fill="#ffd8b5" stroke="${OR}" stroke-width="${f1(z * 0.06)}"/><text x="${f1(cx)}" y="${f1(cy + rr * 0.06)}" font-size="${f1(rr * 1.25)}" font-weight="800" fill="#1d2733" text-anchor="middle" dominant-baseline="middle">${k + 1}</text>`; }
+      h += `<g data-tap="${i}" role="button" tabindex="0" aria-pressed="${k >= 0}" aria-label="${esc(p.l || 'Touch place ' + (i + 1))}" style="cursor:pointer">${s}</g>`;
+    });
+    g.innerHTML = h; svg.appendChild(g);
+    // room for a place past the edge
+    try { const v = svg.viewBox.baseVal, b = g.getBBox(), pd = 4, x0 = Math.min(v.x, b.x - pd), y0 = Math.min(v.y, b.y - pd), x1 = Math.max(v.x + v.width, b.x + b.width + pd), y1 = Math.max(v.y + v.height, b.y + b.height + pd); if (x0 < v.x || y0 < v.y || x1 > v.x + v.width || y1 > v.y + v.height) svg.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].map(f1).join(' ')); } catch (e) { /* not on the page */ }
+    wire(ctx);
+  }
+  function hit(ctx, i) {
+    const t = ctx.tr.tap, k = t.on.indexOf(i); if (k >= 0) t.on.splice(k, 1); else { if (t.one) t.on.length = 0; t.on.push(i); }
+    ctx.tr.msg = ''; ctx.tr.bad = false; ctx.draw();
+  }
+  function wire(ctx) {
+    const b = ctx.v.box; if (b._tap) return; b._tap = 1;
+    // the nearest place to the finger (places may touch each other)
+    const at = e => { const svg = b.querySelector('svg'), t = ctx.tr.tap, m = svg && svg.getScreenCTM(); if (!m || !t.P) return -1; const x = (e.clientX - m.e) / m.a, y = (e.clientY - m.f) / m.d; let best = -1, bd = 1e9; const top = document.elementFromPoint(e.clientX, e.clientY), g = top && top.closest && top.closest('[data-tap]');
+      t.P.forEach((p, i) => { const w = Math.max(t.z, p.w) / 2 + 3, h = Math.max(t.z, p.h) / 2 + 3, dx = Math.abs(x - p.x - p.w / 2), dy = Math.abs(y - p.y - p.h / 2); if (p.d) { if (g && +g.dataset.tap === i) { best = i; bd = -1; } return; } if (dx <= w && dy <= h && Math.hypot(dx / w, dy / h) < bd) { best = i; bd = Math.hypot(dx / w, dy / h); } }); return best; };
+    ['pointerdown', 'pointermove', 'pointerup', 'click'].forEach(k => b.addEventListener(k, e => { if (!on(ctx) || ctx.ink && ctx.ink.on) return; e.stopPropagation(); if (k !== 'pointerdown' || e.button) return; e.preventDefault(); const i = at(e); if (i >= 0) hit(ctx, i); }, true));
+    b.addEventListener('keydown', e => { if (!on(ctx) || e.key !== 'Enter' && e.key !== ' ') return; const g = e.target.closest && e.target.closest('[data-tap]'); if (!g) return; e.preventDefault(); e.stopPropagation(); const i = +g.dataset.tap; hit(ctx, i); const n = b.querySelector(`[data-tap="${i}"]`); if (n) n.focus(); }, true);
+  }
+  /* a move as a step's task. o: { t: each | pick | order | fill, ask, places(ctx, t) -> [{ x, y, w, h, d (its outline), l, ok, show }], n (fill), hint, one, round } */
+  function move(o) {
+    return {
+      ask: o.ask, move: true, start(S, ctx) { ctx.tr.tap = Object.assign({ on: [], P: null }, o, { places: (c, t) => { const P = o.places(c, t) || []; if (P.some(p => p.ok != null) && o.t !== 'order') t.ok = P.map((p, i) => p.ok ? i : -1).filter(i => i >= 0); return P; } }); },
+      check(S, ctx) {
+        const t = ctx.tr.tap; if (!t.P) return true; const n = t.on.length;
+        if (t.t === 'each') return n === t.P.length || (n ? t.hint || 'Some have no number yet.' : 'Touch each one. Count out loud.');
+        if (t.t === 'fill') return n === t.n || (n ? `You colored ${n}. ${n > t.n ? 'Take some back.' : 'Color more.'}` : 'Touch a part to color it.');
+        if (t.t === 'order') { const L = t.P.map((p, i) => [p.ok, i]).sort((a, b) => a[0] - b[0]).map(x => x[1]); if (n < L.length) return n ? 'Some have no number yet.' : t.hint || 'Touch the first one.'; const b = t.on.findIndex((v, i) => t.P[v].ok !== t.P[L[i]].ok); return b < 0 || `Look at number ${b + 1} again.`; }
+        if (!n) return t.one ? 'Touch your answer.' : 'Touch the ones that fit.';
+        if (t.on.some(i => !t.ok.includes(i))) return t.hint || (n > 1 ? 'One does not fit. Check each one.' : 'Check that one again.');
+        return n === t.ok.length || 'Good so far. Find more.';
+      } };
+  }
+
+  /* ---- words: an answer in words is a choice */
+  const S2 = ['circle', 'oval', 'triangle', 'square', 'rectangle', 'rhombus', 'parallelogram', 'trapezoid', 'pentagon', 'hexagon', 'octagon'], S3 = ['cube', 'rectangular prism', 'sphere', 'cylinder', 'cone', 'pyramid', 'square pyramid', 'triangular prism'];
+  const FAM = [['parallel', 'not parallel'], ['perpendicular', 'not perpendicular'], ['match', 'not match'], ['the same', 'not the same'], ['same', 'different'], ['equal', 'not equal'], ['regular', 'irregular'], ['halves', 'thirds', 'fourths'], ['half', 'third', 'fourth'], ['1 half', '1 third', '1 fourth'], ['acute', 'right', 'obtuse', 'straight'], ['acute angle', 'right angle', 'obtuse angle'], ['clockwise', 'counterclockwise'],
+    ['quarter turn', 'half turn', 'three-quarter turn', 'full turn'], ['up', 'down', 'left', 'right'], ['vertical', 'horizontal'], ['faces', 'edges', 'vertices'], ['open', 'closed'], ['flat', 'solid'], ['2D', '3D'], ['curved', 'straight'], ['bigger', 'smaller'], ['longer', 'shorter'], ['more', 'fewer'], ['1', '2', 'many'], ['down the middle', 'on one side'], ['area', 'perimeter'], ['inside', 'around'], ['long', 'short'], ['equilateral triangle', 'isosceles triangle', 'scalene triangle', 'right triangle'], ['circles', 'triangles', 'squares', 'rectangles'], ['cube', 'cuboid', 'cylinder'], ['cubes', 'spheres', 'cones', 'cylinders'],
+    ['North', 'East', 'South', 'West'], ['yes', 'no'], ['true', 'false'], ['turn', 'slide', 'flip'], ['below', 'above'], ['heavier', 'lighter'], ['odd', 'even'], ['smaller than', 'bigger than', 'equal to']];
+  const SAID = w => new RegExp('(^|[^a-z])' + w.toLowerCase().replace(/[-]/g, '.') + '(?![a-z])');
+  function choose(w, I, near0) {
+    const t = String(w).trim(), dirs = /(point|face|facing|ways|stop|end)/.test(near0 || '') && !/angle (is|:)/.test(near0 || '');
+    if (/^(True|False)(, (True|False))+$/i.test(t)) { const L = t.split(', '), fl = i => L.map((x, j) => j === i ? (/^t/i.test(x) ? 'False' : 'True') : x).join(', '); return pack([t, fl(0), fl(L.length - 1)].sort(), t, t); }
+    if (dirs) for (const F of [['up', 'right', 'down', 'left'], ['N', 'E', 'S', 'W'], ['north', 'east', 'south', 'west'], ['North', 'East', 'South', 'West']]) if (F.includes(t)) return pack(F, t, t);
+    { const q = t.match(/^(an? )?(quarter|half|three-quarter|full)( turn)?( clockwise| counterclockwise)?$/); if (q && (q[3] || q[4])) { const o1 = q[2], W4 = ['quarter', 'half', 'three-quarter', 'full'], mk = (z, c) => `${q[1] || ''}${z}${q[3] || ''}${c || ''}`, k = W4.indexOf(o1); if (!q[4]) return pack(W4.filter((_, i) => i !== (k === 3 ? 0 : 3)).map(z => mk(z)), t, t); const c2 = q[4] === ' clockwise' ? ' counterclockwise' : ' clockwise'; return pack([mk(o1, ' clockwise'), mk(o1, ' counterclockwise'), mk(W4[k ? 0 : 1], q[4])], t, c2); } }
+    const m = t.match(/^(an? |the )?(.*?)(s?)$/i), low = (I && I.low || '');
+    for (const F of FAM) { const i = F.findIndex(x => x.toLowerCase() === t.toLowerCase()); if (i >= 0) return pack(F.length > 3 ? near(F, i, low) : F, F[i], t); }
+    const c0 = m[2].toLowerCase(), pre = m[1] || '';
+    for (const F of FAM) { const i = pre ? F.findIndex(x => x.toLowerCase() === c0) : -1; if (i >= 0) return pack((F.length > 3 ? near(F, i, low) : F).map(x => art(pre, x)), art(pre, F[i]), t); }
+    for (const F of [S2, S3]) { const pl = m[3], i = F.indexOf(pl && !F.includes(c0 + 's') ? c0 : (c0 + pl)); if (i < 0) continue; return pack(near(F, i, low).map(x => art(pre, x) + pl), art(pre, F[i]) + pl, t); }
+    // letters: "B", "A and C", "A, C": the right ones and two other sets as long
+    if (/^[A-H](?:(?:, (?:and )?| and |, or )[A-H])*$/.test(t)) {
+      const L = t.match(/[A-H]/g).filter((x, i, a) => a.indexOf(x) === i), all = 'ABCDEFGH'.split(''), sep = (/ and /.test(t) ? a => a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a => a.join(', ')); let top = 1; ((I && I.text || '').match(/(?<![a-z])[A-H](?![a-z'’])|AB[C-H]*(?![a-z])/g) || []).join('').split('').forEach(c => { top = Math.max(top, all.indexOf(c)); }); L.forEach(c => { top = Math.max(top, all.indexOf(c)); });
+      if (t.replace(/[^A-H]/g, '') !== [...L].sort().join('')) { const R = [...L].reverse(), Q = L.length > 2 ? [L[1], L[0], ...L.slice(2)] : null; return pack([L, Q, R].filter(Boolean).map(sep).sort(), sep(L), t); }
+      const P = all.slice(0, Math.max(top + 1, L.length + 1)); if (L.length === 1) return P.length > 5 ? null : pack(P, L[0], t);
+      const out = P.filter(x => !L.includes(x)); if (!out.length) return pack([sep(L), sep(L.slice(0, -1)), sep(L.slice(1))].sort(), sep(L), t); const v = [L, [...L.slice(1), out[0]].sort(), [...L.slice(0, -1), out[out.length - 1]].sort()].map(sep); return pack(v.filter((x, i) => v.indexOf(x) === i).sort(), sep(L), t);
+    }
+    return null;
+  }
+  const art = (pre, x) => /^an? $/i.test(pre) ? (/^[aeiou]/.test(x) ? 'an ' : 'a ') + x : pre + x;
+  const near = (F, i, low) => { const said = F.filter((x, j) => j !== i && SAID(x).test(low)), rest = F.filter((x, j) => j !== i && !said.includes(x)).sort((a, b) => Math.abs(F.indexOf(a) - i) - Math.abs(F.indexOf(b) - i)), k = said.concat(rest).slice(0, 2); return F.filter((x, j) => j === i || k.includes(x)); };
+  const pack = (O, a) => O.length > 1 && O.every(x => !/[|:\]]/.test(x)) ? `[[${O.join('|')}:${a}]]` : null;
+
+  const parts = say => { const e = document.createElement('div'); e.innerHTML = say; e.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme').forEach(x => x.remove()); return e; };
+  const text = say => SM.clean(parts(say).textContent);
+  const NUM = /−?\d{1,3}(?:,\d{3})+(?:\.\d+)?|−?\d+(?:\.\d+)?/g, SEQ = /(?:^|[^\d.])1,? 2(?:,? \d+)*/;
+  const seqOf = t => { const m = t.match(SEQ); if (!m) return 0; const L = m[0].match(/\d+/g).map(Number); return L.every((v, i) => v === i + 1) ? L.length : 0; };
+  // the step's words with its answers as boxes and choices; null = the shared card's own boxes are fine
+  function askOf(say, I, o) {
+    o = o || {}; const e = parts(say), used = {}, near0 = e.textContent; let better = !!o.all;
+    const box = n => { const c = used[n] = (used[n] || 0) + 1; return `[[${'0'.repeat(o.own ? c - 1 : 0)}${n}]]`; };
+    const walk = (n, f) => { [...n.childNodes].forEach(c => c.nodeType === 3 ? f(c) : walk(c, f)); };
+    const A = [...e.querySelectorAll('.dm-a')], T = A.length && !o.sel ? A : [...e.querySelectorAll(o.sel || '.dm-a')];
+    if (/The last number is \d+:/.test(e.textContent)) { walk(e, c => { c.textContent = c.textContent.replace(/The last number is \d+:\s*/, 'There are '); }); better = true; }
+    let n = 0, words = 0; T.forEach(a => { const w = a.textContent.trim();
+      if (!a.querySelector('.fr') && !/\d/.test(w)) { const c = /^(yes|no)$/i.test(w) ? `[[Yes|No:${/^y/i.test(w) ? 'Yes' : 'No'}]]` : /^(true|false)$/i.test(w) ? `[[True|False:${/^t/i.test(w) ? 'True' : 'False'}]]` : choose(w, I, near0); if (c) { a.textContent = c; n++; better = better || !/^\[\[(Yes|True)/.test(c); } else words++; return; }
+      const c = choose(w, I, near0); if (c && !/^\d+$/.test(w)) { a.textContent = c; n++; better = true; return; }
+      walk(a, x => { x.textContent = x.textContent.replace(NUM, m => { n++; return box(m); }); }); });
+    let h = e.innerHTML; const cut = h.replace(/(\]\](?:<\/span>)?[^\[]*)\s(?:Circle [A-Ha-h]\)?|True|False|Yes|No)\.\s*$/, '$1'); if (cut !== h) { h = cut; better = true; }
+    return better && n && n < 8 && !words ? h : null;
+  }
+
+  /* ---- the moves every shape tool has, read from the step's words and its two pictures */
+  const sameP = (a, b) => a && b && Math.abs((a.x || 0) - (b.x || 0)) < 3 && Math.abs((a.y || 0) - (b.y || 0)) < 3;
+  const things = D => !D ? [] : D.sh ? D.sh.map((s, i) => ({ id: s.id != null ? s.id : i, s, q: s.id != null ? `[data-o="${s.id}"]` : `[data-ds="${i}"]`, ring: s.ring, x: s.x, y: s.y, g: s.in, l: s.lt })) : [];
+  function auto(p, X, words) {
+    const { D, I } = X, N = p.steps.length; X0 = I || {}; if (I) I.low = (I.low || '') + ' ' + [...new Set(D.flatMap(d => (d && d.sh || []).map(z => String(z.sq || z.k || z.n || '')).map(z => z === 'cuboid' ? 'rectangular prism' : z)))].join(' '); let moves = p.steps.filter(x => x.try && x.try.move).length;
+    p.steps.forEach((st, i) => {
+      if (st.try !== undefined) return; const t = text(st.say), A = D[i - 1], B = D[i], last = i === N - 1;
+      let task = null;
+      if (moves < 2 && !words) task = ringTask(p, X, i, t, A, B) || pickTask(p, X, i, t, A, B) || cornerTask(p, X, i, t, A, B) || fillTask(p, X, i, t, A, B) || eachTask(p, X, i, t, A, B);
+      if (task) { moves++; st.try = task; return; }
+      const seq = seqOf(t); let ask = null;
+      if (/^Count the (sides|corners) of each shape: /.test(t)) { ask = askOf(st.say, I, { sel: '.dm-o', own: 1, all: 1 }); }
+      else if (/: move /.test(t)) ask = askOf(st.say, I, { sel: '.dm-o, .dm-g, .dm-p' });
+      else if (/sort/.test(p.kind || '') && last && p.steps.some(x => /: move /.test(x.say))) { st.try = false; return; }
+      else if (seq >= 2 && !/class="dm-a"/.test(st.say)) ask = seqAsk(st.say, seq);
+      else ask = askOf(st.say, I) || skipAsk(st.say);
+      if (!ask && !/class="dm-a"/.test(st.say) && /^(We have \d|Clue \d|Turn 1 quarter)/.test(t)) { st.try = false; return; }
+      if (ask) st.try = { ask }; void last;
+    });
+  }
+  // "Count the parts: 1, 2, 3, 4." with nothing to touch: how many?
+  function seqAsk(say, n) {
+    const h = join(parts(say).innerHTML), k = h.replace(/(?:<span class="dm-[a-z]+">)?1,? 2(?:,? \d+)*(?:<\/span>)?/, `[[${n}]]`); if (k === h) return null;
+    // only the words up to the count: what follows often says it again
+    const e = k.indexOf(']]') + 2, m = k.slice(e).match(/^[^.?]*[.?]?/); return k.slice(0, e) + m[0].replace(new RegExp(`\\b${n}\\b`, 'g'), '');
+  }
+  // "4, 8, 12, 16, 20": the last 2 are for the student
+  function skipAsk(say) { if (/class="dm-a"/.test(say)) return null; const h = join(parts(say).innerHTML), m = h.match(/(\d+)((?:,? (\d+)){3,})(?!\d)/); if (!m) return null; const L = m[0].match(/\d+/g).map(Number), d = L[1] - L[0]; if (d < 2 || !L.every((v, i) => !i || v - L[i - 1] === d)) return null; const k = L.length - 2; let j = -1; return h.replace(m[0], m[0].replace(/\d+/g, v => ++j >= k ? `[[${v}]]` : v)); }
+  const join = h => h.replace(/(\d)<\/span>(,?) <span class="dm-[a-z]+">(?=\d)/g, '$1$2 ');
+  function pickTask(p, X, i, t, A, B) {
+    if (!A || !B || !A.sh || !B.sh || A.sh.length < 2) return null; const a = things(A), b = things(B), g1 = t.match(/^(.{3,60}?): move /);
+    if (g1 && b.length < a.length && !(A.box || []).length) { const ok = b.map(z => z.id); return move({ t: 'pick', ask: `Which go here: <b>${esc(g1[1].replace(/^./, c => c.toLowerCase()))}</b>? Tap them.`, places: ctx => a.map(z => { const e = body(ctx, z), r = e && boxOf(e); return r && grow(r, 10, { ok: ok.includes(z.id), l: z.l ? 'Shape ' + z.l : 'A shape' }); }).filter(Boolean) }); }
+    if (g1 && b.length > a.length) return null;
+    if (a.length !== b.length) return null;
+    const by = id => b.find(z => z.id === id), hit = a.filter(z => { const u = by(z.id); return u && u.ring && !z.ring; }).map(z => z.id), was = a.some(z => z.ring);
+    if (hit.length && !was) {
+      const many = hit.length > 1, kd = String(p.kind), k = p.steps.length - 1 === i || /^(Circle|Find|Here)/.test(t); if (!k || hit.length === a.length) return null;
+      const s0 = text(p.steps[0].say).replace(/^Look at (?:all )?[^.]*\.\s*/, ''), odd = /odd|different/i.test(p.kind + ' ' + s0 + X.I.low), clue = odd ? '' : /^(We |An? |Test|It )/.test(s0) ? parts(p.steps[0].say).innerHTML + ' ' : '';
+      const ask = kd === 'regular rule' ? 'Regular shapes have equal sides and equal angles. Tap the regular one.' : kd === 'riddle' ? 'Which shape fits all the clues? Tap it.' : odd ? 'Tap the odd one out.' : clue ? clue + (many ? 'Tap all the ones that fit.' : 'Tap the one that fits.') : /wrong|mistake/i.test(p.kind + X.I.low) ? (many ? 'Tap the ones in the wrong group.' : 'Tap the one in the wrong group.') : null; if (!ask) return null;
+      return move({ t: 'pick', one: !many, ask, places: ctx => a.map(z => { const e = body(ctx, z), r = e && boxOf(e); return r && grow(r, 10, { ok: hit.includes(z.id), l: z.l ? 'Shape ' + z.l : 'A shape' }); }).filter(Boolean) });
+    }
+    // shapes go to a group
+    const mv = a.filter(z => z.x != null ? !sameP(z, by(z.id)) : z.g == null && by(z.id).g != null).map(z => z.id), m = t.match(/^(.{3,60}?): move /);
+    if (m && mv.length && mv.length < a.length) { const done = X.sorted = X.sorted || []; const free = a.filter(z => !done.includes(z.id)); mv.forEach(z => done.push(z)); if (free.length === mv.length) return null; return move({ t: 'pick', ask: `Tap the ones that go here: <b>${esc(m[1].replace(/^./, c => c.toLowerCase()))}</b>.`, places: ctx => free.map(z => { const e = body(ctx, z), r = e && boxOf(e); return r && grow(r, 6, { ok: mv.includes(z.id), l: z.l ? 'Shape ' + z.l : 'A shape' }); }).filter(Boolean) }); }
+    return null;
+  }
+  // the pictures of window.AwsajJobs: a new blue ring says which thing is right; the same place round each of the others can be touched too
+  function ringTask(p, X, i, t, A, B) {
+    if (A && B && B.poly && A.txt) { const q0 = z => /^r\d+$/.test(z.id) && z.nf, Q = B.poly.filter(q0); if (Q.length && !(A.poly || []).some(q0)) { const R = Q.map(z => { const xs = z.pts.map(v => v[0]), ys = z.pts.map(v => v[1]); return { t: 'g', x: (Math.min(...xs) + Math.max(...xs)) / 2, y: (Math.min(...ys) + Math.max(...ys)) / 2, W: Math.max(...xs) - Math.min(...xs), H: Math.max(...ys) - Math.min(...ys) }; }); A = { el: A.txt.map(z => ({ t: 't', tx: String(z.t), x: z.x, y: z.y, any: 1 })) }; B = { el: R }; } }
+    if (!A || !B || !A.el || !B.el || A.el.some(e => e.t === 'g')) return null; const R = B.el.filter(e => e.t === 'g'); if (!R.length) return null;
+    const L = A.el.filter(e => (e.t === 't' || e.t === 'b') && /^[A-H]$/.test(e.tx)); let it = L.length > 1 ? L : A.el.filter(e => e.any || e.sh || e.t === 'm'); if (it.length < 2 || R.length >= it.length) return null;
+    const d = (e, q) => Math.hypot(e.x - q.x, e.y - q.y), of = R.map(q => it.slice().sort((a, b) => d(a, q) - d(b, q))[0]); if (new Set(of).size !== R.length) return null; const ox = R[0].x - of[0].x, oy = R[0].y - of[0].y; if (R.some((q, k) => Math.abs(q.x - of[k].x - ox) > 12 || Math.abs(q.y - of[k].y - oy) > 12)) return null;
+    const many = R.length > 1, h = clue(p, i, t, many); return move({ t: 'pick', one: !many, ask: h, places: () => it.map(e => ({ x: e.x + ox - R[0].W / 2, y: e.y + oy - R[0].H / 2, w: R[0].W, h: R[0].H, ok: of.includes(e), l: L.length > 1 ? 'Picture ' + e.tx : 'A picture' })) });
+  }
+  // what to look for, in the step's own words with no letter
+  function clue(p, i, t, many) { const say = parts(p.steps[i].say), z = say.innerHTML.split(/(?<=\.) /).filter(x => !/class="dm-a"/.test(x) && !/\b[A-H]\b/.test(x)).join(' '), m = SM.clean(say.textContent).match(/\. (?:It is|They are|It has|They have|They) (.*?)\.$/), P = String(X0.text || ''), q = P.match(/(?:Circle|Which|Find|Color|Tap)\b[^.?]*[.?]/); void z; const w = q ? q[0].replace(/^(Circle|Color|Find) /, 'Tap ').replace(/ ?Circle\.?$/, '') : ''; return w && /^Tap|\?$/.test(w) && w.length < 90 ? esc(w) + (/\?$/.test(w) ? ' Tap it.'.replace('it', many ? 'them' : 'it') : '') : m && !/\b[A-H]\b/.test(m[1]) ? `Tap the ${many ? 'ones' : 'one'}: ${esc(m[1])}.` : many ? 'Tap the ones that fit.' : 'Tap your answer.'; }
+  let X0 = {};
+  const body = (ctx, z) => els(ctx.v.box, z.q + ' [data-m="body"]')[0] || els(ctx.v.box, z.q)[0];
+  const grow = (r, d, o) => Object.assign({ x: r.x - d, y: r.y - d, w: r.w + 2 * d, h: r.h + 2 * d }, o);
+  // Color 3 parts: any parts
+  function fillTask(p, X, i, t, A, B) {
+    if (!A || !B || !A.poly || !B.poly || !/^(Color|Shade)/.test(t)) return null; const n = +(t.match(/^(?:Color|Shade) (\d+)/) || [])[1]; if (!n || n > 12) return null; const key = z => [z.c, z.f, z.op].join();
+    const ch = A.poly.filter(z => { const u = B.poly.find(v => v.id === z.id); return u && key(u) !== key(z); }); if (ch.length !== n) return null; const k0 = key(ch[0]), free = A.poly.filter(z => key(z) === k0 && z.pts); if (free.length < n) return null;
+    return move({ t: 'fill', n, ask: parts(p.steps[i].say).innerHTML.replace(/ (They|It) can be any[^.]*\./, '') + ' Tap the parts.', places: ctx => free.map(z => { const e = els(ctx.v.box, `[data-o="p${z.id}"] path`)[0], r = e && boxOf(e); return r && Object.assign(r, { d: e.getAttribute('d'), l: 'A part' }); }).filter(Boolean) });
+  }
+  // square corners: touch each corner that fits (every corner of the shape is a place)
+  function cornerTask(p, X, i, t, A, B) {
+    if (!/^Mark each corner that fits/.test(t) || !B || !B.sh || B.sh.length !== 1) return null; const SS = window.AwsajShapeShow, s = B.sh[0], G = SS && SS.geom(s.n, s.reg); if (!G || G.curve) return null; const ok = G.angs.map(v => Math.abs(v - 90) < 1);
+    return move({ t: 'pick', round: 1, ask: 'Tap each corner that fits the square corner.', places: ctx => { const e = body(ctx, { q: `[data-o="${s.id}"]` }), P = e && (e.getAttribute('points') || '').trim().split(/\s+/).map(z => z.split(',').map(Number)); return P && P.length === ok.length ? P.map((z, j) => ({ x: z[0] - 1, y: z[1] - 1, w: 2, h: 2, ok: ok[j], l: 'Corner ' + (j + 1) })) : []; } });
+  }
+  // the step counts 1, 2, 3 ...: the numbers of the next picture are the places
+  function eachTask(p, X, i, t, A, B) {
+    const c3 = t.match(/^Count (?:the|each) (faces|flat faces|edges|vertices|corners|sides)( we see)?: (\d+) \w+\.?$/), n = seqOf(t) || (c3 ? +c3[3] : 0); if (n < 2 || n > 12 || !B) return null; const pt = partTask(p, X, i, t, A, B, n); if (pt) return pt; const word = (t.match(/\b(side|corner|vert|part|square|space|interval|line|edge|face|angle|mark|jump|cube|block|piece|triangle|third|half|halves|fourth)/i) || [])[1]; void word;
+    const say0 = join(parts(p.steps[i].say).innerHTML).replace(/:?\s*(?:<span class="dm-[a-z]+">)?1,? 2(?:,? \d+)*(?:<\/span>)?/, '').split(/(?<=\.) /)[0].replace(/[.:]?\s*$/, '.');
+    const ask0 = say0.replace(/^(?:Mark|Touch) (each|every)/, 'Tap $1').replace(/^Put a dot on (each|every)/, 'Tap $1').replace(/^(?:Touch and count|Count|Tap and count)\.$/, 'Tap each one. Count.');
+    const task = c3 ? `Tap each ${({ vertices: 'vertex', faces: 'face', 'flat faces': 'flat face', edges: 'edge', corners: 'corner', sides: 'side' })[c3[1]]}${c3[2] || ''}. Count.` : ask0 + (/^Tap/.test(ask0) ? /Count/.test(ask0) ? '' : ' Count.' : ' Tap each one. Count.');
+    return ctx => { const k = i, was = pic(ctx, k, b => nums(b).map(e => e.textContent.trim()).sort().join()), now = pic(ctx, k + 1, b => nums(b).map(e => e.textContent.trim())); ctx.def._tapPaint(ctx, 1); if (!now) return null; const w = was ? was.split(',') : [], L = Array.from({ length: n }, (_, j) => String(j + 1)), ok = L.every(v => now.filter(z => z === v).length === w.filter(z => z === v).length + 1); if (!ok) { const a = seqAsk(p.steps[i].say, n); return a ? { ask: a } : null; }
+      return move({ t: 'each', round: 1, ask: task, places: c => { const old = pic(c, k, b => nums(b).map(e => e.textContent.trim() + '@' + Math.round((boxOf(e) || {}).x) + ',' + Math.round((boxOf(e) || {}).y))) || []; return pic(c, k + 1, b => nums(b).filter(e => { const r = boxOf(e); return r && !old.includes(e.textContent.trim() + '@' + Math.round(r.x) + ',' + Math.round(r.y)) && L.includes(e.textContent.trim()); }).map(e => { const r = boxOf(e); return { x: r.x + r.w / 2 - 1, y: r.y + r.h / 2 - 1, w: 2, h: 2, n: +e.textContent }; })); } }); };
+  }
+  // equal parts of one shape: touch all of them, or the ones with color (or with no color)
+  function partTask(p, X, i, t, A, B, n) {
+    const S = A || X.bare; if (!S || !S.poly || !/part|space|square|share/.test(t) || (S.sh || []).length) return null; const L = S.poly.filter(z => z.pts && !z.nf && !z.cv && /^\w*\d+$/.test(String(z.id)) && !z.line); if (L.length < 2 || L.length > 24) return null; const lit = z => z.c && !/^[wbn]$/.test(z.c) || z.f;
+    const col = /shaded|color|overlap/.test(t), need = /still need|more/.test(t), C = L.filter(lit), F = L.filter(z => !lit(z)), ok = col ? C : need ? F : L; if (ok.length !== n) return null; const all = ok.length === L.length;
+    const at = (c, f) => L.map(z => { const e = els(c.v.box, `[data-o="p${z.id}"] path`)[0], r = e && boxOf(e); return r && f(r, z, e); }).filter(Boolean);
+    if (all) return move({ t: 'each', round: 1, ask: 'Tap each part. Count.', places: c => at(c, r => ({ x: r.x + r.w / 2 - 1, y: r.y + r.h / 2 - 1, w: 2, h: 2, l: 'A part' })) });
+    return move({ t: 'pick', ask: need ? 'Tap the parts we still need. Count.' : 'Tap the parts with color. Count.', places: c => at(c, (r, z, e) => Object.assign(r, { d: e.getAttribute('d'), ok: ok.includes(z), l: 'A part' })) });
+  }
+  function wrap(def, own, only) {
+    if (def._tapDraw) return def; const demo = def.demo, draw = def.draw; def._tapDraw = draw;
+    def._tapPaint = (ctx, quiet) => { const m = ctx.mode, w = ctx.v.box; if (quiet && !w.firstChild) return; if (ctx.stp && ctx.s.dm !== undefined) ctx.mode = 'show'; try { first(ctx, () => draw.call(def, ctx)); } finally { ctx.mode = m; } };
+    if (demo) def.demo = function (ctx, P) {
+      const p = demo.call(this, ctx, P); if (!p || !p.steps) return p;
+      try { const D = p.steps.map(x => { const S = {}; try { x.run(S); } catch (e) { return null; } return S.dm || null; }), X = { D, I: SM.info(P), ctx, auto, move, text, parts, askOf, choose, pic, boxOf, els, grow }; p._bare = X.bare = bare(D[0]); if (only && !only(ctx)) return p; if (own) own(p, X); auto(p, X, !!only); } catch (e) { console.warn('try it', e); }
+      return p; };
+    def.draw = function (ctx) {
+      els(ctx.v.box, '[data-tt]').forEach(e => e.remove()); if (!on(ctx)) return ctx.tr && !ctx.tr.done && !ctx.tr.read ? first(ctx, () => draw.call(this, ctx)) : draw.call(this, ctx);
+      const m = ctx.mode; ctx.mode = 'show'; try { first(ctx, () => draw.call(this, ctx)); } finally { ctx.mode = m; } paint(ctx); };
+    return def;
+  }
+  window.AwsajTap = { wrap, body, move, choose, askOf, seqAsk, boxOf, els, pic, grow, text, parts, seqOf };
+})();
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
@@ -1634,5 +1861,12 @@
       HELPBTN],
     geom, keyOf, KEYS, layout,
   };
+  // the steps that need a move of their own: put the shapes in order
+  function handOf(p, X) {
+    const st = p.steps, L = X.D[st.length - 1];
+    if (p.kind === 'order' && st.length === 4 && L && L.sh) { const at = L.sh.slice().sort((a, b) => a.x - b.x).map(z => z.id);
+      st[2].try = X.move({ t: 'order', ask: X.text(st[0].say).replace(/^We put the shapes in order/, 'Tap the shapes in order'), hint: 'Start with the first one.', places: c => X.D[1].sh.map(z => { const e = window.AwsajTap.body(c, { q: `[data-o="${z.id}"]` }), r = e && X.boxOf(e); return r && X.grow(r, 10, { ok: at.indexOf(z.id), l: 'Shape ' + (z.lt || '') }); }).filter(Boolean) }); st[3].try = false; }
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);      // Try it by hand
   TK.define(def);
 })();

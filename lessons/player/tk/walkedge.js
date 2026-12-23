@@ -373,6 +373,7 @@
     parse, plan, rectilinear,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  if (window.AwsajTap) window.AwsajTap.wrap(def);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
   const open = c => TK.open('walkedge', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { walkedge: ['📏 Walk the edge', open] });

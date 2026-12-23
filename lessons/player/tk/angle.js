@@ -664,5 +664,6 @@
     type,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  if (window.AwsajTap) window.AwsajTap.wrap(def, (p, X) => { const T = window.AwsajTurnsDM; if (T && T.hand) T.hand(p, X); });      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();

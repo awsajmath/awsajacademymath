@@ -612,5 +612,12 @@
     head,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  // Try it: the student shows where the arrow stops (the words with the end taken out, then the 4 places round the dial)
+  window.AwsajTurnsDM.hand = (p, X) => {
+    let n = 0; p.steps.forEach((st, i) => { const D = X.D[i] && X.D[i].turn || X.D[i]; if (!D || D.st == null || D.set == null || !D.q || D.q <= (D.from || 0) || D.end != null || n > 1) return;
+      const said = X.parts(st.say).innerHTML.split(/(?<=\.) /).filter(x => !/^(Count |It (ends|points|faces)|[A-Z]\w+ faces|That is|Go back)/.test(x.replace(/<[^>]+>/g, ''))).join(' ').replace(/ Count the (quarters|right angles)[^.]*\.?/, ''), at = m4(D.st + (D.cw ? 1 : -1) * D.q); n++;
+      st.try = X.move({ t: 'pick', one: true, round: 1, ask: said + (D.noun === 'hand' ? ' Tap where the hand stops.' : ' Tap where the arrow stops.'), hint: `Start at ${SETS[D.set][D.st]}. Count each quarter.`, places: c => [0, 1, 2, 3].map(k => { const e = X.els(c.v.box, `[data-lb="${k}"]`)[0], r = e && X.boxOf(e); return r && X.grow(r, 6, { ok: k === at, l: SETS[D.set][k] }); }).filter(Boolean) }); });
+  };
+  if (window.AwsajTap) window.AwsajTap.wrap(def, window.AwsajTurnsDM.hand);      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();
