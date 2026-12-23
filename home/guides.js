@@ -212,7 +212,7 @@
     if (!tb || !tState) return;
     const hole = tb.querySelector('.awg-hole'), card = tb.querySelector('.awg-tc'), t = tState.el;
     // the home app zooms the whole page (html {zoom:90%}, A-/A+): rects come back on the screen's scale, our px are zoomed
-    const z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+    const z = (parseFloat(getComputedStyle(document.documentElement).zoom) || 1) * (parseFloat(getComputedStyle(document.body).zoom) || 1);
     const vw = window.innerWidth / z, vh = window.innerHeight / z, cw = Math.min(560, vw - 24);
     card.style.width = cw + 'px';
     if (!t || !t.isConnected) { hole.style.display = 'none'; tb.classList.add('awg-dimall'); card.style.left = (vw - cw) / 2 + 'px'; card.style.top = Math.max(16, (vh - card.offsetHeight) / 2) + 'px'; card.dataset.awgAt = 'middle'; return; }

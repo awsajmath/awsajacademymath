@@ -15,5 +15,6 @@
 - `types.js`: the kinds of problem (`T.add(12, 5)` gives the problem line, the answer and up to 3 tool set-ups), used by the page and by the build.
 - `lessons/_kit/mw4k_p1.jsonl`: one line per sheet with the numbers of page 1 and where each printed number is. Edit this, then run `node lessons/_kit/build_mw4k_p1.js` (`--check` tells when the built files are old). `need` on a line says what our tools cannot show yet.
 - `home/mw4k_p1/<0 to 31>.json`: the built files the page reads (the 7 sheets in `mw4k_steps.json` keep their own steps).
+- Tools made for these sheets (`lessons/player/tk/`): `uscoins.js` (US coins and bills), `quadgrid.js` (4-quadrant grid: slide, flip, turn), `piegraph.js` (pie graph). Check every set-up with `node lessons/_kit/mw4k_newtools_test.js [port]`.
 - The picked problem's words and answer go to the tools through `window.AwsajSheetProblem` (read by `probEl` in `tk/tk.js`), so a tool's Show me works the problem step by step. They are never shown on the page.
 - Only numbers, places and our own words are kept: never a sheet's text or pictures.

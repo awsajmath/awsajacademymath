@@ -1211,13 +1211,14 @@ _load_defs()
 # A head that is turned, set off the line or floating is redrawn the same size in the right place.
 # Then nothing in a picture is cut off at its edge (unclip.py): a picture whose content reaches past its view box gets a
 # view box that holds it (same width and height on the page, drawn a little smaller).
+# Mixed numbers keep a clear space between the whole number and its fraction (mixed_gap.py).
 def _fix_pictures():
     if __import__('os').environ.get('NO_PICFIX'):          # to compare with the pictures as the helpers draw them
         return
     try:
-        import check_arrows as _ca, unclip as _uc
+        import check_arrows as _ca, unclip as _uc, mixed_gap as _mg
         for _L in LESSONS:
-            _ca.fix_strings(_L); _uc.fix_strings(_L)
+            _ca.fix_strings(_L); _uc.fix_strings(_L); _mg.fix_strings(_L)
         for _k in list(FRESH):
             if isinstance(FRESH[_k], str) and '<svg' in FRESH[_k]:
                 FRESH[_k] = _uc.fit_svg(_ca.fix_svg(FRESH[_k]))
