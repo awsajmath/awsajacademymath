@@ -170,13 +170,13 @@
   "answer": "8 − 2 = 6."
  },
  "exit-0": {
-  "goal": "We find: 2 + 1, 4 − 2, 3 − 3 and 3 + 2.",
+  "goal": "We find: 2 + 1, 4 − 2, 3 − 1 and 3 + 2.",
   "steps": [
-   "2 + 1: jump forward 1 from 2. 2 + 1 = 3.",
-   "4 − 2: jump back 2 from 4. 4 − 2 = 2.",
-   "3 − 3: jump back 3 from 3. 3 − 3 = 0.",
-   "3 + 2: jump forward 2 from 3. 3 + 2 = 5.",
-   "So the answers are 3, 2, 0 and 5."
+   "2 + 1: jump forward 1 from 2. Where do you land?",
+   "4 − 2: jump back 2 from 4. Where do you land?",
+   "3 − 1: jump back 1 from 3. Where do you land?",
+   "3 + 2: jump forward 2 from 3. Where do you land?",
+   "So the answers are 3, 2, 2 and 5."
   ],
   "why": "+ jumps forward and − jumps back from the first number.",
   "say": [
@@ -184,8 +184,31 @@
    "− means jump back.",
    "Look at the sign first."
   ],
-  "answer": "2 + 1 = 3, 4 − 2 = 2, 3 − 3 = 0, 3 + 2 = 5.",
-  "note": "Exit answer key is empty; answers worked out. 3 − 3 takes away 3, not 1 or 2."
+  "answer": "2 + 1 = 3, 4 − 2 = 2, 3 − 1 = 2, 3 + 2 = 5.",
+  "pic": {
+   "fp": "11o3v45",
+   "first": true,
+   "make": [
+    ["2 + 1: put 2 red counters. Put 1 more. Count them all.", {"k": "gk", "p": [["tf", 2, 1], ["eq", "2 + 1 = [?]", 44]]}],
+    ["4 − 2: put 4 counters. Take 2 away. Count what is left.", {"k": "gk", "p": [["tf", 4, 0, {"x": 2}], ["eq", "4 − 2 = [?]", 44]]}],
+    ["3 − 1: put 3 counters. Take 1 away. Count what is left.", {"k": "gk", "p": [["tf", 3, 0, {"x": 1}], ["eq", "3 − 1 = [?]", 44]]}],
+    ["3 + 2: put 3 red counters. Put 2 more. Count them all.", {"k": "gk", "p": [["tf", 3, 2], ["eq", "3 + 2 = [?]", 44]]}]
+   ],
+   "see": [
+    ["2 + 1: start at 2. Jump forward 1. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"2": "r", "3": "?"}, "j": [[2, 3, "+1", 1]]}], ["eq", "2 + 1 = [?]", 44]]}],
+    ["4 − 2: start at 4. Jump back 2. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"4": "r", "2": "?"}, "j": [[4, 3, "−1", 1], [3, 2, "−1", 1]]}], ["eq", "4 − 2 = [?]", 44]]}],
+    ["3 − 1: start at 3. Jump back 1. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "2": "?"}, "j": [[3, 2, "−1", 1]]}], ["eq", "3 − 1 = [?]", 44]]}],
+    ["3 + 2: start at 3. Jump forward 2. Where do you land?", {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "5": "?"}, "j": [[3, 4, "+1", 1], [4, 5, "+1", 1]]}], ["eq", "3 + 2 = [?]", 44]]}],
+    ["So write the number where you land each time.", {"k": "gk", "p": [["eq", "2 + 1 = [?]", 38], ["eq", "4 − 2 = [?]", 38], ["eq", "3 − 1 = [?]", 38], ["eq", "3 + 2 = [?]", 38]]}]
+   ],
+   "write": [
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"2": "r", "3": "?"}, "j": [[2, 3, "+1", 1]]}], ["eq", "2 + 1 = [?]", 44]]},
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"4": "r", "2": "?"}, "j": [[4, 3, "−1", 1], [3, 2, "−1", 1]]}], ["eq", "4 − 2 = [?]", 44]]},
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "2": "?"}, "j": [[3, 2, "−1", 1]]}], ["eq", "3 − 1 = [?]", 44]]},
+    {"k": "gk", "p": [["nl", 0, 5, 1, {"m": {"3": "r", "5": "?"}, "j": [[3, 4, "+1", 1], [4, 5, "+1", 1]]}], ["eq", "3 + 2 = [?]", 44]]},
+    {"k": "gk", "p": [["eq", "2 + 1 = [?]", 38], ["eq", "4 − 2 = [?]", 38], ["eq", "3 − 1 = [?]", 38], ["eq", "3 + 2 = [?]", 38]]}
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: 2 + 2 with jumps forward.",

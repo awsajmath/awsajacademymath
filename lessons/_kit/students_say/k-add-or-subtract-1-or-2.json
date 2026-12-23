@@ -19,7 +19,7 @@
   "b5b12ebef4": "*1 fewer* is / 1 jump back. | 7 − 1 = [6].",
   "4caf788000": "*2 more* / means add 2. | 6, [7]. / 5 + 2 = [7].",
   "fd0952b1c6": "Each jump / back is *1 less*. | 7, [6]. / 8 − 2 = [6].",
-  "cf871aba17": "*+* jumps forward. / *−* jumps back. | The answers are [3], [2], / [0] and [5].",
+  "cf871aba17": "*+* jumps forward. / *−* jumps back. | The answers are [3], [2], / [2] and [5].",
   "33819053e4": "*2 jumps forward* / is add 2. | 3, [4]. / 2 + 2 = [4].",
   "f2b5d5e585": "*+* jumps forward. / *−* jumps back. | The answers are [3], [4], / [2] and [1].",
   "2ac9c2ba0b": "1 less got to 6, / so I *jump forward* 1. | Jaber's number / is [7]. / [7] − 1 = 6.",

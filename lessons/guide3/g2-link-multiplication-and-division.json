@@ -17,7 +17,7 @@
   {"n": 15, "say": "Use the facts 2 × 4 = 8 and 6 ÷ 3 = 2.", "ask": "What times 4 makes 80?", "look_for": {"right": "20; 3", "mistake": "Writes 2: forgets 80 is 8 tens, so it is 20."}},
   {"n": 16, "say": "Use 15 ÷ 5 = 3 to help with 150 ÷ 5.", "ask": "How many pencils are in 1 box?", "look_for": {"right": "3; 30 pencils", "mistake": "Writes 3: uses 15 ÷ 5 but forgets 150 is 15 tens."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many pencils are in 1 box?", "look_for": {"right": "1: 20; 20; 4; 5 · 2: 200; 200 · 3: 20; 3 · 4: 3; 30 pencils", "mistake": "4: writes 3: uses 15 ÷ 5 but forgets 150 is 15 tens."}},
-  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 80 ÷ 2?", "look_for": {"right": "1: 40; 20 · 2: False. 240 ÷ 80 = 3.", "mistake": "1: writes 4 and 2: forgets 80 is 8 tens."}},
+  {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "What is 80 ÷ 2?", "look_for": {"right": "1: 40; 20 · 2: False. 120 ÷ 4 = 30.", "mistake": "1: writes 4 and 2: forgets 80 is 8 tens."}},
   {"n": 19, "say": "Use 9 ÷ 3 = 3 to help with 90 ÷ 3.", "ask": "What is 90 ÷ 3?", "look_for": {"right": "30", "mistake": "Writes 3: uses the fact but forgets 90 is 9 tens."}},
   {"n": 20, "say": "Use 8 ÷ 4 = 2 to help with 80 ÷ 4.", "ask": "What is 80 ÷ 4?", "look_for": {"right": "b) 20", "mistake": "Circling 320: multiplying."}},
   {"n": 21, "say": "Only one number may be 10 times bigger.", "ask": "Which facts are true?", "look_for": {"right": "a), b) and d). 30 × 60 is 1,800.", "mistake": "Circling 30 × 60 = 180."}},

@@ -424,7 +424,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
           cell('stop pwl-b', 'Only if missed', 'Redo missed key skills, then After B', paperBtns('After B', c.afterB, c.afterBKey)) + '</div>').join('') + EXIT
         : `<div class="as-strip" data-rung-tests="${r.grade}">${stepBox(1, 'unit', 'First day', 'Step check: Before', paperBtns('Before', c0.before, c0.beforeKey))}</div>`;
       const review = `<div class="ll-ub pwl-review" data-review-quizzes="${r.grade}"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><span class="as-num">2</span>Review day · each week</div><div class="as-what">Pathway quiz: the week's new lessons</div>${qWeeks(r)}</div></div>` +
-        `<p class="n">${Q.length ? 'Tap a week to open its quiz, Key, Slides and Print.' : 'The weekly quizzes of this grade are not built yet.'}</p></div>`;
+        `<p class="n">${Q.length ? 'Tap a week to open its Paper, Key and Print.' : 'The weekly quizzes of this grade are not built yet.'}</p></div>`;
       const hb5 = hb(5, two ? 'Last day' : 'After', two ? 'Stop' : 'Step check');
       const stop = two ? `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}">${hb5}<div class="as-strip"><div class="as-step as-stop pwl-slim"><div class="as-when">Last day · STOP</div><div class="as-what">End of ${esc(gname)}. Give After A for the part you just finished (at the top of this grade).</div></div></div></div>`
         : `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}">${hb5}<div class="as-strip">${stepBox(3, 'stop', 'Last day · STOP', 'End of ' + gname + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '') + '. Step check: After A', paperBtns('After A', c0.afterA, c0.afterAKey))}</div>` +

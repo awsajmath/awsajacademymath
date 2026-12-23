@@ -293,21 +293,38 @@
   }
  },
  "exit-0": {
-  "goal": "We decide: the best estimate for a door.",
+  "goal": "We find: 5 feet in inches and 3 pounds in ounces.",
   "steps": [
-   "1 foot is about as long as a ruler.",
-   "7 inches is shorter than a ruler. Too short.",
-   "7 yards and 7 miles are far too long.",
-   "So circle b) 7 feet."
+   "1 foot = 12 inches.",
+   "5 feet is 5 groups of 12: 5 × 12 = 60.",
+   "1 pound = 16 ounces.",
+   "3 pounds is 3 groups of 16: 3 × 16 = 48.",
+   "So 5 feet = 60 inches and 3 pounds = 48 ounces."
   ],
-  "why": "A door is about 7 rulers tall, and 1 ruler is about 1 foot.",
+  "why": "A bigger unit is made of equal groups of the smaller unit, so we multiply.",
   "say": [
-   "1 foot is about a ruler.",
-   "A door is 7 rulers.",
-   "Circle 7 feet."
+   "Big to small: multiply.",
+   "5 × 12 = 60.",
+   "3 × 16 = 48."
   ],
-  "answer": "Circle b) 7 feet.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "answer": "5 feet = 60 inches. 3 pounds = 48 ounces.",
+  "pic": {
+   "fp": "w8kt8u",
+   "first": true,
+   "make": [
+    ["Take 5 rulers. Each ruler is 1 foot. Look at 1 ruler: 1 foot is 12 inches.", {"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "1 foot"]}],
+    ["Put the 5 rulers in a line. Count on in 12s: 12, 24, and 3 more rulers.", {"k": "bar", "rows": [{"lab": "feet", "n": [5, 12, "1 ft", "b"], "shade": 5}, {"lab": "inches", "n": [5, 12, "12", "o"], "shade": 5, "under": [[0, 4, "? inches"]]}]}],
+    ["Now 3 bags of 1 pound. Each bag is 16 ounces. Count on in 16s.", {"k": "bar", "rows": [{"lab": "pounds", "n": [3, 16, "1 lb", "b"], "shade": 3}, {"lab": "ounces", "n": [3, 16, "16", "o"], "shade": 3, "under": [[0, 2, "? ounces"]]}]}]
+   ],
+   "see": [
+    ["Draw 5 feet. Each foot is 12 inches.", {"k": "bar", "rows": [{"lab": "feet", "n": [5, 12, "1 ft", "b"], "shade": 1}, {"lab": "inches", "n": [5, 12, "12", "o"], "shade": 1, "under": [[0, 4, "? inches"]]}]}],
+    ["5 equal groups of 12. 5 × 12 = ?", {"k": "bar", "rows": [{"lab": "feet", "n": [5, 12, "1 ft", "b"], "shade": 5}, {"lab": "inches", "n": [5, 12, "12", "o"], "shade": 5, "under": [[0, 4, "? inches"]]}]}],
+    ["Draw 3 pounds. Each pound is 16 ounces.", {"k": "bar", "rows": [{"lab": "pounds", "n": [3, 16, "1 lb", "b"], "shade": 1}, {"lab": "ounces", "n": [3, 16, "16", "o"], "shade": 1, "under": [[0, 2, "? ounces"]]}]}],
+    ["3 equal groups of 16. 3 × 16 = ?", {"k": "bar", "rows": [{"lab": "pounds", "n": [3, 16, "1 lb", "b"], "shade": 3}, {"lab": "ounces", "n": [3, 16, "16", "o"], "shade": 3, "under": [[0, 2, "? ounces"]]}]}],
+    ["So write the inches, then the ounces.", {"k": "eq", "rows": ["5 feet = ? inches", "3 pounds = ? ounces"]}]
+   ],
+   "w": [0, 1, 2, 3, 4]
+  }
  },
  "youdo-5": {
   "goal": "We decide: >, < or = for 3 pounds and 50 ounces.",
