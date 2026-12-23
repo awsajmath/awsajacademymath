@@ -17125,6 +17125,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   const PT_ASK = '#6E4300', PT_STICK = '#B5651D';
   const ptOwn = (S, o) => { o = o || {}; let h = ''; [...S.children].forEach(e => { const c = e.cloneNode(true); [c, ...c.querySelectorAll('*')].forEach(x => { [...x.attributes].forEach(a => { if (/^(class|id|style|data-.*)$/.test(a.name)) x.removeAttribute(a.name); }); }); h += c.outerHTML; });
     if (o.noX) h = h.replace(/<text\b[^>]*>\s*[Xx×]\s*<\/text>/g, '');
+    if (o.mix) { const fl = [...S.querySelectorAll('line')].filter(e => Math.abs(e.getAttribute('y1') - e.getAttribute('y2')) < .5 && Math.abs(e.getAttribute('x2') - e.getAttribute('x1')) < 26).map(e => [+e.getAttribute('x1'), +e.getAttribute('y1')]);
+      h = h.replace(/<text x="([-\d.]+)" y="([-\d.]+)"([^>]*font-size="([\d.]+)"[^>]*)>(\d+)<\/text>/g, (a, x, y, r, f, v) => { const re = +x + v.length * f * .3, l = fl.find(q => q[0] > +x && q[0] < re + 4 && Math.abs(q[1] - y) < 14); return l ? `<text x="${(+x - (re + 3 - l[0])).toFixed(1)}" y="${y}"${r}>${v}</text>` : a; }); }
     if (o.stick) h = h.replace(/(<line\b[^>]*?)stroke="#222"( stroke-width=")[\d.]+"/g, `$1stroke="${PT_STICK}"$25"`);
     return h; };
   const ptVB = S => { const v = String(S.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number); return v.length === 4 && v.every(isFinite) ? v : [0, 0, +S.getAttribute('width') || 400, +S.getAttribute('height') || 300]; };
@@ -17150,10 +17152,24 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return cuMark(r, (said, now, o) => run(o.all, o.k, o.last));
   }
   // a pictogram or block diagram. D: {rs: the rows asked about, kind: read | more | total, big, sm, val(r), k}
+  // a pictogram with the asked rows d taller: the count is written under each symbol, not on it
+  function ptTall(C, D, d) {
+    const cut = D.rs.map(r => r.box.y + r.box.h), up = y => d * cut.filter(b => y > b - 2).length, inR = y => D.rs.some(r => y > r.box.y && y < r.box.y + r.box.h), N = (e, a) => +e.getAttribute(a) || 0;
+    const walk = (e, oy) => { const g = e.tagName.toLowerCase();
+      if (g === 'g') { const m = /translate\(\s*[-\d.]+[ ,]+([-\d.]+)/.exec(e.getAttribute('transform') || ''); [...e.children].forEach(c => walk(c, oy + (m ? +m[1] : 0))); return; }
+      if (g === 'line') { ['y1', 'y2'].forEach(a => e.setAttribute(a, N(e, a) + up(N(e, a) + oy))); return; }
+      if (g === 'rect' && !(N(e, 'width') < 50 && N(e, 'height') < 50)) { const y = N(e, 'y') + oy, h = N(e, 'height'), t = up(y); e.setAttribute('y', N(e, 'y') + t); e.setAttribute('height', h + up(y + h) - t); return; }
+      const y = oy + (g === 'text' ? N(e, 'y') - 8 : g === 'rect' ? N(e, 'y') + N(e, 'height') / 2 : g === 'polygon' ? (p => { const v = p.filter((_, i) => i % 2); return (Math.min(...v) + Math.max(...v)) / 2; })(String(e.getAttribute('points')).trim().split(/[\s,]+/).map(Number)) : g === 'path' ? +((/^M\s*[-\d.]+[ ,]([-\d.]+)/.exec(e.getAttribute('d') || '') || [])[1] || 0) : N(e, 'cy')), s = up(y) + (g === 'text' && inR(y) ? d / 2 : 0);
+      if (s) e.setAttribute('transform', `translate(0 ${s}) ${e.getAttribute('transform') || ''}`.trim()); };
+    const S = C.S.cloneNode(true); [...S.children].forEach(c => walk(c, 0));
+    const mv = (b, h) => Object.assign({}, b, { y: b.y + up(b.y + 3), h: b.h + (h || 0) }), M = new Map(C.rows.map(r => { const q = D.rs.includes(r) ? d : 0; return [r, Object.assign({}, r, { box: mv(r.box, q), cell: mv(r.cell, q), sy: r.sy.map(b => mv(b)) })]; }));
+    return [Object.assign({}, C, { S, keyB: C.keyB ? mv(C.keyB) : C.keyB, rows: C.rows.map(r => M.get(r)) }), Object.assign({}, D, { rs: D.rs.map(r => M.get(r)) }, D.big ? { big: M.get(D.big), sm: M.get(D.sm) } : {}), d * D.rs.length];
+  }
   function ptRunChart(C, D) {
-    const blk = C.kind === 'block', [, , w0, h0] = ptVB(C.S), k = blk ? Math.min(1, 540 / w0) : Math.min(1, 500 / w0), W = w0 * k, H = h0 * k, K = D.k, rs = D.rs, base = ptOwn(C.S), vs = rs.map(D.val), nq = D.kind === 'total' ? vs.length : 2;
+    let xh = 0; if (C.kind !== 'block') { const r = D.rs.find(r => r.sy.length); [C, D, xh] = ptTall(C, D, Math.max(8, (D.rs.length > 3 ? 23 : 30) - (r ? r.box.y + r.box.h - r.sy[0].y - r.sy[0].h : 14))); }
+    const blk = C.kind === 'block', [, , w0, h0] = ptVB(C.S), k = blk ? Math.min(1, 540 / w0) : Math.min(1, 500 / w0), W = w0 * k, H = (h0 + xh) * k, K = D.k, rs = D.rs, base = ptOwn(C.S), vs = rs.map(D.val), nq = D.kind === 'total' ? vs.length : 2;
     const top = blk ? 52 : 8, side = D.kind === 'total' && nq > 2 || D.kind !== 'read' && !blk, RX = W + 14, PW = blk ? 112 : 104, EW = !side ? 0 : nq === 2 ? 190 : 235, X = v => 6 + v * k, Y = v => top + v * k, B = b => [X(b.x), Y(b.y), b.w * k, b.h * k];
-    const halo = !blk && (C.shape === 'star' || C.shape === 'triangle') && (C.col || true), sm = r => r.sy.map(B), many = rs.reduce((a, r) => a + r.sy.length, 0) > 14, zb = blk ? 17 : halo ? 18 : Math.min(24, 20 * (rs.find(r => r.sy.length) || { sy: [{ h: 34 }] }).sy[0].h * k / 34);
+    const sm = r => r.sy.map(B), many = rs.reduce((a, r) => a + r.sy.length, 0) > 14, cxs = r => r.sy.map(b => b.x + b.w / 2), zb = blk ? 19 : Math.min(rs.length > 3 ? 21 : 25, ...rs.flatMap(r => cxs(r).slice(1).map((x, i) => ((x - cxs(r)[i]) * k - 5) / (.61 * (String(K * r.sy.length).length + (r.sy[i + 1].p < 1 ? .3 : 0))))));
     const say = (z, t, last) => { const n = Object.assign({}, z, { tour: '' });
       if (last) { n.ring = rs; n.fin = true; n.cnt = 'n'; n.val = true; n.eq = 2; n.mk = null; if (/^\W*So \d/.test(t) && n.line) n.line = 99; return n; }
       if (/^(?:Find|Look at) (?:the|every) .*\b(?:rows?|columns?)\b/.test(t) || /Put a |Build a cube/.test(t)) { if (!n.ring) n.tour = 'rows'; n.ring = rs; }
@@ -17170,16 +17186,17 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       return n; };
     const draw = (z, Wt) => {
       const hop = Wt.some(t => /^Jump on/.test(t)), E = D.kind === 'total' ? ptEqs(vs, Wt[Wt.length - 1]) : [], bot = H + top, one = D.kind === 'more' && !side || D.kind === 'total' && !side, VH = bot + (one ? 58 : 8) + (hop ? 104 : 0), VW = W + PW + EW + 12;
-      let s = `<g transform="translate(6 ${top}) scale(${k.toFixed(4)})">${base}</g>`, i = 0; const G = (b, at) => { s += fdpG(i, b[0], b[1], b[2], b[3]) + (at ? fdpAt(i, at) : ''); i++; };
-      const ring = z.ring || [], rowB = r => B(r.box), bx = r => blk ? [X(r.box.x + r.box.w / 2), 25] : [RX + 40, Y(r.box.y + r.box.h / 2)];
+      let s = (blk ? (z.ring || []).map(r => { const b = B(r.box); return `<rect x="${(b[0] + 1).toFixed(1)}" y="${(b[1] + b[3] - 27 * k).toFixed(1)}" width="${(b[2] - 2).toFixed(1)}" height="${(29 * k).toFixed(1)}" rx="6" fill="#FFE9A8"/>`; }).join('') : '') + `<g transform="translate(6 ${top}) scale(${k.toFixed(4)})">${base}</g>`, i = 0; const G = (b, at) => { s += fdpG(i, b[0], b[1], b[2], b[3]) + (at ? fdpAt(i, at) : ''); i++; };
+      const ring = z.ring || [], rowB = r => blk ? B(Object.assign({}, r.box, { h: r.box.h - 32 })) : B(r.box), bx = r => blk ? [X(r.box.x + r.box.w / 2), 25] : [RX + 40, Y(r.box.y + r.box.h / 2)];
       if (z.key && C.keyB) s += ptRing(B(C.keyB), 2); else if (z.key && blk) s += `<rect x="${RX + 6}" y="${top + 8}" width="46" height="24" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(RX + 60, top + 21, '= 1', { size: 24, anchor: 'start' });
       if (z.half && C.half) { const b = C.half, kk = Math.min(k, 1), y = Y(C.keyB.y + C.keyB.h / 2), h = `<g transform="translate(${(RX + 14 - b.x * kk).toFixed(1)} ${(y - (b.y + b.h / 2) * kk).toFixed(1)}) scale(${kk.toFixed(4)})">${b.html}</g>`, w = b.w * kk; s += h; const at = txt((RX + 24 + w).toFixed(1), y + 1, `= ${K * (C.hpf || .5)}`, { size: 24, anchor: 'start' }); if (z.tour === 'half') G([RX + 8, y - b.h * kk / 2 - 5, w + 12, b.h * kk + 10], at); else s += at; }
       if (!z.line || !hop) ring.forEach(r => { s += ptRing(rowB(r), blk ? 1 : 0); });
       // cubes or counters on the symbols (Make it)
-      const cb = z.mk === 'cube' && !blk ? Math.min(14, 54 / K) : 0, off = cb ? 9 : 0;
-      if (z.mk) ring.forEach(r => r.sy.forEach((q, j) => { const b = B(q), cx = b[0] + b[2] / 2, cy = b[1] + b[3] / 2; if (blk) s += `<rect x="${(cx - 10).toFixed(1)}" y="${(cy - 10).toFixed(1)}" width="20" height="20" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>`; else if (cb) { const nn = q.p < 1 ? Math.round(K * q.p) : K; s += ptCubes(q.p < 1 ? cx - 2 : cx - off, b[1] + b[3] / 2 + 27, nn, cb); } else s += `<circle cx="${cx.toFixed(1)}" cy="${(cy + (C.shape === 'triangle' ? 5 : 0)).toFixed(1)}" r="11" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>`; }));
+      const cb = z.mk === 'cube' && !blk ? Math.min(14, 50 / K) : 0, off = cb ? 9 : 0;
+      if (z.mk) ring.forEach(r => r.sy.forEach((q, j) => { const b = B(q), cx = b[0] + b[2] / 2, cy = b[1] + b[3] / 2; if (blk) s += `<rect x="${(cx - 10).toFixed(1)}" y="${(cy - 10).toFixed(1)}" width="20" height="20" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>`; else if (cb) { const nn = q.p < 1 ? Math.round(K * q.p) : K; s += ptCubes(q.p < 1 ? cx - 2 : cx - off, b[1] + b[3] + 6, nn, cb); } else s += `<circle cx="${cx.toFixed(1)}" cy="${(cy + (C.shape === 'triangle' ? 5 : 0)).toFixed(1)}" r="11" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>`; }));
+      const undY = (r, b) => (b[1] + b[3] + Y(r.box.y + r.box.h)) / 2 + (cb ? 2 : 0);
       const lab = (r, j) => { const q = r.sy[j], full = r.sy.filter(p => p.p === 1).length, l = j === r.sy.length - 1; if (z.cnt === 'o') return q.p < 1 ? '' : j + 1; if (q.p < 1) return `+${K * q.p}`; return z.cnt === 'q' && l && full === r.sy.length ? '?' : (j + 1) * K; };
-      const put = (r, j) => { const b = B(r.sy[j]), v = lab(r, j); if (v === '') return ''; const pl = r.sy[j].p < 1, x = pl ? b[0] + b[2] + 17 : b[0] + b[2] / 2 + (cb ? 10 : 0), blue = z.fin && D.kind === 'read' && j === r.sy.length - 1 && !pl; return ptN(x, b[1] + b[3] / 2 + (C.shape === 'triangle' && !pl ? 6 : 1), v, pl ? 21 : cb ? 17 : zb, v === '?' ? PT_ASK : blue ? BLUE : INK, !pl && (halo || cb)); };
+      const put = (r, j) => { const b = B(r.sy[j]), v = lab(r, j); if (v === '') return ''; const pl = r.sy[j].p < 1, x = b[0] + b[2] / 2 + (pl ? 3 : 0), blue = z.fin && D.kind === 'read' && j === r.sy.length - 1 && !pl; return ptN(x, blk ? b[1] + b[3] / 2 + 1 : undY(r, b), v, zb, v === '?' ? PT_ASK : blue ? BLUE : INK, blk ? '' : true); };
       const vals = (r) => D.kind === 'read' ? (blk ? ptVal(bx(r)[0], bx(r)[1], z.fin ? D.val(r) : '?', z.fin ? BLUE : null) : txt(RX + 8, bx(r)[1] + 1, '=', { size: 28, anchor: 'start' }) + txt(RX + 34, bx(r)[1] + 1, z.fin ? D.val(r) : '?', { size: 30, w: 800, anchor: 'start', fill: z.fin ? BLUE : PT_ASK })) : ptVal(bx(r)[0], bx(r)[1], z.val ? D.val(r) : '?');
       const showV = z.cnt === 'q' || z.val || z.fin || z.zero;
       if (!hop && z.cnt) ring.forEach(r => { const bs = sm(r); if (z.tour === 'sym' && !many) bs.forEach((b, j) => G([b[0] - 2, b[1] - 2, b[2] + 4, b[3] + 4], put(r, j))); else { const h = bs.map((_, j) => put(r, j)).join(''); if (z.tour === 'sym') G(rowB(r), h); else s += h; } });
@@ -17190,11 +17207,11 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (side && !hop && D.kind === 'total' && z.eq != null) { const x = RX + PW - 4, y0 = Y(C.kind === 'block' ? 60 : rs[0].box.y + 30), n = E.length;
         if (z.eq === 0) s += txt(x, y0, '? in all', { size: 27, anchor: 'start', fill: PT_ASK });
         else { const ls = E.map(e => e.o.join(' + ') + ' = 000'), fz = Math.min(27, ...ls.map(l => 225 / ptW(l, 1))); E.forEach((e, q) => { const l = e.o.map((v, u) => z.fin || !e.u[u] ? v : '?').join(' + ') + ' ='; s += ptEq(x, y0 + q * 50, l, z.fin ? e.r : '?', fz, z.fin && q === n - 1); }); } }
-      if (z.fin && D.kind === 'more' && !D.big.sy.concat(D.sm.sy).some(q => q.p < 1)) { const b = D.big.sy.slice(D.sm.sy.length).map(B), x = Math.min(...b.map(p => p[0])), y = Math.min(...b.map(p => p[1])); s += ptRing([x, y, Math.max(...b.map(p => p[0] + p[2])) - x, Math.max(...b.map(p => p[1] + p[3])) - y], 4, BLUE, 4); }
+      if (z.fin && D.kind === 'more' && !D.big.sy.concat(D.sm.sy).some(q => q.p < 1)) { const b = D.big.sy.slice(D.sm.sy.length).map(B), x = Math.min(...b.map(p => p[0])), y = Math.min(...b.map(p => p[1])); s += ptRing([x, y, Math.max(...b.map(p => p[0] + p[2])) - x, (blk ? Math.max(...b.map(p => p[1] + p[3])) : Y(D.big.box.y + D.big.box.h) - 7) - y], blk ? 0 : 4, BLUE, blk ? 3.4 : 4); }
       if (hop && z.line) {   // the total on a number line: each jump is one more symbol of the rows left (two halves make 1)
         const R0 = rs.find(r => D.val(r) === z.at) || rs[0], rest = rs.filter(r => r !== R0), fulls = rest.flatMap(r => r.sy.filter(q => q.p === 1)), hv = rest.flatMap(r => r.sy.filter(q => q.p < 1)), tot = vs.reduce((a, b) => a + b, 0), st = fulls.map(q => [q]); for (let q = 0; q < hv.length; q += 2) st.push(hv.slice(q, q + 2));
         const nj = Math.min(z.line - 1, st.length), x0 = 30, x1 = VW - 30, px = v => x0 + (v - z.at) * (x1 - x0) / (tot - z.at), yl = VH - 34; s += ptRing(rowB(R0), 0) + ptVal(bx(R0)[0], bx(R0)[1], z.at);
-        st.slice(0, nj).forEach((g, q) => g.forEach(p => { const b = B(p); s += ptN(p.p < 1 ? b[0] + b[2] + 17 : b[0] + b[2] / 2, b[1] + b[3] / 2 + 1, z.at + (q + 1) * K, p.p < 1 ? 20 : 17, q === nj - 1 ? PT_ASK : INK); }));
+        st.slice(0, nj).forEach((g, q) => g.forEach(p => { const b = B(p); s += ptN(b[0] + b[2] / 2 + (p.p < 1 ? 3 : 0), undY(rest.find(r => r.sy.includes(p)), b), z.at + (q + 1) * K, zb, q === nj - 1 ? PT_ASK : INK); }));
         s += `<line x1="${x0 - 14}" x2="${x1 + 14}" y1="${yl}" y2="${yl}" stroke="${INK}" stroke-width="3"/>`;
         for (let v = z.at; v <= tot; v += K) { const q = (v - z.at) / K; s += `<line x1="${px(v).toFixed(1)}" x2="${px(v).toFixed(1)}" y1="${yl - 8}" y2="${yl + 8}" stroke="${INK}" stroke-width="2.4"/>`; if (q <= nj) s += txt(px(v).toFixed(1), yl + 24, v, { size: 20, fill: v === tot ? BLUE : q === nj ? PT_ASK : INK }); if (q && q <= nj) s += mlArc(px(v - K), px(v), yl - 4); }
         if (z.fin) E.forEach((e, q) => { s += ptEq(RX + PW - 4, Y(rs[0].box.y + 30) + q * 50, e.o.join(' + ') + ' =', e.r, 25, q === E.length - 1); }); }
@@ -17235,11 +17252,11 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   // a line plot. D: {kind: count | sum | more | most, ts: the numbers asked about, T0: "longer than" this one, one: "crayon", end: "crayons"}
   function ptRunPlot(C, D) {
-    const [, , w0, h0] = ptVB(C.S), k = Math.min(600 / w0, 280 / h0), W = w0 * k, H = h0 * k, more = D.kind === 'more', tb = 74, X = v => 6 + v * k, base = ptOwn(C.S), noX = ptOwn(C.S, { noX: true }), fx = C.fx, sq = fx * .86;
-    const minY = Math.min(...C.ticks.flatMap(t => t.xy.map(p => p[1]))) - fx * .75, sh = Math.max(0, minY * k - 4), up = tb - sh, Y = v => up + v * k, bot = up + H, ts = D.ts, xb = p => [X(p[0] - fx * .4), Y(p[1] - fx * .76), fx * .8 * k, fx * .8 * k], stB = t => { const b = t.xy.map(xb), y = Math.min(...b.map(q => q[1])); return [b[0][0] - 3, y - 3, b[0][2] + 6, Math.max(...b.map(q => q[1] + q[3])) - y + 6]; }, lb = t => [X(t.lx) - t.lw * k / 2, Y(t.ly[0]), t.lw * k, (t.ly[1] - t.ly[0]) * k];
+    const [, , w0, h0] = ptVB(C.S), k = Math.min(600 / w0, 280 / h0), W = w0 * k, H = h0 * k, more = D.kind === 'more', tb = 74, X = v => 6 + v * k, base = ptOwn(C.S, { mix: true }), noX = ptOwn(C.S, { noX: true, mix: true }), fx = C.fx, sq = fx * .86;
+    const minY = Math.min(...C.ticks.flatMap(t => t.xy.map(p => p[1]))) - fx * .75, sh = Math.max(0, minY * k - 4), up = tb - sh, Y = v => up + v * k, bot = up + H, ts = D.ts, xb = p => [X(p[0] - fx * .4), Y(p[1] - fx * .76), fx * .8 * k, fx * .8 * k], stB = t => { const b = t.xy.map(xb), y = Math.min(...b.map(q => q[1])); return [b[0][0] - 3, y - 3, b[0][2] + 6, Math.max(...b.map(q => q[1] + q[3])) - y + 6]; }, mxw = t => /^\d+ \d+\//.test(t.name) ? 6 : 0, lb = t => [X(t.lx - mxw(t)) - t.lw * k / 2, Y(t.ly[0]), (t.lw + mxw(t)) * k, (t.ly[1] - t.ly[0]) * k];
     const say = (z, t, last) => { const n = Object.assign({}, z, { tour: '' });
       if (last) { n.fin = true; n.ring = D.kind === 'sum' && !D.T0 ? [] : ts; n.eq = 2; if (D.kind === 'count') n.c = 'n'; else if (D.kind === 'most') n.st = ts; else n.tot = true; if (n.run) { n.run = null; } return n; }
-      if (/paper strip/.test(t)) n.cube = true;
+      if (/on a paper strip/.test(t)) n.cube = true;
       if (/^Each X is 1/.test(t)) { n.one = true; n.tour = /stacks/.test(t) ? 'stacks' : 'x1'; }
       if (/^Find .* on the number line/.test(t)) n.ring = ts;
       if (/^Longer than/.test(t)) { n.ring = ts; n.gt = true; }
@@ -17300,12 +17317,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return { kind: 'row', html: ptOwn(S), w, h, r, x0, gap: 2 * r + 12, cy: y, key: [A(e, 'x') - 190, A(c[0], 'cy') - r - 4, 200 + e.textContent.length * 20, 2 * r + 8] };
   }
   // "4 triangles show 8 children. Write the key.": the card's own row and its key with an empty box; 8 cubes shared between the symbols
-  function ptRunFind(el, sym, n, N) {
+  function ptRunFind(el, sym, n, N, nn) {
     const S = el.querySelector('svg'), q = N / n, tag = { triangle: 'polygon', star: 'polygon', circle: 'circle', square: 'rect' }[sym]; let F = null;
     if (S && S.getBBox && typeof document !== 'undefined') { const A = (e, k) => +e.getAttribute(k) || 0, d = document.createElement('div'); d.style.cssText = 'position:absolute;left:-9999px;top:0;width:900px;visibility:hidden'; try { const T = S.cloneNode(true); d.appendChild(T); document.body.appendChild(d); const mv = e => { const m = /translate\(\s*([-\d.]+)[ ,]*([-\d.]+)?/.exec(e.parentElement.getAttribute('transform') || ''), b = e.getBBox(); return [b.x + (m ? +m[1] : 0), b.y + (m ? +(m[2] || 0) : 0), b.width, b.height]; };
         const sy = [...T.querySelectorAll(tag)].filter(e => e.getBBox().width < 50 && !/^(?:white|none)$/.test(e.getAttribute('fill') || 'none')).map(mv), bx = [...T.querySelectorAll('rect[rx]')].map(mv), nt = [...T.querySelectorAll('text')].find(e => e.textContent.trim() === String(N)); const y = Math.min(...sy.map(b => b[1])), row = sy.filter(b => b[1] > y + 30), [, , w, h] = ptVB(S);
         if (row.length === n && bx.length === 1) F = { html: ptOwn(S), w, h, row, bx: bx[0], num: nt ? mv(nt) : null, ky: sy.find(b => b[1] <= y + 30) }; } catch (e) { F = null; } finally { d.remove(); } }
-    if (!F) { const g = 64; F = { w: 60 + n * g + 40, h: 140, row: Array.from({ length: n }, (_, j) => [30 + j * g, 80, 40, 40]), bx: [150, 8, 70, 46], num: null, ky: [96, 12, 36, 36] }; F.html = txt(40, 32, 'Key:', { size: 26 }) + ptShape(114, 30, sym, 18) + txt(138, 32, '=', { size: 26 }) + `<rect x="150" y="8" width="70" height="46" rx="4" fill="#fff" stroke="${INK}" stroke-width="2"/>` + F.row.map(b => ptShape(b[0] + 20, 100, sym, 20)).join(''); }
+    if (!F) { const g = 64; F = { w: Math.max(60 + n * g + 40, nn ? 262 + nn.length * 16 : 0), h: 140, row: Array.from({ length: n }, (_, j) => [30 + j * g, 80, 40, 40]), bx: [174, 8, 70, 46], num: null, ky: [96, 12, 36, 36] }; F.html = txt(40, 32, 'Key:', { size: 26 }) + ptShape(114, 30, sym, 18) + txt(154, 32, '=', { size: 26 }) + `<rect x="174" y="8" width="70" height="46" rx="4" fill="#fff" stroke="${INK}" stroke-width="2"/>` + (nn ? txt(254, 32, nn, { size: 26, anchor: 'start' }) : '') + F.row.map(b => ptShape(b[0] + 20, 100, sym, 20)).join(''); }
     const cb = Math.min(20, 90 / q), y1 = F.h + 6, H = y1 + q * cb + 66, U = 6;
     const say = (z, t, last) => { const m = Object.assign({}, z, { tour: '' }); if (last) { m.g = m.eq = m.fin = true; m.pile = m.each = false; return m; }
       if (/^Count out/.test(t)) m.g = true; if (/cubes in 1 group/.test(t)) { m.g = true; m.tour = 'c'; }
@@ -17347,7 +17364,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     }
     m = !slash && /^(?:([A-Z][a-z]+) drew )?(\d+) (circle|square|star|triangle)s (?:show|for) (\d+) ([a-z]+(?: [a-z]+)?)\. Write the key\.(?: 1 \3 = \5)?$/.exec(w);
     if (m) {
-      const n = +m[2], sym = m[3], N = +m[4], nn = m[5]; if (n < 2 || N % n || N / n < 2 || N / n > 12) return null; run = ptRunFind(ctx.el, sym, n, N);
+      const n = +m[2], sym = m[3], N = +m[4], nn = m[5]; if (n < 2 || N % n || N / n < 2 || N / n > 12) return null; run = ptRunFind(ctx.el, sym, n, N, nn);
       return ret('key-find', [{ text: `Count out ${N} cubes. Share them into ${n} equal groups, 1 group for each ${sym}.` }, { text: 'Count the cubes in 1 group.' }],
         [{ text: `${n} ${sym}s show ${N} ${nn}. Each ${sym} shows the same number.` }, { text: `Share ${N} into ${n} equal groups: ${N} ÷ ${n}.` }, { text: `So write the key: 1 ${sym} = the number in 1 group.` }]);
     }
