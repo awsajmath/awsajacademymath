@@ -113,7 +113,8 @@
     return { sh: true, shp, cs, LAB, QH, H, W: GW, cell, partsOf, RH: 88, Lw: SL / span, span, TW, trayY: H - 116, ry: s.rows.map((r, i) => cell(i).y) };
   }
   const def = {
-    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', ctrlAt: 'under', headH: 0, winId: 'p-fractionstrips', fsTool: true,
+    key: 'fractionstrips', title: 'Fraction wall', icon: '🟦', place: 'band', kit: 'Fractions', ctrlAt: 'under', headH: 0, winId: 'p-fractionstrips', fsTool: true, fitAt: 0.75,      // the whole wall shows on a small laptop: its text a little smaller, never a strip cut off
+   
     winW: (ctx, AW) => Math.min(AW * 0.94, 1240),
     init(cfg, ctx) {
       if (ctx && cfg.show && ctx._fsView == null && FS.VIEWS.some(v => v[0] === cfg.show)) ctx._fsView = cfg.show;
