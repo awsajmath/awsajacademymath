@@ -484,6 +484,16 @@
         { say: f.c === 1 ? `Count the ${U(f.d, 2)}: ${n} × ${f.d} = ${An(q)}. So ${n} ÷ ${f.t} = ${An(q)}.` : `Count the groups of ${f.t}: ${An(q)}. So ${n} ÷ ${f.t} = ${An(q)}.`, D: { rows: [row(f.d, n, L, { pt: f.c === 1 && n * f.d <= 36 ? nums(q) : null, val: String(q) })] } }].map((s, i) => { if (i === 2) s.say += end(f.c === 1 ? `Each whole has ${f.d} ${U(f.d, 2)}, and there are ${wh(n)}.` : `${q} × ${f.t} = ${n}.`, `${Bo(q)} ${f.c === 1 ? U(f.d, 2) : `groups of ${cntW(f.c, f.d)}`} are in ${Bo(n)}.`); return s; }),
         eq: x => EQg(String(n)) + EQo('/') + EQg(f.t) + EQo('=') + EQa(String(q), x), tr: [{ d: f.d, W: n, n: 0, name: String(n) }] };
     }
+    /* a decimal divided by a decimal (0.48 ÷ 0.12): the same small parts, ringed in groups */
+    function pDecDiv(a, b) {
+      const d = Math.max(a.d, b.d), n = a.c * d / a.d, m = b.c * d / b.d; if (![10, 100].includes(d) || b.d === 1 || n < 1 || m < 1 || n % m) return null;
+      const q = n / m, W = Math.ceil(n / d); if (q > 12 || W > 2) return null; const L = Array.from({ length: q }, (_, i) => [i % 2 ? 'g' : 'o', m]), at = a.t, bt = b.t;
+      return { kind: 'divide-decimal', ans: q, st: [
+        { say: `${at} ÷ ${bt} asks: how many groups of ${O(bt)} are in ${at}? Shade ${O(cntW(n, d))}.`, D: { rows: [row(d, W, [['o', n]])] } },
+        { say: `One group is ${bt}: ${O(cntW(m, d))}.`, D: { rows: [row(d, W, [['o', m], ['w', n - m]])] } },
+        { say: `Count the groups: ${n} ÷ ${m} = ${An(q)}. So ${at} ÷ ${bt} = ${An(q)}.` + end('Both numbers use the same small parts, so we count groups.', `${Bo(q)} groups of ${bt} make ${at}.`), D: { rows: [row(d, W, L, { val: String(q) })] } }],
+        eq: x => EQg(at) + EQo('/') + EQg(bt) + EQo('=') + EQa(String(q), x), tr: [{ d, W, n, name: at }] };
+    }
     /* a fraction divided by a whole number: every part is cut in n */
     function pDivF(f, n) {
       if (n < 2 || n > 12 || f.c < 1 || f.c > f.d || f.d * n > 72) return null;
@@ -727,6 +737,7 @@
       if (op.every(x => x === '+')) return pAdd(L, opt);
       if (op.length === 1 && op[0] === '-') return pSub(L[0], L[1], opt);
       if (op.length === 2 && op.every(x => x === '-') && L.every(x => x.d === L[0].d || x.d === 1)) { const b = L[1].d === L[2].d ? item(T(L[1].c + L[2].c, L[1].d), L[1].d, L[1].c + L[2].c) : null; return b ? pSub(L[0], b, opt) : null; }
+      if (dec && op.length === 1 && op[0] === '÷') return pDecDiv(L[0], L[1]);
       if (op.length !== 1 || dec) return null; const [a, b] = L;
       if (op[0] === '×') { if (a.int && !b.int) return pMul(b, a.c, Object.assign({ first: 'n' }, opt)); if (b.int && !a.int) return pMul(a, b.c, Object.assign({ first: 'f' }, opt)); return null; }
       if (op[0] === '÷') { if (a.int && b.int && [10, 100].includes(b.c)) return pDec(a.c, b.c, 'x', 'd', { at: `${a.c} ÷ ${b.c}` }); if (a.int && !b.int) return pDivW(a.c, b); if (b.int && !a.int) return pDivF(a, b.c); return null; }
