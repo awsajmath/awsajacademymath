@@ -66,7 +66,7 @@ function blank(n) {
   async function sheet(id, name) {
     const p = await page(); await p.route(/googleapis/, r => r.fulfill({ status: 200, contentType: 'application/pdf', headers: { 'access-control-allow-origin': '*' }, body: blank(6) }));
     await p.goto(`${B}/lessons/sheet/?id=${id}&t=test&g=4&layout=aplus&bar=simple`); await p.waitForSelector('#mwSteps .go', { timeout: 60000 }); await p.waitForTimeout(700); const L = [];
-    for (let i = 0; i < 24; i++) { const s = await p.evaluate(() => { const N = document.querySelector('#mwSteps .now'), t = s => document.querySelector(s).textContent; return { c: N.className, t: N.textContent, no: t('#mwSteps .no'), b: t('#mwSteps .go .m') }; }); L.push(s); if (!/Next step/.test(s.b)) break; await p.click('#mwSteps .go .m'); }
+    for (let i = 0; i < 24; i++) { const s = await p.evaluate(() => { const N = document.querySelector('#mwSteps .now'), t = s => document.querySelector(s).textContent; return { c: N.className, t: N.textContent, no: t('#mwSteps .no'), b: document.querySelector('#mwSteps .go .m').disabled ? 'end' : t('#mwSteps .go .m') }; }); L.push(s); if (!/Next step/.test(s.b)) break; await p.click('#mwSteps .go .m'); }
     ok(L.some(x => /ask/.test(x.c)), `sheet ${name}: asks first`); ok(L.every((x, i) => !/ask/.test(x.c) || L[i + 1].no === x.no && !/ask/.test(L[i + 1].c)), `sheet ${name}: the answer comes on the next press`);
     const e = L[L.length - 1]; ok(/why/.test(e.c) && /Why\?/.test(e.t) && /Class echo/.test(e.t), `sheet ${name}: ends with Why and Class echo`); await p.context().close();
   }
