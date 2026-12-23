@@ -156,7 +156,8 @@
    "Is one left over?",
    "14 is even."
   ],
-  "answer": "14 is even."
+  "answer": "14 is even.",
+  "keep": [0, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["t", "7 pairs", "k", 28]]}, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["t", "0 left over", "k", 28]]}, {"k": "gk", "p": [["cu", [[7, "r"], [7, "b"]], {"per": 7}], ["t", "14 is even", "b", 30]]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 0 = ?",

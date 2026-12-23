@@ -424,7 +424,8 @@
    "2 × 8 = 16.",
    "Sara has 16 stickers."
   ],
-  "answer": "2 × 8 = 16. Sara has 16 stickers."
+  "answer": "2 × 8 = 16. Sara has 16 stickers.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[8, "8", "r"]]}, {"lab": "Sara", "n": [2, 8, "8", "b"], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["2 × 8 = 16"]}]]
  },
  "youdo-7": {
   "goal": "We find: 11 × 2. We decide: is it odd or even?",

@@ -138,7 +138,8 @@
    "Then notes to QR 5.",
    "QR 3.25."
   ],
-  "answer": "QR 3.25"
+  "answer": "QR 3.25",
+  "keep": [{"k": "open", "stops": ["QR 1.75", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 1.75", "QR 2", "QR 5"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["QR 1.75", "QR 2", "QR 5"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 3"]]}, {"k": "open", "stops": ["QR 1.75", "QR 2", "QR 5"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 3"], [0, 2, "QR 3.25", "b"]]}]
  },
  "warm-2": {
   "goal": "We find: 4,213 × 3 = .",

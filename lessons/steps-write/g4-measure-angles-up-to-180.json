@@ -99,7 +99,9 @@
    "It is obtuse: more than 90°.",
    "The angle is 125°."
   ],
-  "answer": "The 0 on the left is on the arm. The angle is 125°."
+  "answer": "The 0 on the left is on the arm. The angle is 125°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[125, "?"]], "t": "obtuse: more than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[125, "125°"]], "from": 55, "prot": "l"}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[125, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[125, "?"]], "from": 55, "prot": "l"}]
  },
  "wedo-0": {
   "goal": "We find: the size of the angle in degrees.",
@@ -118,7 +120,9 @@
    "It is acute: less than 90°.",
    "The angle is 45°."
   ],
-  "answer": "The angle is 45°."
+  "answer": "The angle is 45°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[45, "?"]], "t": "acute: less than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[45, "45°"]], "from": 0, "prot": true}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[45, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[45, "?"]], "from": 0, "prot": true}]
  },
  "wedo-1": {
   "goal": "We find: the size of the angle in degrees.",
@@ -155,7 +159,9 @@
    "It is obtuse: more than 90°.",
    "The angle is 135°."
   ],
-  "answer": "The angle is 135°."
+  "answer": "The angle is 135°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "obtuse: more than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "135°"]], "from": 0, "prot": true}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "?"]], "from": 0, "prot": true}]
  },
  "youdo-0": {
   "goal": "We find: the size of the angle in degrees.",
@@ -192,7 +198,9 @@
    "It is obtuse: more than 90°.",
    "The angle is 135°."
   ],
-  "answer": "The angle is 135°."
+  "answer": "The angle is 135°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "obtuse: more than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "135°"]], "from": 45, "prot": "l"}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "?"]], "from": 45, "prot": "l"}]
  },
  "youdo-6": {
   "goal": "We find: an estimate of the angle, then its measure.",
@@ -211,7 +219,9 @@
    "Then I measure from 0.",
    "The angle is 75°."
   ],
-  "answer": "Estimate: about 70° to 80°. Measure: 75°."
+  "answer": "Estimate: about 70° to 80°. Measure: 75°.",
+  "keep": [0, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "about ?"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, 3, 5, 6, {"k": "angle", "parts": [[75, "75°"]], "from": 15}],
+  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "about how much?"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[75, "?"]], "from": 15}]
  },
  "exit-0": {
   "goal": "We find: the size of the angle in degrees.",
@@ -268,7 +278,9 @@
    "It is acute: less than 90°.",
    "The angle is 85°."
   ],
-  "answer": "The angle is 85°."
+  "answer": "The angle is 85°.",
+  "keep": [1, 2, 3, 4, {"k": "angle", "angles": [{"parts": [[85, "?"]], "t": "acute: less than 90°"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[85, "85°"]], "from": 0, "prot": true}],
+  "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[85, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[85, "?"]], "from": 0, "prot": true}]
  },
  "exit-1": {
   "goal": "We find: the size of the angle in degrees.",

@@ -27,7 +27,10 @@
    "60 ÷ 15 = 4.",
    "The height is 4 m."
   ],
-  "answer": "1 layer: 5 × 3 = 15. 15 × 4 = 60. The height is 4 m."
+  "answer": "1 layer: 5 × 3 = 15. 15 × 4 = 60. The height is 4 m.",
+  "keep": [[{"k": "box", "l": 5, "w": 3, "h": 1, "labs": ["5 m", "3 m"], "cubes": true}, {"k": "eq", "rows": ["5 × 3 = 15"]}], [{"k": "box", "l": 5, "w": 3, "h": 2.4, "labs": ["5 m", "3 m", "?"], "fill": 1, "t": "volume 60 m³"}, {"k": "eq", "rows": ["60 ÷ 15 = ?"]}], [{"k": "line", "lo": 0, "hi": 60, "step": 15, "lab": 15, "jumps": [[0, 15, "+15"], [15, 30, "+15"], [30, 45, "+15"], [45, 60, "+15"]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "line", "lo": 0, "hi": 60, "step": 15, "lab": 15, "jumps": [[0, 15, "1"], [15, 30, "2"], [30, 45, "3"], [45, 60, "4"]]}, {"k": "eq", "rows": ["60 ÷ 15 = 4", "height = 4 m"], "size": 34}]],
+  "seePics": [-1, [{"k": "box", "l": 5, "w": 3, "h": 2.4, "labs": ["5 m", "3 m", "?"], "fill": 1, "t": "volume 60 m³"}, {"k": "eq", "rows": ["60 ÷ (5 × 3) = ?"]}], [{"k": "box", "l": 5, "w": 3, "h": 2.4, "labs": ["5 m", "3 m", "?"], "fill": 1, "t": "volume 60 m³"}, {"k": "eq", "rows": ["height = ? m"]}]],
+  "makePics": [-1, {"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true}]
  },
  "pre-2": {
   "goal": "We find: 4 × 5 × 3 = ?",
@@ -57,7 +60,10 @@
    "72 ÷ 18 = 4.",
    "The height is 4 cm."
   ],
-  "answer": "6 × 3 = 18. 18 × 4 = 72. The height is 4 cm."
+  "answer": "6 × 3 = 18. 18 × 4 = 72. The height is 4 cm.",
+  "keep": [[{"k": "box", "l": 6, "w": 3, "h": 1, "labs": ["6 cm", "3 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 3 = 18"]}], [{"k": "box", "l": 6, "w": 3, "h": 2.4, "labs": ["6 cm", "3 cm", "?"], "fill": 1, "t": "volume 72 cm³"}, {"k": "eq", "rows": ["72 ÷ 18 = ?"]}], [{"k": "line", "lo": 0, "hi": 72, "step": 18, "lab": 18, "jumps": [[0, 18, "+18"], [18, 36, "+18"], [36, 54, "+18"], [54, 72, "+18"]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "line", "lo": 0, "hi": 72, "step": 18, "lab": 18, "jumps": [[0, 18, "1"], [18, 36, "2"], [36, 54, "3"], [54, 72, "4"]]}, {"k": "eq", "rows": ["72 ÷ 18 = 4", "height = 4 cm"], "size": 34}]],
+  "seePics": [-1, [{"k": "box", "l": 6, "w": 3, "h": 2.4, "labs": ["6 cm", "3 cm", "?"], "fill": 1, "t": "volume 72 cm³"}, {"k": "eq", "rows": ["72 ÷ (6 × 3) = ?"]}], [{"k": "box", "l": 6, "w": 3, "h": 2.4, "labs": ["6 cm", "3 cm", "?"], "fill": 1, "t": "volume 72 cm³"}, {"k": "eq", "rows": ["height = ? cm"]}]],
+  "makePics": [-1, {"k": "box", "l": 6, "w": 3, "h": 4, "cubes": true}]
  },
  "youdo-6": {
   "goal": "We decide: true or false for each one.",
@@ -268,7 +274,9 @@
    "6 × 5 = 30.",
    "30 × 2 = 60 cm³."
   ],
-  "answer": "6 × 5 × 2 = 60 cm³."
+  "answer": "6 × 5 × 2 = 60 cm³.",
+  "keep": [{"k": "eq", "rows": ["6 cm long", "5 cm wide", "2 cm tall"], "size": 32}, {"k": "story", "nums": ["6", "5", "2"], "q": "What is the volume?"}, [{"k": "box", "l": 6, "w": 5, "h": 1, "labs": ["6 cm", "5 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 = 30"]}], {"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["30 × 2 = ?"]}], [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 × 2 = 60 cm³"]}]],
+  "seePics": [{"k": "eq", "rows": ["6 cm long", "5 cm wide", "2 cm tall"], "size": 32}, {"k": "story", "nums": ["6", "5", "2"], "q": "What is the volume?"}, -1, -1, [{"k": "box", "l": 6, "w": 5, "h": 2, "labs": ["6 cm", "5 cm", "2 cm"], "cubes": true}, {"k": "eq", "rows": ["6 × 5 × 2 = ? cm³"]}]]
  },
  "youdo-3": {
   "goal": "We find: the volume of the cuboid.",

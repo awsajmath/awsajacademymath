@@ -199,7 +199,8 @@
    "Add 2 tens to 36.",
    "It is 56 cm."
   ],
-  "answer": "36 cm + 20 cm = 56 cm."
+  "answer": "36 cm + 20 cm = 56 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[36, "36 cm", "r"], [20, "20 cm", "b"]]}]}, 0, {"k": "col", "op": "+", "rows": ["36", "20"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["36", "20"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[36, "36 cm", "r"], [20, "20 cm", "b"]], "top": "56 cm"}]}]
  },
  "warm-3": {
   "goal": "We decide: is 63 odd or even.",

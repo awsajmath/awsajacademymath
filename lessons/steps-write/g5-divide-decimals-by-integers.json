@@ -4,7 +4,7 @@
   "steps": [
    "Jump to 4:00: 15 minutes.",
    "Jump to 4:20: 20 minutes.",
-   "Add the jumps: 15 + 20 = 35 minutes.",
+   "Add the jumps: 15 + 20.",
    "So from 3:45 to 4:20 is 35 minutes."
   ],
   "why": "The jumps 15 minutes + 20 minutes make 35 minutes.",
@@ -13,7 +13,8 @@
    "Jump to the o’clock first.",
    "It is 35 minutes."
   ],
-  "answer": "From 3:45 to 4:20 is 35 minutes."
+  "answer": "From 3:45 to 4:20 is 35 minutes.",
+  "keep": [{"k": "open", "stops": ["3:45", "4:00", "4:20"], "jumps": [[0, 1, "15 min"]], "at": [0, 43, 100]}, {"k": "open", "stops": ["3:45", "4:00", "4:20"], "jumps": [[0, 1, "15 min"], [1, 2, "20 min"]], "at": [0, 43, 100]}, {"k": "open", "stops": ["3:45", "4:00", "4:20"], "jumps": [[0, 1, "15 min"], [1, 2, "20 min"], [0, 2, "?", "b"]], "at": [0, 43, 100]}, {"k": "open", "stops": ["3:45", "4:00", "4:20"], "jumps": [[0, 1, "15 min"], [1, 2, "20 min"], [0, 2, "35 min", "b"]], "at": [0, 43, 100]}]
  },
  "warm-3": {
   "goal": "We find: the perimeter of the square.",

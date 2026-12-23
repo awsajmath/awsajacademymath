@@ -213,7 +213,8 @@
    "The total is 800 mL.",
    "800 ÷ 4 = 200."
   ],
-  "answer": "200 + 150 + 250 + 200 = 800 mL. 800 ÷ 4 = 200 mL. The mean is 200 mL."
+  "answer": "200 + 150 + 250 + 200 = 800 mL. 800 ÷ 4 = 200 mL. The mean is 200 mL.",
+  "keep": [{"k": "jug", "jugs": [{"max": 300, "step": 50, "lev": 200, "unit": "mL", "lab": 100}, {"max": 300, "step": 50, "lev": 150, "unit": "mL", "lab": 100}, {"max": 300, "step": 50, "lev": 250, "unit": "mL", "lab": 100}, {"max": 300, "step": 50, "lev": 200, "unit": "mL", "lab": 100}]}, {"k": "story", "nums": ["200 mL", "150 mL", "250 mL", "200 mL"], "q": "What is the mean?"}, [{"k": "bar", "rows": [{"lab": "glasses", "parts": [[200, "200", "b"], [150, "150", "b"], [250, "250", "b"], [200, "200", "b"]], "top": "800"}]}, {"k": "eq", "rows": ["200 + 150 + 250 + 200 = 800"], "size": 34}], [{"k": "bar", "rows": [{"lab": "glasses", "parts": [[200, "200", "b"], [150, "150", "b"], [250, "250", "b"], [200, "200", "b"]], "top": "800"}, {"lab": "level", "n": [4, 200, "?", "g"]}]}, {"k": "eq", "rows": ["800 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "glasses", "parts": [[200, "200", "b"], [150, "150", "b"], [250, "250", "b"], [200, "200", "b"]], "top": "800"}, {"lab": "level", "n": [4, 200, "200", "g"]}]}, {"k": "eq", "rows": ["800 ÷ 4 = 200"]}]]
  },
  "youdo-4": {
   "goal": "We find: the mean Ali saves each week.",
@@ -280,7 +281,9 @@
    "5 × 6 = 30.",
    "The total is 30."
   ],
-  "answer": "Total = 30."
+  "answer": "Total = 30.",
+  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "5 numbers"}]}, {"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "30"}]}, {"k": "eq", "rows": ["5 × 6 = 30"]}]],
+  "seePics": [-1, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 6, "6", "b"], "top": "total: ?"}]}, {"k": "eq", "rows": ["5 × 6 = ?"]}], {"k": "eq", "rows": ["total: ?"]}]
  },
  "youdo-6": {
   "goal": "We find: the third number.",
@@ -297,7 +300,9 @@
    "6 + 10 = 16.",
    "24 − 16 = 8."
   ],
-  "answer": "Total 3 × 8 = 24. 6 + 10 = 16. 24 − 16 = 8. The third number is 8."
+  "answer": "Total 3 × 8 = 24. 6 + 10 = 16. 24 − 16 = 8. The third number is 8.",
+  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "?", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["6 + 10 = 16"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "?", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "8", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = 8"]}]],
+  "seePics": [-1, -1, -1, {"k": "eq", "rows": ["third number: ?"]}]
  },
  "youdo-7": {
   "goal": "We find: how many goals in game 5.",
@@ -315,7 +320,9 @@
    "The first 4 games make 10.",
    "15 − 10 = 5 goals."
   ],
-  "answer": "Total 5 × 3 = 15. 2 + 4 + 3 + 1 = 10. 15 − 10 = 5 goals."
+  "answer": "Total 5 × 3 = 15. 2 + 4 + 3 + 1 = 10. 15 − 10 = 5 goals.",
+  "keep": [{"k": "story", "nums": ["4 games", "game 5"], "q": "How many goals in game 5?"}, {"k": "story", "nums": ["mean 3", "5 games", "2", "4", "3", "1"], "q": "How many goals in game 5?"}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "15"}]}, {"k": "eq", "rows": ["5 × 3 = 15"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "15"}, {"lab": "numbers", "parts": [[2, "2", "o"], [4, "4", "o"], [3, "3", "o"], [1, "1", "o"], [5, "?", "g"]], "under": [[0, 3, "10"]]}]}, {"k": "eq", "rows": ["2 + 4 + 3 + 1 = 10"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "15"}, {"lab": "numbers", "parts": [[2, "2", "o"], [4, "4", "o"], [3, "3", "o"], [1, "1", "o"], [5, "?", "g"]], "under": [[0, 3, "10"]]}]}, {"k": "eq", "rows": ["15 − 10 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "15"}, {"lab": "numbers", "parts": [[2, "2", "o"], [4, "4", "o"], [3, "3", "o"], [1, "1", "o"], [5, "5", "g"]], "under": [[0, 3, "10"]]}]}, {"k": "eq", "rows": ["15 − 10 = 5"]}]],
+  "seePics": [-1, {"k": "story", "nums": ["mean 3", "5 games", "2", "4", "3", "1"], "q": "How many goals in game 5?"}, [{"k": "bar", "rows": [{"lab": "level", "n": [5, 3, "3", "b"], "top": "?"}]}, {"k": "eq", "rows": ["5 × 3 = ?"]}], -1, -1, {"k": "eq", "rows": ["game 5: ? goals"]}]
  },
  "warm-1": {
   "goal": "We decide: is 130° acute or obtuse?",

@@ -198,7 +198,7 @@
    "Draw a ten frame. Draw 2 dots on top and 2 below.",
    "2 + 2 = 4. That is double 2.",
    "3 + 2 is double 2 and 1 more. Draw 1 more dot.",
-   "4 and 1 more is 5.",
+   "Count on 1 more from 4.",
    "So 2 + 2 = 4 and 3 + 2 = 5."
   ],
   "why": "3 + 2 has just 1 more than double 2, so it is 1 more than 4.",
@@ -207,7 +207,8 @@
    "3 + 2 is 1 more.",
    "3 + 2 = 5."
   ],
-  "answer": "2 + 2 = 4. 3 + 2 = 5."
+  "answer": "2 + 2 = 4. 3 + 2 = 5.",
+  "keep": [0, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}, 1, 2, {"k": "gk", "p": [["eq", "{r:2} + {b:2} = [4]", 50], ["eq", "{r:3} + {b:2} = [5]", 50]]}]
  },
  "youdo-2": {
   "goal": "We find: 4 + 4 and 5 + 4.",

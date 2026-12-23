@@ -17,7 +17,7 @@
   "057d680577": "Prerequisite first: count the rod as 10 cubes once, then say 1 ten. Then 1 ten and 8 ones.",
   "db66589b73": "Smaller: draw 12 first (1 rod, 2 squares). Then 23.",
   "8cf6567f0c": "Smaller: 1 rod and 5 cubes first (15). Then 2 rods and 5 cubes.",
-  "8cbc21cc96": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c59423e844": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "43be40e4d5": "Smaller: 1 rod and 6 cubes first (16). Then 3 rods and 6 cubes.",
   "d3becff818": "Prerequisite first: say 10 and 6 is 16. Then show the rod as 1 ten.",
   "7df8c2783f": "Pair it: 4 tens and 3 ones first, then 3 ones and 4 tens. Ask, what is the same?",

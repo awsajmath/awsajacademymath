@@ -122,7 +122,8 @@
    "Red is 1 box.",
    "6 red counters."
   ],
-  "answer": "6 red counters"
+  "answer": "6 red counters",
+  "keep": [0, 1, [{"k": "bar", "rows": [{"lab": "red", "n": [1, 1, "?", "r"]}, {"lab": "blue", "n": [3, 1, "?", "b"]}]}, {"k": "eq", "rows": ["red = 1 box", "24 ÷ 4 = ?"], "size": 32}], [{"k": "bar", "rows": [{"lab": "red", "n": [1, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"]}]}, {"k": "eq", "rows": ["24 ÷ 4 = 6"]}]]
  },
  "wedo-2": {
   "goal": "We find: the cups of water for 6 cups of juice.",
@@ -170,7 +171,8 @@
    "1 box is 6.",
    "18 blue counters."
   ],
-  "answer": "18 blue counters"
+  "answer": "18 blue counters",
+  "keep": [0, [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"]}]}, {"k": "eq", "rows": ["30 ÷ 5 = 6"]}], [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"], "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"], "under": [[0, 2, "18"]]}]}, {"k": "eq", "rows": ["3 × 6 = 18"]}]]
  },
  "warm-1": {
   "goal": "We find: the temperature after it gets 5 °C colder.",

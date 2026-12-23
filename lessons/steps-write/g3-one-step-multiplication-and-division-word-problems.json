@@ -103,7 +103,8 @@
    "3 × 6 = 18.",
    "The hose is 18 m."
   ],
-  "answer": "3 × 6 = 18. The hose is 18 m."
+  "answer": "3 × 6 = 18. The hose is 18 m.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "rope", "parts": [[6, "6 m", "r"]]}, {"lab": "hose", "n": [3, 6, "6", "b"], "under": [[0, 2, "18 m"]]}]}, {"k": "eq", "rows": ["3 × 6 = 18"]}]]
  },
  "youdo-9": {
   "goal": "We find: how many marbles Omar has.",
@@ -121,7 +122,8 @@
    "4 × 8 = 32.",
    "Omar has 32 marbles."
   ],
-  "answer": "4 × 8 = 32. Omar has 32 marbles."
+  "answer": "4 × 8 = 32. Omar has 32 marbles.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[8, "8", "r"]]}, {"lab": "Omar", "n": [4, 8, "8", "b"], "under": [[0, 3, "32"]]}]}, {"k": "eq", "rows": ["4 × 8 = 32"]}]]
  },
  "warm-3": {
   "goal": "We find: how many squares are in 3 rows of 5.",

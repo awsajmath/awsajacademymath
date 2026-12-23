@@ -138,7 +138,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   const tx = (t, x, yy, fs, c, an, dt) => `<text x="${x.toFixed(1)}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" font-weight="800" fill="${c || INK}" text-anchor="${an || 'middle'}" dominant-baseline="middle"${dt || ''}>${esc(t)}</text>`, fit = (t, w, m) => Math.max(15, Math.min(m, w / (String(t).length * 0.57 + 0.3)));
   const pill = (t, x, yy, fs, dt) => { const w = String(t).length * fs * 0.58 + 30; return `<g${dt || ''}><rect x="${x - w / 2}" y="${yy - fs * 0.72}" width="${w}" height="${fs * 1.44}" rx="9" fill="#fff" stroke="${BL}" stroke-width="4"/>${tx(t, x, yy, fs, BL)}</g>`; };
   const DCX = 300, DCY = 282, DR = 262, TH = (Z, v) => Math.PI * (1 + v / Z.max), DP = (Z, v, r) => [DCX + r * Math.cos(TH(Z, v)), DCY + r * Math.sin(TH(Z, v))];
-  function drawDm(ctx, Z) {
+  function drawDm(ctx, Z, ov, eh) {
     let g = '', HH = 320; const P = (v, r) => DP(Z, v, r);
     if (Z.t === 'dial') {
       g += `<path d="M${DCX - DR - 14} ${DCY + 22}V${DCY}A${DR + 14} ${DR + 14} 0 0 1 ${DCX + DR + 14} ${DCY}V${DCY + 22}Z" fill="#fff" stroke="${INK}" stroke-width="5"/>`;
@@ -168,7 +168,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
           g += '</g>'; }); g += '</g>'; });
       if (Z.cap) g += `<g data-ans="1">${tx(Z.cap, 300, 20, 30, INK)}</g>`; if (Z.ans) g += pill(Z.ans, 300, 26, 32, ' data-ans="1"'); HH = 314;
     }
-    ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${HH}" xmlns="${NS}" role="img" aria-label="Scale">${g}</svg>`; size(ctx, 600, HH);
+    HH += eh || 0; ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${HH}" xmlns="${NS}" role="img" aria-label="Scale">${g}${ov || ''}</svg>`; size(ctx, 600, HH);
   }
   function thingSVG(q, x, y, sz, win) {
     if (q.k) return PIC(q.k, x - sz / 2, y - sz, sz); const t = cap(q.box), ws = t.split(' '), two = t.length > 9 && ws.length > 1, w = Math.min(sz, 146), L = two ? [ws.slice(0, -1).join(' '), ws[ws.length - 1]] : [t], fs = Math.min(...L.map(l => fit(l, w - 6, 28)));
@@ -192,7 +192,40 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   }
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { p = planOf(s, SM.info(Pb)); } catch (e) { p = null; }
-    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+    const pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+    if (pl) tryOf(p).forEach((t, i) => { if (t) { pl.steps[i].try = t; if (t.hand) { const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } } });
+    return pl;
+  }
+  // one word as the answer: a choice of 2; True or False after the last sentence gets its question
+  function wordAsk(say) {
+    const C = window.AwsajCount; if (!C) return null; const up1 = w => w[0].toUpperCase() + w.slice(1).toLowerCase(), PR = { heavy: 'light', light: 'heavy', heavier: 'lighter', lighter: 'heavier', 'more cubes': 'fewer cubes', down: 'up', up: 'down' }, h = C.ends(say);
+    const t = h.replace(/<span class="dm-a">([^<]*)<\/span>\.?\s*$/, (m, w) => /^(true|false)$/i.test(w) ? `True or false? [[True|False:${up1(w)}]]` : /^(yes|no)$/i.test(w) ? `Yes or no? [[Yes|No:${up1(w)}]]` : m).replace(/<span class="dm-a">([^<]*)<\/span>/g, (m, w) => PR[w] ? `[[${[w, PR[w]].sort().join('|')}:${w}]]` : m);
+    const z = t.replace(/<span class="dm-a">([ABC])<\/span>/g, (m, v) => `[[${v === 'C' ? 'A|B|C' : 'A|B'}:${v}]]`), q = C.slotsOf(z);
+    return t !== h && !/dm-a/.test(q) ? { ask: q } : null;
+  }
+  window.AwsajWordAsk = wordAsk;
+  /* Try it on the balance: the problem's own 2 things go on it, or cubes go on 1 at a time until it is level. The other
+     steps are a choice: which one, yes or no */
+  function tryOf(p) {
+    const st = p.steps, Z = st.map(x => x.D), T = [], cl = x => JSON.parse(JSON.stringify(x)), see = (i, ask) => ({ move: true, ask, start: S => { S.dm = cl(Z[i]); S.cm = { t: 'see' }; }, check: () => true }), last = st.length - 1;
+    if (Z.some(z => !z || z.t !== 'bal')) return T;
+    if (p.kind === 'cubes' && Z[1].add || p.kind === 'claim' && Z[1].R.length && Z[1].R.every(q => q.k === 'cube') && !Z[0].R.length) { const n = Z[1].R.length, lv = !!Z[1].add;
+      T[1] = { hand: 1, move: true, ask: lv ? 'Add cubes to the other side. Stop when it is level. Tap +.' : `${st[1].say} Tap +.`, start: S => { S.dm = Object.assign(cl(Z[0]), { R: [], d: -1 }); S.cm = { t: 'cube', n, lv, end: Z[1].d }; },
+        check: S => { const k = S.dm.R.length; return k === n || (!k ? 'Tap + to put 1 cube on.' : lv ? k < n ? 'It is not level yet.' : 'Too many cubes. Take 1 off.' : `You put ${k}.`); } }; }
+    if (Z.length === 3 && !Z[0].L.length && !Z[0].R.length && Z[1].L.length && Z[1].R.length) { const nm = q => { const x = q[0] || {}; return q.length > 1 ? null : x.box || x.k; }, a = nm(Z[1].L), b = nm(Z[1].R);
+      T[1] = { hand: 1, move: true, ask: 'Put 1 thing on each side. Tap them.', start: S => { S.dm = Object.assign(cl(Z[1]), { L: [], R: [], d: 0, from: null }); S.cm = { t: 'two', L: cl(Z[1].L), R: cl(Z[1].R), end: Z[1].d }; }, check: S => !!(S.dm.L.length && S.dm.R.length) || 'Put 1 thing on each side.' };
+      if (a && b && a !== b && Z[2].win != null && Z[2].win < 2 && p.kind === 'compare' && !/ than the /.test(st[2].say)) { const up = /Up means/.test(st[2].say), W = [a, b].map(x => cap(x)); T[2] = { ask: `Which one is ${up ? 'lighter' : 'heavier'}? [[${W.join('|')}:${W[Z[2].win]}]]`, hint: up ? 'The lighter side goes up.' : 'The heavier side goes down.' }; } }
+    if (p.kind === 'balanced') { const lv = !!Z[last].lv; T[0] = see(0, `Is one side down? [[Yes|No:${lv ? 'No' : 'Yes'}]]`); T[last] = { ask: `Is this scale balanced? [[Yes|No:${lv ? 'Yes' : 'No'}]]`, hint: 'Balanced means no side is down.' }; }
+    if (p.kind === 'level') { T[0] = see(0, 'Is a side down? [[Yes|No:No]]'); T[last] = /level\./.test(st[last].say) ? { ask: 'Is the scale level? [[Yes|No:Yes]]' } : { ask: 'Do the 2 sides have the same mass? [[Yes|No:Yes]]' }; }
+    if (!T[last]) { const w = wordAsk(st[last].say); if (w) T[last] = w; }
+    return T;
+  }
+  // the student's balance: the things or the cubes wait under it; the side with more goes down
+  function drawTry(ctx) {
+    const s = ctx.s, m = s.cm, C = window.AwsajCount, Z = s.dm; let g = ''; const set = () => { const l = Z.L.length, r = Z.R.length; Z.d = m.t === 'cube' ? (m.lv ? Math.sign(r - m.n) : r === m.n ? m.end : -1) : l && r ? m.end : l ? -1 : r ? 1 : 0; };
+    if (m.t === 'cube') { g = C.hit('+', 384, 326, 184, 84, { t: '+', l: 'Put 1 cube on', fs: 70 }) + (Z.R.length ? C.hit('-', 32, 326, 184, 84, { t: '−', back: 1, l: 'Take 1 cube off', fs: 70 }) : ''); C.taps(ctx, a => { if (a === '+') { if (Z.R.length >= Math.min(12, m.n + 3)) return false; Z.R.push({ k: 'cube' }); } else Z.R.pop(); set(); }); return drawDm(ctx, Z, g, 104); }
+    if (m.t === 'two') { ['L', 'R'].forEach((k, i) => { const x = i ? 476 : 124, on = Z[k].length; if (!on) { m[k].forEach((q, j) => { const w = Math.min(100, 200 / m[k].length); g += thingSVG(q, x + (j - (m[k].length - 1) / 2) * w, 442, Math.min(100, w) + (q.box ? 60 : 0)); }); g += C.hit(k, x - 106, 330, 212, 122, { l: 'Put this on the scale' }); } else g += C.hit(k, x - 110, 100, 220, 190, { back: 1, bare: 1, l: 'Take this off' }); }); C.taps(ctx, a => { Z[a] = Z[a].length ? [] : JSON.parse(JSON.stringify(m[a])); set(); }); return drawDm(ctx, Z, g, 150); }
+    C.taps(ctx, () => false); return drawDm(ctx, Z);
   }
   const def = {
     demo,
@@ -342,6 +375,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
       return { g, H: 540 };
     },
     draw(ctx) {
+      if (ctx.s.dm && window.AwsajCount && window.AwsajCount.moving(ctx)) return drawTry(ctx);
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, d = s.bal ? this.drawBal(ctx) : this.drawDial(ctx);
       v.box.innerHTML = `<svg viewBox="0 0 ${s.bal ? WB : WD} ${d.H}" xmlns="${NS}" role="img" aria-label="${s.bal ? 'Balance' : 'Dial scale'}">${d.g}</svg>`;
@@ -652,6 +686,30 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   DRAW.lb = Z => { let q = `<path d="M130 236H470" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><path d="M190 240L170 306H430L410 240Z" fill="#e4e9ef" stroke="${INK}" stroke-width="5"/>${T(`${Z.win || Z.k * 16} ounces`, 300, 274, 34, Z.win ? BL : INK)}`; for (let i = 0; i < Z.k; i++) q += M('l' + i, `<path d="M${232 - 72 + i * 96} ${100}h80l14 128h-108z" fill="${PC.y[0]}" stroke="${YL}" stroke-width="5" stroke-linejoin="round"/>${T('1 pound', 200 + i * 96, 152, 20)}`) + M('z' + i, T('16 oz', 200 + i * 96, 192, 27, OR)); if (Z.win) q += M('cap', box(150, 14, 300, 56, 'a', `${Z.k} × 16 = ${Z.win}`, 34, 1)); return [q, 314]; };
   const dSand = DRAW.sand; DRAW.sand = Z => dSand({ ...Z, s: Z.S });
 
+  // Try it in a thin panel: Back and Check stay on their own row under the keys (the sorter's css puts them on the keys' row)
+  if (!document.getElementById('tk-css-scaletry')) { const e = document.createElement('style'); e.id = 'tk-css-scaletry'; e.textContent = '.wyt.narrow.dmstack.wy-thin[data-tool="scale"] .wy-dm:has(.tr-card) .dm-nav { grid-column: 1 / -1; grid-row: 3; justify-self: stretch; }'; document.head.appendChild(e); }
+  /* Try it on these balances: the student puts the 2 things on, or adds cubes 1 at a time until it is level */
+  function tryTask(p, pl) {
+    const C = window.AwsajCount; if (!C) return; const Z = p.steps.map(x => x.Z), n = Z.length, cl = x => JSON.parse(JSON.stringify(x)), none = k => !k || k.c === 0; let used = 0;
+    const put = (i, t) => { used = 1; pl.steps[i].try = Object.assign({ move: true }, t); const an = pl.steps[i].anim; pl.steps[i].anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); };
+    for (let i = 1; i < n - 1 && !used; i++) { const A = Z[i - 1], B = Z[i]; if (A.s !== 'bal' || B.s !== 'bal') continue; const q = x => x && x.c == null;
+      if (none(A.L) && none(A.R) && q(B.L) && q(B.R)) put(i, { ask: 'Put 1 thing on each side. Tap them.', start: S => { S.dm = { task: 1, Z: { s: 'bal', d: 0 } }; S.cm = { t: 'two', L: cl(B.L), R: cl(B.R), end: B.d }; }, check: S => !!(S.dm.Z.L && S.dm.Z.R) || 'Put 1 thing on each side.' });
+      else if (q(A.L) && q(B.L) && none(A.R) && B.R && B.R.c > 0 && B.R.c <= 10 && !B.R.off && /^(?:Add|Put)\b/.test(p.steps[i].say)) { const k = B.R.c, lv = !B.d;
+        put(i, { ask: lv ? 'Add cubes to the other side. Stop when it is level. Tap +.' : `Put ${k} cube${k === 1 ? '' : 's'} on the other side. Tap +.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: { c: 0 }, d: -1 }) }; S.cm = { t: 'cube', n: k, lv, end: B.d }; }, check: S => { const c = S.dm.Z.R.c; return c === k || (!c ? 'Tap + to put 1 cube on.' : lv ? c < k ? 'It is not level yet.' : 'Too many cubes. Take 1 off.' : `You put ${c}.`); } }); } }
+    // take cubes off the side that is down until it is level
+    for (let i = 1; i < n - 1 && !used; i++) { const A = Z[i - 1], B = Z[i]; if (A.s !== 'bal' || B.s !== 'bal' || !A.R || !B.R || !B.R.off || A.R.off || B.d || !A.d || !(A.L && A.L.c)) continue; const k = B.R.off;
+      put(i, { ask: `${p.steps[i].say.replace(/ Count:.*$/, '')} Tap a cube.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: Object.assign(cl(B.R), { off: 0 }) }) }; S.cm = { t: 'off', n: k, d: A.d }; }, check: S => { const c = S.dm.Z.R.off; return c === k || (!c ? 'Tap a cube to take it off.' : c < k ? 'It is not level yet.' : 'Too many are off. Put 1 back.'); } }); }
+    pl.steps.forEach((x, i) => { const w = x.try === undefined ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; });
+  }
+  function drawTask(ctx) {
+    const C = window.AwsajCount, s = ctx.s, m = s.cm, Z = s.dm.Z; const set = () => { const c = Z.R ? Z.R.c : 0; Z.d = m.t === 'off' ? m.d * Math.sign(m.n - Z.R.off) : m.t === 'cube' ? (m.lv ? Math.sign(c - m.n) : c === m.n ? m.end : -1) : Z.L && Z.R ? m.end : Z.L ? -1 : Z.R ? 1 : 0; };
+    let [q, H] = DRAW.bal(Z);
+    if (m.t === 'off') { const y = 62 + 178 * Math.sin(Z.d * 0.17) + 162; if (Z.R.off < Z.R.c) q += C.hit('o', 478 - 102, y - 112, 204, 112, { r: 14, l: 'Take 1 cube off' }); if (Z.R.off) { q += C.hit('-', 30, H + 6, 184, 84, { t: '+', back: 1, l: 'Put 1 cube back', fs: 70 }); H += 98; } C.taps(ctx, a => { Z.R.off += a === 'o' ? 1 : -1; set(); }); }
+    else if (m.t === 'cube') { q += C.hit('+', 386, H + 6, 184, 84, { t: '+', l: 'Put 1 cube on', fs: 70 }) + (Z.R.c ? C.hit('-', 30, H + 6, 184, 84, { t: '−', back: 1, l: 'Take 1 cube off', fs: 70 }) : ''); H += 98; C.taps(ctx, a => { if (a === '+') { if (Z.R.c >= Math.min(12, m.n + 3)) return false; Z.R.c++; } else Z.R.c--; set(); }); }
+    else { ['L', 'R'].forEach((k, i) => { const x = i ? 478 : 122; if (Z[k]) { q += C.hit(k, x - 110, 100, 220, 190, { back: 1, bare: 1, l: 'Take this off' }); return; } q += pic(m[k], x, H + 104, 100) + T(cap(nm(m[k])), x, H + 122, fit(cap(nm(m[k])), 190, 24)) + C.hit(k, x - 110, H + 2, 220, 138, { l: 'Put this on the scale' }); }); H += 146; C.taps(ctx, a => { Z[a] = Z[a] ? undefined : m[a]; set(); }); }
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="A balance scale">${q}</svg>`; size(ctx, 600, Math.round(H));
+  }
+
   /* ---------------- into the tools: init keeps the task, demo tries its plan first, draw shows its pictures */
   const fixT = t => { if (!t || typeof t !== 'object' || !PLAN[t.t]) return null; return t; };
   function plan(t, I, Pb) {
@@ -661,8 +719,8 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
   function hook(def) {
     if (!def || def._task) return; def._task = 1; const i0 = def.init, d0 = def.demo, w0 = def.draw;
     def.init = function (cfg, ctx) { const s = i0.call(this, cfg, ctx); if (s && fixT(cfg && cfg.task)) s.task = cfg.task; return s; };
-    def.demo = function (ctx, Pb) { let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* no start */ } const t = s && fixT(s.task); if (t) { const p = plan(t, SM.info(Pb), Pb); if (p) return SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = { task: 1, Z: x.Z }; }, mo: x.mo })) }); } return d0 ? d0.call(this, ctx, Pb) : null; };
-    def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
+    def.demo = function (ctx, Pb) { let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* no start */ } const t = s && fixT(s.task); if (t) { const p = plan(t, SM.info(Pb), Pb); if (p) { const pl = SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = { task: 1, Z: x.Z }; }, mo: x.mo })) }); if (pl) try { tryTask(p, pl); } catch (e) { console.warn('try', e); } return pl; } } return d0 ? d0.call(this, ctx, Pb) : null; };
+    def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (ctx.s.cm && window.AwsajCount && window.AwsajCount.moving(ctx)) { drawTask(ctx); return; } if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
   }
   window.AwsajTask = { hook, plan, draw: DRAW };
   ['clock', 'timeline', 'timer', 'jug', 'scale'].forEach(k => hook(TK.defs[k]));

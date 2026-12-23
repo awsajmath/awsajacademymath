@@ -742,10 +742,13 @@
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; ctx._unit = unitOf(cleanT(P && P.text), answerText(P)) || null; } catch (e) { /* the problem as read (tests) */ }
+    // circle the shapes that fit, or the kind of triangle: look at the shapes of the problem first
+    if (/circle (?:all )?the|what (?:type|kind) (?:of|is)/i.test(P && P.text || '')) { try { const G = window.AwsajPoly, q = G && G.geo && G.geo(P, { pegs: true }); if (q && /^(pick|triname)$/.test(q.kind)) return q; } catch (e) { /* the board's own plan */ } }
     let p = null; try { p = planOf(S0, P); } catch (e) { p = null; }
     if (p && p.steps.some(x => /NaN|undefined|Infinity/.test(x.say))) p = null;
     ctx._gb = p;
-    if (!p) return null;
+    // the kinds that need the problem's own picture (22 Dec, round 2: grid.js, AwsajPoly.geo): lines, symmetry, polygons, equal parts, drawing on pegs
+    if (!p) { const G = window.AwsajPoly; try { const q = G && G.plan && /perimeter|\barea\b/i.test(P && P.text || '') ? G.plan(P) : null; if (q) return q; } catch (e) { /* no plan */ } return (G && G.geo ? G.geo(P, { pegs: true }) : null) || (window.AwsajArr && !/triangle|circle|^\s*\d+ [×÷+−] \d+ ?[a-z]* = \d+ ?[a-z]*\s*$/i.test(P && P.text || '') ? window.AwsajArr.more(P, { look: 'tiles' }) : null); }
     const Dz = p.steps.map(x => x.D).concat(p.final ? [p.final] : []), crop = cropOf(Dz); if (crop) Dz.forEach(D => { D.crop = crop; });
     const steps = p.steps.map((x, i) => { const j = JSON.stringify(x.D), prev = i ? p.steps[i - 1].D : { n: x.D.n, bands: x.D.bands.filter(b => !b.open) };
       return { say: x.say, run: S => { S.dm = JSON.parse(j); }, anim: ctx2 => animate(ctx2, prev) }; });
@@ -927,7 +930,7 @@
   }
 
   const def = {
-    key: 'geoboard', title: 'Geoboard', icon: '📌', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-geoboard', fluid: 'both',
+    key: 'geoboard', ownTry: true, title: 'Geoboard', icon: '📌', place: 'split', kit: 'Shapes', headH: 0, winId: 'p-geoboard', fluid: 'both',
     demo,
     winW: (ctx, AW) => Math.min(AW * 0.56, ctx.s.copy ? 1080 : 880),
     init(cfg) {
@@ -979,6 +982,7 @@
     draw(ctx) {
       const s = ctx.s;
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
+      if (s.D && window.AwsajArr && window.AwsajArr.draw(ctx, 'Geoboard')) { ctx._dmSvg = null; ctx.minFs = 0; return; }
       if (s.dm || (planTry(ctx) && s.all && ctx._gb.final)) {
         const D = s.dm || ctx._gb.final, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, side = rm.w > 40 && rm.h > 40 && rm.w / rm.h > 1.6;
         const dm = dimsOf(D, side), wv = widen(ctx, showSVG(D, side), dm.W, dm.H);

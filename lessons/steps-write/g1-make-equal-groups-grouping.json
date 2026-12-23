@@ -236,7 +236,10 @@
    "Count the rings.",
    "5 groups of 4."
   ],
-  "answer": "5 groups (20 ÷ 4 = 5)."
+  "answer": "5 groups (20 ÷ 4 = 5).",
+  "keep": [{"k": "arr", "r": 5, "c": 4, "hr": []}, {"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["? groups of 4"]}], [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["5 groups of 4", "20 ÷ 4 = 5"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 5, "c": 4, "hr": [0]}, {"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["? groups of 4"]}], [{"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}, {"k": "eq", "rows": ["20 ÷ 4 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 5, "c": 4, "hr": [0]}, {"k": "arr", "r": 5, "c": 4, "hr": [0, 1, 2, 3, 4]}]
  },
  "youdo-0": {
   "goal": "We find: how many groups of 2 in 12.",
@@ -252,7 +255,10 @@
    "Count the rings.",
    "6 groups of 2."
   ],
-  "answer": "There are 6 groups."
+  "answer": "There are 6 groups.",
+  "keep": [{"k": "arr", "r": 2, "c": 6, "hc": []}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["6 groups of 2", "12 ÷ 2 = 6"], "size": 32}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 6, "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["? groups of 2"]}], [{"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["12 ÷ 2 = ?"]}]],
+  "makePics": [-1, {"k": "arr", "r": 2, "c": 6, "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "hc": [0, 1, 2, 3, 4, 5]}]
  },
  "youdo-5": {
   "goal": "We find: how many groups of 5 in 35, then circle it.",
@@ -268,7 +274,10 @@
    "Count the rings.",
    "7 groups of 5."
   ],
-  "answer": "b) 7"
+  "answer": "b) 7",
+  "keep": [-1, {"k": "arr", "r": 7, "c": 5, "hr": []}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "cards", "items": ["a) 5", "b) 7", "c) 30"], "now": [1]}]],
+  "seePics": [{"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}, {"k": "cards", "items": ["a) 5", "b) 7", "c) 30"]}]],
+  "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "wedo-3": {
   "goal": "We decide: do 40 counters only make groups of 4 and 10?",

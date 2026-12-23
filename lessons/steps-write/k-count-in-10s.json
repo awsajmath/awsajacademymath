@@ -142,21 +142,21 @@
   "answer": "The missing numbers are 30, 40 and 50."
  },
  "exit-0": {
-  "goal": "We find: the missing numbers when we count back in 10s.",
+  "goal": "We find: the missing numbers when we count in 10s.",
   "steps": [
-   "Read the track: 50, 40. It counts back.",
-   "Each step is 1 ten less. Jump −10.",
-   "Jump back from 40: 30. Jump again: 20.",
-   "Check: 1 ten less than 20 is 10.",
-   "So the gaps are 30 and 20."
+   "Read the track: it starts at 10. We count in 10s.",
+   "Each step is 1 ten more. Jump +10.",
+   "Jump from 10: 20. Jump again: 30.",
+   "Check: 1 ten more than 30 is 40.",
+   "So the gaps are 20 and 30."
   ],
-  "why": "Counting back in 10s: 50, 40, 30, 20, 10.",
+  "why": "Counting in 10s: 10, 20, 30, 40, 50.",
   "say": [
-   "Back in 10s:",
-   "1 ten less each time.",
-   "50, 40, 30, 20, 10."
+   "Count in 10s:",
+   "1 ten more each time.",
+   "10, 20, 30, 40, 50."
   ],
-  "answer": "The missing numbers are 30 and 20."
+  "answer": "The missing numbers are 20 and 30."
  },
  "youdo-2": {
   "goal": "We find: how many full ten frames and how many counters?",

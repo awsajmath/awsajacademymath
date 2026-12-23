@@ -201,7 +201,9 @@
    "6 bars of 4 make 24.",
    "24 = 6 × 4."
   ],
-  "answer": "24 = 6 × 4"
+  "answer": "24 = 6 × 4",
+  "keep": [0, 1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = 6 × 4"]}]],
+  "seePics": [-1, -1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = ? × 4"]}]]
  },
  "wedo-0": {
   "goal": "We find: how many times as many 10 is as 2.",
@@ -217,7 +219,8 @@
    "10 is 5 bars of 2.",
    "10 = 5 × 2."
   ],
-  "answer": "10 is 5 times as many as 2. 10 = 5 × 2."
+  "answer": "10 is 5 times as many as 2. 10 = 5 × 2.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"]]}, {"n": [5, 2, "2", "b"], "under": [[0, 4, "10"]]}]}, {"k": "eq", "rows": ["10 = 5 × 2"]}]]
  },
  "wedo-2": {
   "goal": "We find: how much the book costs.",
@@ -235,7 +238,8 @@
    "5 × 4 = 20.",
    "The book costs QR 20."
   ],
-  "answer": "b = 5 × 4 = 20. The book costs QR 20."
+  "answer": "b = 5 × 4 = 20. The book costs QR 20.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Pen", "parts": [[4, "QR 4", "r"]]}, {"lab": "Book", "n": [5, 4, "4", "b"], "under": [[0, 4, "QR 20"]]}]}, {"k": "eq", "rows": ["b = 5 × 4 = 20"]}]]
  },
  "youdo-4": {
   "goal": "We find: how much money Jaber has.",
@@ -253,7 +257,8 @@
    "4 × 8 = 32.",
    "Jaber has QR 32."
   ],
-  "answer": "j = 4 × 8 = 32. Jaber has QR 32."
+  "answer": "j = 4 × 8 = 32. Jaber has QR 32.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Khadija", "parts": [[8, "QR 8", "r"]]}, {"lab": "Jaber", "n": [4, 8, "8", "b"], "under": [[0, 3, "QR 32"]]}]}, {"k": "eq", "rows": ["j = 4 × 8 = 32"]}]]
  },
  "youdo-7": {
   "goal": "We find: both missing numbers for 56.",
@@ -286,7 +291,9 @@
    "4 bars of 3 make 12.",
    "12 = 4 × 3."
   ],
-  "answer": "12 = 4 × 3. 12 is 4 times as many as 3."
+  "answer": "12 = 4 × 3. 12 is 4 times as many as 3.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"]], "lab": "Ali"}, {"n": [4, 3, "3", "b"], "under": [[0, 3, "12"]], "lab": "Bilal"}]}, {"k": "eq", "rows": [["big = times × small"], "12 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"]], "lab": "Ali"}, {"n": [4, 3, "3", "b"], "under": [[0, 3, "12"]], "lab": "Bilal"}]}, {"k": "eq", "rows": ["12 = 4 × 3"]}]],
+  "seePics": [-1, -1, -1, -1, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"]], "lab": "Ali"}, {"n": [4, 3, "3", "b"], "under": [[0, 3, "12"]], "lab": "Bilal"}]}, {"k": "eq", "rows": [["big = times × small"], "12 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"]], "lab": "Ali"}, {"n": [4, 3, "3", "b"], "under": [[0, 3, "12"]], "lab": "Bilal"}]}, {"k": "eq", "rows": ["12 = ? × 3"]}]]
  },
  "warm-1": {
   "goal": "We find: the time 40 minutes after 2:30.",

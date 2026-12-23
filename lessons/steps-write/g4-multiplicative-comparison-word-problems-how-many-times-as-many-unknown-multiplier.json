@@ -3,7 +3,7 @@
   "goal": "We find: the time 15 minutes before 9:00.",
   "steps": [
    "Start at 9:00. Count back.",
-   "Jump back 15 minutes to 8:45.",
+   "Jump back 15 minutes. Where do you land?",
    "So 15 minutes before 9:00 is 8:45."
   ],
   "why": "From 8:45 to 9:00 is 15 minutes.",
@@ -12,7 +12,8 @@
    "Count back 15 minutes.",
    "It starts at 8:45."
   ],
-  "answer": "15 minutes before 9:00 is 8:45."
+  "answer": "15 minutes before 9:00 is 8:45.",
+  "keep": [{"k": "open", "stops": ["?", "9:00"], "at": [0.0, 100.0]}, {"k": "open", "stops": ["?", "9:00"], "at": [0.0, 100.0], "jumps": [[1, 0, "−15 min"]]}, {"k": "gk", "p": [["nl", 525, 540, 15, {"j": [[540, 525, "−15 min", 1]], "m": {"540": "r", "525": "b"}, "n": {"540": "9:00", "525": "8:45"}}]]}]
  },
  "warm-0": {
   "goal": "We find: 56 ÷ 7 = ?",
@@ -290,7 +291,9 @@
    "40 ÷ 5 = 8.",
    "The book costs QR 8."
   ],
-  "answer": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8."
+  "answer": "40 = 5 × b. b = 40 ÷ 5 = 8. The book costs QR 8.",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "?", "y"]]}, {"lab": "Game", "n": [5, 8, "?", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "8", "y"]]}, {"lab": "Game", "n": [5, 8, "8", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["b = 40 ÷ 5 = 8"]}]],
+  "seePics": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "?", "y"]]}, {"lab": "Game", "n": [5, 8, "?", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"lab": "Book", "parts": [[8, "?", "y"]]}, {"lab": "Game", "n": [5, 8, "?", "b"], "under": [[0, 4, "QR 40"]]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?", "b = ?"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: how many times as many apples Saad has.",
@@ -326,7 +329,9 @@
    "90 ÷ 9 = 10.",
    "The helmet costs QR 10."
   ],
-  "answer": "h = 90 ÷ 9 = 10. The helmet costs QR 10."
+  "answer": "h = 90 ÷ 9 = 10. The helmet costs QR 10.",
+  "keep": [0, 1, 2, 4, [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "?", "y"]]}, {"lab": "Bike", "n": [9, 10, "?", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["90 ÷ 9 = ?"]}], [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "10", "y"]]}, {"lab": "Bike", "n": [9, 10, "10", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["h = 90 ÷ 9 = 10"]}]],
+  "seePics": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "?", "y"]]}, {"lab": "Bike", "n": [9, 10, "?", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["90 ÷ 9 = ?"]}], [{"k": "bar", "rows": [{"lab": "Helmet", "parts": [[10, "?", "y"]]}, {"lab": "Bike", "n": [9, 10, "?", "b"], "under": [[0, 8, "QR 90"]]}]}, {"k": "eq", "rows": ["90 ÷ 9 = ?", "90 = 9 × ?"], "size": 34}]]
  },
  "youdo-5": {
   "goal": "We find: how many times as many books Tariq read.",
@@ -344,7 +349,8 @@
    "42 ÷ 6 = 7.",
    "Tariq read 7 times as many."
   ],
-  "answer": "42 = n × 6. n = 42 ÷ 6 = 7. Tariq read 7 times as many."
+  "answer": "42 = n × 6. n = 42 ÷ 6 = 7. Tariq read 7 times as many.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Maha", "parts": [[6, "6", "r"]]}, {"lab": "Tariq", "n": [7, 6, "6", "b"], "under": [[0, 6, "42"]]}]}, {"k": "eq", "rows": ["42 = n × 6", "n = 7"], "size": 34}]]
  },
  "youdo-3": {
   "goal": "We find: how many times as much the jacket costs.",

@@ -75,25 +75,33 @@
   }
   function plan0(s) {
     const { den, num, whole, part } = s, o = one(s);
+    // Try it: the student shades the parts (one tap a part, or tap the last one); the rest are boxes
+    const shade = (ask, h) => ({ ask, move: true, start: X => { X.shaded = 0; }, check: X => X.shaded === num || h(X.shaded) });
+    const cnt = n => n ? `You shaded ${n} part${n === 1 ? '' : 's'}.` : 'Tap the parts to shade them.';
     if (s.unk === 'whole') {
       const steps = [
-        { say: `${B(fmt(part))} is ${B(num)} of the ${den} equal parts.`, run: X => { X.shaded = num; X.vals = false; X.fin = false; } },
-        { say: num === 1 ? `One part is ${B(fmt(o))}, so every part is ${fmt(o)}.` : `One part: ${fmt(part)} ÷ ${num} = ${B(fmt(o))}. Every part is ${fmt(o)}.`, run: X => { X.shaded = num; X.vals = true; X.fin = false; } },
-        { say: `${den} parts: ${den} × ${fmt(o)} = ${A(fmt(whole))}. The whole is ${A(M(s, whole))}.` + TK.EQ.end(
+        { say: `${B(fmt(part))} is ${B(num)} of the ${den} equal parts.`, try: shade(`${B(M(s, part))} is ${FR(num, den)} of the whole. Shade ${FR(num, den)}.`, cnt), run: X => { X.shaded = num; X.vals = false; X.fin = false; } },
+        { say: num === 1 ? `One part is ${B(fmt(o))}, so every part is ${fmt(o)}.` : `One part: ${fmt(part)} ÷ ${num} = ${B(fmt(o))}. Every part is ${fmt(o)}.`, try: num === 1 ? false : { ask: `${num} parts make ${B(fmt(part))}. Find one part: ${fmt(part)} ÷ ${num} = [[${fmt(o)}]].`, hint: 'Share it into equal parts.' }, run: X => { X.shaded = num; X.vals = true; X.fin = false; } },
+        { try: { ask: `Find all ${den} parts: ${den} × ${fmt(o)} = [[${fmt(whole)}]].`, hint: 'Add every part.' }, say: `${den} parts: ${den} × ${fmt(o)} = ${A(fmt(whole))}. The whole is ${A(M(s, whole))}.` + TK.EQ.end(
             `${fmt(part)} is ${num} of the ${den} equal parts, so one part is ${fmt(o)} and the whole is ${den} parts.`,
             `${fmt(part)} is ${num} part${num > 1 ? 's' : ''}. / One part is ${fmt(o)}. / The whole is ${fmt(whole)}.`),
           run: X => { X.shaded = num; X.vals = true; X.fin = true; } }];
       return { eq: d => `<span class="eq-op">${FR(num, den)} of</span>${TK.EQ.a(fmt(whole), d)}<span class="eq-op">= ${fmt(part)}</span>`, steps, hint: `Shade ${num} parts. What is one part?`, hidden: true };
     }
     const steps = [
-      { say: `The whole is ${B(fmt(whole))}. Cut it into ${B(den)} equal parts.`, run: X => { X.shaded = 0; X.vals = false; X.fin = false; } },
-      { say: `One part: ${fmt(whole)} ÷ ${den} = ${B(fmt(o))}. Every part is ${fmt(o)}.`, run: X => { X.shaded = 0; X.vals = true; X.fin = false; } },
-      { say: `${num} part${num > 1 ? 's' : ''}: ${num} × ${fmt(o)} = ${A(M(s, part))}.` + TK.EQ.end(
+      { say: `The whole is ${B(fmt(whole))}. Cut it into ${B(den)} equal parts.`, try: { ask: `We want ${FR(num, den)} of ${B(M(s, whole))}. Cut it into [[${den}]] equal parts.`, hint: 'Look at the bottom number.' }, run: X => { X.shaded = 0; X.vals = false; X.fin = false; } },
+      { say: `One part: ${fmt(whole)} ÷ ${den} = ${B(fmt(o))}. Every part is ${fmt(o)}.`, try: { ask: `Find one part: ${fmt(whole)} ÷ ${den} = [[${fmt(o)}]].`, hint: 'Share it into equal parts.' }, run: X => { X.shaded = 0; X.vals = true; X.fin = false; } },
+      { try: shade(`Shade ${FR(num, den)}. How much is it? [[${fmt(part)}]]`, cnt), say: `${num} part${num > 1 ? 's' : ''}: ${num} × ${fmt(o)} = ${A(M(s, part))}.` + TK.EQ.end(
           `Cut ${fmt(whole)} into ${den} equal parts: each is ${fmt(o)}. Take ${num} of them.`,
           num === 1 ? `${nm(1, den)} of ${fmt(whole)} is ${fmt(o)}.` : `${nm(1, den)} of ${fmt(whole)} is ${fmt(o)}. / ${nm(num, den)} is ${fmt(part)}.`),
         run: X => { X.shaded = num; X.vals = true; X.fin = true; } }];
     return { eq: d => `<span class="eq-op">${FR(num, den)} of ${fmt(whole)} =</span>${TK.EQ.a(fmt(part), d)}`, steps, hint: `Cut ${fmt(whole)} into ${den} equal parts.`, hidden: true };
   }
+
+  // Try it, one step at a time: a step the student has not answered yet; a move is on; the blue dashed place to tap
+  const asking = ctx => !!(ctx.tr && !ctx.tr.done && !ctx.tr.read), moving = ctx => asking(ctx) && !!ctx.tr.move;
+  const uncut = ctx => asking(ctx) && ctx.tr.k === 0 && ctx.s.unk === 'part';
+  const HALO = 'fill="rgba(24,87,184,.10)" stroke="#1857b8" stroke-width="5" stroke-dasharray="11 8" stroke-linejoin="round" pointer-events="none"';
 
   /* ---------------- drawing helpers */
   const braceUp = (x1, x2, y, c) => { const m = (x1 + x2) / 2; return `<path d="M${x1} ${y} q0 -16 16 -16 H${m - 14} q14 0 14 -16 q0 16 14 16 H${x2 - 16} q16 0 16 16" fill="none" stroke="${c}" stroke-width="3.5" pointer-events="none"/>`; };
@@ -122,42 +130,47 @@
     answer(ctx, on) { const s = ctx.s; s.all = !!on; if (on) { s.shaded = s.num; s.vals = true; } },
     draw(ctx) {
       const s = ctx.s, done = s.fin || s.all, pw = BW / s.den, o = one(s), fs = s.den <= 6 ? 30 : s.den <= 8 ? 26 : 22, shp = shapeOf(ctx);
-      FS.head(ctx, { kinds: SHAPES, shape: shp, hide: ctx.v.host.clientHeight < 250 });
+      FS.head(ctx, { kinds: SHAPES, shape: shp, hide: !!ctx.tr || ctx.v.host.clientHeight < 250 });
       if (shp !== 'bar') return def.drawShape(ctx, shp);
       let g = '';
-      for (let i = 0; i < s.den; i++) {
+      if (uncut(ctx)) g += `<rect x="${X0}" y="${BY}" width="${BW}" height="${BH}" fill="#fff"/>`;
+      else for (let i = 0; i < s.den; i++) {
         const x = X0 + i * pw, on = i < s.shaded;
         g += `<rect data-pt="${i}" x="${x.toFixed(1)}" y="${BY}" width="${pw.toFixed(1)}" height="${BH}" fill="${on ? ORF : '#fff'}" stroke="${on ? OR : '#9aa3ad'}" stroke-width="3"/>`;
         if (s.vals) g += `<text class="fa-v" x="${(x + pw / 2).toFixed(1)}" y="${BY + BH / 2 + fs * 0.36}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`;
       }
       g += `<rect x="${X0}" y="${BY}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="4" rx="3" pointer-events="none"/>`;
+      if (moving(ctx) && s.shaded < s.den) g += `<rect class="fa-halo" x="${(X0 + s.shaded * pw + 6).toFixed(1)}" y="${BY + 6}" width="${(pw - 12).toFixed(1)}" height="${BH - 12}" rx="8" ${HALO}/>`;
       // the whole on top: given (ink), or "?" until found (then blue)
       const wq = s.unk === 'whole' && !done, wc = s.unk === 'whole' && done ? BLUE : wq ? GREY : INK;
       g += braceUp(X0, X0 + BW, BY - 12, wc) + `<text class="fa-w" x="${X0 + BW / 2}" y="${BY - 56}" text-anchor="middle" font-size="34" font-weight="800" fill="${wq ? '#d33' : wc}" pointer-events="none">${wq ? '?' : esc(M(s, s.whole))}</text>`;
       // the part under the shaded parts: shown once the right number is shaded ("?" until found when it is the answer)
-      if (s.shaded === s.num) {
+      if (s.shaded === s.num && !moving(ctx)) {
         const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? (s.mid ? ORT : BLUE) : GREY) : ORT, x2 = X0 + s.num * pw;
         g += braceDn(X0, x2, BY + BH + 12, pc) + `<text class="fa-p" x="${(X0 + x2) / 2}" y="${BY + BH + 76}" text-anchor="middle" font-size="34" font-weight="800" fill="${pq ? '#d33' : pc}" pointer-events="none">${pq ? '?' : esc(M(s, s.part))}</text>`;
-      } else if (ctx.mode === 'try') g += `<text x="${W / 2}" y="${BY + BH + 60}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' parts shaded' : 'Tap the parts to shade ' + FRt(s)}</text>`;
-      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Fraction of an amount">${g}</svg>`;
-      size(ctx, W, H);
+      } else if (ctx.mode === 'try' && !ctx.tr) g += `<text x="${W / 2}" y="${BY + BH + 60}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' parts shaded' : 'Tap the parts to shade ' + FRt(s)}</text>`;
+      // while a step waits, a picture with nothing under the bar is cut close, so the bar stays big beside the keys
+      const y0 = asking(ctx) ? 12 : 0, H1 = asking(ctx) && (moving(ctx) || s.shaded !== s.num) ? 204 : H - y0;
+      ctx.v.box.innerHTML = `<svg viewBox="0 ${y0} ${W} ${H1}" xmlns="${NS}" role="img" aria-label="Fraction of an amount">${g}</svg>`;
+      size(ctx, W, H1);
     },
     // the whole as one shape cut into den equal parts: the whole's number over it, the shaded parts' number under it
     drawShape(ctx, shp) {
       const s = ctx.s, done = s.fin || s.all, o = one(s), P = FS.parts(shp, s.den, SW / 2 - SS / 2, SY, SS, SS);
       let g = '';
-      P.parts.forEach((p, i) => { const on = i < s.shaded, ar = Math.sqrt(FS.area(p.poly)), fz = Math.max(14, Math.min(40, ar * 0.4, ar * 1.6 / Math.max(1, fmt(o).length)));
+      if (uncut(ctx)) g += `<path d="${P.edge}" fill="#fff"/>`; else P.parts.forEach((p, i) => { const on = i < s.shaded, ar = Math.sqrt(FS.area(p.poly)), fz = Math.max(14, Math.min(40, ar * 0.4, ar * 1.6 / Math.max(1, fmt(o).length)));
         g += `<path data-pt="${i}" d="${p.path}" fill="${on ? ORF : '#fff'}" stroke="${on ? OR : '#9aa3ad'}" stroke-width="3" stroke-linejoin="round"/>`;
         if (s.vals) g += `<text class="fa-v" x="${p.c[0].toFixed(1)}" y="${p.c[1].toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-size="${fz.toFixed(1)}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`; });
       g += `<path d="${P.edge}" fill="none" stroke="${INK}" stroke-width="4" stroke-linejoin="round" pointer-events="none"/>`;
+      if (moving(ctx) && s.shaded < s.den) g += `<path class="fa-halo" d="${P.parts[s.shaded].path}" ${HALO}/>`;
       // the whole at the left, the shaded parts' amount at the right (a short wide room, like the bar's)
       const wq = s.unk === 'whole' && !done, wc = s.unk === 'whole' && done ? BLUE : wq ? GREY : INK, xl = (SW / 2 - SS / 2) / 2, xr = SW - xl, ym = SY + SS / 2;
       const two = (x, a, b, ca, cb) => `<text x="${x}" y="${ym - 26}" text-anchor="middle" font-size="28" font-weight="800" fill="${ca}" pointer-events="none">${a}</text><text x="${x}" y="${ym + 30}" text-anchor="middle" font-size="48" font-weight="800" fill="${cb}" pointer-events="none">${b}</text>`;
       g += two(xl, 'The whole', wq ? '?' : esc(M(s, s.whole)), wc, wq ? '#d33' : wc);
-      if (s.shaded === s.num) {
+      if (s.shaded === s.num && !moving(ctx)) {
         const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? (s.mid ? ORT : BLUE) : GREY) : ORT;
         g += two(xr, `${s.num}/${s.den} of it`, pq ? '?' : esc(M(s, s.part)), ORT, pq ? '#d33' : pc);
-      } else if (ctx.mode === 'try') g += `<text x="${xr}" y="${ym}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' shaded' : 'Tap ' + s.num + ' parts'}</text>`;
+      } else if (ctx.mode === 'try' && !ctx.tr) g += `<text x="${xr}" y="${ym}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' shaded' : 'Tap ' + s.num + ' parts'}</text>`;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${SW} ${SH}" xmlns="${NS}" role="img" aria-label="Fraction of an amount, as a ${shp}">${g}</svg>`;
       size(ctx, SW, SH);
     },
@@ -168,7 +181,7 @@
     tap(ctx, el) {
       TK.closePops(); const s = ctx.s, e = el.closest && el.closest('[data-pt]'); if (!e || s.all) return;
       const i = +e.dataset.pt;
-      return ctx.act(() => { s.shaded = i < s.shaded && i + 1 === s.shaded ? i : i + 1; def.check(s);
+      return ctx.act(() => { s.shaded = i < s.shaded && i + 1 === s.shaded ? i : i + 1; if (ctx.tr) return; def.check(s);
         if (s.shaded > s.num) ctx.toast(`How many parts is ${s.num}/${s.den}?`); });
     },
     summary: ctx => { const s = ctx.s; return { den: s.den, num: s.num, whole: s.whole, part: s.part, unk: s.unk, shaded: s.shaded, shape: shapeOf(ctx) }; },

@@ -217,7 +217,7 @@
   }
 
   const def = {
-    key: 'equationbalance', title: 'Equation balance', icon: '⚖️', place: 'tab', kit: 'Number', headH: 0, winId: 'p-eqbal', ctrlAt: 'under',
+    key: 'equationbalance', ownTry: true, title: 'Equation balance', icon: '⚖️', place: 'tab', kit: 'Number', headH: 0, winId: 'p-eqbal', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 900),
     init(cfg) { return parse(cfg); },
     fix(ctx) { const s = ctx.s; s.o = s.o || [0, 0]; s.cnt = s.cnt || [false, false]; s.lit = s.lit || []; },

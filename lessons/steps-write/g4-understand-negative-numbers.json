@@ -212,7 +212,8 @@
    "Do not skip 0.",
    "−1 and −2."
   ],
-  "answer": "−1, −2"
+  "answer": "−1, −2",
+  "seePics": [-1, {"k": "line", "lo": -3, "hi": 3, "ask": [-1, -2], "jumps": [[2, 1, "− 1"], [1, 0, "− 1"]]}, -1, {"k": "cards", "items": ["2", "1", "0", "−?", "−?"], "w": 5}, {"k": "cards", "items": ["2", "1", "0", "?", "?"], "w": 5}]
  },
  "youdo-5": {
   "goal": "We find: the new temperature after 4 °C falls by 6 degrees.",

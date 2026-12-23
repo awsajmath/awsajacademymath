@@ -307,7 +307,7 @@
    "The extra part of the longer bar is the difference.",
    "Count up from 390 to 400: 10.",
    "Count up from 400 to 625: 225.",
-   "10 + 225 = 235.",
+   "Add the jumps: 10 + 225.",
    "So 625 cm − 390 cm = 235 cm."
   ],
   "why": "The difference is the gap between the 2 bars, so we count up.",
@@ -317,7 +317,10 @@
    "400 to 625 is 225.",
    "625 − 390 = 235 cm."
   ],
-  "answer": "625 − 390 = 235 cm."
+  "answer": "625 − 390 = 235 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[625, "625 cm", "r"]], "lab": "red rope"}, {"parts": [[390, "390 cm", "b"]], "lab": "blue rope"}]}, 0, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "10"]]}, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "10"], [1, 2, "225"]]}, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "10"], [1, 2, "225"], [0, 2, "?", "b"]]}, {"k": "bar", "rows": [{"parts": [[625, "625 cm", "r"]], "lab": "red rope"}, {"parts": [[390, "390 cm", "b"], [235, "235 cm", "y"]], "lab": "blue rope"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[625, "625 cm", "r"]], "lab": "red rope"}, {"parts": [[390, "390 cm", "b"], [235, "?", "y", "d"]], "lab": "blue rope"}]}, {"k": "open", "stops": ["390 cm", "400 cm", "625 cm"], "jumps": [[0, 1, "?"], [1, 2, "?"]]}, {"k": "eq", "rows": ["625 cm − 390 cm = ? cm"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 6, 2, 5, {"lab": "625"}], ["b10", 3, 9, 0, {"lab": "390"}]]}, {"k": "gk", "p": [["b10", 3, 9, 0, {"a": [2, 3, 5]}]]}, {"k": "gk", "p": [["b10", 2, 3, 5, {"lab": "?"}]]}]
  },
  "youdo-4": {
   "goal": "We find: 837 − 659 = .",

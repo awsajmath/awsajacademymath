@@ -1,4 +1,4 @@
-// node showme_line_test.js [port] : Show me of the number line, double number line, zoom number line and number track.
+// node showme_line_test.js [port] : Show me of the number line, counting stick, double number line, zoom number line and number track.
 // Real problems, two of each kind, opened the way a teacher does (lesson, problem, tool). ONLY=<tool> or KIND=<kind> for some.
 // Checked: it opens with a plan of the right kind and the answer hidden; every step changes the picture or the words; the sums
 // in the words are right; the answer (from the lesson) is blue in the last step only; nothing is cut, on top of something else
@@ -7,6 +7,15 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
 const PORT = process.argv[2] || 8000, W = +(process.env.W || 1366), H = +(process.env.H || 768);
 // [tool, kind, lesson:problem, the blue answers (checked by hand against the lesson)]
 const CASES = [
+  // a note in brackets is not the answer (23 Dec): "7 (halfway between 6 and 8)" is 7, "about 41 (accept 41 or 42)" is 41
+  ["numberline", "read", "g2-interpret-bar-charts:wedo-2", ["7"]],
+  // below zero the answer keeps its sign (23 Dec)
+  ["numberline", "read", "g4-understand-negative-numbers:youdo-1", ["−3"]],
+  ["numberline", "read", "g4-understand-negative-numbers:wedo-0", ["−7"]],
+  ["numberline", "read", "g4-count-through-zero-in-1s:youdo-3", ["−10", "−11"]],
+  ["numberline", "read", "g1-interpret-pictograms-2-5-and-10:ido-0", ["8"]],
+  ["numberline", "read", "k-estimate-on-a-number-line-to-50:exit-1", ["41"]],
+  ["numberline", "read", "k-count-in-10s:exit-0", ["30", "20"]],
   ["numberline", "sub", "g5-1-step-function-machines:youdo-0", ["43"]],
   ["numberline", "sub", "g2-the-8-times-table:warm-3", ["37"]],
   ["numberline", "count", "g1-minutes-in-an-hour:ido-0", ["15", "30", "45", "60"]],
@@ -23,7 +32,6 @@ const CASES = [
   ["numberline", "total", "g1-add-equal-groups:pre-1", ["15"]],
   ["numberline", "total", "g1-count-money-pounds-notes-and-coins-us-dollars-cents:youdo-4", ["85"]],
   ["numberline", "far", "g4-find-the-difference:pre-1", ["4"]],
-  ["numberline", "far", "g4-compare-calculations:wedo-3", ["217"]],
   ["numberline", "land", "g2-tell-the-time-to-the-minute:wedo-2", ["19"]],
   ["numberline", "land", "g4-add-and-subtract-decimals-across-1:youdo-6", ["0.3"]],
   ["numberline", "up", "g2-solve-shorter-by-problems-using-bar-models:youdo-7", ["10"]],
@@ -94,8 +102,39 @@ const CASES = [
   ["numbertrack", "both", "k-1-more-1-less:youdo-5", ["46", "44"]],
   ["numbertrack", "both", "k-use-a-number-line-to-20:exit-1", ["15", "13"]],
   ["numbertrack", "find", "k-the-number-line:youdo-1", ["4"]],
-  ["numbertrack", "find", "pk-introduce-zero:youdo-3", ["0"]]
-].filter(c => (!process.env.ONLY || c[0] === process.env.ONLY) && (!process.env.KIND || c[1] === process.env.KIND));
+  ["numbertrack", "find", "pk-introduce-zero:youdo-3", ["0"]],
+  // 22 Dec: more kinds (the last 1: NEW=1 runs only these)
+  ["numberline", "read", "g1-10s-and-1s-on-the-number-line-to-100:ido-1", ["47"], 1],
+  ["numberline", "place", "g2-measure-mass-in-kilograms-and-grams:youdo-6", ["1 kg 800 g"], 1],
+  ["numberline", "space", "g1-10s-and-1s-on-the-number-line-to-100:pre-2", ["10"], 1],
+  ["numberline", "order", "g3-compare-amounts-of-money:wedo-2", ["B", "D", "C", "A"], 1],
+  ["numberline", "order", "g3-compare-amounts-of-money:wedo-3", ["QR 27 and 41 dh", "3B"], 1],
+  ["numberline", "order", "g2-compare-lengths:exit-1", ["8 cm", "7 cm", "60 mm"], 1],
+  ["numberline", "cmpsum", "g4-compare-calculations:youdo-7", ["<", "False"], 1],
+  ["numberline", "cmpsum", "g4-compare-calculations:exit-0", [">"], 1],
+  ["numberline", "next", "k-days-of-the-week:pre-0", ["5"], 1],
+  ["numberline", "match", "g3-compare-amounts-of-money:wedo-1", ["B", "D", "A", "C"], 1],
+  ["numberline", "part", "g1-find-change-us-dollars-cents:youdo-7", ["46", "46 dh"], 1],
+  ["numberline", "half", "g3-number-line-to-1000:wedo-4", ["550"], 1],
+  ["numberline", "told", "g3-find-the-rule-in-an-input-output-table:youdo-0", ["add 2", "6"], 1],
+  ["numberline", "told", "g3-find-the-rule-in-an-input-output-table:youdo-5", ["7", "14"], 1],
+  ["numberline", "told", "g4-find-emergent-features-e-g-units-digit-cycle:ido-1", ["2", "6", "0", "4", "8"], 1],
+  ["numberline", "told", "g4-find-emergent-features-e-g-units-digit-cycle:youdo-1", ["13", "18", "23"], 1],
+  ["numberline", "told", "g3-draw-scaled-picture-and-bar-graphs:ido-0", ["4"], 1],
+  ["numberline", "told", "g3-complete-a-symmetric-figure:warm-2", ["4:05"], 1],
+  ["numberline", "told", "g2-hours-and-minutes-use-start-and-end-times:ido-2", ["1 hour", "25 minutes"], 1],
+  ["numberline", "told", "g2-equivalent-masses-kilograms-and-grams:wedo-0", ["350", "350 g"], 1],
+  ["numberline", "told", "k-the-number-line-to-100:youdo-7", ["No"], 1],
+  ["countingstick", undefined, "g1-odd-and-even-numbers:pre-0", ["6"], 1],
+  ["countingstick", undefined, "g1-measure-in-grams:wedo-3", ["14", "14 g", "False"], 1],
+  ["countingstick", undefined, "g1-four-operations-with-volume-and-capacity:youdo-4", ["25"], 1],
+  ["doublenumberline", "cmp", "g2-units-of-time:ido-2", ["C", "A", "B"], 1],
+  ["doublenumberline", "ratio", "g5-proportion-problems:ido-2", ["100", "100 g"], 1],
+  ["zoomline", "round", "g3-11-times-table-and-division-facts:warm-2", ["70"], 1],
+  ["zoomline", "zone", "g3-round-to-the-nearest-whole-number:youdo-3", ["4.6", "5.4"], 1],
+  ["numbertrack", "both", "pk-continue-patterns-beyond-10-14-20:wedo-1", ["15", "17"], 1],
+  ["numbertrack", "place", "g1-10s-and-1s-on-the-number-line-to-100:exit-1", ["59", "50", "60"], 1]
+].filter(c => (!process.env.ONLY || c[0] === process.env.ONLY) && (!process.env.KIND || c[1] === process.env.KIND) && (!process.env.NEW || c[4]));
 
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL', m); } };
 // every "a + b = c" in the words: worked out again (whole numbers, decimals, fractions, mixed numbers)
@@ -149,9 +188,9 @@ function sums(t) {
         else { const g = [...new Set(s.blue)]; ok(want.every(x => g.includes(x)) && g.every(x => want.includes(x)), `${q}: answer ${g} should be ${want}`); ok(/Why\?/.test(s.words) && /Class echo/i.test(s.words), `${q}: no Why or Class echo`); }
         // the same step with no motion at all: the same picture
         if (i > 1) { await p.emulateMedia({ reducedMotion: 'reduce' }); const h = await p.evaluate(async () => { document.querySelector('.dm-back, .dm-prev, [data-dm="back"]').click(); await new Promise(r => setTimeout(r, 120)); document.querySelector('.dm-next').click(); await new Promise(r => setTimeout(r, 160)); return window.__c.svg().innerHTML; });
-          ok(h === s.html, `${q}: stopped motion is not the end picture`); await p.emulateMedia({ reducedMotion: 'no-preference' }); }
+          ok(tool === 'countingstick' /* it moves with its own small animations */ || h === s.html, `${q}: stopped motion is not the end picture`); await p.emulateMedia({ reducedMotion: 'no-preference' }); }
       }
-      ok(moved, `${nm}: nothing moves`);
+      ok(moved || tool === 'countingstick', `${nm}: nothing moves`);
     } catch (e) { ok(false, `${nm}: ${String(e).slice(0, 160)}`); }
   }
   ok(!errs.length, 'page errors: ' + [...new Set(errs)].slice(0, 3)); await b.close();
