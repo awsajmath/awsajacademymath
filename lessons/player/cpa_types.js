@@ -23998,27 +23998,6 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       return { n, k: k + 1, d, why };
     });
   }
-  // one row of the expression: tokens laid out, layers shaded, badges under signs, a gold box on the step
-  function eoRow(tk, y, o) {
-    o = o || {}; const W = x => /^\d/.test(x) ? x.length * 19 + 16 : /^[a-z]$/.test(x) ? 30 : EO_BR[x] || /^[)\]}]$/.test(x) ? 20 : 44;
-    const xs = []; let x = o.x0 || 16; tk.forEach((t, i) => { if (/^[a-z]$/.test(t) && i && /^[\da-z]/.test(tk[i - 1])) x -= 10; xs.push(x); x += W(t); });   // 4t, lw: the letter sits close
-    const L = i => xs[i], Rt = i => xs[i] + W(tk[i]);
-    let s = '';
-    (o.layers || []).forEach(l => { const dp = l.depth || 0, c = EO_BR[l.br]; s += `<rect x="${L(l.i0) - 4 + dp * 3}" y="${y - 32 + dp * 4}" width="${Rt(l.i1) - L(l.i0) + 8 - dp * 6}" height="${64 - dp * 8}" rx="8" fill="${c[1]}" stroke="${c[2]}" stroke-width="1.6" stroke-opacity="0.6"/>`; });
-    if (o.hi) s += `<rect x="${L(o.hi[0]) - 3}" y="${y - 27}" width="${Rt(o.hi[1]) - L(o.hi[0]) + 6}" height="54" rx="8" fill="#FFF4D6" fill-opacity="0.85" stroke="${GOLD}" stroke-width="3" stroke-dasharray="8 5"/>`;
-    tk.forEach((t, i) => { const cx = (L(i) + Rt(i)) / 2, br = EO_BR[t] || EO_BR[{ ')': '(', ']': '[', '}': '{' }[t]];
-      if (o.red && o.red.has(i)) s += `<rect x="${L(i) + 1}" y="${y - 22}" width="${W(t) - 2}" height="44" rx="6" fill="#FDECEC" stroke="${RED}" stroke-width="2.5"/>`;
-      s += txt(cx, y + 1, t, { size: 34, w: br ? 800 : /^[a-z]$/.test(t) ? 700 : 600, fill: br ? br[2] : o.red && o.red.has(i) ? RED : /^[a-z]$/.test(t) ? BLUE : INK }); });
-    Object.keys(o.badges || {}).forEach(i => { const cx = (L(+i) + Rt(+i)) / 2;
-      s += `<line x1="${cx}" x2="${cx}" y1="${y + 26}" y2="${y + 36}" stroke="#E07B00" stroke-width="2"/><circle cx="${cx}" cy="${y + 52}" r="15" fill="${o.badges[i].now ? GOLD : '#E07B00'}"/>` + txt(cx, y + 53, o.badges[i].k, { size: 18, fill: '#fff' }); });
-    (o.circles || []).forEach(i => { const cx = (L(i) + Rt(i)) / 2; s += `<circle cx="${cx}" cy="${y + 52}" r="15" fill="#fff" stroke="#E07B00" stroke-width="2.4"/>`; });
-    if (o.ask) { s += txt(x + 22, y + 1, '=', { size: 34, w: 600 }) + `<rect x="${x + 46}" y="${y - 24}" width="56" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + txt(x + 74, y + 1, '?', { size: 30 }); x += 110; }
-    return { s, w: x + 16 };
-  }
-  const eoLayers = E => { const d = new Map(); const out = []; (function f(n, dp) { if (!n.op) return; const nd = n.br ? dp + 1 : dp; if (n.br) out.push({ i0: n.i0, i1: n.i1, br: n.br, depth: dp }); f(n.l, nd); f(n.r, nd); })(E.tree, 0); return out; };
-  function eoPic(E, o) { o = o || {}; const r = eoRow(E.tk, 44, Object.assign({ layers: eoLayers(E) }, o)); return svg(r.w, o.badges || o.circles ? 116 : 84, r.s); }
-  // badges for steps 1..upto; the step upto is gold
-  const eoBadges = (S, upto, now) => { const b = {}; S.slice(0, upto).forEach(st => { b[st.n.oi] = { k: st.k, now: now && st.k === upto }; }); return b; };
   function eoPyramid(top) {
     const rows = [['( )  [ ]  { }', top || 'Brackets first'], ['×  ÷', 'Then × and ÷'], ['+  −', 'Then + and −']], W = 600; let s = '';
     rows.forEach(([a, b], i) => { const w = 150 + i * 80, y = 14 + i * 62, x = 170 - w / 2;
@@ -24080,6 +24059,81 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       : st === 'new' ? 'Count the cubes left in the new pile.' : st === 'cup' ? 'Count the cubes in the cup you keep.' : took ? 'Count the cubes left.' : 'Count all the cubes.');
     return out.map(text => ({ text }));
   }
+  /* the animated steps (23 Dec): the expression on top; the result of each step is written right under its part, the rest comes straight down */
+  // it: {st: tokens (numbers), let: tokens with letters | null, ex: [[text, i0, i1]] the first line (4t as one piece), E: the read expression | null, fv: 'P', unit}
+  // o: {A, B, C: the lines shown (expression, 4 × t, 4 × 6), hot: 'A'|'B'|'C', done: results shown, full: lines brought down, cur: the step being done, val: values (else ?), badge, circ: signs ringed, br: brackets ringed, end}
+  function eoxDraw(it, o, W0, H0) { const tk = it.st, W = x => /^\d/.test(x) ? x.length * 22 + 14 : /^[a-z]$/.test(x) ? 34 : /^[()[\]{}]$/.test(x) ? 19 : 42, X = []; let x = it.fv ? 78 : 0; tk.forEach(t => { X.push(x); x += W(t); }); const tot = Math.max(x, W0 || 0), dx = 14 + (tot - x) / 2, L = i => X[i] + dx, R = i => X[i] + W(tk[i]) + dx, ops = it.E ? it.E.ops : [], vals = it.E ? it.E.vals : [], P = H0 > 4 ? 50 : 56, bad = o.badge || o.circ ? 34 : 0; let s = '', row = 0;
+    const C = { '(': '#1F63C6', '[': '#1D8A3A', '{': '#6A1B9A' }, op0 = { ')': '(', ']': '[', '}': '{' }, col = t => C[t] || C[op0[t]], T = (cx, y, t, c, z) => txt(cx, y + 1, t, { size: z || 36, w: 800, fill: c || col(t) || (/^[a-z]$/.test(t) ? BLUE : INK) }), Y = r => 32 + bad + r * P, pre = y => { if (it.fv) s += T(dx + 20, y, it.fv, INK) + T(dx + 54, y, '=', INK); };
+    const gold = (a, b, y, dash) => { s += `<rect x="${a - 3}" y="${y - 25}" width="${b - a + 6}" height="50" rx="10" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3.4"${dash ? ' stroke-dasharray="7 4"' : ''}/>`; }; let tn = 0;
+    const lines = [];
+    if (it.let) { if (o.A !== 0) lines.push('A'); if (it.imp) lines.push('B'); lines.push('C'); }
+    if (it.let) lines.slice(0, -1).forEach(k => { const y = Y(row++), show = k === 'A' || o.B; if (!show) return; pre(y); if (k === 'A') it.ex.forEach(([t, a, b]) => { const c = (L(a) + R(b)) / 2, hot = o.hot && /[a-z]/.test(t) && (o.hot === 'A' || o.hot === 'B' && t.length > 1); if (hot) gold(c - t.length * 12 - 9, c + t.length * 12 + 9, y); s += /^\d+[a-z]$/.test(t) ? `<g>${txt(c, y + 1, t.replace(/([a-z])$/, `<tspan fill="${BLUE}">$1</tspan>`), { size: 36, w: 800 })}</g>` : T(c, y, t, /^[a-z]+$/.test(t) ? BLUE : null); }); else { it.imps.forEach(([a, b]) => { if (o.hot === 'B') gold(L(a), R(b), y); }); it.let.forEach((t, i) => { s += T((L(i) + R(i)) / 2, y, t); }); } });
+    const gone = (r, i) => { for (let q = r - 1; q >= 0; q--) if (i >= ops[q].i0 && i <= ops[q].i1) return q; return -1; };
+    const N = ops.length; for (let r = 0; r <= N; r++) { const y = Y(row + r), full = (r <= o.full && (r || !it.let || o.C)), res = r >= 1 && r <= o.done; if (!full && !res) continue; if (r === 0 || full || r === N) pre(y);
+      const out = []; for (let i = 0; i < tk.length; i++) { const q = gone(r, i); if (q >= 0) { let j = i; while (j < tk.length && gone(r, j) === q) j++; out.push({ a: L(ops[q].i0), b: R(ops[q].i1), i0: ops[q].i0, i1: ops[q].i1, v: q }); i = Math.max(j - 1, ops[q].i1); } else out.push({ a: L(i), b: R(i), i0: i, i1: i, t: tk[i], i }); }
+      const w1 = v => String(v).length * 22 + 20; out.forEach(z => { z.c = (z.a + z.b) / 2; if (z.v != null) { const w = Math.max(44, o.val ? w1(fmt(vals[z.v])) : 44) / 2; z.a = z.c - w; z.b = z.c + w; } });
+      if (full) { ops.slice(r).filter(n => n.br).reverse().forEach((n, d) => { const g = out.filter(z => z.i0 >= n.i0 && z.i1 <= n.i1), c = EO_BR[n.br]; s += `<rect x="${Math.min(...g.map(z => z.a)) - 2}" y="${y - 24 + d * 3}" width="${Math.max(...g.map(z => z.b)) - Math.min(...g.map(z => z.a)) + 4}" height="${48 - d * 6}" rx="8" fill="${c[1]}"${o.br && !r ? ` stroke="${c[2]}" stroke-width="3.6"` : ''}/>`; });
+        if (o.cur === r && r < N) { const n = ops[r], g = out.filter(z => z.i0 >= n.i0 && z.i1 <= n.i1), a = Math.min(...g.map(z => z.a)), b = Math.max(...g.map(z => z.b)); gold(a, b, y); s += fdpG(tn++, a - 3, y - 25, b - a + 6, 50); if (!o.badge && !o.val && o.no !== 0) s += `<circle cx="${a - 2}" cy="${y - 24}" r="12" fill="${GOLD}"/>` + txt(a - 2, y - 23, r + 1, { size: 17, w: 800, fill: '#fff' }); } }
+      out.forEach(z => { if (z.v != null) { const now = z.v === r - 1, last = r === N; if (!full && !now) return; if (o.val) { const c = last ? BLUE : INK; if (now) s += `<rect x="${z.a + 2}" y="${y - 23}" width="${z.b - z.a - 4}" height="46" rx="9" fill="${last ? '#E8F0FB' : '#FFF8E1'}" stroke="${last ? BLUE : GOLD}" stroke-width="3"/>`; s += T(z.c + (0), y, fmt(vals[z.v]), c); if (last && it.unit) s += T(z.b + 34, y, it.unit, BLUE, 30); }
+          else { s += `<rect x="${z.a + 2}" y="${y - 21}" width="${z.b - z.a - 4}" height="42" rx="9" fill="${last && o.end ? '#FFE9A8' : '#FFF8E1'}" stroke="${GOLD}" stroke-width="${last && o.end ? 4.4 : 2.6}" ${last && o.end ? '' : 'stroke-dasharray="6 4"'}/>` + T(z.c, y, '?', '#B27700', 30); if (N > 1 && !last) s += `<circle cx="${z.b}" cy="${y - 18}" r="10" fill="${GOLD}"/>` + txt(z.b, y - 17, z.v + 1, { size: 14, w: 800, fill: '#fff' }); } return; }
+        if (!full) return; const isC = it.let && r === 0 && /^[a-z]$/.test(it.let[z.i]); if (isC) s += `<rect x="${z.a + 3}" y="${y - 23}" width="${z.b - z.a - 6}" height="46" rx="8" fill="${o.hot === 'C' ? '#FFF3C4' : '#FDECEC'}" stroke="${o.hot === 'C' ? GOLD : RED}" stroke-width="${o.hot === 'C' ? 3.6 : 2.2}"/>`; s += T(z.c, y, z.t, isC ? RED : null); });
+      if (!r && bad) ops.forEach((n, k) => { const c = (L(n.oi) + R(n.oi)) / 2, on = o.badge && k < o.badge; s += `<circle cx="${c}" cy="20" r="17" fill="${on ? GOLD : '#fff'}" stroke="#E07B00" stroke-width="3"/>` + (on ? txt(c, 21, k + 1, { size: 21, w: 800, fill: '#fff' }) : ''); if (o.circ) s += fdpG(tn++, c - 17, 3, 34, 34); }); }
+    const n1 = row + N + 1; return svg(tot + 28 + (it.unit ? 40 : 0), 8 + bad + Math.max(H0 || 0, n1) * P, s); }
+  // cubes in groups. G [{c: [[color, gone]], cup, lab, keep, dim}]; o.num: 'all' | 'keep': numbered, ? on the last one; o.cap
+  function eoxCubes(G, o) { o = o || {}; const n = Math.max(...G.map(g => g.c.length), 1), k = G.length; let best = null; for (let gc = 1; gc <= k; gc++) for (let c = 1; c <= n; c++) { const rows = Math.ceil(k / gc), r = Math.ceil(n / c), z = Math.min((452 - gc * 24) / (gc * c), ((o.lab ? 200 : 236) - rows * 22) / (rows * r), 44); if (!best || z > best.z + .8 || z > best.z - .8 && c <= 10 && c === 5) best = { z, gc, c, r }; } const { z, gc, c, r } = best, gw = c * z + 14, gh = r * z + 12, W = gc * (gw + 10) + 4; let s = '', no = 0; const N = G.filter(g => o.num === 'keep' ? g.keep : 1).reduce((a, g) => a + g.c.filter(q => !q[1]).length, 0), cell = [];
+    G.forEach((g, i) => { const x = 7 + (i % gc) * (gw + 10), y = 5 + Math.floor(i / gc) * (gh + (g.lab ? 36 : 10)); s += g.cup ? `<path d="M${x} ${y}L${x + 5} ${y + gh}H${x + gw - 5}L${x + gw} ${y}" fill="${g.keep ? '#FFF8E1' : '#fff'}" stroke="${g.keep ? GOLD : g.dim ? MUTE : INK}" stroke-width="${g.keep ? 5 : 3}" stroke-linejoin="round"/>` : k > 1 || g.ring ? `<rect x="${x}" y="${y}" width="${gw}" height="${gh}" rx="12" fill="none" stroke="${MUTE}" stroke-width="2.4"/>` : ''; if (g.lab) s += txt(x + gw / 2, y + gh + 16, g.lab, { size: 24, w: 800, fill: BLUE }); });
+    const at = (i, j) => [7 + (i % gc) * (gw + 10) + 7 + (j % c) * z, 5 + Math.floor(i / gc) * (gh + (G[i].lab ? 36 : 10)) + 6 + Math.floor(j / c) * z]; const put = (i, j) => { const g = G[i], q = g.c[j]; if (!q) return; const [x, y] = at(i, j); s += `<rect x="${x + 1}" y="${y + 1}" width="${z - 2.4}" height="${z - 2.4}" rx="2.5" fill="${q[1] ? '#fff' : g.dim ? '#DADFE6' : q[0]}" stroke="${q[1] || g.dim ? MUTE : INK}" stroke-width="1.5"/>`; if (q[1]) s += `<path d="M${x + z * .2} ${y + z * .2}L${x + z * .8} ${y + z * .8}M${x + z * .8} ${y + z * .2}L${x + z * .2} ${y + z * .8}" fill="none" stroke="#8A5A00" stroke-width="3" stroke-linecap="round"/>`; };
+    if (o.deal) for (let j = 0; j < n; j++) G.forEach((g, i) => put(i, j)); else G.forEach((g, i) => g.c.forEach((q, j) => put(i, j)));
+    if (o.num) G.forEach((g, i) => { if (o.num === 'keep' && !g.keep) return; g.c.forEach((q, j) => { if (q[1]) return; no++; const [x, y] = at(i, j), t = no === N ? '?' : no; s += txt(x + z / 2, y + z / 2 + .5, t, { size: Math.min(24, z * (no > 9 ? .56 : .66)), w: 800, fill: q[0] === '#F2B705' ? INK : '#fff' }); }); });
+    const H = Math.ceil(k / gc) * (gh + (G[0].lab ? 36 : 10)) + 4, body = svg(W, H, s); return o.cap ? hcxStack([body, o.cap], 6) : body; }
+  // the Make it steps read from their own words. S: the words of all the steps
+  function eoxMake(S) { const out = []; let G = [], v = null; const A = RED, B = BLUE, Y = '#F2B705', rep = (n, c) => Array.from({ length: n }, () => [c]), live = g => g.c.filter(q => !q[1]).map(q => [q[0]]), GR = (k, c, o) => Array.from({ length: k }, () => Object.assign({ c: c.slice() }, o)), keepN = () => (G.find(g => g.keep) || { c: G.flatMap(live) }).c.length;
+    S.forEach(t0 => { const t = t0.replace(/^[^:]{1,12}: (?=make )/, 'M').replace(/^Mm/, 'M'); let m, o = {};
+      if ((m = /^Make a pile of (\d+) cubes? and a pile of (\d+) cubes?/.exec(t))) G = [{ c: rep(+m[1], A).concat(rep(+m[2], B)), ring: 1 }];
+      else if ((m = /^Make a pile of (\d+) cubes?\. Take (\d+) away/.exec(t))) G = [{ c: rep(m[1] - m[2], A).concat(Array.from({ length: +m[2] }, () => [A, 1])), ring: 1 }];
+      else if ((m = /^Make (\d+) (?:cups?|bags?)\.(?: Each cup is ([a-z])\.)? Put (\d+) cubes? in each/.exec(t))) { v = m[2]; G = GR(+m[1], rep(+m[3], A), { cup: 1, lab: v }); }
+      else if ((m = /^Make a pile of (\d+) cubes?\. Share them into (\d+) equal cups/.exec(t))) { G = GR(+m[2], rep(m[1] / m[2], A), { cup: 1, dim: 1 }); G[0].keep = 1; G[0].dim = 0; o.deal = 1; }
+      else if (/^Make a pile of (\d+) cubes?\. Share them into equal cups/.test(t)) { const n = +/\d+/.exec(t)[0], k = keepN(); G = GR(k, rep(n / k, A), { cup: 1, dim: 1 }); G[0].keep = 1; G[0].dim = 0; o.deal = 1; }
+      else if ((m = /^Share .* into (\d+) equal cups/.exec(t))) { const n = G.flatMap(live).length; G = GR(+m[1], rep(n / m[1], A), { cup: 1, dim: 1 }); G[0].keep = 1; G[0].dim = 0; o.deal = 1; }
+      else if ((m = /^Make a new pile of (\d+) cubes?\. Take away 1 cube for each/.exec(t))) { const k = keepN(); G = [{ c: rep(m[1] - k, B).concat(Array.from({ length: k }, () => [B, 1])), ring: 1 }]; }
+      else if ((m = /until there are (\d+) (?:piles|cups)/.exec(t))) G = GR(+m[1], live(G.find(g => g.keep) || G[0]), { cup: G[0].cup, ring: 1 });
+      else if ((m = /^Put (\d+) more cubes? in each/.exec(t))) G = G.map(g => Object.assign({}, g, { c: g.c.concat(rep(+m[1], Y)) }));
+      else if ((m = /^Put (\d+) more cubes?/.exec(t))) { const j = G.findIndex(g => g.keep); if (j >= 0) G = [{ c: G[j].c.concat(rep(+m[1], Y)), cup: 1, keep: 1 }]; else if (G.length > 1) G = G.concat([{ c: rep(+m[1], Y), ring: 1, lab: v ? '+ ' + m[1] : null }]); else G = [{ c: live(G[0]).concat(rep(+m[1], Y)), ring: 1 }]; }
+      else if ((m = /^Take (\d+) cubes? away/.exec(t))) { let k = +m[1]; G = G.map(g => Object.assign({}, g, { c: live(g) })); for (let i = G.length - 1; i >= 0 && k; i--) for (let j = G[i].c.length - 1; j >= 0 && k; j--, k--) G[i].c[j] = [G[i].c[j][0], 1]; if (/Push the cubes left/.test(t)) { out.push(eoxCubes([{ c: G.flatMap(g => g.c), ring: 1 }], o)); G = [{ c: G.flatMap(live), ring: 1 }]; return; } }
+      else if ((m = /^Make (\d+) rows of (\d+) squares/.exec(t))) { const k = +m[1], n = +m[2], z = Math.min(56, 230 / k, 440 / n); const sq = num => { let s = ''; for (let i = 0; i < k * n; i++) { const x = 6 + (i % n) * z, y = 6 + Math.floor(i / n) * z; s += `<rect x="${x}" y="${y}" width="${z}" height="${z}" fill="#DCEAF9" stroke="${BLUE}" stroke-width="2.4"/>` + (num ? txt(x + z / 2, y + z / 2 + 1, i === k * n - 1 ? '?' : i + 1, { size: z * .46, w: 800 }) : ''); } return svg(n * z + 12, k * z + 12, s); }; out.push(sq(0)); G = sq; return; }
+      else if (Array.isArray(G) && !G.length) { out.push(null); return; } else if (/^Count/.test(t)) { if (typeof G === 'function') { out.push(G(1)); return; } o.num = G.some(g => g.keep) ? 'keep' : 'all'; }
+      else if (/^Say what you did/.test(t)) { const k = G.find(g => g.keep); o.cap = dhxRow([fmrLine('1st: ?'), fmrLine('2nd: ?')], 40); void k; }
+      else { out.push(null); return; }
+      out.push(eoxCubes(G, o)); }); return out; }
+  // how far a problem line is, by the words said so far. it: the line; T: all the words up to now; w: written
+  function eoxAt(it, T, w, last, steps) { const E = it.E, now = T[T.length - 1], N = E ? E.ops.length : 0, F = E ? E.ops.map((n, i) => { const g = z => z.op ? E.vals[E.ops.indexOf(z)] : eoNum(z.s), a = fmt(g(n.l)), b = fmt(g(n.r)); return { a, b, ex: `${a} ${n.op} ${b}`, v: fmt(E.vals[i]), n, i }; }) : [];
+    const o = { val: w, done: 0, full: 0, cur: null, A: 1 }, J = it.st.join(' ').replace(/([([{]) /g, '$1').replace(/ ([)\]}])/g, '$1'); if (last) return Object.assign(o, { B: 1, C: 1, done: N, full: N, cur: w ? N - 1 : null, end: 1, badge: steps && w ? N : 0, circ: steps && !w ? 1 : 0 });
+    const imp = it.imp && it.imps.map(([a]) => `${it.let[a]}${it.let[a + 2]} means`); T.forEach((t, k) => { const cu = k === T.length - 1; if (imp && imp.some(q => t.includes(q))) { o.B = 1; if (cu) o.hot = 'B'; } if (it.let && t.includes(J)) { o.B = o.C = 1; if (cu) o.hot = 'C'; }
+      F.forEach(f => { const st = !w && new RegExp(`Step ${f.i + 1}: `).test(t) || !w && N === 1 && /^Now /.test(t), hasV = w && (t.includes(`${f.ex} = ${f.v}`) || !f.i && new RegExp(`^Work out .* first\\..*: ${f.v}\\.$`).test(t)); if (st || hasV) { o.done = Math.max(o.done, f.i + 1); o.full = Math.max(o.full, f.i); if (/Rewrite/.test(t)) o.full = f.i + 1; if (cu) o.cur = f.i; o.C = o.B = 1; } });
+      if (/^Rewrite the line/.test(t)) o.full = o.done; });
+    if (w && o.cur == null && o.done < N && (it.let ? o.C : 1)) { const f = F[o.done]; if (new RegExp(`(?:[Mm]ultiply|[Dd]ivide|[Aa]dd|[Tt]ake) (?:${f.a} (?:by|and|away from) ${f.b}|${f.b} (?:and|away from) ${f.a})\\b`).test(now) || /^Now /.test(now) || !it.let && !o.done && (now.includes(f.ex) || /left to right/.test(now)) || it.pair && now.includes(`${f.a} and ${f.b}`)) { o.cur = o.done; o.full = Math.max(o.full, o.done); } }
+    if (steps) { if (/^(Find the signs|The signs are)/.test(now)) { o.circ = 1; o.br = E.hasBr; o.cur = null; } else o.badge = Math.max(o.done, o.cur == null ? 0 : o.cur + 1); if (!o.badge) o.circ = o.circ || 1; }
+    return o; }
+  // every picture of a problem, by the words of its step
+  function eoxPics(K) { const Q = fmrLine;
+    if (K.k === 'times') { const { n, inner, big } = K, z = inner.length > 9 ? 27 : 31, exl = (hot, cut) => { const w1 = inner.length * z * .6; const ln = (pre, y) => { let s = '', x = 14; if (pre) { s += txt(x + 30, y, pre, { size: z, w: 800, fill: RED }); x += 62; } if (hot) s += `<rect x="${x}" y="${y - 24}" width="${w1 + 12}" height="48" rx="10" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3.4"/>`; s += txt(x + w1 / 2 + 6, y + 1, inner, { size: z, w: 800, fill: BLUE }); if (pre) s += txt(x - 5, y, '(', { size: z, w: 800 }) + txt(x + w1 + 18, y, ')', { size: z, w: 800 }); return s; }; let s = ln('', 34) + ln(`${n} ×`, 104); if (cut) s += txt(w1 / 2 + 40, 174, 'work it out', { size: 27, w: 700, fill: '#8B8F96' }) + `<path d="M${w1 / 2 - 44} 190L${w1 / 2 + 124} 158" fill="none" stroke="#8A5A00" stroke-width="5" stroke-linecap="round"/>`; return svg(w1 + 110, 204, s); };
+      const bars = (m, w, q) => { const bw = 420 / n; let s = `<rect x="6" y="40" width="${bw}" height="50" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>` + txt(6, 20, inner, { size: 26, w: 800, fill: BLUE, anchor: 'start' }); if (m) { s += txt(6, 122, big, { size: 26, w: 800, fill: RED, anchor: 'start' }); for (let i = 0; i < n; i++) s += `<rect x="${6 + i * bw}" y="142" width="${bw}" height="50" fill="#FDECEC" stroke="${RED}" stroke-width="3"/>` + txt(6 + (i + .5) * bw, 168, i === n - 1 && !w ? '?' : i + 1, { size: 26, w: 800, fill: RED }); } const b = svg(434, 200, s); return q ? hcxStack([b, Q([[w ? String(n) : '?', w ? BLUE : GOLD], [' times as large', INK]])], 2) : b; };
+      const tow = (a, b) => { const c = 40, T = []; if (a) T.push([RED, 0]); if (b) for (let i = 0; i < n; i++) T.push([BLUE, (a ? 1.7 : 0) + i * 1.25]); let s = ''; T.forEach(([f, x]) => { for (let j = 0; j < 5; j++) s += `<rect x="${8 + x * c}" y="${166 - j * c}" width="${c - 2}" height="${c - 2}" rx="3" fill="${f}" stroke="${INK}" stroke-width="1.6"/>`; }); const W = Math.max(90, 16 + (T[T.length - 1][1] + 1) * c); return hcxStack([svg(W, 210, s), Q(a && b ? '? times as large' : a ? inner : big)], 4); };
+      return { make: (t, i) => i === 0 ? tow(1, 0) : i === 1 ? tow(0, 1) : tow(1, 1), any: (t, last, w) => last ? bars(1, w, 1) : /means/.test(t) ? bars(1, 1) : /^Look|It is the same/.test(t) ? exl(1) : exl(1, 1) }; }
+    if (K.k === 'words') { const { a, b, op1, op2, c, w1, w2 } = K, e1 = `${a} ${op1} ${b}`, card = (n, t, on) => { const w = 330; return svg(w + 12, 62, `<rect x="6" y="4" width="${w}" height="54" rx="12" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : MUTE}" stroke-width="${on ? 4 : 2.4}"/><circle cx="36" cy="31" r="18" fill="${n === 1 ? BLUE : '#E07B00'}"/>` + txt(36, 32, n, { size: 22, w: 800, fill: '#fff' }) + txt(w / 2 + 26, 32, t, { size: 30, w: 800 })); };
+      const P = (o) => hcxStack([card(1, o.t1, o.on === 1), o.t2 ? card(2, o.t2, o.on === 2) : svg(20, 62, ''), o.l ? Q(o.l) : nnxE()], 8), full = op2 === '×' ? `${c} × (${e1})` : `(${e1}) ${op2} ${c}`;
+      return { any: (t, last, w) => last ? P({ t1: w ? `(${e1})` : `( ${w1} )`, t2: w ? `${op2} ${c}` : w2, l: [[w ? full : '?', w ? BLUE : GOLD]] }) : /Step 1 is/.test(t) ? P({ t1: w1, t2: w2 }) : /must come first/.test(t) ? P({ t1: `( ${w1} )`, t2: w2, on: 1, l: `${op2} before ${op1}` }) : /^Step 1/.test(t) ? P({ t1: e1, on: 1 }) : /^Step 2/.test(t) ? P({ t1: e1, t2: `${op2} ${c}`, on: 2, l: `${op2} before ${op1}` }) : P({ t1: `(${e1})`, t2: `${op2} ${c}`, on: 1 }) }; }
+    if (K.k === 'simplify') { const { v, terms, ks, cv, cup } = K, n = ks.reduce((p, q) => p + q, 0), L = ks.join(' + '), z = Math.min(44, 440 / (n + cv + 1.6)), ty = (x, y) => cup ? `<path d="M${x + 1} ${y}H${x + z - 3}L${x + z - 8} ${y + z}H${x + 6}Z" fill="#CFE0F5" stroke="${BLUE}" stroke-width="2.6"/>` : `<rect x="${x + 1}" y="${y}" width="${z - 4}" height="${z}" rx="4" fill="#CFE0F5" stroke="${BLUE}" stroke-width="2.6"/>`, on = (x, y) => cup ? `<rect x="${x + 3}" y="${y + z * .3}" width="${z * .7}" height="${z * .7}" rx="3" fill="${RED}" stroke="${INK}" stroke-width="1.5"/>` : `<circle cx="${x + z / 2 - 1}" cy="${y + z / 2}" r="${z * .4}" fill="${RED}" stroke="${INK}" stroke-width="1.5"/>`;
+      const D = o => { let x = 8, s = '', kn = 0, on1 = 0; const y = 56, seq = o.tog ? ks.map((k, i) => ['v', k, i]).concat(cv ? [['1', cv]] : []) : terms.map(t => /[a-z]$/.test(t) ? ['v', t === v ? 1 : +t.slice(0, -1)] : ['1', +t]), top = []; seq.forEach((q, i) => { const x0 = x; for (let j = 0; j < q[1]; j++) { s += q[0] === 'v' ? ty(x, y) : on(x, y); const c = q[0] === 'v' ? ++kn : ++on1; s += txt(x + z / 2 - 1, y + z / 2 + (cup && q[0] !== 'v' ? z * .15 : 0), o.num ? (c === (q[0] === 'v' ? n : cv) ? '?' : c) : q[0] === 'v' ? v : 1, { size: z * .5, w: 800, fill: q[0] === 'v' ? BLUE : '#fff' }); x += z; } top.push([x0, x, q[0]]); x += o.tog && q[0] === 'v' && seq[i + 1] && seq[i + 1][0] === 'v' ? 0 : z * .7; });
+          const M = o.tog ? [[top[0][0], top[ks.length - 1][1], 'v', o.w ? `${n}${v}` : L.includes('+') && o.sum ? `(${L})${v}`.replace(/^\((.*)\)(.)$/, '$1') : '']].concat(cv ? [[top[top.length - 1][0], top[top.length - 1][1], '1', String(cv)]] : []) : top.map((q, i) => [q[0], q[1], q[2], terms[i]]); M.forEach((q, i) => { if (o.num !== 1 && q[3]) s += txt((q[0] + q[1]) / 2 - 2, 24, q[3], { size: 30, w: 800, fill: q[2] === 'v' ? BLUE : RED }); if (o.ring && o.ring.includes(q[2])) s += `<rect x="${q[0] - 5}" y="${y - 8}" width="${q[1] - q[0] + 6}" height="${z + 16}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>` + fdpG(i, q[0] - 5, y - 8, q[1] - q[0] + 6, z + 16); }); return hcxStack([svg(n * z + cv * z + z * 1.4 * 1 + 16 + (o.tog ? 0 : 0), y + z + 16, s), o.l ? Q(o.l) : nnxE()], 4); };
+      const ex = terms.join(' + '), res = `${n}${v}${cv ? ` + ${cv}` : ''}`;
+      return { make: (t, i) => i === 0 ? D({}) : i === 1 ? D({ tog: 1, ring: 'v' }) : D({ tog: 1, num: 1 }), any: (t, last, w) => last ? D({ tog: 1, w, sum: 1, l: w ? [[`${ex} = `, INK], [res, BLUE]] : [[`${ex} = `, INK], ['?', GOLD]] }) : /^Find/.test(t) ? D({ ring: 'v1', l: ex }) : /stays? apart/.test(t) && !/together/.test(t) ? D({ tog: 1, sum: 1, ring: '1', l: `${L} = ?` }) : D({ tog: 1, sum: 1, ring: 'v', l: `${L} = ?` }) }; }
+    // expressions, with or without letters
+    const { items, given, ch, story, steps, mk } = K, W0 = items.length > 1 ? 170 : 200, nm = s => String(s).trim(), pills = on => ch ? nnxCh(ch, on) : null, MP = mk ? eoxMake(mk) : [];
+    const giv = hot => hcxStack(given.map(g => { const w = g.length * 17 + 26; return svg(w + 8, 50, `<rect x="4" y="3" width="${w}" height="44" rx="12" fill="${hot ? '#FFF3C4' : '#FDECEC'}" stroke="${hot ? GOLD : RED}" stroke-width="${hot ? 4 : 2.4}"/>` + txt(4 + w / 2, 26, g, { size: 28, w: 800, fill: RED })); }), 8), H0 = Math.max(...items.map(it => (it.let ? (it.imp ? 2 : 1) : 0) + (it.E ? it.E.ops.length : 0) + 1));
+    const all = (T, last, w) => { const P = items.map(it => eoxDraw(it, eoxAt(it, T, w, last, steps), W0, H0)), g = given ? giv(/\b[a-z] is \d/.test(T[T.length - 1])) : null; return hcxStack([P.length > 1 ? g : null, P.length > 1 ? dhxRow(P, 14) : g ? dhxRow([g, P[0]], 8) : P[0], ch ? pills(last && w ? K.pick : -1) : null], 4); };
+    return { make: (t, i) => MP[i] || all([''], false, false), any: (t, last, w, S, k) => /^Read the story/.test(t) ? nnxStory(story, 0) : /^Circle [\d,]+(,| and)/.test(t) && story ? nnxStory(story, 1) : /^Use the order/.test(t) ? eoPyramid() : K.quick && !w ? all([''], true, false) : all((S || [t]).slice(0, (k || 0) + 1).map(nm), last, w) }; }
+
   T.push({ id: 'expressions-order-ops', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
@@ -24092,7 +24146,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     let mc = null; const MC = /^([a-z]) = (\d+)\. Circle the value of ([\da-z +−×]+)\. a\) ?(\d+) ?b\) ?(\d+) ?c\) ?(\d+) ?d\) ?(\d+)$/.exec(t);
     if (MC) { t = `${MC[1]} = ${MC[2]}. Find the value of ${MC[3]}.`; mc = MC.slice(4, 8).map(Number); }
     if (/True|False|Circle|\bsays?\b|Explain|Which|\bYes\b|Draw|Why\?|Complete the table|Is it/.test(t)) return null;
-    const ret = (kind, make, see, qk) => quick ? (qk ? { type: 'expressions-order-ops', kind, make: [], see: [qk] } : null) : { type: 'expressions-order-ops', kind, make: make || [], see };
+    const ret = (kind, make, see, qk, K) => { if (quick && !qk) return null; const mk = quick || !make ? [] : make, sp = t => String(t).replace(/\u00a0/g, ' '), S1 = quick ? [qk] : see; K.quick = quick; K.mk = mk.map(x => sp(x.text)); const X = eoxPics(K);
+      mk.forEach((x, i) => { x.pic = () => X.make(sp(x.text), i); }); S1.forEach((x, i) => { x.pic = () => X.any(sp(x.text), !quick && i === see.length - 1, false, S1.map(y => sp(y.text)), i); });
+      return cuMark({ type: 'expressions-order-ops', kind, make: mk, see: S1 }, (said, now, o) => X.any(sp(now), o.last, true, (o.all || [now]).map(sp), o.k || 0)); };
+    const eoIt = (E, x) => Object.assign({ st: E.tk, E }, x);
     // the big row of numbers and signs in the card's own picture
     const svgRow = () => {
       if (!el || !el.querySelectorAll) return null;
@@ -24116,14 +24173,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       || (m = /^Do not work it out\. Complete the sentence\. (\d+) × \(([\d,]+) \+ ([\d,]+)\) is times as large as ([\d,]+) \+ ([\d,]+)\.$/.exec(t)))) {
       const k = +m[1]; if (m[2] !== m[4] || m[3] !== m[5] || k < 2 || k > 9) return null;
       const inner = `${m[2]} + ${m[3]}`, big = `${k} × (${inner})`;
-      const bw = Math.min(150, 500 / k);
-      const bars = n => { let s = txt(20, 26, inner, { size: 22, anchor: 'start', fill: BLUE }) + `<rect x="20" y="44" width="${bw}" height="44" rx="4" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2.5"/>`;
-        if (n) { s += txt(20, 126, big, { size: 22, anchor: 'start', fill: RED }); for (let i = 0; i < k; i++) s += `<rect x="${20 + i * bw}" y="144" width="${bw}" height="44" rx="4" fill="#FDECEC" stroke="${RED}" stroke-width="2.5"/>`; }
-        return svg(Math.max(320, 40 + k * bw), n ? 200 : 100, s); };
       const make = [{ text: `Build a tower of 5 cubes. It stands for ${inner}.` }, { text: `Build ${k} towers just like it. Together they stand for ${big}.` }, { text: `Put the first tower next to the ${k} towers. Compare.` }];
-      const s1 = { text: `Look inside the ( ): ${inner}. It is the same in both. Do not work it out.`, pic: () => bars(false) };
-      const s2 = { text: `${big} means ${k} groups of ${inner}.`, pic: () => bars(true) };
-      return ret('times-as-large', make, [s1, s2, { text: 'So write how many times as large.' }], s2);
+      const s1 = { text: `Look inside the ( ): ${inner}. It is the same in both. Do not work it out.`};
+      const s2 = { text: `${big} means ${k} groups of ${inner}.`};
+      return ret('times-as-large', make, [s1, s2, { text: 'So write how many times as large.' }], s2, { k: 'times', n: k, inner, big });
     }
     /* ---- words to an expression: "add 8 and 7, then multiply by 2" */
     if (g5 && (m = /^Write an expression: (add (\d+) and (\d+)|subtract (\d+) from (\d+)|multiply (\d+) by (\d+)|divide (\d+) by (\d+)), then (multiply by|divide by|add|subtract) (\d+)\. Expression:$/.exec(t))) {
@@ -24132,14 +24185,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const lo = x => x === '+' || x === '−';
       if (!(lo(op1) && !lo(op2))) return null;   // only "do the + or − first": that needs brackets
       const E = eoRead(op2 === '×' || op2 === '÷' ? `(${a} ${op1} ${b}) ${op2} ${c}` : null); if (!E) return null;
-      const flow = () => { let s = defs + box(70, 60, `${a}, ${b}`, RED, 26) + arrow(130, 60, 220, 60) + txt(175, 30, m[1].split(' ')[0], { size: 22, fill: '#6E4300' })
-        + box(260, 60, '?', INK) + arrow(300, 60, 390, 60) + txt(345, 30, `${op2} ${c}`, { size: 22, fill: '#6E4300' }) + box(430, 60, '?', INK);
-        return svg(480, 100, s); };
-      const s1 = { text: `Step 1 is ${m[1]}. Step 2 is ${m[10]} ${c}.`, pic: flow };
-      const s2 = { text: `Step 1 must come first. But ${op2} comes before ${op1}. Put step 1 in ( ). Then it comes first.`, pic: () => eoPyramid('( ) first') };
+      const s1 = { text: `Step 1 is ${m[1]}. Step 2 is ${m[10]} ${c}.`};
+      const s2 = { text: `Step 1 must come first. But ${op2} comes before ${op1}. Put step 1 in ( ). Then it comes first.`};
       // Make it acts out the two steps; the card asks for the expression, not its value
       const mk = eoMake(E); if (mk) mk[mk.length - 1] = { text: 'Say what you did first. Say what you did next.' };
-      return ret('words', mk, [s1, s2, { text: 'So write the expression with ( ).' }], s1);
+      const mk1 = mk && eoxMake(mk.map(x => x.text)), K = { k: 'words', a, b, op1, op2, c, w1: m[1], w2: `${m[10]} ${c}` }, r = ret('words', mk, [s1, s2, { text: 'So write the expression with ( ).' }], s1, K);
+      if (r && mk1) r.make.forEach((x, i) => { x.pic = () => mk1[i]; }); return r;
     }
     /* ---- simplify: 3y + 4 + 2y */
     if (g5 && (m = /^Simplify\. (?:Put cubes with cubes and ones with ones\. |Use the cubes to help\. )?((?:\d*[a-z]|\d+)(?: \+ (?:\d*[a-z]|\d+))+) =$/.exec(t))) {
@@ -24151,24 +24202,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const lt = terms.filter(x => /[a-z]$/.test(x));
       // the card's own tools: "Put cubes with cubes" / "Use the cubes": a cube is the letter, small counters are the ones; else a cup is the letter, cubes the ones
       const cb = /\bcubes\b/.test(t), U = cb ? ['cube', 'cubes'] : ['cup', 'cups'];
-      const cup = cb ? (x, y) => `<rect x="${x + 2}" y="${y + 6}" width="32" height="32" rx="3" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2.5"/>` + txt(x + 18, y + 23, v, { size: 20, fill: BLUE })
-        : (x, y) => `<path d="M${x} ${y}L${x + 34} ${y}L${x + 28} ${y + 42}L${x + 6} ${y + 42}Z" fill="#E8F0FB" stroke="${BLUE}" stroke-width="2.5"/>` + txt(x + 17, y + 22, v, { size: 20, fill: BLUE });
-      const cube = cb ? (x, y) => `<circle cx="${x + 12}" cy="${y + 26}" r="11" fill="#FDECEC" stroke="${RED}" stroke-width="2"/>`
-        : (x, y) => `<rect x="${x}" y="${y + 14}" width="26" height="26" rx="3" fill="#FDECEC" stroke="${RED}" stroke-width="2"/>`;
-      const draw = grouped => { let s = '', x = 16; const y = grouped ? 60 : 50;
-        if (!grouped) { terms.forEach(tm => { const k = /[a-z]$/.test(tm) ? (tm === v ? 1 : +tm.slice(0, -1)) : 0; const n0 = x;
-          if (k) for (let i = 0; i < k; i++) { s += cup(x, y); x += 40; } else for (let i = 0; i < +tm; i++) { s += cube(x, y); x += 30; }
-          s += txt((n0 + x - 6) / 2, 24, tm, { size: 24, fill: k ? BLUE : RED }); x += 26; }); return svg(x, 110, s); }
-        const x0 = x; lt.forEach(tm => { const k = tm === v ? 1 : +tm.slice(0, -1); for (let i = 0; i < k; i++) { s += cup(x, y); x += 40; } x += 14; });
-        s = `<rect x="${x0 - 8}" y="${y - 8}" width="${x - x0}" height="62" rx="10" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="8 5"/>` + txt((x0 + x - 14) / 2, 26, `${v} terms`, { size: 22, fill: '#6E4300' }) + s;
-        if (cv) { x += 24; const x1 = x; for (let i = 0; i < cv; i++) { s += cube(x, y); x += 30; } s += txt((x1 + x - 4) / 2, 26, 'ones', { size: 22, fill: RED }); }
-        return svg(x + 16, 124, s); };
       const cl = lt.map(tm => `${tm === v ? 1 : tm.slice(0, -1)} ${tm === v || tm === '1' + v ? U[0] : U[1]}`);
       const make = [{ text: `Make ${cl.slice(0, -1).join(', ')} and ${cl[cl.length - 1]}. Each ${U[0]} is ${v}.${cv ? ` Put ${cv} ${cb ? 'small ' : ''}${cv === 1 ? 'counter' : 'counters'} next to them for the ones.` : ''}` },
         { text: `Put all the ${U[1]} together.${cv ? ' Keep the ones apart.' : ''}` }, { text: `Count the ${U[1]}.${cv ? ' Count the ones.' : ''}` }];
-      const s1 = { text: `Find the ${v} terms: ${lt.join(' and ')}.${cv ? ` Find the ones: ${cv}.` : ''}`, pic: () => draw(false) };
-      const s2 = { text: `Put the ${v} terms together: add the numbers in front of ${v}.${cv ? ` The ones stay apart: ${v} and 1 are not the same.` : ''}`, pic: () => draw(true) };
-      return ret('simplify', make, [s1, s2, { text: `So write the ${v} terms${cv ? ', then + the ones' : ''}.` }], s2);
+      const s1 = { text: `Find the ${v} terms: ${lt.join(' and ')}.${cv ? ` Find the ones: ${cv}.` : ''}`};
+      const s2 = { text: `Put the ${v} terms together: add the numbers in front of ${v}.${cv ? ` The ones stay apart: ${v} and 1 are not the same.` : ''}`};
+      return ret('simplify', make, [s1, s2, { text: `So write the ${v} terms${cv ? ', then + the ones' : ''}.` }], s2, { k: 'simplify', v, terms, ks, cv, cup: !cb });
     }
     /* ---- substitute and formula: letters with given values */
     if (g5) {
@@ -24218,8 +24257,6 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const vword = letters.map(x => `${x} is ${env[x]}`).join(' and ');
         const subTxt = it => { const imp = []; it.tk.forEach((x, i) => { if (/^[a-z]$/.test(x) && i && /^\d/.test(it.tk[i - 1])) imp.push(`${it.tk[i - 1]}${x} means ${it.tk[i - 1]} × ${x}`); if (/^[a-z]$/.test(x) && i && /^[a-z]$/.test(it.tk[i - 1])) imp.push(`${it.tk[i - 1]}${x} means ${it.tk[i - 1]} × ${x}`); });
           return `${imp.length ? imp.join('. ') + '. ' : ''}Write the number in place of each letter: ${it.ex} becomes ${it.st.join(' ')}.`; };
-        const subPic = it => () => { const a = eoRow(it.tk, 40, {}), b = eoRow(it.st, 120, { red: it.red }); return svg(Math.max(a.w, b.w), 160, a.s + txt(30, 82, '↓', { size: 28, fill: GOLD }) + b.s); };
-        const exPic = it => () => { const a = eoRow(it.tk, 40, {}); return svg(a.w, 84, a.s); };
         // 4t means 4 × t, lw means l × w
         const imps = it => { const o = []; it.tk.forEach((x, i) => { if (/^[a-z]$/.test(x) && i && /^[\da-z]/.test(it.tk[i - 1])) o.push(`${it.tk[i - 1]}${x} means ${it.tk[i - 1]} × ${x}`); }); return o; };
         const putIn = it => [...new Set(it.tk.filter(x => /^[a-z]$/.test(x)))].map(x => `${env[x]} in place of ${x}`).join(' and ');
@@ -24229,19 +24266,19 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
           const it = it0;
           // first what the formula or the letters mean, then the numbers in place of the letters
           const im = imps(it);
-          if (intro || im.length) see.push({ text: `${intro}${im.length ? im.join('. ') + '.' : ''}`.trim(), pic: exPic(it) });
-          see.push({ text: `${vword}. Write ${putIn(it)}: ${it.st.join(' ')}.`, pic: subPic(it) });
+          if (intro || im.length) see.push({ text: `${intro}${im.length ? im.join('. ') + '.' : ''}`.trim()});
+          see.push({ text: `${vword}. Write ${putIn(it)}: ${it.st.join(' ')}.`});
           if (it.E) { const S = eoSteps(it.E);
-            if (S.length === 1) see.push({ text: `Now ${S[0].d}.`, pic: () => eoPic(it.E, { hi: [it.E.tree.i0, it.E.tree.i1] }) });
-            else S.forEach((st, k) => see.push({ text: `Step ${st.k}: ${st.d}. ${st.why}`.trim(), pic: () => eoPic(it.E, { badges: eoBadges(S, k + 1, true), hi: [st.n.i0, st.n.i1] }) }));
+            if (S.length === 1) see.push({ text: `Now ${S[0].d}.`});
+            else S.forEach((st, k) => see.push({ text: `Step ${st.k}: ${st.d}. ${st.why}`.trim()}));
             Object.keys(it.cups).forEach(i => { vars[+i] = it.cups[i]; }); }
           if (mc && (exprs.length !== 1 || !mc.includes(it.val) || mc.filter(x => x === it.val).length > 1)) return null;
           so = kind === 'formula' ? `So write ${fv}${unit ? ` in ${unit}` : ''}.` : mc ? 'So find the value in the list. Circle it.' : `So write the value of ${it.ex}.`;
-          qk = { text: `${intro}${vword}. ${subTxt(it)} Then work it out.`, pic: subPic(it) };
+          qk = { text: `${intro}${vword}. ${subTxt(it)} Then work it out.`};
         } else {
           items.forEach(it => { const im = imps(it), tail = it.E && it.E.ops.length > 1 ? ' × first, then +.' : '';
-            if (im.length) { see.push({ text: `${it.ex}: ${im.join('. ')}.`, pic: exPic(it) }); see.push({ text: `Write ${putIn(it)}: ${it.st.join(' ')}.${tail}`, pic: subPic(it) }); }   // one idea per step
-            else see.push({ text: `${it.ex}: ${subTxt(it).replace(/^W/, 'w')}${tail}`, pic: subPic(it) }); });
+            if (im.length) { see.push({ text: `${it.ex}: ${im.join('. ')}.`}); see.push({ text: `Write ${putIn(it)}: ${it.st.join(' ')}.${tail}`}); }   // one idea per step
+            else see.push({ text: `${it.ex}: ${subTxt(it).replace(/^W/, 'w')}${tail}`}); });
           see.unshift({ text: `${vword}.` });
           so = 'So write the value of each expression.';
           qk = { text: `${vword}. Write ${env[letters[0]]} in place of ${letters[0]} in each expression. Then work it out.` };
@@ -24263,7 +24300,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
             mk[0] = { text: `${it.ex}: ${mk[0].text[0].toLowerCase()}${mk[0].text.slice(1)}` }; all.push(...mk); }
           if (all.length) make = all;
         }
-        return ret(kind, make, see, qk);
+        // the first line with 4t as one piece, over 4 × t
+        const lines = items.map(it => { const L = [], ex = [], imp = []; it.tk.forEach((x, i) => { const j = /^[a-z]$/.test(x) && i && /^[\da-z]/.test(it.tk[i - 1]); if (j) { imp.push([L.length - 1, L.length + 1]); L.push('×'); const q = ex.pop(); L.push(x); ex.push([q[0] + x, q[1], L.length - 1]); } else { L.push(x); ex.push([x, L.length - 1, L.length - 1]); } }); return { st: it.st, let: L, ex, imp: imp.length, imps: imp, E: it.E, fv: items.length === 1 ? fv : null, unit: unit || null, pair: items.length > 1 }; });
+        return ret(kind, make, see, qk, { k: 'eval', items: lines, given: letters.map(x => `${x} = ${env[x]}`), ch: mc ? mc.map((x, i) => `${'abcd'[i]}) ${x}`) : null, pick: mc ? mc.indexOf(it0.val) : -1 });
       }
     }
     /* ---- evaluate: numbers and signs, with or without brackets */
@@ -24299,19 +24338,18 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (!E.hasBr && !mixed && !(g5 && (bothLow || bothHi))) return null;
     if (E.depth > 1 && !g5) return null;
     const kind = steps ? 'steps' : E.depth > 1 ? 'layers' : E.hasBr ? 'brackets' : 'order';
-    const all = eoBadges(S, S.length, false);
     let see, qk;
     if (steps) {
       const signs = E.tk.filter(x => /^[+−×÷]$/.test(x)), uniq = [...new Set(signs)];
-      const s1 = { text: `Find the signs in ${E.tk.join(' ').replace(/([([{]) /g, '$1').replace(/ ([)\]}])/g, '$1')}: ${uniq.join(' and ')}.${E.hasBr ? ' Find the brackets too.' : ' There are no brackets.'}`, pic: () => eoPic(E, { circles: E.ops.map(n => n.oi) }) };
-      const s2 = { text: 'Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.', pic: eoPyramid };
-      see = [s1, s2, { text: so, pic: () => eoPic(E, { circles: E.ops.map(n => n.oi) }) }]; qk = s2;
+      const s1 = { text: `Find the signs in ${E.tk.join(' ').replace(/([([{]) /g, '$1').replace(/ ([)\]}])/g, '$1')}: ${uniq.join(' and ')}.${E.hasBr ? ' Find the brackets too.' : ' There are no brackets.'}`};
+      const s2 = { text: 'Use the order: brackets first. Then × and ÷. Then + and −. Signs on the same level go from left to right.'};
+      see = [s1, s2, { text: so}]; qk = s2;
     } else {
-      see = S.map((st, k) => ({ text: `${story && k === 0 ? `The story is ${E.tk.join(' ').replace(/([([{]) /g, '$1').replace(/ ([)\]}])/g, '$1')}. ` : ''}Step ${st.k}: ${st.d}. ${st.why}`.trim(), pic: () => eoPic(E, { badges: eoBadges(S, k + 1, true), hi: [st.n.i0, st.n.i1] }) }));
-      see.push({ text: so, pic: () => eoPic(E, { badges: all, ask: !/layer|rewrite|fill/.test(so) }) });
+      see = S.map((st, k) => ({ text: `${story && k === 0 ? `The story is ${E.tk.join(' ').replace(/([([{]) /g, '$1').replace(/ ([)\]}])/g, '$1')}. ` : ''}Step ${st.k}: ${st.d}. ${st.why}`.trim()}));
+      see.push({ text: so});
       // quick: no step numbers, so an earlier step is "that answer" (the one just before) or "the first answer"
       const qd = st => st.d.replace(/the step (\d+) answer/g, (x, k) => +k === st.k - 1 ? 'that answer' : +k === 1 ? 'the first answer' : x);
-      qk = { text: S.map((st, k) => `${k ? 'Then' : 'First'} ${qd(st)}.${k === 0 && st.why ? ' ' + st.why : ''}`).join(' '), pic: () => eoPic(E, { badges: all }) };
+      qk = { text: S.map((st, k) => `${k ? 'Then' : 'First'} ${qd(st)}.${k === 0 && st.why ? ' ' + st.why : ''}`).join(' ')};
     }
     void badgeGiven;
     let make = eoMake(E);
@@ -24325,7 +24363,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         make = [{ text: `Make ${g[1]} ${g[2]}. Put ${g[3]} cubes in each ${one}.` }, { text: `Put ${c} more ${c === 1 ? 'cube' : 'cubes'} in each ${one}.` }, { text: 'Count all the cubes.' }];
       }
     }
-    return ret(kind, make, see, qk);
+    const lines = storyT && make && /^Make \d+ [a-z]+\. Put/.test(make[0].text) ? (g => [`[${g[0]}] ${/ (\w+)\./.exec(make[0].text)[1]}`, `[${g[1]}] ${story} in each`, `[${g[2]}] more in each`, `how many ${story}: ?`])(storyT.match(/\d+/g)) : storyT ? storyT.replace(/(\d+)/g, '[$1]').split(/(?<=[.?]) /) : null;
+    return ret(kind, make, see, qk, { k: 'eval', items: [eoIt(E)], story: lines, steps });
   } });
 
   /* ---------------------------------------------------------------- add-within-20: add within 20 by counting all, counting on, making 10 (K-G1, a few Warm-ups later)
