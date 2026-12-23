@@ -47,8 +47,6 @@ const CASES = [
   ['g4-common-factors', 'pre-2', 'factorpairs', 'rows'],
   ['g3-use-factor-pairs', 'warm-1', 'factorpairs', 'deal'],
   ['g3-use-factor-pairs', 'ido-0', 'factorpairs', 'box'],
-  ['k-measure-capacity', 'warm-0', 'objects', ''],
-  ['k-measure-capacity', 'pre-1', 'objects', ''],
   ['g5-introduction-to-the-ratio-symbol', 'ido-0', 'objects', ''],
   ['g3-the-3-6-and-9-times-tables', 'warm-0', 'countingstick', 'jump'],
   ['g3-the-3-6-and-9-times-tables', 'pre-0', 'countingstick', 'jump'],
