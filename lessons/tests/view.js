@@ -3,10 +3,14 @@
    each assessment link and Print here.
      lessons/tests/view.html?paper=lessons/tests/<folder>/<form>.pdf&mode=paper|board|key|keyboard&name=...&from=...&back=<url>
        b=1 / kb=1   the paper / key has board slides (the paper player); when missing, assess.js is asked
+       q=<number>   with mode=board or keyboard: open at that question with its steps showing
        print=1      print the paper (or the key) as soon as it is ready
    Paper and Key: the PDF's pages, drawn with pdf.js (the reader the lesson player uses for its PDF view).
    On the board / Key on the board: the paper player (lessons/paper/?pdf=...), one question per slide, inside the page; its own
    Back is hidden (the bar here has Back). Back: to the page the teacher came from, the same row lit (assess-open.js).
+   Show me (Tim, 23 Dec, "Show me button on each question"): every question on the paper has a Show me button on its top edge; it
+   opens the board at that question with its steps, pictures and tools. On the board each question has the same button
+   (lessons/paper/ &help=ask). Nothing helps until it is pressed, and the buttons are on the screen only, never in print.
    Files: assessments are paper PDFs <name>.pdf with their key <name>-key.pdf, and a question list (items.json) for the board. */
 (function () {
   'use strict';
@@ -39,8 +43,8 @@
   const CSS = `
   html,body{margin:0;height:100%;background:#F6EEDC;color:#1A1614;font-family:Archivo,system-ui,sans-serif}
   .av-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;background:#1A1614;color:#fff;padding:9px 16px;min-height:52px;box-sizing:border-box;border-bottom:3px solid #F6C96A}
-  .av-back{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1A1614;border:3px solid #F6C96A;border-radius:8px;padding:6px 13px 6px 9px;font-weight:800;font-size:15px;box-shadow:3px 3px 0 #F6C96A;white-space:nowrap;max-width:330px;overflow:hidden;text-overflow:ellipsis}
-  .av-back:hover{background:#FFF4DC}.av-back:focus-visible,.av-sw button:focus-visible,.av-pr:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+  .av-back{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1A1614;border:3px solid #F6C96A;border-radius:8px;padding:6px 13px 6px 9px;font-weight:800;font-size:15px;box-shadow:3px 3px 0 #F6C96A;line-height:1.15;max-width:min(430px,42vw)}
+  .av-back svg{flex:0 0 auto}.av-back:hover{background:#FFF4DC}.av-back:focus-visible,.av-sw button:focus-visible,.av-pr:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
   .av-nm{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
   .av-nm small{font:600 11px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#F6C96A}
   .av-nm b{font-weight:800;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -56,6 +60,10 @@
   .av-main{position:relative;height:calc(100vh - 52px)}
   .av-pdf{height:100%;overflow:auto;box-sizing:border-box;padding:22px 16px 40px;display:flex;flex-direction:column;align-items:center;gap:18px}
   .av-pdf canvas{background:#fff;border:3px solid #1A1614;box-shadow:6px 6px 0 #1A1614;max-width:100%;height:auto}
+  .av-pg{position:relative;max-width:100%;flex:0 0 auto}.av-pg canvas{display:block}
+  .av-show{all:unset;cursor:pointer;position:absolute;transform:translate(-100%,-50%);display:inline-flex;align-items:center;gap:6px;background:#1F4E8C;color:#fff;border:2px solid #fff;border-radius:999px;padding:4px 13px 4px 10px;font-weight:800;font-size:14px;line-height:1.2;white-space:nowrap;box-shadow:0 0 0 2px #1F4E8C}
+  .av-show:hover{background:#163A69}.av-show:focus-visible{outline:3px solid #F6C96A;outline-offset:3px}
+  .av-show svg{width:11px;height:11px;fill:currentColor}
   .av-kick{align-self:stretch;max-width:880px;margin:0 auto;width:100%;font:600 12px/1.3 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#5A4F47}
   .av-kick b{color:#1A1614}
   .av-frame{border:0;width:100%;height:100%;display:block;background:#fff}
@@ -100,6 +108,31 @@
     main.querySelector('[data-av-back2]').onclick = goBack;
   }
 
+  // the Show me buttons of one page. A question's number is small type at the left edge of its box: in the left column, or beside
+  // the last one in the right column. Numbers run on through the paper, so each page looks for the next one. Checked on all 1,527
+  // papers (lessons/_kit/tests/paper_showme_test.js): every question found, never two places for one number.
+  async function showButtons(pg, v0, page, n) {
+    const T = (await pg.getTextContent()).items, X = i => i.transform[4], Y = i => i.transform[5], found = [];
+    const nums = T.filter(i => /^\d{1,3}$/.test(i.str.trim()) && i.transform[0] >= 9 && i.transform[0] <= 13.5);
+    for (let last = null; ;) {
+      const h = nums.filter(i => +i.str.trim() === n && (X(i) > 40 && X(i) < 48 ? !last || Y(i) < Y(last) - 20
+        : last && X(last) < 48 && X(i) > 281 && X(i) < 327 && Math.abs(Y(i) - Y(last)) < 22)).sort((a, b) => X(a) - X(b));
+      if (!h.length) break;
+      last = h[0]; found.push({ n: n++, x: X(last), y: Y(last), right: X(last) > 100 });
+    }
+    found.forEach((f, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'av-show'; b.dataset.avShow = f.n;
+      const half = found[i + 1] && found[i + 1].right, edge = half ? found[i + 1].x - 26 : v0.width - 40;
+      b.style.left = (edge / v0.width * 100) + '%'; b.style.top = ((v0.height - f.y - 23) / v0.height * 100) + '%';
+      b.title = 'Show me: question ' + f.n + ' step by step, with pictures and tools'; b.setAttribute('aria-label', 'Show me question ' + f.n);
+      b.innerHTML = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Show me';
+      b.onclick = () => { openQ = f.n; show(mode === 'key' ? 'keyboard' : 'board'); };
+      page.appendChild(b);
+    });
+    return n;
+  }
+  let openQ = +Q.get('q') || 0;   // the question the board opens at, its steps showing
+
   let job = 0;
   async function showPdf(rel) {
     const my = ++job;
@@ -110,13 +143,16 @@
       pdfjsLib.GlobalWorkerOptions.workerSrc = new URL('../player/vendor/pdf.worker.min.js', HERE).href;
       const pdf = await pdfjsLib.getDocument(site(rel)).promise;
       const W = Math.min(880, box.clientWidth - 40), dpr = Math.min(2, window.devicePixelRatio || 1);
+      let nextQ = 1;
       for (let i = 1; i <= pdf.numPages; i++) {
         if (my !== job) return;
         const pg = await pdf.getPage(i), v0 = pg.getViewport({ scale: 1 }), s = W / v0.width, v = pg.getViewport({ scale: s * dpr });
         const c = document.createElement('canvas'); c.width = Math.round(v.width); c.height = Math.round(v.height);
-        c.style.width = Math.round(v.width / dpr) + 'px'; c.setAttribute('aria-label', 'Page ' + i + ' of ' + pdf.numPages); c.dataset.avPage = i;
-        box.appendChild(c);
+        c.style.width = Math.round(v.width / dpr) + 'px';
+        const page = document.createElement('div'); page.className = 'av-pg'; c.setAttribute('aria-label', 'Page ' + i + ' of ' + pdf.numPages); c.dataset.avPage = i;
+        page.appendChild(c); box.appendChild(page);
         await pg.render({ canvasContext: c.getContext('2d'), viewport: v }).promise;
+        if (has[mode === 'key' ? 'keyboard' : 'board']) try { nextQ = await showButtons(pg, v0, page, nextQ); } catch (e) { }
       }
       box.dataset.avPages = pdf.numPages;
     } catch (e) {
@@ -125,7 +161,8 @@
   }
   function showBoard(rel) {
     ++job;
-    main.innerHTML = `<iframe class="av-frame" data-av-view="board" title="${esc(KICK[mode])}" allow="fullscreen" allowfullscreen src="${esc(ROOT + 'lessons/paper/?pdf=' + encodeURIComponent(rel).replace(/%2F/g, '/') + pass)}"></iframe>`;
+    const at = '&help=ask' + (openQ ? '&q=' + openQ + '&show=1' : ''); openQ = 0;
+    main.innerHTML = `<iframe class="av-frame" data-av-view="board" title="${esc(KICK[mode])}" allow="fullscreen" allowfullscreen src="${esc(ROOT + 'lessons/paper/?pdf=' + encodeURIComponent(rel).replace(/%2F/g, '/') + at + pass)}"></iframe>`;
     const f = main.firstChild;
     // the paper player's own Back is hidden: Back is in this bar (and goes to the page the teacher came from)
     f.addEventListener('load', () => {
@@ -141,7 +178,7 @@
     if (!has[m]) m = 'paper';
     mode = m;
     document.querySelectorAll('.av-sw [data-m]').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'));
-    const u = new URL(location.href); u.searchParams.set('mode', m); u.searchParams.delete('print'); history.replaceState(history.state, '', u.href);
+    const u = new URL(location.href); u.searchParams.set('mode', m); u.searchParams.delete('print'); u.searchParams.delete('q'); history.replaceState(history.state, '', u.href);
     if (m === 'paper') showPdf(paper); else if (m === 'key') showPdf(key); else if (m === 'board') showBoard(paper); else showBoard(key);
   }
   document.querySelector('.av-sw').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b && !b.disabled && b.dataset.m !== mode) show(b.dataset.m); });

@@ -7989,7 +7989,151 @@
 "answer": "24 × 15 = 360.",
 "goal": "We find: 24 × 15.",
 "pic": {
-"make": null,
+"make": [
+[
+"Lay out 1 row of 24: 2 rods and 4 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+2,
+4,
+{
+"lab": "24"
+}
+]
+]
+}
+],
+[
+"Make 5 rows of 24. How many is that?",
+{
+"cells": [
+[
+"?",
+"?"
+]
+],
+"h": [
+5
+],
+"hl": [
+"5"
+],
+"k": "area",
+"w": [
+20,
+4
+],
+"wl": [
+"20",
+"4"
+]
+}
+],
+[
+"5 rows of 20 is 100. 5 rows of 4 is 20.",
+{
+"cells": [
+[
+"100",
+"20"
+]
+],
+"h": [
+5
+],
+"hl": [
+"5"
+],
+"k": "area",
+"w": [
+20,
+4
+],
+"wl": [
+"20",
+"4"
+]
+}
+],
+[
+"Put 10 more rows of 24 on top. How many is that?",
+{
+"cells": [
+[
+"?",
+"?"
+],
+[
+"100",
+"20"
+]
+],
+"h": [
+10,
+5
+],
+"hi": [
+[
+0,
+0
+],
+[
+0,
+1
+]
+],
+"hl": [
+"10",
+"5"
+],
+"k": "area",
+"w": [
+20,
+4
+],
+"wl": [
+"20",
+"4"
+]
+}
+],
+[
+"10 rows of 20 is 200. 10 rows of 4 is 40. Now you have 15 rows of 24.",
+{
+"cells": [
+[
+"200",
+"40"
+],
+[
+"100",
+"20"
+]
+],
+"h": [
+10,
+5
+],
+"hl": [
+"10",
+"5"
+],
+"k": "area",
+"w": [
+20,
+4
+],
+"wl": [
+"20",
+"4"
+]
+}
+]
+],
 "see": [
 [
 "Look at the grid. 15 is 10 and 5. The first row is 24 × 5. The next row is 24 × 10.",
@@ -31344,6 +31488,43 @@
 "answer": "There are 24 cubes.",
 "goal": "We find: how many cubes are in the prism.",
 "pic": {
+"make": [
+[
+"Make 1 row of 4 cubes.",
+{
+"as": "cube",
+"c": 4,
+"k": "arr",
+"r": 1
+}
+],
+[
+"Put 1 more row next to it. This is 1 layer: 2 rows of 4.",
+{
+"cubes": true,
+"fill": 1,
+"h": 1,
+"k": "box",
+"l": 4,
+"w": 2
+}
+],
+[
+"Build 3 layers the same. Put them on top of each other.",
+{
+"cubes": true,
+"fill": 3,
+"h": 3,
+"k": "box",
+"l": 4,
+"w": 2
+}
+],
+[
+"Count the cubes in 1 layer. Then count on for each layer.",
+"="
+]
+],
 "see": [
 [
 "The prism is taken apart into layers. How many layers are there?",
@@ -40775,7 +40956,151 @@ null,
 "answer": "32 × 14 = 448.",
 "goal": "We find: 32 × 14.",
 "pic": {
-"make": null,
+"make": [
+[
+"Lay out 1 row of 32: 3 rods and 2 cubes.",
+{
+"k": "gk",
+"p": [
+[
+"b10",
+0,
+3,
+2,
+{
+"lab": "32"
+}
+]
+]
+}
+],
+[
+"Make 4 rows of 32. How many is that?",
+{
+"cells": [
+[
+"?",
+"?"
+]
+],
+"h": [
+4
+],
+"hl": [
+"4"
+],
+"k": "area",
+"w": [
+30,
+2
+],
+"wl": [
+"30",
+"2"
+]
+}
+],
+[
+"4 rows of 30 is 120. 4 rows of 2 is 8.",
+{
+"cells": [
+[
+"120",
+"8"
+]
+],
+"h": [
+4
+],
+"hl": [
+"4"
+],
+"k": "area",
+"w": [
+30,
+2
+],
+"wl": [
+"30",
+"2"
+]
+}
+],
+[
+"Put 10 more rows of 32 on top. How many is that?",
+{
+"cells": [
+[
+"?",
+"?"
+],
+[
+"120",
+"8"
+]
+],
+"h": [
+10,
+4
+],
+"hi": [
+[
+0,
+0
+],
+[
+0,
+1
+]
+],
+"hl": [
+"10",
+"4"
+],
+"k": "area",
+"w": [
+30,
+2
+],
+"wl": [
+"30",
+"2"
+]
+}
+],
+[
+"10 rows of 30 is 300. 10 rows of 2 is 20. Now you have 14 rows of 32.",
+{
+"cells": [
+[
+"300",
+"20"
+],
+[
+"120",
+"8"
+]
+],
+"h": [
+10,
+4
+],
+"hl": [
+"10",
+"4"
+],
+"k": "area",
+"w": [
+30,
+2
+],
+"wl": [
+"30",
+"2"
+]
+}
+]
+],
 "see": [
 [
 "Look at the grid. 14 is 10 and 4. The first row is 32 × 4. The next row is 32 × 10.",
@@ -41996,7 +42321,113 @@ null,
 "answer": "82.4 ÷ 10² = 0.824.",
 "goal": "We find: 82.4 ÷ 10².",
 "pic": {
-"make": null,
+"make": [
+[
+"Put 82.4 on a place value chart with digit cards.",
+{
+"k": "gk",
+"p": [
+[
+"pv",
+[
+"Tens",
+"Ones",
+"Tenths",
+"Hundredths",
+"Thousandths"
+],
+[
+[
+"8",
+"2",
+"4",
+"",
+""
+]
+]
+]
+]
+}
+],
+[
+"10² is 10 × 10. So we divide by 10 two times. How many places does each card move?",
+{
+"k": "eq",
+"rows": [
+"10² = 10 × 10",
+"÷ 10, then ÷ 10"
+]
+}
+],
+[
+"Divide by 10 the first time. Move each card 1 place right.",
+{
+"k": "gk",
+"p": [
+[
+"pv",
+[
+"Tens",
+"Ones",
+"Tenths",
+"Hundredths",
+"Thousandths"
+],
+[
+[
+"8",
+"2",
+"4",
+"",
+""
+],
+[
+"",
+"8",
+"2",
+"4",
+""
+]
+]
+]
+]
+}
+],
+[
+"Divide by 10 again. Move each card 1 more place right.",
+{
+"k": "gk",
+"p": [
+[
+"pv",
+[
+"Tens",
+"Ones",
+"Tenths",
+"Hundredths",
+"Thousandths"
+],
+[
+[
+"",
+"8",
+"2",
+"4",
+""
+],
+[
+"",
+"",
+"8",
+"2",
+"4"
+]
+]
+]
+]
+}
+]
+],
 "see": [
 [
 "Look at the chart. 82.4 is in the top row. 10² is 100. Each arrow goes 2 places right.",
@@ -42412,6 +42843,43 @@ null,
 "answer": "There are 16 cubes.",
 "goal": "We find: how many cubes are in the prism.",
 "pic": {
+"make": [
+[
+"Make 1 row of 4 cubes.",
+{
+"as": "cube",
+"c": 4,
+"k": "arr",
+"r": 1
+}
+],
+[
+"Put 1 more row next to it. This is 1 layer: 2 rows of 4.",
+{
+"cubes": true,
+"fill": 1,
+"h": 1,
+"k": "box",
+"l": 4,
+"w": 2
+}
+],
+[
+"Build 2 layers the same. Put them on top of each other.",
+{
+"cubes": true,
+"fill": 2,
+"h": 2,
+"k": "box",
+"l": 4,
+"w": 2
+}
+],
+[
+"Count the cubes in 1 layer. Then count on for each layer.",
+"="
+]
+],
 "see": [
 [
 "The prism is taken apart into layers. How many layers are there?",
@@ -43376,7 +43844,113 @@ null,
 "answer": "36.5 ÷ 10² = 0.365.",
 "goal": "We find: 36.5 ÷ 10².",
 "pic": {
-"make": null,
+"make": [
+[
+"Put 36.5 on a place value chart with digit cards.",
+{
+"k": "gk",
+"p": [
+[
+"pv",
+[
+"Tens",
+"Ones",
+"Tenths",
+"Hundredths",
+"Thousandths"
+],
+[
+[
+"3",
+"6",
+"5",
+"",
+""
+]
+]
+]
+]
+}
+],
+[
+"10² is 10 × 10. So we divide by 10 two times. How many places does each card move?",
+{
+"k": "eq",
+"rows": [
+"10² = 10 × 10",
+"÷ 10, then ÷ 10"
+]
+}
+],
+[
+"Divide by 10 the first time. Move each card 1 place right.",
+{
+"k": "gk",
+"p": [
+[
+"pv",
+[
+"Tens",
+"Ones",
+"Tenths",
+"Hundredths",
+"Thousandths"
+],
+[
+[
+"3",
+"6",
+"5",
+"",
+""
+],
+[
+"",
+"3",
+"6",
+"5",
+""
+]
+]
+]
+]
+}
+],
+[
+"Divide by 10 again. Move each card 1 more place right.",
+{
+"k": "gk",
+"p": [
+[
+"pv",
+[
+"Tens",
+"Ones",
+"Tenths",
+"Hundredths",
+"Thousandths"
+],
+[
+[
+"",
+"3",
+"6",
+"5",
+""
+],
+[
+"",
+"",
+"3",
+"6",
+"5"
+]
+]
+]
+]
+}
+]
+],
 "see": [
 [
 "Look at the chart. 36.5 is in the top row. 10² is 100. Each arrow goes 2 places right.",

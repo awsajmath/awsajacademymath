@@ -122,3 +122,9 @@
 .paperplayer .bar .cpa-chip{white-space:nowrap}
 .paperplayer .bar:has(.cpa-chips)>span,.paperplayer .bar:has(.cpa-chips)>small{white-space:nowrap}
 .paperplayer .bar:has(.cpa-chips)>small{overflow:hidden;text-overflow:ellipsis;min-width:0}
+/* Show me on an assessment question (Tim, 23 Dec): until it is pressed the slide is the clean test */
+.pp-wait .cpa-chips,.pp-wait .cpa-pill,.pp-wait .ps-btn,.pp-wait .psb,.pp-wait .pm{display:none!important}
+html:has(section.pp-wait.on) #guide .g3stepsec{display:none}   /* the Guide's Steps box waits too */
+.pp-shown>.bar small{display:none}
+.pp-show{display:inline-flex;align-items:center;gap:9px;margin:0 18px;padding:7px 22px 7px 16px;border:4px solid #0D47A1;border-radius:999px;background:#fff;color:#0D47A1;font:800 28px/1.1 Archivo,Lexend,sans-serif;box-shadow:3px 3px 0 #0D47A1;cursor:pointer;white-space:nowrap}
+.pp-show:hover{background:#E8F0FB}.pp-show:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #0D47A1}.pp-show:focus-visible{outline:5px solid #F6C96A;outline-offset:3px}
