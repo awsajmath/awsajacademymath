@@ -9,7 +9,7 @@ from lessons import BOX, SBOX, choices, _gd
 from defs._cc_b4 import (pvchart, chain, counters, rect_lab, frame, finish, sheet_guide, warm_guide, side)
 
 PV = lambda d, cols=("Th", "H", "T", "O"): {"k": "pvchart", "cols": list(cols), "digits": d}
-UP = lambda r0, r1, c0, c1: (r0, r1, c0, c1, "× 10")
+UP = lambda r0, r1, c0, c1, t="× 10": (r0, r1, c0, c1, t)      # t="× ?" when the problem asks how many times
 
 
 def pad_svg(s, px=44):
@@ -52,11 +52,11 @@ L = dict(
         stem="The ___ in ___ is 10 times the ___ in ___.",
     ),
     ido=[
-        dict(prompt="Compare the 5 in 500 and the 5 in 50.", svg=pvchart([500, 50], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+        dict(prompt="Compare the 5 in 500 and the 5 in 50.", svg=pvchart([500, 50], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1, "× ?")]),
              work=frame(f'500 is {BOX} times 50.'), a="10 (500 = 10 × 50)"),
         dict(prompt="What is one tenth of 7,000?", svg=pvchart([7000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
              work=frame(f'7,000 ÷ 10 = {BOX}'), a="700"),
-        dict(prompt="What is 700 ÷ 70?", svg=pvchart([700, 70], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+        dict(prompt="What is 700 ÷ 70?", svg=pvchart([700, 70], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1, "× ?")]),
              work=frame(f'700 ÷ 70 = {BOX}'), a="10 (700 is 10 times 70)"),
     ],
     wedo=[
@@ -446,7 +446,7 @@ from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E40
 _PVB = lambda d: [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": d}, {"k": "numberline", "from": 0, "to": d, "step": d // 10, "labels": "all"},
                   {"k": "arrowcards", "n": d, "split": True}]
 # decision 7: a partly worked We Do 1 (the I Do 1 type): the value of each 4 is written; students write how many times
-add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=pvchart([400, 40], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=pvchart([400, 40], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1, "× ?")]),
                             work=frame(f'4 tens = 40. 4 hundreds = 400. 400 is {BOX} times 40.'), a="10 (400 = 10 × 40)",
                             notes="Partly worked: the value of each 4 is written. Students write how many times."),
             dict(intro="In this problem we finish the last step.", point="The 4 in 40 is 4 tens. The 4 in 400 is 4 hundreds. One place to the left, so 400 is 10 times 40.",
@@ -462,7 +462,7 @@ add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=
 for _i, (_a, _b, _d, _r0, _c0) in enumerate([(600, 60, 6, 2, 1), (8000, 800, 8, 1, 0), (70, 7, 7, 3, 2)]):
     _ta, _tb = f"{_a:,}", f"{_b:,}"
     add_problem(L, "youdo", dict(stars=1, prompt=f"Compare the {_d} in {_ta} and the {_d} in {_tb}.",
-                                 svg=pvchart([_a, _b], hot={(0, _c0), (1, _r0)}, arrows=[UP(1, 0, _r0, _c0)]), work=frame(f'{_ta} is {BOX} times {_tb}.'), a=f"10 ({_ta} = 10 × {_tb})"),
+                                 svg=pvchart([_a, _b], hot={(0, _c0), (1, _r0)}, arrows=[UP(1, 0, _r0, _c0, "× ?")]), work=frame(f'{_ta} is {BOX} times {_tb}.'), a=f"10 ({_ta} = 10 × {_tb})"),
                 dict(intro=f"In this problem we compare the {_d} in {_ta} and the {_d} in {_tb}.", point=f"★ The {_d} moved one place to the left, so {_ta} is 10 times {_tb}.",
                      steps=[f"1. Find the {_d} in {_tb}.", f"2. Find the {_d} in {_ta}: one place to the left.", "3. Write 10."],
                      tell="“How many places did the digit move? One place is 10 times.”", ell="Frame: “___ is 10 times ___.”",
