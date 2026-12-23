@@ -58,8 +58,9 @@ async function lesson(b, l) {
     for (let i = 0; i < want.length; i++) {
       if (q() !== want[i]) { bad.push(`stop ${i + 1} is ${q()}, not ${want[i]}`); break; }
       if (!LESSON.guideProblems[want[i]]) bad.push(want[i] + ': no teacher note');
-      if (want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle(); await sl(500);
-        const c = [...document.querySelectorAll('#sheet iframe.hframe')].map(f => f.contentDocument.querySelector(`[data-q="${want[i]}"] .mg-note, [data-q="${want[i]}"] [data-mg-rev]`)).find(Boolean); if (!c) bad.push(want[i] + ': Show answer writes nothing'); AwsajPlayer.answer.toggle(); }
+      if (want[i] === 'mastery-1' || want[i] === 'mastery-3') { AwsajPlayer.answer.toggle();
+        const find = () => [...document.querySelectorAll('#sheet iframe.hframe')].map(f => f.contentDocument.querySelector(`[data-q="${want[i]}"] .mg-note, [data-q="${want[i]}"] [data-mg-rev]`)).find(Boolean); let c; for (let t = 0; t < 50 && !(c = find()); t++) await sl(100); // a busy computer can need more than half a second
+        if (!c) bad.push(want[i] + ': Show answer writes nothing'); AwsajPlayer.answer.toggle(); }
       [...document.querySelectorAll('button')].find(x => x.offsetWidth && x.innerText.trim() === 'Next').click(); await sl(150);
     }
     return bad;
