@@ -19258,6 +19258,138 @@
     for (let w = 0; w <= u; w++) s += txt(LW + w * WW, y + 4, w, { size: 18, w: 600, fill: '#5F6B7A' });
     return svg(W, y + 30, s);
   }
+  /* The moving pictures of add-sub-mixed (Make it, See it, Write it). One layout for the whole problem, so nothing jumps: the whole bars stand
+     at the left, the bars with the parts at the right, every bar the same length (1 whole). Adding: both numbers, then the parts go together in
+     a new bar; a full one gets a ring. Taking away: the first number; the parts to take away on their own bar with a minus (to compare); a whole
+     is exchanged for a bar of parts; what goes is crossed out. Under the bars what the step works out, then the number sentence; its answer blue
+     on the last step only. kit: fraction strips (pieces with their names, what is taken away leaves a dashed place). */
+  const AMW_X = '#FBE3C9', AMW_XS = '#B4530A', AMW_G = '#5F6B7A';
+  const amwFr = f => new RegExp(`(?<![\\d/])(?<!\\d )${amS(f).replace(/\//g, '\\/')}(?![\\d/]| \\d+/)`);
+  function amwAt(C, all, K, o) {
+    const { a, b, D, k, p } = C, fs = [a, b], PL = asfPl(D), S = { show: [false, false], sp: [false, false], ex: false, xW: 0, xP: false, sum: false, ring: false, num: 0, more: false, ref: false, L: null, R: null, ans: false, N: {} };
+    const SS = fs.map(f => amS(f).replace(/\//g, '\\/') + '(?![\\d/]| \\d+/)'), says = (x, i) => new RegExp(`^${SS[i]} is \\d+ `).test(x), talk = /^(?:The .* gets? (?:shorter|less)|Put the 2 )/.test(all[0]);
+    const intro = i => talk ? 0 : all.findIndex((t, j) => (!o.write || j < all.length - 1) && efwSay(t).some(x => says(x, i) || new RegExp(`^(?:Draw|Make) ${SS[i]}`).test(x) || i && new RegExp(`^(?:Draw|Make) .*?(?: in orange)? and ${SS[1]}(?! equal)`).test(x))), arr = [intro(0), C.add ? intro(1) : -1]; if (arr[0] < 0 && /^Draw/.test(all[0])) arr[0] = 0; if (C.add && arr[1] < 0) arr[1] = arr[0];
+    const tk = (l, op, r, res, u) => { const f = x => { const m = amParse(x); return m && m.n ? { k: 'f', w: m.w || '', n: String(m.n), d: String(m.d) } : { k: 'n', n: x }; }; return [f(l), { k: 'o', s: op }, f(r), { k: 'o', s: '=' }, f(res)].concat(u ? [{ k: 'n', n: u }] : []); };
+    for (let j = 0; j <= K; j++) { const N = S.N = { show: [], sp: [] }; if (o.write && j === all.length - 1) { S.show = [true, true]; S.ans = true; if (C.over) S.ring = S.sum = S.more = true; if (C.brk) S.ex = true; if (!C.add) { S.xW = b.w; S.xP = !!b.n; } else if (a.n && b.n) S.sum = true; break; }
+      arr.forEach((q, i) => { if (q <= j && !S.show[i]) { S.show[i] = true; if (q === j) N.show.push(i); } });
+      const st = all[j];
+      for (const t of efwSay(st)) { const NUM = '\\d+(?: \\d+\\/\\d+|\\/\\d+)?', eqs = [...t.matchAll(new RegExp(`(${NUM}) ([+−]) (${NUM}) = (${NUM})( [a-z]+)?`, 'g'))];
+        fs.forEach((f, i) => { if ((i === 0 || C.add) && says(t, i) && S.show[i] && !N.show.includes(i)) (N.again = N.again || []).push(i); }); if (/^Now there (?:is|are)/.test(t)) N.now = true;
+        // the same-size parts
+        if (/^Make the denominators the same: (\d+)\.?$/.test(t)) { N.same = true; if (o.write) S.R = [{ k: 'n', n: 'denominator:' }, { k: 'n', n: String(D) }]; }
+        const cv = [...t.matchAll(new RegExp(`(${NUM}) = (${NUM})(?! [a-z]*ths)`, 'g'))].filter(m => /\//.test(m[1]) && /\//.test(m[2]) && !eqs.some(e => m.index >= e.index && m.index < e.index + e[0].length)), hit = [];
+        fs.forEach((f, i) => { if (!f.n || k[i] < 2 || S.sp[i]) return; const w = asfSg(f.d); if (new RegExp(`[Ss]plit each ${w}\\b|each 1/${f.d} piece|part of the ${f.n}/${f.d} strip`).test(t) || cv.some(m => { const g = amParse(m[1]); return g.n === f.n && g.d === f.d; })) { S.sp[i] = true; N.sp.push(i); if (i && !C.add) { if (!S.ref) N.ref = true; S.ref = true; } hit.push(i); } });
+        if (cv.length && o.write) S.R = cv.flatMap((m, i) => (i ? [{ k: 'n', n: '\u2003' }] : []).concat(tk(m[1], '+', '0', m[2]).filter((_, z) => z === 0 || z > 2)));
+        if (/not enough|(?:is|are) enough/.test(t) && !C.add) { if (!S.ref && b.n && !all.slice(j + 1).some(x => /^(?:Draw|Make|Shade) \d+\/\d+ (?:on|under)/.test(x))) { S.ref = true; N.ref = true; } if (!C.kit) N.cmp = true; }
+        if (/Exchange (?:1|the last) whole/.test(t) && !C.add) { S.ex = true; N.ex = true; S.L = S.R = null; }
+        if (!C.add && /^(?:Draw|Make|Shade) \d+\/\d+ (?:on|under)/.test(t)) { S.ref = true; N.ref = true; }
+        if (/^Count the shaded [a-z]+ in the/.test(t)) { if (!S.ref) N.ref = true; S.ref = true; N.refCnt = true; }
+        if (!C.add && (/[Cc]ross out|^Take away/.test(t) || /^(?:Wholes|Parts):.*−/.test(t))) { if (b.w && /\d+ whole|^Wholes:/.test(t) && !S.xW) { S.xW = b.w; N.xW = true; } const r = t.replace(/^Take away \d[^:]*:/, '').replace(/\d+ whole (?:bars?|strips?)/, ''); if (b.n && !S.xP && (/\d+ pieces? of|that many|as many|that make|^Parts:/.test(r) || /\b(?:half|halves|thirds?|[a-z]+ths?)\b/.test(r) && !/whole/.test(r))) { S.xP = true; N.xP = true; } }
+        if (!C.add && /[Cc]ount what is left|that are left|^So count/.test(t)) { if (!/that are left/.test(t)) N.cntW = true; N.cntP = true; }
+        if (C.add) { const has2 = a.n && b.n;
+          if (/whole(?:s| bars| strips) together|^Wholes: \d+ \+ \d+ = |the wholes together|Count the whole bars/.test(t) && !S.ring) { N.cntW = true; S.num = o.write ? a.w + b.w : a.w + b.w; }
+          else if (/^Wholes:.*\+|1 more whole make|^So count the wholes, with/.test(t) && S.ring) { if (/^So/.test(t)) N.cntW = true; S.more = true; N.more = true; S.num = S.num || a.w + b.w; }
+          else if (/^So count the wholes/.test(t)) N.cntW = true;
+          if (/^Keep the \d+ whole|^The \d+ wholes? stays?/.test(t)) { N.stayW = true; if (o.write && !S.L) S.L = [{ k: 'n', n: String(a.w || b.w) }, { k: 'n', n: (a.w || b.w) === 1 ? 'whole' : 'wholes' }]; }
+          if (!has2 && /^Keep the (?!\d+ whole)|stays?\.?$/.test(t) && !/wholes? stay/.test(t)) N.stayP = true;
+          if (has2 && (new RegExp(`Put the (?:shaded )?(?:${PL}|parts) together`).test(t) || /(?:pieces|parts) together|^Parts:/.test(t))) { S.sum = true; N.sum = true; }
+          if (/^So count the wholes|Count the wholes and the (?:pieces|parts)/.test(t)) N.cntP = true;
+          if (C.over && S.sum && /make 1 whole|\d+\/\d+ is 1 whole|Ring it|fill a/.test(t)) { if (!S.ring) N.ring = true; S.ring = true; } }
+        else { if (/^The (?:\d+ )?wholes? stays?|^The \d+ wholes? stay/.test(t)) N.stayW = true; else if (/^The .* stays?\.?$/.test(t)) N.stayP = true; }
+        if (!o.write) continue;
+        let m; for (const e of eqs) { const u = (e[5] || '').trim(), part = /\//.test(e[0]) || u && !/^wholes?$/.test(u) && u !== 'left' || /^Parts/.test(t); if (part) S.R = tk(e[1], e[2], e[3], e[4], u && u !== 'left' ? u : ''); else S.L = tk(e[1], e[2], e[3], e[4], u || (e[4] === '1' ? 'whole' : 'wholes')); }
+        if ((m = /(\d+) wholes? and 1 more whole make (\d+)/.exec(t))) S.L = tk(m[1], '+', '1', m[2], 'wholes');
+        if (C.add && (m = /(\d+\/\d+) is 1 whole and (\d+)\/(\d+)/.exec(t))) S.R = tk(m[1], '+', '0', `1 ${m[2]}/${m[3]}`).filter((_, z) => z === 0 || z > 2);
+        if (!C.add && (m = /(\d+) wholes?(?: and (\d+)(?: ([a-z]+)|\/(\d+)))?\.?$/.exec(t)) && !eqs.length && !/^The|^Exchange 1 whole for [^:]*$/.test(t)) { S.L = [{ k: 'n', n: m[1] }, { k: 'n', n: m[1] === '1' ? 'whole' : 'wholes' }]; if (m[2]) S.R = m[4] ? [{ k: 'f', w: '', n: m[2], d: m[4] }] : [{ k: 'n', n: m[2] }, { k: 'n', n: m[3] }]; } } }
+    return S;
+  }
+  function amwPic(C, S) {
+    const { a, b, D, k, p } = C, fs = [a, b], P = efwPad(), N = S.N, W = 660, BW = 268, XL = 14, XR = 372, kit = C.kit, wr = !!C.write, nW = C.add ? a.w + b.w : a.w, sumP = p[0] + p[1], has2 = C.add && a.n && b.n;
+    const rowA = a.n ? 0 : -1, rowB = C.add ? (b.n ? (a.n ? 1 : 0) : -1) : -1, rowS = has2 ? 2 : -1, nS = has2 ? Math.ceil(sumP / D) : 0, rowX = !C.add && C.brk ? (a.n ? 1 : 0) : -1, rowR = !C.add && b.n && C.ref ? (a.n ? 1 : 0) + (C.brk ? 1 : 0) : -1;
+    const nR = C.add ? rowS >= 0 ? rowS + nS : 1 : Math.max(rowA, rowX, rowR) + 1, rows = Math.max(nW, nR), G = rows > 4 ? 9 : 14; let BH = Math.min(42, (222 - (rows - 1) * G) / rows); if (Math.abs(BW / D - BH) < 4 || C.fine.some(d => Math.abs(BW / d - BH) < 4)) BH = Math.max(20, BH - 6); BH = Math.round(BH);
+    const GR = Math.max(G, 16), y0 = 34, YL = i => y0 + i * (BH + G), YR = i => y0 + i * (BH + GR), cw = BW / D, col = i => ASW_F[i], H0 = y0 + Math.max(nW * (BH + G) - G, nR * (BH + GR) - GR) + 10, lit = S.ans && !C.add ? EFW_A : null;
+    P.s += txt(XL + BW / 2, 14, kit ? 'whole strips' : 'wholes', { size: 20, w: 600, fill: AMW_G }) + txt(XR + BW / 2, 14, kit ? 'pieces' : 'parts', { size: 20, w: 600, fill: AMW_G });
+    const cross = (x, y, w, m) => { const s = Math.min(m || 12, w * .24); return `<path d="M${(x + s).toFixed(1)} ${y + 6}L${(x + w - s).toFixed(1)} ${y + BH - 6}M${(x + w - s).toFixed(1)} ${y + 6}L${(x + s).toFixed(1)} ${y + BH - 6}" fill="none" stroke="${AMW_XS}" stroke-width="${w < 24 ? 3 : 4}" stroke-linecap="round"/>`; };
+    const lab = (r, tks, t, c) => { const h = aswLine(tks, YR(r) + BH / 2 - 1, { cx: 328, size: BH < 34 ? 19 : 22, max: 80 }); void c; P.s += t == null ? h : fdpAt(t, h); };
+    const piece = (x, y, w, f, d, t) => P.put(t, `<rect x="${(x + 1).toFixed(2)}" y="${y}" width="${(w - 2).toFixed(2)}" height="${BH}" rx="4" fill="${f}" stroke="${INK}" stroke-width="2"/>` + (w >= 34 ? txt(x + w / 2, y + BH / 2 + 1, `1/${d}`, { size: w >= 44 ? 17 : 13, w: 600 }) : '')), gap = (x, y, w, t) => P.over(t, `<rect x="${(x + 2).toFixed(2)}" y="${y + 1}" width="${(w - 4).toFixed(2)}" height="${BH - 2}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="6 4"/>`);
+    // tours in the order of the words
+    const T = {}, tour = (key, x, y, w, h) => { const t = P.nx(); T[key] = t; P.box(t, x, y, w, h); return t; };
+    const allW = (i0, n) => [XL, YL(i0), BW, n * (BH + G) - G];
+    [0, 1].forEach(i => { if (!N.show.includes(i)) return; const f = fs[i], i0 = i ? a.w : 0; if (f.w) { if (N.show.length === 1 && f.w <= 4) for (let q = 0; q < f.w; q++) tour(`w${i0 + q}`, XL, YL(i0 + q), BW, BH); else { const t = tour(`W${i}`, ...allW(i0, f.w)); for (let q = 0; q < f.w; q++) T[`w${i0 + q}`] = t; } } if (f.n) tour(`p${i}`, XR, YR(i ? rowB : rowA), BW, BH); });
+    (N.again || []).forEach(i => { const f = fs[i], r = i ? rowB : rowA; if (f.w) tour(`aw${i}`, ...allW(i ? a.w : 0, f.w)); if (f.n) tour(`ap${i}`, XR, YR(r), cw * p[i], BH); });
+    if (N.now) { const n = a.w - S.xW - (S.ex ? 1 : 0); if (n > 0) tour('nw', ...allW(S.xW, n)); if (a.n || S.ex) tour('np', XR, YR(0), BW, (a.n && S.ex ? 2 : 1) * (BH + GR) - GR); }
+    if (N.same) [rowA, C.add ? rowB : rowR].forEach((r, i) => { if (r >= 0) tour(`same${i}`, XR, YR(r), BW, BH); });
+    if (N.cmp && rowA >= 0) tour('cmp', XR, YR(rowA), cw * p[0], BH);
+    if (rowR >= 0 && (N.ref || N.cmp) && !N.sp.includes(1)) tour('ref', XR, YR(rowR), cw * p[1], BH);
+    N.sp.forEach(i => tour(`sp${i}`, XR, YR(i ? (C.add ? rowB : rowR) : rowA), BW, BH));
+    if (N.refCnt && rowR >= 0) { const many = p[1] > 10; for (let q = 0; q < (many ? 1 : p[1]); q++) tour(`rc${q}`, XR + q * cw, YR(rowR), many ? cw * p[1] : cw, BH); }
+    if (N.ex) { tour('ex0', XL, YL(a.w - 1), BW, BH); tour('ex', XR, YR(rowX), BW, BH); }
+    if (N.xW) for (let q = 0; q < b.w; q++) tour(`xw${q}`, XL, YL(q), BW, BH);
+    // the parts that go: from the end; after an exchange first the few there were, then from the start of the new bar
+    const gone = []; if (S.xP) { if (C.brk) { for (let q = 0; q < p[0]; q++) gone.push([rowA, q]); for (let q = 0; q < p[1] - p[0]; q++) gone.push([rowX, q]); } else for (let q = 0; q < p[1]; q++) gone.push([rowA, p[0] - 1 - q]); }
+    if (N.xP) { if (gone.length > 10) { [rowA, rowX].forEach(r => { const g = gone.filter(z => z[0] === r); if (!g.length) return; const m = Math.min(...g.map(z => z[1])), t = tour(`xr${r}`, XR + m * cw, YR(r), g.length * cw, BH); g.forEach(z => { T[`x${z}`] = t; }); }); } else gone.forEach(z => tour(`x${z}`, XR + z[1] * cw, YR(z[0]), cw, BH)); }
+    if (N.stayW) { const i0 = C.add ? 0 : S.xW, n = nW - i0 - (S.ex ? 1 : 0); if (n > 0) tour('stayW', ...allW(i0, n)); }
+    if (N.stayP) { const i = a.n ? 0 : 1; tour('stayP', XR, YR(0), cw * (i ? p[1] : p[0]), BH); }
+    const leftW = []; for (let q = C.add ? 0 : S.xW; q < nW - (!C.add && S.ex ? 1 : 0); q++) leftW.push(q);
+    if (N.cntW) leftW.forEach((q, i) => tour(`cw${q}`, XL, YL(q), BW, BH, i));
+    if (N.sum) { let x = 0; [0, 1].forEach(i => { const t = P.nx(); T[`s${i}`] = t; for (let c = x; c < x + p[i];) { const r = Math.floor(c / D), e = Math.min(x + p[i], (r + 1) * D); P.box(t, XR + (c % D) * cw, YR(rowS + r), (e - c) * cw, BH); if (e < x + p[i]) break; c = e; } x += p[i]; }); }
+    if (N.ring) tour('ring', XR, YR(rowS), BW, BH); if (N.more) tour('more', XR, YR(rowS), BW, BH);
+    if (N.cntP) { const L = []; if (C.add) { const r = has2 ? rowS : 0, n = has2 ? sumP : p[0] + p[1]; for (let q = C.over ? D : 0; q < n; q++) L.push([r + Math.floor(q / D), q % D]); } else { [[rowA, a.n ? p[0] : 0], [rowX, S.ex ? D : 0]].forEach(([r, n]) => { for (let q = 0; q < n; q++) if (!gone.some(z => z[0] === r && z[1] === q)) L.push([r, q]); }); }
+      if (L.length > 10) tour('cp', XR + L[0][1] * cw, YR(L[0][0]), L.length * cw, BH); else L.forEach(z => tour(`cp${z}`, XR + z[1] * cw, YR(z[0]), cw, BH)); }
+    if (N.none) void 0;
+    // the whole bars
+    for (let q = 0; q < nW; q++) { const i = C.add && q >= a.w ? 1 : 0; if (!S.show[i]) continue; const y = YL(q), t = T[`w${q}`], ex = !C.add && S.ex && q === a.w - 1, x = !C.add && q < S.xW, xt = T[`xw${q}`], no = S.num && q < S.num && !kit;
+      if (ex) { P.s += `<rect x="${XL + 1}" y="${y}" width="${BW - 2}" height="${BH}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="8 5"/>`; continue; }
+      if (kit && x) { if (xt == null) { gap(XL, y, BW, null); continue; } }
+      P.put(t, `<rect x="${XL}" y="${y}" width="${BW}" height="${BH}" ${kit ? 'rx="4" ' : ''}fill="${lit && !x ? lit : col(i)}" stroke="${INK}" stroke-width="${kit ? 2.4 : 3.5}"/>` + (kit ? txt(XL + BW / 2, y + BH / 2 + 1, '1 whole', { size: 19, w: 600 }) : ''));
+      if (x) P.over(xt, kit ? `<rect x="${XL + 1}" y="${y}" width="${BW - 2}" height="${BH}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="8 5"/>` : `<rect x="${XL + 1.75}" y="${y + 1.75}" width="${BW - 3.5}" height="${BH - 3.5}" fill="${AMW_X}"/>` + cross(XL, y, BW, 16));
+      if (no) P.over(T[`cw${q}`], txt(XL + BW / 2, y + BH / 2 + 1, q + 1, { size: Math.min(26, BH * .72), w: 800 })); }
+    // the bars with the parts. n cells on, sp: split again
+    const parts = (r, i, n, t, sp, o) => { o = o || {}; const f = fs[i], y = YR(r), d = o.d || f.d, sub = o.d ? 1 : k[i], x0 = gone.filter(z => z[0] === r).map(z => z[1]);
+      if (kit) { const u = sp || o.d ? 1 : sub; for (let q = 0; q < n; q += u) { const xs = x0.includes(q), xt = T[`x${[r, q]}`]; if (xs && xt == null) { gap(XR + q * cw, y, cw * u, null); continue; } piece(XR + q * cw, y, cw * u, o.fill ? o.fill(q) : col(i), D / u, sp && T[`sp${i}`] != null ? T[`sp${i}`] : o.at ? o.at(q) : t); if (xs) gap(XR + q * cw, y, cw * u, xt); } return; }
+      const g = t != null ? (q => t) : o.at; efwBar(P, { x: XR, y, w: BW, h: BH, d, sub, parts: true, fine: sp, fill: q => q < n ? (o.fill ? o.fill(q) : lit && o.main ? lit : col(i)) : null, at: g });
+      x0.forEach(q => P.over(T[`x${[r, q]}`], `<rect x="${(XR + q * cw + 1.6).toFixed(2)}" y="${y + 1.75}" width="${(cw - 3.2).toFixed(2)}" height="${BH - 3.5}" fill="${AMW_X}"/>` + cross(XR + q * cw, y, cw))); };
+    const fl = (i, sp) => sp && k[i] > 1 ? { k: 'f', w: '', n: String(p[i]), d: String(D), col: EFW_E[i] } : { k: 'f', w: '', n: String(fs[i].n), d: String(fs[i].d), col: EFW_E[i] };
+    const lt = i => T[`sp${i}`] != null ? T[`sp${i}`] : T[`p${i}`];
+    if (rowA >= 0 && S.show[0]) { parts(rowA, 0, p[0], T.p0, S.sp[0], { main: true }); lab(rowA, [fl(0, S.sp[0])], lt(0)); }
+    if (rowB >= 0 && S.show[1]) { parts(rowB, 1, p[1], T.p1, S.sp[1]); lab(rowB, [fl(1, S.sp[1])], lt(1)); }
+    if (rowX >= 0 && S.ex) { parts(rowX, 0, D, T.ex, false, { d: D, main: true }); lab(rowX, [{ k: 'f', w: '', n: String(D), d: String(D), col: EFW_E[0] }], T.ex); }
+    if (rowR >= 0 && S.ref) { parts(rowR, 1, p[1], N.ref ? T.ref : null, S.sp[1]); lab(rowR, [{ k: 'o', s: '−' }, fl(1, S.sp[1])], N.ref ? lt(1) != null ? lt(1) : T.ref : lt(1)); }
+    if (rowS >= 0) for (let r = 0; r < nS; r++) { if (!S.sum) continue; const n = Math.min(D, sumP - r * D), sN = N.sum && !C.kit; void sN; parts(rowS + r, 0, n, null, false, { d: D, fill: q => col(r * D + q < p[0] ? 0 : 1), at: N.sum ? q => T[r * D + q < p[0] ? 's0' : 's1'] : null }); if (!r) lab(rowS, [{ k: 'n', n: '=' }], null); }
+    if (S.ring) P.over(T.ring, `<rect x="${XR - 7}" y="${YR(rowS) - 7}" width="${BW + 14}" height="${BH + 14}" rx="10" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="5"/>`);
+    if (S.more && S.num && !kit) P.over(T.more, `<rect x="${XR + BW / 2 - 18}" y="${YR(rowS) + 4}" width="36" height="${BH - 8}" rx="7" fill="#fff"/>` + txt(XR + BW / 2, YR(rowS) + BH / 2 + 1, a.w + b.w + 1, { size: Math.min(26, BH * .72), w: 800 }));
+    if (kit) return svg(W, H0, P.s + P.top);
+    let H = H0; if (wr) { if (S.L) P.s += aswLine(S.L, H + 30, { cx: XL + BW / 2 + 4, size: 25, max: 300 }); if (S.R) P.s += aswLine(S.R, H + 30, { cx: XR + BW / 2 - 22, size: 25, max: 316 }); H += 64; }
+    const f0 = (f, c) => f.n ? { k: 'f', w: f.w || '', n: String(f.n), d: String(f.d), col: c } : { k: 'n', n: String(f.w), col: c }, an = C.res;
+    P.s += aswLine([f0(a, EFW_E[0]), { k: 'o', s: C.add ? '+' : '−' }, f0(b, EFW_E[1]), { k: 'o', s: '=' }, S.ans ? Object.assign(f0(an, BLUE), { dcol: BLUE }) : { k: 'n', n: '?', q: '?' }], H + 40, { size: 34 });
+    return svg(W, H + 84, P.s + P.top);
+  }
+  // how much more: 2 long bars, u wholes long, from the same start; the part with no partner
+  function amwCmpAt(C, all, K, o) { const S = { sh: false, sp: false, ex: false, c: [], N: {}, ans: false }, D = C.D, at = C.at;
+    for (let j = 0; j <= K; j++) { const N = S.N = {}, t = all[j]; if (o.write && j === all.length - 1) { S.ans = S.ex = S.sp = S.sh = true; break; }
+      if (/^Draw 2/.test(t)) N.box = true; if (/^Line up|^Shade|^Make/.test(t)) { S.sh = true; N.sh = true; } if (/[Ss]plit each|Same-size|^Exchange|^Fold/.test(t)) { S.sp = true; N.sp = true; }
+      if (/no partner/.test(t)) { S.ex = true; N.ex = true; } const m = /^From (?:(\d+) )?(\d+)(?:\/(\d+))? to/.exec(t);
+      if (m) { const from = m[3] ? +(m[1] || 0) * D + +m[2] * D / +m[3] : +(m[1] || 0) + +m[2] === 0 ? 0 : +m[2] * D, first = from === at[1], e = first ? Math.ceil(at[1] / D) * D : at[0], c = []; for (let q = from; q < e;) { const g = q % D === 0 && e - q >= D ? D : 1; c.push([q, g]); q += g; } S.c = S.c.concat(c); N.c = c; }
+      if (/^So count|Count the wholes/.test(t)) { const c = []; for (let q = at[1]; q < at[0];) { const g = q % D === 0 && at[0] - q >= D ? D : 1; c.push([q, g]); q += g; } N.c = c; if (!C.kit) S.c = c; } }
+    return S; }
+  function amwCmpPic(C, S) { const P = efwPad(), N = S.N, { fs, D, k, u, at } = C, W = 660, LW = 96, BW = 540, cw = BW / u / D, BH = 52, Y = i => 16 + i * (BH + 28), WW = BW / u;
+    if (N.box) [0, 1].forEach(i => P.box(P.nx(), LW, Y(i), BW, BH)); const T = {};
+    if (N.sh) [0, 1].forEach(i => { T[i] = P.nx(); P.box(T[i], LW, Y(i), at[i] * cw, BH); }); if (N.sp) [0, 1].forEach(i => { if (k[i] > 1) P.box(P.nx(), LW, Y(i), BW, BH); }); if (N.ex) P.box(P.nx(), LW + at[1] * cw, Y(0), (at[0] - at[1]) * cw, BH);
+    [0, 1].forEach(i => { const y = Y(i), on = w => S.sh && [i, 1].some(z => at[z] > w * D && at[z] < (w + 1) * D), R = (x, w, f) => `<rect x="${x.toFixed(2)}" y="${y}" width="${w.toFixed(2)}" height="${BH}" fill="${f}"/>`; P.s += R(LW, BW, '#fff'); if (S.sh) P.put(T[i], R(LW, at[i] * cw, ASW_F[i])); if (S.ans && !i) P.s += R(LW + at[1] * cw, (at[0] - at[1]) * cw, EFW_A);
+      for (let w = 0; w < u; w++) if (on(w)) for (let q = 1; q < D; q++) if (S.sp || q % k[i] === 0) { const x = (LW + (w * D + q) * cw).toFixed(2); P.s += `<line x1="${x}" x2="${x}" y1="${y}" y2="${y + BH}" stroke="${q % k[i] ? EFW_L : INK}" stroke-width="1.8"/>`; }
+      P.s += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`; for (let q = 1; q < u; q++) P.s += `<rect x="${LW + q * WW - 2.5}" y="${Y(i) - 5}" width="5" height="${BH + 10}" fill="${INK}"/>`;
+      if (S.sh) P.put(T[i], aswLine([{ k: 'f', w: fs[i].w || '', n: String(S.sp ? fs[i].n * k[i] : fs[i].n), d: String(S.sp ? D : fs[i].d), col: EFW_E[i] }], Y(i) + BH / 2 - 1, { cx: 44, size: 23, max: 84 })); });
+    for (let q = 0; q <= u; q++) P.s += txt(LW + q * WW, Y(1) + BH + 22, q, { size: 20, w: 600, fill: AMW_G });
+    if (S.ex) P.top += `<rect x="${LW + at[1] * cw}" y="${Y(0) - 6}" width="${(at[0] - at[1]) * cw}" height="${BH + 12}" rx="6" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="5"/>`;
+    let nu = 0; const seen = N.c || []; S.c.concat(C.kit ? seen : []).forEach(([q, g], i, A) => { if (A.findIndex(z => z[0] === q) !== i) return; const t = seen.some(z => z[0] === q) ? P.nx() : null; P.box(t, LW + q * cw, Y(0), g * cw, BH); if (C.kit) return; if (g === 1) nu++; P.over(t, g === 1 ? txt(LW + (q + .5) * cw, Y(0) + BH / 2 + 1, nu, { size: Math.min(22, cw * 1.15), w: 800 }) : txt(LW + (q + g / 2) * cw, Y(0) + BH / 2 + 1, '1 whole', { size: 19, w: 700 })); });
+    const H = Y(1) + BH + 40; if (C.kit) return svg(W, H, P.s + P.top); const f0 = (f, c) => f.n ? { k: 'f', w: f.w || '', n: String(f.n), d: String(f.d), col: c } : { k: 'n', n: String(f.w), col: c };
+    P.s += aswLine([f0(fs[0], EFW_E[0]), { k: 'o', s: '−' }, f0(fs[1], EFW_E[1]), { k: 'o', s: '=' }, S.ans ? Object.assign(f0(C.res, BLUE), { dcol: BLUE }) : { k: 'n', n: '?', q: '?' }], H + 40, { size: 34 }); return svg(W, H + 84, P.s + P.top); }
+  // the steps of Make it and See it get their pictures, and Write it draws every written step
+  function amwDress(r, C, kit) { const cmp = /^compare/.test(r.kind), At = cmp ? amwCmpAt : amwAt, Pic = cmp ? amwCmpPic : amwPic, res = (() => { const v = C.a.w * C.D + C.p[0] + (C.add ? 1 : -1) * (C.b.w * C.D + C.p[1]); return { w: Math.floor(v / C.D), n: v % C.D, d: C.D }; })();
+    const deck = (L, o) => { const all = L.map(x => aswFlat(x.text)), c = Object.assign({ res, fine: [C.a, C.b].filter(f => f.n).map(f => f.d) }, C, o); c.ref = all.some((_, j) => At === amwAt && At(Object.assign({}, c), all, j, {}).ref); L.forEach((x, k) => { if (/^(?:Read|Circle)\b/.test(x.text)) return; x.pic = () => Pic(c, At(c, all, k, {})); }); };
+    if (r.make.length) deck(r.make, { kit }); deck(r.see, {});
+    let key = '', c9 = null; const write = (said, now, o) => { const all = o.all.map(aswFlat); if (all.join('|') !== key) { key = all.join('|'); c9 = Object.assign({ res, fine: [C.a, C.b].filter(f => f.n).map(f => f.d) }, C, { write: true }); const m = new RegExp(`${amS(C.a).replace(/\//g, '\\/')} [+−] ${amS(C.b).replace(/\//g, '\\/')} (?:=|is) (${AM_T})`).exec(all[all.length - 1]); if (m) { const q = amParse(m[1]); if (q && Math.abs(q.w + q.n / (q.d || 1) - res.w - res.n / res.d) < 1e-9) c9.res = q; } if (!cmp) c9.ref = all.some((_, j) => At(c9, all, j, { write: true }).ref); } return Pic(c9, At(c9, all, o.k, { write: true })); };
+    return cuMark(r, write); }
   T.push({ id: 'add-sub-mixed', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
@@ -19327,19 +19459,19 @@
     const haveT = f => kit ? [f.w ? amWS(f.w) : '', f.n ? pcsT(f) : ''].filter(Boolean).join(' and ') : [f.w ? amWS(f.w) : '', f.n ? `a paper strip folded into ${f.d} equal parts with ${f.n} shaded` : ''].filter(Boolean).join(' and ');
     const exT = idx => kit ? `Exchange ${cmdList(idx.map(i => `each 1/${fs[i].d} piece for ${k[i]} pieces of 1/${D}`))}.` : `${idx.map(i => `Fold each part of the ${fs[i].n}/${fs[i].d} strip into ${k[i]} equal parts.`).join(' ')} Now all the parts are ${pl}.`;
     const strips = (gs) => () => amPic(gs, D, { strips: kit });
-    let make, see;
+    let make, see; const dress = r => amwDress(r, { a, b, add, D, k, p: p.slice(), brk, over, fs, at: [a.w * D + p[0], b.w * D + p[1]], u: Math.ceil(val(a) - 1e-9) }, kit);   // every step draws its own picture
     if (story === 'compare') {
       const u = Math.ceil(val(a) - 1e-9);
       if (u > 5) return null;
       see = [...readC, { text: `Draw 2 bars the same length, ${u} wholes long, one under the other. Line them up at the left.` },
-        { text: `Shade ${amS(a)} in orange on the top bar and ${amS(b)} in green on the bottom bar.`, pic: () => amCmp(fs, D, k, {}) }];
-      if (split) see.push({ text: `The parts are not the same size. ${splitT}`, pic: () => amCmp(fs, D, k, { split: true }) });
-      see.push({ text: 'Find the part of the top bar with no partner below it.', pic: () => amCmp(fs, D, k, { split: true, extra: true }) });
+        { text: `Shade ${amS(a)} in orange on the top bar and ${amS(b)} in green on the bottom bar.` }];
+      if (split) see.push({ text: `The parts are not the same size. ${splitT}` });
+      see.push({ text: 'Find the part of the top bar with no partner below it.' });
       see.push({ text: `So count the wholes and the ${pl} in that part. That is the difference. Write it${unitT}.` });
       make = [{ text: `Make ${amS(a)} and ${amS(b)} in 2 rows, from the same start: ${kit ? 'whole strips, then the pieces' : `whole strips, then paper strips folded into ${cmdList(ds.map(String))} equal parts`}.` }];
       if (split) make.push({ text: exT([0, 1].filter(i => needSplit[i])) });
       make.push({ text: `Find the part of the top row with no partner. Count the wholes and the ${kit ? `1/${D} pieces` : 'parts'} in it.` });
-      return { type: 'add-sub-mixed', kind: brk ? 'compare-break' : 'compare', make, see };
+      return dress({ type: 'add-sub-mixed', kind: brk ? 'compare-break' : 'compare', make, see });
     }
     if (add) {
       const sumP = p[0] + p[1], cells = Array.from({ length: 2 * D }, (_, i) => i < p[0] ? 0 : i < sumP ? 1 : null);
@@ -19348,24 +19480,24 @@
         return [{ lab: '', bars: bs }]; };
       const whT = a.w && b.w ? 'Put the whole bars together.' : `Keep the ${amWB(a.w || b.w)}.`;
       const ptT = a.n && b.n ? `Put the shaded ${pl} together in one bar${sumP > D ? ', and go on in a new bar' : ''}.` : `Keep the shaded ${pl}.`;
-      const draws = story ? [{ text: `Draw ${amS(a)} in orange and ${amS(b)} under it in green, as whole bars and parts.`, pic: () => amPic([grp(0, false), grp(1, false)], D) }]
-        : [{ text: drawT(0, false), pic: () => amPic([grp(0, false)], D) }, { text: drawT(1, true), pic: () => amPic([grp(0, false), grp(1, false)], D) }];
+      const draws = story ? [{ text: `Draw ${amS(a)} in orange and ${amS(b)} under it in green, as whole bars and parts.` }]
+        : [{ text: drawT(0, false) }, { text: drawT(1, true) }];
       see = [...readC, ...draws];
-      if (split) see.push({ text: `${splitT} Now all the parts are ${pl}.`, pic: () => amPic([grp(0, true), grp(1, true)], D) });
-      see.push({ text: `${whT} ${ptT}`, pic: () => amPic(tog(false, split), D) });
-      if (over) see.push({ text: `A full bar of ${pl} is 1 whole. Ring it.`, pic: () => amPic(tog(true, split), D) });
+      if (split) see.push({ text: `${splitT} Now all the parts are ${pl}.` });
+      see.push({ text: `${whT} ${ptT}` });
+      if (over) see.push({ text: `A full bar of ${pl} is 1 whole. Ring it.` });
       see.push({ text: `So count the wholes${over ? ', with the ringed bar as 1 more,' : ''} and the shaded ${pl}${over ? ' that are left' : ''}. ${ansT}` });
       if (quick) {
         const mx = !a.n ? b : !b.n ? a : null, wo = mx === a ? b : a;
         const q = mx ? `Draw ${amS(mx)} and ${amWB(wo.w).replace(/^(\d+) /, '$1 more ')}. Count the whole bars. The ${asfPl(mx.d)} stay.`
           : `Draw ${amS(a)} in orange and ${amS(b)} in green as whole bars and parts${split ? ` in ${pl}` : ''}. Put the wholes together and the parts together.${over ? ` A full bar of ${pl} is 1 more whole.` : ''}`;
-        return { type: 'add-sub-mixed', kind: over ? 'add-exchange' : 'add', make: [], see: [{ text: q, pic: () => amPic(tog(over, split), D) }] };
+        return dress({ type: 'add-sub-mixed', kind: over ? 'add-exchange' : 'add', make: [], see: [{ text: q }] });
       }
       const sg = (i, sp) => ({ lab: amS(fs[i]), col: i, bars: barsOf(i, false).map(x => x.whole ? x : Object.assign({}, x, sp ? { step: 1 } : {})) });
-      make = [{ text: `Make ${amS(a)} and ${amS(b)} with ${kit ? 'fraction strips' : 'strips'}: ${haveT(a)}, then ${haveT(b)}.`, pic: strips([sg(0), sg(1)]) }];
-      if (split) make.push({ text: exT([0, 1].filter(i => needSplit[i])), pic: strips([sg(0, true), sg(1, true)]) });
-      make.push({ text: `Put the whole strips together and the ${kit ? 'pieces' : 'shaded parts'} together.${over ? (kit ? ` The pieces fill a 1 whole strip: exchange them for 1 whole strip.` : ` The parts fill a whole strip: count them as 1 more whole.`) : ''} Count the wholes and the ${kit ? 'pieces' : 'parts'}.`, pic: kit ? () => amPic(tog(over, false).map(g => Object.assign({}, g, { bars: g.bars.map(x => x.whole ? x : Object.assign({}, x, { step: 1 })) })), D, { strips: true }) : null });
-      return { type: 'add-sub-mixed', kind: over ? 'add-exchange' : 'add', make, see };
+      make = [{ text: `Make ${amS(a)} and ${amS(b)} with ${kit ? 'fraction strips' : 'strips'}: ${haveT(a)}, then ${haveT(b)}.` }];
+      if (split) make.push({ text: exT([0, 1].filter(i => needSplit[i])) });
+      make.push({ text: `Put the whole strips together and the ${kit ? 'pieces' : 'shaded parts'} together.${over ? (kit ? ` The pieces fill a 1 whole strip: exchange them for 1 whole strip.` : ` The parts fill a whole strip: count them as 1 more whole.`) : ''} Count the wholes and the ${kit ? 'pieces' : 'parts'}.` });
+      return dress({ type: 'add-sub-mixed', kind: over ? 'add-exchange' : 'add', make, see });
     }
     // take away: the first number's bars; the wholes are crossed out from the first, the parts from the end of the shading; a whole
     // is exchanged for D parts when the parts are not enough (its parts are crossed out first, from its start, as the kit does)
@@ -19380,26 +19512,26 @@
     const A3 = Object.assign({}, A2, { bars: A2.bars.map((x, j) => Object.assign({}, x, { x: xA[j] })) });
     const Bb = needSplit[1] ? { lab: bF, col: 1, bars: [{ cells: Array.from({ length: D }, (_, c) => c < p[1] ? 1 : null), step: k[1], dash: true }] } : null;
     const withB = g => Bb ? [g, Bb] : [g];
-    see = [...readC, { text: drawT(0, false), pic: () => amPic([A0], D) }];
-    if (needSplit[0]) see.push({ text: `Split each ${asfSg(a.d)} into ${k[0]} equal parts. Now ${amS(a)} is in ${pl}.`, pic: () => amPic([A1], D) });
-    if (Bb) see.push({ text: `Draw ${bF} on its own bar, in green. Split each ${asfSg(b.d)} into ${k[1]} equal parts.`, pic: () => amPic(withB(A1), D) });
-    if (brk) see.push({ text: `${p[0] ? `There are not enough shaded ${pl} to take away ${bF}.` : `There are no ${pl} to take ${bF} from.`} Exchange the last whole bar for ${D} ${pl}.`, pic: () => amPic(withB(A2), D) });
+    see = [...readC, { text: drawT(0, false) }];
+    if (needSplit[0]) see.push({ text: `Split each ${asfSg(a.d)} into ${k[0]} equal parts. Now ${amS(a)} is in ${pl}.` });
+    if (Bb) see.push({ text: `Draw ${bF} on its own bar, in green. Split each ${asfSg(b.d)} into ${k[1]} equal parts.` });
+    if (brk) see.push({ text: `${p[0] ? `There are not enough shaded ${pl} to take away ${bF}.` : `There are no ${pl} to take ${bF} from.`} Exchange the last whole bar for ${D} ${pl}.` });
     const wT = b.w ? amWB(b.w) : '';
     const xT = Bb ? `Count the shaded ${pl} in the ${bF} bar. Cross out ${wT ? `${wT} and ` : ''}that many ${pl} in ${amS(a)}.`
       : `${story ? `${act} ${amS(b)}.` : `Take away ${amS(b)}:`} ${story ? 'Cross' : 'cross'} out ${[wT, b.n ? asfNm(b.n, b.d) : ''].filter(Boolean).join(' and ')}.`;
-    see.push({ text: Bb && story ? `${act} ${amS(b)}. ${xT}` : xT, pic: () => amPic(withB(A3), D) });
+    see.push({ text: Bb && story ? `${act} ${amS(b)}. ${xT}` : xT });
     see.push({ text: `So count the wholes and the shaded ${pl} that are not crossed out. ${ansT}` });
     const kind = brk ? 'subtract-break' : 'subtract';
-    if (quick) return { type: 'add-sub-mixed', kind, make: [], see: [{ text: `${a.n ? `Draw ${amS(a)} as whole bars and parts${split ? ` in ${pl}` : ''}.` : `Draw ${amWB(a.w)}, each in ${D} equal parts.`}${brk ? ` Exchange the last whole bar for ${D} ${pl}.` : ''} Take away ${amS(b)}: cross out ${[wT, b.n ? (needSplit[1] ? `the ${pl} that make ${bF}` : asfNm(b.n, b.d)) : ''].filter(Boolean).join(' and ')}.`, pic: () => amPic([A3], D) }] };
+    if (quick) return dress({ type: 'add-sub-mixed', kind, make: [], see: [{ text: `${a.n ? `Draw ${amS(a)} as whole bars and parts${split ? ` in ${pl}` : ''}.` : `Draw ${amWB(a.w)}, each in ${D} equal parts.`}${brk ? ` Exchange the last whole bar for ${D} ${pl}.` : ''} Take away ${amS(b)}: cross out ${[wT, b.n ? (needSplit[1] ? `the ${pl} that make ${bF}` : asfNm(b.n, b.d)) : ''].filter(Boolean).join(' and ')}.` }] });
     // Make it
     const S1 = sp => ({ lab: amS(a), col: 0, bars: barsOf(0, false).map(x => x.whole ? x : Object.assign({}, x, sp ? { step: 1 } : {})) });
-    make = [{ text: `Make ${amS(a)} with ${kit ? 'fraction strips' : 'strips'}: ${haveT(a)}.`, pic: strips([S1(false)]) }];
-    if (needSplit[0]) make.push({ text: exT([0]), pic: strips([S1(true)]) });
+    make = [{ text: `Make ${amS(a)} with ${kit ? 'fraction strips' : 'strips'}: ${haveT(a)}.` }];
+    if (needSplit[0]) make.push({ text: exT([0]) });
     if (brk) make.push({ text: kit ? `There are not enough pieces. Exchange 1 whole strip for ${D} pieces of 1/${D}.` : `There are not enough parts. Exchange 1 whole strip for a paper strip folded into ${D} equal parts, all shaded.` });
     if (needSplit[1]) make.push({ text: kit ? `Make ${bF} under it with ${pcsT({ n: b.n, d: b.d })}. ${exT([1])}` : `Shade ${bF} on another paper strip. ${exT([1])}` },
       { text: `Take away ${b.w ? `${amWS(b.w)} and ` : ''}as many ${kit ? `1/${D} pieces` : `${pl}`} as the ${bF} row has. Count what is left.` });
     else make.push({ text: `Take away ${[b.w ? amWS(b.w) : '', b.n ? (kit ? pcsT(b) : `${asfNm(b.n, b.d)}`) : ''].filter(Boolean).join(' and ')}. Count what is left.` });
-    return { type: 'add-sub-mixed', kind, make, see };
+    return dress({ type: 'add-sub-mixed', kind, make, see });
   } });
 
   /* ---------------------------------------------------------------- ratio-proportion: ratio, proportion, scale and recipes (G5)
