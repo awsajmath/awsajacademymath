@@ -93,6 +93,14 @@
     }
     return null;
   }
+  // a story with 2 amounts and no sum written in it ("A jug has 2 1/5 L. Ali drinks 4/5 L."): the answer tells if they are added or taken away
+  function readStory(text, ans) {
+    const t = String(text || '').replace(/\s*\/\s*/g, '/'); if (!ans.length || /[=<>×÷+−–]| - /.test(t)) return null;
+    const N = [...t.matchAll(new RegExp('(?<![\\d/,.])' + OPND + '(?![\\d/]|[.,]\\d)', 'g'))].map(m => readN(m[1].replace(/\s+/g, ' '))).filter(Boolean);
+    if (N.length !== 2 || N.every(x => x.form === 'int')) return null;
+    const [a, b] = N, is = v => ans.some(x => near(x, v)), add = is(val(a) + val(b)), sub = is(val(a) - val(b));
+    return add === sub ? null : { a, b, op: add ? '+' : '−' };
+  }
   // "Convert 2 1/3", "Write 13/4 as a mixed number", "2 3/8 to an improper fraction": the number to convert
   function readConv(text) {
     const t = String(text || '').replace(/\s*\/\s*/g, '/');
@@ -402,7 +410,7 @@
     const okAns = v => !ans.length || ans.some(a => near(a, v));
     if (D0 < 2 || D0 > 12) return null;
     const imp = /improper/i.test(text) && !/mixed number/i.test(text.replace(/improper fractions? (to|into) (a )?mixed numbers?/i, ''));
-    const ex = readOp(text);
+    const ex = readOp(text) || readStory(text, ans);
     if (ex && !/[<>]|\b(greater|less|compare|order)\b/i.test(text)) {
       const { a, b, op } = ex;
       if (op === '×') {

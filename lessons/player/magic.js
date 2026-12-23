@@ -1430,7 +1430,9 @@
   function ansScope() {
     if (isSheet()) {
       if (pdfOnlySheet()) return null;
-      const pg = visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
+      // just after Next the sheet is still scrolling: the answers belong on the page it is going to, not the one it leaves
+      const nav = (window.AwsajPlayer || {}).nav, go = nav && nav.sheetGoing ? nav.sheetGoing() : -1;
+      const pg = (go >= 0 && document.querySelectorAll('#sheet .spage')[go]) || visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
       if (!d || !d.body) return null;
       addCss(d);
       return { kind: 'sheet', root: d.body, probs: [...d.body.querySelectorAll('[data-q]')].filter(q => !q.parentElement.closest('[data-q]')) };
