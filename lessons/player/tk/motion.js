@@ -109,6 +109,24 @@
     for (let i = 0; i < t.length; i++) { const u = +t[i].text; if (!u || all % u || all / u < 2) continue; let k = 1; while (t[i + k] && +t[i + k].text === u * (k + 1)) k++; if (k * u === all) return { u, t: t.slice(i, i + k) }; }
     return null;
   }
+  // the columns or pieces of a place value picture that the step names, in its order: [[shape], [shape] ...]
+  const PLACE_RE = /(?<!\bin )(?:\b(1) )?\b(rings|hundred thousand|ten thousand|million|thousand|hundred|ten|one)(s\b| rods?\b| flats?\b| counters\b|\b)(?! group)|\bcubes?\b|\blast 2 digits\b/gi;
+  function placesOf(svg, text) {
+    const w = String(text).replace(/\u00a0/g, ' ').replace(/\bplace value\b/gi, '').replace(/^So\b.*/i, m => /\bread\b/i.test(m) ? 'read the digits' : ''), all = q => [...svg.querySelectorAll(q)].map(e => ({ e, b: e.getBBox(), m: e.getScreenCTM(), n: e.getAttribute('data-col') || e.getAttribute('data-n'), col: e.hasAttribute('data-col') }));
+    const cols = all('[data-col]').sort((x, y) => x.b.x - y.b.x), bits = all('[data-n]'); if (!w.trim() || cols.length + bits.length < 2) return [];
+    const names = []; [...w.matchAll(PLACE_RE)].forEach(m => { const x = m[0].toLowerCase(), n = /cube/.test(x) ? 'ones' : /last 2/.test(x) ? 'last' : m[2].toLowerCase() === 'rings' ? 'rings' : m[1] || m[3] ? m[2].toLowerCase() + 's' : ''; if (n && !names.includes(n)) names.push(n); });
+    const each = /\b(each|the digits|which column)\b/i.test(w), count = /\bcount|how many\b|\bis \d+ (?:groups|steps|times)\b/i.test(w), by = /\bin 10s\b/i.test(w);
+    if (cols.length > 1) {
+      const pick = names.length ? names.map(n => n === 'last' ? cols.filter(c => /^(tens|ones)$/.test(c.n)) : cols.filter(c => c.n === n)).filter(g => g.length) : each ? cols.filter(c => !(c.e.hasAttribute('data-none') && /\b(worth|value|group)\b/i.test(w))).map(c => [c]) : [];
+      const mine = pick.length === 1 && count && names[0] !== 'last' ? bits.filter(b => b.n === pick[0][0].n) : [];
+      return mine.length > 1 ? byTen(mine, by) : pick;
+    }
+    if (!count) return [];
+    if (/\bstrips\b/i.test(w)) return bits.filter(b => b.e.hasAttribute('data-strip')).map(b => [b]);
+    const named = names.filter(n => bits.some(b => b.n === n)); if (names.length && !named.length) return [];
+    return named.length ? [].concat(...named.map(n => byTen(bits.filter(b => b.n === n), by))) : new Set(bits.map(b => b.n)).size === 1 ? bits.map(b => [b]) : [];
+  }
+  const byTen = (g, by) => by && g.length >= 20 && g.length % 10 === 0 ? Array.from({ length: g.length / 10 }, (_, i) => g.slice(i * 10, i * 10 + 10)) : g.map(b => [b]);
   // the equal parts of a bar: the same boxes side by side
   function partsOf(list, text) {
     if (!/\b(split|equal parts?|bar)\b/i.test(text)) return [];
@@ -228,7 +246,14 @@
       const still = !o.still && !pops.length && !jumps.length && !movers.length;
       const onesStep = /\badd the (?:\d+ cubes to the )?ones\b/i.test(text) && cn.length <= 20;   // "Add the ones: 5 + 3 = 8": the ones are counted, the full ten rests
       const old2 = arcs && still && /\b(count the jumps|that is \d+ jumps?|how many jumps)\b/i.test(text) ? now.filter(n => jumpOf(n, now, true)) : [];
-      if (old2.length) { const gap = Math.min(700, 8000 / old2.length); t += 300; old2.sort((x, y) => x.b.x - y.b.x).forEach((n, i) => { const c = n.e.cloneNode(false); ['class', 'id', 'marker-end'].forEach(z => c.removeAttribute(z)); c.setAttribute('class', 'mo-x'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', (+attr(n.e, 'stroke-width') || 3) * 2.6); c.style.opacity = '0'; n.e.parentNode.insertBefore(c, n.e); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += old2.length * gap; }
+      // a place value chart: the step names its columns ("Count the tens", "Read the digits from the left"), so a gold box goes
+      // round each one in turn; one column to count: round each piece in it. Pictures mark them with data-col and data-n
+      const marked = [...svg.querySelectorAll('[data-tour]')].reduce((g, e) => { (g[+e.getAttribute('data-tour')] = g[+e.getAttribute('data-tour')] || []).push({ e, b: e.getBBox(), m: e.getScreenCTM() }); return g; }, []).filter(Boolean);   // data-tour="0", "1" ...: the picture itself says what this step counts, and in which order
+      const tourP = marked.length ? (o.still ? [] : marked) : !o.still && !jumps.length && ((still && !lines.length) || /\bhow many\b.*\bnow\b|\bcount\b.*\b(now|left|each column)\b/i.test(text)) ? placesOf(svg, text) : [];
+      if (tourP.length) { const gap = Math.min(tourP.length > 7 ? 600 : 850, 12000 / tourP.length); t += 300;
+        tourP.forEach((g, i) => { const c = boxRound(g); if (g[0].col) { ['x', 'y'].forEach(k => c.setAttribute(k, +attr(c, k) + 9)); ['width', 'height'].forEach(k => c.setAttribute(k, +attr(c, k) - 18)); } svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); note('count');
+          svg.querySelectorAll(`[data-at="${i}"]`).forEach(z => done(go(z, [{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: t + i * gap + gap * .3 }))); }); t += tourP.length * gap; }   // data-at: the running total under the part
+      else if (old2.length) { const gap = Math.min(700, 8000 / old2.length); t += 300; old2.sort((x, y) => x.b.x - y.b.x).forEach((n, i) => { const c = n.e.cloneNode(false); ['class', 'id', 'marker-end'].forEach(z => c.removeAttribute(z)); c.setAttribute('class', 'mo-x'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', (+attr(n.e, 'stroke-width') || 3) * 2.6); c.style.opacity = '0'; n.e.parentNode.insertBefore(c, n.e); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += old2.length * gap; }
       else if (still && (countStep || onesStep)) { const by = +(/\bcount (?:up )?(?:in|by) (\d+)s\b/i.exec(text) || [])[1] || 0, sets = by > 1 && cn.length > by && cn.length % by === 0 ? chunks(cn, by) : null;
         const one = /\bcount (?:the \w+ (?:on|in) )?(?:1|one) (?:plate|group|bag|box|row|team|hoop)\b/i.test(text), many = /\bcount the (?:groups|plates|bags|boxes|teams|hoops|rings)\b/i.test(text);
         let steps; const round1 = sets || (many && homes.length > 1 ? homes.map(h => h.in) : null);
