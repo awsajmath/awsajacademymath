@@ -16750,6 +16750,82 @@
     s += txt(x0 - 26, r2 + 31, op, { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
     return svg(W, H, s);
   }
+  // ---- Write it: every written step's own picture, read from its words (also subtract-2-digit-exchange). Words that jump: a number line, each
+  // jump and where it lands with the step that says it; words that go by columns: the column drawing (csWrite); two sums on one card: both side by side
+  const asdSp = s => String(s).replace(/[\u00a0\u202f]/g, ' ').replace(/[\u2013-]/g, '−');
+  // the jumps the written steps say, for a + b or a − b: [{k (step), from, to}]; null when they do not lead from a to the answer in 2 or more jumps
+  function asdJumps(all, a, op, b) {
+    let at = a; const H = [], go = (k, v) => { H.push({ k, from: at, to: v }); at = v; };
+    all.slice(0, -1).forEach((t, k) => { const m = /\b(?:Jump|Count) (?:on|back) \d+(?: tens?| ones?)?: (\d+(?:, \d+)*)/.exec(t); if (m) { m[1].split(', ').forEach(v => go(k, +v)); return; }
+      for (const e of t.matchAll(/(?<!\d)(\d+) ([+−]) (\d+) = (\d+)/g)) if (+e[1] === at && at + (e[2] === '+' ? 1 : -1) * e[3] === +e[4]) go(k, +e[4]); });
+    return H.length > 1 && at === (op === '+' ? a + b : a - b) ? H : null;
+  }
+  // "23 is 2 tens and 3 ones.", "Split 7 into 3 and 4.", "46 is 40, 3 and 3.": {k, b, parts}
+  function asdSplit(all, b) { for (let k = 0; k < all.length; k++) { const m = new RegExp(`(?<!\\d)${b} (?:is|into) (\\d+(?: tens?)?)(?:, (\\d+))? and (\\d+(?: ones?)?)(?!\\d)`).exec(all[k]); if (m) return { k, b, parts: [m[1], m[2], m[3]].filter(Boolean) }; } return null; }
+  // the number line at step k: the start, the jumps up to this step, where each lands; on the last step the answer in a blue box. sp: how b is split, on top
+  function asdLineW(a, H, k, last, sp, o) {
+    // an open number line: a jump of 1 keeps room for its number, so the small jumps are a little wider than their share
+    o = o || {}; const W = 640, x0 = 58, x1 = W - 58, end = H[H.length - 1].to, dir = end > a ? 1 : -1, D = H.map(h => Math.abs(h.to - h.from)), mn = D.map(d => d === 1 ? 46 : d < 10 ? 92 : 104), tot = D.reduce((p, q) => p + q, 0);
+    let ws = D.map((d, i) => Math.max(mn[i], d / tot * (x1 - x0))), over = ws.reduce((p, q) => p + q, 0) - (x1 - x0); const give = ws.map((w, i) => w - mn[i]), gs = give.reduce((p, q) => p + q, 0) || 1; ws = ws.map((w, i) => w - over * give[i] / gs);
+    const P = [dir > 0 ? x0 : x1]; ws.forEach(w => P.push(P[P.length - 1] + dir * w)); const hg = w => 30 + Math.min(56, w * .3), TP = o.top || (sp ? 146 : 0), Y = TP + hg(Math.max(...ws)) + 56, H1 = Y + 72;
+    let s = defs + (o.body || '') + `<path d="M${x0 - 46} ${Y}H${x1 + 46}M${x0 - 46} ${Y}l10 -8M${x0 - 46} ${Y}l10 8M${x1 + 46} ${Y}l-10 -8M${x1 + 46} ${Y}l-10 8" fill="none" stroke="${INK}" stroke-width="3"/>`;
+    s += `<line x1="${P[0]}" x2="${P[0]}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="3"/>` + box(P[0] - dir * 6, Y + 42, a, RED, 30);
+    if (sp && k >= sp.k) { const n = sp.parts.length, pw = 130, gp = 30, cx = W / 2, px0 = cx - (n * pw + (n - 1) * gp) / 2, ks = [...new Set(H.map(h => h.k))];
+      s += box(cx, 28, sp.b, BLUE, 32);
+      sp.parts.forEach((p, i) => { const x = px0 + i * (pw + gp), on = !last && ks.length === n && ks[i] === k;
+        s += `<path d="M${cx} 52L${x + pw / 2} 82" fill="none" stroke="${INK}" stroke-width="2.4"/><rect x="${x}" y="82" width="${pw}" height="46" rx="6" fill="${on ? '#FFE08A' : '#fff'}" stroke="${on ? GOLD : BLUE}" stroke-width="3"/>` + txt(x + pw / 2, 106, p, { size: 28, fill: on ? '#6E4300' : BLUE }); }); }
+    H.forEach((h, i) => { if (!(h.k <= k || last)) return; const xa = P[i], xb = P[i + 1], w = ws[i], mx = (xa + xb) / 2, u = hg(w), lab = (dir > 0 ? '+' : '−') + D[i], lw = lab.length * 16 + 18, nar = w < 60, fin = last && !o.multi && i === H.length - 1;
+      s += `<path d="M${xa} ${Y - 6}Q${mx} ${Y - 6 - u * 2} ${xb} ${Y - 6}" fill="none" stroke="${GOLD}" stroke-width="${nar ? 3 : 3.8}" marker-end="url(#cpaAh)"/>`;
+      s += nar ? txt(mx, Y - 6 - u - 14, lab, { size: 22, fill: '#6E4300' }) : `<rect x="${mx - lw / 2}" y="${Y - 6 - u - 38}" width="${lw}" height="35" rx="7" fill="#FFE08A" stroke="${GOLD}" stroke-width="2"/>` + txt(mx, Y - 6 - u - 19, lab, { size: 25, fill: '#6E4300' });
+      s += `<line x1="${xb}" x2="${xb}" y1="${Y - 10}" y2="${Y + 10}" stroke="${INK}" stroke-width="2.6"/>` + (fin ? box(xb + dir * (nar ? 12 : 0), Y + 42, h.to, BLUE, 30) : txt(xb, Y + 41, h.to, { size: nar ? 25 : 30, fill: INK })); });
+    return svg(W, H1, s);
+  }
+  // more than one sum, each on its own number line: the sums on top (their answers come with their step), the line of this step's sum under them
+  function asdLinesW(E, all, k, last) {
+    const R = E.map(e => ({ s: `${e.a} ${e.op} ${e.b}`, v: e.op === '+' ? e.a + e.b : e.a - e.b, k: -1 })), n = E.length, H = [];
+    E.forEach((e, i) => { const j = all.findIndex((t, j) => j < all.length - 1 && !R.some(r => r.k === j) && asdJumps([t, ''], e.a, e.op, e.b)); if (j >= 0) { R[i].k = j; H[i] = asdJumps([all[j], ''], e.a, e.op, e.b).map(h => Object.assign(h, { k: j })); } });
+    if (R.some(r => r.k < 0)) return '';
+    const i0 = last ? n - 1 : Math.max(0, R.findIndex(r => r.k === k)), cw = 320, body = R.map((r, i) => { const x = i % 2 * cw + 6, y = 6 + Math.floor(i / 2) * 58, on = !last && r.k === k, dn = last || r.k <= k;
+      return `<rect x="${x}" y="${y}" width="${cw - 12}" height="50" rx="8" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : MUTE}" stroke-width="${on ? 3.5 : 2}"/>` + txt(x + 214, y + 26, `${r.s} =`, { size: 30, anchor: 'end' }) + (dn ? txt(x + 228, y + 26, r.v, { size: 30, w: 800, fill: last ? BLUE : INK, anchor: 'start' }) : ''); }).join('');
+    return asdLineW(E[i0].a, H[i0], k, last, null, { top: 10 + Math.ceil(n / 2) * 58, body, multi: true });
+  }
+  // the words of one sum in columns, when the card's own words only give its digits
+  function asdColWords(e) {
+    const NM = ['Ones', 'Tens', 'Hundreds', 'Thousands'], ON = ['one', 'ten', 'hundred', 'thousand'], n = Math.max(ndig(e.a), ndig(e.b)), A = dgt(e.a, n), B = dgt(e.b, n), out = [];
+    for (let j = 0; j < n; j++) { if (e.op === '+') { out.push(`${NM[j]}: ${A[j]} + ${B[j]} = ${A[j] + B[j]}.`); continue; }
+      if (A[j] < B[j]) { if (!A[j + 1]) return ''; out.push(`${NM[j]}: ${A[j]} is less than ${B[j]}. Exchange 1 ${ON[j + 1]} for 10 ${ON[j]}s: ${A[j] + 10} − ${B[j]} = ${A[j] + 10 - B[j]}.`); A[j + 1]--; } else out.push(`${NM[j]}: ${A[j]} − ${B[j]} = ${A[j] - B[j]}.`); }
+    return out.join(' ');
+  }
+  // two sums on one card: both in columns side by side, each step works in its own sum
+  function asdPairW(E, all, k) {
+    const M = all.length - 1, sum = e => `${e.a} ${e.op} ${e.b}`, still = g => g.replace(/ data-(?:tour|at)="\d+"/g, '');
+    const none = !all.some((t, j) => j && j < M && E.some(e => t.includes(sum(e))));   // the steps work out the first sum only: the second one is finished on the last step
+    const P = E.map((e, q) => { const own = all.map((t, j) => j).filter(j => j && j < M && (none ? !q : all[j].includes(sum(e)))), W = csWrite(e.a, e.b, e.op === '+' ? '+' : '-'), r = e.op === '+' ? e.a + e.b : e.a - e.b, top = `Write ${e.a} over ${e.b}, ones under ones.`, so = `So ${sum(e)} = ${r}.`;
+      let S = [top, ...own.map(j => all[j]), so]; const pic = at => W(S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1 });
+      if (none ? !q && !pic(0) : !own.length) return ''; if (!pic(0)) S = [top, asdColWords(e), so];
+      const at = k === M ? S.length - 1 : own.includes(k) ? Math.min(S.length - 2, 1 + own.indexOf(k)) : own.length && own[own.length - 1] < k ? S.length - 2 : 0; let g = pic(at);
+      if (g && !own.includes(k) && k < M && at) g = g.replace(/<rect[^>]*fill="#[0-9A-Fa-f]+"[^>]*stroke-width="4"\/>/g, '');   // a finished sum: its columns no longer lit
+      return own.includes(k) ? g : still(g); });
+    if (P.some(g => !g)) return '';
+    const V = P.map(g => { const v = /viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"/.exec(g).slice(1).map(Number), xs = []; for (const m of g.matchAll(/<line x1="([\d.]+)" y1="262" x2="([\d.]+)" y2="262"/g)) xs.push(+m[1], +m[2]); return [Math.min(...xs) - 10, v[1], Math.max(...xs) - Math.min(...xs) + 24, v[3]]; }), H = Math.max(...V.map(v => v[3])); let x = 0;
+    const body = P.map((g, i) => { const q = `<g transform="translate(${x - V[i][0]} ${-V[i][1]})">${g.replace(/^\s*<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '')}</g>`; x += V[i][2] + 70; return q; }).join('');
+    return svg(x - 70, H, body);
+  }
+  // a first step that only says what is whole and what is part: a bar, before the numbers go into columns
+  function asdBarW(e, t) {
+    if (/\b(\d+) is the whole\. (\d+) is a part\b/.test(t)) return bmBars([{ segs: [{ w: e.b, lab: e.b, col: BLUE }, { w: e.a - e.b, lab: '?', dash: true }] }], { top: String(e.a), topCol: RED });
+    if (/^The whole is missing/.test(t)) return bmBars([{ segs: [{ w: e.a, lab: e.a, col: RED }, { w: e.b, lab: e.b, col: BLUE }] }], { top: '?', topCol: GOLD });
+    if (/^Difference means/.test(t)) return bmBars([{ segs: [{ w: e.a, lab: e.a, col: RED }] }, { segs: [{ w: e.b, lab: e.b, col: BLUE }, { w: e.a - e.b, lab: '?', dash: true }] }], {});
+    return '';
+  }
+  // the writer for a problem's sums E = [{a, op ('+' or '−'), b}]
+  function asdWrite(E) {
+    const e = E[0], col = csWrite(e.a, e.b, e.op === '+' ? '+' : '-');
+    return (said, now, z) => { const all = z.all.map(asdSp);
+      if (E.length > 1) return asdLinesW(E, all, z.k, z.last) || asdPairW(E, all, z.k);
+      const H = asdJumps(all, e.a, e.op, e.b); if (H) return asdLineW(e.a, H, z.k, z.last, asdSplit(all, e.b));
+      return !z.k && !/\bWrite \d/.test(all[0]) && asdBarW(e, all[0]) || col(said, now, z); };
+  }
   const ASD_TAG = /^(Add|Addition|Subtract|Subtraction|Add and subtract|Add in columns|Add 2-digit numbers|Subtract 2-digit numbers)$/;
   T.push({ id: 'add-sub-2-digit-no-exchange', match(t, ctx) {
     ctx = ctx || {};
@@ -16802,8 +16878,9 @@
       const act = add ? `put ${m} more ${noun(k, m)} in the ${PLC[k]}` : `take away ${m} ${noun(k, m)} from the ${PLC[k]}`;
       make.push({ text: !i ? `${add ? 'Add' : 'Take away'} ${B}. Start with the ${PLC[k]}: ${act}.` : `Then ${act}.`, pic: () => pvPic(c, add ? { blocks, add: { k, m } } : { blocks, gone: { k, m } }) });
     });
-    if (e2) make.push({ text: `Do ${e2.s} the same way.` });
+    if (e2) make.push({ text: `Do ${e2.s} the same way.`, pic: () => pvPic(dgt(e2.a, ndig(Math.max(e2.a, e2.b))), { blocks }) });
     // See it
+    const W9 = asdWrite(uniq.map(z => ({ a: z.a, op: z.op, b: z.b })));   // Write it: its own picture for every written step
     const colW = k => k >= ndig(e.a) ? `Look at the ${PLC[k]}: ${A} has no ${PLC[k]}.` : k >= lb ? `Look at the ${PLC[k]}: ${B} has no ${PLC[k]}.` : `${add ? 'Add' : 'Take away in'} the ${PLC[k]}: ${da[k]} ${op} ${db[k]}.`;
     const why = add ? 'Each column makes 9 or less, so there is no exchange.' : 'Each top digit is as big as the digit under it, so there is no exchange.';
     const then = e2 ? ` Then do ${e2.s} the same way.` : '';
@@ -16819,12 +16896,12 @@
         { text: `So ${hi2.map(colW).map((x, i) => i ? x : x[0].toLowerCase() + x.slice(1)).join(' ').replace(/\.$/, '')}. Write the answer in each column.${then}`, pic: () => asdChart(e.a, e.b, op, n, { hi: hi2, ask: true }) }];
       if (quick) {
         const order = colsUp.map(k => PLC[k]), ord = `${order.slice(0, -1).join(', ')}, then the ${order[order.length - 1]}`;
-        return { type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. ${add ? 'Add' : 'Take away in'} the ${ord}.${then}`, pic: () => asdChart(e.a, e.b, op, n, { ask: true }) }] };
+        return cuMark({ type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. ${add ? 'Add' : 'Take away in'} the ${ord}.${then}`, pic: () => asdChart(e.a, e.b, op, n, { ask: true }) }] }, W9);
       }
     }
-    if (quick) return { type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [see[see.length - 1]] };
+    if (quick) return cuMark({ type: 'add-sub-2-digit-no-exchange', kind, make: [], see: [see[see.length - 1]] }, W9);
     if (lineW && then) see[1].text += then;
-    return { type: 'add-sub-2-digit-no-exchange', kind, make, see };
+    return cuMark({ type: 'add-sub-2-digit-no-exchange', kind, make, see }, W9);
   } });
 
   /* ---------------------------------------------------------------- measure-calculation: add, subtract and multiply lengths, masses and capacities (G1-G5)
@@ -18204,23 +18281,24 @@
         const cc = cnt.slice(); make.push({ text: `Take away ${unit(k, c.m)}.`, pic: () => pvPic(cc, { blocks: useB, gone: { k, m: c.m } }) }); }
       else { const cc = cnt.slice(); make.push({ text: `${lead}Take away ${unit(k, c.m)}.`, pic: () => pvPic(cc, { blocks: useB, gone: { k, m: c.m } }) }); }
       cnt[k] -= c.m; });
-    make.push({ text: `Count what is left in each column.${then}` });
+    const left = cnt.slice(); make.push({ text: `Count what is left in each column.${then}`, pic: () => pvPic(left, { blocks: useB }) });
     if (lineW) {   // the number line way: take away the ones first, then exchange and take away the rest
       const c0 = da.slice(), r = b - u, c1 = da.slice(); c1[0] = 0; c1[1] -= 1; const c2 = c1.slice(); c2[0] = 10;
       make.splice(1, make.length - 1, { text: `Take away ${B}. Take away the ${unit(0, u)} first.`, pic: () => pvPic(c0, { blocks: useB, gone: { k: 0, m: u } }) },
         { text: `There are no ${PC[0]} left. Exchange 1 ${P1[1]} for 10 ${PC[0]}.`, pic: () => pvPic(c2, { blocks: useB, gave: [1] }) },
         { text: `Take away ${unit(0, r)} more.`, pic: () => pvPic(c2, { blocks: useB, gone: { k: 0, m: r } }) },
-        { text: `Count what is left in each column.${then}` });
+        { text: `Count what is left in each column.${then}`, pic: () => pvPic([10 - r, ...c2.slice(1)], { blocks: useB }) });
     }
     // See it
-    let see;
+    let see; const W9 = r => cuMark(r, asdWrite(uniq.map(z => ({ a: z.a, op: '−', b: z.b }))));   // Write it: its own picture for every written step
+
     if (lineW) {
       const r = b - u, show = !!(split || splitW || chain || lineCard) || !/Complete/.test(all);
       const h1 = { d: u, lab: show ? `−${u}` : '−?' }, h2 = { d: r, lab: show ? `−${r}` : '−?' };
       see = [{ text: `Draw a number line. Start at ${A}. ${show ? `Take away the ${u} ones first: jump back ${u} to the ten.` : 'Take away the ones first: jump back to the ten.'}`, pic: () => sdeHops(a, [h1], b) },
         { text: show ? `So jump back the rest of the ${b}: ${r} more. Write where you land.${then}` : `So jump back the rest of the ${b}. Write the jumps and where you land.${then}`, pic: () => sdeHops(a, [h1, h2]) }];
       if (split || splitW) see[0].text = `Draw a number line. Start at ${A}. Split ${b} into ${u} and ${r}. Jump back ${u} to the ten.`;
-      if (quick) return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Start at ${A} on a number line. Jump back ${u} to the ten first. Then jump back the rest of the ${b}. Write where you land.`, pic: () => sdeHops(a, [{ d: u, lab: `−${u}` }, { d: r, lab: `−${r}` }]) }] };
+      if (quick) return W9({ type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Start at ${A} on a number line. Jump back ${u} to the ten first. Then jump back the rest of the ${b}. Write where you land.`, pic: () => sdeHops(a, [{ d: u, lab: `−${u}` }, { d: r, lab: `−${r}` }]) }] });
     } else {
       const marks = upTo => { const mk = {}, d2 = da.slice();
         work.filter(c => c.k <= upTo).forEach(c => c.chain.forEach(i => { d2[i] -= 1; d2[i - 1] += 10; (mk[i] = mk[i] || []).push(d2[i]); (mk[i - 1] = mk[i - 1] || []).push(hide && i - 1 === 0 ? '?' : d2[i - 1]); }));
@@ -18240,10 +18318,10 @@
       see.push({ text: `So take away in each column: ${cmdList(fin)}. Write the answer in each column.${then}`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) });
       if (quick) { const c0 = exs[0], none = []; for (let z = c0.k + 1; z < c0.chain[0]; z++) none.push(PLC[z]);
         const s0 = `In the ${PLC[c0.k]}, ${c0.top} is less than ${c0.m}${none.length ? ` and there are no ${orL(none)}` : ''}, so ${c0.chain.map(i => `exchange 1 ${PL1[i]} for 10 ${PLC[i - 1]}`).join(', then ')}.`;
-        return { type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) }] };
+        return W9({ type: 'subtract-2-digit-exchange', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(a, b, n, { mk: allMk, ask: true }) }] });
       }
     }
-    return { type: 'subtract-2-digit-exchange', kind, make, see };
+    return W9({ type: 'subtract-2-digit-exchange', kind, make, see });
   } });
 
   /* ---------------------------------------------------------------- position-direction: position, direction and turns (K-G3)
