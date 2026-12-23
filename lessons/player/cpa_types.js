@@ -17376,7 +17376,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     else if (q.kind === 'words') g += txt(222, y + 1, `${q.pairs[0][0]} is`, { size: 30, anchor: 'end' }) + cell(345, 210, s.word || '?', !!s.word, 1) + txt(468, y + 1, q.pairs[0][1], { size: 30, anchor: 'start' });
     else if (q.kind === 'story') g += (s.who ? txt(388, y + 1, `${s.who} has`, { size: 30, anchor: 'end' }) + cell(470, 130, s.word || '?', !!s.word, 1) : cell(400, 150, s.word || '?', !!s.word, 1));
     else if (q.kind === 'order') { const L = q.ns.length; for (let i = 0; i < L; i++) { const x = 400 + (i - (L - 1) / 2) * 96, v = (s.put || [])[i]; g += cell(x, 70, v == null ? '' : v, s.ans != null, 0) + (v == null ? '' : at(i, x, 70)); } }
-    return svg(W, 330, g);
+    if (mx > 10 || s.track || s.tower) return svg(W, 330, g);
+    // short rows: the empty side is cut off, so the dots are bigger; the same cut on every step of a problem
+    const big = Math.max(mx, ...(q.ns || []), ...(q.pairs || []).flat().map(Number).filter(z => z <= 10)), L = (q.ns || []).length, right = Math.max(X(big - 1) + r + 16, { pick: 400 + (L - 1) * 55 + 44, sign: 400 + ((q.pairs || []).length - 1) * 125 + 100, order: 400 + (L - 1) * 48 + 44, words: 530, story: 550 }[q.kind] || 560), w = Math.min(W, Math.max(620, right - 44)), l = Math.max(0, 44 - (w - (right - 44)) / 2);
+    return svg(W, 330, g).replace(`viewBox="0 0 ${W} 330"`, `viewBox="${F(l)} 0 ${F(w)} 330"`).replace(`width="${W}"`, `width="${F(w)}"`);
   }
   // what each step's words have done so far -> one state a step
   function cmpStates(q, all) {
