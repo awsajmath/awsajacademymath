@@ -17293,6 +17293,190 @@
     if (line != null) { const xx = LW + line * BW; s += `<line x1="${xx}" x2="${xx}" y1="4" y2="${y - GAP + 8}" stroke="${GOLD}" stroke-width="4" stroke-dasharray="9 5"/>`; }
     return svg(W, y - GAP + 12, s);
   }
+  /* The moving pictures of equivalent-fractions (Make it, See it, Write it). The bars are always the same whole, so the same length; the
+     parts are equal and the shaded parts are the numerator. Every step is read a sentence at a time and the picture moves on by just that:
+     parts split (the lines draw themselves), parts shaded or counted one by one (data-tour), the number found (its own text). Under the bars
+     or number lines the fractions, ? for a number not found yet; the answer blue on the last step only. */
+  const EFW_ON = '#F6B26B', EFW_A = '#BBD3F5', EFW_E = ['#B4530A', '#3F7A2A', '#6B3F94'], EFW_Q = '#C98A00', EFW_L = '#A66A00';
+  const efwPad = () => { let n = 0; const P = { s: '', top: '', nx: () => n++, put: (t, h) => { P.s += t == null ? h : fdpAt(t, h); }, over: (t, h) => { P.top += t == null ? h : fdpAt(t, h); }, box: (t, x, y, w, h) => { if (t != null) P.top += fdpG(t, +x.toFixed(2), +y.toFixed(2), +w.toFixed(2), +h.toFixed(2)); } }; return P; };
+  const efwSay = t => aswFlat(t).split(/(?<=[.?!]) +/).filter(Boolean), efwFr = (n, d, o) => Object.assign({ k: 'f', w: '', n: String(n), d: String(d) }, o || {});
+  // one bar. r: {x, y, w, h, d, sub (small parts in each part), parts, fine (their lines show), fill (cell => color), at (cell => box), num {cell: [label, box]}}
+  function efwBar(P, r) {
+    const sub = r.sub || 1, n = r.d * sub, cw = r.w / n, X = i => +(r.x + i * cw).toFixed(2); P.s += `<rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="#fff"/>`;
+    for (let i = 0; i < n; i++) { const c = r.fill && r.fill(i); if (c) P.put(r.at ? r.at(i) : null, `<rect x="${X(i)}" y="${r.y}" width="${(cw + (i < n - 1 ? .5 : 0)).toFixed(2)}" height="${r.h}" fill="${c}"/>`); }
+    const L = (i, c, z) => `<line x1="${X(i)}" x2="${X(i)}" y1="${r.y}" y2="${r.y + r.h}" stroke="${c}" stroke-width="${z}"/>`;
+    for (let i = 1; i < n; i++) if (i % sub === 0 ? r.parts : r.fine) P.s += L(i, i % sub ? EFW_L : INK, i % sub ? (cw < 12 ? 1.4 : 2.2) : 2.8);
+    P.s += `<rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    Object.entries(r.num || {}).forEach(([i, v]) => P.over(v[1], txt(X(+i) + cw / 2, r.y + r.h / 2 + 1, v[0], { size: Math.min(24, cw * (String(v[0]).length > 1 ? .62 : .8)), w: 800 })));
+    return { X, cw };
+  }
+  // a height for the bars that never makes a part square (a square is a cube to the motion kit)
+  const efwH = (h, w, ns) => ns.some(n => Math.abs(w / n - h) < 4) ? h + 6 : h;
+  /* bars: C {a, b, ts (the other denominators), red, given}; what step K of the steps all shows */
+  function efwBarsAt(C, all, K, o) {
+    const G = /^Check/.test(all[0]) && o.write, R = C.ts.map(() => ({ split: G, shade: G, cnt: false, num: false })), S = { R, parts: G, shade: G, line: false, ans: false, N: {} }, h = C.ts.map(c => C.a * c / C.b);
+    for (let j = 0; j <= K; j++) { const N = S.N = {}; if (o.write && j === all.length - 1) { S.ans = S.line = S.parts = S.shade = true; R.forEach(r => { r.split = true; r.num = true; }); break; }
+      const un = (all[j].match(/^([A-Z][a-z]+)s (?:bar|row)|\b([a-z]+)s row/) || []).slice(1).find(Boolean), lead = /^second bar/i.test(all[j]) ? [0] : /^third bar/i.test(all[j]) ? [1] : /^fourth bar/i.test(all[j]) ? [2] : un ? C.ts.map((c, i) => ASF_N[c] && ASF_N[c][1] === un.toLowerCase() + 's' ? i : -1).filter(i => i >= 0) : null;
+      for (const t of efwSay(all[j])) { const od = [/second bar/i, /third bar/i, /fourth bar/i].findIndex(x => x.test(t)), on = od >= 0 && C.ts.length > 1 ? [od] : lead && lead.length ? lead : C.ts.map((_, i) => i);
+        if (/^(?:Draw|Check).*same length/.test(t)) N.all = true;
+        const top = /top bar into|fraction wall|^Top bar/.test(t) || /^Shade \d/.test(t) || /^It shows/.test(t); if (top) { if (!/^It/.test(t)) { S.parts = true; if (/[Ss]hade/.test(t)) { S.shade = true; N.shade = true; } } continue; }
+        if (/gold line|red line/.test(t)) { if (!S.line) S.line = true; if (/^Follow/.test(t)) N.follow = true; }
+        if (/^Shade the bottom/.test(t)) { R.forEach(r => { r.split = r.shade = true; }); N.fill = on; continue; }
+        if (/[Ss]plit each part|\d+ (?:equal )?parts|[Cc]ount/.test(t)) on.forEach(i => { if (!R[i].split) (N.split = N.split || []).push(i); R[i].split = true; });
+        if (/[Cc]ount| ÷ /.test(t)) { N.cnt = on; on.forEach(i => { R[i].cnt = true; R[i].num = !o.write || new RegExp(`\\b${h[i]}\\b`).test(t.replace(/\d+\/\d+/g, '')); }); } } }
+    return S;
+  }
+  function efwBarsPic(C, S) {
+    const P = efwPad(), nr = C.ts.length + 1, LW = 84, W = 640, BW = 536, N = S.N, BH = efwH(nr > 3 ? 44 : nr > 2 ? 50 : 58, BW, [C.b].concat(C.ts)), GAP = nr > 3 ? 18 : 24, Y = i => 14 + i * (BH + GAP), lab = (i, tk) => { P.s += aswLine([tk], Y(i) + BH / 2 - 1, { cx: 40, size: 22 }); };
+    const one = N.shade ? Array.from({ length: C.a }, () => null) : [], many = C.a > 9; if (N.all) for (let i = 0; i < nr; i++) P.box(P.nx(), LW, Y(i), BW, BH);
+    { const t0 = N.shade && many ? P.nx() : null; one.forEach((_, i) => { one[i] = many ? t0 : P.nx(); }); const cw = BW / C.b; if (many) P.box(t0, LW, Y(0), C.a * cw, BH); else one.forEach((t, i) => P.box(t, LW + i * cw, Y(0), cw, BH)); }
+    efwBar(P, { x: LW, y: Y(0), w: BW, h: BH, d: C.b, parts: S.parts, fill: i => S.shade && i < C.a ? EFW_ON : null, at: i => one[i] });
+    if (S.shade) lab(0, efwFr(C.a, C.b, { col: EFW_E[0] }));
+    C.ts.forEach((c, i) => { const r = S.R[i], h = C.a * c / C.b, y = Y(i + 1), up = c > C.b, cw = BW / c, fl = N.fill && N.fill.includes(i), ct = N.cnt && N.cnt.includes(i), T = {}, num = {};
+      if (fl || ct) for (let k = 0; k < h; k++) { T[k] = P.nx(); P.box(T[k], LW + k * cw, y, cw, BH); }
+      if (r.num) for (let k = 0; k < h; k++) num[k] = [k + 1, ct ? T[k] : null];
+      efwBar(P, { x: LW, y, w: BW, h: BH, d: up ? C.b : c, sub: up ? c / C.b : 1, parts: r.split, fine: r.split, fill: k => k < h && (S.ans || r.shade) ? (S.ans ? EFW_A : EFW_ON) : null, at: k => fl ? T[k] : null, num });
+      if (r.split) lab(i + 1, efwFr(S.ans ? h : '?', c, { col: S.ans ? BLUE : EFW_Q })); });
+    const yb = Y(nr) - GAP; if (S.line) { const x = LW + C.a / C.b * BW; P.top += `<line x1="${x}" x2="${x}" y1="4" y2="${yb + 9}" stroke="${C.red ? RED : EFW_Q}" stroke-width="5"/>`; if (N.follow) P.box(P.nx(), x - 8, 4, 16, yb + 5); }
+    const T = [efwFr(C.a, C.b, { col: EFW_E[0] })]; C.ts.forEach((c, i) => { T.push({ k: 'o', s: '=' }, efwFr(S.ans ? C.a * c / C.b : '?', c, { col: S.ans ? BLUE : EFW_Q })); });
+    P.s += aswLine(T, yb + 66, { size: 36 }); return svg(W, yb + 112, P.s + P.top);
+  }
+  /* number lines: C {lo, hi, ds: [top parts, bottom parts], it: [{w, n, d (given), li (its line), hn, hd (its partner), fl (the partner is written first)}], chk} */
+  function efwLineAt(C, all, K, o) {
+    const has = r => all.some(x => r.test(x)), Q = C.it.map(() => ({ mark: false, go: false, cnt: false, num: false })), pre = !has(/^Draw|^Top line|^Line up|^Both lines|^Count the jumps/), S = { lines: true, sp: [pre, false], Q, ans: false, N: {} }; let last = null;
+    for (let j = 0; j <= K; j++) { const N = S.N = {}; if (o.write && j === all.length - 1) { S.ans = true; S.sp = [true, true]; Q.forEach(q => { q.mark = q.go = q.num = true; }); break; }
+      const F = [...all[j].matchAll(/(?:(\d+) )?(\d+)\/(\d+)/g)].map(m => +(m[1] || 0) * m[3] + +m[2] + '/' + m[3]), me = C.it.map((x, i) => F.includes(x.w * x.d + x.n + '/' + x.d) ? i : -1).filter(i => i >= 0);
+      for (const t of efwSay(all[j])) {
+        if (/^Check/.test(t)) { S.chk = N.chk = true; continue; }
+        if (/^Draw|^Both lines|^Line up/.test(t)) N.draw = true;
+        const s0 = S.sp.slice(); if (/top line into|Top line:|on top|on one|on the top line|1 whole = /.test(t)) S.sp[0] = true; if (/bottom line into|Bottom line:|below|on the other\.|on the bottom line\.|1 whole = |^Split each [a-z]+ into/.test(t)) S.sp[1] = true;
+        if (/^Count the jumps/.test(t)) { S.sp = [true, true]; N.jumps = true; }
+        S.sp.forEach((v, i) => { if (v && !s0[i]) { N.draw = false; (N.sp = N.sp || []).push(i); N.first = !K; } });
+        if (/\bMark\b/.test(t)) { (me.length ? me : C.it.map((_, i) => i)).forEach(i => { Q[i].mark = true; (N.mark = N.mark || []).push(i); }); last = me.length ? me : last; }
+        if (/straight (?:down|up|across)/.test(t)) { S.sp = [true, true]; const g = me.length ? me : C.it.map((_, i) => i).filter(i => !Q[i].go); g.forEach(i => { if (!Q[i].mark) (N.mark = N.mark || []).push(i); Q[i].mark = Q[i].go = true; (N.go = N.go || []).push(i); }); last = g; }
+        if (/^(?:So )?[Cc]ount/.test(t) && !N.jumps) { const g = me.length ? me : !o.write ? C.it.map((_, i) => i) : last || [0]; N.cnt = g; g.forEach(i => { Q[i].cnt = true; Q[i].num = !o.write || new RegExp(`: ${C.it[i].hn}\\b`).test(t); }); } } }
+    return S;
+  }
+  function efwLinePic(C, S) {
+    const P = efwPad(), W = 640, x0 = 46, x1 = 594, Y = [86, 200], N = S.N, X = v => +(x0 + (v - C.lo) / (C.hi - C.lo) * (x1 - x0)).toFixed(2), V = f => f.w + f.n / f.d;
+    if (N.draw) [0, 1].forEach(i => P.box(P.nx(), x0 - 8, Y[i] - 14, x1 - x0 + 16, 28));
+    const T1 = [null, null]; if (N.first && N.sp) N.sp.forEach(li => { T1[li] = P.nx(); P.box(T1[li], x0 - 8, Y[li] - 14, x1 - x0 + 16, 28); });   // the first picture of a stage: its lines do not draw themselves
+    [0, 1].forEach(li => { const y = Y[li], q = C.ds[li]; P.s += `<line x1="${x0 - 12}" x2="${x1 + 12}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3.5"/>`;
+      for (let i = 0; i <= q * (C.hi - C.lo); i++) { const x = X(C.lo + i / q), big = i % q === 0; if (big || S.sp[li]) P.put(!big && T1[li] != null ? T1[li] : null, `<line x1="${x}" x2="${x}" y1="${y - (big ? 14 : 10)}" y2="${y + (big ? 14 : 10)}" stroke="${INK}" stroke-width="${big ? 3.5 : 2.4}"/>`); if (big) P.s += txt(x, li ? y + 34 : y - 32, C.lo + i / q, { size: 26 }); } });
+    const num = (li, v, d, k, t, c) => { const y = Y[li], cw = (x1 - x0) / (C.hi - C.lo) / d, x = X(v + (k - 1) / d), ty = li ? y - 25 : y + 27; return { box: [x, li ? y - 40 : y - 8, cw, 48], h: (c ? `<rect x="${x}" y="${y - 4}" width="${cw.toFixed(2)}" height="8" fill="${c}"/>` : '') + txt(x + cw / 2, ty, k, { size: Math.min(27, cw * .62), w: 800 }) }; };
+    if (N.jumps) [0, 1].forEach(li => { for (let k = 1; k <= C.ds[li]; k++) { const t = P.nx(), z = num(li, C.lo, C.ds[li], k); P.box(t, ...z.box); P.over(t, z.h); } });
+    const drawn = {};
+    C.it.forEach((f, i) => { const q = S.Q[i], x = X(V(f)), y = Y[f.li], oy = Y[1 - f.li], c = EFW_E[i], big = i ? '#93C47D' : EFW_ON, lb = (li, tk) => aswLine([tk], li ? Y[1] + 46 : Y[0] - 44, { cx: x, size: 21, max: 120 });
+      if (q.cnt || q.num) { const nw = N.cnt && N.cnt.includes(i), line = 1 - f.li; for (let k = 1; k <= (f.w ? 0 : 0) + f.hn; k++) { const t = nw ? P.nx() : null, z = num(line, f.w, f.hd, k, t, S.ans ? '#7FAEE8' : big), id = line + '|' + (f.w + k / f.hd); if (nw) P.box(t, ...z.box); if (q.num && !drawn[id]) { drawn[id] = 1; P.over(t, z.h); } } }
+      if (q.go) P.top += `<line x1="${x}" x2="${x}" y1="${y + (f.li ? -12 : 12)}" y2="${oy + (f.li ? 14 : -14)}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`;
+      if (q.mark) { const t = N.mark && N.mark.includes(i) ? P.nx() : null, h = `<circle cx="${x}" cy="${y}" r="9" fill="${c}" stroke="${INK}" stroke-width="2"/>` + lb(f.li, efwFr(f.n, f.d, { w: f.w || '', col: c, dcol: c })); P.over(t, h); if (t != null) P.box(t, x - 26, f.li ? y - 10 : y - 76, 52, 86); }
+      if (q.go) { const k = S.ans; P.top += `<circle cx="${x}" cy="${oy}" r="9" fill="#fff" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="4"/>` + lb(1 - f.li, efwFr(k ? f.hn : '?', f.hd, { w: f.w || '', col: S.ans ? BLUE : EFW_Q, dcol: S.ans ? BLUE : INK })); } });
+    let H = 280; const T = [];
+    if (C.chk) { const f = C.it[0]; efwEq(P, 320, H, .72, { g: f, h: { n: f.hn, d: f.hd }, askN: true, k: f.hd / f.d, op: '×' }, { n: S.ans || S.chk ? 2 : 0, d: 0, ar: !!S.chk, ans: S.ans, N: N.chk ? ['n', 'd'] : [] }); return svg(W, H + 176, defs + P.s + P.top); }
+    C.it.forEach((f, i) => { const k = S.ans, g = efwFr(f.n, f.d, { w: f.w || '', col: EFW_E[i], dcol: EFW_E[i] }), h = efwFr(k ? f.hn : '?', f.hd, { w: f.w || '', col: S.ans ? BLUE : EFW_Q }), e = { k: 'o', s: '=' }; if (i) T.push({ k: 'n', n: '\u2003\u2003' }); T.push(...(f.fl ? [h, e, g] : [g, e, h])); });
+    P.s += aswLine(T, H + 40, { size: 34 }); return svg(W, H + 86, defs + P.s + P.top);
+  }
+  /* the fraction, =, its partner, and an arrow from numerator to numerator and from denominator to denominator. st: {n, d: 0 nothing yet, 1 the arrow, 2 the number
+     found; ar: both arrows, lab (what the arrows say: the number, or null: not found yet), ans, N: [sides this step works on], pt (points at the empty boxes)} */
+  function efwEq(P, cx, y, z, it, st) {
+    const S = v => +(v * z).toFixed(2), fx = cx - S(108), hx = cx + S(108), Y = y + S(120), gr = { n: Y - S(36), d: Y + S(38) }, N = st.N || [], sd = {};
+    N.forEach(s => { sd[s] = P.nx(); P.box(sd[s], fx - S(34), gr[s] - S(26), hx - fx + S(68), S(50)); });
+    const g = it.g, h = it.h, cell = (x, s, v, c, t) => { if (v == null) P.s += `<rect x="${x - S(27)}" y="${gr[s] - S(24)}" width="${S(54)}" height="${S(47)}" rx="6" fill="#FFF8E1" stroke="${EFW_Q}" stroke-width="2.6"/>` + txt(x, gr[s] + 1, '?', { size: S(34), w: 800, fill: '#6E4300' }); else P.over(t, txt(x, gr[s] + 1, v, { size: S(42), w: 800, fill: c })); };
+    P.s += `<line x1="${fx - S(36)}" x2="${fx + S(36)}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3.5"/><line x1="${hx - S(36)}" x2="${hx + S(36)}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3.5"/>` + txt(cx, Y + 1, '=', { size: S(42) });
+    ['n', 'd'].forEach(s => { const ask = s === 'n' ? it.askN : it.askD, ok = !ask || st[s] === 2 || st.ans; cell(fx, s, g[s], EFW_E[0], null); cell(hx, s, ok ? h[s] : null, ask && st.ans ? BLUE : INK, ask && sd[s] != null && st[s] === 2 ? sd[s] : null); });
+    if (g.w) [[fx, EFW_E[0]], [hx, st.ans ? BLUE : INK]].forEach(([x, c], i) => { P.s += txt(x - S(62), Y + 1, g.w, { size: S(42), w: 800, fill: c }); if (st.whole) P.box(st.whole === true ? (st.whole = P.nx()) : st.whole + 0 * i, x - S(82), Y - S(28), S(40), S(56)); });
+    [['n', -1], ['d', 1]].forEach(([s, u]) => { if (!(st[s] || st.ar)) return; const a = Y + u * S(70), b = Y + u * S(104), m = Y + u * S(98); P.s += `<path d="M${fx + S(18)} ${a}L${fx + S(19)} ${a}Q${cx} ${b + u * S(16)} ${hx - S(20)} ${a}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+      const lb = it.hide && st.lab == null && !st.ans && !(st.fk && st.fk[s]) ? '?' : it.k, w = S(74); P.over(st.lt != null ? st.lt : null, `<rect x="${cx - w / 2}" y="${m - S(18)}" width="${w}" height="${S(36)}" rx="7" fill="${it.hide && st.ans ? '#E8F0FB' : '#FFE08A'}" stroke="${it.hide && st.ans ? BLUE : GOLD}" stroke-width="2"/>` + txt(cx, m + 1, `${it.op} ${lb}`, { size: S(25), w: 800, fill: it.hide && st.ans ? BLUE : '#6E4300' })); if (st.labs) P.box(P.nx(), cx - w / 2, m - S(18), w, S(36)); });
+    if (st.pt) ['n', 'd'].forEach(s => { if (s === 'n' ? it.askN : it.askD) P.box(P.nx(), hx - S(27), gr[s] - S(24), S(54), S(47)); });
+  }
+  /* arrows: C {it: [{g, h, askN, askD, k, op, hide}], bars} */
+  function efwArAt(C, all, K, o) {
+    const S = { I: C.it.map(() => ({ n: 0, d: 0, N: [], fk: {} })), size: false, ans: false, N: {} }; let cur = 0;
+    for (let j = 0; j <= K; j++) { S.N = {}; S.I.forEach(s => { s.N = []; s.pt = s.labs = false; }); if (o.write && j === all.length - 1) { S.ans = S.size = true; S.I.forEach(s => { s.n = s.d = 2; s.ar = true; s.ans = true; }); break; }
+      const t = aswFlat(all[j]), m0 = C.it.findIndex((x, i) => t.includes(`${x.g.n}/${x.g.d} =`) && (x.askN ? t.includes(`/${x.h.d}`) : t.includes(`${x.h.n}/`))); if (m0 >= 0) cur = m0;
+      const hit = (i, a, c, s) => C.it[i].g[s] === a && C.it[i].h[s] === c, set = (i, s, v) => { const q = S.I[i]; q[s] = Math.max(q[s], v); if (!q.N.includes(s)) q.N.push(s); };
+      [...t.matchAll(/(\d+) [×÷] (\d+|\?) = (\d+)/g)].forEach(m => { const a = +m[1], c = +m[3], ord = /numerator/.test(t.slice(0, m.index)) && !/denominator/.test(t.slice(0, m.index)) ? ['n', 'd'] : ['d', 'n']; for (const i of [cur].concat(C.it.map((_, k) => k).filter(k => k !== cur))) { const s = ord.find(q => hit(i, a, c, q) && S.I[i][q] < 2); if (s) { cur = i; set(i, s, m[2] === '?' ? 1 : 2); if (m[2] !== '?') S.I[i].fk[s] = true; return; } } });
+      if (!o.write || !/=/.test(t)) { const q = /Do the same to the (numerator|denominator)/.exec(t); if (q) set(cur, q[1][0], 1); [...t.matchAll(/(?:Multiply|Divide) the (numerator|denominator) \d+/g)].forEach(z => set(cur, z[1][0], 1)); }
+      if (/both arrows/.test(t) && !/^So/.test(t)) { S.I[cur].lab = 1; S.I[cur].ar = S.I[cur].labs = true; }
+      if (/the parts get|parts are (?:smaller|bigger)/.test(t)) { S.size = S.N.size = true; }
+      if (!o.write && /^So/.test(t)) S.I.forEach(s => { s.pt = true; }); }
+    return S;
+  }
+  function efwArPic(C, S) {
+    const P = efwPad(), two = C.it.length, z = two === 1 ? .86 : two === 2 ? .68 : .46, EH = 240 * z; let H = EH + 4;
+    C.it.forEach((it, i) => { const cx = 640 / two * (i + .5); efwEq(P, cx, 0, z, it, S.I[i]); if (!C.bars) return;
+      const w = two === 1 ? 560 : 640 / two - 34, x = cx - w / 2, g = it.g, h = it.h, up = h.d > g.d, BH = efwH(two === 1 ? 44 : 36, w, [g.d, h.d]), y1 = EH + 10, y2 = y1 + BH + 16, d2 = S.I[i].d === 2 || S.ans || S.size || !it.askD && S.I[i].d;
+      efwBar(P, { x, y: y1, w, h: BH, d: g.d, parts: true, fill: k => k < g.n ? EFW_ON : null }); efwBar(P, { x, y: y2, w, h: BH, d: up ? g.d : h.d, sub: up ? h.d / g.d : 1, parts: d2, fine: d2, fill: k => S.size && k < h.n ? (S.ans ? EFW_A : EFW_ON) : null });
+      if (S.N.size) { P.box(P.nx(), x, y1, w / g.d, BH); P.box(P.nx(), x, y2, w / h.d, BH); P.box(P.nx(), x, y1, w * g.n / g.d, BH); P.box(P.nx(), x, y2, w * g.n / g.d, BH); } H = y2 + BH + 8; });
+    return svg(640, H, defs + P.s + P.top);
+  }
+  /* any: more fractions of the same size, a bar for each: C {a, d, ks} */
+  function efwAnyAt(C, all, K, o) {
+    const S = { rows: [], ans: false, N: {} };
+    for (let j = 0; j <= K; j++) { S.N = {}; const t = all[j]; if (o.write && j === all.length - 1) { S.rows = C.ks.slice(); S.known = S.ans = true; break; }
+      if (/^Draw/.test(t)) { S.N.shade = true; continue; }
+      if (/^Split every/.test(t)) { S.rows = [C.ks[0]]; S.N.row = [C.ks[0]]; continue; }
+      if (/^So multiply by/.test(t)) { S.N.row = C.ks.slice(); S.rows = C.ks.slice(); S.pt = true; continue; }
+      const m = / × (\d+) = /.exec(t); if (m) { const k = +m[1]; if (C.ks.includes(k)) { S.rows.push(k); S.known = true; S.N.row = [k]; } } }
+    return S;
+  }
+  function efwAnyPic(C, S) {
+    const P = efwPad(), LW = 78, BW = 484, nr = C.ks.length + 1, BH = efwH(nr > 3 ? 44 : 52, BW, C.ks.map(k => k * C.d).concat([C.d])), GAP = 22, Y = i => 14 + i * (BH + GAP), N = S.N;
+    const t1 = N.shade ? Array.from({ length: C.a }, (_, i) => { const t = P.nx(); P.box(t, LW + i * BW / C.d, Y(0), BW / C.d, BH); return t; }) : [];
+    efwBar(P, { x: LW, y: Y(0), w: BW, h: BH, d: C.d, parts: true, fill: i => i < C.a ? EFW_ON : null, at: i => t1[i] }); P.s += aswLine([efwFr(C.a, C.d, { col: EFW_E[0] })], Y(0) + BH / 2 - 1, { cx: 38, size: 22 });
+    C.ks.forEach((k, i) => { if (!S.rows.includes(k)) return; const y = Y(i + 1), nw = N.row && N.row.includes(k) ? P.nx() : null, kn = S.known; efwBar(P, { x: LW, y, w: BW, h: BH, d: C.d, sub: k, parts: true, fine: true, fill: q => q < C.a * k ? (S.ans ? EFW_A : EFW_ON) : null }); P.box(nw, LW, y, BW, BH);
+      P.s += aswLine([kn ? efwFr(C.a * k, C.d * k, { col: S.ans ? BLUE : INK, dcol: S.ans ? BLUE : INK }) : efwFr('?', C.d * k, { q: 'f', col: EFW_Q })], y + BH / 2 - 1, { cx: 38, size: 22 }) + txt(LW + BW + 12, y + BH / 2 + 1, `× ${k}`, { size: 25, anchor: 'start', fill: '#6E4300', w: 800 }); });
+    const T = [efwFr(C.a, C.d, { col: EFW_E[0] })]; C.ks.forEach(k => { const kn = S.known && S.rows.includes(k); T.push({ k: 'o', s: '=' }, kn ? efwFr(C.a * k, C.d * k, { col: S.ans ? BLUE : INK, dcol: S.ans ? BLUE : INK }) : efwFr('?', '?', { q: 'f' })); });
+    P.s += aswLine(T, Y(nr) - GAP + 56, { size: 34 }); return svg(640, Y(nr) - GAP + 102, P.s + P.top);
+  }
+  /* simplify: C {W (whole number), a, d, g}: the bar in groups, the 2 lists of factors, the fraction divided */
+  function efwSimAt(C, all, K, o) {
+    const S = { L: [false, false], gcf: 0, grp: false, I: { n: 0, d: 0, N: [] }, ans: false, N: {} };
+    for (let j = 0; j <= K; j++) { const N = S.N = { L: [] }; S.I.N = []; S.I.pt = false; S.I.whole = null; if (o.write && j === all.length - 1) { S.ans = S.grp = S.I.ans = S.I.ar = true; S.I.n = S.I.d = 2; break; }
+      const t = aswFlat(all[j]), show = i => { if (!S.L[i]) N.L.push(i); S.L[i] = true; };
+      if (/whole number \d+ stays/.test(t)) S.I.whole = true;
+      const f = /[Ff]actors of (\d+)/.exec(t); if (f && !/common/.test(t)) show(+f[1] === C.a ? 0 : 1); if (/^(?:The whole.*?\. )?List the factors\./.test(t)) { show(0); show(1); }
+      if (/^On the bar/.test(t)) { S.grp = N.grp = true; }
+      if (/biggest/.test(t)) { show(0); show(1); S.ring = N.ring = true; S.gcf = o.write || /is \d+/.test(t) ? 1 : 0; }
+      if (/Divide the numerator/.test(t)) { S.I.n = S.I.d = 1; S.I.N = ['n', 'd']; S.grp = true; S.I.lab = S.gcf || null; }
+      [...t.matchAll(/(\d+) ÷ (\d+) = (\d+)/g)].forEach(m => { const s = +m[1] === C.a && S.I.n < 2 ? 'n' : 'd'; S.I[s] = 2; S.I.N.push(s); S.I.lab = 1; if (!S.grp) S.grp = true; });
+      if (!o.write && /^So/.test(t)) S.I.pt = true; }
+    return S;
+  }
+  function efwSimPic(C, S) {
+    const P = efwPad(), N = S.N, W = 640, x = 30, w = 580, BH = efwH(48, w, [C.d]), ng = C.d / C.g, gw = w / ng, F = [efFactors(C.a), efFactors(C.d)], com = F[0].filter(v => F[1].includes(v)); let y = 12;
+    efwBar(P, { x, y, w, h: BH, d: C.d, parts: true, fill: i => i < C.a ? (S.ans ? EFW_A : EFW_ON) : null });
+    if (S.grp) for (let i = 0; i < ng; i++) { const t = N.grp ? P.nx() : null; P.over(t, `<rect x="${(x + i * gw + 3).toFixed(2)}" y="${y - 4}" width="${(gw - 6).toFixed(2)}" height="${BH + 8}" rx="7" fill="none" stroke="${GOLD}" stroke-width="5"/>`); if (t != null) P.box(t, x + i * gw, y, gw, BH); }
+    y += BH + 18;
+    F.forEach((L, i) => { const yy = y + 20 + i * 42, st = Math.min(56, 540 / L.length); if (!S.L[i]) return; const nw = N.L.includes(i) && !N.ring, one = nw && N.L.length > 1 ? P.nx() : null; P.s += txt(76, yy, `${[C.a, C.d][i]}:`, { size: 25, anchor: 'end', w: 800 }); if (one != null) P.box(one, 30, yy - 18, 60 + L.length * st, 36);
+      L.forEach((v, k) => { const X = 108 + k * st, t = nw ? one != null ? one : P.nx() : null; P.put(t, txt(X, yy, v, { size: 25, w: 600 })); if (nw && one == null) P.box(t, X - 20, yy - 17, 40, 34); if (S.ring && com.includes(v)) P.s += `<circle cx="${X}" cy="${yy - 1}" r="19" fill="none" stroke="${EFW_Q}" stroke-width="3"/>`; }); });
+    if (N.ring) com.forEach((v, k) => { const t = P.nx(); F.forEach((L, i) => P.box(t, 108 + L.indexOf(v) * Math.min(56, 540 / L.length) - 16, y + 4 + i * 42, 32, 32)); void k; });
+    if (S.ring) { const t = 'biggest common factor:'; P.s += txt(430, y + 103, t, { size: 22, anchor: 'end', w: 600 }) + txt(454, y + 103, S.gcf ? C.g : '?', { size: 27, w: 800, fill: S.gcf ? '#6E4300' : EFW_Q }); }
+    y += 118; efwEq(P, 320, y + 2, .72, { g: { w: C.W, n: C.a, d: C.d }, h: { n: C.a / C.g, d: C.d / C.g }, askN: true, askD: true, k: C.g, op: '÷', hide: !S.gcf && !S.ans && S.I.lab == null }, S.I);
+    return svg(W, y + 178, defs + P.s + P.top);
+  }
+  // the picture of step K of the steps all; At / Pic: the pair of functions of the kind
+  const efwDo = (C, At, Pic) => ({ see: L => L.map((x, k) => Object.assign({}, x, { pic: () => Pic(Object.assign({ see: true }, C), At(C, L.map(z => aswFlat(z.text)), k, {})) })),
+    write: (said, now, o) => { const all = o.all.map(aswFlat), c = Object.assign({}, C, { red: all.some(x => /red line/.test(x)), chk: all.some(x => /^Check: \d/.test(x)) }); return Pic(c, At(c, all, o.k, { write: true })); } });
+  // strips: the pieces of n/d laid one by one, then the rows of other pieces under them
+  const efwPcs = (n, d, g) => { const k = n > 12 ? g || Math.ceil(n / 8) : 1; return aswStrips(aswB([Array.from({ length: n }, () => ({ d, col: 0 }))], (p, i) => Math.floor(i / k), true)); };
+  const efwPcs2 = (n, d, ds) => aswStrips(aswB([Array.from({ length: n }, () => ({ d, col: 0, z: 1 }))].concat(ds.map(c => Array.from({ length: n * c / d }, () => ({ d: c, col: 1 })))), (p, i) => p.z ? null : i, true));
+  // a paper strip folded into equal parts (rows [{d, sub, on}]), and factor cards
+  function efwFold(rows, S) {
+    const P = efwPad(), H = 66; let y = 12; rows.forEach((r, i) => { const w = 600, n = r.d * (r.sub || 1), nw = S.fold && (S.fold === true || S.fold.includes(i)); efwBar(P, { x: 20, y, w, h: efwH(H, w, [r.d, n]), d: r.d, sub: r.sub, parts: true, fine: !!r.sub, fill: k => k < r.on * (r.sub || 1) ? EFW_ON : null, at: S.shade ? (T => k => T[k])(Array.from({ length: r.on }, (_, k) => { const t = P.nx(); P.box(t, 20 + k * w / r.d, y, w / r.d, H); return t; })) : null });
+      if (r.grp) for (let k = 0; k < r.d / r.grp; k++) { const t = P.nx(), gw = w * r.grp / r.d; P.over(t, `<rect x="${20 + k * gw + 3}" y="${y - 4}" width="${gw - 6}" height="${H + 8}" rx="7" fill="none" stroke="${GOLD}" stroke-width="5"/>`); P.box(t, 20 + k * gw, y, gw, H); }
+      if (r.wh) for (let k = 0; k <= r.wh[1] - r.wh[0]; k++) { const X = 20 + k * w / (r.wh[1] - r.wh[0]); P.s += `<line x1="${X}" x2="${X}" y1="${y - 5}" y2="${y + H + 5}" stroke="${INK}" stroke-width="6"/>` + (i === rows.length - 1 ? txt(X, y + H + 24, r.wh[0] + k, { size: 24, anchor: k ? k === r.wh[1] - r.wh[0] ? 'end' : 'middle' : 'start' }) : ''); }
+      void nw; y += H + 26; });
+    (S.at || []).forEach((v, i) => { const X = 20 + v * 600, t = P.nx(); P.over(t, `<line x1="${X}" x2="${X}" y1="4" y2="${y - 18}" stroke="${[GOLD, '#3F7A2A'][i]}" stroke-width="6"/>`); P.box(t, X - 10, 4, 20, y - 20); });
+    (S.cnt || []).forEach(q => { for (let k = 0; k < q.n; k++) { const w = 600 / rows[q.i].d; P.box(P.nx(), 20 + (q.from + k) * w, 12 + q.i * (H + 26), w, H); } });
+    return svg(640, y + (rows[0].wh ? 14 : -10), P.s + P.top);
+  }
+  function efwCards(a, d, both) {
+    const P = efwPad(), F = [efFactors(a), efFactors(d)], com = F[0].filter(v => F[1].includes(v)); F.forEach((L, i) => { const y = 14 + i * 104, st = Math.min(70, 520 / L.length); P.s += txt(84, y + 38, `${[a, d][i]}:`, { size: 28, anchor: 'end', w: 800 });
+      L.forEach((v, k) => { const x = 104 + k * st, on = both && com.includes(v), t = both ? null : P.nx(); P.put(t, `<rect x="${x}" y="${y}" width="${st - 8}" height="74" rx="8" fill="${on ? '#FFE08A' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2.4}"/>` + txt(x + st / 2 - 4, y + 39, v, { size: 26 })); if (t != null) P.box(t, x, y, st - 8, 74); }); });
+    if (both) com.forEach(v => { const t = P.nx(); F.forEach((L, i) => { const st = Math.min(70, 520 / L.length); P.top += fdpG(t, 104 + L.indexOf(v) * st, 14 + i * 104, st - 8, 74); }); });
+    return svg(640, 206, P.s + P.top);
+  }
   T.push({ id: 'equivalent-fractions', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
@@ -17301,7 +17485,7 @@
     let w = (ctx.el ? asfWords(ctx.el) : t) || t;
     w = w.replace(/^[^\w★?\/]*★*\s*/, '').replace(/\s+([.,!?:])(?!\d)/g, '$1').replace(/\s+/g, ' ').trim();
     if (/True|False|\bYes|\bNo\b|Circle|Explain|\bsays?\b|agree|right\?|correct|mistake|wrong|Why|Which|choose|could|Colou?r|Draw|Order|greater|smaller|bigger|less than|more than|[<>×÷%]|\d\.\d|\bof \d|\bpoint\b|Count on|arrow|because|reason|What does/i.test(w.replace(/in line with which|Show the × arrows\.|at the same point/gi, ''))) return null;
-    const ret = (kind, make, see) => quick ? { type: 'equivalent-fractions', kind, make: [], see: [see[0]] } : { type: 'equivalent-fractions', kind, make, see };
+    const ret = (kind, make, see, E) => cuMark({ type: 'equivalent-fractions', kind, make: quick ? [] : make, see: E.see(quick ? [see[0]] : see) }, E.write);   // cuMark: every written step draws its own picture
     let m;
     /* ---- simplify: "Simplify 6/9.", "Write 4/10 in its simplest form.", "Simplify 6 eighths.", "Simplify 4 12/16.", "Simplify 30/42 in one step." */
     m = /^(?:(?:Use the bars\. )?Simplify (?:(\d{1,2}) )?(\d{1,3})\/(\d{1,3})(?: in one step)?|Write (?:(\d{1,2}) )?(\d{1,3})\/(\d{1,3}) in (?:its )?simplest form|Simplify (\d{1,2}) ([a-z]+)|Write (\d{1,2}) ([a-z]+) in (?:its )?simplest form)\.$/.exec(w);
@@ -17310,27 +17494,26 @@
       if (!d || (m[8] || m[10]) && ASF_N[d] && !ASF_N[d].includes(m[8] || m[10])) return null;
       const h = efGcd(a, d); if (h < 2 || a >= d || d > 100) return null;
       const s = `${a}/${d}`, wh = W0 ? `The whole number ${W0} stays the same. ` : '', fa = efFactors(a), fd = efFactors(d);
-      const bars = d <= 24 ? () => efBars([{ d, shade: a, groups: h }]) : null;
-      const make = d <= 24 ? [{ text: `${wh}Make ${s} with ${efPcs(d)} fraction strip pieces, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d, col: 1 }))]) },
-        { text: 'Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.' }]
-        : [{ text: `${wh}Write the factors of ${a} and of ${d} on cards.` }, { text: 'Find the cards that are in both sets.' }];
+      const bars = d <= 24, E = efwDo({ W: W0, a, d, g: h }, efwSimAt, efwSimPic);
+      const make = d <= 24 ? [{ text: `${wh}Make ${s} with ${efPcs(d)} fraction strip pieces, under a 1 whole strip.`, pic: () => efwPcs(a, d, h) },
+        { text: 'Find the biggest strip pieces of one size that cover the same length, with no gaps. Count them.', pic: () => efwPcs2(a, d, [d / h]) }]
+        : [{ text: `${wh}Write the factors of ${a} and of ${d} on cards.`, pic: () => efwCards(a, d) }, { text: 'Find the cards that are in both sets.', pic: () => efwCards(a, d, true) }];
       const see = [{ text: `${wh}List the factors. ${a}: ${fa.join(', ')}. ${d}: ${fd.join(', ')}.` },
-        { text: `The biggest number in both lists is ${h}. Divide the numerator and the denominator by ${h}.`, pic: () => efArrows({ w: W0, n: a, d }, { n: null, d: null }, `÷ ${h}`, `÷ ${h}`) }];
-      if (bars) see.splice(1, 0, { text: `On the bar, ${s} is shaded. Each gold group is ${h} parts.`, pic: bars });
+        { text: `The biggest number in both lists is ${h}. Divide the numerator and the denominator by ${h}.` }];
+      if (bars) see.splice(1, 0, { text: `On the bar, ${s} is shaded. Each gold group is ${h} parts.` });
       see.push({ text: W0 ? `So write ${W0} and the simplest fraction.` : 'So write the fraction in its simplest form.' });
-      if (quick) return { type: 'equivalent-fractions', kind: 'simplify', make: [], see: [{ text: `${wh}Find the biggest number that divides ${a} and ${d}. Divide the numerator and the denominator by it.`, pic: bars }] };
-      return { type: 'equivalent-fractions', kind: 'simplify', make, see };
+      return ret('simplify', make, quick ? [{ text: `${wh}Find the biggest number that divides ${a} and ${d}. Divide the numerator and the denominator by it.` }] : see, E);
     }
     /* ---- any: "Write three fractions equivalent to 4/7.", "Write one fraction equal to 4/6.", "Write 2 fractions that simplify to 2/5." */
     m = /^Write (one|a|two|three|2|3) fractions? (?:equivalent to|equal to|that simplify to) (\d{1,2})\/(\d{1,2})\.$/.exec(w);
     if (m) {
       const a = +m[2], d = +m[3], k = { one: 1, a: 1, two: 2, 2: 2, three: 3, 3: 3 }[m[1]]; if (a >= d || d > 12 || a < 1) return null;
       const s = `${a}/${d}`, many = k > 1;
-      return ret('any', [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(d)} fraction strip piece` : `${efPcs(d)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d, col: 1 }))]) },
-        { text: `Under ${a === 1 ? 'it' : 'them'}, put smaller pieces of one size that make the same length.${many ? ' Try another size too.' : ''}` }],
-        [{ text: `Draw a bar in ${d} equal parts. Shade ${a} part${a === 1 ? '' : 's'}.`, pic: () => efBars([{ d, shade: a }]) },
+      return ret('any', [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(d)} fraction strip piece` : `${efPcs(d)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => efwPcs(a, d) },
+        { text: `Under ${a === 1 ? 'it' : 'them'}, put smaller pieces of one size that make the same length.${many ? ' Try another size too.' : ''}`, pic: () => efwPcs2(a, d, many ? [2 * d, 3 * d] : [2 * d]) }],
+        [{ text: `Draw a bar in ${d} equal parts. Shade ${a} part${a === 1 ? '' : 's'}.` },
           { text: `Split every part into the same number of equal parts. The shaded length stays the same. This is the same as multiplying the numerator and the denominator by the same number.` },
-          { text: many ? `So multiply by 2, then by 3${k > 2 ? ', then by 4' : ''}. Write the fractions.` : 'So pick a number, like 2. Multiply the numerator and the denominator by it. Write the fraction.' }]);
+          { text: many ? `So multiply by 2, then by 3${k > 2 ? ', then by 4' : ''}. Write the fractions.` : 'So pick a number, like 2. Multiply the numerator and the denominator by it. Write the fraction.' }], efwDo({ a, d, ks: k > 2 ? [2, 3, 4] : k > 1 ? [2, 3] : [2] }, efwAnyAt, efwAnyPic));
     }
     /* ---- the equations */
     let rows = null, txtRows = false, mk = null, hint = '', inLine = false;
@@ -17386,31 +17569,29 @@
     const many = pairs.length > 1 || P0.t.length > 1, numW = many ? 'numerators' : 'numerator';
     if (kind === 'bars') {
       const a = g0.n, b = g0.d, ts = P0.t.map(x => x.d), s = `${a}/${b}`;
-      const top = { d: b, shade: a }, plain = ts.map(c => c > b ? { d: b } : { d: c }), done = ts.map(c => c > b ? { d: b, sub: c / b } : { d: c });
       const lay = ts.map(c => `${efPcs(c)} pieces`);
-      const make = [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(b)} fraction strip piece` : `${efPcs(b)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: a }, () => ({ d: b, col: 1 }))]) },
-        { text: `Under ${a === 1 ? 'it' : 'them'}, lay ${cmdList(lay)} until ${ts.length > 1 ? 'each row is' : 'the rows are'} the same length. Count the pieces.` }];
+      const make = [{ text: `Make ${s} with ${a === 1 ? `a ${efPcs(b)} fraction strip piece` : `${efPcs(b)} fraction strip pieces`}, under a 1 whole strip.`, pic: () => efwPcs(a, b) },
+        { text: `Under ${a === 1 ? 'it' : 'them'}, lay ${cmdList(lay)} until ${ts.length > 1 ? 'each row is' : 'the rows are'} the same length. Count the pieces.`, pic: () => efwPcs2(a, b, ts) }];
       const splitT = ts.map((c, i) => c > b ? `Split each part of the ${ts.length > 1 ? ['second', 'third', 'fourth'][i] : 'bottom'} bar into ${c / b} equal parts: ${c} parts.` : `The ${ts.length > 1 ? ['second', 'third', 'fourth'][i] : 'bottom'} bar has ${c} equal parts. Each one is as long as ${b / c} top parts.`).join(' ');
-      const see = [{ text: `Draw ${ts.length + 1} bars the same length. Split the top bar into ${b} equal parts. Shade ${a} part${a === 1 ? '' : 's'}. It shows ${efNm(a, b)}.`, pic: () => efBars([top].concat(plain)) },
-        { text: `${splitT} The gold line shows the end of the shaded length.`, pic: () => efBars([top].concat(done), a / b) },
+      const see = [{ text: `Draw ${ts.length + 1} bars the same length. Split the top bar into ${b} equal parts. Shade ${a} part${a === 1 ? '' : 's'}. It shows ${efNm(a, b)}.` },
+        { text: `${splitT} The gold line shows the end of the shaded length.` },
         { text: `So count the parts up to the gold line on the ${ts.length > 1 ? 'other bars' : 'bottom bar'}. Write the missing ${numW}.` }];
-      return ret('bars', make, see);
+      return ret('bars', make, see, efwDo({ a, b, ts }, efwBarsAt, efwBarsPic));
     }
     if (kind === 'number-line') {
       const ds = [...dens].sort((x, y) => x - y), p = ds[0], q = ds[1];
       const val = f => f.w + f.n / f.d;
       const lo = Math.min(...pairs.map(pp => Math.floor(val(pp.g) - 1e-9 < 0 ? 0 : (pp.w || 0)))), hi = Math.max(...pairs.map(pp => Math.max(Math.ceil(val(pp.g) - 1e-9), (pp.w || 0) + 1)));
       if (hi - lo > 3 || q * (hi - lo) > 36) return null;
-      const marks = [], gold = [], qs = [];
-      pairs.forEach((pp, i) => { const g = pp.g, at = val(g) - lo, li = g.d === p ? 0 : 1;
-        marks.push({ line: li, at, lab: efFr(g).replace(' ', '\u00a0\u00a0'), col: i ? BLUE : RED }); qs.push({ line: 1 - li, at, q: true }); gold.push({ at }); });
+      const nw = hi - lo, C9 = { lo, hi, ds: [p, q], it: pairs.map((pp, i) => ({ w: pp.w, n: pp.g.n, d: pp.g.d, li: pp.g.d === p ? 0 : 1, hn: pp.g.n * pp.t[0].d / pp.g.d, hd: pp.t[0].d, fl: rows[i].terms[0].n == null || rows[i].terms[0].d == null })) };
+      const fold = S9 => efwFold([p, q].map(d => ({ d: d * nw, on: 0, wh: nw > 1 || lo ? [lo, hi] : null })), S9);
       const range = `from ${lo} to ${hi}`, gs = pairs.map(pp => efFr(pp.g));
-      const make = [{ text: `Take 2 paper strips the same length. Fold one into ${p} equal parts and the other into ${q} equal parts${hi - lo > 1 ? ' for each whole' : ''}.` },
-        { text: `Lay the strips under each other. Find the fold that lines up with ${cmdList(gs)}. Count the parts.` }];
-      const see = [{ text: `Draw 2 number lines the same length, ${range}. Split each whole into ${p} equal parts on the top line and ${q} equal parts on the bottom line. Mark ${cmdList(gs)}.`, pic: () => efNL(lo, hi, p, q, { marks }) },
-        { text: `Go straight ${pairs.every(pp => pp.g.d === p) ? 'down' : pairs.every(pp => pp.g.d === q) ? 'up' : 'across'} to the other line. The fractions at the same point are equivalent.`, pic: () => efNL(lo, hi, p, q, { marks: marks.concat(qs), gold }) },
+      const make = [{ text: `Take 2 paper strips the same length. Fold one into ${p} equal parts and the other into ${q} equal parts${hi - lo > 1 ? ' for each whole' : ''}.`, pic: () => fold({}) },
+        { text: `Lay the strips under each other. Find the fold that lines up with ${cmdList(gs)}. Count the parts.`, pic: () => fold({ at: C9.it.map(f => (f.w + f.n / f.d - lo) / nw), cnt: C9.it.map(f => ({ i: 1 - f.li, from: (f.w - lo) * f.hd, n: f.hn })) }) }];
+      const see = [{ text: `Draw 2 number lines the same length, ${range}. Split each whole into ${p} equal parts on the top line and ${q} equal parts on the bottom line. Mark ${cmdList(gs)}.` },
+        { text: `Go straight ${pairs.every(pp => pp.g.d === p) ? 'down' : pairs.every(pp => pp.g.d === q) ? 'up' : 'across'} to the other line. The fractions at the same point are equivalent.` },
         { text: `So count the parts from ${pairs.some(pp => pp.w) ? 'the whole number' : '0'} to each ? on its line. Write the missing ${numW}.` }];
-      return ret('number-line', make, see);
+      return ret('number-line', make, see, efwDo(C9, efwLineAt, efwLinePic));
     }
     // arrows: multiply or divide the numerator and the denominator by the same number (up to 3 missing numbers)
     const items = []; pairs.forEach(pp => pp.t.forEach(x => items.push({ pp, x })));
@@ -17423,23 +17604,25 @@
       const find = hideMult ? `Find the number: ${from} ${op} ? = ${to}.` : `${from} ${op} ${k} = ${to}.`;
       return { t1: `${wh}Look at the ${nm}s. ${find} Do the same to the ${other}: ${up ? 'multiply' : 'divide'} ${byD ? g.n : g.d} by ${hideMult ? 'that number' : k}.`, up, k, byD, pic: () => efArrows(g, h, lab, lab), so: hideMult ? `the number on both arrows and the missing ${other}` : `the missing ${other}`, to: byD ? x.d : x.dd, q: `${efFr(g)} = ${efFr(Object.assign({ w: g.w }, h))}` };
     };
+    const it9 = items.map(({ pp, x }) => { const g = pp.g, up = x.both ? x.op === '×' : x.d != null ? x.d > g.d : x.n > g.n, k = x.both ? x.k : x.d != null ? (up ? x.d / g.d : g.d / x.d) : up ? x.n / g.n : g.n / x.n;
+      return { g: { w: pp.w, n: g.n, d: g.d }, h: up ? { n: g.n * k, d: g.d * k } : { n: g.n / k, d: g.d / k }, askN: x.both || x.d != null, askD: x.both || x.d == null, k, op: up ? '×' : '÷', hide: hideMult }; });
+    const top9 = Math.max(...it9.map(x => Math.max(x.g.d, x.h.d))), E9 = efwDo({ it: it9, bars: it9.length < 3 && it9.every(x => x.g.n <= x.g.d) && top9 <= (it9.length > 1 ? 28 : 60) }, efwArAt, efwArPic);
     const S = items.map(one), it0 = items[0], g1 = it0.pp.g, s0 = S[0], gs = items.map(z => efFr(z.pp.g));
     const proper = !it0.pp.w && g1.n < g1.d, fn = g1.n, fd = g1.d;
     const pcs = n => n === 1 ? `a ${efPcs(fd)} fraction strip piece` : `${efPcs(fd)} fraction strip pieces`;
     let make;
-    if (proper && fd <= 12 && s0.to <= 24) make = [{ text: `Make ${fn}/${fd} with ${pcs(fn)}, under a 1 whole strip.`, pic: () => asfStrips([Array.from({ length: fn }, () => ({ d: fd, col: 1 }))]) },
-      { text: s0.up ? `Under ${fn === 1 ? 'it' : 'them'}, lay ${efPcs(s0.to)} pieces until the rows are the same length. Count the pieces.` : `Find bigger pieces, ${efPcs(s0.to)} pieces, that cover the same length. Count them.` }];
-    else if (proper || it0.pp.w) make = [{ text: `${it0.pp.w ? `The whole number ${it0.pp.w} stays the same. ` : ''}Fold a paper strip into ${fd} equal parts. Shade ${fn} part${fn === 1 ? '' : 's'}.` },
-      { text: s0.up ? 'Fold every part again in the same way. The shaded part stays the same size. Count the parts, and the shaded parts.' : `Put the parts in equal groups${hideMult ? '' : ` of ${s0.k}`}. Count the groups, and the shaded groups.` }];
+    if (proper && fd <= 12 && s0.to <= 24) make = [{ text: `Make ${fn}/${fd} with ${pcs(fn)}, under a 1 whole strip.`, pic: () => efwPcs(fn, fd) },
+      { text: s0.up ? `Under ${fn === 1 ? 'it' : 'them'}, lay ${efPcs(s0.to)} pieces until the rows are the same length. Count the pieces.` : `Find bigger pieces, ${efPcs(s0.to)} pieces, that cover the same length. Count them.`, pic: () => efwPcs2(fn, fd, [s0.to]) }];
+    else if (proper || it0.pp.w) make = [{ text: `${it0.pp.w ? `The whole number ${it0.pp.w} stays the same. ` : ''}Fold a paper strip into ${fd} equal parts. Shade ${fn} part${fn === 1 ? '' : 's'}.`, pic: () => efwFold([{ d: fd, on: fn }], { shade: true }) },
+      { text: s0.up ? 'Fold every part again in the same way. The shaded part stays the same size. Count the parts, and the shaded parts.' : `Put the parts in equal groups${hideMult ? '' : ` of ${s0.k}`}. Count the groups, and the shaded groups.`, pic: () => efwFold([s0.up ? { d: fd, on: fn, sub: s0.k } : { d: fd, on: fn, grp: s0.k }], {}) }];
     else { const ns = Math.ceil(fn / fd); if (ns > 4) return null;
       make = [{ text: `Fold ${ns} paper strips into ${fd} equal parts each. Shade ${fn} parts.` },
         { text: s0.up ? 'Fold every part again in the same way. The shaded part stays the same size. Count the parts in 1 strip, and the shaded parts.' : `Put the parts in equal groups${hideMult ? '' : ` of ${s0.k}`}. Count the groups in 1 strip, and the shaded groups.` }]; }
-    const see = [{ text: s0.t1, pic: s0.pic }];
-    S.slice(1).forEach(z => see.push({ text: `Next, ${z.q}. ${z.t1}`, pic: z.pic }));
+    const see = [{ text: s0.t1 }];
+    S.slice(1).forEach(z => see.push({ text: `Next, ${z.q}. ${z.t1}` }));
     if (S.length === 1) see.push({ text: s0.up ? 'The fraction stays the same size: the parts get smaller, and there are more of them.' : 'The fraction stays the same size: the parts get bigger, and there are fewer of them.' });
     see.push({ text: S.length === 1 ? `So write ${s0.so}.` : 'So write the missing numbers.' });
-    if (quick) return { type: 'equivalent-fractions', kind, make: [], see: [{ text: s0.t1, pic: s0.pic }] };
-    return { type: 'equivalent-fractions', kind, make, see };
+    return ret(kind, make, see, E9);
   } });
 
   /* ---------------------------------------------------------------- column-subtract: column subtraction with an exchange, 3 or more digits (G3-G5)
