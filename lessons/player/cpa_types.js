@@ -14215,7 +14215,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else if (t.q === '?') g = txt(m, y + 1, '?', { size: z, fill: ASW_Q, w: 800 });
       else if (t.k === 'n') g = txt(m + (/^[a-zA-Z]/.test(t.n) ? z * (String(t.n).length < 5 ? .2 : .08) : 0), y + 1, t.n, { size: z, fill: t.col });
       else if (t.k === 'w') { const nw = (t.q ? 1 : String(t.n).length) * z * .62; g = txt(x + z * .15 + nw / 2, y + 1, t.q ? '?' : t.n, { size: z, fill: t.q ? ASW_Q : t.col }) + txt(x + z * .55 + nw, y + 1, t.s, { size: z * .92, fill: t.dcol, anchor: 'start', w: 600 }); if (t.tn != null) g += fdpG(t.tn, x + z * .15 - 2, y - z * .6, nw + 4, z * 1.1); }
-      else { let X = x; if (t.w && !t.q) { const ww = String(t.w).length * z * .62; g += txt(X + ww / 2 + 3, y + 1, t.w, { size: z, fill: t.col }); X += ww + 5; } const fw = x + w - X, c = X + fw / 2;
+      else { let X = x; if (t.w && !t.q) { const ww = String(t.w).length * z * .62; g += txt(X + ww / 2 + 3, y + 1, t.w + '\u2060', { size: z, fill: t.col }); X += ww + 5; } /* the mark with no width: 4 1/2 + 2 3/10 = ? is never read as 4 + 2 = ? (cpa.js fillAll) */  const fw = x + w - X, c = X + fw / 2;
         g += txt(c, y - z * .62, t.q ? '?' : t.n, { size: z, fill: t.q ? ASW_Q : t.col, w: t.q ? 800 : 700 }) + `<line x1="${c - fw / 2 + 3}" x2="${c + fw / 2 - 3}" y1="${y}" y2="${y}" stroke="${t.dcol || INK}" stroke-width="3"/>`;
         const dn = txt(c, y + z * .7, t.q === 'f' ? '?' : t.d, { size: z, fill: t.q === 'f' ? ASW_Q : t.dcol }); g += t.td != null ? fdpAt(t.td, dn) + fdpG(t.td, c - fw / 2 + 2, y + z * .12, fw - 4, z * 1.12) : dn;
         if (t.tn != null) g += fdpG(t.tn, c - fw / 2 + 2, y - z * 1.2, fw - 4, z * 1.1); }
@@ -21866,13 +21866,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const SS = fs.map(f => amS(f).replace(/\//g, '\\/') + '(?![\\d/]| \\d+/)'), says = (x, i) => new RegExp(`^${SS[i]} is \\d+ `).test(x), talk = /^(?:The .* gets? (?:shorter|less)|Put the 2 )/.test(all[0]);
     const intro = i => talk ? 0 : all.findIndex((t, j) => (!o.write || j < all.length - 1) && efwSay(t).some(x => says(x, i) || new RegExp(`^(?:Draw|Make) ${SS[i]}`).test(x) || i && new RegExp(`^(?:Draw|Make) .*?(?: in orange)? and ${SS[1]}(?! equal)`).test(x))), arr = [intro(0), C.add ? intro(1) : -1]; if (arr[0] < 0 && /^Draw/.test(all[0])) arr[0] = 0; if (C.add && arr[1] < 0) arr[1] = arr[0];
     const tk = (l, op, r, res, u) => { const f = x => { const m = amParse(x); return m && m.n ? { k: 'f', w: m.w || '', n: String(m.n), d: String(m.d) } : { k: 'n', n: x }; }; return [f(l), { k: 'o', s: op }, f(r), { k: 'o', s: '=' }, f(res)].concat(u ? [{ k: 'n', n: u }] : []); };
-    for (let j = 0; j <= K; j++) { const N = S.N = { show: [], sp: [] }; if (o.write && j === all.length - 1) { S.show = [true, true]; S.ans = true; if (C.over) S.ring = S.sum = S.more = true; if (C.brk) S.ex = true; if (!C.add) { S.xW = b.w; S.xP = !!b.n; } else if (a.n && b.n) S.sum = true; break; }
+    for (let j = 0; j <= K; j++) { const N = S.N = { show: [], sp: [] }; if (o.write && j === all.length - 1) { S.show = [true, true]; S.ans = true; if (C.over) S.ring = S.sum = S.more = true; if (C.brk) S.ex = true; if (!C.add) { S.xW = b.w; S.xP = !!b.n; } else if (a.n && b.n) S.sum = true;
+        if (!C.add && b.n && S.R && !S.R.some(q => q.s === '−')) { const n0 = p[0] + (C.brk ? D : 0), F = n => ({ k: 'f', w: '', n: String(n), d: String(D) }); S.R = [F(n0), { k: 'o', s: '−' }, F(p[1]), { k: 'o', s: '=' }, n0 === p[1] ? { k: 'n', n: '0' } : F(n0 - p[1])]; } break; }
       arr.forEach((q, i) => { if (q <= j && !S.show[i]) { S.show[i] = true; if (q === j) N.show.push(i); } });
       const st = all[j];
       for (const t of efwSay(st)) { const NUM = '\\d+(?: \\d+\\/\\d+|\\/\\d+)?', eqs = [...t.matchAll(new RegExp(`(${NUM}) ([+−]) (${NUM}) = (${NUM})( [a-z]+)?`, 'g'))];
         fs.forEach((f, i) => { if ((i === 0 || C.add) && says(t, i) && S.show[i] && !N.show.includes(i)) (N.again = N.again || []).push(i); }); if (/^Now there (?:is|are)/.test(t)) N.now = true;
         // the same-size parts
-        if (/^Make the denominators the same: (\d+)\.?$/.test(t)) { N.same = true; if (o.write) S.R = [{ k: 'n', n: 'denominator:' }, { k: 'n', n: String(D) }]; }
+        if (/^Make the denominators the same: (\d+)\.?$/.test(t)) { N.same = true; if (o.write) S.R = [{ k: 'n', n: `denominator: ${D}` }]; }
         const cv = [...t.matchAll(new RegExp(`(${NUM}) = (${NUM})(?! [a-z]*ths)`, 'g'))].filter(m => /\//.test(m[1]) && /\//.test(m[2]) && !eqs.some(e => m.index >= e.index && m.index < e.index + e[0].length)), hit = [];
         fs.forEach((f, i) => { if (!f.n || k[i] < 2 || S.sp[i]) return; const w = asfSg(f.d); if (new RegExp(`[Ss]plit each ${w}\\b|each 1/${f.d} piece|part of the ${f.n}/${f.d} strip`).test(t) || cv.some(m => { const g = amParse(m[1]); return g.n === f.n && g.d === f.d; })) { S.sp[i] = true; N.sp.push(i); if (i && !C.add) { if (!S.ref) N.ref = true; S.ref = true; } hit.push(i); } });
         if (cv.length && o.write) S.R = cv.flatMap((m, i) => (i ? [{ k: 'n', n: '\u2003' }] : []).concat(tk(m[1], '+', '0', m[2]).filter((_, z) => z === 0 || z > 2)));
@@ -21902,49 +21903,51 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function amwPic(C, S) {
     const { a, b, D, k, p } = C, fs = [a, b], P = efwPad(), N = S.N, W = 660, BW = 268, XL = 14, XR = 372, kit = C.kit, wr = !!C.write, nW = C.add ? a.w + b.w : a.w, sumP = p[0] + p[1], has2 = C.add && a.n && b.n;
     const rowA = a.n ? 0 : -1, rowB = C.add ? (b.n ? (a.n ? 1 : 0) : -1) : -1, rowS = has2 ? 2 : -1, nS = has2 ? Math.ceil(sumP / D) : 0, rowX = !C.add && C.brk ? (a.n ? 1 : 0) : -1, rowR = !C.add && b.n && C.ref ? (a.n ? 1 : 0) + (C.brk ? 1 : 0) : -1;
-    const nR = C.add ? rowS >= 0 ? rowS + nS : 1 : Math.max(rowA, rowX, rowR) + 1, rows = Math.max(nW, nR), G = rows > 4 ? 9 : 14; let BH = Math.min(42, (222 - (rows - 1) * G) / rows); if (Math.abs(BW / D - BH) < 4 || C.fine.some(d => Math.abs(BW / d - BH) < 4)) BH = Math.max(20, BH - 6); BH = Math.round(BH);
-    const GR = Math.max(G, 16), y0 = 34, YL = i => y0 + i * (BH + G), YR = i => y0 + i * (BH + GR), cw = BW / D, col = i => ASW_F[i], H0 = y0 + Math.max(nW * (BH + G) - G, nR * (BH + GR) - GR) + 10, lit = S.ans && !C.add ? EFW_A : null;
+    const nR = C.add ? rowS >= 0 ? rowS + nS : 1 : Math.max(rowA, rowX, rowR) + 1, rows = Math.max(nW, nR), many = nW > 4 && nW > nR, G = many ? 5 : rows > 4 ? 9 : 14, nosq = h => Math.round(Math.abs(BW / D - h) < 4 || C.fine.some(d => Math.abs(BW / d - h) < 4) ? Math.max(20, h - 6) : h);
+    // many wholes: thin bars with a small gap; the bars with the parts keep their own height, so their fractions have room
+    const BR = nosq(Math.min(42, many ? (222 - (nR - 1) * 16) / nR : (222 - (rows - 1) * G) / rows)), BH = many ? Math.round(Math.min(42, (236 - (nW - 1) * G) / nW)) : BR;
+    const GR = Math.max(G, 16), y0 = 34, YL = i => y0 + i * (BH + G), YR = i => y0 + i * (BR + GR), cw = BW / D, col = i => ASW_F[i], H0 = y0 + Math.max(nW * (BH + G) - G, nR * (BR + GR) - GR) + 10, lit = S.ans && !C.add ? EFW_A : null;
     P.s += txt(XL + BW / 2, 14, kit ? 'whole strips' : 'wholes', { size: 20, w: 600, fill: AMW_G }) + txt(XR + BW / 2, 14, kit ? 'pieces' : 'parts', { size: 20, w: 600, fill: AMW_G });
-    const cross = (x, y, w, m) => { const s = Math.min(m || 12, w * .24); return `<path d="M${(x + s).toFixed(1)} ${y + 6}L${(x + w - s).toFixed(1)} ${y + BH - 6}M${(x + w - s).toFixed(1)} ${y + 6}L${(x + s).toFixed(1)} ${y + BH - 6}" fill="none" stroke="${AMW_XS}" stroke-width="${w < 24 ? 3 : 4}" stroke-linecap="round"/>`; };
-    const lab = (r, tks, t, c) => { const h = aswLine(tks, YR(r) + BH / 2 - 1, { cx: 328, size: BH < 34 ? 19 : 22, max: 80 }); void c; P.s += t == null ? h : fdpAt(t, h); };
-    const piece = (x, y, w, f, d, t) => P.put(t, `<rect x="${(x + 1).toFixed(2)}" y="${y}" width="${(w - 2).toFixed(2)}" height="${BH}" rx="4" fill="${f}" stroke="${INK}" stroke-width="2"/>` + (w >= 34 ? txt(x + w / 2, y + BH / 2 + 1, `1/${d}`, { size: w >= 44 ? 17 : 13, w: 600 }) : '')), gap = (x, y, w, t) => P.over(t, `<rect x="${(x + 2).toFixed(2)}" y="${y + 1}" width="${(w - 4).toFixed(2)}" height="${BH - 2}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="6 4"/>`);
+    const cross = (x, y, w, m, h) => { h = h || BR; const s = Math.min(m || 12, w * .24); return `<path d="M${(x + s).toFixed(1)} ${y + 6}L${(x + w - s).toFixed(1)} ${y + h - 6}M${(x + w - s).toFixed(1)} ${y + 6}L${(x + s).toFixed(1)} ${y + h - 6}" fill="none" stroke="${AMW_XS}" stroke-width="${w < 24 ? 3 : 4}" stroke-linecap="round"/>`; };
+    const lab = (r, tks, t, c) => { const h = aswLine(tks, YR(r) + BR / 2 - 1, { cx: 328, size: BR < 34 ? 19 : 22, max: 80 }); void c; P.s += t == null ? h : fdpAt(t, h); };
+    const piece = (x, y, w, f, d, t) => P.put(t, `<rect x="${(x + 1).toFixed(2)}" y="${y}" width="${(w - 2).toFixed(2)}" height="${BR}" rx="4" fill="${f}" stroke="${INK}" stroke-width="2"/>` + (w >= 34 ? txt(x + w / 2, y + BR / 2 + 1, `1/${d}`, { size: w >= 44 ? 17 : 13, w: 600 }) : '')), gap = (x, y, w, t, h) => P.over(t, `<rect x="${(x + 2).toFixed(2)}" y="${y + 1}" width="${(w - 4).toFixed(2)}" height="${(h || BR) - 2}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="6 4"/>`);
     // tours in the order of the words
     const T = {}, tour = (key, x, y, w, h) => { const t = P.nx(); T[key] = t; P.box(t, x, y, w, h); return t; };
     const allW = (i0, n) => [XL, YL(i0), BW, n * (BH + G) - G];
-    [0, 1].forEach(i => { if (!N.show.includes(i)) return; const f = fs[i], i0 = i ? a.w : 0; if (f.w) { if (N.show.length === 1 && f.w <= 4) for (let q = 0; q < f.w; q++) tour(`w${i0 + q}`, XL, YL(i0 + q), BW, BH); else { const t = tour(`W${i}`, ...allW(i0, f.w)); for (let q = 0; q < f.w; q++) T[`w${i0 + q}`] = t; } } if (f.n) tour(`p${i}`, XR, YR(i ? rowB : rowA), BW, BH); });
-    (N.again || []).forEach(i => { const f = fs[i], r = i ? rowB : rowA; if (f.w) tour(`aw${i}`, ...allW(i ? a.w : 0, f.w)); if (f.n) tour(`ap${i}`, XR, YR(r), cw * p[i], BH); });
-    if (N.now) { const n = a.w - S.xW - (S.ex ? 1 : 0); if (n > 0) tour('nw', ...allW(S.xW, n)); if (a.n || S.ex) tour('np', XR, YR(0), BW, (a.n && S.ex ? 2 : 1) * (BH + GR) - GR); }
-    if (N.same) [rowA, C.add ? rowB : rowR].forEach((r, i) => { if (r >= 0) tour(`same${i}`, XR, YR(r), BW, BH); });
-    if (N.cmp && rowA >= 0) tour('cmp', XR, YR(rowA), cw * p[0], BH);
-    if (rowR >= 0 && (N.ref || N.cmp) && !N.sp.includes(1)) tour('ref', XR, YR(rowR), cw * p[1], BH);
-    N.sp.forEach(i => tour(`sp${i}`, XR, YR(i ? (C.add ? rowB : rowR) : rowA), BW, BH));
-    if (N.refCnt && rowR >= 0) { const many = p[1] > 10; for (let q = 0; q < (many ? 1 : p[1]); q++) tour(`rc${q}`, XR + q * cw, YR(rowR), many ? cw * p[1] : cw, BH); }
-    if (N.ex) { tour('ex0', XL, YL(a.w - 1), BW, BH); tour('ex', XR, YR(rowX), BW, BH); }
+    [0, 1].forEach(i => { if (!N.show.includes(i)) return; const f = fs[i], i0 = i ? a.w : 0; if (f.w) { if (N.show.length === 1 && f.w <= 4) for (let q = 0; q < f.w; q++) tour(`w${i0 + q}`, XL, YL(i0 + q), BW, BH); else { const t = tour(`W${i}`, ...allW(i0, f.w)); for (let q = 0; q < f.w; q++) T[`w${i0 + q}`] = t; } } if (f.n) tour(`p${i}`, XR, YR(i ? rowB : rowA), BW, BR); });
+    (N.again || []).forEach(i => { const f = fs[i], r = i ? rowB : rowA; if (f.w) tour(`aw${i}`, ...allW(i ? a.w : 0, f.w)); if (f.n) tour(`ap${i}`, XR, YR(r), cw * p[i], BR); });
+    if (N.now) { const n = a.w - S.xW - (S.ex ? 1 : 0); if (n > 0) tour('nw', ...allW(S.xW, n)); if (a.n || S.ex) tour('np', XR, YR(0), BW, (a.n && S.ex ? 2 : 1) * (BR + GR) - GR); }
+    if (N.same) [rowA, C.add ? rowB : rowR].forEach((r, i) => { if (r >= 0) tour(`same${i}`, XR, YR(r), BW, BR); });
+    if (N.cmp && rowA >= 0) tour('cmp', XR, YR(rowA), cw * p[0], BR);
+    if (rowR >= 0 && (N.ref || N.cmp) && !N.sp.includes(1)) tour('ref', XR, YR(rowR), cw * p[1], BR);
+    N.sp.forEach(i => tour(`sp${i}`, XR, YR(i ? (C.add ? rowB : rowR) : rowA), BW, BR));
+    if (N.refCnt && rowR >= 0) { const many = p[1] > 10; for (let q = 0; q < (many ? 1 : p[1]); q++) tour(`rc${q}`, XR + q * cw, YR(rowR), many ? cw * p[1] : cw, BR); }
+    if (N.ex) { tour('ex0', XL, YL(a.w - 1), BW, BH); tour('ex', XR, YR(rowX), BW, BR); }
     if (N.xW) for (let q = 0; q < b.w; q++) tour(`xw${q}`, XL, YL(q), BW, BH);
     // the parts that go: from the end; after an exchange first the few there were, then from the start of the new bar
     const gone = []; if (S.xP) { if (C.brk) { for (let q = 0; q < p[0]; q++) gone.push([rowA, q]); for (let q = 0; q < p[1] - p[0]; q++) gone.push([rowX, q]); } else for (let q = 0; q < p[1]; q++) gone.push([rowA, p[0] - 1 - q]); }
-    if (N.xP) { if (gone.length > 10) { [rowA, rowX].forEach(r => { const g = gone.filter(z => z[0] === r); if (!g.length) return; const m = Math.min(...g.map(z => z[1])), t = tour(`xr${r}`, XR + m * cw, YR(r), g.length * cw, BH); g.forEach(z => { T[`x${z}`] = t; }); }); } else gone.forEach(z => tour(`x${z}`, XR + z[1] * cw, YR(z[0]), cw, BH)); }
+    if (N.xP) { if (gone.length > 10) { [rowA, rowX].forEach(r => { const g = gone.filter(z => z[0] === r); if (!g.length) return; const m = Math.min(...g.map(z => z[1])), t = tour(`xr${r}`, XR + m * cw, YR(r), g.length * cw, BR); g.forEach(z => { T[`x${z}`] = t; }); }); } else gone.forEach(z => tour(`x${z}`, XR + z[1] * cw, YR(z[0]), cw, BR)); }
     if (N.stayW) { const i0 = C.add ? 0 : S.xW, n = nW - i0 - (S.ex ? 1 : 0); if (n > 0) tour('stayW', ...allW(i0, n)); }
-    if (N.stayP) { const i = a.n ? 0 : 1; tour('stayP', XR, YR(0), cw * (i ? p[1] : p[0]), BH); }
+    if (N.stayP) { const i = a.n ? 0 : 1; tour('stayP', XR, YR(0), cw * (i ? p[1] : p[0]), BR); }
     const leftW = []; for (let q = C.add ? 0 : S.xW; q < nW - (!C.add && S.ex ? 1 : 0); q++) leftW.push(q);
     if (N.cntW) leftW.forEach((q, i) => tour(`cw${q}`, XL, YL(q), BW, BH, i));
-    if (N.sum) { let x = 0; [0, 1].forEach(i => { const t = P.nx(); T[`s${i}`] = t; for (let c = x; c < x + p[i];) { const r = Math.floor(c / D), e = Math.min(x + p[i], (r + 1) * D); P.box(t, XR + (c % D) * cw, YR(rowS + r), (e - c) * cw, BH); if (e < x + p[i]) break; c = e; } x += p[i]; }); }
-    if (N.ring) tour('ring', XR, YR(rowS), BW, BH); if (N.more) tour('more', XR, YR(rowS), BW, BH);
+    if (N.sum) { let x = 0; [0, 1].forEach(i => { const t = P.nx(); T[`s${i}`] = t; for (let c = x; c < x + p[i];) { const r = Math.floor(c / D), e = Math.min(x + p[i], (r + 1) * D); P.box(t, XR + (c % D) * cw, YR(rowS + r), (e - c) * cw, BR); if (e < x + p[i]) break; c = e; } x += p[i]; }); }
+    if (N.ring) tour('ring', XR, YR(rowS), BW, BR); if (N.more) tour('more', XR, YR(rowS), BW, BR);
     if (N.cntP) { const L = []; if (C.add) { const r = has2 ? rowS : 0, n = has2 ? sumP : p[0] + p[1]; for (let q = C.over ? D : 0; q < n; q++) L.push([r + Math.floor(q / D), q % D]); } else { [[rowA, a.n ? p[0] : 0], [rowX, S.ex ? D : 0]].forEach(([r, n]) => { for (let q = 0; q < n; q++) if (!gone.some(z => z[0] === r && z[1] === q)) L.push([r, q]); }); }
-      if (L.length > 10) tour('cp', XR + L[0][1] * cw, YR(L[0][0]), L.length * cw, BH); else L.forEach(z => tour(`cp${z}`, XR + z[1] * cw, YR(z[0]), cw, BH)); }
+      if (L.length > 10) tour('cp', XR + L[0][1] * cw, YR(L[0][0]), L.length * cw, BR); else L.forEach(z => tour(`cp${z}`, XR + z[1] * cw, YR(z[0]), cw, BR)); }
     if (N.none) void 0;
     // the whole bars
     for (let q = 0; q < nW; q++) { const i = C.add && q >= a.w ? 1 : 0; if (!S.show[i]) continue; const y = YL(q), t = T[`w${q}`], ex = !C.add && S.ex && q === a.w - 1, x = !C.add && q < S.xW, xt = T[`xw${q}`], no = S.num && q < S.num && !kit;
       if (ex) { P.s += `<rect x="${XL + 1}" y="${y}" width="${BW - 2}" height="${BH}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="8 5"/>`; continue; }
-      if (kit && x) { if (xt == null) { gap(XL, y, BW, null); continue; } }
+      if (kit && x) { if (xt == null) { gap(XL, y, BW, null, BH); continue; } }
       P.put(t, `<rect x="${XL}" y="${y}" width="${BW}" height="${BH}" ${kit ? 'rx="4" ' : ''}fill="${lit && !x ? lit : col(i)}" stroke="${INK}" stroke-width="${kit ? 2.4 : 3.5}"/>` + (kit ? txt(XL + BW / 2, y + BH / 2 + 1, '1 whole', { size: 19, w: 600 }) : ''));
-      if (x) P.over(xt, kit ? `<rect x="${XL + 1}" y="${y}" width="${BW - 2}" height="${BH}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="8 5"/>` : `<rect x="${XL + 1.75}" y="${y + 1.75}" width="${BW - 3.5}" height="${BH - 3.5}" fill="${AMW_X}"/>` + cross(XL, y, BW, 16));
-      if (no) P.over(T[`cw${q}`], txt(XL + BW / 2, y + BH / 2 + 1, q + 1, { size: Math.min(26, BH * .72), w: 800 })); }
+      if (x) P.over(xt, kit ? `<rect x="${XL + 1}" y="${y}" width="${BW - 2}" height="${BH}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="8 5"/>` : `<rect x="${XL + 1.75}" y="${y + 1.75}" width="${BW - 3.5}" height="${BH - 3.5}" fill="${AMW_X}"/>` + cross(XL, y, BW, 16, BH));
+      if (no) P.over(T[`cw${q}`], txt(XL + BW / 2, y + BH / 2 + 1, q + 1, { size: Math.min(26, BH * (many ? .86 : .72)), w: 800 })); }
     // the bars with the parts. n cells on, sp: split again
     const parts = (r, i, n, t, sp, o) => { o = o || {}; const f = fs[i], y = YR(r), d = o.d || f.d, sub = o.d ? 1 : k[i], x0 = gone.filter(z => z[0] === r).map(z => z[1]);
       if (kit) { const u = sp || o.d ? 1 : sub; for (let q = 0; q < n; q += u) { const xs = x0.includes(q), xt = T[`x${[r, q]}`]; if (xs && xt == null) { gap(XR + q * cw, y, cw * u, null); continue; } piece(XR + q * cw, y, cw * u, o.fill ? o.fill(q) : col(i), D / u, sp && T[`sp${i}`] != null ? T[`sp${i}`] : o.at ? o.at(q) : t); if (xs) gap(XR + q * cw, y, cw * u, xt); } return; }
-      const g = t != null ? (q => t) : o.at; efwBar(P, { x: XR, y, w: BW, h: BH, d, sub, parts: true, fine: sp, fill: q => q < n ? (o.fill ? o.fill(q) : lit && o.main ? lit : col(i)) : null, at: g });
-      x0.forEach(q => P.over(T[`x${[r, q]}`], `<rect x="${(XR + q * cw + 1.6).toFixed(2)}" y="${y + 1.75}" width="${(cw - 3.2).toFixed(2)}" height="${BH - 3.5}" fill="${AMW_X}"/>` + cross(XR + q * cw, y, cw))); };
+      const g = t != null ? (q => t) : o.at; efwBar(P, { x: XR, y, w: BW, h: BR, d, sub, parts: true, fine: sp, fill: q => q < n ? (o.fill ? o.fill(q) : lit && o.main ? lit : col(i)) : null, at: g });
+      x0.forEach(q => P.over(T[`x${[r, q]}`], `<rect x="${(XR + q * cw + 1.6).toFixed(2)}" y="${y + 1.75}" width="${(cw - 3.2).toFixed(2)}" height="${BR - 3.5}" fill="${AMW_X}"/>` + cross(XR + q * cw, y, cw))); };
     const fl = (i, sp) => sp && k[i] > 1 ? { k: 'f', w: '', n: String(p[i]), d: String(D), col: EFW_E[i] } : { k: 'f', w: '', n: String(fs[i].n), d: String(fs[i].d), col: EFW_E[i] };
     const lt = i => T[`sp${i}`] != null ? T[`sp${i}`] : T[`p${i}`];
     if (rowA >= 0 && S.show[0]) { parts(rowA, 0, p[0], T.p0, S.sp[0], { main: true }); lab(rowA, [fl(0, S.sp[0])], lt(0)); }
@@ -21952,8 +21955,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (rowX >= 0 && S.ex) { parts(rowX, 0, D, T.ex, false, { d: D, main: true }); lab(rowX, [{ k: 'f', w: '', n: String(D), d: String(D), col: EFW_E[0] }], T.ex); }
     if (rowR >= 0 && S.ref) { parts(rowR, 1, p[1], N.ref ? T.ref : null, S.sp[1]); lab(rowR, [{ k: 'o', s: '−' }, fl(1, S.sp[1])], N.ref ? lt(1) != null ? lt(1) : T.ref : lt(1)); }
     if (rowS >= 0) for (let r = 0; r < nS; r++) { if (!S.sum) continue; const n = Math.min(D, sumP - r * D), sN = N.sum && !C.kit; void sN; parts(rowS + r, 0, n, null, false, { d: D, fill: q => col(r * D + q < p[0] ? 0 : 1), at: N.sum ? q => T[r * D + q < p[0] ? 's0' : 's1'] : null }); if (!r) lab(rowS, [{ k: 'n', n: '=' }], null); }
-    if (S.ring) P.over(T.ring, `<rect x="${XR - 7}" y="${YR(rowS) - 7}" width="${BW + 14}" height="${BH + 14}" rx="10" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="5"/>`);
-    if (S.more && S.num && !kit) P.over(T.more, `<rect x="${XR + BW / 2 - 18}" y="${YR(rowS) + 4}" width="36" height="${BH - 8}" rx="7" fill="#fff"/>` + txt(XR + BW / 2, YR(rowS) + BH / 2 + 1, a.w + b.w + 1, { size: Math.min(26, BH * .72), w: 800 }));
+    if (S.ring) P.over(T.ring, `<rect x="${XR - 7}" y="${YR(rowS) - 7}" width="${BW + 14}" height="${BR + 14}" rx="10" fill="none" stroke="${S.ans ? BLUE : EFW_Q}" stroke-width="5"/>`);
+    if (S.more && S.num && !kit) P.over(T.more, `<rect x="${XR + BW / 2 - 18}" y="${YR(rowS) + 4}" width="36" height="${BR - 8}" rx="7" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(XR + BW / 2, YR(rowS) + BR / 2 + 1, a.w + b.w + 1, { size: Math.min(26, BR * .72), w: 800 }));
     if (kit) return svg(W, H0, P.s + P.top);
     let H = H0; if (wr) { if (S.L) P.s += aswLine(S.L, H + 30, { cx: XL + BW / 2 + 4, size: 25, max: 300 }); if (S.R) P.s += aswLine(S.R, H + 30, { cx: XR + BW / 2 - 22, size: 25, max: 316 }); H += 64; }
     const f0 = (f, c) => f.n ? { k: 'f', w: f.w || '', n: String(f.n), d: String(f.d), col: c } : { k: 'n', n: String(f.w), col: c }, an = C.res;
