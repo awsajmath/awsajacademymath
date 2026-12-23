@@ -4935,7 +4935,7 @@
       // a title only when it helps: a word or more ("Ones", "Check"), over a real step (3 or more words, or some math);
       // never one letter, never over a fragment ("COUNT / 7.", "SAME / circle Yes"; quality check, 11 Dec)
       const rest = (n.nodeValue.slice(i + 1) + [...(function* () { let m; while ((m = tw.nextNode())) yield m.nodeValue; })()].join('')).trim();
-      if (t.length < 3 || !(rest.split(/\s+/).filter(x => /[A-Za-z0-9]/.test(x)).length >= 3 || /[=+−×÷<>]/.test(rest))) return;
+      if (t.length < 3 || /(?:,|\bthen)$/.test(t) || !(rest.split(/\s+/).filter(x => /[A-Za-z0-9]/.test(x)).length >= 3 || /[=+−×÷<>]/.test(rest))) return;
       if (/^[\d,.\s⁄\/]+\.?$/.test(rest.split(/(?<=[.!?])\s+/)[0]) || /^[a-z]/.test(rest)) return;   // never over a bare number ("23.") or a lowercase fragment (round 3)
       n.nodeValue = n.nodeValue.slice(i + 1).replace(/^\s+/, '');
       w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`); return; }
