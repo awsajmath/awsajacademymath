@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-12-21",
+  "generated": "2026-12-23",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -3250,20 +3250,21 @@
       "lessons": [
        "G1_Measure_in_centimetres",
        "G1_Compare_lengths_and_heights",
-       "G1_Order_lengths_and_heights"
+       "G1_Order_lengths_and_heights",
+       "G1_Compare_lengths_with_a_string"
       ],
       "files": {
        "pre": {
         "paper": "g1-length-and-height/standard-pre.pdf",
         "key": "g1-length-and-height/standard-pre-key.pdf",
-        "items": 6,
-        "pages": 4
+        "items": 8,
+        "pages": 5
        },
        "post": {
         "paper": "g1-length-and-height/standard-post.pdf",
         "key": "g1-length-and-height/standard-post-key.pdf",
-        "items": 6,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      },
@@ -3272,20 +3273,21 @@
       "lessons": [
        "G1_Measure_in_centimetres",
        "G1_Compare_lengths_and_heights",
-       "G1_Order_lengths_and_heights"
+       "G1_Order_lengths_and_heights",
+       "G1_Compare_lengths_with_a_string"
       ],
       "files": {
        "pre": {
         "paper": "g1-length-and-height/priority-pre.pdf",
         "key": "g1-length-and-height/priority-pre-key.pdf",
-        "items": 6,
-        "pages": 4
+        "items": 8,
+        "pages": 5
        },
        "post": {
         "paper": "g1-length-and-height/priority-post.pdf",
         "key": "g1-length-and-height/priority-post-key.pdf",
-        "items": 6,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      },
@@ -3294,20 +3296,21 @@
       "lessons": [
        "G1_Measure_in_centimetres",
        "G1_Compare_lengths_and_heights",
-       "G1_Order_lengths_and_heights"
+       "G1_Order_lengths_and_heights",
+       "G1_Compare_lengths_with_a_string"
       ],
       "files": {
        "pre": {
         "paper": "g1-length-and-height/essential-pre.pdf",
         "key": "g1-length-and-height/essential-pre-key.pdf",
-        "items": 6,
-        "pages": 4
+        "items": 8,
+        "pages": 5
        },
        "post": {
         "paper": "g1-length-and-height/essential-post.pdf",
         "key": "g1-length-and-height/essential-post-key.pdf",
-        "items": 6,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      }
@@ -6225,6 +6228,7 @@
        "G4_Classify_angles",
        "G4_Draw_lines_and_angles_accurately",
        "G4_Regular_and_irregular_polygons",
+       "G4_Sort_shapes_by_lines_and_angles",
        "G4_Lengths_and_angles_in_shapes",
        "G4_Understand_and_use_degrees",
        "G4_Measure_angles_up_to_180",
@@ -6236,13 +6240,13 @@
        "pre": {
         "paper": "g4-shape/standard-pre.pdf",
         "key": "g4-shape/standard-pre-key.pdf",
-        "items": 8,
+        "items": 9,
         "pages": 6
        },
        "post": {
         "paper": "g4-shape/standard-post.pdf",
         "key": "g4-shape/standard-post-key.pdf",
-        "items": 8,
+        "items": 9,
         "pages": 3
        }
       }
@@ -6254,6 +6258,7 @@
        "G4_Draw_lines_and_angles_accurately",
        "G4_Points_lines_line_segments_and_rays",
        "G4_Regular_and_irregular_polygons",
+       "G4_Sort_shapes_by_lines_and_angles",
        "G4_Lengths_and_angles_in_shapes",
        "G4_Understand_and_use_degrees",
        "G4_Measure_angles_up_to_180",
@@ -6263,14 +6268,14 @@
        "pre": {
         "paper": "g4-shape/priority-pre.pdf",
         "key": "g4-shape/priority-pre-key.pdf",
-        "items": 8,
-        "pages": 5
+        "items": 9,
+        "pages": 6
        },
        "post": {
         "paper": "g4-shape/priority-post.pdf",
         "key": "g4-shape/priority-post-key.pdf",
-        "items": 8,
-        "pages": 2
+        "items": 9,
+        "pages": 3
        }
       }
      },
@@ -6281,6 +6286,7 @@
        "G4_Points_lines_line_segments_and_rays",
        "G4_Draw_lines_and_angles_accurately",
        "G4_Regular_and_irregular_polygons",
+       "G4_Sort_shapes_by_lines_and_angles",
        "G4_Lengths_and_angles_in_shapes",
        "G4_Understand_and_use_degrees"
       ],
@@ -6288,13 +6294,13 @@
        "pre": {
         "paper": "g4-shape/essential-pre.pdf",
         "key": "g4-shape/essential-pre-key.pdf",
-        "items": 6,
+        "items": 7,
         "pages": 5
        },
        "post": {
         "paper": "g4-shape/essential-post.pdf",
         "key": "g4-shape/essential-post-key.pdf",
-        "items": 6,
+        "items": 7,
         "pages": 2
        }
       }

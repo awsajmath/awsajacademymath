@@ -22,3 +22,13 @@
 ## Steps on every other sheet (23 Dec)
 - The first tab, **Steps**, shows each problem one step at a time. `steps.js` puts in the Show me of the first of the problem's tools that has one (`AwsajTK.embed` in `tk/tk.js`). When no tool can show the problem, or a tool shows only a part of it (`FIRST` in `ownsteps.js`), the steps of `ownsteps.js` are used, made from the same numbers.
 - Checks: `node lessons/_kit/mw4k_ownsteps_test.js` (every problem, the answer is the one of `types.js`) and, in the browser, `node lessons/_kit/mw4k_showsteps_test.js [port] [0/4]` (samples of every kind have steps).
+
+## Parts and graph questions (23 Dec)
+- A graph question is `T.ask(graph, op, ...values)` in `types.js`: each printed question is its own numbered problem with its own answer. Its Steps draw the sheet's own kind of graph.
+- A problem with several things to do is `T.multi(...problems)`, for example area and perimeter. `parts(x)` gives its parts, and Steps shows a button for each. The odd and even lists and the shape lists are split the same way when the page opens. Shapes are called 1st, 2nd, 3rd, because a name would give the answer away.
+
+## Opening fast (23 Dec)
+- While the sheet comes from Drive, `sheet.js` asks for all the player's files at once. The list is `files.js`; build it with `node lessons/_kit/build_sheet_files.js` when the player gets new files (`--check`: every file is there). An old list does no harm.
+- Page 1 shows as a picture (`#mwCover`) as soon as it is drawn. It goes when the player is ready, or after 20 s.
+- The player's page is written only when the files are here: writing it sooner stops them half way.
+- `LESSON.mwSheet` tells the player to skip `cpa_types.js` (5 MB) and `regen_matches.json`, which only lessons use.

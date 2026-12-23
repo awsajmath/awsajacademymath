@@ -73,3 +73,10 @@ body.mwsteps .mw-st #guide,body.mwsteps .mw-st>*:not(#mwSteps):not(#guide){displ
 #mwSteps.has-tool .go{flex:none;justify-content:space-between}#mwSteps.has-tool .go button{height:46px}
 /* a sheet with numbers but no steps: the tools are the main thing in the tab */
 #mwSteps .pn{margin:18px 0 0;font-size:18px}#mwSteps .tl.big{border-top:0;margin:8px 0 22px;font-size:19px}#mwSteps .tl.big div{flex-direction:column;gap:12px;margin-top:12px}#mwSteps .tl.big button{height:56px;font-size:20px;text-align:left;padding:0 20px}
+
+/* the parts of a problem with several things to do */
+#mwSteps .parts{display:flex;flex-wrap:wrap;gap:8px;flex:none;padding:2px}
+#mwSteps .parts button{min-width:44px;min-height:44px;padding:4px 14px;border-radius:10px;border:2px solid #1565C0;background:#fff;color:#0D47A1;font-weight:700}
+#mwSteps .parts .on{background:#E3EDF8;border-width:3px}
+#mwSteps.has-tool .parts{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+#mwSteps.has-tool .parts button{flex:none}

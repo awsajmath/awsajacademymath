@@ -59,11 +59,20 @@
       "2.MD.A.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G1_Compare_lengths_with_a_string",
+     "title": "Compare lengths with a string",
+     "week": "W16",
+     "codes": [
+      "1.MD.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -91,6 +100,18 @@
      },
      {
       "level": "WARN",
+      "where": "G1.MD.2 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.MD.2 Standard post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G1_Compare_lengths_and_heights as the lesson has it"
@@ -112,6 +133,18 @@
       "where": "G1.MD.2 Standard post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
      }
     ]
    },
@@ -120,8 +153,8 @@
      "name": "Version A",
      "paper": "g1-length-and-height/standard-pre.pdf",
      "key": "g1-length-and-height/standard-pre-key.pdf",
-     "pages": 4,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_2-standard-pre-1",
@@ -362,17 +395,93 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form_prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
+       "accept": [
+        "stick"
+       ],
+       "paper_answer": "stick",
+       "answer_full": "stick",
+       "points": 1,
+       "help": "Say: \"Which is shorter, the broom or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is shorter, the broom or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "broom stick",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "belt",
+       "accept": [
+        "belt"
+       ],
+       "paper_answer": "belt",
+       "answer_full": "belt",
+       "points": 1,
+       "help": "Say: \"The string is as long as the scarf. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The string is as long as the scarf. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "scarf belt",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Version B",
      "paper": "g1-length-and-height/standard-post.pdf",
      "key": "g1-length-and-height/standard-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_2-standard-post-1",
@@ -616,6 +725,82 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is shorter, the mat or the bench? Use the string.",
+       "form_prompt": "Which is shorter, the mat or the bench? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "mat",
+       "accept": [
+        "mat"
+       ],
+       "paper_answer": "mat",
+       "answer_full": "mat",
+       "points": 1,
+       "help": "Say: \"Which is shorter, the mat or the bench? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is shorter, the mat or the bench? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "mat bench",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-7.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "Exit ticket 2 (post)",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "The string is as long as the rope. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the rope. Which is shorter? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pen",
+       "accept": [
+        "pen"
+       ],
+       "paper_answer": "pen",
+       "answer_full": "pen",
+       "points": 1,
+       "help": "Say: \"The string is as long as the rope. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The string is as long as the rope. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "pen rope",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 2 (post)",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -656,11 +841,20 @@
       "2.MD.A.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G1_Compare_lengths_with_a_string",
+     "title": "Compare lengths with a string",
+     "week": "W16",
+     "codes": [
+      "1.MD.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -688,6 +882,18 @@
      },
      {
       "level": "WARN",
+      "where": "G1.MD.2 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.MD.2 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G1_Compare_lengths_and_heights as the lesson has it"
@@ -709,6 +915,18 @@
       "where": "G1.MD.2 Priority post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
      }
     ]
    },
@@ -717,8 +935,8 @@
      "name": "Version A",
      "paper": "g1-length-and-height/priority-pre.pdf",
      "key": "g1-length-and-height/priority-pre-key.pdf",
-     "pages": 4,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_2-priority-pre-1",
@@ -959,17 +1177,93 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form_prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
+       "accept": [
+        "stick"
+       ],
+       "paper_answer": "stick",
+       "answer_full": "stick",
+       "points": 1,
+       "help": "Say: \"Which is shorter, the broom or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is shorter, the broom or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "broom stick",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "belt",
+       "accept": [
+        "belt"
+       ],
+       "paper_answer": "belt",
+       "answer_full": "belt",
+       "points": 1,
+       "help": "Say: \"The string is as long as the scarf. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The string is as long as the scarf. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "scarf belt",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Version B",
      "paper": "g1-length-and-height/priority-post.pdf",
      "key": "g1-length-and-height/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_2-priority-post-1",
@@ -1213,6 +1507,82 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is shorter, the mat or the bench? Use the string.",
+       "form_prompt": "Which is shorter, the mat or the bench? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "mat",
+       "accept": [
+        "mat"
+       ],
+       "paper_answer": "mat",
+       "answer_full": "mat",
+       "points": 1,
+       "help": "Say: \"Which is shorter, the mat or the bench? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is shorter, the mat or the bench? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "mat bench",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-7.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "Exit ticket 2 (post)",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "The string is as long as the rope. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the rope. Which is shorter? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pen",
+       "accept": [
+        "pen"
+       ],
+       "paper_answer": "pen",
+       "answer_full": "pen",
+       "points": 1,
+       "help": "Say: \"The string is as long as the rope. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The string is as long as the rope. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "pen rope",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 2 (post)",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1253,11 +1623,20 @@
       "2.MD.A.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G1_Compare_lengths_with_a_string",
+     "title": "Compare lengths with a string",
+     "week": "W16",
+     "codes": [
+      "1.MD.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -1285,6 +1664,18 @@
      },
      {
       "level": "WARN",
+      "where": "G1.MD.2 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.MD.2 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G1_Compare_lengths_and_heights as the lesson has it"
@@ -1306,6 +1697,18 @@
       "where": "G1.MD.2 Essential post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.2 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 (post) of G1_Compare_lengths_with_a_string as the lesson has it"
      }
     ]
    },
@@ -1314,8 +1717,8 @@
      "name": "Version A",
      "paper": "g1-length-and-height/essential-pre.pdf",
      "key": "g1-length-and-height/essential-pre-key.pdf",
-     "pages": 4,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_2-essential-pre-1",
@@ -1556,17 +1959,93 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form_prompt": "Which is shorter, the broom or the stick? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "stick",
+       "accept": [
+        "stick"
+       ],
+       "paper_answer": "stick",
+       "answer_full": "stick",
+       "points": 1,
+       "help": "Say: \"Which is shorter, the broom or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is shorter, the broom or the stick? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "broom stick",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the scarf. Which is shorter? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "belt",
+       "accept": [
+        "belt"
+       ],
+       "paper_answer": "belt",
+       "answer_full": "belt",
+       "points": 1,
+       "help": "Say: \"The string is as long as the scarf. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The string is as long as the scarf. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "scarf belt",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 4,
-     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Version B",
      "paper": "g1-length-and-height/essential-post.pdf",
      "key": "g1-length-and-height/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_2-essential-post-1",
@@ -1810,6 +2289,82 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "Which is shorter, the mat or the bench? Use the string.",
+       "form_prompt": "Which is shorter, the mat or the bench? Use the string.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "mat",
+       "accept": [
+        "mat"
+       ],
+       "paper_answer": "mat",
+       "answer_full": "mat",
+       "points": 1,
+       "help": "Say: \"Which is shorter, the mat or the bench? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is shorter, the mat or the bench? Use the string.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "mat bench",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-7.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "Exit ticket 2 (post)",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_2-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
+       "prompt": "The string is as long as the rope. Which is shorter? Circle.",
+       "form_prompt": "The string is as long as the rope. Which is shorter? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pen",
+       "accept": [
+        "pen"
+       ],
+       "paper_answer": "pen",
+       "answer_full": "pen",
+       "points": 1,
+       "help": "Say: \"The string is as long as the rope. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The string is as long as the rope. Which is shorter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "pen rope",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_lengths_with_a_string",
+        "title": "Compare lengths with a string",
+        "url": "/lessons/g1-compare-lengths-with-a-string/",
+        "week": "W16",
+        "problem": "You Do 2 (post)",
+        "helper": "cmp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1996,8 +2551,8 @@
     ],
     "review": false,
     "ccss_label": "K.MD.A.1",
-    "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
-    "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "prompt": "Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.",
+    "form_prompt": "Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.",
     "form": "as on paper",
     "kind": "text",
     "choices": [],
@@ -2009,8 +2564,8 @@
     "paper_answer": "No",
     "answer_full": "No. The pen does not start level. It is 4 cubes long.",
     "points": 1,
-    "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Joud says: “The pen is 6 cubes long.” Is Joud right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "Yes No",
     "scoring": "auto",

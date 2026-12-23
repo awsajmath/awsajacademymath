@@ -1839,13 +1839,14 @@
     "W16"
    ],
    "other_weeks": [],
-   "steps": 4,
-   "built": 3,
+   "steps": 5,
+   "built": 4,
    "step_titles": [
     "Measure length using objects",
     "Measure length with cubes",
     "Compare lengths and heights",
-    "Order lengths and heights"
+    "Order lengths and heights",
+    "Compare lengths with a string"
    ],
    "ccss_grade": [
     "1.MD.A.1",
@@ -4517,8 +4518,8 @@
     "W27"
    ],
    "other_weeks": [],
-   "steps": 13,
-   "built": 10,
+   "steps": 14,
+   "built": 11,
    "step_titles": [
     "Understand angles as turns",
     "Identify angles",
@@ -4531,6 +4532,7 @@
     "Measure angles up to 180°",
     "Draw lines and angles accurately",
     "Regular and irregular polygons",
+    "Sort shapes by lines and angles",
     "Calculate angles around a point",
     "Calculate angles on a straight line"
    ],
