@@ -30,7 +30,7 @@ async function open(b, url, o = {}) {
     try { if (!sessionStorage.getItem('bcInit')) { localStorage.clear(); sessionStorage.setItem('bcInit', '1'); if (o.blank) localStorage.setItem('awsajTK:loadProblem2', 'false'); }
       localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
   }, o);
-  const p = await ctx.newPage(); p.errs = [];
+  const p = await ctx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.errs = [];
   p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));

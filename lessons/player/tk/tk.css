@@ -886,3 +886,16 @@ html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dar
 @keyframes dmOwn { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .wy-svg svg.dm-ownp { animation: none; } }
 .dm-own-e .l { display: block; }
+
+/* Show me: ask, answer, why (Tim, 23 Dec). The question's ? in orange, in the card and in the sum's box; Why and Class echo
+   on their own press, as big as every other step */
+.dm-q { color: #c2410c; font-weight: 900; padding: 0 .1em; }
+.dm-card.ask { border-left-color: #c2410c; background: #fff6ec; } .dm-card.ask .dm-n { background: #c2410c; }
+.wyt .eq-box .dm-q { padding: 0; border: 0; background: none; min-width: 0; }
+.wyt .dm-card.ask :is(.dm-o, .dm-a, .dm-y, .dm-b):has(> .dm-q:only-child) { background: none; border: 0; padding: 0; }
+.eq-box:has(.dm-q) { display: inline-flex; align-items: center; justify-content: center; }
+.wyt .wy-dm .dm-card.why :is(.dm-whyl, .dm-echo) { font-size: 1em; line-height: 1.35; }
+.wyt .wy-dm .dm-card.why .dm-t > :first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+.wyt .wy-dm .dm-card.why .dm-whyl + .dm-echo { border-top: 2px dashed #b9cfe9; margin-top: 8px; padding-top: 8px; }
+.dm-card.why .dm-n .ic { width: 26px; height: 26px; }
+html.dark .dm-card.ask, .wyt.dark .dm-card.ask, html[data-tk-theme="dark"] .dm-card.ask { background: #33261a; } html[data-tk-theme="dark"] .dm-card.ask .dm-q { color: #ffb27a; background: none; border-color: #ffb27a; } html[data-tk-theme="dark"] .eq-box .dm-q { color: #ffb27a; }

@@ -3752,7 +3752,7 @@
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
-      const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
+      const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) askKnow(L, src.why.replace(/^Why\? /, '')); } catch (e) { }
     try { src.goal = model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
@@ -3766,7 +3766,7 @@
         L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
     // L5: the written goal and Why win; the last step already holds its So line
-    if (src.write) { if (src.write.goal) src.goal = src.write.goal; if (src.write.why) { src.why = 'Why? ' + src.write.why; const L = src.steps[src.steps.length - 1]; if (L) { L.ask = src.write.why; L.text = src.write.steps[src.write.steps.length - 1]; L.so = L.text; L.change = ''; } } }
+    if (src.write) { if (src.write.goal) src.goal = src.write.goal; if (src.write.why) { src.why = 'Why? ' + src.write.why; const L = src.steps[src.steps.length - 1]; if (L) { askKnow(L, src.write.why); L.text = src.write.steps[src.write.steps.length - 1]; L.so = L.text; L.change = ''; } } }
     // a number line run never says "track" or "box" for the line it shows (round 6)
     try { if (it.data.model && it.data.model.kind === 'parts' && it.data.model.parts.some(p => p && p.vis === 'hops'))
       src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\b(take|takes)\s+(?!away\b)(?=\d)/gi, (m, w) => w + ' away ').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => src.write ? m : n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
@@ -3778,6 +3778,8 @@
           L.change = c.endsWith(a) ? c.slice(0, c.length - a.length) + both : c ? c + ' · ' + both : both; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + both + '.'; } } } catch (e) { }
     return it.data;
   }
+  // the last step's line in the Guide: ASK is a question, and the reason is what the teacher listens for (it stood in ASK itself)
+  function askKnow(L, why) { L.ask = 'How do you know?'; L.look = Object.assign({}, L.look, { right: why }); }
   // what the Steps show, once the steps and the picture are made: the problem, its answer and the guide's steps with their
   // fractions as on the slide (1⁄4 stacked, never "1 4"; 3 3⁄4, never "334") and decimals whole (4.62, never "4 . 62");
   // the same steps (the guide read again; only when it gives as many steps), so nothing else changes
@@ -4906,8 +4908,9 @@
     if (st.pre && window.AwsajCPA) window.AwsajCPA.paintWrite(st, show);
     if (ask && kp === k && !wrap.querySelector('.ps-colw')) try { askMask(wrap, ask, st.picTx); } catch (e) { }
     if (!ask) st.picTx = picTexts(wrap);
-    const gl = stepGuide(data)[k] || {};
-    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
+    const gl = stepGuide(data)[k] || {}, P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0;   // the Guide (guide3.js) follows the whole walk: Make it, See it, Write it, Know it
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl,
+      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '' } }));
   }
   // rounding's "You decide" (M14, mockup D from A step 3): Rest or Up, tapped before the next step shows what happens; the
   // choice is answered (Yes, or Look again) and kept while the steps are open
@@ -5333,10 +5336,18 @@
     const here = S.list.filter(it => sec.contains(it.el));
     return (here.find(it => it.el === sec) || here.find(it => it.el.classList.contains('picked')) || (here.length === 1 ? here[0] : null) || {}).q || null;
   }
+  // step n (1, 2, 3 ...) of the whole walk: Make it, See it, Write it, Know it
+  function goAt(n) {
+    const st = S.open; if (!st) return state();
+    const P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0, M = st.data.plan.M;
+    if (n <= P1) { st.kn = false; st.pi = Math.max(0, n - 1); st.first = false; showPre(st); return state(); }
+    if (P1 && n > P1 + M) { showKnow(st); return state(); }
+    return go(n - P1);
+  }
   function go(k) { if (S.open) { S.open.pi = -1; S.open.kn = false; show(S.open, (+k || 1) - 1); } return state(); }
 
   window.AwsajSteps = {
-    open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
+    open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,

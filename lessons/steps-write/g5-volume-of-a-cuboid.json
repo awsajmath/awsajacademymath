@@ -191,7 +191,8 @@
    "24 × 8 = 192 cm³."
   ],
   "answer": "6 × 4 × 8 = 192 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 6, "w": 4, "h": 1, "cubes": true, "labs": ["6 cm", "4 cm"]}, {"k": "eq", "rows": ["6 × 4 = 24"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 8, "cubes": true, "labs": ["6 cm", "4 cm", "8 cm"], "t": "8 layers of 24 cubes"}], [{"k": "box", "l": 6, "w": 4, "h": 8, "cubes": true, "labs": ["6 cm", "4 cm", "8 cm"]}, {"k": "eq", "rows": ["24 × 8 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 8, "cubes": true, "labs": ["6 cm", "4 cm", "8 cm"]}, {"k": "eq", "rows": ["24 × 8 = 192", "6 × 4 × 8 = 192"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: the volume of the shape.",
@@ -224,7 +225,8 @@
    "15 × 4 = 60 cm³."
   ],
   "answer": "5 × 3 × 4 = 60 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 3, "h": 1, "cubes": true, "labs": ["5 cm", "3 cm"]}, {"k": "eq", "rows": ["5 × 3 = 15"], "size": 36}], [{"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true, "labs": ["5 cm", "3 cm", "4 cm"], "t": "4 layers of 15 cubes"}], [{"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true, "labs": ["5 cm", "3 cm", "4 cm"]}, {"k": "eq", "rows": ["15 × 4 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 3, "h": 4, "cubes": true, "labs": ["5 cm", "3 cm", "4 cm"]}, {"k": "eq", "rows": ["15 × 4 = 60", "5 × 3 × 4 = 60"], "size": 34}]]
  },
  "youdo-0": {
   "goal": "We find: the volume of the cuboid.",
@@ -241,7 +243,8 @@
    "6 × 5 = 30 cm³."
   ],
   "answer": "3 × 2 × 5 = 30 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "labs": ["3 cm", "2 cm"]}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "labs": ["3 cm", "2 cm", "5 cm"], "t": "5 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "eq", "rows": ["6 × 5 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 5, "cubes": true, "labs": ["3 cm", "2 cm", "5 cm"]}, {"k": "eq", "rows": ["6 × 5 = 30", "3 × 2 × 5 = 30"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: the volume of the cuboid.",
@@ -258,7 +261,8 @@
    "40 × 2 = 80 cm³."
   ],
   "answer": "10 × 4 × 2 = 80 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 10, "w": 4, "h": 1, "cubes": true, "labs": ["10 cm", "4 cm"]}, {"k": "eq", "rows": ["10 × 4 = 40"], "size": 36}], [{"k": "box", "l": 10, "w": 4, "h": 2, "cubes": true, "labs": ["10 cm", "4 cm", "2 cm"], "t": "2 layers of 40 cubes"}], [{"k": "box", "l": 10, "w": 4, "h": 2, "cubes": true, "labs": ["10 cm", "4 cm", "2 cm"]}, {"k": "eq", "rows": ["40 × 2 = ?"], "size": 36}], [{"k": "box", "l": 10, "w": 4, "h": 2, "cubes": true, "labs": ["10 cm", "4 cm", "2 cm"]}, {"k": "eq", "rows": ["40 × 2 = 80", "10 × 4 × 2 = 80"], "size": 34}]]
  },
  "youdo-2": {
   "goal": "We find: the volume of the box.",
@@ -295,7 +299,8 @@
    "35 × 3 = 105 m³."
   ],
   "answer": "7 × 5 × 3 = 105 m³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 7, "w": 5, "h": 1, "cubes": true, "labs": ["7 m", "5 m"]}, {"k": "eq", "rows": ["7 × 5 = 35"], "size": 36}], [{"k": "box", "l": 7, "w": 5, "h": 3, "cubes": true, "labs": ["7 m", "5 m", "3 m"], "t": "3 layers of 35 cubes"}], [{"k": "box", "l": 7, "w": 5, "h": 3, "cubes": true, "labs": ["7 m", "5 m", "3 m"]}, {"k": "eq", "rows": ["35 × 3 = ?"], "size": 36}], [{"k": "box", "l": 7, "w": 5, "h": 3, "cubes": true, "labs": ["7 m", "5 m", "3 m"]}, {"k": "eq", "rows": ["35 × 3 = 105", "7 × 5 × 3 = 105"], "size": 34}]]
  },
  "warm-2": {
   "goal": "We find: 1 fourth + 2 fourths.",
@@ -327,7 +332,8 @@
    "Then I count the layers.",
    "12 × 2 = 24 cm³."
   ],
-  "answer": "4 × 3 × 2 = 24 cm³ (1 layer is 12, 2 layers)."
+  "answer": "4 × 3 × 2 = 24 cm³ (1 layer is 12, 2 layers).",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24", "4 × 3 × 2 = 24"], "size": 34}]]
  },
  "wedo-2": {
   "goal": "We find: all the cuboids with a volume of 24 cm³.",

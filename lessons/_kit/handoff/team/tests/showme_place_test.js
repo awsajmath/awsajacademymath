@@ -10,36 +10,36 @@ const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991), ONLY =
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 // tool, kind, lesson, slide, problem on the slide (-1: the slide), its set-up, steps, the blue words of the last step
 const CASES = [
-  ["column","add","g3-partition-a-mixed-number",1,2,{"op":"+","a":456,"b":238},5,["694"]],
-  ["column","add3","g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",1,3,{"op":"+","a":"4562","b":"3819","mode":"steps"},6,["8,381"]],
+  ["column","add","g3-partition-a-mixed-number",1,2,{"op":"+","a":456,"b":238},6,["694"]],
+  ["column","add3","g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",1,3,{"op":"+","a":"4562","b":"3819","mode":"steps"},8,["8,381"]],
   ["column","subzero","g1-find-change-us-dollars-cents",11,-1,{"op":"-","a":100,"b":45},6,["55"]],
   ["column","decadd","g5-multiply-fractions-by-integers",1,2,{"op":"+","a":3.45,"b":1.2},6,["4.65"]],
   ["column","decsub","g5-area-of-any-triangle",1,2,{"op":"-","a":6.2,"b":2.5},5,["3.7"]],
   ["column","miss","g2-add-two-numbers-across-a-100",12,-1,{"op":"+","a":346,"b":281},4,[]],      // missing digits: each place finds its own box, so a blue digit can come before the end
-  ["column","mul1","g5-area-and-perimeter",1,3,{"op":"x","a":345,"b":6},5,["2,070"]],
-  ["column","short","g5-subtract-mixed-numbers",1,3,{"op":"÷","a":"2,016","b":6,"layout":"short"},6,["336"]],
+  ["column","mul1","g5-area-and-perimeter",1,3,{"op":"x","a":345,"b":6},7,["2,070"]],
+  ["column","short","g5-subtract-mixed-numbers",1,3,{"op":"÷","a":"2,016","b":6,"layout":"short"},8,["336"]],
   ["column","long1","g5-circles",4,1,{"op":"÷","a":"74","b":"2"},9,["37"]],
-  ["column","mul2d","g5-introduction-to-long-division",22,7,{"op":"x","a":124,"b":23},10,["2,852"]],
+  ["column","mul2d","g5-introduction-to-long-division",22,7,{"op":"x","a":124,"b":23},11,["2,852"]],
   ["column","long2d","g5-division-using-factors",21,5,{"op":"÷","a":"3,024","b":"36","mode":"steps"},10,["84"]],
-  ["column","rem","g5-solve-multi-step-problems",22,-1,{"op":"÷","a":268,"b":6,"mode":"steps","layout":"short"},5,["44 r 4"]],
+  ["column","rem","g5-solve-multi-step-problems",22,-1,{"op":"÷","a":268,"b":6,"mode":"steps","layout":"short"},6,["44 r 4"]],
   ["column","mul4","g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",7,-1,{"op":"×","a":4232,"b":2,"mode":"steps"},6,["8,464"]],
-  ["column","three","g1-two-step-problems-us-dollars-cents",11,-1,{"op":"+","a":57,"b":19,"mode":"steps"},4,["76"]],
+  ["column","three","g1-two-step-problems-us-dollars-cents",11,-1,{"op":"+","a":57,"b":19,"mode":"steps"},5,["76"]],
   ["column","sort","g2-subtract-two-numbers-across-a-100",11,-1,{"op":"-","a":752,"b":168},5,["350"]],      // part 1 of 4 (parts_test.js reads the others)
-  ["column","known-div","g4-efficient-division",12,-1,{"op":"÷","a":"15","b":"5","layout":"short"},6,["303","30","300"]],
+  ["column","known-div","g4-efficient-division",12,-1,{"op":"÷","a":"15","b":"5","layout":"short"},7,["303","30","300"]],
   ["column","two-parts","g4-inverse-operations-addition-and-subtraction",24,-1,{"op":"-","a":"9,000","b":"5,850"},9,["3,150"]],
   ["column","tens-line","g4-multiply-a-4-digit-number-by-a-2-digit-number",11,-1,{"op":"×","a":2541,"b":42,"mode":"steps"},4,["101,640","False"]],
-  ["column","regular","g4-perimeter-of-polygons",11,-1,{"op":"÷","a":90,"b":5,"mode":"steps","layout":"short"},4,["18","18"]],
+  ["column","regular","g4-perimeter-of-polygons",11,-1,{"op":"÷","a":90,"b":5,"mode":"steps","layout":"short"},5,["18","18"]],
   ["column","adjust","g4-solve-problems-with-multiplication",8,-1,{"op":"-","a":"3700","b":"37","mode":"steps"},8,["3,663","3,663"]],
   ["column","grid-only","g4-subtract-decimals-with-the-same-number-of-decimal-places",7,-1,{"op":"-","a":"4.68","b":"2.45"},5,["2.23"]],
   ["column","known-dec","g5-divide-decimals-by-integers",7,-1,{"op":"÷","a":"24","b":"2","mode":"steps"},5,["1.2","0.12"]],
-  ["column","unit-compare","g5-imperial-measures",21,5,{"op":"x","a":26,"b":8,"mode":"steps"},4,["208",">"]],
-  ["column","dec-mul1","g5-multiply-decimals-by-integers",8,-1,{"op":"×","a":"2.4","b":3},5,["7.2"]],
+  ["column","unit-compare","g5-imperial-measures",21,5,{"op":"x","a":26,"b":8,"mode":"steps"},5,["208",">"]],
+  ["column","dec-mul1","g5-multiply-decimals-by-integers",8,-1,{"op":"×","a":"2.4","b":3},6,["7.2"]],
   ["column","true-false","g5-solve-problems-with-multiplication",18,-1,{"op":"×","a":"45","b":"99","mode":"steps"},4,["True","True","False"]],
   ["column","circle-equal","g3-subtract-two-4-digit-numbers-no-exchange",22,-1,{"a":"5,400","b":"3,400","op":"-","mode":"steps"},5,["5,400 − 3,400","8,275 − 6,275"]],
   ["column","decs3","g4-add-decimals-with-different-numbers-of-decimal-places",21,-1,{"op":"+","a":"3.2","b":"1.84"},8,["5.971","5.971"]],
   ["column","angle","g5-classify-two-dimensional-figures-in-a-hierarchy",1,2,{"op":"-","a":180,"b":130,"mode":"steps"},6,["50","50°"]],
   ["pvchart","add","g3-partition-a-mixed-number",1,2,{"cols":["H","T","O"],"digits":456},4,["694"]],
-  ["pvchart","sub","g4-decimals-up-to-2-decimal-places",1,3,{"digits":406},4,["148"]],
+  ["pvchart","sub","g4-decimals-up-to-2-decimal-places",1,3,{"digits":406},5,["148"]],
   ["pvchart","dec","g5-shapes-same-area",1,2,{"digits":"0.60","cols":["O","t","h"]},3,["60"]],
   ["pvchart","frac","g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",7,-1,{"cols":["O","t","h"],"digits":"0.34"},3,["34/100"]],
   ["pvchart","unit","g2-make-connections",16,1,{"digits":150,"cols":["H","T","O"]},4,["7 tens"]],
@@ -77,8 +77,8 @@ const CASES = [
   ["pvchart","misspart","g3-flexibly-partition-decimals",18,1,{"cols":["O","t","h"],"digits":"0.91"},3,["0.21"]],
   ["pvchart","hund","g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",10,-1,{"cols":["Th","H","T","O"],"digits":400},3,["10"]],
   ["base10","addx","g3-partition-a-mixed-number",1,2,{"a":456,"b":238,"op":"+"},6,["694"]],
-  ["base10","add4","g5-subtract-mixed-numbers",1,2,{"a":4375,"b":2846,"op":"+"},6,["7,221"]],
-  ["base10","sub0","g4-decimals-up-to-2-decimal-places",1,3,{"a":406,"b":258,"op":"-"},6,["148"]],
+  ["base10","add4","g5-subtract-mixed-numbers",1,2,{"a":4375,"b":2846,"op":"+"},9,["7,221"]],
+  ["base10","sub0","g4-decimals-up-to-2-decimal-places",1,3,{"a":406,"b":258,"op":"-"},7,["148"]],
   ["base10","sub","g4-efficient-strategies-for-adding-and-subtracting-decimals",1,1,{"a":845,"b":321,"op":"-"},5,["524"]],
   ["base10","dec","g5-multiply-fractions-by-integers",1,2,{"a":3.45,"b":1.2,"op":"+","whole":"flat"},4,["4.65"]],
   ["base10","miss","g1-find-change-us-dollars-cents",4,1,{"a":60,"b":40,"op":"+"},4,["40"]],
@@ -174,7 +174,7 @@ function sums(t) {
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
   await ctx.addInitScript(() => { try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* */ } localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
-  const p = await ctx.newPage(); p.setDefaultTimeout(20000); let errs = [], cur = '';
+  const p = await ctx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.setDefaultTimeout(20000); let errs = [], cur = '';
   p.on('pageerror', e => errs.push(String(e).slice(0, 200))); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net::/.test(m.text())) errs.push(m.text().slice(0, 200)); });
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const list = CASES.filter(c => !ONLY || c[0] === ONLY || c[1] === ONLY || (ONLY === 'h2' && c[1].startsWith('h2'))).sort((x, y) => x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0);
