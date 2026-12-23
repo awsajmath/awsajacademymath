@@ -3442,22 +3442,161 @@
     return svg(W, H, s);
   }
   // hundred flats (base ten): n squares of 10 by 10; plain: squares with 100 written in them (See it)
-  function p10Flats(n, plain) {
+  function p10Flats(n, plain, num) {   // num: the count under each square, 100, 200, 300; the last one is asked
     const sz = 100, gx = 124, W = Math.max(300, n * gx + 40); let s = '';
     for (let i = 0; i < n; i++) { const x = 20 + 12 + i * gx, y = 20;
       s += `<rect x="${x}" y="${y}" width="${sz}" height="${sz}" fill="${plain ? '#fff' : '#E8F5E9'}" stroke="${plain ? INK : '#2E7D32'}" stroke-width="2.6"/>`;
       if (plain) s += txt(x + sz / 2, y + sz / 2 + 2, '100', { size: 28, w: 800, fill: '#2E7D32' });
-      else for (let j = 1; j < 10; j++) s += `<line x1="${x + j * 10}" x2="${x + j * 10}" y1="${y}" y2="${y + sz}" stroke="#2E7D32" stroke-width=".8"/><line x1="${x}" x2="${x + sz}" y1="${y + j * 10}" y2="${y + j * 10}" stroke="#2E7D32" stroke-width=".8"/>`; }
-    return svg(W, 140, s);
+      else for (let j = 1; j < 10; j++) s += `<line x1="${x + j * 10}" x2="${x + j * 10}" y1="${y}" y2="${y + sz}" stroke="#2E7D32" stroke-width=".8"/><line x1="${x}" x2="${x + sz}" y1="${y + j * 10}" y2="${y + j * 10}" stroke="#2E7D32" stroke-width=".8"/>`;
+      if (num) s += fdpG(i, x, y, sz, sz + 36) + fdpAt(i, txt(x + sz / 2, y + sz + 22, i === n - 1 ? '?' : (i + 1) * 100, { size: 24, fill: i === n - 1 ? DPV_Q : INK })); }
+    return svg(W, 166, s);
   }
   // n rows of ten 0.1 counters (or bars of 10 parts); ring: a gold ring round the first column (1 of the 10 groups)
-  function p10Tenths(n, ring, bars) {
-    const c = 50, X0 = 30, Y0 = 20, W = X0 * 2 + 10 * c, H = Y0 * 2 + n * c; let s = '';
+  function p10Tenths(n, ring, bars, num) {   // num: the counters of the first group are counted, 1, 2, 3
+    const c = 50, X0 = 52, Y0 = 20, W = X0 * 2 + 10 * c, H = Y0 * 2 + n * c; let s = '';
     for (let r = 0; r < n; r++) for (let i = 0; i < 10; i++) { const x = X0 + i * c, y = Y0 + r * c;
       if (bars) s += `<rect x="${x}" y="${y + 6}" width="${c}" height="${c - 12}" fill="#FCE4EC" stroke="${INK}" stroke-width="2"/>`;
       else s += `<circle cx="${x + c / 2}" cy="${y + c / 2}" r="20" fill="${P10_COL['-1']}" stroke="${INK}" stroke-width="1.2"/>` + txt(x + c / 2, y + c / 2 + 1, '0.1', { size: 13, fill: '#fff' }); }
+    if (num) for (let i = 0; i < n; i++) s += fdpG(i, X0 + 2, Y0 + i * c + 2, c - 4, c - 4) + fdpAt(i, txt(X0 - 24, Y0 + i * c + c / 2 + 1, i + 1, { size: 24 }));
     if (ring) s += `<rect x="${X0 - 4}" y="${Y0 - 2}" width="${c + 8}" height="${n * c + 4}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
     return svg(W, H, s);
+  }
+  // ---- animated Steps (23 Dec): one place value chart with two rows, the digits move from the top row to the bottom row
+  const p10Str = d => { const ks = Object.keys(d).map(Number).filter(q => d[q]); if (!ks.length) return '0'; const h = Math.max(0, ...ks), l = Math.min(0, ...ks); let a = '', b = '';
+    for (let k = h; k >= l; k--) { if (k >= 0) a += d[k] || 0; else b += d[k] || 0; } return a.replace(/\B(?=(\d{3})+$)/g, ',') + (b ? '.' + b : ''); };
+  const p10Sh = (d, sh) => p10Dig(p10Str(Object.fromEntries(Object.keys(d).filter(q => d[q]).map(q => [+q + sh, d[q]]))));
+  const p10Nz = d => Object.keys(d).map(Number).filter(q => d[q]);
+  const p10PP = p => String(p).replace(/^1000$/, '1,000');
+  // the 0s that no digit brings: after the last digit up to the ones, or before the first one (0.08)
+  const p10Late = b => { const n = p10Nz(b), a = Math.min(...n), z = Math.max(...n); return Object.keys(b).map(Number).filter(q => !b[q] && (q < a || q > z)); };
+  // o.top, o.bot {k: digit}; o.cnt/o.cnt2: counters instead (cnt2: where they are now); o.show: places filled in the bottom row; o.sh: the arrows; o.low: the lowest place an arrow starts from; o.boxes;
+  // o.lab: "× 10"; o.new: places that come in now; o.gold: the 0s written in; o.blue: the finished row; o.topAt: the top row comes in; o.tb: gold box on these places of the top row
+  function p10Two(hi, lo, o) {
+    const n = hi - lo + 1, CW = Math.min(104, Math.floor(590 / n)), X0 = 16, RH = 70, GP = o.one ? 0 : 66, HD = 34, W = X0 * 2 + n * CW + (o.one ? 0 : 104), x = k => X0 + (hi - k) * CW, y1 = 8 + HD, y2 = y1 + RH + GP, H = (o.one ? y1 + RH : y2 + RH) + 10, fz = Math.min(42, CW * .62);
+    let s = defs, g = 0; const row = y => { for (let k = hi; k >= lo; k--) s += `<rect x="${x(k)}" y="${y}" width="${CW}" height="${RH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`; if (lo < 0) s += `<circle cx="${x(0) + CW}" cy="${y + RH - 13}" r="5.5" fill="${INK}"/>`; };
+    for (let k = hi; k >= lo; k--) s += `<rect x="${x(k)}" y="8" width="${CW}" height="${HD}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x(k) + CW / 2, 26, P10_HD[k], { size: 19, fill: P10_COL[k] });
+    row(y1); if (!o.one) row(y2);
+    const put = (k, y, v, c, nw, bx) => { const t = txt(x(k) + CW / 2, y + RH / 2 + 2, v, { size: fz, w: 800, fill: c }); if (!nw && !bx) return t; const i = g++; return fdpG(i, x(k) + 5, y + 5, CW - 10, RH - 10) + (nw ? fdpAt(i, t) : t); };
+    // a hidden / before a digit that stands alone: a step that asks "0.3 × 10 = ?" hides the 3 of the result, not the 3 of 0.3
+    if (o.top) for (let k = hi; k >= lo; k--) if (o.top[k] != null) s += put(k, y1, (o.top[k] && p10Nz(o.top).length === 1 ? '<tspan font-size="0">/</tspan>' : '') + o.top[k], INK, o.topAt, (o.tb || []).includes(k));
+    if (o.one) return svg(W, H, s);
+    if (o.sh && o.top) { const nz = p10Nz(o.top), mx = Math.max(...nz), mn = o.low != null ? o.low : Math.min(...nz);
+      for (let k = mx; k >= mn; k--) s += `<path d="M${x(k) + CW / 2} ${y1 + RH + 3}L${x(k + o.sh) + CW / 2} ${y2 - 4}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`; }
+    if (o.bot && o.boxes) Object.keys(o.bot).map(Number).sort((a, b) => b - a).forEach(k => { if (!(o.show || []).includes(k)) s += `<rect x="${x(k) + CW / 2 - 22}" y="${y2 + 9}" width="44" height="${RH - 18}" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.4" stroke-dasharray="6 4"/>`; });
+    if (o.bot) (o.show || []).slice().sort((a, b) => b - a).forEach(k => { s += put(k, y2, o.bot[k], o.blue ? BLUE : (o.gold || []).includes(k) ? '#6E4300' : INK, (o.new || []).includes(k), (o.bb || []).includes(k)); });
+    if (o.lab) { const lx = X0 + n * CW + 10, ly = y1 + RH + GP / 2; s += o.labAt ? fdpG(g, lx - 6, ly - 20, 100, 40) + fdpAt(g, txt(lx, ly, o.lab, { size: 24, fill: '#6E4300', anchor: 'start' })) : txt(lx, ly, o.lab, { size: 24, fill: '#6E4300', anchor: 'start' }); }
+    return svg(W, H, s);
+  }
+  // counters in the same chart, one row: o.cnt where they start, o.moved: they are in their new places (o.sh); o.hops: one arc for each exchange; o.num: the arcs are numbered; o.z: a 0 in these empty places; o.each: gold boxes to count
+  function p10Cn(hi, lo, o) {
+    const c = o.cnt, nz = p10Nz(c), sh = o.sh || 0, n = hi - lo + 1, all = nz.concat(nz.map(k => k + sh)), ll = Math.max(...all.map(k => P10_V(k).length)); let cr = ll >= 7 ? 25 : ll >= 6 ? 22 : 20, CW = n <= 3 ? Math.max(108, Math.min(170, 560 / n)) : 108; const per = n >= 5 ? 2 : 3;
+    CW = Math.min(Math.max(CW, per * (2 * cr + 4) + 4), Math.floor(590 / n)); cr = Math.min(cr, Math.floor((CW - 4) / per / 2) - 2); const cg = 2 * cr + 4, X0 = 20, W = X0 * 2 + n * CW, x = k => X0 + (hi - k) * CW, rows = Math.max(...nz.map(k => Math.ceil(c[k] / per))), HD = 40, RH = Math.max(112, 16 + rows * cg), H = HD + RH + (o.sh || o.room ? 78 : 12);
+    let s = defs, g = 0; const now = o.moved ? Object.fromEntries(nz.map(k => [k + sh, c[k]])) : c;
+    for (let k = hi; k >= lo; k--) s += `<rect x="${x(k)}" y="10" width="${CW}" height="${HD - 10}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x(k) + CW / 2, 26, P10_HD[k], { size: 18, fill: P10_COL[k] }) + `<rect x="${x(k)}" y="${HD}" width="${CW}" height="${RH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+    if (lo < 0) s += `<circle cx="${x(0) + CW}" cy="${HD + RH - 12}" r="6" fill="${INK}"/>`;
+    const pos = (k, i) => [x(k) + CW / 2 + ((i % per) - (per - 1) / 2) * cg, HD + 10 + cr + Math.floor(i / per) * cg];
+    if (o.moved) nz.forEach(k => { if (!now[k]) for (let i = 0; i < c[k]; i++) { const [a, b] = pos(k, i); s += `<circle cx="${a}" cy="${b}" r="${cr}" fill="none" stroke="#B4BCC6" stroke-width="1.6" stroke-dasharray="4 4"/>`; } });
+    else if (sh && !o.noNew) nz.map(k => k + sh).filter(k => !c[k]).forEach(k => { s += `<rect x="${x(k) + 6}" y="${HD + 6}" width="${CW - 12}" height="${RH - 12}" fill="none" stroke="${GOLD}" stroke-width="2.4" stroke-dasharray="7 5"/>`; });
+    for (let k = hi; k >= lo; k--) { const m = now[k] || 0, lab = P10_V(k), fs = Math.max(9, Math.min(lab.length <= 2 ? 15 : lab.length <= 3 ? 13 : 12, Math.floor((2 * cr - 3) / (.56 * lab.length)))); let t = '';
+      for (let i = 0; i < m; i++) { const [a, b] = pos(k, i); t += `<circle cx="${a}" cy="${b}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(a, b + 1, lab, { size: fs, fill: '#fff' }); }
+      if (m && o.each) { t = fdpG(g, x(k) + 4, HD + 4, CW - 8, RH - 8) + t; g++; }
+      if ((o.z || []).includes(k)) { t += fdpG(g, x(k) + CW / 2 - 28, HD + 22, 56, 60) + fdpAt(g, txt(x(k) + CW / 2, HD + 54, '0', { size: 42, w: 800, fill: '#6E4300' })); g++; }
+      s += t; }
+    if (sh) { const y = HD + RH + 5, dir = Math.sign(sh), m = Math.abs(sh), arc = (a, b, h) => `<path d="M${a} ${y}Q${(a + b) / 2} ${y + h} ${b} ${y}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>`, mid = k => x(k) + CW / 2;
+      if (o.hops) { const k0 = sh > 0 ? Math.min(...nz) : Math.max(...nz); for (let i = 0; i < o.hops; i++) { const a = mid(k0 + i * dir), b = mid(k0 + (i + 1) * dir); s += arc(a + dir * -4, b + dir * 4, 34);
+          if (o.num) { s += fdpG(g, (a + b) / 2 - 17, y + 27, 34, 34) + fdpAt(g, txt((a + b) / 2, y + 45, i + 1, { size: 24, w: 800, fill: '#6E4300' })); g++; } } }
+      else if (m === 1) nz.forEach(k => { s += arc(mid(k), mid(k + sh), 30); });
+      else { const k0 = sh > 0 ? Math.min(...nz) : Math.max(...nz); s += arc(mid(k0), mid(k0 + sh), 46) + (o.ask ? '' : txt((mid(k0) + mid(k0 + sh)) / 2, y + 52, `${m} places`, { size: 18, fill: '#6E4300' })); } }
+    return svg(W, H, s);
+  }
+  // the facts of a problem. unk: what is asked (r the result, a the start, p the power); w: the fact worked out (the start is found with the inverse)
+  function p10Fact(a, op, p, r, o) {
+    const PV = { 10: 1, 100: 2, 1000: 3 }, f = Object.assign({ op }, o); let k = p ? PV[String(p).replace(/,/g, '')] : 0; f.unk = !p ? 'p' : a == null ? 'a' : 'r';
+    if (!p) { const da = p10Nz(p10Dig(a)), dr = p10Nz(p10Dig(r)); k = Math.abs(Math.max(...dr) - Math.max(...da)); p = P10_V(k); } f.p = p10PP(p); f.sh = op === '×' ? k : -k;
+    if (f.unk === 'a') { f.r = r; f.a = p10Str(p10Sh(p10Dig(r), -f.sh)); f.wa = r; f.wop = op === '×' ? '÷' : '×'; f.wsh = -f.sh; f.wr = f.a; } else { f.a = a; f.r = r != null && r !== '' ? r : p10Str(p10Sh(p10Dig(a), f.sh)); f.wa = a; f.wop = op; f.wsh = f.sh; f.wr = f.r; }
+    f.d = p10Dig(f.wa); f.b = p10Dig(f.wr); return f;
+  }
+  const p10Rg = F => { const q = F.flatMap(f => p10Nz(f.d).concat(p10Nz(f.b), Object.keys(f.b).map(Number), Object.keys(f.d).map(Number))); return [Math.max(0, ...q), Math.min(0, ...q)]; };
+  // one fact on a line; its unknown is ? until found; st: '' ?, 'ink' found, 'blue' the last step; on: the fact worked on now
+  function p10Eq(f, st, o) {
+    o = o || {}; const z = 30, T = f.sw ? [['p', f.p], ['', '×'], ['a', f.a], ['', '='], ['r', f.r]] : f.rev ? [['r', f.r], ['', '='], ['a', f.a], ['', f.op], ['p', f.p]] : [['a', f.a], ['', f.op], ['p', f.p], ['', '='], ['r', f.r]], w = T.map(t => Math.max(20, dpvTw(t[1], z)) + 14), W = w.reduce((a, b) => a + b, 0) + 24; let x = 12, s = o.on ? `<rect x="1" y="3" width="${W - 2}" height="46" rx="8" fill="#FFF8E1" stroke="none"/>` : '';
+    T.forEach((t, i) => { const u = t[0] === f.unk, c = x + w[i] / 2; if (!u) s += txt(c, 27, t[1], { size: z, fill: INK }); else if (!st) s += txt(c, 27, '?', { size: z, w: 800, fill: DPV_Q }); else s += o.now ? fdpG(0, x + 1, 6, w[i] - 2, 40) + fdpAt(0, txt(c, 27, t[1], { size: z, w: 800, fill: st === 'blue' ? BLUE : INK })) : txt(c, 27, t[1], { size: z, w: 800, fill: st === 'blue' ? BLUE : INK }); x += w[i]; });
+    return svg(W, 52, s);
+  }
+  // counters or squares in a row (at most 10 a row), with a number under each: o.num(i) the text under counter i
+  function p10Row(n, v, k, o) {
+    o = o || {}; const per = Math.min(10, n), c = o.c || 56, X = 20, r = c / 2 - 4, rh = c + (o.num || o.room ? 34 : 8) + (o.box ? 14 : 0), W = Math.max(300, X * 2 + per * c), x0 = (W - per * c) / 2; let s = '';
+    for (let i = 0; i < n; i++) { const x = x0 + (i % per) * c, y = 12 + Math.floor(i / per) * rh; if (o.box) s += `<rect x="${x + 1}" y="${y - 6}" width="${c - 2}" height="${c + 12}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3"/>`;
+      s += `<circle cx="${x + c / 2}" cy="${y + c / 2}" r="${r}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(x + c / 2, y + c / 2 + 1, v, { size: v.length > 3 ? 15 : 17, fill: '#fff' });
+      if (o.num) { const t = o.num(i); s += fdpG(i, x + 1, y + c, c - 2, 30) + fdpAt(i, txt(x + c / 2, y + c + 16, t, { size: 19, fill: t === '?' ? DPV_Q : INK })); } }
+    return svg(W, 18 + Math.ceil(n / per) * rh, s);
+  }
+  const p10Un = '(hundred thousand|ten thousand|million|thousandth|hundredth|tenth|thousand|hundred|ten|one)s?', p10Uk = u => +Object.keys(P10_W).find(k => P10_W[k][0] === u.toLowerCase());
+  // the written steps: the chart of the fact a step works on, filled in as the words say it, and the problem's facts under it
+  function p10Write(F) {
+    const [hi, lo] = p10Rg(F), sy = (x, t) => new RegExp(`(?:=|\\bis|[.:])\\s+${String(x).replace(/[.]/g, '\\.')}(?=\\.?$|\\.\\s)`).test(t), nm = x => new RegExp(`(?<![\\d.,])${String(x).replace(/[.]/g, '\\.')}(?![\\d]|[.,]\\d)`);
+    return (said, now, o) => {
+      const all = o.all, k = o.k, last = o.last, asking = (() => { try { return !!AwsajSteps.state().ask; } catch (e) { return false; } })(), M = all.length, S = i => all[i];
+      const f0 = F[0], eqs = st => F.map((f, i) => p10Eq(f, st(f, i), { on: F.length > 1 && !last && st.on === i, now: st.now === i }));
+      const lines = (st, on, nw) => { const h = (f, i) => st[i]; h.on = on; h.now = nw; return dpvStack(eqs(h), { gap: 2 }); };
+      if (/is 10 hundreds/.test(S(0))) return dpvStack([k === 0 ? p10Row(10, '100', 2, { num: i => i + 1 }) : p10Row(10, '100', 2, { box: true }), lines([last ? 'blue' : ''], 0, last ? 0 : -1)], { gap: 8, w: 640 });
+      if (/^How many 1,000s/.test(S(0))) return dpvStack([p10Row(+f0.r, '1,000', 3, k === 0 ? { room: true, c: 66 } : { c: 66, num: i => i + 1 }), lines([last ? 'blue' : ''], 0, last ? 0 : -1)], { gap: 8 });
+      // which fact each step is about
+      const at = []; let c = 0;
+      for (let i = 0; i < M; i++) { if (i < M - 1 || M === 1) { const t = S(i); for (let j = c; j < F.length; j++) { const f = F[j], uq = F.filter(g => g.wa === f.wa).length === 1; if (new RegExp(nm(f.wa).source + `\\s*${f.wop}\\s*${f.p}(?![\\d,])`).test(t) || (uq && j > c && nm(f.wa).test(t))) { c = j; break; } } } at[i] = c; }
+      const j = at[k], f = F[j], mine = [], st = F.map(() => ''); for (let i = 0; i < M - 1; i++) if (at[i] === j) mine.push(i);
+      const res = f.unk === 'p' ? f.p : f.wr, says = i => { const t = S(i); return f.unk === 'p' ? new RegExp(`[×÷]\\s*${f.p}(?![\\d,])`).test(t) : sy(res, t); };
+      const done = q => { const g = F[q], u = g.unk === 'p' ? g.p : g.wr; for (let i = 0; i <= Math.min(k, M - 2); i++) if (at[i] === q && !(i === k && asking) && (g.unk === 'p' ? new RegExp(`[×÷]\\s*${g.p}(?![\\d,])`).test(S(i)) : sy(u, S(i)))) return i; return -1; };
+      F.forEach((g, q) => { const dn = done(q); st[q] = last ? 'blue' : dn >= 0 ? 'ink' : ''; }); const nw = last ? (F.length === 1 ? 0 : -1) : F.findIndex((g, q) => done(q) === k);
+      const E = lines(st, j, nw), wi = mine.find(i => /\b(?:Write|Put) (?!0 )[\d.,]*\d (?:in|on) /.test(S(i))), nzT = p10Nz(f.d), nzB = p10Nz(f.b), shown = wi == null || k >= wi || last, late = p10Late(f.b), zi = mine.find(i => /Write 0/.test(S(i)));
+      const p = { top: shown ? f.d : null, topAt: k === wi || (wi == null && k === mine[0] && k > 0 && F.length > 1 && 0) };
+      if (f.unk === 'p') {   // both numbers are given: how far did the digits move?
+        const mv = mine.find(i => /mov|became|places? left|places? right/.test(S(i))), on = last || (mv != null && k >= mv && !(asking && k === mv)); Object.assign(p, { bot: f.b, show: Object.keys(f.b).map(Number), lab: `${f.op} ${st[j] ? f.p : '?'}`, labAt: nw === j, sh: on ? f.sh : 0 });
+        if (/^Find the \d/.test(S(k))) { const v = +/^Find the (\d)/.exec(S(k))[1]; p.tb = nzT.filter(q => f.d[q] === v).slice(0, 1); p.bb = p.tb.map(q => q + f.sh); } if (k === wi) p.new = p.show;
+        return dpvStack([p10Two(hi, lo, p), E], { gap: 6 });
+      }
+      const mvs = mine.filter(i => /\bmov|undone by|^Undo/i.test(S(i))), bec = i => { const out = []; for (const m of S(i).matchAll(new RegExp(`(\\d+) ${p10Un} (?:becomes?|became) (\\d+) ${p10Un}`, 'gi'))) { const u = p10Uk(m[4]); if (m[3].length > 1) nzB.forEach(q => out.push(q)); else out.push(u); } const g = new RegExp(`moves from the .* to the ${p10Un}\\.`, 'i').exec(S(i)); if (g) out.push(p10Uk(g[1])); return out; };
+      const cov = mine.flatMap(bec), bl = Math.max(-1, ...mine.filter(z => bec(z).length)), rest = nzB.filter(q => !cov.includes(q)), when = {}, full = mine.find(i => says(i) && !(i === k && asking));
+      Object.keys(f.b).map(Number).forEach(q => { let i; if (nzB.includes(q)) i = rest.includes(q) ? (bl >= 0 ? bl : mvs.length ? mvs[mvs.length - 1] : M - 1) : mine.find(z => bec(z).includes(q)); else if (late.includes(q) && zi != null) i = zi; else { i = Math.max(bl, mvs.length ? mvs[mvs.length - 1] : -1); if (i < 0) i = M - 1; } if (full != null && !(zi != null && late.includes(q) && zi > full)) i = Math.min(i, full); when[q] = i; });
+      const ansNow = asking && says(k), vis = Object.keys(f.b).map(Number).filter(q => last || (when[q] <= k && !(ansNow && when[q] === k)));
+      const lab = `${f.wop} ${f.p}`, labOn = last || mine.some(i => i <= k && new RegExp(`${f.wop}\\s*${f.p}(?![\\d,])`).test(S(i))) || (!mvs.length ? false : k >= mvs[0]);
+      const moved = last || (mvs.length && k >= mvs[0]) || vis.length > 0, trail = late.some(q => q >= 0 && q < Math.min(...nzB)) && zi != null;
+      Object.assign(p, { bot: f.b, show: vis, new: last ? [] : vis.filter(q => when[q] === k), gold: zi != null ? late : [], blue: last && F.length === 1 && f.unk === 'r', boxes: moved, sh: moved ? f.wsh : 0, low: trail ? Math.min(...nzT) : p10Move(f.d, f.wsh).from, lab: labOn ? lab : '' });
+      return dpvStack([p10Two(hi, lo, p), E], { gap: 6 });
+    };
+  }
+  // 4.8 ÷ 0.6: both numbers × 10, then count up in 6s
+  function p10Both(F, o) {
+    const [f, g] = F, n = Math.round(+f.r / +g.r), k = o.k, last = o.last, asking = (() => { try { return !!AwsajSteps.state().ask; } catch (e) { return false; } })(), jump = o.all.findIndex(t => /count up/i.test(t)), on1 = o.all.findIndex(t => /× 10 = /.test(t)), num = k > on1 || (k === on1 && !asking), J = k >= jump, W = 640; let s = defs, t = 0;
+    const cell = (x, y, v, c) => `<rect x="${x}" y="${y}" width="110" height="54" rx="6" fill="#fff" stroke="${INK}" stroke-width="2"/>` + txt(x + 55, y + 28, v, { size: 30, w: 800, fill: c || INK });
+    [[f, 150], [g, 380]].forEach(([q, x]) => { s += cell(x, 8, q.a) + `<path d="M${x + 55} 66L${x + 55} 106" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(x + 70, 86, '× 10', { size: 22, fill: '#6E4300', anchor: 'start' }) + (num ? (k === on1 ? fdpG(t, x + 4, 116, 102, 46) + fdpAt(t++, cell(x, 112, q.r)) : cell(x, 112, q.r)) : cell(x, 112, '?', DPV_Q)); });
+    s += txt(320, 36, '÷', { size: 32 }) + txt(320, 140, '÷', { size: 32 });
+    const y = 246, X = i => 34 + i * (W - 68) / n, B = [];
+    if (J) { s += `<line x1="${X(0)}" x2="${X(n)}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3"/>`; for (let i = 0; i <= n; i++) s += `<line x1="${X(i)}" x2="${X(i)}" y1="${y - 8}" y2="${y + 8}" stroke="${INK}" stroke-width="2.4"/>` + txt(X(i), y + 26, i * +g.r, { size: 21 });
+      for (let i = 0; i < n; i++) { const a = X(i), b = X(i + 1), z = `<path d="M${a} ${y - 6}Q${(a + b) / 2} ${y - 56} ${b - 2} ${y - 8}" fill="none" stroke="${GOLD}" stroke-width="3.4" marker-end="url(#cpaAh)"/>` + (i < n - 1 || last || !asking ? txt((a + b) / 2, y - 46, i + 1, { size: 18, fill: '#6E4300' }) : ''); s += k === jump ? fdpG(t, a + 2, y - 58, b - a - 4, 48) + fdpAt(t++, z) : z; } }
+    const L = [[`${f.r} ÷ ${g.r} = `, n], [`${f.a} ÷ ${g.a} = `, n]]; let e = ''; L.forEach(([a, r], i) => { const x = i ? 470 : 170, w = dpvTw(a, 28); if (num || i) e += txt(x + w / 2 - 14, 306, a.trim(), { size: 28, anchor: 'end' }) + txt(x + w / 2 + 6, 306, last ? r : '?', { size: 28, w: 800, fill: last ? BLUE : DPV_Q }); });
+    return svg(W, 332, s + e);
+  }
+  // the second fact in one or two steps. st 0: its number, 1: the counters or digits move, 2: the 0s; make: counters; z: the 0s come in a later step
+  function p10Sec(g, hi, lo, st, make, z) {
+    const e = p10Eq(g, ''), late = p10Late(g.b), Z = Object.keys(g.b).map(Number), dg = Z.filter(q => !(z && late.includes(q))), way = g.unk === 'p';
+    if (make) return dpvStack([e, p10Cn(hi, lo, Object.assign({ cnt: Object.fromEntries(p10Nz(g.d).map(q => [q, g.d[q]])), room: true }, st ? { sh: g.wsh, moved: true, ask: way, z: st === 2 ? late : [] } : {}))], { gap: 2 });
+    if (way) return dpvStack([e, p10Two(hi, lo, { top: g.d, bot: g.b, show: Z, lab: `${g.op} ?`, sh: st ? g.sh : 0 })], { gap: 4 });
+    if (!st) return dpvStack([e, p10Two(hi, lo, { top: g.d, topAt: true })], { gap: 4 });
+    const tr = z && late.some(q => q >= 0 && q < Math.min(...p10Nz(g.b)));
+    return dpvStack([e, p10Two(hi, lo, { top: g.d, bot: g.b, boxes: true, show: st === 2 ? Z : dg, new: st === 2 ? late : dg, gold: z ? late : [], sh: g.wsh, low: tr ? Math.min(...p10Nz(g.d)) : p10Move(g.d, g.wsh).from, lab: `${g.wop} ${g.p}` })], { gap: 4 });
+  }
+  // 1 place is × 10, 2 places × 100, 3 places × 1,000
+  function p10Key(op, i) {
+    let s = ''; [['1 place', '10'], ['2 places', '100'], ['3 places', '1,000']].forEach(([a, b], j) => { const x = 8 + j * 188; s += fdpG(i + j, x, 4, 180, 44) + fdpAt(i + j, `<rect x="${x + 2}" y="6" width="176" height="40" rx="8" fill="#fff" stroke="${MUTE}" stroke-width="1.8"/>` + txt(x + 90, 27, `${a}: ${op} ${b}`, { size: 19 })); });
+    return svg(580, 52, s);
+  }
+  // the highest counters are each exchanged for ten of the next place: 1 hundred, an arrow, ten 10s
+  function p10Tens(cnt, u) {
+    const n = cnt[u], v = P10_V(u), w = P10_V(u - 1), rest = cnt[u - 1] || 0, c = 50, X = 20, W = 640; let s = defs; const R = (x, y, k, t) => `<circle cx="${x}" cy="${y}" r="21" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(x, y + 1, t, { size: t.length > 3 ? 12 : 14, fill: '#fff' });
+    for (let i = 0; i < n; i++) { const y = 36 + i * 58; let t = `<path d="M${X + 56} ${y}L${X + 88} ${y}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><rect x="${X + 98}" y="${y - 26}" width="${10 * c + 8}" height="52" rx="12" fill="none" stroke="${GOLD}" stroke-width="3"/>`; for (let j = 0; j < 10; j++) t += R(X + 127 + j * c, y, u - 1, w); s += R(X + 26, y, u, v) + fdpG(i, X + 98, y - 26, 10 * c + 8, 52) + fdpAt(i, t); }
+    for (let j = 0; j < rest; j++) s += R(X + 127 + j * c, 40 + n * 58, u - 1, w);
+    return svg(W, 20 + (n + (rest ? 1 : 0)) * 58, s);
   }
   // missing numbers (the chart run backwards): "÷ 10 = 36", "× 100 = 6,500", "10 × = 580", "Find the start number. ÷ 100 = 0.594" (the start),
   // "26 × ☐ = 2,600", "332 ÷ = 0.332" (the power). undefined: not a missing number problem; null: one, but left out.
@@ -3483,37 +3622,42 @@
     const num = x => +String(x).replace(/,/g, ''), ok = new Set(facts.concat(tail ? [tail] : []).flatMap(f => [f.a, f.p, f.r].filter(Boolean).map(x => String(num(x)))).concat(['1', '10', '100', '1000']));
     if ((t.match(/\d[\d,]*(?:\.\d+)?/g) || []).some(x => !ok.has(String(num(x))))) return null;
     if (facts.some(f => f.p && f.op === '×' && f.p === '10' && !f.r.includes('.') && num(f.r) <= 120)) return null;   // × 10 = 80: a times-table fact
-    const f = facts[0], quick = ctx.mode === 'quick', out = (make, see) => ({ type: 'powers-of-10', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see });
+    const FA = facts.map(g => p10Fact(g.a || null, g.op, g.p || null, g.r, { sw: g.sw, rev: g.rev })).concat(tail ? [p10Fact(tail.a, tail.op, tail.p, null, { rev: true })] : []), [RH, RL] = p10Rg(FA), WR = p10Write(FA), GF = FA[1];
+    const f = facts[0], quick = ctx.mode === 'quick', out = (make, see) => cuMark({ type: 'powers-of-10', make: quick ? [] : make, see: quick ? see.slice(0, 1) : see }, WR);
     // the second fact, as typed on the card; "Do the same" only when it is undone the same way (second design check, 18 Dec)
     const PF = x => x.replace('1000', '1,000'), fx = g => g.sw ? `${PF(g.p)} × ☐ = ${g.r}` : g.rev ? `${g.r} = ☐ ${g.op} ${PF(g.p)}` : `${g.a || '☐'} ${g.op} ${g.p ? PF(g.p) : '☐'} = ${g.r}`;
     const dirOf = g => (g.a ? g.op === '×' : g.op === '÷') ? 'left' : 'right';   // which way the digits move to find the blank
-    const more = tail ? (() => { const sh2 = tail.op === '×' ? PV[tail.p] : -PV[tail.p], out = [{ text: `Now ☐ = ${tail.a} ${tail.op} ${PF(tail.p)}.` },
-        { text: `${tail.op === '×' ? 'Multiply' : 'Divide'} ${tail.a} by ${PF(tail.p)}. Each digit moves ${PV[tail.p] === 1 ? '1 place' : `${PV[tail.p]} places`} to the ${sh2 > 0 ? 'left' : 'right'}.` }];
-        if (p10Move(p10Dig(tail.a), sh2).zero) out.push({ text: 'Write 0 in each empty box.' }); return out; })()
+    const more = tail ? (() => { const sh2 = tail.op === '×' ? PV[tail.p] : -PV[tail.p], out = [{ text: `Now ☐ = ${tail.a} ${tail.op} ${PF(tail.p)}.`, st: 0 },
+        { text: `${tail.op === '×' ? 'Multiply' : 'Divide'} ${tail.a} by ${PF(tail.p)}. Each digit moves ${PV[tail.p] === 1 ? '1 place' : `${PV[tail.p]} places`} to the ${sh2 > 0 ? 'left' : 'right'}.`, st: 1 }];
+        if (p10Move(p10Dig(tail.a), sh2).zero) out.push({ text: 'Write 0 in each empty box.', st: 2 }); return out; })()
       : facts.length > 1 ? (() => { const g = facts[1], same = !g.a === !f.a && g.op === f.op, out = [];
       const zero = !g.a && p10Move(p10Dig(g.r), g.op === '÷' ? PV[g.p] : -PV[g.p]).zero, zero1 = !f.a && p10Move(p10Dig(f.r), f.op === '÷' ? PV[f.p] : -PV[f.p]).zero;
-      if (same) { out.push({ text: `Do the same for ${fx(g)}.` }); if (zero && !zero1) out.push({ text: 'Write 0 in each empty box.' }); return out; }
-      out.push({ text: `Now ${fx(g)}.` });
-      if (!g.a) { out.push({ text: `Work backwards. ${g.op === '÷' ? 'Multiply' : 'Divide'} ${g.r} by ${PF(g.p)}.` }); if (zero) out.push({ text: 'Write 0 in each empty box.' }); }
-      else out.push({ text: `${dirOf(g) !== dirOf(f) ? 'This time the digits move' : 'The digits move'} to the ${dirOf(g)}. How many places?` });
+      if (same) { out.push({ text: `Do the same for ${fx(g)}.`, st: 1 }); if (zero && !zero1) out.push({ text: 'Write 0 in each empty box.', st: 2 }); return out; }
+      out.push({ text: `Now ${fx(g)}.`, st: 0 });
+      if (!g.a) { out.push({ text: `Work backwards. ${g.op === '÷' ? 'Multiply' : 'Divide'} ${g.r} by ${PF(g.p)}.`, st: 1 }); if (zero) out.push({ text: 'Write 0 in each empty box.', st: 2 }); }
+      else out.push({ text: `${dirOf(g) !== dirOf(f) ? 'This time the digits move' : 'The digits move'} to the ${dirOf(g)}. How many places?`, st: 1 });
       return out; })() : null;
+    // the pictures of the second fact: st 0 the number, 1 its counters or digits move, 2 the 0s are written
+    const zLast = more && more.some(x => x.st === 2), moreM = () => more.map(x => ({ text: x.text, pic: () => p10Sec(GF, RH, RL, x.st, true, zLast) })), moreS = () => more.map(x => ({ text: x.text, pic: () => p10Sec(GF, RH, RL, x.st, false, zLast) }));
     if (!f.a) {   // the start is missing: undo the operation
       const k = PV[f.p], PP = f.p.replace('1000', '1,000'), sh = f.op === '÷' ? k : -k, back = f.op === '÷' ? '×' : '÷', d = p10Dig(f.r), rg = p10Range(d, sh); if (!rg) return null;
       const [lo, hi] = rg, cnt = {}; Object.keys(d).forEach(q => { if (d[q]) cnt[q] = d[q]; }); if (Object.values(cnt).some(n => n > 9)) return null;
       const newCols = Object.keys(cnt).map(Number).map(q => q + sh).filter(q => !cnt[q]), pl = k === 1 ? '1 place' : `${k} places`, dir = sh > 0 ? 'left' : 'right';
-      const mv = p10Move(d, sh), chA = () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${back} ${PP}`, from: mv.from, bx: p10Bx(d, sh) });
-      const make = [{ text: `The end number is ${f.r}. Make ${f.r} with place value counters: ${p10Parts(d)}.`, pic: () => p10Chart(hi, lo, { cnt }) },
-        { text: `Work backwards. The start was ${f.op === '÷' ? 'divided' : 'multiplied'} by ${PP}, so ${f.op === '÷' ? 'multiply' : 'divide'} by ${PP}.` },
-        { text: `Exchange each counter for one ${PP} times ${sh > 0 ? 'bigger' : 'smaller'}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
-        { text: `Each counter moves ${pl} to the ${dir}.` },
-        { text: 'Count the new counters. That is the start number.' }];
-      const see = [{ text: `Draw a place value chart. Write ${f.r}.`, pic: () => p10Chart(hi, lo, { digits: d }) },
-        { text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chA },
-        { text: 'Write the digits in their new places.' }];
-      if (mv.zero) see.push({ text: 'Write 0 in each empty box.' });
-      see.push({ text: `Check: does the start ${f.op} ${PP} make ${f.r}?` });
-      if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chA }] };
-      if (more) { make.push(...more); see.push(...more); }
+      const mv = p10Move(d, sh), chA = () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${back} ${PP}`, from: mv.from, bx: p10Bx(d, sh) }), FB = p10Fact(f.r, back, f.p), F1 = FA[0];
+      const mk = o => dpvStack([p10Cn(RH, RL, Object.assign({ cnt, room: true }, o)), p10Eq(F1, ''), o.w ? p10Eq(FB, '') : svg(300, 52, '')], { gap: 2, w: 420 });
+      const late = p10Late(FB.b), dg = Object.keys(FB.b).map(Number).filter(q => !(mv.zero && late.includes(q))), sw = o => dpvStack([p10Two(RH, RL, Object.assign({ top: d }, o)), p10Eq(F1, '')], { gap: 4 }), LB = { bot: FB.b, boxes: true, sh, low: mv.zero ? Math.min(...p10Nz(d)) : mv.from, lab: `${back} ${PP}` };
+      const make = [{ text: `The end number is ${f.r}. Make ${f.r} with place value counters: ${p10Parts(d)}.`, pic: () => mk({}) },
+        { text: `Work backwards. The start was ${f.op === '÷' ? 'divided' : 'multiplied'} by ${PP}, so ${f.op === '÷' ? 'multiply' : 'divide'} by ${PP}.`, pic: () => mk({ w: true }) },
+        { text: `Exchange each counter for one ${PP} times ${sh > 0 ? 'bigger' : 'smaller'}.`, pic: () => mk({ w: true, sh }) },
+        { text: `Each counter moves ${pl} to the ${dir}.`, pic: () => mk({ w: true, sh, moved: true }) },
+        { text: 'Count the new counters. That is the start number.', pic: () => mk({ w: true, sh, moved: true, each: true }) }];
+      const see = [{ text: `Draw a place value chart. Write ${f.r}.`, pic: () => sw({ topAt: true }) },
+        { text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: () => sw(LB) },
+        { text: 'Write the digits in their new places.', pic: () => sw(Object.assign({ show: dg, new: dg }, LB)) }];
+      if (mv.zero) see.push({ text: 'Write 0 in each empty box.', pic: () => sw(Object.assign({ show: dg.concat(late), new: late, gold: late }, LB)) });
+      see.push({ text: `Check: does the start ${f.op} ${PP} make ${f.r}?`, pic: () => sw({ top: FB.b, bot: d, show: Object.keys(d).map(Number), new: Object.keys(d).map(Number), boxes: true, sh: -sh, lab: `${f.op} ${PP}` }) });
+      if (quick) return cuMark({ type: 'powers-of-10', make: [], see: [{ text: `Undo ${f.op} ${PP} with ${back} ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chA }] }, WR);
+      if (more) { make.push(...moreM()); see.push(...moreS()); }
       return out(make, see);
     }
     // the power is missing: how many places did each digit move?
@@ -3521,17 +3665,19 @@
     if (!ka.length || ka.length !== kr.length) return null;
     const sh = Math.max(...kr) - Math.max(...ka); if (![1, 2, 3].includes(Math.abs(sh)) || (sh > 0) !== (f.op === '×') || ka.some(q => da[q] !== dr[q + sh])) return null;
     const lo = Math.min(...ka, ...kr, 0), hi = Math.max(...ka, ...kr, 0); if (hi > 6 || lo < -3 || hi - lo > 7) return null;
-    const make = [{ text: `Make ${f.a} with place value counters: ${p10Parts(da)}.`, pic: () => p10Chart(hi, lo, { cnt: Object.fromEntries(ka.map(q => [q, da[q]])) }) },
-      { text: `Exchange each counter for one 10 times ${sh > 0 ? 'bigger' : 'smaller'}.` },
-      { text: `Is it ${f.r} yet? If not, do it again.` },
-      { text: `Count the exchanges: 1 is ${f.op} 10, 2 is ${f.op} 100, 3 is ${f.op} 1,000.` }];
+    const cn = Object.fromEntries(ka.map(q => [q, da[q]])), F1 = FA[0], mk = o => dpvStack([p10Cn(RH, RL, Object.assign({ cnt: cn, room: true }, o)), p10Eq(F1, '')], { gap: 2 });
+    const make = [{ text: `Make ${f.a} with place value counters: ${p10Parts(da)}.`, pic: () => mk({}) },
+      { text: `Exchange each counter for one 10 times ${sh > 0 ? 'bigger' : 'smaller'}.`, pic: () => mk({ sh: Math.sign(sh), moved: true, hops: 1 }) },
+      { text: `Is it ${f.r} yet? If not, do it again.`, pic: () => mk({ sh, moved: true, hops: Math.abs(sh), each: true }) },
+      { text: `Count the exchanges: 1 is ${f.op} 10, 2 is ${f.op} 100, 3 is ${f.op} 1,000.`, pic: () => mk({ sh, moved: true, hops: Math.abs(sh), num: true }) }];
     const look = /look at the (?:place value )?chart/i.test(t), way = /\bto the\s*(?:[.☐□_]|$)/i.test(tt.replace(/to the\s+(left|right)\b/gi, ''));   // "The digits moved __ places to the __": the way is asked too
-    const pic1 = () => p10Chart(hi, lo, { digits: da, boxes: true, digits2: dr, label: `${f.op} ?` });
+    const all2 = Object.keys(dr).map(Number), pw = o => dpvStack([p10Two(RH, RL, Object.assign({ top: F1.d, bot: F1.b, show: all2, lab: `${f.op} ?` }, o)), p10Eq(F1, '')], { gap: 4 });
+    const pic1 = () => pw({ topAt: !look, new: look ? [] : all2 }), pic2 = () => pw({ sh }), pic3 = () => dpvStack([p10Two(RH, RL, { top: F1.d, bot: F1.b, show: all2, lab: `${f.op} ?`, sh }), p10Key(f.op, 0), p10Eq(F1, '')], { gap: 4 }), pic4 = () => dpvStack([p10Two(RH, RL, { top: F1.d, bot: F1.b, show: all2, lab: `${f.op} ?`, sh }), p10Key(f.op, 0), p10Eq(F1, '')], { gap: 4 });
     const see = way ? [{ text: look ? 'Look at the place value chart.' : `Draw a place value chart. Write ${f.a}, and ${f.r} under it.`, pic: pic1 },
-        { text: 'Which way did each digit move? How many places?' }, { text: `1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.` }]
+        { text: 'Which way did each digit move? How many places?', pic: pic2 }, { text: `1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.`, pic: pic3 }]
       : [{ text: look ? `Look at the place value chart: ${f.a}, and ${f.r} under it.` : `Draw a place value chart. Write ${f.a}, and ${f.r} under it.`, pic: pic1 },
-        { text: `How many places did each digit move to the ${sh > 0 ? 'left' : 'right'}? 1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.` }];
-    if (more) { make.push(...more); see.push(...more); }
+        { text: `How many places did each digit move to the ${sh > 0 ? 'left' : 'right'}? 1 place is ${f.op} 10, 2 places ${f.op} 100, 3 places ${f.op} 1,000.`, pic: pic4 }];
+    if (more) { make.push(...moreM()); see.push(...moreS()); }
     return out(make, see);
   }
   T.push({ id: 'powers-of-10', match(t, ctx) {
@@ -3551,7 +3697,7 @@
     if (/missing/i.test(t0) && !inv2) return null;
     const facts = [];
     for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${N}\\s*([×÷])\\s*${P}(?![\\d,])\\s*=`, 'g'))) facts.push({ a: m[1], op: m[2], p: m[3] });
-    for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${P}\\s*×\\s*${N}(?![\\d,.])\\s*=`, 'g'))) facts.push({ a: m[2], op: '×', p: m[1] });
+    for (const m of t.matchAll(new RegExp(`(?<![\\d.,])${P}\\s*×\\s*${N}(?![\\d,.])\\s*=`, 'g'))) facts.push({ a: m[2], op: '×', p: m[1], sw: true });
     if (!facts.length) { const m = new RegExp(`\\b(Multiply|Divide) ${N} by ${P}\\b`, 'i').exec(t); if (m) facts.push({ a: m[2], op: /^m/i.test(m[1]) ? '×' : '÷', p: m[3] }); }
     if (!facts.length) { let m = new RegExp(`\\b${P} times the size of ${N}(?![\\d,])`, 'i').exec(t); if (m) facts.push({ a: m[2], op: '×', p: m[1] });   // "What is 10 times the size of 274?"
       else if ((m = new RegExp(`\\bone-tenth (?:the size )?of ${N}(?![\\d,])`, 'i').exec(t))) facts.push({ a: m[1], op: '÷', p: '10' }); }   // "What is one-tenth the size of 430?"
@@ -3579,26 +3725,29 @@
     const exW = ks.filter(q => d[q]).sort((x, y) => y - x).map(q => `each ${P10_V(q)} for a ${P10_V(q + sh)}`);
     const exS = exW.length > 1 ? `${exW.slice(0, -1).join(', ')} and ${exW[exW.length - 1]}` : exW[0];
     const newCols = []; ks.filter(q => d[q]).forEach(q => { if (!cnt[q + sh]) newCols.push(q + sh); });
-    const mv = p10Move(d, sh);
+    const mv = p10Move(d, sh), FA = facts.map(g => p10Fact(g.a, g.op, g.p, null, { sw: g.sw })), F1 = FA[0], late = p10Late(F1.b), dg = Object.keys(F1.b).map(Number).filter(q => !(mv.zero && late.includes(q)));
+    if (inv2) FA.push(p10Fact(null, inv2.op, inv2.p, inv2.r));
+    const [RH, RL] = p10Rg(FA), WP = p10Write(FA), WR = /whole number/i.test(t) && FA.length === 2 && / ÷ =/.test(t) ? (a, b, o) => p10Both(FA, o) : WP, RET = r => cuMark(r, WR);
+    const mk = o => p10Cn(RH, RL, Object.assign({ cnt, room: true }, o)), LB = { bot: F1.b, boxes: true, sh, low: mv.zero && late.some(q => q >= 0 && q < Math.min(...p10Nz(F1.b))) ? Math.min(...p10Nz(d)) : mv.from, lab: `${f.op} ${PP}` }, sw = o => p10Two(RH, RL, Object.assign({ top: d }, o));
     const more = facts.length > 1 ? `Do the same for ${facts.slice(1).map(g => `${g.a} ${g.op} ${g.p.replace('1000', '1,000')}`).join(' and ')}.` : null;
     // a later fact that needs a 0 the first one did not (2.4 ÷ 100, 8 ÷ 10): its own zero step (second design check, 18 Dec)
     const zMore = facts.length > 1 && !mv.zero && facts.slice(1).some(g => p10Move(p10Dig(g.a), g.op === '×' ? KP[g.p] : -KP[g.p]).zero);
     const by1 = new RegExp(`(?<![\\d.,])${A.replace(/[.]/g, '\\.')}\\s*([×÷])\\s*1(?![\\d,.])\\s*=`).exec(t);   // "123 ÷ 1 =" before the facts
     const intA = !A.includes('.'), lead = /place value chart|on the chart/i.test(t) ? 'Look at the place value chart.' : 'Draw a place value chart.';
-    const chartArrows = () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${f.op} ${PP}`, from: mv.from, bx: p10Bx(d, sh) });
-    let see = [{ text: `${lead} Write ${A}.`, pic: () => p10Chart(hi, lo, { digits: d }) },
+    const chartArrows = () => sw(LB);
+    let see = [{ text: `${lead} Write ${A}.`, pic: () => sw({ topAt: true }) },
       { text: `${opV} by ${PP}. Each digit moves ${pl} to the ${dir}.`, pic: chartArrows },
-      { text: 'Write the digits in their new places.' }];
+      { text: 'Write the digits in their new places.', pic: () => sw(Object.assign({ show: dg, new: dg }, LB)) }];
     if (/\bchain\b/i.test(t) && k > 1) {   // "Complete the chain" (÷ 10 three times): one step per link (second design check, 18 Dec)
-      const m1 = p10Move(d, Math.sign(sh)), links = [];
-      for (let i = 1; i <= k; i++) links.push({ text: `${i === 1 ? 'First' : 'Then'} ${f.op} 10: each digit moves 1 place to the ${dir}.`, pic: i === 1 ? () => p10Chart(hi, lo, { digits: d, arrows: Math.sign(sh), boxes: true, label: `${f.op} 10`, from: m1.from, bx: p10Bx(d, Math.sign(sh)) }) : undefined });
+      const links = [], s1 = Math.sign(sh);
+      for (let i = 1; i <= k; i++) links.push({ text: `${i === 1 ? 'First' : 'Then'} ${f.op} 10: each digit moves 1 place to the ${dir}.`, pic: () => { const a = p10Sh(d, s1 * (i - 1)), b = p10Sh(d, s1 * i), q = i === k ? [] : Object.keys(b).map(Number); return p10Two(RH, RL, { top: a, bot: b, boxes: true, show: q, new: q, sh: s1, low: Math.min(...p10Nz(a)), lab: `${f.op} 10` }); } });
       see.splice(1, 1, ...links, { text: `${f.op} ${PP} is ${f.op} 10 ${k === 2 ? 'two' : 'three'} times. Each digit moves ${pl} to the ${dir}.`, pic: chartArrows }); }
-    if (mv.zero) see.push({ text: 'Write 0 in each empty box.' });
+    if (mv.zero) see.push({ text: 'Write 0 in each empty box.', pic: () => sw(Object.assign({ show: dg.concat(late), new: late, gold: late }, LB)) });
     let make = [
-      { text: `Make ${A} with place value counters: ${partS}.`, pic: () => p10Chart(hi, lo, { cnt }) },
-      { text: `${opV} by ${PP}. Exchange ${exS}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
-      { text: `Each counter moves ${pl} to the ${dir}.` },
-      { text: 'Count the new counters. What number is it?' }];
+      { text: `Make ${A} with place value counters: ${partS}.`, pic: () => mk({}) },
+      { text: `${opV} by ${PP}. Exchange ${exS}.`, pic: () => mk({ sh }) },
+      { text: `Each counter moves ${pl} to the ${dir}.`, pic: () => mk({ sh, moved: true }) },
+      { text: 'Count the new counters. What number is it?', pic: () => mk({ sh, moved: true, each: true }) }];
     const one = facts.length === 1 && intA;
     // ---- the card's own model (design check, 18 Dec)
     if (/Gattegno/i.test(t)) {   // "Use the Gattegno chart. What is 3 ÷ 10? What is 80 ÷ 100?": find the number, go down 1 row for ÷ 10
@@ -3609,42 +3758,43 @@
       gs.forEach((x, i) => { const ud = x.m > 0 ? 'up' : 'down', n = Math.abs(x.m), rw = n === 1 ? '1 row' : `${n} rows`, GP = x.g.p.replace('1000', '1,000');
         see.push({ text: `${i ? 'Now find' : 'Look at the Gattegno chart. Find'} ${x.g.a}.`, pic: () => p10Gattegno(gh, gl, { ring: [x.q, x.v], hide }) });
         see.push({ text: `${x.g.op} ${GP}: go ${ud} ${rw}, in the same column. What number is in the box?`, pic: () => p10Gattegno(gh, gl, { ring: [x.q, x.v], to: [x.q + x.m, x.v], hide }) }); });
-      if (more) make.push({ text: more });
-      if (quick) return { type: 'powers-of-10', make: [], see: see.slice(1, 2) };
-      return { type: 'powers-of-10', make, see };
+      if (more) make.push({ text: more, pic: () => dpvStack(FA.slice(1).map(g => p10Sec(g, RH, RL, 1, true)), { gap: 6 }) });
+      if (quick) return RET({ type: 'powers-of-10', make: [], see: see.slice(1, 2) });
+      return RET({ type: 'powers-of-10', make, see });
     }
     if (one && f.op === '÷' && k <= 2 && nzMin >= k && (k === 1 ? /=\s*tens\b|for tens|how many tens/i : /=\s*hundreds\b|how many hundreds|exchange the thousand/i).test(t)) {   // "220 = tens": count the tens
       const up = Object.keys(cnt).map(Number).filter(q => q > k), unit = P10_W[k][1], pv = P10_V(k);
       if (up.length <= 1 && (!up.length || up[0] - 1 === k)) {
-        make = [{ text: `Make ${A} with place value counters: ${partS}.`, pic: () => p10Chart(hi, lo, { cnt }) }];
-        if (up.length) make.push({ text: /\b1 hundred\s*=\s*(?:[☐□_]\s*)?tens\b/i.test(t) ? `Exchange ${cnt[up[0]] === 1 ? 'the' : 'each'} ${P10_V(up[0])} for ${P10_V(up[0] - 1)}s. How many ${P10_V(up[0] - 1)}s make 1 ${P10_W[up[0]][0]}?` : `Exchange each ${P10_V(up[0])} for ten ${P10_V(up[0] - 1)}s.`, pic: () => p10Chart(hi, lo, { cnt, arrows: -1, only: up, newCols: cnt[up[0] - 1] ? [] : [up[0] - 1] }) });
-        make.push({ text: `Count the ${unit}. How many ${pv}s?` }, { text: `The number of ${unit} is ${A} ÷ ${PP}.` });
-        if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] };
-        return { type: 'powers-of-10', make, see };
+        make = [{ text: `Make ${A} with place value counters: ${partS}.`, pic: () => mk({}) }];
+        if (up.length) make.push({ text: /\b1 hundred\s*=\s*(?:[☐□_]\s*)?tens\b/i.test(t) ? `Exchange ${cnt[up[0]] === 1 ? 'the' : 'each'} ${P10_V(up[0])} for ${P10_V(up[0] - 1)}s. How many ${P10_V(up[0] - 1)}s make 1 ${P10_W[up[0]][0]}?` : `Exchange each ${P10_V(up[0])} for ten ${P10_V(up[0] - 1)}s.`, pic: () => p10Tens(cnt, up[0]) });
+        const nT = +F1.r.replace(/,/g, ''), eT = q => dpvStack([p10Row(nT, pv, k, { num: i => i === nT - 1 ? '?' : i + 1 }), q ? p10Eq(F1, '') : svg(300, 52, '')], { gap: 4 });
+        make.push({ text: `Count the ${unit}. How many ${pv}s?`, pic: () => eT(false) }, { text: `The number of ${unit} is ${A} ÷ ${PP}.`, pic: () => eT(true) });
+        if (quick) return RET({ type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] });
+        return RET({ type: 'powers-of-10', make, see });
       }
     }
     if (one && f.op === '×' && k === 2 && /^[1-9]$/.test(A) && /count the hundreds/i.test(t)) {   // "Count the hundreds. 4 × 100 =": hundred flats
-      make = [{ text: `Take ${A} hundred flat${A === '1' ? '' : 's'}.`, pic: () => p10Flats(+A) }, { text: 'Count them in 100s.' }, { text: `${A} hundred${A === '1' ? '' : 's'} is ${A} × 100. What number is it?` }];
-      see = [{ text: `Draw ${A} square${A === '1' ? '' : 's'}. Write 100 in each.`, pic: () => p10Flats(+A, true) }, { text: 'Count in 100s.' }];
-      if (quick) return { type: 'powers-of-10', make: [], see: see.slice(0, 1) };
-      return { type: 'powers-of-10', make, see };
+      make = [{ text: `Take ${A} hundred flat${A === '1' ? '' : 's'}.`, pic: () => p10Flats(+A) }, { text: 'Count them in 100s.', pic: () => p10Flats(+A, false, true) }, { text: `${A} hundred${A === '1' ? '' : 's'} is ${A} × 100. What number is it?`, pic: () => dpvStack([p10Flats(+A, false, true), p10Eq(F1, '')]) }];
+      see = [{ text: `Draw ${A} square${A === '1' ? '' : 's'}. Write 100 in each.`, pic: () => p10Flats(+A, true) }, { text: 'Count in 100s.', pic: () => p10Flats(+A, true, true) }];
+      if (quick) return RET({ type: 'powers-of-10', make: [], see: see.slice(0, 1) });
+      return RET({ type: 'powers-of-10', make, see });
     }
     if (one && f.op === '÷' && k === 1 && /^[1-9]$/.test(A) && /each row is 1 one|1 one is 10 tenths/i.test(t)) {   // "Each row is 1 one. Find 5 ÷ 10.": rows of ten 0.1
       const n = +A, rw = n === 1 ? '1 row' : `${n} rows`;
       make = [{ text: `Make ${rw} of ten 0.1 counters. Each row is 1 one.`, pic: () => p10Tenths(n) },
         { text: 'Divide by 10: share them into 10 equal groups. Each column is 1 group.', pic: () => p10Tenths(n, true) },
-        { text: 'Count the counters in 1 group. How many tenths?' }];
+        { text: 'Count the counters in 1 group. How many tenths?', pic: () => p10Tenths(n, true, false, true) }];
       see = [{ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} of 10 equal parts. Each part is 0.1.`, pic: () => p10Tenths(n, false, true) },
         { text: `Ring 1 part of ${n === 1 ? 'the bar' : 'each bar'}. That is 1 of the 10 groups. How many tenths?`, pic: () => p10Tenths(n, true, true) }];
-      if (quick) return { type: 'powers-of-10', make: [], see: see.slice(1, 2) };
-      return { type: 'powers-of-10', make, see };
+      if (quick) return RET({ type: 'powers-of-10', make: [], see: see.slice(1, 2) });
+      return RET({ type: 'powers-of-10', make, see });
     }
-    if (more) { make.push({ text: more }); see.push({ text: more }); if (zMore) { make.push({ text: 'Write 0 in each empty place up to the ones.' }); see.push({ text: 'Write 0 in each empty box.' }); } }
-    if (inv2) { const KQ = KP[inv2.p], s2 = inv2.op === '÷' ? KQ : -KQ, st = [{ text: `Now ☐ ${inv2.op} ${inv2.p.replace('1000', '1,000')} = ${inv2.r}.` }, { text: `Work backwards. ${inv2.op === '÷' ? 'Multiply' : 'Divide'} ${inv2.r} by ${inv2.p.replace('1000', '1,000')}.` }];
-      if (p10Move(p10Dig(inv2.r), s2).zero) st.push({ text: 'Write 0 in each empty box.' }); make.push(...st); see.push(...st); }
+    if (more) { const G = FA.slice(1, facts.length), sec = (st, m) => () => dpvStack(G.map(g => p10Sec(g, RH, RL, st, m, zMore)), { gap: 6 }); make.push({ text: more, pic: sec(1, true) }); see.push({ text: more, pic: sec(1, false) }); if (zMore) { make.push({ text: 'Write 0 in each empty place up to the ones.', pic: sec(2, true) }); see.push({ text: 'Write 0 in each empty box.', pic: sec(2, false) }); } }
+    if (inv2) { const KQ = KP[inv2.p], s2 = inv2.op === '÷' ? KQ : -KQ, st = [{ text: `Now ☐ ${inv2.op} ${inv2.p.replace('1000', '1,000')} = ${inv2.r}.`, st: 0 }, { text: `Work backwards. ${inv2.op === '÷' ? 'Multiply' : 'Divide'} ${inv2.r} by ${inv2.p.replace('1000', '1,000')}.`, st: 1 }], zz = p10Move(p10Dig(inv2.r), s2).zero;
+      if (zz) st.push({ text: 'Write 0 in each empty box.', st: 2 }); const GI = FA[FA.length - 1]; make.push(...st.map(x => ({ text: x.text, pic: () => p10Sec(GI, RH, RL, x.st, true, zz) }))); see.push(...st.map(x => ({ text: x.text, pic: () => p10Sec(GI, RH, RL, x.st, false, zz) }))); }
     if (by1) { const w1 = `First, ${A} ${by1[1]} 1. ${by1[1] === '×' ? 'Multiplying' : 'Dividing'} by 1 does not change a number.`; make.unshift({ text: w1 }); see.unshift({ text: w1 }); }
-    if (quick) return { type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] };
-    return { type: 'powers-of-10', make, see };
+    if (quick) return RET({ type: 'powers-of-10', make: [], see: [{ text: `${A} ${f.op} ${PP}: each digit moves ${pl} to the ${dir}.`, pic: chartArrows }] });
+    return RET({ type: 'powers-of-10', make, see });
   } });
 
 
@@ -10025,86 +10175,328 @@
   // how to write the value of a digit after the point, in short steps (lo: the number's last place)
   const dpvAfter = lo => lo >= -1 ? ['For the tenths digit, write 0, the decimal point, then the digit.'] : ['For a digit after the point, write 0 and the decimal point.', 'Then write a 0 for each empty place, then the digit.'];
   const dpvPlaces = (hi, lo) => { const a = []; for (let k = hi; k >= lo; k--) a.push(k); return a; };
+  // ---- the pieces of the moving pictures (23 Dec): each step's gold boxes (o.tour, in order), what is written as the box comes (fdpAt),
+  // a line under the picture (what we write; ? until it is worked out; the answer in blue on the last step)
+  const DPV_Q = '#6E4300', dpvQ = '?';
+  const dpvIn = p => { if (typeof p !== 'string') return p; const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p); return { w: +m[1], h: +m[2], s: p.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '') }; };
+  // pictures one under the other (o.row: side by side), each centered; o.w: at least this wide, so nothing shifts from step to step
+  function dpvStack(ps, o) {
+    o = o || {}; const P = ps.filter(Boolean).map(dpvIn), G = o.gap || 0;
+    if (o.row) { const H = Math.max(...P.map(p => p.h)); let x = 0, s = ''; P.forEach((p, i) => { s += `<g transform="translate(${x + (i ? G : 0)} 0)">${p.s}</g>`; x += p.w + (i ? G : 0); }); return svg(x, H, s); }
+    const W = Math.max(o.w || 0, ...P.map(p => p.w)); let y = 0, s = ''; P.forEach((p, i) => { y += i ? G : 0; s += `<g transform="translate(${((W - p.w) / 2).toFixed(1)} ${y})">${p.s}</g>`; y += p.h; }); return svg(W, y, s);
+  }
+  // a line of words and numbers: segs [[text, 'q' (?), 'b' (blue), '' (ink)]]; full: the finished line (its width is kept free from the start)
+  const dpvTw = (s, f) => String(s).length * f * .58;
+  function dpvLine(segs, full, f) {
+    f = f || 28; const W = Math.max(dpvTw(segs.map(z => z[0]).join(''), f), dpvTw(full || '', f)) + 24;
+    return { w: W, h: f * 1.8, s: txt(W / 2, f * .95, segs.map(([t, c]) => c ? `<tspan fill="${c === 'b' ? BLUE : c === 'q' ? DPV_Q : c}"${c === 'q' || c === 'b' ? ' font-weight="800"' : ''}>${t}</tspan>` : t).join(''), { size: f }) };
+  }
+  // a finished sentence as a line: its numbers from the from-th on are ? until the last step (shown[i]: this one is worked out already)
+  function dpvMask(L, from, last, shown, f) {
+    let i = -1; const seg = L.split(/(\d[\d.]*\d|\d)/).map((x, j) => { if (!(j % 2)) return [x, '']; i++; if (i < from) return [x, '']; return last ? [x, 'b'] : shown && shown[i] ? [x, ''] : [dpvQ, 'q']; }).filter(z => z[0]); return dpvLine(seg, L, f);
+  }
+  // the choices of the card, each with the Yes or No said about it; o.now: the one looked at; o.last: the right one circled in blue
+  function dpvPills(ops, o) {
+    const f = 26, ws = ops.map(p => Math.max(92, dpvTw(p.t, f) + 34)), W = ws.reduce((a, b) => a + b + 18, 22); let x = 20, s = '';
+    ops.forEach((p, i) => { const v = o.said[i] || (o.last && (p.yes ? 'Yes' : 'No')), on = o.last && p.yes, w = ws[i], n = o.now === i;
+      s += `<rect x="${x}" y="8" width="${w}" height="50" rx="25" fill="#fff" stroke="${on ? BLUE : MUTE}" stroke-width="${on ? 5 : 2.4}"/>` + txt(x + w / 2, 34, p.t, { size: f, fill: on ? BLUE : INK });
+      const t = v ? txt(x + w / 2, 80, v, { size: 22, w: 800, fill: v === 'Yes' ? (o.last ? BLUE : INK) : '#5F6B7A' }) : ''; s += n ? fdpG(0, x + 2, 10, w - 4, 46) + fdpAt(0, t) : t; x += w + 18; });
+    return { w: W, h: 98, s };
+  }
   // the place value chart: cells {k: text | '' (empty box) | null}; decimal point between the ones and the tenths at digit mid-height;
-  // o.ring k (gold), o.gold {k} (a 0 written in gold), o.top text over it, o.heads {k: text} over the headings
+  // o.ring k (gold), o.gold {k} (a 0 written in gold), o.top text over it, o.heads {k: text} over the headings; o.nopt: no point yet
+  // o.tour [[k, 'dig' | 'head' | 'col']]: a digit comes with its box when o.at; o.under {k: [text, color]}: under a column; o.lead: the number over the chart, its digits toured by 'lead'
   function dpvChart(hi, lo, cells, o) {
     o = o || {}; hi = Math.max(hi, 0); lo = Math.min(lo, -1);
-    const nc = hi - lo + 1, CW = nc <= 3 ? 140 : nc === 4 ? 128 : 112, X0 = 20, hh = o.heads ? 34 : 0, ty = o.top ? 44 : 0, Y0 = 10 + ty + hh, W = X0 * 2 + nc * CW, xk = k => X0 + (hi - k) * CW;
+    const nc = hi - lo + 1, CW = nc <= 3 ? 140 : nc === 4 ? 128 : 112, X0 = 20, hh = o.heads ? 34 : 0, ty = o.top ? 44 : o.lead ? 64 : 0, Y0 = 10 + ty + hh, W = X0 * 2 + nc * CW, xk = k => X0 + (hi - k) * CW, T = o.tour || [];
     let s = '';
     if (o.top) s += txt(W / 2, 30, o.top, { size: 28 });
-    for (let k = hi; k >= lo; k--) { const x = xk(k), v = cells[k], nm = DPV_FULL[k];
+    const lx = {}; if (o.lead) { const cs = [...String(o.lead)], cw = 34, x0 = W / 2 - cs.length * cw / 2 + cw / 2; let k = o.lead.indexOf('.') < 0 ? cs.length - 1 : o.lead.indexOf('.') - 1; cs.forEach((c, i) => { const x = x0 + i * cw; if (c !== '.') lx[k--] = x; s += txt(x, 32, c, { size: 44, w: 800 }); }); }
+    for (let k = hi; k >= lo; k--) { const x = xk(k), v = cells[k], nm = DPV_FULL[k], ti = T.findIndex(z => z[0] === k && z[1] === 'dig'), at = z => o.at && ti >= 0 ? fdpAt(ti, z) : z;
       if (o.heads && o.heads[k]) s += txt(x + CW / 2, Y0 - 18, o.heads[k], { size: 18, w: 700, fill: '#6E4300' });
       s += `<rect x="${x}" y="${Y0}" width="${CW}" height="38" fill="${DPV_BG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, nm, { size: nm.length > 9 && CW < 130 ? 15 : nm.length > 9 ? 17 : 19, fill: DPV_HC[k] });
       s += `<rect x="${x}" y="${Y0 + 38}" width="${CW}" height="82" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
       if (v === '') s += `<rect x="${x + CW / 2 - 28}" y="${Y0 + 55}" width="56" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
-      else if (v != null) s += txt(x + CW / 2, Y0 + 80, v, { size: String(v).length > 2 ? 30 : 42, w: 800, fill: o.gold && o.gold[k] ? GOLD : INK }); }
+      else if (v != null) s += at(txt(x + CW / 2, Y0 + 80, v, { size: String(v).length > 2 ? 30 : 42, w: 800, fill: o.blue && o.blue[k] ? BLUE : o.gold && o.gold[k] ? GOLD : INK }));
+      if (o.under && o.under[k]) { const u = o.under[k], z = txt(x + CW / 2, Y0 + 146, u[0], { size: 28, w: 800, fill: u[1] || INK }); s += ti >= 0 ? fdpAt(ti, z) : z; } }
     if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="116" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
     (o.circ || []).forEach(k => { s += `<circle cx="${xk(k) + CW / 2}" cy="${Y0 + 79}" r="30" fill="none" stroke="${GOLD}" stroke-width="4"/>`; });
-    s += `<circle cx="${xk(0) + CW}" cy="${Y0 + 79}" r="8" fill="${INK}"/>`;   // the decimal point, on top of the ring
-    return svg(W, Y0 + 130, s);
+    if (!o.nopt) s += `<circle cx="${xk(0) + CW}" cy="${Y0 + 79}" r="8" fill="${INK}"/>`;   // the decimal point, on top of the ring
+    T.forEach(([k, w], i) => { s += w === 'lead' ? (lx[k] != null ? fdpG(i, lx[k] - 14, 10, 28, 42) : '') : w === 'head' ? fdpG(i, xk(k) + 9, Y0 + 7, CW - 18, 24) : w === 'col' ? fdpG(i, xk(k) + 10, Y0 + 9, CW - 20, 102) : fdpG(i, xk(k) + CW / 2 - 28, Y0 + 54, 56, 50); });
+    return svg(W, Y0 + 130 + (o.under ? 34 : 0), s);
   }
   // place value counters on the chart: cnt {k: n}; up to 9 in a column 3 to a row; more in groups of 10 (two rows of 5, a gap between
-  // groups), so the counters stay big; the cards' colors; labels 11 px or more; the decimal point on the bottom line between the ones and
-  // the tenths, as the cards draw it. o.ringRows {k: r}: the first r groups of 10 ringed (dashed gold) with an arrow to the next column;
-  // o.gone {k: m}: the last m crossed out
+  // groups; many groups side by side), so the counters stay big; the cards' colors; labels 11 px or more; the decimal point on the bottom
+  // line between the ones and the tenths, as the cards draw it. o.show {k: n}: only so many are there yet; o.ringRows {k: r}: the first r
+  // groups of 10 ringed (dashed gold) with an arrow to the next column; o.dim: the ringed ones are exchanged (pale); o.gone {k: m}: the last m crossed out
+  // o.dig {k: digit | ''}: a row of digits under the counters (o.gold, o.blue, o.nopt as in the digit chart)
+  // o.tour [[k, 'col' | 'dig' | 'each' | 'rings' | 'groups' | 'left']]: a column, its digit, each counter, each ring, each group of 10, the counters not in a ring
   function dpvCounters(hi, lo, cnt, o) {
     o = o || {}; hi = Math.max(hi, 0); lo = Math.min(lo, -1);
-    const ks = dpvPlaces(hi, lo), many = k => (cnt[k] || 0) > 9, nc = ks.length, GG = 12;
+    const ks = dpvPlaces(hi, lo), many = k => (cnt[k] || 0) > 9, nc = ks.length, GG = 12, GX = 20;
+    const ga = k => { const g = Math.ceil((cnt[k] || 0) / 10); return g > 6 ? 3 : g > 2 ? 2 : 1; };
     const per = k => many(k) ? 5 : 3, R = k => nc >= 5 && !many(k) ? 16 : 17, G = k => 2 * R(k) + (many(k) ? 4 : 6);
-    const rowW = k => per(k) * G(k);
-    const pos = (k, j) => many(k) ? { row: Math.floor(j / 10) * 2 + Math.floor(j % 10 / 5), col: j % 5, grp: Math.floor(j / 10) } : { row: Math.floor(j / 3), col: j % 3, grp: 0 };
+    const rowW = k => many(k) ? ga(k) * per(k) * G(k) + (ga(k) - 1) * GX : per(k) * G(k);
+    const pos = (k, j) => { if (!many(k)) return { row: Math.floor(j / 3), col: j % 3, grp: 0, gx: 0 }; const g = Math.floor(j / 10), gy = Math.floor(g / ga(k)); return { row: gy * 2 + Math.floor(j % 10 / 5), col: j % 5, grp: gy, gx: g % ga(k) }; };
     const cyOf = (k, p) => 8 + R(k) + p.row * G(k) + p.grp * GG;   // from the top of the body
     const cw = {}; ks.forEach(k => { cw[k] = Math.max(nc >= 5 ? 106 : 124, rowW(k) + 22); });
     const xs = {}; { let x = 20; ks.forEach(k => { xs[k] = x; x += cw[k]; }); }
-    const bodyH = Math.max(70, ...ks.map(k => (cnt[k] || 0) ? cyOf(k, pos(k, cnt[k] - 1)) + R(k) + 10 : 0)), head = 38, Y0 = 10, W = xs[lo] + cw[lo] + 20, H = Y0 + head + bodyH + 12;
-    let s = '';
-    ks.forEach(k => { const x = xs[k], CW = cw[k], n = cnt[k] || 0, nm = DPV_FULL[k];
+    const lastRow = k => Math.max(...[cnt[k] - 1, Math.min(cnt[k], Math.floor(cnt[k] / 10) * 10) - 1].filter(j => j >= 0).map(j => cyOf(k, pos(k, j))));
+    const bodyH = Math.max(70, ...ks.map(k => (cnt[k] || 0) ? lastRow(k) + R(k) + 10 : 0)), head = 38, Y0 = 10, W = xs[lo] + cw[lo] + 20, DG = o.dig ? 62 : 0, H = Y0 + head + bodyH + DG + 12, T = o.tour || [];
+    let s = '', n0 = 0; const tour = [], idx = (k, w) => { const i = tour.findIndex(z => z.k === k && z.w === w); return i; };
+    const cxy = (k, j) => { const p = pos(k, j), left = xs[k] + cw[k] / 2 - rowW(k) / 2; return [left + p.gx * (5 * G(k) + GX) + G(k) / 2 + p.col * G(k), Y0 + head + cyOf(k, p)]; };
+    const grpBox = (k, q) => { const a = cxy(k, q * 10), b = cxy(k, q * 10 + 9), r = R(k); return [a[0] - r - 5, a[1] - r - 4, b[0] - a[0] + 2 * r + 10, b[1] - a[1] + 2 * r + 8]; };
+    T.forEach(([k, w]) => { const n = o.show ? o.show[k] || 0 : cnt[k] || 0, r = R(k), rr = (o.ringRows && o.ringRows[k]) || Math.floor((cnt[k] || 0) / 10), one = j => { const [x, y] = cxy(k, j); return [x - r, y - r, 2 * r, 2 * r]; };
+      if (w === 'col') tour.push({ k, w, b: [xs[k] + 9, Y0 + head + 8, cw[k] - 18, bodyH - 16] });
+      else if (w === 'dig') tour.push({ k, w, b: [xs[k] + cw[k] / 2 - 26, Y0 + head + bodyH + 8, 52, DG - 16] });
+      else if (w === 'each') for (let j = 0; j < n; j++) tour.push({ k, w, b: one(j) });
+      else if (w === 'rings' || w === 'groups') for (let q = 0; q < rr; q++) tour.push({ k, w, b: grpBox(k, q), q });
+      else if (w === 'left') for (let j = Math.floor(n / 10) * 10; j < n; j++) tour.push({ k, w, b: one(j) }); });
+    ks.forEach(k => { const x = xs[k], CW = cw[k], n = o.show ? o.show[k] || 0 : cnt[k] || 0, nm = DPV_FULL[k];
       s += `<rect x="${x}" y="${Y0}" width="${CW}" height="${head}" fill="${DPV_BG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, nm, { size: nm.length > 9 && CW < 130 ? 15 : nm.length > 9 ? 17 : 19, fill: DPV_HC[k] });
       s += `<rect x="${x}" y="${Y0 + head}" width="${CW}" height="${bodyH}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
-      const lab = P10_V(k), r = R(k), g = G(k), pr = per(k), fs = lab.length <= 2 ? 14 : lab.length <= 3 ? 13 : lab.length <= 4 ? 12 : 11;
-      const gone = (o.gone && o.gone[k]) || 0, left = x + CW / 2 - rowW(k) / 2;
-      for (let j = 0; j < n; j++) { const p = pos(k, j), cx = left + g / 2 + p.col * g, cy = Y0 + head + cyOf(k, p);
-        s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${DPV_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: DPV_LAB[k] });
+      if (DG) { const v = o.dig[k], y = Y0 + head + bodyH; s += `<rect x="${x}" y="${y}" width="${CW}" height="${DG}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+        if (v === '' || v == null) s += `<rect x="${x + CW / 2 - 24}" y="${y + 9}" width="48" height="${DG - 18}" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+        else { const z = txt(x + CW / 2, y + DG / 2 + 2, v, { size: 38, w: 800, fill: o.blue && o.blue[k] ? BLUE : o.gold && o.gold[k] ? GOLD : INK }), i = Math.max(idx(k, 'dig'), o.at ? tour.map(q => q.k === k).lastIndexOf(true) : -1); s += i >= 0 && o.at ? fdpAt(i, z) : z; } }
+      const lab = P10_V(k), r = R(k), fs = lab.length <= 2 ? 14 : lab.length <= 3 ? 13 : lab.length <= 4 ? 12 : 11;
+      const gone = (o.gone && o.gone[k]) || 0, rr = (o.ringRows && o.ringRows[k]) || 0;
+      for (let j = 0; j < n; j++) { const [cx, cy] = cxy(k, j), c = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${DPV_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(cx, cy + 1, lab, { size: fs, fill: DPV_LAB[k] });
+        s += o.dim && j < rr * 10 ? `<g opacity="0.35">${c}</g>` : c;
         if (j >= n - gone) s += `<path d="M${cx - r} ${cy - r}L${cx + r} ${cy + r}M${cx + r} ${cy - r}L${cx - r} ${cy + r}" stroke="${GOLD}" stroke-width="4"/>`; }
-      const rr = (o.ringRows && o.ringRows[k]) || 0;
-      for (let q = 0; q < rr; q++) { const y1 = Y0 + head + cyOf(k, { row: 2 * q, grp: q }) - r - 4, y2 = Y0 + head + cyOf(k, { row: 2 * q + 1, grp: q }) + r + 4;
-        s += `<rect x="${left - 4}" y="${y1}" width="${rowW(k) + 8}" height="${y2 - y1}" rx="${r + 2}" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 4"/>`; }
-      if (rr && xs[k + 1] != null) { const ax = left - 4, ay = Y0 + head + cyOf(k, { row: 0, grp: 0 });
-        s += defs + `<path d="M${ax} ${ay}Q${(ax + xs[k + 1] + cw[k + 1] / 2) / 2} ${ay - 30} ${xs[k + 1] + cw[k + 1] / 2 + 20} ${ay}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; } });
-    s += `<circle cx="${xs[0] + cw[0]}" cy="${Y0 + head + bodyH}" r="8" fill="${INK}"/>`;
+      for (let q = 0; q < rr; q++) { const b = grpBox(k, q); s += `<rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" rx="${r + 2}" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="7 4"/>`;
+        const i = tour.findIndex(z => z.k === k && z.w === 'rings' && z.q === q), z = o.ringNo ? `<circle cx="${b[0] + b[2] / 2}" cy="${b[1] + b[3] / 2}" r="16" fill="#fff" stroke="${GOLD}" stroke-width="2.4"/>` + txt(b[0] + b[2] / 2, b[1] + b[3] / 2 + 1, q + 1, { size: 20, w: 800, fill: DPV_Q }) : ''; s += i >= 0 ? fdpAt(i, z) : z; }
+      if (rr && xs[k + 1] != null) { const [ax, ay] = cxy(k, 0), x0 = ax - r - 6; const tx = xs[k + 1] + cw[k + 1] / 2 + (o.show && o.show[k + 1] || cnt[k + 1] ? 3 * G(k + 1) / 2 + 4 : 20), y0 = ay - (o.dim ? 0 : 0);
+        if (x0 - tx > 16) s += defs + `<path d="M${x0} ${y0 + 10}L${tx} ${y0 + 10}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>`; } });
+    s += o.dig && !o.nopt ? `<circle cx="${xs[0] + cw[0]}" cy="${Y0 + head + bodyH + DG / 2 + 2}" r="8" fill="${INK}"/>` : o.dig ? '' : `<circle cx="${xs[0] + cw[0]}" cy="${Y0 + head + bodyH}" r="8" fill="${INK}"/>`;
+    tour.forEach((z, i) => { s += fdpG(i, ...z.b); }); void n0;
     return svg(W, H, s);
   }
-  // a hundred square (1 whole): the first c columns shaded, then q small squares of the next column; o.gold: column 0 outlined gold
+  // a hundred square (1 whole): h hundredths shaded, columns first; o.first: only so many shaded yet; o.gold: column 0 outlined gold; o.ring: ring the first o.ring
+  // o.tour: 'shade' (the columns, then the squares), 'cell' (1 small square), 'col' (1 column), 'cols', 'ones' (with their counts), 'rest' (the squares not in the ring); o.run: the counts said before; o.end: what the last count says
   function dpvSquare(c, q, o) {
-    o = o || {}; const S = 24, X0 = 20, Y0 = 16; let s = '';
-    for (let i = 0; i < 10; i++) for (let j = 0; j < 10; j++) { const sh = i < c || (i === c && j < q);
+    o = o || {}; const S = 24, X0 = 20, Y0 = 16, h = c * 10 + q; let s = '', n = 0;
+    for (let i = 0; i < 10; i++) for (let j = 0; j < 10; j++) { const sh = !o.blank && (i < c || (i === c && j < q));
       s += `<rect x="${X0 + i * S}" y="${Y0 + j * S}" width="${S}" height="${S}" fill="${sh ? '#7FB2E5' : '#fff'}" stroke="#0D3C78" stroke-width="0.8"/>`; }
     s += `<rect x="${X0}" y="${Y0}" width="${10 * S}" height="${10 * S}" fill="none" stroke="${INK}" stroke-width="3"/>`;
     if (o.gold) s += `<rect x="${X0}" y="${Y0}" width="${S}" height="${10 * S}" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
     if (o.ring) { const rc = Math.floor(o.ring / 10), rq = o.ring % 10, x = i => X0 + i * S, y = j => Y0 + j * S;   // ring the first o.ring hundredths
       const d = !rq ? `M${x(0)} ${y(0)}H${x(rc)}V${y(10)}H${x(0)}Z` : !rc ? `M${x(0)} ${y(0)}H${x(1)}V${y(rq)}H${x(0)}Z` : `M${x(0)} ${y(0)}H${x(rc + 1)}V${y(rq)}H${x(rc)}V${y(10)}H${x(0)}Z`;
       s += `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="5" stroke-linejoin="round"/>`; }
-    s += txt(X0 + 10 * S + 16, Y0 + 5 * S, '1 whole', { size: 18, w: 700, anchor: 'start', fill: '#5F6B7A' });
-    return svg(X0 + 10 * S + 110, Y0 * 2 + 10 * S, s);
+    const end = (v, z) => v === z && o.end != null ? o.end : v, T = o.tour || '';
+    const col = (i, v, g) => { const t = v == null ? '' : txt(X0 + (i + .5) * S, Y0 + 10 * S + 16, v, { size: String(v).length > 2 ? 12 : 15, fill: DPV_Q }); s += g ? fdpG(n, X0 + i * S, Y0, S, 10 * S) + fdpAt(n++, t) : t; };
+    const cell = (i, j, v, g) => { const t = v == null ? '' : txt(X0 + (i + .5) * S, Y0 + (j + .5) * S + 1, v, { size: 13, w: 800 }); s += g ? fdpG(n, X0 + i * S, Y0 + j * S, S, S) + fdpAt(n++, t) : t; };
+    if (T === 'shade') { for (let i = 0; i < c; i++) col(i, null, true); for (let j = 0; j < q; j++) cell(c, j, null, true); }
+    if (T === 'col') col(0, null, true); if (T === 'cell') cell(0, 0, null, true);
+    if (T === 'one' || o.run === 'one') for (let j = 0; j < 10; j++) cell(0, j, T === 'one' ? end(j + 1, 10) : j + 1, T === 'one');
+    if (T === 'cols' || o.run === 'cols' || o.run === 'all') for (let i = 0; i < c; i++) col(i, T === 'cols' ? end((i + 1) * 10, h) : (i + 1) * 10, T === 'cols');
+    if (T === 'ones' || o.run === 'all') for (let j = 0; j < q; j++) cell(c, j, T === 'ones' ? end(c * 10 + j + 1, h) : c * 10 + j + 1, T === 'ones');
+    if ((T === 'rest' || o.run === 'rest') && o.ring) { const rc = Math.floor(o.ring / 10), rq = o.ring % 10, z = h - o.ring, g = T === 'rest'; let v = 0;   // the full columns first, then the single squares
+      for (let i = rc + (rq ? 1 : 0); i < c; i++) { v += 10; col(i, end(v, z), g); }
+      if (rq) for (let j = rq; j < (rc === c ? q : 10); j++) { v++; cell(rc, j, end(v, z), g); }
+      if (!(rq && rc === c)) for (let j = 0; j < q; j++) { v++; cell(c, j, end(v, z), g); } }
+    if (o.cap !== false) s += txt(X0 + 10 * S + 16, Y0 + 5 * S, '1 whole', { size: 18, w: 700, anchor: 'start', fill: '#5F6B7A' });
+    return svg(X0 + 10 * S + (o.cap === false ? 20 : 110), Y0 * 2 + 10 * S + 14, s);
   }
   // tenths bars: n bars of 10 equal parts, the first f bars shaded whole, then p parts of the next; o.gold: the first part outlined
+  // o.tour: 'shade' (each bar, then the parts), 'bars', 'ones' (with their counts), 'whole', 'part', 'parts' (counted 1 to 10); o.run: counts said before; o.end
   function dpvBars(n, f, p, o) {
-    o = o || {}; const PW = 40, X0 = 20, BH = 40, gap = 14; let s = '';
+    o = o || {}; const PW = 40, X0 = 20, BH = 40, gap = o.tour === 'parts' || o.run || o.tour === 'ones' || o.room ? 34 : 14; let s = '', q = 0; const T = o.tour || '', tot = f * 10 + p, end = (v, z) => v === z && o.end != null ? o.end : v;
     for (let b = 0; b < n; b++) { const y = 14 + b * (BH + gap);
       for (let i = 0; i < 10; i++) { const sh = b < f || (b === f && i < p); s += `<rect x="${X0 + i * PW}" y="${y}" width="${PW}" height="${BH}" fill="${sh ? '#F4A7C6' : '#fff'}" stroke="${INK}" stroke-width="1.6"/>`; }
       s += `<rect x="${X0}" y="${y}" width="${10 * PW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3"/>`;
       if (o.gold && !b) s += `<rect x="${X0}" y="${y}" width="${PW}" height="${BH}" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
-      s += txt(X0 + 10 * PW + 14, y + BH / 2, '1 whole', { size: 17, w: 700, anchor: 'start', fill: '#5F6B7A' }); }
-    return svg(X0 + 10 * PW + 104, 14 * 2 + n * (BH + gap) - gap, s);
+      s += txt(X0 + 10 * PW + 14, y + BH / 2, '1 whole', { size: 17, w: 700, anchor: 'start', fill: '#5F6B7A' });
+      const part = (i, v, g) => { const t = v == null ? '' : txt(X0 + (i + .5) * PW, y + BH + 15, v, { size: 19, fill: DPV_Q }); s += g ? fdpG(q, X0 + i * PW, y, PW, BH) + fdpAt(q++, t) : t; }, all = (v, g) => { const t = v == null ? '' : txt(X0 + 10 * PW - 4, y + BH + 15, v, { size: 20, anchor: 'end', fill: DPV_Q }); s += g ? fdpG(q, X0, y, 10 * PW, BH) + fdpAt(q++, t) : t; };
+      if (b < f && (T === 'shade' || T === 'bars' || o.run)) all(T === 'shade' ? null : T === 'bars' ? end((b + 1) * 10, tot) : (b + 1) * 10, T === 'shade' || T === 'bars');
+      if (b === f && (T === 'shade' || T === 'ones' || o.run === 'all')) for (let i = 0; i < p; i++) part(i, T === 'shade' ? null : T === 'ones' ? end(f * 10 + i + 1, tot) : f * 10 + i + 1, T !== '');
+      if (T === 'whole' && !b) all(null, true); if (T === 'part' && !b) part(0, null, true);
+      if ((T === 'parts' || o.run === 'parts') && !b) for (let i = 0; i < 10; i++) part(i, T === 'parts' ? end(i + 1, 10) : i + 1, T === 'parts'); }
+    return svg(X0 + 10 * PW + 104, 14 * 2 + n * (BH + gap) - (gap > 14 ? 10 : gap), s);
   }
   // take away in a chart: the whole and the known parts (cmdChart rows), a thick line under them, then an empty dashed row for what is left
-  function dpvTake(ns, hi, lo) {
-    const base = cmdChart(ns, hi, lo), nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = ns.length > 3 ? 54 : 66, Y0 = 14;
+  // o.res {k: digit}: what is left, written; o.tour [k]: the columns worked out now; o.off: only the first o.off rows are there yet; o.blue
+  function dpvTake(ns, hi, lo, o) {
+    o = o || {}; const T = o.tour || [], base = cmdChart(ns, hi, lo), nc = hi - lo + 1, X0 = 130, CW = Math.min(96, Math.floor(450 / nc)), head = 40, rh = ns.length > 3 ? 54 : 66, Y0 = 14;
     const y = Y0 + head - 6 + ns.length * rh, W = X0 + nc * CW + 20, H0 = +/height="([\d.]+)"/.exec(base)[1], H = y + rh + 14, xk = k => X0 + (hi - k) * CW;
     let add = `<line x1="14" y1="${y}" x2="${X0 + nc * CW}" y2="${y}" stroke="${INK}" stroke-width="5"/>` + txt(24, y - 2 - rh / 2, '−', { size: 30 });
-    for (let k = hi; k >= lo; k--) add += `<rect x="${xk(k) + CW / 2 - 24}" y="${y + 9}" width="48" height="${rh - 18}" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+    for (let k = hi; k >= lo; k--) { const v = o.res && o.res[k]; add += `<rect x="${xk(k) + CW / 2 - 24}" y="${y + 9}" width="48" height="${rh - 18}" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`; if (v != null) { const z = txt(xk(k) + CW / 2, y + rh / 2 + 2, v, { size: 36, w: 800, fill: o.blue ? BLUE : INK }), i = T.indexOf(k); add += i >= 0 ? fdpAt(i, z) : z; } }
     if (lo < 0) add += `<circle cx="${xk(0) + CW}" cy="${y + rh / 2 + 2}" r="8" fill="${INK}"/>`;
+    T.forEach((k, i) => { add += fdpG(i, xk(k) + 12, Y0 + head, CW - 24, y - Y0 - head + rh - 12); });
     return base.replace(/viewBox="0 0 [\d.]+ [\d.]+" width="([\d.]+)" height="[\d.]+"/, `viewBox="0 0 ${W} ${Math.max(H, H0)}" width="${W}" height="${Math.max(H, H0)}"`).replace(/<\/svg>$/, add + '</svg>');
+  }
+  // ---- Write it: every written step's own picture, read from its words (cuMark). K: the problem as match() read it
+  const dpvKey = w => { const k = DPV_KN[String(w).toLowerCase().replace(/s$/, '')]; return k == null ? null : k; };
+  // the places whose digit a step writes; d: the number's digits by place (a digit the words give wrong is never written)
+  function dpvSets(t, d, hi, lo) {
+    const out = [], put = (k, v) => { if (k != null && k <= hi && k >= lo && (d[k] || 0) === v && !out.includes(k)) out.push(k); }, PL = '(tens|ones|tenths|hundredths|thousandths|ten|one|tenth|hundredth|thousandth)\\b', ks = dpvPlaces(hi, lo); let m;
+    for (m of t.matchAll(new RegExp(`\\b${PL}: (\\d)\\b(?! take)`, 'gi'))) put(dpvKey(m[1]), +m[2]);
+    for (m of t.matchAll(new RegExp(`\\b(\\d) in (?:the )?${PL}`, 'gi'))) put(dpvKey(m[2]), +m[1]);
+    if (/^write each count in its column: /i.test(t) || (/\/\d/.test(t) && !/write \d in/i.test(t))) for (m of t.matchAll(new RegExp(`\\b(\\d) ${PL}`, 'gi'))) put(dpvKey(m[2]), +m[1]);
+    if ((m = /write (\d+) before the decimal point/i.exec(t))) [...m[1]].reverse().forEach((c, i) => put(i, +c));
+    if (/last digit goes in the/i.test(t)) { const nz = ks.filter(k => k < 0 && d[k]); ks.forEach(k => { if (k < 0 && nz.length && k <= nz[0]) put(k, d[k] || 0); }); }
+    if (/^write one digit in each column/i.test(t)) ks.forEach(k => { if (d[k]) put(k, d[k]); });
+    if (/^write (?:0 ones|the ones),? (?:the|before the) decimal point/i.test(t)) ks.forEach(k => put(k, d[k] || 0));
+    const z = t.replace(/\bafter the (?:ones|point)\b/gi, '');
+    if (/\bwrite (?:a )?0\b|\ba 0 (?:digit|at the end)\b/i.test(z)) { const nm = [...z.matchAll(new RegExp(`\\b${PL}`, 'gi'))].map(q => dpvKey(q[1])).filter(k => k <= hi && k >= lo && !d[k]); if (/empty place|\ba 0 digit/i.test(z)) ks.forEach(k => { if (!d[k]) put(k, 0); }); else nm.forEach(k => put(k, 0)); }
+    return out;
+  }
+  // the card's choices, read from the steps that say Yes or No about them
+  function dpvOps(all) {
+    const ops = []; all.forEach((t, i) => { const m = /\b(Yes|No)\.$/.test(t) && /^((?:[a-d]\) )?.+?)(?::| is )/.exec(t); if (m) ops.push({ t: /^[A-Z][a-z]+$/.test(m[1]) ? m[1].toLowerCase() : m[1], i, yes: /Yes\.$/.test(t) }); }); return ops.length > 1 ? ops : null;
+  }
+  const dpvVal = (d, k) => k >= 0 ? String(d * 10 ** k) : `0.${'0'.repeat(-k - 1)}${d}`, dpvFrame = k => k >= 0 ? dpvQ + '0'.repeat(k) : `0.${'0'.repeat(-k - 1)}${dpvQ}`;
+  function dpvWrite(K, quick) {
+    const cl = s => String(s || '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/').replace(/\s+/g, ' ').trim();
+    const digs = (d, hi, lo) => { const o = {}; dpvPlaces(hi, lo).forEach(k => { o[k] = d[k] || 0; }); return o; };
+    return (said, now, z) => {
+      const all = (z.all || []).map(cl), k = z.k, last = !!z.last, t = cl(now), L = all[all.length - 1].replace(/^So /, ''), L1 = L.replace(/\.$/, ''), up = all.slice(0, k + 1), ops = dpvOps(all), prev = all.slice(0, k).join(' ');
+      const LU = L1.charAt(0).toUpperCase() + L1.slice(1);
+      const pills = () => ops && dpvPills(ops, { said: ops.map(p => p.i <= k ? (p.yes ? 'Yes' : 'No') : ''), now: last ? -1 : ops.findIndex(p => p.i === k), last });
+      const eqL = (q, v, blue) => { let b = 0; const g = []; q.forEach((x, i) => { if (i) g.push([' ', '']); if (x === '_') { const y = v[b++]; g.push(y == null ? [dpvQ, 'q'] : [y, blue ? 'b' : '']); } else g.push([x, '']); }); return dpvLine(g, q.map(x => x === '_' ? '0.000' : x).join(' '), 30); };
+      const ptIn = x => /decimal point|the point/i.test(x) && /\b(?:put|write|before)\b/i.test(x);
+      /* ---- 10 counters make 1 counter to the left; groups of 10 */
+      const big = K.k === 'compose' && K.items.length === 1 && K.items[0].big.length === 1 && /\brings?\b|groups? of 10/i.test(all.join(' ')) ? K.items[0].big[0] : null;
+      if ((K.k === 'units' && K.dir === 'up') || big != null) {
+        let a = big != null ? big : K.a, n = big != null ? K.items[0].c[big] : K.n; const rest = K.rest || []; let j0 = 0;
+        up.forEach((x, i) => { const m = /^Do the same for 10 (\w+)/.exec(x); if (m) { const b = dpvKey(m[1]); if (rest.includes(b)) { a = b; n = 10; j0 = i; } } });
+        const hi = Math.max(0, a + 1), lo = Math.min(-1, a), r = Math.floor(n / 10), q = n % 10, S = up.slice(j0), P = S.slice(0, -1).join(' '), J = S.join(' '), again = j0 > 0 && !last;
+        const ring = /\bring\b/i.test(J) && !/^Put the \d+ \w+ in groups/i.test(t), exch = /\bExchange\b|goes to the/i.test(J), was = /\bExchange\b|goes to the/i.test(P), o = { ringRows: ring ? { [a]: r } : null };
+        const cnt = { [a]: n }; let pic;
+        if (n === 10) { const done = last || again || exch, cN = done ? { [a + 1]: 1, [a]: 10 } : cnt; pic = dpvCounters(hi, lo, cN, Object.assign(o, { ringRows: ring || last ? { [a]: 1 } : null, dim: done, tour: last ? [] : /^count the (?:ones|tenths|hundredths) counters/i.test(t) ? [[a + 1, 'each']] : /^count the \w+ counters\. ring/i.test(t) ? [[a, 'each']] : [] })); }
+        else { const dg = {}, cN = exch ? { [a + 1]: r, [a]: n } : cnt, tens = /That is the|Count the rings/i.test(J), left = /Count the (?:\w+) not in a ring|then count the \w+ not in/i.test(J), wr = /^Write/.test(t) || /\bWrite 0 ones|Write the ones/.test(P) || last;
+          dpvPlaces(hi, lo).forEach(c => { dg[c] = c === a + 1 && (tens || last) ? r : c === a && (left || last) ? q : wr ? 0 : ''; });
+          const T = last ? [] : /^Put/.test(t) ? [[a, 'groups']] : (/count the rings/i.test(t) ? [[a, 'rings']] : []).concat(/not in a ring/i.test(t) ? [[a, 'left']] : []).concat(/^Write/.test(t) ? dpvPlaces(hi, lo).map(c => [c, 'dig']) : []);
+          const box = dpvPlaces(hi, lo); pic = dpvCounters(hi, lo, cN, Object.assign(o, { dim: exch, tour: T, ringNo: tens || last, dig: Object.fromEntries(box.map(c => [c, dg[c]])), nopt: !wr, at: /^Count/.test(t), gold: { 0: !(a + 1 === 0) } })); }
+        const pl = pills(); if (pl) return dpvStack([pic, pl], { gap: 8 });
+        // what we write: "10 tenths = ? one", "87 hundredths = ? tenths and ? hundredths = ?"
+        const nums = L.match(/\d[\d.]*\d|\d/g) || [], eq = L.indexOf('='), from = K.rest ? -1 : eq >= 0 ? (L.slice(0, eq).match(/\d[\d.]*\d|\d/g) || []).length : 0;
+        if (K.rest) { const E = [...L.matchAll(/(10 \w+) = 1 (\w+)/g)], cur = [a].concat([]), i0 = [K.a].concat(rest).indexOf(cur[0]); return dpvStack([pic].concat(E.map((m, i) => dpvLine([[`${m[1]} = `, ''], last ? ['1', 'b'] : i < i0 ? ['1', ''] : [dpvQ, 'q'], [` ${m[2]}`, '']], m[0], 26))), { gap: 2 }); }
+        const shown = {}; if (n > 10 && !last) nums.forEach((v, i) => { if (i < from) return; const w = new RegExp(`${v.replace('.', '\\.')} (\\w+)`).exec(L.slice(eq + 1)), c = w && dpvKey(w[1]); if (c === a + 1 && /That is the|not in a ring/i.test(J) && /Count the rings/.test(J)) shown[i] = true; if (c === a && /not in a ring/i.test(J)) shown[i] = true; });
+        const two = LU.split(/\. (?=The number is)/), n1 = (two[0].match(/\d[\d.]*\d|\d/g) || []).length;   // two sentences: two lines
+        const fz = Math.round(Math.min(40, Math.max(26, dpvIn(pic).w / 22))); return dpvStack([pic, dpvMask(two[0], from, last, shown, fz), two[1] ? dpvMask(two[1], Math.max(0, from - n1), last, null, fz) : null], { gap: 2 });
+      }
+      /* ---- 1 tenth = ? hundredths: the hundred square; 3.1 = ? tenths: bars of 10 */
+      if (K.k === 'units' && K.dir === 'down') {
+        const c = K.c, sq = /hundred square/i.test(all.join(' ')), T = c[-1] || 0, H = c[-2] || 0, foot = () => { const m = /^(?:there are )(\d+) (.+)$/.exec(L); return m ? dpvLine([last ? [m[1], 'b'] : [dpvQ, 'q'], [' ' + m[2].replace(/\.$/, ''), '']], L, 28) : dpvMask(L1, 1, last, null, 28); };
+        if (sq) { const one = T === 1 && !H, shaded = one || last || /\bshade\b/i.test(up.join(' ')), counted = /count the columns in 10s/i.test(prev) && /count on/i.test(t);
+          const tour = last ? '' : one ? (/count/i.test(t) ? 'one' : /each small square/i.test(t) ? 'cell' : 'col') : /^Shade/.test(t) ? 'shade' : /count on/i.test(t) ? 'ones' : /count/i.test(t) ? 'cols' : '';
+          return dpvStack([dpvSquare(T, H, { blank: !shaded, gold: one, tour, run: last ? (one ? 'one' : 'all') : counted ? 'cols' : '', end: last ? null : dpvQ }), foot()], { gap: 4 }); }
+        const w = c[0] || 0, one = w === 1 && !T, n = Math.max(1, w + (T ? 1 : 0)), tour = last ? '' : one ? (/count/i.test(t) ? 'parts' : /equal parts/i.test(t) ? 'part' : 'whole') : /count on/i.test(t) ? 'ones' : /count/i.test(t) ? 'bars' : 'shade';
+        return dpvStack([dpvBars(n, one ? 0 : w, T, { room: true, tour, run: last ? (one ? 'parts' : 'all') : /count on/i.test(t) ? 'bars' : '', end: last ? null : dpvQ }), foot()], { gap: 6 });
+      }
+      /* ---- one number in the chart: the value of a digit, the digit in a place, the parts, the words */
+      const chart = (N, o) => { const c = {}; dpvPlaces(Math.max(N.hi, 0), Math.min(N.lo, -1)).forEach(q => { c[q] = N.d[q] != null ? N.d[q] : null; }); return dpvChart(N.hi, N.lo, c, o); };
+      const allDig = N => dpvPlaces(N.hi, N.lo).map(q => [q, 'dig']);
+      const named = s => [...s.matchAll(/\b(tens|ones|tenths|hundredths|thousandths)\b/gi)].map(m => dpvKey(m[1]));
+      if (K.k === 'value' && K.items.length === 1) {
+        const { N, D, at } = K.items[0], col = up.findIndex(x => /\bcolumn\b/i.test(x)), ring = col >= 0 ? at : null, pl = pills(), how = /Write its value/i.test(up.join(' ')), wd = new RegExp(`is worth ${D} (\\w+)`).exec(L);
+        const pic = chart(N, { ring, at: /^Write \d/.test(t), tour: last ? [] : /^Write \d/.test(t) ? allDig(N) : /Find the/.test(t) && !/^Circle/.test(t) ? [[at, 'dig']] : /digit tells/i.test(t) || /^Write its/.test(t) ? [[at, 'dig']] : [] });
+        const v = last ? [[wd ? String(D) : dpvVal(D, at), 'b']].concat(wd ? [[` ${wd[1]}`, 'b']] : []) : wd ? (/how many/i.test(up.join(' ')) ? [[dpvQ, 'q'], [` ${wd[1]}`, '']] : [[dpvQ, 'q']]) : how ? (at >= 0 ? [[dpvFrame(at), 'q']] : [[dpvFrame(at).slice(0, -1), ''], [dpvQ, 'q']]) : [[dpvQ, 'q']];
+        return dpvStack([pic, dpvLine([[`The ${D} is worth `, '']].concat(v), `The ${D} is worth ${wd ? wd[0].slice(9) : '0.000'}`, 30), pl], { gap: 6 });
+      }
+      if (K.k === 'value' && K.each) {
+        const N = K.items[0].N, un = {}, T = []; K.items.forEach(b => { const i = all.findIndex(x => new RegExp(`^The ${b.D} is in the`).test(x)); if (last || (i >= 0 && i <= k)) un[b.at] = [dpvVal(b.D, b.at), last ? BLUE : INK]; else un[b.at] = [dpvQ, DPV_Q]; if (i === k) T.push([b.at, 'dig']); });
+        return chart(N, { under: un, circ: K.items.map(b => b.at), tour: last ? [] : k ? T : K.items.map(b => [b.at, 'col']) });
+      }
+      if (K.k === 'value') {
+        const ns = K.items.map(b => cmdNum(b.N.s)), hi = Math.max(0, ...ns.map(n => n.hi)), lo = Math.min(-1, ...ns.map(n => n.lo)), side = {}, sn = [], T = []; K.items.forEach((b, i) => { const q = all.findIndex(x => x.startsWith(b.N.s + ':')); if (last || (q >= 0 && q <= k)) side[i] = dpvVal(b.D, b.at); else side[i] = dpvQ; if (q === k) { sn.push(i); T.push([i, b.at]); } });
+        if (!k) K.items.forEach((b, i) => T.push([i, b.at])); const p = cmdChart(ns, hi, lo, { side, sideNew: sn, tour: last ? [] : T, cols: ns.map(() => INK) }), x0 = 130 + (hi - lo + 1) * Math.min(96, Math.floor(450 / (hi - lo + 1)));
+        return p.replace(/<\/svg>$/, txt(x0 + 14, 31, 'worth', { size: 18, w: 600, anchor: 'start' }) + '</svg>').replace(new RegExp(`(font-size="20" font-weight="700" fill=")#6E4300(")`, 'g'), `$1${last ? BLUE : INK}$2`);
+      }
+      if (K.k === 'digit' || (K.k === 'units' && K.dir === 'same')) {
+        const N = K.N, at = K.k === 'digit' ? K.at : K.b, f = /Find the|Read the digit/i.test(up.join(' ')) || (ops && !!k) || last, read = /Read the digit/i.test(t), wr = /^Write \d/.test(t) && !ops, pl = pills(), gv = K.given != null && /^The \d is in the/.test(t);
+        const on = ops && !last && ops.find(p => p.i === k), oat = on ? dpvPlaces(N.hi, N.lo).find(q => String(N.d[q]) === on.t) : null;
+        const pic = chart(N, { ring: f ? at : null, at: wr, tour: last ? [] : wr ? allDig(N) : read ? [[at, 'dig']] : gv ? [[K.given, 'dig']] : oat != null ? [[oat, 'col']] : /^Find|second place|third place/i.test(t) || (ops && !k) ? [[at, 'col']] : [] });
+        return dpvStack([pic, pl || dpvMask(LU, K.k === 'digit' ? 0 : (L.match(/\d[\d.]*\d|\d/g) || []).length - 1, last, null, 28)], { gap: 6 });
+      }
+      if (K.k === 'counts') {
+        const N = K.N, T = last ? [] : !k ? allDig(N) : /^The digit before/.test(t) ? [[0, 'dig']] : named(t).map(q => [q, 'dig']), done = {}; let i = 1; dpvPlaces(N.hi, N.lo).forEach(q => { const w = up.some((x, j) => j && named(x).includes(q)); if (w) done[i] = true; i++; });
+        return dpvStack([chart(N, { at: !k, tour: T }), dpvMask(L1, 1, last, done, 26)], { gap: 6 });
+      }
+      if (K.k === 'pickPlace') {
+        const lab = n => { const p = ops && ops.find(q => q.t.replace(/^[a-d]\) /, '') === n.s); return p ? p.t : n.s; }, ns = K.ns, hi = Math.max(0, ...ns.map(n => n.hi)), lo = Math.min(-1, ...ns.map(n => n.lo)), side = {}; let T = []; const sn = [], good = ns.findIndex(n => cmdDig(n, K.at) === K.D && (K.at >= 0 ? n.hi >= K.at : n.d[K.at] != null));
+        ns.forEach((n, i) => { const p = ops && ops.find(q => q.t.replace(/^[a-d]\) /, '') === n.s); if (p && (p.i <= k || last)) side[i] = p.yes ? 'Yes' : 'No'; else side[i] = ' '; if (p && p.i === k) { sn.push(i); T.push([i, K.at]); } }); if (!k) T = [['col', K.at]];
+        return cmdChart(ns.map(n => Object.assign({}, n, { s: lab(n) })), hi, lo, { ring: K.at, side, sideNew: sn, tour: last ? [] : T, cols: ns.map(() => INK), pick: last ? [good] : [] });
+      }
+      if (K.k === 'n2w' || K.k === 'expfrac') {
+        const N = K.N, wm = /(?:In words: | is )([a-z][a-z -]+?)(?=,|\.$)/.exec(L), words = wm && /[a-z]+ (?:and )?/.test(wm[1]) ? wm[1] : null, last2 = P10_W[N.lo][1], fr = +dpvPlaces(-1, N.lo).map(q => N.d[q]).join(''), W = Math.floor(N.m / 1000), pw = P10_W[N.lo][fr === 1 ? 0 : 1], J = up.join(' ');
+        const pl = pills(), ls = [], sayW = /say the whole number/i.test(J), sayD = /say the digits after the point/i.test(J), sayP = new RegExp(`"${last2}"`).test(J), exT = /^Expanded form/.test(t), dT = dpvPlaces(-1, N.lo);
+        if (pl) return dpvStack([chart(N, { at: !k, tour: !k ? allDig(N) : [], ring: last ? N.lo : null }), pl], { gap: 8 });
+        if (K.k === 'expfrac') { const hs = {}; dpvPlaces(0, N.lo).forEach(q => { hs[q] = q === 0 ? '× 1' : `× 1/${10 ** -q}`; }); const times = k > 0 || last, wr = /missing digit/i.test(J) || last, seg = [[`${N.s} = `, '']]; K.given.forEach((p, i) => { if (i) seg.push([' + ', '']); const v = String(N.d[p.k]); seg.push(p.d !== '' ? [v, ''] : last ? [v, 'b'] : wr ? [v, ''] : [dpvQ, 'q']); seg.push([p.k === 0 ? ' × 1' : ` × 1/${10 ** -p.k}`, '']); });
+          const cut = K.given.length > 2 ? 1 + 3 * 2 - 1 : seg.length; ls.push(dpvLine(seg.slice(0, cut), null, 26)); if (cut < seg.length) ls.push(dpvLine(seg.slice(cut), null, 26)); const T = last ? [] : !k ? allDig(N) : /^Each digit times/.test(t) ? dpvPlaces(0, N.lo).map(q => [q, 'col']) : /missing digit/i.test(t) ? K.given.filter(p => p.d === '').map(p => [p.k, 'dig']) : /digits after the point/i.test(t) ? dT.map(q => [q, 'dig']) : /whole number/i.test(t) ? [[0, 'dig']] : [];
+          if (words) ls.push(wordLine()); return dpvStack([chart(N, { heads: times ? hs : { 0: ' ' }, at: !k, tour: T }), ...ls], { gap: 4 }); }
+        if (words) ls.push(wordLine());
+        if (K.exp) { const wr = /Write each value/i.test(J) || last, nz = dpvPlaces(N.hi, N.lo).filter(q => N.d[q]), gv = K.exp.split('+').map(x => x.trim()); ls.push(dpvLine([[`${N.s} = `, '']].concat(...nz.map((q, i) => [[i ? ' + ' : '', ''], gv[i] ? [gv[i], ''] : last ? [dpvVal(N.d[q], q), 'b'] : wr ? [dpvVal(N.d[q], q), ''] : [dpvQ, 'q']])), `${N.s} = ${nz.map(q => dpvVal(N.d[q], q)).join(' + ')}`, 28)); }
+        const T = last ? [] : !k || exT || /Write each value/i.test(t) ? allDig(N).filter(q => !k || N.d[q[0]]) : [].concat(/whole number/i.test(t) ? dpvPlaces(N.hi, 0).map(q => [q, 'dig']) : [], /digits after the point/i.test(t) ? dT.map(q => [q, 'dig']) : [], /last digit is in/i.test(t) ? [[N.lo, 'col']] : []);
+        return dpvStack([chart(N, { at: !k, tour: T }), ...ls], { gap: 6 });
+        function wordLine() { return last ? dpvLine([[words, 'b']], words, 28) : dpvLine([].concat(W ? [sayW ? [String(W), ''] : [dpvQ, 'q'], [' and ', '']] : [], sayD ? [[String(fr), ''], [' ', ''], sayP ? [pw, ''] : [dpvQ, 'q']] : [[dpvQ, 'q']]), words, 28); }
+      }
+      if (K.k === 'draw' && !K.chart) {
+        const N = K.N, hi = Math.max(0, N.hi), lo = Math.min(-1, N.lo), cnt = digs(N.d, hi, lo), show = {}; let nz = null;
+        dpvPlaces(hi, lo).forEach(q => { const i = all.findIndex(x => new RegExp(`^(?:The )?${P10_W[q][1]} digit`, 'i').test(x)); show[q] = last || (i >= 0 && i <= k) ? cnt[q] : 0; if (i === k && !cnt[q]) nz = q; });
+        const m = L.replace(/^draw /, ''), now1 = dpvPlaces(hi, lo).find(q => new RegExp(`^(?:The )?${P10_W[q][1]} digit`, 'i').test(t));
+        void now1; return dpvStack([dpvCounters(hi, lo, cnt, { show, dig: digs(N.d, hi, lo), at: !k, tour: !k ? dpvPlaces(hi, lo).map(q => [q, 'dig']) : nz != null ? [[nz, 'col']] : [] }), last ? dpvLine([[m.replace(/\.$/, ''), 'b']], m, 21) : dpvLine([[' ', '']], m, 21)], { gap: 6 });
+      }
+      if (K.k === 'part') {
+        const its = K.items; let j = 0; up.forEach(x => { if (!/^Do the same for /.test(x)) return; const i = its.findIndex((q, y) => y > j && x.includes(q.W.s)); if (i > 0) j = i; });
+        const j0 = up.findIndex(x => /^Do the same for /.test(x) && j && x.includes(its[j].W.s)), one = i => { const it = its[i], W = it.W, S = i < j || last ? all : i > j ? [] : up.slice(j ? j0 : 0), nz = dpvPlaces(W.hi, W.lo).filter(q => W.d[q]), done = {}, tn = i === j && !last;
+          // which place each empty box holds: a part's own place
+          const gv = it.ps.filter(Boolean).map(p => nz.find(q => W.d[q] === p.d[q] && +p.s === +dpvVal(W.d[q], q))), free = nz.filter(q => !gv.includes(q));
+          free.forEach(q => { if (last || i < j || S.some(x => new RegExp(`\\b(?:the )?${W.d[q]} (?:is |)in the ${P10_W[q][1]}\\b`, 'i').test(x) && !/^One part is/.test(x) || (q === 0 && !/The digit/.test(x) && /is the ones part/.test(x)))) done[q] = true; });
+          const nw = S[S.length - 1] || '', cur = tn ? nz.filter(q => new RegExp(`\\b${W.d[q]} (?:is )?in the ${P10_W[q][1]}\\b`, 'i').test(nw) || (/is the ones part/.test(nw) && q === 0)) : [], z0 = tn ? named(nw).filter(q => /digit is 0/.test(nw) && !W.d[q]).slice(0, 1) : [], first = tn && (k === 0 || (j && k === j0));
+          const f = free.slice(); const vals = it.ps.map(p => { if (p) return p.s; const q = f.shift(); return done[q] ? dpvVal(W.d[q], q) : null; });
+          const o = { at: first, tour: last || !tn ? [] : first ? allDig(W) : cur.map(q => [q, 'dig']).concat(z0.map(q => [q, 'col'])), ring: tn && !first && cur.length === 1 ? cur[0] : null };
+          if (K.pw && its.length === 1) return dpvStack([chart(W, o), dpvPW(W.s, vals, it.ps.map(p => !!p), last)], { gap: 4 });
+          return dpvStack([chart(W, o), eqL(it.orig, vals.filter((x, y) => !it.ps[y]), last)], { gap: 4 }); };
+        if (its.length === 1) return one(0); return dpvStack(its.map((x, i) => i <= j || last ? one(i) : null).filter(Boolean), { gap: 10 });
+      }
+      if (K.k === 'flex') {
+        const its = K.items, J = up.join(' '), i0 = all.findIndex(x => /^Do the same for /.test(x)), j = its.length > 1 && i0 >= 0 && i0 <= k ? 1 : 0, sq = /hundred square/i.test(all.join(' ')), one = i => {
+          const it = its[i], W = it.W, kn = it.ps.filter(Boolean), M = it.M, tn = i === j && !last, S = i < j || last ? null : up.slice(j ? i0 : 0), nw = tn ? t : '', JJ = S ? S.join(' ') : '';
+          const wrote = !S || /\bWrite (?:their value|what is left)/i.test(JJ), eq = eqL(it.orig, [wrote ? dpvS(M) : null], last);
+          if (sq) { const h = W.m / 10, kh = kn.reduce((a, p) => a + p.m / 10, 0), ring = !S || /\bring\b/i.test(JJ.replace(/not in the ring/gi, '')), cnt = /^Count the/i.test(nw); return dpvStack([dpvSquare(Math.floor(h / 10), h % 10, { cap: false, ring: ring ? kh : 0, tour: !tn ? '' : cnt ? 'rest' : /^Shade/.test(nw) ? 'shade' : '', run: !S && last ? 'rest' : '', end: tn && !wrote ? dpvQ : null }), eq], { gap: 2 }); }
+          const hi = Math.max(0, W.hi), lo = Math.min(-1, W.lo, ...kn.map(p => p.lo)), res = {}, T = [], r = dpvCnt(M), full = /column by column/i.test(JJ) && i > 0;
+          dpvPlaces(hi, lo).forEach(q => { const s = S && S.findIndex(x => new RegExp(`\\b${P10_W[q][1]}: `, 'i').test(x)); if (!S || full || s >= 0) res[q] = r[q]; if (tn && (s === S.length - 1 && s >= 0 || full && S.length === 1)) T.push(q); });
+          T.sort((a, b) => a - b); if (!/^Do the same/.test(nw)) T.reverse();
+          return dpvStack([dpvTake([cmdNum(W.s)].concat(kn.map(p => cmdNum(p.s))), hi, lo, { res, tour: T }), eq], { gap: 2 }); };
+        void J; return last && its.length > 1 ? dpvStack(its.map((x, i) => one(i)), { row: true, gap: 16 }) : one(j);
+      }
+      /* ---- a number written digit by digit: from counts, from parts, from words, from the card's chart */
+      const mk = [];
+      if (K.k === 'compose' || K.k === 'fromExp') K.items.forEach(it => { const m = Object.keys(it.c).reduce((a, q) => a + it.c[q] * Math.round(10 ** (+q + 3)), 0), d = dpvCnt(m), hi = Math.max(0, ...dpvPlaces(1, 0).filter(q => d[q])), lo = Math.min(-1, ...Object.keys(it.c).map(Number)); mk.push({ d, hi, lo }); });
+      else if (K.k === 'w2n' || K.k === 'draw') mk.push({ d: K.N.d, hi: Math.max(0, K.N.hi), lo: Math.min(-1, K.N.lo) });
+      else if (K.k === 'pic') mk.push({ d: K.cnt, hi: K.hi, lo: K.lo });
+      if (!mk.length) return null;
+      if (K.k === 'compose' && !last && /^10 \w+ make 1 /.test(t) && K.items[0].big.length === 1) { const b = K.items[0].big[0], g = Math.floor(K.items[0].c[b] / 10), e = L.indexOf(' = ');   // "10 hundredths make 1 tenth. 45 hundredths is ..."
+        return dpvStack([dpvCounters(Math.max(0, b + 1), Math.min(-1, b), K.items[0].c, { ringRows: { [b]: g }, tour: [[b, 'rings'], [b, 'left']] }), e > 0 ? dpvLine([[L.slice(0, e + 3), ''], [dpvQ, 'q']], L, 28) : null], { gap: 6 }); }
+      const E = mk.length > 1 ? [...L.matchAll(/(.+?) = ([\d.]+?)(?:,? and |\.$)/g)].map(m => [m[1], m[2]]) : [];
+      const start = mk.map((x, i) => i ? all.findIndex(s => E[i] && s.startsWith(E[i][0] + ':')) : 0); let j = 0; start.forEach((s, i) => { if (s >= 0 && s <= k) j = i; });
+      const board = i => { const { d, hi, lo } = mk[i], S = last ? all.slice(start[i], start[i + 1] > 0 ? start[i + 1] : all.length - 1) : i < j ? all.slice(start[i], start[i + 1]) : up.slice(start[i]), tn = i === j && !last, nw = tn ? t : '', dg = {}, gold = {}, fresh = tn ? dpvSets(nw, d, hi, lo) : [];
+        S.forEach(x => dpvSets(x, d, hi, lo).forEach(q => { dg[q] = d[q] || 0; if (!d[q] && /holds?|^No |write (?:a )?0|0 at the end/i.test(x)) gold[q] = true; })); if (last) dpvPlaces(hi, lo).forEach(q => { dg[q] = d[q] || 0; });
+        const pt = last || S.some(ptIn) || (K.k === 'pic' && K.digits), first = dpvPlaces(hi, lo);
+        const cells = {}; first.forEach(q => { cells[q] = dg[q] != null ? dg[q] : ''; });
+        const T = !tn ? [] : fresh.map(q => [q, 'dig']);
+        if (K.k === 'pic' && !K.digits) { const col = /^Count the counters in each column/i.test(nw), sent = /in the sentences/i.test(nw);
+          return dpvCounters(hi, lo, digs(d, hi, lo), { dig: cells, gold, nopt: !pt, at: true, tour: col ? first.filter(q => d[q] || !fresh.length || fresh.includes(q)).map(q => [q, 'col']) : sent ? first.map(q => [q, 'dig']) : T }); }
+        if (K.k === 'pic') { const c2 = {}; first.forEach(q => { c2[q] = !K.zero || d[q] || cells[q] !== '' ? d[q] || 0 : ''; }); return dpvChart(hi, lo, c2, { gold: K.zero ? gold : null, at: K.zero && /empty/.test(nw), tour: !tn ? [] : /^Read the digit in each/i.test(nw) || /in the sentences/i.test(nw) ? first.filter(q => c2[q] !== '').map(q => [q, 'dig']) : /^No |empty/.test(nw) || /: \d/.test(nw) ? T : [] }); }
+        if (K.k === 'draw') return dpvChart(hi, lo, cells, { lead: K.N.s, gold, nopt: !pt, at: true, blue: last ? digs({ 1: 1, 0: 1, '-1': 1, '-2': 1, '-3': 1 }, hi, lo) : null, tour: !tn ? [] : /^Say each digit/.test(nw) ? first.map(q => [q, 'lead']) : /^Before the point/.test(nw) ? first.map(q => [q, 'head']) : T });
+        return dpvChart(hi, lo, cells, { gold, nopt: !pt, at: true, tour: T.length ? T : tn && /last digit goes in the/i.test(nw) ? [[lo, 'col']] : tn && /start with the biggest place/i.test(nw) ? [[first.find(q => d[q]), 'head']] : [] }); };
+      const pl = pills(), foots = [];
+      if (mk.length > 1) { const f = i => dpvLine([[`${E[i] ? E[i][0] : ''} = `, ''], last ? [E[i] ? E[i][1] : '', 'b'] : [dpvQ, 'q']], E[i] ? E[i].join(' = ') : '', 26); return dpvStack([].concat(...mk.map((x, i) => i <= j || last ? [board(i), f(i)] : [])), { gap: 4 }); }
+      const sent = /^(there (?:is|are) .+?)\. (?:the|The) number is ([\d.]+)/i.exec(L);
+      if (sent && K.k === 'pic') { const wr = last || /in the sentences/i.test(up.join(' ')), sh = {}; (sent[1].match(/\d/g) || []).forEach((x, i) => { if (wr) sh[i] = true; }); foots.push(dpvMask(sent[1].charAt(0).toUpperCase() + sent[1].slice(1), 0, last, sh, 26)); }
+      if (pl) foots.push(pl);
+      else { const m = /\b(the (?:number|decimal) is )(\d[\d.]*\d|\d)/i.exec(L), e = /^(.+?)( = | is )(\d[\d.]*\d|\d)\.$/.exec(L); if (m) foots.push(dpvLine([[m[1].charAt(0).toUpperCase() + m[1].slice(1), ''], last ? [m[2], 'b'] : [dpvQ, 'q']], m[1] + m[2], 30)); else if (e && K.k !== 'draw') foots.push(dpvLine([[e[1] + e[2], ''], last ? [e[3], 'b'] : [dpvQ, 'q']], L, 28)); }
+      void quick; return dpvStack([board(0), ...foots], { gap: 6 });
+    };
+  }
+  // a part-whole model being filled in: given parts in ink, the ones we find (? first), blue on the last step
+  function dpvPW(whole, parts, given, last) {
+    const n = parts.length, W = Math.max(400, n * 130 + 20), sp = (W - 120) / Math.max(1, n - 1); let s = '';
+    parts.forEach((p, i) => { s += `<line x1="${W / 2}" y1="66" x2="${60 + i * sp}" y2="118" stroke="${INK}" stroke-width="2.4"/>`; });
+    s += `<circle cx="${W / 2}" cy="42" r="38" fill="#FFF3D6" stroke="${INK}" stroke-width="2.6"/>` + txt(W / 2, 43, whole, { size: whole.length > 4 ? 20 : 24 });
+    parts.forEach((p, i) => { const x = 60 + i * sp; s += `<circle cx="${x}" cy="146" r="38" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(x, 147, p == null ? dpvQ : p, { size: p == null ? 30 : p.length > 4 ? 19 : 24, w: 800, fill: p == null ? DPV_Q : last && !given[i] ? BLUE : INK }); });
+    return svg(W, 192, s);
   }
   // the card's own picture: place value counters (labeled 10, 1, 0.1, 0.01, 0.001; in a chart or loose), a digit chart (headings,
   // one digit or an empty column each), part-whole models, and equations with answer boxes. Positions are absolute (nested svgs).
@@ -10389,7 +10781,11 @@
     const chartOf = (N, o) => { const cells = {}; dpvPlaces(Math.max(N.hi, 0), Math.min(N.lo, -1)).forEach(k => { cells[k] = N.d[k] != null ? N.d[k] : null; }); return dpvChart(N.hi, N.lo, cells, o); };
     const cntOf = N => { const c = {}; Object.keys(N.d).forEach(k => { c[k] = N.d[k]; }); return c; };
     const placeWords = (hi, lo) => dpvList(dpvPlaces(Math.max(hi, 0), lo).map(k => `the ${P10_W[k][1]}`));
-    const out = () => ({ type: 'decimal-place-value', kind: K.k, make: quick ? [] : make, see: quick ? [qk || see[0]] : see, full: gn <= 3 });
+    const out = () => { [make, see].forEach(a => a.forEach((x, i) => { if (!x.pic && i) x.pic = a[i - 1].pic; }));   // a step that only talks keeps the picture before it
+      return cuMark({ type: 'decimal-place-value', kind: K.k, make: quick ? [] : make, see: quick ? [qk || see[0]] : see, full: gn <= 3 }, dpvWrite(K)); };
+    const digT = (hi, lo, f) => dpvPlaces(Math.max(hi, 0), Math.min(lo, -1)).filter(f || (() => true)).map(k => [k, 'dig']), colT = (hi, lo, f) => digT(hi, lo, f).map(([k]) => [k, 'col']);
+    const writeN = N => chartOf(N, { at: true, tour: digT(N.hi, N.lo, k => N.d[k] != null) });   // "Write 6.31 in a place value chart.": its digits come in one by one
+    const worth = (D, v) => dpvLine([[`The ${D} is worth `, ''], [v, 'q']], `The ${D} is worth 0.000`, 30);
     if (K.k === 'compose' || K.k === 'fromExp') {
       const its = K.items, it = its[0], c0 = Object.assign({}, it.c);
       const ks0 = Object.keys(c0).map(Number), lo = Math.min(-1, ...ks0);
@@ -10397,20 +10793,23 @@
       const c = Object.assign({}, c0), ex = []; for (let k = lo; k <= 1; k++) { if ((c[k] || 0) > 9) { const g = Math.floor(c[k] / 10); ex.push({ k, n: c[k], g }); c[k] -= 10 * g; c[k + 1] = (c[k + 1] || 0) + g; } }
       if (Object.values(c).some(n => n > 9)) return null;
       const hi = Math.max(0, ...Object.keys(c).map(Number).filter(k => c[k]));
-      const cells = {}, gold = {}, dash = {}, zOnly = {}; dpvPlaces(hi, lo).forEach(k => { dash[k] = ''; if (c[k]) { cells[k] = c[k]; zOnly[k] = ''; } else { cells[k] = 0; gold[k] = true; zOnly[k] = 0; } });   // dashed boxes until the last step
+      const cells = {}, gold = {}, dash = {}, zOnly = {}; dpvPlaces(hi, lo).forEach(k => { dash[k] = ''; if (c[k]) { cells[k] = c[k]; zOnly[k] = ''; } else { cells[k] = 0; gold[k] = true; zOnly[k] = 0; } });
+      const some = {}; dpvPlaces(hi, lo).forEach(k => { some[k] = c[k] ? c[k] : ''; });   // the digits we have; an empty place waits for its 0
+      const nzT = digT(hi, lo, k => c[k]), zT = digT(hi, lo, k => !c[k]);
       const zeros = dpvPlaces(hi, lo).filter(k => !c[k]), zIn = zeros.filter(k => k < 0 || k === 0);
       const zLine = zIn.length ? ` Write 0 for no ${dpvList(zIn.map(k => P10_W[k][1]))}.` : '';
       const pts = K.k === 'fromExp' ? it.ps : null;
       if (K.k === 'fromExp') {
         make.push({ text: `Make each part with ${tool}: ${dpvList(pts.map((p, i) => { const N = dpvN(it.ds ? it.ds[i] : p), k = Object.keys(N.d).map(Number).find(q => N.d[q]); return `${p} is ${N.d[k]} ${dpvNm(k, N.d[k])}`; }))}. Put them on a place value chart.`, pic: () => dpvCounters(hi, lo, c) });
-        const gapIn = zeros.filter(k => k < 0); if (gapIn.length) make.push({ text: `There are no ${dpvList(gapIn.map(k => P10_W[k][1]))}. That column stays empty.` });
-        make.push({ text: 'Count each column, from the biggest place.' });
-        see.push({ text: `Write each part's digit in its column.${it.mixed ? ' Start with the biggest place.' : ''}`, pic: () => dpvChart(hi, lo, dash) });
-        if (zIn.length) see.push({ text: `${zIn.includes(0) && !hi ? 'There are no whole ones. Write 0 in the ones.' : ''}${zIn.filter(k => k < 0).length ? `${zIn.includes(0) && !hi ? ' ' : ''}There are no ${dpvList(zIn.filter(k => k < 0).map(k => P10_W[k][1]))}. Write 0 there. The 0 holds the place.` : ''}`.trim(), pic: () => dpvChart(hi, lo, zOnly, { gold }) });
-        see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.`, pic: () => dpvChart(hi, lo, cells, { gold }) });
+        const gapIn = zeros.filter(k => k < 0); if (gapIn.length) make.push({ text: `There are no ${dpvList(gapIn.map(k => P10_W[k][1]))}. That column stays empty.`, pic: () => dpvCounters(hi, lo, c, { tour: gapIn.map(k => [k, 'col']) }) });
+        make.push({ text: 'Count each column, from the biggest place.', pic: () => dpvCounters(hi, lo, c, { tour: colT(hi, lo) }) });
+        see.push({ text: `Write each part's digit in its column.${it.mixed ? ' Start with the biggest place.' : ''}`, pic: () => dpvChart(hi, lo, some, { at: true, tour: nzT }) });
+        if (zIn.length) see.push({ text: `${zIn.includes(0) && !hi ? 'There are no whole ones. Write 0 in the ones.' : ''}${zIn.filter(k => k < 0).length ? `${zIn.includes(0) && !hi ? ' ' : ''}There are no ${dpvList(zIn.filter(k => k < 0).map(k => P10_W[k][1]))}. Write 0 there. The 0 holds the place.` : ''}`.trim(), pic: () => dpvChart(hi, lo, cells, { gold, at: true, tour: zT }) });
+        see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.`, pic: () => dpvChart(hi, lo, cells, { gold, tour: digT(hi, lo) }) });
         qk = { text: `Write each part's digit in its column.${zLine} Put the decimal point after the ones.`, pic: () => dpvChart(hi, lo, cells, { gold }) };
         if (its.length > 1) { const rest = its.slice(1).map(x => x.ps.join(' + ')), trap = its.slice(1).some(x => x.mixed || dpvPlaces(-1, Math.min(...Object.keys(x.c).map(Number))).some(k => !x.c[k])) ? ' Start with the biggest place. Write 0 in an empty column.' : '';
-          make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.${trap}` }); }
+          const x2 = its[1], m2 = Object.keys(x2.c).reduce((a, k) => a + x2.c[k] * Math.round(10 ** (+k + 3)), 0), N2 = dpvN(dpvS(m2)), h2 = Math.max(0, N2.hi), l2 = Math.min(-1, N2.lo);
+          make.push({ text: `Do the same for ${dpvList(rest)}.`, pic: () => dpvCounters(h2, l2, cntOf(N2)) }); see.push({ text: `Do the same for ${dpvList(rest)}.${trap}`, pic: () => chartOf(N2, { at: true, gold: Object.fromEntries(dpvPlaces(h2, l2).map(k => [k, !N2.d[k]])), tour: digT(h2, l2) }) }); }
         if (K.pw) see[0].text = 'Write each part\'s digit in its column. The whole goes in the top circle.';
         return out();
       }
@@ -10418,22 +10817,22 @@
       const sayC = dpvSay(c0, { ctr: true });
       if (sq && it.m < 1000 && lo >= -2 && !ex.length) {
         make.push({ text: `Shade a hundred square: ${c0[-1] ? `${c0[-1]} column${c0[-1] > 1 ? 's' : ''} for the tenths` : ''}${c0[-1] && c0[-2] ? ' and ' : ''}${c0[-2] ? `${c0[-2]} small square${c0[-2] > 1 ? 's' : ''} for the hundredths` : ''}.`, pic: () => dpvSquare(c0[-1] || 0, c0[-2] || 0) });
-        make.push({ text: 'Each column is 1 tenth. Each small square is 1 hundredth.' });
+        make.push({ text: 'Each column is 1 tenth. Each small square is 1 hundredth.', pic: () => dpvSquare(c0[-1] || 0, c0[-2] || 0, { tour: c0[-1] ? 'shade' : 'cell' }) });
       } else if (bars && it.m < 1000 && lo === -1 && !ex.length) {
         make.push({ text: `Fold a paper strip into 10 equal parts. Shade ${c0[-1]} part${c0[-1] > 1 ? 's' : ''}.`, pic: () => dpvBars(1, 0, c0[-1]) });
-        make.push({ text: 'Each part is 1 tenth. The whole strip is 1.' });
+        make.push({ text: 'Each part is 1 tenth. The whole strip is 1.', pic: () => dpvBars(1, 0, c0[-1], { tour: 'whole' }) });
       } else {
         make.push({ text: `Take ${sayC}. Put each kind in its own column.`, pic: () => dpvCounters(Math.max(0, ...ks0), lo, c0, { ringRows: ex.length ? { [ex[0].k]: ex[0].g } : null }) });
         ex.forEach((e, i) => make.push({ text: `There are ${e.n} ${P10_W[e.k][1]}. Exchange ${e.g === 1 ? '10' : 'each 10'} ${P10_W[e.k][1]} for 1 ${P10_W[e.k + 1][0]}.`, pic: i === ex.length - 1 ? () => dpvCounters(hi, lo, c) : undefined }));   // after the exchange
-        make.push({ text: 'Count each column, from the biggest place.' });
+        make.push({ text: 'Count each column, from the biggest place.', pic: () => dpvCounters(hi, lo, c, { tour: colT(hi, lo) }) });
       }
-      if (it.mixed) see.push({ text: 'Put each count in its own column. Start with the biggest place.' });
-      ex.forEach(e => see.push({ text: `${e.n} ${P10_W[e.k][1]}: ring each 10 ${P10_W[e.k][1]}. Each ring is 1 ${P10_W[e.k + 1][0]}. Add the rings to the ${P10_W[e.k + 1][1]}.` }));
+      if (it.mixed) see.push({ text: 'Put each count in its own column. Start with the biggest place.', pic: () => dpvChart(hi, lo, dash, { tour: digT(hi, lo).map(([k]) => [k, 'head']) }) });
+      ex.forEach(e => see.push({ text: `${e.n} ${P10_W[e.k][1]}: ring each 10 ${P10_W[e.k][1]}. Each ring is 1 ${P10_W[e.k + 1][0]}. Add the rings to the ${P10_W[e.k + 1][1]}.`, pic: () => dpvCounters(Math.max(0, ...ks0, e.k + 1), lo, c0, { ringRows: { [e.k]: e.g }, tour: [[e.k, 'rings']] }) }));
       const exW = ex.length ? ex.map(e => `10 ${P10_W[e.k][1]} make 1 ${P10_W[e.k + 1][0]}. Write the ${P10_W[e.k + 1][1]}, then the ${P10_W[e.k][1]} left.`).join(' ') : '';
-      see.push({ text: `${ex.length ? 'Write each count after the exchange in its column.' : 'Write each count in its column.'}${zLine}${zLine ? ' The 0 holds the place.' : ''}`, pic: () => dpvChart(hi, lo, zLine ? zOnly : dash, { gold }) });
-      see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.${K.pick ? ' Find that number. Circle it.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) });
+      see.push({ text: `${ex.length ? 'Write each count after the exchange in its column.' : 'Write each count in its column.'}${zLine}${zLine ? ' The 0 holds the place.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold, at: true, tour: nzT.concat(zT) }) });
+      see.push({ text: `Read the digits: ${hi >= 1 ? 'the tens and ones' : 'the ones'}, the decimal point, then the digits after it.${K.pick ? ' Find that number. Circle it.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold, tour: digT(hi, lo) }) });
       qk = { text: `${ex.length ? exW : 'Write each count in its column.'}${zLine} Put the decimal point after the ones.${K.pick ? ' Circle that number.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) };
-      if (its.length > 1) { const rest = its.slice(1).map(x => dpvList(x.order.map(k => `${x.c[k]} ${dpvNm(k, x.c[k])}`))), restMx = its.slice(1).some(x => x.mixed) && !it.mixed ? ' Start with the biggest place.' : ''; make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.${restMx}` }); qk.text += ` Do the same for ${dpvList(rest)}.`; }
+      if (its.length > 1) { const rest = its.slice(1).map(x => dpvList(x.order.map(k => `${x.c[k]} ${dpvNm(k, x.c[k])}`))), restMx = its.slice(1).some(x => x.mixed) && !it.mixed ? ' Start with the biggest place.' : ''; const N2 = dpvN(dpvS(its[1].m)); make.push({ text: `Do the same for ${dpvList(rest)}.`, pic: () => dpvCounters(N2.hi, N2.lo, cntOf(N2)) }); see.push({ text: `Do the same for ${dpvList(rest)}.${restMx}`, pic: () => chartOf(N2, { at: true, gold: { 0: !N2.d[0], '-1': !N2.d[-1], '-2': !N2.d[-2] }, tour: digT(N2.hi, N2.lo) }) }); qk.text += ` Do the same for ${dpvList(rest)}.`; }
       if (see[0].text.startsWith('Put each') && quick) qk.text = 'Put each count in its own column. ' + qk.text;
       if (K.frac) { see[0].text = `${K.frac} ${see[0].text}`; qk.text = `${K.frac} ${qk.text}`; }
       return out();
@@ -10441,20 +10840,21 @@
     if (K.k === 'value') {
       const its = K.items, a = its[0], N = a.N, nm = P10_W[a.at][1];
       make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
-      if (K.each) make.push({ text: 'Count each column. Each counter shows its value.' }); else make.push({ text: a.at >= 0 ? `Find the column with ${a.D} counters. Count them in ${P10_V(a.at)}s.` : `Find the column with ${a.D} counters. Each one is worth ${P10_V(a.at)}. Count them in ${P10_V(a.at)}s.` });
-      see.push({ text: K.each ? `Write ${N.s} in a place value chart.` : `Write ${N.s} in a place value chart. Find the ${a.D}.`, pic: () => chartOf(N) });
+      if (K.each) make.push({ text: 'Count each column. Each counter shows its value.', pic: () => dpvCounters(N.hi, N.lo, cntOf(N), { tour: colT(N.hi, N.lo, k => N.d[k]) }) }); else make.push({ pic: () => dpvCounters(N.hi, N.lo, cntOf(N), { tour: [[a.at, 'each']] }), text: a.at >= 0 ? `Find the column with ${a.D} counters. Count them in ${P10_V(a.at)}s.` : `Find the column with ${a.D} counters. Each one is worth ${P10_V(a.at)}. Count them in ${P10_V(a.at)}s.` });
+      see.push({ text: K.each ? `Write ${N.s} in a place value chart.` : `Write ${N.s} in a place value chart. Find the ${a.D}.`, pic: () => writeN(N) });
       if (K.each) {
         see.push({ text: 'Each digit is worth that many of its column. Circle each digit and read its column.', pic: () => chartOf(N, { circ: its.map(b => b.at) }) });
-        if (its.some(b => b.at >= 0)) see.push({ text: 'Before the point: write the digit, then a 0 for each place up to the ones.' });
-        see.push({ text: 'After the point: write 0 and the decimal point.' });
-        see.push({ text: 'Then write a 0 for each empty place, then the digit.' });
+        const un = (st, tour) => chartOf(N, { circ: its.map(b => b.at), tour: tour.map(b => [b.at, 'dig']), under: Object.fromEntries(its.map(b => [b.at, [b.at >= 0 ? dpvFrame(b.at) : st > 1 ? dpvFrame(b.at) : st ? '0.' : ' ', DPV_Q]])) }), aft = its.filter(b => b.at < 0), bef = its.filter(b => b.at >= 0);   // where each value goes, its digit still a ?
+        if (its.some(b => b.at >= 0)) see.push({ text: 'Before the point: write the digit, then a 0 for each place up to the ones.', pic: () => un(0, bef) });
+        see.push({ text: 'After the point: write 0 and the decimal point.', pic: () => un(1, aft) });
+        see.push({ text: 'Then write a 0 for each empty place, then the digit.', pic: () => un(2, aft) });
         qk = see[1];
         return out();
       }
-      see.push({ text: `Find the ${a.D}. Circle its column. Read the heading.`, pic: () => chartOf(N, { ring: a.at }) });
-      see.push({ text: dpvHow(a.at) });
-      its.slice(1).forEach(b => see.push({ text: `${b.N.s}: find the ${b.D}. Which column is it in?`, pic: () => chartOf(b.N, { ring: null }) }));
-      if (its.length > 1) make.push({ text: `Do the same for ${dpvList(its.slice(1).map(b => b.N.s))}.` });
+      see.push({ text: `Find the ${a.D}. Circle its column. Read the heading.`, pic: () => chartOf(N, { ring: a.at, tour: [[a.at, 'head']] }) });
+      see.push({ text: dpvHow(a.at), pic: () => dpvStack([chartOf(N, { ring: a.at, tour: [[a.at, 'dig']] }), worth(a.D, dpvFrame(a.at))], { gap: 6 }) });
+      its.slice(1).forEach(b => see.push({ text: `${b.N.s}: find the ${b.D}. Which column is it in?`, pic: () => chartOf(b.N, { tour: [[b.at, 'col']] }) }));
+      if (its.length > 1) make.push({ text: `Do the same for ${dpvList(its.slice(1).map(b => b.N.s))}.`, pic: () => dpvStack(its.slice(1).map(b => dpvCounters(b.N.hi, b.N.lo, cntOf(b.N))), { gap: 6 }) });
       qk = { text: `Find the ${a.D}. Its column tells what it is worth.`, pic: () => chartOf(N) };
       if (K.opts) see[see.length - 1].text += ' Circle it.';
       return out();
@@ -10462,27 +10862,27 @@
     if (K.k === 'digit') {
       const N = K.N, nm = P10_W[K.at][1];
       make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
-      make.push({ text: `Find the ${nm} column. Count the counters there.` });
-      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N) });
-      see.push({ text: K.at < 0 ? `Find the ${nm} column: ${K.at === -1 ? 'the first place' : K.at === -2 ? 'the second place' : 'the third place'} after the decimal point. Read the digit there.` : `Find the ${nm} column. Read the digit there.`, pic: () => dpvChart(Math.max(N.hi, 0), Math.min(N.lo, -1), Object.fromEntries(dpvPlaces(Math.max(N.hi, 0), Math.min(N.lo, -1)).map(k => [k, N.d[k] != null ? N.d[k] : null])), { ring: K.at }) });
+      make.push({ text: `Find the ${nm} column. Count the counters there.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N), { tour: [[K.at, 'each']] }) });
+      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => writeN(N) });
+      see.push({ text: K.at < 0 ? `Find the ${nm} column: ${K.at === -1 ? 'the first place' : K.at === -2 ? 'the second place' : 'the third place'} after the decimal point. Read the digit there.` : `Find the ${nm} column. Read the digit there.`, pic: () => chartOf(N, { ring: K.at, tour: [[K.at, 'dig']] }) });
       qk = { text: `Write ${N.s} in a place value chart. Find the ${nm} column. Read the digit there.`, pic: () => chartOf(N) };
       return out();
     }
     if (K.k === 'pickPlace') {
       const ns = K.ns, hi = Math.max(0, ...ns.map(n => n.hi)), lo = Math.min(-1, ...ns.map(n => n.lo)), nm = P10_W[K.at][1];
-      make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.` });
-      make.push({ text: `Look at the ${nm} column. Find the one with ${K.D} counters there.` });
-      see.push({ text: 'Write the numbers in a place value chart, one under the other. Line up the decimal points.', pic: () => cmdChart(ns, hi, lo) });
-      see.push({ text: `Circle the ${nm} column. Find the number with ${K.D} there. Circle that number.`, pic: () => cmdChart(ns, hi, lo, { ring: K.at }) });
+      make.push({ text: `Make each number with ${tool}, one under the other. Line up the columns.`, pic: () => cmdBuild(ns, hi, lo, { rows: ns.map((n, i) => i) }) });
+      make.push({ text: `Look at the ${nm} column. Find the one with ${K.D} counters there.`, pic: () => cmdBuild(ns, hi, lo, { ring: K.at, tour: ns.map((n, i) => [i, K.at]) }) });
+      see.push({ text: 'Write the numbers in a place value chart, one under the other. Line up the decimal points.', pic: () => cmdChart(ns, hi, lo, { at: true, tour: ns.map((n, i) => ['row', i]), cols: ns.map(() => INK) }) });
+      see.push({ text: `Circle the ${nm} column. Find the number with ${K.D} there. Circle that number.`, pic: () => cmdChart(ns, hi, lo, { ring: K.at, tour: ns.map((n, i) => [i, K.at]), cols: ns.map(() => INK) }) });
       qk = { text: `Line up the numbers in a place value chart. Look at the ${nm} column.`, pic: () => cmdChart(ns, hi, lo, { ring: K.at }) };
       return out();
     }
     if (K.k === 'units' && K.dir === 'same') {   // "0.5 = tenths", "0.34 = 3 tenths and hundredths": read the digit in that column
       const N = K.N, bn = P10_W[K.b][1], gv = K.given != null ? ` The ${N.d[K.given]} is in the ${P10_W[K.given][1]}.` : '';
       make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
-      make.push({ text: `Count the ${bn} counters.` });
-      see.push({ text: `Write ${N.s} in a place value chart.${gv}`, pic: () => chartOf(N) });
-      see.push({ text: `Find the ${bn} column. Read the digit there.`, pic: () => chartOf(N, { ring: K.b }) });
+      make.push({ text: `Count the ${bn} counters.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N), { tour: [[K.b, 'each']] }) });
+      see.push({ text: `Write ${N.s} in a place value chart.${gv}`, pic: () => writeN(N) });
+      see.push({ text: `Find the ${bn} column. Read the digit there.`, pic: () => chartOf(N, { ring: K.b, tour: [[K.b, 'dig']] }) });
       qk = { text: `Write ${N.s} in a place value chart.${gv} Read the ${bn} digit.`, pic: () => chartOf(N) };
       return out();
     }
@@ -10491,17 +10891,17 @@
         const c = K.c, b = K.b, ks = Object.keys(c).map(Number).filter(k => c[k]), hi = Math.max(0, ...ks), lo = Math.min(-1, b, ...ks), bn = P10_W[b][1];
         const tot = ks.filter(k => k >= b).reduce((a, k) => a + c[k] * 10 ** (k - b), 0), steps = []; for (let k = Math.max(...ks); k > b; k--) steps.push(k);
         const one = ks.length === 1 && c[ks[0]] === 1;
-        let sqQ = null;
+        let sqQ = null; const exC = {}; ks.forEach(k => { if (k < b) exC[k] = c[k]; }); exC[b] = tot;   // after the exchange
         make.push({ text: one ? `Take 1 ${P10_W[ks[0]][0]} counter.` : `Make ${K.lab} with ${tool}.`, pic: () => dpvCounters(hi, lo, c) });
-        make.push({ text: one ? `Exchange it for ${bn} counters with the same value.` : steps.map((k, i) => `${i ? 'Then exchange' : 'Exchange'} each ${P10_W[k][0]} for 10 ${P10_W[k - 1][1]}.`).join(' ') });
-        make.push({ text: `Count the ${bn} counters${K.below ? ` (not the ${dpvList(ks.filter(k => k < b).map(k => P10_W[k][1]))})` : ''}${tot >= 20 ? (tot % 10 ? ': in 10s, then 1s' : ': in 10s') : ''}.` });
+        make.push({ text: one ? `Exchange it for ${bn} counters with the same value.` : steps.map((k, i) => `${i ? 'Then exchange' : 'Exchange'} each ${P10_W[k][0]} for 10 ${P10_W[k - 1][1]}.`).join(' '), pic: () => dpvCounters(hi, lo, exC) });
+        make.push({ text: `Count the ${bn} counters${K.below ? ` (not the ${dpvList(ks.filter(k => k < b).map(k => P10_W[k][1]))})` : ''}${tot >= 20 ? (tot % 10 ? ': in 10s, then 1s' : ': in 10s') : ''}.`, pic: () => dpvCounters(hi, lo, exC, { tour: tot >= 10 ? [[b, 'groups'], [b, 'left']] : [[b, 'each']] }) });
         if (b === -2 && hi === 0 && !c[0] && lo >= -2) {
-          if (one) { see.push({ text: 'Draw a hundred square. 1 column is 1 tenth.', pic: () => dpvSquare(1, 0, { gold: true }) }); see.push({ text: 'Count the small squares in 1 column. Each is 1 hundredth.' }); }
-          else { see.push({ text: `Shade ${K.lab} on a hundred square: a column for each tenth${c[-2] ? ', a small square for each hundredth' : ''}.`, pic: () => dpvSquare(c[-1] || 0, c[-2] || 0) }); see.push({ text: `Each column is 10 hundredths. Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.` }); sqQ = `Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.`; }
+          if (one) { see.push({ text: 'Draw a hundred square. 1 column is 1 tenth.', pic: () => dpvSquare(1, 0, { gold: true }) }); see.push({ text: 'Count the small squares in 1 column. Each is 1 hundredth.', pic: () => dpvSquare(1, 0, { gold: true, tour: 'one', end: dpvQ }) }); }
+          else { see.push({ text: `Shade ${K.lab} on a hundred square: a column for each tenth${c[-2] ? ', a small square for each hundredth' : ''}.`, pic: () => dpvSquare(c[-1] || 0, c[-2] || 0, { tour: 'shade' }) }); see.push({ text: `Each column is 10 hundredths. Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.`, pic: () => dpvSquare(c[-1] || 0, c[-2] || 0, c[-2] ? { tour: 'cols', run: '' } : { tour: 'cols', end: dpvQ }) }); sqQ = `Count the small squares: the columns in 10s${c[-2] ? ', then the squares' : ''}.`; }
         } else if (b === -1 && !K.below && (c[0] || 0) <= 4 && !c[1]) {
           const w = c[0] || 0, p = c[-1] || 0, n = Math.max(1, w + (p ? 1 : 0));
-          if (one) { see.push({ text: 'This bar is 1 whole. Each part is 1 tenth.', pic: () => dpvBars(1, 0, 0, { gold: true }) }); see.push({ text: 'Count the parts.' }); }
-          else { see.push({ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} of 10 tenths. Shade ${K.lab}: ${w ? `${w} whole bar${w > 1 ? 's' : ''}` : ''}${w && p ? ' and ' : ''}${p ? `${p} part${p > 1 ? 's' : ''}` : ''}.`, pic: () => dpvBars(n, w, p) }); see.push({ text: `Count the tenths: 10 in each whole bar${p ? ', then the parts' : ''}.` }); }
+          if (one) { see.push({ text: 'This bar is 1 whole. Each part is 1 tenth.', pic: () => dpvBars(1, 0, 0, { gold: true, room: true, tour: 'part' }) }); see.push({ text: 'Count the parts.', pic: () => dpvBars(1, 0, 0, { gold: true, tour: 'parts', end: dpvQ }) }); }
+          else { see.push({ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} of 10 tenths. Shade ${K.lab}: ${w ? `${w} whole bar${w > 1 ? 's' : ''}` : ''}${w && p ? ' and ' : ''}${p ? `${p} part${p > 1 ? 's' : ''}` : ''}.`, pic: () => dpvBars(n, w, p, { room: true, tour: 'shade' }) }); see.push({ text: `Count the tenths: 10 in each whole bar${p ? ', then the parts' : ''}.`, pic: () => dpvBars(n, w, p, { room: true, tour: 'bars', end: dpvQ }) }); }
         } else {
           const N = dpvN(dpvS(ks.reduce((a, k) => a + c[k] * 10 ** (k + 3), 0)));
           see.push({ text: `Write ${K.lab} in a place value chart.`, pic: () => N ? chartOf(N, { heads: Object.fromEntries(steps.map(k => [k, `×10 ${P10_W[k - 1][1]}`])) }) : dpvChart(hi, lo, {}) });
@@ -10517,12 +10917,12 @@
       else make.push({ text: `Take ${n} ${P10_W[a][0]} counters.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }) });
       const ten = n === 10;   // "10 tenths = one": the steps say where the ring goes, not how many it makes
       make.push({ text: ten ? `Ring the 10 ${an}. Exchange the ring for a counter in the ${bnn} column.` : `Ring each group of 10 ${an}. Exchange each ring for 1 ${bn1} counter.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr } }) });
-      make.push({ text: n % 10 ? `Count the ${bnn}. Then count the ${an} that are left.` : `Count the ${bnn}.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a + 1]: rr, [a]: n % 10 }) });
+      make.push({ text: n % 10 ? `Count the ${bnn}. Then count the ${an} that are left.` : `Count the ${bnn}.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a + 1]: rr, [a]: n % 10 }, { tour: [[a + 1, 'each'], [a, 'left']] }) });
       see.push({ text: ten ? `Draw the 10 ${an} as a group. Ring the group. The ring goes to the ${bnn} column.` : `Draw the ${an} in groups of 10. Ring each group of 10. Each ring is 1 ${bn1}.`, pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr } }) });
-      see.push({ text: n % 10 ? `Count the rings. Then count the ${an} not in a ring.` : 'Count the rings.' });
+      see.push({ text: n % 10 ? `Count the rings. Then count the ${an} not in a ring.` : 'Count the rings.', pic: () => dpvCounters(Math.max(0, a + 1), Math.min(-1, a), { [a]: n }, { ringRows: { [a]: rr }, tour: [[a, 'rings'], [a, 'left']] }) });
       if (K.choose) see[see.length - 1].text += ` That is how many ${bnn}. Circle the answer that matches.`;
-      if (K.rest) { const rs = `Do the same for ${dpvList(K.rest.map(q => `10 ${P10_W[q][1]}`))}.`; make.push({ text: rs }); see.push({ text: rs }); }
-      if (K.num) see.push({ text: a === -1 ? 'Write the number: the ones before the decimal point, the tenths after it.' : `Write the number: 0 ones, the decimal point, then ${dpvList(dpvPlaces(-1, a).map(k => `the ${P10_W[k][1]}`))}. Write 0 in an empty place.` });
+      if (K.rest) { const rs = `Do the same for ${dpvList(K.rest.map(q => `10 ${P10_W[q][1]}`))}.`; const rp = () => dpvStack(K.rest.map(q => dpvCounters(q + 1, q, { [q]: 10 }, { ringRows: { [q]: 1 } })), { gap: 4 }); make.push({ text: rs, pic: rp }); see.push({ text: rs, pic: rp }); }
+      if (K.num) see.push({ text: a === -1 ? 'Write the number: the ones before the decimal point, the tenths after it.' : `Write the number: 0 ones, the decimal point, then ${dpvList(dpvPlaces(-1, a).map(k => `the ${P10_W[k][1]}`))}. Write 0 in an empty place.`, pic: () => { const hi = Math.max(0, a + 1), lo = Math.min(-1, a); return dpvCounters(hi, lo, { [a + 1]: rr, [a]: n % 10 }, { tour: digT(hi, lo), at: true, gold: Object.fromEntries(dpvPlaces(hi, lo).map(k => [k, k !== a && k !== a + 1])), dig: Object.fromEntries(dpvPlaces(hi, lo).map(k => [k, k === a + 1 ? rr : k === a ? n % 10 : 0])) }); } });
       qk = { text: K.choose ? `Ring the 10 ${an}. The ring goes to the next column to the left. Circle that column's name.` : `Ring each group of 10 ${an}. Count the rings${n % 10 ? `, then the ${an} left` : ''}.`, pic: see[0].pic };
       return out();
     }
@@ -10534,12 +10934,15 @@
       if (f.k === 'part') {
         const nz = dpvPlaces(W.hi, W.lo).filter(k => W.d[k]), z0 = dpvPlaces(W.hi, W.lo).filter(k => !W.d[k] && k < 0 && k > W.lo || (!W.d[k] && k === 0 && W.hi > 0));
         make.push({ text: `Make ${W.s} with ${tool}. Each digit tells how many go in its column.`, pic: () => dpvCounters(W.hi, W.lo, cntOf(W)) });
-        make.push({ text: `Find the value of each column. Count ${dpvList(nz.map(k => `the ${P10_W[k][1]} in ${P10_V(k)}s`))}.` });
-        see.push({ text: `Write ${W.s} in a place value chart.`, pic: () => chartOf(W) });
-        z0.forEach(k => see.push({ text: `The ${P10_W[k][1]} digit is 0. There is no ${P10_W[k][1]} part.`, pic: () => chartOf(W, { ring: k }) }));
-        see.push({ text: `Write the value of each digit${K.pw ? ' in a part' : ''}.${W.hi >= 1 ? ' For the tens digit, write the digit, then a 0.' : ''}`, pic: () => formPic(f) });
-        dpvAfter(W.lo).forEach(x => see.push({ text: x }));
-        if (its.length > 1) { const rest = its.slice(1).map(eqStr); make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.` }); }
+        make.push({ text: `Find the value of each column. Count ${dpvList(nz.map(k => `the ${P10_W[k][1]} in ${P10_V(k)}s`))}.`, pic: () => dpvCounters(W.hi, W.lo, cntOf(W), { tour: nz.map(k => [k, 'col']) }) });
+        see.push({ text: `Write ${W.s} in a place value chart.`, pic: () => writeN(W) });
+        z0.forEach(k => see.push({ text: `The ${P10_W[k][1]} digit is 0. There is no ${P10_W[k][1]} part.`, pic: () => chartOf(W, { ring: k, tour: [[k, 'dig']] }) }));
+        const parts = (st, tour) => { const vals = f.ps.map(p => p ? p.s : null), fr = nz.filter(k => !f.ps.some(p => p && +p.s === +dpvVal(W.d[k], k))); let q = 0; const fv = vals.map(v => v != null ? v : (k => k >= 0 ? dpvFrame(k) : st > 1 ? dpvFrame(k) : st ? '0.' : dpvQ)(fr[q++]));   // the parts, each digit still a ?
+          if (K.pw) return dpvStack([chartOf(W, { tour }), dpvPW(W.s, fv.map((v, i) => v === dpvQ ? null : v), f.ps.map(p => !!p), false)], { gap: 4 }); let b = 0; const bl = fv.filter((v, i) => !f.ps[i]); return dpvStack([chartOf(W, { tour }), dpvLine([].concat(...f.orig.map((x, i) => [[i ? ' ' : '', ''], x === '_' ? [bl[b++], 'q'] : [x, '']])), f.orig.map(x => x === '_' ? '0.000' : x).join(' '), 30)], { gap: 4 }); };
+        const frT = nz.filter(k => !f.ps.some(p => p && +p.s === +dpvVal(W.d[k], k))).map(k => [k, 'dig']);
+        see.push({ text: `Write the value of each digit${K.pw ? ' in a part' : ''}.${W.hi >= 1 ? ' For the tens digit, write the digit, then a 0.' : ''}`, pic: () => parts(0, frT) });
+        dpvAfter(W.lo).forEach((x, i, A) => see.push({ text: x, pic: () => parts(A.length === 1 || i ? 2 : 1, frT.filter(q => q[0] < 0)) }));
+        if (its.length > 1) { const rest = its.slice(1).map(eqStr); const W2 = its[1].W; make.push({ text: `Do the same for ${dpvList(rest)}.`, pic: () => dpvCounters(W2.hi, W2.lo, cntOf(W2)) }); see.push({ text: `Do the same for ${dpvList(rest)}.`, pic: () => dpvStack([writeN(W2), dpvLine([[eqStr(its[1]), '']], '', 30)], { gap: 4 }) }); }
         qk = { text: `Write ${W.s} in a place value chart. Write the value of each digit.`, pic: () => chartOf(W) };
         return out();
       }
@@ -10552,32 +10955,33 @@
       if (Object.keys(r).reduce((a, k) => a + r[k] * 10 ** (+k + 3), 0) !== f.M) return null;
       const exLine = exs.length ? ` Not enough ${P10_W[exs[exs.length - 1] - 1][1]}? Exchange 1 ${P10_W[exs[exs.length - 1]][0]} for 10 ${P10_W[exs[exs.length - 1] - 1][1]} first.` : '';
       const loK = Math.min(lo, ...kn.map(p => p.lo));
+      const lf = Object.fromEntries(Object.keys(r).filter(k => r[k]).map(k => [k, r[k]]));   // what is left
       make.push({ text: `Make ${W.s} with ${tool}: ${dpvSay(cntOf(W))}.`, pic: () => dpvCounters(hi, loK, cntOf(W)) });
-      kn.forEach((p, i) => make.push({ text: `Take away ${p.s}: ${dpvSay(cntOf(p))}.${i === kn.length - 1 ? exLine : ''}`, pic: i === kn.length - 1 && !exs.length ? () => { const g = {}; Object.keys(kc).forEach(k => { g[k] = kc[k]; }); return dpvCounters(hi, loK, cntOf(W), { gone: g }); } : undefined }));
-      make.push({ text: 'Count the counters that are left. Write their value in the box.' });
+      kn.forEach((p, i) => make.push({ text: `Take away ${p.s}: ${dpvSay(cntOf(p))}.${i === kn.length - 1 ? exLine : ''}`, pic: () => { const g = {}; kn.slice(0, i + 1).forEach(q => Object.keys(q.d).forEach(k => { g[k] = (g[k] || 0) + q.d[k]; })); const w2 = {}; for (let k = 1; k >= -3; k--) if ((r[k] || 0) + (kc[k] || 0)) w2[k] = r[k] + (kc[k] || 0); return dpvCounters(hi, loK, i === kn.length - 1 ? w2 : Object.keys(g).every(k => (W.d[k] || 0) >= g[k]) ? cntOf(W) : w2, { gone: g }); } }));
+      make.push({ text: 'Count the counters that are left. Write their value in the box.', pic: () => dpvCounters(hi, loK, lf, { tour: colT(hi, loK, k => lf[k]) }) });
       see.push({ text: `${eqStr(f)}. Find the missing part.`, pic: () => formPic(f) });
       const rows = [cmdNum(W.s)].concat(kn.map(p => cmdNum(p.s))), knS = dpvList(kn.map(p => p.s));
       const sq100 = gn === 3 && W.m < 1000 && loK >= -2 && its.every(x => x.W.m < 1000);   // G3 wholes under 1: the card's hundred square
       if (sq100) {
         const wh = W.m / 10, kh = kn.reduce((a2, p) => a2 + p.m / 10, 0), wc = Math.floor(wh / 10), wq = wh % 10;
-        see.push({ text: `Shade ${W.s} on a hundred square: a column for each tenth, a small square for each hundredth.`, pic: () => dpvSquare(wc, wq) });
+        see.push({ text: `Shade ${W.s} on a hundred square: a column for each tenth, a small square for each hundredth.`, pic: () => dpvSquare(wc, wq, { tour: 'shade' }) });
         see.push({ text: `Ring ${knS}: the part you know.`, pic: () => dpvSquare(wc, wq, { ring: kh }) });
-        see.push({ text: 'Count the shaded squares not in the ring. Write their value as a decimal in the box.' });
+        see.push({ text: 'Count the shaded squares not in the ring. Write their value as a decimal in the box.', pic: () => dpvStack([dpvSquare(wc, wq, { ring: kh, tour: 'rest', end: dpvQ, cap: false }), dpvLine([[eqStr(f), '']], '', 30)]) });
         qk = { text: `${eqStr(f)}. Shade ${W.s} on a hundred square. Ring ${knS}. Count the rest.`, pic: () => dpvSquare(wc, wq, { ring: kh }) };
       } else {
         see.push({ text: `Write ${W.s} in a place value chart. Write ${knS} under it. Take away, column by column.${exs.length ? ` Exchange 1 ${P10_W[exs[exs.length - 1]][0]} for 10 ${P10_W[exs[exs.length - 1] - 1][1]} when a column runs out.` : ''}`, pic: () => dpvTake(rows, hi, Math.min(-1, loK)) });
-        see.push({ text: 'Write what is left in each column. Write it as a decimal in the box.' });
+        see.push({ text: 'Write what is left in each column. Write it as a decimal in the box.', pic: () => dpvStack([dpvTake(rows, hi, Math.min(-1, loK), { tour: dpvPlaces(hi, Math.min(-1, loK)).reverse() }), dpvLine([[eqStr(f), '']], '', 30)]) });
         qk = { text: `${eqStr(f)}. Take ${knS} away from ${W.s}, column by column.`, pic: () => dpvTake(rows, hi, Math.min(-1, loK)) };
       }
-      if (its.length > 1) { const rest = its.slice(1).map(eqStr); make.push({ text: `Do the same for ${dpvList(rest)}.` }); see.push({ text: `Do the same for ${dpvList(rest)}.` }); }
+      if (its.length > 1) { const rest = its.slice(1).map(eqStr); const f2 = its[1], k2 = f2.ps.filter(Boolean), W2 = f2.W; make.push({ text: `Do the same for ${dpvList(rest)}.`, pic: () => dpvCounters(W2.hi, W2.lo, cntOf(W2)) }); see.push({ text: `Do the same for ${dpvList(rest)}.`, pic: () => sq100 ? dpvStack([dpvSquare(Math.floor(W2.m / 100), W2.m / 10 % 10, { ring: k2.reduce((a2, p) => a2 + p.m / 10, 0), cap: false }), dpvLine([[eqStr(f2), '']], '', 30)]) : dpvStack([dpvTake([cmdNum(W2.s)].concat(k2.map(p => cmdNum(p.s))), Math.max(0, W2.hi), Math.min(-1, W2.lo, ...k2.map(p => p.lo))), dpvLine([[eqStr(f2), '']], '', 30)]) }); }
       return out();
     }
     if (K.k === 'counts') {   // "Write 4.27 in ones, tenths and hundredths."
       const N = K.N;
       make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
-      make.push({ text: 'Count the counters in each column.' });
-      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N) });
-      see.push({ text: 'Each digit tells how many of its column. Write each digit with its column name.' });
+      make.push({ text: 'Count the counters in each column.', pic: () => dpvCounters(N.hi, N.lo, cntOf(N), { tour: colT(N.hi, N.lo) }) });
+      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => writeN(N) });
+      see.push({ text: 'Each digit tells how many of its column. Write each digit with its column name.', pic: () => chartOf(N, { tour: colT(N.hi, N.lo) }) });
       qk = { text: `Write ${N.s} in a place value chart. Write each digit with its column name.`, pic: () => chartOf(N) };
       return out();
     }
@@ -10585,15 +10989,15 @@
       const N = K.N, hi = Math.max(0, N.hi), lo = Math.min(-1, N.lo);
       const empty = {}; dpvPlaces(hi, lo).forEach(k => { empty[k] = ''; });
       if (K.chart) {
-        make.push({ text: `Make ${N.s} with ${tool}. Each digit tells how many go in its column.` });
-        see.push({ text: `Say each digit of ${N.s} and its place. Before the point: ${placeWords(N.hi, 0)}. After the point: ${dpvList(dpvPlaces(-1, lo).map(k => `the ${P10_W[k][1]}`))}.`, pic: () => dpvChart(hi, lo, empty) });
-        see.push({ text: 'Write one digit in each column. The decimal point sits after the ones.' });
+        make.push({ text: `Make ${N.s} with ${tool}. Each digit tells how many go in its column.`, pic: () => dpvCounters(hi, lo, cntOf(N)) });
+        see.push({ text: `Say each digit of ${N.s} and its place. Before the point: ${placeWords(N.hi, 0)}. After the point: ${dpvList(dpvPlaces(-1, lo).map(k => `the ${P10_W[k][1]}`))}.`, pic: () => dpvChart(hi, lo, empty, { lead: N.s, tour: digT(hi, lo).map(([k]) => [k, 'lead']).concat(digT(hi, lo).map(([k]) => [k, 'head'])) }) });
+        see.push({ text: 'Write one digit in each column. The decimal point sits after the ones.', pic: () => dpvChart(hi, lo, cntOf(N), { lead: N.s, at: true, tour: digT(hi, lo) }) });
         qk = { text: `Say each digit of ${N.s} and its place. Write one digit in each column.`, pic: () => dpvChart(hi, lo, empty) };
         return out();
       }
-      make.push({ text: `Make ${N.s} with ${tool}. Each digit tells how many go in its column.`, pic: () => dpvCounters(hi, lo, {}) });
-      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N) });
-      see.push({ text: `Draw counters in each column: the digit tells how many. Write the value on each counter: ${dpvList(dpvPlaces(hi, lo).filter(k => N.d[k]).map(k => P10_V(k)))}.` });
+      make.push({ text: `Make ${N.s} with ${tool}. Each digit tells how many go in its column.`, pic: () => dpvCounters(hi, lo, cntOf(N)) });
+      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => writeN(N) });
+      see.push({ text: `Draw counters in each column: the digit tells how many. Write the value on each counter: ${dpvList(dpvPlaces(hi, lo).filter(k => N.d[k]).map(k => P10_V(k)))}.`, pic: () => dpvCounters(hi, lo, cntOf(N), { dig: cntOf(N) }) });
       qk = see[0];
       return out();
     }
@@ -10601,58 +11005,60 @@
       const cnt = K.cnt, hi = K.hi, lo = K.lo, ks = dpvPlaces(hi, lo), mm = ks.reduce((a, k) => a + (cnt[k] || 0) * 10 ** (k + 3), 0);
       const nzHi = Math.max(...ks.filter(k => cnt[k])), zeros = ks.filter(k => !cnt[k] && k <= Math.max(0, nzHi)), cells = {}, gold = {};
       ks.forEach(k => { cells[k] = ''; }); const zc = {}; ks.forEach(k => { zc[k] = zeros.includes(k) ? 0 : ''; if (zeros.includes(k)) gold[k] = true; });
+      const nzD = {}, fullD = {}; ks.forEach(k => { nzD[k] = cnt[k] || ''; fullD[k] = cnt[k] || (zeros.includes(k) ? 0 : ''); });
       const cols = dpvList(ks.filter(k => k <= Math.max(0, nzHi)).map(k => `the ${P10_W[k][1]}`));
       const nzLo = Math.min(...ks.filter(k => cnt[k])), zIn = zeros.filter(k => k > nzLo && !(k === 0 && nzHi < 0)), zTr = zeros.filter(k => k < nzLo && k !== 0);
       const zText = [zIn.length ? 'A column with nothing in it gets a 0. The 0 holds the place.' : '', zeros.includes(0) && nzHi < 0 ? 'No ones: write 0 in the ones.' : '', zTr.length ? `No ${dpvList(zTr.map(k => P10_W[k][1]))}. A 0 at the end changes nothing.` : ''].filter(Boolean).join(' ');
       if (K.digits) {
         make.push({ text: 'Make the number with place value counters: the digit in each column tells how many.', pic: () => dpvCounters(hi, lo, cnt) });
-        see.push({ text: `Read the digit in each column.${K.zero ? ' ' + zText.replace('with nothing in it', 'with no digit') : ''}`, pic: () => dpvChart(hi, lo, zc, { gold }) });
+        see.push({ text: `Read the digit in each column.${K.zero ? ' ' + zText.replace('with nothing in it', 'with no digit') : ''}`, pic: () => dpvChart(hi, lo, fullD, { gold, at: true, tour: ks.filter(k => fullD[k] !== '').map(k => [k, 'dig']) }) });
       } else {
-        make.push({ text: K.loose ? 'Take the same counters as the card. Put each one in its column on a place value chart.' : 'Take place value counters. Make the same as the card.', pic: K.loose ? () => dpvCounters(hi, lo, cnt) : undefined });
-        make.push({ text: `Count each column: ${cols}.` });
-        see.push({ text: 'Draw a place value chart. Count the counters in each column. Write the count in its box.', pic: () => dpvChart(hi, lo, cells) });
-        if (zeros.length) see.push({ text: zText, pic: () => dpvChart(hi, lo, zc, { gold }) });
+        make.push({ text: K.loose ? 'Take the same counters as the card. Put each one in its column on a place value chart.' : 'Take place value counters. Make the same as the card.', pic: () => dpvCounters(hi, lo, cnt) });
+        make.push({ text: `Count each column: ${cols}.`, pic: () => dpvCounters(hi, lo, cnt, { tour: colT(hi, lo, k => k <= Math.max(0, nzHi)) }) });
+        see.push({ text: 'Draw a place value chart. Count the counters in each column. Write the count in its box.', pic: () => dpvCounters(hi, lo, cnt, { dig: nzD, at: true, tour: colT(hi, lo, k => cnt[k]) }) });
+        if (zeros.length) see.push({ text: zText, pic: () => dpvCounters(hi, lo, cnt, { dig: fullD, gold, at: true, tour: zeros.map(k => [k, 'dig']) }) });
       }
       const w0 = nzHi >= 1 ? 'the tens and ones' : 'the ones';
-      see.push({ text: K.sent ? `Write each count in the sentences. Then write the number: ${w0}, the decimal point, then the digits after it.` : `Write the number: ${w0}, the decimal point, then the digits after it.${K.pick ? ' Circle it.' : ''}` });
+      see.push({ text: K.sent ? `Write each count in the sentences. Then write the number: ${w0}, the decimal point, then the digits after it.` : `Write the number: ${w0}, the decimal point, then the digits after it.${K.pick ? ' Circle it.' : ''}`, pic: () => (K.digits ? dpvChart : (h, l, d, o) => dpvCounters(h, l, cnt, Object.assign({ dig: d }, o)))(hi, lo, fullD, { gold, tour: ks.filter(k => fullD[k] !== '').map(k => [k, 'dig']) }) });
       qk = { text: 'Count the counters in each column. Write 0 for an empty column. Put the decimal point after the ones.', pic: () => dpvChart(hi, lo, zc, { gold }) };
       return out();
     }
     if (K.k === 'n2w' || K.k === 'expfrac') {
       const N = K.N, f = dpvPlaces(-1, N.lo), last = P10_W[N.lo][1];
       make.push({ text: `Make ${N.s} with ${tool}.`, pic: () => dpvCounters(N.hi, N.lo, cntOf(N)) });
-      make.push({ text: 'Point to each column as you say its part.' });
+      make.push({ text: 'Point to each column as you say its part.', pic: () => dpvCounters(N.hi, N.lo, cntOf(N), { tour: colT(N.hi, N.lo) }) });
       if (K.k === 'expfrac') {
         const heads = { 0: '× 1', '-1': '× 1/10', '-2': '× 1/100', '-3': '× 1/1000' };
-        see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N, { heads }) });
-        see.push({ text: 'Each digit times its place: the ones × 1, the tenths × 1/10, the hundredths × 1/100, the thousandths × 1/1000.'.replace(/, the thousandths × 1\/1000/, N.lo <= -3 ? ', the thousandths × 1/1000' : '').replace(/, the hundredths × 1\/100(?=[.,])/, N.lo <= -2 ? ', the hundredths × 1/100' : '') });
-        see.push({ text: 'Write each digit in its box.' });
+        see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => writeN(N) });
+        see.push({ text: 'Each digit times its place: the ones × 1, the tenths × 1/10, the hundredths × 1/100, the thousandths × 1/1000.'.replace(/, the thousandths × 1\/1000/, N.lo <= -3 ? ', the thousandths × 1/1000' : '').replace(/, the hundredths × 1\/100(?=[.,])/, N.lo <= -2 ? ', the hundredths × 1/100' : ''), pic: () => chartOf(N, { heads, tour: colT(N.hi, N.lo) }) });
+        see.push({ text: 'Write each digit in its box.', pic: () => dpvStack([chartOf(N, { heads, tour: digT(N.hi, N.lo) }), dpvLine([[`${N.s} = `, '']].concat(...K.given.map((p, i) => [[i ? ' + ' : '', ''], p.d === '' ? [dpvQ, 'q'] : [p.d, ''], [p.k === 0 ? ' × 1' : ` × 1/${10 ** -p.k}`, '']])), null, 24)], { gap: 4 }) });
         qk = see[1];
       } else {
-        see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => chartOf(N) });
-        if (N.m >= 1000) see.push({ text: 'Say the whole number before the point. Then say "and".' });
-        see.push({ text: `Say the digits after the point as one number.${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''} The last digit is in the ${last} column: say "${last}".` });
+        see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => writeN(N) });
+        if (N.m >= 1000) see.push({ text: 'Say the whole number before the point. Then say "and".', pic: () => chartOf(N, { tour: digT(N.hi, 0) }) });
+        see.push({ text: `Say the digits after the point as one number.${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''} The last digit is in the ${last} column: say "${last}".`, pic: () => chartOf(N, { tour: digT(-1, N.lo).concat([[N.lo, 'head']]) }) });
         qk = { text: `Write ${N.s} in a place value chart. Say the digits after the point as one number, then "${last}".${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''}`, pic: () => chartOf(N) };
         if (K.choose) see[see.length - 1].text += ' Circle the words that match.';
       }
-      if (K.words) { see.push({ text: `Then the words: ${N.m >= 1000 ? 'say the whole number, then "and". ' : ''}Say the digits after the point as one number, then "${last}".${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''}` }); }
+      if (K.words) { see.push({ text: `Then the words: ${N.m >= 1000 ? 'say the whole number, then "and". ' : ''}Say the digits after the point as one number, then "${last}".${N.d[-1] === 0 ? ' Do not say a 0 at the front.' : ''}`, pic: () => chartOf(N, { tour: digT(N.hi, N.lo).concat([[N.lo, 'head']]) }) }); }
       if (K.exp) { const it = { W: N, ps: K.exp.split('+').map(x => x.trim()).map(x => x ? dpvN(x) : null) }; if (it.ps.some((p, i) => p === null && K.exp.split('+')[i].trim()) || it.ps.length !== dpvPlaces(N.hi, N.lo).filter(k => N.d[k]).length) return null;
-        see.push({ text: 'Then the expanded form: write the value of each digit.', pic: () => pv3Sum([N.s, '='].concat(...it.ps.map((p, i) => (i ? ['+'] : []).concat([p ? p.s : ''])))) }); dpvAfter(N.lo).forEach(x => see.push({ text: x })); }
+        const nzW = dpvPlaces(N.hi, N.lo).filter(k => N.d[k]), exP = st => dpvStack([chartOf(N, { tour: nzW.filter(k => !st || k < 0).map(k => [k, 'dig']) }), dpvLine([[`${N.s} = `, '']].concat(...nzW.map((k, i) => [[i ? ' + ' : '', ''], it.ps[i] ? [it.ps[i].s, ''] : [k >= 0 || st > 1 ? dpvFrame(k) : st ? '0.' : dpvQ, 'q']])), `${N.s} = ${nzW.map(k => dpvVal(N.d[k], k)).join(' + ')}`, 28)], { gap: 4 });
+        see.push({ text: 'Then the expanded form: write the value of each digit.', pic: () => exP(0) || pv3Sum([N.s, '='].concat(...it.ps.map((p, i) => (i ? ['+'] : []).concat([p ? p.s : ''])))) }); dpvAfter(N.lo).forEach((x, i, A) => see.push({ text: x, pic: () => exP(A.length === 1 || i ? 2 : 1) })); }
       return out();
     }
     if (K.k === 'w2n') {
       const N = K.N, k = K.pk, hi = Math.max(0, N.hi), lo = Math.min(-1, k), cells = {}, gold = {};
       const wd = K.w ? p10Dig(String(K.w)) : { 0: 0 }; dpvPlaces(hi, lo).forEach(q => { cells[q] = q >= 0 ? (wd[q] != null ? wd[q] : null) : ''; });
-      if (!K.w) gold[0] = true;
+      if (!K.w) gold[0] = true; const digsW = {}; dpvPlaces(hi, lo).forEach(q => { digsW[q] = N.d[q] || 0; });
       make.push({ text: `Take ${K.w ? `${K.w} one counter${K.w > 1 ? 's' : ''} and ` : ''}${K.f} ${P10_W[k][K.f === 1 ? 0 : 1].replace(/s$/, '')} counter${K.f === 1 ? '' : 's'}.`, pic: () => dpvCounters(hi, lo, Object.assign(K.w ? cntOf(dpvN(String(K.w))) : {}, { [k]: K.f })) });
       const wc = K.w ? cntOf(dpvN(String(K.w))) : {}, fr = Math.floor(K.f / 10);
       if (K.f >= 10) { make.push({ text: `Ring each 10 ${P10_W[k][1]}. Exchange each ring for 1 ${P10_W[k + 1][0]}.`, pic: () => dpvCounters(hi, lo, Object.assign({}, wc, { [k]: K.f }), { ringRows: { [k]: fr } }) });
-        make.push({ text: 'Count each column.', pic: () => dpvCounters(hi, lo, Object.assign({}, wc, { [k + 1]: fr, [k]: K.f % 10 })) }); }
-      else make.push({ text: 'Count each column.' });
+        make.push({ text: 'Count each column.', pic: () => dpvCounters(hi, lo, Object.assign({}, wc, { [k + 1]: fr, [k]: K.f % 10 }), { tour: colT(hi, lo) }) }); }
+      else make.push({ text: 'Count each column.', pic: () => dpvCounters(hi, lo, Object.assign({}, wc, { [k]: K.f }), { tour: colT(hi, lo) }) });
       if (K.w) see.push({ text: `${K.nums ? K.ww : `"${K.ww}"`} is the whole number. Write it before the decimal point.`, pic: () => dpvChart(hi, lo, cells) });
       else see.push({ text: 'There is no whole number. Write 0 before the decimal point.', pic: () => dpvChart(hi, lo, cells, { gold }) });
       const gapW = dpvPlaces(-1, k + 1).some(q => !N.d[q]);
-      see.push({ text: `${K.nums ? `${K.fw} ${P10_W[k][1]}` : `"${K.fw} ${P10_W[k][1]}"`}: write ${K.f} so the last digit is in the ${P10_W[k][1]} column.${gapW ? ' Write 0 in the empty place after the point.' : ''}` });
+      see.push({ text: `${K.nums ? `${K.fw} ${P10_W[k][1]}` : `"${K.fw} ${P10_W[k][1]}"`}: write ${K.f} so the last digit is in the ${P10_W[k][1]} column.${gapW ? ' Write 0 in the empty place after the point.' : ''}`, pic: () => dpvChart(hi, lo, digsW, { gold: Object.fromEntries(dpvPlaces(hi, lo).map(q => [q, !N.d[q]])), at: true, tour: digT(-1, lo) }) });
       qk = { text: `Write the whole number before the point. The last digit goes in the ${P10_W[k][1]} column.${gapW ? ' Write 0 in the empty place.' : ''}`, pic: () => dpvChart(hi, lo, cells, { gold }) };
       return out();
     }
@@ -16584,13 +16990,15 @@
   function adeChart(rows, n, o) {
     o = o || {}; const und = !!o.under, cw = o.dots ? 108 : 74, x0 = 64, W = x0 + n * cw + 20, hd = 12, ex = hd + 40, r0 = und ? ex + 8 : ex + 34, rh = 58, ln = r0 + rows.length * rh + 4, ra = ln + 10, H0 = ra + 66 + (und ? 34 : 0);
     const hi = o.hi || [], exs = o.ex || [], askK = o.askK || [], dt = o.dots;
+    // the digits of the 2 numbers (and "10 → 1") carry a hidden / and the newest small 1 is drawn last: a step that asks hides the new small 1, never a digit of the sum
+    const hid = und ? '<tspan font-size="0">/</tspan>' : ''; let sm = '', smN = '';
     const dr = 8, dg = 19, drow = dt ? Math.max(2, ...dt.cnt.map(c => Math.ceil(c / 5))) : 0, dy = H0 + 8, dh = dt ? drow * dg + 18 : 0, H = dt ? dy + dh + 34 : H0;
     let s = dt ? defs : '';
     for (let k = n - 1, c = 0; k >= 0; k--, c++) { const x = x0 + c * cw, on = hi.includes(k);
       s += `<rect x="${x}" y="${hd}" width="${cw}" height="40" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, hd + 21, PHD[k], { size: 22, fill: PCOL[k] });
       s += `<rect x="${x}" y="${ex}" width="${cw}" height="${ln - ex - 4}" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2}"/>`;
-      if (exs.includes(k)) { const ey = und ? ra + 62 : ex + 3; s += `<rect x="${x + cw / 2 - (und ? 12 : 15)}" y="${ey}" width="${und ? 24 : 30}" height="${und ? 24 : 28}" rx="5" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>` + txt(x + cw / 2, ey + (und ? 13 : 15), '1', { size: und ? 17 : 22, w: 800, fill: '#6E4300' }); }
-      rows.forEach((v, i) => { if (k < ndig(v)) s += txt(x + cw / 2, r0 + i * rh + 29, dgt(v, n)[k], { size: 38, w: 800, fill: ADE_COL[i] }); });
+      if (exs.includes(k)) { const ey = und ? ra + 62 : ex + 3, one = `<rect x="${x + cw / 2 - (und ? 12 : 15)}" y="${ey}" width="${und ? 24 : 30}" height="${und ? 24 : 28}" rx="5" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>` + txt(x + cw / 2, ey + (und ? 13 : 15), '1', { size: und ? 17 : 22, w: 800, fill: '#6E4300' }); if (!und) s += one; else if (k === o.cur + 1) smN += one; else sm += one; }
+      rows.forEach((v, i) => { if (k < ndig(v)) s += txt(x + cw / 2, r0 + i * rh + 29, hid + dgt(v, n)[k], { size: 38, w: 800, fill: ADE_COL[i] }); });
       const cur = o.cur === k;
       s += `<rect x="${x + 10}" y="${ra + 4}" width="${cw - 20}" height="52" rx="6" fill="${cur ? '#FFF3C4' : '#fff'}" stroke="${cur || askK.includes(k) ? GOLD : INK}" stroke-width="${cur ? 3.5 : 2.4}"/>`;
       if (o.ask || askK.includes(k)) s += txt(x + cw / 2, ra + 31, '?', { size: 32, w: 800, fill: GOLD });
@@ -16598,9 +17006,9 @@
         s += `<rect x="${x}" y="${dy}" width="${cw}" height="${dh}" fill="${on ? '#FFF8DC' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
         for (let j = 0; j < cnt; j++) s += `<circle cx="${x + 16 + (j % 5) * dg}" cy="${dy + 15 + Math.floor(j / 5) * dg}" r="${dr}" fill="${PCOL[k]}"/>`;
         if (ring) { s += `<rect x="${x + 3}" y="${dy + 3}" width="${cw - 6}" height="${2 * dg + 3}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>`;
-          if (c > 0) { const tx = x - cw / 2; s += `<path d="M${x + 8} ${dy + 2 * dg + 8}Q${x - 4} ${dy + dh + 26} ${tx} ${dy + dh - 4}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(x - 2, dy + dh + 22, '10 → 1', { size: 17, fill: '#6E4300' }); } } }
+          if (c > 0) { const tx = x - cw / 2; s += `<path d="M${x + 8} ${dy + 2 * dg + 8}Q${x - 4} ${dy + dh + 26} ${tx} ${dy + dh - 4}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(x - 2, dy + dh + 22, hid + '10 → 1', { size: 17, fill: '#6E4300' }); } } }
     }
-    s += txt(x0 - 26, r0 + (rows.length - 1) * rh + 29, '+', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
+    s += sm + smN + txt(x0 - 26, r0 + (rows.length - 1) * rh + 29, '+', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
     return svg(W, H, s);
   }
   // a number line from a with jumps [{d, lab}] (lab '?' hides the size), drawn to the scale of span (all the jumps); the middle stops are not named; the end box is empty
@@ -18842,8 +19250,8 @@
     grp.forEach(g => { const top = g[g.length - 1];
       see.push({ text: g.map(colW).join(' '), pic: pics({ hi: g, ex: exAt(top + 1), askK: Array.from({ length: top + 1 }, (_, j) => j), cur: top, dots: dots(g[0]) }) }); });
     see.push({ text: 'So write the answer. Read it from the left.', pic: pics({ ex: exAt(n - 1), ask: true }) });
-    if (quick) return { type: 'column-add', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.`, pic: pics({ ask: true }) }] };
-    return { type: 'column-add', kind, make, see };
+    if (quick) return cuMark({ type: 'column-add', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.`, pic: pics({ ask: true }) }] }, csWrite(a, b, '+'));
+    return cuMark({ type: 'column-add', kind, make, see }, csWrite(a, b, '+'));
   } });
 
   /* ---------------------------------------------------------------- place-value-large: read and write numbers from 1,000 to 9,999,999 (G4-G5)
@@ -23861,32 +24269,6 @@
     s += `<rect x="${x0}" y="${y0}" width="${A * u}" height="${B * u}" fill="none" stroke="${INK}" stroke-width="2.6"/>`;
     return svg(W, H, s);
   }
-  // the area model: tops (red) across, sides (blue) down; o.ex: "top × side" in each box; o.ask: "Add the parts: A × B = ?" under it
-  function m2Grid(tops, sides, A, B, o) {
-    // tens boxes wider (and the tens row taller) than ones boxes, so unequal parts look unequal (design check, 21 Dec)
-    o = o || {}; const X0 = 84, Y0 = 50, tw = v => (fmt(v).length + fmt(sides[0]).length) * 11 + 52, ws = tops.map(v => v >= 10 ? Math.max(176, tw(v) + 24) : Math.max(104, tw(v))), hs = sides.map(v => v >= 10 ? 96 : 62), W = X0 + ws.reduce((a, b) => a + b, 0) + 20;
-    let s = '', y = Y0;
-    sides.forEach((sd, j) => { let x = X0; s += txt(X0 - 14, y + hs[j] / 2, fmt(sd), { size: 26, w: 800, fill: BLUE, anchor: 'end' });
-      tops.forEach((tp, i) => { const w = ws[i]; if (!j) s += txt(x + w / 2, Y0 - 22, fmt(tp), { size: 26, w: 800, fill: RED });
-        s += `<rect x="${x}" y="${y}" width="${w}" height="${hs[j]}" fill="${o.ex ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>`;
-        if (o.ex) s += txt(x + w / 2, y + hs[j] / 2, `${fmt(tp)} × ${fmt(sd)}`, { size: 19, w: 700, fill: INK });
-        x += w; });
-      y += hs[j]; });
-    let Ht = y + 14;
-    if (o.ask) { s += txt(X0, y + 32, `Add the ${tops.length * sides.length} parts: ${fmt(A)} × ${fmt(B)} = ?`, { size: 20, w: 700, anchor: 'start', fill: GOLD }); Ht += 36; }
-    return svg(Math.max(W, X0 + 330), Ht, s);
-  }
-  // the card's bar (342 × 12 split 10 and 2): A at the left, a long part for × tB and a short part for × oB, full width. o.ex: "A × part" in each part; o.ask: "Add the 2 parts"
-  function m2Bar(A, tB, oB, o) {
-    o = o || {}; const X0 = 30 + fmt(A).length * 17, W = 620, L = W - X0 - 20, w1 = L * tB / (tB + oB), w2 = L - w1, Y = 54, H = 92;
-    let s = txt(X0 - 14, Y + H / 2, fmt(A), { size: 30, w: 800, fill: RED, anchor: 'end' });
-    s += txt(X0 + w1 / 2, 30, `× ${fmt(tB)}`, { size: 26, w: 800, fill: BLUE }) + txt(X0 + w1 + w2 / 2, 30, `× ${fmt(oB)}`, { size: 26, w: 800, fill: BLUE });
-    s += `<rect x="${X0}" y="${Y}" width="${w1}" height="${H}" fill="#CFE3F7" stroke="${INK}" stroke-width="2.6"/><rect x="${X0 + w1}" y="${Y}" width="${w2}" height="${H}" fill="#FDEBB5" stroke="${INK}" stroke-width="2.6"/>`;
-    if (o.ex) s += txt(X0 + w1 / 2, Y + H / 2 + 1, `${fmt(A)} × ${fmt(tB)}`, { size: 22 }) + txt(X0 + w1 + w2 / 2, Y + H / 2 + 1, `${fmt(A)} × ${fmt(oB)}`, { size: w2 < 130 ? 17 : 22 });
-    let Ht = Y + H + 16;
-    if (o.ask) { s += txt(X0, Y + H + 32, `Add the 2 parts: ${fmt(A)} × ${fmt(tB + oB)} = ?`, { size: 20, anchor: 'start', fill: GOLD }); Ht += 30; }
-    return svg(W, Ht, s);
-  }
   // a story bar: n equal parts of v (all parts drawn up to 20, else 3 parts, a gap and the last part), "n parts" under it, a gold ? over the whole
   function m2SBar(v, n) {
     const X0 = 20, L = 580, Y = 58, H = 62, many = n > 20, k = many ? 5 : n, pw = L / k; let s = defs;
@@ -23899,22 +24281,107 @@
     s += txt(X0 + L / 2, Y + H + 48, `${fmt(n)} equal parts`, { size: 20, fill: BLUE });
     return svg(L + 40, Y + H + 64, s);
   }
+  // ---- animated Steps (23 Dec). What the written steps have said so far (while a step asks, only the words that show)
+  const m2Said = (all, k) => { let a = null; try { a = AwsajSteps.state().ask; } catch (e) { a = null; } const c = x => String(x).replace(/[\u00a0\u202f]/g, ' '); return { old: all.slice(0, k).map(c).join(' '), now: c(a && a.text != null ? a.text : all[k]), ask: !!a }; };
+  const m2Has = (t, x, y, v) => new RegExp(`(?<![\\d.,])${fmt(x)} [×+] ${fmt(y)} = ${fmt(v)}(?![\\d]|,\\d)`).test(t);
+  // a line of parts under or over a picture: segs [[text, colour]]; W: the width to centre it in
+  const m2Ln = (segs, full, z) => dpvLine(segs, full, z || 26);
+  // the estimate on its own line
+  const m2Est = (e, st) => m2Ln([['Estimate: ', MUTE], [`${fmt(e.x)} × ${fmt(e.y)} = `, ''], st ? [fmt(e.x * e.y), ''] : ['?', 'q']], `Estimate: ${fmt(e.x)} × ${fmt(e.y)} = ${fmt(e.x * e.y)}`, 24);
+  // each number goes to its nearest ten or hundred: 35 → 40, 23 → 20, then 40 × 20
+  function m2Round(A, B, e, st, now) {
+    const big = Math.max(e.x, e.y), small = Math.min(e.x, e.y), P = A >= B ? [[A, big], [B, small]] : [[A, small], [B, big]]; let s = defs, x = 60; const bw = v => fmt(v).length * 19 + 34;
+    P.forEach(([v, r], i) => { const w = Math.max(bw(v), bw(r)); s += txt(x + w / 2, 36, fmt(v), { size: 32, w: 800, fill: i ? BLUE : RED }) + `<path d="M${x + w / 2} 60L${x + w / 2} 96" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/><rect x="${x}" y="106" width="${w}" height="50" rx="8" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.4"/>` + txt(x + w / 2, 132, fmt(r), { size: 32, w: 800 }); x += w; if (!i) { s += txt(x + 26, 36, '×', { size: 30 }) + txt(x + 26, 132, '×', { size: 30 }); x += 52; } });
+    const t = fmt(e.x * e.y), tw = t.length * 19 + 20; s += txt(x + 26, 132, '=', { size: 30 }) + (st ? (now ? fdpG(0, x + 50, 106, tw, 50) + fdpAt(0, txt(x + 50 + tw / 2, 132, t, { size: 32, w: 800 })) : txt(x + 50 + tw / 2, 132, t, { size: 32, w: 800 })) : txt(x + 50 + tw / 2, 132, '?', { size: 32, w: 800, fill: DPV_Q }));
+    return svg(x + 50 + tw + 40, 170, s);
+  }
+  // the 2 numbers of a story with their words; ring: they are circled
+  function m2Facts(F, ring) {
+    let x = 24, s = ''; F.forEach(([n, w], i) => { const nw = n.length * 19 + 26, tw = w.length * 13; s += txt(x + nw / 2, 44, n, { size: 32, w: 800, fill: i ? BLUE : RED }) + txt(x + nw + 10, 45, w, { size: 22, w: 600, anchor: 'start' }) + (ring ? `<ellipse cx="${x + nw / 2}" cy="43" rx="${nw / 2 + 6}" ry="31" fill="none" stroke="${GOLD}" stroke-width="4"/>` : ''); x += nw + tw + 60; });
+    return svg(x, 88, s);
+  }
+  // numbers split into their parts: 26 is 20 and 6
+  function m2Split(L) {
+    let x = 20, s = ''; L.forEach(([n, ps], i) => { const pw = ps.map(p => Math.max(64, fmt(p).length * 17 + 28)), w = pw.reduce((a, b) => a + b, 0) + (ps.length - 1) * 26, c = x + w / 2, col = i ? BLUE : RED, nw = fmt(n).length * 19 + 34; let px = x, t = '';
+      ps.forEach((p, j) => { const q = px + pw[j] / 2; t += `<line x1="${c}" y1="62" x2="${q}" y2="112" stroke="${INK}" stroke-width="2.6"/><rect x="${px}" y="112" width="${pw[j]}" height="50" rx="10" fill="#fff" stroke="${col}" stroke-width="2.6"/>` + txt(q, 138, fmt(p), { size: 28, w: 800, fill: col }) + (j ? txt(px - 13, 138, '+', { size: 24 }) : ''); px += pw[j] + 26; });
+      s += `<rect x="${c - nw / 2}" y="12" width="${nw}" height="50" rx="10" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(c, 38, fmt(n), { size: 30, w: 800, fill: col }) + fdpG(i, x - 4, 6, w + 8, 162) + fdpAt(i, t); x += w + 70; });
+    return svg(x - 50, 174, s);
+  }
+  // the pieces of the rectangle: flats, rods and cubes with how many; ex: what is exchanged (30 cubes for 3 rods)
+  function m2Pieces(fl, rd, cb, ex) {
+    const ic = { flat: (x, y) => `<rect x="${x}" y="${y}" width="44" height="44" fill="#CFE3F7" stroke="${INK}" stroke-width="1.8"/><path d="${[1, 2, 3, 4].map(i => `M${x + i * 8.8} ${y}v44M${x} ${y + i * 8.8}h44`).join('')}" stroke="#7FA6CF" stroke-width=".8"/>`, rod: (x, y) => `<rect x="${x + 16}" y="${y}" width="11" height="44" fill="#FDEBB5" stroke="${INK}" stroke-width="1.8"/>`, cube: (x, y) => `<rect x="${x + 15}" y="${y + 16}" width="13" height="13" fill="#FFF6D6" stroke="${INK}" stroke-width="1.8"/>` }, nm = (k, n) => k + (n === 1 ? '' : 's'); let s = defs;
+    const it = (x, y, k, n) => ic[k](x, y) + txt(x + 52, y + 23, `${n} ${nm(k, n)}`, { size: 24, anchor: 'start' });
+    if (!ex) { [['flat', fl], ['rod', rd], ['cube', cb]].forEach(([k, n], i) => { s += fdpG(i, 10 + i * 190, 6, 180, 56) + fdpAt(i, it(16 + i * 190, 12, k, n)); }); return svg(590, 68, s); }
+    const L = []; let R = rd; if (cb >= 10) { L.push(['cube', Math.floor(cb / 10) * 10, 'rod', Math.floor(cb / 10)]); R += Math.floor(cb / 10); } if (R >= 10) L.push(['rod', Math.floor(R / 10) * 10, 'flat', Math.floor(R / 10)]);
+    L.forEach(([a, n, b, m], i) => { const y = 8 + i * 58; s += fdpG(i, 60, y - 4, 470, 54) + fdpAt(i, it(70, y, a, n) + `<path d="M258 ${y + 22}L312 ${y + 22}" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + it(330, y, b, m)); });
+    return svg(590, 8 + L.length * 58 + 4, s);
+  }
+  // the area model: tops (red) across, sides (blue) down; o.ex: "top × side" in each box; o.pr(i, j): 1 the product is written, 2 it comes in now, 3 it is asked; o.at: the parts of the numbers come in
+  function m2Grid(tops, sides, A, B, o) {
+    // tens boxes wider (and the tens row taller) than ones boxes, so unequal parts look unequal (design check, 21 Dec)
+    o = o || {}; const X0 = 84, Y0 = 50, tw = v => (fmt(v).length + fmt(sides[0]).length) * 11 + 52, ws = tops.map(v => v >= 10 ? Math.max(176, tw(v) + 24) : Math.max(112, tw(v))), hs = sides.map(v => v >= 10 ? 96 : 70), W = X0 + ws.reduce((a, b) => a + b, 0) + 20;
+    let s = '', y = Y0, g = 0;
+    sides.forEach((sd, j) => { let x = X0; const tk = txt(X0 - 14, y + hs[j] / 2, fmt(sd), { size: 26, w: 800, fill: BLUE, anchor: 'end' }); s += o.at ? fdpG(tops.length + j, X0 - 74, y + hs[j] / 2 - 20, 68, 40) + fdpAt(tops.length + j, tk) : tk;
+      tops.forEach((tp, i) => { const w = ws[i], p = o.pr ? o.pr(i, j) : 0; if (!j) { const tt = txt(x + w / 2, Y0 - 22, fmt(tp), { size: 26, w: 800, fill: RED }); s += o.at ? fdpG(i, x + w / 2 - 50, Y0 - 42, 100, 40) + fdpAt(i, tt) : tt; }
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${hs[j]}" fill="${o.ex ? '#FFF8E1' : '#fff'}" stroke="${INK}" stroke-width="2.4"/>`;
+        if (o.ex) s += o.pr ? txt(x + w / 2, y + 19, `${fmt(tp)} × ${fmt(sd)}`, { size: 17, w: 600, fill: '#5F6B7A' }) : txt(x + w / 2, y + hs[j] / 2, `${fmt(tp)} × ${fmt(sd)}`, { size: 19, w: 700, fill: INK });
+        if (p) { const t = txt(x + w / 2, y + 20 + (hs[j] - 20) / 2, p === 3 ? '?' : fmt(tp * sd), { size: 28, w: 800, fill: p === 3 ? DPV_Q : INK }); s += p === 1 && !o.add ? t : fdpG(g, x + 5, y + 5, w - 10, hs[j] - 10) + (p === 2 ? fdpAt(g, t) : t); g++; }
+        x += w; });
+      y += hs[j]; });
+    return svg(Math.max(W, X0 + 330), y + 10, s);
+  }
+  // the card's bar (342 × 12 split 10 and 2): A at the left, a long part for × tB and a short part for × oB, full width. o.ex: "A × part" in each part; o.pr [tens, ones]: 1 the product is written, 2 it comes in now, 3 it is asked
+  function m2Bar(A, tB, oB, o) {
+    o = o || {}; const X0 = 30 + fmt(A).length * 17, W = 620, L = W - X0 - 20, w1 = Math.min(L * tB / (tB + oB), L - 108), w2 = L - w1, Y = 54, H = 92;
+    let s = txt(X0 - 14, Y + H / 2, fmt(A), { size: 30, w: 800, fill: RED, anchor: 'end' });
+    s += txt(X0 + w1 / 2, 30, `× ${fmt(tB)}`, { size: 26, w: 800, fill: BLUE }) + txt(X0 + w1 + w2 / 2, 30, `× ${fmt(oB)}`, { size: 26, w: 800, fill: BLUE });
+    s += `<rect x="${X0}" y="${Y}" width="${w1}" height="${H}" fill="#CFE3F7" stroke="${INK}" stroke-width="2.6"/><rect x="${X0 + w1}" y="${Y}" width="${w2}" height="${H}" fill="#FDEBB5" stroke="${INK}" stroke-width="2.6"/>`;
+    [[X0, w1, tB], [X0 + w1, w2, oB]].forEach(([x, w, m], i) => { const p = o.pr ? o.pr[i] : 0; if (o.ex) s += txt(x + w / 2, Y + (o.pr ? 24 : H / 2 + 1), `${fmt(A)} × ${fmt(m)}`, { size: w < 130 ? 16 : 21, w: 600 });
+      if (p) { const t = txt(x + w / 2, Y + 60, p === 3 ? '?' : fmt(A * m), { size: 30, w: 800, fill: p === 3 ? DPV_Q : INK }); s += p === 1 && !o.add ? t : fdpG(i, x + 5, Y + 5, w - 10, H - 10) + (p === 2 ? fdpAt(i, t) : t); } });
+    return svg(W, Y + H + 12, s);
+  }
   // long multiplication: A (red) over × B (blue), a line, a row for A × ones and a row for A × tens (labels at the right), a line, the answer row.
-  // o.hi: the row (0 or 1) in gold; o.ask: ? in the answer row
+  // o.r [row 0, row 1]: '' empty boxes, 'z' the 0 of the tens row comes in, 'z1' it is there, 'now' the digits come in, 'on' they are there, '?' asked; o.hi: the row in gold; o.both: the 2 rows to add; o.ca: the row whose exchanged digits are written small over A;
+  // o.sum: '?' or 'blue'; o.at: the 2 numbers come in
   function m2Long(A, B, o) {
-    o = o || {}; const a = String(A), b = String(B), nc = a.length + 2, cw = 54, x0 = 60, hd = 10, W = x0 + nc * cw + 150; let s = '';
-    const xc = k => x0 + (nc - 1 - k) * cw, dig = (str, y, col) => { for (let i = 0; i < str.length; i++) s += txt(xc(str.length - 1 - i) + cw / 2, y, str[i], { size: 34, w: 800, fill: col }); };
-    for (let k = nc - 1; k >= 0; k--) s += `<rect x="${xc(k)}" y="${hd}" width="${cw}" height="30" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(xc(k) + cw / 2, hd + 16, P10_HD[k], { size: 16, fill: P10_COL[k] });
-    dig(a, 72, RED); dig(b, 124, BLUE); s += txt(x0 - 24, 124, '×', { size: 34, w: 800 });
-    let y = 150; s += `<line x1="${x0 - 40}" x2="${x0 + nc * cw}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="4"/>`; y += 10;
-    const ebox = (x, yy, w, h, ask) => `<rect x="${x}" y="${yy}" width="${w}" height="${h}" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>` + (ask ? txt(x + w / 2, yy + h / 2 + 1, '?', { size: 24, w: 800, fill: GOLD }) : '');
-    const labs = [`${fmt(A)} × ${b[1]}`, `${fmt(A)} × ${b[0]}0`];
-    labs.forEach((lab, i) => { if (o.hi === i) s += `<rect x="${x0 - 6}" y="${y - 4}" width="${nc * cw + 144}" height="54" rx="8" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3"/>`;
-      for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 8, y + 2, cw - 16, 42);
-      s += txt(x0 + nc * cw + 12, y + 24, lab, { size: 18, w: 700, anchor: 'start', fill: INK }); y += 56; });
-    s += txt(x0 - 24, y + 18, '+', { size: 32, w: 800 }) + `<line x1="${x0 - 40}" x2="${x0 + nc * cw}" y1="${y + 40}" y2="${y + 40}" stroke="${INK}" stroke-width="4"/>`; y += 50;
-    for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 6, y, cw - 12, 48, o.ask);
-    return svg(W, y + 58, s);
+    o = o || {}; const a = String(A), b = String(B), R = [A * +b[1], A * +b[0] * 10], T = A * B, nc = String(T).length, cw = 54, x0 = 60, hd = 8, W = x0 + nc * cw + 150, rr = o.r || ['', '']; let s = '', g = 0;
+    const xc = k => x0 + (nc - 1 - k) * cw, digs = (str, y, col, z) => { let t = ''; for (let i = 0; i < str.length; i++) t += txt(xc(str.length - 1 - i) + cw / 2, y, str[i], { size: z || 34, w: 800, fill: col }); return t; };
+    for (let k = nc - 1; k >= 0; k--) s += `<rect x="${xc(k)}" y="${hd}" width="${cw}" height="28" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(xc(k) + cw / 2, hd + 15, P10_HD[k], { size: 16, fill: P10_COL[k] });
+    const bx = (n, y) => fdpG(g, x0 + (nc - n) * cw + 3, y - 21, n * cw - 6, 42);
+    [[a, 82, RED], [b, 124, BLUE]].forEach(([v, y, c]) => { const t = digs(v, y, c); if (o.at) { s += bx(v.length, y) + fdpAt(g, t); g++; } else s += t; }); s += txt(x0 - 24, 124, '×', { size: 34, w: 800 });
+    if (o.ca != null) { const m = +b[1 - o.ca], D = a.split('').reverse().map(Number); let c = 0; D.forEach((d, i) => { c = Math.floor((d * m + c) / 10); if (c && i < D.length - 1) { const x = xc(i + 1) + cw / 2; s += fdpG(g, x - 13, 39, 26, 24) + fdpAt(g, txt(x, 52, c, { size: 20, w: 800, fill: '#6E4300' })); g++; } }); }
+    let y = 148; s += `<line x1="${x0 - 40}" x2="${x0 + nc * cw}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="4"/>`; y += 8;
+    const ebox = (x, yy, w, h) => `<rect x="${x}" y="${yy}" width="${w}" height="${h}" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+    [0, 1].forEach(i => { const v = String(R[i]), st = rr[i]; if (o.hi === i || o.both) s += `<rect x="${x0 - 6}" y="${y - 3}" width="${nc * cw + 148}" height="50" rx="8" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3"/>`;
+      if (st === 'now' || st === 'on') { const t = digs(v, y + 23, INK); if (st === 'now') { s += bx(v.length, y + 23) + fdpAt(g, t); g++; } else s += t; }
+      else for (let k = v.length - 1; k >= 0; k--) { if (i && !k && /^z|\?/.test(st)) { const t = txt(xc(0) + cw / 2, y + 23, '0', { size: 34, w: 800, fill: '#6E4300' }); if (st === 'z1') s += t; else { s += bx(1, y + 23) + fdpAt(g, t); g++; } } else s += ebox(xc(k) + 7, y + 3, cw - 14, 38) + (st === '?' ? txt(xc(k) + cw / 2, y + 23, '?', { size: 24, w: 800, fill: DPV_Q }) : ''); }
+      s += txt(x0 + nc * cw + 12, y + 23, `${fmt(A)} × ${i ? b[0] + '0' : b[1]}`, { size: 18, w: 700, anchor: 'start', fill: INK }); y += 54; });
+    s += txt(x0 - 24, y - 30, '+', { size: 32, w: 800 }) + `<line x1="${x0 - 40}" x2="${x0 + nc * cw}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="4"/>`; y += 8;
+    if (o.sum === 'blue') { s += fdpG(0, x0 + 3, y + 3, nc * cw - 6, 42) + fdpAt(0, digs(String(T), y + 24, BLUE, 36)); } else for (let k = nc - 1; k >= 0; k--) s += ebox(xc(k) + 6, y + 2, cw - 12, 44) + (o.sum ? txt(xc(k) + cw / 2, y + 25, '?', { size: 26, w: 800, fill: DPV_Q }) : '');
+    return svg(W, y + 52, s);
+  }
+  // the written steps of every kind: the estimate on top (if there is one), the picture filled in as the words say it, the sums under it
+  function m2Write(A, B, X) {
+    const tB = Math.floor(B / 10) * 10, oB = B % 10, T = A * B, r1 = A * oB, r2 = A * tB, e = X.est, plus = csWrite(r2, r1, '+');
+    return (said, now, o) => {
+      if (/^Line up the digits/.test(o.all[0])) return plus(said, now, o);   // steps that only add the 2 rows (14,970 + 2,994)
+      const all = o.all, k = o.k, last = o.last, S = m2Said(all, k), txtK = S.old + ' ' + S.now, has = (x, y, v) => last || m2Has(txtK, x, y, v) || m2Has(txtK, y, x, v), was = (x, y, v) => m2Has(S.old, x, y, v) || m2Has(S.old, y, x, v), aw = String(all[k]), ask = (x, y) => S.ask && new RegExp(`(?<![\\d.,])(?:${fmt(x)} [×+] ${fmt(y)}|${fmt(y)} [×+] ${fmt(x)}) = \\?`).test(S.now);
+      const eF = e ? has(e.x, e.y, e.x * e.y) : false, eq = v => m2Ln([[`${fmt(A)} × ${B} = `, ''], v ? [fmt(T), 'b'] : ['?', 'q']], `${fmt(A)} × ${B} = ${fmt(T)}`, 28);
+      if (/^Read the story/.test(aw)) return m2Facts(X.facts, false);
+      if (/^Circle /.test(aw)) return dpvStack([m2Facts(X.facts, true), m2SBar(X.size, X.cnt)], { gap: 2 });
+      if (/^Estimate/.test(aw)) return m2Round(A, B, e, eF, true);
+      const top = e ? m2Est(e, eF) : null;
+      if (/^Split /.test(aw) && !/bar/.test(aw) && !/grid/.test(aw)) return m2Split([...aw.matchAll(/Split ([\d,]+): ([\d,]+(?: \+ [\d,]+)+)/g)].map(m => [+m[1].replace(/,/g, ''), m[2].split(' + ').map(x => +x.replace(/,/g, ''))]));
+      const st = (x, y) => ask(x, y) ? 3 : !has(x, y, x * y) ? 0 : last || was(x, y, x * y) ? 1 : 2;
+      if (X.kind === 'split') { const pr = [st(A, tB), st(A, oB)], add = !last && /^Add the/.test(aw), L = [[pr[0] === 1 && pr[1] === 1 ? `${fmt(r2)} + ${fmt(r1)} = ` : '', ''], last ? [fmt(T), 'b'] : pr[0] === 1 && pr[1] === 1 ? ['?', 'q'] : ['', '']]; return dpvStack([m2Bar(A, tB, oB, { ex: k > 0 || last, pr, add }), m2Ln(L, `${fmt(r2)} + ${fmt(r1)} = ${fmt(T)}`, 28), eq(last)], { gap: 2 }); }
+      if (X.kind === 'area') {
+        const w0 = all.join(' '), sp = [...w0.matchAll(/Split ([\d,]+): ([\d,]+(?: \+ [\d,]+)+)/g)].map(m => m[2].split(' + ').map(x => +x.replace(/,/g, ''))), top1 = sp[0] || m2Parts(A).map(p => p.v), sd = sp[1] || [tB, oB], add = !last && /^Add the/.test(aw), ps = []; sd.forEach(y => top1.forEach(x => ps.push([x, y])));
+        const lastTx = all[all.length - 1], order = ((/So ([\d, +]+) =/.exec(lastTx) || [])[1] || ps.map(([x, y]) => fmt(x * y)).join(' + ')).trim(), full = ps.every(([x, y]) => st(x, y) === 1);
+        return dpvStack([m2Grid(top1, sd, A, B, { ex: ps.some(([x, y]) => st(x, y)) || last, pr: (i, j) => st(top1[i], sd[j]), add, at: /Draw a grid/.test(aw) }), m2Ln([[full ? `${order} = ` : '', ''], last ? [fmt(T), 'b'] : full ? ['?', 'q'] : ['', '']], `${order} = ${fmt(T)}`, 26), eq(last)], { gap: 2 });
+      }
+      const ph = i => { const x = A, y = i ? tB : oB, h = st(x, y); return h === 1 ? 'on' : h === 2 ? 'now' : h === 3 ? '?' : ''; }, r = [ph(0), ph(1)], hi = /Ones row/.test(aw) ? 0 : /Tens row/.test(aw) ? 1 : null, add = !last && /^Add the/.test(aw);
+      return dpvStack([top, m2Long(A, B, { r, hi: last ? null : hi, both: add, ca: !last && hi != null && r[hi] === 'now' && /Exchange/.test(aw) ? hi : null, sum: last ? 'blue' : add ? '?' : '', at: /^Write .* under it/.test(aw) && r[0] === '' }), eq(last)], { gap: 2 });
+    };
   }
   T.push({ id: 'multiply-by-2-digit', match(t, ctx) {
     ctx = ctx || {};
@@ -23991,7 +24458,7 @@
     const kind = kindS + (sp ? 'split' : areaW ? 'area' : 'long');
     const As = fmt(A), Bs = String(B);
     // stories: Read + Circle, then a bar of equal parts decides the operation (never "The story is A × B.") (design check, 21 Dec)
-    let storyS = [];
+    let storyS = [], X = { est, kind: kind.replace('story-', '') };
     if (kindS) {
       const w0 = all.replace(/\bAnswer:.*$/, ''), at = v => { const m = new RegExp(`(^|[^\\d,])${fmt(v).replace(/,/g, ',?')}(?![\\d,]*\\d)`).exec(w0); return m ? m.index : 1e9; };
       const ord = [A, B].sort((a, b) => at(a) - at(b)).map(fmt);
@@ -24000,12 +24467,14 @@
       const nounOf = v => (new RegExp(`${fmt(v).replace(/,/g, ',?')} ([a-z]+)`).exec(w0) || [])[1];
       let size = A, cnt = B;
       if (qn && sing(nounOf(B)) === sing(qn) && sing(nounOf(A)) !== sing(qn)) { size = B; cnt = A; }
-      storyS = [{ text: 'Read the story two times.' }, { text: `Circle ${ord[0]} and ${ord[1]}.` },
+      const wd = v => { const m = new RegExp(`(QR )?(?<![\\d,])${v.replace(/,/g, ',?')}(?![\\d,]*\\d)(?: ([a-z]+))?`).exec(w0) || []; return [(m[1] || '') + v, m[2] && !/^(in|for|a|of|and|is|each)$/.test(m[2]) ? m[2] : '']; };
+      Object.assign(X, { facts: ord.map(wd), size, cnt });
+      storyS = [{ text: 'Read the story two times.', pic: () => m2Facts(X.facts, false) }, { text: `Circle ${ord[0]} and ${ord[1]}.`, pic: () => m2Facts(X.facts, true) },
         { text: `Draw the bar: ${fmt(cnt)} equal parts of ${fmt(size)}.`, pic: () => m2SBar(size, cnt) }];
     }
-    const estS = est ? [{ text: `Estimate first: ${fmt(est.x)} × ${fmt(est.y)}${est.v != null ? ` = ${fmt(est.v)}` : ''}.` }] : [];
+    const estS = est ? [{ text: `Estimate first: ${fmt(est.x)} × ${fmt(est.y)}${est.v != null ? ` = ${fmt(est.v)}` : ''}.`, pic: () => m2Round(A, B, est, est.v != null) }] : [], eqP = w => m2Ln([[`${As} × ${Bs} = `, ''], ['?', 'q']], `${As} × ${Bs} = ${w || ''}`, 28);
     const estT = est ? `Estimate first: ${fmt(est.x)} × ${fmt(est.y)}${est.v != null ? ` = ${fmt(est.v)}` : ''}. ` : '';
-    const estC = est ? [{ text: 'Is it close to the estimate?' }] : [];
+    const estC = est ? [{ text: 'Is it close to the estimate?', pic: () => dpvStack([endP(), m2Est(est, est.v != null)], { gap: 4 }) }] : []; let endP = null;
     // an exchange happens in a row when a column (not the last one) makes 10 or more
     const exch = (a, m) => { const dg = String(a).split('').reverse().map(Number); let c = 0; for (let i = 0; i < dg.length - 1; i++) { const v = dg[i] * m + c; if (v >= 10) return true; c = Math.floor(v / 10); } return false; };
     // Make it
@@ -24016,46 +24485,47 @@
       const exW = [cubes >= 10 ? 'Exchange 10 cubes for 1 rod.' : '', rods + Math.floor(cubes / 10) >= 10 ? 'Exchange 10 rods for 1 flat.' : ''].filter(Boolean);
       make = [{ text: `Make a rectangle ${As} wide and ${Bs} tall with base ten. Put ${As} along the top and ${Bs} down the side.`, pic: () => m2Blocks(A, B, { empty: true }) },
         { text: `Fill it: a flat (100) where tens meet tens, a rod (10) where tens meet ones, a cube where ones meet ones.`, pic: () => m2Blocks(A, B, {}) },
-        { text: 'Count the flats, the rods and the cubes.' }];
-      if (exW.length) make.push({ text: exW.join(' ') });
+        { text: 'Count the flats, the rods and the cubes.', pic: () => dpvStack([m2Blocks(A, B, {}), m2Pieces(flats, rods, cubes)], { gap: 4 }) }];
+      if (exW.length) make.push({ text: exW.join(' '), pic: () => dpvStack([m2Blocks(A, B, {}), m2Pieces(flats, rods, cubes, true)], { gap: 4 }) });
       void flats;
     } else {
       const d = p10Dig(String(A)), hi = Math.max(...Object.keys(d).map(Number)), cnt = {};
       for (let k = 0; k <= hi; k++) { cnt[k] = (cnt[k] || 0) + (+d[k] || 0) * oB; cnt[k + 1] = (cnt[k + 1] || 0) + (+d[k] || 0) * (tB / 10); }
-      const ex = Object.values(cnt).some(v => v >= 10);
+      const ex = Object.values(cnt).some(v => v >= 10), raw = Array.from({ length: hi + 2 }, (_, k) => cnt[k] || 0), fin = raw.slice(), big = { noBig: hi + 2 >= 5 }; for (let k = 0; k < fin.length; k++) if (fin[k] >= 10) { fin[k + 1] = (fin[k + 1] || 0) + Math.floor(fin[k] / 10); fin[k] %= 10; }
+      const k0 = raw.findIndex(v => v >= 10);
       make = [{ text: `Make ${As} with place value counters.`, pic: () => mbRows(A, 1, {}) },
-        { text: `Make ${oB} ${oB === 1 ? 'row' : 'rows'} of ${As}. That is ${As} × ${oB}.`, pic: () => mbRows(A, oB, {}) },
-        { text: `Now make ${tB / 10} ${tB === 10 ? 'row' : 'rows'} of ${As}.`, pic: () => mbRows(A, tB / 10, {}) },
+        { text: `Make ${oB} ${oB === 1 ? 'row' : 'rows'} of ${As}. That is ${As} × ${oB}.`, pic: () => dpvStack([mbRows(A, oB, {}), m2Ln([[`${As} × ${oB}`, '']], '', 28)], { gap: 2 }) },
+        { text: `Now make ${tB / 10} ${tB === 10 ? 'row' : 'rows'} of ${As}.`, pic: () => dpvStack([mbRows(A, tB / 10, {}), m2Ln([[`${As} × ${tB / 10}`, '']], '', 28)], { gap: 2 }) },
         { text: `Make each counter 10 times bigger: move it 1 place to the left. That is ${As} × ${tB}.`, pic: () => p10Chart(hi + 1, 0, { cnt: Object.fromEntries(Object.entries(d).map(([k, v]) => [k, +v * (tB / 10)])), arrows: 1 }) },
-        { text: ex ? 'Put all the counters together. 10 in a place? Exchange them for 1 of the next place.' : 'Put all the counters together.' },
-        { text: 'Count what is in each place.' }];
+        { text: ex ? 'Put all the counters together. 10 in a place? Exchange them for 1 of the next place.' : 'Put all the counters together.', pic: () => pvPic(raw, Object.assign(ex && k0 < raw.length - 1 ? { ring: k0 } : {}, big)) },
+        { text: 'Count what is in each place.', pic: () => pvPic(fin, Object.assign({ boxes: true }, big)) }];
     }
     // See it
     let see, one;
     if (kind.endsWith('long')) {
-      see = storyS.concat(estS, [{ text: `Write ${As} with ${Bs} under it. Line up the ones.`, pic: () => m2Long(A, B, {}) },
+      see = storyS.concat(estS, [{ text: `Write ${As} with ${Bs} under it. Line up the ones.`, pic: () => m2Long(A, B, { at: true }) },
         { text: `Multiply ${As} by the ones: ${As} × ${oB}. Start with the ones digit.`, pic: () => m2Long(A, B, { hi: 0 }) },
-        { text: `Write each digit in its column on the first row.${exch(A, oB) ? ' Exchange when you get 10 or more.' : ''}`, pic: () => m2Long(A, B, { hi: 0 }) },
-        { text: `Now multiply ${As} by the tens: ${As} × ${tB}. Write 0 in the ones place first.`, pic: () => m2Long(A, B, { hi: 1 }) },
-        { text: `Then multiply ${As} by ${tB / 10} on the second row.${exch(A, tB / 10) ? ' Exchange when you get 10 or more.' : ''}`, pic: () => m2Long(A, B, { hi: 1 }) },
-        { text: 'Add the 2 rows.', pic: () => m2Long(A, B, { ask: true }) }], estC, [{ text: 'So write the number.' }]);
-      one = { text: `${estT}Write ${As} with ${Bs} under it. Multiply by ${oB}, then by ${tB} (a 0 in the ones first). Add the 2 rows.`, pic: () => m2Long(A, B, { ask: true }) };
+        { text: `Write each digit in its column on the first row.${exch(A, oB) ? ' Exchange when you get 10 or more.' : ''}`, pic: () => m2Long(A, B, { hi: 0, r: ['now', ''], ca: exch(A, oB) ? 0 : null }) },
+        { text: `Now multiply ${As} by the tens: ${As} × ${tB}. Write 0 in the ones place first.`, pic: () => m2Long(A, B, { hi: 1, r: ['on', 'z'] }) },
+        { text: `Then multiply ${As} by ${tB / 10} on the second row.${exch(A, tB / 10) ? ' Exchange when you get 10 or more.' : ''}`, pic: () => m2Long(A, B, { hi: 1, r: ['on', 'now'], ca: exch(A, tB / 10) ? 1 : null }) },
+        { text: 'Add the 2 rows.', pic: () => m2Long(A, B, { r: ['on', 'on'], both: true, sum: '?' }) }], estC, [{ text: 'So write the number.', pic: () => dpvStack([m2Long(A, B, { r: ['on', 'on'], sum: '?' }), eqP()], { gap: 2 }) }]); endP = () => m2Long(A, B, { r: ['on', 'on'], sum: '?' });
+      one = { text: `${estT}Write ${As} with ${Bs} under it. Multiply by ${oB}, then by ${tB} (a 0 in the ones first). Add the 2 rows.`, pic: () => m2Long(A, B, { r: ['', 'z1'], sum: '?' }) };
     } else if (kind.endsWith('split')) {
       see = storyS.concat(estS, [{ text: `Split ${Bs} into ${tB} and ${oB}. Draw a bar: a long part for × ${tB}, a short part for × ${oB}.`, pic: () => m2Bar(A, tB, oB, {}) },
         { text: `Work out ${As} × ${tB} and ${As} × ${oB}.`, pic: () => m2Bar(A, tB, oB, { ex: true }) },
-        { text: 'Add the 2 parts.', pic: () => m2Bar(A, tB, oB, { ex: true, ask: true }) }], estC, [{ text: 'So write the number.' }]);
-      one = { text: `${estT}Split ${Bs} into ${tB} and ${oB}. Work out ${As} × ${tB} and ${As} × ${oB}. Add the 2 parts.`, pic: () => m2Bar(A, tB, oB, { ex: true, ask: true }) };
+        { text: 'Add the 2 parts.', pic: () => dpvStack([m2Bar(A, tB, oB, { ex: true, pr: [3, 3], add: true }), m2Ln([['? + ? = ', ''], ['?', 'q']], '', 28)], { gap: 2 }) }], estC, [{ text: 'So write the number.', pic: () => dpvStack([m2Bar(A, tB, oB, { ex: true, pr: [3, 3] }), eqP()], { gap: 2 }) }]); endP = () => m2Bar(A, tB, oB, { ex: true });
+      one = { text: `${estT}Split ${Bs} into ${tB} and ${oB}. Work out ${As} × ${tB} and ${As} × ${oB}. Add the 2 parts.`, pic: () => dpvStack([m2Bar(A, tB, oB, { ex: true }), eqP()], { gap: 2 }) };
     } else {
       const tops = PA.map(p => p.v), sides = [tB, oB], cells = [];
       sides.forEach(sd => tops.forEach(tp => cells.push(`${fmt(tp)} × ${sd}`)));
-      see = storyS.concat(estS, [{ text: `Split ${As}: ${PA.map(p => fmt(p.v)).join(' + ')}. Split ${Bs}: ${tB} + ${oB}.` },
-        { text: `Draw a grid: the parts of ${As} on top, ${tB} and ${oB} at the side.`, pic: () => m2Grid(tops, sides, A, B, {}) },
+      see = storyS.concat(estS, [{ text: `Split ${As}: ${PA.map(p => fmt(p.v)).join(' + ')}. Split ${Bs}: ${tB} + ${oB}.`, pic: () => m2Split([[A, tops], [B, sides]]) },
+        { text: `Draw a grid: the parts of ${As} on top, ${tB} and ${oB} at the side.`, pic: () => m2Grid(tops, sides, A, B, { at: true }) },
         { text: `Multiply in each box: ${cmdList(cells)}.`, pic: () => m2Grid(tops, sides, A, B, { ex: true }) },
-        { text: `Add the ${cells.length} parts.`, pic: () => m2Grid(tops, sides, A, B, { ex: true, ask: true }) }], estC, [{ text: 'So write the number.' }]);
-      one = { text: `${estT}Split ${As}: ${PA.map(p => fmt(p.v)).join(' + ')}. Split ${Bs}: ${tB} + ${oB}. Multiply in each box. Add the parts.`, pic: () => m2Grid(tops, sides, A, B, { ex: true, ask: true }) };
+        { text: `Add the ${cells.length} parts.`, pic: () => dpvStack([m2Grid(tops, sides, A, B, { ex: true, pr: () => 3, add: true }), m2Ln([[cells.map(() => '?').join(' + ') + ' = ', ''], ['?', 'q']], '', 28)], { gap: 2 }) }], estC, [{ text: 'So write the number.', pic: () => dpvStack([m2Grid(tops, sides, A, B, { ex: true, pr: () => 3 }), eqP()], { gap: 2 }) }]); endP = () => m2Grid(tops, sides, A, B, { ex: true });
+      one = { text: `${estT}Split ${As}: ${PA.map(p => fmt(p.v)).join(' + ')}. Split ${Bs}: ${tB} + ${oB}. Multiply in each box. Add the parts.`, pic: () => dpvStack([m2Grid(tops, sides, A, B, { ex: true }), eqP()], { gap: 2 }) };
     }
-    if (quick) return { type: 'multiply-by-2-digit', kind, make: [], see: [one] };
-    return { type: 'multiply-by-2-digit', kind, make, see };
+    if (quick) return cuMark({ type: 'multiply-by-2-digit', kind, make: [], see: [one] }, m2Write(A, B, X));
+    return cuMark({ type: 'multiply-by-2-digit', kind, make, see }, m2Write(A, B, X));
   } });
 
   /* ---------------------------------------------------------------- subtract-within-20: take away, count back, find a part, find the difference (K-G1)
