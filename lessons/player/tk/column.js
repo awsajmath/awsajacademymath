@@ -333,6 +333,13 @@
     if (String(m.answer).replace(/,/g, '') !== R.replace(/,/g, '') && numV(String(m.answer).split(' ')[0]) !== +z.r) return null;
     if (z.line) L[0].say = `The missing number is ${a} ${sg} ${b}.<br>` + L[0].say.split('<br>')[0];
     if (z.lead) L[0].say = z.lead + (L.length > 1 ? '' : '<br>' + L[0].say);
+    // a decimal × one digit: the second sum with the same digits (0.6 × 7 and 0.06 × 7), and a claim about this product
+    if (!z.tail && z.op === 'x' && m.dec !== false && /\./.test(a)) {
+      const T = String((P && P.text) || '').replace(/(\d),(?=\d{3})/g, '$1'), dg = x => String(x).replace('.', '').replace(/^0+/, ''), B = numV(S0.b), o = [...T.matchAll(/(?<![\d.])(\d+\.\d+) × (\d+)(?![\d.])/g)].find(x => +x[2] === B && +x[1] !== numV(S0.a) && dg(x[1]) === dg(clean(numV(S0.a)))),
+        w = T.match(/(?<![\d.])(\d+\.\d+) × (\d+) = (\d+(?:\.\d+)?)\.?["”]?\s*Is \w+ (correct|right)\?/);
+      if (o) z.tail = `The same way: ${sh(o[1])} × ${b} = ${AN(sh(clean(+o[1] * B)))}.`;
+      else if (w && +w[1] === numV(S0.a) && +w[2] === B) z.tail = +w[3] === +clean(z.r) ? `The answer is ${AN(w[4])}.` : `So ${sh(w[3])} is ${AN(`not ${w[4]}`)}.`;
+    }
     const ln = z.line && z.line.map(x => typeof x === 'number' ? sh(clean(x)) : x);
     const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (m.dec && /0$/.test(m.answer) ? `${m.answer} is the same as ${R}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.` + (z.adj ? `<br>${sh(z.adj[0])} × ${sh(z.adj[1])} = ${AN(R)}.` : '') + (z.tail ? `<br>${z.tail}` : '')) +
       E.end(z.why || whyOf(z, S0), `${a} ${WORD[z.op]} ${b} is ${E.b(re ? `${sh(clean(z.r))}, remainder ${re}` : R)}.`);

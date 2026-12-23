@@ -197,7 +197,7 @@ const S = [
   {"l": "g4-subtract-from-a-mixed-number", "s": 17, "p": 2, "key": "youdo-6", "c": {"k": "mixedfrac", "whole": 4, "num": 5, "den": 8, "shape": "square"}, "kind": "take-two", "eq": "4 5/8 −1− 3/8 =3 2/8", "a": "4 5/8 −1− 3/8 =3 2/8"},
   {"l": "g5-divide-a-fraction-by-an-integer", "s": 4, "p": 1, "key": "pre-1", "c": {"k": "fractionbar", "den": 7, "shaded": 6}, "kind": "share-parts", "eq": "6/7 ÷2= 3/7", "a": "6/7 ÷2= 3/7"},
   {"l": "g5-fraction-line-plots", "s": 9, "p": null, "key": "ido-2", "c": {"k": "fractionbar", "den": 2, "shaded": 3, "label": "3 halves"}, "kind": "cups", "eq": "3× 1/2 = 3/2 = 1 1/2", "a": "3× 1/2 = 3/2 = 1 1/2"},
-  {"l": "g5-multiply-fractions-by-integers", "s": 22, "p": null, "key": "youdo-4", "c": {"k": "fractionbar", "den": 5, "shaded": 12, "bars": 3}, "kind": "times-parts", "eq": "2 2/5 =2+ 2/5", "a": "2 2/5 =2+ 2/5"},
+  {"l": "g5-multiply-fractions-by-integers", "s": 22, "p": null, "key": "youdo-4", "c": {"k": "fractionbar", "den": 5, "shaded": 12, "bars": 3}, "kind": "times-parts", "eq": "2 2/5 ×3=7 1/5", "a": "2 × 3 = 6; 2/5 × 3 = 1 1/5; 7 1/5"},
   {"l": "g3-add-fractions-and-mixed-numbers", "s": 11, "p": null, "key": "wedo-1", "c": {"k": "fractionbar", "den": 5, "shaded": 9, "bars": 2}, "kind": "mixed-add", "eq": "1 1/5 + 3/5 =1 4/5", "a": "1 1/5 + 3/5 =1 4/5"},
   {"l": "g3-add-fractions-and-mixed-numbers", "s": 19, "p": 3, "key": "youdo-3", "c": {"k": "mixedfrac", "num": 13, "den": 10, "show": "improper"}, "kind": "mixed-better", "eq": "5 7/10 + 6/10 = 6 3/10", "a": "6 3/10"},
   {"l": "g4-equivalent-fractions-and-decimals", "s": 11, "p": null, "key": "wedo-1", "c": {"k": "fractionbar", "den": 5, "shaded": 1}, "kind": "five-gaps", "eq": "1/5 = 2/10", "a": "1/5 = 2/10"},

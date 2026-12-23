@@ -452,15 +452,16 @@
         { say: `Count the crossed out parts: ${An(cntW(S, D))}. ${a.t} − ${An(rt)} = ${r.t}.` + end(`${ca} − ${S} = ${cr}. The parts are the same size.`, `${Bo(cntW(ca, D))} minus ${Bo(cntW(S, D))} is ${Bo(cntW(cr, D))}.`), D: { rows: [row(D, W, [['o', cr], ['x', S]], { val: rt, took: true })] } }],
         eq: f => EQg(a.t) + EQo('-') + EQa(rt, f) + EQo('=') + EQg(r.t), tr: [{ d: D, W, n: ca, name: a.t }] };
     }
-    /* a fraction times a whole number */
+    /* a fraction times a whole number (in simplest form when the problem asks for it, or when a choice is written so) */
+    let QT = ''; const SIMPLE = v => /simplest form/i.test(QT) || new RegExp(`[({ ]${v}\\}`).test(QT);
     function pMul(f, n, o) {
       o = o || {}; if (n < 2 || n > 12 || f.c < 1 || f.d < 2) return null; const S = f.c * n, W = Math.max(1, Math.ceil(S / f.d)); if (W > 8 || W * f.d > 100) return null;
-      const L = Array.from({ length: n }, (_, i) => [i % 2 ? 'g' : 'o', f.c]), a = o.first === 'n' ? `${n} × ${f.t}` : `${f.t} × ${n}`, rt = S % f.d ? (S > f.d ? (o.mixed || f.mix ? mx(S, f.d) : `${T(S, f.d)} = ${mx(S, f.d)}`) : T(S, f.d)) : `${T(S, f.d)} = ${S / f.d}`, few = W * f.d <= 24;
+      const L = Array.from({ length: n }, (_, i) => [i % 2 ? 'g' : 'o', f.c]), a = o.first === 'n' ? `${n} × ${f.t}` : `${f.t} × ${n}`, rt = S % f.d ? (S > f.d ? (o.mixed || f.mix ? mx(S, f.d) : `${T(S, f.d)} = ${mx(S, f.d)}`) : T(S, f.d)) : `${T(S, f.d)} = ${S / f.d}`, few = W * f.d <= 24, g = gcd(S, f.d), sm = g > 1 && S % f.d ? mx(S / g, f.d / g) : '', rs = sm && SIMPLE(sm) ? `${rt} = ${sm}` : rt;
       return { kind: 'multiply', ans: S / f.d, st: [
         { say: `${a} means ${Bo(n)} groups of ${O(f.t)}. Show 1 group: ${cntW(f.c, f.d)}.`, D: { rows: [row(f.d, W, L.slice(0, 1))] } },
         { say: `Show all ${Bo(n)} groups, one after the other: orange, green, orange ...`.replace(n === 2 ? ', orange ...' : '~', n === 2 ? '' : '~'), D: { rows: [row(f.d, W, L)] } },
-        { say: `Count the ${U(f.d, 2)}: ${n} × ${f.c} = ${S}. So ${a} = ${An(rt)}.` + end(`${n} groups of ${cntW(f.c, f.d)} is ${cntW(S, f.d)}. The size of the parts does not change.`, `${Bo(n)} groups of ${Bo(cntW(f.c, f.d))} is ${Bo(cntW(S, f.d))}.`), D: { rows: [row(f.d, W, L, { pt: few ? nums(S) : null, val: rt })] } }],
-        eq: x => (o.first === 'n' ? EQg(String(n)) + EQo('*') + EQg(f.t) : EQg(f.t) + EQo('*') + EQg(String(n))) + EQo('=') + EQa(rt, x), tr: [{ d: f.d, W, n: f.c, name: '1 group' }] };
+        { say: `Count the ${U(f.d, 2)}: ${n} × ${f.c} = ${S}. So ${a} = ${An(rs)}.` + end(`${n} groups of ${cntW(f.c, f.d)} is ${cntW(S, f.d)}. The size of the parts does not change.`, `${Bo(n)} groups of ${Bo(cntW(f.c, f.d))} is ${Bo(cntW(S, f.d))}.`), D: { rows: [row(f.d, W, L, { pt: few ? nums(S) : null, val: rs })] } }],
+        eq: x => (o.first === 'n' ? EQg(String(n)) + EQo('*') + EQg(f.t) : EQg(f.t) + EQo('*') + EQg(String(n))) + EQo('=') + EQa(rs, x), tr: [{ d: f.d, W, n: f.c, name: '1 group' }] };
     }
     /* repeated groups backwards: n/d is ? groups of u/d */
     function pGroups(c, d, u) {
@@ -815,6 +816,7 @@
     const DEC10 = d => [1, 10, 100, 1000].includes(d); let gridKey = false;   // the tool draws grids: thousandths can be compared
     /* the plan for a problem, or null. key: the tool; cfg: its set-up (used for a picture problem: "What fraction is shaded?") */
     function plan(Q, cfg, key) {
+      QT = Q.q;
       if (!Q || !Q.q) return null; cfg = cfg || {}; gridKey = ['decimalgrid', 'percentgrid', 'thousandgrid'].includes(key);
       const raw = Q.q.replace(/★+/g, ' ').replace(/_{2,}/g, ' [] ').replace(/([a-z)\]?!<>=}%])\.(?=\d)/gi, '$1. ').replace(/(\d)\.(?=\d*\.\d)/g, '$1. ').replace(/([÷×] \d+)\.(?=\d+(?: \d+\/\d+)? [÷×] )/g, '$1. ').replace(/\{(\d+)\} (\d+)(?= ?(?:[{;]|$))/g, '{$1/$2}').replace(/\s+/g, ' ').trim();
       if (TURN.test(raw) || Q.pic.join('|').includes('10|11|12') && /1\|2\|3\|4\|5\|6\|7/.test(Q.pic.join('|')) || (/\b[NESW]\b\|/.test(Q.pic.join('|')) && Q.pic.includes('N'))) return null;
@@ -955,6 +957,8 @@
       if (/\b(denominator|numerator)\b/i.test(q) && !/missing/i.test(q) && !F.length && cden > 1 && (!csh || csh <= cden) && !/mistake|same|different/i.test(q)) { const w = q.match(/\b(denominator|numerator)\b/i)[1].toLowerCase(), P0 = [].concat(bx.map(Number), AI.map(x => x.c)); if (P0.includes(w === 'denominator' ? cden : csh || 1) && (p = add(() => pTopBot(csh || 1, cden, w === 'denominator'), 'tb-cfg'))) return p; }
       if (/which letter shows/i.test(q) && F.length === 1 && !one.dec && (p = add(() => { const P = pMark([one], one.d, Math.max(1, Math.ceil(one.v))); if (P) P.st[2].say = P.st[2].say.replace(/^Mark ([^]*?) on the line\./, `$1 is here. Look for the letter at this mark.`); return P; }, 'letter'))) return p;
       if (/unit fraction/i.test(q) && !/write a|multipl/i.test(q)) { const non = /non-unit/i.test(q), L = (C2.length ? C2 : Iq.filter(x => !x.int).length ? Iq.filter(x => !x.int) : Ip).filter(x => x && !x.int && !x.dec && x.c <= x.d); if (L.length && (p = add(() => pUnit(L.slice(0, 6), non), 'unit-frac'))) return p; }
+      if (/multiply each part/i.test(q)) { const M = A.match(/^\W*(\d+) × (\d+) = \d+\b[^\d]*(\d+)\/(\d+) × (\d+)\b/), x = M && M[2] === M[5] && item(`${M[1]} ${M[3]}/${M[4]}`, +M[4], M[1] * M[4] + +M[3]), n = x && +M[2], w = x && Math.floor(x.c / x.d), r = x && x.c % x.d; if (x) x.mix = true;      // 2 2/5 × 3: the wholes, then the parts
+        if (n && (p = add(() => { const P = pMul(x, n, { mixed: 1 }); if (P) P.st[2].say = P.st[2].say.replace(/^Count [^]*? So /, `Wholes: ${w} × ${n} = ${Bo(w * n)}. Parts: ${T(r, x.d)} × ${n} = ${Bo(r * n > x.d ? mx(r * n, x.d) : T(r * n, x.d))}. So `); return P; }, 'times-parts'))) return p; return null; }
       if (/(partition|split|break).*(whole number and a fraction|wholes? and|mixed number)/i.test(q)) { const x = Iq.concat(Ip).find(y => y.mix); if (x && (p = add(() => pMixParts(Math.floor(x.c / x.d), x.c % x.d, x.d), 'mix-parts'))) return p; }
       { const m = raw.match(/(\d+) wholes? of (\d+) parts/i); if (m && (p = add(() => { const P = pToImproper(+m[1], 0, +m[2]); if (P) { P.ans = [m[1] * m[2]]; } return P; }, 'wholes-parts'))) return p; }
       { const m = q.match(/(\d+)\/100 = \[?\d*\]?\/10 \+ \[?\d*\]?\/100/); if (m && (p = add(() => pSplit(+m[1]), 'split-f'))) return p; }
@@ -1201,11 +1205,11 @@
     }
     /* a scale, a ruler: where does each thing end? L: [{ n: name, c }] in 1/d of a unit */
     function pMeasure(L, d, W, unit, o) {
-      if (!L.length || L.length > 3 || d < 2 || d > 8 || W > 5) return null; const at = L[L.length - 1], sc = o && o.scale, col = i => i % 2 ? 'g' : 'o', sp = i => i % 2 ? Gr : O, u1 = unit === 'in' ? 'inch' : unit, R = (n, f) => L.map((x, i) => row(d, W, i < n ? [[col(i), x.c]] : [], { lab: L.length > 1 ? x.n : null, val: i < n ? `${amh(x.c, d)} ${unit}` : null, tk: i || L.length > 1 ? null : n ? { [x.c]: amt(x.c, d) } : { [x.c]: '?' }, tkc: { [x.c]: n && i < n ? 'a' : 'k' } })), hf = c => d === 4 && c % 4 === 2 && unit === 'in' ? ` 2 fourths is 1 half.` : '';
+      if (!L.length || L.length > 3 || d < 2 || d > 8 || W > 5) return null; const at = L[L.length - 1], sc = o && o.scale, col = i => i % 2 ? 'g' : 'o', sp = i => i % 2 ? Gr : O, u1 = unit === 'in' ? 'inch' : unit, R = (n, f) => L.map((x, i) => row(d, W, i < n ? [[col(i), x.c]] : [], { lab: L.length > 1 ? x.n : null, val: i < n ? `${amh(x.c, d)} ${unit}` : null, vc: n < L.length ? 'k' : 'a', tk: i || L.length > 1 ? null : n ? { [x.c]: amt(x.c, d) } : { [x.c]: '?' }, tkc: { [x.c]: n >= L.length ? 'a' : 'k' } })), hf = c => d === 4 && c % 4 === 2 && unit === 'in' ? ` 2 fourths is 1 half.` : '';
       const how = (x, f) => { const w = Math.floor(x.c / d), r = x.c % d; return w && r ? `${f(`${w} full ${unit === 'in' ? (w > 1 ? 'inches' : 'inch') : unit}`)}, then ${f(cntW(r, d))}` : w ? f(`${w} full ${unit === 'in' ? (w > 1 ? 'inches' : 'inch') : unit}`) : f(cntW(r, d)); };
       const st = [{ say: `From 0 to 1 there are ${Bo(d)} equal parts. Each part is ${Bo(`1/${d}`)} ${u1}.`, D: { rows: L.map((x, i) => row(d, W, [['n', 1]], { lab: L.length > 1 ? x.n : null, tk: i ? null : { 1: `1/${d}` } })) } }];
       if (L.length === 1) st.push({ say: `Start at 0. Count to the ${sc ? 'arrow' : 'end'}: ${how(at, O)}.`, D: { rows: [row(d, W, [['o', at.c]], { tk: { [at.c]: '?' }, pt: W * d <= 24 ? Array(Math.floor(at.c / d) * d).fill('').concat(nums(at.c % d)) : null })] } });
-      else L.slice(0, -1).forEach((x, i) => st.push({ say: `${x.n}: start at 0. Count ${how(x, sp(i))}.${hf(x.c)} ${x.n} is ${An(`${amh(x.c, d)} ${unit}`)}.`, D: { rows: R(i + 1) } }));
+      else L.slice(0, -1).forEach((x, i) => st.push({ say: `${x.n}: start at 0. Count ${how(x, sp(i))}.${hf(x.c)} ${x.n} is ${Bo(`${amh(x.c, d)} ${unit}`)}.`, D: { rows: R(i + 1) } }));
       st.push({ say: `${L.length > 1 ? `${at.n}: count ${how(at, sp(L.length - 1))}.${hf(at.c)} ${at.n}` : o && o.sub || 'It'} is ${An(`${amh(at.c, d)} ${unit}`)}.` + end(`Each space is 1 ${U(d, 1)} of ${unit === 'in' || /^a/.test(unit) ? 'an inch' : 'a ' + (unit === 'kg' ? 'kilogram' : unit)}. Start at 0 and count the spaces.`, `${Bo(amtW(at.c, d).replace(/wholes?/, unit === 'in' ? (at.c >= 2 * d ? 'inches' : 'inch') : unit))}${at.c < d ? ` of 1 ${unit === 'in' ? 'inch' : unit}` : ''}.`), D: { rows: L.length > 1 ? R(L.length) : [row(d, W, [['o', at.c]], { tk: { [at.c]: amh(at.c, d) }, tkc: { [at.c]: 'a' } })] } });
       return { kind: 'measure', ans: L.length === 1 ? at.c / d : null, line: true, st, eq: f => (L.length > 1 ? L.map(x => EQt(x.n) + EQa(`${amh(x.c, d)}`, f)).join(' ') : EQt(sc ? 'Mass' : 'Length') + EQo('=') + EQa(`${amh(at.c, d)} ${unit}`, f)), tr: null };
     }
