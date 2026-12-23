@@ -328,7 +328,7 @@
       }
       // Pre-K to grade 1 have not met ÷ yet: the sum is in words ("8 shared by 2")
       const yg = young(), dv = yg ? (share ? ' shared by ' : ' in groups of ') : ' ÷ ';
-      const youngWhy = `Check: ${Q > 0 && (share ? D : Q) <= 6 ? Array(share ? D : Q).fill(share ? Q : D).join(' + ') : `${share ? D : Q} groups of ${share ? Q : D}`} = ${D * Q}${R ? `, and ${R} more make ${N0}` : ''}.`;
+      const youngWhy = share ? `Every plate has the same number: ${Q}.${R ? ` ${R} left ${R === 1 ? 'is' : 'are'} not enough to share.` : ''}` : `Every group has the same number: ${D}.${R ? ` ${R} left ${R === 1 ? 'is' : 'are'} not enough for a group.` : ''}`;
       const end = TK.EQ.end(yg ? youngWhy : share ? `Check: ${D} × ${Q} = ${D * Q}${R ? `, and ${D * Q} + ${R} = ${N0}` : ''}.` : `Check: ${Q} × ${D} = ${Q * D}${R ? `, and ${Q * D} + ${R} = ${N0}` : ''}.`,
         share ? `${N0} shared by ${D} is ${B(Q)} each${R ? `, ${B(R)} left` : ''}.` : `${B(Q)} groups of ${D} in ${N0}${R ? `, ${B(R)} left` : ''}.`,
         share ? '' : '');

@@ -198,7 +198,8 @@
    "2 × 2 = 4.",
    "4 × 2 = 8 cubes."
   ],
-  "answer": "The volume is 8 cubes."
+  "answer": "The volume is 8 cubes.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 34}]]
  },
  "youdo-2": {
   "goal": "We find: the mean of 6, 8 and 10.",

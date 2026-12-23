@@ -178,12 +178,12 @@
   // pageKey -> [selectors for each step of AwsajHowto.PAGES[pageKey] (first one on the screen wins), the guide for Full guide]
   const TOURS = {
     home: [['#hm2Row, #hm2Groups', '.hm2-lessons, #hm2Groups', '#hm2Row, #hm2Groups', '#hm2Iv, #hm2Groups', '#hm2Row .hm2-rh, .hm2-row.start, .hm2-path'], 'groups'],
-    grade: [['.gp-poster', '.gp-year', '.gp-teach, .gp-main', '.gp-steps, .gp-cd, .gp-dx', '[data-grade-tab=plan], .gp-tabs'], 'units'],
+    grade: [['.pc-poster', '.pc-rw.do', '.pc-rw.un', '.pc-rw.le', '.pc-tabs'], 'units'],
     'assess-home': [['.an-card, .an-key, .al-rule', '.al-cards', '.al-sc', '.ab3', '.al-blk:last-of-type, .al-row.al-c-violet'], 'assess'],
     'assess-grade': [['.al-pace, .al-paces', '.ll-tr-strand, .al-place', '.ll-tr-unit', '.ll-tr-quiz, .al-q', '.ll-tr-domain, .gp-dx'], 'assess'],
     'assess-strand': [['.al-place', '.al-row.al-c-green', '.al-row.al-c-teal', '.al-blk:nth-of-type(3)', '.al-blk:last-of-type'], 'assess'],
     teaching: [['.mt-band, .mt-gchips, .pg-empty', '.mt-up, .mt-pr', '.mt-today, .mt-wgrid, .pg-empty', '.mt-path, .mt-when, .mt-wl', '.mt-gchips, [data-mt-open-setup]'], 'groups'],
-    strand: [['.pwl-strand, .ll-tr-strand', '[data-pw-step], .pw-steps', '.pwl-wk:nth-of-type(2), .pw-ladder', '.pw-views, .pw-ladder', '.pw-ladder'], 'units'],
+    strand: [['.pw-start', '[data-pw-step], .pw-ladder', '.pw-rung .pc-test, .pw-ladder', '[data-pw-unit], .pw-ladder', '.pw-rung [data-exit-bar], .pw-ladder'], 'units'],
     nf: [['.poster', '.door:nth-of-type(1)', '.door:nth-of-type(2)', '.door:nth-of-type(3)', '.every, .door:nth-of-type(3)'], null]
   };
   let tb = null, tState = null;

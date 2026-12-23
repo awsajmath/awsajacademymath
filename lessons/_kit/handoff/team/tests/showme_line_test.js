@@ -153,7 +153,7 @@ function sums(t) {
 (async () => {
   const b = await chromium.launch(), cx = await b.newContext({ viewport: { width: W, height: H } });
   await cx.addInitScript(() => { try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* */ } localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
-  const p = await cx.newPage(); const errs = []; p.on('pageerror', e => errs.push(String(e)));
+  const p = await cx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); const errs = []; p.on('pageerror', e => errs.push(String(e)));
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   for (const [tool, kind, at, want] of CASES) {
     const [lesson, prob] = at.split(':'), nm = `${tool} ${kind} ${at}`;

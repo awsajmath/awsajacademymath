@@ -93,7 +93,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Stops before the pile is empty:</b> “Keep sharing until none are left.”", "<b>Hides the left over one:</b> “Sometimes there is one left over. That is OK.”"],
     youdo="Read each prompt aloud. Counters, teddies and paper plates on the tables: share real counters, then draw.",
     skip="Protect: share between 2, count each plate. Leave 4 teddies (★★) and left over (★★★) until sharing between 2 is secure.",
-    exit_items=["“Share 8 objects equally between 2. How many each?” (4 each, 8 in all)", "“Share 7 between 2. Any left over?” (3 each, 1 left over)"],
+    exit_items=["“Share 8 objects equally between 2. How many each?” (4 each, 8 in all)"],
     show_call="Give a child 6 objects and 2 teddies: “Share these equally. How many does each teddy get?”",
     stems="“There are ___ in each.” “There are ___ in all.” “There is ___ left over.”",
     support="Cross out each one as you share it. Start with 4 between 2.")
@@ -162,7 +162,7 @@ attach(L,
     ],
     exit=[
         _gd(intro="Share 8 cookies between 2 teddies.",
-            steps=["Share one at a time.", "Draw them on the plates.", "Count each: 4.", "Then share 7 between 2."],
+            steps=["Share one at a time.", "Draw them on the plates.", "Count each: 4."],
             tools=EG(2, 4, "cookies"),
             point="Share equally and count each group; notice a left over.", reveals="Draws 4 and 4; says 3 each, 1 left over for 7.",
             ell="Frame: “There are ___ in each.”", tier2="Allow real counters.",

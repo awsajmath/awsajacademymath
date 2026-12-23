@@ -61,7 +61,6 @@ html.coach.coach-thin #coachRow #partbar .pb-part{flex-direction:row;align-items
 html.coach.coach-thin #coachRow #partbar .pb-name{font-size:14px}
 html.coach.coach-thin #coachRow #partbar .pb-dot{width:11px;height:11px}
 html.coach.coach-thin #coachRow #partbar .pb-dot.c{width:15px;height:15px}
-html.coach.coach-thin #coachRow #partbar .pb-paper{display:none}
 html.coach.coach-thin #coachRow #partbar .pb-lab{display:none}
 html.coach.coach-thin #coachRow #partbar .pb-track{padding-left:4px}
 html.coach.coach-thin #coachChip{height:38px;margin-right:0}
@@ -146,9 +145,6 @@ html.ly44 #coachRow #partbar .pb-badge{background:var(--ly-gold);color:var(--ly-
 html.coach.ly44 #coachRow #partbar .pb-dots{gap:4px}
 html.coach.ly44 #coachRow #partbar .pb-dot{width:12px;height:12px}
 html.coach.ly44 #coachRow #partbar .pb-dot.c{width:15px;height:15px}
-html.ly44 #coachRow #partbar .pb-paper{width:auto;height:22px;padding:0 6px;gap:3px;border:0;border-radius:5px;background:var(--ly-green);color:#fff;margin-left:4px}
-html.ly44 #coachRow #partbar .pb-paper span{display:inline;font:700 12px/1 Lexend,sans-serif}
-html.ly44 #coachRow #partbar .pb-paper .lu{width:13px;height:13px}
 html.ly44 #coachRow #partbar .pb-pills{height:36px}
 html.coach.ly44 #coachRow #partbar .pb-pill{height:36px;border:2px solid var(--ly-green);border-radius:7px;background:#fff;color:var(--ly-green)}
 html.ly44 #coachRow #partbar .pb-pill b{font:800 15px/1 var(--ly-head)}
@@ -156,8 +152,6 @@ html.ly44 #coachRow #partbar .pb-pill .pb-pt{flex-direction:row;align-items:base
 html.ly44 #coachRow #partbar .pb-pill small{color:var(--ly-ink)}
 html.ly44 #coachRow #partbar .pb-pill.pk-practice{border-color:var(--ly-purple);color:var(--ly-purple)}
 /* tighter, in steps, until the row fits (coach.js fitRow) */
-html.ly44 #coachRow #partbar.ly-t1 .pb-paper span{display:none}
-html.ly44 #coachRow #partbar.ly-t1 .pb-paper{padding:0 4px}
 html.coach.ly44 #coachRow #partbar.ly-t2 .pb-part{padding:0 7px;gap:5px}
 html.coach.ly44 #coachRow #partbar.ly-t2 .pb-dot{width:10px;height:10px}
 html.coach.ly44 #coachRow #partbar.ly-t2 .pb-dots{gap:3px}
@@ -195,9 +189,13 @@ html.aplus.ly44 #apPen .ap-rb.on{background:var(--ly-gold);color:var(--ly-ink);b
 html.aplus.ly44 #apPen .ap-rb .mini{top:6px;right:12px;border:1.5px solid #fff}
 html.aplus.ly44 #apPen .ap-rviews{display:none!important}
 html.aplus.ly44 #apPen .ap-rfs{margin-top:auto}
-html.aplus.ly44 #apPen .ap-rfs::after{letter-spacing:-.035em} /* "Full screen" fits the 60px rail at 12px */
-html.aplus.ly44 #apPen .ap-fly{left:78px;color:var(--c-ink)}
-html.aplus.ly44.ap-penR #apPen .ap-fly{left:auto;right:78px}
+html.aplus.ly44 #apPen .ap-fly{color:var(--c-ink)}
+html.aplus.ly44 #apPen .ap-fly{left:112px}
+html.aplus.ly44.ap-penR #apPen .ap-fly{left:auto;right:112px}
+html.aplus.ly44 #apPen .ap-opt{left:70px;border-color:var(--ly-ink);background:var(--ly-gold);color:var(--ly-ink)}
+html.aplus.ly44.ap-penR #apPen .ap-opt{left:auto;right:70px}
+html.aplus.ly44 #apPen .ap-arr{left:82px}
+html.aplus.ly44.ap-penR #apPen .ap-arr{left:auto;right:82px}
 html.aplus.ly44.ap-penR #apdeck{right:72px}
 html.aplus.ly44.ap-deckL #apdeck{left:72px}
 html.aplus.ly44.ap-deckL.ap-penR #apdeck{left:0}
@@ -239,6 +237,7 @@ html.ly44 #lyBot [data-sb="next"]{order:4}
 html.ly44 #lyBot .ly-this{order:5;flex:1 1 0;text-align:right;font:700 12px/1 var(--ly-mono);letter-spacing:.12em;text-transform:uppercase;color:#4a423b;white-space:nowrap;min-width:0;overflow:hidden}
 html.ly44 #lyBot .sb-b.clr{order:6}
 html.ly44 #lyBot .sb-b.ans{order:7}
+html.ly44 #lyBot .sb-b.key{order:7}
 html.ly44 #lyBot .sb-b.pinned{order:8}
 html.ly44 #lyBot #coachBarF{order:10;position:static;transform:none;flex:none;width:40px;height:40px;border:2px solid var(--ly-ink);background:#fff}
 html.ly44 #lyBot .sb-b{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;height:44px!important;min-width:44px;width:auto!important;padding:0 14px!important;border:2px solid var(--ly-ink)!important;border-radius:8px!important;background:#fff!important;color:var(--ly-ink)!important;font:800 15px/1 var(--ly-head)!important;box-shadow:none;flex:none}

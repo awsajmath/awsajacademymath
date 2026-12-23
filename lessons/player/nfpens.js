@@ -66,7 +66,7 @@
       const k = b.dataset.p, p = page();
       if (k === 'undo') { const was = p.past.pop(); if (was) { p.ink = was.ink; p.marks = was.marks; } }
       else if (k === 'clear') { keep(); p.ink = []; p.marks = {}; }
-      else { tool = k; }
+      else { tool = tool === k && k !== 'point' ? 'point' : k; }        // a second tap on a pen turns it off, as in a lesson
       show();
       const f = rail.querySelector(`[data-p="${k}"]`); if (f && !f.disabled) f.focus({ preventScroll: true });
     });

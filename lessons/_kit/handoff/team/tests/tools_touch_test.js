@@ -153,7 +153,7 @@ async function open(b, o = {}) {
       localStorage.setItem('awsajTK:pref:free', '1');
       localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { }
   });
-  const p = await ctx.newPage();
+  const p = await ctx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; });   // one press a step; ask_why_test.js checks the questions
   p.errs = [];
   p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
