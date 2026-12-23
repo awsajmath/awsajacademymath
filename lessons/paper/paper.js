@@ -948,7 +948,7 @@
     const T = o.teacher || {}, S = o.supports || {};
     let h = `<div class="gq"><div class="gqh">${esc(label)}</div>`;
     h += `<h4>Introduce</h4><p>${esc(T.introduce || 'In this question: ' + o.prompt)}</p>`;
-    h += `<h4>Teacher words</h4><p${isKey ? ` class="pp-gsay" data-id="${esc(o.id)}"` : ''}>${esc((o.fact && o.read_aloud) || T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
+    h += `<h4>Teacher words</h4><p${isKey ? ` class="pp-gsay" data-id="${esc(o.id)}"` : ''}>${esc((o.fact && String(o.read_aloud || '').replace(/^Say:\s*["“](.*)["”]\.?$/, '$1')) || T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
     h += `<h4>ELL access</h4><p>${esc(T.ell || 'Point to the picture as you read. Students may point, say or write the answer.')}</p>`;
     h += `<h4>Tier 2-3 access</h4><p>${esc(T.tier2 || 'Read it again, slowly. Cover the other questions on the paper so only this one shows.')}</p>`;
     const ll = lessonLink(o);
@@ -1209,7 +1209,6 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pkey .pp-choices li.pp-right b{background:#C62828;border-color:#C62828;color:#fff}
 /* homework in the style of the lesson's own pages (lessons/styles/extra-*.css): centered title over a black line, square
    section bars and boxes, thin box lines */
-.phw .hdr{justify-content:space-between}.phw .hdr .hdate{margin-right:calc(12mm + 22px)}
 .phw .ttl{display:block;text-align:center;font-size:16pt;line-height:1.2;border-bottom:2px solid #111;padding-bottom:1mm}.phw .ttl small{display:block;font:400 9.5pt Andika,sans-serif;line-height:1.3}
 .phw .sbar{border-radius:0;font-size:12pt}.phw .sbar span{font:400 10pt Andika,sans-serif}
 .phw .pp-card{border:1px solid #1F4E8C;border-radius:0}.phw .pp-n{width:7mm;height:7mm;font-size:11pt}`;
@@ -1240,8 +1239,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     // homework (Tim, 23 Dec: "make the homework in the same style as the rest of the lesson"): the head of the lesson's own
     // pages (Name and Date, the lesson's title in the middle, the grade under it); the read-aloud note goes on the first bar
     const hw = A.kind === 'homework', LS = lessonOf(A), aloud = G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.';
-    const headOf = (n, title, sub) => hw ? `<div class="hdr"><div>Name:<span style="width:78mm">&nbsp;</span></div><div class="hdate">Date:<span style="width:34mm">&nbsp;</span></div><span class="pn"></span></div>` +
-      `<div class="ttl">${esc(LS.title + ': ' + title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}<small>${esc([gname(g), LS.level, 'Awsaj Academy'].filter(Boolean).join(' · '))}</small></div>` : `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
+    const headOf = (n, title, sub) => hw ? `<div class="hdr"><div>Name:<span style="width:68mm">&nbsp;</span></div><div>Date:<span style="width:30mm">&nbsp;</span></div><div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div><span class="pn"></span></div>` +
+      `<div class="ttl">${esc(LS.title + ': Homework' + (title === A.title ? '' : ', ' + title))}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}<small>${esc([gname(g), LS.level, 'Awsaj Academy'].filter(Boolean).join(' · '))}</small></div>` : `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
       `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div><span class="pn"></span></div>` +
       `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
       `<small>${esc(sub)} · ${aloud}</small></div>`;
@@ -1260,7 +1259,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const stripOf = list => A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${list.map(o => F.items[o._qi - 1]).map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const strip = stripOf(mainI);
     const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pnslot" aria-hidden="true"></span>`;
-    const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, hw ? 'Homework extra (optional)' : 'Page 2: extra (optional)', [A.title, A.sub, 'Awsaj Academy'].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
+    const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub, 'Awsaj Academy'].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
       `<div class="pbody">${bodyOf(xI)}${stripOf(xI)}</div><div class="pfoot">${foot}</div></div>` : '';
     document.title = A.title + (isKey ? ' (key)' : '');
     document.querySelectorAll('link[rel="stylesheet"]').forEach(x => x.remove());      // the slide styles (paper.css) are not for paper
